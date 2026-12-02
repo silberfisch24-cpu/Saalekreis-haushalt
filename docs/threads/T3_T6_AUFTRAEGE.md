@@ -1,0 +1,28 @@
+# T3–T6 – Analyse- und Darstellungs-Threads (starten nach T2, Phase 3–5)
+
+Diese Threads starten erst, wenn die DB Volltextdaten 2024–2027 enthält (Version ≥ 0.3).
+Bis dahin dürfen sie mit der Prototyp-DB 0.1 **vorbereiten** (Fragestellungen, Abfragen, Gliederung), aber keine Endergebnisse liefern.
+
+## T3 – Analyse Jugendhilfe
+- Zeitreihe Zuschussbedarf je Produkt 36xxx (Plan vs. Ist, Planstände im Zeitverlauf)
+- Zerlegung der Kostenentwicklung: Fallzahl-Effekt vs. Kosten-je-Fall-Effekt je Hilfeart
+- Erstattungen (Land, andere Jugendämter, UMA) und Netto-Belastung
+- Begründungstexte der Verwaltung je Jahr gegenüberstellen
+- Ergebnis: `analysen/jugendhilfe/BERICHT.md` + Abfragen `analysen/jugendhilfe/*.sql`
+
+## T4 – Analyse Stellenplan & Personal
+- Dauerstellen / befristete / Projektstellen je Jahr und Amt; Mehrungen mit Begründung
+- Personalaufwand vs. Stellen (Kosten je Stelle, Tarifeffekte, „Fluktuationsannahme“)
+- Besetzungsquote Soll/Ist; Plan-Ist-Abweichung Personalbudget
+- Ergebnis: `analysen/personal/BERICHT.md`
+
+## T5 – Freiwillige Leistungen & Einstufung
+- Jede Produkt-/Kontoposition 2024–2027 einstufen (Kategorien siehe `docs/02_DATENMODELL.md`), mit Rechtsgrundlage und Begründung
+- Besonders: Zuschüsse/Projektförderung, Standards oberhalb Pflichtniveau, Sperrvermerke, Mitgliedschaften, Kultur/Sport/Tourismus/Wirtschaftsförderung
+- Summen „gestaltbar“ in EUR je Jahr
+- Ergebnis: `data/aufgabenart.csv` (Import durch T2) + `analysen/aufgabenart/BERICHT.md`
+
+## T6 – Dashboard & Darstellung
+- Interaktives Dashboard auf Basis der DB (Gesamtentwicklung, Drilldown Budget → Produkt → Konto, Schwerpunkte T3–T5)
+- Jede Zahl mit Beleg (Dokument/Seite) per Tooltip
+- Ergebnis: `dashboard/` + veröffentlichtes Artefakt in claude.ai

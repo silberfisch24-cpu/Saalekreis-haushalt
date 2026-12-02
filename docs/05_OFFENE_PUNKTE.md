@@ -1,0 +1,16 @@
+# 05 – Offene Punkte, Befunde, Fragen
+
+> **Leitdokument.** Gleichlauf mit Tabelle `pruefung`. Erledigte Punkte nach unten verschieben, nicht löschen.
+
+## Offen
+| Nr | Bezug | Befund / Frage | Nächster Schritt |
+|---|---|---|---|
+| P-01 | Rücklage 31.12.2025 | Vorbericht HH 2026: voraussichtlich **33.951,3 TEUR** Rücklage aus Überschüssen zum 31.12.2025. BV 062/2026: Bestand lt. Jahresabschluss 2025 = **19,6 Mio. EUR**. Differenz ≈ 14,4 Mio. EUR. | Jahresabschluss 2025 + Vorbericht HH 2027 auswerten; Rücklagenbegriffe abgleichen |
+| P-02 | NotebookLM-Analyse 2024–2026 | Fallzahlen/Kosten je Fall Jugendhilfe weichen vom Vorbericht 2026 ab (dort HzE minderjährig 711–773 Fälle, 23–31 Mio. EUR). | Analyse nur noch als Hinweis; Zahlen ausschließlich aus Originalen |
+| P-03 | Datenbasis | Drive-Texte enden nach S. 80; Stellenplan (ab S. ~133) und Teilhaushalte fehlen. | Phase 1: Volltext-PDFs aus Ratsinfo |
+| P-04 | Parser 0.1 | Stellenplan-Übersicht nur im Format 2022 vollständig erkannt; Jugendhilfe-Tabelle nur Format 2026; Budgets 07–10 und 2020 nicht erkannt. | In Phase 2 an Volltexten nachziehen |
+| P-05 | HH 2027 | Entwurf (Einbringung) vs. Beschlussfassung: Anl. 2 listet Änderungen zum Entwurf – beide Planstände getrennt abbilden. | Phase 1/2 |
+| P-06 | 1. Nachtrag 2026 | Vorlage-Nr. und Dokumente noch nicht identifiziert (Kreistag 30.06.2026). | Phase 1 |
+
+## Geklärt
+– noch keine –

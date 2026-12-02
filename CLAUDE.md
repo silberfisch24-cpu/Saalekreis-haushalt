@@ -1,0 +1,32 @@
+# CLAUDE.md – Haushaltsmodell Landkreis Saalekreis
+
+## Pflichtlektüre zu Beginn JEDER Session (in dieser Reihenfolge)
+1. `docs/00_PROJEKTAUFTRAG.md` – Ziel, Schwerpunkte, Qualitätsgrundsätze
+2. `docs/01_PHASENPLAN.md` – aktueller Stand, nächster Schritt
+3. `docs/threads/00_THREAD_PROTOKOLL.md` – welcher Thread bist du, was darfst du schreiben
+4. Den eigenen Auftrag `docs/threads/Tx_AUFTRAG.md`
+Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUELLEN.md`, `docs/05_OFFENE_PUNKTE.md`.
+
+## Feste Regeln
+- **Ziel nicht umdeuten.** Wenn eine Aufgabe dem Projektauftrag widerspricht oder ihn erweitert: anhalten und nachfragen.
+- **Belegpflicht:** Jede Zahl mit `dokument_id` und Seite. Keine Zahlen aus Erinnerung oder früheren Analysen.
+- **Fakt ≠ Einstufung ≠ Bewertung** strikt trennen (siehe Projektauftrag).
+- Nur in den Pfaden des eigenen Threads schreiben; Befunde an T0 über die eigene STATUS-Datei.
+- Am Session-Ende: eigene `docs/threads/Tx_STATUS.md` aktualisieren, committen.
+- Ratsinfo (`ratsinfo.saalekreis.de`) nur einzeln und gezielt abrufen, keine ID-Scans.
+
+## Konventionen
+- Sprache: Deutsch, präzise Fachbegriffe (Doppik LSA, KomHVO, KVG LSA, SGB VIII …).
+- Versionierung nach Nutzbarkeitsgrad: 0.x nicht durchgängig nutzbar · x.0 nutzbare Stufe · x.y abgenommene Etappe;
+  reine Fehlerkorrekturen ohne neue Versionsnummer. Versions-Tags `v0.1`, `v0.2` …
+- Commit-Nachrichten auf Deutsch, Stichpunkte im Klartext – man muss Änderungen ohne Diff verstehen können.
+- Python: `pdfplumber`, `sqlite3`; Skripte mit `python3 -I scripts/<name>.py` aus dem Repo-Root.
+
+## Struktur
+```
+docs/        Leitdokumente (00–05) + threads/ (Aufträge, Status)
+raw/pdf/     Original-PDFs (+ MANIFEST.csv)      raw/text/  Textextrakte
+scripts/     Extraktion & DB-Aufbau               db/        schema.sql, haushalt.sqlite
+data/        Zwischenergebnisse (CSV/JSONL)       analysen/  Berichte T3–T5
+dashboard/   Darstellung T6                       tests/     Plausibilitätsprüfungen
+```

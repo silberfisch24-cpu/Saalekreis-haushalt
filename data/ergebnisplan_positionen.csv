@@ -1,0 +1,90 @@
+quelle,planjahr,pos,position,vorjahr,planjahr_wert,differenz,check,zeichen
+2020_plan,2020,2,Zuwendungen und allgemeine Umlagen,266734600,267644200,909600,True,30447
+2020_plan,2020,5,"privatrechtliche Leistungsentgelte, Kostenerstattungen",49382100,49978900,596800,True,30642
+2020_plan,2020,7,Finanzerträge,276600,151600,-125000,True,30806
+2020_plan,2020,8,aktivierte Eigenleistungen,0,0,0,True,30847
+2020_plan,2020,10,Personalaufwendungen,52992200,54749700,1757500,True,30974
+2020_plan,2020,11,Versorgungsaufwendungen,0,0,0,True,31030
+2020_plan,2020,12,Sach- und Dienstleistungen,36894200,34501100,-2393100,True,31063
+2020_plan,2020,13,Transferaufwendungen,122109300,130080900,7971600,True,31143
+2020_plan,2020,15,Zinsen und sonstige Finanzaufwendungen,536700,470000,-66700,True,31273
+2022_plan,2022,2,Zuwendungen und allgemeine Umlagen,280191400,279153900,-1037500,True,36478
+2022_plan,2022,3,sonstige Transfererträge,4589100,2982600,-1606500,True,36550
+2022_plan,2022,4,öffentlich-rechtliche Leistungsentgelte,19260800,20023600,762800,True,36608
+2022_plan,2022,5,"privatrechtliche Leistungsentgelte, Kostenerstattungen",51402900,52463300,1060400,True,36680
+2022_plan,2022,6,sonstige ordentliche Erträge,7052300,7006100,-46200,True,36787
+2022_plan,2022,7,Finanzerträge,135200,129900,-5300,True,36846
+2022_plan,2022,8,aktivierte Eigenleistungen,0,0,0,True,36885
+2022_plan,2022,9,ordentliche Erträge,371731700,368489400,-3242300,True,36945
+2022_plan,2022,10,Personalaufwendungen,59555700,63602000,4046300,True,37301
+2022_plan,2022,11,Versorgungsaufwendungen,0,0,0,True,37357
+2022_plan,2022,12,Sach- und Dienstleistungen,34324900,35218400,893500,True,37390
+2022_plan,2022,13,Transferaufwendungen,138561000,145039100,6478100,True,37467
+2022_plan,2022,14,sonstige ordentliche Aufwendungen,133211600,117130300,-16081300,True,37525
+2022_plan,2022,15,Zinsen und sonstige Finanzaufwendungen,484100,758700,274600,True,37598
+2022_plan,2022,16,bilanzielle Abschreibungen,12144700,12349900,205200,True,37664
+2022_plan,2022,17,ordentliche Aufwendungen,378282000,374098400,-4183600,True,37724
+2023_plan,2023,2,Zuwendungen und allgemeine Umlagen,279153900,296057700,16903800,True,31350
+2023_plan,2023,3,sonstige Transfererträge,2982600,4998100,2015500,True,31422
+2023_plan,2023,4,öffentlich-rechtliche Leistungsentgelte,20023600,20289600,266000,True,31479
+2023_plan,2023,5,"privatrechtliche Leistungsentgelte, Kostenerstattungen",52463300,62407000,9943700,True,31551
+2023_plan,2023,6,sonstige ordentliche Erträge,7006100,10626600,3620500,True,31658
+2023_plan,2023,7,Finanzerträge,129900,351600,221700,True,31720
+2023_plan,2023,8,aktivierte Eigenleistungen,0,0,0,True,31760
+2023_plan,2023,9,ordentliche Erträge,368489400,399412600,30923200,True,31820
+2023_plan,2023,10,Personalaufwendungen,63602000,66290100,2688100,True,32195
+2023_plan,2023,11,Versorgungsaufwendungen,0,0,0,True,32251
+2023_plan,2023,12,Sach- und Dienstleistungen,35218400,42429100,7210700,True,32284
+2023_plan,2023,13,Transferaufwendungen,145039100,159696700,14657600,True,32363
+2023_plan,2023,14,sonstige ordentliche Aufwendungen,117130300,133487600,16357300,True,32422
+2023_plan,2023,15,Zinsen und sonstige Finanzaufwendungen,758700,576200,-182500,True,32494
+2023_plan,2023,16,bilanzielle Abschreibungen,12349900,14688100,2338200,True,32561
+2023_plan,2023,17,ordentliche Aufwendungen,374098400,417167800,43069400,True,32623
+2024_kurz,2024,2,Zuwendungen und allgemeine Umlagen,296057700,323454700,27397000,True,31911
+2024_kurz,2024,3,sonstige Transfererträge,4998100,5129700,131600,True,31983
+2024_kurz,2024,4,öffentlich-rechtliche Leistungsentgelte,20289600,19660500,-629100,True,32038
+2024_kurz,2024,5,"privatrechtliche Leistungsentgelte, Kostenerstattungen",62407000,63658500,1251500,True,32111
+2024_kurz,2024,6,sonstige ordentliche Erträge,10626600,10424500,-202100,True,32218
+2024_kurz,2024,7,Finanzerträge,351600,1147300,795700,True,32280
+2024_kurz,2024,8,aktivierte Eigenleistungen,0,0,0,True,32322
+2024_kurz,2024,9,ordentliche Erträge,399412600,427657200,28244600,True,32382
+2024_kurz,2024,10,Personalaufwendungen,66290100,70619900,4329800,True,32754
+2024_kurz,2024,11,Versorgungsaufwendungen,0,0,0,True,32810
+2024_kurz,2024,12,Sach- und Dienstleistungen,42429100,47285000,4855900,True,32843
+2024_kurz,2024,13,Transferaufwendungen,159696700,158525800,-1170900,True,32922
+2024_kurz,2024,14,sonstige ordentliche Aufwendungen,133487600,138867700,5380100,True,32981
+2024_kurz,2024,15,Zinsen und sonstige Finanzaufwendungen,576200,621100,44900,True,33052
+2024_kurz,2024,16,bilanzielle Abschreibungen,14688100,13848900,-839200,True,33117
+2024_kurz,2024,17,ordentliche Aufwendungen,417167800,429768400,12600600,True,33178
+2025_plan,2025,2,Zuwendungen und allgemeine Umlagen,323454700,375519300,52064600,True,31105
+2025_plan,2025,3,sonstige Transfererträge,5129700,5494300,364600,True,31177
+2025_plan,2025,4,öffentlich-rechtliche Leistungsentgelte,19660500,21725500,2065000,True,31232
+2025_plan,2025,5,"privatrechtliche Leistungsentgelte, Kostenerstattungen",63658500,74759000,11100500,True,31306
+2025_plan,2025,6,sonstige ordentliche Erträge,10424500,12369800,1945300,True,31414
+2025_plan,2025,7,Finanzerträge,1147300,1200000,52700,True,31477
+2025_plan,2025,8,aktivierte Eigenleistungen,0,0,0,True,31520
+2025_plan,2025,9,ordentliche Erträge,427657200,494759900,67102700,True,31580
+2025_plan,2025,10,Personalaufwendungen,70619900,74839700,4219800,True,31952
+2025_plan,2025,11,Versorgungsaufwendungen,0,0,0,True,32008
+2025_plan,2025,12,Sach- und Dienstleistungen,47285000,61660100,14375100,True,32041
+2025_plan,2025,13,Transferaufwendungen,158525800,179540200,21014400,True,32121
+2025_plan,2025,14,sonstige ordentliche Aufwendungen,138867700,144191800,5324100,True,32180
+2025_plan,2025,15,Zinsen und sonstige Finanzaufwendungen,621100,767400,146300,True,32251
+2025_plan,2025,16,bilanzielle Abschreibungen,13848900,16594000,2745100,True,32317
+2025_plan,2025,17,ordentliche Aufwendungen,429768400,477593200,47824800,True,32379
+2026_teil1,2026,2,Zuwendungen und allgemeine Umlagen,376240700,338865200,-37375500,True,35261
+2026_teil1,2026,3,sonstige Transfererträge,2894300,4472000,1577700,True,35334
+2026_teil1,2026,4,öffentlich-rechtliche Leistungsentgelte,21725500,22536700,811200,True,35391
+2026_teil1,2026,5,"privatrechtliche Leistungsentgelte, Kostenerstattungen",74759000,77097200,2338200,True,35463
+2026_teil1,2026,6,sonstige ordentliche Erträge,12369800,13332900,963100,True,35570
+2026_teil1,2026,7,Finanzerträge,1200000,962200,-237800,True,35631
+2026_teil1,2026,8,aktivierte Eigenleistungen,0,0,0,True,35674
+2026_teil1,2026,9,ordentliche Erträge,493781300,461586400,-32194900,True,35734
+2026_teil1,2026,10,Personalaufwendungen,74839700,80315300,5475600,True,35873
+2026_teil1,2026,11,Versorgungsaufwendungen,0,0,0,True,35929
+2026_teil1,2026,12,Sach- und Dienstleistungen,63335800,56596000,-6739800,True,35962
+2026_teil1,2026,13,Transferaufwendungen,183350800,190653300,7302500,True,36042
+2026_teil1,2026,14,sonstige ordentliche Aufwendungen,143391800,152001100,8609300,True,36100
+2026_teil1,2026,15,Zinsen und sonstige Finanzaufwendungen,767400,732200,-35200,True,36171
+2026_teil1,2026,16,bilanzielle Abschreibungen,16594000,16744600,150600,True,36237
+2026_teil1,2026,17,ordentliche Aufwendungen,482279500,497042500,14763000,True,36297

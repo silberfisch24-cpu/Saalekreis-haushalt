@@ -33,6 +33,10 @@
 - PR #1 als Zwischenstand nach main gemergt (02.12.2026); weitere Uploads auf Branch `claude/project-thread-425xm0`.
 - Upload 5: HH-Plan 2024 **Kurzfassung** (BV 575/2023/1 Anl 1, Lesefassung), Textfassung, 318 S. vollständig →
   `raw/text/2024_BV575_HH-Plan_Kurzfassung_Textfassung.txt`. Teilhaushalte darin nur verkürzt (S. 273–315); der vollständige Plan 2024 bleibt offen.
+- Upload 6 (HH 2027, BV 062/2026): Vorlage (PDF, 2 S.) → `raw/pdf/2027_Beschluss_Vorlage.pdf`; Anl 2 Änderungen zum Entwurf (PDF, 1 S.) →
+  `raw/pdf/2027_Beschluss_Anl2_Aenderungen-zum-Entwurf.pdf`; Teil II WP als Textfassung → `raw/text/2027_BV062_HH-Plan_Teil-II-WP_Textfassung.txt`.
+  Teil II: keine Seitenzahlen im Text, Vollständigkeit nur über Inhalt geprüft (alle 10 Beteiligungen vorhanden, letzte = MITZ GmbH);
+  Umlaute fehlerhaft kodiert (ü→¸, ä→‰, ö→ˆ, ß→fl), bei Auswertung beachten.
 
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,
@@ -42,7 +46,7 @@
 ## Nicht beschafft (offen)
 | Priorität | Dokument | Grund |
 |---|---|---|
-| 1 | BV 062/2026 HH 2027: Teil I als PDF, Teil II WP, Vorlage, Anl 2, Anl 3 + Anh 1–3 | Teil I liegt als Textfassung vor; Rest nicht in Drive, Ratsinfo aus der Cloud nicht erreichbar (TLS-Abbruch) → Upload durch Christian |
+| 1 | BV 062/2026 HH 2027: Anl 3 + Anh 1–3; Teil I und Teil II als PDF (Textfassungen liegen vor) | Teil I liegt als Textfassung vor; Rest nicht in Drive, Ratsinfo aus der Cloud nicht erreichbar (TLS-Abbruch) → Upload durch Christian |
 | 2 | Entwurf HH 2027 | nicht in Drive; Ratsinfo nötig |
 | 3 | 1. NT 2026 – BV 973/2026 Vorlage (Beschlussvorlage selbst) | Lesefassung liegt als PDF vor; Vorlage nicht in Drive |
 | 4 | HH 2026 Teil I (BV 871/2025) als PDF | vollständige Textfassung liegt vor; PDF für Zahlenprüfung offen |

@@ -9,10 +9,10 @@ Basis: `https://ratsinfo.saalekreis.de/bi/` · Vorlage: `vo0050.asp?__kvonr=<id>
 ### HH 2027 – BV 062/2026 (Kreistag 09.12.2026, TOP Ö 13) · `__kvonr=5244`
 | Datei | getfile-id | Größe | Status |
 |---|---|---|---|
-| Vorlage (Beschlussvorlage) | 81353 | 0,1 MB / 2 S. | 🟡 Text erfasst (Eckdaten) |
+| Vorlage (Beschlussvorlage) | 81353 | 0,1 MB / 2 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_Vorlage.pdf` |
 | Anl 1 HH-Plan 2027 Teil I | 81366 | 14,5 MB / 770 S. | 🟡 vollständige Textfassung (Upload Christian, kein PDF): `raw/text/2027_BV062_HH-Plan_Teil-I_Textfassung.txt`, siehe `raw/text/MANIFEST.csv` · PDF ⏳ |
-| Anl 1 HH-Plan 2027 Teil II WP | 81393 | 8,9 MB / 285 S. | ⏳ |
-| Anl 2 Änderungen HHP zum Entwurf 2027 | 81368 | 0,1 MB / 1 S. | ⏳ |
+| Anl 1 HH-Plan 2027 Teil II WP | 81393 | 8,9 MB / 285 S. | 🟡 Textfassung (Upload) `raw/text/2027_BV062_HH-Plan_Teil-II-WP_Textfassung.txt`: alle 10 Beteiligungen enthalten, Seitenzahl nicht prüfbar, Umlaute fehlerhaft kodiert · PDF ⏳ |
+| Anl 2 Änderungen HHP zum Entwurf 2027 | 81368 | 0,1 MB / 1 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_Anl2_Aenderungen-zum-Entwurf.pdf` |
 | Anl 3 Abwägungsprozess Kreisumlage 2027 | 81422 | 0,4 MB / 21 S. | ⏳ |
 | Anl 3 Anh 1 HH-Daten Gemeinden Hebesätze KU | 81375 | 0,2 MB / 7 S. | ⏳ |
 | Anl 3 Anh 2 Saldo lfd. Verwaltungstätigkeit | 81376 | 0,1 MB / 1 S. | ⏳ |
@@ -60,6 +60,7 @@ Christian lädt Dokumente daher selbst hoch. Textfassungen stehen in `raw/text/`
 | Datei | Vorlage | Seiten | Form | Hinweis |
 |---|---|---|---|---|
 | `raw/text/2027_BV062_HH-Plan_Teil-I_Textfassung.txt` | BV 062/2026 Anl 1 | 770 (vollständig laut Inhaltsverzeichnis) | Text, Erzeuger unbekannt | Seitenzahlen stehen als eigene Zeile am Seitenende (Seite 715 nicht erkannt); Tabellenspalten teils zusammengezogen (z. B. „27.3000000“) → Zahlen vor Übernahme in die DB gegen das PDF prüfen; 1.164 Steuerzeichen U+0002 im Text |
+| `raw/text/2027_BV062_HH-Plan_Teil-II-WP_Textfassung.txt` | BV 062/2026 Anl 1 Teil II | 285 lt. Ratsinfo, im Text nicht prüfbar (keine Seitenzahlen) | Text | alle 10 Beteiligungen enthalten (Jobcenter bis MITZ); Umlaute fehlerhaft kodiert (ü→¸, ä→‰, ö→ˆ, ß→fl), Datei unverändert |
 | `raw/text/2026_BV871_HH-Plan_Teil-I_Textfassung.txt` | BV 871/2025 Anl 1 | 774 (vollständig, alle Seitenzahlen erkannt) | Text | ersetzt den Teilextrakt `2026_teil1.txt` (S. 1–80); Spalten teils zusammengezogen |
 | `raw/text/2025_Entwurf_HH-Plan_Textfassung.txt` | Entwurf HH 2025 (vor BV 724/2024) | 776 (vollständig, alle Seitenzahlen erkannt) | Text | **Entwurf**, nicht die beschlossene Fassung; beschlossener Teil I weiter offen |
 | `raw/text/2021_Entwurf_HH-Plan_Textfassung.txt` | Entwurf HH 2021 | 609 (vollständig, Seitenzahl 397 nicht erkannt) | Text | **Entwurf**; außerhalb Kernzeitraum 2024–2027, nur Kontext |

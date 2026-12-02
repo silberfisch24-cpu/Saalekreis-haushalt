@@ -24,5 +24,7 @@
 | 8 | Laufende Pflege | Jährlich: neuer Haushalt, Nachträge, Jahresabschluss | x.y | – |
 
 ## Sessionprotokoll (kurz, neueste oben)
+- **02.12.2026 (claude.ai, Abschluss):** Repo `silberfisch24-cpu/saalekreis-haushalt` angelegt und befüllt; Leitstand wechselt in
+  ein claude.ai-Projekt – Einrichtung siehe `docs/UEBERGABE_CLAUDE_AI_PROJEKT.md`.
 - **02.12.2026 (claude.ai):** BV 062/2026 (HH 2027) im Ratsinfo gefunden; Drive-Bestand gesichtet; Vorbericht-Teiltexte
   2020/22/23/24/25/26 extrahiert; Schema 0.1 + DB 0.1 gebaut; Leitdokumente angelegt; 3 Prüfpunkte erfasst.

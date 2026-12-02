@@ -30,6 +30,9 @@
   bereits übernommenen Textfassung → als Dublette verworfen.
 - Upload 4: 1. NT 2026 Lesefassung (BV 973/2026) als **PDF**, 93 S., vollständig lt. Inhaltsverzeichnis (S. 1–93),
   10.613.174 Bytes = Größe der Drive-Datei → `raw/pdf/2026_NT1_HH-Plan_Lesefassung.pdf`, Zeile in `raw/pdf/MANIFEST.csv`.
+- PR #1 als Zwischenstand nach main gemergt (02.12.2026); weitere Uploads auf Branch `claude/project-thread-425xm0`.
+- Upload 5: HH-Plan 2024 **Kurzfassung** (BV 575/2023/1 Anl 1, Lesefassung), Textfassung, 318 S. vollständig →
+  `raw/text/2024_BV575_HH-Plan_Kurzfassung_Textfassung.txt`. Teilhaushalte darin nur verkürzt (S. 273–315); der vollständige Plan 2024 bleibt offen.
 
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,

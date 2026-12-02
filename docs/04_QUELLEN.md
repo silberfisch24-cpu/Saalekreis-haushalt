@@ -23,7 +23,7 @@ Basis: `https://ratsinfo.saalekreis.de/bi/` · Vorlage: `vo0050.asp?__kvonr=<id>
 | Vorlage | Inhalt | Kreistag | Dokument-IDs | Status |
 |---|---|---|---|---|
 | BV 833/2025 | 1. Nachtragshaushalt 2025 | 10.09.2025 | Vorlage 68910; NTHHPlan Lesefassung 68929; Korrektur Vorbericht/Rücklagen 69995 | ✅ Lesefassung + Korrektur (aus Drive) · ⏳ Vorlage |
-| BV 973/2026 | 1. Nachtragshaushalt 2026 | 30.06.2026 | – | 🟡 NTHHPlan Lesefassung in Drive (10,6 MB, über Connector-Limit) |
+| BV 973/2026 | 1. Nachtragshaushalt 2026 | 30.06.2026 | – | ✅ NTHHPlan Lesefassung (93 S., Upload) `raw/pdf/2026_NT1_HH-Plan_Lesefassung.pdf` · ⏳ Vorlage |
 | BV 871/2025 | Haushalt 2026 | Dez. 2025 | – | ✅ Vorlage, Teil II WP, Anl 2, Anl 3, Anh 1–2 · 🟡 Teil I als vollständige Textfassung (Upload), PDF und Anh 3 nur Drive |
 | BV 724/2024 | Haushalt 2025 | 11.12.2024 | – | ✅ Teil II WP Teil 3–4 · 🟡 Teil I (14,3 MB) und Teil II WP Teil 1–2 nur Drive |
 | BV 575/2023/1 | Haushalt 2024 | 06.12.2023 | – | ✅ Teil II WP Teil 2 · 🟡 Kurzfassung (11,4 MB), Teil II WP Teil 1 und 3 nur Drive; vollständiger Teil I ⏳ |
@@ -47,9 +47,10 @@ Vollständige Liste mit SHA-256, Seitenzahl und Bytes: `raw/pdf/MANIFEST.csv`. B
 | 2025_Beschluss_HH-Plan_Teil-II-WP_Teil-3.pdf | BV 724/2024 | 25 | 17XBUAhympQ_lquGj1wvN5lh5Syvv1Qio |
 | 2025_Beschluss_HH-Plan_Teil-II-WP_Teil-4.pdf | BV 724/2024 | 113 | 1fmZdvKKpvVNLuW-qCc2cuGHwMmFl2u0O |
 | 2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf | BV 575/2023/1 | 71 | 14eckdEJ0cf5vB1KXwguM94TqSQ_QDFEn |
+| 2026_NT1_HH-Plan_Lesefassung.pdf (Upload Christian, 02.12.2026) | BV 973/2026 | 93 (vollständig lt. Inhaltsverzeichnis) | 1vJvC43Ikr26flAFojB1JUVK7A6D0oRh0 |
 
 **Nicht übernehmbar über den Drive-Connector (> 10 MB):** HH-Plan 2026 Teil I (16,5 MB), HH-Plan 2025 Teil I (14,3 MB),
-HH 2024 Kurzfassung (11,4 MB), NT 2026 Lesefassung BV 973/2026 (10,6 MB, Drive-ID 1vJvC43Ikr26flAFojB1JUVK7A6D0oRh0),
+HH 2024 Kurzfassung (11,4 MB), NT 2026 Lesefassung BV 973/2026 (10,6 MB, inzwischen per Upload übernommen),
 Teil II WP 2025 Teil 1–2 und 2024 Teil 1 und 3, BV 871/2025 Anl 3 Anh 3 (14,6 MB).
 
 ### Uploads durch Christian (ab 02.12.2026)

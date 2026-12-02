@@ -28,6 +28,8 @@
 - Upload 3 (2 Dateien): HH-Plan 2020 (Teil I 98 S. + Teil II 598 S., vollständig) → `raw/text/2020_HH-Plan_Textfassung.txt`,
   ⚠️ außerhalb Kernzeitraum, nur Kontext. Erneuter Upload „1. Nachtragshaushaltsplan 2020“ ist bytegleich (SHA-256) mit der
   bereits übernommenen Textfassung → als Dublette verworfen.
+- Upload 4: 1. NT 2026 Lesefassung (BV 973/2026) als **PDF**, 93 S., vollständig lt. Inhaltsverzeichnis (S. 1–93),
+  10.613.174 Bytes = Größe der Drive-Datei → `raw/pdf/2026_NT1_HH-Plan_Lesefassung.pdf`, Zeile in `raw/pdf/MANIFEST.csv`.
 
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,
@@ -39,7 +41,7 @@
 |---|---|---|
 | 1 | BV 062/2026 HH 2027: Teil I als PDF, Teil II WP, Vorlage, Anl 2, Anl 3 + Anh 1–3 | Teil I liegt als Textfassung vor; Rest nicht in Drive, Ratsinfo aus der Cloud nicht erreichbar (TLS-Abbruch) → Upload durch Christian |
 | 2 | Entwurf HH 2027 | nicht in Drive; Ratsinfo nötig |
-| 3 | 1. NT 2026 – BV 973/2026 Lesefassung | in Drive, aber 10,6 MB > 10-MB-Limit des Connectors; Upload „Nachtrags HH 2026.pdf“ war nur ein Redebeitrag |
+| 3 | 1. NT 2026 – BV 973/2026 Vorlage (Beschlussvorlage selbst) | Lesefassung liegt als PDF vor; Vorlage nicht in Drive |
 | 4 | HH 2026 Teil I (BV 871/2025) als PDF | vollständige Textfassung liegt vor; PDF für Zahlenprüfung offen |
 | 5 | BV 833/2025 Vorlage (68910) | nicht in Drive |
 | 6 | HH 2025 Teil I beschlossene Fassung (14,3 MB; Entwurf liegt als Text vor), HH 2024 vollständiger Plan (nur Kurzfassung 11,4 MB in Drive) | > Limit bzw. nicht vorhanden |

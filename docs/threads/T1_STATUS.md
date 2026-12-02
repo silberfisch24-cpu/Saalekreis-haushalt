@@ -25,6 +25,9 @@
     (Textfassung zum vorhandenen PDF)
   - **Nicht übernommen:** „Nachtrags HH 2026.pdf“ ist ein 2-seitiger Redebeitrag im Kreistag zum 1. NT 2026, kein Haushaltsdokument.
     Der NT 2026 (BV 973/2026) fehlt weiterhin.
+- Upload 3 (2 Dateien): HH-Plan 2020 (Teil I 98 S. + Teil II 598 S., vollständig) → `raw/text/2020_HH-Plan_Textfassung.txt`,
+  ⚠️ außerhalb Kernzeitraum, nur Kontext. Erneuter Upload „1. Nachtragshaushaltsplan 2020“ ist bytegleich (SHA-256) mit der
+  bereits übernommenen Textfassung → als Dublette verworfen.
 
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,

@@ -62,6 +62,7 @@ Christian lädt Dokumente daher selbst hoch. Textfassungen stehen in `raw/text/`
 | `raw/text/2026_BV871_HH-Plan_Teil-I_Textfassung.txt` | BV 871/2025 Anl 1 | 774 (vollständig, alle Seitenzahlen erkannt) | Text | ersetzt den Teilextrakt `2026_teil1.txt` (S. 1–80); Spalten teils zusammengezogen |
 | `raw/text/2025_Entwurf_HH-Plan_Textfassung.txt` | Entwurf HH 2025 (vor BV 724/2024) | 776 (vollständig, alle Seitenzahlen erkannt) | Text | **Entwurf**, nicht die beschlossene Fassung; beschlossener Teil I weiter offen |
 | `raw/text/2021_Entwurf_HH-Plan_Textfassung.txt` | Entwurf HH 2021 | 609 (vollständig, Seitenzahl 397 nicht erkannt) | Text | **Entwurf**; außerhalb Kernzeitraum 2024–2027, nur Kontext |
+| `raw/text/2020_HH-Plan_Textfassung.txt` | HH 2020 | Teil I 98 + Teil II 598 (vollständig, eine Seitenzahl 49 nicht erkannt) | Text | außerhalb Kernzeitraum, nur Kontext; ersetzt Teilextrakt `2020_plan.txt` (S. 1–80) |
 | `raw/text/2020_NT1_Haushaltsplan_Textfassung.txt` | 1. NT 2020 | 119 (vollständig; S. 2–4 ohne Seitenzahl) | Text | Textfassung zu `raw/pdf/2020_NT1_Haushaltsplan.pdf`; außerhalb Kernzeitraum, nur Kontext |
 
 Nicht übernommen: Upload „Nachtrags HH 2026.pdf“ (2 S.) ist **kein Nachtragshaushaltsplan**, sondern ein Redebeitrag im Kreistag zum 1. NT 2026 (politische Stellungnahme, keine Primärquelle). Der NT 2026 (BV 973/2026) bleibt offen.
@@ -76,7 +77,7 @@ Nicht übernommen: Upload „Nachtrags HH 2026.pdf“ (2 S.) ist **kein Nachtrag
 | BV_575_2023_1_Anl_1_HH_Plan_2024_Kurzfassung_Lesefassung.pdf | 1lLAxphWoUHtA_OgcQTeLxnO-2MeeUQ9o | 🟡 Text S. 1–80 |
 | 02 230213 Anl_1_HH_Plan_2023.pdf | 1lVfkBVni6vwRk70Tkz_6UXF0_EspXAfr | 🟡 Text S. 1–80 |
 | 2021-11-29 (1) Anl_1_HH_Plan_2022.pdf | 1IIotVO_zoRIfeHZ6GZax-AfTIrYn-wFF | 🟡 Text S. 1–80 |
-| Haushalt 2020.pdf | 1gTFY4BeK3bwfrgqI_ITtjyP3fdee9HOt | 🟡 Text S. 1–80 |
+| Haushalt 2020.pdf | 1gTFY4BeK3bwfrgqI_ITtjyP3fdee9HOt | 🟡 vollständige Textfassung (Upload): `raw/text/2020_HH-Plan_Textfassung.txt` |
 | 1. Nachtragshaushaltsplan 2020.pdf | 1UEYbYfwVYOuL70eBP5v7nix0Id4Wt0Vo | ✅ `raw/pdf/2020_NT1_Haushaltsplan.pdf` |
 | Haushalt 2021/2022/2023 (Zahlen).xlsx – eigene Auswertungen | 10MYXx…, 1NGWev…, 1RAuN2… | ✅ `raw/xlsx_eigene/` (nur Hinweis, keine Primärquelle) |
 | Haushaltsanalyse Saalekreis 2024–2026 (NotebookLM) | 1SdN6VFS5sQpsW5pC3Ux8sp5vaZv4Tw0MudcsnPbrhLg | ⚠️ nicht als Quelle verwenden (siehe 05) |

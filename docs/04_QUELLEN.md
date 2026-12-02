@@ -10,7 +10,7 @@ Basis: `https://ratsinfo.saalekreis.de/bi/` · Vorlage: `vo0050.asp?__kvonr=<id>
 | Datei | getfile-id | Größe | Status |
 |---|---|---|---|
 | Vorlage (Beschlussvorlage) | 81353 | 0,1 MB / 2 S. | 🟡 Text erfasst (Eckdaten) |
-| Anl 1 HH-Plan 2027 Teil I | 81366 | 14,5 MB | ⏳ |
+| Anl 1 HH-Plan 2027 Teil I | 81366 | 14,5 MB / 770 S. | 🟡 vollständige Textfassung (Upload Christian, kein PDF): `raw/text/2027_BV062_HH-Plan_Teil-I_Textfassung.txt`, siehe `raw/text/MANIFEST.csv` · PDF ⏳ |
 | Anl 1 HH-Plan 2027 Teil II WP | 81393 | 8,9 MB / 285 S. | ⏳ |
 | Anl 2 Änderungen HHP zum Entwurf 2027 | 81368 | 0,1 MB / 1 S. | ⏳ |
 | Anl 3 Abwägungsprozess Kreisumlage 2027 | 81422 | 0,4 MB / 21 S. | ⏳ |
@@ -51,6 +51,14 @@ Vollständige Liste mit SHA-256, Seitenzahl und Bytes: `raw/pdf/MANIFEST.csv`. B
 **Nicht übernehmbar über den Drive-Connector (> 10 MB):** HH-Plan 2026 Teil I (16,5 MB), HH-Plan 2025 Teil I (14,3 MB),
 HH 2024 Kurzfassung (11,4 MB), NT 2026 Lesefassung BV 973/2026 (10,6 MB, Drive-ID 1vJvC43Ikr26flAFojB1JUVK7A6D0oRh0),
 Teil II WP 2025 Teil 1–2 und 2024 Teil 1 und 3, BV 871/2025 Anl 3 Anh 3 (14,6 MB).
+
+### Uploads durch Christian (ab 02.12.2026)
+Ratsinfo bleibt aus der Cloud unerreichbar (Proxy lässt die Domain seit 02.12.2026 durch, der Server bricht aber den TLS-Handshake ab).
+Christian lädt Dokumente daher selbst hoch. Textfassungen stehen in `raw/text/` mit eigenem `MANIFEST.csv` (SHA-256, Bytes, Seiten, Hinweise).
+
+| Datei | Vorlage | Seiten | Form | Hinweis |
+|---|---|---|---|---|
+| `raw/text/2027_BV062_HH-Plan_Teil-I_Textfassung.txt` | BV 062/2026 Anl 1 | 770 (vollständig laut Inhaltsverzeichnis) | Text, Erzeuger unbekannt | Seitenzahlen stehen als eigene Zeile am Seitenende (Seite 715 nicht erkannt); Tabellenspalten teils zusammengezogen (z. B. „27.3000000“) → Zahlen vor Übernahme in die DB gegen das PDF prüfen; 1.164 Steuerzeichen U+0002 im Text |
 
 ## Google Drive (Bestand Christian)
 | Datei | Drive-ID | Status |

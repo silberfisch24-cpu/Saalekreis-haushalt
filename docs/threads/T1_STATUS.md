@@ -1,12 +1,22 @@
 # T1 – Status
 
-**Stand:** 02.12.2026 · Session 1 (Claude Code in der Cloud, Christians PC aus)
+**Stand:** 02.12.2026 · Session 2 (Cloud, neue Umgebung; Uploads durch Christian)
 
 ## Erledigt
 - Google Drive nach Haushaltsdokumenten durchsucht; alle Dateien ≤ 10 MB für HH 2024–2026 und NT 2025 übernommen (11 PDFs).
 - Bytegröße jeder Datei gegen Drive-Metadaten geprüft; SHA-256, Seitenzahl (pdfplumber), Drive-ID in `raw/pdf/MANIFEST.csv`.
 - `MANIFEST.csv` um die Spalten `seiten` und `bytes` erweitert (auch für die Bestandsdatei 2020).
 - `docs/04_QUELLEN.md`: Status der Vorlagen aktualisiert, Abschnitt „Ins Repo übernommen am 02.12.2026“ ergänzt.
+
+## Session 2 (02.12.2026, abends)
+- Ratsinfo erneut geprüft: Proxy lässt `ratsinfo.saalekreis.de` jetzt durch, der Server bricht aber den TLS-Handshake ab
+  (Connection reset). Vermutlich Sperre von Rechenzentrums-IPs. Domain-Freigabe allein reicht nicht.
+- Christian hat entschieden: Dokumente lädt er selbst hoch.
+- Upload 1: HH-Plan 2027 Teil I (BV 062/2026 Anl 1) als **Textfassung** (.txt, 1,7 MB), kein PDF.
+  Abgelegt als `raw/text/2027_BV062_HH-Plan_Teil-I_Textfassung.txt`, neu: `raw/text/MANIFEST.csv`.
+  Vollständigkeit: Inhaltsverzeichnis nennt S. 1–770; im Text stehen 769 von 770 Seitenzahlen, S. 715 fehlt nur als Zahl
+  (Inhalt zwischen 714 und 716 vorhanden, Teilergebnisplan Produkt 09-11171). Letzte Seite 770 (Zuwendungen an Fraktionen) vorhanden.
+  Einschränkung: Spalten in Tabellen teils zusammengezogen → Zahlen gegen PDF prüfen; PDF selbst weiter offen.
 
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,
@@ -16,7 +26,7 @@
 ## Nicht beschafft (offen)
 | Priorität | Dokument | Grund |
 |---|---|---|
-| 1 | BV 062/2026 HH 2027, alle 9 Dokumente | nicht in Drive; Ratsinfo aus der Cloud gesperrt (Proxy 403, Abruf über Web-Fetch ebenfalls gescheitert) |
+| 1 | BV 062/2026 HH 2027: Teil I als PDF, Teil II WP, Vorlage, Anl 2, Anl 3 + Anh 1–3 | Teil I liegt als Textfassung vor; Rest nicht in Drive, Ratsinfo aus der Cloud nicht erreichbar (TLS-Abbruch) → Upload durch Christian |
 | 2 | Entwurf HH 2027 | nicht in Drive; Ratsinfo nötig |
 | 3 | 1. NT 2026 – BV 973/2026 Lesefassung | in Drive, aber 10,6 MB > 10-MB-Limit des Connectors; Vorlage selbst nicht in Drive |
 | 4 | HH 2026 Teil I (BV 871/2025) | in Drive, 16,5 MB > Limit |

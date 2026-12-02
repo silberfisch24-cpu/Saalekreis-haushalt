@@ -22,20 +22,41 @@ Basis: `https://ratsinfo.saalekreis.de/bi/` · Vorlage: `vo0050.asp?__kvonr=<id>
 ### Weitere bekannte Vorlagen
 | Vorlage | Inhalt | Kreistag | Dokument-IDs | Status |
 |---|---|---|---|---|
-| BV 833/2025 | 1. Nachtragshaushalt 2025 | 10.09.2025 | Vorlage 68910; NTHHPlan Lesefassung 68929; Korrektur Vorbericht/Rücklagen 69995 | ⏳ |
-| (n. n.) | 1. Nachtragshaushalt 2026 | 30.06.2026 | – | ⏳ Vorlage suchen |
-| BV 871/2025 | Haushalt 2026 | Dez. 2025 | – | 🟡 Drive |
-| BV 724/2024 | Haushalt 2025 | 11.12.2024 | – | 🟡 Drive |
-| BV 575/2023/1 | Haushalt 2024 | 06.12.2023 | – | 🟡 Drive (Kurzfassung) |
-| (n. n.) | Jahresabschlüsse 2023, 2024, 2025 | – | – | ⏳ suchen |
+| BV 833/2025 | 1. Nachtragshaushalt 2025 | 10.09.2025 | Vorlage 68910; NTHHPlan Lesefassung 68929; Korrektur Vorbericht/Rücklagen 69995 | ✅ Lesefassung + Korrektur (aus Drive) · ⏳ Vorlage |
+| BV 973/2026 | 1. Nachtragshaushalt 2026 | 30.06.2026 | – | 🟡 NTHHPlan Lesefassung in Drive (10,6 MB, über Connector-Limit) |
+| BV 871/2025 | Haushalt 2026 | Dez. 2025 | – | ✅ Vorlage, Teil II WP, Anl 2, Anl 3, Anh 1–2 · 🟡 Teil I (16,5 MB) und Anh 3 nur Drive |
+| BV 724/2024 | Haushalt 2025 | 11.12.2024 | – | ✅ Teil II WP Teil 3–4 · 🟡 Teil I (14,3 MB) und Teil II WP Teil 1–2 nur Drive |
+| BV 575/2023/1 | Haushalt 2024 | 06.12.2023 | – | ✅ Teil II WP Teil 2 · 🟡 Kurzfassung (11,4 MB), Teil II WP Teil 1 und 3 nur Drive; vollständiger Teil I ⏳ |
+| (n. n.) | Jahresabschlüsse 2023, 2024, 2025 | – | – | ⏳ suchen (nicht in Drive; dortige „Feststellung Jahresabschluss 2024/2025“ betreffen die KES GmbH) |
 | BV 014/2026 | Wirtschaftsplan 2027 EfA (Jobcenter) | 09.12.2026 | – | ⏳ optional |
 | BV 048/2026 | Beteiligungsbericht 2025 | 09.12.2026 | – | ⏳ optional |
+
+### Ins Repo übernommen am 02.12.2026 (T1, aus Google Drive)
+Vollständige Liste mit SHA-256, Seitenzahl und Bytes: `raw/pdf/MANIFEST.csv`. Bytegröße jeweils gegen Drive-Metadaten geprüft.
+
+| Datei in `raw/pdf/` | Vorlage | Seiten | Drive-ID |
+|---|---|---|---|
+| 2025_NT1_HH-Plan_Lesefassung.pdf | BV 833/2025 | 61 | 1y-be-7rOZjv1I9eCtLdcgaenn4gSd4q_ |
+| 2025_NT1_Korrektur-Vorbericht-Ruecklagen.pdf | BV 833/2025 | 2 | 1FcSE0CqgQvviWTjD4JYHxPJ-nhGCeNcq |
+| 2026_Beschluss_Vorlage.pdf | BV 871/2025 | 2 | 1wDPYZGsIfgReO2E5kMuTsxqFNKbkjZAO |
+| 2026_Beschluss_HH-Plan_Teil-II-WP.pdf | BV 871/2025 | 233 | 1yn-BhHjbTbo5fiHtdBOmgP5DpmR1jJfB |
+| 2026_Beschluss_Anl2_Aenderungen-zum-Entwurf.pdf | BV 871/2025 | 1 | 1uvnsWrclxIC8kDKrXjOm27NpbNMnyPHB |
+| 2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf | BV 871/2025 | 18 | 14Fve68TVul5l3Ob3Snfys8MPlQpIP8Kr |
+| 2026_Beschluss_Anl3-Anh1_HH-Daten-Gemeinden-Hebesaetze-KU.pdf | BV 871/2025 | 7 | 10puW8ErzN3b32a3UJWtU17-y60FmEn2U |
+| 2026_Beschluss_Anl3-Anh2_Saldo-lfd-Verwaltungstaetigkeit.pdf | BV 871/2025 | 1 | 1dpcqWEZQpkz0VrSEdj2EsLekn00AFlBR |
+| 2025_Beschluss_HH-Plan_Teil-II-WP_Teil-3.pdf | BV 724/2024 | 25 | 17XBUAhympQ_lquGj1wvN5lh5Syvv1Qio |
+| 2025_Beschluss_HH-Plan_Teil-II-WP_Teil-4.pdf | BV 724/2024 | 113 | 1fmZdvKKpvVNLuW-qCc2cuGHwMmFl2u0O |
+| 2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf | BV 575/2023/1 | 71 | 14eckdEJ0cf5vB1KXwguM94TqSQ_QDFEn |
+
+**Nicht übernehmbar über den Drive-Connector (> 10 MB):** HH-Plan 2026 Teil I (16,5 MB), HH-Plan 2025 Teil I (14,3 MB),
+HH 2024 Kurzfassung (11,4 MB), NT 2026 Lesefassung BV 973/2026 (10,6 MB, Drive-ID 1vJvC43Ikr26flAFojB1JUVK7A6D0oRh0),
+Teil II WP 2025 Teil 1–2 und 2024 Teil 1 und 3, BV 871/2025 Anl 3 Anh 3 (14,6 MB).
 
 ## Google Drive (Bestand Christian)
 | Datei | Drive-ID | Status |
 |---|---|---|
 | BV_871_2025_Anl_1_HH_Plan_2026_Teil_I.pdf (16,5 MB) | 1pEiF5EGU-5xIJ_AEBWPDmNoH8E9a3vxH | 🟡 Text S. 1–80 (`raw/text/2026_teil1.txt`) |
-| BV_871_2025_Anl_1_HH_Plan_2026_Teil_II_WP.pdf | 1yn-BhHjbTbo5fiHtdBOmgP5DpmR1jJfB | – |
+| BV_871_2025_Anl_1_HH_Plan_2026_Teil_II_WP.pdf | 1yn-BhHjbTbo5fiHtdBOmgP5DpmR1jJfB | ✅ `raw/pdf/2026_Beschluss_HH-Plan_Teil-II-WP.pdf` |
 | BV_724_2024_Anl_1_HH_Plan_2025.pdf (14,3 MB) | 1K2DrgahN89aPlAZkFSZlfQFVTPi_dwUm | 🟡 Text S. 1–80 |
 | BV_724_2024_Anl_1_HH_Plan_2025_Teil_II_WP_Teil_1–4 | 1mObwl…, 1SHPZ8…, 17XBUA…, 1fmZdv… | – |
 | BV_575_2023_1_Anl_1_HH_Plan_2024_Kurzfassung_Lesefassung.pdf | 1lLAxphWoUHtA_OgcQTeLxnO-2MeeUQ9o | 🟡 Text S. 1–80 |

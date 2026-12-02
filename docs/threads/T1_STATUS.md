@@ -1,8 +1,41 @@
 # T1 – Status
 
-**Stand:** –
+**Stand:** 02.12.2026 · Session 1 (Claude Code in der Cloud, Christians PC aus)
+
 ## Erledigt
+- Google Drive nach Haushaltsdokumenten durchsucht; alle Dateien ≤ 10 MB für HH 2024–2026 und NT 2025 übernommen (11 PDFs).
+- Bytegröße jeder Datei gegen Drive-Metadaten geprüft; SHA-256, Seitenzahl (pdfplumber), Drive-ID in `raw/pdf/MANIFEST.csv`.
+- `MANIFEST.csv` um die Spalten `seiten` und `bytes` erweitert (auch für die Bestandsdatei 2020).
+- `docs/04_QUELLEN.md`: Status der Vorlagen aktualisiert, Abschnitt „Ins Repo übernommen am 02.12.2026“ ergänzt.
+
 ## Ergebnisse (Dateien)
+- `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,
+  2026_Beschluss_HH-Plan_Teil-II-WP, 2026_Beschluss_Anl2/Anl3/Anl3-Anh1/Anl3-Anh2, 2025_Beschluss_HH-Plan_Teil-II-WP_Teil-3/-4,
+  2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.
+
+## Nicht beschafft (offen)
+| Priorität | Dokument | Grund |
+|---|---|---|
+| 1 | BV 062/2026 HH 2027, alle 9 Dokumente | nicht in Drive; Ratsinfo aus der Cloud gesperrt (Proxy 403, Abruf über Web-Fetch ebenfalls gescheitert) |
+| 2 | Entwurf HH 2027 | nicht in Drive; Ratsinfo nötig |
+| 3 | 1. NT 2026 – BV 973/2026 Lesefassung | in Drive, aber 10,6 MB > 10-MB-Limit des Connectors; Vorlage selbst nicht in Drive |
+| 4 | HH 2026 Teil I (BV 871/2025) | in Drive, 16,5 MB > Limit |
+| 5 | BV 833/2025 Vorlage (68910) | nicht in Drive |
+| 6 | HH 2025 Teil I (14,3 MB), HH 2024 vollständiger Plan (nur Kurzfassung 11,4 MB in Drive) | > Limit bzw. nicht vorhanden |
+| 7 | Jahresabschlüsse 2023–2025 Landkreis | nicht in Drive |
+| 8 | Beteiligungsbericht 2025, Wirtschaftsplan 2027 EfA | optional, nicht gesucht |
+
 ## Befunde (→ T0)
+- **P-06 klärbar:** 1. Nachtragshaushalt 2026 hat die Vorlage-Nr. **BV 973/2026** (Dateiname in Drive).
+- Die Drive-Dateien „Feststellung Jahresabschluss 2024/2025“ sind Aufsichtsratsbeschlüsse der Kreisentwicklungsgesellschaft
+  Saalekreis mbH, **keine** Jahresabschlüsse des Landkreises.
+- Teil II „WP“ enthält die Wirtschaftspläne; 2024 und 2025 nur teilweise im Repo (siehe oben).
+
 ## Nächster Schritt
+- Restliche Dokumente über einen der Wege beschaffen:
+  a) T1 lokal auf Christians PC (Ratsinfo + Drive ohne Größenlimit), oder
+  b) Cloud-Umgebung mit erlaubter Domain `ratsinfo.saalekreis.de`, oder
+  c) große Drive-Dateien von Christian direkt per GitHub-Weboberfläche hochladen (Limit dort 25 MB je Datei).
+
 ## Anfragen an andere Threads
+- T0: P-06 mit BV 973/2026 aktualisieren; Phasenplan Phase 1 auf „teilweise“ setzen.

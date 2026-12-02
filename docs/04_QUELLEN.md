@@ -24,7 +24,7 @@ Basis: `https://ratsinfo.saalekreis.de/bi/` · Vorlage: `vo0050.asp?__kvonr=<id>
 |---|---|---|---|---|
 | BV 833/2025 | 1. Nachtragshaushalt 2025 | 10.09.2025 | Vorlage 68910; NTHHPlan Lesefassung 68929; Korrektur Vorbericht/Rücklagen 69995 | ✅ Lesefassung + Korrektur (aus Drive) · ⏳ Vorlage |
 | BV 973/2026 | 1. Nachtragshaushalt 2026 | 30.06.2026 | – | 🟡 NTHHPlan Lesefassung in Drive (10,6 MB, über Connector-Limit) |
-| BV 871/2025 | Haushalt 2026 | Dez. 2025 | – | ✅ Vorlage, Teil II WP, Anl 2, Anl 3, Anh 1–2 · 🟡 Teil I (16,5 MB) und Anh 3 nur Drive |
+| BV 871/2025 | Haushalt 2026 | Dez. 2025 | – | ✅ Vorlage, Teil II WP, Anl 2, Anl 3, Anh 1–2 · 🟡 Teil I als vollständige Textfassung (Upload), PDF und Anh 3 nur Drive |
 | BV 724/2024 | Haushalt 2025 | 11.12.2024 | – | ✅ Teil II WP Teil 3–4 · 🟡 Teil I (14,3 MB) und Teil II WP Teil 1–2 nur Drive |
 | BV 575/2023/1 | Haushalt 2024 | 06.12.2023 | – | ✅ Teil II WP Teil 2 · 🟡 Kurzfassung (11,4 MB), Teil II WP Teil 1 und 3 nur Drive; vollständiger Teil I ⏳ |
 | (n. n.) | Jahresabschlüsse 2023, 2024, 2025 | – | – | ⏳ suchen (nicht in Drive; dortige „Feststellung Jahresabschluss 2024/2025“ betreffen die KES GmbH) |
@@ -59,11 +59,17 @@ Christian lädt Dokumente daher selbst hoch. Textfassungen stehen in `raw/text/`
 | Datei | Vorlage | Seiten | Form | Hinweis |
 |---|---|---|---|---|
 | `raw/text/2027_BV062_HH-Plan_Teil-I_Textfassung.txt` | BV 062/2026 Anl 1 | 770 (vollständig laut Inhaltsverzeichnis) | Text, Erzeuger unbekannt | Seitenzahlen stehen als eigene Zeile am Seitenende (Seite 715 nicht erkannt); Tabellenspalten teils zusammengezogen (z. B. „27.3000000“) → Zahlen vor Übernahme in die DB gegen das PDF prüfen; 1.164 Steuerzeichen U+0002 im Text |
+| `raw/text/2026_BV871_HH-Plan_Teil-I_Textfassung.txt` | BV 871/2025 Anl 1 | 774 (vollständig, alle Seitenzahlen erkannt) | Text | ersetzt den Teilextrakt `2026_teil1.txt` (S. 1–80); Spalten teils zusammengezogen |
+| `raw/text/2025_Entwurf_HH-Plan_Textfassung.txt` | Entwurf HH 2025 (vor BV 724/2024) | 776 (vollständig, alle Seitenzahlen erkannt) | Text | **Entwurf**, nicht die beschlossene Fassung; beschlossener Teil I weiter offen |
+| `raw/text/2021_Entwurf_HH-Plan_Textfassung.txt` | Entwurf HH 2021 | 609 (vollständig, Seitenzahl 397 nicht erkannt) | Text | **Entwurf**; außerhalb Kernzeitraum 2024–2027, nur Kontext |
+| `raw/text/2020_NT1_Haushaltsplan_Textfassung.txt` | 1. NT 2020 | 119 (vollständig; S. 2–4 ohne Seitenzahl) | Text | Textfassung zu `raw/pdf/2020_NT1_Haushaltsplan.pdf`; außerhalb Kernzeitraum, nur Kontext |
+
+Nicht übernommen: Upload „Nachtrags HH 2026.pdf“ (2 S.) ist **kein Nachtragshaushaltsplan**, sondern ein Redebeitrag im Kreistag zum 1. NT 2026 (politische Stellungnahme, keine Primärquelle). Der NT 2026 (BV 973/2026) bleibt offen.
 
 ## Google Drive (Bestand Christian)
 | Datei | Drive-ID | Status |
 |---|---|---|
-| BV_871_2025_Anl_1_HH_Plan_2026_Teil_I.pdf (16,5 MB) | 1pEiF5EGU-5xIJ_AEBWPDmNoH8E9a3vxH | 🟡 Text S. 1–80 (`raw/text/2026_teil1.txt`) |
+| BV_871_2025_Anl_1_HH_Plan_2026_Teil_I.pdf (16,5 MB) | 1pEiF5EGU-5xIJ_AEBWPDmNoH8E9a3vxH | 🟡 vollständige Textfassung (Upload): `raw/text/2026_BV871_HH-Plan_Teil-I_Textfassung.txt` · PDF ⏳ |
 | BV_871_2025_Anl_1_HH_Plan_2026_Teil_II_WP.pdf | 1yn-BhHjbTbo5fiHtdBOmgP5DpmR1jJfB | ✅ `raw/pdf/2026_Beschluss_HH-Plan_Teil-II-WP.pdf` |
 | BV_724_2024_Anl_1_HH_Plan_2025.pdf (14,3 MB) | 1K2DrgahN89aPlAZkFSZlfQFVTPi_dwUm | 🟡 Text S. 1–80 |
 | BV_724_2024_Anl_1_HH_Plan_2025_Teil_II_WP_Teil_1–4 | 1mObwl…, 1SHPZ8…, 17XBUA…, 1fmZdv… | – |

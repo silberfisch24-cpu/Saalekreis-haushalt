@@ -17,6 +17,14 @@
   Vollständigkeit: Inhaltsverzeichnis nennt S. 1–770; im Text stehen 769 von 770 Seitenzahlen, S. 715 fehlt nur als Zahl
   (Inhalt zwischen 714 und 716 vorhanden, Teilergebnisplan Produkt 09-11171). Letzte Seite 770 (Zuwendungen an Fraktionen) vorhanden.
   Einschränkung: Spalten in Tabellen teils zusammengezogen → Zahlen gegen PDF prüfen; PDF selbst weiter offen.
+- Upload 2 (5 Dateien), Prüfung über Inhaltsverzeichnis und Seitenzahl-Zeilen:
+  - HH-Plan 2026 Teil I (BV 871/2025 Anl 1), Textfassung, 774 S. vollständig → `raw/text/2026_BV871_HH-Plan_Teil-I_Textfassung.txt`
+  - Entwurf HH-Plan 2025, Textfassung, 776 S. vollständig → `raw/text/2025_Entwurf_HH-Plan_Textfassung.txt` (**Entwurf**, nicht Beschlussfassung)
+  - ⚠️ **Außerhalb Kernzeitraum 2024–2027 (nur Kontext):** Entwurf HH-Plan 2021 (609 S., nur Seitenzahl 397 nicht erkannt) →
+    `raw/text/2021_Entwurf_HH-Plan_Textfassung.txt`; 1. NT 2020 (119 S.) → `raw/text/2020_NT1_Haushaltsplan_Textfassung.txt`
+    (Textfassung zum vorhandenen PDF)
+  - **Nicht übernommen:** „Nachtrags HH 2026.pdf“ ist ein 2-seitiger Redebeitrag im Kreistag zum 1. NT 2026, kein Haushaltsdokument.
+    Der NT 2026 (BV 973/2026) fehlt weiterhin.
 
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,
@@ -28,10 +36,10 @@
 |---|---|---|
 | 1 | BV 062/2026 HH 2027: Teil I als PDF, Teil II WP, Vorlage, Anl 2, Anl 3 + Anh 1–3 | Teil I liegt als Textfassung vor; Rest nicht in Drive, Ratsinfo aus der Cloud nicht erreichbar (TLS-Abbruch) → Upload durch Christian |
 | 2 | Entwurf HH 2027 | nicht in Drive; Ratsinfo nötig |
-| 3 | 1. NT 2026 – BV 973/2026 Lesefassung | in Drive, aber 10,6 MB > 10-MB-Limit des Connectors; Vorlage selbst nicht in Drive |
-| 4 | HH 2026 Teil I (BV 871/2025) | in Drive, 16,5 MB > Limit |
+| 3 | 1. NT 2026 – BV 973/2026 Lesefassung | in Drive, aber 10,6 MB > 10-MB-Limit des Connectors; Upload „Nachtrags HH 2026.pdf“ war nur ein Redebeitrag |
+| 4 | HH 2026 Teil I (BV 871/2025) als PDF | vollständige Textfassung liegt vor; PDF für Zahlenprüfung offen |
 | 5 | BV 833/2025 Vorlage (68910) | nicht in Drive |
-| 6 | HH 2025 Teil I (14,3 MB), HH 2024 vollständiger Plan (nur Kurzfassung 11,4 MB in Drive) | > Limit bzw. nicht vorhanden |
+| 6 | HH 2025 Teil I beschlossene Fassung (14,3 MB; Entwurf liegt als Text vor), HH 2024 vollständiger Plan (nur Kurzfassung 11,4 MB in Drive) | > Limit bzw. nicht vorhanden |
 | 7 | Jahresabschlüsse 2023–2025 Landkreis | nicht in Drive |
 | 8 | Beteiligungsbericht 2025, Wirtschaftsplan 2027 EfA | optional, nicht gesucht |
 

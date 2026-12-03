@@ -56,6 +56,11 @@ werden können; `sicherheit` (hoch/mittel/niedrig) für die Belastbarkeit der Ei
 Spielraum und Deckungsmittel – erkennbar an `in_summe_gestaltbar = nein`. Filtert man nicht nach `in_summe_gestaltbar`, ist der ganze
 Haushalt mit Kennzeichnung sichtbar (E-012).
 
+**`data/aufgabenart.csv` (für den Haushaltsatlas, T2):** je Produkt `block`, `kennzeichnung`, `in_summe_gestaltbar` (ja/nein);
+dazu 23 Zeilen `ebene = massnahme` für die freiwilligen Einzelzuschüsse aus Anl. 1 in Pflichtprodukten, mit
+`anlage_zeile_id` für den Betrag und `in_summe_gestaltbar = zusaetzlich` (werden neben der Summe „gestaltbar“ ausgewiesen,
+weil ihr Betrag schon im Pflichtprodukt steckt). Schlüssel: `<produkt>.<maßnahme>` oder `<produkt>.Anl1#<zeile_id>`.
+
 ## 4. Sortier- und Filterkriterien (je Zeile)
 Teilhaushalt · Amt (Berechtigungsbudget, Mehrfachzuordnung möglich) · Produktbereich · Produkt · Kontenart
 (Personal, Sachaufwand, Transfer/Zuschüsse mit Unterart, Abschreibungen, Zinsen, Interne Leistungen, Ertrag) ·

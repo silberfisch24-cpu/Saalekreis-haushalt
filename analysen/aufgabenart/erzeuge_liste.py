@@ -309,16 +309,23 @@ def main():
         au.append({'ebene': 'produkt', 'schluessel': p, 'gueltig_ab': PLANJAHR, 'kategorie': e['kategorie'],
                    'rechtsgrundlage': e['rechtsgrundlage'], 'begruendung': e['begruendung'],
                    'quelle': f"Einstufung T5; Verwaltungsangabe {pr['dokument_id']} S. {pr['seite_von']}",
-                   'spielraum': e['spielraum'], 'querschnitt': e['querschnitt'], 'sicherheit': e['sicherheit']})
+                   'spielraum': e['spielraum'], 'querschnitt': e['querschnitt'], 'sicherheit': e['sicherheit'],
+                   'block': kennzeichnung(e['spielraum'], e['querschnitt'])[1],
+                   'kennzeichnung': kennzeichnung(e['spielraum'], e['querschnitt'])[0],
+                   'in_summe_gestaltbar': 'ja' if e['spielraum'] in GELISTET else 'nein', 'anlage_zeile_id': ''})
     for t in teil:
-        if t['in_summe_gestaltbar'] == 'nein' and t['massnahme_nr']:
-            au.append({'ebene': 'massnahme', 'schluessel': f"{t['produkt_nr']}.{t['massnahme_nr']}",
+        if t['in_summe_gestaltbar'] == 'nein' and t.get('produkt_nr'):
+            sl = f"{t['produkt_nr']}.{t['massnahme_nr']}" if t['massnahme_nr'] else f"{t['produkt_nr']}.Anl1#{t['zeile_id']}"
+            au.append({'ebene': 'massnahme', 'schluessel': sl, 'anlage_zeile_id': t['zeile_id'],
+                       'block': 'A Fachaufgaben', 'kennzeichnung': 'freiwillig (Einzelzuschuss in Pflichtprodukt)',
+                       'in_summe_gestaltbar': 'zusaetzlich',
                        'gueltig_ab': PLANJAHR, 'kategorie': 'freiwillig', 'rechtsgrundlage': 'keine Rechtspflicht erkennbar',
                        'begruendung': t['teil_begruendung'] + f" ({t['bezeichnung']})",
                        'quelle': f"{t['dokument_id']} S. {t['seite']}", 'spielraum': 'freiwillig',
                        'querschnitt': '0', 'sicherheit': 'hoch'})
     schreibe_csv(a.data, ['ebene', 'schluessel', 'gueltig_ab', 'kategorie', 'rechtsgrundlage', 'begruendung',
-                          'quelle', 'spielraum', 'querschnitt', 'sicherheit'], au, delim=',')
+                          'quelle', 'spielraum', 'querschnitt', 'sicherheit', 'block', 'kennzeichnung',
+                          'in_summe_gestaltbar', 'anlage_zeile_id'], au, delim=',')
 
     # --- Übersicht ----------------------------------------------------------------------------
     def summe(zeilen, feld, filt):

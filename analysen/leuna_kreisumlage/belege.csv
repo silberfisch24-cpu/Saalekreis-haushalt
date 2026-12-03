@@ -105,3 +105,14 @@ B103,Kreisumlage Wettin-Löbejün (Planung Kreis),2027,5038273,EUR,HH2027_ANL3,3
 B104,Kreisumlage Wettin-Löbejün (Plan lt. Stadt Wettin-Löbejün),2027,5000000,EUR,EXT_WETTINLOEBEJUEN_HHPLAN_2026,154,Fakt,Teilergebnisplan 611100 Konto 53720000
 B105,Kreisumlage Wettin-Löbejün (Plan lt. Stadt Wettin-Löbejün),2028,5000000,EUR,EXT_WETTINLOEBEJUEN_HHPLAN_2026,154,Fakt,Teilergebnisplan 611100 Konto 53720000
 B106,Kreisumlage Wettin-Löbejün (Plan lt. Stadt Wettin-Löbejün),2029,5000000,EUR,EXT_WETTINLOEBEJUEN_HHPLAN_2026,154,Fakt,Teilergebnisplan 611100 Konto 53720000; 2030 nicht geplant
+B107,Kreisumlage Querfurt (Planung Kreis),2027,4392218,EUR,HH2027_ANL3,3,Fakt,Tabelle je Gemeinde
+B108,Kreisumlage Querfurt (Plan lt. Stadt Querfurt),2027,4100000,EUR,EXT_QUERFURT_NT2026,106,Fakt,Teilergebnisplan 611100 Konto 537210
+B109,Kreisumlage Querfurt (Plan lt. Stadt Querfurt),2028,4000000,EUR,EXT_QUERFURT_NT2026,106,Fakt,Teilergebnisplan 611100 Konto 537210
+B110,Kreisumlage Querfurt (Plan lt. Stadt Querfurt),2029,4000000,EUR,EXT_QUERFURT_NT2026,106,Fakt,Teilergebnisplan 611100 Konto 537210; 2030 nicht geplant
+B111,Kreisumlage Braunsbedra (Planung Kreis),2027,4236702,EUR,HH2027_ANL3,3,Fakt,Tabelle je Gemeinde
+B112,Kreisumlage Braunsbedra (Plan lt. Stadt Braunsbedra),2027,4268300,EUR,EXT_BRAUNSBEDRA_NT2026,42,Fakt,Ergebnisplan Konto 537200
+B113,Kreisumlage Braunsbedra (Plan lt. Stadt Braunsbedra),2028,4397500,EUR,EXT_BRAUNSBEDRA_NT2026,42,Fakt,Ergebnisplan Konto 537200
+B114,Kreisumlage Braunsbedra (Plan lt. Stadt Braunsbedra),2029,4472300,EUR,EXT_BRAUNSBEDRA_NT2026,42,Fakt,Ergebnisplan Konto 537200; 2030 nicht geplant
+B115,"Kreisumlage Teutschenthal, Salzatal, Petersberg, VG Weida-Land (6 Gemeinden) (Planung Kreis, Summe)",2027,21046045,EUR,HH2027_ANL3,3,Rechnung,6.812.165 + 4.972.253 + 4.731.131 + 506.119 + 1.683.031 + 283.775 + 1.004.603 + 473.416 + 579.552 EUR
+B116,"Kreisumlage Kabelsketal, Mücheln (Planung Kreis, Summe)",2027,10288214,EUR,HH2027_ANL3,3,Rechnung,6.893.919 + 3.394.295 EUR
+B117,Kreisumlage Bad Lauchstädt (Planung Kreis),2027,4334001,EUR,HH2027_ANL3,3,Fakt,Tabelle je Gemeinde

@@ -75,6 +75,11 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
   B99–B106, Q13–Q14. Jetzt 6 Gemeinden = 64 % der Kreisumlage 2027: 2027 +3,1 Mio. ggü. Kreis; 2028 −28,4 Mio. ggü.
   eigenem Ansatz 2027; übrige 14 Gemeinden müssten 2028 +40 % zahlen. Belegseiten in /mnt/project-files/t7/belege/.
 
+- Abschluss Suche (alle 20 Gemeinden): Querfurt (1. NT 2026, S. 106) und Braunsbedra (NT 2026, S. 41–42) gefunden, B107–B117,
+  Q15–Q16. 8 Gemeinden = 71 % der KU 2027; übrige 12 müssten 2028 +50 % zahlen. Nicht veröffentlicht: Teutschenthal,
+  Salzatal, Petersberg, VG Weida-Land (6). Nicht auswertbar (Download blockiert): Kabelsketal, Mücheln. Nicht gefunden:
+  Bad Lauchstädt.
+
 ## Nächster Schritt
-- FC-6 mit den übrigen Gemeinden fortschreiben (Reihenfolge nach Größe); danach Atlas-Hinweis an T2.
+- Antwort der Kämmerei abwarten (Aufteilung 2028–2030 je Gemeinde); danach Atlas-Hinweis an T2.
 - Nach Klärung P-T7-02 (Kämmerei) Variante A/B festlegen.

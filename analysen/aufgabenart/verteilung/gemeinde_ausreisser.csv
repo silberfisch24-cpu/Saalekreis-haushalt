@@ -1,0 +1,23 @@
+planjahr;ebene;richtung;kategorie;gemeinde;posten;haushaltsjahr;wertart;betrag_eur;median_eur;abweichung_proz;regel
+2027;Gemeinde und Kategorie;am_standort;mischnutzung;Querfurt;;2025;Ergebnis;719271.12;267850.0;169;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;am_standort;mischnutzung;Querfurt;;2026;Ansatz;848100.0;267850.0;217;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;am_standort;mischnutzung;Landsberg;;2026;Ansatz;535300.0;303200.0;77;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;am_standort;invest_eigenanteil;Querfurt;;2029;Finanzplanung;181900.0;471700.0;-61;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;am_standort;invest_eigenanteil;Querfurt;;2030;Finanzplanung;4000.0;471700.0;-99;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;an_gemeinde;invest_zuweisung;nicht aufgeteilt;;2025;Ergebnis;2993618.08;1027500.0;191;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;an_gemeinde;invest_zuweisung;nicht aufgeteilt;;2026;Ansatz;1817000.0;1027500.0;77;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;freiwillig_standort;Querfurt;25212 Burg Querfurt;2030;Finanzplanung;2905600.0;1759400.0;65;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Merseburg;42411 Merseburger Rischmühlen-Halle;2025;Ergebnis;648545.04;382150.0;70;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Querfurt;42412 Mehrzweckhalle Querfurt;2025;Ergebnis;719271.12;267850.0;169;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Querfurt;42412 Mehrzweckhalle Querfurt;2026;Ansatz;848100.0;267850.0;217;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Merseburg;42413 Turnhalle Dürerstraße Merseburg;2026;Ansatz;267600.0;159100.0;68;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Wettin-Löbejün;42414 Sporthalle Wettin;2027;Ansatz;622600.0;329150.0;89;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Landsberg;42415 Sporthalle Landsberg;2026;Ansatz;535300.0;303200.0;77;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;invest_eigenanteil;Querfurt;25212 Burg Querfurt: Investitionen, Auszahlungen minus Einzahlungen;2029;Finanzplanung;177900.0;497100.0;-64;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;freiwillig_kreisweit;kreisweit;57511 Tourismus;2025;Ergebnis;244749.74;582550.0;-58;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;von_gemeinde;erstattung_von_gemeinde;nicht aufgeteilt;36111 448203 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Erstattung von Gemeinden - Gastkinder § 12c KiFöG;2025;Ergebnis;36084.6;150000.0;-76;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;von_gemeinde;erstattung_von_gemeinde;nicht aufgeteilt;36331 448204 Hilfen zur Erziehung: Erstattung von Gemeinden/Gemeindeverbänden;2025;Ergebnis;548496.1;228000.0;141;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;an_gemeinde;invest_zuweisung;nicht aufgeteilt;36111 531204 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Zuweisungen an Gemeinden und Gemeindeverbände - Investive Maßnahmen Kita;2025;Ergebnis;2769789.02;963500.0;187;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;an_gemeinde;invest_zuweisung;nicht aufgeteilt;54711 531210 ÖPNV: Zuweisungen an Gemeinden für Investitionen im ÖPNV;2025;Ergebnis;223829.06;517500.0;-57;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;an_gemeinde;erstattung;nicht aufgeteilt;12711 545200 Rettungsdienst: Erstattungen an Gemeinden/ Gemeindeverbände;2025;Ergebnis;124704.01;600000.0;-79;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;an_gemeinde;erstattung;nicht aufgeteilt;12711 545200 Rettungsdienst: Erstattungen an Gemeinden/ Gemeindeverbände;2026;Ansatz;100000.0;600000.0;-83;|Wert − Median| > 100.000 EUR und > 50 % des Medians

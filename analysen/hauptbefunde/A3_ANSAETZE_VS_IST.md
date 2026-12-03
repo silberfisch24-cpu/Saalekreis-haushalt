@@ -1,12 +1,12 @@
 # A3 – Ansätze 2026/2027 gegenüber dem Ist 2025
 
-> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
+> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vorjahre (E-007, Nachtschicht 03.12.2026): Vergleichsspalten aus HH 2025 (`HH2025_T1`, Beschluss) und HH 2026 (`HH2026_T1`, Beschluss), Jahresabschlüsse 2023/2024 (`REG_2023_JA_…`, `REG_2024_JA_…`).
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); andere Dokumente mit Kennung. **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 · **[KI]** = Einschätzung der KI, keine Feststellung und keine politische Bewertung. Rechtsnormen nach `docs/06_RECHTSGRUNDLAGEN.md` (Abschnitt in Klammern).
 
 ## Kernaussage
 
-Der Kreis schließt **besser ab, als er plant**: 2025 lag das Ist +17,2 Mio. EUR über dem Nachtragsplan (S. 19), für 2026 erwartet die Verwaltung rund 10 Mio. EUR Verbesserung (S. 92). Zugleich setzen die Ansätze 2026 und 2027 bei **26 Produkten** deutlich mehr Zuschuss an als 2025 tatsächlich gebraucht wurde, zusammen **41,7 Mio. EUR** (Ansatz 2027 gegenüber Ist 2025) [R]. Ein Teil davon ist erklärbar (Fallzahlen, Tarife, Einmalmaßnahmen 2027). Wie viel Puffer im Defizit 2027 steckt, lässt sich erst mit dem Plan-Ist-Vergleich der Vorjahre belegen (E-007).
+Der Kreis schließt **besser ab, als er plant**: 2025 lag das Ist +17,2 Mio. EUR über dem Nachtragsplan (S. 19), für 2026 erwartet die Verwaltung rund 10 Mio. EUR Verbesserung (S. 92). Zugleich setzen die Ansätze 2026 und 2027 bei **26 Produkten** deutlich mehr Zuschuss an als 2025 tatsächlich gebraucht wurde, zusammen **41,7 Mio. EUR** (Ansatz 2027 gegenüber Ist 2025) [R]. Ein Teil davon ist erklärbar (Fallzahlen, Tarife, Einmalmaßnahmen 2027). **Der Plan-Ist-Vergleich je Produkt zeigt dasselbe Muster schon in den Vorjahren:** 2024 schlossen 45 Produkte relevant besser ab als geplant (zusammen +15,4 Mio. EUR), nur 27 schlechter; 2025 waren es 52 besser (+22,5 Mio. EUR) und 25 schlechter [R]. Von den 26 Produkten mit hohem Ansatz 2027 lagen 13 in **beiden** Vorjahren besser als ihr Ansatz; auf sie entfallen 17,8 der 41,7 Mio. EUR [R]. Dort spricht viel für vorsichtige Planung [KI].
 
 ## 1 Plan und Ist der Vorjahre laut Vorbericht
 
@@ -17,9 +17,61 @@ Der Kreis schließt **besser ab, als er plant**: 2025 lag das Ist +17,2 Mio. EUR
 
 - In beiden Jahren wurde das Ergebnis im Nachtrag **verschlechtert** (2025 um 5.664,9 TEUR, 2026 um 2.656,2 TEUR), und danach schloss das Jahr besser ab bzw. wird besser erwartet (S. 19, S. 22, S. 92).
 - „Bereinigt“ heißt laut Verwaltung „abzüglich gebundener Mittel“; auch bereinigt liegt 2025 +9.791,0 TEUR über dem Nachtrag [R].
-- Ergebnisverbesserungen 2025 nennt die Verwaltung in neun Budgets, zusammen 12,4 Mio. EUR [R] (S. 19–20, Tabelle in Abschnitt 3).
+- Ergebnisverbesserungen 2025 nennt die Verwaltung in neun Budgets, zusammen 12,4 Mio. EUR [R] (S. 19–20, Tabelle in Abschnitt 4).
+- Die Reihe 2019–2025 mit Satzung, Nachtrag und Ist steht in [A5 Treffsicherheit](A5_TREFFSICHERHEIT.md): Das bereinigte Ist lag in jedem dieser Jahre über der Satzung.
 
-## 2 Produkte mit Ansatz weit vom Ist
+## 2 Plan und Ist je Produkt 2024 und 2025
+
+Ansatz und Ist je Produkt (Ergebnis Z. 25 einschließlich interner Leistungsverrechnung) aus den Vergleichsspalten der Folgepläne: **2024** Ansatz laut HH 2025 (`HH2025_T1`, Satzung 2024), Ist laut HH 2026 (`HH2026_T1`); **2025** Ansatz laut HH 2026 (Stand nach 1. Nachtrag 2025, Gesamtergebnis +11.501,8 TEUR, `HH2026_T1` S. 128), Ist laut HH 2027 (S. 120). Relevanz nach E-011 wie in Abschnitt 3. Positiv = besser als geplant.
+
+| Jahr | Produkte verglichen | Summe Ist − Ansatz | relevant besser | Summe | relevant schlechter | Summe |
+|---|---:|---:|---:|---:|---:|---:|
+| 2024 | 147 | +7,6 | 45 | +15,4 | 27 | −8,1 |
+| 2025 | 147 | +17,2 | 52 | +22,5 | 25 | −6,1 |
+
+Mio. EUR [R]. Gesamtergebnis zum Vergleich: 2024 Ansatz −2.111,2 TEUR (`HH2025_T1` S. 122), Ist +5.481,5 TEUR (`HH2026_T1` S. 128); 2025 Ansatz +11.501,8 TEUR, Ist +28.697,1 TEUR. Nur in einer Quelle (Produktschnitt geändert, nicht verglichen): 2024 Ansatz 21623, 31551, 31552, Ist 11115, 36363; 2025 Ansatz 31332, 31352, Ist –.
+
+**Kernbefund.** In beiden Jahren schließen deutlich mehr Produkte besser als schlechter ab, und die Verbesserungen sind etwa doppelt bis viermal so groß wie die Verschlechterungen [R]. **26 Produkte** waren 2024 und 2025 relevant besser als geplant, **12** in beiden Jahren schlechter.
+
+**In beiden Jahren besser als geplant, die zehn größten:**
+
+| Produkt | 2024 Ist − Ansatz | 2025 Ist − Ansatz | Belege (HH2025_T1 / HH2026_T1 / HH2027_T1) |
+|---|---:|---:|---|
+| 11161 Informationsverarbeitung | +1,9 | +2,2 | S. 328 / S. 333 / S. 325 |
+| 24321 Zentrale schulbezogene Leistungen | +1,2 | +1,3 | S. 466 / S. 469 / S. 461 |
+| 11171 Immobilienmanagement | +0,3 | +1,4 | S. 725 / S. 723 / S. 717 |
+| 31311 Leistungen in besonderen Fällen nach § 2 Asy | +1,1 | +0,5 | S. 581 / S. 581 / S. 577 |
+| 31211 Leistungen für Unterkunft und Heizung | +0,7 | +0,8 | S. 567 / S. 567 / S. 563 |
+| 52111 Aufgaben der Bauordnung und Bauaufsicht | +1,1 | +0,5 | S. 738 / S. 734 / S. 729 |
+| 36321 Weitere Maßnahmen der Kinder-, Jugend- und F | +0,4 | +0,5 | S. 656 / S. 651 / S. 643 |
+| 36311 Jugendsozialarbeit, erzieherischer Kinder- u | +0,2 | +0,6 | S. 653 / S. 648 / S. 640 |
+| 61111 Steuern, allgemeine Zuweisungen, allgemeine  | +0,4 | +0,3 | S. 773 / S. 769 / S. 765 |
+| 31111 Hilfe zum Lebensunterhalt (3. Kap. SGB XII) | +0,5 | +0,2 | S. 551 / S. 550 / S. 546 |
+
+**In beiden Jahren schlechter als geplant:**
+
+| Produkt | 2024 Ist − Ansatz | 2025 Ist − Ansatz | Belege (HH2025_T1 / HH2026_T1 / HH2027_T1) |
+|---|---:|---:|---|
+| 31331 Leistungen bei Krankheit, Schwangerschaft un | −0,8 | −1,4 | S. 590 / S. 590 / S. 586 |
+| 36331 Hilfen zur Erziehung | −1,2 | −0,9 | S. 660 / S. 656 / S. 648 |
+| 36343 Eingliederungshilfe für seelisch behinderte  | −0,4 | −0,4 | S. 672 / S. 668 / S. 660 |
+| 36341 Hilfen für junge Volljährige, Inobhutnahme | −0,4 | −0,2 | S. 666 / S. 662 / S. 654 |
+| 21619 Sekundarschule "Johann Wolfgang von Goethe"  | −0,2 | −0,2 | S. 392 / S. 400 / S. 392 |
+| 21715 Gymnasium Landsberg - teilweise gebundene Ga | −0,2 | −0,3 | S. 427 / S. 432 / S. 424 |
+| 36342 Vorläufige Maßnahmen zum Schutz von Kindern  | −0,1 | −0,3 | S. 669 / S. 665 / S. 657 |
+| 34611 Wohngeld | −0,1 | −0,1 | S. 622 / S. 618 / S. 610 |
+| 11164 Stabsstelle für Informationssicherheit und I | −0,1 | −0,1 | S. 302 / S. 340 / S. 332 |
+| 31351 Sonstige Leistungen nach § 6 AsylbLG | −0,1 | −0,1 | S. 599 / S. 599 / S. 593 |
+| 21616 Sekundarschule Unteres Geiseltal | −0,1 | −0,1 | S. 389 / S. 397 / S. 389 |
+| 21620 Sekundarschule "Albrecht Dürer" - offene Gan | −0,1 | −0,1 | S. 395 / S. 403 / S. 395 |
+
+Mio. EUR. Alle Produkte: `out/plan_ist_produkte.csv`.
+
+**Treiber.** Die Verbesserungen verteilen sich über alle Bereiche, von IT und Immobilien über Schulen und Bauaufsicht bis zu Sozial- und Jugendhilfeleistungen (31211, 31311, 36311, 36321). Die Verschlechterungen in beiden Jahren liegen dagegen fast nur bei Leistungen, die von Fallzahlen und Entgelten abhängen: Hilfen zur Erziehung (36331), Hilfen bei Krankheit (31331), Eingliederungshilfe (36343), junge Volljährige und Inobhutnahme (36341, 36342); bei den Schulen geht es um Beträge unter 0,3 Mio. EUR je Jahr. Das deckt sich mit T3 (Jugendhilfe).
+
+**Verbindung zu Abschnitt 3.** Von den 26 Produkten mit Ansatz 2027 weit über dem Ist 2025 waren 13 in beiden Vorjahren besser als geplant (Abstand 2027 zusammen −17,8 Mio. EUR), 7 in einem der beiden Jahre und sonst unauffällig (−12,4 Mio. EUR), 6 in mindestens einem Jahr schlechter (36331, 36343, 21612, 36341, 31141, 36342) [R]. In beiden Jahren besser: 24321, 11161, 22118, 11171, 31211, 31111, 31411, 36311, 53711, 57511, 41431, 55411, 36321.
+
+## 3 Produkte mit Ansatz 2027 weit vom Ist 2025
 
 Regel (wie T8, E-011): Beide Ansätze 2026 und 2027 weichen relevant und in gleicher Richtung vom Ist 2025 ab, Abstand ≥ 250 TEUR. Ohne Produkt 61111 (Kreisumlage, Schlüsselzuweisungen – Leuna-Effekt, A1 und T7).
 
@@ -61,7 +113,7 @@ Alle Produkte: `out/ansaetze_vs_ist.csv`.
 
 **Wo der Abstand entsteht** (Planzeilen dieser Produkte, Ergebniswirkung vom Ist 2025 zum Ansatz 2027) [R]: Z. 12 Sach- und Dienstleistungen −12,4, Z. 13 Transferaufwendungen −11,9, Z. 10 Personalaufwendungen −6,8, Z. 14 sonstige ordentliche Aufwendungen −6,1, Z. 5 privatrechtl. Entgelte, Kostenerstattungen −3,4, Z. 6 sonstige ordentliche Erträge −1,4, Z. 16 Abschreibungen −1,1, Z. 2 Zuwendungen, allg. Umlagen +1,2 Mio. EUR.
 
-## 3 Abgleich mit den Verbesserungen 2025
+## 4 Abgleich mit den Verbesserungen 2025
 
 | Budget mit Verbesserung 2025 (S. 19–20) | Mio. EUR | Produkte dieses Budgets mit Ansatz 2027 weit über Ist 2025 |
 |---|---:|---|
@@ -101,12 +153,12 @@ Aussagen der Verwaltung, wörtlich und gegen den Seitentext geprüft, neben den 
 - *Zahlen:* Anteilige Besetzung 30.06.2026 90,11 % (S. 38). Als pauschale Kürzung steht 2027 eine Personaldeckungsreserve von −500.000 EUR im Plan (Konto 61211.501999, S. 767).
 - *Bewertung:* **nicht belegt**. Wie viel durch Nichtbesetzung kompensiert wird, beziffert der Plan über die Deckungsreserve hinaus nicht.
 
-## 4 Einschätzung [KI]
+## 5 Einschätzung [KI]
 
-1. **Die Planung ist eher vorsichtig.** Zweimal in Folge fällt das Ergebnis besser aus als der (nachträglich verschlechterte) Plan, und viele Ansätze liegen weit über dem letzten Ist. Das spricht dafür, dass das Defizit 2027 im Ergebnis kleiner ausfällt als geplant.
+1. **Die Planung ist eher vorsichtig.** Seit 2019 fällt das Ergebnis jedes Jahr besser aus als die Satzung (A5), und je Produkt überwiegen 2024 und 2025 die Verbesserungen deutlich (45 und 52 Produkte besser, 27 und 25 schlechter). Das spricht dafür, dass das Defizit 2027 im Ergebnis kleiner ausfällt als geplant.
 2. **Das löst das Grundproblem nicht.** Auch wenn ein Teil der 41,7 Mio. EUR Puffer ist: Er ist nicht frei verfügbar, sondern zeigt sich erst im Jahresabschluss. Für die Planung ab 2028 bleibt die Lücke aus A1.
 3. **Nicht alles ist Puffer.** Jugendhilfe und Sozialleistungen steigen mit Fallzahlen und Entgelten (T3); Spitzen bei Schulen 2027 sind geplante Unterhaltungsmaßnahmen. Als Planungsfehler-Kandidaten kommen vor allem Produkte in Frage, deren Ansatz dauerhaft weit über dem Ist liegt und deren Budget schon 2025 besser abschloss.
-4. **Nächster Schritt:** Mit den Plänen 2024–2026 (nach Freigabe, E-007) den Plan-Ist-Vergleich je Produkt rechnen: Ansatz 2025 gegen Ist 2025. Erst dann lässt sich „vorsichtig geplant“ von „Bedarf gestiegen“ trennen.
+4. **Vorsichtig geplant oder Bedarf gestiegen:** Bei den 13 Produkten, die 2024 und 2025 besser als geplant abschlossen und 2027 trotzdem weit über dem Ist planen, ist ein Puffer wahrscheinlich. Bei Produkten, die in einem Vorjahr schlechter als geplant abschlossen (6 der 26), spricht mehr für gestiegenen Bedarf. Belastbar wird das je Produkt erst mit den Begründungen der Fachämter.
 
 ## Verknüpfungen
 

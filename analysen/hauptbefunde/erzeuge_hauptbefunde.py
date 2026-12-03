@@ -350,6 +350,7 @@ def berechne(D):
     prods = c.execute("select p.produkt_nr, p.bezeichnung, p.budget_kz, p.seite_von from produkt p where "
                       "p.haushaltsjahr=?", (PJ,)).fetchall()
     PM = {p[0]: dict(bez=p[1], th=p[2]) for p in prods}
+    R["PM"] = PM
     erg = {}
     for pnr, j, b, s in c.execute("select produkt_nr, jahr, betrag_eur, seite from wert where planjahr=? and planstand=? "
                                   "and ebene='produkt' and plan='Ergebnisplan' and zeile_nr=25", (PJ, PS)):
@@ -430,12 +431,156 @@ def berechne(D):
     pruefe("Tilgung 2027 = Kredittilgung S. 37 + Ausleihungen EFA Anl. 2",
            abs(R["tilg_kredit_27"] + R["tilg_efa_27"] - D.f(26, 2027)) < 1)
     R["vk"] = K.get(("502100", 10, "11141"), {})
+    R["pi"] = plan_ist_vorjahre(R)
+    R["vj"] = vorjahre_bilanz(R)
     return R
+
+
+# ------------------------------------------------------------------ B3/B4 (Nachtschicht): Belege aus Vorjahresplänen und JA
+EXT = {"HH2025_T1": ("db", ROOT / "db" / "haushalt_2025.sqlite"),
+       "HH2026_T1": ("db", ROOT / "db" / "haushalt_2026.sqlite"),
+       "REG_2023_JA_Jahresabschluss": ("pdf", ROOT / "raw" / "pdf" / "2023_JA_Jahresabschluss.pdf"),
+       "REG_2024_JA_Jahresabschluss": ("pdf", ROOT / "raw" / "pdf" / "2024_JA_Jahresabschluss.pdf")}
+_EXT_CACHE = {}
+
+
+def ext_text(dok, s):
+    if (dok, s) not in _EXT_CACHE:
+        art, pfad = EXT[dok]
+        if art == "db":
+            con = sqlite3.connect(f"file:{pfad}?mode=ro", uri=True)
+            r = con.execute("select text from seite where dokument_id=? and seite=? order by verfahren='pdfplumber' desc",
+                            (dok, s)).fetchone()
+            con.close()
+            t = r[0] if r else ""
+        else:
+            import pdfplumber
+            with pdfplumber.open(pfad) as p:
+                t = p.pages[s - 1].extract_text() or ""
+        _EXT_CACHE[(dok, s)] = norm(t)
+    return _EXT_CACHE[(dok, s)]
+
+
+def zahl_de(t):
+    return float(t.replace(".", "").replace(",", "."))
+
+
+def ext_wert(name, dok, s, rx, gruppen=(1,)):
+    """Wert(e) per Regex auf der angegebenen Seite; Fundstelle wird geprüft. Gibt Liste der Zahlen zurück."""
+    m = re.search(rx, ext_text(dok, s))
+    pruefe(f"Vorjahresbeleg {name} ({dok} S. {s})", m, rx[:70])
+    if not m:
+        return [None] * len(gruppen)
+    return [zahl_de(m.group(g)) for g in gruppen] if gruppen else []
+
+
+def vorjahre_bilanz(R):
+    V = {}
+    J23, J24 = "REG_2023_JA_Jahresabschluss", "REG_2024_JA_Jahresabschluss"
+    rx_frei = r"Sicherung des Haushaltsausgleichs künftiger Jahre ([\d.,]+) ([\d.,]+)"
+    V["frei22"], V["frei23"] = ext_wert("Rücklage frei 2022/2023", J23, 23, rx_frei, (1, 2))
+    v23b, V["frei24"] = ext_wert("Rücklage frei 2023/2024", J24, 26, rx_frei, (1, 2))
+    pruefe("Rücklage frei 31.12.2023: JA 2023 = JA 2024 (Vorjahresspalte)", abs(V["frei23"] - v23b) < 1)
+    V["bilanz24"], = ext_wert("Rücklage Bilanz 2024 und frei verfügbarer Teil", J24, 26,
+                              r"sehr hohen Bestand von ([\d.,]+) EUR aus\. Davon stehen allerdings nur [\d.,]+ EUR zum Haushaltsausgleich")
+    V["s"] = {"J23": 23, "J24": 26}
+    # Erwartungen früherer Pläne (Vorbericht „Voraussichtlicher Stand der ordentlichen Rücklage“)
+    V["hh25_stand23"], V["hh25_erw25"] = [x * 1000 for x in ext_wert(
+        "HH 2025 Rücklage", "HH2025_T1", 83,
+        r"Stand 31\.12\.2023: ([\d.,]+) TEUR .*?voraussichtlicher Stand 31\.12\.2025: ([\d.,]+) TEUR", (1, 2))]
+    V["hh26_stand24"], V["hh26_zuf24"], V["hh26_erw25"] = [x * 1000 for x in ext_wert(
+        "HH 2026 Rücklage", "HH2026_T1", 88,
+        r"Stand 31\.12\.2024: ([\d.,]+) TEUR Zuführung Ergebnis 2024: ([\d.,]+) TEUR .*?voraussichtlicher Stand 31\.12\.2025: "
+        r"([\d.,]+) TEUR", (1, 2, 3))]
+    for dok, s in (("HH2025_T1", 83), ("HH2026_T1", 88)):
+        ext_wert(f"„im HHJ 2026 vollständig aufgebraucht“ {dok}", dok, s,
+                 r"Die Rücklagemittel werden gemäß der vorliegenden Planung im HHJ 2026 vollständig aufge-? ?braucht", ())
+    pruefe("Rücklage 31.12.2023: HH 2025 = JA", abs(V["hh25_stand23"] - V["frei23"]) < 100)
+    pruefe("Rücklage 31.12.2024: HH 2026 = JA 2024", abs(V["hh26_stand24"] - V["frei24"]) < 100)
+    pruefe("HH 2027 „Stand 31.12.2025“ = Stand 31.12.2024 + Zuführung Ergebnis 2024 (HH 2026 S. 88)",
+           abs(V["hh26_stand24"] + V["hh26_zuf24"] - R["rl"]["stand25"]) < 100)
+    # Finanzmittelbestand Ist (Jahresabschlüsse, HH 2027) und Prognosen für Ende 2025
+    V["fmb22"], = ext_wert("FMB Anfang 2023", J23, 85, r"Anfang des Haushaltsjahres 2023 beläuft sich auf ([\d.,]+) EUR")
+    V["fmb23"], = ext_wert("FMB Ende 2023", J23, 86, r"Finanzmittelbestand am Ende des Jahres ([\d.,]+) EUR")
+    V["fmb24"], = ext_wert("FMB Ende 2024", J24, 92, r"Finanzmittelbestand am Ende des Jahres ([\d.,]+) EUR")
+    V["fmb25"] = R["fp"][30][2025]
+    p25 = ext_wert("FMB-Prognose HH 2025", "HH2025_T1", 30, r"Finanzmittelbestand ([-\d.,]+) ([-\d.,]+) ([-\d.,]+) ([-\d.,]+)",
+                   (1, 2, 3, 4))
+    V["hh25_fmb"] = {2023: p25[0] * 1000, 2024: p25[1] * 1000, 2025: p25[2] * 1000, 2026: p25[3] * 1000}
+    p26 = ext_wert("FMB-Prognose HH 2026", "HH2026_T1", 31, r"2026 Finanzmittelbestand ([-\d.,]+) ([-\d.,]+) ([-\d.,]+)",
+                   (1, 2, 3))
+    V["hh26_fmb"] = {2024: p26[0] * 1000, 2025: p26[1] * 1000, 2026: p26[2] * 1000}
+    return V
+
+
+# ------------------------------------------------------------------ B5 (Nachtschicht): Plan-Ist je Produkt 2024/2025
+VORJAHR_DB = {2025: (ROOT / "db" / "haushalt_2025.sqlite", "HH2025_T1"),
+              2026: (ROOT / "db" / "haushalt_2026.sqlite", "HH2026_T1"),
+              2027: (DB, DOK)}
+
+
+def _produkt_z25(planjahr, jahr, art):
+    pfad, dok = VORJAHR_DB[planjahr]
+    con = sqlite3.connect(f"file:{pfad}?mode=ro", uri=True)
+    rows = con.execute("select produkt_nr, betrag_eur, seite from wert where dokument_id=? and ebene='produkt' and "
+                       "plan='Ergebnisplan' and zeile_nr=25 and jahr=? and art=?", (dok, jahr, art)).fetchall()
+    ges = con.execute("select betrag_eur, seite from wert where dokument_id=? and ebene='gesamt' and plan='Ergebnisplan' "
+                      "and zeile_nr=22 and jahr=? and art=?", (dok, jahr, art)).fetchone()
+    con.close()
+    return {p: (b, s) for p, b, s in rows}, ges, dok
+
+
+def plan_ist_vorjahre(R):
+    """Ansatz und Ist je Produkt (Ergebnisplan Z. 25) für 2024 und 2025 aus den Vergleichsspalten der Folgepläne.
+    2024: Ansatz laut HH 2025 (Beschluss), Ist laut HH 2026 (Beschluss). 2025: Ansatz laut HH 2026 (Stand 1. Nachtrag 2025,
+    Gesamtergebnis 11.501,8 TEUR), Ist laut HH 2027 (Vorlage)."""
+    P = {}
+    quellen = {2024: ((2025, "Ansatz"), (2026, "Ergebnis")), 2025: ((2026, "Ansatz"), (2027, "Ergebnis"))}
+    for j, ((pa, aa), (pi, ai)) in quellen.items():
+        A, ga, da = _produkt_z25(pa, j, aa)
+        I, gi, di = _produkt_z25(pi, j, ai)
+        gem = sorted(set(A) & set(I))
+        rows = []
+        for p in gem:
+            a, i = A[p][0], I[p][0]
+            d = i - a
+            rows.append(dict(jahr=j, produkt_nr=p, bezeichnung=R["PM"].get(p, {}).get("bez", ""), ansatz=a, ist=i,
+                             abweichung=d, relevant=relevant(d, a), dok_ansatz=da, seite_ansatz=A[p][1], dok_ist=di,
+                             seite_ist=I[p][1]))
+        bes = [r for r in rows if r["relevant"] and r["abweichung"] > 0]
+        sch = [r for r in rows if r["relevant"] and r["abweichung"] < 0]
+        P[j] = dict(rows=rows, n=len(gem), nur_a=sorted(set(A) - set(I)), nur_i=sorted(set(I) - set(A)),
+                    summe=sum(r["abweichung"] for r in rows), bes=bes, sch=sch,
+                    sum_bes=sum(r["abweichung"] for r in bes), sum_sch=sum(r["abweichung"] for r in sch),
+                    ges_a=ga, ges_i=gi, dok_a=da, dok_i=di)
+        pruefe(f"Plan-Ist {j}: Produkte je Quelle abgeglichen", len(gem) >= 145, f"{len(gem)} gemeinsam")
+        pruefe(f"Plan-Ist {j}: Gesamtergebnis Ansatz/Ist vorhanden", ga and gi)
+    P[2025]["ansatz_nt_ok"] = abs(P[2025]["ges_a"][0] - R["nachtrag25"]) < 1
+    pruefe("Ansatz 2025 im HH 2026 = Nachtrag 2025 (11.501,8 TEUR)", P[2025]["ansatz_nt_ok"])
+    pruefe("Ist 2025 im HH 2027 = Ergebnisrechnung 2025", abs(P[2025]["ges_i"][0] - R["erg"][2025]) < 1)
+    b24 = {r["produkt_nr"] for r in P[2024]["bes"]}
+    b25 = {r["produkt_nr"] for r in P[2025]["bes"]}
+    s24 = {r["produkt_nr"] for r in P[2024]["sch"]}
+    s25 = {r["produkt_nr"] for r in P[2025]["sch"]}
+    P["beide_bes"], P["beide_sch"] = sorted(b24 & b25), sorted(s24 & s25)
+    weit = {r["produkt_nr"]: r for r in R["weit_ung"]}
+    P["weit_bes2"] = [p for p in weit if p in b24 and p in b25]
+    P["weit_sch"] = [p for p in weit if p in s24 or p in s25]
+    P["weit_bes1"] = [p for p in weit if p not in P["weit_sch"] and (p in b24) != (p in b25)]
+    P["weit_rest"] = [p for p in weit if p not in P["weit_bes2"] + P["weit_sch"] + P["weit_bes1"]]
+    pruefe("Plan-Ist: 26 Produkte vollständig und überschneidungsfrei eingeteilt",
+           len(P["weit_bes2"]) + len(P["weit_sch"]) + len(P["weit_bes1"]) + len(P["weit_rest"]) == len(weit)
+           and not set(P["weit_bes2"]) & set(P["weit_sch"]))
+    P["weit_sum_bes2"] = sum(weit[p]["abstand_2027"] for p in P["weit_bes2"])
+    P["weit_sum_bes1"] = sum(weit[p]["abstand_2027"] for p in P["weit_bes1"])
+    return P
 
 
 # ================================================================== Texte
 KOPF = ("> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` "
-        "(SHA-256 {sha}…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).\n>\n"
+        "(SHA-256 {sha}…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vorjahre (E-007, Nachtschicht "
+        "03.12.2026): Vergleichsspalten aus HH 2025 (`HH2025_T1`, Beschluss) und HH 2026 (`HH2026_T1`, Beschluss), "
+        "Jahresabschlüsse 2023/2024 (`REG_2023_JA_…`, `REG_2024_JA_…`).\n>\n"
         "> **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); andere Dokumente mit Kennung. "
         "**Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 · "
         "**[KI]** = Einschätzung der KI, keine Feststellung und keine politische Bewertung. Rechtsnormen nach "
@@ -453,6 +598,37 @@ def faktencheck(L, punkte):
         L.append(f"- *Aussage der Verwaltung:* „{ausschnitt}“ ({S(s, dok)}).")
         L.append(f"- *Zahlen:* {zahlen}")
         L.append(f"- *Bewertung:* **{stufe}**. {begr}\n")
+
+
+def ruecklage_vorjahre_text(R):
+    vj, rl = R["vj"], R["rl"]
+    J23, J24 = "REG_2023_JA_Jahresabschluss", "REG_2024_JA_Jahresabschluss"
+    L = ["**Rücklage über die Zeit** (frei verfügbarer Teil der Rücklage aus Überschüssen, „Sicherung des Haushaltsausgleichs "
+         "künftiger Jahre“):\n"]
+    L.append("| TEUR | Ist laut Jahresabschluss | Erwartung früherer Pläne | Belege |")
+    L.append("|---|---:|---|---|")
+    L.append(f"| 31.12.2022 | {teur(vj['frei22'])} | – | {J23} S. 23 |")
+    L.append(f"| 31.12.2023 | {teur(vj['frei23'])} | – | {J23} S. 23; gleich in {J24} S. 26 und HH2025_T1 S. 83 |")
+    L.append(f"| 31.12.2024 | {teur(vj['frei24'])} | – | {J24} S. 26; gleich in HH2026_T1 S. 88 |")
+    L.append(f"| nach Zuführung Ergebnis 2024 | {teur(rl['stand25'])} | – | HH2027_T1 S. 92 („Stand 31.12.2025“) = "
+             f"{teur(vj['hh26_stand24'])} + {teur(vj['hh26_zuf24'])} (HH2026_T1 S. 88) [R] |")
+    L.append(f"| 31.12.2025 (voraussichtlich) | – | HH 2025: {teur(vj['hh25_erw25'])} · HH 2026: {teur(vj['hh26_erw25'])} | "
+             "HH2025_T1 S. 83; HH2026_T1 S. 88 |")
+    L.append(f"| 31.12.2026 (voraussichtlich) | – | HH 2025 und HH 2026: „vollständig aufgebraucht“ · HH 2027: "
+             f"{teur(rl['stand26'])} | HH2025_T1 S. 83; HH2026_T1 S. 88; S. 92 |")
+    L.append("")
+    L.append(f"- **Kernbefund:** Der frei verfügbare Teil der Rücklage lag von Ende 2022 bis Ende 2024 stabil bei rund 31 bis "
+             f"33 Mio. EUR. Die Pläne 2025 und 2026 erwarteten, dass er 2026 aufgebraucht ist; tatsächlich erwartet der Plan 2027 "
+             f"zum 31.12.2026 noch {mio(rl['stand26'])} Mio. EUR. [KI] Hauptgrund dürften die Jahresergebnisse sein, die besser "
+             "ausfielen als geplant (A5).")
+    L.append(f"- **Bilanzwert und verfügbarer Teil:** In der Bilanz steht die Rücklage aus Überschüssen Ende 2024 mit "
+             f"{teur(vj['bilanz24'])} TEUR. Davon stehen laut Jahresabschluss nur {teur(vj['frei24'])} TEUR für den "
+             f"Haushaltsausgleich zur Verfügung; der Rest ist Gegenposten zur Finanzierung von Anlagevermögen ({J24} S. 26). "
+             "Für den Ausgleich zählt nur der verfügbare Teil.")
+    L.append("- **Gleiche Stichtage, verschiedene Bezeichnungen:** Der Plan 2027 nennt als „Stand 31.12.2025“ "
+             f"{teur(rl['stand25'])} TEUR (S. 92). Das ist der Stand Ende 2024 zuzüglich der Zuführung aus dem Ergebnis 2024, also "
+             "noch ohne das Ergebnis 2025 [R]. Die Zuführung aus 2025 folgt in der nächsten Zeile der Rechnung auf S. 92.\n")
+    return L
 
 
 def a1(R, sha):
@@ -503,6 +679,7 @@ def a1(R, sha):
              f"({teur(R['entwurf']['diff'], True)} TEUR), vor allem durch die Kreisumlage ({teur(R['entwurf_ku'], True)} TEUR nach "
              f"den vorläufigen Steuerkraftzahlen) (HH2027_ANL2 S. {R['entwurf']['seite']}).")
     L.append("")
+    L += ruecklage_vorjahre_text(R)
 
     L.append("## 2 Treiber\n")
     L.append(f"**Wer das Defizit trägt (2027):** Die Teilhaushalte 01–09 brauchen zusammen {mio(-R['th_bedarf'])} Mio. EUR "
@@ -588,6 +765,15 @@ def a1(R, sha):
          "Rücklage mit dem Ausgleich 2027 aufgebraucht.",
          "bestätigt", "Für 2028 ff. deckt keine Rücklage die Fehlbeträge; für 2027 siehe FC-2."),
     ])
+    vj = R["vj"]
+    L.append("**FC-4** · HH2025_T1 S. 83 und HH2026_T1 S. 88 (Vorjahrespläne) · **nicht eingetreten**\n")
+    L.append("- *Aussage der Verwaltung:* „Die Rücklagemittel werden gemäß der vorliegenden Planung im HHJ 2026 vollständig "
+             "aufgebraucht.“ (gleichlautend HH2025_T1 S. 83 und HH2026_T1 S. 88).")
+    L.append(f"- *Zahlen:* Erwarteter Stand 31.12.2025 laut HH 2025 {teur(vj['hh25_erw25'])} TEUR, laut HH 2026 "
+             f"{teur(vj['hh26_erw25'])} TEUR; der Plan 2027 erwartet zum 31.12.2026 noch {teur(rl['stand26'])} TEUR (S. 92).")
+    L.append("- *Bewertung:* **nicht eingetreten.** Zwei Pläne in Folge erwarteten das Ende der Rücklage 2026; sie bleibt nach "
+             "heutiger Erwartung, weil die Jahre 2024 und 2025 deutlich besser abschlossen als geplant (A5). Dieselbe Aussage "
+             "trifft der Plan 2027 jetzt für 2027/2028.\n")
 
     L.append("## 5 Einschätzung [KI]\n")
     L.append(f"1. **2027 ist knapp, ab 2028 strukturell.** Der Ausgleich 2027 hängt an einem besseren Abschluss 2026. Dass das "
@@ -636,6 +822,29 @@ def a2(R, sha):
                     (30, "**Finanzmittelbestand Jahresende**")):
         L.append(f"| Z. {z} {name} | " + " | ".join(("**%s**" if j == 2027 else "%s") % mio(fp[z][j]) for j in JAHRE) + " |")
     L.append("")
+
+    vj = R["vj"]
+    L.append("**Entwicklung bis 2025 und frühere Prognosen** (Mio. EUR, Bestand zum Jahresende):\n")
+    L.append("| | 2022 | 2023 | 2024 | 2025 |")
+    L.append("|---|---:|---:|---:|---:|")
+    L.append(f"| Ist | {mio(vj['fmb22'])} | {mio(vj['fmb23'])} | {mio(vj['fmb24'])} | {mio(vj['fmb25'])} |")
+    L.append(f"| Prognose HH 2025 (Beschluss) | – | {mio(vj['hh25_fmb'][2023])} | {mio(vj['hh25_fmb'][2024])} | "
+             f"{mio(vj['hh25_fmb'][2025])} |")
+    L.append(f"| Prognose HH 2026 (Beschluss) | – | – | {mio(vj['hh26_fmb'][2024])} | {mio(vj['hh26_fmb'][2025])} |")
+    L.append("")
+    L.append("Belege: Ist 2022 REG_2023_JA_Jahresabschluss S. 85 (Anfangsbestand 2023), Ist 2023 ebd. S. 86, Ist 2024 "
+             f"REG_2024_JA_Jahresabschluss S. 92, Ist 2025 S. {R['s_bestand']}; Prognosen HH2025_T1 S. 30, HH2026_T1 S. 31. Die "
+             "Spalten der Vorjahre in den Plänen sind teils vorläufig.\n")
+    L.append(f"- Der Bestand hat sich von Ende 2022 bis Ende 2025 mehr als verdoppelt ({mio(vj['fmb22'])} auf "
+             f"{mio(vj['fmb25'])} Mio. EUR). Für Ende 2025 erwarteten die Pläne 2025 und 2026 {mio(vj['hh25_fmb'][2025])} und "
+             f"{mio(vj['hh26_fmb'][2025])} Mio. EUR; das Ist lag {mio(vj['fmb25'] - vj['hh26_fmb'][2025])} Mio. EUR über der "
+             "jüngeren Prognose [R]. Die Prognosen der Pläne 2022 bis 2027 im Vergleich: [A5](A5_TREFFSICHERHEIT.md), Abschnitt 2.")
+    L.append(f"- **Zwei Quellen, zwei Werte:** Für Ende 2023 nennt der Plan 2025 {mio(vj['hh25_fmb'][2023])} Mio. EUR, der "
+             f"Jahresabschluss {mio(vj['fmb23'])} Mio. EUR. Die Abweichung erklären die Unterlagen nicht (Frage an die Kämmerei, A5).")
+    L.append("- [KI] Dass die Prognosen bisher zu pessimistisch waren, liegt vor allem an nicht abgeflossenen Investitionsmitteln "
+             "(A4) und besseren Jahresergebnissen (A5). Beides verschiebt Auszahlungen in spätere Jahre; der gebundene Teil des "
+             "Bestands (rund 80 % Ende 2025) wird noch fällig. Der Rückgang ab 2026 ist deshalb wahrscheinlich, sein Tempo aber "
+             "unsicher.\n")
 
     L.append("## 2 Treiber\n")
     L.append(f"**Zerlegung 2026–2030** [R]: Der Bestand sinkt von {mio(fp[30][2025])} auf {mio(fp[30][2030])} Mio. EUR, also um {mio(c26['aend'], True)} Mio. EUR:\n")
@@ -731,19 +940,79 @@ def a2(R, sha):
     return "\n".join(L) + "\n"
 
 
+def plan_ist_text(R):
+    pi, PM = R["pi"], R["PM"]
+    L = ["## 2 Plan und Ist je Produkt 2024 und 2025\n"]
+    L.append("Ansatz und Ist je Produkt (Ergebnis Z. 25 einschließlich interner Leistungsverrechnung) aus den Vergleichsspalten "
+             "der Folgepläne: **2024** Ansatz laut HH 2025 (`HH2025_T1`, Satzung 2024), Ist laut HH 2026 (`HH2026_T1`); **2025** "
+             "Ansatz laut HH 2026 (Stand nach 1. Nachtrag 2025, Gesamtergebnis "
+             f"{teur(pi[2025]['ges_a'][0], True)} TEUR, `HH2026_T1` S. {pi[2025]['ges_a'][1]}), Ist laut HH 2027 (S. "
+             f"{pi[2025]['ges_i'][1]}). Relevanz nach E-011 wie in Abschnitt 3. Positiv = besser als geplant.\n")
+    L.append("| Jahr | Produkte verglichen | Summe Ist − Ansatz | relevant besser | Summe | relevant schlechter | Summe |")
+    L.append("|---|---:|---:|---:|---:|---:|---:|")
+    for j in (2024, 2025):
+        p = pi[j]
+        L.append(f"| {j} | {p['n']} | {mio(p['summe'], True)} | {len(p['bes'])} | {mio(p['sum_bes'], True)} | {len(p['sch'])} | "
+                 f"{mio(p['sum_sch'], True)} |")
+    L.append("\nMio. EUR [R]. Gesamtergebnis zum Vergleich: 2024 Ansatz "
+             f"{teur(pi[2024]['ges_a'][0], True)} TEUR (`HH2025_T1` S. {pi[2024]['ges_a'][1]}), Ist "
+             f"{teur(pi[2024]['ges_i'][0], True)} TEUR (`HH2026_T1` S. {pi[2024]['ges_i'][1]}); 2025 Ansatz "
+             f"{teur(pi[2025]['ges_a'][0], True)} TEUR, Ist {teur(pi[2025]['ges_i'][0], True)} TEUR. Nur in einer Quelle "
+             "(Produktschnitt geändert, nicht verglichen): " +
+             "; ".join(f"{j} Ansatz {', '.join(pi[j]['nur_a']) or '–'}, Ist {', '.join(pi[j]['nur_i']) or '–'}" for j in (2024, 2025))
+             + ".\n")
+    L.append(f"**Kernbefund.** In beiden Jahren schließen deutlich mehr Produkte besser als schlechter ab, und die Verbesserungen "
+             f"sind etwa doppelt bis viermal so groß wie die Verschlechterungen [R]. **{len(pi['beide_bes'])} Produkte** waren 2024 "
+             f"und 2025 relevant besser als geplant, **{len(pi['beide_sch'])}** in beiden Jahren schlechter.\n")
+    rows = {(r["jahr"], r["produkt_nr"]): r for j in (2024, 2025) for r in pi[j]["rows"]}
+
+    def zeile(p):
+        a, b = rows[(2024, p)], rows[(2025, p)]
+        return (f"| {p} {PM.get(p, {}).get('bez', a['bezeichnung'])[:44]} | {mio(a['abweichung'], True)} | "
+                f"{mio(b['abweichung'], True)} | S. {a['seite_ansatz']} / S. {a['seite_ist']} / S. {b['seite_ist']} |")
+    top = sorted(pi["beide_bes"], key=lambda p: -(rows[(2024, p)]["abweichung"] + rows[(2025, p)]["abweichung"]))
+    L.append("**In beiden Jahren besser als geplant, die zehn größten:**\n")
+    L.append("| Produkt | 2024 Ist − Ansatz | 2025 Ist − Ansatz | Belege (HH2025_T1 / HH2026_T1 / HH2027_T1) |")
+    L.append("|---|---:|---:|---|")
+    L += [zeile(p) for p in top[:10]]
+    L.append("\n**In beiden Jahren schlechter als geplant:**\n")
+    L.append("| Produkt | 2024 Ist − Ansatz | 2025 Ist − Ansatz | Belege (HH2025_T1 / HH2026_T1 / HH2027_T1) |")
+    L.append("|---|---:|---:|---|")
+    L += [zeile(p) for p in sorted(pi["beide_sch"], key=lambda p: rows[(2024, p)]["abweichung"] + rows[(2025, p)]["abweichung"])]
+    L.append(f"\nMio. EUR. Alle Produkte: `out/plan_ist_produkte.csv`.\n")
+    L.append("**Treiber.** Die Verbesserungen verteilen sich über alle Bereiche, von IT und Immobilien über Schulen und "
+             "Bauaufsicht bis zu Sozial- und Jugendhilfeleistungen (31211, 31311, 36311, 36321). Die Verschlechterungen in beiden "
+             "Jahren liegen dagegen fast nur bei Leistungen, die von Fallzahlen und Entgelten abhängen: Hilfen zur Erziehung "
+             "(36331), Hilfen bei Krankheit (31331), Eingliederungshilfe (36343), junge Volljährige und Inobhutnahme "
+             "(36341, 36342); bei den Schulen geht es um Beträge unter 0,3 Mio. EUR je Jahr. Das deckt sich mit T3 (Jugendhilfe).\n")
+    L.append(f"**Verbindung zu Abschnitt 3.** Von den {len(R['weit_ung'])} Produkten mit Ansatz 2027 weit über dem Ist 2025 waren "
+             f"{len(pi['weit_bes2'])} in beiden Vorjahren besser als geplant (Abstand 2027 zusammen {mio(pi['weit_sum_bes2'], True)} "
+             f"Mio. EUR), {len(pi['weit_bes1'])} in einem der beiden Jahre und sonst unauffällig "
+             f"({mio(pi['weit_sum_bes1'], True)} Mio. EUR), {len(pi['weit_sch'])} in mindestens einem Jahr schlechter "
+             f"({', '.join(pi['weit_sch'])})" + (f" und {len(pi['weit_rest'])} in keinem Jahr relevant abweichend"
+                                                 if pi["weit_rest"] else "") + " [R]. In beiden Jahren "
+             "besser: " + ", ".join(pi["weit_bes2"]) + ".\n")
+    return "\n".join(L)
+
+
 def a3(R, sha):
     e = R["erg"]
     L = []
     L.append("# A3 – Ansätze 2026/2027 gegenüber dem Ist 2025\n")
     L.append(KOPF.format(sha=sha) + "\n")
     n_ung, n_gue = len(R["weit_ung"]), len(R["weit_gue"])
+    pi = R["pi"]
     L.append("## Kernaussage\n")
     L.append(f"Der Kreis schließt **besser ab, als er plant**: 2025 lag das Ist {mio(e[2025] - R['nachtrag25'], True)} Mio. EUR über "
              f"dem Nachtragsplan (S. 19), für 2026 erwartet die Verwaltung rund 10 Mio. EUR Verbesserung (S. 92). Zugleich setzen "
              f"die Ansätze 2026 und 2027 bei **{n_ung} Produkten** deutlich mehr Zuschuss an als 2025 tatsächlich gebraucht wurde, "
              f"zusammen **{mio(-R['sum_ung'])} Mio. EUR** (Ansatz 2027 gegenüber Ist 2025) [R]. Ein Teil davon ist erklärbar "
-             f"(Fallzahlen, Tarife, Einmalmaßnahmen 2027). Wie viel Puffer im Defizit 2027 steckt, lässt sich erst mit dem "
-             "Plan-Ist-Vergleich der Vorjahre belegen (E-007).\n")
+             f"(Fallzahlen, Tarife, Einmalmaßnahmen 2027). **Der Plan-Ist-Vergleich je Produkt zeigt dasselbe Muster schon in den "
+             f"Vorjahren:** 2024 schlossen {len(pi[2024]['bes'])} Produkte relevant besser ab als geplant (zusammen "
+             f"{mio(pi[2024]['sum_bes'], True)} Mio. EUR), nur {len(pi[2024]['sch'])} schlechter; 2025 waren es {len(pi[2025]['bes'])} "
+             f"besser ({mio(pi[2025]['sum_bes'], True)} Mio. EUR) und {len(pi[2025]['sch'])} schlechter [R]. Von den {n_ung} Produkten "
+             f"mit hohem Ansatz 2027 lagen {len(pi['weit_bes2'])} in **beiden** Vorjahren besser als ihr Ansatz; auf sie entfallen "
+             f"{mio(-pi['weit_sum_bes2'])} der {mio(-R['sum_ung'])} Mio. EUR [R]. Dort spricht viel für vorsichtige Planung [KI].\n")
 
     L.append("## 1 Plan und Ist der Vorjahre laut Vorbericht\n")
     L.append("| Jahresergebnis, TEUR | Plan | Nachtrag | Ist / Erwartung | Ist − Nachtrag | Beleg |")
@@ -757,9 +1026,13 @@ def a3(R, sha):
     L.append(f"- „Bereinigt“ heißt laut Verwaltung „abzüglich gebundener Mittel“; auch bereinigt liegt 2025 "
              f"{teur(R['bereinigt25'] - R['nachtrag25'], True)} TEUR über dem Nachtrag [R].")
     L.append(f"- Ergebnisverbesserungen 2025 nennt die Verwaltung in neun Budgets, zusammen {fz(R['vb_summe'])} Mio. EUR [R] "
-             "(S. 19–20, Tabelle in Abschnitt 3).\n")
+             "(S. 19–20, Tabelle in Abschnitt 4).")
+    L.append("- Die Reihe 2019–2025 mit Satzung, Nachtrag und Ist steht in [A5 Treffsicherheit](A5_TREFFSICHERHEIT.md): Das "
+             "bereinigte Ist lag in jedem dieser Jahre über der Satzung.\n")
 
-    L.append(f"## 2 Produkte mit Ansatz weit vom Ist\n")
+    L.append(plan_ist_text(R))
+
+    L.append(f"## 3 Produkte mit Ansatz 2027 weit vom Ist 2025\n")
     L.append(f"Regel (wie T8, E-011): Beide Ansätze 2026 und 2027 weichen relevant und in gleicher Richtung vom Ist 2025 ab, Abstand "
              f"≥ 250 TEUR. Ohne Produkt 61111 (Kreisumlage, Schlüsselzuweisungen – Leuna-Effekt, A1 und T7).\n")
     L.append(f"- **Ungünstiger als Ist:** {n_ung} Produkte, Abstand zusammen {mio(R['sum_ung'], True)} Mio. EUR [R].")
@@ -794,7 +1067,7 @@ def a3(R, sha):
              ", ".join(f"Z. {k} {ZEILEN_NAME[k]} {mio(v, True)}" for k, v in sorted(z.items(), key=lambda kv: kv[1])
                        if abs(v) >= 1_000_000) + " Mio. EUR.\n")
 
-    L.append("## 3 Abgleich mit den Verbesserungen 2025\n")
+    L.append("## 4 Abgleich mit den Verbesserungen 2025\n")
     L.append("| Budget mit Verbesserung 2025 (S. 19–20) | Mio. EUR | Produkte dieses Budgets mit Ansatz 2027 weit über Ist 2025 |")
     L.append("|---|---:|---|")
     for name, m, s, kzs, tr in R["vb"]:
@@ -827,17 +1100,20 @@ def a3(R, sha):
          "nicht belegt", "Wie viel durch Nichtbesetzung kompensiert wird, beziffert der Plan über die Deckungsreserve hinaus nicht."),
     ])
 
-    L.append("## 4 Einschätzung [KI]\n")
-    L.append("1. **Die Planung ist eher vorsichtig.** Zweimal in Folge fällt das Ergebnis besser aus als der (nachträglich "
-             "verschlechterte) Plan, und viele Ansätze liegen weit über dem letzten Ist. Das spricht dafür, dass das Defizit "
-             "2027 im Ergebnis kleiner ausfällt als geplant.")
+    L.append("## 5 Einschätzung [KI]\n")
+    L.append("1. **Die Planung ist eher vorsichtig.** Seit 2019 fällt das Ergebnis jedes Jahr besser aus als die Satzung (A5), "
+             f"und je Produkt überwiegen 2024 und 2025 die Verbesserungen deutlich ({len(pi[2024]['bes'])} und "
+             f"{len(pi[2025]['bes'])} Produkte besser, {len(pi[2024]['sch'])} und {len(pi[2025]['sch'])} schlechter). Das spricht "
+             "dafür, dass das Defizit 2027 im Ergebnis kleiner ausfällt als geplant.")
     L.append("2. **Das löst das Grundproblem nicht.** Auch wenn ein Teil der 41,7 Mio. EUR Puffer ist: Er ist nicht frei "
              "verfügbar, sondern zeigt sich erst im Jahresabschluss. Für die Planung ab 2028 bleibt die Lücke aus A1.")
     L.append("3. **Nicht alles ist Puffer.** Jugendhilfe und Sozialleistungen steigen mit Fallzahlen und Entgelten (T3); "
              "Spitzen bei Schulen 2027 sind geplante Unterhaltungsmaßnahmen. Als Planungsfehler-Kandidaten kommen vor allem "
              "Produkte in Frage, deren Ansatz dauerhaft weit über dem Ist liegt und deren Budget schon 2025 besser abschloss.")
-    L.append("4. **Nächster Schritt:** Mit den Plänen 2024–2026 (nach Freigabe, E-007) den Plan-Ist-Vergleich je Produkt "
-             "rechnen: Ansatz 2025 gegen Ist 2025. Erst dann lässt sich „vorsichtig geplant“ von „Bedarf gestiegen“ trennen.\n")
+    L.append(f"4. **Vorsichtig geplant oder Bedarf gestiegen:** Bei den {len(pi['weit_bes2'])} Produkten, die 2024 und 2025 besser "
+             "als geplant abschlossen und 2027 trotzdem weit über dem Ist planen, ist ein Puffer wahrscheinlich. Bei Produkten, die "
+             f"in einem Vorjahr schlechter als geplant abschlossen ({len(pi['weit_sch'])} der {n_ung}), spricht mehr für "
+             "gestiegenen Bedarf. Belastbar wird das je Produkt erst mit den Begründungen der Fachämter.\n")
 
     L.append("## Verknüpfungen\n")
     L.append("- Defizit und Ausgleich: [A1](A1_DEFIZIT_HAUSHALTSAUSGLEICH.md) · Liquidität: [A2](A2_LIQUIDITAET.md)")
@@ -866,6 +1142,9 @@ def readme(R, sha):
     L.append("| [A4 Mittelabfluss](A4_MITTELABFLUSS.md) | Seit 2019 fließt höchstens rund die Hälfte der verfügbaren "
              "Investitionsmittel ab, 2025 nur 14 %; Übertrag nach 2026 51,3 Mio. EUR. Eigener Generator "
              "`erzeuge_a4_mittelabfluss.py` mit Zeitreihe 2019–2027. |")
+    L.append("| [A5 Treffsicherheit der Planung](A5_TREFFSICHERHEIT.md) | Das bereinigte Ist lag 2019–2025 jedes Jahr über der "
+             "Satzung, im Mittel um 9,5 Mio. EUR; die Liquiditätsprognosen lagen noch weiter daneben (Ende 2025: Ist 109,2 Mio. "
+             "EUR statt erwarteter 30–38 Mio. EUR). Eigener Generator `erzeuge_a5_treffsicherheit.py`. |")
     L.append("| [Zeitreihen: Prioritäten](Z_ZEITREIHEN_PRIORITAETEN.md) | Vorschlag, wo Vorjahresreihen am meisten bringen: "
              "1 Mittelabfluss, 2 Treffsicherheit der Planung, 3 Personal/Stellenplan. |")
     L.append("")
@@ -874,8 +1153,9 @@ def readme(R, sha):
              "Nr. 5 Kreisumlage: T7 · Nr. 7 Musterprüfung: A3.\n")
     L.append("**Dateien:** `erzeuge_hauptbefunde.py` (Generator) · `out/pruefungen.txt` (Abstimmungen und Textbelege) · "
              "`out/ansaetze_vs_ist.csv` · `out/hauptbefunde_atlas.json` (Kernaussagen für den Haushaltsatlas).\n")
-    L.append("**Grenzen:** Nur Plan 2027 mit seinen Vergleichsspalten und Aussagen des Vorberichts; kein Plan-Ist-Vergleich je "
-             "Produkt für Vorjahre (E-007). Rechnungen [R] sind einfache Rechnungen aus Planzahlen, keine Prognosen.")
+    L.append("**Grenzen:** Plan 2027 mit Vergleichsspalten, Vergleichsspalten der Pläne 2025 und 2026, Vorberichte 2020–2027 "
+             "und Jahresabschlüsse 2023/2024. Plan-Ist je Produkt nur für 2024 und 2025; Jahresabschlüsse vor 2023 liegen nicht im "
+             "Repo. Rechnungen [R] sind einfache Rechnungen aus Planzahlen, keine Prognosen.")
     return "\n".join(L) + "\n"
 
 
@@ -892,6 +1172,12 @@ def main():
              "A3_ANSAETZE_VS_IST.md": a3(R, s12), "README.md": readme(R, s12)}
     for name, t in texte.items():
         (OUT_DIR / name).write_text(t, encoding="utf-8")
+    with open(OUT / "plan_ist_produkte.csv", "w", newline="", encoding="utf-8") as fh:
+        rows = R["pi"][2024]["rows"] + R["pi"][2025]["rows"]
+        w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        for r in rows:
+            w.writerow({k: (round(v, 2) if isinstance(v, float) else v) for k, v in r.items()})
     with open(OUT / "ansaetze_vs_ist.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(R["weit_alle"][0].keys()))
         w.writeheader()

@@ -1,0 +1,41 @@
+A5 Prüfungen: 40/40 OK
+OK   Beleg p2019 REG_2021_Entwurf_HH_Plan_Textfassung S. 19
+OK   2019 ausgeglichen geplant (Erträge = Aufwendungen) 
+OK   Beleg p2020 raw/text/2022_plan.txt (Teilextrakt) S. 21
+OK   Beleg p2021 raw/text/2023_plan.txt (Teilextrakt) S. 19
+OK   Beleg p2022 REG_2024_Beschluss_HH_Plan_Kurzfassung S. 19
+OK   Beleg p2023 REG_2025_Beschluss_HH_Plan_Teil_I S. 19
+OK   Beleg p2024 HH2026_T1 S. 19
+OK   Beleg p2025 HH2027_T1 S. 19
+OK   Beleg nt2025 HH2027_T1 S. 19
+OK   Beleg p2026 HH2027_T1 S. 20
+OK   Beleg nt2026 HH2027_T1 S. 22
+OK   Beleg prog2026 HH2027_T1 S. 92
+OK   Beleg b2019 REG_2021_Entwurf_HH_Plan_Textfassung S. 20
+OK   Beleg b2020 raw/text/2022_plan.txt (Teilextrakt) S. 23
+OK   Beleg b2021 raw/text/2023_plan.txt (Teilextrakt) S. 19
+OK   Beleg b2022 REG_2024_Beschluss_HH_Plan_Kurzfassung S. 19
+OK   Beleg b2023 REG_2025_Beschluss_HH_Plan_Teil_I S. 19
+OK   Beleg b2024 HH2026_T1 S. 19
+OK   Beleg b2025 HH2027_T1 S. 19
+OK   Beleg u2022 REG_2024_Beschluss_HH_Plan_Kurzfassung S. 116
+OK   Beleg u2023 REG_2023_JA_Jahresabschluss S. 52
+OK   Beleg u2024 REG_2024_JA_Jahresabschluss S. 55
+OK   Ist 2024 JA = HH 2026 Ergebnisspalte 5481.5 (HH2026_T1 S. 128)
+OK   Plan 2025 mit Nachtrag = HH 2026 Ansatzspalte 11501.8 (HH2026_T1 S. 128)
+OK   Plan 2026 Satzung = HH 2026 -35456.1
+OK   Beleg fp24 REG_2024_Beschluss_HH_Plan_Kurzfassung S. 116
+OK   Beleg fp25 REG_2025_Beschluss_HH_Plan_Teil_I S. 122
+OK   Beleg fmb_2022 raw/text/2022_plan.txt (Teilextrakt) S. 33
+OK   Beleg fmb_2023 raw/text/2023_plan.txt (Teilextrakt) S. 29
+OK   Beleg fmb_2024 REG_2024_Beschluss_HH_Plan_Kurzfassung S. 30
+OK   Beleg fmb_2025 REG_2025_Beschluss_HH_Plan_Teil_I S. 30
+OK   Beleg fmb_2026 HH2026_T1 S. 31
+OK   Beleg fmb_2027 HH2027_T1 S. 35
+OK   Beleg ja23_anf REG_2023_JA_Jahresabschluss S. 85
+OK   Beleg ja23_end REG_2023_JA_Jahresabschluss S. 86
+OK   Beleg ja24_end REG_2024_JA_Jahresabschluss S. 92
+OK   Ist 2025 Z. 30 = Vorbericht-Tabelle HH 2027 
+OK   Ende 2022: HH 2024 ≈ JA 2023 (Anfangsbestand) 48036.9 / 48032.1
+OK   Beleg liq2027 HH2027_T1 S. 35
+OK   alle Jahre 2019–2025 Ist bereinigt besser als Plan 

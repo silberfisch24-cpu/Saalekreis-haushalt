@@ -34,6 +34,12 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
   unabhängig gegengeprüft** (leuna.de aus der Cloud gesperrt). Geprüft sind innere Stimmigkeit (B65 = B25; Δ B66–B16
   = 385.224 EUR) und der Modelllauf. Vor Übernahme in Faktentabellen erneut gegen die Leuna-PDFs prüfen.
 
+## Nachtrag 03.12.2026 abends (Auftrag P nach PR #67, Abgrenzung durch Koordinator)
+- Faktencheck FC-4 Grundsicherungsgesetz LSA § 4 / § 11 Abs. 3 FinAusglG: Ansätze 2027 SoBEZ 464.500 EUR (8,2 % der
+  84 % von 6.732.000 EUR) und Umsetzung SGB II (Land) 3.919.200 EUR (6,9 % von 56,8 Mio. EUR); Größenordnung plausibel,
+  Verteilungsverordnung nach § 4 Abs. 2 liegt nicht vor. Belege B71–B75, Quelle Q9.
+- ÖPNVG § 9 und AufnG § 2 hat der Koordinator an T8 gegeben.
+
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T7-05 Anh. 2 Bad Lauchstädt Ist 2025 „1.530.4“ (Druckfehler, ohne Einfluss auf die Zählung)
 - BEF-T7-01 Saldo lfd. VT Leuna 2023: Anh. 2 176.308,1 TEUR vs. Leuna-Schreiben 176.322.141,95 EUR

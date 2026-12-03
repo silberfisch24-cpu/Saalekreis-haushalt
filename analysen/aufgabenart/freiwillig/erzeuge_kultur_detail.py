@@ -7,6 +7,9 @@ Sucht alle Mittel, die die Kultureinrichtungen betreffen, auch außerhalb der Fa
   2. Verlagerung der allgemeinen Werterhaltung (Konten 521100/521101) von den Kulturprodukten in 11171
   3. Investitionen der Burg brutto: Auszahlungen, Fördermittel, Zuweisungen an/von der Stadt Querfurt
   4. Textstellen im Plan (alle Dokumente der Vorlage 2027) mit „Burg Querfurt“/„Burganlage“
+  0. Mehrjährig: Zuschussbedarf der acht Produkte des Amts 2023–2030 und die Konten 521100/521101 ab 2023, Ist 2023 und
+     Ansatz 2024 aus HH 2025 (db/haushalt_2025.sqlite, HH2025_T1), Ist 2024 und Ansatz 2025 aus HH 2026
+     (db/haushalt_2026.sqlite, HH2026_T1). Aus HH 2025 nur Produkte und Konten (von P geprüft), keine Anlagenzeilen.
 
 Ausgabe: KULTUR_DETAIL.md und kultur_fundstellen.csv im Ordner dieses Skripts.
 Aufruf aus dem Repo-Root: python3 -I analysen/aufgabenart/freiwillig/erzeuge_kultur_detail.py [--db PFAD]
@@ -44,8 +47,35 @@ def art_der_zeile(sachkonto, bezeichnung, betrag):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--db', default=os.path.join(ROOT, 'db', 'haushalt.sqlite'))
+    ap.add_argument('--db-2026', default=os.path.join(ROOT, 'db', 'haushalt_2026.sqlite'))
+    ap.add_argument('--db-2025', default=os.path.join(ROOT, 'db', 'haushalt_2025.sqlite'))
     a = ap.parse_args()
     c = sqlite3.connect(a.db)
+    # Spalten: (Verbindung, Planjahr, Planstand, Jahr, Art, Kopf, Dokument)
+    vor = []
+    for pfad, pj, dok, spalten in ((a.db_2025, 2025, 'HH2025_T1', ((2023, 'Ergebnis', 'Erg. 2023'), (2024, 'Ansatz', 'Plan 2024'))),
+                                   (a.db_2026, 2026, 'HH2026_T1', ((2024, 'Ergebnis', 'Erg. 2024'), (2025, 'Ansatz', 'Plan 2025')))):
+        if os.path.exists(pfad):
+            cx = sqlite3.connect(pfad)
+            vor += [(cx, pj, 'Beschluss', j, ar, kopf, dok) for j, ar, kopf in spalten]
+    neu = [(c, 2027, PS, j, ar, kopf, 'HH2027_T1') for j, ar, kopf in
+           ((2025, 'Ergebnis', 'Erg. 2025'), (2026, 'Ansatz', 'Plan 2026'), (2027, 'Ansatz', 'Plan 2027'),
+            (2030, 'Finanzplanung', 'FiPla 2030'))]
+
+    def wert_mj(sp, produkt, sachkonto=None):
+        cx, pj, ps, j, ar, _, dok = sp
+        q = ("SELECT SUM(betrag_eur), MIN(seite) FROM wert WHERE planjahr=? AND planstand=? AND plan='Ergebnisplan' "
+             "AND jahr=? AND art=? AND produkt_nr=? AND ")
+        par = [pj, ps, j, ar, produkt]
+        if sachkonto:
+            q += "ebene='konto' AND sachkonto=?"
+            par.append(sachkonto)
+        else:
+            q += "ebene='produkt' AND zeile_nr=25"
+        b, se = cx.execute(q, par).fetchone()
+        if b is None:
+            return None, None
+        return (b if sachkonto else -b), se
 
     def werte_zeile(zid):
         r = dict(c.execute("SELECT jahr, SUM(betrag_eur) FROM wert WHERE anlage_zeile_id=? AND planstand=? "
@@ -54,7 +84,34 @@ def main():
 
     md = ['# Burg Querfurt und Amt für Kultur und Sport – Mittel im gesamten Plan (HH 2027)', '',
           '> Automatisch erzeugt aus `db/haushalt.sqlite` (Planstand „Vorlage“). Beleg `HH2027_T1`, Seite in Klammern. '
-          'Fakt ohne Zusatz, eigene Rechnung [R]. Keine Bewertung.', '']
+          'Fakt ohne Zusatz, eigene Rechnung [R]. Keine Bewertung. Abschnitt 0 und die Spalten 2023/2024 in Abschnitt 2 '
+          'zusätzlich aus HH 2025 (`HH2025_T1`) und HH 2026 (`HH2026_T1`), beide Planstand „Beschluss“.', '']
+
+    # ---------- 0. Mehrjährig: Zuschussbedarf der Produkte des Amts ----------
+    namen = dict(c.execute("SELECT produkt_nr, bezeichnung FROM produkt WHERE produkt_nr IN (%s)" % ','.join('?' * len(KULTUR)),
+                           KULTUR).fetchall())
+    sp_alle = vor + neu
+    md += ['## 0. Zuschussbedarf der Produkte des Amts 05-2, 2023 bis 2030 [R]', '',
+           'Zuschussbedarf = negatives Ergebnis Zeile 25 des Teilergebnisplans. Seiten: HH 2025 / HH 2026 / HH 2027.', '',
+           '| Produkt | ' + ' | '.join(sp[5] for sp in sp_alle) + ' | S. |', '|---|' + '---:|' * len(sp_alle) + '---|']
+    summen = [0.0] * len(sp_alle)
+    for p in KULTUR:
+        vals = [wert_mj(sp, p) for sp in sp_alle]
+        for i, (b, _) in enumerate(vals):
+            summen[i] += b or 0
+        seiten = ' / '.join(str(next((se for (b, se), sp in zip(vals, sp_alle) if sp[6] == d and se), '–'))
+                            for d in ('HH2025_T1', 'HH2026_T1', 'HH2027_T1'))
+        md.append(f"| {p} {(namen.get(p) or '')[:45]} | " + ' | '.join(eur(b) if b is not None else '–' for b, _ in vals)
+                  + f" | {seiten} |")
+    md.append('| **Summe** | ' + ' | '.join(f"**{eur(x)}**" for x in summen) + ' | |')
+    md.append('')
+    k = {sp[5]: x for sp, x in zip(sp_alle, summen)}
+    if 'Erg. 2023' in k:
+        md += [f"- [R] Ist: {eur(k['Erg. 2023'])} EUR (2023), {eur(k['Erg. 2024'])} EUR (2024), {eur(k['Erg. 2025'])} EUR "
+               f"(2025); Plan 2027 {eur(k['Plan 2027'])} EUR. Plan-Ist: Ansatz 2024 {eur(k['Plan 2024'])} EUR gegen Ist "
+               f"{eur(k['Erg. 2024'])} EUR ({(k['Erg. 2024'] - k['Plan 2024']) / k['Plan 2024'] * 100:+.0f} %), Ansatz 2025 "
+               f"{eur(k['Plan 2025'])} EUR gegen Ist {eur(k['Erg. 2025'])} EUR "
+               f"({(k['Erg. 2025'] - k['Plan 2025']) / k['Plan 2025'] * 100:+.0f} %).", '']
 
     # ---------- 1. Anlagenzeilen ----------
     q = """SELECT zeile_id, anlage, produkt_nr, sachkonto, massnahme_nr, kontext, bezeichnung, bemerkung, seite
@@ -86,8 +143,11 @@ def main():
 
     # ---------- 2. Verlagerung Werterhaltung ----------
     md += ['## 2. Allgemeine Werterhaltung und Wartung: Verlagerung nach 11171', '',
-           'Konten 521100 (allgemeine Werterhaltung) und 521101 (Wartung baulicher Anlagen), Teilergebnispläne:', '',
-           '| Konto | Produkt | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | S. |', '|---|---|---:|---:|---:|---:|---|']
+           'Konten 521100 (allgemeine Werterhaltung) und 521101 (Wartung baulicher Anlagen), Teilergebnispläne; '
+           'Seiten HH 2025 / HH 2026 / HH 2027:', '',
+           '| Konto | Produkt | Erg. 2023 | Erg. 2024 | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | S. |',
+           '|---|---|---:|---:|---:|---:|---:|---:|---|']
+    sp_ist = [sp for sp in vor if sp[4] == 'Ergebnis']
     summe = {}
     for k in ('521100', '521101'):
         for p in ('11171', '25211', '25212', '25213', '26311', '26312', '26313'):
@@ -97,7 +157,10 @@ def main():
                 continue
             s = c.execute("SELECT MIN(seite) FROM wert WHERE planstand=? AND ebene='konto' AND plan='Ergebnisplan' "
                           "AND sachkonto=? AND produkt_nr=?", (PS, k, p)).fetchone()[0]
-            md.append(f"| {k} | {p} | " + ' | '.join(eur(r.get(j, 0)) for j in range(2025, 2029)) + f" | {s} |")
+            alt = [wert_mj(sp, p, k) for sp in sp_ist]
+            md.append(f"| {k} | {p} | " + ' | '.join(eur(v) if v is not None else '–' for v, _ in alt) + ' | ' +
+                      ' | '.join(eur(r.get(j, 0)) for j in range(2025, 2029)) + ' | ' +
+                      ' / '.join(str(se or '–') for _, se in alt) + f" / {s} |")
             for j in range(2025, 2029):
                 summe[(k, p != '11171', j)] = summe.get((k, p != '11171', j), 0) + (r.get(j) or 0)
     md.append('')

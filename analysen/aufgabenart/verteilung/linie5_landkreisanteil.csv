@@ -2,3 +2,9 @@ haushaltsjahr|wertart|landkreisanteil_eur|landesmittel_p8_eur|zahlung_gesamt_eur
 2025|Ergebnis|2383064.56|437851.44|2820916.00|HH2027_T1|71|Tabelle Verwaltung
 2026|Ansatz|2844300.00|500000.00|3344300.00|HH2027_T1|71|Tabelle Verwaltung
 2027|Ansatz|2891000.00|500000.00|3391000.00|HH2027_T1|71|Tabelle Verwaltung
+2024|Ergebnis|1793105.29|470668.00|2263773.29|HH2026_T1|66|Tabelle Verwaltung (RE 2024); Zahlung 2024 über Konto 54711.531200
+2025|Ansatz|2321000.00|500000.00|2821000.00|HH2026_T1|66|Tabelle Verwaltung (Plan 2025)
+2026|Ansatz|2592800.00|500000.00|3092800.00|HH2026_T1|66|Tabelle Verwaltung (Plan 2026)
+2023|Ergebnis|1625595.14|421355.46|2046950.60|HH2025_T1|62|Tabelle Verwaltung (RE 2023)
+2024|Ansatz|1723200.00|500000.00|2223200.00|HH2025_T1|62|Tabelle Verwaltung (Plan 2024); Landesmittel aus Differenz Zahlung − Landkreisanteil [R]
+2025|Ansatz|2321000.00|500000.00|2821000.00|HH2025_T1|62|Tabelle Verwaltung (Plan 2025); Landesmittel aus Differenz Zahlung − Landkreisanteil [R]

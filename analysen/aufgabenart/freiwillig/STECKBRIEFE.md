@@ -1,6 +1,6 @@
 # Steckbriefe: freiwillige Leistungen und vergleichbare Zuwendungen – HH 2027
 
-> Automatisch erzeugt aus `db/haushalt.sqlite` (Planstand „Vorlage“, BV 062/2026). Beträge in EUR. Beleg: `HH2027_T1`, Seite in Klammern. Einstufung aus `analysen/aufgabenart/katalog_produkte.csv`. **Keine Bewertung** – „Auffälligkeiten“ sind rechnerische Hinweise (Schwelle E-011: 50 TEUR und 5 % oder ab 250 TEUR).
+> Automatisch erzeugt aus `db/haushalt.sqlite` (Planstand „Vorlage“, BV 062/2026); Ist 2024 und Ansatz 2025 aus `db/haushalt_2026.sqlite` (Beschluss, BV 871/2025, Beleg `HH2026_T1`). Beträge in EUR. Beleg: `HH2027_T1`, Seite in Klammern. Einstufung aus `analysen/aufgabenart/katalog_produkte.csv`. **Keine Bewertung** – „Auffälligkeiten“ sind rechnerische Hinweise (Schwelle E-011: 50 TEUR und 5 % oder ab 250 TEUR).
 
 ## 1 Kultur und Museen
 
@@ -12,22 +12,22 @@
 - **Produktbeschreibung** (501): - Verwaltung, Erforschung und Erweiterung von Sammlungen, Fortschreibung des Sammlungskonzepts - Aufbewahrung und Pflege der Sammlungen - Wissenschaftliche Inventarisierung und Dokumentation, Ankauf, Schenkung, Ausleihen, Führung einer Präsenzbibliothek - Durchführung von Dauer- und Sonderausstellungen - Vermittlung von Ausstellungsinhalten, Burgführungen - Vorbereitung und Durchführung von Vorträgen, Museumspädagogischen Projekttagen und sonstigen Veranstaltungen in Burgkirche, Bildersaal, Museumscafé, Ottonenkeller und Südbastion - Ausbildung von Praktikanten, Weiterbildung für Lehrer - Publ…
 - **Ziele** (501): - Vermarktung als eine der größten mittelalterlichen Burgen Deutschlands - Umbau der Dauerausstellung 2027/2028 "Burg Querfurt - 1.000 Jahre Geschichte" - 1 bis 2 Sonderausstellungen in der kleinen Galerie - technische & inhaltliche Überarbeitung der Dauerausstellung "Leben in Krieg & Frieden" - Aktualisierung Ausstellung "Ur- und Frühgeschichte", begleitend mit aktuellen Ergebnissen der archäologischen Ausgrabungen auf dem Burghof - Fortführung etablierter Veranstaltungen u.a. Burg erwacht, Sommerkino, Weihnachtszauber - Etablierung neuer Veranstaltungen, z. B. in Zusammenarbeit mit der Staat…
 
-Der Zuschussbedarf sinkt 2027 um 288 TEUR auf 1,7 Mio. EUR (Vorjahr 2,0 Mio. EUR, −14 %; S. 504). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen (−160 TEUR, Konto 521100, S. 503) und Besondere Verwaltungs- und Betriebsaufwendg. (−86 TEUR, Konto 527113, S. 503). Gegenläufig entwickelt sich Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit (+56 TEUR, Konto 527117, S. 503). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 2,9 Mio. EUR (+69 %). Auffällig [R]: Die allgemeine Werterhaltung und Wartung der Burg (2026 zusammen 199 TEUR, Konten 521100 und 521101, S. 503) steht ab 2027 nicht mehr im Produkt, sondern gesammelt im Produkt 11171 Immobilienmanagement (S. 97, 716); der Rückgang 2027 ist deshalb zum großen Teil eine Verlagerung und keine Einsparung. Investitionen [R]: 2027 sind 3,9 Mio. EUR Auszahlungen geplant, davon 3,2 Mio. EUR aus Fördermitteln von Bund und Land und Zuweisungen der Stadt Querfurt; der Eigenanteil des Landkreises beträgt 651 TEUR (S. 108–109, 114). Den Sprung 2030 trägt die Sanierung des Fürstenhauses mit 1,2 Mio. EUR (S. 98). Alle Fundstellen außerhalb des Produkts: KULTUR_DETAIL.md.
+Der Zuschussbedarf sinkt 2027 um 288 TEUR auf 1,7 Mio. EUR (Vorjahr 2,0 Mio. EUR, −14 %; S. 504). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen (−160 TEUR, Konto 521100, S. 503) und Besondere Verwaltungs- und Betriebsaufwendg. (−86 TEUR, Konto 527113, S. 503). Gegenläufig entwickelt sich Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit (+56 TEUR, Konto 527117, S. 503). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 2,9 Mio. EUR (+69 %). Auffällig [R]: Die allgemeine Werterhaltung und Wartung der Burg (2026 zusammen 199 TEUR, Konten 521100 und 521101, S. 503) steht ab 2027 nicht mehr im Produkt, sondern gesammelt im Produkt 11171 Immobilienmanagement (S. 97, 716); der Rückgang 2027 ist deshalb zum großen Teil eine Verlagerung und keine Einsparung. Investitionen [R]: 2027 sind 3,9 Mio. EUR Auszahlungen geplant, davon 3,2 Mio. EUR aus Fördermitteln von Bund und Land und Zuweisungen der Stadt Querfurt; der Eigenanteil des Landkreises beträgt 651 TEUR (S. 108–109, 114). Den Sprung 2030 trägt die Sanierung des Fürstenhauses mit 1,2 Mio. EUR (S. 98). Alle Fundstellen außerhalb des Produkts: KULTUR_DETAIL.md. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 1,3 Mio. EUR (HH2025_T1 S. 519), im Ist 2024 bei 2,0 Mio. EUR (HH2026_T1 S. 520) und im Ist 2025 bei 1,7 Mio. EUR. Plan-Ist: 2024 lag das Ergebnis um 423 TEUR (26 %) über dem Ansatz laut Haushalt 2025 (1,6 Mio. EUR, HH2025_T1 S. 519); 2025 blieb das Ergebnis um 185 TEUR (10 %) unter dem Ansatz laut Haushalt 2026 (1,9 Mio. EUR, HH2026_T1 S. 520). Den Ansatz 2026 führt der Plan 2027 mit 2,0 Mio. EUR; beschlossen waren 1,9 Mio. EUR (HH2026_T1 S. 520).
 
-**Teilergebnisplan** (504)
+**Teilergebnisplan** (504; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 519; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 520)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 357.700 | 556.800 | 588.500 | 703.800 | 655.200 | 672.200 |
-| Personalaufwendungen | 589.203 | 708.100 | 698.900 | 722.300 | 730.300 | 744.200 |
-| Sach- und Dienstleistungen | 1.060.619 | 1.019.900 | 820.100 | 916.000 | 743.300 | 1.957.200 |
-| Transferaufwendungen | 0 | 0 | 0 | 2.500 | 0 | 0 |
-| Sonstige ord. Aufwendungen | 118.555 | 125.100 | 85.800 | 86.500 | 83.100 | 84.300 |
-| Abschreibungen | 200.229 | 605.200 | 601.800 | 667.200 | 683.100 | 687.100 |
-| Ordentliche Aufwendungen | 1.968.605 | 2.458.300 | 2.206.600 | 2.394.500 | 2.239.800 | 3.472.800 |
-| Erträge interne Leistungen | 400 | 4.800 | 4.800 | 4.800 | 4.800 | 4.800 |
-| Aufwendungen interne Leistungen | 92.617 | 114.700 | 109.800 | 109.800 | 109.800 | 109.800 |
-| Ergebnis (− = Zuschussbedarf) | -1.703.122 | -2.011.400 | -1.723.100 | -1.795.700 | -1.689.600 | -2.905.600 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 285.622 | 662.900 | 407.542 | 547.300 | 357.700 | 556.800 | 588.500 | 703.800 | 655.200 | 672.200 |
+| Personalaufwendungen | 543.129 | 526.500 | 554.186 | 488.600 | 589.203 | 708.100 | 698.900 | 722.300 | 730.300 | 744.200 |
+| Sach- und Dienstleistungen | 675.376 | 1.056.200 | 1.383.664 | 1.188.700 | 1.060.619 | 1.019.900 | 820.100 | 916.000 | 743.300 | 1.957.200 |
+| Transferaufwendungen | 900 | 2.200 | 0 | 0 | 0 | 0 | 0 | 2.500 | 0 | 0 |
+| Sonstige ord. Aufwendungen | 138.501 | 41.000 | 215.703 | 60.400 | 118.555 | 125.100 | 85.800 | 86.500 | 83.100 | 84.300 |
+| Abschreibungen | 178.336 | 540.000 | 193.946 | 590.300 | 200.229 | 605.200 | 601.800 | 667.200 | 683.100 | 687.100 |
+| Ordentliche Aufwendungen | 1.536.241 | 2.165.900 | 2.347.499 | 2.328.000 | 1.968.605 | 2.458.300 | 2.206.600 | 2.394.500 | 2.239.800 | 3.472.800 |
+| Erträge interne Leistungen | 240 | 700 | 90 | 800 | 400 | 4.800 | 4.800 | 4.800 | 4.800 | 4.800 |
+| Aufwendungen interne Leistungen | 87.828 | 101.000 | 86.079 | 108.300 | 92.617 | 114.700 | 109.800 | 109.800 | 109.800 | 109.800 |
+| Ergebnis (− = Zuschussbedarf) | -1.338.208 | -1.603.300 | -2.025.947 | -1.888.200 | -1.703.122 | -2.011.400 | -1.723.100 | -1.795.700 | -1.689.600 | -2.905.600 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 26.7 %; Personalanteil an den Aufwendungen: 31.7 %.
 
@@ -172,7 +172,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 26.7 %; Personalanteil an den Aufwen
 - *Bewertung:* **bestätigt**. Der geförderte Betrag ergibt sich aus Fördermitteln und Spende.
 
 
-**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 2,0 Mio. EUR auf 1,7 Mio. EUR (−288 TEUR, −14 %). Konto 521100 Unterhaltung Grundstücke, bauliche Anlagen sinkt von 160 TEUR auf 0 EUR (−160 TEUR, −100 %) (S. 503). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we steigt von 0 EUR auf 50 TEUR (+50 TEUR) (S. 503). Konto 527113 Besondere Verwaltungs- und Betriebsaufwendg. sinkt von 90 TEUR auf 4 TEUR (−86 TEUR, −96 %) (S. 503). Konto 527117 Besondere Verwaltungs- und Betriebsaufwendungen -  steigt von 0 EUR auf 56 TEUR (+56 TEUR) (S. 503). [R] Zuschussbedarf 2027 je „Besucherzahlen“ (Plan 50.000, S. 501): 34 EUR. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung von 1,7 Mio. EUR auf 2,9 Mio. EUR (+1,2 Mio. EUR, +69 %).
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 2,0 Mio. EUR auf 1,7 Mio. EUR (−288 TEUR, −14 %). Plan-Ist 2025: Das Ergebnis (1,7 Mio. EUR) weicht vom Ansatz 2025 laut Haushalt 2026 (1,9 Mio. EUR, HH2026_T1 S. 520) um −185 TEUR, −10 % ab. Konto 521100 Unterhaltung Grundstücke, bauliche Anlagen sinkt von 160 TEUR auf 0 EUR (−160 TEUR, −100 %) (S. 503). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we steigt von 0 EUR auf 50 TEUR (+50 TEUR) (S. 503). Konto 527113 Besondere Verwaltungs- und Betriebsaufwendg. sinkt von 90 TEUR auf 4 TEUR (−86 TEUR, −96 %) (S. 503). Konto 527117 Besondere Verwaltungs- und Betriebsaufwendungen -  steigt von 0 EUR auf 56 TEUR (+56 TEUR) (S. 503). [R] Zuschussbedarf 2027 je „Besucherzahlen“ (Plan 50.000, S. 501): 34 EUR. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung von 1,7 Mio. EUR auf 2,9 Mio. EUR (+1,2 Mio. EUR, +69 %).
 
 **Bewertung:** – (Christian)
 
@@ -186,21 +186,21 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 26.7 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (497): - Verwaltung, Erforschung und Erweiterung von Sammlungen, Fortschreibung des Sammlungskonzepts - Aufbewahrung und Pflege der Sammlungen - Vorbereitung und Durchführung von Dauer- und Sonderausstellungen - Vermittlung von Ausstellungsinhalten, Führungen durch Ausstellungen und Schloss - Durchführung von Vorträgen, Projekttagen und sonstigen Veranstaltungen - Ausbildung von Praktikanten, Weiterbildung für Lehrer - Publikationen und Öffentlichkeitsarbeit - Verkauf von Souvenirs und Literatur
 - **Ziele** (497): - Intensivierung der Kulturpflege in der Region Merseburg - Verbesserung der kulturhistorischen Bildung von Erwachsenen und Kindern - Förderung der Identifikation der Bevölkerung mit ihrer Heimatgeschichte - Steigerung der Attraktivität der Region für Touristen durch Publikationen über die Heimatgeschichte sowie über die Durchführung der Ausstellungen und Veranstaltungen - Vorbereitung von zwei Sonderausstellungen zur Beibehaltung der Besucherzahlen unter Beibehaltung des Kostendeckungsgrades - Vorbereitung, Redaktion und Druck der Publikation ,,Merseburger Kreiskalender"
 
-Der Zuschussbedarf sinkt 2027 um 82 TEUR auf 1,0 Mio. EUR (Vorjahr 1,1 Mio. EUR, −8 %; S. 500). Den Rückgang tragen vor allem Aufwendungen ILV (−75 TEUR, Konto 581100, S. 500) und Dienstaufwendungen für Beamte (−52 TEUR, Konto 501100, S. 498). Gegenläufig entwickelt sich Dienstaufwendungen für tariflich Beschäftigte (+55 TEUR, Konto 501200, S. 498). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,1 Mio. EUR (+8 %). Auffällig [R]: Die allgemeine Werterhaltung und Wartung (2026 zusammen 24 TEUR, S. 499) steht ab 2027 gesammelt im Produkt 11171 Immobilienmanagement (S. 97, 716).
+Der Zuschussbedarf sinkt 2027 um 82 TEUR auf 1,0 Mio. EUR (Vorjahr 1,1 Mio. EUR, −8 %; S. 500). Den Rückgang tragen vor allem Aufwendungen ILV (−75 TEUR, Konto 581100, S. 500) und Dienstaufwendungen für Beamte (−52 TEUR, Konto 501100, S. 498). Gegenläufig entwickelt sich Dienstaufwendungen für tariflich Beschäftigte (+55 TEUR, Konto 501200, S. 498). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,1 Mio. EUR (+8 %). Auffällig [R]: Die allgemeine Werterhaltung und Wartung (2026 zusammen 24 TEUR, S. 499) steht ab 2027 gesammelt im Produkt 11171 Immobilienmanagement (S. 97, 716). Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 834 TEUR (HH2025_T1 S. 515), im Ist 2024 bei 901 TEUR (HH2026_T1 S. 516) und im Ist 2025 bei 1,0 Mio. EUR. Plan-Ist: 2024 blieb das Ergebnis um 120 TEUR (12 %) unter dem Ansatz laut Haushalt 2025 (1,0 Mio. EUR, HH2025_T1 S. 515); 2025 blieb das Ergebnis um 215 TEUR (17 %) unter dem Ansatz laut Haushalt 2026 (1,2 Mio. EUR, HH2026_T1 S. 516).
 
-**Teilergebnisplan** (500)
+**Teilergebnisplan** (500; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 515; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 516)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 106.629 | 95.700 | 89.500 | 77.700 | 79.500 | 119.500 |
-| Personalaufwendungen | 697.855 | 701.000 | 688.600 | 702.200 | 720.600 | 735.000 |
-| Sach- und Dienstleistungen | 255.090 | 235.500 | 206.600 | 220.300 | 203.800 | 277.900 |
-| Transferaufwendungen | 0 | 0 | 5.700 | 14.800 | 0 | 0 |
-| Sonstige ord. Aufwendungen | 20.470 | 24.900 | 23.100 | 23.200 | 23.200 | 23.200 |
-| Abschreibungen | 41.442 | 24.500 | 48.800 | 47.700 | 51.300 | 50.000 |
-| Ordentliche Aufwendungen | 1.014.857 | 985.900 | 972.800 | 1.008.200 | 998.900 | 1.086.100 |
-| Aufwendungen interne Leistungen | 116.753 | 192.900 | 117.800 | 117.800 | 117.800 | 117.800 |
-| Ergebnis (− = Zuschussbedarf) | -1.024.981 | -1.083.100 | -1.001.100 | -1.048.300 | -1.037.200 | -1.084.400 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 167.496 | 86.100 | 80.768 | 71.000 | 106.629 | 95.700 | 89.500 | 77.700 | 79.500 | 119.500 |
+| Personalaufwendungen | 604.389 | 662.700 | 663.258 | 625.900 | 697.855 | 701.000 | 688.600 | 702.200 | 720.600 | 735.000 |
+| Sach- und Dienstleistungen | 235.885 | 284.500 | 167.730 | 452.200 | 255.090 | 235.500 | 206.600 | 220.300 | 203.800 | 277.900 |
+| Transferaufwendungen | 900 | 2.200 | 0 | 0 | 0 | 0 | 5.700 | 14.800 | 0 | 0 |
+| Sonstige ord. Aufwendungen | 24.898 | 21.200 | 16.936 | 22.000 | 20.470 | 24.900 | 23.100 | 23.200 | 23.200 | 23.200 |
+| Abschreibungen | 26.906 | 22.700 | 24.794 | 26.100 | 41.442 | 24.500 | 48.800 | 47.700 | 51.300 | 50.000 |
+| Ordentliche Aufwendungen | 892.979 | 993.300 | 872.717 | 1.126.200 | 1.014.857 | 985.900 | 972.800 | 1.008.200 | 998.900 | 1.086.100 |
+| Aufwendungen interne Leistungen | 108.316 | 113.800 | 108.730 | 184.700 | 116.753 | 192.900 | 117.800 | 117.800 | 117.800 | 117.800 |
+| Ergebnis (− = Zuschussbedarf) | -833.799 | -1.021.000 | -900.679 | -1.239.900 | -1.024.981 | -1.083.100 | -1.001.100 | -1.048.300 | -1.037.200 | -1.084.400 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 9.2 %; Personalanteil an den Aufwendungen: 70.8 %.
 
@@ -298,7 +298,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.2 %; Personalanteil an den Aufwend
 - S. 117: „…Wettin 42415 B04 Sporthalle Landsberg 42416 B04 Zweifeldsporthalle Bad Dürrenberg 5 25211 B05 Kulturhistorisches Museum Schloss Merseburg 25212 B05 Burg Querfurt 25213 B05 Kreisbauernmuseum 26311 B04 Kreismusikschule "Johann Joachim Quantz" Merseburg 26312 B04 Kreismusikschule "Johann Joachim Quantz", Außenstelle Querfurt 26313 B04 Kreismusikschule "Carl Loewe" Halle 28121 B05 Kulturförderung 4211…“
 - S. 202: „…202 Anlage zum Teilplan 25211 Kulturhistorisches Museum Schloss Merseburg A. Beamte Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Erläuterungen Laufbahngruppe/ gruppe Haushaltsjahres des laufenden besetzten Amtsbezeichnung 2027 Haushaltsjahres Stellen am 30.6 2026 de…“
 
-**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 1,1 Mio. EUR auf 1,0 Mio. EUR (−82 TEUR, −8 %). Konto 501100 Dienstaufwendungen für Beamte sinkt von 52 TEUR auf 0 EUR (−52 TEUR, −100 %) (S. 498). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 470 TEUR auf 525 TEUR (+55 TEUR, +12 %) (S. 498). Konto 581100 Aufwendungen ILV sinkt von 193 TEUR auf 118 TEUR (−75 TEUR, −39 %) (S. 500). [R] Zuschussbedarf 2027 je „Besucherzahlen“ (Plan 15.000, S. 497): 67 EUR.
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 1,1 Mio. EUR auf 1,0 Mio. EUR (−82 TEUR, −8 %). Plan-Ist 2025: Das Ergebnis (1,0 Mio. EUR) weicht vom Ansatz 2025 laut Haushalt 2026 (1,2 Mio. EUR, HH2026_T1 S. 516) um −215 TEUR, −17 % ab. Konto 501100 Dienstaufwendungen für Beamte sinkt von 52 TEUR auf 0 EUR (−52 TEUR, −100 %) (S. 498). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 470 TEUR auf 525 TEUR (+55 TEUR, +12 %) (S. 498). Konto 581100 Aufwendungen ILV sinkt von 193 TEUR auf 118 TEUR (−75 TEUR, −39 %) (S. 500). [R] Zuschussbedarf 2027 je „Besucherzahlen“ (Plan 15.000, S. 497): 67 EUR.
 
 **Bewertung:** – (Christian)
 
@@ -312,21 +312,21 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.2 %; Personalanteil an den Aufwend
 - **Produktbeschreibung** (505): - Verwaltung, Erforschung und Erweiterung der Sammlung - Fortschreibung des Sammlungskonzepts, Aufbewahrung und Pflege der Sammlung - Wissenschaftliche Inventarisierung und Dokumentation - Ankauf, Schenkung, Ausleihung; Führung einer Präsenzbibliothek - Durchführung von Dauer- und Sonderausstellungen - Führungen durch die Ausstellung - Vermittlung von Ausstellungsinhalten - Vorbereitung und Durchführung von Vorträgen, Museumspädagogischen Projekttagen und sonstigen Veranstaltungen im Bereich des Bauernmuseums - Ausbildung von Praktikanten, Weiterbildung für Lehrer - Publikationen und Öffentlic…
 - **Ziele** (505): - Intensivierung der Kulturpflege des Landkreises und der Region Querfurt - Verbesserung der kulturhistorischen Bildung von Erwachsenen und Kindern - Förderung der Identifikation der Bevölkerung mit ihrer Heimatgeschichte - Steigerung der Attraktivität der Region für die Bevölkerung und Touristen, insbesondere durch Publikationen über die Heimatgeschichte sowie über die Durchführung von Ausstellungen und Veranstaltungen - Bewerbung der neuen Imkerei-Ausstellung
 
-Der Zuschussbedarf steigt 2027 um 4 TEUR auf 396 TEUR (Vorjahr 392 TEUR, +1 %; S. 508). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+32 TEUR, Konto 501200, S. 506) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+8 TEUR, Konto 503200, S. 506). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 524 TEUR (+32 %). Auffällig [R]: Die Werterhaltung (2026 zusammen 18 TEUR, S. 506) steht ab 2027 im Produkt 11171 (S. 97). Die Investitionsmaßnahme „Bauernmuseum“ (2027 45 TEUR, 2028 380 TEUR) wird im Produkt 25212 Burg Querfurt geführt und über den städtebaulichen Denkmalschutz der Stadt Querfurt finanziert (S. 108–109).
+Der Zuschussbedarf steigt 2027 um 4 TEUR auf 396 TEUR (Vorjahr 392 TEUR, +1 %; S. 508). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+32 TEUR, Konto 501200, S. 506) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+8 TEUR, Konto 503200, S. 506). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 524 TEUR (+32 %). Auffällig [R]: Die Werterhaltung (2026 zusammen 18 TEUR, S. 506) steht ab 2027 im Produkt 11171 (S. 97). Die Investitionsmaßnahme „Bauernmuseum“ (2027 45 TEUR, 2028 380 TEUR) wird im Produkt 25212 Burg Querfurt geführt und über den städtebaulichen Denkmalschutz der Stadt Querfurt finanziert (S. 108–109). Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 244 TEUR (HH2025_T1 S. 522), im Ist 2024 bei 283 TEUR (HH2026_T1 S. 523) und im Ist 2025 bei 372 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 2 TEUR (1 %) unter dem Ansatz laut Haushalt 2025 (284 TEUR, HH2025_T1 S. 522); 2025 blieb das Ergebnis um 69 TEUR (16 %) unter dem Ansatz laut Haushalt 2026 (441 TEUR, HH2026_T1 S. 523). Den Ansatz 2026 führt der Plan 2027 mit 392 TEUR; beschlossen waren 417 TEUR (HH2026_T1 S. 523); der 1. Nachtrag 2026 änderte Dauerausstellung Imkerei -> Umsetzung in Investition um −50 TEUR (HH2026_NT1 S. 20), Dauerausstellung Imkerei -> Umsetzung aus Ergebnishaushalt um +50 TEUR (HH2026_NT1 S. 22).
 
-**Teilergebnisplan** (508)
+**Teilergebnisplan** (508; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 522; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 523)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 32.562 | 28.500 | 40.300 | 41.400 | 41.300 | 40.700 |
-| Personalaufwendungen | 175.809 | 171.300 | 209.600 | 213.500 | 218.800 | 223.000 |
-| Sach- und Dienstleistungen | 180.817 | 211.000 | 188.600 | 191.600 | 196.100 | 302.000 |
-| Sonstige ord. Aufwendungen | 19.086 | 7.200 | 3.800 | 3.800 | 3.800 | 3.800 |
-| Abschreibungen | 9.285 | 10.500 | 17.800 | 20.900 | 20.400 | 19.500 |
-| Ordentliche Aufwendungen | 384.996 | 400.000 | 419.800 | 429.800 | 439.100 | 548.300 |
-| Erträge interne Leistungen | 800 | 4.800 | 4.800 | 4.800 | 4.800 | 4.800 |
-| Aufwendungen interne Leistungen | 20.309 | 25.700 | 21.200 | 21.200 | 21.200 | 21.200 |
-| Ergebnis (− = Zuschussbedarf) | -371.944 | -392.400 | -395.900 | -404.800 | -414.200 | -524.000 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 17.125 | 38.100 | 24.330 | 26.300 | 32.562 | 28.500 | 40.300 | 41.400 | 41.300 | 40.700 |
+| Personalaufwendungen | 107.144 | 125.900 | 133.610 | 253.900 | 175.809 | 171.300 | 209.600 | 213.500 | 218.800 | 223.000 |
+| Sach- und Dienstleistungen | 129.145 | 168.000 | 148.852 | 183.000 | 180.817 | 211.000 | 188.600 | 191.600 | 196.100 | 302.000 |
+| Sonstige ord. Aufwendungen | 1.242 | 3.500 | 2.344 | 3.800 | 19.086 | 7.200 | 3.800 | 3.800 | 3.800 | 3.800 |
+| Abschreibungen | 9.193 | 9.000 | 8.730 | 9.900 | 9.285 | 10.500 | 17.800 | 20.900 | 20.400 | 19.500 |
+| Ordentliche Aufwendungen | 246.724 | 306.400 | 293.535 | 450.600 | 384.996 | 400.000 | 419.800 | 429.800 | 439.100 | 548.300 |
+| Erträge interne Leistungen | 60 | 700 | 300 | 800 | 800 | 4.800 | 4.800 | 4.800 | 4.800 | 4.800 |
+| Aufwendungen interne Leistungen | 14.383 | 16.900 | 14.064 | 17.900 | 20.309 | 25.700 | 21.200 | 21.200 | 21.200 | 21.200 |
+| Ergebnis (− = Zuschussbedarf) | -243.922 | -284.500 | -282.970 | -441.400 | -371.944 | -392.400 | -395.900 | -404.800 | -414.200 | -524.000 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 9.6 %; Personalanteil an den Aufwendungen: 49.9 %.
 
@@ -419,7 +419,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.6 %; Personalanteil an den Aufwend
 - S. 98: „…an. Gebäude inkl. Heizungserneuerung Fürstenhaus 0,0 0,0 0,0 0,0 1.200,0 25212-521102 gesamt 0,0 50,0 130,0 0,0 1.200,0 Bauernmuseum 25213-521102-01.0424 Erneuerung / Instandsetzung Dachstuhl und Fachwerk 0,0 0,0 0,0 0,0 100,0 25213-521102 gesamt 0,0 0,0 0,0 0,0 100,0 24321 - zentrale schulbezogene Leistungen 24321-521100 allgemeine Werterhaltung 2.337,5 2.792,3 1.802,2 1.434,6 1.257,1 24321-52110…“
 - S. 108: „… 0,0 0,0 0,0 177,9 0,0 Lebendige Zentren Planung und Dachsanierung Scheune 25212-Q096104-01.1823 0,0 45,0 380,0 0,0 0,0 Bauernmuseum…“
 
-**Auffälligkeiten [Muster]:** Bis 2030 steigt der Zuschussbedarf laut Finanzplanung von 396 TEUR auf 524 TEUR (+128 TEUR, +32 %).
+**Auffälligkeiten [Muster]:** Plan-Ist 2025: Das Ergebnis (372 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (441 TEUR, HH2026_T1 S. 523) um −69 TEUR, −16 % ab. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung von 396 TEUR auf 524 TEUR (+128 TEUR, +32 %).
 
 **Bewertung:** – (Christian)
 
@@ -433,21 +433,21 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.6 %; Personalanteil an den Aufwend
 - **Produktbeschreibung** (519): - Entwicklung mittel- und langfrister Konzepte zur Gestaltung des kulturellen Lebens im Landkreis - Koordinierung, Initiierung und Unterstützung kultureller Aktivitäten mit Hilfe der kulturellen Einrichtungen und der Vereine des Landkreises in den Bereichen Kultur- und Heimatpflege, Lese- und Literaturförderung, freie Theaterförderung, Kunstförderung und Förderung der interkommunalen Zusammenarbeit - Fachliche Beratung und Anleitung der Vereine im Rahmen der Kulturarbeit und zur Umsetzung von Förderprogrammen - Entwicklung von Förder- und Veranstaltungskonzepten für den Landkreis - Ausreichen …
 - **Ziele** (519): - Intensivierung der Heimat- und Kulturpflege des Landkreises insbesondere im Rahmen der kulturellen ländlichen Entwicklung - Steigerung der Attraktivität und Verbesserung des überregionalen Bekanntheitsgrades des Landkreises - Förderung des Interesses der Einwohner für kulturelle Veranstaltungen, Kultur- und Heimatpflege - Ausnutzung aller Fördermaßnahmen des Landes Sachsen-Anhalt bzw. des Bundes für die Kultur- u. Heimatpflege
 
-Der Zuschussbedarf steigt 2027 um 6 TEUR auf 956 TEUR (Vorjahr 950 TEUR, +1 %; S. 521). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+17 TEUR, Konto 501200, S. 520) und Zuweisungen für laufende Zwecke vom Land (Ertrag −7 TEUR, Konto 414100, S. 520). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 970 TEUR.
+Der Zuschussbedarf steigt 2027 um 6 TEUR auf 956 TEUR (Vorjahr 950 TEUR, +1 %; S. 521). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+17 TEUR, Konto 501200, S. 520) und Zuweisungen für laufende Zwecke vom Land (Ertrag −7 TEUR, Konto 414100, S. 520). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 970 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 883 TEUR (HH2025_T1 S. 525), im Ist 2024 bei 893 TEUR (HH2026_T1 S. 526) und im Ist 2025 bei 871 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 25 TEUR (3 %) unter dem Ansatz laut Haushalt 2025 (918 TEUR, HH2025_T1 S. 525); 2025 blieb das Ergebnis um 58 TEUR (6 %) unter dem Ansatz laut Haushalt 2026 (929 TEUR, HH2026_T1 S. 526).
 
-**Teilergebnisplan** (521)
+**Teilergebnisplan** (521; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 525; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 526)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 450 | 14.000 | 0 | 7.000 | 0 | 7.000 |
-| Personalaufwendungen | 180.591 | 236.900 | 252.400 | 256.800 | 263.100 | 268.100 |
-| Sach- und Dienstleistungen | 23.494 | 52.100 | 30.100 | 35.100 | 30.100 | 35.100 |
-| Transferaufwendungen | 612.945 | 621.500 | 621.500 | 621.500 | 621.500 | 621.500 |
-| Sonstige ord. Aufwendungen | 58.251 | 59.300 | 59.400 | 59.400 | 59.400 | 59.400 |
-| Abschreibungen | 909 | 1.000 | 300 | 0 | 0 | 0 |
-| Ordentliche Aufwendungen | 876.190 | 970.800 | 963.700 | 972.800 | 974.100 | 984.100 |
-| Erträge interne Leistungen | 4.979 | 6.600 | 7.200 | 7.200 | 7.200 | 7.200 |
-| Ergebnis (− = Zuschussbedarf) | -870.761 | -950.200 | -956.500 | -958.600 | -966.900 | -969.900 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 531 | 5.000 | 7.000 | 0 | 450 | 14.000 | 0 | 7.000 | 0 | 7.000 |
+| Personalaufwendungen | 193.411 | 206.600 | 219.871 | 216.000 | 180.591 | 236.900 | 252.400 | 256.800 | 263.100 | 268.100 |
+| Sach- und Dienstleistungen | 38.270 | 60.300 | 27.711 | 38.100 | 23.494 | 52.100 | 30.100 | 35.100 | 30.100 | 35.100 |
+| Transferaufwendungen | 597.290 | 601.500 | 599.302 | 621.500 | 612.945 | 621.500 | 621.500 | 621.500 | 621.500 | 621.500 |
+| Sonstige ord. Aufwendungen | 57.280 | 58.600 | 58.032 | 58.600 | 58.251 | 59.300 | 59.400 | 59.400 | 59.400 | 59.400 |
+| Abschreibungen | 2.175 | 1.600 | 1.586 | 1.000 | 909 | 1.000 | 300 | 0 | 0 | 0 |
+| Ordentliche Aufwendungen | 888.427 | 928.600 | 906.501 | 935.200 | 876.190 | 970.800 | 963.700 | 972.800 | 974.100 | 984.100 |
+| Erträge interne Leistungen | 4.923 | 5.500 | 6.002 | 6.100 | 4.979 | 6.600 | 7.200 | 7.200 | 7.200 | 7.200 |
+| Ergebnis (− = Zuschussbedarf) | -882.972 | -918.100 | -893.499 | -929.100 | -870.761 | -950.200 | -956.500 | -958.600 | -966.900 | -969.900 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwendungen: 26.2 %.
 
@@ -501,7 +501,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 117: „… Kreismusikschule "Johann Joachim Quantz", Außenstelle Querfurt 26313 B04 Kreismusikschule "Carl Loewe" Halle 28121 B05 Kulturförderung 42111 B05 Förderung des Sports 53611 B05 Breitband 57111 B05 Wirtschaftsförderung 57511 B05 Tourismus…“
 - S. 209: „…209 Anlage zum Teilplan 28121 Kulturförderung A. Beamte Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Erläuterungen Laufbahngruppe/ gruppe Haushaltsjahres des laufenden besetzten Amtsbezeichnung 2027 Haushaltsjahres Stellen am 30.6 2026 des laufenden Haushaltsjahres …“
 
-**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
+**Auffälligkeiten [Muster]:** Plan-Ist 2025: Das Ergebnis (871 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (929 TEUR, HH2026_T1 S. 526) um −58 TEUR, −6 % ab.
 
 **Bewertung:** – (Christian)
 
@@ -512,12 +512,14 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Konten:** 28121.531703 (Ertragskonten mit −) · Einstufung Produkt 28121: freiwillig
 - **Hinweis:** Zuschuss an die Historische Kuranlagen und Goethe-Theater Bad Lauchstädt GmbH, Teil von 28121
 
-Der Betrag bleibt 2027 mit 410 TEUR nahezu unverändert (S. 520). Bis 2030 bleibt der Betrag laut Finanzplanung bei rund 410 TEUR.
+Der Betrag bleibt 2027 mit 410 TEUR nahezu unverändert (S. 520). Bis 2030 bleibt der Betrag laut Finanzplanung bei rund 410 TEUR. Mehrjährig [R]: Der Betrag lag im Ist 2023 bei 410 TEUR (HH2025_T1 S. 524), im Ist 2024 bei 410 TEUR (HH2026_T1 S. 525) und im Ist 2025 bei 410 TEUR. Plan-Ist: 2024 traf das Ergebnis den Ansatz laut Haushalt 2025 (410 TEUR, HH2025_T1 S. 524) fast genau; 2025 traf das Ergebnis den Ansatz laut Haushalt 2026 (410 TEUR, HH2026_T1 S. 525) fast genau.
 
-| Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
-|---|---|---:|---:|---:|---:|---:|---:|---|
-| 28121.531703 | Zuschüsse für laufende Zwecke an private Unternehmen | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 520 |
-| **Zuschussbedarf (netto)** | | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | |
+Spalten mit ² aus HH 2025 Beschluss (HH2025_T1 S. 524), mit ¹ aus HH 2026 Beschluss (HH2026_T1 S. 525).
+
+| Produkt.Konto | Bezeichnung | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 28121.531703 | Zuschüsse für laufende Zwecke an private Unternehmen | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 520 |
+| **Zuschussbedarf (netto)** | | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | |
 
 **Fundstellen im Plan** (Suchbegriffe: Goethe-Theater, Kuranlagen; alle Seiten: 58, 428, 519)
 
@@ -543,12 +545,14 @@ Der Betrag bleibt 2027 mit 410 TEUR nahezu unverändert (S. 520). Bis 2030 bleib
 - **Konten:** 28121.531801 (Ertragskonten mit −) · Einstufung Produkt 28121: freiwillig
 - **Hinweis:** Zuschuss an den Förderverein Erholungsgebiet Petersberg e. V., Teil von 28121
 
-Der Betrag bleibt 2027 mit 184 TEUR nahezu unverändert (S. 520). Bis 2030 bleibt der Betrag laut Finanzplanung bei rund 184 TEUR.
+Der Betrag bleibt 2027 mit 184 TEUR nahezu unverändert (S. 520). Bis 2030 bleibt der Betrag laut Finanzplanung bei rund 184 TEUR. Mehrjährig [R]: Der Betrag lag im Ist 2023 bei 164 TEUR (HH2025_T1 S. 524), im Ist 2024 bei 164 TEUR (HH2026_T1 S. 525) und im Ist 2025 bei 184 TEUR. Plan-Ist: 2024 traf das Ergebnis den Ansatz laut Haushalt 2025 (164 TEUR, HH2025_T1 S. 524) fast genau; 2025 traf das Ergebnis den Ansatz laut Haushalt 2026 (184 TEUR, HH2026_T1 S. 525) fast genau.
 
-| Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
-|---|---|---:|---:|---:|---:|---:|---:|---|
-| 28121.531801 | Zuschüsse | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | 520 |
-| **Zuschussbedarf (netto)** | | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | |
+Spalten mit ² aus HH 2025 Beschluss (HH2025_T1 S. 524), mit ¹ aus HH 2026 Beschluss (HH2026_T1 S. 525).
+
+| Produkt.Konto | Bezeichnung | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 28121.531801 | Zuschüsse | 164.000 | 164.000 | 164.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | 520 |
+| **Zuschussbedarf (netto)** | | 164.000 | 164.000 | 164.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | |
 
 **Fundstellen im Plan** (Suchbegriffe: Museum Petersberg, Erholungsgebiet Petersberg; alle Seiten: 58, 95, 519)
 
@@ -579,20 +583,20 @@ Der Betrag bleibt 2027 mit 184 TEUR nahezu unverändert (S. 520). Bis 2030 bleib
 - **Produktbeschreibung** (509): - Instrumental- u. Vokalunterricht im Einzel- und Gruppenunterricht (30 bzw.45 Min/Woche) - Musiktheoretische Ausbildung in Kursen - Gemeinschaftsmusizieren in Ensembles und Musikgruppen (bis 30 Teilnehmer bis 90 Min./Woche) - Begabtenförderung und Studienvorbereitende Ausbildung/Prüfungen - Ausbildung von Vorschulkindern im Rahmen der Musikalischen Früherziehung und Musikalischen Grundausbildung - Eltern-Kind-Kurse - Mal- und Zeichenunterricht auf Gruppenbasis - Durchführung von Konzerten - Erwerb, Wartung und Verleih von Instrumenten - Planung und Organisation des Unterrichtes - Schülerwerbu…
 - **Ziele** (509): - Solide Instrumental- oder Vokalausbildung in Verbindung mit musiktheoretischer Ausbildung - Begabtenförderung, Prüfungen, Studienvorbereitende Ausbildung - Förderung des Musizierens in Gruppen und Ensembles - Befähigung zu allgemeiner und spezieller musiktheoretischer Bildung und Kenntnisse - Anerziehung sozialer Kompetenz und der dafür erforderlichen Eigenschaften, wie Teamfähigkeit, Zuverlässigkeit, Ausdauer und Zielstrebigkeit - Vermittlung der theoretischen und praktischen Grundlagen für eine Musikausbildung und der Befähigung zu einfachen Musikformen im Rahmen der Früherziehung - Mal- u…
 
-Der Zuschussbedarf steigt 2027 um 318 TEUR auf 1,2 Mio. EUR (Vorjahr 838 TEUR, +38 %; S. 511). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+273 TEUR, Konto 501200, S. 510) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+70 TEUR, Konto 503200, S. 510). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,3 Mio. EUR (+9 %). Der Stellenplan führt für die Musikschulen 15,5 befristete Stellen Musikschullehrer (EG 9c) bis 31.12.2027 „Übernahme Honorarkräfte, vorbehaltlich Kreistagsbeschluss“ (S. 279). Auffällig [Muster]: Das Tarifkonto 501200 lag im Ist 2025 bei 1,1 Mio. EUR und im Ansatz 2026 bei 943 TEUR; der Anstieg 2027 ist zum Teil eine Rückkehr auf das Niveau des Ist (S. 510) [R].
+Der Zuschussbedarf steigt 2027 um 318 TEUR auf 1,2 Mio. EUR (Vorjahr 838 TEUR, +38 %; S. 511). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+273 TEUR, Konto 501200, S. 510) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+70 TEUR, Konto 503200, S. 510). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,3 Mio. EUR (+9 %). Der Stellenplan führt für die Musikschulen 15,5 befristete Stellen Musikschullehrer (EG 9c) bis 31.12.2027 „Übernahme Honorarkräfte, vorbehaltlich Kreistagsbeschluss“ (S. 279). Auffällig [Muster]: Das Tarifkonto 501200 lag im Ist 2025 bei 1,1 Mio. EUR und im Ansatz 2026 bei 943 TEUR; der Anstieg 2027 ist zum Teil eine Rückkehr auf das Niveau des Ist (S. 510) [R]. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 803 TEUR (HH2025_T1 S. 472), im Ist 2024 bei 958 TEUR (HH2026_T1 S. 476) und im Ist 2025 bei 934 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 7 TEUR (1 %) unter dem Ansatz laut Haushalt 2025 (966 TEUR, HH2025_T1 S. 472); 2025 blieb das Ergebnis um 83 TEUR (8 %) unter dem Ansatz laut Haushalt 2026 (1,0 Mio. EUR, HH2026_T1 S. 476).
 
-**Teilergebnisplan** (511)
+**Teilergebnisplan** (511; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 472; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 476)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 593.731 | 564.900 | 576.500 | 578.300 | 577.700 | 577.700 |
-| Personalaufwendungen | 1.370.133 | 1.221.400 | 1.570.600 | 1.602.000 | 1.647.400 | 1.677.000 |
-| Sach- und Dienstleistungen | 48.145 | 54.200 | 49.500 | 51.400 | 57.400 | 51.600 |
-| Sonstige ord. Aufwendungen | 9.330 | 10.500 | 10.400 | 10.400 | 10.600 | 10.400 |
-| Abschreibungen | 9.894 | 12.500 | 12.300 | 11.800 | 10.800 | 10.200 |
-| Ordentliche Aufwendungen | 1.437.502 | 1.298.600 | 1.642.800 | 1.675.600 | 1.726.200 | 1.749.200 |
-| Aufwendungen interne Leistungen | 90.003 | 103.900 | 89.500 | 89.500 | 89.500 | 89.500 |
-| Ergebnis (− = Zuschussbedarf) | -933.774 | -837.600 | -1.155.800 | -1.186.800 | -1.238.000 | -1.261.000 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 469.851 | 487.500 | 521.254 | 523.300 | 593.731 | 564.900 | 576.500 | 578.300 | 577.700 | 577.700 |
+| Personalaufwendungen | 1.131.146 | 1.291.900 | 1.337.675 | 1.360.300 | 1.370.133 | 1.221.400 | 1.570.600 | 1.602.000 | 1.647.400 | 1.677.000 |
+| Sach- und Dienstleistungen | 50.852 | 62.400 | 36.203 | 59.200 | 48.145 | 54.200 | 49.500 | 51.400 | 57.400 | 51.600 |
+| Sonstige ord. Aufwendungen | 9.221 | 8.900 | 9.353 | 9.300 | 9.330 | 10.500 | 10.400 | 10.400 | 10.600 | 10.400 |
+| Abschreibungen | 10.447 | 11.000 | 10.666 | 12.200 | 9.894 | 12.500 | 12.300 | 11.800 | 10.800 | 10.200 |
+| Ordentliche Aufwendungen | 1.201.666 | 1.374.200 | 1.393.897 | 1.441.000 | 1.437.502 | 1.298.600 | 1.642.800 | 1.675.600 | 1.726.200 | 1.749.200 |
+| Aufwendungen interne Leistungen | 70.786 | 78.800 | 85.832 | 99.300 | 90.003 | 103.900 | 89.500 | 89.500 | 89.500 | 89.500 |
+| Ergebnis (− = Zuschussbedarf) | -802.601 | -965.500 | -958.474 | -1.017.000 | -933.774 | -837.600 | -1.155.800 | -1.186.800 | -1.238.000 | -1.261.000 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 35.1 %; Personalanteil an den Aufwendungen: 95.6 %.
 
@@ -676,7 +680,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.1 %; Personalanteil an den Aufwen
 - *Bewertung:* **teilweise**. Die Stellen erklären das Personalniveau 2027, aber die Lehrkräfte waren schon 2025 tariflich beschäftigt; erklärungsbedürftig ist eher der niedrige Ansatz 2026.
 
 
-**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 838 TEUR auf 1,2 Mio. EUR (+318 TEUR, +38 %). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 943 TEUR auf 1,2 Mio. EUR (+273 TEUR, +29 %) (S. 510). Konto 503200 Beiträge zur gesetzlichen Sozialversicherung - tar steigt von 186 TEUR auf 256 TEUR (+70 TEUR, +37 %) (S. 510). [R] Zuschussbedarf 2027 je „Schüler“ (Plan 775, S. 509): 1.491 EUR.
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 838 TEUR auf 1,2 Mio. EUR (+318 TEUR, +38 %). Plan-Ist 2025: Das Ergebnis (934 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (1,0 Mio. EUR, HH2026_T1 S. 476) um −83 TEUR, −8 % ab. Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 943 TEUR auf 1,2 Mio. EUR (+273 TEUR, +29 %) (S. 510). Konto 503200 Beiträge zur gesetzlichen Sozialversicherung - tar steigt von 186 TEUR auf 256 TEUR (+70 TEUR, +37 %) (S. 510). [R] Zuschussbedarf 2027 je „Schüler“ (Plan 775, S. 509): 1.491 EUR.
 
 **Bewertung:** – (Christian)
 
@@ -690,20 +694,20 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.1 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (512): - Instrumental- und Vokalunterricht im Einzel- u. Gruppenunterricht (30 bzw.45 Min/Woche) - Musiktheoretische Ausbildung in Kursen (Gruppenbasis) - Gemeinschaftsmusizieren in Ensembles und Musikgruppen (bis 30 Teilnehmer bis 90 Min./Woche) - Mal- und Zeichenunterricht auf Gruppenbasis - Tanz- und Ballettausbildung in Gruppen und verschiedenen Stilrichtungen - Musikalische Frühförderung in der Elementarausbildung auf Gruppenbasis - Behindertenausbildung auf Gruppenbasis - Durchführung von Musikschulkonzerten und Ausgestaltung von öffentlichen Veranstaltungen des Landes, Landkreises u.a. - Planu…
 - **Ziele** (512): - Sicherung der Anerkennung "Staatliche Musikschule" - Erhöhung der Schülerzahl auf 660 (historisch gewachsen) durch: - Schülerwerbungen durch "Woche der Offenen Tür" - Durchführung von Konzerten für Kinder besonders für Kindergarten- und Schulkinder - Pflege der Webpräsenz, Infomaterial und Pressepräsenz - Auslastung der Kurse der Musikalischen Früherziehung auf 8-10 Kinder/Kurs - Aufrechterhaltung der Präsenz in der Öffentlichkeit durch 100 Auftritte im Jahr - Erhalt der guten Unterrichtsqualität mit ausgebildeten Fachkräften (Neueinstellungen nur mit Hochschulabschluss) - Sicherung der Teil…
 
-Der Zuschussbedarf steigt 2027 um 191 TEUR auf 782 TEUR (Vorjahr 591 TEUR, +32 %; S. 515). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+180 TEUR, Konto 501200, S. 513) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+36 TEUR, Konto 503200, S. 513). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 851 TEUR (+9 %). Der Stellenplan führt für die Musikschulen 15,5 befristete Stellen Musikschullehrer (EG 9c) zur Übernahme von Honorarkräften, vorbehaltlich Kreistagsbeschluss (S. 279). Die Außenstelle liegt seit 2011 im Pächterwohnhaus auf dem Gelände der Burg Querfurt (S. 512); ihre Werterhaltung (2026 27 TEUR, S. 514) steht ab 2027 im Produkt 11171 (S. 97).
+Der Zuschussbedarf steigt 2027 um 191 TEUR auf 782 TEUR (Vorjahr 591 TEUR, +32 %; S. 515). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+180 TEUR, Konto 501200, S. 513) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+36 TEUR, Konto 503200, S. 513). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 851 TEUR (+9 %). Der Stellenplan führt für die Musikschulen 15,5 befristete Stellen Musikschullehrer (EG 9c) zur Übernahme von Honorarkräften, vorbehaltlich Kreistagsbeschluss (S. 279). Die Außenstelle liegt seit 2011 im Pächterwohnhaus auf dem Gelände der Burg Querfurt (S. 512); ihre Werterhaltung (2026 27 TEUR, S. 514) steht ab 2027 im Produkt 11171 (S. 97). Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 633 TEUR (HH2025_T1 S. 476), im Ist 2024 bei 748 TEUR (HH2026_T1 S. 479) und im Ist 2025 bei 777 TEUR. Plan-Ist: 2024 lag das Ergebnis um 59 TEUR (9 %) über dem Ansatz laut Haushalt 2025 (689 TEUR, HH2025_T1 S. 476); 2025 blieb das Ergebnis um 33 TEUR (4 %) unter dem Ansatz laut Haushalt 2026 (810 TEUR, HH2026_T1 S. 479).
 
-**Teilergebnisplan** (515)
+**Teilergebnisplan** (515; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 476; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 479)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 464.282 | 453.000 | 474.500 | 474.500 | 474.400 | 474.200 |
-| Personalaufwendungen | 974.720 | 758.100 | 995.500 | 1.015.100 | 1.041.600 | 1.062.100 |
-| Sach- und Dienstleistungen | 121.813 | 134.100 | 117.800 | 119.600 | 118.800 | 120.700 |
-| Sonstige ord. Aufwendungen | 11.351 | 11.500 | 11.200 | 11.200 | 11.200 | 11.200 |
-| Abschreibungen | 70.987 | 71.700 | 70.900 | 70.900 | 70.500 | 70.400 |
-| Ordentliche Aufwendungen | 1.178.871 | 975.400 | 1.195.400 | 1.216.800 | 1.242.100 | 1.264.400 |
-| Aufwendungen interne Leistungen | 62.320 | 68.600 | 61.200 | 61.200 | 61.200 | 61.200 |
-| Ergebnis (− = Zuschussbedarf) | -776.909 | -591.000 | -782.100 | -803.500 | -828.900 | -851.400 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 375.410 | 393.200 | 408.462 | 420.900 | 464.282 | 453.000 | 474.500 | 474.500 | 474.400 | 474.200 |
+| Personalaufwendungen | 768.025 | 812.500 | 902.143 | 969.200 | 974.720 | 758.100 | 995.500 | 1.015.100 | 1.041.600 | 1.062.100 |
+| Sach- und Dienstleistungen | 112.850 | 139.200 | 116.399 | 123.300 | 121.813 | 134.100 | 117.800 | 119.600 | 118.800 | 120.700 |
+| Sonstige ord. Aufwendungen | 13.539 | 10.800 | 10.960 | 10.900 | 11.351 | 11.500 | 11.200 | 11.200 | 11.200 | 11.200 |
+| Abschreibungen | 67.225 | 66.500 | 70.455 | 66.900 | 70.987 | 71.700 | 70.900 | 70.900 | 70.500 | 70.400 |
+| Ordentliche Aufwendungen | 961.639 | 1.029.000 | 1.099.956 | 1.170.300 | 1.178.871 | 975.400 | 1.195.400 | 1.216.800 | 1.242.100 | 1.264.400 |
+| Aufwendungen interne Leistungen | 46.449 | 53.400 | 56.338 | 60.800 | 62.320 | 68.600 | 61.200 | 61.200 | 61.200 | 61.200 |
+| Ergebnis (− = Zuschussbedarf) | -632.678 | -689.200 | -747.832 | -810.200 | -776.909 | -591.000 | -782.100 | -803.500 | -828.900 | -851.400 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 39.7 %; Personalanteil an den Aufwendungen: 83.3 %.
 
@@ -802,20 +806,20 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 39.7 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (516): siehe Produktplan Musikschule (Organigramm des LVdM) Die Musikischule leistet eine musikalische Grundversorgung in Form verschiedener Unterrichtsfächer,- formen, und Stufen für Menschen jedes Alters, darüber hinaus fördert das Land Sachsen-Anhalt besondere musikalische Begabungen bei Kindern und Jugendlichen (LoU und SvA) Unterricht - musikalische Grundbildung: elementare musikalische Bildung, Musikalische Früherziehung, Eltern-Kind- Gruppen, Instrumentenkarussell, Instrumental - und Vokalunterricht aus allen Fachgruppen im Gruppen-, Partner und Einzelunterricht, Ergänzungsunterricht, Ensemble…
 - **Ziele** (516): - Die Musikschule sichert die musikalische Grundversorgung im regionalen Bereich des nördlichen Saalekreises für ca. 800 Schüler - Erhalt der aktuell 350 Jahresunterrichtswochenstunden, Erhöhung der JWS auf 380 - Sicherung der Anerkennung QSM "Staatlich anerkannte Musikschule" - Erhöhung der Landesförderung von derzeit 130 leistungsorientierten Schülern auf 150 LOU - Ausbau des Angebotes Theorie/Ergänzungsunterricht - Durchführung von Probenwochenenden mit 40 - 50 Kindern und Jugendlichen (2 x im Jahr) - Durchführung der Leistungsüberprüfungen gemäß Schulordnung, Erhalt und Ausbau des Ensemble…
 
-Der Zuschussbedarf steigt 2027 um 110 TEUR auf 771 TEUR (Vorjahr 661 TEUR, +17 %; S. 518). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+118 TEUR, Konto 501200, S. 517) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+24 TEUR, Konto 503200, S. 517). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 836 TEUR (+8 %). Der Stellenplan führt für die Musikschulen 15,5 befristete Stellen Musikschullehrer (EG 9c) zur Übernahme von Honorarkräften, vorbehaltlich Kreistagsbeschluss (S. 279).
+Der Zuschussbedarf steigt 2027 um 110 TEUR auf 771 TEUR (Vorjahr 661 TEUR, +17 %; S. 518). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+118 TEUR, Konto 501200, S. 517) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+24 TEUR, Konto 503200, S. 517). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 836 TEUR (+8 %). Der Stellenplan führt für die Musikschulen 15,5 befristete Stellen Musikschullehrer (EG 9c) zur Übernahme von Honorarkräften, vorbehaltlich Kreistagsbeschluss (S. 279). Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 602 TEUR (HH2025_T1 S. 479), im Ist 2024 bei 719 TEUR (HH2026_T1 S. 482) und im Ist 2025 bei 755 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 7 TEUR (1 %) unter dem Ansatz laut Haushalt 2025 (726 TEUR, HH2025_T1 S. 479); 2025 lag das Ergebnis um 12 TEUR (2 %) über dem Ansatz laut Haushalt 2026 (743 TEUR, HH2026_T1 S. 482).
 
-**Teilergebnisplan** (518)
+**Teilergebnisplan** (518; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 479; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 482)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 387.404 | 324.700 | 367.600 | 367.400 | 367.100 | 366.800 |
-| Personalaufwendungen | 967.233 | 789.400 | 942.900 | 961.700 | 987.200 | 1.006.900 |
-| Sach- und Dienstleistungen | 87.442 | 104.300 | 106.600 | 107.000 | 107.200 | 107.700 |
-| Sonstige ord. Aufwendungen | 22.381 | 25.700 | 24.900 | 24.900 | 24.900 | 24.900 |
-| Abschreibungen | 9.554 | 7.400 | 6.500 | 6.200 | 6.300 | 5.700 |
-| Ordentliche Aufwendungen | 1.086.610 | 926.800 | 1.080.900 | 1.099.800 | 1.125.600 | 1.145.200 |
-| Aufwendungen interne Leistungen | 55.762 | 59.100 | 58.000 | 58.000 | 58.000 | 58.000 |
-| Ergebnis (− = Zuschussbedarf) | -754.968 | -661.200 | -771.300 | -790.400 | -816.500 | -836.400 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 278.673 | 269.600 | 329.893 | 303.600 | 387.404 | 324.700 | 367.600 | 367.400 | 367.100 | 366.800 |
+| Personalaufwendungen | 730.743 | 819.900 | 876.850 | 872.000 | 967.233 | 789.400 | 942.900 | 961.700 | 987.200 | 1.006.900 |
+| Sach- und Dienstleistungen | 78.195 | 97.700 | 87.860 | 87.500 | 87.442 | 104.300 | 106.600 | 107.000 | 107.200 | 107.700 |
+| Sonstige ord. Aufwendungen | 16.966 | 19.400 | 22.172 | 22.400 | 22.381 | 25.700 | 24.900 | 24.900 | 24.900 | 24.900 |
+| Abschreibungen | 11.245 | 9.700 | 9.784 | 9.200 | 9.554 | 7.400 | 6.500 | 6.200 | 6.300 | 5.700 |
+| Ordentliche Aufwendungen | 837.148 | 946.700 | 996.666 | 991.100 | 1.086.610 | 926.800 | 1.080.900 | 1.099.800 | 1.125.600 | 1.145.200 |
+| Aufwendungen interne Leistungen | 43.244 | 49.200 | 52.618 | 55.300 | 55.762 | 59.100 | 58.000 | 58.000 | 58.000 | 58.000 |
+| Ergebnis (− = Zuschussbedarf) | -601.720 | -726.300 | -719.391 | -742.800 | -754.968 | -661.200 | -771.300 | -790.400 | -816.500 | -836.400 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 34.0 %; Personalanteil an den Aufwendungen: 87.2 %.
 
@@ -900,21 +904,21 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 34.0 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (465): Die Kreisvolkshochschule Saalekreis ist gemäß ihrer Satzung für die Förderung der Volksbildung, von Kunst und Kultur, des Sports und der Heimatpflege und Heimatkunde im Landkreis zuständig. Dieser Satzungszweck wird durch ein thematisch vielfältiges und ausgewogenes Bildungsprogramm im Gebiet des Landkreises Saalekreis verwirklicht. Ziel ist dabei die Bildungsbeteiligung im Landkreis, insbesondere von benachteiligten Personen zu erhöhen. Dafür nutzt die Kreisvolkshochschule auch Förderprogramme auf Landes- und Bundesebene. Im besonderen Fokus der Bildungsleistungen stehen Kinder und Jugendlich…
 - **Ziele** (465): Erfüllung des Satzungszweckes durch Verwirklichung eines thematisch vielfältigen und ausgewogenen Bildungsprogramms Erhöhung der Bildungsbeteiligung im Landkreis insbesondere von benachteiligten Personen Erfüllung des Bildungsauftrages gemäß EBG-LSA
 
-Der Zuschussbedarf sinkt 2027 um 45 TEUR auf 539 TEUR (Vorjahr 584 TEUR, −8 %; S. 468). Den Rückgang tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (−93 TEUR, Konto 501200, S. 466) und Zuschüsse für laufende Zwecke - übrige Bereiche (Ertrag +46 TEUR, Konto 414803, S. 466). Gegenläufig entwickelt sich Sonstige privatrechtliche Leistungsentgelte (Ertrag −70 TEUR, Konto 446102, S. 466). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 524 TEUR.
+Der Zuschussbedarf sinkt 2027 um 45 TEUR auf 539 TEUR (Vorjahr 584 TEUR, −8 %; S. 468). Den Rückgang tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (−93 TEUR, Konto 501200, S. 466) und Zuschüsse für laufende Zwecke - übrige Bereiche (Ertrag +46 TEUR, Konto 414803, S. 466). Gegenläufig entwickelt sich Sonstige privatrechtliche Leistungsentgelte (Ertrag −70 TEUR, Konto 446102, S. 466). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 524 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 337 TEUR (HH2025_T1 S. 483), im Ist 2024 bei 287 TEUR (HH2026_T1 S. 486) und im Ist 2025 bei 356 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 185 TEUR (39 %) unter dem Ansatz laut Haushalt 2025 (472 TEUR, HH2025_T1 S. 483); 2025 blieb das Ergebnis um 364 TEUR (51 %) unter dem Ansatz laut Haushalt 2026 (720 TEUR, HH2026_T1 S. 486).
 
-**Teilergebnisplan** (468)
+**Teilergebnisplan** (468; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 483; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 486)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 747.516 | 870.900 | 768.600 | 727.800 | 694.000 | 704.000 |
-| Personalaufwendungen | 826.807 | 1.141.400 | 960.200 | 929.900 | 921.100 | 930.700 |
-| Sach- und Dienstleistungen | 93.644 | 101.700 | 132.800 | 122.300 | 115.300 | 115.300 |
-| Transferaufwendungen | 20.900 | 11.400 | 37.000 | 18.700 | 0 | 0 |
-| Sonstige ord. Aufwendungen | 59.114 | 52.800 | 52.300 | 52.600 | 52.100 | 52.100 |
-| Abschreibungen | 15.186 | 12.700 | 24.700 | 28.600 | 28.800 | 29.400 |
-| Ordentliche Aufwendungen | 1.015.651 | 1.320.000 | 1.207.000 | 1.152.100 | 1.117.300 | 1.127.500 |
-| Aufwendungen interne Leistungen | 87.873 | 134.900 | 100.900 | 100.900 | 100.900 | 100.900 |
-| Ergebnis (− = Zuschussbedarf) | -356.008 | -584.000 | -539.300 | -525.200 | -524.200 | -524.400 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 655.041 | 674.400 | 723.863 | 678.200 | 747.516 | 870.900 | 768.600 | 727.800 | 694.000 | 704.000 |
+| Personalaufwendungen | 785.864 | 817.400 | 789.700 | 1.084.100 | 826.807 | 1.141.400 | 960.200 | 929.900 | 921.100 | 930.700 |
+| Sach- und Dienstleistungen | 70.533 | 115.400 | 69.429 | 92.200 | 93.644 | 101.700 | 132.800 | 122.300 | 115.300 | 115.300 |
+| Transferaufwendungen | 0 | 18.800 | 21.816 | 20.900 | 20.900 | 11.400 | 37.000 | 18.700 | 0 | 0 |
+| Sonstige ord. Aufwendungen | 46.733 | 75.200 | 41.125 | 62.500 | 59.114 | 52.800 | 52.300 | 52.600 | 52.100 | 52.100 |
+| Abschreibungen | 6.397 | 30.900 | 8.439 | 11.400 | 15.186 | 12.700 | 24.700 | 28.600 | 28.800 | 29.400 |
+| Ordentliche Aufwendungen | 909.527 | 1.057.700 | 930.510 | 1.271.100 | 1.015.651 | 1.320.000 | 1.207.000 | 1.152.100 | 1.117.300 | 1.127.500 |
+| Aufwendungen interne Leistungen | 82.052 | 88.700 | 79.942 | 127.100 | 87.873 | 134.900 | 100.900 | 100.900 | 100.900 | 100.900 |
+| Ergebnis (− = Zuschussbedarf) | -336.537 | -472.000 | -286.589 | -720.000 | -356.008 | -584.000 | -539.300 | -525.200 | -524.200 | -524.400 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 63.7 %; Personalanteil an den Aufwendungen: 79.6 %.
 
@@ -1015,7 +1019,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 63.7 %; Personalanteil an den Aufwen
 - S. 52: „…schulen -738,6 TEUR -1.972,8 TEUR Förderschulen -1.528,5 TEUR -4.306,0 TEUR Berufsschule -869,2 TEUR -2.652,9 TEUR Kreisvolkshochschule 22,7 TEUR -438,4 TEUR Schülerwohnheime -89,8 TEUR -926,9 TEUR Sportstätten -546,1 TEUR -1.873,0 TEUR  Produkt 27111 - Kreisvolkshochschule in EUR Ergebnis 2025 Plan 2026 Plan 2027 27111 - Kreisvolkshochschule Erträge 738.765,87 862.400 748.300 Aufwendungen 555.49…“
 - S. 53: „…53 Alphabetisierung - Maßnahme 13.0028 In Kooperation mit der Stadt Halle (Saale) führt die KVHS-Alphabetisierungskurse durch. Die Durchführung wird auf Grundlage des Kooperationsvertrages durch das Grundbildungszentrum durchgeführt. Die Grundlage der Förderung ist die Richtlinie über die Gewährung von Zuwen- dungen für Maßnahmen der Alphabetisierung und Verbesserung de…“
 
-**Auffälligkeiten [Muster]:** Konto 446102 Sonstige privatrechtliche Leistungsentgelte sinkt von 280 TEUR auf 210 TEUR (−70 TEUR, −25 %) (S. 466). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte sinkt von 453 TEUR auf 359 TEUR (−93 TEUR, −21 %) (S. 466). [R] Zuschussbedarf 2027 je „Anzahl der Kurse“ (Plan 450, S. 465): 1.198 EUR. [R] Zuschussbedarf 2027 je „Anzahl der Kursteilnehmer“ (Plan 5.300, S. 465): 102 EUR. [R] Zuschussbedarf 2027 je „Gesamtkursstunden“ (Plan 10.000, S. 465): 54 EUR.
+**Auffälligkeiten [Muster]:** Plan-Ist 2025: Das Ergebnis (356 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (720 TEUR, HH2026_T1 S. 486) um −364 TEUR, −51 % ab. Konto 446102 Sonstige privatrechtliche Leistungsentgelte sinkt von 280 TEUR auf 210 TEUR (−70 TEUR, −25 %) (S. 466). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte sinkt von 453 TEUR auf 359 TEUR (−93 TEUR, −21 %) (S. 466). [R] Zuschussbedarf 2027 je „Anzahl der Kurse“ (Plan 450, S. 465): 1.198 EUR. [R] Zuschussbedarf 2027 je „Anzahl der Kursteilnehmer“ (Plan 5.300, S. 465): 102 EUR. [R] Zuschussbedarf 2027 je „Gesamtkursstunden“ (Plan 10.000, S. 465): 54 EUR.
 
 **Bewertung:** – (Christian)
 
@@ -1031,20 +1035,20 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 63.7 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (526): - Entwicklung und Umsetzung von Konzepten zur Weiterentwicklung der Wirtschaftsförderung und des Standortmarketings - Initiierung, Koordination und Begleitung von Projekten im Rahmen des Strukturwandels - Beratung zu und Unterstützung bei der Umsetzung von Förder- und Finanzierungsprogrammen für Existenzgründer, Bestands- unternehmen, Ansiedlungswille sowie für Kommunen des Landkreises - Erstellung und Beurteilung von wirtschaftlichen Strukturdaten und entsprechenden Analysen - Kontaktpflege zu wirtschaftlichen Unternehmen und Institutionen im Landkreis sowie der staatlichen Verwaltungen - Mit…
 - **Ziele** (526): Weiterentwicklung und Verbesserung der Standortfaktoren, Akquise von Investoren, Erweiterung des Beratungsangebotes gemäß den regionalen Erfordernissen, Absicherung der Messeteilnahmen, Aktualisierung von Standortfaktoren, Ermittlung von Problembereichen und Handlungsfeldern, Verhinderung von Firmenschließungen, Unterstützung von bestehenden Unternehmen, Unterstützung von Neugründungen, Unterstützung von Antragstellern bei Verwaltungsverfahren, aktuelle Öffentlichkeitsarbeit, qualifizierte Standortberatung, schnelle und aktuelle Informationspolitik, Mitarbeit in regionalen und überregionalen N…
 
-Der Zuschussbedarf steigt 2027 um 67 TEUR auf 485 TEUR (Vorjahr 418 TEUR, +16 %; S. 528). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+88 TEUR, Konto 501200, S. 527) und Sachverständigen-, Gerichts- u.ä. Kosten (+30 TEUR, Konto 543117, S. 528). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 485 TEUR.
+Der Zuschussbedarf steigt 2027 um 67 TEUR auf 485 TEUR (Vorjahr 418 TEUR, +16 %; S. 528). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+88 TEUR, Konto 501200, S. 527) und Sachverständigen-, Gerichts- u.ä. Kosten (+30 TEUR, Konto 543117, S. 528). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 485 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 451 TEUR (HH2025_T1 S. 532), im Ist 2024 bei 330 TEUR (HH2026_T1 S. 533) und im Ist 2025 bei 336 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 235 TEUR (42 %) unter dem Ansatz laut Haushalt 2025 (565 TEUR, HH2025_T1 S. 532); 2025 blieb das Ergebnis um 139 TEUR (29 %) unter dem Ansatz laut Haushalt 2026 (475 TEUR, HH2026_T1 S. 533).
 
-**Teilergebnisplan** (528)
+**Teilergebnisplan** (528; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 532; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 533)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 185.552 | 206.100 | 210.100 | 183.600 | 100 | 3.600 |
-| Personalaufwendungen | 242.822 | 286.700 | 352.100 | 359.100 | 368.600 | 376.000 |
-| Sach- und Dienstleistungen | 232.514 | 282.900 | 257.900 | 282.900 | 36.900 | 57.900 |
-| Transferaufwendungen | 19.069 | 26.400 | 26.400 | 26.400 | 26.400 | 26.400 |
-| Sonstige ord. Aufwendungen | 26.527 | 27.600 | 57.700 | 27.700 | 27.700 | 27.700 |
-| Abschreibungen | 708 | 700 | 800 | 700 | 600 | 500 |
-| Ordentliche Aufwendungen | 521.640 | 624.300 | 694.900 | 696.800 | 460.200 | 488.500 |
-| Ergebnis (− = Zuschussbedarf) | -336.087 | -418.200 | -484.800 | -513.200 | -460.100 | -484.900 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 49.524 | 206.200 | 172.887 | 205.500 | 185.552 | 206.100 | 210.100 | 183.600 | 100 | 3.600 |
+| Personalaufwendungen | 331.781 | 425.300 | 242.031 | 354.800 | 242.822 | 286.700 | 352.100 | 359.100 | 368.600 | 376.000 |
+| Sach- und Dienstleistungen | 28.839 | 290.800 | 230.923 | 270.900 | 232.514 | 282.900 | 257.900 | 282.900 | 36.900 | 57.900 |
+| Transferaufwendungen | 54.626 | 26.400 | 3.500 | 26.400 | 19.069 | 26.400 | 26.400 | 26.400 | 26.400 | 26.400 |
+| Sonstige ord. Aufwendungen | 84.879 | 28.100 | 25.541 | 28.100 | 26.527 | 27.600 | 57.700 | 27.700 | 27.700 | 27.700 |
+| Abschreibungen | 461 | 400 | 588 | 400 | 708 | 700 | 800 | 700 | 600 | 500 |
+| Ordentliche Aufwendungen | 500.586 | 771.000 | 502.584 | 680.600 | 521.640 | 624.300 | 694.900 | 696.800 | 460.200 | 488.500 |
+| Ergebnis (− = Zuschussbedarf) | -451.062 | -564.800 | -329.697 | -475.100 | -336.087 | -418.200 | -484.800 | -513.200 | -460.100 | -484.900 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 30.2 %; Personalanteil an den Aufwendungen: 50.7 %.
 
@@ -1111,7 +1115,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 30.2 %; Personalanteil an den Aufwen
 - S. 34: „… Hochbau 30.050,0 TEUR  Tiefbau 3.060,1 TEUR  Brand- und Katastrophenschutzamt 750,0 TEUR  Digitalpakt 150,0 TEUR  Wirtschaftsförderung 70,0 TEUR  Bewegliches Anlagevermögen (Anlage 4) Für bewegliches Anlagevermögen sind insgesamt 6.955,6 TEUR Auszahlungen geplant. Durch Förderung erhält der Landkreis Zuwendungen in Höhe von 3.297,5 TEUR, so dass Eigenmittel von 3.658,1 TEUR aufzubringen sin…“
 - S. 55: „…nlage in der GB-Schule Merseburg/Mücheln sowie aus erforderlichen Brandschutzmaßnahmen an Schulobjekten. Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus in EUR Ergebnis 2025 Plan 2026 Plan 2027 05-1 Wirtschaftsförderung und Tourismus Erträge 170.426,83 207.000 214.000 Aufwendungen 348.647,97 799.400 724.200 Budget - Zuschuss/Überschuss -178.221,14 -592.400 -510.200 Der Zuschuss im Budget…“
 
-**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 418 TEUR auf 485 TEUR (+67 TEUR, +16 %). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 190 TEUR auf 278 TEUR (+88 TEUR, +46 %) (S. 527).
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 418 TEUR auf 485 TEUR (+67 TEUR, +16 %). Plan-Ist 2025: Das Ergebnis (336 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (475 TEUR, HH2026_T1 S. 533) um −139 TEUR, −29 % ab. Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 190 TEUR auf 278 TEUR (+88 TEUR, +46 %) (S. 527).
 
 **Bewertung:** – (Christian)
 
@@ -1125,20 +1129,20 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 30.2 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (529): - Entwicklung mittel- und langfristiger Konzepte zur Tourismusstrategie für den Landkreis Saalekreis - Koordination und Teilnahme regionaler und überregionaler Messen & Veranstaltungen - Koordinierung und Unterstützung touristischer Aktivitäten mit Hilfe der Saale-Unstrut Tourismus GmbH - Ausbau und Beschilderung touristisch bedeutsamer Rad- und Wanderwege im Saalekreis - Abwicklung des Teilhaushalts Tourismus - Aktive Mitarbeit in Netzwerken und Arbeitsgruppen - Entwicklung und Management touristischer Projekte - Weiterentwicklung von Radwegen und Radrouten im südlichen Sachsen-Anhalt durch i…
 - **Ziele** (529): Steigerung der Attraktivität für Einwohner, in- und ausländische Touristen, Verbesserung des regionalen und überragionalen Bekanntheitsgrades des Landkreis Saalekreises, Nutzung der Fördermaßnahmen des Landes Sachsen-Anhalt, der Bundesrepublik und der Europäischen Union, Mitwirkung bei Messen und Veranstaltungen
 
-Der Zuschussbedarf sinkt 2027 um 63 TEUR auf 592 TEUR (Vorjahr 655 TEUR, −10 %; S. 531). Den Rückgang tragen vor allem Zuweisungen für lfd. Zwecke an Gemeinden/Gemeindeverbände (−100 TEUR, Konto 531200, S. 530) und Besondere Verwaltungs- und Betriebsaufwendg. (−6 TEUR, Konto 527113, S. 530). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 585 TEUR.
+Der Zuschussbedarf sinkt 2027 um 63 TEUR auf 592 TEUR (Vorjahr 655 TEUR, −10 %; S. 531). Den Rückgang tragen vor allem Zuweisungen für lfd. Zwecke an Gemeinden/Gemeindeverbände (−100 TEUR, Konto 531200, S. 530) und Besondere Verwaltungs- und Betriebsaufwendg. (−6 TEUR, Konto 527113, S. 530). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 585 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 206 TEUR (HH2025_T1 S. 535), im Ist 2024 bei 255 TEUR (HH2026_T1 S. 536) und im Ist 2025 bei 245 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 74 TEUR (22 %) unter dem Ansatz laut Haushalt 2025 (329 TEUR, HH2025_T1 S. 535); 2025 blieb das Ergebnis um 445 TEUR (65 %) unter dem Ansatz laut Haushalt 2026 (690 TEUR, HH2026_T1 S. 536). Den Ansatz 2026 führt der Plan 2027 mit 655 TEUR; beschlossen waren 305 TEUR (HH2026_T1 S. 536); der 1. Nachtrag 2026 änderte Zuschüsse an Gemeinden i.R. der Investitionsinitiative Radwe um +350 TEUR (HH2026_NT1 S. 20).
 
-**Teilergebnisplan** (531)
+**Teilergebnisplan** (531; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 535; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 536)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 20.162 | 20.400 | 23.400 | 23.400 | 63.500 | 63.500 |
-| Personalaufwendungen | 170.474 | 191.000 | 211.800 | 216.000 | 221.700 | 226.100 |
-| Sach- und Dienstleistungen | 13.463 | 53.900 | 71.100 | 55.900 | 46.100 | 45.900 |
-| Transferaufwendungen | 556 | 350.600 | 250.600 | 250.600 | 250.600 | 250.600 |
-| Sonstige ord. Aufwendungen | 57.415 | 56.500 | 58.500 | 58.500 | 58.500 | 58.500 |
-| Abschreibungen | 23.005 | 23.000 | 23.000 | 22.900 | 67.000 | 67.000 |
-| Ordentliche Aufwendungen | 264.912 | 675.000 | 615.000 | 603.900 | 643.900 | 648.100 |
-| Ergebnis (− = Zuschussbedarf) | -244.750 | -654.600 | -591.600 | -580.500 | -580.400 | -584.600 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 12.928 | 90.300 | 26.644 | 119.600 | 20.162 | 20.400 | 23.400 | 23.400 | 63.500 | 63.500 |
+| Personalaufwendungen | 135.472 | 207.600 | 184.052 | 246.500 | 170.474 | 191.000 | 211.800 | 216.000 | 221.700 | 226.100 |
+| Sach- und Dienstleistungen | 16.971 | 55.700 | 18.031 | 131.900 | 13.463 | 53.900 | 71.100 | 55.900 | 46.100 | 45.900 |
+| Transferaufwendungen | 3.660 | 600 | 556 | 250.600 | 556 | 350.600 | 250.600 | 250.600 | 250.600 | 250.600 |
+| Sonstige ord. Aufwendungen | 56.461 | 61.500 | 55.924 | 57.000 | 57.415 | 56.500 | 58.500 | 58.500 | 58.500 | 58.500 |
+| Abschreibungen | 6.060 | 93.600 | 23.005 | 123.200 | 23.005 | 23.000 | 23.000 | 22.900 | 67.000 | 67.000 |
+| Ordentliche Aufwendungen | 218.625 | 419.000 | 281.567 | 809.200 | 264.912 | 675.000 | 615.000 | 603.900 | 643.900 | 648.100 |
+| Ergebnis (− = Zuschussbedarf) | -205.696 | -328.700 | -254.923 | -689.600 | -244.750 | -654.600 | -591.600 | -580.500 | -580.400 | -584.600 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 3.8 %; Personalanteil an den Aufwendungen: 34.4 %.
 
@@ -1200,7 +1204,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 3.8 %; Personalanteil an den Aufwend
 - *Bewertung:* **bestätigt**. Betrag und Richtung stimmen.
 
 
-**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 655 TEUR auf 592 TEUR (−63 TEUR, −10 %). Konto 531200 Zuweisungen für lfd. Zwecke an Gemeinden/Gemeindev sinkt von 350 TEUR auf 250 TEUR (−100 TEUR, −29 %) (S. 530).
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 655 TEUR auf 592 TEUR (−63 TEUR, −10 %). Plan-Ist 2025: Das Ergebnis (245 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (690 TEUR, HH2026_T1 S. 536) um −445 TEUR, −65 % ab. Konto 531200 Zuweisungen für lfd. Zwecke an Gemeinden/Gemeindev sinkt von 350 TEUR auf 250 TEUR (−100 TEUR, −29 %) (S. 530).
 
 **Bewertung:** – (Christian)
 
@@ -1214,18 +1218,18 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 3.8 %; Personalanteil an den Aufwend
 - **Produktbeschreibung** (524): - Koordination des Breitbandausbaus im Saalekreis zwischen Netzbetreibern und Kommunen - Erstellung von Analysen und Statistiken zum Breitbandausbau - Bearbeitung und Beantwortung von Anfragen der Gemeinden, der Mitglieder des Kreistags und der Presse zum Breitbandausbau - Vorbereitung von Beschlussfassungen zu Grundsatzentscheidung bzgl. des Ausbaus der NGA-Netze im Landkreis - Berechnung, Planung und Abrechnung der Finanzierung der Maßnahmen - Erstellung und Bearbeitung der Fördermittelanträge sowie der Verwendungsnachweise für Bund und Land - Abstimmung mit den Fördermittelgebern - Mitwirku…
 - **Ziele** (524): Zielgerichteter geförderter Breitbanausbau im Kreisgebiet, umfassende Übersicht über den vorhandenen und geplanten Breitbandausbau in der Region, Auskunftsfähigkeit gegenüber Bürgern, Unternehmen und Kommunen, zügige Umsetzung der Gigabitstrategie des Landes, Förderung der Digitalisierung und Erschließung von Wertschöpfungspotential in der Region; Entwicklung und Verbesserung der Standortfaktoren, Akquise von Investoren
 
-Der Zuschussbedarf steigt 2027 um 50 TEUR auf 371 TEUR (Vorjahr 321 TEUR, +15 %; S. 525). Den Anstieg tragen vor allem Abschreibungen (+104 TEUR, Konto 571100, S. 525) und Dienstaufwendungen für tariflich Beschäftigte (+31 TEUR, Konto 501200, S. 525). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 356 TEUR.
+Der Zuschussbedarf steigt 2027 um 50 TEUR auf 371 TEUR (Vorjahr 321 TEUR, +15 %; S. 525). Den Anstieg tragen vor allem Abschreibungen (+104 TEUR, Konto 571100, S. 525) und Dienstaufwendungen für tariflich Beschäftigte (+31 TEUR, Konto 501200, S. 525). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 356 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 164 TEUR (HH2025_T1 S. 529), im Ist 2024 bei 165 TEUR (HH2026_T1 S. 530) und im Ist 2025 bei 381 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 118 TEUR (42 %) unter dem Ansatz laut Haushalt 2025 (282 TEUR, HH2025_T1 S. 529); 2025 blieb das Ergebnis um 2 TEUR (1 %) unter dem Ansatz laut Haushalt 2026 (383 TEUR, HH2026_T1 S. 530).
 
-**Teilergebnisplan** (525)
+**Teilergebnisplan** (525; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 529; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 530)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 2.539.796 | 2.442.900 | 2.536.900 | 4.592.800 | 5.278.100 | 6.353.600 |
-| Personalaufwendungen | 95.681 | 46.200 | 85.400 | 87.100 | 89.400 | 91.200 |
-| Sonstige ord. Aufwendungen | 3.242 | 500 | 500 | 500 | 500 | 500 |
-| Abschreibungen | 2.821.600 | 2.717.100 | 2.821.600 | 4.877.600 | 5.562.900 | 6.618.400 |
-| Ordentliche Aufwendungen | 2.920.523 | 2.763.800 | 2.907.500 | 4.965.200 | 5.652.800 | 6.710.100 |
-| Ergebnis (− = Zuschussbedarf) | -380.727 | -320.900 | -370.600 | -372.400 | -374.700 | -356.500 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 276.209 | 1.215.300 | 552.418 | 2.434.700 | 2.539.796 | 2.442.900 | 2.536.900 | 4.592.800 | 5.278.100 | 6.353.600 |
+| Personalaufwendungen | 133.110 | 146.600 | 103.082 | 111.600 | 95.681 | 46.200 | 85.400 | 87.100 | 89.400 | 91.200 |
+| Sonstige ord. Aufwendungen | 304 | 500 | 117 | 500 | 3.242 | 500 | 500 | 500 | 500 | 500 |
+| Abschreibungen | 306.903 | 1.350.500 | 613.805 | 2.705.300 | 2.821.600 | 2.717.100 | 2.821.600 | 4.877.600 | 5.562.900 | 6.618.400 |
+| Ordentliche Aufwendungen | 440.317 | 1.497.600 | 717.003 | 2.817.400 | 2.920.523 | 2.763.800 | 2.907.500 | 4.965.200 | 5.652.800 | 6.710.100 |
+| Ergebnis (− = Zuschussbedarf) | -164.108 | -282.300 | -164.585 | -382.700 | -380.727 | -320.900 | -370.600 | -372.400 | -374.700 | -356.500 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 87.3 %; Personalanteil an den Aufwendungen: 2.9 %.
 
@@ -1274,21 +1278,21 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 87.3 %; Personalanteil an den Aufwen
 - **Angabe Verwaltung (Fakt):** vorwiegend freiwillige Aufgabe Zielgruppen - Landrat - Ämter und nachgeordnete Einrichtungen der Kreisverwaltung - Medien (Print, TV, Hörfunk, …) - Einwohner/innen des Landkreises (297); Auftragsgrundlage: Aufträge der Behördenleitung, Urheberrechtsgesetz
 - **Produktbeschreibung** (297): ⦁ Darstellung des Landkreises und der Verwaltung in der Öffentlichkeit und den Medien ⦁ Information der Medien über kommunalpolitische Vorgänge und Anliegen (Pressemitteilungen, Pressekonferenzen) ⦁ Unterhaltung und Pflege der Internetseite der Kreisverwaltung ⦁ Erstellung der Amtsblätter des Landkreises Saalekreises ⦁ Entwicklung von Beteiligungsformaten für die Bürger/innen im Saalekreis ⦁ Entwicklung von Engagement unterstützenden Projekten im Saalekreis ⦁ Bearbeitung/Veröffentlichung von Werbe- und Informationsmaterialien (Flyer, Plakate, Broschüren, Werbewände, RollUps, …) ⦁ Präsente und …
 
-Der Zuschussbedarf bleibt 2027 mit 513 TEUR nahezu unverändert (S. 299). Den Rückgang tragen vor allem Besondere Verwaltungs- und Betriebsaufwendg. (−5 TEUR, Konto 527100, S. 298). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 511 TEUR.
+Der Zuschussbedarf bleibt 2027 mit 513 TEUR nahezu unverändert (S. 299). Den Rückgang tragen vor allem Besondere Verwaltungs- und Betriebsaufwendg. (−5 TEUR, Konto 527100, S. 298). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 511 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 344 TEUR (HH2025_T1 S. 305), im Ist 2024 bei 422 TEUR (HH2026_T1 S. 307) und im Ist 2025 bei 324 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 139 TEUR (25 %) unter dem Ansatz laut Haushalt 2025 (561 TEUR, HH2025_T1 S. 305); 2025 blieb das Ergebnis um 150 TEUR (32 %) unter dem Ansatz laut Haushalt 2026 (474 TEUR, HH2026_T1 S. 307).
 
-**Teilergebnisplan** (299)
+**Teilergebnisplan** (299; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 305; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 307)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 1.318 | 0 | 0 | 0 | 0 | 0 |
-| Personalaufwendungen | 254.446 | 377.000 | 379.300 | 386.900 | 397.000 | 404.900 |
-| Sach- und Dienstleistungen | 46.247 | 140.500 | 135.500 | 108.500 | 108.500 | 108.500 |
-| Transferaufwendungen | 11.600 | 0 | 0 | 0 | 0 | 0 |
-| Sonstige ord. Aufwendungen | 25.406 | 15.600 | 16.400 | 16.400 | 16.400 | 16.400 |
-| Abschreibungen | 1.003 | 800 | 700 | 700 | 500 | 500 |
-| Ordentliche Aufwendungen | 338.702 | 533.900 | 531.900 | 512.500 | 522.400 | 530.300 |
-| Erträge interne Leistungen | 13.242 | 20.200 | 19.300 | 19.300 | 19.300 | 19.300 |
-| Ergebnis (− = Zuschussbedarf) | -324.142 | -513.700 | -512.600 | -493.200 | -503.100 | -511.000 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 8.892 | 0 | 0 | 0 | 1.318 | 0 | 0 | 0 | 0 | 0 |
+| Personalaufwendungen | 330.689 | 370.400 | 317.737 | 372.600 | 254.446 | 377.000 | 379.300 | 386.900 | 397.000 | 404.900 |
+| Sach- und Dienstleistungen | 31.590 | 114.700 | 70.522 | 104.100 | 46.247 | 140.500 | 135.500 | 108.500 | 108.500 | 108.500 |
+| Transferaufwendungen | 0 | 0 | 0 | 0 | 11.600 | 0 | 0 | 0 | 0 | 0 |
+| Sonstige ord. Aufwendungen | 7.318 | 95.800 | 49.092 | 17.000 | 25.406 | 15.600 | 16.400 | 16.400 | 16.400 | 16.400 |
+| Abschreibungen | 1.337 | 1.100 | 1.230 | 800 | 1.003 | 800 | 700 | 700 | 500 | 500 |
+| Ordentliche Aufwendungen | 370.934 | 582.000 | 438.581 | 494.500 | 338.702 | 533.900 | 531.900 | 512.500 | 522.400 | 530.300 |
+| Erträge interne Leistungen | 18.119 | 21.200 | 16.968 | 20.800 | 13.242 | 20.200 | 19.300 | 19.300 | 19.300 | 19.300 |
+| Ergebnis (− = Zuschussbedarf) | -343.923 | -560.800 | -421.613 | -473.700 | -324.142 | -513.700 | -512.600 | -493.200 | -503.100 | -511.000 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwendungen: 71.3 %.
 
@@ -1345,7 +1349,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 117: „…g 11112 B01 Beschäftigtenvertretung 11114 B01 Demografiebeauftragter 11122 B01 Rechnungsprüfung 11183 B01 Kommunikation/Öffentlichkeitsarbeit 57311 B01 Wirtschaftliche Unternehmen 2 11115 B02 Controlling 11121 B02 Finanzmanagement 11132 B02 Vergabestelle 11141 B02 Personalmanagement 11142 B02 Rechtsangelegenheiten 11151 B02 Kommunalaufsicht 11161 B02 Informationsverarbeitung 11162 B02 Stabsstelle …“
 - S. 128: „… 08 von EG 10 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020 SB Internetredaktion/ 10 1,000 1,000 1,000 Öffentlichkeitsarbeit…“
 
-**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
+**Auffälligkeiten [Muster]:** Plan-Ist 2025: Das Ergebnis (324 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (474 TEUR, HH2026_T1 S. 307) um −150 TEUR, −32 % ab.
 
 **Bewertung:** – (Christian)
 
@@ -1359,19 +1363,19 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Produktbeschreibung** (290): - Entwicklung der Grundlagen für ein konzeptionelles Herangehen des Landkreises Saalekreis an die Folgen der demografischen Entwicklung - Vertretung des Landkreises Saalekreis und seiner Interessen in entsprechenden Arbeitskreisen und -gruppen - Aufbau und Pflege eines interdisziplinären Netzwerks aus kommunalen, wirtschaftlichen und wissenschaftlichen Akteur/innen zum Thema Demografie - Erstellung von Projektkonzepten einschließlich Beantragung und Durchführung über entsprechende Förderrichtlinien für den Landkreis Saalekreis - Koordinierung, Unterstützung und Evaluierung der Projekte und Maß…
 - **Ziele** (290): - Erarbeitung von Grundlagen für ein integriertes Konzept zur Gestaltung des demografischen Wandels im Landkreis Saalekreis - Initiierung von Projekten zur Gestaltung des demografischen Wandels im Landkreis Saalekreis - Fortführung und Weiterentwicklung des lokalen Bündnisses für Familie Saalekreis in Zusammenarbeit mit Netzwerkpartner/innen und sonstigen Akteur/innen
 
-Der Zuschussbedarf steigt 2027 um 2 TEUR auf 146 TEUR (Vorjahr 144 TEUR, +2 %; S. 292). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+1 TEUR, Konto 501200, S. 291). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 153 TEUR.
+Der Zuschussbedarf steigt 2027 um 2 TEUR auf 146 TEUR (Vorjahr 144 TEUR, +2 %; S. 292). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+1 TEUR, Konto 501200, S. 291). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 153 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 117 TEUR (HH2025_T1 S. 294), im Ist 2024 bei 106 TEUR (HH2026_T1 S. 300) und im Ist 2025 bei 117 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 23 TEUR (18 %) unter dem Ansatz laut Haushalt 2025 (129 TEUR, HH2025_T1 S. 294); 2025 blieb das Ergebnis um 14 TEUR (10 %) unter dem Ansatz laut Haushalt 2026 (131 TEUR, HH2026_T1 S. 300).
 
-**Teilergebnisplan** (292)
+**Teilergebnisplan** (292; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 294; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 300)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 33.807 | 80.000 | 80.000 | 80.000 | 80.000 | 80.000 |
-| Personalaufwendungen | 85.583 | 92.200 | 94.200 | 96.100 | 98.600 | 100.600 |
-| Sach- und Dienstleistungen | 63.419 | 130.000 | 130.000 | 130.000 | 130.000 | 130.000 |
-| Sonstige ord. Aufwendungen | 1.967 | 1.300 | 1.800 | 1.800 | 1.800 | 1.800 |
-| Abschreibungen | 297 | 300 | 300 | 300 | 200 | 200 |
-| Ordentliche Aufwendungen | 151.266 | 223.800 | 226.300 | 228.200 | 230.600 | 232.600 |
-| Ergebnis (− = Zuschussbedarf) | -117.459 | -143.800 | -146.300 | -148.200 | -150.600 | -152.600 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 109.545 | 80.000 | 22.623 | 80.000 | 33.807 | 80.000 | 80.000 | 80.000 | 80.000 | 80.000 |
+| Personalaufwendungen | 78.368 | 83.300 | 82.430 | 79.800 | 85.583 | 92.200 | 94.200 | 96.100 | 98.600 | 100.600 |
+| Sach- und Dienstleistungen | 144.538 | 124.500 | 44.652 | 130.000 | 63.419 | 130.000 | 130.000 | 130.000 | 130.000 | 130.000 |
+| Sonstige ord. Aufwendungen | 1.618 | 1.200 | 1.453 | 1.200 | 1.967 | 1.300 | 1.800 | 1.800 | 1.800 | 1.800 |
+| Abschreibungen | 1.959 | 200 | 308 | 100 | 297 | 300 | 300 | 300 | 200 | 200 |
+| Ordentliche Aufwendungen | 226.482 | 209.200 | 128.843 | 211.100 | 151.266 | 223.800 | 226.300 | 228.200 | 230.600 | 232.600 |
+| Ergebnis (− = Zuschussbedarf) | -116.937 | -129.200 | -106.220 | -131.100 | -117.459 | -143.800 | -146.300 | -148.200 | -150.600 | -152.600 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 35.4 %; Personalanteil an den Aufwendungen: 41.6 %.
 
@@ -1429,20 +1433,20 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.4 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (614): Die Stabstelle ist eine zum 01.01.2018 neu gegründete Organisationseinheit mit der Absicht der Bündelung aller strategischen Aufgabenschwerpunkte wie - Jugendhilfeplanung, - Sozialplanung, - Beauftragter für Menschen mit Behinderung, - Regionale Koordination - REGIO Aktiv, - "gesonderte Beratung und Betreuung" - Integrationskoordination, - Interkulturelle Woche, - Integrationslotsen, - örtliches Teilhabemanagement.
 - **Ziele** (614): - Führungsunterstützung im Rahmen der strategischen Steuerung - Sozialmonitoring und regelmäßige Sozialberichterstattung und Bereitstellung von Daten für Entwicklungs- und Steuerungsprozesse - Bündelung kommunaler sozialer Planungen - Akquise und Koordinierung von Bundes- und Landes-Fördermitteln zur Unterstützung der Zielerreichung in bestimmten sozialen Handlungsfeldern
 
-Der Zuschussbedarf steigt 2027 um 4 TEUR auf 602 TEUR (Vorjahr 598 TEUR, +1 %; S. 616). Den Anstieg tragen vor allem Kostenerstattung vom Land (Ertrag −162 TEUR, Konto 448106, S. 615) und Zuweisungen vom Land - Personal (Ertrag −79 TEUR, Konto 414105, S. 615). Gegenläufig entwickelt sich Zuschüsse für lfd. Zwecke an übrige Bereiche (−166 TEUR, Konto 531809, S. 615). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 433 TEUR (−28 %).
+Der Zuschussbedarf steigt 2027 um 4 TEUR auf 602 TEUR (Vorjahr 598 TEUR, +1 %; S. 616). Den Anstieg tragen vor allem Kostenerstattung vom Land (Ertrag −162 TEUR, Konto 448106, S. 615) und Zuweisungen vom Land - Personal (Ertrag −79 TEUR, Konto 414105, S. 615). Gegenläufig entwickelt sich Zuschüsse für lfd. Zwecke an übrige Bereiche (−166 TEUR, Konto 531809, S. 615). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 433 TEUR (−28 %). Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 394 TEUR (HH2025_T1 S. 628), im Ist 2024 bei 502 TEUR (HH2026_T1 S. 624) und im Ist 2025 bei 510 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 8 TEUR (2 %) unter dem Ansatz laut Haushalt 2025 (510 TEUR, HH2025_T1 S. 628); 2025 blieb das Ergebnis um 49 TEUR (9 %) unter dem Ansatz laut Haushalt 2026 (559 TEUR, HH2026_T1 S. 624).
 
-**Teilergebnisplan** (616)
+**Teilergebnisplan** (616; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 628; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 624)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 817.260 | 1.081.100 | 782.000 | 520.300 | 286.200 | 285.900 |
-| Personalaufwendungen | 567.703 | 800.700 | 692.800 | 564.600 | 405.600 | 413.700 |
-| Sach- und Dienstleistungen | 42.409 | 84.000 | 64.400 | 36.600 | 17.500 | 17.500 |
-| Transferaufwendungen | 470.116 | 509.500 | 343.000 | 318.000 | 242.000 | 242.000 |
-| Sonstige ord. Aufwendungen | 245.749 | 284.700 | 283.100 | 124.700 | 45.500 | 45.500 |
-| Abschreibungen | 945 | 300 | 500 | 500 | 500 | 200 |
-| Ordentliche Aufwendungen | 1.326.922 | 1.679.200 | 1.383.800 | 1.044.400 | 711.100 | 718.900 |
-| Ergebnis (− = Zuschussbedarf) | -509.662 | -598.100 | -601.800 | -524.100 | -424.900 | -433.000 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 426.725 | 538.200 | 538.130 | 785.600 | 817.260 | 1.081.100 | 782.000 | 520.300 | 286.200 | 285.900 |
+| Personalaufwendungen | 316.284 | 429.800 | 396.090 | 467.600 | 567.703 | 800.700 | 692.800 | 564.600 | 405.600 | 413.700 |
+| Sach- und Dienstleistungen | 7.124 | 35.000 | 14.325 | 126.400 | 42.409 | 84.000 | 64.400 | 36.600 | 17.500 | 17.500 |
+| Transferaufwendungen | 279.338 | 341.200 | 391.247 | 478.200 | 470.116 | 509.500 | 343.000 | 318.000 | 242.000 | 242.000 |
+| Sonstige ord. Aufwendungen | 217.342 | 241.600 | 237.467 | 271.500 | 245.749 | 284.700 | 283.100 | 124.700 | 45.500 | 45.500 |
+| Abschreibungen | 1.052 | 800 | 772 | 600 | 945 | 300 | 500 | 500 | 500 | 200 |
+| Ordentliche Aufwendungen | 821.141 | 1.048.400 | 1.039.901 | 1.344.300 | 1.326.922 | 1.679.200 | 1.383.800 | 1.044.400 | 711.100 | 718.900 |
+| Ergebnis (− = Zuschussbedarf) | -394.416 | -510.200 | -501.771 | -558.700 | -509.662 | -598.100 | -601.800 | -524.100 | -424.900 | -433.000 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 56.5 %; Personalanteil an den Aufwendungen: 50.1 %.
 
@@ -1524,16 +1528,16 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 56.5 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (522): 259 Sportvereine mit 28.488 Mitgliedern und 43 verschiedenen Sportarten gibt es im Landkreis Saalekreis. - Förderung der Sportvereine und -verbände zur Unterstützung der Vereinsarbeit - Förderung des Breiten-, Freizeit- und Leistungssports - Veranstaltungen von Sportorganisationen, kommunale Sportveranstaltungen - Maßnahmen zur Förderung des Sports der nicht vereinsgebundenen Bevölkerung (Volkssport) Zur institutionellen Förderung gehören die Nachwuchsförderung, der Behindertensport sowie die Förderung des Ehrenamtes als Übungsleiter. Weiterhin werden verschiedene Projekte der Vereine, z. B. V…
 - **Ziele** (522): Förderung der Sportvereine, um ein steigendes Gesundheitsbewusstsein der Bevölkerung und den gesellschaftlichen Stellenwert des Sports zu erhöhen sowie um Anreize zur intensiven sportlichen Betätigung für die Jugend zu schaffen
 
-Der Zuschussbedarf sinkt 2027 um 25 TEUR auf 100 TEUR (Vorjahr 125 TEUR, −20 %; S. 523). Den Rückgang tragen vor allem Zuschüsse für lfd. Zwecke an übrige Bereiche (−25 TEUR, Konto 531800, S. 523). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 100 TEUR.
+Der Zuschussbedarf sinkt 2027 um 25 TEUR auf 100 TEUR (Vorjahr 125 TEUR, −20 %; S. 523). Den Rückgang tragen vor allem Zuschüsse für lfd. Zwecke an übrige Bereiche (−25 TEUR, Konto 531800, S. 523). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 100 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 85 TEUR (HH2025_T1 S. 527), im Ist 2024 bei 99 TEUR (HH2026_T1 S. 528) und im Ist 2025 bei 99 TEUR. Plan-Ist: 2024 traf das Ergebnis den Ansatz laut Haushalt 2025 (100 TEUR, HH2025_T1 S. 527) fast genau; 2025 traf das Ergebnis den Ansatz laut Haushalt 2026 (100 TEUR, HH2026_T1 S. 528) fast genau.
 
-**Teilergebnisplan** (523)
+**Teilergebnisplan** (523; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 527; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 528)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 383 | 0 | 0 | 0 | 0 | 0 |
-| Transferaufwendungen | 99.716 | 125.000 | 100.000 | 100.000 | 100.000 | 100.000 |
-| Ordentliche Aufwendungen | 99.716 | 125.000 | 100.000 | 100.000 | 100.000 | 100.000 |
-| Ergebnis (− = Zuschussbedarf) | -99.332 | -125.000 | -100.000 | -100.000 | -100.000 | -100.000 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 0 | 0 | 0 | 0 | 383 | 0 | 0 | 0 | 0 | 0 |
+| Transferaufwendungen | 84.936 | 100.000 | 99.456 | 100.000 | 99.716 | 125.000 | 100.000 | 100.000 | 100.000 | 100.000 |
+| Ordentliche Aufwendungen | 84.936 | 100.000 | 99.456 | 100.000 | 99.716 | 125.000 | 100.000 | 100.000 | 100.000 | 100.000 |
+| Ergebnis (− = Zuschussbedarf) | -84.936 | -100.000 | -99.456 | -100.000 | -99.332 | -125.000 | -100.000 | -100.000 | -100.000 | -100.000 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwendungen: 0.0 %.
 
@@ -1579,13 +1583,15 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Konten:** 54711.531602,-54711.414114 (Ertragskonten mit −) · Einstufung Produkt 54711: gestaltbarer_Umfang
 - **Hinweis:** ÖPNV ist Pflicht im Ob
 
-Der Betrag steigt 2027 um 47 TEUR auf 3,4 Mio. EUR (Vorjahr 3,3 Mio. EUR, +1 %; S. 618). Den Anstieg tragen vor allem Zuschüsse für laufende Zwecke an sonstige öffentliche Sonderrechnungen (+1,5 Mio. EUR, Konto 54711.531602, S. 618). Gegenläufig entwickelt sich Zuweisungen vom Land - Investitionen im ÖPNV (+1,4 Mio. EUR, Konto 54711.414114, S. 618). Bis 2030 bleibt der Betrag laut Finanzplanung bei rund 3,5 Mio. EUR. Im Betrag stecken 500 TEUR Landesmittel nach § 8 ÖPNVG; der Landkreisanteil steigt von 2,8 Mio. EUR (2026) auf 2,9 Mio. EUR (2027) (+47 TEUR; S. 71). Durchgeleitete Investitionsmittel für die HAVAG (2027 2,8 Mio. EUR, Konto 414114, S. 618) sind herausgerechnet [R].
+Der Betrag steigt 2027 um 47 TEUR auf 3,4 Mio. EUR (Vorjahr 3,3 Mio. EUR, +1 %; S. 618). Den Anstieg tragen vor allem Zuschüsse für laufende Zwecke an sonstige öffentliche Sonderrechnungen (+1,5 Mio. EUR, Konto 54711.531602, S. 618). Gegenläufig entwickelt sich Zuweisungen vom Land - Investitionen im ÖPNV (+1,4 Mio. EUR, Konto 54711.414114, S. 618). Bis 2030 bleibt der Betrag laut Finanzplanung bei rund 3,5 Mio. EUR. Im Betrag stecken 500 TEUR Landesmittel nach § 8 ÖPNVG; der Landkreisanteil steigt von 2,8 Mio. EUR (2026) auf 2,9 Mio. EUR (2027) (+47 TEUR; S. 71). Durchgeleitete Investitionsmittel für die HAVAG (2027 2,8 Mio. EUR, Konto 414114, S. 618) sind herausgerechnet [R]. Plan-Ist [R]: 2025 lag das Ergebnis um 9 TEUR (0 %) über dem Ansatz laut Haushalt 2026 (3,1 Mio. EUR, HH2026_T1 S. 627). Für 2023 und 2024 zeigen die Konten keinen Aufwand (Saldo negativ); die Zahlung lief damals über ein anderes Konto und steht deshalb hier nicht. Den Ansatz 2026 führt der Plan 2027 mit 3,3 Mio. EUR; beschlossen waren 3,1 Mio. EUR (HH2026_T1 S. 627); der 1. Nachtrag 2026 änderte Zuweisung ÖPNV - Investitionen HAVAG um +252 TEUR (HH2026_NT1 S. 20), Zuweisung ÖPNV - Investitionen HAVAG [Lesart: Altwert im Dru um +1,3 Mio. EUR (HH2026_NT1 S. 20). Laut Tabelle der Verwaltung betrug die Zahlung an die HAVAG im Ist 2023 2,0 Mio. EUR (HH2025_T1 S. 62), 2024 2,3 Mio. EUR (HH2026_T1 S. 66) und 2025 2,8 Mio. EUR (S. 71); der Landkreisanteil stieg von 1,6 Mio. EUR über 1,8 Mio. EUR auf 2,4 Mio. EUR [R].
 
-| Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
-|---|---|---:|---:|---:|---:|---:|---:|---|
-| 54711.531602 | Zuschüsse für laufende Zwecke an sonstige öffentliche S | 3.149.121 | 4.677.700 | 6.169.100 | 4.516.300 | 4.389.400 | 3.772.300 | 618 |
-| −54711.414114 | Zuweisungen vom Land - Investitionen im ÖPNV | 9.882 | 1.333.400 | 2.778.100 | 812.300 | 554.400 | 273.300 | 618 |
-| **Zuschussbedarf (netto)** | | 3.139.240 | 3.344.300 | 3.391.000 | 3.704.000 | 3.835.000 | 3.499.000 | |
+Spalten mit ² aus HH 2025 Beschluss (HH2025_T1 S. 631), mit ¹ aus HH 2026 Beschluss (HH2026_T1 S. 627).
+
+| Produkt.Konto | Bezeichnung | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 54711.531602 | Zuschüsse für laufende Zwecke an sonstige öffentliche S | 104.321 | 0 | 7.089 | 3.130.400 | 3.149.121 | 4.677.700 | 6.169.100 | 4.516.300 | 4.389.400 | 3.772.300 | 618 |
+| −54711.414114 | Zuweisungen vom Land - Investitionen im ÖPNV | 249.560 | 0 | 71.500 | 0 | 9.882 | 1.333.400 | 2.778.100 | 812.300 | 554.400 | 273.300 | 618 |
+| **Zuschussbedarf (netto)** | | -145.239 | 0 | -64.411 | 3.130.400 | 3.139.240 | 3.344.300 | 3.391.000 | 3.704.000 | 3.835.000 | 3.499.000 | |
 
 **Fundstellen im Plan** (Suchbegriffe: Linie 5, HAVAG; alle Seiten: 17, 69, 70, 71, 617)
 
@@ -1611,12 +1617,14 @@ Der Betrag steigt 2027 um 47 TEUR auf 3,4 Mio. EUR (Vorjahr 3,3 Mio. EUR, +1 %; 
 
 - **Konten:** 54711.531600 (Ertragskonten mit −) · Einstufung Produkt 54711: gestaltbarer_Umfang
 
-Der Betrag steigt 2027 um 2 TEUR auf 137 TEUR (Vorjahr 135 TEUR, +1 %; S. 618). Bis 2030 steigt der Betrag laut Finanzplanung auf 148 TEUR (+8 %).
+Der Betrag steigt 2027 um 2 TEUR auf 137 TEUR (Vorjahr 135 TEUR, +1 %; S. 618). Bis 2030 steigt der Betrag laut Finanzplanung auf 148 TEUR (+8 %). Mehrjährig [R]: Der Betrag lag im Ist 2023 bei 118 TEUR (HH2025_T1 S. 631), im Ist 2024 bei 126 TEUR (HH2026_T1 S. 627) und im Ist 2025 bei 129 TEUR. Plan-Ist: 2024 traf das Ergebnis den Ansatz laut Haushalt 2025 (126 TEUR, HH2025_T1 S. 631) fast genau; 2025 traf das Ergebnis den Ansatz laut Haushalt 2026 (129 TEUR, HH2026_T1 S. 627) fast genau.
 
-| Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
-|---|---|---:|---:|---:|---:|---:|---:|---|
-| 54711.531600 | Zuschüsse für laufende Zwecke an sonstige öffentliche S | 128.800 | 135.300 | 137.300 | 140.800 | 144.300 | 147.900 | 618 |
-| **Zuschussbedarf (netto)** | | 128.800 | 135.300 | 137.300 | 140.800 | 144.300 | 147.900 | |
+Spalten mit ² aus HH 2025 Beschluss (HH2025_T1 S. 631), mit ¹ aus HH 2026 Beschluss (HH2026_T1 S. 627).
+
+| Produkt.Konto | Bezeichnung | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 54711.531600 | Zuschüsse für laufende Zwecke an sonstige öffentliche S | 118.332 | 125.700 | 125.658 | 128.800 | 128.800 | 135.300 | 137.300 | 140.800 | 144.300 | 147.900 | 618 |
+| **Zuschussbedarf (netto)** | | 118.332 | 125.700 | 125.658 | 128.800 | 128.800 | 135.300 | 137.300 | 140.800 | 144.300 | 147.900 | |
 
 **Fundstellen im Plan** (Suchbegriffe: MDV, Mitteldeutsche; alle Seiten: 17, 33, 51, 55, 69, 71, 300, 617)
 
@@ -1635,12 +1643,14 @@ Der Betrag steigt 2027 um 2 TEUR auf 137 TEUR (Vorjahr 135 TEUR, +1 %; S. 618). 
 
 - **Konten:** 57311.531506 (Ertragskonten mit −) · Einstufung Produkt 57311: gestaltbarer_Umfang
 
-Der Betrag bleibt 2027 mit 0 EUR nahezu unverändert (S. 301). Der Vorbericht nennt für 2025 einen Investitionszuschuss von 2,5 Mio. EUR (S. 19), das Konto zeigt 2,0 Mio. EUR (S. 301); die Differenz ist offen.
+Der Betrag bleibt 2027 mit 0 EUR nahezu unverändert (S. 301). Der Vorbericht nennt für 2025 einen Investitionszuschuss von 2,5 Mio. EUR (S. 19), das Konto zeigt 2,0 Mio. EUR (S. 301); die Differenz ist offen. Mehrjährig [R]: Der Betrag lag im Ist 2023 bei 0 EUR (HH2025_T1 S. 307), im Ist 2024 bei 0 EUR (HH2026_T1 S. 309) und im Ist 2025 bei 2,0 Mio. EUR. Plan-Ist: 2025 blieb das Ergebnis um 2,5 Mio. EUR (56 %) unter dem Ansatz laut Haushalt 2026 (4,5 Mio. EUR, HH2026_T1 S. 309).
 
-| Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
-|---|---|---:|---:|---:|---:|---:|---:|---|
-| 57311.531506 | Zuschüsse für laufende Zwecke an verbundene Unternehmen | 2.000.000 | 0 | 0 | 0 | 0 | 0 | 301 |
-| **Zuschussbedarf (netto)** | | 2.000.000 | 0 | 0 | 0 | 0 | 0 | |
+Spalten mit ² aus HH 2025 Beschluss (HH2025_T1 S. 307), mit ¹ aus HH 2026 Beschluss (HH2026_T1 S. 309).
+
+| Produkt.Konto | Bezeichnung | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 57311.531506 | Zuschüsse für laufende Zwecke an verbundene Unternehmen | 0 | 0 | 0 | 4.500.000 | 2.000.000 | 0 | 0 | 0 | 0 | 0 | 301 |
+| **Zuschussbedarf (netto)** | | 0 | 0 | 0 | 4.500.000 | 2.000.000 | 0 | 0 | 0 | 0 | 0 | |
 
 **Fundstellen im Plan** (Suchbegriffe: Klinikum; alle Seiten: 4, 5, 19, 20, 45, 95, 96, 300)
 
@@ -1656,7 +1666,7 @@ Der Betrag bleibt 2027 mit 0 EUR nahezu unverändert (S. 301). Der Vorbericht ne
 - *Bewertung:* **widersprüchlich**. Text und Zahlen des Plans weichen um 0,5 Mio. EUR voneinander ab.
 
 
-**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
+**Auffälligkeiten [Muster]:** Plan-Ist 2025: Das Ergebnis (2,0 Mio. EUR) weicht vom Ansatz 2025 laut Haushalt 2026 (4,5 Mio. EUR, HH2026_T1 S. 309) um −2,5 Mio. EUR, −56 % ab.
 
 **Bewertung:** – (Christian)
 
@@ -1670,18 +1680,20 @@ Der Betrag bleibt 2027 mit 0 EUR nahezu unverändert (S. 301). Der Vorbericht ne
 - **Produktbeschreibung** (597): - zur Förderung der Wohlfahrtspflege werden Zuschüsse für Maßnahmen und Zuwendungen für gemeinnützige Verbände und Vereine erbracht - für Menschen mit Behinderungen und einem Schwerbehindertenausweis mit Merkzeichen aG wird ein Fahrdienst angeboten
 - **Ziele** (597): Sicherstellung eines vielfältigen Angebotes der Wohlfahrt Zuwendungen
 
-Der Zuschussbedarf sinkt 2027 um 2 TEUR auf 263 TEUR (Vorjahr 265 TEUR, −1 %; S. 599). Den Rückgang tragen vor allem Zuschüsse für lfd. Zwecke an übrige Bereiche - Institutionelle Förderung (−12 TEUR, Konto 531830, S. 598) und Beiträge zu Versorgungskassen für Beamte (−2 TEUR, Konto 502100, S. 598). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 282 TEUR (+7 %).
+Der Zuschussbedarf sinkt 2027 um 2 TEUR auf 263 TEUR (Vorjahr 265 TEUR, −1 %; S. 599). Den Rückgang tragen vor allem Zuschüsse für lfd. Zwecke an übrige Bereiche - Institutionelle Förderung (−12 TEUR, Konto 531830, S. 598) und Beiträge zu Versorgungskassen für Beamte (−2 TEUR, Konto 502100, S. 598). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 282 TEUR (+7 %). Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 186 TEUR (HH2025_T1 S. 611), im Ist 2024 bei 175 TEUR (HH2026_T1 S. 607) und im Ist 2025 bei 247 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 19 TEUR (10 %) unter dem Ansatz laut Haushalt 2025 (194 TEUR, HH2025_T1 S. 611); 2025 blieb das Ergebnis um 7 TEUR (3 %) unter dem Ansatz laut Haushalt 2026 (253 TEUR, HH2026_T1 S. 607). Den Ansatz 2026 führt der Plan 2027 mit 265 TEUR; beschlossen waren 257 TEUR (HH2026_T1 S. 607); der 1. Nachtrag 2026 änderte Zuschuss Frauenschutzhaus (Erhöhung gemäß KT-Beschluss vom 1 um +8 TEUR (HH2026_NT1 S. 20).
 
-**Teilergebnisplan** (599)
+**Teilergebnisplan** (599; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 611; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 607)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Personalaufwendungen | 40.052 | 39.400 | 38.300 | 39.100 | 40.100 | 40.900 |
-| Sach- und Dienstleistungen | 21 | 0 | 0 | 0 | 0 | 0 |
-| Transferaufwendungen | 206.474 | 225.500 | 225.000 | 227.000 | 237.000 | 241.000 |
-| Sonstige ord. Aufwendungen | 7 | 0 | 0 | 0 | 0 | 0 |
-| Ordentliche Aufwendungen | 246.555 | 264.900 | 263.300 | 266.100 | 277.100 | 281.900 |
-| Ergebnis (− = Zuschussbedarf) | -246.555 | -264.900 | -263.300 | -266.100 | -277.100 | -281.900 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 55 | 0 | 282 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Personalaufwendungen | 35.390 | 40.800 | 32.221 | 41.400 | 40.052 | 39.400 | 38.300 | 39.100 | 40.100 | 40.900 |
+| Sach- und Dienstleistungen | 59 | 0 | 8 | 0 | 21 | 0 | 0 | 0 | 0 | 0 |
+| Transferaufwendungen | 150.897 | 152.000 | 142.825 | 212.000 | 206.474 | 225.500 | 225.000 | 227.000 | 237.000 | 241.000 |
+| Sonstige ord. Aufwendungen | 62 | 200 | 3 | 0 | 7 | 0 | 0 | 0 | 0 | 0 |
+| Abschreibungen | 0 | 900 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Ordentliche Aufwendungen | 186.409 | 193.900 | 175.056 | 253.400 | 246.555 | 264.900 | 263.300 | 266.100 | 277.100 | 281.900 |
+| Ergebnis (− = Zuschussbedarf) | -186.354 | -193.900 | -174.774 | -253.400 | -246.555 | -264.900 | -263.300 | -266.100 | -277.100 | -281.900 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwendungen: 14.5 %.
 
@@ -1734,16 +1746,16 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (587); Auftragsgrundlage: –
 - **Produktbeschreibung** (587): Der Landkreis führt Maßnahmen nach § 5 AsylbLG durch. Dabei handelt es sich um verpflichtende Arbeitsmaßnahmen für Leistungsempfänger nach dem AsylbLG. Sie helfen den Teilnehmenden dabei, ihren Tag zu strukturieren, ihre Fähigkeiten sinnvoll zu nutzen, Sprachkenntnisse zu erwerben und einen Beitrag zum Gemeinwohl zu leisten.
 
-Der Zuschussbedarf steigt 2027 um 6 TEUR auf 106 TEUR (Vorjahr 100 TEUR, +6 %; S. 588). Den Anstieg tragen vor allem Kostenerstattung vom Land (Ertrag −40 TEUR, Konto 448100, S. 588). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 106 TEUR.
+Der Zuschussbedarf steigt 2027 um 6 TEUR auf 106 TEUR (Vorjahr 100 TEUR, +6 %; S. 588). Den Anstieg tragen vor allem Kostenerstattung vom Land (Ertrag −40 TEUR, Konto 448100, S. 588). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 106 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 0 EUR (HH2025_T1 S. 594), im Ist 2024 bei 0 EUR (HH2026_T1 S. 594) und im Ist 2025 bei 51 TEUR. Plan-Ist: 2025 blieb das Ergebnis um 49 TEUR (49 %) unter dem Ansatz laut Haushalt 2026 (100 TEUR, HH2026_T1 S. 594).
 
-**Teilergebnisplan** (588)
+**Teilergebnisplan** (588; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 594; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 594)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 0 | 40.000 | 0 | 0 | 0 | 0 |
-| Transferaufwendungen | 50.961 | 140.000 | 106.000 | 106.000 | 106.000 | 106.000 |
-| Ordentliche Aufwendungen | 50.961 | 140.000 | 106.000 | 106.000 | 106.000 | 106.000 |
-| Ergebnis (− = Zuschussbedarf) | -50.961 | -100.000 | -106.000 | -106.000 | -106.000 | -106.000 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 0 | 0 | 0 | 0 | 0 | 40.000 | 0 | 0 | 0 | 0 |
+| Transferaufwendungen | 0 | 0 | 0 | 100.000 | 50.961 | 140.000 | 106.000 | 106.000 | 106.000 | 106.000 |
+| Ordentliche Aufwendungen | 0 | 0 | 0 | 100.000 | 50.961 | 140.000 | 106.000 | 106.000 | 106.000 | 106.000 |
+| Ergebnis (− = Zuschussbedarf) | 0 | 0 | 0 | -100.000 | -50.961 | -100.000 | -106.000 | -106.000 | -106.000 | -106.000 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwendungen: 0.0 %.
 
@@ -1792,20 +1804,20 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Produktbeschreibung** (475): Die Mehrzweckhalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Mehrzweckhalle: - Baujahr: 2000 - Art der Halle: Drei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 3.279,50 m² - Parkplatz: vorhanden - Tribüne: vorhanden - Bühne: 7x14 m, 760 Stühle, 190 Tische, - besondere Räume: Vereinsraum, Fitnessraum, Gewichtheberraum, Boxraum
 - **Ziele** (475): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
 
-Der Zuschussbedarf sinkt 2027 um 158 TEUR auf 375 TEUR (Vorjahr 534 TEUR, −30 %; S. 477). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−100 TEUR, Konto 521102, S. 476) und Abschreibungen (−33 TEUR, Konto 571100, S. 477). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 384 TEUR.
+Der Zuschussbedarf sinkt 2027 um 158 TEUR auf 375 TEUR (Vorjahr 534 TEUR, −30 %; S. 477). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−100 TEUR, Konto 521102, S. 476) und Abschreibungen (−33 TEUR, Konto 571100, S. 477). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 384 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 269 TEUR (HH2025_T1 S. 492), im Ist 2024 bei 391 TEUR (HH2026_T1 S. 495) und im Ist 2025 bei 649 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 3 TEUR (1 %) unter dem Ansatz laut Haushalt 2025 (395 TEUR, HH2025_T1 S. 492); 2025 blieb das Ergebnis um 80 TEUR (11 %) unter dem Ansatz laut Haushalt 2026 (728 TEUR, HH2026_T1 S. 495). Den Ansatz 2026 führt der Plan 2027 mit 534 TEUR; beschlossen waren 424 TEUR (HH2026_T1 S. 495).
 
-**Teilergebnisplan** (477)
+**Teilergebnisplan** (477; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 492; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 495)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 178.726 | 144.600 | 140.900 | 140.900 | 140.900 | 140.900 |
-| Personalaufwendungen | 102.186 | 120.800 | 124.400 | 126.900 | 130.200 | 132.900 |
-| Sach- und Dienstleistungen | 605.619 | 307.000 | 171.800 | 171.800 | 171.800 | 171.800 |
-| Sonstige ord. Aufwendungen | 729 | 600 | 800 | 800 | 800 | 800 |
-| Abschreibungen | 89.843 | 228.400 | 195.500 | 195.500 | 195.300 | 195.300 |
-| Ordentliche Aufwendungen | 798.378 | 656.800 | 492.500 | 495.000 | 498.100 | 500.800 |
-| Aufwendungen interne Leistungen | 28.893 | 21.300 | 23.600 | 23.600 | 23.600 | 23.600 |
-| Ergebnis (− = Zuschussbedarf) | -648.545 | -533.500 | -375.200 | -377.700 | -380.800 | -383.500 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 93.238 | 147.800 | 146.737 | 108.600 | 178.726 | 144.600 | 140.900 | 140.900 | 140.900 | 140.900 |
+| Personalaufwendungen | 113.840 | 120.000 | 100.371 | 113.700 | 102.186 | 120.800 | 124.400 | 126.900 | 130.200 | 132.900 |
+| Sach- und Dienstleistungen | 144.065 | 316.100 | 329.413 | 606.600 | 605.619 | 307.000 | 171.800 | 171.800 | 171.800 | 171.800 |
+| Sonstige ord. Aufwendungen | 549 | 700 | 568 | 600 | 729 | 600 | 800 | 800 | 800 | 800 |
+| Abschreibungen | 87.165 | 86.900 | 87.200 | 93.200 | 89.843 | 228.400 | 195.500 | 195.500 | 195.300 | 195.300 |
+| Ordentliche Aufwendungen | 345.619 | 523.700 | 517.552 | 814.100 | 798.378 | 656.800 | 492.500 | 495.000 | 498.100 | 500.800 |
+| Aufwendungen interne Leistungen | 16.794 | 18.700 | 20.411 | 22.900 | 28.893 | 21.300 | 23.600 | 23.600 | 23.600 | 23.600 |
+| Ergebnis (− = Zuschussbedarf) | -269.174 | -394.600 | -391.225 | -728.400 | -648.545 | -533.500 | -375.200 | -377.700 | -380.800 | -383.500 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 28.6 %; Personalanteil an den Aufwendungen: 25.3 %.
 
@@ -1868,7 +1880,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 28.6 %; Personalanteil an den Aufwen
 - S. 117: „…svolkshochschule Saalekreis 36711 B04 Schülerwohnheim Leuna 36712 B04 Schülerwohnheim Burg Wettin 42411 B04 Merseburger Rischmühlen-Halle 42412 B04 Mehrzweckhalle Querfurt 42413 B04 Turnhalle Dürerstraße Merseburg 42414 B04 Sporthalle Wettin 42415 B04 Sporthalle Landsberg 42416 B04 Zweifeldsporthalle Bad Dürrenberg 5 25211 B05 Kulturhistorisches Museum Schloss Merseburg 25212 B05 Burg Querfurt 252…“
 - S. 255: „…255 Anlage zum Teilplan 42411 Merseburger Rischmühlen- Halle A. Beamte Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Erläuterungen Laufbahngruppe/ gruppe Haushaltsjahres des laufenden besetzten Amtsbezeichnung 2027 Haushaltsjahres Stellen am 30.6 2026 des laufenden Haushaltsjahr…“
 
-**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 534 TEUR auf 375 TEUR (−158 TEUR, −30 %). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we sinkt von 100 TEUR auf 0 EUR (−100 TEUR, −100 %) (S. 476).
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 534 TEUR auf 375 TEUR (−158 TEUR, −30 %). Plan-Ist 2025: Das Ergebnis (649 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (728 TEUR, HH2026_T1 S. 495) um −80 TEUR, −11 % ab. Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we sinkt von 100 TEUR auf 0 EUR (−100 TEUR, −100 %) (S. 476).
 
 **Bewertung:** – (Christian)
 
@@ -1883,19 +1895,19 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 28.6 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (478): Die Mehrzweckhalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Mehrzweckhalle: - Baujahr: 1996 - Art der Halle: Drei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 2.455,00 m² - Parkplatz: vorhanden - Tribüne: vorhanden - besondere Räume: Vereinsraum, Fitnessraum
 - **Ziele** (478): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
 
-Der Zuschussbedarf sinkt 2027 um 586 TEUR auf 262 TEUR (Vorjahr 848 TEUR, −69 %; S. 480). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−570 TEUR, Konto 521102, S. 479) und Unterhaltung Grundstücke, bauliche Anlagen (−22 TEUR, Konto 521100, S. 479). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 269 TEUR.
+Der Zuschussbedarf sinkt 2027 um 586 TEUR auf 262 TEUR (Vorjahr 848 TEUR, −69 %; S. 480). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−570 TEUR, Konto 521102, S. 479) und Unterhaltung Grundstücke, bauliche Anlagen (−22 TEUR, Konto 521100, S. 479). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 269 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 233 TEUR (HH2025_T1 S. 495), im Ist 2024 bei 264 TEUR (HH2026_T1 S. 498) und im Ist 2025 bei 719 TEUR. Plan-Ist: 2024 lag das Ergebnis um 11 TEUR (4 %) über dem Ansatz laut Haushalt 2025 (253 TEUR, HH2025_T1 S. 495); 2025 blieb das Ergebnis um 36 TEUR (5 %) unter dem Ansatz laut Haushalt 2026 (756 TEUR, HH2026_T1 S. 498). Den Ansatz 2026 führt der Plan 2027 mit 848 TEUR; beschlossen waren 628 TEUR (HH2026_T1 S. 498).
 
-**Teilergebnisplan** (480)
+**Teilergebnisplan** (480; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 495; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 498)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 2.413 | 1.600 | 900 | 900 | 900 | 900 |
-| Personalaufwendungen | 118.412 | 111.900 | 116.700 | 119.000 | 122.200 | 124.600 |
-| Sach- und Dienstleistungen | 563.330 | 699.500 | 109.100 | 109.100 | 109.100 | 109.100 |
-| Sonstige ord. Aufwendungen | 520 | 100 | 100 | 100 | 100 | 100 |
-| Abschreibungen | 39.422 | 38.200 | 37.300 | 36.700 | 36.600 | 35.700 |
-| Ordentliche Aufwendungen | 721.684 | 849.700 | 263.200 | 264.900 | 268.000 | 269.500 |
-| Ergebnis (− = Zuschussbedarf) | -719.271 | -848.100 | -262.300 | -264.000 | -267.100 | -268.600 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 2.821 | 2.500 | 2.328 | 2.500 | 2.413 | 1.600 | 900 | 900 | 900 | 900 |
+| Personalaufwendungen | 105.787 | 108.500 | 112.517 | 108.100 | 118.412 | 111.900 | 116.700 | 119.000 | 122.200 | 124.600 |
+| Sach- und Dienstleistungen | 88.949 | 106.700 | 113.331 | 610.300 | 563.330 | 699.500 | 109.100 | 109.100 | 109.100 | 109.100 |
+| Sonstige ord. Aufwendungen | 865 | 200 | 81 | 200 | 520 | 100 | 100 | 100 | 100 | 100 |
+| Abschreibungen | 40.693 | 40.400 | 40.428 | 39.400 | 39.422 | 38.200 | 37.300 | 36.700 | 36.600 | 35.700 |
+| Ordentliche Aufwendungen | 236.294 | 255.800 | 266.357 | 758.000 | 721.684 | 849.700 | 263.200 | 264.900 | 268.000 | 269.500 |
+| Ergebnis (− = Zuschussbedarf) | -233.473 | -253.300 | -264.029 | -755.500 | -719.271 | -848.100 | -262.300 | -264.000 | -267.100 | -268.600 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 0.3 %; Personalanteil an den Aufwendungen: 44.3 %.
 
@@ -1961,19 +1973,19 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.3 %; Personalanteil an den Aufwend
 - **Produktbeschreibung** (481): Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Sporthalle: - Baujahr: 2003 - Art der Halle: Zwei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 1.786,80 m² - Parkplatz: vorhanden - besondere Räume: Vereinsraum, Fitness- Gymnastikraum
 - **Ziele** (481): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
 
-Der Zuschussbedarf sinkt 2027 um 110 TEUR auf 157 TEUR (Vorjahr 268 TEUR, −41 %; S. 483). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−100 TEUR, Konto 521102, S. 482) und Unterhaltung Grundstücke, bauliche Anlagen (−9 TEUR, Konto 521100, S. 482). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 161 TEUR.
+Der Zuschussbedarf sinkt 2027 um 110 TEUR auf 157 TEUR (Vorjahr 268 TEUR, −41 %; S. 483). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−100 TEUR, Konto 521102, S. 482) und Unterhaltung Grundstücke, bauliche Anlagen (−9 TEUR, Konto 521100, S. 482). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 161 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 160 TEUR (HH2025_T1 S. 498), im Ist 2024 bei 160 TEUR (HH2026_T1 S. 501) und im Ist 2025 bei 147 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 15 TEUR (9 %) unter dem Ansatz laut Haushalt 2025 (175 TEUR, HH2025_T1 S. 498); 2025 blieb das Ergebnis um 49 TEUR (25 %) unter dem Ansatz laut Haushalt 2026 (196 TEUR, HH2026_T1 S. 501).
 
-**Teilergebnisplan** (483)
+**Teilergebnisplan** (483; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 498; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 501)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 46.648 | 38.600 | 40.400 | 40.400 | 40.400 | 40.400 |
-| Personalaufwendungen | 35.925 | 58.300 | 59.700 | 60.900 | 62.500 | 63.700 |
-| Sach- und Dienstleistungen | 100.993 | 191.200 | 81.900 | 81.900 | 81.900 | 81.900 |
-| Sonstige ord. Aufwendungen | 185 | 300 | 300 | 300 | 300 | 300 |
-| Abschreibungen | 56.481 | 56.400 | 55.900 | 55.700 | 55.500 | 55.500 |
-| Ordentliche Aufwendungen | 193.584 | 306.200 | 197.800 | 198.800 | 200.200 | 201.400 |
-| Ergebnis (− = Zuschussbedarf) | -146.936 | -267.600 | -157.400 | -158.400 | -159.800 | -161.000 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 38.680 | 35.600 | 39.782 | 38.600 | 46.648 | 38.600 | 40.400 | 40.400 | 40.400 | 40.400 |
+| Personalaufwendungen | 55.143 | 57.900 | 58.499 | 56.700 | 35.925 | 58.300 | 59.700 | 60.900 | 62.500 | 63.700 |
+| Sach- und Dienstleistungen | 86.917 | 96.200 | 84.200 | 120.800 | 100.993 | 191.200 | 81.900 | 81.900 | 81.900 | 81.900 |
+| Sonstige ord. Aufwendungen | 209 | 300 | 297 | 300 | 185 | 300 | 300 | 300 | 300 | 300 |
+| Abschreibungen | 56.712 | 56.400 | 56.645 | 56.400 | 56.481 | 56.400 | 55.900 | 55.700 | 55.500 | 55.500 |
+| Ordentliche Aufwendungen | 198.981 | 210.800 | 199.642 | 234.200 | 193.584 | 306.200 | 197.800 | 198.800 | 200.200 | 201.400 |
+| Ergebnis (− = Zuschussbedarf) | -160.302 | -175.200 | -159.859 | -195.600 | -146.936 | -267.600 | -157.400 | -158.400 | -159.800 | -161.000 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 20.4 %; Personalanteil an den Aufwendungen: 30.2 %.
 
@@ -2038,19 +2050,19 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 20.4 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (484): Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Sporthalle: - Baujahr: 1999 - Art der Halle: Drei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 2.352,00 m² - Parkplatz: vorhanden - Tribüne: vorhanden - besondere Räume: Vereinsraum, Fitnessraum, Kegelbahn
 - **Ziele** (484): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
 
-Der Zuschussbedarf steigt 2027 um 256 TEUR auf 623 TEUR (Vorjahr 366 TEUR, +70 %; S. 486). Den Anstieg tragen vor allem Erträge aus der Auflösung oder Herabsetzung von Rückstellungen - Bau (Ertrag −150 TEUR, Konto 458200, S. 485) und Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (+130 TEUR, Konto 521102, S. 485). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 302 TEUR (−51 %).
+Der Zuschussbedarf steigt 2027 um 256 TEUR auf 623 TEUR (Vorjahr 366 TEUR, +70 %; S. 486). Den Anstieg tragen vor allem Erträge aus der Auflösung oder Herabsetzung von Rückstellungen - Bau (Ertrag −150 TEUR, Konto 458200, S. 485) und Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (+130 TEUR, Konto 521102, S. 485). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 302 TEUR (−51 %). Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 230 TEUR (HH2025_T1 S. 501), im Ist 2024 bei 497 TEUR (HH2026_T1 S. 504) und im Ist 2025 bei 231 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 16 TEUR (3 %) unter dem Ansatz laut Haushalt 2025 (513 TEUR, HH2025_T1 S. 501); 2025 blieb das Ergebnis um 265 TEUR (53 %) unter dem Ansatz laut Haushalt 2026 (497 TEUR, HH2026_T1 S. 504). Den Ansatz 2026 führt der Plan 2027 mit 366 TEUR; beschlossen waren 516 TEUR (HH2026_T1 S. 504).
 
-**Teilergebnisplan** (486)
+**Teilergebnisplan** (486; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 501; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 504)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 277.376 | 191.800 | 41.800 | 58.400 | 75.000 | 75.000 |
-| Personalaufwendungen | 86.662 | 104.300 | 108.300 | 110.500 | 113.400 | 115.700 |
-| Sach- und Dienstleistungen | 335.935 | 368.000 | 470.500 | 185.500 | 110.500 | 110.500 |
-| Sonstige ord. Aufwendungen | 100 | 200 | 200 | 200 | 200 | 200 |
-| Abschreibungen | 85.866 | 85.500 | 85.400 | 118.300 | 151.100 | 150.800 |
-| Ordentliche Aufwendungen | 508.563 | 558.000 | 664.400 | 414.500 | 375.200 | 377.200 |
-| Ergebnis (− = Zuschussbedarf) | -231.188 | -366.200 | -622.600 | -356.100 | -300.200 | -302.200 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 49.512 | 51.300 | 50.118 | 41.300 | 277.376 | 191.800 | 41.800 | 58.400 | 75.000 | 75.000 |
+| Personalaufwendungen | 79.085 | 98.000 | 102.909 | 99.600 | 86.662 | 104.300 | 108.300 | 110.500 | 113.400 | 115.700 |
+| Sach- und Dienstleistungen | 114.716 | 380.800 | 358.624 | 352.300 | 335.935 | 368.000 | 470.500 | 185.500 | 110.500 | 110.500 |
+| Sonstige ord. Aufwendungen | 130 | 500 | 125 | 300 | 100 | 200 | 200 | 200 | 200 | 200 |
+| Abschreibungen | 85.514 | 84.800 | 85.732 | 85.700 | 85.866 | 85.500 | 85.400 | 118.300 | 151.100 | 150.800 |
+| Ordentliche Aufwendungen | 279.445 | 564.100 | 547.390 | 537.900 | 508.563 | 558.000 | 664.400 | 414.500 | 375.200 | 377.200 |
+| Ergebnis (− = Zuschussbedarf) | -229.933 | -512.800 | -497.272 | -496.600 | -231.188 | -366.200 | -622.600 | -356.100 | -300.200 | -302.200 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 6.3 %; Personalanteil an den Aufwendungen: 16.3 %.
 
@@ -2110,7 +2122,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 6.3 %; Personalanteil an den Aufwend
 - S. 369: „…Produkte: 42411 Merseburger Rischmühlen-Halle 42412 Mehrzweckhalle Querfurt 42413 Turnhalle Dürerstraße Merseburg 42414 Sporthalle Wettin 42415 Sporthalle Landsberg 42416 Zweifeldsporthalle Bad Dürrenberg…“
 - S. 418: „…lburg -Baujahr 2023; Oberburg-Altbau; Haus 5 -Baujahr 1979 (ehem. Sek S Wettin) Typ Erfurt (1-zügig) Turnhalle: Nutzung Sporthalle Wettin (3 Felder) Schulaußengelände mit Pausenhof; Nutzung der Sportanlagen des Sportvereins Wettin an der Sporthalle als Sportfreifläche Unterrichtsschwerpunkt: Bildende Kunst, Design und digitale Medien Über die Lehrpläne hinausgehende bzw. vertiefende Kurse: 9. und …“
 
-**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 366 TEUR auf 623 TEUR (+256 TEUR, +70 %). Konto 458200 Erträge aus der Auflösung oder Herabsetzung von Rü sinkt von 150 TEUR auf 0 EUR (−150 TEUR, −100 %) (S. 485). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we steigt von 230 TEUR auf 360 TEUR (+130 TEUR, +57 %) (S. 485). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung von 623 TEUR auf 302 TEUR (−320 TEUR, −51 %).
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 366 TEUR auf 623 TEUR (+256 TEUR, +70 %). Plan-Ist 2025: Das Ergebnis (231 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (497 TEUR, HH2026_T1 S. 504) um −265 TEUR, −53 % ab. Konto 458200 Erträge aus der Auflösung oder Herabsetzung von Rü sinkt von 150 TEUR auf 0 EUR (−150 TEUR, −100 %) (S. 485). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we steigt von 230 TEUR auf 360 TEUR (+130 TEUR, +57 %) (S. 485). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung von 623 TEUR auf 302 TEUR (−320 TEUR, −51 %).
 
 **Bewertung:** – (Christian)
 
@@ -2125,19 +2137,19 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 6.3 %; Personalanteil an den Aufwend
 - **Produktbeschreibung** (487): Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Sporthalle: - Baujahr: 1995 - Art der Nutzfläche: Drei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 1.854 m² - Parkplatz: vorhanden - Tribüne: vorhanden
 - **Ziele** (487): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsportes
 
-Der Zuschussbedarf sinkt 2027 um 227 TEUR auf 309 TEUR (Vorjahr 535 TEUR, −42 %; S. 489). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−180 TEUR, Konto 521102, S. 488) und Unterhaltung Grundstücke, bauliche Anlagen (−25 TEUR, Konto 521100, S. 488). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 298 TEUR.
+Der Zuschussbedarf sinkt 2027 um 227 TEUR auf 309 TEUR (Vorjahr 535 TEUR, −42 %; S. 489). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−180 TEUR, Konto 521102, S. 488) und Unterhaltung Grundstücke, bauliche Anlagen (−25 TEUR, Konto 521100, S. 488). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 298 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 225 TEUR (HH2025_T1 S. 504), im Ist 2024 bei 265 TEUR (HH2026_T1 S. 507) und im Ist 2025 bei 293 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 15 TEUR (5 %) unter dem Ansatz laut Haushalt 2025 (280 TEUR, HH2025_T1 S. 504); 2025 lag das Ergebnis um 4 TEUR (1 %) über dem Ansatz laut Haushalt 2026 (289 TEUR, HH2026_T1 S. 507). Den Ansatz 2026 führt der Plan 2027 mit 535 TEUR; beschlossen waren 552 TEUR (HH2026_T1 S. 507); der 1. Nachtrag 2026 änderte Mehrzweckhalle Landsberg, Erneuerung Hallenboden, Verschiebu um −40 TEUR (HH2026_NT1 S. 22), FöMi-Antrag abgelehnt um −20 TEUR (HH2026_NT1 S. 22).
 
-**Teilergebnisplan** (489)
+**Teilergebnisplan** (489; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 504; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 507)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 326 | 7.500 | 0 | 0 | 0 | 0 |
-| Personalaufwendungen | 88.091 | 104.300 | 84.000 | 85.700 | 87.900 | 89.700 |
-| Sach- und Dienstleistungen | 165.497 | 383.400 | 164.400 | 284.400 | 124.400 | 124.400 |
-| Sonstige ord. Aufwendungen | 81 | 200 | 200 | 200 | 200 | 200 |
-| Abschreibungen | 39.845 | 54.900 | 60.100 | 81.900 | 83.600 | 83.400 |
-| Ordentliche Aufwendungen | 293.514 | 542.800 | 308.700 | 452.200 | 296.100 | 297.700 |
-| Ergebnis (− = Zuschussbedarf) | -293.187 | -535.300 | -308.700 | -452.200 | -296.100 | -297.700 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 0 | 100 | 56 | 100 | 326 | 7.500 | 0 | 0 | 0 | 0 |
+| Personalaufwendungen | 78.043 | 79.200 | 83.442 | 79.400 | 88.091 | 104.300 | 84.000 | 85.700 | 87.900 | 89.700 |
+| Sach- und Dienstleistungen | 106.692 | 160.500 | 141.815 | 169.700 | 165.497 | 383.400 | 164.400 | 284.400 | 124.400 | 124.400 |
+| Sonstige ord. Aufwendungen | 131 | 300 | 127 | 300 | 81 | 200 | 200 | 200 | 200 | 200 |
+| Abschreibungen | 40.393 | 39.800 | 39.758 | 39.700 | 39.845 | 54.900 | 60.100 | 81.900 | 83.600 | 83.400 |
+| Ordentliche Aufwendungen | 225.259 | 279.800 | 265.142 | 289.100 | 293.514 | 542.800 | 308.700 | 452.200 | 296.100 | 297.700 |
+| Ergebnis (− = Zuschussbedarf) | -225.259 | -279.700 | -265.086 | -289.000 | -293.187 | -535.300 | -308.700 | -452.200 | -296.100 | -297.700 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwendungen: 27.2 %.
 
@@ -2210,19 +2222,19 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Produktbeschreibung** (490): Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Sporthalle: - Baujahr: 2015/2016 - Art der Halle: Zwei-Feldsporthalle (trennbar) - Parkplatz: vorhanden
 - **Ziele** (490): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
 
-Der Zuschussbedarf sinkt 2027 um 93 TEUR auf 170 TEUR (Vorjahr 263 TEUR, −35 %; S. 492). Den Rückgang tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (−42 TEUR, Konto 501200, S. 491) und Wartung baulicher Anlagen (−21 TEUR, Konto 521101, S. 491). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 174 TEUR.
+Der Zuschussbedarf sinkt 2027 um 93 TEUR auf 170 TEUR (Vorjahr 263 TEUR, −35 %; S. 492). Den Rückgang tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (−42 TEUR, Konto 501200, S. 491) und Wartung baulicher Anlagen (−21 TEUR, Konto 521101, S. 491). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 174 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 190 TEUR (HH2025_T1 S. 507), im Ist 2024 bei 242 TEUR (HH2026_T1 S. 510) und im Ist 2025 bei 218 TEUR. Plan-Ist: 2024 lag das Ergebnis um 34 TEUR (17 %) über dem Ansatz laut Haushalt 2025 (208 TEUR, HH2025_T1 S. 507); 2025 blieb das Ergebnis um 17 TEUR (7 %) unter dem Ansatz laut Haushalt 2026 (236 TEUR, HH2026_T1 S. 510).
 
-**Teilergebnisplan** (492)
+**Teilergebnisplan** (492; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 507; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 510)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 68.671 | 47.700 | 47.500 | 47.500 | 47.500 | 47.500 |
-| Personalaufwendungen | 86.818 | 109.100 | 56.100 | 57.200 | 58.800 | 59.900 |
-| Sach- und Dienstleistungen | 119.164 | 121.900 | 84.900 | 84.900 | 84.900 | 84.900 |
-| Sonstige ord. Aufwendungen | 0 | 200 | 200 | 200 | 200 | 200 |
-| Abschreibungen | 80.985 | 79.800 | 76.700 | 76.700 | 76.500 | 76.500 |
-| Ordentliche Aufwendungen | 286.968 | 311.000 | 217.900 | 219.000 | 220.400 | 221.500 |
-| Ergebnis (− = Zuschussbedarf) | -218.297 | -263.300 | -170.400 | -171.500 | -172.900 | -174.000 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 61.710 | 67.700 | 54.207 | 47.700 | 68.671 | 47.700 | 47.500 | 47.500 | 47.500 | 47.500 |
+| Personalaufwendungen | 77.210 | 79.000 | 83.199 | 57.100 | 86.818 | 109.100 | 56.100 | 57.200 | 58.800 | 59.900 |
+| Sach- und Dienstleistungen | 92.328 | 114.300 | 131.513 | 145.000 | 119.164 | 121.900 | 84.900 | 84.900 | 84.900 | 84.900 |
+| Sonstige ord. Aufwendungen | 62 | 300 | 24 | 300 | 0 | 200 | 200 | 200 | 200 | 200 |
+| Abschreibungen | 82.230 | 81.900 | 81.612 | 80.900 | 80.985 | 79.800 | 76.700 | 76.700 | 76.500 | 76.500 |
+| Ordentliche Aufwendungen | 251.829 | 275.500 | 296.349 | 283.300 | 286.968 | 311.000 | 217.900 | 219.000 | 220.400 | 221.500 |
+| Ergebnis (− = Zuschussbedarf) | -190.119 | -207.800 | -242.142 | -235.600 | -218.297 | -263.300 | -170.400 | -171.500 | -172.900 | -174.000 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 21.8 %; Personalanteil an den Aufwendungen: 25.7 %.
 
@@ -2285,20 +2297,20 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 21.8 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (469): Das Schülerwohnheim beherbergt Schüler, die einen Bildungsgang an den Berufsbildenden Schulen des Saalekreises am Hauptstandort Leuna besuchen und deren Hauptwohnsitz jedoch keine tägliche Hin- und Rückfahrt ermöglicht. Die Begleitung der Jugendlichen sowie die Unterstützung des Reifeprozesses erfolgt durch Betreuer. Im Schülerwohnheim Leuna stehen 110 Wohnheimplätze in 39 Zimmern zur Verfügung. Die privatrechtlich zu entrichtenden Entgelte für einen Wohnheimplatz sind in der Entgeltordnung des Saalekreises geregelt.
 - **Ziele** (469): Unterstützung des schulischen Bildungs- und Erziehungsauftrages. Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in Schule und Beruf.
 
-Der Zuschussbedarf sinkt 2027 um 11 TEUR auf 535 TEUR (Vorjahr 546 TEUR, −2 %; S. 471). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen (−29 TEUR, Konto 521100, S. 470) und Erwerb geringwertiger Vermögensgegenstände (−15 TEUR, Konto 525200, S. 470). Gegenläufig entwickelt sich Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (+60 TEUR, Konto 521102, S. 470). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 496 TEUR (−7 %).
+Der Zuschussbedarf sinkt 2027 um 11 TEUR auf 535 TEUR (Vorjahr 546 TEUR, −2 %; S. 471). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen (−29 TEUR, Konto 521100, S. 470) und Erwerb geringwertiger Vermögensgegenstände (−15 TEUR, Konto 525200, S. 470). Gegenläufig entwickelt sich Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (+60 TEUR, Konto 521102, S. 470). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 496 TEUR (−7 %). Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 372 TEUR (HH2025_T1 S. 486), im Ist 2024 bei 368 TEUR (HH2026_T1 S. 489) und im Ist 2025 bei 486 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 74 TEUR (17 %) unter dem Ansatz laut Haushalt 2025 (442 TEUR, HH2025_T1 S. 486); 2025 lag das Ergebnis um 58 TEUR (13 %) über dem Ansatz laut Haushalt 2026 (428 TEUR, HH2026_T1 S. 489).
 
-**Teilergebnisplan** (471)
+**Teilergebnisplan** (471; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 486; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 489)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 110.848 | 100.100 | 108.100 | 108.100 | 108.100 | 108.100 |
-| Personalaufwendungen | 358.130 | 361.700 | 341.800 | 348.700 | 357.900 | 365.000 |
-| Sach- und Dienstleistungen | 153.046 | 190.000 | 192.700 | 232.700 | 132.700 | 132.700 |
-| Sonstige ord. Aufwendungen | 1.246 | 2.100 | 2.000 | 2.000 | 2.000 | 2.000 |
-| Abschreibungen | 51.790 | 52.300 | 67.200 | 67.000 | 65.500 | 64.800 |
-| Ordentliche Aufwendungen | 564.212 | 606.100 | 603.700 | 650.400 | 558.100 | 564.500 |
-| Aufwendungen interne Leistungen | 32.530 | 39.700 | 39.200 | 39.200 | 39.200 | 39.200 |
-| Ergebnis (− = Zuschussbedarf) | -485.895 | -545.700 | -534.800 | -581.500 | -489.200 | -495.600 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 103.533 | 90.300 | 105.492 | 100.200 | 110.848 | 100.100 | 108.100 | 108.100 | 108.100 | 108.100 |
+| Personalaufwendungen | 264.558 | 304.200 | 269.469 | 220.500 | 358.130 | 361.700 | 341.800 | 348.700 | 357.900 | 365.000 |
+| Sach- und Dienstleistungen | 147.087 | 162.000 | 130.912 | 218.400 | 153.046 | 190.000 | 192.700 | 232.700 | 132.700 | 132.700 |
+| Sonstige ord. Aufwendungen | 3.114 | 2.200 | 2.782 | 2.200 | 1.246 | 2.100 | 2.000 | 2.000 | 2.000 | 2.000 |
+| Abschreibungen | 28.194 | 26.300 | 41.396 | 51.500 | 51.790 | 52.300 | 67.200 | 67.000 | 65.500 | 64.800 |
+| Ordentliche Aufwendungen | 442.953 | 494.700 | 444.560 | 492.600 | 564.212 | 606.100 | 603.700 | 650.400 | 558.100 | 564.500 |
+| Aufwendungen interne Leistungen | 32.528 | 37.400 | 28.942 | 35.900 | 32.530 | 39.700 | 39.200 | 39.200 | 39.200 | 39.200 |
+| Ergebnis (− = Zuschussbedarf) | -371.948 | -441.800 | -368.010 | -428.300 | -485.895 | -545.700 | -534.800 | -581.500 | -489.200 | -495.600 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 17.9 %; Personalanteil an den Aufwendungen: 56.6 %.
 
@@ -2365,7 +2377,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 17.9 %; Personalanteil an den Aufwen
 - S. 109: „… 0,0 22 % Eigenanteil Burg Querfurt 25212-Q096100-01.2923 0,0 0,0 0,0 0,0 0,0 Zuwegung, Parkplatz eventuell 2031: 401.0 Schülerwohnheim Leuna Strangsanierung Bäder Rohre aus Friatherm einschl. 36711-Q096100-01.0654 0,0 0,0 0,0 0,0 0,0 Malerarbeiten und Netzwerk Merseburger Rischmühlenhalle 42411-Q096100-01.0356 0,0 0,0 0,0 0,0 0,0 Erneuerung Trinkwassernetz Zuweisungen vom Land 0,0 0,0 0,0 0,0 0,0…“
 - S. 116: „…Neubau Berufsbildende Schulen Leuna 23111 082200 06 0 15.000 0 0 02027: Ausstattung 14 Räume nach Sanierung der Fenster Schülerwohnheim Leuna 36711 082200 06 0 4.000 0 0 02027: Sportgeräte Zentrale schulbezogene Leistungen 24321 073100 06 180.000 0 0 0 0 082200 06 120.000 120.000 120.000 120.000 120.0002027-2030: Ausstattung aller schulischen Einrichtungen 012109 06 20.000 0 0 13.000 02027-2030: I…“
 
-**Auffälligkeiten [Muster]:** Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we steigt von 0 EUR auf 60 TEUR (+60 TEUR) (S. 470).
+**Auffälligkeiten [Muster]:** Plan-Ist 2025: Das Ergebnis (486 TEUR) weicht vom Ansatz 2025 laut Haushalt 2026 (428 TEUR, HH2026_T1 S. 489) um +58 TEUR, +13 % ab. Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we steigt von 0 EUR auf 60 TEUR (+60 TEUR) (S. 470).
 
 **Bewertung:** – (Christian)
 
@@ -2380,20 +2392,20 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 17.9 %; Personalanteil an den Aufwen
 - **Produktbeschreibung** (472): Das Schülerwohnheim beherbergt Schüler, die das Gymnasium in Wettin und nahezu ausschließlich die Kunstklassen an diesem Gymnasium besuchen und überwiegend nicht aus dem Saalekreis stammen, somit eine Hin- und Rückfahrt nach Hause nicht zumutbar ist. Die sogenannten Kunstklassen werden am Burg-Gymnasium Wettin geführt. Das Burg-Gymnasium Wettin ist die einzige Schule in Sachsen-Anhalt, die einen vom Kultusministerium genehmigten inhaltlichen Schwerpunkt "Bildende Kunst" führen darf und stellt damit landesweit eine Besonderheit dar. Neben der normalen gymnasialen Ausbildung ab der 5. Klasse wer…
 - **Ziele** (472): Unterstützung des schulischen Bildungs- und Erziehungsauftrages. Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in Schule und Beruf. Einhei Ergebnis Plan Plan Grundzahlen Plan 2027 Plan 2028 Plan 2030 t 2025 2026 2029 Bewirtschaftungskosten € -83.287,75 -99.700,00 -105.400,00 -105.400,00 -105.400,00 -105.400,00 Bruttogrundfläche qm 2.388,00 2.388,00 2.388,00 2.388,00 2.388,00 2.388,00
 
-Der Zuschussbedarf steigt 2027 um 48 TEUR auf 458 TEUR (Vorjahr 411 TEUR, +12 %; S. 474). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+37 TEUR, Konto 501200, S. 473) und Beheizung und Warmwasserbereitung (+8 TEUR, Konto 524101, S. 473). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 481 TEUR.
+Der Zuschussbedarf steigt 2027 um 48 TEUR auf 458 TEUR (Vorjahr 411 TEUR, +12 %; S. 474). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+37 TEUR, Konto 501200, S. 473) und Beheizung und Warmwasserbereitung (+8 TEUR, Konto 524101, S. 473). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 481 TEUR. Mehrjährig [R]: Der Zuschussbedarf lag im Ist 2023 bei 319 TEUR (HH2025_T1 S. 489), im Ist 2024 bei 362 TEUR (HH2026_T1 S. 492) und im Ist 2025 bei 355 TEUR. Plan-Ist: 2024 blieb das Ergebnis um 6 TEUR (2 %) unter dem Ansatz laut Haushalt 2025 (368 TEUR, HH2025_T1 S. 489); 2025 blieb das Ergebnis um 40 TEUR (10 %) unter dem Ansatz laut Haushalt 2026 (395 TEUR, HH2026_T1 S. 492).
 
-**Teilergebnisplan** (474)
+**Teilergebnisplan** (474; Spalten mit ² aus HH 2025 Beschluss, HH2025_T1 S. 489; mit ¹ aus HH 2026 Beschluss, HH2026_T1 S. 492)
 
-| Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Ordentliche Erträge | 60.395 | 48.200 | 50.200 | 50.200 | 50.200 | 50.200 |
-| Personalaufwendungen | 289.476 | 320.600 | 366.400 | 373.700 | 383.600 | 391.300 |
-| Sach- und Dienstleistungen | 97.569 | 106.000 | 112.700 | 112.700 | 112.700 | 111.700 |
-| Sonstige ord. Aufwendungen | 781 | 1.200 | 700 | 700 | 700 | 700 |
-| Abschreibungen | 3.238 | 1.200 | 1.700 | 1.400 | 1.400 | 0 |
-| Ordentliche Aufwendungen | 391.064 | 429.000 | 481.500 | 488.500 | 498.400 | 503.700 |
-| Aufwendungen interne Leistungen | 24.436 | 30.200 | 27.200 | 27.200 | 27.200 | 27.200 |
-| Ergebnis (− = Zuschussbedarf) | -355.105 | -411.000 | -458.500 | -465.500 | -475.400 | -480.700 |
+| Zeile | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ordentliche Erträge | 46.989 | 40.000 | 43.986 | 48.200 | 60.395 | 48.200 | 50.200 | 50.200 | 50.200 | 50.200 |
+| Personalaufwendungen | 244.713 | 267.600 | 293.748 | 298.600 | 289.476 | 320.600 | 366.400 | 373.700 | 383.600 | 391.300 |
+| Sach- und Dienstleistungen | 94.842 | 111.200 | 85.762 | 113.400 | 97.569 | 106.000 | 112.700 | 112.700 | 112.700 | 111.700 |
+| Sonstige ord. Aufwendungen | 1.727 | 500 | 1.288 | 800 | 781 | 1.200 | 700 | 700 | 700 | 700 |
+| Abschreibungen | 2.575 | 2.500 | 2.429 | 1.900 | 3.238 | 1.200 | 1.700 | 1.400 | 1.400 | 0 |
+| Ordentliche Aufwendungen | 343.858 | 381.800 | 383.227 | 414.700 | 391.064 | 429.000 | 481.500 | 488.500 | 498.400 | 503.700 |
+| Aufwendungen interne Leistungen | 22.376 | 25.900 | 22.706 | 28.400 | 24.436 | 30.200 | 27.200 | 27.200 | 27.200 | 27.200 |
+| Ergebnis (− = Zuschussbedarf) | -319.244 | -367.700 | -361.946 | -394.900 | -355.105 | -411.000 | -458.500 | -465.500 | -475.400 | -480.700 |
 
 Kostendeckung 2027 (Erträge/Aufwendungen): 10.4 %; Personalanteil an den Aufwendungen: 76.1 %.
 

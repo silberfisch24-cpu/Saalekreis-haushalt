@@ -1,6 +1,9 @@
 # Freiwillige Leistungen und vergleichbare Zuwendungen – Auswertung HH 2027
 
 > Stand 03.12.2026 · T5 · Beschlussvorlage HH 2027 (BV 062/2026), `db/haushalt.sqlite`, Planstand „Vorlage“.
+> Vorjahre: Ist 2023 und Ansatz 2024 aus dem Haushalt 2025 (`db/haushalt_2025.sqlite`, Beleg `HH2025_T1`), Ist 2024 und
+> Ansatz 2025 aus dem Haushalt 2026 (`db/haushalt_2026.sqlite`, Beleg `HH2026_T1`), beide Planstand „Beschluss“.
+> „Plan-Ist“ vergleicht den Ansatz des Vorjahresplans mit dem Ergebnis, das der Folgeplan ausweist.
 > Aufbau nach der Mustervorlage T8: je Einheit ein Analysetext (Kernaussage, Treiber, Gegenbewegung, Finanzplanung,
 > Auffälligkeit), darunter Faktencheck und Tabelle. Belege „S.“ = Seite in `HH2027_T1`, sonst mit Dokument.
 > Kennzeichnung: ohne Zusatz = Fakt aus dem Plan · **[R]** = eigene Rechnung · **[E]** = Einstufung T5 ·
@@ -12,7 +15,9 @@
 ## Auf einen Blick
 
 1. **Die 15 freiwilligen Produkte kosten 2027 netto 10,1 Mio. EUR.** Das sind 248 TEUR mehr als 2026 und 1,3 Mio. EUR
-   mehr als im Ist 2025 [R]. Ihr Anteil am Zuschussbedarf aller Aufgaben liegt bei rund 4,3 % [R, E].
+   mehr als im Ist 2025 [R]. Im Ist 2023 waren es 7,4 Mio. EUR, im Ist 2024 8,7 Mio. EUR; der Plan 2027 liegt damit 36 %
+   über dem Ist 2023 (HH2025_T1, HH2026_T1, Seiten je Objekt in Abschnitt 2) [R]. Ihr Anteil am Zuschussbedarf aller
+   Aufgaben liegt bei rund 4,3 % [R, E].
 2. **Das Amt für Kultur und Sport braucht 2027 mehr Geld, als die Zahlen zeigen.** Sein Zuschussbedarf steigt um
    234 TEUR auf 6,9 Mio. EUR. Dazu kommen 273 TEUR Werterhaltung der Kultureinrichtungen, die 2026 noch in den
    Fachprodukten standen und ab 2027 gesammelt im Immobilienmanagement (11171) geplant sind (S. 97, 716) [R].
@@ -26,32 +31,50 @@
 6. **Die freiwilligen Leistungen konzentrieren sich auf zwei Orte.** Von den 5,7 Mio. EUR, die einem Ort zugeordnet werden
    können, entfallen 2,9 Mio. EUR auf Querfurt und 2,2 Mio. EUR auf Merseburg. In 15 von 20 Gemeinden steht keine
    freiwillige Einrichtung des Landkreises (Abschnitt 4) [R].
-7. **Der Faktencheck bestätigt die meisten Aussagen der Verwaltung.** Zwei Aussagen widersprechen den Planzahlen
+7. **Die Ansätze liegen regelmäßig über dem Ist.** Für 2024 waren 9,2 Mio. EUR angesetzt, ausgegeben wurden 8,7 Mio. EUR
+   (−5 %); für 2025 waren es 10,6 Mio. EUR gegen 8,8 Mio. EUR im Ist (−17 %) [R]. Am deutlichsten bleiben
+   Volkshochschule, Wirtschaftsförderung, Tourismus und Öffentlichkeitsarbeit in beiden Jahren unter dem Ansatz
+   (Abschnitt 2).
+8. **Der Faktencheck bestätigt die meisten Aussagen der Verwaltung.** Zwei Aussagen widersprechen den Planzahlen
    (Förderquote „Dicker Heinrich“, Klinikum-Zuschuss 2025), eine ist nicht belegt (Ursache Linie 5) (Abschnitt 5).
 
 ## 1. Gesamtbild
 
-Die ausgewerteten 30 Objekte kosten 2027 zusammen 16,9 Mio. EUR, 580 TEUR weniger als 2026 [R]. Den Rückgang tragen
+Die ausgewerteten 30 Objekte kosten 2027 zusammen 16,9 Mio. EUR, 580 TEUR weniger als 2026 [R]. Im Ist waren es
+11,8 Mio. EUR (2023), 13,8 Mio. EUR (2024) und 17,5 Mio. EUR (2025) [R]; den Sprung 2025 tragen der einmalige
+Investitionszuschuss an das Klinikum (2,0 Mio. EUR, S. 301) und die Linie 5 (+0,9 Mio. EUR gegen 2024). Den Rückgang tragen
 die Liegenschaften mit Mischnutzung (−881 TEUR, vor allem das 2026 einmalig sanierte Dach der Mehrzweckhalle Querfurt,
 S. 101) und die Burg Querfurt (−288 TEUR, S. 504). Gegenläufig steigen die Musikschulen um 619 TEUR (S. 511–518). Bis
 2030 steigt die Summe laut Finanzplanung auf 18,2 Mio. EUR (+7 %), vor allem durch die Sanierung des Fürstenhauses
 (S. 98). Auffällig [R]: Ein Teil des Rückgangs 2027 ist keine Einsparung, weil die Werterhaltung der Kulturgebäude
 seit 2027 nicht mehr in den Fachprodukten steht (Abschnitt 2).
 
+**Mehrjährig [R]:** Die freiwilligen Produkte (Gruppen 1–4) steigen im Ist von 7,4 Mio. EUR (2023) auf 8,7 Mio. EUR
+(2024) und 8,8 Mio. EUR (2025). Treiber 2024 sind die Burg Querfurt (+688 TEUR) und die Musikschulen (+389 TEUR, Übernahme
+der Honorarkräfte, Abschnitt 2.3). Gegenbewegung: Wirtschaftsförderung (−121 TEUR) und Volkshochschule (−50 TEUR) sinken
+2024. Auffällig [Muster]: Die Ansätze lagen in beiden Vorjahren über dem Ist, 2024 um 462 TEUR (−5 %) und 2025 um
+1,8 Mio. EUR (−17 %). Der Plan 2027 setzt 10,1 Mio. EUR an, 1,3 Mio. EUR mehr als das letzte Ist.
+
 Gruppen 1–4 sind die 15 Produkte, die T5 als freiwillig einstuft [E]. Gruppe 5 sind Zuwendungen innerhalb von
 Pflichtaufgaben, deren Höhe oder Form der Landkreis selbst bestimmt. Gruppe 6 sind Liegenschaften, die nicht nur für
 Pflichtaufgaben genutzt werden.
 
-| Gruppe (TEUR) | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| 1 Kultur und Museen | 3.971 | 4.437 | 4.077 | 4.207 | 4.108 | 5.484 |
-| 2 Musikschulen und Volkshochschule | 2.822 | 2.674 | 3.248 | 3.306 | 3.408 | 3.473 |
-| 3 Wirtschaft, Tourismus, Breitband | 962 | 1.394 | 1.447 | 1.466 | 1.415 | 1.426 |
-| 4 Weitere freiwillige Aufgaben | 1.051 | 1.381 | 1.361 | 1.266 | 1.179 | 1.197 |
-| **Freiwillige Produkte (1–4)** | **8.805** | **9.885** | **10.133** | **10.245** | **10.110** | **11.580** |
-| 5 Vergleichbare Zuwendungen in Pflichtaufgaben | 5.566 | 3.844 | 3.898 | 4.217 | 4.362 | 4.035 |
-| 6 Liegenschaften mit Mischnutzung | 3.098 | 3.771 | 2.890 | 2.827 | 2.542 | 2.563 |
-| **Summe** | **17.469** | **17.500** | **16.920** | **17.289** | **17.013** | **18.178** |
+| Gruppe (TEUR) | Erg. 2023² | Plan 2024² | Erg. 2024¹ | Plan 2025¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 Kultur und Museen | 3.299 | 3.827 | 4.103 | 4.499 | 3.971 | 4.437 | 4.077 | 4.207 | 4.108 | 5.484 |
+| 2 Musikschulen und Volkshochschule | 2.374 | 2.853 | 2.712 | 3.290 | 2.822 | 2.674 | 3.248 | 3.306 | 3.408 | 3.473 |
+| 3 Wirtschaft, Tourismus, Breitband | 821 | 1.176 | 749 | 1.547 | 962 | 1.394 | 1.447 | 1.466 | 1.415 | 1.426 |
+| 4 Weitere freiwillige Aufgaben | 940 | 1.300 | 1.129 | 1.264 | 1.051 | 1.381 | 1.361 | 1.266 | 1.179 | 1.197 |
+| **Freiwillige Produkte (1–4)** | **7.434** | **9.156** | **8.694** | **10.600** | **8.805** | **9.885** | **10.133** | **10.245** | **10.110** | **11.580** |
+| 5 Vergleichbare Zuwendungen in Pflichtaufgaben³ | 2.352 | 2.543 | 2.564 | 8.113 | 5.566 | 3.844 | 3.898 | 4.217 | 4.362 | 4.035 |
+| 6 Liegenschaften mit Mischnutzung | 1.999 | 2.633 | 2.550 | 3.524 | 3.098 | 3.771 | 2.890 | 2.827 | 2.542 | 2.563 |
+| **Summe** | **11.785** | **14.332** | **13.807** | **22.236** | **17.469** | **17.500** | **16.920** | **17.289** | **17.013** | **18.178** |
+
+² Haushalt 2025 (HH2025_T1), ¹ Haushalt 2026 (HH2026_T1), übrige Spalten Haushalt 2027 (HH2027_T1); Seiten je Objekt in
+[`kennzahlen.csv`](kennzahlen.csv) und [`STECKBRIEFE.md`](STECKBRIEFE.md). ³ Linie 5 für 2023 und 2024 mit der Zahlung laut
+Tabelle der Verwaltung (2.046.951 EUR, HH2025_T1 S. 62; 2.263.773 EUR, HH2026_T1 S. 66) und Ansatz 2024 2.223.200 EUR
+(HH2025_T1 S. 62), weil die Zahlung damals über Konto 54711.531200 lief; Plan 2025 enthält 4,5 Mio. EUR Klinikum
+(HH2026_T1 S. 92).
 
 Goethe-Theater und Museum Petersberg sind in der Kulturförderung enthalten und nicht doppelt gezählt. Werte je Objekt
 mit Seite in [`kennzahlen.csv`](kennzahlen.csv).
@@ -67,6 +90,12 @@ den Produkten 25211, 25212, 25213, 26311 und 26312) steht ab 2027 nicht mehr in 
 Immobilienmanagement 11171 („Verwaltungsgebäude / Kultureinrichtungen“) plant dafür 2027 gesammelt 827 TEUR
 Werterhaltung und 255 TEUR Wartung (S. 97, 716). Rechnet man die 273 TEUR hinzu, steigt der Bedarf des Amts um
 rund 507 TEUR statt 234 TEUR.
+
+Mehrjährig [R]: Im Ist lag der Zuschussbedarf der acht Produkte bei 5,4 Mio. EUR (2023), 6,6 Mio. EUR (2024) und
+6,5 Mio. EUR (2025); der Plan 2027 liegt mit 6,9 Mio. EUR 27 % über 2023 (HH2025_T1 S. 472–528, HH2026_T1 S. 476–528).
+Plan-Ist: 2024 lag das Ist 5 % über dem Ansatz (6,3 Mio. EUR), 2025 9 % darunter (Ansatz 7,2 Mio. EUR). Die allgemeine
+Werterhaltung der Kultureinrichtungen in 11171 schwankt stark: 300 TEUR (2023), 621 TEUR (2024), 408 TEUR (2025)
+(HH2025_T1 S. 724, HH2026_T1 S. 722, S. 716). Tabelle: [`KULTUR_DETAIL.md`](KULTUR_DETAIL.md), Abschnitt 0 und 2.
 
 **Faktencheck** (Abgleich mit dem Vorbericht)
 
@@ -103,6 +132,12 @@ Auffällig [R]: Die Investitionen sind deutlich größer als der laufende Hausha
 der Eigenanteil beträgt 651 TEUR (S. 108–109, 114). Darin enthalten sind 30 TEUR Ausstattung
 (bewegliches Anlagevermögen) aus Anl. 4 (S. 114) [R].
 
+Mehrjährig [R]: Im Ist kostete die Burg 1,3 Mio. EUR (2023), 2,0 Mio. EUR (2024) und 1,7 Mio. EUR (2025) (HH2025_T1
+S. 519, HH2026_T1 S. 520). Plan-Ist: 2024 lag das Ist um 423 TEUR (26 %) über dem Ansatz von 1,6 Mio. EUR, 2025 um
+185 TEUR (10 %) darunter (Ansatz 1,9 Mio. EUR). Die Werterhaltung im Produkt stieg von 47 TEUR (2023) über 87 TEUR (2024)
+auf 115 TEUR (2025) und lag 2026 bei 160 TEUR, bevor sie 2027 nach 11171 wanderte (Konto 521100; HH2025_T1 S. 518,
+HH2026_T1 S. 519, S. 503).
+
 **Mittel außerhalb des Produkts 25212 und unter anderen Bezeichnungen** (vollständige Liste: [`KULTUR_DETAIL.md`](KULTUR_DETAIL.md), [`kultur_fundstellen.csv`](kultur_fundstellen.csv))
 
 | Fundstelle | Was | Betrag | S. |
@@ -134,12 +169,15 @@ der Eigenanteil beträgt 651 TEUR (S. 108–109, 114). Darin enthalten sind 30 T
   55 TEUR Auszahlung sowie 47,5 TEUR Fördermittel (S. 114). Fördermittel und Spende ergeben 87,5 TEUR [R].
 - *Bewertung:* **bestätigt**. Der geförderte Betrag ergibt sich aus Fördermitteln und Spende.
 
-| Burg Querfurt (25212) | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | S. |
-|---|---:|---:|---:|---:|---:|---:|---|
-| Zuschussbedarf laufend | 1.703.122 | 2.011.400 | 1.723.100 | 1.795.700 | 1.689.600 | 2.905.600 | 504 |
-| Investitionen Auszahlungen [R] | – | 1.376.500 | 3.865.200 | 1.623.200 | 650.500 | 0 | 108–109, 114 |
-| Investitionen Einzahlungen [R] | – | 850.000 | 3.213.800 | 1.155.500 | 472.600 | 0 | 108–109, 114 |
-| Eigenanteil Investitionen [R] | – | 526.500 | 651.400 | 467.700 | 177.900 | 0 | 108–109, 114 |
+| Burg Querfurt (25212) | Erg. 2023² | Erg. 2024¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | S. |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Zuschussbedarf laufend | 1.338.208 | 2.025.947 | 1.703.122 | 2.011.400 | 1.723.100 | 1.795.700 | 1.689.600 | 2.905.600 | ²519, ¹520, 504 |
+| Investitionen Auszahlungen [R] | – | – | – | 1.376.500 | 3.865.200 | 1.623.200 | 650.500 | 0 | 108–109, 114 |
+| Investitionen Einzahlungen [R] | – | – | – | 850.000 | 3.213.800 | 1.155.500 | 472.600 | 0 | 108–109, 114 |
+| Eigenanteil Investitionen [R] | – | – | – | 526.500 | 651.400 | 467.700 | 177.900 | 0 | 108–109, 114 |
+
+Investitionen nennen die Pläne nur als Ansatz; Ist-Werte für Maßnahmen stehen nicht im Plan. Anlagenzeilen des HH 2025
+sind von P noch nicht geprüft und hier nicht verwendet.
 
 ### 2.2 Museen und Kulturförderung
 
@@ -147,13 +185,18 @@ Das Museum Schloss Merseburg braucht 2027 82 TEUR weniger, 1,0 Mio. EUR (S. 500)
 Leistungsverrechnung (−75 TEUR, Konto 581100) und der Wegfall einer Beamtenstelle (−52 TEUR, Konto 501100) (S. 498, 500);
 gegenläufig steigen die Tarifentgelte um 55 TEUR. Bis 2030 steigt der Bedarf wieder auf 1,1 Mio. EUR (+8 %). Auffällig
 [R]: Der Plan rechnet mit 15.000 Besuchern, im Ist 2025 waren es 12.110 (S. 497); je Besucher sind das 67 EUR (Plan) und
-85 EUR (Ist 2025) Zuschuss.
+85 EUR (Ist 2025) Zuschuss. Mehrjährig [R]: Im Ist stieg der Bedarf von 834 TEUR (2023) über 901 TEUR (2024) auf
+1,0 Mio. EUR (2025); die Ansätze lagen in beiden Jahren darüber, 2024 um 120 TEUR (12 %) und 2025 um 215 TEUR (17 %)
+(HH2025_T1 S. 515, HH2026_T1 S. 516).
 
 Die Kulturförderung bleibt mit 957 TEUR fast unverändert (S. 521). Zwei Drittel davon sind feste Zuwendungen:
 410 TEUR an die Historische Kuranlagen und Goethe-Theater Bad Lauchstädt GmbH und 184 TEUR an den Förderverein
 Erholungsgebiet Petersberg e. V. (S. 520). Das Kreisbauernmuseum steigt bis 2030 von 396 TEUR auf 524 TEUR (+32 %),
 darin 100 TEUR für Dachstuhl und Fachwerk (S. 98, 508). Auffällig [R]: Der Plan rechnet mit 3.000 Besuchern, im Ist 2025
-waren es 1.529 (S. 505); je Besucher sind das 132 EUR (Plan) und 243 EUR (Ist 2025) Zuschuss.
+waren es 1.529 (S. 505); je Besucher sind das 132 EUR (Plan) und 243 EUR (Ist 2025) Zuschuss. Mehrjährig [R]: Das
+Bauernmuseum stieg im Ist von 244 TEUR (2023) über 283 TEUR (2024) auf 372 TEUR (2025, +52 % gegen 2023); die
+Kulturförderung blieb mit 883 TEUR, 893 TEUR und 871 TEUR fast gleich, jeweils knapp unter dem Ansatz (HH2025_T1
+S. 522, 525; HH2026_T1 S. 523, 526).
 
 **Faktencheck**
 
@@ -165,16 +208,19 @@ waren es 1.529 (S. 505); je Besucher sind das 132 EUR (Plan) und 243 EUR (Ist 20
 
 - *Aussage der Verwaltung:* „184,0 TEUR Zuschuss an den Förderverein Erholungsgebiet Petersberg e. V. für das Museum
   Petersberg begründet durch den Museumsübernahmevertrag vom 07.03.2001“ (S. 58).
-- *Zahlen:* Konto 28121.531801 steht in allen Jahren 2025 bis 2030 bei 184 TEUR (S. 520, Anl. 1 S. 95).
-- *Bewertung:* **bestätigt**. Betrag und Grundlage stimmen überein.
+- *Zahlen:* Konto 28121.531801 steht in allen Jahren 2025 bis 2030 bei 184 TEUR (S. 520, Anl. 1 S. 95). Im Ist 2023 und
+  2024 waren es 164 TEUR (HH2025_T1 S. 524, HH2026_T1 S. 525) [R].
+  Der Haushalt 2025 begründet die Erhöhung um 20,0 TEUR mit dem „gestiegenen Mindestlohn und höheren laufenden Kosten“
+  (HH2025_T1 S. 47).
+- *Bewertung:* **bestätigt**. Betrag und Grundlage stimmen überein; die Erhöhung ab 2025 ist im Haushalt 2025 begründet.
 
-| Objekt | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2030 | Kostendeckung 2027 | S. |
-|---|---:|---:|---:|---:|---:|---|
-| Museum Schloss Merseburg (25211) | 1.024.981 | 1.083.100 | 1.001.100 | 1.084.400 | 9,2 % | 500 |
-| Kulturförderung (28121) | 870.761 | 950.200 | 956.500 | 969.900 | 0 % | 521 |
-| davon Goethe-Theater Bad Lauchstädt | 410.000 | 410.000 | 410.000 | 410.000 | – | 520 |
-| davon Museum Petersberg | 184.000 | 184.000 | 184.000 | 184.000 | – | 520 |
-| Kreisbauernmuseum (25213) | 371.944 | 392.400 | 395.900 | 524.000 | 9,6 % | 508 |
+| Objekt | Erg. 2023² | Erg. 2024¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2030 | Kostendeckung 2027 | S. |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Museum Schloss Merseburg (25211) | 833.799 | 900.679 | 1.024.981 | 1.083.100 | 1.001.100 | 1.084.400 | 9,2 % | ²515, ¹516, 500 |
+| Kulturförderung (28121) | 882.972 | 893.499 | 870.761 | 950.200 | 956.500 | 969.900 | 0 % | ²525, ¹526, 521 |
+| davon Goethe-Theater Bad Lauchstädt | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | – | ²524, ¹525, 520 |
+| davon Museum Petersberg | 164.000 | 164.000 | 184.000 | 184.000 | 184.000 | 184.000 | – | ²524, ¹525, 520 |
+| Kreisbauernmuseum (25213) | 243.922 | 282.970 | 371.944 | 392.400 | 395.900 | 524.000 | 9,6 % | ²522, ¹523, 508 |
 
 ### 2.3 Musikschulen und Volkshochschule – 3,2 Mio. EUR (2027)
 
@@ -184,11 +230,17 @@ Grundlage sind laut Stellenplan 15,5 befristete Stellen Musikschullehrer (EG 9c)
 Honorarkräfte, vorbehaltlich Kreistagsbeschluss“, von denen 13,4 Stellen schon besetzt waren (S. 279). Bis 2030 steigt
 der Bedarf auf 2,9 Mio. EUR (+9 %) [R]. Auffällig [Muster]: Im Ist 2025 lagen die Tarifentgelte schon bei 2,5 Mio. EUR;
 der Ansatz 2026 lag deutlich darunter, der Anstieg 2027 ist deshalb zum größeren Teil eine Rückkehr auf das Niveau des
-Ist (gegenüber dem Ist 2025 +10 % beim Zuschussbedarf) [R].
+Ist (gegenüber dem Ist 2025 +10 % beim Zuschussbedarf) [R]. Mehrjährig [R]: Die Übernahme der Honorarkräfte ist in
+den Vorjahren schon sichtbar. Die Honorare (Konto 501900) der drei Schulen sanken von 474 TEUR im Ist 2023 auf 147 TEUR
+im Ist 2024, die Tarifentgelte stiegen von 1,7 Mio. EUR auf 2,3 Mio. EUR (HH2025_T1 S. 471, 474, 478; HH2026_T1
+S. 475, 478, 481). Der Zuschussbedarf stieg im Ist von 2,0 Mio. EUR (2023) auf 2,4 Mio. EUR (2024) und 2,5 Mio. EUR (2025).
 
 Die Volkshochschule braucht 2027 45 TEUR weniger, 539 TEUR (S. 468). Den Rückgang tragen weniger Personalaufwand
 (Tarifentgelte −93 TEUR, S. 466); gegenläufig sinken die Kursentgelte um 70 TEUR, weil der Plan 450 statt 620 Kurse
-ansetzt (S. 465–466). Bis 2030 bleibt der Bedarf bei rund 524 TEUR.
+ansetzt (S. 465–466). Bis 2030 bleibt der Bedarf bei rund 524 TEUR. Auffällig [Muster]: Die Volkshochschule bleibt
+seit Jahren weit unter ihrem Ansatz. Im Ist kostete sie 337 TEUR (2023), 287 TEUR (2024) und 356 TEUR (2025); angesetzt
+waren 472 TEUR für 2024 (−39 %) und 720 TEUR für 2025 (−51 %) (HH2025_T1 S. 483, HH2026_T1 S. 486) [R]. Auch der Ansatz
+2027 (539 TEUR) liegt 51 % über dem letzten Ist.
 
 **Faktencheck**
 
@@ -197,15 +249,19 @@ ansetzt (S. 465–466). Bis 2030 bleibt der Bedarf bei rund 524 TEUR.
 - *Zahlen:* Die Tarifentgelte der drei Musikschulen liegen im Ist 2025 bei 2,5 Mio. EUR, im Ansatz 2026 bei 2,1 Mio. EUR
   und 2027 bei 2,6 Mio. EUR (S. 510, 513, 517). Die Honorarkonten 501900 sind klein (2027 zusammen 13 TEUR) und sinken
   2027 nicht [R].
-- *Bewertung:* **teilweise**. Die Stellen erklären das Personalniveau 2027; die Lehrkräfte waren aber schon 2025
-  tariflich beschäftigt, erklärungsbedürftig ist eher der niedrige Ansatz 2026.
+  Im Ist 2023 lagen die Honorare noch bei 474 TEUR, im Ist 2024 bei 147 TEUR; die Tarifentgelte stiegen im selben Zug von
+  1,7 Mio. EUR auf 2,3 Mio. EUR (HH2025_T1 S. 471–478, HH2026_T1 S. 475–481) [R]. Der Haushalt 2026 nennt als Entlastung
+  selbst einen „Minderbedarf Honorare Musikschullehrer aufgrund Festeinstellung“ (HH2026_T1 S. 20).
+- *Bewertung:* **teilweise**. Die Stellen erklären das Personalniveau 2027; die Umstellung von Honorar auf Tarif geschah
+  aber schon 2024, erklärungsbedürftig ist eher der niedrige Ansatz 2026 (2,1 Mio. EUR Tarifentgelte gegen 2,3 Mio. EUR
+  im Ist 2024 und 2,5 Mio. EUR im Ist 2025).
 
-| Objekt | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2030 | Zuschuss je Schüler/Teilnehmer 2027 [R] | S. |
-|---|---:|---:|---:|---:|---|---|
-| Musikschule Merseburg (26311) | 933.774 | 837.600 | 1.155.800 | 1.261.000 | 1.491 EUR (775 Schüler) | 509, 511 |
-| Musikschule Außenstelle Querfurt (26312) | 776.909 | 591.000 | 782.100 | 851.400 | 1.185 EUR (660 Schüler) | 512, 515 |
-| Musikschule Carl Loewe Halle (26313) | 754.968 | 661.200 | 771.300 | 836.400 | 907 EUR (850 Schüler) | 516, 518 |
-| Kreisvolkshochschule (27111) | 356.008 | 584.000 | 539.300 | 524.400 | 102 EUR (5.300 Teilnehmer) | 465, 468 |
+| Objekt | Erg. 2023² | Erg. 2024¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2030 | Zuschuss je Schüler/Teilnehmer 2027 [R] | S. |
+|---|---:|---:|---:|---:|---:|---:|---|---|
+| Musikschule Merseburg (26311) | 802.601 | 958.474 | 933.774 | 837.600 | 1.155.800 | 1.261.000 | 1.491 EUR (775 Schüler) | ²472, ¹476, 509, 511 |
+| Musikschule Außenstelle Querfurt (26312) | 632.678 | 747.832 | 776.909 | 591.000 | 782.100 | 851.400 | 1.185 EUR (660 Schüler) | ²476, ¹479, 512, 515 |
+| Musikschule Carl Loewe Halle (26313) | 601.720 | 719.391 | 754.968 | 661.200 | 771.300 | 836.400 | 907 EUR (850 Schüler) | ²479, ¹482, 516, 518 |
+| Kreisvolkshochschule (27111) | 336.537 | 286.589 | 356.008 | 584.000 | 539.300 | 524.400 | 102 EUR (5.300 Teilnehmer) | ²483, ¹486, 465, 468 |
 
 **Faktencheck Landesförderung Musikschulen (06 A-16, § 7 Abs. 1 MSG)**
 
@@ -213,7 +269,8 @@ ansetzt (S. 465–466). Bis 2030 bleibt der Bedarf bei rund 524 TEUR.
   privatrechtlichen Leistungsentgelten der Musikschulen und der Burg Querfurt.“ (S. 57). Zur Höhe der Trägerbeteiligung
   sagt der Vorbericht nichts.
 - *Zahlen:* Die Landeszuweisungen (Konto 414100) der drei Musikschulen betragen 2027 zusammen 575.000 EUR (245.000, 180.000
-  und 150.000 EUR), 2026 525.000 EUR und im Ist 2025 592.339 EUR (S. 510, 513, 517). Der Kreis trägt 2027 einen
+  und 150.000 EUR), 2026 525.000 EUR und im Ist 2025 592.339 EUR (S. 510, 513, 517); im Ist 2023 waren es 405.875 EUR,
+  im Ist 2024 466.485 EUR (HH2025_T1 S. 471–478, HH2026_T1 S. 475–481) [R]. Der Kreis trägt 2027 einen
   Zuschussbedarf von 2.709.200 EUR (S. 511, 515, 518). Bei Gesamtkosten von 4.127.800 EUR (Erträge 1.418.600 EUR plus
   Zuschussbedarf, also einschließlich interner Leistungsverrechnung) sind das 13,9 % Land, 65,6 % Kreis und 20,4 % Entgelte
   und übrige Erträge [R].
@@ -228,21 +285,31 @@ Wirtschaftsförderung (+67 TEUR, vor allem Tarifentgelte +88 TEUR bei unverände
 sinkt der Tourismus um 63 TEUR, weil die Zuweisungen an Gemeinden für die Radverkehrsführung von 350 TEUR auf 250 TEUR
 sinken (S. 530). Bis 2030 bleibt die Summe bei rund 1,4 Mio. EUR. Auffällig [Muster]: Im Ist 2025 kostete der Tourismus
 nur 245 TEUR; der Ansatz 2026 hat ihn mehr als verdoppelt (S. 531). Breitband bleibt netto bei 371 TEUR, weil 2,5 Mio. EUR
-Erträge 2,8 Mio. EUR Abschreibungen gegenüberstehen (S. 525).
+Erträge 2,8 Mio. EUR Abschreibungen gegenüberstehen (S. 525). Mehrjährig [R]: Alle drei Produkte bleiben regelmäßig
+unter dem Ansatz. Die Wirtschaftsförderung kostete im Ist 451 TEUR (2023), 330 TEUR (2024) und 336 TEUR (2025), bei
+Ansätzen von 565 TEUR (2024) und 475 TEUR (2025). Der Tourismus lag bei 206 TEUR, 255 TEUR und 245 TEUR; angesetzt waren
+329 TEUR für 2024 und 690 TEUR für 2025 (−65 %). Für 2026 waren 305 TEUR beschlossen, der 1. Nachtrag erhöhte den Ansatz
+um 350 TEUR für die „Investitionsinitiative Radwege“ (HH2026_NT1 S. 20). Breitband verdoppelte sich von 165 TEUR (2024)
+auf 381 TEUR (2025) (HH2025_T1 S. 529–535, HH2026_T1 S. 530–536).
 
 **Faktencheck**
 
 - *Aussage der Verwaltung:* „Minderaufwendungen zum Vorjahr in Höhe von 100,0 TEUR entstehen im Rahmen der
   Investitionsinitiative Radwege zur Verbesserung der Radverkehrsführung.“ (S. 55).
-- *Zahlen:* Konto 57511.531200 sinkt von 350 TEUR auf 250 TEUR (S. 530, Anl. 1 S. 96).
-- *Bewertung:* **bestätigt**. Betrag und Richtung stimmen.
+- *Zahlen:* Konto 57511.531200 sinkt von 350 TEUR auf 250 TEUR (S. 530, Anl. 1 S. 96). Die 350 TEUR für 2026 kamen erst
+  mit dem 1. Nachtrag in den Plan (HH2026_NT1 S. 20); im Ist 2025 kostete das ganze Produkt Tourismus 245 TEUR [R].
+- *Bewertung:* **bestätigt**. Betrag und Richtung stimmen; ob die Radwegemittel 2026 abfließen, zeigt erst das Ist 2026.
 
 ### 2.5 Weitere freiwillige Aufgaben – 1,4 Mio. EUR (2027)
 
 Der Zuschussbedarf bleibt 2027 mit 1,4 Mio. EUR fast gleich (−20 TEUR) [R]. Den Rückgang trägt die Sportförderung, die von
 125 TEUR auf 100 TEUR zurückgeht (S. 523). Bis 2030 sinkt die Summe auf 1,2 Mio. EUR (−12 %), weil bei der Stabsstelle
 Soziale Steuerung die Personalzuweisung des Landes von 476 TEUR auf 0 EUR ausläuft und das Personal sich halbiert (S. 615).
-Auffällig [R]: Öffentlichkeitsarbeit liegt seit 2026 rund 190 TEUR über dem Ist 2025 (S. 299).
+Auffällig [R]: Öffentlichkeitsarbeit liegt seit 2026 rund 190 TEUR über dem Ist 2025 (S. 299). Mehrjährig [R]: Im Ist
+kostete sie 344 TEUR (2023), 422 TEUR (2024) und 324 TEUR (2025), angesetzt waren 561 TEUR (2024) und 474 TEUR (2025)
+(HH2025_T1 S. 305, HH2026_T1 S. 307); der Ansatz 2027 von 513 TEUR liegt damit über jedem Ist der drei Vorjahre. Die
+Stabsstelle Soziale Steuerung stieg von 394 TEUR (2023) auf 502 TEUR (2024) und 510 TEUR (2025), die Sportförderung lag
+bei 85 TEUR, 99 TEUR und 99 TEUR (HH2025_T1 S. 527, 628; HH2026_T1 S. 528, 624).
 
 **Faktencheck**
 
@@ -259,6 +326,11 @@ Gruppe auf 4,0 Mio. EUR (+4 %), mit einer Spitze 2029 von 4,4 Mio. EUR durch die
 Linie 5 stecken zusätzlich durchgeleitete Investitionsmittel des Landes für die HAVAG (2027 2,8 Mio. EUR, S. 618); sie sind
 hier herausgerechnet. Die Zuschüsse der Jugendarbeit und Jugendsozialarbeit (36251, 36311; rund 1,9 Mio. EUR, S. 636–640)
 gehören ebenfalls in diese Gruppe, werden aber im Thread T3 ausgewertet und sind hier nicht enthalten.
+Mehrjährig [R]: Die Zahlung für die Linie 5 stieg laut Tabellen der Verwaltung von 2,0 Mio. EUR (Ist 2023, HH2025_T1
+S. 62) über 2,3 Mio. EUR (Ist 2024, HH2026_T1 S. 66) auf 2,8 Mio. EUR (Ist 2025, S. 71); der Landkreisanteil stieg von
+1,6 Mio. EUR auf 2,9 Mio. EUR im Plan 2027 (+78 % gegen 2023). Der Haushalt 2025 verbindet den Anstieg mit dem neuen
+Dienstleistungsauftrag an die HAVAG ab 2025 und nennt für 2025 597,8 TEUR mehr Zuschussbedarf (HH2025_T1 S. 62). Wohlfahrtspflege und Behindertenfahrdienst
+stiegen von 186 TEUR (2023) und 175 TEUR (2024) auf 247 TEUR (2025) (HH2025_T1 S. 611, HH2026_T1 S. 607).
 
 **Faktencheck**
 
@@ -270,19 +342,27 @@ gehören ebenfalls in diese Gruppe, werden aber im Thread T3 ausgewertet und sin
 
 - *Aussage der Verwaltung:* „… Investitionszuschusses in Höhe von 2,5 Mio. EUR im HHJ 2025 zur Finanzierung dringend
   erforderlicher Investitionen der Carl-von-Basedow-Klinikum Saalekreis gGmbH …“ (S. 19).
-- *Zahlen:* Konto 57311.531506 zeigt im Ergebnis 2025 2,0 Mio. EUR (S. 301), Anl. 1 ebenfalls 2,0 Mio. EUR (S. 96).
-- *Bewertung:* **widersprüchlich**. Text und Zahlen des Plans weichen um 0,5 Mio. EUR voneinander ab.
+- *Zahlen:* Konto 57311.531506 zeigt im Ergebnis 2025 2,0 Mio. EUR (S. 301), Anl. 1 ebenfalls 2,0 Mio. EUR (S. 96). Der
+  Haushalt 2026 nannte noch einen Zuschuss von 4,5 Mio. EUR „im Jahr 2025“ (HH2026_T1 S. 39) und setzte 4,5 Mio. EUR an;
+  dazu der Vermerk, 2,0 Mio. EUR aus einer über- oder außerplanmäßigen Ausgabe 2024 seien „als Haushaltsrest nach 2025
+  übertragen“ (HH2026_T1 S. 92). Im Ist 2024 steht auf dem Konto 0 EUR (HH2026_T1 S. 309).
+- *Bewertung:* **widersprüchlich**. Drei Angaben zu 2025 (4,5 Mio. EUR, 2,5 Mio. EUR, Ist 2,0 Mio. EUR) passen nicht
+  zusammen. Eine mögliche Lesart [E]: 4,5 Mio. EUR = 2,0 Mio. EUR übertragener Rest plus 2,5 Mio. EUR Ansatz, davon
+  2,0 Mio. EUR ausgezahlt; der Plan belegt das nicht.
 
-| Objekt | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2030 | S. |
-|---|---:|---:|---:|---:|---|
-| Linie 5, Zahlung ohne durchgeleitete Investitionsmittel | 3.139.240 | 3.344.300 | 3.391.000 | 3.499.000 | 618, 70–71 |
-| davon Landkreisanteil (ohne § 8 ÖPNVG) | 2.383.065 | 2.844.300 | 2.891.000 | – | 71 |
-| MDV-Gesellschafterzuschuss | 128.800 | 135.300 | 137.300 | 147.900 | 618 |
-| Investitionszuschuss Klinikum | 2.000.000 | 0 | 0 | 0 | 301 |
-| Wohlfahrtspflege und Behindertenfahrdienst (33111) | 246.555 | 264.900 | 263.300 | 281.900 | 599 |
-| Arbeitsgelegenheiten § 5 AsylbLG (31341) | 50.961 | 100.000 | 106.000 | 106.000 | 588 |
-| Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1, 15 Positionen) | – | – | 334.650 | – | 95–96 |
-| Beratung nach §§ 7, 8 GDG in 41431 (Anl. 1, 5 Positionen; Pflicht im Ob, Umfang gestaltbar, 06 A-12) | – | – | 27.600 | – | 96 |
+| Objekt | Erg. 2023² | Erg. 2024¹ | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2030 | S. |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Linie 5, Zahlung ohne durchgeleitete Investitionsmittel | 2.046.951 | 2.263.773 | 3.139.240 | 3.344.300 | 3.391.000 | 3.499.000 | ²62, ¹66, 618, 70–71 |
+| davon Landkreisanteil (ohne § 8 ÖPNVG) | 1.625.595 | 1.793.105 | 2.383.065 | 2.844.300 | 2.891.000 | – | ²62, ¹66, 71 |
+| MDV-Gesellschafterzuschuss | 118.332 | 125.658 | 128.800 | 135.300 | 137.300 | 147.900 | ²631, ¹627, 618 |
+| Investitionszuschuss Klinikum | 0 | 0 | 2.000.000 | 0 | 0 | 0 | ²307, ¹309, 301 |
+| Wohlfahrtspflege und Behindertenfahrdienst (33111) | 186.354 | 174.774 | 246.555 | 264.900 | 263.300 | 281.900 | ²611, ¹607, 599 |
+| Arbeitsgelegenheiten § 5 AsylbLG (31341) | 0 | 0 | 50.961 | 100.000 | 106.000 | 106.000 | ²594, ¹594, 588 |
+| Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1, 15 Positionen) | – | – | – | – | 334.650 | – | 95–96 |
+| Beratung nach §§ 7, 8 GDG in 41431 (Anl. 1, 5 Positionen; Pflicht im Ob, Umfang gestaltbar, 06 A-12) | – | – | – | – | 27.600 | – | 96 |
+
+Linie 5 2023 und 2024 laut Tabelle der Verwaltung (Zahlung gesamt einschließlich § 8 ÖPNVG); 2025 bis 2030 Konto
+54711.531602 ohne durchgeleitete Investitionsmittel, daher 2025 höher als die Tabelle auf S. 71 (2,8 Mio. EUR).
 
 **Faktencheck PsychKG-Stellen in Anl. 1 (06 A-11)**
 
@@ -303,17 +383,22 @@ Den Rückgang tragen einmalige Bauunterhaltungen 2026, vor allem das Flachdach d
 (S. 101). Gegenläufig steigt die Sporthalle Wettin um 256 TEUR, weil 2027 der zweite Rettungsweg mit 360 TEUR gebaut
 wird und 2026 einmalig 150 TEUR Rückstellungen aufgelöst wurden (S. 102, 485). Bis 2030 sinkt die Gruppe auf 2,6 Mio. EUR
 (−11 %). Auffällig: Die Hallen dienen dem Schul- und dem Vereinssport; der Plan trennt die Kosten nicht nach Nutzern.
+Mehrjährig [R]: Im Ist stieg die Gruppe von 2,0 Mio. EUR (2023) über 2,6 Mio. EUR (2024) auf 3,1 Mio. EUR (2025). Die
+Sprünge betreffen einzelne Hallen: Sporthalle Wettin 2024 497 TEUR nach 230 TEUR 2023, Rischmühlen-Halle 2025
+649 TEUR nach 269 TEUR 2023, Mehrzweckhalle Querfurt 2025 719 TEUR nach 233 TEUR 2023. Plan-Ist: 2025 blieb die Sporthalle
+Wettin um 265 TEUR (53 %) unter dem Ansatz, das Schülerwohnheim Leuna lag um 58 TEUR (13 %) darüber (HH2025_T1
+S. 486–507, HH2026_T1 S. 489–510).
 
-| Objekt | Erg. 2025 | Plan 2026 | Plan 2027 | Ursache der Schwankung | S. |
-|---|---:|---:|---:|---|---|
-| Rischmühlen-Halle Merseburg (42411) | 648.545 | 533.500 | 375.200 | Brandschutzkonzept 100 TEUR nur 2026 | 477, 101 |
-| Mehrzweckhalle Querfurt (42412) | 719.271 | 848.100 | 262.300 | Flachdach 570 TEUR nur 2026 | 480, 101 |
-| Turnhalle Dürerstraße Merseburg (42413) | 146.936 | 267.600 | 157.400 | Hauptdach 100 TEUR nur 2026 | 483, 102 |
-| Sporthalle Wettin (42414) | 231.188 | 366.200 | 622.600 | 2. Rettungsweg 360 TEUR (2027) | 486, 102 |
-| Sporthalle Landsberg (42415) | 293.187 | 535.300 | 308.700 | Heizung 220 TEUR nur 2026 | 489, 102 |
-| Zweifeldsporthalle Bad Dürrenberg (42416) | 218.297 | 263.300 | 170.400 | | 492 |
-| Schülerwohnheim Leuna (36711) | 485.895 | 545.700 | 534.800 | | 471 |
-| Schülerwohnheim Burg Wettin (36712) | 355.105 | 411.000 | 458.500 | | 474 |
+| Objekt | Erg. 2023² | Erg. 2024¹ | Erg. 2025 | Plan 2026 | Plan 2027 | Ursache der Schwankung | S. |
+|---|---:|---:|---:|---:|---:|---|---|
+| Rischmühlen-Halle Merseburg (42411) | 269.174 | 391.225 | 648.545 | 533.500 | 375.200 | Brandschutzkonzept 100 TEUR nur 2026 | ²492, ¹495, 477, 101 |
+| Mehrzweckhalle Querfurt (42412) | 233.473 | 264.029 | 719.271 | 848.100 | 262.300 | Flachdach 570 TEUR nur 2026 | ²495, ¹498, 480, 101 |
+| Turnhalle Dürerstraße Merseburg (42413) | 160.302 | 159.859 | 146.936 | 267.600 | 157.400 | Hauptdach 100 TEUR nur 2026 | ²498, ¹501, 483, 102 |
+| Sporthalle Wettin (42414) | 229.933 | 497.272 | 231.188 | 366.200 | 622.600 | 2. Rettungsweg 360 TEUR (2027) | ²501, ¹504, 486, 102 |
+| Sporthalle Landsberg (42415) | 225.259 | 265.086 | 293.187 | 535.300 | 308.700 | Heizung 220 TEUR nur 2026 | ²504, ¹507, 489, 102 |
+| Zweifeldsporthalle Bad Dürrenberg (42416) | 190.119 | 242.142 | 218.297 | 263.300 | 170.400 | | ²507, ¹510, 492 |
+| Schülerwohnheim Leuna (36711) | 371.948 | 368.010 | 485.895 | 545.700 | 534.800 | | ²486, ¹489, 471 |
+| Schülerwohnheim Burg Wettin (36712) | 319.244 | 361.947 | 355.105 | 411.000 | 458.500 | | ²489, ¹492, 474 |
 
 ## 3. Ausreißer und besonders hervorzuhebende Kennzahlen
 
@@ -328,8 +413,10 @@ wird und 2026 einmalig 150 TEUR Rückstellungen aufgelöst wurden (S. 102, 485).
 | Größte Lücke zwischen Plan und Ist bei Nutzern | Bauernmuseum, Plan 3.000 und Ist 2025 1.529 Besucher | 505 |
 | Niedrigste Kostendeckung mit Erträgen | Tourismus, 3,8 % [R] | 531 |
 | Verlagerte Werterhaltung Kultur | 273 TEUR (2026) ab 2027 in 11171 | 97, 716 |
+| Größte Lücke Ansatz zu Ist (zwei Jahre) | Volkshochschule: Ist 2024 −39 %, Ist 2025 −51 % unter Ansatz [R] | HH2025_T1 483, HH2026_T1 486 |
+| Stärkster Anstieg 2023 bis Plan 2027 | Linie 5 Landkreisanteil +78 % (1,6 auf 2,9 Mio. EUR) [R] | HH2025_T1 62, 71 |
 
-## 4. Verteilung der nicht pflichtigen Leistungen auf die Gemeinden (2027)
+## 4. Verteilung der nicht pflichtigen Leistungen auf die Gemeinden (2027, mit Vorjahren)
 
 Von den freiwilligen laufenden Leistungen 2027 (10,1 Mio. EUR) lassen sich 5,7 Mio. EUR einem Ort im Landkreis
 zuordnen; 3,7 Mio. EUR wirken kreisweit, 771 TEUR fließen an die Musikschule in Halle (Saale) [R]. Das
@@ -351,9 +438,26 @@ Gemeinden; ihre Herkunft steht nicht im Plan. Die Zuordnung (mit Beleg je Objekt
 mit der Steuerkraft einzelner Gemeinden (Leuna 2026 13,7 Mio. EUR, 2027 30,6 Mio. EUR; HH2027_ANL3 S. 3); ein Vergleich
 über mehrere Jahre ist deshalb aussagekräftiger als ein Jahr.
 
-**Mehrere Jahre (2025–2030, alle Zahlungen an Gemeinden):** Über die Jahre 2025 bis 2030 zusammen entfallen auf den
-Standort Querfurt 23,5 Mio. EUR an freiwilligen Leistungen, Mischnutzung und Investitions-Eigenanteil, das sind
-397 EUR je Einwohner und Jahr; im Durchschnitt aller Gemeinden sind es 51 EUR (HH2027_T1 S. 7) [R]. Die Jahre
+**Vorjahr 2026 zum Vergleich:** Nach dem beschlossenen Haushalt 2026 ergibt dieselbe Zuordnung fast dasselbe Bild. Von
+5,5 Mio. EUR zugeordneten freiwilligen Leistungen entfielen 2,9 Mio. EUR (54 %) auf Querfurt und 1,9 Mio. EUR (35 %) auf
+Merseburg (HH2026_T1 S. 7, HH2026_ANL3 S. 3) [R]. Tabellen:
+[`../verteilung/VERTEILUNG_2026_TABELLEN.md`](../verteilung/VERTEILUNG_2026_TABELLEN.md).
+
+**Kreisumlage 2023 bis 2027 (Gegenrichtung):** Die Kreisumlage aller Gemeinden lag bei 92,9 Mio. EUR (2023),
+107,9 Mio. EUR (2024), 177,1 Mio. EUR (2025) und 110,2 Mio. EUR (2026), jeweils festgesetzt; für 2027 sind 123,7 Mio. EUR
+geplant (Anlage 3 S. 3 der Haushalte 2024 bis 2027: HH2024_ANL3, HH2025_ANL3, HH2026_ANL3, HH2027_ANL3) [R]. Treiber
+ist Leuna mit 10,1 Mio. EUR, 28,5 Mio. EUR, 85,9 Mio. EUR, 13,7 Mio. EUR und 30,6 Mio. EUR; das sind 11 %, 26 %, 49 %,
+12 % und 25 % der Kreisumlage. Gegenbewegung: Ohne Leuna wächst die Kreisumlage gleichmäßiger, von 82,8 Mio. EUR (2023)
+auf 93,1 Mio. EUR (2027) [R]. Über die fünf Jahre zahlte Leuna 27,6 % der Kreisumlage, Querfurt 3,6 % und Merseburg
+14,7 % [R]. Auffällig [R]: Planung und Festsetzung desselben Jahres weichen kaum voneinander ab; die größte Abweichung ist
+Landsberg 2026 mit 270 TEUR mehr als geplant (HH2026_ANL3 S. 3, HH2027_ANL3 S. 3). Werte je Gemeinde und Quelle:
+[`../verteilung/kreisumlage_reihe.csv`](../verteilung/kreisumlage_reihe.csv); die PDFs der Haushalte 2024 und 2025 stehen in
+`raw/pdf` (Dateiname in der Spalte `quelle_datei`).
+
+**Mehrere Jahre (2024–2030, alle Zahlungen an Gemeinden):** Über die Jahre 2024 bis 2030 zusammen entfallen auf den
+Standort Querfurt 26,8 Mio. EUR an freiwilligen Leistungen, Mischnutzung und Investitions-Eigenanteil, das sind
+389 EUR je Einwohner und Jahr; im Durchschnitt aller Gemeinden sind es 50 EUR (HH2027_T1 S. 7) [R]. Im Ist 2024 waren es
+für Querfurt 3,3 Mio. EUR, im Ist 2025 3,6 Mio. EUR (HH2026_T1, HH2027_T1; Einzelposten in `gemeinde_transfer.csv`) [R]. Die Jahre
 schwanken deutlich: Querfurt liegt 2026 bei 4,4 Mio. EUR (Flachdach Mehrzweckhalle 570 TEUR, S. 101) und 2030 bei
 4,6 Mio. EUR (Fürstenhaus der Burg 1,2 Mio. EUR, S. 98), Wettin-Löbejün 2027 bei 1,1 Mio. EUR (2. Rettungsweg Sporthalle
 360 TEUR, S. 102) [R]. Die größten Zahlungen an Gemeinden sind Pflichtzahlungen ohne Aufteilung im Plan: 2027 gehen
@@ -368,9 +472,11 @@ Sporthallen (Konto 448200 in 42411, 42414, 42416) stecken schon netto im Zuschus
 zusätzlich gegengerechnet. Auffällig [Muster]: 22 Jahreswerte weichen um mehr als
 50 % und 100 TEUR vom Median ihrer Reihe ab, am stärksten die Kita-Investitionszuweisungen 2025 (2,8 Mio. EUR, Median
 964 TEUR). Alle Tabellen: [`../verteilung/TRANSFERS_TABELLEN.md`](../verteilung/TRANSFERS_TABELLEN.md), Einzelposten mit
-Seite in `gemeinde_transfer.csv`. Bis Christian die Vorjahres-PDFs freigibt, stammen alle Jahre aus dem HH 2027
-(Ergebnis 2025, Ansatz 2026 und 2027, Finanzplanung 2028–2030, E-007); ältere Pläne nimmt das Skript
-`erzeuge_transfers.py` ohne Codeänderung auf.
+Seite in `gemeinde_transfer.csv`. Je Jahr gilt der jüngste Plan, der das Jahr enthält: 2024 aus dem Haushalt 2026
+(Ergebnis), 2025 bis 2030 aus dem Haushalt 2027. Die laufenden Zuweisungen an Gemeinden lagen im Ist 2024 bei
+37,8 Mio. EUR und im Ist 2025 bei 37,9 Mio. EUR [R]. Investitionen und mittelbare Anlagen nennen die Pläne nur als Ansatz,
+für 2024 und 2025 gibt es deshalb keine Ist-Werte. 2023 fehlt, weil die Anlagenzeilen und Gemeindewerte des Haushalts
+2025 noch nicht geprüft sind; die Kreisumlage 2023 stammt direkt aus dem PDF.
 
 **Mittelbar zugeordnet (getrennt von den direkten Zahlungen):** Viele Leistungen des Landkreises wirken an einem Ort, ohne
 dass Geld an die Gemeinde fließt: Schulen und Wohnheime am Standort, Kreisstraßen mit Ortsangabe, Kostenanteile an
@@ -415,7 +521,7 @@ Sicherheit (hoch, mittel, niedrig), eine Methode und einen Beleg; Tabellen in Ab
 | Radwege: 100,0 TEUR weniger | 55 | bestätigt |
 | Sportförderung 100,0 TEUR | 57 | bestätigt |
 | Linie 5: Erhöhung wegen Brückensperrung | 71 | nicht belegt |
-| Klinikum 2025: 2,5 Mio. EUR | 19 | widersprüchlich |
+| Klinikum 2025: 2,5 Mio. EUR (HH 2026: 4,5 Mio. EUR) | 19; HH2026_T1 39 | widersprüchlich |
 | Verteilung auf die Gemeinden | – | keine Aussage |
 
 ## 6. Offene Punkte (Prüfhinweise, keine Bewertung)
@@ -426,7 +532,11 @@ Sicherheit (hoch, mittel, niedrig), eine Methode und einen Beleg; Tabellen in Ab
 3. Linie 5: 318 TEUR im Ergebnis 2025 von Konto 54711.531602 sind nicht durch die Tabelle auf S. 70–71 erklärt.
 4. Klinikum: Vorbericht 2,5 Mio. EUR (S. 19), Konto 2,0 Mio. EUR (S. 301).
 5. Musikschulen: Kreistagsbeschluss zur Übernahme der Honorarkräfte und die Kosten dieser Übernahme sind im Plan nicht
-   gesondert beziffert (S. 279).
+   gesondert beziffert (S. 279); warum der Ansatz 2026 unter dem Ist 2024 und 2025 lag, erklärt der Plan nicht.
+8. Volkshochschule, Wirtschaftsförderung, Tourismus, Öffentlichkeitsarbeit: Das Ist lag 2024 und 2025 um 22 bis 65 %
+   unter dem Ansatz (HH2025_T1, HH2026_T1, Seiten in Abschnitt 2). Ob die Folgepläne Gründe nennen, ist noch nicht
+   geprüft.
+9. Klinikum: Wie setzen sich die 4,5 Mio. EUR (HH2026_T1 S. 39, 92) zusammen, und wo stehen die nicht ausgezahlten Mittel?
 6. Mischnutzung: Anteil Vereins- und Fremdnutzung der Hallen und Belegung der Schülerwohnheime stehen nicht im Plan.
 7. Nutzerzahlen im Plan (Bauernmuseum, Museum Merseburg, Musikschule Querfurt) liegen über dem Ist 2025; die Zuschüsse je
    Nutzer sind auf Planbasis deshalb niedriger als auf Ist-Basis.

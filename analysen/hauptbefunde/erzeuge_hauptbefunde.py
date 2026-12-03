@@ -676,13 +676,15 @@ def a2(R, sha):
     L.append(f"- **Investitionskredite:** {mio(R['schulden_inv_2027'])} Mio. EUR zu Beginn 2027 (S. 768), planmäßig "
              f"{mio(R['schulden_inv_2030'])} Mio. EUR 2030 (S. 94). Mit dem Fehlbestand 2030 zusammen rund "
              f"{mio(R['schulden_2030_gesamt'])} Mio. EUR Kredite [R].")
-    L.append(f"- **Ausgleich Finanzhaushalt** (§ 98 Abs. 3 Nr. 2 KVG LSA, ab 2026 anzuwenden, 06 A.1): Der Saldo der laufenden "
-             f"Verwaltungstätigkeit soll mindestens die planmäßige Tilgung decken. 2027: Saldo {mio(fp[16][2027])} Mio. EUR, "
-             f"Tilgung {teur(fp[26][2027])} TEUR, davon {teur(R['tilg_kredit_27'])} TEUR Tilgung von Krediten (S. 37) und "
-             f"{teur(R['tilg_efa_27'])} TEUR Ausleihungen an die EFA (HH2027_ANL2 S. {R['tilg_efa_s']}) – nicht erfüllt aus dem Saldo [R]. Die Regel gilt als erfüllt, wenn der Fehlbetrag "
-             "durch Liquiditätsreserven gedeckt werden kann; der Plan weist Liquiditätsreserven mit 0 aus (S. 122). Thread R "
-             "stuft ein: 2027 rechnerisch deckbar, sofern die gebundenen Mittel als Reserve zählen (offen); ab 2028 ist die Regel "
-             "verfehlt.")
+    L.append(f"- **Ausgleich Finanzhaushalt** (§ 98 Abs. 3 Satz 2 Nr. 2 KVG LSA, in Kraft erst ab 01.01.2028, 06 A.1 und 5.1): "
+             "Der Saldo der laufenden Verwaltungstätigkeit soll mindestens die planmäßige Tilgung von Investitionskrediten decken; "
+             "die Regel gilt als erfüllt, wenn der Fehlbetrag durch Liquiditätsreserven gedeckt werden kann. **Für 2027 ist sie "
+             "noch keine Ausgleichsvoraussetzung.** Rein rechnerisch 2027: Saldo "
+             f"{mio(fp[16][2027])} Mio. EUR gegen {teur(R['tilg_kredit_27'])} TEUR Tilgung von Investitionskrediten (S. 37; "
+             f"Z. 26 mit {teur(fp[26][2027])} TEUR enthält zusätzlich {teur(R['tilg_efa_27'])} TEUR Ausleihungen an die EFA, "
+             f"HH2027_ANL2 S. {R['tilg_efa_s']}) [R]. **Ab 2028 gilt die Regel und ist nach Plan verfehlt:** Der Saldo bleibt "
+             f"negativ ({mio(fp[16][2028])} Mio. EUR), und der Finanzmittelbestand ist ab Ende 2028 negativ, Liquiditätsreserven "
+             "zur Deckung fehlen (S. 121/122; Einstufung R, 06 5.1).")
     L.append("- Die Verwaltung: Ab 2028/2029 seien Liquiditätskredite nötig (S. 35, S. 92); der Schuldendienst könne „nicht mehr aus "
              "eigenen Mitteln erbracht werden“ und müsse „über Kassenkredite finanziert werden“ (S. 94).\n")
 

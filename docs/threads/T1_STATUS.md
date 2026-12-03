@@ -72,10 +72,11 @@
 - Teil II „WP“ enthält die Wirtschaftspläne; 2024 und 2025 nur teilweise im Repo (siehe oben).
 
 ## Nächster Schritt
-- Restliche Dokumente über einen der Wege beschaffen:
-  a) T1 lokal auf Christians PC (Ratsinfo + Drive ohne Größenlimit), oder
-  b) Cloud-Umgebung mit erlaubter Domain `ratsinfo.saalekreis.de`, oder
-  c) große Drive-Dateien von Christian direkt per GitHub-Weboberfläche hochladen (Limit dort 25 MB je Datei).
+- Weg entschieden (E-008, 03.12.2026): Christian lädt die fehlenden PDFs über die GitHub-Website nach `raw/pdf/` hoch
+  (max. 25 MB je Datei). T1 prüft sie (gültiges PDF, Seitenzahl, Textebene), benennt nach Schema, trägt `raw/pdf/MANIFEST.csv`
+  und `docs/04_QUELLEN.md` nach und liefert per PR. Bis dahin ruht T1.
+- Verworfen: Ratsinfo aus der Cloud (Server bricht TLS-Handshake ab), Drive-Connector (max. 10 MB),
+  Chat-Upload großer PDFs (kommt als .txt an, nur Hilfsfassung).
 
 ## Anfragen an andere Threads
 - T0: P-06 mit BV 973/2026 aktualisieren; Phasenplan Phase 1 auf „teilweise“ setzen.

@@ -484,6 +484,37 @@ def main():
     md.append("")
     if fehlt:
         raise SystemExit(f"Zitat nicht im Seitentext gefunden: {', '.join(fehlt)}")
+
+    # ------------------------------------------------------------------ Unterhaltsvorschuss: Lastenteilung 30/70
+    # § 23 Abs. 2 FamBeFöG LSA: Kreis trägt 30 % der Geldleistungen; § 24 Abs. 1: 70 % der Rückgriffe (§ 7 UVG) an das Land
+    # (docs/06, A-14). Konten Produkt 34111, Teilergebnisplan S. 626–627.
+    UK = {"533900": "Leistungen (533900)", "448100": "Kostenerstattung vom Land (448100)",
+          "421299": "Rückgriff § 7 UVG (421299)", "545100": "Erstattungen an das Land (545100)"}
+    uv = {}
+    for k, j, b, s in con.execute(
+            "SELECT sachkonto, jahr, betrag_eur, seite FROM wert WHERE planjahr = 2027 AND planstand = 'Vorlage' "
+            "AND produkt_nr = '34111' AND ebene = 'konto' AND sachkonto IN ('533900','448100','421299','545100')"):
+        uv.setdefault(k, {})[j] = (b, s)
+    uvg_rows = []
+    md += ["## T12 Unterhaltsvorschuss – Lastenteilung Land/Kreis (34111)", "",
+           "Vorgabe (docs/06, A-14): Kreis trägt 30 % der Geldleistungen (§ 23 Abs. 2 FamBeFöG LSA), 70 % der Rückgriffseinnahmen "
+           "nach § 7 UVG gehen an das Land (§ 24 Abs. 1). Gesetzliche Kreis-Nettolast = 30 % der Leistungen − 30 % der Rückgriffe "
+           "(**abgeleitet**). Plan-Nettolast = Leistungen − Landeserstattung − Rückgriff + Erstattung an das Land (**abgeleitet**). "
+           "Rückgriff als Anordnungssoll (Vorbericht S. 74). TEUR.", "",
+           "| Jahr | Leistungen | Landeserstattung | Anteil Land | Rückgriff § 7 | Erstattung an Land | Anteil am Rückgriff "
+           "| Nettolast gesetzlich | Nettolast Plan | Beleg |", "|---|" + "---:|" * 8 + "---|"]
+    for j in JAHRE:
+        L, E, R, A = (uv[k][j][0] for k in ("533900", "448100", "421299", "545100"))
+        ng, npl = 0.3 * L - 0.3 * R, L - E - R + A
+        uvg_rows.append([j, ART[j], L, E, round(E / L * 100, 2), R, A, round(A / R * 100, 2), round(ng, 2), round(npl, 2), DOK,
+                         "626-627"])
+        md.append(f"| {j} {ART[j]} | {teur(L)} | {teur(E)} | {fmt(E / L * 100, 1)} % | {teur(R)} | {teur(A)} | "
+                  f"{fmt(A / R * 100, 1)} % | {teur(ng)} | {teur(npl)} | {DOK} S. 626–627 |")
+    md.append("")
+    schreibe_csv("uvg_lastenteilung.csv", ["jahr", "art", "leistungen_eur", "landeserstattung_eur", "anteil_land_prozent",
+                                           "rueckgriff_7_eur", "erstattung_an_land_eur", "anteil_erstattung_am_rueckgriff_prozent",
+                                           "nettolast_gesetzlich_eur", "nettolast_plan_eur", "dokument_id", "seiten"], uvg_rows)
+
     (HIER / "TABELLEN.md").write_text("\n".join(md), encoding="utf-8")
 
     # ------------------------------------------------------------------ Atlas-Paket (T2)

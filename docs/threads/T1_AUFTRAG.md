@@ -12,7 +12,7 @@
 ## Regeln
 - Nur **öffentliche** Dokumente aus `https://ratsinfo.saalekreis.de/bi/` laden, ruhig und einzeln (kein Massen-Scan von ID-Bereichen;
   Vorlagen über die Suchfunktion `recherche.asp` / Sitzungs-Tagesordnungen finden).
-- Dateinamen: `<HHJahr>_<Stand>_<Kurzname>.pdf`, z. B. `2027_Beschluss_HH-Plan_Teil-I.pdf`, `2026_NT1_HH-Plan.pdf`, `2025_JA_Jahresabschluss.pdf`.
+- Dateinamen: `<HHJahr>_<Stand>_<Kurzname>.pdf`, z. B. `2027_Vorlage_HH-Plan_Teil-I.pdf` (Stand vor Kreistagsbeschluss, E-013), `2026_Beschluss_HH-Plan_Teil-II-WP.pdf`, `2026_NT1_HH-Plan.pdf`, `2025_JA_Jahresabschluss.pdf`.
 - Für jede Datei: SHA-256, Seitenzahl, Quell-URL, Vorlagen-Nr. → Zeile in `docs/04_QUELLEN.md` und `raw/pdf/MANIFEST.csv`.
 - Dateien > 95 MB nicht committen (GitHub-Limit) → in STATUS melden.
 

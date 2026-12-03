@@ -380,6 +380,21 @@ def muster_produkte(D):
     return befunde
 
 
+def amt_produktliste(D, prods, MP):
+    """Alle Produkte des Amts, sortiert nach Veränderung; relevante (E-011) fett, unauffällige kurz."""
+    Y_VJ, Y, Y_END = D.Y_VJ, D.Y, D.Y_END
+    zeilen = []
+    for p in sorted(prods, key=lambda p: -abs(D.p(p, 25, Y) - D.p(p, 25, Y_VJ))):
+        a0, a1 = D.p(p, 25, Y_VJ), D.p(p, 25, Y)
+        rel = relevant(a1 - a0, a0)
+        ms = sorted({m["muster"] for m in MP if m["ebene"] == "produkt" and m["schluessel"] == p})
+        name = f"{p} {D.PM.get(p, {}).get('bez', '')}"
+        zeilen.append(f"- {'**' + name + '**' if rel else name}: {teur(a0)} → {teur(a1)} TEUR ({teur(a1 - a0, vz=True)}"
+                      + (f", {pct(a1, a0)}" if rel else "") + f"); {Y_END}: {teur(D.p(p, 25, Y_END))} ({S(D.ps_(p))})"
+                      + (f" · [Muster] {', '.join(ms)}" if ms else "") + ("" if rel else " · unauffällig"))
+    return ("\n\nProdukte (Ergebnis Z. 25 " + f"{Y_VJ} → {Y}; fett = relevant nach E-011):\n\n" + "\n".join(zeilen)) if zeilen else ""
+
+
 def umschichtung(D, kz):
     """Brutto-Bewegung der Produkte im Teilhaushalt vs. Nettoveränderung (Hinweis auf Umschichtung)."""
     prods = [p for p in D.PRODS if D.PM.get(p, {}).get("th") == kz]
@@ -677,7 +692,8 @@ def bericht(D, tb, pruef_ok):
                     text=(f"{D.AMT[a]}: Summe der {len(prods)} zugeordneten Produkte {teur(ea[Y_VJ])} ({Y_VJ}) → "
                           f"{teur(ea[Y])} TEUR ({Y}), {teur(ea[Y] - ea[Y_VJ], vz=True)} TEUR; {Y_END}: {teur(ea[Y_END])} TEUR "
                           f"[R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. {D.AMT_SEITE.get(a)}."
-                          + (f" Vorbericht (Budget ohne Querbudgets): „{vb[0]}“ (S. {vb[1]})." if vb else "")),
+                          + (f" Vorbericht (Budget ohne Querbudgets): „{vb[0]}“ (S. {vb[1]})." if vb else "")
+                          + amt_produktliste(D, prods, MP)),
                     vorbericht=dict(text=vb[0], seite=vb[1]) if vb else None)
             if any(len(D.PROD_AMT[p]) > 1 for a in amter for p in D.AMT_PROD.get(a, [])):
                 T.append("")

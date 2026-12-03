@@ -1,0 +1,43 @@
+nr,merkmal,jahr,wert,einheit,dokument_id,seite,art,hinweis
+B01,Hebesatz Kreisumlage Steuerkraftzahl Gewerbesteuer,2027,45,v. H.,HH2027_T1,9,Fakt,Satzungsentwurf § 5; unverändert seit 2011 (HH2027_ANL3 S. 2)
+B02,Hebesatz Kreisumlage Steuerkraftzahlen GrSt A/B; Gemeindeanteile ESt/USt,2027,41,v. H.,HH2027_T1,9,Fakt,
+B03,Hebesatz Kreisumlage Schlüsselzuweisungen,2027,39,v. H.,HH2027_T1,9,Fakt,
+B04,Umlagegrundlage SKZ Gewerbesteuer (alle Gemeinden),2025,270303528,EUR,HH2027_ANL3,3,Fakt,Basis Istaufkommen 2023
+B05,Umlagegrundlage SKZ Gewerbesteuer (alle Gemeinden),2026,146410515,EUR,HH2027_ANL3,3,Fakt,Basis Istaufkommen 2024
+B06,Umlagegrundlage SKZ Gewerbesteuer (alle Gemeinden),2027,155871195,EUR,HH2027_ANL3,3,Fakt,vorläufig (StaLa 28.09.2026); Basis 2025
+B07,Umlagegrundlage Schlüsselzuweisungen (alle Gemeinden; abzgl. FAU),2025,27553426,EUR,HH2027_ANL3,3,Fakt,SZW des Vorjahres (2024)
+B08,Umlagegrundlage Schlüsselzuweisungen (alle Gemeinden; abzgl. FAU),2026,-3643109,EUR,HH2027_ANL3,3,Fakt,SZW 2025 abzgl. FAU Leuna 2025 (S. 4)
+B09,Umlagegrundlage Schlüsselzuweisungen (alle Gemeinden; abzgl. FAU),2027,19196419,EUR,HH2027_ANL3,3,Fakt,SZW 2026
+B10,Umlagegrundlagen gesamt,2025,406851865,EUR,HH2027_ANL3,3,Fakt,
+B11,Umlagegrundlagen gesamt,2026,254209889,EUR,HH2027_ANL3,3,Fakt,
+B12,Umlagegrundlagen gesamt,2027,287326392,EUR,HH2027_ANL3,3,Fakt,
+B13,Kreisumlage gesamt (Festsetzung),2026,110155329,EUR,HH2027_ANL3,3,Fakt,
+B14,Kreisumlage gesamt (Planung),2027,123654730,EUR,HH2027_ANL3,3,Fakt,Ansatz 418200: 123.654.700 (HH2027_T1 S. 765)
+B15,Kreisumlage Leuna (Festsetzung),2026,13678844,EUR,HH2027_ANL3,3,Fakt,
+B16,Kreisumlage Leuna (Planung),2027,30565047,EUR,HH2027_ANL3,3,Fakt,+16.886.203 ggü. 2026
+B17,Kreisumlage Ergebnis (Konto 418200),2025,177070329,EUR,HH2027_T1,765,Fakt,
+B18,Schlüsselzuweisungen Landkreis (Konto 411101) Ergebnis,2025,0,EUR,HH2027_T1,765,Fakt,Festsetzung 2025 = 0 (S. 28)
+B19,Schlüsselzuweisungen Landkreis Festsetzung,2024,21877009,EUR,HH2027_T1,28,Fakt,
+B20,Schlüsselzuweisungen Landkreis Festsetzung,2026,20657665,EUR,HH2027_T1,28,Fakt,
+B21,Schlüsselzuweisungen Landkreis Planung,2027,21038700,EUR,HH2027_T1,28,Fakt,vorläufige Zahlen StaLa 28.09.2026; FAG 2027 nicht beschlossen (S. 27)
+B22,Einmalzahlung Schlüsselzuweisung Landkreis,2025,473708.76,EUR,HH2027_T1,28,Fakt,
+B23,FAG-Leistungen Landkreis gesamt (ohne Investpauschale/Straßenbau),2027,70247500,EUR,HH2027_T1,28,Fakt,
+B24,Kreisumlage Leuna (Aufwand lt. Stadt Leuna),2023,67284915.00,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),Schreiben Stadt Leuna 13.08.2026 S. 2; visuell gelesen
+B25,Kreisumlage Leuna (Aufwand lt. Stadt Leuna),2024,28522917.00,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
+B26,Kreisumlage Leuna (Aufwand lt. Stadt Leuna; vorläufig),2025,85911389.96,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),inkl. Rückstellungsbildung möglich (Hinweis Leuna)
+B27,Gewerbesteuerumlage Leuna,2023,15708112.33,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
+B28,Gewerbesteuerumlage Leuna,2024,14075166.85,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
+B29,Gewerbesteuerumlage Leuna (vorläufig),2025,6591991.00,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
+B30,Finanzkraftumlage (= Finanzausgleichsumlage) Leuna,2023,49176187.00,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
+B31,Finanzkraftumlage Leuna,2024,25899968.00,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
+B32,Finanzkraftumlage Leuna (vorläufig),2025,46259915.00,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
+B33,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2023,176308.1,TEUR,HH2027_ANL3_ANH2,1,Fakt,Leuna-Schreiben: 176.322.141,95 EUR (ANH3_1 S. 32) – Abweichung 14 TEUR
+B34,Saldo lfd. Verwaltungstätigkeit Leuna (Ist vorläufig),2025,-61510.4,TEUR,HH2027_ANL3_ANH2,1,Fakt,
+B35,Saldo lfd. Verwaltungstätigkeit Leuna (Plan),2027,-37847.9,TEUR,HH2027_ANL3_ANH2,1,Fakt,
+B36,Jahresergebnis Leuna,2023,81014.5,TEUR,HH2027_ANL3_ANH1,1,Fakt,
+B37,Jahresergebnis Leuna,2025,-72439.5,TEUR,HH2027_ANL3_ANH1,1,Fakt,
+B38,Rücklage ord. Ergebnis Leuna 31.12.2025,2025,160047.0,TEUR,HH2027_ANL3_ANH1,1,Fakt,
+B39,Finanzmittelbestand Leuna 31.12.2025,2025,130735.2,TEUR,HH2027_ANL3_ANH1,1,Fakt,davon 46.856.055 EUR gebunden für Transferaufwand 2027 (ANH3_1 S. 31)
+B40,Defizit Ergebnisplan Leuna (Plan),2026,25530005.00,EUR,HH2027_ANL3_ANH3_1,32,Fakt (Scan),GewSt ab 2026 dauerhaft rd. 20 Mio. EUR niedriger lt. Unternehmen
+B41,Abschöpfungsquote Kreisumlage Leuna 2018–2025,2025,51.50,%,HH2027_ANL3,4,Fakt,Durchschnitt aller Gemeinden 40.76 %
+B42,Ergebnisplan Landkreis Fehlbetrag (Plan),2027,-35019.9,TEUR,HH2027_ANL3,8,Fakt,

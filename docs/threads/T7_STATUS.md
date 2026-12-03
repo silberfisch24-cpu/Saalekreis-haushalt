@@ -62,5 +62,15 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
 - T2: Ansicht „Leuna & Kreisumlage“ im Haushaltsatlas aus `wirkungsmodell.json` + `belege.csv` (Vorschlag in PR)
 - P: Prüfung PR #22 inkl. der visuell gelesenen Scan-Werte B24–B32, B40 (laut Koordinator vor Merge)
 
+## Nachtrag 03.12.2026 abends: Gegencheck Kreisumlage mit den Gemeinden (FC-6)
+- Auftrag Christian „Gegencheck mit allen Kommunen“; Koordinator: FC-6 mit den ersten Funden, danach fortschreiben.
+- Gefunden (8 größte Zahler): Leuna, Merseburg, Schkopau, Landsberg (nur vorl. HH 2026). Belege B85–B98, Quellen Q10–Q12.
+- Ergebnis: 2027 setzen die 4 Gemeinden 3,1 Mio. EUR mehr an als der Kreis (ohne Landsberg 0,8 Mio.). 2028 planen sie
+  28,3 Mio. EUR weniger als im eigenen Ansatz 2027 (25,2 Mio. weniger als der Kreisansatz 2027), der Kreis insgesamt nur 7,65 Mio. weniger → übrige 16 Gemeinden müssten +32 % zahlen.
+- Nicht gefunden: Kabelsketal (nur Infovorlage), Teutschenthal (kein öffentliches Ratsinfo); Bad Dürrenberg, Wettin-Löbejün
+  und die übrigen 12 Gemeinden in Arbeit.
+- Anfrage an die Kämmerei (Aufteilung 2028–2030 je Gemeinde) als Textbaustein: `/mnt/project-files/t7/Anfrage_Kaemmerei_Kreisumlage_2028-2030.md`.
+
 ## Nächster Schritt
+- FC-6 mit den übrigen Gemeinden fortschreiben (Reihenfolge nach Größe); danach Atlas-Hinweis an T2.
 - Nach Klärung P-T7-02 (Kämmerei) Variante A/B festlegen.

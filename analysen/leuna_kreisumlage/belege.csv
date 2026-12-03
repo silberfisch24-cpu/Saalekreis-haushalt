@@ -83,3 +83,17 @@ B81,Schlüsselzuweisungen Landkreis (Finanzplanung Konto 411101),2030,22000000,E
 B82,Kreisumlage Leuna (Plan lt. Stadt Leuna),2028,5150327,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,Vorbericht 4.3
 B83,Kreisumlage Leuna (Plan lt. Stadt Leuna),2029,12335490,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,Vorbericht 4.3
 B84,Kreisumlage Leuna (Plan lt. Stadt Leuna),2030,15718204,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,Vorbericht 4.3
+B85,Kreisumlage Merseburg (Planung Kreis),2027,20057248,EUR,HH2027_ANL3,3,Fakt,Tabelle je Gemeinde
+B86,Kreisumlage Schkopau (Planung Kreis),2027,8624545,EUR,HH2027_ANL3,3,Fakt,Tabelle je Gemeinde
+B87,Kreisumlage Landsberg (Planung Kreis),2027,9944829,EUR,HH2027_ANL3,3,Fakt,Tabelle je Gemeinde
+B88,Kreisumlage Merseburg (Plan lt. Stadt Merseburg),2027,20280000,EUR,EXT_MERSEBURG_HHPLAN_2026_27,46,Fakt,Vorbericht 2.7 Transferaufwendungen
+B89,Kreisumlage Merseburg (Plan lt. Stadt Merseburg),2028,20632000,EUR,EXT_MERSEBURG_HHPLAN_2026_27,46,Fakt,Vorbericht 2.7 Transferaufwendungen
+B90,Kreisumlage Merseburg (Plan lt. Stadt Merseburg),2029,21718000,EUR,EXT_MERSEBURG_HHPLAN_2026_27,46,Fakt,Vorbericht 2.7 Transferaufwendungen
+B91,Kreisumlage Merseburg (Plan lt. Stadt Merseburg),2030,22710000,EUR,EXT_MERSEBURG_HHPLAN_2026_27,46,Fakt,Vorbericht 2.7 Transferaufwendungen
+B92,Kreisumlage Schkopau (Plan lt. Gemeinde Schkopau),2027,8828600,EUR,EXT_SCHKOPAU_HHPLAN_2026,487,Fakt,Konto 53720000; 2030 nicht geplant
+B93,Kreisumlage Schkopau (Plan lt. Gemeinde Schkopau),2028,6029200,EUR,EXT_SCHKOPAU_HHPLAN_2026,487,Fakt,Konto 53720000
+B94,Kreisumlage Schkopau (Plan lt. Gemeinde Schkopau),2029,6169300,EUR,EXT_SCHKOPAU_HHPLAN_2026,487,Fakt,Konto 53720000
+B95,Kreisumlage Landsberg (vorl. Plan lt. Stadt Landsberg),2027,12200000,EUR,EXT_LANDSBERG_VORL_HH2026,5,Fakt,"Konto 537200; vorläufiger, nicht beschlossener Plan, Stand 08.06.2026"
+B96,Kreisumlage Landsberg (vorl. Plan lt. Stadt Landsberg),2028,12200000,EUR,EXT_LANDSBERG_VORL_HH2026,5,Fakt,Konto 537200
+B97,Kreisumlage Landsberg (vorl. Plan lt. Stadt Landsberg),2029,12200000,EUR,EXT_LANDSBERG_VORL_HH2026,5,Fakt,Konto 537200; 2030 nicht geplant
+B98,"Kreisumlage Kabelsketal, Teutschenthal, Bad Dürrenberg, Wettin-Löbejün (Planung Kreis, Summe)",2027,23871965,EUR,HH2027_ANL3,3,Rechnung,6.893.919 + 6.812.165 + 5.127.608 + 5.038.273 EUR

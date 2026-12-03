@@ -283,6 +283,37 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   Leuna-Daten nutzt, etwa ein höheres Gewerbesteuer-Ist 2025; belegt ist das nicht. Empfehlung: Die Verwaltung fragen,
   welche Leuna-Kreisumlage sie für 2028–2030 angesetzt hat. [B]
 
+**FC-6** · HH2027_ANL3 S. 3, Haushaltspläne der Gemeinden · **2027 bestätigt, ab 2028 nicht gedeckt (Teilprüfung)**
+- *Frage:* Passt die Kreisumlage, die der Kreis plant, zu dem, was die Gemeinden selbst in ihren Haushalten ansetzen?
+  Geprüft sind die 8 größten Zahler (Stand 03.12.2026). Für 4 davon ist ein Plan mit Kreisumlage öffentlich auffindbar.
+  Diese 4 zahlen nach Anl. 3 zusammen 56 % der Kreisumlage 2027.
+- *Zahlen (Mio. EUR, Kreis = Planung 2027 je Gemeinde, Anl. 3 S. 3; Gemeinde = eigener Ansatz Kreisumlage):*
+
+  | Gemeinde | Kreis 2027 | Gemeinde 2027 | Δ 2027 | Gemeinde 2028 | Gemeinde 2029 | Gemeinde 2030 | Beleg |
+  |---|---:|---:|---:|---:|---:|---:|---|
+  | Leuna | 30,57 | 30,95 | +0,39 | 5,15 | 12,34 | 15,72 | B16, B66, B82–B84 |
+  | Merseburg | 20,06 | 20,28 | +0,22 | 20,63 | 21,72 | 22,71 | B85, B88–B91 |
+  | Landsberg³ | 9,94 | 12,20 | +2,26 | 12,20 | 12,20 | – | B87, B95–B97 |
+  | Schkopau | 8,62 | 8,83 | +0,20 | 6,03 | 6,17 | – | B86, B92–B94 |
+  | Summe der 4 [R] | 69,19 | 72,26 | +3,07 | 44,01 | 52,42 | – | |
+  | Kabelsketal, Teutschenthal, Bad Dürrenberg, Wettin-Löbejün | 23,87 | nicht gefunden⁴ | | | | | B98 |
+  | übrige 12 Gemeinden | 30,59 | noch nicht geprüft | | | | | [R] |
+  | Kreis gesamt (Konto 418200) | 123,65 | | | 116,00⁵ | 116,00⁵ | 125,00⁵ | B14, B76–B78 |
+
+  ³ Landsberg hat keinen beschlossenen Haushalt 2026; Werte aus dem vorläufigen Haushaltsplan 2026 (Stand 08.06.2026),
+  der pauschal 12,2 Mio. EUR fortschreibt. ⁴ Bis 03.12.2026 kein Plan mit Kreisumlage gefunden: Teutschenthal hat kein
+  öffentliches Ratsinfo, Kabelsketal für 2026 nur die Informationsvorlage IV/0173/2026; bei Bad Dürrenberg und
+  Wettin-Löbejün läuft die Suche. Was nicht veröffentlicht ist, klärt die Anfrage an die
+  Kämmerei (`/mnt/project-files/t7/Anfrage_Kaemmerei_Kreisumlage_2028-2030.md`). ⁵ Kreisplan gesamt, ohne Aufteilung
+  je Gemeinde. Spalte „Kreis 2027“ der Zeilen 6–7 = Anl. 3 S. 3, Summe der jeweiligen Gemeinden [R].
+- *Bewertung:* **2027 bestätigt.** Die vier Gemeinden setzen 2027 zusammen 3,1 Mio. EUR (4 %) mehr an als der Kreis; ohne
+  Landsberg sind es 0,8 Mio. EUR (1 %). Gemeinden planen die Umlage also eher vorsichtig hoch. **Ab 2028 nicht gedeckt.**
+  Die vier Gemeinden planen 2028 zusammen 28,3 Mio. EUR weniger als im eigenen Ansatz 2027 (25,2 Mio. weniger als der Kreisansatz 2027), vor allem Leuna (−25,8 Mio. EUR) und Schkopau
+  (−2,8 Mio. EUR). Der Kreis plant insgesamt nur 7,65 Mio. EUR weniger. Damit verschärft der Gegencheck den Befund aus
+  FC-5: Die restlichen 16 Gemeinden müssten 2028 rund 72,0 Mio. EUR statt 54,5 Mio. EUR zahlen (+32 %) [R]. Ob der Kreis
+  andere Grundlagen nutzt, kann nur die Kämmerei beantworten. Die Prüfung der übrigen Gemeinden läuft weiter; FC-6 wird
+  fortgeschrieben. [B]
+
 ## 7. Lücken, offene Punkte, Befunde
 
 | ID | Gegenstand | Stand |
@@ -321,6 +352,15 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   `statistik.sachsen-anhalt.de/themen/kommunales/kommunales-infoportal` und `…/oeffentliche-dokumente`; abgerufen 03.12.2026.
 - Q9 Finanzausgleichsgesetz (Bund, FinAusglG), § 11 Abs. 3, zuletzt geändert durch Art. 2 G v. 20.11.2026 (BGBl. I Nr. 354);
   `gesetze-im-internet.de/finausglg_2005/xml.zip`, abgerufen 03.12.2026.
+- Q10 Stadt Merseburg: Haushaltssatzung mit Haushaltsplan 2026/2027 (Stadtrat 18.12.2025) (`EXT_MERSEBURG_HHPLAN_2026_27`,
+  Seite = PDF-Seite; Vorbericht 2.7 Transferaufwendungen S. 46),
+  `merseburg.de/de/datei/anzeigen/id/145010,1055/2026-2027_haushaltssatzung_mit_haushaltsplan_2025-12-18_sr.pdf`, abgerufen 03.12.2026.
+- Q11 Gemeinde Schkopau: Haushaltsplan 2026 (Gemeinderat 07.07.2026, Vorlage II/059/2026) (`EXT_SCHKOPAU_HHPLAN_2026`,
+  Seite = PDF-Seite; Teilergebnisplan Allgemeine Finanzwirtschaft, Konto 53720000, S. 487),
+  `ratsinfo.gemeinde-schkopau.de/bi/getfile.php?id=54209&type=do`, abgerufen 03.12.2026.
+- Q12 Stadt Landsberg: vorläufiger Haushaltsplan 2026, Informationsvorlage IV/253/2026 (Finanzausschuss 15.06.2026),
+  Anlage Ergebnisplan Stand 08.06.2026 (`EXT_LANDSBERG_VORL_HH2026`, Seite 5 von 7, Konto 537200),
+  `ratsinfo.kitu-genossenschaft.de/landsberg_bi/getfile.asp?id=29761&type=do`, abgerufen 03.12.2026.
 - Q4 (nur Hinweis, keine Datenbasis; Hebesatzangabe durch Q6 nicht bestätigt) Börse Express, „Gewerbesteuer-Krise: Kommunen verlieren Millionen …“,
   `boerse-express.com/news/articles/gewerbesteuer-krise-kommunen-verlieren-millionen-koenigswinter-erhoeht-saetze-915942`
   (Hebesatz Leuna von 470 auf 520 v. H. ab 01/2027; Datum der Meldung unklar).

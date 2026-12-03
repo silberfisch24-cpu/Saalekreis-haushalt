@@ -91,8 +91,8 @@ UMA-io,Inobhutnahmen UMA,36332,2027,Ansatz,25.0,540000.0,Inobhutnahme,21600.0,0.
 UMA-io,Inobhutnahmen UMA,36332,2028,Finanzplanung,25.0,540000.0,Inobhutnahme,21600.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
 UMA-io,Inobhutnahmen UMA,36332,2029,Finanzplanung,25.0,540000.0,Inobhutnahme,21600.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
 UMA-io,Inobhutnahmen UMA,36332,2030,Finanzplanung,25.0,540000.0,Inobhutnahme,21600.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
-UVG,Unterhaltsvorschuss,34111,2023,Ist,2487.0,8054208.87,Jahr,3238.52,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,74
-UVG,Unterhaltsvorschuss,34111,2024,Ist,2477.0,9603580.89,Jahr,3877.1,-0.4,19.7,neutral,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,74
+UVG,Unterhaltsvorschuss,34111,2023,Ist,2487.4166666666665,8054208.87,Jahr,3237.98,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,74
+UVG,Unterhaltsvorschuss,34111,2024,Ist,2476.9166666666665,9603580.89,Jahr,3877.23,-0.4,19.7,neutral,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,74
 UVG,Unterhaltsvorschuss,34111,2025,Ergebnis,2365.0,9352500.0,Jahr,3954.55,-4.5,2.0,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,625
 UVG,Unterhaltsvorschuss,34111,2026,Ansatz,2525.0,9800000.0,Jahr,3881.19,6.8,-1.9,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,625
 UVG,Unterhaltsvorschuss,34111,2027,Ansatz,2416.6666666666665,9800000.0,Jahr,4055.17,-4.3,4.5,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,625

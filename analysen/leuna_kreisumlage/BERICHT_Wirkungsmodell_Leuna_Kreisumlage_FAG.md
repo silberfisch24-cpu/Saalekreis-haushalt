@@ -1,7 +1,7 @@
 # Wirkungsmodell: Gewerbesteuer Leuna, Umlagen an Land/Bund und Kreis, Finanzausgleich (HH 2027)
 
 > Thread T7 · Stand 03.12.2026 · Datenbasis: `db/haushalt.sqlite` (HH 2027, BV 062/2026, Planstand Vorlage) und
-> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B75; B58–B70 aus Quellen der Stadt Leuna, des Landes und des StaLa, Stand 03.12.2026). Nachrechnung und
+> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B84; B58–B70 und B82–B84 aus Quellen der Stadt Leuna, des Landes und des StaLa, Stand 03.12.2026). Nachrechnung und
 > Rechenbeispiel: [`wirkungsmodell.py`](wirkungsmodell.py), Ausgabe [`wirkungsmodell.json`](wirkungsmodell.json).
 >
 > Kennzeichnung: **[F]** Fakt (Dokument + Seite) · **[N]** Normtext (Quelle unten) · **[M]** Modellannahme / Einstufung
@@ -256,6 +256,28 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   „SoBEZ“ = 84-%-Anteil und „Umsetzung SGB II (Land)“ = Wohngeld-Einsparung stimmt und ob die Anteile richtig sind, lässt
   sich ohne die Verteilungsverordnung nach § 4 Abs. 2 nicht prüfen. Die Verordnung liegt im Projekt nicht vor. Ebenfalls
   offen: Warum lag das Ergebnis 2025 bei Konto 405300 mit 902.876 EUR fast doppelt so hoch wie der Ansatz 2027? [B]
+
+**FC-5** · HH2027_T1 S. 93, 765 · **teilweise berücksichtigt**
+- *Aussage der Verwaltung:* „Da die Höhe der Kreisumlage hauptsächlich durch die Entwicklung des Steueraufkommens der
+  Stadt Leuna bestimmt wird, hat der Landkreis für die Planung der Folgejahre die mittelfristige Finanzplanung der Stadt
+  Leuna zugrunde gelegt.“ (HH2027_T1 S. 93).
+- *Zahlen (Mio. EUR):*
+
+  | | 2027 | 2028 | 2029 | 2030 | Beleg |
+  |---|---:|---:|---:|---:|---|
+  | Kreisumlage gesamt, Plan Kreis (Konto 418200) | 123,65 | 116,00 | 116,00 | 125,00 | B14, B76–B78 |
+  | Schlüsselzuweisung Kreis (Konto 411101) | 21,04 | 26,00 | 26,00 | 22,00 | B21, B79–B81 |
+  | Kreisumlage lt. Haushaltsplan Leuna | 30,95 | 5,15 | 12,34 | 15,72 | B66, B82–B84 |
+  | Rest für die übrigen Gemeinden [R] | 92,70 | 110,85 | 103,66 | 109,28 | Differenz |
+
+  Leunas Ansätze passen zum eigenen Gewerbesteuerplan: Ist 2026 16,6 Mio. EUR (B62) wirkt 2028 (t+2). Leunas Kreisumlage
+  sinkt 2028 um 25,80 Mio. EUR, die Kreisumlage im Kreisplan nur um 7,65 Mio. EUR [R].
+- *Bewertung:* **teilweise berücksichtigt.** Die Richtung stimmt: Die Kreisumlage sinkt 2028, und die Schlüsselzuweisung
+  steigt um 4,96 Mio. EUR (wie das Wirkungsmodell erwarten lässt, Abschnitt 5). Die Höhe ist nicht nachvollziehbar. Mit
+  Leunas eigenen Ansätzen müssten die übrigen Gemeinden 2028 rund 18,1 Mio. EUR (+19,6 %) mehr zahlen als 2027. Dafür nennt
+  der Plan keinen Grund, und eine Aufteilung je Gemeinde für 2028 ff. fehlt. Möglich ist, dass der Kreis neuere
+  Leuna-Daten nutzt, etwa ein höheres Gewerbesteuer-Ist 2025; belegt ist das nicht. Empfehlung: Die Verwaltung fragen,
+  welche Leuna-Kreisumlage sie für 2028–2030 angesetzt hat. [B]
 
 ## 7. Lücken, offene Punkte, Befunde
 

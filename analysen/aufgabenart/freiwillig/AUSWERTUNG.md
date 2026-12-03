@@ -14,7 +14,8 @@
 2. **Größter Einzelposten ist die Burg Querfurt mit 1,72 Mio. EUR.** Danach folgen die drei Musikschulen zusammen mit
    2,71 Mio. EUR und das Museum Schloss Merseburg mit 1,00 Mio. EUR.
 3. **Der stärkste Anstieg liegt bei den Musikschulen: +619 TEUR (+30 %) gegenüber 2026**, fast ausschließlich Personalaufwand.
-   Der Ansatz 2026 lag allerdings deutlich unter dem Ergebnis 2025. Gegenüber dem Ist 2025 beträgt der Anstieg +10 %.
+   Ursache laut Stellenplan: 15,5 befristete Stellen Musikschullehrer (EG 9c) zur Übernahme von Honorarkräften,
+   vorbehaltlich Kreistagsbeschluss (279). Gegenüber dem Ist 2025 beträgt der Anstieg nur +10 %.
 4. **Die bekannten Einzelzuwendungen sind konstant:** Goethe-Theater 410.000 EUR und Museum Petersberg 184.000 EUR in
    jedem Jahr 2025–2030, beide vertraglich gebunden.
 5. **Die Straßenbahn Linie 5 ist der größte zuwendungsähnliche Posten in einer Pflichtaufgabe:** 2,89 Mio. EUR
@@ -87,11 +88,13 @@ Der Anstieg bei den Musikschulen gleicht das zum Teil aus. Gruppe 5 war 2025 dur
 | Kreisvolkshochschule (27111) | 356.008 | 584.000 | 539.300 | −7,7 % | 102 (5.300 Teiln.) | 468 |
 
 - **Musikschulen.** *Fakt:* Der Personalaufwand der drei Schulen steigt von 2,77 Mio. (Plan 2026) auf 3,51 Mio. EUR (2027).
-  Im Ergebnis 2025 lag er bei 3,31 Mio. EUR (Zeile 10 der Teilergebnispläne 511, 515, 518). Eine Begründung für den Anstieg
-  steht im Budgettext nicht; dort ist nur die Umsetzung der Musikschulen in das Budget 05-2 erwähnt (57).
+  Im Ergebnis 2025 lag er bei 3,31 Mio. EUR (Zeile 10 der Teilergebnispläne 511, 515, 518). Die Anlage zum Stellenplan
+  führt 15,5 befristete Stellen „Musikschullehrer/in“ EG 9c bis 31.12.2027 mit dem Vermerk „Übernahme Honorarkräfte,
+  vorbehaltlich Kreistagsbeschluss“; am Stichtag des Vorjahres waren davon 13,365 besetzt (279). Die Mehrkosten stehen in
+  den Tarifkonten 501200/503200 (510, 513, 517). Der Budgettext selbst nennt keine Begründung (57).
   Die Erträge (Entgelte, Landesförderung) bleiben bei rund 1,42 Mio. EUR. Kostendeckung 34–40 %.
   *Einordnung:* Der Sprung 2026→2027 ist zum größeren Teil eine Rückkehr auf das Ist-Niveau 2025, weil der Ansatz 2026
-  unter dem Ergebnis 2025 lag. Querfurt plant 660 Schüler, 2025 waren es 597 (512).
+  unter dem Ergebnis 2025 lag; die Lehrkräfte waren nach der Besetzung (13,365) schon 2026 beschäftigt. Querfurt plant 660 Schüler, 2025 waren es 597 (512).
 - **Volkshochschule.** *Fakt:* Der Plan 2027 setzt weniger Kurse an als 2026 (450 statt 620) und weniger Teilnehmer
   (5.300 statt 6.500); Entgelte sinken von 280.000 auf 210.000 EUR, Personal von 1,14 Mio. auf 0,96 Mio. EUR (465, 466).
   Kostendeckung 63,7 %, die höchste der Gruppe.
@@ -118,7 +121,8 @@ Der Anstieg bei den Musikschulen gleicht das zum Teil aus. Gruppe 5 war 2025 dur
 
 | Objekt | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2030 | Seite |
 |---|---:|---:|---:|---:|---|
-| Straßenbahn Linie 5 (HAVAG), netto | 3.139.240 | 3.344.300 | 3.391.000 | 3.499.000 | 618, 70–71 |
+| Straßenbahn Linie 5 (HAVAG), Zahlung ohne durchgeleitete Investitionsmittel, inkl. § 8 ÖPNVG | 3.139.240 | 3.344.300 | 3.391.000 | 3.499.000 | 618, 70–71 |
+| davon Landkreisanteil (ohne 500.000 EUR § 8 ÖPNVG) | 2.383.065 | 2.844.300 | 2.891.000 | – | 71 |
 | MDV-Gesellschafterzuschuss | 128.800 | 135.300 | 137.300 | 147.900 | 618 |
 | Investitionszuschuss Klinikum | 2.000.000 | 0 | 0 | 0 | 301 |
 | Wohlfahrtspflege und Behindertenfahrdienst (33111) | 246.555 | 264.900 | 263.300 | 281.900 | 599 |
@@ -133,6 +137,12 @@ Der Anstieg bei den Musikschulen gleicht das zum Teil aus. Gruppe 5 war 2025 dur
   Für 2025 bleiben 318 TEUR im Konto, die die Tabelle auf Seite 70–71 nicht erklärt (offener Punkt).
 - **Klinikum.** *Fakt:* 2,0 Mio. EUR Ergebnis 2025 auf Konto 57311.531506 (301), ab 2026 nichts. Der Vorbericht nennt
   2,5 Mio. EUR Zuschuss im HHJ 2025, der einen Nachtragshaushalt erforderte (19). Die Differenz ist offen.
+- *Einordnung zur Gruppensumme:* Die 3,90 Mio. EUR (2027) enthalten bei der Linie 5 auch 500.000 EUR Landesmittel nach
+  § 8 ÖPNVG. Reiner Kreisanteil der Linie 5 sind 2,89 Mio. EUR.
+- **Abgrenzung Jugendarbeit und Jugendsozialarbeit:** Die Zuschüsse an Träger in 36251 Sonstige Jugendarbeit (606.000 +
+  600.000 EUR, 636–637) und 36311 Jugendsozialarbeit (583.600 + 100.000 EUR, 640), zusammen rund 1,89 Mio. EUR 2027, passen
+  ebenfalls in diese Gruppe (Pflicht im Ob, Umfang gestaltbar). Sie sind hier nicht einzeln aufgenommen, weil die Jugendhilfe
+  im eigenen Thread T3 ausgewertet wird; sie sind in den Summen dieser Auswertung nicht enthalten.
 - **Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1):** 23 Positionen, zusammen 362.250 EUR (2027). Größte:
   Katastrophenschutz 91.200 EUR (2026: 41.200), Suchtpräventionskraft 69.300 EUR, Denkmalpflege 50.000 EUR,
   Abschussprämie 35.000 EUR (neu), Projekt „WIR“ 35.000 EUR (95, 96). Einzeln in `../ergebnis_2027/teilpositionen_2027.csv`.
@@ -173,7 +183,8 @@ Fremdnutzung entfällt, lässt sich aus dem Plan nicht beziffern; dafür bräuch
 
 1. Linie 5: 318 TEUR im Ergebnis 2025 von Konto 54711.531602 sind nicht durch die Tabelle auf S. 70–71 erklärt.
 2. Klinikum: Vorbericht nennt 2,5 Mio. EUR (19), das Konto zeigt 2,0 Mio. EUR (301).
-3. Musikschulen: Kein Planbeleg für den Personalanstieg 2026→2027 gefunden; eine Nachfrage bei der Verwaltung wäre nötig.
+3. Musikschulen: Die Übernahme der Honorarkräfte (15,5 Stellen, 279) steht unter Kreistagsbeschluss; dieser Beschluss und
+   die Kosten der Übernahme sind im Plan nicht gesondert beziffert.
 4. Mischnutzung: Anteil Vereins-/Fremdnutzung der Hallen und Belegung der Schülerwohnheime nicht im Plan.
 5. Nutzerzahlen im Plan (Bauernmuseum, Museum Merseburg, Musikschule Querfurt) liegen über dem Ist 2025; die Zuschüsse je
    Nutzer sind deshalb auf Planbasis eher zu niedrig ausgewiesen.

@@ -6,7 +6,7 @@
 
 ## Kernaussage
 
-Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im Investitionsprogramm 2026–2030 sind davon 32,9 Mio. EUR für 12 Maßnahmen eingeplant, 23,8 Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Plan belegt einen Teil von Christians These: Mindestens 3 Maßnahmen haben vor 2026 begonnen, bei 3 Maßnahmen übersteigen die Bundesmittel die Auszahlungen ab 2026 um zusammen 1,8 Mio. EUR, und bei 5 Maßnahmen trägt das Sondervermögen die gesamten Kosten. Mit dem Nachtrag 2026, der die ersten Straßenbaumaßnahmen aus dem Sondervermögen brachte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR (S. 21–22, S. 110–112); einen ausdrücklichen Zusammenhang nennt der Vorbericht nicht. Dass dadurch Sozialausgaben finanziert werden, steht so in keinem Dokument; der Weg dahin läuft über die gemeinsame Kasse und ist nur mittelbar zu zeigen. Ob die Maßnahmen schon in früheren Plänen standen, lässt sich erst mit den Vorjahres-PDFs prüfen.
+Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im Investitionsprogramm 2026–2030 sind davon 32,9 Mio. EUR für 12 Maßnahmen eingeplant, 23,8 Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Plan belegt einen Teil von Christians These: Mindestens 3 Maßnahmen haben vor 2026 begonnen, bei 2 davon decken die Bundesmittel auch vorher veranschlagte Kosten von zusammen 1,4 Mio. EUR [R], und bei 5 Maßnahmen trägt das Sondervermögen die gesamten Kosten. Mit dem Nachtrag 2026, der die ersten Straßenbaumaßnahmen aus dem Sondervermögen brachte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR (S. 21–22, S. 110–112); einen ausdrücklichen Zusammenhang nennt der Vorbericht nicht. Dass dadurch Sozialausgaben finanziert werden, steht so in keinem Dokument; der Weg dahin läuft über die gemeinsame Kasse und ist nur mittelbar zu zeigen. Ob die Maßnahmen schon in früheren Plänen standen, lässt sich erst mit den Vorjahres-PDFs prüfen.
 
 ## 1 Was der Plan zum Sondervermögen sagt
 
@@ -56,15 +56,17 @@ Die These hat drei Teile. Der Plan 2027 allein erlaubt folgende Aussagen:
 ### 3.1 Bereits begonnene oder geplante Vorhaben im Sondervermögen – **im Plan belegt, teilweise**
 
 Fakten:
-- **SekS Leuna:** Laufzeit „gesamt 2025–2029“, Gesamtkosten 8.000,0 TEUR, beantragt aus dem Sondervermögen 8.000,0 TEUR (S. 31). In Anlage 3 fließen 2026 schon 150,0 TEUR Bundesmittel ohne Auszahlung, 2027 1.175,0 TEUR bei 825,0 TEUR Auszahlung (S. 107). Über 2026–2029 stehen 8.000,0 TEUR Bundesmittel 7.500,0 TEUR Auszahlungen gegenüber [R]; die 500,0 TEUR Differenz betreffen Ausgaben, die schon 2025 veranschlagt waren.
+- **SekS Leuna:** Laufzeit „gesamt 2025–2029“, Gesamtkosten 8.000,0 TEUR, beantragt aus dem Sondervermögen 8.000,0 TEUR (S. 31). In Anlage 3 fließen 2026 schon 150,0 TEUR Bundesmittel ohne Auszahlung, 2027 1.175,0 TEUR bei 825,0 TEUR Auszahlung (S. 107). Über 2026–2029 stehen 8.000,0 TEUR Bundesmittel 7.500,0 TEUR Auszahlungen gegenüber; da die Laufzeit 2025 beginnt, betreffen die 500,0 TEUR Differenz Ausgaben, die schon 2025 veranschlagt waren [R].
 - **Burg-Gymnasium Wettin, Kunsttrakt:** Gesamtkosten 1.200,0 TEUR, Auszahlung ab 2026 nur noch 250,0 TEUR, Bundesmittel 2026 aber 1.200,0 TEUR, „Zuschuss“ −950,0 TEUR (S. 107). Das Objekt läuft unter „Burg-Gymnasium Wettin 2015 - 2026“. 950,0 TEUR der Kosten stehen nicht mehr im Programm ab 2026, waren also vorher veranschlagt (bezahlt oder als Ermächtigung übertragen), und werden nun aus dem Sondervermögen gedeckt [R].
-- **SekS Wallwitz, Sporthalle:** Gesamtkosten 5.500,0 TEUR, alles aus dem Sondervermögen beantragt (S. 31); Anlage 3 zeigt 2026–2030 nur 5.128,0 TEUR Auszahlungen, aber 5.500,0 TEUR Bundesmittel und schon 2026 eine Verpflichtungsermächtigung von 3.000,0 TEUR (S. 107). 372,0 TEUR Bundesmittel stehen keiner Auszahlung im Programm gegenüber [R].
 - **Brücke über die Luppe (K 2177):** Laufzeit „gesamt 2023–2027“, 1.426,8 TEUR; 1.280,0 TEUR (90 %) kommen aus dem Sondervermögen (S. 34). Die übrigen 146,8 TEUR fielen vor 2026 an und blieben beim Landkreis [R].
 - **Vollfinanzierung:** Bei 5 Maßnahmen (FTZ Blösien, Neubau Kfz-Halle; FTZ Blösien, Neubau Funktionsgebäude; SekS „A. Bebel“ Leuna, Ausbau Nebengebäude; SekS „Am Petersberg“ Wallwitz, 1-Feld-Sporthalle; Burg-Gymnasium Wettin, Kunsttrakt Brandschutz) entsprechen die eingeplanten Bundesmittel den gesamten Kosten (S. 31, S. 106–107). Ein Eigenanteil des Landkreises ist dort nicht vorgesehen.
 
 Gegenbefund:
 - Die sechs Straßenmaßnahmen von 2026 (K 2064, K 2065, K 2110, K 2149, K 2150, K 2272) kamen laut Vorbericht mit dem Nachtrag 2026 als „bisher nicht veranschlagte Auszahlungen … im Bereich Straßenbau“ hinzu (S. 21), fünf davon mit Kreistagsbeschluss 917/26 (S. 110–112). Sie sind zu 54 % aus dem Sondervermögen finanziert (3.455,7 von 6.392,3 TEUR) [R], der Rest aus eigenen Mitteln. Gegenüber dem Haushalt 2026 waren sie also neu.
-- FTZ-Funktionsgebäude (ab 2027) und Hallenbeleuchtung Landsberg (2027) beginnen laut Plan erst mit dem Sondervermögen.
+- FTZ-Funktionsgebäude (ab 2027) und Hallenbeleuchtung Landsberg (2027) beginnen laut Plan erst mit dem Sondervermögen; SekS Wallwitz läuft laut Plan 2026–2029 (S. 31).
+
+Auffälligkeit:
+- **SekS Wallwitz, Sporthalle:** Laufzeit „gesamt 2026–2029“, Gesamtkosten 5.500,0 TEUR, alles aus dem Sondervermögen beantragt (S. 31). Anlage 3 zeigt 2026–2030 nur 5.128,0 TEUR Auszahlungen, 2029 0,0 TEUR, aber 5.500,0 TEUR Bundesmittel (S. 107). 372,0 TEUR Bundesmittel stehen keiner Auszahlung im Programm gegenüber [R]. Vor 2026 kann der Betrag nach der Laufzeit nicht veranschlagt sein; die Ursache ist offen (Frage an die Verwaltung).
 
 Offen: Ob die Maßnahmen in früheren Haushalten oder Finanzplanungen mit Eigenmitteln oder Krediten vorgesehen waren, zeigt nur der Abgleich mit den Plänen 2024–2026. Das Modell dafür steht bereit (Abschnitt 6).
 
@@ -72,7 +74,7 @@ Offen: Ob die Maßnahmen in früheren Haushalten oder Finanzplanungen mit Eigenm
 
 Fakten:
 - Mit dem Nachtrag 2026 wurden die Bauinvestitionen (Budget 99-4) um 10.905,3 TEUR entlastet, die Kreditaufnahme um 9.622,0 TEUR und die Verpflichtungsermächtigungen um 9.125,3 TEUR gesenkt (S. 22), obwohl gleichzeitig neue Straßenbaumaßnahmen dazukamen (S. 21). 2026 ist nach dem Nachtrag kein Kommunalkredit mehr eingeplant (`HH2027_ANL3` S. 14).
-- Ein Teil der Bundesmittel deckt Ausgaben, die vor 2026 mit eigenen Mitteln veranschlagt waren (Leuna, Wettin, Wallwitz, zusammen 1.822,0 TEUR [R]). Dieses Geld fließt in die Kasse zurück bzw. bleibt dort.
+- Ein Teil der Bundesmittel deckt Ausgaben, die vor 2026 mit eigenen Mitteln veranschlagt waren (Leuna, Wettin, zusammen 1.450,0 TEUR [R]). Dieses Geld fließt in die Kasse zurück bzw. bleibt dort.
 - Trotzdem bleibt ein eigener Finanzierungsbedarf von 20,5 Mio. EUR 2027 und 23,4 Mio. EUR 2028 und 2029, der überwiegend über Kredite gedeckt wird (`HH2027_ANL3` S. 14). Die Kreditschulden steigen bis 2030 um 27,2 Mio. EUR (S. 94, V1).
 
 [KI] Das Sondervermögen entlastet den Kreis vor allem bei den Krediten und der Kasse. Den Fehlbetrag im Ergebnishaushalt (35,0 Mio. EUR 2027) deckt es nicht: Investitionszuweisungen gehen in Sonderposten und werden über die Nutzungsdauer aufgelöst, sie verbessern das Jahresergebnis nur in Höhe der Abschreibung der geförderten Anlagen.
@@ -92,7 +94,7 @@ Fakten:
 
 | Teil der These | Stand | Belege |
 |---|---|---|
-| Früher begonnene Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, Wallwitz, Luppe); Straßenbau 2026 war neu | S. 21, 31, 34, 107 |
+| Früher begonnene Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, Luppe); Straßenbau 2026 war neu; Wallwitz: 372,0 TEUR ungeklärt | S. 21, 31, 34, 107 |
 | Eigenmittel werden frei, Haushalt wird entlastet | belegt für Kredite und Kasse; nicht für den Ergebnishaushalt | S. 22, 107, `HH2027_ANL3` S. 14 |
 | Mehr Sozialausgaben zu Lasten eigener Investitionen über Bundesschulden | nicht direkt belegt; über die gemeinsame Kasse mittelbar plausibel | S. 120–122, 769, `HH2027_ANL3` S. 20 |
 | Vorjahresplanung der Maßnahmen | offen bis zur Freigabe der Vorjahres-PDFs (E-007) | – |

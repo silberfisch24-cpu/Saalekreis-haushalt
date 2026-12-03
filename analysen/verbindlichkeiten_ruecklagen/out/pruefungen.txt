@@ -1,4 +1,4 @@
-T10 Prüfungen – DB 3b12841cb4be – 79/79 OK
+T10 Prüfungen – DB 3b12841cb4be – 81/81 OK
 
 OK   Textbeleg rl_92_stand25 (HH2027_T1 S. 92) – Stand 31.12.2025: 36.485,6 TEUR
 OK   Textbeleg rl_92_zuf (HH2027_T1 S. 92) – Zuführung Ergebnis 2025: 26.950,2 TEUR
@@ -79,3 +79,5 @@ OK   SV Tiefbau je Jahr = Summenzeile 234600 (S. 112)
 OK   SV 2026–2030 aus Anlage 3 ≈ 32,8 Mio. EUR „verplant“ (S. 94), Abweichung < 0,1 Mio. EUR – 32,9
 OK   Durchschnitt Investitionsauszahlungen 2025–2030 = 24.884,7 TEUR (S. 93) – 24.884,7
 OK   Transferaufwendungen 2026 = 198,1 und 2030 = 216,5 Mio. EUR (S. 120)
+OK   Vor 2026 veranschlagte Kosten aus SV gedeckt (Leuna + Wettin) = 1.450,0 TEUR
+OK   Wallwitz: SV über Auszahlungen 2026–2030 = 372,0 TEUR, Auszahlung 2029 = 0

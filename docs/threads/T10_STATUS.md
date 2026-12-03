@@ -17,7 +17,7 @@ Vorjahresvergleich nur als Modell (E-007). Rechtsfragen mit R. Zahlen vor Merge 
   Stände), Sonderrücklage mit Gegenbuchung S. 769, Finanzmittelbestand, Faktencheck, Fragen an die Verwaltung
 - `V2_SONDERVERMOEGEN.md` – 13 Maßnahmen mit Sondervermögen (Anlage 3), Prüfung der These in drei Teilen, Faktencheck,
   Vorjahresmodell
-- `out/sv_massnahmen.csv`, `out/vorjahresvergleich_modell.csv` (leer, E-007), `out/pruefungen.txt` (79/79 OK, davon
+- `out/sv_massnahmen.csv`, `out/vorjahresvergleich_modell.csv` (leer, E-007), `out/pruefungen.txt` (81/81 OK, davon
   Textbelege wörtlich gegen Seitentext), `out/t10_atlas.json`
 - T10 in `00_THREAD_PROTOKOLL.md` eingetragen
 
@@ -28,8 +28,10 @@ Vorjahresvergleich nur als Modell (E-007). Rechtsfragen mit R. Zahlen vor Merge 
   (`HH2027_ANL3` S. 14); 10.230,0 TEUR ohne Erläuterung (2027/2028/2030 nur 0,2–0,3 Mio. EUR Differenz).
 - BEF-T10-03 `HH2027_ANL3` S. 14: „erwirtschaftete Abschreibung über die Tilgung hinaus“ 2026 3.303,9 TEUR bei Fehlbetrag
   2026 von 38.112,3 TEUR (S. 120).
-- BEF-T10-04 Sondervermögen: Bei Leuna (+500,0), Wallwitz (+372,0) und Wettin Kunsttrakt (+950,0 TEUR) übersteigen die
-  Bundesmittel 2026–2030 die Auszahlungen im selben Zeitraum (S. 107); fünf Maßnahmen zu 100 % aus dem Sondervermögen.
+- BEF-T10-04 Sondervermögen: Bei Leuna (+500,0) und Wettin Kunsttrakt (+950,0 TEUR) decken die Bundesmittel auch vor 2026
+  veranschlagte Kosten (S. 31, 107); fünf Maßnahmen zu 100 % aus dem Sondervermögen.
+- BEF-T10-05 SekS Wallwitz: Laufzeit 2026–2029 (S. 31), aber 372,0 TEUR Bundesmittel über den Auszahlungen 2026–2030
+  (S. 107), Auszahlung 2029 = 0,0; Ursache offen (Korrektur nach Prüfung P).
 - Bestätigt (zu P-24): ordentliche Rücklage S. 92 19.666,1 TEUR gegen S. 769 24.600,0 TEUR, Differenz 4.933,9 TEUR.
 - Hinweis: S. 35 Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle S. 35 und S. 122 −85.128,6 TEUR.
 

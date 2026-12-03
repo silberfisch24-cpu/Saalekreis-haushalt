@@ -456,8 +456,13 @@ def bericht_v2(d, sha, sv, v1):
            round(d.e(13, 2026) / 1e5) == 1981 and round(d.e(13, 2030) / 1e5) == 2165)
     rest = 56.7e6 - sv_sum
     vor26 = [m for m in sv if m["beginn"] in ("2023", "2025", "vor 2026")]
-    ueber = [m for m in sv if sum(m["sv"].values()) - sum(m["ausz"].values()) > 1]
+    ueber = [m for m in sv if m in vor26 and sum(m["sv"].values()) - sum(m["ausz"].values()) > 1]
     ueber_sum = sum(sum(m["sv"].values()) - sum(m["ausz"].values()) for m in ueber)
+    ww = next(m for m in sv if m["massnahme"] == "01.0540")
+    ww_diff = sum(ww["sv"].values()) - sum(ww["ausz"].values())
+    pruefe("Vor 2026 veranschlagte Kosten aus SV gedeckt (Leuna + Wettin) = 1.450,0 TEUR", round(ueber_sum) == 1450000)
+    pruefe("Wallwitz: SV über Auszahlungen 2026–2030 = 372,0 TEUR, Auszahlung 2029 = 0", round(ww_diff) == 372000
+           and ww["ausz"][2029] == 0)
     voll = [m for m in sv if m["gesamt_teur"] and abs(sum(m["sv"].values()) / 1e3 - m["gesamt_teur"]) < 0.05]
     tb26 = [m for m in sv if m["produkt"] == "54211" and m["massnahme"].startswith("02.")]
     tb26_a = sum(sum(m["ausz"].values()) for m in tb26)
@@ -474,8 +479,8 @@ def bericht_v2(d, sha, sv, v1):
     L.append(f"Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im "
              f"Investitionsprogramm 2026–2030 sind davon {mio(sv_sum)} Mio. EUR für {sum(1 for m in sv if bund(m))} Maßnahmen eingeplant, "
              f"{mio(rest)} Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Plan belegt einen Teil von "
-             f"Christians These: Mindestens {len(vor26)} Maßnahmen haben vor 2026 begonnen, bei {len(ueber)} Maßnahmen "
-             f"übersteigen die Bundesmittel die Auszahlungen ab 2026 um zusammen {mio(ueber_sum)} Mio. EUR, und bei "
+             f"Christians These: Mindestens {len(vor26)} Maßnahmen haben vor 2026 begonnen, bei {len(ueber)} davon decken "
+             f"die Bundesmittel auch vorher veranschlagte Kosten von zusammen {mio(ueber_sum)} Mio. EUR [R], und bei "
              f"{len(voll)} Maßnahmen trägt das Sondervermögen die gesamten Kosten. Mit dem Nachtrag 2026, der die ersten "
              "Straßenbaumaßnahmen aus dem Sondervermögen brachte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR "
              "(S. 21–22, S. 110–112); einen ausdrücklichen Zusammenhang nennt der Vorbericht nicht. Dass dadurch "
@@ -530,17 +535,13 @@ def bericht_v2(d, sha, sv, v1):
     L.append("- **SekS Leuna:** Laufzeit „gesamt 2025–2029“, Gesamtkosten 8.000,0 TEUR, beantragt aus dem "
              "Sondervermögen 8.000,0 TEUR (S. 31). In Anlage 3 fließen 2026 schon 150,0 TEUR Bundesmittel ohne "
              "Auszahlung, 2027 1.175,0 TEUR bei 825,0 TEUR Auszahlung (S. 107). Über 2026–2029 stehen 8.000,0 TEUR "
-             "Bundesmittel 7.500,0 TEUR Auszahlungen gegenüber [R]; die 500,0 TEUR Differenz betreffen Ausgaben, die "
-             "schon 2025 veranschlagt waren.")
+             "Bundesmittel 7.500,0 TEUR Auszahlungen gegenüber; da die Laufzeit 2025 beginnt, betreffen die 500,0 TEUR Differenz "
+             "Ausgaben, die schon 2025 veranschlagt waren [R].")
     L.append("- **Burg-Gymnasium Wettin, Kunsttrakt:** Gesamtkosten 1.200,0 TEUR, Auszahlung ab 2026 nur noch "
              "250,0 TEUR, Bundesmittel 2026 aber 1.200,0 TEUR, „Zuschuss“ −950,0 TEUR (S. 107). Das Objekt läuft unter "
              "„Burg-Gymnasium Wettin 2015 - 2026“. 950,0 TEUR der Kosten stehen nicht mehr im Programm ab 2026, waren "
              "also vorher veranschlagt (bezahlt oder als Ermächtigung übertragen), und werden nun aus dem "
              "Sondervermögen gedeckt [R].")
-    L.append("- **SekS Wallwitz, Sporthalle:** Gesamtkosten 5.500,0 TEUR, alles aus dem Sondervermögen beantragt (S. 31); "
-             "Anlage 3 zeigt 2026–2030 nur 5.128,0 TEUR Auszahlungen, aber 5.500,0 TEUR Bundesmittel und schon 2026 eine "
-             "Verpflichtungsermächtigung von 3.000,0 TEUR (S. 107). 372,0 TEUR Bundesmittel stehen keiner Auszahlung "
-             "im Programm gegenüber [R].")
     L.append("- **Brücke über die Luppe (K 2177):** Laufzeit „gesamt 2023–2027“, 1.426,8 TEUR; 1.280,0 TEUR (90 %) "
              "kommen aus dem Sondervermögen (S. 34). Die übrigen 146,8 TEUR fielen vor 2026 an und blieben beim Landkreis [R].")
     L.append(f"- **Vollfinanzierung:** Bei {len(voll)} Maßnahmen ({'; '.join(m['name'] for m in voll)}) "
@@ -553,7 +554,13 @@ def bericht_v2(d, sha, sv, v1):
              f"{fz(100 * tb26_s / tb26_a, 0)} % aus dem Sondervermögen finanziert ({teur(tb26_s)} von {teur(tb26_a)} "
              "TEUR) [R], der Rest aus eigenen Mitteln. Gegenüber dem Haushalt 2026 waren sie also neu.")
     L.append("- FTZ-Funktionsgebäude (ab 2027) und Hallenbeleuchtung Landsberg (2027) beginnen laut Plan erst mit "
-             "dem Sondervermögen.")
+             "dem Sondervermögen; SekS Wallwitz läuft laut Plan 2026–2029 (S. 31).")
+    L.append("\nAuffälligkeit:")
+    L.append(f"- **SekS Wallwitz, Sporthalle:** Laufzeit „gesamt 2026–2029“, Gesamtkosten 5.500,0 TEUR, alles aus dem "
+             f"Sondervermögen beantragt (S. 31). Anlage 3 zeigt 2026–2030 nur {teur(sum(ww['ausz'].values()))} TEUR "
+             f"Auszahlungen, 2029 0,0 TEUR, aber 5.500,0 TEUR Bundesmittel (S. 107). {teur(ww_diff)} TEUR Bundesmittel "
+             "stehen keiner Auszahlung im Programm gegenüber [R]. Vor 2026 kann der Betrag nach der Laufzeit nicht "
+             "veranschlagt sein; die Ursache ist offen (Frage an die Verwaltung).")
     L.append("\nOffen: Ob die Maßnahmen in früheren Haushalten oder Finanzplanungen mit Eigenmitteln oder Krediten "
              "vorgesehen waren, zeigt nur der Abgleich mit den Plänen 2024–2026. Das Modell dafür steht bereit (Abschnitt 6).\n")
 
@@ -564,7 +571,7 @@ def bericht_v2(d, sha, sv, v1):
              "obwohl gleichzeitig neue Straßenbaumaßnahmen dazukamen (S. 21). 2026 ist nach dem Nachtrag kein "
              "Kommunalkredit mehr eingeplant (`HH2027_ANL3` S. 14).")
     L.append("- Ein Teil der Bundesmittel deckt Ausgaben, die vor 2026 mit eigenen Mitteln veranschlagt waren "
-             f"(Leuna, Wettin, Wallwitz, zusammen {teur(ueber_sum)} TEUR [R]). Dieses Geld fließt in die "
+             f"(Leuna, Wettin, zusammen {teur(ueber_sum)} TEUR [R]). Dieses Geld fließt in die "
              "Kasse zurück bzw. bleibt dort.")
     L.append("- Trotzdem bleibt ein eigener Finanzierungsbedarf von 20,5 Mio. EUR 2027 und 23,4 Mio. EUR 2028 und 2029, "
              "der überwiegend über Kredite gedeckt wird (`HH2027_ANL3` S. 14). Die Kreditschulden steigen bis 2030 um "
@@ -596,8 +603,8 @@ def bericht_v2(d, sha, sv, v1):
 
     L.append("### 3.4 Ergebnis\n")
     L.append("| Teil der These | Stand | Belege |\n|---|---|---|")
-    L.append("| Früher begonnene Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, Wallwitz, "
-             "Luppe); Straßenbau 2026 war neu | S. 21, 31, 34, 107 |")
+    L.append("| Früher begonnene Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, "
+             "Luppe); Straßenbau 2026 war neu; Wallwitz: 372,0 TEUR ungeklärt | S. 21, 31, 34, 107 |")
     L.append("| Eigenmittel werden frei, Haushalt wird entlastet | belegt für Kredite und Kasse; nicht für den "
              "Ergebnishaushalt | S. 22, 107, `HH2027_ANL3` S. 14 |")
     L.append("| Mehr Sozialausgaben zu Lasten eigener Investitionen über Bundesschulden | nicht direkt belegt; "

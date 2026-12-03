@@ -324,9 +324,26 @@ Gemeinden; ihre Herkunft steht nicht im Plan. Die Zuordnung (mit Beleg je Objekt
 mit der Steuerkraft einzelner Gemeinden (Leuna 2026 13,7 Mio. EUR, 2027 30,6 Mio. EUR; HH2027_ANL3 S. 3); ein Vergleich
 über mehrere Jahre ist deshalb aussagekräftiger als ein Jahr.
 
-**Mehrere Jahre:** Das Skript [`../verteilung/erzeuge_verteilung.py`](../verteilung/erzeuge_verteilung.py) rechnet jedes
-Planjahr, für das Einwohner und Kreisumlage in `gemeinde_grunddaten.csv` stehen und die DB Planwerte hat. Die Vorjahre
-werden ergänzt, sobald Christian die Vorjahres-PDFs freigibt (E-007).
+**Mehrere Jahre (2025–2030, alle Zahlungen an Gemeinden):** Über die Jahre 2025 bis 2030 zusammen entfallen auf den
+Standort Querfurt 23,5 Mio. EUR an freiwilligen Leistungen, Mischnutzung und Investitions-Eigenanteil, das sind
+397 EUR je Einwohner und Jahr; im Durchschnitt aller Gemeinden sind es 51 EUR (HH2027_T1 S. 7) [R]. Die Jahre
+schwanken deutlich: Querfurt liegt 2026 bei 4,4 Mio. EUR (Flachdach Mehrzweckhalle 570 TEUR, S. 101) und 2030 bei
+4,6 Mio. EUR (Fürstenhaus der Burg 1,2 Mio. EUR, S. 98), Wettin-Löbejün 2027 bei 1,1 Mio. EUR (2. Rettungsweg Sporthalle
+360 TEUR, S. 102) [R]. Die größten Zahlungen an Gemeinden sind Pflichtzahlungen ohne Aufteilung im Plan: 2027 gehen
+40,2 Mio. EUR laufende Zuweisungen an Gemeinden, davon 39,3 Mio. EUR für Kindertagesstätten (Produkt 36111, Konto 531207,
+S. 630), dazu 9,4 Mio. EUR Erstattungen, davon 5,6 Mio. EUR Einnahmeausfall Geschwisterregelung KiFöG (Konto 545204,
+S. 630), und 1,0 Mio. EUR Investitionszuweisungen (Kita 510 TEUR, ÖPNV 500 TEUR; S. 618, 630) [R]. Für die Kitas erhält
+der Landkreis selbst 2027 43,1 Mio. EUR Zuweisungen vom Land (Konto 414107, S. 629); die Zahlungen an die Gemeinden sind
+also überwiegend durchgeleitete Landesmittel. Für die Straßenbahn Linie 5 beträgt die Zahlung 2027 insgesamt 3,4 Mio. EUR,
+davon Landkreisanteil 2,9 Mio. EUR und 0,5 Mio. EUR Landesmittel nach § 8 ÖPNVG (S. 71). Der Plan nennt nur „das Gebiet
+des Saalekreises“ (S. 70), die Aufteilung auf Streckengemeinden bleibt offen. Erstattungen von Gemeinden für die
+Sporthallen (Konto 448200 in 42411, 42414, 42416) stecken schon netto im Zuschussbedarf der Mischnutzung und werden nicht
+zusätzlich gegengerechnet. Auffällig [Muster]: 22 Jahreswerte weichen um mehr als
+50 % und 100 TEUR vom Median ihrer Reihe ab, am stärksten die Kita-Investitionszuweisungen 2025 (2,8 Mio. EUR, Median
+964 TEUR). Alle Tabellen: [`../verteilung/TRANSFERS_TABELLEN.md`](../verteilung/TRANSFERS_TABELLEN.md), Einzelposten mit
+Seite in `gemeinde_transfer.csv`. Bis Christian die Vorjahres-PDFs freigibt, stammen alle Jahre aus dem HH 2027
+(Ergebnis 2025, Ansatz 2026 und 2027, Finanzplanung 2028–2030, E-007); ältere Pläne nimmt das Skript
+`erzeuge_transfers.py` ohne Codeänderung auf.
 
 | Gemeinde | Einwohner | Anteil Kreisumlage | Freiwillige Leistungen am Standort | je Einwohner [R] | Mischnutzung | Investitionen Eigenanteil |
 |---|---:|---:|---:|---:|---:|---:|

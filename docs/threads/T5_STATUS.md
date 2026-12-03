@@ -54,3 +54,14 @@
 ## Anfragen an andere Threads
 - **T2:** Tabelle `aufgabenart` um `spielraum`, `querschnitt`, `sicherheit` erweitern und `data/aufgabenart.csv` importieren;
   Feld Gemeinde/Ort (E-010) – T5 nutzt es, sobald vorhanden (Übergang: `analysen/aufgabenart/orte_produkte.csv`).
+
+## Mehrjahresauswertung Zahlungen an Gemeinden (03.12.2026, Auftrag Christian über Koordinator)
+- Neues Skript `analysen/aufgabenart/verteilung/erzeuge_transfers.py` → `gemeinde_transfer.csv` (lange Tabelle, Format mit
+  T2 abgestimmt: zeitreihe, zaehlt_in_summe, in_summe_freiwillig, seite ganzzahlig), `gemeinde_jahr.csv`,
+  `gemeinde_ausreisser.csv` (Regel > 50 % und > 100 TEUR vom Median, [Muster]), `TRANSFERS_TABELLEN.md`.
+- Umfang: freiwillige Leistungen am Standort, Mischnutzung, Investitions-Eigenanteil, Zuweisungen/Erstattungen an und von
+  Gemeinden (5312…, 5452…, 4142…, 4482…), Investitionszuweisungen mit genannter Gemeinde (Anl. 3), Sondereffekt Linie 5.
+  Kreisumlage nur in `gemeinde_jahr.csv`.
+- E-007: nur Planjahr 2027 befüllt (Ergebnis 2025 bis Finanzplanung 2030). Ältere Pläne laufen ohne Codeänderung, sobald
+  Christian die PDFs freigibt und T2 sie einliest; dann `gemeinde_grunddaten.csv` je Planjahr ergänzen (Einwohner, Kreisumlage).
+- Offen: Aufteilung der Kita-Zuweisungen (39,3 Mio. EUR, S. 630) und der Linie 5 auf Gemeinden steht nicht im Plan.

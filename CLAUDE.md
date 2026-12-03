@@ -14,7 +14,8 @@ Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUEL
 - Nur in den Pfaden des eigenen Threads schreiben; Befunde an T0 über die eigene STATUS-Datei.
 - Am Session-Ende: eigene `docs/threads/Tx_STATUS.md` aktualisieren, committen.
 - Ratsinfo (`ratsinfo.saalekreis.de`) nur einzeln und gezielt abrufen, keine ID-Scans.
-- Rollen: Koordinator (Master) vergibt Aufträge und merged; ausführende Threads liefern auf eigenem Branch per PR (E-006).
+- Rollen: Koordinator (Master) vergibt Aufträge; ausführende Threads liefern auf eigenem Branch per PR (E-006).
+  Der Koordinator gibt PRs frei; Fragen, Karten und PRs aus dem Konzept-Thread K gibt nur Christian frei.
 - Aktueller Umfang (E-007): Datenaufnahme nur HH 2027; Vorjahre nur Modell vorbereiten, bis Christian die PDFs freigibt.
 
 ## Konventionen

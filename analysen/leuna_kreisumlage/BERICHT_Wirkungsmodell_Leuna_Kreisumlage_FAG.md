@@ -56,7 +56,8 @@ so auch der Vorbericht: Grundlage 2027 ist die Kassenstatistik 2025, HH2027_T1 S
 | Finanzausgleichsumlage (FAU) | Übersteigt die Steuerkraftmesszahl die Bedarfsmesszahl um mehr als 10 v. H., werden 25 v. H. des Unterschiedsbetrags erhoben; festgesetzt als **negative Schlüsselzuweisung**, fließt in die Teilschlüsselmasse der kreisangehörigen Gemeinden. | § 12 Abs. 4 Satz 1 Nr. 1, Satz 2 FAG [N] (Q2, S. 7) |
 | Schlüsselzuweisung Landkreis | Bleibt die Umlagekraftmesszahl hinter der Bedarfsmesszahl zurück, werden 90 v. H. der Lücke ausgeglichen. | § 12 Abs. 3 FAG [N] (Q2, S. 7) |
 | Umlagekraftmesszahl | 40 v. H. der Steuerkraftmesszahlen und der Schlüsselzuweisungen der kreisangehörigen Gemeinden. | § 15 FAG [N] (Q2, S. 10) |
-| Kreisumlage | Vomhundertsätze der Umlagegrundlagen: Schlüsselzuweisungen des vergangenen Jahres und Steuerkraftzahlen; negative Grundlage führt zu einem Erstattungsanspruch der Gemeinde. | § 19 Abs. 1–2 FAG [N] (Q2, S. 11); § 99 Abs. 3 KVG LSA (06_RECHTSGRUNDLAGEN A.2) |
+| Kreisumlage | Vomhundertsätze der Umlagegrundlagen: Schlüsselzuweisungen des vergangenen Jahres und Steuerkraftzahlen; negative Grundlage führt zu einem Erstattungsanspruch der Gemeinde. Erhoben, soweit die sonstigen Erträge des Kreises nicht ausreichen; Sätze für jedes Jahr in der Haushaltssatzung. | § 19 Abs. 1–2 FAG [N] (Q2, S. 11); § 99 Abs. 3 Satz 1–2 KVG LSA [N] (Q5) |
+| Abwägung und Mindestausstattung (neu) | Vor der Festsetzung ermittelt der Kreis den Finanzbedarf der Gemeinden und wägt ihn **gleichrangig** mit dem eigenen ab. Er stellt sicher, dass die finanzielle Mindestausstattung gewahrt ist. Das gilt als gewahrt, wenn in **neun Jahren** (das Festsetzungsjahr und die acht Jahre davor) (1) höchstens ein Viertel der Gemeinden „durch die Festsetzung der Umlagesätze“ weniger als drei ausgeglichene Salden aus laufender Verwaltungstätigkeit hat und (2) keine Gemeinde ausschließlich unausgeglichene Salden hat. Auswertung in Abschnitt 6a. | § 99 Abs. 3 Satz 3–6 KVG LSA i. d. F. G v. 17.12.2025 (GVBl. LSA S. 834) [N] (Q5) |
 | Hebesätze Saalekreis 2027 | 45 v. H. SKZ Gewerbesteuer; 41 v. H. übrige Steuerkraftzahlen; 39 v. H. Schlüsselzuweisungen (unverändert seit 2011). | HH2027_T1 S. 9; HH2027_ANL3 S. 2 [F] (B01–B03) |
 | Fester Rahmen | Finanzausgleichsmasse und Teilmassen sind feste Beträge (für 2024–2026 beziffert); Grundbetrag wird so gesetzt, dass die Masse aufgebraucht wird. Für 2027 ff. nicht beschlossen. | § 2 Abs. 1 und 3, § 12 Abs. 1, § 13 Abs. 5 FAG [N]; HH2027_T1 S. 27 [F] |
 
@@ -149,7 +150,7 @@ Berechnungsgrundlage des Landesamts für den Saalekreis wäre nötig. [M, offen 
 | SKZ über die FAU Leunas und die Umlagegrundlage SZW auf die Kreisumlage | gegengerichtet | −9,75 % der SKZ | t+3 |
 | FAU über die Schlüsselmasse der Gemeinden LSA und die SZW der Saalekreis-Gemeinden auf die Kreisumlage | gleichgerichtet, klein | nicht beziffert | t+3 |
 | weniger Schlüsselzuweisung für den Kreis, höherer Grundbetrag der Landkreise | gleichgerichtet, klein | nicht beziffert | t+2 |
-| Leuna: Kreisumlage + FAU + GewSt-Umlage auf Basis Vorjahre | Liquiditätsbelastung Leuna in schwachen Jahren | indirekt (Haushaltslage Leuna, Abwägung § 99 Abs. 3 KVG) | t+2 / t+3 |
+| Leuna: Kreisumlage + FAU + GewSt-Umlage auf Basis Vorjahre | Liquiditätsbelastung Leuna in schwachen Jahren | indirekt (Haushaltslage Leuna, Mindestausstattung nach § 99 Abs. 3 Satz 4–6 KVG LSA, Abschnitt 6a) | t+2 / t+3 |
 
 **Bewertung [B]:** Für den Kreishaushalt ist Leunas Gewerbesteuer weniger eine Einnahmequelle als ein **Schwankungsrisiko
 mit zwei Jahren Vorwarnzeit**. Der Vorteil: Die Kreisumlage für t+2 ist zum Planungszeitpunkt durch das Ist-Aufkommen t
@@ -160,6 +161,55 @@ selbst plant die Folgejahre nach der Finanzplanung Leunas (HH2027_T1 S. 93; Krei
 Gemeinden nicht kompensiert werden“ können (HH2027_ANL3 S. 19). Für Leuna wirkt der Mechanismus umgekehrt: hohe
 Transferlasten in den Jahren, in denen die Steuer schon wieder gesunken ist (Leuna-Schreiben, ANH3_1 S. 32; Defizit Plan
 2026 25,5 Mio. EUR, B40).
+
+## 6a. Mindestausstattung nach § 99 Abs. 3 KVG LSA: Prüfung in der Abwägung und der Fall Leuna
+
+**Was Anl. 3 tut [F]:** Die Abwägung gibt beide Kriterien der neuen Fassung sinngemäß wieder (HH2027_ANL3 S. 2) und stellt
+fest: „Das Gebot der finanziellen Mindestausstattung wird gewahrt. Gemäß der Übersicht im Anhang 2 hat keine der
+kreisangehörigen Gemeinden in dem Neunjahreszeitraum von 2019-2027 weniger als drei ausgeglichene Salden.“ (S. 15,
+Abschnitt 3.2.1). Grundlage ist Anh. 2 (HH2027_ANL3_ANH2 S. 1): Salden aus laufender Verwaltungstätigkeit je Gemeinde,
+Ist 2019–2025 und Plan 2026–2027. Das sind genau die neun Jahre nach § 99 Abs. 3 Satz 6 (Festsetzungsjahr 2027 und die acht
+Jahre davor). Den Finanzbedarf der Gemeinden hat der Kreis über eine Abfrage vom 29.07.2026 erhoben (S. 2; Antworten in
+Anh. 3) und in Abschnitt 3.2 dargestellt.
+
+**Nachzählung T7 [F berechnet]:** Gezählt ist ein Saldo ≥ 0 als „ausgeglichen“ (Werte aus `gemeinde_wert`, Anh. 2).
+
+| ausgeglichene Salden 2019–2027 | Gemeinden |
+|---|---|
+| 3 | Farnstädt, Teutschenthal |
+| 4 | **Leuna**, Mücheln, Schraplau, Steigra |
+| 5 | Barnstädt, Braunsbedra, Obhausen, Petersberg, Querfurt |
+| 6 | Bad Lauchstädt, Landsberg, Salzatal, Schkopau, Wettin-Löbejün |
+| 7–8 | Bad Dürrenberg, Merseburg, Nemsdorf-Göhrendorf (7), Kabelsketal (8) |
+
+Keine Gemeinde liegt unter drei, keine hat ausschließlich unausgeglichene Salden. Die Aussage auf S. 15 ist mit Anh. 2
+**nachvollziehbar**. Zwei Gemeinden (Farnstädt, Teutschenthal) liegen genau auf der Grenze. 17 von 20 Gemeinden planen für
+2027 einen negativen Saldo; nur Bad Lauchstädt, Kabelsketal und Nemsdorf-Göhrendorf planen ≥ 0.
+
+**Leuna [F]:** Ausgeglichen sind 2020 (12.578,9), 2022 (19.081,5), 2023 (176.308,1) und 2024 (25.331,4 TEUR). Unausgeglichen
+sind 2019 (−8.502,1), 2021 (−9.778,9), 2025 (−61.510,4, Ist vorläufig), 2026 (−21.651,5, Plan) und 2027 (−37.847,9 TEUR,
+Plan) (HH2027_ANL3_ANH2 S. 1). Das sind **4 von 9** Salden. Bleiben alle späteren Salden negativ, sind es im Fenster 2028
+(2020–2028) weiter 4 und in den Fenstern 2029 und 2030 noch 3. Unter drei fiele Leuna erst im Fenster 2031 (2023–2031). Leuna selbst plant 2028 einen
+ausgeglichenen Haushalt (Leuna-Schreiben, ANH3_1 S. 32), Saldo-Werte dafür liegen nicht vor. [F/M]
+
+**Einstufung T7 (keine rechtliche Feststellung) [M]:**
+- *Was „ausgeglichen“ heißt, regelt § 99 Abs. 3 nicht selbst.* T7 zählt Saldo ≥ 0. Nach § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA
+  gilt der Finanzhaushalt erst als ausgeglichen, wenn der Saldo die planmäßige Tilgung deckt. Diese Vorschrift tritt aber
+  erst am 01.01.2028 in Kraft (Fußnote, R-Q14). Mit Tilgungsmaßstab könnten einzelne Gemeinden weniger ausgeglichene
+  Salden haben. Tilgungsbeträge je Gemeinde und Jahr liegen in Anl. 3 nicht vor; Anh. 1 nennt nur „Erwirtschaftung Tilgung
+  ja/nein“.
+- *„durch die Festsetzung der Umlagesätze“:* Das Gesetz knüpft an Salden an, die durch die Umlage entstehen. Anl. 3 prüft
+  die Salden insgesamt und weist keinen Ursachenanteil der Kreisumlage aus. Für Leuna ist der Zusammenhang nach Abschnitt 4
+  und 5 eng: Die negativen Salden 2025–2027 fallen in die Jahre, in denen Kreisumlage und Finanzausgleichsumlage auf der
+  Steuerkraft von 2023 bzw. 2024 beruhen (Leuna-Schreiben, ANH3_1 S. 32: Defizite durch „hohe[] Transferaufwendungen für
+  Kreisumlage, Finanzkraftumlage und Gewerbesteuerumlage“). Die Rücklage von 160,0 Mio. EUR und der Finanzmittelbestand
+  von 130,7 Mio. EUR (B38, B39) tragen das derzeit.
+- *Planwerte 2026/2027:* Die Gemeinden haben ihre Planungen in der Regel mit den bisherigen Umlagesätzen aufgestellt. Für
+  2027 zählt damit die Planung bei unveränderten Sätzen, die der Kreis auch vorschlägt (S. 21). Bei höheren Sätzen müssten
+  die Plansalden 2027 neu berechnet werden.
+- *Bewertung [B]:* Kriterium 1 ist rechnerisch mit Abstand erfüllt (0 von 20 Gemeinden unter drei; zulässig wären fünf).
+  Der Puffer ist gleichwohl klein, weil fast alle Gemeinden ab 2026 negativ planen und mit jedem Jahr positive Ist-Jahre aus
+  dem Fenster fallen.
 
 ## Faktencheck
 
@@ -201,6 +251,7 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 | BEF-T7-02 | Anl. 3 S. 7: „34.725,9 Mio. EUR“ – gemeint TEUR (vgl. S. 6). Anl. 3 S. 9: „geplant waren 109,9 TEUR“ – gemeint Mio. EUR (Ansatz 2026 109.887.400 EUR, DB). | Befund (Druckfehler) |
 | BEF-T7-03 | Anh. 1 (Dateiname „…Hebesaetze-KU“) hat 7 Seiten; S. 5–7 sind leer (nur Seitenzahl). Eine Hebesatz-/Kreisumlage-Tabelle je Gemeinde ist im Dokument nicht enthalten. | Befund |
 | BEF-T7-04 | Anl. 3 S. 1 zitiert das FAG „vom 28.03.2024“, R-Q02 die Bekanntmachung vom 20.03.2024. | Befund (klein) |
+| BEF-T7-05 | Anh. 2, Bad Lauchstädt Ist 2025: gedruckt „1.530.4“ (Punkt statt Komma). In der DB als 1.530,4 TEUR übernommen; Vorzeichen und Zählung in Abschnitt 6a hängen nicht davon ab. | Befund (Druckfehler) |
 | HINW-T7-01 | Werte aus dem Leuna-Schreiben (Anh. 3, Scan) wurden **visuell gelesen** (keine Textebene); vor Übernahme in Faktentabellen durch P gegenprüfen. Leuna-Kreisumlage nach eigener Buchung (2025: 85,9 Mio., vorl., ggf. inkl. Rückstellungen) ist nicht identisch mit der Festsetzung des Kreises. | Hinweis |
 
 ## 8. Quellen
@@ -211,6 +262,8 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   Seitenangaben „Seite x von 15“, abgerufen 03.12.2026.
 - Q3 BV 062/2026 mit Anlagen: dokument_id `HH2027_T1`, `HH2027_ANL3`, `HH2027_ANL3_ANH1`, `HH2027_ANL3_ANH2`, `HH2027_ANL3_ANH3_1`
   (Seite = PDF-Seite).
+- Q5 KVG LSA, zuletzt geändert durch Art. 1 G v. 17.12.2025 (GVBl. LSA S. 834), § 99 Abs. 3 und § 98 Abs. 3 mit Fußnote, = R-Q14,
+  Wortlaut in `docs/recht/WORTLAUT_AUSZUEGE.md` (Thread R, PR #58; nichtamtliche konsolidierte Fassung).
 - Q4 (nur Hinweis, keine Datenbasis) Börse Express, „Gewerbesteuer-Krise: Kommunen verlieren Millionen …“,
   `boerse-express.com/news/articles/gewerbesteuer-krise-kommunen-verlieren-millionen-koenigswinter-erhoeht-saetze-915942`
   (Hebesatz Leuna von 470 auf 520 v. H. ab 01/2027; Datum der Meldung unklar).

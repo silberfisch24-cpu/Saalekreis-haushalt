@@ -1,7 +1,7 @@
 # Briefing HH 2027 – Was ist nicht eng gesetzlich vorgeschrieben?
 
-> T5 · Stand 03.12.2026 · Datenbasis: geprüfte DB (`db/haushalt.sqlite`, nach Merge PR #6), HH 2027 = Beschlussvorlage
-> BV 062/2026 zur Kreistagssitzung 09.12.2026. Alle Beträge Zuschussbedarf (−Ergebnis Zeile 25 Teilergebnisplan) in EUR,
+> T5 · Stand 03.12.2026 (abgeglichen mit `docs/06_RECHTSGRUNDLAGEN.md`, PR #14) · Datenbasis: geprüfte DB (`db/haushalt.sqlite`),
+> HH 2027 = Planstand „Vorlage“ (E-013), BV 062/2026 zur Kreistagssitzung 09.12.2026. Alle Beträge Zuschussbedarf (−Ergebnis Zeile 25 Teilergebnisplan) in EUR,
 > Beleg: `HH2027_T1`, Seite = Teilergebnisplan des Produkts. Methodik: `METHODIK.md`; vollständige Listen: `ergebnis_2027/`.
 >
 > **Fakt** = Zahl aus dem Plan · **Einstufung** = begründete Annahme T5 (Katalog mit Rechtsgrundlage) · **Bewertung** enthält
@@ -11,8 +11,8 @@
 
 | Block | Kennzeichnung | Produkte | Zuschussbedarf 2027 |
 |---|---|---:|---:|
-| A Fachaufgaben | freiwillig | 16 | 10.238.800 |
-| A Fachaufgaben | Pflicht im Ob, Umfang gestaltbar | 49 | 76.453.000 |
+| A Fachaufgaben | freiwillig | 15 | 10.132.800 |
+| A Fachaufgaben | Pflicht im Ob, Umfang gestaltbar | 50 | 76.559.000 |
 | B Interne Querschnittsdienste | Pflicht im Ob, Umfang gestaltbar (interner Dienst) | 14 | 32.651.500 |
 | **Summe gestaltbar** | | **79** | **119.343.300** |
 | C | Pflicht, kein Spielraum (aufgeführt, nicht eingerechnet) | 66 | 117.429.400 |
@@ -22,7 +22,7 @@ In Block A steckt die gesamte Schulträgerschaft (Schulen, Schulsporthallen, Sch
 Schulleistungen): 36 Produkte, 46.160.200 EUR. Zusätzlich weist Anl. 1 in Pflichtprodukten ohne Spielraum 23 freiwillige
 Einzelzuschüsse aus, zusammen 362.250 EUR (z. B. Katastrophenschutz-Zuschüsse, Abschussprämie, Denkmalpflege).
 
-## 2. Freiwillige Aufgaben (16 Produkte, 10,24 Mio. EUR)
+## 2. Freiwillige Aufgaben (15 Produkte, 10,13 Mio. EUR)
 
 | Produkt | Ort | 2026 | 2027 | Seite |
 |---|---|---:|---:|---:|
@@ -40,10 +40,11 @@ Einzelzuschüsse aus, zusammen 362.250 EUR (z. B. Katastrophenschutz-Zuschüsse,
 | 25213 Kreisbauernmuseum | offen | 392.400 | 395.900 | 508 |
 | 53611 Breitband | kreisweit | 320.900 | 370.600 | 525 |
 | 11114 Demografiebeauftragter | kreisweit | 143.800 | 146.300 | 292 |
-| 31341 Arbeitsgelegenheiten § 5 AsylbLG | kreisweit | 100.000 | 106.000 | 588 |
 | 42111 Förderung des Sports | kreisweit | 125.000 | 100.000 | 523 |
 
-Die Verwaltung stuft alle 16 Produkte selbst ebenfalls als freiwillig oder überwiegend freiwillig ein (Produktblätter).
+Die Verwaltung stuft alle 15 Produkte selbst ebenfalls als freiwillig oder überwiegend freiwillig ein (Produktblätter).
+Nicht mehr freiwillig: 31341 Arbeitsgelegenheiten § 5 AsylbLG (106.000 EUR, S. 588) – § 5 Abs. 1 Satz 2 AsylbLG ist eine
+Soll-Vorschrift, daher jetzt „Pflicht im Ob, Umfang gestaltbar“ (Verwaltung: freiwillig).
 Anl. 1 „Zuschüsse für freiwillige Aufgaben“ summiert 3.590.950 EUR (S. 96); sie umfasst nur die Zuschussanteile,
 nicht Personal und Betrieb der Einrichtungen.
 
@@ -83,3 +84,12 @@ nicht ausgewertet.
 - Mischprodukte (Sporthallen Schul-/Vereinssport, Verkehrserziehung) sind im Plan nicht kontenscharf getrennt.
 - Paragraphen-Fundstellen im Katalog teils noch allgemein (Gesetz + Regelungsgegenstand).
 - Investitionsprogramm (Anl. 3) noch nicht mit dem Finanzplan abgestimmt.
+
+## 7. Änderungen gegenüber PR #8 (Abgleich mit 06_RECHTSGRUNDLAGEN, PR #14)
+- 31341 Arbeitsgelegenheiten AsylbLG: freiwillig → Pflicht im Ob, Umfang gestaltbar. Blocksummen: freiwillig −106.000,
+  Pflicht im Ob/Umfang gestaltbar +106.000; **Summe gestaltbar unverändert 119.343.300 EUR**, Blöcke B und C unverändert.
+- Sicherheit „hoch“ → „mittel“ bei 20 Produkten, deren Einstufung allein auf nicht am Wortlaut geprüftem Landesrecht beruht
+  (u. a. ÖPNV, Schülerbeförderung, Rettungsdienst, Katastrophenschutz, Gesundheitsamt, Bauaufsicht).
+- Hilfe zur Pflege (31121) und Eingliederungshilfe (31411): Wirkungskreis als offen gekennzeichnet; Spielraum unverändert.
+- Fundstellen präzisiert (47 Produkte), u. a. § 138 Abs. 1 KVG LSA (Rechnungsprüfung), § 13a SGB VIII (Schulsozialarbeit),
+  § 8 Abs. 3 PBefG (ÖPNV), § 5 Abs. 1 Nr. 2 KVG LSA (freiwillige Aufgaben); Begriff „Grundsicherungsgeld“ (SGB II).

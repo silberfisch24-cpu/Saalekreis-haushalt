@@ -65,6 +65,30 @@ def freiwillig():
             for r in csv.DictReader(open(f, encoding="utf-8"), delimiter=";")]
 
 
+FC_BEW = ("bestätigt", "teilweise", "widersprüchlich", "nicht belegt", "keine Aussage")
+
+
+def freiwillig_zusatz():
+    """Ergänzungen T5 (PR #43): Faktencheck und Analysesätze je Objekt, Kultur-Fundstellen, Verteilung auf Gemeinden."""
+    d = ROOT / "analysen" / "aufgabenart"
+    lies = lambda f, sep: list(csv.DictReader(open(f, encoding="utf-8"), delimiter=sep)) if f.exists() else []
+    fc = []
+    for r in lies(d / "freiwillig" / "faktencheck.csv", "|"):
+        if r["bewertung"] not in FC_BEW:  # Zeile mit „;“ statt „|“ vor der Bewertung (26311): Felder zurechtrücken
+            z, _, b = r["zahlen"].rpartition(";")
+            if b in FC_BEW:
+                r = dict(r, zahlen=z, bewertung=b, begruendung="; ".join(x.strip() for x in (r["bewertung"], r["begruendung"]) if x.strip()))
+        fc.append({k: r[k] for k in ("schluessel", "aussage", "seite", "zahlen", "bewertung", "begruendung")})
+    kultur = [{k: (_zahl(v) if k.startswith("w_") else v) for k, v in r.items()}
+              for r in lies(d / "freiwillig" / "kultur_fundstellen.csv", ";")]
+    gem = [{k: (v if k in ("gemeinde", "beleg_einwohner", "beleg_kreisumlage") else _zahl(v)) for k, v in r.items()}
+           for r in lies(d / "verteilung" / "verteilung_2027.csv", ";")]
+    nachweis = [{k: (_zahl(v) if k in ("betrag_eur", "invest_eigenanteil_eur", "seite_betrag", "beleg_ort_seite", "planjahr") else v)
+                 for k, v in r.items()} for r in lies(d / "verteilung" / "verteilung_2027_nachweis.csv", ";")]
+    return dict(faktencheck=fc, zusatz=lies(d / "freiwillig" / "analyse_zusatz.csv", "|"), kultur=kultur,
+                verteilung=dict(gemeinden=gem, nachweis=nachweis))
+
+
 def bericht():
     """Textbausteine T8 je Ebene (analysen/gesamtbericht/out/bericht_atlas.json), unverändert übernommen."""
     f = ROOT / "analysen" / "gesamtbericht" / "out" / "bericht_atlas.json"
@@ -206,7 +230,7 @@ def main(outdir):
     daten = dict(stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
-                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), bericht=bericht(), hauptbefunde=hauptbefunde(),
+                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), freiwillig_zusatz=freiwillig_zusatz(), bericht=bericht(), hauptbefunde=hauptbefunde(),
                  faktencheck=dict(personal=faktencheck_bericht("analysen/personal/BERICHT.md", "Stellenplan und Personal (T4)"),
                                   jugendhilfe=faktencheck_bericht("analysen/jugendhilfe/BERICHT.md", "Jugendhilfe (T3)")))
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))

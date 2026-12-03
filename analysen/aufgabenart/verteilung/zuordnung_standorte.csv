@@ -1,0 +1,19 @@
+objekt_typ|schluessel|bezeichnung|kategorie|gemeinde|beleg_dokument|beleg_seite|gueltig_ab|gueltig_bis|hinweis
+produkt|25211|Kulturhistorisches Museum Schloss Merseburg|freiwillig_laufend|Merseburg|HH2027_T1|497|2020||Standort im Produktnamen
+produkt|25212|Burg Querfurt|freiwillig_laufend|Querfurt|HH2027_T1|501|2020||Standort im Produktnamen
+produkt|26311|Kreismusikschule Merseburg|freiwillig_laufend|Merseburg|HH2027_T1|509|2020||Standort im Produktnamen
+produkt|26312|Kreismusikschule Außenstelle Querfurt|freiwillig_laufend|Querfurt|HH2027_T1|512|2020||im Pächterwohnhaus der Burg Querfurt (S. 512)
+produkt|26313|Kreismusikschule Carl Loewe Halle|freiwillig_laufend|außerhalb: Halle (Saale)|HH2027_T1|516|2020||Standort außerhalb des Landkreises; Nutzer aus dem nördlichen Saalekreis (S. 516)
+produkt|25213|Kreisbauernmuseum|freiwillig_laufend|Querfurt|HH2027_T1|505|2020||S. 505 „Kulturpflege … der Region Querfurt“; Maßnahme 01.1823 „Bauernmuseum“ über Lebendige Zentren mit der Stadt Querfurt (S. 108–109); Stelle „Burgmanager Burg Querfurt u. Bauernmuseum“ (S. 127)
+konto|28121.531703|Goethe-Theater Bad Lauchstädt (Zuschuss)|freiwillig_laufend|Bad Lauchstädt|HH2027_T1|58|2020||Empfänger Historische Kuranlagen und Goethe-Theater Bad Lauchstädt GmbH
+konto|28121.531801|Museum Petersberg (Zuschuss)|freiwillig_laufend|Petersberg|HH2027_T1|58|2020||Empfänger Förderverein Erholungsgebiet Petersberg e. V.
+anlage_zeile|23|Planetarium Merseburg (Zuschuss, Anl. 1)|freiwillig_laufend|Merseburg|HH2027_T1|95|2027||freiwilliger Einzelzuschuss in Pflichtprodukt 24321
+anlage_zeile|85|Zuschuss an GESA mbH (Anl. 1)|freiwillig_laufend|Bad Dürrenberg|HH2027_T1|96|2027||freiwilliger Einzelzuschuss in Pflichtprodukt 55211; Ort laut T2-Zuordnung
+produkt|42411|Merseburger Rischmühlen-Halle|mischnutzung|Merseburg|HH2027_T1|475|2020||Schul- und Vereinssport
+produkt|42412|Mehrzweckhalle Querfurt|mischnutzung|Querfurt|HH2027_T1|478|2020||Schul- und Vereinssport
+produkt|42413|Turnhalle Dürerstraße Merseburg|mischnutzung|Merseburg|HH2027_T1|481|2020||Schul- und Vereinssport
+produkt|42414|Sporthalle Wettin|mischnutzung|Wettin-Löbejün|HH2027_T1|484|2020||Schul- und Vereinssport
+produkt|42415|Sporthalle Landsberg|mischnutzung|Landsberg|HH2027_T1|487|2020||Schul- und Vereinssport
+produkt|42416|Zweifeldsporthalle Bad Dürrenberg|mischnutzung|Bad Dürrenberg|HH2027_T1|490|2020||Schul- und Vereinssport
+produkt|36711|Schülerwohnheim Leuna|mischnutzung|Leuna|HH2027_T1|469|2020||
+produkt|36712|Schülerwohnheim Burg Wettin|mischnutzung|Wettin-Löbejün|HH2027_T1|472|2020||

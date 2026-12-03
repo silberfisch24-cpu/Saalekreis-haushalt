@@ -31,6 +31,18 @@
 - Prüfung P (PR #27, Abschnitt 11) eingearbeitet: S. 279 ergänzt, Linie 5 Landkreisanteil getrennt ausgewiesen, Jugendarbeit an T3 verwiesen.
 - Prüfung durch Thread P vor Merge angefragt.
 
+## Umstellung auf Mustervorlage T8, Faktencheck, Verteilung (Auftrag Christian 03.12.2026, 11:00)
+- `freiwillig/AUSWERTUNG.md` neu nach Mustervorlage T8 (Analysetext in ganzen Sätzen, Faktencheck je Einheit, 14 Aussagen geprüft).
+- `freiwillig/STECKBRIEFE.md`: je Objekt Analysetext und Faktencheck (Quellen `analyse_zusatz.csv`, `faktencheck.csv`), keine Zahlenketten mehr.
+- `freiwillig/erzeuge_kultur_detail.py` → `KULTUR_DETAIL.md`, `kultur_fundstellen.csv`: Burg Querfurt und Amt 05-2 im ganzen Plan.
+- `verteilung/`: Verteilung der freiwilligen Leistungen auf die Gemeinden nach Standortprinzip (2027), mehrjährig vorbereitet
+  (`gemeinde_grunddaten.csv` je Planjahr, `zuordnung_standorte.csv` mit Gültigkeit).
+- Fehlerkorrektur Steckbriefe: Investitionssaldo zählte Zuweisungen an Gemeinden (231…) als Einzahlung und ließ Fördermittel
+  ohne Produktnummer weg; Burg Querfurt 2027 jetzt 621.500 EUR statt 558.400, Tourismus und Wirtschaftsförderung ebenfalls korrigiert.
+- Korrektur nach P-Prüfung PR #43 (DB-Stand nach T2-Fix #47): Investitionen jetzt über `anlage_zeile` (nur Detailzeilen, Produktnummer der Anlagenzeile). Burg Querfurt 2027 brutto 3.865.200 EUR, Eigenanteil 651.400 EUR (2026: 526.500). Neu erfasst: Anl.-4-Ausstattung 25211, 25213, 26311–26313. Kreisbauernmuseum (25213) Querfurt zugeordnet (S. 505, 108–109, 127); Querfurt 2,9 Mio. EUR am Standort, 294 EUR je EW, Ort offen 0.
+- Befunde (→ T0): Werterhaltung der Kulturgebäude (2026 273 TEUR) ab 2027 ohne Aufteilung in 11171 (S. 97, 716);
+  „Dicker Heinrich“ Förderquote 43/35/22 % ohne Fördermittel in den Zahlen (S. 109); Text 90,4 TEUR vs. Tabelle 90,9 TEUR (S. 57).
+
 ## Nächster Schritt
 - Abstimmung mit T2 zur Ansicht „Pflicht/freiwillig“ im Haushaltsatlas.
 - Landesrecht (Prüfliste P-R03 bis P-R08 in 06_RECHTSGRUNDLAGEN) einarbeiten, sobald am Wortlaut geprüft.

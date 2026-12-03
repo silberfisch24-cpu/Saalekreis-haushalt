@@ -857,6 +857,24 @@ def pruefungen_vj(D):
         out.append(f"{'OK ' if neu_ok else 'ABW'} Produkte HH {D.Y} im HH {V.pj} vorhanden: {len(D.PRODS) - len(fehlt)} von "
                    f"{len(D.PRODS)}" + (f" (fehlen, erst ab {V.pj + 1} geplant: {', '.join(fehlt)})" if fehlt else ""))
         weg = [p for p in V.PRODS if p not in D.P]
+        if V is D.V:   # einmal: Zuschuss je Nutzer gegen T5-Normierung (analysen/aufgabenart/freiwillig/normierung.csv)
+            nf = ROOT / "analysen/aufgabenart/freiwillig/normierung.csv"
+            if nf.exists():
+                abw_n, n_n = [], 0
+                for row in csv.DictReader(open(nf, encoding="utf-8"), delimiter=";"):
+                    r_, md_ = menge_reihe(D, row["produkt"])
+                    if not md_ or row["einheit"].lower()[:6] not in md_[1].lower():   # gleiche Mengenart (T5 hat teils zwei)
+                        continue
+                    sp = f"{row['jahr']} {'Ist' if row['wertart'] == 'Ergebnis' else 'Plan'}" \
+                        if row["wertart"] == "Ergebnis" or int(row["jahr"]) < D.Y_VJ else row["jahr"]
+                    if not r_ or sp not in r_:
+                        continue
+                    n_n += 1
+                    if abs(float(row["menge"]) - r_[sp][0]) > 0.5:
+                        abw_n.append(f"{row['produkt']} {sp}: T5 {row['menge']} / T8 {r_[sp][0]}")
+                ok &= not abw_n
+                out.extend("ABW Menge " + x for x in abw_n)
+                out.append(f"{'OK ' if not abw_n else 'ABW'} Mengen je Produkt = T5-Normierung (normierung.csv), {n_n} Werte")
         if weg:
             out.append(f"HINWEIS Produkte nur im HH {V.pj}: " + ", ".join(
                 f"{p} (Ergebnis {V.Y_IST}: {V.p(p, 25, V.Y_IST):,.2f})" for p in weg))
@@ -926,6 +944,29 @@ def menge_reihe(D, p):
             return None
         return sum(w[0] for w in werte), werte[0][2], Dx.dok
     r = {}
+    V2 = getattr(D, "V2", None)
+    pdf_v2 = {}
+    if V2 and len(namen) == 1 and (p, namen[0]) not in V2.GZ and p in V2.PM:
+        # Grundzahl im HH 2025 nicht in der DB: Zeile „<Name> Anzahl n1 n2 …“ direkt aus dem Seitentext des Produkts (wie T5)
+        rx = re.compile(r"^" + re.escape(namen[0]) + r" Anzahl ((?:[0-9.]+ ?){2,6})$", re.M)
+        for sx in range(V2.PM[p]["s1"] or 0, (V2.PM[p]["s2"] or 0) + 1):
+            m_ = rx.search(V2.seiten.get((V2.dok, sx), ""))
+            if m_:
+                zz = [float(z.replace(".", "")) for z in m_.group(1).split()]
+                pdf_v2 = {V2.Y_IST: (zz[0], sx, V2.dok), J0: (zz[1], sx, V2.dok)}
+                break
+    if V2:   # HH 2025: Kennzahlen ungeprüft (P) -> nur, wenn jede Zahl wörtlich auf der PDF-Seite steht (Abgleich T5-Pilot)
+        for sp, j in ((f"{V2.Y_IST} Ist", V2.Y_IST), (f"{J0} Plan", J0)):
+            if j in pdf_v2:
+                r[sp] = pdf_v2[j]
+                continue
+            x = summe(V2, j)
+            if x and x[0] and x[0] > 0:
+                txt = norm(V2.seiten.get((V2.dok, x[1]), ""))
+                belegt = all(any(f" {t} " in f" {txt} " for t in (de(w[0], 0), str(int(w[0]))))
+                             for w in [V2.GZ[(p, n)][j] for n in namen] if w[0] == int(w[0]))
+                if belegt:
+                    r[sp] = x
     for sp, Dx, j in ((f"{J0} Ist", V, J0), (f"{D.Y_IST} Plan", V, D.Y_IST), (f"{D.Y_IST} Ist", D, D.Y_IST),
                       (str(D.Y_VJ), D, D.Y_VJ), (str(D.Y), D, D.Y), (str(D.Y_END), D, D.Y_END)):
         x = summe(Dx, j)
@@ -935,7 +976,7 @@ def menge_reihe(D, p):
 
 
 def je_wert(eur, menge):
-    return f"{de(eur / menge, 0)} EUR" if abs(eur / menge) >= 100 else f"{de(eur / menge, 2)} EUR"
+    return f"{de(eur / menge, 2)} EUR"   # wie T5-Pilot (NORMIERUNG.md): zwei Nachkommastellen
 
 
 def menge_saetze(D, p):
@@ -945,14 +986,15 @@ def menge_saetze(D, p):
         return [], [], []
     namen, einheit = md
     V, J0, Y_IST, Y_VJ, Y, Y_END = D.V, D.V.Y_IST, D.Y_IST, D.Y_VJ, D.Y, D.Y_END
-    zu = {f"{J0} Ist": -V.p(p, 25, J0), f"{Y_IST} Plan": -V.p(p, 25, Y_IST), f"{Y_IST} Ist": -D.p(p, 25, Y_IST),
+    V2 = D.V2
+    zu = {f"{V2.Y_IST} Ist": -V2.p(p, 25, V2.Y_IST), f"{J0} Plan": -V2.p(p, 25, J0), f"{J0} Ist": -V.p(p, 25, J0), f"{Y_IST} Plan": -V.p(p, 25, Y_IST), f"{Y_IST} Ist": -D.p(p, 25, Y_IST),
           str(Y_VJ): -D.p(p, 25, Y_VJ), str(Y): -D.p(p, 25, Y), str(Y_END): -D.p(p, 25, Y_END)}
     if zu.get(str(Y), 0) <= 0:
         return [], [], []          # Überschuss: keine Zuschusskennzahl
     je = {sp: zu[sp] / r[sp][0] for sp in r if zu.get(sp, 0) > 0}
     mname = namen[0] if len(namen) == 1 else " + ".join(namen)
     bel = "; ".join(sorted({f"{d_} S. {s}" if d_ != D.dok else f"S. {s}" for _, s, d_ in r.values()}))
-    reihe = [sp for sp in (f"{J0} Ist", f"{Y_IST} Ist", str(Y), str(Y_END)) if sp in je]
+    reihe = [sp for sp in (f"{V2.Y_IST} Ist", f"{J0} Ist", f"{Y_IST} Ist", str(Y), str(Y_END)) if sp in je]
     txt = [f"{je_wert(zu[sp], r[sp][0])} im {'Ist ' + sp.split()[0] if 'Ist' in sp else 'Plan ' + sp}" for sp in reihe]
     saetze = [f"Je {einheit} beträgt der Zuschussbedarf " + (", ".join(txt[:-1]) + " und " + txt[-1] if len(txt) > 1 else txt[0])
               + f" [R]; Mengengröße „{mname}“ laut Produktblatt ({bel})."]
@@ -963,14 +1005,18 @@ def menge_saetze(D, p):
     ist = r.get(f"{Y_IST} Ist", (None,))[0]
     if len(set(pm)) == 1 and ist and abs(pm[0] - ist) / ist >= 0.05:
         muster.append(("Menge pauschal geplant",
-                       f"Die Planmenge ist von {Y_VJ} bis {Y_END} gleich {de(pm[0], 0)}, das Ist {Y_IST} lag bei {de(ist, 0)} "
-                       f"({'+' if pm[0] > ist else '−'}{proz(pm[0], ist)}); der Zuschuss je {einheit} im Plan hängt an dieser Annahme."))
-    # 2 Planmenge des Vorjahres gegen Ist (Treffsicherheit der Mengenplanung)
-    pl25 = r.get(f"{Y_IST} Plan", (None,))[0]
-    if pl25 and ist and abs(pl25 - ist) / ist >= 0.10:
-        muster.append(("Mengenplanung weicht vom Ist ab",
-                       f"Für {Y_IST} waren {de(pl25, 0)} geplant ({vj_beleg(D, [r[f'{Y_IST} Plan'][1]])}), erreicht wurden "
-                       f"{de(ist, 0)} ({'+' if ist > pl25 else '−'}{proz(ist, pl25)})."))
+                       f"Die Planmenge ist von {Y_VJ} bis {Y_END} gleich {de(pm[0], 0)} und liegt damit {proz(pm[0], ist)} "
+                       f"{'über' if pm[0] > ist else 'unter'} dem Ist {Y_IST} ({de(ist, 0)}); der Zuschuss je {einheit} im Plan "
+                       f"hängt an dieser Annahme."))
+    # 2 Planmenge gegen Ist (Treffsicherheit der Mengenplanung), 2024 und 2025
+    teile = []
+    for jj, Vx in ((J0, V2), (Y_IST, V)):
+        pl, iw = r.get(f"{jj} Plan", (None,))[0], r.get(f"{jj} Ist", (None,))[0]
+        if pl and iw and abs(pl - iw) / iw >= 0.10:
+            teile.append(f"für {jj} waren {de(pl, 0)} geplant ({vj_beleg(D, [r[f'{jj} Plan'][1]], Vx)}), erreicht wurden "
+                         f"{de(iw, 0)} ({'+' if iw > pl else '−'}{proz(iw, pl)})")
+    if teile:
+        muster.append(("Mengenplanung weicht vom Ist ab", "Mengenplanung: " + "; ".join(teile) + "."))
     # 3 Sprung des Zuschusses je Einheit vom Ist zum Plan
     if f"{Y_IST} Ist" in je and str(Y) in je:
         a, b = je[f"{Y_IST} Ist"], je[str(Y)]
@@ -1002,10 +1048,9 @@ def menge_saetze(D, p):
                            f"der Zuschussbedarf {'steigt' if dz > 0 else 'sinkt'} um {betrag(dz)}."))
     if muster:
         saetze.append("Plausibilität [Muster]: " + " ".join(m[1] for m in muster))
-    zeilen = [f"| {mname[:40]} | – | – | " + " | ".join(de(r[sp][0], 0) if sp in r else "–" for sp in
-              (f"{J0} Ist", f"{Y_IST} Plan", f"{Y_IST} Ist", str(Y_VJ), str(Y), str(Y_END))) + " |",
-              f"| Zuschuss je {einheit} (EUR) | – | – | " + " | ".join(de(je[sp], 2 if je[sp] < 100 else 0) if sp in je else "–"
-              for sp in (f"{J0} Ist", f"{Y_IST} Plan", f"{Y_IST} Ist", str(Y_VJ), str(Y), str(Y_END))) + " |"]
+    spalten = (f"{V2.Y_IST} Ist", f"{J0} Plan", f"{J0} Ist", f"{Y_IST} Plan", f"{Y_IST} Ist", str(Y_VJ), str(Y), str(Y_END))
+    zeilen = [f"| {mname[:40]} | " + " | ".join(de(r[sp][0], 0) if sp in r else "–" for sp in spalten) + " |",
+              f"| Zuschuss je {einheit} (EUR) | " + " | ".join(de(je[sp], 2) if sp in je else "–" for sp in spalten) + " |"]
     return saetze, muster, zeilen
 
 

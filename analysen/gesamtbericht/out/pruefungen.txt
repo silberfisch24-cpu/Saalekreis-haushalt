@@ -65,4 +65,5 @@ OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2027: -39,688,600
 OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2028: -48,645,800.00 / -48,645,800.00 / -48,645,800.00
 OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2029: -64,066,800.00 / -64,066,800.00 / -64,066,800.00
 OK  Produkte HH 2027 im HH 2026 vorhanden: 147 von 147
+OK  Mengen je Produkt = T5-Normierung (normierung.csv), 56 Werte
 HINWEIS Produkte nur im HH 2026: 31332 (Ergebnis 2024: 6,037.80), 31352 (Ergebnis 2024: 2,307.71)

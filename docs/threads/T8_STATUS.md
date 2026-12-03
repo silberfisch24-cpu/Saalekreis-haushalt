@@ -57,7 +57,8 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
   Plan 2027, Plan 2030) und Tabellenzeilen Menge/Zuschuss je Einheit. Plausibilität als [Muster]: Menge pauschal geplant (9),
   Mengenplanung weicht vom Ist ab (16), Sprung je Einheit (32), Menge und Zuschuss gegenläufig (5). Abschnitt 3: Vergleich
   Sekundarschulen/Gymnasien je Schüler (Median 1.178 EUR, vier Ausreißer ≥ 1,5-fach). Kennzahlen HH 2025 nicht verwendet (P).
-  Mit T5-Pilot (Burg Querfurt/Museum Merseburg) abzugleichen, sobald er vorliegt.
+  Abgeglichen mit T5-Pilot (#113, normierung.csv): Formulierung und zwei Nachkommastellen übernommen, Ist 2023/Plan 2024 aus
+  HH 2025 nur mit wörtlichem PDF-Beleg; Mengen und Werte je Einheit identisch (neue Prüfung, 56 Werte grün).
 
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T8-01 S. 35: Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle derselben Seite und S. 122: −85.128,6 TEUR

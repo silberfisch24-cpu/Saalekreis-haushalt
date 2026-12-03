@@ -362,3 +362,103 @@ Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000041F2` (Gesamta
 - § 3 Abs. 1: Zuständige Körperschaften nach § 17 Abs. 1 KrWG sind die Landkreise und kreisfreien Städte (öffentlich-rechtliche Entsorgungsträger). „Ihre Aufgaben richten sich nach § 20 des Kreislaufwirtschaftsgesetzes und gehören zum eigenen Wirkungskreis.“
 - § 31: Untere Abfallbehörden (Landkreise und kreisfreie Städte): Vollzug „gehören ... zum übertragenen Wirkungskreis“.
 
+
+
+---
+
+# Landesrecht LSA, Nachtrag 3 (03.12.2026, R-Q33 bis R-Q42)
+Text in „…“ ist Wortlaut, sonst sinngemäße Zusammenfassung.
+
+---
+
+## R-Q33 · PsychKG LSA (jlr-NNLST00004147), v. 14.10.2020, gültig ab 22.10.2020
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004147`, abgerufen 03.12.2026.
+
+- § 4 Abs. 1: „Die Leistung der Hilfen obliegt den Landkreisen und kreisfreien Städten als Aufgabe des übertragenen Wirkungskreises.“
+- § 5 Abs. 1: „Zur Leistung der Hilfen richten die Landkreise und kreisfreien Städte beim Gesundheitsamt einen sozialpsychiatrischen Dienst ein.“
+- § 6 Abs. 1: „Zur Wahrung der Rechte der Personen mit einer psychischen Erkrankung richten die Landkreise und kreisfreien Städte die ehrenamtliche Stelle einer Patientenfürsprecherin oder eines Patientenfürsprechers ein.“ (gemeinsame Stelle mehrerer Kreise möglich)
+- § 7 Abs. 1: „Auf der Ebene der Landkreise und kreisfreien Städte werden gemeindepsychiatrische Verbünde gebildet.“ „Zuständig für die Bildung und Koordination der gemeindepsychiatrischen Verbünde sind die Landkreise und kreisfreien Städte.“
+- § 8 Abs. 1: „Die Landkreise und kreisfreien Städte richten zur Koordination der Hilfsangebote ... und zur Erstellung der psychiatrischen Versorgungsstrategie ... die Stelle einer Psychiatriekoordinatorin oder eines Psychiatriekoordinators ein.“ Abs. 2: „Die Tätigkeit der Psychiatriekoordinatorinnen und Psychiatriekoordinatoren ist Bestandteil der Aufgabenwahrnehmung nach § 4 Abs. 1.“ (also übertragener WK)
+- § 11 Abs. 1: „Schutzmaßnahmen, einschließlich des Vollzugs der gerichtlichen Entscheidung über die Unterbringung, obliegen den Landkreisen und kreisfreien Städten (Verwaltungsbehörden) als Aufgabe des übertragenen Wirkungskreises.“
+- § 41 Abs. 1: „Die den Landkreisen und kreisfreien Städten aus der Durchführung dieses Gesetzes entstehenden Verwaltungskosten werden im Rahmen des Finanzausgleichs gedeckt.“ Abs. 2: Mehrkosten neuer Strukturen nach §§ 6, 8 trägt das Land. Abs. 3: einmalig 20.000 € je Kreis für gemeindepsychiatrischen Verbund (§ 7), Auszahlung 2022/2023.
+
+---
+
+## R-Q34 · DenkmSchG LSA (jlr-NNLST00004233), v. 21.10.1991, zuletzt geändert Art. 2 G v. 08.07.2026 (GVBl. LSA S. 325, 327)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004233`, abgerufen 03.12.2026.
+
+- § 4 Abs. 3: Städte/Gemeinden mit Aufgaben der unteren Bauaufsicht, „im übrigen die Landkreise und kreisfreien Städte, nehmen die Aufgaben der unteren Denkmalschutzbehörde wahr. Die Aufgaben der unteren Denkmalschutzbehörde gehören zum übertragenen Wirkungskreis.“
+- § 9 Abs. 4: „Das Land und die kommunalen Gebietskörperschaften tragen zur Erhaltung der Kulturdenkmale nach Absatz 2 unter Berücksichtigung der verfügbaren Haushaltsmittel durch Zuwendungen bei.“ (Zuwendungen nach Haushaltslage, Höhe nicht festgelegt)
+- § 20 Abs. 6: „Die Verwaltungskosten, die den Landkreisen und Gemeinden durch die Ausführung dieses Gesetzes entstehen, werden im Rahmen des kommunalen Finanzausgleiches gedeckt.“
+
+---
+
+## R-Q35 · SOG LSA (jlr-NNLST00004123), i. d. F. d. Bek. v. 20.05.2014 (Änderungsstand auf der Seite nicht eindeutig ablesbar; Abruf 03.12.2026)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004123`, abgerufen 03.12.2026.
+
+- § 84 Abs. 3: „Den Gemeinden und Landkreisen obliegen die Aufgaben nach § 1 im übertragenen Wirkungskreis.“ (Gefahrenabwehr als allgemeine Sicherheitsbehörde)
+
+---
+
+## R-Q36 · FamBeFöG LSA (Familien- und Beratungsstellenfördergesetz) (jlr-NNLST0000470C), v. 19.12.2005, zuletzt geändert Art. 1 G v. 18.01.2019 (GVBl. LSA S. 17)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000470C`, abgerufen 03.12.2026.
+
+- § 19: Förderung soll beitragen, „abgestimmte Leistungen der Ehe-, Lebens-, Familien-, Erziehungs- und Suchtberatung bedarfsgerecht anzubieten“.
+- § 20 Abs. 1: „Das Land gewährt den Landkreisen und kreisfreien Städten ... Zuweisungen zur Förderung der Angebote von Ehe-, Lebens-, Familien- und Erziehungsberatungsstellen sowie Suchtberatungsstellen in Höhe von insgesamt 3 739 300 Euro jährlich. Ab dem Jahr 2020 erhöht sich der ... Betrag um jährlich 2 v. H. gegenüber dem Vorjahreswert.“
+- § 20 Abs. 2: Voraussetzung: mit freien Trägern abgestimmte, vom Kreistag beschlossene Sozialplanung und Jugendhilfeplanung. Abs. 3: Verteilung nach Einwohnerzahl (Stichtag 31.12. des vorvergangenen Jahres), Auszahlung hälftig 31.01./31.07.; Verwendungsnachweis bis 30.06. des Folgejahres, vom Rechnungsprüfungsamt bestätigt. Abs. 4: freie Träger haben Vorrang vor eigenen Beratungsangeboten der Kreise. Abs. 5: Zuweisungen sind an freie Träger „weiterzugeben“ (Bedingungen integrierte psychosoziale Beratung). Abs. 6: Suchtberatung muss EBIS/Kerndatensatz liefern.
+- Keine Pflicht zu eigenem Kreisanteil im Gesetz (Wortsuche „Wirkungskreis“ ohne Treffer).
+- § 23 Abs. 1: Gemeinden mit eigenem Jugendamt, „im Übrigen die Landkreise und kreisfreien Städte sind zuständig für die Durchführung des Unterhaltsvorschussgesetzes“; Ermächtigung, übergegangene Ansprüche (§ 7 UVG) geltend zu machen. Abs. 2: „Die in Absatz 1 genannten kommunalen Gebietskörperschaften haben die Geldleistungen nach dem Unterhaltsvorschussgesetz zu 30 v. H. zu tragen.“ Abs. 3: Widerspruchsverfahren.
+- § 24 Abs. 1: Rückgriffseinnahmen (§ 7 UVG) zu 70 % an das Land. Abs. 2: Kosten nach §§ 23, 24 werden „im Rahmen des kommunalen Finanzausgleichs und durch den Verbleib von 30 v. H. der ... eingezogenen Beträge abgegolten“; Überschuss ist für Familienprojekte einzusetzen.
+
+---
+
+## R-Q37 · AllgZustVO-Kom (jlr-NNLST00004667), v. 07.05.1994, zuletzt geändert § 8 G v. 12.05.2021 (GVBl. LSA S. 284, 285)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004667`, abgerufen 03.12.2026.
+
+- § 1 Abs. 1: „Die Landkreise und kreisfreien Städte sind zuständig für“ u. a. Nr. 1 Staatsangehörigkeits- und Einbürgerungsrecht, Nr. 7 „die Durchführung des Asylbewerberleistungsgesetzes“, Nr. 13 „aufenthalts- und paßrechtliche Maßnahmen und Entscheidungen der Ausländerbehörde im Sinne des § 71 Abs. 1“ AufenthG.
+- § 3 Abs. 3: „Die Landkreise, kreisfreien Städte und Gemeinden ab 20000 Einwohner sind für die Durchführung 1. des Wohngeldgesetzes ... zuständig.“
+- Die VO enthält keinen Satz zum Wirkungskreis (Wortsuche ohne Treffer); Ausführung von Bundesrecht nach staatlicher Zuweisung, Einordnung als übertragener WK folgt aus der Zuständigkeitsbestimmung durch das Land (◐, kein ausdrücklicher Wortlaut).
+
+---
+
+## R-Q38 · Schulentwicklungsplanung: § 22 SchulG LSA (Einzelnorm jlr-NNLST0000418ANN00000000085, gültig ab 15.07.2025) und SEPl-VO 2022 (jlr-NNLST000044A6, v. 15.10.2020, gültig 28.10.2020 bis 31.07.2027)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000418ANN00000000085`, `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000044A6`, abgerufen 03.12.2026.
+
+- § 22 Abs. 2 SchulG: „Die Landkreise und kreisfreien Städte stellen Schulentwicklungspläne für ihr Gebiet im Benehmen mit der Schulbehörde und den kreisangehörigen Gemeinden ... auf.“ Feststellung durch Kreistagsbeschluss. Fortschreibung alle fünf Jahre (§ 22 Abs. 4 S. 3, zitiert in § 6 Abs. 1 SEPl-VO).
+- SEPl-VO § 1: Grundlage „für ein regional ausgeglichenes und leistungsfähiges Schulangebot“, zugleich „langfristiger Rahmen für den Schulbau“. §§ 7–17 Mindestanforderungen je Schulform, § 19 Mindestjahrgangsstärken.
+- Die SEPl-VO 2022 gilt laut Portal nur bis 31.07.2027; Nachfolge-VO im Portal nicht gefunden (Suche „Schulentwicklungsplanung Verordnung“, 03.12.2026).
+
+---
+
+## R-Q39 · Gastschulbeitragsverordnung (PGSchulBeitrV) (jlr-NNLST000042A6), v. 08.03.1994, geändert durch Art. 50 G v. 07.12.2001 (GVBl. LSA S. 540) (Euro-Umstellung)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000042A6`, abgerufen 03.12.2026.
+
+- § 1 Abs. 1: pauschalierte Gastschulbeiträge (nach § 70 Abs. 2 S. 1 SchulG a. F.) je Schüler und Schuljahr: Sekundarschulen, Gymnasien, Gesamtschulen, 2. Bildungsweg 460,16 €; Sonderschulen Blinde/Seh-/Körper-/Geistigbehinderte 818,07 €; sonstige Sonderschulen 613,55 €; BbS Vollzeit 766,94 €; BbS Teilzeit 357,90 €. Abs. 2: Wohnheimplatz allgemeinbildend 2.556,46 €, berufsbildend 1.380,49 € (abzüglich Elternbeiträge).
+- § 2 Abs. 1: behinderte Schüler an BbS 1.124,84 / 869,20 / 511,29 €.
+- Beträge seit 2001 unverändert (Stand Portal 03.12.2026).
+
+---
+
+## R-Q40 · BauO LSA (jlr-NNLST000040E3), i. d. F. d. Bek. v. 10.09.2013, zuletzt geändert G v. 17.06.2026 (GVBl. LSA S. 316)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000040E3`, abgerufen 03.12.2026.
+
+- § 56 Abs. 1: „Bauaufsichtsbehörden sind 1. die Landkreise und kreisfreien Städte als untere Bauaufsichtsbehörden“; die untere Bauaufsichtsbehörde ist für den Vollzug zuständig, soweit nichts anderes bestimmt ist. Abs. 2: „ausreichend mit geeigneten Fachkräften zu besetzen“.
+- § 57 Abs. 1: „Die unteren Bauaufsichtsbehörden werden im übertragenen Wirkungskreis tätig.“
+
+---
+
+## R-Q41 · NatSchG LSA (jlr-NNLST00004197), v. 10.12.2010, zuletzt geändert Art. 2 G v. 01.10.2025 (GVBl. LSA S. 748, 762)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004197`, abgerufen 03.12.2026.
+
+- § 1 Abs. 1 Nr. 3: „die Landkreise und kreisfreien Städte als untere Naturschutzbehörden“. Abs. 2: untere Naturschutzbehörden sind für die Ausführung von BNatSchG und NatSchG zuständig, soweit nichts anderes bestimmt ist.
+- Kein Wirkungskreis-Satz für die untere Naturschutzbehörde (Wortsuche: einziger Treffer § 15, Satzung der Gemeinde im eigenen WK). Einordnung als übertragen daher nur ◐ (Behördenaufgabe nach Landeszuweisung).
+
+---
+
+## R-Q42 · WG LSA (jlr-NNLST00004192), v. 16.03.2011 (Änderungsstand auf der Seite nicht eindeutig ablesbar; Abruf 03.12.2026)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004192`, abgerufen 03.12.2026.
+
+- § 10 Abs. 3: „Untere Wasserbehörden sind die Landkreise und die kreisfreien Städte.“
+- § 11 (Gefahrenabwehr): „Bei den unteren Wasserbehörden gehören diese Aufgaben zum übertragenen Wirkungskreis.“ (nur für die Gefahrenabwehr ausdrücklich)
+- § 78 Abs. 1: „Die Abwasserbeseitigung nehmen die Gemeinden im eigenen Wirkungskreis wahr.“ (nicht der Kreis)
+

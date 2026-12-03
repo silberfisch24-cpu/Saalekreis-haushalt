@@ -106,8 +106,10 @@ def load_orte(con):
     if ORTSTEILE.exists():
         with open(ORTSTEILE, newline="", encoding="utf-8") as fh:
             for r in csv.DictReader(fh):
-                con.execute("INSERT OR IGNORE INTO ortsteil VALUES (?,?,?,?)",
-                            (r["ort"], r["gemeinde"], r.get("ortschaft") or None, r["quelle"]))
+                # nur Gemeinden, die im Planjahr belegt sind (HH 2025: kein Gemeindeverzeichnis aus Anl. 3 Anh. 2)
+                con.execute("""INSERT OR IGNORE INTO ortsteil SELECT ?,?,?,? WHERE EXISTS
+                               (SELECT 1 FROM gemeinde WHERE gemeinde = ?)""",
+                            (r["ort"], r["gemeinde"], r.get("ortschaft") or None, r["quelle"], r["gemeinde"]))
     gem, ot = verzeichnis(con)
     ins = lambda *a: con.execute("INSERT INTO ort_zuordnung VALUES (?,?,?,?,?,?,?,?,?,?)", a)
     zeilen = con.execute("""SELECT zeile_id, anlage, seite, dokument_id, kontext, bezeichnung, bemerkung, produkt_nr

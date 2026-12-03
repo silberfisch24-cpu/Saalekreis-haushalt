@@ -175,6 +175,52 @@ Betrag identisch), alle Tabellen außer `anlage_zeile` (nur Z. 116 und 229), `st
 Kennzahl-Bezeichnungen), verstümmelter Kontexttext „VG Kirchplan Querfurt - 1 H3H-Vermerk“ (S. 98),
 Abdeckungslücken aus Abschnitt 5 (Anl. 3 Anh. 1 nur Text, Scanseiten Anl. 3 Anh. 3 nur OCR).
 
+## 9. Prüfung Folge-PR #12 (Commit `9dd0bbf`, 03.12.2026)
+
+**Urteil: freigabefähig JA.** Gegenstand: Gemeinde/Ort (E-010), Aufgabenart-Felder, Planstand „Vorlage“ (E-013),
+Textkorrekturen. Vergleich der DB von PR #12 mit der DB auf `main` (`e33cf7f`).
+
+| Prüfpunkt | Ergebnis |
+|---|---|
+| Beträge unverändert | **ja.** `wert`: alle 52.961 verbleibenden Zeilen identisch in Dokument, Seite, Ebene, Schlüssel, Produkt, Sachkonto, Maßnahme, Plan, Jahr, Art, Betrag, Anlagenzeile; geändert nur `planstand` (Beschlussvorlage → Vorlage) und bei 75 Zeilen der Positionstext. Entfernt genau die 53 abgeleiteten Entwurfswerte. `stelle` und `planaenderung` bis auf den Planstand identisch. `kennzahl`: alle 3.008 Werte identisch; geändert Spaltenindex und Bezeichnungen (N3/N5) sowie Einheit „Anzahl“ für 4 Werte S. 735. Unverändert: `budget`, `budget_produkt`, `produkt`, `konto`, `seite`, `gemeinde_wert`, Textabschnitte. |
+| Planstand „Vorlage“ (E-013) | durchgängig umgestellt (`wert`, `stelle`, `kennzahl`, `planaenderung`, 12 Dokumente) |
+| Differenzsicht `v_aenderung_vorlage` = Anl. 2 | **ja.** 75 Zeilen = 75 Detailposten der Anl. 2 (die 84/84 in Abschnitt 2 gegen den Druck geprüft), keine Vervielfachung durch den Join. Summe der Detailposten = gedruckte Summenzeilen (Erträge −3.772.800, Aufwendungen 423.900, Inv. Einz. −2.879.400, Ausz. −3.730.100, Fin. Einz. −845.700, Ausz. 52.000). Ansatz Vorlage fehlt sachgerecht bei 7 Ergebnisplan-Posten (41411.414003, 41441.531809, „verschiedene“, „Schulen“) und bei allen Investitions-/Finanzierungsposten. |
+| Objektüberschriften Anl. 3 Hochbau S. 106–109 | **richtig.** Alle 21 geänderten Zeilen gegen den Druck geprüft (S. 107/108 per Seitenbild); Überschrift steht jetzt bei der eigenen Maßnahme (z. B. „SK Prof. Otto Schmeil Gröbers“ bei 01.0136, „Zentrale schulbezogene Leistungen“ bei 01.0200). |
+| Kontext S. 98 | richtig: „VG Kirchplan Querfurt - 13“; HH-Vermerke aus den Kontexten entfernt |
+| N3 Kennzahl-Spalten | behoben, S. 700/742 jetzt 1–6 |
+| N5 Kennzahl-Bezeichnungen | behoben (S. 700, 735 u. a.; alle 504 Bezeichnungen wortweise auf ihrer Seite gefunden, außer dem Zusatz „davon“ S. 38). **Rest (Kleinigkeit):** S. 745 „Anzeigebestätigungen“ und S. 748 „Biotopkartierungen/“ hängen an der Zeile darüber statt am Anfang der eigenen Zeile (Seitenbild); Werte richtig zugeordnet. |
+| Gemeinde-/Ortszuordnung | **keine geratene Zuordnung gefunden**, Einzelheiten unten |
+
+**Gemeinde-/Ortszuordnung im Einzelnen**
+- Vollprüfung aller 356 Anlagen-Zuordnungen: Der Ort steht in jedem Fall im angegebenen Feld der Zeile
+  (Kontext/Bezeichnung/Bemerkung). In 340 Fällen steht er auch auf derselben Druckseite; die 16 übrigen
+  erben die Objektüberschrift von der Vorseite (S. 98–100, 107) oder sind die dokumentierte Druckform
+  „Möhstinsdorf“ → Mösthinsdorf (S. 110).
+- Alle 97 verschiedenen Paare Ort → Gemeinde durchgesehen. Die nicht offensichtlichen Paare habe ich
+  unabhängig an den Gemeindeartikeln nachgeprüft (Beuditz, Naundorf → Kabelsketal; Krimpe, Gorsleben, Pfützthal,
+  Schwittersdorf → Salzatal; Trebitz → Petersberg/Ortschaft Wallwitz; Deutleben → Wettin-Löbejün; Braschwitz,
+  Plößnitz → Landsberg). Alle bestätigt.
+- Mehrdeutige Namen (Ostrau, Naundorf, Trebitz, Zscherben) sind nur über eindeutige Nachbarorte derselben
+  Straßenzeile aufgelöst (z. B. „K 2133 Ostrau - Drobitz - Kütten“ → Petersberg). Alle vier Auflösungen sind richtig.
+- 2 Orte bleiben „offen“: Friedrichsbad und „Zachswitzsch“. Hinweis: „Zachswitzsch“ ist vermutlich die
+  Druckform von Zaschwitz (Wettin-Löbejün, Ortschaft Wettin). Ein Alias wie bei Möhstinsdorf wäre möglich,
+  offen lassen ist aber vertretbar.
+- 33 Produktstandorte: jeweils aus Produktbezeichnung oder Objektüberschrift der Anlagen belegt, richtig.
+  Hinweis: Die BBS (23111) wird nach Anl. 2 S. 101 Leuna zugeordnet. Andere Standorte der BBS bildet das nicht ab.
+- Ortsteilverzeichnis: 325 Einträge, 18 von 20 Gemeinden. Quelle ist je Eintrag der Wikipedia-Gemeindeartikel
+  mit Abrufdatum, also eine Sekundärquelle. Für die Hauptsatzungen wäre sie bei Bedarf nachzuschärfen.
+
+**Hinweis zur Nutzung (kein Fehler):** `v_wert_gemeinde` enthält alle Ebenen (gesamt, budget, produkt, konto)
+sowie Anlagenwerte nebeneinander. Summen je Gemeinde sind nur mit Filter auf eine Ebene bzw. Planart sinnvoll.
+Produktstandorte gelten für alle Werte des Produkts. Mehrere Gemeinden einer Straßenzeile erscheinen als
+„A; B“ und werden nicht aufgeteilt.
+
+**Nicht geprüft:** Aufgabenart-Blocksummen. Die Tabelle `aufgabenart` ist in PR #12 noch leer und wird erst
+mit PR #8 geladen. Diese Prüfung gehört zur Prüfung von PR #8.
+
+**Altbefund am Rand (unverändert seit #6):** In `planaenderung` trägt der Saldo „Investitionsplan“
+(850.700 = −2.879.400 + 3.730.100) den Teil „VE“. Er ist keine VE-Summe. Der einzige VE-Posten ist 3.060.100 (K 2267).
+
 ## Werkzeuge (Reproduktion)
 
 Aus einem Checkout von PR #6 (DB und PDFs), z. B.:

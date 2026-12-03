@@ -1,0 +1,72 @@
+T9 Prüfungen – DB SHA-256 4d4a9c3e8e608919778cc9f3cbf8218877de458267a6f84ac6af59acbff3abdb
+OK   Textbeleg ruecklage_stand_2025 (HH2027_T1 S. 92)
+OK   Textbeleg ruecklage_zufuehrung_2025 (HH2027_T1 S. 92)
+OK   Textbeleg ruecklage_reste_2025 (HH2027_T1 S. 92)
+OK   Textbeleg ruecklage_ausgleich_2026 (HH2027_T1 S. 92)
+OK   Textbeleg ruecklage_stand_2026 (HH2027_T1 S. 92)
+OK   Textbeleg ruecklage_30mio (HH2027_T1 S. 92)
+OK   Textbeleg fipla_nicht_ausgeglichen (HH2027_T1 S. 92)
+OK   Textbeleg konsolidierungsmassnahmen (HH2027_T1 S. 92)
+OK   Textbeleg keine_deckungsreserve (HH2027_T1 S. 92)
+OK   Textbeleg kassenkredite_2028 (HH2027_T1 S. 92)
+OK   Textbeleg ausgleich_nicht_gesichert (HH2027_T1 S. 26)
+OK   Textbeleg vorlage_ruecklage (HH2027_VORLAGE S. 1)
+OK   Textbeleg vorlage_hkm (HH2027_VORLAGE S. 1)
+OK   Textbeleg eigenkapital (HH2027_T1 S. 22)
+OK   Textbeleg erheblichkeit_5mio (HH2027_T1 S. 10)
+OK   Textbeleg liqkredit_hoechstbetrag (HH2027_T1 S. 9)
+OK   Textbeleg gebundene_mittel (HH2027_T1 S. 35)
+OK   Textbeleg liqkredit_ab_2028 (HH2027_T1 S. 35)
+OK   Textbeleg verschuldung_2030 (HH2027_T1 S. 94)
+OK   Textbeleg schuldendienst (HH2027_T1 S. 94)
+OK   Textbeleg verbindlichkeiten_inv (HH2027_T1 S. 768)
+OK   Textbeleg verbindlichkeiten_liq (HH2027_T1 S. 768)
+OK   Textbeleg uebertragung_invest (HH2027_T1 S. 20)
+OK   Textbeleg liquiditaet_2025 (HH2027_T1 S. 20)
+OK   Textbeleg plan_2025 (HH2027_T1 S. 19)
+OK   Textbeleg nachtrag_2025 (HH2027_T1 S. 19)
+OK   Textbeleg ist_2025_besser (HH2027_T1 S. 19)
+OK   Textbeleg plan_2026 (HH2027_T1 S. 20)
+OK   Textbeleg nachtrag_2026 (HH2027_T1 S. 22)
+OK   Textbeleg personal_tarif (HH2027_T1 S. 93)
+OK   Textbeleg personal_kompensation (HH2027_T1 S. 93)
+OK   Textbeleg personalbudget (HH2027_T1 S. 37)
+OK   Textbeleg besetzung (HH2027_T1 S. 38)
+OK   Textbeleg hebesaetze_2011 (HH2027_ANL3 S. 2)
+OK   Textbeleg umlagegrundlagen (HH2027_ANL3 S. 3)
+OK   Textbeleg anl3_defizit (HH2027_ANL3 S. 21)
+OK   Textbeleg anl3_keine_ruecklagen (HH2027_ANL3 S. 21)
+OK   Textbeleg bud_0201_it (HH2027_T1 S. 19)
+OK   Textbeleg bud_s15_0201 (HH2027_T1 S. 15)
+OK   Textbeleg bud_s15_0204 (HH2027_T1 S. 15)
+OK   Textbeleg kredit_2025_text (HH2027_T1 S. 20)
+OK   Ergebnis = Erträge − Aufwendungen (alle Jahre)
+OK   Rücklagenrechnung S. 92 geht auf
+OK   Ausgleich 2026 (S. 92) = Jahresergebnis 2026 (S. 120)
+OK   Zuführung 2025 + Sonderrücklage 1.746,8 = Jahresergebnis 2025
+OK   Anl. 2: Ergebnis neu = Jahresergebnis 2027
+OK   Summe Teilhaushalte = Jahresergebnis 2025
+OK   Summe Teilhaushalte = Jahresergebnis 2026
+OK   Summe Teilhaushalte = Jahresergebnis 2027
+OK   Summe Teilhaushalte = Jahresergebnis 2028
+OK   Summe Teilhaushalte = Jahresergebnis 2029
+OK   Summe Teilhaushalte = Jahresergebnis 2030
+OK   Summe Teilhaushalte = Jahresergebnis 2027
+OK   Kontensumme Wirkung 2025→2027 = Δ Jahresergebnis
+OK   Zerlegung 2025→2027 vollständig
+OK   Zerlegung 2027→2030 vollständig
+OK   Finanzplan 2025: lfd + inv + fin = Änderung; Anfang + Änderung = Ende
+OK   Finanzplan 2026: lfd + inv + fin = Änderung; Anfang + Änderung = Ende
+OK   Finanzplan 2027: lfd + inv + fin = Änderung; Anfang + Änderung = Ende
+OK   Finanzplan 2028: lfd + inv + fin = Änderung; Anfang + Änderung = Ende
+OK   Finanzplan 2029: lfd + inv + fin = Änderung; Anfang + Änderung = Ende
+OK   Finanzplan 2030: lfd + inv + fin = Änderung; Anfang + Änderung = Ende
+OK   Bestand Ende 2025 + Änderungen 2026–2030 = Bestand Ende 2030
+OK   Produktmenge „Plan weit vom Ist“ identisch mit T8
+OK   Gruppen = Summe ungünstig
+OK   Planzeilen der 26 Produkte = Summe Abstand
+OK   Nachtrag 2025: 17.166,7 − 5.664,9 = 11.501,8
+OK   Nachtrag 2026: −35.456,1 − 2.656,2 = −38.112,3
+OK   Nachtrag 2026 = Ansatz 2026 im Plan 2027
+
+Ergebnis: alle OK (69/69)

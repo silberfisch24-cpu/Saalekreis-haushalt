@@ -66,7 +66,7 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
 - Auftrag Christian „Gegencheck mit allen Kommunen“; Koordinator: FC-6 mit den ersten Funden, danach fortschreiben.
 - Gefunden (8 größte Zahler): Leuna, Merseburg, Schkopau, Landsberg (nur vorl. HH 2026). Belege B85–B98, Quellen Q10–Q12.
 - Ergebnis: 2027 setzen die 4 Gemeinden 3,1 Mio. EUR mehr an als der Kreis (ohne Landsberg 0,8 Mio.). 2028 planen sie
-  25,2 Mio. EUR weniger als 2027, der Kreis insgesamt nur 7,65 Mio. weniger → übrige 16 Gemeinden müssten +32 % zahlen.
+  28,3 Mio. EUR weniger als im eigenen Ansatz 2027 (25,2 Mio. weniger als der Kreisansatz 2027), der Kreis insgesamt nur 7,65 Mio. weniger → übrige 16 Gemeinden müssten +32 % zahlen.
 - Nicht gefunden: Kabelsketal (nur Infovorlage), Teutschenthal (kein öffentliches Ratsinfo); Bad Dürrenberg, Wettin-Löbejün
   und die übrigen 12 Gemeinden in Arbeit.
 - Anfrage an die Kämmerei (Aufteilung 2028–2030 je Gemeinde) als Textbaustein: `/mnt/project-files/t7/Anfrage_Kaemmerei_Kreisumlage_2028-2030.md`.

@@ -308,7 +308,7 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   je Gemeinde. Spalte „Kreis 2027“ der Zeilen 6–7 = Anl. 3 S. 3, Summe der jeweiligen Gemeinden [R].
 - *Bewertung:* **2027 bestätigt.** Die vier Gemeinden setzen 2027 zusammen 3,1 Mio. EUR (4 %) mehr an als der Kreis; ohne
   Landsberg sind es 0,8 Mio. EUR (1 %). Gemeinden planen die Umlage also eher vorsichtig hoch. **Ab 2028 nicht gedeckt.**
-  Die vier Gemeinden planen 2028 zusammen 25,2 Mio. EUR weniger als 2027, vor allem Leuna (−25,8 Mio. EUR) und Schkopau
+  Die vier Gemeinden planen 2028 zusammen 28,3 Mio. EUR weniger als im eigenen Ansatz 2027 (25,2 Mio. weniger als der Kreisansatz 2027), vor allem Leuna (−25,8 Mio. EUR) und Schkopau
   (−2,8 Mio. EUR). Der Kreis plant insgesamt nur 7,65 Mio. EUR weniger. Damit verschärft der Gegencheck den Befund aus
   FC-5: Die restlichen 16 Gemeinden müssten 2028 rund 72,0 Mio. EUR statt 54,5 Mio. EUR zahlen (+32 %) [R]. Ob der Kreis
   andere Grundlagen nutzt, kann nur die Kämmerei beantworten. Die Prüfung der übrigen Gemeinden läuft weiter; FC-6 wird

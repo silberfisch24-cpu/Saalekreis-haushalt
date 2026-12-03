@@ -285,8 +285,8 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 
 **FC-6** · HH2027_ANL3 S. 3, Haushaltspläne der Gemeinden · **2027 bestätigt, ab 2028 nicht gedeckt (Teilprüfung)**
 - *Frage:* Passt die Kreisumlage, die der Kreis plant, zu dem, was die Gemeinden selbst in ihren Haushalten ansetzen?
-  Geprüft sind die 8 größten Zahler (Stand 03.12.2026). Für 4 davon ist ein Plan mit Kreisumlage öffentlich auffindbar.
-  Diese 4 zahlen nach Anl. 3 zusammen 56 % der Kreisumlage 2027.
+  Geprüft sind die 8 größten Zahler (Stand 03.12.2026). Für 6 davon ist ein Plan mit Kreisumlage öffentlich auffindbar.
+  Diese 6 zahlen nach Anl. 3 zusammen 64 % der Kreisumlage 2027.
 - *Zahlen (Mio. EUR, Kreis = Planung 2027 je Gemeinde, Anl. 3 S. 3; Gemeinde = eigener Ansatz Kreisumlage):*
 
   | Gemeinde | Kreis 2027 | Gemeinde 2027 | Δ 2027 | Gemeinde 2028 | Gemeinde 2029 | Gemeinde 2030 | Beleg |
@@ -295,24 +295,27 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   | Merseburg | 20,06 | 20,28 | +0,22 | 20,63 | 21,72 | 22,71 | B85, B88–B91 |
   | Landsberg³ | 9,94 | 12,20 | +2,26 | 12,20 | 12,20 | – | B87, B95–B97 |
   | Schkopau | 8,62 | 8,83 | +0,20 | 6,03 | 6,17 | – | B86, B92–B94 |
-  | Summe der 4 [R] | 69,19 | 72,26 | +3,07 | 44,01 | 52,42 | – | |
-  | Kabelsketal, Teutschenthal, Bad Dürrenberg, Wettin-Löbejün | 23,87 | nicht gefunden⁴ | | | | | B98 |
+  | Bad Dürrenberg⁶ | 5,13 | 5,24 | +0,12 | 5,05 | 5,05 | – | B99–B102 |
+  | Wettin-Löbejün | 5,04 | 5,00 | −0,04 | 5,00 | 5,00 | – | B103–B106 |
+  | Summe der 6 [R] | 79,36 | 82,50 | +3,14 | 54,06 | 62,47 | – | |
+  | Kabelsketal, Teutschenthal | 13,71 | nicht gefunden⁴ | | | | | B98 |
   | übrige 12 Gemeinden | 30,59 | noch nicht geprüft | | | | | [R] |
   | Kreis gesamt (Konto 418200) | 123,65 | | | 116,00⁵ | 116,00⁵ | 125,00⁵ | B14, B76–B78 |
 
   ³ Landsberg hat keinen beschlossenen Haushalt 2026; Werte aus dem vorläufigen Haushaltsplan 2026 (Stand 08.06.2026),
   der pauschal 12,2 Mio. EUR fortschreibt. ⁴ Bis 03.12.2026 kein Plan mit Kreisumlage gefunden: Teutschenthal hat kein
-  öffentliches Ratsinfo, Kabelsketal für 2026 nur die Informationsvorlage IV/0173/2026; bei Bad Dürrenberg und
-  Wettin-Löbejün läuft die Suche. Was nicht veröffentlicht ist, klärt die Anfrage an die
-  Kämmerei (`/mnt/project-files/t7/Anfrage_Kaemmerei_Kreisumlage_2028-2030.md`). ⁵ Kreisplan gesamt, ohne Aufteilung
-  je Gemeinde. Spalte „Kreis 2027“ der Zeilen 6–7 = Anl. 3 S. 3, Summe der jeweiligen Gemeinden [R].
-- *Bewertung:* **2027 bestätigt.** Die vier Gemeinden setzen 2027 zusammen 3,1 Mio. EUR (4 %) mehr an als der Kreis; ohne
-  Landsberg sind es 0,8 Mio. EUR (1 %). Gemeinden planen die Umlage also eher vorsichtig hoch. **Ab 2028 nicht gedeckt.**
-  Die vier Gemeinden planen 2028 zusammen 28,3 Mio. EUR weniger als im eigenen Ansatz 2027 (25,2 Mio. weniger als der Kreisansatz 2027), vor allem Leuna (−25,8 Mio. EUR) und Schkopau
-  (−2,8 Mio. EUR). Der Kreis plant insgesamt nur 7,65 Mio. EUR weniger. Damit verschärft der Gegencheck den Befund aus
-  FC-5: Die restlichen 16 Gemeinden müssten 2028 rund 72,0 Mio. EUR statt 54,5 Mio. EUR zahlen (+32 %) [R]. Ob der Kreis
-  andere Grundlagen nutzt, kann nur die Kämmerei beantworten. Die Prüfung der übrigen Gemeinden läuft weiter; FC-6 wird
-  fortgeschrieben. [B]
+  öffentliches Ratsinfo, Kabelsketal für 2026 nur die Informationsvorlage IV/0173/2026. Was nicht veröffentlicht ist,
+  klärt die Anfrage an die Kämmerei (`/mnt/project-files/t7/Anfrage_Kaemmerei_Kreisumlage_2028-2030.md`).
+  ⁵ Kreisplan gesamt, ohne Aufteilung je Gemeinde. ⁶ Haushaltsplan 2026 im Stand 16.09.2025, der dem Stadtrat am
+  20.11.2025 zur Beschlussempfehlung vorlag (BV 78-8-2025). Spalte „Kreis 2027“ der Zeilen 8–9 = Anl. 3 S. 3, Summe der
+  jeweiligen Gemeinden [R].
+- *Bewertung:* **2027 bestätigt.** Die sechs Gemeinden setzen 2027 zusammen 3,1 Mio. EUR (4 %) mehr an als der Kreis;
+  ohne Landsberg sind es 0,9 Mio. EUR (1 %). Gemeinden planen die Umlage also eher vorsichtig hoch. **Ab 2028 nicht
+  gedeckt.** Die sechs Gemeinden planen 2028 zusammen 28,4 Mio. EUR weniger als im eigenen Ansatz 2027 (25,3 Mio.
+  weniger als der Kreisansatz 2027), vor allem Leuna (−25,8 Mio. EUR) und Schkopau (−2,8 Mio. EUR). Der Kreis plant
+  insgesamt nur 7,65 Mio. EUR weniger. Damit verschärft der Gegencheck den Befund aus FC-5: Die restlichen 14 Gemeinden
+  müssten 2028 rund 61,9 Mio. EUR statt 44,3 Mio. EUR zahlen (+40 %) [R]. Ob der Kreis andere Grundlagen nutzt, kann
+  nur die Kämmerei beantworten. Die Prüfung der übrigen Gemeinden läuft weiter; FC-6 wird fortgeschrieben. [B]
 
 ## 7. Lücken, offene Punkte, Befunde
 
@@ -361,6 +364,12 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 - Q12 Stadt Landsberg: vorläufiger Haushaltsplan 2026, Informationsvorlage IV/253/2026 (Finanzausschuss 15.06.2026),
   Anlage Ergebnisplan Stand 08.06.2026 (`EXT_LANDSBERG_VORL_HH2026`, Seite 5 von 7, Konto 537200),
   `ratsinfo.kitu-genossenschaft.de/landsberg_bi/getfile.asp?id=29761&type=do`, abgerufen 03.12.2026.
+- Q13 Stadt Bad Dürrenberg: Haushaltsplan 2026, Stand 16.09.2025, Anlage zu BV 78-8-2025 (Stadtrat 20.11.2025)
+  (`EXT_BADDUERRENBERG_HHPLAN_2026`, Seite = PDF-Seite; Ergebnisplan, Konto 537200, S. 108),
+  `stadt-bad-duerrenberg.mein-intra.net/data/file/councilservice/9/0/4/6/Haushaltsplan_Stand_16.09.2025_Anlage-Link.pdf`, abgerufen 03.12.2026.
+- Q14 Stadt Wettin-Löbejün: Haushaltsplan 2026, Anlage zur 13. Sitzung des Stadtrates (`EXT_WETTINLOEBEJUEN_HHPLAN_2026`,
+  Seite = PDF-Seite; Teilergebnisplan 611100, Konto 53720000, S. 154),
+  `stadt-wettin-loebejuen.mein-intra.net/data/file/councilservice/1/0/9/9/9/3/Haushalt_2026_Stadt_W-L.pdf`, abgerufen 03.12.2026.
 - Q4 (nur Hinweis, keine Datenbasis; Hebesatzangabe durch Q6 nicht bestätigt) Börse Express, „Gewerbesteuer-Krise: Kommunen verlieren Millionen …“,
   `boerse-express.com/news/articles/gewerbesteuer-krise-kommunen-verlieren-millionen-koenigswinter-erhoeht-saetze-915942`
   (Hebesatz Leuna von 470 auf 520 v. H. ab 01/2027; Datum der Meldung unklar).

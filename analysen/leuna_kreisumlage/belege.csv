@@ -96,4 +96,12 @@ B94,Kreisumlage Schkopau (Plan lt. Gemeinde Schkopau),2029,6169300,EUR,EXT_SCHKO
 B95,Kreisumlage Landsberg (vorl. Plan lt. Stadt Landsberg),2027,12200000,EUR,EXT_LANDSBERG_VORL_HH2026,5,Fakt,"Konto 537200; vorläufiger, nicht beschlossener Plan, Stand 08.06.2026"
 B96,Kreisumlage Landsberg (vorl. Plan lt. Stadt Landsberg),2028,12200000,EUR,EXT_LANDSBERG_VORL_HH2026,5,Fakt,Konto 537200
 B97,Kreisumlage Landsberg (vorl. Plan lt. Stadt Landsberg),2029,12200000,EUR,EXT_LANDSBERG_VORL_HH2026,5,Fakt,Konto 537200; 2030 nicht geplant
-B98,"Kreisumlage Kabelsketal, Teutschenthal, Bad Dürrenberg, Wettin-Löbejün (Planung Kreis, Summe)",2027,23871965,EUR,HH2027_ANL3,3,Rechnung,6.893.919 + 6.812.165 + 5.127.608 + 5.038.273 EUR
+B98,"Kreisumlage Kabelsketal, Teutschenthal (Planung Kreis, Summe)",2027,13706084,EUR,HH2027_ANL3,3,Rechnung,6.893.919 + 6.812.165 EUR
+B99,Kreisumlage Bad Dürrenberg (Planung Kreis),2027,5127608,EUR,HH2027_ANL3,3,Fakt,Tabelle je Gemeinde
+B100,Kreisumlage Bad Dürrenberg (Plan lt. Stadt Bad Dürrenberg),2027,5243300,EUR,EXT_BADDUERRENBERG_HHPLAN_2026,108,Fakt,"Ergebnisplan Konto 537200; Plan Stand 16.09.2025"
+B101,Kreisumlage Bad Dürrenberg (Plan lt. Stadt Bad Dürrenberg),2028,5046100,EUR,EXT_BADDUERRENBERG_HHPLAN_2026,108,Fakt,Ergebnisplan Konto 537200
+B102,Kreisumlage Bad Dürrenberg (Plan lt. Stadt Bad Dürrenberg),2029,5049300,EUR,EXT_BADDUERRENBERG_HHPLAN_2026,108,Fakt,Ergebnisplan Konto 537200; 2030 nicht geplant
+B103,Kreisumlage Wettin-Löbejün (Planung Kreis),2027,5038273,EUR,HH2027_ANL3,3,Fakt,Tabelle je Gemeinde
+B104,Kreisumlage Wettin-Löbejün (Plan lt. Stadt Wettin-Löbejün),2027,5000000,EUR,EXT_WETTINLOEBEJUEN_HHPLAN_2026,154,Fakt,Teilergebnisplan 611100 Konto 53720000
+B105,Kreisumlage Wettin-Löbejün (Plan lt. Stadt Wettin-Löbejün),2028,5000000,EUR,EXT_WETTINLOEBEJUEN_HHPLAN_2026,154,Fakt,Teilergebnisplan 611100 Konto 53720000
+B106,Kreisumlage Wettin-Löbejün (Plan lt. Stadt Wettin-Löbejün),2029,5000000,EUR,EXT_WETTINLOEBEJUEN_HHPLAN_2026,154,Fakt,Teilergebnisplan 611100 Konto 53720000; 2030 nicht geplant

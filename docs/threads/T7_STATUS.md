@@ -28,9 +28,15 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
 - P-T7-03 FAG 2027 / Übergangs-FAG (= P-R04)
 - P-T7-04 Gewerbesteuer-Istaufkommen Leuna je Jahr
 
+## Für Christians PC (heute Abend, gebündelt durch den Koordinator)
+1. Hebesatzsatzung bzw. Haushaltssatzung der Stadt Leuna: Gewerbesteuer-Hebesatz 2023, 2024, 2025 (und 2027) – amtliche Fundstelle (Amtsblatt/Website Leuna) → P-T7-01
+2. Statistisches Landesamt LSA: Festsetzung FAG 2026 / vorläufige Berechnung 2027 für den Saalekreis (Bedarfsmesszahl, Umlagekraftmesszahl) und für Leuna (Steuerkraftmesszahl, Bedarfsmesszahl, Finanzausgleichsumlage); zeigt, ob die FAU in die Umlagekraftmesszahl eingeht → P-T7-02. Liegt vermutlich auch der Kämmerei des Kreises (Amt für Finanzen) vor.
+3. landesrecht.sachsen-anhalt.de / GVBl. LSA: Ist ein FAG 2027 bzw. Übergangs-FAG 2027/2028 beschlossen? Wenn ja: Sätze in §§ 12, 14, 15 geändert? → P-T7-03 (= P-R04)
+4. Optional: Gewerbesteuer-Istaufkommen Leuna 2023–2025 (Jahresrechnung Leuna oder StaLa Kassenstatistik) → P-T7-04
+
 ## Anfragen an andere Threads
 - T2: Ansicht „Leuna & Kreisumlage“ im Haushaltsatlas aus `wirkungsmodell.json` + `belege.csv` (Vorschlag in PR)
-- P: Gegenprüfung der visuell gelesenen Scan-Werte B24–B32, B40
+- P: Prüfung PR #22 inkl. der visuell gelesenen Scan-Werte B24–B32, B40 (laut Koordinator vor Merge)
 
 ## Nächster Schritt
 - Nach Klärung P-T7-01/02 Rechenbeispiel auf Leunas echten Hebesatz und Variante A/B festlegen.

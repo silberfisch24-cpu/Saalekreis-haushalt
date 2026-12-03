@@ -7,7 +7,8 @@
 ## Rollen
 - **Christian** – Auftraggeber, fachliche Abnahme, lädt Quell-PDFs über die GitHub-Website nach `raw/pdf/` hoch (E-008).
 - **Koordinator (Master, T0)** – stimmt sich mit Christian ab, startet Threads und vergibt Aufträge, gibt Arbeit frei,
-  überwacht, dass die Threads sich abstimmen, darf PRs mergen und pushen. **Programmiert und recherchiert nicht selbst.**
+  überwacht, dass die Threads sich abstimmen. **Programmiert und recherchiert nicht selbst.** Mergt PRs nur mit Christians
+  Freigabe für die jeweilige PR-Nummer (siehe Spielregel 3).
 - **Ausführende Threads** – arbeiten je einen Auftrag ab, auf eigenem Branch, und liefern per Pull Request.
 
 ## Threads (Zuständigkeiten)
@@ -21,27 +22,37 @@
 | T4 | **Analyse Stellenplan & Personal** | Stellen, Mehrungen, Besetzung, Personalaufwand | `analysen/personal/` |
 | T5 | **Freiwillige Leistungen & Einstufung** | Tabelle `aufgabenart`: Pflicht/freiwillig je Position mit Rechtsgrundlage | `analysen/aufgabenart/`, `data/aufgabenart.csv` |
 | T6 | **Dashboard & Darstellung** | Interaktive Auswertungen auf DB-Basis | `dashboard/` |
+| K | **Konzept & Entscheidungen** | Konzeptfragen aufbereiten, Entscheidungsvorlagen für Christian; **Entscheidungen trifft nur Christian** | keine eigenen Pfade |
+| P | **Unabhängige Prüfung Datenbasis 2027** | Prüfung der DB-Daten HH 2027 gegen die Original-PDFs, unabhängig von T2 | `docs/pruefung/` |
+| R | **Rechtsgrundlagen LSA** | Rechtliches Hintergrundwissen: Haushaltsrecht der Kommunen und Aufgaben der Landkreise in Sachsen-Anhalt | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/threads/R_STATUS.md` |
 
 Alle Threads sind Claude-Code-Sessions in der Cloud.
 
 ### Namen und Nummern (Vorgabe Christian, 03.12.2026)
-- Jeder Thread-Name lautet `Tx – <Zuständigkeit>` (Thread-Name = Auftragsnummer). Die Namen vergibt der Koordinator.
-- Aktuelle Threads (Stand 03.12.2026):
+- Jeder Thread-Name lautet `<Kennung> – <Zuständigkeit>` (Thread-Name = Auftragsnummer). Die Namen vergibt der Koordinator.
+- Aktuelle Threads (Stand 03.12.2026, Titel wie im Projekt):
 
 | Thread-Name | Auftrag | Zuständigkeit |
 |---|---|---|
 | `T0 – Führungsdokumente aktualisieren` | Pflege der Führungsdokumente im Auftrag des Koordinators | T0 |
 | `T1 – Quellen` | `T1_AUFTRAG.md`, Status `T1_STATUS.md` | T1 |
 | `T2 – Parser & Datenbank (HH 2027)` | `T2_AUFTRAG.md` (zunächst nur HH 2027), Status `T2_STATUS.md` | T2 |
+| `T3 – Analyse Jugendhilfe` | `T3_T6_AUFTRAEGE.md`, Status `T3_STATUS.md` | T3 |
+| `T4 – Stellenplan & Personal` | `T3_T6_AUFTRAEGE.md`, Status `T4_STATUS.md` | T4 |
+| `T5 – Einstufung Pflicht/freiwillig` | `T3_T6_AUFTRAEGE.md`, Status `T5_STATUS.md` | T5 |
+| `K – Konzept & Entscheidungen` | Entscheidungsvorlagen für Christian, Ergebnisse in `docs/03_ENTSCHEIDUNGEN.md` | K |
+| `P – Unabhängige Prüfung Datenbasis 2027` | Prüfbericht `docs/pruefung/` | P |
+| `R – Rechtsgrundlagen LSA` | `docs/06_RECHTSGRUNDLAGEN.md`, Status `R_STATUS.md` | R |
 
 - Je Nummer ist höchstens **ein Thread aktiv**; Folgeaufträge laufen im selben Thread oder unter derselben Nummer.
-- T3–T6 erhalten Namen nach demselben Muster, wenn der Koordinator sie startet. Neue Nummern (T7 …) nur durch den Koordinator,
-  mit Eintrag in dieser Tabelle.
+- T6 erhält seinen Namen nach demselben Muster, wenn der Koordinator ihn startet. Neue Kennungen nur durch den Koordinator,
+  mit Eintrag in beiden Tabellen.
 
 ## Spielregeln für jeden Thread
 1. **Start:** `CLAUDE.md`, `docs/00_PROJEKTAUFTRAG.md`, `docs/01_PHASENPLAN.md`, dieses Dokument und den eigenen Auftrag lesen.
 2. **Zuständigkeit:** Nur in den eigenen Pfaden schreiben. Bedarf an anderen Bereichen → an den Koordinator bzw. Eintrag in `docs/threads/Tx_STATUS.md` unter „Anfragen an andere Threads“.
-3. **Lieferung:** eigener Branch, Pull Request; gemergt wird durch den Koordinator (oder Christian).
+3. **Lieferung und Merge:** eigener Branch, Pull Request. **Gemergt wird nur mit Christians Freigabe für die jeweilige
+   PR-Nummer** (z. B. „#12 freigegeben“); eine allgemeine oder vom Koordinator weitergegebene Zusage ersetzt das nicht.
 4. **Ende jeder Session:** `docs/threads/Tx_STATUS.md` aktualisieren (Erledigt · Ergebnisse · Befunde · Nächster Schritt · Anfragen) und committen.
 5. **Befunde** (Widersprüche, Auffälligkeiten) gehen zusätzlich an den Koordinator → `docs/05_OFFENE_PUNKTE.md`.
 6. **Zahlen** nur aus `db/haushalt.sqlite` bzw. Originaldokumenten, nie aus anderen Analysen oder Erinnerung.
@@ -50,7 +61,8 @@ Alle Threads sind Claude-Code-Sessions in der Cloud.
 
 ## Ablauf
 Christian ↔ Koordinator klären Ziel und Prioritäten → Koordinator startet Thread mit Auftrag → Thread arbeitet auf eigenem
-Branch, aktualisiert STATUS, öffnet PR → Koordinator prüft, merged, aktualisiert Phasenplan, erteilt nächsten Auftrag.
+Branch, aktualisiert STATUS, öffnet PR → Koordinator prüft und legt den PR Christian vor → Merge erst nach Christians Freigabe
+für diese PR-Nummer → Koordinator aktualisiert Phasenplan, erteilt nächsten Auftrag.
 
 ## Quellen ins Repo bringen
 Ratsinfo blockt Cloud-Zugriffe, der Drive-Connector lädt max. 10 MB, der Chat-Upload wandelt große PDFs in .txt um.

@@ -12,6 +12,10 @@
 | P-07 | HH 2027 Dateinamen | Dateien in `raw/pdf/` heißen `2027_Beschluss_…`, die Satzung ist aber erst am 09.12.2026 zur Beschlussfassung (Stand 03.12.2026 nicht beschlossen). | T1: Dateinamen/Manifest prüfen (z. B. `2027_Vorlage_…`) oder Stand im Manifest kennzeichnen; T2: Planstand als Vorlage erfassen; nach 09.12.2026 Beschluss nachtragen (Änderungen in der Sitzung?) |
 | P-08 | HH 2027, Straßenbahn Linie 5 (Befund T5, PR #25) | Ergebnis 2025 im Konto 54711.531602: 318 TEUR werden durch die Tabelle HH 2027 Teil I S. 70–71 nicht erklärt (2026/2027 netto deckungsgleich mit S. 71). | Nachfrage Verwaltung bzw. Jahresabschluss 2025 |
 | P-09 | HH 2027, Investitionszuschuss Klinikum 2025 (Befund T5, PR #25) | Vorbericht HH 2027 Teil I S. 19: 2,5 Mio. EUR; Konto S. 301: 2,0 Mio. EUR. | Klären, welcher Betrag gilt (Nachtrag, Teilbetrag?) |
+| P-11 | HH 2027 Anl 3 Anh 2, Leuna (BEF-T7-01) | Saldo lfd. Verwaltungstätigkeit Leuna 2023: Anh. 2 176.308,1 TEUR vs. Leuna-Schreiben (Anl 3 Anh 3 Teil 1, Scan PDF-S. 30–37) 176.322.141,95 EUR. | Abweichung klären (Rundung/Stand?) |
+| P-12 | HH 2027 Anl 3 (BEF-T7-02) | Einheitenfehler: S. 7 „Mio. EUR“ statt TEUR; S. 9 „TEUR“ statt Mio. EUR. | Bei Auswertung beachten; ggf. Hinweis an Verwaltung |
+| P-13 | HH 2027 Anl 3 Anh 1 (BEF-T7-03) | S. 5–7 leer; keine Hebesatz-Tabelle je Gemeinde enthalten. | Hebesätze aus anderer Quelle (siehe P-T7-01 in `T7_STATUS.md`) |
+| P-14 | HH 2027 Anl 3 S. 1 (BEF-T7-04) | FAG zitiert „vom 28.03.2024“, Bekanntmachung laut Fundstelle 20.03.2024. | Fundstelle prüfen (Thread R) |
 | P-05 | HH 2027 | Entwurf (Einbringung) vs. Beschlussfassung: Anl. 2 listet Änderungen zum Entwurf – beide Planstände getrennt abbilden. | Phase 1/2 |
 
 ## Geklärt

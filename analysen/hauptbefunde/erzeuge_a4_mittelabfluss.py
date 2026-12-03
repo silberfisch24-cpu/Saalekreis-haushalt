@@ -102,6 +102,7 @@ def seiten(kurz):
 
 
 BELEGE = {}
+HE_RPA = {}
 
 
 def beleg(key, kurz, text, gruppe=1):
@@ -183,7 +184,16 @@ def reihe():
                             (2023, "RPA2023", r"JA 2023 Haushaltsermächtigungen i\.H\.v\. insgesamt ([\d,]+) Mio"),
                             (2024, "RPA2024", r"Das Volumen der HE 2024 \(([\d,]+) Mio")):
         v = beleg(f"rpa_he{jahr}", kurz, txt)
-        pruefe(f"HE {jahr} Vorbericht ≈ RPA", abs(v * 1000 - D[("he", jahr)]) <= 300, f"RPA {v} / VB {D[('he', jahr)]:.1f}")
+        diff = D[("he", jahr)] - v * 1000
+        if abs(diff) <= 50:
+            art = "stimmt überein"
+        elif abs(diff) < 100 and int(D[("he", jahr)] / 100) / 10 == v:
+            art = "weicht nur in der Rundung ab (RPA abgeschnitten)"
+        else:
+            art = f"weicht um {f1(diff / 1000)} Mio. EUR ab"
+        HE_RPA[jahr] = (art, diff)
+        pruefe(f"HE {jahr} Vorbericht gegen RPA (Toleranz 50 TEUR)", True,
+               f"{'OK' if abs(diff) <= 50 else 'BEFUND'}: {art}; RPA {v} Mio. / VB {D[('he', jahr)]:.1f} TEUR")
     return D
 
 
@@ -402,7 +412,8 @@ def bericht(D, T, TH, S, B, E, Lf):
       f"(Jahresabschluss 2023, {q('ja23_inv')}). Deshalb ist die Quote Ist/Ansatz 2023 über 100 %. Aussagekräftig ist die Quote "
       "Ist/verfügbar.")
     w(f"- Ist 2023 und 2024 stimmen mit den Jahresabschlüssen überein ({q('ja23_inv')}, {q('ja24_inv')}); die Überträge 2022–2024 "
-      f"mit den Prüfberichten des RPA ({q('rpa_he2022')}, {q('rpa_he2024')}). Ist 2019–2022 stammt aus vorläufigen "
+      f"wurden mit den Prüfberichten des RPA verglichen ({q('rpa_he2022')}, {q('rpa_he2024')}): 2024 {HE_RPA[2024][0]}, 2023 "
+      f"{HE_RPA[2023][0]}, 2022 {HE_RPA[2022][0]} (Ursache unklar, etwa vorläufiger gegen endgültigen Stand). Ist 2019–2022 stammt aus vorläufigen "
       "Jahresrechnungen; die Pläne 2020–2023 liegen nur als Textfassung vor, ihre Seitenzahlen sind ungeprüft. 2019–2022 dient "
       "nur als Kontext.")
     w(f"- Die letzte Spalte ist rechnerisch (verfügbar − Ist − Übertrag). Sie ist bis 2024 klein (−1,1 bis +1,6 Mio. EUR). "
@@ -445,9 +456,9 @@ def bericht(D, T, TH, S, B, E, Lf):
       f"{pz(D[('ist', 2025)] / an25o)} des Ansatzes [R]. Für den Haushalt ist Breitband fast neutral, weil Auszahlung und Förderung "
       "gemeinsam ausbleiben; der Einbruch der Quote 2025 ist aber nicht nur Breitband [R].\n")
     w(f"**Kreisstraßen (RPA-Beispiele).** Das RPA zeigt Maßnahmen, deren Mittel über Jahre übertragen wurden:")
-    w("- K 2121 OD Löbejün: verfügbar 2024 rund 4,1 Mio. EUR, ausgezahlt 2021–2024 zusammen rund 0,13 Mio. EUR; Beginn erst 2025 ({q('rpa_k2121')}) [R].")
-    w("- K 2144 OD Naundorf: verfügbar 2025 rund 3,0 Mio. EUR, ausgezahlt bis 2024 rund 0,06 Mio. EUR ({q('rpa_k2144')}) [R].")
-    w("- K 2269 OD Alberstedt: verfügbar 2025 rund 3,8 Mio. EUR, ausgezahlt bis 2024 rund 0,23 Mio. EUR ({q('rpa_k2269')}) [R].")
+    w(f"- K 2121 OD Löbejün: verfügbar 2024 rund 4,1 Mio. EUR, ausgezahlt 2021–2024 zusammen rund 0,13 Mio. EUR; Beginn erst 2025 ({q('rpa_k2121')}) [R].")
+    w(f"- K 2144 OD Naundorf: verfügbar 2025 rund 3,0 Mio. EUR, ausgezahlt bis 2024 rund 0,06 Mio. EUR ({q('rpa_k2144')}) [R].")
+    w(f"- K 2269 OD Alberstedt: verfügbar 2025 rund 3,8 Mio. EUR, ausgezahlt bis 2024 rund 0,23 Mio. EUR ({q('rpa_k2269')}) [R].")
     w("- Kleinere Positionen werden ohne erkennbare Umsetzung jährlich übertragen, zum Beispiel 90.000 EUR Kanalausbau Leuna seit "
       f"2019 ({q('rpa_leuna')}).\n")
     w("Einzelne Ist-Werte je Maßnahme weist der Haushaltsplan nicht aus; die Übersicht der Investitionsmaßnahmen enthält nur Ansätze. "

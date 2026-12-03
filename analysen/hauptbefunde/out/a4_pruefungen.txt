@@ -34,11 +34,11 @@ OK   Ansatz 2023 Vorbericht = Satzung lt. JA
 OK   Beleg ja24_satz REG_2024_JA_Jahresabschluss S. 54
 OK   Ansatz 2024 Vorbericht = Satzung lt. JA 
 OK   Beleg rpa_he2022 REG_2023_JA_Pruefbericht S. 14
-OK   HE 2022 Vorbericht ≈ RPA RPA 28.5 / VB 28769.0
+OK   HE 2022 Vorbericht gegen RPA (Toleranz 50 TEUR) BEFUND: weicht um 0,3 Mio. EUR ab; RPA 28.5 Mio. / VB 28769.0 TEUR
 OK   Beleg rpa_he2023 REG_2023_JA_Pruefbericht S. 14
-OK   HE 2023 Vorbericht ≈ RPA RPA 22.5 / VB 22582.9
+OK   HE 2023 Vorbericht gegen RPA (Toleranz 50 TEUR) BEFUND: weicht nur in der Rundung ab (RPA abgeschnitten); RPA 22.5 Mio. / VB 22582.9 TEUR
 OK   Beleg rpa_he2024 REG_2024_JA_Pruefbericht_RPA S. 12
-OK   HE 2024 Vorbericht ≈ RPA RPA 24.1 / VB 24117.1
+OK   HE 2024 Vorbericht gegen RPA (Toleranz 50 TEUR) OK: stimmt überein; RPA 24.1 Mio. / VB 24117.1 TEUR
 OK   Quote 2019 zwischen 0 und 1 
 OK   Quote 2020 zwischen 0 und 1 
 OK   Quote 2021 zwischen 0 und 1 

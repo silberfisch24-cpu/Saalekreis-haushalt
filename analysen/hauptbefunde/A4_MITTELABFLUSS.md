@@ -29,7 +29,7 @@ Belege: Ansätze aus der Haushaltssatzung des Jahres (Vorbericht des Folgeplans)
 Lesehilfe und Grenzen:
 - Ansatz = beschlossene Satzung ohne Nachträge, damit alle Jahre gleich behandelt werden. Nachträge: 2025 +0,4 Mio. EUR auf 60,1 (REG_2025_NT1_HH_Plan_Lesefassung S. 21), 2026 −5,9 Mio. EUR auf 22,2 (HH2026_NT1 S. 52); für 2019–2024 sind Nachträge nicht erfasst.
 - Das Ist enthält auch Auszahlungen auf Ermächtigungen der Vorjahre und über- oder außerplanmäßige Mittel (Jahresabschluss 2023, REG_2023_JA_Jahresabschluss S. 88). Deshalb ist die Quote Ist/Ansatz 2023 über 100 %. Aussagekräftig ist die Quote Ist/verfügbar.
-- Ist 2023 und 2024 stimmen mit den Jahresabschlüssen überein (REG_2023_JA_Jahresabschluss S. 88, REG_2024_JA_Jahresabschluss S. 94); die Überträge 2022–2024 mit den Prüfberichten des RPA (REG_2023_JA_Pruefbericht S. 14, REG_2024_JA_Pruefbericht_RPA S. 12). Ist 2019–2022 stammt aus vorläufigen Jahresrechnungen; die Pläne 2020–2023 liegen nur als Textfassung vor, ihre Seitenzahlen sind ungeprüft. 2019–2022 dient nur als Kontext.
+- Ist 2023 und 2024 stimmen mit den Jahresabschlüssen überein (REG_2023_JA_Jahresabschluss S. 88, REG_2024_JA_Jahresabschluss S. 94); die Überträge 2022–2024 wurden mit den Prüfberichten des RPA verglichen (REG_2023_JA_Pruefbericht S. 14, REG_2024_JA_Pruefbericht_RPA S. 12): 2024 stimmt überein, 2023 weicht nur in der Rundung ab (RPA abgeschnitten), 2022 weicht um 0,3 Mio. EUR ab (Ursache unklar, etwa vorläufiger gegen endgültigen Stand). Ist 2019–2022 stammt aus vorläufigen Jahresrechnungen; die Pläne 2020–2023 liegen nur als Textfassung vor, ihre Seitenzahlen sind ungeprüft. 2019–2022 dient nur als Kontext.
 - Die letzte Spalte ist rechnerisch (verfügbar − Ist − Übertrag). Sie ist bis 2024 klein (−1,1 bis +1,6 Mio. EUR). **2025 bleiben 20,8 Mio. EUR ungeklärt** [R]. Das passt zu einem Verfall oder Abgang nicht benötigter Ermächtigungen (etwa Breitband, Abschnitt 3), ist aber im Plan nicht erläutert [KI]. → Frage an die Kämmerei.
 
 ## 2. Nach Teilhaushalten 2024 und 2025
@@ -57,9 +57,9 @@ Belege: Ansatz 2024 aus HH 2025, Teilfinanzplan A je Teilhaushalt (REG_2025_Besc
 **Breitband „Graue Flecken“ 2025.** Angesetzt waren 31,1 Mio. EUR, davon 31,0 Mio. EUR Fördermittel von Bund und Land (HH2026_T1 S. 124). Im ganzen TH 05 flossen 2025 nur 1,3 Mio. EUR ab (HH2027_T1 S. 496). Ohne Breitband lag 2025 der Ansatz bei 29,1 Mio. EUR und das Ist bei höchstens 11,8, mindestens 10,5 Mio. EUR, die Quote also zwischen 36 % und 40 % des Ansatzes [R]. Für den Haushalt ist Breitband fast neutral, weil Auszahlung und Förderung gemeinsam ausbleiben; der Einbruch der Quote 2025 ist aber nicht nur Breitband [R].
 
 **Kreisstraßen (RPA-Beispiele).** Das RPA zeigt Maßnahmen, deren Mittel über Jahre übertragen wurden:
-- K 2121 OD Löbejün: verfügbar 2024 rund 4,1 Mio. EUR, ausgezahlt 2021–2024 zusammen rund 0,13 Mio. EUR; Beginn erst 2025 ({q('rpa_k2121')}) [R].
-- K 2144 OD Naundorf: verfügbar 2025 rund 3,0 Mio. EUR, ausgezahlt bis 2024 rund 0,06 Mio. EUR ({q('rpa_k2144')}) [R].
-- K 2269 OD Alberstedt: verfügbar 2025 rund 3,8 Mio. EUR, ausgezahlt bis 2024 rund 0,23 Mio. EUR ({q('rpa_k2269')}) [R].
+- K 2121 OD Löbejün: verfügbar 2024 rund 4,1 Mio. EUR, ausgezahlt 2021–2024 zusammen rund 0,13 Mio. EUR; Beginn erst 2025 (REG_2024_JA_Pruefbericht_RPA S. 13) [R].
+- K 2144 OD Naundorf: verfügbar 2025 rund 3,0 Mio. EUR, ausgezahlt bis 2024 rund 0,06 Mio. EUR (REG_2024_JA_Pruefbericht_RPA S. 13) [R].
+- K 2269 OD Alberstedt: verfügbar 2025 rund 3,8 Mio. EUR, ausgezahlt bis 2024 rund 0,23 Mio. EUR (REG_2024_JA_Pruefbericht_RPA S. 13) [R].
 - Kleinere Positionen werden ohne erkennbare Umsetzung jährlich übertragen, zum Beispiel 90.000 EUR Kanalausbau Leuna seit 2019 (REG_2023_JA_Pruefbericht S. 14).
 
 Einzelne Ist-Werte je Maßnahme weist der Haushaltsplan nicht aus; die Übersicht der Investitionsmaßnahmen enthält nur Ansätze. Eine Quote je Maßnahme braucht die Übersicht der übertragenen Ermächtigungen aus dem Jahresabschluss (Anlage) oder eine Liste der Kämmerei.

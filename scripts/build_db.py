@@ -24,7 +24,20 @@ from hhlib import page_texts, sha256  # noqa: E402
 # Je Haushaltsjahr eine eigene DB (gleiches Schema), damit bestehende Auswertungen ohne planjahr-Filter
 # unverändert bleiben. 2027 = Vorlage BV 062/2026 (E-013); 2026 = Beschluss BV 871/2025, Nachtrag 1 als planaenderung.
 JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
-         2026: dict(db="haushalt_2026.sqlite", stand="Beschluss", t1="HH2026_T1")}
+         2026: dict(db="haushalt_2026.sqlite", stand="Beschluss", t1="HH2026_T1"),
+         2025: dict(db="haushalt_2025.sqlite", stand="Beschluss", t1="HH2025_T1"),
+         2024: dict(db="haushalt_2024.sqlite", stand="Beschluss", t1="HH2024_KF")}
+# Tabellen, deren Inhalt für ein Planjahr noch nicht geprüft/freigegeben ist (Hinweis P, 03.12.2026): als Prüfzeile
+# „nicht freigegeben“ in pruefung, damit kein Thread sie ungeprüft verwendet. Werte (wert, Ergebnis-/Finanzplan) sind geprüft.
+NICHT_FREI = {
+    2026: {"stelle": "Stellenplan-Parser: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen (für Stellen T4-Zeitreihe nutzen)",
+           "anlage_zeile": "Anl. 1–4 des Vorberichts: Summenprüfungen offen (Druckbild 2026)",
+           "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
+    2025: {"stelle": "Stellenplan-Parser: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen (für Stellen T4-Zeitreihe nutzen)",
+           "anlage_zeile": "Anl. 1–4 des Vorberichts: Summenprüfungen offen (Druckbild 2025)",
+           "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
+    2024: {"wert": "Budget 10 (S. 314–315) ist ein Scan ohne Textebene und fehlt; Gesamtsummen deshalb nicht gegen Budgets prüfbar"},
+}
 PLANJAHR = int(sys.argv[1]) if len(sys.argv) > 1 else 2027
 CFG = JAHRE[PLANJAHR]
 DB = ROOT / "db" / CFG["db"]
@@ -35,6 +48,8 @@ PLANSTAND, T1 = CFG["stand"], CFG["t1"]
 
 
 def rows(name):
+    if not (D / name).exists():  # HH 2024 Kurzfassung: nur Gesamt- und Teilpläne der Budgets
+        return
     with open(D / name, newline="") as fh:
         yield from csv.DictReader(fh)
 
@@ -92,7 +107,7 @@ def load_dokumente(con):
 
 def load_struktur(con):
     prods = list(rows("produkte.csv"))
-    info = [json.loads(l) for l in open(D / "produktinfo.jsonl")]
+    info = [json.loads(l) for l in open(D / "produktinfo.jsonl")] if (D / "produktinfo.jsonl").exists() else []
     by = {}
     for x in info:
         by.setdefault((x["produkt_nr"], x["abschnitt"]), x)
@@ -285,6 +300,9 @@ def main():
         con.execute("INSERT INTO pruefung (pruef_art,bezug,dokument_id,seite,befund,ergebnis,status) VALUES (?,?,?,?,?,?,?)",
                     (e["art"], e["bezug"], e.get("dokument_id"), e.get("seite"), e["befund"], e["ergebnis"],
                      "geklaert" if e["ergebnis"] == "ok" else "offen"))
+    for tab, grund in NICHT_FREI.get(PLANJAHR, {}).items():
+        con.execute("INSERT INTO pruefung (pruef_art,bezug,dokument_id,seite,befund,ergebnis,status) VALUES (?,?,?,?,?,?,?)",
+                    ("Freigabe", f"Tabelle {tab} (Planjahr {PLANJAHR})", T1, None, grund, "nicht freigegeben", "offen"))
     con.commit()
     con.execute("VACUUM")
     for t in ("dokument", "seite", "produkt", "konto", "wert", "anlage_zeile", "stelle", "kennzahl", "gemeinde_wert",

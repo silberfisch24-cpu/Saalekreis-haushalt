@@ -220,3 +220,18 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
   - `plan_ist.csv`: Ansatz eines Jahres (aus dem Plan des Jahres und aus der Vorjahresspalte des Folgeplans) gegenüber dem Ergebnis aus dem Plan zwei Jahre später; Differenz = Rechnung.
   - `fp_wandernd.csv`: Wert eines Zieljahres nacheinander laut HH-Plänen (Finanzplanung → Ansatz), mit Beleg je Plan.
 - Stand jetzt: aus HH 2026 und HH 2027 (Plan-Ist 2025 nur mit Ansatz laut Folgeplan HH 2026). Nach Aufnahme HH 2025 einfach neu laufen lassen.
+
+## 2026-12-03 Nachtschicht – HH 2025 (H2)
+- `db/haushalt_2025.sqlite` (Beschluss BV 724/2024/1, HH2025_T1, 778 S.): 150 Produkte, Ist 2023, Ansatz 2024/2025, FP 2026–2028. Aufbau: Extraktoren wie 2026 nach `data/hh2025/`, dann `build_db.py 2025`.
+- Kernprüfungen ohne Abweichung: Ergebnisplan-Identitäten (5.790), Konten → Produkt (5.628), Produkt → Budget (1.500), Budget → Gesamt (150), Finanzplan (114/420).
+- 1. Nachtrag 2025 (BV 833/2025, HH2025_NT1 S. 18–19) als Änderungsebene: 27 Einzelzeilen, alle 5 Teilsummen stimmen mit dem Druck (Erträge −978.600, Aufwendungen +4.686.300, Inv. Ein +85.000, Inv. Aus +412.500, Liquiditätskredit +2.000.000). `extract_nachtrag.py` hat dafür ein zweites Druckbild („2025“).
+- Anker: Jahresergebnis Ansatz 2025 = +17.166.700 € (HH2025_T1 S. 122) = „bisheriger Ansatz“ NT1 S. 20; nach Nachtrag +11.501.800 € = Ansatz 2025 laut HH2026_T1 S. 128.
+- **Nicht gelöst / noch nicht verwenden (2025):** Stellenplan wie 2026 (Sondervermögen nicht erkannt, Summenzeile Arbeitnehmer 0, Projektstellen) – für Stellen die T4-Zeitreihe nutzen; Anl. 2 Erhaltung/Anl. 3/Anl. 4 Summenprüfungen; kein Gemeindeverzeichnis (Anl. 3 Anh. 2 ist 2025 eine Scan-Abfrage, keine Saldo-Tabelle) → keine Ortszuordnung; Vorbericht-Jugendhilfe 2025 nicht gelesen (2027-Seitenlogik). Übrige Testfehler sind 2027-spezifische Seitenprüfungen.
+- `zeitreihe.py` neu gelaufen (jetzt HH 2025–2027); Spalten nach Hinweis P: `ergebnis_lt_plan`, Stand je Ansatz, Abbruch bei mehreren Planständen je DB.
+
+## 2026-12-03 Nachtschicht – HH 2024 Kurzfassung (H3) und Freigabe-Kennzeichen
+- `db/haushalt_2024.sqlite` aus HH2024_KF (Kurzfassung, 318 S.; BV 575/2023/1): Gesamtergebnisplan (S. 116), Gesamtfinanzplan (S. 117–118) und Teilergebnispläne der Budgets 01–09 (S. 274–311); Ergebnis 2022, Ansatz 2023/2024, FP 2025–2027; dazu Ämter/Budgets S. 15. Keine Produkte, Konten, Stellen, Anlagen (in der Kurzfassung nicht enthalten).
+- **Nicht lösbar:** Budget 10 (S. 314–315) ist ein Scan ohne Textebene; OCR-Werte gehen nach Regel nicht in Faktentabellen. Rechnerisch (Gesamt − Σ Budgets 01–09) ergibt sich für 2024 genau der Ansatz von Budget 10 laut HH2025_T1 (Erträge 183.896.300, Aufwendungen −785.700, Ergebnis 184.682.000) [R].
+- Anschluss: Ansatz 2024 laut HH2024_KF S. 116 = Ansatz 2024 laut HH2025_T1 S. 122 (Erträge 427.657.200, Aufwendungen 429.768.400, Jahresergebnis −2.111.200). Budgets 02 und 09 weisen in HH 2025 für 2024 andere Ansätze aus (Verschiebung 1.317.000 € Aufwand von 02 nach 09, Summe gleich) – Fakt aus beiden Drucken, Ursache nicht erläutert.
+- Freigabe maschinenlesbar (Hinweis P): `pruefung` enthält je DB Zeilen `pruef_art='Freigabe'`, `ergebnis='nicht freigegeben'` für ungeprüfte Tabellen (2025/2026: stelle, anlage_zeile, kennzahl; 2024: wert wegen fehlendem Budget 10). Konfiguration `NICHT_FREI` in build_db.py.
+- `data/zeitreihe/` umfasst jetzt HH 2024–2027.

@@ -25,11 +25,11 @@ def svg(w, h, body, titel, quelle):
 
 
 def linien():
-    rows = list(csv.DictReader(open(E / "stellen_gesamt_zeitreihe.csv"), delimiter=";"))
-    soll = [(int(r["haushaltsjahr"]), float(r["dauerstellen"])) for r in rows]
-    ist = [(int(r["haushaltsjahr"]) - 1, float(r["ist_30_06_vj"])) for r in rows]  # Stichtag 30.06. Vorjahr
+    rows = list(csv.DictReader(open(E / "stellen_gesamt_lang.csv"), delimiter=";"))
+    soll = [(int(r["jahr"]), float(r["dauerstellen"])) for r in rows if r.get("dauerstellen")]
+    ist = [(int(r["jahr"]) - 1, float(r["ist_30_06_vj"])) for r in rows if r.get("ist_30_06_vj")]  # Stichtag 30.06. Vorjahr
     W, H, L, R, T, B = 720, 390, 60, 150, 60, 70
-    x0, x1, y0, y1 = 2020, 2027, 790, 1040
+    x0, x1, y0, y1 = 2017, 2027, 790, 1040
     X = lambda j: L + (j - x0) / (x1 - x0) * (W - L - R)
     Y = lambda v: T + (y1 - v) / (y1 - y0) * (H - T - B)
     b = ""
@@ -49,7 +49,7 @@ def linien():
         b += f'<text x="{X(j)+8:.1f}" y="{Y(v)-10:.1f}" font-size="11" fill="{TEXT2}">{de(v,1)}</text>'
     b += f'<text x="16" y="44" font-size="12" fill="{TEXT2}">Stellen (Vollzeitäquivalente), Kernverwaltung und Sondervermögen</text>'
     return svg(W, H, b, "Stellen im Stellenplan und besetzte Stellen",
-               "Quelle: Vorbericht HH2026_T1 S. 34 (bis 2024) und HH2027_T1 S. 38 (ab 2025).|Soll = Dauerstellen des Haushaltsjahres, besetzt = Ist-Besetzung am 30.06. desselben Jahres.")
+               "Quelle: Vorberichte 2022 (Textfassung, bis 2021), HH2025_T1 S. 33, HH2026_T1 S. 34, HH2027_T1 S. 38.|Soll = Dauerstellen des Haushaltsjahres, besetzt = Ist-Besetzung am 30.06. desselben Jahres.")
 
 
 def hanteln():
@@ -110,7 +110,65 @@ def balken():
                "Quelle: HH2026_T1 (Ansatz 2025, Ist 30.06.2025), HH2027_T1 (Ergebnis 2025).|Ohne Sachkonto 502100; Produkte ab 3 Stellen; eigene Rechnung.")
 
 
+def ausschoepfung_jahre():
+    rows = [r for r in csv.DictReader(open(E / "personalbudget_lang.csv"), delimiter=";") if r["art"] == "einst_ausschoepfung_99-1_proz"]
+    daten = [(r["jahr"], float(r["betrag_eur"])) for r in rows]
+    W, H, L, R, T, B = 720, 360, 60, 30, 70, 70
+    y0, y1 = 94, 101
+    Y = lambda v: T + (y1 - v) / (y1 - y0) * (H - T - B)
+    bw = (W - L - R) / len(daten)
+    b = f'<text x="16" y="44" font-size="12" fill="{TEXT2}">Ergebnis in % des Plans, Querbudget 99-1 Personal (Aufwendungen); Linie = 100 %</text>'
+    for v in range(94, 102, 2):
+        b += f'<line x1="{L}" x2="{W-R}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="{GRID}"/>'
+        b += f'<text x="{L-8}" y="{Y(v)+4:.1f}" font-size="11" fill="{TEXT2}" text-anchor="end">{v} %</text>'
+    b += f'<line x1="{L}" x2="{W-R}" y1="{Y(100):.1f}" y2="{Y(100):.1f}" stroke="{TEXT2}"/>'
+    for i, (j, v) in enumerate(daten):
+        x = L + i * bw + bw * 0.2
+        top, bot = Y(100), Y(v)
+        b += f'<rect x="{x:.1f}" y="{top:.1f}" width="{bw*0.6:.1f}" height="{bot-top:.1f}" rx="2" fill="{ORANGE}"/>'
+        b += f'<text x="{x+bw*0.3:.1f}" y="{bot+15:.1f}" font-size="12" fill="{TEXT}" text-anchor="middle">{de(v,1)} %</text>'
+        b += f'<text x="{x+bw*0.3:.1f}" y="{H-B+18}" font-size="11" fill="{TEXT}" text-anchor="middle">{j}</text>'
+    return svg(W, H, b, "Personalbudget: Ergebnis unter Plan in jedem Jahr seit 2020",
+               "Quelle: Vorberichte 2021–2023 (Textfassungen), HH2024_KF S. 32, JA2023 S. 54, JA2024 S. 57, HH2025_T1 S. 32, HH2027_T1 S. 37.|Eigene Rechnung.")
+
+
+def fp_wandernd():
+    rows = list(csv.DictReader(open(E / "finanzplanung_wandernd.csv"), delimiter=";"))
+    pb = [r for r in csv.DictReader(open(E / "personalbudget_lang.csv"), delimiter=";") if r["art"] == "Ergebnis Zeile 10"]
+    W, H, L, R, T, B = 720, 400, 60, 130, 60, 70
+    x0, x1, y0, y1 = 2022, 2030, 58, 90
+    X = lambda j: L + (j - x0) / (x1 - x0) * (W - L - R)
+    Y = lambda v: T + (y1 - v) / (y1 - y0) * (H - T - B)
+    b = f'<text x="16" y="44" font-size="12" fill="{TEXT2}">Personalaufwendungen (Gesamtergebnisplan Zeile 10) in Mio. EUR, je Planjahrgang</text>'
+    for v in range(60, 91, 5):
+        b += f'<line x1="{L}" x2="{W-R}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="{GRID}"/>'
+        b += f'<text x="{L-8}" y="{Y(v)+4:.1f}" font-size="11" fill="{TEXT2}" text-anchor="end">{v}</text>'
+    for j in range(x0, x1 + 1):
+        b += f'<text x="{X(j):.1f}" y="{H-B+18}" font-size="11" fill="{TEXT2}" text-anchor="middle">{j}</text>'
+    farben = {"HH2024_KF": "#9c9c9c", "HH2025_T1": "#00b894", "HH2026_T1": BLAU, "HH2027_T1": ORANGE}
+    namen = {"HH2024_KF": "Plan 2024", "HH2025_T1": "Plan 2025", "HH2026_T1": "Plan 2026", "HH2027_T1": "Plan 2027"}
+    for plan, farbe in farben.items():
+        ser = [(int(r["zieljahr"]), float(r["personalaufwand_zeile10"]) / 1e6) for r in rows if r["plan"] == plan]
+        pts = " ".join(f"{X(j):.1f},{Y(v):.1f}" for j, v in ser)
+        b += f'<polyline points="{pts}" fill="none" stroke="{farbe}" stroke-width="2"/>'
+        for j, v in ser:
+            b += f'<circle cx="{X(j):.1f}" cy="{Y(v):.1f}" r="4" fill="{farbe}" stroke="#fff" stroke-width="2"/>'
+        j, v = ser[-1]
+        b += f'<text x="{X(j)+10:.1f}" y="{Y(v)+4:.1f}" font-size="12" fill="{TEXT}">{namen[plan]}</text>'
+    erg = sorted((int(r["jahr"]), float(r["betrag_eur"]) / 1e6) for r in pb)
+    pts = " ".join(f"{X(j):.1f},{Y(v):.1f}" for j, v in erg)
+    b += f'<polyline points="{pts}" fill="none" stroke="{TEXT}" stroke-width="2" stroke-dasharray="5 4"/>'
+    for j, v in erg:
+        b += f'<rect x="{X(j)-4:.1f}" y="{Y(v)-4:.1f}" width="8" height="8" fill="{TEXT}"/>'
+    j, v = erg[-1]
+    b += f'<text x="{X(j)+10:.1f}" y="{Y(v)+16:.1f}" font-size="12" fill="{TEXT}">Ergebnis</text>'
+    return svg(W, H, b, "Wandernde Finanzplanung beim Personalaufwand",
+               "Quelle: Gesamtergebnispläne HH2024_KF S. 116, HH2025_T1 S. 122, HH2026_T1 S. 128, HH2027_T1 S. 120.|Ergebnis 2022–2025 aus denselben Seiten.")
+
+
 (G / "stellen_soll_ist.svg").write_text(linien())
+(G / "ausschoepfung_personalbudget.svg").write_text(ausschoepfung_jahre())
+(G / "finanzplanung_wandernd.svg").write_text(fp_wandernd())
 (G / "besetzung_aemter.svg").write_text(hanteln())
 (G / "ausschoepfung_nach_besetzung.svg").write_text(balken())
 print("ok")

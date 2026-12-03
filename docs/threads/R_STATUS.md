@@ -8,6 +8,9 @@
 - Geprüft am amtlichen Text: KVG LSA (MI-Lesefassung, Stand 16.05.2024), FAG (Stand 17.03.2025), SGB II, VIII, IX, XII,
   AsylbLG, PBefG, KrWG (gesetze-im-internet.de, Fassungen 2026).
 
+- PR #14 gemergt (03.12.2026).
+- Abschnitt 5 in 06 ergänzt: Anwendung § 98 Abs. 3 Nr. 1/2 und § 100 Abs. 3–6 KVG LSA auf HH 2027 (Anfrage T9); Prüfpunkt P-R11.
+
 ## Befunde (an Koordinator)
 - `landesrecht.sachsen-anhalt.de` ist aus der Cloud gesperrt (TLS-Reset, wie Ratsinfo). Alle LSA-Fachgesetze außer KVG und FAG
   sind deshalb ◐/○ (nicht am Wortlaut geprüft). Netz-Freigaben für gesetze-im-internet.de und Ministeriumsseiten sind in der

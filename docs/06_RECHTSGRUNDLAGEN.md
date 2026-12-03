@@ -454,3 +454,52 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 | P-R08 | BrSchG, RettDG LSA, KatSG LSA, GDG LSA, PsychKG LSA, StrG LSA, AbfG LSA, DenkmSchG LSA u. a. (B.5) | landesrecht |
 | P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
 | P-R10 | Erlasse der Kommunalaufsicht zu freiwilligen Leistungen bei Konsolidierung | MI LSA / LVwA |
+| P-R11 | KomHVO § 21 Abs. 2 (Begriff Liquiditätsreserven) und § 47 Nr. 9: zählen zweckgebundene Mittel als Liquiditätsreserve? | landesrecht |
+
+---
+
+## 5. Anwendung auf HH 2027: Haushaltsausgleich und Konsolidierungspflicht
+
+> **Einstufung R, kein Rechtsgutachten.** Auf Anfrage von T9 (03.12.2026). Fakten = Planzahlen mit Beleg; die Folgerungen sind
+> eine Lesart des Normwortlauts. Die abschließende Beurteilung liegt bei der Kommunalaufsicht (Landesverwaltungsamt, § 144 Abs. 3
+> KVG LSA ✔).
+
+### 5.1 Finanzhaushalt: § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA (Liquiditätsreserve)
+**Norm ✔ (R-Q01, S. 59):** Der Saldo aus laufender Verwaltungstätigkeit muss mindestens die planmäßige Tilgung von
+Investitionskrediten decken; das gilt als erfüllt, wenn ein Fehlbetrag durch die Inanspruchnahme von Liquiditätsreserven gedeckt
+werden kann. Laut Fußnote der Lesefassung gilt Nr. 2 seit 01.01.2026.
+
+**Fakten (`HH2027_T1`):**
+| Größe | 2027 | Beleg |
+|---|---:|---|
+| Saldo aus laufender Verwaltungstätigkeit (Finanzplan Z. 16) | −29.989.400 EUR | S. 121 |
+| Auszahlungen für Tilgung u. a. (Finanzplan Z. 26) | 3.609.500 EUR | S. 121 |
+| Tilgung laut Vorbericht | 3.300,0 TEUR | S. 37 |
+| Finanzmittelbestand Anfang / Ende 2027 (Z. 29 / 30) | 67.171.299 / 31.676.699 EUR | S. 122 |
+| Finanzmittelbestand Ende 2028 / 2030 | −7.170.900 / −85.128.600 EUR | S. 122 |
+| „Nachrichtlich: Bestand an Liquiditätsreserven“ | 0 (alle Jahre) | S. 122 |
+| Anteil gebundener Mittel am Zahlungsmittelbestand 31.12.2025 | „ca. 80 v. H.“ | S. 35 |
+
+Begriff laut Plan: Liquiditätsreserven nach § 21 Abs. 2 KomHVO = Kontengruppe 143 und Kontenbereich 18 (`HH2027_T1`, S. 122) ◐;
+KomHVO-Wortlaut nicht geprüft (P-R11).
+
+**Einstufung R:** Nr. 2 ist 2027 aus eigener Kraft verfehlt (der Saldo ist negativ, Lücke rund 33,6 Mio. EUR). Die Ersatzregel
+„Deckung durch Liquiditätsreserven“ ist 2027 rechnerisch erfüllbar, aber nur, wenn die vorhandenen Finanzmittel einschließlich
+gebundener Mittel als Reserve zählen; das ist offen (P-R11). Ab 2028 ist der Finanzmittelbestand negativ, die Ersatzregel greift
+dann nicht mehr. Die Nachrichtlich-Zeile mit 0 widerspricht dem positiven Finanzmittelbestand; sie ist nicht erläutert.
+
+### 5.2 Ergebnishaushalt und Konsolidierungskonzept: § 98 Abs. 3 Satz 2 Nr. 1, § 100 Abs. 3–6 KVG LSA
+**Norm ✔ (R-Q01, S. 59–61):** Ausgleich „in Planung und Rechnung“; Nr. 1 gilt als erfüllt, wenn ein Fehlbetrag durch Rücklagen aus
+Überschüssen gedeckt werden kann. Kann der Ausgleich nicht erreicht werden, ist ein Haushaltskonsolidierungskonzept aufzustellen
+(§ 100 Abs. 3); Ausgleich spätestens im fünften Jahr nach dem mittelfristigen Planungszeitraum; Maßnahmen grundsätzlich bindend,
+Beschluss spätestens mit der Haushaltssatzung (§ 100 Abs. 6).
+
+**Fakten (`HH2027_T1`, S. 26):** Defizit Ergebnisplan 2027 35.019,9 TEUR; Rücklagen aus Überschüssen zum 31.12.2026 „etwa 30 Mio.
+EUR“; Verwaltung: Haushaltsausgleich im Ergebnisplan 2027 „zunächst nicht vollständig gesichert“, Ziel Ausgleich im Jahresergebnis
+2027 unter Einsatz der Rücklage. Ein Haushaltskonsolidierungskonzept wurde in Teil I per Textsuche nicht gefunden.
+
+**Einstufung R:** Nach dem Wortlaut spricht viel für eine Pflicht zum Konsolidierungskonzept schon für 2027, weil der Ausgleich nach
+Nr. 1 „in Planung“ mit den angegebenen Rücklagen nicht erreicht wird. Spätestens ab 2028 folgt die Pflicht zusätzlich aus Nr. 2
+(siehe 5.1). § 100 Abs. 5 (Zahlungsfähigkeit nur über der Grenze des § 110 Abs. 3) greift nach den Planzahlen knapp nicht: Ein
+Fünftel der Einzahlungen aus laufender Verwaltungstätigkeit 2027 (465.501.400 EUR, Finanzplan Z. 8, S. 121) sind rund 93,1 Mio. EUR,
+der tiefste Finanzmittelbestand liegt bei −85,1 Mio. EUR (2030). Erlasse der Kommunalaufsicht zur Auslegung: nicht geprüft (P-R10).

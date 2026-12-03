@@ -83,8 +83,10 @@ Kreisumlage auf den Euro genau (Rundungsdifferenz 8–10 EUR aus der Rundung je 
 
 **Zerlegung des Anstiegs 2026 → 2027 (+13.499.401 EUR)** nach Grundlagen (Satz × Veränderung der Grundlage):
 Schlüsselzuweisungen +8,91 Mio. · Gewerbesteuer +4,26 Mio. · Einkommensteuer +2,15 Mio. · Umsatzsteuer +0,34 Mio. ·
-Grundsteuer B −1,83 Mio. · Grundsteuer A −0,32 Mio. EUR. Zwei Drittel des Zuwachses sind also das Abklingen der
-Leuna-FAU, nicht neue Steuerkraft. [F berechnet]
+Grundsteuer B −1,83 Mio. · Grundsteuer A −0,32 Mio. EUR. Rund 66 % des Zuwachses (8,91 von 13,50 Mio. EUR) stammen aus
+der Umlagegrundlage Schlüsselzuweisungen. [F berechnet] Dass dieser Anteil auf das Abklingen der Leuna-FAU zurückgeht, ist
+eine Zuordnung von T7: Die Verwaltung nennt die FAU Leunas als „hauptsächlich“ ursächlich (HH2027_ANL3 S. 4); eine Aufteilung
+der Schlüsselzuweisungen je Gemeinde liegt nicht vor. [B]
 
 ## 5. Rechenbeispiel: ±10 Mio. EUR Gewerbesteuer in Leuna im Jahr t
 

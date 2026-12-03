@@ -428,25 +428,30 @@ Lesehilfe und Prüfauftrag, keine Feststellung und keine politische Bewertung.
    die Lücke von 40 bis 48 Mio. EUR je Jahr (2028–2030) weder mit der Rücklage noch mit einzelnen Kürzungen schließen.
 
 2. **Der Ausgleich 2027 hängt an einer Annahme.** Auch wenn sich das Ergebnis 2026 wie erhofft um rund 10 Mio. EUR verbessert,
-   fehlen nach dem Vorbericht rund 5 Mio. EUR (Auf einen Blick, Nr. 2). Ab 2028 ist laut Plan keine Rücklage mehr vorhanden.
+   fehlen rund 5 Mio. EUR. Das ist eine Rechnung von T8: Die Verwaltung nennt etwa 30 Mio. EUR verfügbare Rücklage (S. 92)
+   bei einem Defizit von 35,0 Mio. EUR (S. 26); siehe Auf einen Blick, Nr. 2. Ab 2028 ist laut Plan keine Rücklage mehr vorhanden.
    Damit stellt sich die Frage nach einem Haushaltskonsolidierungskonzept (§ 100 Abs. 3 KVG LSA). Den Bedarf daran beurteilt
    die KI nicht abschließend.
 
 3. **Die Ansätze liegen häufig ungünstiger als das letzte Ist.** Bei 26 Produkten planen beide Ansätze (2026 und 2027)
-   einen relevant höheren Zuschussbedarf als das Ist 2025, zusammen 41,7 Mio. EUR im Ansatz 2027. Bei 7 Produkten ist es
-   umgekehrt (9,6 Mio. EUR) (`out/auffaelligkeiten.csv`, Muster „Plan weit vom Ist“, ohne Produkt 61111). Das passt zur
+   einen relevant höheren Zuschussbedarf als das Ist 2025. Der Abstand zwischen Ist 2025 und Ansatz 2027 beträgt bei diesen
+   Produkten zusammen 41,7 Mio. EUR [R]. Bei 7 Produkten liegt der Ansatz 2027 günstiger als das Ist, mit zusammen 9,6 Mio. EUR
+   Abstand [R] (`out/auffaelligkeiten.csv`, Muster „Plan weit vom Ist“, ohne Produkt 61111). Das passt zur
    erwarteten Ergebnisverbesserung 2026 (S. 92). Nach Einschätzung der KI könnte das Defizit 2027 im Plan deshalb höher
    ausgewiesen sein, als es am Ende eintritt. Belastbar ist das erst mit dem Plan-Ist-Vergleich der Vorjahre (E-007).
    Es ist ein Schwerpunkt für die Prüfung auf Planungsfehler.
 
 4. **Die Erträge schwanken stark und sind pauschal geplant.** Die Kreisumlage schwankt zwischen 110 und 177 Mio. EUR
    (2025–2027), weil Leunas Steueraufkommen zeitversetzt durchschlägt (Vertiefung T7). Für 2028 und 2029 sind je 116,0 Mio.
-   EUR angesetzt, also runde Beträge unter dem Wert 2027 (S. 765). Die KI hält diese Werte eher für Platzhalter als für
-   Prognosen. Das Defizit der Finanzplanung reagiert darauf unmittelbar.
+   EUR angesetzt, also runde Beträge unter dem Wert 2027 (S. 765). Laut Vorbericht stützt der Kreis die Planung der
+   Folgejahre auf die mittelfristige Finanzplanung der Stadt Leuna, die eher mit rückläufigem Steueraufkommen rechnet (S. 93).
+   Die KI hält die runden Werte trotzdem eher für vorsichtige Pauschalen als für eine Berechnung aus Umlagegrundlagen. Das
+   Defizit der Finanzplanung reagiert darauf unmittelbar.
 
 5. **Schulen 2027: Spitze durch Bauunterhaltung.** Der Teilhaushalt 04 steigt 2027 um 3,9 Mio. EUR und fällt 2028 um
    5,2 Mio. EUR (Abschnitt 2.4). Das tragen vor allem Unterhaltungsmaßnahmen, etwa bei Produkt 24321 (Zentrale schulbezogene
-   Leistungen) und bei 22118 (GB Schule Merseburg/Mücheln, 3,7 Mio. EUR Unterhaltung nur 2027, S. 448). Nach Einschätzung
+   Leistungen, Unterhaltung und Wartung 2027 zusammen 3,4 Mio. EUR, S. 460) und bei 22118 (GB Schule Merseburg/Mücheln,
+   1,85 Mio. EUR Unterhaltung nur 2027, S. 448). Nach Einschätzung
    der KI ist das ein Einmaleffekt und kein Trend. Für die Frage, ob Maßnahmen verschoben werden können, ist er trotzdem
    relevant.
 

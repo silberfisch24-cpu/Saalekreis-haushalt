@@ -266,6 +266,19 @@ def pruefungen(D):
             if not stimmt:
                 out.append(f"ABW Teilhaushalt {kz} {j}: Produkte {sp:,.2f} ≠ Budget {D.b(kz, 25, j):,.2f}")
     out.append(f"{'OK ' if ok else 'ABW'} Produkte je Teilhaushalt = Teilergebnisplan Z.25 ({D.Y_VJ}, {D.Y})")
+    # Konten nur aus dem Ergebnisplan: Summe der Konten je Produkt = Produktzeilen Z.9/Z.17 (schützt vor Doppelzählung
+    # mit Konten der Anlagen Erhaltung/Investition, die dieselben Sachkonten tragen; Befund P zu PR #26)
+    abw = []
+    for pnr in D.PRODS:
+        for j in D.jahre:
+            for zeilen, zsum in ((ZEILEN_ERTRAG, 9), (ZEILEN_AUFWAND, 17)):
+                sk = sum(D.k(key, j) for key in D.K if key[0] == pnr and D.K_meta[key][0] in zeilen)
+                if abs(sk - D.p(pnr, zsum, j)) >= 1:
+                    abw.append(f"{pnr} {j} Z.{zsum}: Konten {sk:,.2f} ≠ Produkt {D.p(pnr, zsum, j):,.2f}")
+    ok &= not abw
+    out.extend("ABW " + a for a in abw[:20])
+    out.append(f"{'OK ' if not abw else 'ABW'} Kontensumme je Produkt = Produktzeilen Z.9/Z.17, alle Jahre "
+               f"({len(D.PRODS)} Produkte, nur plan='Ergebnisplan')")
     # Textbelege
     tb = {}
     for r in csv.DictReader(open(HIER / "textbelege.csv", encoding="utf-8"), delimiter=";"):

@@ -13,7 +13,7 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
   damit nach dem Beschluss und mit Vorjahren neu erzeugbar)
 - Bericht `analysen/gesamtbericht/BERICHT_HH2027.md` (Auf einen Blick · 1 Gesamthaushalt · 2 Teilhaushalte mit Ämtern und Produkten ·
   3 Muster E-011 · 4 Kennzahlen-Ausreißer und Nachrechnung · 5 Verweise · 6 KI-Einschätzung · 7 Methode)
-- `textbelege.csv`: 17 wörtliche Zitate aus Vorbericht/Satzung, vom Generator gegen den Seitentext geprüft
+- `textbelege.csv`: 18 wörtliche Zitate aus Vorbericht/Satzung, vom Generator gegen den Seitentext geprüft
 - `KI_EINSCHAETZUNG.md`: handgeschriebene, gekennzeichnete Einschätzung (mit DB-Hash; Generator warnt bei geänderter DB)
 - Ausgaben `out/`: `auffaelligkeiten.csv` (73 Musterbefunde mit Seite), `produkte.csv` (147 Produkte), `kennzahlen_nachrechnung.csv`,
   `bericht_atlas.json` (Textbausteine je Ebene für den Haushaltsatlas), `pruefungen.txt` (alle Abstimmungen grün)
@@ -24,6 +24,8 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
 - BEF-T8-03 S. 399 (21622): Klassenstärke 2026 gedruckt 36,34 (= Wert „Bewirtschaftungskosten je qm“), Schüler/Klassen = 24,05
 - BEF-T8-04 Schul-Produktblätter: Kennzahlen 2026 passen in mehreren Schulen nicht zu den eigenen Grundzahlen 2026
   (`out/kennzahlen_nachrechnung.csv`); 21615/21616/21619 mit identischen Werten 2026 (S. 383, 387, 390)
+
+- Prüfung P (PR #30): Zahlen bestätigt; Korrektur KI-Einschätzung Nr. 5 (22118: 1,85 statt 3,7 Mio. EUR – Fehler stammte aus einer Ad-hoc-Abfrage ohne Planfilter, die Ergebnisplan- und Erhaltungskonten doppelt zählte; der Generator war nicht betroffen). Neue Prüfung im Generator: Kontensumme je Produkt = Produktzeilen Z.9/Z.17.
 
 ## Nächster Schritt
 - Prüfung der Zahlen durch Thread P (über den Koordinator angefragt)

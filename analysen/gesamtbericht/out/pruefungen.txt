@@ -30,3 +30,5 @@ OK  Textbeleg TB15 HH2027_T1 S. 35
 OK  Textbeleg TB16 HH2027_T1 S. 92
 OK  Textbeleg TB17 HH2027_T1 S. 79
 OK  Textbeleg TB18 HH2027_T1 S. 93
+OK  Textbeleg TB19 HH2027_T1 S. 35
+OK  Textbeleg TB20 HH2027_T1 S. 35

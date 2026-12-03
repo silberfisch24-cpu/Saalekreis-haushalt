@@ -21,6 +21,8 @@
 - Landesfachgesetze über Chrome am Wortlaut geprüft (R-Q19 bis R-Q32): SchulG, KiFöG, KJHG-LSA, ÖPNVG, AG SGB XII,
   AG SGB IX, Grundsicherungsgesetz, AufnG, BrSchG, RettDG, KatSG, GDG, StrG, AbfG. Teil B und Abgleich A-4 bis A-10 in 06
   aktualisiert, Kernsätze in `docs/recht/WORTLAUT_AUSZUEGE.md`. P-R03, P-R05 bis P-R08 weitgehend erledigt.
+- Nachtrag 3 (R-Q33 bis R-Q42): PsychKG, DenkmSchG, SOG, FamBeFöG (mit UVG), AllgZustVO-Kom, Schulentwicklungsplanung,
+  Gastschulbeitrags-VO, BauO, NatSchG, WG. Neue Abgleichpunkte A-11 bis A-15 in 06.
 
 ## Befunde (an Koordinator)
 - `landesrecht.sachsen-anhalt.de` ist aus der Cloud gesperrt (TLS-Reset, wie Ratsinfo). Alle LSA-Fachgesetze außer KVG und FAG
@@ -33,11 +35,14 @@
 - FAG-Beträge gelten nur bis 2026; FAG 2027 laut Vorbericht HH 2027 (S. 27) noch nicht beschlossen (P-R04).
 
 ## Nächster Schritt
-- Offen (nur über Christians PC): PsychKG, DenkmSchG, SOG, BauO, NatSchG, WG, LWaldG, LJagdG, FamFöG, AllgZustVO-Kom,
-  SEPl-VO, GastschulbeitragsVO; Kostentragung bei Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) im HH-Plan prüfen.
+- Offen (nur über Christians PC): LWaldG, LJagdG, Musikschul- und Erwachsenenbildungsgesetz, BEEG/BAföG-Zuständigkeit,
+  InsO-AusführungsG, Nachfolge der SEPl-VO ab 01.08.2027; Kostentragung bei Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) im HH-Plan prüfen.
 
 ## Anfragen an andere Threads
 - T5: Befunde A-1 bis A-10 prüfen (über Koordinator). Neu: A-4/A-5 Heranziehung statt „übertragen“; A-9 Gesundheitsamt
   gemischt (§ 19 Abs. 2 GDG); UMA 36332 eigener WK (§ 1 Abs. 3 KJHG-LSA); SGB II/Optionskommune eigener WK.
+- T5 (neu): A-11 PsychKG §§ 6–8 verpflichten zu Patientenfürsprecher, gemeindepsychiatrischem Verbund und
+  Psychiatriekoordination – in Anl. 1 als freiwillig geführt. A-12 GDG-Beratungen eigener WK, A-13 Denkmalpflege § 9 Abs. 4.
+- T7/T9: UVG-Kreisanteil 30 % (§ 23 Abs. 2 FamBeFöG), Rückgriff 70 % an das Land.
 - T3: KJHG-LSA § 31 (30-%-Eigenanteil Jugendarbeit), KiFöG § 12a (Kreispauschalen je Kind).
 - T7: ÖPNVG § 9 (Saalekreis 11,10 % von 31 Mio. €), Grundsicherungsgesetz § 4, AufnG § 2 (Pauschalen).

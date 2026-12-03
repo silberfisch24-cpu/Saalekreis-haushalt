@@ -31,8 +31,10 @@
   mit Wortlaut in `docs/recht/WORTLAUT_AUSZUEGE.md` abgelegt: KVG LSA in aktueller Fassung (R-Q14), KomHVO (R-Q15), Infra-SVG
   (R-Q16), dazu LuKIFG (R-Q17) und Art. 143h GG (R-Q18). Die übrigen Landesfachgesetze (P-R03 bis P-R08) sind weiter offen.
 - **Nachtrag 2, 03.12.2026 abends:** Die Landesfachgesetze R-Q19 bis R-Q32 sind am Wortlaut geprüft (Kernsätze in
-  `docs/recht/WORTLAUT_AUSZUEGE.md`). Weiter offen (○): PsychKG, DenkmSchG, SOG, BauO, NatSchG, WG, LWaldG, LJagdG, AllgZustVO-Kom,
-  FamFöG, Musikschul- und Erwachsenenbildungsgesetz, SEPl-VO, GastschulbeitragsVO und die Zuständigkeiten für UVG, WoGG, BEEG, BAföG.
+  `docs/recht/WORTLAUT_AUSZUEGE.md`).
+- **Nachtrag 3, 03.12.2026 spätabends:** R-Q33 bis R-Q42 geprüft (PsychKG, DenkmSchG, SOG, FamBeFöG, AllgZustVO-Kom,
+  Schulentwicklungsplanung, Gastschulbeitrags-VO, BauO, NatSchG, WG). Weiter offen (○): LWaldG, LJagdG, Musikschul- und
+  Erwachsenenbildungsgesetz, Zuständigkeiten für BEEG und BAföG, InsO-Ausführungsgesetz.
 - **Folge:** Landesfachgesetze ohne R-Q-Nummer stehen unten weiter mit ◐ oder ○. Nachprüfung über einen Rechner mit
   normalem Internetzugang (Christians PC) ist vorgesehen, siehe Abschnitt 4 (Prüfliste).
 
@@ -71,6 +73,16 @@
 | R-Q30 | Gesundheitsdienstgesetz (GDG LSA) v. 21.11.1997 | zuletzt geändert durch § 2 Abs. 2 G v. 16.06.2026 (GVBl. LSA S. 287, 295) | landesrecht, `jlr-NNLST000040F2` | 03.12.2026 |
 | R-Q31 | Straßengesetz LSA (StrG LSA) v. 06.07.1993 | zuletzt geändert durch G v. 25.02.2026 (GVBl. LSA S. 63) | landesrecht, `jlr-NNLST00004150` | 03.12.2026 |
 | R-Q32 | Abfallgesetz LSA (AbfG LSA) i. d. F. d. Bek. v. 01.02.2010 | zuletzt geändert durch § 1 G v. 10.12.2015 (GVBl. LSA S. 610) | landesrecht, `jlr-NNLST000041F2` | 03.12.2026 |
+| R-Q33 | PsychKG LSA v. 14.10.2020 | gültig ab 22.10.2020 | landesrecht, `jlr-NNLST00004147` | 03.12.2026 |
+| R-Q34 | Denkmalschutzgesetz LSA (DenkmSchG) v. 21.10.1991 | zuletzt geändert durch Art. 2 G v. 08.07.2026 (GVBl. LSA S. 325, 327) | landesrecht, `jlr-NNLST00004233` | 03.12.2026 |
+| R-Q35 | SOG LSA i. d. F. d. Bek. v. 20.05.2014 | Änderungsstand auf der Seite nicht eindeutig | landesrecht, `jlr-NNLST00004123` | 03.12.2026 |
+| R-Q36 | Familien- und Beratungsstellenfördergesetz (FamBeFöG LSA) v. 19.12.2005 | zuletzt geändert durch Art. 1 G v. 18.01.2019 (GVBl. LSA S. 17) | landesrecht, `jlr-NNLST0000470C` | 03.12.2026 |
+| R-Q37 | AllgZustVO-Kom v. 07.05.1994 | zuletzt geändert durch § 8 G v. 12.05.2021 (GVBl. LSA S. 284, 285) | landesrecht, `jlr-NNLST00004667` | 03.12.2026 |
+| R-Q38 | § 22 SchulG LSA und SEPl-VO 2022 v. 15.10.2020 | § 22 gültig ab 15.07.2025; SEPl-VO gültig bis 31.07.2027 | landesrecht, `jlr-NNLST0000418ANN00000000085`, `jlr-NNLST000044A6` | 03.12.2026 |
+| R-Q39 | Gastschulbeitragsverordnung v. 08.03.1994 | geändert durch Art. 50 G v. 07.12.2001 (GVBl. LSA S. 540) | landesrecht, `jlr-NNLST000042A6` | 03.12.2026 |
+| R-Q40 | Bauordnung LSA (BauO LSA) i. d. F. d. Bek. v. 10.09.2013 | zuletzt geändert durch G v. 17.06.2026 (GVBl. LSA S. 316) | landesrecht, `jlr-NNLST000040E3` | 03.12.2026 |
+| R-Q41 | Naturschutzgesetz LSA (NatSchG LSA) v. 10.12.2010 | zuletzt geändert durch Art. 2 G v. 01.10.2025 (GVBl. LSA S. 748, 762) | landesrecht, `jlr-NNLST00004197` | 03.12.2026 |
+| R-Q42 | Wassergesetz LSA (WG LSA) v. 16.03.2011 | Änderungsstand auf der Seite nicht eindeutig | landesrecht, `jlr-NNLST00004192` | 03.12.2026 |
 | R-Q13 | LVerfG LSA, Beschluss v. 24.08.2021 – LVG 21/14 (zitiert § 71 SchulG LSA auszugsweise) | – | `verfassungsgericht.sachsen-anhalt.de/…/LVerfG-LSA_20210824_21-14_Beschluss.pdf` (nur über Suchindex gelesen) | 03.12.2026 |
 
 Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Das KVG LSA wurde danach geändert (zuletzt 17.12.2025, R-Q14).
@@ -138,6 +150,11 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 - **§ 31 KJHG-LSA ✔:** Landeszuweisungen für Fachkräfte und Maßnahmen nach §§ 11–14 SGB VIII (landesweit 8.194.100 € ab 2024
   +2 % p. a.); Voraussetzung ist eine **Beteiligung des Kreises von mindestens 30 %** und eine beschlossene Jugendhilfeplanung
   (Abs. 3). Einstufung R: Wer die Jugendarbeit unter die 30-%-Schwelle kürzt, verliert die Landeszuweisung.
+- **FamBeFöG LSA ✔ (R-Q36):** Das Land zahlt den Kreisen Zuweisungen für Ehe-, Lebens-, Familien-, Erziehungs- und
+  Suchtberatungsstellen, landesweit 3.739.300 € jährlich, ab 2020 +2 % p. a. (§ 20 Abs. 1). Voraussetzung ist eine vom Kreistag
+  beschlossene Sozial- und Jugendhilfeplanung (Abs. 2); Verteilung nach Einwohnern (Abs. 3); freie Träger haben Vorrang vor
+  eigenen Angeboten (Abs. 4); die Mittel sind an die freien Träger **weiterzugeben** (Abs. 5). Einen Mindest-Eigenanteil des
+  Kreises schreibt das Gesetz nicht vor.
 - **KiFöG ✔ (R-Q20):** Der örtliche Träger ist „verantwortlich für die Vorhaltung“ einer ausreichenden Struktur von
   Tageseinrichtungen und plant den Bedarf (§ 10 Abs. 1). Er leitet die Landeszuweisungen weiter und zahlt **aus eigenen Mitteln**
   feste Pauschalen je Kind (§ 12a Abs. 1–3: seit 01.01.2019 monatlich 129,13 € unter 3 Jahren, 76,37 € bis Schuleintritt,
@@ -171,7 +188,7 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 | Jugendsozialarbeit | § 13 Abs. 1 ✔ | „sollen … sozialpädagogische Hilfen angeboten werden“; Abs. 2 „können“ | e | S | F | 36311 |
 | Schulsozialarbeit | § 13a ✔ | „Das Nähere über Inhalt und Umfang … wird durch Landesrecht geregelt“ | e | S | Landesrecht ○ | 36311 |
 | Erzieherischer Kinder- und Jugendschutz | § 14 Abs. 1 ✔ | „sollen … Angebote … gemacht werden“ | e | S | F | 36311 |
-| Allg. Förderung der Erziehung in der Familie | § 16 Abs. 1, 4 ✔; FamFöG LSA ○ | „sollen … angeboten werden“; Abs. 4: Näheres regelt Landesrecht | e | S | F | 36321 |
+| Allg. Förderung der Erziehung in der Familie | § 16 Abs. 1, 4 ✔; FamBeFöG LSA ✔ (R-Q36: nur Landesförderung, keine Kreispflicht) | „sollen … angeboten werden“; Abs. 4: Näheres regelt Landesrecht | e | S | F | 36321 |
 | Partnerschafts-, Trennungs-, Scheidungsberatung | § 17 Abs. 1 ✔ | „haben … Anspruch auf Beratung“ | e | G | G (Einzelfall) | 36321 |
 | Beratung Personensorge/Umgang | § 18 ✔ | „haben Anspruch auf Beratung und Unterstützung“ | e | G | G (Einzelfall) | 36321 |
 | Kindertagesbetreuung | §§ 22, 24 ✔; KiFöG LSA ○ | § 24 Abs. 2, 3: Rechtsanspruch ab 1 Jahr bis Schuleintritt; Abs. 4: ab Schuljahr 2026/27 Anspruch Grundschulkinder (8 Std. werktags) | e | G | G (Anspruch); Finanzierungsanteile Landesrecht ○ | 36111 |
@@ -189,7 +206,12 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
   (§ 64 Abs. 3). Sie haben Schulangebot und Schulanlagen „im erforderlichen Umfang vorzuhalten, mit der notwendigen Einrichtung
   auszustatten und ordnungsgemäß zu unterhalten“ (§ 64 Abs. 1); dazu können Schülerwohnheime gehören. Die Schulträger tragen die
   Sachkosten einschließlich des nicht in § 69 genannten Personals, auch an Schülerwohnheimen (§ 70 Abs. 1). Zuwendungen des
-  Kreises an Gemeinden für Schulbau „kann“ der Kreis gewähren (§ 74 Abs. 1, freiwillig). Schulentwicklungsplanung: SEPl-VO ○.
+  Kreises an Gemeinden für Schulbau „kann“ der Kreis gewähren (§ 74 Abs. 1, freiwillig).
+- **Schulentwicklungsplanung ✔ (R-Q38):** „Die Landkreise und kreisfreien Städte stellen Schulentwicklungspläne für ihr Gebiet
+  … auf“; Feststellung durch Kreistagsbeschluss (§ 22 Abs. 2 SchulG), Fortschreibung im Fünfjahresrhythmus. Die SEPl-VO 2022
+  setzt Mindestgrößen je Schulform (§§ 7–17) und Mindestjahrgangsstärken (§ 19). **Sie gilt nur bis 31.07.2027**; eine
+  Nachfolge-VO war im Portal am 03.12.2026 nicht zu finden. Einstufung R: Für Standortentscheidungen im HH 2027 ist offen, welche
+  Mindestgrößen ab Schuljahr 2027/28 gelten.
 - **Schülerbeförderung:**
   - § 71 Abs. 1 SchulG LSA ✔ (R-Q19): „Die Landkreise und kreisfreien Städte sind Träger der Schülerbeförderung.“
   - § 71 Abs. 2 ✔: Schüler allgemeinbildender Schulen bis Jahrgang 10 (Förderschulen darüber hinaus), BVJ und erster Jahrgang
@@ -203,14 +225,16 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
     Schülerbeförderung“ (eigener WK nach § 3 Nr. 2 FAG).
   - Schnittstelle Sozialleistung: § 28 Abs. 4 SGB II ✔ (Schülerbeförderung als Bedarf für Bildung und Teilhabe, „soweit sie
     nicht von Dritten übernommen werden“).
-- **Gastschulbeiträge:** VO über pauschalierte Gastschulbeiträge ○.
+- **Gastschulbeiträge ✔ (R-Q39):** Die VO setzt Pauschalen je Schüler und Schuljahr fest, z. B. 460,16 € (Sekundarschule,
+  Gymnasium, Gesamtschule), 766,94 € (BbS Vollzeit), 357,90 € (BbS Teilzeit), Wohnheimplatz 2.556,46 € bzw. 1.380,49 € (§ 1).
+  Die Beträge sind seit der Euro-Umstellung 2001 unverändert.
 - **Schulsport/Sporthallen (42411–42416):** SchulG LSA ○; Mischnutzung Vereinssport freiwillig (Angabe Verwaltung, Produktblätter).
 
 | Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkte |
 |---|---|---|---|---|---|
 | Schulträgerschaft allgemeinbildende Schulen, Förderschulen, BbS | §§ 64, 65, 70 SchulG ✔ | e | G | F (kein beziffertes Minimum, E-012) | 21611–21914, 22111–22118, 23111 |
 | Schülerbeförderung | § 71 Abs. 1, 2, 4a, 6 SchulG ✔; § 10 FAG ✔ | e | G | teils gestaltbar (Satzung, Mindestentfernung); Zuschüsse nach Abs. 5 frei | 24111 |
-| Zentrale schulbezogene Leistungen, Gastschulbeiträge | SchulG LSA, GastschulbeitragsVO ○ | e | G | teils G (Gastschulbeiträge), sonst F | 24321 |
+| Zentrale schulbezogene Leistungen, Gastschulbeiträge | SchulG LSA; GastschulbeitragsVO ✔ (R-Q39) | e | G | teils G (Gastschulbeiträge), sonst F | 24321 |
 | Medienzentrum | keine Norm gefunden ○ | e | ○ | ○ | 24322 |
 | Schülerwohnheime | § 64 Abs. 1 Satz 2, § 70 Abs. 1 SchulG ✔ (nur wenn Bedarf festgestellt) | e | G bei festgestelltem Bedarf | F | 36711, 36712 |
 
@@ -291,9 +315,14 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 - § 5 Abs. 1 Satz 2 AsylbLG ✔: „Im Übrigen **sollen soweit wie möglich** Arbeitsgelegenheiten bei staatlichen, bei kommunalen und
   bei gemeinnützigen Trägern zur Verfügung gestellt werden, wenn das Arbeitsergebnis der Allgemeinheit dient.“
 
-**Weitere Leistungsgesetze** (Zuständigkeit des Landkreises nach Landesrecht, jeweils ○): UVG (34111), WoGG (34611), BKGG § 6b
-(34511), BEEG (36371), BAföG/AFBG (24211), StrRehaG (34411), BtOG (34311). Die Bundesgesetze selbst sind amtlich verfügbar; die
-LSA-Zuständigkeitsregelungen und die WK-Zuordnung wurden nicht geprüft.
+**Weitere Leistungsgesetze:**
+- **UVG (34111) ✔ (R-Q36):** Zuständig sind Gemeinden mit eigenem Jugendamt, „im Übrigen die Landkreise“ (§ 23 Abs. 1
+  FamBeFöG). Sie „haben die Geldleistungen nach dem Unterhaltsvorschussgesetz zu **30 v. H.** zu tragen“ (§ 23 Abs. 2). Vom
+  Rückgriff nach § 7 UVG gehen **70 %** an das Land (§ 24 Abs. 1); Verwaltungskosten werden über den Finanzausgleich und die
+  verbleibenden 30 % abgegolten (§ 24 Abs. 2). Einen Satz zum Wirkungskreis enthält das Gesetz nicht.
+- **WoGG (34611) ✔ (R-Q37):** Zuständig sind Landkreise, kreisfreie Städte und Gemeinden ab 20.000 Einwohnern
+  (§ 3 Abs. 3 AllgZustVO-Kom). **BKGG § 6b (34511):** § 1 Grundsicherungsgesetz ✔ (eigener WK, siehe oben).
+- Offen (○): BEEG (36371), BAföG/AFBG (24211), StrRehaG (34411), BtOG (34311).
 
 | Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkte |
 |---|---|---|---|---|---|
@@ -313,9 +342,8 @@ LSA-Zuständigkeitsregelungen und die WK-Zuordnung wurden nicht geprüft.
 ### B.5 Ordnung, Sicherheit, Gesundheit, Umwelt, Bauen (überwiegend übertragener Wirkungskreis)
 
 Für diese Aufgaben gilt nach T5 überwiegend `Pflicht_uebertragen` (untere Verwaltungsbehörde, § 6 Abs. 1 Satz 2 KVG LSA ✔).
-Die Landesgesetze, die die jeweilige Aufgabe dem Landkreis „zur Erfüllung nach Weisung“ zuweisen (SOG LSA, BrSchG, RettDG LSA,
-KatSG LSA, GDG LSA, PsychKG LSA, BauO LSA, DenkmSchG LSA, NatSchG LSA, WG LSA, LWaldG LSA, AbfG LSA, LJagdG LSA,
-AllgZustVO-Kom), sind **nicht** am Wortlaut geprüft ○. Bundesrechtlich geprüft:
+Seit 03.12.2026 sind die meisten Landesgesetze am Wortlaut geprüft (R-Q27 bis R-Q42). Nicht alle Gesetze enthalten einen
+ausdrücklichen Satz zum Wirkungskreis; wo er fehlt, steht ◐. Offen ○: LWaldG LSA, LJagdG LSA.
 
 | Aufgabe | Norm (Status) | Wortlaut-Kern | WK | Ob | Umfang | Produkte |
 |---|---|---|---|---|---|---|
@@ -324,7 +352,14 @@ AllgZustVO-Kom), sind **nicht** am Wortlaut geprüft ○. Bundesrechtlich geprü
 | Vorbeugender Brandschutz | § 3 Abs. 4 BrSchG ✔ | „Brandsicherheitsschau als Aufgabe des übertragenen Wirkungskreises“ | ü | G | G | 12622 |
 | Rettungsdienst | § 4 Abs. 1 RettDG LSA ✔ | Landkreise als Träger des Rettungsdienstes „als Aufgabe des eigenen Wirkungskreises“ | e | G | G (Bedarfsplan, Entgelte) | 12711 |
 | Katastrophenschutz | §§ 2, 2a KatSG-LSA ✔ | Landkreise sind untere Katastrophenschutzbehörden; Katastrophenschutz „als Aufgabe des übertragenen Wirkungskreises“ | ü | G | G; Zuschüsse an Hilfsorganisationen freiwillig (Anl. 1) | 12811 |
-| Gesundheitsamt | § 19 Abs. 2 GDG LSA ✔; IfSG, PsychKG LSA ○ | eigener WK „nach ihrem finanziellen Leistungsvermögen“ für §§ 2, 3, 7, 8, 9 Abs. 2 Satz 2, § 10 Abs. 1 und 3, § 12 Abs. 1 GDG (u. a. Gesundheitsförderung, Schwangeren- und Sexualberatung, Gesundheitsplanung); alle übrigen Aufgaben übertragen (untere Gesundheitsbehörde) | e/ü gemischt | G | ü: G; e: gestaltbar („nach ihrem finanziellen Leistungsvermögen“) | 41411–41442 |
+| Gesundheitsamt | § 19 Abs. 2 GDG LSA ✔; IfSG ○ | eigener WK „nach ihrem finanziellen Leistungsvermögen“ für §§ 2, 3, 7, 8, 9 Abs. 2 Satz 2, § 10 Abs. 1 und 3, § 12 Abs. 1 GDG (u. a. Gesundheitsförderung, Schwangeren- und Sexualberatung, Gesundheitsplanung); alle übrigen Aufgaben übertragen (untere Gesundheitsbehörde) | e/ü gemischt | G | ü: G; e: gestaltbar („nach ihrem finanziellen Leistungsvermögen“) | 41411–41442 |
+| Hilfen und Schutzmaßnahmen für psychisch Kranke | §§ 4–8, 11, 41 PsychKG LSA ✔ (R-Q33) | „Die Leistung der Hilfen obliegt den Landkreisen … als Aufgabe des übertragenen Wirkungskreises“ (§ 4 Abs. 1); ebenso Schutzmaßnahmen und Unterbringungsvollzug (§ 11 Abs. 1). Der Kreis **muss** einrichten: sozialpsychiatrischen Dienst (§ 5), ehrenamtliche Patientenfürsprecher-Stelle (§ 6), gemeindepsychiatrischen Verbund (§ 7), Psychiatriekoordination (§ 8; Teil der Aufgabe nach § 4). Verwaltungskosten über den Finanzausgleich (§ 41 Abs. 1); Mehrkosten der Strukturen nach §§ 6 und 8 trägt das Land (§ 41 Abs. 2) | ü | G | G | 41431 (Teil) |
+| Allgemeine Gefahrenabwehr | § 84 Abs. 3 SOG LSA ✔ (R-Q35) | „Den Gemeinden und Landkreisen obliegen die Aufgaben nach § 1 im übertragenen Wirkungskreis.“ | ü | G | G | ○ (Produkt nicht zugeordnet) |
+| Ausländerbehörde, Einbürgerung | § 1 Abs. 1 Nr. 1, 13 AllgZustVO-Kom ✔ (R-Q37) | Zuständigkeit der Landkreise; kein Wirkungskreis-Satz in der VO | ü (◐) | G | G | 12272, 12281 |
+| Untere Bauaufsicht | §§ 56, 57 BauO LSA ✔ (R-Q40) | „Die unteren Bauaufsichtsbehörden werden im übertragenen Wirkungskreis tätig.“ | ü | G | G | 52111 |
+| Untere Denkmalschutzbehörde; Denkmalpflege | § 4 Abs. 3, § 9 Abs. 4, § 20 Abs. 6 DenkmSchG ✔ (R-Q34) | Behördenaufgabe „gehören zum übertragenen Wirkungskreis“; Land und Kommunen „tragen zur Erhaltung der Kulturdenkmale … unter Berücksichtigung der verfügbaren Haushaltsmittel durch Zuwendungen bei“ | ü (Behörde); Zuwendungen e | G | Behörde G; Zuwendungen dem Grunde nach gesetzlich vorgesehen, Höhe nach Haushaltslage | 52311 |
+| Untere Naturschutzbehörde | § 1 Abs. 1 Nr. 3, Abs. 2 NatSchG LSA ✔ (R-Q41) | Landkreise sind untere Naturschutzbehörden; kein Wirkungskreis-Satz | ü (◐) | G | G | 55411 |
+| Untere Wasserbehörde | §§ 10, 11 WG LSA ✔ (R-Q42) | Landkreise sind untere Wasserbehörden; für die Gefahrenabwehr „übertragenen Wirkungskreis“ ausdrücklich, sonst kein Satz | ü (◐ außer Gefahrenabwehr) | G | G | 55211 |
 
 ### B.6 Kreisstraßen
 - § 11 FAG ✔ (R-Q02, S. 5): besondere Ergänzungszuweisung „für die Wahrnehmung der Aufgabe der Unterhaltung der Kreisstraßen“
@@ -512,8 +547,13 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 | A-6 | 54711 ÖPNV | „ÖPNVG LSA § 4 (Pflichtaufgabe im eigenen Wirkungskreis)“ | **Bestätigt** ✔ (R-Q22). Die Einordnung steht in § 1 Abs. 2, die Aufgabenträgerschaft in § 4 Abs. 1 ÖPNVG LSA; Zitat bei T5 auf „§§ 1 Abs. 2, 4 Abs. 1“ ergänzen. Finanzverantwortung beim Kreis (§ 8 Abs. 1). |
 | A-7 | 24111 Schülerbeförderung | „§ 71 Abs. 6 Satzung Mindestentfernungen“, Sicherheit hoch | **Bestätigt** ✔ (R-Q19): Der Träger „bestimmt die Mindestentfernung“ (§ 71 Abs. 6). Grenze: Belastbarkeit und Sicherheit des Schulweges, Behinderung. Pflichtkern nach Abs. 2 und 4a bleibt; Zuschüsse nach Abs. 5 sind freiwillig. Sicherheit „hoch“ jetzt belegt. |
 | A-8 | 31241 | „Bürgergeld aus Bundesmitteln“ | SGB II spricht in der aktuellen Fassung ✔ von „Grundsicherungsgeld“ (§ 6 Abs. 1 Nr. 2). Nur Begriff; Einstufung unberührt. |
-| A-9 | 12711 Rettungsdienst, 12621 Brandschutz, 36332 UMA, 41411 ff. Gesundheit | Paragraphen allgemein | **Weitgehend geprüft** ✔: Rettungsdienst eigener WK (§ 4 Abs. 1 RettDG), Brandschutz eigener WK (§ 3 Abs. 1 BrSchG), Brandsicherheitsschau übertragen (§ 3 Abs. 4), Katastrophenschutz übertragen (§ 2a KatSG). Gesundheitsamt **gemischt** (§ 19 Abs. 2 GDG): eigener WK nur für die dort genannten Aufgaben, „nach ihrem finanziellen Leistungsvermögen“, übrige übertragen. T5 führt 41411 ff. pauschal als übertragen – nach Aufgaben trennen. UMA: § 1 Abs. 3 KJHG-LSA ✔ (eigener WK); PsychKG ○. |
-| A-10 | allgemein | „Sicherheit hoch“ bei Landesrecht | Für die mit R-Q19 bis R-Q32 geprüften Gesetze ist „hoch“ jetzt belegt. Für die noch offenen (PsychKG, DenkmSchG, SOG, BauO, NatSchG, WG, FamFöG, VOs) bleibt der Vorschlag: bis zur Prüfung „mittel“. |
+| A-9 | 12711 Rettungsdienst, 12621 Brandschutz, 36332 UMA, 41411 ff. Gesundheit | Paragraphen allgemein | **Weitgehend geprüft** ✔: Rettungsdienst eigener WK (§ 4 Abs. 1 RettDG), Brandschutz eigener WK (§ 3 Abs. 1 BrSchG), Brandsicherheitsschau übertragen (§ 3 Abs. 4), Katastrophenschutz übertragen (§ 2a KatSG). Gesundheitsamt **gemischt** (§ 19 Abs. 2 GDG): eigener WK nur für die dort genannten Aufgaben, „nach ihrem finanziellen Leistungsvermögen“, übrige übertragen. T5 führt 41411 ff. pauschal als übertragen – nach Aufgaben trennen. UMA: § 1 Abs. 3 KJHG-LSA ✔ (eigener WK). PsychKG ✔: Hilfen und Schutzmaßnahmen übertragen (§§ 4, 11). |
+| A-10 | allgemein | „Sicherheit hoch“ bei Landesrecht | Für die mit R-Q19 bis R-Q32 geprüften Gesetze ist „hoch“ jetzt belegt. Seit R-Q33 bis R-Q42 auch für PsychKG, DenkmSchG, SOG, BauO, FamBeFöG und die VOs. Bei NatSchG, WG (außer Gefahrenabwehr) und AllgZustVO-Kom fehlt ein ausdrücklicher Wirkungskreis-Satz; dort „mittel“ beibehalten. |
+| A-11 | 41431 Anl. 1: Gemeindepsychiatrischer Verbund (13.0093), Patientenfürsprecher (13.0101), Psychiatriekoordinatorin (13.0106) | `freiwillig`, „keine Rechtspflicht erkennbar“ | **Widerspruch zum Wortlaut.** §§ 6, 7, 8 PsychKG ✔ (R-Q33) verpflichten den Kreis, diese Stellen und den Verbund einzurichten; § 8 Abs. 2 ordnet die Koordination der übertragenen Aufgabe nach § 4 zu. Mehrkosten für §§ 6 und 8 trägt das Land (§ 41 Abs. 2). Ob der Kreis darüber hinaus freiwillig mehr finanziert (z. B. Zuschüsse an Träger im Verbund), zeigt nur der Plan; Einstufung `freiwillig` für diese drei Positionen ist so nicht haltbar. Gilt auch für die Verwaltungsangabe in Anl. 1. |
+| A-12 | 41431 Anl. 1: Schwangerenberatung, Aids- und Sexualberatung, Familienplanung, Gesundheitsberatung | `freiwillig`, „keine Rechtspflicht erkennbar“ | **Präzisieren.** § 19 Abs. 2 GDG ✔ macht §§ 7, 8 GDG (Gesundheitsförderung, Sexual- und Schwangerenberatung) zu Aufgaben des **eigenen Wirkungskreises** „nach ihrem finanziellen Leistungsvermögen“. Das ist eine gesetzliche Aufgabe mit gestaltbarem Umfang, nicht „keine Rechtspflicht“. Spielraum bleibt groß; Kennzeichnung sollte „Pflicht im Ob, Umfang gestaltbar“ lauten. Bundesrecht (SchKG) ○. |
+| A-13 | 52311 Anl. 1: Zuschüsse Denkmalpflege | `freiwillig`, „keine Rechtspflicht erkennbar“ | **Präzisieren.** § 9 Abs. 4 DenkmSchG ✔: Land und Kommunen „tragen … unter Berücksichtigung der verfügbaren Haushaltsmittel durch Zuwendungen bei“. Zuwendungen sind gesetzlich vorgesehen, Höhe nach Haushaltslage. Spielraum faktisch voll; Begründung anpassen. |
+| A-14 | 34111 UVG | `Pflicht_uebertragen` (UVG) | **Ergänzen.** Kreisanteil an den Geldleistungen gesetzlich 30 % (§ 23 Abs. 2 FamBeFöG ✔); 70 % der Rückgriffseinnahmen gehen an das Land (§ 24 Abs. 1). Einen Satz zum Wirkungskreis enthält das Gesetz nicht (◐). Für T7/T9: Kreis-Nettolast = 30 % der Leistungen abzüglich 30 % der Rückgriffe. |
+| A-15 | Schulentwicklungsplanung (24xxx, 36711/36712) | „Schulentwicklungsplanung, Erlasslage LSA“ | SEPl-VO 2022 ✔ gilt nur bis 31.07.2027 (R-Q38). Für Standort- und Investitionsannahmen im HH 2027 ist offen, welche Mindestgrößen danach gelten (Nachfolge-VO nicht gefunden). |
 
 ---
 
@@ -523,12 +563,12 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 |---|---|---|
 | P-R01 | ~~KVG LSA: Änderungen nach 16.05.2024?~~ **Erledigt 03.12.2026** (R-Q14): § 98, § 99 Abs. 3, § 120 geändert | – |
 | P-R02 | KomHVO: §§ 1, 6, 21–24 erledigt (R-Q15); offen: § 5 Stellenplan, § 19 Übertragbarkeit, Deckungsfähigkeit | landesrecht vom PC aus |
-| P-R03 | SchulG LSA ✔ erledigt (R-Q19). Offen: Gastschulbeitrags-VO, SEPl-VO | landesrecht |
+| P-R03 | SchulG, SEPl-VO, Gastschulbeitrags-VO ✔ erledigt (R-Q19, R-Q38, R-Q39). Offen: Nachfolge der SEPl-VO ab 01.08.2027 | landesrecht / MB LSA |
 | P-R04 | FAG 2027 / Übergangs-FAG 2027/2028: beschlossen? Beträge für Landkreise | mf.sachsen-anhalt.de, GVBl. LSA |
-| P-R05 | KJHG-LSA und KiFöG ✔ erledigt (R-Q20, R-Q21). Offen: FamFöG LSA | landesrecht |
+| P-R05 | KJHG-LSA, KiFöG, FamBeFöG ✔ erledigt (R-Q20, R-Q21, R-Q36) | – |
 | P-R06 | ÖPNVG LSA ✔ erledigt (R-Q22) | – |
 | P-R07 | AG SGB XII, AG SGB IX, Grundsicherungsgesetz, AufnG ✔ erledigt (R-Q23 bis R-Q26). Offen: Kostentragung bei Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) | landesrecht / HH-Plan |
-| P-R08 | BrSchG, RettDG, KatSG, GDG, StrG, AbfG ✔ erledigt (R-Q27 bis R-Q32). Offen: PsychKG, DenkmSchG, SOG, BauO, NatSchG, WG, LWaldG, LJagdG, AllgZustVO-Kom | landesrecht |
+| P-R08 | BrSchG, RettDG, KatSG, GDG, StrG, AbfG ✔ erledigt (R-Q27 bis R-Q32). PsychKG, DenkmSchG, SOG, AllgZustVO-Kom, BauO, NatSchG, WG ✔ erledigt (R-Q33 bis R-Q42). Offen: LWaldG, LJagdG | landesrecht |
 | P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
 | P-R10 | Erlasse der Kommunalaufsicht zu freiwilligen Leistungen bei Konsolidierung | MI LSA / LVwA |
 | P-R11 | KomHVO § 21 Abs. 2 erledigt (Mittel müssen „für ihren Zweck rechtzeitig verfügbar“ sein); offen: § 47 Nr. 9. Für 2027 ohne Bedeutung, weil § 98 Abs. 3 Nr. 2 erst ab 2028 gilt | landesrecht |

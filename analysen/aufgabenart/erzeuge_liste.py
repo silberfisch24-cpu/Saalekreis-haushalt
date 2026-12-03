@@ -23,7 +23,7 @@ from collections import defaultdict
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HIER, '..', '..'))
-PLANJAHR, PLANSTAND = 2027, 'Beschlussvorlage'
+PLANJAHR, PLANSTAND = 2027, 'Vorlage'   # E-013: Planstand der BV 062/2026 heißt in der DB 'Vorlage'
 SPALTEN = [(2025, 'Ergebnis'), (2026, 'Ansatz'), (2027, 'Ansatz'),
            (2028, 'Finanzplanung'), (2029, 'Finanzplanung'), (2030, 'Finanzplanung')]
 SP_NAMEN = ['ergebnis_2025', 'ansatz_2026', 'ansatz_2027', 'fp_2028', 'fp_2029', 'fp_2030']
@@ -32,7 +32,7 @@ SP_NAMEN = ['ergebnis_2025', 'ansatz_2026', 'ansatz_2027', 'fp_2028', 'fp_2029',
 GELISTET = {'freiwillig', 'gestaltbarer_Umfang', 'Standard_ueber_Minimum'}
 
 KONTENART = {10: 'Personal', 11: 'Personal', 12: 'Sachaufwand', 14: 'Sachaufwand', 13: 'Transfer/Zuschüsse',
-             15: 'Zinsen', 16: 'Abschreibungen', 23: 'Interne Leistungen', 24: 'Interne Leistungen'}
+             15: 'Zinsen', 16: 'Abschreibungen', 24: 'Interne Leistungen'}
 TRANSFER_UNTER = {'531': 'Zuschüsse lfd. Zwecke', '532': 'Schuldendiensthilfen', '533': 'Soziale Leistungen',
                   '534': 'Steuerbeteiligungen', '535': 'Allgemeine Zuweisungen', '537': 'Allgemeine Umlagen',
                   '539': 'Sonstige Transfers'}
@@ -56,6 +56,8 @@ def kennzeichnung(spielraum, querschnitt):
 def kontenart(zeile_nr, sachkonto):
     if zeile_nr is not None and zeile_nr <= 8:
         return 'Ertrag', ''
+    if zeile_nr == 23:
+        return 'Ertrag', 'Interne Leistungen'
     art = KONTENART.get(zeile_nr, 'Sonstiges')
     unter = TRANSFER_UNTER.get((sachkonto or '')[:3], '') if art == 'Transfer/Zuschüsse' else ''
     return art, unter
@@ -278,7 +280,7 @@ def main():
     s_aufw_prod = sum(z['aufwendungen_2027'] or 0 for z in prod_zeilen)
     if abs(s_aufw_konto - s_aufw_prod) > 0.5:
         fehler.append(f'Konten-Aufwand {s_aufw_konto} ≠ Produkt-Aufwand {s_aufw_prod}')
-    s_ertr_konto = sum(z['ansatz_2027'] or 0 for z in konto_zeilen if z['richtung'] == 'Ertrag')
+    s_ertr_konto = sum(z['ansatz_2027'] or 0 for z in konto_zeilen if z['richtung'] == 'Ertrag' and z['zeile_nr'] != 23)
     s_ertr_prod = sum(z['ertraege_2027'] or 0 for z in prod_zeilen)
     if abs(s_ertr_konto - s_ertr_prod) > 0.5:
         fehler.append(f'Konten-Ertrag {s_ertr_konto} ≠ Produkt-Ertrag {s_ertr_prod}')

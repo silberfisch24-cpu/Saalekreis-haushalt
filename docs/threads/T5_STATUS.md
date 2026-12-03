@@ -20,9 +20,12 @@
 - KdU (31211) enthält Konto 531506 „Zuschüsse an verbundene Unternehmen“ 12,6 Mio. EUR – Zweck klären.
 - Anl. 3 (Investitionsprogramm): Ortsangaben stehen teils in der Nachbarzeile (Druckbild); Abgleich Anl. 3 ↔ Finanzplan offen.
 
+- Abgleich mit `docs/06_RECHTSGRUNDLAGEN.md` (PR #14) übernommen: A-1 bis A-10 und Fundstellen-Feinprüfung; Summe gestaltbar
+  unverändert, 31341 von freiwillig nach gestaltbar (106.000 EUR). Skript auf Planstand „Vorlage“ (E-013) umgestellt.
+
 ## Nächster Schritt
 - Abstimmung mit T2 zur Ansicht „Pflicht/freiwillig“ im Haushaltsatlas.
-- Fundstellen (Paragraphen) am geltenden Landesrecht feinprüfen; Antworten aus K einarbeiten.
+- Landesrecht (Prüfliste P-R03 bis P-R08 in 06_RECHTSGRUNDLAGEN) einarbeiten, sobald am Wortlaut geprüft.
 
 ## Konzeptfragen
 - Beantwortet durch Christian (E-012, 03.12.2026) und umgesetzt: Pflicht ohne Spielraum aufgeführt, nicht in Summe;

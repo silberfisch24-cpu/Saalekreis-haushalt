@@ -222,6 +222,8 @@ def finalize(rows):
         if "_gruppe" in r or r.get("_pending") is not None:
             continue
         r = {k: r.get(k) for k in FIELDS}
+        if r.get("erlaeuterung"):
+            r["erlaeuterung"] = entdoppeln(r["erlaeuterung"])  # S. 278–280: einzeilige Vermerke im Textlayer doppelt (Befund T4)
         if r["bereich"] == "Nachwuchs":
             r["funktion"], r["besoldung_eg"] = entdoppeln(r["funktion"]), entdoppeln(r["besoldung_eg"])
         elif r["zeilentyp"] == "Summe":

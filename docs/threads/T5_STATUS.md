@@ -98,3 +98,10 @@
   Rückgriffe ans Land (§§ 23, 24 FamBeFöG). A-15: Hinweis SEPl-VO bis 31.07.2027 bei Schulen, 24111, 36711/36712.
 - Summen: Produktebene gestaltbar 119.343.300 EUR und freiwillig unverändert. Anl.-1-Teilpositionen in Pflichtprodukten
   (Ansatz 2027): freiwillig 362.250 → 334.650 EUR (23 → 15), neu Pflicht im Ob 27.600 EUR (5), Pflicht ohne Spielraum 0 EUR (3).
+
+## Abgleich 06 A-16, A-17 (03.12.2026, Auftrag P über Koordinator)
+- 26311–26313 Kreismusikschule bleibt freiwillig; Rechtsgrundlage um §§ 2, 6, 7 Abs. 1 MSG ergänzt. Faktencheck in
+  AUSWERTUNG 2.3: Land 575.000 EUR (13,9 %), Kreis 2.709.200 EUR (65,6 %) der Gesamtkosten 4.127.800 EUR 2027.
+- 27111 Kreisvolkshochschule bleibt freiwillig; Hinweis § 1 Abs. 7 EBG („sind gehalten“).
+- 55511 Untere Forstbehörde: §§ 32, 33 LWaldG, Sicherheit hoch → mittel (übertragen nur Teil 6).
+- Summen gestaltbar 119.343.300 EUR und freiwillig 10.132.800 EUR (Produktebene) unverändert; keine Spielraum-Änderung.

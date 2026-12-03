@@ -277,8 +277,21 @@ def parse(pdf, dok, hj=None):
             if blocks:
                 kontext = hdr_last  # letzte Maßnahme der Seite kann auf der Folgeseite weiterlaufen
     zeilentypen_anl1(zeilen)
+    zeilentypen_anl2(zeilen)
     zeilentypen_anl3(zeilen)
     return zeilen, werte
+
+
+def zeilentypen_anl2(zeilen):
+    """Erhaltungsaufwand: Finanzierungszeilen (Ertragskonto 4…, z. B. 414107 ÖGD-Pakt S. 97) sind nachrichtlich,
+    nicht Teil des Aufwands; „Zuschuss“ der Schlussübersicht S. 102 (Werterhaltung gesamt − Erträge) ist eine Summe."""
+    for z in zeilen:
+        if z["anlage"] != "Anl2_Erhaltung":
+            continue
+        if z["zeilentyp"] == "Detail" and (z["sachkonto"] or "").startswith("4"):
+            z["zeilentyp"] = "Nachrichtlich"
+        elif z["bezeichnung"] == "Zuschuss":
+            z["zeilentyp"] = "Summe"
 
 
 def zeilentypen_anl1(zeilen):

@@ -45,6 +45,9 @@ def find_header_digits(lns):
     return None
 
 
+VERWORFEN = []
+
+
 def kennzahl_tables(lns, pno):
     """Tabellen mit Kopf '... Einheit <Jahre>' parsen."""
     out = []
@@ -109,6 +112,12 @@ def kennzahl_tables(lns, pno):
                 j += 1
                 continue
             vals = [w for w in l2 if KZ_NUM.match(w[0]) and w[1] > ein[1] + 25]
+            # Zahlen mit fehlerhaftem Druckbild („2.2000“, „-9.00,00“) werden nicht übernommen, aber protokolliert
+            for w in l2:
+                if w[1] > heads[0][0] - 30 and w not in vals and re.search(r"\d", w[0]) and \
+                        not re.fullmatch(r"20\d\d", w[0]):
+                    VERWORFEN.append(dict(seite=pno, tabelle=tab, zeile=line_text([x for x in l2 if x[2] < ein[1] - 2]),
+                                          roh=w[0]))
             unit = [w for w in l2 if ein[1] - 6 <= w[1] < heads[0][0] - 18 and w not in vals]
             lab = [w for w in l2 if w[2] < ein[1] - 2]
             rows.append((t2, lab, unit, vals))
@@ -236,7 +245,12 @@ def main(pdf, dok, outdir):
                                             "jahr", "art", "wert", "roh"])
         wr.writeheader()
         wr.writerows(kz)
-    print(f"{len(produkte)} Produkte, {len(infos)} Infoabschnitte, {len(kz)} Kennzahlwerte")
+    with open(outdir / "kennzahlen_verworfen.csv", "w", newline="") as fh:
+        wr = csv.DictWriter(fh, fieldnames=["dokument_id", "seite", "tabelle", "zeile", "roh"])
+        wr.writeheader()
+        wr.writerows(dict(v, dokument_id=dok) for v in VERWORFEN)
+    print(f"{len(produkte)} Produkte, {len(infos)} Infoabschnitte, {len(kz)} Kennzahlwerte, "
+          f"{len(VERWORFEN)} nicht lesbare Kennzahlwerte protokolliert")
 
 
 if __name__ == "__main__":

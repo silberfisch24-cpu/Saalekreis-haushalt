@@ -189,7 +189,7 @@ def abgleich_anl2(con):
                   f"Anl. 2: {r and r[0]} / Teil I S. {t1[1]}: {t1[0]}", dokument_id="HH2027_T1", seite=t1[1]))
     # Einzelpositionen ohne Maßnahme: „Plan neu“ = Kontowert 2027 in Teil I
     q = """SELECT a.produkt_nr, a.sachkonto, a.betrag_neu, SUM(w.betrag_eur), MIN(w.seite), COUNT(w.wert_id)
-           FROM planaenderung a LEFT JOIN wert w ON w.ebene='konto' AND w.produkt_nr=a.produkt_nr AND w.sachkonto=a.sachkonto
+           FROM planaenderung a LEFT JOIN wert w ON w.ebene='konto' AND w.anlage_zeile_id IS NULL AND w.produkt_nr=a.produkt_nr AND w.sachkonto=a.sachkonto
                 AND w.jahr=2027 AND w.art='Ansatz' AND w.plan='Ergebnisplan' AND w.planstand='Beschlussvorlage'
            WHERE a.zeilentyp='Detail' AND a.abschnitt LIKE 'Ergebnisplan%' AND a.massnahme_nr IS NULL
                  AND a.sachkonto GLOB '[0-9][0-9][0-9][0-9][0-9][0-9]'
@@ -197,6 +197,27 @@ def abgleich_anl2(con):
     res = con.execute(q).fetchall()
     gleich = [r for r in res if r[3] is not None and abs(r[2] - r[3]) <= TOL]
     abw = [r for r in res if r not in gleich]
+    # Entwurf je Sachkonto (abgeleitet): eindeutig je Konto und Entwurf + Σ Differenzen = Ansatz der Vorlage
+    q = """SELECT e.schluessel, e.betrag_eur, v.betrag_eur,
+                  (SELECT SUM(a.differenz) FROM planaenderung a WHERE a.zeilentyp='Detail' AND a.abschnitt LIKE 'Ergebnisplan%'
+                          AND a.produkt_nr=e.produkt_nr AND a.sachkonto=e.sachkonto), COUNT(*) OVER (PARTITION BY e.schluessel)
+           FROM wert e JOIN wert v ON v.planstand='Beschlussvorlage' AND v.ebene='konto' AND v.anlage_zeile_id IS NULL
+                AND v.plan='Ergebnisplan' AND v.produkt_nr=e.produkt_nr AND v.sachkonto=e.sachkonto AND v.jahr=2027 AND v.art='Ansatz'
+           WHERE e.planstand='Entwurf'"""
+    res = con.execute(q).fetchall()
+    bad = [r for r in res if r[4] != 1 or abs(r[1] + r[3] - r[2]) > TOL]
+    out.append(_r("Abgleich", "Entwurf je Sachkonto: eindeutig und Entwurf + Σ Änderungen Anl. 2 = Ansatz Vorlage", bool(res) and not bad,
+                  f"{len(res)} Konten, Abweichungen: {bad[:5]}"))
+    fehlt = con.execute("""SELECT a.produkt_nr, a.sachkonto, a.differenz, a.seite FROM planaenderung a WHERE a.zeilentyp='Detail'
+            AND a.abschnitt LIKE 'Ergebnisplan%' AND a.sachkonto GLOB '[0-9][0-9][0-9][0-9][0-9][0-9]'
+            AND a.produkt_nr GLOB '[0-9][0-9][0-9][0-9][0-9]' AND NOT EXISTS (
+            SELECT 1 FROM wert v WHERE v.planstand='Beschlussvorlage' AND v.ebene='konto' AND v.anlage_zeile_id IS NULL
+            AND v.plan='Ergebnisplan' AND v.produkt_nr=a.produkt_nr AND v.sachkonto=a.sachkonto AND v.jahr=2027)""").fetchall()
+    if fehlt:
+        out.append(_r("Befund Quelle", "Anl. 2 BV: geänderte Konten ohne Zeile im Teilergebnisplan der Vorlage", False,
+                      f"{[(p, k, d) for p, k, d, s in fehlt]} – kein Entwurfswert abgeleitet; Teil I druckt kein Konto "
+                      f"41441.531809 und kein Konto 41411.414003; unter 41411.531809 stehen 25.000 € (S. 692) – Zuordnung "
+                      f"der Maßnahme 13.0172 manuell klären", dokument_id="HH2027_ANL2", seite=fehlt[0][3]))
     out.append(_r("Abgleich", "Anl. 2 „Plan neu“ (Positionen ohne Maßnahme) = Sachkonto 2027 in Teil I", True,
                   f"{len(gleich)} von {len(res)} Positionen identisch; nicht identisch (Konto enthält weitere Teilbeträge "
                   f"oder Erläuterung bezieht sich auf Teilbetrag): {[(r[0], r[1], r[2], r[3]) for r in abw]}"))
@@ -320,6 +341,19 @@ def befunde_quelle(con):
         out.append(_r("Druckfehler", f"Kennzahl {p} „{k}“ {j}", False, f"Vorzeichen abweichend: {wv} (übrige Jahre negativ)", dokument_id="HH2027_T1", seite=seite))
     for g, j, roh, h, seite in con.execute("SELECT gemeinde, jahr, roh, hinweis, seite FROM gemeinde_wert WHERE hinweis IS NOT NULL"):
         out.append(_r("Druckfehler", f"Anl. 3 Anh. 2 {g} {j}", False, h, dokument_id="HH2027_ANL3_ANH2", seite=seite))
+    # Kennzahlwerte mit unlesbarem Druckbild: nicht übernommen, hier dokumentiert (Protokoll des Extraktors)
+    import csv
+    f = ROOT / "data" / "hh2027" / "kennzahlen_verworfen.csv"
+    if f.exists():
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            out.append(_r("Druckfehler", f"Kennzahl S. {r['seite']} {r['tabelle']} „{r['zeile'] or '–'}“", False,
+                          f"Druckbild „{r['roh']}“ keine gültige Zahl – Wert nicht übernommen", dokument_id=r["dokument_id"],
+                          seite=int(r["seite"])))
+    # Annahme: Anl. 3 Anh. 2 nennt keine Einheit auf der Seite; Größenordnung und Vorlage sprechen für TEUR
+    n = con.execute("SELECT COUNT(*), MIN(seite) FROM gemeinde_wert WHERE einheit='TEUR'").fetchone()
+    out.append(_r("Annahme", "Anl. 3 Anh. 2 Gemeindewerte: Einheit TEUR", False,
+                  f"{n[0]} Werte; die Einheit ist auf der Seite nicht gedruckt und wurde als TEUR angenommen",
+                  dokument_id="HH2027_ANL3_ANH2", seite=n[1]))
     return out
 
 
@@ -336,7 +370,7 @@ def anlagen_summen(con):
     key = re.compile(r"(\d{5})\s?[-.]\s?(\d{6})\s?-\s?(\d{2}\.\d+)")
     acc, ok, bad = [], 0, []
     for zid, anl, seite, bez, sk, typ in Z:
-        if anl != "Anl2_Erhaltung":
+        if anl != "Anl2_Erhaltung" or typ == "Nachrichtlich":
             continue
         if typ == "Detail":
             acc.append((zid, bez))

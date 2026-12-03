@@ -114,7 +114,7 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 113,HH2027_T1,97,Anl2_Erhaltung,VG Amtsvorschloss - 03,Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- 11171-521102-01.0103 Leitungsnetz - 380 T€,,11171,521102,01.0103,Detail
 114,HH2027_T1,97,Anl2_Erhaltung,VG Amtsvorschloss - 03,03-11171-521102 gesamt,,11171,521102,,Summe
 115,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,Umgestaltungsmaßnahmen/Außenverschattung/Malerarbeiten 11171.521102-13.00104 Errichtung Notstromaggregat (zusätzlich in 2026) ist investiv,,11171,521102,13.00104,Detail
-116,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,11171.414107-13.00104 100 % - ÖGD-Pakt / Umsetzung Fördermittel in InvestitionsHH,,11171,414107,13.00104,Detail
+116,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,11171.414107-13.00104 100 % - ÖGD-Pakt / Umsetzung Fördermittel in InvestitionsHH,,11171,414107,13.00104,Nachrichtlich
 117,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,11171-521102-01.0207 Außenabdichtung Gebäudetail ZÄD (Schimmelpilzbefall),,11171,521102,01.0207,Detail
 118,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,07-11171-521102 gesamt,,11171,521102,,Summe
 119,HH2027_T1,97,Anl2_Erhaltung,VG Kloster 4 - 08,11171-521102-01.0308 San. Regenwasser/Abdichtung Kelleraußenwände/ barrierefreier Zugang,,11171,521102,01.0308,Detail
@@ -227,7 +227,7 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 226,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Werterhaltung gesamt,,,,,Summe
 227,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Summe 414107 Zuweisungen des Landes,,,414107,,Summe
 228,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Summe 458200 Erträge aus der Auflösung von Rückstellungen,,,458200,,Summe
-229,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Zuschuss,,,,,Detail
+229,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Zuschuss,,,,,Summe
 230,HH2027_T1,103,Anl2_Erhaltung,02. 522100 Kreisstraßen Arbeiten im Rahmen der Verkehrssicherungspflicht,"(Straßenmarkierung, VU, Ölwehr, Beseitigung von Winterschäden, Patchen, Fugensanierungen, Bankettarbeiten, Wartung der Stationierung, Havarien,usw.) HH-Vermerk: Ausschreibung für Markierung, Bankett- und Asphaltarbeiten erfolgt jeweils jahresübergreifend",,,522100,,Detail
 231,HH2027_T1,103,Anl2_Erhaltung,02. 522110 Kreisstraßen Arbeiten im Rahmen der Verkehrssicherungspflicht,"Straßenbegleitgrün und Umsetzung der Pflichten nach Straßengesetz (Beseitigung von Brand- und Sturmschäden u.a. Naturkatastrophen, Pflanzungen, Pflegeschnitt, Schädlingsbekämpfung, Baumkataster usw.)",,,522110,,Detail
 232,HH2027_T1,103,Anl2_Erhaltung,02. Kreisstraßen Bestandsaufnahmen bei beabsichtigten Abstufungen,522120 Umstufungsverfahren nach §7 StrG LSA,,,522120,,Detail

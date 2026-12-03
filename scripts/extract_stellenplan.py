@@ -209,12 +209,24 @@ def nachwuchs_page(lns, dok, pno, stichtag, gruppe):
     return rows, gruppe
 
 
+def entdoppeln(t):
+    """Nachwuchsseite S. 278: Bezeichnungen stehen im Textlayer doppelt („Auszubildende Auszubildende“)."""
+    w = (t or "").split()
+    h = len(w) // 2
+    return " ".join(w[:h]) if w and len(w) % 2 == 0 and w[:h] == w[h:] else t
+
+
 def finalize(rows):
     out = []
     for r in rows:
         if "_gruppe" in r or r.get("_pending") is not None:
             continue
-        out.append({k: r.get(k) for k in FIELDS})
+        r = {k: r.get(k) for k in FIELDS}
+        if r["bereich"] == "Nachwuchs":
+            r["funktion"], r["besoldung_eg"] = entdoppeln(r["funktion"]), entdoppeln(r["besoldung_eg"])
+        elif r["zeilentyp"] == "Summe":
+            r["gruppe"] = None  # Summe/insgesamt fasst alle Laufbahngruppen zusammen
+        out.append(r)
     return out
 
 

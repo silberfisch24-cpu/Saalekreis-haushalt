@@ -13,8 +13,8 @@
 - Neu: Ämter/Stabsstellen (Berechtigungsbudgets lt. S. 15) mit Produktzuordnung → Auswertung je Amt (Ergebnis, Stellen).
 - Recherche: Volltextsuche über Seiten, Produktinformationen und Objekte (Produkt, Sachkonto, Amt, Maßnahme, Anlagenzeile);
   Kommandozeile `scripts/suche.py`.
-- Prüfungen: 89 automatische Plausibilitätsprüfungen (0 Fehler, Quellbefunde dokumentiert), unabhängige Stichprobe
-  (1.351 Werte, zweites Werkzeug pdftotext, mit Spalten-/Jahresprüfung) und Vollerhebung aller Anlagenzeilen.
+- Prüfungen: 106 automatische Plausibilitätsprüfungen (0 Fehler, Quellbefunde dokumentiert), unabhängige Stichprobe
+  (1.350 Werte, zweites Werkzeug pdftotext, mit Spalten-/Jahresprüfung) und Vollerhebung aller Anlagenzeilen.
 
 ## Ergebnisse (Dateien)
 | Datei | Inhalt |
@@ -31,7 +31,7 @@
 | `scripts/suche.py` | Recherche: `suche.py <Begriff>`, `suche.py produkt 36331`, `… konto 533100`, `… amt 07`, `… budget 07` |
 | `tests/test_plausibilitaet.py`, `tests/stichprobe.py` | Prüfungen (Exit-Code ≠ 0 bei Fehlern) |
 
-Umfang: 53.030 Werte (`wert`), 5.706 Stellenwerte, 3.008 Kennzahlwerte, 147 Produkte, 486 Sachkonten, 24 Ämter + 9 Querbudgets,
+Umfang: 53.014 Werte (`wert`), 5.706 Stellenwerte, 3.008 Kennzahlwerte, 147 Produkte, 486 Sachkonten, 24 Ämter + 9 Querbudgets,
 1.033 Produktinfo-Abschnitte, 1.258 Seitentexte.
 
 Ablauf (Repo-Root): `python3 -I scripts/extract_2027.py` → `python3 -I scripts/build_db.py` →
@@ -48,7 +48,7 @@ Ablauf (Repo-Root): `python3 -I scripts/extract_2027.py` → `python3 -I scripts
   Anl. 2 Tiefbau Σ = „5221 Summe“; Anl. 3 je Maßnahme Ausgaben − Zuweisungen = „Zuschuss“ (35 Maßnahmen Hoch- und Tiefbau),
   Tiefbau-Rekapitulation je Sachkonto und „Zuschuss Tiefbau gesamt“; Maßnahmen-Nr. steht in der eigenen Kopfzeile und
   keine Bezeichnung trägt eine fremde Nummer (267 Zeilen).
-- Stichprobe: 1.349 von 1.351 Werten automatisch bestätigt, 2 manuell (Umbruch im Druck, Druckfehler); Anlagen 655/655 Zeilen.
+- Stichprobe: 1.348 von 1.350 Werten automatisch bestätigt, 2 manuell (Umbruch im Druck, Druckfehler); Anlagen 655/655 Zeilen.
 
 ## Korrekturen nach unabhängiger Prüfung (Thread P, 03.12.2026)
 Nur Zuordnungen/Bezeichnungen der Anlagenzeilen; alle 2.915 Anlagenwerte (Beträge, Jahre) vor und nach der Korrektur identisch.
@@ -62,6 +62,15 @@ Nur Zuordnungen/Bezeichnungen der Anlagenzeilen; alle 2.915 Anlagenwerte (Beträ
   daher bleiben die darunter-Zeilen Einzelposten); Sachkonto aus „Produkt.Sachkonto“ (74 Zeilen ergänzt); eingerückte Posten
   ohne eigene Kennung stehen unter Produkt/Sachkonto der Zeile darüber.
 - Anl. 3 Hochbau: Objektüberschrift, die im Druck in der „Zuschuss“-Zeile der vorigen Maßnahme steht, als Kontext der nächsten Zeile.
+- Entwurf (F4): Anl. 2 BV nennt Maßnahmebeträge, keine Kontosummen. Entwurf je Sachkonto wird jetzt abgeleitet als
+  Ansatz 2027 der Vorlage − Σ Änderungen des Kontos (53 Konten, eindeutig je Konto, Herleitung im Feld `hinweis`).
+  Investitions-, Finanzierungs- und VE-Änderungen stehen nur in `planaenderung` (Teilfinanzplan ohne Sachkontenebene).
+  Quellbefund: 41411.414003 und 41441.531809 (je +25.000 €, Maßnahme 13.0172) haben keine Zeile im Teilergebnisplan.
+- Anl. 2 Hochbau (F5): Finanzierungszeile 11171.414107 ÖGD-Pakt (S. 97) und „Zuschuss“ der Schlussübersicht S. 102
+  nicht mehr als Einzelposten (Nachrichtlich bzw. Summe).
+- Nebenbefunde P: Stellenplan Nachwuchs S. 278 ohne doppelte Bezeichnungen (N1); Beamte „Summe/insgesamt“ ohne
+  Laufbahngruppe (N2); 14 unlesbare Kennzahlwerte als Druckfehler in `pruefung` (N4, `kennzahlen_verworfen.csv`);
+  Annahme TEUR für Anl. 3 Anh. 2 dokumentiert (N7). Offen: N3 Spaltenzählung S. 700/742, N5 geteilte Kennzahlnamen.
 - Neuer Quellbefund: Anl. 3 Tiefbau Rekapitulation S. 112 – FAG-Zeile 2028 = 2.421,1 + 2.754,1 TEUR (= Zeile „Stadt und Land“);
   „Zuschuss Tiefbau gesamt“ stimmt nur ohne gesonderten Abzug der Stadt-und-Land-Zeile.
 

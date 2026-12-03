@@ -8,13 +8,13 @@ und den Betrag im Druckbild enthält.
 |---|---:|---:|---:|---:|
 | Sachkonto (Teilergebnis-/Teilfinanzplan) | 24.228 | 200 | 200 | 0 |
 | Produkt-/Budget-/Gesamtzeile | 25.782 | 200 | 200 | 0 |
-| Verpflichtungsermächtigung | 96 | 96 | 96 | 0 |
+| Verpflichtungsermächtigung | 95 | 95 | 95 | 0 |
 | Anlagen zum Vorbericht / Übersichten | 2.915 | 200 | 200 | 0 |
 | Anl. 2 Änderungen zum Entwurf | 75 | 75 | 75 | 0 |
 | Stellenplan | 4.874 | 200 | 200 | 0 |
 | Kennzahlen (Produktblätter. Vorbericht) | 3.008 | 200 | 199 | 1 |
 | Gemeinden (Anl. 3 Anh. 2) | 180 | 180 | 179 | 1 |
-| **Summe** | | **1351** | **1349** | **2** |
+| **Summe** | | **1350** | **1348** | **2** |
 
 Bei Plan-Zeilen (Sachkonto, Produkt/Budget/Gesamt) wird zusätzlich die Spalte geprüft: Der Betrag muss an
 der Position seines Jahres unter den Zahlen der Druckzeile stehen (Ergebnis 2025, Ansatz 2026, Ansatz 2027,

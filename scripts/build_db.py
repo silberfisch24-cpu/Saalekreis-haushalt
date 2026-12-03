@@ -149,25 +149,37 @@ def load_werte(con):
                     (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, ebene, schl, n(a["produkt_nr"]), n(a["sachkonto"]),
                      n(a["massnahme_nr"]), r["plan"], a["bezeichnung"][:200], int(r["jahr"]), r["art"], float(r["betrag_eur"]),
                      int(r["zeile_id"]), f"{r['anlage']}, Druckbild {r['roh']}"))
-    # Anlage 2: Änderungsliste + abgeleitete Entwurfswerte (nur geänderte Positionen)
+    # Anlage 2: Änderungsliste + abgeleitete Entwurfswerte (nur geänderte Konten des Ergebnisplans)
+    aend = {}
     for r in rows("aenderungen_entwurf.csv"):
         con.execute("""INSERT INTO planaenderung VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                     (r["dokument_id"], int(r["seite"]), PLANJAHR, "Entwurf", PLANSTAND, r["abschnitt"], r["teil"],
                      n(r["budget_kz"]), n(r["produkt_nr"]), n(r["sachkonto"]), n(r["massnahme_nr"]), n(r["erlaeuterung"]),
                      float(r["planentwurf"]), float(r["plan_neu"]), float(r["differenz"]), r["zeilentyp"]))
-        if r["zeilentyp"] == "Detail" and re.fullmatch(r"\d{5}", r["produkt_nr"] or "") and re.fullmatch(r"\d{6}", r["sachkonto"] or ""):
-            plan = {"Ergebnisplan": "Ergebnisplan", "Investitionsplan": "Finanzplan",
-                    "Finanzierungstätigkeit": "Finanzplan"}.get(r["abschnitt"], "Ergebnisplan")
-            if r["teil"] == "VE":
-                plan = "VE"
-            con.execute("""INSERT INTO wert (dokument_id,seite,planjahr,planstand,ebene,schluessel,budget_kz,produkt_nr,sachkonto,
-                           massnahme_nr,plan,bereich,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
-                        (r["dokument_id"], int(r["seite"]), PLANJAHR, "Entwurf", "konto", f"{r['produkt_nr']}.{r['sachkonto']}",
-                         n(r["budget_kz"]), r["produkt_nr"], r["sachkonto"], n(r["massnahme_nr"]), plan,
-                         {"Investitionsplan": "inv", "Finanzierungstätigkeit": "fin"}.get(r["abschnitt"]),
-                         r["erlaeuterung"], PLANJAHR, "Ansatz", float(r["planentwurf"]),
-                         "Entwurfswert lt. Anl. 2 (nur geänderte Positionen; Entwurf selbst liegt nicht vor)"
-                         + (f"; Maßnahme {r['massnahme_nr']}" if r["massnahme_nr"] else "")))
+        if r["zeilentyp"] == "Detail" and r["abschnitt"].startswith("Ergebnisplan") and \
+                re.fullmatch(r"\d{5}", r["produkt_nr"] or "") and re.fullmatch(r"\d{6}", r["sachkonto"] or ""):
+            aend.setdefault((r["produkt_nr"], r["sachkonto"]), []).append(r)
+    # Entwurf je Sachkonto = Ansatz 2027 der Vorlage − Σ Änderungen lt. Anl. 2. Anl. 2 nennt Maßnahmebeträge, nicht
+    # Kontosummen; deshalb wird der Kontowert abgeleitet. Investitions-/Finanzierungs-/VE-Änderungen bleiben nur in
+    # planaenderung (der Teilfinanzplan hat keine Sachkontenebene, eine Kontosumme ist dort nicht ableitbar).
+    for (pr, sk), rs in sorted(aend.items()):
+        v = con.execute("""SELECT betrag_eur, seite, budget_kz, position FROM wert WHERE planstand=? AND plan='Ergebnisplan'
+                           AND ebene='konto' AND anlage_zeile_id IS NULL AND produkt_nr=? AND sachkonto=? AND jahr=?
+                           AND art='Ansatz'""",
+                        (PLANSTAND, pr, sk, PLANJAHR)).fetchall()
+        if len(v) != 1:
+            print(f"Entwurf {pr}.{sk}: Konto im Teilergebnisplan der Vorlage nicht gefunden ({len(v)}) – nicht abgeleitet")
+            continue
+        vorlage, s_v, bkz, pos = v[0]
+        diff = sum(float(r["differenz"]) for r in rs)
+        mn = ", ".join(sorted({r["massnahme_nr"] for r in rs if r["massnahme_nr"]}))
+        con.execute("""INSERT INTO wert (dokument_id,seite,planjahr,planstand,ebene,schluessel,budget_kz,produkt_nr,sachkonto,
+                       massnahme_nr,plan,bereich,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                    (rs[0]["dokument_id"], int(rs[0]["seite"]), PLANJAHR, "Entwurf", "konto", f"{pr}.{sk}", bkz, pr, sk, None,
+                     "Ergebnisplan", None, pos, PLANJAHR, "Ansatz", round(vorlage - diff, 2),
+                     f"abgeleitet: Ansatz Vorlage {vorlage:.2f} (HH2027_T1 S. {s_v}) − Σ Änderungen Anl. 2 {diff:.2f} "
+                     f"({len(rs)} Position(en), S. {', '.join(sorted({r['seite'] for r in rs}))}"
+                     + (f"; Maßnahmen {mn}" if mn else "") + ")"))
 
 
 def load_stellen(con):

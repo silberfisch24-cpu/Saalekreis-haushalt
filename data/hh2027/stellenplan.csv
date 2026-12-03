@@ -11,8 +11,8 @@ HH2027_T1,126,Kernverwaltung,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisin
 HH2027_T1,126,Kernverwaltung,Beamte,,,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,12.0,15.0,13.272,30.06.2026,,,Detail
 HH2027_T1,126,Kernverwaltung,Beamte,,,Laufbahngruppe 1 - 2. Einstiegsamt,Kreishauptsekretär/-in,A8,12.0,13.0,12.096,30.06.2026,,,Detail
 HH2027_T1,126,Kernverwaltung,Beamte,,,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisobersekretär/-in,A7,9.0,9.0,8.0,30.06.2026,,,Detail
-HH2027_T1,126,Kernverwaltung,Beamte,,,Laufbahngruppe 1 - 2. Einstiegsamt,Summe,,128.0,132.0,121.668,30.06.2026,,,Summe
-HH2027_T1,126,Kernverwaltung,Beamte,,,Laufbahngruppe 1 - 2. Einstiegsamt,insgesamt,,128.0,132.0,121.668,30.06.2026,,,Summe
+HH2027_T1,126,Kernverwaltung,Beamte,,,,Summe,,128.0,132.0,121.668,30.06.2026,,,Summe
+HH2027_T1,126,Kernverwaltung,Beamte,,,,insgesamt,,128.0,132.0,121.668,30.06.2026,,,Summe
 HH2027_T1,127,Kernverwaltung,Arbeitnehmer,,,Beschäftigte TVöD,SGL Veterinärwesen,15,0.0,1.0,0.0,30.06.2026,,,Detail
 HH2027_T1,127,Kernverwaltung,Arbeitnehmer,,,Beschäftigte TVöD,Ärztliche Leitung Rettungsdienst,15,0.3,0.3,0.0,30.06.2026,,,Detail
 HH2027_T1,127,Kernverwaltung,Arbeitnehmer,,,Beschäftigte TVöD,Teamleiter/ -in Sozialpsychiatrischer Dienst,15,1.0,1.0,0.897,30.06.2026,,,Detail
@@ -460,12 +460,12 @@ HH2027_T1,136,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 2. Einstiegsamt,Leiten
 HH2027_T1,136,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,136,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,136,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,3.0,3.0,2.75,30.06.2026,,,Detail
-HH2027_T1,136,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Summe,,6.0,6.0,4.75,30.06.2026,,,Summe
-HH2027_T1,136,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,insgesamt,,6.0,6.0,4.75,30.06.2026,,,Summe
-HH2027_T1,137,Sondervermögen,Arbeitnehmer,,,Beschäftigte TVöD,insgesamt Beschäftigte:,,0.0,0.0,0.0,30.06.2026,,,Summe
+HH2027_T1,136,Sondervermögen,Beamte,,,,Summe,,6.0,6.0,4.75,30.06.2026,,,Summe
+HH2027_T1,136,Sondervermögen,Beamte,,,,insgesamt,,6.0,6.0,4.75,30.06.2026,,,Summe
+HH2027_T1,137,Sondervermögen,Arbeitnehmer,,,,insgesamt Beschäftigte:,,0.0,0.0,0.0,30.06.2026,,,Summe
 HH2027_T1,138,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",Beamte auf Zeit,Landrat,B6,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,138,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/-in,A16,3.0,3.0,3.0,30.06.2026,,,Detail
-HH2027_T1,138,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,4.0,4.0,4.0,30.06.2026,,,Summe
+HH2027_T1,138,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",,Insgesamt,,4.0,4.0,4.0,30.06.2026,,,Summe
 HH2027_T1,138,Teilplan,Arbeitnehmer,11111,"Verwaltungssteuerung, Kreistag",,Leiter/ -in Stabsstelle Landrat,14,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,138,Teilplan,Arbeitnehmer,11111,"Verwaltungssteuerung, Kreistag",,Referent/-in der Dezernate,12,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,138,Teilplan,Arbeitnehmer,11111,"Verwaltungssteuerung, Kreistag",,Sachbearbeiter/in,09a,1.0,1.0,0.0,30.06.2026,,,Detail
@@ -481,7 +481,7 @@ HH2027_T1,138,Teilplan,Arbeitnehmer,11111,"Verwaltungssteuerung, Kreistag",,Fahr
 HH2027_T1,138,Teilplan,Arbeitnehmer,11111,"Verwaltungssteuerung, Kreistag",,Insgesamt,,11.5,11.5,9.064,30.06.2026,,,Summe
 HH2027_T1,139,Teilplan,Beamte,11112,Beschäftigtenvertretung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,1.0,1.0,0.5,30.06.2026,,,Detail
 HH2027_T1,139,Teilplan,Beamte,11112,Beschäftigtenvertretung,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,139,Teilplan,Beamte,11112,Beschäftigtenvertretung,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,2.0,2.0,1.5,30.06.2026,,,Summe
+HH2027_T1,139,Teilplan,Beamte,11112,Beschäftigtenvertretung,,Insgesamt,,2.0,2.0,1.5,30.06.2026,,,Summe
 HH2027_T1,139,Teilplan,Arbeitnehmer,11112,Beschäftigtenvertretung,,SGL Schulmanagement,11,0.2,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,139,Teilplan,Arbeitnehmer,11112,Beschäftigtenvertretung,,SB IT-Betreuung,10,0.1,0.1,0.1,30.06.2026,,"1,000* KU 08 von EG 10 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020",Detail
 HH2027_T1,139,Teilplan,Arbeitnehmer,11112,Beschäftigtenvertretung,,Gleichstellungs- und Seniorenbeauftragte,09c,1.0,1.0,0.897,30.06.2026,,,Detail
@@ -493,14 +493,14 @@ HH2027_T1,140,Teilplan,Beamte,11114,Demografiebeauftragter,,Insgesamt,,0.0,0.0,0
 HH2027_T1,140,Teilplan,Arbeitnehmer,11114,Demografiebeauftragter,,Demografiebeauftragte/r,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,140,Teilplan,Arbeitnehmer,11114,Demografiebeauftragter,,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
 HH2027_T1,141,Teilplan,Beamte,11115,Controlling,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,141,Teilplan,Beamte,11115,Controlling,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
+HH2027_T1,141,Teilplan,Beamte,11115,Controlling,,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
 HH2027_T1,141,Teilplan,Arbeitnehmer,11115,Controlling,,Controller/in,10,1.0,1.0,0.923,30.06.2026,,,Detail
 HH2027_T1,141,Teilplan,Arbeitnehmer,11115,Controlling,,Insgesamt,,1.0,1.0,0.923,30.06.2026,,,Summe
 HH2027_T1,142,Teilplan,Beamte,11121,Finanzmanagement,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,142,Teilplan,Beamte,11121,Finanzmanagement,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,2.0,2.0,1.95,30.06.2026,,,Detail
 HH2027_T1,142,Teilplan,Beamte,11121,Finanzmanagement,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,3.0,3.0,2.825,30.06.2026,,,Detail
 HH2027_T1,142,Teilplan,Beamte,11121,Finanzmanagement,Laufbahngruppe 1 - 2. Einstiegsamt,Kreishauptsekretär/-in,A8,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,142,Teilplan,Beamte,11121,Finanzmanagement,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,7.0,7.0,6.775,30.06.2026,,,Summe
+HH2027_T1,142,Teilplan,Beamte,11121,Finanzmanagement,,Insgesamt,,7.0,7.0,6.775,30.06.2026,,,Summe
 HH2027_T1,142,Teilplan,Arbeitnehmer,11121,Finanzmanagement,,SB Finanzwirtschaft/ Vermögensverwaltung,09c,0.0,1.0,0.0,30.06.2026,,,Detail
 HH2027_T1,142,Teilplan,Arbeitnehmer,11121,Finanzmanagement,,SB Finanzwirtschaft,09c,0.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,142,Teilplan,Arbeitnehmer,11121,Finanzmanagement,,SB Steuern/ TCMS,09c,1.0,1.0,0.923,30.06.2026,,,Detail
@@ -524,10 +524,10 @@ HH2027_T1,143,Teilplan,Arbeitnehmer,11121,Finanzmanagement,,Sekretär/in,05,1.0,
 HH2027_T1,143,Teilplan,Arbeitnehmer,11121,Finanzmanagement,,Insgesamt,,20.0,20.0,17.513,30.06.2026,,,Summe
 HH2027_T1,144,Teilplan,Beamte,11122,Rechnungsprüfung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,144,Teilplan,Beamte,11122,Rechnungsprüfung,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,9.0,9.0,8.9,30.06.2026,,,Detail
-HH2027_T1,144,Teilplan,Beamte,11122,Rechnungsprüfung,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,10.0,10.0,9.9,30.06.2026,,,Summe
+HH2027_T1,144,Teilplan,Beamte,11122,Rechnungsprüfung,,Insgesamt,,10.0,10.0,9.9,30.06.2026,,,Summe
 HH2027_T1,144,Teilplan,Arbeitnehmer,11122,Rechnungsprüfung,,Insgesamt,,0.0,0.0,0.0,30.06.2026,,,Summe
 HH2027_T1,145,Teilplan,Beamte,11131,Zentrale Dienste,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.1,0.1,0.1,30.06.2026,,,Detail
-HH2027_T1,145,Teilplan,Beamte,11131,Zentrale Dienste,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.1,0.1,0.1,30.06.2026,,,Summe
+HH2027_T1,145,Teilplan,Beamte,11131,Zentrale Dienste,,Insgesamt,,0.1,0.1,0.1,30.06.2026,,,Summe
 HH2027_T1,145,Teilplan,Arbeitnehmer,11131,Zentrale Dienste,,SGL Zentrale Dienste,11,0.9,0.9,0.831,30.06.2026,,,Detail
 HH2027_T1,145,Teilplan,Arbeitnehmer,11131,Zentrale Dienste,,SB Kreisarchiv,09c,1.0,1.0,0.962,30.06.2026,,,Detail
 HH2027_T1,145,Teilplan,Arbeitnehmer,11131,Zentrale Dienste,,SB Zentrale Dienste,06,1.0,1.0,0.962,30.06.2026,,,Detail
@@ -543,7 +543,7 @@ HH2027_T1,147,Teilplan,Beamte,11141,Personalmanagement,Laufbahngruppe 2 - 1. Ein
 HH2027_T1,147,Teilplan,Beamte,11141,Personalmanagement,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,1.0,1.0,0.95,30.06.2026,,,Detail
 HH2027_T1,147,Teilplan,Beamte,11141,Personalmanagement,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisinspektor/-in,A9,1.0,1.0,0.0,30.06.2026,,,Detail
 HH2027_T1,147,Teilplan,Beamte,11141,Personalmanagement,Laufbahngruppe 1 - 2. Einstiegsamt,Kreishauptsekretär/-in,A8,2.0,3.0,2.446,30.06.2026,,,Detail
-HH2027_T1,147,Teilplan,Beamte,11141,Personalmanagement,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,7.0,8.0,6.346,30.06.2026,,,Summe
+HH2027_T1,147,Teilplan,Beamte,11141,Personalmanagement,,Insgesamt,,7.0,8.0,6.346,30.06.2026,,,Summe
 HH2027_T1,147,Teilplan,Arbeitnehmer,11141,Personalmanagement,,SB IT-Systemadministration,11,0.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,147,Teilplan,Arbeitnehmer,11141,Personalmanagement,,SGL Personalentwicklung,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,147,Teilplan,Arbeitnehmer,11141,Personalmanagement,,SB Administration,10,0.0,1.0,0.0,30.06.2026,,,Detail
@@ -564,7 +564,7 @@ HH2027_T1,147,Teilplan,Arbeitnehmer,11141,Personalmanagement,,Leer-/Springerstel
 HH2027_T1,147,Teilplan,Arbeitnehmer,11141,Personalmanagement,,Insgesamt,,26.0,26.0,17.538,30.06.2026,,,Summe
 HH2027_T1,148,Teilplan,Beamte,11142,Rechtsangelegenheiten,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.5,0.5,0.5,30.06.2026,,,Detail
 HH2027_T1,148,Teilplan,Beamte,11142,Rechtsangelegenheiten,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,2.0,2.0,1.0,30.06.2026,,,Detail
-HH2027_T1,148,Teilplan,Beamte,11142,Rechtsangelegenheiten,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,2.5,2.5,1.5,30.06.2026,,,Summe
+HH2027_T1,148,Teilplan,Beamte,11142,Rechtsangelegenheiten,,Insgesamt,,2.5,2.5,1.5,30.06.2026,,,Summe
 HH2027_T1,148,Teilplan,Arbeitnehmer,11142,Rechtsangelegenheiten,,Juristische/r Sachbearbeiter/in,13,4.0,4.0,3.0,30.06.2026,,,Detail
 HH2027_T1,148,Teilplan,Arbeitnehmer,11142,Rechtsangelegenheiten,,Büroassistenz Rechtsamt/ SB Haushalt,07,1.0,1.0,0.5,30.06.2026,,,Detail
 HH2027_T1,148,Teilplan,Arbeitnehmer,11142,Rechtsangelegenheiten,,Insgesamt,,5.0,5.0,3.5,30.06.2026,,,Summe
@@ -572,7 +572,7 @@ HH2027_T1,149,Teilplan,Beamte,11151,Kommunalaufsicht,Laufbahngruppe 2 - 2. Einst
 HH2027_T1,149,Teilplan,Beamte,11151,Kommunalaufsicht,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,1.7,1.4,1.4,30.06.2026,,,Detail
 HH2027_T1,149,Teilplan,Beamte,11151,Kommunalaufsicht,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,149,Teilplan,Beamte,11151,Kommunalaufsicht,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,2.0,2.0,1.75,30.06.2026,,,Detail
-HH2027_T1,149,Teilplan,Beamte,11151,Kommunalaufsicht,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,4.9,4.6,4.35,30.06.2026,,,Summe
+HH2027_T1,149,Teilplan,Beamte,11151,Kommunalaufsicht,,Insgesamt,,4.9,4.6,4.35,30.06.2026,,,Summe
 HH2027_T1,149,Teilplan,Arbeitnehmer,11151,Kommunalaufsicht,,SB Kommunalaufsicht/ Haushalt,10,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,149,Teilplan,Arbeitnehmer,11151,Kommunalaufsicht,,SB Kommunalaufsicht/ Satzungen,09c,2.0,2.0,2.0,30.06.2026,,,Detail
 HH2027_T1,149,Teilplan,Arbeitnehmer,11151,Kommunalaufsicht,,Büroassistenz Rechtsamt/ SB Haushalt,07,0.7,0.7,0.35,30.06.2026,,,Detail
@@ -595,7 +595,7 @@ HH2027_T1,150,Teilplan,Arbeitnehmer,11161,Informationsverarbeitung,,SB IT-Betreu
 HH2027_T1,150,Teilplan,Arbeitnehmer,11161,Informationsverarbeitung,,Leer-/Springerstelle,05,1.0,1.0,0.0,30.06.2026,,,Detail
 HH2027_T1,150,Teilplan,Arbeitnehmer,11161,Informationsverarbeitung,,Insgesamt,,39.9,27.0,24.551,30.06.2026,,,Summe
 HH2027_T1,151,Teilplan,Beamte,11162,Stabsstelle Organisation,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,151,Teilplan,Beamte,11162,Stabsstelle Organisation,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
+HH2027_T1,151,Teilplan,Beamte,11162,Stabsstelle Organisation,,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
 HH2027_T1,151,Teilplan,Arbeitnehmer,11162,Stabsstelle Organisation,,SB Projektmanagement,11,2.0,2.0,2.0,30.06.2026,,,Detail
 HH2027_T1,151,Teilplan,Arbeitnehmer,11162,Stabsstelle Organisation,,SB Organisationsmanagement,11,5.0,3.8,3.697,30.06.2026,,"1,000* KU 11 31.12.2026 von EG 9c zu EG 11 nach Anpassung",Detail
 HH2027_T1,151,Teilplan,Arbeitnehmer,11162,Stabsstelle Organisation,,Projektbegleitung Organis.u. Digitalisierung,09c,0.0,1.0,0.0,30.06.2026,,,Detail
@@ -615,7 +615,7 @@ HH2027_T1,153,Teilplan,Arbeitnehmer,11164,Stabsst. f. Informationssicherheit/-fr
 HH2027_T1,154,Teilplan,Beamte,11171,Immobilienmanagement,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.25,0.25,0.25,30.06.2026,,,Detail
 HH2027_T1,154,Teilplan,Beamte,11171,Immobilienmanagement,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,154,Teilplan,Beamte,11171,Immobilienmanagement,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,0.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,154,Teilplan,Beamte,11171,Immobilienmanagement,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,1.25,2.25,2.25,30.06.2026,,,Summe
+HH2027_T1,154,Teilplan,Beamte,11171,Immobilienmanagement,,Insgesamt,,1.25,2.25,2.25,30.06.2026,,,Summe
 HH2027_T1,154,Teilplan,Arbeitnehmer,11171,Immobilienmanagement,,SB IT-Fachadministration,10,0.3,0.3,0.0,30.06.2026,,,Detail
 HH2027_T1,154,Teilplan,Arbeitnehmer,11171,Immobilienmanagement,,SB Liegenschafts- und Flächenmanagement,09b,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,154,Teilplan,Arbeitnehmer,11171,Immobilienmanagement,,SB Brandschutzkontrolle,09b,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -634,7 +634,7 @@ HH2027_T1,154,Teilplan,Arbeitnehmer,11171,Immobilienmanagement,,Hausmeister/ -in
 HH2027_T1,154,Teilplan,Arbeitnehmer,11171,Immobilienmanagement,,Sekretär/in,05,0.0,0.3,0.246,30.06.2026,,,Detail
 HH2027_T1,154,Teilplan,Arbeitnehmer,11171,Immobilienmanagement,,Insgesamt,,17.754,16.754,13.887,30.06.2026,,,Summe
 HH2027_T1,155,Teilplan,Beamte,11172,Hochbaumanagement,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.3,0.3,0.3,30.06.2026,,,Detail
-HH2027_T1,155,Teilplan,Beamte,11172,Hochbaumanagement,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.3,0.3,0.3,30.06.2026,,,Summe
+HH2027_T1,155,Teilplan,Beamte,11172,Hochbaumanagement,,Insgesamt,,0.3,0.3,0.3,30.06.2026,,,Summe
 HH2027_T1,155,Teilplan,Arbeitnehmer,11172,Hochbaumanagement,,SGL Hochbau,12,1.0,1.0,0.769,30.06.2026,,,Detail
 HH2027_T1,155,Teilplan,Arbeitnehmer,11172,Hochbaumanagement,,SB Baucontrolling,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,155,Teilplan,Arbeitnehmer,11172,Hochbaumanagement,,SB Hochbau/ Energiemanagement,11,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -649,7 +649,7 @@ HH2027_T1,155,Teilplan,Arbeitnehmer,11172,Hochbaumanagement,,Sekretär/in,05,0.0
 HH2027_T1,155,Teilplan,Arbeitnehmer,11172,Hochbaumanagement,,Insgesamt,,17.005,17.005,15.79,30.06.2026,,,Summe
 HH2027_T1,156,Teilplan,Beamte,11182,Bürgerinformationsdienste,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,156,Teilplan,Beamte,11182,Bürgerinformationsdienste,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisobersekretär/-in,A7,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,156,Teilplan,Beamte,11182,Bürgerinformationsdienste,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,1.1,1.1,1.1,30.06.2026,,,Summe
+HH2027_T1,156,Teilplan,Beamte,11182,Bürgerinformationsdienste,,Insgesamt,,1.1,1.1,1.1,30.06.2026,,,Summe
 HH2027_T1,156,Teilplan,Arbeitnehmer,11182,Bürgerinformationsdienste,,SGL Zentrale Dienste,11,0.1,0.1,0.092,30.06.2026,,,Detail
 HH2027_T1,156,Teilplan,Arbeitnehmer,11182,Bürgerinformationsdienste,,SB Bürgerservice,06,5.0,5.0,4.872,30.06.2026,,,Detail
 HH2027_T1,156,Teilplan,Arbeitnehmer,11182,Bürgerinformationsdienste,,SB Archiv/ Kurierdienste,05,1.0,1.0,0.949,30.06.2026,,,Detail
@@ -663,13 +663,13 @@ HH2027_T1,157,Teilplan,Arbeitnehmer,11183,Kommunikation/ Öffentlichkeitsarbeit,
 HH2027_T1,157,Teilplan,Arbeitnehmer,11183,Kommunikation/ Öffentlichkeitsarbeit,,SB Öffentlichkeitsarbeit,07,0.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,157,Teilplan,Arbeitnehmer,11183,Kommunikation/ Öffentlichkeitsarbeit,,Insgesamt,,5.0,5.0,5.0,30.06.2026,,,Summe
 HH2027_T1,158,Teilplan,Beamte,12121,Wahlen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.3,0.6,0.6,30.06.2026,,,Detail
-HH2027_T1,158,Teilplan,Beamte,12121,Wahlen,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.3,0.6,0.6,30.06.2026,,,Summe
+HH2027_T1,158,Teilplan,Beamte,12121,Wahlen,,Insgesamt,,0.3,0.6,0.6,30.06.2026,,,Summe
 HH2027_T1,158,Teilplan,Arbeitnehmer,12121,Wahlen,,SB Organisationsmanagement,11,0.0,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,158,Teilplan,Arbeitnehmer,12121,Wahlen,,Insgesamt,,0.0,0.2,0.2,30.06.2026,,,Summe
 HH2027_T1,159,Teilplan,Beamte,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,159,Teilplan,Beamte,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,2.0,2.0,2.0,30.06.2026,,,Detail
 HH2027_T1,159,Teilplan,Beamte,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,1.0,1.0,0.95,30.06.2026,,,Detail
-HH2027_T1,159,Teilplan,Beamte,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,3.1,3.1,3.05,30.06.2026,,,Summe
+HH2027_T1,159,Teilplan,Beamte,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,,Insgesamt,,3.1,3.1,3.05,30.06.2026,,,Summe
 HH2027_T1,159,Teilplan,Arbeitnehmer,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,,SGL Öffentliche Ordnung,11,0.65,0.65,0.65,30.06.2026,,,Detail
 HH2027_T1,159,Teilplan,Arbeitnehmer,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,,SB Öffentliche Ordnung/ Vollzug,09a,2.0,2.0,1.949,30.06.2026,,,Detail
 HH2027_T1,159,Teilplan,Arbeitnehmer,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,,SB Schornsteinfegerwesen,09a,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -678,7 +678,7 @@ HH2027_T1,159,Teilplan,Arbeitnehmer,12211,Öffentl. Ordnungsangelegenheiten u. G
 HH2027_T1,159,Teilplan,Arbeitnehmer,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,,Leer-/Springerstelle,05,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,159,Teilplan,Arbeitnehmer,12211,Öffentl. Ordnungsangelegenheiten u. Gewerbew.,,Insgesamt,,7.65,7.65,7.368,30.06.2026,,,Summe
 HH2027_T1,160,Teilplan,Beamte,12212,"Jagd- und Fischereiwesen, Waffen",Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
-HH2027_T1,160,Teilplan,Beamte,12212,"Jagd- und Fischereiwesen, Waffen",Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
+HH2027_T1,160,Teilplan,Beamte,12212,"Jagd- und Fischereiwesen, Waffen",,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
 HH2027_T1,160,Teilplan,Arbeitnehmer,12212,"Jagd- und Fischereiwesen, Waffen",,SGL Öffentliche Ordnung,11,0.25,0.25,0.25,30.06.2026,,,Detail
 HH2027_T1,160,Teilplan,Arbeitnehmer,12212,"Jagd- und Fischereiwesen, Waffen",,SB Untere Waffen- u. Sprengstoffbehörde,09b,4.0,4.0,3.667,30.06.2026,,,Detail
 HH2027_T1,160,Teilplan,Arbeitnehmer,12212,"Jagd- und Fischereiwesen, Waffen",,SB Untere Jagd- und Fischereibehörde,09a,3.0,3.0,1.949,30.06.2026,,,Detail
@@ -686,7 +686,7 @@ HH2027_T1,160,Teilplan,Arbeitnehmer,12212,"Jagd- und Fischereiwesen, Waffen",,In
 HH2027_T1,161,Teilplan,Beamte,12231,Lebensmittelüberwachung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.9,0.9,0.81,30.06.2026,,,Detail
 HH2027_T1,161,Teilplan,Beamte,12231,Lebensmittelüberwachung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,1.8,1.8,1.6,30.06.2026,,,Detail
 HH2027_T1,161,Teilplan,Beamte,12231,Lebensmittelüberwachung,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,2.0,2.0,2.0,30.06.2026,,,Detail
-HH2027_T1,161,Teilplan,Beamte,12231,Lebensmittelüberwachung,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,4.7,4.7,4.41,30.06.2026,,,Summe
+HH2027_T1,161,Teilplan,Beamte,12231,Lebensmittelüberwachung,,Insgesamt,,4.7,4.7,4.41,30.06.2026,,,Summe
 HH2027_T1,161,Teilplan,Arbeitnehmer,12231,Lebensmittelüberwachung,,Tierarzt/-ärztin,14,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,161,Teilplan,Arbeitnehmer,12231,Lebensmittelüberwachung,,SB Veterinärrecht,11,0.3,0.3,0.3,30.06.2026,,,Detail
 HH2027_T1,161,Teilplan,Arbeitnehmer,12231,Lebensmittelüberwachung,,SB Veterinärverwaltung,09b,0.5,0.5,0.5,30.06.2026,,,Detail
@@ -700,14 +700,14 @@ HH2027_T1,161,Teilplan,Arbeitnehmer,12231,Lebensmittelüberwachung,,Sekretär/in
 HH2027_T1,161,Teilplan,Arbeitnehmer,12231,Lebensmittelüberwachung,,Insgesamt,,11.45,11.45,10.535,30.06.2026,,,Summe
 HH2027_T1,162,Teilplan,Beamte,12232,Schlachttier- und Fleischuntersuchung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.2,0.2,0.18,30.06.2026,,,Detail
 HH2027_T1,162,Teilplan,Beamte,12232,Schlachttier- und Fleischuntersuchung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.2,0.2,0.15,30.06.2026,,,Detail
-HH2027_T1,162,Teilplan,Beamte,12232,Schlachttier- und Fleischuntersuchung,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.4,0.4,0.33,30.06.2026,,,Summe
+HH2027_T1,162,Teilplan,Beamte,12232,Schlachttier- und Fleischuntersuchung,,Insgesamt,,0.4,0.4,0.33,30.06.2026,,,Summe
 HH2027_T1,162,Teilplan,Arbeitnehmer,12232,Schlachttier- und Fleischuntersuchung,,SB Haushalt/ Büroassistenz,09b,0.3,0.3,0.231,30.06.2026,,,Detail
 HH2027_T1,162,Teilplan,Arbeitnehmer,12232,Schlachttier- und Fleischuntersuchung,,Amtl. Fachassistent/in,09a,0.2,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,162,Teilplan,Arbeitnehmer,12232,Schlachttier- und Fleischuntersuchung,,Insgesamt,,0.5,0.5,0.431,30.06.2026,,,Summe
 HH2027_T1,163,Teilplan,Beamte,12241,Tierseuchenbekämpfung und Tierschutz,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.9,0.9,0.81,30.06.2026,,,Detail
 HH2027_T1,163,Teilplan,Beamte,12241,Tierseuchenbekämpfung und Tierschutz,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,163,Teilplan,Beamte,12241,Tierseuchenbekämpfung und Tierschutz,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,1.0,1.0,0.7,30.06.2026,,,Detail
-HH2027_T1,163,Teilplan,Beamte,12241,Tierseuchenbekämpfung und Tierschutz,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,2.9,2.9,2.51,30.06.2026,,,Summe
+HH2027_T1,163,Teilplan,Beamte,12241,Tierseuchenbekämpfung und Tierschutz,,Insgesamt,,2.9,2.9,2.51,30.06.2026,,,Summe
 HH2027_T1,163,Teilplan,Arbeitnehmer,12241,Tierseuchenbekämpfung und Tierschutz,,SGL Veterinärwesen,15,0.0,1.0,0.0,30.06.2026,,,Detail
 HH2027_T1,163,Teilplan,Arbeitnehmer,12241,Tierseuchenbekämpfung und Tierschutz,,komm. SGL Veterinärwesen,15,1.0,0.0,1.0,30.06.2026,,,Detail
 HH2027_T1,163,Teilplan,Arbeitnehmer,12241,Tierseuchenbekämpfung und Tierschutz,,Tierarzt/-ärztin,15,1.513,1.513,1.513,30.06.2026,,,Detail
@@ -723,7 +723,7 @@ HH2027_T1,163,Teilplan,Arbeitnehmer,12241,Tierseuchenbekämpfung und Tierschutz,
 HH2027_T1,163,Teilplan,Arbeitnehmer,12241,Tierseuchenbekämpfung und Tierschutz,,Insgesamt,,10.563,10.563,8.559,30.06.2026,,,Summe
 HH2027_T1,164,Teilplan,Beamte,12251,Angelegenheiten des Straßenverkehrs,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,1.0,1.0,0.9,30.06.2026,,,Detail
 HH2027_T1,164,Teilplan,Beamte,12251,Angelegenheiten des Straßenverkehrs,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisobersekretär/-in,A7,1.0,1.0,0.925,30.06.2026,,,Detail
-HH2027_T1,164,Teilplan,Beamte,12251,Angelegenheiten des Straßenverkehrs,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,2.0,2.0,1.825,30.06.2026,,,Summe
+HH2027_T1,164,Teilplan,Beamte,12251,Angelegenheiten des Straßenverkehrs,,Insgesamt,,2.0,2.0,1.825,30.06.2026,,,Summe
 HH2027_T1,164,Teilplan,Arbeitnehmer,12251,Angelegenheiten des Straßenverkehrs,,AL Straßenverkehrsamt,13,0.6,0.6,0.6,30.06.2026,,,Detail
 HH2027_T1,164,Teilplan,Arbeitnehmer,12251,Angelegenheiten des Straßenverkehrs,,SGL Verkehr,11,1.0,1.0,0.949,30.06.2026,,,Detail
 HH2027_T1,164,Teilplan,Arbeitnehmer,12251,Angelegenheiten des Straßenverkehrs,,SB Verkehrsorganisation,09c,1.0,1.0,1.0,30.06.2026,,"1,000* KU 09b von EG 9c zu EG 9b nach Stellenbewertung",Detail
@@ -734,7 +734,7 @@ HH2027_T1,164,Teilplan,Arbeitnehmer,12251,Angelegenheiten des Straßenverkehrs,,
 HH2027_T1,165,Teilplan,Beamte,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,165,Teilplan,Beamte,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",Laufbahngruppe 1 - 2. Einstiegsamt,Kreishauptsekretär/-in,A8,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,165,Teilplan,Beamte,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",Laufbahngruppe 1 - 2. Einstiegsamt,Kreisobersekretär/-in,A7,4.0,4.0,3.325,30.06.2026,,,Detail
-HH2027_T1,165,Teilplan,Beamte,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,6.0,6.0,5.325,30.06.2026,,,Summe
+HH2027_T1,165,Teilplan,Beamte,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",,Insgesamt,,6.0,6.0,5.325,30.06.2026,,,Summe
 HH2027_T1,165,Teilplan,Arbeitnehmer,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",,AL Straßenverkehrsamt,13,0.4,0.4,0.4,30.06.2026,,,Detail
 HH2027_T1,165,Teilplan,Arbeitnehmer,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",,SGL Fahrerlaubniswesen,11,1.0,0.0,0.0,30.06.2026,,"1,000* KU 11 31.12.2026 von EG 10 zu EG 11 nach Stellenbewertung",Detail
 HH2027_T1,165,Teilplan,Arbeitnehmer,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",,SGL Fahrerlaubniswesen,10,0.0,1.0,1.0,30.06.2026,,,Detail
@@ -753,13 +753,13 @@ HH2027_T1,165,Teilplan,Arbeitnehmer,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten
 HH2027_T1,165,Teilplan,Arbeitnehmer,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",,SB Fahrerlaubniswesen,06,5.0,5.0,4.692,30.06.2026,,,Detail
 HH2027_T1,165,Teilplan,Arbeitnehmer,12261,"Fahrerlaubnisse, KfZ- Angelegenheiten",,Insgesamt,,32.55,32.55,30.986,30.06.2026,,,Summe
 HH2027_T1,166,Teilplan,Beamte,12271,Personenstand,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
-HH2027_T1,166,Teilplan,Beamte,12271,Personenstand,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
+HH2027_T1,166,Teilplan,Beamte,12271,Personenstand,,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
 HH2027_T1,166,Teilplan,Arbeitnehmer,12271,Personenstand,,SGL Öffentliche Ordnung,11,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,166,Teilplan,Arbeitnehmer,12271,Personenstand,,SB Personenstandswesen,09c,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,166,Teilplan,Arbeitnehmer,12271,Personenstand,,Insgesamt,,1.1,1.1,1.1,30.06.2026,,,Summe
 HH2027_T1,167,Teilplan,Beamte,12272,Staatsangehörigkeitsangelegenheiten,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.2,0.2,0.195,30.06.2026,,,Detail
 HH2027_T1,167,Teilplan,Beamte,12272,Staatsangehörigkeitsangelegenheiten,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,0.2,0.2,0.2,30.06.2026,,,Detail
-HH2027_T1,167,Teilplan,Beamte,12272,Staatsangehörigkeitsangelegenheiten,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.4,0.4,0.395,30.06.2026,,,Summe
+HH2027_T1,167,Teilplan,Beamte,12272,Staatsangehörigkeitsangelegenheiten,,Insgesamt,,0.4,0.4,0.395,30.06.2026,,,Summe
 HH2027_T1,167,Teilplan,Arbeitnehmer,12272,Staatsangehörigkeitsangelegenheiten,,SB Staatsangehörigkeitsfragen,09b,3.0,3.0,2.0,30.06.2026,,,Detail
 HH2027_T1,167,Teilplan,Arbeitnehmer,12272,Staatsangehörigkeitsangelegenheiten,,IT - Fachkoordination,09a,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,167,Teilplan,Arbeitnehmer,12272,Staatsangehörigkeitsangelegenheiten,,Sekretär/in,05,0.1,0.1,0.1,30.06.2026,,,Detail
@@ -769,7 +769,7 @@ HH2027_T1,168,Teilplan,Beamte,12281,Aufenthalt von Ausländern,Laufbahngruppe 2 
 HH2027_T1,168,Teilplan,Beamte,12281,Aufenthalt von Ausländern,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,0.8,0.8,0.8,30.06.2026,,,Detail
 HH2027_T1,168,Teilplan,Beamte,12281,Aufenthalt von Ausländern,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisinspektor/-in,A9,1.0,1.0,0.95,30.06.2026,,,Detail
 HH2027_T1,168,Teilplan,Beamte,12281,Aufenthalt von Ausländern,Laufbahngruppe 1 - 2. Einstiegsamt,Kreishauptsekretär/-in,A8,3.0,3.0,2.9,30.06.2026,,,Detail
-HH2027_T1,168,Teilplan,Beamte,12281,Aufenthalt von Ausländern,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,5.9,5.9,5.723,30.06.2026,,,Summe
+HH2027_T1,168,Teilplan,Beamte,12281,Aufenthalt von Ausländern,,Insgesamt,,5.9,5.9,5.723,30.06.2026,,,Summe
 HH2027_T1,168,Teilplan,Arbeitnehmer,12281,Aufenthalt von Ausländern,,SGL Allgemeiner Bereich und EU,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,168,Teilplan,Arbeitnehmer,12281,Aufenthalt von Ausländern,,Fachkoordination Asyl,10,3.0,3.0,2.0,30.06.2026,,,Detail
 HH2027_T1,168,Teilplan,Arbeitnehmer,12281,Aufenthalt von Ausländern,,Fachkoordination Ausländerangelegenheiten,10,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -788,7 +788,7 @@ HH2027_T1,169,Teilplan,Beamte,12621,Brandschutz,Laufbahngruppe 2 - 2. Einstiegsa
 HH2027_T1,169,Teilplan,Beamte,12621,Brandschutz,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,0.5,30.06.2026,,,Detail
 HH2027_T1,169,Teilplan,Beamte,12621,Brandschutz,Laufbahngruppe 1 - 2. Einstiegsamt,Kreishauptsekretär/-in,A8,2.0,2.0,2.0,30.06.2026,,,Detail
 HH2027_T1,169,Teilplan,Beamte,12621,Brandschutz,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisobersekretär/-in,A7,0.5,0.5,0.5,30.06.2026,,,Detail
-HH2027_T1,169,Teilplan,Beamte,12621,Brandschutz,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,3.8,3.8,3.0,30.06.2026,,,Summe
+HH2027_T1,169,Teilplan,Beamte,12621,Brandschutz,,Insgesamt,,3.8,3.8,3.0,30.06.2026,,,Summe
 HH2027_T1,169,Teilplan,Arbeitnehmer,12621,Brandschutz,,Lagedienstleitung Leitstelle,10,0.5,0.5,0.5,30.06.2026,,,Detail
 HH2027_T1,169,Teilplan,Arbeitnehmer,12621,Brandschutz,,SB Abwehrender Brandschutz,10,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,169,Teilplan,Arbeitnehmer,12621,Brandschutz,,Schichtführer/-in Leitstelle,09b,2.0,0.5,0.5,30.06.2026,,"1,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung 2,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung",Detail
@@ -809,7 +809,7 @@ HH2027_T1,169,Teilplan,Arbeitnehmer,12621,Brandschutz,,SB FTZ (Schlauchpflege),0
 HH2027_T1,169,Teilplan,Arbeitnehmer,12621,Brandschutz,,Büroassistenz,05,0.3,0.3,0.3,30.06.2026,,,Detail
 HH2027_T1,169,Teilplan,Arbeitnehmer,12621,Brandschutz,,Insgesamt,,20.6,20.1,20.012,30.06.2026,,,Summe
 HH2027_T1,170,Teilplan,Beamte,12622,Brandsicherheitsschauen/- schutzprüfung,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,2.0,2.0,2.0,30.06.2026,,,Detail
-HH2027_T1,170,Teilplan,Beamte,12622,Brandsicherheitsschauen/- schutzprüfung,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,2.0,2.0,2.0,30.06.2026,,,Summe
+HH2027_T1,170,Teilplan,Beamte,12622,Brandsicherheitsschauen/- schutzprüfung,,Insgesamt,,2.0,2.0,2.0,30.06.2026,,,Summe
 HH2027_T1,170,Teilplan,Arbeitnehmer,12622,Brandsicherheitsschauen/- schutzprüfung,,Brandschutzprüfer/in,11,2.0,2.0,2.0,30.06.2026,,,Detail
 HH2027_T1,170,Teilplan,Arbeitnehmer,12622,Brandsicherheitsschauen/- schutzprüfung,,Insgesamt,,2.0,2.0,2.0,30.06.2026,,,Summe
 HH2027_T1,171,Teilplan,Beamte,12711,Rettungsdienst,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.3,0.3,0.0,30.06.2026,,,Detail
@@ -817,7 +817,7 @@ HH2027_T1,171,Teilplan,Beamte,12711,Rettungsdienst,Laufbahngruppe 2 - 1. Einstie
 HH2027_T1,171,Teilplan,Beamte,12711,Rettungsdienst,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,0.0,0.0,30.06.2026,,"1,000* KU A11 31.12.2026 von A10 zu A11 nach Dienstpostenbewertung",Detail
 HH2027_T1,171,Teilplan,Beamte,12711,Rettungsdienst,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,0.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,171,Teilplan,Beamte,12711,Rettungsdienst,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisobersekretär/-in,A7,0.5,0.5,0.5,30.06.2026,,,Detail
-HH2027_T1,171,Teilplan,Beamte,12711,Rettungsdienst,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,2.3,2.3,1.5,30.06.2026,,,Summe
+HH2027_T1,171,Teilplan,Beamte,12711,Rettungsdienst,,Insgesamt,,2.3,2.3,1.5,30.06.2026,,,Summe
 HH2027_T1,171,Teilplan,Arbeitnehmer,12711,Rettungsdienst,,Ärztliche Leitung Rettungsdienst,15,0.3,0.3,0.0,30.06.2026,,,Detail
 HH2027_T1,171,Teilplan,Arbeitnehmer,12711,Rettungsdienst,,Lagedienstleitung Leitstelle,10,0.5,0.5,0.5,30.06.2026,,,Detail
 HH2027_T1,171,Teilplan,Arbeitnehmer,12711,Rettungsdienst,,Schichtführer/-in Leitstelle,09b,2.0,0.5,0.5,30.06.2026,,"1,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung 2,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung",Detail
@@ -832,7 +832,7 @@ HH2027_T1,171,Teilplan,Arbeitnehmer,12711,Rettungsdienst,,Büroassistenz,05,0.3,
 HH2027_T1,171,Teilplan,Arbeitnehmer,12711,Rettungsdienst,,Insgesamt,,9.9,9.4,9.012,30.06.2026,,,Summe
 HH2027_T1,172,Teilplan,Beamte,12811,Katastrophenschutz,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.4,0.4,0.0,30.06.2026,,,Detail
 HH2027_T1,172,Teilplan,Beamte,12811,Katastrophenschutz,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,0.5,0.5,0.5,30.06.2026,,,Detail
-HH2027_T1,172,Teilplan,Beamte,12811,Katastrophenschutz,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.9,0.9,0.5,30.06.2026,,,Summe
+HH2027_T1,172,Teilplan,Beamte,12811,Katastrophenschutz,,Insgesamt,,0.9,0.9,0.5,30.06.2026,,,Summe
 HH2027_T1,172,Teilplan,Arbeitnehmer,12811,Katastrophenschutz,,Koordinator Katastrophenschutz,10,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,172,Teilplan,Arbeitnehmer,12811,Katastrophenschutz,,SB Katastrophenschutz,09c,0.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,172,Teilplan,Arbeitnehmer,12811,Katastrophenschutz,,SB Katastrophenschutz/DISMA,09a,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -957,7 +957,7 @@ HH2027_T1,199,Teilplan,Beamte,24211,Ausbildungsförderung,,Insgesamt,,0.0,0.0,0.
 HH2027_T1,199,Teilplan,Arbeitnehmer,24211,Ausbildungsförderung,,SB Ausbildungsförderung,09a,2.0,2.0,1.641,30.06.2026,,,Detail
 HH2027_T1,199,Teilplan,Arbeitnehmer,24211,Ausbildungsförderung,,Insgesamt,,2.0,2.0,1.641,30.06.2026,,,Summe
 HH2027_T1,200,Teilplan,Beamte,24321,Zentrale schulbezogene Leistungen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,200,Teilplan,Beamte,24321,Zentrale schulbezogene Leistungen,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
+HH2027_T1,200,Teilplan,Beamte,24321,Zentrale schulbezogene Leistungen,,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
 HH2027_T1,200,Teilplan,Arbeitnehmer,24321,Zentrale schulbezogene Leistungen,,SGL Schulmanagement,11,0.8,0.8,0.8,30.06.2026,,,Detail
 HH2027_T1,200,Teilplan,Arbeitnehmer,24321,Zentrale schulbezogene Leistungen,,SGL Bildung und Ausbildungsförderung,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,200,Teilplan,Arbeitnehmer,24321,Zentrale schulbezogene Leistungen,,SB Vergabe- und Vertragsmanagement,09a,1.0,1.0,0.923,30.06.2026,,,Detail
@@ -987,7 +987,7 @@ HH2027_T1,201,Teilplan,Arbeitnehmer,24322,Medienzentrum,,SB IT-Betreuung,08,0.0,
 HH2027_T1,201,Teilplan,Arbeitnehmer,24322,Medienzentrum,,SB IT-Betreuung,08,0.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,201,Teilplan,Arbeitnehmer,24322,Medienzentrum,,Insgesamt,,6.0,17.9,16.9,30.06.2026,,,Summe
 HH2027_T1,202,Teilplan,Beamte,25211,Kulturhistorisches Museum Schloss Merseburg,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisinspektor/-in,A9,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,202,Teilplan,Beamte,25211,Kulturhistorisches Museum Schloss Merseburg,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
+HH2027_T1,202,Teilplan,Beamte,25211,Kulturhistorisches Museum Schloss Merseburg,,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
 HH2027_T1,202,Teilplan,Arbeitnehmer,25211,Kulturhistorisches Museum Schloss Merseburg,,AL Kultur und Sport,14,0.05,0.0,0.0,30.06.2026,,"1,000* KU 14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung",Detail
 HH2027_T1,202,Teilplan,Arbeitnehmer,25211,Kulturhistorisches Museum Schloss Merseburg,,Leiter/ -in Museum Schloss Merseburg,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,202,Teilplan,Arbeitnehmer,25211,Kulturhistorisches Museum Schloss Merseburg,,Museologe/login,09b,1.0,1.0,1.269,30.06.2026,,,Detail
@@ -1056,7 +1056,7 @@ HH2027_T1,209,Teilplan,Arbeitnehmer,28121,Kulturförderung,,SB Kultur- und Sport
 HH2027_T1,209,Teilplan,Arbeitnehmer,28121,Kulturförderung,,Insgesamt,,1.0,2.7,1.8,30.06.2026,,,Summe
 HH2027_T1,210,Teilplan,Beamte,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,210,Teilplan,Beamte,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.06,0.06,0.06,30.06.2026,,,Detail
-HH2027_T1,210,Teilplan,Beamte,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.11,0.11,0.11,30.06.2026,,,Summe
+HH2027_T1,210,Teilplan,Beamte,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),,Insgesamt,,0.11,0.11,0.11,30.06.2026,,,Summe
 HH2027_T1,210,Teilplan,Arbeitnehmer,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),,SGL Soziale Hilfen / Leistungen,11,0.16,0.16,0.16,30.06.2026,,,Detail
 HH2027_T1,210,Teilplan,Arbeitnehmer,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),,Teamleiter/ -in Grundsicherung/ HLU,09c,0.25,0.25,0.25,30.06.2026,,,Detail
 HH2027_T1,210,Teilplan,Arbeitnehmer,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),,SB Grundsicherung/ HLU,09b,0.24,0.24,0.197,30.06.2026,,"1,000* KU 09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020",Detail
@@ -1070,7 +1070,7 @@ HH2027_T1,210,Teilplan,Arbeitnehmer,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB
 HH2027_T1,210,Teilplan,Arbeitnehmer,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),,Insgesamt,,6.774,6.774,5.511,30.06.2026,,,Summe
 HH2027_T1,211,Teilplan,Beamte,31121,Hilfe zur Pflege (7. Kap. SGB XII),Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,211,Teilplan,Beamte,31121,Hilfe zur Pflege (7. Kap. SGB XII),Laufbahngruppe 2 - 1. Einstiegsamt,Kreisinspektor/-in,A9,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,211,Teilplan,Beamte,31121,Hilfe zur Pflege (7. Kap. SGB XII),Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.1,1.1,1.1,30.06.2026,,,Summe
+HH2027_T1,211,Teilplan,Beamte,31121,Hilfe zur Pflege (7. Kap. SGB XII),,Insgesamt,,1.1,1.1,1.1,30.06.2026,,,Summe
 HH2027_T1,211,Teilplan,Arbeitnehmer,31121,Hilfe zur Pflege (7. Kap. SGB XII),,SGL Überörtlicher Träger,11,0.4,0.4,0.4,30.06.2026,,,Detail
 HH2027_T1,211,Teilplan,Arbeitnehmer,31121,Hilfe zur Pflege (7. Kap. SGB XII),,Netzwerkkoordinator/in,09a,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,211,Teilplan,Arbeitnehmer,31121,Hilfe zur Pflege (7. Kap. SGB XII),,SB IT-Fachkoordination,09a,0.02,0.02,0.02,30.06.2026,,,Detail
@@ -1082,7 +1082,7 @@ HH2027_T1,211,Teilplan,Arbeitnehmer,31121,Hilfe zur Pflege (7. Kap. SGB XII),,Se
 HH2027_T1,211,Teilplan,Arbeitnehmer,31121,Hilfe zur Pflege (7. Kap. SGB XII),,Insgesamt,,6.96,6.96,5.956,30.06.2026,,,Summe
 HH2027_T1,212,Teilplan,Beamte,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,212,Teilplan,Beamte,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.015,0.015,0.015,30.06.2026,,,Detail
-HH2027_T1,212,Teilplan,Beamte,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.065,0.065,0.065,30.06.2026,,,Summe
+HH2027_T1,212,Teilplan,Beamte,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),,Insgesamt,,0.065,0.065,0.065,30.06.2026,,,Summe
 HH2027_T1,212,Teilplan,Arbeitnehmer,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),,SGL Soziale Hilfen / Leistungen,11,0.01,0.01,0.01,30.06.2026,,,Detail
 HH2027_T1,212,Teilplan,Arbeitnehmer,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),,SB Grundsicherung/ HLU,09b,0.01,0.01,0.008,30.06.2026,,"1,000* KU 09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020",Detail
 HH2027_T1,212,Teilplan,Arbeitnehmer,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),,SB ASD,S11b,0.05,0.05,0.045,30.06.2026,,,Detail
@@ -1095,7 +1095,7 @@ HH2027_T1,212,Teilplan,Arbeitnehmer,31141,Hilfen zur Gesundheit (5. Kap. SGB XII
 HH2027_T1,212,Teilplan,Arbeitnehmer,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),,Insgesamt,,0.686,0.686,0.615,30.06.2026,,,Summe
 HH2027_T1,213,Teilplan,Beamte,31151,Hilfe z.Überwind.bes.soz.Schw. u.i.a.Lebenslag,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,213,Teilplan,Beamte,31151,Hilfe z.Überwind.bes.soz.Schw. u.i.a.Lebenslag,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.12,0.12,0.12,30.06.2026,,,Detail
-HH2027_T1,213,Teilplan,Beamte,31151,Hilfe z.Überwind.bes.soz.Schw. u.i.a.Lebenslag,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.17,0.17,0.17,30.06.2026,,,Summe
+HH2027_T1,213,Teilplan,Beamte,31151,Hilfe z.Überwind.bes.soz.Schw. u.i.a.Lebenslag,,Insgesamt,,0.17,0.17,0.17,30.06.2026,,,Summe
 HH2027_T1,213,Teilplan,Arbeitnehmer,31151,Hilfe z.Überwind.bes.soz.Schw. u.i.a.Lebenslag,,SGL Soziale Hilfen / Leistungen,11,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,213,Teilplan,Arbeitnehmer,31151,Hilfe z.Überwind.bes.soz.Schw. u.i.a.Lebenslag,,Teamleiter/ -in Eingliederungshilfe,09c,0.2,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,213,Teilplan,Arbeitnehmer,31151,Hilfe z.Überwind.bes.soz.Schw. u.i.a.Lebenslag,,SB Grundsicherung/ HLU,09b,0.05,0.05,0.041,30.06.2026,,"1,000* KU 09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020",Detail
@@ -1111,7 +1111,7 @@ HH2027_T1,213,Teilplan,Arbeitnehmer,31151,Hilfe z.Überwind.bes.soz.Schw. u.i.a.
 HH2027_T1,213,Teilplan,Arbeitnehmer,31151,Hilfe z.Überwind.bes.soz.Schw. u.i.a.Lebenslag,,Insgesamt,,2.502,2.502,2.193,30.06.2026,,,Summe
 HH2027_T1,214,Teilplan,Beamte,31161,Grundsicherung im Alter u. b. Erwerbsmind.,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,214,Teilplan,Beamte,31161,Grundsicherung im Alter u. b. Erwerbsmind.,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.06,0.06,0.06,30.06.2026,,,Detail
-HH2027_T1,214,Teilplan,Beamte,31161,Grundsicherung im Alter u. b. Erwerbsmind.,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.16,0.16,0.16,30.06.2026,,,Summe
+HH2027_T1,214,Teilplan,Beamte,31161,Grundsicherung im Alter u. b. Erwerbsmind.,,Insgesamt,,0.16,0.16,0.16,30.06.2026,,,Summe
 HH2027_T1,214,Teilplan,Arbeitnehmer,31161,Grundsicherung im Alter u. b. Erwerbsmind.,,SGL Soziale Hilfen / Leistungen,11,0.55,0.55,0.55,30.06.2026,,,Detail
 HH2027_T1,214,Teilplan,Arbeitnehmer,31161,Grundsicherung im Alter u. b. Erwerbsmind.,,Teamleiter/ -in Grundsicherung/ HLU,09c,0.7,0.7,0.7,30.06.2026,,,Detail
 HH2027_T1,214,Teilplan,Arbeitnehmer,31161,Grundsicherung im Alter u. b. Erwerbsmind.,,SB Grundsicherung/ HLU,09b,0.7,0.7,0.574,30.06.2026,,"1,000* KU 09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020",Detail
@@ -1128,11 +1128,11 @@ HH2027_T1,215,Teilplan,Beamte,31211,Leistungen für Unterkunft und Heizung,Laufb
 HH2027_T1,215,Teilplan,Beamte,31211,Leistungen für Unterkunft und Heizung,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,215,Teilplan,Beamte,31211,Leistungen für Unterkunft und Heizung,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,215,Teilplan,Beamte,31211,Leistungen für Unterkunft und Heizung,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,3.0,3.0,2.75,30.06.2026,,,Detail
-HH2027_T1,215,Teilplan,Beamte,31211,Leistungen für Unterkunft und Heizung,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,6.0,6.0,4.75,30.06.2026,,,Summe
+HH2027_T1,215,Teilplan,Beamte,31211,Leistungen für Unterkunft und Heizung,,Insgesamt,,6.0,6.0,4.75,30.06.2026,,,Summe
 HH2027_T1,215,Teilplan,Arbeitnehmer,31211,Leistungen für Unterkunft und Heizung,,Insgesamt,,0.0,0.0,0.0,30.06.2026,,,Summe
 HH2027_T1,216,Teilplan,Beamte,31311,Leistungen in besonderen Fällen §2 AsylbLG,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.35,0.35,0.333,30.06.2026,,,Detail
 HH2027_T1,216,Teilplan,Beamte,31311,Leistungen in besonderen Fällen §2 AsylbLG,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.25,0.25,0.25,30.06.2026,,,Detail
-HH2027_T1,216,Teilplan,Beamte,31311,Leistungen in besonderen Fällen §2 AsylbLG,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.6,0.6,0.583,30.06.2026,,,Summe
+HH2027_T1,216,Teilplan,Beamte,31311,Leistungen in besonderen Fällen §2 AsylbLG,,Insgesamt,,0.6,0.6,0.583,30.06.2026,,,Summe
 HH2027_T1,216,Teilplan,Arbeitnehmer,31311,Leistungen in besonderen Fällen §2 AsylbLG,,Fachkoordination Leistung,09c,0.25,0.25,0.25,30.06.2026,,,Detail
 HH2027_T1,216,Teilplan,Arbeitnehmer,31311,Leistungen in besonderen Fällen §2 AsylbLG,,SB Unterbringung,09a,0.25,0.0,0.25,30.06.2026,,,Detail
 HH2027_T1,216,Teilplan,Arbeitnehmer,31311,Leistungen in besonderen Fällen §2 AsylbLG,,IT - Fachkoordination,09a,0.35,0.35,0.35,30.06.2026,,,Detail
@@ -1144,7 +1144,7 @@ HH2027_T1,216,Teilplan,Arbeitnehmer,31311,Leistungen in besonderen Fällen §2 A
 HH2027_T1,217,Teilplan,Beamte,31321,Grundleistungen nach § 3 AsylbLG,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,217,Teilplan,Beamte,31321,Grundleistungen nach § 3 AsylbLG,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.35,0.35,0.35,30.06.2026,,,Detail
 HH2027_T1,217,Teilplan,Beamte,31321,Grundleistungen nach § 3 AsylbLG,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.25,0.25,0.25,30.06.2026,,,Detail
-HH2027_T1,217,Teilplan,Beamte,31321,Grundleistungen nach § 3 AsylbLG,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.7,0.7,0.7,30.06.2026,,,Summe
+HH2027_T1,217,Teilplan,Beamte,31321,Grundleistungen nach § 3 AsylbLG,,Insgesamt,,0.7,0.7,0.7,30.06.2026,,,Summe
 HH2027_T1,217,Teilplan,Arbeitnehmer,31321,Grundleistungen nach § 3 AsylbLG,,Fachkoordination Leistung,09c,0.25,0.25,0.25,30.06.2026,,,Detail
 HH2027_T1,217,Teilplan,Arbeitnehmer,31321,Grundleistungen nach § 3 AsylbLG,,Netzwerkkoordinator/in,09a,0.04,0.04,0.04,30.06.2026,,,Detail
 HH2027_T1,217,Teilplan,Arbeitnehmer,31321,Grundleistungen nach § 3 AsylbLG,,SB Unterbringung,09a,0.25,0.0,0.25,30.06.2026,,,Detail
@@ -1157,7 +1157,7 @@ HH2027_T1,217,Teilplan,Arbeitnehmer,31321,Grundleistungen nach § 3 AsylbLG,,Sek
 HH2027_T1,217,Teilplan,Arbeitnehmer,31321,Grundleistungen nach § 3 AsylbLG,,Mitarbeiter/ -in Ausländerangelegenheiten,04,1.4,1.4,1.194,30.06.2026,,,Detail
 HH2027_T1,217,Teilplan,Arbeitnehmer,31321,Grundleistungen nach § 3 AsylbLG,,Insgesamt,,4.54,4.54,4.282,30.06.2026,,,Summe
 HH2027_T1,218,Teilplan,Beamte,31331,Leistungen bei Krank.Schwa. Geburt §4 AsylbLG,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.25,0.25,0.25,30.06.2026,,,Detail
-HH2027_T1,218,Teilplan,Beamte,31331,Leistungen bei Krank.Schwa. Geburt §4 AsylbLG,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.25,0.25,0.25,30.06.2026,,,Summe
+HH2027_T1,218,Teilplan,Beamte,31331,Leistungen bei Krank.Schwa. Geburt §4 AsylbLG,,Insgesamt,,0.25,0.25,0.25,30.06.2026,,,Summe
 HH2027_T1,218,Teilplan,Arbeitnehmer,31331,Leistungen bei Krank.Schwa. Geburt §4 AsylbLG,,Fachkoordination Leistung,09c,0.25,0.25,0.25,30.06.2026,,,Detail
 HH2027_T1,218,Teilplan,Arbeitnehmer,31331,Leistungen bei Krank.Schwa. Geburt §4 AsylbLG,,SB Unterbringung,09a,0.25,0.0,0.25,30.06.2026,,,Detail
 HH2027_T1,218,Teilplan,Arbeitnehmer,31331,Leistungen bei Krank.Schwa. Geburt §4 AsylbLG,,SB Leistungsgewährung,09a,1.25,1.5,1.224,30.06.2026,,,Detail
@@ -1166,7 +1166,7 @@ HH2027_T1,218,Teilplan,Arbeitnehmer,31331,Leistungen bei Krank.Schwa. Geburt §4
 HH2027_T1,218,Teilplan,Arbeitnehmer,31331,Leistungen bei Krank.Schwa. Geburt §4 AsylbLG,,Mitarbeiter/ -in Zuwanderung,05,0.25,0.25,0.25,30.06.2026,,,Detail
 HH2027_T1,218,Teilplan,Arbeitnehmer,31331,Leistungen bei Krank.Schwa. Geburt §4 AsylbLG,,Insgesamt,,2.5,2.5,2.461,30.06.2026,,,Summe
 HH2027_T1,219,Teilplan,Beamte,31351,Sonstige Leistungen nach § 6 AsylbLG,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.25,0.25,0.25,30.06.2026,,,Detail
-HH2027_T1,219,Teilplan,Beamte,31351,Sonstige Leistungen nach § 6 AsylbLG,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.25,0.25,0.25,30.06.2026,,,Summe
+HH2027_T1,219,Teilplan,Beamte,31351,Sonstige Leistungen nach § 6 AsylbLG,,Insgesamt,,0.25,0.25,0.25,30.06.2026,,,Summe
 HH2027_T1,219,Teilplan,Arbeitnehmer,31351,Sonstige Leistungen nach § 6 AsylbLG,,Fachkoordination Leistung,09c,0.25,0.25,0.25,30.06.2026,,,Detail
 HH2027_T1,219,Teilplan,Arbeitnehmer,31351,Sonstige Leistungen nach § 6 AsylbLG,,SB Unterbringung,09a,0.25,0.0,0.25,30.06.2026,,,Detail
 HH2027_T1,219,Teilplan,Arbeitnehmer,31351,Sonstige Leistungen nach § 6 AsylbLG,,SB Leistungsgewährung,09a,1.25,1.5,1.224,30.06.2026,,,Detail
@@ -1177,7 +1177,7 @@ HH2027_T1,219,Teilplan,Arbeitnehmer,31351,Sonstige Leistungen nach § 6 AsylbLG,
 HH2027_T1,220,Teilplan,Beamte,31411,Eingliederungshilfe nach SGB IX,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,220,Teilplan,Beamte,31411,Eingliederungshilfe nach SGB IX,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisinspektor/-in,A9,1.0,1.0,0.625,30.06.2026,,,Detail
 HH2027_T1,220,Teilplan,Beamte,31411,Eingliederungshilfe nach SGB IX,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,0.0,1.0,0.0,30.06.2026,,,Detail
-HH2027_T1,220,Teilplan,Beamte,31411,Eingliederungshilfe nach SGB IX,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,1.1,2.1,0.725,30.06.2026,,,Summe
+HH2027_T1,220,Teilplan,Beamte,31411,Eingliederungshilfe nach SGB IX,,Insgesamt,,1.1,2.1,0.725,30.06.2026,,,Summe
 HH2027_T1,220,Teilplan,Arbeitnehmer,31411,Eingliederungshilfe nach SGB IX,,SGL Überörtlicher Träger,11,0.6,0.6,0.6,30.06.2026,,,Detail
 HH2027_T1,220,Teilplan,Arbeitnehmer,31411,Eingliederungshilfe nach SGB IX,,Teamleiter/-in Fachdienst,S17,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,220,Teilplan,Arbeitnehmer,31411,Eingliederungshilfe nach SGB IX,,Teamleiter/ -in Eingliederungshilfe,09c,2.8,2.8,2.8,30.06.2026,,,Detail
@@ -1194,7 +1194,7 @@ HH2027_T1,220,Teilplan,Arbeitnehmer,31411,Eingliederungshilfe nach SGB IX,,Büro
 HH2027_T1,220,Teilplan,Arbeitnehmer,31411,Eingliederungshilfe nach SGB IX,,Sekretär/in,05,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,220,Teilplan,Arbeitnehmer,31411,Eingliederungshilfe nach SGB IX,,Insgesamt,,36.29,35.29,32.658,30.06.2026,,,Summe
 HH2027_T1,221,Teilplan,Beamte,33111,Förderung von Trägern der Wohlfahrtspflege,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
-HH2027_T1,221,Teilplan,Beamte,33111,Förderung von Trägern der Wohlfahrtspflege,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
+HH2027_T1,221,Teilplan,Beamte,33111,Förderung von Trägern der Wohlfahrtspflege,,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
 HH2027_T1,221,Teilplan,Arbeitnehmer,33111,Förderung von Trägern der Wohlfahrtspflege,,SGL Soziale Hilfen / Leistungen,11,0.03,0.03,0.03,30.06.2026,,,Detail
 HH2027_T1,221,Teilplan,Arbeitnehmer,33111,Förderung von Trägern der Wohlfahrtspflege,,Netzwerkkoordinator/in,09a,0.14,0.14,0.14,30.06.2026,,,Detail
 HH2027_T1,221,Teilplan,Arbeitnehmer,33111,Förderung von Trägern der Wohlfahrtspflege,,SB IT-Fachkoordination,09a,0.05,0.05,0.05,30.06.2026,,,Detail
@@ -1205,7 +1205,7 @@ HH2027_T1,221,Teilplan,Arbeitnehmer,33111,Förderung von Trägern der Wohlfahrts
 HH2027_T1,222,Teilplan,Beamte,34111,Unterhaltsvorschussleistungen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.1,0.0,0.0,30.06.2026,,"1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung",Detail
 HH2027_T1,222,Teilplan,Beamte,34111,Unterhaltsvorschussleistungen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,222,Teilplan,Beamte,34111,Unterhaltsvorschussleistungen,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,0.3,0.3,0.3,30.06.2026,,,Detail
-HH2027_T1,222,Teilplan,Beamte,34111,Unterhaltsvorschussleistungen,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.4,0.4,0.4,30.06.2026,,,Summe
+HH2027_T1,222,Teilplan,Beamte,34111,Unterhaltsvorschussleistungen,,Insgesamt,,0.4,0.4,0.4,30.06.2026,,,Summe
 HH2027_T1,222,Teilplan,Arbeitnehmer,34111,Unterhaltsvorschussleistungen,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.02,0.02,0.02,30.06.2026,,,Detail
 HH2027_T1,222,Teilplan,Arbeitnehmer,34111,Unterhaltsvorschussleistungen,,SB Controlling/ Haushalt,09c,0.08,0.08,0.08,30.06.2026,,,Detail
 HH2027_T1,222,Teilplan,Arbeitnehmer,34111,Unterhaltsvorschussleistungen,,Teamleiter/in Unterhaltsvorschuss,09c,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -1220,7 +1220,7 @@ HH2027_T1,222,Teilplan,Arbeitnehmer,34111,Unterhaltsvorschussleistungen,,Insgesa
 HH2027_T1,223,Teilplan,Beamte,34311,Betreuungsleistungen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,223,Teilplan,Beamte,34311,Betreuungsleistungen,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.4,0.4,0.4,30.06.2026,,,Detail
 HH2027_T1,223,Teilplan,Beamte,34311,Betreuungsleistungen,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisinspektor/-in,A9,1.0,1.0,0.875,30.06.2026,,,Detail
-HH2027_T1,223,Teilplan,Beamte,34311,Betreuungsleistungen,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.5,1.5,1.375,30.06.2026,,,Summe
+HH2027_T1,223,Teilplan,Beamte,34311,Betreuungsleistungen,,Insgesamt,,1.5,1.5,1.375,30.06.2026,,,Summe
 HH2027_T1,223,Teilplan,Arbeitnehmer,34311,Betreuungsleistungen,,Teamleiter/in Betreuungsbehörde,S15,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,223,Teilplan,Arbeitnehmer,34311,Betreuungsleistungen,,SB Betreuungsbehörde,S12,5.0,5.0,3.923,30.06.2026,,,Detail
 HH2027_T1,223,Teilplan,Arbeitnehmer,34311,Betreuungsleistungen,,Netzwerkkoordinator/in,09a,0.09,0.09,0.09,30.06.2026,,,Detail
@@ -1231,7 +1231,7 @@ HH2027_T1,223,Teilplan,Arbeitnehmer,34311,Betreuungsleistungen,,SB Buchungen/ B�
 HH2027_T1,223,Teilplan,Arbeitnehmer,34311,Betreuungsleistungen,,Sekretär/in,05,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,223,Teilplan,Arbeitnehmer,34311,Betreuungsleistungen,,Insgesamt,,7.29,7.29,5.207,30.06.2026,,,Summe
 HH2027_T1,224,Teilplan,Beamte,34411,Hilfen für politische Häftlinge,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
-HH2027_T1,224,Teilplan,Beamte,34411,Hilfen für politische Häftlinge,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
+HH2027_T1,224,Teilplan,Beamte,34411,Hilfen für politische Häftlinge,,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
 HH2027_T1,224,Teilplan,Arbeitnehmer,34411,Hilfen für politische Häftlinge,,SGL Soziale Hilfen / Leistungen,11,0.01,0.01,0.01,30.06.2026,,,Detail
 HH2027_T1,224,Teilplan,Arbeitnehmer,34411,Hilfen für politische Häftlinge,,Netzwerkkoordinator/in,09a,0.04,0.04,0.04,30.06.2026,,,Detail
 HH2027_T1,224,Teilplan,Arbeitnehmer,34411,Hilfen für politische Häftlinge,,SB Grundsicherung/ HLU,09a,0.01,0.01,0.008,30.06.2026,,,Detail
@@ -1244,7 +1244,7 @@ HH2027_T1,225,Teilplan,Beamte,34511,Leistungen für Bildung und Teilhabe,Laufbah
 HH2027_T1,225,Teilplan,Beamte,34511,Leistungen für Bildung und Teilhabe,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,0.15,0.15,0.15,30.06.2026,,,Detail
 HH2027_T1,225,Teilplan,Beamte,34511,Leistungen für Bildung und Teilhabe,Laufbahngruppe 1 - 2. Einstiegsamt,Kreishauptsekretär/-in,A8,0.45,0.45,0.413,30.06.2026,,,Detail
 HH2027_T1,225,Teilplan,Beamte,34511,Leistungen für Bildung und Teilhabe,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisobersekretär/-in,A7,1.15,1.15,0.9,30.06.2026,,,Detail
-HH2027_T1,225,Teilplan,Beamte,34511,Leistungen für Bildung und Teilhabe,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,1.815,1.815,1.528,30.06.2026,,,Summe
+HH2027_T1,225,Teilplan,Beamte,34511,Leistungen für Bildung und Teilhabe,,Insgesamt,,1.815,1.815,1.528,30.06.2026,,,Summe
 HH2027_T1,225,Teilplan,Arbeitnehmer,34511,Leistungen für Bildung und Teilhabe,,SGL Soziale Hilfen / Leistungen,11,0.04,0.04,0.04,30.06.2026,,,Detail
 HH2027_T1,225,Teilplan,Arbeitnehmer,34511,Leistungen für Bildung und Teilhabe,,Teamleiter/ -in Grundsicherung/ HLU,09c,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,225,Teilplan,Arbeitnehmer,34511,Leistungen für Bildung und Teilhabe,,SB ASD,S11b,0.13,0.13,0.135,30.06.2026,,,Detail
@@ -1262,7 +1262,7 @@ HH2027_T1,226,Teilplan,Beamte,34611,Wohngeld,Laufbahngruppe 2 - 1. Einstiegsamt,
 HH2027_T1,226,Teilplan,Beamte,34611,Wohngeld,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,0.85,0.85,0.85,30.06.2026,,,Detail
 HH2027_T1,226,Teilplan,Beamte,34611,Wohngeld,Laufbahngruppe 1 - 2. Einstiegsamt,Kreishauptsekretär/-in,A8,2.55,2.55,2.338,30.06.2026,,,Detail
 HH2027_T1,226,Teilplan,Beamte,34611,Wohngeld,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisobersekretär/-in,A7,0.85,0.85,0.85,30.06.2026,,,Detail
-HH2027_T1,226,Teilplan,Beamte,34611,Wohngeld,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,4.38,4.38,4.168,30.06.2026,,,Summe
+HH2027_T1,226,Teilplan,Beamte,34611,Wohngeld,,Insgesamt,,4.38,4.38,4.168,30.06.2026,,,Summe
 HH2027_T1,226,Teilplan,Arbeitnehmer,34611,Wohngeld,,SGL Soziale Hilfen / Leistungen,11,0.15,0.15,0.15,30.06.2026,,,Detail
 HH2027_T1,226,Teilplan,Arbeitnehmer,34611,Wohngeld,,SB ASD,S11b,0.1,0.1,0.09,30.06.2026,,,Detail
 HH2027_T1,226,Teilplan,Arbeitnehmer,34611,Wohngeld,,Netzwerkkoordinator/in,09a,0.09,0.09,0.09,30.06.2026,,,Detail
@@ -1274,7 +1274,7 @@ HH2027_T1,226,Teilplan,Arbeitnehmer,34611,Wohngeld,,Sekretär/in,05,0.1,0.1,0.1,
 HH2027_T1,226,Teilplan,Arbeitnehmer,34611,Wohngeld,,Insgesamt,,10.79,10.79,9.662,30.06.2026,,,Summe
 HH2027_T1,227,Teilplan,Beamte,35171,Sonst.soz.Angelegenh.- Schuldnerberatung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,227,Teilplan,Beamte,35171,Sonst.soz.Angelegenh.- Schuldnerberatung,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.3,0.3,0.3,30.06.2026,,,Detail
-HH2027_T1,227,Teilplan,Beamte,35171,Sonst.soz.Angelegenh.- Schuldnerberatung,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.35,0.35,0.35,30.06.2026,,,Summe
+HH2027_T1,227,Teilplan,Beamte,35171,Sonst.soz.Angelegenh.- Schuldnerberatung,,Insgesamt,,0.35,0.35,0.35,30.06.2026,,,Summe
 HH2027_T1,227,Teilplan,Arbeitnehmer,35171,Sonst.soz.Angelegenh.- Schuldnerberatung,,Teamleiter/ -in Schuldnerberatung,09c,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,227,Teilplan,Arbeitnehmer,35171,Sonst.soz.Angelegenh.- Schuldnerberatung,,SB Schuldnerberatung/ Insolvenz,09b,2.0,2.0,2.0,30.06.2026,,,Detail
 HH2027_T1,227,Teilplan,Arbeitnehmer,35171,Sonst.soz.Angelegenh.- Schuldnerberatung,,Netzwerkkoordinator/in,09a,0.09,0.09,0.09,30.06.2026,,,Detail
@@ -1287,7 +1287,7 @@ HH2027_T1,227,Teilplan,Arbeitnehmer,35171,Sonst.soz.Angelegenh.- Schuldnerberatu
 HH2027_T1,227,Teilplan,Arbeitnehmer,35171,Sonst.soz.Angelegenh.- Schuldnerberatung,,Insgesamt,,6.34,6.34,6.334,30.06.2026,,,Summe
 HH2027_T1,228,Teilplan,Beamte,35172,Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,228,Teilplan,Beamte,35172,Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,228,Teilplan,Beamte,35172,Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.05,1.05,1.05,30.06.2026,,,Summe
+HH2027_T1,228,Teilplan,Beamte,35172,Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung,,Insgesamt,,1.05,1.05,1.05,30.06.2026,,,Summe
 HH2027_T1,228,Teilplan,Arbeitnehmer,35172,Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung,,Stabsstellenleitung Soziale Steuerung,12,1.0,1.0,0.923,30.06.2026,,,Detail
 HH2027_T1,228,Teilplan,Arbeitnehmer,35172,Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung,,Jugendhilfeplaner/in,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,228,Teilplan,Arbeitnehmer,35172,Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung,,Beauftragte/ -r für Menschen mit Behinderung,09c,1.0,0.0,0.0,30.06.2026,,"1,000* KU 09c 31.12.2026 von EG 9a zu EG 9c nach organisatorischer Anpassung",Detail
@@ -1296,7 +1296,7 @@ HH2027_T1,228,Teilplan,Arbeitnehmer,35172,Sonst.soz.Angelegenh.-Stabs. Soziale S
 HH2027_T1,228,Teilplan,Arbeitnehmer,35172,Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung,,Insgesamt,,3.05,3.05,2.973,30.06.2026,,,Summe
 HH2027_T1,229,Teilplan,Beamte,36111,Förderung v.Kindern i. Tageseinricht.u.-pflege,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.1,0.0,0.0,30.06.2026,,"1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung",Detail
 HH2027_T1,229,Teilplan,Beamte,36111,Förderung v.Kindern i. Tageseinricht.u.-pflege,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.1,0.1,30.06.2026,,,Detail
-HH2027_T1,229,Teilplan,Beamte,36111,Förderung v.Kindern i. Tageseinricht.u.-pflege,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.1,0.1,0.1,30.06.2026,,,Summe
+HH2027_T1,229,Teilplan,Beamte,36111,Förderung v.Kindern i. Tageseinricht.u.-pflege,,Insgesamt,,0.1,0.1,0.1,30.06.2026,,,Summe
 HH2027_T1,229,Teilplan,Arbeitnehmer,36111,Förderung v.Kindern i. Tageseinricht.u.-pflege,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.08,0.08,0.08,30.06.2026,,,Detail
 HH2027_T1,229,Teilplan,Arbeitnehmer,36111,Förderung v.Kindern i. Tageseinricht.u.-pflege,,SGL Kindertagesbetreuung,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,229,Teilplan,Arbeitnehmer,36111,Förderung v.Kindern i. Tageseinricht.u.-pflege,,Fachaufsicht/ Fachberatung KiTa,S17,3.0,3.0,2.641,30.06.2026,,,Detail
@@ -1323,7 +1323,7 @@ HH2027_T1,230,Teilplan,Arbeitnehmer,36231,Internationale Jugendarbeit,,Geschäft
 HH2027_T1,230,Teilplan,Arbeitnehmer,36231,Internationale Jugendarbeit,,Insgesamt,,1.925,1.925,1.59,30.06.2026,,,Summe
 HH2027_T1,231,Teilplan,Beamte,36251,Sonstige Jugendarbeit,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.03,0.0,0.0,30.06.2026,,"1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung",Detail
 HH2027_T1,231,Teilplan,Beamte,36251,Sonstige Jugendarbeit,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.03,0.03,30.06.2026,,,Detail
-HH2027_T1,231,Teilplan,Beamte,36251,Sonstige Jugendarbeit,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.03,0.03,0.03,30.06.2026,,,Summe
+HH2027_T1,231,Teilplan,Beamte,36251,Sonstige Jugendarbeit,,Insgesamt,,0.03,0.03,0.03,30.06.2026,,,Summe
 HH2027_T1,231,Teilplan,Arbeitnehmer,36251,Sonstige Jugendarbeit,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.06,0.06,0.06,30.06.2026,,,Detail
 HH2027_T1,231,Teilplan,Arbeitnehmer,36251,Sonstige Jugendarbeit,,SB Controlling/ Haushalt,09c,0.03,0.03,0.03,30.06.2026,,,Detail
 HH2027_T1,231,Teilplan,Arbeitnehmer,36251,Sonstige Jugendarbeit,,Teamleiter/-in Prävention,09c,0.6,0.6,0.554,30.06.2026,,,Detail
@@ -1337,7 +1337,7 @@ HH2027_T1,231,Teilplan,Arbeitnehmer,36251,Sonstige Jugendarbeit,,Insgesamt,,3.61
 HH2027_T1,232,Teilplan,Beamte,36311,"Jugendsozialarbeit, erzie. Kinder-u.Jugendschu",Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.03,0.0,0.0,30.06.2026,,"1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung",Detail
 HH2027_T1,232,Teilplan,Beamte,36311,"Jugendsozialarbeit, erzie. Kinder-u.Jugendschu",Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.03,0.03,30.06.2026,,,Detail
 HH2027_T1,232,Teilplan,Beamte,36311,"Jugendsozialarbeit, erzie. Kinder-u.Jugendschu",Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.02,0.02,0.019,30.06.2026,,,Detail
-HH2027_T1,232,Teilplan,Beamte,36311,"Jugendsozialarbeit, erzie. Kinder-u.Jugendschu",Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.05,0.05,0.049,30.06.2026,,,Summe
+HH2027_T1,232,Teilplan,Beamte,36311,"Jugendsozialarbeit, erzie. Kinder-u.Jugendschu",,Insgesamt,,0.05,0.05,0.049,30.06.2026,,,Summe
 HH2027_T1,232,Teilplan,Arbeitnehmer,36311,"Jugendsozialarbeit, erzie. Kinder-u.Jugendschu",,Referent/-in Grundsatzfragen Jugendhilfe,12,0.15,0.15,0.15,30.06.2026,,,Detail
 HH2027_T1,232,Teilplan,Arbeitnehmer,36311,"Jugendsozialarbeit, erzie. Kinder-u.Jugendschu",,SB Controlling/ Haushalt,09c,0.08,0.08,0.08,30.06.2026,,,Detail
 HH2027_T1,232,Teilplan,Arbeitnehmer,36311,"Jugendsozialarbeit, erzie. Kinder-u.Jugendschu",,Teamleiter/-in Prävention,09c,0.25,0.25,0.231,30.06.2026,,,Detail
@@ -1357,7 +1357,7 @@ HH2027_T1,233,Teilplan,Beamte,36321,"Weitere Maßnahmen d. Kinder-,Jugend-,Fam.h
 HH2027_T1,233,Teilplan,Beamte,36321,"Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe",Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.11,0.11,30.06.2026,,,Detail
 HH2027_T1,233,Teilplan,Beamte,36321,"Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe",Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.03,0.03,0.028,30.06.2026,,,Detail
 HH2027_T1,233,Teilplan,Beamte,36321,"Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe",Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.07,0.07,0.07,30.06.2026,,,Detail
-HH2027_T1,233,Teilplan,Beamte,36321,"Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe",Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.21,0.21,0.208,30.06.2026,,,Summe
+HH2027_T1,233,Teilplan,Beamte,36321,"Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe",,Insgesamt,,0.21,0.21,0.208,30.06.2026,,,Summe
 HH2027_T1,233,Teilplan,Arbeitnehmer,36321,"Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe",,Referent/-in Grundsatzfragen Jugendhilfe,12,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,233,Teilplan,Arbeitnehmer,36321,"Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe",,Teamleiter/-in Sozialer Dienst (Merseburg),S17,0.07,0.07,0.063,30.06.2026,,,Detail
 HH2027_T1,233,Teilplan,Arbeitnehmer,36321,"Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe",,Teamleiter/-in Sozialer Dienst (Querfurt),S17,0.07,0.07,0.07,30.06.2026,,,Detail
@@ -1383,7 +1383,7 @@ HH2027_T1,235,Teilplan,Beamte,36331,Hilfen zur Erziehung,Laufbahngruppe 2 - 2. E
 HH2027_T1,235,Teilplan,Beamte,36331,Hilfen zur Erziehung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,235,Teilplan,Beamte,36331,Hilfen zur Erziehung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.6,0.6,0.555,30.06.2026,,,Detail
 HH2027_T1,235,Teilplan,Beamte,36331,Hilfen zur Erziehung,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.6,0.6,0.6,30.06.2026,,,Detail
-HH2027_T1,235,Teilplan,Beamte,36331,Hilfen zur Erziehung,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.4,1.4,1.355,30.06.2026,,,Summe
+HH2027_T1,235,Teilplan,Beamte,36331,Hilfen zur Erziehung,,Insgesamt,,1.4,1.4,1.355,30.06.2026,,,Summe
 HH2027_T1,235,Teilplan,Arbeitnehmer,36331,Hilfen zur Erziehung,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.27,0.27,0.27,30.06.2026,,,Detail
 HH2027_T1,235,Teilplan,Arbeitnehmer,36331,Hilfen zur Erziehung,,Teamleiter/-in Sozialer Dienst (Merseburg),S17,0.6,0.6,0.538,30.06.2026,,,Detail
 HH2027_T1,235,Teilplan,Arbeitnehmer,36331,Hilfen zur Erziehung,,Teamleiter/-in Sozialer Dienst (Querfurt),S17,0.6,0.6,0.6,30.06.2026,,,Detail
@@ -1409,7 +1409,7 @@ HH2027_T1,237,Teilplan,Beamte,36332,Hilfen f. unbegleitete minderjäh. Flüchtli
 HH2027_T1,237,Teilplan,Beamte,36332,Hilfen f. unbegleitete minderjäh. Flüchtlinge,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,237,Teilplan,Beamte,36332,Hilfen f. unbegleitete minderjäh. Flüchtlinge,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.03,0.03,0.028,30.06.2026,,,Detail
 HH2027_T1,237,Teilplan,Beamte,36332,Hilfen f. unbegleitete minderjäh. Flüchtlinge,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.03,0.03,0.03,30.06.2026,,,Detail
-HH2027_T1,237,Teilplan,Beamte,36332,Hilfen f. unbegleitete minderjäh. Flüchtlinge,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.11,0.11,0.108,30.06.2026,,,Summe
+HH2027_T1,237,Teilplan,Beamte,36332,Hilfen f. unbegleitete minderjäh. Flüchtlinge,,Insgesamt,,0.11,0.11,0.108,30.06.2026,,,Summe
 HH2027_T1,237,Teilplan,Arbeitnehmer,36332,Hilfen f. unbegleitete minderjäh. Flüchtlinge,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.08,0.08,0.08,30.06.2026,,,Detail
 HH2027_T1,237,Teilplan,Arbeitnehmer,36332,Hilfen f. unbegleitete minderjäh. Flüchtlinge,,Teamleiter/-in Sozialer Dienst (Merseburg),S17,0.03,0.03,0.027,30.06.2026,,,Detail
 HH2027_T1,237,Teilplan,Arbeitnehmer,36332,Hilfen f. unbegleitete minderjäh. Flüchtlinge,,Teamleiter/-in Sozialer Dienst (Querfurt),S17,0.03,0.03,0.03,30.06.2026,,,Detail
@@ -1432,7 +1432,7 @@ HH2027_T1,238,Teilplan,Beamte,36341,Hilfen f.junge Volljährige,Laufbahngruppe 2
 HH2027_T1,238,Teilplan,Beamte,36341,Hilfen f.junge Volljährige,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,238,Teilplan,Beamte,36341,Hilfen f.junge Volljährige,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.1,0.1,0.093,30.06.2026,,,Detail
 HH2027_T1,238,Teilplan,Beamte,36341,Hilfen f.junge Volljährige,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.1,0.1,0.1,30.06.2026,,,Detail
-HH2027_T1,238,Teilplan,Beamte,36341,Hilfen f.junge Volljährige,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.25,0.25,0.243,30.06.2026,,,Summe
+HH2027_T1,238,Teilplan,Beamte,36341,Hilfen f.junge Volljährige,,Insgesamt,,0.25,0.25,0.243,30.06.2026,,,Summe
 HH2027_T1,238,Teilplan,Arbeitnehmer,36341,Hilfen f.junge Volljährige,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.08,0.08,0.08,30.06.2026,,,Detail
 HH2027_T1,238,Teilplan,Arbeitnehmer,36341,Hilfen f.junge Volljährige,,Teamleiter/-in Sozialer Dienst (Merseburg),S17,0.1,0.1,0.09,30.06.2026,,,Detail
 HH2027_T1,238,Teilplan,Arbeitnehmer,36341,Hilfen f.junge Volljährige,,Teamleiter/-in Sozialer Dienst (Querfurt),S17,0.1,0.1,0.1,30.06.2026,,,Detail
@@ -1458,7 +1458,7 @@ HH2027_T1,240,Teilplan,Beamte,36342,Inobhutnahmen,Laufbahngruppe 2 - 2. Einstieg
 HH2027_T1,240,Teilplan,Beamte,36342,Inobhutnahmen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,240,Teilplan,Beamte,36342,Inobhutnahmen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.1,0.1,0.093,30.06.2026,,,Detail
 HH2027_T1,240,Teilplan,Beamte,36342,Inobhutnahmen,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.1,0.1,0.1,30.06.2026,,,Detail
-HH2027_T1,240,Teilplan,Beamte,36342,Inobhutnahmen,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.25,0.25,0.243,30.06.2026,,,Summe
+HH2027_T1,240,Teilplan,Beamte,36342,Inobhutnahmen,,Insgesamt,,0.25,0.25,0.243,30.06.2026,,,Summe
 HH2027_T1,240,Teilplan,Arbeitnehmer,36342,Inobhutnahmen,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.03,0.03,0.03,30.06.2026,,,Detail
 HH2027_T1,240,Teilplan,Arbeitnehmer,36342,Inobhutnahmen,,Teamleiter/-in Sozialer Dienst (Merseburg),S17,0.08,0.08,0.072,30.06.2026,,,Detail
 HH2027_T1,240,Teilplan,Arbeitnehmer,36342,Inobhutnahmen,,Teamleiter/-in Sozialer Dienst (Querfurt),S17,0.08,0.08,0.08,30.06.2026,,,Detail
@@ -1481,7 +1481,7 @@ HH2027_T1,241,Teilplan,Beamte,36343,Eingliederungshilfe f seel.beh. Kinder uJuge
 HH2027_T1,241,Teilplan,Beamte,36343,Eingliederungshilfe f seel.beh. Kinder uJugen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,241,Teilplan,Beamte,36343,Eingliederungshilfe f seel.beh. Kinder uJugen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.1,0.1,0.093,30.06.2026,,,Detail
 HH2027_T1,241,Teilplan,Beamte,36343,Eingliederungshilfe f seel.beh. Kinder uJugen,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.1,0.1,0.1,30.06.2026,,,Detail
-HH2027_T1,241,Teilplan,Beamte,36343,Eingliederungshilfe f seel.beh. Kinder uJugen,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.3,0.3,0.293,30.06.2026,,,Summe
+HH2027_T1,241,Teilplan,Beamte,36343,Eingliederungshilfe f seel.beh. Kinder uJugen,,Insgesamt,,0.3,0.3,0.293,30.06.2026,,,Summe
 HH2027_T1,241,Teilplan,Arbeitnehmer,36343,Eingliederungshilfe f seel.beh. Kinder uJugen,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.08,0.08,0.08,30.06.2026,,,Detail
 HH2027_T1,241,Teilplan,Arbeitnehmer,36343,Eingliederungshilfe f seel.beh. Kinder uJugen,,Teamleiter/-in Sozialer Dienst (Merseburg),S17,0.1,0.1,0.09,30.06.2026,,,Detail
 HH2027_T1,241,Teilplan,Arbeitnehmer,36343,Eingliederungshilfe f seel.beh. Kinder uJugen,,Teamleiter/-in Sozialer Dienst (Querfurt),S17,0.1,0.1,0.1,30.06.2026,,,Detail
@@ -1507,7 +1507,7 @@ HH2027_T1,243,Teilplan,Beamte,36351,Beistandschaft,Laufbahngruppe 2 - 2. Einstie
 HH2027_T1,243,Teilplan,Beamte,36351,Beistandschaft,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.07,0.07,30.06.2026,,,Detail
 HH2027_T1,243,Teilplan,Beamte,36351,Beistandschaft,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,0.3,0.3,0.3,30.06.2026,,,Detail
 HH2027_T1,243,Teilplan,Beamte,36351,Beistandschaft,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,3.0,3.0,2.7,30.06.2026,,,Detail
-HH2027_T1,243,Teilplan,Beamte,36351,Beistandschaft,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,3.37,3.37,3.07,30.06.2026,,,Summe
+HH2027_T1,243,Teilplan,Beamte,36351,Beistandschaft,,Insgesamt,,3.37,3.37,3.07,30.06.2026,,,Summe
 HH2027_T1,243,Teilplan,Arbeitnehmer,36351,Beistandschaft,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.03,0.03,0.03,30.06.2026,,,Detail
 HH2027_T1,243,Teilplan,Arbeitnehmer,36351,Beistandschaft,,SB Controlling/ Haushalt,09c,0.02,0.02,0.02,30.06.2026,,,Detail
 HH2027_T1,243,Teilplan,Arbeitnehmer,36351,Beistandschaft,,Beistand,09c,6.0,6.0,5.0,30.06.2026,,,Detail
@@ -1522,7 +1522,7 @@ HH2027_T1,243,Teilplan,Arbeitnehmer,36351,Beistandschaft,,Insgesamt,,8.65,8.65,7
 HH2027_T1,244,Teilplan,Beamte,36352,Adoptionsvermittlung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.01,0.0,0.0,30.06.2026,,"1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung",Detail
 HH2027_T1,244,Teilplan,Beamte,36352,Adoptionsvermittlung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.01,0.01,30.06.2026,,,Detail
 HH2027_T1,244,Teilplan,Beamte,36352,Adoptionsvermittlung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.01,0.01,0.009,30.06.2026,,,Detail
-HH2027_T1,244,Teilplan,Beamte,36352,Adoptionsvermittlung,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.02,0.02,0.019,30.06.2026,,,Summe
+HH2027_T1,244,Teilplan,Beamte,36352,Adoptionsvermittlung,,Insgesamt,,0.02,0.02,0.019,30.06.2026,,,Summe
 HH2027_T1,244,Teilplan,Arbeitnehmer,36352,Adoptionsvermittlung,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.01,0.01,0.01,30.06.2026,,,Detail
 HH2027_T1,244,Teilplan,Arbeitnehmer,36352,Adoptionsvermittlung,,Teamleiter/-in Sozialer Dienst (Merseburg),S17,0.01,0.01,0.009,30.06.2026,,,Detail
 HH2027_T1,244,Teilplan,Arbeitnehmer,36352,Adoptionsvermittlung,,Teamleiter/-in Sozialer Dienst (Querfurt),S17,0.01,0.01,0.01,30.06.2026,,,Detail
@@ -1539,7 +1539,7 @@ HH2027_T1,244,Teilplan,Arbeitnehmer,36352,Adoptionsvermittlung,,Insgesamt,,2.14,
 HH2027_T1,245,Teilplan,Beamte,36353,Jugendgerichtshilfen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.01,0.0,0.0,30.06.2026,,"1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung",Detail
 HH2027_T1,245,Teilplan,Beamte,36353,Jugendgerichtshilfen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.01,0.01,30.06.2026,,,Detail
 HH2027_T1,245,Teilplan,Beamte,36353,Jugendgerichtshilfen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,0.01,0.01,0.009,30.06.2026,,,Detail
-HH2027_T1,245,Teilplan,Beamte,36353,Jugendgerichtshilfen,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.02,0.02,0.019,30.06.2026,,,Summe
+HH2027_T1,245,Teilplan,Beamte,36353,Jugendgerichtshilfen,,Insgesamt,,0.02,0.02,0.019,30.06.2026,,,Summe
 HH2027_T1,245,Teilplan,Arbeitnehmer,36353,Jugendgerichtshilfen,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.01,0.01,0.01,30.06.2026,,,Detail
 HH2027_T1,245,Teilplan,Arbeitnehmer,36353,Jugendgerichtshilfen,,Teamleiter/-in Sozialer Dienst (Merseburg),S17,0.01,0.01,0.009,30.06.2026,,,Detail
 HH2027_T1,245,Teilplan,Arbeitnehmer,36353,Jugendgerichtshilfen,,Teamleiter/-in Sozialer Dienst (Querfurt),S17,0.01,0.01,0.01,30.06.2026,,,Detail
@@ -1556,7 +1556,7 @@ HH2027_T1,246,Teilplan,Beamte,36354,"Amtspflegschaft, Amtsvormundschaft",Laufbah
 HH2027_T1,246,Teilplan,Beamte,36354,"Amtspflegschaft, Amtsvormundschaft",Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.04,0.04,30.06.2026,,,Detail
 HH2027_T1,246,Teilplan,Beamte,36354,"Amtspflegschaft, Amtsvormundschaft",Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,0.2,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,246,Teilplan,Beamte,36354,"Amtspflegschaft, Amtsvormundschaft",Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,2.0,2.0,2.0,30.06.2026,,,Detail
-HH2027_T1,246,Teilplan,Beamte,36354,"Amtspflegschaft, Amtsvormundschaft",Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,2.24,2.24,2.24,30.06.2026,,,Summe
+HH2027_T1,246,Teilplan,Beamte,36354,"Amtspflegschaft, Amtsvormundschaft",,Insgesamt,,2.24,2.24,2.24,30.06.2026,,,Summe
 HH2027_T1,246,Teilplan,Arbeitnehmer,36354,"Amtspflegschaft, Amtsvormundschaft",,Referent/-in Grundsatzfragen Jugendhilfe,12,0.01,0.01,0.01,30.06.2026,,,Detail
 HH2027_T1,246,Teilplan,Arbeitnehmer,36354,"Amtspflegschaft, Amtsvormundschaft",,SB Controlling/ Haushalt,09c,0.02,0.02,0.02,30.06.2026,,,Detail
 HH2027_T1,246,Teilplan,Arbeitnehmer,36354,"Amtspflegschaft, Amtsvormundschaft",,Amtsvormund/ Amtspfleger/-in,S11b,4.0,4.0,4.0,30.06.2026,,,Detail
@@ -1573,7 +1573,7 @@ HH2027_T1,247,Teilplan,Arbeitnehmer,36363,Ausgaben für sonstige Maßnahmen,,Ins
 HH2027_T1,248,Teilplan,Beamte,36371,Bundeselterngeld,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsdirektor/-in,A15,0.05,0.0,0.0,30.06.2026,,"1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung",Detail
 HH2027_T1,248,Teilplan,Beamte,36371,Bundeselterngeld,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.0,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,248,Teilplan,Beamte,36371,Bundeselterngeld,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,0.2,0.2,0.2,30.06.2026,,,Detail
-HH2027_T1,248,Teilplan,Beamte,36371,Bundeselterngeld,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.25,0.25,0.25,30.06.2026,,,Summe
+HH2027_T1,248,Teilplan,Beamte,36371,Bundeselterngeld,,Insgesamt,,0.25,0.25,0.25,30.06.2026,,,Summe
 HH2027_T1,248,Teilplan,Arbeitnehmer,36371,Bundeselterngeld,,Referent/-in Grundsatzfragen Jugendhilfe,12,0.01,0.01,0.01,30.06.2026,,,Detail
 HH2027_T1,248,Teilplan,Arbeitnehmer,36371,Bundeselterngeld,,SB Controlling/ Haushalt,09c,0.03,0.03,0.03,30.06.2026,,,Detail
 HH2027_T1,248,Teilplan,Arbeitnehmer,36371,Bundeselterngeld,,SB Bundeselterngeld,09b,2.0,2.0,1.897,30.06.2026,,"1,000* KU 09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019 1,000* KU 09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019",Detail
@@ -1598,7 +1598,7 @@ HH2027_T1,250,Teilplan,Arbeitnehmer,36712,Schülerwohnheim Burg Wettin,,Erzieher
 HH2027_T1,250,Teilplan,Arbeitnehmer,36712,Schülerwohnheim Burg Wettin,,Erzieher/in,S08a,3.0,3.0,3.0,30.06.2026,,,Detail
 HH2027_T1,250,Teilplan,Arbeitnehmer,36712,Schülerwohnheim Burg Wettin,,Insgesamt,,4.5,4.0,3.769,30.06.2026,,,Summe
 HH2027_T1,251,Teilplan,Beamte,41411,Gesundheitsförderung,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/-in,A16,0.13,0.13,0.13,30.06.2026,,,Detail
-HH2027_T1,251,Teilplan,Beamte,41411,Gesundheitsförderung,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.13,0.13,0.13,30.06.2026,,,Summe
+HH2027_T1,251,Teilplan,Beamte,41411,Gesundheitsförderung,,Insgesamt,,0.13,0.13,0.13,30.06.2026,,,Summe
 HH2027_T1,251,Teilplan,Arbeitnehmer,41411,Gesundheitsförderung,,Kinder- und Jugendärztin/-arzt,15,2.853,2.853,1.257,30.06.2026,,,Detail
 HH2027_T1,251,Teilplan,Arbeitnehmer,41411,Gesundheitsförderung,,Jugendzahnärztin/-arzt,15,0.897,0.897,0.846,30.06.2026,,,Detail
 HH2027_T1,251,Teilplan,Arbeitnehmer,41411,Gesundheitsförderung,,Teamleiter/-in Kinder- u. Jugendpsych. Dienst,14,0.3,0.3,0.269,30.06.2026,,,Detail
@@ -1615,7 +1615,7 @@ HH2027_T1,251,Teilplan,Arbeitnehmer,41411,Gesundheitsförderung,,Insgesamt,,14.9
 HH2027_T1,252,Teilplan,Beamte,41431,Gesundheitshilfe,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/-in,A16,0.61,0.61,0.61,30.06.2026,,,Detail
 HH2027_T1,252,Teilplan,Beamte,41431,Gesundheitshilfe,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,252,Teilplan,Beamte,41431,Gesundheitshilfe,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,0.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,252,Teilplan,Beamte,41431,Gesundheitshilfe,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,1.61,2.61,2.61,30.06.2026,,,Summe
+HH2027_T1,252,Teilplan,Beamte,41431,Gesundheitshilfe,,Insgesamt,,1.61,2.61,2.61,30.06.2026,,,Summe
 HH2027_T1,252,Teilplan,Arbeitnehmer,41431,Gesundheitshilfe,,Teamleiter/ -in Sozialpsychiatrischer Dienst,15,1.0,1.0,0.897,30.06.2026,,,Detail
 HH2027_T1,252,Teilplan,Arbeitnehmer,41431,Gesundheitshilfe,,Arzt/Ärztin,15,1.0,1.0,0.769,30.06.2026,,,Detail
 HH2027_T1,252,Teilplan,Arbeitnehmer,41431,Gesundheitshilfe,,Teamleiter/-in Kinder- u. Jugendpsych. Dienst,14,0.7,0.7,0.628,30.06.2026,,,Detail
@@ -1639,7 +1639,7 @@ HH2027_T1,252,Teilplan,Arbeitnehmer,41431,Gesundheitshilfe,,SB Verwaltung,05,1.3
 HH2027_T1,252,Teilplan,Arbeitnehmer,41431,Gesundheitshilfe,,Insgesamt,,21.368,21.137,19.604,30.06.2026,,,Summe
 HH2027_T1,253,Teilplan,Beamte,41441,Gesundheitsschutz,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/-in,A16,0.26,0.26,0.26,30.06.2026,,,Detail
 HH2027_T1,253,Teilplan,Beamte,41441,Gesundheitsschutz,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,253,Teilplan,Beamte,41441,Gesundheitsschutz,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.26,1.26,1.26,30.06.2026,,,Summe
+HH2027_T1,253,Teilplan,Beamte,41441,Gesundheitsschutz,,Insgesamt,,1.26,1.26,1.26,30.06.2026,,,Summe
 HH2027_T1,253,Teilplan,Arbeitnehmer,41441,Gesundheitsschutz,,"SGL Service, Finanzen und Koordination",11,0.2,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,253,Teilplan,Arbeitnehmer,41441,Gesundheitsschutz,,SB IT-Fachkoordination,09a,0.2,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,253,Teilplan,Arbeitnehmer,41441,Gesundheitsschutz,,Hygieneinspektor/in,09a,9.769,9.0,7.974,30.06.2026,,,Detail
@@ -1674,7 +1674,7 @@ HH2027_T1,260,Teilplan,Arbeitnehmer,42416,Zweifeldsporthalle Bad Dürrenberg,,Sc
 HH2027_T1,260,Teilplan,Arbeitnehmer,42416,Zweifeldsporthalle Bad Dürrenberg,,Hallenwart/in,04,1.513,1.513,1.5,30.06.2026,,,Detail
 HH2027_T1,260,Teilplan,Arbeitnehmer,42416,Zweifeldsporthalle Bad Dürrenberg,,Insgesamt,,2.401,2.401,1.5,30.06.2026,,,Summe
 HH2027_T1,261,Teilplan,Beamte,51111,Räumliche Planung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.25,0.25,0.25,30.06.2026,,,Detail
-HH2027_T1,261,Teilplan,Beamte,51111,Räumliche Planung,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.25,0.25,0.25,30.06.2026,,,Summe
+HH2027_T1,261,Teilplan,Beamte,51111,Räumliche Planung,,Insgesamt,,0.25,0.25,0.25,30.06.2026,,,Summe
 HH2027_T1,261,Teilplan,Arbeitnehmer,51111,Räumliche Planung,,SB Rechtsangelegenheiten,13,0.25,0.25,0.224,30.06.2026,,Laufbahnbefähigung der Laufbahngruppe 2 zweites Einstiegsamt des allgemeinen Verwaltungsdienstes gem. § 56 Abs. 2 BauO LSA,Detail
 HH2027_T1,261,Teilplan,Arbeitnehmer,51111,Räumliche Planung,,SB Raumordnung,11,1.0,1.0,0.821,30.06.2026,,,Detail
 HH2027_T1,261,Teilplan,Arbeitnehmer,51111,Räumliche Planung,,SB Städtebau,11,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -1684,14 +1684,14 @@ HH2027_T1,261,Teilplan,Arbeitnehmer,51111,Räumliche Planung,,SB IT-Fachkoordina
 HH2027_T1,261,Teilplan,Arbeitnehmer,51111,Räumliche Planung,,Insgesamt,,2.7,2.7,2.398,30.06.2026,,,Summe
 HH2027_T1,262,Teilplan,Beamte,51151,Grundstücksneuordnung u. grundstücks.Maßnahmen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,262,Teilplan,Beamte,51151,Grundstücksneuordnung u. grundstücks.Maßnahmen,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,262,Teilplan,Beamte,51151,Grundstücksneuordnung u. grundstücks.Maßnahmen,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,1.1,1.1,1.1,30.06.2026,,,Summe
+HH2027_T1,262,Teilplan,Beamte,51151,Grundstücksneuordnung u. grundstücks.Maßnahmen,,Insgesamt,,1.1,1.1,1.1,30.06.2026,,,Summe
 HH2027_T1,262,Teilplan,Arbeitnehmer,51151,Grundstücksneuordnung u. grundstücks.Maßnahmen,,SB Vertreterbest./ Grundstücksver./ Landpacht,09a,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,262,Teilplan,Arbeitnehmer,51151,Grundstücksneuordnung u. grundstücks.Maßnahmen,,Büroassistenz Rechtsamt/ SB Haushalt,07,0.3,0.3,0.15,30.06.2026,,,Detail
 HH2027_T1,262,Teilplan,Arbeitnehmer,51151,Grundstücksneuordnung u. grundstücks.Maßnahmen,,Insgesamt,,1.3,1.3,1.15,30.06.2026,,,Summe
 HH2027_T1,263,Teilplan,Beamte,52111,Aufgaben der Bauordnung und Bauaufsicht,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.5,0.5,0.5,30.06.2026,,,Detail
 HH2027_T1,263,Teilplan,Beamte,52111,Aufgaben der Bauordnung und Bauaufsicht,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2026,,Laufbahnbefähigung der Laufbahngruppe 2 zweites Einstiegsamt des technischen Verwaltungsdienstes gem. § 56 Abs. 2 BauO LSA (Ausnahme nach S. 3),Detail
 HH2027_T1,263,Teilplan,Beamte,52111,Aufgaben der Bauordnung und Bauaufsicht,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,5.0,5.0,4.925,30.06.2026,,,Detail
-HH2027_T1,263,Teilplan,Beamte,52111,Aufgaben der Bauordnung und Bauaufsicht,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,6.5,6.5,6.425,30.06.2026,,,Summe
+HH2027_T1,263,Teilplan,Beamte,52111,Aufgaben der Bauordnung und Bauaufsicht,,Insgesamt,,6.5,6.5,6.425,30.06.2026,,,Summe
 HH2027_T1,263,Teilplan,Arbeitnehmer,52111,Aufgaben der Bauordnung und Bauaufsicht,,SB Rechtsangelegenheiten,13,0.5,0.5,0.449,30.06.2026,,Laufbahnbefähigung der Laufbahngruppe 2 zweites Einstiegsamt des allgemeinen Verwaltungsdienstes gem. § 56 Abs. 2 BauO LSA,Detail
 HH2027_T1,263,Teilplan,Arbeitnehmer,52111,Aufgaben der Bauordnung und Bauaufsicht,,"SGL Städtebau, Raumordnung und Denkmalschutz",12,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,263,Teilplan,Arbeitnehmer,52111,Aufgaben der Bauordnung und Bauaufsicht,,SB Städtebau,11,3.0,3.0,2.59,30.06.2026,,,Detail
@@ -1706,14 +1706,14 @@ HH2027_T1,263,Teilplan,Arbeitnehmer,52111,Aufgaben der Bauordnung und Bauaufsich
 HH2027_T1,263,Teilplan,Arbeitnehmer,52111,Aufgaben der Bauordnung und Bauaufsicht,,SB Archivbetreuung,05,1.0,1.0,0.718,30.06.2026,,,Detail
 HH2027_T1,263,Teilplan,Arbeitnehmer,52111,Aufgaben der Bauordnung und Bauaufsicht,,Insgesamt,,16.6,16.6,13.923,30.06.2026,,,Summe
 HH2027_T1,264,Teilplan,Beamte,52211,Wohnungsbauförderung,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
-HH2027_T1,264,Teilplan,Beamte,52211,Wohnungsbauförderung,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
+HH2027_T1,264,Teilplan,Beamte,52211,Wohnungsbauförderung,,Insgesamt,,0.05,0.05,0.05,30.06.2026,,,Summe
 HH2027_T1,264,Teilplan,Arbeitnehmer,52211,Wohnungsbauförderung,,SB Rechtsangelegenheiten,13,0.05,0.05,0.045,30.06.2026,,Laufbahnbefähigung der Laufbahngruppe 2 zweites Einstiegsamt des allgemeinen Verwaltungsdienstes gem. § 56 Abs. 2 BauO LSA,Detail
 HH2027_T1,264,Teilplan,Arbeitnehmer,52211,Wohnungsbauförderung,,SB IT-Fachkoordination,09a,0.05,0.0,0.0,30.06.2026,,,Detail
 HH2027_T1,264,Teilplan,Arbeitnehmer,52211,Wohnungsbauförderung,,SB Haushalt/ Administration,07,0.05,0.05,0.026,30.06.2026,,,Detail
 HH2027_T1,264,Teilplan,Arbeitnehmer,52211,Wohnungsbauförderung,,SB IT-Fachkoordination,05,0.0,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,264,Teilplan,Arbeitnehmer,52211,Wohnungsbauförderung,,Insgesamt,,0.15,0.15,0.121,30.06.2026,,,Summe
 HH2027_T1,265,Teilplan,Beamte,52311,Denkmalschutz- und Denkmalpflege,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.2,0.2,0.2,30.06.2026,,,Detail
-HH2027_T1,265,Teilplan,Beamte,52311,Denkmalschutz- und Denkmalpflege,Laufbahngruppe 2 - 2. Einstiegsamt,Insgesamt,,0.2,0.2,0.2,30.06.2026,,,Summe
+HH2027_T1,265,Teilplan,Beamte,52311,Denkmalschutz- und Denkmalpflege,,Insgesamt,,0.2,0.2,0.2,30.06.2026,,,Summe
 HH2027_T1,265,Teilplan,Arbeitnehmer,52311,Denkmalschutz- und Denkmalpflege,,SB Rechtsangelegenheiten,13,0.2,0.2,0.179,30.06.2026,,Laufbahnbefähigung der Laufbahngruppe 2 zweites Einstiegsamt des allgemeinen Verwaltungsdienstes gem. § 56 Abs. 2 BauO LSA,Detail
 HH2027_T1,265,Teilplan,Arbeitnehmer,52311,Denkmalschutz- und Denkmalpflege,,SB IT-Fachkoordination,09a,0.2,0.0,0.0,30.06.2026,,,Detail
 HH2027_T1,265,Teilplan,Arbeitnehmer,52311,Denkmalschutz- und Denkmalpflege,,SB Denkmalschutz,09a,2.0,2.0,1.0,30.06.2026,,,Detail
@@ -1723,7 +1723,7 @@ HH2027_T1,265,Teilplan,Arbeitnehmer,52311,Denkmalschutz- und Denkmalpflege,,Leer
 HH2027_T1,265,Teilplan,Arbeitnehmer,52311,Denkmalschutz- und Denkmalpflege,,Insgesamt,,3.55,3.55,1.456,30.06.2026,,,Summe
 HH2027_T1,266,Teilplan,Beamte,53710,Abfallwirtschaft,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.167,0.167,0.167,30.06.2026,,,Detail
 HH2027_T1,266,Teilplan,Beamte,53710,Abfallwirtschaft,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.833,0.833,0.833,30.06.2026,,,Detail
-HH2027_T1,266,Teilplan,Beamte,53710,Abfallwirtschaft,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
+HH2027_T1,266,Teilplan,Beamte,53710,Abfallwirtschaft,,Insgesamt,,1.0,1.0,1.0,30.06.2026,,,Summe
 HH2027_T1,266,Teilplan,Arbeitnehmer,53710,Abfallwirtschaft,,SB Abfall/Flurberäumung,09a,0.667,0.667,0.667,30.06.2026,,,Detail
 HH2027_T1,266,Teilplan,Arbeitnehmer,53710,Abfallwirtschaft,,SB Flurberäumung/ Bodenschutz,09a,0.333,0.333,0.299,30.06.2026,,,Detail
 HH2027_T1,266,Teilplan,Arbeitnehmer,53710,Abfallwirtschaft,,SB Abfallberatung,09a,1.667,1.667,1.635,30.06.2026,,,Detail
@@ -1733,7 +1733,7 @@ HH2027_T1,266,Teilplan,Arbeitnehmer,53710,Abfallwirtschaft,,Sekretär/in,05,0.16
 HH2027_T1,266,Teilplan,Arbeitnehmer,53710,Abfallwirtschaft,,Insgesamt,,7.0,7.0,6.785,30.06.2026,,,Summe
 HH2027_T1,267,Teilplan,Beamte,53711,BgA duale Systeme,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.033,0.033,0.033,30.06.2026,,,Detail
 HH2027_T1,267,Teilplan,Beamte,53711,BgA duale Systeme,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.167,0.167,0.167,30.06.2026,,,Detail
-HH2027_T1,267,Teilplan,Beamte,53711,BgA duale Systeme,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.2,0.2,0.2,30.06.2026,,,Summe
+HH2027_T1,267,Teilplan,Beamte,53711,BgA duale Systeme,,Insgesamt,,0.2,0.2,0.2,30.06.2026,,,Summe
 HH2027_T1,267,Teilplan,Arbeitnehmer,53711,BgA duale Systeme,,SB Abfall/Flurberäumung,09a,0.133,0.133,0.133,30.06.2026,,,Detail
 HH2027_T1,267,Teilplan,Arbeitnehmer,53711,BgA duale Systeme,,SB Flurberäumung/ Bodenschutz,09a,0.067,0.067,0.06,30.06.2026,,,Detail
 HH2027_T1,267,Teilplan,Arbeitnehmer,53711,BgA duale Systeme,,SB Abfallberatung,09a,0.333,0.333,0.327,30.06.2026,,,Detail
@@ -1743,7 +1743,7 @@ HH2027_T1,267,Teilplan,Arbeitnehmer,53711,BgA duale Systeme,,Sekretär/in,05,0.0
 HH2027_T1,267,Teilplan,Arbeitnehmer,53711,BgA duale Systeme,,Insgesamt,,1.4,1.4,1.357,30.06.2026,,,Summe
 HH2027_T1,268,Teilplan,Beamte,54211,Bau und Unterhaltung Kreisstraßen,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsrat/-rätin,A13hD,1.25,1.25,1.25,30.06.2026,,,Detail
 HH2027_T1,268,Teilplan,Beamte,54211,Bau und Unterhaltung Kreisstraßen,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,268,Teilplan,Beamte,54211,Bau und Unterhaltung Kreisstraßen,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,2.25,2.25,2.25,30.06.2026,,,Summe
+HH2027_T1,268,Teilplan,Beamte,54211,Bau und Unterhaltung Kreisstraßen,,Insgesamt,,2.25,2.25,2.25,30.06.2026,,,Summe
 HH2027_T1,268,Teilplan,Arbeitnehmer,54211,Bau und Unterhaltung Kreisstraßen,,SB Radwegeplanung,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,268,Teilplan,Arbeitnehmer,54211,Bau und Unterhaltung Kreisstraßen,,SB Ingenieurbauwerke,10,1.0,1.0,0.949,30.06.2026,,,Detail
 HH2027_T1,268,Teilplan,Arbeitnehmer,54211,Bau und Unterhaltung Kreisstraßen,,SB Straßen- und Verkehrsflächen,10,4.0,4.0,4.0,30.06.2026,,,Detail
@@ -1766,7 +1766,7 @@ HH2027_T1,270,Teilplan,Beamte,55211,Öffentliche Gewässer/ Wasserbaul. Anlagen,
 HH2027_T1,270,Teilplan,Beamte,55211,Öffentliche Gewässer/ Wasserbaul. Anlagen,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,270,Teilplan,Beamte,55211,Öffentliche Gewässer/ Wasserbaul. Anlagen,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,2.0,2.0,2.0,30.06.2026,,,Detail
 HH2027_T1,270,Teilplan,Beamte,55211,Öffentliche Gewässer/ Wasserbaul. Anlagen,Laufbahngruppe 1 - 2. Einstiegsamt,Kreisamtsinspektor/-in,A9mD,2.0,2.0,1.897,30.06.2026,,,Detail
-HH2027_T1,270,Teilplan,Beamte,55211,Öffentliche Gewässer/ Wasserbaul. Anlagen,Laufbahngruppe 1 - 2. Einstiegsamt,Insgesamt,,5.2,5.2,5.097,30.06.2026,,,Summe
+HH2027_T1,270,Teilplan,Beamte,55211,Öffentliche Gewässer/ Wasserbaul. Anlagen,,Insgesamt,,5.2,5.2,5.097,30.06.2026,,,Summe
 HH2027_T1,270,Teilplan,Arbeitnehmer,55211,Öffentliche Gewässer/ Wasserbaul. Anlagen,,Fachkoordinator/in Gewässerschutz,13,1.0,1.0,0.923,30.06.2026,,,Detail
 HH2027_T1,270,Teilplan,Arbeitnehmer,55211,Öffentliche Gewässer/ Wasserbaul. Anlagen,,SB Grundsatzangelegenheiten Umweltamt,11,0.2,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,270,Teilplan,Arbeitnehmer,55211,Öffentliche Gewässer/ Wasserbaul. Anlagen,,SB Untere Wasserbehörde,11,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -1787,7 +1787,7 @@ HH2027_T1,270,Teilplan,Arbeitnehmer,55211,Öffentliche Gewässer/ Wasserbaul. An
 HH2027_T1,271,Teilplan,Beamte,55411,Naturschutz und Landschaftspflege,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.15,0.15,0.15,30.06.2026,,,Detail
 HH2027_T1,271,Teilplan,Beamte,55411,Naturschutz und Landschaftspflege,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.4,1.4,1.2,30.06.2026,,,Detail
 HH2027_T1,271,Teilplan,Beamte,55411,Naturschutz und Landschaftspflege,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,271,Teilplan,Beamte,55411,Naturschutz und Landschaftspflege,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,2.55,2.55,2.35,30.06.2026,,,Summe
+HH2027_T1,271,Teilplan,Beamte,55411,Naturschutz und Landschaftspflege,,Insgesamt,,2.55,2.55,2.35,30.06.2026,,,Summe
 HH2027_T1,271,Teilplan,Arbeitnehmer,55411,Naturschutz und Landschaftspflege,,"SGL Naturschutz, Wald- und Forstaufsicht",11,0.9,0.9,0.554,30.06.2026,,,Detail
 HH2027_T1,271,Teilplan,Arbeitnehmer,55411,Naturschutz und Landschaftspflege,,SB Grundsatzangelegenheiten Umweltamt,11,0.35,0.35,0.35,30.06.2026,,,Detail
 HH2027_T1,271,Teilplan,Arbeitnehmer,55411,Naturschutz und Landschaftspflege,,SB Naturschutz/ Biotopsch. u. Landschaftspfl.,10,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -1802,14 +1802,14 @@ HH2027_T1,271,Teilplan,Arbeitnehmer,55411,Naturschutz und Landschaftspflege,,Sek
 HH2027_T1,271,Teilplan,Arbeitnehmer,55411,Naturschutz und Landschaftspflege,,Insgesamt,,8.875,8.875,8.195,30.06.2026,,,Summe
 HH2027_T1,272,Teilplan,Beamte,55511,Land- und Forstwirtschaft,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,272,Teilplan,Beamte,55511,Land- und Forstwirtschaft,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,0.6,0.6,0.6,30.06.2026,,,Detail
-HH2027_T1,272,Teilplan,Beamte,55511,Land- und Forstwirtschaft,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,0.65,0.65,0.65,30.06.2026,,,Summe
+HH2027_T1,272,Teilplan,Beamte,55511,Land- und Forstwirtschaft,,Insgesamt,,0.65,0.65,0.65,30.06.2026,,,Summe
 HH2027_T1,272,Teilplan,Arbeitnehmer,55511,Land- und Forstwirtschaft,,"SGL Naturschutz, Wald- und Forstaufsicht",11,0.1,0.1,0.062,30.06.2026,,,Detail
 HH2027_T1,272,Teilplan,Arbeitnehmer,55511,Land- und Forstwirtschaft,,"SB Verwaltung Naturschutzreg., Vorkaufsrechte",06,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,272,Teilplan,Arbeitnehmer,55511,Land- und Forstwirtschaft,,Sekretär/in,05,0.05,0.05,0.05,30.06.2026,,,Detail
 HH2027_T1,272,Teilplan,Arbeitnehmer,55511,Land- und Forstwirtschaft,,Insgesamt,,0.25,0.25,0.212,30.06.2026,,,Summe
 HH2027_T1,273,Teilplan,Beamte,56141,Immissionsschutz,Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.2,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,273,Teilplan,Beamte,56141,Immissionsschutz,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,2.0,2.0,2.0,30.06.2026,,"1,000* KW nach Ausscheiden des Stelleninhabers",Detail
-HH2027_T1,273,Teilplan,Beamte,56141,Immissionsschutz,Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,2.2,2.2,2.2,30.06.2026,,,Summe
+HH2027_T1,273,Teilplan,Beamte,56141,Immissionsschutz,,Insgesamt,,2.2,2.2,2.2,30.06.2026,,,Summe
 HH2027_T1,273,Teilplan,Arbeitnehmer,56141,Immissionsschutz,,SB Grundsatzangelegenheiten Umweltamt,11,0.1,0.1,0.1,30.06.2026,,,Detail
 HH2027_T1,273,Teilplan,Arbeitnehmer,56141,Immissionsschutz,,SB Immissionsschutz,11,2.0,2.0,2.0,30.06.2026,,,Detail
 HH2027_T1,273,Teilplan,Arbeitnehmer,56141,Immissionsschutz,,SB anlagenbezogener Immissionsschutz,11,3.0,3.0,2.897,30.06.2026,,,Detail
@@ -1823,7 +1823,7 @@ HH2027_T1,273,Teilplan,Arbeitnehmer,56141,Immissionsschutz,,Sekretär/in,05,0.2,
 HH2027_T1,273,Teilplan,Arbeitnehmer,56141,Immissionsschutz,,Insgesamt,,8.75,8.75,8.647,30.06.2026,,,Summe
 HH2027_T1,274,Teilplan,Beamte,56151,"Altlastbed. Gefahren, Bodenschutz und Abfall",Laufbahngruppe 2 - 2. Einstiegsamt,Kreisverwaltungsoberrat/-rätin,A14,0.2,0.2,0.2,30.06.2026,,,Detail
 HH2027_T1,274,Teilplan,Beamte,56151,"Altlastbed. Gefahren, Bodenschutz und Abfall",Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2026,,,Detail
-HH2027_T1,274,Teilplan,Beamte,56151,"Altlastbed. Gefahren, Bodenschutz und Abfall",Laufbahngruppe 2 - 1. Einstiegsamt,Insgesamt,,1.2,1.2,1.2,30.06.2026,,,Summe
+HH2027_T1,274,Teilplan,Beamte,56151,"Altlastbed. Gefahren, Bodenschutz und Abfall",,Insgesamt,,1.2,1.2,1.2,30.06.2026,,,Summe
 HH2027_T1,274,Teilplan,Arbeitnehmer,56151,"Altlastbed. Gefahren, Bodenschutz und Abfall",,SB Altlasten/Bodenschutz,11,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,274,Teilplan,Arbeitnehmer,56151,"Altlastbed. Gefahren, Bodenschutz und Abfall",,SB anlagenbezogene Abfallüberwachung,11,1.0,1.0,0.821,30.06.2026,,,Detail
 HH2027_T1,274,Teilplan,Arbeitnehmer,56151,"Altlastbed. Gefahren, Bodenschutz und Abfall",,SB Landwirtschaft/ Düngemittel,11,1.0,1.0,1.0,30.06.2026,,,Detail
@@ -1857,69 +1857,69 @@ HH2027_T1,277,Teilplan,Arbeitnehmer,57511,Tourismus,,SB Tourismus und Marketing,
 HH2027_T1,277,Teilplan,Arbeitnehmer,57511,Tourismus,,SB Tourismus und Marketing,09b,2.0,1.0,0.872,30.06.2026,,"1,000* KU 09b 31.12.2026 von EG 9c zu EG 9b nach Aufgabenänderung",Detail
 HH2027_T1,277,Teilplan,Arbeitnehmer,57511,Tourismus,,Radwegekoordinator/ -in,09b,1.0,1.0,1.0,30.06.2026,,,Detail
 HH2027_T1,277,Teilplan,Arbeitnehmer,57511,Tourismus,,Insgesamt,,3.0,3.0,2.718,30.06.2026,,,Summe
-HH2027_T1,278,Nachwuchs,Nachwuchskräfte,,,Nachwuchskräfte,Auszubildende Auszubildende,TVAÖD TVAÖD,24.0,,20.0,01.10.2026,,,Detail
-HH2027_T1,278,Nachwuchs,Nachwuchskräfte,,,Nachwuchskräfte,Studierende Studierende,TVSÖD TVSÖD,3.0,,3.0,01.10.2026,,,Detail
-HH2027_T1,278,Nachwuchs,Nachwuchskräfte,,,Nachwuchskräfte,Beamte auf Widerruf Beamte auf Widerruf,LBesG LSA LBesG LSA,4.0,,4.0,01.10.2026,,,Detail
-HH2027_T1,278,Nachwuchs,Sonstige,,,Sonstige,Geringfügig Beschäftigte Geringfügig Beschäftigte,TVÖD TVÖD,21.0,,12.0,01.10.2026,,,Detail
-HH2027_T1,278,Nachwuchs,Sonstige,,,Sonstige,Beschäftigte TV Fleischuntersuchung Beschäftigte TV Fleischuntersuchung,TV Fleisch- untersuchung,4.0,,3.0,01.10.2026,,,Detail
-HH2027_T1,278,Nachwuchs,Sonstige,,,Sonstige,Bundesfreiwillige Bundesfreiwillige,Aufwandsent- schädigung,15.0,,8.0,01.10.2026,,,Detail
-HH2027_T1,278,Nachwuchs,Sonstige,,,Sonstige,Praktikant/-in Praktikant/-in,Festgehalt Festgehalt,1.0,,0.0,01.10.2026,,,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Jugendhilfeberater/ -in Jugendhilfeberater/ -in,S11b S11b,1.0,,1.0,01.10.2026,31.12.2027,Projekt zur Jugendhilfeberatung,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,"Netzwerkkoordination ""Schulerfolg sichern""",S12 S12,1.0,,1.0,01.10.2026,31.07.2028,Projekt: Schulerfolg sichern Projekt: Schulerfolg sichern,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,"Netzwerkassistenz ""Schulerfolg sichern""",08 08,1.0,,0.0,01.10.2026,31.07.2028,Projekt: Schulerfolg sichern Projekt: Schulerfolg sichern,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Familienintegrationscoach Familienintegrationscoach,S11b S11b,1.0,,1.0,01.10.2026,31.12.2027,Projekt: Familien stärken - Perspektiven eröffnen,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Familienintegrationscoach Familienintegrationscoach,S11b S11b,1.0,,1.0,01.10.2026,31.12.2027,Projekt: Familien stärken - Perspektiven eröffnen,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,SB Projektassistenz SB Projektassistenz,05 05,0.5,,0.5,01.10.2026,31.12.2027,Projekt: Familien stärken - Perspektiven eröffnen,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Fachberatung KITA Fachberatung KITA,S11b S11b,1.0,,0.769,01.10.2026,30.06.2027,Projekt: Fachberatung KITA Projekt: Fachberatung KITA,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Fachberatung KITA Fachberatung KITA,S11b S11b,1.0,,1.0,01.10.2026,30.06.2027,Projekt: Fachberatung KITA Projekt: Fachberatung KITA,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Fachberatung KITA Fachberatung KITA,S11b S11b,1.0,,1.0,01.10.2026,30.06.2027,Projekt: Fachberatung KITA Projekt: Fachberatung KITA,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Teilhabemanager/-in Teilhabemanager/-in,S11b S11b,1.0,,0.769,01.10.2026,31.03.2028,Projekt: Örtliches Teilhabemanagement,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in Regionaler Arbeitsmarkt,11 11,0.8,,0.8,01.10.2026,31.12.2029,Projekt: Regionaler Arbeitskreis (RAK),Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in Regionaler Arbeitsmarkt,11 11,0.5,,0.5,01.10.2026,31.12.2029,Projekt: Regionaler Arbeitskreis (RAK),Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Job-Koordinator/-in für Geflüchtete Job-Koordinator/-in für Geflüchtete,09a 09a,1.0,,1.0,01.10.2026,30.06.2028,REGIO AKTIV REGIO AKTIV,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Job-Koordinator/-in für Geflüchtete Job-Koordinator/-in für Geflüchtete,09a 09a,1.0,,1.0,01.10.2026,30.06.2028,REGIO AKTIV REGIO AKTIV,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Ausbildungsmanager/-in Ausbildungsmanager/-in,09a 09a,1.0,,1.0,01.10.2026,31.12.2027,REGIO AKTIV REGIO AKTIV,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Ausbildungsmanager/-in Ausbildungsmanager/-in,09a 09a,1.0,,1.0,01.10.2026,31.12.2027,REGIO AKTIV REGIO AKTIV,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in f. Zugewanderte u. Flüchtlinge,09c 09c,1.0,,0.897,01.10.2026,31.12.2028,Projekt zur Integrationskoordination,Detail
-HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Summe Summe,,15.8,,14.236,01.10.2026,,,Summe
-HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Inventarisierung SB Inventarisierung,5 5,1.0,,1.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Mitarbeiter/in Reinigung Mitarbeiter/in Reinigung,2 2,0.5,,0.5,01.10.2026,31.07.2028,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Fachadministration SB IT-Fachadministration,10 10,1.0,,1.0,01.10.2026,30.06.2027,Übernahme Auszubildende Übernahme Auszubildende,Detail
-HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Fachadministration SB IT-Fachadministration,10 10,1.0,,1.0,01.10.2026,30.06.2027,Übernahme Auszubildende Übernahme Auszubildende,Detail
-HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Fachadministration SB IT-Fachadministration,10 10,1.0,,0.0,01.10.2026,31.12.2027,Absicherung Übernahme Auszubildende,Detail
-HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Wahlen SB Wahlen,6 6,1.0,,1.0,01.10.2026,31.03.2027,befristete Unterstützung Kreiswahlbüro,Detail
-HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Gewerbeangelegenheiten SB Gewerbeangelegenheiten,09c 09c,1.0,,0.0,01.10.2026,30.06.2027,Absicherung Krankheitsvertretung,Detail
-HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Hausmeister/ -in Hausmeister/ -in,5 5,1.0,,1.0,01.10.2026,30.06.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Technische/ -r Mitarbeiter/ -in Technische/ -r Mitarbeiter/ -in,05 05,1.0,,1.0,01.10.2026,30.06.2030,Erprobung Baubrigade Schloss Merseburg,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Technische/ -r Mitarbeiter/ -in Technische/ -r Mitarbeiter/ -in,05 05,1.0,,1.0,01.10.2026,30.06.2030,Erprobung Baubrigade Schloss Merseburg,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Technische/ -r Mitarbeiter/ -in Technische/ -r Mitarbeiter/ -in,05 05,1.0,,1.0,01.10.2026,30.06.2030,Erprobung Baubrigade Schloss Merseburg,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Straßenverwaltung SB Straßenverwaltung,09a 09a,1.0,,0.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Bürgerservice SB Bürgerservice,06 06,1.0,,0.0,01.10.2026,31.12.2027,Erprobung/ Absicherung Bürgeranfragen,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Archiv/ Kurierdienste SB Archiv/ Kurierdienste,04 04,1.0,,1.0,01.10.2026,31.12.2027,Zusätzlicher Bedarf erhöhtes Arbeitsaufkommen (Zentrales Arbeitsaufkommen (Zentrales Scannen etc.),Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Archiv/ Kurierdienste SB Archiv/ Kurierdienste,05 05,1.0,,1.0,01.10.2026,31.08.2027,Zusätzlicher Bedarf erhöhtes Arbeitsaufkommen (Zentrales Arbeitsaufkommen (Zentrales Scannen etc.),Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Archiv/ Kurierdienste SB Archiv/ Kurierdienste,05 05,1.0,,0.385,01.10.2026,31.12.2027,Zusätzlicher Bedarf erhöhtes Arbeitsaufkommen (Zentrales Arbeitsaufkommen (Zentrales Scannen etc.),Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Projektassistenz SB Projektassistenz,09a 09a,1.0,,1.0,01.10.2026,30.06.2028,Mehraufwand Stärkung IT- Sicherheit und Datenschutz,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Projektassistenz SB Projektassistenz,09a 09a,1.0,,0.0,01.10.2026,30.06.2028,Mehraufwand Stärkung IT- Sicherheit und Datenschutz,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Projektassistenz SB Projektassistenz,09a 09a,1.0,,1.0,01.10.2026,30.09.2028,Mehraufwand Stärkung IT- Sicherheit und Datenschutz,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Bildungsmanager/in Bildungsmanager/in,09c 09c,0.769,,0.0,01.10.2026,30.06.2027,Absicherung Wegfall Honorarkräfte,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Bildungsmanager/in Bildungsmanager/in,09c 09c,0.769,,0.0,01.10.2026,30.06.2027,Absicherung Wegfall Honorarkräfte,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Musikschullehrer/ in Musikschullehrer/ in,09c 09c,15.5,,13.365,01.10.2026,31.12.2027,"Übernahme Honorarkräfte, vorbehaltlich vorbehaltlich Kreistagsbeschluss",Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,IT- und Medienkoordinator/-in IT- und Medienkoordinator/-in,10 10,1.0,,0.0,01.10.2026,30.07.2027,Umsetzung von Medienbildungsprojekten; Medienbildungsprojekten; Evaluation in 2026,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Dokumentationsassistenz SB Dokumentationsassistenz,05 05,1.0,,1.0,01.10.2026,31.12.2027,Modellversuch zur Umsetzung Betreuungsorganisations- Betreuungsorganisations- gesetz ab 2023,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Büroassistenz Betreuungsbehörde Büroassistenz Betreuungsbehörde,05 05,1.0,,1.0,01.10.2026,31.12.2027,Personalbemessung im Rahmen der Org-,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Sozialarbeiter/ -in Fachdienst Sozialarbeiter/ -in Fachdienst,S12 S12,1.0,,1.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Sozialarbeiter/ -in Fachdienst Sozialarbeiter/ -in Fachdienst,S12 S12,1.0,,0.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Sozialarbeiter/ -in Fachdienst Sozialarbeiter/ -in Fachdienst,S12 S12,1.0,,0.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Wohngeld/ BuT SB Wohngeld/ BuT,09a 09a,1.0,,1.0,01.10.2026,31.10.2027,Rahmen der Org- Untersuchung Sozialamt | TZ,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Grundsicherung/ HLU SB Grundsicherung/ HLU,09a 09a,1.0,,0.0,01.10.2026,31.01.2028,Rahmen der Org- Untersuchung Sozialamt | TZ,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Beistand Beistand,09c 09c,1.0,,0.0,01.10.2026,30.04.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,"Mitarbeiter/ -in ""Demokratie leben"" Mitarbeiter/ -in ""Demokratie leben""",6 6,0.5,,0.5,01.10.2026,31.12.2027,"Betreuung der Projekte ""Demokratie leben""",Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Asyl SB Asyl,09a 09a,1.0,,1.0,01.10.2026,31.12.2027,Mehrbedarf | Finanzierung aus Sonderzahlung,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Leistungsgewährung SB Leistungsgewährung,09a 09a,1.0,,0.0,01.10.2026,31.12.2027,Mehrbedarf | Finanzierung aus Sonderzahlung,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Ausländerangelegenheiten/ Ukraine SB Ausländerangelegenheiten/ Ukraine,06 06,1.0,,1.0,01.10.2026,31.03.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Büroassistenz Büroassistenz,05 05,1.0,,1.0,01.10.2026,30.06.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Fahrerlaubniswesen SB Fahrerlaubniswesen,06 06,1.0,,0.897,01.10.2026,31.10.2027,zusätzlicher Mehrbedarf zusätzlicher Mehrbedarf,Detail
-HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Rettungsdienst SB Rettungsdienst,09c 09c,1.0,,1.0,01.10.2026,31.12.2028,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,280,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Tierarzt/-ärztin Tierarzt/-ärztin,14 14,1.0,,0.0,01.10.2026,30.06.2028,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,280,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Städtebau SB Städtebau,11 11,1.0,,1.0,01.10.2026,31.12.2028,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
-HH2027_T1,280,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Summe Summe,,53.039,,36.647,01.10.2026,,,Summe
+HH2027_T1,278,Nachwuchs,Nachwuchskräfte,,,Nachwuchskräfte,Auszubildende,TVAÖD,24.0,,20.0,01.10.2026,,,Detail
+HH2027_T1,278,Nachwuchs,Nachwuchskräfte,,,Nachwuchskräfte,Studierende,TVSÖD,3.0,,3.0,01.10.2026,,,Detail
+HH2027_T1,278,Nachwuchs,Nachwuchskräfte,,,Nachwuchskräfte,Beamte auf Widerruf,LBesG LSA,4.0,,4.0,01.10.2026,,,Detail
+HH2027_T1,278,Nachwuchs,Sonstige,,,Sonstige,Geringfügig Beschäftigte,TVÖD,21.0,,12.0,01.10.2026,,,Detail
+HH2027_T1,278,Nachwuchs,Sonstige,,,Sonstige,Beschäftigte TV Fleischuntersuchung,TV Fleisch- untersuchung,4.0,,3.0,01.10.2026,,,Detail
+HH2027_T1,278,Nachwuchs,Sonstige,,,Sonstige,Bundesfreiwillige,Aufwandsent- schädigung,15.0,,8.0,01.10.2026,,,Detail
+HH2027_T1,278,Nachwuchs,Sonstige,,,Sonstige,Praktikant/-in,Festgehalt,1.0,,0.0,01.10.2026,,,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Jugendhilfeberater/ -in,S11b,1.0,,1.0,01.10.2026,31.12.2027,Projekt zur Jugendhilfeberatung,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,"Netzwerkkoordination ""Schulerfolg sichern""",S12,1.0,,1.0,01.10.2026,31.07.2028,Projekt: Schulerfolg sichern Projekt: Schulerfolg sichern,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,"Netzwerkassistenz ""Schulerfolg sichern""",08,1.0,,0.0,01.10.2026,31.07.2028,Projekt: Schulerfolg sichern Projekt: Schulerfolg sichern,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Familienintegrationscoach,S11b,1.0,,1.0,01.10.2026,31.12.2027,Projekt: Familien stärken - Perspektiven eröffnen,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Familienintegrationscoach,S11b,1.0,,1.0,01.10.2026,31.12.2027,Projekt: Familien stärken - Perspektiven eröffnen,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,SB Projektassistenz,05,0.5,,0.5,01.10.2026,31.12.2027,Projekt: Familien stärken - Perspektiven eröffnen,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Fachberatung KITA,S11b,1.0,,0.769,01.10.2026,30.06.2027,Projekt: Fachberatung KITA Projekt: Fachberatung KITA,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Fachberatung KITA,S11b,1.0,,1.0,01.10.2026,30.06.2027,Projekt: Fachberatung KITA Projekt: Fachberatung KITA,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Fachberatung KITA,S11b,1.0,,1.0,01.10.2026,30.06.2027,Projekt: Fachberatung KITA Projekt: Fachberatung KITA,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Teilhabemanager/-in,S11b,1.0,,0.769,01.10.2026,31.03.2028,Projekt: Örtliches Teilhabemanagement,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in Regionaler Arbeitsmarkt,11,0.8,,0.8,01.10.2026,31.12.2029,Projekt: Regionaler Arbeitskreis (RAK),Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in Regionaler Arbeitsmarkt,11,0.5,,0.5,01.10.2026,31.12.2029,Projekt: Regionaler Arbeitskreis (RAK),Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Job-Koordinator/-in für Geflüchtete,09a,1.0,,1.0,01.10.2026,30.06.2028,REGIO AKTIV REGIO AKTIV,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Job-Koordinator/-in für Geflüchtete,09a,1.0,,1.0,01.10.2026,30.06.2028,REGIO AKTIV REGIO AKTIV,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Ausbildungsmanager/-in,09a,1.0,,1.0,01.10.2026,31.12.2027,REGIO AKTIV REGIO AKTIV,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Ausbildungsmanager/-in,09a,1.0,,1.0,01.10.2026,31.12.2027,REGIO AKTIV REGIO AKTIV,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in f. Zugewanderte u. Flüchtlinge,09c,1.0,,0.897,01.10.2026,31.12.2028,Projekt zur Integrationskoordination,Detail
+HH2027_T1,278,Nachwuchs,Projektstellen,,,Projektstellen,Summe,,15.8,,14.236,01.10.2026,,,Summe
+HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Inventarisierung,5,1.0,,1.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Mitarbeiter/in Reinigung,2,0.5,,0.5,01.10.2026,31.07.2028,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Fachadministration,10,1.0,,1.0,01.10.2026,30.06.2027,Übernahme Auszubildende Übernahme Auszubildende,Detail
+HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Fachadministration,10,1.0,,1.0,01.10.2026,30.06.2027,Übernahme Auszubildende Übernahme Auszubildende,Detail
+HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Fachadministration,10,1.0,,0.0,01.10.2026,31.12.2027,Absicherung Übernahme Auszubildende,Detail
+HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Wahlen,6,1.0,,1.0,01.10.2026,31.03.2027,befristete Unterstützung Kreiswahlbüro,Detail
+HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Gewerbeangelegenheiten,09c,1.0,,0.0,01.10.2026,30.06.2027,Absicherung Krankheitsvertretung,Detail
+HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Hausmeister/ -in,5,1.0,,1.0,01.10.2026,30.06.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,278,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Technische/ -r Mitarbeiter/ -in,05,1.0,,1.0,01.10.2026,30.06.2030,Erprobung Baubrigade Schloss Merseburg,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Technische/ -r Mitarbeiter/ -in,05,1.0,,1.0,01.10.2026,30.06.2030,Erprobung Baubrigade Schloss Merseburg,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Technische/ -r Mitarbeiter/ -in,05,1.0,,1.0,01.10.2026,30.06.2030,Erprobung Baubrigade Schloss Merseburg,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Straßenverwaltung,09a,1.0,,0.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Bürgerservice,06,1.0,,0.0,01.10.2026,31.12.2027,Erprobung/ Absicherung Bürgeranfragen,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Archiv/ Kurierdienste,04,1.0,,1.0,01.10.2026,31.12.2027,Zusätzlicher Bedarf erhöhtes Arbeitsaufkommen (Zentrales Arbeitsaufkommen (Zentrales Scannen etc.),Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Archiv/ Kurierdienste,05,1.0,,1.0,01.10.2026,31.08.2027,Zusätzlicher Bedarf erhöhtes Arbeitsaufkommen (Zentrales Arbeitsaufkommen (Zentrales Scannen etc.),Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Archiv/ Kurierdienste,05,1.0,,0.385,01.10.2026,31.12.2027,Zusätzlicher Bedarf erhöhtes Arbeitsaufkommen (Zentrales Arbeitsaufkommen (Zentrales Scannen etc.),Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Projektassistenz,09a,1.0,,1.0,01.10.2026,30.06.2028,Mehraufwand Stärkung IT- Sicherheit und Datenschutz,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Projektassistenz,09a,1.0,,0.0,01.10.2026,30.06.2028,Mehraufwand Stärkung IT- Sicherheit und Datenschutz,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Projektassistenz,09a,1.0,,1.0,01.10.2026,30.09.2028,Mehraufwand Stärkung IT- Sicherheit und Datenschutz,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Bildungsmanager/in,09c,0.769,,0.0,01.10.2026,30.06.2027,Absicherung Wegfall Honorarkräfte,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Bildungsmanager/in,09c,0.769,,0.0,01.10.2026,30.06.2027,Absicherung Wegfall Honorarkräfte,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Musikschullehrer/ in,09c,15.5,,13.365,01.10.2026,31.12.2027,"Übernahme Honorarkräfte, vorbehaltlich vorbehaltlich Kreistagsbeschluss",Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,IT- und Medienkoordinator/-in,10,1.0,,0.0,01.10.2026,30.07.2027,Umsetzung von Medienbildungsprojekten; Medienbildungsprojekten; Evaluation in 2026,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Dokumentationsassistenz,05,1.0,,1.0,01.10.2026,31.12.2027,Modellversuch zur Umsetzung Betreuungsorganisations- Betreuungsorganisations- gesetz ab 2023,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Büroassistenz Betreuungsbehörde,05,1.0,,1.0,01.10.2026,31.12.2027,Personalbemessung im Rahmen der Org-,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Sozialarbeiter/ -in Fachdienst,S12,1.0,,1.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Sozialarbeiter/ -in Fachdienst,S12,1.0,,0.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Sozialarbeiter/ -in Fachdienst,S12,1.0,,0.0,01.10.2026,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Wohngeld/ BuT,09a,1.0,,1.0,01.10.2026,31.10.2027,Rahmen der Org- Untersuchung Sozialamt | TZ,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Grundsicherung/ HLU,09a,1.0,,0.0,01.10.2026,31.01.2028,Rahmen der Org- Untersuchung Sozialamt | TZ,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Beistand,09c,1.0,,0.0,01.10.2026,30.04.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,"Mitarbeiter/ -in ""Demokratie leben""",6,0.5,,0.5,01.10.2026,31.12.2027,"Betreuung der Projekte ""Demokratie leben""",Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Asyl,09a,1.0,,1.0,01.10.2026,31.12.2027,Mehrbedarf | Finanzierung aus Sonderzahlung,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Leistungsgewährung,09a,1.0,,0.0,01.10.2026,31.12.2027,Mehrbedarf | Finanzierung aus Sonderzahlung,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Ausländerangelegenheiten/ Ukraine,06,1.0,,1.0,01.10.2026,31.03.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Büroassistenz,05,1.0,,1.0,01.10.2026,30.06.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Fahrerlaubniswesen,06,1.0,,0.897,01.10.2026,31.10.2027,zusätzlicher Mehrbedarf zusätzlicher Mehrbedarf,Detail
+HH2027_T1,279,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Rettungsdienst,09c,1.0,,1.0,01.10.2026,31.12.2028,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,280,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Tierarzt/-ärztin,14,1.0,,0.0,01.10.2026,30.06.2028,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,280,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Städtebau,11,1.0,,1.0,01.10.2026,31.12.2028,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
+HH2027_T1,280,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Summe,,53.039,,36.647,01.10.2026,,,Summe

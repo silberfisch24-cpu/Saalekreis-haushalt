@@ -20,7 +20,7 @@ zusätzlich `dokument_id` und `seite` in ihrer Zeile.
 | Übersicht Verbindlichkeiten | wert | HH2027_T1 | 768 | 25 |
 | Übersicht Rücklagen | wert | HH2027_T1 | 769 | 12 |
 | Zuwendungen an Fraktionen | wert | HH2027_T1 | 770 | 15 |
-| Anl. 2 BV – Entwurfswerte geänderter Positionen | wert | HH2027_ANL2 | 1 | 69 |
+| Anl. 2 BV – Entwurfswerte geänderter Positionen | wert | HH2027_ANL2 | 1 | 53 |
 | Anl. 2 BV – Änderungen zum Entwurf | planaenderung | HH2027_ANL2 | 1 | 84 |
 | Stellenplan – Kernverwaltung | stelle | HH2027_T1 | 126–135 | 1.368 |
 | Stellenplan – Sondervermögen | stelle | HH2027_T1 | 136–137 | 24 |

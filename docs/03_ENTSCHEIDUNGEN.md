@@ -3,6 +3,47 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-019 · 03.12.2026 · Mehrjährige Darstellung, Jugendhilfe-Reihen und Verteilung auf Gemeinden (Vorgaben Christian, Projektchat)
+> Nachgetragen durch Thread P (Gesamtreview, Auftrag Koordinator); dokumentiert nur, entscheidet nichts neu.
+- **Jugendhilfe (12:27):** je Hilfeart Tabelle und Grafik mit Fallzahlen und Kosten je Fall; Vorjahre werden ergänzt (umgesetzt T3, PR #51/#53).
+- **Mehrere Haushaltsjahre (12:29):** Leistungen und Zuschüsse an die Kommunen nicht nur für ein HH-Jahr darstellen, sondern je Jahr
+  und kumuliert mit Ausreißern (umgesetzt T5, PR #52; Vorjahre nach Freigabe E-007).
+- **Linie 5 und versteckte Begünstigung (12:37):** Linie 5 anteilig auf die Streckengemeinden verteilen; Posten suchen, die einer Kommune
+  „versteckt“ zugutekommen. Umsetzung T5 (PR #55): Kategorie „mittelbar zugeordnet“, nie mit direkten Zahlungen summiert; Linie 5 nach
+  30 Haltestellen, weil Streckenkilometer je Gemeinde nicht belegbar waren.
+- **Ortsangabe „Zachswitzsch“** (K 2127, S. 110) wird auf Weisung Christians als Zaschwitz (Wettin-Löbejün) geführt (T2).
+
+## E-018 · 03.12.2026 · Darstellung im Haushaltsatlas (Vorgaben Christian, Projektchat)
+> Nachgetragen durch Thread P; dokumentiert nur.
+- **Verlaufskurven (08:46):** farblich erkennbar, ob aktueller Wert und Trend für den Kreishaushalt günstig oder ungünstig sind.
+- **Aufgeklappte Zusatzinfos (11:19, „Durchgehend anwenden!“ 11:20):** über die volle Tabellenbreite, gut lesbar für Mandatsträger;
+  Beträge in TEUR, Kontonamen ausgeschrieben (Zusage Koordinator 11:20).
+- **Aktive Auswahl (12:35):** ein ausgewählter Bereich muss sichtbar sein.
+- „Auf einen Blick“ auf jeder Ebene einschließlich der Querbudgets 99-1 bis 99-9; Datenversion unten auf jeder Seite.
+
+## E-017 · 03.12.2026 · Stil und Textmuster aller Analysen (Vorgaben Christian, Projektchat)
+> Nachgetragen durch Thread P; dokumentiert nur.
+- **KISS (10:36):** korrekt, aussagekräftig, verständlich, prägnant; Kernaussage oben.
+- **Analysetext statt „Datentext“ (10:49, 10:52):** je Einheit Kernaussage, Treiber, Gegenbewegung, Auffälligkeit; Zahlen in ganzen Sätzen,
+  keine Zahlenketten mit Pfeilen. Mustervorlage: `analysen/gesamtbericht/MUSTERVORLAGE_ANALYSETEXT.md` (T8).
+- **Faktencheck (10:53):** eigener Abschnitt; Aussage der Verwaltung mit Seite, Planzahlen, Bewertung bestätigt / teilweise /
+  widersprüchlich / nicht belegt.
+- **Geltung (11:00):** besonders für Stellenplan, Jugendhilfe, freiwillige Leistungen, Amt für Kultur und Sport und die Verteilung
+  nicht pflichtiger Leistungen auf die Kommunen (mehrjährig). **Burg Querfurt / Kultur (11:01):** auch Mittel unter anderen
+  Benennungen und Projekten suchen (Bauunterhalt, Immobilienmanagement, Förderung), mit Seitenangabe.
+
+## E-016 · 03.12.2026 · Schema 0.2: mehrjahresfähige Werte (umgesetzt T2, gemergt durch den Koordinator)
+> Nachgetragen durch Thread P; `02_DATENMODELL.md` verlangt für Schemaänderungen einen Eintrag hier.
+Jeder Wert trägt `planjahr` (HH-Jahr des Plans) und `planstand` (Vorlage/Beschluss/Nachtrag/Jahresabschluss, E-013); die
+Vergleichsspalten eines Plans werden mit Bezugsjahr `jahr` und `art` (Ergebnis, Ansatz, Finanzplanung …) gespeichert. Ämter sind
+Berechtigungsbudgets mit Produktzuordnung (S. 15); Gemeinde/Ort nach E-010 in `gemeinde`, `ortsteil`, `ort_zuordnung`.
+Vorjahre kommen als weitere Planstände ohne Umbau hinzu. Technische Wahrheit: `db/schema.sql`.
+
+## E-015 · 03.12.2026 · Freigabe von Pull Requests (Klarstellung Christian, 08:58)
+> Nachgetragen durch Thread P; steht inhaltlich bereits in `docs/threads/00_THREAD_PROTOKOLL.md`.
+Der Koordinator (Master) darf PRs freigeben und mergen. Einzige Ausnahme: Fragen, Entscheidungskarten und PRs aus dem
+Konzept-Thread K gibt nur Christian frei. Daten und Analysezahlen prüft vor dem Merge der unabhängige Prüf-Thread P.
+
 ## E-014 · 03.12.2026 · Rechtliches Hintergrundwissen als Arbeitsgrundlage (Vorgabe Christian, Konzept-Thread K)
 **Vorgabe (Christian):** Neben dem Zahlenwerk müssen die rechtlichen Hintergründe bekannt sein, sowohl zur Haushaltsführung der
 Kommunen in Sachsen-Anhalt als auch zu den relevanten Aufgaben eines Landkreises in Sachsen-Anhalt. Das ist Hintergrundwissen für

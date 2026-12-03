@@ -1,4 +1,4 @@
-T9 Prüfungen – DB SHA-256 4d4a9c3e8e608919778cc9f3cbf8218877de458267a6f84ac6af59acbff3abdb
+T9 Prüfungen – DB SHA-256 3b12841cb4beceb9bddc1079f861448bf0aa71d735b98d2b073874bd944dfd7d
 OK   Textbeleg ruecklage_stand_2025 (HH2027_T1 S. 92)
 OK   Textbeleg ruecklage_zufuehrung_2025 (HH2027_T1 S. 92)
 OK   Textbeleg ruecklage_reste_2025 (HH2027_T1 S. 92)

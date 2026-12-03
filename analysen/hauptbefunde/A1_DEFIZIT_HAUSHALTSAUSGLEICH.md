@@ -1,6 +1,6 @@
 # A1 – Defizit 2027 und Haushaltsausgleich
 
-> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 4d4a9c3e8e60…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
+> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 3b12841cb4be…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); andere Dokumente mit Kennung. **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 · **[KI]** = Einschätzung der KI, keine Feststellung und keine politische Bewertung. Rechtsnormen nach `docs/06_RECHTSGRUNDLAGEN.md` (Abschnitt in Klammern).
 
@@ -39,9 +39,9 @@ Der Haushalt 2027 ist **nach Plan nicht ausgeglichen**. Dem Defizit von **35,0 M
 **Wer das Defizit trägt (2027):** Die Teilhaushalte 01–09 brauchen zusammen 236,8 Mio. EUR Zuschuss; die allgemeinen Deckungsmittel (Teilhaushalt 10: Kreisumlage, Schlüsselzuweisungen u. a.) bringen 201,8 Mio. EUR [R]. Größte Zuschussbedarfe:
 07 Jugend 74,0 Mio. EUR (S. 623), 06 Soziales 47,6 Mio. EUR (S. 536), 04 Schulen und Sport 46,8 Mio. EUR (S. 370).
 
-**Vom Überschuss 2025 zum Defizit 2027** (Jahresergebnis 28,7 → −35,0 Mio. EUR, −63,7 Mio. EUR) nach Teilhaushalten [R]:
+**Vom Überschuss 2025 zum Defizit 2027** (Jahresergebnis von 28,7 auf −35,0 Mio. EUR, −63,7 Mio. EUR) nach Teilhaushalten [R]:
 
-| Teilhaushalt, Mio. EUR (Ergebnis Z. 25) | Ist 2025 | 2027 | Δ 2025→2027 | 2030 | Δ 2027→2030 | Beleg |
+| Teilhaushalt, Mio. EUR (Ergebnis Z. 25) | Ist 2025 | 2027 | Δ 2025 zu 2027 | 2030 | Δ 2027 zu 2030 | Beleg |
 |---|---:|---:|---:|---:|---:|---|
 | 10 Zentrale Finanzleistungen | 233,4 | 201,8 | −31,6 | 201,8 | +0,1 | S. 762 |
 | 07 Jugend | −62,2 | −74,0 | −11,8 | −85,0 | −11,0 | S. 623 |
@@ -60,7 +60,7 @@ Der Haushalt 2027 ist **nach Plan nicht ausgeglichen**. Dem Defizit von **35,0 M
 - **Rund die Hälfte (−31,6 Mio. EUR) entsteht bei den allgemeinen Deckungsmitteln** (Teilhaushalt 10): Die Kreisumlage fällt von 177,1 auf 123,7 Mio. EUR (−53,4), die Schlüsselzuweisungen des Landes steigen von 0,0 auf 21,0 Mio. EUR (+21,0) (S. 765) [R]. Die Verwaltung führt die Schwankung auf die Steuerentwicklung der Stadt Leuna zurück (HH2027_ANL3 S. 4; Vertiefung T7).
 - **Die andere Hälfte (−32,1 Mio. EUR) ist höherer Zuschussbedarf der Fachbereiche** [R], vor allem Jugend, Interner Service (dort u. a. IT und Personalmanagement), Schulen und Soziales.
 
-**Nach 2027 wächst das Defizit weiter** auf −48,0 Mio. EUR (2030). Die Aufwendungen steigen 2027→2030 um +24,3, die Erträge um +11,4 Mio. EUR (S. 120). Größte Treiber nach Planzeilen [R]: Transferaufwendungen −14,4, Abschreibungen −6,0 (Folge der Investitionen, A2), Personal −5,3 Mio. EUR Ergebniswirkung; nach Teilhaushalten vor allem Jugend (−11,0 Mio. EUR).
+**Nach 2027 wächst das Defizit weiter** auf −48,0 Mio. EUR (2030). Die Aufwendungen steigen von 2027 bis 2030 um +24,3, die Erträge um +11,4 Mio. EUR (S. 120). Größte Treiber nach Planzeilen [R]: Transferaufwendungen −14,4, Abschreibungen −6,0 (Folge der Investitionen, A2), Personal −5,3 Mio. EUR Ergebniswirkung; nach Teilhaushalten vor allem Jugend (−11,0 Mio. EUR).
 
 ## 3 Rechtsrahmen (kurz)
 
@@ -78,6 +78,28 @@ Rechengrößen zur Einordnung, keine Empfehlung:
 - **Kreisumlage:** Ein Hebesatzpunkt auf alle Umlagegrundlagen 2027 (287,3 Mio. EUR, HH2027_ANL3 S. 3) entspricht rund 2,9 Mio. EUR [R]; die Lücke 2027 entspräche etwa 5,3 Punkten [R]. Rückwirkungen über den Finanzausgleich sind dabei nicht berücksichtigt (dazu T7). Die Hebesätze sind seit 2011 unverändert (HH2027_ANL3 S. 2); eine Erhöhung ist nur zulässig, wenn die anderen Möglichkeiten zum Ausgleich angemessen ausgeschöpft sind (§ 99 Abs. 3 KVG LSA, 06 A.2).
 - **Freiwillige Leistungen:** Die 15 als freiwillig eingestuften Produkte brauchen 2027 zusammen 10,1 Mio. EUR Zuschuss [E, R]. Alle 79 Produkte mit gestaltbarem Anteil (freiwillig oder Umfang gestaltbar) zusammen 119,3 Mio. EUR [E, R] – das ist der Zuschuss dieser Produkte, nicht der einsparbare Betrag (Vertiefung T5).
 - **Eigenkapital:** 168,5 Mio. EUR Ende 2025 (S. 22). Mit den geplanten Jahresergebnissen fortgeschrieben [R]: 2027 95,4, 2028 54,9, 2029 10,2, 2030 **−37,8 Mio. EUR**. Die Fehlbeträge 2026–2030 (206,3 Mio. EUR) übersteigen das Eigenkapital. Das ist eine einfache Fortschreibung ohne andere Eigenkapitalbewegungen; eine Bilanzplanung enthält der Plan nicht. Überschuldung ist unzulässig (§ 98 Abs. 5 KVG LSA, 06 A.1).
+
+## Faktencheck
+
+Aussagen der Verwaltung, wörtlich und gegen den Seitentext geprüft, neben den Planzahlen.
+
+**FC-1** · S. 92 · **nicht belegt**
+
+- *Aussage der Verwaltung:* „Durch Konsolidierungsmaßnahmen, einer sparsamen Bewirtschaftung der Haushaltsmittel und der noch vorhandenen ordentlichen Rücklage ist es das Ziel, den Haushalt 2027 im Jahresergebnis auszugleichen.“ (S. 92).
+- *Zahlen:* Defizit 2027 35.019,9 TEUR (S. 120), Rücklage voraussichtlich 19.666,1 TEUR zum 31.12.2026 (S. 92), ungedeckt 15.353,8 TEUR [R]. Beträge für Konsolidierungsmaßnahmen nennt der Plan nicht.
+- *Bewertung:* **nicht belegt**. Das Ziel ist genannt, aber nicht mit Maßnahmen und Beträgen hinterlegt.
+
+**FC-2** · S. 92 · **teilweise**
+
+- *Aussage der Verwaltung:* „durch eine voraussichtliche Ergebnisverbesserung von ca. 10,0 Mio. EUR tatsächlich ca. 30,0 Mio. EUR bestandsmäßig für den Haushaltsausgleich 2027 zur Verfügung stehen könnten“ (S. 92).
+- *Zahlen:* Rücklage 19.666,1 TEUR plus erhoffte Verbesserung ca. 10.000,0 TEUR ergibt rund 30 Mio. EUR [R]; gegenüber dem Defizit von 35.019,9 TEUR fehlen dann noch rund 5.019,9 TEUR [R].
+- *Bewertung:* **teilweise**. Die Rechnung stimmt, die Verbesserung 2026 ist aber eine Erwartung, und auch mit ihr bleibt eine Lücke.
+
+**FC-3** · S. 94 · **bestätigt**
+
+- *Aussage der Verwaltung:* „Gemäß vorliegender mittelfristiger Finanzplanung ist der Haushaltsausgleich (mit Inanspruchnahme Rücklage) ab dem HHJ 2028 nicht mehr gegeben.“ (S. 94).
+- *Zahlen:* Fehlbeträge 2028–2030 zusammen 133.172,6 TEUR (S. 120) [R]; nach Plan ist die Rücklage mit dem Ausgleich 2027 aufgebraucht.
+- *Bewertung:* **bestätigt**. Für 2028 ff. deckt keine Rücklage die Fehlbeträge; für 2027 siehe FC-2.
 
 ## 5 Einschätzung [KI]
 

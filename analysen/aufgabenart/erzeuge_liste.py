@@ -38,6 +38,21 @@ TRANSFER_UNTER = {'531': 'Zuschüsse lfd. Zwecke', '532': 'Schuldendiensthilfen'
                   '539': 'Sonstige Transfers'}
 
 
+def kennzeichnung(spielraum, querschnitt):
+    """E-012: Kennzeichnung und Block je Position."""
+    if spielraum == 'freiwillig':
+        return 'freiwillig', 'A Fachaufgaben'
+    if spielraum in ('gestaltbarer_Umfang', 'Standard_ueber_Minimum'):
+        txt = 'Pflicht im Ob, Umfang gestaltbar' if spielraum == 'gestaltbarer_Umfang' else 'Standard über Minimum'
+        return (txt + ' (interner Dienst)', 'B Interne Querschnittsdienste') if querschnitt == '1' \
+            else (txt, 'A Fachaufgaben')
+    if spielraum == 'kein':
+        return 'Pflicht, kein Spielraum', 'C Pflicht ohne Spielraum'
+    if spielraum == 'Deckungsmittel':
+        return 'Deckungsmittel (keine Aufgabe)', 'D Deckungsmittel'
+    return 'ungeklärt', 'E ungeklärt'
+
+
 def kontenart(zeile_nr, sachkonto):
     if zeile_nr is not None and zeile_nr <= 8:
         return 'Ertrag', ''
@@ -132,7 +147,9 @@ def main():
             'aemter': ' | '.join(aemter.get(p, [])),
             'produktbereich': p[:2], 'produkt_nr': p, 'produkt_bez': pr.get('bezeichnung', ''),
             'kategorie': e['kategorie'], 'spielraum': e['spielraum'], 'querschnitt': e['querschnitt'],
-            'gelistet': 'ja' if e['spielraum'] in GELISTET else 'nein',
+            'in_summe_gestaltbar': 'ja' if e['spielraum'] in GELISTET else 'nein',
+            'kennzeichnung': kennzeichnung(e['spielraum'], e['querschnitt'])[0],
+            'block': kennzeichnung(e['spielraum'], e['querschnitt'])[1],
             'rechtsgrundlage': e['rechtsgrundlage'], 'sicherheit': e['sicherheit'],
             'gemeinde': o.get('gemeinde') or ('kreisweit/offen'), 'ort_beleg': o.get('beleg', ''),
         }
@@ -193,7 +210,7 @@ def main():
         if (r['bezeichnung'] or '').startswith('Schulen/'):
             p, herkunft = '', 'Schulen (mehrere Produkte)'
         d = basis(p) if p else {'produkt_nr': '', 'produkt_bez': 'Schulen (mehrere Produkte)', 'kategorie': '',
-                                'spielraum': '', 'gelistet': '', 'gemeinde': 'kreisweit/offen'}
+                                'spielraum': '', 'in_summe_gestaltbar': '', 'kennzeichnung': '', 'block': '', 'gemeinde': 'kreisweit/offen'}
         d.update({'quelle': 'Anl. 1 Zuschüsse für freiwillige Aufgaben', 'zeile_id': r['zeile_id'],
                   'massnahme_nr': r['massnahme_nr'] or '', 'bezeichnung': r['bezeichnung'],
                   'bemerkung': r['bemerkung'] or '', 'produkt_herkunft': herkunft,
@@ -202,7 +219,7 @@ def main():
                   'teil_spielraum': 'freiwillig',
                   'teil_begruendung': 'Verwaltung weist die Position in Anl. 1 als Zuschuss für freiwillige Aufgaben aus'})
         # Zählweise: in gelisteten Produkten bereits in der Kontenliste enthalten
-        d['in_kontensumme_gelistet'] = 'ja' if d.get('gelistet') == 'ja' else 'nein'
+        d['in_kontensumme_gelistet'] = 'ja' if d.get('in_summe_gestaltbar') == 'ja' else 'nein'
         relevanz(d, 'ansatz_2026', 'ansatz_2027', a.schwelle_abs, a.schwelle_proz, a.schwelle_allein)
         teil.append(d)
     summe_teil = sum(t['ansatz_2027'] or 0 for t in teil)
@@ -268,7 +285,7 @@ def main():
 
     # --- Ausgabe ------------------------------------------------------------------------------
     B = ['teilhaushalt', 'teilhaushalt_bez', 'aemter', 'produktbereich', 'produkt_nr', 'produkt_bez',
-         'kategorie', 'spielraum', 'gelistet', 'querschnitt', 'sicherheit', 'gemeinde']
+         'block', 'kennzeichnung', 'kategorie', 'spielraum', 'in_summe_gestaltbar', 'querschnitt', 'sicherheit', 'gemeinde']
     schreibe_csv(os.path.join(a.out, 'konten_2027.csv'),
                  B + ['sachkonto', 'konto_bez', 'zeile_nr', 'kontenart', 'transferart', 'richtung'] + SP_NAMEN +
                  ['aenderung_2026_2027', 'aenderung_proz', 'relevant_E011'] + ['dokument_id', 'seite', 'rechtsgrundlage', 'pruefhinweis'], konto_zeilen)
@@ -294,7 +311,7 @@ def main():
                    'quelle': f"Einstufung T5; Verwaltungsangabe {pr['dokument_id']} S. {pr['seite_von']}",
                    'spielraum': e['spielraum'], 'querschnitt': e['querschnitt'], 'sicherheit': e['sicherheit']})
     for t in teil:
-        if t['gelistet'] == 'nein' and t['massnahme_nr']:
+        if t['in_summe_gestaltbar'] == 'nein' and t['massnahme_nr']:
             au.append({'ebene': 'massnahme', 'schluessel': f"{t['produkt_nr']}.{t['massnahme_nr']}",
                        'gueltig_ab': PLANJAHR, 'kategorie': 'freiwillig', 'rechtsgrundlage': 'keine Rechtspflicht erkennbar',
                        'begruendung': t['teil_begruendung'] + f" ({t['bezeichnung']})",
@@ -315,15 +332,24 @@ def main():
     else:
         L += ['**Prüfungen:** Konten-Aufwand und -Ertrag stimmen mit den Produktsummen überein; Anl. 1 Teilpositionen '
               'stimmen mit der Gesamtzeile überein; alle Produkte eingestuft.', '']
-    L += ['## Zuschussbedarf 2027 nach Spielraum (Produktebene, Ergebnis nach ILV)', '',
-          '| Spielraum | Produkte | Aufwendungen | Erträge | Zuschussbedarf |', '|---|---:|---:|---:|---:|']
-    for sp in ['freiwillig', 'gestaltbarer_Umfang', 'Standard_ueber_Minimum', 'kein', 'Deckungsmittel']:
-        zz = [z for z in prod_zeilen if z['spielraum'] == sp]
-        L.append(f"| {sp} | {len(zz)} | {eur(summe(zz, 'aufwendungen_2027', lambda z: 1))} | "
-                 f"{eur(summe(zz, 'ertraege_2027', lambda z: 1))} | {eur(summe(zz, 'zuschussbedarf_ansatz_2027', lambda z: 1))} |")
-    qz = [z for z in prod_zeilen if z['spielraum'] == 'gestaltbarer_Umfang' and z['querschnitt'] == '1']
-    L += ['', f"davon interne Querschnittsprodukte (gestaltbarer Umfang): {len(qz)} Produkte, Zuschussbedarf "
-              f"{eur(summe(qz, 'zuschussbedarf_ansatz_2027', lambda z: 1))} EUR.", '']
+    L += ['## Zuschussbedarf 2027 nach Block (Produktebene, Ergebnis nach ILV; E-012)', '',
+          '| Block | Kennzeichnung | Produkte | Aufwendungen | Erträge | Zuschussbedarf | in Summe gestaltbar |',
+          '|---|---|---:|---:|---:|---:|---|']
+    for (bl, kz) in sorted({(z['block'], z['kennzeichnung']) for z in prod_zeilen}):
+        zz = [z for z in prod_zeilen if z['block'] == bl and z['kennzeichnung'] == kz]
+        L.append(f"| {bl} | {kz} | {len(zz)} | {eur(summe(zz, 'aufwendungen_2027', lambda z: 1))} | "
+                 f"{eur(summe(zz, 'ertraege_2027', lambda z: 1))} | {eur(summe(zz, 'zuschussbedarf_ansatz_2027', lambda z: 1))} | "
+                 f"{zz[0]['in_summe_gestaltbar']} |")
+    ges = [z for z in prod_zeilen if z['in_summe_gestaltbar'] == 'ja']
+    fach = [z for z in ges if z['block'] == 'A Fachaufgaben']
+    L += ['', f"**Summe gestaltbar (Zuschussbedarf):** {eur(summe(ges, 'zuschussbedarf_ansatz_2027', lambda z: 1))} EUR, "
+              f"davon Fachaufgaben {eur(summe(fach, 'zuschussbedarf_ansatz_2027', lambda z: 1))} EUR und interne "
+              f"Querschnittsdienste {eur(summe(ges, 'zuschussbedarf_ansatz_2027', lambda z: z['block'].startswith('B')))} EUR. "
+              'Pflicht ohne Spielraum und Deckungsmittel sind aufgeführt, aber nicht eingerechnet.', '']
+    sch = [z for z in fach if z['produkt_nr'][:2] in ('21', '22', '23', '24') or z['produkt_nr'][:3] in ('424', '367')]
+    L += [f"darin Schulträgerschaft (Schulen, Schulsporthallen, Schülerwohnheime, Schülerbeförderung, zentrale Schulleistungen): "
+          f"{len(sch)} Produkte, Zuschussbedarf {eur(summe(sch, 'zuschussbedarf_ansatz_2027', lambda z: 1))} EUR "
+          '(Kennzeichnung „Pflicht im Ob, Umfang gestaltbar“).', '']
     t_extra = [t for t in teil if t['in_kontensumme_gelistet'] == 'nein' and t.get('produkt_nr')]
     L += [f"Zusätzlich gelistet: {len(t_extra)} freiwillige Teilpositionen laut Anl. 1 in Produkten ohne Spielraum, "
           f"Ansatz 2027 zusammen {eur(summe(t_extra, 'ansatz_2027', lambda z: 1))} EUR.", '']
@@ -344,7 +370,7 @@ def main():
     ph = [z for z in konto_zeilen if z['pruefhinweis']]
     L += [f"Prüfhinweise (Zuschüsse an Dritte in Produkten ohne Spielraum, nicht in den Summen): {len(ph)} Konten, "
           f"Ansatz 2027 zusammen {eur(summe(ph, 'ansatz_2027', lambda z: 1))} EUR.", '']
-    inv_g = [z for z in inv_zeilen if z['gelistet'] == 'ja']
+    inv_g = [z for z in inv_zeilen if z['in_summe_gestaltbar'] == 'ja']
     L += [f"Investitionen (Anl. 3, nur Maßnahmen mit Produktbezug): {len(inv_zeilen)} Maßnahmen; in gelisteten Produkten "
           f"{len(inv_g)} mit Auszahlungen {eur(summe(inv_g, 'auszahlungen_2027', lambda z: 1))} und Eigenanteil "
           f"{eur(summe(inv_g, 'eigenanteil_2027', lambda z: 1))} EUR. Abgleich Anl. 3 ↔ Finanzplan offen (siehe METHODIK).", '']

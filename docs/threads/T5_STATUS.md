@@ -23,10 +23,9 @@
 - Nach Merge PR #6: Skript auf `db/haushalt.sqlite` neu laufen lassen, Zahlen übernehmen, BERICHT.md für das Briefing.
 - Fundstellen (Paragraphen) am geltenden Landesrecht feinprüfen; Antworten aus K einarbeiten.
 
-## Konzeptfragen (an K über Koordinator)
-1. Vollzugsaufwand in Pflichtaufgaben ohne Spielraum (Personal/Sach) nicht listen? (Vorschlag: nicht listen, Minimum nicht ableitbar)
-2. Interne Querschnittsdienste als „gestaltbarer Umfang“ listen, getrennt ausgewiesen? (Vorschlag: ja)
-3. Schulträgerschaft insgesamt als „gestaltbarer Umfang“ listen? (Vorschlag: ja, mit Hinweis)
+## Konzeptfragen
+- Beantwortet durch Christian (E-012, 03.12.2026) und umgesetzt: Pflicht ohne Spielraum aufgeführt, nicht in Summe;
+  Querschnittsdienste eigener Block; Schulträgerschaft gelistet als „Pflicht im Ob, Umfang gestaltbar“.
 
 ## Anfragen an andere Threads
 - **T2:** Tabelle `aufgabenart` um `spielraum`, `querschnitt`, `sicherheit` erweitern und `data/aufgabenart.csv` importieren;

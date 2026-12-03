@@ -4,17 +4,19 @@ Datenbasis: `../t2db/db/haushalt.sqlite`, Planjahr 2027, Planstand Beschlussvorl
 
 **Prüfungen:** Konten-Aufwand und -Ertrag stimmen mit den Produktsummen überein; Anl. 1 Teilpositionen stimmen mit der Gesamtzeile überein; alle Produkte eingestuft.
 
-## Zuschussbedarf 2027 nach Spielraum (Produktebene, Ergebnis nach ILV)
+## Zuschussbedarf 2027 nach Block (Produktebene, Ergebnis nach ILV; E-012)
 
-| Spielraum | Produkte | Aufwendungen | Erträge | Zuschussbedarf |
-|---|---:|---:|---:|---:|
-| freiwillig | 16 | 16.254.400 | 6.537.900 | 10.238.800 |
-| gestaltbarer_Umfang | 63 | 143.885.400 | 33.576.900 | 109.104.500 |
-| Standard_ueber_Minimum | 0 | 0 | 0 | 0 |
-| kein | 66 | 354.729.300 | 237.981.600 | 117.429.400 |
-| Deckungsmittel | 2 | 412.600 | 202.165.400 | -201.752.800 |
+| Block | Kennzeichnung | Produkte | Aufwendungen | Erträge | Zuschussbedarf | in Summe gestaltbar |
+|---|---|---:|---:|---:|---:|---|
+| A Fachaufgaben | Pflicht im Ob, Umfang gestaltbar | 49 | 108.760.400 | 32.303.700 | 76.453.000 | ja |
+| A Fachaufgaben | freiwillig | 16 | 16.254.400 | 6.537.900 | 10.238.800 | ja |
+| B Interne Querschnittsdienste | Pflicht im Ob, Umfang gestaltbar (interner Dienst) | 14 | 35.125.000 | 1.273.200 | 32.651.500 | ja |
+| C Pflicht ohne Spielraum | Pflicht, kein Spielraum | 66 | 354.729.300 | 237.981.600 | 117.429.400 | nein |
+| D Deckungsmittel | Deckungsmittel (keine Aufgabe) | 2 | 412.600 | 202.165.400 | -201.752.800 | nein |
 
-davon interne Querschnittsprodukte (gestaltbarer Umfang): 14 Produkte, Zuschussbedarf 32.651.500 EUR.
+**Summe gestaltbar (Zuschussbedarf):** 119.343.300 EUR, davon Fachaufgaben 86.691.800 EUR und interne Querschnittsdienste 32.651.500 EUR. Pflicht ohne Spielraum und Deckungsmittel sind aufgeführt, aber nicht eingerechnet.
+
+darin Schulträgerschaft (Schulen, Schulsporthallen, Schülerwohnheime, Schülerbeförderung, zentrale Schulleistungen): 36 Produkte, Zuschussbedarf 46.160.200 EUR (Kennzeichnung „Pflicht im Ob, Umfang gestaltbar“).
 
 Zusätzlich gelistet: 23 freiwillige Teilpositionen laut Anl. 1 in Produkten ohne Spielraum, Ansatz 2027 zusammen 362.250 EUR.
 

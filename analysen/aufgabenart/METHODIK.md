@@ -25,6 +25,16 @@ Pflicht im engen Sinn = das Gesetz legt **das Ob und den Umfang/Standard** fest.
 | `kein` | Ob und Umfang gesetzlich bestimmt (Rechtsanspruch, Weisungsaufgabe) | nein | `Pflicht_uebertragen`, `Pflicht_eigen_gebunden` |
 | `Deckungsmittel` | keine Aufgabe (Kreisumlage, Zuweisungen, Zinsen) | nein | – |
 
+**Darstellung nach E-012 (Entscheidung Christian, 03.12.2026):** Alle Positionen werden aufgeführt. Spalten `block` und
+`kennzeichnung`:
+
+| block | kennzeichnung | in Summe „gestaltbar“ |
+|---|---|---|
+| A Fachaufgaben | „freiwillig“ bzw. „Pflicht im Ob, Umfang gestaltbar“ (u. a. gesamte Schulträgerschaft) | ja |
+| B Interne Querschnittsdienste | „Pflicht im Ob, Umfang gestaltbar (interner Dienst)“ – eigener Block | ja, getrennt ausgewiesen |
+| C Pflicht ohne Spielraum | „Pflicht, kein Spielraum“ | **nein** |
+| D Deckungsmittel | „Deckungsmittel (keine Aufgabe)“ | nein |
+
 Zusatzmerkmale: `querschnitt` = 1 für interne Dienste (Steuerung, Personal, IT, Gebäude …), damit sie getrennt summiert
 werden können; `sicherheit` (hoch/mittel/niedrig) für die Belastbarkeit der Einstufung.
 
@@ -44,13 +54,13 @@ werden können; `sicherheit` (hoch/mittel/niedrig) für die Belastbarkeit der Ei
    dort ist zu prüfen, ob die Förderung selbst gesetzlich geschuldet ist (z. B. KiFöG-Zuweisungen an Gemeinden).
 
 **Vollständigkeit:** `konten_2027.csv` und `produkte_2027.csv` enthalten **alle** Positionen, auch Pflicht ohne
-Spielraum und Deckungsmittel – erkennbar an `gelistet = nein`. Filtert man nicht nach `gelistet`, ist der ganze
-Haushalt mit Kennzeichnung sichtbar (Vorsorge für Konzeptfrage 1).
+Spielraum und Deckungsmittel – erkennbar an `in_summe_gestaltbar = nein`. Filtert man nicht nach `gelistet`, ist der ganze
+Haushalt mit Kennzeichnung sichtbar (E-012).
 
 ## 4. Sortier- und Filterkriterien (je Zeile)
 Teilhaushalt · Amt (Berechtigungsbudget, Mehrfachzuordnung möglich) · Produktbereich · Produkt · Kontenart
 (Personal, Sachaufwand, Transfer/Zuschüsse mit Unterart, Abschreibungen, Zinsen, Interne Leistungen, Ertrag) ·
-Spielraum · Zuschussbedarf (Produkt: −Ergebnis Zeile 25) · Gemeinde.
+Block · Kennzeichnung · Spielraum · Zuschussbedarf (Produkt: −Ergebnis Zeile 25) · Gemeinde.
 
 ## 5. Relevanzschwelle (E-011)
 Spalten `aenderung_2026_2027`, `aenderung_proz`, `relevant_E011`: relevant ab **50 TEUR und zugleich 5 %** oder ab
@@ -68,7 +78,8 @@ Pro Produkt im Katalog. Wo das Produktblatt eine Auftragsgrundlage nennt, steht 
 
 ## 8. Grenzen
 - Vollzugsaufwand (Personal/Sachmittel) in Pflichtaufgaben ohne Spielraum ist organisatorisch immer etwas gestaltbar,
-  ein gesetzliches Minimum lässt sich aus dem Plan aber nicht ableiten → nicht gelistet (Konzeptfrage an K).
+  ein gesetzliches Minimum lässt sich aus dem Plan aber nicht ableiten → aufgeführt als „Pflicht, kein Spielraum“, nicht
+  in der Summe „gestaltbar“ (E-012).
 - Mischprodukte (z. B. Sporthallen Schul-/Vereinssport, Verkehrserziehung 5 %) sind im Plan nicht kontenscharf
   getrennt → ganzes Produkt nach überwiegendem Charakter, Anteil im Begründungstext.
 

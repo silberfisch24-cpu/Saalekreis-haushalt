@@ -233,11 +233,10 @@ def je_ew_text(E, EW, KU, TH, w):
           f"{eur(plan, j) if plan is not None else '–'} | {(eur(ist, j) + mark) if ist is not None and j <= 2025 else '–'} | "
           f"{eur(TH[j][0], j) if j in TH else '–'} | {eur(KU[j][0], j) if j in KU else '–'} |")
     w("")
-    w(f"¹ bereinigtes Ergebnis laut Vorbericht (Abschnitt 1). Plan = Satzung, 2025 und 2026 nach Nachtrag. Belege Einwohner: "
+    w(f"¹ bereinigtes Ergebnis laut Vorbericht (Abschnitt 1). Spalte Jahresergebnis Plan: Satzung, 2025 und 2026 nach Nachtrag. Spalten Zuschussbedarf und Kreisumlage: 2026 Ansatz der Satzung ohne Nachtrag. Belege Einwohner: "
       f"2019–2020 {q('ew26')}, 2021–2027 {q('ew27')}. Zuschussbedarf (Teilhaushalte 01–09): 2023 {TH[2023][1]}; 2024 "
       f"{TH[2024][1]}; 2025–2027 {TH[2025][1]}. Kreisumlage (Konto 418200): 2023 {KU[2023][1]}, 2024 {KU[2024][1]}, 2025–2027 "
-      f"{KU[2025][1]}. 2023 und 2024 Ist laut Ergebnisspalte des Folgeplans, 2025 vorläufig. 2026 ist der Ansatz der Satzung "
-      "ohne Nachtrag.\n")
+      f"{KU[2025][1]}. 2023 und 2024 Ist laut Ergebnisspalte des Folgeplans, 2025 vorläufig.\n")
     a, b = TH[2023][0] * 1000 / EW[2023][0], TH[2027][0] * 1000 / EW[2027][0]
     w(f"- **Zuschussbedarf:** Je Einwohner steigt er von {eur(-TH[2023][0], 2023)} EUR (Ist 2023) auf {eur(-TH[2027][0], 2027)} EUR "
       f"(Plan 2027), um {pz(b / a - 1)} [R]. Absolut sind es {pz(TH[2027][0] / TH[2023][0] - 1)}; der Unterschied kommt von der "

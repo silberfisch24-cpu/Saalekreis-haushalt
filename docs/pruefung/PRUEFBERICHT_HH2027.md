@@ -408,6 +408,47 @@ Netto 0 in allen Jahren ✓. Das Volumen 2027 von **1.395,2 TEUR** ist die Summe
 48,0 TEUR). Korrektur: entweder 1.371,2 TEUR nach S. 15 ausweisen oder ausdrücklich „alle internen Leistungskonten
 (einschl. 481101/581101, nicht in S. 15)“ schreiben.
 
+## 14. Prüfung PR #35 – T9 Hauptbefunde A1–A3 (Commits `1774bd9` bis `9da8ac3`, 03.12.2026)
+
+**Urteil: freigabefähig – ja; gemergt (36e8809).** Alle geprüften Zahlen stimmen mit dem PDF überein. Es gibt nur Empfehlungen.
+
+### 14.1 A1 Defizit und Ausgleich
+- Rücklagenrechnung S. 92 (36.485,6 + 26.950,2 − 5.657,4 − 38.112,3 = 19.666,1 TEUR), Lücke 15.353,8 bzw. 5.019,9 TEUR ✓;
+  Zitate S. 26 und S. 92 ✓; keine Deckungsreserve (S. 92) ✓.
+- Entwurf → Vorlage −30.823,2 → −35.019,9 TEUR, Kreisumlage −6.045.300 EUR (HH2027_ANL2 S. 1) ✓.
+- Teilhaushalte Ist 2025 / 2027 / 2030 und Δ (vgl. Abschnitt 12) ✓; Kreisumlage 177,1 → 123,7, SZW 0 → 21,0 (S. 765) ✓.
+- Eigenkapital 168.496.468,31 EUR Ende 2025 (S. 22) ✓; Fortschreibung 95,4 / 54,9 / 10,2 / −37,8 Mio. EUR, Fehlbeträge
+  2026–2030 206,3 Mio. EUR ✓. Erheblichkeitsgrenze 5.000.000 EUR (§ 6 Nr. 3 Satzung, S. 10) ✓.
+- Hebesatzpunkt 1 % × 287,3 Mio. EUR (HH2027_ANL3 S. 3) = 2,9 Mio. EUR, Lücke ≈ 5,3 Punkte ✓; 119,3 Mio. EUR gestaltbar ✓.
+- Vorlage S. 1: Zitat „19,6 Mio. EUR“ und „Haushaltskonsoli-dierungsmaßnahmen“ wörtlich ✓ (BEF-T9-01 bestätigt).
+
+### 14.2 A2 Liquidität
+- Finanzplan S. 121/122 alle Tabellenwerte ✓. Zerlegung 2026–2030: lfd. −178,4, Invest −52,9, Finanzierung +36,9,
+  Summe −194,3 Mio. EUR ✓; Invest 2027–2030 115,3 / 67,2 / 56,9 / 16,6 ✓; Genehmigungsgrenze ein Fünftel 93,1 / 92,5 / 92,8 /
+  94,7 und Abstand 85,3 / 52,3 / 9,6 ✓.
+- S. 768: Investitionskredite 38.878.092 EUR zu Beginn 2027, Liquiditätskredite 0 ✓; S. 94: Verschuldung 2030 69.292,6 TEUR,
+  Zitat Kassenkredite ✓; S. 35: „ca. 80 v. H. gebundene Mittel“ ✓; S. 20: 51.286,6 TEUR übertragen, Kommunalkredit 2.000,0 TEUR ✓.
+- **Empfehlung:** Der Hinweis R „Tilgung 2027 3.609,5 (S. 121) gegenüber 3.300,0 TEUR (S. 37) – noch zu klären“ lässt sich
+  auflösen: Zeile 26 enthält auch die Gewährung von Ausleihungen an die EFA mit 309.500 EUR (HH2027_ANL2 S. 1,
+  Finanzierungstätigkeit); 3.300,0 + 309,5 = 3.609,5 TEUR. Für die Prüfung nach § 98 Abs. 3 Nr. 2 ist die planmäßige Tilgung
+  3,3 Mio. EUR maßgeblich (Ergebnis unverändert: nicht erfüllt).
+
+### 14.3 A3 Ansätze gegen Ist
+- Plan/Nachtrag/Ist 2025: 17.166,7 / 11.501,8 / 28.697,1 (bereinigt 21.292,8) TEUR (S. 19, S. 120) ✓; 2026: −35.456,1 /
+  −38.112,3, Erhöhung 2.656,2 TEUR (S. 20, S. 22) ✓; neun Budgets 12,4 Mio. EUR ✓.
+- 26 Produkte −41,7 Mio. EUR, 7 Produkte +9,6 Mio. EUR, davon Spitze 2027 −8,8 Mio. EUR, Aufteilung je Teilhaushalt aus
+  `out/ansaetze_vs_ist.csv` nachgerechnet ✓; zehn größte Abstände gegen die PDF-geprüfte Produktliste (Abschnitt 12) ✓.
+- 502100 in 11141: 190.224,85 → 2.939.200 EUR (S. 315) ✓; S. 93 „ca. 2 v. H.“ ✓; S. 38 Besetzung 90,11 % ✓;
+  99-1 Aufwand 73.869,4 → 81.280,0 TEUR (+10,0 %) ✓.
+
+### 14.4 Kennzeichnung und Empfehlungen
+- Fakt / [R] / [E] / [KI] durchgängig getrennt; die KI-Abschnitte sind eigens überschrieben ✓.
+- **Empfehlung A1:** Die Kernaussage „nach Plan nicht ausgeglichen“ ist eine Rechnung [R]. Die Verwaltung schreibt auf
+  **S. 94** selbst, der Ausgleich „mit Inanspruchnahme Rücklage“ sei „ab dem HHJ 2028 nicht mehr gegeben“, sieht 2027 also
+  anders. Diese Stelle sollte neben S. 26 genannt werden.
+- **Empfehlung:** Die Einstufung von Thread R zu § 98 Abs. 3 Nr. 2 und § 100 Abs. 3 (zitiert in A1 Nr. 3 und A2 Abschnitt 3)
+  steht noch nicht in `docs/06_RECHTSGRUNDLAGEN.md`. R sollte sie dort festhalten, damit der Verweis belegbar bleibt.
+
 ## Werkzeuge (Reproduktion)
 
 Aus einem Checkout von PR #6 (DB und PDFs), z. B.:

@@ -1,6 +1,6 @@
 # T1 – Status
 
-**Stand:** 02.12.2026 · Session 2 (Cloud, neue Umgebung; Uploads durch Christian)
+**Stand:** 03.12.2026 · Session 2 (Cloud; Uploads durch Christian)
 
 ## Erledigt
 - Google Drive nach Haushaltsdokumenten durchsucht; alle Dateien ≤ 10 MB für HH 2024–2026 und NT 2025 übernommen (11 PDFs).
@@ -37,6 +37,15 @@
   `raw/pdf/2027_Beschluss_Anl2_Aenderungen-zum-Entwurf.pdf`; Teil II WP als Textfassung → `raw/text/2027_BV062_HH-Plan_Teil-II-WP_Textfassung.txt`.
   Teil II: keine Seitenzahlen im Text, Vollständigkeit nur über Inhalt geprüft (alle 10 Beteiligungen vorhanden, letzte = MITZ GmbH);
   Umlaute fehlerhaft kodiert (ü→¸, ä→‰, ö→ˆ, ß→fl), bei Auswertung beachten.
+- 03.12.2026, PDF-Prüfung aller Dateien in `raw/pdf` (main + PR #2): alle echte, vollständige PDFs (Kopf/Ende, Seitenzahl,
+  Bytes, SHA-256 = Manifest). Ohne Textebene (nur Bild, OCR nötig): 2024 Teil II WP Teil 2 (S. 52–71), 2025 Teil II WP Teil 3
+  (23 von 25 S.), 2025 Teil II WP Teil 4 (ca. 25 S., v. a. 37–56), 2026 Teil II WP (ca. 8 S. zwischen 184 und 219).
+- Upload 7 (03.12.2026, Christian per GitHub-Web, Branch `Upload_2027_1`, in PR #2 gemergt): **HH 2027 komplett als PDF**.
+  Dateien aus Repo-Root und `raw/pdf` nach `raw/pdf` verschoben und nach Schema `2027_Beschluss_…` umbenannt; Vorlage und Anl 2
+  waren bytegleich mit vorhandenen Dateien → Dubletten entfernt. Neu: Teil I (770 S.), Teil II WP (285 S.), Anl 3 (21 S.),
+  Anh 1 (7 S.), Anh 2 (1 S.), Anh 3 Teil 1 (43 S.) und Teil 2 (35 S.). Seitenzahlen = Ratsinfo-Angaben.
+  ⚠️ Anh 3 Teil 1 und 2 sind reine Scans ohne Textebene (OCR nötig). Teil I/II: nur Leer- bzw. einzelne Bildseiten.
+  Textfassungen 2027 in `raw/text/` bleiben als Hilfsfassung, Primärquelle ist jetzt das PDF.
 
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,
@@ -46,12 +55,13 @@
 ## Nicht beschafft (offen)
 | Priorität | Dokument | Grund |
 |---|---|---|
-| 1 | BV 062/2026 HH 2027: Anl 3 + Anh 1–3; Teil I und Teil II als PDF (Textfassungen liegen vor) | Teil I liegt als Textfassung vor; Rest nicht in Drive, Ratsinfo aus der Cloud nicht erreichbar (TLS-Abbruch) → Upload durch Christian |
+| – | ~~BV 062/2026 HH 2027~~ | ✅ seit 03.12.2026 vollständig als PDF (Anh 3 nur Scan) |
 | 2 | Entwurf HH 2027 | nicht in Drive; Ratsinfo nötig |
 | 3 | 1. NT 2026 – BV 973/2026 Vorlage (Beschlussvorlage selbst) | Lesefassung liegt als PDF vor; Vorlage nicht in Drive |
 | 4 | HH 2026 Teil I (BV 871/2025) als PDF | vollständige Textfassung liegt vor; PDF für Zahlenprüfung offen |
 | 5 | BV 833/2025 Vorlage (68910) | nicht in Drive |
 | 6 | HH 2025 Teil I beschlossene Fassung (14,3 MB; Entwurf liegt als Text vor), HH 2024 vollständiger Plan (nur Kurzfassung 11,4 MB in Drive) | > Limit bzw. nicht vorhanden |
+| 6a | Teil II WP 2025 Teil 1–2, Teil II WP 2024 Teil 1 und 3, HH 2026 Anl 3 Anh 3, HH 2024 Kurzfassung als PDF | nur Drive bzw. nur Textfassung |
 | 7 | Jahresabschlüsse 2023–2025 Landkreis | nicht in Drive |
 | 8 | Beteiligungsbericht 2025, Wirtschaftsplan 2027 EfA | optional, nicht gesucht |
 

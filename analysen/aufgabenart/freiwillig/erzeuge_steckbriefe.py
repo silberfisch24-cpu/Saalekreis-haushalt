@@ -38,6 +38,32 @@ def proz(a, b):
     return f"{(b - a) / abs(a) * 100:+.1f} %" if a else ('neu' if b else '–')
 
 
+def betrag(x):
+    """Zahlenformat nach Mustervorlage T8: ab 1 Mio. „6,9 Mio. EUR“, darunter ganze TEUR, unter 1 TEUR in EUR."""
+    if x is None:
+        return '–'
+    a = abs(x)
+    if a >= 995000:
+        return f"{x / 1e6:.1f}".replace('.', ',') + ' Mio. EUR'
+    if a >= 1000:
+        return f"{x / 1000:,.0f}".replace(',', '.') + ' TEUR'
+    return f"{x:,.0f}".replace(',', '.') + ' EUR'
+
+
+def diff_text(a, b):
+    """„(+318 TEUR, +38 %)“"""
+    d = (b or 0) - (a or 0)
+    vz = '+' if d > 0 else '−' if d < 0 else '±'
+    t = f"{vz}{betrag(abs(d))}"
+    if a:
+        t += f", {vz}{abs(d / abs(a) * 100):.0f} %"
+    return f"({t})"
+
+
+def satz_konto(sk, e):
+    return f"{e['pos'].strip()} (Konto {sk}, S. {e['s']})"
+
+
 def relevant(a, b, sabs=50000, sp=5.0, sall=250000):
     d = (b or 0) - (a or 0)
     p = abs(d / a * 100) if a else 100.0
@@ -109,11 +135,18 @@ def main():
     def investitionen(p):
         inv = defaultdict(lambda: defaultdict(float))
         txt, seiten = {}, defaultdict(set)
+        # Zeilen ohne Produktnummer (z. B. Fördermittel zu Anl.-4-Maßnahmen) über die Maßnahmennummer zuordnen
         for r in c.execute("SELECT massnahme_nr, sachkonto, jahr, betrag_eur, seite, position FROM wert WHERE planjahr=? "
-                           "AND planstand=? AND plan='Investition' AND ebene='massnahme' AND produkt_nr=?", (PJ, PS, p)):
+                           "AND planstand=? AND plan='Investition' AND ebene='massnahme' AND (produkt_nr=? OR "
+                           "(produkt_nr IS NULL AND massnahme_nr IN (SELECT massnahme_nr FROM wert WHERE planjahr=? AND "
+                           "planstand=? AND plan='Investition' AND produkt_nr=? AND massnahme_nr IS NOT NULL)))",
+                           (PJ, PS, p, PJ, PS, p)):
             m = r['massnahme_nr'] or '(ohne)'
-            vz = -1 if (r['sachkonto'] or '').startswith('2') else 1
-            inv[m][r['jahr']] += vz * r['betrag_eur']
+            # Einzahlung: Zuweisungen/Zuschüsse für Investitionen (Sonderposten 23x); 231… sind dagegen
+            # geleistete Investitionszuweisungen des Landkreises (z. B. Eigenanteil an die Stadt Querfurt) = Auszahlung
+            sk = r['sachkonto'] or ''
+            vz = -1 if (sk.startswith('2') and not sk.startswith('231')) else 1
+            inv[m][r['jahr']] += vz * abs(r['betrag_eur'])
             txt.setdefault(m, r['position'])
             seiten[m].add(r['seite'])
         ve = {r['massnahme_nr']: (r['b'], r['s']) for r in c.execute(
@@ -144,6 +177,58 @@ def main():
             "(SELECT SUM(betrag_eur) FROM wert w WHERE w.anlage_zeile_id=a.zeile_id AND w.jahr=2026) a26, "
             "(SELECT SUM(betrag_eur) FROM wert w WHERE w.anlage_zeile_id=a.zeile_id AND w.jahr=2027) a27 "
             "FROM anlage_zeile a WHERE a.anlage='Anl1_Zuschuesse' AND a.produkt_nr=? ORDER BY a.zeile_id", (p,))]
+
+    def lade(name):
+        pfad = os.path.join(HIER, name)
+        d = defaultdict(list)
+        if os.path.exists(pfad):
+            for r in csv.DictReader(open(pfad, encoding='utf-8'), delimiter='|'):
+                d[r['schluessel']].append(r)
+        return d
+    faktencheck = lade('faktencheck.csv')
+    zusatz = lade('analyse_zusatz.csv')
+
+    def analyse_absatz(typ, zb, kw_obj, seite, schluessel):
+        """Analysetext nach Mustervorlage T8: Kernaussage, Treiber, Gegenbewegung, Finanzplanung, Auffälligkeit."""
+        alt, neu, fp = zb[1], zb[2], zb[5]
+        wort = 'Der Zuschussbedarf' if typ == 'produkt' else 'Der Betrag'
+        saetze = []
+        if alt is None or neu is None:
+            return ''
+        d = neu - alt
+        if abs(d) < 1000 or (alt and abs(d / alt) < 0.005):
+            saetze.append(f"{wort} bleibt 2027 mit {betrag(neu)} nahezu unverändert (S. {seite}).")
+        else:
+            saetze.append(f"{wort} {'steigt' if d > 0 else 'sinkt'} 2027 um {betrag(abs(d))} auf {betrag(neu)} "
+                          f"(Vorjahr {betrag(alt)}, {'+' if d > 0 else '−'}{abs(d / alt * 100) if alt else 0:.0f} %; S. {seite}).")
+        # Wirkung je Konto auf den Zuschussbedarf: Aufwand +, Ertrag −
+        wirk = []
+        for sk, (e, vz) in kw_obj.items():
+            w26, w27 = e['w'].get((2026, 'Ansatz')) or 0, e['w'].get((2027, 'Ansatz')) or 0
+            ertrag = (e['z'] or 99) <= 8 or e['z'] == 23
+            eff = (w27 - w26) * (-1 if ertrag else 1) * (1 if vz > 0 else -1)
+            if abs(eff) >= 1000:
+                wirk.append((eff, sk, e, ertrag, w26, w27))
+        if abs(d) >= 1000 and len(kw_obj) > 1:
+            gleich = sorted([x for x in wirk if x[0] * d > 0], key=lambda x: -abs(x[0]))[:2]
+            gegen = sorted([x for x in wirk if x[0] * d < 0 and relevant(x[4], x[5])], key=lambda x: -abs(x[0]))[:1]
+            if gleich:
+                teile = [f"{e['pos'].strip()} ({'Ertrag ' if er else ''}{'+' if w27 > w26 else '−'}{betrag(abs(w27 - w26))}, "
+                         f"Konto {sk}, S. {e['s']})" for _, sk, e, er, w26, w27 in gleich]
+                saetze.append(f"Den {'Anstieg' if d > 0 else 'Rückgang'} tragen vor allem {' und '.join(teile)}.")
+            if gegen:
+                _, sk, e, er, w26, w27 = gegen[0]
+                saetze.append(f"Gegenläufig entwickelt sich {e['pos'].strip()} ({'Ertrag ' if er else ''}"
+                              f"{'+' if w27 > w26 else '−'}{betrag(abs(w27 - w26))}, Konto {sk}, S. {e['s']}).")
+        if fp is not None and neu:
+            if abs(fp - neu) / abs(neu) >= 0.05:
+                saetze.append(f"Bis 2030 {'steigt' if fp > neu else 'sinkt'} {wort[0].lower() + wort[1:]} laut Finanzplanung "
+                              f"auf {betrag(fp)} ({'+' if fp > neu else '−'}{abs(fp - neu) / abs(neu) * 100:.0f} %).")
+            else:
+                saetze.append(f"Bis 2030 bleibt {wort[0].lower() + wort[1:]} laut Finanzplanung bei rund {betrag(fp)}.")
+        for z in zusatz.get(schluessel, []):
+            saetze.append(z['satz'])
+        return ' '.join(saetze) + '\n'
 
     md = ['# Steckbriefe: freiwillige Leistungen und vergleichbare Zuwendungen – HH 2027', '',
           '> Automatisch erzeugt aus `db/haushalt.sqlite` (Planstand „Vorlage“, BV 062/2026). Beträge in EUR. '
@@ -185,7 +270,9 @@ def main():
             for tt in ('Produktbeschreibung', 'Ziele'):
                 if tt in t:
                     md.append(f"- **{tt}** ({t[tt][1]}): {t[tt][0][:600]}{'…' if len(t[tt][0]) > 600 else ''}")
-            md += ['', f"**Teilergebnisplan** ({seite_tep})", '', '| Zeile | ' + ' | '.join(KOPF) + ' |',
+            md.append('')
+            pos_analyse = len(md)
+            md += [f"**Teilergebnisplan** ({seite_tep})", '', '| Zeile | ' + ' | '.join(KOPF) + ' |',
                    '|---|' + '---:|' * 6]
             for zn, name, _ in ZEILEN:
                 vals = [w.get((zn, j, ar), (None,))[0] for j, ar in JAHRE]
@@ -202,8 +289,9 @@ def main():
                            f"Aufwendungen: {pers / aufw * 100:.1f} %."]
             # Konten mit Bewegung
             kw = kontowerte(p)
+            kw_obj, seite_obj = {sk: (e, 1) for sk, e in kw.items()}, seite_tep
             md += ['', '**Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)', '',
-                   '| Konto | Bezeichnung | ' + ' | '.join(KOPF) + ' | Δ 26→27 |', '|---|---|' + '---:|' * 7]
+                   '| Konto | Bezeichnung | ' + ' | '.join(KOPF) + ' | Veränderung 2026 zu 2027 |', '|---|---|' + '---:|' * 7]
             for sk, e in sorted(kw.items(), key=lambda x: (x[1]['z'] or 0, x[0])):
                 vals = [e['w'].get(ja) for ja in JAHRE]
                 if not any(vals):
@@ -211,7 +299,8 @@ def main():
                 d = (vals[2] or 0) - (vals[1] or 0)
                 flag = ' ⚑' if relevant(vals[1], vals[2]) else ''
                 if flag:
-                    auff.append(f"Konto {sk} {e['pos'][:50]}: {eur(vals[1])} → {eur(vals[2])} ({proz(vals[1] or 0, vals[2] or 0)}) ({e['s']})")
+                    auff.append(f"Konto {sk} {e['pos'].strip()[:50]} {'steigt' if (vals[2] or 0) > (vals[1] or 0) else 'sinkt'} von "
+                                f"{betrag(vals[1] or 0)} auf {betrag(vals[2] or 0)} {diff_text(vals[1] or 0, vals[2] or 0)} (S. {e['s']}).")
                 md.append(f"| {sk}{' E' if (e['z'] or 99) <= 8 or e['z'] == 23 else ''} | {e['pos'][:55]} | "
                           + ' | '.join(eur(v) for v in vals) + f" | {eur(d)}{flag} |")
             # Personal
@@ -253,11 +342,13 @@ def main():
                 for (name, einh, s), v in kz.items():
                     md.append(f"- {name} ({einh}, S. {s}): " + ', '.join(f"{j}: {eur(x) if abs(x) >= 100 else x}" for j, x in sorted(v.items())))
                     if 2027 in v and v[2027] and zb[2] and einh.lower().startswith(('anzahl', 'schül', 'besuch', 'teiln')):
-                        auff.append(f"Zuschussbedarf 2027 je „{name}“: {eur(zb[2] / v[2027])} EUR")
+                        auff.append(f"[R] Zuschussbedarf 2027 je „{name}“ (Plan {eur(v[2027])}, S. {s}): {eur(zb[2] / v[2027])} EUR.")
             if zb[1] is not None and zb[2] is not None and relevant(zb[1], zb[2]):
-                auff.insert(0, f"Zuschussbedarf {eur(zb[1])} → {eur(zb[2])} ({proz(zb[1], zb[2])}) – über Schwelle E-011")
+                auff.insert(0, f"Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von {betrag(zb[1])} auf {betrag(zb[2])} "
+                                 f"{diff_text(zb[1], zb[2])}.")
             if zb[2] is not None and zb[5] is not None and zb[2] and abs(zb[5] - zb[2]) / abs(zb[2]) >= 0.1:
-                auff.append(f"Finanzplanung: Zuschussbedarf 2027 {eur(zb[2])} → 2030 {eur(zb[5])} ({proz(zb[2], zb[5])})")
+                auff.append(f"Bis 2030 {'steigt' if zb[5] > zb[2] else 'sinkt'} der Zuschussbedarf laut Finanzplanung von "
+                            f"{betrag(zb[2])} auf {betrag(zb[5])} {diff_text(zb[2], zb[5])}.")
         else:  # konto-Objekt(e)
             teile = [x.strip() for x in o['schluessel'].split(',')]
             summe = defaultdict(float)
@@ -275,14 +366,20 @@ def main():
                    f"{teile[0].lstrip('-').split('.')[0]}: {katalog.get(teile[0].lstrip('-').split('.')[0], {}).get('spielraum')}"]
             if o['hinweis']:
                 md.append(f"- **Hinweis:** {o['hinweis']}")
-            md += ['', '| Produkt.Konto | Bezeichnung | ' + ' | '.join(KOPF) + ' | Seite |', '|---|---|' + '---:|' * 6 + '---|']
+            md.append('')
+            pos_analyse = len(md)
+            md += ['| Produkt.Konto | Bezeichnung | ' + ' | '.join(KOPF) + ' | Seite |', '|---|---|' + '---:|' * 6 + '---|']
             for p, sk, pos, vals, s, vz in zeilen:
                 md.append(f"| {'−' if vz < 0 else ''}{p}.{sk} | {pos[:55]} | " + ' | '.join(eur(v) for v in vals) + f" | {s} |")
             zb = [summe[ja] for ja in JAHRE]
+            kw_obj = {f"{p}.{sk}": ({**{'pos': pos, 's': s_, 'z': 13}, 'w': dict(zip(JAHRE, vals))}, vz)
+                      for p, sk, pos, vals, s_, vz in zeilen}
+            seite_obj = zeilen[0][4] if zeilen else ''
             md.append('| **Zuschussbedarf (netto)** | | ' + ' | '.join(eur(v) for v in zb) + ' | |')
             row['seite'] = zeilen[0][4] if zeilen else ''
             if relevant(zb[1], zb[2]):
-                auff.append(f"Zuschussbedarf {eur(zb[1])} → {eur(zb[2])} ({proz(zb[1], zb[2])}) – über Schwelle E-011")
+                auff.append(f"Der Betrag ändert sich 2027 über der Schwelle E-011: von {betrag(zb[1])} auf {betrag(zb[2])} "
+                            f"{diff_text(zb[1], zb[2])}.")
         for j, v in zip(SP := ['zb_2025', 'zb_2026', 'zb_2027', 'zb_2028', 'zb_2029', 'zb_2030'], zb):
             row[j] = v
         # Fundstellen im Text des Haushaltsplans
@@ -292,7 +389,15 @@ def main():
                        f"{', '.join(map(str, alle[:25]))}{' …' if len(alle) > 25 else ''})", '']
             for s, t in fs:
                 md.append(f"- S. {s}: „…{t}…“")
-        md += ['', '**Auffälligkeiten (rechnerisch):** ' + ('; '.join(auff) if auff else 'keine über der Schwelle.'),
+        md.insert(pos_analyse, analyse_absatz(typ, zb, kw_obj, seite_obj, o['schluessel']))
+        fc = faktencheck.get(o['schluessel'], [])
+        if fc:
+            md += ['', '**Faktencheck** (Abgleich mit der Begründung der Verwaltung)', '']
+            for f in fc:
+                md += [f"- *Aussage der Verwaltung:* „{f['aussage']}“ (S. {f['seite']}).",
+                       f"- *Zahlen:* {f['zahlen']}",
+                       f"- *Bewertung:* **{f['bewertung']}**. {f['begruendung']}", '']
+        md += ['', '**Auffälligkeiten [Muster]:** ' + (' '.join(auff) if auff else 'keine über der Schwelle E-011.'),
                '', '**Bewertung:** – (Christian)', '', '---', '']
         row['auffaelligkeiten'] = ' | '.join(auff)
         kz_rows.append(row)

@@ -12,6 +12,8 @@
 - **Produktbeschreibung** (501): - Verwaltung, Erforschung und Erweiterung von Sammlungen, Fortschreibung des Sammlungskonzepts - Aufbewahrung und Pflege der Sammlungen - Wissenschaftliche Inventarisierung und Dokumentation, Ankauf, Schenkung, Ausleihen, Führung einer Präsenzbibliothek - Durchführung von Dauer- und Sonderausstellungen - Vermittlung von Ausstellungsinhalten, Burgführungen - Vorbereitung und Durchführung von Vorträgen, Museumspädagogischen Projekttagen und sonstigen Veranstaltungen in Burgkirche, Bildersaal, Museumscafé, Ottonenkeller und Südbastion - Ausbildung von Praktikanten, Weiterbildung für Lehrer - Publ…
 - **Ziele** (501): - Vermarktung als eine der größten mittelalterlichen Burgen Deutschlands - Umbau der Dauerausstellung 2027/2028 "Burg Querfurt - 1.000 Jahre Geschichte" - 1 bis 2 Sonderausstellungen in der kleinen Galerie - technische & inhaltliche Überarbeitung der Dauerausstellung "Leben in Krieg & Frieden" - Aktualisierung Ausstellung "Ur- und Frühgeschichte", begleitend mit aktuellen Ergebnissen der archäologischen Ausgrabungen auf dem Burghof - Fortführung etablierter Veranstaltungen u.a. Burg erwacht, Sommerkino, Weihnachtszauber - Etablierung neuer Veranstaltungen, z. B. in Zusammenarbeit mit der Staat…
 
+Der Zuschussbedarf sinkt 2027 um 288 TEUR auf 1,7 Mio. EUR (Vorjahr 2,0 Mio. EUR, −14 %; S. 504). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen (−160 TEUR, Konto 521100, S. 503) und Besondere Verwaltungs- und Betriebsaufwendg. (−86 TEUR, Konto 527113, S. 503). Gegenläufig entwickelt sich Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit (+56 TEUR, Konto 527117, S. 503). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 2,9 Mio. EUR (+69 %). Auffällig [R]: Die allgemeine Werterhaltung und Wartung der Burg (2026 zusammen 199 TEUR, Konten 521100 und 521101, S. 503) steht ab 2027 nicht mehr im Produkt, sondern gesammelt im Produkt 11171 Immobilienmanagement (S. 97, 716); der Rückgang 2027 ist deshalb zum großen Teil eine Verlagerung und keine Einsparung. Investitionen [R]: 2027 sind 3,8 Mio. EUR Auszahlungen geplant, davon 3,2 Mio. EUR aus Fördermitteln von Bund und Land und Zuweisungen der Stadt Querfurt; der Eigenanteil des Landkreises beträgt 622 TEUR (S. 108–109, 114). Den Sprung 2030 trägt die Sanierung des Fürstenhauses mit 1,2 Mio. EUR (S. 98). Alle Fundstellen außerhalb des Produkts: KULTUR_DETAIL.md.
+
 **Teilergebnisplan** (504)
 
 | Zeile | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 |
@@ -31,7 +33,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 26.7 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414107 E | Zuweisungen für laufende Zwecke vom Land | 0 | 0 | 2.800 | 34.700 | 0 | 0 | 2.800 |
 | 414601 E | Zuschüsse für laufende Zwecke von sonstigen öffentliche | 3.788 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -122,14 +124,14 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 26.7 %; Personalanteil an den Aufwen
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | 01.0123 | 25212-Q096101-01.0123 | 0 | 0 | 0 | 0 | 0 | – | 108 |
 | 01.0523 | KulturInvest/Lebendige Zentren VE 400,00 25212-Q096101-01.05 | 150.000 | 510.000 | 0 | 0 | 0 | – | 108 |
-| 01.0723 | Lebendige Zentren 25212-Q096104-01.0723 | 0 | 0 | -18.400 | 0 | 0 | – | 108 |
-| 01.1123 | 25212-Q096104-01.1123 | 0 | 0 | 0 | -11.100 | 0 | – | 108 |
+| 01.0723 | Lebendige Zentren 25212-Q096104-01.0723 | 0 | 0 | 293.600 | 0 | 0 | – | 108 |
+| 01.1123 | 25212-Q096104-01.1123 | 0 | 0 | 0 | 177.900 | 0 | – | 108 |
 | 01.1423 | Burg Querfurt 25212-Q096100-01.1423 | 0 | 0 | 0 | 0 | 0 | – | 108 |
-| 01.1823 | 25212-Q096104-01.1823 | 0 | -1.000 | -7.600 | 0 | 0 | – | 108,109 |
+| 01.1823 | 25212-Q096104-01.1823 | 0 | 14.400 | 121.600 | 0 | 0 | – | 108,109 |
 | 01.2423 | Sonderprogramm Denkmalschutz 25212-Q096100-01.2423 | 350.000 | 0 | 0 | 0 | 0 | – | 109 |
-| 01.2523 | 25212-Q096104-01.2523 | 0 | -5.600 | 0 | 0 | 0 | – | 109 |
+| 01.2523 | 25212-Q096104-01.2523 | 0 | 89.600 | 0 | 0 | 0 | – | 109 |
 | 01.2923 | Burg Querfurt 25212-Q096100-01.2923 | 0 | 0 | 0 | 0 | 0 | – | 109 |
-| 06.0068 | Burg Querfurt 25212 082100 06.0068 | 0 | 55.000 | 105.000 | 0 | 0 | – | 114 |
+| 06.0068 | Burg Querfurt 25212 082100 06.0068 | 0 | 7.500 | 52.500 | 0 | 0 | – | 114 |
 
 **Erhaltungsmaßnahmen (Anl. 2)**
 
@@ -154,7 +156,22 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 26.7 %; Personalanteil an den Aufwen
 - S. 57: „…der ortsveränderlichen Geräte nur alle 2 Jahre erfolgt. Weiterhin werden 34,7 TEUR weniger für den Kassendienst auf der Burg Querfurt benötigt. Mehrerträge in Höhe von 90,4 TEUR ergeben sich durch höhere Zuweisungen vom Land sowie bei den privatrechtlichen Leistungsentgelten der Musikschulen und der Burg Querfurt. Der Zuschuss für die Sportförderung verringert sich um 25,0 TEUR auf 100,0 TEUR. Ein…“
 - S. 98: „…fé - 18 (Wettin) 11171-521102-01.0118 Fenstersanierung 0,0 15,0 0,0 0,0 0,0 18-11171-521102 gesamt 0,0 15,0 0,0 0,0 0,0 Burganlage Querfurt 25212-521102-01.2023 Brandschutzkonzept Korn- und Rüsthaus mit anschl. baul. Umsetzung 0,0 0,0 0,0 0,0 0,0 bauliche Ertüchtigung für Dauerausstellung Museum Burg Querfurt im Korn- und 25212-521102-01.3023 0,0 50,0 130,0 0,0 0,0 Rüsthaus 25212-521102-01.2223 Sa…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 2.011.400 → 1.723.100 (-14.3 %) – über Schwelle E-011; Konto 521100 Unterhaltung Grundstücke, bauliche Anlagen: 159.600 → 0 (-100.0 %) (503); Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we: 0 → 50.000 (neu) (503); Konto 527113 Besondere Verwaltungs- und Betriebsaufwendg.: 90.000 → 3.500 (-96.1 %) (503); Konto 527117 Besondere Verwaltungs- und Betriebsaufwendungen - : 0 → 56.500 (neu) (503); Zuschussbedarf 2027 je „Besucherzahlen“: 34 EUR; Finanzplanung: Zuschussbedarf 2027 1.723.100 → 2030 2.905.600 (+68.6 %)
+**Faktencheck** (Abgleich mit der Begründung der Verwaltung)
+
+- *Aussage der Verwaltung:* „Weiterhin werden 34,7 TEUR weniger für den Kassendienst auf der Burg Querfurt benötigt.“ (S. 57).
+- *Zahlen:* Das Konto 529100 Sonstige Dienstleistungen der Burg sinkt von 304,7 TEUR (2026) auf 270,0 TEUR (2027), also um 34,7 TEUR (S. 503).
+- *Bewertung:* **bestätigt**. Betrag und Richtung stimmen.
+
+- *Aussage der Verwaltung:* „Sonderprogramm Denkmalschutz … Sanierung "Dicker Heinrich" … 43 % Bund … 35 % Land … 22 % Eigenanteil“ (S. 109).
+- *Zahlen:* Für 2026 stehen 350 TEUR Auszahlung, die Zeilen Bund und Land sind mit 0 EUR angesetzt; der Eigenanteil beträgt damit 350 TEUR, also 100 % (S. 109) [R].
+- *Bewertung:* **widersprüchlich**. Die genannte Förderquote findet sich in den Planzahlen nicht wieder.
+
+- *Aussage der Verwaltung:* „übrige Bereiche 357,6 TEUR davon geförderte Maßnahme (Dauerausstellung Burg Querfurt) 87,5 TEUR“ (S. 35).
+- *Zahlen:* Anl. 4 nennt Gesamtkosten 2027 von 95,0 TEUR abzüglich 40,0 TEUR Spende der Saalesparkasse (Eingang 2026) und plant 55 TEUR Auszahlung sowie 47,5 TEUR Fördermittel (S. 114). Fördermittel und Spende ergeben zusammen 87,5 TEUR [R].
+- *Bewertung:* **bestätigt**. Der geförderte Betrag ergibt sich aus Fördermitteln und Spende.
+
+
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 2,0 Mio. EUR auf 1,7 Mio. EUR (−288 TEUR, −14 %). Konto 521100 Unterhaltung Grundstücke, bauliche Anlagen sinkt von 160 TEUR auf 0 EUR (−160 TEUR, −100 %) (S. 503). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we steigt von 0 EUR auf 50 TEUR (+50 TEUR) (S. 503). Konto 527113 Besondere Verwaltungs- und Betriebsaufwendg. sinkt von 90 TEUR auf 4 TEUR (−86 TEUR, −96 %) (S. 503). Konto 527117 Besondere Verwaltungs- und Betriebsaufwendungen -  steigt von 0 EUR auf 56 TEUR (+56 TEUR) (S. 503). [R] Zuschussbedarf 2027 je „Besucherzahlen“ (Plan 50.000, S. 501): 34 EUR. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung von 1,7 Mio. EUR auf 2,9 Mio. EUR (+1,2 Mio. EUR, +69 %).
 
 **Bewertung:** – (Christian)
 
@@ -167,6 +184,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 26.7 %; Personalanteil an den Aufwen
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (497); Auftragsgrundlage: - Beschlüsse des Kreistages, Interne Dienstanweisungen, ICOM (International Council of Museums), Code of Professional Ethics, 1990
 - **Produktbeschreibung** (497): - Verwaltung, Erforschung und Erweiterung von Sammlungen, Fortschreibung des Sammlungskonzepts - Aufbewahrung und Pflege der Sammlungen - Vorbereitung und Durchführung von Dauer- und Sonderausstellungen - Vermittlung von Ausstellungsinhalten, Führungen durch Ausstellungen und Schloss - Durchführung von Vorträgen, Projekttagen und sonstigen Veranstaltungen - Ausbildung von Praktikanten, Weiterbildung für Lehrer - Publikationen und Öffentlichkeitsarbeit - Verkauf von Souvenirs und Literatur
 - **Ziele** (497): - Intensivierung der Kulturpflege in der Region Merseburg - Verbesserung der kulturhistorischen Bildung von Erwachsenen und Kindern - Förderung der Identifikation der Bevölkerung mit ihrer Heimatgeschichte - Steigerung der Attraktivität der Region für Touristen durch Publikationen über die Heimatgeschichte sowie über die Durchführung der Ausstellungen und Veranstaltungen - Vorbereitung von zwei Sonderausstellungen zur Beibehaltung der Besucherzahlen unter Beibehaltung des Kostendeckungsgrades - Vorbereitung, Redaktion und Druck der Publikation ,,Merseburger Kreiskalender"
+
+Der Zuschussbedarf sinkt 2027 um 82 TEUR auf 1,0 Mio. EUR (Vorjahr 1,1 Mio. EUR, −8 %; S. 500). Den Rückgang tragen vor allem Aufwendungen ILV (−75 TEUR, Konto 581100, S. 500) und Dienstaufwendungen für Beamte (−52 TEUR, Konto 501100, S. 498). Gegenläufig entwickelt sich Dienstaufwendungen für tariflich Beschäftigte (+55 TEUR, Konto 501200, S. 498). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,1 Mio. EUR (+8 %). Auffällig [R]: Die allgemeine Werterhaltung und Wartung (2026 zusammen 24 TEUR, S. 499) steht ab 2027 gesammelt im Produkt 11171 Immobilienmanagement (S. 97, 716).
 
 **Teilergebnisplan** (500)
 
@@ -186,7 +205,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.2 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414107 E | Zuweisungen für laufende Zwecke vom Land | 0 | 0 | 0 | 0 | 0 | 28.000 | 0 |
 | 414225 E | Zuweisungen für laufende Zwecke von Gemeinden und Gemei | 0 | 0 | 0 | 0 | 0 | 6.000 | 0 |
@@ -272,7 +291,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.2 %; Personalanteil an den Aufwend
 - S. 117: „…Wettin 42415 B04 Sporthalle Landsberg 42416 B04 Zweifeldsporthalle Bad Dürrenberg 5 25211 B05 Kulturhistorisches Museum Schloss Merseburg 25212 B05 Burg Querfurt 25213 B05 Kreisbauernmuseum 26311 B04 Kreismusikschule "Johann Joachim Quantz" Merseburg 26312 B04 Kreismusikschule "Johann Joachim Quantz", Außenstelle Querfurt 26313 B04 Kreismusikschule "Carl Loewe" Halle 28121 B05 Kulturförderung 4211…“
 - S. 202: „…202 Anlage zum Teilplan 25211 Kulturhistorisches Museum Schloss Merseburg A. Beamte Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Erläuterungen Laufbahngruppe/ gruppe Haushaltsjahres des laufenden besetzten Amtsbezeichnung 2027 Haushaltsjahres Stellen am 30.6 2026 de…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 1.083.100 → 1.001.100 (-7.6 %) – über Schwelle E-011; Konto 501100 Dienstaufwendungen für Beamte: 52.000 → 0 (-100.0 %) (498); Konto 501200 Dienstaufwendungen für tariflich Beschäftigte: 470.000 → 524.700 (+11.6 %) (498); Konto 581100 Aufwendungen ILV: 192.900 → 117.800 (-38.9 %) (500); Zuschussbedarf 2027 je „Besucherzahlen“: 67 EUR
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 1,1 Mio. EUR auf 1,0 Mio. EUR (−82 TEUR, −8 %). Konto 501100 Dienstaufwendungen für Beamte sinkt von 52 TEUR auf 0 EUR (−52 TEUR, −100 %) (S. 498). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 470 TEUR auf 525 TEUR (+55 TEUR, +12 %) (S. 498). Konto 581100 Aufwendungen ILV sinkt von 193 TEUR auf 118 TEUR (−75 TEUR, −39 %) (S. 500). [R] Zuschussbedarf 2027 je „Besucherzahlen“ (Plan 15.000, S. 497): 67 EUR.
 
 **Bewertung:** – (Christian)
 
@@ -285,6 +304,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.2 %; Personalanteil an den Aufwend
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (505); Auftragsgrundlage: - Beschlüsse des Kreistages - Interne Dienstanweisungen - ICOM (International Council of Museums) - Code of Professional Ethics, 1990
 - **Produktbeschreibung** (505): - Verwaltung, Erforschung und Erweiterung der Sammlung - Fortschreibung des Sammlungskonzepts, Aufbewahrung und Pflege der Sammlung - Wissenschaftliche Inventarisierung und Dokumentation - Ankauf, Schenkung, Ausleihung; Führung einer Präsenzbibliothek - Durchführung von Dauer- und Sonderausstellungen - Führungen durch die Ausstellung - Vermittlung von Ausstellungsinhalten - Vorbereitung und Durchführung von Vorträgen, Museumspädagogischen Projekttagen und sonstigen Veranstaltungen im Bereich des Bauernmuseums - Ausbildung von Praktikanten, Weiterbildung für Lehrer - Publikationen und Öffentlic…
 - **Ziele** (505): - Intensivierung der Kulturpflege des Landkreises und der Region Querfurt - Verbesserung der kulturhistorischen Bildung von Erwachsenen und Kindern - Förderung der Identifikation der Bevölkerung mit ihrer Heimatgeschichte - Steigerung der Attraktivität der Region für die Bevölkerung und Touristen, insbesondere durch Publikationen über die Heimatgeschichte sowie über die Durchführung von Ausstellungen und Veranstaltungen - Bewerbung der neuen Imkerei-Ausstellung
+
+Der Zuschussbedarf steigt 2027 um 4 TEUR auf 396 TEUR (Vorjahr 392 TEUR, +1 %; S. 508). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+32 TEUR, Konto 501200, S. 506) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+8 TEUR, Konto 503200, S. 506). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 524 TEUR (+32 %). Auffällig [R]: Die Werterhaltung (2026 zusammen 18 TEUR, S. 506) steht ab 2027 im Produkt 11171 (S. 97). Die Investitionsmaßnahme „Bauernmuseum“ (2027 45 TEUR, 2028 380 TEUR) wird im Produkt 25212 Burg Querfurt geführt und über den städtebaulichen Denkmalschutz der Stadt Querfurt finanziert (S. 108–109).
 
 **Teilergebnisplan** (508)
 
@@ -304,7 +325,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.6 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414700 E | Zuschüsse für laufende Zwecke - private Unternehmen | 1.226 | 1.300 | 400 | 400 | 400 | 400 | -900 |
 | 414800 E | Zuschüsse für laufende Zwecke - übrige Bereiche | 250 | 0 | 700 | 700 | 700 | 700 | 700 |
@@ -384,7 +405,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.6 %; Personalanteil an den Aufwend
 - S. 98: „…an. Gebäude inkl. Heizungserneuerung Fürstenhaus 0,0 0,0 0,0 0,0 1.200,0 25212-521102 gesamt 0,0 50,0 130,0 0,0 1.200,0 Bauernmuseum 25213-521102-01.0424 Erneuerung / Instandsetzung Dachstuhl und Fachwerk 0,0 0,0 0,0 0,0 100,0 25213-521102 gesamt 0,0 0,0 0,0 0,0 100,0 24321 - zentrale schulbezogene Leistungen 24321-521100 allgemeine Werterhaltung 2.337,5 2.792,3 1.802,2 1.434,6 1.257,1 24321-52110…“
 - S. 108: „… 0,0 0,0 0,0 177,9 0,0 Lebendige Zentren Planung und Dachsanierung Scheune 25212-Q096104-01.1823 0,0 45,0 380,0 0,0 0,0 Bauernmuseum…“
 
-**Auffälligkeiten (rechnerisch):** Finanzplanung: Zuschussbedarf 2027 395.900 → 2030 524.000 (+32.4 %)
+**Auffälligkeiten [Muster]:** Bis 2030 steigt der Zuschussbedarf laut Finanzplanung von 396 TEUR auf 524 TEUR (+128 TEUR, +32 %).
 
 **Bewertung:** – (Christian)
 
@@ -397,6 +418,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.6 %; Personalanteil an den Aufwend
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (519); Auftragsgrundlage: Diverse EU-, Bundes- und Landesgesetze, Gemeinde- und Landkreisverordnung LSA, Förderrichtlinie Kulturförderung Sachsen- Anhalt und Förderrichtlinie Kultur und Heimatpflege des Landkreises, Beschlüsse des Kreistages, interne Dienstanweisungen
 - **Produktbeschreibung** (519): - Entwicklung mittel- und langfrister Konzepte zur Gestaltung des kulturellen Lebens im Landkreis - Koordinierung, Initiierung und Unterstützung kultureller Aktivitäten mit Hilfe der kulturellen Einrichtungen und der Vereine des Landkreises in den Bereichen Kultur- und Heimatpflege, Lese- und Literaturförderung, freie Theaterförderung, Kunstförderung und Förderung der interkommunalen Zusammenarbeit - Fachliche Beratung und Anleitung der Vereine im Rahmen der Kulturarbeit und zur Umsetzung von Förderprogrammen - Entwicklung von Förder- und Veranstaltungskonzepten für den Landkreis - Ausreichen …
 - **Ziele** (519): - Intensivierung der Heimat- und Kulturpflege des Landkreises insbesondere im Rahmen der kulturellen ländlichen Entwicklung - Steigerung der Attraktivität und Verbesserung des überregionalen Bekanntheitsgrades des Landkreises - Förderung des Interesses der Einwohner für kulturelle Veranstaltungen, Kultur- und Heimatpflege - Ausnutzung aller Fördermaßnahmen des Landes Sachsen-Anhalt bzw. des Bundes für die Kultur- u. Heimatpflege
+
+Der Zuschussbedarf steigt 2027 um 6 TEUR auf 956 TEUR (Vorjahr 950 TEUR, +1 %; S. 521). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+17 TEUR, Konto 501200, S. 520) und Zuweisungen für laufende Zwecke vom Land (Ertrag −7 TEUR, Konto 414100, S. 520). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 970 TEUR.
 
 **Teilergebnisplan** (521)
 
@@ -416,7 +439,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414100 E | Zuweisungen für laufende Zwecke vom Land | 0 | 7.000 | 0 | 7.000 | 0 | 7.000 | -7.000 |
 | 414107 E | Zuweisungen für laufende Zwecke vom Land | 0 | 7.000 | 0 | 0 | 0 | 0 | -7.000 |
@@ -464,7 +487,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 117: „… Kreismusikschule "Johann Joachim Quantz", Außenstelle Querfurt 26313 B04 Kreismusikschule "Carl Loewe" Halle 28121 B05 Kulturförderung 42111 B05 Förderung des Sports 53611 B05 Breitband 57111 B05 Wirtschaftsförderung 57511 B05 Tourismus…“
 - S. 209: „…209 Anlage zum Teilplan 28121 Kulturförderung A. Beamte Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Erläuterungen Laufbahngruppe/ gruppe Haushaltsjahres des laufenden besetzten Amtsbezeichnung 2027 Haushaltsjahres Stellen am 30.6 2026 des laufenden Haushaltsjahres …“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -474,6 +497,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 - **Konten:** 28121.531703 (Ertragskonten mit −) · Einstufung Produkt 28121: freiwillig
 - **Hinweis:** Zuschuss an die Historische Kuranlagen und Goethe-Theater Bad Lauchstädt GmbH, Teil von 28121
+
+Der Betrag bleibt 2027 mit 410 TEUR nahezu unverändert (S. 520). Bis 2030 bleibt der Betrag laut Finanzplanung bei rund 410 TEUR.
 
 | Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -486,7 +511,14 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 428: „…ines Netzwerkes: Unterricht-Freizeit-Kooperationspartner Kooperationspartner sind DOW, die Historischen Kuranlagen, das Goethe-Theater Bad Lauchstädt, die DB Netz AG, ABZ Holleben, der offene Kanal sowie die Volks-und Raiffeisenbank. Kontakte zu Sozialeinrichtungen (Kita´s, Seniorenheime) bestehen. Förderung lernschwacher Schüler, Begabtenförderung durch Wettbewerbe und Olympiaden. -zielgerichtete…“
 - S. 519: „…olungsgebiet Petersberg" e. V. Institutionelle Förderung an Förderverein "Erholungsgebiet Petersberg" e. V. Historische Kuranlagen Bad Lauchstädt GmbH…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Faktencheck** (Abgleich mit der Begründung der Verwaltung)
+
+- *Aussage der Verwaltung:* „410,0 TEUR Zuschuss an die "Historische Kuranlagen und Goethe-Theater Bad Lauchstädt GmbH" gemäß Kreistagsbeschluss Nr. 76-08/25 vom 07.05.2025 sowie Zuwendungsvertrag im Wege der Festbetragsfinanzierung“ (S. 58).
+- *Zahlen:* Konto 28121.531703 steht in allen Jahren 2025 bis 2030 bei 410 TEUR (S. 520); Anl. 1 nennt denselben Betrag und Beschluss (S. 95).
+- *Bewertung:* **bestätigt**. Betrag und Grundlage stimmen überein.
+
+
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -496,6 +528,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 - **Konten:** 28121.531801 (Ertragskonten mit −) · Einstufung Produkt 28121: freiwillig
 - **Hinweis:** Zuschuss an den Förderverein Erholungsgebiet Petersberg e. V., Teil von 28121
+
+Der Betrag bleibt 2027 mit 184 TEUR nahezu unverändert (S. 520). Bis 2030 bleibt der Betrag laut Finanzplanung bei rund 184 TEUR.
 
 | Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -508,7 +542,14 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 95: „…0 25.000Fördermittel an Vereine und Sonstige für hochwertige Veranstaltungen im Landkreis gemäß Richtlinie 28121.531801 Museum Petersberg 184.000,00 184.000 184.0002001 Übernahme in Trägerschaft des LK gem. Museums-Übernahmevertrag vom 07.03.2001 - Beschluss 2000/167-11 v. 07.12.2000, auch im Fusionsvertrag LK Rechtsnachfolger vom Museum 31211.531503 Projekt „WIR - Netzwerke integrieren Geflüchtet…“
 - S. 519: „…ie Kultur-u. Heimatpflege Erläuterungen Mitgliedsbeiträge an: "Sachzeugen der chemischen Industrie" e. V. "Förderverein Erholungsgebiet Petersberg" e. V. Institutionelle Förderung an Förderverein "Erholungsgebiet Petersberg" e. V. Historische Kuranlagen Bad Lauchstädt GmbH…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Faktencheck** (Abgleich mit der Begründung der Verwaltung)
+
+- *Aussage der Verwaltung:* „184,0 TEUR Zuschuss an den Förderverein Erholungsgebiet Petersberg e. V. für das Museum Petersberg begründet durch den Museumsübernahmevertrag vom 07.03.2001“ (S. 58).
+- *Zahlen:* Konto 28121.531801 steht in allen Jahren 2025 bis 2030 bei 184 TEUR (S. 520); Anl. 1 nennt denselben Betrag (S. 95).
+- *Bewertung:* **bestätigt**. Betrag und Grundlage stimmen überein.
+
+
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -523,6 +564,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (509); Auftragsgrundlage: Beschlüsse des Kreistages, Verordnungen des Landes Sachsen-Anhalt, Richtlinien des Verbandes Deutsche Musikschulen, Musikschulgesetz Sachsen-Anhalt, Interne Dienstanweisungen, Schulinterne Anweisungen, KGST-Gutachten, Satzung der Kreismusikschulen des Landkreises Saalekreis
 - **Produktbeschreibung** (509): - Instrumental- u. Vokalunterricht im Einzel- und Gruppenunterricht (30 bzw.45 Min/Woche) - Musiktheoretische Ausbildung in Kursen - Gemeinschaftsmusizieren in Ensembles und Musikgruppen (bis 30 Teilnehmer bis 90 Min./Woche) - Begabtenförderung und Studienvorbereitende Ausbildung/Prüfungen - Ausbildung von Vorschulkindern im Rahmen der Musikalischen Früherziehung und Musikalischen Grundausbildung - Eltern-Kind-Kurse - Mal- und Zeichenunterricht auf Gruppenbasis - Durchführung von Konzerten - Erwerb, Wartung und Verleih von Instrumenten - Planung und Organisation des Unterrichtes - Schülerwerbu…
 - **Ziele** (509): - Solide Instrumental- oder Vokalausbildung in Verbindung mit musiktheoretischer Ausbildung - Begabtenförderung, Prüfungen, Studienvorbereitende Ausbildung - Förderung des Musizierens in Gruppen und Ensembles - Befähigung zu allgemeiner und spezieller musiktheoretischer Bildung und Kenntnisse - Anerziehung sozialer Kompetenz und der dafür erforderlichen Eigenschaften, wie Teamfähigkeit, Zuverlässigkeit, Ausdauer und Zielstrebigkeit - Vermittlung der theoretischen und praktischen Grundlagen für eine Musikausbildung und der Befähigung zu einfachen Musikformen im Rahmen der Früherziehung - Mal- u…
+
+Der Zuschussbedarf steigt 2027 um 318 TEUR auf 1,2 Mio. EUR (Vorjahr 838 TEUR, +38 %; S. 511). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+273 TEUR, Konto 501200, S. 510) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+70 TEUR, Konto 503200, S. 510). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,3 Mio. EUR (+9 %). Der Stellenplan führt für die Musikschulen 15,5 befristete Stellen Musikschullehrer (EG 9c) bis 31.12.2027 „Übernahme Honorarkräfte, vorbehaltlich Kreistagsbeschluss“ (S. 279). Auffällig [Muster]: Das Tarifkonto 501200 lag im Ist 2025 bei 1,1 Mio. EUR und im Ansatz 2026 bei 943 TEUR; der Anstieg 2027 ist zum Teil eine Rückkehr auf das Niveau des Ist (S. 510) [R].
 
 **Teilergebnisplan** (511)
 
@@ -541,7 +584,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.1 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414100 E | Zuweisungen für laufende Zwecke vom Land | 256.497 | 235.000 | 245.000 | 245.000 | 245.000 | 245.000 | 10.000 |
 | 442100 E | Erträge aus dem Verkauf von Vorräten | 214 | 200 | 200 | 0 | 0 | 0 | 0 |
@@ -606,7 +649,14 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.1 %; Personalanteil an den Aufwen
 - S. 113: „…uge für Hausmeister und Bautrupp - über 1.000€ 082108 06 0 7.500 3.000 3.000 3.0002027: Tresor für Kat.Schutz; Teeküche Musikschule Halle, Gefahrstoffregal FTZ Blösien; 2028-2030: Möbel über 1.000 € gesamte Verwaltung 082200 06 5.000 4.000 5.000 5.000 5.0002027-2030: Geräte und Werkzeuge Hausmeister und Bautrupp 082208 06 103.000 105.500 90.000 90.000 90.0002027-2030: Möbel unter 1.000 € netto für…“
 - S. 117: „…5211 B05 Kulturhistorisches Museum Schloss Merseburg 25212 B05 Burg Querfurt 25213 B05 Kreisbauernmuseum 26311 B04 Kreismusikschule "Johann Joachim Quantz" Merseburg 26312 B04 Kreismusikschule "Johann Joachim Quantz", Außenstelle Querfurt 26313 B04 Kreismusikschule "Carl Loewe" Halle 28121 B05 Kulturförderung 42111 B05 Förderung des Sports 53611 B05 Breitband 57111 B05 Wirtschaftsförderung 57511 B…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 837.600 → 1.155.800 (+38.0 %) – über Schwelle E-011; Konto 501200 Dienstaufwendungen für tariflich Beschäftigte: 942.700 → 1.215.500 (+28.9 %) (510); Konto 503200 Beiträge zur gesetzlichen Sozialversicherung - tar: 186.300 → 256.000 (+37.4 %) (510); Zuschussbedarf 2027 je „Schüler“: 1.491 EUR
+**Faktencheck** (Abgleich mit der Begründung der Verwaltung)
+
+- *Aussage der Verwaltung:* „Übernahme Honorarkräfte, Musikschullehrer/ in 09c 15,500 13,365 bis 31.12.2027 vorbehaltlich Kreistagsbeschluss“ (S. 279).
+- *Zahlen:* Das Tarifkonto 501200 der drei Musikschulen liegt im Ist 2025 bei 2,5 Mio. EUR, im Ansatz 2026 bei 2,1 Mio. EUR und 2027 bei 2,6 Mio. EUR (S. 510, 513, 517). Die Honorarkonten 501900 sind klein (2027 zusammen 13 TEUR) und sinken 2027 nicht (S. 510, 513, 517) [R].;teilweise
+- *Bewertung:* **Die Stellen erklären das Personalniveau 2027, aber die Lehrkräfte waren schon 2025 tariflich beschäftigt**.  erklärungsbedürftig ist eher der niedrige Ansatz 2026.
+
+
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 838 TEUR auf 1,2 Mio. EUR (+318 TEUR, +38 %). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 943 TEUR auf 1,2 Mio. EUR (+273 TEUR, +29 %) (S. 510). Konto 503200 Beiträge zur gesetzlichen Sozialversicherung - tar steigt von 186 TEUR auf 256 TEUR (+70 TEUR, +37 %) (S. 510). [R] Zuschussbedarf 2027 je „Schüler“ (Plan 775, S. 509): 1.491 EUR.
 
 **Bewertung:** – (Christian)
 
@@ -619,6 +669,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.1 %; Personalanteil an den Aufwen
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (512); Auftragsgrundlage: Beschlüsse des Kreistages, Verordnungen des Landes Sachsen-Anhalt, Richtlinien des Verbandes Deutsche Musikschulen, Gesetz zur Förderung u. Anerkennung von Musikschulen sowie Verordnung zur Förderung von Musikschulen im Land Sachsen-Anhalt, Interne Dienstanweisungen, Schulinterne Anweisungen
 - **Produktbeschreibung** (512): - Instrumental- und Vokalunterricht im Einzel- u. Gruppenunterricht (30 bzw.45 Min/Woche) - Musiktheoretische Ausbildung in Kursen (Gruppenbasis) - Gemeinschaftsmusizieren in Ensembles und Musikgruppen (bis 30 Teilnehmer bis 90 Min./Woche) - Mal- und Zeichenunterricht auf Gruppenbasis - Tanz- und Ballettausbildung in Gruppen und verschiedenen Stilrichtungen - Musikalische Frühförderung in der Elementarausbildung auf Gruppenbasis - Behindertenausbildung auf Gruppenbasis - Durchführung von Musikschulkonzerten und Ausgestaltung von öffentlichen Veranstaltungen des Landes, Landkreises u.a. - Planu…
 - **Ziele** (512): - Sicherung der Anerkennung "Staatliche Musikschule" - Erhöhung der Schülerzahl auf 660 (historisch gewachsen) durch: - Schülerwerbungen durch "Woche der Offenen Tür" - Durchführung von Konzerten für Kinder besonders für Kindergarten- und Schulkinder - Pflege der Webpräsenz, Infomaterial und Pressepräsenz - Auslastung der Kurse der Musikalischen Früherziehung auf 8-10 Kinder/Kurs - Aufrechterhaltung der Präsenz in der Öffentlichkeit durch 100 Auftritte im Jahr - Erhalt der guten Unterrichtsqualität mit ausgebildeten Fachkräften (Neueinstellungen nur mit Hochschulabschluss) - Sicherung der Teil…
+
+Der Zuschussbedarf steigt 2027 um 191 TEUR auf 782 TEUR (Vorjahr 591 TEUR, +32 %; S. 515). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+180 TEUR, Konto 501200, S. 513) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+36 TEUR, Konto 503200, S. 513). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 851 TEUR (+9 %). Der Stellenplan führt für die Musikschulen 15,5 befristete Stellen Musikschullehrer (EG 9c) zur Übernahme von Honorarkräften, vorbehaltlich Kreistagsbeschluss (S. 279). Die Außenstelle liegt seit 2011 im Pächterwohnhaus auf dem Gelände der Burg Querfurt (S. 512); ihre Werterhaltung (2026 27 TEUR, S. 514) steht ab 2027 im Produkt 11171 (S. 97).
 
 **Teilergebnisplan** (515)
 
@@ -637,7 +689,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 39.7 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414100 E | Zuweisungen für laufende Zwecke vom Land | 175.549 | 170.000 | 180.000 | 180.000 | 180.000 | 180.000 | 10.000 |
 | 441100 E | Erträge aus Mieten u. Pachten | 300 | 300 | 200 | 200 | 200 | 200 | -100 |
@@ -710,7 +762,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 39.7 %; Personalanteil an den Aufwen
 - S. 113: „…uge für Hausmeister und Bautrupp - über 1.000€ 082108 06 0 7.500 3.000 3.000 3.0002027: Tresor für Kat.Schutz; Teeküche Musikschule Halle, Gefahrstoffregal FTZ Blösien; 2028-2030: Möbel über 1.000 € gesamte Verwaltung 082200 06 5.000 4.000 5.000 5.000 5.0002027-2030: Geräte und Werkzeuge Hausmeister und Bautrupp 082208 06 103.000 105.500 90.000 90.000 90.0002027-2030: Möbel unter 1.000 € netto für…“
 - S. 117: „…5211 B05 Kulturhistorisches Museum Schloss Merseburg 25212 B05 Burg Querfurt 25213 B05 Kreisbauernmuseum 26311 B04 Kreismusikschule "Johann Joachim Quantz" Merseburg 26312 B04 Kreismusikschule "Johann Joachim Quantz", Außenstelle Querfurt 26313 B04 Kreismusikschule "Carl Loewe" Halle 28121 B05 Kulturförderung 42111 B05 Förderung des Sports 53611 B05 Breitband 57111 B05 Wirtschaftsförderung 57511 B…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 591.000 → 782.100 (+32.3 %) – über Schwelle E-011; Konto 501200 Dienstaufwendungen für tariflich Beschäftigte: 550.800 → 731.200 (+32.8 %) (513); Zuschussbedarf 2027 je „Schüler“: 1.185 EUR
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 591 TEUR auf 782 TEUR (+191 TEUR, +32 %). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 551 TEUR auf 731 TEUR (+180 TEUR, +33 %) (S. 513). [R] Zuschussbedarf 2027 je „Schüler“ (Plan 660, S. 512): 1.185 EUR.
 
 **Bewertung:** – (Christian)
 
@@ -723,6 +775,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 39.7 %; Personalanteil an den Aufwen
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (516); Auftragsgrundlage: Beschlüsse des Kreistages, Gesetz zur Förderung und Anerkennung von Musikschulen im Land Sachsen-Anhalt, Verordnung zur Förderung der Musikschulen, Richtlinie über die Gewährung von Zuwendungen zur Förderung von Musikschulen im Land Sachsen-Anhalt, Richtlinien des Verbandes Deutsche Musikschulen, In
 - **Produktbeschreibung** (516): siehe Produktplan Musikschule (Organigramm des LVdM) Die Musikischule leistet eine musikalische Grundversorgung in Form verschiedener Unterrichtsfächer,- formen, und Stufen für Menschen jedes Alters, darüber hinaus fördert das Land Sachsen-Anhalt besondere musikalische Begabungen bei Kindern und Jugendlichen (LoU und SvA) Unterricht - musikalische Grundbildung: elementare musikalische Bildung, Musikalische Früherziehung, Eltern-Kind- Gruppen, Instrumentenkarussell, Instrumental - und Vokalunterricht aus allen Fachgruppen im Gruppen-, Partner und Einzelunterricht, Ergänzungsunterricht, Ensemble…
 - **Ziele** (516): - Die Musikschule sichert die musikalische Grundversorgung im regionalen Bereich des nördlichen Saalekreises für ca. 800 Schüler - Erhalt der aktuell 350 Jahresunterrichtswochenstunden, Erhöhung der JWS auf 380 - Sicherung der Anerkennung QSM "Staatlich anerkannte Musikschule" - Erhöhung der Landesförderung von derzeit 130 leistungsorientierten Schülern auf 150 LOU - Ausbau des Angebotes Theorie/Ergänzungsunterricht - Durchführung von Probenwochenenden mit 40 - 50 Kindern und Jugendlichen (2 x im Jahr) - Durchführung der Leistungsüberprüfungen gemäß Schulordnung, Erhalt und Ausbau des Ensemble…
+
+Der Zuschussbedarf steigt 2027 um 110 TEUR auf 771 TEUR (Vorjahr 661 TEUR, +17 %; S. 518). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+118 TEUR, Konto 501200, S. 517) und Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte (+24 TEUR, Konto 503200, S. 517). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 836 TEUR (+8 %). Der Stellenplan führt für die Musikschulen 15,5 befristete Stellen Musikschullehrer (EG 9c) zur Übernahme von Honorarkräften, vorbehaltlich Kreistagsbeschluss (S. 279).
 
 **Teilergebnisplan** (518)
 
@@ -741,7 +795,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 34.0 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414100 E | Zuweisungen für laufende Zwecke vom Land | 160.293 | 120.000 | 150.000 | 150.000 | 150.000 | 150.000 | 30.000 |
 | 414800 E | Zuschüsse für laufende Zwecke - übrige Bereiche | 1.182 | 1.000 | 0 | 0 | 0 | 0 | -1.000 |
@@ -800,7 +854,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 34.0 %; Personalanteil an den Aufwen
 - S. 113: „…uge für Hausmeister und Bautrupp - über 1.000€ 082108 06 0 7.500 3.000 3.000 3.0002027: Tresor für Kat.Schutz; Teeküche Musikschule Halle, Gefahrstoffregal FTZ Blösien; 2028-2030: Möbel über 1.000 € gesamte Verwaltung 082200 06 5.000 4.000 5.000 5.000 5.0002027-2030: Geräte und Werkzeuge Hausmeister und Bautrupp 082208 06 103.000 105.500 90.000 90.000 90.0002027-2030: Möbel unter 1.000 € netto für…“
 - S. 114: „…instrumente KMS "J. J. Quantz" AS Querfurt 26312 082200 06 4.000 4.000 4.000 4.000 4.0002027-2030: Musikinstrumente KMS Carl Loewe Halle 26313 082100 06 4.000 5.000 5.000 5.000 5.0002027-2030: Musikinstrumente…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 661.200 → 771.300 (+16.7 %) – über Schwelle E-011; Konto 501200 Dienstaufwendungen für tariflich Beschäftigte: 576.300 → 694.300 (+20.5 %) (517); Zuschussbedarf 2027 je „Schüler“: 907 EUR
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 661 TEUR auf 771 TEUR (+110 TEUR, +17 %). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 576 TEUR auf 694 TEUR (+118 TEUR, +20 %) (S. 517). [R] Zuschussbedarf 2027 je „Schüler“ (Plan 850, S. 516): 907 EUR.
 
 **Bewertung:** – (Christian)
 
@@ -813,6 +867,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 34.0 %; Personalanteil an den Aufwen
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (465); Auftragsgrundlage: Gesetz zur Förderung und Weiterentwicklung der Erwachsenenbildung im Lande Sachsen-Anhalt (Erwachsenenbildungsgesetz Sachsen-Anhalt- EBG LSA) Verordnung zur Durchführung des Erwachsenenbildungsgesetzes Sachsen-Anhalt ( Erwachsenenbildungsverordnung-EB VO) Satzung der KVHS, Benutzungs- und Entgeltord
 - **Produktbeschreibung** (465): Die Kreisvolkshochschule Saalekreis ist gemäß ihrer Satzung für die Förderung der Volksbildung, von Kunst und Kultur, des Sports und der Heimatpflege und Heimatkunde im Landkreis zuständig. Dieser Satzungszweck wird durch ein thematisch vielfältiges und ausgewogenes Bildungsprogramm im Gebiet des Landkreises Saalekreis verwirklicht. Ziel ist dabei die Bildungsbeteiligung im Landkreis, insbesondere von benachteiligten Personen zu erhöhen. Dafür nutzt die Kreisvolkshochschule auch Förderprogramme auf Landes- und Bundesebene. Im besonderen Fokus der Bildungsleistungen stehen Kinder und Jugendlich…
 - **Ziele** (465): Erfüllung des Satzungszweckes durch Verwirklichung eines thematisch vielfältigen und ausgewogenen Bildungsprogramms Erhöhung der Bildungsbeteiligung im Landkreis insbesondere von benachteiligten Personen Erfüllung des Bildungsauftrages gemäß EBG-LSA
+
+Der Zuschussbedarf sinkt 2027 um 45 TEUR auf 539 TEUR (Vorjahr 584 TEUR, −8 %; S. 468). Den Rückgang tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (−93 TEUR, Konto 501200, S. 466) und Zuschüsse für laufende Zwecke - übrige Bereiche (Ertrag +46 TEUR, Konto 414803, S. 466). Gegenläufig entwickelt sich Sonstige privatrechtliche Leistungsentgelte (Ertrag −70 TEUR, Konto 446102, S. 466). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 524 TEUR.
 
 **Teilergebnisplan** (468)
 
@@ -832,7 +888,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 63.7 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414100 E | Zuweisungen für laufende Zwecke vom Land | 117.110 | 116.000 | 94.000 | 100.000 | 110.000 | 120.000 | -22.000 |
 | 414107 E | Zuweisungen für laufende Zwecke vom Land | 55.737 | 56.200 | 36.000 | 0 | 0 | 0 | -20.200 |
@@ -920,7 +976,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 63.7 %; Personalanteil an den Aufwen
 - S. 52: „…schulen -738,6 TEUR -1.972,8 TEUR Förderschulen -1.528,5 TEUR -4.306,0 TEUR Berufsschule -869,2 TEUR -2.652,9 TEUR Kreisvolkshochschule 22,7 TEUR -438,4 TEUR Schülerwohnheime -89,8 TEUR -926,9 TEUR Sportstätten -546,1 TEUR -1.873,0 TEUR  Produkt 27111 - Kreisvolkshochschule in EUR Ergebnis 2025 Plan 2026 Plan 2027 27111 - Kreisvolkshochschule Erträge 738.765,87 862.400 748.300 Aufwendungen 555.49…“
 - S. 53: „…53 Alphabetisierung - Maßnahme 13.0028 In Kooperation mit der Stadt Halle (Saale) führt die KVHS-Alphabetisierungskurse durch. Die Durchführung wird auf Grundlage des Kooperationsvertrages durch das Grundbildungszentrum durchgeführt. Die Grundlage der Förderung ist die Richtlinie über die Gewährung von Zuwen- dungen für Maßnahmen der Alphabetisierung und Verbesserung de…“
 
-**Auffälligkeiten (rechnerisch):** Konto 446102 Sonstige privatrechtliche Leistungsentgelte: 280.000 → 210.000 (-25.0 %) (466); Konto 501200 Dienstaufwendungen für tariflich Beschäftigte: 452.700 → 359.400 (-20.6 %) (466); Zuschussbedarf 2027 je „Anzahl der Kurse“: 1.198 EUR; Zuschussbedarf 2027 je „Anzahl der Kursteilnehmer“: 102 EUR; Zuschussbedarf 2027 je „Gesamtkursstunden“: 54 EUR
+**Auffälligkeiten [Muster]:** Konto 446102 Sonstige privatrechtliche Leistungsentgelte sinkt von 280 TEUR auf 210 TEUR (−70 TEUR, −25 %) (S. 466). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte sinkt von 453 TEUR auf 359 TEUR (−93 TEUR, −21 %) (S. 466). [R] Zuschussbedarf 2027 je „Anzahl der Kurse“ (Plan 450, S. 465): 1.198 EUR. [R] Zuschussbedarf 2027 je „Anzahl der Kursteilnehmer“ (Plan 5.300, S. 465): 102 EUR. [R] Zuschussbedarf 2027 je „Gesamtkursstunden“ (Plan 10.000, S. 465): 54 EUR.
 
 **Bewertung:** – (Christian)
 
@@ -935,6 +991,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 63.7 %; Personalanteil an den Aufwen
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (526); Auftragsgrundlage: diverse EU,- Bundes- und Landesgesetze, Gemeinde-/ Landkreisordnung LSA, GmbH-Gesetz, Handelsgesetzbuch, Gesetz über das kommunale Unternehmensrecht, allgemeine Gesetze und Verordnungen bezüglich der Aufgabenstellung
 - **Produktbeschreibung** (526): - Entwicklung und Umsetzung von Konzepten zur Weiterentwicklung der Wirtschaftsförderung und des Standortmarketings - Initiierung, Koordination und Begleitung von Projekten im Rahmen des Strukturwandels - Beratung zu und Unterstützung bei der Umsetzung von Förder- und Finanzierungsprogrammen für Existenzgründer, Bestands- unternehmen, Ansiedlungswille sowie für Kommunen des Landkreises - Erstellung und Beurteilung von wirtschaftlichen Strukturdaten und entsprechenden Analysen - Kontaktpflege zu wirtschaftlichen Unternehmen und Institutionen im Landkreis sowie der staatlichen Verwaltungen - Mit…
 - **Ziele** (526): Weiterentwicklung und Verbesserung der Standortfaktoren, Akquise von Investoren, Erweiterung des Beratungsangebotes gemäß den regionalen Erfordernissen, Absicherung der Messeteilnahmen, Aktualisierung von Standortfaktoren, Ermittlung von Problembereichen und Handlungsfeldern, Verhinderung von Firmenschließungen, Unterstützung von bestehenden Unternehmen, Unterstützung von Neugründungen, Unterstützung von Antragstellern bei Verwaltungsverfahren, aktuelle Öffentlichkeitsarbeit, qualifizierte Standortberatung, schnelle und aktuelle Informationspolitik, Mitarbeit in regionalen und überregionalen N…
+
+Der Zuschussbedarf steigt 2027 um 67 TEUR auf 485 TEUR (Vorjahr 418 TEUR, +16 %; S. 528). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+88 TEUR, Konto 501200, S. 527) und Sachverständigen-, Gerichts- u.ä. Kosten (+30 TEUR, Konto 543117, S. 528). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 485 TEUR.
 
 **Teilergebnisplan** (528)
 
@@ -953,7 +1011,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 30.2 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414107 E | Zuweisungen für laufende Zwecke vom Land | 169.713 | 203.500 | 204.000 | 181.000 | 0 | 1.000 | 500 |
 | 414225 E | Zuweisungen für laufende Zwecke von Gemeinden und Gemei | 0 | 0 | 6.000 | 0 | 0 | 0 | 6.000 |
@@ -990,7 +1048,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 30.2 %; Personalanteil an den Aufwen
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| 13.0177 | Wirtschaftsförderung 57111 019100 13.0177 | 0 | 50.000 | 70.000 | 0 | 0 | – | 115 |
+| 13.0177 | Wirtschaftsförderung 57111 019100 13.0177 | 0 | 10.000 | 14.000 | 0 | 0 | – | 115 |
 
 **Zuschüsse laut Anl. 1** (freiwillige Aufgaben)
 
@@ -1014,7 +1072,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 30.2 %; Personalanteil an den Aufwen
 - S. 34: „… Hochbau 30.050,0 TEUR  Tiefbau 3.060,1 TEUR  Brand- und Katastrophenschutzamt 750,0 TEUR  Digitalpakt 150,0 TEUR  Wirtschaftsförderung 70,0 TEUR  Bewegliches Anlagevermögen (Anlage 4) Für bewegliches Anlagevermögen sind insgesamt 6.955,6 TEUR Auszahlungen geplant. Durch Förderung erhält der Landkreis Zuwendungen in Höhe von 3.297,5 TEUR, so dass Eigenmittel von 3.658,1 TEUR aufzubringen sin…“
 - S. 55: „…nlage in der GB-Schule Merseburg/Mücheln sowie aus erforderlichen Brandschutzmaßnahmen an Schulobjekten. Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus in EUR Ergebnis 2025 Plan 2026 Plan 2027 05-1 Wirtschaftsförderung und Tourismus Erträge 170.426,83 207.000 214.000 Aufwendungen 348.647,97 799.400 724.200 Budget - Zuschuss/Überschuss -178.221,14 -592.400 -510.200 Der Zuschuss im Budget…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 418.200 → 484.800 (+15.9 %) – über Schwelle E-011; Konto 501200 Dienstaufwendungen für tariflich Beschäftigte: 189.500 → 277.500 (+46.4 %) (527)
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 418 TEUR auf 485 TEUR (+67 TEUR, +16 %). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 190 TEUR auf 278 TEUR (+88 TEUR, +46 %) (S. 527).
 
 **Bewertung:** – (Christian)
 
@@ -1027,6 +1085,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 30.2 %; Personalanteil an den Aufwen
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (529); Auftragsgrundlage: diverse EU,- Bundes- und Landesgesetze, Gemeinde-/Landkreisverordnung LSA, Beschlüsse des Kreistages, interne Dienstanweisungen
 - **Produktbeschreibung** (529): - Entwicklung mittel- und langfristiger Konzepte zur Tourismusstrategie für den Landkreis Saalekreis - Koordination und Teilnahme regionaler und überregionaler Messen & Veranstaltungen - Koordinierung und Unterstützung touristischer Aktivitäten mit Hilfe der Saale-Unstrut Tourismus GmbH - Ausbau und Beschilderung touristisch bedeutsamer Rad- und Wanderwege im Saalekreis - Abwicklung des Teilhaushalts Tourismus - Aktive Mitarbeit in Netzwerken und Arbeitsgruppen - Entwicklung und Management touristischer Projekte - Weiterentwicklung von Radwegen und Radrouten im südlichen Sachsen-Anhalt durch i…
 - **Ziele** (529): Steigerung der Attraktivität für Einwohner, in- und ausländische Touristen, Verbesserung des regionalen und überragionalen Bekanntheitsgrades des Landkreis Saalekreises, Nutzung der Fördermaßnahmen des Landes Sachsen-Anhalt, der Bundesrepublik und der Europäischen Union, Mitwirkung bei Messen und Veranstaltungen
+
+Der Zuschussbedarf sinkt 2027 um 63 TEUR auf 592 TEUR (Vorjahr 655 TEUR, −10 %; S. 531). Den Rückgang tragen vor allem Zuweisungen für lfd. Zwecke an Gemeinden/Gemeindeverbände (−100 TEUR, Konto 531200, S. 530) und Besondere Verwaltungs- und Betriebsaufwendg. (−6 TEUR, Konto 527113, S. 530). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 585 TEUR.
 
 **Teilergebnisplan** (531)
 
@@ -1045,7 +1105,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 3.8 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 446110 E | Sonstige privatrechtliche Leistungsentgelte | 625 | 1.000 | 2.500 | 2.500 | 2.500 | 2.500 | 1.500 |
 | 448700 E | Kostenerstattung von privaten Unternehmen | 89 | 0 | 1.500 | 1.500 | 1.500 | 1.500 | 1.500 |
@@ -1073,7 +1133,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 3.8 %; Personalanteil an den Aufwend
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| 13.0122 | Tourismus 57511 081100 13.0122 | 390.000 | 0 | 0 | 0 | 0 | – | 115 |
+| 13.0122 | Tourismus 57511 081100 13.0122 | 39.000 | 0 | 0 | 0 | 0 | – | 115 |
 
 **Zuschüsse laut Anl. 1** (freiwillige Aufgaben)
 
@@ -1094,7 +1154,14 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 3.8 %; Personalanteil an den Aufwend
 - S. 55: „…Mücheln sowie aus erforderlichen Brandschutzmaßnahmen an Schulobjekten. Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus in EUR Ergebnis 2025 Plan 2026 Plan 2027 05-1 Wirtschaftsförderung und Tourismus Erträge 170.426,83 207.000 214.000 Aufwendungen 348.647,97 799.400 724.200 Budget - Zuschuss/Überschuss -178.221,14 -592.400 -510.200 Der Zuschuss im Budget 05-1 verringert sich zum Vorjahr…“
 - S. 56: „… eingreifen würde. Er berät Existenzgründende hauptsächlich bei der Erstellung des Businessplanes. - 3,5 TEUR Umsetzung Radverkehrskonzept: Mit dem Kreistagsbeschluss 217-18/22 wurde das erarbeitete Radverkehrskonzept, das Maßnahmen mit einem Gesamtmittelbedarf von ca. 28.347 TEUR zur Weiterent- wicklung der Infrastruktur aufführt, als künftige Arbeitsgrundlage für die Radverkehrs- planung des Kre…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 654.600 → 591.600 (-9.6 %) – über Schwelle E-011; Konto 531200 Zuweisungen für lfd. Zwecke an Gemeinden/Gemeindev: 350.000 → 250.000 (-28.6 %) (530)
+**Faktencheck** (Abgleich mit der Begründung der Verwaltung)
+
+- *Aussage der Verwaltung:* „Minderaufwendungen zum Vorjahr in Höhe von 100,0 TEUR entstehen im Rahmen der Investitionsinitiative Radwege zur Verbesserung der Radverkehrsführung.“ (S. 55).
+- *Zahlen:* Die Zuweisungen an Gemeinden für die Radverkehrsführung (Konto 531200) sinken von 350 TEUR auf 250 TEUR (S. 530, 96).
+- *Bewertung:* **bestätigt**. Betrag und Richtung stimmen.
+
+
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 655 TEUR auf 592 TEUR (−63 TEUR, −10 %). Konto 531200 Zuweisungen für lfd. Zwecke an Gemeinden/Gemeindev sinkt von 350 TEUR auf 250 TEUR (−100 TEUR, −29 %) (S. 530).
 
 **Bewertung:** – (Christian)
 
@@ -1107,6 +1174,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 3.8 %; Personalanteil an den Aufwend
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (524); Auftragsgrundlage: diverse EU,- Bundes- und Landesgesetze, NGA-Richtlinien des Bundes und des Landes, Fördermittelrichtlinien, BGB, allgemeine Gesetze und Verordnungen bezüglich der Aufgabenstellung
 - **Produktbeschreibung** (524): - Koordination des Breitbandausbaus im Saalekreis zwischen Netzbetreibern und Kommunen - Erstellung von Analysen und Statistiken zum Breitbandausbau - Bearbeitung und Beantwortung von Anfragen der Gemeinden, der Mitglieder des Kreistags und der Presse zum Breitbandausbau - Vorbereitung von Beschlussfassungen zu Grundsatzentscheidung bzgl. des Ausbaus der NGA-Netze im Landkreis - Berechnung, Planung und Abrechnung der Finanzierung der Maßnahmen - Erstellung und Bearbeitung der Fördermittelanträge sowie der Verwendungsnachweise für Bund und Land - Abstimmung mit den Fördermittelgebern - Mitwirku…
 - **Ziele** (524): Zielgerichteter geförderter Breitbanausbau im Kreisgebiet, umfassende Übersicht über den vorhandenen und geplanten Breitbandausbau in der Region, Auskunftsfähigkeit gegenüber Bürgern, Unternehmen und Kommunen, zügige Umsetzung der Gigabitstrategie des Landes, Förderung der Digitalisierung und Erschließung von Wertschöpfungspotential in der Region; Entwicklung und Verbesserung der Standortfaktoren, Akquise von Investoren
+
+Der Zuschussbedarf steigt 2027 um 50 TEUR auf 371 TEUR (Vorjahr 321 TEUR, +15 %; S. 525). Den Anstieg tragen vor allem Abschreibungen (+104 TEUR, Konto 571100, S. 525) und Dienstaufwendungen für tariflich Beschäftigte (+31 TEUR, Konto 501200, S. 525). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 356 TEUR.
 
 **Teilergebnisplan** (525)
 
@@ -1123,7 +1192,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 87.3 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 453100 E | Auflösung von Sonderposten | 2.536.940 | 2.442.900 | 2.536.900 | 4.592.800 | 5.278.100 | 6.353.600 | 94.000 |
 | 458310 E | Wertminderung aus Sonderposten | 2.856 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1150,7 +1219,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 87.3 %; Personalanteil an den Aufwen
 - S. 115: „… Produkt Sach- Maßnahme Plan 2026 Plan 2027 Finanzplan Finanzplan Finanzplan Bemerkung Bezeichnung konto 2028 2029 2030 Breitband - "Graue Flecken" 53611 014100 13.0135 25.000 0 0 0 0 014100 13.0136 3.000.000 2.000.000 0 0 0Ausbau "Graue Flecken 2026" 234100 13.0136 -1.500.000 -2.000.000 0 0 0Fördermittel Land "Graue Flecken 2026" 234000 13.0136 -1.500.000 0 0 0 0 Gesamtausgaben Breitband: 3.025.0…“
 - S. 117: „…erfurt 26313 B04 Kreismusikschule "Carl Loewe" Halle 28121 B05 Kulturförderung 42111 B05 Förderung des Sports 53611 B05 Breitband 57111 B05 Wirtschaftsförderung 57511 B05 Tourismus…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -1164,6 +1233,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 87.3 %; Personalanteil an den Aufwen
 - **Einstufung T5:** freiwillig / freiwillig – KVG LSA § 5 Abs. 1 Nr. 2 (freiwillig übernommene Aufgabe); Bekanntmachungspflichten (Amtsblatt) nach Hauptsatzung, sonst keine Pflicht (Sicherheit mittel)
 - **Angabe Verwaltung (Fakt):** vorwiegend freiwillige Aufgabe Zielgruppen - Landrat - Ämter und nachgeordnete Einrichtungen der Kreisverwaltung - Medien (Print, TV, Hörfunk, …) - Einwohner/innen des Landkreises (297); Auftragsgrundlage: Aufträge der Behördenleitung, Urheberrechtsgesetz
 - **Produktbeschreibung** (297): ⦁ Darstellung des Landkreises und der Verwaltung in der Öffentlichkeit und den Medien ⦁ Information der Medien über kommunalpolitische Vorgänge und Anliegen (Pressemitteilungen, Pressekonferenzen) ⦁ Unterhaltung und Pflege der Internetseite der Kreisverwaltung ⦁ Erstellung der Amtsblätter des Landkreises Saalekreises ⦁ Entwicklung von Beteiligungsformaten für die Bürger/innen im Saalekreis ⦁ Entwicklung von Engagement unterstützenden Projekten im Saalekreis ⦁ Bearbeitung/Veröffentlichung von Werbe- und Informationsmaterialien (Flyer, Plakate, Broschüren, Werbewände, RollUps, …) ⦁ Präsente und …
+
+Der Zuschussbedarf bleibt 2027 mit 513 TEUR nahezu unverändert (S. 299). Den Rückgang tragen vor allem Besondere Verwaltungs- und Betriebsaufwendg. (−5 TEUR, Konto 527100, S. 298). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 511 TEUR.
 
 **Teilergebnisplan** (299)
 
@@ -1183,7 +1254,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414803 E | Zuschüsse für laufende Zwecke - übrige Bereiche | 970 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 448800 E | Kostenerstattung von übrigen Bereichen | 348 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1234,7 +1305,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 117: „…g 11112 B01 Beschäftigtenvertretung 11114 B01 Demografiebeauftragter 11122 B01 Rechnungsprüfung 11183 B01 Kommunikation/Öffentlichkeitsarbeit 57311 B01 Wirtschaftliche Unternehmen 2 11115 B02 Controlling 11121 B02 Finanzmanagement 11132 B02 Vergabestelle 11141 B02 Personalmanagement 11142 B02 Rechtsangelegenheiten 11151 B02 Kommunalaufsicht 11161 B02 Informationsverarbeitung 11162 B02 Stabsstelle …“
 - S. 128: „… 08 von EG 10 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020 SB Internetredaktion/ 10 1,000 1,000 1,000 Öffentlichkeitsarbeit…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -1247,6 +1318,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Angabe Verwaltung (Fakt):** 100% freiwillige Aufgaben im eigenen Wirkungskreis Zielgruppen Familien unterschiedlichster Formen im Landkreis Saalekreis Kommunen im Landkreis Saalekreis (290); Auftragsgrundlage: –
 - **Produktbeschreibung** (290): - Entwicklung der Grundlagen für ein konzeptionelles Herangehen des Landkreises Saalekreis an die Folgen der demografischen Entwicklung - Vertretung des Landkreises Saalekreis und seiner Interessen in entsprechenden Arbeitskreisen und -gruppen - Aufbau und Pflege eines interdisziplinären Netzwerks aus kommunalen, wirtschaftlichen und wissenschaftlichen Akteur/innen zum Thema Demografie - Erstellung von Projektkonzepten einschließlich Beantragung und Durchführung über entsprechende Förderrichtlinien für den Landkreis Saalekreis - Koordinierung, Unterstützung und Evaluierung der Projekte und Maß…
 - **Ziele** (290): - Erarbeitung von Grundlagen für ein integriertes Konzept zur Gestaltung des demografischen Wandels im Landkreis Saalekreis - Initiierung von Projekten zur Gestaltung des demografischen Wandels im Landkreis Saalekreis - Fortführung und Weiterentwicklung des lokalen Bündnisses für Familie Saalekreis in Zusammenarbeit mit Netzwerkpartner/innen und sonstigen Akteur/innen
+
+Der Zuschussbedarf steigt 2027 um 2 TEUR auf 146 TEUR (Vorjahr 144 TEUR, +2 %; S. 292). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+1 TEUR, Konto 501200, S. 291). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 153 TEUR.
 
 **Teilergebnisplan** (292)
 
@@ -1264,7 +1337,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.4 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414107 E | Zuweisungen für laufende Zwecke vom Land | 0 | 80.000 | 80.000 | 80.000 | 80.000 | 80.000 | 0 |
 | 414601 E | Zuschüsse für laufende Zwecke von sonstigen öffentliche | 30.567 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1302,7 +1375,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.4 %; Personalanteil an den Aufwen
 - S. 117: „… 2027 Budget Produkt Bezeichnung 1 11111 B01 Verwaltungssteuerung, Kreistag 11112 B01 Beschäftigtenvertretung 11114 B01 Demografiebeauftragter 11122 B01 Rechnungsprüfung 11183 B01 Kommunikation/Öffentlichkeitsarbeit 57311 B01 Wirtschaftliche Unternehmen 2 11115 B02 Controlling 11121 B02 Finanzmanagement 11132 B02 Vergabestelle 11141 B02 Personalmanagement 11142 B02 Rechtsangelegenheiten 11151 B02 …“
 - S. 127: „…,000 1,000 Energiemanagement Breitbandkoordinator/in 11 1,000 1,000 1,000 Datenschutzbeauftragte/r 11 1,000 1,000 0,897 Demografiebeauftragte/r 11 1,000 1,000 1,000 SGL Naturschutz, Wald- und 11 1,000 1,000 0,615 Forstaufsicht SB Landwirtschaft/ Düngemittel 11 1,000 1,000 1,000 SB Veterinärrecht 11 1,000 1,000 1,000 SGL Schulmanagement 11 1,000 1,000 1,000 SB IT-Systemadministration 11 7,000 6,000…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -1315,6 +1388,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.4 %; Personalanteil an den Aufwen
 - **Angabe Verwaltung (Fakt):** Pflichtaufgabe und freiwillige Aufgabe (614); Auftragsgrundlage: Organisationsanweisung ORGA 2017.04 vom 26.10.2017
 - **Produktbeschreibung** (614): Die Stabstelle ist eine zum 01.01.2018 neu gegründete Organisationseinheit mit der Absicht der Bündelung aller strategischen Aufgabenschwerpunkte wie - Jugendhilfeplanung, - Sozialplanung, - Beauftragter für Menschen mit Behinderung, - Regionale Koordination - REGIO Aktiv, - "gesonderte Beratung und Betreuung" - Integrationskoordination, - Interkulturelle Woche, - Integrationslotsen, - örtliches Teilhabemanagement.
 - **Ziele** (614): - Führungsunterstützung im Rahmen der strategischen Steuerung - Sozialmonitoring und regelmäßige Sozialberichterstattung und Bereitstellung von Daten für Entwicklungs- und Steuerungsprozesse - Bündelung kommunaler sozialer Planungen - Akquise und Koordinierung von Bundes- und Landes-Fördermitteln zur Unterstützung der Zielerreichung in bestimmten sozialen Handlungsfeldern
+
+Der Zuschussbedarf steigt 2027 um 4 TEUR auf 602 TEUR (Vorjahr 598 TEUR, +1 %; S. 616). Den Anstieg tragen vor allem Kostenerstattung vom Land (Ertrag −162 TEUR, Konto 448106, S. 615) und Zuweisungen vom Land - Personal (Ertrag −79 TEUR, Konto 414105, S. 615). Gegenläufig entwickelt sich Zuschüsse für lfd. Zwecke an übrige Bereiche (−166 TEUR, Konto 531809, S. 615). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 433 TEUR (−28 %).
 
 **Teilergebnisplan** (616)
 
@@ -1333,7 +1408,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 56.5 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414105 E | Zuweisungen vom Land - Personal | 356.948 | 555.000 | 476.000 | 231.400 | 0 | 0 | -79.000 ⚑ |
 | 414107 E | Zuweisungen für laufende Zwecke vom Land | 54.577 | 86.300 | 63.600 | 46.500 | 43.800 | 43.800 | -22.700 |
@@ -1395,7 +1470,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 56.5 %; Personalanteil an den Aufwen
 - S. 95: „… 33111.531840 Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen 20.204,00 22.000 22.000 35172 - 13.0055 Stabsstelle Soziale Steuerung - Koordination für Zugewanderte & Flüchtlinge 36.744,08 37.900 34.900Projektkosten 91,2 TEUR 35172 - 13.0056 Stabsstelle Soziale Steuerung - Regionale Koordination (REK) 3.548,63 20.000 18.900Projektkosten 144,6 TEUR 35172 - 13.0091 Stabsstelle Soziale Steuerung…“
 - S. 118: „… 35171 B06 Sonstige soziale Angelegenheiten - Schuldnerberatung 35172 B06 Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung 54711 B06 ÖPNV 7 34111 B07 Unterhaltsvorschussleistungen 36111 B07 Förderung von Kindern in Tageseinrichtungen und in Tagespflege §§ 22, 23 SGB VIII 36231 B07 Internationale Jugendarbeit 36251 B07 Sonstige Jugendarbeit 36311 B07 Jugendsozialarbeit, erzieherische…“
 
-**Auffälligkeiten (rechnerisch):** Konto 414105 Zuweisungen vom Land - Personal: 555.000 → 476.000 (-14.2 %) (615); Konto 448106 Kostenerstattung vom Land: 403.900 → 242.000 (-40.1 %) (615); Konto 501200 Dienstaufwendungen für tariflich Beschäftigte: 513.100 → 452.300 (-11.8 %) (615); Konto 531809 Zuschüsse für lfd. Zwecke an übrige Bereiche: 388.500 → 222.000 (-42.9 %) (615); Finanzplanung: Zuschussbedarf 2027 601.800 → 2030 433.000 (-28.0 %)
+**Auffälligkeiten [Muster]:** Konto 414105 Zuweisungen vom Land - Personal sinkt von 555 TEUR auf 476 TEUR (−79 TEUR, −14 %) (S. 615). Konto 448106 Kostenerstattung vom Land sinkt von 404 TEUR auf 242 TEUR (−162 TEUR, −40 %) (S. 615). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte sinkt von 513 TEUR auf 452 TEUR (−61 TEUR, −12 %) (S. 615). Konto 531809 Zuschüsse für lfd. Zwecke an übrige Bereiche sinkt von 388 TEUR auf 222 TEUR (−166 TEUR, −43 %) (S. 615). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung von 602 TEUR auf 433 TEUR (−169 TEUR, −28 %).
 
 **Bewertung:** – (Christian)
 
@@ -1408,6 +1483,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 56.5 %; Personalanteil an den Aufwen
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (522); Auftragsgrundlage: Sportförderrichtlinie des Landkreises
 - **Produktbeschreibung** (522): 259 Sportvereine mit 28.488 Mitgliedern und 43 verschiedenen Sportarten gibt es im Landkreis Saalekreis. - Förderung der Sportvereine und -verbände zur Unterstützung der Vereinsarbeit - Förderung des Breiten-, Freizeit- und Leistungssports - Veranstaltungen von Sportorganisationen, kommunale Sportveranstaltungen - Maßnahmen zur Förderung des Sports der nicht vereinsgebundenen Bevölkerung (Volkssport) Zur institutionellen Förderung gehören die Nachwuchsförderung, der Behindertensport sowie die Förderung des Ehrenamtes als Übungsleiter. Weiterhin werden verschiedene Projekte der Vereine, z. B. V…
 - **Ziele** (522): Förderung der Sportvereine, um ein steigendes Gesundheitsbewusstsein der Bevölkerung und den gesellschaftlichen Stellenwert des Sports zu erhöhen sowie um Anreize zur intensiven sportlichen Betätigung für die Jugend zu schaffen
+
+Der Zuschussbedarf sinkt 2027 um 25 TEUR auf 100 TEUR (Vorjahr 125 TEUR, −20 %; S. 523). Den Rückgang tragen vor allem Zuschüsse für lfd. Zwecke an übrige Bereiche (−25 TEUR, Konto 531800, S. 523). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 100 TEUR.
 
 **Teilergebnisplan** (523)
 
@@ -1422,7 +1499,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 414800 E | Zuschüsse für laufende Zwecke - übrige Bereiche | 383 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 531800 | Zuschüsse für lfd. Zwecke an übrige Bereiche | 99.716 | 125.000 | 100.000 | 100.000 | 100.000 | 100.000 | -25.000 |
@@ -1442,7 +1519,14 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 96: „… v.H. Förderung (Projektkosten 2027: 120,6 TEUR) 41431.verschiedene SK Gesundheitstag 4.316,50 2.000 2.000 42111.531800 Sportverbände 99.715,50 125.000 100.000 52311.531800 Denkmalpflege 50.000,00 50.000 50.000 55211.531703 Zuschuss an GESA mbH 8.000,00 8.000 8.000Betreibung der Schleuse Bad Dürrenberg 55411.531800 Zuschuss für naturschutzrechtliche Maßnahmen - Naturparke 12.584,60 16.000 16.000Na…“
 - S. 133: „…ntrolling 09a 2,000 2,000 2,000 Erzieher/in 09a 1,000 1,000 0,769 SB Denkmalschutz 09a 2,000 2,000 1,000 SB Kultur- und Sportförderung 09a 1,000 1,000 1,000 Musikschullehrer/in 09a 1,000 2,000 2,000 Objektleitung 09a 0,000 1,000 0,000 SB Hilfe zur Pflege 09a 6,000 6,000 5,000 SB Betreuungsbehörde 09a 1,000 1,000 0,000 SB Elternbeiträge 09a 4,000 4,000 3,949 Sozialarbeiter/in 09a 0,000 0,769 0,769 …“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Faktencheck** (Abgleich mit der Begründung der Verwaltung)
+
+- *Aussage der Verwaltung:* „Der Zuschuss für die Sportförderung verringert sich um 25,0 TEUR auf 100,0 TEUR. Eine Erhöhung auf 125,0 TEUR wurde vom Kreistag einmalig nur für das HHJ 2026 beschlossen.“ (S. 57).
+- *Zahlen:* Der Zuschussbedarf des Produkts sinkt von 125 TEUR (2026) auf 100 TEUR (2027) (S. 523); Anl. 1 zeigt für die Sportverbände dieselben Beträge (S. 96).
+- *Bewertung:* **bestätigt**. Betrag und Richtung stimmen.
+
+
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -1454,6 +1538,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 - **Konten:** 54711.531602,-54711.414114 (Ertragskonten mit −) · Einstufung Produkt 54711: gestaltbarer_Umfang
 - **Hinweis:** ÖPNV ist Pflicht im Ob
+
+Der Betrag steigt 2027 um 47 TEUR auf 3,4 Mio. EUR (Vorjahr 3,3 Mio. EUR, +1 %; S. 618). Den Anstieg tragen vor allem Zuschüsse für laufende Zwecke an sonstige öffentliche Sonderrechnungen (+1,5 Mio. EUR, Konto 54711.531602, S. 618). Gegenläufig entwickelt sich Zuweisungen vom Land - Investitionen im ÖPNV (+1,4 Mio. EUR, Konto 54711.414114, S. 618). Bis 2030 bleibt der Betrag laut Finanzplanung bei rund 3,5 Mio. EUR. Im Betrag stecken 500 TEUR Landesmittel nach § 8 ÖPNVG; der Landkreisanteil steigt von 2,8 Mio. EUR (2026) auf 2,9 Mio. EUR (2027) (+47 TEUR; S. 71). Durchgeleitete Investitionsmittel für die HAVAG (2027 2,8 Mio. EUR, Konto 414114, S. 618) sind herausgerechnet [R].
 
 | Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -1468,7 +1554,14 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 70: „…08.979,40 € Zahlung gesamt 8.000.000,00 € 9.164.000,00 € 9.455.000,00 € Der Landkreis Saalekreis hat die Leistungen der Linie 5 auf dem Gebiet des Saalekreises (Linie 5 SK) neu vergeben und dazu zum 01.01.2025 einen Öffentlichen Dienstleistungsauftrag über Straßenbahnleistungen mit einer Laufzeit von 15 Jahren mit der Halleschen Verkehrs-AG abge- schlossen. Die HAVAG legt dem Landkreis jährlich ei…“
 - S. 71: „…chrei- bungen. Die Erhöhung des Zuschussbedarfes resultiert in erster Linie aus der Sperrung der Brücken im Verlauf der Linie 5. Hier entstehen zusätzliche Kosten durch Abriss und dem zusätzlichen Schienenersatzverkehr notwendig ist. RE 2025 Plan 2026 Plan 2027 Anteil aus Mitteln § 8 ÖPNVG 437.851,44 € 500.000,00 € 500.000,00 € Landkreisanteil 2.383.064,56 € 2.844.300,00 € 2.891.000,00 € Zahlung g…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Faktencheck** (Abgleich mit der Begründung der Verwaltung)
+
+- *Aussage der Verwaltung:* „Die Erhöhung des Zuschussbedarfes resultiert in erster Linie aus der Sperrung der Brücken im Verlauf der Linie 5.“ (S. 71).
+- *Zahlen:* Der Landkreisanteil steigt von 2,8 Mio. EUR (2026) auf 2,9 Mio. EUR (2027) (+47 TEUR), die Zahlung insgesamt von 3,3 Mio. EUR auf 3,4 Mio. EUR (S. 71). Kosten für Abriss oder Schienenersatzverkehr sind im Plan nicht gesondert beziffert.
+- *Bewertung:* **nicht belegt**. Die Ursache wird genannt, aber nicht mit Zahlen unterlegt.
+
+
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -1477,6 +1570,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 ### 19. Gesellschafterzuschuss Mitteldeutscher Verkehrsverbund (MDV)
 
 - **Konten:** 54711.531600 (Ertragskonten mit −) · Einstufung Produkt 54711: gestaltbarer_Umfang
+
+Der Betrag steigt 2027 um 2 TEUR auf 137 TEUR (Vorjahr 135 TEUR, +1 %; S. 618). Bis 2030 steigt der Betrag laut Finanzplanung auf 148 TEUR (+8 %).
 
 | Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -1490,7 +1585,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 51: „…icht vor Oktober 2026 zu rechen. In der Haushaltsplanung für 2027 wurde die zu erwartende regelmäßige Tariferhöhung der MDV-Tarife zum 01.08.2027 berücksichtigt.…“
 - S. 55: „…ng: - 16,0 TEUR „Unternehmen Revier“ lt. Zweckvereinbarung zur Gestaltung eines zukunftsorientierten Strukturwandels im Mitteldeutschen Braunkohlerevier aus dem Jahr 2018 - Anteil an der Finanzierung eines externen Dienstleisters zur finanz- technischen Unterstützung und Controlling bei der Bewirtschaftung der Fördermittel sowie an den Personal- und Sachkosten. - 3,5 TEUR mitz GmbH Gründungsberatu…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -1499,6 +1594,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 ### 20. Investitionszuschuss Carl-von-Basedow-Klinikum
 
 - **Konten:** 57311.531506 (Ertragskonten mit −) · Einstufung Produkt 57311: gestaltbarer_Umfang
+
+Der Betrag bleibt 2027 mit 0 EUR nahezu unverändert (S. 301). Der Vorbericht nennt für 2025 einen Investitionszuschuss von 2,5 Mio. EUR (S. 19), das Konto zeigt 2,0 Mio. EUR (S. 301); die Differenz ist offen.
 
 | Produkt.Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -1512,7 +1609,14 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 19: „…husses in Höhe von 2,5 Mio. EUR im HHJ 2025 zur Finanzierung dringend erforderlicher Investitionen der Carl-von-Basedow-Klinikum Saalekreis gGmbH zur Sicherung einer bedarfsgerechten Krankenhausversorgung der Bevölkerung als nichtrückzahlbare Ausgleichsleistung erforderte gemäß § 103 (2) Nr. 3 KVG LSA die Erstellung eines Nachtragshaushaltsplanes. Da sich in den Budgets im Ergebnis des laufenden C…“
 - S. 20: „…gleich zum Vorjahr:  Mehrerträge FAG  Mehrerträge Bauordnungsamt  Minderbedarf für Investitionen an Carl-von-Basedow-Klinikum Saalekreis gGmbH  Minderbedarf Unterhaltung Infrastrukturvermögen  Minderbedarf Unterhaltung Grundstücke und bauliche Anlagen Auszahlungen für investive Maßnahmen wurden mit 28.184,4 TEUR veranschlagt. Die Finanzierung der Investitionen erfolgt aus:  der Investitionsp…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Faktencheck** (Abgleich mit der Begründung der Verwaltung)
+
+- *Aussage der Verwaltung:* „Investitionszuschuss in Höhe von 2,5 Mio. EUR im HHJ 2025 zur Finanzierung dringend erforderlicher Investitionen der Carl-von-Basedow-Klinikum Saalekreis gGmbH“ (S. 19).
+- *Zahlen:* Konto 57311.531506 zeigt im Ergebnis 2025 2,0 Mio. EUR (S. 301), Anl. 1 ebenfalls 2,0 Mio. EUR (S. 96).
+- *Bewertung:* **widersprüchlich**. Text und Zahlen des Plans weichen um 0,5 Mio. EUR voneinander ab.
+
+
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -1525,6 +1629,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Angabe Verwaltung (Fakt):** Die Förderung der Wohlfahrtspflege sowie der Fahrdienst für Menschen mit Behinderungen unterliegen verschiedenen gesetzlichen Grundlagen und Verpflichtungen: Rechtsgrundlage: § 11 und § 68 SGB XII, § 106 SGB XII, § 5 KVG LSA Abs. 1 Ziffer (3) - diese gesetzlichen Bestimmungen gelten für alle nachfol (597); Auftragsgrundlage: Richtlinie über die Gewährung von Zuwendungen zur Förderung von Maßnahmen der Träger der freien Wohlfahrtsverbände und gemeinnütziger Verbände und Vereine durch den Landkreis Saalekreis, Richtlinie für den Fahrdienst für Menschen mit Behinderungen des Landkreises
 - **Produktbeschreibung** (597): - zur Förderung der Wohlfahrtspflege werden Zuschüsse für Maßnahmen und Zuwendungen für gemeinnützige Verbände und Vereine erbracht - für Menschen mit Behinderungen und einem Schwerbehindertenausweis mit Merkzeichen aG wird ein Fahrdienst angeboten
 - **Ziele** (597): Sicherstellung eines vielfältigen Angebotes der Wohlfahrt Zuwendungen
+
+Der Zuschussbedarf sinkt 2027 um 2 TEUR auf 263 TEUR (Vorjahr 265 TEUR, −1 %; S. 599). Den Rückgang tragen vor allem Zuschüsse für lfd. Zwecke an übrige Bereiche - Institutionelle Förderung (−12 TEUR, Konto 531830, S. 598) und Beiträge zu Versorgungskassen für Beamte (−2 TEUR, Konto 502100, S. 598). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 282 TEUR (+7 %).
 
 **Teilergebnisplan** (599)
 
@@ -1541,7 +1647,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 501100 | Dienstaufwendungen für Beamte | 4.391 | 4.300 | 4.100 | 4.200 | 4.300 | 4.400 | -200 |
 | 501200 | Dienstaufwendungen für tariflich Beschäftigte | 24.543 | 24.300 | 25.000 | 25.500 | 26.200 | 26.700 | 700 |
@@ -1575,7 +1681,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 67: „…Evange- lischen Kirche in Deutschland und der Griechisch-Orthodoxen Metropolie. Die Initiative wird von Gewerkschaften, Wohlfahrtsverbänden, Kommunen, Migrationsbeiräten, Integrations- beauftragten und deutsch-ausländischen Initiativgruppen unterstützt und mitgetragen. Die Interkulturelle Woche hat das Ziel, das Zusammenleben von Einheimischen und Zugewander- ten zu verbessern. Sie kann persönlich…“
 - S. 86: „…,2 TEUR. Die Begründung liegt zum einen in den Mehraufwendungen in Höhe von 14,5 TEUR für Zuschüsse an freie Träger der Wohlfahrtspflege für die Erbringung der Suchberatung sowie für die Fachstelle für Suchtprävention. Zum anderen ergeben sich Mehraufwendungen durch Aus- laufen des ÖGD-Paktes, hier wurde bisher ein abgegrenzter Teil der Ausgaben (z.B. Honorare) über Fördermittel des ÖGD-Paktes abg…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -1587,6 +1693,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Einstufung T5:** Pflicht_eigen_gestaltbar / gestaltbarer_Umfang – AsylbLG § 5 Abs. 1 Satz 2 (Soll-Vorschrift, „soweit wie möglich“), § 10 AsylbLG (Zuständigkeit nach Landesrecht) (Sicherheit mittel)
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (587); Auftragsgrundlage: –
 - **Produktbeschreibung** (587): Der Landkreis führt Maßnahmen nach § 5 AsylbLG durch. Dabei handelt es sich um verpflichtende Arbeitsmaßnahmen für Leistungsempfänger nach dem AsylbLG. Sie helfen den Teilnehmenden dabei, ihren Tag zu strukturieren, ihre Fähigkeiten sinnvoll zu nutzen, Sprachkenntnisse zu erwerben und einen Beitrag zum Gemeinwohl zu leisten.
+
+Der Zuschussbedarf steigt 2027 um 6 TEUR auf 106 TEUR (Vorjahr 100 TEUR, +6 %; S. 588). Den Anstieg tragen vor allem Kostenerstattung vom Land (Ertrag −40 TEUR, Konto 448100, S. 588). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 106 TEUR.
 
 **Teilergebnisplan** (588)
 
@@ -1601,7 +1709,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 448100 E | Kostenerstattung vom Land | 0 | 40.000 | 0 | 0 | 0 | 0 | -40.000 |
 | 531800 | Zuschüsse für lfd. Zwecke an übrige Bereiche | 45.122 | 100.000 | 100.000 | 100.000 | 100.000 | 100.000 | 0 |
@@ -1627,7 +1735,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 118: „…twendiger persönlicher Bedarf 31331 B06 Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 AsylbLG 31341 B06 Arbeitsangelegenheiten nach § 5 AsylbLG 31342 B06 ZAST Arbeitsangelegenheiten nach § 5 AsylbLG 31351 B06 Sonstige Leistungen nach § 6 AsylbLG 31411 B06 Eingliederungshilfe nach SGB IX 33111 B06 Förderung von Trägern der Wohlfahrtspflege: laufende Zuwendungen 34311 B06 Betreuungsl…“
 - S. 534: „…bLG - notwendiger persönlicher Bedarf 31331 Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 AsylbLG 31341 Arbeitsangelegenheiten nach § 5 AsylbLG 31342 ZAST Arbeitsangelegenheiten nach § 5 AsylbLG 31351 sonstige Leistungen nach § 6 AsylbLG Produktgruppe 314: Eingliederungshilfe nach SGB IX Produkt: 31411 Eingliederungshilfe nach SGB IX Produktgruppe 331: Förderung von Trägern der Woh…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 
@@ -1643,6 +1751,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Hinweis:** Schulsport Pflicht, Vereinssport freiwillig
 - **Produktbeschreibung** (475): Die Mehrzweckhalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Mehrzweckhalle: - Baujahr: 2000 - Art der Halle: Drei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 3.279,50 m² - Parkplatz: vorhanden - Tribüne: vorhanden - Bühne: 7x14 m, 760 Stühle, 190 Tische, - besondere Räume: Vereinsraum, Fitnessraum, Gewichtheberraum, Boxraum
 - **Ziele** (475): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
+
+Der Zuschussbedarf sinkt 2027 um 158 TEUR auf 375 TEUR (Vorjahr 534 TEUR, −30 %; S. 477). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−100 TEUR, Konto 521102, S. 476) und Abschreibungen (−33 TEUR, Konto 571100, S. 477). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 384 TEUR.
 
 **Teilergebnisplan** (477)
 
@@ -1661,7 +1771,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 28.6 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 441102 E | Erträge aus Mieten u. Pachten | 0 | 1.000 | 500 | 500 | 500 | 500 | -500 |
 | 446109 E | Erstattungen von Versorgungs - und Versicherungsunterne | 3.584 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1718,7 +1828,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 28.6 %; Personalanteil an den Aufwen
 - S. 117: „…svolkshochschule Saalekreis 36711 B04 Schülerwohnheim Leuna 36712 B04 Schülerwohnheim Burg Wettin 42411 B04 Merseburger Rischmühlen-Halle 42412 B04 Mehrzweckhalle Querfurt 42413 B04 Turnhalle Dürerstraße Merseburg 42414 B04 Sporthalle Wettin 42415 B04 Sporthalle Landsberg 42416 B04 Zweifeldsporthalle Bad Dürrenberg 5 25211 B05 Kulturhistorisches Museum Schloss Merseburg 25212 B05 Burg Querfurt 252…“
 - S. 255: „…255 Anlage zum Teilplan 42411 Merseburger Rischmühlen- Halle A. Beamte Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Erläuterungen Laufbahngruppe/ gruppe Haushaltsjahres des laufenden besetzten Amtsbezeichnung 2027 Haushaltsjahres Stellen am 30.6 2026 des laufenden Haushaltsjahr…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 533.500 → 375.200 (-29.7 %) – über Schwelle E-011; Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we: 100.000 → 0 (-100.0 %) (476)
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 534 TEUR auf 375 TEUR (−158 TEUR, −30 %). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we sinkt von 100 TEUR auf 0 EUR (−100 TEUR, −100 %) (S. 476).
 
 **Bewertung:** – (Christian)
 
@@ -1732,6 +1842,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 28.6 %; Personalanteil an den Aufwen
 - **Hinweis:** Schulsport Pflicht, Vereinssport freiwillig
 - **Produktbeschreibung** (478): Die Mehrzweckhalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Mehrzweckhalle: - Baujahr: 1996 - Art der Halle: Drei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 2.455,00 m² - Parkplatz: vorhanden - Tribüne: vorhanden - besondere Räume: Vereinsraum, Fitnessraum
 - **Ziele** (478): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
+
+Der Zuschussbedarf sinkt 2027 um 586 TEUR auf 262 TEUR (Vorjahr 848 TEUR, −69 %; S. 480). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−570 TEUR, Konto 521102, S. 479) und Unterhaltung Grundstücke, bauliche Anlagen (−22 TEUR, Konto 521100, S. 479). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 269 TEUR.
 
 **Teilergebnisplan** (480)
 
@@ -1749,7 +1861,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.3 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 441102 E | Erträge aus Mieten u. Pachten | 0 | 600 | 600 | 600 | 600 | 600 | 0 |
 | 453100 E | Auflösung von Sonderposten | 1.967 | 1.000 | 300 | 300 | 300 | 300 | -700 |
@@ -1794,7 +1906,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.3 %; Personalanteil an den Aufwend
 - S. 101: „…alle 42411-521102-01.0556 Erstellung Brandschutzkonzept 100,0 0,0 0,0 0,0 0,0 42411-521102 gesamt 100,0 0,0 0,0 0,0 0,0 Mehrzweckhalle Querfurt 42412-521102-01.0257 Erneuerung Flachdach schadhafte Bitumenbahn (670 m²) 570,0 0,0 0,0 0,0 0,0 42412-521102 gesamt 570,0 0,0 0,0 0,0 0,0…“
 - S. 102: „…42413-521102-01.0158 Instandsetzung Hauptdach Turnhalle 100,0 0,0 0,0 0,0 0,0 42413-521102 gesamt 100,0 0,0 0,0 0,0 0,0 Mehrzweckhalle Wettin 42414-521102-01.0159 Belagsarbeiten Kegelbahn 0,0 0,0 75,0 0,0 0,0 42414-521102-01.0459 Notwendige Ertüchtigung eines 2. Rettungsweges 230,0 360,0 0,0 0,0 0,0 42414-521102 gesamt 230,0 360,0 75,0 0,0 0,0 Mehrzweckhalle Landsberg 42415-521102-01.0660 Heizung …“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 848.100 → 262.300 (-69.1 %) – über Schwelle E-011; Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we: 570.000 → 0 (-100.0 %) (479)
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 848 TEUR auf 262 TEUR (−586 TEUR, −69 %). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we sinkt von 570 TEUR auf 0 EUR (−570 TEUR, −100 %) (S. 479).
 
 **Bewertung:** – (Christian)
 
@@ -1808,6 +1920,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.3 %; Personalanteil an den Aufwend
 - **Hinweis:** Schulsport Pflicht, Vereinssport freiwillig
 - **Produktbeschreibung** (481): Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Sporthalle: - Baujahr: 2003 - Art der Halle: Zwei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 1.786,80 m² - Parkplatz: vorhanden - besondere Räume: Vereinsraum, Fitness- Gymnastikraum
 - **Ziele** (481): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
+
+Der Zuschussbedarf sinkt 2027 um 110 TEUR auf 157 TEUR (Vorjahr 268 TEUR, −41 %; S. 483). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−100 TEUR, Konto 521102, S. 482) und Unterhaltung Grundstücke, bauliche Anlagen (−9 TEUR, Konto 521100, S. 482). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 161 TEUR.
 
 **Teilergebnisplan** (483)
 
@@ -1825,7 +1939,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 20.4 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 446109 E | Erstattungen von Versorgungs - und Versicherungsunterne | 5.751 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 448800 E | Kostenerstattung von übrigen Bereichen | 1.625 | 3.000 | 4.800 | 4.800 | 4.800 | 4.800 | 1.800 |
@@ -1869,7 +1983,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 20.4 %; Personalanteil an den Aufwen
 - S. 257: „…257 Anlage zum Teilplan 42413 Turnhalle Dürerstraße Merseburg A. Beamte Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Erläuterungen Laufbahngruppe/ gruppe Haushaltsjahres des laufenden besetzten Amtsbezeichnung 2027 Haushaltsjahres Stellen am 30.6 2026 des laufenden Haushaltsj…“
 - S. 369: „…uktgruppe 424: Sportstätten Produkte: 42411 Merseburger Rischmühlen-Halle 42412 Mehrzweckhalle Querfurt 42413 Turnhalle Dürerstraße Merseburg 42414 Sporthalle Wettin 42415 Sporthalle Landsberg 42416 Zweifeldsporthalle Bad Dürrenberg…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 267.600 → 157.400 (-41.2 %) – über Schwelle E-011; Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we: 100.000 → 0 (-100.0 %) (482)
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 268 TEUR auf 157 TEUR (−110 TEUR, −41 %). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we sinkt von 100 TEUR auf 0 EUR (−100 TEUR, −100 %) (S. 482).
 
 **Bewertung:** – (Christian)
 
@@ -1883,6 +1997,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 20.4 %; Personalanteil an den Aufwen
 - **Hinweis:** Schulsport Pflicht, Vereinssport freiwillig
 - **Produktbeschreibung** (484): Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Sporthalle: - Baujahr: 1999 - Art der Halle: Drei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 2.352,00 m² - Parkplatz: vorhanden - Tribüne: vorhanden - besondere Räume: Vereinsraum, Fitnessraum, Kegelbahn
 - **Ziele** (484): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
+
+Der Zuschussbedarf steigt 2027 um 256 TEUR auf 623 TEUR (Vorjahr 366 TEUR, +70 %; S. 486). Den Anstieg tragen vor allem Erträge aus der Auflösung oder Herabsetzung von Rückstellungen - Bau (Ertrag −150 TEUR, Konto 458200, S. 485) und Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (+130 TEUR, Konto 521102, S. 485). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 302 TEUR (−51 %).
 
 **Teilergebnisplan** (486)
 
@@ -1900,7 +2016,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 6.3 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 441100 E | Erträge aus Mieten u. Pachten | 4.800 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 441102 E | Erträge aus Mieten u. Pachten | 365 | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 | 0 |
@@ -1954,7 +2070,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 6.3 %; Personalanteil an den Aufwend
 - S. 369: „…Produkte: 42411 Merseburger Rischmühlen-Halle 42412 Mehrzweckhalle Querfurt 42413 Turnhalle Dürerstraße Merseburg 42414 Sporthalle Wettin 42415 Sporthalle Landsberg 42416 Zweifeldsporthalle Bad Dürrenberg…“
 - S. 418: „…lburg -Baujahr 2023; Oberburg-Altbau; Haus 5 -Baujahr 1979 (ehem. Sek S Wettin) Typ Erfurt (1-zügig) Turnhalle: Nutzung Sporthalle Wettin (3 Felder) Schulaußengelände mit Pausenhof; Nutzung der Sportanlagen des Sportvereins Wettin an der Sporthalle als Sportfreifläche Unterrichtsschwerpunkt: Bildende Kunst, Design und digitale Medien Über die Lehrpläne hinausgehende bzw. vertiefende Kurse: 9. und …“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 366.200 → 622.600 (+70.0 %) – über Schwelle E-011; Konto 458200 Erträge aus der Auflösung oder Herabsetzung von Rü: 150.000 → 0 (-100.0 %) (485); Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we: 230.000 → 360.000 (+56.5 %) (485); Finanzplanung: Zuschussbedarf 2027 622.600 → 2030 302.200 (-51.5 %)
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 366 TEUR auf 623 TEUR (+256 TEUR, +70 %). Konto 458200 Erträge aus der Auflösung oder Herabsetzung von Rü sinkt von 150 TEUR auf 0 EUR (−150 TEUR, −100 %) (S. 485). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we steigt von 230 TEUR auf 360 TEUR (+130 TEUR, +57 %) (S. 485). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung von 623 TEUR auf 302 TEUR (−320 TEUR, −51 %).
 
 **Bewertung:** – (Christian)
 
@@ -1968,6 +2084,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 6.3 %; Personalanteil an den Aufwend
 - **Hinweis:** Schulsport Pflicht, Vereinssport freiwillig
 - **Produktbeschreibung** (487): Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Sporthalle: - Baujahr: 1995 - Art der Nutzfläche: Drei-Feldsporthalle (trennbar) - Größe der Nutzfläche: 1.854 m² - Parkplatz: vorhanden - Tribüne: vorhanden
 - **Ziele** (487): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsportes
+
+Der Zuschussbedarf sinkt 2027 um 227 TEUR auf 309 TEUR (Vorjahr 535 TEUR, −42 %; S. 489). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (−180 TEUR, Konto 521102, S. 488) und Unterhaltung Grundstücke, bauliche Anlagen (−25 TEUR, Konto 521100, S. 488). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 298 TEUR.
 
 **Teilergebnisplan** (489)
 
@@ -1985,7 +2103,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 453100 E | Auflösung von Sonderposten | 0 | 7.500 | 0 | 0 | 0 | 0 | -7.500 |
 | 458200 E | Erträge aus der Auflösung oder Herabsetzung von Rückste | 326 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -2037,7 +2155,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - S. 369: „…ger Rischmühlen-Halle 42412 Mehrzweckhalle Querfurt 42413 Turnhalle Dürerstraße Merseburg 42414 Sporthalle Wettin 42415 Sporthalle Landsberg 42416 Zweifeldsporthalle Bad Dürrenberg…“
 - S. 487: „…tnemyolped\R2H.AIKSAS\:C Teilergebnisplan 487 Haushaltsjahr 2027 Teilhaushalt 04 Schulen und Sport Produkt 04-42415 B04 Sporthalle Landsberg Produktverantwortung Personaleinsatz Amtsleiter Herr Bareither 1,513 VbE Objektwart Herr Blanco, Herr Thümig Produktbeschreibung Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführun…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 535.300 → 308.700 (-42.3 %) – über Schwelle E-011; Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we: 220.000 → 40.000 (-81.8 %) (488)
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 535 TEUR auf 309 TEUR (−227 TEUR, −42 %). Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we sinkt von 220 TEUR auf 40 TEUR (−180 TEUR, −82 %) (S. 488).
 
 **Bewertung:** – (Christian)
 
@@ -2051,6 +2169,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 - **Hinweis:** Schulsport Pflicht, Vereinssport freiwillig
 - **Produktbeschreibung** (490): Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur Durchführung von Sport- und Kulturveranstaltungen bereitgestellt. Besonderheiten der Sporthalle: - Baujahr: 2015/2016 - Art der Halle: Zwei-Feldsporthalle (trennbar) - Parkplatz: vorhanden
 - **Ziele** (490): - Absicherung des Schulsports - Förderung des Freizeit- und Wettkampfsports
+
+Der Zuschussbedarf sinkt 2027 um 93 TEUR auf 170 TEUR (Vorjahr 263 TEUR, −35 %; S. 492). Den Rückgang tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (−42 TEUR, Konto 501200, S. 491) und Wartung baulicher Anlagen (−21 TEUR, Konto 521101, S. 491). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 174 TEUR.
 
 **Teilergebnisplan** (492)
 
@@ -2068,7 +2188,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 21.8 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 441102 E | Erträge aus Mieten u. Pachten | 370 | 600 | 400 | 400 | 400 | 400 | -200 |
 | 446101 E | Ersatzleistungen für Schadensfälle/ Regressansprüche | 7.128 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -2110,7 +2230,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 21.8 %; Personalanteil an den Aufwen
 - S. 34: „…ücke Schwarzeiche Oberwünsch 70,0 TEUR (gesamt 2024-2028 - 1.215,0 TEUR)  K 2176 - Kreuzungsvereinbarung mit LSBB L187 Bad Dürrenberg 270,0 TEUR  Verpflichtungsermächtigungen Im Haushaltsplan 2027 sind Verpflichtungsermächtigungen in Höhe von 34.080,1 TEUR ver- anschlagt. Dies betrifft folgende Bereiche:  Hochbau 30.050,0 TEUR  Tiefbau 3.060,1 TEUR  Brand- und Katastrophenschutzamt 750,0 TEUR…“
 - S. 49: „…25 - 2027 zur Förderung der drei First-Responder-Einheiten im Landkreis Saalekreis und deren Weiterleitung an die Stadt Bad Dürrenberg und Stadt Mücheln beschlossen.  Produkt 12711 - Rettungsdienst Der Rettungsdienst ist in Erträgen und Aufwendungen vollständig ausgeglichen. Der DRK KV Merseburg-Querfurt e. V. und der ASB RV Halle/Bitterfeld e. V. sind als Konzes- sionäre für den Landkreis Saalek…“
 
-**Auffälligkeiten (rechnerisch):** Zuschussbedarf 263.300 → 170.400 (-35.3 %) – über Schwelle E-011
+**Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 263 TEUR auf 170 TEUR (−93 TEUR, −35 %).
 
 **Bewertung:** – (Christian)
 
@@ -2124,6 +2244,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 21.8 %; Personalanteil an den Aufwen
 - **Hinweis:** Pflicht nur für Fachklassen, sonst freiwillig (Angabe Verwaltung)
 - **Produktbeschreibung** (469): Das Schülerwohnheim beherbergt Schüler, die einen Bildungsgang an den Berufsbildenden Schulen des Saalekreises am Hauptstandort Leuna besuchen und deren Hauptwohnsitz jedoch keine tägliche Hin- und Rückfahrt ermöglicht. Die Begleitung der Jugendlichen sowie die Unterstützung des Reifeprozesses erfolgt durch Betreuer. Im Schülerwohnheim Leuna stehen 110 Wohnheimplätze in 39 Zimmern zur Verfügung. Die privatrechtlich zu entrichtenden Entgelte für einen Wohnheimplatz sind in der Entgeltordnung des Saalekreises geregelt.
 - **Ziele** (469): Unterstützung des schulischen Bildungs- und Erziehungsauftrages. Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in Schule und Beruf.
+
+Der Zuschussbedarf sinkt 2027 um 11 TEUR auf 535 TEUR (Vorjahr 546 TEUR, −2 %; S. 471). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen (−29 TEUR, Konto 521100, S. 470) und Erwerb geringwertiger Vermögensgegenstände (−15 TEUR, Konto 525200, S. 470). Gegenläufig entwickelt sich Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung (+60 TEUR, Konto 521102, S. 470). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 496 TEUR (−7 %).
 
 **Teilergebnisplan** (471)
 
@@ -2142,7 +2264,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 17.9 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 441100 E | Erträge aus Mieten u. Pachten | 107.946 | 100.000 | 108.000 | 108.000 | 108.000 | 108.000 | 8.000 |
 | 446100 E | Sonstige privatrechtliche Leistungsentgelte | 10 | 100 | 100 | 100 | 100 | 100 | 0 |
@@ -2202,7 +2324,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 17.9 %; Personalanteil an den Aufwen
 - S. 109: „… 0,0 22 % Eigenanteil Burg Querfurt 25212-Q096100-01.2923 0,0 0,0 0,0 0,0 0,0 Zuwegung, Parkplatz eventuell 2031: 401.0 Schülerwohnheim Leuna Strangsanierung Bäder Rohre aus Friatherm einschl. 36711-Q096100-01.0654 0,0 0,0 0,0 0,0 0,0 Malerarbeiten und Netzwerk Merseburger Rischmühlenhalle 42411-Q096100-01.0356 0,0 0,0 0,0 0,0 0,0 Erneuerung Trinkwassernetz Zuweisungen vom Land 0,0 0,0 0,0 0,0 0,0…“
 - S. 116: „…Neubau Berufsbildende Schulen Leuna 23111 082200 06 0 15.000 0 0 02027: Ausstattung 14 Räume nach Sanierung der Fenster Schülerwohnheim Leuna 36711 082200 06 0 4.000 0 0 02027: Sportgeräte Zentrale schulbezogene Leistungen 24321 073100 06 180.000 0 0 0 0 082200 06 120.000 120.000 120.000 120.000 120.0002027-2030: Ausstattung aller schulischen Einrichtungen 012109 06 20.000 0 0 13.000 02027-2030: I…“
 
-**Auffälligkeiten (rechnerisch):** Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we: 0 → 60.000 (neu) (470)
+**Auffälligkeiten [Muster]:** Konto 521102 Unterhaltung Grundstücke, bauliche Anlagen ohne we steigt von 0 EUR auf 60 TEUR (+60 TEUR) (S. 470).
 
 **Bewertung:** – (Christian)
 
@@ -2216,6 +2338,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 17.9 %; Personalanteil an den Aufwen
 - **Hinweis:** Pflicht nur für Kunstklassen, sonst freiwillig (Angabe Verwaltung)
 - **Produktbeschreibung** (472): Das Schülerwohnheim beherbergt Schüler, die das Gymnasium in Wettin und nahezu ausschließlich die Kunstklassen an diesem Gymnasium besuchen und überwiegend nicht aus dem Saalekreis stammen, somit eine Hin- und Rückfahrt nach Hause nicht zumutbar ist. Die sogenannten Kunstklassen werden am Burg-Gymnasium Wettin geführt. Das Burg-Gymnasium Wettin ist die einzige Schule in Sachsen-Anhalt, die einen vom Kultusministerium genehmigten inhaltlichen Schwerpunkt "Bildende Kunst" führen darf und stellt damit landesweit eine Besonderheit dar. Neben der normalen gymnasialen Ausbildung ab der 5. Klasse wer…
 - **Ziele** (472): Unterstützung des schulischen Bildungs- und Erziehungsauftrages. Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in Schule und Beruf. Einhei Ergebnis Plan Plan Grundzahlen Plan 2027 Plan 2028 Plan 2030 t 2025 2026 2029 Bewirtschaftungskosten € -83.287,75 -99.700,00 -105.400,00 -105.400,00 -105.400,00 -105.400,00 Bruttogrundfläche qm 2.388,00 2.388,00 2.388,00 2.388,00 2.388,00 2.388,00
+
+Der Zuschussbedarf steigt 2027 um 48 TEUR auf 458 TEUR (Vorjahr 411 TEUR, +12 %; S. 474). Den Anstieg tragen vor allem Dienstaufwendungen für tariflich Beschäftigte (+37 TEUR, Konto 501200, S. 473) und Beheizung und Warmwasserbereitung (+8 TEUR, Konto 524101, S. 473). Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung bei rund 481 TEUR.
 
 **Teilergebnisplan** (474)
 
@@ -2234,7 +2358,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 10.4 %; Personalanteil an den Aufwen
 
 **Sachkonten** (nur Konten mit Wert ≠ 0; E = Ertrag)
 
-| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Δ 26→27 |
+| Konto | Bezeichnung | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränderung 2026 zu 2027 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 441100 E | Erträge aus Mieten u. Pachten | 52.672 | 48.000 | 50.000 | 50.000 | 50.000 | 50.000 | 2.000 |
 | 446100 E | Sonstige privatrechtliche Leistungsentgelte | 168 | 200 | 200 | 200 | 200 | 200 | 0 |
@@ -2277,7 +2401,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 10.4 %; Personalanteil an den Aufwen
 - S. 109: „… 0,0 22 % Eigenanteil Burg Querfurt 25212-Q096100-01.2923 0,0 0,0 0,0 0,0 0,0 Zuwegung, Parkplatz eventuell 2031: 401.0 Schülerwohnheim Leuna Strangsanierung Bäder Rohre aus Friatherm einschl. 36711-Q096100-01.0654 0,0 0,0 0,0 0,0 0,0 Malerarbeiten und Netzwerk Merseburger Rischmühlenhalle 42411-Q096100-01.0356 0,0 0,0 0,0 0,0 0,0 Erneuerung Trinkwassernetz Zuweisungen vom Land 0,0 0,0 0,0 0,0 0,0…“
 - S. 116: „…Neubau Berufsbildende Schulen Leuna 23111 082200 06 0 15.000 0 0 02027: Ausstattung 14 Räume nach Sanierung der Fenster Schülerwohnheim Leuna 36711 082200 06 0 4.000 0 0 02027: Sportgeräte Zentrale schulbezogene Leistungen 24321 073100 06 180.000 0 0 0 0 082200 06 120.000 120.000 120.000 120.000 120.0002027-2030: Ausstattung aller schulischen Einrichtungen 012109 06 20.000 0 0 13.000 02027-2030: I…“
 
-**Auffälligkeiten (rechnerisch):** keine über der Schwelle.
+**Auffälligkeiten [Muster]:** keine über der Schwelle E-011.
 
 **Bewertung:** – (Christian)
 

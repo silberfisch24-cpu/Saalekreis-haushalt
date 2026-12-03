@@ -672,8 +672,8 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.1 %; Personalanteil an den Aufwen
 **Faktencheck** (Abgleich mit der Begründung der Verwaltung)
 
 - *Aussage der Verwaltung:* „Übernahme Honorarkräfte, Musikschullehrer/ in 09c 15,500 13,365 bis 31.12.2027 vorbehaltlich Kreistagsbeschluss“ (S. 279).
-- *Zahlen:* Das Tarifkonto 501200 der drei Musikschulen liegt im Ist 2025 bei 2,5 Mio. EUR, im Ansatz 2026 bei 2,1 Mio. EUR und 2027 bei 2,6 Mio. EUR (S. 510, 513, 517). Die Honorarkonten 501900 sind klein (2027 zusammen 13 TEUR) und sinken 2027 nicht (S. 510, 513, 517) [R].;teilweise
-- *Bewertung:* **Die Stellen erklären das Personalniveau 2027, aber die Lehrkräfte waren schon 2025 tariflich beschäftigt**.  erklärungsbedürftig ist eher der niedrige Ansatz 2026.
+- *Zahlen:* Das Tarifkonto 501200 der drei Musikschulen liegt im Ist 2025 bei 2,5 Mio. EUR, im Ansatz 2026 bei 2,1 Mio. EUR und 2027 bei 2,6 Mio. EUR (S. 510, 513, 517). Die Honorarkonten 501900 sind klein (2027 zusammen 13 TEUR) und sinken 2027 nicht (S. 510, 513, 517) [R].
+- *Bewertung:* **teilweise**. Die Stellen erklären das Personalniveau 2027, aber die Lehrkräfte waren schon 2025 tariflich beschäftigt; erklärungsbedürftig ist eher der niedrige Ansatz 2026.
 
 
 **Auffälligkeiten [Muster]:** Der Zuschussbedarf ändert sich 2027 über der Schwelle E-011: von 838 TEUR auf 1,2 Mio. EUR (+318 TEUR, +38 %). Konto 501200 Dienstaufwendungen für tariflich Beschäftigte steigt von 943 TEUR auf 1,2 Mio. EUR (+273 TEUR, +29 %) (S. 510). Konto 503200 Beiträge zur gesetzlichen Sozialversicherung - tar steigt von 186 TEUR auf 256 TEUR (+70 TEUR, +37 %) (S. 510). [R] Zuschussbedarf 2027 je „Schüler“ (Plan 775, S. 509): 1.491 EUR.

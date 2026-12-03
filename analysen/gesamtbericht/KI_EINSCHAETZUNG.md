@@ -1,5 +1,5 @@
 <!--
-Handgeschrieben von Thread T8 (KI) am 03.12.2026 (geprüft nach Anl.-4-Fix PR #47) zu DB-Stand db_sha256: 3b12841cb4be
+Handgeschrieben von Thread T8 (KI) am 03.12.2026 (geprüft nach PR #47 und #74) zu DB-Stand db_sha256: 607176e1417b
 Wird von erzeuge_bericht.py als Abschnitt 6 eingefügt. Ändert sich die DB, warnt der Generator; dann Zahlen neu prüfen.
 Regeln: nur Zahlen, die im Bericht (Abschnitte 1–4) oder in out/*.csv mit Beleg stehen; Einschätzungen als solche formulieren.
 -->

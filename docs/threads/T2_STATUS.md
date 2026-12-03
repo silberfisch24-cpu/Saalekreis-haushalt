@@ -235,3 +235,9 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Anschluss: Ansatz 2024 laut HH2024_KF S. 116 = Ansatz 2024 laut HH2025_T1 S. 122 (Erträge 427.657.200, Aufwendungen 429.768.400, Jahresergebnis −2.111.200). Budgets 02 und 09 weisen in HH 2025 für 2024 andere Ansätze aus (Verschiebung 1.317.000 € Aufwand von 02 nach 09, Summe gleich) – Fakt aus beiden Drucken, Ursache nicht erläutert.
 - Freigabe maschinenlesbar (Hinweis P): `pruefung` enthält je DB Zeilen `pruef_art='Freigabe'`, `ergebnis='nicht freigegeben'` für ungeprüfte Tabellen (2025/2026: stelle, anlage_zeile, kennzahl; 2024: wert „freigegeben mit Einschränkung“, Budget 10 fehlt). Konfiguration `NICHT_FREI` in build_db.py.
 - `data/zeitreihe/` umfasst jetzt HH 2024–2027.
+
+## 2026-12-03 Nachtschicht – Eckwerte Jahresabschlüsse 2023/2024 (H4)
+- `scripts/extract_ja.py` → `data/ja/ja_eckwerte.csv` (354 Werte): Bilanz (alle Positionen Aktiva/Passiva mit Vorjahr; u. a. Rücklagen, Sonderposten, Rückstellungen, Verbindlichkeiten), Ergebnisrechnung (ordentlich/außerordentlich/Jahresergebnis, Plan/Ergebnis/Abweichung), Finanzrechnung (lfd. Verwaltung, Investition, Finanzierung; Plan/Ist). dokument_id nach T9-Konvention `REG_<Datei>`, Seite = PDF-Seite.
+- Prüfungen in `data/ja/ja_pruefungen.txt`: 21/21 ok (Aktiva = Passiva je Stichtag, Bilanz 2024 Vorjahresspalte = Bilanz 2023, Erträge − Aufwendungen = Ergebnis, Ein − Aus = Saldo).
+- `plan_ist.csv` hat jetzt `ist_lt_jahresabschluss` (Gesamtzeilen 9/17/18/22, 2023/2024). Jahresergebnis: 2023 −1.232.562,31 €, 2024 +5.481.490,00 € (JA) = Ergebnisspalte der Pläne.
+- Druckfehler Quelle: Bilanz 2023 Pos. 2.3.2 „3.249.331.11“ (Punkt statt Komma), als 3.249.331,11 gelesen.

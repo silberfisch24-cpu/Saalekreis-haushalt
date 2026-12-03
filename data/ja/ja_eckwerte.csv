@@ -1,0 +1,355 @@
+ja_jahr;rechenwerk;abschnitt;position;spalte;betrag_eur;dokument_id;seite;roh
+2023;Bilanz;Aktiva;1.1 Immaterielles Vermögen;31.12.2022;14191892.64;REG_2023_JA_Jahresabschluss;12;14.191.892,64
+2023;Bilanz;Aktiva;1.1 Immaterielles Vermögen;31.12.2023;20403155.34;REG_2023_JA_Jahresabschluss;12;20.403.155,34
+2023;Bilanz;Aktiva;Summe: Immaterielles Vermögen;31.12.2022;14191892.64;REG_2023_JA_Jahresabschluss;12;14.191.892,64
+2023;Bilanz;Aktiva;Summe: Immaterielles Vermögen;31.12.2023;20403155.34;REG_2023_JA_Jahresabschluss;12;20.403.155,34
+2023;Bilanz;Aktiva;1.2.1 unbebaute Grundstücke u. grundstücksgleiche Rechte;31.12.2022;352916.57;REG_2023_JA_Jahresabschluss;12;352.916,57
+2023;Bilanz;Aktiva;1.2.1 unbebaute Grundstücke u. grundstücksgleiche Rechte;31.12.2023;352916.57;REG_2023_JA_Jahresabschluss;12;352.916,57
+2023;Bilanz;Aktiva;1.2.2 bebaute Grundstücke und grundstücksgleiche Rechte;31.12.2022;110288374.93;REG_2023_JA_Jahresabschluss;12;110.288.374,93
+2023;Bilanz;Aktiva;1.2.2 bebaute Grundstücke und grundstücksgleiche Rechte;31.12.2023;121617222.31;REG_2023_JA_Jahresabschluss;12;121.617.222,31
+2023;Bilanz;Aktiva;1.2.3 Infrastrukturvermögen;31.12.2022;62291202.87;REG_2023_JA_Jahresabschluss;12;62.291.202,87
+2023;Bilanz;Aktiva;1.2.3 Infrastrukturvermögen;31.12.2023;58975098.49;REG_2023_JA_Jahresabschluss;12;58.975.098,49
+2023;Bilanz;Aktiva;1.2.4 Bauten auf fremdem Grund und Boden;31.12.2022;11948.07;REG_2023_JA_Jahresabschluss;12;11.948,07
+2023;Bilanz;Aktiva;1.2.4 Bauten auf fremdem Grund und Boden;31.12.2023;9277.58;REG_2023_JA_Jahresabschluss;12;9.277,58
+2023;Bilanz;Aktiva;1.2.5 Kunstgegenstände, Kulturdenkmäler;31.12.2022;3747494.71;REG_2023_JA_Jahresabschluss;12;3.747.494,71
+2023;Bilanz;Aktiva;1.2.5 Kunstgegenstände, Kulturdenkmäler;31.12.2023;3747494.71;REG_2023_JA_Jahresabschluss;12;3.747.494,71
+2023;Bilanz;Aktiva;1.2.6 Maschinen und technische Anlagen, Fahrzeuge;31.12.2022;1494553.84;REG_2023_JA_Jahresabschluss;12;1.494.553,84
+2023;Bilanz;Aktiva;1.2.6 Maschinen und technische Anlagen, Fahrzeuge;31.12.2023;2024492.8;REG_2023_JA_Jahresabschluss;12;2.024.492,80
+2023;Bilanz;Aktiva;1.2.7 Betriebs- und Geschäftsausstattung;31.12.2022;9719117.68;REG_2023_JA_Jahresabschluss;12;9.719.117,68
+2023;Bilanz;Aktiva;1.2.7 Betriebs- und Geschäftsausstattung;31.12.2023;11372853.32;REG_2023_JA_Jahresabschluss;12;11.372.853,32
+2023;Bilanz;Aktiva;1.2.8 geleistete Anzahlungen, Anlagen im Bau;31.12.2022;25243185.71;REG_2023_JA_Jahresabschluss;12;25.243.185,71
+2023;Bilanz;Aktiva;1.2.8 geleistete Anzahlungen, Anlagen im Bau;31.12.2023;18236498.27;REG_2023_JA_Jahresabschluss;12;18.236.498,27
+2023;Bilanz;Aktiva;Summe: Sachanlagevermögen;31.12.2022;213148794.38;REG_2023_JA_Jahresabschluss;12;213.148.794,38
+2023;Bilanz;Aktiva;Summe: Sachanlagevermögen;31.12.2023;216335854.05;REG_2023_JA_Jahresabschluss;12;216.335.854,05
+2023;Bilanz;Aktiva;1.3.1 Anteile an verbundenen Unternehmen;31.12.2022;19664867.88;REG_2023_JA_Jahresabschluss;12;19.664.867,88
+2023;Bilanz;Aktiva;1.3.1 Anteile an verbundenen Unternehmen;31.12.2023;19664867.88;REG_2023_JA_Jahresabschluss;12;19.664.867,88
+2023;Bilanz;Aktiva;1.3.2 Beteiligungen;31.12.2022;465921.43;REG_2023_JA_Jahresabschluss;12;465.921,43
+2023;Bilanz;Aktiva;1.3.2 Beteiligungen;31.12.2023;465921.43;REG_2023_JA_Jahresabschluss;12;465.921,43
+2023;Bilanz;Aktiva;1.3.3 Sondervermögen;31.12.2022;1.0;REG_2023_JA_Jahresabschluss;12;1,00
+2023;Bilanz;Aktiva;1.3.3 Sondervermögen;31.12.2023;1.0;REG_2023_JA_Jahresabschluss;12;1,00
+2023;Bilanz;Aktiva;1.3.4 Ausleihungen;31.12.2022;10635032.45;REG_2023_JA_Jahresabschluss;12;10.635.032,45
+2023;Bilanz;Aktiva;1.3.4 Ausleihungen;31.12.2023;10580485.45;REG_2023_JA_Jahresabschluss;12;10.580.485,45
+2023;Bilanz;Aktiva;1.3.5 Wertpapiere;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;12;0,00
+2023;Bilanz;Aktiva;1.3.5 Wertpapiere;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;12;0,00
+2023;Bilanz;Aktiva;Summe: Finanzanlagen;31.12.2022;30765822.76;REG_2023_JA_Jahresabschluss;12;30.765.822,76
+2023;Bilanz;Aktiva;Summe: Finanzanlagen;31.12.2023;30711275.76;REG_2023_JA_Jahresabschluss;12;30.711.275,76
+2023;Bilanz;Aktiva;Summe: Anlagevermögen;31.12.2022;258106509.78;REG_2023_JA_Jahresabschluss;12;258.106.509,78
+2023;Bilanz;Aktiva;Summe: Anlagevermögen;31.12.2023;267450285.15;REG_2023_JA_Jahresabschluss;12;267.450.285,15
+2023;Bilanz;Aktiva;2.1 Vorräte;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;12;0,00
+2023;Bilanz;Aktiva;2.1 Vorräte;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;12;0,00
+2023;Bilanz;Aktiva;2.2 öffentlich-rechtliche Forderungen;31.12.2022;26155859.67;REG_2023_JA_Jahresabschluss;12;26.155.859,67
+2023;Bilanz;Aktiva;2.2 öffentlich-rechtliche Forderungen;31.12.2023;26722744.36;REG_2023_JA_Jahresabschluss;12;26.722.744,36
+2023;Bilanz;Aktiva;2.2.1 öffentlich-rechtliche Forderungen aus Dienstleistungen;31.12.2022;1129561.9;REG_2023_JA_Jahresabschluss;12;1.129.561,90
+2023;Bilanz;Aktiva;2.2.1 öffentlich-rechtliche Forderungen aus Dienstleistungen;31.12.2023;1366167.68;REG_2023_JA_Jahresabschluss;12;1.366.167,68
+2023;Bilanz;Aktiva;2.2.2 sonstige öffentlich-rechtliche Forderungen;31.12.2022;25026297.77;REG_2023_JA_Jahresabschluss;12;25.026.297,77
+2023;Bilanz;Aktiva;2.2.2 sonstige öffentlich-rechtliche Forderungen;31.12.2023;25356576.68;REG_2023_JA_Jahresabschluss;12;25.356.576,68
+2023;Bilanz;Aktiva;2.3 privatrechtliche Forderungen, sonstige Vermögens- gegenstände;31.12.2022;3338046.27;REG_2023_JA_Jahresabschluss;12;3.338.046,27
+2023;Bilanz;Aktiva;2.3 privatrechtliche Forderungen, sonstige Vermögens- gegenstände;31.12.2023;4117392.6;REG_2023_JA_Jahresabschluss;12;4.117.392,60
+2023;Bilanz;Aktiva;2.3.1 privatrechtliche Forderungen aus Lieferungen und Leistungen;31.12.2022;88715.16;REG_2023_JA_Jahresabschluss;12;88.715,16
+2023;Bilanz;Aktiva;2.3.1 privatrechtliche Forderungen aus Lieferungen und Leistungen;31.12.2023;92264.74;REG_2023_JA_Jahresabschluss;12;92.264,74
+2023;Bilanz;Aktiva;2.3.2 sonstige privatrechtliche Forderungen;31.12.2022;3249331.11;REG_2023_JA_Jahresabschluss;12;3.249.331.11
+2023;Bilanz;Aktiva;2.3.2 sonstige privatrechtliche Forderungen;31.12.2023;4025127.86;REG_2023_JA_Jahresabschluss;12;4.025.127,86
+2023;Bilanz;Aktiva;2.3.3 sonstige Vermögensgegenstände;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;12;0,00
+2023;Bilanz;Aktiva;2.3.3 sonstige Vermögensgegenstände;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;12;0,00
+2023;Bilanz;Aktiva;2.4 liquide Mittel;31.12.2022;48032133.98;REG_2023_JA_Jahresabschluss;12;48.032.133,98
+2023;Bilanz;Aktiva;2.4 liquide Mittel;31.12.2023;40849571.39;REG_2023_JA_Jahresabschluss;12;40.849.571,39
+2023;Bilanz;Aktiva;2.4.1 Sichteinlagen bei Banken und Kreditinstituten;31.12.2022;36810503.27;REG_2023_JA_Jahresabschluss;12;36.810.503,27
+2023;Bilanz;Aktiva;2.4.1 Sichteinlagen bei Banken und Kreditinstituten;31.12.2023;1764758.66;REG_2023_JA_Jahresabschluss;12;1.764.758,66
+2023;Bilanz;Aktiva;2.4.2 sonstige Einlagen;31.12.2022;11000000.0;REG_2023_JA_Jahresabschluss;12;11.000.000,00
+2023;Bilanz;Aktiva;2.4.2 sonstige Einlagen;31.12.2023;38900000.0;REG_2023_JA_Jahresabschluss;12;38.900.000,00
+2023;Bilanz;Aktiva;2.4.3 Bargeld;31.12.2022;221630.71;REG_2023_JA_Jahresabschluss;12;221.630,71
+2023;Bilanz;Aktiva;2.4.3 Bargeld;31.12.2023;184812.73;REG_2023_JA_Jahresabschluss;12;184.812,73
+2023;Bilanz;Aktiva;Summe: Umlaufvermögen;31.12.2022;77526039.92;REG_2023_JA_Jahresabschluss;12;77.526.039,92
+2023;Bilanz;Aktiva;Summe: Umlaufvermögen;31.12.2023;71689708.35;REG_2023_JA_Jahresabschluss;12;71.689.708,35
+2023;Bilanz;Aktiva;3. aktive Rechnungsabgrenzungsposten;31.12.2022;8245842.33;REG_2023_JA_Jahresabschluss;12;8.245.842,33
+2023;Bilanz;Aktiva;3. aktive Rechnungsabgrenzungsposten;31.12.2023;9187346.56;REG_2023_JA_Jahresabschluss;12;9.187.346,56
+2023;Bilanz;Aktiva;4. nicht durch Eigenkapital gedeckter Fehlbetrag;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;12;0,00
+2023;Bilanz;Aktiva;4. nicht durch Eigenkapital gedeckter Fehlbetrag;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;12;0,00
+2023;Bilanz;Aktiva;Summe AKTIVA;31.12.2022;343878392.03;REG_2023_JA_Jahresabschluss;12;343.878.392,03
+2023;Bilanz;Aktiva;Summe AKTIVA;31.12.2023;348327340.06;REG_2023_JA_Jahresabschluss;12;348.327.340,06
+2023;Bilanz;Passiva;1.1 Rücklagen;31.12.2022;115757481.74;REG_2023_JA_Jahresabschluss;13;115.757.481,74
+2023;Bilanz;Passiva;1.1 Rücklagen;31.12.2023;119471824.58;REG_2023_JA_Jahresabschluss;13;119.471.824,58
+2023;Bilanz;Passiva;1.1.1 Rücklage aus der Eröffnungsbilanz;31.12.2022;48125838.22;REG_2023_JA_Jahresabschluss;13;48.125.838,22
+2023;Bilanz;Passiva;1.1.1 Rücklage aus der Eröffnungsbilanz;31.12.2023;48089068.72;REG_2023_JA_Jahresabschluss;13;48.089.068,72
+2023;Bilanz;Passiva;1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses;31.12.2022;66615650.04;REG_2023_JA_Jahresabschluss;13;66.615.650,04
+2023;Bilanz;Passiva;1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses;31.12.2023;70366762.38;REG_2023_JA_Jahresabschluss;13;70.366.762,38
+2023;Bilanz;Passiva;1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses;31.12.2022;1015993.48;REG_2023_JA_Jahresabschluss;13;1.015.993,48
+2023;Bilanz;Passiva;1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses;31.12.2023;1015993.48;REG_2023_JA_Jahresabschluss;13;1.015.993,48
+2023;Bilanz;Passiva;1.2 Sonderrücklagen;31.12.2022;14352279.38;REG_2023_JA_Jahresabschluss;13;14.352.279,38
+2023;Bilanz;Passiva;1.2 Sonderrücklagen;31.12.2023;16039894.18;REG_2023_JA_Jahresabschluss;13;16.039.894,18
+2023;Bilanz;Passiva;1.3 Ergebnisvortrag;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;1.3 Ergebnisvortrag;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;1.4 Jahresergebnis Jahresüberschuss/ Jahresfehlbetrag);31.12.2022;5438727.14;REG_2023_JA_Jahresabschluss;13;5.438.727,14
+2023;Bilanz;Passiva;1.4 Jahresergebnis Jahresüberschuss/ Jahresfehlbetrag);31.12.2023;-1232562.31;REG_2023_JA_Jahresabschluss;13;-1.232.562,31
+2023;Bilanz;Passiva;Summe: Eigenkapital;31.12.2022;135548488.26;REG_2023_JA_Jahresabschluss;13;135.548.488,26
+2023;Bilanz;Passiva;Summe: Eigenkapital;31.12.2023;134279156.45;REG_2023_JA_Jahresabschluss;13;134.279.156,45
+2023;Bilanz;Passiva;2.1 Sonderposten aus Zuwendungen;31.12.2022;91576130.6;REG_2023_JA_Jahresabschluss;13;91.576.130,60
+2023;Bilanz;Passiva;2.1 Sonderposten aus Zuwendungen;31.12.2023;95868146.14;REG_2023_JA_Jahresabschluss;13;95.868.146,14
+2023;Bilanz;Passiva;2.2 Sonderposten aus Beiträgen;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;2.2 Sonderposten aus Beiträgen;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;2.3 Sonderposten für den Gebührenausgleich;31.12.2022;3732741.46;REG_2023_JA_Jahresabschluss;13;3.732.741,46
+2023;Bilanz;Passiva;2.3 Sonderposten für den Gebührenausgleich;31.12.2023;3724187.93;REG_2023_JA_Jahresabschluss;13;3.724.187,93
+2023;Bilanz;Passiva;2.4 Sonderposten aus Anzahlungen;31.12.2022;26861323.65;REG_2023_JA_Jahresabschluss;13;26.861.323,65
+2023;Bilanz;Passiva;2.4 Sonderposten aus Anzahlungen;31.12.2023;25875729.2;REG_2023_JA_Jahresabschluss;13;25.875.729,20
+2023;Bilanz;Passiva;2.5 sonstige Sonderposten;31.12.2022;12667429.23;REG_2023_JA_Jahresabschluss;13;12.667.429,23
+2023;Bilanz;Passiva;2.5 sonstige Sonderposten;31.12.2023;12125178.27;REG_2023_JA_Jahresabschluss;13;12.125.178,27
+2023;Bilanz;Passiva;Summe: Sonderposten;31.12.2022;134837624.94;REG_2023_JA_Jahresabschluss;13;134.837.624,94
+2023;Bilanz;Passiva;Summe: Sonderposten;31.12.2023;137593241.54;REG_2023_JA_Jahresabschluss;13;137.593.241,54
+2023;Bilanz;Passiva;3.1 Rückstellungen für Pensionen und Beihilfen;31.12.2022;610095.0;REG_2023_JA_Jahresabschluss;13;610.095,00
+2023;Bilanz;Passiva;3.1 Rückstellungen für Pensionen und Beihilfen;31.12.2023;594706.0;REG_2023_JA_Jahresabschluss;13;594.706,00
+2023;Bilanz;Passiva;3.2 Rückstellungen für die Rekultivierung und Nachsorge von Abfalldeponien;31.12.2022;1500098.39;REG_2023_JA_Jahresabschluss;13;1.500.098,39
+2023;Bilanz;Passiva;3.2 Rückstellungen für die Rekultivierung und Nachsorge von Abfalldeponien;31.12.2023;1474567.94;REG_2023_JA_Jahresabschluss;13;1.474.567,94
+2023;Bilanz;Passiva;3.3 Rückstellungen für die Sanierung von Altlasten;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;3.3 Rückstellungen für die Sanierung von Altlasten;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;3.4 Rückstellungen für unterlassene Instandhaltungen;31.12.2022;761011.29;REG_2023_JA_Jahresabschluss;13;761.011,29
+2023;Bilanz;Passiva;3.4 Rückstellungen für unterlassene Instandhaltungen;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;3.5 sonstige Rückstellungen;31.12.2022;2929508.94;REG_2023_JA_Jahresabschluss;13;2.929.508,94
+2023;Bilanz;Passiva;3.5 sonstige Rückstellungen;31.12.2023;3455346.9;REG_2023_JA_Jahresabschluss;13;3.455.346,90
+2023;Bilanz;Passiva;3.5.1 Rückstellung aus Altersteilzeit, abzugeltender Urlaubsanspruch und ähnliche Maßnahmen;31.12.2022;909356.41;REG_2023_JA_Jahresabschluss;13;909.356,41
+2023;Bilanz;Passiva;3.5.1 Rückstellung aus Altersteilzeit, abzugeltender Urlaubsanspruch und ähnliche Maßnahmen;31.12.2023;588415.66;REG_2023_JA_Jahresabschluss;13;588.415,66
+2023;Bilanz;Passiva;3.5.2 ungewisse Verbindlichkeiten des Finanzausgleichs und aus Steuer- und Sonderabgabenschuldverhältnissen;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;3.5.2 ungewisse Verbindlichkeiten des Finanzausgleichs und aus Steuer- und Sonderabgabenschuldverhältnissen;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;3.5.3 drohende Verpflichtungen aus anhängigen Gerichtsverfahren;31.12.2022;468100.66;REG_2023_JA_Jahresabschluss;13;468.100,66
+2023;Bilanz;Passiva;3.5.3 drohende Verpflichtungen aus anhängigen Gerichtsverfahren;31.12.2023;398125.68;REG_2023_JA_Jahresabschluss;13;398.125,68
+2023;Bilanz;Passiva;3.5.4 drohende Verluste aus schwebenden Geschäften;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;3.5.4 drohende Verluste aus schwebenden Geschäften;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;3.5.5 sonstige Verpflichtungen gegenüber Dritten oder aufgrund von Rechtsvorschrift;31.12.2022;1552051.87;REG_2023_JA_Jahresabschluss;13;1.552.051,87
+2023;Bilanz;Passiva;3.5.5 sonstige Verpflichtungen gegenüber Dritten oder aufgrund von Rechtsvorschrift;31.12.2023;2468805.56;REG_2023_JA_Jahresabschluss;13;2.468.805,56
+2023;Bilanz;Passiva;Summe: Rückstellungen;31.12.2022;5800713.62;REG_2023_JA_Jahresabschluss;13;5.800.713,62
+2023;Bilanz;Passiva;Summe: Rückstellungen;31.12.2023;5524620.84;REG_2023_JA_Jahresabschluss;13;5.524.620,84
+2023;Bilanz;Passiva;4.1 Anleihen;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;4.1 Anleihen;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsförderungsmaßnahmen;31.12.2022;44006891.08;REG_2023_JA_Jahresabschluss;13;44.006.891,08
+2023;Bilanz;Passiva;4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsförderungsmaßnahmen;31.12.2023;44897395.79;REG_2023_JA_Jahresabschluss;13;44.897.395,79
+2023;Bilanz;Passiva;4.3 Verbindlichkeiten aus Liquiditätskrediten;31.12.2022;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;4.3 Verbindlichkeiten aus Liquiditätskrediten;31.12.2023;0.0;REG_2023_JA_Jahresabschluss;13;0,00
+2023;Bilanz;Passiva;4.4 Verbindlichkeiten aus Vorgängen, die Kreditaufnahmen wirtschaftlich gleichkommen;31.12.2022;60169.5;REG_2023_JA_Jahresabschluss;13;60.169,50
+2023;Bilanz;Passiva;4.4 Verbindlichkeiten aus Vorgängen, die Kreditaufnahmen wirtschaftlich gleichkommen;31.12.2023;55795.5;REG_2023_JA_Jahresabschluss;13;55.795,50
+2023;Bilanz;Passiva;4.5 Verbindlichkeiten aus Lieferungen und Leistungen;31.12.2022;5019860.85;REG_2023_JA_Jahresabschluss;13;5.019.860,85
+2023;Bilanz;Passiva;4.5 Verbindlichkeiten aus Lieferungen und Leistungen;31.12.2023;4297358.04;REG_2023_JA_Jahresabschluss;13;4.297.358,04
+2023;Bilanz;Passiva;4.6 Verbindlichkeiten aus Transferleistungen;31.12.2022;9130238.66;REG_2023_JA_Jahresabschluss;13;9.130.238,66
+2023;Bilanz;Passiva;4.6 Verbindlichkeiten aus Transferleistungen;31.12.2023;8818985.63;REG_2023_JA_Jahresabschluss;13;8.818.985,63
+2023;Bilanz;Passiva;4.7 sonstige Verbindlichkeiten;31.12.2022;3232932.41;REG_2023_JA_Jahresabschluss;13;3.232.932,41
+2023;Bilanz;Passiva;4.7 sonstige Verbindlichkeiten;31.12.2023;3750073.99;REG_2023_JA_Jahresabschluss;13;3.750.073,99
+2023;Bilanz;Passiva;Summe: Verbindlichkeiten;31.12.2022;61450092.5;REG_2023_JA_Jahresabschluss;13;61.450.092,50
+2023;Bilanz;Passiva;Summe: Verbindlichkeiten;31.12.2023;61819608.95;REG_2023_JA_Jahresabschluss;13;61.819.608,95
+2023;Bilanz;Passiva;5. passive Rechnungsabgrenzungsposten;31.12.2022;6241472.71;REG_2023_JA_Jahresabschluss;13;6.241.472,71
+2023;Bilanz;Passiva;5. passive Rechnungsabgrenzungsposten;31.12.2023;9110712.28;REG_2023_JA_Jahresabschluss;13;9.110.712,28
+2023;Bilanz;Passiva;Summe PASSIVA;31.12.2022;343878392.03;REG_2023_JA_Jahresabschluss;13;343.878.392,03
+2023;Bilanz;Passiva;Summe PASSIVA;31.12.2023;348327340.06;REG_2023_JA_Jahresabschluss;13;348.327.340,06
+2023;Ergebnisrechnung;Ordentliches Ergebnis;Erträge;Plan 2023;399412600.0;REG_2023_JA_Jahresabschluss;52;399.412.600
+2023;Ergebnisrechnung;Ordentliches Ergebnis;Erträge;Ergebnis 2023;394501991.91;REG_2023_JA_Jahresabschluss;52;394.501.991,91
+2023;Ergebnisrechnung;Ordentliches Ergebnis;Erträge;Abweichung 2023;-4910608.09;REG_2023_JA_Jahresabschluss;52;-4.910.608,09
+2023;Ergebnisrechnung;Ordentliches Ergebnis;Aufwendungen;Plan 2023;417167800.0;REG_2023_JA_Jahresabschluss;52;417.167.800
+2023;Ergebnisrechnung;Ordentliches Ergebnis;Aufwendungen;Ergebnis 2023;395734554.22;REG_2023_JA_Jahresabschluss;52;395.734.554,22
+2023;Ergebnisrechnung;Ordentliches Ergebnis;Aufwendungen;Abweichung 2023;-21433245.78;REG_2023_JA_Jahresabschluss;52;-21.433.245,78
+2023;Ergebnisrechnung;Ordentliches Ergebnis;Ergebnis;Plan 2023;-17755200.0;REG_2023_JA_Jahresabschluss;52;-17.755.200
+2023;Ergebnisrechnung;Ordentliches Ergebnis;Ergebnis;Ergebnis 2023;-1232562.31;REG_2023_JA_Jahresabschluss;52;-1.232.562,31
+2023;Ergebnisrechnung;Ordentliches Ergebnis;Ergebnis;Abweichung 2023;16522637.69;REG_2023_JA_Jahresabschluss;52;16.522.637,69
+2023;Ergebnisrechnung;Außerordentliches Ergebnis;Erträge;Plan 2023;0.0;REG_2023_JA_Jahresabschluss;52;0,00
+2023;Ergebnisrechnung;Außerordentliches Ergebnis;Erträge;Ergebnis 2023;0.0;REG_2023_JA_Jahresabschluss;52;0,00
+2023;Ergebnisrechnung;Außerordentliches Ergebnis;Erträge;Abweichung 2023;0.0;REG_2023_JA_Jahresabschluss;52;0,00
+2023;Ergebnisrechnung;Außerordentliches Ergebnis;Aufwendungen;Plan 2023;0.0;REG_2023_JA_Jahresabschluss;52;0,00
+2023;Ergebnisrechnung;Außerordentliches Ergebnis;Aufwendungen;Ergebnis 2023;0.0;REG_2023_JA_Jahresabschluss;52;0,00
+2023;Ergebnisrechnung;Außerordentliches Ergebnis;Aufwendungen;Abweichung 2023;0.0;REG_2023_JA_Jahresabschluss;52;0,00
+2023;Ergebnisrechnung;Außerordentliches Ergebnis;Ergebnis;Plan 2023;0.0;REG_2023_JA_Jahresabschluss;52;0,00
+2023;Ergebnisrechnung;Außerordentliches Ergebnis;Ergebnis;Ergebnis 2023;0.0;REG_2023_JA_Jahresabschluss;52;0,00
+2023;Ergebnisrechnung;Außerordentliches Ergebnis;Ergebnis;Abweichung 2023;0.0;REG_2023_JA_Jahresabschluss;52;0,00
+2023;Ergebnisrechnung;Jahresergebnis;Jahresergebnis;Plan 2023;-17755200.0;REG_2023_JA_Jahresabschluss;52;-17.755.200
+2023;Ergebnisrechnung;Jahresergebnis;Jahresergebnis;Ergebnis 2023;-1232562.31;REG_2023_JA_Jahresabschluss;52;-1.232.562,31
+2023;Ergebnisrechnung;Jahresergebnis;Jahresergebnis;Abweichung 2023;16522637.69;REG_2023_JA_Jahresabschluss;52;16.522.637,69
+2023;Finanzrechnung;Laufende Verwaltungstätigkeit;Einzahlungen;Plan 2023;389109100.0;REG_2023_JA_Jahresabschluss;87;389.109.100,00
+2023;Finanzrechnung;Laufende Verwaltungstätigkeit;Einzahlungen;Ist 2023;382338359.1;REG_2023_JA_Jahresabschluss;87;382.338.359,10
+2023;Finanzrechnung;Laufende Verwaltungstätigkeit;Auszahlungen;Plan 2023;400607100.0;REG_2023_JA_Jahresabschluss;87;400.607.100,00
+2023;Finanzrechnung;Laufende Verwaltungstätigkeit;Auszahlungen;Ist 2023;381836890.39;REG_2023_JA_Jahresabschluss;87;381.836.890,39
+2023;Finanzrechnung;Laufende Verwaltungstätigkeit;Saldo;Plan 2023;-11498000.0;REG_2023_JA_Jahresabschluss;87;-11.498.000,00
+2023;Finanzrechnung;Laufende Verwaltungstätigkeit;Saldo;Ist 2023;501468.71;REG_2023_JA_Jahresabschluss;87;501.468,71
+2023;Finanzrechnung;Investitionstätigkeit;Einzahlungen;Plan 2023;7135200.0;REG_2023_JA_Jahresabschluss;88;7.135.200,00
+2023;Finanzrechnung;Investitionstätigkeit;Einzahlungen;Ist 2023;12051547.19;REG_2023_JA_Jahresabschluss;88;12.051.547,19
+2023;Finanzrechnung;Investitionstätigkeit;Auszahlungen;Plan 2023;14980500.0;REG_2023_JA_Jahresabschluss;88;14.980.500,00
+2023;Finanzrechnung;Investitionstätigkeit;Auszahlungen;Ist 2023;20711692.08;REG_2023_JA_Jahresabschluss;88;20.711.692,08
+2023;Finanzrechnung;Investitionstätigkeit;Saldo;Plan 2023;-7845300.0;REG_2023_JA_Jahresabschluss;88;-7.845.300,00
+2023;Finanzrechnung;Investitionstätigkeit;Saldo;Ist 2023;-8660144.89;REG_2023_JA_Jahresabschluss;88;-8.660.144,89
+2023;Finanzrechnung;Finanzierungstätigkeit;Einzahlungen;Plan 2023;4248000.0;REG_2023_JA_Jahresabschluss;89;4.248.000,00
+2023;Finanzrechnung;Finanzierungstätigkeit;Einzahlungen;Ist 2023;4950584.51;REG_2023_JA_Jahresabschluss;89;4.950.584,51
+2023;Finanzrechnung;Finanzierungstätigkeit;Auszahlungen;Plan 2023;4492800.0;REG_2023_JA_Jahresabschluss;89;4.492.800,00
+2023;Finanzrechnung;Finanzierungstätigkeit;Auszahlungen;Ist 2023;3902438.2;REG_2023_JA_Jahresabschluss;89;3.902.438,20
+2023;Finanzrechnung;Finanzierungstätigkeit;Saldo;Plan 2023;-244800.0;REG_2023_JA_Jahresabschluss;89;-244.800,00
+2023;Finanzrechnung;Finanzierungstätigkeit;Saldo;Ist 2023;1048146.31;REG_2023_JA_Jahresabschluss;89;1.048.146,31
+2024;Bilanz;Aktiva;1.1 Immaterielles Vermögen;31.12.2023;20403155.34;REG_2024_JA_Jahresabschluss;12;20.403.155,34
+2024;Bilanz;Aktiva;1.1 Immaterielles Vermögen;31.12.2024;21715718.2;REG_2024_JA_Jahresabschluss;12;21.715.718,20
+2024;Bilanz;Aktiva;Summe: Immaterielles Vermögen;31.12.2023;20403155.34;REG_2024_JA_Jahresabschluss;12;20.403.155,34
+2024;Bilanz;Aktiva;Summe: Immaterielles Vermögen;31.12.2024;21715718.2;REG_2024_JA_Jahresabschluss;12;21.715.718,20
+2024;Bilanz;Aktiva;1.2.1 unbebaute Grundstücke u. grundstücksgleiche Rechte;31.12.2023;352916.57;REG_2024_JA_Jahresabschluss;12;352.916,57
+2024;Bilanz;Aktiva;1.2.1 unbebaute Grundstücke u. grundstücksgleiche Rechte;31.12.2024;352916.57;REG_2024_JA_Jahresabschluss;12;352.916,57
+2024;Bilanz;Aktiva;1.2.2 bebaute Grundstücke und grundstücksgleiche Rechte;31.12.2023;121617222.31;REG_2024_JA_Jahresabschluss;12;121.617.222,31
+2024;Bilanz;Aktiva;1.2.2 bebaute Grundstücke und grundstücksgleiche Rechte;31.12.2024;121920159.11;REG_2024_JA_Jahresabschluss;12;121.920.159,11
+2024;Bilanz;Aktiva;1.2.3 Infrastrukturvermögen;31.12.2023;58975098.49;REG_2024_JA_Jahresabschluss;12;58.975.098,49
+2024;Bilanz;Aktiva;1.2.3 Infrastrukturvermögen;31.12.2024;59049765.89;REG_2024_JA_Jahresabschluss;12;59.049.765,89
+2024;Bilanz;Aktiva;1.2.4 Bauten auf fremdem Grund und Boden;31.12.2023;9277.58;REG_2024_JA_Jahresabschluss;12;9.277,58
+2024;Bilanz;Aktiva;1.2.4 Bauten auf fremdem Grund und Boden;31.12.2024;6676.51;REG_2024_JA_Jahresabschluss;12;6.676,51
+2024;Bilanz;Aktiva;1.2.5 Kunstgegenstände, Kulturdenkmäler;31.12.2023;3747494.71;REG_2024_JA_Jahresabschluss;12;3.747.494,71
+2024;Bilanz;Aktiva;1.2.5 Kunstgegenstände, Kulturdenkmäler;31.12.2024;3748954.58;REG_2024_JA_Jahresabschluss;12;3.748.954,58
+2024;Bilanz;Aktiva;1.2.6 Maschinen und technische Anlagen, Fahrzeuge;31.12.2023;2024492.8;REG_2024_JA_Jahresabschluss;12;2.024.492,80
+2024;Bilanz;Aktiva;1.2.6 Maschinen und technische Anlagen, Fahrzeuge;31.12.2024;2299029.8;REG_2024_JA_Jahresabschluss;12;2.299.029,80
+2024;Bilanz;Aktiva;1.2.7 Betriebs- und Geschäftsausstattung;31.12.2023;11372853.32;REG_2024_JA_Jahresabschluss;12;11.372.853,32
+2024;Bilanz;Aktiva;1.2.7 Betriebs- und Geschäftsausstattung;31.12.2024;21072367.92;REG_2024_JA_Jahresabschluss;12;21.072.367,92
+2024;Bilanz;Aktiva;1.2.8 geleistete Anzahlungen, Anlagen im Bau;31.12.2023;18236498.27;REG_2024_JA_Jahresabschluss;12;18.236.498,27
+2024;Bilanz;Aktiva;1.2.8 geleistete Anzahlungen, Anlagen im Bau;31.12.2024;14930786.44;REG_2024_JA_Jahresabschluss;12;14.930.786,44
+2024;Bilanz;Aktiva;Summe: Sachanlagevermögen;31.12.2023;216335854.05;REG_2024_JA_Jahresabschluss;12;216.335.854,05
+2024;Bilanz;Aktiva;Summe: Sachanlagevermögen;31.12.2024;223380656.82;REG_2024_JA_Jahresabschluss;12;223.380.656,82
+2024;Bilanz;Aktiva;1.3.1 Anteile an verbundenen Unternehmen;31.12.2023;19664867.88;REG_2024_JA_Jahresabschluss;12;19.664.867,88
+2024;Bilanz;Aktiva;1.3.1 Anteile an verbundenen Unternehmen;31.12.2024;19611670.38;REG_2024_JA_Jahresabschluss;12;19.611.670,38
+2024;Bilanz;Aktiva;1.3.2 Beteiligungen;31.12.2023;465921.43;REG_2024_JA_Jahresabschluss;12;465.921,43
+2024;Bilanz;Aktiva;1.3.2 Beteiligungen;31.12.2024;465921.43;REG_2024_JA_Jahresabschluss;12;465.921,43
+2024;Bilanz;Aktiva;1.3.3 Sondervermögen;31.12.2023;1.0;REG_2024_JA_Jahresabschluss;12;1,00
+2024;Bilanz;Aktiva;1.3.3 Sondervermögen;31.12.2024;1.0;REG_2024_JA_Jahresabschluss;12;1,00
+2024;Bilanz;Aktiva;1.3.4 Ausleihungen;31.12.2023;10580485.45;REG_2024_JA_Jahresabschluss;12;10.580.485,45
+2024;Bilanz;Aktiva;1.3.4 Ausleihungen;31.12.2024;8437274.65;REG_2024_JA_Jahresabschluss;12;8.437.274,65
+2024;Bilanz;Aktiva;1.3.5 Wertpapiere;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;12;0,00
+2024;Bilanz;Aktiva;1.3.5 Wertpapiere;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;12;0,00
+2024;Bilanz;Aktiva;Summe: Finanzanlagen;31.12.2023;30711275.76;REG_2024_JA_Jahresabschluss;12;30.711.275,76
+2024;Bilanz;Aktiva;Summe: Finanzanlagen;31.12.2024;28514867.46;REG_2024_JA_Jahresabschluss;12;28.514.867,46
+2024;Bilanz;Aktiva;Summe: Anlagevermögen;31.12.2023;267450285.15;REG_2024_JA_Jahresabschluss;12;267.450.285,15
+2024;Bilanz;Aktiva;Summe: Anlagevermögen;31.12.2024;273611242.48;REG_2024_JA_Jahresabschluss;12;273.611.242,48
+2024;Bilanz;Aktiva;2.1 Vorräte;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;12;0,00
+2024;Bilanz;Aktiva;2.1 Vorräte;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;12;0,00
+2024;Bilanz;Aktiva;2.2 öffentlich-rechtliche Forderungen;31.12.2023;26722744.36;REG_2024_JA_Jahresabschluss;12;26.722.744,36
+2024;Bilanz;Aktiva;2.2 öffentlich-rechtliche Forderungen;31.12.2024;57528951.26;REG_2024_JA_Jahresabschluss;12;57.528.951,26
+2024;Bilanz;Aktiva;2.2.1 öffentlich-rechtliche Forderungen aus Dienstleistungen;31.12.2023;1366167.68;REG_2024_JA_Jahresabschluss;12;1.366.167,68
+2024;Bilanz;Aktiva;2.2.1 öffentlich-rechtliche Forderungen aus Dienstleistungen;31.12.2024;1365264.88;REG_2024_JA_Jahresabschluss;12;1.365.264,88
+2024;Bilanz;Aktiva;2.2.2 sonstige öffentlich-rechtliche Forderungen;31.12.2023;25356576.68;REG_2024_JA_Jahresabschluss;12;25.356.576,68
+2024;Bilanz;Aktiva;2.2.2 sonstige öffentlich-rechtliche Forderungen;31.12.2024;56163686.38;REG_2024_JA_Jahresabschluss;12;56.163.686,38
+2024;Bilanz;Aktiva;2.3 privatrechtliche Forderungen, sonstige Vermögens- gegenstände;31.12.2023;4117392.6;REG_2024_JA_Jahresabschluss;12;4.117.392,60
+2024;Bilanz;Aktiva;2.3 privatrechtliche Forderungen, sonstige Vermögens- gegenstände;31.12.2024;3099280.9;REG_2024_JA_Jahresabschluss;12;3.099.280,90
+2024;Bilanz;Aktiva;2.3.1 privatrechtliche Forderungen aus Lieferungen und Leistungen;31.12.2023;92264.74;REG_2024_JA_Jahresabschluss;12;92.264,74
+2024;Bilanz;Aktiva;2.3.1 privatrechtliche Forderungen aus Lieferungen und Leistungen;31.12.2024;294995.02;REG_2024_JA_Jahresabschluss;12;294.995,02
+2024;Bilanz;Aktiva;2.3.2 sonstige privatrechtliche Forderungen;31.12.2023;4025127.86;REG_2024_JA_Jahresabschluss;12;4.025.127,86
+2024;Bilanz;Aktiva;2.3.2 sonstige privatrechtliche Forderungen;31.12.2024;2797120.41;REG_2024_JA_Jahresabschluss;12;2.797.120,41
+2024;Bilanz;Aktiva;2.3.3 sonstige Vermögensgegenstände;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;12;0,00
+2024;Bilanz;Aktiva;2.3.3 sonstige Vermögensgegenstände;31.12.2024;7165.47;REG_2024_JA_Jahresabschluss;12;7.165,47
+2024;Bilanz;Aktiva;2.4 liquide Mittel;31.12.2023;40849571.39;REG_2024_JA_Jahresabschluss;12;40.849.571,39
+2024;Bilanz;Aktiva;2.4 liquide Mittel;31.12.2024;45716591.19;REG_2024_JA_Jahresabschluss;12;45.716.591,19
+2024;Bilanz;Aktiva;2.4.1 Sichteinlagen bei Banken und Kreditinstituten;31.12.2023;1764758.66;REG_2024_JA_Jahresabschluss;12;1.764.758,66
+2024;Bilanz;Aktiva;2.4.1 Sichteinlagen bei Banken und Kreditinstituten;31.12.2024;5514400.54;REG_2024_JA_Jahresabschluss;12;5.514.400,54
+2024;Bilanz;Aktiva;2.4.2 sonstige Einlagen;31.12.2023;38900000.0;REG_2024_JA_Jahresabschluss;12;38.900.000,00
+2024;Bilanz;Aktiva;2.4.2 sonstige Einlagen;31.12.2024;40000000.0;REG_2024_JA_Jahresabschluss;12;40.000.000,00
+2024;Bilanz;Aktiva;2.4.3 Bargeld;31.12.2023;184812.73;REG_2024_JA_Jahresabschluss;12;184.812,73
+2024;Bilanz;Aktiva;2.4.3 Bargeld;31.12.2024;202190.65;REG_2024_JA_Jahresabschluss;12;202.190,65
+2024;Bilanz;Aktiva;Summe: Umlaufvermögen;31.12.2023;71689708.35;REG_2024_JA_Jahresabschluss;12;71.689.708,35
+2024;Bilanz;Aktiva;Summe: Umlaufvermögen;31.12.2024;106344823.35;REG_2024_JA_Jahresabschluss;12;106.344.823,35
+2024;Bilanz;Aktiva;3. aktive Rechnungsabgrenzungsposten;31.12.2023;9187346.56;REG_2024_JA_Jahresabschluss;12;9.187.346,56
+2024;Bilanz;Aktiva;3. aktive Rechnungsabgrenzungsposten;31.12.2024;10142558.72;REG_2024_JA_Jahresabschluss;12;10.142.558,72
+2024;Bilanz;Aktiva;4. nicht durch Eigenkapital gedeckter Fehlbetrag;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;12;0,00
+2024;Bilanz;Aktiva;4. nicht durch Eigenkapital gedeckter Fehlbetrag;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;12;0,00
+2024;Bilanz;Aktiva;Summe AKTIVA;31.12.2023;348327340.06;REG_2024_JA_Jahresabschluss;12;348.327.340,06
+2024;Bilanz;Aktiva;Summe AKTIVA;31.12.2024;390098624.55;REG_2024_JA_Jahresabschluss;12;390.098.624,55
+2024;Bilanz;Passiva;1.1 Rücklagen;31.12.2023;119471824.58;REG_2024_JA_Jahresabschluss;13;119.471.824,58
+2024;Bilanz;Passiva;1.1 Rücklagen;31.12.2024;122122699.47;REG_2024_JA_Jahresabschluss;13;122.122.699,47
+2024;Bilanz;Passiva;1.1.1 Rücklage aus der Eröffnungsbilanz;31.12.2023;48089068.72;REG_2024_JA_Jahresabschluss;13;48.089.068,72
+2024;Bilanz;Passiva;1.1.1 Rücklage aus der Eröffnungsbilanz;31.12.2024;48091521.22;REG_2024_JA_Jahresabschluss;13;48.091.521,22
+2024;Bilanz;Passiva;1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses;31.12.2023;70366762.38;REG_2024_JA_Jahresabschluss;13;70.366.762,38
+2024;Bilanz;Passiva;1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses;31.12.2024;73015184.77;REG_2024_JA_Jahresabschluss;13;73.015.184,77
+2024;Bilanz;Passiva;1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses;31.12.2023;1015993.48;REG_2024_JA_Jahresabschluss;13;1.015.993,48
+2024;Bilanz;Passiva;1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses;31.12.2024;1015993.48;REG_2024_JA_Jahresabschluss;13;1.015.993,48
+2024;Bilanz;Passiva;1.2 Sonderrücklagen;31.12.2023;16039894.18;REG_2024_JA_Jahresabschluss;13;16.039.894,18
+2024;Bilanz;Passiva;1.2 Sonderrücklagen;31.12.2024;12158909.48;REG_2024_JA_Jahresabschluss;13;12.158.909,48
+2024;Bilanz;Passiva;1.3 Ergebnisvortrag;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;1.3 Ergebnisvortrag;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;1.4 Jahresergebnis Jahresüberschuss/ Jahresfehlbetrag);31.12.2023;-1232562.31;REG_2024_JA_Jahresabschluss;13;-1.232.562,31
+2024;Bilanz;Passiva;1.4 Jahresergebnis Jahresüberschuss/ Jahresfehlbetrag);31.12.2024;5481490.0;REG_2024_JA_Jahresabschluss;13;5.481.490,00
+2024;Bilanz;Passiva;Summe: Eigenkapital;31.12.2023;134279156.45;REG_2024_JA_Jahresabschluss;13;134.279.156,45
+2024;Bilanz;Passiva;Summe: Eigenkapital;31.12.2024;139763098.95;REG_2024_JA_Jahresabschluss;13;139.763.098,95
+2024;Bilanz;Passiva;2.1 Sonderposten aus Zuwendungen;31.12.2023;95868146.14;REG_2024_JA_Jahresabschluss;13;95.868.146,14
+2024;Bilanz;Passiva;2.1 Sonderposten aus Zuwendungen;31.12.2024;105633731.63;REG_2024_JA_Jahresabschluss;13;105.633.731,63
+2024;Bilanz;Passiva;2.2 Sonderposten aus Beiträgen;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;2.2 Sonderposten aus Beiträgen;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;2.3 Sonderposten für den Gebührenausgleich;31.12.2023;3724187.93;REG_2024_JA_Jahresabschluss;13;3.724.187,93
+2024;Bilanz;Passiva;2.3 Sonderposten für den Gebührenausgleich;31.12.2024;2832342.25;REG_2024_JA_Jahresabschluss;13;2.832.342,25
+2024;Bilanz;Passiva;2.4 Sonderposten aus Anzahlungen;31.12.2023;25875729.2;REG_2024_JA_Jahresabschluss;13;25.875.729,20
+2024;Bilanz;Passiva;2.4 Sonderposten aus Anzahlungen;31.12.2024;51844379.03;REG_2024_JA_Jahresabschluss;13;51.844.379,03
+2024;Bilanz;Passiva;2.5 sonstige Sonderposten;31.12.2023;12125178.27;REG_2024_JA_Jahresabschluss;13;12.125.178,27
+2024;Bilanz;Passiva;2.5 sonstige Sonderposten;31.12.2024;11622254.28;REG_2024_JA_Jahresabschluss;13;11.622.254,28
+2024;Bilanz;Passiva;Summe: Sonderposten;31.12.2023;137593241.54;REG_2024_JA_Jahresabschluss;13;137.593.241,54
+2024;Bilanz;Passiva;Summe: Sonderposten;31.12.2024;171932707.19;REG_2024_JA_Jahresabschluss;13;171.932.707,19
+2024;Bilanz;Passiva;3.1 Rückstellungen für Pensionen und Beihilfen;31.12.2023;594706.0;REG_2024_JA_Jahresabschluss;13;594.706,00
+2024;Bilanz;Passiva;3.1 Rückstellungen für Pensionen und Beihilfen;31.12.2024;540549.55;REG_2024_JA_Jahresabschluss;13;540.549,55
+2024;Bilanz;Passiva;3.2 Rückstellungen für die Rekultivierung und Nachsorge von Abfalldeponien;31.12.2023;1474567.94;REG_2024_JA_Jahresabschluss;13;1.474.567,94
+2024;Bilanz;Passiva;3.2 Rückstellungen für die Rekultivierung und Nachsorge von Abfalldeponien;31.12.2024;1543953.08;REG_2024_JA_Jahresabschluss;13;1.543.953,08
+2024;Bilanz;Passiva;3.3 Rückstellungen für die Sanierung von Altlasten;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;3.3 Rückstellungen für die Sanierung von Altlasten;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;3.4 Rückstellungen für unterlassene Instandhaltungen;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;3.4 Rückstellungen für unterlassene Instandhaltungen;31.12.2024;4053217.9;REG_2024_JA_Jahresabschluss;13;4.053.217,90
+2024;Bilanz;Passiva;3.5 sonstige Rückstellungen;31.12.2023;3455346.9;REG_2024_JA_Jahresabschluss;13;3.455.346,90
+2024;Bilanz;Passiva;3.5 sonstige Rückstellungen;31.12.2024;2388625.42;REG_2024_JA_Jahresabschluss;13;2.388.625,42
+2024;Bilanz;Passiva;3.5.1 Rückstellung aus Altersteilzeit, abzugeltender Urlaubsanspruch und ähnliche Maßnahmen;31.12.2023;588415.66;REG_2024_JA_Jahresabschluss;13;588.415,66
+2024;Bilanz;Passiva;3.5.1 Rückstellung aus Altersteilzeit, abzugeltender Urlaubsanspruch und ähnliche Maßnahmen;31.12.2024;507518.07;REG_2024_JA_Jahresabschluss;13;507.518,07
+2024;Bilanz;Passiva;3.5.2 ungewisse Verbindlichkeiten des Finanzausgleichs und aus Steuer- und Sonderabgabenschuldverhältnissen;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;3.5.2 ungewisse Verbindlichkeiten des Finanzausgleichs und aus Steuer- und Sonderabgabenschuldverhältnissen;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;3.5.3 drohende Verpflichtungen aus anhängigen Gerichtsverfahren;31.12.2023;398125.68;REG_2024_JA_Jahresabschluss;13;398.125,68
+2024;Bilanz;Passiva;3.5.3 drohende Verpflichtungen aus anhängigen Gerichtsverfahren;31.12.2024;412259.97;REG_2024_JA_Jahresabschluss;13;412.259,97
+2024;Bilanz;Passiva;3.5.4 drohende Verluste aus schwebenden Geschäften;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;3.5.4 drohende Verluste aus schwebenden Geschäften;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;3.5.5 sonstige Verpflichtungen gegenüber Dritten oder aufgrund von Rechtsvorschrift;31.12.2023;2468805.56;REG_2024_JA_Jahresabschluss;13;2.468.805,56
+2024;Bilanz;Passiva;3.5.5 sonstige Verpflichtungen gegenüber Dritten oder aufgrund von Rechtsvorschrift;31.12.2024;1468847.38;REG_2024_JA_Jahresabschluss;13;1.468.847,38
+2024;Bilanz;Passiva;Summe: Rückstellungen;31.12.2023;5524620.84;REG_2024_JA_Jahresabschluss;13;5.524.620,84
+2024;Bilanz;Passiva;Summe: Rückstellungen;31.12.2024;8526345.95;REG_2024_JA_Jahresabschluss;13;8.526.345,95
+2024;Bilanz;Passiva;4.1 Anleihen;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;4.1 Anleihen;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsförderungsmaßnahmen;31.12.2023;44897395.79;REG_2024_JA_Jahresabschluss;13;44.897.395,79
+2024;Bilanz;Passiva;4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsförderungsmaßnahmen;31.12.2024;43241633.07;REG_2024_JA_Jahresabschluss;13;43.241.633,07
+2024;Bilanz;Passiva;4.3 Verbindlichkeiten aus Liquiditätskrediten;31.12.2023;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;4.3 Verbindlichkeiten aus Liquiditätskrediten;31.12.2024;0.0;REG_2024_JA_Jahresabschluss;13;0,00
+2024;Bilanz;Passiva;4.4 Verbindlichkeiten aus Vorgängen, die Kreditaufnahmen wirtschaftlich gleichkommen;31.12.2023;55795.5;REG_2024_JA_Jahresabschluss;13;55.795,50
+2024;Bilanz;Passiva;4.4 Verbindlichkeiten aus Vorgängen, die Kreditaufnahmen wirtschaftlich gleichkommen;31.12.2024;51759.0;REG_2024_JA_Jahresabschluss;13;51.759,00
+2024;Bilanz;Passiva;4.5 Verbindlichkeiten aus Lieferungen und Leistungen;31.12.2023;4297358.04;REG_2024_JA_Jahresabschluss;13;4.297.358,04
+2024;Bilanz;Passiva;4.5 Verbindlichkeiten aus Lieferungen und Leistungen;31.12.2024;5486153.65;REG_2024_JA_Jahresabschluss;13;5.486.153,65
+2024;Bilanz;Passiva;4.6 Verbindlichkeiten aus Transferleistungen;31.12.2023;8818985.63;REG_2024_JA_Jahresabschluss;13;8.818.985,63
+2024;Bilanz;Passiva;4.6 Verbindlichkeiten aus Transferleistungen;31.12.2024;10212409.38;REG_2024_JA_Jahresabschluss;13;10.212.409,38
+2024;Bilanz;Passiva;4.7 sonstige Verbindlichkeiten;31.12.2023;3750073.99;REG_2024_JA_Jahresabschluss;13;3.750.073,99
+2024;Bilanz;Passiva;4.7 sonstige Verbindlichkeiten;31.12.2024;2466113.2;REG_2024_JA_Jahresabschluss;13;2.466.113,20
+2024;Bilanz;Passiva;Summe: Verbindlichkeiten;31.12.2023;61819608.95;REG_2024_JA_Jahresabschluss;13;61.819.608,95
+2024;Bilanz;Passiva;Summe: Verbindlichkeiten;31.12.2024;61458068.3;REG_2024_JA_Jahresabschluss;13;61.458.068,30
+2024;Bilanz;Passiva;5. passive Rechnungsabgrenzungsposten;31.12.2023;9110712.28;REG_2024_JA_Jahresabschluss;13;9.110.712,28
+2024;Bilanz;Passiva;5. passive Rechnungsabgrenzungsposten;31.12.2024;8418404.16;REG_2024_JA_Jahresabschluss;13;8.418.404,16
+2024;Bilanz;Passiva;Summe PASSIVA;31.12.2023;348327340.06;REG_2024_JA_Jahresabschluss;13;348.327.340,06
+2024;Bilanz;Passiva;Summe PASSIVA;31.12.2024;390098624.55;REG_2024_JA_Jahresabschluss;13;390.098.624,55
+2024;Ergebnisrechnung;Ordentliches Ergebnis;Erträge;Plan 2024;427657200.0;REG_2024_JA_Jahresabschluss;55;427.657.200
+2024;Ergebnisrechnung;Ordentliches Ergebnis;Erträge;Ergebnis 2024;439396776.97;REG_2024_JA_Jahresabschluss;55;439.396.776,97
+2024;Ergebnisrechnung;Ordentliches Ergebnis;Erträge;Abweichung 2024;11739576.97;REG_2024_JA_Jahresabschluss;55;11.739.576,97
+2024;Ergebnisrechnung;Ordentliches Ergebnis;Aufwendungen;Plan 2024;429768400.0;REG_2024_JA_Jahresabschluss;55;429.768.400
+2024;Ergebnisrechnung;Ordentliches Ergebnis;Aufwendungen;Ergebnis 2024;433915286.97;REG_2024_JA_Jahresabschluss;55;433.915.286,97
+2024;Ergebnisrechnung;Ordentliches Ergebnis;Aufwendungen;Abweichung 2024;4146886.97;REG_2024_JA_Jahresabschluss;55;4.146.886,97
+2024;Ergebnisrechnung;Ordentliches Ergebnis;Ergebnis;Plan 2024;-2111200.0;REG_2024_JA_Jahresabschluss;55;-2.111.200
+2024;Ergebnisrechnung;Ordentliches Ergebnis;Ergebnis;Ergebnis 2024;5481490.0;REG_2024_JA_Jahresabschluss;55;5.481.490,00
+2024;Ergebnisrechnung;Ordentliches Ergebnis;Ergebnis;Abweichung 2024;7592690.0;REG_2024_JA_Jahresabschluss;55;7.592.690,00
+2024;Ergebnisrechnung;Außerordentliches Ergebnis;Erträge;Plan 2024;0.0;REG_2024_JA_Jahresabschluss;55;0,00
+2024;Ergebnisrechnung;Außerordentliches Ergebnis;Erträge;Ergebnis 2024;0.0;REG_2024_JA_Jahresabschluss;55;0,00
+2024;Ergebnisrechnung;Außerordentliches Ergebnis;Erträge;Abweichung 2024;0.0;REG_2024_JA_Jahresabschluss;55;0,00
+2024;Ergebnisrechnung;Außerordentliches Ergebnis;Aufwendungen;Plan 2024;0.0;REG_2024_JA_Jahresabschluss;55;0,00
+2024;Ergebnisrechnung;Außerordentliches Ergebnis;Aufwendungen;Ergebnis 2024;0.0;REG_2024_JA_Jahresabschluss;55;0,00
+2024;Ergebnisrechnung;Außerordentliches Ergebnis;Aufwendungen;Abweichung 2024;0.0;REG_2024_JA_Jahresabschluss;55;0,00
+2024;Ergebnisrechnung;Außerordentliches Ergebnis;Ergebnis;Plan 2024;0.0;REG_2024_JA_Jahresabschluss;55;0,00
+2024;Ergebnisrechnung;Außerordentliches Ergebnis;Ergebnis;Ergebnis 2024;0.0;REG_2024_JA_Jahresabschluss;55;0,00
+2024;Ergebnisrechnung;Außerordentliches Ergebnis;Ergebnis;Abweichung 2024;0.0;REG_2024_JA_Jahresabschluss;55;0,00
+2024;Ergebnisrechnung;Jahresergebnis;Jahresergebnis;Plan 2024;-2111200.0;REG_2024_JA_Jahresabschluss;55;-2.111.200
+2024;Ergebnisrechnung;Jahresergebnis;Jahresergebnis;Ergebnis 2024;5481490.0;REG_2024_JA_Jahresabschluss;55;5.481.490,00
+2024;Ergebnisrechnung;Jahresergebnis;Jahresergebnis;Abweichung 2024;7592690.0;REG_2024_JA_Jahresabschluss;55;7.592.690,00
+2024;Finanzrechnung;Laufende Verwaltungstätigkeit;Einzahlungen;Plan 2024;417510900.0;REG_2024_JA_Jahresabschluss;93;417.510.900,00
+2024;Finanzrechnung;Laufende Verwaltungstätigkeit;Einzahlungen;Ist 2024;425433614.46;REG_2024_JA_Jahresabschluss;93;425.433.614,46
+2024;Finanzrechnung;Laufende Verwaltungstätigkeit;Auszahlungen;Plan 2024;413768600.0;REG_2024_JA_Jahresabschluss;93;413.768.600,00
+2024;Finanzrechnung;Laufende Verwaltungstätigkeit;Auszahlungen;Ist 2024;413231438.7;REG_2024_JA_Jahresabschluss;93;413.231.438,70
+2024;Finanzrechnung;Laufende Verwaltungstätigkeit;Saldo;Plan 2024;3742300.0;REG_2024_JA_Jahresabschluss;93;3.742.300,00
+2024;Finanzrechnung;Laufende Verwaltungstätigkeit;Saldo;Ist 2024;12202175.76;REG_2024_JA_Jahresabschluss;93;12.202.175,76
+2024;Finanzrechnung;Investitionstätigkeit;Einzahlungen;Plan 2024;13512100.0;REG_2024_JA_Jahresabschluss;94;13.512.100,00
+2024;Finanzrechnung;Investitionstätigkeit;Einzahlungen;Ist 2024;12726823.25;REG_2024_JA_Jahresabschluss;94;12.726.823,25
+2024;Finanzrechnung;Investitionstätigkeit;Auszahlungen;Plan 2024;23743500.0;REG_2024_JA_Jahresabschluss;94;23.743.500,00
+2024;Finanzrechnung;Investitionstätigkeit;Auszahlungen;Ist 2024;20636225.43;REG_2024_JA_Jahresabschluss;94;20.636.225,43
+2024;Finanzrechnung;Investitionstätigkeit;Saldo;Plan 2024;-10231400.0;REG_2024_JA_Jahresabschluss;94;-10.231.400,00
+2024;Finanzrechnung;Investitionstätigkeit;Saldo;Ist 2024;-7909402.18;REG_2024_JA_Jahresabschluss;94;-7.909.402,18
+2024;Finanzrechnung;Finanzierungstätigkeit;Einzahlungen;Plan 2024;2320000.0;REG_2024_JA_Jahresabschluss;95;2.320.000,00
+2024;Finanzrechnung;Finanzierungstätigkeit;Einzahlungen;Ist 2024;5255396.12;REG_2024_JA_Jahresabschluss;95;5.255.396,12
+2024;Finanzrechnung;Finanzierungstätigkeit;Auszahlungen;Plan 2024;4095000.0;REG_2024_JA_Jahresabschluss;95;4.095.000,00
+2024;Finanzrechnung;Finanzierungstätigkeit;Auszahlungen;Ist 2024;4715924.07;REG_2024_JA_Jahresabschluss;95;4.715.924,07
+2024;Finanzrechnung;Finanzierungstätigkeit;Saldo;Plan 2024;-1775000.0;REG_2024_JA_Jahresabschluss;95;-1.775.000,00
+2024;Finanzrechnung;Finanzierungstätigkeit;Saldo;Ist 2024;539472.05;REG_2024_JA_Jahresabschluss;95;539.472,05

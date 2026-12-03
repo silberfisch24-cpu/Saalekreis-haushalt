@@ -150,7 +150,7 @@ footer{font-size:12px;color:var(--muted)}
   </div>
   <div class="wrap"><nav class="quick" aria-label="Schnellzugriff">
     <a href="#start">Übersicht</a><a href="#gesamt">Gesamtplan</a><a href="#aemter">Ämter</a><a href="#teilhaushalte">Teilhaushalte</a>
-    <a href="#stellen">Personal</a><a href="#jugendhilfe">Jugendhilfe</a><a href="#leuna">Leuna &amp; Kreisumlage</a><a href="#aufgaben">Pflicht/freiwillig</a><a href="#freiwillig">Freiwillige Leistungen</a><a href="#schulden">Schulden &amp; Rücklagen</a><a href="#orte">Gemeinden</a><a href="#aenderungen">Änderungen zum Entwurf</a><a href="#pruefung">Datenprüfung</a>
+    <a href="#stellen">Personal</a><a href="#jugendhilfe">Jugendhilfe</a><a href="#leuna">Leuna &amp; Kreisumlage</a><a href="#aufgaben">Pflicht/freiwillig</a><a href="#freiwillig">Freiwillige Leistungen</a><a href="#schulden">Schulden &amp; Rücklagen</a><a href="#orte">Gemeinden</a><a href="#jahre">2026/2027</a><a href="#aenderungen">Änderungen zum Entwurf</a><a href="#pruefung">Datenprüfung</a>
   </nav></div>
 </header>
 
@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-1930"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-1950"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -434,6 +434,24 @@ function vAenderungen(){
   <section class="block"><div class="tbl"><table><tr><th>Position</th><th>Entwurf</th><th>Plan neu</th><th>Differenz</th><th>Beleg</th></tr>
   ${det.map(a=>`<tr class="${a.typ!=="Detail"?"sum":""}"><td>${a.typ==="Detail"?`<span class="k">${esc(a.pr||"")} ${esc(a.kto||"")}</span> `:""}${esc(a.txt||a.teil||a.ab)}${a.pr&&P[a.pr]?` · <a href="#p-${a.pr}">${esc(P[a.pr].bez)}</a>`:""}</td>${num(a.alt)}${num(a.neu)}${num(a.diff)}<td class="src">${beleg("HH2027_ANL2",a.s)}</td></tr>`).join("")}
   </table></div></section>`;
+}
+function vJahre(){
+  const V=D.vorjahr; if(!V) return `<div><p class="eyebrow">Jahresvergleich</p><h1>Plan 2026 und Plan 2027</h1><p class="hint">Die Daten 2026 sind in diesem Datenstand nicht geladen.</p></div>`;
+  const P26=V.produkte.filter(r=>r.n26!=null||r.p27!=null), ab=P26.filter(r=>r.ok===false);
+  const d=r=>r.p27!=null&&r.n26!=null?r.p27-r.n26:null;
+  const kopf=`<tr><th style="text-align:left">Position</th><th>Ergebnis 2024</th><th>Plan 2026 Beschluss</th><th>Nachtrag</th><th>Plan 2026 nach Nachtrag</th><th>Plan 2027 (Vorlage)</th><th>2027 ggü. 2026 n. N.</th><th>Beleg</th></tr>`;
+  const zeile=(r,label)=>`<tr${r.key!=="gesamt"?` class="click" data-go="p-${r.key}"`:""}><td>${label}</td>${num(r.e24)}${num(r.b26)}${num(r.nt)}${num(r.n26)}${num(r.p27,"y27")}${num(d(r))}<td class="src">${beleg(r.b[0],r.b[1])} ${beleg(r.b27[0],r.b27[1])}</td></tr>`;
+  const sortiert=[...P26].sort((a,b)=>Math.abs(d(b)??0)-Math.abs(d(a)??0));
+  const nt=V.nachtrag;
+  return `<div><p class="eyebrow">Jahresvergleich Ergebnisplan</p><h1>Plan 2026 und Plan 2027</h1>
+  <p class="hint">Plan 2026 = Haushaltsbeschluss BV 871/2025 (HH2026_T1). Nachtrag = 1. Nachtragshaushalt 2026, BV 973/2026 (HH2026_NT1). Plan 2027 = Vorlage BV 062/2026. Ergebnis 2024 = Ist laut Plan 2026. Stellenplan und Anlagen 2026 sind noch nicht geprüft und deshalb hier nicht enthalten.</p></div>
+  <section class="block"><h2>Gesamtergebnisplan</h2><div class="tbl"><table>${kopf}${V.gesamt.map(r=>zeile(r,esc(r.pos))).join("")}</table></div>
+  <p class="hint">Abgleich: Die Spalte „Ansatz 2026“ im Plan 2027 stimmt in allen vier Gesamtzeilen mit „Plan 2026 nach Nachtrag“ überein (${V.gesamt.every(r=>r.ok)?"bestätigt":"Abweichung"}). Der Plan 2027 vergleicht also mit dem Stand nach dem 1. Nachtrag.</p></section>
+  <section class="block"><h2>Produkte: Ergebnis (Zeile 25), sortiert nach Veränderung 2027</h2><div class="tbl"><table>${kopf}${sortiert.map(r=>zeile(r,`<a href="#p-${r.key}">${esc(r.key)}</a> ${esc(P[r.key]?.bez||"")}`)).join("")}</table></div>
+  <p class="hint">Ergebnis = Erträge − Aufwendungen; negativ heißt Zuschussbedarf. Bei ${ab.length} Produkten weicht „Ansatz 2026“ im Plan 2027 von „Plan 2026 nach Nachtrag“ ab, zusammen um ${fmt(ab.reduce((a,r)=>a+(r.v26-r.n26),0))} €. Das ist genau der Saldo der Nachtragszeilen zur Werterhaltung ohne Produktangabe (+1.425.700 − 205.000 − 931.400 € ${beleg("HH2026_NT1",21)}). Die pauschale Personalkürzung (−1.000.000 €, Produkt 11141) steht im Plan 2027 unter Produkt 61211. Abweichende Produkte: ${ab.map(r=>`<a href="#p-${r.key}">${r.key}</a> (${fmt(r.v26-r.n26)})`).join(", ")}.</p></section>
+  <section class="block"><h2>Änderungen durch den 1. Nachtrag 2026 (${nt.length} Positionen)</h2><div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Teil</th><th>Plan 2026</th><th>Plan neu</th><th>Änderung</th><th>Beleg</th></tr>
+  ${nt.map(a=>`<tr><td><span class="k">${esc([a.bkz,a.pr,a.kto,a.m].filter(Boolean).join(" "))}</span> ${esc(a.txt||"")}${a.pr&&P[a.pr]?` · <a href="#p-${a.pr}">${esc(P[a.pr].bez)}</a>`:""}</td><td>${esc(a.ab.replace("Finanzierungstätigkeit","Finanzierung"))}: ${esc(a.teil)}</td>${num(a.alt)}${num(a.neu)}${num(a.diff)}<td class="src">${beleg("HH2026_NT1",a.s)}</td></tr>`).join("")}
+  </table></div><p class="hint">Quelle zeigt bei 99-1 11141 501999 „Reduzierung Personalbudget“ Plan 0 und Plan neu 0, aber Änderung −1.000.000 € (Druckbild so). Bei 14.0025 (414114/531602) fehlt im Druck der Altwert; gelesen als 0, gedeckt durch die Summenzeile.</p></section>`;
 }
 function vPruefung(){
   const ok=D.pruefung.filter(p=>p.erg==="ok").length;
@@ -1115,6 +1133,7 @@ function route(){
   else if(h==="teilhaushalte") html=vTeilhaushalte();
   else if(h==="stellen") html=vStellen();
   else if(h==="aenderungen") html=vAenderungen();
+  else if(h==="jahre") html=vJahre();
   else if(h==="aufgaben") html=vAufgaben();
   else if(h==="orte") html=vOrte();
   else if(h==="jugendhilfe") html=vJugend();

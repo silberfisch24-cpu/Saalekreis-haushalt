@@ -76,6 +76,12 @@ def nachtrag(pdf, dok, von, bis):
             txt = " ".join(w[0] for w in sorted(z["text"], key=lambda w: (round(w[3]), w[1])))
             erl = (" ".join(toks[i:]) + " " + txt).strip() if typ == "Detail" else (rt + (" | " + txt if txt else "")).strip()
             v = {k: to_num(w[0]) for k, w in z["nums"].items()}
+            if typ == "Detail":  # Lesart-Vermerke (Befund P, 03.12.2026)
+                if "plan_alt" not in v:
+                    erl += " [Lesart: Altwert im Druck leer, als 0 gelesen; durch Summenzeile gedeckt]"
+                pa = v.get("plan_alt", 0)
+                if any(k in v and v[k] == 0 and v.get(dk, 0) and pa + v[dk] != 0 for k, dk in (("neu_e", "diff_e"), ("neu_a", "diff_a"))) and pa == 0:
+                    erl += " [Quelle: Plan neu ≠ Plan alt + Änderung; nur die Änderung verwenden]"
             out.append(dict(dokument_id=dok, seite=pno, abschnitt=abschnitt, budget_kz=budget, produkt_nr=produkt,
                             sachkonto=sk, massnahme_nr=mn, erlaeuterung=erl or None, zeilentyp=typ,
                             plan_alt=v.get("plan_alt"), neu_e=v.get("neu_e"), diff_e=v.get("diff_e"),

@@ -209,3 +209,7 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Bereich Personal: Stellenübersicht 2021–2027 (Vorbericht, je Zeile Beleg) und Tabelle je Amt mit Soll 2025–2027, Ist 30.06.2025/2026 und Personalaufwand 2024–2027.
 - Produktseiten: Zeile „Stellen und Personalaufwand 2025 bis 2027“ mit Belegen auf die Teilstellenpläne HH 2026 und HH 2027.
 - Quelle: analysen/personal/zeitreihe/ergebnis (T4, PR #95 von P geprüft). Einstufungen T4 sind gekennzeichnet. Zitierte HH2026-Seiten sind als Seitentext enthalten.
+
+## 2026-12-03 – Atlas: Hauptbefund A4 Mittelabfluss (DV 2026-12-03-2130)
+- Übersicht/Hauptbefunde: vierte Karte A4 mit Kernaussage aus `analysen/hauptbefunde/A4_MITTELABFLUSS.md`, Grafik `out/a4_mittelabfluss.svg` (als Bild eingebettet) und aufklappbarer Jahrestabelle aus `out/a4_mittelabfluss.csv`.
+- A4 steht nicht in `hauptbefunde_atlas.json`; der Export ergänzt die Karte aus den T9-Dateien, sobald dort kein A4-Eintrag ist (ein späterer JSON-Eintrag von T9 hat Vorrang).

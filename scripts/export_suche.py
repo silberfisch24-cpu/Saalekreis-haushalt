@@ -109,7 +109,23 @@ def bericht():
 def hauptbefunde():
     """Hauptbefund-Analysen T9 (analysen/hauptbefunde/out/hauptbefunde_atlas.json), unverändert übernommen."""
     f = ROOT / "analysen" / "hauptbefunde" / "out" / "hauptbefunde_atlas.json"
-    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    if not f.exists():
+        return None
+    d = json.loads(f.read_text(encoding="utf-8"))
+    # A4 Mittelabfluss (PR #97) steht nicht in der JSON: Kernaussage, Tabelle und Grafik aus den T9-Dateien übernehmen
+    a4, out = ROOT / "analysen" / "hauptbefunde" / "A4_MITTELABFLUSS.md", ROOT / "analysen" / "hauptbefunde" / "out"
+    H = d.setdefault("gesamt", {}).setdefault("hauptbefunde", [])
+    if a4.exists() and not any(str(h.get("id", "")).startswith("A4") for h in H):
+        t = a4.read_text(encoding="utf-8")
+        kern = t.split("## Kernaussage", 1)[1].split("\n## ", 1)[0].strip()
+        import base64
+        svg = out / "a4_mittelabfluss.svg"
+        tab = [{k: (v if k.startswith("beleg") or k == "jahr" else _zahl(v)) for k, v in r.items()}
+               for r in csv.DictReader(open(out / "a4_mittelabfluss.csv", encoding="utf-8"), delimiter=";")]
+        H.append(dict(id="A4", titel="A4 – " + t.splitlines()[0].split("–", 1)[1].strip(), datei="analysen/hauptbefunde/A4_MITTELABFLUSS.md",
+                      kernaussage=kern, tabelle=tab,
+                      grafik="data:image/svg+xml;base64," + base64.b64encode(svg.read_bytes()).decode() if svg.exists() else None))
+    return d
 
 
 def schulden_sv():

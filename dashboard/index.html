@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-2115"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-2130"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -1007,6 +1007,8 @@ function hauptbefundeBlock(){
   return `<section class="block bericht"><h2>Hauptbefunde <span class="badge" title="Analysen Thread T9 aus der Datenbasis, Planstand ${esc(D.hauptbefunde.meta?.planstand||"")}">Analyse T9</span></h2>
   <div class="grid3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
   ${H.map(h=>`<article style="border:1px solid var(--line,#ddd);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px">${esc(h.titel)}</h3><div class="bt">${md(h.kernaussage)}</div>
+   ${h.grafik?`<img src="${esc(h.grafik)}" alt="Investitionen: verfügbare Mittel und tatsächlicher Abfluss je Jahr" style="width:100%;height:auto;border-radius:4px;margin-top:6px">`:""}
+   ${h.tabelle?`<details><summary>Zahlen je Jahr</summary><div class="tbl"><table><tr><th>Jahr</th><th>verfügbar [R]</th><th>Ist</th><th>Quote [R]</th><th>Übertrag</th></tr>${h.tabelle.map(r=>`<tr><td>${esc(r.jahr)}</td>${num(r.verfuegbar_teur!=null?r.verfuegbar_teur*1000:null)}${num(r.ist_teur!=null?r.ist_teur*1000:null)}<td class="n">${r.quote_verfuegbar!=null?Math.round(r.quote_verfuegbar*100)+" %":""}</td>${num(r.uebertrag_folgejahr_teur!=null?r.uebertrag_folgejahr_teur*1000:null)}</tr>`).join("")}</table></div><p class="hint">Belege je Jahr in der ganzen Analyse. Werte vor 2024 aus Textfassungen, nur Kontext.</p></details>`:""}
    ${h.datei?`<p class="hint"><a href="${GHR}${esc(h.datei)}" target="_blank" rel="noopener">Ganze Analyse lesen ↗</a></p>`:""}</article>`).join("")}</div>
   <p class="hint">Kennzeichen: Fakt ohne Zusatz · <span class="badge">R</span> Rechnung · <span class="badge">E</span> Einstufung T5 · <span class="badge">KI</span> Einschätzung der KI. „S. n“ führt zur Seite in Teil I.</p></section>`;
 }

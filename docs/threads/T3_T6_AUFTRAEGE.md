@@ -22,6 +22,10 @@ Bis dahin dürfen sie mit der Prototyp-DB 0.1 **vorbereiten** (Fragestellungen, 
 - Besonders: Zuschüsse/Projektförderung, Standards oberhalb Pflichtniveau, Sperrvermerke, Mitgliedschaften, Kultur/Sport/Tourismus/Wirtschaftsförderung
 - Summen „gestaltbar“ in EUR je Jahr
 - Ergebnis: `data/aufgabenart.csv` (Import durch T2) + `analysen/aufgabenart/BERICHT.md`
+- **Erweiterung (Auftrag Christian, 03.12.2026): Detailauswertung freiwillige Leistungen und Zuwendungen HH 2027** – je Objekt
+  (Einrichtung, Zuwendung, Mitgliedschaft) Konten 2025–2030, Personal, Investitionen, Kennzahlen und Fundstellen als Steckbrief;
+  textliche Auswertung mit Fakt / Einordnung getrennt; offene Punkte als Befunde an T0.
+  Ergebnis: `analysen/aufgabenart/freiwillig/` (u. a. `AUSWERTUNG.md`, `STECKBRIEFE.md`, `objekte.csv`, `kennzahlen.csv`)
 
 ## T6 – Dashboard & Darstellung
 - Interaktives Dashboard auf Basis der DB (Gesamtentwicklung, Drilldown Budget → Produkt → Konto, Schwerpunkte T3–T5)

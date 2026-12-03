@@ -1,12 +1,14 @@
 # V2 – Bundes-Sondervermögen Infrastruktur im Haushalt 2027
 
-> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 607176e1417b…). HH 2027, Planstand **Vorlage**. Kein Abgleich mit Vorjahresplänen (E-007); das Vergleichsmodell liegt bereit (`out/vorjahresvergleich_modell.csv`).
+> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage**. Vorjahresabgleich mit den Plänen 2024–2026 und dem 1. Nachtrag 2026 (Abschnitt 3.1 und 6, `out/vorjahresvergleich_modell.csv`).
+>
+> **Belege:** „S.“ = PDF-Seite in `HH2027_T1`; `HH2024_KF` = Haushalt 2024 Kurzfassung (BV 575/2023/1), `HH2025_T1` = Haushalt 2025 Teil I (BV 724/2024/1), `HH2026_T1` = Haushalt 2026 Teil I (BV 871/2025), `HH2026_NT1` = 1. Nachtrag 2026 (BV 973/2026), jeweils PDF-Seite.
 >
 > **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[These]** = These von Christian (Bewertung, keine Feststellung) · **[KI]** = Einschätzung der KI.
 
 ## Kernaussage
 
-Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im Investitionsprogramm 2026–2030 sind davon 32,9 Mio. EUR für 12 Maßnahmen eingeplant, 23,8 Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Plan belegt einen Teil von Christians These: Mindestens 3 Maßnahmen führen laut Plan schon vor 2026 Kosten, bei 2 davon decken die Bundesmittel auch vorher veranschlagte Kosten von zusammen 1.450,0 TEUR [R], und bei 5 Maßnahmen trägt das Sondervermögen die gesamten Kosten. Mit dem Nachtrag 2026, der die ersten Straßenbaumaßnahmen aus dem Sondervermögen brachte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR (S. 21–22, S. 110–112); einen ausdrücklichen Zusammenhang nennt der Vorbericht nicht. Dass dadurch Sozialausgaben finanziert werden, steht so in keinem Dokument; der Weg dahin läuft über die gemeinsame Kasse und ist nur mittelbar zu zeigen. Ob die Maßnahmen schon in früheren Plänen standen, lässt sich erst mit den Vorjahres-PDFs prüfen.
+Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im Investitionsprogramm 2026–2030 sind davon 32,9 Mio. EUR für 12 Maßnahmen eingeplant, 23,8 Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Abgleich mit den Haushalten 2024 bis 2026 bestätigt den ersten Teil von Christians These weitgehend: 12 der 13 Maßnahmen standen schon in früheren Plänen. 7 davon waren im Haushalt 2026 für 2025 bis 2029 als Investitionen ohne Bundesmittel mit zusammen 23.783,0 TEUR veranschlagt, also aus eigenen Mitteln oder Krediten [R]; jetzt trägt das Sondervermögen dort 29.983,0 TEUR. Die Straßenmaßnahmen standen vorher überwiegend als kleinere Erhaltungsansätze im Ergebnishaushalt. Bei Leuna, Wallwitz und Wettin decken die Bundesmittel zusätzlich Haushaltsreste und Zahlungen aus 2025 von zusammen 1.822,0 TEUR [R]. Mit dem Nachtrag 2026, der das Sondervermögen einführte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR (S. 22). Dass dadurch Sozialausgaben finanziert werden, steht in keinem Dokument; der Weg dahin läuft über die gemeinsame Kasse und ist nur mittelbar zu zeigen.
 
 ## 1 Was der Plan zum Sondervermögen sagt
 
@@ -51,30 +53,52 @@ TEUR. Laufzeitbeginn (nicht rechtlicher Maßnahmebeginn, siehe Abschnitt 5) und 
 
 **[These]** Vorhaben, die schon in Vorjahren geplant waren, laufen jetzt als „neue“ Investitionen über das Sondervermögen. Das ist faktisch eine Sanierung des Kreishaushalts: Eigenmittel werden frei, und mit Bundesschulden werden mehr Sozialausgaben zu Lasten eigener Investitionen finanziert.
 
-Die These hat drei Teile. Der Plan 2027 allein erlaubt folgende Aussagen:
+Die These hat drei Teile. Grundlage sind der Plan 2027 und die Pläne 2024 bis 2026 einschließlich des 1. Nachtrags 2026:
 
-### 3.1 Vor 2026 laufende oder geplante Vorhaben im Sondervermögen – **im Plan belegt, teilweise**
+### 3.1 Früher geplante Vorhaben im Sondervermögen – **belegt für 12 von 13 Maßnahmen**
+
+Wo die Maßnahmen in den Plänen standen (TEUR, Summe der Planjahre im jeweiligen Plan; I = Investition ohne Bundesmittel, E = Erhaltungsaufwand im Ergebnishaushalt):
+
+| Maßnahme | Plan 2024 (2023–27) | Plan 2025 (2024–28) | Plan 2026 (2025–29) | Nachtrag 2026: Reste 2025 | Sondervermögen 2026–30 (HH 2027) |
+|---|---:|---:|---:|---:|---:|
+| FTZ Blösien, Neubau Kfz-Halle | 1.600,0 I | 2.050,0 I | 2.050,0 I | – | 6.000,0 |
+| FTZ Blösien, Neubau Funktionsgebäude | – | 4.850,0 I | 7.450,0 I | – | 7.450,0 |
+| SekS „A. Bebel“ Leuna, Ausbau Nebengebäude | 0,0 I | 8.000,0 I | 8.000,0 I | 500,0 | 8.000,0 |
+| SekS „Am Petersberg“ Wallwitz, 1-Feld-Sporthalle | 2.200,0 I | 4.200,0 I | 3.800,0 I | 372,0 | 5.500,0 |
+| Burg-Gymnasium Wettin, Kunsttrakt Brandschutz | 1.200,0 I | 1.200,0 I | 650,0 I | 950,0 | 1.200,0 |
+| Mehrzweckhalle Landsberg, Hallenbeleuchtung (Landesarm) | 110,0 I | 342,0 I | 262,0 I | 325,9 | 7,7 |
+| K 2064 Kütten | – | 150,0 E | 150,0 E | 150,0 | 500,0 |
+| K 2065 Möhstinsdorf | – | – | – | 30,1 | 525,7 |
+| K 2110 Domnitz | – | – | 167,0 E | 71,3 | 550,0 |
+| K 2149 Etzdorf | 240,0 E | 920,0 E | 920,0 E | 756,3 | 470,0 |
+| K 2150 Holleben | – | – | 550,0 E | 112,9 | 857,0 |
+| K 2272 Knoten Gatterstädt | – | 380,0 E | 553,0 I + 380,0 E | – | 553,0 |
+| K 2177 Brücke über die Luppe | 962,0 I | 1.310,0 I | 1.280,0 I | 122,4 | 1.280,0 |
+
+Belege: `out/vorjahresvergleich_modell.csv` (Dokument und Seite je Zeile). Reste 2025 = Haushaltsrest (HHR VJ) plus Rechnungsergebnis Vorjahr bzw. Rückstellung 2025 laut Nachtrag (`HH2026_NT1` S. 35–45).
 
 Fakten:
-- **SekS Leuna:** Laufzeit „gesamt 2025–2029“, Gesamtkosten 8.000,0 TEUR, beantragt aus dem Sondervermögen 8.000,0 TEUR (S. 31). In Anlage 3 fließen 2026 schon 150,0 TEUR Bundesmittel ohne Auszahlung, 2027 1.175,0 TEUR bei 825,0 TEUR Auszahlung (S. 107). Über 2026–2029 stehen 8.000,0 TEUR Bundesmittel 7.500,0 TEUR Auszahlungen gegenüber; da die Laufzeit 2025 beginnt, betreffen die 500,0 TEUR Differenz Ausgaben, die schon 2025 veranschlagt waren [R].
-- **Burg-Gymnasium Wettin, Kunsttrakt:** Gesamtkosten 1.200,0 TEUR, Auszahlung ab 2026 nur noch 250,0 TEUR, Bundesmittel 2026 aber 1.200,0 TEUR, „Zuschuss“ −950,0 TEUR (S. 107). Das Objekt läuft unter „Burg-Gymnasium Wettin 2015 - 2026“. 950,0 TEUR der Kosten stehen nicht mehr im Programm ab 2026, waren also vorher veranschlagt (bezahlt oder als Ermächtigung übertragen), und werden nun aus dem Sondervermögen gedeckt [R].
-- **Brücke über die Luppe (K 2177):** Laufzeit „gesamt 2023–2027“, 1.426,8 TEUR; 1.280,0 TEUR (90 %) kommen aus dem Sondervermögen (S. 34). Die übrigen 146,8 TEUR fielen vor 2026 an und blieben beim Landkreis [R].
-- **Vollfinanzierung:** Bei 5 Maßnahmen (FTZ Blösien, Neubau Kfz-Halle; FTZ Blösien, Neubau Funktionsgebäude; SekS „A. Bebel“ Leuna, Ausbau Nebengebäude; SekS „Am Petersberg“ Wallwitz, 1-Feld-Sporthalle; Burg-Gymnasium Wettin, Kunsttrakt Brandschutz) entsprechen die eingeplanten Bundesmittel den gesamten Kosten (S. 31, S. 106–107). Ein Eigenanteil des Landkreises ist dort nicht vorgesehen.
+- **12 von 13 Maßnahmen** standen schon in einem der Pläne 2024 bis 2026. Nur K 2065 Möhstinsdorf taucht in keinem davon auf; der Nachtrag 2026 nennt aber auch dort Reste aus 2025 (Rückstellung 9,7 TEUR, Haushaltsrest 20,4 TEUR, `HH2026_NT1` S. 35, 43).
+- **Gleiche Kosten, neue Finanzierung:** Das FTZ-Funktionsgebäude stand im Plan 2025 mit 2.250,0 TEUR Planung 2027 und „2028/29 - Neubau Funktionsgebäude - 5.200,0 T€“, zusammen 7.450,0 TEUR, im Plan 2026 mit 7.450,0 TEUR für 2027 bis 2029 (`HH2025_T1` S. 108, `HH2026_T1` S. 114), Leuna mit 8.000,0 TEUR (500,0 + 5.000,0 + 2.500,0; `HH2025_T1` S. 108, `HH2026_T1` S. 115) und der Kunsttrakt Wettin seit dem Plan 2024 mit 1.200,0 TEUR (`HH2024_KF` S. 102). Fördermittel waren dort nicht veranschlagt; für Leuna stand nur der Hinweis „Finanzierung im Rahmen eines Förderprogramms geplant“. Heute zahlt das Sondervermögen jeweils genau diese Summe (Abschnitt 2).
+- **Teurer geworden:** Die Kfz-Halle im FTZ (3. Bauabschnitt) stand 2024 mit 1.600,0 TEUR im Plan (`HH2024_KF` S. 102), 2025 und 2026 mit 2.050,0 TEUR, seit dem Nachtrag mit 6.000,0 TEUR (`HH2026_NT1` S. 38). Die Sporthalle Wallwitz stieg von 2.200,0 TEUR (Plan 2024, Auszahlungen ab 2024) über 4.200,0 TEUR (Plan 2025) auf 5.500,0 TEUR (`HH2026_NT1` S. 39).
+- **Verschoben:** Die Luppe-Brücke war für 2025 veranschlagt (Plan 2024: 865,0 TEUR mit Verpflichtungsermächtigung, Pläne 2025 und 2026: 1.280,0 TEUR) und steht jetzt mit denselben 1.280,0 TEUR für 2027 im Plan, voll aus dem Sondervermögen (`HH2026_NT1` S. 45). Leuna wanderte von 2025/2026 nach 2027 bis 2029.
+- **Reste aus 2025 werden mitfinanziert:** Die Spalte „SV minus Auszahlungen“ aus Abschnitt 2 erklärt sich vollständig aus dem Nachtrag 2026: Leuna 500,0 TEUR = Haushaltsrest 500,0 TEUR; Wallwitz 372,0 TEUR = Haushaltsrest 312,0 + Rechnungsergebnis 2025 60,0 TEUR; Wettin 950,0 TEUR = Haushaltsrest 919,1 + Rechnungsergebnis 30,9 TEUR (`HH2026_NT1` S. 39) [R]. Die Bundesmittel decken also auch Geld, das 2025 schon ermächtigt oder ausgegeben war, zusammen 1.822,0 TEUR.
+- **Straßenbau:** K 2272 Gatterstädt stand im Plan 2026 schon als Investition mit 553,0 TEUR; der Nachtrag erhöhte auf 1.000,0 TEUR und deckt genau 553,0 TEUR aus dem Sondervermögen, der eigene Anteil sank von 553,0 auf 447,0 TEUR (`HH2026_T1` S. 120, `HH2026_NT1` S. 45). K 2064 Kütten (150,0), K 2110 Domnitz (167,0), K 2149 Etzdorf (920,0) und K 2150 Holleben (550,0 TEUR) standen vorher als Erhaltungsaufwand im Ergebnishaushalt (`HH2025_T1` S. 105–106, `HH2026_T1` S. 110–111). Als Investitionen mit 800,0 bis 1.645,3 TEUR sind sie neu und deutlich größer; zu 54 % trägt sie das Sondervermögen (3.455,7 von 6.392,3 TEUR) [R].
 
 Gegenbefund:
-- Die sechs Straßenmaßnahmen von 2026 (K 2064, K 2065, K 2110, K 2149, K 2150, K 2272) kamen laut Vorbericht mit dem Nachtrag 2026 als „bisher nicht veranschlagte Auszahlungen … im Bereich Straßenbau“ hinzu (S. 21), fünf davon mit Kreistagsbeschluss 917/26 (S. 110–112). Sie sind zu 54 % aus dem Sondervermögen finanziert (3.455,7 von 6.392,3 TEUR) [R], der Rest aus eigenen Mitteln. Gegenüber dem Haushalt 2026 waren sie also neu.
-- FTZ-Funktionsgebäude (ab 2027) und Hallenbeleuchtung Landsberg (2027) beginnen laut Plan erst mit dem Sondervermögen; SekS Wallwitz läuft laut Plan 2026–2029 (S. 31).
+- Kein Vorhaben ist nur umetikettiert: Bei Kfz-Halle, Wallwitz und den Straßen ist der Umfang gewachsen, die Bundesmittel bezahlen also auch Neues.
+- Die Hallenbeleuchtung Landsberg läuft seit dem Plan 2024 und war schon zur Hälfte gefördert (Sportstättenförderung 50 %, `HH2025_T1` S. 112); der Landesarm ersetzt hier eine frühere Landesförderung.
 
 Auffälligkeit:
-- **SekS Wallwitz, Sporthalle:** Laufzeit „gesamt 2026–2029“, Gesamtkosten 5.500,0 TEUR, alles aus dem Sondervermögen beantragt (S. 31). Anlage 3 zeigt 2026–2030 nur 5.128,0 TEUR Auszahlungen, 2029 0,0 TEUR, aber 5.500,0 TEUR Bundesmittel (S. 107). 372,0 TEUR Bundesmittel stehen keiner Auszahlung im Programm gegenüber [R]. Vor 2026 kann der Betrag nach der Laufzeit nicht veranschlagt sein; die Ursache ist offen (Frage an die Verwaltung).
-
-Offen: Ob die Maßnahmen in früheren Haushalten oder Finanzplanungen mit Eigenmitteln oder Krediten vorgesehen waren, zeigt nur der Abgleich mit den Plänen 2024–2026. Das Modell dafür steht bereit (Abschnitt 6).
+- **Erhaltung und Investition nebeneinander:** Für K 2110 Domnitz (167,0 TEUR) und K 2150 Holleben (550,0 TEUR) bleibt der Erhaltungsansatz 2026 im Nachtrag stehen, obwohl dieselbe Straße zusätzlich als Investition mit 1.000,0 bzw. 1.645,3 TEUR veranschlagt ist (`HH2026_NT1` S. 35–36, 43–44). Ob es sich um verschiedene Abschnitte handelt, sagt der Plan nicht (Frage an die Verwaltung).
+- **Laufzeit Wallwitz:** Der Vorbericht 2027 nennt „gesamt 2026–2029“ (S. 31). Tatsächlich standen Auszahlungen ab 2024 im Plan (`HH2024_KF` S. 102, Verpflichtungsermächtigung 1.800,0 TEUR), 2025 wurden 60,0 TEUR ausgegeben (`HH2026_NT1` S. 39).
 
 ### 3.2 Entlastung des Kreishaushalts – **im Finanzhaushalt belegt**
 
 Fakten:
 - Mit dem Nachtrag 2026 wurden die Bauinvestitionen (Budget 99-4) um 10.905,3 TEUR entlastet, die Kreditaufnahme um 9.622,0 TEUR und die Verpflichtungsermächtigungen um 9.125,3 TEUR gesenkt (S. 22), obwohl gleichzeitig neue Straßenbaumaßnahmen dazukamen (S. 21). 2026 ist nach dem Nachtrag kein Kommunalkredit mehr eingeplant (`HH2027_ANL3` S. 14).
-- Ein Teil der Bundesmittel deckt Ausgaben, die vor 2026 mit eigenen Mitteln veranschlagt waren (Leuna, Wettin, zusammen 1.450,0 TEUR [R]). Dieses Geld fließt in die Kasse zurück bzw. bleibt dort.
+- Für 7 Vorhaben, die der Haushalt 2026 mit 23.783,0 TEUR ohne Bundesmittel veranschlagt hatte, stehen jetzt 29.983,0 TEUR Sondervermögen im Plan [R] (Abschnitt 3.1). Im Nachtrag 2026 fielen dadurch 2026 allein bei Kfz-Halle, Leuna, Wettin und Gatterstädt eigene Ansätze weg oder wurden durch Bundesmittel ersetzt (`HH2026_NT1` S. 22–23, 38–39, 45).
+- Ein Teil der Bundesmittel deckt Ausgaben, die 2025 schon ermächtigt oder bezahlt waren (Leuna, Wallwitz, Wettin, zusammen 1.822,0 TEUR [R]). Dieses Geld fließt in die Kasse zurück bzw. bleibt dort.
 - Trotzdem bleibt ein eigener Finanzierungsbedarf von 20,5 Mio. EUR 2027 und 23,4 Mio. EUR 2028 und 2029, der überwiegend über Kredite gedeckt wird (`HH2027_ANL3` S. 14). Die Kreditschulden steigen bis 2030 um 27,2 Mio. EUR (S. 94, V1).
 
 [KI] Das Sondervermögen entlastet den Kreis vor allem bei den Krediten und der Kasse. Den Fehlbetrag im Ergebnishaushalt (35,0 Mio. EUR 2027) deckt es nicht: Investitionszuweisungen gehen in Sonderposten und werden über die Nutzungsdauer aufgelöst, sie verbessern das Jahresergebnis nur in Höhe der Abschreibung der geförderten Anlagen.
@@ -85,19 +109,20 @@ Fakten:
 - Kein Dokument der BV 062/2026 verknüpft das Sondervermögen mit Sozialausgaben (Volltextsuche).
 - Die Investitionsauszahlungen fallen nach dem Höhepunkt 2028 (43,3 Mio. EUR) auf 7,4 Mio. EUR im Jahr 2030 (S. 121). Für 2030 ist kein Sondervermögen eingeplant; 23,8 Mio. EUR sind noch nicht verplant [R]. Der Durchschnitt 2025–2030 sinkt laut Vorbericht von 33.464,3 auf 24.884,7 TEUR (S. 93).
 - Die Verwaltung schreibt selbst, dass „teils wichtige Investitionen verschoben werden“ müssen (`HH2027_ANL3` S. 20).
+- Derselbe Nachtrag 2026 schob eigenfinanzierte Vorhaben nach hinten: Das Rechenzentrum im FTZ (Plan 2026: 3.350,0 TEUR in 2026) entfiel 2026 und steht jetzt mit 2.100,0 TEUR für 2027 im Plan; der Ersatzneubau der Förderschule GE sank 2026 von 2.400,0 auf 100,0 TEUR und folgt ab 2027 (`HH2026_T1` S. 114, `HH2026_NT1` S. 22, S. 106 und 108).
 - Transferaufwendungen steigen von 198,1 Mio. EUR (2026) auf 216,5 Mio. EUR (2030) (S. 120).
 - Die Rücklagenübersicht erklärt auch die Sonderrücklage für Investitionen als „zum Haushaltsausgleich zur Verfügung“ stehend (S. 769, V1 Abschnitt 4).
 
-[KI] Rechtlich dürfen Investitionskredite und Investitionszuweisungen nicht für laufende Ausgaben eingesetzt werden (§ 108 Abs. 1 KVG LSA, `docs/06` Abschnitt 5.4, hier Abschnitt 5); auch die Sonderrücklage steht nach `docs/06` Abschnitt 5.3 nicht für den Haushaltsausgleich zur Verfügung. Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene Mittel oder Kredite ersetzt, lässt den Finanzmittelbestand später ins Minus laufen und verschiebt den Zeitpunkt der Kassenkredite, aus denen dann auch die laufenden Fehlbeträge bezahlt werden. In diesem Sinn ist die These plausibel. Dass gezielt eigene Investitionen zugunsten von Sozialausgaben gestrichen werden, lässt sich aus dem Plan 2027 nicht belegen. Der Rückgang der Investitionen ab 2029 ist dokumentiert, die Ursache nennt der Plan mit der Finanzlage allgemein.
+[KI] Rechtlich dürfen Investitionskredite und Investitionszuweisungen nicht für laufende Ausgaben eingesetzt werden (§ 108 Abs. 1 KVG LSA, `docs/06` Abschnitt 5.4, hier Abschnitt 5); auch die Sonderrücklage steht nach `docs/06` Abschnitt 5.3 nicht für den Haushaltsausgleich zur Verfügung. Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene Mittel oder Kredite ersetzt, lässt den Finanzmittelbestand später ins Minus laufen und verschiebt den Zeitpunkt der Kassenkredite, aus denen dann auch die laufenden Fehlbeträge bezahlt werden. In diesem Sinn ist die These plausibel. Dass gezielt eigene Investitionen zugunsten von Sozialausgaben gestrichen werden, lässt sich aus den Plänen nicht belegen; die Verschiebungen im Nachtrag 2026 nennen keinen solchen Grund. Der Rückgang der Investitionen ab 2029 ist dokumentiert, die Ursache nennt der Plan mit der Finanzlage allgemein.
 
 ### 3.4 Ergebnis
 
 | Teil der These | Stand | Belege |
 |---|---|---|
-| Früher geplante Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, Luppe); Straßenbau 2026 war neu; Wallwitz: 372,0 TEUR ungeklärt | S. 21, 31, 34, 107 |
+| Früher geplante Vorhaben laufen über das Sondervermögen | weitgehend belegt: 12 von 13 Maßnahmen in früheren Plänen, 7 davon als eigenfinanzierte Investition (23.783,0 TEUR im Plan 2026); Umfang teils gewachsen, Straßen vorher nur Erhaltung | Abschnitt 3.1, `HH2024_KF`, `HH2025_T1`, `HH2026_T1`, `HH2026_NT1` |
 | Eigenmittel werden frei, Haushalt wird entlastet | belegt für Kredite und Kasse; nicht für den Ergebnishaushalt | S. 22, 107, `HH2027_ANL3` S. 14 |
 | Mehr Sozialausgaben zu Lasten eigener Investitionen über Bundesschulden | nicht direkt belegt; über die gemeinsame Kasse mittelbar plausibel | S. 120–122, 769, `HH2027_ANL3` S. 20 |
-| Vorjahresplanung der Maßnahmen | offen bis zur Freigabe der Vorjahres-PDFs (E-007) | – |
+| Eigene Investitionen werden verschoben | belegt für Rechenzentrum FTZ und Förderschule GE im Nachtrag 2026; ein Bezug zu Sozialausgaben steht nicht im Plan | `HH2026_NT1` S. 22 |
 
 ## 4 Faktencheck
 
@@ -107,7 +132,9 @@ Fakten:
 | „32,8 Mio. EUR mittelfristig verplant“ (S. 94) | Anlage 3: 32.885,7 TEUR [R]. | Stimmt (Rundung). |
 | „wird die Neuverschuldung steigen“ trotz Sondervermögen (`HH2027_ANL3` S. 14) | Neuverschuldung 27,2 Mio. EUR bis 2030 (S. 94). | Stimmt. |
 | Hochbau 2027: „davon 4.255,0 TEUR aus dem Sondervermögen“ (S. 31) | Anlage 3: 4.255,0 TEUR [R]. | Stimmt. |
-| Maßnahmen werden als Investitionen 2027 dargestellt (S. 31–34) | Leuna „gesamt 2025–2029“, Luppe „gesamt 2023–2027“, Wettin-Erstattung 950,0 TEUR für Ausgaben vor 2026. | Darstellung als neue Vorhaben trifft auf diese Maßnahmen nicht zu; der Vorbericht nennt die frühere Laufzeit aber offen. |
+| Maßnahmen werden als Investitionen 2027 dargestellt (S. 31–34) | 12 von 13 Maßnahmen standen in den Plänen 2024–2026, Funktionsgebäude, Leuna und Wettin mit denselben Kosten (Abschnitt 3.1). | Darstellung als neue Vorhaben trifft nicht zu; der Vorbericht nennt frühere Laufzeiten nur teilweise. |
+| „bisher nicht veranschlagte Auszahlungen … im Bereich Straßenbau“ (Nachtrag 2026, S. 21) | K 2272 Gatterstädt war mit 553,0 TEUR veranschlagt (`HH2026_T1` S. 120); vier weitere Straßen standen als Erhaltungsaufwand im Plan. | Für die Investitionen überwiegend richtig, für Gatterstädt nicht. |
+| SekS Wallwitz „gesamt 2026–2029“ (S. 31) | Plan 2024: 400,0 TEUR in 2024 und 1.800,0 TEUR in 2025; Ausgabe 2025 60,0 TEUR (`HH2024_KF` S. 102, `HH2026_NT1` S. 39). | Ungenau, das Vorhaben läuft seit 2024. |
 
 ## 5 Rechtliche Einordnung
 
@@ -126,15 +153,16 @@ Folgen für diesen Bericht:
 - Die Umfinanzierung früher geplanter Vorhaben (Abschnitt 3.1) ist **rechtlich zulässig**. „Sanierung des Kreishaushalts“ bleibt eine Bewertung, kein Rechtsverstoß.
 - **Brücke über die Luppe:** Laufzeit laut Plan „gesamt 2023–2027“ (S. 34), also Kosten vor 2025. Liegt auch der rechtliche Maßnahmebeginn vor dem 01.01.2025, ist sie nur als selbständiger Abschnitt förderfähig; den Maßnahmebeginn nennt der Plan nicht (Frage an die Verwaltung).
 - **Leuna (Laufzeit laut Plan ab 2025) und Wettin (Kosten vor 2026):** zulässig, sofern der rechtliche Maßnahmebeginn am oder nach dem 01.01.2025 liegt; bei Beginn vor 2026 ist die Anzeige nachzuholen (§ 9 Abs. 1 Satz 2 Infra-SVG). Den Beginn nennt der Plan auch hier nicht.
+- **Hinweis aus den Vorjahresplänen:** Für den Kunsttrakt Wettin standen schon 2023 und 2024 Auszahlungen im Plan (50,0 und 550,0 TEUR, `HH2024_KF` S. 102), für Wallwitz ab 2024 (400,0 TEUR). Lag der rechtliche Maßnahmebeginn vor dem 01.01.2025, wären sie nur als selbständiger Abschnitt förderfähig; ob die Ansätze abgeflossen sind, zeigen die Pläne nicht (Frage an die Verwaltung).
 
-## 6 Vorjahresvergleich (Modell, noch ohne Daten)
+## 6 Vorjahresvergleich – Methode und Daten
 
-Nach Freigabe der Vorjahres-PDFs (E-007) wird für jede Maßnahme aus Abschnitt 2 geprüft:
+Geprüft wurden die Investitionsprogramme und Erhaltungsübersichten der Haushalte 2024 (nur Kurzfassung veröffentlicht), 2025 und 2026 sowie der 1. Nachtrag 2026, jeweils über Produkt und Maßnahmennummer. 57 Belegzeilen sind wörtlich gegen den Seitentext geprüft (`out/pruefungen.txt`); dass eine Maßnahme in einem Plan fehlt, ist über alle Seiten der Anlagen geprüft. Ergebnis je Maßnahme und Plan: `out/vorjahresvergleich_modell.csv` (Auszahlungen, Erhaltungsaufwand, Finanzierung, Dokument, Seite).
 
-1. Stand die Maßnahme im Investitionsprogramm 2024, 2025 oder 2026 (Ursprungsplan und Nachtrag)?
-2. Mit welchen Auszahlungen und welcher Finanzierung (Eigenmittel, Kredit, Sonderrücklage, andere Fördermittel)?
-3. Welche eigenen Mittel ersetzt das Sondervermögen also gegenüber dem Vorjahresplan [R]?
-4. Welche Maßnahmen sind gegenüber den Vorjahresplänen weggefallen oder nach hinten geschoben?
+Antworten auf die vier Prüffragen:
 
-Die Tabelle `out/vorjahresvergleich_modell.csv` enthält dafür je Maßnahme und Vorjahr eine leere Zeile mit Belegfeldern (Dokument, Seite).
+1. **Enthalten?** 12 von 13 Maßnahmen: 7 als Investition ohne Fördermittel, die Hallenbeleuchtung Landsberg als geförderte Investition und vier Straßen als Erhaltungsaufwand (Abschnitt 3.1).
+2. **Finanzierung vorher?** Ohne Fördermittel, also aus Investitionspauschale, Sonderrücklage oder Kredit; einzige Ausnahme ist die Hallenbeleuchtung Landsberg (50 % Sportstättenförderung).
+3. **Ersetzte eigene Mittel [R]:** Gegenüber dem Haushalt 2026 vor dem Nachtrag 23.783,0 TEUR Investitionsansätze ohne Bundesmittel, dazu 1.822,0 TEUR Reste aus 2025. Ein Teil des Sondervermögens bezahlt zusätzlich die Kostensteigerungen.
+4. **Weggefallen oder verschoben?** Keine Maßnahme ist weggefallen; verschoben wurden Luppe-Brücke (2025 → 2027) und Leuna (2025/26 → 2027–29). Im selben Nachtrag wurden das Rechenzentrum FTZ und die Förderschule GE auf 2027 ff. verschoben (Abschnitt 3.3).
 

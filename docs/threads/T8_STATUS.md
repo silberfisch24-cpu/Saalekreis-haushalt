@@ -42,8 +42,13 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
   echte Plan-Ist geprüft: 19 von 34 wiederholt (Ansatz 2025 lag schon ≥ 20 % des heutigen Abstands daneben). Teilhaushalte
   werden über die Produktzuordnung 2027 summiert (Musikschulen 26311–26313 wechseln von TH 04 zu 05). Neue Prüfungen:
   HH 2026 Summe TH = Summe Produkte = Gesamt Z.22, alle Jahre grün; 147/147 Produkte vorhanden. KI-Einschätzung Nr. 3 aktualisiert.
-- **Nicht lösbar (Nachtschicht):** Plan-Ist 2024 und FP 2027 aus dem HH 2025 fehlen, bis T2 den HH 2025 in die DB aufnimmt
-  (H2 der Checkliste). Querbudgets 99-4, 99-5, 99-7 ohne Zeitreihe, weil schon für 2027 keine Ergebniszeile/Kontenabgrenzung im
+- **Nachtschicht, Teil 2 (nach T2 #102):** HH 2025 (Beschluss, `db/haushalt_2025.sqlite`, HH2025_T1, nur Ergebnispläne laut
+  Vorgabe P) eingebunden: Reihe Ergebnis 2023 bis FP 2030, Plan-Ist 2024 (Ansatz HH 2025 gegen Ergebnis HH 2026), FP 2027 aus
+  HH 2025 und 2026. Abschnitt 1.4 mit Dreieck „wandernde Finanzplanung“ (Z. 22 je Plan), Plan-Ist 2024/2025 gesamt und je TH.
+  Muster „Plan-Ist-Abweichung“ jetzt je Jahr (2024: 26, 2025: 31; 11 Produkte in beiden Jahren gleichgerichtet).
+  Umgliederungen 11163/11164 (01→02), 12211/12212/12271 (03→02), 26311–26313 (04→05); 21623 (nur 2023, −325,5 TEUR) als
+  „nicht enthalten“ ausgewiesen. Gegenprobe gegen T2 `plan_ist.csv`/`fp_wandernd.csv`: 292 Plan-Ist- und 147 FP-Werte identisch.
+- **Nicht lösbar (Nachtschicht):** Querbudgets 99-4, 99-5, 99-7 ohne Zeitreihe, weil schon für 2027 keine Ergebniszeile/Kontenabgrenzung im
   Generator vorliegt. Produkte 31332 und 31352 gibt es nur im HH 2026 (Ergebnis 2024 6,0 bzw. 2,3 TEUR, danach 0) – unerheblich.
   Der 1. Nachtrag 2026 liegt nicht als Planebene in der DB; nur Gesamt (S. 22: Defizit 2026 +2.656,2 TEUR auf 38.112,3 TEUR) ist belegt.
 
@@ -61,7 +66,7 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
 ## Nächster Schritt
 - Prüfung der Zahlen durch Thread P (über den Koordinator angefragt)
 - Einbindung `out/bericht_atlas.json` in den Haushaltsatlas mit T2 abstimmen
-- HH 2025 einbinden, sobald T2 liefert (Plan-Ist 2024, FP 2027 aus HH 2025, Ergebnis 2023)
+- Querbudget-Vorberichte und Kennzahlen des HH 2025 erst nach Prüfung durch P einbeziehen; ältere Pläne (HH 2024 nur Kurzfassung) offen
 
 ## Anfragen an andere Threads
 - T0: T8 in `00_THREAD_PROTOKOLL.md` aufnehmen (Pfade `analysen/gesamtbericht/`, `docs/threads/T8_STATUS.md`); Befunde BEF-T8-01…04 in 05

@@ -1,5 +1,5 @@
 <!--
-Handgeschrieben von Thread T8 (KI) am 03.12.2026 (geprüft nach PR #47 und #74; Nr. 3 mit Vorjahresplan HH 2026 aktualisiert in der Nachtschicht) zu DB-Stand db_sha256: eb99cf37294d
+Handgeschrieben von Thread T8 (KI) am 03.12.2026 (geprüft nach PR #47 und #74; Nr. 3 mit Vorjahresplänen HH 2025/2026 aktualisiert in der Nachtschicht) zu DB-Stand db_sha256: eb99cf37294d
 Wird von erzeuge_bericht.py als Abschnitt 6 eingefügt. Ändert sich die DB, warnt der Generator; dann Zahlen neu prüfen.
 Regeln: nur Zahlen, die im Bericht (Abschnitte 1–4) oder in out/*.csv mit Beleg stehen; Einschätzungen als solche formulieren.
 -->
@@ -21,13 +21,14 @@ Lesehilfe und Prüfauftrag, keine Feststellung und keine politische Bewertung.
    Ansätze (2026 und 2027) einen relevant höheren Zuschussbedarf als das Ist 2025, zusammen 41,7 Mio. EUR Abstand zwischen
    Ist 2025 und Ansatz 2027 [R]. Bei 7 Produkten liegt der Ansatz 2027 günstiger als das Ist, mit zusammen 9,6 Mio. EUR
    Abstand [R] (`out/auffaelligkeiten.csv`, Muster „Plan weit vom Ist“, ohne Produkt 61111). Der Plan-Ist-Vergleich mit
-   dem HH 2026 zeigt, dass das überwiegend kein neuer Effekt ist: Bei 16 der 26 Produkte lag schon der Ansatz 2025 deutlich in derselben Richtung
-   neben dem Ergebnis (Abschnitt 3). Insgesamt fiel das Ergebnis 2025 um 17,2 Mio. EUR günstiger aus als im HH 2026
-   angesetzt, und die Finanzplanung wandert ebenfalls nach oben: Für 2027 bis 2029 plant der HH 2027 um 4,7, 8,1 und
-   19,4 Mio. EUR geringere Fehlbeträge als der HH 2026 (Abschnitt 1.4) [R]. Nach Einschätzung der KI spricht das für eine
-   vorsichtige Planung; das Defizit 2027 dürfte im Plan eher höher ausgewiesen sein, als es am Ende eintritt. Wie groß
-   dieser Puffer regelmäßig ist, lässt ein einziges Vergleichsjahr nicht sicher sagen; der Plan-Ist-Vergleich 2024 folgt
-   mit dem HH 2025. Es bleibt ein Schwerpunkt für die Prüfung auf Planungsfehler.
+   den HH 2025 und 2026 zeigt, dass das überwiegend kein neuer Effekt ist: Bei 16 der 26 Produkte lag schon der Ansatz
+   2025 deutlich in derselben Richtung neben dem Ergebnis, bei 12 davon auch der Ansatz 2024 (Abschnitt 3). Insgesamt fiel
+   das Ergebnis 2024 um 7,6 Mio. EUR und 2025 um 17,2 Mio. EUR günstiger aus als angesetzt (Abschnitt 1.4) [R]. Nach
+   Einschätzung der KI spricht das für eine vorsichtige Planung; das Defizit 2027 dürfte im Plan eher höher ausgewiesen
+   sein, als es am Ende eintritt. Die Finanzplanung ist dagegen kein verlässlicher Anker: Für 2027 sah der HH 2025 einen
+   Fehlbetrag von 15,8 Mio. EUR vor, der HH 2026 39,7 Mio. EUR, angesetzt sind jetzt 35,0 Mio. EUR (Abschnitt 1.4). Zwei
+   Vergleichsjahre reichen für eine Regel noch nicht; ältere Pläne und die Jahresabschlüsse wären der nächste Prüfschritt.
+   Es bleibt ein Schwerpunkt für die Prüfung auf Planungsfehler.
 
 4. **Die Erträge schwanken stark und sind pauschal geplant.** Die Kreisumlage schwankt zwischen 110 und 177 Mio. EUR
    (2025–2027), weil Leunas Steueraufkommen zeitversetzt durchschlägt (Vertiefung T7). Für 2028 und 2029 sind je 116,0 Mio.

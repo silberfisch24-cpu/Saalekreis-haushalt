@@ -37,10 +37,16 @@ def personal():
     z = ROOT / "analysen" / "personal" / "zeitreihe" / "ergebnis"
     lz = lambda f: [{k: (v if k in text or k.startswith("dokument_id") else _zahl(v)) for k, v in r.items()}
                     for r in csv.DictReader(open(z / f, encoding="utf-8"), delimiter=";")] if (z / f).exists() else []
+    keintext = lambda k: k.startswith(("jahr", "dauer", "ist_", "quote", "neue_", "beamte", "beschaeft", "befristet_h", "einarb", "projekt",
+                                       "betrag", "seite", "zieljahr", "personal", "ansatz", "ergebnis", "soll", "besetzt", "einst_", "pa_"))
+    lt = lambda f: [{k: (_zahl(v) if keintext(k) and not k.startswith("beleg") and k != "seite_oder_zeile" else v) for k, v in r.items()}
+                    for r in csv.DictReader(open(z / f, encoding="utf-8"), delimiter=";")] if (z / f).exists() else []
     return dict(amt=lies("amt_2027.csv"), produkt=lies("produkt_2027.csv"), aend=lies("stellen_aenderungen_2027.csv"),
                 befristet=lies("befristet_projekt_2027.csv"),
                 zr=dict(gesamt=lz("stellen_gesamt_zeitreihe.csv"), amt=lz("stellen_amt_zeitreihe.csv"),
-                        produkt=lz("stellen_produkt_zeitreihe.csv")))
+                        produkt=lz("stellen_produkt_zeitreihe.csv")),
+                lang=dict(gesamt=lt("stellen_gesamt_lang.csv"), budget=lt("personalbudget_lang.csv"),  # T4 #111, 2017/2018–2027
+                          fpw=lt("finanzplanung_wandernd.csv"), deckung=lt("deckung_soll.csv"), amt=lt("stellen_amt_lang.csv")))
 
 
 def jugendhilfe():
@@ -260,6 +266,11 @@ def langfrist():
     ja = [dict(j=int(r["ja_jahr"]), rw=r["rechenwerk"], ab=r["abschnitt"], pos=r["position"], sp=r["spalte"], v=_zahl(r["betrag_eur"]),
                b=f"{r['dokument_id']} S. {r['seite']}") for r in lies(jf)]
     zit = {tuple(b) for r in pi for b in (r["b0"], r["b1"], r["be"]) if b} | {tuple(x[2]) for r in fp for x in r["w"] if x[2]}
+    t4 = ROOT / "analysen" / "personal" / "zeitreihe" / "ergebnis"  # T4-Langreihe (#111): zitierte Planseiten
+    for r in lies(t4 / "stellen_gesamt_lang.csv"):
+        zit |= {tuple(b) for k, v in r.items() if k.startswith("beleg_") and (b := bel(v))}
+    zit |= {(r["quelle"], int(r["seite_oder_zeile"])) for r in lies(t4 / "personalbudget_lang.csv") if r["beleg_art"] == "Seite" and r["quelle"].startswith("HH")}
+    zit |= {(r["plan"], int(r["seite"])) for r in lies(t4 / "finanzplanung_wandernd.csv")}
     doks, seiten = {}, []
     for f in sorted((ROOT / "db").glob("haushalt_20*.sqlite")):
         c = sqlite3.connect(f)

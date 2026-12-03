@@ -429,6 +429,32 @@ function zrGesamt(){
   ${am.map(r=>`<tr class="click" data-go="a-${esc(r.amt_kz)}"><td><a href="#a-${esc(r.amt_kz)}">${esc(r.amt_kz)}</a> ${esc(r.amt)}</td><td class="n">${f(r.soll_2025)}</td><td class="n">${f(r.soll_2026_hh2026)}</td><td class="n">${f(r.soll_2026_hh2027)}</td><td class="n y27">${f(r.soll_2027)}</td><td class="n">${f(r.ist_30_06_2025)}</td><td class="n">${f(r.ist_30_06_2026)}</td>${num(r.pa_2024_ergebnis)}${num(r.pa_2025_ergebnis)}${num(r.pa_2026_ansatz_hh2027)}${num(r.pa_2027_ansatz,"y27")}<td class="n">${pz(r.einst_quote_2026_proz)}</td></tr>`).join("")}
   </table></div><p class="hint">Summe der Teilstellenpläne und Teilergebnispläne (Zeile 10 Personalaufwand) der Produkte je Amt; Belege je Produkt auf den Produktseiten. Soll 2026 steht doppelt, weil der HH 2026 und der HH 2027 den Ansatz 2026 jeweils selbst drucken. Quote = Ist 30.06.2026 / Soll 2026 (Rechnung T4). Quelle der Auswertung: analysen/personal/zeitreihe (T4).</p></section>`;
 }
+function zrLang(){ // T4 #111: Stellen und Personalbudget 2018–2027
+  const L=D.personal?.lang; if(!L||!L.gesamt.length) return "";
+  const f=v=>v==null||v===""?"–":(+v).toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:3});
+  const T=`<span class="badge" title="Rechnung bzw. Einstufung des Threads T4 – keine Angabe des Landkreises">Einstufung T4</span>`;
+  const bt=t=>{const m=String(t||"").match(/^(TXT\d{4}_\w+) Z\. (\d+)$/);return m?`<span title="Zeile der Textfassung (raw/text), kein Seitenbeleg">${esc(m[1])} Z. ${m[2]}</span>`:belT(t)};
+  const sp=[["dauerstellen","Dauerstellen"],["beamte","Beamte"],["beamte_sv","Beamte Sondervermögen"],["beschaeftigte","Beschäftigte"],["neue_dauerstellen","neue Dauerstellen"],
+    ["ist_30_06_vj","Besetzung 30.06. Vorjahr"],["quote_proz","Besetzungsquote %"],["befristet_haushaltsfinanziert","befristet, haushaltsfinanziert"],["einarbeitung","Einarbeitung"],["projektstellen","Projektstellen"]];
+  const g=L.gesamt.map(r=>`<tr><td>${r.jahr}</td>${sp.map(([k])=>`<td class="n" title="${esc(r["beleg_"+k]||"")}">${f(r[k])}</td>`).join("")}<td class="src">${[...new Set(sp.map(([k])=>r["beleg_"+k]).filter(Boolean))].map(bt).join("<br>")}</td></tr>`).join("");
+  const BJ=[...new Set(L.budget.map(r=>r.jahr))].sort(),BA=[...new Set(L.budget.map(r=>r.art))];
+  const bz=BA.map(a=>`<tr><td>${a.startsWith("einst_")?({"einst_ausschoepfung_99-1_proz":"Ausschöpfung 99-1 (Ergebnis ÷ Plan)","einst_unterschreitung_99-1_eur":"Unterschreitung 99-1 (Ergebnis − Plan)"}[a]||esc(a))+" "+T:esc(a)}</td>${BJ.map(j=>{const r=L.budget.find(x=>x.jahr===j&&x.art===a);if(!r)return `<td class="n"><span class="hint">–</span></td>`;
+    const b=r.beleg_art==="Seite"?belT(r.quelle+" S. "+r.seite_oder_zeile):r.beleg_art?bt(r.quelle+" Z. "+r.seite_oder_zeile):"[R]";
+    return `<td class="n">${/proz/.test(a)?f(r.betrag_eur)+" %":fmt(r.betrag_eur)}<div class="snip">${b}</div></td>`}).join("")}</tr>`).join("");
+  const FJ=[...new Set(L.fpw.map(r=>r.zieljahr))].sort(),FP=[...new Set(L.fpw.map(r=>r.plan))];
+  const fw=FP.map(p=>`<tr><td>${esc(p)}</td>${FJ.map(j=>{const r=L.fpw.find(x=>x.plan===p&&x.zieljahr===j);return r?`<td class="n">${fmt(r.personalaufwand_zeile10)}<div class="snip">${belT(p+" S. "+r.seite)}</div></td>`:`<td class="n"><span class="hint">–</span></td>`}).join("")}</tr>`).join("");
+  const dk=L.deckung.map(r=>`<tr><td>${r.jahr}</td>${num(r.ansatz_zeile10)}${num(r.ergebnis_zeile10)}<td class="n">${f(r.soll)}</td><td class="n">${f(r.besetzt_30_06)}</td><td class="n">${(+r.einst_ansatz_je_soll).toLocaleString("de-DE")} €</td><td class="n">${(+r.einst_ergebnis_je_besetzt).toLocaleString("de-DE")} €</td><td class="n">${f(r.einst_deckung_soll_proz)} %</td></tr>`).join("");
+  const AJ=[2019,2020,2021,2023,2024,2025,2026,2027];
+  const am=L.amt.map(r=>`<tr><td><a href="#a-${esc(r.amt_kz)}">${esc(r.amt_kz)}</a> ${esc(r.amt)}</td>${AJ.map(j=>`<td class="n">${f(r["soll_"+j])}</td>`).join("")}${[2019,2020,2023,2024,2025,2026].map(j=>`<td class="n">${r["einst_quote_"+j+"_proz"]==null?"–":f(r["einst_quote_"+j+"_proz"])}</td>`).join("")}</tr>`).join("");
+  return `<section class="block"><h2>Stellen langfristig 2018–2027</h2><div class="tbl"><table class="wrapth"><tr><th>Haushaltsjahr</th>${sp.map(([,l])=>`<th>${l}</th>`).join("")}<th>Belege</th></tr>${g}</table></div>
+  <p class="hint">Stellenübersicht der Vorberichte, je Wert der jüngste Plan, der das Jahr ausweist (Beleg beim Überfahren). Ältere Jahre stammen aus Textfassungen früherer Pläne (Zeilenangabe „Z.“), weil die PDFs nicht im Projekt liegen. Auswertung T4, <a href="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md" target="_blank" rel="noopener">Bericht ↗</a>.</p></section>
+  <section class="block"><h2>Personalbudget: Plan und Ergebnis 2019–2027</h2><div class="tbl"><table><tr><th style="text-align:left">Art</th>${BJ.map(j=>`<th>${j}</th>`).join("")}</tr>${bz}</table></div>
+  <p class="hint">Budget 99-1 (Personalaufwand) bzw. Zeile 10 des Gesamtergebnisplans, wie in der Quelle bezeichnet. Ausschöpfung und Unterschreitung sind Rechnungen von T4.</p>
+  <h3 style="font-size:14px;margin:12px 0 6px">Personalaufwand (Zeile 10) in der Finanzplanung der Pläne</h3><div class="tbl"><table><tr><th style="text-align:left">Plan</th>${FJ.map(j=>`<th>${j}</th>`).join("")}</tr>${fw}</table></div>
+  <h3 style="font-size:14px;margin:12px 0 6px">Deckt der Ansatz das Soll? ${T}</h3><div class="tbl"><table class="wrapth"><tr><th>Jahr</th><th>Ansatz Zeile 10</th><th>Ergebnis Zeile 10</th><th>Soll-Stellen</th><th>besetzt 30.06.</th><th>Ansatz je Soll-Stelle</th><th>Ergebnis je besetzter Stelle</th><th>Deckung Soll</th></tr>${dk}</table></div></section>
+  <section class="block"><details><summary>Soll-Stellen und Besetzungsquote je Amt 2019–2027 ${T}</summary><div class="tbl"><table class="wrapth"><tr><th>Amt</th>${AJ.map(j=>`<th>Soll ${j}</th>`).join("")}${[2019,2020,2023,2024,2025,2026].map(j=>`<th>Quote ${j} %</th>`).join("")}</tr>${am}</table></div>
+  <p class="hint">Soll aus den Teilstellenplänen, Quote = Besetzung ÷ Soll des Bezugsjahres (Rechnung T4). 2022 liegt nicht je Amt vor.</p></details></section>`;
+}
 function zrProdukt(nr){
   const r=(D.personal?.zr?.produkt||[]).find(x=>x.produkt_nr===nr); if(!r) return "";
   const f=v=>v==null?"–":(+v).toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:3});
@@ -447,6 +473,7 @@ function vStellen(){
   </table></div></section>
   <section class="block"><h2>Stellenplan Kernverwaltung (Summenzeilen)</h2>${stellenTabelle(D.stellen.filter(s=>["Kernverwaltung","Sondervermögen","Nachwuchs"].includes(s.ber)&&s.typ!=="Detail"))}</section>
   ${zrGesamt()}
+  ${zrLang()}
   ${personalUebersicht()}`;
 }
 function vAenderungen(){

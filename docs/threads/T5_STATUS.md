@@ -65,3 +65,7 @@
 - E-007: nur Planjahr 2027 befüllt (Ergebnis 2025 bis Finanzplanung 2030). Ältere Pläne laufen ohne Codeänderung, sobald
   Christian die PDFs freigibt und T2 sie einliest; dann `gemeinde_grunddaten.csv` je Planjahr ergänzen (Einwohner, Kreisumlage).
 - Offen: Aufteilung der Kita-Zuweisungen (39,3 Mio. EUR, S. 630) und der Linie 5 auf Gemeinden steht nicht im Plan.
+- Ergänzung „mittelbar zugeordnet“ (Auftrag Christian 03.12., 12:37): richtung = mittelbar mit Kategorien
+  mittelbar_standort, mittelbar_invest, mittelbar_anlage, mittelbar_rw_kanal, mittelbar_linie5; neue Spalten
+  sicherheit, methode. Linie 5 nach Haltestellen (Wikipedia, 30 im Kreisgebiet); Kilometer nicht belegbar, weil
+  Kartendienste aus der Cloud gesperrt sind. Anl.-3-Zeile „096200H Anteil MDSE“ ist Finanzierungsanteil Dritter (S. 111).

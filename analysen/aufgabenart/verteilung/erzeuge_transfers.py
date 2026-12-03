@@ -5,6 +5,7 @@ Ergänzt `erzeuge_verteilung.py` (nur freiwillige Leistungen, ein Planjahr) um
   - alle Zuweisungen und Erstattungen an Gemeinden im Ergebnisplan (Konten 5312…, 5452…),
   - Investitionszuweisungen an Gemeinden (531204, 531210, Anl. 3 „Zuweisungen an Stadt …“),
   - Sondereffekte (Straßenbahn Linie 5 im Saalekreis),
+  - mittelbar zugeordnete Leistungen (Standorte, Kreisstraßen, Kanalanteile, Linie 5 nach Haltestellen) mit Sicherheit,
   - die Gegenrichtung (Zuweisungen und Erstattungen von Gemeinden; Kreisumlage nur in gemeinde_jahr.csv),
   - je Haushaltsjahr 2021–2030, soweit ein Plan in der DB liegt.
 
@@ -14,6 +15,8 @@ Grundsätze
   - Zeitreihe: je Haushaltsjahr der Wert aus dem jüngsten Plan, Vorrang Ergebnis vor Ansatz vor Finanzplanung.
   - zaehlt_in_summe = nein, wenn der Betrag schon in einer anderen Zeile steckt (z. B. Zuweisung innerhalb eines
     freiwilligen Produkts, dessen Zuschussbedarf schon gezählt ist). Summen nur über zaehlt_in_summe = ja.
+  - in_summe_mittelbar = ja für Summen der Ansicht „mittelbar“; mittelbare Zeilen haben immer zaehlt_in_summe = nein,
+    damit sie nie mit den direkten Zahlungen zusammen summiert werden.
   - zeitreihe = ja markiert genau die Zeile, die für Haushaltsjahr, Posten und Gemeinde gilt (Absprache T2).
   - in_summe_freiwillig = ja für die Summe „freiwillige Leistungen“ (Standort und kreisweit); Mischnutzung und
     Investitions-Eigenanteil stehen außerhalb dieser Summe.
@@ -53,7 +56,7 @@ SONDEREFFEKTE = [
 
 FELDER = ['planjahr', 'haushaltsjahr', 'wertart', 'richtung', 'kategorie', 'aufgabenart', 'gemeinde', 'aufteilung',
           'produkt_nr', 'sachkonto', 'massnahme_nr', 'bezeichnung', 'betrag_eur', 'zaehlt_in_summe', 'in_summe_freiwillig',
-          'zeitreihe', 'dokument_id', 'seite', 'beleg']
+          'zeitreihe', 'in_summe_mittelbar', 'sicherheit', 'methode', 'dokument_id', 'seite', 'beleg']
 
 
 def lies(name, delim='|'):
@@ -115,6 +118,12 @@ def main():
             if len(set(se)) > 1:
                 z['beleg'] = (z['beleg'] + '; ' if z['beleg'] else '') + 'Seiten ' + ', '.join(str(x) for x in sorted(set(se)))
             z['seite'] = min(se) if se else ''
+            # mittelbar: eigenes Summenfeld; nie mit den direkten Zahlungen summieren (Prüfung P zu PR #55)
+            if z['richtung'] == 'mittelbar':
+                z['in_summe_mittelbar'] = z['zaehlt_in_summe']
+                z['zaehlt_in_summe'] = 'nein'
+            else:
+                z['in_summe_mittelbar'] = 'nein'
             z['in_summe_freiwillig'] = 'ja' if (z['zaehlt_in_summe'] == 'ja' and (
                 z['kategorie'] in ('freiwillig_standort', 'freiwillig_kreisweit') or
                 (z['richtung'] == 'an_gemeinde' and z['aufgabenart'] == 'freiwillig'))) else 'nein'
@@ -259,7 +268,103 @@ def main():
                 neu(haushaltsjahr=j, wertart=art, richtung='am_standort', kategorie='sondereffekt',
                     aufgabenart=se_['aufgabenart'], gemeinde=se_['gemeinde'], aufteilung='offen', produkt_nr=p,
                     sachkonto=f"{sk}−{sk2}", bezeichnung=se_['bezeichnung'], betrag_eur=round(v - abs(v2 or 0), 2),
-                    seite=f"{s},{s2}" if s2 else s, beleg=se_['beleg'])
+                    seite=f"{s},{s2}" if s2 else s, zaehlt_in_summe='nein',
+                    beleg=se_['beleg'] + '; Landkreisanteil als mittelbar_linie5 auf die Haltestellengemeinden verteilt')
+
+        # ---- 5. Mittelbar zugeordnet: Leistungen des Landkreises, die einer Gemeinde zugutekommen ----
+        # Getrennt von den direkten Zahlungen (richtung = mittelbar). Sicherheit: hoch = Ort im Plan genannt,
+        # mittel = Ortsteil genannt oder Aufteilung nach Produktname, niedrig = Schätzung über einen Schlüssel.
+        direkt = {z['schluessel'] for z in zuord if z['objekt_typ'] == 'produkt'}
+        standort = {}                                   # produkt → [(gemeinde, anteil, sicherheit, beleg)]
+        for oid, gem, hinweis in c.execute("SELECT objekt_id, gemeinde, hinweis FROM ort_zuordnung WHERE objekt_typ='produkt' "
+                                           "AND gemeinde IS NOT NULL"):
+            if oid not in direkt:
+                standort.setdefault(oid, []).append((gem, 1.0, 'hoch', f"Produktstandort laut Plan: {hinweis}"))
+        for r in lies('zuordnung_mittelbar.csv'):
+            if r['objekt_typ'] == 'produkt' and r['schluessel'] not in direkt:
+                standort.setdefault(r['schluessel'], []).append(
+                    (r['gemeinde'], float(r['anteil']), r['sicherheit'], f"{r['beleg_dokument']} S. {r['beleg_seite']}: {r['begruendung']}"))
+        for p, ziele in sorted(standort.items()):
+            bez = (c.execute("SELECT bezeichnung FROM produkt WHERE produkt_nr=?", (p,)).fetchone() or [''])[0] or ''
+            for j, art in jahre:
+                v, s = produkt_zb(p, j, art)
+                inv, seiten = invest_eigenanteil(p, j)
+                for gem, ant, sich, bel in ziele:
+                    if v is not None:
+                        neu(haushaltsjahr=j, wertart=art, richtung='mittelbar', kategorie='mittelbar_standort',
+                            aufgabenart=aufgabenart(p), gemeinde=gem, aufteilung='standort' if ant == 1 else 'anteilig',
+                            produkt_nr=p, bezeichnung=f"{bez}: Zuschussbedarf", betrag_eur=round(v * ant, 2), seite=s,
+                            sicherheit=sich, methode='Zuschussbedarf des Produkts am Standort' + ('' if ant == 1 else f', Anteil {ant:.0%}'),
+                            beleg=bel)
+                    if inv:
+                        neu(haushaltsjahr=j, wertart=art, richtung='mittelbar', kategorie='mittelbar_invest',
+                            aufgabenart=aufgabenart(p), gemeinde=gem, aufteilung='standort' if ant == 1 else 'anteilig',
+                            produkt_nr=p, bezeichnung=f"{bez}: Investitionen, Auszahlungen minus Einzahlungen",
+                            betrag_eur=round(inv * ant, 2), seite=seiten, sicherheit=sich,
+                            methode='Investitionen Anl. 3 und 4 des Produkts', beleg=bel)
+        # Anlagenzeilen mit Ortsangabe außerhalb der Standortprodukte (z. B. Kreisstraßen, Verwaltungsgebäude)
+        produkte_mit_ort = direkt | set(standort)
+        ueber = {r['schluessel']: r for r in lies('zuordnung_mittelbar.csv') if r['objekt_typ'] == 'anlage_zeile'}
+        for zid, an, p, sk, m, bez, bem, ktx, se, gems, rang in c.execute(
+                "SELECT a.zeile_id, a.anlage, a.produkt_nr, a.sachkonto, a.massnahme_nr, a.bezeichnung, a.bemerkung, a.kontext, a.seite, v.gemeinde, "
+                "(SELECT GROUP_CONCAT(DISTINCT z.art) FROM ort_zuordnung z WHERE z.objekt_typ='anlage_zeile' "
+                " AND z.objekt_id=CAST(a.zeile_id AS TEXT)) FROM anlage_zeile a JOIN v_ort_objekt v ON v.objekt_typ='anlage_zeile' "
+                "AND v.objekt_id=CAST(a.zeile_id AS TEXT) WHERE a.zeilentyp='Detail' AND v.gemeinde <> 'offen' "
+                "AND a.anlage IN ('Anl2_Erhaltung','Anl3_Investitionen','Anl4_BeweglichesAV') AND a.dokument_id LIKE ?",
+                (f'HH{pj}%',)):
+            if p in produkte_mit_ort:
+                continue
+            liste = [g.strip() for g in gems.split(';')]
+            ant = 1 / len(liste)
+            sich = 'niedrig' if len(liste) > 1 else ('hoch' if 'Gemeinde genannt' in (rang or '') else 'mittel')
+            belegtext = f"Ortszuordnung T2 ({rang}), Zeile {zid}"
+            if str(zid) in ueber:
+                u = ueber[str(zid)]
+                liste, ant, sich = [u['gemeinde']], float(u['anteil']), u['sicherheit']
+                belegtext = f"{u['beleg_dokument']} S. {u['beleg_seite']}: {u['begruendung']}"
+            # Kostenanteile des Landkreises an Regenwasserkanälen der Gemeinden oder Abwasserverbände (Kreisstraßenbau)
+            rw = (sk or '') in ('014100', '522100') and (bool(re.search(r'RW-(Kanal|Einleitung)', f"{bez} {bem or ''}"))
+                                                         or ('Unterhaltung RW-Kanal' in (ktx or '') and 'Decke' not in (bez or '')))  # Zeile 240 mischt RW-Kanal und Deckenbau
+            kat_a = 'mittelbar_rw_kanal' if rw else 'mittelbar_anlage'
+            sk_ = sk or ''
+            # Einzahlung: Zuweisungen (2…, außer 231… an Gemeinden) und Finanzierungsanteile Dritter („096200H Anteil …“,
+            # S. 111: Kosten 1.000 TEUR, davon 500 TEUR Anteil MDSE und 500 TEUR Zuschuss des Landkreises)
+            einz = (sk_.startswith('2') and not sk_.startswith('231')) or bool(re.match(r'\d{6}H ', bez or ''))
+            vz = -1 if (an != 'Anl2_Erhaltung' and einz) else 1
+            for j, b in c.execute("SELECT jahr, SUM(betrag_eur) FROM wert WHERE anlage_zeile_id=? AND planjahr=? AND planstand=? "
+                                  "GROUP BY jahr", (zid, pj, PS)):
+                if not b:
+                    continue
+                for gem in liste:
+                    neu(haushaltsjahr=j, wertart=dict(jahre).get(j, ''), richtung='mittelbar', kategorie=kat_a,
+                        aufgabenart=aufgabenart(p), gemeinde=gem, aufteilung='genannt' if len(liste) == 1 else 'anteilig',
+                        produkt_nr=p or '', sachkonto=sk_, massnahme_nr=m or '',
+                        bezeichnung=f"{an.split('_')[0]}: {bez}" + (f" ({bem})" if bem else ''),
+                        betrag_eur=round(vz * abs(b) * ant, 2), seite=se, sicherheit=sich,
+                        methode=('Ortsangabe der Anlagenzeile' + ('' if len(liste) == 1 else f', gleich auf {len(liste)} Gemeinden verteilt')
+                                 + ('' if an != 'Anl2_Erhaltung' else ', Erhaltungsaufwand')),
+                        beleg=belegtext)
+        # Linie 5: Landkreisanteil nach Haltestellen im Kreisgebiet (Schätzung)
+        hst = lies('linie5_schluessel.csv')
+        n_ges = sum(int(r['anzahl']) for r in hst)
+        lka = {int(r['haushaltsjahr']): r for r in lies('linie5_landkreisanteil.csv')}
+        for j, art in jahre:
+            if j in lka:
+                basis, sich, quelle, seite = float(lka[j]['landkreisanteil_eur']), 'niedrig', 'Landkreisanteil laut Tabelle', 71
+            else:
+                v, s = konto('54711', '531602', j)
+                v2, _ = konto('54711', '414114', j)
+                if v is None:
+                    continue
+                basis = v - abs(v2 or 0) - 500_000
+                sich, quelle, seite = 'niedrig', 'Annahme: Zahlung gesamt minus 500 TEUR Landesmittel § 8 ÖPNVG wie 2026/2027', s
+            for r in hst:
+                a_ = int(r['anzahl']) / n_ges
+                neu(haushaltsjahr=j, wertart=art, richtung='mittelbar', kategorie='mittelbar_linie5', aufgabenart='pflicht',
+                    gemeinde=r['gemeinde'], aufteilung='anteilig', produkt_nr='54711', sachkonto='531602',
+                    bezeichnung='Straßenbahn Linie 5, Landkreisanteil', betrag_eur=round(basis * a_, 2), seite=seite,
+                    sicherheit=sich, methode=f"{quelle}; Schlüssel Haltestellen im Kreisgebiet {r['anzahl']} von {n_ges}",
+                    beleg=f"{r['quelle']} ({r['stand']}): {r['haltestellen']}")
 
     gj = [{'haushaltsjahr': r['planjahr'], 'planjahr': r['planjahr'], 'gemeinde': r['gemeinde'], 'einwohner': r['einwohner'],
            'einwohner_stichtag': r['einwohner_stichtag'], 'kreisumlage_eur': r['kreisumlage_eur'],
@@ -280,7 +385,7 @@ def main():
     for _, z in bester.values():
         z['zeitreihe'] = 'ja'
     schreib('gemeinde_transfer.csv', FELDER, zeilen)
-    reihe = [z for z in zeilen if z['zeitreihe'] == 'ja' and z['zaehlt_in_summe'] == 'ja']
+    reihe = [z for z in zeilen if z['zeitreihe'] == 'ja' and 'ja' in (z['zaehlt_in_summe'], z['in_summe_mittelbar'])]
     jahre_alle = sorted({int(z['haushaltsjahr']) for z in reihe})
     wertart_j = {}
     for z in reihe:
@@ -301,8 +406,8 @@ def main():
             int(z['haushaltsjahr'])] = float(z['betrag_eur'])
     for ebene, quelle in (('Gemeinde und Kategorie', reihen), ('Einzelposten', posten)):
         for k, werte in quelle.items():
-            if len(werte) < 3:
-                continue
+            if len(werte) < 3 or (ebene == 'Einzelposten' and k[0] == 'mittelbar'):
+                continue          # Investitionen einzelner Anlagenzeilen schwanken naturgemäß; dort nur Summen je Gemeinde
             med = statistics.median(werte.values())
             for j, v in sorted(werte.items()):
                 d = v - med
@@ -317,6 +422,7 @@ def main():
                                         'betrag_eur', 'median_eur', 'abweichung_proz', 'regel'], ausr)
 
     # ---- Bericht ----
+    hst_alle = lies('linie5_schluessel.csv')
     ew = {r['gemeinde']: int(r['einwohner']) for r in grund if int(r['planjahr']) == max(int(x['planjahr']) for x in grund)}
     ew_ges = sum(ew.values())
     md = ['# Leistungen und Zahlungen zwischen Landkreis und Gemeinden – mehrere Haushaltsjahre', '',
@@ -364,7 +470,7 @@ def main():
     md += ['## 3. Nicht einer Gemeinde zugeordnet [R]', '', '| Richtung | Kategorie | Gemeinde | ' +
            ' | '.join(str(j) for j in jahre_alle) + ' |', '|---|---|---|' + '---:|' * len(jahre_alle)]
     for k, w in sorted(reihen.items()):
-        if k[2] in ew:
+        if k[2] in ew or k[0] == 'mittelbar':
             continue
         md.append(f"| {k[0]} | {k[1]} | {k[2]} | " + ' | '.join(eur(w.get(j)) for j in jahre_alle) + ' |')
     md.append('')
@@ -376,7 +482,52 @@ def main():
                   f"{float(r['kreisumlage_eur']) / int(r['einwohner']):.0f} | {r['dokument_id_ku']} S. {r['seite_ku']} |")
     md.append('')
 
-    md += ['## 5. Ausreißer einzelner Jahre [Muster]', '',
+    mk = ['mittelbar_standort', 'mittelbar_invest', 'mittelbar_anlage', 'mittelbar_rw_kanal', 'mittelbar_linie5']
+    mtext = {'mittelbar_standort': 'Zuschussbedarf von Einrichtungen am Standort (Schulen, Wohnheime)',
+             'mittelbar_invest': 'Investitionen dieser Einrichtungen, Auszahlungen minus Einzahlungen',
+             'mittelbar_anlage': 'Erhaltung und Investitionen mit Ortsangabe (z. B. Kreisstraßen)',
+             'mittelbar_rw_kanal': 'Kostenanteile an Regenwasserkanälen von Gemeinden und Abwasserverbänden beim Kreisstraßenbau',
+             'mittelbar_linie5': 'Straßenbahn Linie 5, Landkreisanteil nach Haltestellen (Schätzung)'}
+    md += ['## 5. Mittelbar zugeordnet: Leistungen des Landkreises, die einer Gemeinde zugutekommen [R]', '',
+           'Getrennt von den direkten Zahlungen (Abschnitte 1–3). Es sind überwiegend Pflichtaufgaben des Landkreises '
+           '(Schulen, Kreisstraßen, ÖPNV), die am Ort wirken; die Zuordnung sagt nichts darüber, wer sie nutzt. Sicherheit: '
+           'hoch = Ort im Plan genannt; mittel = Ortsteil genannt oder Aufteilung nach Produktname; niedrig = auf mehrere '
+           'Gemeinden gleich verteilt oder über einen Schlüssel geschätzt. Investitionssalden können negativ sein, wenn '
+           'Fördermittel in einem Jahr höher sind als die Auszahlungen desselben Jahres.', '',
+           '| Kategorie | Inhalt |', '|---|---|'] + [f"| {k} | {mtext[k]} |" for k in mk] + ['',
+           '| Gemeinde | ' + ' | '.join(str(j) for j in jahre_alle) + f' | Summe {jahre_alle[0]}–{jahre_alle[-1]} | je EW und Jahr | davon Sicherheit niedrig |',
+           '|---|' + '---:|' * (len(jahre_alle) + 3)]
+    mit = defaultdict(lambda: defaultdict(float))
+    niedrig = defaultdict(float)
+    for z in reihe:
+        if z['richtung'] == 'mittelbar':
+            mit[z['gemeinde']][int(z['haushaltsjahr'])] += float(z['betrag_eur'])
+            if z['sicherheit'] == 'niedrig':
+                niedrig[z['gemeinde']] += float(z['betrag_eur'])
+    for ge in sorted(mit, key=lambda g: -sum(mit[g].values())):
+        w = mit[ge]
+        su = sum(w.values())
+        jew = f"{su / ew[ge] / len(jahre_alle):.0f}" if ge in ew else ''
+        md.append(f"| {ge} | " + ' | '.join(eur(w.get(j, 0)) for j in jahre_alle) + f" | {eur(su)} | {jew} | {eur(niedrig[ge])} |")
+    md += ['', '**Nach Kategorie, alle Gemeinden**', '',
+           '| Kategorie | ' + ' | '.join(str(j) for j in jahre_alle) + ' |', '|---|' + '---:|' * len(jahre_alle)]
+    for k in mk:
+        md.append(f"| {k} | " + ' | '.join(eur(kat_summe[('mittelbar', k)].get(j)) for j in jahre_alle) + ' |')
+    md += ['', '**Linie 5: Schlüssel und Ergebnis 2027 (Schätzung)**', '',
+           'Methode: Der Landkreisanteil (2027 2,9 Mio. EUR, HH2027_T1 S. 71) wird nach der Zahl der Haltestellen im Kreisgebiet '
+           'verteilt. Streckenkilometer je Gemeinde ließen sich aus dieser Umgebung nicht belegen (Kartendienste gesperrt); '
+           'die Haltestellen stammen aus dem Streckenband der Wikipedia. Halle (Saale) ist kreisfrei und bleibt außen vor. '
+           'Für 2028–2030 nennt der Plan keinen Landkreisanteil; dort gilt die Annahme Zahlung gesamt minus 500 TEUR '
+           'Landesmittel wie 2026 und 2027.', '',
+           '| Gemeinde | Haltestellen | Anteil | Landkreisanteil 2027 |', '|---|---:|---:|---:|']
+    for r in hst_alle:
+        a_ = int(r['anzahl']) / sum(int(x['anzahl']) for x in hst_alle)
+        v27 = sum(float(z['betrag_eur']) for z in reihe if z['kategorie'] == 'mittelbar_linie5' and z['gemeinde'] == r['gemeinde']
+                  and int(z['haushaltsjahr']) == 2027)
+        md.append(f"| {r['gemeinde']} | {r['anzahl']} | {a_ * 100:.0f} % | {eur(v27)} |")
+    md.append('')
+
+    md += ['## 6. Ausreißer einzelner Jahre [Muster]', '',
            f'Regel: Ein Jahr weicht um mehr als {AUSREISSER_PROZ} % und mehr als {betrag(AUSREISSER_EUR)} vom Median der Reihe ab. '
            'Ein Ausreißer ist ein Hinweis, kein Urteil.', '',
            '| Ebene | Gemeinde | Kategorie | Posten | Jahr | Wertart | Betrag | Median | Abweichung |',

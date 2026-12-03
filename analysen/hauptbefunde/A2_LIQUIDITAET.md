@@ -1,6 +1,6 @@
 # A2 – Liquidität: Finanzmittelbestand ab 2028 negativ
 
-> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
+> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vorjahre (E-007, Nachtschicht 03.12.2026): Vergleichsspalten aus HH 2025 (`HH2025_T1`, Beschluss) und HH 2026 (`HH2026_T1`, Beschluss), Jahresabschlüsse 2023/2024 (`REG_2023_JA_…`, `REG_2024_JA_…`).
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); andere Dokumente mit Kennung. **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 · **[KI]** = Einschätzung der KI, keine Feststellung und keine politische Bewertung. Rechtsnormen nach `docs/06_RECHTSGRUNDLAGEN.md` (Abschnitt in Klammern).
 
@@ -18,6 +18,20 @@ Das Geld geht in der **laufenden Verwaltung** verloren, nicht bei den Investitio
 | Z. 26 Tilgung | 72,2 | 3,7 | **3,6** | 4,0 | 4,6 | 4,4 |
 | Z. 28 Änderung Finanzmittelbestand | 63,5 | −42,0 | **−35,5** | −38,8 | −33,2 | −44,7 |
 | Z. 30 **Finanzmittelbestand Jahresende** | 109,2 | 67,2 | **31,7** | −7,2 | −40,4 | −85,1 |
+
+**Entwicklung bis 2025 und frühere Prognosen** (Mio. EUR, Bestand zum Jahresende):
+
+| | 2022 | 2023 | 2024 | 2025 |
+|---|---:|---:|---:|---:|
+| Ist | 48,0 | 40,8 | 45,7 | 109,2 |
+| Prognose HH 2025 (Beschluss) | – | 35,9 | 27,7 | 30,2 |
+| Prognose HH 2026 (Beschluss) | – | – | 45,7 | 38,4 |
+
+Belege: Ist 2022 REG_2023_JA_Jahresabschluss S. 85 (Anfangsbestand 2023), Ist 2023 ebd. S. 86, Ist 2024 REG_2024_JA_Jahresabschluss S. 92, Ist 2025 S. 122; Prognosen HH2025_T1 S. 30, HH2026_T1 S. 31. Die Spalten der Vorjahre in den Plänen sind teils vorläufig.
+
+- Der Bestand hat sich von Ende 2022 bis Ende 2025 mehr als verdoppelt (48,0 auf 109,2 Mio. EUR). Für Ende 2025 erwarteten die Pläne 2025 und 2026 30,2 und 38,4 Mio. EUR; das Ist lag 70,7 Mio. EUR über der jüngeren Prognose [R]. Die Prognosen der Pläne 2022 bis 2027 im Vergleich: [A5](A5_TREFFSICHERHEIT.md), Abschnitt 2.
+- **Zwei Quellen, zwei Werte:** Für Ende 2023 nennt der Plan 2025 35,9 Mio. EUR, der Jahresabschluss 40,8 Mio. EUR. Die Abweichung erklären die Unterlagen nicht (Frage an die Kämmerei, A5).
+- [KI] Dass die Prognosen bisher zu pessimistisch waren, liegt vor allem an nicht abgeflossenen Investitionsmitteln (A4) und besseren Jahresergebnissen (A5). Beides verschiebt Auszahlungen in spätere Jahre; der gebundene Teil des Bestands (rund 80 % Ende 2025) wird noch fällig. Der Rückgang ab 2026 ist deshalb wahrscheinlich, sein Tempo aber unsicher.
 
 ## 2 Treiber
 

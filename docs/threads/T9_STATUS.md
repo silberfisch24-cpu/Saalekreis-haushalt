@@ -27,8 +27,26 @@ Vorjahresdatenaufnahme (E-007).
     Investitionen 2019–2027 (Ansatz, Übertrag, Ist, Quote), Teilhaushalte 2024/2025, Breitband und RPA-Beispiele,
     Bauunterhaltung 5211/5221, Faktencheck; `out/a4_pruefungen.txt`, `out/a4_mittelabfluss.csv`, `out/a4_mittelabfluss.svg`
   - Keine DB-Aufnahme: Vorjahreswerte als Textbelege aus Vorberichten, JA 2023/2024 und RPA-Prüfberichten
+- **Nachtschicht 03./04.12.2026** (Vorgabe Christian, Checkliste `docs/NACHTSCHICHT_CHECKLISTE.md` B3–B7, C5; Überwachung Ü):
+  - B6/C5 `A5_TREFFSICHERHEIT.md` (neu, Generator `erzeuge_a5_treffsicherheit.py`): Jahresergebnis Plan (Satzung, Nachtrag)
+    gegen Ist 2019–2025, Finanzmittelbestand-Prognosen der Pläne 2022–2027 gegen Ist 2021–2025, wandernde Finanzplanung
+    2025–2028 aus HH 2024–2027, Faktencheck; `out/a5_pruefungen.txt` (40/40)
+  - B5 A3 Abschnitt 2: Plan-Ist je Produkt 2024 (Ansatz HH2025_T1, Ist HH2026_T1) und 2025 (Ansatz HH2026_T1 nach Nachtrag,
+    Ist HH2027_T1); Verknüpfung mit den 26 Produkten „Ansatz weit über Ist“; `out/plan_ist_produkte.csv`
+  - B3 A1: Rücklage (frei verfügbarer Teil) 2022–2024 aus JA 2023/2024, Erwartungen HH 2025/2026 für 2025/2026, FC-4
+    („im HHJ 2026 vollständig aufgebraucht“ – nicht eingetreten)
+  - B4 A2: Finanzmittelbestand Ist 2022–2025 gegen Prognosen HH 2025/2026
+  - Kopfzeile ohne „Keine Vorjahrespläne“; Belege der Vorjahre werden seitengenau gegen DB-Seitentext bzw. PDF geprüft
+    (`out/pruefungen.txt` 95/95)
+  - Nicht lösbar heute Nacht: Ist 2019–2021 nur als vorläufiges, bereinigtes Ergebnis aus Vorberichten (JA 2019–2022 nicht
+    im Repo; Christians PC aus); Pläne 2020–2023 nur als Textfassung, Seitenzahlen dort ungeprüft
 
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
+- BEF-T9-06 (A5/A2): Finanzmittelbestand Ende 2023 laut HH2025_T1 S. 30 35.919,8 TEUR, laut REG_2023_JA_Jahresabschluss
+  S. 86 40.849,6 TEUR; Abweichung 4,9 Mio. EUR nicht erläutert. Frage an Kämmerei.
+- BEF-T9-07 (A1): HH 2025 (S. 83) und HH 2026 (S. 88) erwarteten, dass die Rücklage 2026 aufgebraucht ist; HH 2027 erwartet
+  zum 31.12.2026 noch 19.666,1 TEUR (S. 92). Bilanzwert Rücklage aus Überschüssen 2024 73.015,2 TEUR, davon frei 31.231,0 TEUR
+  (REG_2024_JA_Jahresabschluss S. 26) – Verwechslungsgefahr bei Berichten.
 - BEF-T9-01 HH2027_VORLAGE S. 1: „Der Bestand der Rücklage beträgt gemäß Jahresabschluss 2025 19,6 Mio. EUR.“ Laut HH2027_T1
   S. 92 beträgt die Rücklage 36.485,6 TEUR zum 31.12.2025 und voraussichtlich 19.666,1 TEUR zum 31.12.2026.
 - BEF-T9-02 HH2027_T1 S. 19: „Budget 02-1 Amt für IT & Kommunikation“; laut S. 15 ist 02-1 das Personalamt, 02-4 das Amt für IT.
@@ -49,7 +67,7 @@ Vorjahresdatenaufnahme (E-007).
 - A4 und Zeitreihen-Vorschlag: Prüfung durch P, Entscheidung Christians zur Rangfolge; bei Zustimmung A5 „Treffsicherheit“
 - Prüfung der Zahlen durch Thread P (über den Koordinator), danach Merge
 - Atlas-Einbindung der Kernaussagen mit T2 abstimmen
-- Nach Freigabe der Vorjahres-PDFs (E-007): A3 um Plan-Ist-Vergleich je Produkt (Ansatz 2025 gegen Ist 2025) erweitern
+- Nachtschicht offen: A4 um Nachträge 2019–2024 (B7); je-Einwohner-Werte und Plausibilisierung in A1/A5 (D6, Christian 22:46)
 
 ## Anfragen an andere Threads
 - T0 ist geschlossen; mit Freigabe Christians (03.12.2026) selbst erledigt: T9 in `00_THREAD_PROTOKOLL.md`, BEF-T9-01…03 als P-19 bis P-21 in `05_OFFENE_PUNKTE.md` (Hinweis bei P-01)

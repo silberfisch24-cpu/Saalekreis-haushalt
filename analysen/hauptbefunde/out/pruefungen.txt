@@ -71,5 +71,28 @@ OK   Nachtrag 2025: 17.166,7 − 5.664,9 = 11.501,8
 OK   Nachtrag 2026: −35.456,1 − 2.656,2 = −38.112,3
 OK   Nachtrag 2026 = Ansatz 2026 im Plan 2027
 OK   Tilgung 2027 = Kredittilgung S. 37 + Ausleihungen EFA Anl. 2
+OK   Plan-Ist 2024: Produkte je Quelle abgeglichen
+OK   Plan-Ist 2024: Gesamtergebnis Ansatz/Ist vorhanden
+OK   Plan-Ist 2025: Produkte je Quelle abgeglichen
+OK   Plan-Ist 2025: Gesamtergebnis Ansatz/Ist vorhanden
+OK   Ansatz 2025 im HH 2026 = Nachtrag 2025 (11.501,8 TEUR)
+OK   Ist 2025 im HH 2027 = Ergebnisrechnung 2025
+OK   Plan-Ist: 26 Produkte vollständig und überschneidungsfrei eingeteilt
+OK   Vorjahresbeleg Rücklage frei 2022/2023 (REG_2023_JA_Jahresabschluss S. 23)
+OK   Vorjahresbeleg Rücklage frei 2023/2024 (REG_2024_JA_Jahresabschluss S. 26)
+OK   Rücklage frei 31.12.2023: JA 2023 = JA 2024 (Vorjahresspalte)
+OK   Vorjahresbeleg Rücklage Bilanz 2024 und frei verfügbarer Teil (REG_2024_JA_Jahresabschluss S. 26)
+OK   Vorjahresbeleg HH 2025 Rücklage (HH2025_T1 S. 83)
+OK   Vorjahresbeleg HH 2026 Rücklage (HH2026_T1 S. 88)
+OK   Vorjahresbeleg „im HHJ 2026 vollständig aufgebraucht“ HH2025_T1 (HH2025_T1 S. 83)
+OK   Vorjahresbeleg „im HHJ 2026 vollständig aufgebraucht“ HH2026_T1 (HH2026_T1 S. 88)
+OK   Rücklage 31.12.2023: HH 2025 = JA
+OK   Rücklage 31.12.2024: HH 2026 = JA 2024
+OK   HH 2027 „Stand 31.12.2025“ = Stand 31.12.2024 + Zuführung Ergebnis 2024 (HH 2026 S. 88)
+OK   Vorjahresbeleg FMB Anfang 2023 (REG_2023_JA_Jahresabschluss S. 85)
+OK   Vorjahresbeleg FMB Ende 2023 (REG_2023_JA_Jahresabschluss S. 86)
+OK   Vorjahresbeleg FMB Ende 2024 (REG_2024_JA_Jahresabschluss S. 92)
+OK   Vorjahresbeleg FMB-Prognose HH 2025 (HH2025_T1 S. 30)
+OK   Vorjahresbeleg FMB-Prognose HH 2026 (HH2026_T1 S. 31)
 
-Ergebnis: alle OK (72/72)
+Ergebnis: alle OK (95/95)

@@ -1,0 +1,81 @@
+reihe;quelle;jahr;wert_teur
+jahresergebnis_ber;;2019;2000.0
+jahresergebnis_ber;;2020;9000.0
+jahresergebnis_ber;;2021;5300.0
+jahresergebnis_ber;;2022;5100.0
+jahresergebnis_ber;;2023;-1600.0
+jahresergebnis_ber;;2024;5254.6
+jahresergebnis_ber;;2025;21292.8
+jahresergebnis_ist;;2022;5438.7
+jahresergebnis_ist;;2023;-1232.6
+jahresergebnis_ist;;2024;5481.5
+jahresergebnis_ist;;2025;28697.1
+jahresergebnis_nt;;2025;11501.8
+jahresergebnis_nt;;2026;-38112.3
+jahresergebnis_plan;;2019;0.0
+jahresergebnis_plan;;2020;-5138.4
+jahresergebnis_plan;;2021;-6550.3
+jahresergebnis_plan;;2022;-5609.0
+jahresergebnis_plan;;2023;-17755.2
+jahresergebnis_plan;;2024;-2111.2
+jahresergebnis_plan;;2025;17166.7
+jahresergebnis_plan;;2026;-35456.1
+jahresergebnis_plan;;2027;-35019.9
+jahresergebnis_prog;;2026;10000.0
+finanzmittelbestand_prognose;HH 2022;2021;36634.4
+finanzmittelbestand_prognose;HH 2022;2022;30586.2
+finanzmittelbestand_prognose;HH 2022;2023;12389.7
+finanzmittelbestand_prognose;HH 2022;2024;-1389.5
+finanzmittelbestand_prognose;HH 2022;2025;-15758.5
+finanzmittelbestand_prognose;HH 2023;2021;36350.5
+finanzmittelbestand_prognose;HH 2023;2022;30302.3
+finanzmittelbestand_prognose;HH 2023;2023;10714.2
+finanzmittelbestand_prognose;HH 2023;2024;4239.2
+finanzmittelbestand_prognose;HH 2023;2025;-9685.4
+finanzmittelbestand_prognose;HH 2023;2026;-23862.5
+finanzmittelbestand_prognose;HH 2024;2022;48036.9
+finanzmittelbestand_prognose;HH 2024;2023;28448.8
+finanzmittelbestand_prognose;HH 2024;2024;20184.7
+finanzmittelbestand_prognose;HH 2024;2025;22273.9
+finanzmittelbestand_prognose;HH 2024;2026;17732.3
+finanzmittelbestand_prognose;HH 2024;2027;6537.8
+finanzmittelbestand_prognose;HH 2025;2023;35919.8
+finanzmittelbestand_prognose;HH 2025;2024;27655.7
+finanzmittelbestand_prognose;HH 2025;2025;30202.0
+finanzmittelbestand_prognose;HH 2025;2026;10388.5
+finanzmittelbestand_prognose;HH 2025;2027;231.6
+finanzmittelbestand_prognose;HH 2025;2028;-18896.3
+finanzmittelbestand_prognose;HH 2026;2024;45681.8
+finanzmittelbestand_prognose;HH 2026;2025;38435.7
+finanzmittelbestand_prognose;HH 2026;2026;-479.5
+finanzmittelbestand_prognose;HH 2026;2027;-35347.8
+finanzmittelbestand_prognose;HH 2026;2028;-80377.5
+finanzmittelbestand_prognose;HH 2026;2029;-131778.3
+finanzmittelbestand_prognose;HH 2027;2025;109185.2
+finanzmittelbestand_prognose;HH 2027;2026;67171.3
+finanzmittelbestand_prognose;HH 2027;2027;31676.7
+finanzmittelbestand_prognose;HH 2027;2028;-7170.9
+finanzmittelbestand_prognose;HH 2027;2029;-40417.2
+finanzmittelbestand_prognose;HH 2027;2030;-85128.6
+finanzmittelbestand_ist;raw/text/2023_plan.txt (Teilextrakt) S. 29 (vorläufig, erste Spalte);2021;36350.5
+finanzmittelbestand_ist;REG_2023_JA_Jahresabschluss S. 85;2022;48032.1
+finanzmittelbestand_ist;REG_2023_JA_Jahresabschluss S. 86;2023;40849.6
+finanzmittelbestand_ist;REG_2024_JA_Jahresabschluss S. 92;2024;45716.6
+finanzmittelbestand_ist;HH2027_T1 S. 122;2025;109185.2
+jahresergebnis_wandernd;HH 2024;2025;0.0
+jahresergebnis_wandernd;HH 2024;2026;-14786.7
+jahresergebnis_wandernd;HH 2024;2027;-16890.6
+jahresergebnis_wandernd;HH 2025;2025;17166.7
+jahresergebnis_wandernd;HH 2025;2026;-28274.3
+jahresergebnis_wandernd;HH 2025;2027;-15843.7
+jahresergebnis_wandernd;HH 2025;2028;-23233.6
+jahresergebnis_wandernd;HH 2026;2025;11501.8
+jahresergebnis_wandernd;HH 2026;2026;-35456.1
+jahresergebnis_wandernd;HH 2026;2027;-39688.6
+jahresergebnis_wandernd;HH 2026;2028;-48645.8
+jahresergebnis_wandernd;HH 2026;2029;-64066.8
+jahresergebnis_wandernd;HH 2027;2026;-38112.3
+jahresergebnis_wandernd;HH 2027;2027;-35019.9
+jahresergebnis_wandernd;HH 2027;2028;-40510.1
+jahresergebnis_wandernd;HH 2027;2029;-44687.8
+jahresergebnis_wandernd;HH 2027;2030;-47974.7

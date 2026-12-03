@@ -1,6 +1,6 @@
 # A1 – Defizit 2027 und Haushaltsausgleich
 
-> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
+> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vorjahre (E-007, Nachtschicht 03.12.2026): Vergleichsspalten aus HH 2025 (`HH2025_T1`, Beschluss) und HH 2026 (`HH2026_T1`, Beschluss), Jahresabschlüsse 2023/2024 (`REG_2023_JA_…`, `REG_2024_JA_…`).
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); andere Dokumente mit Kennung. **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 · **[KI]** = Einschätzung der KI, keine Feststellung und keine politische Bewertung. Rechtsnormen nach `docs/06_RECHTSGRUNDLAGEN.md` (Abschnitt in Klammern).
 
@@ -33,6 +33,21 @@ Der Haushalt 2027 ist **nach Plan nicht ausgeglichen**. Dem Defizit von **35,0 M
 - 2027 ist keine allgemeine Deckungsreserve veranschlagt (S. 92).
 - Für die Folgejahre schreibt die Verwaltung: Der Haushaltsausgleich (mit Inanspruchnahme Rücklage) ist „ab dem HHJ 2028 nicht mehr gegeben“ (S. 94).
 - Vom Entwurf zur Vorlage stieg das Defizit von 30.823,2 auf 35.019,9 TEUR (−4.196,7 TEUR), vor allem durch die Kreisumlage (−6.045,3 TEUR nach den vorläufigen Steuerkraftzahlen) (HH2027_ANL2 S. 1).
+
+**Rücklage über die Zeit** (frei verfügbarer Teil der Rücklage aus Überschüssen, „Sicherung des Haushaltsausgleichs künftiger Jahre“):
+
+| TEUR | Ist laut Jahresabschluss | Erwartung früherer Pläne | Belege |
+|---|---:|---|---|
+| 31.12.2022 | 31.619,6 | – | REG_2023_JA_Jahresabschluss S. 23 |
+| 31.12.2023 | 32.881,4 | – | REG_2023_JA_Jahresabschluss S. 23; gleich in REG_2024_JA_Jahresabschluss S. 26 und HH2025_T1 S. 83 |
+| 31.12.2024 | 31.231,0 | – | REG_2024_JA_Jahresabschluss S. 26; gleich in HH2026_T1 S. 88 |
+| nach Zuführung Ergebnis 2024 | 36.485,6 | – | HH2027_T1 S. 92 („Stand 31.12.2025“) = 31.231,0 + 5.254,6 (HH2026_T1 S. 88) [R] |
+| 31.12.2025 (voraussichtlich) | – | HH 2025: 28.274,3 · HH 2026: 33.951,3 | HH2025_T1 S. 83; HH2026_T1 S. 88 |
+| 31.12.2026 (voraussichtlich) | – | HH 2025 und HH 2026: „vollständig aufgebraucht“ · HH 2027: 19.666,1 | HH2025_T1 S. 83; HH2026_T1 S. 88; S. 92 |
+
+- **Kernbefund:** Der frei verfügbare Teil der Rücklage lag von Ende 2022 bis Ende 2024 stabil bei rund 31 bis 33 Mio. EUR. Die Pläne 2025 und 2026 erwarteten, dass er 2026 aufgebraucht ist; tatsächlich erwartet der Plan 2027 zum 31.12.2026 noch 19,7 Mio. EUR. [KI] Hauptgrund dürften die Jahresergebnisse sein, die besser ausfielen als geplant (A5).
+- **Bilanzwert und verfügbarer Teil:** In der Bilanz steht die Rücklage aus Überschüssen Ende 2024 mit 73.015,2 TEUR. Davon stehen laut Jahresabschluss nur 31.231,0 TEUR für den Haushaltsausgleich zur Verfügung; der Rest ist Gegenposten zur Finanzierung von Anlagevermögen (REG_2024_JA_Jahresabschluss S. 26). Für den Ausgleich zählt nur der verfügbare Teil.
+- **Gleiche Stichtage, verschiedene Bezeichnungen:** Der Plan 2027 nennt als „Stand 31.12.2025“ 36.485,6 TEUR (S. 92). Das ist der Stand Ende 2024 zuzüglich der Zuführung aus dem Ergebnis 2024, also noch ohne das Ergebnis 2025 [R]. Die Zuführung aus 2025 folgt in der nächsten Zeile der Rechnung auf S. 92.
 
 ## 2 Treiber
 
@@ -100,6 +115,12 @@ Aussagen der Verwaltung, wörtlich und gegen den Seitentext geprüft, neben den 
 - *Aussage der Verwaltung:* „Gemäß vorliegender mittelfristiger Finanzplanung ist der Haushaltsausgleich (mit Inanspruchnahme Rücklage) ab dem HHJ 2028 nicht mehr gegeben.“ (S. 94).
 - *Zahlen:* Fehlbeträge 2028–2030 zusammen 133.172,6 TEUR (S. 120) [R]; nach Plan ist die Rücklage mit dem Ausgleich 2027 aufgebraucht.
 - *Bewertung:* **bestätigt**. Für 2028 ff. deckt keine Rücklage die Fehlbeträge; für 2027 siehe FC-2.
+
+**FC-4** · HH2025_T1 S. 83 und HH2026_T1 S. 88 (Vorjahrespläne) · **nicht eingetreten**
+
+- *Aussage der Verwaltung:* „Die Rücklagemittel werden gemäß der vorliegenden Planung im HHJ 2026 vollständig aufgebraucht.“ (gleichlautend HH2025_T1 S. 83 und HH2026_T1 S. 88).
+- *Zahlen:* Erwarteter Stand 31.12.2025 laut HH 2025 28.274,3 TEUR, laut HH 2026 33.951,3 TEUR; der Plan 2027 erwartet zum 31.12.2026 noch 19.666,1 TEUR (S. 92).
+- *Bewertung:* **nicht eingetreten.** Zwei Pläne in Folge erwarteten das Ende der Rücklage 2026; sie bleibt nach heutiger Erwartung, weil die Jahre 2024 und 2025 deutlich besser abschlossen als geplant (A5). Dieselbe Aussage trifft der Plan 2027 jetzt für 2027/2028.
 
 ## 5 Einschätzung [KI]
 

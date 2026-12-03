@@ -85,8 +85,14 @@ def freiwillig_zusatz():
            for r in lies(d / "verteilung" / "verteilung_2027.csv", ";")]
     nachweis = [{k: (_zahl(v) if k in ("betrag_eur", "invest_eigenanteil_eur", "seite_betrag", "beleg_ort_seite", "planjahr") else v)
                  for k, v in r.items()} for r in lies(d / "verteilung" / "verteilung_2027_nachweis.csv", ";")]
+    num = {"planjahr", "haushaltsjahr", "betrag_eur", "seite", "einwohner", "kreisumlage_eur", "seite_ew", "seite_ku",
+           "median_eur", "abweichung_proz"}
+    lang = lambda name: [{k: (_zahl(v) if k in num else v) for k, v in r.items()} for r in lies(d / "verteilung" / name, ";")]
     return dict(faktencheck=fc, zusatz=lies(d / "freiwillig" / "analyse_zusatz.csv", "|"), kultur=kultur,
-                verteilung=dict(gemeinden=gem, nachweis=nachweis))
+                verteilung=dict(gemeinden=gem, nachweis=nachweis),
+                # Zeitreihe Leistungen an/für Gemeinden (T5): Summen nur über zeitreihe=ja und zaehlt_in_summe=ja
+                transfer=lang("gemeinde_transfer.csv"), gemeinde_jahr=lang("gemeinde_jahr.csv"),
+                ausreisser=lang("gemeinde_ausreisser.csv"))
 
 
 def bericht():

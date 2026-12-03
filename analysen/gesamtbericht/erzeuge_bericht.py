@@ -1013,8 +1013,15 @@ def menge_saetze(D, p):
     for jj, Vx in ((J0, V2), (Y_IST, V)):
         pl, iw = r.get(f"{jj} Plan", (None,))[0], r.get(f"{jj} Ist", (None,))[0]
         if pl and iw and abs(pl - iw) / iw >= 0.10:
-            teile.append(f"für {jj} waren {de(pl, 0)} geplant ({vj_beleg(D, [r[f'{jj} Plan'][1]], Vx)}), erreicht wurden "
-                         f"{de(iw, 0)} ({r[f'{jj} Ist'][2]} S. {r[f'{jj} Ist'][1]}; {'+' if iw > pl else '−'}{proz(iw, pl)})")
+            t = (f"für {jj} waren {de(pl, 0)} geplant ({vj_beleg(D, [r[f'{jj} Plan'][1]], Vx)}), erreicht wurden "
+                 f"{de(iw, 0)} ({r[f'{jj} Ist'][2]} S. {r[f'{jj} Ist'][1]}; {'+' if iw > pl else '−'}{proz(iw, pl)})")
+            if len(namen) > 1:   # Summe mehrerer Grundzahlzeilen: Bestandteile getrennt nennen (Hinweis P zu 36342)
+                Di = {Dx_.dok: Dx_ for Dx_ in (D, D.V, V2)}[r[f"{jj} Ist"][2]]
+                komp = [f"{n} {de(Vx.GZ[(p, n)][jj][0], 0)} geplant, {de(Di.GZ[(p, n)][jj][0], 0)} erreicht"
+                        for n in namen if (p, n) in Vx.GZ and (p, n) in Di.GZ]
+                if len(komp) == len(namen):
+                    t += " – beides Summen [R]: " + "; ".join(komp)
+            teile.append(t)
     if teile:
         muster.append(("Mengenplanung weicht vom Ist ab", "Mengenplanung: " + "; ".join(teile) + "."))
     # 3 Sprung des Zuschusses je Einheit vom Ist zum Plan

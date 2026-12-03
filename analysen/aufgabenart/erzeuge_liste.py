@@ -104,11 +104,20 @@ def main():
     c = sqlite3.connect(a.db)
     c.row_factory = sqlite3.Row
 
+    fehler = []
     katalog = {r['produkt_nr']: r for r in lies_csv(os.path.join(HIER, 'katalog_produkte.csv'))}
     orte = {r['produkt_nr']: r for r in lies_csv(os.path.join(HIER, 'orte_produkte.csv'))}
     # Einstufung einzelner Anl.-1-Teilpositionen abweichend von der Verwaltungsangabe „freiwillig“ (06 A-11 bis A-13)
     katalog_teil = lies_csv(os.path.join(HIER, 'katalog_teilpositionen.csv'))
     teil_treffer = set()
+    # Formatprüfung beider Kataloge: keine überzähligen Spalten (z. B. „;“ im Text ohne Quoting), gültige Sicherheit
+    for name, zeilen in (('katalog_produkte', list(katalog.values())), ('katalog_teilpositionen', katalog_teil)):
+        for k in zeilen:
+            schl = k.get('produkt_nr', '') + (' ' + k['muster'] if 'muster' in k else '')
+            if None in k:
+                fehler.append(f'{name}: überzählige Spalten bei {schl} (Trennzeichen „;“ im Text ohne Anführungszeichen?)')
+            if k.get('sicherheit') not in ('hoch', 'mittel', 'niedrig'):
+                fehler.append(f'{name}: sicherheit „{k.get("sicherheit")}“ ungültig bei {schl}')
 
     def teil_einstufung(p, bez):
         for i, k in enumerate(katalog_teil):
@@ -118,7 +127,6 @@ def main():
         return {'kategorie': 'freiwillig', 'spielraum': 'freiwillig', 'rechtsgrundlage': 'keine Rechtspflicht erkennbar',
                 'begruendung': 'Verwaltung weist die Position in Anl. 1 als Zuschuss für freiwillige Aufgaben aus',
                 'sicherheit': 'hoch'}
-    fehler = []
 
     # --- Produkte (Fakten aus der DB) ------------------------------------------------------------
     produkte = {r['produkt_nr']: dict(r) for r in c.execute(

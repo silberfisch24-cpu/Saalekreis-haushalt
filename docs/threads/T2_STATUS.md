@@ -204,3 +204,8 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Befund (Fakt): „Ansatz 2026“ im HH 2027 = Plan 2026 nach 1. Nachtrag (alle 4 Gesamtzeilen). Je Produkt weichen 21 Produkte ab, zusammen +289.300 € = Saldo der Werterhaltungszeilen ohne Produkt (NT1 S. 21); die Personalkürzung −1 Mio. € steht im HH 2027 bei 61211 statt 11141.
 - Export: `vorjahr()` in export_suche.py liest db/haushalt_2026.sqlite; Seitentexte nur für zitierte 2026-Seiten. Stellenplan und Anl. 2–4 2026 werden nicht exportiert (P: noch nicht verwenden).
 - Nachtrag-Zeilen tragen Lesart-Vermerke (P-Hinweise zu 11141/501999 und 14.0025).
+
+## 2026-12-03 – Atlas: Stellen-Zeitreihe T4 (DV 2026-12-03-2115)
+- Bereich Personal: Stellenübersicht 2021–2027 (Vorbericht, je Zeile Beleg) und Tabelle je Amt mit Soll 2025–2027, Ist 30.06.2025/2026 und Personalaufwand 2024–2027.
+- Produktseiten: Zeile „Stellen und Personalaufwand 2025 bis 2027“ mit Belegen auf die Teilstellenpläne HH 2026 und HH 2027.
+- Quelle: analysen/personal/zeitreihe/ergebnis (T4, PR #95 von P geprüft). Einstufungen T4 sind gekennzeichnet. Zitierte HH2026-Seiten sind als Seitentext enthalten.

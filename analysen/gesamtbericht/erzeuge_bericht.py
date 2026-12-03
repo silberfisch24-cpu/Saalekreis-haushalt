@@ -21,6 +21,7 @@ import hashlib
 import json
 import pathlib
 import re
+from decimal import Decimal, ROUND_HALF_UP
 import sqlite3
 from collections import defaultdict
 
@@ -52,7 +53,8 @@ ZEILEN_AUFWAND = range(10, 17)
 
 # ---------------------------------------------------------------- Format-Helfer
 def de(x, nk=1):
-    x = round(x, nk) + 0.0  # kein „−0,0“
+    # kaufmännisch runden (1,15 → 1,2), nicht binär; kein „−0,0“
+    x = float(Decimal(repr(x)).quantize(Decimal(1).scaleb(-nk), rounding=ROUND_HALF_UP)) + 0.0
     s = f"{x:,.{nk}f}"
     return s.replace(",", "§").replace(".", ",").replace("§", ".").replace("-", "−")
 
@@ -446,7 +448,7 @@ def label_konto(z, pos):
         return "interne Leistungsverrechnung"
     pos = re.sub(r"^\d+\s*", "", pos or "").strip()
     pos = re.split(r"\s+(?:Produkt\s*:|HH-Vermerk)", pos)[0]
-    return pos[:70].rstrip(" ,-")
+    return pos.rstrip(" ,-")
 
 
 def konto_effekte(D, prods, j0, j1):
@@ -511,7 +513,8 @@ def kern_satz(D, e, subjekt, seiten):
     if (a <= 0) == (b <= 0) or abs(a) < 1:
         wort, n1 = groesse(b)
         n0 = -a if wort == "Zuschussbedarf" else a
-        if not relevant(b - a, a) and abs(n1 - n0) >= SCHWELLE_ABS:
+        if not relevant(b - a, a) and (abs(n1 - n0) >= SCHWELLE_ABS or
+                                       (abs(n1 - n0) >= 10_000 and abs(n0) >= 1 and abs(n1 - n0) >= SCHWELLE_PCT * abs(n0))):
             pz = proz(n1, n0)
             s = (f"Der {wort}{sub} {'steigt' if n1 > n0 else 'sinkt'} {Y} leicht um {betrag(n1 - n0)} auf {betrag(n1)} "
                  f"(Vorjahr {betrag(n0)}, {'+' if n1 > n0 else '−'}{pz}, unter der Relevanzschwelle")
@@ -720,6 +723,10 @@ RE_VB_SATZ = re.compile(r"(?:Der|Das) (Zuschuss|Überschuss|Budget)\b[^.]{0,80}?
 PRODUKT_AUSSAGEN = {
     "12711": (49, "Der Rettungsdienst ist in Erträgen und Aufwendungen vollständig ausgeglichen.", "ausgeglichen"),
     "36332": (81, "Die Planansätze für 2027 wurden trotz sinkender Fallzahlen nicht verändert.", "unverändert"),
+    "42111": (57, "Der Zuschuss für die Sportförderung verringert sich um 25,0 TEUR auf 100,0 TEUR. Eine Erhöhung auf "
+                  "125,0 TEUR wurde vom Kreistag einmalig nur für das HHJ 2026 beschlossen.", "betrag"),
+    "53711": (89, "Der Überschuss im BgA Duale Systeme verringert sich zum Vorjahr um 73,5 TEUR.", "betrag"),
+    "54711": (69, "Im Vergleich zum Vorjahr erhöht sich der Zuschuss um 814,3 TEUR.", "betrag"),
 }
 
 
@@ -796,6 +803,7 @@ def faktencheck(D, key, prods, VBT, VBA, mehrfach=False):
     Y_VJ, Y = D.Y_VJ, D.Y
     tab = VBT.get(key)
     satz, seite = None, None
+    art = None
     if key in PRODUKT_AUSSAGEN:
         seite, satz, art = PRODUKT_AUSSAGEN[key]
     elif tab and tab.get("satz"):
@@ -805,7 +813,7 @@ def faktencheck(D, key, prods, VBT, VBA, mehrfach=False):
     if tab:
         seite = seite or tab["seite"]
     if not satz and not tab:
-        return ("**Faktencheck:** Der Vorbericht enthält dazu keine eigene bezifferte Aussage.", "keine Aussage", None)
+        return ("**Faktencheck:** Zu dieser Einheit ist keine bezifferte Aussage des Vorberichts erfasst.", "keine Aussage", None)
     voll = {j: sum(D.p(p, 25, j) for p in prods) for j in D.jahre}
     dv = voll[Y] - voll[Y_VJ]
     pers = -sum(D.p(p, 10, Y) - D.p(p, 10, Y_VJ) for p in prods)   # Wirkung: + = entlastet
@@ -814,7 +822,7 @@ def faktencheck(D, key, prods, VBT, VBA, mehrfach=False):
                   f"- *Aussage der Verwaltung:* Tabelle zum Budget im Vorbericht (S. {tab['seite']}).")
     zahlen = []
     # Sonderaussagen
-    if key in PRODUKT_AUSSAGEN:
+    if art in ("ausgeglichen", "unverändert"):
         if art == "ausgeglichen":
             ok = abs(voll[Y]) < 1
             d917 = D.p(key, 9, Y) - D.p(key, 17, Y)
@@ -866,14 +874,20 @@ def faktencheck(D, key, prods, VBT, VBA, mehrfach=False):
             w = "Zuschussbedarf" if voll[Y] <= 0 else "Überschuss"
             n0, n1 = (-voll[Y_VJ], -voll[Y]) if w == "Zuschussbedarf" else (voll[Y_VJ], voll[Y])
             satz_v = (f"Mit Personal, Abschreibungen und interner Leistungsverrechnung {'steigt' if n1 > n0 else 'sinkt'} der "
-                      f"{w} der Produkte von {teur(n0)} TEUR auf {teur(n1)} TEUR, also um {teur(abs(n1 - n0))} TEUR [R]")
+                      f"{w} {'des Produkts' if len(prods) == 1 else 'der Produkte'} von {teur(n0)} TEUR auf {teur(n1)} TEUR, also um {teur(abs(n1 - n0))} TEUR [R]")
             if relevant(pers, D.p(prods[0], 10, Y_VJ) if len(prods) == 1 else sum(D.p(p, 10, Y_VJ) for p in prods)) \
                     and abs(pers) >= 50_000:
                 satz_v += f"; allein der Personalaufwand {'sinkt' if pers > 0 else 'steigt'} um {teur(abs(pers))} TEUR"
             zahlen.append(satz_v + f" ({seiten_text([D.ps_(p) for p in prods])}).")
             if bew is None:
                 gleich = (dv > 0) == (dt > 0) or (not relevant(dv, voll[Y_VJ]) and not relevant(dt, a if tab else voll[Y_VJ]))
-                if gleich:
+                if gleich and not tab:
+                    bew = "bestätigt"
+                    abw = abs(abs(dv) - abs(dt))
+                    grund = ("Richtung und Betrag stimmen mit dem Teilergebnisplan überein." if abw <= max(1_000, 0.05 * abs(dt))
+                             else f"Die Richtung stimmt; der Betrag weicht um {teur(abw)} TEUR ab; der Vorbericht rechnet ohne "
+                                  f"Querbudgets, die Ursache ist nicht einzeln geprüft [R].")
+                elif gleich:
                     bew = "bestätigt"
                     grund = "Budget ohne Querbudgets und Vollkosten entwickeln sich in dieselbe Richtung."
                 elif not relevant(dv, voll[Y_VJ]):
@@ -1242,7 +1256,7 @@ def bericht(D, tb, pruef_ok):
             fc_txt = ("**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)\n\n"
                       + "\n".join(f"- {a} {D.AMT[a]}: **{bew}**" + (f" (S. {fs})" if fs else "") for a, bew, fs in fc_th))
         else:
-            fc_txt = "**Faktencheck:** Der Vorbericht enthält dazu keine eigene bezifferte Aussage."
+            fc_txt = "**Faktencheck:** Zu diesem Teilhaushalt ist keine bezifferte Aussage des Vorberichts erfasst."
         T += ["", fc_txt]
         if amt_bl:
             T += ["", f"| Amt | Produkte | {Y_VJ} | **{Y}** | Veränderung | {Y_END} | Faktencheck |",

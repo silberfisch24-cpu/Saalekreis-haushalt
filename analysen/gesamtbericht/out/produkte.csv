@@ -119,7 +119,7 @@ produkt_nr,bezeichnung,teilhaushalt,aemter,ergebnis_2025,ergebnis_2026,ergebnis_
 41431,Gesundheitshilfe,08,08-2,-1908242.77,-2304900.0,-2241200.0,-2288000.0,-2346600.0,-2395300.0,63700.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist,keine Aussage,HH2027_T1,699
 41441,Gesundheitsschutz,08,08-2,-849776.07,-834300.0,-1172200.0,-1196200.0,-1228600.0,-1253700.0,-337900.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,703
 41442,Impfzentrum,08,,-247.38,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,705
-42111,Förderung des Sports,05,05-2,-99332.13,-125000.0,-100000.0,-100000.0,-100000.0,-100000.0,25000.0,nein,freiwillig,,keine Aussage,HH2027_T1,523
+42111,Förderung des Sports,05,05-2,-99332.13,-125000.0,-100000.0,-100000.0,-100000.0,-100000.0,25000.0,nein,freiwillig,,bestätigt,HH2027_T1,523
 42411,Merseburger Rischmühlen-Halle,04,04-1 04-2,-648545.04,-533500.0,-375200.0,-377700.0,-380800.0,-383500.0,158300.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,keine Aussage,HH2027_T1,477
 42412,Mehrzweckhalle Querfurt,04,04-1 04-2,-719271.12,-848100.0,-262300.0,-264000.0,-267100.0,-268600.0,585800.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,480
 42413,Turnhalle Dürerstraße Merseburg,04,04-1 04-2,-146936.02,-267600.0,-157400.0,-158400.0,-159800.0,-161000.0,110200.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,483
@@ -133,7 +133,7 @@ produkt_nr,bezeichnung,teilhaushalt,aemter,ergebnis_2025,ergebnis_2026,ergebnis_
 52311,Denkmalschutz und Denkmalpflege,09,09-1,-267715.98,-253600.0,-270500.0,-275000.0,-281300.0,-285900.0,-16900.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,734
 53611,,05,05-1,-380726.96,-320900.0,-370600.0,-372400.0,-374700.0,-356500.0,-49700.0,nein,freiwillig,,keine Aussage,HH2027_T1,525
 53710,Abfallwirtschaft,09,09-3,-47830.2,0.0,-8900.0,-8900.0,-8900.0,-8900.0,-8900.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,738
-53711,BgA duale Systeme,09,09-3,275911.77,0.0,-84500.0,-92900.0,-95700.0,-98000.0,-84500.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,keine Aussage,HH2027_T1,741
+53711,BgA duale Systeme,09,09-3,275911.77,0.0,-84500.0,-92900.0,-95700.0,-98000.0,-84500.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,bestätigt,HH2027_T1,741
 54211,Bau und Unterhaltung der Kreisstraßen,09,09-2,-13236455.98,-9245600.0,-7555900.0,-8323100.0,-8592800.0,-9422600.0,1689700.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,keine Aussage,HH2027_T1,744
 54711,ÖPNV,06,06-3,-12309035.76,-13926800.0,-14757400.0,-15453300.0,-15778600.0,-15835900.0,-830600.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist; schleichend,bestätigt,HH2027_T1,619
 55211,Öffentliche Gewässer / Wasserbauliche Anlagen,09,09-3,-977579.61,-1049200.0,-1099700.0,-1161900.0,-1197600.0,-1225300.0,-50500.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,747

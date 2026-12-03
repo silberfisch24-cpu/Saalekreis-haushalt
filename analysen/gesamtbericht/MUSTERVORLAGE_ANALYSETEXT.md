@@ -37,7 +37,7 @@ Zahlensätze sind in Tabellenzellen (auch im Atlas) schlecht lesbar.
 | teilweise | Die Aussage stimmt für ihre Abgrenzung, aber die Gesamtsicht weicht ab (z. B. Budget ohne Querbudgets sinkt, mit Personal steigt es) oder nur ein Teil ist belegbar. |
 | widersprüchlich | Die Aussage passt nicht zu den Planzahlen oder zur eigenen Tabelle der Verwaltung. |
 | nicht belegt | Es gibt eine Aussage, aber die Planzahlen reichen nicht, um sie zu prüfen. |
-| keine Aussage | Die Verwaltung äußert sich zu der Einheit nicht (dann nur ein Satz statt Block). |
+| keine Aussage | Zu der Einheit ist keine bezifferte Aussage erfasst (dann nur ein Satz statt Block). |
 
 Wichtig: Die Vorberichtsbeträge je Amt gelten für das Budget **ohne Querbudgets** (ohne Personal, Abschreibungen,
 interne Leistungsverrechnung, Bauunterhaltung 99-4/99-7). Abweichungen zu Produktsummen sind daher oft „teilweise“,

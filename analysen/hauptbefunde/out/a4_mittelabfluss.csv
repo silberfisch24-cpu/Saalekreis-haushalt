@@ -1,0 +1,10 @@
+jahr;ansatz_teur;uebertrag_vorjahr_teur;verfuegbar_teur;ist_teur;quote_verfuegbar;quote_ansatz;uebertrag_folgejahr_teur;rest_teur;beleg_ansatz;beleg_ist;beleg_uebertrag
+2019;15865.4;13581.1;29446.5;14803.3;0.5027;0.9331;13273.5;1369.7;REG_2020_HH_Plan_Textfassung S. 20;REG_2021_Entwurf_HH_Plan_Textfassung S. 20;REG_2021_Entwurf_HH_Plan_Textfassung S. 20
+2020;21457.1;13273.5;34730.6;12531.5;0.3608;0.5840;21297.0;902.1;REG_2021_Entwurf_HH_Plan_Textfassung S. 20;raw/text/2022_plan.txt (Teilextrakt) S. 23;raw/text/2022_plan.txt (Teilextrakt) S. 23
+2021;25148.7;21297.0;46445.7;20077.9;0.4323;0.7984;25294.7;1073.1;raw/text/2022_plan.txt (Teilextrakt) S. 25;raw/text/2023_plan.txt (Teilextrakt) S. 19;raw/text/2023_plan.txt (Teilextrakt) S. 19
+2022;21675.8;25294.7;46970.5;19294.3;0.4108;0.8901;28769.0;-1092.8;raw/text/2023_plan.txt (Teilextrakt) S. 20;REG_2024_Beschluss_HH_Plan_Kurzfassung S. 19;REG_2024_Beschluss_HH_Plan_Kurzfassung S. 19
+2023;14980.5;28769.0;43749.5;20711.7;0.4734;1.3826;22582.9;454.9;REG_2024_Beschluss_HH_Plan_Kurzfassung S. 20;REG_2025_Beschluss_HH_Plan_Teil_I S. 19;REG_2025_Beschluss_HH_Plan_Teil_I S. 19
+2024;23743.5;22582.9;46326.4;20636.2;0.4455;0.8691;24117.1;1573.1;REG_2025_Beschluss_HH_Plan_Teil_I S. 20;HH2026_T1 S. 19;HH2026_T1 S. 19
+2025;59705.2;24117.1;83822.3;11771.5;0.1404;0.1972;51286.6;20764.2;HH2026_T1 S. 20;HH2027_T1 S. 20;HH2027_T1 S. 20
+2026;28184.4;51286.6;79471.0;;;;;;HH2027_T1 S. 20;;
+2027;33432.9;;;;;;;;HH2027_T1 S. 9;;

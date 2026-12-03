@@ -20,6 +20,13 @@ Vorjahresdatenaufnahme (E-007).
 - `README.md` (Übersicht, Zuordnung zu T8 Nr. 1–7), `out/pruefungen.txt` (69/69 OK, inkl. 41 wörtlicher Textbelege),
   `out/ansaetze_vs_ist.csv`, `out/hauptbefunde_atlas.json`
 - Abgleich mit T8: Produktmenge „Plan weit vom Ist“ identisch (34 Produkte)
+- 03.12.2026 abends (Auftrag Koordinator nach Christians Fragen zu Zeitreihen, Stellenplan und „Erfüllungsquote“):
+  - `Z_ZEITREIHEN_PRIORITAETEN.md` – Vorschlag, wo Vorjahresreihen am meisten bringen (1 Mittelabfluss, 2 Treffsicherheit
+    der Planung, 3 Personal/Stellenplan → T4); Entscheidung bei Christian
+  - `A4_MITTELABFLUSS.md` mit eigenem Generator `erzeuge_a4_mittelabfluss.py` (liest DBs, PDFs und Textfassungen nur lesend):
+    Investitionen 2019–2027 (Ansatz, Übertrag, Ist, Quote), Teilhaushalte 2024/2025, Breitband und RPA-Beispiele,
+    Bauunterhaltung 5211/5221, Faktencheck; `out/a4_pruefungen.txt`, `out/a4_mittelabfluss.csv`, `out/a4_mittelabfluss.svg`
+  - Keine DB-Aufnahme: Vorjahreswerte als Textbelege aus Vorberichten, JA 2023/2024 und RPA-Prüfberichten
 
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T9-01 HH2027_VORLAGE S. 1: „Der Bestand der Rücklage beträgt gemäß Jahresabschluss 2025 19,6 Mio. EUR.“ Laut HH2027_T1
@@ -29,12 +36,17 @@ Vorjahresdatenaufnahme (E-007).
 - BEF-T9-03 HH2027_T1 S. 121, Spalte 2025: Kreditaufnahme 70.035,0 / Tilgung 72.195,6 TEUR; der Vorbericht nennt für 2025 nur
   einen aufgenommenen Kommunalkredit von 2.000,0 TEUR (S. 20). Zeilen enthalten sonstige Finanzierungsvorgänge; Klärung offen.
 - Hinweis R, geklärt (Hinweis P): Tilgung 2027 3.609,5 TEUR (S. 121) = 3.300,0 TEUR Kredittilgung (S. 37) + 309,5 TEUR Ausleihungen an EFA (Anl. 2); in A2 aufgeschlüsselt.
+- BEF-T9-04 (A4): 2025 verfügbar 83,8 Mio. EUR (Ansatz 59,7 + Übertrag 24,1), Ist 11,8, Übertrag nach 2026 51,3 Mio. EUR;
+  20,8 Mio. EUR weder ausgezahlt noch übertragen und im Plan nicht erläutert (HH2026_T1 S. 19/20, HH2027_T1 S. 20). Frage an Kämmerei.
+- BEF-T9-05 (Z): JA 2023 S. 54 „volle Personalaufwendungen eingeplant“, JA 2024 S. 57 „47 freie Planstellen berücksichtigt“ –
+  Hinweis auf geänderte Personalkostenplanung (an T4).
 - Hinweis: Der Begriff „Haushaltskonsolidierungskonzept“ kommt in keinem Dokument der BV 062/2026 vor (Volltextsuche).
 
 - Korrektur nach R PR #58 (Auftrag P): § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA gilt erst ab 01.01.2028; A2 Abschnitt 3 angepasst
   (2027 nur rechnerischer Hinweis, ab 2028 verfehlt).
 
 ## Nächster Schritt
+- A4 und Zeitreihen-Vorschlag: Prüfung durch P, Entscheidung Christians zur Rangfolge; bei Zustimmung A5 „Treffsicherheit“
 - Prüfung der Zahlen durch Thread P (über den Koordinator), danach Merge
 - Atlas-Einbindung der Kernaussagen mit T2 abstimmen
 - Nach Freigabe der Vorjahres-PDFs (E-007): A3 um Plan-Ist-Vergleich je Produkt (Ansatz 2025 gegen Ist 2025) erweitern

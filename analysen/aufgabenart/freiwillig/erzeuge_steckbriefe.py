@@ -135,13 +135,14 @@ def main():
     def investitionen(p):
         inv = defaultdict(lambda: defaultdict(float))
         txt, seiten = {}, defaultdict(set)
-        # Zeilen ohne Produktnummer (z. B. Fördermittel zu Anl.-4-Maßnahmen) über die Maßnahmennummer zuordnen
-        for r in c.execute("SELECT massnahme_nr, sachkonto, jahr, betrag_eur, seite, position FROM wert WHERE planjahr=? "
-                           "AND planstand=? AND plan='Investition' AND ebene='massnahme' AND (produkt_nr=? OR "
-                           "(produkt_nr IS NULL AND massnahme_nr IN (SELECT massnahme_nr FROM wert WHERE planjahr=? AND "
-                           "planstand=? AND plan='Investition' AND produkt_nr=? AND massnahme_nr IS NOT NULL)))",
-                           (PJ, PS, p, PJ, PS, p)):
-            m = r['massnahme_nr'] or '(ohne)'
+        # Detailzeilen der Anl. 3/4; Produktnummer aus der Anlagenzeile, wenn die Wertzeile keine hat
+        # (Folgezeilen in Anl. 4, Fördermittelzeilen). Summen- und nachrichtliche Zeilen bleiben außen vor.
+        for r in c.execute("SELECT w.massnahme_nr, w.sachkonto, w.jahr, w.betrag_eur, w.seite, "
+                           "COALESCE(w.position, a.bezeichnung) position FROM wert w "
+                           "JOIN anlage_zeile a ON a.zeile_id = w.anlage_zeile_id WHERE w.planjahr=? "
+                           "AND w.planstand=? AND w.plan='Investition' AND a.zeilentyp='Detail' "
+                           "AND COALESCE(w.produkt_nr, a.produkt_nr)=?", (PJ, PS, p)):
+            m = r['massnahme_nr'] or 'ohne Maßnahme'
             # Einzahlung: Zuweisungen/Zuschüsse für Investitionen (Sonderposten 23x); 231… sind dagegen
             # geleistete Investitionszuweisungen des Landkreises (z. B. Eigenanteil an die Stadt Querfurt) = Auszahlung
             sk = r['sachkonto'] or ''
@@ -314,7 +315,7 @@ def main():
             # Investitionen / VE / Erhaltung
             inv, itxt, iseiten, ve, erh = investitionen(p)
             if inv:
-                md += ['', '**Investitionen (Anl. 3, Saldo Auszahlungen − Einzahlungen)**', '',
+                md += ['', '**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**', '',
                        '| Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |', '|---|---|' + '---:|' * 6 + '---|']
                 for m in sorted(inv):
                     v = inv[m]

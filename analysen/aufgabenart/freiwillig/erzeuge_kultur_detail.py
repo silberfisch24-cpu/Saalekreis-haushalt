@@ -58,7 +58,7 @@ def main():
 
     # ---------- 1. Anlagenzeilen ----------
     q = """SELECT zeile_id, anlage, produkt_nr, sachkonto, massnahme_nr, kontext, bezeichnung, bemerkung, seite
-           FROM anlage_zeile WHERE dokument_id='HH2027_T1' AND COALESCE(zeilentyp,'') <> 'summe'
+           FROM anlage_zeile WHERE dokument_id='HH2027_T1' AND zeilentyp = 'Detail'
            AND anlage IN ('Anl2_Erhaltung','Anl3_Investitionen','Anl4_BeweglichesAV')
            AND (produkt_nr IN (%s) OR bezeichnung LIKE '%%Querfurt%%' OR bemerkung LIKE '%%Querfurt%%'
                 OR kontext LIKE '%%Querfurt%%' OR bemerkung LIKE '%%Burg Querfurt%%' OR massnahme_nr='06.0068')

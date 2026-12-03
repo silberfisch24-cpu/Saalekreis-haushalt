@@ -39,6 +39,7 @@
   (`gemeinde_grunddaten.csv` je Planjahr, `zuordnung_standorte.csv` mit Gültigkeit).
 - Fehlerkorrektur Steckbriefe: Investitionssaldo zählte Zuweisungen an Gemeinden (231…) als Einzahlung und ließ Fördermittel
   ohne Produktnummer weg; Burg Querfurt 2027 jetzt 621.500 EUR statt 558.400, Tourismus und Wirtschaftsförderung ebenfalls korrigiert.
+- Korrektur nach P-Prüfung PR #43 (DB-Stand nach T2-Fix #47): Investitionen jetzt über `anlage_zeile` (nur Detailzeilen, Produktnummer der Anlagenzeile). Burg Querfurt 2027 brutto 3.865.200 EUR, Eigenanteil 651.400 EUR (2026: 526.500). Neu erfasst: Anl.-4-Ausstattung 25211, 25213, 26311–26313. Kreisbauernmuseum (25213) Querfurt zugeordnet (S. 505, 108–109, 127); Querfurt 2,9 Mio. EUR am Standort, 294 EUR je EW, Ort offen 0.
 - Befunde (→ T0): Werterhaltung der Kulturgebäude (2026 273 TEUR) ab 2027 ohne Aufteilung in 11171 (S. 97, 716);
   „Dicker Heinrich“ Förderquote 43/35/22 % ohne Fördermittel in den Zahlen (S. 109); Text 90,4 TEUR vs. Tabelle 90,9 TEUR (S. 57).
 

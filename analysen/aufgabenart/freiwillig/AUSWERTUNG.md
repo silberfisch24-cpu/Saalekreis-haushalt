@@ -16,15 +16,15 @@
 2. **Das Amt für Kultur und Sport braucht 2027 mehr Geld, als die Zahlen zeigen.** Sein Zuschussbedarf steigt um
    234 TEUR auf 6,9 Mio. EUR. Dazu kommen 273 TEUR Werterhaltung der Kultureinrichtungen, die 2026 noch in den
    Fachprodukten standen und ab 2027 gesammelt im Immobilienmanagement (11171) geplant sind (S. 97, 716) [R].
-3. **Die Burg Querfurt ist der größte Einzelposten.** Laufend kostet sie 2027 1,7 Mio. EUR, dazu kommen 3,8 Mio. EUR
-   Investitionen mit 622 TEUR Eigenanteil des Landkreises. 2030 steigt der laufende Bedarf auf 2,9 Mio. EUR, weil das
-   Fürstenhaus für 1,2 Mio. EUR saniert werden soll (S. 98, 108–109, 504) [R].
+3. **Die Burg Querfurt ist der größte Einzelposten.** Laufend kostet sie 2027 1,7 Mio. EUR, dazu kommen 3,9 Mio. EUR
+   Investitionen mit 651 TEUR Eigenanteil des Landkreises. 2030 steigt der laufende Bedarf auf 2,9 Mio. EUR, weil das
+   Fürstenhaus für 1,2 Mio. EUR saniert werden soll (S. 98, 108–109, 114, 504) [R].
 4. **Die Musikschulen wachsen am stärksten.** Ihr Zuschussbedarf steigt um 619 TEUR (+30 %), fast nur durch Personal.
    Grundlage sind 15,5 Stellen für frühere Honorarkräfte (S. 279). Der Ansatz 2026 lag allerdings schon unter dem Ist 2025.
 5. **Die großen Einzelzuwendungen bleiben gleich.** Goethe-Theater 410 TEUR und Museum Petersberg 184 TEUR sind in allen
    Jahren 2025–2030 gleich und vertraglich gebunden (S. 58, 95).
-6. **Die freiwilligen Leistungen konzentrieren sich auf zwei Orte.** Von den 5,3 Mio. EUR, die einem Ort zugeordnet werden
-   können, entfallen 2,5 Mio. EUR auf Querfurt und 2,2 Mio. EUR auf Merseburg. In 15 von 20 Gemeinden steht keine
+6. **Die freiwilligen Leistungen konzentrieren sich auf zwei Orte.** Von den 5,7 Mio. EUR, die einem Ort zugeordnet werden
+   können, entfallen 2,9 Mio. EUR auf Querfurt und 2,2 Mio. EUR auf Merseburg. In 15 von 20 Gemeinden steht keine
    freiwillige Einrichtung des Landkreises (Abschnitt 4) [R].
 7. **Der Faktencheck bestätigt die meisten Aussagen der Verwaltung.** Zwei Aussagen widersprechen den Planzahlen
    (Förderquote „Dicker Heinrich“, Klinikum-Zuschuss 2025), eine ist nicht belegt (Ursache Linie 5) (Abschnitt 5).
@@ -98,9 +98,10 @@ und weniger Kassendienst (−35 TEUR, Konto 529100, S. 503). Gegenläufig steige
 527117) und Leistungsentgelte als Ertrag (+42 TEUR, Konto 446110) (S. 502–503). Bis 2030 steigt der Bedarf auf 2,9 Mio.
 EUR (+69 %), weil 1,2 Mio. EUR für die Sanierung des Fürstenhauses inklusive Heizung eingeplant sind (S. 98).
 Auffällig [R]: Die Investitionen sind deutlich größer als der laufende Haushalt zeigt. 2027 plant der Landkreis
-3,8 Mio. EUR Auszahlungen für die Burg, davon 3,4 Mio. EUR für die Mauern am Nord- und West-Burggraben
+3,9 Mio. EUR Auszahlungen für die Burg, davon 3,4 Mio. EUR für die Mauern am Nord- und West-Burggraben
 („KulturInvest/Lebendige Zentren“), finanziert zu 3,2 Mio. EUR aus Bund, Land und Zuweisungen der Stadt Querfurt;
-der Eigenanteil beträgt 622 TEUR (S. 108–109, 114).
+der Eigenanteil beträgt 651 TEUR (S. 108–109, 114). Darin enthalten sind 30 TEUR Ausstattung
+(bewegliches Anlagevermögen) aus Anl. 4 (S. 114) [R].
 
 **Mittel außerhalb des Produkts 25212 und unter anderen Bezeichnungen** (vollständige Liste: [`KULTUR_DETAIL.md`](KULTUR_DETAIL.md), [`kultur_fundstellen.csv`](kultur_fundstellen.csv))
 
@@ -136,9 +137,9 @@ der Eigenanteil beträgt 622 TEUR (S. 108–109, 114).
 | Burg Querfurt (25212) | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | S. |
 |---|---:|---:|---:|---:|---:|---:|---|
 | Zuschussbedarf laufend | 1.703.122 | 2.011.400 | 1.723.100 | 1.795.700 | 1.689.600 | 2.905.600 | 504 |
-| Investitionen Auszahlungen [R] | – | 1.350.000 | 3.835.300 | 1.623.200 | 650.500 | 0 | 108–109, 114 |
+| Investitionen Auszahlungen [R] | – | 1.376.500 | 3.865.200 | 1.623.200 | 650.500 | 0 | 108–109, 114 |
 | Investitionen Einzahlungen [R] | – | 850.000 | 3.213.800 | 1.155.500 | 472.600 | 0 | 108–109, 114 |
-| Eigenanteil Investitionen [R] | – | 500.000 | 621.500 | 467.700 | 177.900 | 0 | 108–109, 114 |
+| Eigenanteil Investitionen [R] | – | 526.500 | 651.400 | 467.700 | 177.900 | 0 | 108–109, 114 |
 
 ### 2.2 Museen und Kulturförderung
 
@@ -303,12 +304,14 @@ wird und 2026 einmalig 150 TEUR Rückstellungen aufgelöst wurden (S. 102, 485).
 
 ## 4. Verteilung der nicht pflichtigen Leistungen auf die Gemeinden (2027)
 
-Von den freiwilligen laufenden Leistungen 2027 (10,1 Mio. EUR) lassen sich 5,3 Mio. EUR einem Ort im Landkreis
-zuordnen; 3,7 Mio. EUR wirken kreisweit, 771 TEUR fließen an die Musikschule in Halle (Saale), bei 396 TEUR
-(Bauernmuseum) nennt der Plan keinen Ort [R]. Von den zugeordneten 5,3 Mio. EUR entfallen 2,5 Mio. EUR (48 %) auf
-Querfurt und 2,2 Mio. EUR (41 %) auf Merseburg; Bad Lauchstädt (Goethe-Theater, 410 TEUR) und Petersberg (Museum,
+Von den freiwilligen laufenden Leistungen 2027 (10,1 Mio. EUR) lassen sich 5,7 Mio. EUR einem Ort im Landkreis
+zuordnen; 3,7 Mio. EUR wirken kreisweit, 771 TEUR fließen an die Musikschule in Halle (Saale) [R]. Das
+Kreisbauernmuseum (396 TEUR) ist Querfurt zugeordnet: Ziel ist die Kulturpflege „der Region Querfurt“ (S. 505), die
+Maßnahme „Bauernmuseum“ läuft über Lebendige Zentren mit der Stadt Querfurt (S. 108–109), und die Stelle des
+Burgmanagers gilt „Burg Querfurt u. Bauernmuseum“ (S. 127). Von den zugeordneten 5,7 Mio. EUR entfallen 2,9 Mio. EUR
+(51 %) auf Querfurt und 2,2 Mio. EUR (38 %) auf Merseburg; Bad Lauchstädt (Goethe-Theater, 410 TEUR) und Petersberg (Museum,
 184 TEUR) folgen [R]. Querfurt hat 5,4 % der Einwohner und trägt 3,5 % der Kreisumlage; am Standort Querfurt fallen
-254 EUR je Einwohner an, im Kreisdurchschnitt 29 EUR (HH2027_T1 S. 7, HH2027_ANL3 S. 3) [R]. In 15 von 20 Gemeinden
+294 EUR je Einwohner an, im Kreisdurchschnitt 31 EUR (HH2027_T1 S. 7, HH2027_ANL3 S. 3) [R]. In 15 von 20 Gemeinden
 steht keine freiwillige Einrichtung des Landkreises, darunter Leuna, das 2027 24,7 % der Kreisumlage trägt [R].
 Auffällig [R]: Bei den gemischt genutzten Hallen und Wohnheimen liegt Wettin-Löbejün mit 1,1 Mio. EUR vorn.
 
@@ -327,8 +330,8 @@ werden ergänzt, sobald Christian die Vorjahres-PDFs freigibt (E-007).
 
 | Gemeinde | Einwohner | Anteil Kreisumlage | Freiwillige Leistungen am Standort | je Einwohner [R] | Mischnutzung | Investitionen Eigenanteil |
 |---|---:|---:|---:|---:|---:|---:|
-| Querfurt | 9.868 | 3,5 % | 2.505.200 | 254 | 262.300 | 621.500 |
-| Merseburg | 34.491 | 16,2 % | 2.158.400 | 63 | 532.600 | 0 |
+| Querfurt | 9.868 | 3,5 % | 2.901.100 | 294 | 262.300 | 699.500 |
+| Merseburg | 34.491 | 16,2 % | 2.158.400 | 63 | 532.600 | 29.000 |
 | Bad Lauchstädt | 8.894 | 3,5 % | 410.000 | 46 | 0 | 0 |
 | Petersberg | 9.221 | 3,8 % | 184.000 | 20 | 0 | 0 |
 | Bad Dürrenberg | 11.458 | 4,2 % | 8.000 | 1 | 170.400 | 0 |

@@ -31,11 +31,20 @@
 | Anl3 | 25212 | 01.2523 | Zuweisungen an Stadt Querfurt 25212-Q231201S-01.2523 20 % Eigenanteil Städtebaulicher Denkmalschutz |  | Auszahlung: Zuweisung an Gemeinde | 0 | 47.600 | 0 | 0 | 0 | 109 | ja |
 | Anl3 | 25212 | 01.2523 | Zuweisungen von Stadt Querfurt 25212-Q234200-01.2523 85% der förderfähigen Gesamtausgaben |  | Einzahlung: Fördermittel/Zuweisung | 0 | 238.000 | 0 | 0 | 0 | 109 | ja |
 | Anl3 | 25212 | 01.2423 | Sonderprogramm Denkmalschutz 25212-Q096100-01.2423 Sanierung "Dicker Heinrich" |  | Auszahlung | 350.000 | 0 | 0 | 0 | 0 | 109 | ja |
-| Anl4 | 25211 | – | Museum Schloss Merseburg 25211 061100 06 Erwerb Geräte und Einsatzausstattung KatS (10,0T€), Ausstattung BHP 5 |  | Auszahlung | 500 | 500 | 500 | 500 | 500 | 114 | ja |
+| Anl4 | 25211 | – | Museum Schloss Merseburg 25211 061100 06 2027-2030: Ankäufe für die Sammlungen |  | Auszahlung | 500 | 500 | 500 | 500 | 500 | 114 | ja |
+| Anl4 | 25211 | – | 082100 06 2027: Regale für das Außenlager Blösien; Metallschränke (2,0 T€), 3 Vitrinen (15,0 T€); Kiosksystem  |  | Auszahlung | 2.000 | 24.000 | 2.000 | 62.000 | 2.000 | 114 | ja |
+| Anl4 | 25211 | – | 234100 06 2029: Medienstation "Barockschloss Merseburg" - FöMi (30,0 T€) |  | Einzahlung: Fördermittel/Zuweisung | 0 | 0 | 0 | 30.000 | 0 | 114 | ja |
+| Anl4 | 25211 | – | 082200 06 2027: Kreuzlinienlaser; mobiles Whiteboard |  | Auszahlung | 500 | 500 | 0 | 0 | 0 | 114 | ja |
 | Anl4 | 25212 | 06.0068 | Burg Querfurt 25212 082100 06.0068 2027-2028: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte (202 |  | Auszahlung | 0 | 55.000 | 105.000 | 0 | 0 | 114 | ja |
-| Anl4 | – | 06.0068 | 234100 06.0068 2027-2028: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte - FöMi |  | Einzahlung: Fördermittel/Zuweisung | 0 | 47.500 | 52.500 | 0 | 0 | 114 | nein |
-| Anl4 | 25213 | – | 25213 082100 06 Kreisbauernmuseum Bilderrahmen (3,0T€) 2027: 2 Vitrinen (3,0 T€); Tor Wiese (5,0 T€); Medienst |  | Auszahlung | 5.400 | 40.100 | 0 | 0 | 0 | 114 | ja |
-| Anl4 | 26311 | – | KMS "J. J. Quantz" Merseburg 26311 082100 06 Magazin (2,0 T€); Induktionsherd f. Projekte (0,5 T€) |  | Auszahlung | 8.000 | 0 | 0 | 0 | 0 | 114 | ja |
+| Anl4 | 25212 | 06.0068 | 234100 06.0068 2027-2028: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte - FöMi |  | Einzahlung: Fördermittel/Zuweisung | 0 | 47.500 | 52.500 | 0 | 0 | 114 | ja |
+| Anl4 | 25212 | – | 082100 06 2027: Elektro-Veranstaltungsfahrzeug (3,5T€); Fotoapparat (1,8T€); Strahler (2,0T€); Tageslichtbeame |  | Auszahlung | 16.000 | 17.300 | 0 | 0 | 0 | 114 | ja |
+| Anl4 | 25212 | – | 082200 06 2027: 5 Heizstrahler (1,5 T€); Werkzeug (2,0 T€); Schleifgerät (0,8 T€); Bistrositzgruppe (2,5 T€);  |  | Auszahlung | 10.500 | 12.600 | 0 | 0 | 0 | 114 | ja |
+| Anl4 | 25213 | – | 25213 082100 06 Kreisbauernmuseum 2027: 2 Vitrinen (3,0 T€); Tor Wiese (5,0 T€); Medienstation Traktorhalle (5 |  | Auszahlung | 5.400 | 40.100 | 0 | 0 | 0 | 114 | ja |
+| Anl4 | 25213 | 13.0162 | 082100 13.0162 |  | Auszahlung | 50.000 | 0 | 0 | 0 | 0 | 114 | ja |
+| Anl4 | 25213 | 13.0162 | 234100 13.0162 |  | Einzahlung: Fördermittel/Zuweisung | 25.000 | 0 | 0 | 0 | 0 | 114 | ja |
+| Anl4 | 25213 | – | 082200 06 2027: Bild-Erklär-Tafel versch. Tiere (1,0 T€); Bildschirm Schäfer-Ausstellung (0,5 T€); Schwerlastr |  | Auszahlung | 6.200 | 4.000 | 0 | 0 | 0 | 114 | ja |
+| Anl4 | 26311 | – | KMS "J. J. Quantz" Merseburg 26311 082100 06 |  | Auszahlung | 8.000 | 0 | 0 | 0 | 0 | 114 | ja |
+| Anl4 | 26311 | – | 082200 06 2027-2030: Musikinstrumente |  | Auszahlung | 4.000 | 4.000 | 4.000 | 4.000 | 4.000 | 114 | ja |
 | Anl4 | 26312 | – | KMS "J. J. Quantz" AS Querfurt 26312 082200 06 2027-2030: Musikinstrumente |  | Auszahlung | 4.000 | 4.000 | 4.000 | 4.000 | 4.000 | 114 | ja |
 | Anl4 | 26313 | – | KMS Carl Loewe Halle 26313 082100 06 2027-2030: Musikinstrumente |  | Auszahlung | 4.000 | 5.000 | 5.000 | 5.000 | 5.000 | 114 | ja |
 | Anl4 | 21713 | – | Burgstadt Gymnasium Querfurt 21713 082100 06 2027: Ausstattung FUR Chemie Haus 1 |  | Auszahlung | 0 | 80.000 | 0 | 0 | 0 | 116 | nein |
@@ -68,14 +77,14 @@ Anl. 2 führt 11171 als „Verwaltungsgebäude / Kultureinichtungen“ und weist
 
 | Art | 2026 | 2027 | 2028 | 2029 | 2030 |
 |---|---:|---:|---:|---:|---:|
-| Auszahlung | 1.350.000 | 3.780.000 | 1.402.600 | 556.000 | 0 |
+| Auszahlung | 1.376.500 | 3.809.900 | 1.402.600 | 556.000 | 0 |
 | Auszahlung: Zuweisung an Gemeinde | 0 | 55.300 | 220.600 | 94.500 | 0 |
 | Einzahlung: Fördermittel/Zuweisung | 850.000 | 3.213.800 | 1.155.500 | 472.600 | 0 |
-| **Auszahlungen gesamt** | 1.350.000 | 3.835.300 | 1.623.200 | 650.500 | 0 |
+| **Auszahlungen gesamt** | 1.376.500 | 3.865.200 | 1.623.200 | 650.500 | 0 |
 | **Einzahlungen gesamt** | 850.000 | 3.213.800 | 1.155.500 | 472.600 | 0 |
-| **Eigenanteil Landkreis** | 500.000 | 621.500 | 467.700 | 177.900 | 0 |
+| **Eigenanteil Landkreis** | 526.500 | 651.400 | 467.700 | 177.900 | 0 |
 
-- [R] Auszahlungen 2026–2030 zusammen 7.459.000 EUR, Einzahlungen 5.691.900 EUR, Eigenanteil 1.767.100 EUR. Quelle Anl. 3 (S. 108–109) und Anl. 4 (S. 114).
+- [R] Auszahlungen 2026–2030 zusammen 7.515.400 EUR, Einzahlungen 5.691.900 EUR, Eigenanteil 1.823.500 EUR. Quelle Anl. 3 (S. 108–109) und Anl. 4 (S. 114).
 
 ## 4. Textstellen mit „Burg Querfurt“ oder „Burganlage“ außerhalb der Produktseiten 25212
 

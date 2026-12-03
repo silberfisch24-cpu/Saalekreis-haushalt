@@ -80,10 +80,9 @@ def main():
             """Auszahlungen − Einzahlungen der Investitionsmaßnahmen eines Produkts im Planjahr (wie Steckbriefe)."""
             s = 0.0
             for sk, b in c.execute(
-                    "SELECT sachkonto, betrag_eur FROM wert WHERE planjahr=? AND planstand=? AND plan='Investition' "
-                    "AND ebene='massnahme' AND jahr=? AND (produkt_nr=? OR (produkt_nr IS NULL AND massnahme_nr IN "
-                    "(SELECT massnahme_nr FROM wert WHERE planjahr=? AND planstand=? AND plan='Investition' "
-                    "AND produkt_nr=? AND massnahme_nr IS NOT NULL)))", (pj, a.planstand, pj, p, pj, a.planstand, p)):
+                    "SELECT w.sachkonto, w.betrag_eur FROM wert w JOIN anlage_zeile a ON a.zeile_id = w.anlage_zeile_id "
+                    "WHERE w.planjahr=? AND w.planstand=? AND w.plan='Investition' AND w.jahr=? "
+                    "AND a.zeilentyp='Detail' AND COALESCE(w.produkt_nr, a.produkt_nr)=?", (pj, a.planstand, pj, p)):
                 sk = sk or ''
                 s += (-1 if (sk.startswith('2') and not sk.startswith('231')) else 1) * abs(b or 0)
             return s

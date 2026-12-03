@@ -1,10 +1,10 @@
 planjahr;gemeinde;kategorie;objekt_typ;schluessel;bezeichnung;betrag_eur;invest_eigenanteil_eur;dokument_id;seite_betrag;beleg_ort_seite;hinweis
-2027;Merseburg;freiwillig_laufend;produkt;25211;Kulturhistorisches Museum Schloss Merseburg;1001100.0;;HH2027_T1;500;497;Standort im Produktnamen
-2027;Querfurt;freiwillig_laufend;produkt;25212;Burg Querfurt;1723100.0;621500.0;HH2027_T1;504;501;Standort im Produktnamen
-2027;Merseburg;freiwillig_laufend;produkt;26311;Kreismusikschule Merseburg;1155800.0;;HH2027_T1;511;509;Standort im Produktnamen
-2027;Querfurt;freiwillig_laufend;produkt;26312;Kreismusikschule Außenstelle Querfurt;782100.0;;HH2027_T1;515;512;im Pächterwohnhaus der Burg Querfurt (S. 512)
-2027;außerhalb: Halle (Saale);freiwillig_laufend;produkt;26313;Kreismusikschule Carl Loewe Halle;771300.0;;HH2027_T1;518;516;"Standort außerhalb des Landkreises; Nutzer aus dem nördlichen Saalekreis (S. 516)"
-2027;offen;freiwillig_laufend;produkt;25213;Kreisbauernmuseum;395900.0;;HH2027_T1;508;505;Ort im Plan nicht genannt
+2027;Merseburg;freiwillig_laufend;produkt;25211;Kulturhistorisches Museum Schloss Merseburg;1001100.0;25000.0;HH2027_T1;500;497;Standort im Produktnamen
+2027;Querfurt;freiwillig_laufend;produkt;25212;Burg Querfurt;1723100.0;651400.0;HH2027_T1;504;501;Standort im Produktnamen
+2027;Merseburg;freiwillig_laufend;produkt;26311;Kreismusikschule Merseburg;1155800.0;4000.0;HH2027_T1;511;509;Standort im Produktnamen
+2027;Querfurt;freiwillig_laufend;produkt;26312;Kreismusikschule Außenstelle Querfurt;782100.0;4000.0;HH2027_T1;515;512;im Pächterwohnhaus der Burg Querfurt (S. 512)
+2027;außerhalb: Halle (Saale);freiwillig_laufend;produkt;26313;Kreismusikschule Carl Loewe Halle;771300.0;5000.0;HH2027_T1;518;516;"Standort außerhalb des Landkreises; Nutzer aus dem nördlichen Saalekreis (S. 516)"
+2027;Querfurt;freiwillig_laufend;produkt;25213;Kreisbauernmuseum;395900.0;44100.0;HH2027_T1;508;505;"S. 505 „Kulturpflege … der Region Querfurt“; Maßnahme 01.1823 „Bauernmuseum“ über Lebendige Zentren mit der Stadt Querfurt (S. 108–109); Stelle „Burgmanager Burg Querfurt u. Bauernmuseum“ (S. 127)"
 2027;Bad Lauchstädt;freiwillig_laufend;konto;28121.531703;Goethe-Theater Bad Lauchstädt (Zuschuss);410000.0;;HH2027_T1;520;58;Empfänger Historische Kuranlagen und Goethe-Theater Bad Lauchstädt GmbH
 2027;Petersberg;freiwillig_laufend;konto;28121.531801;Museum Petersberg (Zuschuss);184000.0;;HH2027_T1;520;58;Empfänger Förderverein Erholungsgebiet Petersberg e. V.
 2027;Merseburg;freiwillig_laufend;anlage_zeile;23;Planetarium Merseburg (Zuschuss, Anl. 1);1500.0;;HH2027_T1;95;95;freiwilliger Einzelzuschuss in Pflichtprodukt 24321

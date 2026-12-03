@@ -12,7 +12,7 @@
 - **Produktbeschreibung** (501): - Verwaltung, Erforschung und Erweiterung von Sammlungen, Fortschreibung des Sammlungskonzepts - Aufbewahrung und Pflege der Sammlungen - Wissenschaftliche Inventarisierung und Dokumentation, Ankauf, Schenkung, Ausleihen, Führung einer Präsenzbibliothek - Durchführung von Dauer- und Sonderausstellungen - Vermittlung von Ausstellungsinhalten, Burgführungen - Vorbereitung und Durchführung von Vorträgen, Museumspädagogischen Projekttagen und sonstigen Veranstaltungen in Burgkirche, Bildersaal, Museumscafé, Ottonenkeller und Südbastion - Ausbildung von Praktikanten, Weiterbildung für Lehrer - Publ…
 - **Ziele** (501): - Vermarktung als eine der größten mittelalterlichen Burgen Deutschlands - Umbau der Dauerausstellung 2027/2028 "Burg Querfurt - 1.000 Jahre Geschichte" - 1 bis 2 Sonderausstellungen in der kleinen Galerie - technische & inhaltliche Überarbeitung der Dauerausstellung "Leben in Krieg & Frieden" - Aktualisierung Ausstellung "Ur- und Frühgeschichte", begleitend mit aktuellen Ergebnissen der archäologischen Ausgrabungen auf dem Burghof - Fortführung etablierter Veranstaltungen u.a. Burg erwacht, Sommerkino, Weihnachtszauber - Etablierung neuer Veranstaltungen, z. B. in Zusammenarbeit mit der Staat…
 
-Der Zuschussbedarf sinkt 2027 um 288 TEUR auf 1,7 Mio. EUR (Vorjahr 2,0 Mio. EUR, −14 %; S. 504). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen (−160 TEUR, Konto 521100, S. 503) und Besondere Verwaltungs- und Betriebsaufwendg. (−86 TEUR, Konto 527113, S. 503). Gegenläufig entwickelt sich Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit (+56 TEUR, Konto 527117, S. 503). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 2,9 Mio. EUR (+69 %). Auffällig [R]: Die allgemeine Werterhaltung und Wartung der Burg (2026 zusammen 199 TEUR, Konten 521100 und 521101, S. 503) steht ab 2027 nicht mehr im Produkt, sondern gesammelt im Produkt 11171 Immobilienmanagement (S. 97, 716); der Rückgang 2027 ist deshalb zum großen Teil eine Verlagerung und keine Einsparung. Investitionen [R]: 2027 sind 3,8 Mio. EUR Auszahlungen geplant, davon 3,2 Mio. EUR aus Fördermitteln von Bund und Land und Zuweisungen der Stadt Querfurt; der Eigenanteil des Landkreises beträgt 622 TEUR (S. 108–109, 114). Den Sprung 2030 trägt die Sanierung des Fürstenhauses mit 1,2 Mio. EUR (S. 98). Alle Fundstellen außerhalb des Produkts: KULTUR_DETAIL.md.
+Der Zuschussbedarf sinkt 2027 um 288 TEUR auf 1,7 Mio. EUR (Vorjahr 2,0 Mio. EUR, −14 %; S. 504). Den Rückgang tragen vor allem Unterhaltung Grundstücke, bauliche Anlagen (−160 TEUR, Konto 521100, S. 503) und Besondere Verwaltungs- und Betriebsaufwendg. (−86 TEUR, Konto 527113, S. 503). Gegenläufig entwickelt sich Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit (+56 TEUR, Konto 527117, S. 503). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 2,9 Mio. EUR (+69 %). Auffällig [R]: Die allgemeine Werterhaltung und Wartung der Burg (2026 zusammen 199 TEUR, Konten 521100 und 521101, S. 503) steht ab 2027 nicht mehr im Produkt, sondern gesammelt im Produkt 11171 Immobilienmanagement (S. 97, 716); der Rückgang 2027 ist deshalb zum großen Teil eine Verlagerung und keine Einsparung. Investitionen [R]: 2027 sind 3,9 Mio. EUR Auszahlungen geplant, davon 3,2 Mio. EUR aus Fördermitteln von Bund und Land und Zuweisungen der Stadt Querfurt; der Eigenanteil des Landkreises beträgt 651 TEUR (S. 108–109, 114). Den Sprung 2030 trägt die Sanierung des Fürstenhauses mit 1,2 Mio. EUR (S. 98). Alle Fundstellen außerhalb des Produkts: KULTUR_DETAIL.md.
 
 **Teilergebnisplan** (504)
 
@@ -118,7 +118,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 26.7 %; Personalanteil an den Aufwen
 
 **Personal:** Personaleinsatz lt. Produktblatt 9.75 VbE (501); Teilstellenplan Soll 2026 9.8, Soll 2027 9.75, Ist 30.06.2026 8.5.
 
-**Investitionen (Anl. 3, Saldo Auszahlungen − Einzahlungen)**
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -132,6 +132,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 26.7 %; Personalanteil an den Aufwen
 | 01.2523 | 25212-Q096104-01.2523 | 0 | 89.600 | 0 | 0 | 0 | – | 109 |
 | 01.2923 | Burg Querfurt 25212-Q096100-01.2923 | 0 | 0 | 0 | 0 | 0 | – | 109 |
 | 06.0068 | Burg Querfurt 25212 082100 06.0068 | 0 | 7.500 | 52.500 | 0 | 0 | – | 114 |
+| ohne Maßnahme | 082100 06 | 26.500 | 29.900 | 0 | 0 | 0 | – | 114 |
 
 **Erhaltungsmaßnahmen (Anl. 2)**
 
@@ -273,6 +274,12 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.2 %; Personalanteil an den Aufwend
 
 **Personal:** Personaleinsatz lt. Produktblatt 10.358 VbE (497); Teilstellenplan Soll 2026 10.308, Soll 2027 10.358, Ist 30.06.2026 10.577.
 
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
+
+| Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| ohne Maßnahme | Museum Schloss Merseburg 25211 061100 06 | 3.000 | 25.000 | 2.500 | 32.500 | 2.500 | – | 114 |
+
 **Zuschüsse laut Anl. 1** (freiwillige Aufgaben)
 
 | Position | Erg. 2025 | Plan 2026 | Plan 2027 | Seite |
@@ -389,6 +396,13 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 9.6 %; Personalanteil an den Aufwend
 | 581100 | Aufwendungen ILV | 20.309 | 25.700 | 21.200 | 21.200 | 21.200 | 21.200 | -4.500 |
 
 **Personal:** Personaleinsatz lt. Produktblatt 3.25 VbE (505); Teilstellenplan Soll 2026 3.0, Soll 2027 3.25, Ist 30.06.2026 2.897.
+
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
+
+| Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| 13.0162 | 082100 13.0162 | 25.000 | 0 | 0 | 0 | 0 | – | 114 |
+| ohne Maßnahme | 25213 082100 06 Kreisbauernmuseum | 11.600 | 44.100 | 0 | 0 | 0 | – | 114 |
 
 **Erhaltungsmaßnahmen (Anl. 2)**
 
@@ -638,6 +652,12 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 35.1 %; Personalanteil an den Aufwen
 
 **Personal:** Personaleinsatz lt. Produktblatt 13.738 VbE (509); Teilstellenplan Soll 2026 13.688, Soll 2027 13.738, Ist 30.06.2026 12.648.
 
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
+
+| Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| ohne Maßnahme | KMS "J. J. Quantz" Merseburg 26311 082100 06 | 12.000 | 4.000 | 4.000 | 4.000 | 4.000 | – | 114 |
+
 **Kennzahlen Produktblatt**
 
 - Schüler (Anzahl, S. 509): 2025: 751, 2026: 744, 2027: 775, 2028: 775, 2029: 775, 2030: 775
@@ -751,6 +771,12 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 39.7 %; Personalanteil an den Aufwen
 
 **Personal:** Personaleinsatz lt. Produktblatt 9.14 VbE (512); Teilstellenplan Soll 2026 9.09, Soll 2027 9.14, Ist 30.06.2026 8.923.
 
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
+
+| Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| ohne Maßnahme | KMS "J. J. Quantz" AS Querfurt 26312 082200 06 | 4.000 | 4.000 | 4.000 | 4.000 | 4.000 | – | 114 |
+
 **Kennzahlen Produktblatt**
 
 - Schüler (Anzahl, S. 512): 2025: 597, 2026: 660, 2027: 660, 2028: 660, 2029: 660, 2030: 660
@@ -842,6 +868,12 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 34.0 %; Personalanteil an den Aufwen
 | 581100 | Aufwendungen ILV | 55.762 | 59.100 | 58.000 | 58.000 | 58.000 | 58.000 | -1.100 |
 
 **Personal:** Personaleinsatz lt. Produktblatt 9.806 VbE (516); Teilstellenplan Soll 2026 9.756, Soll 2027 9.806, Ist 30.06.2026 9.609.
+
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
+
+| Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| ohne Maßnahme | KMS Carl Loewe Halle 26313 082100 06 | 4.000 | 5.000 | 5.000 | 5.000 | 5.000 | – | 114 |
 
 **Kennzahlen Produktblatt**
 
@@ -956,6 +988,13 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 63.7 %; Personalanteil an den Aufwen
 
 **Personal:** Personaleinsatz lt. Produktblatt 8.0 VbE (465); Teilstellenplan Soll 2026 8.0, Soll 2027 8.0, Ist 30.06.2026 7.82.
 
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
+
+| Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| 06.0052 | 082100 06.0052 | 3.800 | 0 | 0 | 0 | 0 | – | 116 |
+| ohne Maßnahme | Kreisvolkshochschule 27111 082100 06 | 0 | 0 | 5.000 | 5.000 | 5.000 | – | 116 |
+
 **Zuschüsse laut Anl. 1** (freiwillige Aufgaben)
 
 | Position | Erg. 2025 | Plan 2026 | Plan 2027 | Seite |
@@ -1044,7 +1083,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 30.2 %; Personalanteil an den Aufwen
 
 **Personal:** Personaleinsatz lt. Produktblatt 6.0 VbE (526); Teilstellenplan Soll 2026 6.0, Soll 2027 6.0, Ist 30.06.2026 3.0.
 
-**Investitionen (Anl. 3, Saldo Auszahlungen − Einzahlungen)**
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -1129,7 +1168,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 3.8 %; Personalanteil an den Aufwend
 
 **Personal:** Personaleinsatz lt. Produktblatt 3.0 VbE (529); Teilstellenplan Soll 2026 3.0, Soll 2027 3.0, Ist 30.06.2026 2.718.
 
-**Investitionen (Anl. 3, Saldo Auszahlungen − Einzahlungen)**
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -1206,11 +1245,12 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 87.3 %; Personalanteil an den Aufwen
 
 **Personal:** Personaleinsatz lt. Produktblatt – VbE (524); Teilstellenplan Soll 2026 –, Soll 2027 –, Ist 30.06.2026 –.
 
-**Investitionen (Anl. 3, Saldo Auszahlungen − Einzahlungen)**
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | 13.0135 | Bezeichnung konto 2028 2029 2030 Breitband - "Graue Flecken" | 25.000 | 0 | 0 | 0 | 0 | – | 115 |
+| 13.0136 | 014100 13.0136 | 0 | 0 | 0 | 0 | 0 | – | 115 |
 
 **Fundstellen im Plan** (Suchbegriffe: Breitband; alle Seiten: 21, 34, 115, 117, 127, 132, 275, 493, 524, 525)
 
@@ -1804,7 +1844,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 28.6 %; Personalanteil an den Aufwen
 
 **Personal:** Personaleinsatz lt. Produktblatt 2.0 VbE (475); Teilstellenplan Soll 2026 2.0, Soll 2027 2.0, Ist 30.06.2026 2.0.
 
-**Investitionen (Anl. 3, Saldo Auszahlungen − Einzahlungen)**
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -2046,7 +2086,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 6.3 %; Personalanteil an den Aufwend
 
 **Personal:** Personaleinsatz lt. Produktblatt 1.6 VbE (484); Teilstellenplan Soll 2026 1.6, Soll 2027 1.6, Ist 30.06.2026 1.6.
 
-**Investitionen (Anl. 3, Saldo Auszahlungen − Einzahlungen)**
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -2130,7 +2170,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 
 **Personal:** Personaleinsatz lt. Produktblatt 1.513 VbE (487); Teilstellenplan Soll 2026 1.513, Soll 2027 1.513, Ist 30.06.2026 1.5.
 
-**Investitionen (Anl. 3, Saldo Auszahlungen − Einzahlungen)**
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -2300,11 +2340,12 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 17.9 %; Personalanteil an den Aufwen
 
 **Personal:** Personaleinsatz lt. Produktblatt 5.5 VbE (469); Teilstellenplan Soll 2026 6.0, Soll 2027 5.5, Ist 30.06.2026 4.846.
 
-**Investitionen (Anl. 3, Saldo Auszahlungen − Einzahlungen)**
+**Investitionen (Anl. 3 und 4, Saldo Auszahlungen − Einzahlungen)**
 
 | Maßnahme | Druck | 2026 | 2027 | 2028 | 2029 | 2030 | VE 2027 | Seite |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | 01.0654 | Schülerwohnheim Leuna 36711-Q096100-01.0654 | 0 | 0 | 0 | 0 | 0 | – | 109 |
+| ohne Maßnahme | Schülerwohnheim Leuna 36711 082200 06 | 0 | 4.000 | 0 | 0 | 0 | – | 116 |
 
 **Erhaltungsmaßnahmen (Anl. 2)**
 

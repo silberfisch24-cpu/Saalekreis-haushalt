@@ -10,7 +10,10 @@
   315, 324, 463, 510, 767) bestätigt. Abstimmungen in `analysen/personal/ergebnis_2027/pruefungen.txt` alle „ok“.
 
 ## Ergebnisse (Dateien)
-- `analysen/personal/BERICHT.md` – Bericht Abschnitt 1 (Fakt A / Einstufung E / Bewertung B getrennt)
+- `analysen/personal/BERICHT.md` – Bericht Abschnitt 1, seit 03.12. im Textmuster der Mustervorlage T8
+  (`/mnt/project-files/t8/MUSTERVORLAGE_ANALYSETEXT.md`): je Einheit Kernaussage, Treiber, Gegenbewegung, Finanzplanung,
+  Auffälligkeit [Muster]; Faktencheck-Blöcke (Aussage der Verwaltung mit Seite, Zahlen, Bewertung) zu 20 Aussagen des
+  Vorberichts und der Produktblätter; Übersichtstabelle Faktencheck; KI-Einschätzung in eigenem Abschnitt [KI].
 - `analysen/personal/auswertung_2027.py` – erzeugt alle Tabellen (`python3 -I analysen/personal/auswertung_2027.py`)
 - `analysen/personal/ergebnis_2027/` – `amt_2027.csv`, `produkt_2027.csv`, `stellen_aenderungen_2027.csv`,
   `stellen_gesamt_aenderungen.csv`, `stellen_laufbahn_2027.csv`, `ku_kw_vermerke_2027.csv`, `befristet_projekt_2027.csv`,
@@ -26,6 +29,11 @@
 4. Personaldeckungsreserve 61211.501999: −1,0 Mio. (2026), −0,5 Mio. (2027), 0 ab 2028 (S. 767).
 5. Datenhinweis an T2: `stelle.hinweis` im informatorischen Teil (S. 278–280) steht bei einzeiligen Einträgen doppelt
    („vorübergehender Mehrbedarf vorübergehender Mehrbedarf“). Keine Zahl betroffen; T4 gibt den Text einfach aus.
+
+## Überarbeitung Textmuster (03.12.2026)
+- Auftrag Christian über Koordinator: Zahlen in ganzen Sätzen statt Ketten mit „-->“, eigener Abschnitt Faktencheck.
+- CSV-Spalten unverändert (Atlas T2 nicht betroffen); Zahlen unverändert gegenüber PR #15, Seitenbelege je Amt gegen
+  `stelle`/`wert` neu geprüft. PR prüft P, danach merged P.
 
 ## Nächster Schritt
 - Ansicht „Personal“ im Haushaltsatlas mit T2 abstimmen (Datenquelle: CSVs in `ergebnis_2027/`).

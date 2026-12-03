@@ -20,6 +20,9 @@
 > **Relevanz nach E-011:** Eine Änderung zählt ab 50 TEUR und zugleich 5 % oder ab 250 TEUR. In der Jugendhilfe zählt zusätzlich
 > jede Änderung ab 5 % bei der Fallzahl oder beim Aufwand je Fall einer Hilfeart.
 >
+> **Ist 2025:** Werte für 2025 mit „Ist“ oder „Ergebnis“ sind überall die Spalte „Ergebnis 2025“ des Plans 2027 (Vorlage, HH2027_T1);
+> der Jahresabschluss 2025 liegt noch nicht vor. Ist 2016 bis 2024 stammen aus den Plänen der Folgejahre (Rechnungsergebnis laut Plan).
+>
 > **Faktencheck-Stufen:** bestätigt, teilweise, widersprüchlich, nicht belegt, keine Aussage (Definition in der Mustervorlage).
 > Die Beträge des Vorberichts gelten für das Budget **ohne Querbudgets** (ohne Personal, Abschreibungen und interne
 > Leistungsverrechnung, S. 44). Jedes Zitat ist wörtlich gegen den Seitentext der Datenbank geprüft (TABELLEN T11).
@@ -186,7 +189,7 @@ Produkt schloss mit −313.965,27 EUR (S. 650, 651).
 | Eingliederungshilfe ambulant | 622 → 1.692 € je Monat | +19 % | auffällig – P5 Ansatz 2027 +16 % je Jahr |
 | Eingliederungshilfe stationär | 5.522 → 8.323 € je Monat | +3 % | plausibel |
 
-Tabellen, Prüfregeln und Belege: [TABELLEN_NORMIERUNG.md](TABELLEN_NORMIERUNG.md) N1–N6 [R].
+2025 = Ergebnis laut HH 2027 (Vorlage), Jahresabschluss 2025 liegt noch nicht vor. Tabellen, Prüfregeln und Belege: [TABELLEN_NORMIERUNG.md](TABELLEN_NORMIERUNG.md) N1–N6 [R].
 <!-- /NORMIERUNG -->
 
 *Fragen an das Jugendamt:* Was treibt die Kosten je Fall der ambulanten Eingliederungshilfe? Wie lange dauern Inobhutnahmen im

@@ -339,7 +339,8 @@ def main():
     for x in erg:
         bl.append(f"| {x['hilfeart']} | {de(x['je_fall_2016'])} → {de(x['je_fall_2025'])} € je {x['einheit'] if x['einheit'] == 'Monat' else 'Fall'} | "
                   f"{pz(x['cagr_2020_2025'])} | {x['einstufung']}{' – ' + x['befunde'] if x['befunde'] and x['einstufung'] != 'plausibel' else ''} |")
-    bl.append("\nTabellen, Prüfregeln und Belege: [TABELLEN_NORMIERUNG.md](TABELLEN_NORMIERUNG.md) N1–N6 [R].")
+    bl.append("\n2025 = Ergebnis laut HH 2027 (Vorlage), Jahresabschluss 2025 liegt noch nicht vor. "
+              "Tabellen, Prüfregeln und Belege: [TABELLEN_NORMIERUNG.md](TABELLEN_NORMIERUNG.md) N1–N6 [R].")
     p = HIER / "BERICHT.md"
     t = p.read_text(encoding="utf-8")
     t2 = re.sub(r"<!-- NORMIERUNG -->.*?<!-- /NORMIERUNG -->", lambda m: "<!-- NORMIERUNG -->\n" + "\n".join(bl) + "\n<!-- /NORMIERUNG -->",

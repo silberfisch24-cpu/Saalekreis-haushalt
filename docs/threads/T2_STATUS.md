@@ -153,3 +153,13 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
   `docs/03_ENTSCHEIDUNGEN.md` aufnehmen und `docs/02_DATENMODELL.md` auf Schema 0.2 nachziehen (T2 liefert gern den Text).
 - **T0 → `docs/05_OFFENE_PUNKTE.md`:** Befunde 1–4 oben; P-03/P-04 für HH 2027 erledigt (Voll-PDF, neue Parser).
 - **T1:** Falls die 2027-Dateien umbenannt werden (P-07), Bescheid an T2 (Anpassung `data/dokumente_2027.csv`).
+
+## Befund P: Anl. 4 Folgezeilen (03.12.2026)
+- Anl. 4 bewegliches AV (HH2027_T1 S. 113–116): Produktnummer steht im Druck nur in der ersten Zeile eines Produkts.
+  90 Folgezeilen hatten `produkt_nr` NULL; jetzt aus der letzten Produktzeile vererbt (über Seitenwechsel, Abschluss
+  an Summenzeilen). Ausgaben 2027 ohne Produkt vorher 5.723.900 €, jetzt 0 €; Summe Anl. 4 unverändert 6.955.600 €.
+- Bemerkung: reine Bemerkungszeilen gehören zur Wertezeile darüber (Ausnahme mittig gesetzte Zelle, ≤ 4 pt darunter).
+  25 Bemerkungen korrigiert, u. a. S. 114 Museum 061100 „Ankäufe für die Sammlungen“ statt KatS-Text.
+- Anl. 3 (S. 106–112): kein Fall, alle Einzelzeilen haben Produkt. Anl. 2 Tiefbau (S. 103–105): 38 Zeilen ohne
+  Produkt, dort ist im Druck keine Produktnummer gedruckt (nur Projekt 02.xxxx) – bewusst nicht ergänzt.
+- 2 neue Prüfungen (131, 0 fehlgeschlagen).

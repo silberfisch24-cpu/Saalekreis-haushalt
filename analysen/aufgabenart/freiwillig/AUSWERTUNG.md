@@ -267,7 +267,20 @@ gehören ebenfalls in diese Gruppe, werden aber im Thread T3 ausgewertet und sin
 | Investitionszuschuss Klinikum | 2.000.000 | 0 | 0 | 0 | 301 |
 | Wohlfahrtspflege und Behindertenfahrdienst (33111) | 246.555 | 264.900 | 263.300 | 281.900 | 599 |
 | Arbeitsgelegenheiten § 5 AsylbLG (31341) | 50.961 | 100.000 | 106.000 | 106.000 | 588 |
-| Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1, 23 Positionen) | – | – | 362.250 | – | 95–96 |
+| Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1, 15 Positionen) | – | – | 334.650 | – | 95–96 |
+| Beratung nach §§ 7, 8 GDG in 41431 (Anl. 1, 5 Positionen; Pflicht im Ob, Umfang gestaltbar, 06 A-12) | – | – | 27.600 | – | 96 |
+
+**Faktencheck PsychKG-Stellen in Anl. 1 (06 A-11)**
+
+- *Aussage der Verwaltung:* Anl. 1 führt Gemeindepsychiatrischen Verbund (13.0093), Patientenfürsprecher (13.0101) und
+  Fachstelle Psychiatriekoordinatorin (13.0106) als „Zuschüsse für freiwillige Aufgaben“, die beiden letzten mit
+  „100 v.H. Förderung“ (S. 96). Der Vorbericht nennt Projektkosten von 10,9 TEUR und 120,6 TEUR, „für beide Projekte erhält
+  der Landkreis 100 v. H. Fördermittel“ (S. 87).
+- *Zahlen:* Ansatz 2027 je 0 EUR, Ergebnis 2025 1.020 EUR (Verbund) und 4.481 EUR (Koordinatorin) (S. 96).
+  Nach §§ 6–8 PsychKG LSA muss der Kreis alle drei Stellen einrichten; die Koordination gehört zur übertragenen Aufgabe
+  (§ 8 Abs. 2), Mehrkosten nach §§ 6 und 8 trägt das Land (§ 41 Abs. 2).
+- *Bewertung:* **widersprüchlich**. Die Beträge stimmen, die Einordnung als freiwillig nicht. T5 führt die drei Positionen als
+  Pflicht ohne Spielraum; die vollständige Landesförderung passt zur Kostenregel in § 41 Abs. 2.
 
 ### 2.7 Liegenschaften mit Mischnutzung – 2,9 Mio. EUR (2027)
 

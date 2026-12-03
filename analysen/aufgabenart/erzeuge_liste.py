@@ -106,6 +106,18 @@ def main():
 
     katalog = {r['produkt_nr']: r for r in lies_csv(os.path.join(HIER, 'katalog_produkte.csv'))}
     orte = {r['produkt_nr']: r for r in lies_csv(os.path.join(HIER, 'orte_produkte.csv'))}
+    # Einstufung einzelner Anl.-1-Teilpositionen abweichend von der Verwaltungsangabe „freiwillig“ (06 A-11 bis A-13)
+    katalog_teil = lies_csv(os.path.join(HIER, 'katalog_teilpositionen.csv'))
+    teil_treffer = set()
+
+    def teil_einstufung(p, bez):
+        for i, k in enumerate(katalog_teil):
+            if k['produkt_nr'] == p and k['muster'] in (bez or ''):
+                teil_treffer.add(i)
+                return k
+        return {'kategorie': 'freiwillig', 'spielraum': 'freiwillig', 'rechtsgrundlage': 'keine Rechtspflicht erkennbar',
+                'begruendung': 'Verwaltung weist die Position in Anl. 1 als Zuschuss für freiwillige Aufgaben aus',
+                'sicherheit': 'hoch'}
     fehler = []
 
     # --- Produkte (Fakten aus der DB) ------------------------------------------------------------
@@ -218,12 +230,18 @@ def main():
                   'bemerkung': r['bemerkung'] or '', 'produkt_herkunft': herkunft,
                   'ergebnis_2025': r['e25'], 'ansatz_2026': r['a26'], 'ansatz_2027': r['a27'],
                   'dokument_id': r['dokument_id'], 'seite': r['seite'],
-                  'teil_spielraum': 'freiwillig',
-                  'teil_begruendung': 'Verwaltung weist die Position in Anl. 1 als Zuschuss für freiwillige Aufgaben aus'})
+                  })
+        te = teil_einstufung(p, r['bezeichnung'])
+        d.update({'teil_kategorie': te['kategorie'], 'teil_spielraum': te['spielraum'],
+                  'teil_rechtsgrundlage': te['rechtsgrundlage'], 'teil_sicherheit': te['sicherheit'],
+                  'teil_begruendung': te['begruendung']})
         # Zählweise: in gelisteten Produkten bereits in der Kontenliste enthalten
         d['in_kontensumme_gelistet'] = 'ja' if d.get('in_summe_gestaltbar') == 'ja' else 'nein'
         relevanz(d, 'ansatz_2026', 'ansatz_2027', a.schwelle_abs, a.schwelle_proz, a.schwelle_allein)
         teil.append(d)
+    for i, k in enumerate(katalog_teil):
+        if i not in teil_treffer:
+            fehler.append(f"katalog_teilpositionen: kein Treffer für {k['produkt_nr']} „{k['muster']}“")
     summe_teil = sum(t['ansatz_2027'] or 0 for t in teil)
     if gesamt_anl1 and abs(summe_teil - (gesamt_anl1['a27'] or 0)) > 0.5:
         fehler.append(f'Anl. 1: Summe Teilpositionen {summe_teil} ≠ Gesamtzeile {gesamt_anl1["a27"]}')
@@ -292,9 +310,9 @@ def main():
                  B + ['sachkonto', 'konto_bez', 'zeile_nr', 'kontenart', 'transferart', 'richtung'] + SP_NAMEN +
                  ['aenderung_2026_2027', 'aenderung_proz', 'relevant_E011'] + ['dokument_id', 'seite', 'rechtsgrundlage', 'pruefhinweis'], konto_zeilen)
     schreibe_csv(os.path.join(a.out, 'teilpositionen_2027.csv'),
-                 B + ['quelle', 'massnahme_nr', 'bezeichnung', 'bemerkung', 'produkt_herkunft', 'teil_spielraum',
+                 B + ['quelle', 'massnahme_nr', 'bezeichnung', 'bemerkung', 'produkt_herkunft', 'teil_kategorie', 'teil_spielraum',
                       'in_kontensumme_gelistet', 'ergebnis_2025', 'ansatz_2026', 'ansatz_2027'] + ['aenderung_2026_2027', 'aenderung_proz', 'relevant_E011'] + ['dokument_id',
-                      'seite', 'teil_begruendung'], teil)
+                      'seite', 'teil_rechtsgrundlage', 'teil_sicherheit', 'teil_begruendung'], teil)
     schreibe_csv(os.path.join(a.out, 'investitionen_2027.csv'),
                  B + ['massnahme_nr', 'bezeichnung_druck', 'auszahlungen_2027', 'einzahlungen_2027',
                       'eigenanteil_2027', 'dokument_id', 'seite'], inv_zeilen)
@@ -318,13 +336,19 @@ def main():
     for t in teil:
         if t['in_summe_gestaltbar'] == 'nein' and t.get('produkt_nr'):
             sl = f"{t['produkt_nr']}.{t['massnahme_nr']}" if t['massnahme_nr'] else f"{t['produkt_nr']}.Anl1#{t['zeile_id']}"
+            sp = t['teil_spielraum']
+            kz, bl = kennzeichnung(sp, '0')
+            if sp == 'freiwillig':
+                kz = 'freiwillig (Einzelzuschuss in Pflichtprodukt)'
+            elif sp in GELISTET:
+                kz += ' (Teilposition in Pflichtprodukt)'
             au.append({'ebene': 'massnahme', 'schluessel': sl, 'anlage_zeile_id': t['zeile_id'],
-                       'block': 'A Fachaufgaben', 'kennzeichnung': 'freiwillig (Einzelzuschuss in Pflichtprodukt)',
-                       'in_summe_gestaltbar': 'zusaetzlich',
-                       'gueltig_ab': PLANJAHR, 'kategorie': 'freiwillig', 'rechtsgrundlage': 'keine Rechtspflicht erkennbar',
+                       'block': bl, 'kennzeichnung': kz,
+                       'in_summe_gestaltbar': 'zusaetzlich' if sp in GELISTET else 'nein',
+                       'gueltig_ab': PLANJAHR, 'kategorie': t['teil_kategorie'], 'rechtsgrundlage': t['teil_rechtsgrundlage'],
                        'begruendung': t['teil_begruendung'] + f" ({t['bezeichnung']})",
-                       'quelle': f"{t['dokument_id']} S. {t['seite']}", 'spielraum': 'freiwillig',
-                       'querschnitt': '0', 'sicherheit': 'hoch'})
+                       'quelle': f"{t['dokument_id']} S. {t['seite']}", 'spielraum': sp,
+                       'querschnitt': '0', 'sicherheit': t['teil_sicherheit']})
     schreibe_csv(a.data, ['ebene', 'schluessel', 'gueltig_ab', 'kategorie', 'rechtsgrundlage', 'begruendung',
                           'quelle', 'spielraum', 'querschnitt', 'sicherheit', 'block', 'kennzeichnung',
                           'in_summe_gestaltbar', 'anlage_zeile_id'], au, delim=',')
@@ -359,9 +383,15 @@ def main():
     L += [f"darin Schulträgerschaft (Schulen, Schulsporthallen, Schülerwohnheime, Schülerbeförderung, zentrale Schulleistungen): "
           f"{len(sch)} Produkte, Zuschussbedarf {eur(summe(sch, 'zuschussbedarf_ansatz_2027', lambda z: 1))} EUR "
           '(Kennzeichnung „Pflicht im Ob, Umfang gestaltbar“).', '']
-    t_extra = [t for t in teil if t['in_kontensumme_gelistet'] == 'nein' and t.get('produkt_nr')]
-    L += [f"Zusätzlich gelistet: {len(t_extra)} freiwillige Teilpositionen laut Anl. 1 in Produkten ohne Spielraum, "
-          f"Ansatz 2027 zusammen {eur(summe(t_extra, 'ansatz_2027', lambda z: 1))} EUR.", '']
+    t_pf = [t for t in teil if t['in_kontensumme_gelistet'] == 'nein' and t.get('produkt_nr')]
+    t_fw = [t for t in t_pf if t['teil_spielraum'] == 'freiwillig']
+    t_gs = [t for t in t_pf if t['teil_spielraum'] in GELISTET and t['teil_spielraum'] != 'freiwillig']
+    t_kn = [t for t in t_pf if t['teil_spielraum'] not in GELISTET]
+    L += [f"Zusätzlich gelistet (Teilpositionen laut Anl. 1 in Produkten ohne Spielraum, Ansatz 2027): "
+          f"{len(t_fw)} freiwillig mit {eur(summe(t_fw, 'ansatz_2027', lambda z: 1))} EUR und "
+          f"{len(t_gs)} „Pflicht im Ob, Umfang gestaltbar“ mit {eur(summe(t_gs, 'ansatz_2027', lambda z: 1))} EUR, "
+          f"zusammen {eur(summe(t_fw + t_gs, 'ansatz_2027', lambda z: 1))} EUR. Nicht gelistet, weil Pflicht ohne Spielraum "
+          f"(entgegen Verwaltungsangabe „freiwillig“): {len(t_kn)} mit {eur(summe(t_kn, 'ansatz_2027', lambda z: 1))} EUR.", '']
     L += ['## Gelistete Aufwendungen 2027 nach Kontenart', '', '| Kontenart | freiwillig | gestaltbarer Umfang |',
           '|---|---:|---:|']
     for ka in ['Personal', 'Sachaufwand', 'Transfer/Zuschüsse', 'Abschreibungen', 'Zinsen', 'Interne Leistungen', 'Sonstiges']:

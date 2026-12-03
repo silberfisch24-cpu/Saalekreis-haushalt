@@ -18,7 +18,7 @@ Datenbasis: `db/haushalt.sqlite`, Planjahr 2027, Planstand Vorlage. Beträge in 
 
 darin Schulträgerschaft (Schulen, Schulsporthallen, Schülerwohnheime, Schülerbeförderung, zentrale Schulleistungen): 36 Produkte, Zuschussbedarf 46.160.200 EUR (Kennzeichnung „Pflicht im Ob, Umfang gestaltbar“).
 
-Zusätzlich gelistet: 23 freiwillige Teilpositionen laut Anl. 1 in Produkten ohne Spielraum, Ansatz 2027 zusammen 362.250 EUR.
+Zusätzlich gelistet (Teilpositionen laut Anl. 1 in Produkten ohne Spielraum, Ansatz 2027): 15 freiwillig mit 334.650 EUR und 5 „Pflicht im Ob, Umfang gestaltbar“ mit 27.600 EUR, zusammen 362.250 EUR. Nicht gelistet, weil Pflicht ohne Spielraum (entgegen Verwaltungsangabe „freiwillig“): 3 mit 0 EUR.
 
 ## Gelistete Aufwendungen 2027 nach Kontenart
 

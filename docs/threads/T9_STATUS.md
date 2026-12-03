@@ -31,6 +31,9 @@ Vorjahresdatenaufnahme (E-007).
 - Hinweis R, geklärt (Hinweis P): Tilgung 2027 3.609,5 TEUR (S. 121) = 3.300,0 TEUR Kredittilgung (S. 37) + 309,5 TEUR Ausleihungen an EFA (Anl. 2); in A2 aufgeschlüsselt.
 - Hinweis: Der Begriff „Haushaltskonsolidierungskonzept“ kommt in keinem Dokument der BV 062/2026 vor (Volltextsuche).
 
+- Korrektur nach R PR #58 (Auftrag P): § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA gilt erst ab 01.01.2028; A2 Abschnitt 3 angepasst
+  (2027 nur rechnerischer Hinweis, ab 2028 verfehlt).
+
 ## Nächster Schritt
 - Prüfung der Zahlen durch Thread P (über den Koordinator), danach Merge
 - Atlas-Einbindung der Kernaussagen mit T2 abstimmen

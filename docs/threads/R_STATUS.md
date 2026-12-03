@@ -1,6 +1,6 @@
 # R – Rechtsgrundlagen LSA · Status
 
-**Stand:** 03.12.2026 abends · Auftrag vom Koordinator (E-014, PR #10)
+**Stand:** 03.12.2026 spätabends · Auftrag vom Koordinator (E-014, PR #10)
 
 ## Erledigt
 - `docs/06_RECHTSGRUNDLAGEN.md` erstellt: Grundlagen (Wirkungskreise, Systematik zu `aufgabenart`), Teil B (Aufgaben des
@@ -18,6 +18,9 @@
   Wortlaut-Auszüge in `docs/recht/WORTLAUT_AUSZUEGE.md`. Abschnitt 5.4 (Sondervermögen, Anfrage T10).
 - **Korrektur:** § 98 Abs. 3 Satz 2 Nr. 2 KVG gilt erst ab 01.01.2028 (nicht 2026). Betrifft 5.1 und T9-Berichte.
 - **Neu:** § 99 Abs. 3 KVG (Kreisumlage) neu gefasst: gleichrangige Abwägung, Mindestausstattung über 9 Jahre. Betrifft T7.
+- Landesfachgesetze über Chrome am Wortlaut geprüft (R-Q19 bis R-Q32): SchulG, KiFöG, KJHG-LSA, ÖPNVG, AG SGB XII,
+  AG SGB IX, Grundsicherungsgesetz, AufnG, BrSchG, RettDG, KatSG, GDG, StrG, AbfG. Teil B und Abgleich A-4 bis A-10 in 06
+  aktualisiert, Kernsätze in `docs/recht/WORTLAUT_AUSZUEGE.md`. P-R03, P-R05 bis P-R08 weitgehend erledigt.
 
 ## Befunde (an Koordinator)
 - `landesrecht.sachsen-anhalt.de` ist aus der Cloud gesperrt (TLS-Reset, wie Ratsinfo). Alle LSA-Fachgesetze außer KVG und FAG
@@ -30,7 +33,11 @@
 - FAG-Beträge gelten nur bis 2026; FAG 2027 laut Vorbericht HH 2027 (S. 27) noch nicht beschlossen (P-R04).
 
 ## Nächster Schritt
-- Prüfliste P-R01 bis P-R10 abarbeiten, sobald ein Zugang zu landesrecht.sachsen-anhalt.de besteht (Christians PC).
+- Offen (nur über Christians PC): PsychKG, DenkmSchG, SOG, BauO, NatSchG, WG, LWaldG, LJagdG, FamFöG, AllgZustVO-Kom,
+  SEPl-VO, GastschulbeitragsVO; Kostentragung bei Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) im HH-Plan prüfen.
 
 ## Anfragen an andere Threads
-- T5: Befunde A-1 bis A-10 prüfen (über Koordinator).
+- T5: Befunde A-1 bis A-10 prüfen (über Koordinator). Neu: A-4/A-5 Heranziehung statt „übertragen“; A-9 Gesundheitsamt
+  gemischt (§ 19 Abs. 2 GDG); UMA 36332 eigener WK (§ 1 Abs. 3 KJHG-LSA); SGB II/Optionskommune eigener WK.
+- T3: KJHG-LSA § 31 (30-%-Eigenanteil Jugendarbeit), KiFöG § 12a (Kreispauschalen je Kind).
+- T7: ÖPNVG § 9 (Saalekreis 11,10 % von 31 Mio. €), Grundsicherungsgesetz § 4, AufnG § 2 (Pauschalen).

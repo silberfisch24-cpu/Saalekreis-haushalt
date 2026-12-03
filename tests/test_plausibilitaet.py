@@ -666,6 +666,10 @@ def geografie_aufgabenart(con):
                             OR NOT EXISTS (SELECT 1 FROM wert w WHERE w.anlage_zeile_id=aufgabenart.anlage_zeile_id))""").fetchone()[0]
         out.append(_r("Zuordnung", "aufgabenart (T5): Einzelzuschüsse verweisen auf eine Anl.-1-Zeile mit Beträgen", oz == 0,
                       f"{oz} ohne gültige Anlagenzeile"))
+        ws = con.execute("""SELECT schluessel, sicherheit FROM aufgabenart
+                            WHERE COALESCE(sicherheit,'') NOT IN ('hoch','mittel','niedrig')""").fetchall()
+        out.append(_r("Zuordnung", "aufgabenart (T5): Sicherheit der Einstufung ist hoch, mittel oder niedrig", not ws,
+                      f"{len(ws)} Zeilen mit anderem Wert: {[w[0] for w in ws][:8]}"))
     return out
 
 

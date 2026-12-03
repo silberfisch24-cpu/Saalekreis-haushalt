@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-1900"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-1930"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -1045,13 +1045,13 @@ function aufgabenBody(){
     const prod=rows.filter(r=>r.x.block===b&&r.x.eb==="produkt"), mass=rows.filter(r=>r.x.block===b&&r.x.eb!=="produkt");
     gest.push(...prod.filter(r=>r.x.sum==="ja")); zus.push(...mass.filter(r=>r.x.sum==="zusaetzlich"));
     const nRel=prod.concat(mass).filter(r=>r.rel).length;
-    html+=`<section class="block"><h2>${esc(b)}</h2><p class="hint">${esc(BLOCK[b]||"")} · ${prod.length} Produkte${mass.length?`, ${mass.length} Einzelzuschüsse`:""} · ${nRel} über der Schwelle</p>
+    html+=`<section class="block"><h2>${esc(b)}</h2><p class="hint">${esc(BLOCK[b]||"")} · ${prod.length} Produkte${mass.length?`, ${mass.length} Teilpositionen aus Anl. 1`:""} · ${nRel} über der Schwelle</p>
     <div class="tbl"><table>${head}${prod.map(zeile).join("")}${summe(prod,`Summe ${esc(b.split(" ")[0])} (Produkte)`)}
-    ${mass.length?`<tr><td colspan="${J.length+4}"><b>Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1) – bereits in den Produktbeträgen enthalten</b></td></tr>${mass.map(zeile).join("")}${summe(mass,"Summe Einzelzuschüsse (nicht addiert)","sub")}`:""}
+    ${mass.length?`<tr><td colspan="${J.length+4}"><b>Teilpositionen in Pflichtprodukten (Anl. 1, Einstufung je Position) – bereits in den Produktbeträgen enthalten</b></td></tr>${mass.map(zeile).join("")}${summe(mass,"Summe Teilpositionen (nicht addiert)","sub")}`:""}
     </table></div></section>`;
   }
   const tot=`<section class="block"><h2>Zusammenfassung</h2><div class="tbl"><table><tr><th></th><th></th>${J.map(j=>`<th class="${j===2027?"y27":""}">${JL[j]}</th>`).join("")}<th></th><th></th></tr>
-    ${summe(gest,"Summe gestaltbar (Blöcke A und B)")}${summe(zus,"zusätzlich: freiwillige Einzelzuschüsse in Pflichtprodukten (nicht eingerechnet)","")}
+    ${summe(gest,"Summe gestaltbar (Blöcke A und B)")}${summe(zus.filter(r=>r.x.kat==="freiwillig"),"zusätzlich: freiwillige Einzelzuschüsse in Pflichtprodukten (nicht eingerechnet)","")}${zus.some(r=>r.x.kat!=="freiwillig")?summe(zus.filter(r=>r.x.kat!=="freiwillig"),"zusätzlich: Teilpositionen mit gestaltbarem Umfang in Pflichtprodukten (nicht eingerechnet)",""):""}
     ${blocks.map(b=>summe(rows.filter(r=>r.x.block===b&&r.x.eb==="produkt"),esc(b),"")).join("")}</table></div></section>`;
   return tot+html;
 }

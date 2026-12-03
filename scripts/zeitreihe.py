@@ -72,6 +72,19 @@ def main():
                            stand_ansatz_folgeplan="Vorjahresspalte HH " + str(j + 1) + " (kann Nachträge enthalten)" if a1 else "",
                            ergebnis_lt_plan=ist, beleg_ergebnis=f"{e['dokument_id']} S. {e['seite']}",
                            diff_ergebnis_minus_ansatz_folgeplan=round(ist - (a1 or a0)["betrag_eur"], 2)))
+    # Ist laut Jahresabschluss (data/ja/ja_eckwerte.csv, scripts/extract_ja.py) für die Gesamtzeilen 9/17/18/22
+    jaf = ROOT / "data" / "ja" / "ja_eckwerte.csv"
+    ja = {}
+    if jaf.exists():
+        zmap = {("Ordentliches Ergebnis", "Erträge"): 9, ("Ordentliches Ergebnis", "Aufwendungen"): 17,
+                ("Ordentliches Ergebnis", "Ergebnis"): 18, ("Jahresergebnis", "Jahresergebnis"): 22}
+        for r in csv.DictReader(open(jaf, encoding="utf-8"), delimiter=";"):
+            z = zmap.get((r["abschnitt"], r["position"]))
+            if r["rechenwerk"] == "Ergebnisrechnung" and z and r["spalte"].startswith("Ergebnis"):
+                ja[(z, int(r["ja_jahr"]))] = (float(r["betrag_eur"]), f"{r['dokument_id']} S. {r['seite']}")
+    for r in pi:
+        x = ja.get((r["zeile_nr"], r["jahr"])) if r["ebene"] == "gesamt" else None
+        r["ist_lt_jahresabschluss"], r["beleg_jahresabschluss"] = (x[0], x[1]) if x else (None, "")
     schreibe("plan_ist.csv", pi)
     fp = []
     for k, pos in sorted(keys.items(), key=lambda x: tuple(str(v) for v in x[0])):

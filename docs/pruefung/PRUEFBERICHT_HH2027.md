@@ -333,6 +333,55 @@ Durchgängig *Fakt* / *Einordnung* gekennzeichnet. Eine Bewertung gibt es nicht;
 Christian ✓. Die Einordnungen (z. B. „Rückkehr auf das Ist-Niveau“, 61 % des Anstiegs; „Ausschläge sind Bauunterhaltung“)
 sind rechnerisch bzw. mit Fundstellen gedeckt.
 
+## 12. Prüfung PR #26 – T8 Textbericht HH 2027 top-down (Commit `4b594c7`, 03.12.2026)
+
+**Urteil: in der vorliegenden Fassung nein, nach einer Korrektur ja.** Die Datenbasis des Berichts stimmt vollständig mit dem
+PDF überein. In der KI-Einschätzung (Abschnitt 6, Nr. 5) steht ein falscher Betrag (12.4). Die übrigen Punkte sind
+Empfehlungen.
+
+### 12.1 Zahlen gegen PDF (unabhängig mit PyMuPDF aus dem PDF gelesen)
+- **`out/produkte.csv`:** alle 147 Produkte × 6 Jahre (Zeile 25 der Teilergebnispläne, Seite laut CSV) – 882 Werte,
+  0 Abweichungen ✓.
+- **Teilhaushalt-Tabelle (Abschnitt 2):** 10 Teilhaushalte × 4 Spalten gegen Zeile 25 der Teilergebnispläne ✓.
+  **Produktzeilen in Abschnitt 2:** 39 Zeilen (2026, 2027, 2030) ✓.
+- **1.1 Ergebnisplan (S. 120):** alle Zeilenwerte, Δ und Prozentangaben nachgerechnet ✓. Strukturkennzahlen (Personal 15,9 /
+  15,7 / 16,2 %, Transfer 39,2 %, Deckung 93,2 / 91,1 %, Kreisumlage 25,7 % der Erträge) ✓.
+- **1.3 Finanzplan (S. 121/122):** Zeilen 16, 19, 22, 23, 25, 26, 28, 30 für 2025–2030 ✓. Ein Fünftel von 473,5 Mio. EUR
+  = 94,7 Mio. EUR ✓. § 110 Abs. 3 und § 100 Abs. 3 KVG LSA entsprechen `docs/06_RECHTSGRUNDLAGEN.md` A.7/A.4 ✓.
+- **„Auf einen Blick“:** Nr. 1 (−133,2 Mio. EUR = Summe 2028–2030) ✓; Nr. 2: Rücklage 19.666,1 TEUR, ca. 10 / ca. 30 Mio. EUR
+  (S. 92), Zitat S. 26 wörtlich, 35.019,9 − 19.666,1 = 15.353,8 TEUR ✓; Nr. 3 und Liquiditätskredit 20,0 Mio. EUR (S. 9) ✓;
+  Nr. 4 = Teilhaushalt-Tabelle ✓; Nr. 5 Konto 418200 (S. 765) ✓; Nr. 6 ✓; Nr. 7 Musterzählung = `auffaelligkeiten.csv` ✓.
+- **1.2 Sachkonten** (Stichprobe): 418200 +13.767,3 / +1.345,3; 531602 −1.491,4 / +2.396,8; 414114 +1.444,7 / −2.504,8 ✓.
+
+### 12.2 Befunde S. 35, S. 742, S. 399 – bestätigt
+- **S. 35:** Text „minus 85.098,6 TEUR“, Tabelle derselben Seite und S. 122 −85.128,6 TEUR (Δ 30,0 TEUR) ✓.
+- **S. 742 (54211):** Grundzahlen 2027 Unterhaltung −4.613.000 EUR, 348,81 km → −13.224,96 EUR/km; gedruckt −163.224,96 ✓.
+  Die übrigen Jahre passen (z. B. 2026 −6.166.700 ÷ 348,81 = −17.679,25).
+- **S. 399 (21622):** Klassenstärke 2026 gedruckt 36,34; 457 Schüler ÷ 19 Klassen = 24,05; 36,34 ist der Wert
+  „Bewirtschaftungskosten je qm“ 2026 derselben Seite ✓.
+
+### 12.3 Kennzeichnung Fakt / Rechnung / KI
+Abschnitte 1–5 enthalten keine Bewertung; Rechnungen tragen [R], Muster [Muster], Einstufungen [E]. Die KI-Einschätzung
+steht nur in Abschnitt 6, ist im Titel und im Vorspann als „KI – nicht Teil der Datenbasis“ gekennzeichnet, und jede
+Einschätzung ist als „nach Einschätzung der KI“ formuliert ✓. Zahlen der KI-Punkte nachgerechnet: Nr. 1 (+24,3 / +11,4 /
++14,4 Mio. EUR; Lücke 40,5–48,0) ✓; Nr. 3 (26 Produkte 41,7 Mio. EUR / 7 Produkte 9,6 Mio. EUR ohne 61111) ✓; Nr. 4 ✓;
+Nr. 5 Teilhaushalt 04 +3,9 / −5,2 Mio. EUR (2028: −41,66) ✓; Nr. 6 brutto 15,7 / 8,5, netto −3,9 / +0,3 Mio. EUR ✓; Nr. 7 ✓.
+
+### 12.4 Fehler – zu korrigieren (freigabehindernd)
+KI-Einschätzung Nr. 5: „22118 (GB Schule Merseburg/Mücheln, **3,7 Mio. EUR** Unterhaltung nur 2027, S. 448)“. Auf S. 448
+steht für 2027 Konto 521102 „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“ **1.850.000 EUR**
+(2026: 65.000, 2028: 0). Sach- und Dienstleistungen gesamt 2027: 2.716.300 EUR; Zuschussbedarf −2.850,1 TEUR (S. 449).
+3,7 Mio. EUR ist das Doppelte und kommt im Plan nicht vor. Korrektur: 1,85 Mio. EUR.
+
+### 12.5 Empfehlungen (nicht freigabehindernd)
+- KI Nr. 2: „fehlen **nach dem Vorbericht** rund 5 Mio. EUR“. Der Vorbericht nennt die 5 Mio. EUR nicht, er sagt nur „nicht
+  vollständig gesichert“ (S. 26). Die 5 Mio. EUR sind eine Rechnung von T8 [R]. „Ab 2028 ist laut Plan keine Rücklage mehr
+  vorhanden“ besser mit dem Wortlaut S. 92 belegen („durch Eigenmittel bzw. Rücklagen nicht mehr kompensiert werden können“).
+- KI Nr. 3: „zusammen 41,7 Mio. EUR im Ansatz 2027“ meint die Summe der Abstände zum Ist 2025, nicht die Ansätze. Präziser
+  formulieren.
+- KI Nr. 4: Neben der Einschätzung „eher Platzhalter“ sollte stehen, dass die Verwaltung die Folgejahre nach der
+  mittelfristigen Finanzplanung der Stadt Leuna plant (S. 93).
+
 ## Werkzeuge (Reproduktion)
 
 Aus einem Checkout von PR #6 (DB und PDFs), z. B.:

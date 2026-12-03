@@ -18,6 +18,15 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
 - Ausgaben `out/`: `auffaelligkeiten.csv` (73 Musterbefunde mit Seite), `produkte.csv` (147 Produkte), `kennzahlen_nachrechnung.csv`,
   `bericht_atlas.json` (Textbausteine je Ebene für den Haushaltsatlas), `pruefungen.txt` (alle Abstimmungen grün)
 
+- Umstellung Analysetexte (Christian, 03.12.): Ämter, Teilhaushalte, Produkte, Querbudgets als Analysetext in ganzen Sätzen
+  (Kernaussage, Treiber, Gegenbewegung, Finanzplanung, Auffälligkeit), keine Zahlenketten; Tabellen darunter.
+- Neuer Abschnitt **Faktencheck** je Amt, Teilhaushalt, Produkt: Aussage des Vorberichts, Planzahlen, Bewertung
+  (bestätigt / teilweise / widersprüchlich / nicht belegt / keine Aussage). Vorberichtstabellen je Amt werden aus den
+  Sachkonten ohne Querbudgets 99-1/2/3/4/7 nachgerechnet [R]; 2027 bei den meisten Ämtern exakt.
+  Ergebnis: 18 Ämter bestätigt, 6 teilweise (01-1, 03-2, 05-1, 05-2, 08-1, 09-3), 0 widersprüchlich.
+- Neues Muster „Delle im Vorjahresansatz“ (Personalansatz Vj unter Ist, Planjahr wieder höher): Musikschulen 26311/26312/26313.
+- Mustervorlage für T3/T4/T5: `analysen/gesamtbericht/MUSTERVORLAGE_ANALYSETEXT.md`.
+
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T8-01 S. 35: Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle derselben Seite und S. 122: −85.128,6 TEUR
 - BEF-T8-02 S. 742 (54211): Kennzahl „Unterhaltung pro Straßenkilometer“ 2027 gedruckt −163.224,96 €, Grundzahlen ergeben −13.224,96 €

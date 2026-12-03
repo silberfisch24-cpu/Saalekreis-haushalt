@@ -10,19 +10,19 @@
 
 ## Auf einen Blick
 
-1. **Defizit in allen Planjahren.** Jahresergebnis 2025 +28,7 Mio. EUR (Ist), 2026 −38,1, **2027 −35,0**, 2030 −48,0 Mio. EUR (S. 120). Die Fehlbeträge 2028–2030 summieren sich auf −133,2 Mio. EUR [R].
+1. **Defizit in allen Planjahren.** Nach einem Überschuss von 28,7 Mio. EUR im Ist 2025 plant der Kreis 2026 einen Fehlbetrag von 38,1 Mio. EUR, 2027 einen **Fehlbetrag von 35,0 Mio. EUR** und 2030 einen Fehlbetrag von 48,0 Mio. EUR (S. 120). Von 2028 bis 2030 summieren sich die Fehlbeträge auf 133,2 Mio. EUR [R].
 2. **Die Rücklage reicht nach Plan nicht für 2027.** Die ordentliche Rücklage liegt voraussichtlich bei 19.666,1 TEUR zum 31.12.2026; nur mit einer erhofften Ergebnisverbesserung 2026 von ca. 10 Mio. EUR stünden ca. 30 Mio. EUR zur Verfügung (S. 92). Gegenüber dem Defizit 2027 von 35.019,9 TEUR fehlen damit 15.353,8 TEUR ohne bzw. rund 5.020 TEUR mit dieser Annahme [R]. Die Verwaltung schreibt selbst, der Ausgleich „wäre … zunächst nicht vollständig gesichert“ (S. 26).
-3. **Liquidität kippt 2028.** Finanzmittelbestand am Jahresende 2027 31,7 Mio. EUR, 2028 −7,2, 2030 **−85,1 Mio. EUR** (S. 122). Der Höchstbetrag der Liquiditätskredite in der Satzung 2027 beträgt 20,0 Mio. EUR (S. 9).
-4. **Teilhaushalte 2026→2027** [R]: Mehrbedarf vor allem in 07 Jugend (−4.126,4), 04 Schulen und Sport (−3.938,9), 02 Interner Service (−3.923,3); Verbesserung vor allem in 10 Zentrale Finanzleistungen (+13.687,7), 09 Räumliche Planung (+1.572,4) TEUR (Ergebnis Z. 25, Abschnitt 2).
-5. **Kreisumlage:** 177,1 Mio. EUR (2025, Ist) → 109,9 (2026) → **123,7** (2027) bei unveränderten Hebesätzen (S. 765, S. 28); Finanzplanung 2028/2029 je 116,0, 2030 125,0 Mio. EUR. Die Schwankung geht auf den Leuna-Effekt zurück (S. 29; Vertiefung T7).
-6. **Investitionen steigen deutlich:** Auszahlungen 22,2 (2026) → **33,4 Mio. EUR** (2027) → 43,3 (2028); Kreditaufnahme 2027 12,0 Mio. EUR, Tilgung 3,6 (S. 121).
-7. **Musterprüfung** [Muster]: 73 regelbasierte Hinweise, u. a. 34 × Plan weit vom Ist, 12 × Spitze im Planjahr, 13 × schleichend, 2 × Vorzeichenwechsel, 2 × neu, 9 × weggefallen, 1 × Finanzplanung eingefroren (Abschnitt 3, `out/auffaelligkeiten.csv`).
+3. **Liquidität kippt 2028.** Der Finanzmittelbestand am Jahresende sinkt von 31,7 Mio. EUR (2027) auf −7,2 Mio. EUR (2028) und erreicht 2030 **−85,1 Mio. EUR** (S. 122). Der Höchstbetrag der Liquiditätskredite in der Satzung 2027 beträgt 20,0 Mio. EUR (S. 9).
+4. **Teilhaushalte** [R]: Gegenüber 2026 braucht der Kreis 2027 vor allem in 07 Jugend (+4,1 Mio. EUR), 04 Schulen und Sport (+3,9 Mio. EUR), 02 Interner Service (+3,9 Mio. EUR) mehr Zuschuss. Besser fallen vor allem 10 Zentrale Finanzleistungen (+13,7 Mio. EUR) und 09 Räumliche Planung (+1,6 Mio. EUR) aus (Ergebnis Z. 25, Abschnitt 2).
+5. **Kreisumlage schwankt stark.** Sie betrug 2025 im Ist 177,1 Mio. EUR, ist 2026 mit 109,9 Mio. EUR angesetzt und 2027 mit **123,7 Mio. EUR**, bei unveränderten Hebesätzen (S. 765, S. 28). Für 2028 und 2029 plant der Kreis je 116,0 Mio. EUR, für 2030 125,0 Mio. EUR. Die Schwankung geht auf den Leuna-Effekt zurück (S. 29; Vertiefung T7).
+6. **Investitionen steigen deutlich.** Die Auszahlungen steigen von 22,2 Mio. EUR (2026) auf **33,4 Mio. EUR** (2027) und 2028 auf 43,3 Mio. EUR. 2027 nimmt der Kreis 12,0 Mio. EUR Kredit auf und tilgt 3,6 Mio. EUR (S. 121).
+7. **Musterprüfung** [Muster]: 76 regelbasierte Hinweise, u. a. 34 × Plan weit vom Ist, 12 × Spitze im Planjahr, 13 × schleichend, 3 × Delle im Vorjahresansatz, 2 × Vorzeichenwechsel, 2 × neu, 9 × weggefallen, 1 × Finanzplanung eingefroren (Abschnitt 3, `out/auffaelligkeiten.csv`).
 
 ## 1 Gesamthaushalt
 
 ### 1.1 Ergebnisplan (S. 120)
 
-| Mio. EUR | 2025 Ist | 2026 | **2027** | 2030 | Δ 2026→2027 | Δ 2027→2030 |
+| Mio. EUR | 2025 Ist | 2026 | **2027** | 2030 | Δ 2026 zu 2027 | Δ 2027 zu 2030 |
 |---|---:|---:|---:|---:|---:|---:|
 | Z. 2 Zuwendungen und allgemeine Umlagen | 374,2 | 340,5 | 354,3 | 358,1 | +13,8 (+4,0 %) | +3,8 (+1,1 %) |
 | Z. 5 privatrechtl. Entgelte, Kostenerstattungen | 75,2 | 77,0 | 77,8 | 81,1 | +0,8 (+1,0 %) | +3,2 (+4,1 %) |
@@ -37,13 +37,13 @@
 
 **Strukturkennzahlen 2027** [R]: Personalaufwand 15,9 % der ordentlichen Aufwendungen (2025: 15,7 %, 2030: 16,2 %); Transferaufwand 39,2 %; Aufwandsdeckung durch Erträge 93,2 % (2030: 91,1 %); Kreisumlage 25,7 % der ordentlichen Erträge.
 
-Aufwand wächst 2027→2030 um +24,3 Mio. EUR, Erträge um +11,4 Mio. EUR [R]. Größte Aufwandstreiber bis 2030: Transferaufwand +14,4, Abschreibungen +6,0, Personal +5,3 Mio. EUR (S. 120).
+Von 2027 bis 2030 wachsen die Aufwendungen um 24,3 Mio. EUR, die Erträge nur um 11,4 Mio. EUR [R]. Größte Treiber sind der Transferaufwand mit +14,4 Mio. EUR, die Abschreibungen mit +6,0 Mio. EUR und das Personal mit +5,3 Mio. EUR (S. 120).
 
-### 1.2 Was das Ergebnis 2026→2027 bewegt – nach Sachkonten über alle Produkte [R]
+### 1.2 Was das Ergebnis von 2026 zu 2027 bewegt – nach Sachkonten über alle Produkte [R]
 
 Ergebniswirkung (+ = entlastet den Haushalt, − = belastet). Summe über alle Produkte; Belege = Seiten der Teilergebnispläne.
 
-| Sachkonto | Bezeichnung | Wirkung 2026→2027 | Wirkung 2027→2030 | Belege |
+| Sachkonto | Bezeichnung | Wirkung 2026 zu 2027 | Wirkung 2027 zu 2030 | Belege |
 |---|---|---:|---:|---|
 | 418200 | Kreisumlage | +13.767,3 | +1.345,3 | S. 765 |
 | 533200 | Soziale Leistungen an natürliche Personen in Einrichtungen | −2.670,0 | −7.690,0 | S. 643, S. 647, S. 651 u. a. (6 S.) |
@@ -75,7 +75,7 @@ Ergebniswirkung (+ = entlastet den Haushalt, − = belastet). Summe über alle P
 
 ## 2 Teilhaushalte
 
-| TH | Bezeichnung | 2025 Ist | 2026 | **2027** | 2030 | Δ 2026→2027 | Δ 2027→2030 | Inv.-Saldo 2027 | Beleg |
+| TH | Bezeichnung | 2025 Ist | 2026 | **2027** | 2030 | Δ 2026 zu 2027 | Δ 2027 zu 2030 | Inv.-Saldo 2027 | Beleg |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 01 | Verwaltungssteuerung | −5.690,0 | −4.056,5 | **−3.825,6** | −4.019,5 | +230,9 (+5,7 %) | −193,9 | 0,0 | S. 282 |
 | 02 | Interner Service, Finanzmanagement, Kommunala | −13.667,7 | −18.778,3 | **−22.701,6** | −23.681,3 | −3.923,3 (−20,9 %) | −979,7 | −1.000,0 | S. 304 |
@@ -90,273 +90,416 @@ Ergebniswirkung (+ = entlastet den Haushalt, − = belastet). Summe über alle P
 
 Summe der Teilhaushalte = Jahresergebnis des Gesamtergebnisplans in allen Spalten [R, `out/pruefungen.txt`]. Δ-Vorzeichen: + = Verbesserung für den Kreishaushalt. Inv.-Saldo = Saldo Investitionstätigkeit des Teilfinanzplans.
 
-**Lesehilfe Ämter:** Amtssumme = Summe der Ergebnisse (Z. 25) der zugeordneten Produkte, also mit Personal, Abschreibungen und interner Leistungsverrechnung [R]. Die zitierten Sätze des Vorberichts beziehen sich auf das Berechtigungsbudget ohne Querbudgets und weichen deshalb in der Höhe ab. Je Teilhaushalt folgen die Produkte mit relevanter Veränderung und die größten regelbasierten Auffälligkeiten.
+**Lesehilfe:** Je Teilhaushalt folgen ein Analysetext (Kernaussage, Treiber, Gegenbewegung, Finanzplanung, Auffälligkeit), der **Faktencheck** und die Tabellen. Amtssumme = Summe der Ergebnisse (Z. 25) der zugeordneten Produkte, also mit Personal, Abschreibungen und interner Leistungsverrechnung [R]. Der Faktencheck stellt die Aussage des Vorberichts neben die Planzahlen. Der Vorbericht rechnet je Amt ohne Querbudgets (ohne Personal, Abschreibungen, interne Leistungen, Bauunterhaltung 99-4/99-7); diese Abgrenzung wird aus den Sachkonten nachgerechnet [R]. Bewertung: **bestätigt** = Aussage rechnerisch stimmig und Vollkosten in derselben Richtung; **teilweise** = für das Budget ohne Querbudgets zutreffend, mit allen Kosten aber gegenläufig; **widersprüchlich** = Aussage passt nicht zu Tabelle oder Planzahlen; **nicht belegt** = aus den Planzahlen nicht nachvollziehbar. Ausführlich je Amt erscheinen hier nur die Fälle, die nicht bestätigt sind; alle Faktenchecks stehen im Haushaltsatlas.
 
 ### 2.1 Teilhaushalt 01 – Verwaltungssteuerung
 
-Der Zuschussbedarf sinkt von 4.056,5 (2026) auf **3.825,6 TEUR** (2027), +230,9 TEUR bzw. +5,7 % für den Haushalt; Ist 2025: −5.690,0, Finanzplanung 2030: −4.019,5 TEUR (S. 282).
+Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 231 TEUR auf 3,8 Mio. EUR (Vorjahr 4,1 Mio. EUR, −6 %; S. 282). Den Rückgang tragen vor allem Verwaltungssteuerung, Kreistag (11111) (−148 TEUR) und Rechnungsprüfung (11122) (−91 TEUR), jeweils vor allem durch weniger Personalaufwand (S. 286, 296). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,0 Mio. EUR (+5 %), vor allem durch Verwaltungssteuerung, Kreistag (11111) (+88 TEUR, mehr Personalaufwand, S. 286). Auffällig [Muster] bei Wirtschaftliche Unternehmen (57311): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 86 TEUR und 2027 ein Zuschussbedarf von 56 TEUR (S. 301).
 
-- **Planzeilen mit relevanter Veränderung:** Z. 10 Personalaufwendungen 3.564,8 → 3.294,1 (−7,6 %, Wirkung +270,7) (S. 282).
-- **Finanzplanung:** −3.825,6 → −3.865,9 → −3.949,2 → −4.019,5 TEUR (2027–2030).
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 01-1 Stabsstelle Landrat / Beteiligungen: **teilweise** (S. 44)
+- 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA: **bestätigt** (S. 45)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 01-1 Stabsstelle Landrat / Beteiligungen | 4 | −2.705,9 | **−2.529,5** | +176,4 | −2.625,6 | „Der Zuschuss im Budget 01-1 erhöht sich zum Vorjahr um 18,9 TEUR“ (S. 44) |
-| 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftr | 2 | −1.350,6 | **−1.296,1** | +54,5 | −1.393,9 | „Der Überschuss im Budget 01-2 verringert sich zum Vorjahr um 8,1 TEUR“ (S. 45) |
+| 01-1 Stabsstelle Landrat / Beteiligungen | 4 | −2.705,9 | **−2.529,5** | +176,4 | −2.625,6 | teilweise |
+| 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftr | 2 | −1.350,6 | **−1.296,1** | +54,5 | −1.393,9 | bestätigt |
 
-**Produkte mit relevanter Veränderung 2026→2027** (2 von 6; größte 2):
+**Amt 01-1 Stabsstelle Landrat / Beteiligungen.** Der Zuschussbedarf des Amts sinkt 2027 um 176 TEUR auf 2,5 Mio. EUR (Vorjahr 2,7 Mio. EUR, −7 %; S. 286–301). Den Rückgang tragen vor allem Verwaltungssteuerung, Kreistag (11111) (−148 TEUR) und Wirtschaftliche Unternehmen (57311) (−30 TEUR), jeweils vor allem durch weniger Personalaufwand (S. 286, 301). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 2,6 Mio. EUR). Auffällig [Muster] bei Wirtschaftliche Unternehmen (57311): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 86 TEUR und 2027 ein Zuschussbedarf von 56 TEUR (S. 301).
 
-- 11111 Verwaltungssteuerung, Kreistag: −1.962,5 → **−1.815,0** TEUR (+147,5, +7,5 %); 2030: −1.902,6 (S. 286) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)
-- 11122 Rechnungsprüfung: −1.026,9 → **−935,7** TEUR (+91,2, +8,9 %); 2030: −1.010,3 (S. 296) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)
+**Amt 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA.** Der Zuschussbedarf des Amts sinkt 2027 leicht um 54 TEUR auf 1,3 Mio. EUR (Vorjahr 1,4 Mio. EUR, −4 %, unter der Relevanzschwelle; S. 289, 296). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,4 Mio. EUR (+8 %), vor allem durch Rechnungsprüfung (11122) (+75 TEUR, mehr Personalaufwand, S. 296).
 
-**Auffälligkeiten** [Muster] (1 Hinweise zu 1 Produkten/Konten, größte 1; alle in `out/auffaelligkeiten.csv`):
+*Faktencheck Amt 01-1:*
 
-- *Plan weit vom Ist*: 57311 Wirtschaftliche Unternehmen: Ist 2025 −1.924,9, Ansätze 2026/2027 −85,9/−55,6 TEUR – beide Ansätze planen günstiger als das letzte Ist (2027: +1.869,3 TEUR) (S. 301)
+- *Aussage der Verwaltung:* „Der Zuschuss im Budget 01-1 erhöht sich zum Vorjahr um 18,9 TEUR.“ (S. 44).
+- *Zahlen:* Laut Tabelle des Vorberichts steigt der Zuschuss von 737,8 TEUR (2026) auf 756,7 TEUR (2027), also um 18,9 TEUR (S. 44); die Aussage ist rechnerisch stimmig [R]. Die Tabelle lässt sich aus den Sachkonten der Produkte ohne Personal, Abschreibungen, interne Leistungen und Bauunterhaltung nachrechnen [R]. Mit Personal, Abschreibungen und interner Leistungsverrechnung sinkt der Zuschussbedarf der Produkte von 2.705,9 TEUR auf 2.529,5 TEUR, also um 176,4 TEUR [R]; allein der Personalaufwand sinkt um 206,8 TEUR (S. 286–301).
+- *Bewertung:* **teilweise**. Für das Budget ohne Querbudgets zutreffend; mit allen Kosten entwickelt sich das Ergebnis gegenläufig.
+
+**Produkte mit relevanter Veränderung** (2 von 6; größte 2, alle im Atlas und in `out/produkte.csv`):
+
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Verwaltungssteuerung, Kreistag (11111)** | −1.962,5 | −1.815,0 | +147,5 | −1.902,6 | relevant | S. 286 |
+| **Rechnungsprüfung (11122)** | −1.026,9 | −935,7 | +91,2 | −1.010,3 | relevant | S. 296 |
+
+**Auffälligkeiten** [Muster] (1 Hinweise zu 1 Produkten/Konten, die wichtigsten 1; alle in `out/auffaelligkeiten.csv`):
+
+- *Plan weit vom Ist* bei Wirtschaftliche Unternehmen (57311): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 86 TEUR und 2027 ein Zuschussbedarf von 56 TEUR (S. 301).
 
 ### 2.2 Teilhaushalt 02 – Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten
 
-Der Zuschussbedarf steigt von 18.778,3 (2026) auf **22.701,6 TEUR** (2027), −3.923,3 TEUR bzw. −20,9 % für den Haushalt; Ist 2025: −13.667,7, Finanzplanung 2030: −23.681,3 TEUR (S. 304).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 3,9 Mio. EUR auf 22,7 Mio. EUR (Vorjahr 18,8 Mio. EUR, +21 %; S. 304). Den Anstieg tragen vor allem Personalmanagement (11141) (+3,0 Mio. EUR) und Informationsverarbeitung (11161) (+1,5 Mio. EUR), jeweils vor allem durch mehr Personalaufwand (S. 316, 325). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 23,7 Mio. EUR (+4 %), vor allem durch Informationsverarbeitung (11161) (+627 TEUR, S. 325). Auffällig [Muster] bei Informationsverarbeitung (11161): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 4,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,8 Mio. EUR und 2027 ein Zuschussbedarf von 9,4 Mio. EUR (S. 325).
 
-- **Planzeilen mit relevanter Veränderung:** Z. 10 Personalaufwendungen 12.731,6 → 16.213,9 (+27,4 %, Wirkung −3.482,3); Z. 12 Aufwendungen für Sach- und Dienstleistungen 5.577,2 → 6.325,6 (+13,4 %, Wirkung −748,4); Z. 14 sonstige ordentliche Aufwendungen 1.781,6 → 1.329,1 (−25,4 %, Wirkung +452,5) (S. 304).
-- **Finanzplanung:** −22.701,6 → −22.632,1 → −23.422,1 → −23.681,3 TEUR (2027–2030).
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 02-1 Personalamt: **bestätigt** (S. 45)
+- 02-2 Rechtsamt, öffentliche Ordnung: **bestätigt** (S. 45)
+- 02-3 Amt für Finanzwesen: **bestätigt** (S. 46)
+- 02-4 Amt für IT und Kommunikation: **bestätigt** (S. 46)
+- 02-5 Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz: **bestätigt** (S. 47)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 02-1 Personalamt | 1 | −4.022,6 | **−7.020,5** | −2.997,9 | −7.284,5 | „Der Zuschuss im Budget 02-1 erhöht sich zum Vorjahr um 30,8 TEUR“ (S. 45) |
-| 02-2 Rechtsamt, öffentliche Ordnung | 7 | −3.453,1 | **−2.913,9** | +539,2 | −3.065,2 | – |
-| 02-3 Amt für Finanzwesen | 1 | −1.854,9 | **−1.430,7** | +424,2 | −1.558,4 | „Der Überschuss im Budget 02-3 erhöht sich zum Vorjahr um 37,5 TEUR“ (S. 46) |
-| 02-4 Amt für IT und Kommunikation | 1 | −7.823,2 | **−9.354,1** | −1.530,9 | −9.981,0 | „Der Zuschuss im Budget 02-4 erhöht sich zum Vorjahr um 142,2 TEUR“ (S. 46) |
-| 02-5 Stabsstelle Organisation, Controlling, Vergabest | 5 | −1.624,5 | **−1.982,4** | −357,9 | −1.792,2 | „Der Zuschuss im Budget 02-5 erhöht sich zum Vorjahr um 263,7 TEUR“ (S. 47) |
+| 02-1 Personalamt | 1 | −4.022,6 | **−7.020,5** | −2.997,9 | −7.284,5 | bestätigt |
+| 02-2 Rechtsamt, öffentliche Ordnung | 7 | −3.453,1 | **−2.913,9** | +539,2 | −3.065,2 | bestätigt |
+| 02-3 Amt für Finanzwesen | 1 | −1.854,9 | **−1.430,7** | +424,2 | −1.558,4 | bestätigt |
+| 02-4 Amt für IT und Kommunikation | 1 | −7.823,2 | **−9.354,1** | −1.530,9 | −9.981,0 | bestätigt |
+| 02-5 Stabsstelle Organisation, Controlling, Vergabest | 5 | −1.624,5 | **−1.982,4** | −357,9 | −1.792,2 | bestätigt |
 
-**Produkte mit relevanter Veränderung 2026→2027** (8 von 15; größte 5):
+**Amt 02-1 Personalamt.** Der Zuschussbedarf des Amts steigt 2027 um 3,0 Mio. EUR auf 7,0 Mio. EUR (Vorjahr 4,0 Mio. EUR, +75 %; S. 316). Den Anstieg tragen vor allem Personalmanagement (11141) (+3,0 Mio. EUR); bei Personalmanagement vor allem mehr Personalaufwand (+2,8 Mio. EUR) (S. 316). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 7,3 Mio. EUR (+4 %), vor allem durch Personalmanagement (11141) (+264 TEUR, mehr Personalaufwand, S. 316). Auffällig [Muster] bei Personalmanagement (11141): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 3,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 4,0 Mio. EUR und 2027 ein Zuschussbedarf von 7,0 Mio. EUR (S. 316).
 
-- 11141 Personalmanagement: −4.022,6 → **−7.020,5** TEUR (−2.997,9, −74,5 %); 2030: −7.284,5 (S. 316) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)
-- 11161 Informationsverarbeitung: −7.823,2 → **−9.354,1** TEUR (−1.530,9, −19,6 %); 2030: −9.981,0 (S. 325) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)
-- 12121 Wahlen: −580,0 → **−83,0** TEUR (+497,0, +85,7 %); 2030: −88,7 (S. 335) · [E] Pflicht, kein Spielraum
-- 11121 Finanzmanagement: −1.854,9 → **−1.430,7** TEUR (+424,2, +22,9 %); 2030: −1.558,4 (S. 310) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)
-- 11162 Stabsstelle Organisation: −882,6 → **−1.150,7** TEUR (−268,1, −30,4 %); 2030: −901,5 (S. 328) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)
+**Amt 02-2 Rechtsamt, öffentliche Ordnung.** Der Zuschussbedarf des Amts sinkt 2027 um 539 TEUR auf 2,9 Mio. EUR (Vorjahr 3,5 Mio. EUR, −16 %; S. 319–347). Den Rückgang tragen vor allem Wahlen (12121) (−497 TEUR); bei Wahlen vor allem weniger Aufwand für „Erstattungen an Gemeinden/ Gemeindeverbände“ (−405 TEUR) (S. 335). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 3,1 Mio. EUR (+5 %), vor allem durch Öffentliche Ordnungsangelegenheiten und Gewerbewesen (12211) (+54 TEUR, mehr Personalaufwand, S. 338). Auffällig [Muster] bei Wahlen (12121): Das Konto 545200 „Erstattungen an Gemeinden/ Gemeindeverbände“ (Aufwand) entfällt 2027; 2026 waren 405 TEUR angesetzt (S. 334).
 
-**Auffälligkeiten** [Muster] (6 Hinweise zu 4 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):
+**Amt 02-3 Amt für Finanzwesen.** Der Zuschussbedarf des Amts sinkt 2027 um 424 TEUR auf 1,4 Mio. EUR (Vorjahr 1,9 Mio. EUR, −23 %; S. 310). Den Rückgang tragen vor allem Finanzmanagement (11121) (−424 TEUR); bei Finanzmanagement vor allem weniger Personalaufwand (−455 TEUR) (S. 310). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,6 Mio. EUR (+9 %), vor allem durch Finanzmanagement (11121) (+128 TEUR, mehr Personalaufwand, S. 310).
 
-- *schleichend*: 11161 Informationsverarbeitung: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 4.580,6 auf 9.981,0 TEUR (+117,9 %) (S. 325); außerdem: Plan weit vom Ist
-- *Plan weit vom Ist*: 11141 Personalmanagement: Ist 2025 −3.176,1, Ansätze 2026/2027 −4.022,6/−7.020,5 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −3.844,4 TEUR) (S. 316)
-- *Plan weit vom Ist*: 11162 Stabsstelle Organisation: Ist 2025 −715,8, Ansätze 2026/2027 −882,6/−1.150,7 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −434,9 TEUR) (S. 328); außerdem: Spitze im Planjahr
-- *weggefallen*: 12121.545200 Erstattungen an Gemeinden/ Gemeindeverbände (Aufwand): 405,0 TEUR in 2026, 2027 kein Ansatz (S. 334)
+**Amt 02-4 Amt für IT und Kommunikation.** Der Zuschussbedarf des Amts steigt 2027 um 1,5 Mio. EUR auf 9,4 Mio. EUR (Vorjahr 7,8 Mio. EUR, +20 %; S. 325). Den Anstieg tragen vor allem Informationsverarbeitung (11161) (+1,5 Mio. EUR); bei Informationsverarbeitung vor allem mehr Personalaufwand (+1,4 Mio. EUR) (S. 325). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 10,0 Mio. EUR (+7 %), vor allem durch Informationsverarbeitung (11161) (+627 TEUR, S. 325). Auffällig [Muster] bei Informationsverarbeitung (11161): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 4,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,8 Mio. EUR und 2027 ein Zuschussbedarf von 9,4 Mio. EUR (S. 325).
+
+**Amt 02-5 Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz.** Der Zuschussbedarf des Amts steigt 2027 um 358 TEUR auf 2,0 Mio. EUR (Vorjahr 1,6 Mio. EUR, +22 %; S. 307–332). Den Anstieg tragen vor allem Stabsstelle Organisation (11162) (+268 TEUR) und Stabsstelle für Informationssicherheit und Informationsfreiheit (11164) (+148 TEUR); bei Stabsstelle Organisation vor allem mehr Aufwand für „Sonstige Dienstleistungen“ (+300 TEUR) (S. 328, 332). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 1,8 Mio. EUR (−10 %), vor allem durch Stabsstelle Organisation (11162) (−249 TEUR, weniger Aufwand für „Sonstige Dienstleistungen“, S. 328). Auffällig [Muster] bei Stabsstelle Organisation (11162): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 716 TEUR, geplant sind 2026 ein Zuschussbedarf von 883 TEUR und 2027 ein Zuschussbedarf von 1,2 Mio. EUR (S. 328).
+
+**Produkte mit relevanter Veränderung** (8 von 15; größte 5, alle im Atlas und in `out/produkte.csv`):
+
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Personalmanagement (11141)** | −4.022,6 | −7.020,5 | −2.997,9 | −7.284,5 | Plan weit vom Ist | S. 316 |
+| **Informationsverarbeitung (11161)** | −7.823,2 | −9.354,1 | −1.530,9 | −9.981,0 | Plan weit vom Ist, schleichend | S. 325 |
+| **Wahlen (12121)** | −580,0 | −83,0 | +497,0 | −88,7 | relevant | S. 335 |
+| **Finanzmanagement (11121)** | −1.854,9 | −1.430,7 | +424,2 | −1.558,4 | relevant | S. 310 |
+| **Stabsstelle Organisation (11162)** | −882,6 | −1.150,7 | −268,1 | −901,5 | Plan weit vom Ist, Spitze im Planjahr | S. 328 |
+
+**Auffälligkeiten** [Muster] (6 Hinweise zu 4 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+
+- *Plan weit vom Ist* bei Informationsverarbeitung (11161): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 4,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,8 Mio. EUR und 2027 ein Zuschussbedarf von 9,4 Mio. EUR (S. 325).
+- *Plan weit vom Ist* bei Personalmanagement (11141): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 3,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 4,0 Mio. EUR und 2027 ein Zuschussbedarf von 7,0 Mio. EUR (S. 316).
+- *Plan weit vom Ist* bei Stabsstelle Organisation (11162): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 716 TEUR, geplant sind 2026 ein Zuschussbedarf von 883 TEUR und 2027 ein Zuschussbedarf von 1,2 Mio. EUR (S. 328).
+- *weggefallen* bei Wahlen (12121): Das Konto 545200 „Erstattungen an Gemeinden/ Gemeindeverbände“ (Aufwand) entfällt 2027; 2026 waren 405 TEUR angesetzt (S. 334).
 
 Vertiefung: Personal/Querbudget 99-1: [`analysen/personal/BERICHT.md`](../personal/BERICHT.md) (T4)
 
 ### 2.3 Teilhaushalt 03 – Sicherheit und Ordnung, Verkehrsangelegenheiten
 
-Der Zuschussbedarf steigt von 5.025,1 (2026) auf **5.090,0 TEUR** (2027), −64,9 TEUR bzw. −1,3 % für den Haushalt; Ist 2025: −4.815,3, Finanzplanung 2030: −5.631,7 TEUR (S. 350).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 leicht um 65 TEUR auf 5,1 Mio. EUR (Vorjahr 5,0 Mio. EUR, +1 %, unter der Relevanzschwelle; S. 350). Dahinter verschieben sich Beträge zwischen Produkten [R]: Fahrerlaubnisse, Kfz-Angelegenheiten (12261) (−200 TEUR) und Brandschutz (12621) (+162 TEUR) (S. 357, 360). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 5,6 Mio. EUR (+11 %), vor allem durch Brandschutz (12621) (+225 TEUR, höhere Abschreibungen, S. 360). Auffällig [Muster] bei Katastrophenschutz (12811): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 613 TEUR, geplant sind 2026 ein Zuschussbedarf von 853 TEUR und 2027 ein Zuschussbedarf von 947 TEUR (S. 366).
 
-- **Planzeilen mit relevanter Veränderung:** Z. 14 sonstige ordentliche Aufwendungen 1.286,0 → 1.917,6 (+49,1 %, Wirkung −631,6); Z. 5 privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen 2.079,6 → 2.465,4 (+18,6 %, Wirkung +385,8); Z. 6 sonstige ordentliche Erträge 140,3 → 337,2 (+140,3 %, Wirkung +196,9) (S. 350).
-- **Finanzplanung:** −5.090,0 → −5.152,2 → −5.422,0 → −5.631,7 TEUR (2027–2030).
-- **Umschichtung** [Muster, R]: Die Produkte bewegen sich brutto um 495,7 TEUR (Verbesserungen +215,4, Verschlechterungen −280,3), netto nur −64,9 TEUR.
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 03-1 Amt für Brand- und Katastrophenschutz: **bestätigt** (S. 47)
+- 03-2 Straßenverkehrsamt: **teilweise** (S. 50)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 03-1 Amt für Brand- und Katastrophenschutz | 3 | −3.839,9 | **−4.080,8** | −240,9 | −4.463,0 | „Das Budget 03-1 hat zum Vorjahr einen Mehrbedarf von 170,4 TEUR“ (S. 47) |
-| 03-2 Straßenverkehrsamt | 2 | −1.185,2 | **−1.009,2** | +176,0 | −1.168,7 | „Der Überschuss im Budget 03-2 verringert sich zum Vorjahr um 7,0 TEUR“ (S. 50) |
+| 03-1 Amt für Brand- und Katastrophenschutz | 3 | −3.839,9 | **−4.080,8** | −240,9 | −4.463,0 | bestätigt |
+| 03-2 Straßenverkehrsamt | 2 | −1.185,2 | **−1.009,2** | +176,0 | −1.168,7 | teilweise |
 
-**Produkte mit relevanter Veränderung 2026→2027** (3 von 5; größte 3):
+**Amt 03-1 Amt für Brand- und Katastrophenschutz.** Der Zuschussbedarf des Amts steigt 2027 um 241 TEUR auf 4,1 Mio. EUR (Vorjahr 3,8 Mio. EUR, +6 %; S. 360, 363, 366). Den Anstieg tragen vor allem Brandschutz (12621) (+162 TEUR) und Katastrophenschutz (12811) (+94 TEUR); bei Brandschutz vor allem mehr Aufwand für „Unterhaltung des sonst. bewegl. Vermögens“ (+92 TEUR) (S. 360, 366). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,5 Mio. EUR (+9 %), vor allem durch Brandschutz (12621) (+225 TEUR, höhere Abschreibungen, S. 360). Auffällig [Muster] bei Katastrophenschutz (12811): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 613 TEUR, geplant sind 2026 ein Zuschussbedarf von 853 TEUR und 2027 ein Zuschussbedarf von 947 TEUR (S. 366).
 
-- 12261 Fahrerlaubnisse, Kfz-Angelegenheiten: −684,9 → **−484,5** TEUR (+200,4, +29,3 %); 2030: −634,5 (S. 357) · [E] Pflicht, kein Spielraum
-- 12621 Brandschutz: −2.972,2 → **−3.134,0** TEUR (−161,8, −5,4 %); 2030: −3.359,2 (S. 360) · [E] Pflicht im Ob, Umfang gestaltbar
-- 12811 Katastrophenschutz: −852,7 → **−946,8** TEUR (−94,1, −11,0 %); 2030: −1.103,8 (S. 366) · [E] Pflicht, kein Spielraum
+**Amt 03-2 Straßenverkehrsamt.** Der Zuschussbedarf des Amts sinkt 2027 um 176 TEUR auf 1,0 Mio. EUR (Vorjahr 1,2 Mio. EUR, −15 %; S. 354, 357). Den Rückgang tragen vor allem Fahrerlaubnisse, Kfz-Angelegenheiten (12261) (−200 TEUR); bei Fahrerlaubnisse, Kfz-Angelegenheiten vor allem weniger Personalaufwand (−158 TEUR) (S. 357). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,2 Mio. EUR (+16 %), vor allem durch Fahrerlaubnisse, Kfz-Angelegenheiten (12261) (+150 TEUR, mehr Personalaufwand, S. 357). Auffällig [Muster] bei Fahrerlaubnisse, Kfz-Angelegenheiten (12261): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 799 TEUR, geplant sind 2026 ein Zuschussbedarf von 685 TEUR und 2027 ein Zuschussbedarf von 484 TEUR (S. 357).
 
-**Auffälligkeiten** [Muster] (3 Hinweise zu 2 Produkten/Konten, größte 2; alle in `out/auffaelligkeiten.csv`):
+*Faktencheck Amt 03-2:*
 
-- *schleichend*: 12811 Katastrophenschutz: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 613,3 auf 1.103,8 TEUR (+80,0 %) (S. 366); außerdem: Plan weit vom Ist
-- *Plan weit vom Ist*: 12261 Fahrerlaubnisse, Kfz-Angelegenheiten: Ist 2025 −799,2, Ansätze 2026/2027 −684,9/−484,5 TEUR – beide Ansätze planen günstiger als das letzte Ist (2027: +314,7 TEUR) (S. 357)
+- *Aussage der Verwaltung:* „Der Überschuss im Budget 03-2 verringert sich zum Vorjahr um 7,0 TEUR.“ (S. 50).
+- *Zahlen:* Laut Tabelle des Vorberichts sinkt der Überschuss von 2.343,0 TEUR (2026) auf 2.336,0 TEUR (2027), also um 7,0 TEUR (S. 50); die Aussage ist rechnerisch stimmig [R]. Die Tabelle lässt sich aus den Sachkonten der Produkte ohne Personal, Abschreibungen, interne Leistungen und Bauunterhaltung nachrechnen [R]. Mit Personal, Abschreibungen und interner Leistungsverrechnung sinkt der Zuschussbedarf der Produkte von 1.185,2 TEUR auf 1.009,2 TEUR, also um 176,0 TEUR [R] (S. 354, 357).
+- *Bewertung:* **teilweise**. Für das Budget ohne Querbudgets zutreffend; mit allen Kosten entwickelt sich das Ergebnis gegenläufig.
+
+**Produkte mit relevanter Veränderung** (3 von 5; größte 3, alle im Atlas und in `out/produkte.csv`):
+
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Fahrerlaubnisse, Kfz-Angelegenheiten (12261)** | −684,9 | −484,5 | +200,4 | −634,5 | Plan weit vom Ist | S. 357 |
+| **Brandschutz (12621)** | −2.972,2 | −3.134,0 | −161,8 | −3.359,2 | relevant | S. 360 |
+| **Katastrophenschutz (12811)** | −852,7 | −946,8 | −94,1 | −1.103,8 | Plan weit vom Ist, schleichend | S. 366 |
+
+**Auffälligkeiten** [Muster] (3 Hinweise zu 2 Produkten/Konten, die wichtigsten 2; alle in `out/auffaelligkeiten.csv`):
+
+- *Plan weit vom Ist* bei Katastrophenschutz (12811): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 613 TEUR, geplant sind 2026 ein Zuschussbedarf von 853 TEUR und 2027 ein Zuschussbedarf von 947 TEUR (S. 366).
+- *Plan weit vom Ist* bei Fahrerlaubnisse, Kfz-Angelegenheiten (12261): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 799 TEUR, geplant sind 2026 ein Zuschussbedarf von 685 TEUR und 2027 ein Zuschussbedarf von 484 TEUR (S. 357).
 
 ### 2.4 Teilhaushalt 04 – Schulen und Sport
 
-Der Zuschussbedarf steigt von 42.899,0 (2026) auf **46.837,9 TEUR** (2027), −3.938,9 TEUR bzw. −9,2 % für den Haushalt; Ist 2025: −38.582,6, Finanzplanung 2030: −40.572,7 TEUR (S. 370).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 3,9 Mio. EUR auf 46,8 Mio. EUR (Vorjahr 42,9 Mio. EUR, +9 %; S. 370). Den Anstieg tragen vor allem Zentrale schulbezogene Leistungen (24321) (+4,1 Mio. EUR), GB Schule Merseburg/ Mücheln (22118) (+1,9 Mio. EUR) und Burg-Gymnasium Wettin (21714) (+1,0 Mio. EUR); bei Zentrale schulbezogene Leistungen vor allem mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (+2,4 Mio. EUR) (S. 421, 449, 461). Gegenläufig entwickelt sich Medienzentrum (24322) (−1,9 Mio. EUR), vor allem durch weniger Personalaufwand (−1,2 Mio. EUR) (S. 464). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 15,7 Mio. EUR [R]. Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 40,6 Mio. EUR (−13 %), vor allem durch GB Schule Merseburg/ Mücheln (22118) (−1,6 Mio. EUR, weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteige“, S. 449). Auffällig [Muster] bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 461).
 
-- **Planzeilen mit relevanter Veränderung:** Z. 12 Aufwendungen für Sach- und Dienstleistungen 17.077,0 → 19.435,9 (+13,8 %, Wirkung −2.358,9); Z. 10 Personalaufwendungen 8.839,7 → 7.347,6 (−16,9 %, Wirkung +1.492,1); Z. 14 sonstige ordentliche Aufwendungen 15.438,5 → 16.735,4 (+8,4 %, Wirkung −1.296,9) (S. 370).
-- **Finanzplanung:** −46.837,9 → −41.658,9 → −40.170,0 → −40.572,7 TEUR (2027–2030); Sprung 2027→2028 +5.179,0 TEUR.
-- **Umschichtung** [Muster, R]: Die Produkte bewegen sich brutto um 15.676,7 TEUR (Verbesserungen +5.868,9, Verschlechterungen −9.807,8), netto nur −3.938,9 TEUR.
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 04-1 Amt für Bildung und Ausbildungsförderung: **bestätigt** (S. 50)
+- 04-2 Amt für Bildung und Ausbildungsförderung - Bau: **bestätigt** (S. 55)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 04-1 Amt für Bildung und Ausbildungsförderung ¹ | 38 | −42.899,0 | **−46.837,9** | −3.938,9 | −40.572,7 | – |
-| 04-2 Amt für Bildung und Ausbildungsförderung - Bau ¹ | 34 | −26.878,4 | **−31.808,1** | −4.929,7 | −25.532,0 | – |
+| 04-1 Amt für Bildung und Ausbildungsförderung ¹ | 38 | −42.899,0 | **−46.837,9** | −3.938,9 | −40.572,7 | bestätigt |
+| 04-2 Amt für Bildung und Ausbildungsförderung - Bau ¹ | 34 | −26.878,4 | **−31.808,1** | −4.929,7 | −25.532,0 | bestätigt |
 
 ¹ Produkte sind mehreren Ämtern zugeordnet (z. B. Schulen: Bildung und Bildung – Bau); Amtssummen nicht addieren.
 
-**Produkte mit relevanter Veränderung 2026→2027** (24 von 38; größte 5):
+**Amt 04-1 Amt für Bildung und Ausbildungsförderung.** Der Zuschussbedarf des Amts steigt 2027 um 3,9 Mio. EUR auf 46,8 Mio. EUR (Vorjahr 42,9 Mio. EUR, +9 %; S. 375–492). Den Anstieg tragen vor allem Zentrale schulbezogene Leistungen (24321) (+4,1 Mio. EUR), GB Schule Merseburg/ Mücheln (22118) (+1,9 Mio. EUR) und Burg-Gymnasium Wettin (21714) (+1,0 Mio. EUR); bei Zentrale schulbezogene Leistungen vor allem mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (+2,4 Mio. EUR) (S. 421, 449, 461). Gegenläufig entwickelt sich Medienzentrum (24322) (−1,9 Mio. EUR), vor allem durch weniger Personalaufwand (−1,2 Mio. EUR) (S. 464). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 15,7 Mio. EUR [R]. Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 40,6 Mio. EUR (−13 %), vor allem durch GB Schule Merseburg/ Mücheln (22118) (−1,6 Mio. EUR, weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteige“, S. 449). Auffällig [Muster] bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 461).
 
-- 24321 Zentrale schulbezogene Leistungen: −3.530,7 → **−7.580,8** TEUR (−4.050,1, −114,7 %); 2030: −6.623,5 (S. 461) · [E] Pflicht im Ob, Umfang gestaltbar
-- 22118 GB Schule Merseburg/ Mücheln: −908,1 → **−2.850,1** TEUR (−1.942,0, −213,9 %); 2030: −1.249,5 (S. 449) · [E] Pflicht im Ob, Umfang gestaltbar
-- 24322 Medienzentrum: −2.073,4 → **−171,2** TEUR (+1.902,2, +91,7 %); 2030: −141,5 (S. 464) · [E] Pflicht im Ob, Umfang gestaltbar
-- 21714 Burg-Gymnasium Wettin: −1.019,9 → **−2.022,9** TEUR (−1.003,0, −98,3 %); 2030: −1.652,3 (S. 421) · [E] Pflicht im Ob, Umfang gestaltbar
-- 24111 Schülerbeförderung: −13.227,3 → **−14.180,9** TEUR (−953,6, −7,2 %); 2030: −14.227,0 (S. 455) · [E] Pflicht im Ob, Umfang gestaltbar
+**Amt 04-2 Amt für Bildung und Ausbildungsförderung - Bau.** Der Zuschussbedarf des Amts steigt 2027 um 4,9 Mio. EUR auf 31,8 Mio. EUR (Vorjahr 26,9 Mio. EUR, +18 %; S. 375–492). Den Anstieg tragen vor allem Zentrale schulbezogene Leistungen (24321) (+4,1 Mio. EUR), GB Schule Merseburg/ Mücheln (22118) (+1,9 Mio. EUR) und Burg-Gymnasium Wettin (21714) (+1,0 Mio. EUR); bei Zentrale schulbezogene Leistungen vor allem mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (+2,4 Mio. EUR) (S. 421, 449, 461). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 25,5 Mio. EUR (−20 %), vor allem durch GB Schule Merseburg/ Mücheln (22118) (−1,6 Mio. EUR, weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteige“, S. 449). Auffällig [Muster] bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 461).
 
-**Auffälligkeiten** [Muster] (25 Hinweise zu 20 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):
+**Produkte mit relevanter Veränderung** (24 von 38; größte 5, alle im Atlas und in `out/produkte.csv`):
 
-- *Plan weit vom Ist*: 24321 Zentrale schulbezogene Leistungen: Ist 2025 −2.644,8, Ansätze 2026/2027 −3.530,7/−7.580,8 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −4.936,0 TEUR) (S. 461); außerdem: Spitze im Planjahr
-- *schleichend*: 24111 Schülerbeförderung: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 10.627,5 auf 14.227,0 TEUR (+33,9 %) (S. 455); außerdem: Plan weit vom Ist
-- *Plan weit vom Ist*: 22118 GB Schule Merseburg/ Mücheln: Ist 2025 −756,0, Ansätze 2026/2027 −908,1/−2.850,1 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −2.094,1 TEUR) (S. 449); außerdem: Spitze im Planjahr
-- *Plan weit vom Ist*: 21612 Sekundarschule "Adolf Holst" - offene Ganztagsschule: Ist 2025 −732,8, Ansätze 2026/2027 −1.394,9/−1.690,8 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −958,0 TEUR) (S. 378); außerdem: Spitze im Planjahr
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Zentrale schulbezogene Leistungen (24321)** | −3.530,7 | −7.580,8 | −4.050,1 | −6.623,5 | Plan weit vom Ist, Spitze im Planjahr | S. 461 |
+| **GB Schule Merseburg/ Mücheln (22118)** | −908,1 | −2.850,1 | −1.942,0 | −1.249,5 | Plan weit vom Ist, Spitze im Planjahr | S. 449 |
+| **Medienzentrum (24322)** | −2.073,4 | −171,2 | +1.902,2 | −141,5 | relevant | S. 464 |
+| **Burg-Gymnasium Wettin (21714)** | −1.019,9 | −2.022,9 | −1.003,0 | −1.652,3 | relevant | S. 421 |
+| **Schülerbeförderung (24111)** | −13.227,3 | −14.180,9 | −953,6 | −14.227,0 | Plan weit vom Ist, schleichend | S. 455 |
+
+**Auffälligkeiten** [Muster] (25 Hinweise zu 20 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+
+- *Plan weit vom Ist* bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 461).
+- *Plan weit vom Ist* bei Schülerbeförderung (24111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 10,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,2 Mio. EUR und 2027 ein Zuschussbedarf von 14,2 Mio. EUR (S. 455).
+- *Plan weit vom Ist* bei GB Schule Merseburg/ Mücheln (22118): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 756 TEUR, geplant sind 2026 ein Zuschussbedarf von 908 TEUR und 2027 ein Zuschussbedarf von 2,9 Mio. EUR (S. 449).
+- *Plan weit vom Ist* bei Sekundarschule "Adolf Holst" - offene Ganztagsschule (21612): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 733 TEUR, geplant sind 2026 ein Zuschussbedarf von 1,4 Mio. EUR und 2027 ein Zuschussbedarf von 1,7 Mio. EUR (S. 378).
 
 Vertiefung: Einstufung Schulträgerschaft: [`analysen/aufgabenart/BERICHT.md`](../aufgabenart/BERICHT.md) (T5)
 
 ### 2.5 Teilhaushalt 05 – Kultur
 
-Der Zuschussbedarf steigt von 8.045,6 (2026) auf **8.332,8 TEUR** (2027), −287,2 TEUR bzw. −3,6 % für den Haushalt; Ist 2025: −7.497,4, Finanzplanung 2030: −9.958,7 TEUR (S. 495).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 287 TEUR auf 8,3 Mio. EUR (Vorjahr 8,0 Mio. EUR, +4 %; S. 495). Den Anstieg tragen vor allem Kreismusikschule "J. J. Quantz" Merseburg (26311) (+318 TEUR), Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312) (+191 TEUR) und Kreismusikschule "Carl Loewe" Halle (26313) (+110 TEUR), jeweils vor allem durch mehr Personalaufwand (S. 511, 515, 518). Gegenläufig entwickelt sich Burg Querfurt (25212) (−288 TEUR), vor allem durch weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (−160 TEUR) (S. 504). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 1,2 Mio. EUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 10,0 Mio. EUR (+20 %), vor allem durch Burg Querfurt (25212) (+1,2 Mio. EUR, mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteige“, S. 504). Auffällig [Muster]: Bei drei Produkten lag der Personalansatz 2026 deutlich unter dem Ist 2025 und steigt 2027 wieder (26311, 26312, 26313; S. 510, 513, 517). Der Anstieg 2027 ist deshalb zum Teil eine Rückkehr auf das Niveau des Ist [R].
 
-- **Planzeilen mit relevanter Veränderung:** Z. 10 Personalaufwendungen 5.110,1 → 6.007,8 (+17,6 %, Wirkung −897,7); Z. 12 Aufwendungen für Sach- und Dienstleistungen 2.147,9 → 1.848,3 (−13,9 %, Wirkung +299,6); Z. 13 Transferaufwendungen 1.123,5 → 1.004,2 (−10,6 %, Wirkung +119,3) (S. 495).
-- **Finanzplanung:** −8.332,8 → −8.554,2 → −8.506,5 → −9.958,7 TEUR (2027–2030).
-- **Umschichtung** [Muster, R]: Die Produkte bewegen sich brutto um 1.203,8 TEUR (Verbesserungen +458,3, Verschlechterungen −745,5), netto nur −287,2 TEUR.
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 05-1 Stabsstelle Wirtschaftsförderung und Tourismus: **teilweise** (S. 55)
+- 05-2 Amt für Kultur und Sport: **teilweise** (S. 57)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 05-1 Stabsstelle Wirtschaftsförderung und Tourismus | 3 | −1.393,7 | **−1.447,0** | −53,3 | −1.426,0 | „Der Zuschuss im Budget 05-1 verringert sich zum Vorjahr um 82,2 TEUR“ (S. 55) |
-| 05-2 Amt für Kultur und Sport | 8 | −6.651,9 | **−6.885,8** | −233,9 | −8.532,7 | „Der Zuschuss im Budget 05-2 verringert sich zum Vorjahr um 223,3 TEUR“ (S. 57) |
+| 05-1 Stabsstelle Wirtschaftsförderung und Tourismus | 3 | −1.393,7 | **−1.447,0** | −53,3 | −1.426,0 | teilweise |
+| 05-2 Amt für Kultur und Sport | 8 | −6.651,9 | **−6.885,8** | −233,9 | −8.532,7 | teilweise |
 
-**Produkte mit relevanter Veränderung 2026→2027** (7 von 11; größte 5):
+**Amt 05-1 Stabsstelle Wirtschaftsförderung und Tourismus.** Der Zuschussbedarf des Amts steigt 2027 leicht um 53 TEUR auf 1,4 Mio. EUR (Vorjahr 1,4 Mio. EUR, +4 %, unter der Relevanzschwelle; S. 525, 528, 531). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 1,4 Mio. EUR). Auffällig [Muster] bei Tourismus (57511): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 245 TEUR, geplant sind 2026 ein Zuschussbedarf von 655 TEUR und 2027 ein Zuschussbedarf von 592 TEUR (S. 531).
 
-- 26311 Kreismusikschule "J. J. Quantz" Merseburg: −837,6 → **−1.155,8** TEUR (−318,2, −38,0 %); 2030: −1.261,0 (S. 511) · [E] freiwillig
-- 25212 Burg Querfurt: −2.011,4 → **−1.723,1** TEUR (+288,3, +14,3 %); 2030: −2.905,6 (S. 504) · [E] freiwillig
-- 26312 Kreismusikschule "J. J. Quantz" Außenstelle Querfurt: −591,0 → **−782,1** TEUR (−191,1, −32,3 %); 2030: −851,4 (S. 515) · [E] freiwillig
-- 26313 Kreismusikschule "Carl Loewe" Halle: −661,2 → **−771,3** TEUR (−110,1, −16,7 %); 2030: −836,4 (S. 518) · [E] freiwillig
-- 25211 Kulturhistorisches Museum Schloss Merseburg: −1.083,1 → **−1.001,1** TEUR (+82,0, +7,6 %); 2030: −1.084,4 (S. 500) · [E] freiwillig
+**Amt 05-2 Amt für Kultur und Sport.** Der Zuschussbedarf des Amts steigt 2027 leicht um 234 TEUR auf 6,9 Mio. EUR (Vorjahr 6,7 Mio. EUR, +4 %, unter der Relevanzschwelle; S. 500–523). Dahinter verschieben sich Beträge zwischen Produkten [R]: Kreismusikschule "J. J. Quantz" Merseburg (26311) (+318 TEUR) und Burg Querfurt (25212) (−288 TEUR) (S. 504, 511). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 8,5 Mio. EUR (+24 %), vor allem durch Burg Querfurt (25212) (+1,2 Mio. EUR, mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteige“, S. 504). Auffällig [Muster]: Bei drei Produkten lag der Personalansatz 2026 deutlich unter dem Ist 2025 und steigt 2027 wieder (26311, 26312, 26313; S. 510, 513, 517). Der Anstieg 2027 ist deshalb zum Teil eine Rückkehr auf das Niveau des Ist [R].
 
-**Auffälligkeiten** [Muster] (1 Hinweise zu 1 Produkten/Konten, größte 1; alle in `out/auffaelligkeiten.csv`):
+*Faktencheck Amt 05-1:*
 
-- *Plan weit vom Ist*: 57511 Tourismus: Ist 2025 −244,7, Ansätze 2026/2027 −654,6/−591,6 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −346,9 TEUR) (S. 531)
+- *Aussage der Verwaltung:* „Der Zuschuss im Budget 05-1 verringert sich zum Vorjahr um 82,2 TEUR.“ (S. 55).
+- *Zahlen:* Laut Tabelle des Vorberichts sinkt der Zuschuss von 592,4 TEUR (2026) auf 510,2 TEUR (2027), also um 82,2 TEUR (S. 55); die Aussage ist rechnerisch stimmig [R]. Die Tabelle lässt sich aus den Sachkonten der Produkte ohne Personal, Abschreibungen, interne Leistungen und Bauunterhaltung nachrechnen [R]. Mit Personal, Abschreibungen und interner Leistungsverrechnung steigt der Zuschussbedarf der Produkte von 1.393,7 TEUR auf 1.447,0 TEUR, also um 53,3 TEUR [R]; allein der Personalaufwand steigt um 125,4 TEUR (S. 525, 528, 531).
+- *Bewertung:* **teilweise**. Für das Budget ohne Querbudgets zutreffend; mit allen Kosten entwickelt sich das Ergebnis leicht gegenläufig (unter der Relevanzschwelle nach E-011).
+
+*Faktencheck Amt 05-2:*
+
+- *Aussage der Verwaltung:* „Der Zuschuss im Budget 05-2 verringert sich zum Vorjahr um 223,3 TEUR.“ (S. 57).
+- *Zahlen:* Laut Tabelle des Vorberichts sinkt der Zuschuss von 957,1 TEUR (2026) auf 733,8 TEUR (2027), also um 223,3 TEUR (S. 57); die Aussage ist rechnerisch stimmig [R]. Aus den Sachkonten der Produkte ohne Personal, Abschreibungen, interne Leistungen und Bauunterhaltung lässt sich die Tabelle nur bis auf 9,6 TEUR nachrechnen; die Differenz ist nicht aufgeklärt (etwa weitere Querbudgets wie IT oder Qualifizierung) [R]. Mit Personal, Abschreibungen und interner Leistungsverrechnung steigt der Zuschussbedarf der Produkte von 6.651,9 TEUR auf 6.885,8 TEUR, also um 233,9 TEUR [R]; allein der Personalaufwand steigt um 772,3 TEUR (S. 500–523).
+- *Bewertung:* **teilweise**. Für das Budget ohne Querbudgets zutreffend; mit allen Kosten entwickelt sich das Ergebnis leicht gegenläufig (unter der Relevanzschwelle nach E-011).
+
+**Produkte mit relevanter Veränderung** (7 von 11; größte 5, alle im Atlas und in `out/produkte.csv`):
+
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Kreismusikschule "J. J. Quantz" Merseburg (26311)** | −837,6 | −1.155,8 | −318,2 | −1.261,0 | Delle im Vorjahresansatz | S. 511 |
+| **Burg Querfurt (25212)** | −2.011,4 | −1.723,1 | +288,3 | −2.905,6 | relevant | S. 504 |
+| **Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312)** | −591,0 | −782,1 | −191,1 | −851,4 | Delle im Vorjahresansatz | S. 515 |
+| **Kreismusikschule "Carl Loewe" Halle (26313)** | −661,2 | −771,3 | −110,1 | −836,4 | Delle im Vorjahresansatz | S. 518 |
+| **Kulturhistorisches Museum Schloss Merseburg (25211)** | −1.083,1 | −1.001,1 | +82,0 | −1.084,4 | relevant | S. 500 |
+
+**Auffälligkeiten** [Muster] (4 Hinweise zu 4 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+
+- *Delle im Vorjahresansatz* bei Kreismusikschule "J. J. Quantz" Merseburg (26311): Der Personalansatz 2026 (1,2 Mio. EUR) lag deutlich unter dem Ist 2025 (1,4 Mio. EUR); 2027 steigt er wieder auf 1,6 Mio. EUR (S. 510).
+- *Delle im Vorjahresansatz* bei Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312): Der Personalansatz 2026 (758 TEUR) lag deutlich unter dem Ist 2025 (975 TEUR); 2027 steigt er wieder auf 1,0 Mio. EUR (S. 513).
+- *Delle im Vorjahresansatz* bei Kreismusikschule "Carl Loewe" Halle (26313): Der Personalansatz 2026 (789 TEUR) lag deutlich unter dem Ist 2025 (967 TEUR); 2027 steigt er wieder auf 943 TEUR (S. 517).
+- *Plan weit vom Ist* bei Tourismus (57511): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 245 TEUR, geplant sind 2026 ein Zuschussbedarf von 655 TEUR und 2027 ein Zuschussbedarf von 592 TEUR (S. 531).
 
 Vertiefung: Freiwillige Leistungen: [`analysen/aufgabenart/BERICHT.md`](../aufgabenart/BERICHT.md) (T5)
 
 ### 2.6 Teilhaushalt 06 – Soziales
 
-Der Zuschussbedarf sinkt von 47.974,8 (2026) auf **47.633,8 TEUR** (2027), +341,0 TEUR bzw. +0,7 % für den Haushalt; Ist 2025: −41.626,6, Finanzplanung 2030: −49.855,5 TEUR (S. 536).
+Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 341 TEUR auf 47,6 Mio. EUR (Vorjahr 48,0 Mio. EUR, −1 %; S. 536). Den Rückgang tragen vor allem Leistungen in besonderen Fällen nach § 2 AsylbLG (31311) (−1,7 Mio. EUR), Grundleistungen nach § 3 AsylbLG (31321) (−1,5 Mio. EUR) und Hilfe zur Gesundheit (5. Kap. SGB XII) (31141) (−607 TEUR); bei Leistungen in besonderen Fällen nach § 2 AsylbLG vor allem höhere Erträge aus „Kostenerstattung vom Land“ (+1,9 Mio. EUR) (S. 552, 577, 581). Gegenläufig entwickelt sich Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331) (+2,7 Mio. EUR), vor allem durch mehr Aufwand für „Soziale Leistungen an natürl Personen außerhalb v. Einrichtungen - Kra“ (+1,1 Mio. EUR) (S. 586). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 8,5 Mio. EUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 49,9 Mio. EUR (+5 %), vor allem durch ÖPNV (54711) (+1,1 Mio. EUR, geringere Erträge aus „Zuweisungen vom Land - Investitionen im ÖPNV“, S. 619). Auffällig [Muster] bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR (S. 619).
 
-- **Planzeilen mit relevanter Veränderung:** Z. 2 Zuwendungen und allgemeine Umlagen 110.482,5 → 112.770,4 (+2,1 %, Wirkung +2.287,9); Z. 13 Transferaufwendungen 76.685,4 → 78.649,2 (+2,6 %, Wirkung −1.963,8); Z. 14 sonstige ordentliche Aufwendungen 117.655,1 → 118.526,0 (+0,7 %, Wirkung −870,9) (S. 536).
-- **Finanzplanung:** −47.633,8 → −48.687,1 → −49.442,3 → −49.855,5 TEUR (2027–2030); Sprung 2027→2028 −1.053,3 TEUR.
-- **Umschichtung** [Muster, R]: Die Produkte bewegen sich brutto um 8.459,2 TEUR (Verbesserungen +4.400,1, Verschlechterungen −4.059,1), netto nur +341,0 TEUR.
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 06-1 Sozialamt: **bestätigt** (S. 58)
+- 06-2 Ausländeramt: **bestätigt** (S. 63)
+- 06-3 Stabsstelle Soziale Steuerung, ÖPNV: **bestätigt** (S. 65)
+- 06-4 SGB II: **bestätigt** (S. 71)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 06-1 Sozialamt | 12 | −13.695,8 | **−12.877,8** | +818,0 | −13.565,6 | „Der Zuschuss im Budget 06-1 verringert sich zum Vorjahr um 692,7 TEUR“ (S. 58) |
-| 06-2 Ausländeramt | 11 | −3.581,6 | **−3.205,6** | +376,0 | −3.644,3 | „Der Zuschuss im Budget 06-2 verringert sich um 328,6 TEUR“ (S. 63) |
-| 06-3 Stabsstelle Soziale Steuerung, ÖPNV | 2 | −14.524,9 | **−15.359,2** | −834,3 | −16.268,9 | „Der Zuschuss im Budget 06-3 erhöht sich zum Vorjahr um 801,5 TEUR“ (S. 65) |
-| 06-4 SGB II | 6 | −16.172,5 | **−16.191,2** | −18,7 | −16.376,7 | „Der Zuschuss im Budget 06-4 erhöht sich zum Vorjahr um 230,2 TEUR“ (S. 71) |
+| 06-1 Sozialamt | 12 | −13.695,8 | **−12.877,8** | +818,0 | −13.565,6 | bestätigt |
+| 06-2 Ausländeramt | 11 | −3.581,6 | **−3.205,6** | +376,0 | −3.644,3 | bestätigt |
+| 06-3 Stabsstelle Soziale Steuerung, ÖPNV | 2 | −14.524,9 | **−15.359,2** | −834,3 | −16.268,9 | bestätigt |
+| 06-4 SGB II | 6 | −16.172,5 | **−16.191,2** | −18,7 | −16.376,7 | bestätigt |
 
-**Produkte mit relevanter Veränderung 2026→2027** (11 von 29; größte 5):
+**Amt 06-1 Sozialamt.** Der Zuschussbedarf des Amts sinkt 2027 um 818 TEUR auf 12,9 Mio. EUR (Vorjahr 13,7 Mio. EUR, −6 %; S. 546–613). Den Rückgang tragen vor allem Hilfe zur Gesundheit (5. Kap. SGB XII) (31141) (−607 TEUR); bei Hilfe zur Gesundheit (5. Kap. SGB XII) vor allem weniger Aufwand für „Erstattungen an sonstigen öffentlichen Bereich“ (−600 TEUR) (S. 552). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 13,6 Mio. EUR (+5 %), vor allem durch Hilfe zum Lebensunterhalt (3. Kap. SGB XII) (31111) (+236 TEUR, mehr Aufwand für „Soziale Leistungen an natürliche Personen außerhalb von Einrichtungen“, S. 546). Auffällig [Muster] bei Hilfe zum Lebensunterhalt (3. Kap. SGB XII) (31111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,1 Mio. EUR und 2027 ein Zuschussbedarf von 3,1 Mio. EUR (S. 546).
 
-- 31331 Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4: −167,8 → **−2.863,0** TEUR (−2.695,2, −1.606,2 %); 2030: −2.875,4 (S. 586) · [E] Pflicht, kein Spielraum
-- 31311 Leistungen in besonderen Fällen nach § 2 AsylbLG: −258,4 → **1.460,3** TEUR (+1.718,7, +665,1 %); 2030: 1.443,3 (S. 577) · [E] Pflicht, kein Spielraum
-- 31321 Grundleistungen nach § 3 AsylbLG: −683,4 → **829,3** TEUR (+1.512,7, +221,3 %); 2030: 802,1 (S. 581) · [E] Pflicht, kein Spielraum
-- 54711 ÖPNV: −13.926,8 → **−14.757,4** TEUR (−830,6, −6,0 %); 2030: −15.835,9 (S. 619) · [E] Pflicht im Ob, Umfang gestaltbar
-- 31141 Hilfe zur Gesundheit (5. Kap. SGB XII): −2.473,0 → **−1.865,9** TEUR (+607,1, +24,5 %); 2030: −1.869,2 (S. 552) · [E] Pflicht, kein Spielraum
+**Amt 06-2 Ausländeramt.** Der Zuschussbedarf des Amts sinkt 2027 um 376 TEUR auf 3,2 Mio. EUR (Vorjahr 3,6 Mio. EUR, −10 %; S. 540–593). Den Rückgang tragen vor allem Leistungen in besonderen Fällen nach § 2 AsylbLG (31311) (−1,7 Mio. EUR), Grundleistungen nach § 3 AsylbLG (31321) (−1,5 Mio. EUR) und Aufenthalt von Ausländern (12281) (−77 TEUR); bei Leistungen in besonderen Fällen nach § 2 AsylbLG vor allem höhere Erträge aus „Kostenerstattung vom Land“ (+1,9 Mio. EUR) (S. 543, 577, 581). Gegenläufig entwickelt sich Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331) (+2,7 Mio. EUR), vor allem durch mehr Aufwand für „Soziale Leistungen an natürl Personen außerhalb v. Einrichtungen - Kra“ (+1,1 Mio. EUR) (S. 586). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 6,3 Mio. EUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 3,6 Mio. EUR (+14 %), vor allem durch Aufenthalt von Ausländern (12281) (+335 TEUR, geringere Erträge aus „Kostenerstattung vom Land - Personal“, S. 543). Auffällig [Muster] bei Leistungen in besonderen Fällen nach § 2 AsylbLG (31311): Das Ergebnis wechselt von einem Zuschussbedarf von 258 TEUR (2026) zu einem Überschuss von 1,5 Mio. EUR (2027) (S. 577).
 
-**Auffälligkeiten** [Muster] (11 Hinweise zu 9 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):
+**Amt 06-3 Stabsstelle Soziale Steuerung, ÖPNV.** Der Zuschussbedarf des Amts steigt 2027 um 834 TEUR auf 15,4 Mio. EUR (Vorjahr 14,5 Mio. EUR, +6 %; S. 616, 619). Den Anstieg tragen vor allem ÖPNV (54711) (+831 TEUR); bei ÖPNV vor allem mehr Aufwand für „Zuschüsse für laufende Zwecke an sonstige öffentliche Sonderrechnungen“ (+1,5 Mio. EUR) (S. 619). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 16,3 Mio. EUR (+6 %), vor allem durch ÖPNV (54711) (+1,1 Mio. EUR, geringere Erträge aus „Zuweisungen vom Land - Investitionen im ÖPNV“, S. 619). Auffällig [Muster] bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR (S. 619).
 
-- *schleichend*: 54711 ÖPNV: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 12.309,0 auf 15.835,9 TEUR (+28,7 %) (S. 619); außerdem: Plan weit vom Ist
-- *Vorzeichenwechsel*: 31311 Leistungen in besonderen Fällen nach § 2 AsylbLG: Ergebnis wechselt von −258,4 (2026) zu 1.460,3 TEUR (2027) (S. 577)
-- *Vorzeichenwechsel*: 31321 Grundleistungen nach § 3 AsylbLG: Ergebnis wechselt von −683,4 (2026) zu 829,3 TEUR (2027) (S. 581)
-- *weggefallen*: 31331.448100 Kostenerstattung vom Land (Ertrag): 1.042,0 TEUR in 2026, 2027 kein Ansatz (S. 585)
+**Amt 06-4 SGB II.** Der Zuschussbedarf des Amts bleibt 2027 mit 16,2 Mio. EUR nahezu unverändert (Vorjahr 16,2 Mio. EUR; S. 563–573). Dahinter verschieben sich Beträge zwischen Produkten [R]: Einmalige Leistungen (31231) (−130 TEUR) und Leistungen für Unterkunft und Heizung (31211) (+88 TEUR) (S. 563, 567). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 16,4 Mio. EUR). Auffällig [Muster] bei Leistungen für Unterkunft und Heizung (31211): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 14,0 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 15,0 Mio. EUR und 2027 ein Zuschussbedarf von 15,1 Mio. EUR (S. 563).
+
+**Produkte mit relevanter Veränderung** (11 von 29; größte 5, alle im Atlas und in `out/produkte.csv`):
+
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331)** | −167,8 | −2.863,0 | −2.695,2 | −2.875,4 | relevant | S. 586 |
+| **Leistungen in besonderen Fällen nach § 2 AsylbLG (31311)** | −258,4 | 1.460,3 | +1.718,7 | 1.443,3 | Vorzeichenwechsel | S. 577 |
+| **Grundleistungen nach § 3 AsylbLG (31321)** | −683,4 | 829,3 | +1.512,7 | 802,1 | Vorzeichenwechsel | S. 581 |
+| **ÖPNV (54711)** | −13.926,8 | −14.757,4 | −830,6 | −15.835,9 | Plan weit vom Ist, schleichend | S. 619 |
+| **Hilfe zur Gesundheit (5. Kap. SGB XII) (31141)** | −2.473,0 | −1.865,9 | +607,1 | −1.869,2 | Plan weit vom Ist | S. 552 |
+
+**Auffälligkeiten** [Muster] (11 Hinweise zu 9 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+
+- *Plan weit vom Ist* bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR (S. 619).
+- *Plan weit vom Ist* bei Leistungen für Unterkunft und Heizung (31211): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 14,0 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 15,0 Mio. EUR und 2027 ein Zuschussbedarf von 15,1 Mio. EUR (S. 563).
+- *Plan weit vom Ist* bei Hilfe zum Lebensunterhalt (3. Kap. SGB XII) (31111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,1 Mio. EUR und 2027 ein Zuschussbedarf von 3,1 Mio. EUR (S. 546).
+- *Plan weit vom Ist* bei Eingliederungshilfe nach SGB IX (31411): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,8 Mio. EUR und 2027 ein Zuschussbedarf von 2,9 Mio. EUR (S. 596).
 
 Vertiefung: Freiwillige Leistungen/Zuschüsse: [`analysen/aufgabenart/BERICHT.md`](../aufgabenart/BERICHT.md) (T5)
 
 ### 2.7 Teilhaushalt 07 – Jugend
 
-Der Zuschussbedarf steigt von 69.865,1 (2026) auf **73.991,5 TEUR** (2027), −4.126,4 TEUR bzw. −5,9 % für den Haushalt; Ist 2025: −62.156,5, Finanzplanung 2030: −84.997,6 TEUR (S. 623).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 4,1 Mio. EUR auf 74,0 Mio. EUR (Vorjahr 69,9 Mio. EUR, +6 %; S. 623). Den Anstieg tragen vor allem Hilfen zur Erziehung (36331) (+2,5 Mio. EUR) und Eingliederungshilfe für seelisch behinderte Kinder und (36343) (+1,0 Mio. EUR); bei Hilfen zur Erziehung vor allem mehr Aufwand für „Soziale Leistungen an natürliche Personen in Einrichtungen“ (+2,0 Mio. EUR) (S. 648, 660). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 85,0 Mio. EUR (+15 %), vor allem durch Hilfen zur Erziehung (36331) (+8,7 Mio. EUR, mehr Aufwand für „Soziale Leistungen an natürliche Personen in Einrichtungen“, S. 648). Auffällig [Muster] bei Hilfen zur Erziehung (36331): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 27,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 32,1 Mio. EUR und 2027 ein Zuschussbedarf von 34,6 Mio. EUR (S. 648).
 
-- **Planzeilen mit relevanter Veränderung:** Z. 13 Transferaufwendungen 119.190,3 → 121.308,1 (+1,8 %, Wirkung −2.117,8); Z. 2 Zuwendungen und allgemeine Umlagen 47.697,1 → 45.965,3 (−3,6 %, Wirkung −1.731,8); Z. 10 Personalaufwendungen 10.876,7 → 11.193,6 (+2,9 %, Wirkung −316,9) (S. 623).
-- **Finanzplanung:** −73.991,5 → −76.996,3 → −80.769,8 → −84.997,6 TEUR (2027–2030); Sprung 2027→2028 −3.004,8 TEUR.
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 07 Jugendamt: **bestätigt** (S. 74)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 07 Jugendamt | 16 | −69.803,6 | **−73.929,0** | −4.125,4 | −84.931,0 | „Der Zuschuss im Budget 07 erhöht sich zum Vorjahr um 3.893,0 TEUR“ (S. 74) |
+| 07 Jugendamt | 16 | −69.803,6 | **−73.929,0** | −4.125,4 | −84.931,0 | bestätigt |
 
-**Produkte mit relevanter Veränderung 2026→2027** (7 von 17; größte 5):
+**Produkte mit relevanter Veränderung** (7 von 17; größte 5, alle im Atlas und in `out/produkte.csv`):
 
-- 36331 Hilfen zur Erziehung: −32.119,3 → **−34.646,1** TEUR (−2.526,8, −7,9 %); 2030: −43.383,6 (S. 648) · [E] Pflicht, kein Spielraum
-- 36343 Eingliederungshilfe für seelisch behinderte Kinder und: −7.489,8 → **−8.487,1** TEUR (−997,3, −13,3 %); 2030: −8.544,4 (S. 660) · [E] Pflicht, kein Spielraum
-- 36111 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: −17.505,2 → **−17.836,5** TEUR (−331,3, −1,9 %); 2030: −19.448,3 (S. 631) · [E] Pflicht, kein Spielraum
-- 36341 Hilfen für junge Volljährige, Inobhutnahme: −2.133,8 → **−2.303,2** TEUR (−169,4, −7,9 %); 2030: −2.418,7 (S. 654) · [E] Pflicht, kein Spielraum
-- 36342 Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,: −1.073,9 → **−1.238,9** TEUR (−165,0, −15,4 %); 2030: −1.260,2 (S. 657) · [E] Pflicht, kein Spielraum
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
 
-**Auffälligkeiten** [Muster] (15 Hinweise zu 9 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Hilfen zur Erziehung (36331)** | −32.119,3 | −34.646,1 | −2.526,8 | −43.383,6 | Plan weit vom Ist, schleichend | S. 648 |
+| **Eingliederungshilfe für seelisch behinderte Kinder und (36343)** | −7.489,8 | −8.487,1 | −997,3 | −8.544,4 | Plan weit vom Ist, schleichend | S. 660 |
+| **Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ (36111)** | −17.505,2 | −17.836,5 | −331,3 | −19.448,3 | Plan weit vom Ist, schleichend | S. 631 |
+| **Hilfen für junge Volljährige, Inobhutnahme (36341)** | −2.133,8 | −2.303,2 | −169,4 | −2.418,7 | Plan weit vom Ist, schleichend | S. 654 |
+| **Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen, (36342)** | −1.073,9 | −1.238,9 | −165,0 | −1.260,2 | Plan weit vom Ist, schleichend | S. 657 |
 
-- *schleichend*: 36331 Hilfen zur Erziehung: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 27.415,7 auf 43.383,6 TEUR (+58,2 %) (S. 648); außerdem: Plan weit vom Ist
-- *schleichend*: 36111 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 16.434,1 auf 19.448,3 TEUR (+18,3 %) (S. 631); außerdem: Plan weit vom Ist
-- *schleichend*: 36343 Eingliederungshilfe für seelisch behinderte Kinder und: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 6.491,8 auf 8.544,4 TEUR (+31,6 %) (S. 660); außerdem: Plan weit vom Ist
-- *schleichend*: 36341 Hilfen für junge Volljährige, Inobhutnahme: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 1.677,9 auf 2.418,7 TEUR (+44,2 %) (S. 654); außerdem: Plan weit vom Ist
+**Auffälligkeiten** [Muster] (15 Hinweise zu 9 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+
+- *Plan weit vom Ist* bei Hilfen zur Erziehung (36331): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 27,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 32,1 Mio. EUR und 2027 ein Zuschussbedarf von 34,6 Mio. EUR (S. 648).
+- *Plan weit vom Ist* bei Eingliederungshilfe für seelisch behinderte Kinder und (36343): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 6,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,5 Mio. EUR und 2027 ein Zuschussbedarf von 8,5 Mio. EUR (S. 660).
+- *Plan weit vom Ist* bei Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ (36111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 16,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 17,5 Mio. EUR und 2027 ein Zuschussbedarf von 17,8 Mio. EUR (S. 631).
+- *Plan weit vom Ist* bei Hilfen für junge Volljährige, Inobhutnahme (36341): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,7 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,1 Mio. EUR und 2027 ein Zuschussbedarf von 2,3 Mio. EUR (S. 654).
 
 Vertiefung: Jugendhilfe im Detail: [`analysen/jugendhilfe/BERICHT.md`](../jugendhilfe/BERICHT.md) (T3)
 
 ### 2.8 Teilhaushalt 08 – Gesundheit, Veterinär- und Lebensmittelüberwachung
 
-Der Zuschussbedarf steigt von 6.772,5 (2026) auf **7.171,4 TEUR** (2027), −398,9 TEUR bzw. −5,9 % für den Haushalt; Ist 2025: −6.233,9, Finanzplanung 2030: −7.655,8 TEUR (S. 678).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 399 TEUR auf 7,2 Mio. EUR (Vorjahr 6,8 Mio. EUR, +6 %; S. 678). Den Anstieg tragen vor allem Gesundheitsschutz (41441) (+338 TEUR) und Lebensmittelüberwachung (12231) (+123 TEUR); bei Gesundheitsschutz vor allem geringere Erträge aus „Zuweisungen vom Land - Personal“ (−272 TEUR) (S. 682, 703). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 7,7 Mio. EUR (+7 %), vor allem durch Gesundheitshilfe (41431) (+154 TEUR, mehr Personalaufwand, S. 699). Auffällig [Muster] bei Gesundheitshilfe (41431): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,3 Mio. EUR und 2027 ein Zuschussbedarf von 2,2 Mio. EUR (S. 699).
 
-- **Planzeilen mit relevanter Veränderung:** Z. 2 Zuwendungen und allgemeine Umlagen 1.404,2 → 403,4 (−71,3 %, Wirkung −1.000,8); Z. 10 Personalaufwendungen 7.108,5 → 6.700,3 (−5,7 %, Wirkung +408,2); Z. 12 Aufwendungen für Sach- und Dienstleistungen 470,9 → 308,0 (−34,6 %, Wirkung +162,9) (S. 678).
-- **Finanzplanung:** −7.171,4 → −7.323,4 → −7.507,5 → −7.655,8 TEUR (2027–2030).
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 08-1 Veterinär-u.Lebensmittelüberwachungsamt: **teilweise** (S. 86)
+- 08-2 Gesundheitsamt: **bestätigt** (S. 86)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 08-1 Veterinär-u.Lebensmittelüberwachungsamt | 3 | −2.552,2 | **−2.692,3** | −140,1 | −2.865,9 | „Der Zuschuss im Budget 08-1 verringert sich gegenüber dem Vorjahr um 33,3 TEUR“ (S. 86) |
-| 08-2 Gesundheitsamt | 3 | −4.220,3 | **−4.479,1** | −258,8 | −4.789,9 | „Der Zuschuss im Budget 08-2 erhöht sich zum Vorjahr um 61,2 TEUR“ (S. 86) |
+| 08-1 Veterinär-u.Lebensmittelüberwachungsamt | 3 | −2.552,2 | **−2.692,3** | −140,1 | −2.865,9 | teilweise |
+| 08-2 Gesundheitsamt | 3 | −4.220,3 | **−4.479,1** | −258,8 | −4.789,9 | bestätigt |
 
-**Produkte mit relevanter Veränderung 2026→2027** (2 von 7; größte 2):
+**Amt 08-1 Veterinär-u.Lebensmittelüberwachungsamt.** Der Zuschussbedarf des Amts steigt 2027 um 140 TEUR auf 2,7 Mio. EUR (Vorjahr 2,6 Mio. EUR, +5 %; S. 682, 685, 688). Den Anstieg tragen vor allem Lebensmittelüberwachung (12231) (+123 TEUR) und Tierseuchenbekämpfung und Tierschutz (12241) (+42 TEUR); bei Lebensmittelüberwachung vor allem mehr Personalaufwand (+128 TEUR) (S. 682, 688). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 2,9 Mio. EUR (+6 %), vor allem durch Lebensmittelüberwachung (12231) (+96 TEUR, mehr Personalaufwand, S. 682).
 
-- 41441 Gesundheitsschutz: −834,3 → **−1.172,2** TEUR (−337,9, −40,5 %); 2030: −1.253,7 (S. 703) · [E] Pflicht, kein Spielraum
-- 12231 Lebensmittelüberwachung: −1.287,1 → **−1.409,7** TEUR (−122,6, −9,5 %); 2030: −1.506,0 (S. 682) · [E] Pflicht, kein Spielraum
+**Amt 08-2 Gesundheitsamt.** Der Zuschussbedarf des Amts steigt 2027 um 259 TEUR auf 4,5 Mio. EUR (Vorjahr 4,2 Mio. EUR, +6 %; S. 693, 699, 703). Den Anstieg tragen vor allem Gesundheitsschutz (41441) (+338 TEUR); bei Gesundheitsschutz vor allem geringere Erträge aus „Zuweisungen vom Land - Personal“ (−272 TEUR) (S. 703). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,8 Mio. EUR (+7 %), vor allem durch Gesundheitshilfe (41431) (+154 TEUR, mehr Personalaufwand, S. 699). Auffällig [Muster] bei Gesundheitshilfe (41431): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,3 Mio. EUR und 2027 ein Zuschussbedarf von 2,2 Mio. EUR (S. 699).
 
-**Auffälligkeiten** [Muster] (2 Hinweise zu 2 Produkten/Konten, größte 2; alle in `out/auffaelligkeiten.csv`):
+*Faktencheck Amt 08-1:*
 
-- *Plan weit vom Ist*: 41431 Gesundheitshilfe: Ist 2025 −1.908,2, Ansätze 2026/2027 −2.304,9/−2.241,2 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −333,0 TEUR) (S. 699)
-- *weggefallen*: 41441.414105 Zuweisungen vom Land - Personal (Ertrag): 272,0 TEUR in 2026, 2027 kein Ansatz (S. 702)
+- *Aussage der Verwaltung:* „Der Zuschuss im Budget 08-1 verringert sich gegenüber dem Vorjahr um 33,3 TEUR.“ (S. 86).
+- *Zahlen:* Laut Tabelle des Vorberichts sinkt der Zuschuss von 42,1 TEUR (2026) auf 8,8 TEUR (2027), also um 33,3 TEUR (S. 86); die Aussage ist rechnerisch stimmig [R]. Aus den Sachkonten der Produkte ohne Personal, Abschreibungen, interne Leistungen und Bauunterhaltung lässt sich die Tabelle nur bis auf 9,0 TEUR nachrechnen; die Differenz ist nicht aufgeklärt (etwa weitere Querbudgets wie IT oder Qualifizierung) [R]. Mit Personal, Abschreibungen und interner Leistungsverrechnung steigt der Zuschussbedarf der Produkte von 2.552,2 TEUR auf 2.692,3 TEUR, also um 140,1 TEUR [R]; allein der Personalaufwand steigt um 180,7 TEUR (S. 682, 685, 688).
+- *Bewertung:* **teilweise**. Für das Budget ohne Querbudgets zutreffend; mit allen Kosten entwickelt sich das Ergebnis gegenläufig.
+
+**Produkte mit relevanter Veränderung** (2 von 7; größte 2, alle im Atlas und in `out/produkte.csv`):
+
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Gesundheitsschutz (41441)** | −834,3 | −1.172,2 | −337,9 | −1.253,7 | relevant | S. 703 |
+| **Lebensmittelüberwachung (12231)** | −1.287,1 | −1.409,7 | −122,6 | −1.506,0 | relevant | S. 682 |
+
+**Auffälligkeiten** [Muster] (2 Hinweise zu 2 Produkten/Konten, die wichtigsten 2; alle in `out/auffaelligkeiten.csv`):
+
+- *Plan weit vom Ist* bei Gesundheitshilfe (41431): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,3 Mio. EUR und 2027 ein Zuschussbedarf von 2,2 Mio. EUR (S. 699).
+- *weggefallen* bei Gesundheitsschutz (41441): Das Konto 414105 „Zuweisungen vom Land - Personal“ (Ertrag) entfällt 2027; 2026 waren 272 TEUR angesetzt (S. 702).
 
 ### 2.9 Teilhaushalt 09 – Räumliche Planung, Bauen und Umwelt
 
-Der Zuschussbedarf sinkt von 22.760,5 (2026) auf **21.188,1 TEUR** (2027), +1.572,4 TEUR bzw. +6,9 % für den Haushalt; Ist 2025: −24.419,5, Finanzplanung 2030: −23.441,5 TEUR (S. 709).
+Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 1,6 Mio. EUR auf 21,2 Mio. EUR (Vorjahr 22,8 Mio. EUR, −7 %; S. 709). Den Rückgang tragen vor allem Bau und Unterhaltung der Kreisstraßen (54211) (−1,7 Mio. EUR); bei Bau und Unterhaltung der Kreisstraßen vor allem weniger Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“ (−1,3 Mio. EUR) (S. 744). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 23,4 Mio. EUR (+11 %), vor allem durch Bau und Unterhaltung der Kreisstraßen (54211) (+1,9 Mio. EUR, mehr Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“, S. 744). Auffällig [Muster] bei Bau und Unterhaltung der Kreisstraßen (54211): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 13,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 9,2 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 744).
 
-- **Planzeilen mit relevanter Veränderung:** Z. 12 Aufwendungen für Sach- und Dienstleistungen 30.560,8 → 29.349,8 (−4,0 %, Wirkung +1.211,0); Z. 4 öffentlich-rechtliche Leistungsentgelte 19.508,2 → 20.708,5 (+6,2 %, Wirkung +1.200,3); Z. 16 bilanzielle Abschreibungen 4.213,0 → 4.770,6 (+13,2 %, Wirkung −557,6) (S. 709).
-- **Finanzplanung:** −21.188,1 → −22.456,4 → −21.956,4 → −23.441,5 TEUR (2027–2030); Sprung 2027→2028 −1.268,3 TEUR.
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 09-1 Amt für Bauordnung und Denkmalschutz: **bestätigt** (S. 88)
+- 09-2 Bauamt: **bestätigt** (S. 88)
+- 09-3 Umweltamt: **teilweise** (S. 89)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 09-1 Amt für Bauordnung und Denkmalschutz | 5 | −65,0 | **175,8** | +240,8 | −1,3 | „Der Überschuss im Budget 09-1 erhöht sich zum Vorjahr um 216,6 TEUR“ (S. 88) |
-| 09-2 Bauamt | 5 | −18.791,5 | **−17.380,3** | +1.411,2 | −19.124,3 | „Der Zuschuss im Budget 09-2 verringert sich zum Vorjahr um 236,2 TEUR“ (S. 88) |
-| 09-3 Umweltamt | 7 | −3.904,0 | **−3.983,6** | −79,6 | −4.315,9 | „Der Überschuss im Budget 09-3 erhöht sich zum Vorjahr um 109,2 TEUR“ (S. 89) |
+| 09-1 Amt für Bauordnung und Denkmalschutz | 5 | −65,0 | **175,8** | +240,8 | −1,3 | bestätigt |
+| 09-2 Bauamt | 5 | −18.791,5 | **−17.380,3** | +1.411,2 | −19.124,3 | bestätigt |
+| 09-3 Umweltamt | 7 | −3.904,0 | **−3.983,6** | −79,6 | −4.315,9 | teilweise |
 
-**Produkte mit relevanter Veränderung 2026→2027** (8 von 17; größte 5):
+**Amt 09-1 Amt für Bauordnung und Denkmalschutz.** Das Ergebnis des Amts dreht 2027: Aus einem Zuschussbedarf von 65 TEUR im Vorjahr wird ein Überschuss von 176 TEUR (S. 724–734). Den Anstieg tragen vor allem Aufgaben der Bauordnung und Bauaufsicht (52111) (+210 TEUR) und Räumliche Planung (51111) (+94 TEUR); bei Aufgaben der Bauordnung und Bauaufsicht vor allem weniger Aufwand für „Aufwendungen für sonstige Dienstleistungen - Gefahrenabwehr“ (−150 TEUR) (S. 726, 729). Bis 2030 dreht das Ergebnis laut Finanzplanung zu einem Zuschussbedarf von 1 TEUR, vor allem durch Aufgaben der Bauordnung und Bauaufsicht (52111) (−124 TEUR, mehr Personalaufwand, S. 729). Auffällig [Muster] bei Aufgaben der Bauordnung und Bauaufsicht (52111): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Überschuss von 751 TEUR, geplant sind 2026 ein Überschuss von 925 TEUR und 2027 ein Überschuss von 1,1 Mio. EUR (S. 729).
 
-- 54211 Bau und Unterhaltung der Kreisstraßen: −9.245,6 → **−7.555,9** TEUR (+1.689,7, +18,3 %); 2030: −9.422,6 (S. 744) · [E] Pflicht im Ob, Umfang gestaltbar
-- 11171 Immobilienmanagement: −6.879,3 → **−7.132,2** TEUR (−252,9, −3,7 %); 2030: −6.853,2 (S. 717) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)
-- 52111 Aufgaben der Bauordnung und Bauaufsicht: 924,7 → **1.134,4** TEUR (+209,7, +22,7 %); 2030: 1.010,2 (S. 729) · [E] Pflicht, kein Spielraum
-- 11131 Zentrale Dienste: −910,9 → **−1.023,0** TEUR (−112,1, −12,3 %); 2030: −1.067,5 (S. 713) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)
-- 51111 Räumliche Planung: −405,5 → **−311,0** TEUR (+94,5, +23,3 %); 2030: −323,1 (S. 726) · [E] Pflicht, kein Spielraum
+**Amt 09-2 Bauamt.** Der Zuschussbedarf des Amts sinkt 2027 um 1,4 Mio. EUR auf 17,4 Mio. EUR (Vorjahr 18,8 Mio. EUR, −8 %; S. 713–744). Den Rückgang tragen vor allem Bau und Unterhaltung der Kreisstraßen (54211) (−1,7 Mio. EUR); bei Bau und Unterhaltung der Kreisstraßen vor allem weniger Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“ (−1,3 Mio. EUR) (S. 744). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 19,1 Mio. EUR (+10 %), vor allem durch Bau und Unterhaltung der Kreisstraßen (54211) (+1,9 Mio. EUR, mehr Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“, S. 744). Auffällig [Muster] bei Bau und Unterhaltung der Kreisstraßen (54211): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 13,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 9,2 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 744).
 
-**Auffälligkeiten** [Muster] (7 Hinweise zu 5 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):
+**Amt 09-3 Umweltamt.** Der Zuschussbedarf des Amts steigt 2027 leicht um 80 TEUR auf 4,0 Mio. EUR (Vorjahr 3,9 Mio. EUR, +2 %, unter der Relevanzschwelle; S. 738–759). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,3 Mio. EUR (+8 %), vor allem durch Öffentliche Gewässer / Wasserbauliche Anlagen (55211) (+126 TEUR, mehr Personalaufwand, S. 747). Auffällig [Muster] bei BgA duale Systeme (53711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 276 TEUR, geplant sind 2026 ein Zuschussbedarf von 0 TEUR und 2027 ein Zuschussbedarf von 84 TEUR (S. 741).
 
-- *Plan weit vom Ist*: 54211 Bau und Unterhaltung der Kreisstraßen: Ist 2025 −13.236,5, Ansätze 2026/2027 −9.245,6/−7.555,9 TEUR – beide Ansätze planen günstiger als das letzte Ist (2027: +5.680,6 TEUR) (S. 744); außerdem: Spitze im Planjahr
-- *Plan weit vom Ist*: 11171 Immobilienmanagement: Ist 2025 −5.192,7, Ansätze 2026/2027 −6.879,3/−7.132,2 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −1.939,5 TEUR) (S. 717)
-- *schleichend*: 55411 Naturschutz und Landschaftspflege: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 717,2 auf 1.101,0 TEUR (+53,5 %) (S. 750); außerdem: Plan weit vom Ist
-- *Plan weit vom Ist*: 52111 Aufgaben der Bauordnung und Bauaufsicht: Ist 2025 751,4, Ansätze 2026/2027 924,7/1.134,4 TEUR – beide Ansätze planen günstiger als das letzte Ist (2027: +383,0 TEUR) (S. 729)
+*Faktencheck Amt 09-3:*
+
+- *Aussage der Verwaltung:* „Der Überschuss im Budget 09-3 erhöht sich zum Vorjahr um 109,2 TEUR.“ (S. 89).
+- *Zahlen:* Laut Tabelle des Vorberichts steigt der Überschuss von 1.283,1 TEUR (2026) auf 1.392,3 TEUR (2027), also um 109,2 TEUR (S. 89); die Aussage ist rechnerisch stimmig [R]. Die Tabelle lässt sich aus den Sachkonten der Produkte ohne Personal, Abschreibungen, interne Leistungen und Bauunterhaltung nachrechnen [R]. Mit Personal, Abschreibungen und interner Leistungsverrechnung steigt der Zuschussbedarf der Produkte von 3.904,0 TEUR auf 3.983,6 TEUR, also um 79,6 TEUR [R] (S. 738–759).
+- *Bewertung:* **teilweise**. Für das Budget ohne Querbudgets zutreffend; mit allen Kosten entwickelt sich das Ergebnis leicht gegenläufig (unter der Relevanzschwelle nach E-011).
+
+**Produkte mit relevanter Veränderung** (8 von 17; größte 5, alle im Atlas und in `out/produkte.csv`):
+
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Bau und Unterhaltung der Kreisstraßen (54211)** | −9.245,6 | −7.555,9 | +1.689,7 | −9.422,6 | Plan weit vom Ist, Spitze im Planjahr | S. 744 |
+| **Immobilienmanagement (11171)** | −6.879,3 | −7.132,2 | −252,9 | −6.853,2 | Plan weit vom Ist | S. 717 |
+| **Aufgaben der Bauordnung und Bauaufsicht (52111)** | 924,7 | 1.134,4 | +209,7 | 1.010,2 | Plan weit vom Ist | S. 729 |
+| **Zentrale Dienste (11131)** | −910,9 | −1.023,0 | −112,1 | −1.067,5 | relevant | S. 713 |
+| **Räumliche Planung (51111)** | −405,5 | −311,0 | +94,5 | −323,1 | relevant | S. 726 |
+
+**Auffälligkeiten** [Muster] (7 Hinweise zu 5 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+
+- *Plan weit vom Ist* bei Bau und Unterhaltung der Kreisstraßen (54211): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 13,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 9,2 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 744).
+- *Plan weit vom Ist* bei Immobilienmanagement (11171): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 5,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 6,9 Mio. EUR und 2027 ein Zuschussbedarf von 7,1 Mio. EUR (S. 717).
+- *Plan weit vom Ist* bei Aufgaben der Bauordnung und Bauaufsicht (52111): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Überschuss von 751 TEUR, geplant sind 2026 ein Überschuss von 925 TEUR und 2027 ein Überschuss von 1,1 Mio. EUR (S. 729).
+- *Plan weit vom Ist* bei BgA duale Systeme (53711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 276 TEUR, geplant sind 2026 ein Zuschussbedarf von 0 TEUR und 2027 ein Zuschussbedarf von 84 TEUR (S. 741).
 
 ### 2.10 Teilhaushalt 10 – Zentrale Finanzleistungen
 
-Der Überschuss steigt von 188.065,1 (2026) auf **201.752,8 TEUR** (2027), +13.687,7 TEUR bzw. +7,3 % für den Haushalt; Ist 2025: 233.386,5, Finanzplanung 2030: 201.839,6 TEUR (S. 762).
+Der Überschuss im Teilhaushalt steigt 2027 um 13,7 Mio. EUR auf 201,8 Mio. EUR (Vorjahr 188,1 Mio. EUR, +7 %; S. 762). Den Anstieg tragen vor allem Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111) (+14,4 Mio. EUR); bei Steuern, allgemeine Zuweisungen, allgemeine Umlagen vor allem höhere Erträge aus „Kreisumlage“ (+13,8 Mio. EUR) (S. 765). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 201,8 Mio. EUR). Auffällig [Muster] bei Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 232,5 Mio. EUR, geplant sind 2026 ein Überschuss von 186,4 Mio. EUR und 2027 ein Überschuss von 200,8 Mio. EUR (S. 765).
 
-- **Planzeilen mit relevanter Veränderung:** Z. 2 Zuwendungen und allgemeine Umlagen 179.764,7 → 193.902,2 (+7,9 %, Wirkung +14.137,5); Z. 10 Personalaufwendungen −1.000,0 → −500,0 (+50,0 %, Wirkung −500,0); Z. 15 Zinsen und sonstige Finanzaufwendungen 720,0 → 912,6 (+26,8 %, Wirkung −192,6) (S. 762).
-- **Finanzplanung:** 201.752,8 → 196.816,4 → 196.458,0 → 201.839,6 TEUR (2027–2030); Sprung 2027→2028 −4.936,4 TEUR.
+**Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
-| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |
+- 10 zentrale Finanzleistungen: **bestätigt** (S. 91)
+
+| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
 |---|---:|---:|---:|---:|---:|---|
-| 10 zentrale Finanzleistungen | 2 | 188.065,1 | **201.752,8** | +13.687,7 | 201.839,6 | „Der Überschuss im Budget 10 erhöht sich zum Vorjahr um 14.020,7 TEUR“ (S. 91) |
+| 10 zentrale Finanzleistungen | 2 | 188.065,1 | **201.752,8** | +13.687,7 | 201.839,6 | bestätigt |
 
-**Produkte mit relevanter Veränderung 2026→2027** (2 von 2; größte 2):
+**Produkte mit relevanter Veränderung** (2 von 2; größte 2, alle im Atlas und in `out/produkte.csv`):
 
-- 61111 Steuern, allgemeine Zuweisungen, allgemeine Umlagen: 186.422,9 → **200.790,9** TEUR (+14.368,0, +7,7 %); 2030: 204.127,7 (S. 765) · [E] Deckungsmittel (keine Aufgabe)
-- 61211 Sonstige allgemeine Finanzwirtschaft: 1.642,2 → **961,9** TEUR (−680,3, −41,4 %); 2030: −2.288,1 (S. 767) · [E] Deckungsmittel (keine Aufgabe)
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
 
-**Auffälligkeiten** [Muster] (2 Hinweise zu 1 Produkten/Konten, größte 1; alle in `out/auffaelligkeiten.csv`):
+| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---|---|
+| **Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111)** | 186.422,9 | 200.790,9 | +14.368,0 | 204.127,7 | Plan weit vom Ist, Spitze im Planjahr | S. 765 |
+| **Sonstige allgemeine Finanzwirtschaft (61211)** | 1.642,2 | 961,9 | −680,3 | −2.288,1 | relevant | S. 767 |
 
-- *Plan weit vom Ist*: 61111 Steuern, allgemeine Zuweisungen, allgemeine Umlagen: Ist 2025 232.544,4, Ansätze 2026/2027 186.422,9/200.790,9 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −31.753,5 TEUR) (S. 765); außerdem: Spitze im Planjahr
+**Auffälligkeiten** [Muster] (2 Hinweise zu 1 Produkten/Konten, die wichtigsten 1; alle in `out/auffaelligkeiten.csv`):
+
+- *Plan weit vom Ist* bei Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 232,5 Mio. EUR, geplant sind 2026 ein Überschuss von 186,4 Mio. EUR und 2027 ein Überschuss von 200,8 Mio. EUR (S. 765).
 
 Vertiefung: Kreisumlage/FAG/Leuna: [`analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md`](../leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md) (T7)
 
@@ -369,14 +512,15 @@ Regeln (nur innerhalb des Plans 2027 prüfbar; „wandernde Finanzplanung“ und
 | Plan weit vom Ist | Produktergebnis: beide Ansätze 2026 und 2027 weichen relevant und in gleicher Richtung vom Ist 2025 ab, Abstand ≥ 250 TEUR – Hinweis auf Planungsgenauigkeit (Schwerpunkt Planungsfehler) | 34 | 83.099,0 |
 | Spitze im Planjahr | Produktergebnis 2027 weicht relevant von 2026 und von 2028 in gleicher Richtung ab (Einmaleffekt?) | 12 | 24.919,4 |
 | schleichend | Zuschussbedarf steigt in jedem Jahr 2025–2030, insgesamt ≥ 15 % und ≥ 250 TEUR | 13 | 36.724,6 |
-| Vorzeichenwechsel | Produktergebnis wechselt 2026→2027 zwischen Überschuss und Zuschussbedarf | 2 | 3.231,4 |
+| Delle im Vorjahresansatz | Personalaufwand (Z. 10): Ansatz 2026 relevant unter dem Ist 2025, Ansatz 2027 wieder relevant darüber – Hinweis auf einen zu niedrigen Vorjahresansatz | 3 | 740,1 |
+| Vorzeichenwechsel | Produktergebnis wechselt von 2026 zu 2027 zwischen Überschuss und Zuschussbedarf | 2 | 3.231,4 |
 | neu | Sachkonto ohne Ansatz 2026, mit ≥ 250 TEUR in 2027 | 2 | 1.002,5 |
 | weggefallen | Sachkonto mit ≥ 250 TEUR in 2026, ohne Ansatz 2027 | 9 | 5.155,1 |
 | Finanzplanung eingefroren | Sachkonto ≥ 1 Mio. EUR mit identischem Betrag in allen Finanzplanungsjahren, relevant abweichend von 2027 | 1 | 500,0 |
 
 Volumen = Summe der Beträge je Befund (Veränderung bzw. Ansatz), nicht additiv mit anderen Mustern [R]. Umschichtungen innerhalb eines Teilhaushalts stehen in Abschnitt 2.
 
-## 4 Kennzahlen der Produktblätter – Ausreißer 2026→2027
+## 4 Kennzahlen der Produktblätter – Ausreißer 2026 zu 2027
 
 Kennzahlen (nicht Grundzahlen) mit Veränderung ≥ 20 % gegenüber dem Vorjahresansatz: 11. Die zehn größten:
 
@@ -471,6 +615,7 @@ Lesehilfe und Prüfauftrag, keine Feststellung und keine politische Bewertung.
 
 - Datenbasis: Tabelle `wert` (Ergebnisplan gesamt/Teilhaushalt/Produkt/Konto, Finanzplan), `budget_produkt`, `kennzahl`, `aufgabenart`, Seitentexte `seite`. Keine Zahlen aus anderen Berichten; Verweise dienen nur der Vertiefung.
 - Vergleiche beziehen sich auf die Spalten des Plans 2027. Ein Plan-Ist-Vergleich desselben Jahres (Ansatz 2025 vs. Ergebnis 2025) und die Prüfung „wandernde Finanzplanung“ folgen, sobald die Vorjahrespläne freigegeben sind (E-007).
+- Faktencheck: Aussagen und Tabellen des Vorberichts (S. 37–93) werden maschinell gelesen. Zwei Produktaussagen ohne Tabelle (12711 S. 49, 36332 S. 81) sind im Skript wörtlich hinterlegt. Die Kontenabgrenzung der Querbudgets 99-4 (Konten 521100–521102 der fünf Produkte) und 99-7 (522100, 522110, 522120 in 54211) hat T8 aus den Tabellen S. 42 abgeleitet; die Summen 2027 stimmen exakt [R]. Die Bewertung ist eine Einstufung nach diesen Regeln, kein Urteil über die Verwaltung.
 - Muster sind Hinweise nach festen Regeln, keine Feststellung von Fehlern. Zitate der Verwaltung sind wörtlich und gegen den Seitentext geprüft (`textbelege.csv`).
 - Ämter: Summe der zugeordneten Produkte; Mehrfachzuordnungen (¹) nicht addieren. Produkte ohne Amt laut S. 15 fehlen in den Amtssummen.
 

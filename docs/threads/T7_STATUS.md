@@ -71,6 +71,10 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
   und die übrigen 12 Gemeinden in Arbeit.
 - Anfrage an die Kämmerei (Aufteilung 2028–2030 je Gemeinde) als Textbaustein: `/mnt/project-files/t7/Anfrage_Kaemmerei_Kreisumlage_2028-2030.md`.
 
+- Fortschreibung (PR nach #87): Bad Dürrenberg (Plan Stand 16.09.2025, S. 108) und Wettin-Löbejün (S. 154) gefunden,
+  B99–B106, Q13–Q14. Jetzt 6 Gemeinden = 64 % der Kreisumlage 2027: 2027 +3,1 Mio. ggü. Kreis; 2028 −28,4 Mio. ggü.
+  eigenem Ansatz 2027; übrige 14 Gemeinden müssten 2028 +40 % zahlen. Belegseiten in /mnt/project-files/t7/belege/.
+
 ## Nächster Schritt
 - FC-6 mit den übrigen Gemeinden fortschreiben (Reihenfolge nach Größe); danach Atlas-Hinweis an T2.
 - Nach Klärung P-T7-02 (Kämmerei) Variante A/B festlegen.

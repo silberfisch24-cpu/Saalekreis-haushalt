@@ -82,5 +82,7 @@
   (§§ 2, 2a KatSG). Schülerwohnheime 36711/36712 niedrig → mittel. Ohne Sicherheitsänderung ergänzt: KdU/SGB II
   (§ 1 Grundsicherungsgesetz LSA), AsylbLG (§§ 1, 2 AufnG), SGB XII örtlich (§ 1 AG SGB XII), Abfall (§ 3 AbfG), Kreisstraßen (§ 42 StrG).
 - Summen „gestaltbar“ (E-012) neu gerechnet: unverändert, weil keine Spielraum-Einstufung geändert wurde.
-- Offen: Gesundheitsamt 41411 ff. nach § 19 Abs. 2 GDG aufteilen (A-9); eigene Kategorie für „Heranziehung“ wäre
+- Gesundheitsamt 41411/41431/41441: § 19 Abs. 2 GDG ergänzt (gemischt), Kategorie bleibt übertragen (überwiegend).
+  Bezifferung der eigenen Anteile offen (keine Kontenzuordnung zu GDG-Paragraphen).
+- Offen: eigene Kategorie für „Heranziehung“ wäre
   Konzeptfrage für K/Christian.

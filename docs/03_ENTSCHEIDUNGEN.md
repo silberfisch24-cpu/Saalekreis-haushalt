@@ -13,6 +13,8 @@
 3. **Auswertung „Entscheidungsspur 2024–2027“** (von Christian bestätigt): je Thema Beschluss (HH 2025, HH 2026, Nachträge),
    Wirkung in Plan und Ist, Umgang im HH 2027 – mit Belegen. Beginn mit Stellenplan und Jugendhilfe, sobald die Vorjahres-PDFs
    freigegeben sind (E-007). Bewertung („Fehlentscheidung“) getrennt gekennzeichnet; Musterprüfungen nach E-011.
+4. **Darstellungsform (Christian):** vorerst **keine Druckfassung** des Briefings; Christian will zuerst das gebaute Modell und die
+   Auswertungen online sehen.
 **Begründung:** BV 062/2026 ist bis 09.12.2026 nicht beschlossen (E-007); ein Entwurf liegt nur als Änderungsliste vor.
 **Verworfen:** Stand nur im Manifest kennzeichnen (Dateiname bliebe irreführend); Entwurf als vollständigen Planstand rekonstruieren.
 

@@ -49,6 +49,9 @@ nur im eigenen Abschnitt 10. Beträge in EUR, Stellen als Vollzeitäquivalente.
   wird die erwartete Fluktuation gegen die Tarifsteigerungen gerechnet, 2024 kommt eine negative Personalreserve von 1,5 Mio. EUR
   hinzu (TXT2023_VB Z. 1049; HH2024_KF S. 32). Seitdem schrumpft die Unterschreitung [R]. Es ist also keine reine Vollfinanzierung
   und kein fester Vakanzabschlag, sondern eine Mischkalkulation mit wechselnden Bausteinen [E].
+- **Der Ansatz finanziert immer weniger vom Soll.** Gemessen an den tatsächlichen Kosten je besetzter Stelle deckt der Ansatz das
+  Soll 2023 zu 94,8 %, 2025 nur noch zu 89,0 % [R]. Die Kosten je besetzter Stelle stiegen 2023 bis 2025 um 12,5 %, im Rahmen der
+  TVöD-Abschlüsse (Abschnitt 6.1).
 - **Die Finanzplanung wandert.** Jeder neue Plan setzt den Personalaufwand für dieselben Jahre höher an. Für 2027 standen im Plan 2024
   noch 74,8 Mio. EUR, im Plan 2027 sind es 81,8 Mio. EUR (+7,1 Mio. EUR) (HH2024_KF S. 116; HH2027_T1 S. 120) [R]. 2027 liegt erstmals
   unter dem Wert des Vorjahresplans.
@@ -318,7 +321,8 @@ Soll 2024 und Quote 2023 HH2024_KF S. 136–268, Quote 2024 HH2025_T1 S. 140–2
 Quote 2026 HH2027_T1 S. 138–277. Für 2022 liegt kein Teilstellenplan vor, die Textfassungen 2022 und 2023 enthalten nur den
 Vorbericht. Zuordnung der Produkte zu Ämtern nach dem Plan 2027 (HH2027_T1 S. 15) für alle Jahre; zehn Produkte, die 2027 nicht mehr
 vorkommen, sind nach ihrer Produktgruppe zugeordnet [E]. Ausschöpfung = Personalaufwand Ergebnis zu Ansatz, je ohne Sachkonto 502100;
-2024: Ansatz HH2025_T1, Ergebnis HH2026_T1; 2025: Ansatz HH2025_T1, Ergebnis HH2027_T1. Die Werte 2019 bis 2021 stammen aus
+2024: Ansatz HH2025_T1, Ergebnis HH2026_T1; 2025: Ansatz HH2026_T1 (Vorjahresspalte, in der Summe gleich dem Beschluss
+HH2025_T1), Ergebnis HH2027_T1. Die Werte 2019 bis 2021 stammen aus
 Textfassungen. Ihre Summen weichen vom Vorbericht ab: Die Teilstellenpläne 2020 ergeben für den 30.06.2019 813,2 besetzte Stellen, der
 Vorbericht nennt 819,0 (TXT2020_HH; HH2025_T1 S. 33) [R]. Je Produkt: `ergebnis/teilstellenplaene.csv`; je Amt:
 `ergebnis/stellen_amt_lang.csv`.
@@ -413,6 +417,95 @@ HH2026_T1 S. 128; HH2027_T1 S. 120) [R]. Alle Werte: `ergebnis/personalbudget_la
 | Durchschnittliche Stellenbesetzung rund 89 % | HH2025_T1 S. 35 | bestätigt |
 | 11 % oder rund 110 VBE fehlen durch Teilzeit | HH2025_T1 S. 35 | teilweise |
 | Ist-Besetzung 30.06.2024: 858,831 Stellen | HH2025_T1 S. 33 | widersprüchlich |
+
+### 6.1 Personalaufwand je Stelle und Abgleich mit den Tarifsteigerungen
+
+Der Personalaufwand je Stelle zeigt, wie viel vom Stellenplan der Ansatz tatsächlich finanziert. Je besetzter Stelle kostete das
+Personal 2023 im Schnitt aller Ämter 69,4 TEUR, 2024 74,3 TEUR und 2025 78,1 TEUR (+12,5 % in zwei Jahren) [R]. Der Ansatz je
+Soll-Stelle lag 2024 und 2025 dagegen bei nur 70,0 TEUR und steigt bis 2027 auf 75,3 TEUR [R]. Rechnet man den Ansatz gegen die
+tatsächlichen Kosten je besetzter Stelle, deckt er das Soll 2023 zu 94,8 %, 2024 zu 91,9 % und 2025 zu 89,0 % (Gesamtergebnisplan
+Zeile 10; HH2025_T1 S. 122; HH2026_T1 S. 128; HH2027_T1 S. 120; Stellen HH2027_T1 S. 38) [R]. Treiber ist die wachsende Zahl
+freier Stellen, die nicht mehr voll mitfinanziert werden. Der Anteil sinkt fast im Gleichschritt mit der Besetzungsquote von 90,2 %
+auf 87,8 % [R]. Das ist der rechnerische Kern des Methodenwechsels: 2025 deckt der Ansatz ungefähr die besetzten Stellen, für freie
+Stellen bleibt wenig übrig [E]. Als Gegenbewegung steigt die Zahl der befristeten Kräfte, die im Aufwand stecken, aber nicht im Soll.
+Zählt man befristete, Einarbeitungs- und Projektstellen auf beiden Seiten mit, ändert sich das Bild kaum: 95,4 %, 92,5 % und 90,0 %
+(HH2027_T1 S. 40) [R]. Werte: `ergebnis/deckung_soll.csv`.
+
+**Abgleich mit den Tarifsteigerungen (Plausibilisierung).** Die Tarifeinigung TVöD vom 22.04.2023 brachte steuerfreie
+Inflationsausgleichszahlungen von 1.240 EUR im Juni 2023 und je 220 EUR von Juli 2023 bis Februar 2024 sowie ab 01.03.2024 eine
+Erhöhung der Tabellenentgelte um 200 EUR und danach 5,5 %, mindestens 340 EUR (Pressemitteilung VKA, 22.04.2023,
+https://oeffentlicher-dienst.info/tvoed/tr/2023/pressemitteilung.vka.5.html, abgerufen 03.12.2026). Der Vorbericht 2024 rechnet das
+für die Beschäftigtenstruktur des Kreises in „rund 11,5 %“ um (HH2024_KF S. 32). Die Einigung 2025 bringt 3,0 % ab 01.04.2025,
+mindestens 110 EUR, und 2,8 % ab 01.05.2026 (Pressemitteilung BMI, https://oeffentlicher-dienst.info/tvoed/tr/2025/pressemitteilung.bmi.5.html,
+abgerufen 03.12.2026; ebenso HH2026_T1 S. 33). Für 2027 nimmt der Plan 3 % ab 01.04.2027 und für Beamte 2 % ab 01.03.2027 an
+(HH2027_T1 S. 37).
+
+- *2023 auf 2024:* Erwartet [E] sind rund 6 % bis 7 %. 11,5 % wirken 2024 zehn Monate, gleichzeitig fallen 2.120 EUR Inflationsausgleich
+  je Vollzeitkraft weg (2.560 EUR 2023, 440 EUR 2024). Gemessen sind +7,0 % [R]. **plausibel**.
+- *2024 auf 2025:* Erwartet [E] sind rund 3,5 % bis 4 %: zwei weitere Monate der Erhöhung 2024 (knapp 2 %) und neun Monate mit 3,0 % (gut 2 %),
+  abzüglich des letzten Inflationsausgleichs. Gemessen sind +5,2 % [R]. Der Rest passt zu Stufenaufstiegen und zum Sprung der
+  befristeten haushaltsfinanzierten Stellen von 32,6 auf 56,8, deren Kosten im Aufwand stehen, aber nicht in der Besetzung zählen
+  (HH2027_T1 S. 40) [E]. **plausibel, mit Frage**.
+- Der Ansatz je Soll-Stelle 2025 (70,0 TEUR) liegt nicht höher als 2024, obwohl der Vorbericht 2025 mit „ca. 5 v. H.“ Tarifsteigerung
+  ab 01.01.2025 plant (HH2025_T1 S. 32) [R]. Die Tarifsteigerung ist also durch einen höheren Abschlag für freie Stellen ausgeglichen;
+  das ist die im Vorbericht beschriebene Verrechnung „vollständig entgegen“ in Zahlen [E].
+
+**Je Amt** (ohne Sachkonto 502100, Zuordnung nach HH2027_T1 S. 15). Die Werte streuen stark, auch weil die Entgeltgruppen verschieden
+sind. Das Amt für Bildung liegt 2025 bei 64 TEUR je besetzter Stelle, die IT bei 85 TEUR [R]; im Bildungsamt
+überwiegen niedrigere Entgeltgruppen, etwa Schulsekretariate und Hausmeister [E].
+Auffällig [Muster] sind Ämter, deren Aufwand je besetzter Stelle 2023 bis 2025 mehr als 10 Punkte vom Durchschnitt (+12,5 %) abweicht
+oder deren Ansatz je Soll-Stelle um mehr als 25 % schwankt. Sie sind hier mit möglicher Erklärung oder als Frage markiert:
+
+- *09-1 Amt für Bauordnung und Denkmalschutz:* +34,3 %, von 69,3 auf 93,1 TEUR je besetzter Stelle. Die Besetzung am Stichtag sank
+  2025 auf 70 % (Abschnitt 5), der Aufwand nicht im gleichen Maß. Möglich sind unterjährige Neubesetzungen nach dem Stichtag oder
+  befristete Kräfte [E]. **Frage an die Verwaltung.**
+- *01-1 Stabsstelle Landrat / Beteiligungen:* +38,2 %, Besetzung am Stichtag 2025 nur 81 %. Gleiche Lage wie 09-1 [E]. **Frage.**
+- *06-3 Stabsstelle Soziale Steuerung, ÖPNV:* 114,8 TEUR je besetzter Stelle 2025 und ein Ansatz von 122 bis 129 TEUR je Soll-Stelle
+  ab 2026, fast das Doppelte des Durchschnitts, bei nur 5,8 besetzten Stellen [R]. In so kleinen Einheiten verzerren einzelne
+  Leitungsstellen oder Kosten ohne Stelle (zum Beispiel Erstattungen) den Wert [E]. **Frage an die Verwaltung.**
+- *06-4 SGB II:* −11,7 % und mit 47 bis 55 TEUR der niedrigste Ansatz je Soll-Stelle [R]. Bei 4,8 besetzten Stellen genügt eine
+  Erstattung oder Teilzeit, um das zu erklären [E]. **Frage.**
+- *06-2 Ausländeramt:* 2025 so teuer je Stelle wie 2023 (69,0 TEUR) trotz Tarifsteigerung [R]. Die Besetzung stieg von 69 % auf 85 %;
+  neue Kräfte beginnen in niedrigen Stufen [E]. **plausibel.**
+- *02-1 Personalamt:* Ansatz je Soll-Stelle von 56,1 TEUR (2024) auf 89,6 TEUR (2026) [R]. Im Personalamt stehen Springer- und
+  Leerstellen (HH2027_T1 S. 147); ob dort auch Kosten für Auszubildende ohne Soll-Stelle veranschlagt sind, sagt der Plan nicht [E].
+  **Frage.**
+- *05-2 Amt für Kultur und Sport:* Ansatz je Soll-Stelle 2027 93,4 TEUR nach 78,1 TEUR 2026 [R]. Die 15,5 befristeten
+  Musikschullehrkräfte stehen im Aufwand, aber nicht im Soll (Abschnitt 8) [E]. **plausibel.**
+- *02-4 IT und 05-1 Wirtschaftsförderung:* Der Ansatz je Stelle schwankt um mehr als 25 %. Bei der IT erklärt der Wechsel der
+  IT-Betreuung der Schulen 2027 den Sprung (`../BERICHT.md`), bei der Wirtschaftsförderung (5,7 besetzte Stellen) der kleine Nenner [E].
+
+| Amt | besetzt 30.06.2025 | Ergebnis je besetzte Stelle 2023 | 2024 | 2025 | Veränderung 2023 bis 2025 | Ansatz je Soll-Stelle 2024 | 2025 | 2026 | 2027 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 01-1 Stabsstelle Landrat / Beteiligungen | 16,7 | 65,3 | 74,3 | 90,2 | +38,2 % | 76,0 | 75,7 | 77,2 | 73,6 |
+| 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA | 13,9 | 68,0 | 71,9 | 77,5 | +14,0 % | 70,6 | 72,9 | 72,2 | 72,4 |
+| 02-1 Personalamt | 25,1 | 81,9 | 76,3 | 91,4 | +11,6 % | 56,1 | 71,5 | 89,6 | 91,0 |
+| 02-2 Rechtsamt, öffentliche Ordnung | 32,8 | 66,1 | 70,7 | 73,5 | +11,3 % | 63,2 | 70,4 | 70,8 | 72,1 |
+| 02-3 Amt für Finanzwesen | 26,2 | 65,6 | 68,8 | 73,3 | +11,7 % | 63,8 | 62,0 | 70,5 | 65,0 |
+| 02-4 Amt für IT und Kommunikation | 24,3 | 77,6 | 81,7 | 85,1 | +9,7 % | 68,3 | 74,4 | 78,9 | 89,6 |
+| 02-5 Stabsstelle Organisation, Controlling, Vergabe, Informationssicherheit | 16,8 | 75,0 | 67,8 | 80,2 | +7,0 % | 73,6 | 71,0 | 83,6 | 80,9 |
+| 03-1 Amt für Brand- und Katastrophenschutz | 39,6 | 69,4 | 74,7 | 73,8 | +6,4 % | 70,9 | 64,7 | 68,6 | 69,6 |
+| 03-2 Straßenverkehrsamt | 42,1 | 61,6 | 64,4 | 69,5 | +12,9 % | 60,5 | 57,0 | 64,8 | 64,9 |
+| 04-1 Amt für Bildung und Ausbildungsförderung | 124,4 | 58,7 | 64,0 | 64,3 | +9,6 % | 61,1 | 63,1 | 66,7 | 61,5 |
+| 05-1 Stabsstelle Wirtschaftsförderung und Tourismus | 5,7 | 82,3 | 78,6 | 84,4 | +2,7 % | 83,8 | 76,3 | 55,1 | 72,1 |
+| 05-2 Amt für Kultur und Sport | 54,7 | 79,1 | 85,7 | 90,1 | +13,9 % | 77,9 | 82,3 | 78,1 | 93,4 |
+| 06-1 Sozialamt | 83,7 | 71,9 | 76,8 | 79,3 | +10,3 % | 77,5 | 65,9 | 71,5 | 73,6 |
+| 06-2 Ausländeramt | 36,8 | 69,0 | 72,0 | 69,0 | −0,0 % | 59,7 | 70,1 | 66,1 | 65,4 |
+| 06-3 Stabsstelle Soziale Steuerung, ÖPNV | 5,8 | 78,7 | 94,9 | 114,8 | +45,8 % | 99,8 | 102,5 | 129,1 | 122,4 |
+| 06-4 SGB II | 4,8 | 73,5 | 62,9 | 65,0 | −11,7 % | 54,7 | 47,1 | 52,3 | 50,3 |
+| 07 Jugendamt | 122,2 | 72,6 | 78,7 | 79,5 | +9,5 % | 77,0 | 75,7 | 77,5 | 80,7 |
+| 08-1 Veterinär- und Lebensmittelüberwachungsamt | 26,9 | 75,3 | 78,7 | 82,1 | +9,0 % | 80,7 | 72,3 | 74,8 | 85,1 |
+| 08-2 Gesundheitsamt | 45,3 | 71,3 | 78,0 | 87,0 | +22,0 % | 75,0 | 78,0 | 88,6 | 78,6 |
+| 09-1 Amt für Bauordnung und Denkmalschutz | 23,8 | 69,3 | 79,3 | 93,1 | +34,3 % | 68,8 | 62,7 | 68,2 | 74,1 |
+| 09-2 Bauamt | 56,2 | 69,2 | 71,8 | 78,6 | +13,6 % | 65,4 | 71,2 | 74,2 | 75,1 |
+| 09-3 Umweltamt | 52,3 | 69,7 | 77,8 | 80,3 | +15,2 % | 74,9 | 72,5 | 70,8 | 74,8 |
+| **alle Ämter ohne 10** | 880,9 | 69,4 | 74,3 | 78,1 | +12,5 % | 70,0 | 70,0 | 73,6 | 75,3 |
+
+Ergebnis je besetzte Stelle = Personalaufwand Ergebnis ohne 502100 durch besetzte Stellen am 30.06. desselben Jahres; Ansatz je
+Soll-Stelle = Ansatz ohne 502100 durch Soll desselben Jahres; Beträge in TEUR [R]. Quellen wie Abschnitt 5; Ansatz 2026 HH2026_T1
+(Beschluss, ohne Nachtrag), Ansatz 2027 HH2027_T1. Der Aufwand enthält befristete Kräfte, die nicht im Soll stehen, deshalb liegen
+alle Werte etwas zu hoch. Spalten `einst_ergebnis_je_besetzte_stelle_*` und `einst_ansatz_je_soll_stelle_*` in
+`ergebnis/stellen_amt_lang.csv`.
 
 ## 7 Wandernde Finanzplanung beim Personalaufwand
 

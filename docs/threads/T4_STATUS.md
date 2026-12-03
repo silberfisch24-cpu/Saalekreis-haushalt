@@ -64,6 +64,10 @@
   Gesamtstellenplan 858,062, Teilstellenpläne 859,829 (HH2025_T1 S. 33, 128/137/138, 140–278). (3) Quote-Definition im VB seit 2026
   geändert ohne Hinweis (2022: 88,43 % gegen 90,97 %). (4) Finanzplanung Personal wandert je Plan um 3–4 Mio. EUR nach oben.
 
+- Nachtrag D5 (Christian über Ü, 03.12. 22:46): Personalaufwand je Stelle je Amt 2023–2027 [R] mit TVöD-Abgleich in Abschnitt 6.1;
+  Deckung des Soll durch den Ansatz 94,8 % (2023), 91,9 % (2024), 89,0 % (2025); Ausreißer je Amt erklärt oder als Frage markiert
+  (09-1, 01-1, 06-3, 06-4, 02-1). Neue CSV `deckung_soll.csv`, neue Spalten in `stellen_amt_lang.csv`.
+
 ## Nicht lösbar (mit Grund)
 - Stellen je Amt für die Stichtage 30.06.2021 und 30.06.2022: Für 2022 und 2023 liegen nur die Vorberichte als Textfassung vor, kein
   Teilstellenplan.

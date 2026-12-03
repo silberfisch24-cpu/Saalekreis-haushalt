@@ -240,6 +240,30 @@ for p in set(pa25) | set(erg24) | set(prod25):
             if prod25[p][k]:
                 kk = k.replace("einst_", "")
                 row[kk] = row.get(kk, 0.0) + float(prod25[p][k])
+# Ansatz 2026 (Beschluss HH2026_T1) und Ansatz 2027 (HH2027_T1) je Produkt ohne 502100, für den Aufwand je Stelle (Auftrag Ü, D5)
+db27 = sqlite3.connect(ROOT / "db/haushalt.sqlite")
+for jahr, db, dok in ((2026, db26, "HH2026_T1"), (2027, db27, "HH2027_T1")):
+    pa, kk = defaultdict(float), defaultdict(float)
+    for p, b in db.execute("select produkt_nr, sum(betrag_eur) from wert where dokument_id=? and plan='Ergebnisplan' and ebene='produkt' "
+                           "and zeile_nr=10 and jahr=? and art='Ansatz' group by 1", (dok, jahr)):
+        pa[p] = b
+    for p, b in db.execute("select produkt_nr, sum(betrag_eur) from wert where dokument_id=? and plan='Ergebnisplan' and ebene='konto' "
+                           "and sachkonto='502100' and jahr=? and art='Ansatz' group by 1", (dok, jahr)):
+        kk[p] = b
+    for p in pa:
+        a = amt.get(p, ("ohne", "ohne Zuordnung zu einem Amt 2027"))
+        if a[0] == "10":
+            continue
+        row = amt_rows.setdefault(a[0], {"amt_kz": a[0], "amt": a[1]})
+        row[f"pa_{jahr}_ansatz_ohne_502100"] = row.get(f"pa_{jahr}_ansatz_ohne_502100", 0.0) + pa[p] - kk.get(p, 0.0)
+
+# Summenzeile über alle Ämter (ohne Amt 10 mit der Personaldeckungsreserve)
+summe_aemter = {"amt_kz": "gesamt", "amt": "alle Ämter (ohne 10)"}
+for r_ in amt_rows.values():
+    for k, v in r_.items():
+        if isinstance(v, float):
+            summe_aemter[k] = summe_aemter.get(k, 0.0) + v
+amt_rows["gesamt"] = summe_aemter
 out_amt = []
 for a in sorted(amt_rows.values(), key=lambda x: x["amt_kz"]):
     for k in list(a):
@@ -251,6 +275,15 @@ for a in sorted(amt_rows.values(), key=lambda x: x["amt_kz"]):
     for j in (2024, 2025):
         p_, e_ = a.get(f"pa_{j}_ansatz_ohne_502100"), a.get(f"pa_{j}_ergebnis_ohne_502100")
         a[f"einst_ausschoepfung_{j}_proz"] = round(100 * e_ / p_, 1) if p_ and e_ is not None else ""
+    # [R] Aufwand je Stelle: Ergebnis je besetzter Stelle am 30.06. desselben Jahres; Ansatz je Soll-Stelle desselben Jahres
+    for j in (2023, 2024, 2025):
+        e_, i_ = a.get(f"pa_{j}_ergebnis_ohne_502100"), a.get(f"ist_{j}")
+        a[f"einst_ergebnis_je_besetzte_stelle_{j}"] = round(e_ / i_) if e_ and i_ else ""
+    for j in (2024, 2025, 2026, 2027):
+        p_, s_ = a.get(f"pa_{j}_ansatz_ohne_502100"), a.get(f"soll_{j}")
+        if isinstance(s_, str):
+            s_ = float(s_) if s_ else None
+        a[f"einst_ansatz_je_soll_stelle_{j}"] = round(p_ / s_) if p_ and s_ else ""
     out_amt.append(a)
 
 
@@ -274,3 +307,19 @@ log.append("Produkte ohne Amt 2027: " + "; ".join(f"{p} {b} (Plan {pl})" for pl,
 (E / "belegpruefung.txt").write_text("\n".join(log) + "\n")
 print(f"{sum(1 for l in log if l.startswith('ok'))} Belege geprüft, alle gefunden; {len(revisionen)} Revisionen")
 print(log[-1])
+
+
+# [R] Deckungsgrad des Soll (Auftrag Ü, D5): Ansatz je Soll-Stelle zu Ergebnis je besetzter Stelle, Gesamtergebnisplan Zeile 10
+# Ansatz/Ergebnis: HH2025_T1 S. 122 (Ansatz 2023 aus HH2024_KF S. 116), HH2026_T1 S. 128, HH2027_T1 S. 120; Stellen HH2027_T1 S. 38, 40
+DECKUNG = {2023: (66290100, 63116038.92), 2024: (70619900, 68393437.40), 2025: (74839700, 73798612.15)}
+deck = []
+for j, (ans, erg) in DECKUNG.items():
+    g_ = {int(r["jahr"]): r for r in csv.DictReader(open(E / "stellen_gesamt_lang.csv"), delimiter=";")}
+    soll, ist = float(g_[j]["dauerstellen"]), float(g_[j + 1]["ist_30_06_vj"])
+    bef = sum(float(g_[j][k]) for k in ("befristet_haushaltsfinanziert", "einarbeitung", "projektstellen"))
+    deck.append({"jahr": j, "ansatz_zeile10": ans, "ergebnis_zeile10": erg, "soll": soll, "besetzt_30_06": ist, "befristet_einarb_projekt": bef,
+                 "einst_ansatz_je_soll": round(ans / soll), "einst_ergebnis_je_besetzt": round(erg / ist),
+                 "einst_deckung_soll_proz": round(100 * (ans / soll) / (erg / ist), 1),
+                 "einst_deckung_mit_befristeten_proz": round(100 * (ans / (soll + bef)) / (erg / (ist + bef)), 1)})
+schreibe("deckung_soll.csv", deck)
+print("Deckung Soll:", [(d_["jahr"], d_["einst_deckung_soll_proz"], d_["einst_deckung_mit_befristeten_proz"]) for d_ in deck])

@@ -33,19 +33,24 @@
 - PR #1 als Zwischenstand nach main gemergt (02.12.2026); weitere Uploads auf Branch `claude/project-thread-425xm0`.
 - Upload 5: HH-Plan 2024 **Kurzfassung** (BV 575/2023/1 Anl 1, Lesefassung), Textfassung, 318 S. vollständig →
   `raw/text/2024_BV575_HH-Plan_Kurzfassung_Textfassung.txt`. Teilhaushalte darin nur verkürzt (S. 273–315); der vollständige Plan 2024 bleibt offen.
-- Upload 6 (HH 2027, BV 062/2026): Vorlage (PDF, 2 S.) → `raw/pdf/2027_Beschluss_Vorlage.pdf`; Anl 2 Änderungen zum Entwurf (PDF, 1 S.) →
-  `raw/pdf/2027_Beschluss_Anl2_Aenderungen-zum-Entwurf.pdf`; Teil II WP als Textfassung → `raw/text/2027_BV062_HH-Plan_Teil-II-WP_Textfassung.txt`.
+- Upload 6 (HH 2027, BV 062/2026): Vorlage (PDF, 2 S.) → `raw/pdf/2027_Vorlage_Vorlage.pdf`; Anl 2 Änderungen zum Entwurf (PDF, 1 S.) →
+  `raw/pdf/2027_Vorlage_Anl2_Aenderungen-zum-Entwurf.pdf`; Teil II WP als Textfassung → `raw/text/2027_BV062_HH-Plan_Teil-II-WP_Textfassung.txt`.
   Teil II: keine Seitenzahlen im Text, Vollständigkeit nur über Inhalt geprüft (alle 10 Beteiligungen vorhanden, letzte = MITZ GmbH);
   Umlaute fehlerhaft kodiert (ü→¸, ä→‰, ö→ˆ, ß→fl), bei Auswertung beachten.
 - 03.12.2026, PDF-Prüfung aller Dateien in `raw/pdf` (main + PR #2): alle echte, vollständige PDFs (Kopf/Ende, Seitenzahl,
   Bytes, SHA-256 = Manifest). Ohne Textebene (nur Bild, OCR nötig): 2024 Teil II WP Teil 2 (S. 52–71), 2025 Teil II WP Teil 3
   (23 von 25 S.), 2025 Teil II WP Teil 4 (ca. 25 S., v. a. 37–56), 2026 Teil II WP (ca. 8 S. zwischen 184 und 219).
 - Upload 7 (03.12.2026, Christian per GitHub-Web, Branch `Upload_2027_1`, in PR #2 gemergt): **HH 2027 komplett als PDF**.
-  Dateien aus Repo-Root und `raw/pdf` nach `raw/pdf` verschoben und nach Schema `2027_Beschluss_…` umbenannt; Vorlage und Anl 2
+  Dateien aus Repo-Root und `raw/pdf` nach `raw/pdf` verschoben und nach Schema `2027_Beschluss_…` umbenannt (seit E-013: `2027_Vorlage_…`); Vorlage und Anl 2
   waren bytegleich mit vorhandenen Dateien → Dubletten entfernt. Neu: Teil I (770 S.), Teil II WP (285 S.), Anl 3 (21 S.),
   Anh 1 (7 S.), Anh 2 (1 S.), Anh 3 Teil 1 (43 S.) und Teil 2 (35 S.). Seitenzahlen = Ratsinfo-Angaben.
   ⚠️ Anh 3 Teil 1 und 2 sind reine Scans ohne Textebene (OCR nötig). Teil I/II: nur Leer- bzw. einzelne Bildseiten.
   Textfassungen 2027 in `raw/text/` bleiben als Hilfsfassung, Primärquelle ist jetzt das PDF.
+
+- 03.12.2026, E-013 (P-07): die 9 Dateien `raw/pdf/2027_Beschluss_*` in `2027_Vorlage_*` umbenannt (Rest des Namens unverändert),
+  weil BV 062/2026 erst am 09.12.2026 beschlossen wird. `MANIFEST.csv` (Dateiname, Stand „Vorlage“) und `04_QUELLEN.md` nachgezogen.
+  `data/dokumente_2027.csv`, `scripts/extract_2027.py` und `docs/pruefung/PRUEFBERICHT_HH2027.md` im selben PR angepasst (abgestimmt mit T2); die DB baut T2 nach dem Merge neu.
+  Nach dem Kreistag kommt der Beschluss als eigene Dateien `2027_Beschluss_…` hinzu.
 
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,

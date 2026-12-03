@@ -1,7 +1,7 @@
 # Prüfbericht – Datenbank HH 2027 (PR #6)
 
 **Prüfgegenstand:** `db/haushalt.sqlite` (Schema 0.2) auf Branch `claude/project-thread-y98hhy`, Commit `17c84ca`
-**Quellen:** `raw/pdf/2027_Beschluss_*` (BV 062/2026, Planstand „Vorlage“)
+**Quellen:** `raw/pdf/2027_Vorlage_*` (BV 062/2026, Planstand „Vorlage“)
 **Prüfauftrag:** Christian, 03.12.2026: „Überprüfe die Ergebnisse des Parsers mindestens mit intensiven, unabhängigen Stichproben. Die Datenbasis muss sitzen!“
 **Prüfdatum:** 03.12.2026 · Prüf-Thread „P – Prüfung Parser HH 2027“
 

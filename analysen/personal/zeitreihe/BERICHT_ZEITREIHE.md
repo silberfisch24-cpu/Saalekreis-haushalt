@@ -421,9 +421,9 @@ HH2026_T1 S. 128; HH2027_T1 S. 120) [R]. Alle Werte: `ergebnis/personalbudget_la
 ### 6.1 Personalaufwand je Stelle und Abgleich mit den Tarifsteigerungen
 
 Der Personalaufwand je Stelle zeigt, wie viel vom Stellenplan der Ansatz tatsächlich finanziert. Je besetzter Stelle kostete das
-Personal 2023 im Schnitt aller Ämter 69,4 TEUR, 2024 74,3 TEUR und 2025 78,1 TEUR (+12,5 % in zwei Jahren) [R]. Der Ansatz je
-Soll-Stelle lag 2024 und 2025 dagegen bei nur 70,0 TEUR und steigt bis 2027 auf 75,3 TEUR [R]. Rechnet man den Ansatz gegen die
-tatsächlichen Kosten je besetzter Stelle, deckt er das Soll 2023 zu 94,8 %, 2024 zu 91,9 % und 2025 zu 89,0 % (Gesamtergebnisplan
+Personal 2023 im Schnitt aller Ämter (Summe der Produkte ohne Amt 10 und ohne Sachkonto 502100) 69,4 TEUR, 2024 74,3 TEUR und 2025 78,1 TEUR (+12,5 % in zwei Jahren) [R]. Der Ansatz je
+Soll-Stelle lag 2024 und 2025 dagegen bei nur 70,0 TEUR und steigt bis 2027 auf 75,3 TEUR [R]. Rechnet man auf der Basis des ganzen Gesamtergebnisplans (Zeile 10, mit 502100) den Ansatz je Soll-Stelle gegen die
+tatsächlichen Kosten je besetzter Stelle (74,5 TEUR 2023, 83,9 TEUR 2025), deckt er das Soll 2023 zu 94,8 %, 2024 zu 91,9 % und 2025 zu 89,0 % (Gesamtergebnisplan
 Zeile 10; HH2025_T1 S. 122; HH2026_T1 S. 128; HH2027_T1 S. 120; Stellen HH2027_T1 S. 38) [R]. Treiber ist die wachsende Zahl
 freier Stellen, die nicht mehr voll mitfinanziert werden. Der Anteil sinkt fast im Gleichschritt mit der Besetzungsquote von 90,2 %
 auf 87,8 % [R]. Das ist der rechnerische Kern des Methodenwechsels: 2025 deckt der Ansatz ungefähr die besetzten Stellen, für freie

@@ -8,14 +8,16 @@
 **250 TEUR** unabhängig vom Prozentsatz. Grundeinstellung für Briefing und Auswertungen; im durchsuchbaren Modell frei einstellbar.
 **Anlass (Christian):** Änderungen um wenige hundert Euro sind nicht sinnvoll. Schwerpunkte der Entwicklung ab 2024: Stellenplan
 und Jugendhilfe; darüber hinaus sollen gerade die „versteckten“ Entwicklungen erkannt werden.
-**Vorschlag (noch nicht bestätigt):**
+**Musterprüfungen (Entscheidung Christian, 03.12.2026):** alle fünf Muster plus Sonderregeln Stellenplan/Jugendhilfe;
+**Schwerpunkt Planungsfehler** (Muster 3).
 - Schwelle auch kumuliert 2024–2027 anwenden (schleichende Entwicklung).
 - Muster-Prüfungen: Umschichtung bei stabiler Budgetsumme; systematische Planfehler (Plan-Ist, Nachträge); wandernde Finanzplanung
   (dasselbe Jahr in aufeinanderfolgenden Plänen); neue/verschwundene Positionen ohne Erläuterung.
 - Stellenplan ohne Euro-Schwelle: jede Stellenänderung relevant; zusätzlich Personalaufwand ohne Stellenmehrung, fortgeschriebene
   befristete/Projektstellen.
 - Jugendhilfe: Änderungen ≥ 5 % bei Fallzahl oder Kosten je Fall je Hilfeart; Zerlegung Fallzahl- vs. Kosten-je-Fall-Effekt.
-**Verworfen:** 100 TEUR und 10 % / ab 500 TEUR (Empfehlung Konzept-Thread); 250 TEUR und 10 % / ab 1 Mio. EUR (zu grob).
+**Verworfen:** 100 TEUR und 10 % / ab 500 TEUR (Empfehlung Konzept-Thread); 250 TEUR und 10 % / ab 1 Mio. EUR (zu grob);
+nur Muster 1 und 3; keine Musterprüfung.
 
 ## E-010 · 03.12.2026 · Enge Pflichtdefinition für die Einstufung, Sortierung und Geografie (Entscheidung Christian, Konzept-Thread K)
 **Auftrag (Christian):** Alles identifizieren, was nach enger Definition keine gesetzliche Pflichtaufgabe des Landkreises ist,

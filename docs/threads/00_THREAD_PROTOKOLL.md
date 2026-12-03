@@ -22,6 +22,8 @@
 | T4 | **Analyse Stellenplan & Personal** | Stellen, Mehrungen, Besetzung, Personalaufwand | `analysen/personal/` |
 | T5 | **Freiwillige Leistungen & Einstufung** | Tabelle `aufgabenart`: Pflicht/freiwillig je Position mit Rechtsgrundlage | `analysen/aufgabenart/`, `data/aufgabenart.csv` |
 | T6 | **Dashboard & Darstellung** | Interaktive Auswertungen auf DB-Basis | `dashboard/` |
+| T7 | **Leuna, Kreisumlage & Finanzausgleich** | Wirkungsmodell Gewerbesteuer Leuna → Gewerbesteuerumlage → Kreisumlage → Kreishaushalt, Rückkopplung über FAG LSA | `analysen/leuna_kreisumlage/`, `docs/threads/T7_STATUS.md` |
+| T8 | **Textbericht HH 2027** | Textbericht HH 2027 von oben nach unten, reproduzierbar aus der DB; Fakt / Einstufung / KI-Einschätzung getrennt | `analysen/gesamtbericht/`, `docs/threads/T8_STATUS.md` |
 | K | **Konzept & Entscheidungen** | Konzeptfragen aufbereiten, Entscheidungsvorlagen für Christian; **Entscheidungen trifft nur Christian** | keine eigenen Pfade |
 | P | **Unabhängige Prüfung Datenbasis 2027** | Prüfung der DB-Daten HH 2027 gegen die Original-PDFs, unabhängig von T2 | `docs/pruefung/` |
 | R | **Rechtsgrundlagen LSA** | Rechtliches Hintergrundwissen: Haushaltsrecht der Kommunen und Aufgaben der Landkreise in Sachsen-Anhalt | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/threads/R_STATUS.md` |
@@ -39,7 +41,9 @@ Alle Threads sind Claude-Code-Sessions in der Cloud.
 | `T2 – Parser & Datenbank (HH 2027)` | `T2_AUFTRAG.md` (zunächst nur HH 2027), Status `T2_STATUS.md` | T2 |
 | `T3 – Analyse Jugendhilfe` | `T3_T6_AUFTRAEGE.md`, Status `T3_STATUS.md` | T3 |
 | `T4 – Stellenplan & Personal` | `T3_T6_AUFTRAEGE.md`, Status `T4_STATUS.md` | T4 |
-| `T5 – Einstufung Pflicht/freiwillig` | `T3_T6_AUFTRAEGE.md`, Status `T5_STATUS.md` | T5 |
+| `T5 – Einstufung Pflicht/freiwillig` | `T3_T6_AUFTRAEGE.md` (inkl. Detailauswertung freiwillige Leistungen), Status `T5_STATUS.md` | T5 |
+| `T7 – Leuna, Kreisumlage & Finanzausgleich` | Auftrag laut `T7_STATUS.md`, Status `T7_STATUS.md` | T7 |
+| `T8 – Textbericht HH 2027` | Auftrag laut `T8_STATUS.md`, Status `T8_STATUS.md` | T8 |
 | `K – Konzept & Entscheidungen` | Entscheidungsvorlagen für Christian, Ergebnisse in `docs/03_ENTSCHEIDUNGEN.md` | K |
 | `P – Unabhängige Prüfung Datenbasis 2027` | Prüfbericht `docs/pruefung/` | P |
 | `R – Rechtsgrundlagen LSA` | `docs/06_RECHTSGRUNDLAGEN.md`, Status `R_STATUS.md` | R |

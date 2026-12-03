@@ -23,6 +23,14 @@
 - Abgleich mit `docs/06_RECHTSGRUNDLAGEN.md` (PR #14) übernommen: A-1 bis A-10 und Fundstellen-Feinprüfung; Summe gestaltbar
   unverändert, 31341 von freiwillig nach gestaltbar (106.000 EUR). Skript auf Planstand „Vorlage“ (E-013) umgestellt.
 
+## Detailauswertung freiwillige Leistungen (Auftrag Christian 03.12.2026)
+- `analysen/aufgabenart/freiwillig/`: `objekte.csv` (30 Objekte, 6 Gruppen), `erzeuge_steckbriefe.py`,
+  `STECKBRIEFE.md` (je Objekt Konten 2025–2030, Personal, Investitionen, Fundstellen), `kennzahlen.csv`, `AUSWERTUNG.md` (Text).
+- Befunde (→ T0): Linie 5 Ergebnis 2025 318 TEUR im Konto 54711.531602 nicht durch S. 70–71 erklärt; Klinikum-Zuschuss 2025
+  Vorbericht 2,5 Mio. (S. 19) vs. Konto 2,0 Mio. (S. 301); Musikschulen: Übernahme von Honorarkräften (15,5 Stellen, S. 279) vorbehaltlich Kreistagsbeschluss, Kosten nicht gesondert beziffert.
+- Prüfung P (PR #27, Abschnitt 11) eingearbeitet: S. 279 ergänzt, Linie 5 Landkreisanteil getrennt ausgewiesen, Jugendarbeit an T3 verwiesen.
+- Prüfung durch Thread P vor Merge angefragt.
+
 ## Nächster Schritt
 - Abstimmung mit T2 zur Ansicht „Pflicht/freiwillig“ im Haushaltsatlas.
 - Landesrecht (Prüfliste P-R03 bis P-R08 in 06_RECHTSGRUNDLAGEN) einarbeiten, sobald am Wortlaut geprüft.

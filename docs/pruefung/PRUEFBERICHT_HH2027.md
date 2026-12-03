@@ -278,6 +278,61 @@ SZW-Anteil (8,91 von 13,50 Mio. EUR = 66 %); dass er vollständig auf die Leuna-
 Verwaltung schreibt „hauptsächlich“, ANL3 S. 4). Vorschlag: „Rd. zwei Drittel des Zuwachses entfallen auf die Grundlage
 Schlüsselzuweisungen [F berechnet]; nach ANL3 S. 4 hauptsächlich Folge der Leuna-FAU [F/B].“
 
+## 11. Prüfung PR #25 – T5 Detailauswertung freiwillige Leistungen/Zuwendungen (Commit `e4e0756`, 03.12.2026)
+
+**Urteil: in der vorliegenden Fassung nein, nach einer kleinen Korrektur ja.** Alle Zahlen stimmen. Ein Quellbefund
+(Musikschulen, „kein Planbeleg“) ist durch HH2027_T1 S. 279 widerlegt und muss korrigiert werden (11.4). Die übrigen Punkte
+sind Empfehlungen.
+
+### 11.1 Zahlen gegen PDF (unabhängig mit PyMuPDF aus dem PDF gelesen, nicht aus der DB)
+- **Zuschussbedarf 2025–2030 aller 25 Produkt-Objekte** (Zeile 25 „Ergebnis“ der Teilergebnispläne, Seiten laut
+  `kennzahlen.csv`): 150 von 150 Werten stimmen ✓.
+- **Sachkonten-Tabellen aller Steckbriefe:** 795 Kontozeilen × 6 Jahre gegen die Kontozeilen der Teilergebnispläne:
+  0 Abweichungen ✓.
+- **Konto-Objekte:** Goethe-Theater 28121.531703 410.000 und Museum Petersberg 28121.531801 184.000 in allen Jahren (S. 520);
+  MDV 54711.531600 (S. 618); Klinikum 57311.531506 2.000.000 / 0 (S. 301, auch Anl. 1 S. 96) ✓. Linie 5 netto =
+  531602 − 414114 (S. 618): 3.139.239,58 / 3.344.300 / 3.391.000 / 3.704.000 / 3.835.000 / 3.499.000 ✓.
+- **Kontrollsumme:** 15 freiwillige Produkte 2027 = 10.132.800 EUR (≈ 10.133.000) ✓. Sie ist identisch mit Block A
+  „freiwillig“ in `ergebnis_2027/produkte_2027.csv`; Gruppensummen 2025–2030 und Gesamtsumme (17.469 / 17.500 / 16.920 /
+  17.289 / 17.013 / 18.178 TEUR) nachgerechnet ✓. Musikschulen +619,4 TEUR (+29,6 %), gegenüber Ist 2025 +9,9 % ✓.
+- **Textbelege** wörtlich gefunden: Goethe-Theater Beschluss 76-08/25 vom 07.05.2025, Festbetrag, Landesbedingung (S. 58, 95);
+  Petersberg Übernahmevertrag 07.03.2001, Beschluss 2000/167-11 (S. 58, 95); Fürstenhaus 1.200 TEUR 2030, Bauernmuseum
+  Dachstuhl 100 TEUR (S. 98); Flachdach Mehrzweckhalle Querfurt 570 TEUR 2026 (S. 101); 2. Rettungsweg Wettin 230/360 TEUR
+  (S. 102); Besucher 47.830 / 12.110 / 1.529 (S. 501, 497, 505); Sportförderung 125 TEUR einmalig 2026 (S. 57) ✓.
+
+### 11.2 Vollständigkeit der Objektliste
+- Alle 15 als freiwillig eingestuften Produkte aus `produkte_2027.csv` sind enthalten ✓. 31341 (AsylbLG) ist nach der
+  Umstufung (BERICHT.md, T5_STATUS) richtig in Gruppe 5.
+- **Empfehlung:** Gruppe 5 ist definiert als „Zuwendungen innerhalb von Pflichtaufgaben, deren Höhe oder Form der Landkreis
+  selbst bestimmt“. Die Zuschüsse der Jugendarbeit und Jugendsozialarbeit (36251: 606.000 + 600.000; 36311: 583.600 + 100.000
+  EUR, S. 636–640, Einstufung „Pflicht im Ob, Umfang gestaltbar“) erfüllen diese Definition und sind größer als MDV oder
+  Wohlfahrtspflege. Sie fehlen ohne Abgrenzungssatz. Entweder aufnehmen oder ausdrücklich auf T3 (Jugendhilfe) verweisen.
+
+### 11.3 Quellbefunde Linie 5 und Klinikum
+- **Linie 5:** bestätigt. Konto netto 2025 3.139.239,58 EUR, Zahlung gesamt laut S. 71 RE 2025 2.820.916,00 EUR,
+  Differenz 318.323,58 EUR; S. 70–71 erklärt sie nicht. 2026/2027 stimmt das Konto netto genau mit „Zahlung gesamt“ überein ✓.
+  **Empfehlung:** In Tabelle 2.5 heißt der Wert „netto“, enthält aber 500.000 EUR Landesmittel nach § 8 ÖPNVG (S. 71). Der
+  Landkreisanteil beträgt 2.891.000 EUR. Die Spaltenbezeichnung sollte das sagen („netto der durchgeleiteten
+  Investitionsmittel, inkl. § 8 ÖPNVG“), sonst liest sich die Gruppensumme als reiner Kreisanteil.
+- **Klinikum:** bestätigt. S. 19 nennt „weiteren Investitionszuschuss in Höhe von 2,5 Mio. EUR im HHJ 2025“ (1. Nachtrag);
+  Konto 57311.531506 und Anl. 1 S. 96 zeigen 2.000.000,00 EUR; S. 20 nennt den Minderbedarf. Eine weitere Buchung zum
+  Klinikum in 57311 für 2025 findet sich in der DB nicht. Offen ist der Punkt zu Recht.
+
+### 11.4 Musikschulen – Befund zu korrigieren (freigabehindernd)
+AUSWERTUNG 2.2 und Offener Punkt 3: „Kein Planbeleg für den Personalanstieg 2026→2027 gefunden.“ **Das trifft nicht zu.**
+HH2027_T1 **S. 279** (Anlage zum Stellenplan, befristete Stellen) führt „Musikschullehrer/in, EG 09c, **15,500** Stellen 2027,
+**13,365** tatsächlich besetzt am 01.10. des Vorjahres, bis 31.12.2027, **Übernahme Honorarkräfte, vorbehaltlich
+Kreistagsbeschluss**“. Der Stellenplan selbst bleibt nahezu gleich (S. 205–207: 13,738 / 9,140 / 9,806). Die Mehrkosten
+stehen in den Tarifkonten 501200/503200 (S. 510, 513, 517). Richtig ist nur, dass der *Budgettext* (S. 50, 57) keine
+Begründung nennt. Vorschlag: Fakt S. 279 aufnehmen; Offener Punkt 3 auf „Kreistagsbeschluss zur Übernahme und Kosten der
+15,5 Stellen nicht beziffert“ eingrenzen. Die Einordnung „Rückkehr auf das Ist-Niveau 2025“ wird durch die Besetzung
+13,365 am 01.10.2026 gestützt (die Lehrkräfte waren 2026 schon beschäftigt).
+
+### 11.5 Trennung Fakt / Einordnung / Bewertung
+Durchgängig *Fakt* / *Einordnung* gekennzeichnet. Eine Bewertung gibt es nicht; Abschnitt 5 überlässt sie ausdrücklich
+Christian ✓. Die Einordnungen (z. B. „Rückkehr auf das Ist-Niveau“, 61 % des Anstiegs; „Ausschläge sind Bauunterhaltung“)
+sind rechnerisch bzw. mit Fundstellen gedeckt.
+
 ## Werkzeuge (Reproduktion)
 
 Aus einem Checkout von PR #6 (DB und PDFs), z. B.:

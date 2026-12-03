@@ -1,0 +1,31 @@
+nr;gruppe;typ;schluessel;titel;suchbegriffe;hinweis
+1;1 Kultur und Museen;produkt;25212;Burg Querfurt;Burg Querfurt|Burganlage;
+2;1 Kultur und Museen;produkt;25211;Kulturhistorisches Museum Schloss Merseburg;Schloss Merseburg|Kulturhistorisches Museum;
+3;1 Kultur und Museen;produkt;25213;Kreisbauernmuseum;Bauernmuseum;
+4;1 Kultur und Museen;produkt;28121;Kulturförderung (gesamt);Kulturförderung|Kultur und Heimatpflege;
+5;1 Kultur und Museen;konto;28121.531703;Goethe-Theater Bad Lauchstädt (Zuschuss);Goethe-Theater|Kuranlagen;Zuschuss an die Historische Kuranlagen und Goethe-Theater Bad Lauchstädt GmbH, Teil von 28121
+6;1 Kultur und Museen;konto;28121.531801;Museum Petersberg (Zuschuss);Museum Petersberg|Erholungsgebiet Petersberg;Zuschuss an den Förderverein Erholungsgebiet Petersberg e. V., Teil von 28121
+7;2 Musikschulen und Volkshochschule;produkt;26311;Kreismusikschule „J. J. Quantz“ Merseburg;Musikschule;
+8;2 Musikschulen und Volkshochschule;produkt;26312;Kreismusikschule Außenstelle Querfurt;Musikschule;
+9;2 Musikschulen und Volkshochschule;produkt;26313;Kreismusikschule „Carl Loewe“ Halle;Carl Loewe|Musikschule;
+10;2 Musikschulen und Volkshochschule;produkt;27111;Kreisvolkshochschule Saalekreis;Volkshochschule|KVHS;
+11;3 Wirtschaft, Tourismus, Breitband;produkt;57111;Wirtschaftsförderung;Wirtschaftsförderung|LEADER;
+12;3 Wirtschaft, Tourismus, Breitband;produkt;57511;Tourismus;Tourismus|Radverkehr;
+13;3 Wirtschaft, Tourismus, Breitband;produkt;53611;Breitband und Digitalisierung;Breitband;
+14;4 Weitere freiwillige Aufgaben;produkt;11183;Kommunikation/Öffentlichkeitsarbeit;Öffentlichkeitsarbeit|Bürgerbeteiligung;
+15;4 Weitere freiwillige Aufgaben;produkt;11114;Demografiebeauftragter;Demografie;
+16;4 Weitere freiwillige Aufgaben;produkt;35172;Stabsstelle Soziale Steuerung;Soziale Steuerung;
+17;4 Weitere freiwillige Aufgaben;produkt;42111;Förderung des Sports;Sportverbände|Sportförderung;
+18;5 Vergleichbare Zuwendungen in Pflichtaufgaben;konto;54711.531602,-54711.414114;Straßenbahn Linie 5 (HAVAG);Linie 5|HAVAG;ÖPNV ist Pflicht im Ob; Linie 5 ist eine einzelne Leistung im gestaltbaren Umfang. Kontozuordnung rechnerisch belegt (siehe Steckbrief)
+19;5 Vergleichbare Zuwendungen in Pflichtaufgaben;konto;54711.531600;Gesellschafterzuschuss Mitteldeutscher Verkehrsverbund (MDV);MDV|Mitteldeutsche;
+20;5 Vergleichbare Zuwendungen in Pflichtaufgaben;konto;57311.531506;Investitionszuschuss Carl-von-Basedow-Klinikum;Klinikum;
+21;5 Vergleichbare Zuwendungen in Pflichtaufgaben;produkt;33111;Förderung der Wohlfahrtspflege und Behindertenfahrdienst;Wohlfahrtspflege|Wohlfahrtsverbände;
+22;5 Vergleichbare Zuwendungen in Pflichtaufgaben;produkt;31341;Arbeitsgelegenheiten § 5 AsylbLG;Arbeitsgelegenheiten|Arbeitsangelegenheiten;
+23;6 Liegenschaften mit Mischnutzung;produkt;42411;Merseburger Rischmühlen-Halle;Rischmühlen;Schulsport Pflicht, Vereinssport freiwillig
+24;6 Liegenschaften mit Mischnutzung;produkt;42412;Mehrzweckhalle Querfurt;Mehrzweckhalle;Schulsport Pflicht, Vereinssport freiwillig
+25;6 Liegenschaften mit Mischnutzung;produkt;42413;Turnhalle Dürerstraße Merseburg;Dürerstraße;Schulsport Pflicht, Vereinssport freiwillig
+26;6 Liegenschaften mit Mischnutzung;produkt;42414;Sporthalle Wettin;Sporthalle Wettin;Schulsport Pflicht, Vereinssport freiwillig
+27;6 Liegenschaften mit Mischnutzung;produkt;42415;Sporthalle Landsberg;Sporthalle Landsberg;Schulsport Pflicht, Vereinssport freiwillig
+28;6 Liegenschaften mit Mischnutzung;produkt;42416;Zweifeldsporthalle Bad Dürrenberg;Bad Dürrenberg;Schulsport Pflicht, Vereinssport freiwillig
+29;6 Liegenschaften mit Mischnutzung;produkt;36711;Schülerwohnheim Leuna;Schülerwohnheim;Pflicht nur für Fachklassen, sonst freiwillig (Angabe Verwaltung)
+30;6 Liegenschaften mit Mischnutzung;produkt;36712;Schülerwohnheim Burg Wettin;Schülerwohnheim;Pflicht nur für Kunstklassen, sonst freiwillig (Angabe Verwaltung)

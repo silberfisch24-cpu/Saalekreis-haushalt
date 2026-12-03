@@ -41,3 +41,11 @@ B39,Finanzmittelbestand Leuna 31.12.2025,2025,130735.2,TEUR,HH2027_ANL3_ANH1,1,F
 B40,Defizit Ergebnisplan Leuna (Plan),2026,25530005.00,EUR,HH2027_ANL3_ANH3_1,32,Fakt (Scan),GewSt ab 2026 dauerhaft rd. 20 Mio. EUR niedriger lt. Unternehmen
 B41,Abschöpfungsquote Kreisumlage Leuna 2018–2025,2025,51.50,%,HH2027_ANL3,4,Fakt,Durchschnitt aller Gemeinden 40.76 %
 B42,Ergebnisplan Landkreis Fehlbetrag (Plan),2027,-35019.9,TEUR,HH2027_ANL3,8,Fakt,
+B43,Umlagegrundlage SKZ Grundsteuer A (alle Gemeinden),2026,2451751,EUR,HH2027_ANL3,3,Fakt,
+B44,Umlagegrundlage SKZ Grundsteuer A (alle Gemeinden),2027,1663674,EUR,HH2027_ANL3,3,Fakt,vorläufig (StaLa 28.09.2026)
+B45,Umlagegrundlage SKZ Grundsteuer B (alle Gemeinden),2026,21692686,EUR,HH2027_ANL3,3,Fakt,
+B46,Umlagegrundlage SKZ Grundsteuer B (alle Gemeinden),2027,17221443,EUR,HH2027_ANL3,3,Fakt,vorläufig (StaLa 28.09.2026)
+B47,Umlagegrundlage SKZ Gemeindeanteil Einkommensteuer (alle Gemeinden),2026,72678692,EUR,HH2027_ANL3,3,Fakt,
+B48,Umlagegrundlage SKZ Gemeindeanteil Einkommensteuer (alle Gemeinden),2027,77920390,EUR,HH2027_ANL3,3,Fakt,vorläufig (StaLa 28.09.2026)
+B49,Umlagegrundlage SKZ Gemeindeanteil Umsatzsteuer (alle Gemeinden),2026,14619354,EUR,HH2027_ANL3,3,Fakt,
+B50,Umlagegrundlage SKZ Gemeindeanteil Umsatzsteuer (alle Gemeinden),2027,15453271,EUR,HH2027_ANL3,3,Fakt,vorläufig (StaLa 28.09.2026)

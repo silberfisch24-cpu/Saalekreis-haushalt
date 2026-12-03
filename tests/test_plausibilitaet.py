@@ -374,7 +374,122 @@ def anlagen_summen(con):
                 tot = V[zid]
     out.append(_r("Summenprüfung", "Anl. 3 Investitionsprogramm: Gesamteinnahmen Hochbau = Σ Zuwendungen (234…)",
                   tot is not None and gleich(ein, tot), f"Σ {dict(ein)} / gedruckt {tot and dict(tot)}", dokument_id="HH2027_T1", seite=109))
+    out += anlagen_tiefbau_zuschuesse(con, Z, V, gleich)
     return out
+
+
+def anlagen_tiefbau_zuschuesse(con, Z, V, gleich):
+    """Anl. 1 Zuschüsse, Anl. 2 und Anl. 3 Tiefbau: gedruckte Summen gegen die Einzelzeilen. Die Prüfung je Maßnahme
+    (Ausgaben − Zuweisungen = „Zuschuss“) fängt Zeilen, die einer benachbarten Maßnahme zugeordnet wurden."""
+    out = []
+    neg = lambda c: collections.Counter({j: -v for j, v in c.items()})
+    # Anl. 1: Σ Einzelposten = „Gesamtzuschuss für freiwillige Aufgaben“; Obersumme = Σ ihrer „darunter“-Zeilen
+    det, ges, ober, seite_ges = collections.Counter(), None, [], None
+    for zid, anl, seite, bez, sk, typ in Z:
+        if anl != "Anl1_Zuschuesse":
+            continue
+        if typ == "Detail":
+            det.update(V[zid])
+        elif bez.startswith("Gesamtzuschuss"):
+            ges, seite_ges = V[zid], seite
+        else:
+            ober.append((zid, bez, seite))
+    out.append(_r("Summenprüfung", "Anl. 1 Zuschüsse: Σ Einzelposten (ohne Summenzeilen) = „Gesamtzuschuss für freiwillige Aufgaben“",
+                  ges is not None and gleich(det, ges), f"Σ {dict(det)} / gedruckt {ges and dict(ges)}",
+                  dokument_id="HH2027_T1", seite=seite_ges))
+    for (zid, bez, seite) in ober:
+        # Obersumme = Σ der unmittelbar folgenden darunter-Gruppe (erste Zeile „darunter:“, Ende bei Gleichstand)
+        folgende = [z for z in Z if z[0] > zid and z[1] == "Anl1_Zuschuesse"]
+        s, treffer = collections.Counter(), False
+        for z in folgende:
+            s.update(V[z[0]])
+            if gleich(s, V[zid]):
+                treffer = True
+                break
+        out.append(_r("Summenprüfung", f"Anl. 1 Zuschüsse: Obersumme „{bez[:50]}“ = Σ der darunter-Zeilen", treffer,
+                      f"gedruckt {dict(V[zid])}", dokument_id="HH2027_T1", seite=seite))
+    # Anl. 2 Tiefbau (S. 103–105): Σ Maßnahmen = „5221 Summe“
+    s, t, st = collections.Counter(), None, None
+    for zid, anl, seite, bez, sk, typ in Z:
+        if anl == "Anl2_Erhaltung" and 103 <= seite <= 105:
+            if typ == "Detail":
+                s.update(V[zid])
+            elif bez.endswith("Summe"):
+                t, st = V[zid], seite
+    out.append(_r("Summenprüfung", "Anl. 2 Erhaltungsaufwand Tiefbau: Σ Maßnahmen = „5221 Summe“", t is not None and gleich(s, t),
+                  f"Σ {dict(s)} / gedruckt {t and dict(t)}", dokument_id="HH2027_T1", seite=st))
+    # Anl. 3 Tiefbau (S. 110–112): je Maßnahme Ausgaben − Zuweisungen (23…) − Anteil Dritter (…H) = „Zuschuss“;
+    # Rekapitulation je Sachkonto = Σ Maßnahmenzeilen; „Zuschuss Tiefbau gesamt“ = Σ Rekap-Ausgaben − Σ Rekap-Einnahmen
+    # (die Rekapitulation enthält zusätzlich die pauschalen Zuweisungen nach FAG, die keiner Maßnahme zugeordnet sind)
+    mn = dict(con.execute("SELECT zeile_id, massnahme_nr FROM anlage_zeile WHERE anlage='Anl3_Investitionen'"))
+    je, ok, bad = collections.defaultdict(collections.Counter), 0, []
+    gesamt, rekap, rekap_ist, rekap_saldo = None, collections.defaultdict(collections.Counter), {}, collections.Counter()
+    stadt_land = None
+    letzte = None
+    for zid, anl, seite, bez, sk, typ in Z:
+        if anl != "Anl3_Investitionen":
+            continue
+        konto = sk + ("H" if re.search(r"\b\d{6}H\b", bez) else "")
+        abzug = sk.startswith("234") or konto.endswith("H")
+        if typ == "Detail":
+            je[mn[zid]].update(neg(V[zid]) if abzug else V[zid])
+            letzte = mn[zid]
+            if seite >= 110:
+                rekap["096200" if konto == "096201" else konto].update(V[zid])  # Rekap fasst 096201 unter 096200
+        elif bez.startswith("Zuschuss") and not re.match(r"^Zuschuss \w+ gesamt", bez) and bez != "Zuschuss Hochbau":
+            # „Zuschuss“ (ggf. mit angehängter Überschrift des nächsten Objekts) gilt der unmittelbar vorangehenden Maßnahme
+            (ok := ok + 1) if gleich(je[letzte], V[zid]) else bad.append((seite, letzte, dict(je[letzte]), dict(V[zid])))
+        elif seite < 110:
+            continue
+        elif bez.startswith("Zuschuss Tiefbau gesamt"):
+            gesamt = (V[zid], seite)
+        elif typ == "Summe" and re.match(r"^\d{6}H?\b", bez):
+            k2 = bez.split()[0]
+            rekap_ist[(k2, bez)] = V[zid]
+            if bez.endswith("Stadt und Land"):
+                stadt_land = (V[zid], seite)  # 2028 bereits in der FAG-Zeile enthalten (s. Befund unten)
+                continue
+            rekap_saldo.update(neg(V[zid]) if (k2.startswith("23") or k2.endswith("H")) else V[zid])
+    out.append(_r("Summenprüfung", "Anl. 3 Hoch- und Tiefbau: je Maßnahme Ausgaben − Zuweisungen (234…) − Anteil Dritter = „Zuschuss“", ok > 0 and not bad,
+                  f"{ok} Maßnahmen bestätigt, {len(bad)} Abweichungen {bad[:3]}", dokument_id="HH2027_T1", seite=110))
+    fag = next((v for (k2, b), v in rekap_ist.items() if "FAG" in b), None)
+    if stadt_land and fag:
+        out.append(_r("Befund Quelle", "Anl. 3 Tiefbau Rekapitulation: Zeile „Zuwendungen vom Land - Stadt und Land“",
+                      False, f"Rekap-Zeile Stadt und Land {dict(stadt_land[0])}; FAG-Zeile {dict(fag)} 2028 rechnerisch = 2.421,1 + 2.754,1 TEUR "
+                      f"(5.175,2 TEUR); „Zuschuss Tiefbau gesamt“ stimmt nur ohne "
+                      f"gesonderten Abzug der Stadt-und-Land-Zeile", dokument_id="HH2027_T1", seite=stadt_land[1]))
+    out.append(_r("Summenprüfung", "Anl. 3 Tiefbau: Rekapitulation Ausgaben − Einnahmen (ohne Zeile Stadt und Land) = „Zuschuss Tiefbau gesamt“",
+                  gesamt is not None and gleich(rekap_saldo, gesamt[0]),
+                  f"Σ {dict(rekap_saldo)} / gedruckt {gesamt and dict(gesamt[0])}", dokument_id="HH2027_T1", seite=gesamt and gesamt[1]))
+    # FAG-Pauschale hat keine Maßnahmenzeilen; zusammengefasst werden die übrigen Konten verglichen
+    nach_konto = collections.defaultdict(collections.Counter)
+    for (k2, bez), v in rekap_ist.items():
+        if "FAG" not in bez:
+            nach_konto[k2].update(v)
+    rekap_ist = nach_konto
+    rb = [(k, dict(rekap[k]), dict(v)) for k, v in rekap_ist.items() if not gleich(rekap[k], v)]
+    out.append(_r("Summenprüfung", "Anl. 3 Tiefbau: Rekapitulation je Sachkonto = Σ Maßnahmenzeilen (ohne FAG-Pauschale)", bool(rekap_ist) and not rb,
+                  f"{len(rekap_ist) - len(rb)} von {len(rekap_ist)} Sachkonten bestätigt {rb[:3]}", dokument_id="HH2027_T1", seite=112))
+    return out
+
+
+def massnahmen_zuordnung(con):
+    """Maßnahmen-Nr. eindeutig je Zeile: Die vergebene Nummer steht in der eigenen Kopf- bzw. Bezeichnungszeile, und keine
+    Bezeichnung enthält zusätzlich eine abweichende Maßnahmen-Nr. (Zeichen für eine verschobene Nachbarzeile)."""
+    nr = re.compile(r"(?<![\d])(\d{2}\.\d{4,5})(?![\d,])")
+    norm = lambda t: (t or "").replace(" - ", "-").replace(" -", "-").replace("- ", "-")
+    fremd, fehlt, n = [], [], 0
+    for zid, anl, seite, kon, bez, m in con.execute("""SELECT zeile_id, anlage, seite, kontext, bezeichnung, massnahme_nr
+            FROM anlage_zeile WHERE massnahme_nr IS NOT NULL AND anlage IN ('Anl2_Erhaltung','Anl3_Investitionen')"""):
+        n += 1
+        if m not in nr.findall(norm(kon)) + nr.findall(norm(bez)):
+            fehlt.append((seite, zid, m))
+        if any(x != m for x in nr.findall(norm(bez))):
+            fremd.append((seite, zid, m, bez[:40]))
+    return [_r("Zuordnung", "Anl. 2/3: Maßnahmen-Nr. steht in der eigenen Kopf-/Bezeichnungszeile", not fehlt,
+               f"{n} Zeilen, {len(fehlt)} ohne Beleg der Nummer {fehlt[:5]}", dokument_id="HH2027_T1", seite=97),
+            _r("Zuordnung", "Anl. 2/3: keine Bezeichnung enthält eine zweite, abweichende Maßnahmen-Nr.", not fremd,
+               f"{n} Zeilen, {len(fremd)} mit fremder Nummer {fremd[:5]}", dokument_id="HH2027_T1", seite=97)]
 
 
 def aemter(con):
@@ -418,7 +533,7 @@ def aemter(con):
 def alle_pruefungen(con):
     res = []
     for fn in (ergebnisplan_identitaeten, summen_hierarchie, finanzplan_identitaeten, abgleich_vorlage, abgleich_anl2,
-               stellenplan, vollstaendigkeit, anlagen, anlagen_summen, aemter, befunde_quelle):
+               stellenplan, vollstaendigkeit, anlagen, anlagen_summen, massnahmen_zuordnung, aemter, befunde_quelle):
         res.extend(fn(con))
     return res
 
@@ -426,7 +541,7 @@ def alle_pruefungen(con):
 if __name__ == "__main__":
     con = sqlite3.connect(ROOT / "db" / "haushalt.sqlite")
     res = alle_pruefungen(con)
-    fehler = [r for r in res if r["ergebnis"] != "ok" and r["art"] in ("Summenprüfung", "Abgleich", "Vollständigkeit")]
+    fehler = [r for r in res if r["ergebnis"] != "ok" and r["art"] in ("Summenprüfung", "Abgleich", "Vollständigkeit", "Zuordnung")]
     for r in res:
         mark = "OK " if r["ergebnis"] == "ok" else ("!! " if r in fehler else "-- ")
         print(f"{mark}[{r['art']}] {r['bezug']}: {r['befund'][:220]}")

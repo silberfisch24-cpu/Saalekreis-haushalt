@@ -35,6 +35,7 @@ ANLAGEN = [  # (kürzel, Titel-Regex, plan, Faktor in EUR)
 ENDE = r"^(Produktübersicht|Gesamthaushalt|Stellenplan|Ergebnisplan|Teilergebnisplan)"
 YEAR = re.compile(r"^\(?(20\d\d)\s?\)?:?$")
 ZWISCHEN = re.compile(r"^(Gesamtausgaben|Zuwendungen|Zuschuss|Ausgaben)\b[^:]{0,40}:$")  # Anl. 4: „Zuschuss Schulen:“
+BLOCK = re.compile(r"^(54211\.)?\d\d\.(\d{4,5})?$")  # Tiefbau-Maßnahmenkopf: „02.0050“, „02.“, „54211.02.0016“
 SUMME = re.compile(r"(gesamt|Summe|Zwischensumme|insgesamt)\b", re.I)
 ZFIELDS = ["zeile_id", "dokument_id", "seite", "anlage", "kontext", "bezeichnung", "bemerkung", "produkt_nr",
            "sachkonto", "massnahme_nr", "zeilentyp"]
@@ -115,7 +116,8 @@ def art_of(c, hj, plan):
 def ids(text):
     t = text.replace(" - ", "-").replace(" -", "-").replace("- ", "-")
     p = re.search(r"(?<![\d.])([1-6]\d{4})(?![\d,])", t)
-    s = re.search(r"(?<![\d.])Q?(\d{6})(?![\d,])", t)
+    # Sachkonto frei stehend oder als „Produkt.Sachkonto“ (11111.531800, 11171.Q096100)
+    s = re.search(r"(?:(?<=\d{5}\.)|(?<![\d.]))Q?(\d{6})(?![\d,])", t)
     m = re.search(r"(?<![\d])(\d{2}\.\d{4,5})(?![\d,])", t)
     return (p.group(1) if p else None, s.group(1) if s else None, m.group(1) if m else None)
 
@@ -197,16 +199,52 @@ def parse(pdf, dok, hj=None):
                     anchors.append(dict(top=top, l=l, vals=vals, extra=[]))
                 else:
                     texts.append((top, l))
+            # Tiefbau (Anl. 2 S. 103 ff., Anl. 3 S. 110 ff.): Blocksatz je Maßnahme. Die Kopfzeile „02.0050 K 2151 …“ bzw.
+            # „54211.02.0016 K 2119 …“ eröffnet den Block; alle Zeilen bis zur nächsten Kopfzeile gehören zur Maßnahme.
+            blocks = sorted(top for top, l in lns if (hb is None or top > hb + 1) and l and l[0][1] < 60
+                            and BLOCK.match(l[0][0])) if k in ("Anl2_Erhaltung", "Anl3_Investitionen") else []
+            if blocks:
+                hdr_last = next(line_text(l) for top, l in lns if top == blocks[-1])
+                blk = lambda top: max([b for b in blocks if b <= top + 1], default=None)
+                for top, l in texts:
+                    if not anchors:
+                        continue
+                    b = blk(top)
+                    if top in blocks:  # Kopfzeile: Kontext ab der ersten Wertezeile des Blocks
+                        nxt = [a for a in anchors if blk(a["top"]) == b]
+                        if nxt:
+                            min(nxt, key=lambda a: a["top"]).setdefault("ctx_before", []).append((top, line_text(l)))
+                        continue
+                    same = [a for a in anchors if blk(a["top"]) == b]
+                    above = [a for a in same if a["top"] < top]
+                    below = [a for a in same if a["top"] > top]
+                    if above and (not below or k == "Anl3_Investitionen"):
+                        max(above, key=lambda a: a["top"])["extra"].append((top, l))  # Fortsetzung der Erläuterung
+                    elif below:
+                        min(below, key=lambda a: a["top"])["extra"].append((top, l))  # Text vor der Wertezeile
+                for a in anchors:
+                    if a["top"] in blocks:  # Kopfzeile trägt selbst Werte
+                        a.setdefault("ctx_before", []).append((a["top"], line_text(a["l"])))
+                    a["block"] = blk(a["top"])
+                texts = []
             for top, l in texts:
                 if not anchors:
                     continue
+                t = line_text(l)
                 a = min(anchors, key=lambda a: abs(a["top"] - top))
                 left = l[0][1] < x_first - 120 if len(l) else False
                 pid = ids(line_text(l))
                 # Kontextzeile: Kennung am linken Rand und nächste Wertezeile liegt nicht direkt daneben
-                if (pid[0] or pid[2] or re.match(r"^(VG|Teilhaushalt|\d{5} B\d\d)", line_text(l))) and \
+                # Anl. 2: Objektüberschrift ohne Kennung (Schule, Museum …) am linken Rand, links der Kennungsspalte
+                # (gilt ab der nächsten Wertezeile darunter, nicht für eine darüberstehende Summenzeile)
+                objekt = k == "Anl2_Erhaltung" and l[0][1] < 34 and not pid[1] and \
+                    not t.startswith(("HH-Vermerk", "Sachkonto"))
+                below = [b for b in anchors if b["top"] - top > 4]
+                if objekt and below:
+                    min(below, key=lambda b: b["top"]).setdefault("ctx_before", []).append((top, t))
+                elif (pid[0] or pid[2] or re.match(r"^(VG|Teilhaushalt|\d{5} B\d\d)", t)) and \
                         a["top"] - top > 4 and l[0][1] < x_first - 150:
-                    a.setdefault("ctx_before", []).append((top, line_text(l)))
+                    a.setdefault("ctx_before", []).append((top, t))
                 elif abs(a["top"] - top) <= 13:
                     a["extra"].append((top, l))
             for a in sorted(anchors, key=lambda a: a["top"]):
@@ -220,19 +258,44 @@ def parse(pdf, dok, hj=None):
                             continue
                         (bem if w[1] > x_last - 4 else bez).append(w[0])
                 bez_t = re.sub(r"^[()]+\s+", "", " ".join(bez).strip())  # Klammerreste aus Grafikelementen
-                pr, sk, mn = ids(bez_t)
-                kp, ks, km = ids(kontext or "")
-                zid += 1
                 typ = "Summe" if SUMME.search(bez_t) or ZWISCHEN.match(bez_t) else "Detail"
-                zeilen.append(dict(zeile_id=zid, dokument_id=dok, seite=pno, anlage=k, kontext=kontext,
+                ctx = kontext  # im Blocksatz vor der ersten Kopfzeile: Fortsetzung der Maßnahme von der Vorseite
+                if "block" in a and (SUMME.search(bez_t) or re.match(r"^VE\b", bez_t)):
+                    ctx = None  # Gesamtsumme bzw. VE-Gesamtvermerk: keiner Maßnahme zugeordnet
+                pr, sk, mn = ids(bez_t)
+                kp, ks, km = ids(ctx or "")
+                if "block" in a and ctx:
+                    mn = km  # Maßnahme = Kopfzeile des Blocks
+                zid += 1
+                zeilen.append(dict(zeile_id=zid, dokument_id=dok, seite=pno, anlage=k, kontext=ctx,
                                    bezeichnung=bez_t, bemerkung=" ".join(bem).strip() or None,
                                    produkt_nr=pr or kp, sachkonto=sk or ks, massnahme_nr=mn or km, zeilentyp=typ))
                 for c, w in a["vals"]:
                     werte.append(dict(zeile_id=zid, dokument_id=dok, seite=pno, anlage=k, plan=plan, jahr=c[2],
                                       art=art_of(c, hj, plan), spalte=cols.index(c) + 1,
                                       betrag_eur=round(to_num(w[0]) * faktor, 2), roh=w[0]))
+            if blocks:
+                kontext = hdr_last  # letzte Maßnahme der Seite kann auf der Folgeseite weiterlaufen
+    zeilentypen_anl1(zeilen)
     zeilentypen_anl3(zeilen)
     return zeilen, werte
+
+
+def zeilentypen_anl1(zeilen):
+    """Zuschussliste: „Gesamtzuschuss …“ und Obersummen mit folgender „darunter:“-Aufgliederung als 'Summe'
+    (Obersumme 41431 = Σ der fünf darunter-Zeilen, S. 96); eingerückte Einzelposten ohne eigene Kennung stehen
+    unter Produkt/Sachkonto der vorangehenden Zeile."""
+    a1 = [z for z in zeilen if z["anlage"] == "Anl1_Zuschuesse"]
+    eltern = None
+    for i, z in enumerate(a1):
+        b = z["bezeichnung"]
+        if b.startswith("Gesamtzuschuss") or (i + 1 < len(a1) and a1[i + 1]["bezeichnung"].startswith("darunter:")):
+            z["zeilentyp"] = "Summe"
+        if z["produkt_nr"] or z["sachkonto"]:
+            eltern = z
+        elif z["zeilentyp"] == "Detail" and eltern:
+            z["produkt_nr"], z["sachkonto"] = eltern["produkt_nr"], eltern["sachkonto"]
+            z["kontext"] = eltern["bezeichnung"]
 
 
 def zeilentypen_anl3(zeilen):
@@ -241,6 +304,11 @@ def zeilentypen_anl3(zeilen):
     a3 = [z for z in zeilen if z["anlage"] == "Anl3_Investitionen"]
     for i, z in enumerate(a3):
         b = z["bezeichnung"]
+        m = re.match(r"^Zuschuss (?!\w+ gesamt)(?!Hochbau$)(.+)$", b)
+        if m and i + 1 < len(a3):
+            # Überschrift des nächsten Objekts steht im Druck in derselben Zeile wie „Zuschuss“ der vorigen Maßnahme
+            z["bezeichnung"] = b = "Zuschuss"
+            a3[i + 1]["kontext"] = m.group(1)
         if b.startswith("Zuschuss") or re.match(r"^(Gesamtausgaben|Gesamteinnahmen) ", b) or \
                 b == "Erwerb Grund und Boden/Gebäude":
             z["zeilentyp"] = "Summe"
@@ -251,6 +319,7 @@ def zeilentypen_anl3(zeilen):
             j = i - 1
             while j >= 0 and a3[j]["seite"] == z["seite"] and a3[j]["bezeichnung"] != "Zuschuss":
                 a3[j]["zeilentyp"] = "Summe"
+                a3[j]["kontext"] = a3[j]["massnahme_nr"] = None  # Rekapitulation gehört zu keiner Maßnahme
                 j -= 1
 
 

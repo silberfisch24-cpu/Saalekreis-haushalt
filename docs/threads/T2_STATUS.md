@@ -13,7 +13,7 @@
 - Neu: Ämter/Stabsstellen (Berechtigungsbudgets lt. S. 15) mit Produktzuordnung → Auswertung je Amt (Ergebnis, Stellen).
 - Recherche: Volltextsuche über Seiten, Produktinformationen und Objekte (Produkt, Sachkonto, Amt, Maßnahme, Anlagenzeile);
   Kommandozeile `scripts/suche.py`.
-- Prüfungen: 80 automatische Plausibilitätsprüfungen (0 Fehler, Quellbefunde dokumentiert), unabhängige Stichprobe
+- Prüfungen: 89 automatische Plausibilitätsprüfungen (0 Fehler, Quellbefunde dokumentiert), unabhängige Stichprobe
   (1.351 Werte, zweites Werkzeug pdftotext, mit Spalten-/Jahresprüfung) und Vollerhebung aller Anlagenzeilen.
 
 ## Ergebnisse (Dateien)
@@ -44,7 +44,26 @@ Ablauf (Repo-Root): `python3 -I scripts/extract_2027.py` → `python3 -I scripts
 - Stellenplan: Summenzeilen je Spalte, Teilstellenpläne = Gesamtstellenplan, Vorbericht-Übersicht = Stellenplan,
   Produktblatt-VbE = Teilstellenplan (131 von 135 identisch).
 - Anlagen: Anl. 2 Objektsummen (32), Anl. 4 Gesamtsummen, Anl. 3 Gesamteinnahmen Hochbau, VE-Übersicht = Teilfinanzpläne.
+- Anlagen (neu nach Prüf-Thread P): Anl. 1 Σ Einzelposten = Gesamtzuschuss (3 Jahre) und Obersumme 41431 = Σ darunter;
+  Anl. 2 Tiefbau Σ = „5221 Summe“; Anl. 3 je Maßnahme Ausgaben − Zuweisungen = „Zuschuss“ (35 Maßnahmen Hoch- und Tiefbau),
+  Tiefbau-Rekapitulation je Sachkonto und „Zuschuss Tiefbau gesamt“; Maßnahmen-Nr. steht in der eigenen Kopfzeile und
+  keine Bezeichnung trägt eine fremde Nummer (267 Zeilen).
 - Stichprobe: 1.349 von 1.351 Werten automatisch bestätigt, 2 manuell (Umbruch im Druck, Druckfehler); Anlagen 655/655 Zeilen.
+
+## Korrekturen nach unabhängiger Prüfung (Thread P, 03.12.2026)
+Nur Zuordnungen/Bezeichnungen der Anlagenzeilen; alle 2.915 Anlagenwerte (Beträge, Jahre) vor und nach der Korrektur identisch.
+- Anl. 2 Hochbau (S. 97–102): Objektüberschriften ohne Kennung (Schulen, Museen, Hallen) als Kontext erkannt (106 Zeilen trugen
+  fälschlich „VG Burg-Café - 18 (Wettin)“); Zeile „521102 Erhöhter Erhaltungsaufwand“ S. 98 erhält Produkt 24321.
+- Anl. 2 Tiefbau (S. 103–105) und Anl. 3 Tiefbau (S. 110–112): Blocksatz je Maßnahme – Maßnahmen-Nr. und Sachkonto stammen
+  aus der eigenen Kopfzeile (vorher teils Nummer der Nachbarzeile, z. B. 16,2 TEUR jetzt 02.0059; 865,0 TEUR jetzt 02.0002 K 2064;
+  S. 103 Konto 522100 statt 522110); Maßnahme 02.0080 läuft über den Seitenwechsel; Rekapitulationszeilen ohne Maßnahme.
+- Anl. 1 Zuschüsse (S. 95–96): „Gesamtzuschuss für freiwillige Aufgaben“ und Obersumme „41431 Gesundheitshilfe – freiwillige
+  Leistungen“ als Summe (Σ Einzelposten 2027 = 3.590.950 € wie gedruckt; die Obersumme 94.700 € = Σ der fünf darunter-Zeilen,
+  daher bleiben die darunter-Zeilen Einzelposten); Sachkonto aus „Produkt.Sachkonto“ (74 Zeilen ergänzt); eingerückte Posten
+  ohne eigene Kennung stehen unter Produkt/Sachkonto der Zeile darüber.
+- Anl. 3 Hochbau: Objektüberschrift, die im Druck in der „Zuschuss“-Zeile der vorigen Maßnahme steht, als Kontext der nächsten Zeile.
+- Neuer Quellbefund: Anl. 3 Tiefbau Rekapitulation S. 112 – FAG-Zeile 2028 = 2.421,1 + 2.754,1 TEUR (= Zeile „Stadt und Land“);
+  „Zuschuss Tiefbau gesamt“ stimmt nur ohne gesonderten Abzug der Stadt-und-Land-Zeile.
 
 ## Befunde (→ T0, für `docs/05_OFFENE_PUNKTE.md`)
 Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.

@@ -1,46 +1,46 @@
 zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachkonto,massnahme_nr,zeilentyp
-1,HH2027_T1,95,Anl1_Zuschuesse,,11111.531800 politische Verbände,Ring politischer Jugend,11111,,,Detail
-2,HH2027_T1,95,Anl1_Zuschuesse,,11112.527113-13.0007 Veranstaltungen Personalrat (ohne Personal- und Bewirtschaftungskosten),Gesundheitstag,11112,,13.0007,Detail
-3,HH2027_T1,95,Anl1_Zuschuesse,,11112.527113-13.0008 Veranstaltungen/Projekte Gleichstellungsbeauftragte (ohne Personal- und Bewirtschaftungskosten),,11112,,13.0008,Detail
-4,HH2027_T1,95,Anl1_Zuschuesse,,11131.527100 Kinderweihnachtsfeier,,11131,,,Detail
-5,HH2027_T1,95,Anl1_Zuschuesse,,11183.527100 Sommerempfang (ohne Personal- und Bewirtschaftungskosten),,11183,,,Detail
-6,HH2027_T1,95,Anl1_Zuschuesse,,Willkommensveranstaltung für Einzubürgernde (ohne Personal- und Bewirtschaftungskosten),,,,,Detail
-7,HH2027_T1,95,Anl1_Zuschuesse,,Ausrichtung 178. Sitzung Wirtschafts- und Verkehrsausschuss Deutscher Landkreistag,,,,,Detail
-8,HH2027_T1,95,Anl1_Zuschuesse,,Tag der offenen Tür der Kreisverwaltung,,,,,Detail
-9,HH2027_T1,95,Anl1_Zuschuesse,,Veranstaltung 20 Jahre Landkreis Saalekreis,,,,,Detail
-10,HH2027_T1,95,Anl1_Zuschuesse,,Print-Auflage Saalekreis-Bildband,,,,,Detail
-11,HH2027_T1,95,Anl1_Zuschuesse,,Unterstützung Willkommensbox f. Neugeborene C.-v.-B.-Klinikum,,,,,Detail
-12,HH2027_T1,95,Anl1_Zuschuesse,,Landräte Konferenz (Landkreistag Sachsen-Anhalt),,,,,Detail
+1,HH2027_T1,95,Anl1_Zuschuesse,,11111.531800 politische Verbände,Ring politischer Jugend,11111,531800,,Detail
+2,HH2027_T1,95,Anl1_Zuschuesse,,11112.527113-13.0007 Veranstaltungen Personalrat (ohne Personal- und Bewirtschaftungskosten),Gesundheitstag,11112,527113,13.0007,Detail
+3,HH2027_T1,95,Anl1_Zuschuesse,,11112.527113-13.0008 Veranstaltungen/Projekte Gleichstellungsbeauftragte (ohne Personal- und Bewirtschaftungskosten),,11112,527113,13.0008,Detail
+4,HH2027_T1,95,Anl1_Zuschuesse,,11131.527100 Kinderweihnachtsfeier,,11131,527100,,Detail
+5,HH2027_T1,95,Anl1_Zuschuesse,,11183.527100 Sommerempfang (ohne Personal- und Bewirtschaftungskosten),,11183,527100,,Detail
+6,HH2027_T1,95,Anl1_Zuschuesse,11183.527100 Sommerempfang (ohne Personal- und Bewirtschaftungskosten),Willkommensveranstaltung für Einzubürgernde (ohne Personal- und Bewirtschaftungskosten),,11183,527100,,Detail
+7,HH2027_T1,95,Anl1_Zuschuesse,11183.527100 Sommerempfang (ohne Personal- und Bewirtschaftungskosten),Ausrichtung 178. Sitzung Wirtschafts- und Verkehrsausschuss Deutscher Landkreistag,,11183,527100,,Detail
+8,HH2027_T1,95,Anl1_Zuschuesse,11183.527100 Sommerempfang (ohne Personal- und Bewirtschaftungskosten),Tag der offenen Tür der Kreisverwaltung,,11183,527100,,Detail
+9,HH2027_T1,95,Anl1_Zuschuesse,11183.527100 Sommerempfang (ohne Personal- und Bewirtschaftungskosten),Veranstaltung 20 Jahre Landkreis Saalekreis,,11183,527100,,Detail
+10,HH2027_T1,95,Anl1_Zuschuesse,11183.527100 Sommerempfang (ohne Personal- und Bewirtschaftungskosten),Print-Auflage Saalekreis-Bildband,,11183,527100,,Detail
+11,HH2027_T1,95,Anl1_Zuschuesse,11183.527100 Sommerempfang (ohne Personal- und Bewirtschaftungskosten),Unterstützung Willkommensbox f. Neugeborene C.-v.-B.-Klinikum,,11183,527100,,Detail
+12,HH2027_T1,95,Anl1_Zuschuesse,11183.527100 Sommerempfang (ohne Personal- und Bewirtschaftungskosten),Landräte Konferenz (Landkreistag Sachsen-Anhalt),,11183,527100,,Detail
 13,HH2027_T1,95,Anl1_Zuschuesse,,11183 - 13.0129 Bürgerbeteiligung,Bürgerinnen/Bürger des Saalekreises sollen bei politischen Willensbildungs- und Entscheidungsprozessen auf Landkreisebene beteiligt werden,11183,,13.0129,Detail
 14,HH2027_T1,95,Anl1_Zuschuesse,,11183 - 13.0130 Engagementförderung,"Vereinsforum (5,0 TEUR), Freiwilligentage (3,0 TEUR), Netzwerkveranstaltungen (4,0 TEUR), Infostände/Veranstaltungsbeteiligungen u.ä. (2,0 TEUR)",11183,,13.0130,Detail
-15,HH2027_T1,95,Anl1_Zuschuesse,,11114.527100 Lokales Bündnis für Familie bzw. Bündnismitglieder,"Sommercamp, Kreisfamilientag, Bündniskonferenz, Tag des Ehrenamtes",11114,,,Detail
+15,HH2027_T1,95,Anl1_Zuschuesse,,11114.527100 Lokales Bündnis für Familie bzw. Bündnismitglieder,"Sommercamp, Kreisfamilientag, Bündniskonferenz, Tag des Ehrenamtes",11114,527100,,Detail
 16,HH2027_T1,95,Anl1_Zuschuesse,,"11114 - 13.0046 Förderprogramm ""Demografie - Wandel gestalten""","jedes Jahr neues/anderes Fördermittelprojekt, Förderung 80 v.H. (Projektkosten 100,0 TEUR)",11114,,13.0046,Detail
 17,HH2027_T1,95,Anl1_Zuschuesse,,11141 - 13.0167 Veranstaltungen Personalentwicklung/Ausbildung,"Halle Saale Chance, Vocatium Halle und Schkeuditz, Firmenkontaktmesse FH Merseburg, Perspektive 4.0, Start Now",11141,,13.0167,Detail
-18,HH2027_T1,95,Anl1_Zuschuesse,,11171.531703 Zuschuss Kantinenvertrag,,11171,,,Detail
-19,HH2027_T1,95,Anl1_Zuschuesse,,12241.527119 Abschussprämie,Abschussprämie an Jäger,12241,,,Detail
-20,HH2027_T1,95,Anl1_Zuschuesse,,12621.531800 Kreisfeuerwehrverband,Zuschuss Kreisfeuerwehrverband,12621,,,Detail
-21,HH2027_T1,95,Anl1_Zuschuesse,,12621.527100 Brandschutz,"BS Wehrleiterdienstberatung, BS Jahresdienstberatung",12621,,,Detail
-22,HH2027_T1,95,Anl1_Zuschuesse,,12811.531800 Katastrophenschutz,"Anträge Hilfsorganisationen (38,8 TEUR); Notfallseelsorge (2,4 TEUR), Zuschuss DLRG Gerätewagen Tauchen (50,0",12811,,,Detail
-23,HH2027_T1,95,Anl1_Zuschuesse,,24321.531200 Planetarium,TEUR) Planetarium Merseburg,24321,,,Detail
-24,HH2027_T1,95,Anl1_Zuschuesse,,24321.531800 Leseförderung,Leseförderung,24321,,,Detail
-25,HH2027_T1,95,Anl1_Zuschuesse,,"25211.531809-13.0175 Verein ""Fünf Ungleiche e.V.""","Zuschuss an Verein ""Fünf Ungleiche e.V."" -Eigenanteil Ausstellung ""Fürst und Freunbrüderlichkeit""",25211,,13.0175,Detail
-26,HH2027_T1,95,Anl1_Zuschuesse,,"25211.542900 Verein ""Fünf Ungleiche e.V.""",Anteil zur Residenzforschung - kein Zuschuss sondern Mitgliedsbeitrag 250 EUR,25211,,,Detail
-27,HH2027_T1,95,Anl1_Zuschuesse,,"25212.542900 Verein ""Fünf Ungleiche e.V.""",Anteil zur Residenzforschung - kein Zuschuss sondern Mitgliedsbeitrag 250 EUR,25212,,,Detail
+18,HH2027_T1,95,Anl1_Zuschuesse,,11171.531703 Zuschuss Kantinenvertrag,,11171,531703,,Detail
+19,HH2027_T1,95,Anl1_Zuschuesse,,12241.527119 Abschussprämie,Abschussprämie an Jäger,12241,527119,,Detail
+20,HH2027_T1,95,Anl1_Zuschuesse,,12621.531800 Kreisfeuerwehrverband,Zuschuss Kreisfeuerwehrverband,12621,531800,,Detail
+21,HH2027_T1,95,Anl1_Zuschuesse,,12621.527100 Brandschutz,"BS Wehrleiterdienstberatung, BS Jahresdienstberatung",12621,527100,,Detail
+22,HH2027_T1,95,Anl1_Zuschuesse,,12811.531800 Katastrophenschutz,"Anträge Hilfsorganisationen (38,8 TEUR); Notfallseelsorge (2,4 TEUR), Zuschuss DLRG Gerätewagen Tauchen (50,0",12811,531800,,Detail
+23,HH2027_T1,95,Anl1_Zuschuesse,,24321.531200 Planetarium,TEUR) Planetarium Merseburg,24321,531200,,Detail
+24,HH2027_T1,95,Anl1_Zuschuesse,,24321.531800 Leseförderung,Leseförderung,24321,531800,,Detail
+25,HH2027_T1,95,Anl1_Zuschuesse,,"25211.531809-13.0175 Verein ""Fünf Ungleiche e.V.""","Zuschuss an Verein ""Fünf Ungleiche e.V."" -Eigenanteil Ausstellung ""Fürst und Freunbrüderlichkeit""",25211,531809,13.0175,Detail
+26,HH2027_T1,95,Anl1_Zuschuesse,,"25211.542900 Verein ""Fünf Ungleiche e.V.""",Anteil zur Residenzforschung - kein Zuschuss sondern Mitgliedsbeitrag 250 EUR,25211,542900,,Detail
+27,HH2027_T1,95,Anl1_Zuschuesse,,"25212.542900 Verein ""Fünf Ungleiche e.V.""",Anteil zur Residenzforschung - kein Zuschuss sondern Mitgliedsbeitrag 250 EUR,25212,542900,,Detail
 28,HH2027_T1,95,Anl1_Zuschuesse,,Schulen/527101 Innovationszuschuss,"Projektförderung (10,0 TEUR); Kunstschülerförderung (10,0 TEUR)",,527101,,Detail
-29,HH2027_T1,95,Anl1_Zuschuesse,,27111.531207-13.0114 Eigenanteil Grundbildungszentrum,Zuschuss an VHS Stadt Halle,27111,,13.0114,Detail
-30,HH2027_T1,95,Anl1_Zuschuesse,,27111.531207-13.0028 Eigenanteil Grundbildungszentrum - Alphabetisierung,Eigenanteil ESF,27111,,13.0028,Detail
-31,HH2027_T1,95,Anl1_Zuschuesse,,28121.501900/527100 Kulturelle Veranstaltungen,"Literaturtage des Saalekreises, Chorfest, Lesesommer XXL, Puppentheaterfesttage, Kreisfotoschau, kulturelle Projekte mit Partnerkreisen Rheinland-Pfalz-Kreis und Pajeczno, Verleihung Carl-Loewe-Preis",28121,527100,,Detail
-32,HH2027_T1,95,Anl1_Zuschuesse,,28121.527113-13.0158 Literaturtage im Saalekreis,Fördervorhaben Literaturtage im Rahmen des Walter-Bauer-Jahres,28121,,13.0158,Detail
-33,HH2027_T1,95,Anl1_Zuschuesse,,28121.531200 Kultur- und Heimatpflege,Fördermittel an Städte u. Gemeinden für hochwertige Veranstaltungen im Landkreis gemäß Richtlinie,28121,,,Detail
-34,HH2027_T1,95,Anl1_Zuschuesse,,28121.531703 Kultur- und Heimatpflege (Goethe Theater),gemäß Kreistagsbeschluss 76-08/25 und Zuwendungsvertrag,28121,,,Detail
-35,HH2027_T1,95,Anl1_Zuschuesse,,28121.531800 Kultur- und Heimatpflege,Fördermittel an Vereine und Sonstige für hochwertige Veranstaltungen im Landkreis gemäß Richtlinie,28121,,,Detail
-36,HH2027_T1,95,Anl1_Zuschuesse,,28121.531801 Museum Petersberg,"2001 Übernahme in Trägerschaft des LK gem. Museums-Übernahmevertrag vom 07.03.2001 - Beschluss 2000/167-11 v. 07.12.2000, auch im Fusionsvertrag LK Rechtsnachfolger vom Museum",28121,,,Detail
-37,HH2027_T1,95,Anl1_Zuschuesse,,31211.531503 Projekt „WIR - Netzwerke integrieren Geflüchtete in den regionalen Arbeitsmarkt“,"Projekt gefördert vom EFA und finanziert aus Mitteln des Europäischen Sozialfonds; Eigenanteil Landkreis (EFA), Verlängerung des Projektes bis 30.09.2028",31211,,,Detail
-38,HH2027_T1,95,Anl1_Zuschuesse,,31341.531800 Projekt Arbeitsangelegenheiten nach §5 AsylbLG,gemeinnützige und öffentliche Träger erhalten Zuschuss zur Umsetzung der Arbeitsangelegenheiten,31341,,,Detail
-39,HH2027_T1,95,Anl1_Zuschuesse,,33111.531810 Wohlfahrtsverbände - Behindertenfahrdienst,,33111,,,Detail
-40,HH2027_T1,95,Anl1_Zuschuesse,,33111.531820 Wohlfahrtsverbände - Verträge bzw. langfristige Förderung,,33111,,,Detail
-41,HH2027_T1,95,Anl1_Zuschuesse,,33111.531830 Wohlfahrtsverbände - Institutionelle Förderung,,33111,,,Detail
-42,HH2027_T1,95,Anl1_Zuschuesse,,33111.531840 Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen,,33111,,,Detail
+29,HH2027_T1,95,Anl1_Zuschuesse,,27111.531207-13.0114 Eigenanteil Grundbildungszentrum,Zuschuss an VHS Stadt Halle,27111,531207,13.0114,Detail
+30,HH2027_T1,95,Anl1_Zuschuesse,,27111.531207-13.0028 Eigenanteil Grundbildungszentrum - Alphabetisierung,Eigenanteil ESF,27111,531207,13.0028,Detail
+31,HH2027_T1,95,Anl1_Zuschuesse,,28121.501900/527100 Kulturelle Veranstaltungen,"Literaturtage des Saalekreises, Chorfest, Lesesommer XXL, Puppentheaterfesttage, Kreisfotoschau, kulturelle Projekte mit Partnerkreisen Rheinland-Pfalz-Kreis und Pajeczno, Verleihung Carl-Loewe-Preis",28121,501900,,Detail
+32,HH2027_T1,95,Anl1_Zuschuesse,,28121.527113-13.0158 Literaturtage im Saalekreis,Fördervorhaben Literaturtage im Rahmen des Walter-Bauer-Jahres,28121,527113,13.0158,Detail
+33,HH2027_T1,95,Anl1_Zuschuesse,,28121.531200 Kultur- und Heimatpflege,Fördermittel an Städte u. Gemeinden für hochwertige Veranstaltungen im Landkreis gemäß Richtlinie,28121,531200,,Detail
+34,HH2027_T1,95,Anl1_Zuschuesse,,28121.531703 Kultur- und Heimatpflege (Goethe Theater),gemäß Kreistagsbeschluss 76-08/25 und Zuwendungsvertrag,28121,531703,,Detail
+35,HH2027_T1,95,Anl1_Zuschuesse,,28121.531800 Kultur- und Heimatpflege,Fördermittel an Vereine und Sonstige für hochwertige Veranstaltungen im Landkreis gemäß Richtlinie,28121,531800,,Detail
+36,HH2027_T1,95,Anl1_Zuschuesse,,28121.531801 Museum Petersberg,"2001 Übernahme in Trägerschaft des LK gem. Museums-Übernahmevertrag vom 07.03.2001 - Beschluss 2000/167-11 v. 07.12.2000, auch im Fusionsvertrag LK Rechtsnachfolger vom Museum",28121,531801,,Detail
+37,HH2027_T1,95,Anl1_Zuschuesse,,31211.531503 Projekt „WIR - Netzwerke integrieren Geflüchtete in den regionalen Arbeitsmarkt“,"Projekt gefördert vom EFA und finanziert aus Mitteln des Europäischen Sozialfonds; Eigenanteil Landkreis (EFA), Verlängerung des Projektes bis 30.09.2028",31211,531503,,Detail
+38,HH2027_T1,95,Anl1_Zuschuesse,,31341.531800 Projekt Arbeitsangelegenheiten nach §5 AsylbLG,gemeinnützige und öffentliche Träger erhalten Zuschuss zur Umsetzung der Arbeitsangelegenheiten,31341,531800,,Detail
+39,HH2027_T1,95,Anl1_Zuschuesse,,33111.531810 Wohlfahrtsverbände - Behindertenfahrdienst,,33111,531810,,Detail
+40,HH2027_T1,95,Anl1_Zuschuesse,,33111.531820 Wohlfahrtsverbände - Verträge bzw. langfristige Förderung,,33111,531820,,Detail
+41,HH2027_T1,95,Anl1_Zuschuesse,,33111.531830 Wohlfahrtsverbände - Institutionelle Förderung,,33111,531830,,Detail
+42,HH2027_T1,95,Anl1_Zuschuesse,,33111.531840 Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen,,33111,531840,,Detail
 43,HH2027_T1,95,Anl1_Zuschuesse,,35172 - 13.0055 Stabsstelle Soziale Steuerung - Koordination für Zugewanderte & Flüchtlinge,"Projektkosten 91,2 TEUR",35172,,13.0055,Detail
 44,HH2027_T1,95,Anl1_Zuschuesse,,35172 - 13.0056 Stabsstelle Soziale Steuerung - Regionale Koordination (REK),"Projektkosten 144,6 TEUR",35172,,13.0056,Detail
 45,HH2027_T1,95,Anl1_Zuschuesse,,35172 - 13.0091 Stabsstelle Soziale Steuerung - gesonderte Beratung und Betreuung,"Projektkosten 242,0 TEUR, kostendeckend",35172,,13.0091,Detail
@@ -50,73 +50,73 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 49,HH2027_T1,95,Anl1_Zuschuesse,,35172 - 13.0153 Stabsstelle Soziale Steuerung - Ausbildungsmanager,"Projektkosten 144,0 TEUR, Personalkosten werden zu 100 v.H. gefördert",35172,,13.0153,Detail
 50,HH2027_T1,95,Anl1_Zuschuesse,,35172 - 13.0154 Stabsstelle Soziale Steuerung - Sonderzuwendung Integration,Projekt läuft zum 31.12.2026 aus,35172,,13.0154,Detail
 51,HH2027_T1,95,Anl1_Zuschuesse,,35172 - 31.1011 Stabsstelle Soziale Steuerung - Integrationslotsen,"Projektkosten 41,8 TEUR, kostendeckend",35172,,31.1011,Detail
-52,HH2027_T1,95,Anl1_Zuschuesse,,"35172.531809 -13.0034 Stabsstelle Soziale Steuerung - Praxis BO (begleitete betriebliche Praktika) ""Comeback to future""","Projektkosten 505,0 TEUR, Kofinanzierung durch LK mit 20 v.H., Träger erhält Fördermittel direkt vom Zuwendungsgeber",35172,,13.0034,Detail
+52,HH2027_T1,95,Anl1_Zuschuesse,,"35172.531809 -13.0034 Stabsstelle Soziale Steuerung - Praxis BO (begleitete betriebliche Praktika) ""Comeback to future""","Projektkosten 505,0 TEUR, Kofinanzierung durch LK mit 20 v.H., Träger erhält Fördermittel direkt vom Zuwendungsgeber",35172,531809,13.0034,Detail
 53,HH2027_T1,95,Anl1_Zuschuesse,,36111 - 51.0029 Fachberatung Kita,"Projektkosten 204,7 TEUR , Förderung 100 v.H.",36111,,51.0029,Detail
-54,HH2027_T1,96,Anl1_Zuschuesse,,36111.531807 Förderung von Kindern in Tageseinrichtungen,Gesundheitspräventation,36111,,,Detail
-55,HH2027_T1,96,Anl1_Zuschuesse,,36231.531800 Zuschüsse Projektförderung im Landkreis (Jugendförderung),,36231,,,Detail
+54,HH2027_T1,96,Anl1_Zuschuesse,,36111.531807 Förderung von Kindern in Tageseinrichtungen,Gesundheitspräventation,36111,531807,,Detail
+55,HH2027_T1,96,Anl1_Zuschuesse,,36231.531800 Zuschüsse Projektförderung im Landkreis (Jugendförderung),,36231,531800,,Detail
 56,HH2027_T1,96,Anl1_Zuschuesse,,"36251 - 51.1024 (alt: 531804) Bundesprogramm ""Demokratie leben""","Projektkosten 156,0 TEUR",36251,531804,51.1024,Detail
-57,HH2027_T1,96,Anl1_Zuschuesse,,36251.531805 Förderung von Kindern und Familien aus einkommensschwachen Familien,,36251,,,Detail
-58,HH2027_T1,96,Anl1_Zuschuesse,,36251.527113/51 Jugendarbeit - Team Prävention,,36251,,,Detail
+57,HH2027_T1,96,Anl1_Zuschuesse,,36251.531805 Förderung von Kindern und Familien aus einkommensschwachen Familien,,36251,531805,,Detail
+58,HH2027_T1,96,Anl1_Zuschuesse,,36251.527113/51 Jugendarbeit - Team Prävention,,36251,527113,,Detail
 59,HH2027_T1,96,Anl1_Zuschuesse,,36251 - 51.1003 Jugendarbeit - § 31 KJHG,"Projektkosten 1.050,0 TEUR; (ehemalige Jugendpauschale)",36251,,51.1003,Detail
-60,HH2027_T1,96,Anl1_Zuschuesse,,36311.531851 Jugendsozialarbeit- unterstützende Maßnahmen,familienunterstützende Maßnahmen gemaß § 16 SGB VIII,36311,,,Detail
-61,HH2027_T1,96,Anl1_Zuschuesse,,36311.527100 alt: 531800 Jugendsozialarbeit- Schulverweigerer und Beratung,Schulabsentismus bei Grundschulkindern,36311,531800,,Detail
+60,HH2027_T1,96,Anl1_Zuschuesse,,36311.531851 Jugendsozialarbeit- unterstützende Maßnahmen,familienunterstützende Maßnahmen gemaß § 16 SGB VIII,36311,531851,,Detail
+61,HH2027_T1,96,Anl1_Zuschuesse,,36311.527100 alt: 531800 Jugendsozialarbeit- Schulverweigerer und Beratung,Schulabsentismus bei Grundschulkindern,36311,527100,,Detail
 62,HH2027_T1,96,Anl1_Zuschuesse,,36311 - 13.0100 Jugendsozialarbeit - Jugendhilfeberater,"Projektkosten 80,5 TEUR",36311,,13.0100,Detail
 63,HH2027_T1,96,Anl1_Zuschuesse,,36311 - 51.0054 Familienintegrationscoach III,"Projektkosten 208,7 TEUR",36311,,51.0054,Detail
 64,HH2027_T1,96,Anl1_Zuschuesse,,36311 - 51.1003 Jugendsozialarbeit - § 31 KJHG,"Projektkosten 135,0 TEUR",36311,,51.1003,Detail
 65,HH2027_T1,96,Anl1_Zuschuesse,,36311 - 51.10014 Jugendsozialarbeit - Schulerfolg sichern,"Projektkosten 190,5 TEUR",36311,,51.10014,Detail
-66,HH2027_T1,96,Anl1_Zuschuesse,,36311.531809 - 51.0061 Jugendsozialarbeit - Schulsozialarbeit I,"0,5 VbE + Eigenmittel (40%) für 3 Schulen 3.Förderperiode",36311,,51.0061,Detail
-67,HH2027_T1,96,Anl1_Zuschuesse,,36311.531809 - 51.0062 Jugendsozialarbeit - Schulsozialarbeit II,"30 VbE einschl. Sach- und Verwaltungskosten, 08/2024-07/2028, Förderung ESF+-Programm, Eigenanteil 10 v.H., davon werden 106,0 TEUR über Rückstellungen aus Bildung und Teilhabe finanziert",36311,,51.0062,Detail
+66,HH2027_T1,96,Anl1_Zuschuesse,,36311.531809 - 51.0061 Jugendsozialarbeit - Schulsozialarbeit I,"0,5 VbE + Eigenmittel (40%) für 3 Schulen 3.Förderperiode",36311,531809,51.0061,Detail
+67,HH2027_T1,96,Anl1_Zuschuesse,,36311.531809 - 51.0062 Jugendsozialarbeit - Schulsozialarbeit II,"30 VbE einschl. Sach- und Verwaltungskosten, 08/2024-07/2028, Förderung ESF+-Programm, Eigenanteil 10 v.H., davon werden 106,0 TEUR über Rückstellungen aus Bildung und Teilhabe finanziert",36311,531809,51.0062,Detail
 68,HH2027_T1,96,Anl1_Zuschuesse,,36311 - 51.0063 Jugendsozialarbeit - Projekt Jugenhilfe und Schulen,"Projektkosten 65,6 TEUR, Förderung 90 v. H.",36311,,51.0063,Detail
 69,HH2027_T1,96,Anl1_Zuschuesse,,"36311 - 51.1009+51.1010+51.1011 Jugendsozialarbeit - Netzwerk ""Frühe Hilfen""","Projektkosten 122,3 TEUR",36311,,51.1009,Detail
-70,HH2027_T1,96,Anl1_Zuschuesse,,41411.531701/531800 Zuschüsse Gesundheitsförderung,Maßnahmen zur Ernährungsberatung/ Bewegungsförderung/ Förderung sozialer Kompetenzen - Kinder und Jugendliche betreffend,41411,531800,,Detail
+70,HH2027_T1,96,Anl1_Zuschuesse,,41411.531701/531800 Zuschüsse Gesundheitsförderung,Maßnahmen zur Ernährungsberatung/ Bewegungsförderung/ Förderung sozialer Kompetenzen - Kinder und Jugendliche betreffend,41411,531701,,Detail
 71,HH2027_T1,96,Anl1_Zuschuesse,,41411-13.0172 Kommunaler Strukturfond für Mikroprojekte,"100 v.H. Förderung (Projektkosten 2027 und 2028: je 25,0 TEUR), Stärkung gesundheitsförderlicher Strukturen und Implementierung von bedarfsbezogenen verhaltens- und verhältnispräventiven Angeboten",41411,,13.0172,Detail
-72,HH2027_T1,96,Anl1_Zuschuesse,,41431 Gesundheitshilfe - freiwillige Leistungen,,41431,,,Detail
-73,HH2027_T1,96,Anl1_Zuschuesse,,darunter: 41431.531701/531801 Schwangerenberatung durch AWO Regionalverband,Sachkostenzuschuss für Außenstelle der Schwangerenberatungsstelle,41431,531801,,Detail
-74,HH2027_T1,96,Anl1_Zuschuesse,,41431.531701/531801 Gesundheits- und Ernährungsberatung sowie Bewegungsförderung,Einzelprojekte der Ernährungsberatung und Bewegungsförderung,41431,531801,,Detail
-75,HH2027_T1,96,Anl1_Zuschuesse,,41431.531701/531801 Projekt Aids- und Sexualberatung,Präventionsveranstaltungen an Schulen und Einrichtungen im Landkreis,41431,531801,,Detail
-76,HH2027_T1,96,Anl1_Zuschuesse,,41431.531701/531801 Suchtpräventionskraft,Erbringung von Suchtprävention,41431,531801,,Detail
-77,HH2027_T1,96,Anl1_Zuschuesse,,41431.527100 Hilfen Familienplanung,Leistungen von Gynäkologen nach der VV Finanzierung längerfristiger Verhütungsmaßnahmen,41431,,,Detail
+72,HH2027_T1,96,Anl1_Zuschuesse,,41431 Gesundheitshilfe - freiwillige Leistungen,,41431,,,Summe
+73,HH2027_T1,96,Anl1_Zuschuesse,,darunter: 41431.531701/531801 Schwangerenberatung durch AWO Regionalverband,Sachkostenzuschuss für Außenstelle der Schwangerenberatungsstelle,41431,531701,,Detail
+74,HH2027_T1,96,Anl1_Zuschuesse,,41431.531701/531801 Gesundheits- und Ernährungsberatung sowie Bewegungsförderung,Einzelprojekte der Ernährungsberatung und Bewegungsförderung,41431,531701,,Detail
+75,HH2027_T1,96,Anl1_Zuschuesse,,41431.531701/531801 Projekt Aids- und Sexualberatung,Präventionsveranstaltungen an Schulen und Einrichtungen im Landkreis,41431,531701,,Detail
+76,HH2027_T1,96,Anl1_Zuschuesse,,41431.531701/531801 Suchtpräventionskraft,Erbringung von Suchtprävention,41431,531701,,Detail
+77,HH2027_T1,96,Anl1_Zuschuesse,,41431.527100 Hilfen Familienplanung,Leistungen von Gynäkologen nach der VV Finanzierung längerfristiger Verhütungsmaßnahmen,41431,527100,,Detail
 78,HH2027_T1,96,Anl1_Zuschuesse,,41431.verschiedene SK-13.0035 Aidsprävention (ohne Personalkosten),Sexualprävention in Einrichtungen des Saalekreises,41431,,13.0035,Detail
 79,HH2027_T1,96,Anl1_Zuschuesse,,41431.verschiedene SK-13.0093 Gemeindepsychiatrischer Verbund,,41431,,13.0093,Detail
 80,HH2027_T1,96,Anl1_Zuschuesse,,41431.verschiedene SK-13.0101 Patientenfürsprecher,"100 v.H. Förderung (Projektkosten 2027: 10,9 TEUR)",41431,,13.0101,Detail
 81,HH2027_T1,96,Anl1_Zuschuesse,,41431.verschiedene SK-13.0106 Fachstelle Psychiatriekoordinatorin,"100 v.H. Förderung (Projektkosten 2027: 120,6 TEUR)",41431,,13.0106,Detail
 82,HH2027_T1,96,Anl1_Zuschuesse,,41431.verschiedene SK Gesundheitstag,,41431,,,Detail
-83,HH2027_T1,96,Anl1_Zuschuesse,,42111.531800 Sportverbände,,42111,,,Detail
-84,HH2027_T1,96,Anl1_Zuschuesse,,52311.531800 Denkmalpflege,,52311,,,Detail
-85,HH2027_T1,96,Anl1_Zuschuesse,,55211.531703 Zuschuss an GESA mbH,Betreibung der Schleuse Bad Dürrenberg,55211,,,Detail
-86,HH2027_T1,96,Anl1_Zuschuesse,,55411.531800 Zuschuss für naturschutzrechtliche Maßnahmen - Naturparke,Naturschutzgroßprojekt Naturpark Saale-Unstrut-Triasland Zuschuss Eigenanteil; Zuschuss für den Naturpark Unteres Saaletal,55411,,,Detail
-87,HH2027_T1,96,Anl1_Zuschuesse,,56151.543117-13.0133 Gutachten zur Fliegenbelastung in Braunsbedra am Geiseltalsee,,56151,,13.0133,Detail
-88,HH2027_T1,96,Anl1_Zuschuesse,,57111.527100 Gründernetzwerk Halle-Saalekreis,,57111,,,Detail
-89,HH2027_T1,96,Anl1_Zuschuesse,,Gründerkontaktlounge/Businessfrühstück/BusinessMorgen,,,,,Detail
-90,HH2027_T1,96,Anl1_Zuschuesse,,Teilnahme gewerbl. Messen/ Mitwirkung an regionalen Veranstaltungen,"z.B. Leunadialog, Chance, Merseburger Digitaltage, BVMW-Jahresempfang",,,,Detail
-91,HH2027_T1,96,Anl1_Zuschuesse,,Regionale Projekte Gewerbeflächen,,,,,Detail
-92,HH2027_T1,96,Anl1_Zuschuesse,,57111.527113-13.0049 Gründerpreis,Gründerpreis alle 2 Jahre,57111,,13.0049,Detail
-93,HH2027_T1,96,Anl1_Zuschuesse,,"57111.527113-13.0120 (alt: 529125) LEADER-Management - ""Saale-Elster-Geiseltalsee""","neu ab 2024, Betreiben der Lokalen Aktionsgruppe (LAG) in der Rechtsform einer juristischen Person, das LAG- Management und die Sensibilisierung der Bevölkerung, 80 v.H. Förderung (Projektkosten 225,0 TEUR jährlich);",57111,529125,13.0120,Detail
-94,HH2027_T1,96,Anl1_Zuschuesse,,"57111.527130 ""Unternehmen Revier""","Fördermaßnahme läuft bis 31.12.2028 Projektgruppe Strukturwandel Braunkohle ""Unternehmen Revier""",57111,,,Detail
-95,HH2027_T1,96,Anl1_Zuschuesse,,57111.531200 Mitfinanzierung Management Leader-AG´s,"Leader-AG ""Unteres Saaletal-Petersberg"", ""Montanregion Sachsen-Anhalt Süd"", ""Saale-Unstrut-Triasland""",57111,,,Detail
-96,HH2027_T1,96,Anl1_Zuschuesse,,57111.531800 Zuschuss für Gründungsberater Mitz GmbH,Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich,57111,,,Detail
+83,HH2027_T1,96,Anl1_Zuschuesse,,42111.531800 Sportverbände,,42111,531800,,Detail
+84,HH2027_T1,96,Anl1_Zuschuesse,,52311.531800 Denkmalpflege,,52311,531800,,Detail
+85,HH2027_T1,96,Anl1_Zuschuesse,,55211.531703 Zuschuss an GESA mbH,Betreibung der Schleuse Bad Dürrenberg,55211,531703,,Detail
+86,HH2027_T1,96,Anl1_Zuschuesse,,55411.531800 Zuschuss für naturschutzrechtliche Maßnahmen - Naturparke,Naturschutzgroßprojekt Naturpark Saale-Unstrut-Triasland Zuschuss Eigenanteil; Zuschuss für den Naturpark Unteres Saaletal,55411,531800,,Detail
+87,HH2027_T1,96,Anl1_Zuschuesse,,56151.543117-13.0133 Gutachten zur Fliegenbelastung in Braunsbedra am Geiseltalsee,,56151,543117,13.0133,Detail
+88,HH2027_T1,96,Anl1_Zuschuesse,,57111.527100 Gründernetzwerk Halle-Saalekreis,,57111,527100,,Detail
+89,HH2027_T1,96,Anl1_Zuschuesse,57111.527100 Gründernetzwerk Halle-Saalekreis,Gründerkontaktlounge/Businessfrühstück/BusinessMorgen,,57111,527100,,Detail
+90,HH2027_T1,96,Anl1_Zuschuesse,57111.527100 Gründernetzwerk Halle-Saalekreis,Teilnahme gewerbl. Messen/ Mitwirkung an regionalen Veranstaltungen,"z.B. Leunadialog, Chance, Merseburger Digitaltage, BVMW-Jahresempfang",57111,527100,,Detail
+91,HH2027_T1,96,Anl1_Zuschuesse,57111.527100 Gründernetzwerk Halle-Saalekreis,Regionale Projekte Gewerbeflächen,,57111,527100,,Detail
+92,HH2027_T1,96,Anl1_Zuschuesse,,57111.527113-13.0049 Gründerpreis,Gründerpreis alle 2 Jahre,57111,527113,13.0049,Detail
+93,HH2027_T1,96,Anl1_Zuschuesse,,"57111.527113-13.0120 (alt: 529125) LEADER-Management - ""Saale-Elster-Geiseltalsee""","neu ab 2024, Betreiben der Lokalen Aktionsgruppe (LAG) in der Rechtsform einer juristischen Person, das LAG- Management und die Sensibilisierung der Bevölkerung, 80 v.H. Förderung (Projektkosten 225,0 TEUR jährlich);",57111,527113,13.0120,Detail
+94,HH2027_T1,96,Anl1_Zuschuesse,,"57111.527130 ""Unternehmen Revier""","Fördermaßnahme läuft bis 31.12.2028 Projektgruppe Strukturwandel Braunkohle ""Unternehmen Revier""",57111,527130,,Detail
+95,HH2027_T1,96,Anl1_Zuschuesse,,57111.531200 Mitfinanzierung Management Leader-AG´s,"Leader-AG ""Unteres Saaletal-Petersberg"", ""Montanregion Sachsen-Anhalt Süd"", ""Saale-Unstrut-Triasland""",57111,531200,,Detail
+96,HH2027_T1,96,Anl1_Zuschuesse,,57111.531800 Zuschuss für Gründungsberater Mitz GmbH,Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich,57111,531800,,Detail
 97,HH2027_T1,96,Anl1_Zuschuesse,,57111-13.0176 Kooperationsprojekt Konzept Wegeverbindung Saaleradweg,"Projektkosten: 30,0 TEUR, 100 v.H. Förderung",57111,,13.0176,Detail
-98,HH2027_T1,96,Anl1_Zuschuesse,,57311.531506 Investitionszuschuss an die Carl-von-Basedow-Klinikum Saalekreis gGmbH,,57311,,,Detail
-99,HH2027_T1,96,Anl1_Zuschuesse,,57511.527100 Teilnahme touristische Messen,"Grüne Woche ,T&C Leipzig und Buchmesse Leipzig, Eigenanteil Landkreis (Projektkosten 57,0 TEUR)",57511,,,Detail
-100,HH2027_T1,96,Anl1_Zuschuesse,,Regionale Radprojekte/Radwegekoordination,,,,,Detail
-101,HH2027_T1,96,Anl1_Zuschuesse,,Regionale Tourismusprojekte/Workshops,,,,,Detail
-102,HH2027_T1,96,Anl1_Zuschuesse,,57511.527113/525503-13.0081 Umsetzung Radverkehrskonzept,"Netzwerktreffen (2,0 TEUR), Arbeitsmaterial für Bestandspflege Radwegebeschilderung (1,5 TEUR)",57511,525503,13.0081,Detail
-103,HH2027_T1,96,Anl1_Zuschuesse,,57511.527113-13.0107 Umsetzung Tourismusstrategie,Netzwerktreffen,57511,,13.0107,Detail
-104,HH2027_T1,96,Anl1_Zuschuesse,,57511.531200 Verbesserung der Radverkehrsführung,,57511,,,Detail
-105,HH2027_T1,96,Anl1_Zuschuesse,,"57511.531703 Zuschuss für Marketingmaßnahmen zur Bewerbung der Markensäule ""Himmelswege“ in Sachsen-Anhalt",lt. Kooperationsvereinbarung; Zahlung erfolgt jährlich; Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich,57511,,,Detail
-106,HH2027_T1,96,Anl1_Zuschuesse,,Gesamtzuschuss für freiwillige Aufgaben,,,,,Detail
+98,HH2027_T1,96,Anl1_Zuschuesse,,57311.531506 Investitionszuschuss an die Carl-von-Basedow-Klinikum Saalekreis gGmbH,,57311,531506,,Detail
+99,HH2027_T1,96,Anl1_Zuschuesse,,57511.527100 Teilnahme touristische Messen,"Grüne Woche ,T&C Leipzig und Buchmesse Leipzig, Eigenanteil Landkreis (Projektkosten 57,0 TEUR)",57511,527100,,Detail
+100,HH2027_T1,96,Anl1_Zuschuesse,57511.527100 Teilnahme touristische Messen,Regionale Radprojekte/Radwegekoordination,,57511,527100,,Detail
+101,HH2027_T1,96,Anl1_Zuschuesse,57511.527100 Teilnahme touristische Messen,Regionale Tourismusprojekte/Workshops,,57511,527100,,Detail
+102,HH2027_T1,96,Anl1_Zuschuesse,,57511.527113/525503-13.0081 Umsetzung Radverkehrskonzept,"Netzwerktreffen (2,0 TEUR), Arbeitsmaterial für Bestandspflege Radwegebeschilderung (1,5 TEUR)",57511,527113,13.0081,Detail
+103,HH2027_T1,96,Anl1_Zuschuesse,,57511.527113-13.0107 Umsetzung Tourismusstrategie,Netzwerktreffen,57511,527113,13.0107,Detail
+104,HH2027_T1,96,Anl1_Zuschuesse,,57511.531200 Verbesserung der Radverkehrsführung,,57511,531200,,Detail
+105,HH2027_T1,96,Anl1_Zuschuesse,,"57511.531703 Zuschuss für Marketingmaßnahmen zur Bewerbung der Markensäule ""Himmelswege“ in Sachsen-Anhalt",lt. Kooperationsvereinbarung; Zahlung erfolgt jährlich; Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich,57511,531703,,Detail
+106,HH2027_T1,96,Anl1_Zuschuesse,,Gesamtzuschuss für freiwillige Aufgaben,,,,,Summe
 107,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,11171-521100 allgemeine Werterhaltung,,11171,521100,,Detail
 108,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,11171-521101 Wartung baulicher Anlagen,,11171,521101,,Detail
 109,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,521102 Erhöhter Erhaltungsaufwand nicht investiver Art:,,11171,521102,,Detail
-110,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,"Sanierung Fenster (1. BA - Westflügel, westliche Fassade): Sanierungsarbeiten 11171-521102-01.0201 lt. Gutachten/Sanierung Sandsteingewände/ Restaurierung Sandsteinelemente einschl. Kosten für Sanierung der Büroeinheiten",,11171,521102,01.0201,Detail
-111,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,Sanierung innerer Schlosshof inkl. Entwässerung einschl. archäologische 11171-521102-01.0301 Untersuchungen - 800 T€,,11171,521102,01.0301,Detail
-112,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,01-11171-521102 gesamt,,11171,521102,,Summe
-113,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- 11171-521102-01.0103 Leitungsnetz - 380 T€,,11171,521102,01.0103,Detail
-114,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,03-11171-521102 gesamt,,11171,521102,,Summe
-115,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,Umgestaltungsmaßnahmen/Außenverschattung/Malerarbeiten 11171.521102-13.00104 Errichtung Notstromaggregat (zusätzlich in 2026) ist investiv,,11171,,13.00104,Detail
-116,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,11171.414107-13.00104 100 % - ÖGD-Pakt / Umsetzung Fördermittel in InvestitionsHH,,11171,,13.00104,Detail
-117,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,11171-521102-01.0207 Außenabdichtung Gebäudetail ZÄD (Schimmelpilzbefall),,11171,521102,01.0207,Detail
-118,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,07-11171-521102 gesamt,,11171,521102,,Summe
+110,HH2027_T1,97,Anl2_Erhaltung,VG Schloss - 01 HH-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,"Sanierung Fenster (1. BA - Westflügel, westliche Fassade): Sanierungsarbeiten 11171-521102-01.0201 lt. Gutachten/Sanierung Sandsteingewände/ Restaurierung Sandsteinelemente einschl. Kosten für Sanierung der Büroeinheiten",,11171,521102,01.0201,Detail
+111,HH2027_T1,97,Anl2_Erhaltung,VG Schloss - 01 HH-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,Sanierung innerer Schlosshof inkl. Entwässerung einschl. archäologische 11171-521102-01.0301 Untersuchungen - 800 T€,,11171,521102,01.0301,Detail
+112,HH2027_T1,97,Anl2_Erhaltung,VG Schloss - 01 HH-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,01-11171-521102 gesamt,,11171,521102,,Summe
+113,HH2027_T1,97,Anl2_Erhaltung,VG Amtsvorschloss - 03,Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- 11171-521102-01.0103 Leitungsnetz - 380 T€,,11171,521102,01.0103,Detail
+114,HH2027_T1,97,Anl2_Erhaltung,VG Amtsvorschloss - 03,03-11171-521102 gesamt,,11171,521102,,Summe
+115,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,Umgestaltungsmaßnahmen/Außenverschattung/Malerarbeiten 11171.521102-13.00104 Errichtung Notstromaggregat (zusätzlich in 2026) ist investiv,,11171,521102,13.00104,Detail
+116,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,11171.414107-13.00104 100 % - ÖGD-Pakt / Umsetzung Fördermittel in InvestitionsHH,,11171,414107,13.00104,Detail
+117,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,11171-521102-01.0207 Außenabdichtung Gebäudetail ZÄD (Schimmelpilzbefall),,11171,521102,01.0207,Detail
+118,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,07-11171-521102 gesamt,,11171,521102,,Summe
 119,HH2027_T1,97,Anl2_Erhaltung,VG Kloster 4 - 08,11171-521102-01.0308 San. Regenwasser/Abdichtung Kelleraußenwände/ barrierefreier Zugang,,11171,521102,01.0308,Detail
 120,HH2027_T1,97,Anl2_Erhaltung,VG Kloster 4 - 08,08-11171-521102 gesamt,,11171,521102,,Summe
 121,HH2027_T1,97,Anl2_Erhaltung,VG Blösien - 12,11171-521102-01.0819 Ersatz der Einfriedung,,11171,521102,01.0819,Detail
@@ -125,120 +125,120 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 124,HH2027_T1,97,Anl2_Erhaltung,VG Blösien - 12,11171-521102-01.1419 Machbarkeitsstudie zur wirtschaftlichen Herrichtung Haus 1 für Lagerzwecke,,11171,521102,01.1419,Detail
 125,HH2027_T1,98,Anl2_Erhaltung,VG Blösien - 12,11171-521102-01.1119 Erneuerung Dachkonstruktion Technikgebäude,,11171,521102,01.1119,Detail
 126,HH2027_T1,98,Anl2_Erhaltung,VG Blösien - 12,12-11171-521102 gesamt,,11171,521102,,Summe
-127,HH2027_T1,98,Anl2_Erhaltung,VG Blösien - 12,Austausch Rohrleitungssystem/Kesselanlage/Heizkörper / barrierefreier 11171-521102-01.0213 Gebäudezugang und barrierefreies WC / Umbau Räume 108 u. 209,,11171,521102,01.0213,Detail
-128,HH2027_T1,98,Anl2_Erhaltung,VG Blösien - 12,13-11171-521102 gesamt,,11171,521102,,Summe
+127,HH2027_T1,98,Anl2_Erhaltung,VG Kirchplan Querfurt - 1 H3H-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,Austausch Rohrleitungssystem/Kesselanlage/Heizkörper / barrierefreier 11171-521102-01.0213 Gebäudezugang und barrierefreies WC / Umbau Räume 108 u. 209,,11171,521102,01.0213,Detail
+128,HH2027_T1,98,Anl2_Erhaltung,VG Kirchplan Querfurt - 1 H3H-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,13-11171-521102 gesamt,,11171,521102,,Summe
 129,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),11171-521102-01.0118 Fenstersanierung,,11171,521102,01.0118,Detail
 130,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),18-11171-521102 gesamt,,11171,521102,,Summe
-131,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),25212-521102-01.2023 Brandschutzkonzept Korn- und Rüsthaus mit anschl. baul. Umsetzung,,25212,521102,01.2023,Detail
-132,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),bauliche Ertüchtigung für Dauerausstellung Museum Burg Querfurt im Korn- und 25212-521102-01.3023 Rüsthaus,,25212,521102,01.3023,Detail
-133,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),25212-521102-01.2223 San. Gebäude inkl. Heizungserneuerung Fürstenhaus,,25212,521102,01.2223,Detail
-134,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),25212-521102 gesamt,,25212,521102,,Summe
-135,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),25213-521102-01.0424 Erneuerung / Instandsetzung Dachstuhl und Fachwerk,,25213,521102,01.0424,Detail
-136,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),25213-521102 gesamt,,25213,521102,,Summe
-137,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),24321-521100 allgemeine Werterhaltung,,24321,521100,,Detail
-138,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),24321-521101 Wartung baulicher Anlagen,,24321,521101,,Detail
-139,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),521102 Erhöhter Erhaltungsaufwand nicht investiver Art:,,,521102,,Detail
-140,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21612-521102-01.0429 Erstellung/Umsetzung Brandschutzkonzept und Amokpräventation,,21612,521102,01.0429,Detail
-141,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21612-521102-01.0529 Errichtung Containeranlage,,21612,521102,01.0529,Detail
-142,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21612-521102 gesamt,,21612,521102,,Summe
-143,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21615-521102-01.0232 Containeranlage für 6 Klassenräume - Rückbau 2029,,21615,521102,01.0232,Detail
-144,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21615-521102 gesamt,,21615,521102,,Summe
-145,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21616-521102-01.0133 Dachsanierung ca. 25 Jahre alt,,21616,521102,01.0133,Detail
-146,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21616-521102-01.0233 neue RLT Aula,,21616,521102,01.0233,Detail
-147,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21616-521102-01.0333 neue RLT Turnhalle,,21616,521102,01.0333,Detail
-148,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21616-521102-01.0533 Trinkwassersanierung (Planung 2026/Ausführung 2027),,21616,521102,01.0533,Detail
-149,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21616-521102-01.0633 Erstellung und Umsetzung Brandschutzkonzept und Amokprävention,,21616,521102,01.0633,Detail
-150,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21616-521102-01.0733 Erneuerung des Kunststoffbelages einschl. Linierung,,21616,521102,01.0733,Detail
-151,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21616-521102 gesamt,,21616,521102,,Summe
-152,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21619-521102-01.0234 LPH 9 - Flachdachsanierung / Fensteraustausch,,21619,521102,01.0234,Detail
-153,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),Dachsanierung / Aufbauten / Eindichtungen (Schäden an Dachtragkonstruktion) - 21619-521102-01.0334 Brauhausturnhalle,,21619,521102,01.0334,Detail
-154,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21619-521102 gesamt,,21619,521102,,Summe
-155,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21620-521102-01.0135 Sanierung Vandalismusschäden,,21620,521102,01.0135,Detail
-156,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21620-521102 gesamt,,21620,521102,,Summe
-157,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21712-521102-01.0442 H2 - Rekonstruktion bestehender Toilettentrakt im KG,,21712,521102,01.0442,Detail
-158,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"21712-521102-01.0642 H2 - Sicherung, Instandsetzung Fassade (Nord, West)",,21712,521102,01.0642,Detail
-159,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21712-521102-01.0742 H2 - Erneuerung Fenster und Tür straßenseitig,,21712,521102,01.0742,Detail
-160,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21712-521102-01.0842 H2 - Sanierung Dachfläche,,21712,521102,01.0842,Detail
-161,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21712.521102-01.0942 H1+2 - Malerarbeiten nach Brandschutzmaßnahmen,,21712,,01.0942,Detail
-162,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21712-521102 gesamt,,21712,521102,,Summe
-163,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"H1 - Gestaltung und Erneuerung Schulhof, Gebäudezugänge, 21713-521102-01.0443 Grundleitungen inkl. Abriss Flachbau",,21713,521102,01.0443,Detail
-164,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"21713-521102-01.0543 H2 - Toilettenanlagen Haus 2 und Erneuerung alte Wasserleitungen - 300,0 T€",,21713,521102,01.0543,Detail
-165,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"21713-521102-01.0643 H2 - Erneuerung Flachdach (Bitumen) - 310,0 T€",,21713,521102,01.0643,Detail
-166,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21713-521102 gesamt,,21713,521102,,Summe
-167,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21714-521102-01.0544 Bauabschnitt 2.0 - Inspektorenwohnhaus einschl. Dach inkl. 6 Gauben Oberburg,,21714,521102,01.0544,Detail
-168,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21714-521102-01.1244 H5 - Sanierung der Dachflächen,,21714,521102,01.1244,Detail
-169,HH2027_T1,99,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21714-521102-01.1444 Anschluss der Heizung Oberburg an Heizungszentrale MB,,21714,521102,01.1444,Detail
-170,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"Sanierung historische Wand (Vorsatzschale) am Parkplatz ""Pferdewäsche"" um 21714-521102-01.1344 die Parklpätzflächen zu ermöglichen",,21714,521102,01.1344,Detail
-171,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21714-521102-01.1644 Reparatur / Verfugung der Natursteinwände auf dem Burgareal,,21714,521102,01.1644,Detail
-172,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21714-521102-01.1744 Erneuerung und Instandsetzung Fenstergauben Aulagebäude,,21714,521102,01.1744,Detail
-173,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21714-521102 gesamt,,21714,521102,,Summe
-174,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),Überpr. Leitungsnetz Wasser/Heizung inkl. Bauwerksabdichtung (im 21715-521102-01.0445 Zusammenhang mit FöS/MZH Landsberg),,21715,521102,01.0445,Detail
-175,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21715-521102-01.0545 Errichtung Containeranlage für 6 Klassenräume - Rückbau,,21715,521102,01.0545,Detail
-176,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21715-521102-01.0745 Malerarbeiten Unterseiten Dachüberstände und äußere Holzverkleidungen,,21715,521102,01.0745,Detail
-177,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21715-521102 gesamt,,21715,521102,,Summe
-178,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"21912-521102-01.0447 H1 - Planung und Sanierung Toiletten Schlossteil - 310,0 T€",,21912,521102,01.0447,Detail
-179,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21912-521102-01.0647 H1 - Kellersanierung Trockenlegung 350 T€,,21912,521102,01.0647,Detail
-180,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21912-521102-01.0947 H2 - Gutachten Feuchte und daraus resultierende Maßnahmen,,21912,521102,01.0947,Detail
-181,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"21912-521102-01.0747 H2 - Schulhof 225 T€, Ausstattung, Gestaltung ehem. Schulgarten",,21912,521102,01.0747,Detail
-182,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"21912-521102-01.0847 H2 - Sportplatz Außenanlagen 450 T€, Umlaufbahn Tartan",,21912,521102,01.0847,Detail
-183,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21912-521102 gesamt,,21912,521102,,Summe
-184,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21913-521102-01.0731 Erneuerung Rohrleitungsnetz,,21913,521102,01.0731,Detail
-185,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21913-521102 gesamt,,21913,521102,,Summe
-186,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21914-521102-01.0438 Erneuerung alte Fenster in 8 Klassenräumen,,21914,521102,01.0438,Detail
-187,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),21914-521102 gesamt,,21914,521102,,Summe
-188,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22111-521102-01.0548 Akustikdecken Klassenräume-Planung 2025/Ausführung 2026,,22111,521102,01.0548,Detail
-189,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22111-521102 gesamt,,22111,521102,,Summe
-190,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"Gestaltung und Erneuerung Schulhof, Anpassung an Bedürfnisse der Schüler, 22116-521102-01.0550 Entsiegelung",,22116,521102,01.0550,Detail
-191,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22116-521102-01.0650 Erstellung/Umsetzung Brandschutzkonzept und Amokpräventation,,22116,521102,01.0650,Detail
-192,HH2027_T1,100,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22116-521102 gesamt,,22116,521102,,Summe
-193,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22117-521102-01.0151 Erneuerung Fußgängerrampe (Haupteingang),,22117,521102,01.0151,Detail
-194,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),"Planung/Ausführung Schallschutz [akust. Ertüchtigung Räume (85,0 T€) und 22117-521102-01.0251 Flure (85,0 T€) im OG]",,22117,521102,01.0251,Detail
-195,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22117-521102-01.0951 RLT Therapiebad,,22117,521102,01.0951,Detail
-196,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22117-521102-01.1051 Heizung und Gebäudeabdichtung (im Zusammenhang mit Gym/MZH Landsberg),,22117,521102,01.1051,Detail
-197,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22117-521102-01.1151 Malerarbeiten Unterseiten Dachüberstände und äußere Holzverkleidungen,,22117,521102,01.1151,Detail
-198,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22117-521102 gesamt,,22117,521102,,Summe
-199,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22118-521102-01.0163 Rückbau Containeranlage 1 - Ersatz durch 2 etagige Containeranlage,,22118,521102,01.0163,Detail
-200,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22118-521102-01.0363 Rückbau Containeranlage 2,,22118,521102,01.0363,Detail
-201,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22118-521102-01.0363 Errichtung Containeranlage 3 für 6 Klassenräume - Rückbau,,22118,521102,01.0363,Detail
-202,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),22118-521102 gesamt,,22118,521102,,Summe
-203,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),23111-521102-01.0152 Sanierung Klassenräume Altbau inkl. Fenster,,23111,521102,01.0152,Detail
-204,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),23111-521102-01.0652 Austausch defekter Aufzug - dringender Handlungsbedarf,,23111,521102,01.0652,Detail
-205,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),23111-521102-01.0752 Zaun Grundstückseinfriedung (Jugendclub),,23111,521102,01.0752,Detail
-206,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),23111-521102-01.0552 Sanierung Sanitäranlage,,23111,521102,01.0552,Detail
-207,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),23111-521102 gesamt,,23111,521102,,Summe
-208,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),36711-521102-01.0754 Außenanlagen mit Grundleitungen,,36711,521102,01.0754,Detail
-209,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),36711-521102-01.0854 Sanierung Außentreppe Nebeneingang,,36711,521102,01.0854,Detail
-210,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),36711-521102 gesamt,,36711,521102,,Summe
-211,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42411-521102-01.0556 Erstellung Brandschutzkonzept,,42411,521102,01.0556,Detail
-212,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42411-521102 gesamt,,42411,521102,,Summe
-213,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42412-521102-01.0257 Erneuerung Flachdach schadhafte Bitumenbahn (670 m²),,42412,521102,01.0257,Detail
-214,HH2027_T1,101,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42412-521102 gesamt,,42412,521102,,Summe
-215,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42413-521102-01.0158 Instandsetzung Hauptdach Turnhalle,,42413,521102,01.0158,Detail
-216,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42413-521102 gesamt,,42413,521102,,Summe
-217,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42414-521102-01.0159 Belagsarbeiten Kegelbahn,,42414,521102,01.0159,Detail
-218,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42414-521102-01.0459 Notwendige Ertüchtigung eines 2. Rettungsweges,,42414,521102,01.0459,Detail
-219,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42414-521102 gesamt,,42414,521102,,Summe
-220,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42415-521102-01.0660 Heizung (im Zusammenhang mit Gym/FöS Landsberg),,42415,521102,01.0660,Detail
-221,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42415-521102-01.0360 Erneuerung Sporthallenboden,,42415,521102,01.0360,Detail
-222,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),42415-521102 gesamt,,42415,521102,,Summe
-223,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),Summe 521100 Allgemeine Werterhaltung,,,521100,,Summe
-224,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),Summe 521101 Wartung baulicher Anlagen,,,521101,,Summe
-225,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),Summe 521102 Erhöhter Erhaltungsaufwand nicht investiver Art,,,521102,,Summe
-226,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),Werterhaltung gesamt,,,,,Summe
-227,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),Summe 414107 Zuweisungen des Landes,,,414107,,Summe
-228,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),Summe 458200 Erträge aus der Auflösung von Rückstellungen,,,458200,,Summe
-229,HH2027_T1,102,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),Zuschuss,,,,,Detail
-230,HH2027_T1,103,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),02. 522110 Kreisstraßen Arbeiten im Rahmen der Verkehrssicherungspflicht,,,522110,,Detail
-231,HH2027_T1,103,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),,,,,,Detail
-232,HH2027_T1,103,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),02. Kreisstraßen Bestandsaufnahmen bei beabsichtigten Abstufungen 522120 Umstufungsverfahren nach §7 StrG LSA,,,522120,,Detail
+131,HH2027_T1,98,Anl2_Erhaltung,Burganlage Querfurt,25212-521102-01.2023 Brandschutzkonzept Korn- und Rüsthaus mit anschl. baul. Umsetzung,,25212,521102,01.2023,Detail
+132,HH2027_T1,98,Anl2_Erhaltung,Burganlage Querfurt,bauliche Ertüchtigung für Dauerausstellung Museum Burg Querfurt im Korn- und 25212-521102-01.3023 Rüsthaus,,25212,521102,01.3023,Detail
+133,HH2027_T1,98,Anl2_Erhaltung,Burganlage Querfurt,25212-521102-01.2223 San. Gebäude inkl. Heizungserneuerung Fürstenhaus,,25212,521102,01.2223,Detail
+134,HH2027_T1,98,Anl2_Erhaltung,Burganlage Querfurt,25212-521102 gesamt,,25212,521102,,Summe
+135,HH2027_T1,98,Anl2_Erhaltung,Bauernmuseum,25213-521102-01.0424 Erneuerung / Instandsetzung Dachstuhl und Fachwerk,,25213,521102,01.0424,Detail
+136,HH2027_T1,98,Anl2_Erhaltung,Bauernmuseum,25213-521102 gesamt,,25213,521102,,Summe
+137,HH2027_T1,98,Anl2_Erhaltung,24321 - zentrale schulbezogene Leistungen,24321-521100 allgemeine Werterhaltung,,24321,521100,,Detail
+138,HH2027_T1,98,Anl2_Erhaltung,24321 - zentrale schulbezogene Leistungen,24321-521101 Wartung baulicher Anlagen,,24321,521101,,Detail
+139,HH2027_T1,98,Anl2_Erhaltung,24321 - zentrale schulbezogene Leistungen,521102 Erhöhter Erhaltungsaufwand nicht investiver Art:,,24321,521102,,Detail
+140,HH2027_T1,98,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",21612-521102-01.0429 Erstellung/Umsetzung Brandschutzkonzept und Amokpräventation,,21612,521102,01.0429,Detail
+141,HH2027_T1,98,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",21612-521102-01.0529 Errichtung Containeranlage,,21612,521102,01.0529,Detail
+142,HH2027_T1,98,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",21612-521102 gesamt,,21612,521102,,Summe
+143,HH2027_T1,98,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",21615-521102-01.0232 Containeranlage für 6 Klassenräume - Rückbau 2029,,21615,521102,01.0232,Detail
+144,HH2027_T1,98,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",21615-521102 gesamt,,21615,521102,,Summe
+145,HH2027_T1,98,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102-01.0133 Dachsanierung ca. 25 Jahre alt,,21616,521102,01.0133,Detail
+146,HH2027_T1,99,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102-01.0233 neue RLT Aula,,21616,521102,01.0233,Detail
+147,HH2027_T1,99,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102-01.0333 neue RLT Turnhalle,,21616,521102,01.0333,Detail
+148,HH2027_T1,99,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102-01.0533 Trinkwassersanierung (Planung 2026/Ausführung 2027),,21616,521102,01.0533,Detail
+149,HH2027_T1,99,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102-01.0633 Erstellung und Umsetzung Brandschutzkonzept und Amokprävention,,21616,521102,01.0633,Detail
+150,HH2027_T1,99,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102-01.0733 Erneuerung des Kunststoffbelages einschl. Linierung,,21616,521102,01.0733,Detail
+151,HH2027_T1,99,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102 gesamt,,21616,521102,,Summe
+152,HH2027_T1,99,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",21619-521102-01.0234 LPH 9 - Flachdachsanierung / Fensteraustausch,,21619,521102,01.0234,Detail
+153,HH2027_T1,99,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",Dachsanierung / Aufbauten / Eindichtungen (Schäden an Dachtragkonstruktion) - 21619-521102-01.0334 Brauhausturnhalle,,21619,521102,01.0334,Detail
+154,HH2027_T1,99,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",21619-521102 gesamt,,21619,521102,,Summe
+155,HH2027_T1,99,Anl2_Erhaltung,"SK ""Albrecht Dürer"" Merseburg (Mietobjekt)",21620-521102-01.0135 Sanierung Vandalismusschäden,,21620,521102,01.0135,Detail
+156,HH2027_T1,99,Anl2_Erhaltung,"SK ""Albrecht Dürer"" Merseburg (Mietobjekt)",21620-521102 gesamt,,21620,521102,,Summe
+157,HH2027_T1,99,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521102-01.0442 H2 - Rekonstruktion bestehender Toilettentrakt im KG,,21712,521102,01.0442,Detail
+158,HH2027_T1,99,Anl2_Erhaltung,Domgymnasium Merseburg,"21712-521102-01.0642 H2 - Sicherung, Instandsetzung Fassade (Nord, West)",,21712,521102,01.0642,Detail
+159,HH2027_T1,99,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521102-01.0742 H2 - Erneuerung Fenster und Tür straßenseitig,,21712,521102,01.0742,Detail
+160,HH2027_T1,99,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521102-01.0842 H2 - Sanierung Dachfläche,,21712,521102,01.0842,Detail
+161,HH2027_T1,99,Anl2_Erhaltung,Domgymnasium Merseburg,21712.521102-01.0942 H1+2 - Malerarbeiten nach Brandschutzmaßnahmen,,21712,521102,01.0942,Detail
+162,HH2027_T1,99,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521102 gesamt,,21712,521102,,Summe
+163,HH2027_T1,99,Anl2_Erhaltung,Burgstadt Gymnasium Querfurt,"H1 - Gestaltung und Erneuerung Schulhof, Gebäudezugänge, 21713-521102-01.0443 Grundleitungen inkl. Abriss Flachbau",,21713,521102,01.0443,Detail
+164,HH2027_T1,99,Anl2_Erhaltung,Burgstadt Gymnasium Querfurt,"21713-521102-01.0543 H2 - Toilettenanlagen Haus 2 und Erneuerung alte Wasserleitungen - 300,0 T€",,21713,521102,01.0543,Detail
+165,HH2027_T1,99,Anl2_Erhaltung,Burgstadt Gymnasium Querfurt,"21713-521102-01.0643 H2 - Erneuerung Flachdach (Bitumen) - 310,0 T€",,21713,521102,01.0643,Detail
+166,HH2027_T1,99,Anl2_Erhaltung,Burgstadt Gymnasium Querfurt,21713-521102 gesamt,,21713,521102,,Summe
+167,HH2027_T1,99,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102-01.0544 Bauabschnitt 2.0 - Inspektorenwohnhaus einschl. Dach inkl. 6 Gauben Oberburg,,21714,521102,01.0544,Detail
+168,HH2027_T1,99,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102-01.1244 H5 - Sanierung der Dachflächen,,21714,521102,01.1244,Detail
+169,HH2027_T1,99,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102-01.1444 Anschluss der Heizung Oberburg an Heizungszentrale MB,,21714,521102,01.1444,Detail
+170,HH2027_T1,100,Anl2_Erhaltung,Burg-Gymnasium Wettin,"Sanierung historische Wand (Vorsatzschale) am Parkplatz ""Pferdewäsche"" um 21714-521102-01.1344 die Parklpätzflächen zu ermöglichen",,21714,521102,01.1344,Detail
+171,HH2027_T1,100,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102-01.1644 Reparatur / Verfugung der Natursteinwände auf dem Burgareal,,21714,521102,01.1644,Detail
+172,HH2027_T1,100,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102-01.1744 Erneuerung und Instandsetzung Fenstergauben Aulagebäude,,21714,521102,01.1744,Detail
+173,HH2027_T1,100,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102 gesamt,,21714,521102,,Summe
+174,HH2027_T1,100,Anl2_Erhaltung,Gymnasium Landsberg,Überpr. Leitungsnetz Wasser/Heizung inkl. Bauwerksabdichtung (im 21715-521102-01.0445 Zusammenhang mit FöS/MZH Landsberg),,21715,521102,01.0445,Detail
+175,HH2027_T1,100,Anl2_Erhaltung,Gymnasium Landsberg,21715-521102-01.0545 Errichtung Containeranlage für 6 Klassenräume - Rückbau,,21715,521102,01.0545,Detail
+176,HH2027_T1,100,Anl2_Erhaltung,Gymnasium Landsberg,21715-521102-01.0745 Malerarbeiten Unterseiten Dachüberstände und äußere Holzverkleidungen,,21715,521102,01.0745,Detail
+177,HH2027_T1,100,Anl2_Erhaltung,Gymnasium Landsberg,21715-521102 gesamt,,21715,521102,,Summe
+178,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt""","21912-521102-01.0447 H1 - Planung und Sanierung Toiletten Schlossteil - 310,0 T€",,21912,521102,01.0447,Detail
+179,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt""",21912-521102-01.0647 H1 - Kellersanierung Trockenlegung 350 T€,,21912,521102,01.0647,Detail
+180,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt""",21912-521102-01.0947 H2 - Gutachten Feuchte und daraus resultierende Maßnahmen,,21912,521102,01.0947,Detail
+181,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt""","21912-521102-01.0747 H2 - Schulhof 225 T€, Ausstattung, Gestaltung ehem. Schulgarten",,21912,521102,01.0747,Detail
+182,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt""","21912-521102-01.0847 H2 - Sportplatz Außenanlagen 450 T€, Umlaufbahn Tartan",,21912,521102,01.0847,Detail
+183,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt""",21912-521102 gesamt,,21912,521102,,Summe
+184,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Bertolt Brecht"" Zöschen",21913-521102-01.0731 Erneuerung Rohrleitungsnetz,,21913,521102,01.0731,Detail
+185,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Bertolt Brecht"" Zöschen",21913-521102 gesamt,,21913,521102,,Summe
+186,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Würdetal"" Teutschenthal",21914-521102-01.0438 Erneuerung alte Fenster in 8 Klassenräumen,,21914,521102,01.0438,Detail
+187,HH2027_T1,100,Anl2_Erhaltung,"Gemeinschaftsschule ""Würdetal"" Teutschenthal",21914-521102 gesamt,,21914,521102,,Summe
+188,HH2027_T1,100,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,22111-521102-01.0548 Akustikdecken Klassenräume-Planung 2025/Ausführung 2026,,22111,521102,01.0548,Detail
+189,HH2027_T1,100,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,22111-521102 gesamt,,22111,521102,,Summe
+190,HH2027_T1,100,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna","Gestaltung und Erneuerung Schulhof, Anpassung an Bedürfnisse der Schüler, 22116-521102-01.0550 Entsiegelung",,22116,521102,01.0550,Detail
+191,HH2027_T1,100,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",22116-521102-01.0650 Erstellung/Umsetzung Brandschutzkonzept und Amokpräventation,,22116,521102,01.0650,Detail
+192,HH2027_T1,100,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",22116-521102 gesamt,,22116,521102,,Summe
+193,HH2027_T1,101,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102-01.0151 Erneuerung Fußgängerrampe (Haupteingang),,22117,521102,01.0151,Detail
+194,HH2027_T1,101,Anl2_Erhaltung,Regenbogenschule Landsberg,"Planung/Ausführung Schallschutz [akust. Ertüchtigung Räume (85,0 T€) und 22117-521102-01.0251 Flure (85,0 T€) im OG]",,22117,521102,01.0251,Detail
+195,HH2027_T1,101,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102-01.0951 RLT Therapiebad,,22117,521102,01.0951,Detail
+196,HH2027_T1,101,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102-01.1051 Heizung und Gebäudeabdichtung (im Zusammenhang mit Gym/MZH Landsberg),,22117,521102,01.1051,Detail
+197,HH2027_T1,101,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102-01.1151 Malerarbeiten Unterseiten Dachüberstände und äußere Holzverkleidungen,,22117,521102,01.1151,Detail
+198,HH2027_T1,101,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102 gesamt,,22117,521102,,Summe
+199,HH2027_T1,101,Anl2_Erhaltung,Förderschule GE Mücheln,22118-521102-01.0163 Rückbau Containeranlage 1 - Ersatz durch 2 etagige Containeranlage,,22118,521102,01.0163,Detail
+200,HH2027_T1,101,Anl2_Erhaltung,Förderschule GE Mücheln,22118-521102-01.0363 Rückbau Containeranlage 2,,22118,521102,01.0363,Detail
+201,HH2027_T1,101,Anl2_Erhaltung,Förderschule GE Mücheln,22118-521102-01.0363 Errichtung Containeranlage 3 für 6 Klassenräume - Rückbau,,22118,521102,01.0363,Detail
+202,HH2027_T1,101,Anl2_Erhaltung,Förderschule GE Mücheln,22118-521102 gesamt,,22118,521102,,Summe
+203,HH2027_T1,101,Anl2_Erhaltung,BBS Landkreis Saalekreis Leuna,23111-521102-01.0152 Sanierung Klassenräume Altbau inkl. Fenster,,23111,521102,01.0152,Detail
+204,HH2027_T1,101,Anl2_Erhaltung,BBS Landkreis Saalekreis Leuna,23111-521102-01.0652 Austausch defekter Aufzug - dringender Handlungsbedarf,,23111,521102,01.0652,Detail
+205,HH2027_T1,101,Anl2_Erhaltung,BBS Landkreis Saalekreis Leuna,23111-521102-01.0752 Zaun Grundstückseinfriedung (Jugendclub),,23111,521102,01.0752,Detail
+206,HH2027_T1,101,Anl2_Erhaltung,BBS Landkreis Saalekreis Leuna,23111-521102-01.0552 Sanierung Sanitäranlage,,23111,521102,01.0552,Detail
+207,HH2027_T1,101,Anl2_Erhaltung,BBS Landkreis Saalekreis Leuna,23111-521102 gesamt,,23111,521102,,Summe
+208,HH2027_T1,101,Anl2_Erhaltung,Schülerwohnheim Leuna,36711-521102-01.0754 Außenanlagen mit Grundleitungen,,36711,521102,01.0754,Detail
+209,HH2027_T1,101,Anl2_Erhaltung,Schülerwohnheim Leuna,36711-521102-01.0854 Sanierung Außentreppe Nebeneingang,,36711,521102,01.0854,Detail
+210,HH2027_T1,101,Anl2_Erhaltung,Schülerwohnheim Leuna,36711-521102 gesamt,,36711,521102,,Summe
+211,HH2027_T1,101,Anl2_Erhaltung,Merseburger Rischmühlenhalle,42411-521102-01.0556 Erstellung Brandschutzkonzept,,42411,521102,01.0556,Detail
+212,HH2027_T1,101,Anl2_Erhaltung,Merseburger Rischmühlenhalle,42411-521102 gesamt,,42411,521102,,Summe
+213,HH2027_T1,101,Anl2_Erhaltung,Mehrzweckhalle Querfurt,42412-521102-01.0257 Erneuerung Flachdach schadhafte Bitumenbahn (670 m²),,42412,521102,01.0257,Detail
+214,HH2027_T1,101,Anl2_Erhaltung,Mehrzweckhalle Querfurt,42412-521102 gesamt,,42412,521102,,Summe
+215,HH2027_T1,102,Anl2_Erhaltung,Turnhalle Dürerstraße Merseburg,42413-521102-01.0158 Instandsetzung Hauptdach Turnhalle,,42413,521102,01.0158,Detail
+216,HH2027_T1,102,Anl2_Erhaltung,Turnhalle Dürerstraße Merseburg,42413-521102 gesamt,,42413,521102,,Summe
+217,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Wettin,42414-521102-01.0159 Belagsarbeiten Kegelbahn,,42414,521102,01.0159,Detail
+218,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Wettin,42414-521102-01.0459 Notwendige Ertüchtigung eines 2. Rettungsweges,,42414,521102,01.0459,Detail
+219,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Wettin,42414-521102 gesamt,,42414,521102,,Summe
+220,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,42415-521102-01.0660 Heizung (im Zusammenhang mit Gym/FöS Landsberg),,42415,521102,01.0660,Detail
+221,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,42415-521102-01.0360 Erneuerung Sporthallenboden,,42415,521102,01.0360,Detail
+222,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,42415-521102 gesamt,,42415,521102,,Summe
+223,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Summe 521100 Allgemeine Werterhaltung,,,521100,,Summe
+224,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Summe 521101 Wartung baulicher Anlagen,,,521101,,Summe
+225,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Summe 521102 Erhöhter Erhaltungsaufwand nicht investiver Art,,,521102,,Summe
+226,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Werterhaltung gesamt,,,,,Summe
+227,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Summe 414107 Zuweisungen des Landes,,,414107,,Summe
+228,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Summe 458200 Erträge aus der Auflösung von Rückstellungen,,,458200,,Summe
+229,HH2027_T1,102,Anl2_Erhaltung,Mehrzweckhalle Landsberg,Zuschuss,,,,,Detail
+230,HH2027_T1,103,Anl2_Erhaltung,02. 522100 Kreisstraßen Arbeiten im Rahmen der Verkehrssicherungspflicht,"(Straßenmarkierung, VU, Ölwehr, Beseitigung von Winterschäden, Patchen, Fugensanierungen, Bankettarbeiten, Wartung der Stationierung, Havarien,usw.) HH-Vermerk: Ausschreibung für Markierung, Bankett- und Asphaltarbeiten erfolgt jeweils jahresübergreifend",,,522100,,Detail
+231,HH2027_T1,103,Anl2_Erhaltung,02. 522110 Kreisstraßen Arbeiten im Rahmen der Verkehrssicherungspflicht,"Straßenbegleitgrün und Umsetzung der Pflichten nach Straßengesetz (Beseitigung von Brand- und Sturmschäden u.a. Naturkatastrophen, Pflanzungen, Pflegeschnitt, Schädlingsbekämpfung, Baumkataster usw.)",,,522110,,Detail
+232,HH2027_T1,103,Anl2_Erhaltung,02. Kreisstraßen Bestandsaufnahmen bei beabsichtigten Abstufungen,522120 Umstufungsverfahren nach §7 StrG LSA,,,522120,,Detail
 233,HH2027_T1,103,Anl2_Erhaltung,02.0000 Unterhaltung unbewegl. Leistungsvertrag Straßenmeisterei,522100 Vermögen,,,522100,02.0000,Detail
 234,HH2027_T1,103,Anl2_Erhaltung,02.0007 K 2110 Teilinstandsetzung Fahrbahn,522100 (Ersatz Großpflaster durch Aspalteinbau),,,522100,02.0007,Detail
 235,HH2027_T1,103,Anl2_Erhaltung,02.0013 K 2116 Erneuerung Fahrbahndecke,522100 L 157-Johannashall,,,522100,02.0013,Detail
 236,HH2027_T1,103,Anl2_Erhaltung,02.0016 K 2119 Wartung Pumpwerk,522100,,,522100,02.0016,Detail
 237,HH2027_T1,103,Anl2_Erhaltung,02.0017 K 2120 2029/2030 FS + OD Rothenburg Deckensanierung,522100,,,522100,02.0017,Detail
-238,HH2027_T1,103,Anl2_Erhaltung,02.0020 K 2123 Deckensanierung,522100 Beesenstedt - Kreisgrenze MSH 02.0020 K 2123 Straßenbegleitgrün,,,522100,02.0020,Detail
-239,HH2027_T1,103,Anl2_Erhaltung,02.0020 K 2123 Deckensanierung,522110 Lückenbepflanzung Allee Beesenstedt bis KG MSH 02.0023 K 2126 jährl. Unterhaltung RW-Kanal Krosigk (RAP aus,,,522110,02.0023,Detail
-240,HH2027_T1,103,Anl2_Erhaltung,02.0020 K 2123 Deckensanierung,522100 2018 bis 07/2078) 2028 Decke Kaltenmark-Krosigk iVm Invest,,,522100,02.0020,Detail
+238,HH2027_T1,103,Anl2_Erhaltung,02.0020 K 2123 Deckensanierung,522100 Beesenstedt - Kreisgrenze MSH,,,522100,02.0020,Detail
+239,HH2027_T1,103,Anl2_Erhaltung,02.0020 K 2123 Straßenbegleitgrün,522110 Lückenbepflanzung Allee Beesenstedt bis KG MSH,,,522110,02.0020,Detail
+240,HH2027_T1,103,Anl2_Erhaltung,02.0023 K 2126 jährl. Unterhaltung RW-Kanal Krosigk (RAP aus,522100 2018 bis 07/2078) 2028 Decke Kaltenmark-Krosigk iVm Invest,,,522100,02.0023,Detail
 241,HH2027_T1,104,Anl2_Erhaltung,02.0027 K 2128 jährl. Unterhaltung RW-Kanal Schochwitz 1. BA (RAP,522100 2021 bis 07/2078),,,522100,02.0027,Detail
 242,HH2027_T1,104,Anl2_Erhaltung,02.0034 K 2135 Deckensanierung (Unfallschwerpunkt),522100 zwischen B 100 und OD Braschwitz,,,522100,02.0034,Detail
 243,HH2027_T1,104,Anl2_Erhaltung,02.0034 K 2135 Alleebaumpflanzung,522110 55 Stück Braschwitz - Niemberg (2027-2031),,,522110,02.0034,Detail
@@ -247,26 +247,26 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 246,HH2027_T1,104,Anl2_Erhaltung,02.0044 K 2145 2029/2030 L 167 (Nähe Friedrichsbad) - LK-Grenze,522100 Stadt Halle,,,522100,02.0044,Detail
 247,HH2027_T1,104,Anl2_Erhaltung,02.0045 K 2146 Planung Deckensanierung,522100 OD Raßnitz,,,522100,02.0045,Detail
 248,HH2027_T1,104,Anl2_Erhaltung,02.0048 K 2150 Deckensanierung,522100 BAB 143 - L 173,,,522100,02.0048,Detail
-249,HH2027_T1,104,Anl2_Erhaltung,02.0050 K 2151 Wartung FGÜ Hohenweiden,522100 02.0057 K 2163 Deckensanierung FS Albersroda-B 180,,,522100,02.0057,Detail
-250,HH2027_T1,104,Anl2_Erhaltung,02.0050 K 2151 Wartung FGÜ Hohenweiden,522100 2026 Unterhaltungsanteil RW-Kanal Stadt Mücheln 02.0057 K 2163 Straßenbegleitgrün (10 AuE / 20 Baumschulden),,,522100,02.0057,Detail
-251,HH2027_T1,104,Anl2_Erhaltung,02.0050 K 2151 Wartung FGÜ Hohenweiden,Unterhaltungspflege (2029-2030) 02.0058 K 2164 Straßenbegleitgrün,,,,02.0058,Detail
-252,HH2027_T1,104,Anl2_Erhaltung,02.0050 K 2151 Wartung FGÜ Hohenweiden,522110 Erhaltungspflege der Alleepflanzung (2023 bis 2026) 02.0059 K 2165 Straßenbegleitgrün,,,522110,02.0059,Detail
-253,HH2027_T1,104,Anl2_Erhaltung,02.0050 K 2151 Wartung FGÜ Hohenweiden,522110 Pflege der Alleepflanzung Mücheln- Branderoda (2025 bis 2030),,,522110,02.0050,Detail
-254,HH2027_T1,104,Anl2_Erhaltung,02.0060 K 2167 Wartung FGÜ Roßbach,522100 02.0062 K 2169 Straßenbegleitgrün,,,522100,02.0062,Detail
-255,HH2027_T1,104,Anl2_Erhaltung,02.0060 K 2167 Wartung FGÜ Roßbach,522110 Entwicklungspflege der Ausgleichspflanzung aus 2025/2026,,,522110,02.0060,Detail
+249,HH2027_T1,104,Anl2_Erhaltung,02.0050 K 2151 Wartung FGÜ Hohenweiden,522100,,,522100,02.0050,Detail
+250,HH2027_T1,104,Anl2_Erhaltung,02.0057 K 2163 Deckensanierung FS Albersroda-B 180,522100 2026 Unterhaltungsanteil RW-Kanal Stadt Mücheln,,,522100,02.0057,Detail
+251,HH2027_T1,104,Anl2_Erhaltung,02.0057 K 2163 Straßenbegleitgrün (10 AuE / 20 Baumschulden),522110 Entwicklungspflege (2027-2028) Unterhaltungspflege (2029-2030),,,522110,02.0057,Detail
+252,HH2027_T1,104,Anl2_Erhaltung,02.0058 K 2164 Straßenbegleitgrün,522110 Erhaltungspflege der Alleepflanzung (2023 bis 2026),,,522110,02.0058,Detail
+253,HH2027_T1,104,Anl2_Erhaltung,02.0059 K 2165 Straßenbegleitgrün,522110 Pflege der Alleepflanzung Mücheln- Branderoda (2025 bis 2030),,,522110,02.0059,Detail
+254,HH2027_T1,104,Anl2_Erhaltung,02.0060 K 2167 Wartung FGÜ Roßbach,522100,,,522100,02.0060,Detail
+255,HH2027_T1,104,Anl2_Erhaltung,02.0062 K 2169 Straßenbegleitgrün,522110 Entwicklungspflege der Ausgleichspflanzung aus 2025/2026,,,522110,02.0062,Detail
 256,HH2027_T1,104,Anl2_Erhaltung,02.0064 K 2174 jährl. Wartung FGÜ Frankleben + Pumpwerk,522100 Spergau,,,522100,02.0064,Detail
-257,HH2027_T1,104,Anl2_Erhaltung,02.0064 K 2174 jährl. Wartung FGÜ Frankleben + Pumpwerk,522110 Lückenbepflanzung Allee L 181-B 91 (2026-2030),,,522110,02.0064,Detail
-258,HH2027_T1,105,Anl2_Erhaltung,02.0066 K 2176 Wartung FGÜs Leuna,522100 02.0072 K 2182 Straßenbegleitgrün,,,522100,02.0072,Detail
-259,HH2027_T1,105,Anl2_Erhaltung,02.0066 K 2176 Wartung FGÜs Leuna,522110 Entwicklungsspflege Goddula nach Straßenbau (2021 bis 2026),,,522110,02.0066,Detail
-260,HH2027_T1,105,Anl2_Erhaltung,02.0077 K 2267 Wartung FGÜ,522100 02.0079 K 2269 Straßenbegleitgrün,,,522100,02.0079,Detail
-261,HH2027_T1,105,Anl2_Erhaltung,02.0077 K 2267 Wartung FGÜ,522110 Pflege der Ausgleichspflanzung zur Invest-BM OD Alberstedt bis 2030 02.0081 K 2271 Unterhaltung RW-Kanal Gatterstädt (RAP 2019 bis,,,522110,02.0081,Detail
-262,HH2027_T1,105,Anl2_Erhaltung,02.0077 K 2267 Wartung FGÜ,Unterhaltung RW-Kanal Gatterstädt Loderslebener Straße (ab 2026),,,,02.0077,Detail
-263,HH2027_T1,105,Anl2_Erhaltung,02.0088 K 2680 Wartung FGÜ Beuna,522100 03.0021 K 2174 BW 005 über Sanierung BW - 2. BA,,,522100,03.0021,Detail
-264,HH2027_T1,105,Anl2_Erhaltung,02.0088 K 2680 Wartung FGÜ Beuna,522100 Schienenweg OD (verschoben von DB AG nach 2026) Frankleben 03.0073 K 2172 BW 010 Straßenbegleitgrün,,,522100,03.0073,Detail
-265,HH2027_T1,105,Anl2_Erhaltung,02.0088 K 2680 Wartung FGÜ Beuna,522110 Erhaltungspflege der Ausgleichspflanzung (bis 2026) 05.0006 K 2151 Radweg Straßenbegleitgrün,,,522110,05.0006,Detail
-266,HH2027_T1,105,Anl2_Erhaltung,02.0088 K 2680 Wartung FGÜ Beuna,522110 Hohenweiden-Röpzig Pflege der Ausgleichspflanzung zur Invest-BM bis 2028 13.0095 Touristische Wegweisung Jährl. Wartung Hinweisschilder,,,522110,13.0095,Detail
-267,HH2027_T1,105,Anl2_Erhaltung,02.0088 K 2680 Wartung FGÜ Beuna,522100 Geiseltalsee,,,522100,02.0088,Detail
-268,HH2027_T1,105,Anl2_Erhaltung,02.0088 K 2680 Wartung FGÜ Beuna,5221 Summe,,,,02.0088,Summe
+257,HH2027_T1,104,Anl2_Erhaltung,02.0064 K 2174 Straßenbegleitgrün,522110 Lückenbepflanzung Allee L 181-B 91 (2026-2030),,,522110,02.0064,Detail
+258,HH2027_T1,105,Anl2_Erhaltung,02.0066 K 2176 Wartung FGÜs Leuna,522100,,,522100,02.0066,Detail
+259,HH2027_T1,105,Anl2_Erhaltung,02.0072 K 2182 Straßenbegleitgrün,522110 Entwicklungsspflege Goddula nach Straßenbau (2021 bis 2026),,,522110,02.0072,Detail
+260,HH2027_T1,105,Anl2_Erhaltung,02.0077 K 2267 Wartung FGÜ,522100,,,522100,02.0077,Detail
+261,HH2027_T1,105,Anl2_Erhaltung,02.0079 K 2269 Straßenbegleitgrün,522110 Pflege der Ausgleichspflanzung zur Invest-BM OD Alberstedt bis 2030,,,522110,02.0079,Detail
+262,HH2027_T1,105,Anl2_Erhaltung,02.0081 K 2271 Unterhaltung RW-Kanal Gatterstädt (RAP 2019 bis,522100 12/2079) Unterhaltung RW-Kanal Gatterstädt Loderslebener Straße (ab 2026),,,522100,02.0081,Detail
+263,HH2027_T1,105,Anl2_Erhaltung,02.0088 K 2680 Wartung FGÜ Beuna,522100,,,522100,02.0088,Detail
+264,HH2027_T1,105,Anl2_Erhaltung,03.0021 K 2174 BW 005 über Sanierung BW - 2. BA,522100 Schienenweg OD (verschoben von DB AG nach 2026) Frankleben,,,522100,03.0021,Detail
+265,HH2027_T1,105,Anl2_Erhaltung,03.0073 K 2172 BW 010 Straßenbegleitgrün,522110 Erhaltungspflege der Ausgleichspflanzung (bis 2026),,,522110,03.0073,Detail
+266,HH2027_T1,105,Anl2_Erhaltung,05.0006 K 2151 Radweg Straßenbegleitgrün,522110 Hohenweiden-Röpzig Pflege der Ausgleichspflanzung zur Invest-BM bis 2028,,,522110,05.0006,Detail
+267,HH2027_T1,105,Anl2_Erhaltung,13.0095 Touristische Wegweisung Jährl. Wartung Hinweisschilder,522100 Geiseltalsee,,,522100,13.0095,Detail
+268,HH2027_T1,105,Anl2_Erhaltung,,5221 Summe,,,,,Summe
 269,HH2027_T1,106,Anl3_Investitionen,,Erwerb Grund und Boden/Gebäude 11171.Q032100-01.0000,Grunderwerb Immobilienbewirtschaftung,11171,032100,01.0000,Detail
 270,HH2027_T1,106,Anl3_Investitionen,,42411.Q032100-01.0056 Hochbaumaßnahmen,Kauf 50 % Anteil RMH von Stadt Merseburg,42411,032100,01.0056,Detail
 271,HH2027_T1,106,Anl3_Investitionen,,VG Amtsvorschloss - 03 11171-Q096100-01.0103,Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- Leitungsnetz / Umbaumaßnahme aufgrund Freizug,11171,096100,01.0103,Detail
@@ -290,18 +290,18 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 289,HH2027_T1,106,Anl3_Investitionen,,Zuschuss,,,,,Summe
 290,HH2027_T1,106,Anl3_Investitionen,,"SK ""Quer-Bunt"" Querfurt 21611-Q096100-01.0428",2. BA Bodenbelags- und Malerarbeiten (1.OG+2.OG),21611,096100,01.0428,Detail
 291,HH2027_T1,106,Anl3_Investitionen,,Zuweisungen vom Land 21611-Q234100-01.0428,"85% Förderprogramm ""Sachsen-Anhalt Schul(Frei)räume""",21611,234100,01.0428,Detail
-292,HH2027_T1,106,Anl3_Investitionen,,"Zuschuss SK ""Adolf Holst"" Mücheln",,,,,Summe
-293,HH2027_T1,107,Anl3_Investitionen,,21612-Q096100-01.0229,"LPH 9 Gewährleistungsüberwachung - Schulhof, Trockenlegung KG, Überdachung Haupteingang",21612,096100,01.0229,Detail
+292,HH2027_T1,106,Anl3_Investitionen,,Zuschuss,,,,,Summe
+293,HH2027_T1,107,Anl3_Investitionen,"SK ""Adolf Holst"" Mücheln",21612-Q096100-01.0229,"LPH 9 Gewährleistungsüberwachung - Schulhof, Trockenlegung KG, Überdachung Haupteingang",21612,096100,01.0229,Detail
 294,HH2027_T1,107,Anl3_Investitionen,,"SK ""August Bebel"" Leuna VE 1.400,0 VE 6.000,0 (6.000,0) 21615-Q096100-01.0132",Sanierung des ungenutzten schulischen Gebäudeteils,21615,096100,01.0132,Detail
 295,HH2027_T1,107,Anl3_Investitionen,,Zuweisungen vom Land 21615-Q234600-01.0132,"Sondervermögen ""Infrastruktur""",21615,234600,01.0132,Detail
 296,HH2027_T1,107,Anl3_Investitionen,,Zuschuss,,,,,Summe
 297,HH2027_T1,107,Anl3_Investitionen,,21615-Q096100-01.0332,Sanierung schulisch genutzter Gebäudeteil,21615,096100,01.0332,Detail
 298,HH2027_T1,107,Anl3_Investitionen,,Zuweisungen vom Land 21615-Q234100-01.0332,Umsetzung Start-Chancen-Programm - 80%,21615,234100,01.0332,Detail
-299,HH2027_T1,107,Anl3_Investitionen,,Zuschuss SK Unteres Geiseltal Braunsbedra,,,,,Summe
-300,HH2027_T1,107,Anl3_Investitionen,,21616-Q096100-01.0733,Erneuerung des Kunstoffbelags einschl. Linierung,21616,096100,01.0733,Detail
+299,HH2027_T1,107,Anl3_Investitionen,,Zuschuss,,,,,Summe
+300,HH2027_T1,107,Anl3_Investitionen,SK Unteres Geiseltal Braunsbedra,21616-Q096100-01.0733,Erneuerung des Kunstoffbelags einschl. Linierung,21616,096100,01.0733,Detail
 301,HH2027_T1,107,Anl3_Investitionen,,Zuweisungen vom Land 21616-Q234100-01.0733,"85% Förderprogramm ""Sachsen-Anhalt Schul(Frei)räume""",21616,234100,01.0733,Detail
-302,HH2027_T1,107,Anl3_Investitionen,,"Zuschuss SK ""J. W. Goethe"" Merseburg",,,,,Summe
-303,HH2027_T1,107,Anl3_Investitionen,,"21619-Q096100-01.0134 SK ""Prof. Otto Schmeil"" Gröbers",Restleistungen LPH 9 - Ausbau Gebäude Unteraltenburg 12,21619,096100,01.0134,Detail
+302,HH2027_T1,107,Anl3_Investitionen,,Zuschuss,,,,,Summe
+303,HH2027_T1,107,Anl3_Investitionen,"SK ""J. W. Goethe"" Merseburg","21619-Q096100-01.0134 SK ""Prof. Otto Schmeil"" Gröbers",Restleistungen LPH 9 - Ausbau Gebäude Unteraltenburg 12,21619,096100,01.0134,Detail
 304,HH2027_T1,107,Anl3_Investitionen,,"21621-Q096100-01.0136 SK ""Am Petersberg"" Wallwitz VE 3.000,0 VE 3.200,0 (3.200,0)","Gestaltung Außenanlagen ab 2029 - 600,0 T€",21621,096100,01.0136,Detail
 305,HH2027_T1,107,Anl3_Investitionen,,21625-Q096100-01.0540,"Neubau 1-Feld Sporthalle (Gesamtkosten: 5.500,0 T€)",21625,096100,01.0540,Detail
 306,HH2027_T1,107,Anl3_Investitionen,,Zuweisungen vom Land 21625-Q234600-01.0540,"Sondervermögen ""Infrastruktur""",21625,234600,01.0540,Detail
@@ -333,22 +333,22 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 332,HH2027_T1,108,Anl3_Investitionen,,"KulturInvest/Lebendige Zentren VE 400,00 25212-Q096101-01.0523",Planung und Sanierung Mauern Nord-Burggraben/ West-Burggraben bis Südbastion abhängig vom Fördermittelbescheid des LSA,25212,096101,01.0523,Detail
 333,HH2027_T1,108,Anl3_Investitionen,,Zuweisungen Bund 25212-Q234000-01.0523,50% der förderfähigen Gesamtausgaben,25212,234000,01.0523,Detail
 334,HH2027_T1,108,Anl3_Investitionen,,Zuweisungen Land 25212-Q234100-01.0523,35% der förderfähigen Gesamtausgaben,25212,234100,01.0523,Detail
-335,HH2027_T1,108,Anl3_Investitionen,,Zuschuss KulturInvest/Lebendige Zentren,,,,,Summe
-336,HH2027_T1,108,Anl3_Investitionen,,25212-Q096101-01.0123,"Burganlage Querfurt, Sanierung Wege & Plätze",25212,096101,01.0123,Detail
+335,HH2027_T1,108,Anl3_Investitionen,,Zuschuss,,,,,Summe
+336,HH2027_T1,108,Anl3_Investitionen,KulturInvest/Lebendige Zentren,25212-Q096101-01.0123,"Burganlage Querfurt, Sanierung Wege & Plätze",25212,096101,01.0123,Detail
 337,HH2027_T1,108,Anl3_Investitionen,,25212-Q231201S-01.0123,San. Wege und Plätze incl. Ver-/Entsorgungsleitungen Eigenanteil im Rahmen des städtebaulichen Denkmalschutzes,25212,231201,01.0123,Detail
 338,HH2027_T1,108,Anl3_Investitionen,,Lebendige Zentren 25212-Q096104-01.0723,"Planung und Sanierung Nordostbastion ""Rondell""",25212,096104,01.0723,Detail
 339,HH2027_T1,108,Anl3_Investitionen,,Zuweisungen an Stadt Querfurt 25212-Q231201S-01.0723,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.0723,Detail
 340,HH2027_T1,108,Anl3_Investitionen,,Zuweisungen von Stadt Querfurt 25212-Q234200-01.0723,85% der förderfähigen Gesamtausgaben,25212,234200,01.0723,Detail
-341,HH2027_T1,108,Anl3_Investitionen,,Zuschuss Lebendige Zentren,,,,,Summe
-342,HH2027_T1,108,Anl3_Investitionen,,25212-Q096104-01.1123,Planung und Sanierung Brücke Westtoranlage,25212,096104,01.1123,Detail
+341,HH2027_T1,108,Anl3_Investitionen,,Zuschuss,,,,,Summe
+342,HH2027_T1,108,Anl3_Investitionen,Lebendige Zentren,25212-Q096104-01.1123,Planung und Sanierung Brücke Westtoranlage,25212,096104,01.1123,Detail
 343,HH2027_T1,108,Anl3_Investitionen,,Zuweisungen an Stadt Querfurt 25212-Q231201S-01.1123,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.1123,Detail
 344,HH2027_T1,108,Anl3_Investitionen,,Zuweisungen von Stadt Querfurt 25212-Q234200-01.1123,85% der förderfähigen Gesamtausgaben,25212,234200,01.1123,Detail
-345,HH2027_T1,108,Anl3_Investitionen,,Zuschuss Lebendige Zentren,Planung und Dachsanierung Scheune,,,,Summe
-346,HH2027_T1,108,Anl3_Investitionen,,25212-Q096104-01.1823,Bauernmuseum,25212,096104,01.1823,Detail
+345,HH2027_T1,108,Anl3_Investitionen,,Zuschuss,Planung und Dachsanierung Scheune,,,,Summe
+346,HH2027_T1,108,Anl3_Investitionen,Lebendige Zentren,25212-Q096104-01.1823,Bauernmuseum,25212,096104,01.1823,Detail
 347,HH2027_T1,109,Anl3_Investitionen,,Zuweisungen an Stadt Querfurt 25212-Q231201S-01.1823,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.1823,Detail
 348,HH2027_T1,109,Anl3_Investitionen,,Zuweisungen von Stadt Querfurt 25212-Q234200-01.1823,85% der förderfähigen Gesamtausgaben,25212,234200,01.1823,Detail
-349,HH2027_T1,109,Anl3_Investitionen,,Zuschuss Lebendige Zentren,,,,,Summe
-350,HH2027_T1,109,Anl3_Investitionen,,25212-Q096104-01.2523,Sanierung Stützpfeiler Burggarten,25212,096104,01.2523,Detail
+349,HH2027_T1,109,Anl3_Investitionen,,Zuschuss,,,,,Summe
+350,HH2027_T1,109,Anl3_Investitionen,Lebendige Zentren,25212-Q096104-01.2523,Sanierung Stützpfeiler Burggarten,25212,096104,01.2523,Detail
 351,HH2027_T1,109,Anl3_Investitionen,,Zuweisungen an Stadt Querfurt 25212-Q231201S-01.2523,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.2523,Detail
 352,HH2027_T1,109,Anl3_Investitionen,,Zuweisungen von Stadt Querfurt 25212-Q234200-01.2523,85% der förderfähigen Gesamtausgaben,25212,234200,01.2523,Detail
 353,HH2027_T1,109,Anl3_Investitionen,,Zuschuss,,,,,Summe
@@ -373,87 +373,87 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 372,HH2027_T1,109,Anl3_Investitionen,,Gesamteinnahmen Hochbau,,,,,Summe
 373,HH2027_T1,109,Anl3_Investitionen,,Zuschuss Hochbau,,,,,Summe
 374,HH2027_T1,109,Anl3_Investitionen,,VEs,,,,,Nachrichtlich
-375,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,041100 54211.02.0002 K 2064 Kütten,Grunderwerb,54211,041100,02.0002,Detail
-376,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,096200,,54211,096200,02.0000,Detail
-377,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,234600 Zuwendungen Sondervermögen Infrastruktur,KT Beschluss 917/26 Sondervermögen,54211,234600,02.0000,Detail
-378,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,Zuschuss 54211.02.0003 K 2065 Möhstinsdorf,,54211,,02.0003,Summe
-379,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,096200,,54211,096200,02.0000,Detail
-380,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,234600 Zuwendungen Sondervermögen Infrastruktur,KT Beschluss 917/26 Sondervermögen,54211,234600,02.0000,Detail
-381,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,Zuschuss 54211.02.0007 K 2110 Domnitz FS,,54211,,02.0007,Summe
-382,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,096200,,54211,096200,02.0000,Detail
-383,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,234600 Zuwendungen Sondervermögen Infrastruktur,KT Beschluss 917/26 Sondervermögen,54211,234600,02.0000,Detail
-384,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,Zuschuss 54211.02.0015 K 2118 Neutz FS - Deutleben,Hocheinbau FS ab K 2125 bis Deutleben nach,54211,,02.0015,Summe
-385,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,096200,BM des WAZV,54211,096200,02.0000,Detail
+375,HH2027_T1,110,Anl3_Investitionen,54211.02.0000 G r u nd und Boden des Infrastrukturvermögens,041100,Grunderwerb,54211,041100,02.0000,Detail
+376,HH2027_T1,110,Anl3_Investitionen,54211.02.0002 K 2064 Kütten,096200,,54211,096200,02.0002,Detail
+377,HH2027_T1,110,Anl3_Investitionen,54211.02.0002 K 2064 Kütten,234600 Zuwendungen Sondervermögen Infrastruktur,KT Beschluss 917/26 Sondervermögen,54211,234600,02.0002,Detail
+378,HH2027_T1,110,Anl3_Investitionen,54211.02.0002 K 2064 Kütten,Zuschuss,,54211,,02.0002,Summe
+379,HH2027_T1,110,Anl3_Investitionen,54211.02.0003 K 2065 Möhstinsdorf,096200,,54211,096200,02.0003,Detail
+380,HH2027_T1,110,Anl3_Investitionen,54211.02.0003 K 2065 Möhstinsdorf,234600 Zuwendungen Sondervermögen Infrastruktur,KT Beschluss 917/26 Sondervermögen,54211,234600,02.0003,Detail
+381,HH2027_T1,110,Anl3_Investitionen,54211.02.0003 K 2065 Möhstinsdorf,Zuschuss,,54211,,02.0003,Summe
+382,HH2027_T1,110,Anl3_Investitionen,54211.02.0007 K 2110 Domnitz FS,096200,,54211,096200,02.0007,Detail
+383,HH2027_T1,110,Anl3_Investitionen,54211.02.0007 K 2110 Domnitz FS,234600 Zuwendungen Sondervermögen Infrastruktur,KT Beschluss 917/26 Sondervermögen,54211,234600,02.0007,Detail
+384,HH2027_T1,110,Anl3_Investitionen,54211.02.0007 K 2110 Domnitz FS,Zuschuss,,54211,,02.0007,Summe
+385,HH2027_T1,110,Anl3_Investitionen,54211.02.0015 K 2118 Neutz FS - Deutleben Hocheinbau FS ab K 2125 bis Deutleben nach,096200,BM des WAZV,54211,096200,02.0015,Detail
 386,HH2027_T1,110,Anl3_Investitionen,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz,096200,Ausbau i.V.m. RW-Kanal,54211,096200,02.0016,Detail
 387,HH2027_T1,110,Anl3_Investitionen,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz,014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal des WAZV in Drobitz,54211,014100,02.0016,Detail
-388,HH2027_T1,110,Anl3_Investitionen,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz,Zuschuss 54211.02.0020 K 2123 K 2124 Beesenstedt - LK-Grenze MSH,Dammsicherung Ortsausgang,54211,,02.0020,Summe
-389,HH2027_T1,110,Anl3_Investitionen,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz,096200 (Richtung Freist) 54211.02.0021 K 2124 Beesenstedt - Schwittersdorf,Beesenstedt bis Friedhof,54211,096200,02.0021,Detail
-390,HH2027_T1,110,Anl3_Investitionen,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz,096200,Asphalthocheinbau,54211,096200,02.0016,Detail
+388,HH2027_T1,110,Anl3_Investitionen,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz,Zuschuss,,54211,,02.0016,Summe
+389,HH2027_T1,110,Anl3_Investitionen,54211.02.0020 K 2123 K 2124 Beesenstedt - LK-Grenze MSH Dammsicherung Ortsausgang,096200 (Richtung Freist),Beesenstedt bis Friedhof,54211,096200,02.0020,Detail
+390,HH2027_T1,110,Anl3_Investitionen,54211.02.0021 K 2124 Beesenstedt - Schwittersdorf,096200,Asphalthocheinbau,54211,096200,02.0021,Detail
 391,HH2027_T1,110,Anl3_Investitionen,54211.02.0023 K 2126 - L 145 - Kaltenmark - Krosigk - L 147,096200,4. BA OD Kaltenmark,54211,096200,02.0023,Detail
 392,HH2027_T1,110,Anl3_Investitionen,54211.02.0026 K 2127 Zachswitzsch - Pfützthal Planung und Bau Stationäre,096200,Amphibienleiteinrichtung,54211,096200,02.0026,Detail
 393,HH2027_T1,110,Anl3_Investitionen,54211.02.0027 K 2128 - L 156 Schochwitz OT Krimpe FS-L 159 2. BA BW 020 bis L 159 Gorsleben,096200,"Überarbeitung Planung (2028), Bau ab 2029",54211,096200,02.0027,Detail
 394,HH2027_T1,110,Anl3_Investitionen,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -,096200 Ende auf freier Strecke (Gemarkungsgrenze),,54211,096200,02.0032,Detail
 395,HH2027_T1,110,Anl3_Investitionen,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -,014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal des WAZV in Drobitz,54211,014100,02.0032,Detail
-396,HH2027_T1,110,Anl3_Investitionen,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -,"Zuschuss 54211.02.0033 K 2134 - K 2135 Oppin - über BAB 14 - Gutenberg - VE: 228,0",1. BA FS Oppin - Höhe BAB 14 (Planung ab,54211,,02.0033,Summe
-397,HH2027_T1,110,Anl3_Investitionen,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -,Sennewitz - L 145 096200,2026) 2. BA OD Oppin inkl. BW 010 3. BA FS Höhe BAB 14 - Gutenberg (Planung,54211,096200,02.0032,Detail
+396,HH2027_T1,110,Anl3_Investitionen,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -,Zuschuss,,54211,,02.0032,Summe
+397,HH2027_T1,110,Anl3_Investitionen,"54211.02.0033 K 2134 - K 2135 Oppin - über BAB 14 - Gutenberg - VE: 228,0 1. BA FS Oppin - Höhe BAB 14 (Planung ab",Sennewitz - L 145 096200,2026) 2. BA OD Oppin inkl. BW 010 3. BA FS Höhe BAB 14 - Gutenberg (Planung ab 2029) 4. BA OD Gutenberg (Planung ab 2030),54211,096200,02.0033,Detail
 398,HH2027_T1,111,Anl3_Investitionen,"54211.02.0038 K 2139 - L 167 Zwintschöna - Kleinkugel - VE: 3.164,0 FS Klepzig - Reußen",Naundorf - 096200 über BAB 14 - Klepzig - Reußen - L 143 Landsberg,Verkehrsführung eines Radweges ist in der Prüfung,54211,096200,02.0038,Detail
 399,HH2027_T1,111,Anl3_Investitionen,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -,096200 Dölbau - LK-Grenze Stadt Halle,,54211,096200,02.0043,Detail
 400,HH2027_T1,111,Anl3_Investitionen,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -,014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal Kabelsketal i. V. m. Ausbau,54211,014100,02.0043,Detail
 401,HH2027_T1,111,Anl3_Investitionen,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -,Zuschuss,,54211,,02.0043,Summe
 402,HH2027_T1,111,Anl3_Investitionen,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -,096200 Beuditz - LK-Grenze Land Sachsen,OD Beuditz,54211,096200,02.0045,Detail
 403,HH2027_T1,111,Anl3_Investitionen,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -,014100 Immaterielles Vermögen RW-Einleitung,,54211,014100,02.0045,Detail
-404,HH2027_T1,111,Anl3_Investitionen,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -,Zuschuss 54211.02.0046 K 2147 Teutschenthal ü. Zscherben - LK-Grenze,Straßenbegleitender Weg zwischen,54211,,02.0046,Summe
-405,HH2027_T1,111,Anl3_Investitionen,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -,096200 Stadt Halle,Teutschenthal und Freibad,54211,096200,02.0045,Detail
+404,HH2027_T1,111,Anl3_Investitionen,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -,Zuschuss,,54211,,02.0045,Summe
+405,HH2027_T1,111,Anl3_Investitionen,54211.02.0046 K 2147 Teutschenthal ü. Zscherben - LK-Grenze Straßenbegleitender Weg zwischen,096200 Stadt Halle,Teutschenthal und Freibad,54211,096200,02.0046,Detail
 406,HH2027_T1,111,Anl3_Investitionen,54211.02.0047 K 2149 Etzdorf,096200,,54211,096200,02.0047,Detail
 407,HH2027_T1,111,Anl3_Investitionen,54211.02.0047 K 2149 Etzdorf,234600 Zuwendungen Sondervermögen Infrastruktur,KT Beschluss 917/26 Sondervermögen,54211,234600,02.0047,Detail
-408,HH2027_T1,111,Anl3_Investitionen,54211.02.0047 K 2149 Etzdorf,Zuschuss 54211.02.0048 K 2150 Holleben,,54211,,02.0048,Summe
-409,HH2027_T1,111,Anl3_Investitionen,54211.02.0047 K 2149 Etzdorf,096200,,54211,096200,02.0047,Detail
-410,HH2027_T1,111,Anl3_Investitionen,54211.02.0047 K 2149 Etzdorf,234600 Zuwendungen Sondervermögen Infrastruktur,KT Beschluss 917/26 Sondervermögen,54211,234600,02.0047,Detail
-411,HH2027_T1,111,Anl3_Investitionen,54211.02.0047 K 2149 Etzdorf,Zuschuss,,54211,,02.0047,Summe
+408,HH2027_T1,111,Anl3_Investitionen,54211.02.0047 K 2149 Etzdorf,Zuschuss,,54211,,02.0047,Summe
+409,HH2027_T1,111,Anl3_Investitionen,54211.02.0048 K 2150 Holleben,096200,,54211,096200,02.0048,Detail
+410,HH2027_T1,111,Anl3_Investitionen,54211.02.0048 K 2150 Holleben,234600 Zuwendungen Sondervermögen Infrastruktur,KT Beschluss 917/26 Sondervermögen,54211,234600,02.0048,Detail
+411,HH2027_T1,111,Anl3_Investitionen,54211.02.0048 K 2150 Holleben,Zuschuss,,54211,,02.0048,Summe
 412,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",096200,Zufahrt an Kreisstraße/Knotenumbau,54211,096200,02.0051,Detail
 413,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",096200H Anteil MDSE,,54211,096200,02.0051,Detail
-414,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",Zuschuss 54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda -,Ausbau R.-Breitscheid-Str. ab Echo erst nach,54211,,02.0057,Summe
-415,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",096200 B 180,"BM der Stadt Mücheln, ab 2026 Planungsbeginn",54211,096200,02.0051,Detail
-416,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal BM Stadt Mücheln R.-Breitscheid- Str.von Freyburger Str. bis Echo,54211,014100,02.0051,Detail
-417,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",Zuschuss 54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna,Merseburger Str. zw. Liebigstraße und,54211,,02.0066,Summe
-418,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",096200,Rosenstraße,54211,096200,02.0051,Detail
-419,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",014100,i.V.m. Ausbau RW-Kanal der Stadt Leuna,54211,014100,02.0051,Detail
-420,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",Zuschuss,,54211,,02.0051,Summe
+414,HH2027_T1,111,Anl3_Investitionen,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0",Zuschuss,,54211,,02.0051,Summe
+415,HH2027_T1,111,Anl3_Investitionen,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach,096200 B 180,"BM der Stadt Mücheln, ab 2026 Planungsbeginn",54211,096200,02.0057,Detail
+416,HH2027_T1,111,Anl3_Investitionen,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach,014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal BM Stadt Mücheln R.-Breitscheid- Str.von Freyburger Str. bis Echo,54211,014100,02.0057,Detail
+417,HH2027_T1,111,Anl3_Investitionen,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach,Zuschuss,,54211,,02.0057,Summe
+418,HH2027_T1,111,Anl3_Investitionen,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und,096200,Rosenstraße,54211,096200,02.0066,Detail
+419,HH2027_T1,111,Anl3_Investitionen,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und,014100,i.V.m. Ausbau RW-Kanal der Stadt Leuna,54211,014100,02.0066,Detail
+420,HH2027_T1,111,Anl3_Investitionen,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und,Zuschuss,,54211,,02.0066,Summe
 421,HH2027_T1,111,Anl3_Investitionen,54211.02.0068 K 2178 Horburg-Maßlau,096200,Verbreiterung Fahrbahn,54211,096200,02.0068,Detail
-422,HH2027_T1,111,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200 54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-,Deck- und Binderschicht,54211,096200,02.0079,Detail
-423,HH2027_T1,111,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200 Grenze MSH (Richtung Röblingen am See),OD Alberstedt,54211,096200,02.0076,Detail
-424,HH2027_T1,111,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal i.V.m. Ausbau OD Alberstedt,54211,014100,02.0076,Detail
-425,HH2027_T1,111,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,Zuschuss 54211.02.0080 K 2270 K 2269 Alberstedt - LK-Grenze MSH,"OD Alberstedt, i.V.m. BM K 2269 OD",54211,,02.0080,Summe
-426,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200 (Richtung Erdeborn) 54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben -,"Alberstedt Ausbau Loderslebener Str. iVm Kanalbau,",54211,096200,02.0081,Detail
-427,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200 Gatterstädt - B 180,"BM Abwasserbetrieb QFT RW-Kanal Gatterstädt, BM Abwasserbetrieb",54211,096200,02.0076,Detail
-428,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,014100 Immaterielles Vermögen RW-Einleitung,QFT,54211,014100,02.0076,Detail
-429,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,Zuschuss 54211.02.0082 K 2272 B 180 - Gatterstädt - LK-Grenze MSH,,54211,,02.0082,Summe
-430,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200 (Richtung Allstedt),Knoten K 2271/K 2272 OD Gatterstädt,54211,096200,02.0076,Detail
-431,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,234600 Zuwendungen Sondervermögen Infrastruktur,Sondervermögen Infrastruktur,54211,234600,02.0076,Detail
-432,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,Zuschuss 54211.03.0030 K 2177 BW 010 - Brücke über die Luppe bei,Planung/ Ersatzneubau (Beseitigung,54211,,03.0030,Summe
-433,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200 Luppenau/Tragarth,Engstelle),54211,096200,02.0076,Detail
-434,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,234600 Zuwendungen Sondervermögen Infrastruktur,Sondervermögen Infrastruktur,54211,234600,02.0076,Detail
-435,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,Zuschuss 54211.03.0031 K 2178 010 - Brücke über den Auegraben Dölkau,,54211,,03.0031,Summe
-436,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200 54211.03.0047 K 2160 010 - Brücke Schwarzeiche Oberwünsch,Planung/ Ersatzneubau,54211,096200,03.0047,Detail
-437,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200 54211.03.0061 K 2135 010 - Riede Plößnitz,Planung/ Ersatzneubau,54211,096200,03.0061,Detail
-438,HH2027_T1,112,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200,Planung/ Ersatzneubau,54211,096200,02.0076,Detail
+422,HH2027_T1,111,Anl3_Investitionen,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172,096200,Deck- und Binderschicht,54211,096200,02.0076,Detail
+423,HH2027_T1,111,Anl3_Investitionen,54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-,096200 Grenze MSH (Richtung Röblingen am See),OD Alberstedt,54211,096200,02.0079,Detail
+424,HH2027_T1,111,Anl3_Investitionen,54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-,014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal i.V.m. Ausbau OD Alberstedt,54211,014100,02.0079,Detail
+425,HH2027_T1,111,Anl3_Investitionen,54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-,Zuschuss,,54211,,02.0079,Summe
+426,HH2027_T1,112,Anl3_Investitionen,"54211.02.0080 K 2270 K 2269 Alberstedt - LK-Grenze MSH OD Alberstedt, i.V.m. BM K 2269 OD",096200 (Richtung Erdeborn),Alberstedt,54211,096200,02.0080,Detail
+427,HH2027_T1,112,Anl3_Investitionen,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,",096200 Gatterstädt - B 180,"BM Abwasserbetrieb QFT RW-Kanal Gatterstädt, BM Abwasserbetrieb",54211,096200,02.0081,Detail
+428,HH2027_T1,112,Anl3_Investitionen,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,",014100 Immaterielles Vermögen RW-Einleitung,QFT,54211,014100,02.0081,Detail
+429,HH2027_T1,112,Anl3_Investitionen,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,",Zuschuss,,54211,,02.0081,Summe
+430,HH2027_T1,112,Anl3_Investitionen,54211.02.0082 K 2272 B 180 - Gatterstädt - LK-Grenze MSH,096200 (Richtung Allstedt),Knoten K 2271/K 2272 OD Gatterstädt,54211,096200,02.0082,Detail
+431,HH2027_T1,112,Anl3_Investitionen,54211.02.0082 K 2272 B 180 - Gatterstädt - LK-Grenze MSH,234600 Zuwendungen Sondervermögen Infrastruktur,Sondervermögen Infrastruktur,54211,234600,02.0082,Detail
+432,HH2027_T1,112,Anl3_Investitionen,54211.02.0082 K 2272 B 180 - Gatterstädt - LK-Grenze MSH,Zuschuss,,54211,,02.0082,Summe
+433,HH2027_T1,112,Anl3_Investitionen,54211.03.0030 K 2177 BW 010 - Brücke über die Luppe bei Planung/ Ersatzneubau (Beseitigung,096200 Luppenau/Tragarth,Engstelle),54211,096200,03.0030,Detail
+434,HH2027_T1,112,Anl3_Investitionen,54211.03.0030 K 2177 BW 010 - Brücke über die Luppe bei Planung/ Ersatzneubau (Beseitigung,234600 Zuwendungen Sondervermögen Infrastruktur,Sondervermögen Infrastruktur,54211,234600,03.0030,Detail
+435,HH2027_T1,112,Anl3_Investitionen,54211.03.0030 K 2177 BW 010 - Brücke über die Luppe bei Planung/ Ersatzneubau (Beseitigung,Zuschuss,,54211,,03.0030,Summe
+436,HH2027_T1,112,Anl3_Investitionen,54211.03.0031 K 2178 010 - Brücke über den Auegraben Dölkau,096200,Planung/ Ersatzneubau,54211,096200,03.0031,Detail
+437,HH2027_T1,112,Anl3_Investitionen,54211.03.0047 K 2160 010 - Brücke Schwarzeiche Oberwünsch,096200,Planung/ Ersatzneubau,54211,096200,03.0047,Detail
+438,HH2027_T1,112,Anl3_Investitionen,54211.03.0061 K 2135 010 - Riede Plößnitz,096200,Planung/ Ersatzneubau,54211,096200,03.0061,Detail
 439,HH2027_T1,112,Anl3_Investitionen,54211.03.0063 K 2135 030 - Bach Schwerz,096200,Planung/ Ersatzneubau,54211,096200,03.0063,Detail
 440,HH2027_T1,112,Anl3_Investitionen,54211.03.0064 K 2135 040 - Flutgraben Schwerz,096200,Planung/ Ersatzneubau,54211,096200,03.0064,Detail
-441,HH2027_T1,112,Anl3_Investitionen,54211.03.0065 K 2139 010 - Bach bei Kleinkugel,096200 54211.04.0027 K 2155 Kreuzungsvereinbarung LSBB,Planung/ Ersatzneubau,54211,096200,04.0027,Detail
-442,HH2027_T1,112,Anl3_Investitionen,54211.03.0065 K 2139 010 - Bach bei Kleinkugel,096201 54211.04.0028 K 2176 Kreuzungsvereinbarung LSBB,L 172 / K 2155 Bad Lauchstädt (Kreisel),54211,096201,04.0028,Detail
-443,HH2027_T1,112,Anl3_Investitionen,54211.03.0065 K 2139 010 - Bach bei Kleinkugel,096201,L187 Bad Dürrenberg,54211,096201,03.0065,Detail
+441,HH2027_T1,112,Anl3_Investitionen,54211.03.0065 K 2139 010 - Bach bei Kleinkugel,096200,Planung/ Ersatzneubau,54211,096200,03.0065,Detail
+442,HH2027_T1,112,Anl3_Investitionen,54211.04.0027 K 2155 Kreuzungsvereinbarung LSBB,096201,L 172 / K 2155 Bad Lauchstädt (Kreisel),54211,096201,04.0027,Detail
+443,HH2027_T1,112,Anl3_Investitionen,54211.04.0028 K 2176 Kreuzungsvereinbarung LSBB,096201,L187 Bad Dürrenberg,54211,096201,04.0028,Detail
 444,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",096200 K 2267 Radweg Dornstedt - Steuden,straßenbegleitender Radweg,54211,096200,05.0007,Detail
 445,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",234100 Zuwendungen vom Land,"Förderprogramm ""Stadt und Land""",54211,234100,05.0007,Detail
 446,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",Zuschuss,,54211,,05.0007,Summe
-447,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",041100 Grund und Boden des Infrastrukturvermögens,,54211,041100,05.0007,Summe
-448,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",096200 Anlagen im Bau - Tiefbaumaßnahmen,,54211,096200,05.0007,Summe
-449,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",014100 Immaterielles Vermögen,,54211,014100,05.0007,Summe
-450,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",234600 Zuwend. v. Land - Sondervermögen Infrastruktur,,54211,234600,05.0007,Summe
-451,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",234100 Zuwendungen vom Land - FAG,,54211,234100,05.0007,Summe
-452,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",096200H Anteil Gemeinden/Gemeindeverbänden/MDSE,,54211,096200,05.0007,Summe
-453,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",234100 Zuwendungen vom Land - Stadt und Land,,54211,234100,05.0007,Summe
-454,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1",Zuschuss Tiefbau gesamt,,54211,,05.0007,Summe
-455,HH2027_T1,112,Anl3_Investitionen,"54211.05.0007 VE 3.060,1 VE 3.060,1","VE 7.452,1",,54211,,05.0007,Nachrichtlich
+447,HH2027_T1,112,Anl3_Investitionen,,041100 Grund und Boden des Infrastrukturvermögens,,54211,041100,,Summe
+448,HH2027_T1,112,Anl3_Investitionen,,096200 Anlagen im Bau - Tiefbaumaßnahmen,,54211,096200,,Summe
+449,HH2027_T1,112,Anl3_Investitionen,,014100 Immaterielles Vermögen,,54211,014100,,Summe
+450,HH2027_T1,112,Anl3_Investitionen,,234600 Zuwend. v. Land - Sondervermögen Infrastruktur,,54211,234600,,Summe
+451,HH2027_T1,112,Anl3_Investitionen,,234100 Zuwendungen vom Land - FAG,,54211,234100,,Summe
+452,HH2027_T1,112,Anl3_Investitionen,,096200H Anteil Gemeinden/Gemeindeverbänden/MDSE,,54211,096200,,Summe
+453,HH2027_T1,112,Anl3_Investitionen,,234100 Zuwendungen vom Land - Stadt und Land,,54211,234100,,Summe
+454,HH2027_T1,112,Anl3_Investitionen,,Zuschuss Tiefbau gesamt,,,,,Summe
+455,HH2027_T1,112,Anl3_Investitionen,,"VE 7.452,1",,,,,Nachrichtlich
 456,HH2027_T1,113,Anl4_BeweglichesAV,,Informationsverarbeitung 11161 012100 06,IT-Arbeitsplatzausstattung Software/Lizenzen über 150 € netto,11161,012100,,Detail
 457,HH2027_T1,113,Anl4_BeweglichesAV,,012110 13.0102,Rechenzentrum-Software/Lizenzen,,012110,13.0102,Detail
 458,HH2027_T1,113,Anl4_BeweglichesAV,,082107 06,IT-Arbeitsplatzausstattung Hardware über 1.000 € netto,,082107,,Detail

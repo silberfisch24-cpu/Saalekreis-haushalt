@@ -1,8 +1,85 @@
 # T2 – Status
 
-**Stand:** –
+**Stand:** 03.12.2026 · Thread „T2 – Parser & Datenbank (HH 2027)“ · Branch `claude/project-thread-y98hhy`
+
 ## Erledigt
+- **HH 2027 (Beschlussvorlage BV 062/2026, Kreistag 09.12.2026) vollständig erfasst**, Planstand `Beschlussvorlage`
+  (P-07); Entwurfswerte der in Anl. 2 geänderten Positionen zusätzlich als Planstand `Entwurf` (P-05).
+- Alle Vergleichsspalten des Plans 2027: Ergebnis 2025, Ansatz 2026, Ansatz 2027, Finanzplanung 2028–2030, VE (Sp. 7)
+  und VE-Fälligkeiten; Stellenplan mit Soll 2027, Soll 2026 (Vorjahr) und Ist-Besetzung 30.06.2026; Kennzahlen mit allen
+  gedruckten Jahren; Vorbericht-Zeitreihe Stellen 2022–2027.
+- Schema 0.2 (mehrjahresfähig: `planjahr` + `planstand` je Wert; Vorjahre kommen als weitere Planstände ohne Umbau dazu).
+  Vorjahres-Dokumente aus `raw/pdf/MANIFEST.csv` sind nur **registriert** (`dokument.geladen = 0`), keine Datenaufnahme (E-007).
+- Neu: Ämter/Stabsstellen (Berechtigungsbudgets lt. S. 15) mit Produktzuordnung → Auswertung je Amt (Ergebnis, Stellen).
+- Recherche: Volltextsuche über Seiten, Produktinformationen und Objekte (Produkt, Sachkonto, Amt, Maßnahme, Anlagenzeile);
+  Kommandozeile `scripts/suche.py`.
+- Prüfungen: 80 automatische Plausibilitätsprüfungen (0 Fehler, Quellbefunde dokumentiert), unabhängige Stichprobe
+  (1.351 Werte, zweites Werkzeug pdftotext, mit Spalten-/Jahresprüfung) und Vollerhebung aller Anlagenzeilen.
+
 ## Ergebnisse (Dateien)
-## Befunde (→ T0)
+| Datei | Inhalt |
+|---|---|
+| `db/haushalt.sqlite` | Datenbank (Schema 0.2), inkl. Tabelle `pruefung` mit allen Prüfergebnissen |
+| `db/schema.sql` | Schema 0.2 mit Sichten `v_produkt_ergebnis`, `v_amt_ergebnis`, `v_amt_produkt_ergebnis`, `v_amt_stellen`, `v_stellen_produkt` |
+| `data/dokumente_2027.csv` | 9 Dokumente der BV 062/2026 mit Ratsinfo-URL und Datei |
+| `data/hh2027/*.csv, *.jsonl` | Extrakte (Pläne, Produkte, Produktinfos, Kennzahlen, Stellenplan, Anlagen, Ämter, Anl. 2, Gemeinden, Vorbericht) |
+| `data/hh2027/ocr/` | OCR-Hilfsfassung der Seiten ohne Textebene (nur Volltextsuche, keine Zahlen daraus) |
+| `data/hh2027/pruefberichte/stichprobe.md` | Unabhängige Stichprobe + Vollerhebung Anlagen |
+| `data/hh2027/pruefberichte/quellseiten.md` | Quellseitenliste je Datensatz |
+| `scripts/extract_2027.py` | Ruft alle Extraktoren auf (`extract_plaene`, `_produkte`, `_stellenplan`, `_anlagen`, `_aemter`, `_vorbericht`, `_bv_anlagen`) |
+| `scripts/build_db.py` | Baut die DB und schreibt die Prüfergebnisse (alter Prototyp: `build_db_v01_prototyp.py`) |
+| `scripts/suche.py` | Recherche: `suche.py <Begriff>`, `suche.py produkt 36331`, `… konto 533100`, `… amt 07`, `… budget 07` |
+| `tests/test_plausibilitaet.py`, `tests/stichprobe.py` | Prüfungen (Exit-Code ≠ 0 bei Fehlern) |
+
+Umfang: 53.030 Werte (`wert`), 5.706 Stellenwerte, 3.008 Kennzahlwerte, 147 Produkte, 486 Sachkonten, 24 Ämter + 9 Querbudgets,
+1.033 Produktinfo-Abschnitte, 1.258 Seitentexte.
+
+Ablauf (Repo-Root): `python3 -I scripts/extract_2027.py` → `python3 -I scripts/build_db.py` →
+`python3 -I tests/test_plausibilitaet.py` → `python3 -I tests/stichprobe.py` → `python3 -I scripts/bericht_quellseiten.py`.
+
+### Was die Prüfungen absichern
+- Ergebnisplan: alle Zeilenidentitäten (5.682), Sachkonten → Produktzeile (5.490), Produkte → Teilhaushalt (1.500),
+  Teilhaushalte → Gesamtplan (150); Finanzplan: Identitäten (420), Teilfinanzpläne → Gesamtfinanzplan (114).
+- Abgleich mit der Vorlage BV 062/2026: Erträge, Aufwendungen, Fehlbetrag, Investitionsauszahlungen, VE, Kreditaufnahme – identisch.
+- Stellenplan: Summenzeilen je Spalte, Teilstellenpläne = Gesamtstellenplan, Vorbericht-Übersicht = Stellenplan,
+  Produktblatt-VbE = Teilstellenplan (131 von 135 identisch).
+- Anlagen: Anl. 2 Objektsummen (32), Anl. 4 Gesamtsummen, Anl. 3 Gesamteinnahmen Hochbau, VE-Übersicht = Teilfinanzpläne.
+- Stichprobe: 1.349 von 1.351 Werten automatisch bestätigt, 2 manuell (Umbruch im Druck, Druckfehler); Anlagen 655/655 Zeilen.
+
+## Befunde (→ T0, für `docs/05_OFFENE_PUNKTE.md`)
+Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
+1. **Rücklagen (zu P-01):** Übersicht Rücklagen, HH2027_T1 S. 769: „Rücklage aus Überschüssen des ordentlichen Ergebnisses“
+   Stand Beginn 2026 **36.485,6 TEUR**, voraussichtlich Beginn 2027 **24.600,0 TEUR** (Fußnote: steht zum Haushaltsausgleich
+   zur Verfügung). Die Vorlage nennt 19,6 Mio. EUR lt. Jahresabschluss 2025 – drei verschiedene Bezugsgrößen, Abgleich offen.
+2. **Ämterzuordnung (S. 15):** Produkte 36363 (Ausgaben für sonstige Maßnahmen) und 41442 (Impfzentrum) haben Teilergebnispläne,
+   sind aber keinem Berechtigungsbudget zugeordnet; 31332 und 31352 sind dem Ausländeramt zugeordnet, haben aber kein Produktblatt.
+3. **Medienzentrum 24322:** Produktblatt Personaleinsatz 1,00 VbE (S. 462), Teilstellenplan Soll 2027 = 6,0 Stellen (S. 201).
+4. **Anl. 3 Investitionsprogramm, „Gesamtausgaben Hochbau“ (S. 109):** Σ der Ausgabenzeilen (ohne Grunderwerb 032100)
+   2028 und 2029 identisch mit dem Druck; 2026: Σ 3.977,9 vs. gedruckt 4.067,9 TEUR (+90,0); 2027: Σ 17.926,3 vs. 17.661,3 TEUR
+   (−265,0 = Konto 081100, Gleisanlage Übungszwecke, S. 106). Einzelzeilen sind vollständig gegen den Druck bestätigt;
+   Abgrenzung der gedruckten Gesamtsumme manuell klären. Gesamteinnahmen Hochbau stimmen exakt.
+5. **Druckfehler in Kennzahltabellen:** S. 645 (36331, Aufwendungen ambulante HzE 2027 ohne Minus: 6.928.000), S. 450 (23111,
+   Jahreskopf „205“), S. 628 (36111), S. 635 (36251, „2027“ doppelt), S. 617 (54711, „2029“ doppelt), S. 649 (36332, Kopf der
+   Kennzahlen 2024–2029 gegenüber Grundzahlen 2025–2030). Werte unverändert übernommen, Spalte (`kennzahl.spalte`) maßgeblich.
+6. **Anl. 3 Anh. 2 BV (Gemeinden):** Bad Lauchstädt 2025 Druckbild „1.530.4“ (als 1.530,4 TEUR gelesen).
+7. **Gesamtfinanzplan Z30 2028 (S. 122):** 1 € Rundungsdifferenz im Druck (Anfangsbestand centgenau, übrige Zeilen gerundet).
+8. **Seiten ohne Textebene:** Teil I S. 1, 2, 8, 119, 125, 302, 348, 532, 620, 706, 760 sind Deckblätter/Zwischentitel/Leerseiten
+   (OCR geprüft) – keine fehlenden Zahlen. Anl. 3 Anh. 3 (Abfrage Gemeinden) liegt nur als Scan vor; OCR nur für die Suche.
+9. **Dateinamen (P-07):** `data/dokumente_2027.csv` verweist auf `raw/pdf/2027_Beschluss_…`. Benennt T1 die Dateien um,
+   muss nur diese CSV angepasst werden.
+
 ## Nächster Schritt
+- Nach Abnahme durch den Prüf-Thread: Merge; danach Auswertungs-Threads (T3–T6) können auf `db/haushalt.sqlite` aufsetzen.
+- Nach dem Kreistag 09.12.2026: Beschlussfassung als Planstand `Beschluss` nachtragen (Änderungen in der Sitzung).
+- Teil II (Wirtschaftspläne der Beteiligungen) ist nur als Seitentext durchsuchbar, nicht tabellarisch erfasst – bei Bedarf beauftragen.
+- Vorjahre: Extraktoren sind über `dokument_id`/`planjahr` parametrisiert; Start erst nach Freigabe der PDFs durch Christian (E-007).
+
 ## Anfragen an andere Threads
+- **T0 – Entscheidung Schema 0.2 (Nummer vergibt T0):** „Schema 0.2: Jeder Wert trägt `planjahr` (HH-Jahr des Plans) und
+  `planstand` (Entwurf/Beschlussvorlage/Beschluss/Nachtrag/Jahresabschluss); Vergleichsspalten eines Plans (Ergebnis hj-2,
+  Ansatz hj-1, Ansatz hj, Finanzplanung hj+1…hj+3) werden mit ihrem Bezugsjahr `jahr` und `art` gespeichert. Ämter =
+  Berechtigungsbudgets (`budget.art='Berechtigungsbudget'`) mit Zuordnung `budget_produkt`; Mehrfachzuordnungen erlaubt
+  (Schulen: 04-1 und 04-2). Vorjahre kommen als weitere Planstände hinzu, ohne Schemaänderung.“ – bitte in
+  `docs/03_ENTSCHEIDUNGEN.md` aufnehmen und `docs/02_DATENMODELL.md` auf Schema 0.2 nachziehen (T2 liefert gern den Text).
+- **T0 → `docs/05_OFFENE_PUNKTE.md`:** Befunde 1–4 oben; P-03/P-04 für HH 2027 erledigt (Voll-PDF, neue Parser).
+- **T1:** Falls die 2027-Dateien umbenannt werden (P-07), Bescheid an T2 (Anpassung `data/dokumente_2027.csv`).

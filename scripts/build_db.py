@@ -1,150 +1,261 @@
-"""Baut db/haushalt.sqlite aus Schema + Extrakten (Stand 0.1: Vorbericht-Teiltexte aus Drive).
-Aufruf (im Repo-Root): python3 -I scripts/build_db.py
+"""Baut db/haushalt.sqlite (Schema 0.2) aus den Extrakten in data/hh2027/ und den Original-PDFs.
+
+Aufruf (Repo-Root): python3 -I scripts/build_db.py
+Voraussetzung: python3 -I scripts/extract_2027.py (erzeugt data/hh2027/*)
+
+Inhalt:
+  - Dokumente zu BV 062/2026 (HH 2027) vollständig; alle übrigen Quellen aus raw/pdf und raw/text werden nur
+    REGISTRIERT (geladen = 0). Eine Datenaufnahme der Vorjahre erfolgt erst nach Freigabe durch Christian.
+  - Seitentexte aller 2027er PDFs (+ OCR-Hilfsfassung für Scan-Seiten, falls vorhanden)
+  - Werte (Ergebnis-/Finanzpläne, VE, Anlagen), Stellenplan, Kennzahlen, Produktinfos, Gemeindedaten,
+    Änderungsliste Entwurf → Beschlussvorlage (Anl. 2) inkl. abgeleiteter Entwurfswerte
+  - Ergebnis der Plausibilitätsprüfungen (tests/test_plausibilitaet.py) in Tabelle pruefung
+
+Der Prototyp 0.1 (Vorbericht-Teiltexte aus Drive) ist in scripts/build_db_v01_prototyp.py archiviert.
 """
-import csv, json, re, sqlite3, pathlib
+import csv, json, pathlib, re, sqlite3, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT / "tests"))
+from hhlib import page_texts, sha256  # noqa: E402
+
 DB = ROOT / "db" / "haushalt.sqlite"
-TXT = ROOT / "raw" / "text"
+D = ROOT / "data" / "hh2027"
+PLANJAHR, PLANSTAND = 2027, "Beschlussvorlage"
 
-DOKS = {  # quelle -> (dokument_id, haushaltsjahr, stand, titel, vorlage, url)
-    "2020_plan":  ("HH2020", 2020, "Beschluss", "Haushaltsplan 2020", None, "Drive: Haushalt 2020.pdf"),
-    "2022_plan":  ("HH2022", 2022, "Entwurf", "Haushaltsplan 2022 (Anl. 1, Stand 29.11.2021)", None, "Drive: 2021-11-29 (1) Anl_1_HH_Plan_2022.pdf"),
-    "2023_plan":  ("HH2023", 2023, "Entwurf", "Haushaltsplan 2023 (Anl. 1, Stand 13.02.2023)", None, "Drive: 02 230213 Anl_1_HH_Plan_2023.pdf"),
-    "2024_kurz":  ("HH2024_KF", 2024, "Beschluss", "Haushaltsplan 2024 Kurzfassung/Lesefassung", "BV 575/2023/1", "Drive: BV_575_2023_1_Anl_1_HH_Plan_2024_Kurzfassung_Lesefassung.pdf"),
-    "2025_plan":  ("HH2025", 2025, "Beschluss", "Haushaltsplan 2025", "BV 724/2024", "Drive: BV_724_2024_Anl_1_HH_Plan_2025.pdf"),
-    "2026_teil1": ("HH2026_T1", 2026, "Beschluss", "Haushaltsplan 2026 Teil I", "BV 871/2025", "Drive: BV_871_2025_Anl_1_HH_Plan_2026_Teil_I.pdf"),
-}
-NUM = r"(-?\d{1,3}(?:\.\d{3})*(?:,\d+)?)"
-def num(s): return float(s.replace(".", "").replace(",", "."))
 
-def page_of(text, pos):
-    """Schätzt die Seitenzahl: letzte freistehende Seitenzahl-Zeile vor pos (+1)."""
-    nums = [int(m.group(1)) for m in re.finditer(r"\n\n(\d{1,3})\n\n", text[:pos])]
-    return nums[-1] + 1 if nums else None
+def rows(name):
+    with open(D / name, newline="") as fh:
+        yield from csv.DictReader(fh)
+
+
+def n(x):
+    return None if x in (None, "") else x
+
+
+def f(x):
+    return None if x in (None, "") else float(x)
+
+
+def load_dokumente(con):
+    for r in csv.DictReader(open(ROOT / "data" / "dokumente_2027.csv")):
+        p = ROOT / r["datei"]
+        texts = page_texts(p)
+        leer = sum(1 for t in texts if len(t.strip()) < 30)
+        ebene = "scan" if leer == len(texts) else ("teilweise" if leer > 0 else "pdf")
+        con.execute("""INSERT INTO dokument (dokument_id,haushaltsjahr,stand,dokumentart,titel,vorlage_nr,sitzung,quelle_url,
+                       datei,sha256,seiten,textebene,vollstaendig,geladen,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,1,1,?)""",
+                    (r["dokument_id"], int(r["haushaltsjahr"]), r["stand"], r["dokumentart"], r["titel"], r["vorlage_nr"],
+                     r["sitzung"], r["quelle_url"], r["datei"], sha256(p), len(texts), ebene,
+                     f"{leer} Seite(n) ohne Textebene" if leer else None))
+        for i, t in enumerate(texts, 1):
+            con.execute("INSERT INTO seite (dokument_id,seite,verfahren,text) VALUES (?,?,?,?)", (r["dokument_id"], i, "pdfplumber", t))
+        ocr = D / "ocr" / (p.stem + ".jsonl")
+        if ocr.exists():
+            for line in ocr.open():
+                o = json.loads(line)
+                if o["text"].strip():
+                    con.execute("INSERT OR REPLACE INTO seite (dokument_id,seite,verfahren,text) VALUES (?,?,?,?)",
+                                (r["dokument_id"], o["seite"], "ocr-tesseract", o["text"]))
+    # Übrige Quellen nur registrieren (keine Datenaufnahme der Vorjahre)
+    known = {r["datei"] for r in csv.DictReader(open(ROOT / "data" / "dokumente_2027.csv"))}
+    for sub, mf in (("pdf", ROOT / "raw" / "pdf" / "MANIFEST.csv"), ("text", ROOT / "raw" / "text" / "MANIFEST.csv")):
+        if not mf.exists():
+            continue
+        for r in csv.DictReader(open(mf)):
+            datei = f"raw/{sub}/{r['datei']}"
+            if datei in known:
+                continue
+            st = r.get("stand", "")
+            stand = next((s for s in ("Nachtrag1", "Nachtrag2", "Entwurf", "Beschluss") if s in st), "Sonstiges")
+            if "Beschlussvorlage" in st:
+                stand = "Beschlussvorlage"
+            did = "REG_" + re.sub(r"\W+", "_", pathlib.Path(r["datei"]).stem)
+            seiten = re.match(r"\d+", r.get("seiten", "") or "")
+            con.execute("""INSERT OR IGNORE INTO dokument (dokument_id,haushaltsjahr,stand,dokumentart,titel,vorlage_nr,datei,
+                           sha256,seiten,textebene,vollstaendig,geladen,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,1,0,?)""",
+                        (did, int(r["haushaltsjahr"]), stand, "Textfassung" if sub == "text" else "PDF",
+                         r.get("dokument") or r["datei"], r.get("vorlage") or None, datei, r["sha256"],
+                         int(seiten.group()) if seiten else None, "text" if sub == "text" else None,
+                         "nur registriert – Datenaufnahme Vorjahre noch nicht freigegeben"))
+
+
+def load_struktur(con):
+    prods = list(rows("produkte.csv"))
+    info = [json.loads(l) for l in open(D / "produktinfo.jsonl")]
+    by = {}
+    for x in info:
+        by.setdefault((x["produkt_nr"], x["abschnitt"]), x)
+    budgets = {}
+    for p in prods:
+        budgets.setdefault(p["budget_kz"], (p["budget_bez"], int(p["seite_von"])))
+    for kz, (bez, s) in budgets.items():
+        con.execute("INSERT INTO budget (budget_kz,haushaltsjahr,bezeichnung,art,dokument_id,seite) VALUES (?,?,?,?,?,?)",
+                    (kz, PLANJAHR, bez, "Fachbudget", "HH2027_T1", s))
+    for p in prods:
+        rb = by.get((p["produkt_nr"], "Rechtsbindungsgrad"))
+        pv = by.get((p["produkt_nr"], "Produktverantwortung"))
+        pe = by.get((p["produkt_nr"], "Personaleinsatz"))
+        vbe = None
+        if pe:
+            m = re.search(r"(\d+(?:,\d+)?)\s*VbE", pe["text"])
+            vbe = float(m.group(1).replace(",", ".")) if m else None
+        con.execute("""INSERT INTO produkt (produkt_nr,haushaltsjahr,bezeichnung,budget_kz,verantwortung,personaleinsatz_vbe,
+                       rechtsbindungsgrad,dokument_id,seite_von,seite_bis) VALUES (?,?,?,?,?,?,?,?,?,?)""",
+                    (p["produkt_nr"], PLANJAHR, p["bezeichnung"], p["budget_kz"], pv["text"] if pv else None, vbe,
+                     re.sub(r"\s+", " ", rb["text"]) if rb else None, "HH2027_T1", int(p["seite_von"]), int(p["seite_bis"])))
+    # Ämter/Stabsstellen (Berechtigungsbudgets) und Querbudgets mit Produktzuordnung
+    for r in rows("aemter.csv"):
+        con.execute("INSERT INTO budget (budget_kz,haushaltsjahr,bezeichnung,art,zuordnung_roh,dokument_id,seite) VALUES (?,?,?,?,?,?,?)",
+                    (r["budget_kz"], PLANJAHR, r["bezeichnung"], r["art"], r["zuordnung_roh"], r["dokument_id"], int(r["seite"])))
+    for r in rows("amt_produkt.csv"):
+        con.execute("INSERT INTO budget_produkt VALUES (?,?,?,?,?,?,?)",
+                    (r["budget_kz"], PLANJAHR, r["produkt_nr"], r["muster"], r["dokument_id"], int(r["seite"]), n(r["hinweis"])))
+    for x in info:
+        cur = con.execute("INSERT INTO textabschnitt (dokument_id,seite_von,seite_bis,art,titel,text) VALUES (?,?,?,?,?,?)",
+                          (x["dokument_id"], x["seite_von"], x["seite_bis"], "Produktinfo", x["abschnitt"], x["text"]))
+        con.execute("INSERT INTO textabschnitt_bezug VALUES (?,?,?)", (cur.lastrowid, "produkt", x["produkt_nr"]))
+
+
+def load_werte(con):
+    konten = {}
+    for r in rows("plaene.csv"):
+        e = r["ebene"]
+        schl = {"gesamt": "gesamt", "budget": r["budget_kz"], "produkt": r["produkt_nr"],
+                "konto": f"{r['produkt_nr']}.{r['sachkonto']}"}[e]
+        if e == "konto":
+            konten.setdefault(r["sachkonto"], r["position"])
+        con.execute("""INSERT INTO wert (dokument_id,seite,planjahr,planstand,ebene,schluessel,budget_kz,produkt_nr,sachkonto,
+                       plan,bereich,zeile_nr,position,jahr,art,betrag_eur) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                    (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, e, schl, n(r["budget_kz"]), n(r["produkt_nr"]),
+                     n(r["sachkonto"]), r["plan"], n(r["bereich"]), int(r["zeile_nr"]) if r["zeile_nr"] else None,
+                     r["position"], int(r["jahr"]), r["art"], float(r["betrag_eur"])))
+    for k, b in konten.items():
+        con.execute("INSERT INTO konto VALUES (?,?,?)", (k, PLANJAHR, b))
+    # Anlagen
+    for r in rows("anlagen_zeilen.csv"):
+        typ = "Nachrichtlich" if r["bezeichnung"].startswith("Nachrichtlich") else r["zeilentyp"]
+        con.execute("INSERT INTO anlage_zeile VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                    (int(r["zeile_id"]), r["dokument_id"], int(r["seite"]), r["anlage"], n(r["kontext"]), r["bezeichnung"],
+                     n(r["bemerkung"]), n(r["produkt_nr"]), n(r["sachkonto"]), n(r["massnahme_nr"]), typ))
+    z = {r["zeile_id"]: r for r in rows("anlagen_zeilen.csv")}
+    for r in rows("anlagen_werte.csv"):
+        a = z[r["zeile_id"]]
+        ebene = "massnahme" if a["massnahme_nr"] else ("konto" if a["sachkonto"] else "massnahme")
+        schl = a["massnahme_nr"] or (f"{a['produkt_nr'] or ''}.{a['sachkonto']}" if a["sachkonto"] else f"{r['anlage']}#{r['zeile_id']}")
+        con.execute("""INSERT INTO wert (dokument_id,seite,planjahr,planstand,ebene,schluessel,produkt_nr,sachkonto,massnahme_nr,plan,
+                       position,jahr,art,betrag_eur,anlage_zeile_id,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                    (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, ebene, schl, n(a["produkt_nr"]), n(a["sachkonto"]),
+                     n(a["massnahme_nr"]), r["plan"], a["bezeichnung"][:200], int(r["jahr"]), r["art"], float(r["betrag_eur"]),
+                     int(r["zeile_id"]), f"{r['anlage']}, Druckbild {r['roh']}"))
+    # Anlage 2: Änderungsliste + abgeleitete Entwurfswerte (nur geänderte Positionen)
+    for r in rows("aenderungen_entwurf.csv"):
+        con.execute("""INSERT INTO planaenderung VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                    (r["dokument_id"], int(r["seite"]), PLANJAHR, "Entwurf", PLANSTAND, r["abschnitt"], r["teil"],
+                     n(r["budget_kz"]), n(r["produkt_nr"]), n(r["sachkonto"]), n(r["massnahme_nr"]), n(r["erlaeuterung"]),
+                     float(r["planentwurf"]), float(r["plan_neu"]), float(r["differenz"]), r["zeilentyp"]))
+        if r["zeilentyp"] == "Detail" and re.fullmatch(r"\d{5}", r["produkt_nr"] or "") and re.fullmatch(r"\d{6}", r["sachkonto"] or ""):
+            plan = {"Ergebnisplan": "Ergebnisplan", "Investitionsplan": "Finanzplan",
+                    "Finanzierungstätigkeit": "Finanzplan"}.get(r["abschnitt"], "Ergebnisplan")
+            if r["teil"] == "VE":
+                plan = "VE"
+            con.execute("""INSERT INTO wert (dokument_id,seite,planjahr,planstand,ebene,schluessel,budget_kz,produkt_nr,sachkonto,
+                           massnahme_nr,plan,bereich,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                        (r["dokument_id"], int(r["seite"]), PLANJAHR, "Entwurf", "konto", f"{r['produkt_nr']}.{r['sachkonto']}",
+                         n(r["budget_kz"]), r["produkt_nr"], r["sachkonto"], n(r["massnahme_nr"]), plan,
+                         {"Investitionsplan": "inv", "Finanzierungstätigkeit": "fin"}.get(r["abschnitt"]),
+                         r["erlaeuterung"], PLANJAHR, "Ansatz", float(r["planentwurf"]),
+                         "Entwurfswert lt. Anl. 2 (nur geänderte Positionen; Entwurf selbst liegt nicht vor)"
+                         + (f"; Maßnahme {r['massnahme_nr']}" if r["massnahme_nr"] else "")))
+
+
+def load_stellen(con):
+    for r in rows("stellenplan.csv"):
+        base = (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND)
+        for jahr, art, col, stichtag in ((PLANJAHR, "Soll", "soll_planjahr", None),
+                                         (PLANJAHR - 1, "Soll", "soll_vorjahr", None),
+                                         (PLANJAHR - 1, "Ist-Besetzung", "besetzt", r["stichtag_besetzt"])):
+            if r[col] in ("", None):
+                continue
+            con.execute("""INSERT INTO stelle (dokument_id,seite,planjahr,planstand,jahr,art,stichtag,bereich,stellenart,organisation,
+                           organisation_bez,gruppe,funktion,besoldung_eg,anzahl,befristet_bis,zeilentyp,hinweis)
+                           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                        (*base, jahr, art, n(stichtag), r["bereich"], r["teil"], n(r["produkt_nr"]), n(r["produkt_bez"]),
+                         n(r["gruppe"]), r["funktion"], n(r["besoldung_eg"]), float(r[col]), n(r["befristet_bis"]),
+                         r["zeilentyp"], n(r["erlaeuterung"])))
+
+
+def load_kennzahlen(con):
+    for r in rows("kennzahlen.csv"):
+        con.execute("INSERT INTO kennzahl VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, r["produkt_nr"], r["tabelle"], int(r["spalte"]),
+                     r["kennzahl"], int(r["jahr"]), r["art"], float(r["wert"]), n(r["einheit"]), r["roh"]))
+    for r in rows("vorbericht_zeitreihen.csv"):
+        con.execute("INSERT INTO kennzahl VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, None, r["tabelle"], None,
+                     r["kennzahl"], int(r["jahr"]), "Vorbericht", float(r["wert"]), r["einheit"], r["roh"]))
+    for r in rows("gemeinden_saldo.csv"):
+        con.execute("INSERT INTO gemeinde_wert VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    (r["dokument_id"], int(r["seite"]), r["gemeinde"], r["merkmal"], int(r["jahr"]), r["art"],
+                     float(r["wert_teur"]), "TEUR", r["roh"], n(r["hinweis"])))
+
+
+def load_suchindex(con):
+    """Suchobjekte: Produkte (inkl. Verantwortung, Amt), Sachkonten, Ämter/Budgets, Maßnahmen, Anlagenzeilen."""
+    ins = lambda *a: con.execute("""INSERT INTO suchobjekt (haushaltsjahr,typ,schluessel,bezeichnung,text,dokument_id,seite)
+                                    VALUES (?,?,?,?,?,?,?)""", (PLANJAHR, *a))
+    for kz, bez, art, roh, dok, s in con.execute("SELECT budget_kz,bezeichnung,art,zuordnung_roh,dokument_id,seite FROM budget"):
+        typ = {"Fachbudget": "Teilhaushalt", "Berechtigungsbudget": "Amt"}.get(art, art)
+        ins(typ, kz, bez, roh, dok, s)
+    for p, bez, kz, ver, rb, dok, s, aemter in con.execute("""
+            SELECT p.produkt_nr, p.bezeichnung, p.budget_kz, p.verantwortung, p.rechtsbindungsgrad, p.dokument_id, p.seite_von,
+                   (SELECT group_concat(b.budget_kz || ' ' || b.bezeichnung, '; ') FROM budget_produkt bp
+                    JOIN budget b ON b.budget_kz=bp.budget_kz AND b.haushaltsjahr=bp.haushaltsjahr
+                    WHERE bp.produkt_nr=p.produkt_nr AND b.art='Berechtigungsbudget')
+            FROM produkt p"""):
+        ins("Produkt", p, bez, " | ".join(x for x in (f"Teilhaushalt {kz}", aemter, ver, rb) if x), dok, s)
+    for kto, bez, n_, dok, s in con.execute("""SELECT sachkonto, MIN(position), COUNT(DISTINCT produkt_nr), MIN(dokument_id), MIN(seite)
+                                               FROM wert WHERE ebene='konto' GROUP BY sachkonto"""):
+        ins("Sachkonto", kto, bez, f"in {n_} Produkten gebucht", dok, s)
+    for m, bez, dok, s in con.execute("""SELECT massnahme_nr, MIN(bezeichnung), MIN(dokument_id), MIN(seite) FROM anlage_zeile
+                                         WHERE massnahme_nr IS NOT NULL GROUP BY massnahme_nr"""):
+        ins("Maßnahme", m, bez, None, dok, s)
+    for zid, anl, bez, bem, dok, s in con.execute("""SELECT zeile_id, anlage, bezeichnung, bemerkung, dokument_id, seite
+                                                     FROM anlage_zeile WHERE zeilentyp='Detail'"""):
+        ins("Anlagenzeile", f"{anl}#{zid}", bez, bem, dok, s)
+    con.execute("INSERT INTO objektsuche(objektsuche) VALUES ('rebuild')")
+
 
 def main():
-    if DB.exists(): DB.unlink()
+    if DB.exists():
+        DB.unlink()
     con = sqlite3.connect(DB)
     con.executescript((ROOT / "db" / "schema.sql").read_text())
-    raw_text = {q: (TXT / f"{q}.txt").read_text() for q in DOKS}
-    flat = {q: re.sub(r"\s+", " ", t) for q, t in raw_text.items()}
-
-    for q, (did, hj, stand, titel, vnr, url) in DOKS.items():
-        con.execute("INSERT INTO dokument VALUES (?,?,?,?,?,?,?,?,?,0)",
-                    (did, hj, stand, titel, vnr, url, f"raw/text/{q}.txt", None, None))
-    con.execute("INSERT INTO dokument VALUES (?,?,?,?,?,?,?,?,?,0)",
-                ("HH2027_BV062", 2027, "Vorlage", "Beschlussvorlage Haushaltssatzung 2027", "BV 062/2026",
-                 "https://ratsinfo.saalekreis.de/bi/vo0050.asp?__kvonr=5244", None, None, 2))
-
-    # --- Ergebnisplan-Positionen (Vorjahresansatz + Planansatz)
-    for r in csv.DictReader(open(ROOT / "data" / "ergebnisplan_positionen.csv")):
-        did, hj = DOKS[r["quelle"]][0], int(r["planjahr"])
-        for jahr, betrag in ((hj - 1, r["vorjahr"]), (hj, r["planjahr_wert"])):
-            con.execute("INSERT INTO wert (dokument_id,ebene,schluessel,plan,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?)",
-                        (did, "gesamt", f"Pos{int(r['pos']):02d}", "Ergebnisplan", r["position"], jahr, "Ansatz", float(betrag),
-                         "Vorbericht-Tabelle Erträge/Aufwendungen"))
-    # HH 2027 Eckdaten aus Beschlussvorlage
-    for pos, label, b in (("Pos09", "ordentliche Erträge", 480261800), ("Pos17", "ordentliche Aufwendungen", 515281700),
-                          ("Saldo", "Jahresergebnis", -35019900)):
-        con.execute("INSERT INTO wert (dokument_id,seite,ebene,schluessel,plan,position,jahr,art,betrag_eur) VALUES (?,?,?,?,?,?,?,?,?)",
-                    ("HH2027_BV062", 1, "gesamt", pos, "Ergebnisplan", label, 2027, "Ansatz", b))
-    for label, b in (("Auszahlungen Investitionstätigkeit", 33432900), ("Kreditaufnahmen", 11745500),
-                     ("Verpflichtungsermächtigungen", 34080100), ("Höchstbetrag Liquiditätskredite", 20000000)):
-        con.execute("INSERT INTO wert (dokument_id,seite,ebene,schluessel,plan,position,jahr,art,betrag_eur) VALUES (?,?,?,?,?,?,?,?,?)",
-                    ("HH2027_BV062", 1, "gesamt", label, "Finanzplan", label, 2027, "Ansatz", b))
-
-    # --- Budgettabellen
-    for r in csv.DictReader(open(ROOT / "data" / "budgets_vorbericht.csv")):
-        did = DOKS[r["quelle"]][0]
-        seite = page_of(raw_text[r["quelle"]], 0)  # Platzhalter, genaue Seite in v0.2
-        art = "Ergebnis" if r["stand"] == "Ergebnis" else "Ansatz"
-        for pos in ("ertraege", "aufwendungen", "saldo"):
-            con.execute("INSERT INTO wert (dokument_id,ebene,schluessel,plan,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?)",
-                        (did, "budget" if not re.fullmatch(r"\d{2}", r["kennung"] or "") or len(r["kennung"]) == 2 else "produkt",
-                         r["kennung"], "Ergebnisplan", pos, int(r["jahr"]), art, float(r["saldo" if pos == "saldo" else pos]),
-                         r["bezeichnung"]))
-
-    # --- Stellenplan-Übersichtstabelle (je Vorbericht, mehrjährig)
-    for q, t in flat.items():
-        did = DOKS[q][0]
-        m = re.search(r"Stellenart ((?:\d{4} ){3,7})Planstellen Beamte", t)
-        if not m: continue
-        years = [int(y) for y in m.group(1).split()]
-        block = t[m.end() - len("Planstellen Beamte"): m.end() + 1500]
-        for label in ("Planstellen Beamte", "Planstellen Beamte Sondervermögen", "Stellen Beschäftigte",
-                      "Stellen Beschäftigte Sondervermögen", "Dauerstellen gesamt", "neue Dauerstellen",
-                      "Stellenpool (Auslernerstellen)", "BEM-Stellen", "Ist-Besetzung der Soll-Stellen (jeweils zum 30.06. des Vorjahres)"):
-            mm = re.search(r"(?<![A-Za-zä])" + re.escape(label) + " " + " ".join([NUM] * len(years)) + r"(?! ?\d)", block)
-            if not mm: continue
-            vals = [num(v) for v in mm.groups()]
-            clean = label
-            for y, v in zip(years, vals):
-                con.execute("INSERT INTO stelle (dokument_id,seite,jahr,stellenart,anzahl,hinweis) VALUES (?,?,?,?,?,?)",
-                            (did, page_of(raw_text[q], raw_text[q].find("Stellenart")), y, clean, v, "Übersicht Vorbericht"))
-        mb = re.search(r"Stellenart ((?:\d{4} ){3,7})befristete Stellen – haushaltsfinanziert", t)
-        if mb:
-            years = [int(y) for y in mb.group(1).split()]
-            block = t[mb.end() - 40: mb.end() + 900]
-            for label in ("befristete Stellen – haushaltsfinanziert", "Einarbeitungsstellen (inkl. ATZ)",
-                          "befristete Stellen", "(teil-)refinanzierte Projektstellen"):
-                mm = re.search(re.escape(label) + " " + " ".join([NUM] * len(years)), block if "Projekt" not in label else t[mb.end():mb.end() + 1500])
-                if mm:
-                    for y, v in zip(years, mm.groups()):
-                        con.execute("INSERT INTO stelle (dokument_id,jahr,stellenart,anzahl,hinweis) VALUES (?,?,?,?,?)",
-                                    (did, y, label, num(v), "informatorischer Teil"))
-
-    # --- Jugendhilfe-Fallzahlen-Tabelle (Erträge/Aufwendungen/Fallbestand je Hilfeart)
-    for q, t in flat.items():
-        did = DOKS[q][0]
-        for m in re.finditer(r"((?:Hilfen zur Erziehung - minderjährige \(36321, 36331\))|ambulante Hilfen|stationäre Hilfe|Pflegekinder) "
-                             rf"Erträge {NUM} € {NUM} € {NUM} € {NUM} € Aufwendungen {NUM} € {NUM} € {NUM} € {NUM} € "
-                             rf"Fallbestand ø {NUM} {NUM} {NUM} {NUM}", t):
-            hk = re.search(r"((?:\d{4} ){4})Ist (\d{4}) Ist (\d{4}) Planansatz Planansatz", t[max(0, m.start() - 400):m.start()])
-            hj = DOKS[q][1]
-            years = [hj - 3, hj - 2, hj - 1, hj]
-            arten = ["Ist", "Ist", "Plan", "Plan"]
-            g = m.groups()
-            for i, y in enumerate(years):
-                for k, idx in (("Erträge", 1), ("Aufwendungen", 5)):
-                    con.execute("INSERT INTO kennzahl VALUES (?,?,?,?,?,?,?,?)",
-                                (did, None, "36331", f"{k} – {g[0]}", y, arten[i], num(g[idx + i]), "EUR"))
-                con.execute("INSERT INTO kennzahl VALUES (?,?,?,?,?,?,?,?)",
-                            (did, None, "36331", f"Fallbestand ø – {g[0]}", y, arten[i], num(g[9 + i]), "Fälle"))
-
-    # --- Zuschusspositionen (Vorbericht) als Maßnahmen
-    for r in csv.DictReader(open(ROOT / "data" / "zuschuss_positionen.csv")):
-        con.execute("INSERT INTO wert (dokument_id,ebene,schluessel,plan,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?)",
-                    (DOKS[r["quelle"]][0], "massnahme", r["zweck"][:60], "Ergebnisplan", "Zuschuss/Projektförderung",
-                     int(r["planjahr"]), "Ansatz", float(r["teur"]) * 1000, r["zweck"]))
-    for r in csv.DictReader(open(ROOT / "data" / "zuschuesse_vorbericht.csv")):
-        con.execute("INSERT INTO wert (dokument_id,ebene,schluessel,plan,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?)",
-                    (DOKS[r["quelle"]][0], "konto", f"{r['produkt']}.{r['sachkonto']}", "Ergebnisplan", r["bezeichnung"][:80],
-                     int(r["planjahr"]), "Ansatz", float(r["teur"]) * 1000, r["begruendung"][:500]))
-
-    # --- Textabschnitte + Volltext
-    for line in open(ROOT / "data" / "vorbericht_abschnitte.jsonl"):
-        r = json.loads(line)
-        cur = con.execute("INSERT INTO textabschnitt (dokument_id,titel,text) VALUES (?,?,?)",
-                          (DOKS[r["quelle"]][0], r["titel"], r["text"]))
-        for p in set(re.findall(r"\b(3\d{4}|[1-6]\d{4})\b", r["text"][:400])):
-            con.execute("INSERT INTO textabschnitt_bezug VALUES (?,?,?)", (cur.lastrowid, "produkt", p))
+    load_dokumente(con)
+    load_struktur(con)
+    load_werte(con)
+    load_stellen(con)
+    load_kennzahlen(con)
+    load_suchindex(con)
+    con.execute("INSERT INTO seitensuche(seitensuche) VALUES ('rebuild')")
     con.execute("INSERT INTO textsuche(textsuche) VALUES ('rebuild')")
-
-    # --- Offene Prüfpunkte
-    for bezug, befund in (
-        ("Rücklage 31.12.2025", "Vorbericht HH 2026: voraussichtlich 33.951,3 TEUR Rücklage aus Überschüssen zum 31.12.2025; "
-                                 "BV 062/2026: Bestand lt. Jahresabschluss 2025 = 19,6 Mio. EUR. Differenz ~14,4 Mio. EUR klären "
-                                 "(Ist 2025 schlechter als Plan? anderer Rücklagenbegriff?)."),
-        ("NotebookLM-Analyse 2024–2026", "Fallzahlen/Kosten je Fall Jugendhilfe in der Drive-Analyse weichen von Vorbericht 2026 (S. ~78) ab; "
-                                          "Analyse nicht als Quelle verwenden."),
-        ("Datenbasis", "Drive-Texte enden jeweils nach S. 80; Stellenplan (ab S. ~133) und Teilhaushalte fehlen – Volltext-PDFs aus Ratsinfo nötig."),
-    ):
-        con.execute("INSERT INTO pruefung (bezug,befund) VALUES (?,?)", (bezug, befund))
     con.commit()
-    for tname in ("dokument", "wert", "stelle", "kennzahl", "textabschnitt", "pruefung"):
-        print(tname, con.execute(f"SELECT count(*) FROM {tname}").fetchone()[0])
+    import test_plausibilitaet as T
+    ergebnisse = T.alle_pruefungen(con)
+    for e in ergebnisse:
+        con.execute("INSERT INTO pruefung (pruef_art,bezug,dokument_id,seite,befund,ergebnis,status) VALUES (?,?,?,?,?,?,?)",
+                    (e["art"], e["bezug"], e.get("dokument_id"), e.get("seite"), e["befund"], e["ergebnis"],
+                     "geklaert" if e["ergebnis"] == "ok" else "offen"))
+    con.commit()
+    con.execute("VACUUM")
+    for t in ("dokument", "seite", "produkt", "konto", "wert", "anlage_zeile", "stelle", "kennzahl", "gemeinde_wert",
+              "planaenderung", "textabschnitt", "budget", "budget_produkt", "suchobjekt", "pruefung"):
+        print(f"{t:15s}", con.execute(f"SELECT count(*) FROM {t}").fetchone()[0])
+    ok = sum(1 for e in ergebnisse if e["ergebnis"] == "ok")
+    print(f"Prüfungen: {ok} ok, {len(ergebnisse) - ok} Abweichungen/Befunde")
     con.close()
+
 
 if __name__ == "__main__":
     main()

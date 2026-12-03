@@ -1,0 +1,34 @@
+dokument_id,seite,budget_kz,art,bezeichnung,zuordnung_roh
+HH2027_T1,15,01-1,Berechtigungsbudget,Stabsstelle Landrat / Beteiligungen,"11111, 11114, 11183, 57311"
+HH2027_T1,15,01-2,Berechtigungsbudget,"Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA","11112, 11122"
+HH2027_T1,15,02-1,Berechtigungsbudget,Personalamt,11141
+HH2027_T1,15,02-2,Berechtigungsbudget,"Rechtsamt, öffentliche Ordnung","11142, 11151, 12121, 12211, 12212, 12271, 51151"
+HH2027_T1,15,02-3,Berechtigungsbudget,Amt für Finanzwesen,11121
+HH2027_T1,15,02-4,Berechtigungsbudget,Amt für IT und Kommunikation,11161
+HH2027_T1,15,02-5,Berechtigungsbudget,"Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz","11115, 11132, 11162, 11163, 11164"
+HH2027_T1,15,03-1,Berechtigungsbudget,Amt für Brand- und Katastrophenschutz,"12621, 12711, 12811"
+HH2027_T1,15,03-2,Berechtigungsbudget,Straßenverkehrsamt,"12251, 12261"
+HH2027_T1,15,04-1,Berechtigungsbudget,Amt für Bildung und Ausbildungsförderung,"216, 217, 219, 221, 231, 24111, 24211, 24321, 24322, 27111, 367, 424"
+HH2027_T1,15,04-2,Berechtigungsbudget,Amt für Bildung und Ausbildungsförderung - Bau,"216, 217, 219, 221, 231, 24321, 367, 424"
+HH2027_T1,15,05-1,Berechtigungsbudget,Stabsstelle Wirtschaftsförderung und Tourismus,"53611, 57111, 57511"
+HH2027_T1,15,05-2,Berechtigungsbudget,Amt für Kultur und Sport,"25211, 25212, 25213, 26311, 26312, 26313, 28121, 42111"
+HH2027_T1,15,06-1,Berechtigungsbudget,Sozialamt,"31111, 31121, 31141, 31151, 31161, 31411, 33111, 34311, 34411, 34511, 34611, 35171"
+HH2027_T1,15,06-2,Berechtigungsbudget,Ausländeramt,"12272, 12281, 31311, 31321, 31322, 31331, 31332, 31341, 31342, 31351, 31352"
+HH2027_T1,15,06-3,Berechtigungsbudget,"Stabsstelle Soziale Steuerung, ÖPNV","35172, 54711"
+HH2027_T1,15,06-4,Berechtigungsbudget,SGB II,"31211,31221,31231,31241,31251,31261"
+HH2027_T1,15,07,Berechtigungsbudget,Jugendamt,"34111, 36111, 36231, 36251, 36311, 36321, 36331, 36332, 36341, 36342, 36343, 36351, 36352, 36353, 36354, 36371"
+HH2027_T1,15,08-1,Berechtigungsbudget,Veterinär-u.Lebensmittelüberwachungsamt,"12231, 12232, 12241"
+HH2027_T1,15,08-2,Berechtigungsbudget,Gesundheitsamt,"41411, 41431, 41441"
+HH2027_T1,15,09-1,Berechtigungsbudget,Amt für Bauordnung und Denkmalschutz,"12622, 51111, 52111, 52211, 52311"
+HH2027_T1,15,09-2,Berechtigungsbudget,Bauamt,"11131, 11171, 11172, 11182, 54211"
+HH2027_T1,15,09-3,Berechtigungsbudget,Umweltamt,"53710, 53711, 55211, 55411, 55511, 56141, 56151"
+HH2027_T1,15,10,Berechtigungsbudget,zentrale Finanzleistungen,"61111,61211"
+HH2027_T1,15,99-1,Querbudget,Personal,"50+51+501903+541105+545501+545502+ 414005+414101+414105+448101+448111+ 448201+448401+448501+448804 ohne 501900,501901,501902,501904,501907, 501908,503902,503903,503904"
+HH2027_T1,15,99-2,Querbudget,Abschreibungen + Wertveränderung,SK 4531+4534+5711+4571+4581+5471
+HH2027_T1,15,99-3,Querbudget,interne Leistungsverrechnung,SK 481100+581100+581102
+HH2027_T1,15,99-4,Querbudget,Hochbau Werterhaltung & Investitionen (VWG & Kultur),"11171, 25211, 25212, 25213, 26312"
+HH2027_T1,15,99-5,Querbudget,Investitionen IT + Möbel Verwaltung,alle Produkte
+HH2027_T1,15,99-6,Querbudget,Fachliteratur,alle Produkte
+HH2027_T1,15,99-7,Querbudget,Tiefbau Werterhaltung & Invest,54211
+HH2027_T1,15,99-8,Querbudget,IT Miete & Wartung,alle Produkte der Kernverwaltung
+HH2027_T1,15,99-9,Querbudget,Qualifizierung,alle Produkte

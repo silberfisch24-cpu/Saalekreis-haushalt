@@ -51,12 +51,14 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
 - BEF-T7-02 Druckfehler Anl. 3: S. 7 „Mio. EUR“ statt TEUR; S. 9 „TEUR“ statt Mio. EUR
 - BEF-T7-03 Anl. 3 Anh. 1 S. 5–7 leer; keine Hebesatz-Tabelle je Gemeinde enthalten
 - BEF-T7-04 Anl. 3 S. 1: FAG „vom 28.03.2024“ vs. Bek. 20.03.2024
+- BEF-T7-08 SKZ Grundsteuer B 2024: Anl. 3 HH 2025 S. 2 „21765937“ vs. Anl. 3 HH 2026 S. 3 21.248.440 EUR; nur der zweite Wert trifft die Festsetzung 2024
+- BEF-T7-09 Festsetzung KU 2021: HH 2022 S. 29 94.055.469 EUR vs. HH 2023 S. 25 94.055.482 EUR (Δ 13 EUR)
 
 ## Offene Punkte / Lücken
-- P-T7-01 weitgehend geklärt (350 v. H. 2026/2027); genauer Satz 2022–2025 offen, für das Modell ohne Belang
+- P-T7-01 weitgehend geklärt (350 v. H. 2026/2027); genauer Satz 2022–2025 offen, für das Modell ohne Belang. Anh. 1 der Anl. 3 2024–2026 enthalten keine Hebesätze (geprüft). **Wartet auf PC** (Haushaltssatzungen Leuna 2022–2025, leuna.de)
 - P-T7-02 offen: FAU in Umlagekraftmesszahl? → Festsetzungsbescheid FAG 2026 / vorläufige Berechnung 2027 bei der Kämmerei des Kreises erfragen
 - P-T7-03 geklärt (Stand 03.12.2026); bei Beschluss eines FAG 2027 Sätze §§ 12, 14, 15 prüfen
-- P-T7-04 teilweise geklärt; Ist 2023/2025 offen (Jahresabschlüsse Leuna)
+- P-T7-04 teilweise geklärt; Ist 2023/2025 offen. **Wartet auf PC** (Jahresabschlüsse Leuna 2023/2025 oder HH-Plan Leuna 2028, leuna.de; Christians PC aus)
 
 ## Anfragen an andere Threads
 - T2: Ansicht „Leuna & Kreisumlage“ im Haushaltsatlas aus `wirkungsmodell.json` + `belege.csv` (Vorschlag in PR)
@@ -80,6 +82,18 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
   Salzatal, Petersberg, VG Weida-Land (6). Nicht auswertbar (Download blockiert): Kabelsketal, Mücheln. Nicht gefunden:
   Bad Lauchstädt.
 
+## Nachtrag Nachtschicht 03./04.12.2026: Langfristreihe Kreisumlage (Auftrag Ü, Checkliste B12, H9, C4)
+- Neuer Abschnitt 4a im Bericht, FC-7, Kurzfassung Punkt 6; Belege B118–B177; Reihe je Gemeinde 2019–2027 in
+  `zeitreihe_kreisumlage_gemeinden.csv` (180 Werte, je Wert Dokument + Seite), Skript `zeitreihe_kreisumlage.py`.
+- Quellen: Vorberichte HH 2020, Entwurf 2021, Teilextrakte 2022/2023, Anl. 3 2024–2027, Teil I HH 2025/2026 (Finanzplanung 418200).
+- Prüfung: Summe der 20 Gemeinden = gedruckte Summe in allen 9 Jahren (Δ 0); Festsetzung aus Grundlagen × Hebesätzen
+  nachgerechnet, Δ 1–12 EUR in allen Jahren.
+- Ergebnis: übrige 19 Gemeinden 70,0 → 96,5 Mio. EUR (2019 → 2026, +38 %, alle 19 steigend); Leuna 10,1–85,9 Mio. EUR;
+  Finanzplanung t+1 bis t+3 lag 1–16 Mio. EUR daneben.
+- Hebesatz Leuna 2022–2025 steht nicht in den Anlagen (P-T7-01); Ist-Aufkommen Leuna 2023/2025 offen (P-T7-04): beide wartet auf PC.
+- Nicht möglich ohne neue Quellen: Finanzplanung 418200 aus HH 2022–2024 (nur Teilextrakte S. 1–80 bzw. Kurzfassung).
+
 ## Nächster Schritt
+- Wenn Christians PC an ist: Haushaltssatzungen Leuna 2022–2025 (Hebesatz) und Jahresabschlüsse 2023/2025 (Ist GewSt) holen.
 - Antwort der Kämmerei abwarten (Aufteilung 2028–2030 je Gemeinde); danach Atlas-Hinweis an T2.
 - Nach Klärung P-T7-02 (Kämmerei) Variante A/B festlegen.

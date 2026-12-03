@@ -26,7 +26,8 @@ AUSSCHLUSS = [
     r"LK-Grenze[^-]*", r"KG MSH", r"Kreisgrenze MSH", r"Grenze MSH[^)]*\)?",
 ]
 ADJ = {"Merseburger": "Merseburg", "Querfurter": "Querfurt", "Loderslebener": "Lodersleben"}  # Adjektiv → Ort
-ALIAS = {"Möhstinsdorf": "Mösthinsdorf"}  # Druckform → Ortsteilverzeichnis (HH2027_T1 S. 110, K 2065)
+ALIAS = {"Möhstinsdorf": "Mösthinsdorf",  # Druckform → Ortsteilverzeichnis (HH2027_T1 S. 110, K 2065)
+         "Zachswitzsch": "Zaschwitz"}   # HH2027_T1 S. 110, K 2127; Zuordnung auf Weisung Christian 03.12.2026
 STRASSENKOPF = re.compile(r"\bK ?\d{4}\b")
 KEIN_ORT = set("""Allee Alleebaumpflanzung Ausbau Bach Brücke Deckensanierung Dammsicherung Decke Erneuerung FS OD BW BA
 Fahrbahn Fahrbahndecke Flutgraben Grenze Hocheinbau Kreisel Kreisgrenze Kreuzungsvereinbarung LK LSBB Planung Radweg

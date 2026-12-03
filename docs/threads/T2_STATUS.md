@@ -95,9 +95,8 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
    (OCR geprüft) – keine fehlenden Zahlen. Anl. 3 Anh. 3 (Abfrage Gemeinden) liegt nur als Scan vor; OCR nur für die Suche.
 9. **Dateinamen (P-07, E-013):** erledigt durch T1 (PR #11, `2027_Vorlage_…`, inkl. `data/dokumente_2027.csv` und
    `scripts/extract_2027.py`); die DB wird im Folge-PR mit den neuen Namen gebaut.
-10. **Ortsangaben ohne Gemeinde:** „Nähe Friedrichsbad“ (K 2145, S. 104) und „Zachswitzsch“ (K 2127, S. 110) bleiben
-   „Ort offen“. „Zachswitzsch“ ist vermutlich die Druckform von Zaschwitz (Wettin-Löbejün; eine Straße Zaschwitz–Pfützthal
-   existiert), eine Quelle für die Bezeichnung K 2127 fehlt aber – daher keine Zuordnung ohne Beleg.
+10. **Ortsangaben ohne Gemeinde:** „Nähe Friedrichsbad“ (K 2145, S. 104) bleibt „Ort offen“. „Zachswitzsch“ (K 2127, S. 110)
+   wird auf Weisung von Christian (03.12.2026) als Druckform von Zaschwitz (Wettin-Löbejün) geführt; Hinweis in `ort_zuordnung`.
 
 ## Folge-PR nach PR #6 (03.12.2026)
 - **E-010 Gemeinde/Ort:** Tabellen `gemeinde` (20 Gemeinden aus Anl. 3 Anh. 2), `ortsteil` (325 Einträge aus
@@ -121,7 +120,9 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Nach Prüfung P (PR #13): S. 745/748 Kennzahl-Bezeichnung korrigiert (mittig gesetzte Bezeichnung); Sicht
   `v_gemeinde_anlagen` (nur Einzelzeilen der Anl. 1–4, getrennt nach Aufwand/Auszahlung und Ertrag/Einzahlung) und
   Warnhinweis an `v_wert_gemeinde` (alle Ebenen nebeneinander, Summen nur mit Ebenenfilter).
-- Prüfungen: 115 (117 mit `data/aufgabenart.csv`), 0 fehlgeschlagen. Stichprobe unverändert 1.348/1.350.
+- Nach Merge von #8/#10/#11: DB mit Dateinamen `2027_Vorlage_…` und T5-Einstufung gebaut; Blocksummen = T5
+  (A 86.691.800, B 32.651.500, C 117.429.400, D −201.752.800 €, Ansatz 2027).
+- Prüfungen: 117, 0 fehlgeschlagen. Stichprobe unverändert 1.348/1.350.
 
 ## Nächster Schritt
 - Nach Abnahme durch den Prüf-Thread: Merge; danach Auswertungs-Threads (T3–T6) können auf `db/haushalt.sqlite` aufsetzen.

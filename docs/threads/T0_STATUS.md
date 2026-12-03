@@ -9,9 +9,9 @@ darf PRs mergen und pushen; programmiert und recherchiert nicht selbst (E-006). 
 - 02./03.12.2026: Quellenbeschaffung über T1 + Uploads Christian; PR #1 und #2 gemergt, HH 2027 (BV 062/2026) vollständig als PDF
 - 03.12.2026: Vorgabe Christian aufgenommen – 2027 zuerst, Vorjahre ruhen (E-007); Führungsdokumente aktualisiert
 ## Laufende Threads
-- T0 Projektführung aktualisieren (Führungsdokumente)
-- T1 Quell-PDFs beschaffen (Lückenliste, Nachlieferung über PC-App)
-- T2 HH 2027 erfassen und modellieren (Phase 2), Vorbereitung Kreistag 09.12.2026
+- T0 – Führungsdokumente aktualisieren
+- T1 – Quellen (Lückenliste, Nachlieferung über PC-App)
+- T2 – Parser & Datenbank (HH 2027): Erfassung und Modellierung (Phase 2), Vorbereitung Kreistag 09.12.2026
 ## Nächster Schritt
 - Ergebnis 2027-Thread prüfen und freigeben
 - Fehlende Vorjahres-PDFs mit Christian klären (Lückenliste `T1_STATUS.md`); danach Freigabe Datenaufnahme Vorjahre durch Christian

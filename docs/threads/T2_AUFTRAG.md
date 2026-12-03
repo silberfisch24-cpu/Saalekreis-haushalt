@@ -2,7 +2,7 @@
 
 > **Hinweis (03.12.2026, E-007):** Datenaufnahme zunächst nur für **HH 2027** (BV 062/2026, Voll-PDF in `raw/pdf/`). Für 2024–2026
 > Parser und Modell nur vorbereiten, keine Daten laden, bis Christian die Vorjahres-PDFs freigibt. Die Arbeit an 2027 läuft im
-> Thread „T2 HH 2027 erfassen und modellieren“. BV 062/2026 ist Stand 03.12.2026 **Vorlage**, nicht Beschluss → Planstand entsprechend erfassen (P-07).
+> Thread „T2 – Parser & Datenbank (HH 2027)“. BV 062/2026 ist Stand 03.12.2026 **Vorlage**, nicht Beschluss → Planstand entsprechend erfassen (P-07).
 
 **Werkzeug:** Claude-Code-Thread in der Cloud (eigener Branch, Lieferung per PR).
 **Ziel:** Volltext-PDFs HH 2024–2027 strukturiert in `db/haushalt.sqlite` (Schema `db/schema.sql`, Erläuterung `docs/02_DATENMODELL.md`).

@@ -58,6 +58,7 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
 - P-T7-01 weitgehend geklärt (350 v. H. 2026/2027); genauer Satz 2022–2025 offen, für das Modell ohne Belang. Anh. 1 der Anl. 3 2024–2026 enthalten keine Hebesätze (geprüft). **Wartet auf PC** (Haushaltssatzungen Leuna 2022–2025, leuna.de)
 - P-T7-02 offen: FAU in Umlagekraftmesszahl? → Festsetzungsbescheid FAG 2026 / vorläufige Berechnung 2027 bei der Kämmerei des Kreises erfragen
 - P-T7-03 geklärt (Stand 03.12.2026); bei Beschluss eines FAG 2027 Sätze §§ 12, 14, 15 prüfen
+- P-T7-05 offen (Frage an Kämmerei): Anstieg Kreisumlage Farnstädt 2025–2027, Teutschenthal 2025, Petersberg 2025/2027
 - P-T7-04 teilweise geklärt; Ist 2023/2025 offen. **Wartet auf PC** (Jahresabschlüsse Leuna 2023/2025 oder HH-Plan Leuna 2028, leuna.de; Christians PC aus)
 
 ## Anfragen an andere Threads
@@ -92,6 +93,15 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
   Finanzplanung t+1 bis t+3 lag 1–16 Mio. EUR daneben.
 - Hebesatz Leuna 2022–2025 steht nicht in den Anlagen (P-T7-01); Ist-Aufkommen Leuna 2023/2025 offen (P-T7-04): beide wartet auf PC.
 - Nicht möglich ohne neue Quellen: Finanzplanung 418200 aus HH 2022–2024 (nur Teilextrakte S. 1–80 bzw. Kurzfassung).
+
+## Nachtrag 03.12.2026 spät: Kreisumlage je Einwohner (Vorgabe Christian, Ü Checkliste D6)
+- Abschnitt 4b im Bericht, Kurzfassung Punkt 7; `kreisumlage_je_einwohner.csv` (180 Werte), Skript `kreisumlage_je_einwohner.py`; Belege B178–B190.
+- Einwohner aus dem Vorbericht des jeweiligen Haushalts (S. 7), nicht aus Anl. 3: Anl. 3 enthält keine einheitliche Einwohnertabelle.
+  Summe der 20 Gemeinden = Kreissumme in allen 8 Haushalten. HH 2021 (Entwurf) übernimmt Stand 31.12.2018.
+- Ergebnis: übrige 19 je EW 410 → 573 EUR (2019 → 2026, +40 %); Leuna 1,7- bis 13,7-faches des Medians.
+- Plausibilität: 40 Auffälligkeiten bei 12 Gemeinden; Leuna begründet, Industriestandorte und kleine Gemeinden plausibel,
+  offen als Frage P-T7-05: Farnstädt 2025–2027, Teutschenthal 2025, Petersberg 2025/2027.
+- Gegenprobe Kreisumlage 2018–2025 gegen Anl. 3 HH 2027 S. 5: Δ 34.933 EUR (0,004 %).
 
 ## Nächster Schritt
 - Wenn Christians PC an ist: Haushaltssatzungen Leuna 2022–2025 (Hebesatz) und Jahresabschlüsse 2023/2025 (Ist GewSt) holen.

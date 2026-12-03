@@ -176,3 +176,16 @@ B174,Kreisumlage gesamt (Planung im Haushalt des Jahres),2023,92856594,EUR,raw/t
 B175,Kreisumlage gesamt (Planung im Haushalt des Jahres),2024,107845110,EUR,REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,"gedruckt 107.845.109,58; Festsetzung 107.851.246 (B123)"
 B176,Kreisumlage gesamt (Planung im Haushalt des Jahres),2025,177052809,EUR,REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,"gedruckt 177.052.809,34; Festsetzung 177.070.329 (B124)"
 B177,Kreisumlage gesamt (Planung im Haushalt des Jahres),2026,109887484,EUR,REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,"Festsetzung 110.155.329 (B13); Abweichung 0,24 %"
+B178,"Einwohner Saalekreis (Summe 20 Gemeinden), Stand 31.12.2018",2020,184582,EW,REG_2020_HH_Plan_Textfassung,Teil I 7,Fakt,Vorbericht Tabelle Gemeinden; Summe der Gemeinden = Kreissumme; Grundlage KU je EW 2019 und 2020
+B179,"Einwohner Saalekreis (Summe 20 Gemeinden), Stand 31.12.2018",2021,184582,EW,REG_2021_Entwurf_HH_Plan_Textfassung,7,Fakt,Stand unverändert aus HH 2020 übernommen
+B180,"Einwohner Saalekreis (Summe 20 Gemeinden), Stand 31.12.2020",2022,183434,EW,raw/text/2022_plan.txt (Teilextrakt),7,Fakt,
+B181,"Einwohner Saalekreis (Summe 20 Gemeinden), Stand 31.12.2021",2023,182814,EW,raw/text/2023_plan.txt (Teilextrakt),7,Fakt,
+B182,"Einwohner Saalekreis (Summe 20 Gemeinden), Stand 31.12.2022",2024,183974,EW,REG_2024_Beschluss_HH_Plan_Kurzfassung,7,Fakt,Seite = PDF-Seite
+B183,"Einwohner Saalekreis (Summe 20 Gemeinden), Stand 30.06.2023",2025,183976,EW,REG_2025_Beschluss_HH_Plan_Teil_I,7,Fakt,Seite = PDF-Seite; S. 5 nennt 183.974 (Stand 31.12.2022)
+B184,"Einwohner Saalekreis (Summe 20 Gemeinden), Stand 31.12.2024",2026,182451,EW,REG_2026_Beschluss_HH_Plan_Teil_I,7,Fakt,Seite = PDF-Seite
+B185,"Einwohner Saalekreis (Summe 20 Gemeinden), Stand 31.12.2025",2027,181327,EW,HH2027_T1,7,Fakt,Seite = PDF-Seite
+B186,Abschöpfungsquote Kreisumlage Leuna 2018–2025 (KU x 100 / Ist-Aufkommen),2025,"51,50",%,HH2027_ANL3,4,Fakt,KU 255.181.460 EUR / Ist-Aufkommen 495.480.064 EUR; Begründung Hebesatz bis 2021 unter FAG-Hebesatz (S. 4)
+B187,Abschöpfungsquote Kreisumlage alle Gemeinden 2018–2025,2025,"40,76",%,HH2027_ANL3,5,Fakt,gewogener Hebesatz rd. 43 v. H. (S. 4)
+B188,Bedeutende Gewerbe- und Industriegebiete laut Vorbericht,2027,"Schkopau, Leuna, Spergau, Braunsbedra, Merseburg, Landsberg, Queis, Kabelsketal",Text,HH2027_T1,5,Fakt,
+B189,Abschöpfungsquote Kreisumlage Farnstädt 2018–2025,2025,"31,99",%,HH2027_ANL3,4,Fakt,niedrigster Wert aller Gemeinden
+B190,Kreisumlage 2018–2025 gesamt („gezahlte Kreisumlage“),2025,861571474,EUR,HH2027_ANL3,5,Fakt,Reihe 4a (Ergebnis 2018 + Festsetzungen 2019–2025): 861.606.407 EUR; Δ 34.933 EUR

@@ -19,8 +19,11 @@
 | D | Deckungsmittel (Kreisumlage, Zuweisungen, Zinsen) | 2 | −201.752.800 |
 
 In Block A steckt die gesamte Schulträgerschaft (Schulen, Schulsporthallen, Schülerwohnheime, Schülerbeförderung, zentrale
-Schulleistungen): 36 Produkte, 46.160.200 EUR. Zusätzlich weist Anl. 1 in Pflichtprodukten ohne Spielraum 23 freiwillige
-Einzelzuschüsse aus, zusammen 362.250 EUR (z. B. Katastrophenschutz-Zuschüsse, Abschussprämie, Denkmalpflege).
+Schulleistungen): 36 Produkte, 46.160.200 EUR. Zusätzlich weist Anl. 1 in Pflichtprodukten ohne Spielraum 23 Einzelzuschüsse als
+freiwillig aus, zusammen 362.250 EUR. Nach Landesrecht (06 A-11 bis A-13) sind davon 15 freiwillig mit 334.650 EUR
+(z. B. Katastrophenschutz-Zuschüsse, Abschussprämie, Denkmalpflege nach § 9 Abs. 4 DenkmSchG), 5 Beratungsleistungen nach
+§§ 7, 8 GDG Pflicht im Ob mit gestaltbarem Umfang (27.600 EUR) und 3 PsychKG-Stellen Pflicht ohne Spielraum (Ansatz 0 EUR,
+100 % Landesförderung, S. 96).
 
 ## 2. Freiwillige Aufgaben (15 Produkte, 10,13 Mio. EUR)
 

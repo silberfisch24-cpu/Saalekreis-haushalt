@@ -1730,7 +1730,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 0.0 %; Personalanteil an den Aufwend
 ### 22. Arbeitsgelegenheiten § 5 AsylbLG
 
 - **Produkt** 31341 Arbeitsangelegenheiten nach § 5 AsylbLG · Teilhaushalt 06 · Amt: 06-2 Ausländeramt · Ort: kreisweit/offen
-- **Einstufung T5:** Pflicht_eigen_gestaltbar / gestaltbarer_Umfang – AsylbLG § 5 Abs. 1 Satz 2 (Soll-Vorschrift, „soweit wie möglich“), § 10 AsylbLG (Zuständigkeit nach Landesrecht) (Sicherheit mittel)
+- **Einstufung T5:** Pflicht_uebertragen / gestaltbarer_Umfang – AsylbLG § 5 Abs. 1 Satz 2 (Soll-Vorschrift, „soweit wie möglich“), § 10 AsylbLG; § 1 AufnG LSA (übertragener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4, A-1) (Sicherheit mittel)
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (587); Auftragsgrundlage: –
 - **Produktbeschreibung** (587): Der Landkreis führt Maßnahmen nach § 5 AsylbLG durch. Dabei handelt es sich um verpflichtende Arbeitsmaßnahmen für Leistungsempfänger nach dem AsylbLG. Sie helfen den Teilnehmenden dabei, ihren Tag zu strukturieren, ihre Fähigkeiten sinnvoll zu nutzen, Sprachkenntnisse zu erwerben und einen Beitrag zum Gemeinwohl zu leisten.
 
@@ -2279,7 +2279,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 21.8 %; Personalanteil an den Aufwen
 ### 29. Schülerwohnheim Leuna
 
 - **Produkt** 36711 Schülerwohnheim Leuna · Teilhaushalt 04 · Amt: 04-1 Amt für Bildung und Ausbildungsförderung; 04-2 Amt für Bildung und Ausbildungsförderung - Bau · Ort: Leuna
-- **Einstufung T5:** Pflicht_eigen_gestaltbar / gestaltbarer_Umfang – SGB VIII, Schulentwicklungsplanung, Erlasslage LSA (Sicherheit niedrig)
+- **Einstufung T5:** Pflicht_eigen_gestaltbar / gestaltbarer_Umfang – § 64 Abs. 1 Satz 2, § 70 Abs. 1 SchulG LSA (Schülerwohnheime, nur bei festgestelltem Bedarf) (06_RECHTSGRUNDLAGEN B.2) (Sicherheit mittel)
 - **Angabe Verwaltung (Fakt):** Insofern Pflichtaufgabe zur Vorhaltung von Unterbringungsmöglichkeiten der Schüler für die regional- bzw. länderübergreifenden Fachklassen, soweit diese Bildungsgänge im Rahmen einer freiwilligen Aufgabe vorgehalten werden (für im territorium befindliche Firmen und Ausbildungsstätten) Festgehalten i (469); Auftragsgrundlage: SGB VIII
 - **Hinweis:** Pflicht nur für Fachklassen, sonst freiwillig (Angabe Verwaltung)
 - **Produktbeschreibung** (469): Das Schülerwohnheim beherbergt Schüler, die einen Bildungsgang an den Berufsbildenden Schulen des Saalekreises am Hauptstandort Leuna besuchen und deren Hauptwohnsitz jedoch keine tägliche Hin- und Rückfahrt ermöglicht. Die Begleitung der Jugendlichen sowie die Unterstützung des Reifeprozesses erfolgt durch Betreuer. Im Schülerwohnheim Leuna stehen 110 Wohnheimplätze in 39 Zimmern zur Verfügung. Die privatrechtlich zu entrichtenden Entgelte für einen Wohnheimplatz sind in der Entgeltordnung des Saalekreises geregelt.
@@ -2374,7 +2374,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 17.9 %; Personalanteil an den Aufwen
 ### 30. Schülerwohnheim Burg Wettin
 
 - **Produkt** 36712 Schülerwohnheim Burg Wettin · Teilhaushalt 04 · Amt: 04-1 Amt für Bildung und Ausbildungsförderung; 04-2 Amt für Bildung und Ausbildungsförderung - Bau · Ort: Wettin-Löbejün
-- **Einstufung T5:** Pflicht_eigen_gestaltbar / gestaltbarer_Umfang – SGB VIII, Schulentwicklungsplanung, Erlasslage LSA (Sicherheit niedrig)
+- **Einstufung T5:** Pflicht_eigen_gestaltbar / gestaltbarer_Umfang – § 64 Abs. 1 Satz 2, § 70 Abs. 1 SchulG LSA (Schülerwohnheime, nur bei festgestelltem Bedarf) (06_RECHTSGRUNDLAGEN B.2) (Sicherheit mittel)
 - **Angabe Verwaltung (Fakt):** Insofern Pflichtaufgabe zur Vorhaltung von Unterbringungsmöglichkeiten der Schüler für die Kunstklassen, ansonsten freiwillige Aufgabe. Festgehalten im SEPL und Erlasslage LSA. (472); Auftragsgrundlage: SGB VIII
 - **Hinweis:** Pflicht nur für Kunstklassen, sonst freiwillig (Angabe Verwaltung)
 - **Produktbeschreibung** (472): Das Schülerwohnheim beherbergt Schüler, die das Gymnasium in Wettin und nahezu ausschließlich die Kunstklassen an diesem Gymnasium besuchen und überwiegend nicht aus dem Saalekreis stammen, somit eine Hin- und Rückfahrt nach Hause nicht zumutbar ist. Die sogenannten Kunstklassen werden am Burg-Gymnasium Wettin geführt. Das Burg-Gymnasium Wettin ist die einzige Schule in Sachsen-Anhalt, die einen vom Kultusministerium genehmigten inhaltlichen Schwerpunkt "Bildende Kunst" führen darf und stellt damit landesweit eine Besonderheit dar. Neben der normalen gymnasialen Ausbildung ab der 5. Klasse wer…

@@ -86,3 +86,15 @@
   Bezifferung der eigenen Anteile offen (keine Kontenzuordnung zu GDG-Paragraphen).
 - Offen: eigene Kategorie für „Heranziehung“ wäre
   Konzeptfrage für K/Christian.
+
+## Abgleich 06 A-11 bis A-15 (03.12.2026, Auftrag P über Koordinator)
+- Neu: `analysen/aufgabenart/katalog_teilpositionen.csv` – Einstufung einzelner Anl.-1-Positionen abweichend von der
+  Verwaltungsangabe „freiwillig“; `erzeuge_liste.py` liest sie ein (Fehler, wenn ein Muster nicht trifft).
+- A-11: 41431 Gemeindepsychiatrischer Verbund, Patientenfürsprecher, Psychiatriekoordinatorin → Pflicht_uebertragen/kein
+  (§§ 4, 6–8, 41 Abs. 2 PsychKG). Faktencheck in AUSWERTUNG 2.6 (S. 96, S. 87): widersprüchlich.
+- A-12: 41431 Schwangeren-, Aids-/Sexualberatung, Aidsprävention, Familienplanung, Gesundheits-/Ernährungsberatung →
+  Pflicht_eigen_gestaltbar/gestaltbarer_Umfang (§ 19 Abs. 2 i. V. m. §§ 7, 8 GDG). Suchtprävention, Gesundheitstag bleiben freiwillig.
+- A-13: 52311 Denkmalpflege bleibt freiwillig, Begründung § 9 Abs. 4 DenkmSchG. A-14: 34111 UVG Kreisanteil 30 %, 70 % der
+  Rückgriffe ans Land (§§ 23, 24 FamBeFöG). A-15: Hinweis SEPl-VO bis 31.07.2027 bei Schulen, 24111, 36711/36712.
+- Summen: Produktebene gestaltbar 119.343.300 EUR und freiwillig unverändert. Anl.-1-Teilpositionen in Pflichtprodukten
+  (Ansatz 2027): freiwillig 362.250 → 334.650 EUR (23 → 15), neu Pflicht im Ob 27.600 EUR (5), Pflicht ohne Spielraum 0 EUR (3).

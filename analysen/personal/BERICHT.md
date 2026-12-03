@@ -9,7 +9,7 @@ Alle Seitenangaben beziehen sich auf `HH2027_T1`. Die Tabellen erzeugt `python3 
 Ansatz 2027 und Finanzplanung 2028–2030 sowie die Stellen Soll 2026, Soll 2027 und Ist 30.06.2026. Ob eine befristete Stelle
 fortgeschrieben wurde oder ein Ansatz über Jahre zu hoch lag, zeigt erst der Vergleich mit den Plänen 2024–2026 (Abschnitt 2, E-013).
 
-**Kennzeichnung (Mustervorlage T8):** ohne Zusatz = Fakt aus dem Plan mit Seite; **[R]** = eigene Rechnung aus Planzahlen ·
+**Kennzeichnung (Mustervorlage T8):** ohne Zusatz = Fakt aus dem Plan mit Seite; **[R]** = eigene Rechnung aus Planzahlen;
 **[Muster]** = regelbasierter Hinweis nach E-011, kein Urteil; **[KI]** = Einschätzung von T4, nur im eigenen Abschnitt 8.
 Beträge in EUR. Stellen mit einer Nachkommastelle, außer der Plan hat mehr.
 

@@ -1,0 +1,27 @@
+jahr,art,spalte,ertraege_eur,aufwendungen_eur,zuschuss_eur,planjahr_quelle,planstand,fassung,dokument_id,seite
+2018,Ist,Ergebnis 2018,,,37938615.69,2020,"Stand ungeklärt (Register: Entwurf, Manifest: Beschluss)",Textfassung; Seite = Teil I,REG_2020_HH_Plan_Textfassung,53
+2019,Ansatz,Plan 2019,,,38926400.0,2020,"Stand ungeklärt (Register: Entwurf, Manifest: Beschluss)",Textfassung; Seite = Teil I,REG_2020_HH_Plan_Textfassung,53
+2019,Ist,Ergebnis 2019,49491231.07,82376280.9,32885049.83,2021,Entwurf,Textfassung,REG_2021_Entwurf_HH_Plan_Textfassung,60
+2020,Ansatz,Plan 2020,,,42074500.0,2020,"Stand ungeklärt (Register: Entwurf, Manifest: Beschluss)",Textfassung; Seite = Teil I,REG_2020_HH_Plan_Textfassung,53
+2020,Nachtrag,Nachtrag 2020,56881700.0,94633800.0,37752100.0,2021,Entwurf,Textfassung,REG_2021_Entwurf_HH_Plan_Textfassung,60
+2020,Ist,Ergebnis 2020,54728085.38,90960267.51,36232182.13,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),59
+2021,Ansatz,Plan 2021,59210000.0,98491400.0,39281400.0,2021,Entwurf,Textfassung,REG_2021_Entwurf_HH_Plan_Textfassung,60
+2021,Ansatz,Plan 2021,58710400.0,97991400.0,39281000.0,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),59
+2021,Ist,Ergebnis 2021,59164742.26,98312198.75,39147456.49,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),58
+2022,Ansatz,Plan 2022,60261300.0,101827600.0,41566300.0,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),59
+2022,Ansatz,Plan 2022,60261300.0,101827600.0,41566300.0,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),58
+2022,Ist,Ergebnis 2022,59746385.42,98879719.16,39133333.74,2024,Beschluss,PDF (Kurzfassung),REG_2024_Beschluss_HH_Plan_Kurzfassung,63
+2023,Ansatz,Plan 2023,62962800.0,106970800.0,44008000.0,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),58
+2023,Ansatz,Plan 2023,62962800.0,106970800.0,44008000.0,2024,Beschluss,PDF (Kurzfassung),REG_2024_Beschluss_HH_Plan_Kurzfassung,63
+2023,Ist,Ergebnis 2023,63552468.23,106291168.83,42738700.6,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,65
+2024,Ansatz,Plan 2024,63269000.0,107023000.0,43754000.0,2024,Beschluss,PDF (Kurzfassung),REG_2024_Beschluss_HH_Plan_Kurzfassung,63
+2024,Ansatz,Plan 2024,63269000.0,106941800.0,43672800.0,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,65
+2024,Ist,Ergebnis 2024,65534620.55,111563006.73,46028386.18,2026,Beschluss,PDF (DB),HH2026_T1,69
+2025,Ansatz,Plan 2025,69834500.0,119626900.0,49792400.0,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,65
+2025,Nachtrag,Nachtrag 2025,67234500.0,118556900.0,51322400.0,2025,Nachtrag 1,PDF,REG_2025_NT1_HH_Plan_Lesefassung,12
+2025,Ansatz,Plan 2025,67234500.0,118553200.0,51318700.0,2026,Beschluss,PDF (DB),HH2026_T1,69
+2025,Ist,Ergebnis 2025,68670210.35,121051338.43,52381128.08,2027,Vorlage,PDF (DB),HH2027_T1,74
+2026,Ansatz,Plan 2026,71154600.0,127465200.0,56310600.0,2026,Beschluss,PDF (DB),HH2026_T1,69
+2026,Nachtrag,Plan neu 2026,71154600.0,130675200.0,59520600.0,2026,Nachtrag 1,PDF (DB),HH2026_NT1,12
+2026,Ansatz,Plan 2026,71154600.0,130675200.0,59520600.0,2027,Vorlage,PDF (DB),HH2027_T1,74
+2027,Ansatz,Plan 2027,69274400.0,132688000.0,63413600.0,2027,Vorlage,PDF (DB),HH2027_T1,74

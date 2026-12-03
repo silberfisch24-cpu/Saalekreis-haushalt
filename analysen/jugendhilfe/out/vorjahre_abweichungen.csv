@@ -1,0 +1,7 @@
+kuerzel,jahr,aufwand_hauptreihe_eur,fallzahl_hauptreihe,beleg_hauptreihe,aufwand_andere_eur,fallzahl_andere,beleg_andere,abw_aufwand_prozent,abw_fallzahl_prozent
+HzE-stat,2020,12886400.0,232.84,REG_2025_Beschluss_HH_Plan_Teil_I S. 72,12866400.0,232.84,raw/text/2022_plan.txt (Teilextrakt) S. 65,-0.2,0.0
+JV-amb,2023,269476.0,20.92,HH2027_T1 S. 81,269000.0,25.25,REG_2025_Beschluss_HH_Plan_Teil_I S. 72,-0.2,20.7
+JV-stat,2023,420091.0,7.83,HH2027_T1 S. 81,683200.0,14.25,REG_2025_Beschluss_HH_Plan_Teil_I S. 72,62.6,82.0
+JV-pfl,2020,188500.0,15.5,REG_2025_Beschluss_HH_Plan_Teil_I S. 72,190400.0,15.5,raw/text/2022_plan.txt (Teilextrakt) S. 66,1.0,0.0
+EGH-stat,2023,3159884.0,34.09,HH2027_T1 S. 81,3115100.0,34.09,REG_2025_Beschluss_HH_Plan_Teil_I S. 73,-1.4,0.0
+EGH-stat,2024,3434984.0,35.0,HH2027_T1 S. 81,3404984.0,35.0,HH2026_T1 S. 666,-0.9,0.0

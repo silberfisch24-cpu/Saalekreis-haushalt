@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 236" width="744" height="236" role="img" aria-label="Inobhutnahmen in Einrichtungen (§ 42 SGB VIII): Fälle und Aufwand je Fall">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 236" width="896" height="236" role="img" aria-label="Inobhutnahmen in Einrichtungen (§ 42 SGB VIII): Fälle und Aufwand je Fall">
 <title>Inobhutnahmen in Einrichtungen (§ 42 SGB VIII): Fälle und Aufwand je Fall</title>
 <style>
 svg{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -11,74 +11,116 @@ svg{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .gut{stroke:#56b4e9} .schlecht{stroke:#f08a3c} .neutral{stroke:#97a8a3}
 .pi{fill:#e4ece9;stroke:#18211f} .pp{fill:#18211f;stroke:#e4ece9}}
 </style>
-<rect class="bg" width="744" height="236" rx="6"/>
+<rect class="bg" width="896" height="236" rx="6"/>
 <text class="t" x="8" y="16">Inobhutnahmen im Jahr (kumuliert)</text>
-<rect class="fp" x="223.0" y="26" width="129.0" height="134"/>
-<text class="s" x="227.0" y="155">Finanzplanung</text>
-<line class="g" x1="8" x2="352" y1="106.6" y2="106.6"/>
-<text class="s" x="352" y="103.6" text-anchor="end">50</text>
-<line class="g" x1="8" x2="352" y1="53.2" y2="53.2"/>
-<text class="s" x="352" y="50.2" text-anchor="end">100</text>
-<text class="s" x="352" y="157" text-anchor="end">0</text>
-<line class="b" x1="8" x2="352" y1="160" y2="160"/>
-<line class="l gut" x1="29.5" y1="83.1" x2="72.5" y2="107.7"/>
-<line class="l schlecht" x1="72.5" y1="107.7" x2="115.5" y2="65.0"/>
-<line class="l schlecht" x1="115.5" y1="65.0" x2="158.5" y2="53.2"/>
-<line class="l neutral" x1="158.5" y1="53.2" x2="201.5" y2="53.2"/>
-<line class="l neutral" x1="201.5" y1="53.2" x2="244.5" y2="53.2"/>
-<line class="l neutral" x1="244.5" y1="53.2" x2="287.5" y2="53.2"/>
-<line class="l neutral" x1="287.5" y1="53.2" x2="330.5" y2="53.2"/>
-<circle class="pi" cx="29.5" cy="83.1" r="4"><title>2023 Ist: 72 – HH2027_T1 S. 81</title></circle>
-<text class="v" x="29.5" y="74.1" text-anchor="middle">72</text>
-<text class="s" x="29.5" y="175" text-anchor="middle">2023</text>
-<circle class="pi" cx="72.5" cy="107.7" r="4"><title>2024 Ist: 49 (-31,9 % zum Vorjahr, günstig) – HH2027_T1 S. 81</title></circle>
-<text class="s" x="72.5" y="175" text-anchor="middle">2024</text>
-<circle class="pi" cx="115.5" cy="65.0" r="4"><title>2025 Ergebnis: 89 (+81,6 % zum Vorjahr, ungünstig) – HH2027_T1 S. 655</title></circle>
-<text class="s" x="115.5" y="175" text-anchor="middle">2025</text>
-<circle class="pp" cx="158.5" cy="53.2" r="4"><title>2026 Ansatz: 100 (+12,4 % zum Vorjahr, ungünstig) – HH2027_T1 S. 655</title></circle>
-<text class="s" x="158.5" y="175" text-anchor="middle">2026</text>
-<circle class="pp" cx="201.5" cy="53.2" r="4"><title>2027 Ansatz: 100 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
-<text class="v" x="201.5" y="44.2" text-anchor="middle">100</text>
-<text class="s" x="201.5" y="175" text-anchor="middle">2027</text>
-<circle class="pp" cx="244.5" cy="53.2" r="4"><title>2028 Finanzplanung: 100 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
-<text class="s" x="244.5" y="175" text-anchor="middle">2028</text>
-<circle class="pp" cx="287.5" cy="53.2" r="4"><title>2029 Finanzplanung: 100 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
-<text class="s" x="287.5" y="175" text-anchor="middle">2029</text>
-<circle class="pp" cx="330.5" cy="53.2" r="4"><title>2030 Finanzplanung: 100 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
-<text class="v" x="330.5" y="44.2" text-anchor="middle">100</text>
-<text class="s" x="330.5" y="175" text-anchor="middle">2030</text>
-<text class="t" x="392" y="16">Aufwand EUR je Inobhutnahme</text>
-<rect class="fp" x="607.0" y="26" width="129.0" height="134"/>
-<text class="s" x="611.0" y="155">Finanzplanung</text>
-<line class="g" x1="392" x2="736" y1="105.0" y2="105.0"/>
-<text class="s" x="736" y="102.0" text-anchor="end">5.000</text>
-<text class="s" x="736" y="157" text-anchor="end">0</text>
-<line class="b" x1="392" x2="736" y1="160" y2="160"/>
-<line class="l schlecht" x1="413.5" y1="104.2" x2="456.5" y2="53.2"/>
-<line class="l gut" x1="456.5" y1="53.2" x2="499.5" y2="70.3"/>
-<line class="l gut" x1="499.5" y1="70.3" x2="542.5" y2="77.6"/>
-<line class="l schlecht" x1="542.5" y1="77.6" x2="585.5" y2="61.1"/>
-<line class="l neutral" x1="585.5" y1="61.1" x2="628.5" y2="61.1"/>
-<line class="l neutral" x1="628.5" y1="61.1" x2="671.5" y2="61.1"/>
-<line class="l neutral" x1="671.5" y1="61.1" x2="714.5" y2="61.1"/>
-<circle class="pi" cx="413.5" cy="104.2" r="4"><title>2023 Ist: 5.081 – HH2027_T1 S. 81</title></circle>
-<text class="v" x="413.5" y="95.2" text-anchor="middle">5.081</text>
-<text class="s" x="413.5" y="175" text-anchor="middle">2023</text>
-<circle class="pi" cx="456.5" cy="53.2" r="4"><title>2024 Ist: 9.715 (+91,2 % zum Vorjahr, ungünstig) – HH2027_T1 S. 81</title></circle>
-<text class="s" x="456.5" y="175" text-anchor="middle">2024</text>
-<circle class="pi" cx="499.5" cy="70.3" r="4"><title>2025 Ergebnis: 8.164 (-16,0 % zum Vorjahr, günstig) – HH2027_T1 S. 655</title></circle>
-<text class="s" x="499.5" y="175" text-anchor="middle">2025</text>
-<circle class="pp" cx="542.5" cy="77.6" r="4"><title>2026 Ansatz: 7.500 (-8,1 % zum Vorjahr, günstig) – HH2027_T1 S. 655</title></circle>
-<text class="s" x="542.5" y="175" text-anchor="middle">2026</text>
-<circle class="pp" cx="585.5" cy="61.1" r="4"><title>2027 Ansatz: 9.000 (+20,0 % zum Vorjahr, ungünstig) – HH2027_T1 S. 655</title></circle>
-<text class="v" x="585.5" y="52.1" text-anchor="middle">9.000</text>
-<text class="s" x="585.5" y="175" text-anchor="middle">2027</text>
-<circle class="pp" cx="628.5" cy="61.1" r="4"><title>2028 Finanzplanung: 9.000 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
-<text class="s" x="628.5" y="175" text-anchor="middle">2028</text>
-<circle class="pp" cx="671.5" cy="61.1" r="4"><title>2029 Finanzplanung: 9.000 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
-<text class="s" x="671.5" y="175" text-anchor="middle">2029</text>
-<circle class="pp" cx="714.5" cy="61.1" r="4"><title>2030 Finanzplanung: 9.000 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
-<text class="v" x="714.5" y="52.1" text-anchor="middle">9.000</text>
-<text class="s" x="714.5" y="175" text-anchor="middle">2030</text>
+<rect class="fp" x="344.0" y="26" width="84.0" height="134"/>
+<text class="s" x="348.0" y="155">Finanzplanung</text>
+<line class="g" x1="8" x2="428" y1="114.4" y2="114.4"/>
+<text class="s" x="428" y="111.4" text-anchor="end">50</text>
+<line class="g" x1="8" x2="428" y1="68.7" y2="68.7"/>
+<text class="s" x="428" y="65.7" text-anchor="end">100</text>
+<text class="s" x="428" y="157" text-anchor="end">0</text>
+<line class="b" x1="8" x2="428" y1="160" y2="160"/>
+<line class="l schlecht" x1="22.0" y1="125.3" x2="50.0" y2="118.0"/>
+<line class="l schlecht" x1="50.0" y1="118.0" x2="78.0" y2="97.9"/>
+<line class="l schlecht" x1="78.0" y1="97.9" x2="106.0" y2="89.7"/>
+<line class="l schlecht" x1="106.0" y1="89.7" x2="134.0" y2="53.2"/>
+<line class="l gut" x1="134.0" y1="53.2" x2="162.0" y2="102.5"/>
+<line class="l gut" x1="162.0" y1="102.5" x2="190.0" y2="117.1"/>
+<line class="l schlecht" x1="190.0" y1="117.1" x2="218.0" y2="94.3"/>
+<line class="l gut" x1="218.0" y1="94.3" x2="246.0" y2="115.3"/>
+<line class="l schlecht" x1="246.0" y1="115.3" x2="274.0" y2="78.8"/>
+<line class="l schlecht" x1="274.0" y1="78.8" x2="302.0" y2="68.7"/>
+<line class="l neutral" x1="302.0" y1="68.7" x2="330.0" y2="68.7"/>
+<line class="l neutral" x1="330.0" y1="68.7" x2="358.0" y2="68.7"/>
+<line class="l neutral" x1="358.0" y1="68.7" x2="386.0" y2="68.7"/>
+<line class="l neutral" x1="386.0" y1="68.7" x2="414.0" y2="68.7"/>
+<circle class="pi" cx="22.0" cy="125.3" r="4"><title>2016 Ist: 38 – REG_2020_HH_Plan_Textfassung S. 59</title></circle>
+<text class="v" x="22.0" y="116.3" text-anchor="middle">38</text>
+<text class="s" x="22.0" y="175" text-anchor="middle">2016</text>
+<circle class="pi" cx="50.0" cy="118.0" r="4"><title>2017 Ist: 46 (+21,1 % zum Vorjahr, ungünstig) – raw/text/2022_plan.txt (Teilextrakt) S. 66</title></circle>
+<text class="s" x="50.0" y="175" text-anchor="middle">2017</text>
+<circle class="pi" cx="78.0" cy="97.9" r="4"><title>2018 Ist: 68 (+47,8 % zum Vorjahr, ungünstig) – raw/text/2023_plan.txt (Teilextrakt) S. 64</title></circle>
+<text class="s" x="78.0" y="175" text-anchor="middle">2018</text>
+<circle class="pi" cx="106.0" cy="89.7" r="4"><title>2019 Ist: 77 (+13,2 % zum Vorjahr, ungünstig) – REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70</title></circle>
+<text class="s" x="106.0" y="175" text-anchor="middle">2019</text>
+<circle class="pi" cx="134.0" cy="53.2" r="4"><title>2020 Ist: 117 (+51,9 % zum Vorjahr, ungünstig) – REG_2025_Beschluss_HH_Plan_Teil_I S. 72</title></circle>
+<text class="s" x="134.0" y="175" text-anchor="middle">2020</text>
+<circle class="pi" cx="162.0" cy="102.5" r="4"><title>2021 Ist: 63 (-46,2 % zum Vorjahr, günstig) – REG_2025_Beschluss_HH_Plan_Teil_I S. 72</title></circle>
+<text class="s" x="162.0" y="175" text-anchor="middle">2021</text>
+<circle class="pi" cx="190.0" cy="117.1" r="4"><title>2022 Ist: 47 (-25,4 % zum Vorjahr, günstig) – REG_2025_Beschluss_HH_Plan_Teil_I S. 72</title></circle>
+<text class="s" x="190.0" y="175" text-anchor="middle">2022</text>
+<circle class="pi" cx="218.0" cy="94.3" r="4"><title>2023 Ist: 72 (+53,2 % zum Vorjahr, ungünstig) – HH2027_T1 S. 81</title></circle>
+<text class="s" x="218.0" y="175" text-anchor="middle">2023</text>
+<circle class="pi" cx="246.0" cy="115.3" r="4"><title>2024 Ist: 49 (-31,9 % zum Vorjahr, günstig) – HH2027_T1 S. 81</title></circle>
+<text class="s" x="246.0" y="175" text-anchor="middle">2024</text>
+<circle class="pi" cx="274.0" cy="78.8" r="4"><title>2025 Ergebnis: 89 (+81,6 % zum Vorjahr, ungünstig) – HH2027_T1 S. 655</title></circle>
+<text class="s" x="274.0" y="175" text-anchor="middle">2025</text>
+<circle class="pp" cx="302.0" cy="68.7" r="4"><title>2026 Ansatz: 100 (+12,4 % zum Vorjahr, ungünstig) – HH2027_T1 S. 655</title></circle>
+<text class="s" x="302.0" y="175" text-anchor="middle">2026</text>
+<circle class="pp" cx="330.0" cy="68.7" r="4"><title>2027 Ansatz: 100 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
+<text class="v" x="330.0" y="59.7" text-anchor="middle">100</text>
+<text class="s" x="330.0" y="175" text-anchor="middle">2027</text>
+<circle class="pp" cx="358.0" cy="68.7" r="4"><title>2028 Finanzplanung: 100 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
+<text class="s" x="358.0" y="175" text-anchor="middle">2028</text>
+<circle class="pp" cx="386.0" cy="68.7" r="4"><title>2029 Finanzplanung: 100 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
+<text class="s" x="386.0" y="175" text-anchor="middle">2029</text>
+<circle class="pp" cx="414.0" cy="68.7" r="4"><title>2030 Finanzplanung: 100 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
+<text class="v" x="414.0" y="59.7" text-anchor="middle">100</text>
+<text class="s" x="414.0" y="175" text-anchor="middle">2030</text>
+<text class="t" x="468" y="16">Aufwand EUR je Inobhutnahme</text>
+<rect class="fp" x="804.0" y="26" width="84.0" height="134"/>
+<text class="s" x="808.0" y="155">Finanzplanung</text>
+<line class="g" x1="468" x2="888" y1="105.0" y2="105.0"/>
+<text class="s" x="888" y="102.0" text-anchor="end">5.000</text>
+<text class="s" x="888" y="157" text-anchor="end">0</text>
+<line class="b" x1="468" x2="888" y1="160" y2="160"/>
+<line class="l schlecht" x1="482.0" y1="140.1" x2="510.0" y2="105.9"/>
+<line class="l schlecht" x1="510.0" y1="105.9" x2="538.0" y2="98.3"/>
+<line class="l gut" x1="538.0" y1="98.3" x2="566.0" y2="117.4"/>
+<line class="l gut" x1="566.0" y1="117.4" x2="594.0" y2="128.7"/>
+<line class="l schlecht" x1="594.0" y1="128.7" x2="622.0" y2="120.0"/>
+<line class="l gut" x1="622.0" y1="120.0" x2="650.0" y2="124.9"/>
+<line class="l schlecht" x1="650.0" y1="124.9" x2="678.0" y2="104.2"/>
+<line class="l schlecht" x1="678.0" y1="104.2" x2="706.0" y2="53.2"/>
+<line class="l gut" x1="706.0" y1="53.2" x2="734.0" y2="70.3"/>
+<line class="l gut" x1="734.0" y1="70.3" x2="762.0" y2="77.6"/>
+<line class="l schlecht" x1="762.0" y1="77.6" x2="790.0" y2="61.1"/>
+<line class="l neutral" x1="790.0" y1="61.1" x2="818.0" y2="61.1"/>
+<line class="l neutral" x1="818.0" y1="61.1" x2="846.0" y2="61.1"/>
+<line class="l neutral" x1="846.0" y1="61.1" x2="874.0" y2="61.1"/>
+<circle class="pi" cx="482.0" cy="140.1" r="4"><title>2016 Ist: 1.813 – REG_2020_HH_Plan_Textfassung S. 59</title></circle>
+<text class="v" x="482.0" y="131.1" text-anchor="middle">1.813</text>
+<text class="s" x="482.0" y="175" text-anchor="middle">2016</text>
+<circle class="pi" cx="510.0" cy="105.9" r="4"><title>2017 Ist: 4.926 (+171,7 % zum Vorjahr, ungünstig) – raw/text/2022_plan.txt (Teilextrakt) S. 66</title></circle>
+<text class="s" x="510.0" y="175" text-anchor="middle">2017</text>
+<circle class="pi" cx="538.0" cy="98.3" r="4"><title>2018 Ist: 5.618 (+14,0 % zum Vorjahr, ungünstig) – raw/text/2023_plan.txt (Teilextrakt) S. 64</title></circle>
+<text class="s" x="538.0" y="175" text-anchor="middle">2018</text>
+<circle class="pi" cx="566.0" cy="117.4" r="4"><title>2019 Ist: 3.877 (-31,0 % zum Vorjahr, günstig) – REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70</title></circle>
+<text class="s" x="566.0" y="175" text-anchor="middle">2019</text>
+<circle class="pi" cx="594.0" cy="128.7" r="4"><title>2020 Ist: 2.850 (-26,5 % zum Vorjahr, günstig) – REG_2025_Beschluss_HH_Plan_Teil_I S. 72</title></circle>
+<text class="s" x="594.0" y="175" text-anchor="middle">2020</text>
+<circle class="pi" cx="622.0" cy="120.0" r="4"><title>2021 Ist: 3.641 (+27,8 % zum Vorjahr, ungünstig) – REG_2025_Beschluss_HH_Plan_Teil_I S. 72</title></circle>
+<text class="s" x="622.0" y="175" text-anchor="middle">2021</text>
+<circle class="pi" cx="650.0" cy="124.9" r="4"><title>2022 Ist: 3.191 (-12,4 % zum Vorjahr, günstig) – REG_2025_Beschluss_HH_Plan_Teil_I S. 72</title></circle>
+<text class="s" x="650.0" y="175" text-anchor="middle">2022</text>
+<circle class="pi" cx="678.0" cy="104.2" r="4"><title>2023 Ist: 5.081 (+59,2 % zum Vorjahr, ungünstig) – HH2027_T1 S. 81</title></circle>
+<text class="s" x="678.0" y="175" text-anchor="middle">2023</text>
+<circle class="pi" cx="706.0" cy="53.2" r="4"><title>2024 Ist: 9.715 (+91,2 % zum Vorjahr, ungünstig) – HH2027_T1 S. 81</title></circle>
+<text class="s" x="706.0" y="175" text-anchor="middle">2024</text>
+<circle class="pi" cx="734.0" cy="70.3" r="4"><title>2025 Ergebnis: 8.164 (-16,0 % zum Vorjahr, günstig) – HH2027_T1 S. 655</title></circle>
+<text class="s" x="734.0" y="175" text-anchor="middle">2025</text>
+<circle class="pp" cx="762.0" cy="77.6" r="4"><title>2026 Ansatz: 7.500 (-8,1 % zum Vorjahr, günstig) – HH2027_T1 S. 655</title></circle>
+<text class="s" x="762.0" y="175" text-anchor="middle">2026</text>
+<circle class="pp" cx="790.0" cy="61.1" r="4"><title>2027 Ansatz: 9.000 (+20,0 % zum Vorjahr, ungünstig) – HH2027_T1 S. 655</title></circle>
+<text class="v" x="790.0" y="52.1" text-anchor="middle">9.000</text>
+<text class="s" x="790.0" y="175" text-anchor="middle">2027</text>
+<circle class="pp" cx="818.0" cy="61.1" r="4"><title>2028 Finanzplanung: 9.000 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
+<text class="s" x="818.0" y="175" text-anchor="middle">2028</text>
+<circle class="pp" cx="846.0" cy="61.1" r="4"><title>2029 Finanzplanung: 9.000 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
+<text class="s" x="846.0" y="175" text-anchor="middle">2029</text>
+<circle class="pp" cx="874.0" cy="61.1" r="4"><title>2030 Finanzplanung: 9.000 (0,0 % zum Vorjahr, neutral) – HH2027_T1 S. 655</title></circle>
+<text class="v" x="874.0" y="52.1" text-anchor="middle">9.000</text>
+<text class="s" x="874.0" y="175" text-anchor="middle">2030</text>
 <g transform="translate(8,204)"><line class="l gut" x1="0" x2="22" y1="0" y2="0"/><text class="s" x="27" y="4">sinkt (günstig)</text><line class="l schlecht" x1="120" x2="142" y1="0" y2="0"/><text class="s" x="147" y="4">steigt (ungünstig)</text><line class="l neutral" x1="258" x2="280" y1="0" y2="0"/><text class="s" x="285" y="4">unter 1 % (neutral)</text><circle class="pi" cx="408" cy="0" r="4"/><text class="s" x="416" y="4">Ist</text><circle class="pp" cx="448" cy="0" r="4"/><text class="s" x="456" y="4">Plan</text><text class="s" x="0" y="20">Bewertung aus Sicht des Kreishaushalts je Schritt zum Vorjahr; kein Urteil über den Hilfebedarf.</text></g>
 </svg>

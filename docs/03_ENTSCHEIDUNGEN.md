@@ -3,6 +3,36 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-014 · 03.12.2026 · Rechtliches Hintergrundwissen als Arbeitsgrundlage (Vorgabe Christian, Konzept-Thread K)
+**Vorgabe (Christian):** Neben dem Zahlenwerk müssen die rechtlichen Hintergründe bekannt sein, sowohl zur Haushaltsführung der
+Kommunen in Sachsen-Anhalt als auch zu den relevanten Aufgaben eines Landkreises in Sachsen-Anhalt. Das ist Hintergrundwissen für
+Einstufungen und Analysen und nur dann Teil der Auswertung, wenn es zwingend erforderlich ist.
+**Umsetzung (Konzept-Thread):**
+- Referenzdokument `docs/06_RECHTSGRUNDLAGEN.md` als Nachschlagewerk für alle Threads, nicht als Auswertung.
+- Teil A, Haushaltsrecht LSA: KVG LSA (Haushaltswirtschaft), KomHVO, Haushaltsausgleich und Konsolidierung, vorläufige Haushaltsführung,
+  Nachtragshaushalt, Verpflichtungsermächtigungen, Kredite, Stellenplan, Kreisumlage/FAG LSA, Kommunalaufsicht.
+- Teil B, Aufgaben des Landkreises: je Aufgabe Rechtsgrundlage, Wirkungskreis (übertragen/eigen), Bindung von Ob und Umfang
+  (Grundlage für die Einstufung nach E-010/E-012), Bezug zu Budget/Produkt; Schwerpunkt SGB VIII, Schulträgerschaft, ÖPNV, Soziales,
+  Ordnungs- und Gesundheitsaufgaben.
+- Belegpflicht gilt auch hier: jede Norm mit Fundstelle und Fassung aus amtlicher Quelle (z. B. Landesrecht Sachsen-Anhalt,
+  Gesetze im Internet), nicht aus Erinnerung.
+- Erstellung durch einen Recherche-Thread im Auftrag des Koordinators; T5 und die Analysen T3/T4 nutzen das Dokument.
+
+## E-013 · 03.12.2026 · Planstände HH 2027 und Auswertung „Entscheidungsspur“ (Christian, Konzept-Thread K)
+**Entscheidung:**
+1. **P-07, Dateinamen:** Christian überlässt die Lösung dem Konzept-Thread. Festgelegt: Die Dateien `2027_Beschluss_…` werden in
+   `2027_Vorlage_…` umbenannt (Umsetzung T1, `MANIFEST.csv` und `04_QUELLEN.md` nachziehen); Planstand in der DB „Vorlage“.
+   Nach dem 09.12.2026 wird der Beschluss als eigener Planstand ergänzt (Änderungen aus der Sitzung).
+2. **P-05, Entwurf vs. Vorlage:** Christian überlässt die Lösung dem Konzept-Thread. Festgelegt: Kein eigener Planstand „Entwurf“; die
+   Änderungen aus Anl. 2 (Änderungen zum Entwurf) werden als Differenzposten zur Vorlage erfasst (Umsetzung T2).
+3. **Auswertung „Entscheidungsspur 2024–2027“** (von Christian bestätigt): je Thema Beschluss (HH 2025, HH 2026, Nachträge),
+   Wirkung in Plan und Ist, Umgang im HH 2027 – mit Belegen. Beginn mit Stellenplan und Jugendhilfe, sobald die Vorjahres-PDFs
+   freigegeben sind (E-007). Bewertung („Fehlentscheidung“) getrennt gekennzeichnet; Musterprüfungen nach E-011.
+4. **Darstellungsform (Christian):** vorerst **keine Druckfassung** des Briefings; Christian will zuerst das gebaute Modell und die
+   Auswertungen online sehen.
+**Begründung:** BV 062/2026 ist bis 09.12.2026 nicht beschlossen (E-007); ein Entwurf liegt nur als Änderungsliste vor.
+**Verworfen:** Stand nur im Manifest kennzeichnen (Dateiname bliebe irreführend); Entwurf als vollständigen Planstand rekonstruieren.
+
 ## E-012 · 03.12.2026 · Abgrenzungsfragen der Pflicht/freiwillig-Liste (Entscheidung Christian, Konzept-Thread K; Anfrage T5)
 **Entscheidung:** Konkretisiert E-010.
 1. **Pflichtaufgaben ohne Spielraum** (z. B. Kfz-Zulassung, Hilfen zur Erziehung) werden in der Liste **aufgeführt**,

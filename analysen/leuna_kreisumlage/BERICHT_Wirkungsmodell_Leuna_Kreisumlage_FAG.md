@@ -1,7 +1,7 @@
 # Wirkungsmodell: Gewerbesteuer Leuna, Umlagen an Land/Bund und Kreis, Finanzausgleich (HH 2027)
 
 > Thread T7 · Stand 03.12.2026 · Datenbasis: `db/haushalt.sqlite` (HH 2027, BV 062/2026, Planstand Vorlage) und
-> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B70; B58–B70 aus Quellen der Stadt Leuna, des Landes und des StaLa, Stand 03.12.2026). Nachrechnung und
+> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B75; B58–B70 aus Quellen der Stadt Leuna, des Landes und des StaLa, Stand 03.12.2026). Nachrechnung und
 > Rechenbeispiel: [`wirkungsmodell.py`](wirkungsmodell.py), Ausgabe [`wirkungsmodell.json`](wirkungsmodell.json).
 >
 > Kennzeichnung: **[F]** Fakt (Dokument + Seite) · **[N]** Normtext (Quelle unten) · **[M]** Modellannahme / Einstufung
@@ -242,6 +242,21 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 - *Bewertung:* **bestätigt**. Rund zwei Drittel des Anstiegs gehen auf diese Grundlage zurück; welcher Anteil davon allein
   auf Leuna entfällt, lässt sich ohne Aufteilung je Gemeinde nicht belegen.
 
+**FC-4** · HH2027_T1 S. 72, 561, 765 · **in der Größenordnung plausibel, Aufteilung nicht prüfbar**
+- *Aussage der Verwaltung:* „Die Sonderbedarfs-Bundesergänzungszuweisungen und Landesmittel SGB II werden unter dem
+  Produkt 61111 geplant und verbucht.“ (HH2027_T1 S. 561). Ansätze 2027: „SoBEZ Bund“ 464.500 EUR und „Umsetzung SGB II
+  (Land)“ 3.919.200 EUR (S. 72; Konten 405300 und 405200, S. 765; B71–B72).
+- *Norm:* Das Land leitet 84 % seines Betrags nach § 11 Abs. 3 FAG (Bund) und seine Wohngeld-Einsparung von 56,8 Mio. EUR
+  jährlich an die kommunalen Träger weiter; die Verteilung regelt eine Verordnung (§ 4 Grundsicherungsgesetz LSA, R-Q25).
+  Der Betrag für Sachsen-Anhalt nach § 11 Abs. 3 FinAusglG beträgt 6.732.000 EUR jährlich (Q9, B73).
+- *Zahlen [R]:* 84 % von 6.732.000 EUR sind 5.654.880 EUR. Der Saalekreis plant davon 464.500 EUR, das sind 8,2 %. Von den
+  56,8 Mio. EUR plant er 3.919.200 EUR, das sind 6,9 %. Zusammen sind es 4.383.700 EUR von 62,45 Mio. EUR (7,0 %). Ergebnis
+  2025: 405300 902.876 EUR, 405200 3.981.443 EUR (B74–B75).
+- *Bewertung:* **in der Größenordnung plausibel.** Beide Ansätze liegen bei 7 bis 8 % der Landesbeträge. Ob die Zuordnung
+  „SoBEZ“ = 84-%-Anteil und „Umsetzung SGB II (Land)“ = Wohngeld-Einsparung stimmt und ob die Anteile richtig sind, lässt
+  sich ohne die Verteilungsverordnung nach § 4 Abs. 2 nicht prüfen. Die Verordnung liegt im Projekt nicht vor. Ebenfalls
+  offen: Warum lag das Ergebnis 2025 bei Konto 405300 mit 902.876 EUR fast doppelt so hoch wie der Ansatz 2027? [B]
+
 ## 7. Lücken, offene Punkte, Befunde
 
 | ID | Gegenstand | Stand |
@@ -278,6 +293,8 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   aktuellste verfügbare Fassung“, letzte Änderung Art. 3 G v. 25.02.2025 (GVBl. LSA S. 374); abgerufen 03.12.2026.
 - Q8 Statistisches Landesamt, Kommunales Infoportal (`EXT_STALA_INFOPORTAL`),
   `statistik.sachsen-anhalt.de/themen/kommunales/kommunales-infoportal` und `…/oeffentliche-dokumente`; abgerufen 03.12.2026.
+- Q9 Finanzausgleichsgesetz (Bund, FinAusglG), § 11 Abs. 3, zuletzt geändert durch Art. 2 G v. 20.11.2026 (BGBl. I Nr. 354);
+  `gesetze-im-internet.de/finausglg_2005/xml.zip`, abgerufen 03.12.2026.
 - Q4 (nur Hinweis, keine Datenbasis; Hebesatzangabe durch Q6 nicht bestätigt) Börse Express, „Gewerbesteuer-Krise: Kommunen verlieren Millionen …“,
   `boerse-express.com/news/articles/gewerbesteuer-krise-kommunen-verlieren-millionen-koenigswinter-erhoeht-saetze-915942`
   (Hebesatz Leuna von 470 auf 520 v. H. ab 01/2027; Datum der Meldung unklar).

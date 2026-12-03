@@ -69,3 +69,8 @@ B67,Allgemeine Umlagen an das Land Leuna (Ergebnis),2024,12515848,EUR,EXT_LEUNA_
 B68,Allgemeine Umlagen an das Land Leuna (Plan),2027,15905784,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,2025: 55.088.000; 2026: 13.385.810
 B69,FAG LSA: aktuellste Fassung zum 03.12.2026,2026,,Text,EXT_LANDESRECHT_FAG,1,Fakt,landesrecht.sachsen-anhalt.de jlr-NNLST000041CB: letzte Änderung Art. 3 G v. 25.02.2025 (GVBl. LSA S. 374); Beträge §§ 2 ff. nur bis 2026
 B70,StaLa: Berechnungsgrundlagen FAG nur im geschützten Bereich,2026,,Text,EXT_STALA_INFOPORTAL,1,Fakt,statistik.sachsen-anhalt.de Kommunales Infoportal: geschützter Bereich nur Kommunen/Spitzenverbände/Aufsicht; öffentlich nur Gesetzestexte und Hebesätze 2022
+B71,Sonderbedarfs-Bundesergänzungszuweisungen und Landesmittel (Konto 405300; Plan: SoBEZ Bund),2027,464500,EUR,HH2027_T1,765,Fakt,Vorbericht S. 72: SoBEZ Bund 464.500; Verbuchung in 61111 lt. S. 561
+B72,Leistungen des Landes – Umsetzung SGB II (Konto 405200),2027,3919200,EUR,HH2027_T1,765,Fakt,Vorbericht S. 72: Umsetzung SGB II (Land) 3.919.200
+B73,Sonderbedarfs-BEZ Sachsen-Anhalt nach § 11 Abs. 3 FinAusglG (Bund),2027,6732000,EUR,EXT_FINAUSGLG,§ 11 Abs. 3,Fakt (Norm),jährlicher Betrag; Stand Art. 2 G v. 20.11.2026; davon 84 % an kommunale Träger (§ 4 GrSiG LSA)
+B74,Sonderbedarfs-Bundesergänzungszuweisungen und Landesmittel (Konto 405300) Ergebnis,2025,902876.41,EUR,HH2027_T1,765,Fakt,
+B75,Leistungen des Landes – Umsetzung SGB II (Konto 405200) Ergebnis,2025,3981443.36,EUR,HH2027_T1,765,Fakt,

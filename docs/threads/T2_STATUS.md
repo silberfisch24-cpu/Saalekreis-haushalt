@@ -124,6 +124,20 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
   (A 86.691.800, B 32.651.500, C 117.429.400, D −201.752.800 €, Ansatz 2027).
 - Prüfungen: 117, 0 fehlgeschlagen. Stichprobe unverändert 1.348/1.350.
 
+## PR #19 und Atlas-Erweiterung (03.12.2026)
+- **PR #19 (gemergt):** Vorbericht-Tabellen Jugendhilfe S. 74/76/81 als `kennzahl` (tabelle „Vorbericht Jugendhilfe“,
+  54 Zeilen, 432 Werte; Summenprüfung Hilfeart = Σ Unterarten, Toleranz 1,5 €). Befunde T3 als Quellbefunde in `pruefung`,
+  darunter Befund 5: Vorbericht S. 81 gegen die Produktblätter S. 645/652/655 (4 Abweichungen, nur Ist 2025).
+  Stellenplan-Vermerke auf S. 278–280 entdoppelt (Befund T4). Nach Befund P gilt das nur dort; die echten Doppelvermerke auf
+  S. 173 und S. 248 bleiben erhalten (zwei Prüfungen dazu). Stand: 129 Prüfungen, 0 fehlgeschlagen.
+- **Haushaltsatlas:** `scripts/export_suche.py` übernimmt zusätzlich, nur lesend, `analysen/personal/ergebnis_2027/*.csv`
+  (T4) und `analysen/jugendhilfe/out/jugendhilfe_atlas.json` (T3).
+  - Ansicht „Personal“ (#stellen): je Amt, Stellenänderungen, Nachwuchs-/Projektstellen.
+  - Personalblock je Amt und Produkt; 04-2 verweist auf 04-1.
+  - Ansicht „Jugendhilfe“ (#jugendhilfe): Hilfearten, Menge/Preis, Befunde.
+  - Spalten `einst_*` und Muster sind als „Einstufung T4“ gekennzeichnet, Rechnungen T3 als „Auswertung T3“.
+- DB neu gebaut mit der T5-Einstufung aus PR #18.
+
 ## Nächster Schritt
 - Nach Abnahme durch den Prüf-Thread: Merge; danach Auswertungs-Threads (T3–T6) können auf `db/haushalt.sqlite` aufsetzen.
 - Nach dem Kreistag 09.12.2026: Beschlussfassung als Planstand `Beschluss` nachtragen (Änderungen in der Sitzung).

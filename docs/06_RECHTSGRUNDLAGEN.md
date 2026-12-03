@@ -1,0 +1,456 @@
+# 06 – Rechtsgrundlagen: Haushaltsrecht und Aufgaben des Landkreises (Sachsen-Anhalt)
+
+> **Nachschlagewerk, keine Auswertung (E-014).** Rechtlicher Hintergrund für Einstufungen (T5) und Analysen (T3, T4).
+> In Berichte gehört davon nur, was zwingend nötig ist. Stand: 03.12.2026 · erstellt von Thread R.
+>
+> **Belegpflicht auch hier.** Jede Norm trägt eine Quellen-ID (`R-Qxx`, Verzeichnis in Abschnitt 0.2) und einen Prüfstatus:
+>
+> | Zeichen | Bedeutung |
+> |---|---|
+> | ✔ | Wortlaut am amtlichen Text geprüft (Quelle und Fassungsstand in 0.2) |
+> | ◐ | Fundstelle aus einer amtlichen Nebenquelle (z. B. Produktblatt HH 2027, Ministeriumsseite, Gerichtsentscheidung), Wortlaut **nicht** am Gesetzestext geprüft |
+> | ○ | **offen**: nur Gesetz bzw. Regelungsgegenstand bekannt, Paragraph und Wortlaut am amtlichen Text zu prüfen |
+>
+> **Fakt ≠ Einstufung.** Spalten „Ob gebunden?“ und „Umfang gebunden?“ sind **Einstufungen** von Thread R anhand des
+> Normwortlauts (Muss/Soll/Kann, Rechtsanspruch). Sie sind begründete Annahmen, keine Rechtsgutachten. Fakten sind nur die
+> zitierten Normtexte und Planangaben.
+
+---
+
+## 0. Grundlagen
+
+### 0.1 Zugang zu den Quellen (Stand 03.12.2026)
+- `www.landesrecht.sachsen-anhalt.de` (amtliche Landesrechtsdatenbank) ist **aus der Cloud nicht erreichbar**: Die Verbindung
+  wird beim TLS-Aufbau zurückgesetzt, wie bei Ratsinfo (vgl. E-008). Mehrfach versucht, zuletzt 03.12.2026 ca. 08:30 UTC.
+- `www.gesetze-im-internet.de` (Bundesrecht, amtlich) ist erreichbar, aber stockend; geladen wurden die XML-Fassungen.
+- Ministeriumsseiten (`mi.`, `mf.`, `mb.`, `ms.`, `mid.sachsen-anhalt.de`, `publikationen.sachsen-anhalt.de`) sind erreichbar.
+  Dort liegen amtliche Lesefassungen von KVG LSA und FAG. Für SchulG LSA, KiFöG, ÖPNVG LSA, KJHG-LSA, KomHVO und die
+  Ausführungsgesetze zu SGB II/IX/XII wurde keine aktuelle Lesefassung gefunden (mb.sachsen-anhalt.de hat die
+  Schulgesetz-PDFs nach einem Umbau entfernt).
+- **Folge:** Alle Landesfachgesetze außer KVG LSA und FAG stehen unten mit ◐ oder ○. Nachprüfung über einen Rechner mit
+  normalem Internetzugang (Christians PC) ist vorgesehen, siehe Abschnitt 4 (Prüfliste).
+
+### 0.2 Quellenverzeichnis
+
+| ID | Norm / Dokument | Fassung laut Quelle | Fundort | Abruf |
+|---|---|---|---|---|
+| R-Q01 | Kommunalverfassungsgesetz LSA (KVG LSA) v. 17.06.2014 (GVBl. LSA S. 288) | zuletzt geändert durch Art. 2 G v. 16.05.2024 (GVBl. LSA S. 132) | MI LSA, Broschüre „Kommunalverfassungsgesetz …“ (Lesefassung, Seitenzahlen = Broschüre): `publikationen.sachsen-anhalt.de/wp-content/uploads/2024/06/KVG-web.pdf` | 03.12.2026 |
+| R-Q02 | Finanzausgleichsgesetz (FAG) i. d. F. d. Bek. v. 20.03.2024 (GVBl. LSA S. 34, 35) | letzte berücksichtigte Änderung Art. 3 G v. 25.02.2025 (GVBl. LSA S. 374); Ausdruck „zum 17.03.2025 aktuellste Fassung“ | MF LSA: `mf.sachsen-anhalt.de/api/media/FAG_2025-2026.pdf?collection=document` (Ausdruck der Landesrechtsdatenbank; Seitenzahlen „Seite x von 15“) | 03.12.2026 |
+| R-Q03 | SGB VIII | zuletzt geändert durch Art. 9 G v. 23.04.2026 (BGBl. I Nr. 111) | `gesetze-im-internet.de/sgb_8/xml.zip` | 03.12.2026 |
+| R-Q04 | SGB II | zuletzt geändert durch Art. 1a G v. 16.04.2026 (BGBl. I Nr. 107) | `gesetze-im-internet.de/sgb_2/xml.zip` | 03.12.2026 |
+| R-Q05 | SGB XII | zuletzt geändert durch Art. 2d G v. 24.07.2026 (BGBl. I Nr. 228) | `gesetze-im-internet.de/sgb_12/xml.zip` | 03.12.2026 |
+| R-Q06 | SGB IX (Fassung 2018) | zuletzt geändert durch Art. 2b G v. 24.07.2026 (BGBl. I Nr. 228) | `gesetze-im-internet.de/sgb_9_2018/xml.zip` | 03.12.2026 |
+| R-Q07 | AsylbLG | zuletzt geändert durch Art. 9 G v. 22.07.2026 (BGBl. I Nr. 222) | `gesetze-im-internet.de/asylblg/xml.zip` | 03.12.2026 |
+| R-Q08 | PBefG | zuletzt geändert durch Art. 3 Abs. 2 G v. 15.05.2026 (BGBl. I Nr. 148) | `gesetze-im-internet.de/pbefg/xml.zip` | 03.12.2026 |
+| R-Q09 | KrWG | zuletzt geändert durch Art. 17 G v. 22.07.2026 (BGBl. I Nr. 224) | `gesetze-im-internet.de/krwg/xml.zip` | 03.12.2026 |
+| R-Q10 | HH-Plan 2027 Teil I (BV 062/2026), Vorbericht und Produktblätter | Beschlussvorlage | `raw/pdf/2027_Beschluss_HH-Plan_Teil-I.pdf`, dokument_id `HH2027_T1`, Seite = PDF-Seite | Repo |
+| R-Q11 | HH 2027, Anl. 3 Abwägung Kreisumlage | Beschlussvorlage | `raw/pdf/2027_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf` | Repo |
+| R-Q12 | MID LSA, Seite „Aufgabenträger des öffentlichen Personennahverkehrs“ | Webseite | `mid.sachsen-anhalt.de/infrastruktur/verkehr/nahverkehr/aufgabentraeger-des-oeffentlichen-personennahverkehrs` (nur über Suchindex gelesen, Direktabruf 404) | 03.12.2026 |
+| R-Q13 | LVerfG LSA, Beschluss v. 24.08.2021 – LVG 21/14 (zitiert § 71 SchulG LSA auszugsweise) | – | `verfassungsgericht.sachsen-anhalt.de/…/LVerfG-LSA_20210824_21-14_Beschluss.pdf` (nur über Suchindex gelesen) | 03.12.2026 |
+
+Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Ob das KVG LSA danach geändert wurde, ist **offen** (Prüfliste P-R01).
+Die Broschüre weist selbst darauf hin, dass nur der Text im GVBl. LSA rechtsverbindlich ist.
+
+### 0.3 Systematik: Wirkungskreise und Pflichtgrad (Grundlage für `aufgabenart`)
+
+**Fakt (Normtext, R-Q01 ✔):**
+- **§ 3 Abs. 2 KVG LSA** (S. 9): Landkreise sind, soweit die Gesetze nichts anderes bestimmen, Träger der öffentlichen Aufgaben,
+  „die von überörtlicher Bedeutung sind oder deren zweckmäßige Erfüllung die Verwaltungs- oder Finanzkraft der ihnen angehörenden
+  Gemeinden und Verbandsgemeinden übersteigt“; sie unterstützen die Gemeinden und sorgen für einen angemessenen Ausgleich der
+  gemeindlichen Lasten.
+- **§ 4 KVG LSA** (S. 9): Aufgaben im eigenen oder übertragenen Wirkungskreis; die Kommunen stellen „in den Grenzen ihrer
+  Leistungsfähigkeit die für ihre Einwohner erforderlichen sozialen, kulturellen und wirtschaftlichen öffentlichen Einrichtungen bereit“.
+- **§ 5 Abs. 1 KVG LSA** (S. 9–10): Eigener Wirkungskreis der Landkreise sind
+  - **Nr. 2:** „die von ihnen im Rahmen ihres Aufgabenbereichs **freiwillig übernommenen** Aufgaben“,
+  - **Nr. 3:** die Aufgaben, die ihnen aufgrund von Art. 87 Abs. 3 der Landesverfassung „durch Gesetz als **Pflichtaufgaben zur
+    Erfüllung in eigener Verantwortung** zugewiesen sind“.
+  - **Abs. 2:** Im eigenen Wirkungskreis sind die Kommunen nur an die Rechtsvorschriften gebunden (Rechtsaufsicht, § 143 Abs. 2).
+- **§ 6 KVG LSA** (S. 10): Übertragener Wirkungskreis sind Aufgaben, die „durch Gesetz als staatliche Aufgaben zur Erfüllung
+  nach Weisung übertragen sind; dabei sind die erforderlichen Mittel zur Verfügung zu stellen“. Landkreise erfüllen sie
+  „als untere Verwaltungsbehörde“ (Abs. 1 Satz 2). **Abs. 3:** Aufgaben aufgrund von Bundesgesetzen, die das Land im Auftrag des
+  Bundes ausführt oder zu deren Ausführung die Bundesregierung Einzelweisungen erteilen kann, gehören zum übertragenen
+  Wirkungskreis. **Abs. 4:** Die Kommune stellt Dienstkräfte und Einrichtungen; ihr fließen die damit verbundenen Einnahmen zu.
+  Aufsicht: Fachaufsicht (rechtmäßig **und zweckmäßig**, § 143 Abs. 3).
+- **Finanzierung (R-Q02 ✔):** § 3 FAG teilt die Finanzausgleichsmasse in Zuweisungen für den **übertragenen** Wirkungskreis
+  (Auftragskostenpauschale, § 4) und für den **eigenen** Wirkungskreis (besondere Ergänzungszuweisungen §§ 9–11, Schlüsselzuweisungen
+  § 12). Die §§ 9–11 nennen ausdrücklich SGB VIII, Schülerbeförderung und Kreisstraßen als Aufgaben, für die Zuweisungen „zur
+  Wahrnehmung der Aufgaben des eigenen Wirkungskreises“ gewährt werden (§ 6 FAG, S. 4). Über die Verwendung entscheidet der
+  Empfänger, soweit keine Zweckbindung bestimmt ist (§ 6 Satz 2 FAG).
+
+**Zuordnung zu den Kategorien in `aufgabenart` (Einstufungsregel, keine Norm):**
+
+| Kategorie (E-003) | Rechtsgrundlage der Kategorie | Prüffrage nach E-010 |
+|---|---|---|
+| `Pflicht_uebertragen` | § 6 KVG LSA, jeweiliges Fachgesetz weist „zur Erfüllung nach Weisung“ zu | Ob gebunden; Umfang meist durch Fachrecht und Weisung gebunden |
+| `Pflicht_eigen_gebunden` | § 5 Abs. 1 Nr. 3 KVG LSA + Fachgesetz mit Muss-Pflicht oder Rechtsanspruch | Ob **und** Umfang gesetzlich festgelegt |
+| `Pflicht_eigen_gestaltbar` | § 5 Abs. 1 Nr. 3 KVG LSA + Fachgesetz ohne bezifferten Standard | Ob gebunden, Umfang nicht |
+| `freiwillig` | § 5 Abs. 1 Nr. 2 KVG LSA, § 4 Satz 2 KVG LSA | weder Ob noch Umfang gebunden |
+
+**Lesehilfe Normwortlaut (Einstufungsregel):** „hat … zu“, „ist verpflichtet“, „haben Anspruch“ → Ob gebunden. „soll“ → im
+Regelfall gebunden, Abweichung nur in atypischen Fällen; der **Umfang** bleibt meist offen. „kann“ → Ermessen, Ob und Umfang
+gestaltbar. Rechtsanspruch mit Bedarfsprüfung im Einzelfall (z. B. § 27 SGB VIII) → Umfang durch den Einzelfallbedarf gebunden,
+nicht durch Haushaltsbeschluss. Unbestimmte Rechtsbegriffe („angemessen“, „ausreichend“, „erforderlich“) binden das Ob, setzen
+aber kein beziffertes Niveau; der Umfang gilt dann nach E-010 als gestaltbar.
+
+---
+
+## Teil B – Aufgaben des Landkreises
+
+Spalten: **WK** = Wirkungskreis (e = eigener, ü = übertragener), **Ob** / **Umfang** = Einstufung R (G = gebunden, S = Soll,
+gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 2027 (aus T5-Katalog, PR #8).
+
+### B.1 Kinder- und Jugendhilfe (SGB VIII) – Budget 07, Produktbereich 36
+
+**Trägerschaft und Wirkungskreis**
+- § 69 Abs. 1 SGB VIII ✔ (R-Q03): Die Träger der öffentlichen Jugendhilfe werden durch Landesrecht bestimmt. § 69 Abs. 3: Jeder
+  örtliche Träger errichtet ein Jugendamt.
+- Landesrecht: KJHG-LSA § 1 (örtliche Träger, Jugendamt) ○ – Wortlaut nicht geprüft.
+- Wirkungskreis: **eigener** – gestützt auf § 3 Nr. 2 Buchst. a, § 6 und § 9 FAG ✔ (R-Q02, S. 4–5): besondere
+  Ergänzungszuweisung „für die Wahrnehmung von Aufgaben nach dem Achten Buch Sozialgesetzbuch“ als Zuweisung für den eigenen
+  Wirkungskreis. Ausnahmen (übertragen) ergeben sich nur, wo Landesrecht dies anordnet (○, z. B. Elterngeld, UVG – siehe B.4).
+- § 85 Abs. 1 SGB VIII ✔: Der örtliche Träger ist sachlich zuständig, soweit nicht der überörtliche Träger zuständig ist.
+
+**Steuerungsnormen (für den ganzen Bereich)**
+- § 79 Abs. 1 SGB VIII ✔: Gesamtverantwortung einschließlich Planungsverantwortung.
+- § 79 Abs. 2 Satz 1 ✔: Die Träger „sollen gewährleisten“, dass die erforderlichen Einrichtungen, Dienste und Veranstaltungen
+  „rechtzeitig und ausreichend“ zur Verfügung stehen. **Satz 2:** „Von den für die Jugendhilfe bereitgestellten Mitteln haben sie
+  einen **angemessenen Anteil für die Jugendarbeit** zu verwenden.“ (Ob gebunden, Höhe nicht beziffert.)
+- § 79 Abs. 3 ✔: „ausreichende Ausstattung der Jugendämter … hierzu gehört auch eine dem Bedarf entsprechende Zahl von
+  Fachkräften. Zur Planung und Bereitstellung einer bedarfsgerechten Personalausstattung ist ein **Verfahren zur
+  Personalbemessung** zu nutzen.“ → relevant für T4 (Stellenplan Jugendamt).
+- § 79a ✔: Qualitätsentwicklung (Grundsätze und Maßstäbe) ist Pflicht.
+- § 80 Abs. 1 ✔: Jugendhilfeplanung (Bestand, Bedarf, Vorhaben) ist Pflicht.
+- § 74 Abs. 3 ✔: Über **Art und Höhe der Förderung freier Träger** entscheidet der Träger „im Rahmen der verfügbaren
+  Haushaltsmittel nach pflichtgemäßem Ermessen“. → Zuschüsse an freie Träger sind im Umfang gestaltbar, soweit sie nicht
+  Entgelte für Rechtsanspruchsleistungen sind.
+- § 90 Abs. 1 ✔: Kostenbeiträge für Jugendarbeit, Familienförderung und Kindertagesbetreuung „können“ festgesetzt werden
+  (Einnahmeseite gestaltbar); Abs. 3: für Kita sind sie zu staffeln.
+
+| Aufgabe | Norm (Status) | Wortlaut-Kern | WK | Ob | Umfang | Produkte HH 2027 |
+|---|---|---|---|---|---|---|
+| Jugendarbeit | § 11 Abs. 1 SGB VIII ✔; § 12 i. V. m. § 74 ✔; § 79 Abs. 2 Satz 2 ✔; KJHG-LSA § 31 (Landesförderung) ○ | „sind … die zur Förderung ihrer Entwicklung erforderlichen Angebote der Jugendarbeit zur Verfügung zu stellen“ | e | G | S/F (nur „angemessener Anteil“) | 36231, 36251 |
+| Jugendsozialarbeit | § 13 Abs. 1 ✔ | „sollen … sozialpädagogische Hilfen angeboten werden“; Abs. 2 „können“ | e | S | F | 36311 |
+| Schulsozialarbeit | § 13a ✔ | „Das Nähere über Inhalt und Umfang … wird durch Landesrecht geregelt“ | e | S | Landesrecht ○ | 36311 |
+| Erzieherischer Kinder- und Jugendschutz | § 14 Abs. 1 ✔ | „sollen … Angebote … gemacht werden“ | e | S | F | 36311 |
+| Allg. Förderung der Erziehung in der Familie | § 16 Abs. 1, 4 ✔; FamFöG LSA ○ | „sollen … angeboten werden“; Abs. 4: Näheres regelt Landesrecht | e | S | F | 36321 |
+| Partnerschafts-, Trennungs-, Scheidungsberatung | § 17 Abs. 1 ✔ | „haben … Anspruch auf Beratung“ | e | G | G (Einzelfall) | 36321 |
+| Beratung Personensorge/Umgang | § 18 ✔ | „haben Anspruch auf Beratung und Unterstützung“ | e | G | G (Einzelfall) | 36321 |
+| Kindertagesbetreuung | §§ 22, 24 ✔; KiFöG LSA ○ | § 24 Abs. 2, 3: Rechtsanspruch ab 1 Jahr bis Schuleintritt; Abs. 4: ab Schuljahr 2026/27 Anspruch Grundschulkinder (8 Std. werktags) | e | G | G (Anspruch); Finanzierungsanteile Landesrecht ○ | 36111 |
+| Hilfe zur Erziehung | § 27 Abs. 1, 2 ✔ | „hat … Anspruch auf Hilfe“; „Art und Umfang der Hilfe richten sich nach dem erzieherischen Bedarf im Einzelfall“ | e | G | G (Einzelfall); Entgelte §§ 78a ff. verhandelbar ○ | 36331 |
+| Eingliederungshilfe seelisch behinderte Kinder | § 35a Abs. 1 ✔ | „haben Anspruch auf Eingliederungshilfe“; Hilfe „nach dem Bedarf im Einzelfall“ (Abs. 2) | e | G | G (Einzelfall) | 36343 |
+| Hilfe für junge Volljährige | § 41 Abs. 1 ✔ | „erhalten geeignete und notwendige Hilfe“, i. d. R. bis 21 | e | G | G (Einzelfall) | 36341 |
+| Inobhutnahme | § 42 Abs. 1 ✔ | „berechtigt und verpflichtet“ | e | G | G | 36341, 36342 |
+| Vorläufige Inobhutnahme unbegleitete Minderjährige | § 42a Abs. 1 ✔; Landeserstattung ○ | „berechtigt und verpflichtet“ | e (WK laut T5: ü – ○) | G | G | 36332 |
+| Schutzauftrag, Verfahrenslotse, Beistandschaft, Adoption, Jugendgerichtshilfe, Vormundschaft | §§ 8a, 10b, 50–52, 55 SGB VIII ○ (nicht einzeln geprüft); § 2 Abs. 3 ✔ listet sie als „andere Aufgaben“ | – | e | G | G | 36342, 36351–36354, 36363 |
+
+### B.2 Schulträgerschaft und Schülerbeförderung – Budget Schule, Produktbereiche 21–24, 42
+
+- **Schulträgerschaft (Sachkostenträger):** SchulG LSA ○ (Abschnitt Schulträgerschaft; Paragraphen nicht geprüft). Nach T5
+  und E-012 „Pflicht im Ob, Umfang gestaltbar“. Schulentwicklungsplanung: SEPl-VO ○.
+- **Schülerbeförderung:**
+  - § 71 Abs. 1 SchulG LSA ◐ (R-Q13): Landkreise und kreisfreie Städte sind Träger der Schülerbeförderung.
+  - § 71 Abs. 2 SchulG LSA ◐ (nur sinngemäß aus kommunaler Satzung): Pflicht, Schüler unter zumutbaren Bedingungen zu befördern
+    oder notwendige Kosten zu erstatten.
+  - § 71 Abs. 6 SchulG LSA (Mindestentfernungen per Satzung) ○ – von T5 als Gestaltungshebel genannt, Wortlaut nicht geprüft.
+  - Wirkungskreis **eigener**: § 10 FAG ✔ (R-Q02, S. 5) – besondere Ergänzungszuweisung „für die Wahrnehmung der Aufgabe der
+    Schülerbeförderung“ (eigener WK nach § 3 Nr. 2 FAG).
+  - Schnittstelle Sozialleistung: § 28 Abs. 4 SGB II ✔ (Schülerbeförderung als Bedarf für Bildung und Teilhabe, „soweit sie
+    nicht von Dritten übernommen werden“).
+- **Gastschulbeiträge:** VO über pauschalierte Gastschulbeiträge ○.
+- **Schulsport/Sporthallen (42411–42416):** SchulG LSA ○; Mischnutzung Vereinssport freiwillig (Angabe Verwaltung, Produktblätter).
+
+| Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkte |
+|---|---|---|---|---|---|
+| Schulträgerschaft allgemeinbildende Schulen, Förderschulen, BbS | SchulG LSA ○ | e | G | F (kein beziffertes Minimum, E-012) | 21611–21914, 22111–22118, 23111 |
+| Schülerbeförderung | § 71 SchulG LSA ◐/○; § 10 FAG ✔ | e | G | gestaltbar per Satzung (○) | 24111 |
+| Zentrale schulbezogene Leistungen, Gastschulbeiträge | SchulG LSA, GastschulbeitragsVO ○ | e | G | teils G (Gastschulbeiträge), sonst F | 24321 |
+| Medienzentrum | keine Norm gefunden ○ | e | ○ | ○ | 24322 |
+| Schülerwohnheime | SchulG LSA, Erlasslage ○ | e | ○ | ○ | 36711, 36712 |
+
+### B.3 Öffentlicher Personennahverkehr
+
+- § 8 Abs. 3 PBefG ✔ (R-Q08): Für die Sicherstellung einer ausreichenden Bedienung „sind die von den Ländern benannten Behörden
+  (**Aufgabenträger**) zuständig. Der Aufgabenträger definiert dazu die **Anforderungen an Umfang und Qualität des
+  Verkehrsangebotes** … in der Regel in einem **Nahverkehrsplan**.“ → Der Umfang wird vom Aufgabenträger selbst festgelegt.
+- § 8 Abs. 4 PBefG ✔: Verkehrsleistungen sind grundsätzlich eigenwirtschaftlich zu erbringen; sonst gilt § 8a i. V. m.
+  VO (EG) 1370/2007 (öffentliche Dienstleistungsaufträge, Direktvergabe).
+- ÖPNVG LSA ◐ (R-Q12): Landkreise und kreisfreie Städte sind Aufgabenträger für den Straßenpersonennahverkehr; der SPNV liegt beim
+  Land (NASA GmbH). § 4 ÖPNVG LSA („Aufgabenträger im Straßenpersonennahverkehr“) und die Einordnung als **Pflichtaufgabe im
+  eigenen Wirkungskreis** sind **nicht** am Wortlaut geprüft ○. Landeszuweisungen nach ÖPNVG LSA ○.
+
+| Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkt |
+|---|---|---|---|---|---|
+| ÖPNV-Aufgabenträgerschaft (Straße) | § 8 Abs. 3 PBefG ✔; § 4 ÖPNVG LSA ◐/○ | e (○) | G | F (Nahverkehrsplan) | 54711 |
+
+### B.4 Soziales
+
+**Sozialhilfe (SGB XII)**
+- § 3 Abs. 2 SGB XII ✔ (R-Q05): Örtliche Träger sind „die kreisfreien Städte und die Kreise, soweit nicht nach Landesrecht
+  etwas anderes bestimmt wird“. § 97 Abs. 1 ✔: sachlich zuständig ist der örtliche Träger, soweit nicht der überörtliche.
+  § 97 Abs. 3 ✔: Ohne landesrechtliche Bestimmung ist der **überörtliche** Träger zuständig u. a. für Hilfe zur Pflege (§§ 61–66),
+  Hilfe in besonderen sozialen Schwierigkeiten (§§ 67–69) und Blindenhilfe (§ 72). Die LSA-Regelung (AG SGB XII LSA,
+  ggf. Heranziehung der Landkreise) ist ○ – davon hängt ab, ob diese Leistungen beim Landkreis eigener oder übertragener WK sind.
+- § 46a Abs. 1 SGB XII ✔: Der Bund erstattet den Ländern **100 %** der Nettoausgaben für Geldleistungen der Grundsicherung im
+  Alter und bei Erwerbsminderung (4. Kapitel). Nach § 6 Abs. 3 KVG LSA ✔ gehören Aufgaben aus Bundesgesetzen, die das Land im
+  Auftrag des Bundes ausführt, zum übertragenen Wirkungskreis (Einstufung R: stützt T5 „übertragen“ für 31161).
+- § 5 Abs. 3 SGB XII ✔: Die Träger „sollen die Verbände der freien Wohlfahrtspflege in ihrer Tätigkeit … **angemessen
+  unterstützen**“ (Ob: Soll, Umfang offen). § 11 Abs. 4 ✔: Kosten einer gebotenen Schuldner-/Fachberatung „sollen übernommen
+  werden“, wenn eine Lebenslage, die Hilfe zum Lebensunterhalt erfordert, dadurch vermieden oder überwunden werden kann.
+
+**Grundsicherung für Arbeitsuchende (SGB II)**
+- § 6 Abs. 1 Satz 1 Nr. 2 SGB II ✔ (R-Q04): Kreise sind **kommunale Träger** für § 16a, für das Grundsicherungsgeld für Unterkunft
+  und Heizung (§ 19 i. V. m. § 22), § 24 Abs. 3 Nr. 1 und 2 und § 28 (Bildung und Teilhabe). Hinweis: Das SGB II spricht in der
+  Fassung R-Q04 von „Grundsicherungsgeld“ (nicht mehr „Bürgergeld“).
+- §§ 6a, 6b SGB II ✔: zugelassene kommunale Träger („Optionskommune“) übernehmen auch die Aufgaben der Bundesagentur; der
+  **Bund trägt** diese Aufwendungen einschließlich Verwaltungskosten (§ 6b Abs. 2). Der Saalekreis führt die Produkte
+  31241/31251 als „…/Optionsgemeinden“ und den Eigenbetrieb für Arbeit – Jobcenter Saalekreis (`HH2027_T1`, S. 118 und S. 4) ◐.
+- § 22 Abs. 1 SGB II ✔: Unterkunft und Heizung „in Höhe der tatsächlichen Aufwendungen …, soweit diese **angemessen** sind“;
+  Karenzzeit ein Jahr. Die Angemessenheitsgrenze bestimmt der kommunale Träger (Abs. 1a, Abs. 10 Gesamtangemessenheitsgrenze zulässig).
+- § 46 Abs. 5–7 SGB II ✔: Bundesbeteiligung an den KdU (übrige Länder 27,6 % + 35,2 Prozentpunkte ab 2022 + landesspezifischer
+  BuT-Wert nach Abs. 8); höchstens 74 % bundesweit (Abs. 5).
+- § 16a SGB II ✔: kommunale Eingliederungsleistungen (Kinderbetreuung, Schuldner-, psychosoziale, Suchtberatung) „**können**
+  erbracht werden“ → Ermessen.
+- § 28 SGB II ✔: Bildung und Teilhabe – Bedarfe „werden … berücksichtigt“ (Anspruch).
+
+**Eingliederungshilfe (SGB IX Teil 2)**
+- § 94 Abs. 1 SGB IX ✔ (R-Q06): „Die Länder bestimmen die für die Durchführung dieses Teils zuständigen Träger der
+  Eingliederungshilfe.“ LSA-Regelung (AG SGB IX LSA, Heranziehung der Landkreise) ○ → WK-Einordnung von 31411 offen.
+
+**Asylbewerberleistungen (AsylbLG)**
+- § 10 AsylbLG ✔ (R-Q07): Die Landesregierungen bestimmen zuständige Behörden und Kostenträger. LSA-Regelung (AufnG LSA) ○.
+- § 5 Abs. 1 Satz 2 AsylbLG ✔: „Im Übrigen **sollen soweit wie möglich** Arbeitsgelegenheiten bei staatlichen, bei kommunalen und
+  bei gemeinnützigen Trägern zur Verfügung gestellt werden, wenn das Arbeitsergebnis der Allgemeinheit dient.“
+
+**Weitere Leistungsgesetze** (Zuständigkeit des Landkreises nach Landesrecht, jeweils ○): UVG (34111), WoGG (34611), BKGG § 6b
+(34511), BEEG (36371), BAföG/AFBG (24211), StrRehaG (34411), BtOG (34311). Die Bundesgesetze selbst sind amtlich verfügbar; die
+LSA-Zuständigkeitsregelungen und die WK-Zuordnung wurden nicht geprüft.
+
+| Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkte |
+|---|---|---|---|---|---|
+| Hilfe zum Lebensunterhalt, Hilfen zur Gesundheit, andere Lebenslagen | SGB XII 3., 5., 8., 9. Kap. ✔ (Bundesrecht); § 3 Abs. 2 ✔ | e (○ AG SGB XII) | G | G | 31111, 31141, 31151 |
+| Hilfe zur Pflege | SGB XII 7. Kap.; § 97 Abs. 3 Nr. 2 ✔ (überörtlich, wenn Landesrecht nichts bestimmt) | ○ | G | G | 31121 |
+| Grundsicherung Alter/Erwerbsminderung | SGB XII 4. Kap.; § 46a ✔; § 6 Abs. 3 KVG LSA ✔ | ü | G | G | 31161 |
+| Kosten der Unterkunft und Heizung | § 6 Abs. 1 Nr. 2, § 22 SGB II ✔ | e (○) | G | G, Angemessenheitsgrenze vom Träger gesetzt | 31211 |
+| Kommunale Eingliederungsleistungen | § 16a SGB II ✔ | e | E | E | 31221 |
+| Einmalige Leistungen, Bildung und Teilhabe | § 24 Abs. 3, § 28 SGB II ✔ | e | G | G | 31231, 31261 |
+| SGB-II-Leistungen der Optionskommune (Bundesmittel) | §§ 6a, 6b SGB II ✔ | ○ | G | G (Bund trägt) | 31241, 31251 |
+| Eingliederungshilfe | § 94 SGB IX ✔ + AG SGB IX LSA ○ | ○ | G | G | 31411 |
+| AsylbLG-Grundleistungen | AsylbLG §§ 2–4, 6 (Bundesrecht) ○ einzeln; § 10 ✔ | ü (laut T5, ○) | G | G | 31311–31351 |
+| Arbeitsgelegenheiten AsylbLG | § 5 Abs. 1 AsylbLG ✔ | ü (○) | S | F („soweit wie möglich“) | 31341 |
+| Förderung Wohlfahrtspflege | § 5 Abs. 3 SGB XII ✔ | e | S | F | 33111 |
+| Schuldner-/Insolvenzberatung | § 11 Abs. 4 SGB XII ✔; § 16a SGB II ✔; InsO-AusführungsG LSA ○ | e | S/E | F | 35171 |
+
+### B.5 Ordnung, Sicherheit, Gesundheit, Umwelt, Bauen (überwiegend übertragener Wirkungskreis)
+
+Für diese Aufgaben gilt nach T5 überwiegend `Pflicht_uebertragen` (untere Verwaltungsbehörde, § 6 Abs. 1 Satz 2 KVG LSA ✔).
+Die Landesgesetze, die die jeweilige Aufgabe dem Landkreis „zur Erfüllung nach Weisung“ zuweisen (SOG LSA, BrSchG, RettDG LSA,
+KatSG LSA, GDG LSA, PsychKG LSA, BauO LSA, DenkmSchG LSA, NatSchG LSA, WG LSA, LWaldG LSA, AbfG LSA, LJagdG LSA,
+AllgZustVO-Kom), sind **nicht** am Wortlaut geprüft ○. Bundesrechtlich geprüft:
+
+| Aufgabe | Norm (Status) | Wortlaut-Kern | WK | Ob | Umfang | Produkte |
+|---|---|---|---|---|---|---|
+| Abfallentsorgung (öffentlich-rechtlicher Entsorgungsträger) | § 17 Abs. 1, § 20 Abs. 1 KrWG ✔; AbfG LSA ○ | Überlassungspflicht an den „nach Landesrecht zur Entsorgung verpflichteten“ Träger; dieser „hat … zu verwerten oder … zu beseitigen“ | e (○) | G | G (gebührenfinanziert) | 53710, 53711 |
+| Brandschutz (Kreisaufgaben) | BrSchG LSA ○ | – | e (○) | G | F | 12621 |
+| Vorbeugender Brandschutz | BrSchG LSA ○ | – | ü (○) | G | G | 12622 |
+| Rettungsdienst | RettDG LSA ○ | – | e (○) | G | G (Bedarfsplan, Entgelte) | 12711 |
+| Katastrophenschutz | KatSG LSA ○ | – | ü (○) | G | G; Zuschüsse an Hilfsorganisationen freiwillig (Anl. 1) | 12811 |
+| Gesundheitsamt | GDG LSA, IfSG, PsychKG LSA ○ | – | ü (○) | G | G | 41411–41442 |
+
+### B.6 Kreisstraßen
+- § 11 FAG ✔ (R-Q02, S. 5): besondere Ergänzungszuweisung „für die Wahrnehmung der Aufgabe der Unterhaltung der Kreisstraßen“
+  (eigener WK); § 16a FAG ✔ (Inhaltsübersicht): Zuweisungen für Investitionen an Kreisstraßen.
+- Straßenbaulast: StrG LSA ○.
+- Einstufung R: Ob (Baulast, Verkehrssicherung) gebunden; Ausbau- und Sanierungsumfang gestaltbar (Produkt 54211).
+
+### B.7 Freiwillige Aufgaben (Kultur, Bildung, Sport, Wirtschaft, Tourismus)
+- Grundlage: § 5 Abs. 1 Nr. 2 KVG LSA ✔ (freiwillig übernommene Aufgaben) und § 4 Satz 2 KVG LSA ✔ („in den Grenzen ihrer
+  Leistungsfähigkeit“).
+- Fachgesetze regeln hier nur Anerkennung und Landesförderung, keine Pflicht des Kreises: Musikschulgesetz LSA ○,
+  Erwachsenenbildungsgesetz LSA ○ (Angaben T5, nicht geprüft).
+- Haushaltsrechtliche Bindung: Bei unausgeglichenem Haushalt verlangt das Konsolidierungskonzept Maßnahmen zum Ausgleich
+  (§ 100 Abs. 3 KVG LSA ✔). Eine ausdrückliche Norm, die freiwillige Leistungen bei Defizit beschränkt, enthält das KVG LSA in der
+  Lesefassung R-Q01 **nicht**; Erlasse der Kommunalaufsicht dazu ○.
+
+### B.8 Personal und Stellenplan
+- § 75 Abs. 1 KVG LSA ✔ (S. 45): Die Kommunen sind verpflichtet, „die zur Erfüllung ihrer Aufgaben **erforderlichen** geeigneten
+  Beschäftigten einzustellen“. Hoheitliche Aufgaben in der Regel durch Beamte.
+- § 76 Abs. 1 KVG LSA ✔ (S. 45): Der Stellenplan bestimmt die Stellen der Beamten und der „nicht nur vorübergehend beschäftigten
+  Arbeitnehmer, die für die Erfüllung der Aufgaben im Haushaltsjahr erforderlich sind“. Abs. 2: gesetzliche und tarifrechtliche
+  Vorschriften sind anzuwenden.
+- § 101 Abs. 1 Satz 2 KVG LSA ✔ (S. 61): Der Haushaltsplan enthält den Stellenplan.
+- § 103 Abs. 2 Nr. 4 KVG LSA ✔ (S. 62): Nachtragspflicht, wenn Beschäftigte eingestellt/befördert/höhergruppiert werden sollen und
+  der Stellenplan die Stellen nicht enthält (Ausnahmen Abs. 3 Nr. 3, 4).
+- § 104 Abs. 3 KVG LSA ✔ (S. 63): In der vorläufigen Haushaltsführung gilt der Stellenplan des Vorjahres weiter.
+- § 5 KomHVO ◐ (`HH2027_T1`, S. 38: Stellenplan 2027 „unter Beachtung der Grundsätze des §5 KomHVO LSA und §76 KVG“;
+  befristete Stellen „gem. § 5 I S.4 KomHVO nachrichtlich“). Wortlaut KomHVO ○.
+- § 78 KVG LSA ✔ (S. 46): Gleichstellungsbeauftragte ist zu bestellen; ab 25 000 Einwohnern hauptamtlich.
+- § 138 Abs. 1 KVG LSA ✔ (S. 78): Landkreise „müssen ein Rechnungsprüfungsamt als besonderes Amt einrichten,
+  sofern sie sich nicht eines anderen kommunalen Rechnungsprüfungsamtes bedienen“.
+- § 79 Abs. 3 SGB VIII ✔: Personalbemessungsverfahren für das Jugendamt ist zu nutzen (siehe B.1).
+- Einstufung R: Der Stellenplan setzt das Ob der Aufgaben voraus; der Personalumfang ist gesetzlich nur über „erforderlich“
+  gebunden und damit nach E-010 überwiegend gestaltbar. Ausnahmen mit festen Vorgaben: § 75 Abs. 2, § 78, § 138 KVG LSA.
+
+---
+
+## Teil A – Haushaltsrecht der Kommunen in Sachsen-Anhalt
+
+Alle Normen in Teil A: KVG LSA, R-Q01, ✔, Seitenzahl = Broschüre; FAG, R-Q02, ✔.
+
+### A.1 Haushaltsgrundsätze
+- **§ 98 Abs. 1–2** (S. 59): stetige Aufgabenerfüllung sichern; sparsam und wirtschaftlich; spekulative Finanzgeschäfte verboten.
+- **§ 98 Abs. 3** (S. 59): Haushalt in **jedem Jahr in Planung und Rechnung auszugleichen**:
+  1. Ergebnishaushalt: Erträge ≥ Aufwendungen; gilt als erfüllt, wenn ein Fehlbetrag durch Rücklagen aus Überschüssen gedeckt
+     werden kann;
+  2. Finanzhaushalt: Saldo laufende Verwaltungstätigkeit deckt mindestens die planmäßige Tilgung von Investitionskrediten; gilt
+     als erfüllt, wenn ein Fehlbetrag durch Liquiditätsreserven gedeckt werden kann. Laut Fußnote der Lesefassung tritt § 98
+     Abs. 3 Satz 2 Nr. 2 am **1. Januar 2026** in Kraft – für HH 2027 also anzuwenden.
+- **§ 98 Abs. 4–5** (S. 59): Zahlungsfähigkeit sichern; keine Überschuldung (Eigenkapital aufgebraucht oder „Nicht durch
+  Eigenkapital gedeckter Fehlbetrag“).
+- **§ 99 Abs. 2** (S. 59): Finanzmittel vorrangig aus Entgelten, „soweit dies vertretbar und geboten ist“, im Übrigen aus Steuern.
+- **§ 99 Abs. 5**: Kredite nur, wenn andere Finanzierung nicht möglich oder wirtschaftlich unzweckmäßig.
+
+### A.2 Kreisumlage und Finanzausgleich
+- **§ 99 Abs. 3 KVG LSA** (S. 59–60): Der Landkreis erhebt, „soweit seine sonstigen Erträge und Einzahlungen nicht ausreichen“,
+  eine Kreisumlage, „um seinen erforderlichen Bedarf zu decken“. Umlagesätze sind in der Haushaltssatzung **für jedes Jahr**
+  festzusetzen. Eine **genehmigungspflichtige Erhöhung** ist nur zulässig, wenn die anderen Möglichkeiten zum Haushaltsausgleich
+  „in angemessenem Umfang … ausgeschöpft sind“; die Aufsicht kann die Genehmigung mit Auflagen verbinden.
+- **§ 100 Abs. 1 Satz 4 und 6 KVG LSA** (S. 60): Umlagen dürfen nicht für zwei Jahre festgesetzt werden; eine fehlerhaft
+  festgesetzte Umlage kann auch nach Ablauf des Jahres neu festgesetzt werden, höchstens bis zum ursprünglichen Satz.
+- **§ 19 FAG** (S. 11): Umlagesätze in Vomhundertsätzen der Umlagegrundlagen (Schlüsselzuweisungen der Gemeinden nach § 12 des
+  Vorjahres und Steuerkraftzahlen nach § 14); bei unterschiedlichen Sätzen höchstens ein Drittel Abstand; Fälligkeit zum 20.
+  jedes Monats.
+- **§ 20 FAG** (S. 11): Erhöhung innerhalb des Jahres bis 31. Mai beschließen; Absicht drei Wochen vorher den Gemeinden
+  anzeigen (gilt auch für erstmalige Festsetzung gegenüber dem Vorjahr höherer Sätze); Erhöhung ist der Rechtsaufsicht zur
+  Genehmigung vorzulegen (Genehmigungsfiktion nach einem Monat).
+- **§ 21 FAG** (S. 11): Solange keine Sätze festgesetzt sind, gelten die zuletzt bekannt gemachten weiter (vorläufige Erhebung).
+- **Anhörung/Abwägung:** Der Saalekreis begründet die Umlagefestsetzung mit einer Prüfung nach § 99 Abs. 3 KVG LSA
+  (R-Q11, Anl. 3). Die Rechtsprechung des LVerfG LSA zur Kreisumlage (u. a. Urteile vom 21.01.2025, Aktenzeichen laut Dateiname 23-05 und
+  23-06, auf mf.sachsen-anhalt.de veröffentlicht) ist **nicht ausgewertet** ○.
+- **FAG-Leistungen an Landkreise** (§ 3 FAG): Auftragskostenpauschale (§ 4), besondere Ergänzungszuweisungen SGB VIII (§ 9),
+  Schülerbeförderung (§ 10), Kreisstraßen (§ 11), Schlüsselzuweisungen (§ 12, Bemessung über Umlagekraftmesszahl § 15),
+  Investitionspauschale (§ 16), Kreisstraßeninvestitionen (§ 16a), Ausgleichsstock (§ 17).
+- **Stand 2027 (Fakt):** Die Beträge in §§ 2, 4, 9–11 FAG gelten nur für **2024–2026**; für Folgejahre ist die Ausstattung nach
+  § 2 Abs. 3 FAG „rechtzeitig zu ermitteln und anzupassen“. Laut Vorbericht HH 2027 liegt eine FAG-Änderung für 2027 noch nicht
+  vor; geplant sei ein Übergangs-FAG 2027/2028; die Planung 2027 beruht auf vorläufigen Zahlen des Statistischen Landesamts vom
+  28.09.2026 (`HH2027_T1`, S. 27). Ob das Übergangs-FAG inzwischen beschlossen ist: ○ (P-R04).
+
+### A.3 Haushaltssatzung und Haushaltsplan
+- **§ 100 Abs. 1** (S. 60): jährliche Haushaltssatzung, tritt mit Beginn des Haushaltsjahres in Kraft; Doppelhaushalt zulässig
+  (außer Umlagesätze).
+- **§ 100 Abs. 2** (S. 60–61): Pflichtinhalte – Ergebnisplan (Gesamtbeträge Erträge/Aufwendungen), Finanzplan (Salden laufend,
+  Investition, Finanzierung), Kreditermächtigung, Verpflichtungsermächtigungen, Höchstbetrag Liquiditätskredite, Steuersätze,
+  **Umlagehebesätze**; weitere Vorschriften zu Stellenplan und Haushaltskonsolidierungskonzept möglich.
+- **§ 101** (S. 61): Haushaltsplan ist Teil der Satzung; enthält alle Erträge, Aufwendungen, VE und den Stellenplan; Gliederung
+  in Ergebnis-, Finanz- und Teilpläne; **begründet keine Ansprüche Dritter** (Abs. 3).
+- **§ 102** (S. 62): Beschluss nach öffentlicher Beratung, Vorlage bei der Kommunalaufsicht, öffentliche Bekanntmachung; bei
+  genehmigungspflichtigen Teilen erst nach Genehmigung. **§ 102 Abs. 3:** Ab HH 2025 stellt die Aufsicht die Genehmigung von VE
+  (§ 107 Abs. 4), Krediten (§ 108 Abs. 2) und Liquiditätskrediten (§ 110 Abs. 3) zurück, bis der **prüffähige Jahresabschluss
+  des Vorvorjahres** dem Rechnungsprüfungsamt übergeben ist; ohne genehmigungspflichtige Teile gilt dasselbe für die Bekanntmachung.
+  (Für HH 2027 also: Jahresabschluss 2025.)
+- **§ 106** (S. 63): fünfjährige mittelfristige Ergebnis- und Finanzplanung, erstes Planungsjahr = laufendes Jahr, jährlich
+  fortzuschreiben.
+- KomHVO (Gliederung, Teilpläne, Stellenplan § 5, Deckungsfähigkeit, Übertragbarkeit § 19): ○. Der HH 2027 beruft sich auf § 19
+  Abs. 1 und 2 KomHVO für die Übertragung von Ermächtigungen (`HH2027_T1`, S. 13) ◐.
+
+### A.4 Haushaltskonsolidierung
+- **§ 100 Abs. 3** (S. 61): Wird der Ausgleich nach § 98 Abs. 3 nicht erreicht, ist ein **Haushaltskonsolidierungskonzept**
+  aufzustellen; Ausgleich zum nächstmöglichen Zeitpunkt, **spätestens im fünften Jahr nach dem mittelfristigen
+  Planungszeitraum**; Zeitraum und Maßnahmen sind darzustellen.
+- **§ 100 Abs. 4–5**: Konzept auch bei Überschuldung und wenn die Zahlungsfähigkeit im Finanzplanungszeitraum nur mit
+  Überschreiten der Genehmigungsgrenze nach § 110 Abs. 3 gesichert ist.
+- **§ 100 Abs. 6**: Maßnahmen sind grundsätzlich **verbindlich**; Abweichungen nur, wenn das Ziel anders erreicht wird oder sich
+  Planungsgrundlagen ändern. Beschluss spätestens mit der Haushaltssatzung, Vorlage bei der Aufsicht.
+
+### A.5 Vorläufige Haushaltsführung
+- **§ 104 Abs. 1** (S. 63): Ohne erlassene Satzung nur Aufwendungen/Auszahlungen, zu denen eine **rechtliche Verpflichtung**
+  besteht oder die für die Weiterführung notwendiger Aufgaben **unaufschiebbar** sind; begonnene Investitionen fortsetzen;
+  Abgaben nach Vorjahressätzen; Umschuldung.
+- **§ 104 Abs. 2**: Investitionskredite mit Genehmigung bis zur Hälfte des Durchschnitts der Kreditermächtigungen der beiden
+  Vorjahre. **Abs. 3:** Stellenplan des Vorjahres gilt weiter.
+- Kreisumlage in dieser Zeit: § 21 FAG (siehe A.2).
+
+### A.6 Nachtragshaushalt, über- und außerplanmäßige Aufwendungen
+- **§ 103 Abs. 1** (S. 62): Nachtragssatzung bis Ablauf des Haushaltsjahres beschließen; Verfahren bis 31.12. abgeschlossen.
+- **§ 103 Abs. 2**: **Pflicht** zum Nachtrag bei (1) erheblichem Fehlbetrag trotz Sparmöglichkeiten, (2) erheblichen nicht
+  veranschlagten oder zusätzlichen Aufwendungen/Auszahlungen, (3) nicht veranschlagten Investitionen, (4) Personalmaßnahmen ohne
+  Stelle im Stellenplan. Ausnahmen Abs. 3 (geringfügige Investitionen, unabweisbare Aufwendungen, Umschuldung,
+  Tarif-/Besoldungsänderungen, unerhebliche Stellenmehrungen A 4–A 10). Die Erheblichkeitsgrenzen legt der Saalekreis in der
+  Haushaltssatzung fest (`HH2027_T1`, S. 10, §§ 103 Abs. 2 Nr. 1, 2 und Abs. 3 Nr. 1) ◐.
+- **§ 105** (S. 63): Über- und außerplanmäßige Aufwendungen nur, wenn **unabweisbar** und Deckung gewährleistet; erhebliche bedürfen
+  der Zustimmung der Vertretung (Delegation an Ausschuss per Hauptsatzung möglich).
+
+### A.7 Verpflichtungsermächtigungen und Kredite
+- **§ 107** (S. 64): VE nur für Investitionen und nur mit Ermächtigung im Haushaltsplan; zulasten der **drei Folgejahre**,
+  erforderlichenfalls bis Maßnahmenende; nur, wenn der Ausgleich künftiger Haushalte nicht gefährdet wird. Genehmigungspflichtig,
+  soweit in den Auszahlungsjahren Kreditaufnahmen vorgesehen sind (Abs. 4). Gilt fort bis zur nächsten Haushaltssatzung.
+- **§ 108** (S. 64–65): Kredite nur für Investitionen, Investitionsfördermaßnahmen und Umschuldung, im Einklang mit der dauernden
+  Leistungsfähigkeit. **Gesamtgenehmigung** der Kreditermächtigung (Abs. 2), in der Regel zu versagen bei fehlender dauernder
+  Leistungsfähigkeit. Ermächtigung gilt bis zur Haushaltssatzung des übernächsten Jahres (Abs. 3). Kreditähnliche
+  Rechtsgeschäfte genehmigungspflichtig (Abs. 6).
+- **§ 109** (S. 65): Bürgschaften und Gewährverträge nur zur Aufgabenerfüllung, genehmigungspflichtig.
+- **§ 110** (S. 65): Liquiditätsplanung; **Liquiditätskredite** bis zum Höchstbetrag der Satzung; genehmigungspflichtig, wenn er
+  **ein Fünftel** der Einzahlungen aus laufender Verwaltungstätigkeit übersteigt (Abs. 3).
+- **§ 111** (S. 65): Rücklagen aus Überschüssen der Ergebnisrechnung; Rückstellungen in erforderlicher Höhe.
+
+### A.8 Jahresabschluss und Prüfung
+- **§ 118** (S. 68): jährlicher Jahresabschluss nach GoB. **§ 120 Abs. 1** (S. 69): Aufstellung binnen **vier Monaten**
+  (Gesamtabschluss 18 Monate); Beschluss der Vertretung bis **31.12. des Folgejahres**; zugleich Entlastung.
+- **§§ 136–138** (S. 77–78): örtliche Prüfung durch das Rechnungsprüfungsamt; das RPA des Landkreises ist zugleich
+  Gemeindeprüfungsamt für die überörtliche Prüfung der kreisangehörigen Gemeinden bis 20 000 Einwohner (§ 137 Abs. 1).
+
+### A.9 Kommunalaufsicht
+- **§ 143** (S. 80): Kommunalaufsicht = Rechtsaufsicht im eigenen WK (Abs. 2); Fachaufsicht im übertragenen WK erstreckt sich auf
+  Recht- **und Zweckmäßigkeit** (Abs. 3).
+- **§ 144** (S. 81): Kommunalaufsicht über den **Landkreis** ist das **Landesverwaltungsamt** (Abs. 3); der Landkreis ist selbst
+  Kommunalaufsichtsbehörde der kreisangehörigen Gemeinden (Abs. 1).
+- **§§ 145–149** (S. 81–82): Unterrichtung, Beanstandung, Anordnung, Ersatzvornahme, Beauftragter.
+- **§ 150 Abs. 1** (S. 82): Genehmigungsbedürftige Maßnahmen werden erst mit Genehmigung wirksam; **Genehmigungsfiktion bei
+  Haushaltssatzungen nach einem Monat** (sonst zwei Monate), außer bei Zurückstellung nach § 102 Abs. 3.
+- **§ 155** (S. 83): Fachaufsicht nach Fachgesetzen; Aufsichtsmaßnahmen nach §§ 146–149 grundsätzlich durch die
+  Kommunalaufsicht; Selbsteintritt der Fachaufsicht bei nicht befolgter Weisung (Abs. 4).
+
+---
+
+## 3. Abgleich mit T5 (Katalog `analysen/aufgabenart/katalog_produkte.csv`, PR #8)
+
+Nur Befunde; T5 wird von R nicht geändert. Gemeldet an den Koordinator (siehe `docs/threads/R_STATUS.md`).
+
+**Gestützt durch geprüfte Normen (✔):** Jugendarbeit 36231/36251 (§ 11, § 79 Abs. 2 Satz 2), Familienförderung 36321 (§ 16
+Soll, §§ 17, 18 Anspruch), Kita 36111 (§ 24 Anspruch), HzE 36331 (§ 27 Abs. 2 Satz 2 Einzelfallbedarf), §§ 35a, 41, 42 SGB VIII,
+ÖPNV 54711 (Umfang über Nahverkehrsplan, § 8 Abs. 3 PBefG), KdU 31211 (§ 22 Abs. 1 SGB II „angemessen“), kommunale
+Eingliederungsleistungen 31221 (§ 16a SGB II „können“), Grundsicherung 31161 übertragen (§ 46a SGB XII, § 6 Abs. 3 KVG LSA),
+Wohlfahrtspflege 33111 (§ 5 Abs. 3 SGB XII Soll), Kreisumlage 61111 (§ 99 Abs. 3 KVG LSA, § 19 FAG), Kommunalaufsicht 11151
+(§ 144 Abs. 1 KVG LSA), Gleichstellung (§ 78 KVG LSA), Rechnungsprüfung 11122 (§ 138 KVG LSA), Schülerbeförderung und
+Kreisstraßen als eigener WK (§§ 10, 11 FAG).
+
+**Abweichungen und Lücken:**
+
+| Nr. | Produkt | T5 | Befund R (Fakt ✔ / Einstufung) |
+|---|---|---|---|
+| A-1 | 31341 Arbeitsgelegenheiten § 5 AsylbLG | `freiwillig` (Rechtsgrundlage nennt selbst „Soll-Vorschrift“) | § 5 Abs. 1 Satz 2 AsylbLG ✔: „sollen soweit wie möglich … zur Verfügung gestellt werden“. Einstufung R: Ob im Regelfall gebunden, Umfang offen → eher `Pflicht_…_gestaltbar` als `freiwillig`. Wer in LSA zuständig ist (§ 10 AsylbLG) ○. |
+| A-2 | 36311 Jugendsozialarbeit/Schulsozialarbeit | §§ 13, 14 SGB VIII | § 13a SGB VIII ✔ (Schulsozialarbeit, Umfang per Landesrecht) fehlt als Rechtsgrundlage. Einstufung unverändert. |
+| A-3 | 11122 Rechnungsprüfung | „§ 136 lt. Verwaltung“ | § 136 KVG LSA ✔ regelt nur die örtliche Prüfung allgemein; die Pflicht des Landkreises zum RPA steht in **§ 138 Abs. 1** ✔, die Gemeindeprüfung in § 137 Abs. 1 ✔. Fundstelle korrigieren; auch das Produktblatt nennt § 136 (`HH2027_T1`, S. 293). |
+| A-4 | 31121 Hilfe zur Pflege | `Pflicht_uebertragen` (AG SGB XII LSA) | § 97 Abs. 3 Nr. 2 SGB XII ✔: ohne Landesrecht überörtlicher Träger. Ob der Landkreis die Aufgabe eigen oder übertragen (Heranziehung) wahrnimmt, hängt am AG SGB XII LSA ○. T5 behandelt 31111/31141/31151 als eigen, 31121 als übertragen – Abgrenzung nicht belegt. Auswirkung auf E-010 gering (alle „kein Spielraum“). |
+| A-5 | 31411 Eingliederungshilfe | `Pflicht_uebertragen` (AG SGB IX LSA) | § 94 Abs. 1 SGB IX ✔: Länder bestimmen den Träger. WK-Zuordnung ○. Spielraum-Einstufung unberührt. |
+| A-6 | 54711 ÖPNV | „ÖPNVG LSA § 4 (Pflichtaufgabe im eigenen Wirkungskreis)“ | § 4 ÖPNVG LSA und die Einordnung als Pflichtaufgabe sind nicht am Wortlaut geprüft ○; Aufgabenträgerschaft der Landkreise nur über MID-Seite ◐. Einstufung „gestaltbar“ ist über § 8 Abs. 3 PBefG ✔ trotzdem gestützt. |
+| A-7 | 24111 Schülerbeförderung | „§ 71 Abs. 6 Satzung Mindestentfernungen“, Sicherheit hoch | § 71 Abs. 1 ◐, Abs. 6 ○ – nicht am Wortlaut geprüft; Sicherheit „hoch“ derzeit nicht durch amtlichen Text belegt. |
+| A-8 | 31241 | „Bürgergeld aus Bundesmitteln“ | SGB II spricht in der aktuellen Fassung ✔ von „Grundsicherungsgeld“ (§ 6 Abs. 1 Nr. 2). Nur Begriff; Einstufung unberührt. |
+| A-9 | 12711 Rettungsdienst, 12621 Brandschutz, 36332 UMA, 41411 ff. Gesundheit | Paragraphen allgemein | Landesgesetze ○, nicht prüfbar aus der Cloud; Einstufungen bleiben ungeprüft (Prüfliste). |
+| A-10 | allgemein | „Sicherheit hoch“ bei Landesrecht | Bei allen Einträgen, die sich nur auf LSA-Fachgesetze stützen, ist „hoch“ derzeit nicht durch geprüften Wortlaut belegt. Vorschlag: bis zur Prüfung „mittel“. |
+
+---
+
+## 4. Prüfliste (offen)
+
+| ID | Gegenstand | Weg |
+|---|---|---|
+| P-R01 | KVG LSA: Änderungen nach 16.05.2024? | landesrecht.sachsen-anhalt.de vom PC aus |
+| P-R02 | KomHVO: §§ 1–8 (Gliederung, § 5 Stellenplan), § 19 (Übertragbarkeit), Deckungsfähigkeit | dto. |
+| P-R03 | SchulG LSA: Schulträgerschaft, § 71 (Abs. 1, 2, 6) Schülerbeförderung, Gastschulbeiträge | dto. (aktuelle Änderung 2025 beachten) |
+| P-R04 | FAG 2027 / Übergangs-FAG 2027/2028: beschlossen? Beträge für Landkreise | mf.sachsen-anhalt.de, GVBl. LSA |
+| P-R05 | KJHG-LSA (§ 1 Träger, § 31 Landesförderung Jugendarbeit), KiFöG LSA (Finanzierung, Stand Änderung 16.02.2026 laut Suchindex), FamFöG LSA | landesrecht |
+| P-R06 | ÖPNVG LSA § 4 und Zuweisungen | landesrecht |
+| P-R07 | AG SGB XII LSA, AG SGB IX LSA, AG SGB II LSA, AufnG LSA (Wirkungskreis, Heranziehung) | landesrecht |
+| P-R08 | BrSchG, RettDG LSA, KatSG LSA, GDG LSA, PsychKG LSA, StrG LSA, AbfG LSA, DenkmSchG LSA u. a. (B.5) | landesrecht |
+| P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
+| P-R10 | Erlasse der Kommunalaufsicht zu freiwilligen Leistungen bei Konsolidierung | MI LSA / LVwA |

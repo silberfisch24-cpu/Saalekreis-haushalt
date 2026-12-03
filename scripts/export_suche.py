@@ -4,13 +4,14 @@ Schreibt zwei JSON-Dateien in <outdir>:
   daten.json   Struktur und Zahlen: Teilhaushalte, Ämter, Produkte (inkl. Produktinfos), Planzeilen mit
                Zeitreihe 2025–2030 und VE, Anlagenzeilen, Stellen, Kennzahlen, Änderungen zum Entwurf, Prüfungen
                sowie (nur lesend aus analysen/) Personal je Amt/Produkt (Auswertung T4), Schwerpunkt Jugendhilfe (Auswertung T3)
-               Wirkungsmodell Leuna/Kreisumlage (Auswertung T7) freiwillige Leistungen (Einstufung T5) Textbausteine je Ebene (T8) und Hauptbefunde (T9)
+               Wirkungsmodell Leuna/Kreisumlage (Auswertung T7) freiwillige Leistungen (Einstufung T5) Textbausteine je Ebene (T8), Hauptbefunde (T9) und Faktencheck-Blöcke
+               der Berichte Personal (T4) und Jugendhilfe (T3)
   seiten.json  Seitentexte (Textebene der PDFs, ohne OCR-Hilfsfassung) für die Volltextsuche
 
 Jede Zahl behält ihren Beleg (dokument_id, seite).
 Aufruf (Repo-Root, nach build_db.py): python3 -I scripts/export_suche.py <outdir>
 """
-import csv, json, pathlib, sqlite3, sys
+import csv, json, pathlib, re, sqlite3, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DB = ROOT / "db" / "haushalt.sqlite"
@@ -74,6 +75,39 @@ def hauptbefunde():
     """Hauptbefund-Analysen T9 (analysen/hauptbefunde/out/hauptbefunde_atlas.json), unverändert übernommen."""
     f = ROOT / "analysen" / "hauptbefunde" / "out" / "hauptbefunde_atlas.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def faktencheck_bericht(rel, titel):
+    """Faktencheck-Blöcke (Abgleich mit dem Vorbericht) aus einem Bericht in analysen/ – Überblickstabelle und Einzelblöcke
+    je Abschnitt; Text unverändert (Markdown)."""
+    f = ROOT / rel
+    if not f.exists():
+        return None
+    zeilen = f.read_text(encoding="utf-8").splitlines()
+    bloecke, uebersicht, abschnitt, haupt, i = [], None, "", "", 0
+    while i < len(zeilen):
+        z = zeilen[i]
+        if z.startswith("### "):
+            abschnitt = haupt + " – " + z[4:].strip()
+        if z.startswith("## "):
+            abschnitt = haupt = z[3:].strip()
+            if "Faktencheck im Überblick" in z:
+                j = i + 1
+                while j < len(zeilen) and not zeilen[j].startswith("## "):
+                    j += 1
+                uebersicht = "\n".join(zeilen[i + 1:j]).strip()
+                i = j
+                continue
+        if re.match(r"^\*\*Faktencheck\*\*", z):
+            j, teil = i + 1, []
+            while j < len(zeilen) and (not zeilen[j].strip() or zeilen[j].startswith(("- ", "  "))):
+                teil.append(zeilen[j])
+                j += 1
+            bloecke.append(dict(abschnitt=abschnitt, md="\n".join(teil).strip()))
+            i = j
+            continue
+        i += 1
+    return dict(titel=titel, datei=rel, uebersicht=uebersicht, bloecke=bloecke)
 
 
 def main(outdir):
@@ -172,7 +206,9 @@ def main(outdir):
     daten = dict(stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
-                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), bericht=bericht(), hauptbefunde=hauptbefunde())
+                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), bericht=bericht(), hauptbefunde=hauptbefunde(),
+                 faktencheck=dict(personal=faktencheck_bericht("analysen/personal/BERICHT.md", "Stellenplan und Personal (T4)"),
+                                  jugendhilfe=faktencheck_bericht("analysen/jugendhilfe/BERICHT.md", "Jugendhilfe (T3)")))
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     seiten = q("""SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND length(trim(text)) > 0
                   ORDER BY dokument_id, seite""")

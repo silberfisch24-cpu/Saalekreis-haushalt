@@ -160,6 +160,10 @@ erwartet). Daten werden als Planstand „Vorlage zur Beschlussfassung“ erfasst
 nicht mehr viel Platz im 5h Limit ist, arbeite zunächst 2026 ein.“ → Datenaufnahme der Vorjahre **zunächst nur HH 2026**;
 **2024 und 2025 noch nicht**. Vorgehen 2026 (Koordinator, auf Christians Frage Satzung oder Nachtrag): reguläre Haushaltssatzung
 und Haushaltsplan 2026 (BV 871/2025) **vollständig** erfassen, 1. Nachtrag 2026 (BV 973/2026) als **Änderungsebene** (eigener Planstand).
+**Freigabe 2024 und 2025 (Christian, 03.12.2026, 22:27 Uhr Berlin):** „Ja. Fahre damit fort.“ → Datenaufnahme auch für
+**HH 2024 und HH 2025** freigegeben. Verbunden mit dem verbindlichen Auftrag: **alle** Textauswertungen (Haupt- und Unterpunkte)
+prüfen, fehlende historische Daten selbstständig ergänzen und die Texte aktualisieren; Abarbeitung und Vollständigkeit durch einen
+eigenen Überwachungs-Thread regelmäßig prüfen lassen.
 
 ## E-006 · 02.12.2026 · Rollenmodell Koordinator + ausführende Threads (löst die Rollenverteilung aus E-001 ab)
 **Entscheidung:** Das Projekt läuft als Claude-Projekt mit einem **Koordinator (Master)** und ausführenden Threads

@@ -1,0 +1,242 @@
+amt_kz;amt;produkt_nr;produkt;stellenart;laufbahngruppe;funktion;besoldung_eg;soll_2026;soll_2027;differenz;ist_30_06_2026;erlaeuterung_sp6;einst_aenderungsart;dokument_id;seite
+01-1;Stabsstelle Landrat / Beteiligungen;11111;Verwaltungssteuerung, Kreistag;Arbeitnehmer;;SB Geschäftsstelle Kreistag;08;0.0;1.0;1.0;0.0;1,000* KU 08 von EG 6 zu EG 8 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;138
+01-1;Stabsstelle Landrat / Beteiligungen;11111;Verwaltungssteuerung, Kreistag;Arbeitnehmer;;SB Geschäftsstelle Kreistag;06;1.0;0.0;-1.0;0.897;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;138
+01-1;Stabsstelle Landrat / Beteiligungen;11183;Kommunikation/ Öffentlichkeitsarbeit;Arbeitnehmer;;SB Öffentlichkeitsarbeit;09b;0.0;1.0;1.0;0.0;1,000* KU 09b 31.12.2026 von EG 7 zu EG 9b nach Aufgabenänderung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;157
+01-1;Stabsstelle Landrat / Beteiligungen;11183;Kommunikation/ Öffentlichkeitsarbeit;Arbeitnehmer;;SB Öffentlichkeitsarbeit;07;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;157
+01-2;Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA;11112;Beschäftigtenvertretung;Arbeitnehmer;;SB Projektassistenz;09a;0.0;0.3;0.3;0.3;;Mehrung;HH2027_T1;139
+01-2;Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA;11112;Beschäftigtenvertretung;Arbeitnehmer;;SB OZG-Koordination;09a;0.3;0.0;-0.3;0.0;;Minderung;HH2027_T1;139
+02-1;Personalamt;11141;Personalmanagement;Beamte;Laufbahngruppe 1 - 2. Einstiegsamt;Kreishauptsekretär/-in;A8;3.0;2.0;-1.0;2.446;;Minderung;HH2027_T1;147
+02-1;Personalamt;11141;Personalmanagement;Arbeitnehmer;;SB IT-Systemadministration;11;1.0;0.0;-1.0;1.0;;Minderung;HH2027_T1;147
+02-1;Personalamt;11141;Personalmanagement;Arbeitnehmer;;SB Administration;10;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;147
+02-1;Personalamt;11141;Personalmanagement;Arbeitnehmer;;Fachkoordination Bezüge und Administration;10;0.0;2.0;2.0;1.0;1,000* KU 10 31.12.2026 von EG 9c zu EG 10 nach Stellenbewertung;Mehrung;HH2027_T1;147
+02-1;Personalamt;11141;Personalmanagement;Arbeitnehmer;;SB Gesundheitsmanagement;09c;0.0;1.0;1.0;0.0;1,000* KU 09c 31.12.2026 von EG 9b zu EG 9c nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;147
+02-1;Personalamt;11141;Personalmanagement;Arbeitnehmer;;SB Personaladministration;09c;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;147
+02-1;Personalamt;11141;Personalmanagement;Arbeitnehmer;;SB Personal und Bezüge;09c;2.0;1.0;-1.0;0.0;;Minderung;HH2027_T1;147
+02-1;Personalamt;11141;Personalmanagement;Arbeitnehmer;;SB Personal;09c;5.0;6.0;1.0;4.769;;Mehrung;HH2027_T1;147
+02-1;Personalamt;11141;Personalmanagement;Arbeitnehmer;;SB Gesundheitsmanagement;09b;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;147
+02-1;Personalamt;11141;Personalmanagement;Arbeitnehmer;;SB Bezügerechnung;09a;3.0;4.0;1.0;2.795;;Mehrung;HH2027_T1;147
+02-2;Rechtsamt, öffentliche Ordnung;11151;Kommunalaufsicht;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsrat/-rätin;A13hD;1.4;1.7;0.3;1.4;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;149
+02-2;Rechtsamt, öffentliche Ordnung;12121;Wahlen;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsrat/-rätin;A13hD;0.6;0.3;-0.3;0.6;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;158
+02-2;Rechtsamt, öffentliche Ordnung;12121;Wahlen;Arbeitnehmer;;SB Organisationsmanagement;11;0.2;0.0;-0.2;0.2;;Minderung;HH2027_T1;158
+02-3;Amt für Finanzwesen;11121;Finanzmanagement;Arbeitnehmer;;SB Finanzwirtschaft/ Vermögensverwaltung;09c;1.0;0.0;-1.0;0.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;142
+02-3;Amt für Finanzwesen;11121;Finanzmanagement;Arbeitnehmer;;SB Finanzwirtschaft;09c;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;142
+02-3;Amt für Finanzwesen;11121;Finanzmanagement;Arbeitnehmer;;SB Forderungsmanagement;09b;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;142
+02-3;Amt für Finanzwesen;11121;Finanzmanagement;Arbeitnehmer;;SB Finanzwirtschaft/ Vermögensverwaltung;09b;0.0;1.0;1.0;0.0;1,000* KU 09b 31.12.2026 von EG 9c zu EG 9b nach Ausscheiden Stelleninhaber lt. StB 03/2017;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;142
+02-3;Amt für Finanzwesen;11121;Finanzmanagement;Arbeitnehmer;;SB Finanzwirtschaft;09a;0.0;1.0;1.0;0.0;1,000* KU 09a 31.12.2026 von EG 9c zu EG 9a nach Anpassung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;142
+02-3;Amt für Finanzwesen;11121;Finanzmanagement;Arbeitnehmer;;SB Vollstreckung Außendienst;09a;0.0;1.0;1.0;0.0;1,000* KU 09a 31.12.2026 von EG 7 zu EG 9a nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;142
+02-3;Amt für Finanzwesen;11121;Finanzmanagement;Arbeitnehmer;;SB Kreiskasse/ Forderungsm./ stellv. Kassenl.;09a;0.0;1.0;1.0;0.0;1,000* KU 09a 31.12.2026 von EG 9b zu EG 9a nach Aufgabenänderung;Mehrung;HH2027_T1;142
+02-3;Amt für Finanzwesen;11121;Finanzmanagement;Arbeitnehmer;;SB Vollstreckung Außendienst;07;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;142
+02-4;Amt für IT und Kommunikation;11161;Informationsverarbeitung;Arbeitnehmer;;SGL IT-Service an Schulen;12;0.0;1.0;1.0;0.0;;Mehrung;HH2027_T1;150
+02-4;Amt für IT und Kommunikation;11161;Informationsverarbeitung;Arbeitnehmer;;SB IT-Systemadministration;11;5.0;6.0;1.0;4.769;;Mehrung;HH2027_T1;150
+02-4;Amt für IT und Kommunikation;11161;Informationsverarbeitung;Arbeitnehmer;;SB IT-Fachadministration;10;12.0;17.0;5.0;11.885;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;150
+02-4;Amt für IT und Kommunikation;11161;Informationsverarbeitung;Arbeitnehmer;;SB IT-Betreuung;10;0.0;0.9;0.9;0.0;1,000* KU 08 von EG 10 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;150
+02-4;Amt für IT und Kommunikation;11161;Informationsverarbeitung;Arbeitnehmer;;SB IT-Betreuung/ SAM;09a;0.0;1.0;1.0;0.0;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;150
+02-4;Amt für IT und Kommunikation;11161;Informationsverarbeitung;Arbeitnehmer;;SB IT-Betreuung;08;0.0;3.0;3.0;0.0;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;150
+02-4;Amt für IT und Kommunikation;11161;Informationsverarbeitung;Arbeitnehmer;;SB IT-Betreuung;08;0.0;1.0;1.0;0.0;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;150
+02-5;Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz;11162;Stabsstelle Organisation;Arbeitnehmer;;SB Organisationsmanagement;11;3.8;5.0;1.2;3.697;1,000* KU 11 31.12.2026 von EG 9c zu EG 11 nach Anpassung;Mehrung;HH2027_T1;151
+02-5;Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz;11162;Stabsstelle Organisation;Arbeitnehmer;;Projektbegleitung Organis.u. Digitalisierung;09c;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;151
+02-5;Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz;11162;Stabsstelle Organisation;Arbeitnehmer;;SB Projektassistenz;09a;0.0;1.7;1.7;1.7;;Mehrung;HH2027_T1;151
+02-5;Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz;11162;Stabsstelle Organisation;Arbeitnehmer;;SB OZG-Koordination;09a;0.7;0.0;-0.7;0.0;;Minderung;HH2027_T1;151
+02-5;Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz;11162;Stabsstelle Organisation;Arbeitnehmer;;SB IT-Projektassistenz;09a;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;151
+03-1;Amt für Brand- und Katastrophenschutz;12621;Brandschutz;Arbeitnehmer;;Schichtführer/-in Leitstelle;09b;0.5;2.0;1.5;0.5;1,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung 2,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;169
+03-1;Amt für Brand- und Katastrophenschutz;12621;Brandschutz;Arbeitnehmer;;SB IuK Leitstelle / IT- Fachkoordination;09b;0.0;0.5;0.5;0.0;1,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Aufgabenänderung;Mehrung;HH2027_T1;169
+03-1;Amt für Brand- und Katastrophenschutz;12621;Brandschutz;Arbeitnehmer;;SB IuK/ Leitstelle;09a;0.5;0.0;-0.5;0.0;;Minderung;HH2027_T1;169
+03-1;Amt für Brand- und Katastrophenschutz;12621;Brandschutz;Arbeitnehmer;;Disponent/ -in Leitstelle;09a;5.5;6.0;0.5;5.462;1,000* KU 09a 31.12.2026 von EG 6 zu EG 9a nach Aufgabenänderung;Mehrung;HH2027_T1;169
+03-1;Amt für Brand- und Katastrophenschutz;12621;Brandschutz;Arbeitnehmer;;Schichtführer/-in Leitstelle;09a;1.5;0.0;-1.5;1.5;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;169
+03-1;Amt für Brand- und Katastrophenschutz;12621;Brandschutz;Arbeitnehmer;;SB FTZ (Fahrzeuge);08;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;169
+03-1;Amt für Brand- und Katastrophenschutz;12621;Brandschutz;Arbeitnehmer;;SB FTZ (Fahrzeuge);06;1.0;2.0;1.0;1.0;1,000* KU 06 31.12.2026 von EG 8 zu EG 6 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;169
+03-1;Amt für Brand- und Katastrophenschutz;12711;Rettungsdienst;Beamte;Laufbahngruppe 2 - 1. Einstiegsamt;Kreisamtmann/-frau;A11;0.0;1.0;1.0;0.0;1,000* KU A11 31.12.2026 von A10 zu A11 nach Dienstpostenbewertung;Mehrung;HH2027_T1;171
+03-1;Amt für Brand- und Katastrophenschutz;12711;Rettungsdienst;Beamte;Laufbahngruppe 2 - 1. Einstiegsamt;Kreisoberinspektor/-in;A10;1.0;0.0;-1.0;1.0;;Minderung;HH2027_T1;171
+03-1;Amt für Brand- und Katastrophenschutz;12711;Rettungsdienst;Arbeitnehmer;;Schichtführer/-in Leitstelle;09b;0.5;2.0;1.5;0.5;1,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung 2,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;171
+03-1;Amt für Brand- und Katastrophenschutz;12711;Rettungsdienst;Arbeitnehmer;;SB IuK Leitstelle / IT- Fachkoordination;09b;0.0;0.5;0.5;0.0;1,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Aufgabenänderung;Mehrung;HH2027_T1;171
+03-1;Amt für Brand- und Katastrophenschutz;12711;Rettungsdienst;Arbeitnehmer;;SB IuK/ Leitstelle;09a;0.5;0.0;-0.5;0.0;;Minderung;HH2027_T1;171
+03-1;Amt für Brand- und Katastrophenschutz;12711;Rettungsdienst;Arbeitnehmer;;Disponent/ -in Leitstelle;09a;5.5;6.0;0.5;5.462;1,000* KU 09a 31.12.2026 von EG 6 zu EG 9a nach Aufgabenänderung;Mehrung;HH2027_T1;171
+03-1;Amt für Brand- und Katastrophenschutz;12711;Rettungsdienst;Arbeitnehmer;;Schichtführer/-in Leitstelle;09a;1.5;0.0;-1.5;1.5;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;171
+03-1;Amt für Brand- und Katastrophenschutz;12811;Katastrophenschutz;Arbeitnehmer;;SB Katastrophenschutz;09c;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;172
+03-1;Amt für Brand- und Katastrophenschutz;12811;Katastrophenschutz;Arbeitnehmer;;SB Katastrophenschutz;09a;3.0;4.0;1.0;2.0;1,000* KU 09a 31.12.2026 von EG 9c zu EG 9a nach Anpassung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;172
+03-2;Straßenverkehrsamt;12261;Fahrerlaubnisse, KfZ- Angelegenheiten;Arbeitnehmer;;SGL Fahrerlaubniswesen;11;0.0;1.0;1.0;0.0;1,000* KU 11 31.12.2026 von EG 10 zu EG 11 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;165
+03-2;Straßenverkehrsamt;12261;Fahrerlaubnisse, KfZ- Angelegenheiten;Arbeitnehmer;;SGL Fahrerlaubniswesen;10;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;165
+03-2;Straßenverkehrsamt;12261;Fahrerlaubnisse, KfZ- Angelegenheiten;Arbeitnehmer;;SB Fahrerlaubniswesen/ Gutachten/Neuerteilung;09c;1.0;2.0;1.0;1.0;1,000* KU 09c 31.12.2026 von EG 9b zu EG 9c nach Anpassung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;165
+03-2;Straßenverkehrsamt;12261;Fahrerlaubnisse, KfZ- Angelegenheiten;Arbeitnehmer;;SB Fahrerlaubniswesen/ Gutachten/Neuerteilung;09b;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;165
+03-2;Straßenverkehrsamt;12261;Fahrerlaubnisse, KfZ- Angelegenheiten;Arbeitnehmer;;SB Kfz-Zulassung/ Fachberatung;09a;0.0;1.0;1.0;0.0;1,000* KU 09a 31.12.2026 von EG 7 zu EG 9a nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;165
+03-2;Straßenverkehrsamt;12261;Fahrerlaubnisse, KfZ- Angelegenheiten;Arbeitnehmer;;SB Kfz-Zulassung/ Fachberatung;07;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;165
+03-2;Straßenverkehrsamt;12261;Fahrerlaubnisse, KfZ- Angelegenheiten;Arbeitnehmer;;SB Kfz-Zulassung/ Fahrerlaubniswesen;06;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;165
+03-2;Straßenverkehrsamt;12261;Fahrerlaubnisse, KfZ- Angelegenheiten;Arbeitnehmer;;SB Kfz-Zulassung;06;16.0;17.0;1.0;15.821;;Mehrung;HH2027_T1;165
+04-1;Amt für Bildung und Ausbildungsförderung;21611;Sekundarschule Quer-Bunt;Arbeitnehmer;;Schulhausmeister/ -in;07;0.0;1.5;1.5;0.0;1,000* KU 07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung 1,000* KU 07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;173
+04-1;Amt für Bildung und Ausbildungsförderung;21611;Sekundarschule Quer-Bunt;Arbeitnehmer;;Schulhausmeister/ -in;05;1.5;0.0;-1.5;1.5;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;173
+04-1;Amt für Bildung und Ausbildungsförderung;21619;Sekundarschule Johann Wolfgang von Goethe;Arbeitnehmer;;Schulhausmeister/ -in;07;0.0;1.0;1.0;0.0;1,000* KU 07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;178
+04-1;Amt für Bildung und Ausbildungsförderung;21619;Sekundarschule Johann Wolfgang von Goethe;Arbeitnehmer;;Schulhausmeister/ -in;05;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;178
+04-1;Amt für Bildung und Ausbildungsförderung;21621;Sekundarschule Prof. Otto Schmeil;Arbeitnehmer;;Schulhausmeister/ -in;07;0.0;1.0;1.0;0.0;1,000* KU 07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;180
+04-1;Amt für Bildung und Ausbildungsförderung;21621;Sekundarschule Prof. Otto Schmeil;Arbeitnehmer;;Schulhausmeister/ -in;05;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;180
+04-1;Amt für Bildung und Ausbildungsförderung;21624;Sekundarschule An der Weinstraße;Arbeitnehmer;;Schulhausmeister/ -in;07;0.0;1.0;1.0;0.0;1,000* KU 07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;182
+04-1;Amt für Bildung und Ausbildungsförderung;21624;Sekundarschule An der Weinstraße;Arbeitnehmer;;Schulhausmeister/ -in;05;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;182
+04-1;Amt für Bildung und Ausbildungsförderung;21714;Burg-Gymnasium Wettin;Arbeitnehmer;;Schulhausmeister/ -in;07;0.0;1.0;1.0;0.0;1,000* KU 07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;187
+04-1;Amt für Bildung und Ausbildungsförderung;21714;Burg-Gymnasium Wettin;Arbeitnehmer;;Schulhausmeister/ -in;05;3.0;2.0;-1.0;3.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;187
+04-1;Amt für Bildung und Ausbildungsförderung;21914;Gemeinschaftsschule Würdetal Teutschenthal;Arbeitnehmer;;Schulhausmeister/ -in;07;0.0;1.0;1.0;0.0;1,000* KU 07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;192
+04-1;Amt für Bildung und Ausbildungsförderung;21914;Gemeinschaftsschule Würdetal Teutschenthal;Arbeitnehmer;;Schulhausmeister/ -in;05;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;192
+04-1;Amt für Bildung und Ausbildungsförderung;24321;Zentrale schulbezogene Leistungen;Arbeitnehmer;;Springerhausmeister/ -in;07;0.0;1.0;1.0;0.0;1,000* KU 07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;200
+04-1;Amt für Bildung und Ausbildungsförderung;24321;Zentrale schulbezogene Leistungen;Arbeitnehmer;;Springerhausmeister/ -in;05;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;200
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SGL IT an Schulen/ Medienzentrum;12;1.0;0.0;-1.0;1.0;;Minderung;HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SB IT-Systemadministration;11;0.0;1.0;1.0;0.0;;Mehrung;HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SB Systemadministration Schulen RZ;11;1.0;0.0;-1.0;1.0;;Minderung;HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SB IT-Fachadministration;10;5.0;0.0;-5.0;5.0;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SB IT-Betreuung;10;0.9;0.0;-0.9;0.9;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SB IT-Koordination;09a;0.0;3.0;3.0;0.0;;Mehrung;HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SB IT-Betreuung/ SAM;09a;1.0;0.0;-1.0;1.0;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SB IT-Koordination/ SAM;09a;3.0;0.0;-3.0;2.0;;Minderung;HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SB IT-Betreuung;08;3.0;0.0;-3.0;3.0;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;24322;Medienzentrum;Arbeitnehmer;;SB IT-Betreuung;08;1.0;0.0;-1.0;1.0;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;201
+04-1;Amt für Bildung und Ausbildungsförderung;36711;Schülerwohnheim Leuna;Arbeitnehmer;;Koordination Schülerwohnheime;09b;0.0;0.5;0.5;0.0;1,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Aufgabenänderung;Mehrung;HH2027_T1;249
+04-1;Amt für Bildung und Ausbildungsförderung;36711;Schülerwohnheim Leuna;Arbeitnehmer;;Objektleitung;09a;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;249
+04-1;Amt für Bildung und Ausbildungsförderung;36712;Schülerwohnheim Burg Wettin;Arbeitnehmer;;Koordination Schülerwohnheime;09b;0.0;0.5;0.5;0.0;1,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Aufgabenänderung;Mehrung;HH2027_T1;250
+05-1;Stabsstelle Wirtschaftsförderung und Tourismus;57111;Wirtschaftsförderung;Arbeitnehmer;;SB Breitband/ Haushalt;09a;0.0;1.0;1.0;0.0;;Mehrung;HH2027_T1;275
+05-1;Stabsstelle Wirtschaftsförderung und Tourismus;57111;Wirtschaftsförderung;Arbeitnehmer;;SB Unternehmensbetreuung;06;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;275
+05-1;Stabsstelle Wirtschaftsförderung und Tourismus;57511;Tourismus;Arbeitnehmer;;SB Tourismus und Marketing;09c;1.0;0.0;-1.0;0.846;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;277
+05-1;Stabsstelle Wirtschaftsförderung und Tourismus;57511;Tourismus;Arbeitnehmer;;SB Tourismus und Marketing;09b;1.0;2.0;1.0;0.872;1,000* KU 09b 31.12.2026 von EG 9c zu EG 9b nach Aufgabenänderung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;277
+05-2;Amt für Kultur und Sport;25211;Kulturhistorisches Museum Schloss Merseburg;Arbeitnehmer;;AL Kultur und Sport;14;0.0;0.05;0.05;0.0;1,000* KU 14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung;Mehrung;HH2027_T1;202
+05-2;Amt für Kultur und Sport;25212;Burg Querfurt;Arbeitnehmer;;AL Kultur und Sport;14;0.0;0.25;0.25;0.0;1,000* KU 14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung;Mehrung;HH2027_T1;203
+05-2;Amt für Kultur und Sport;25212;Burg Querfurt;Arbeitnehmer;;Burgmanager Burg Querfurt u. Bauernmuseum;11;0.3;0.0;-0.3;0.0;;Minderung;HH2027_T1;203
+05-2;Amt für Kultur und Sport;25213;Kreisbauernmuseum;Arbeitnehmer;;AL Kultur und Sport;14;0.0;0.25;0.25;0.0;1,000* KU 14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung;Mehrung;HH2027_T1;204
+05-2;Amt für Kultur und Sport;26311;Kreismusikschule J.J.Quantz Merseburg;Arbeitnehmer;;AL Kultur und Sport;14;0.0;0.05;0.05;0.0;1,000* KU 14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung;Mehrung;HH2027_T1;205
+05-2;Amt für Kultur und Sport;26311;Kreismusikschule J.J.Quantz Merseburg;Arbeitnehmer;;Musikschullehrer/in;09b;10.765;11.765;1.0;9.725;1,000* KU 09b 31.12.2026 von EG 9a zu EG 9b nach Anpassung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;205
+05-2;Amt für Kultur und Sport;26311;Kreismusikschule J.J.Quantz Merseburg;Arbeitnehmer;;Musikschullehrer/in;09a;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;205
+05-2;Amt für Kultur und Sport;26312;Kreismusikschule J.J.Quantz Außen. Querfurt;Arbeitnehmer;;AL Kultur und Sport;14;0.0;0.05;0.05;0.0;1,000* KU 14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung;Mehrung;HH2027_T1;206
+05-2;Amt für Kultur und Sport;26312;Kreismusikschule J.J.Quantz Außen. Querfurt;Arbeitnehmer;;Schulhausmeister/ -in;07;0.0;0.5;0.5;0.0;1,000* KU 07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;206
+05-2;Amt für Kultur und Sport;26312;Kreismusikschule J.J.Quantz Außen. Querfurt;Arbeitnehmer;;Schulhausmeister/ -in;05;0.5;0.0;-0.5;0.5;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;206
+05-2;Amt für Kultur und Sport;26313;Kreismusikschule Carl Loewe Halle;Arbeitnehmer;;AL Kultur und Sport;14;0.0;0.05;0.05;0.0;1,000* KU 14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung;Mehrung;HH2027_T1;207
+05-2;Amt für Kultur und Sport;28121;Kulturförderung;Arbeitnehmer;;AL Kultur und Sport;14;0.0;0.2;0.2;0.0;1,000* KU 14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung;Mehrung;HH2027_T1;209
+05-2;Amt für Kultur und Sport;28121;Kulturförderung;Arbeitnehmer;;Burgmanager Burg Querfurt u. Bauernmuseum;11;0.7;0.0;-0.7;0.0;;Minderung;HH2027_T1;209
+05-2;Amt für Kultur und Sport;28121;Kulturförderung;Arbeitnehmer;;SB Kultur/ Haushalt;09a;1.0;0.0;-1.0;1.0;;Minderung;HH2027_T1;209
+05-2;Amt für Kultur und Sport;28121;Kulturförderung;Arbeitnehmer;;SB Kultur- und Sportförderung;09a;1.0;0.8;-0.2;0.8;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;209
+05-2;Amt für Kultur und Sport;42111;Förderung des Sports;Arbeitnehmer;;AL Kultur und Sport;14;0.0;0.1;0.1;0.0;1,000* KU 14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung;Mehrung;HH2027_T1;254
+05-2;Amt für Kultur und Sport;42111;Förderung des Sports;Arbeitnehmer;;SB Kultur- und Sportförderung;09a;0.0;0.2;0.2;0.2;;Verlagerung zwischen Produkten (Σ über Produkte = 0);HH2027_T1;254
+06-1;Sozialamt;31411;Eingliederungshilfe nach SGB IX;Beamte;Laufbahngruppe 1 - 2. Einstiegsamt;Kreisamtsinspektor/-in;A9mD;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;220
+06-1;Sozialamt;31411;Eingliederungshilfe nach SGB IX;Arbeitnehmer;;Sozialarbeiter/ -in Fachdienst;S12;11.5;12.5;1.0;10.641;;Mehrung;HH2027_T1;220
+06-2;Ausländeramt;31311;Leistungen in besonderen Fällen §2 AsylbLG;Arbeitnehmer;;SB Unterbringung;09a;0.0;0.25;0.25;0.25;;Mehrung;HH2027_T1;216
+06-2;Ausländeramt;31311;Leistungen in besonderen Fällen §2 AsylbLG;Arbeitnehmer;;SB Leistungsgewährung;09a;1.5;1.25;-0.25;1.224;;Minderung;HH2027_T1;216
+06-2;Ausländeramt;31321;Grundleistungen nach § 3 AsylbLG;Arbeitnehmer;;SB Unterbringung;09a;0.0;0.25;0.25;0.25;;Mehrung;HH2027_T1;217
+06-2;Ausländeramt;31321;Grundleistungen nach § 3 AsylbLG;Arbeitnehmer;;SB Leistungsgewährung;09a;1.5;1.25;-0.25;1.224;;Minderung;HH2027_T1;217
+06-2;Ausländeramt;31331;Leistungen bei Krank.Schwa. Geburt §4 AsylbLG;Arbeitnehmer;;SB Unterbringung;09a;0.0;0.25;0.25;0.25;;Mehrung;HH2027_T1;218
+06-2;Ausländeramt;31331;Leistungen bei Krank.Schwa. Geburt §4 AsylbLG;Arbeitnehmer;;SB Leistungsgewährung;09a;1.5;1.25;-0.25;1.224;;Minderung;HH2027_T1;218
+06-2;Ausländeramt;31351;Sonstige Leistungen nach § 6 AsylbLG;Arbeitnehmer;;SB Unterbringung;09a;0.0;0.25;0.25;0.25;;Mehrung;HH2027_T1;219
+06-2;Ausländeramt;31351;Sonstige Leistungen nach § 6 AsylbLG;Arbeitnehmer;;SB Leistungsgewährung;09a;1.5;1.25;-0.25;1.224;;Minderung;HH2027_T1;219
+06-3;Stabsstelle Soziale Steuerung, ÖPNV;35172;Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung;Arbeitnehmer;;Beauftragte/ -r für Menschen mit Behinderung;09c;0.0;1.0;1.0;0.0;1,000* KU 09c 31.12.2026 von EG 9a zu EG 9c nach organisatorischer Anpassung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;228
+06-3;Stabsstelle Soziale Steuerung, ÖPNV;35172;Sonst.soz.Angelegenh.-Stabs. Soziale Steuerung;Arbeitnehmer;;Beauftragte/ -r für Menschen mit Behinderung;09a;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;228
+06-3;Stabsstelle Soziale Steuerung, ÖPNV;54711;ÖPNV;Arbeitnehmer;;SB ÖPNV Bereich Linienbündel Süd;09a;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;269
+06-3;Stabsstelle Soziale Steuerung, ÖPNV;54711;ÖPNV;Arbeitnehmer;;SB ÖPNV;09a;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;269
+06-3;Stabsstelle Soziale Steuerung, ÖPNV;54711;ÖPNV;Arbeitnehmer;;SB Aufgabenträgerschaft ÖPNV;09a;0.0;2.0;2.0;0.821;;Mehrung;HH2027_T1;269
+06-4;SGB II;31211;Leistungen für Unterkunft und Heizung;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;1.0;1.0;0.0;;Mehrung;HH2027_T1;215
+06-4;SGB II;31211;Leistungen für Unterkunft und Heizung;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Leitende/-r Kreisverwaltungsdirektor/-in;A15;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;215
+07;Jugendamt;34111;Unterhaltsvorschussleistungen;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.1;0.1;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;222
+07;Jugendamt;34111;Unterhaltsvorschussleistungen;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.1;0.0;-0.1;0.1;;Minderung;HH2027_T1;222
+07;Jugendamt;34111;Unterhaltsvorschussleistungen;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.1;0.0;-0.1;0.0;;Minderung;HH2027_T1;222
+07;Jugendamt;34111;Unterhaltsvorschussleistungen;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.1;0.1;0.1;;Mehrung;HH2027_T1;222
+07;Jugendamt;36111;Förderung v.Kindern i. Tageseinricht.u.-pflege;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.1;0.1;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;229
+07;Jugendamt;36111;Förderung v.Kindern i. Tageseinricht.u.-pflege;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.1;0.0;-0.1;0.1;;Minderung;HH2027_T1;229
+07;Jugendamt;36111;Förderung v.Kindern i. Tageseinricht.u.-pflege;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.1;0.0;-0.1;0.0;;Minderung;HH2027_T1;229
+07;Jugendamt;36111;Förderung v.Kindern i. Tageseinricht.u.-pflege;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.1;0.1;0.1;;Mehrung;HH2027_T1;229
+07;Jugendamt;36231;Internationale Jugendarbeit;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.03;0.0;-0.03;0.0;;Minderung;HH2027_T1;230
+07;Jugendamt;36231;Internationale Jugendarbeit;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.03;0.03;0.03;;Mehrung;HH2027_T1;230
+07;Jugendamt;36251;Sonstige Jugendarbeit;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.03;0.03;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;231
+07;Jugendamt;36251;Sonstige Jugendarbeit;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.03;0.0;-0.03;0.03;;Minderung;HH2027_T1;231
+07;Jugendamt;36251;Sonstige Jugendarbeit;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.03;0.0;-0.03;0.0;;Minderung;HH2027_T1;231
+07;Jugendamt;36251;Sonstige Jugendarbeit;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.03;0.03;0.03;;Mehrung;HH2027_T1;231
+07;Jugendamt;36311;Jugendsozialarbeit, erzie. Kinder-u.Jugendschu;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.03;0.03;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;232
+07;Jugendamt;36311;Jugendsozialarbeit, erzie. Kinder-u.Jugendschu;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.03;0.0;-0.03;0.03;;Minderung;HH2027_T1;232
+07;Jugendamt;36311;Jugendsozialarbeit, erzie. Kinder-u.Jugendschu;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.03;0.0;-0.03;0.0;;Minderung;HH2027_T1;232
+07;Jugendamt;36311;Jugendsozialarbeit, erzie. Kinder-u.Jugendschu;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.03;0.03;0.03;;Mehrung;HH2027_T1;232
+07;Jugendamt;36321;Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.11;0.11;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;233
+07;Jugendamt;36321;Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.11;0.0;-0.11;0.11;;Minderung;HH2027_T1;233
+07;Jugendamt;36321;Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe;Arbeitnehmer;;SB Erziehungshilfen;S14;0.133;0.063;-0.07;0.063;;Minderung;HH2027_T1;233
+07;Jugendamt;36321;Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe;Arbeitnehmer;;SB Wirtschaftliche Jugendhilfe;09b;0.33;0.36;0.03;0.319;1,000* KU 09b 31.12.2026 von S14 zu EG 9b nach Anpassung;Mehrung;HH2027_T1;233
+07;Jugendamt;36321;Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.08;0.0;-0.08;0.0;;Minderung;HH2027_T1;233
+07;Jugendamt;36321;Weitere Maßnahmen d. Kinder-,Jugend-,Fam.hilfe;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.08;0.08;0.08;;Mehrung;HH2027_T1;233
+07;Jugendamt;36331;Hilfen zur Erziehung;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.2;0.2;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;235
+07;Jugendamt;36331;Hilfen zur Erziehung;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.2;0.0;-0.2;0.2;;Minderung;HH2027_T1;235
+07;Jugendamt;36331;Hilfen zur Erziehung;Arbeitnehmer;;SB Erziehungshilfen;S14;1.138;0.538;-0.6;0.538;;Minderung;HH2027_T1;235
+07;Jugendamt;36331;Hilfen zur Erziehung;Arbeitnehmer;;SB Wirtschaftliche Jugendhilfe;09b;7.59;8.28;0.69;7.342;1,000* KU 09b 31.12.2026 von S14 zu EG 9b nach Anpassung;Mehrung;HH2027_T1;235
+07;Jugendamt;36331;Hilfen zur Erziehung;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.2;0.0;-0.2;0.0;;Minderung;HH2027_T1;235
+07;Jugendamt;36331;Hilfen zur Erziehung;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.2;0.2;0.2;;Mehrung;HH2027_T1;235
+07;Jugendamt;36332;Hilfen f. unbegleitete minderjäh. Flüchtlinge;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.05;0.05;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;237
+07;Jugendamt;36332;Hilfen f. unbegleitete minderjäh. Flüchtlinge;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.05;0.0;-0.05;0.05;;Minderung;HH2027_T1;237
+07;Jugendamt;36332;Hilfen f. unbegleitete minderjäh. Flüchtlinge;Arbeitnehmer;;SB Erziehungshilfen;S14;0.057;0.027;-0.03;0.027;;Minderung;HH2027_T1;237
+07;Jugendamt;36332;Hilfen f. unbegleitete minderjäh. Flüchtlinge;Arbeitnehmer;;SB Wirtschaftliche Jugendhilfe;09b;0.33;0.36;0.03;0.319;1,000* KU 09b 31.12.2026 von S14 zu EG 9b nach Anpassung;Mehrung;HH2027_T1;237
+07;Jugendamt;36332;Hilfen f. unbegleitete minderjäh. Flüchtlinge;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.05;0.0;-0.05;0.0;;Minderung;HH2027_T1;237
+07;Jugendamt;36332;Hilfen f. unbegleitete minderjäh. Flüchtlinge;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.05;0.05;0.05;;Mehrung;HH2027_T1;237
+07;Jugendamt;36341;Hilfen f.junge Volljährige;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.05;0.05;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;238
+07;Jugendamt;36341;Hilfen f.junge Volljährige;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.05;0.0;-0.05;0.05;;Minderung;HH2027_T1;238
+07;Jugendamt;36341;Hilfen f.junge Volljährige;Arbeitnehmer;;SB Erziehungshilfen;S14;0.19;0.09;-0.1;0.09;;Minderung;HH2027_T1;238
+07;Jugendamt;36341;Hilfen f.junge Volljährige;Arbeitnehmer;;SB Wirtschaftliche Jugendhilfe;09b;1.1;1.2;0.1;1.064;1,000* KU 09b 31.12.2026 von S14 zu EG 9b nach Anpassung;Mehrung;HH2027_T1;238
+07;Jugendamt;36341;Hilfen f.junge Volljährige;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.05;0.0;-0.05;0.0;;Minderung;HH2027_T1;238
+07;Jugendamt;36341;Hilfen f.junge Volljährige;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.05;0.05;0.05;;Mehrung;HH2027_T1;238
+07;Jugendamt;36342;Inobhutnahmen;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.05;0.05;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;240
+07;Jugendamt;36342;Inobhutnahmen;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.05;0.0;-0.05;0.05;;Minderung;HH2027_T1;240
+07;Jugendamt;36342;Inobhutnahmen;Arbeitnehmer;;SB Erziehungshilfen;S14;0.19;0.09;-0.1;0.09;;Minderung;HH2027_T1;240
+07;Jugendamt;36342;Inobhutnahmen;Arbeitnehmer;;SB Wirtschaftliche Jugendhilfe;09b;0.55;0.6;0.05;0.532;1,000* KU 09b 31.12.2026 von S14 zu EG 9b nach Anpassung;Mehrung;HH2027_T1;240
+07;Jugendamt;36342;Inobhutnahmen;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.05;0.0;-0.05;0.0;;Minderung;HH2027_T1;240
+07;Jugendamt;36342;Inobhutnahmen;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.05;0.05;0.05;;Mehrung;HH2027_T1;240
+07;Jugendamt;36343;Eingliederungshilfe f seel.beh. Kinder uJugen;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.1;0.1;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;241
+07;Jugendamt;36343;Eingliederungshilfe f seel.beh. Kinder uJugen;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.1;0.0;-0.1;0.1;;Minderung;HH2027_T1;241
+07;Jugendamt;36343;Eingliederungshilfe f seel.beh. Kinder uJugen;Arbeitnehmer;;SB Erziehungshilfen;S14;0.19;0.09;-0.1;0.09;;Minderung;HH2027_T1;241
+07;Jugendamt;36343;Eingliederungshilfe f seel.beh. Kinder uJugen;Arbeitnehmer;;SB Wirtschaftliche Jugendhilfe;09b;1.1;1.2;0.1;1.064;1,000* KU 09b 31.12.2026 von S14 zu EG 9b nach Anpassung;Mehrung;HH2027_T1;241
+07;Jugendamt;36343;Eingliederungshilfe f seel.beh. Kinder uJugen;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.1;0.0;-0.1;0.0;;Minderung;HH2027_T1;241
+07;Jugendamt;36343;Eingliederungshilfe f seel.beh. Kinder uJugen;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.1;0.1;0.1;;Mehrung;HH2027_T1;241
+07;Jugendamt;36351;Beistandschaft;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.07;0.07;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;243
+07;Jugendamt;36351;Beistandschaft;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.07;0.0;-0.07;0.07;;Minderung;HH2027_T1;243
+07;Jugendamt;36351;Beistandschaft;Arbeitnehmer;;SB Beurkundungen/ Unterhalt;09a;0.0;2.0;2.0;0.0;2,000* KU 09a 31.12.2026 von EG 8 zu EG 9a nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;243
+07;Jugendamt;36351;Beistandschaft;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.07;0.0;-0.07;0.0;;Minderung;HH2027_T1;243
+07;Jugendamt;36351;Beistandschaft;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.07;0.07;0.07;;Mehrung;HH2027_T1;243
+07;Jugendamt;36351;Beistandschaft;Arbeitnehmer;;SB Beurkundungen/ Unterhalt;08;2.0;0.0;-2.0;1.872;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;243
+07;Jugendamt;36352;Adoptionsvermittlung;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.01;0.01;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;244
+07;Jugendamt;36352;Adoptionsvermittlung;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.01;0.0;-0.01;0.01;;Minderung;HH2027_T1;244
+07;Jugendamt;36352;Adoptionsvermittlung;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.01;0.0;-0.01;0.0;;Minderung;HH2027_T1;244
+07;Jugendamt;36352;Adoptionsvermittlung;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.01;0.01;0.01;;Mehrung;HH2027_T1;244
+07;Jugendamt;36353;Jugendgerichtshilfen;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.01;0.01;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;245
+07;Jugendamt;36353;Jugendgerichtshilfen;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.01;0.0;-0.01;0.01;;Minderung;HH2027_T1;245
+07;Jugendamt;36353;Jugendgerichtshilfen;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.01;0.0;-0.01;0.0;;Minderung;HH2027_T1;245
+07;Jugendamt;36353;Jugendgerichtshilfen;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.01;0.01;0.01;;Mehrung;HH2027_T1;245
+07;Jugendamt;36354;Amtspflegschaft, Amtsvormundschaft;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.04;0.04;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;246
+07;Jugendamt;36354;Amtspflegschaft, Amtsvormundschaft;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.04;0.0;-0.04;0.04;;Minderung;HH2027_T1;246
+07;Jugendamt;36354;Amtspflegschaft, Amtsvormundschaft;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.04;0.0;-0.04;0.0;;Minderung;HH2027_T1;246
+07;Jugendamt;36354;Amtspflegschaft, Amtsvormundschaft;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.04;0.04;0.04;;Mehrung;HH2027_T1;246
+07;Jugendamt;36371;Bundeselterngeld;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsdirektor/-in;A15;0.0;0.05;0.05;0.0;1,000* KU A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung;Mehrung;HH2027_T1;248
+07;Jugendamt;36371;Bundeselterngeld;Beamte;Laufbahngruppe 2 - 2. Einstiegsamt;Kreisverwaltungsoberrat/-rätin;A14;0.05;0.0;-0.05;0.05;;Minderung;HH2027_T1;248
+07;Jugendamt;36371;Bundeselterngeld;Arbeitnehmer;;Geschäftsstellenleitung Jugendamt;09a;0.05;0.0;-0.05;0.0;;Minderung;HH2027_T1;248
+07;Jugendamt;36371;Bundeselterngeld;Arbeitnehmer;;Geschäftsstelle Amtsleitung Jugendamt;09a;0.0;0.05;0.05;0.05;;Mehrung;HH2027_T1;248
+08-1;Veterinär-u.Lebensmittelüberwachungsamt;12231;Lebensmittelüberwachung;Arbeitnehmer;;Handelsklassenkontrolleur/in;09a;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;161
+08-1;Veterinär-u.Lebensmittelüberwachungsamt;12231;Lebensmittelüberwachung;Arbeitnehmer;;Tiergesundheits-u. Handelskl. kontrolleur/-in;09a;0.0;1.0;1.0;0.769;;Mehrung;HH2027_T1;161
+08-1;Veterinär-u.Lebensmittelüberwachungsamt;12241;Tierseuchenbekämpfung und Tierschutz;Arbeitnehmer;;SGL Veterinärwesen;15;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;163
+08-1;Veterinär-u.Lebensmittelüberwachungsamt;12241;Tierseuchenbekämpfung und Tierschutz;Arbeitnehmer;;komm. SGL Veterinärwesen;15;0.0;1.0;1.0;1.0;;Mehrung;HH2027_T1;163
+08-2;Gesundheitsamt;41431;Gesundheitshilfe;Beamte;Laufbahngruppe 1 - 2. Einstiegsamt;Kreisamtsinspektor/-in;A9mD;1.0;0.0;-1.0;1.0;;Minderung;HH2027_T1;252
+08-2;Gesundheitsamt;41431;Gesundheitshilfe;Arbeitnehmer;;Psychiatriekoordinator/-in;11;0.0;1.0;1.0;0.0;;Mehrung;HH2027_T1;252
+08-2;Gesundheitsamt;41431;Gesundheitshilfe;Arbeitnehmer;;SB Projektfördermittel;09a;0.0;1.0;1.0;0.0;1,000* KU 09a 31.12.2026 von EG 5 zu EG 9a nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;252
+08-2;Gesundheitsamt;41431;Gesundheitshilfe;Arbeitnehmer;;Sozialmedizinische Assistenz;09a;0.0;1.0;1.0;0.0;1,000* KU 09a 31.12.2026 von EG 5 zu EG 9a nach Stellenbewertung;Mehrung;HH2027_T1;252
+08-2;Gesundheitsamt;41431;Gesundheitshilfe;Arbeitnehmer;;Sozialarbeiter/in;09a;0.769;0.0;-0.769;0.769;;Minderung;HH2027_T1;252
+08-2;Gesundheitsamt;41431;Gesundheitshilfe;Arbeitnehmer;;SB Projektfördermittel;05;1.0;0.0;-1.0;1.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;252
+08-2;Gesundheitsamt;41431;Gesundheitshilfe;Arbeitnehmer;;Medizinische/r Fachangestellte/r;05;2.569;1.569;-1.0;2.21;;Minderung;HH2027_T1;252
+08-2;Gesundheitsamt;41441;Gesundheitsschutz;Arbeitnehmer;;Hygieneinspektor/in;09a;9.0;9.769;0.769;7.974;;Mehrung;HH2027_T1;253
+09-1;Amt für Bauordnung und Denkmalschutz;51111;Räumliche Planung;Arbeitnehmer;;SB IT-Fachkoordination;09a;0.0;0.25;0.25;0.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;261
+09-1;Amt für Bauordnung und Denkmalschutz;51111;Räumliche Planung;Arbeitnehmer;;SB IT-Fachkoordination;05;0.25;0.0;-0.25;0.25;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;261
+09-1;Amt für Bauordnung und Denkmalschutz;52111;Aufgaben der Bauordnung und Bauaufsicht;Arbeitnehmer;;SB Bauaufsicht;11;2.0;3.0;1.0;2.0;1,000* KU 11 31.12.2026 von EG 6 zu EG 11 nach Aufgabenänderung;Mehrung;HH2027_T1;263
+09-1;Amt für Bauordnung und Denkmalschutz;52111;Aufgaben der Bauordnung und Bauaufsicht;Arbeitnehmer;;SB IT-Fachkoordination;09a;0.0;0.5;0.5;0.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;263
+09-1;Amt für Bauordnung und Denkmalschutz;52111;Aufgaben der Bauordnung und Bauaufsicht;Arbeitnehmer;;SB Koordinierung;06;2.0;1.0;-1.0;1.0;;Minderung;HH2027_T1;263
+09-1;Amt für Bauordnung und Denkmalschutz;52111;Aufgaben der Bauordnung und Bauaufsicht;Arbeitnehmer;;SB IT-Fachkoordination;05;0.5;0.0;-0.5;0.5;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;263
+09-1;Amt für Bauordnung und Denkmalschutz;52211;Wohnungsbauförderung;Arbeitnehmer;;SB IT-Fachkoordination;09a;0.0;0.05;0.05;0.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;264
+09-1;Amt für Bauordnung und Denkmalschutz;52211;Wohnungsbauförderung;Arbeitnehmer;;SB IT-Fachkoordination;05;0.05;0.0;-0.05;0.05;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;264
+09-1;Amt für Bauordnung und Denkmalschutz;52311;Denkmalschutz- und Denkmalpflege;Arbeitnehmer;;SB IT-Fachkoordination;09a;0.0;0.2;0.2;0.0;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;265
+09-1;Amt für Bauordnung und Denkmalschutz;52311;Denkmalschutz- und Denkmalpflege;Arbeitnehmer;;SB IT-Fachkoordination;05;0.2;0.0;-0.2;0.2;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;265
+09-2;Bauamt;11171;Immobilienmanagement;Beamte;Laufbahngruppe 1 - 2. Einstiegsamt;Kreisamtsinspektor/-in;A9mD;1.0;0.0;-1.0;1.0;;Minderung;HH2027_T1;154
+09-2;Bauamt;11171;Immobilienmanagement;Arbeitnehmer;;SB Versicherungen, Mieten und Pachten;09a;1.0;0.0;-1.0;1.0;;Minderung;HH2027_T1;154
+09-2;Bauamt;11171;Immobilienmanagement;Arbeitnehmer;;SB Objektmanagement;09a;0.0;4.0;4.0;0.0;1,000* KU 09a 31.12.2026 von EG 8 zu EG 9a nach Aufgabenänderung, 1,000* KU 09a 31.12.2026 von EG 7 zu EG 9a nach Aufgabenänderung;Mehrung;HH2027_T1;154
+09-2;Bauamt;11171;Immobilienmanagement;Arbeitnehmer;;SB Objektmanagement;08;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;154
+09-2;Bauamt;11171;Immobilienmanagement;Arbeitnehmer;;SB Objektmanagement;07;1.0;0.0;-1.0;1.0;;Minderung;HH2027_T1;154
+09-2;Bauamt;11171;Immobilienmanagement;Arbeitnehmer;;Büroassistenz Bauamt;05;0.0;0.3;0.3;0.0;;Mehrung;HH2027_T1;154
+09-2;Bauamt;11171;Immobilienmanagement;Arbeitnehmer;;Sekretär/in;05;0.3;0.0;-0.3;0.246;;Minderung;HH2027_T1;154
+09-2;Bauamt;11172;Hochbaumanagement;Arbeitnehmer;;Büroassistenz Bauamt;05;0.0;0.4;0.4;0.0;;Mehrung;HH2027_T1;155
+09-2;Bauamt;11172;Hochbaumanagement;Arbeitnehmer;;Sekretär/in;05;0.4;0.0;-0.4;0.328;;Minderung;HH2027_T1;155
+09-2;Bauamt;54211;Bau und Unterhaltung Kreisstraßen;Arbeitnehmer;;Büroassistenz Bauamt;05;0.0;0.3;0.3;0.0;;Mehrung;HH2027_T1;268
+09-2;Bauamt;54211;Bau und Unterhaltung Kreisstraßen;Arbeitnehmer;;Sekretär/in;05;0.3;0.0;-0.3;0.246;;Minderung;HH2027_T1;268
+09-3;Umweltamt;55211;Öffentliche Gewässer/ Wasserbaul. Anlagen;Arbeitnehmer;;SB Gewässerbau;09c;0.0;1.0;1.0;1.0;;Mehrung;HH2027_T1;270
+09-3;Umweltamt;55211;Öffentliche Gewässer/ Wasserbaul. Anlagen;Arbeitnehmer;;SB Wasserwirtschaftliche Maßnahmen;09c;1.0;0.0;-1.0;0.0;;Minderung;HH2027_T1;270
+09-3;Umweltamt;55411;Naturschutz und Landschaftspflege;Arbeitnehmer;;SB Naturschutz, Artenschutz;10;1.0;2.0;1.0;0.897;1,000* KU 10 31.12.2026 von EG 9a zu EG 10 nach Stellenbewertung;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;271
+09-3;Umweltamt;55411;Naturschutz und Landschaftspflege;Arbeitnehmer;;SB Naturschutz, Artenschutz;09a;1.0;0.0;-1.0;0.769;;Umbewertung (gleiche Funktion, andere Besoldungs-/Entgeltgruppe);HH2027_T1;271

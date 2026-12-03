@@ -221,6 +221,63 @@ mit PR #8 geladen. Diese Prüfung gehört zur Prüfung von PR #8.
 **Altbefund am Rand (unverändert seit #6):** In `planaenderung` trägt der Saldo „Investitionsplan“
 (850.700 = −2.879.400 + 3.730.100) den Teil „VE“. Er ist keine VE-Summe. Der einzige VE-Posten ist 3.060.100 (K 2267).
 
+## 10. Prüfung PR #22 – T7 Wirkungsmodell Leuna / Kreisumlage / FAG (Commit `d0fef55`, 03.12.2026)
+
+**Urteil: freigabefähig – ja.** Kein Zahlenfehler gefunden; eine Kennzeichnungs-Empfehlung (10.5).
+
+### 10.1 Belege B01–B42 gegen PDF/DB (Vollprüfung, keine Stichprobe)
+- B01–B03 Hebesätze 39/41/45 v. H.: HH2027_T1 S. 9 (§ 5 Satzung) und HH2027_ANL3 S. 2 ✓.
+- B04–B16 Umlagegrundlagen je Art, Summen, Kreisumlage gesamt/Leuna 2026/2027: HH2027_ANL3 S. 3; Leuna-Zeile auch
+  HH2027_T1 S. 29 (30.565.047 / 13.678.844 / +16.886.203) ✓.
+- B17/B18 und Konten 418200/411101: HH2027_T1 S. 765 und DB `wert` (Ergebnis 2025 177.070.329 / 0; Ansatz 2027
+  123.654.700 / 21.038.700) ✓. B19–B23: HH2027_T1 S. 28 ✓ (B23 = Zwischensumme ohne Investpauschale/Straßenbau).
+- B33–B35 (Anh. 2, Leuna-Zeile), B36–B39 (Anh. 1, Spalte Leuna) ✓. B41 51,50 % / Durchschnitt 40,76 % (ANL3 S. 4) ✓.
+  B42 −35.019,9 TEUR (ANL3 S. 8) ✓.
+- **Scan-Werte** (HH2027_ANL3_ANH3_1 S. 31/32, keine Textebene): Seitenbilder mit 200 dpi gerendert und visuell gelesen.
+  B24–B32 (Kreisumlage, GewSt-Umlage, Finanzkraftumlage 2023–2025), B40 (Defizit 2026 25.530.005,00), gebundene Mittel
+  Transferaufwand 2027 46.856.055,00 und Saldo 2023 176.322.141,95 – **alle ziffergenau** ✓. HINW-T7-01 damit erledigt.
+- Befunde BEF-T7-01 (Δ 14,0 TEUR), BEF-T7-02 (S. 7 „34.725,9 Mio.“, S. 9 „109,9 TEUR“) und BEF-T7-04 („vom 28.03.2024“,
+  ANL3 S. 1) im PDF bestätigt.
+
+### 10.2 Nachrechnung Kreisumlage aus Umlagegrundlagen × Hebesätzen
+| Jahr | 0,41 × (GrSt A+B, ESt, USt) + 0,45 × GewSt + 0,39 × SZW | Dokument (ANL3 S. 3 / T1 S. 765) | Δ |
+|---|---:|---:|---:|
+| 2025 | 177.070.337 | 177.070.329 | 8 |
+| 2026 | 110.155.337 | 110.155.329 | 8 |
+| 2027 | 123.654.740 | 123.654.730 | 10 |
+
+Differenzen aus Rundung je Gemeinde, unwesentlich. Zerlegung des Anstiegs 2026 → 2027 (SZW +8,91, GewSt +4,26, ESt +2,15,
+USt +0,34, GrSt B −1,83, GrSt A −0,32 Mio. EUR) nachgerechnet ✓. `wirkungsmodell.py` läuft fehlerfrei und erzeugt
+`wirkungsmodell.json` unverändert (reproduzierbar).
+
+### 10.3 Rechenbeispiel ±10 Mio. EUR und Normbezug
+Normtext gegen FAG LSA (R-Q02, Ausdruck MF, „Seite x von 15“) gelesen: § 12 Abs. 3 (90 %), Abs. 4 Satz 1 Nr. 1 (FAU 25 %
+bei mehr als 10 % Überschreitung), Abs. 4 Satz 2 (FAU als negative Schlüsselzuweisung), Nr. 2 (80 %), § 13 Abs. 5
+(Grundbetrag), § 14 Abs. 3 Nr. 2 und 4 (Normhebesatz GewSt 350 v. H. für kreisangehörige Gemeinden, Abzug der im
+vorvergangenen Jahr abgeführten GewSt-Umlage), § 15 (40 % der Steuerkraftmesszahlen und Schlüsselzuweisungen der Gemeinden),
+§ 19 Abs. 2 (SZW des vergangenen Jahres; negative Grundlage → Erstattungsanspruch) – **Zitate zutreffend** ✓.
+
+Arithmetik nachgerechnet: GewSt-Umlage 10 ÷ 3,5 × 0,35 = 1,00; SKZ 9,0; KU t+2 4,05; FAU 2,25; Kreis-SZW −2,43 (A) /
+−3,24 (B); KU t+3 −0,8775; Kreis netto +0,74 / −0,07; Leuna netto +3,58. Variante 470 v. H.: SKZ 6,70; 3,02 / 1,81 / 2,41 /
+0,65; netto +0,55 / −0,05; Leuna +5,22 ✓. Schwelle „Kreis-SZW = 0“: 4,05 − 0,88 = 3,17 ✓. Die Zeitlogik t → t+2 → t+3
+stimmt mit dem realen Verlauf überein: 2023 Spitze → 2025 KU 177,1 Mio. und SZW 0 → 2026 SZW-Grundlage −3,6 Mio.
+Annahmen (abundant, Kreis-SZW > 0, Hebesatz, Variante A/B, Grundbetrag) sind als [M] offengelegt; Variante A/B zu Recht
+offen (P-T7-02). GemFinRefG § 6 (Vervielfältiger 35 %) nicht gegen den Gesetzestext geprüft (Bundesrecht; plausibel).
+
+### 10.4 Aussagen 2025/2026/2027
+- 2025 KU 177,1 Mio. EUR, Kreis-SZW 0 EUR: HH2027_T1 S. 765 / S. 28 ✓.
+- 2026 „allein aus dem Grund mit 12,2 Mio. EUR belastet“: wörtlich HH2027_ANL3 S. 4 und HH2027_T1 S. 29 ✓ (als Zitat der
+  Verwaltung gekennzeichnet; 0,39 × 31,2 Mio. = 12,2 Mio. rechnerisch stimmig).
+- 2027 Leuna +16,9 Mio. EUR, „obwohl sich die Gewerbesteuererträge … nicht erhöht haben“: ANL3 S. 4 / T1 S. 29 ✓.
+
+### 10.5 Trennung Fakt / Norm / Modell / Bewertung
+Kennzeichnung [F]/[N]/[M]/[B] durchgängig vorhanden; die Bewertung (Abschnitt 6, „Schwankungsrisiko mit zwei Jahren
+Vorwarnzeit“) ist als [B] abgesetzt. **Empfehlung (nicht freigabehindernd):** In Abschnitt 4 trägt der Satz „Zwei Drittel des
+Zuwachses sind also das Abklingen der Leuna-FAU, nicht neue Steuerkraft“ die Marke [F berechnet]. Berechnet ist nur der
+SZW-Anteil (8,91 von 13,50 Mio. EUR = 66 %); dass er vollständig auf die Leuna-FAU zurückgeht, ist eine Zuordnung (die
+Verwaltung schreibt „hauptsächlich“, ANL3 S. 4). Vorschlag: „Rd. zwei Drittel des Zuwachses entfallen auf die Grundlage
+Schlüsselzuweisungen [F berechnet]; nach ANL3 S. 4 hauptsächlich Folge der Leuna-FAU [F/B].“
+
 ## Werkzeuge (Reproduktion)
 
 Aus einem Checkout von PR #6 (DB und PDFs), z. B.:

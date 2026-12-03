@@ -34,7 +34,10 @@
 4. Seit 2016 hat sich der Aufwand der zehn Hilfearten von 13,1 auf 37,3 Mio. EUR (Ist 2025) fast verdreifacht. Bis 2020 trugen
    mehr Fälle und höhere Kosten je Fall je etwa die Hälfte, seit 2020 allein die Kosten je Fall [R]. Die Ansätze lagen in fünf von
    sieben Jahren unter dem Ist, 2025 um 15 % (Abschnitt 1.1).
-5. Von zwölf geprüften Aussagen der Verwaltung sind sieben bestätigt und fünf teilweise zutreffend (Abschnitt 8). Beim Abgleich mit dem Landesrecht widerspricht das Produktblatt der UMA dem eigenen Wirkungskreis nach
+5. Je Einwohner stieg der Aufwand der zehn Hilfearten von 70 EUR (2016) auf 206 EUR (Ist 2025); die Kosten je Fall der großen
+   Hilfearten sind in sich stimmig, auffällig sind die ambulante Eingliederungshilfe, die Inobhutnahmen und die UMA-Kennzahl
+   (Abschnitt 1.2).
+6. Von zwölf geprüften Aussagen der Verwaltung sind sieben bestätigt und fünf teilweise zutreffend (Abschnitt 8). Beim Abgleich mit dem Landesrecht widerspricht das Produktblatt der UMA dem eigenen Wirkungskreis nach
    § 1 Abs. 3 KJHG-LSA (S. 649).
 
 ## 1 Teilhaushalt 07 Jugend (gesamt)
@@ -131,6 +134,71 @@ jedem Vorbericht (z. B. REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70); Abschnitt
 zählen die Fälle die im Monat laufenden Hilfen statt des Stichtags am Monatsende (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70);
 Zeitvergleiche über 2020/2021 enthalten diesen Bruch. Weichen Pläne beim gleichen Ist-Jahr voneinander ab, gilt der jüngste; die
 Abweichungen stehen in Abschnitt 12 und TABELLEN_VORJAHRE V3.
+
+## 1.2 Je Einwohner und je Fall: Normierung und Plausibilität
+
+Je Einwohner hat sich der Aufwand der zehn Hilfearten von 70 EUR im Ist 2016 auf 206 EUR im Ist 2025 fast verdreifacht; der
+Zuschussbedarf des Teilbudgets 07 (ohne Querbudgets) stieg von 179 EUR (Ist 2019) auf 289 EUR (Ist 2025) und soll 2027 355 EUR
+erreichen [R]. Die Einwohnerzahl sank in dieser Zeit nur leicht, von 185.951 auf 181.327 (−2 %; raw/text/2023_plan.txt
+(Teilextrakt) S. 31, S. 36) [R]; der Anstieg je Einwohner kommt also fast vollständig aus den Ausgaben. Treiber sind die Kosten je
+Fall: Ein Monat stationärer Hilfe zur Erziehung kostete im Ist 2016 3.145 EUR, im Ist 2025 6.525 EUR, das sind rund 78.300 EUR je
+Fall und Jahr (REG_2020_HH_Plan_Textfassung S. 57, S. 645) [R]. Die Prüfung nach fünf Regeln (Kleinzahl, gegenläufige Sprünge,
+Rangfolge stationär vor Pflege und ambulant, Stetigkeit, Planbezug) ergibt für die vier großen Hilfearten (Hilfen zur Erziehung
+ambulant, stationär, Vollzeitpflege; Eingliederungshilfe stationär) stimmige Werte: Stationär ist in jedem Jahr teurer als Pflege und
+ambulant, die Kosten je Fall steigen 2020 bis 2025 um 3 bis 13 % im Jahr, im Mittel aller zehn Hilfearten um 11 % [R].
+
+Auffällig [Muster] sind vier Punkte. Erstens steigt die ambulante Eingliederungshilfe je Fall seit 2020 um 19 % im Jahr (722 auf
+1.692 EUR im Monat), und der Ansatz 2027 setzt mit 2.258 EUR noch einmal 16 % im Jahr darauf (REG_2025_Beschluss_HH_Plan_Teil_I S. 73,
+S. 658) [R]; der Grund ist im Plan nicht genannt (Frage). Zweitens taugen die Kosten je Inobhutnahme in Einrichtungen nicht als Preis:
+Sie schwanken zwischen 1.813 und 9.715 EUR und bewegen sich in fünf von neun Jahren gegen die Fallzahl, weil der Aufwand eher an der
+Dauer der Inobhutnahmen hängt als an ihrer Zahl (TABELLEN_NORMIERUNG N4) [R]. Drittens kostet ein Monat ambulanter Hilfe zur
+Erziehung seit 2021 mehr als ein Monat Vollzeitpflege, vorher weniger; der Wechsel fällt mit der neuen Zählweise und mit sinkenden
+ambulanten Fallzahlen zusammen (333 auf 265; REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70, S. 645) [R]. Viertens passen bei den UMA
+Grundzahlen und Kennzahl nicht zusammen (S. 649): Aus 4.449.506 EUR für 65 Hilfen ergeben sich für das Ergebnis 2025 5.704 EUR je
+Hilfe und Monat, gedruckt sind 4.704 EUR, genau 1.000 EUR weniger [R]. 2025 kosteten 12 Inobhutnahmen 496.676 EUR, also 41.390 EUR
+je Inobhutnahme gegen 11.932 EUR bei 70 Inobhutnahmen im Ist 2024 (HH2026_T1 S. 657) [R]. Für das Jahr 2026 plante der Plan 2026 66
+Hilfen und 75 Inobhutnahmen, der Plan 2027 nennt für dasselbe Jahr 55 und 25, jeweils mit unveränderten Beträgen (HH2026_T1 S. 657,
+S. 649). Für den Kreishaushalt sind die UMA-Werte kaum relevant, weil das Land erstattet: 2025 kamen 4.809.851,70 EUR vom Land, das
+Produkt schloss mit −313.965,27 EUR (S. 650, 651).
+
+<!-- NORMIERUNG -->
+| Jahr | Einwohner | Zehn Hilfearten je Einwohner | Zuschuss Teilbudget 07 je Einwohner |
+|---|---:|---:|---:|
+| 2016 | 185.951 | 70 € | – |
+| 2019 | 183.815 | 117 € | 179 € |
+| 2020 | 183.434 | 136 € | 198 € |
+| 2023 | 183.974 | 159 € | 232 € |
+| 2024 | 182.451 | 174 € | 252 € |
+| 2025 | 181.327 | 206 € | 289 € |
+| 2026 Plan | 179.789 | 237 € | 331 € |
+| 2027 Plan | 178.534 | 261 € | 355 € |
+
+| Hilfeart | je Fall 2016 → 2025 | je Jahr 2020–25 | Einstufung |
+|---|---|---:|---|
+| HzE ambulant | 739 → 1.777 € je Monat | +13 % | plausibel |
+| HzE stationär | 3.145 → 6.525 € je Monat | +7 % | plausibel |
+| Vollzeitpflege Minderjährige | 868 → 1.603 € je Monat | +8 % | plausibel |
+| Junge Volljährige ambulant | 546 → 1.204 € je Monat | +10 % | nicht belastbar (Kleinzahl) – P1 Kleinzahl; P2 2020 (+19 % je Fall, −21 % Fälle); 2023 (+32 % je Fall, −17 % Fälle) |
+| Junge Volljährige stationär | 2.534 → 5.050 € je Monat | +3 % | nicht belastbar (Kleinzahl) – P1 Kleinzahl |
+| Junge Volljährige Vollzeitpflege | 983 → 1.396 € je Monat | +7 % | nicht belastbar (Kleinzahl) – P1 Kleinzahl |
+| Inobhutnahmen Einrichtung | 1.813 → 8.164 € je Fall | +23 % | auffällig – P2 2019 (−31 % je Fall, +13 % Fälle); 2020 (−26 % je Fall, +52 % Fälle); 2021 (+28 % je Fall, −46 % Fälle); 2024 (+91 % je Fall, −32 % Fälle); 2025 (−16 % je Fall, +82 % Fälle); P4 +23 % je Jahr (Mittel +11 %) |
+| Inobhutnahmen Pflegefamilie | 1.662 → 2.414 € je Fall | +16 % | nicht belastbar (Kleinzahl) – P1 Kleinzahl; P2 2017 (+30 % je Fall, −62 % Fälle); 2021 (−53 % je Fall, +67 % Fälle) |
+| Eingliederungshilfe ambulant | 622 → 1.692 € je Monat | +19 % | auffällig – P5 Ansatz 2027 +16 % je Jahr |
+| Eingliederungshilfe stationär | 5.522 → 8.323 € je Monat | +3 % | plausibel |
+
+Tabellen, Prüfregeln und Belege: [TABELLEN_NORMIERUNG.md](TABELLEN_NORMIERUNG.md) N1–N6 [R].
+<!-- /NORMIERUNG -->
+
+*Fragen an das Jugendamt:* Was treibt die Kosten je Fall der ambulanten Eingliederungshilfe? Wie lange dauern Inobhutnahmen im
+Mittel, und zählt die Fallzahl Zugänge oder laufende Fälle? Ist die UMA-Kennzahl 2025 (4.704 EUR) ein Druckfehler für 5.704 EUR,
+und warum sanken die UMA-Inobhutnahmen 2025 von 70 auf 12, ihr Aufwand aber nur um 41 % (835.260 auf 496.676 EUR) [R]?
+
+*Datenlage:* Die Einwohnerzahl steht in jedem Plan in der Tabelle „Entwicklung der Verschuldung“; alle Pläne nennen für dasselbe
+Ist-Jahr dieselbe Zahl. Für 2022 und 2023 steht in den Plänen 2025 bis 2027 derselbe Wert (183.974), der Plan 2025 nennt ihn mit
+„Stand 31.12.2022“ (REG_2025_Beschluss_HH_Plan_Teil_I S. 5, S. 30); 2023 ist also vermutlich fortgeschrieben. Nicht möglich waren
+der Zuschuss je Einwohner unter 21 Jahren und der Vergleich mit Landes- und Bundeswerten: Die Altersgliederung und die
+Kinder- und Jugendhilfestatistik (Statistisches Landesamt Sachsen-Anhalt, Destatis) liegen nicht im Repo, und die Statistikseiten
+sind aus der Cloud gesperrt. Mit einem Download über Christians Rechner lässt sich beides nachholen (TABELLEN_NORMIERUNG N2, N6).
 
 ## 2 Hilfen zur Erziehung (36331)
 
@@ -683,6 +751,11 @@ Diese Befunde sind an T2 gemeldet und stehen in der Tabelle `pruefung` der Daten
 - Im Ist 2025 weichen Vorbericht S. 81 und Produktblätter in vier Fällen um bis zu 601 EUR ab (Pflegekinder und Inobhutnahmen,
   S. 645, 652, 655). Die Planjahre stimmen überein.
 - Das Produkt 36363 gehört zum Teilhaushalt 07, ist aber keinem Amt zugeordnet (S. 15).
+- Auf S. 649 ergibt sich für das Ergebnis 2025 aus Aufwand und Fällen 5.704 EUR je UMA-Hilfe und Monat; gedruckt sind 4.704 EUR
+  (Abschnitt 1.2). Für 2026 nennt S. 649 55 Hilfen und 25 Inobhutnahmen, der Plan 2026 66 und 75 bei gleichen Beträgen
+  (HH2026_T1 S. 657).
+- Die Einwohnerzahl für 2023 ist in allen Plänen gleich der für 2022 (183.974, Stand 31.12.2022; S. 36,
+  REG_2025_Beschluss_HH_Plan_Teil_I S. 5, 30).
 
 **Befunde aus den Vorjahresplänen** (TABELLEN_VORJAHRE V3, V8; noch nicht an T2 gemeldet):
 - Im Plan 2025 wiederholen die Spalten „Ergebnis 2023“ bei den stationären Hilfen für junge Volljährige die Werte von 2022
@@ -717,6 +790,10 @@ Diese Befunde sind an T2 gemeldet und stehen in der Tabelle `pruefung` der Daten
   Fälle oder weniger Aufwand je Fall = günstig, unter 1 % neutral); sie ist kein Urteil über den Hilfebedarf. Daten für den Atlas:
   `out/zeitreihen_hilfearten.csv` und `.json`. Die Vorjahre 2016 bis 2022 stammen aus den Vorberichten der Pläne 2020 bis 2025, die
   Ansätze älterer Pläne stehen mit `in_hauptreihe = nein` in derselben Datei.
+- **Normierung** (`normierung.py`, Abschnitt 1.2): Einwohner aus der Tabelle „Entwicklung der Verschuldung“ der Vorberichte, Ist aus
+  dem jüngsten Plan, 2026/2027 Prognose des Plans 2027. Je Einwohner: Aufwand der zehn Hilfearten und Zuschussbedarf Teilbudget 07
+  ohne Querbudgets (ab 2019; der Plan 2020 grenzt das Teilbudget anders ab). Kosten je Fall werden mit fünf Regeln geprüft
+  (TABELLEN_NORMIERUNG N3); unter 20 Fällen im Mittel wird der Wert je Fall nicht bewertet.
 - **Vorjahre** liest `vorjahre.py` aus dem Bestand im Repo: Vorberichte HH 2020 (Textfassung), HH 2021 (Entwurf, Textfassung),
   HH 2022 und 2023 (Teilextrakte ohne Angabe des Planstands), HH 2024 (Kurzfassung, Beschluss), HH 2025 (Beschluss) mit 1. Nachtrag,
   HH 2026 (Beschluss, Vorbericht und Produktblätter) mit 1. Nachtrag. Jede Zahl wird per Suchmuster aus dem Seitentext gelesen, die

@@ -543,3 +543,4 @@ if __name__ == "__main__":
     import runpy
     runpy.run_path(str(HIER / "vorjahre.py"), run_name="__main__")
     runpy.run_path(str(HIER / "zeitreihen.py"), run_name="__main__")
+    runpy.run_path(str(HIER / "normierung.py"), run_name="__main__")

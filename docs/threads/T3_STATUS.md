@@ -44,6 +44,12 @@
   FC-02 nicht belegt → **bestätigt** (Ansätze verfehlen das Ist regelmäßig, meist nach unten), FC-14 (§ 12a KiFöG) nicht belegt →
   **teilweise** (Ansatz 2027 aus Konten nachrechenbar: 14,1 Mio. EUR), FC-07 mit UMA-Fallzahlen 2024/2025 ergänzt. Offene Stellen
   Kopf (Z. 5), Kita (Z. 506) und Methode (Z. 590/592) geschlossen. Neue Befunde in Abschnitt 12 (unten 9–13).
+- **Nachtschicht D3 (Christian 03.12. 21:46 über Ü): Normierung und Plausibilität.** Neues Skript `normierung.py` (läuft am Ende von
+  `auswertung.py`): Einwohner 2015–2027 aus der Tabelle „Entwicklung der Verschuldung“ aller Vorberichte (47 Werte, keine Abweichung
+  zwischen Plänen), Aufwand der zehn Hilfearten je Einwohner 2016–2027 (70 → 206 EUR Ist 2025 → 261 EUR Plan 2027), Zuschuss
+  Teilbudget 07 je Einwohner 2019–2027 (179 → 289 → 355 EUR), Kosten je Fall je Hilfeart 2016–2025 mit fünf Prüfregeln (P1 Kleinzahl,
+  P2 gegenläufiger Sprung, P3 Rangfolge, P4 Stetigkeit, P5 Planbezug) und UMA-Sonderprüfung S. 649. `BERICHT.md` Abschnitt 1.2 neu,
+  Auf einen Blick Punkt 5, Abschnitt 12 und 13 ergänzt; Tabellen in `TABELLEN_NORMIERUNG.md` (N1–N6).
 
 ## Ergebnisse (Dateien)
 | Datei | Inhalt |
@@ -58,6 +64,8 @@
 | `analysen/jugendhilfe/out/*.csv` | Hilfearten, Zerlegung, Produkte, Vorbericht S. 81, Stellen, Befunde |
 | `analysen/jugendhilfe/vorjahre.py`, `TABELLEN_VORJAHRE.md` | Vorjahre 2016–2025, Plan-Ist, Teilbudget 07, Entscheidungsspur, § 12a KiFöG (V1–V9) |
 | `analysen/jugendhilfe/out/vorjahre_hilfearten.csv`, `budget07.csv`, `plan_ist_hilfearten.csv`, `zerlegung_langfrist.csv`, `kita_landkreiszuweisung.csv`, `vorjahre_abweichungen.csv`, `grafiken/plan_ist_jugendhilfe.svg` | Daten der Vorjahre (lang, mit Beleg) |
+| `analysen/jugendhilfe/normierung.py`, `TABELLEN_NORMIERUNG.md` | Einwohner, je Einwohner, Kosten je Fall mit Prüfregeln, UMA-Prüfung (N1–N6) |
+| `analysen/jugendhilfe/out/einwohner.csv`, `je_einwohner.csv`, `plausibilitaet_je_fall.csv`, `uma_pruefung.csv` | Daten der Normierung (mit Beleg) |
 | `analysen/jugendhilfe/out/jugendhilfe_atlas.json` | Datenpaket für die Ansicht „Schwerpunkt Jugendhilfe“ im Haushaltsatlas (T2) |
 
 ## Befunde (→ T0, für `docs/05_OFFENE_PUNKTE.md`)
@@ -79,14 +87,20 @@ Fakten aus der Quelle, keine Bewertung. Details: `analysen/jugendhilfe/out/befun
 12. HH2026_T1: Vorbericht S. 78 und Produktblatt S. 653 weichen bei HzE 2025/2026 ab (2026: 30,9 vs. 29,7 Mio. EUR; stationär 2025
     19,3 vs. 17,3 Mio. EUR). Vermutung: Vorbericht mit Nachtrag 2025 und Änderungen zum Entwurf (HH2026_ANL2), Produktblätter ohne → Kämmerei.
 13. Ansatz 2024 Teilbudget 07: 43.754,0 TEUR (REG_2024… Kurzfassung S. 63) vs. 43.672,8 TEUR (REG_2025… S. 65).
+14. HH2027_T1 S. 649: UMA Ergebnis 2025 4.449.506 € / 65 Hilfen = 5.704 €/Monat [R], gedruckt 4.704 € (genau 1.000 € weniger).
+    Plan 2026: S. 649 55 Hilfen/25 Inobhutnahmen, HH2026_T1 S. 657 66/75 bei gleichen Beträgen. UMA-IO 2025: 12 Fälle, 41.390 € je IO
+    (2024: 70, 11.932 €) → Frage Jugendamt.
+15. Einwohner Ist 2023 = Ist 2022 = 183.974 in HH 2025–2027 (REG_2025… S. 5 „Stand 31.12.2022“, S. 30; HH2027_T1 S. 36): 2023 vermutlich
+    fortgeschrieben.
+16. Ambulante Eingliederungshilfe: je Fall +19 % je Jahr 2020–2025, Ansatz 2027 nochmals +16 % je Jahr (REG_2025… S. 73, HH2027_T1
+    S. 658); Grund im Plan nicht genannt → Frage Jugendamt.
 
 ## Nächster Schritt
 - PR Textmuster/Faktencheck: Prüfung durch P, danach Merge durch P. Faktencheck-Stufen ggf. in den Atlas übernehmen (T2, `faktencheck_zitate.csv`).
 - JSON-Format `out/jugendhilfe_atlas.json` stabil halten (T2 baut die Atlas-Ansicht darauf); neue Felder nur zusätzlich.
 - Ansicht „Schwerpunkt Jugendhilfe“ im Haushaltsatlas mit T2 abstimmen (Datenpaket liegt vor).
 - PR Nachtschicht (Vorjahre): Prüfung und Merge durch P; T2 über verlängerte Zeitreihen informieren (Format unverändert).
-- D3 (Christian 03.12. 22:46 über Ü): Kosten je Fall plausibilisieren mit öffentlichen Vergleichswerten (Statistisches Landesamt,
-  Destatis), Zuschuss je Einwohner unter 21 Jahren, wenn die Einwohnerzahl belegt ist.
+- D3 erledigt bis auf zwei Punkte (unten); liegt im Nacht-PR #117 (Branch-Vorgabe: nur `claude/project-thread-21oyrv`).
 
 **Nicht lösbar in der Nachtschicht (Grund):**
 - Beschlussfassungen HH 2021, 2022, 2023 fehlen als PDF (nur Entwurf 2021 als Textfassung, 2022/2023 als Teilextrakte ohne
@@ -97,6 +111,10 @@ Fakten aus der Quelle, keine Bewertung. Details: `analysen/jugendhilfe/out/befun
   Eingliederungshilfe stammen die Werte 2026 aus den Produktblättern.
 - Unterhaltsvorschuss, Kita-Elternbeiträge und UMA: Fallreihen erst ab Ist 2023/2024 (ältere Vorberichte haben andere
   Tabellenformen); als Nächstes möglich, wenn gewünscht.
+- D3 externe Vergleichswerte und Einwohner unter 21 Jahren: Statistisches Landesamt Sachsen-Anhalt (Statistischer Bericht 6K501
+  „Kinder- und Jugendhilfe … Ausgaben“ 2023; Bevölkerung nach Altersjahren je Kreis) und Destatis sind aus der Cloud gesperrt
+  (statistischebibliothek.de, statistik.sachsen-anhalt.de, destatis.de, regionalstatistik.de; Test 03.12.2026). Weg: Download über
+  Christians Rechner nach `raw/pdf`, dann Abgleich je Hilfeart (Ausgaben ÷ Hilfen) und Zuschuss je Einwohner unter 21 mit Seitenbeleg.
 - Jahresabschlüsse 2023/2024 weisen keine Hilfearten und kein Teilbudget ohne Querbudgets aus; ein Abgleich Ist (JA) gegen
   „Ergebnis“-Spalte ist für diese Größen nicht möglich.
 

@@ -1,0 +1,48 @@
+jahr,art,einwohner,dokument_id,seite,in_hauptreihe
+2015,Ist,186431,raw/text/2022_plan.txt (Teilextrakt),34,ja
+2016,Ist,185951,raw/text/2022_plan.txt (Teilextrakt),34,nein
+2017,Ist,185494,raw/text/2022_plan.txt (Teilextrakt),34,nein
+2018,Ist,184582,raw/text/2022_plan.txt (Teilextrakt),34,nein
+2019,Ist,183815,raw/text/2022_plan.txt (Teilextrakt),34,nein
+2020,Ist,183434,raw/text/2022_plan.txt (Teilextrakt),34,nein
+2021,Plan,182014,raw/text/2022_plan.txt (Teilextrakt),34,nein
+2022,Plan,180990,raw/text/2022_plan.txt (Teilextrakt),34,nein
+2016,Ist,185951,raw/text/2023_plan.txt (Teilextrakt),31,ja
+2017,Ist,185494,raw/text/2023_plan.txt (Teilextrakt),31,nein
+2018,Ist,184582,raw/text/2023_plan.txt (Teilextrakt),31,nein
+2019,Ist,183815,raw/text/2023_plan.txt (Teilextrakt),31,nein
+2020,Ist,183434,raw/text/2023_plan.txt (Teilextrakt),31,nein
+2021,Ist,182814,raw/text/2023_plan.txt (Teilextrakt),31,nein
+2022,Plan,180990,raw/text/2023_plan.txt (Teilextrakt),31,nein
+2023,Plan,179900,raw/text/2023_plan.txt (Teilextrakt),31,nein
+2017,Ist,185494,REG_2024_Beschluss_HH_Plan_Kurzfassung,30,ja
+2018,Ist,184582,REG_2024_Beschluss_HH_Plan_Kurzfassung,30,nein
+2019,Ist,183815,REG_2024_Beschluss_HH_Plan_Kurzfassung,30,nein
+2020,Ist,183434,REG_2024_Beschluss_HH_Plan_Kurzfassung,30,nein
+2021,Ist,182814,REG_2024_Beschluss_HH_Plan_Kurzfassung,30,nein
+2022,Ist,183974,REG_2024_Beschluss_HH_Plan_Kurzfassung,30,nein
+2023,Plan,179900,REG_2024_Beschluss_HH_Plan_Kurzfassung,30,nein
+2024,Plan,178748,REG_2024_Beschluss_HH_Plan_Kurzfassung,30,nein
+2018,Ist,184582,REG_2025_Beschluss_HH_Plan_Teil_I,30,ja
+2019,Ist,183815,REG_2025_Beschluss_HH_Plan_Teil_I,30,nein
+2020,Ist,183434,REG_2025_Beschluss_HH_Plan_Teil_I,30,nein
+2021,Ist,182814,REG_2025_Beschluss_HH_Plan_Teil_I,30,nein
+2022,Ist,183974,REG_2025_Beschluss_HH_Plan_Teil_I,30,nein
+2023,Ist,183974,REG_2025_Beschluss_HH_Plan_Teil_I,30,nein
+2024,Plan,178748,REG_2025_Beschluss_HH_Plan_Teil_I,30,nein
+2025,Plan,177541,REG_2025_Beschluss_HH_Plan_Teil_I,30,nein
+2019,Ist,183815,HH2026_T1,32,ja
+2020,Ist,183434,HH2026_T1,32,ja
+2021,Ist,182814,HH2026_T1,32,nein
+2022,Ist,183974,HH2026_T1,32,nein
+2023,Ist,183974,HH2026_T1,32,nein
+2024,Ist,182451,HH2026_T1,32,nein
+2025,Plan,180954,HH2026_T1,32,nein
+2026,Plan,179789,HH2026_T1,32,nein
+2021,Ist,182814,HH2027_T1,36,ja
+2022,Ist,183974,HH2027_T1,36,ja
+2023,Ist,183974,HH2027_T1,36,ja
+2024,Ist,182451,HH2027_T1,36,ja
+2025,Ist,181327,HH2027_T1,36,ja
+2026,Plan,179789,HH2027_T1,36,ja
+2027,Plan,178534,HH2027_T1,36,ja

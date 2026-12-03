@@ -21,10 +21,17 @@ sys.path.insert(0, str(ROOT / "tests"))
 from orte import load_orte  # noqa: E402
 from hhlib import page_texts, sha256  # noqa: E402
 
-DB = ROOT / "db" / "haushalt.sqlite"
-D = ROOT / "data" / "hh2027"
+# Je Haushaltsjahr eine eigene DB (gleiches Schema), damit bestehende Auswertungen ohne planjahr-Filter
+# unverändert bleiben. 2027 = Vorlage BV 062/2026 (E-013); 2026 = Beschluss BV 871/2025, Nachtrag 1 als planaenderung.
+JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
+         2026: dict(db="haushalt_2026.sqlite", stand="Beschluss", t1="HH2026_T1")}
+PLANJAHR = int(sys.argv[1]) if len(sys.argv) > 1 else 2027
+CFG = JAHRE[PLANJAHR]
+DB = ROOT / "db" / CFG["db"]
+D = ROOT / "data" / f"hh{PLANJAHR}"
+DOKS = ROOT / "data" / f"dokumente_{PLANJAHR}.csv"
 STAND = {"Beschlussvorlage": "Vorlage"}  # E-013
-PLANJAHR, PLANSTAND = 2027, "Vorlage"  # E-013: Planstand der BV 062/2026 heißt „Vorlage“
+PLANSTAND, T1 = CFG["stand"], CFG["t1"]
 
 
 def rows(name):
@@ -41,7 +48,7 @@ def f(x):
 
 
 def load_dokumente(con):
-    for r in csv.DictReader(open(ROOT / "data" / "dokumente_2027.csv")):
+    for r in csv.DictReader(open(DOKS)):
         p = ROOT / r["datei"]
         texts = page_texts(p)
         leer = sum(1 for t in texts if len(t.strip()) < 30)
@@ -61,7 +68,7 @@ def load_dokumente(con):
                     con.execute("INSERT OR REPLACE INTO seite (dokument_id,seite,verfahren,text) VALUES (?,?,?,?)",
                                 (r["dokument_id"], o["seite"], "ocr-tesseract", o["text"]))
     # Übrige Quellen nur registrieren (keine Datenaufnahme der Vorjahre)
-    known = {r["datei"] for r in csv.DictReader(open(ROOT / "data" / "dokumente_2027.csv"))}
+    known = {r["datei"] for r in csv.DictReader(open(DOKS))}
     for sub, mf in (("pdf", ROOT / "raw" / "pdf" / "MANIFEST.csv"), ("text", ROOT / "raw" / "text" / "MANIFEST.csv")):
         if not mf.exists():
             continue
@@ -94,7 +101,7 @@ def load_struktur(con):
         budgets.setdefault(p["budget_kz"], (p["budget_bez"], int(p["seite_von"])))
     for kz, (bez, s) in budgets.items():
         con.execute("INSERT INTO budget (budget_kz,haushaltsjahr,bezeichnung,art,dokument_id,seite) VALUES (?,?,?,?,?,?)",
-                    (kz, PLANJAHR, bez, "Fachbudget", "HH2027_T1", s))
+                    (kz, PLANJAHR, bez, "Fachbudget", T1, s))
     for p in prods:
         rb = by.get((p["produkt_nr"], "Rechtsbindungsgrad"))
         pv = by.get((p["produkt_nr"], "Produktverantwortung"))
@@ -106,7 +113,7 @@ def load_struktur(con):
         con.execute("""INSERT INTO produkt (produkt_nr,haushaltsjahr,bezeichnung,budget_kz,verantwortung,personaleinsatz_vbe,
                        rechtsbindungsgrad,dokument_id,seite_von,seite_bis) VALUES (?,?,?,?,?,?,?,?,?,?)""",
                     (p["produkt_nr"], PLANJAHR, p["bezeichnung"], p["budget_kz"], pv["text"] if pv else None, vbe,
-                     re.sub(r"\s+", " ", rb["text"]) if rb else None, "HH2027_T1", int(p["seite_von"]), int(p["seite_bis"])))
+                     re.sub(r"\s+", " ", rb["text"]) if rb else None, T1, int(p["seite_von"]), int(p["seite_bis"])))
     # Ämter/Stabsstellen (Berechtigungsbudgets) und Querbudgets mit Produktzuordnung
     for r in rows("aemter.csv"):
         con.execute("INSERT INTO budget (budget_kz,haushaltsjahr,bezeichnung,art,zuordnung_roh,dokument_id,seite) VALUES (?,?,?,?,?,?,?)",
@@ -153,7 +160,7 @@ def load_werte(con):
                      int(r["zeile_id"]), f"{r['anlage']}, Druckbild {r['roh']}"))
     # Anlage 2: Änderungsliste als Differenzposten zur Vorlage (E-013: kein eigener Planstand „Entwurf“ in wert;
     # Gegenüberstellung je Position in der Sicht v_aenderung_vorlage)
-    for r in rows("aenderungen_entwurf.csv"):
+    for r in (rows("aenderungen_entwurf.csv") if (D / "aenderungen_entwurf.csv").exists() else []):
         con.execute("""INSERT INTO planaenderung VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                     (r["dokument_id"], int(r["seite"]), PLANJAHR, "Entwurf", PLANSTAND, r["abschnitt"], r["teil"],
                      n(r["budget_kz"]), n(r["produkt_nr"]), n(r["sachkonto"]), n(r["massnahme_nr"]), n(r["erlaeuterung"]),
@@ -185,7 +192,7 @@ def load_kennzahlen(con):
         con.execute("INSERT INTO kennzahl VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                     (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, None, r["tabelle"], None,
                      r["kennzahl"], int(r["jahr"]), "Vorbericht", float(r["wert"]), r["einheit"], r["roh"]))
-    for r in rows("gemeinden_saldo.csv"):
+    for r in (rows("gemeinden_saldo.csv") if (D / "gemeinden_saldo.csv").exists() else []):
         con.execute("INSERT INTO gemeinde_wert VALUES (?,?,?,?,?,?,?,?,?,?)",
                     (r["dokument_id"], int(r["seite"]), r["gemeinde"], r["merkmal"], int(r["jahr"]), r["art"],
                      float(r["wert_teur"]), "TEUR", r["roh"], n(r["hinweis"])))
@@ -247,7 +254,8 @@ def main():
     load_kennzahlen(con)
     load_suchindex(con)
     load_orte(con)
-    load_aufgabenart(con)
+    if PLANJAHR == 2027:
+        load_aufgabenart(con)  # Einstufung T5 gilt bisher nur für 2027
     con.execute("INSERT INTO seitensuche(seitensuche) VALUES ('rebuild')")
     con.execute("INSERT INTO textsuche(textsuche) VALUES ('rebuild')")
     con.commit()

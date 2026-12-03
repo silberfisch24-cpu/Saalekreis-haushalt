@@ -1,0 +1,150 @@
+dokument_id,budget_kz,budget_bez,produkt_nr,bezeichnung,seite_von,seite_bis
+HH2026_T1,01,Verwaltungssteuerung,11111,"Verwaltungssteuerung, Kreistag",292,294
+HH2026_T1,01,Verwaltungssteuerung,11112,Beschäftigtenvertretung,295,297
+HH2026_T1,01,Verwaltungssteuerung,11114,Demografiebeauftragter,298,300
+HH2026_T1,01,Verwaltungssteuerung,11122,Rechnungsprüfung,301,304
+HH2026_T1,01,Verwaltungssteuerung,11183,Kommunikation/Öffentlichkeitsarbeit,305,307
+HH2026_T1,01,Verwaltungssteuerung,57311,Wirtschaftliche Unternehmen,308,309
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11115,Controlling,314,315
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11121,Finanzmanagement,316,318
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11132,Vergabestelle,319,321
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11141,Personalmanagement,322,324
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11142,Rechtsangelegenheiten,325,327
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11151,Kommunalaufsicht,328,330
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11161,Informationsverarbeitung,331,333
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11162,Stabsstelle Organisation,334,336
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11163,Datenschutz,337,338
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",11164,Stabsstelle für Informationssicherheit und Informationsfreiheit,339,340
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",12121,Wahlen,341,343
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",12211,Öffentliche Ordnungsangelegenheiten und Gewerbewesen,344,346
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",12212,"Jagd- und Fischereiwesen, Waffen",347,349
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",12271,Personenstand,350,352
+HH2026_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",51151,Grundstücksneuordnung und grundstücksbezogene,353,355
+HH2026_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12251,Angelegenheiten des Straßenverkehrs,360,362
+HH2026_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12261,"Fahrerlaubnisse, Kfz-Angelegenheiten",363,365
+HH2026_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12621,Brandschutz,366,368
+HH2026_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12711,Rettungsdienst,369,371
+HH2026_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12811,Katastrophenschutz,372,374
+HH2026_T1,04,Schulen und Sport,21611,"Sekundarschule ""Quer-Bunt"" - teilweise gebundene",380,383
+HH2026_T1,04,Schulen und Sport,21612,"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule",384,386
+HH2026_T1,04,Schulen und Sport,21613,"Sekundarschule ""Saale-Elster-Auen"" Schkopau",387,389
+HH2026_T1,04,Schulen und Sport,21615,"Sekundarschule ""August Bebel""",390,393
+HH2026_T1,04,Schulen und Sport,21616,Sekundarschule Unteres Geiseltal,394,397
+HH2026_T1,04,Schulen und Sport,21619,"Sekundarschule ""Johann Wolfgang von Goethe"" - offene",398,400
+HH2026_T1,04,Schulen und Sport,21620,"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule",401,403
+HH2026_T1,04,Schulen und Sport,21621,"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule",404,406
+HH2026_T1,04,Schulen und Sport,21622,"Sekundarschule ""An der Doppelkapelle"" - teilgebundene",407,409
+HH2026_T1,04,Schulen und Sport,21624,"Sekundarschule ""An der Weinstraße"" - teilweise gebundene",410,413
+HH2026_T1,04,Schulen und Sport,21625,"Sekundarschule ""Am Petersberg"" - vollständig gebundene",414,416
+HH2026_T1,04,Schulen und Sport,21711,"Gymnasium ""J. G. Herder""",417,419
+HH2026_T1,04,Schulen und Sport,21712,Domgymnasium - offene Ganztagsschule,420,422
+HH2026_T1,04,Schulen und Sport,21713,Burgstadt Gymnasium Querfurt,423,425
+HH2026_T1,04,Schulen und Sport,21714,Burg-Gymnasium Wettin,426,429
+HH2026_T1,04,Schulen und Sport,21715,Gymnasium Landsberg - teilweise gebundene Ganztagsschule,430,432
+HH2026_T1,04,Schulen und Sport,21911,Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -,433,435
+HH2026_T1,04,Schulen und Sport,21912,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -",436,438
+HH2026_T1,04,Schulen und Sport,21913,"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule",439,441
+HH2026_T1,04,Schulen und Sport,21914,"Gemeinschaftsschule ""Würdetal"" Teutschenthal",442,444
+HH2026_T1,04,Schulen und Sport,22111,Schule am Südpark Förderschule (L),445,447
+HH2026_T1,04,Schulen und Sport,22116,"Förderschule ""Heinrich Kielhorn"" Großkayna",448,450
+HH2026_T1,04,Schulen und Sport,22117,Regenbogenschule Landsberg,451,454
+HH2026_T1,04,Schulen und Sport,22118,GB Schule Merseburg/ Mücheln,455,457
+HH2026_T1,04,Schulen und Sport,23111,Berufsbildende Schulen des Landkreises Saalekreis,458,460
+HH2026_T1,04,Schulen und Sport,24111,Schülerbeförderung,461,463
+HH2026_T1,04,Schulen und Sport,24211,Ausbildungsförderung,464,466
+HH2026_T1,04,Schulen und Sport,24321,Zentrale schulbezogene Leistungen,467,470
+HH2026_T1,04,Schulen und Sport,24322,IT Schulen/Medienzentrum,471,473
+HH2026_T1,04,Schulen und Sport,26311,"Kreismusikschule ""Johann Joachim Quantz"" Merseburg",474,476
+HH2026_T1,04,Schulen und Sport,26312,"Kreismusikschule ""Johann Joachim Quantz"" Außenstelle Querfurt",477,479
+HH2026_T1,04,Schulen und Sport,26313,"Kreismusikschule ""Carl Loewe"" Halle",480,482
+HH2026_T1,04,Schulen und Sport,27111,Kreisvolkshochschule Saalekreis,483,486
+HH2026_T1,04,Schulen und Sport,36711,Schülerwohnheim Leuna,487,489
+HH2026_T1,04,Schulen und Sport,36712,Schülerwohnheim Burg Wettin,490,492
+HH2026_T1,04,Schulen und Sport,42411,Merseburger Rischmühlen-Halle,493,495
+HH2026_T1,04,Schulen und Sport,42412,Mehrzweckhalle Querfurt,496,498
+HH2026_T1,04,Schulen und Sport,42413,Turnhalle Dürerstraße Merseburg,499,501
+HH2026_T1,04,Schulen und Sport,42414,Sporthalle Wettin,502,504
+HH2026_T1,04,Schulen und Sport,42415,Sporthalle Landsberg,505,507
+HH2026_T1,04,Schulen und Sport,42416,Zweifeldsporthalle Bad Dürrenberg,508,510
+HH2026_T1,05,Kultur,25211,Kulturhistorisches Museum Schloss Merseburg,514,516
+HH2026_T1,05,Kultur,25212,Burg Querfurt,517,520
+HH2026_T1,05,Kultur,25213,Kreisbauernmuseum,521,523
+HH2026_T1,05,Kultur,28121,Kulturförderung,524,526
+HH2026_T1,05,Kultur,42111,Förderung des Sports,527,528
+HH2026_T1,05,Kultur,53611,Breitband,529,530
+HH2026_T1,05,Kultur,57111,Wirtschaftsförderung,531,533
+HH2026_T1,05,Kultur,57511,Tourismus,534,536
+HH2026_T1,06,Soziales,12272,Staatsangehörigkeitsangelegenheiten,542,544
+HH2026_T1,06,Soziales,12281,Aufenthalt von Ausländern,545,547
+HH2026_T1,06,Soziales,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),548,550
+HH2026_T1,06,Soziales,31121,Hilfe zur Pflege (7. Kap. SGB XII),551,553
+HH2026_T1,06,Soziales,31141,Hilfe zur Gesundheit (5. Kap. SGB XII),554,556
+HH2026_T1,06,Soziales,31151,Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und,557,559
+HH2026_T1,06,Soziales,31161,Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.,560,564
+HH2026_T1,06,Soziales,31211,Leistungen für Unterkunft und Heizung,565,567
+HH2026_T1,06,Soziales,31221,Eingliederungsleistungen,568,569
+HH2026_T1,06,Soziales,31231,Einmalige Leistungen,570,571
+HH2026_T1,06,Soziales,31241,Arbeitslosengeld II (ohne KdU)/Optionsgemeinde,572,573
+HH2026_T1,06,Soziales,31251,Eingliederungsleistungen/Optionsgemeinde,574,575
+HH2026_T1,06,Soziales,31261,Leistungen für Bildung und Teilhabe nach § 28 SGB II,576,577
+HH2026_T1,06,Soziales,31311,Leistungen in besonderen Fällen nach § 2 AsylbLG,578,581
+HH2026_T1,06,Soziales,31321,Grundleistungen nach § 3 AsylbLG,582,585
+HH2026_T1,06,Soziales,31322,ZAST Grundleistungen nach § 3 AsylbLG - notwendiger,586,587
+HH2026_T1,06,Soziales,31331,"Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4",588,590
+HH2026_T1,06,Soziales,31332,"ZAST Leistungen bei Krankheit, Schwangerschaft und Geburt",591,592
+HH2026_T1,06,Soziales,31341,Arbeitsangelegenheiten nach § 5 AsylbLG,593,594
+HH2026_T1,06,Soziales,31342,ZAST Arbeitsangelegenheiten nach § 5 AsylbLG,595,596
+HH2026_T1,06,Soziales,31351,Sonstige Leistungen nach § 6 AsylbLG,597,599
+HH2026_T1,06,Soziales,31352,ZAST Sonstige Leistungen nach § 6 AsylbLG,600,601
+HH2026_T1,06,Soziales,31411,Eingliederungshilfe nach SGB IX,602,604
+HH2026_T1,06,Soziales,33111,Förderung von Trägern der Wohlfahrtspflege: laufende,605,607
+HH2026_T1,06,Soziales,34311,Betreuungsleistungen,608,610
+HH2026_T1,06,Soziales,34411,Hilfen für politische Häftlinge,611,612
+HH2026_T1,06,Soziales,34511,Leistungen für Bildung und Teilhabe nach BKGG,613,615
+HH2026_T1,06,Soziales,34611,Wohngeld,616,618
+HH2026_T1,06,Soziales,35171,Sonstige soziale Angelegenheiten - Schuldnerberatung,619,621
+HH2026_T1,06,Soziales,35172,Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung,622,624
+HH2026_T1,06,Soziales,54711,ÖPNV,625,627
+HH2026_T1,07,Jugend,34111,Unterhaltsvorschussleistungen,633,635
+HH2026_T1,07,Jugend,36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,636,639
+HH2026_T1,07,Jugend,36231,Internationale Jugendarbeit,640,642
+HH2026_T1,07,Jugend,36251,Sonstige Jugendarbeit,643,645
+HH2026_T1,07,Jugend,36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",646,648
+HH2026_T1,07,Jugend,36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",649,651
+HH2026_T1,07,Jugend,36331,Hilfen zur Erziehung,652,656
+HH2026_T1,07,Jugend,36332,Hilfen für unbegleitete minderjährige Flüchtlinge,657,659
+HH2026_T1,07,Jugend,36341,"Hilfen für junge Volljährige, Inobhutnahme",660,662
+HH2026_T1,07,Jugend,36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",663,665
+HH2026_T1,07,Jugend,36343,Eingliederungshilfe für seelisch behinderte Kinder und,666,668
+HH2026_T1,07,Jugend,36351,Beistandschaft,669,671
+HH2026_T1,07,Jugend,36352,Adoptionsvermittlung,672,673
+HH2026_T1,07,Jugend,36353,Jugendgerichtshilfen,674,675
+HH2026_T1,07,Jugend,36354,"Amtspflegschaft, Amtsvormundschaft",676,678
+HH2026_T1,07,Jugend,36363,Ausgaben für sonstige Maßnahmen,679,680
+HH2026_T1,07,Jugend,36371,Bundeselterngeld,681,683
+HH2026_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",12231,Lebensmittelüberwachung,688,690
+HH2026_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",12232,Schlachttier- und Fleischuntersuchung,691,693
+HH2026_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",12241,Tierseuchenbekämpfung und Tierschutz,694,696
+HH2026_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41411,Gesundheitsförderung,697,701
+HH2026_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41431,Gesundheitshilfe,702,706
+HH2026_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41441,Gesundheitsschutz,707,710
+HH2026_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41442,Impfzentrum,711,712
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",11131,Zentrale Dienste,717,719
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",11171,Immobilienmanagement,720,723
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",11172,Hochbaumanagement,724,725
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",11182,Bürgerinformationsdienste,726,727
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",12622,Brandsicherheitsschauen/-schutzprüfung,728,729
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",51111,Räumliche Planung,730,731
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",52111,Aufgaben der Bauordnung und Bauaufsicht,732,734
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",52211,Wohnungsbauförderung,735,736
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",52311,Denkmalschutz und Denkmalpflege,737,739
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",53710,Abfallwirtschaft,740,743
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",53711,BgA duale Systeme,744,746
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",54211,Bau und Unterhaltung der Kreisstraßen,747,749
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",55211,Öffentliche Gewässer / Wasserbauliche Anlagen,750,752
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",55411,Naturschutz und Landschaftspflege,753,755
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",55511,Land- und Forstwirtschaft,756,758
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",56141,Immissionsschutz,759,761
+HH2026_T1,09,"Räumliche Planung, Bauen und Umwelt",56151,"Altlastbedingte Gefahren, Bodenschutz und Abfall",762,764
+HH2026_T1,10,Zentrale Finanzleistungen,61111,"Steuern, allgemeine Zuweisungen, allgemeine Umlagen",768,769
+HH2026_T1,10,Zentrale Finanzleistungen,61211,Sonstige allgemeine Finanzwirtschaft,770,771

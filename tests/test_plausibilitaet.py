@@ -24,7 +24,7 @@ def ergebnisplan_identitaeten(con):
     out = []
     g = collections.defaultdict(dict)
     for e, s, z, j, a, v, sei in con.execute("""SELECT ebene, schluessel, zeile_nr, jahr, art, betrag_eur, seite FROM wert
-            WHERE plan='Ergebnisplan' AND ebene IN ('gesamt','budget','produkt') AND planstand='Vorlage'"""):
+            WHERE plan='Ergebnisplan' AND ebene IN ('gesamt','budget','produkt') AND planstand=(SELECT MIN(planstand) FROM wert)"""):
         g[(e, s, j, a)][z] = (v, sei)
     bad, n = [], 0
     for k, z in g.items():
@@ -48,7 +48,7 @@ def summen_hierarchie(con):
     q = """SELECT k.produkt_nr, k.zeile_nr, k.jahr, k.art, ROUND(SUM(k.betrag_eur),2), p.betrag_eur, p.seite
            FROM wert k JOIN wert p ON p.ebene='produkt' AND p.produkt_nr=k.produkt_nr AND p.zeile_nr=k.zeile_nr
                 AND p.jahr=k.jahr AND p.art=k.art AND p.plan='Ergebnisplan' AND p.planstand=k.planstand
-           WHERE k.ebene='konto' AND k.plan='Ergebnisplan' AND k.planstand='Vorlage'
+           WHERE k.ebene='konto' AND k.plan='Ergebnisplan' AND k.planstand=(SELECT MIN(planstand) FROM wert)
            GROUP BY k.produkt_nr, k.zeile_nr, k.jahr, k.art"""
     res = con.execute(q).fetchall()
     bad = [r for r in res if abs(r[4] - r[5]) > TOL]
@@ -56,7 +56,7 @@ def summen_hierarchie(con):
                   f"{len(res)} Produktzeilen mit Konten geprüft, {len(bad)} Abweichungen" + (f"; z. B. {bad[:3]}" if bad else "")))
     # Produktzeilen ohne Konten trotz Betrag
     q = """SELECT p.produkt_nr, p.zeile_nr, p.jahr, p.betrag_eur, p.seite FROM wert p
-           WHERE p.ebene='produkt' AND p.plan='Ergebnisplan' AND p.planstand='Vorlage' AND p.betrag_eur<>0
+           WHERE p.ebene='produkt' AND p.plan='Ergebnisplan' AND p.planstand=(SELECT MIN(planstand) FROM wert) AND p.betrag_eur<>0
              AND p.zeile_nr NOT IN (9,17,18,21,22,25)
              AND NOT EXISTS (SELECT 1 FROM wert k WHERE k.ebene='konto' AND k.produkt_nr=p.produkt_nr AND k.zeile_nr=p.zeile_nr
                              AND k.jahr=p.jahr AND k.art=p.art AND k.planstand=p.planstand)"""
@@ -70,11 +70,11 @@ def summen_hierarchie(con):
                 continue
             q = f"""SELECT {'u.budget_kz' if ober == 'budget' else "'gesamt'"}, u.zeile_nr, u.bereich, u.jahr, u.art,
                           ROUND(SUM(u.betrag_eur),2) FROM wert u
-                    WHERE u.ebene='{unter}' AND u.plan='{plan}' AND u.planstand='Vorlage'
+                    WHERE u.ebene='{unter}' AND u.plan='{plan}' AND u.planstand=(SELECT MIN(planstand) FROM wert)
                     GROUP BY 1,2,3,4,5"""
             sums = {r[:5]: r[5] for r in con.execute(q)}
             q2 = f"""SELECT {'budget_kz' if ober == 'budget' else "'gesamt'"}, zeile_nr, bereich, jahr, art, betrag_eur, seite FROM wert
-                     WHERE ebene='{ober}' AND plan='{plan}' AND planstand='Vorlage'"""
+                     WHERE ebene='{ober}' AND plan='{plan}' AND planstand=(SELECT MIN(planstand) FROM wert)"""
             obs = {r[:5]: (r[5], r[6]) for r in con.execute(q2)}
             if plan == "Finanzplan" and ober == "gesamt":
                 # Teilfinanzpläne (Zeilen 1–16 je Abschnitt) → Gesamtfinanzplan (durchnummeriert 1–30)
@@ -103,7 +103,7 @@ def finanzplan_identitaeten(con):
     bad, rund, n = [], [], 0
     g = collections.defaultdict(dict)
     for e, s, b, z, j, a, v in con.execute("""SELECT ebene, schluessel, bereich, zeile_nr, jahr, art, betrag_eur FROM wert
-            WHERE plan='Finanzplan' AND ebene IN ('budget','gesamt') AND planstand='Vorlage'"""):
+            WHERE plan='Finanzplan' AND ebene IN ('budget','gesamt') AND planstand=(SELECT MIN(planstand) FROM wert)"""):
         g[(e, s, b if e == "budget" else "", j, a)][z] = v
     for k, z in g.items():
         v = lambda i: z.get(i, 0)
@@ -230,13 +230,13 @@ def stellenplan(con):
         return con.execute(f"SELECT ROUND(SUM(anzahl),3) FROM stelle WHERE {where} AND jahr=? AND art=?", (jahr, art)).fetchone()[0] or 0
     for bereich in ("Kernverwaltung", "Sondervermögen"):
         for teil in ("Beamte", "Arbeitnehmer"):
-            for jahr, art in ((2027, "Soll"), (2026, "Soll"), (2026, "Ist-Besetzung")):
+            for jahr, art in ((PJ, "Soll"), (PJ - 1, "Soll"), (PJ - 1, "Ist-Besetzung")):
                 d = s(f"bereich='{bereich}' AND stellenart='{teil}' AND zeilentyp='Detail'", jahr, art)
                 r = con.execute(f"""SELECT anzahl, seite FROM stelle WHERE bereich='{bereich}' AND stellenart='{teil}' AND zeilentyp='Summe'
                                     AND jahr=? AND art=? ORDER BY seite DESC LIMIT 1""", (jahr, art)).fetchone()
                 ok = r is not None and abs(d - r[0]) <= TOL_STELLEN
                 out.append(_r("Summenprüfung", f"Stellenplan {bereich} {teil} {art} {jahr}: Σ Zeilen = Summenzeile", ok,
-                              f"Σ {d} / gedruckt {r and r[0]}", dokument_id="HH2027_T1", seite=r and r[1]))
+                              f"Σ {d} / gedruckt {r and r[0]}", dokument_id=T1, seite=r and r[1]))
     # Teilpläne je Produkt
     bad = []
     for org, teil, jahr, art, d in con.execute("""SELECT organisation, stellenart, jahr, art, ROUND(SUM(anzahl),3) FROM stelle
@@ -248,7 +248,7 @@ def stellenplan(con):
     out.append(_r("Summenprüfung", "Stellenplan-Teilpläne: Σ Zeilen = „Insgesamt“ je Produkt", not bad, f"{len(bad)} Abweichungen {bad[:5]}"))
     # Σ Teilpläne = Gesamtstellenplan (Kernverwaltung + Sondervermögen)
     for teil in ("Beamte", "Arbeitnehmer"):
-        for jahr, art in ((2027, "Soll"), (2026, "Soll"), (2026, "Ist-Besetzung")):
+        for jahr, art in ((PJ, "Soll"), (PJ - 1, "Soll"), (PJ - 1, "Ist-Besetzung")):
             tp = s(f"bereich='Teilplan' AND stellenart='{teil}' AND zeilentyp='Detail'", jahr, art)
             gs = s(f"bereich IN ('Kernverwaltung','Sondervermögen') AND stellenart='{teil}' AND zeilentyp='Detail'", jahr, art)
             out.append(_r("Abgleich", f"Stellenplan: Σ Teilpläne = Gesamtstellenplan ({teil}, {art} {jahr})", abs(tp - gs) <= 0.02,
@@ -262,17 +262,17 @@ def stellenplan(con):
         if doppelt(h):
             dop["innen" if 278 <= seite <= 280 else "aussen"].add(seite)
     out.append(_r("Extraktion", "Stellenplan-Anlage S. 278–280: Vermerke nicht doppelt aus dem Textlayer", not dop["innen"],
-                  f"Seiten mit Doppelung: {sorted(dop['innen'])}", dokument_id="HH2027_T1", seite=278))
+                  f"Seiten mit Doppelung: {sorted(dop['innen'])}", dokument_id=T1, seite=278))
     out.append(_r("Extraktion", "Stellenplan: gedruckte Doppelvermerke erhalten (S. 173 21611, S. 248 36371)", {173, 248} <= dop["aussen"],
-                  f"Seiten mit zwei gleichlautenden Vermerken: {sorted(dop['aussen'])}", dokument_id="HH2027_T1", seite=173))
+                  f"Seiten mit zwei gleichlautenden Vermerken: {sorted(dop['aussen'])}", dokument_id=T1, seite=173))
     # Nachwuchs/Projekt/befristet: Summenzeilen
     for teil in ("Projektstellen", "Befristete Stellen"):
-        d = s(f"bereich='Nachwuchs' AND stellenart='{teil}' AND zeilentyp='Detail'", 2027, "Soll")
-        r = con.execute(f"SELECT anzahl, seite FROM stelle WHERE bereich='Nachwuchs' AND stellenart='{teil}' AND zeilentyp='Summe' AND jahr=2027").fetchone()
-        out.append(_r("Summenprüfung", f"Stellenplan-Anlage {teil} 2027: Σ Zeilen = Summenzeile", r is not None and abs(r[0] - d) <= 0.0015 + 0.001,
-                      f"Σ {d} / gedruckt {r and r[0]}", dokument_id="HH2027_T1", seite=r and r[1]))
+        d = s(f"bereich='Nachwuchs' AND stellenart='{teil}' AND zeilentyp='Detail'", PJ, "Soll")
+        r = con.execute(f"SELECT anzahl, seite FROM stelle WHERE bereich='Nachwuchs' AND stellenart='{teil}' AND zeilentyp='Summe' AND jahr={PJ}").fetchone()
+        out.append(_r("Summenprüfung", f"Stellenplan-Anlage {teil} {PJ}: Σ Zeilen = Summenzeile", r is not None and abs(r[0] - d) <= 0.0015 + 0.001,
+                      f"Σ {d} / gedruckt {r and r[0]}", dokument_id=T1, seite=r and r[1]))
     # Vorbericht-Übersicht (Text) gegen Stellenplan
-    vb = " ".join(t for (t,) in con.execute("SELECT text FROM seite WHERE dokument_id='HH2027_T1' AND seite BETWEEN 19 AND 94 AND verfahren='pdfplumber'"))
+    vb = " ".join(t for (t,) in con.execute(f"SELECT text FROM seite WHERE dokument_id='{T1}' AND seite BETWEEN 19 AND 94 AND verfahren='pdfplumber'"))
     vb = re.sub(r"\s+", " ", vb)
     for label, where, teil in (("Planstellen Beamte", "bereich='Kernverwaltung' AND stellenart='Beamte'", None),
                                ("Planstellen Beamte Sondervermögen", "bereich='Sondervermögen' AND stellenart='Beamte'", None),
@@ -283,10 +283,10 @@ def stellenplan(con):
         if not m:
             out.append(_r("Abgleich", f"Vorbericht Stellenübersicht „{label}“", False, "Zeile im Vorbericht nicht gefunden"))
             continue
-        v2027 = float(m.group(1).split()[-1].replace(",", "."))
-        r = con.execute(f"SELECT anzahl, seite FROM stelle WHERE {where} AND zeilentyp='Summe' AND jahr=2027 AND art='Soll' ORDER BY seite DESC").fetchone()
-        out.append(_r("Abgleich", f"Vorbericht Stellenübersicht „{label.replace(chr(92), '').replace('[-–]', '–')}“ 2027 = Stellenplan", r is not None and abs(r[0] - v2027) <= 0.001,
-                      f"Vorbericht {v2027} / Stellenplan {r and r[0]}", dokument_id="HH2027_T1", seite=r and r[1]))
+        vpj = float(m.group(1).split()[-1].replace(",", "."))
+        r = con.execute(f"SELECT anzahl, seite FROM stelle WHERE {where} AND zeilentyp='Summe' AND jahr={PJ} AND art='Soll' ORDER BY seite DESC").fetchone()
+        out.append(_r("Abgleich", f"Vorbericht Stellenübersicht „{label.replace(chr(92), '').replace('[-–]', '–')}“ {PJ} = Stellenplan", r is not None and abs(r[0] - vpj) <= 0.001,
+                      f"Vorbericht {vpj} / Stellenplan {r and r[0]}", dokument_id=T1, seite=r and r[1]))
     return out
 
 
@@ -697,7 +697,13 @@ def vorbericht_jugendhilfe(con):
     return out
 
 
+PJ, T1 = 2027, "HH2027_T1"  # Planjahr der geprüften DB; wird in alle_pruefungen aus der DB gesetzt
+
+
 def alle_pruefungen(con):
+    global PJ, T1
+    PJ = con.execute("SELECT MIN(planjahr) FROM wert").fetchone()[0] or 2027
+    T1 = f"HH{PJ}_T1"
     res = []
     for fn in (ergebnisplan_identitaeten, summen_hierarchie, finanzplan_identitaeten, abgleich_vorlage, abgleich_anl2,
                stellenplan, vollstaendigkeit, anlagen, anlagen_summen, massnahmen_zuordnung, aemter, geografie_aufgabenart, vorbericht_jugendhilfe,
@@ -707,7 +713,7 @@ def alle_pruefungen(con):
 
 
 if __name__ == "__main__":
-    con = sqlite3.connect(ROOT / "db" / "haushalt.sqlite")
+    con = sqlite3.connect(ROOT / "db" / (sys.argv[1] if len(sys.argv) > 1 else "haushalt.sqlite"))
     res = alle_pruefungen(con)
     fehler = [r for r in res if r["ergebnis"] != "ok" and r["art"] in ("Summenprüfung", "Abgleich", "Vollständigkeit", "Zuordnung")]
     for r in res:

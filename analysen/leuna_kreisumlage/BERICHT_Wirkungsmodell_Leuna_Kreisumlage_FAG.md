@@ -1,7 +1,7 @@
 # Wirkungsmodell: Gewerbesteuer Leuna, Umlagen an Land/Bund und Kreis, Finanzausgleich (HH 2027)
 
 > Thread T7 · Stand 03.12.2026 · Datenbasis: `db/haushalt.sqlite` (HH 2027, BV 062/2026, Planstand Vorlage) und
-> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B42). Nachrechnung und
+> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B70; B58–B70 aus Quellen der Stadt Leuna, des Landes und des StaLa, Stand 03.12.2026). Nachrechnung und
 > Rechenbeispiel: [`wirkungsmodell.py`](wirkungsmodell.py), Ausgabe [`wirkungsmodell.json`](wirkungsmodell.json).
 >
 > Kennzeichnung: **[F]** Fakt (Dokument + Seite) · **[N]** Normtext (Quelle unten) · **[M]** Modellannahme / Einstufung
@@ -22,8 +22,10 @@
    Weniger Schlüsselzuweisungen für den Saalekreis heißt mehr für die anderen Landkreise, die Finanzausgleichsumlage Leunas
    fließt in die Schlüsselmasse aller kreisangehörigen Gemeinden des Landes. Echte Mehreinnahmen für Land und Bund
    entstehen nur über die Gewerbesteuerumlage. [N][M]
-5. **Lücken:** Hebesatz Gewerbesteuer Leuna 2025 nicht amtlich belegt; FAG 2027 (Übergangs-FAG) nicht beschlossen;
-   Bedarfs-/Steuerkraftmesszahlen Leunas und des Kreises liegen nicht vor (Abschnitt 7).
+5. **Stand der offenen Punkte (03.12.2026):** Leunas Gewerbesteuer-Hebesatz beträgt 2026 und 2027 amtlich 350 v. H.
+   (der Pressewert 470 v. H. ist nicht bestätigt). Ein FAG 2027 ist nicht in Kraft. Leuna plant die Gewerbesteuer von
+   71,6 Mio. EUR (Ergebnis 2024) auf 16,6 Mio. (2026) und 20,25 Mio. EUR (2027). Offen bleibt, wie das Statistische
+   Landesamt die Umlagekraftmesszahl rechnet; die Grundlagen sind nur der Verwaltung zugänglich (Abschnitt 7). [F]
 
 ## 2. Die Beteiligten und die Geldflüsse (Schema)
 
@@ -59,7 +61,7 @@ so auch der Vorbericht: Grundlage 2027 ist die Kassenstatistik 2025, HH2027_T1 S
 | Kreisumlage | Vomhundertsätze der Umlagegrundlagen: Schlüsselzuweisungen des vergangenen Jahres und Steuerkraftzahlen; negative Grundlage führt zu einem Erstattungsanspruch der Gemeinde. Erhoben, soweit die sonstigen Erträge des Kreises nicht ausreichen; Sätze für jedes Jahr in der Haushaltssatzung. | § 19 Abs. 1–2 FAG [N] (Q2, S. 11); § 99 Abs. 3 Satz 1–2 KVG LSA [N] (Q5) |
 | Abwägung und Mindestausstattung (neu) | Vor der Festsetzung ermittelt der Kreis den Finanzbedarf der Gemeinden und wägt ihn **gleichrangig** mit dem eigenen ab. Er stellt sicher, dass die finanzielle Mindestausstattung gewahrt ist. Das gilt als gewahrt, wenn in **neun Jahren** (das Festsetzungsjahr und die acht Jahre davor) (1) höchstens ein Viertel der Gemeinden „durch die Festsetzung der Umlagesätze“ weniger als drei ausgeglichene Salden aus laufender Verwaltungstätigkeit hat und (2) keine Gemeinde ausschließlich unausgeglichene Salden hat. Auswertung in Abschnitt 6a. | § 99 Abs. 3 Satz 3–6 KVG LSA i. d. F. G v. 17.12.2025 (GVBl. LSA S. 834) [N] (Q5) |
 | Hebesätze Saalekreis 2027 | 45 v. H. SKZ Gewerbesteuer; 41 v. H. übrige Steuerkraftzahlen; 39 v. H. Schlüsselzuweisungen (unverändert seit 2011). | HH2027_T1 S. 9; HH2027_ANL3 S. 2 [F] (B01–B03) |
-| Fester Rahmen | Finanzausgleichsmasse und Teilmassen sind feste Beträge (für 2024–2026 beziffert); Grundbetrag wird so gesetzt, dass die Masse aufgebraucht wird. Für 2027 ff. nicht beschlossen. | § 2 Abs. 1 und 3, § 12 Abs. 1, § 13 Abs. 5 FAG [N]; HH2027_T1 S. 27 [F] |
+| Fester Rahmen | Finanzausgleichsmasse und Teilmassen sind feste Beträge (für 2024–2026 beziffert); Grundbetrag wird so gesetzt, dass die Masse aufgebraucht wird. Für 2027 ff. nicht beschlossen (Stand 03.12.2026: letzte Änderung 25.02.2025, B69). | § 2 Abs. 1 und 3, § 12 Abs. 1, § 13 Abs. 5 FAG [N]; HH2027_T1 S. 27 [F] |
 
 Hinweis zur Praxis [F]: Der Kreis rechnet die FAU tatsächlich in die Umlagegrundlage „Schlüsselzuweisungen“ ein
 („Schlüsselzuweisungen abzüglich der Finanzausgleichsumlage“, HH2027_ANL3 S. 4; Grundlage 2026 = −3.643.109 EUR, B08).
@@ -72,6 +74,7 @@ Hinweis zur Praxis [F]: Der Kreis rechnet die FAU tatsächlich in die Umlagegrun
 | 2025 (= 2023 + 2) | Umlagegrundlage SKZ Gewerbesteuer aller Gemeinden 270,3 Mio. EUR (B04). Daraus folgt eine **Kreisumlage von 177,1 Mio. EUR** (B17). Zugleich **Schlüsselzuweisung an den Kreis 0 EUR** (B18; 2024: 21,9 Mio. EUR, B19). Leuna zahlt Finanzkraftumlage 46,3 Mio. EUR (vorläufig, B32), Saldo lfd. Verwaltungstätigkeit −61,5 Mio. EUR, Jahresergebnis −72,4 Mio. EUR (B34, B37). |
 | 2026 (= 2023 + 3) | Die FAU Leunas 2025 drückt die Umlagegrundlage „Schlüsselzuweisungen“ auf **−3,6 Mio. EUR** (−31,2 Mio. EUR ggü. Vorjahr); die Kreisumlage 2026 wird „allein aus dem Grund mit 12,2 Mio. EUR belastet“ (HH2027_ANL3 S. 4; B08). Kreisumlage 2026 gesamt 110,2 Mio. EUR (B13), Leuna 13,7 Mio. EUR (B15). |
 | 2027 | Grundlage SZW wieder +19,2 Mio. EUR, SKZ Gewerbesteuer +9,5 Mio. EUR (weniger GewSt-Umlage 2025 abgezogen). Die Kreisumlage steigt dadurch auf 123,7 Mio. EUR (+13,5 Mio. EUR), **Leuna +16,9 Mio. EUR**, „obwohl sich die Gewerbesteuererträge von 2024 zu 2025 nicht erhöht haben“ (HH2027_ANL3 S. 3–4; HH2027_T1 S. 29). |
+| Sicht Leuna (eigener Haushalt 2026/2027) | Gewerbesteuer Ergebnis 2024 71,6 Mio. EUR, Plan 2025 51,2 Mio., 2026 16,6 Mio. (inkl. rd. 7 Mio. Rückzahlung), 2027 20,25 Mio. EUR (B60–B63). Leuna begründet den Einbruch ab 2026 mit Gestaltungen der großen Steuerzahler (Haushaltsplan Leuna PDF-S. 42). Kreisumlage lt. Leuna: 2024 28,5 Mio., Plan 2025 84,1 Mio., 2027 30,95 Mio. EUR (B64–B66). Der Einbruch 2026 erreicht den Kreis nach der Regel t+2 erst **2028**. [F][M] |
 
 **Nachrechnung (Prüfung der Datenbasis):** Mit den Hebesätzen B01–B03 und den Umlagegrundlagen B04–B12 ergibt sich die
 Kreisumlage auf den Euro genau (Rundungsdifferenz 8–10 EUR aus der Rundung je Gemeinde):
@@ -94,8 +97,9 @@ der Schlüsselzuweisungen je Gemeinde liegt nicht vor. [B]
 **Annahmen [M]:** (a) Leuna bleibt „abundant“ (Steuerkraftmesszahl > 110 % der Bedarfsmesszahl) – belegt dadurch, dass
 Leuna 2018–2025 in jedem Jahr Finanzkraftumlage zahlte (Leuna-Schreiben, HH2027_ANL3_ANH3_1 S. 31); (b) der Kreis
 erhält Schlüsselzuweisungen (wie 2026/2027, B20–B21), d. h. seine Umlagekraftmesszahl liegt unter der Bedarfsmesszahl;
-(c) Sätze und Normen wie FAG-Fassung 2024–2026; (d) keine Rückwirkung über den Grundbetrag (siehe unten); (e) Hebesatz
-Leuna 350 v. H. (= FAG-Normhebesatz; Rechnung wird damit übersichtlich). Variante mit 470 v. H. unten.
+(c) Sätze und Normen wie FAG-Fassung 2024–2026 (ein FAG 2027 ist zum 03.12.2026 nicht in Kraft, B69); (d) keine
+Rückwirkung über den Grundbetrag (siehe unten); (e) Hebesatz Leuna 350 v. H. – amtlich für 2026 und 2027
+(Haushaltssatzung Leuna § 5, B58–B59) und zugleich FAG-Normhebesatz.
 
 Pro 10 Mio. EUR Istaufkommen ergibt sich bei 350 v. H. ein Grundbetrag von 2,857 Mio. EUR und daraus eine
 Gewerbesteuerumlage von 1,0 Mio. EUR. Die Steuerkraftzahl beträgt dann 10,0 − 1,0 = **9,0 Mio. EUR**.
@@ -115,15 +119,14 @@ Gewerbesteuerumlage von 1,0 Mio. EUR. Die Steuerkraftzahl beträgt dann 10,0 −
 Bei **−10 Mio. EUR** gelten alle Beträge mit umgekehrtem Vorzeichen (Kreisumlage t+2 −4,05; Schlüsselzuweisung +2,43 bzw.
 +3,24; Kreisumlage t+3 +0,88), solange keine Schwelle überschritten wird (siehe unten).
 
-**Variante Hebesatz 470 v. H.** (laut einer Presseangabe der aktuelle Satz Leunas, nicht amtlich belegt, Abschnitt 7):
-Steuerkraftzahl je 10 Mio. Ist nur 6,70 Mio. (weil die Steuerkraft mit 350 v. H. normiert wird), Gewerbesteuerumlage 0,74.
-Kreisumlage t+2 +3,02; Schlüsselzuweisung −1,81 (A) / −2,41 (B); Kreisumlage t+3 −0,65; **Kreis netto +0,55 (A) / −0,05 (B)**;
-Leuna netto +5,22 Mio. EUR. Je höher Leunas Hebesatz, desto mehr bleibt bei Leuna und desto weniger erreicht den Kreis. [M]
+**Hebesatz:** Die frühere Variante mit 470 v. H. (Presseangabe Q4) entfällt; Leunas Haushaltssatzung 2026/2027 setzt
+350 v. H. fest (B58–B59). Allgemein gilt: Ein Hebesatz über 350 v. H. ließe mehr bei Leuna und weniger beim Kreis. [M]
 
 **Variante A oder B?** § 15 FAG bemisst die Umlagekraftmesszahl an den „Schlüsselzuweisungen der kreisangehörigen
 Gemeinden gemäß § 12“; § 12 Abs. 4 Satz 2 setzt die FAU als negative Schlüsselzuweisung fest. Daraus folgt Variante A
-(FAU mindert die Umlagekraft). Ob das Statistische Landesamt so rechnet, ist **nicht belegt** – Bescheid bzw.
-Berechnungsgrundlage des Landesamts für den Saalekreis wäre nötig. [M, offen P-T7-02]
+(FAU mindert die Umlagekraft). Ob das Statistische Landesamt so rechnet, ist **nicht belegt**: Die Berechnungsgrundlagen
+stehen nur im geschützten Bereich des Kommunalen Infoportals des Landesamts, der Kommunen und Aufsicht vorbehalten ist
+(B70). Die Kämmerei des Kreises kann sie dort abrufen. [M, offen P-T7-02]
 
 **Was das Rechenbeispiel nicht enthält [M]:**
 - *Grundbetrag-Effekt:* Die Schlüsselmasse der Landkreise ist fest; sinkt die Zuweisung an den Saalekreis, steigt rechnerisch
@@ -243,10 +246,12 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 
 | ID | Gegenstand | Stand |
 |---|---|---|
-| P-T7-01 | **Hebesatz Gewerbesteuer Leuna** 2023–2025 (bestimmt Umlage- und Steuerkraftfaktor). In BV 062/2026 nicht enthalten; Anl. 3 S. 4 sagt nur „bis 2021 unter“ 350 v. H. Presse nennt 470 v. H. und geplante 520 v. H. ab 2027 (Q4, unbestätigt). Quelle: Hebesatzsatzung Leuna bzw. StaLa „Realsteuervergleich“ – aus der Cloud nicht abrufbar/gefunden. | offen |
-| P-T7-02 | Rechnet das StaLa die FAU in die Umlagekraftmesszahl ein (Variante A/B)? Bedarfsmesszahl und Umlagekraftmesszahl des Saalekreises 2026/2027 fehlen; Steuerkraft- und Bedarfsmesszahl Leunas fehlen. | offen |
-| P-T7-03 | FAG 2027 / Übergangs-FAG 2027/2028 (= P-R04). Websuche 03.12.2026 ohne Beleg für einen Beschluss; Sätze (§§ 12, 14, 15) können sich ändern. | offen |
-| P-T7-04 | Gewerbesteuer-Istaufkommen Leuna je Jahr (nur indirekt über GewSt-Umlage ableitbar, die zeitlich verschoben gebucht wird). | offen |
+| P-T7-01 | **Hebesatz Gewerbesteuer Leuna:** 350 v. H. für 2026 und 2027 (Haushaltssatzung Leuna § 5, B58–B59, Q6). Der Pressewert 470/520 v. H. (Q4) ist damit nicht bestätigt; das Rechenbeispiel rechnet nur noch mit 350 v. H. Offen bleibt der genaue Satz 2022–2025 (Anl. 3 S. 4: „bis 2021 unter“ 350 v. H.); für das Modell ohne Belang, solange er bei 350 liegt. | weitgehend geklärt |
+| P-T7-02 | Rechnet das StaLa die FAU in die Umlagekraftmesszahl ein (Variante A/B)? Die Berechnungsgrundlagen liegen nur im geschützten Bereich des StaLa-Infoportals (B70, Q8). Nächster Schritt: Kämmerei des Kreises (Festsetzungsbescheid FAG 2026, vorläufige Berechnung 2027). | offen, öffentlich nicht klärbar |
+| P-T7-03 | **FAG 2027:** Zum 03.12.2026 ist kein FAG 2027 in Kraft; aktuellste Fassung mit letzter Änderung vom 25.02.2025, Beträge nur bis 2026 (B69, Q7). Die Kreisplanung 2027 beruht auf vorläufigen StaLa-Zahlen (B21). Sätze (§§ 12, 14, 15) können sich noch ändern. | geklärt (Stand 03.12.2026) |
+| P-T7-04 | **Gewerbesteuer Leuna:** Ergebnis 2024 71.567.249 EUR; Plan 2025 51,2 Mio., 2026 16,6 Mio. (inkl. rd. 7 Mio. Rückzahlung), 2027 20,25 Mio. EUR (B60–B63, Q6). Ist 2023 und Ist 2025 sind darin nicht enthalten. | teilweise geklärt |
+| BEF-T7-06 | Kreisumlage Leuna 2027: Leuna plant 30.950.271 EUR (B66), der Kreis 30.565.047 EUR (B16), Δ 385.224 EUR. Vermutlich andere Planungsstände (Leunas Haushalt vom Dez. 2025). | Befund |
+| BEF-T7-07 | Umlage an das Land 2024: Leunas Haushaltsplan nennt als Ergebnis 12.515.848 EUR (B67), das Leuna-Schreiben eine Finanzkraftumlage von 25.899.968 EUR (B31). Ursache (Periodenabgrenzung, Rückstellung, Lesefehler im Scan) offen. | Befund, an P |
 | BEF-T7-01 | Saldo lfd. Verwaltungstätigkeit Leuna 2023: Anh. 2 nennt 176.308,1 TEUR, das Leuna-Schreiben 176.322.141,95 EUR (Δ 14,0 TEUR). | Befund |
 | BEF-T7-02 | Anl. 3 S. 7: „34.725,9 Mio. EUR“ – gemeint TEUR (vgl. S. 6). Anl. 3 S. 9: „geplant waren 109,9 TEUR“ – gemeint Mio. EUR (Ansatz 2026 109.887.400 EUR, DB). | Befund (Druckfehler) |
 | BEF-T7-03 | Anh. 1 (Dateiname „…Hebesaetze-KU“) hat 7 Seiten; S. 5–7 sind leer (nur Seitenzahl). Eine Hebesatz-/Kreisumlage-Tabelle je Gemeinde ist im Dokument nicht enthalten. | Befund |
@@ -264,6 +269,15 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   (Seite = PDF-Seite).
 - Q5 KVG LSA, zuletzt geändert durch Art. 1 G v. 17.12.2025 (GVBl. LSA S. 834), § 99 Abs. 3 und § 98 Abs. 3 mit Fußnote, = R-Q14,
   Wortlaut in `docs/recht/WORTLAUT_AUSZUEGE.md` (Thread R, PR #58; nichtamtliche konsolidierte Fassung).
-- Q4 (nur Hinweis, keine Datenbasis) Börse Express, „Gewerbesteuer-Krise: Kommunen verlieren Millionen …“,
+- Q6 Stadt Leuna: Haushaltssatzung 2026/2027 (`EXT_LEUNA_HHSATZUNG_2026_27`, S. 2, § 5),
+  `leuna.de/de/datei/anzeigen/id/74202,42/satzung_2026_2027_unterzeichnet_.pdf`; Haushaltsplan 2026/2027
+  (`EXT_LEUNA_HHPLAN_2026_27`, Seite = PDF-Seite; Vorbericht 3.1 S. 40–42, 4.3 S. 56),
+  `leuna.de/de/datei/anzeigen/id/74201,42/haushaltsplan_2026_2027.pdf`; Übersicht `leuna.de/de/haushalt-und-steuern.html`;
+  alle abgerufen 03.12.2026.
+- Q7 FAG LSA, Dokument jlr-NNLST000041CB auf `landesrecht.sachsen-anhalt.de` (`EXT_LANDESRECHT_FAG`): „zum 03.12.2026
+  aktuellste verfügbare Fassung“, letzte Änderung Art. 3 G v. 25.02.2025 (GVBl. LSA S. 374); abgerufen 03.12.2026.
+- Q8 Statistisches Landesamt, Kommunales Infoportal (`EXT_STALA_INFOPORTAL`),
+  `statistik.sachsen-anhalt.de/themen/kommunales/kommunales-infoportal` und `…/oeffentliche-dokumente`; abgerufen 03.12.2026.
+- Q4 (nur Hinweis, keine Datenbasis; Hebesatzangabe durch Q6 nicht bestätigt) Börse Express, „Gewerbesteuer-Krise: Kommunen verlieren Millionen …“,
   `boerse-express.com/news/articles/gewerbesteuer-krise-kommunen-verlieren-millionen-koenigswinter-erhoeht-saetze-915942`
   (Hebesatz Leuna von 470 auf 520 v. H. ab 01/2027; Datum der Meldung unklar).

@@ -31,7 +31,7 @@ B29,Gewerbesteuerumlage Leuna (vorläufig),2025,6591991.00,EUR,HH2027_ANL3_ANH3_
 B30,Finanzkraftumlage (= Finanzausgleichsumlage) Leuna,2023,49176187.00,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
 B31,Finanzkraftumlage Leuna,2024,25899968.00,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
 B32,Finanzkraftumlage Leuna (vorläufig),2025,46259915.00,EUR,HH2027_ANL3_ANH3_1,31,Fakt (Scan),
-B33,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2023,176308.1,TEUR,HH2027_ANL3_ANH2,1,Fakt,Leuna-Schreiben: 176.322.141,95 EUR (ANH3_1 S. 32) – Abweichung 14 TEUR
+B33,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2023,176308.1,TEUR,HH2027_ANL3_ANH2,1,Fakt,"Leuna-Schreiben: 176.322.141,95 EUR (ANH3_1 S. 32) – Abweichung 14 TEUR"
 B34,Saldo lfd. Verwaltungstätigkeit Leuna (Ist vorläufig),2025,-61510.4,TEUR,HH2027_ANL3_ANH2,1,Fakt,
 B35,Saldo lfd. Verwaltungstätigkeit Leuna (Plan),2027,-37847.9,TEUR,HH2027_ANL3_ANH2,1,Fakt,
 B36,Jahresergebnis Leuna,2023,81014.5,TEUR,HH2027_ANL3_ANH1,1,Fakt,
@@ -56,3 +56,16 @@ B54,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2022,19081.5,TEUR,HH2027_ANL3_A
 B55,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2024,25331.4,TEUR,HH2027_ANL3_ANH2,1,Fakt,
 B56,Saldo lfd. Verwaltungstätigkeit Leuna (Plan),2026,-21651.5,TEUR,HH2027_ANL3_ANH2,1,Fakt,
 B57,Aussage Abwägung: keine Gemeinde 2019–2027 mit weniger als drei ausgeglichenen Salden,2027,,Text,HH2027_ANL3,15,Fakt,Abschnitt 3.2.1; von T7 nachgezählt (Minimum 3: Farnstädt; Teutschenthal)
+B58,Hebesatz Gewerbesteuer Leuna,2026,350,v. H.,EXT_LEUNA_HHSATZUNG_2026_27,2,Fakt,Haushaltssatzung Stadt Leuna 2026/2027 § 5 (Stadtrat 18.12.2025); ebenso leuna.de/haushalt-und-steuern (abgerufen 03.12.2026)
+B59,Hebesatz Gewerbesteuer Leuna,2027,350,v. H.,EXT_LEUNA_HHSATZUNG_2026_27,2,Fakt,Haushaltssatzung § 5; Pressewert 470/520 v. H. (Q4) damit nicht bestätigt
+B60,Gewerbesteuer Leuna (Ergebnis),2024,71567249.19,EUR,EXT_LEUNA_HHPLAN_2026_27,42,Fakt,Vorbericht 3.1 Grafik; Tabelle PDF-S. 40: 71.567.249
+B61,Gewerbesteuer Leuna (Plan),2025,51200000,EUR,EXT_LEUNA_HHPLAN_2026_27,40,Fakt,Ansatz; kein Ist
+B62,Gewerbesteuer Leuna (Plan),2026,16600000,EUR,EXT_LEUNA_HHPLAN_2026_27,40,Fakt,inkl. erwarteter Rückzahlung rd. 7 Mio. EUR (PDF-S. 42)
+B63,Gewerbesteuer Leuna (Plan),2027,20250000,EUR,EXT_LEUNA_HHPLAN_2026_27,40,Fakt,
+B64,Kreisumlage Leuna (Plan lt. Stadt Leuna),2025,84143200,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,"Vorbericht 4.3; vorl. Ist lt. Leuna-Schreiben 85.911.389,96 EUR (B26)"
+B65,Kreisumlage Leuna (Ergebnis lt. Stadt Leuna),2024,28522917,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,gleich B25
+B66,Kreisumlage Leuna (Plan lt. Stadt Leuna),2027,30950271,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,Kreis plant 30.565.047 (B16): Leuna plant 385.224 EUR mehr
+B67,Allgemeine Umlagen an das Land Leuna (Ergebnis),2024,12515848,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,Leuna-Schreiben nennt Finanzkraftumlage 2024 25.899.968 (B31); Unterschied ungeklärt
+B68,Allgemeine Umlagen an das Land Leuna (Plan),2027,15905784,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,2025: 55.088.000; 2026: 13.385.810
+B69,FAG LSA: aktuellste Fassung zum 03.12.2026,2026,,Text,EXT_LANDESRECHT_FAG,1,Fakt,landesrecht.sachsen-anhalt.de jlr-NNLST000041CB: letzte Änderung Art. 3 G v. 25.02.2025 (GVBl. LSA S. 374); Beträge §§ 2 ff. nur bis 2026
+B70,StaLa: Berechnungsgrundlagen FAG nur im geschützten Bereich,2026,,Text,EXT_STALA_INFOPORTAL,1,Fakt,statistik.sachsen-anhalt.de Kommunales Infoportal: geschützter Bereich nur Kommunen/Spitzenverbände/Aufsicht; öffentlich nur Gesetzestexte und Hebesätze 2022

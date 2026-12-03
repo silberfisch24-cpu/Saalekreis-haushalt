@@ -71,11 +71,11 @@ BSP_SICHT = {"Leuna_GewSt": 0, "Leuna_GewSt_Umlage": 0, "Bund": 0, "Land": 0, "S
 BSP_ANNAHMEN = [
     "Rechenbeispiel (Auswertung T7), kein Planwert; Marginalwirkung einer Änderung des GewSt-Istaufkommens Leuna im Jahr t.",
     "Umlagesätze Kreisumlage 45 v. H. (GewSt) und 39 v. H. (Schlüsselzuweisungen) lt. Satzungsentwurf (B01, B03).",
-    "Normsätze FAG-Fassung 2024–2026 unverändert: 350 v. H. Normhebesatz (§ 14), FAU 25 % (§ 12 Abs. 4), 90 % Ausgleich und 40 % Umlagekraft (§§ 12 Abs. 3, 15); FAG 2027 nicht beschlossen (P-T7-03).",
+    "Normsätze FAG-Fassung 2024–2026 unverändert: 350 v. H. Normhebesatz (§ 14), FAU 25 % (§ 12 Abs. 4), 90 % Ausgleich und 40 % Umlagekraft (§§ 12 Abs. 3, 15); FAG 2027 nicht beschlossen: Stand 03.12.2026 gilt die Fassung mit letzter Änderung vom 25.02.2025, Beträge nur bis 2026 (B69).",
     "Vervielfältiger Gewerbesteuerumlage 35 % = Bund 14,5 + Land 20,5 (§ 6 GemFinRefG).",
-    "Hebesatz Leuna nicht amtlich belegt (P-T7-01): gerechnet mit 350 v. H. und 470 v. H. (Pressehinweis).",
+    "Hebesatz Gewerbesteuer Leuna 2026 und 2027: 350 v. H. lt. Haushaltssatzung 2026/2027 § 5 (B58); Pressewert 470 v. H. damit nicht bestätigt, Variante entfällt.",
     "Leuna bleibt abundant (FAU greift; Finanzkraftumlage jedes Jahr 2018–2025, B30–B32); Kreis erhält Schlüsselzuweisungen (B20, B21).",
-    "Variante A: FAU mindert die Umlagekraftmesszahl (§ 15 i. V. m. § 12 Abs. 4 Satz 2 FAG); Variante B: nicht. Rechenweise StaLa offen (P-T7-02).",
+    "Variante A: FAU mindert die Umlagekraftmesszahl (§ 15 i. V. m. § 12 Abs. 4 Satz 2 FAG); Variante B: nicht. Rechenweise StaLa nicht öffentlich (Berechnungsgrundlagen nur im geschützten Bereich des StaLa-Infoportals, B70; P-T7-02).",
     "Ohne Grundbetrag-Rückwirkung und ohne Rückfluss der FAU über die Schlüsselzuweisungen anderer Gemeinden.",
 ]
 
@@ -125,7 +125,7 @@ def main():
     zerl = {k: HEBESATZ_KU[k] * (GRUNDLAGEN[2027][k] - GRUNDLAGEN[2026][k]) for k in HEBESATZ_KU}
     print("Zerlegung KU 2027 − 2026:", {k: round(v) for k, v in zerl.items()}, "Summe", round(sum(zerl.values())))
     bsp = []
-    for h in (3.50, 4.70):
+    for h in (3.50,):
         for d in (10e6, -10e6):
             for v in (True, False):
                 r = rechenbeispiel(d, h, v)

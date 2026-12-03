@@ -1,8 +1,33 @@
 # T5 – Status
 
-**Stand:** –
+**Stand:** 03.12.2026 (Thread „T5 – Einstufung Pflicht/freiwillig“)
+
 ## Erledigt
-## Ergebnisse (Dateien)
+- Methodik nach E-010 (enge Pflichtdefinition) und E-011 (Relevanzschwelle): `analysen/aufgabenart/METHODIK.md`
+- Rechtsgrundlagen-Katalog für alle 147 Produkte HH 2027: `analysen/aufgabenart/katalog_produkte.csv`
+- Listengenerator bis Konto-/Maßnahmenebene: `analysen/aufgabenart/erzeuge_liste.py` (mit Summenprüfungen)
+- Finaler Lauf auf `db/haushalt.sqlite` (main nach Merge PR #6): alle Prüfungen grün
+- Briefing-Text: `analysen/aufgabenart/BERICHT.md`
+
+## Ergebnisse (Dateien) – final auf geprüfter DB (nach Merge PR #6)
+- `data/aufgabenart.csv` (Import durch T2)
+- `analysen/aufgabenart/ergebnis_2027/` – `konten_2027.csv`, `teilpositionen_2027.csv`, `investitionen_2027.csv`,
+  `produkte_2027.csv`, `UEBERSICHT.md`
+
 ## Befunde (→ T0)
+- Selbsteinstufung der Verwaltung ist uneinheitlich: IT, Organisation, Datenschutz „freiwillig“, Medienzentrum „Pflicht“
+  ohne genannte Rechtsgrundlage (S. 323–329, 462).
+- KdU (31211) enthält Konto 531506 „Zuschüsse an verbundene Unternehmen“ 12,6 Mio. EUR – Zweck klären.
+- Anl. 3 (Investitionsprogramm): Ortsangaben stehen teils in der Nachbarzeile (Druckbild); Abgleich Anl. 3 ↔ Finanzplan offen.
+
 ## Nächster Schritt
+- Abstimmung mit T2 zur Ansicht „Pflicht/freiwillig“ im Haushaltsatlas.
+- Fundstellen (Paragraphen) am geltenden Landesrecht feinprüfen; Antworten aus K einarbeiten.
+
+## Konzeptfragen
+- Beantwortet durch Christian (E-012, 03.12.2026) und umgesetzt: Pflicht ohne Spielraum aufgeführt, nicht in Summe;
+  Querschnittsdienste eigener Block; Schulträgerschaft gelistet als „Pflicht im Ob, Umfang gestaltbar“.
+
 ## Anfragen an andere Threads
+- **T2:** Tabelle `aufgabenart` um `spielraum`, `querschnitt`, `sicherheit` erweitern und `data/aufgabenart.csv` importieren;
+  Feld Gemeinde/Ort (E-010) – T5 nutzt es, sobald vorhanden (Übergang: `analysen/aufgabenart/orte_produkte.csv`).

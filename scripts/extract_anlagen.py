@@ -236,6 +236,15 @@ def parse(pdf, dok, hj=None):
                     # die Zeichen („- 1 H3H-Vermerk: …“). Ziffern zurück an die Überschrift, Vermerktext abtrennen.
                     t = re.sub(r"\s*H(\d*)H-Vermerk:.*$", r"\1", t)
                 a = min(anchors, key=lambda a: abs(a["top"] - top))
+                if k == "Anl4_BeweglichesAV" and l and l[0][1] > x_last - 4:
+                    # Anl. 4: reine Bemerkungszeile setzt die Bemerkung der Wertezeile darüber fort (oben bündig,
+                    # S. 114 „Erwerb Geräte KatS …“ gehört zu 082100, nicht zur nächsten Zeile). Ausnahme: zweizeilige,
+                    # mittig gesetzte Bemerkung beginnt knapp über ihrer Wertezeile (S. 114 Burg Querfurt, 3 pt).
+                    nah = [b for b in anchors if 0 < b["top"] - top <= 4]
+                    oben = [b for b in anchors if b["top"] < top - 1]
+                    if not nah and oben:
+                        max(oben, key=lambda b: b["top"])["extra"].append((top, l))
+                        continue
                 left = l[0][1] < x_first - 120 if len(l) else False
                 pid = ids(line_text(l))
                 # Kontextzeile: Kennung am linken Rand und nächste Wertezeile liegt nicht direkt daneben
@@ -283,7 +292,24 @@ def parse(pdf, dok, hj=None):
     zeilentypen_anl1(zeilen)
     zeilentypen_anl2(zeilen)
     zeilentypen_anl3(zeilen)
+    zeilentypen_anl4(zeilen)
     return zeilen, werte
+
+
+def zeilentypen_anl4(zeilen):
+    """Bewegliches Anlagevermögen: Produktnummer steht nur in der ersten Zeile eines Produkts (mit Produktname);
+    die Folgezeilen (nur Sachkonto/Maßnahme) gehören zum selben Produkt, auch über den Seitenwechsel. Summenzeilen
+    („Gesamtausgaben Verwaltung:“ …) schließen den Abschnitt ab."""
+    pr = None
+    for z in zeilen:
+        if z["anlage"] != "Anl4_BeweglichesAV":
+            continue
+        if z["zeilentyp"] != "Detail":
+            pr = None
+        elif z["produkt_nr"]:
+            pr = z["produkt_nr"]
+        elif pr and z["sachkonto"]:
+            z["produkt_nr"] = pr
 
 
 def zeilentypen_anl2(zeilen):

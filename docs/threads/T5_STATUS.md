@@ -120,3 +120,25 @@
 - Befunde (→ T0): Ansätze der freiwilligen Produkte lagen 2024 um 5 % und 2025 um 17 % über dem Ist; VHS 2024 −39 %,
   2025 −51 % unter Ansatz. Klinikum 2025: 4,5 Mio. (HH2026_T1 S. 39, 92) / 2,5 Mio. (HH2027_T1 S. 19) / Ist 2,0 Mio.
   Musikschulen: Umstellung Honorar auf Tarif bereits 2024 (Honorare 474 → 147 TEUR).
+
+## Normierung je Nutzer (Teil D, Christian 03.12. 21:46)
+- D1 Pilot und D2: `analysen/aufgabenart/freiwillig/erzeuge_normierung.py`, `NORMIERUNG.md`, `normierung.csv`;
+  Text in `AUSWERTUNG.md` Abschnitt 2.8. Objekte mit Mengen im Plan: Burg Querfurt, Museum Merseburg, Bauernmuseum
+  (Besucher), drei Musikschulen (Schüler), VHS (Teilnehmer, Kursstunden). Ohne Nutzerzahl: Sporthallen (nur Fläche),
+  Schülerwohnheime, Kulturförderung, Wirtschaftsförderung, Tourismus, Breitband.
+- Befunde (→ T0): Burg je Besucher 55 → 36 EUR (2023–2025), Museum Merseburg 61 → 85 EUR; Besuchersprung Burg 2024 +82 %
+  bei Eintritt +20 % (Frage Zählweise); Bauernmuseum 2025 Besucher −42 %, Entgelte ×2; Musikschule Merseburg je Schüler
+  1.072 EUR (2023) → Plan 2027 1.491 EUR; VHS je Kursstunde Plan 2027 rund 60 % über Ist 2025.
+- Fremdvergleiche (Rechnungshof BW, VdM über miz.org) nur als [KI]-Suchauszug; Volltext noch zu prüfen.
+
+## Langfristreihe 2020–2023 (Nachtschicht C): geprüft, nicht aufgenommen
+- Vorhanden sind nur `raw/text/2020_plan.txt`, `2022_plan.txt`, `2023_plan.txt` (Auszüge Vorbericht) und der Entwurf HH 2021
+  als Textfassung. Kein PDF, keine dokument_id in einer DB, laut MANIFEST „Spalten teils zusammengezogen“; damit ist die
+  Belegpflicht (Dokument und Seite, gegen PDF geprüft) nicht sicher erfüllbar.
+- Die Vorberichte nennen Budget-Zuschüsse (z. B. Burg Querfurt Ergebnis 2018 −956.138 EUR, 2020_plan.txt Z. 1323), nicht den
+  Zuschussbedarf des Teilergebnisplans mit Abschreibungen und interner Verrechnung; eine Reihe mit 2023–2027 wäre nicht
+  vergleichbar. Der Entwurf 2021 ist keine beschlossene Fassung.
+- E-007 gibt die Datenaufnahme für HH 2024–2027 frei; die Reihe reicht mit den Ist-Werten jetzt von 2023 bis 2030.
+- Nutzen deshalb gering. Wenn Christian eine längere Reihe will: Beschluss-PDFs HH 2022 und 2023 (Teil I mit Produktblättern)
+  beschaffen und von T2 einlesen lassen. Hinweis als Kontext: Der Entwurf 2021 nennt 817/660/787 Musikschüler (Ist 2019),
+  2025 sind es 751/597/750 (ungeprüfte Textfassung).

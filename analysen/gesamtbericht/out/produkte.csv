@@ -1,148 +1,148 @@
-produkt_nr,bezeichnung,teilhaushalt,aemter,ergebnis_2025,ergebnis_2026,ergebnis_2027,ergebnis_2028,ergebnis_2029,ergebnis_2030,delta_vj,relevant_e011,einstufung_t5,muster,dokument_id,seite
-11111,"Verwaltungssteuerung, Kreistag",01,01-1,-1895977.46,-1962500.0,-1815000.0,-1843100.0,-1873700.0,-1902600.0,147500.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,286
-11112,Beschäftigtenvertretung,01,01-2,-340093.18,-323700.0,-360400.0,-367000.0,-376300.0,-383600.0,-36700.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,289
-11114,Demografiebeauftragter,01,01-1,-117459.42,-143800.0,-146300.0,-148200.0,-150600.0,-152600.0,-2500.0,nein,freiwillig,,HH2027_T1,292
-11115,Controlling,02,02-5,-189396.37,-200600.0,-132100.0,-134500.0,-138000.0,-140500.0,68500.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,307
-11121,Finanzmanagement,02,02-3,-1819517.23,-1854900.0,-1430700.0,-1468500.0,-1519400.0,-1558400.0,424200.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,310
-11122,Rechnungsprüfung,01,01-2,-1087389.49,-1026900.0,-935700.0,-957700.0,-987300.0,-1010300.0,91200.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,296
-11131,Zentrale Dienste,09,09-2,-970529.07,-910900.0,-1023000.0,-1035700.0,-1053600.0,-1067500.0,-112100.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,713
-11132,Vergabestelle,02,02-5,-190512.5,-275800.0,-272700.0,-278900.0,-286700.0,-293200.0,3100.0,nein,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,313
-11141,Personalmanagement,02,02-1,-3176148.75,-4022600.0,-7020500.0,-6990300.0,-7152700.0,-7284500.0,-2997900.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",Plan weit vom Ist,HH2027_T1,316
-11142,Rechtsangelegenheiten,02,02-2,-547715.05,-650700.0,-703000.0,-660000.0,-676900.0,-689800.0,-52300.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,319
-11151,Kommunalaufsicht,02,02-2,-704000.14,-817900.0,-776500.0,-791800.0,-812600.0,-828800.0,41400.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,322
-11161,Informationsverarbeitung,02,02-4,-4580569.77,-7823200.0,-9354100.0,-9540500.0,-9818500.0,-9981000.0,-1530900.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",Plan weit vom Ist; schleichend,HH2027_T1,325
-11162,Stabsstelle Organisation,02,02-5,-715769.2,-882600.0,-1150700.0,-863900.0,-884600.0,-901500.0,-268100.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",Spitze im Planjahr; Plan weit vom Ist,HH2027_T1,328
-11163,Datenschutz,02,02-5,-121033.27,-122100.0,-135800.0,-138600.0,-142400.0,-145300.0,-13700.0,nein,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,330
-11164,Stabsstelle für Informationssicherheit und Informationsfreiheit,02,02-5,-188243.09,-143400.0,-291100.0,-297200.0,-305400.0,-311700.0,-147700.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,332
-11171,Immobilienmanagement,09,09-2,-5192739.5,-6879300.0,-7132200.0,-7408000.0,-6391700.0,-6853200.0,-252900.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",Plan weit vom Ist,HH2027_T1,717
-11172,Hochbaumanagement,09,09-2,-1290810.17,-1323700.0,-1254900.0,-1280100.0,-1313800.0,-1339700.0,68800.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,HH2027_T1,719
-11182,Bürgerinformationsdienste,09,09-2,-360832.77,-432000.0,-414300.0,-420700.0,-432300.0,-441300.0,17700.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,721
-11183,Kommunikation/Öffentlichkeitsarbeit,01,01-1,-324142.04,-513700.0,-512600.0,-493200.0,-503100.0,-511000.0,1100.0,nein,freiwillig,,HH2027_T1,299
-12121,Wahlen,02,02-2,-72813.06,-580000.0,-83000.0,-84600.0,-257100.0,-88700.0,497000.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,335
-12211,Öffentliche Ordnungsangelegenheiten und Gewerbewesen,02,02-2,-769884.34,-755400.0,-735200.0,-751100.0,-772400.0,-788800.0,20200.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,338
-12212,"Jagd- und Fischereiwesen, Waffen",02,02-2,-298362.85,-353600.0,-337200.0,-347600.0,-363400.0,-371200.0,16400.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,341
-12231,Lebensmittelüberwachung,08,08-1,-1303904.16,-1287100.0,-1409700.0,-1440900.0,-1476500.0,-1506000.0,-122600.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,682
-12232,Schlachttier- und Fleischuntersuchung,08,08-1,4906.97,-35600.0,-11200.0,-13600.0,-14700.0,-17200.0,24400.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,685
-12241,Tierseuchenbekämpfung und Tierschutz,08,08-1,-1325643.72,-1229500.0,-1271400.0,-1297900.0,-1324100.0,-1342700.0,-41900.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,688
-12251,Angelegenheiten des Straßenverkehrs,03,03-2,-512993.87,-500300.0,-524700.0,-503600.0,-519200.0,-534200.0,-24400.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,354
-12261,"Fahrerlaubnisse, Kfz-Angelegenheiten",03,03-2,-799176.17,-684900.0,-484500.0,-532200.0,-597500.0,-634500.0,200400.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,HH2027_T1,357
-12271,Personenstand,02,02-2,-125906.63,-126500.0,-105400.0,-107500.0,-110400.0,-112700.0,21100.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,344
-12272,Staatsangehörigkeitsangelegenheiten,06,06-2,-124174.82,-176900.0,-156700.0,-160600.0,-186600.0,-190900.0,20200.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,540
-12281,Aufenthalt von Ausländern,06,06-2,-1785900.02,-2025300.0,-1948500.0,-2187200.0,-2240900.0,-2283900.0,76800.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,543
-12621,Brandschutz,03,03-1,-2874833.54,-2972200.0,-3134000.0,-3130200.0,-3229700.0,-3359200.0,-161800.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,360
-12622,Brandsicherheitsschauen/-schutzprüfung,09,09-1,-301516.07,-313700.0,-361900.0,-369200.0,-379100.0,-386200.0,-48200.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,724
-12711,Rettungsdienst,03,03-1,-15027.34,-15000.0,0.0,0.0,0.0,0.0,15000.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,363
-12811,Katastrophenschutz,03,03-1,-613264.22,-852700.0,-946800.0,-986200.0,-1075600.0,-1103800.0,-94100.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,HH2027_T1,366
-21611,"Sekundarschule ""Quer-Bunt"" - teilweise gebundene",04,04-1 04-2,-635917.98,-540500.0,-496800.0,-498100.0,-498900.0,-483200.0,43700.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,375
-21612,"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule",04,04-1 04-2,-732840.09,-1394900.0,-1690800.0,-650500.0,-472900.0,-648200.0,-295900.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,HH2027_T1,378
-21613,"Sekundarschule ""Saale-Elster-Auen"" Schkopau",04,04-1 04-2,-263010.56,-326800.0,-304500.0,-304900.0,-303900.0,-304400.0,22300.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,381
-21615,"Sekundarschule ""August Bebel""",04,04-1 04-2,-359689.41,-515200.0,-377200.0,-511400.0,-501300.0,-438700.0,138000.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,HH2027_T1,385
-21616,Sekundarschule Unteres Geiseltal,04,04-1 04-2,-611701.35,-1110800.0,-337600.0,-342400.0,-344600.0,-345700.0,773200.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,389
-21619,"Sekundarschule ""Johann Wolfgang von Goethe"" - offene",04,04-1 04-2,-1242766.83,-896000.0,-750400.0,-737400.0,-724600.0,-669900.0,145600.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,HH2027_T1,392
-21620,"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule",04,04-1 04-2,-303472.97,-293600.0,-645800.0,-294900.0,-289800.0,-287800.0,-352200.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,HH2027_T1,395
-21621,"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule",04,04-1 04-2,-442956.69,-410700.0,-389300.0,-390100.0,-389900.0,-431900.0,21400.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,398
-21622,"Sekundarschule ""An der Doppelkapelle"" - teilgebundene",04,04-1 04-2,-592273.04,-515400.0,-476600.0,-435700.0,-417200.0,-417000.0,38800.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,401
-21624,"Sekundarschule ""An der Weinstraße"" - teilweise gebundene",04,04-1 04-2,-487988.6,-499300.0,-401900.0,-399200.0,-399500.0,-394600.0,97400.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,405
-21625,"Sekundarschule ""Am Petersberg"" - vollständig gebundene",04,04-1 04-2,-505511.59,-570200.0,-507300.0,-495900.0,-495300.0,-493700.0,62900.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,408
-21711,"Gymnasium ""J. G. Herder""",04,04-1 04-2,-861744.17,-832100.0,-825200.0,-808200.0,-814100.0,-804900.0,6900.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,411
-21712,Domgymnasium - offene Ganztagsschule,04,04-1 04-2,-1473871.72,-1728500.0,-1678500.0,-1012600.0,-892400.0,-1015700.0,50000.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,414
-21713,Burgstadt Gymnasium Querfurt,04,04-1 04-2,-651630.41,-592900.0,-591700.0,-909300.0,-1173300.0,-1115300.0,1200.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,417
-21714,Burg-Gymnasium Wettin,04,04-1 04-2,-2202087.47,-1019900.0,-2022900.0,-2041900.0,-1601900.0,-1652300.0,-1003000.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,421
-21715,Gymnasium Landsberg - teilweise gebundene Ganztagsschule,04,04-1 04-2,-1183064.45,-1271700.0,-911600.0,-739800.0,-722100.0,-709300.0,360100.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,424
-21911,Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -,04,04-1 04-2,-583003.26,-626200.0,-550100.0,-544900.0,-548700.0,-527900.0,76100.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,427
-21912,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -",04,04-1 04-2,-550597.5,-537500.0,-554700.0,-795400.0,-521900.0,-758400.0,-17200.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,430
-21913,"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule",04,04-1 04-2,-1079288.37,-484700.0,-470200.0,-642600.0,-472900.0,-501100.0,14500.0,nein,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,HH2027_T1,433
-21914,"Gemeinschaftsschule ""Würdetal"" Teutschenthal",04,04-1 04-2,-420748.45,-391500.0,-397800.0,-320100.0,-318000.0,-271600.0,-6300.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,436
-22111,Schule am Südpark Förderschule (L),04,04-1 04-2,-620775.69,-811400.0,-580100.0,-581100.0,-583400.0,-585300.0,231300.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,439
-22116,"Förderschule ""Heinrich Kielhorn"" Großkayna",04,04-1 04-2,-394956.88,-633200.0,-430600.0,-343500.0,-345500.0,-345300.0,202600.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,442
-22117,Regenbogenschule Landsberg,04,04-1 04-2,-813254.18,-894100.0,-442800.0,-508800.0,-493200.0,-337700.0,451300.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,HH2027_T1,446
-22118,GB Schule Merseburg/ Mücheln,04,04-1 04-2,-755953.64,-908100.0,-2850100.0,-984200.0,-1046700.0,-1249500.0,-1942000.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,HH2027_T1,449
-23111,Berufsbildende Schulen des Landkreises Saalekreis,04,04-1 04-2,-2098782.48,-1771800.0,-2652900.0,-1618100.0,-1554100.0,-1555800.0,-881100.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,HH2027_T1,452
-24111,Schülerbeförderung,04,04-1,-10627506.33,-13227300.0,-14180900.0,-14213700.0,-14221100.0,-14227000.0,-953600.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist; schleichend,HH2027_T1,455
-24211,Ausbildungsförderung,04,04-1,-134021.33,-135900.0,-138400.0,-141200.0,-144900.0,-147800.0,-2500.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,457
-24321,Zentrale schulbezogene Leistungen,04,04-1 04-2,-2644795.0,-3530700.0,-7580800.0,-6873900.0,-6659900.0,-6623500.0,-4050100.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,HH2027_T1,461
-24322,Medienzentrum,04,04-1,-1853958.03,-2073400.0,-171200.0,-167000.0,-152300.0,-141500.0,1902200.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,464
-25211,Kulturhistorisches Museum Schloss Merseburg,05,05-2,-1024981.13,-1083100.0,-1001100.0,-1048300.0,-1037200.0,-1084400.0,82000.0,ja,freiwillig,,HH2027_T1,500
-25212,Burg Querfurt,05,05-2,-1703122.32,-2011400.0,-1723100.0,-1795700.0,-1689600.0,-2905600.0,288300.0,ja,freiwillig,,HH2027_T1,504
-25213,Kreisbauernmuseum,05,05-2,-371944.16,-392400.0,-395900.0,-404800.0,-414200.0,-524000.0,-3500.0,nein,freiwillig,,HH2027_T1,508
-26311,"Kreismusikschule ""J. J. Quantz"" Merseburg",05,05-2,-933774.36,-837600.0,-1155800.0,-1186800.0,-1238000.0,-1261000.0,-318200.0,ja,freiwillig,,HH2027_T1,511
-26312,"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt",05,05-2,-776908.72,-591000.0,-782100.0,-803500.0,-828900.0,-851400.0,-191100.0,ja,freiwillig,,HH2027_T1,515
-26313,"Kreismusikschule ""Carl Loewe"" Halle",05,05-2,-754968.23,-661200.0,-771300.0,-790400.0,-816500.0,-836400.0,-110100.0,ja,freiwillig,,HH2027_T1,518
-27111,Kreisvolkshochschule Saalekreis,04,04-1,-356008.09,-584000.0,-539300.0,-525200.0,-524200.0,-524400.0,44700.0,nein,freiwillig,,HH2027_T1,468
-28121,Kulturförderung,05,05-2,-870761.31,-950200.0,-956500.0,-958600.0,-966900.0,-969900.0,-6300.0,nein,freiwillig,,HH2027_T1,521
-31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),06,06-1,-2487504.1,-3071200.0,-3065100.0,-3175600.0,-3289900.0,-3300900.0,6100.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist,HH2027_T1,546
-31121,Hilfe zur Pflege (7. Kap. SGB XII),06,06-1,-609990.85,-664400.0,-593300.0,-604600.0,-620600.0,-632600.0,71100.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,549
-31141,Hilfe zur Gesundheit (5. Kap. SGB XII),06,06-1,-1444541.77,-2473000.0,-1865900.0,-1866900.0,-1868200.0,-1869200.0,607100.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,HH2027_T1,552
-31151,Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und,06,06-1,-412519.06,-492900.0,-492200.0,-495600.0,-500100.0,-503500.0,700.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,555
-31161,Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.,06,06-1,-918542.34,-1113700.0,-1137400.0,-1159800.0,-1189900.0,-1213000.0,-23700.0,nein,"Pflicht, kein Spielraum",schleichend,HH2027_T1,560
-31211,Leistungen für Unterkunft und Heizung,06,06-4,-14041351.52,-14975700.0,-15063300.0,-15057100.0,-15189200.0,-15334000.0,-87600.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist,HH2027_T1,563
-31221,Eingliederungsleistungen,06,06-4,-156746.33,-180000.0,-180000.0,-180000.0,-180000.0,-180000.0,0.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,565
-31231,Einmalige Leistungen,06,06-4,-605224.4,-850000.0,-720000.0,-710000.0,-700000.0,-690000.0,130000.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,567
-31241,Arbeitslosengeld II (ohne KdU)/Optionsgemeinde,06,06-4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,569
-31251,Eingliederungsleistungen/Optionsgemeinde,06,06-4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,571
-31261,Leistungen für Bildung und Teilhabe nach § 28 SGB II,06,06-4,-116757.85,-166800.0,-227900.0,-210800.0,-191500.0,-172700.0,-61100.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,573
-31311,Leistungen in besonderen Fällen nach § 2 AsylbLG,06,06-2,353997.57,-258400.0,1460300.0,1455300.0,1448600.0,1443300.0,1718700.0,ja,"Pflicht, kein Spielraum",Vorzeichenwechsel,HH2027_T1,577
-31321,Grundleistungen nach § 3 AsylbLG,06,06-2,369848.23,-683400.0,829300.0,821300.0,810500.0,802100.0,1512700.0,ja,"Pflicht, kein Spielraum",Vorzeichenwechsel,HH2027_T1,581
-31322,ZAST Grundleistungen nach § 3 AsylbLG - notwendiger,06,06-2,384.8,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,583
-31331,"Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4",06,06-2,-1503264.86,-167800.0,-2863000.0,-2866700.0,-2871600.0,-2875400.0,-2695200.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,586
-31341,Arbeitsangelegenheiten nach § 5 AsylbLG,06,06-2,-50960.84,-100000.0,-106000.0,-106000.0,-106000.0,-106000.0,-6000.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,588
-31342,ZAST Arbeitsangelegenheiten nach § 5 AsylbLG,06,06-2,144.0,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,590
-31351,Sonstige Leistungen nach § 6 AsylbLG,06,06-2,-258418.29,-169800.0,-421000.0,-424700.0,-429600.0,-433500.0,-251200.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,593
-31411,Eingliederungshilfe nach SGB IX,06,06-1,-2415269.96,-2789400.0,-2889400.0,-2947200.0,-3026600.0,-3087700.0,-100000.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,HH2027_T1,596
-33111,Förderung von Trägern der Wohlfahrtspflege: laufende,06,06-1,-246554.87,-264900.0,-263300.0,-266100.0,-277100.0,-281900.0,1600.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,599
-34111,Unterhaltsvorschussleistungen,07,07,-3548356.26,-3374300.0,-3256200.0,-3267300.0,-3497800.0,-3832100.0,118100.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,627
-34311,Betreuungsleistungen,06,06-1,-774197.77,-778500.0,-690400.0,-656600.0,-676600.0,-692000.0,88100.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,602
-34411,Hilfen für politische Häftlinge,06,06-1,-22842.17,-22600.0,-20200.0,-20700.0,-21100.0,-21600.0,2400.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,604
-34511,Leistungen für Bildung und Teilhabe nach BKGG,06,06-1,-372928.58,-490800.0,-477500.0,-476800.0,-478000.0,-477000.0,13300.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,607
-34611,Wohngeld,06,06-1,-878602.92,-1176100.0,-1057700.0,-1078600.0,-1106700.0,-1128400.0,118400.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,610
-35171,Sonstige soziale Angelegenheiten - Schuldnerberatung,06,06-1,-305961.22,-358300.0,-325400.0,-334700.0,-347700.0,-357800.0,32900.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,613
-35172,Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung,06,06-3,-509661.9,-598100.0,-601800.0,-524100.0,-424900.0,-433000.0,-3700.0,nein,freiwillig,,HH2027_T1,616
-36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,07,07,-16434124.19,-17505200.0,-17836500.0,-18352200.0,-18894500.0,-19448300.0,-331300.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,HH2027_T1,631
-36231,Internationale Jugendarbeit,07,07,-66293.2,-90400.0,-77500.0,-78600.0,-80000.0,-81200.0,12900.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,634
-36251,Sonstige Jugendarbeit,07,07,-584391.03,-750800.0,-696000.0,-708500.0,-723600.0,-737600.0,54800.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,637
-36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",07,07,-1039363.43,-1318100.0,-1405600.0,-1335700.0,-1043100.0,-1056600.0,-87500.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,HH2027_T1,640
-36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",07,07,-1138642.19,-1421100.0,-1427800.0,-1433800.0,-1440600.0,-1445900.0,-6700.0,nein,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist; schleichend,HH2027_T1,643
-36331,Hilfen zur Erziehung,07,07,-27415669.88,-32119300.0,-34646100.0,-37026100.0,-40173700.0,-43383600.0,-2526800.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,HH2027_T1,648
-36332,Hilfen für unbegleitete minderjährige Flüchtlinge,07,07,-313965.27,-124800.0,-125300.0,-128100.0,-131800.0,-134700.0,-500.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,651
-36341,"Hilfen für junge Volljährige, Inobhutnahme",07,07,-1677904.95,-2133800.0,-2303200.0,-2377200.0,-2399300.0,-2418700.0,-169400.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,HH2027_T1,654
-36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",07,07,-986373.58,-1073900.0,-1238900.0,-1245100.0,-1253600.0,-1260200.0,-165000.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,HH2027_T1,657
-36343,Eingliederungshilfe für seelisch behinderte Kinder und,07,07,-6491813.06,-7489800.0,-8487100.0,-8504000.0,-8526800.0,-8544400.0,-997300.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,HH2027_T1,660
-36351,Beistandschaft,07,07,-1017411.04,-978400.0,-993200.0,-1012800.0,-1038900.0,-1057900.0,-14800.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,663
-36352,Adoptionsvermittlung,07,07,-195442.26,-193400.0,-195000.0,-198800.0,-203900.0,-208000.0,-1600.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,665
-36353,Jugendgerichtshilfen,07,07,-319900.12,-316600.0,-327600.0,-333700.0,-342300.0,-349000.0,-11000.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,668
-36354,"Amtspflegschaft, Amtsvormundschaft",07,07,-600204.01,-626600.0,-644500.0,-656900.0,-673500.0,-686000.0,-17900.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,671
-36363,Ausgaben für sonstige Maßnahmen,07,,-42696.4,-61500.0,-62500.0,-63700.0,-65300.0,-66600.0,-1000.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,673
-36371,Bundeselterngeld,07,07,-283924.56,-287100.0,-268500.0,-273800.0,-281100.0,-286800.0,18600.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,676
-36711,Schülerwohnheim Leuna,04,04-1 04-2,-485894.77,-545700.0,-534800.0,-581500.0,-489200.0,-495600.0,10900.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,471
-36712,Schülerwohnheim Burg Wettin,04,04-1 04-2,-355104.59,-411000.0,-458500.0,-465500.0,-475400.0,-480700.0,-47500.0,nein,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,474
-41411,Gesundheitsförderung,08,08-2,-851011.71,-1081100.0,-1065700.0,-1086800.0,-1117000.0,-1140900.0,15400.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,693
-41431,Gesundheitshilfe,08,08-2,-1908242.77,-2304900.0,-2241200.0,-2288000.0,-2346600.0,-2395300.0,63700.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist,HH2027_T1,699
-41441,Gesundheitsschutz,08,08-2,-849776.07,-834300.0,-1172200.0,-1196200.0,-1228600.0,-1253700.0,-337900.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,703
-41442,Impfzentrum,08,,-247.38,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,705
-42111,Förderung des Sports,05,05-2,-99332.13,-125000.0,-100000.0,-100000.0,-100000.0,-100000.0,25000.0,nein,freiwillig,,HH2027_T1,523
-42411,Merseburger Rischmühlen-Halle,04,04-1 04-2,-648545.04,-533500.0,-375200.0,-377700.0,-380800.0,-383500.0,158300.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,HH2027_T1,477
-42412,Mehrzweckhalle Querfurt,04,04-1 04-2,-719271.12,-848100.0,-262300.0,-264000.0,-267100.0,-268600.0,585800.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,480
-42413,Turnhalle Dürerstraße Merseburg,04,04-1 04-2,-146936.02,-267600.0,-157400.0,-158400.0,-159800.0,-161000.0,110200.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,483
-42414,Sporthalle Wettin,04,04-1 04-2,-231187.64,-366200.0,-622600.0,-356100.0,-300200.0,-302200.0,-256400.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,HH2027_T1,486
-42415,Sporthalle Landsberg,04,04-1 04-2,-293187.4,-535300.0,-308700.0,-452200.0,-296100.0,-297700.0,226600.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,HH2027_T1,489
-42416,Zweifeldsporthalle Bad Dürrenberg,04,04-1 04-2,-218296.87,-263300.0,-170400.0,-171500.0,-172900.0,-174000.0,92900.0,ja,"Pflicht im Ob, Umfang gestaltbar",,HH2027_T1,492
-51111,Räumliche Planung,09,09-1,-402560.66,-405500.0,-311000.0,-314500.0,-319300.0,-323100.0,94500.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,726
-51151,Grundstücksneuordnung und grundstücksbezogene,02,02-2,-167823.57,-169000.0,-173600.0,-177100.0,-181600.0,-185200.0,-4600.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,347
-52111,Aufgaben der Bauordnung und Bauaufsicht,09,09-1,751415.12,924700.0,1134400.0,1098200.0,1048600.0,1010200.0,209700.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,HH2027_T1,729
-52211,Wohnungsbauförderung,09,09-1,-17469.63,-16900.0,-15200.0,-15500.0,-15900.0,-16300.0,1700.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,731
-52311,Denkmalschutz und Denkmalpflege,09,09-1,-267715.98,-253600.0,-270500.0,-275000.0,-281300.0,-285900.0,-16900.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,734
-53611,,05,05-1,-380726.96,-320900.0,-370600.0,-372400.0,-374700.0,-356500.0,-49700.0,nein,freiwillig,,HH2027_T1,525
-53710,Abfallwirtschaft,09,09-3,-47830.2,0.0,-8900.0,-8900.0,-8900.0,-8900.0,-8900.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,738
-53711,BgA duale Systeme,09,09-3,275911.77,0.0,-84500.0,-92900.0,-95700.0,-98000.0,-84500.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,HH2027_T1,741
-54211,Bau und Unterhaltung der Kreisstraßen,09,09-2,-13236455.98,-9245600.0,-7555900.0,-8323100.0,-8592800.0,-9422600.0,1689700.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,HH2027_T1,744
-54711,ÖPNV,06,06-3,-12309035.76,-13926800.0,-14757400.0,-15453300.0,-15778600.0,-15835900.0,-830600.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist; schleichend,HH2027_T1,619
-55211,Öffentliche Gewässer / Wasserbauliche Anlagen,09,09-3,-977579.61,-1049200.0,-1099700.0,-1161900.0,-1197600.0,-1225300.0,-50500.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,747
-55411,Naturschutz und Landschaftspflege,09,09-3,-717210.64,-1035900.0,-1036700.0,-1055900.0,-1081400.0,-1101000.0,-800.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,HH2027_T1,750
-55511,Land- und Forstwirtschaft,09,09-3,-81398.1,-81700.0,-84000.0,-85700.0,-88100.0,-89800.0,-2300.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,753
-56141,Immissionsschutz,09,09-3,-617598.42,-776400.0,-692900.0,-711200.0,-736000.0,-755500.0,83500.0,ja,"Pflicht, kein Spielraum",,HH2027_T1,756
-56151,"Altlastbedingte Gefahren, Bodenschutz und Abfall",09,09-3,-964571.48,-960800.0,-976900.0,-996300.0,-1017500.0,-1037400.0,-16100.0,nein,"Pflicht, kein Spielraum",,HH2027_T1,759
-57111,Wirtschaftsförderung,05,05-1,-336087.13,-418200.0,-484800.0,-513200.0,-460100.0,-484900.0,-66600.0,ja,freiwillig,,HH2027_T1,528
-57311,Wirtschaftliche Unternehmen,01,01-1,-1924908.48,-85900.0,-55600.0,-56700.0,-58200.0,-59400.0,30300.0,nein,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,HH2027_T1,301
-57511,Tourismus,05,05-1,-244749.74,-654600.0,-591600.0,-580500.0,-580400.0,-584600.0,63000.0,ja,freiwillig,Plan weit vom Ist,HH2027_T1,531
-61111,"Steuern, allgemeine Zuweisungen, allgemeine Umlagen",10,10,232544433.48,186422900.0,200790900.0,198434500.0,198786100.0,204127700.0,14368000.0,ja,Deckungsmittel (keine Aufgabe),Spitze im Planjahr; Plan weit vom Ist,HH2027_T1,765
-61211,Sonstige allgemeine Finanzwirtschaft,10,10,842030.36,1642200.0,961900.0,-1618100.0,-2328100.0,-2288100.0,-680300.0,ja,Deckungsmittel (keine Aufgabe),,HH2027_T1,767
+produkt_nr,bezeichnung,teilhaushalt,aemter,ergebnis_2025,ergebnis_2026,ergebnis_2027,ergebnis_2028,ergebnis_2029,ergebnis_2030,delta_vj,relevant_e011,einstufung_t5,muster,faktencheck,dokument_id,seite
+11111,"Verwaltungssteuerung, Kreistag",01,01-1,-1895977.46,-1962500.0,-1815000.0,-1843100.0,-1873700.0,-1902600.0,147500.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,286
+11112,Beschäftigtenvertretung,01,01-2,-340093.18,-323700.0,-360400.0,-367000.0,-376300.0,-383600.0,-36700.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,289
+11114,Demografiebeauftragter,01,01-1,-117459.42,-143800.0,-146300.0,-148200.0,-150600.0,-152600.0,-2500.0,nein,freiwillig,,keine Aussage,HH2027_T1,292
+11115,Controlling,02,02-5,-189396.37,-200600.0,-132100.0,-134500.0,-138000.0,-140500.0,68500.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,307
+11121,Finanzmanagement,02,02-3,-1819517.23,-1854900.0,-1430700.0,-1468500.0,-1519400.0,-1558400.0,424200.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,310
+11122,Rechnungsprüfung,01,01-2,-1087389.49,-1026900.0,-935700.0,-957700.0,-987300.0,-1010300.0,91200.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,296
+11131,Zentrale Dienste,09,09-2,-970529.07,-910900.0,-1023000.0,-1035700.0,-1053600.0,-1067500.0,-112100.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,713
+11132,Vergabestelle,02,02-5,-190512.5,-275800.0,-272700.0,-278900.0,-286700.0,-293200.0,3100.0,nein,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,313
+11141,Personalmanagement,02,02-1,-3176148.75,-4022600.0,-7020500.0,-6990300.0,-7152700.0,-7284500.0,-2997900.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",Plan weit vom Ist,keine Aussage,HH2027_T1,316
+11142,Rechtsangelegenheiten,02,02-2,-547715.05,-650700.0,-703000.0,-660000.0,-676900.0,-689800.0,-52300.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,319
+11151,Kommunalaufsicht,02,02-2,-704000.14,-817900.0,-776500.0,-791800.0,-812600.0,-828800.0,41400.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,322
+11161,Informationsverarbeitung,02,02-4,-4580569.77,-7823200.0,-9354100.0,-9540500.0,-9818500.0,-9981000.0,-1530900.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",Plan weit vom Ist; schleichend,keine Aussage,HH2027_T1,325
+11162,Stabsstelle Organisation,02,02-5,-715769.2,-882600.0,-1150700.0,-863900.0,-884600.0,-901500.0,-268100.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",Spitze im Planjahr; Plan weit vom Ist,keine Aussage,HH2027_T1,328
+11163,Datenschutz,02,02-5,-121033.27,-122100.0,-135800.0,-138600.0,-142400.0,-145300.0,-13700.0,nein,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,330
+11164,Stabsstelle für Informationssicherheit und Informationsfreiheit,02,02-5,-188243.09,-143400.0,-291100.0,-297200.0,-305400.0,-311700.0,-147700.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,332
+11171,Immobilienmanagement,09,09-2,-5192739.5,-6879300.0,-7132200.0,-7408000.0,-6391700.0,-6853200.0,-252900.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",Plan weit vom Ist,keine Aussage,HH2027_T1,717
+11172,Hochbaumanagement,09,09-2,-1290810.17,-1323700.0,-1254900.0,-1280100.0,-1313800.0,-1339700.0,68800.0,ja,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",,keine Aussage,HH2027_T1,719
+11182,Bürgerinformationsdienste,09,09-2,-360832.77,-432000.0,-414300.0,-420700.0,-432300.0,-441300.0,17700.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,721
+11183,Kommunikation/Öffentlichkeitsarbeit,01,01-1,-324142.04,-513700.0,-512600.0,-493200.0,-503100.0,-511000.0,1100.0,nein,freiwillig,,keine Aussage,HH2027_T1,299
+12121,Wahlen,02,02-2,-72813.06,-580000.0,-83000.0,-84600.0,-257100.0,-88700.0,497000.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,335
+12211,Öffentliche Ordnungsangelegenheiten und Gewerbewesen,02,02-2,-769884.34,-755400.0,-735200.0,-751100.0,-772400.0,-788800.0,20200.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,338
+12212,"Jagd- und Fischereiwesen, Waffen",02,02-2,-298362.85,-353600.0,-337200.0,-347600.0,-363400.0,-371200.0,16400.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,341
+12231,Lebensmittelüberwachung,08,08-1,-1303904.16,-1287100.0,-1409700.0,-1440900.0,-1476500.0,-1506000.0,-122600.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,682
+12232,Schlachttier- und Fleischuntersuchung,08,08-1,4906.97,-35600.0,-11200.0,-13600.0,-14700.0,-17200.0,24400.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,685
+12241,Tierseuchenbekämpfung und Tierschutz,08,08-1,-1325643.72,-1229500.0,-1271400.0,-1297900.0,-1324100.0,-1342700.0,-41900.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,688
+12251,Angelegenheiten des Straßenverkehrs,03,03-2,-512993.87,-500300.0,-524700.0,-503600.0,-519200.0,-534200.0,-24400.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,354
+12261,"Fahrerlaubnisse, Kfz-Angelegenheiten",03,03-2,-799176.17,-684900.0,-484500.0,-532200.0,-597500.0,-634500.0,200400.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,keine Aussage,HH2027_T1,357
+12271,Personenstand,02,02-2,-125906.63,-126500.0,-105400.0,-107500.0,-110400.0,-112700.0,21100.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,344
+12272,Staatsangehörigkeitsangelegenheiten,06,06-2,-124174.82,-176900.0,-156700.0,-160600.0,-186600.0,-190900.0,20200.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,540
+12281,Aufenthalt von Ausländern,06,06-2,-1785900.02,-2025300.0,-1948500.0,-2187200.0,-2240900.0,-2283900.0,76800.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,543
+12621,Brandschutz,03,03-1,-2874833.54,-2972200.0,-3134000.0,-3130200.0,-3229700.0,-3359200.0,-161800.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,360
+12622,Brandsicherheitsschauen/-schutzprüfung,09,09-1,-301516.07,-313700.0,-361900.0,-369200.0,-379100.0,-386200.0,-48200.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,724
+12711,Rettungsdienst,03,03-1,-15027.34,-15000.0,0.0,0.0,0.0,0.0,15000.0,nein,"Pflicht, kein Spielraum",,bestätigt,HH2027_T1,363
+12811,Katastrophenschutz,03,03-1,-613264.22,-852700.0,-946800.0,-986200.0,-1075600.0,-1103800.0,-94100.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,keine Aussage,HH2027_T1,366
+21611,"Sekundarschule ""Quer-Bunt"" - teilweise gebundene",04,04-1 04-2,-635917.98,-540500.0,-496800.0,-498100.0,-498900.0,-483200.0,43700.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,375
+21612,"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule",04,04-1 04-2,-732840.09,-1394900.0,-1690800.0,-650500.0,-472900.0,-648200.0,-295900.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,keine Aussage,HH2027_T1,378
+21613,"Sekundarschule ""Saale-Elster-Auen"" Schkopau",04,04-1 04-2,-263010.56,-326800.0,-304500.0,-304900.0,-303900.0,-304400.0,22300.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,381
+21615,"Sekundarschule ""August Bebel""",04,04-1 04-2,-359689.41,-515200.0,-377200.0,-511400.0,-501300.0,-438700.0,138000.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,keine Aussage,HH2027_T1,385
+21616,Sekundarschule Unteres Geiseltal,04,04-1 04-2,-611701.35,-1110800.0,-337600.0,-342400.0,-344600.0,-345700.0,773200.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,389
+21619,"Sekundarschule ""Johann Wolfgang von Goethe"" - offene",04,04-1 04-2,-1242766.83,-896000.0,-750400.0,-737400.0,-724600.0,-669900.0,145600.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,keine Aussage,HH2027_T1,392
+21620,"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule",04,04-1 04-2,-303472.97,-293600.0,-645800.0,-294900.0,-289800.0,-287800.0,-352200.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,keine Aussage,HH2027_T1,395
+21621,"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule",04,04-1 04-2,-442956.69,-410700.0,-389300.0,-390100.0,-389900.0,-431900.0,21400.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,398
+21622,"Sekundarschule ""An der Doppelkapelle"" - teilgebundene",04,04-1 04-2,-592273.04,-515400.0,-476600.0,-435700.0,-417200.0,-417000.0,38800.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,401
+21624,"Sekundarschule ""An der Weinstraße"" - teilweise gebundene",04,04-1 04-2,-487988.6,-499300.0,-401900.0,-399200.0,-399500.0,-394600.0,97400.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,405
+21625,"Sekundarschule ""Am Petersberg"" - vollständig gebundene",04,04-1 04-2,-505511.59,-570200.0,-507300.0,-495900.0,-495300.0,-493700.0,62900.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,408
+21711,"Gymnasium ""J. G. Herder""",04,04-1 04-2,-861744.17,-832100.0,-825200.0,-808200.0,-814100.0,-804900.0,6900.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,411
+21712,Domgymnasium - offene Ganztagsschule,04,04-1 04-2,-1473871.72,-1728500.0,-1678500.0,-1012600.0,-892400.0,-1015700.0,50000.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,414
+21713,Burgstadt Gymnasium Querfurt,04,04-1 04-2,-651630.41,-592900.0,-591700.0,-909300.0,-1173300.0,-1115300.0,1200.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,417
+21714,Burg-Gymnasium Wettin,04,04-1 04-2,-2202087.47,-1019900.0,-2022900.0,-2041900.0,-1601900.0,-1652300.0,-1003000.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,421
+21715,Gymnasium Landsberg - teilweise gebundene Ganztagsschule,04,04-1 04-2,-1183064.45,-1271700.0,-911600.0,-739800.0,-722100.0,-709300.0,360100.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,424
+21911,Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -,04,04-1 04-2,-583003.26,-626200.0,-550100.0,-544900.0,-548700.0,-527900.0,76100.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,427
+21912,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -",04,04-1 04-2,-550597.5,-537500.0,-554700.0,-795400.0,-521900.0,-758400.0,-17200.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,430
+21913,"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule",04,04-1 04-2,-1079288.37,-484700.0,-470200.0,-642600.0,-472900.0,-501100.0,14500.0,nein,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,keine Aussage,HH2027_T1,433
+21914,"Gemeinschaftsschule ""Würdetal"" Teutschenthal",04,04-1 04-2,-420748.45,-391500.0,-397800.0,-320100.0,-318000.0,-271600.0,-6300.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,436
+22111,Schule am Südpark Förderschule (L),04,04-1 04-2,-620775.69,-811400.0,-580100.0,-581100.0,-583400.0,-585300.0,231300.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,439
+22116,"Förderschule ""Heinrich Kielhorn"" Großkayna",04,04-1 04-2,-394956.88,-633200.0,-430600.0,-343500.0,-345500.0,-345300.0,202600.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,442
+22117,Regenbogenschule Landsberg,04,04-1 04-2,-813254.18,-894100.0,-442800.0,-508800.0,-493200.0,-337700.0,451300.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,keine Aussage,HH2027_T1,446
+22118,GB Schule Merseburg/ Mücheln,04,04-1 04-2,-755953.64,-908100.0,-2850100.0,-984200.0,-1046700.0,-1249500.0,-1942000.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,keine Aussage,HH2027_T1,449
+23111,Berufsbildende Schulen des Landkreises Saalekreis,04,04-1 04-2,-2098782.48,-1771800.0,-2652900.0,-1618100.0,-1554100.0,-1555800.0,-881100.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,keine Aussage,HH2027_T1,452
+24111,Schülerbeförderung,04,04-1,-10627506.33,-13227300.0,-14180900.0,-14213700.0,-14221100.0,-14227000.0,-953600.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist; schleichend,keine Aussage,HH2027_T1,455
+24211,Ausbildungsförderung,04,04-1,-134021.33,-135900.0,-138400.0,-141200.0,-144900.0,-147800.0,-2500.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,457
+24321,Zentrale schulbezogene Leistungen,04,04-1 04-2,-2644795.0,-3530700.0,-7580800.0,-6873900.0,-6659900.0,-6623500.0,-4050100.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,keine Aussage,HH2027_T1,461
+24322,Medienzentrum,04,04-1,-1853958.03,-2073400.0,-171200.0,-167000.0,-152300.0,-141500.0,1902200.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,464
+25211,Kulturhistorisches Museum Schloss Merseburg,05,05-2,-1024981.13,-1083100.0,-1001100.0,-1048300.0,-1037200.0,-1084400.0,82000.0,ja,freiwillig,,keine Aussage,HH2027_T1,500
+25212,Burg Querfurt,05,05-2,-1703122.32,-2011400.0,-1723100.0,-1795700.0,-1689600.0,-2905600.0,288300.0,ja,freiwillig,,keine Aussage,HH2027_T1,504
+25213,Kreisbauernmuseum,05,05-2,-371944.16,-392400.0,-395900.0,-404800.0,-414200.0,-524000.0,-3500.0,nein,freiwillig,,keine Aussage,HH2027_T1,508
+26311,"Kreismusikschule ""J. J. Quantz"" Merseburg",05,05-2,-933774.36,-837600.0,-1155800.0,-1186800.0,-1238000.0,-1261000.0,-318200.0,ja,freiwillig,Delle im Vorjahresansatz,keine Aussage,HH2027_T1,511
+26312,"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt",05,05-2,-776908.72,-591000.0,-782100.0,-803500.0,-828900.0,-851400.0,-191100.0,ja,freiwillig,Delle im Vorjahresansatz,keine Aussage,HH2027_T1,515
+26313,"Kreismusikschule ""Carl Loewe"" Halle",05,05-2,-754968.23,-661200.0,-771300.0,-790400.0,-816500.0,-836400.0,-110100.0,ja,freiwillig,Delle im Vorjahresansatz,keine Aussage,HH2027_T1,518
+27111,Kreisvolkshochschule Saalekreis,04,04-1,-356008.09,-584000.0,-539300.0,-525200.0,-524200.0,-524400.0,44700.0,nein,freiwillig,,teilweise,HH2027_T1,468
+28121,Kulturförderung,05,05-2,-870761.31,-950200.0,-956500.0,-958600.0,-966900.0,-969900.0,-6300.0,nein,freiwillig,,keine Aussage,HH2027_T1,521
+31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),06,06-1,-2487504.1,-3071200.0,-3065100.0,-3175600.0,-3289900.0,-3300900.0,6100.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist,keine Aussage,HH2027_T1,546
+31121,Hilfe zur Pflege (7. Kap. SGB XII),06,06-1,-609990.85,-664400.0,-593300.0,-604600.0,-620600.0,-632600.0,71100.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,549
+31141,Hilfe zur Gesundheit (5. Kap. SGB XII),06,06-1,-1444541.77,-2473000.0,-1865900.0,-1866900.0,-1868200.0,-1869200.0,607100.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,keine Aussage,HH2027_T1,552
+31151,Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und,06,06-1,-412519.06,-492900.0,-492200.0,-495600.0,-500100.0,-503500.0,700.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,555
+31161,Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.,06,06-1,-918542.34,-1113700.0,-1137400.0,-1159800.0,-1189900.0,-1213000.0,-23700.0,nein,"Pflicht, kein Spielraum",schleichend,keine Aussage,HH2027_T1,560
+31211,Leistungen für Unterkunft und Heizung,06,06-4,-14041351.52,-14975700.0,-15063300.0,-15057100.0,-15189200.0,-15334000.0,-87600.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist,keine Aussage,HH2027_T1,563
+31221,Eingliederungsleistungen,06,06-4,-156746.33,-180000.0,-180000.0,-180000.0,-180000.0,-180000.0,0.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,565
+31231,Einmalige Leistungen,06,06-4,-605224.4,-850000.0,-720000.0,-710000.0,-700000.0,-690000.0,130000.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,567
+31241,Arbeitslosengeld II (ohne KdU)/Optionsgemeinde,06,06-4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,569
+31251,Eingliederungsleistungen/Optionsgemeinde,06,06-4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,571
+31261,Leistungen für Bildung und Teilhabe nach § 28 SGB II,06,06-4,-116757.85,-166800.0,-227900.0,-210800.0,-191500.0,-172700.0,-61100.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,573
+31311,Leistungen in besonderen Fällen nach § 2 AsylbLG,06,06-2,353997.57,-258400.0,1460300.0,1455300.0,1448600.0,1443300.0,1718700.0,ja,"Pflicht, kein Spielraum",Vorzeichenwechsel,keine Aussage,HH2027_T1,577
+31321,Grundleistungen nach § 3 AsylbLG,06,06-2,369848.23,-683400.0,829300.0,821300.0,810500.0,802100.0,1512700.0,ja,"Pflicht, kein Spielraum",Vorzeichenwechsel,keine Aussage,HH2027_T1,581
+31322,ZAST Grundleistungen nach § 3 AsylbLG - notwendiger,06,06-2,384.8,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,583
+31331,"Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4",06,06-2,-1503264.86,-167800.0,-2863000.0,-2866700.0,-2871600.0,-2875400.0,-2695200.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,586
+31341,Arbeitsangelegenheiten nach § 5 AsylbLG,06,06-2,-50960.84,-100000.0,-106000.0,-106000.0,-106000.0,-106000.0,-6000.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,588
+31342,ZAST Arbeitsangelegenheiten nach § 5 AsylbLG,06,06-2,144.0,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,590
+31351,Sonstige Leistungen nach § 6 AsylbLG,06,06-2,-258418.29,-169800.0,-421000.0,-424700.0,-429600.0,-433500.0,-251200.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,593
+31411,Eingliederungshilfe nach SGB IX,06,06-1,-2415269.96,-2789400.0,-2889400.0,-2947200.0,-3026600.0,-3087700.0,-100000.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,keine Aussage,HH2027_T1,596
+33111,Förderung von Trägern der Wohlfahrtspflege: laufende,06,06-1,-246554.87,-264900.0,-263300.0,-266100.0,-277100.0,-281900.0,1600.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,599
+34111,Unterhaltsvorschussleistungen,07,07,-3548356.26,-3374300.0,-3256200.0,-3267300.0,-3497800.0,-3832100.0,118100.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,627
+34311,Betreuungsleistungen,06,06-1,-774197.77,-778500.0,-690400.0,-656600.0,-676600.0,-692000.0,88100.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,602
+34411,Hilfen für politische Häftlinge,06,06-1,-22842.17,-22600.0,-20200.0,-20700.0,-21100.0,-21600.0,2400.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,604
+34511,Leistungen für Bildung und Teilhabe nach BKGG,06,06-1,-372928.58,-490800.0,-477500.0,-476800.0,-478000.0,-477000.0,13300.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,607
+34611,Wohngeld,06,06-1,-878602.92,-1176100.0,-1057700.0,-1078600.0,-1106700.0,-1128400.0,118400.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,610
+35171,Sonstige soziale Angelegenheiten - Schuldnerberatung,06,06-1,-305961.22,-358300.0,-325400.0,-334700.0,-347700.0,-357800.0,32900.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,613
+35172,Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung,06,06-3,-509661.9,-598100.0,-601800.0,-524100.0,-424900.0,-433000.0,-3700.0,nein,freiwillig,,bestätigt,HH2027_T1,616
+36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,07,07,-16434124.19,-17505200.0,-17836500.0,-18352200.0,-18894500.0,-19448300.0,-331300.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,keine Aussage,HH2027_T1,631
+36231,Internationale Jugendarbeit,07,07,-66293.2,-90400.0,-77500.0,-78600.0,-80000.0,-81200.0,12900.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,634
+36251,Sonstige Jugendarbeit,07,07,-584391.03,-750800.0,-696000.0,-708500.0,-723600.0,-737600.0,54800.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,637
+36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",07,07,-1039363.43,-1318100.0,-1405600.0,-1335700.0,-1043100.0,-1056600.0,-87500.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,keine Aussage,HH2027_T1,640
+36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",07,07,-1138642.19,-1421100.0,-1427800.0,-1433800.0,-1440600.0,-1445900.0,-6700.0,nein,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist; schleichend,bestätigt,HH2027_T1,643
+36331,Hilfen zur Erziehung,07,07,-27415669.88,-32119300.0,-34646100.0,-37026100.0,-40173700.0,-43383600.0,-2526800.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,bestätigt,HH2027_T1,648
+36332,Hilfen für unbegleitete minderjährige Flüchtlinge,07,07,-313965.27,-124800.0,-125300.0,-128100.0,-131800.0,-134700.0,-500.0,nein,"Pflicht, kein Spielraum",,bestätigt,HH2027_T1,651
+36341,"Hilfen für junge Volljährige, Inobhutnahme",07,07,-1677904.95,-2133800.0,-2303200.0,-2377200.0,-2399300.0,-2418700.0,-169400.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,bestätigt,HH2027_T1,654
+36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",07,07,-986373.58,-1073900.0,-1238900.0,-1245100.0,-1253600.0,-1260200.0,-165000.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,bestätigt,HH2027_T1,657
+36343,Eingliederungshilfe für seelisch behinderte Kinder und,07,07,-6491813.06,-7489800.0,-8487100.0,-8504000.0,-8526800.0,-8544400.0,-997300.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,bestätigt,HH2027_T1,660
+36351,Beistandschaft,07,07,-1017411.04,-978400.0,-993200.0,-1012800.0,-1038900.0,-1057900.0,-14800.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,663
+36352,Adoptionsvermittlung,07,07,-195442.26,-193400.0,-195000.0,-198800.0,-203900.0,-208000.0,-1600.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,665
+36353,Jugendgerichtshilfen,07,07,-319900.12,-316600.0,-327600.0,-333700.0,-342300.0,-349000.0,-11000.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,668
+36354,"Amtspflegschaft, Amtsvormundschaft",07,07,-600204.01,-626600.0,-644500.0,-656900.0,-673500.0,-686000.0,-17900.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,671
+36363,Ausgaben für sonstige Maßnahmen,07,,-42696.4,-61500.0,-62500.0,-63700.0,-65300.0,-66600.0,-1000.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,673
+36371,Bundeselterngeld,07,07,-283924.56,-287100.0,-268500.0,-273800.0,-281100.0,-286800.0,18600.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,676
+36711,Schülerwohnheim Leuna,04,04-1 04-2,-485894.77,-545700.0,-534800.0,-581500.0,-489200.0,-495600.0,10900.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,471
+36712,Schülerwohnheim Burg Wettin,04,04-1 04-2,-355104.59,-411000.0,-458500.0,-465500.0,-475400.0,-480700.0,-47500.0,nein,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,474
+41411,Gesundheitsförderung,08,08-2,-851011.71,-1081100.0,-1065700.0,-1086800.0,-1117000.0,-1140900.0,15400.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,693
+41431,Gesundheitshilfe,08,08-2,-1908242.77,-2304900.0,-2241200.0,-2288000.0,-2346600.0,-2395300.0,63700.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist,keine Aussage,HH2027_T1,699
+41441,Gesundheitsschutz,08,08-2,-849776.07,-834300.0,-1172200.0,-1196200.0,-1228600.0,-1253700.0,-337900.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,703
+41442,Impfzentrum,08,,-247.38,0.0,0.0,0.0,0.0,0.0,0.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,705
+42111,Förderung des Sports,05,05-2,-99332.13,-125000.0,-100000.0,-100000.0,-100000.0,-100000.0,25000.0,nein,freiwillig,,bestätigt,HH2027_T1,523
+42411,Merseburger Rischmühlen-Halle,04,04-1 04-2,-648545.04,-533500.0,-375200.0,-377700.0,-380800.0,-383500.0,158300.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,keine Aussage,HH2027_T1,477
+42412,Mehrzweckhalle Querfurt,04,04-1 04-2,-719271.12,-848100.0,-262300.0,-264000.0,-267100.0,-268600.0,585800.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,480
+42413,Turnhalle Dürerstraße Merseburg,04,04-1 04-2,-146936.02,-267600.0,-157400.0,-158400.0,-159800.0,-161000.0,110200.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,483
+42414,Sporthalle Wettin,04,04-1 04-2,-231187.64,-366200.0,-622600.0,-356100.0,-300200.0,-302200.0,-256400.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,keine Aussage,HH2027_T1,486
+42415,Sporthalle Landsberg,04,04-1 04-2,-293187.4,-535300.0,-308700.0,-452200.0,-296100.0,-297700.0,226600.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr,keine Aussage,HH2027_T1,489
+42416,Zweifeldsporthalle Bad Dürrenberg,04,04-1 04-2,-218296.87,-263300.0,-170400.0,-171500.0,-172900.0,-174000.0,92900.0,ja,"Pflicht im Ob, Umfang gestaltbar",,keine Aussage,HH2027_T1,492
+51111,Räumliche Planung,09,09-1,-402560.66,-405500.0,-311000.0,-314500.0,-319300.0,-323100.0,94500.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,726
+51151,Grundstücksneuordnung und grundstücksbezogene,02,02-2,-167823.57,-169000.0,-173600.0,-177100.0,-181600.0,-185200.0,-4600.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,347
+52111,Aufgaben der Bauordnung und Bauaufsicht,09,09-1,751415.12,924700.0,1134400.0,1098200.0,1048600.0,1010200.0,209700.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,keine Aussage,HH2027_T1,729
+52211,Wohnungsbauförderung,09,09-1,-17469.63,-16900.0,-15200.0,-15500.0,-15900.0,-16300.0,1700.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,731
+52311,Denkmalschutz und Denkmalpflege,09,09-1,-267715.98,-253600.0,-270500.0,-275000.0,-281300.0,-285900.0,-16900.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,734
+53611,,05,05-1,-380726.96,-320900.0,-370600.0,-372400.0,-374700.0,-356500.0,-49700.0,nein,freiwillig,,keine Aussage,HH2027_T1,525
+53710,Abfallwirtschaft,09,09-3,-47830.2,0.0,-8900.0,-8900.0,-8900.0,-8900.0,-8900.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,738
+53711,BgA duale Systeme,09,09-3,275911.77,0.0,-84500.0,-92900.0,-95700.0,-98000.0,-84500.0,ja,"Pflicht, kein Spielraum",Plan weit vom Ist,bestätigt,HH2027_T1,741
+54211,Bau und Unterhaltung der Kreisstraßen,09,09-2,-13236455.98,-9245600.0,-7555900.0,-8323100.0,-8592800.0,-9422600.0,1689700.0,ja,"Pflicht im Ob, Umfang gestaltbar",Spitze im Planjahr; Plan weit vom Ist,keine Aussage,HH2027_T1,744
+54711,ÖPNV,06,06-3,-12309035.76,-13926800.0,-14757400.0,-15453300.0,-15778600.0,-15835900.0,-830600.0,ja,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist; schleichend,bestätigt,HH2027_T1,619
+55211,Öffentliche Gewässer / Wasserbauliche Anlagen,09,09-3,-977579.61,-1049200.0,-1099700.0,-1161900.0,-1197600.0,-1225300.0,-50500.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,747
+55411,Naturschutz und Landschaftspflege,09,09-3,-717210.64,-1035900.0,-1036700.0,-1055900.0,-1081400.0,-1101000.0,-800.0,nein,"Pflicht, kein Spielraum",Plan weit vom Ist; schleichend,keine Aussage,HH2027_T1,750
+55511,Land- und Forstwirtschaft,09,09-3,-81398.1,-81700.0,-84000.0,-85700.0,-88100.0,-89800.0,-2300.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,753
+56141,Immissionsschutz,09,09-3,-617598.42,-776400.0,-692900.0,-711200.0,-736000.0,-755500.0,83500.0,ja,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,756
+56151,"Altlastbedingte Gefahren, Bodenschutz und Abfall",09,09-3,-964571.48,-960800.0,-976900.0,-996300.0,-1017500.0,-1037400.0,-16100.0,nein,"Pflicht, kein Spielraum",,keine Aussage,HH2027_T1,759
+57111,Wirtschaftsförderung,05,05-1,-336087.13,-418200.0,-484800.0,-513200.0,-460100.0,-484900.0,-66600.0,ja,freiwillig,,keine Aussage,HH2027_T1,528
+57311,Wirtschaftliche Unternehmen,01,01-1,-1924908.48,-85900.0,-55600.0,-56700.0,-58200.0,-59400.0,30300.0,nein,"Pflicht im Ob, Umfang gestaltbar",Plan weit vom Ist,keine Aussage,HH2027_T1,301
+57511,Tourismus,05,05-1,-244749.74,-654600.0,-591600.0,-580500.0,-580400.0,-584600.0,63000.0,ja,freiwillig,Plan weit vom Ist,keine Aussage,HH2027_T1,531
+61111,"Steuern, allgemeine Zuweisungen, allgemeine Umlagen",10,10,232544433.48,186422900.0,200790900.0,198434500.0,198786100.0,204127700.0,14368000.0,ja,Deckungsmittel (keine Aufgabe),Spitze im Planjahr; Plan weit vom Ist,keine Aussage,HH2027_T1,765
+61211,Sonstige allgemeine Finanzwirtschaft,10,10,842030.36,1642200.0,961900.0,-1618100.0,-2328100.0,-2288100.0,-680300.0,ja,Deckungsmittel (keine Aufgabe),,keine Aussage,HH2027_T1,767

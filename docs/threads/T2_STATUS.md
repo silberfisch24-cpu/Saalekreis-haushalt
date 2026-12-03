@@ -259,3 +259,4 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Freiwillige Leistungen: Zuschussbedarf je Besucher/Schüler/Teilnehmer 2023–2030 (T5 normierung.csv) im Objekt-Detail; zitierte Planseiten mit exportiert.
 - T8-Texte (#104) und T5-ID-Umbenennung (#118) durch Neuexport übernommen. T3 #117 noch offen.
 - Nachtrag Runde 2 (DV 2026-12-03-2230): Jugendhilfe-Zeitreihen ab 2016 (T3 #117) durch Neuexport; neuer Abschnitt „Jugendhilfe je Einwohner 2016–2027“ (je_einwohner.csv). Belege der Zeitreihen zu Dokumenten ohne Seitentext im Atlas stehen jetzt als Text statt als toter Link; der Export übernimmt aus den Jahres-DBs nur geladene Dokumente.
+- Letzte Runde der Nachtschicht (DV 2026-12-03-2245): Neuexport mit T8 #122 (D4 Zuschuss je Mengeneinheit in den Produkttexten); keine Codeänderung außer der Datenversion.

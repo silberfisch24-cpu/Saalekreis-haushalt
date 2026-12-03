@@ -1,8 +1,7 @@
 # T5 – Methodik der Einstufung Pflicht / freiwillig (HH 2027)
 
 > Stand 03.12.2026 · Grundlage: E-003, E-010 (enge Pflichtdefinition), E-011 (Relevanzschwelle), Datenmodell `aufgabenart`.
-> **Vorläufig:** Die Zahlen stammen aus der Datenbank von PR #6, die noch unabhängig geprüft wird (Thread P).
-> Endgültige Zahlen werden nach dem Merge mit demselben Skript neu erzeugt.
+> **Final** auf der geprüften DB (main nach Merge PR #6), erzeugt am 03.12.2026.
 
 ## 1. Drei Ebenen streng getrennt
 | Ebene | Was | Wo |

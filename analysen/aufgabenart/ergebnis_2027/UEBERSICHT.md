@@ -1,6 +1,6 @@
 # T5 – Übersicht Einstufung HH 2027 (automatisch erzeugt)
 
-Datenbasis: `../t2db/db/haushalt.sqlite`, Planjahr 2027, Planstand Beschlussvorlage. Beträge in EUR, Ansatz 2027. Einstufung = eigene, begründete Annahme (Katalog), keine Bewertung.
+Datenbasis: `db/haushalt.sqlite`, Planjahr 2027, Planstand Beschlussvorlage. Beträge in EUR, Ansatz 2027. Einstufung = eigene, begründete Annahme (Katalog), keine Bewertung.
 
 **Prüfungen:** Konten-Aufwand und -Ertrag stimmen mit den Produktsummen überein; Anl. 1 Teilpositionen stimmen mit der Gesamtzeile überein; alle Produkte eingestuft.
 
@@ -49,5 +49,5 @@ Zusätzlich gelistet: 23 freiwillige Teilpositionen laut Anl. 1 in Produkten ohn
 
 Prüfhinweise (Zuschüsse an Dritte in Produkten ohne Spielraum, nicht in den Summen): 18 Konten, Ansatz 2027 zusammen 71.901.500 EUR.
 
-Investitionen (Anl. 3, nur Maßnahmen mit Produktbezug): 83 Maßnahmen; in gelisteten Produkten 83 mit Auszahlungen 27.187.000 und Eigenanteil 18.007.200 EUR. Abgleich Anl. 3 ↔ Finanzplan offen (siehe METHODIK).
+Investitionen (Anl. 3, nur Maßnahmen mit Produktbezug): 96 Maßnahmen; in gelisteten Produkten 96 mit Auszahlungen 27.187.000 und Eigenanteil 18.007.200 EUR. Abgleich Anl. 3 ↔ Finanzplan offen (siehe METHODIK).
 

@@ -6,9 +6,10 @@
 - Methodik nach E-010 (enge Pflichtdefinition) und E-011 (Relevanzschwelle): `analysen/aufgabenart/METHODIK.md`
 - Rechtsgrundlagen-Katalog für alle 147 Produkte HH 2027: `analysen/aufgabenart/katalog_produkte.csv`
 - Listengenerator bis Konto-/Maßnahmenebene: `analysen/aufgabenart/erzeuge_liste.py` (mit Summenprüfungen)
-- Vorab-Lauf gegen die DB aus PR #6 (Branch `claude/project-thread-y98hhy`): alle Prüfungen grün
+- Finaler Lauf auf `db/haushalt.sqlite` (main nach Merge PR #6): alle Prüfungen grün
+- Briefing-Text: `analysen/aufgabenart/BERICHT.md`
 
-## Ergebnisse (Dateien) – VORLÄUFIG bis Merge PR #6 und Freigabe durch Thread P
+## Ergebnisse (Dateien) – final auf geprüfter DB (nach Merge PR #6)
 - `data/aufgabenart.csv` (Import durch T2)
 - `analysen/aufgabenart/ergebnis_2027/` – `konten_2027.csv`, `teilpositionen_2027.csv`, `investitionen_2027.csv`,
   `produkte_2027.csv`, `UEBERSICHT.md`
@@ -20,7 +21,7 @@
 - Anl. 3 (Investitionsprogramm): Ortsangaben stehen teils in der Nachbarzeile (Druckbild); Abgleich Anl. 3 ↔ Finanzplan offen.
 
 ## Nächster Schritt
-- Nach Merge PR #6: Skript auf `db/haushalt.sqlite` neu laufen lassen, Zahlen übernehmen, BERICHT.md für das Briefing.
+- Abstimmung mit T2 zur Ansicht „Pflicht/freiwillig“ im Haushaltsatlas.
 - Fundstellen (Paragraphen) am geltenden Landesrecht feinprüfen; Antworten aus K einarbeiten.
 
 ## Konzeptfragen

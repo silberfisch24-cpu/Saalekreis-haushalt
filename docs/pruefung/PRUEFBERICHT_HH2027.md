@@ -7,7 +7,7 @@
 
 ## Urteil
 
-**Freigabefähig: nein, noch nicht.** Die erfassten **Beträge sind in allen geprüften Bereichen korrekt**
+**Stand 17c84ca – freigabefähig: nein, noch nicht.** (Nachprüfung auf `c7074b0`: Abschnitt 7.) Die erfassten **Beträge sind in allen geprüften Bereichen korrekt**
 (Wert, Vorzeichen, Jahr/Spalte, Einheit). Nicht freigabefähig ist die DB wegen **Zuordnungs- und
 Typisierungsfehlern**, die Auswertungen verfälschen würden:
 
@@ -119,11 +119,41 @@ Anl. 2/3 und Rücklagen in TEUR gedruckt und korrekt ×1000 umgerechnet.
 - Teil II (Wirtschaftspläne) nur als Text.
 - Hinweis: 32.832,0 TEUR VE auf S. 21 beziehen sich auf HH 2026 – kein Widerspruch zur VE-Summe 2027.
 
-## 6. Nachprüfung nach Korrektur (offen)
+## 6. Nachprüfung nach Korrektur
 
-Sobald T2s Korrektur-Commit in PR #6 vorliegt, wiederhole ich: Vollvergleich Pläne, Rastervergleich
-Anl. 2/3 S. 97–112 inkl. Maßnahme- und Objektkontext, Typisierung Anl. 1, Entwurf-Prüfung F4. Ergebnis wird
-hier als Abschnitt 7 ergänzt.
+Siehe Abschnitt 7.
+
+## 7. Nachprüfung auf Commit `c7074b0` (03.12.2026)
+
+**Urteil: freigabefähig nein – zwei kleine Restkorrekturen (F4, F5).** Danach genügt eine gezielte
+Gegenprüfung dieser beiden Punkte; eine erneute Gesamtprüfung ist nicht nötig.
+
+**Unverändert geblieben (Tabellenvergleich alt ↔ neu):** alle Tabellen außer `anlage_zeile`, `wert`,
+`pruefung` und Suchindex sind identisch; alle 53.030 `wert`-Beträge (Seite, Plan, Jahr, Art, Betrag)
+identisch. Die Stichprobenergebnisse aus Abschnitt 2 gelten damit fort.
+
+| Prüfung | Ergebnis |
+|---|---|
+| Vollvergleich Ergebnis-/Finanzpläne | erneut 50.022 Werte + 24 VE-Fälligkeiten, 0 Abweichungen |
+| **F1** Anl. 1 Typisierung | **behoben.** T2s Lesart ist richtig: Obersumme 41431 (94.700 € = 2.300 + 10.000 + 8.100 + 69.300 + 5.000, die fünf „darunter“-Zeilen) war die Doppelzählung; jetzt `Summe`. Summe Detail = Gesamtzuschuss in allen Jahren (2025: 4.633.420,03 €; 2026: 3.720.700 €; 2027: 3.590.950 €). Meine Formulierung in Abschnitt 3 (darunter-Zeilen) war ungenau, die Wirkung dieselbe. |
+| **F2** Maßnahme-Nummern Tiefbau | **behoben.** Rastervergleich S. 103–105 und 110–112: alle Schlüssel korrekt; die verbleibenden Werkzeugmeldungen (S. 111 Z. 398, S. 112 Z. 426, Z. 444–446, Summenzeilen ohne Schlüssel) sind per Sichtprüfung Seitenwechsel-/Werkzeugartefakte, DB richtig. Z. 230/231 (S. 103) mit Sachkonto 522100/522110 und Bezeichnung korrekt. |
+| **F3** Objektkontext | **behoben.** „VG Burg-Café - 18 (Wettin)“ nur noch auf den zwei eigenen Zeilen (S. 98); alle Objektkontexte Anl. 2 S. 97–105 gegen den Druck geprüft (S. 98 per Seitenbild). Produkt 24321 bei 521102 S. 98 gesetzt. Kleinigkeit: Kontext „VG Kirchplan Querfurt - 1 H3H-Vermerk …“ ist im Text verstümmelt (Druck: „- 13“ und „HH-Vermerk“). |
+| Hochbau Anl. 2/3 S. 97–102, 106–109 | Ergebnis wie vor der Korrektur (nur bekannte Werkzeugartefakte) |
+| T2-Quellbefund S. 112 FAG 2028 | **bestätigt.** „Zuwendungen vom Land - FAG“ 2028 = 5.175,2 TEUR = 2.421,1 + 2.754,1 („Stadt und Land“); Gesamtzeile 4.434,9 rechnet die Zeile „Stadt und Land“ nicht erneut ab. In der DB sind beide Rekapitulationszeilen `Summe`, also keine Doppelzählung. |
+| **F4** Entwurf auf Kontoebene | **offen, unverändert.** 69 `wert`-Zeilen planstand „Entwurf“, ebene „konto“, teils mit Maßnahme-Nr.; bei 12 Kontoschlüsseln gilt Entwurf ≠ Vorlage − Summe Änderungen (z. B. 35172.545501: Entwurf 0, Vorlage 207.200, Änderung +81.500; 11171.521102: zwei Entwurfszeilen 650.000/402.000 für Maßnahmen 01.0201/01.0213). |
+
+### F5 (neu) – Finanzierungszeile in Anl. 2 Hochbau als `Detail`
+- S. 97, zeile_id **116** „11171.414107-13.00104 100 % - ÖGD-Pakt / Umsetzung Fördermittel in InvestitionsHH“
+  (Ertragskonto 414107, 27.300 € in 2026) ist `Detail`. Der Druck addiert sie nicht: „07-11171-521102 gesamt“
+  2026 = 27,3 TEUR = nur Zeile 115. Summe der Detail-Zeilen ergibt 54.600 € → Doppelzählung 27.300 €.
+- Einziger Fall: Abgleich aller „… gesamt“-Zeilen der Anl. 2 gegen ihre Detail-Zeilen ergab nur diese Abweichung.
+- **Soll:** Zeilentyp `Nachrichtlich` (oder eigener Typ Finanzierung).
+
+### Was für „ja“ fehlt
+1. F4: Entwurfswerte entweder als ebene „massnahme“ führen oder je Konto korrekt summieren
+   (Entwurf = Vorlage − Summe der Änderungen); alternativ Entwurf nur in `planaenderung`.
+2. F5: Zeile 116 umtypisieren.
+3. Empfohlen (nicht freigabehindernd): Nebenbefunde N1–N5 und Kontexttext „Kirchplan Querfurt“.
 
 ## Werkzeuge (Reproduktion)
 

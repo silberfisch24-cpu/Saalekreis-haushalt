@@ -65,7 +65,8 @@ Alle Threads sind Claude-Code-Sessions in der Cloud.
 5. **Befunde** (Widersprüche, Auffälligkeiten) gehen zusätzlich an den Koordinator → `docs/05_OFFENE_PUNKTE.md`.
 6. **Zahlen** nur aus `db/haushalt.sqlite` bzw. Originaldokumenten, nie aus anderen Analysen oder Erinnerung.
 7. **Grundsatzänderungen** (Ziel, Umfang, Schema) nur über den Koordinator nach Abstimmung mit Christian und `docs/03_ENTSCHEIDUNGEN.md`.
-8. **Umfang aktuell (E-007):** Datenaufnahme nur HH 2027; Vorjahre nur Modell vorbereiten, bis Christian die PDFs freigibt.
+8. **Umfang aktuell (E-007):** Datenaufnahme HH 2027 und HH 2026 (freigegeben 03.12.2026 abends: Satzung voll, 1. Nachtrag als
+   Änderungsebene); 2024/2025 noch nicht.
 
 ## Ablauf
 Christian ↔ Koordinator klären Ziel und Prioritäten → Koordinator startet Thread mit Auftrag → Thread arbeitet auf eigenem

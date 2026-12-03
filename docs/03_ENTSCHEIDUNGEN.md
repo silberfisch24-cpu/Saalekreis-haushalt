@@ -156,6 +156,10 @@ vorliegen. Konkretisiert die Reihenfolge innerhalb von Stufe 1 (E-004), ändert 
 der wichtigste Haushalt, weil er aktuell zu entscheiden ist: Die Arbeit dient der Vorbereitung der Kreistagssitzung am 09.12.2026.
 **Planstand:** BV 062/2026 ist die **Beschlussvorlage** (Stand 03.12.2026 nicht beschlossen, Verabschiedung am 09.12.2026
 erwartet). Daten werden als Planstand „Vorlage zur Beschlussfassung“ erfasst, nicht als „Beschluss“ (siehe P-07).
+**Freigabe Vorjahre (Christian, 03.12.2026, 19:24 Uhr Berlin):** „Wir fangen mit der Einarbeitung der Vorjahre an. Da aktuell
+nicht mehr viel Platz im 5h Limit ist, arbeite zunächst 2026 ein.“ → Datenaufnahme der Vorjahre **zunächst nur HH 2026**;
+**2024 und 2025 noch nicht**. Vorgehen 2026 (Koordinator, auf Christians Frage Satzung oder Nachtrag): reguläre Haushaltssatzung
+und Haushaltsplan 2026 (BV 871/2025) **vollständig** erfassen, 1. Nachtrag 2026 (BV 973/2026) als **Änderungsebene** (eigener Planstand).
 
 ## E-006 · 02.12.2026 · Rollenmodell Koordinator + ausführende Threads (löst die Rollenverteilung aus E-001 ab)
 **Entscheidung:** Das Projekt läuft als Claude-Projekt mit einem **Koordinator (Master)** und ausführenden Threads

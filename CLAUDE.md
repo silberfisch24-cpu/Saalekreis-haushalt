@@ -16,7 +16,8 @@ Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUEL
 - Ratsinfo (`ratsinfo.saalekreis.de`) nur einzeln und gezielt abrufen, keine ID-Scans.
 - Rollen: Koordinator (Master) vergibt Aufträge; ausführende Threads liefern auf eigenem Branch per PR (E-006).
   Der Koordinator gibt PRs frei; Fragen, Karten und PRs aus dem Konzept-Thread K gibt nur Christian frei.
-- Aktueller Umfang (E-007): Datenaufnahme nur HH 2027; Vorjahre nur Modell vorbereiten, bis Christian die PDFs freigibt.
+- Aktueller Umfang (E-007): Datenaufnahme HH 2027 und – seit Freigabe 03.12.2026 abends – HH 2026 (Satzung voll, 1. Nachtrag als
+  Änderungsebene); 2024/2025 noch nicht.
 
 ## Konventionen
 - Sprache: Deutsch, präzise Fachbegriffe (Doppik LSA, KomHVO, KVG LSA, SGB VIII …).

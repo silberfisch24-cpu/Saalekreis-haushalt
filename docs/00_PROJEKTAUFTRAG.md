@@ -55,7 +55,7 @@ Leitgedanke: **Tiefes Verständnis statt Oberflächenkennzahlen.** Jede Zahl ist
 ## Rollen (Stand 03.12.2026, E-006)
 - **Christian** – Auftraggeber, fachliche Abnahme, politische Einordnung, Beschaffung der Quell-PDFs (Upload, siehe E-008)
 - **Koordinator (Master, T0)** – koordiniert im Claude-Projekt die ausführenden Threads: stimmt sich mit Christian ab, vergibt
-  Aufträge, gibt Arbeit frei, überwacht die Abstimmung der Threads untereinander, darf PRs mergen und pushen.
+  Aufträge, gibt Arbeit frei, überwacht die Abstimmung der Threads untereinander; darf PRs freigeben und mergen (Ausnahme: Fragen, Karten und PRs aus dem Konzept-Thread K gibt nur Christian frei).
   Programmiert und recherchiert **nicht** selbst.
 - **Ausführende Threads (T1–T6 u. a.)** – Claude-Code-Sessions in der Cloud, je ein Auftrag; arbeiten im Repo auf eigenem
   Branch und liefern per Pull Request (Details: `docs/threads/00_THREAD_PROTOKOLL.md`).

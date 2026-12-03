@@ -1,0 +1,25 @@
+# R – Rechtsgrundlagen LSA · Status
+
+**Stand:** 03.12.2026 · Auftrag vom Koordinator (E-014, PR #10)
+
+## Erledigt
+- `docs/06_RECHTSGRUNDLAGEN.md` erstellt: Grundlagen (Wirkungskreise, Systematik zu `aufgabenart`), Teil B (Aufgaben des
+  Landkreises), Teil A (Haushaltsrecht), Abgleich mit T5, Prüfliste.
+- Geprüft am amtlichen Text: KVG LSA (MI-Lesefassung, Stand 16.05.2024), FAG (Stand 17.03.2025), SGB II, VIII, IX, XII,
+  AsylbLG, PBefG, KrWG (gesetze-im-internet.de, Fassungen 2026).
+
+## Befunde (an Koordinator)
+- `landesrecht.sachsen-anhalt.de` ist aus der Cloud gesperrt (TLS-Reset, wie Ratsinfo). Alle LSA-Fachgesetze außer KVG und FAG
+  sind deshalb ◐/○ (nicht am Wortlaut geprüft). Netz-Freigaben für gesetze-im-internet.de und Ministeriumsseiten sind in der
+  Cloud-Umgebung „Haushalt Saalekreis“ eingetragen (03.12.2026, von Christian bestätigt).
+- Abweichungen zu T5 (Details Abschnitt 3 in 06): A-1 31341 Arbeitsgelegenheiten AsylbLG ist Soll-Vorschrift, nicht
+  „freiwillig“; A-3 Rechnungsprüfungsamt steht in § 138, nicht § 136 KVG LSA; A-4/A-5 Wirkungskreis Hilfe zur Pflege und
+  Eingliederungshilfe hängt am LSA-Ausführungsrecht (offen); A-2 § 13a SGB VIII fehlt; A-7/A-10 „Sicherheit hoch“ bei nur
+  landesrechtlich gestützten Einträgen derzeit nicht belegt.
+- FAG-Beträge gelten nur bis 2026; FAG 2027 laut Vorbericht HH 2027 (S. 27) noch nicht beschlossen (P-R04).
+
+## Nächster Schritt
+- Prüfliste P-R01 bis P-R10 abarbeiten, sobald ein Zugang zu landesrecht.sachsen-anhalt.de besteht (Christians PC).
+
+## Anfragen an andere Threads
+- T5: Befunde A-1 bis A-10 prüfen (über Koordinator).

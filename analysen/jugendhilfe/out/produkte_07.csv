@@ -1,0 +1,103 @@
+produkt_nr,bezeichnung,jahr,art,ertraege_z9,personal_z10,aufwendungen_z17,ergebnis_z25,dokument_id,seiten
+34111,Unterhaltsvorschussleistungen,2025,Ergebnis,8437293.36,1145923.49,11985649.62,-3548356.26,HH2027_T1,626-627
+34111,Unterhaltsvorschussleistungen,2026,Ansatz,10119000.0,1227900.0,13493300.0,-3374300.0,HH2027_T1,626-627
+34111,Unterhaltsvorschussleistungen,2027,Ansatz,9884000.0,1259700.0,13140200.0,-3256200.0,HH2027_T1,626-627
+34111,Unterhaltsvorschussleistungen,2028,Finanzplanung,11168000.0,1284900.0,14435300.0,-3267300.0,HH2027_T1,626-627
+34111,Unterhaltsvorschussleistungen,2029,Finanzplanung,11626000.0,1318900.0,15123800.0,-3497800.0,HH2027_T1,626-627
+34111,Unterhaltsvorschussleistungen,2030,Finanzplanung,12113000.0,1345300.0,15945100.0,-3832100.0,HH2027_T1,626-627
+36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,2025,Ergebnis,49603678.75,1145648.51,66037802.94,-16434124.19,HH2027_T1,629-631
+36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,2026,Ansatz,51931500.0,1222600.0,69436700.0,-17505200.0,HH2027_T1,629-631
+36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,2027,Ansatz,50051700.0,1393700.0,67888200.0,-17836500.0,HH2027_T1,629-631
+36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,2028,Finanzplanung,50268700.0,1417500.0,68620900.0,-18352200.0,HH2027_T1,629-631
+36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,2029,Finanzplanung,50314700.0,1449600.0,69209200.0,-18894500.0,HH2027_T1,629-631
+36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,2030,Finanzplanung,51611700.0,1474500.0,71060000.0,-19448300.0,HH2027_T1,629-631
+36231,Internationale Jugendarbeit,2025,Ergebnis,210.0,49684.1,66503.2,-66293.2,HH2027_T1,633-634
+36231,Internationale Jugendarbeit,2026,Ansatz,1300.0,61400.0,91700.0,-90400.0,HH2027_T1,633-634
+36231,Internationale Jugendarbeit,2027,Ansatz,1300.0,53500.0,78800.0,-77500.0,HH2027_T1,633-634
+36231,Internationale Jugendarbeit,2028,Finanzplanung,1300.0,54600.0,79900.0,-78600.0,HH2027_T1,633-634
+36231,Internationale Jugendarbeit,2029,Finanzplanung,1300.0,56000.0,81300.0,-80000.0,HH2027_T1,633-634
+36231,Internationale Jugendarbeit,2030,Finanzplanung,1300.0,57200.0,82500.0,-81200.0,HH2027_T1,633-634
+36251,Sonstige Jugendarbeit,2025,Ergebnis,862232.23,249562.51,1446623.26,-584391.03,HH2027_T1,636-637
+36251,Sonstige Jugendarbeit,2026,Ansatz,911500.0,286800.0,1662300.0,-750800.0,HH2027_T1,636-637
+36251,Sonstige Jugendarbeit,2027,Ansatz,911000.0,278200.0,1607000.0,-696000.0,HH2027_T1,636-637
+36251,Sonstige Jugendarbeit,2028,Finanzplanung,930000.0,283700.0,1638500.0,-708500.0,HH2027_T1,636-637
+36251,Sonstige Jugendarbeit,2029,Finanzplanung,949000.0,291300.0,1672600.0,-723600.0,HH2027_T1,636-637
+36251,Sonstige Jugendarbeit,2030,Finanzplanung,968000.0,297100.0,1705600.0,-737600.0,HH2027_T1,636-637
+36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",2025,Ergebnis,650192.41,1015462.86,1689555.84,-1039363.43,HH2027_T1,639-640
+36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",2026,Ansatz,772000.0,1211000.0,2090100.0,-1318100.0,HH2027_T1,639-640
+36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",2027,Ansatz,702800.0,1133600.0,2108400.0,-1405600.0,HH2027_T1,639-640
+36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",2028,Finanzplanung,435500.0,1033200.0,1771200.0,-1335700.0,HH2027_T1,639-640
+36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",2029,Finanzplanung,117000.0,799600.0,1160100.0,-1043100.0,HH2027_T1,639-640
+36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",2030,Finanzplanung,117000.0,813100.0,1173600.0,-1056600.0,HH2027_T1,639-640
+36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",2025,Ergebnis,30637.17,223169.04,1169279.36,-1138642.19,HH2027_T1,642-643
+36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",2026,Ansatz,34000.0,245300.0,1455100.0,-1421100.0,HH2027_T1,642-643
+36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",2027,Ansatz,34000.0,252000.0,1461800.0,-1427800.0,HH2027_T1,642-643
+36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",2028,Finanzplanung,33100.0,257100.0,1466900.0,-1433800.0,HH2027_T1,642-643
+36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",2029,Finanzplanung,33100.0,263900.0,1473700.0,-1440600.0,HH2027_T1,642-643
+36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",2030,Finanzplanung,33100.0,269200.0,1479000.0,-1445900.0,HH2027_T1,642-643
+36331,Hilfen zur Erziehung,2025,Ergebnis,4216101.01,2319393.19,31631770.89,-27415669.88,HH2027_T1,646-648
+36331,Hilfen zur Erziehung,2026,Ansatz,2565000.0,2544600.0,34684300.0,-32119300.0,HH2027_T1,646-648
+36331,Hilfen zur Erziehung,2027,Ansatz,2975000.0,2641400.0,37621100.0,-34646100.0,HH2027_T1,646-648
+36331,Hilfen zur Erziehung,2028,Finanzplanung,2979000.0,2694200.0,40005100.0,-37026100.0,HH2027_T1,646-648
+36331,Hilfen zur Erziehung,2029,Finanzplanung,2733000.0,2765400.0,42906700.0,-40173700.0,HH2027_T1,646-648
+36331,Hilfen zur Erziehung,2030,Finanzplanung,2737000.0,2820700.0,46120600.0,-43383600.0,HH2027_T1,646-648
+36332,Hilfen für unbegleitete minderjährige Flüchtlinge,2025,Ergebnis,4846973.77,118478.43,5160939.04,-313965.27,HH2027_T1,650-651
+36332,Hilfen für unbegleitete minderjährige Flüchtlinge,2026,Ansatz,4935000.0,133700.0,5059800.0,-124800.0,HH2027_T1,650-651
+36332,Hilfen für unbegleitete minderjährige Flüchtlinge,2027,Ansatz,4935000.0,138200.0,5060300.0,-125300.0,HH2027_T1,650-651
+36332,Hilfen für unbegleitete minderjährige Flüchtlinge,2028,Finanzplanung,4935000.0,141000.0,5063100.0,-128100.0,HH2027_T1,650-651
+36332,Hilfen für unbegleitete minderjährige Flüchtlinge,2029,Finanzplanung,4935000.0,144700.0,5066800.0,-131800.0,HH2027_T1,650-651
+36332,Hilfen für unbegleitete minderjährige Flüchtlinge,2030,Finanzplanung,4935000.0,147600.0,5069700.0,-134700.0,HH2027_T1,650-651
+36341,"Hilfen für junge Volljährige, Inobhutnahme",2025,Ergebnis,271763.94,391156.05,1949668.89,-1677904.95,HH2027_T1,653-654
+36341,"Hilfen für junge Volljährige, Inobhutnahme",2026,Ansatz,160100.0,429900.0,2293900.0,-2133800.0,HH2027_T1,653-654
+36341,"Hilfen für junge Volljährige, Inobhutnahme",2027,Ansatz,170100.0,449300.0,2473300.0,-2303200.0,HH2027_T1,653-654
+36341,"Hilfen für junge Volljährige, Inobhutnahme",2028,Finanzplanung,165100.0,458300.0,2542300.0,-2377200.0,HH2027_T1,653-654
+36341,"Hilfen für junge Volljährige, Inobhutnahme",2029,Finanzplanung,165100.0,470400.0,2564400.0,-2399300.0,HH2027_T1,653-654
+36341,"Hilfen für junge Volljährige, Inobhutnahme",2030,Finanzplanung,165100.0,479800.0,2583800.0,-2418700.0,HH2027_T1,653-654
+36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",2025,Ergebnis,49781.24,264005.35,1036154.82,-986373.58,HH2027_T1,656-657
+36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",2026,Ansatz,17000.0,289100.0,1090900.0,-1073900.0,HH2027_T1,656-657
+36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",2027,Ansatz,26000.0,313100.0,1264900.0,-1238900.0,HH2027_T1,656-657
+36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",2028,Finanzplanung,26000.0,319300.0,1271100.0,-1245100.0,HH2027_T1,656-657
+36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",2029,Finanzplanung,26000.0,327800.0,1279600.0,-1253600.0,HH2027_T1,656-657
+36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",2030,Finanzplanung,26000.0,334400.0,1286200.0,-1260200.0,HH2027_T1,656-657
+36343,Eingliederungshilfe für seelisch behinderte Kinder und,2025,Ergebnis,129219.77,769756.19,6621032.83,-6491813.06,HH2027_T1,659-660
+36343,Eingliederungshilfe für seelisch behinderte Kinder und,2026,Ansatz,141000.0,816700.0,7630800.0,-7489800.0,HH2027_T1,659-660
+36343,Eingliederungshilfe für seelisch behinderte Kinder und,2027,Ansatz,141000.0,844000.0,8628100.0,-8487100.0,HH2027_T1,659-660
+36343,Eingliederungshilfe für seelisch behinderte Kinder und,2028,Finanzplanung,141000.0,860900.0,8645000.0,-8504000.0,HH2027_T1,659-660
+36343,Eingliederungshilfe für seelisch behinderte Kinder und,2029,Finanzplanung,141000.0,883700.0,8667800.0,-8526800.0,HH2027_T1,659-660
+36343,Eingliederungshilfe für seelisch behinderte Kinder und,2030,Finanzplanung,141000.0,901300.0,8685400.0,-8544400.0,HH2027_T1,659-660
+36351,Beistandschaft,2025,Ergebnis,21795.63,1010626.24,1039206.67,-1017411.04,HH2027_T1,662-663
+36351,Beistandschaft,2026,Ansatz,0.0,965200.0,978400.0,-978400.0,HH2027_T1,662-663
+36351,Beistandschaft,2027,Ansatz,0.0,979500.0,993200.0,-993200.0,HH2027_T1,662-663
+36351,Beistandschaft,2028,Finanzplanung,0.0,999100.0,1012800.0,-1012800.0,HH2027_T1,662-663
+36351,Beistandschaft,2029,Finanzplanung,0.0,1025500.0,1038900.0,-1038900.0,HH2027_T1,662-663
+36351,Beistandschaft,2030,Finanzplanung,0.0,1046000.0,1057900.0,-1057900.0,HH2027_T1,662-663
+36352,Adoptionsvermittlung,2025,Ergebnis,0.0,193443.77,195442.26,-195442.26,HH2027_T1,665-665
+36352,Adoptionsvermittlung,2026,Ansatz,0.0,189300.0,193400.0,-193400.0,HH2027_T1,665-665
+36352,Adoptionsvermittlung,2027,Ansatz,0.0,191000.0,195000.0,-195000.0,HH2027_T1,665-665
+36352,Adoptionsvermittlung,2028,Finanzplanung,0.0,194800.0,198800.0,-198800.0,HH2027_T1,665-665
+36352,Adoptionsvermittlung,2029,Finanzplanung,0.0,199900.0,203900.0,-203900.0,HH2027_T1,665-665
+36352,Adoptionsvermittlung,2030,Finanzplanung,0.0,204000.0,208000.0,-208000.0,HH2027_T1,665-665
+36353,Jugendgerichtshilfen,2025,Ergebnis,0.0,315239.71,319900.12,-319900.12,HH2027_T1,667-668
+36353,Jugendgerichtshilfen,2026,Ansatz,0.0,309100.0,316600.0,-316600.0,HH2027_T1,667-668
+36353,Jugendgerichtshilfen,2027,Ansatz,0.0,319500.0,327600.0,-327600.0,HH2027_T1,667-668
+36353,Jugendgerichtshilfen,2028,Finanzplanung,0.0,325900.0,333700.0,-333700.0,HH2027_T1,667-668
+36353,Jugendgerichtshilfen,2029,Finanzplanung,0.0,334500.0,342300.0,-342300.0,HH2027_T1,667-668
+36353,Jugendgerichtshilfen,2030,Finanzplanung,0.0,341200.0,349000.0,-349000.0,HH2027_T1,667-668
+36354,"Amtspflegschaft, Amtsvormundschaft",2025,Ergebnis,0.0,576258.65,600204.01,-600204.01,HH2027_T1,670-671
+36354,"Amtspflegschaft, Amtsvormundschaft",2026,Ansatz,0.0,597700.0,626600.0,-626600.0,HH2027_T1,670-671
+36354,"Amtspflegschaft, Amtsvormundschaft",2027,Ansatz,0.0,618000.0,644500.0,-644500.0,HH2027_T1,670-671
+36354,"Amtspflegschaft, Amtsvormundschaft",2028,Finanzplanung,0.0,630400.0,656900.0,-656900.0,HH2027_T1,670-671
+36354,"Amtspflegschaft, Amtsvormundschaft",2029,Finanzplanung,0.0,647100.0,673500.0,-673500.0,HH2027_T1,670-671
+36354,"Amtspflegschaft, Amtsvormundschaft",2030,Finanzplanung,0.0,659900.0,686000.0,-686000.0,HH2027_T1,670-671
+36363,Ausgaben für sonstige Maßnahmen,2025,Ergebnis,0.0,42489.43,42696.4,-42696.4,HH2027_T1,673-673
+36363,Ausgaben für sonstige Maßnahmen,2026,Ansatz,0.0,59300.0,61500.0,-61500.0,HH2027_T1,673-673
+36363,Ausgaben für sonstige Maßnahmen,2027,Ansatz,0.0,60400.0,62500.0,-62500.0,HH2027_T1,673-673
+36363,Ausgaben für sonstige Maßnahmen,2028,Finanzplanung,0.0,61600.0,63700.0,-63700.0,HH2027_T1,673-673
+36363,Ausgaben für sonstige Maßnahmen,2029,Finanzplanung,0.0,63200.0,65300.0,-65300.0,HH2027_T1,673-673
+36363,Ausgaben für sonstige Maßnahmen,2030,Finanzplanung,0.0,64500.0,66600.0,-66600.0,HH2027_T1,673-673
+36371,Bundeselterngeld,2025,Ergebnis,0.0,283564.55,283924.56,-283924.56,HH2027_T1,675-676
+36371,Bundeselterngeld,2026,Ansatz,1900.0,287100.0,289000.0,-287100.0,HH2027_T1,675-676
+36371,Bundeselterngeld,2027,Ansatz,1900.0,268500.0,270400.0,-268500.0,HH2027_T1,675-676
+36371,Bundeselterngeld,2028,Finanzplanung,1900.0,273800.0,275700.0,-273800.0,HH2027_T1,675-676
+36371,Bundeselterngeld,2029,Finanzplanung,1900.0,281100.0,283000.0,-281100.0,HH2027_T1,675-676
+36371,Bundeselterngeld,2030,Finanzplanung,1900.0,286800.0,288700.0,-286800.0,HH2027_T1,675-676

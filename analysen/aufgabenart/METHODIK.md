@@ -1,7 +1,7 @@
 # T5 – Methodik der Einstufung Pflicht / freiwillig (HH 2027)
 
 > Stand 03.12.2026 · Grundlage: E-003, E-010 (enge Pflichtdefinition), E-011 (Relevanzschwelle), Datenmodell `aufgabenart`.
-> **Final** auf der geprüften DB (main nach Merge PR #6), erzeugt am 03.12.2026.
+> **Final** auf der geprüften DB (main; Planstand „Vorlage“ nach E-013), erzeugt am 03.12.2026.
 
 ## 1. Drei Ebenen streng getrennt
 | Ebene | Was | Wo |
@@ -79,6 +79,11 @@ Beleg: Produktbezeichnung oder Anl. 3). Alles andere: `kreisweit/offen`.
 Pro Produkt im Katalog. Wo das Produktblatt eine Auftragsgrundlage nennt, steht sie als Fakt mit Seite in
 `produkte_2027.csv`. Paragraphen sind nur angegeben, wo sie gesichert sind; sonst Gesetz und Regelungsgegenstand
 (Feinprüfung der Fundstellen am geltenden Landesrecht ist ein offener Arbeitsschritt).
+
+## 7a. Abgleich mit `docs/06_RECHTSGRUNDLAGEN.md` (PR #14)
+Normen mit geprüftem Wortlaut stehen dort mit ✔. Der Katalog übernimmt diese Fundstellen; wo nur Landesrecht ohne geprüften
+Wortlaut trägt, steht „(nicht geprüft)“ und die Sicherheit ist höchstens „mittel“. Offene Wirkungskreise (AG SGB XII/IX LSA,
+AufnG LSA, UMA) sind im Begründungstext als „offen“ gekennzeichnet; sie berühren den Spielraum nicht.
 
 ## 8. Grenzen
 - Vollzugsaufwand (Personal/Sachmittel) in Pflichtaufgaben ohne Spielraum ist organisatorisch immer etwas gestaltbar,

@@ -37,10 +37,16 @@ def personal():
     z = ROOT / "analysen" / "personal" / "zeitreihe" / "ergebnis"
     lz = lambda f: [{k: (v if k in text or k.startswith("dokument_id") else _zahl(v)) for k, v in r.items()}
                     for r in csv.DictReader(open(z / f, encoding="utf-8"), delimiter=";")] if (z / f).exists() else []
+    keintext = lambda k: k.startswith(("jahr", "dauer", "ist_", "quote", "neue_", "beamte", "beschaeft", "befristet_h", "einarb", "projekt",
+                                       "betrag", "seite", "zieljahr", "personal", "ansatz", "ergebnis", "soll", "besetzt", "einst_", "pa_"))
+    lt = lambda f: [{k: (_zahl(v) if keintext(k) and not k.startswith("beleg") and k != "seite_oder_zeile" else v) for k, v in r.items()}
+                    for r in csv.DictReader(open(z / f, encoding="utf-8"), delimiter=";")] if (z / f).exists() else []
     return dict(amt=lies("amt_2027.csv"), produkt=lies("produkt_2027.csv"), aend=lies("stellen_aenderungen_2027.csv"),
                 befristet=lies("befristet_projekt_2027.csv"),
                 zr=dict(gesamt=lz("stellen_gesamt_zeitreihe.csv"), amt=lz("stellen_amt_zeitreihe.csv"),
-                        produkt=lz("stellen_produkt_zeitreihe.csv")))
+                        produkt=lz("stellen_produkt_zeitreihe.csv")),
+                lang=dict(gesamt=lt("stellen_gesamt_lang.csv"), budget=lt("personalbudget_lang.csv"),  # T4 #111, 2017/2018–2027
+                          fpw=lt("finanzplanung_wandernd.csv"), deckung=lt("deckung_soll.csv"), amt=lt("stellen_amt_lang.csv")))
 
 
 def jugendhilfe():
@@ -57,6 +63,13 @@ def leuna():
     m = json.loads((d / "wirkungsmodell.json").read_text(encoding="utf-8"))
     m["belege"] = {r["nr"]: dict(r, wert=_zahl(r["wert"]), seite=int(r["seite"]) if r["seite"].isdigit() else r["seite"])  # Normzitat (z. B. „§ 11 Abs. 3“) statt Seite
                    for r in csv.DictReader(open(d / "belege.csv", encoding="utf-8"))}
+    zr = d / "zeitreihe_kreisumlage.json"  # Langfristreihe 2019–2027 (T7, PR #103)
+    if zr.exists():
+        z = json.loads(zr.read_text(encoding="utf-8"))
+        gem = {}
+        for r in csv.DictReader(open(d / "zeitreihe_kreisumlage_gemeinden.csv", encoding="utf-8")):
+            gem.setdefault(r["gemeinde"], {})[int(r["jahr"])] = [_zahl(r["kreisumlage_eur"]), f"{r['dokument_id']} S. {r['seite']}"]
+        m["langfrist"] = dict(reihe=z["reihe"], pruefungen=z.get("pruefungen", []), gemeinden=gem)
     return m
 
 
@@ -231,6 +244,47 @@ def vorjahr(con27):
     return dict(gesamt=gesamt, produkte=prod, nachtrag=nach), doks, seiten
 
 
+def langfrist():
+    """Langfristige Gesamtreihen (H4–H6): Plan-Ist und wandernde Finanzplanung der Gesamtzeilen 9/17/18/22
+    (data/zeitreihe, scripts/zeitreihe.py) und Eckwerte der Jahresabschlüsse 2023/2024 (data/ja, scripts/extract_ja.py).
+    Zitierte Seiten der Pläne 2024–2026 werden mit exportiert, damit die Belege im Atlas aufgehen."""
+    zd, jf = ROOT / "data" / "zeitreihe", ROOT / "data" / "ja" / "ja_eckwerte.csv"
+    if not (zd / "plan_ist.csv").exists():
+        return None, {}, []
+    lies = lambda f: list(csv.DictReader(open(f, encoding="utf-8"), delimiter=";")) if f.exists() else []
+    bel = lambda t: (lambda m: [m.group(1), int(m.group(2))] if m else None)(re.match(r"(\S+) S\. (\d+)$", t or ""))
+    zz = ("9", "17", "18", "22")
+    pi = [dict(z=int(r["zeile_nr"]), pos=r["position"], j=int(r["jahr"]), a0=_zahl(r["ansatz_planjahr"]), b0=bel(r["beleg_ansatz_planjahr"]),
+               a1=_zahl(r["ansatz_lt_folgeplan"]), b1=bel(r["beleg_ansatz_folgeplan"]), e=_zahl(r["ergebnis_lt_plan"]),
+               be=bel(r["beleg_ergebnis"]), ja=_zahl(r["ist_lt_jahresabschluss"]), bja=r["beleg_jahresabschluss"] or None)
+          for r in lies(zd / "plan_ist.csv") if r["ebene"] == "gesamt" and r["zeile_nr"] in zz]
+    fp = []
+    for r in lies(zd / "fp_wandernd.csv"):
+        if r["plan"] == "Ergebnisplan" and r["ebene"] == "gesamt" and r["zeile_nr"] in zz:
+            w = [[int(k[5:]), _zahl(v), bel(r["beleg_hh" + k[5:]])] for k, v in r.items() if k.startswith("lt_hh") and v != ""]
+            fp.append(dict(z=int(r["zeile_nr"]), pos=r["position"], ziel=int(r["zieljahr"]), w=w))
+    ja = [dict(j=int(r["ja_jahr"]), rw=r["rechenwerk"], ab=r["abschnitt"], pos=r["position"], sp=r["spalte"], v=_zahl(r["betrag_eur"]),
+               b=f"{r['dokument_id']} S. {r['seite']}") for r in lies(jf)]
+    zit = {tuple(b) for r in pi for b in (r["b0"], r["b1"], r["be"]) if b} | {tuple(x[2]) for r in fp for x in r["w"] if x[2]}
+    t4 = ROOT / "analysen" / "personal" / "zeitreihe" / "ergebnis"  # T4-Langreihe (#111): zitierte Planseiten
+    for r in lies(t4 / "stellen_gesamt_lang.csv"):
+        zit |= {tuple(b) for k, v in r.items() if k.startswith("beleg_") and (b := bel(v))}
+    zit |= {(r["quelle"], int(r["seite_oder_zeile"])) for r in lies(t4 / "personalbudget_lang.csv") if r["beleg_art"] == "Seite" and r["quelle"].startswith("HH")}
+    zit |= {(r["plan"], int(r["seite"])) for r in lies(t4 / "finanzplanung_wandernd.csv")}
+    doks, seiten = {}, []
+    for f in sorted((ROOT / "db").glob("haushalt_20*.sqlite")):
+        c = sqlite3.connect(f)
+        ids = {d for d, _ in zit} & {r[0] for r in c.execute("SELECT dokument_id FROM dokument")}
+        if not ids:
+            continue
+        ph = ",".join("?" * len(ids))
+        doks.update({d: dict(titel=t, url=u, seiten=s, stand=st) for d, t, u, s, st in
+                     c.execute(f"SELECT dokument_id, titel, quelle_url, seiten, stand FROM dokument WHERE dokument_id IN ({ph})", tuple(ids))})
+        seiten += [r for r in c.execute(f"SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND dokument_id IN ({ph}) ORDER BY 1,2",
+                                        tuple(ids)) if (r[0], r[1]) in zit]
+    return dict(plan_ist=pi, fp=fp, ja=ja), doks, seiten
+
+
 def main(outdir):
     out = pathlib.Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -326,7 +380,11 @@ def main(outdir):
                      ORDER BY block, ebene DESC, schluessel""")]
     vj, doks26, seiten26 = vorjahr(con)
     dokumente.update(doks26)
-    daten = dict(vorjahr=vj, stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
+    lf, doks_lf, seiten_lf = langfrist()
+    for d, v in doks_lf.items():
+        dokumente.setdefault(d, v)
+    seiten26 = seiten26 + [r for r in seiten_lf if (r[0], r[1]) not in {(x[0], x[1]) for x in seiten26}]
+    daten = dict(vorjahr=vj, langfrist=lf, stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
                  aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), freiwillig_zusatz=freiwillig_zusatz(), bericht=bericht(), hauptbefunde=hauptbefunde(), schulden=schulden_sv(),

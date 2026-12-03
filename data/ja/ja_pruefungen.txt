@@ -19,3 +19,4 @@ OK 2024 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 1351210
 OK 2024 Finanzrechnung Investitionstätigkeit Ist: Ein − Aus = Saldo: 12726823.25 − 20636225.43 = -7909402.18
 OK 2024 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 2320000.0 − 4095000.0 = -1775000.0
 OK 2024 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 5255396.12 − 4715924.07 = 539472.05
+HINWEIS Druckbild: REG_2023_JA_Jahresabschluss S. 12: „2.3.2 sonstige privatrechtliche Forderungen“ 31.12.2022 gedruckt als „3.249.331.11“ (Punkt statt Komma vor den Cent), gelesen als 3.249.331,11 EUR

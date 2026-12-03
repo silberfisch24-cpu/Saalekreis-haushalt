@@ -400,6 +400,24 @@ Leistungen laut Finanzplanung auf 12,3 Mio. EUR und der Zuschussbedarf auf 3,8 M
   (+25 %; S. 625) [R].
 - *Bewertung:* **teilweise**. Für 2027 bestätigt; die Steigerung ab 2028 erläutert der Text nicht.
 
+**Abgleich mit dem Landesrecht: Lastenteilung Land und Kreis**
+
+- *Vorgabe:* Der Kreis trägt 30 % der Geldleistungen (§ 23 Abs. 2 FamBeFöG LSA); 70 % der Rückgriffseinnahmen nach § 7 UVG gehen
+  an das Land (§ 24 Abs. 1). Die Kreis-Nettolast ist damit 30 % der Leistungen abzüglich 30 % der Rückgriffe (docs/06, A-14).
+  Der Vorbericht äußert sich zur Lastenteilung nicht.
+- *Zahlen:* 2027 stehen 9,8 Mio. EUR Leistungen, 6,7 Mio. EUR Kostenerstattung vom Land, 2,3 Mio. EUR Rückgriff nach § 7 UVG und
+  800 TEUR Erstattung an das Land im Plan (S. 626, 627). Das Land trägt damit 69 % der Leistungen, 126 TEUR weniger als 70 % [R].
+  An das Land gehen 35 % des gebuchten Rückgriffs statt 70 %, also 810 TEUR weniger [R]. Nach der gesetzlichen Formel trägt der
+  Kreis 2027 2,3 Mio. EUR, nach den Planansätzen 1,6 Mio. EUR, also 684 TEUR weniger [R]. Der Rückgriff ist als Anordnungssoll
+  geplant (S. 74), und der Plan bucht zugleich Wertberichtigungen und Niederschlagungen von 1,2 Mio. EUR (S. 627). Im Ergebnis 2025
+  gingen 730 TEUR an das Land, 79 % des gebuchten Rückgriffs von 919 TEUR (S. 626, 627) [R]. Die Zahlen deuten darauf hin, dass sich
+  die Erstattung an das Land nach den tatsächlich eingegangenen Beträgen richtet; der Plan sagt das nicht.
+- *Bewertung:* **teilweise**. Der Landesanteil an den Leistungen liegt nahe an 70 %. Die Teilung des Rückgriffs lässt sich aus dem
+  Plan nicht nachvollziehen, und die geplante Kreis-Nettolast liegt um 684 TEUR unter der gesetzlichen Formel.
+
+Auffällig [Muster]: Der Plan rechnet ab 2026 mit 2,3 bis 2,8 Mio. EUR Rückgriff im Jahr; im Ergebnis 2025 waren es 919 TEUR
+(S. 74). Die Jahre 2025 bis 2030 stehen in TABELLEN T12.
+
 
 **Fälle und Aufwand je Fall** (Ist 2023 bis Finanzplanung 2030)
 
@@ -456,6 +474,7 @@ sich aus dem Plan nicht prüfen.
 | Landesrecht: Kreisanteil an der Förderung der Jugendarbeit 38 % (§ 31 KJHG-LSA) | S. 77 | bestätigt |
 | Landesrecht: Kreispauschalen nach § 12a KiFöG, Steigerung um 3,5 % angenommen | S. 76 | nicht belegt |
 | Landesrecht: UMA (36332) als Pflichtaufgabe im übertragenen Wirkungskreis (§ 1 Abs. 3 KJHG-LSA) | S. 649 | widersprüchlich |
+| Landesrecht: Unterhaltsvorschuss, Lastenteilung 30/70 (§§ 23, 24 FamBeFöG LSA); keine Aussage im Vorbericht | S. 626–627 | teilweise |
 
 ### Abgleich mit dem Landesrecht
 

@@ -33,8 +33,8 @@
 - **Nachtrag 2, 03.12.2026 abends:** Die Landesfachgesetze R-Q19 bis R-Q32 sind am Wortlaut geprüft (Kernsätze in
   `docs/recht/WORTLAUT_AUSZUEGE.md`).
 - **Nachtrag 3, 03.12.2026 spätabends:** R-Q33 bis R-Q42 geprüft (PsychKG, DenkmSchG, SOG, FamBeFöG, AllgZustVO-Kom,
-  Schulentwicklungsplanung, Gastschulbeitrags-VO, BauO, NatSchG, WG). Weiter offen (○): LWaldG, LJagdG, Musikschul- und
-  Erwachsenenbildungsgesetz, Zuständigkeiten für BEEG und BAföG, InsO-Ausführungsgesetz.
+  Schulentwicklungsplanung, Gastschulbeitrags-VO, BauO, NatSchG, WG). Nachtrag 4: R-Q43 bis R-Q46 (Musikschulen,
+  Erwachsenenbildung, Wald, Jagd). Weiter offen (○): Zuständigkeiten für BEEG und BAföG, InsO-Ausführungsgesetz.
 - **Folge:** Landesfachgesetze ohne R-Q-Nummer stehen unten weiter mit ◐ oder ○. Nachprüfung über einen Rechner mit
   normalem Internetzugang (Christians PC) ist vorgesehen, siehe Abschnitt 4 (Prüfliste).
 
@@ -83,6 +83,10 @@
 | R-Q40 | Bauordnung LSA (BauO LSA) i. d. F. d. Bek. v. 10.09.2013 | zuletzt geändert durch G v. 17.06.2026 (GVBl. LSA S. 316) | landesrecht, `jlr-NNLST000040E3` | 03.12.2026 |
 | R-Q41 | Naturschutzgesetz LSA (NatSchG LSA) v. 10.12.2010 | zuletzt geändert durch Art. 2 G v. 01.10.2025 (GVBl. LSA S. 748, 762) | landesrecht, `jlr-NNLST00004197` | 03.12.2026 |
 | R-Q42 | Wassergesetz LSA (WG LSA) v. 16.03.2011 | Änderungsstand auf der Seite nicht eindeutig | landesrecht, `jlr-NNLST00004192` | 03.12.2026 |
+| R-Q43 | Musikschulgesetz (MSG) v. 17.02.2006 | gültig ab 31.03.2006, kein Änderungsvermerk | landesrecht, `jlr-NNLST00004598` | 03.12.2026 |
+| R-Q44 | Erwachsenenbildungsgesetz (EBG LSA) v. 25.03.2021 | § 1 i. d. F. ab 05.04.2024 | landesrecht, `jlr-NNLST0000411B` | 03.12.2026 |
+| R-Q45 | Landeswaldgesetz (LWaldG) v. 25.02.2016 | zuletzt geändert durch G v. 02.07.2024 (GVBl. LSA S. 196) | landesrecht, `jlr-NNLST0000420A` | 03.12.2026 |
+| R-Q46 | Landesjagdgesetz (LJagdG) v. 23.07.1991 | Änderungsstand auf der Seite nicht eindeutig | landesrecht, `jlr-NNLST0000410E` | 03.12.2026 |
 | R-Q13 | LVerfG LSA, Beschluss v. 24.08.2021 – LVG 21/14 (zitiert § 71 SchulG LSA auszugsweise) | – | `verfassungsgericht.sachsen-anhalt.de/…/LVerfG-LSA_20210824_21-14_Beschluss.pdf` (nur über Suchindex gelesen) | 03.12.2026 |
 
 Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Das KVG LSA wurde danach geändert (zuletzt 17.12.2025, R-Q14).
@@ -343,7 +347,7 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 
 Für diese Aufgaben gilt nach T5 überwiegend `Pflicht_uebertragen` (untere Verwaltungsbehörde, § 6 Abs. 1 Satz 2 KVG LSA ✔).
 Seit 03.12.2026 sind die meisten Landesgesetze am Wortlaut geprüft (R-Q27 bis R-Q42). Nicht alle Gesetze enthalten einen
-ausdrücklichen Satz zum Wirkungskreis; wo er fehlt, steht ◐. Offen ○: LWaldG LSA, LJagdG LSA.
+ausdrücklichen Satz zum Wirkungskreis; wo er fehlt, steht ◐. Seit Nachtrag 4 auch LWaldG und LJagdG (R-Q45, R-Q46).
 
 | Aufgabe | Norm (Status) | Wortlaut-Kern | WK | Ob | Umfang | Produkte |
 |---|---|---|---|---|---|---|
@@ -360,6 +364,8 @@ ausdrücklichen Satz zum Wirkungskreis; wo er fehlt, steht ◐. Offen ○: LWald
 | Untere Denkmalschutzbehörde; Denkmalpflege | § 4 Abs. 3, § 9 Abs. 4, § 20 Abs. 6 DenkmSchG ✔ (R-Q34) | Behördenaufgabe „gehören zum übertragenen Wirkungskreis“; Land und Kommunen „tragen zur Erhaltung der Kulturdenkmale … unter Berücksichtigung der verfügbaren Haushaltsmittel durch Zuwendungen bei“ | ü (Behörde); Zuwendungen e | G | Behörde G; Zuwendungen dem Grunde nach gesetzlich vorgesehen, Höhe nach Haushaltslage | 52311 |
 | Untere Naturschutzbehörde | § 1 Abs. 1 Nr. 3, Abs. 2 NatSchG LSA ✔ (R-Q41) | Landkreise sind untere Naturschutzbehörden; kein Wirkungskreis-Satz | ü (◐) | G | G | 55411 |
 | Untere Wasserbehörde | §§ 10, 11 WG LSA ✔ (R-Q42) | Landkreise sind untere Wasserbehörden; für die Gefahrenabwehr „übertragenen Wirkungskreis“ ausdrücklich, sonst kein Satz | ü (◐ außer Gefahrenabwehr) | G | G | 55211 |
+| Untere Forstbehörde | §§ 32, 33 LWaldG ✔ (R-Q45) | „Untere Forstbehörden sind die Landkreise und kreisfreien Städte“ (§ 33 Abs. 1); für Betreten und Schutz der freien Landschaft „im übertragenen Wirkungskreis“, Kosten über FAG „abgegolten“ (§ 32 Abs. 2); für die übrigen Forstaufgaben kein Satz | ü (◐ außer § 32) | G | G | 55511 |
+| Untere Jagdbehörde | §§ 38, 48a LJagdG ✔ (R-Q46) | Jagdbehörde „als Aufgabe des übertragenen Wirkungskreises“ (§ 38 Abs. 1); 25 € je Eigenjagdbezirk von Land und Bund jährlich (§ 48a) | ü | G | G | ○ (Produkt nicht zugeordnet) |
 
 ### B.6 Kreisstraßen
 - § 11 FAG ✔ (R-Q02, S. 5): besondere Ergänzungszuweisung „für die Wahrnehmung der Aufgabe der Unterhaltung der Kreisstraßen“
@@ -371,8 +377,16 @@ ausdrücklichen Satz zum Wirkungskreis; wo er fehlt, steht ◐. Offen ○: LWald
 ### B.7 Freiwillige Aufgaben (Kultur, Bildung, Sport, Wirtschaft, Tourismus)
 - Grundlage: § 5 Abs. 1 Nr. 2 KVG LSA ✔ (freiwillig übernommene Aufgaben) und § 4 Satz 2 KVG LSA ✔ („in den Grenzen ihrer
   Leistungsfähigkeit“).
-- Fachgesetze regeln hier nur Anerkennung und Landesförderung, keine Pflicht des Kreises: Musikschulgesetz LSA ○,
-  Erwachsenenbildungsgesetz LSA ○ (Angaben T5, nicht geprüft).
+- **Musikschulen ✔ (R-Q43):** Träger „können Kommunen oder andere juristische Personen … sein“ (§ 2 MSG), eine Trägerpflicht
+  des Kreises besteht nicht. Musikschulen leisten mindestens die Hälfte ihrer Tätigkeit „im Trägerinteresse als musikalische
+  Grundversorgung“ (§ 4 Abs. 1). Das Land fördert nur „im Rahmen der verfügbaren Haushaltsmittel“ (§ 6) und nur, wenn sich der
+  Träger „an den Gesamtkosten … angemessen beteiligt“ (§ 7 Abs. 1). Einstufung R: Kreismusikschule (26311–26313) freiwillig ✔;
+  wer sie betreibt, muss sich angemessen beteiligen, sonst entfällt die Landesförderung.
+- **Erwachsenenbildung ✔ (R-Q44):** Landkreise „sind gehalten, im Zusammenwirken mit anderen Trägern für ein bedarfsgerechtes
+  Angebot an Erwachsenenbildung zu sorgen“ und „sollen“ anerkannten Einrichtungen geeignete Räume überlassen (§ 1 Abs. 7 EBG).
+  Landesförderung 2026 und 2027 je 5.295.800 € an anerkannte Einrichtungen (§ 12). Einstufung R: „gehalten“ ist eine schwache
+  Hinwirkungspflicht ohne Vorgabe zu Form oder Umfang; eine eigene Kreisvolkshochschule (27111) ist damit nicht vorgeschrieben,
+  „freiwillig“ bleibt vertretbar, sollte aber den Hinweis auf § 1 Abs. 7 EBG tragen.
 - Haushaltsrechtliche Bindung: Bei unausgeglichenem Haushalt verlangt das Konsolidierungskonzept Maßnahmen zum Ausgleich
   (§ 100 Abs. 3 KVG LSA ✔). Eine ausdrückliche Norm, die freiwillige Leistungen bei Defizit beschränkt, enthält das KVG LSA in der
   Lesefassung R-Q01 **nicht**; Erlasse der Kommunalaufsicht dazu ○.
@@ -554,6 +568,8 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 | A-13 | 52311 Anl. 1: Zuschüsse Denkmalpflege | `freiwillig`, „keine Rechtspflicht erkennbar“ | **Präzisieren.** § 9 Abs. 4 DenkmSchG ✔: Land und Kommunen „tragen … unter Berücksichtigung der verfügbaren Haushaltsmittel durch Zuwendungen bei“. Zuwendungen sind gesetzlich vorgesehen, Höhe nach Haushaltslage. Spielraum faktisch voll; Begründung anpassen. |
 | A-14 | 34111 UVG | `Pflicht_uebertragen` (UVG) | **Ergänzen.** Kreisanteil an den Geldleistungen gesetzlich 30 % (§ 23 Abs. 2 FamBeFöG ✔); 70 % der Rückgriffseinnahmen gehen an das Land (§ 24 Abs. 1). Einen Satz zum Wirkungskreis enthält das Gesetz nicht (◐). Für T7/T9: Kreis-Nettolast = 30 % der Leistungen abzüglich 30 % der Rückgriffe. |
 | A-15 | Schulentwicklungsplanung (24xxx, 36711/36712) | „Schulentwicklungsplanung, Erlasslage LSA“ | SEPl-VO 2022 ✔ gilt nur bis 31.07.2027 (R-Q38). Für Standort- und Investitionsannahmen im HH 2027 ist offen, welche Mindestgrößen danach gelten (Nachfolge-VO nicht gefunden). |
+| A-16 | 26311–26313 Kreismusikschule, 27111 Kreisvolkshochschule | `freiwillig`; „Musikschulgesetz/EBG regeln nur Anerkennung und Landesförderung“ | **Bestätigt** ✔ (R-Q43, R-Q44), mit Ergänzung: § 7 MSG macht die Landesförderung von einer angemessenen Trägerbeteiligung abhängig; § 1 Abs. 7 EBG: Kreise „sind gehalten“, für ein bedarfsgerechtes Angebot zu sorgen (keine Form vorgegeben). |
+| A-17 | 55511 Untere Forstbehörde | `Pflicht_uebertragen` (BWaldG, LWaldG), Sicherheit hoch | Behördenzuweisung ✔ (§ 33 LWaldG); „übertragen“ steht ausdrücklich nur für Teil 6 (§ 32 Abs. 2). Sicherheit „mittel“ angemessener. |
 
 ---
 
@@ -568,7 +584,7 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 | P-R05 | KJHG-LSA, KiFöG, FamBeFöG ✔ erledigt (R-Q20, R-Q21, R-Q36) | – |
 | P-R06 | ÖPNVG LSA ✔ erledigt (R-Q22) | – |
 | P-R07 | AG SGB XII, AG SGB IX, Grundsicherungsgesetz, AufnG ✔ erledigt (R-Q23 bis R-Q26). Offen: Kostentragung bei Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) | landesrecht / HH-Plan |
-| P-R08 | BrSchG, RettDG, KatSG, GDG, StrG, AbfG ✔ erledigt (R-Q27 bis R-Q32). PsychKG, DenkmSchG, SOG, AllgZustVO-Kom, BauO, NatSchG, WG ✔ erledigt (R-Q33 bis R-Q42). Offen: LWaldG, LJagdG | landesrecht |
+| P-R08 | BrSchG, RettDG, KatSG, GDG, StrG, AbfG ✔ erledigt (R-Q27 bis R-Q32). PsychKG, DenkmSchG, SOG, AllgZustVO-Kom, BauO, NatSchG, WG ✔ erledigt (R-Q33 bis R-Q42). LWaldG, LJagdG ✔ (R-Q45, R-Q46) | landesrecht |
 | P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
 | P-R10 | Erlasse der Kommunalaufsicht zu freiwilligen Leistungen bei Konsolidierung | MI LSA / LVwA |
 | P-R11 | KomHVO § 21 Abs. 2 erledigt (Mittel müssen „für ihren Zweck rechtzeitig verfügbar“ sein); offen: § 47 Nr. 9. Für 2027 ohne Bedeutung, weil § 98 Abs. 3 Nr. 2 erst ab 2028 gilt | landesrecht |

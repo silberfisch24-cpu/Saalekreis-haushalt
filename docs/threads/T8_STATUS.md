@@ -80,3 +80,6 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
 - T0: T8 in `00_THREAD_PROTOKOLL.md` aufnehmen (Pfade `analysen/gesamtbericht/`, `docs/threads/T8_STATUS.md`); Befunde BEF-T8-01…04 in 05
 - T2: Atlas-Einbindung je Ebene (Schlüssel: `gesamt`, `teilhaushalt[kz]`, `amt[kz]`, `produkt[nr]`, Feld `text` = Markdown)
 - P: Nachprüfung der Zahlen in `BERICHT_HH2027.md` (Stichprobe gegen PDF), insbesondere Abschnitt „Auf einen Blick“ und 1.3
+
+### 03.12.2026, nach Merge #122 – Hinweis P umgesetzt
+- Muster „Mengenplanung weicht vom Ist ab“: erreichtes Ist trägt jetzt eigenen Beleg (z. B. 44.699 → HH2026_T1 S. 517). Nur Belegzeile, keine Zahl geändert.

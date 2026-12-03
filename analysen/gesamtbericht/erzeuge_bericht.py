@@ -1014,7 +1014,7 @@ def menge_saetze(D, p):
         pl, iw = r.get(f"{jj} Plan", (None,))[0], r.get(f"{jj} Ist", (None,))[0]
         if pl and iw and abs(pl - iw) / iw >= 0.10:
             teile.append(f"für {jj} waren {de(pl, 0)} geplant ({vj_beleg(D, [r[f'{jj} Plan'][1]], Vx)}), erreicht wurden "
-                         f"{de(iw, 0)} ({'+' if iw > pl else '−'}{proz(iw, pl)})")
+                         f"{de(iw, 0)} ({r[f'{jj} Ist'][2]} S. {r[f'{jj} Ist'][1]}; {'+' if iw > pl else '−'}{proz(iw, pl)})")
     if teile:
         muster.append(("Mengenplanung weicht vom Ist ab", "Mengenplanung: " + "; ".join(teile) + "."))
     # 3 Sprung des Zuschusses je Einheit vom Ist zum Plan

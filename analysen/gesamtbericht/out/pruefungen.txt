@@ -1,0 +1,30 @@
+OK  Summe Teilhaushalte Z.25 = Gesamt Z.22, 2025: 28,697,083.35 / 28,697,083.35
+OK  Summe Produkte Z.25 = Gesamt Z.22, 2025: 28,697,083.35
+OK  Summe Teilhaushalte Z.25 = Gesamt Z.22, 2026: -38,112,300.00 / -38,112,300.00
+OK  Summe Produkte Z.25 = Gesamt Z.22, 2026: -38,112,300.00
+OK  Summe Teilhaushalte Z.25 = Gesamt Z.22, 2027: -35,019,900.00 / -35,019,900.00
+OK  Summe Produkte Z.25 = Gesamt Z.22, 2027: -35,019,900.00
+OK  Summe Teilhaushalte Z.25 = Gesamt Z.22, 2028: -40,510,100.00 / -40,510,100.00
+OK  Summe Produkte Z.25 = Gesamt Z.22, 2028: -40,510,100.00
+OK  Summe Teilhaushalte Z.25 = Gesamt Z.22, 2029: -44,687,800.00 / -44,687,800.00
+OK  Summe Produkte Z.25 = Gesamt Z.22, 2029: -44,687,800.00
+OK  Summe Teilhaushalte Z.25 = Gesamt Z.22, 2030: -47,974,700.00 / -47,974,700.00
+OK  Summe Produkte Z.25 = Gesamt Z.22, 2030: -47,974,700.00
+OK  Produkte je Teilhaushalt = Teilergebnisplan Z.25 (2026, 2027)
+OK  Textbeleg TB01 HH2027_T1 S. 26
+OK  Textbeleg TB02 HH2027_T1 S. 26
+OK  Textbeleg TB03 HH2027_T1 S. 26
+OK  Textbeleg TB04 HH2027_T1 S. 92
+OK  Textbeleg TB05 HH2027_T1 S. 92
+OK  Textbeleg TB06 HH2027_T1 S. 92
+OK  Textbeleg TB07 HH2027_T1 S. 92
+OK  Textbeleg TB08 HH2027_T1 S. 35
+OK  Textbeleg TB09 HH2027_T1 S. 35
+OK  Textbeleg TB10 HH2027_T1 S. 9
+OK  Textbeleg TB11 HH2027_T1 S. 9
+OK  Textbeleg TB12 HH2027_T1 S. 9
+OK  Textbeleg TB13 HH2027_T1 S. 28
+OK  Textbeleg TB14 HH2027_T1 S. 29
+OK  Textbeleg TB15 HH2027_T1 S. 35
+OK  Textbeleg TB16 HH2027_T1 S. 92
+OK  Textbeleg TB17 HH2027_T1 S. 79

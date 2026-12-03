@@ -1,0 +1,36 @@
+# T8 – Status
+
+**Stand:** 03.12.2026 (Thread „T8 – Textbericht HH 2027 von oben nach unten“, Auftrag vom Koordinator nach Christians Bitte
+„KI-basierte Auswertung als Text … von oben nach unten“)
+
+## Auftrag
+Prägnanter Textbericht zum HH 2027 (BV 062/2026), top-down: Gesamtergebnis-/Finanzplan → Teilhaushalte → Ämter → Produkte;
+je Ebene Entwicklung (Ergebnis 2025, Ansatz 2026, Plan 2027, FiPla 2028–2030), Ausreißer, hervorzuhebende Kennzahlen.
+Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Textbausteine). Fakt / Einstufung / KI-Einschätzung getrennt.
+
+## Erledigt
+- Generator `analysen/gesamtbericht/erzeuge_bericht.py` (liest `db/haushalt.sqlite` nur lesend; Parameter `--planjahr`, `--planstand`,
+  damit nach dem Beschluss und mit Vorjahren neu erzeugbar)
+- Bericht `analysen/gesamtbericht/BERICHT_HH2027.md` (Auf einen Blick · 1 Gesamthaushalt · 2 Teilhaushalte mit Ämtern und Produkten ·
+  3 Muster E-011 · 4 Kennzahlen-Ausreißer und Nachrechnung · 5 Verweise · 6 KI-Einschätzung · 7 Methode)
+- `textbelege.csv`: 17 wörtliche Zitate aus Vorbericht/Satzung, vom Generator gegen den Seitentext geprüft
+- `KI_EINSCHAETZUNG.md`: handgeschriebene, gekennzeichnete Einschätzung (mit DB-Hash; Generator warnt bei geänderter DB)
+- Ausgaben `out/`: `auffaelligkeiten.csv` (73 Musterbefunde mit Seite), `produkte.csv` (147 Produkte), `kennzahlen_nachrechnung.csv`,
+  `bericht_atlas.json` (Textbausteine je Ebene für den Haushaltsatlas), `pruefungen.txt` (alle Abstimmungen grün)
+
+## Befunde (→ T0 / 05_OFFENE_PUNKTE)
+- BEF-T8-01 S. 35: Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle derselben Seite und S. 122: −85.128,6 TEUR
+- BEF-T8-02 S. 742 (54211): Kennzahl „Unterhaltung pro Straßenkilometer“ 2027 gedruckt −163.224,96 €, Grundzahlen ergeben −13.224,96 €
+- BEF-T8-03 S. 399 (21622): Klassenstärke 2026 gedruckt 36,34 (= Wert „Bewirtschaftungskosten je qm“), Schüler/Klassen = 24,05
+- BEF-T8-04 Schul-Produktblätter: Kennzahlen 2026 passen in mehreren Schulen nicht zu den eigenen Grundzahlen 2026
+  (`out/kennzahlen_nachrechnung.csv`); 21615/21616/21619 mit identischen Werten 2026 (S. 383, 387, 390)
+
+## Nächster Schritt
+- Prüfung der Zahlen durch Thread P (über den Koordinator angefragt)
+- Einbindung `out/bericht_atlas.json` in den Haushaltsatlas mit T2 abstimmen
+- Nach Freigabe der Vorjahres-PDFs (E-007): Plan-Ist-Vergleich gleicher Jahre und „wandernde Finanzplanung“ ergänzen
+
+## Anfragen an andere Threads
+- T0: T8 in `00_THREAD_PROTOKOLL.md` aufnehmen (Pfade `analysen/gesamtbericht/`, `docs/threads/T8_STATUS.md`); Befunde BEF-T8-01…04 in 05
+- T2: Atlas-Einbindung je Ebene (Schlüssel: `gesamt`, `teilhaushalt[kz]`, `amt[kz]`, `produkt[nr]`, Feld `text` = Markdown)
+- P: Nachprüfung der Zahlen in `BERICHT_HH2027.md` (Stichprobe gegen PDF), insbesondere Abschnitt „Auf einen Blick“ und 1.3

@@ -1,0 +1,1950 @@
+{
+ "meta": {
+  "planjahr": 2027,
+  "planstand": "Vorlage",
+  "dokument_id": "HH2027_T1",
+  "db_sha256": "4d4a9c3e8e60",
+  "kennzeichnung": "Fakt ohne Zusatz; [R] Rechnung; [E] Einstufung T5; [Muster] Hinweis E-011"
+ },
+ "gesamt": {
+  "text": "1. **Defizit in allen Planjahren.** Jahresergebnis 2025 +28,7 Mio. EUR (Ist), 2026 −38,1, **2027 −35,0**, 2030 −48,0 Mio. EUR (S. 120). Die Fehlbeträge 2028–2030 summieren sich auf −133,2 Mio. EUR [R].\n2. **Die Rücklage reicht nach Plan nicht für 2027.** Die ordentliche Rücklage liegt voraussichtlich bei 19.666,1 TEUR zum 31.12.2026; nur mit einer erhofften Ergebnisverbesserung 2026 von ca. 10 Mio. EUR stünden ca. 30 Mio. EUR zur Verfügung (S. 92). Gegenüber dem Defizit 2027 von 35.019,9 TEUR fehlen damit 15.353,8 TEUR ohne bzw. rund 5.020 TEUR mit dieser Annahme [R]. Die Verwaltung schreibt selbst, der Ausgleich „wäre … zunächst nicht vollständig gesichert“ (S. 26).\n3. **Liquidität kippt 2028.** Finanzmittelbestand am Jahresende 2027 31,7 Mio. EUR, 2028 −7,2, 2030 **−85,1 Mio. EUR** (S. 122). Der Höchstbetrag der Liquiditätskredite in der Satzung 2027 beträgt 20,0 Mio. EUR (S. 9).\n4. **Teilhaushalte 2026→2027** [R]: Mehrbedarf vor allem in 07 Jugend (−4.126,4), 04 Schulen und Sport (−3.938,9), 02 Interner Service (−3.923,3); Verbesserung vor allem in 10 Zentrale Finanzleistungen (+13.687,7), 09 Räumliche Planung (+1.572,4) TEUR (Ergebnis Z. 25, Abschnitt 2).\n5. **Kreisumlage:** 177,1 Mio. EUR (2025, Ist) → 109,9 (2026) → **123,7** (2027) bei unveränderten Hebesätzen (S. 765, S. 28); Finanzplanung 2028/2029 je 116,0, 2030 125,0 Mio. EUR. Die Schwankung geht auf den Leuna-Effekt zurück (S. 29; Vertiefung T7).\n6. **Investitionen steigen deutlich:** Auszahlungen 22,2 (2026) → **33,4 Mio. EUR** (2027) → 43,3 (2028); Kreditaufnahme 2027 12,0 Mio. EUR, Tilgung 3,6 (S. 121).\n7. **Musterprüfung** [Muster]: 73 regelbasierte Hinweise, u. a. 34 × Plan weit vom Ist, 12 × Spitze im Planjahr, 13 × schleichend, 2 × Vorzeichenwechsel, 2 × neu, 9 × weggefallen, 1 × Finanzplanung eingefroren (Abschnitt 3, `out/auffaelligkeiten.csv`)."
+ },
+ "teilhaushalt": {
+  "01": {
+   "bezeichnung": "Verwaltungssteuerung",
+   "text": "Der Zuschussbedarf sinkt von 4.056,5 (2026) auf **3.825,6 TEUR** (2027), +230,9 TEUR bzw. +5,7 % für den Haushalt; Ist 2025: −5.690,0, Finanzplanung 2030: −4.019,5 TEUR (S. 282).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 10 Personalaufwendungen 3.564,8 → 3.294,1 (−7,6 %, Wirkung +270,7) (S. 282).\n- **Finanzplanung:** −3.825,6 → −3.865,9 → −3.949,2 → −4.019,5 TEUR (2027–2030).\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 01-1 Stabsstelle Landrat / Beteiligungen | 4 | −2.705,9 | **−2.529,5** | +176,4 | −2.625,6 | „Der Zuschuss im Budget 01-1 erhöht sich zum Vorjahr um 18,9 TEUR“ (S. 44) |\n| 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftr | 2 | −1.350,6 | **−1.296,1** | +54,5 | −1.393,9 | „Der Überschuss im Budget 01-2 verringert sich zum Vorjahr um 8,1 TEUR“ (S. 45) |\n\n**Produkte mit relevanter Veränderung 2026→2027** (2 von 6; größte 2):\n\n- 11111 Verwaltungssteuerung, Kreistag: −1.962,5 → **−1.815,0** TEUR (+147,5, +7,5 %); 2030: −1.902,6 (S. 286) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)\n- 11122 Rechnungsprüfung: −1.026,9 → **−935,7** TEUR (+91,2, +8,9 %); 2030: −1.010,3 (S. 296) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)\n\n**Auffälligkeiten** [Muster] (1 Hinweise zu 1 Produkten/Konten, größte 1; alle in `out/auffaelligkeiten.csv`):\n\n- *Plan weit vom Ist*: 57311 Wirtschaftliche Unternehmen: Ist 2025 −1.924,9, Ansätze 2026/2027 −85,9/−55,6 TEUR – beide Ansätze planen günstiger als das letzte Ist (2027: +1.869,3 TEUR) (S. 301)\n"
+  },
+  "02": {
+   "bezeichnung": "Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten",
+   "text": "Der Zuschussbedarf steigt von 18.778,3 (2026) auf **22.701,6 TEUR** (2027), −3.923,3 TEUR bzw. −20,9 % für den Haushalt; Ist 2025: −13.667,7, Finanzplanung 2030: −23.681,3 TEUR (S. 304).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 10 Personalaufwendungen 12.731,6 → 16.213,9 (+27,4 %, Wirkung −3.482,3); Z. 12 Aufwendungen für Sach- und Dienstleistungen 5.577,2 → 6.325,6 (+13,4 %, Wirkung −748,4); Z. 14 sonstige ordentliche Aufwendungen 1.781,6 → 1.329,1 (−25,4 %, Wirkung +452,5) (S. 304).\n- **Finanzplanung:** −22.701,6 → −22.632,1 → −23.422,1 → −23.681,3 TEUR (2027–2030).\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 02-1 Personalamt | 1 | −4.022,6 | **−7.020,5** | −2.997,9 | −7.284,5 | „Der Zuschuss im Budget 02-1 erhöht sich zum Vorjahr um 30,8 TEUR“ (S. 45) |\n| 02-2 Rechtsamt, öffentliche Ordnung | 7 | −3.453,1 | **−2.913,9** | +539,2 | −3.065,2 | – |\n| 02-3 Amt für Finanzwesen | 1 | −1.854,9 | **−1.430,7** | +424,2 | −1.558,4 | „Der Überschuss im Budget 02-3 erhöht sich zum Vorjahr um 37,5 TEUR“ (S. 46) |\n| 02-4 Amt für IT und Kommunikation | 1 | −7.823,2 | **−9.354,1** | −1.530,9 | −9.981,0 | „Der Zuschuss im Budget 02-4 erhöht sich zum Vorjahr um 142,2 TEUR“ (S. 46) |\n| 02-5 Stabsstelle Organisation, Controlling, Vergabest | 5 | −1.624,5 | **−1.982,4** | −357,9 | −1.792,2 | „Der Zuschuss im Budget 02-5 erhöht sich zum Vorjahr um 263,7 TEUR“ (S. 47) |\n\n**Produkte mit relevanter Veränderung 2026→2027** (8 von 15; größte 5):\n\n- 11141 Personalmanagement: −4.022,6 → **−7.020,5** TEUR (−2.997,9, −74,5 %); 2030: −7.284,5 (S. 316) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)\n- 11161 Informationsverarbeitung: −7.823,2 → **−9.354,1** TEUR (−1.530,9, −19,6 %); 2030: −9.981,0 (S. 325) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)\n- 12121 Wahlen: −580,0 → **−83,0** TEUR (+497,0, +85,7 %); 2030: −88,7 (S. 335) · [E] Pflicht, kein Spielraum\n- 11121 Finanzmanagement: −1.854,9 → **−1.430,7** TEUR (+424,2, +22,9 %); 2030: −1.558,4 (S. 310) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)\n- 11162 Stabsstelle Organisation: −882,6 → **−1.150,7** TEUR (−268,1, −30,4 %); 2030: −901,5 (S. 328) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)\n\n**Auffälligkeiten** [Muster] (6 Hinweise zu 4 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):\n\n- *schleichend*: 11161 Informationsverarbeitung: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 4.580,6 auf 9.981,0 TEUR (+117,9 %) (S. 325); außerdem: Plan weit vom Ist\n- *Plan weit vom Ist*: 11141 Personalmanagement: Ist 2025 −3.176,1, Ansätze 2026/2027 −4.022,6/−7.020,5 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −3.844,4 TEUR) (S. 316)\n- *Plan weit vom Ist*: 11162 Stabsstelle Organisation: Ist 2025 −715,8, Ansätze 2026/2027 −882,6/−1.150,7 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −434,9 TEUR) (S. 328); außerdem: Spitze im Planjahr\n- *weggefallen*: 12121.545200 Erstattungen an Gemeinden/ Gemeindeverbände (Aufwand): 405,0 TEUR in 2026, 2027 kein Ansatz (S. 334)\n\nVertiefung: Personal/Querbudget 99-1: [`analysen/personal/BERICHT.md`](../personal/BERICHT.md) (T4)\n"
+  },
+  "03": {
+   "bezeichnung": "Sicherheit und Ordnung, Verkehrsangelegenheiten",
+   "text": "Der Zuschussbedarf steigt von 5.025,1 (2026) auf **5.090,0 TEUR** (2027), −64,9 TEUR bzw. −1,3 % für den Haushalt; Ist 2025: −4.815,3, Finanzplanung 2030: −5.631,7 TEUR (S. 350).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 14 sonstige ordentliche Aufwendungen 1.286,0 → 1.917,6 (+49,1 %, Wirkung −631,6); Z. 5 privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen 2.079,6 → 2.465,4 (+18,6 %, Wirkung +385,8); Z. 6 sonstige ordentliche Erträge 140,3 → 337,2 (+140,3 %, Wirkung +196,9) (S. 350).\n- **Finanzplanung:** −5.090,0 → −5.152,2 → −5.422,0 → −5.631,7 TEUR (2027–2030).\n- **Umschichtung** [Muster, R]: Die Produkte bewegen sich brutto um 495,7 TEUR (Verbesserungen +215,4, Verschlechterungen −280,3), netto nur −64,9 TEUR.\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 03-1 Amt für Brand- und Katastrophenschutz | 3 | −3.839,9 | **−4.080,8** | −240,9 | −4.463,0 | „Das Budget 03-1 hat zum Vorjahr einen Mehrbedarf von 170,4 TEUR“ (S. 47) |\n| 03-2 Straßenverkehrsamt | 2 | −1.185,2 | **−1.009,2** | +176,0 | −1.168,7 | „Der Überschuss im Budget 03-2 verringert sich zum Vorjahr um 7,0 TEUR“ (S. 50) |\n\n**Produkte mit relevanter Veränderung 2026→2027** (3 von 5; größte 3):\n\n- 12261 Fahrerlaubnisse, Kfz-Angelegenheiten: −684,9 → **−484,5** TEUR (+200,4, +29,3 %); 2030: −634,5 (S. 357) · [E] Pflicht, kein Spielraum\n- 12621 Brandschutz: −2.972,2 → **−3.134,0** TEUR (−161,8, −5,4 %); 2030: −3.359,2 (S. 360) · [E] Pflicht im Ob, Umfang gestaltbar\n- 12811 Katastrophenschutz: −852,7 → **−946,8** TEUR (−94,1, −11,0 %); 2030: −1.103,8 (S. 366) · [E] Pflicht, kein Spielraum\n\n**Auffälligkeiten** [Muster] (3 Hinweise zu 2 Produkten/Konten, größte 2; alle in `out/auffaelligkeiten.csv`):\n\n- *schleichend*: 12811 Katastrophenschutz: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 613,3 auf 1.103,8 TEUR (+80,0 %) (S. 366); außerdem: Plan weit vom Ist\n- *Plan weit vom Ist*: 12261 Fahrerlaubnisse, Kfz-Angelegenheiten: Ist 2025 −799,2, Ansätze 2026/2027 −684,9/−484,5 TEUR – beide Ansätze planen günstiger als das letzte Ist (2027: +314,7 TEUR) (S. 357)\n"
+  },
+  "04": {
+   "bezeichnung": "Schulen und Sport",
+   "text": "Der Zuschussbedarf steigt von 42.899,0 (2026) auf **46.837,9 TEUR** (2027), −3.938,9 TEUR bzw. −9,2 % für den Haushalt; Ist 2025: −38.582,6, Finanzplanung 2030: −40.572,7 TEUR (S. 370).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 12 Aufwendungen für Sach- und Dienstleistungen 17.077,0 → 19.435,9 (+13,8 %, Wirkung −2.358,9); Z. 10 Personalaufwendungen 8.839,7 → 7.347,6 (−16,9 %, Wirkung +1.492,1); Z. 14 sonstige ordentliche Aufwendungen 15.438,5 → 16.735,4 (+8,4 %, Wirkung −1.296,9) (S. 370).\n- **Finanzplanung:** −46.837,9 → −41.658,9 → −40.170,0 → −40.572,7 TEUR (2027–2030); Sprung 2027→2028 +5.179,0 TEUR.\n- **Umschichtung** [Muster, R]: Die Produkte bewegen sich brutto um 15.676,7 TEUR (Verbesserungen +5.868,9, Verschlechterungen −9.807,8), netto nur −3.938,9 TEUR.\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 04-1 Amt für Bildung und Ausbildungsförderung ¹ | 38 | −42.899,0 | **−46.837,9** | −3.938,9 | −40.572,7 | – |\n| 04-2 Amt für Bildung und Ausbildungsförderung - Bau ¹ | 34 | −26.878,4 | **−31.808,1** | −4.929,7 | −25.532,0 | – |\n\n¹ Produkte sind mehreren Ämtern zugeordnet (z. B. Schulen: Bildung und Bildung – Bau); Amtssummen nicht addieren.\n\n**Produkte mit relevanter Veränderung 2026→2027** (24 von 38; größte 5):\n\n- 24321 Zentrale schulbezogene Leistungen: −3.530,7 → **−7.580,8** TEUR (−4.050,1, −114,7 %); 2030: −6.623,5 (S. 461) · [E] Pflicht im Ob, Umfang gestaltbar\n- 22118 GB Schule Merseburg/ Mücheln: −908,1 → **−2.850,1** TEUR (−1.942,0, −213,9 %); 2030: −1.249,5 (S. 449) · [E] Pflicht im Ob, Umfang gestaltbar\n- 24322 Medienzentrum: −2.073,4 → **−171,2** TEUR (+1.902,2, +91,7 %); 2030: −141,5 (S. 464) · [E] Pflicht im Ob, Umfang gestaltbar\n- 21714 Burg-Gymnasium Wettin: −1.019,9 → **−2.022,9** TEUR (−1.003,0, −98,3 %); 2030: −1.652,3 (S. 421) · [E] Pflicht im Ob, Umfang gestaltbar\n- 24111 Schülerbeförderung: −13.227,3 → **−14.180,9** TEUR (−953,6, −7,2 %); 2030: −14.227,0 (S. 455) · [E] Pflicht im Ob, Umfang gestaltbar\n\n**Auffälligkeiten** [Muster] (25 Hinweise zu 20 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):\n\n- *Plan weit vom Ist*: 24321 Zentrale schulbezogene Leistungen: Ist 2025 −2.644,8, Ansätze 2026/2027 −3.530,7/−7.580,8 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −4.936,0 TEUR) (S. 461); außerdem: Spitze im Planjahr\n- *schleichend*: 24111 Schülerbeförderung: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 10.627,5 auf 14.227,0 TEUR (+33,9 %) (S. 455); außerdem: Plan weit vom Ist\n- *Plan weit vom Ist*: 22118 GB Schule Merseburg/ Mücheln: Ist 2025 −756,0, Ansätze 2026/2027 −908,1/−2.850,1 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −2.094,1 TEUR) (S. 449); außerdem: Spitze im Planjahr\n- *Plan weit vom Ist*: 21612 Sekundarschule \"Adolf Holst\" - offene Ganztagsschule: Ist 2025 −732,8, Ansätze 2026/2027 −1.394,9/−1.690,8 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −958,0 TEUR) (S. 378); außerdem: Spitze im Planjahr\n\nVertiefung: Einstufung Schulträgerschaft: [`analysen/aufgabenart/BERICHT.md`](../aufgabenart/BERICHT.md) (T5)\n"
+  },
+  "05": {
+   "bezeichnung": "Kultur",
+   "text": "Der Zuschussbedarf steigt von 8.045,6 (2026) auf **8.332,8 TEUR** (2027), −287,2 TEUR bzw. −3,6 % für den Haushalt; Ist 2025: −7.497,4, Finanzplanung 2030: −9.958,7 TEUR (S. 495).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 10 Personalaufwendungen 5.110,1 → 6.007,8 (+17,6 %, Wirkung −897,7); Z. 12 Aufwendungen für Sach- und Dienstleistungen 2.147,9 → 1.848,3 (−13,9 %, Wirkung +299,6); Z. 13 Transferaufwendungen 1.123,5 → 1.004,2 (−10,6 %, Wirkung +119,3) (S. 495).\n- **Finanzplanung:** −8.332,8 → −8.554,2 → −8.506,5 → −9.958,7 TEUR (2027–2030).\n- **Umschichtung** [Muster, R]: Die Produkte bewegen sich brutto um 1.203,8 TEUR (Verbesserungen +458,3, Verschlechterungen −745,5), netto nur −287,2 TEUR.\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 05-1 Stabsstelle Wirtschaftsförderung und Tourismus | 3 | −1.393,7 | **−1.447,0** | −53,3 | −1.426,0 | „Der Zuschuss im Budget 05-1 verringert sich zum Vorjahr um 82,2 TEUR“ (S. 55) |\n| 05-2 Amt für Kultur und Sport | 8 | −6.651,9 | **−6.885,8** | −233,9 | −8.532,7 | „Der Zuschuss im Budget 05-2 verringert sich zum Vorjahr um 223,3 TEUR“ (S. 57) |\n\n**Produkte mit relevanter Veränderung 2026→2027** (7 von 11; größte 5):\n\n- 26311 Kreismusikschule \"J. J. Quantz\" Merseburg: −837,6 → **−1.155,8** TEUR (−318,2, −38,0 %); 2030: −1.261,0 (S. 511) · [E] freiwillig\n- 25212 Burg Querfurt: −2.011,4 → **−1.723,1** TEUR (+288,3, +14,3 %); 2030: −2.905,6 (S. 504) · [E] freiwillig\n- 26312 Kreismusikschule \"J. J. Quantz\" Außenstelle Querfurt: −591,0 → **−782,1** TEUR (−191,1, −32,3 %); 2030: −851,4 (S. 515) · [E] freiwillig\n- 26313 Kreismusikschule \"Carl Loewe\" Halle: −661,2 → **−771,3** TEUR (−110,1, −16,7 %); 2030: −836,4 (S. 518) · [E] freiwillig\n- 25211 Kulturhistorisches Museum Schloss Merseburg: −1.083,1 → **−1.001,1** TEUR (+82,0, +7,6 %); 2030: −1.084,4 (S. 500) · [E] freiwillig\n\n**Auffälligkeiten** [Muster] (1 Hinweise zu 1 Produkten/Konten, größte 1; alle in `out/auffaelligkeiten.csv`):\n\n- *Plan weit vom Ist*: 57511 Tourismus: Ist 2025 −244,7, Ansätze 2026/2027 −654,6/−591,6 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −346,9 TEUR) (S. 531)\n\nVertiefung: Freiwillige Leistungen: [`analysen/aufgabenart/BERICHT.md`](../aufgabenart/BERICHT.md) (T5)\n"
+  },
+  "06": {
+   "bezeichnung": "Soziales",
+   "text": "Der Zuschussbedarf sinkt von 47.974,8 (2026) auf **47.633,8 TEUR** (2027), +341,0 TEUR bzw. +0,7 % für den Haushalt; Ist 2025: −41.626,6, Finanzplanung 2030: −49.855,5 TEUR (S. 536).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 2 Zuwendungen und allgemeine Umlagen 110.482,5 → 112.770,4 (+2,1 %, Wirkung +2.287,9); Z. 13 Transferaufwendungen 76.685,4 → 78.649,2 (+2,6 %, Wirkung −1.963,8); Z. 14 sonstige ordentliche Aufwendungen 117.655,1 → 118.526,0 (+0,7 %, Wirkung −870,9) (S. 536).\n- **Finanzplanung:** −47.633,8 → −48.687,1 → −49.442,3 → −49.855,5 TEUR (2027–2030); Sprung 2027→2028 −1.053,3 TEUR.\n- **Umschichtung** [Muster, R]: Die Produkte bewegen sich brutto um 8.459,2 TEUR (Verbesserungen +4.400,1, Verschlechterungen −4.059,1), netto nur +341,0 TEUR.\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 06-1 Sozialamt | 12 | −13.695,8 | **−12.877,8** | +818,0 | −13.565,6 | „Der Zuschuss im Budget 06-1 verringert sich zum Vorjahr um 692,7 TEUR“ (S. 58) |\n| 06-2 Ausländeramt | 11 | −3.581,6 | **−3.205,6** | +376,0 | −3.644,3 | „Der Zuschuss im Budget 06-2 verringert sich um 328,6 TEUR“ (S. 63) |\n| 06-3 Stabsstelle Soziale Steuerung, ÖPNV | 2 | −14.524,9 | **−15.359,2** | −834,3 | −16.268,9 | „Der Zuschuss im Budget 06-3 erhöht sich zum Vorjahr um 801,5 TEUR“ (S. 65) |\n| 06-4 SGB II | 6 | −16.172,5 | **−16.191,2** | −18,7 | −16.376,7 | „Der Zuschuss im Budget 06-4 erhöht sich zum Vorjahr um 230,2 TEUR“ (S. 71) |\n\n**Produkte mit relevanter Veränderung 2026→2027** (11 von 29; größte 5):\n\n- 31331 Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4: −167,8 → **−2.863,0** TEUR (−2.695,2, −1.606,2 %); 2030: −2.875,4 (S. 586) · [E] Pflicht, kein Spielraum\n- 31311 Leistungen in besonderen Fällen nach § 2 AsylbLG: −258,4 → **1.460,3** TEUR (+1.718,7, +665,1 %); 2030: 1.443,3 (S. 577) · [E] Pflicht, kein Spielraum\n- 31321 Grundleistungen nach § 3 AsylbLG: −683,4 → **829,3** TEUR (+1.512,7, +221,3 %); 2030: 802,1 (S. 581) · [E] Pflicht, kein Spielraum\n- 54711 ÖPNV: −13.926,8 → **−14.757,4** TEUR (−830,6, −6,0 %); 2030: −15.835,9 (S. 619) · [E] Pflicht im Ob, Umfang gestaltbar\n- 31141 Hilfe zur Gesundheit (5. Kap. SGB XII): −2.473,0 → **−1.865,9** TEUR (+607,1, +24,5 %); 2030: −1.869,2 (S. 552) · [E] Pflicht, kein Spielraum\n\n**Auffälligkeiten** [Muster] (11 Hinweise zu 9 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):\n\n- *schleichend*: 54711 ÖPNV: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 12.309,0 auf 15.835,9 TEUR (+28,7 %) (S. 619); außerdem: Plan weit vom Ist\n- *Vorzeichenwechsel*: 31311 Leistungen in besonderen Fällen nach § 2 AsylbLG: Ergebnis wechselt von −258,4 (2026) zu 1.460,3 TEUR (2027) (S. 577)\n- *Vorzeichenwechsel*: 31321 Grundleistungen nach § 3 AsylbLG: Ergebnis wechselt von −683,4 (2026) zu 829,3 TEUR (2027) (S. 581)\n- *weggefallen*: 31331.448100 Kostenerstattung vom Land (Ertrag): 1.042,0 TEUR in 2026, 2027 kein Ansatz (S. 585)\n\nVertiefung: Freiwillige Leistungen/Zuschüsse: [`analysen/aufgabenart/BERICHT.md`](../aufgabenart/BERICHT.md) (T5)\n"
+  },
+  "07": {
+   "bezeichnung": "Jugend",
+   "text": "Der Zuschussbedarf steigt von 69.865,1 (2026) auf **73.991,5 TEUR** (2027), −4.126,4 TEUR bzw. −5,9 % für den Haushalt; Ist 2025: −62.156,5, Finanzplanung 2030: −84.997,6 TEUR (S. 623).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 13 Transferaufwendungen 119.190,3 → 121.308,1 (+1,8 %, Wirkung −2.117,8); Z. 2 Zuwendungen und allgemeine Umlagen 47.697,1 → 45.965,3 (−3,6 %, Wirkung −1.731,8); Z. 10 Personalaufwendungen 10.876,7 → 11.193,6 (+2,9 %, Wirkung −316,9) (S. 623).\n- **Finanzplanung:** −73.991,5 → −76.996,3 → −80.769,8 → −84.997,6 TEUR (2027–2030); Sprung 2027→2028 −3.004,8 TEUR.\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 07 Jugendamt | 16 | −69.803,6 | **−73.929,0** | −4.125,4 | −84.931,0 | „Der Zuschuss im Budget 07 erhöht sich zum Vorjahr um 3.893,0 TEUR“ (S. 74) |\n\n**Produkte mit relevanter Veränderung 2026→2027** (7 von 17; größte 5):\n\n- 36331 Hilfen zur Erziehung: −32.119,3 → **−34.646,1** TEUR (−2.526,8, −7,9 %); 2030: −43.383,6 (S. 648) · [E] Pflicht, kein Spielraum\n- 36343 Eingliederungshilfe für seelisch behinderte Kinder und: −7.489,8 → **−8.487,1** TEUR (−997,3, −13,3 %); 2030: −8.544,4 (S. 660) · [E] Pflicht, kein Spielraum\n- 36111 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: −17.505,2 → **−17.836,5** TEUR (−331,3, −1,9 %); 2030: −19.448,3 (S. 631) · [E] Pflicht, kein Spielraum\n- 36341 Hilfen für junge Volljährige, Inobhutnahme: −2.133,8 → **−2.303,2** TEUR (−169,4, −7,9 %); 2030: −2.418,7 (S. 654) · [E] Pflicht, kein Spielraum\n- 36342 Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,: −1.073,9 → **−1.238,9** TEUR (−165,0, −15,4 %); 2030: −1.260,2 (S. 657) · [E] Pflicht, kein Spielraum\n\n**Auffälligkeiten** [Muster] (15 Hinweise zu 9 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):\n\n- *schleichend*: 36331 Hilfen zur Erziehung: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 27.415,7 auf 43.383,6 TEUR (+58,2 %) (S. 648); außerdem: Plan weit vom Ist\n- *schleichend*: 36111 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 16.434,1 auf 19.448,3 TEUR (+18,3 %) (S. 631); außerdem: Plan weit vom Ist\n- *schleichend*: 36343 Eingliederungshilfe für seelisch behinderte Kinder und: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 6.491,8 auf 8.544,4 TEUR (+31,6 %) (S. 660); außerdem: Plan weit vom Ist\n- *schleichend*: 36341 Hilfen für junge Volljährige, Inobhutnahme: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 1.677,9 auf 2.418,7 TEUR (+44,2 %) (S. 654); außerdem: Plan weit vom Ist\n\nVertiefung: Jugendhilfe im Detail: [`analysen/jugendhilfe/BERICHT.md`](../jugendhilfe/BERICHT.md) (T3)\n"
+  },
+  "08": {
+   "bezeichnung": "Gesundheit, Veterinär- und Lebensmittelüberwachung",
+   "text": "Der Zuschussbedarf steigt von 6.772,5 (2026) auf **7.171,4 TEUR** (2027), −398,9 TEUR bzw. −5,9 % für den Haushalt; Ist 2025: −6.233,9, Finanzplanung 2030: −7.655,8 TEUR (S. 678).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 2 Zuwendungen und allgemeine Umlagen 1.404,2 → 403,4 (−71,3 %, Wirkung −1.000,8); Z. 10 Personalaufwendungen 7.108,5 → 6.700,3 (−5,7 %, Wirkung +408,2); Z. 12 Aufwendungen für Sach- und Dienstleistungen 470,9 → 308,0 (−34,6 %, Wirkung +162,9) (S. 678).\n- **Finanzplanung:** −7.171,4 → −7.323,4 → −7.507,5 → −7.655,8 TEUR (2027–2030).\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 08-1 Veterinär-u.Lebensmittelüberwachungsamt | 3 | −2.552,2 | **−2.692,3** | −140,1 | −2.865,9 | „Der Zuschuss im Budget 08-1 verringert sich gegenüber dem Vorjahr um 33,3 TEUR“ (S. 86) |\n| 08-2 Gesundheitsamt | 3 | −4.220,3 | **−4.479,1** | −258,8 | −4.789,9 | „Der Zuschuss im Budget 08-2 erhöht sich zum Vorjahr um 61,2 TEUR“ (S. 86) |\n\n**Produkte mit relevanter Veränderung 2026→2027** (2 von 7; größte 2):\n\n- 41441 Gesundheitsschutz: −834,3 → **−1.172,2** TEUR (−337,9, −40,5 %); 2030: −1.253,7 (S. 703) · [E] Pflicht, kein Spielraum\n- 12231 Lebensmittelüberwachung: −1.287,1 → **−1.409,7** TEUR (−122,6, −9,5 %); 2030: −1.506,0 (S. 682) · [E] Pflicht, kein Spielraum\n\n**Auffälligkeiten** [Muster] (2 Hinweise zu 2 Produkten/Konten, größte 2; alle in `out/auffaelligkeiten.csv`):\n\n- *Plan weit vom Ist*: 41431 Gesundheitshilfe: Ist 2025 −1.908,2, Ansätze 2026/2027 −2.304,9/−2.241,2 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −333,0 TEUR) (S. 699)\n- *weggefallen*: 41441.414105 Zuweisungen vom Land - Personal (Ertrag): 272,0 TEUR in 2026, 2027 kein Ansatz (S. 702)\n"
+  },
+  "09": {
+   "bezeichnung": "Räumliche Planung, Bauen und Umwelt",
+   "text": "Der Zuschussbedarf sinkt von 22.760,5 (2026) auf **21.188,1 TEUR** (2027), +1.572,4 TEUR bzw. +6,9 % für den Haushalt; Ist 2025: −24.419,5, Finanzplanung 2030: −23.441,5 TEUR (S. 709).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 12 Aufwendungen für Sach- und Dienstleistungen 30.560,8 → 29.349,8 (−4,0 %, Wirkung +1.211,0); Z. 4 öffentlich-rechtliche Leistungsentgelte 19.508,2 → 20.708,5 (+6,2 %, Wirkung +1.200,3); Z. 16 bilanzielle Abschreibungen 4.213,0 → 4.770,6 (+13,2 %, Wirkung −557,6) (S. 709).\n- **Finanzplanung:** −21.188,1 → −22.456,4 → −21.956,4 → −23.441,5 TEUR (2027–2030); Sprung 2027→2028 −1.268,3 TEUR.\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 09-1 Amt für Bauordnung und Denkmalschutz | 5 | −65,0 | **175,8** | +240,8 | −1,3 | „Der Überschuss im Budget 09-1 erhöht sich zum Vorjahr um 216,6 TEUR“ (S. 88) |\n| 09-2 Bauamt | 5 | −18.791,5 | **−17.380,3** | +1.411,2 | −19.124,3 | „Der Zuschuss im Budget 09-2 verringert sich zum Vorjahr um 236,2 TEUR“ (S. 88) |\n| 09-3 Umweltamt | 7 | −3.904,0 | **−3.983,6** | −79,6 | −4.315,9 | „Der Überschuss im Budget 09-3 erhöht sich zum Vorjahr um 109,2 TEUR“ (S. 89) |\n\n**Produkte mit relevanter Veränderung 2026→2027** (8 von 17; größte 5):\n\n- 54211 Bau und Unterhaltung der Kreisstraßen: −9.245,6 → **−7.555,9** TEUR (+1.689,7, +18,3 %); 2030: −9.422,6 (S. 744) · [E] Pflicht im Ob, Umfang gestaltbar\n- 11171 Immobilienmanagement: −6.879,3 → **−7.132,2** TEUR (−252,9, −3,7 %); 2030: −6.853,2 (S. 717) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)\n- 52111 Aufgaben der Bauordnung und Bauaufsicht: 924,7 → **1.134,4** TEUR (+209,7, +22,7 %); 2030: 1.010,2 (S. 729) · [E] Pflicht, kein Spielraum\n- 11131 Zentrale Dienste: −910,9 → **−1.023,0** TEUR (−112,1, −12,3 %); 2030: −1.067,5 (S. 713) · [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst)\n- 51111 Räumliche Planung: −405,5 → **−311,0** TEUR (+94,5, +23,3 %); 2030: −323,1 (S. 726) · [E] Pflicht, kein Spielraum\n\n**Auffälligkeiten** [Muster] (7 Hinweise zu 5 Produkten/Konten, größte 4; alle in `out/auffaelligkeiten.csv`):\n\n- *Plan weit vom Ist*: 54211 Bau und Unterhaltung der Kreisstraßen: Ist 2025 −13.236,5, Ansätze 2026/2027 −9.245,6/−7.555,9 TEUR – beide Ansätze planen günstiger als das letzte Ist (2027: +5.680,6 TEUR) (S. 744); außerdem: Spitze im Planjahr\n- *Plan weit vom Ist*: 11171 Immobilienmanagement: Ist 2025 −5.192,7, Ansätze 2026/2027 −6.879,3/−7.132,2 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −1.939,5 TEUR) (S. 717)\n- *schleichend*: 55411 Naturschutz und Landschaftspflege: Zuschussbedarf steigt in jedem Jahr 2025–2030, von 717,2 auf 1.101,0 TEUR (+53,5 %) (S. 750); außerdem: Plan weit vom Ist\n- *Plan weit vom Ist*: 52111 Aufgaben der Bauordnung und Bauaufsicht: Ist 2025 751,4, Ansätze 2026/2027 924,7/1.134,4 TEUR – beide Ansätze planen günstiger als das letzte Ist (2027: +383,0 TEUR) (S. 729)\n"
+  },
+  "10": {
+   "bezeichnung": "Zentrale Finanzleistungen",
+   "text": "Der Überschuss steigt von 188.065,1 (2026) auf **201.752,8 TEUR** (2027), +13.687,7 TEUR bzw. +7,3 % für den Haushalt; Ist 2025: 233.386,5, Finanzplanung 2030: 201.839,6 TEUR (S. 762).\n\n- **Planzeilen mit relevanter Veränderung:** Z. 2 Zuwendungen und allgemeine Umlagen 179.764,7 → 193.902,2 (+7,9 %, Wirkung +14.137,5); Z. 10 Personalaufwendungen −1.000,0 → −500,0 (+50,0 %, Wirkung −500,0); Z. 15 Zinsen und sonstige Finanzaufwendungen 720,0 → 912,6 (+26,8 %, Wirkung −192,6) (S. 762).\n- **Finanzplanung:** 201.752,8 → 196.816,4 → 196.458,0 → 201.839,6 TEUR (2027–2030); Sprung 2027→2028 −4.936,4 TEUR.\n\n| Amt (Berechtigungsbudget) | Produkte | 2026 | **2027** | Δ | 2030 | Aussage Vorbericht |\n|---|---:|---:|---:|---:|---:|---|\n| 10 zentrale Finanzleistungen | 2 | 188.065,1 | **201.752,8** | +13.687,7 | 201.839,6 | „Der Überschuss im Budget 10 erhöht sich zum Vorjahr um 14.020,7 TEUR“ (S. 91) |\n\n**Produkte mit relevanter Veränderung 2026→2027** (2 von 2; größte 2):\n\n- 61111 Steuern, allgemeine Zuweisungen, allgemeine Umlagen: 186.422,9 → **200.790,9** TEUR (+14.368,0, +7,7 %); 2030: 204.127,7 (S. 765) · [E] Deckungsmittel (keine Aufgabe)\n- 61211 Sonstige allgemeine Finanzwirtschaft: 1.642,2 → **961,9** TEUR (−680,3, −41,4 %); 2030: −2.288,1 (S. 767) · [E] Deckungsmittel (keine Aufgabe)\n\n**Auffälligkeiten** [Muster] (2 Hinweise zu 1 Produkten/Konten, größte 1; alle in `out/auffaelligkeiten.csv`):\n\n- *Plan weit vom Ist*: 61111 Steuern, allgemeine Zuweisungen, allgemeine Umlagen: Ist 2025 232.544,4, Ansätze 2026/2027 186.422,9/200.790,9 TEUR – beide Ansätze planen ungünstiger als das letzte Ist (2027: −31.753,5 TEUR) (S. 765); außerdem: Spitze im Planjahr\n\nVertiefung: Kreisumlage/FAG/Leuna: [`analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md`](../leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md) (T7)\n"
+  }
+ },
+ "amt": {
+  "01-1": {
+   "bezeichnung": "Stabsstelle Landrat / Beteiligungen",
+   "teilhaushalt": "01",
+   "produkte": [
+    "11111",
+    "11114",
+    "11183",
+    "57311"
+   ],
+   "text": "Stabsstelle Landrat / Beteiligungen: Summe der 4 zugeordneten Produkte −2.705,9 (2026) → −2.529,5 TEUR (2027), +176,4 TEUR; 2030: −2.625,6 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 01-1 erhöht sich zum Vorjahr um 18,9 TEUR“ (S. 44).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 01-1 erhöht sich zum Vorjahr um 18,9 TEUR",
+    "seite": 44
+   }
+  },
+  "01-2": {
+   "bezeichnung": "Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA",
+   "teilhaushalt": "01",
+   "produkte": [
+    "11112",
+    "11122"
+   ],
+   "text": "Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA: Summe der 2 zugeordneten Produkte −1.350,6 (2026) → −1.296,1 TEUR (2027), +54,5 TEUR; 2030: −1.393,9 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Überschuss im Budget 01-2 verringert sich zum Vorjahr um 8,1 TEUR“ (S. 45).",
+   "vorbericht": {
+    "text": "Der Überschuss im Budget 01-2 verringert sich zum Vorjahr um 8,1 TEUR",
+    "seite": 45
+   }
+  },
+  "02-1": {
+   "bezeichnung": "Personalamt",
+   "teilhaushalt": "02",
+   "produkte": [
+    "11141"
+   ],
+   "text": "Personalamt: Summe der 1 zugeordneten Produkte −4.022,6 (2026) → −7.020,5 TEUR (2027), −2.997,9 TEUR; 2030: −7.284,5 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 02-1 erhöht sich zum Vorjahr um 30,8 TEUR“ (S. 45).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 02-1 erhöht sich zum Vorjahr um 30,8 TEUR",
+    "seite": 45
+   }
+  },
+  "02-2": {
+   "bezeichnung": "Rechtsamt, öffentliche Ordnung",
+   "teilhaushalt": "02",
+   "produkte": [
+    "11142",
+    "11151",
+    "12121",
+    "12211",
+    "12212",
+    "12271",
+    "51151"
+   ],
+   "text": "Rechtsamt, öffentliche Ordnung: Summe der 7 zugeordneten Produkte −3.453,1 (2026) → −2.913,9 TEUR (2027), +539,2 TEUR; 2030: −3.065,2 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15.",
+   "vorbericht": null
+  },
+  "02-3": {
+   "bezeichnung": "Amt für Finanzwesen",
+   "teilhaushalt": "02",
+   "produkte": [
+    "11121"
+   ],
+   "text": "Amt für Finanzwesen: Summe der 1 zugeordneten Produkte −1.854,9 (2026) → −1.430,7 TEUR (2027), +424,2 TEUR; 2030: −1.558,4 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Überschuss im Budget 02-3 erhöht sich zum Vorjahr um 37,5 TEUR“ (S. 46).",
+   "vorbericht": {
+    "text": "Der Überschuss im Budget 02-3 erhöht sich zum Vorjahr um 37,5 TEUR",
+    "seite": 46
+   }
+  },
+  "02-4": {
+   "bezeichnung": "Amt für IT und Kommunikation",
+   "teilhaushalt": "02",
+   "produkte": [
+    "11161"
+   ],
+   "text": "Amt für IT und Kommunikation: Summe der 1 zugeordneten Produkte −7.823,2 (2026) → −9.354,1 TEUR (2027), −1.530,9 TEUR; 2030: −9.981,0 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 02-4 erhöht sich zum Vorjahr um 142,2 TEUR“ (S. 46).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 02-4 erhöht sich zum Vorjahr um 142,2 TEUR",
+    "seite": 46
+   }
+  },
+  "02-5": {
+   "bezeichnung": "Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz",
+   "teilhaushalt": "02",
+   "produkte": [
+    "11115",
+    "11132",
+    "11162",
+    "11163",
+    "11164"
+   ],
+   "text": "Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz: Summe der 5 zugeordneten Produkte −1.624,5 (2026) → −1.982,4 TEUR (2027), −357,9 TEUR; 2030: −1.792,2 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 02-5 erhöht sich zum Vorjahr um 263,7 TEUR“ (S. 47).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 02-5 erhöht sich zum Vorjahr um 263,7 TEUR",
+    "seite": 47
+   }
+  },
+  "03-1": {
+   "bezeichnung": "Amt für Brand- und Katastrophenschutz",
+   "teilhaushalt": "03",
+   "produkte": [
+    "12621",
+    "12711",
+    "12811"
+   ],
+   "text": "Amt für Brand- und Katastrophenschutz: Summe der 3 zugeordneten Produkte −3.839,9 (2026) → −4.080,8 TEUR (2027), −240,9 TEUR; 2030: −4.463,0 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Das Budget 03-1 hat zum Vorjahr einen Mehrbedarf von 170,4 TEUR“ (S. 47).",
+   "vorbericht": {
+    "text": "Das Budget 03-1 hat zum Vorjahr einen Mehrbedarf von 170,4 TEUR",
+    "seite": 47
+   }
+  },
+  "03-2": {
+   "bezeichnung": "Straßenverkehrsamt",
+   "teilhaushalt": "03",
+   "produkte": [
+    "12251",
+    "12261"
+   ],
+   "text": "Straßenverkehrsamt: Summe der 2 zugeordneten Produkte −1.185,2 (2026) → −1.009,2 TEUR (2027), +176,0 TEUR; 2030: −1.168,7 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Überschuss im Budget 03-2 verringert sich zum Vorjahr um 7,0 TEUR“ (S. 50).",
+   "vorbericht": {
+    "text": "Der Überschuss im Budget 03-2 verringert sich zum Vorjahr um 7,0 TEUR",
+    "seite": 50
+   }
+  },
+  "04-1": {
+   "bezeichnung": "Amt für Bildung und Ausbildungsförderung",
+   "teilhaushalt": "04",
+   "produkte": [
+    "21611",
+    "21612",
+    "21613",
+    "21615",
+    "21616",
+    "21619",
+    "21620",
+    "21621",
+    "21622",
+    "21624",
+    "21625",
+    "21711",
+    "21712",
+    "21713",
+    "21714",
+    "21715",
+    "21911",
+    "21912",
+    "21913",
+    "21914",
+    "22111",
+    "22116",
+    "22117",
+    "22118",
+    "23111",
+    "24111",
+    "24211",
+    "24321",
+    "24322",
+    "27111",
+    "36711",
+    "36712",
+    "42411",
+    "42412",
+    "42413",
+    "42414",
+    "42415",
+    "42416"
+   ],
+   "text": "Amt für Bildung und Ausbildungsförderung: Summe der 38 zugeordneten Produkte −42.899,0 (2026) → −46.837,9 TEUR (2027), −3.938,9 TEUR; 2030: −40.572,7 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15.",
+   "vorbericht": null
+  },
+  "04-2": {
+   "bezeichnung": "Amt für Bildung und Ausbildungsförderung - Bau",
+   "teilhaushalt": "04",
+   "produkte": [
+    "21611",
+    "21612",
+    "21613",
+    "21615",
+    "21616",
+    "21619",
+    "21620",
+    "21621",
+    "21622",
+    "21624",
+    "21625",
+    "21711",
+    "21712",
+    "21713",
+    "21714",
+    "21715",
+    "21911",
+    "21912",
+    "21913",
+    "21914",
+    "22111",
+    "22116",
+    "22117",
+    "22118",
+    "23111",
+    "24321",
+    "36711",
+    "36712",
+    "42411",
+    "42412",
+    "42413",
+    "42414",
+    "42415",
+    "42416"
+   ],
+   "text": "Amt für Bildung und Ausbildungsförderung - Bau: Summe der 34 zugeordneten Produkte −26.878,4 (2026) → −31.808,1 TEUR (2027), −4.929,7 TEUR; 2030: −25.532,0 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15.",
+   "vorbericht": null
+  },
+  "05-1": {
+   "bezeichnung": "Stabsstelle Wirtschaftsförderung und Tourismus",
+   "teilhaushalt": "05",
+   "produkte": [
+    "53611",
+    "57111",
+    "57511"
+   ],
+   "text": "Stabsstelle Wirtschaftsförderung und Tourismus: Summe der 3 zugeordneten Produkte −1.393,7 (2026) → −1.447,0 TEUR (2027), −53,3 TEUR; 2030: −1.426,0 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 05-1 verringert sich zum Vorjahr um 82,2 TEUR“ (S. 55).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 05-1 verringert sich zum Vorjahr um 82,2 TEUR",
+    "seite": 55
+   }
+  },
+  "05-2": {
+   "bezeichnung": "Amt für Kultur und Sport",
+   "teilhaushalt": "05",
+   "produkte": [
+    "25211",
+    "25212",
+    "25213",
+    "26311",
+    "26312",
+    "26313",
+    "28121",
+    "42111"
+   ],
+   "text": "Amt für Kultur und Sport: Summe der 8 zugeordneten Produkte −6.651,9 (2026) → −6.885,8 TEUR (2027), −233,9 TEUR; 2030: −8.532,7 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 05-2 verringert sich zum Vorjahr um 223,3 TEUR“ (S. 57).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 05-2 verringert sich zum Vorjahr um 223,3 TEUR",
+    "seite": 57
+   }
+  },
+  "06-1": {
+   "bezeichnung": "Sozialamt",
+   "teilhaushalt": "06",
+   "produkte": [
+    "31111",
+    "31121",
+    "31141",
+    "31151",
+    "31161",
+    "31411",
+    "33111",
+    "34311",
+    "34411",
+    "34511",
+    "34611",
+    "35171"
+   ],
+   "text": "Sozialamt: Summe der 12 zugeordneten Produkte −13.695,8 (2026) → −12.877,8 TEUR (2027), +818,0 TEUR; 2030: −13.565,6 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 06-1 verringert sich zum Vorjahr um 692,7 TEUR“ (S. 58).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 06-1 verringert sich zum Vorjahr um 692,7 TEUR",
+    "seite": 58
+   }
+  },
+  "06-2": {
+   "bezeichnung": "Ausländeramt",
+   "teilhaushalt": "06",
+   "produkte": [
+    "12272",
+    "12281",
+    "31311",
+    "31321",
+    "31322",
+    "31331",
+    "31332",
+    "31341",
+    "31342",
+    "31351",
+    "31352"
+   ],
+   "text": "Ausländeramt: Summe der 11 zugeordneten Produkte −3.581,6 (2026) → −3.205,6 TEUR (2027), +376,0 TEUR; 2030: −3.644,3 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 06-2 verringert sich um 328,6 TEUR“ (S. 63).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 06-2 verringert sich um 328,6 TEUR",
+    "seite": 63
+   }
+  },
+  "06-3": {
+   "bezeichnung": "Stabsstelle Soziale Steuerung, ÖPNV",
+   "teilhaushalt": "06",
+   "produkte": [
+    "35172",
+    "54711"
+   ],
+   "text": "Stabsstelle Soziale Steuerung, ÖPNV: Summe der 2 zugeordneten Produkte −14.524,9 (2026) → −15.359,2 TEUR (2027), −834,3 TEUR; 2030: −16.268,9 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 06-3 erhöht sich zum Vorjahr um 801,5 TEUR“ (S. 65).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 06-3 erhöht sich zum Vorjahr um 801,5 TEUR",
+    "seite": 65
+   }
+  },
+  "06-4": {
+   "bezeichnung": "SGB II",
+   "teilhaushalt": "06",
+   "produkte": [
+    "31211",
+    "31221",
+    "31231",
+    "31241",
+    "31251",
+    "31261"
+   ],
+   "text": "SGB II: Summe der 6 zugeordneten Produkte −16.172,5 (2026) → −16.191,2 TEUR (2027), −18,7 TEUR; 2030: −16.376,7 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 06-4 erhöht sich zum Vorjahr um 230,2 TEUR“ (S. 71).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 06-4 erhöht sich zum Vorjahr um 230,2 TEUR",
+    "seite": 71
+   }
+  },
+  "07": {
+   "bezeichnung": "Jugendamt",
+   "teilhaushalt": "07",
+   "produkte": [
+    "34111",
+    "36111",
+    "36231",
+    "36251",
+    "36311",
+    "36321",
+    "36331",
+    "36332",
+    "36341",
+    "36342",
+    "36343",
+    "36351",
+    "36352",
+    "36353",
+    "36354",
+    "36371"
+   ],
+   "text": "Jugendamt: Summe der 16 zugeordneten Produkte −69.803,6 (2026) → −73.929,0 TEUR (2027), −4.125,4 TEUR; 2030: −84.931,0 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 07 erhöht sich zum Vorjahr um 3.893,0 TEUR“ (S. 74).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 07 erhöht sich zum Vorjahr um 3.893,0 TEUR",
+    "seite": 74
+   }
+  },
+  "08-1": {
+   "bezeichnung": "Veterinär-u.Lebensmittelüberwachungsamt",
+   "teilhaushalt": "08",
+   "produkte": [
+    "12231",
+    "12232",
+    "12241"
+   ],
+   "text": "Veterinär-u.Lebensmittelüberwachungsamt: Summe der 3 zugeordneten Produkte −2.552,2 (2026) → −2.692,3 TEUR (2027), −140,1 TEUR; 2030: −2.865,9 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 08-1 verringert sich gegenüber dem Vorjahr um 33,3 TEUR“ (S. 86).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 08-1 verringert sich gegenüber dem Vorjahr um 33,3 TEUR",
+    "seite": 86
+   }
+  },
+  "08-2": {
+   "bezeichnung": "Gesundheitsamt",
+   "teilhaushalt": "08",
+   "produkte": [
+    "41411",
+    "41431",
+    "41441"
+   ],
+   "text": "Gesundheitsamt: Summe der 3 zugeordneten Produkte −4.220,3 (2026) → −4.479,1 TEUR (2027), −258,8 TEUR; 2030: −4.789,9 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 08-2 erhöht sich zum Vorjahr um 61,2 TEUR“ (S. 86).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 08-2 erhöht sich zum Vorjahr um 61,2 TEUR",
+    "seite": 86
+   }
+  },
+  "09-1": {
+   "bezeichnung": "Amt für Bauordnung und Denkmalschutz",
+   "teilhaushalt": "09",
+   "produkte": [
+    "12622",
+    "51111",
+    "52111",
+    "52211",
+    "52311"
+   ],
+   "text": "Amt für Bauordnung und Denkmalschutz: Summe der 5 zugeordneten Produkte −65,0 (2026) → 175,8 TEUR (2027), +240,8 TEUR; 2030: −1,3 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Überschuss im Budget 09-1 erhöht sich zum Vorjahr um 216,6 TEUR“ (S. 88).",
+   "vorbericht": {
+    "text": "Der Überschuss im Budget 09-1 erhöht sich zum Vorjahr um 216,6 TEUR",
+    "seite": 88
+   }
+  },
+  "09-2": {
+   "bezeichnung": "Bauamt",
+   "teilhaushalt": "09",
+   "produkte": [
+    "11131",
+    "11171",
+    "11172",
+    "11182",
+    "54211"
+   ],
+   "text": "Bauamt: Summe der 5 zugeordneten Produkte −18.791,5 (2026) → −17.380,3 TEUR (2027), +1.411,2 TEUR; 2030: −19.124,3 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Zuschuss im Budget 09-2 verringert sich zum Vorjahr um 236,2 TEUR“ (S. 88).",
+   "vorbericht": {
+    "text": "Der Zuschuss im Budget 09-2 verringert sich zum Vorjahr um 236,2 TEUR",
+    "seite": 88
+   }
+  },
+  "09-3": {
+   "bezeichnung": "Umweltamt",
+   "teilhaushalt": "09",
+   "produkte": [
+    "53710",
+    "53711",
+    "55211",
+    "55411",
+    "55511",
+    "56141",
+    "56151"
+   ],
+   "text": "Umweltamt: Summe der 7 zugeordneten Produkte −3.904,0 (2026) → −3.983,6 TEUR (2027), −79,6 TEUR; 2030: −4.315,9 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Überschuss im Budget 09-3 erhöht sich zum Vorjahr um 109,2 TEUR“ (S. 89).",
+   "vorbericht": {
+    "text": "Der Überschuss im Budget 09-3 erhöht sich zum Vorjahr um 109,2 TEUR",
+    "seite": 89
+   }
+  },
+  "10": {
+   "bezeichnung": "zentrale Finanzleistungen",
+   "teilhaushalt": "10",
+   "produkte": [
+    "61111",
+    "61211"
+   ],
+   "text": "zentrale Finanzleistungen: Summe der 2 zugeordneten Produkte 188.065,1 (2026) → 201.752,8 TEUR (2027), +13.687,7 TEUR; 2030: 201.839,6 TEUR [R, Produktseiten]. Zuordnung lt. Übersicht Berechtigungsbudgets S. 15. Vorbericht (Budget ohne Querbudgets): „Der Überschuss im Budget 10 erhöht sich zum Vorjahr um 14.020,7 TEUR“ (S. 91).",
+   "vorbericht": {
+    "text": "Der Überschuss im Budget 10 erhöht sich zum Vorjahr um 14.020,7 TEUR",
+    "seite": 91
+   }
+  }
+ },
+ "produkt": {
+  "11111": {
+   "teilhaushalt": "01",
+   "aemter": [
+    "01-1"
+   ],
+   "text": "11111 Verwaltungssteuerung, Kreistag: Ergebnis −1.896,0 (Ist 2025) · −1.962,5 (2026) · −1.815,0 (2027) · −1.902,6 TEUR (2030); 2026→2027 +147,5 TEUR (+7,5 %) – relevant nach E-011 (S. 286). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": true,
+   "muster": []
+  },
+  "11112": {
+   "teilhaushalt": "01",
+   "aemter": [
+    "01-2"
+   ],
+   "text": "11112 Beschäftigtenvertretung: Ergebnis −340,1 (Ist 2025) · −323,7 (2026) · −360,4 (2027) · −383,6 TEUR (2030); 2026→2027 −36,7 TEUR (−11,3 %) (S. 289). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "11114": {
+   "teilhaushalt": "01",
+   "aemter": [
+    "01-1"
+   ],
+   "text": "11114 Demografiebeauftragter: Ergebnis −117,5 (Ist 2025) · −143,8 (2026) · −146,3 (2027) · −152,6 TEUR (2030); 2026→2027 −2,5 TEUR (−1,7 %) (S. 292). [E] freiwillig.",
+   "relevant": false,
+   "muster": []
+  },
+  "11115": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-5"
+   ],
+   "text": "11115 Controlling: Ergebnis −189,4 (Ist 2025) · −200,6 (2026) · −132,1 (2027) · −140,5 TEUR (2030); 2026→2027 +68,5 TEUR (+34,1 %) – relevant nach E-011 (S. 307). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": true,
+   "muster": []
+  },
+  "11121": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-3"
+   ],
+   "text": "11121 Finanzmanagement: Ergebnis −1.819,5 (Ist 2025) · −1.854,9 (2026) · −1.430,7 (2027) · −1.558,4 TEUR (2030); 2026→2027 +424,2 TEUR (+22,9 %) – relevant nach E-011 (S. 310). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": true,
+   "muster": []
+  },
+  "11122": {
+   "teilhaushalt": "01",
+   "aemter": [
+    "01-2"
+   ],
+   "text": "11122 Rechnungsprüfung: Ergebnis −1.087,4 (Ist 2025) · −1.026,9 (2026) · −935,7 (2027) · −1.010,3 TEUR (2030); 2026→2027 +91,2 TEUR (+8,9 %) – relevant nach E-011 (S. 296). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": true,
+   "muster": []
+  },
+  "11131": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-2"
+   ],
+   "text": "11131 Zentrale Dienste: Ergebnis −970,5 (Ist 2025) · −910,9 (2026) · −1.023,0 (2027) · −1.067,5 TEUR (2030); 2026→2027 −112,1 TEUR (−12,3 %) – relevant nach E-011 (S. 713). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": true,
+   "muster": []
+  },
+  "11132": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-5"
+   ],
+   "text": "11132 Vergabestelle: Ergebnis −190,5 (Ist 2025) · −275,8 (2026) · −272,7 (2027) · −293,2 TEUR (2030); 2026→2027 +3,1 TEUR (+1,1 %) (S. 313). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": false,
+   "muster": []
+  },
+  "11141": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-1"
+   ],
+   "text": "11141 Personalmanagement: Ergebnis −3.176,1 (Ist 2025) · −4.022,6 (2026) · −7.020,5 (2027) · −7.284,5 TEUR (2030); 2026→2027 −2.997,9 TEUR (−74,5 %) – relevant nach E-011 (S. 316). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst). [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "11142": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-2"
+   ],
+   "text": "11142 Rechtsangelegenheiten: Ergebnis −547,7 (Ist 2025) · −650,7 (2026) · −703,0 (2027) · −689,8 TEUR (2030); 2026→2027 −52,3 TEUR (−8,0 %) – relevant nach E-011 (S. 319). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": true,
+   "muster": []
+  },
+  "11151": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-2"
+   ],
+   "text": "11151 Kommunalaufsicht: Ergebnis −704,0 (Ist 2025) · −817,9 (2026) · −776,5 (2027) · −828,8 TEUR (2030); 2026→2027 +41,4 TEUR (+5,1 %) (S. 322). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "11161": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-4"
+   ],
+   "text": "11161 Informationsverarbeitung: Ergebnis −4.580,6 (Ist 2025) · −7.823,2 (2026) · −9.354,1 (2027) · −9.981,0 TEUR (2030); 2026→2027 −1.530,9 TEUR (−19,6 %) – relevant nach E-011 (S. 325). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst). [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "11162": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-5"
+   ],
+   "text": "11162 Stabsstelle Organisation: Ergebnis −715,8 (Ist 2025) · −882,6 (2026) · −1.150,7 (2027) · −901,5 TEUR (2030); 2026→2027 −268,1 TEUR (−30,4 %) – relevant nach E-011 (S. 328). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst). [Muster] Spitze im Planjahr, Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr",
+    "Plan weit vom Ist"
+   ]
+  },
+  "11163": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-5"
+   ],
+   "text": "11163 Datenschutz: Ergebnis −121,0 (Ist 2025) · −122,1 (2026) · −135,8 (2027) · −145,3 TEUR (2030); 2026→2027 −13,7 TEUR (−11,2 %) (S. 330). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": false,
+   "muster": []
+  },
+  "11164": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-5"
+   ],
+   "text": "11164 Stabsstelle für Informationssicherheit und Informationsfreiheit: Ergebnis −188,2 (Ist 2025) · −143,4 (2026) · −291,1 (2027) · −311,7 TEUR (2030); 2026→2027 −147,7 TEUR (−103,0 %) – relevant nach E-011 (S. 332). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": true,
+   "muster": []
+  },
+  "11171": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-2"
+   ],
+   "text": "11171 Immobilienmanagement: Ergebnis −5.192,7 (Ist 2025) · −6.879,3 (2026) · −7.132,2 (2027) · −6.853,2 TEUR (2030); 2026→2027 −252,9 TEUR (−3,7 %) – relevant nach E-011 (S. 717). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst). [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "11172": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-2"
+   ],
+   "text": "11172 Hochbaumanagement: Ergebnis −1.290,8 (Ist 2025) · −1.323,7 (2026) · −1.254,9 (2027) · −1.339,7 TEUR (2030); 2026→2027 +68,8 TEUR (+5,2 %) – relevant nach E-011 (S. 719). [E] Pflicht im Ob, Umfang gestaltbar (interner Dienst).",
+   "relevant": true,
+   "muster": []
+  },
+  "11182": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-2"
+   ],
+   "text": "11182 Bürgerinformationsdienste: Ergebnis −360,8 (Ist 2025) · −432,0 (2026) · −414,3 (2027) · −441,3 TEUR (2030); 2026→2027 +17,7 TEUR (+4,1 %) (S. 721). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "11183": {
+   "teilhaushalt": "01",
+   "aemter": [
+    "01-1"
+   ],
+   "text": "11183 Kommunikation/Öffentlichkeitsarbeit: Ergebnis −324,1 (Ist 2025) · −513,7 (2026) · −512,6 (2027) · −511,0 TEUR (2030); 2026→2027 +1,1 TEUR (+0,2 %) (S. 299). [E] freiwillig.",
+   "relevant": false,
+   "muster": []
+  },
+  "12121": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-2"
+   ],
+   "text": "12121 Wahlen: Ergebnis −72,8 (Ist 2025) · −580,0 (2026) · −83,0 (2027) · −88,7 TEUR (2030); 2026→2027 +497,0 TEUR (+85,7 %) – relevant nach E-011 (S. 335). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "12211": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-2"
+   ],
+   "text": "12211 Öffentliche Ordnungsangelegenheiten und Gewerbewesen: Ergebnis −769,9 (Ist 2025) · −755,4 (2026) · −735,2 (2027) · −788,8 TEUR (2030); 2026→2027 +20,2 TEUR (+2,7 %) (S. 338). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12212": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-2"
+   ],
+   "text": "12212 Jagd- und Fischereiwesen, Waffen: Ergebnis −298,4 (Ist 2025) · −353,6 (2026) · −337,2 (2027) · −371,2 TEUR (2030); 2026→2027 +16,4 TEUR (+4,6 %) (S. 341). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12231": {
+   "teilhaushalt": "08",
+   "aemter": [
+    "08-1"
+   ],
+   "text": "12231 Lebensmittelüberwachung: Ergebnis −1.303,9 (Ist 2025) · −1.287,1 (2026) · −1.409,7 (2027) · −1.506,0 TEUR (2030); 2026→2027 −122,6 TEUR (−9,5 %) – relevant nach E-011 (S. 682). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "12232": {
+   "teilhaushalt": "08",
+   "aemter": [
+    "08-1"
+   ],
+   "text": "12232 Schlachttier- und Fleischuntersuchung: Ergebnis 4,9 (Ist 2025) · −35,6 (2026) · −11,2 (2027) · −17,2 TEUR (2030); 2026→2027 +24,4 TEUR (+68,5 %) (S. 685). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12241": {
+   "teilhaushalt": "08",
+   "aemter": [
+    "08-1"
+   ],
+   "text": "12241 Tierseuchenbekämpfung und Tierschutz: Ergebnis −1.325,6 (Ist 2025) · −1.229,5 (2026) · −1.271,4 (2027) · −1.342,7 TEUR (2030); 2026→2027 −41,9 TEUR (−3,4 %) (S. 688). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12251": {
+   "teilhaushalt": "03",
+   "aemter": [
+    "03-2"
+   ],
+   "text": "12251 Angelegenheiten des Straßenverkehrs: Ergebnis −513,0 (Ist 2025) · −500,3 (2026) · −524,7 (2027) · −534,2 TEUR (2030); 2026→2027 −24,4 TEUR (−4,9 %) (S. 354). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12261": {
+   "teilhaushalt": "03",
+   "aemter": [
+    "03-2"
+   ],
+   "text": "12261 Fahrerlaubnisse, Kfz-Angelegenheiten: Ergebnis −799,2 (Ist 2025) · −684,9 (2026) · −484,5 (2027) · −634,5 TEUR (2030); 2026→2027 +200,4 TEUR (+29,3 %) – relevant nach E-011 (S. 357). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "12271": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-2"
+   ],
+   "text": "12271 Personenstand: Ergebnis −125,9 (Ist 2025) · −126,5 (2026) · −105,4 (2027) · −112,7 TEUR (2030); 2026→2027 +21,1 TEUR (+16,7 %) (S. 344). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12272": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-2"
+   ],
+   "text": "12272 Staatsangehörigkeitsangelegenheiten: Ergebnis −124,2 (Ist 2025) · −176,9 (2026) · −156,7 (2027) · −190,9 TEUR (2030); 2026→2027 +20,2 TEUR (+11,4 %) (S. 540). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12281": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-2"
+   ],
+   "text": "12281 Aufenthalt von Ausländern: Ergebnis −1.785,9 (Ist 2025) · −2.025,3 (2026) · −1.948,5 (2027) · −2.283,9 TEUR (2030); 2026→2027 +76,8 TEUR (+3,8 %) (S. 543). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12621": {
+   "teilhaushalt": "03",
+   "aemter": [
+    "03-1"
+   ],
+   "text": "12621 Brandschutz: Ergebnis −2.874,8 (Ist 2025) · −2.972,2 (2026) · −3.134,0 (2027) · −3.359,2 TEUR (2030); 2026→2027 −161,8 TEUR (−5,4 %) – relevant nach E-011 (S. 360). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "12622": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-1"
+   ],
+   "text": "12622 Brandsicherheitsschauen/-schutzprüfung: Ergebnis −301,5 (Ist 2025) · −313,7 (2026) · −361,9 (2027) · −386,2 TEUR (2030); 2026→2027 −48,2 TEUR (−15,4 %) (S. 724). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12711": {
+   "teilhaushalt": "03",
+   "aemter": [
+    "03-1"
+   ],
+   "text": "12711 Rettungsdienst: Ergebnis −15,0 (Ist 2025) · −15,0 (2026) · 0,0 (2027) · 0,0 TEUR (2030); 2026→2027 +15,0 TEUR (+100,0 %) (S. 363). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "12811": {
+   "teilhaushalt": "03",
+   "aemter": [
+    "03-1"
+   ],
+   "text": "12811 Katastrophenschutz: Ergebnis −613,3 (Ist 2025) · −852,7 (2026) · −946,8 (2027) · −1.103,8 TEUR (2030); 2026→2027 −94,1 TEUR (−11,0 %) – relevant nach E-011 (S. 366). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "21611": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21611 Sekundarschule \"Quer-Bunt\" - teilweise gebundene: Ergebnis −635,9 (Ist 2025) · −540,5 (2026) · −496,8 (2027) · −483,2 TEUR (2030); 2026→2027 +43,7 TEUR (+8,1 %) (S. 375). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "21612": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21612 Sekundarschule \"Adolf Holst\" - offene Ganztagsschule: Ergebnis −732,8 (Ist 2025) · −1.394,9 (2026) · −1.690,8 (2027) · −648,2 TEUR (2030); 2026→2027 −295,9 TEUR (−21,2 %) – relevant nach E-011 (S. 378). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr, Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr",
+    "Plan weit vom Ist"
+   ]
+  },
+  "21613": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21613 Sekundarschule \"Saale-Elster-Auen\" Schkopau: Ergebnis −263,0 (Ist 2025) · −326,8 (2026) · −304,5 (2027) · −304,4 TEUR (2030); 2026→2027 +22,3 TEUR (+6,8 %) (S. 381). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "21615": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21615 Sekundarschule \"August Bebel\": Ergebnis −359,7 (Ist 2025) · −515,2 (2026) · −377,2 (2027) · −438,7 TEUR (2030); 2026→2027 +138,0 TEUR (+26,8 %) – relevant nach E-011 (S. 385). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr"
+   ]
+  },
+  "21616": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21616 Sekundarschule Unteres Geiseltal: Ergebnis −611,7 (Ist 2025) · −1.110,8 (2026) · −337,6 (2027) · −345,7 TEUR (2030); 2026→2027 +773,2 TEUR (+69,6 %) – relevant nach E-011 (S. 389). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "21619": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21619 Sekundarschule \"Johann Wolfgang von Goethe\" - offene: Ergebnis −1.242,8 (Ist 2025) · −896,0 (2026) · −750,4 (2027) · −669,9 TEUR (2030); 2026→2027 +145,6 TEUR (+16,2 %) – relevant nach E-011 (S. 392). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "21620": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21620 Sekundarschule \"Albrecht Dürer\" - offene Ganztagsschule: Ergebnis −303,5 (Ist 2025) · −293,6 (2026) · −645,8 (2027) · −287,8 TEUR (2030); 2026→2027 −352,2 TEUR (−120,0 %) – relevant nach E-011 (S. 395). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr"
+   ]
+  },
+  "21621": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21621 Sekundarschule \"Prof. Otto Schmeil\" - offene Ganztagsschule: Ergebnis −443,0 (Ist 2025) · −410,7 (2026) · −389,3 (2027) · −431,9 TEUR (2030); 2026→2027 +21,4 TEUR (+5,2 %) (S. 398). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "21622": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21622 Sekundarschule \"An der Doppelkapelle\" - teilgebundene: Ergebnis −592,3 (Ist 2025) · −515,4 (2026) · −476,6 (2027) · −417,0 TEUR (2030); 2026→2027 +38,8 TEUR (+7,5 %) (S. 401). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "21624": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21624 Sekundarschule \"An der Weinstraße\" - teilweise gebundene: Ergebnis −488,0 (Ist 2025) · −499,3 (2026) · −401,9 (2027) · −394,6 TEUR (2030); 2026→2027 +97,4 TEUR (+19,5 %) – relevant nach E-011 (S. 405). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "21625": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21625 Sekundarschule \"Am Petersberg\" - vollständig gebundene: Ergebnis −505,5 (Ist 2025) · −570,2 (2026) · −507,3 (2027) · −493,7 TEUR (2030); 2026→2027 +62,9 TEUR (+11,0 %) – relevant nach E-011 (S. 408). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "21711": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21711 Gymnasium \"J. G. Herder\": Ergebnis −861,7 (Ist 2025) · −832,1 (2026) · −825,2 (2027) · −804,9 TEUR (2030); 2026→2027 +6,9 TEUR (+0,8 %) (S. 411). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "21712": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21712 Domgymnasium - offene Ganztagsschule: Ergebnis −1.473,9 (Ist 2025) · −1.728,5 (2026) · −1.678,5 (2027) · −1.015,7 TEUR (2030); 2026→2027 +50,0 TEUR (+2,9 %) (S. 414). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "21713": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21713 Burgstadt Gymnasium Querfurt: Ergebnis −651,6 (Ist 2025) · −592,9 (2026) · −591,7 (2027) · −1.115,3 TEUR (2030); 2026→2027 +1,2 TEUR (+0,2 %) (S. 417). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "21714": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21714 Burg-Gymnasium Wettin: Ergebnis −2.202,1 (Ist 2025) · −1.019,9 (2026) · −2.022,9 (2027) · −1.652,3 TEUR (2030); 2026→2027 −1.003,0 TEUR (−98,3 %) – relevant nach E-011 (S. 421). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "21715": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21715 Gymnasium Landsberg - teilweise gebundene Ganztagsschule: Ergebnis −1.183,1 (Ist 2025) · −1.271,7 (2026) · −911,6 (2027) · −709,3 TEUR (2030); 2026→2027 +360,1 TEUR (+28,3 %) – relevant nach E-011 (S. 424). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "21911": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21911 Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -: Ergebnis −583,0 (Ist 2025) · −626,2 (2026) · −550,1 (2027) · −527,9 TEUR (2030); 2026→2027 +76,1 TEUR (+12,2 %) – relevant nach E-011 (S. 427). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "21912": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21912 Gemeinschaftsschule \"Goethe-Schule Bad Lauchstädt\" -: Ergebnis −550,6 (Ist 2025) · −537,5 (2026) · −554,7 (2027) · −758,4 TEUR (2030); 2026→2027 −17,2 TEUR (−3,2 %) (S. 430). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "21913": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21913 Gemeinschaftsschule \"Bertolt Brecht\" - Ganztagsschule: Ergebnis −1.079,3 (Ist 2025) · −484,7 (2026) · −470,2 (2027) · −501,1 TEUR (2030); 2026→2027 +14,5 TEUR (+3,0 %) (S. 433). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Plan weit vom Ist.",
+   "relevant": false,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "21914": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "21914 Gemeinschaftsschule \"Würdetal\" Teutschenthal: Ergebnis −420,7 (Ist 2025) · −391,5 (2026) · −397,8 (2027) · −271,6 TEUR (2030); 2026→2027 −6,3 TEUR (−1,6 %) (S. 436). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "22111": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "22111 Schule am Südpark Förderschule (L): Ergebnis −620,8 (Ist 2025) · −811,4 (2026) · −580,1 (2027) · −585,3 TEUR (2030); 2026→2027 +231,3 TEUR (+28,5 %) – relevant nach E-011 (S. 439). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "22116": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "22116 Förderschule \"Heinrich Kielhorn\" Großkayna: Ergebnis −395,0 (Ist 2025) · −633,2 (2026) · −430,6 (2027) · −345,3 TEUR (2030); 2026→2027 +202,6 TEUR (+32,0 %) – relevant nach E-011 (S. 442). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "22117": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "22117 Regenbogenschule Landsberg: Ergebnis −813,3 (Ist 2025) · −894,1 (2026) · −442,8 (2027) · −337,7 TEUR (2030); 2026→2027 +451,3 TEUR (+50,5 %) – relevant nach E-011 (S. 446). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr"
+   ]
+  },
+  "22118": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "22118 GB Schule Merseburg/ Mücheln: Ergebnis −756,0 (Ist 2025) · −908,1 (2026) · −2.850,1 (2027) · −1.249,5 TEUR (2030); 2026→2027 −1.942,0 TEUR (−213,9 %) – relevant nach E-011 (S. 449). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr, Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr",
+    "Plan weit vom Ist"
+   ]
+  },
+  "23111": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "23111 Berufsbildende Schulen des Landkreises Saalekreis: Ergebnis −2.098,8 (Ist 2025) · −1.771,8 (2026) · −2.652,9 (2027) · −1.555,8 TEUR (2030); 2026→2027 −881,1 TEUR (−49,7 %) – relevant nach E-011 (S. 452). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr"
+   ]
+  },
+  "24111": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1"
+   ],
+   "text": "24111 Schülerbeförderung: Ergebnis −10.627,5 (Ist 2025) · −13.227,3 (2026) · −14.180,9 (2027) · −14.227,0 TEUR (2030); 2026→2027 −953,6 TEUR (−7,2 %) – relevant nach E-011 (S. 455). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "24211": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1"
+   ],
+   "text": "24211 Ausbildungsförderung: Ergebnis −134,0 (Ist 2025) · −135,9 (2026) · −138,4 (2027) · −147,8 TEUR (2030); 2026→2027 −2,5 TEUR (−1,8 %) (S. 457). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "24321": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "24321 Zentrale schulbezogene Leistungen: Ergebnis −2.644,8 (Ist 2025) · −3.530,7 (2026) · −7.580,8 (2027) · −6.623,5 TEUR (2030); 2026→2027 −4.050,1 TEUR (−114,7 %) – relevant nach E-011 (S. 461). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr, Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr",
+    "Plan weit vom Ist"
+   ]
+  },
+  "24322": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1"
+   ],
+   "text": "24322 Medienzentrum: Ergebnis −1.854,0 (Ist 2025) · −2.073,4 (2026) · −171,2 (2027) · −141,5 TEUR (2030); 2026→2027 +1.902,2 TEUR (+91,7 %) – relevant nach E-011 (S. 464). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "25211": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-2"
+   ],
+   "text": "25211 Kulturhistorisches Museum Schloss Merseburg: Ergebnis −1.025,0 (Ist 2025) · −1.083,1 (2026) · −1.001,1 (2027) · −1.084,4 TEUR (2030); 2026→2027 +82,0 TEUR (+7,6 %) – relevant nach E-011 (S. 500). [E] freiwillig.",
+   "relevant": true,
+   "muster": []
+  },
+  "25212": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-2"
+   ],
+   "text": "25212 Burg Querfurt: Ergebnis −1.703,1 (Ist 2025) · −2.011,4 (2026) · −1.723,1 (2027) · −2.905,6 TEUR (2030); 2026→2027 +288,3 TEUR (+14,3 %) – relevant nach E-011 (S. 504). [E] freiwillig.",
+   "relevant": true,
+   "muster": []
+  },
+  "25213": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-2"
+   ],
+   "text": "25213 Kreisbauernmuseum: Ergebnis −371,9 (Ist 2025) · −392,4 (2026) · −395,9 (2027) · −524,0 TEUR (2030); 2026→2027 −3,5 TEUR (−0,9 %) (S. 508). [E] freiwillig.",
+   "relevant": false,
+   "muster": []
+  },
+  "26311": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-2"
+   ],
+   "text": "26311 Kreismusikschule \"J. J. Quantz\" Merseburg: Ergebnis −933,8 (Ist 2025) · −837,6 (2026) · −1.155,8 (2027) · −1.261,0 TEUR (2030); 2026→2027 −318,2 TEUR (−38,0 %) – relevant nach E-011 (S. 511). [E] freiwillig.",
+   "relevant": true,
+   "muster": []
+  },
+  "26312": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-2"
+   ],
+   "text": "26312 Kreismusikschule \"J. J. Quantz\" Außenstelle Querfurt: Ergebnis −776,9 (Ist 2025) · −591,0 (2026) · −782,1 (2027) · −851,4 TEUR (2030); 2026→2027 −191,1 TEUR (−32,3 %) – relevant nach E-011 (S. 515). [E] freiwillig.",
+   "relevant": true,
+   "muster": []
+  },
+  "26313": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-2"
+   ],
+   "text": "26313 Kreismusikschule \"Carl Loewe\" Halle: Ergebnis −755,0 (Ist 2025) · −661,2 (2026) · −771,3 (2027) · −836,4 TEUR (2030); 2026→2027 −110,1 TEUR (−16,7 %) – relevant nach E-011 (S. 518). [E] freiwillig.",
+   "relevant": true,
+   "muster": []
+  },
+  "27111": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1"
+   ],
+   "text": "27111 Kreisvolkshochschule Saalekreis: Ergebnis −356,0 (Ist 2025) · −584,0 (2026) · −539,3 (2027) · −524,4 TEUR (2030); 2026→2027 +44,7 TEUR (+7,7 %) (S. 468). [E] freiwillig.",
+   "relevant": false,
+   "muster": []
+  },
+  "28121": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-2"
+   ],
+   "text": "28121 Kulturförderung: Ergebnis −870,8 (Ist 2025) · −950,2 (2026) · −956,5 (2027) · −969,9 TEUR (2030); 2026→2027 −6,3 TEUR (−0,7 %) (S. 521). [E] freiwillig.",
+   "relevant": false,
+   "muster": []
+  },
+  "31111": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "31111 Hilfe zum Lebensunterhalt (3. Kap. SGB XII): Ergebnis −2.487,5 (Ist 2025) · −3.071,2 (2026) · −3.065,1 (2027) · −3.300,9 TEUR (2030); 2026→2027 +6,1 TEUR (+0,2 %) (S. 546). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist.",
+   "relevant": false,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "31121": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "31121 Hilfe zur Pflege (7. Kap. SGB XII): Ergebnis −610,0 (Ist 2025) · −664,4 (2026) · −593,3 (2027) · −632,6 TEUR (2030); 2026→2027 +71,1 TEUR (+10,7 %) – relevant nach E-011 (S. 549). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "31141": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "31141 Hilfe zur Gesundheit (5. Kap. SGB XII): Ergebnis −1.444,5 (Ist 2025) · −2.473,0 (2026) · −1.865,9 (2027) · −1.869,2 TEUR (2030); 2026→2027 +607,1 TEUR (+24,5 %) – relevant nach E-011 (S. 552). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "31151": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "31151 Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und: Ergebnis −412,5 (Ist 2025) · −492,9 (2026) · −492,2 (2027) · −503,5 TEUR (2030); 2026→2027 +0,7 TEUR (+0,1 %) (S. 555). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "31161": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "31161 Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.: Ergebnis −918,5 (Ist 2025) · −1.113,7 (2026) · −1.137,4 (2027) · −1.213,0 TEUR (2030); 2026→2027 −23,7 TEUR (−2,1 %) (S. 560). [E] Pflicht, kein Spielraum. [Muster] schleichend.",
+   "relevant": false,
+   "muster": [
+    "schleichend"
+   ]
+  },
+  "31211": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-4"
+   ],
+   "text": "31211 Leistungen für Unterkunft und Heizung: Ergebnis −14.041,4 (Ist 2025) · −14.975,7 (2026) · −15.063,3 (2027) · −15.334,0 TEUR (2030); 2026→2027 −87,6 TEUR (−0,6 %) (S. 563). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist.",
+   "relevant": false,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "31221": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-4"
+   ],
+   "text": "31221 Eingliederungsleistungen: Ergebnis −156,7 (Ist 2025) · −180,0 (2026) · −180,0 (2027) · −180,0 TEUR (2030); 2026→2027 0,0 TEUR (0,0 %) (S. 565). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "31231": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-4"
+   ],
+   "text": "31231 Einmalige Leistungen: Ergebnis −605,2 (Ist 2025) · −850,0 (2026) · −720,0 (2027) · −690,0 TEUR (2030); 2026→2027 +130,0 TEUR (+15,3 %) – relevant nach E-011 (S. 567). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "31241": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-4"
+   ],
+   "text": "31241 Arbeitslosengeld II (ohne KdU)/Optionsgemeinde: Ergebnis 0,0 (Ist 2025) · 0,0 (2026) · 0,0 (2027) · 0,0 TEUR (2030); 2026→2027 0,0 TEUR (±0) (S. 569). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "31251": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-4"
+   ],
+   "text": "31251 Eingliederungsleistungen/Optionsgemeinde: Ergebnis 0,0 (Ist 2025) · 0,0 (2026) · 0,0 (2027) · 0,0 TEUR (2030); 2026→2027 0,0 TEUR (±0) (S. 571). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "31261": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-4"
+   ],
+   "text": "31261 Leistungen für Bildung und Teilhabe nach § 28 SGB II: Ergebnis −116,8 (Ist 2025) · −166,8 (2026) · −227,9 (2027) · −172,7 TEUR (2030); 2026→2027 −61,1 TEUR (−36,6 %) – relevant nach E-011 (S. 573). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "31311": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-2"
+   ],
+   "text": "31311 Leistungen in besonderen Fällen nach § 2 AsylbLG: Ergebnis 354,0 (Ist 2025) · −258,4 (2026) · 1.460,3 (2027) · 1.443,3 TEUR (2030); 2026→2027 +1.718,7 TEUR (+665,1 %) – relevant nach E-011 (S. 577). [E] Pflicht, kein Spielraum. [Muster] Vorzeichenwechsel.",
+   "relevant": true,
+   "muster": [
+    "Vorzeichenwechsel"
+   ]
+  },
+  "31321": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-2"
+   ],
+   "text": "31321 Grundleistungen nach § 3 AsylbLG: Ergebnis 369,8 (Ist 2025) · −683,4 (2026) · 829,3 (2027) · 802,1 TEUR (2030); 2026→2027 +1.512,7 TEUR (+221,3 %) – relevant nach E-011 (S. 581). [E] Pflicht, kein Spielraum. [Muster] Vorzeichenwechsel.",
+   "relevant": true,
+   "muster": [
+    "Vorzeichenwechsel"
+   ]
+  },
+  "31322": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-2"
+   ],
+   "text": "31322 ZAST Grundleistungen nach § 3 AsylbLG - notwendiger: Ergebnis 0,4 (Ist 2025) · 0,0 (2026) · 0,0 (2027) · 0,0 TEUR (2030); 2026→2027 0,0 TEUR (±0) (S. 583). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "31331": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-2"
+   ],
+   "text": "31331 Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4: Ergebnis −1.503,3 (Ist 2025) · −167,8 (2026) · −2.863,0 (2027) · −2.875,4 TEUR (2030); 2026→2027 −2.695,2 TEUR (−1.606,2 %) – relevant nach E-011 (S. 586). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "31341": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-2"
+   ],
+   "text": "31341 Arbeitsangelegenheiten nach § 5 AsylbLG: Ergebnis −51,0 (Ist 2025) · −100,0 (2026) · −106,0 (2027) · −106,0 TEUR (2030); 2026→2027 −6,0 TEUR (−6,0 %) (S. 588). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "31342": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-2"
+   ],
+   "text": "31342 ZAST Arbeitsangelegenheiten nach § 5 AsylbLG: Ergebnis 0,1 (Ist 2025) · 0,0 (2026) · 0,0 (2027) · 0,0 TEUR (2030); 2026→2027 0,0 TEUR (±0) (S. 590). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "31351": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-2"
+   ],
+   "text": "31351 Sonstige Leistungen nach § 6 AsylbLG: Ergebnis −258,4 (Ist 2025) · −169,8 (2026) · −421,0 (2027) · −433,5 TEUR (2030); 2026→2027 −251,2 TEUR (−147,9 %) – relevant nach E-011 (S. 593). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "31411": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "31411 Eingliederungshilfe nach SGB IX: Ergebnis −2.415,3 (Ist 2025) · −2.789,4 (2026) · −2.889,4 (2027) · −3.087,7 TEUR (2030); 2026→2027 −100,0 TEUR (−3,6 %) (S. 596). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": false,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "33111": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "33111 Förderung von Trägern der Wohlfahrtspflege: laufende: Ergebnis −246,6 (Ist 2025) · −264,9 (2026) · −263,3 (2027) · −281,9 TEUR (2030); 2026→2027 +1,6 TEUR (+0,6 %) (S. 599). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "34111": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "34111 Unterhaltsvorschussleistungen: Ergebnis −3.548,4 (Ist 2025) · −3.374,3 (2026) · −3.256,2 (2027) · −3.832,1 TEUR (2030); 2026→2027 +118,1 TEUR (+3,5 %) (S. 627). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "34311": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "34311 Betreuungsleistungen: Ergebnis −774,2 (Ist 2025) · −778,5 (2026) · −690,4 (2027) · −692,0 TEUR (2030); 2026→2027 +88,1 TEUR (+11,3 %) – relevant nach E-011 (S. 602). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "34411": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "34411 Hilfen für politische Häftlinge: Ergebnis −22,8 (Ist 2025) · −22,6 (2026) · −20,2 (2027) · −21,6 TEUR (2030); 2026→2027 +2,4 TEUR (+10,6 %) (S. 604). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "34511": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "34511 Leistungen für Bildung und Teilhabe nach BKGG: Ergebnis −372,9 (Ist 2025) · −490,8 (2026) · −477,5 (2027) · −477,0 TEUR (2030); 2026→2027 +13,3 TEUR (+2,7 %) (S. 607). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "34611": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "34611 Wohngeld: Ergebnis −878,6 (Ist 2025) · −1.176,1 (2026) · −1.057,7 (2027) · −1.128,4 TEUR (2030); 2026→2027 +118,4 TEUR (+10,1 %) – relevant nach E-011 (S. 610). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "35171": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-1"
+   ],
+   "text": "35171 Sonstige soziale Angelegenheiten - Schuldnerberatung: Ergebnis −306,0 (Ist 2025) · −358,3 (2026) · −325,4 (2027) · −357,8 TEUR (2030); 2026→2027 +32,9 TEUR (+9,2 %) (S. 613). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "35172": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-3"
+   ],
+   "text": "35172 Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung: Ergebnis −509,7 (Ist 2025) · −598,1 (2026) · −601,8 (2027) · −433,0 TEUR (2030); 2026→2027 −3,7 TEUR (−0,6 %) (S. 616). [E] freiwillig.",
+   "relevant": false,
+   "muster": []
+  },
+  "36111": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36111 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Ergebnis −16.434,1 (Ist 2025) · −17.505,2 (2026) · −17.836,5 (2027) · −19.448,3 TEUR (2030); 2026→2027 −331,3 TEUR (−1,9 %) – relevant nach E-011 (S. 631). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "36231": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36231 Internationale Jugendarbeit: Ergebnis −66,3 (Ist 2025) · −90,4 (2026) · −77,5 (2027) · −81,2 TEUR (2030); 2026→2027 +12,9 TEUR (+14,3 %) (S. 634). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "36251": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36251 Sonstige Jugendarbeit: Ergebnis −584,4 (Ist 2025) · −750,8 (2026) · −696,0 (2027) · −737,6 TEUR (2030); 2026→2027 +54,8 TEUR (+7,3 %) – relevant nach E-011 (S. 637). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "36311": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36311 Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz: Ergebnis −1.039,4 (Ist 2025) · −1.318,1 (2026) · −1.405,6 (2027) · −1.056,6 TEUR (2030); 2026→2027 −87,5 TEUR (−6,6 %) – relevant nach E-011 (S. 640). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "36321": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36321 Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe: Ergebnis −1.138,6 (Ist 2025) · −1.421,1 (2026) · −1.427,8 (2027) · −1.445,9 TEUR (2030); 2026→2027 −6,7 TEUR (−0,5 %) (S. 643). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": false,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "36331": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36331 Hilfen zur Erziehung: Ergebnis −27.415,7 (Ist 2025) · −32.119,3 (2026) · −34.646,1 (2027) · −43.383,6 TEUR (2030); 2026→2027 −2.526,8 TEUR (−7,9 %) – relevant nach E-011 (S. 648). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "36332": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36332 Hilfen für unbegleitete minderjährige Flüchtlinge: Ergebnis −314,0 (Ist 2025) · −124,8 (2026) · −125,3 (2027) · −134,7 TEUR (2030); 2026→2027 −0,5 TEUR (−0,4 %) (S. 651). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "36341": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36341 Hilfen für junge Volljährige, Inobhutnahme: Ergebnis −1.677,9 (Ist 2025) · −2.133,8 (2026) · −2.303,2 (2027) · −2.418,7 TEUR (2030); 2026→2027 −169,4 TEUR (−7,9 %) – relevant nach E-011 (S. 654). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "36342": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36342 Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,: Ergebnis −986,4 (Ist 2025) · −1.073,9 (2026) · −1.238,9 (2027) · −1.260,2 TEUR (2030); 2026→2027 −165,0 TEUR (−15,4 %) – relevant nach E-011 (S. 657). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "36343": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36343 Eingliederungshilfe für seelisch behinderte Kinder und: Ergebnis −6.491,8 (Ist 2025) · −7.489,8 (2026) · −8.487,1 (2027) · −8.544,4 TEUR (2030); 2026→2027 −997,3 TEUR (−13,3 %) – relevant nach E-011 (S. 660). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "36351": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36351 Beistandschaft: Ergebnis −1.017,4 (Ist 2025) · −978,4 (2026) · −993,2 (2027) · −1.057,9 TEUR (2030); 2026→2027 −14,8 TEUR (−1,5 %) (S. 663). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "36352": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36352 Adoptionsvermittlung: Ergebnis −195,4 (Ist 2025) · −193,4 (2026) · −195,0 (2027) · −208,0 TEUR (2030); 2026→2027 −1,6 TEUR (−0,8 %) (S. 665). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "36353": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36353 Jugendgerichtshilfen: Ergebnis −319,9 (Ist 2025) · −316,6 (2026) · −327,6 (2027) · −349,0 TEUR (2030); 2026→2027 −11,0 TEUR (−3,5 %) (S. 668). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "36354": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36354 Amtspflegschaft, Amtsvormundschaft: Ergebnis −600,2 (Ist 2025) · −626,6 (2026) · −644,5 (2027) · −686,0 TEUR (2030); 2026→2027 −17,9 TEUR (−2,9 %) (S. 671). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "36363": {
+   "teilhaushalt": "07",
+   "aemter": [],
+   "text": "36363 Ausgaben für sonstige Maßnahmen: Ergebnis −42,7 (Ist 2025) · −61,5 (2026) · −62,5 (2027) · −66,6 TEUR (2030); 2026→2027 −1,0 TEUR (−1,6 %) (S. 673). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "36371": {
+   "teilhaushalt": "07",
+   "aemter": [
+    "07"
+   ],
+   "text": "36371 Bundeselterngeld: Ergebnis −283,9 (Ist 2025) · −287,1 (2026) · −268,5 (2027) · −286,8 TEUR (2030); 2026→2027 +18,6 TEUR (+6,5 %) (S. 676). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "36711": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "36711 Schülerwohnheim Leuna: Ergebnis −485,9 (Ist 2025) · −545,7 (2026) · −534,8 (2027) · −495,6 TEUR (2030); 2026→2027 +10,9 TEUR (+2,0 %) (S. 471). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "36712": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "36712 Schülerwohnheim Burg Wettin: Ergebnis −355,1 (Ist 2025) · −411,0 (2026) · −458,5 (2027) · −480,7 TEUR (2030); 2026→2027 −47,5 TEUR (−11,6 %) (S. 474). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": false,
+   "muster": []
+  },
+  "41411": {
+   "teilhaushalt": "08",
+   "aemter": [
+    "08-2"
+   ],
+   "text": "41411 Gesundheitsförderung: Ergebnis −851,0 (Ist 2025) · −1.081,1 (2026) · −1.065,7 (2027) · −1.140,9 TEUR (2030); 2026→2027 +15,4 TEUR (+1,4 %) (S. 693). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "41431": {
+   "teilhaushalt": "08",
+   "aemter": [
+    "08-2"
+   ],
+   "text": "41431 Gesundheitshilfe: Ergebnis −1.908,2 (Ist 2025) · −2.304,9 (2026) · −2.241,2 (2027) · −2.395,3 TEUR (2030); 2026→2027 +63,7 TEUR (+2,8 %) (S. 699). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist.",
+   "relevant": false,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "41441": {
+   "teilhaushalt": "08",
+   "aemter": [
+    "08-2"
+   ],
+   "text": "41441 Gesundheitsschutz: Ergebnis −849,8 (Ist 2025) · −834,3 (2026) · −1.172,2 (2027) · −1.253,7 TEUR (2030); 2026→2027 −337,9 TEUR (−40,5 %) – relevant nach E-011 (S. 703). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "41442": {
+   "teilhaushalt": "08",
+   "aemter": [],
+   "text": "41442 Impfzentrum: Ergebnis −0,2 (Ist 2025) · 0,0 (2026) · 0,0 (2027) · 0,0 TEUR (2030); 2026→2027 0,0 TEUR (±0) (S. 705). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "42111": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-2"
+   ],
+   "text": "42111 Förderung des Sports: Ergebnis −99,3 (Ist 2025) · −125,0 (2026) · −100,0 (2027) · −100,0 TEUR (2030); 2026→2027 +25,0 TEUR (+20,0 %) (S. 523). [E] freiwillig.",
+   "relevant": false,
+   "muster": []
+  },
+  "42411": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "42411 Merseburger Rischmühlen-Halle: Ergebnis −648,5 (Ist 2025) · −533,5 (2026) · −375,2 (2027) · −383,5 TEUR (2030); 2026→2027 +158,3 TEUR (+29,7 %) – relevant nach E-011 (S. 477). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "42412": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "42412 Mehrzweckhalle Querfurt: Ergebnis −719,3 (Ist 2025) · −848,1 (2026) · −262,3 (2027) · −268,6 TEUR (2030); 2026→2027 +585,8 TEUR (+69,1 %) – relevant nach E-011 (S. 480). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "42413": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "42413 Turnhalle Dürerstraße Merseburg: Ergebnis −146,9 (Ist 2025) · −267,6 (2026) · −157,4 (2027) · −161,0 TEUR (2030); 2026→2027 +110,2 TEUR (+41,2 %) – relevant nach E-011 (S. 483). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "42414": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "42414 Sporthalle Wettin: Ergebnis −231,2 (Ist 2025) · −366,2 (2026) · −622,6 (2027) · −302,2 TEUR (2030); 2026→2027 −256,4 TEUR (−70,0 %) – relevant nach E-011 (S. 486). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr, Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr",
+    "Plan weit vom Ist"
+   ]
+  },
+  "42415": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "42415 Sporthalle Landsberg: Ergebnis −293,2 (Ist 2025) · −535,3 (2026) · −308,7 (2027) · −297,7 TEUR (2030); 2026→2027 +226,6 TEUR (+42,3 %) – relevant nach E-011 (S. 489). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr"
+   ]
+  },
+  "42416": {
+   "teilhaushalt": "04",
+   "aemter": [
+    "04-1",
+    "04-2"
+   ],
+   "text": "42416 Zweifeldsporthalle Bad Dürrenberg: Ergebnis −218,3 (Ist 2025) · −263,3 (2026) · −170,4 (2027) · −174,0 TEUR (2030); 2026→2027 +92,9 TEUR (+35,3 %) – relevant nach E-011 (S. 492). [E] Pflicht im Ob, Umfang gestaltbar.",
+   "relevant": true,
+   "muster": []
+  },
+  "51111": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-1"
+   ],
+   "text": "51111 Räumliche Planung: Ergebnis −402,6 (Ist 2025) · −405,5 (2026) · −311,0 (2027) · −323,1 TEUR (2030); 2026→2027 +94,5 TEUR (+23,3 %) – relevant nach E-011 (S. 726). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "51151": {
+   "teilhaushalt": "02",
+   "aemter": [
+    "02-2"
+   ],
+   "text": "51151 Grundstücksneuordnung und grundstücksbezogene: Ergebnis −167,8 (Ist 2025) · −169,0 (2026) · −173,6 (2027) · −185,2 TEUR (2030); 2026→2027 −4,6 TEUR (−2,7 %) (S. 347). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "52111": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-1"
+   ],
+   "text": "52111 Aufgaben der Bauordnung und Bauaufsicht: Ergebnis 751,4 (Ist 2025) · 924,7 (2026) · 1.134,4 (2027) · 1.010,2 TEUR (2030); 2026→2027 +209,7 TEUR (+22,7 %) – relevant nach E-011 (S. 729). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "52211": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-1"
+   ],
+   "text": "52211 Wohnungsbauförderung: Ergebnis −17,5 (Ist 2025) · −16,9 (2026) · −15,2 (2027) · −16,3 TEUR (2030); 2026→2027 +1,7 TEUR (+10,1 %) (S. 731). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "52311": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-1"
+   ],
+   "text": "52311 Denkmalschutz und Denkmalpflege: Ergebnis −267,7 (Ist 2025) · −253,6 (2026) · −270,5 (2027) · −285,9 TEUR (2030); 2026→2027 −16,9 TEUR (−6,7 %) (S. 734). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "53611": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-1"
+   ],
+   "text": "53611 : Ergebnis −380,7 (Ist 2025) · −320,9 (2026) · −370,6 (2027) · −356,5 TEUR (2030); 2026→2027 −49,7 TEUR (−15,5 %) (S. 525). [E] freiwillig.",
+   "relevant": false,
+   "muster": []
+  },
+  "53710": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-3"
+   ],
+   "text": "53710 Abfallwirtschaft: Ergebnis −47,8 (Ist 2025) · 0,0 (2026) · −8,9 (2027) · −8,9 TEUR (2030); 2026→2027 −8,9 TEUR (neu) (S. 738). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "53711": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-3"
+   ],
+   "text": "53711 BgA duale Systeme: Ergebnis 275,9 (Ist 2025) · 0,0 (2026) · −84,5 (2027) · −98,0 TEUR (2030); 2026→2027 −84,5 TEUR (neu) – relevant nach E-011 (S. 741). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "54211": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-2"
+   ],
+   "text": "54211 Bau und Unterhaltung der Kreisstraßen: Ergebnis −13.236,5 (Ist 2025) · −9.245,6 (2026) · −7.555,9 (2027) · −9.422,6 TEUR (2030); 2026→2027 +1.689,7 TEUR (+18,3 %) – relevant nach E-011 (S. 744). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Spitze im Planjahr, Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr",
+    "Plan weit vom Ist"
+   ]
+  },
+  "54711": {
+   "teilhaushalt": "06",
+   "aemter": [
+    "06-3"
+   ],
+   "text": "54711 ÖPNV: Ergebnis −12.309,0 (Ist 2025) · −13.926,8 (2026) · −14.757,4 (2027) · −15.835,9 TEUR (2030); 2026→2027 −830,6 TEUR (−6,0 %) – relevant nach E-011 (S. 619). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "55211": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-3"
+   ],
+   "text": "55211 Öffentliche Gewässer / Wasserbauliche Anlagen: Ergebnis −977,6 (Ist 2025) · −1.049,2 (2026) · −1.099,7 (2027) · −1.225,3 TEUR (2030); 2026→2027 −50,5 TEUR (−4,8 %) (S. 747). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "55411": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-3"
+   ],
+   "text": "55411 Naturschutz und Landschaftspflege: Ergebnis −717,2 (Ist 2025) · −1.035,9 (2026) · −1.036,7 (2027) · −1.101,0 TEUR (2030); 2026→2027 −0,8 TEUR (−0,1 %) (S. 750). [E] Pflicht, kein Spielraum. [Muster] Plan weit vom Ist, schleichend.",
+   "relevant": false,
+   "muster": [
+    "Plan weit vom Ist",
+    "schleichend"
+   ]
+  },
+  "55511": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-3"
+   ],
+   "text": "55511 Land- und Forstwirtschaft: Ergebnis −81,4 (Ist 2025) · −81,7 (2026) · −84,0 (2027) · −89,8 TEUR (2030); 2026→2027 −2,3 TEUR (−2,8 %) (S. 753). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "56141": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-3"
+   ],
+   "text": "56141 Immissionsschutz: Ergebnis −617,6 (Ist 2025) · −776,4 (2026) · −692,9 (2027) · −755,5 TEUR (2030); 2026→2027 +83,5 TEUR (+10,8 %) – relevant nach E-011 (S. 756). [E] Pflicht, kein Spielraum.",
+   "relevant": true,
+   "muster": []
+  },
+  "56151": {
+   "teilhaushalt": "09",
+   "aemter": [
+    "09-3"
+   ],
+   "text": "56151 Altlastbedingte Gefahren, Bodenschutz und Abfall: Ergebnis −964,6 (Ist 2025) · −960,8 (2026) · −976,9 (2027) · −1.037,4 TEUR (2030); 2026→2027 −16,1 TEUR (−1,7 %) (S. 759). [E] Pflicht, kein Spielraum.",
+   "relevant": false,
+   "muster": []
+  },
+  "57111": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-1"
+   ],
+   "text": "57111 Wirtschaftsförderung: Ergebnis −336,1 (Ist 2025) · −418,2 (2026) · −484,8 (2027) · −484,9 TEUR (2030); 2026→2027 −66,6 TEUR (−15,9 %) – relevant nach E-011 (S. 528). [E] freiwillig.",
+   "relevant": true,
+   "muster": []
+  },
+  "57311": {
+   "teilhaushalt": "01",
+   "aemter": [
+    "01-1"
+   ],
+   "text": "57311 Wirtschaftliche Unternehmen: Ergebnis −1.924,9 (Ist 2025) · −85,9 (2026) · −55,6 (2027) · −59,4 TEUR (2030); 2026→2027 +30,3 TEUR (+35,3 %) (S. 301). [E] Pflicht im Ob, Umfang gestaltbar. [Muster] Plan weit vom Ist.",
+   "relevant": false,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "57511": {
+   "teilhaushalt": "05",
+   "aemter": [
+    "05-1"
+   ],
+   "text": "57511 Tourismus: Ergebnis −244,7 (Ist 2025) · −654,6 (2026) · −591,6 (2027) · −584,6 TEUR (2030); 2026→2027 +63,0 TEUR (+9,6 %) – relevant nach E-011 (S. 531). [E] freiwillig. [Muster] Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Plan weit vom Ist"
+   ]
+  },
+  "61111": {
+   "teilhaushalt": "10",
+   "aemter": [
+    "10"
+   ],
+   "text": "61111 Steuern, allgemeine Zuweisungen, allgemeine Umlagen: Ergebnis 232.544,4 (Ist 2025) · 186.422,9 (2026) · 200.790,9 (2027) · 204.127,7 TEUR (2030); 2026→2027 +14.368,0 TEUR (+7,7 %) – relevant nach E-011 (S. 765). [E] Deckungsmittel (keine Aufgabe). [Muster] Spitze im Planjahr, Plan weit vom Ist.",
+   "relevant": true,
+   "muster": [
+    "Spitze im Planjahr",
+    "Plan weit vom Ist"
+   ]
+  },
+  "61211": {
+   "teilhaushalt": "10",
+   "aemter": [
+    "10"
+   ],
+   "text": "61211 Sonstige allgemeine Finanzwirtschaft: Ergebnis 842,0 (Ist 2025) · 1.642,2 (2026) · 961,9 (2027) · −2.288,1 TEUR (2030); 2026→2027 −680,3 TEUR (−41,4 %) – relevant nach E-011 (S. 767). [E] Deckungsmittel (keine Aufgabe).",
+   "relevant": true,
+   "muster": []
+  }
+ }
+}

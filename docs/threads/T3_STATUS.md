@@ -17,7 +17,8 @@
   03.12.2026): je Einheit ein Absatz (Kernaussage, Treiber, Gegenbewegung, Finanzplanung, Auffälligkeit [Muster]), Zahlen in
   ganzen Sätzen, Beträge ab 1 Mio. EUR mit einer Nachkommastelle. Neuer **Faktencheck** je Einheit als Dreizeilenblock
   (Aussage wörtlich, Zahlen, Bewertung) mit den Stufen bestätigt/teilweise/widersprüchlich/nicht belegt/keine Aussage:
-  12 Aussagen, davon 6 bestätigt, 4 teilweise, 1 widersprüchlich (UMA S. 81), 1 nicht belegt (S. 79). Zitate in
+  12 Aussagen, davon 6 bestätigt, 5 teilweise, 1 nicht belegt (S. 79). Nach Hinweis von P: FC-07 (UMA) von widersprüchlich auf teilweise
+  (Bezug vermutlich laufender Bestand 2026); Abgrenzung Personal TH 07 (11,2 Mio. EUR) vs. Amt 07 bei T4 (11,1 Mio. EUR) ergänzt. Zitate in
   `faktencheck_zitate.csv`, wörtlich gegen den Seitentext geprüft (TABELLEN T11, Abbruch bei fehlendem Zitat).
   Neue Einheit Unterhaltsvorschuss (34111); Bewertung T3 heißt jetzt Einschätzung [KI].
 

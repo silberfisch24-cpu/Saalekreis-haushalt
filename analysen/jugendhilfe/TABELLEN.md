@@ -475,7 +475,7 @@ Die Kreisumlage ist eine allgemeine Deckungsmittel-Position; der Vergleich zeigt
 | FC-04 | HH2027_T1 S. 80 | „Insbesondere im Bereich der stationären Hilfen wirken sich zudem die gestiegenen Lebenshaltungskosten aus.“ | teilweise | ja |
 | FC-05 | HH2027_T1 S. 80 | „Darüber hinaus ist wieder ein erhöhter Hilfebedarf bei den ambulanten und stationären Hilfen zur Erziehung erkennbar.“ | teilweise | ja |
 | FC-06 | HH2027_T1 S. 80 | „Bei den Eingliederungshilfen ist festzustellen, dass das Jugendamt (Fachteam Eingliederungshilfe (EGH)) zunehmend als Ausfallbürge für die Überlastungen in bestehenden Regelsystemen, insbesondere im Schulbereich, fungiert.“ | bestätigt | ja |
-| FC-07 | HH2027_T1 S. 81 | „Die Planansätze für 2027 wurden trotz sinkender Fallzahlen nicht verändert.“ | widersprüchlich | ja |
+| FC-07 | HH2027_T1 S. 81 | „Die Planansätze für 2027 wurden trotz sinkender Fallzahlen nicht verändert.“ | teilweise | ja |
 | FC-08 | HH2027_T1 S. 81 | „Die entstehenden Kosten für die Leistungen der Jugendhilfe für die UMA (inkl. Volljähriger) und auch die Dolmetscherkosten werden vom Land erstattet.“ | bestätigt | ja |
 | FC-09 | HH2027_T1 S. 76 | „Die Planansätze für die Erstattung der Elternbeiträge mussten auch für 2027 erhöht werden.“ | bestätigt | ja |
 | FC-10 | HH2027_T1 S. 76 | „Dennoch fallen die Planansätze für das Jahr 2027 in beiden Bereichen geringer aus.“ | bestätigt | ja |

@@ -1,5 +1,10 @@
 # Übergabe: Weiterarbeit im claude.ai-Projekt (Leitstand T0)
 
+> ⚠️ **Historisch, überholt (Stand 03.12.2026).** Dieses Dokument beschreibt die Übergabe aus dem Frühstart (ein einzelner
+> claude.ai-Chat). Es gilt nicht mehr: Das Projekt läuft als Claude-Projekt mit Koordinator und ausführenden Threads
+> (E-006), Quellen kommen per GitHub-Upload (E-008), Fokus ist HH 2027 (E-007).
+> Aktuell maßgeblich: `docs/00_PROJEKTAUFTRAG.md`, `docs/01_PHASENPLAN.md`, `docs/threads/00_THREAD_PROTOKOLL.md`.
+
 **Stand:** 02.12.2026, Version v0.1 · Repo: `silberfisch24-cpu/saalekreis-haushalt`
 
 ## 1. claude.ai-Projekt einrichten

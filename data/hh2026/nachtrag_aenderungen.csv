@@ -1,0 +1,84 @@
+dokument_id,seite,abschnitt,budget_kz,produkt_nr,sachkonto,massnahme_nr,erlaeuterung,zeilentyp,plan_alt,neu_e,diff_e,neu_a,diff_a
+HH2026_NT1,20,Ergebnisplan,03-2,12261,545200,,Mehrbedarf Erstattungen an den Bund,Detail,85000.0,0.0,0.0,120000.0,35000.0
+HH2026_NT1,20,Ergebnisplan,04,24322,543104,,Minderausgaben durch Vertragsanpassung der Telekommunikationsverträge,Detail,197500.0,0.0,0.0,100000.0,-97500.0
+HH2026_NT1,20,Ergebnisplan,05-1,57511,531200,,Zuschüsse an Gemeinden i.R. der Investitionsinitiative Radwege,Detail,0.0,0.0,0.0,350000.0,350000.0
+HH2026_NT1,20,Ergebnisplan,05-2,25213,527113,13.0162,Dauerausstellung Imkerei -> Umsetzung in Investition,Detail,50000.0,0.0,0.0,0.0,-50000.0
+HH2026_NT1,20,Ergebnisplan,05-2,25213,414107,13.0162,Dauerausstellung Imkerei -> Umsetzung in Investition,Detail,25000.0,0.0,-25000.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-1,33111,531830,,Zuschuss Frauenschutzhaus (Erhöhung gemäß KT-Beschluss vom 10.12.2025),Detail,99000.0,0.0,0.0,106500.0,7500.0
+HH2026_NT1,20,Ergebnisplan,06-1,34511,448003,13.0003,Minderung Bundesbeteiligung BuT,Detail,860100.0,834300.0,-25800.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-3,35172,448106,13.0170,Förderung von Investitionen im Frauenschutzhaus Merseburg,Detail,0.0,26900.0,26900.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-3,35172,531809,13.0170,Förderung von Investitionen im Frauenschutzhaus Merseburg,Detail,0.0,0.0,0.0,26900.0,26900.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,414107,14.0001,Zuweisung § 8 ÖPNV,Detail,3500000.0,4499500.0,999500.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,414107,14.0008,Zuweisungen ÖPNV-Landesnetz L 728,Detail,510000.0,499000.0,-11000.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,414107,14.0016,Zuweisungen ÖPNV-Landesnetz L 350,Detail,510000.0,548000.0,38000.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,414107,14.0022,Zuweisungen ÖPNV-Landesnetz L 330,Detail,501000.0,517000.0,16000.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,414107,14.0026,Zuweisungen ÖPNV-Landesnetz Neuaufnahme der Linie L 312,Detail,0.0,128000.0,128000.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,414114,14.0025,Zuweisung ÖPNV - Investitionen HAVAG,Detail,,1333400.0,1333400.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,531500,14.0003,Kostenerhöhung - Durchführung des ÖPNV (PNVG),Detail,8064000.0,0.0,0.0,9164000.0,1100000.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,531602,14.0024,Zuweisung ÖPNV - Investitionen HAVAG,Detail,3092800.0,0.0,0.0,3344300.0,251500.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,531602,14.0025,Zuweisung ÖPNV - Investitionen HAVAG,Detail,,0.0,0.0,1333400.0,1333400.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,531700,14.0005,Kostenerhöhung - Durchführung des ÖPNV (OBS),Detail,8000000.0,0.0,0.0,9000000.0,1000000.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,531500,14.0008,Zuweisungen ÖPNV-Landesnetz L 728,Detail,510000.0,0.0,0.0,499000.0,-11000.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,531700,14.0016,Zuweisungen ÖPNV-Landesnetz L 350,Detail,510000.0,0.0,0.0,548000.0,38000.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,531700,14.0022,Zuweisungen ÖPNV-Landesnetz L 330,Detail,501000.0,0.0,0.0,517000.0,16000.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,531700,14.0026,Zuweisungen ÖPNV-Landesnetz Neuaufnahme der Linie L 312,Detail,0.0,0.0,0.0,128000.0,128000.0
+HH2026_NT1,20,Ergebnisplan,06-4,31211,419100,,Minderung Bundesbeteiligung KdU,Detail,19882400.0,19285800.0,-596600.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-4,31261,448003,13.0003,Minderung Bundesbeteiligung BuT,Detail,1704300.0,1653200.0,-51100.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-4,31211,546100,,Einsparung KdU,Detail,31660000.0,0.0,0.0,30710000.0,-950000.0
+HH2026_NT1,20,Ergebnisplan,07,36321,533200,51,"Mehrbedarf Kinder-, Jugend-/Familienhilfe",Detail,1000000.0,0.0,0.0,1200000.0,200000.0
+HH2026_NT1,20,Ergebnisplan,07,36331,533200,51,Mehrbedarf Hilfen zur Erziehung,Detail,16000000.0,0.0,0.0,17930000.0,1930000.0
+HH2026_NT1,20,Ergebnisplan,07,36341,533200,51,Mehrbedarf Hilfen für junge Volljährige,Detail,350000.0,0.0,0.0,700000.0,350000.0
+HH2026_NT1,20,Ergebnisplan,07,36343,533100,51.0031,Mehrbedarf Eingliederungshilfe,Detail,2800000.0,0.0,0.0,3530000.0,730000.0
+HH2026_NT1,20,Ergebnisplan,09-1,52111,431101,,Mehrerträge durch große Bauvorhaben,Detail,2000000.0,2500000.0,500000.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,09-1,52111,529117,,Mehrbedarf Ersatzvornahmen i.R. Gefahrenabwehr,Detail,100000.0,0.0,0.0,250000.0,150000.0
+HH2026_NT1,21,Ergebnisplan,09-2,54211,522100,02.0000,"Mehrbedarf Straßenmeisterei, Schneezäune",Detail,2860000.0,0.0,0.0,3100000.0,240000.0
+HH2026_NT1,21,Ergebnisplan,10,61211,461700,,Mehrerträge Zinsen,Detail,800000.0,1300000.0,500000.0,0.0,0.0
+HH2026_NT1,21,Ergebnisplan,99-1,11141,501999,,Reduzierung Personalbudget,Detail,0.0,0.0,0.0,0.0,-1000000.0
+HH2026_NT1,21,Ergebnisplan,WE,,458200,,Auflösung Rückstellung Werterhaltung,Detail,0.0,1425700.0,1425700.0,0.0,0.0
+HH2026_NT1,21,Ergebnisplan,WE,,414107,13.00104,Fördermittel ÖGD-Pakt Werterhaltung,Detail,232300.0,27300.0,-205000.0,0.0,0.0
+HH2026_NT1,21,Ergebnisplan,WE,,5211*,,Mehrbedarf Werterhaltung,Detail,9698600.0,0.0,0.0,10630000.0,931400.0
+HH2026_NT1,21,Ergebnisplan,,,,,Veränderung durch Nachtrag,Summe,,,4053000.0,,6709200.0
+HH2026_NT1,21,Ergebnisplan,,,,,Veränderung Jahresergebnis Nachtrag,Summe,,,,,-2656200.0
+HH2026_NT1,21,Ergebnisplan,,,,,Jahresergebnis Nachtrag,Summe,-35456100.0,,,,-38112300.0
+HH2026_NT1,22,Investitionsplan,01-1,53611,Q234000,13.0135,"Breitband FÖMI Beratungsleistungen ""Graue Flecken 26""",Detail,200000.0,0.0,-200000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,01-1,53611,Q014100,13.0135,"Breitband Beratungsleistungen ""Graue Flecken 26""",Detail,200000.0,0.0,0.0,25000.0,-175000.0
+HH2026_NT1,22,Investitionsplan,05-2,25213,Q082100,13.0162,Dauerausstellung Imkerei -> Umsetzung aus Ergebnishaushalt,Detail,0.0,0.0,0.0,50000.0,50000.0
+HH2026_NT1,22,Investitionsplan,05-2,25213,Q234100,13.0162,Dauerausstellung Imkerei -> Umsetzung aus Ergebnishaushalt,Detail,0.0,25000.0,25000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,04,24321,Q073100,06,Schließanlagen verschiedene Einrichtungen,Detail,0.0,0.0,0.0,180000.0,180000.0
+HH2026_NT1,22,Investitionsplan,04,22116,Q082200,06,Garderobenschränke - Brandschutz,Detail,0.0,0.0,0.0,70000.0,70000.0
+HH2026_NT1,22,Investitionsplan,99-4,11171,Q096100,01.0219,Neubau Fahrzeughalle FTZ,Detail,1450000.0,0.0,0.0,150000.0,-1300000.0
+HH2026_NT1,22,Investitionsplan,99-4,11171,Q234600,01.0219,Sondervermögen Infrastruktur,Detail,0.0,150000.0,150000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,99-4,11171,Q096100,01.0419,"FTZ Blösien, Neubau Rechenzentrum einschl. Außenanlagen",Detail,3350000.0,0.0,0.0,0.0,-3350000.0
+HH2026_NT1,22,Investitionsplan,99-4,11171,Q096100,13.00104,Errichtung Norstromaggregat Oberaltenburg (aus Werterhaltung),Detail,0.0,0.0,0.0,205000.0,205000.0
+HH2026_NT1,22,Investitionsplan,99-4,11171,Q234100,13.00104,FöMi ÖGD-Pakt,Detail,0.0,205000.0,205000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,99-4,21615,Q096100,01.0132,"SekS Leuna, Sanierung ungenutzter schulischer Gebäudeteil",Detail,5000000.0,0.0,0.0,0.0,-5000000.0
+HH2026_NT1,22,Investitionsplan,99-4,21615,Q234600,01.0132,Sondervermögen Infrastruktur,Detail,0.0,150000.0,150000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,99-4,21616,Q096100,01.0733,"SekS Braunsbedra, Erneuerung Kunststoffbelag (Umsetzung in Werterhaltung)",Detail,360000.0,0.0,0.0,0.0,-360000.0
+HH2026_NT1,22,Investitionsplan,99-4,21616,Q234100,01.0733,FöMi abgelehnt,Detail,305000.0,0.0,-305000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,99-4,21625,Q096100,01.0540,"SekS Wallwitz, Neubau 1-Feld-Sporthalle",Detail,0.0,0.0,0.0,200000.0,200000.0
+HH2026_NT1,22,Investitionsplan,99-4,21714,Q096100,01.0144,"Burggym. Wettin, Ausbau 1. BA Mittelburg",Detail,0.0,0.0,0.0,36100.0,36100.0
+HH2026_NT1,22,Investitionsplan,99-4,21714,Q234600,01.0944,Sondervermögen Infrastruktur,Detail,0.0,1200000.0,1200000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,99-4,21715,Q096100,01.0645,Landsberg - Neubau Kapazitätaserweiterung Klassenräume,Detail,500000.0,0.0,0.0,0.0,-500000.0
+HH2026_NT1,22,Investitionsplan,99-4,22117,Q096100,01.0851,Landsberg - Neubau Kapazitätaserweiterung Klassenräume,Detail,0.0,0.0,0.0,500000.0,500000.0
+HH2026_NT1,22,Investitionsplan,99-4,22118,Q096100,01.0263,Ersatzneubau Förderschule GE,Detail,2400000.0,0.0,0.0,100000.0,-2300000.0
+HH2026_NT1,22,Investitionsplan,99-4,42415,Q096100,01.0360,"Mehrzweckhalle Landsberg, Erneuerung Hallenboden, Verschiebung auf 27/28",Detail,40000.0,0.0,0.0,0.0,-40000.0
+HH2026_NT1,22,Investitionsplan,99-4,42415,Q096100,01.0360,FöMi-Antrag abgelehnt,Detail,20000.0,0.0,-20000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,99-4,54211,Q096200,02.0002,K 2064 Kütten,Detail,0.0,0.0,0.0,865000.0,865000.0
+HH2026_NT1,22,Investitionsplan,99-4,54211,Q234600,02.0002,Sondervermögen Infrastruktur,Detail,0.0,500000.0,500000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,99-4,54211,Q096200,02.0003,K 2065 Möhstinsdorf,Detail,0.0,0.0,0.0,1082000.0,1082000.0
+HH2026_NT1,22,Investitionsplan,99-4,54211,Q234600,02.0003,Sondervermögen Infrastruktur,Detail,0.0,525700.0,525700.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,99-4,54211,Q096200,02.0007,K 2110 FS Domnitz,Detail,0.0,0.0,0.0,1000000.0,1000000.0
+HH2026_NT1,22,Investitionsplan,99-4,54211,Q234600,02.0007,Sondervermögen Infrastruktur,Detail,0.0,550000.0,550000.0,0.0,0.0
+HH2026_NT1,22,Investitionsplan,99-4,54211,Q096200,02.0047,K 2149 Etzdorf,Detail,0.0,0.0,0.0,800000.0,800000.0
+HH2026_NT1,22,Investitionsplan,99-4,54211,Q234600,02.0047,Sondervermögen Infrastruktur,Detail,0.0,470000.0,470000.0,0.0,0.0
+HH2026_NT1,23,Investitionsplan,99-4,54211,Q096200,02.0048,K 2150 Holleben,Detail,0.0,0.0,0.0,1645300.0,1645300.0
+HH2026_NT1,23,Investitionsplan,99-4,54211,Q234600,02.0048,Sondervermögen Infrastruktur,Detail,0.0,857000.0,857000.0,0.0,0.0
+HH2026_NT1,23,Investitionsplan,99-4,54211,Q096200,02.0082,K 2272 B180 - Gatterstädt - LK Grenze MSH,Detail,553000.0,0.0,0.0,1000000.0,447000.0
+HH2026_NT1,23,Investitionsplan,99-4,54211,Q234600,02.0082,Sondervermögen Infrastruktur,Detail,0.0,553000.0,553000.0,0.0,0.0
+HH2026_NT1,23,Investitionsplan,,,,,Veränderung durch Nachtrag,Summe,,,4660700.0,,-5944600.0
+HH2026_NT1,23,Investitionsplan,,,,,Veränderung Investitionstätigkeit Nachtrag,Summe,,,,,10605300.0
+HH2026_NT1,23,Investitionsplan,,,,,Saldo aus Investitionstätigkeit Nachtrag,Summe,-15337900.0,,10605300.0,,-4732600.0
+HH2026_NT1,23,Investitionsplan,,,,,Nachtrag Entnahme Sonderrücklage,Summe,2412000.0,,-983300.0,,1428700.0
+HH2026_NT1,24,Finanzierungstätigkeit,10,61211,692730,,Reduzierung Kreditaufnahme,Detail,9622000.0,0.0,-9622000.0,,
+HH2026_NT1,24,Finanzierungstätigkeit,,,,,Veränderung durch Nachtrag,Summe,9622000.0,0.0,-9622000.0,0.0,0.0
+HH2026_NT1,24,Finanzierungstätigkeit,,,,,Saldo aus Finanzierungstätigkeit Nachtrag,Summe,9622000.0,0.0,-9622000.0,0.0,0.0

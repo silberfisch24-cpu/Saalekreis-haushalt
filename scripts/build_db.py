@@ -165,6 +165,26 @@ def load_werte(con):
                     (r["dokument_id"], int(r["seite"]), PLANJAHR, "Entwurf", PLANSTAND, r["abschnitt"], r["teil"],
                      n(r["budget_kz"]), n(r["produkt_nr"]), n(r["sachkonto"]), n(r["massnahme_nr"]), n(r["erlaeuterung"]),
                      float(r["planentwurf"]), float(r["plan_neu"]), float(r["differenz"]), r["zeilentyp"]))
+    # Nachtrag (2026: 1. Nachtrag BV 973/2026) als Änderungsebene über dem Beschluss; je Zeile getrennt nach
+    # Ertrag/Einzahlung und Aufwand/Auszahlung. Plan nach Nachtrag je Konto: Sicht v_nachtrag_konto.
+    if (D / "nachtrag_aenderungen.csv").exists():
+        f = lambda x: float(x) if x not in ("", None) else None
+        for r in rows("nachtrag_aenderungen.csv"):
+            te, ta = TEILE_NT[r["abschnitt"]]
+            if r["zeilentyp"] == "Summe" and not r["erlaeuterung"].startswith("Veränderung durch Nachtrag"):
+                continue
+            for teil, neu, diff in ((te, f(r["neu_e"]), f(r["diff_e"])), (ta, f(r["neu_a"]), f(r["diff_a"]))):
+                if not (neu or diff):
+                    continue
+                alt = None if r["zeilentyp"] == "Summe" else (f(r["plan_alt"]) or 0.0)
+                con.execute("""INSERT INTO planaenderung VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                            (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, "Nachtrag1", r["abschnitt"], teil,
+                             n(r["budget_kz"]), n(r["produkt_nr"]), n(r["sachkonto"]), n(r["massnahme_nr"]),
+                             n(r["erlaeuterung"]), alt, neu, diff, r["zeilentyp"]))
+
+
+TEILE_NT = {"Ergebnisplan": ("Erträge", "Aufwendungen"), "Investitionsplan": ("Einzahlungen", "Auszahlungen"),
+            "Finanzierungstätigkeit": ("Einzahlungen", "Auszahlungen")}
 
 
 def load_stellen(con):

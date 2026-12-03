@@ -402,3 +402,17 @@ JOIN anlage_zeile a ON a.zeile_id = w.anlage_zeile_id AND a.zeilentyp = 'Detail'
      AND a.anlage IN ('Anl1_Zuschuesse','Anl2_Erhaltung','Anl3_Investitionen','Anl4_BeweglichesAV')
 JOIN v_ort_objekt g ON g.objekt_typ = 'anlage_zeile' AND g.objekt_id = CAST(a.zeile_id AS TEXT)
 GROUP BY g.gemeinde, a.anlage, richtung, w.jahr, w.art;
+
+-- Plan nach Nachtrag je Konto (Ergebnisplan): Ansatz laut Beschluss + Summe der Nachtragsänderungen (planaenderung,
+-- stand_neu 'Nachtrag1'). Nur geänderte Konten; Zeilen ohne Produkt (z. B. Werterhaltung „5211*“) bleiben ohne Ansatz.
+CREATE VIEW IF NOT EXISTS v_nachtrag_konto AS
+SELECT a.planjahr, a.produkt_nr, a.sachkonto, a.teil,
+       v.betrag_eur AS ansatz_beschluss, ROUND(SUM(a.differenz), 2) AS aenderung_nachtrag,
+       ROUND(COALESCE(v.betrag_eur, 0) + SUM(a.differenz), 2) AS ansatz_nach_nachtrag,
+       ROUND(SUM(a.betrag_alt), 2) AS plan_alt_laut_nachtrag,
+       GROUP_CONCAT(a.dokument_id || ' S. ' || a.seite, '; ') AS belege, v.dokument_id AS beschluss_dokument_id, v.seite AS beschluss_seite
+FROM planaenderung a
+LEFT JOIN wert v ON v.planstand = a.stand_alt AND v.plan = 'Ergebnisplan' AND v.ebene = 'konto' AND v.anlage_zeile_id IS NULL
+     AND v.produkt_nr = a.produkt_nr AND v.sachkonto = a.sachkonto AND v.jahr = a.planjahr AND v.art = 'Ansatz'
+WHERE a.stand_neu = 'Nachtrag1' AND a.abschnitt = 'Ergebnisplan' AND a.zeilentyp = 'Detail'
+GROUP BY a.planjahr, a.produkt_nr, a.sachkonto, a.teil;

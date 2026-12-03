@@ -697,6 +697,29 @@ def vorbericht_jugendhilfe(con):
     return out
 
 
+def nachtrag(con):
+    """Nachtrag als Änderungsebene: Σ Einzeländerungen = gedruckte Zeile „Veränderung durch Nachtrag“ je Abschnitt/Seite,
+    und bei Einzelzeilen Plan neu = Plan alt + Änderung (nur Zeilen mit Plan neu)."""
+    out = []
+    if not con.execute("SELECT COUNT(*) FROM planaenderung WHERE stand_neu LIKE 'Nachtrag%'").fetchone()[0]:
+        return out
+    for ab, teil, soll, ist, dok, seite in con.execute("""
+        SELECT s.abschnitt, s.teil, s.differenz, (SELECT ROUND(SUM(d.differenz), 2) FROM planaenderung d
+               WHERE d.stand_neu = s.stand_neu AND d.abschnitt = s.abschnitt AND d.teil = s.teil AND d.zeilentyp = 'Detail'),
+               s.dokument_id, s.seite
+        FROM planaenderung s WHERE s.stand_neu LIKE 'Nachtrag%' AND s.zeilentyp = 'Summe'"""):
+        out.append(_r("Summenprüfung", f"Nachtrag {ab} {teil}: Σ Änderungen = „Veränderung durch Nachtrag“",
+                      abs((ist or 0) - soll) < 0.5, f"gedruckt {soll:,.0f}, Summe Einzelzeilen {ist or 0:,.0f}",
+                      dokument_id=dok, seite=seite))
+    bad = con.execute("""SELECT dokument_id, seite, produkt_nr, sachkonto, massnahme_nr FROM planaenderung
+        WHERE stand_neu LIKE 'Nachtrag%' AND zeilentyp = 'Detail' AND betrag_neu IS NOT NULL AND betrag_neu <> 0
+          AND betrag_alt IS NOT NULL AND ABS(betrag_alt + differenz - betrag_neu) > 0.5""").fetchall()
+    n = con.execute("""SELECT COUNT(*) FROM planaenderung WHERE stand_neu LIKE 'Nachtrag%' AND zeilentyp = 'Detail'""").fetchone()[0]
+    out.append(_r("Summenprüfung", "Nachtrag Einzelzeilen: Plan neu = Plan alt + Änderung", not bad,
+                  f"{n} Zeilen, Abweichungen: {bad[:5]}", dokument_id=f"HH{PJ}_NT1"))
+    return out
+
+
 PJ, T1 = 2027, "HH2027_T1"  # Planjahr der geprüften DB; wird in alle_pruefungen aus der DB gesetzt
 
 
@@ -707,7 +730,7 @@ def alle_pruefungen(con):
     res = []
     for fn in (ergebnisplan_identitaeten, summen_hierarchie, finanzplan_identitaeten, abgleich_vorlage, abgleich_anl2,
                stellenplan, vollstaendigkeit, anlagen, anlagen_summen, massnahmen_zuordnung, aemter, geografie_aufgabenart, vorbericht_jugendhilfe,
-               befunde_quelle):
+               befunde_quelle, nachtrag):
         res.extend(fn(con))
     return res
 

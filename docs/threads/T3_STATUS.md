@@ -1,8 +1,44 @@
 # T3 – Status
 
-**Stand:** –
+**Stand:** 03.12.2026 · Thread „T3 – Analyse Jugendhilfe“ · Branch `claude/project-thread-21oyrv`
+
 ## Erledigt
+- Briefing Jugendhilfe HH 2027, **Abschnitt 1** (E-009): Entwicklung aus den Vergleichsspalten des Plans 2027 (Ergebnis 2025,
+  Ansatz 2026/2027, Finanzplanung 2028–2030), jede Zahl mit `dokument_id` und Seite; Fakt / Rechnung / Einstufung T5 / Bewertung getrennt.
+- Abfragen (`abfragen.sql`) und reproduzierbare Auswertung (`auswertung.py`): Teilhaushalt 07, 17 Produkte, 14 Hilfearten mit
+  Fallzahl, Aufwand je Fall und Zerlegung Mengen-/Preiseffekt (E-011), Erstattungen und Netto (Vorbericht S. 81), Kita 36111,
+  Größenvergleich Kreisumlage, Stellen und Personalaufwand, Muster- und Stimmigkeitsprüfungen.
+
 ## Ergebnisse (Dateien)
-## Befunde (→ T0)
+| Datei | Inhalt |
+|---|---|
+| `analysen/jugendhilfe/BERICHT.md` | Briefing-Abschnitt 1 mit Kernaussagen, Belegen, Befunden, gekennzeichneter Bewertung |
+| `analysen/jugendhilfe/TABELLEN.md` | alle Tabellen T1–T10 mit Belegspalte (maschinell erzeugt) |
+| `analysen/jugendhilfe/abfragen.sql` | benannte SQL-Abfragen auf `db/haushalt.sqlite` |
+| `analysen/jugendhilfe/auswertung.py` | Auswertung: `python3 -I analysen/jugendhilfe/auswertung.py` |
+| `analysen/jugendhilfe/out/*.csv` | Hilfearten, Zerlegung, Produkte, Vorbericht S. 81, Stellen, Befunde |
+| `analysen/jugendhilfe/out/jugendhilfe_atlas.json` | Datenpaket für die Ansicht „Schwerpunkt Jugendhilfe“ im Haushaltsatlas (T2) |
+
+## Befunde (→ T0, für `docs/05_OFFENE_PUNKTE.md`)
+Fakten aus der Quelle, keine Bewertung. Details: `analysen/jugendhilfe/out/befunde.csv`.
+1. HH2027_T1 S. 645: Aufwand ambulante HzE 2027 „6.928.000“ ohne Minuszeichen (Druckfehler; Betrag ist Aufwand).
+2. HH2027_T1 S. 649: Kopf der UMA-Kennzahl 2024–2029 statt 2025–2030; Kennzahl 6.330 €/Monat passt nur 2026 zu Fallzahl und Aufwand
+   (2027: +19,9 %, 2025: −17,5 %).
+3. HH2027_T1 S. 628 vs. S. 76: Kita-Elternbeiträge 2029/2030 Produktblatt 1.400 Kinder, Vorbericht 1.350 (Aufwand gleich).
+4. HH2027_T1 S. 625 vs. S. 74: UVG Kosten je Zahlfall 2029 Produktblatt 4.603 €, Vorbericht 4.630,00 €.
+5. Vorbericht S. 81 vs. Produktblätter Ist 2025: vier kleine Abweichungen (Pflegekinder, Inobhutnahmen; max. 601 €).
+6. HH2027_T1 S. 15: Produkt 36363 gehört zum Teilhaushalt 07, ist aber keinem Berechtigungsbudget zugeordnet.
+7. Vorbericht S. 81: Text „trotz sinkender Fallzahlen“ (UMA) vs. Fallzahl 55 → 66 (S. 649).
+8. Kreisumlage 61111.418200 Ergebnis 2025 177.070,3 TEUR bei Schlüsselzuweisungen 0 (S. 765): Vergleichbarkeit mit den Ansätzen
+   2026 ff. klären (T2/T0), bevor Zeitreihen ab 2025 gebildet werden.
+
 ## Nächster Schritt
+- Ansicht „Schwerpunkt Jugendhilfe“ im Haushaltsatlas mit T2 abstimmen (Datenpaket liegt vor).
+- `docs/06_RECHTSGRUNDLAGEN.md` nach Merge (Thread R) für knappe Rechtsbezüge einarbeiten.
+- Abschnitt 2 / Entscheidungsspur Jugendhilfe 2024–2027 (E-013), sobald Christian die Vorjahres-PDFs freigibt (E-007).
+
 ## Anfragen an andere Threads
+- **T2:** (a) Tabelle Vorbericht S. 81 (Hilfearten mit Erträgen, Ist 2023–2025, Plan 2026–2030) und die Kennzahltabellen S. 74/76
+  als `kennzahl` (tabelle „Vorbericht Jugendhilfe“) in die DB übernehmen; Parser-Vorlage in `auswertung.py`.
+  (b) Ansicht „Schwerpunkt Jugendhilfe“ im Haushaltsatlas aus `out/jugendhilfe_atlas.json` oder direkt aus der DB.
+  (c) Befunde 1–6 in `pruefung` aufnehmen.

@@ -1,0 +1,2866 @@
+{
+ "titel": "Schwerpunkt Jugendhilfe (Budget 07) – HH 2027, Vergleichsspalten",
+ "quelle": "db/haushalt.sqlite, Planstand Vorlage (BV 062/2026)",
+ "jahre": [
+  2025,
+  2026,
+  2027,
+  2028,
+  2029,
+  2030
+ ],
+ "art": {
+  "2025": "Ergebnis",
+  "2026": "Ansatz",
+  "2027": "Ansatz",
+  "2028": "Finanzplanung",
+  "2029": "Finanzplanung",
+  "2030": "Finanzplanung"
+ },
+ "hilfearten": [
+  {
+   "kurz": "HzE-amb",
+   "name": "HzE ambulant (36331)",
+   "produkt": "36331",
+   "seiten": [
+    645
+   ],
+   "reihe": {
+    "2025": {
+     "f": 265.0,
+     "a": 5650077.0,
+     "k": 21321.04528301887,
+     "kd": 1777.0,
+     "abw": 0.01385821821543317
+    },
+    "2026": {
+     "f": 284.0,
+     "a": 6228000.0,
+     "k": 21929.577464788734,
+     "kd": 1827.0,
+     "abw": -0.025433526011560695
+    },
+    "2027": {
+     "f": 280.0,
+     "a": 6928000.0,
+     "k": 24742.85714285714,
+     "kd": 2062.0,
+     "abw": 0.004618937644341801
+    },
+    "2028": {
+     "f": 280.0,
+     "a": 6952000.0,
+     "k": 24828.571428571428,
+     "kd": 2069.0,
+     "abw": -0.0023014959723820483
+    },
+    "2029": {
+     "f": 280.0,
+     "a": 6976000.0,
+     "k": 24914.285714285714,
+     "kd": 2076.0,
+     "abw": -0.009174311926605505
+    },
+    "2030": {
+     "f": 280.0,
+     "a": 7003000.0,
+     "k": 25010.714285714286,
+     "kd": 2084.0,
+     "abw": -0.010852491789233186
+    }
+   }
+  },
+  {
+   "kurz": "HzE-stat",
+   "name": "HzE stationär (§ 34 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "seiten": [
+    645
+   ],
+   "reihe": {
+    "2025": {
+     "f": 247.0,
+     "a": 19339355.0,
+     "k": 78296.98380566802,
+     "kd": 6525.0,
+     "abw": 0.0038522484333112458
+    },
+    "2026": {
+     "f": 242.0,
+     "a": 22530000.0,
+     "k": 93099.17355371901,
+     "kd": 7758.0,
+     "abw": -0.0034087882822902795
+    },
+    "2027": {
+     "f": 268.0,
+     "a": 24500000.0,
+     "k": 91417.9104477612,
+     "kd": 7618.0,
+     "abw": -0.002089795918367347
+    },
+    "2028": {
+     "f": 268.0,
+     "a": 26630000.0,
+     "k": 99365.67164179105,
+     "kd": 8280.0,
+     "abw": -0.005707848291400676
+    },
+    "2029": {
+     "f": 268.0,
+     "a": 29250000.0,
+     "k": 109141.79104477612,
+     "kd": 9095.0,
+     "abw": -0.0016410256410256412
+    },
+    "2030": {
+     "f": 268.0,
+     "a": 32190000.0,
+     "k": 120111.94029850746,
+     "kd": 10009.0,
+     "abw": -0.0032805219012115566
+    }
+   }
+  },
+  {
+   "kurz": "HzE-pfl",
+   "name": "Vollzeitpflege minderjährig (§ 33 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "seiten": [
+    645
+   ],
+   "reihe": {
+    "2025": {
+     "f": 225.0,
+     "a": 4328225.0,
+     "k": 19236.555555555555,
+     "kd": 1603.0,
+     "abw": -0.002888019915785339
+    },
+    "2026": {
+     "f": 247.0,
+     "a": 4302000.0,
+     "k": 17417.004048582996,
+     "kd": 1451.0,
+     "abw": -0.028730822873082287
+    },
+    "2027": {
+     "f": 218.0,
+     "a": 4392000.0,
+     "k": 20146.788990825688,
+     "kd": 1679.0,
+     "abw": 0.006010928961748634
+    },
+    "2028": {
+     "f": 218.0,
+     "a": 4570000.0,
+     "k": 20963.302752293577,
+     "kd": 1747.0,
+     "abw": 0.003326039387308534
+    },
+    "2029": {
+     "f": 218.0,
+     "a": 4757000.0,
+     "k": 21821.10091743119,
+     "kd": 1818.0,
+     "abw": -0.02337607735968047
+    },
+    "2030": {
+     "f": 218.0,
+     "a": 4952000.0,
+     "k": 22715.596330275228,
+     "kd": 1893.0,
+     "abw": 0.0017770597738287562
+    }
+   }
+  },
+  {
+   "kurz": "JV-amb",
+   "name": "Junge Volljährige ambulant (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "seiten": [
+    652
+   ],
+   "reihe": {
+    "2025": {
+     "f": 19.0,
+     "a": 274458.0,
+     "k": 14445.157894736842,
+     "kd": 1204.0,
+     "abw": 0.01967514155171283
+    },
+    "2026": {
+     "f": 22.0,
+     "a": 370000.0,
+     "k": 16818.18181818182,
+     "kd": 1402.0,
+     "abw": 0.034594594594594595
+    },
+    "2027": {
+     "f": 19.0,
+     "a": 260000.0,
+     "k": 13684.21052631579,
+     "kd": 1140.0,
+     "abw": -0.03076923076923077
+    },
+    "2028": {
+     "f": 19.0,
+     "a": 310000.0,
+     "k": 16315.78947368421,
+     "kd": 1360.0,
+     "abw": 0.025806451612903226
+    },
+    "2029": {
+     "f": 19.0,
+     "a": 310000.0,
+     "k": 16315.78947368421,
+     "kd": 1360.0,
+     "abw": 0.025806451612903226
+    },
+    "2030": {
+     "f": 19.0,
+     "a": 310000.0,
+     "k": 16315.78947368421,
+     "kd": 1360.0,
+     "abw": 0.025806451612903226
+    }
+   }
+  },
+  {
+   "kurz": "JV-stat",
+   "name": "Junge Volljährige stationär (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "seiten": [
+    652
+   ],
+   "reihe": {
+    "2025": {
+     "f": 15.0,
+     "a": 908926.0,
+     "k": 60595.066666666666,
+     "kd": 5050.0,
+     "abw": 0.008141476863903112
+    },
+    "2026": {
+     "f": 15.0,
+     "a": 1315000.0,
+     "k": 87666.66666666667,
+     "kd": 7306.0,
+     "abw": 0.006083650190114068
+    },
+    "2027": {
+     "f": 19.0,
+     "a": 1565000.0,
+     "k": 82368.42105263157,
+     "kd": 6864.0,
+     "abw": -0.0005111821086261981
+    },
+    "2028": {
+     "f": 19.0,
+     "a": 1565000.0,
+     "k": 82368.42105263157,
+     "kd": 6864.0,
+     "abw": -0.0005111821086261981
+    },
+    "2029": {
+     "f": 19.0,
+     "a": 1565000.0,
+     "k": 82368.42105263157,
+     "kd": 6864.0,
+     "abw": -0.0005111821086261981
+    },
+    "2030": {
+     "f": 19.0,
+     "a": 1565000.0,
+     "k": 82368.42105263157,
+     "kd": 6864.0,
+     "abw": -0.0005111821086261981
+    }
+   }
+  },
+  {
+   "kurz": "JV-pfl",
+   "name": "Junge Volljährige Vollzeitpflege",
+   "produkt": "36341",
+   "seiten": [
+    652
+   ],
+   "reihe": {
+    "2025": {
+     "f": 10.0,
+     "a": 167560.0,
+     "k": 16756.0,
+     "kd": 1396.0,
+     "abw": -0.023872045834328
+    },
+    "2026": {
+     "f": 9.0,
+     "a": 175000.0,
+     "k": 19444.444444444445,
+     "kd": 1620.0,
+     "abw": -0.022857142857142857
+    },
+    "2027": {
+     "f": 9.0,
+     "a": 195000.0,
+     "k": 21666.666666666668,
+     "kd": 1806.0,
+     "abw": 0.024615384615384615
+    },
+    "2028": {
+     "f": 9.0,
+     "a": 205000.0,
+     "k": 22777.777777777777,
+     "kd": 1898.0,
+     "abw": -0.007804878048780488
+    },
+    "2029": {
+     "f": 9.0,
+     "a": 215000.0,
+     "k": 23888.88888888889,
+     "kd": 1991.0,
+     "abw": 0.013023255813953487
+    },
+    "2030": {
+     "f": 9.0,
+     "a": 225000.0,
+     "k": 25000.0,
+     "kd": 2083.0,
+     "abw": -0.016
+    }
+   }
+  },
+  {
+   "kurz": "EGH-amb",
+   "name": "Eingliederungshilfe ambulant (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "seiten": [
+    658
+   ],
+   "reihe": {
+    "2025": {
+     "f": 135.0,
+     "a": 2740979.0,
+     "k": 20303.548148148147,
+     "kd": 1692.0,
+     "abw": 0.002225482209093904
+    },
+    "2026": {
+     "f": 132.0,
+     "a": 3530000.0,
+     "k": 26742.424242424244,
+     "kd": 2229.0,
+     "abw": 0.020849858356940507
+    },
+    "2027": {
+     "f": 155.0,
+     "a": 4200000.0,
+     "k": 27096.774193548386,
+     "kd": 2258.0,
+     "abw": -0.002857142857142857
+    },
+    "2028": {
+     "f": 155.0,
+     "a": 4200000.0,
+     "k": 27096.774193548386,
+     "kd": 2258.0,
+     "abw": -0.002857142857142857
+    },
+    "2029": {
+     "f": 150.0,
+     "a": 4200000.0,
+     "k": 28000.0,
+     "kd": 2333.0,
+     "abw": -0.014285714285714287
+    },
+    "2030": {
+     "f": 150.0,
+     "a": 4200000.0,
+     "k": 28000.0,
+     "kd": 2333.0,
+     "abw": -0.014285714285714287
+    }
+   }
+  },
+  {
+   "kurz": "EGH-stat",
+   "name": "Eingliederungshilfe stationär (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "seiten": [
+    658
+   ],
+   "reihe": {
+    "2025": {
+     "f": 31.0,
+     "a": 3096325.0,
+     "k": 99881.45161290323,
+     "kd": 8323.0,
+     "abw": -0.005458083373030932
+    },
+    "2026": {
+     "f": 31.0,
+     "a": 3275000.0,
+     "k": 105645.16129032258,
+     "kd": 8804.0,
+     "abw": 0.0026870229007633587
+    },
+    "2027": {
+     "f": 29.0,
+     "a": 3575000.0,
+     "k": 123275.86206896552,
+     "kd": 10273.0,
+     "abw": 0.00011188811188811189
+    },
+    "2028": {
+     "f": 26.0,
+     "a": 3575000.0,
+     "k": 137500.0,
+     "kd": 11458.0,
+     "abw": -0.002909090909090909
+    },
+    "2029": {
+     "f": 25.0,
+     "a": 3575000.0,
+     "k": 143000.0,
+     "kd": 11917.0,
+     "abw": 0.002797202797202797
+    },
+    "2030": {
+     "f": 25.0,
+     "a": 3575000.0,
+     "k": 143000.0,
+     "kd": 11917.0,
+     "abw": 0.002797202797202797
+    }
+   }
+  },
+  {
+   "kurz": "IO-einr",
+   "name": "Inobhutnahme in Einrichtungen (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "seiten": [
+    655
+   ],
+   "reihe": {
+    "2025": {
+     "f": 89.0,
+     "a": 726606.0,
+     "k": 8164.112359550561,
+     "kd": null,
+     "abw": null
+    },
+    "2026": {
+     "f": 100.0,
+     "a": 750000.0,
+     "k": 7500.0,
+     "kd": null,
+     "abw": null
+    },
+    "2027": {
+     "f": 100.0,
+     "a": 900000.0,
+     "k": 9000.0,
+     "kd": null,
+     "abw": null
+    },
+    "2028": {
+     "f": 100.0,
+     "a": 900000.0,
+     "k": 9000.0,
+     "kd": null,
+     "abw": null
+    },
+    "2029": {
+     "f": 100.0,
+     "a": 900000.0,
+     "k": 9000.0,
+     "kd": null,
+     "abw": null
+    },
+    "2030": {
+     "f": 100.0,
+     "a": 900000.0,
+     "k": 9000.0,
+     "kd": null,
+     "abw": null
+    }
+   }
+  },
+  {
+   "kurz": "IO-pfl",
+   "name": "Inobhutnahme in Pflegefamilien (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "seiten": [
+    655
+   ],
+   "reihe": {
+    "2025": {
+     "f": 15.0,
+     "a": 36203.0,
+     "k": 2413.5333333333333,
+     "kd": null,
+     "abw": null
+    },
+    "2026": {
+     "f": 16.0,
+     "a": 50000.0,
+     "k": 3125.0,
+     "kd": null,
+     "abw": null
+    },
+    "2027": {
+     "f": 11.0,
+     "a": 50000.0,
+     "k": 4545.454545454545,
+     "kd": null,
+     "abw": null
+    },
+    "2028": {
+     "f": 11.0,
+     "a": 50000.0,
+     "k": 4545.454545454545,
+     "kd": null,
+     "abw": null
+    },
+    "2029": {
+     "f": 11.0,
+     "a": 50000.0,
+     "k": 4545.454545454545,
+     "kd": null,
+     "abw": null
+    },
+    "2030": {
+     "f": 11.0,
+     "a": 50000.0,
+     "k": 4545.454545454545,
+     "kd": null,
+     "abw": null
+    }
+   }
+  },
+  {
+   "kurz": "UMA-hilfe",
+   "name": "UMA Hilfen gesamt",
+   "produkt": "36332",
+   "seiten": [
+    649
+   ],
+   "reihe": {
+    "2025": {
+     "f": 65.0,
+     "a": 4449506.0,
+     "k": 68453.93846153846,
+     "kd": 4704.0,
+     "abw": -17.53871103893331
+    },
+    "2026": {
+     "f": 55.0,
+     "a": 4180000.0,
+     "k": 76000.0,
+     "kd": 6330.0,
+     "abw": -0.05263157894736842
+    },
+    "2027": {
+     "f": 66.0,
+     "a": 4180000.0,
+     "k": 63333.333333333336,
+     "kd": 6330.0,
+     "abw": 19.936842105263157
+    },
+    "2028": {
+     "f": 66.0,
+     "a": 4180000.0,
+     "k": 63333.333333333336,
+     "kd": 6330.0,
+     "abw": 19.936842105263157
+    },
+    "2029": {
+     "f": 66.0,
+     "a": 4180000.0,
+     "k": 63333.333333333336,
+     "kd": 6330.0,
+     "abw": 19.936842105263157
+    },
+    "2030": {
+     "f": 66.0,
+     "a": 4180000.0,
+     "k": 63333.333333333336,
+     "kd": 6330.0,
+     "abw": 19.936842105263157
+    }
+   }
+  },
+  {
+   "kurz": "UMA-io",
+   "name": "UMA Inobhutnahmen",
+   "produkt": "36332",
+   "seiten": [
+    649
+   ],
+   "reihe": {
+    "2025": {
+     "f": 12.0,
+     "a": 496676.0,
+     "k": 41389.666666666664,
+     "kd": null,
+     "abw": null
+    },
+    "2026": {
+     "f": 25.0,
+     "a": 540000.0,
+     "k": 21600.0,
+     "kd": null,
+     "abw": null
+    },
+    "2027": {
+     "f": 25.0,
+     "a": 540000.0,
+     "k": 21600.0,
+     "kd": null,
+     "abw": null
+    },
+    "2028": {
+     "f": 25.0,
+     "a": 540000.0,
+     "k": 21600.0,
+     "kd": null,
+     "abw": null
+    },
+    "2029": {
+     "f": 25.0,
+     "a": 540000.0,
+     "k": 21600.0,
+     "kd": null,
+     "abw": null
+    },
+    "2030": {
+     "f": 25.0,
+     "a": 540000.0,
+     "k": 21600.0,
+     "kd": null,
+     "abw": null
+    }
+   }
+  },
+  {
+   "kurz": "UVG",
+   "name": "Unterhaltsvorschuss (Fälle im Monatsdurchschnitt = Zahlfälle ÷ 12)",
+   "produkt": "34111",
+   "seiten": [
+    625
+   ],
+   "reihe": {
+    "2025": {
+     "f": 2365.0,
+     "a": 9352500.0,
+     "k": 3954.5454545454545,
+     "kd": 3955.0,
+     "abw": 0.011494252873563218
+    },
+    "2026": {
+     "f": 2525.0,
+     "a": 9800000.0,
+     "k": 3881.1881188118814,
+     "kd": 3881.0,
+     "abw": -0.004846938775510204
+    },
+    "2027": {
+     "f": 2416.6666666666665,
+     "a": 9800000.0,
+     "k": 4055.1724137931037,
+     "kd": 4055.0,
+     "abw": -0.0042517006802847805
+    },
+    "2028": {
+     "f": 2458.3333333333335,
+     "a": 10920000.0,
+     "k": 4442.033898305084,
+     "kd": 4442.0,
+     "abw": -0.0007631257631143917
+    },
+    "2029": {
+     "f": 2500.0,
+     "a": 11575000.0,
+     "k": 4630.0,
+     "kd": 4603.0,
+     "abw": -0.5831533477321814
+    },
+    "2030": {
+     "f": 2500.0,
+     "a": 12270000.0,
+     "k": 4908.0,
+     "kd": 4908.0,
+     "abw": 0.0
+    }
+   }
+  },
+  {
+   "kurz": "Kita-EB",
+   "name": "Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt)",
+   "produkt": "36111",
+   "seiten": [
+    628
+   ],
+   "reihe": {
+    "2025": {
+     "f": 1371.0,
+     "a": 1836315.0,
+     "k": 1339.3982494529541,
+     "kd": 1339.0,
+     "abw": -0.029733460762450887
+    },
+    "2026": {
+     "f": 1350.0,
+     "a": 2066000.0,
+     "k": 1530.3703703703704,
+     "kd": 1530.0,
+     "abw": -0.02420135527589545
+    },
+    "2027": {
+     "f": 1350.0,
+     "a": 2316000.0,
+     "k": 1715.5555555555557,
+     "kd": 1716.0,
+     "abw": 0.025906735751295335
+    },
+    "2028": {
+     "f": 1350.0,
+     "a": 2316000.0,
+     "k": 1715.5555555555557,
+     "kd": 1716.0,
+     "abw": 0.025906735751295335
+    },
+    "2029": {
+     "f": 1400.0,
+     "a": 2316000.0,
+     "k": 1654.2857142857142,
+     "kd": 1716.0,
+     "abw": 3.730569948186528
+    },
+    "2030": {
+     "f": 1400.0,
+     "a": 2316000.0,
+     "k": 1654.2857142857142,
+     "kd": 1716.0,
+     "abw": 3.730569948186528
+    }
+   }
+  }
+ ],
+ "zerlegung": [
+  {
+   "kurz": "HzE-amb",
+   "name": "HzE ambulant (36331)",
+   "produkt": "36331",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 265.0,
+   "f1": 284.0,
+   "pf": 7.17,
+   "k0": 21321.05,
+   "k1": 21929.58,
+   "pk": 2.85,
+   "dA": 577923.0,
+   "menge": 410880.92,
+   "preis": 167042.08,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-amb",
+   "name": "HzE ambulant (36331)",
+   "produkt": "36331",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 284.0,
+   "f1": 280.0,
+   "pf": -1.41,
+   "k0": 21929.58,
+   "k1": 24742.86,
+   "pk": 12.83,
+   "dA": 700000.0,
+   "menge": -93344.87,
+   "preis": 793344.87,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-amb",
+   "name": "HzE ambulant (36331)",
+   "produkt": "36331",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 265.0,
+   "f1": 280.0,
+   "pf": 5.66,
+   "k0": 21321.05,
+   "k1": 24742.86,
+   "pk": 16.05,
+   "dA": 1277923.0,
+   "menge": 345479.27,
+   "preis": 932443.73,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-amb",
+   "name": "HzE ambulant (36331)",
+   "produkt": "36331",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 280.0,
+   "f1": 280.0,
+   "pf": 0.0,
+   "k0": 24742.86,
+   "k1": 25010.71,
+   "pk": 1.08,
+   "dA": 75000.0,
+   "menge": 0.0,
+   "preis": 75000.0,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-stat",
+   "name": "HzE stationär (§ 34 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 247.0,
+   "f1": 242.0,
+   "pf": -2.02,
+   "k0": 78296.98,
+   "k1": 93099.17,
+   "pk": 18.91,
+   "dA": 3190645.0,
+   "menge": -428490.39,
+   "preis": 3619135.39,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-stat",
+   "name": "HzE stationär (§ 34 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 242.0,
+   "f1": 268.0,
+   "pf": 10.74,
+   "k0": 93099.17,
+   "k1": 91417.91,
+   "pk": -1.81,
+   "dA": 1970000.0,
+   "menge": 2398722.09,
+   "preis": -428722.09,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-stat",
+   "name": "HzE stationär (§ 34 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 247.0,
+   "f1": 268.0,
+   "pf": 8.5,
+   "k0": 78296.98,
+   "k1": 91417.91,
+   "pk": 16.76,
+   "dA": 5160645.0,
+   "menge": 1782006.39,
+   "preis": 3378638.61,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-stat",
+   "name": "HzE stationär (§ 34 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 268.0,
+   "f1": 268.0,
+   "pf": 0.0,
+   "k0": 91417.91,
+   "k1": 120111.94,
+   "pk": 31.39,
+   "dA": 7690000.0,
+   "menge": 0.0,
+   "preis": 7690000.0,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-pfl",
+   "name": "Vollzeitpflege minderjährig (§ 33 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 225.0,
+   "f1": 247.0,
+   "pf": 9.78,
+   "k0": 19236.56,
+   "k1": 17417.0,
+   "pk": -9.46,
+   "dA": -26225.0,
+   "menge": 403189.16,
+   "preis": -429414.16,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-pfl",
+   "name": "Vollzeitpflege minderjährig (§ 33 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 247.0,
+   "f1": 218.0,
+   "pf": -11.74,
+   "k0": 17417.0,
+   "k1": 20146.79,
+   "pk": 15.67,
+   "dA": 90000.0,
+   "menge": -544675.0,
+   "preis": 634675.0,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-pfl",
+   "name": "Vollzeitpflege minderjährig (§ 33 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 225.0,
+   "f1": 218.0,
+   "pf": -3.11,
+   "k0": 19236.56,
+   "k1": 20146.79,
+   "pk": 4.73,
+   "dA": 63775.0,
+   "menge": -137841.71,
+   "preis": 201616.71,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "HzE-pfl",
+   "name": "Vollzeitpflege minderjährig (§ 33 SGB VIII lt. S. 644)",
+   "produkt": "36331",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 218.0,
+   "f1": 218.0,
+   "pf": 0.0,
+   "k0": 20146.79,
+   "k1": 22715.6,
+   "pk": 12.75,
+   "dA": 560000.0,
+   "menge": 0.0,
+   "preis": 560000.0,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "645"
+  },
+  {
+   "kurz": "JV-amb",
+   "name": "Junge Volljährige ambulant (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 19.0,
+   "f1": 22.0,
+   "pf": 15.79,
+   "k0": 14445.16,
+   "k1": 16818.18,
+   "pk": 16.43,
+   "dA": 95542.0,
+   "menge": 46895.01,
+   "preis": 48646.99,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 50 TEUR und ≥ 5 %)",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-amb",
+   "name": "Junge Volljährige ambulant (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 22.0,
+   "f1": 19.0,
+   "pf": -13.64,
+   "k0": 16818.18,
+   "k1": 13684.21,
+   "pk": -18.63,
+   "dA": -110000.0,
+   "menge": -45753.59,
+   "preis": -64246.41,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 50 TEUR und ≥ 5 %)",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-amb",
+   "name": "Junge Volljährige ambulant (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 19.0,
+   "f1": 19.0,
+   "pf": 0.0,
+   "k0": 14445.16,
+   "k1": 13684.21,
+   "pk": -5.27,
+   "dA": -14458.0,
+   "menge": 0.0,
+   "preis": -14458.0,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-amb",
+   "name": "Junge Volljährige ambulant (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 19.0,
+   "f1": 19.0,
+   "pf": 0.0,
+   "k0": 13684.21,
+   "k1": 16315.79,
+   "pk": 19.23,
+   "dA": 50000.0,
+   "menge": 0.0,
+   "preis": 50000.0,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 50 TEUR und ≥ 5 %)",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-stat",
+   "name": "Junge Volljährige stationär (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 15.0,
+   "f1": 15.0,
+   "pf": 0.0,
+   "k0": 60595.07,
+   "k1": 87666.67,
+   "pk": 44.68,
+   "dA": 406074.0,
+   "menge": 0.0,
+   "preis": 406074.0,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-stat",
+   "name": "Junge Volljährige stationär (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 15.0,
+   "f1": 19.0,
+   "pf": 26.67,
+   "k0": 87666.67,
+   "k1": 82368.42,
+   "pk": -6.04,
+   "dA": 250000.0,
+   "menge": 340070.18,
+   "preis": -90070.18,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-stat",
+   "name": "Junge Volljährige stationär (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 15.0,
+   "f1": 19.0,
+   "pf": 26.67,
+   "k0": 60595.07,
+   "k1": 82368.42,
+   "pk": 35.93,
+   "dA": 656074.0,
+   "menge": 285926.98,
+   "preis": 370147.02,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-stat",
+   "name": "Junge Volljährige stationär (§ 41 SGB VIII)",
+   "produkt": "36341",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 19.0,
+   "f1": 19.0,
+   "pf": 0.0,
+   "k0": 82368.42,
+   "k1": 82368.42,
+   "pk": 0.0,
+   "dA": 0.0,
+   "menge": 0.0,
+   "preis": 0.0,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-pfl",
+   "name": "Junge Volljährige Vollzeitpflege",
+   "produkt": "36341",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 10.0,
+   "f1": 9.0,
+   "pf": -10.0,
+   "k0": 16756.0,
+   "k1": 19444.44,
+   "pk": 16.04,
+   "dA": 7440.0,
+   "menge": -18100.22,
+   "preis": 25540.22,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-pfl",
+   "name": "Junge Volljährige Vollzeitpflege",
+   "produkt": "36341",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 9.0,
+   "f1": 9.0,
+   "pf": 0.0,
+   "k0": 19444.44,
+   "k1": 21666.67,
+   "pk": 11.43,
+   "dA": 20000.0,
+   "menge": 0.0,
+   "preis": 20000.0,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-pfl",
+   "name": "Junge Volljährige Vollzeitpflege",
+   "produkt": "36341",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 10.0,
+   "f1": 9.0,
+   "pf": -10.0,
+   "k0": 16756.0,
+   "k1": 21666.67,
+   "pk": 29.31,
+   "dA": 27440.0,
+   "menge": -19211.33,
+   "preis": 46651.33,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "JV-pfl",
+   "name": "Junge Volljährige Vollzeitpflege",
+   "produkt": "36341",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 9.0,
+   "f1": 9.0,
+   "pf": 0.0,
+   "k0": 21666.67,
+   "k1": 25000.0,
+   "pk": 15.38,
+   "dA": 30000.0,
+   "menge": 0.0,
+   "preis": 30000.0,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "652"
+  },
+  {
+   "kurz": "EGH-amb",
+   "name": "Eingliederungshilfe ambulant (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 135.0,
+   "f1": 132.0,
+   "pf": -2.22,
+   "k0": 20303.55,
+   "k1": 26742.42,
+   "pk": 31.71,
+   "dA": 789021.0,
+   "menge": -70568.96,
+   "preis": 859589.96,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "658"
+  },
+  {
+   "kurz": "EGH-amb",
+   "name": "Eingliederungshilfe ambulant (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 132.0,
+   "f1": 155.0,
+   "pf": 17.42,
+   "k0": 26742.42,
+   "k1": 27096.77,
+   "pk": 1.33,
+   "dA": 670000.0,
+   "menge": 619150.78,
+   "preis": 50849.22,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "658"
+  },
+  {
+   "kurz": "EGH-amb",
+   "name": "Eingliederungshilfe ambulant (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 135.0,
+   "f1": 155.0,
+   "pf": 14.81,
+   "k0": 20303.55,
+   "k1": 27096.77,
+   "pk": 33.46,
+   "dA": 1459021.0,
+   "menge": 474003.22,
+   "preis": 985017.78,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "658"
+  },
+  {
+   "kurz": "EGH-amb",
+   "name": "Eingliederungshilfe ambulant (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 155.0,
+   "f1": 150.0,
+   "pf": -3.23,
+   "k0": 27096.77,
+   "k1": 28000.0,
+   "pk": 3.33,
+   "dA": 0.0,
+   "menge": -137741.94,
+   "preis": 137741.94,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "658"
+  },
+  {
+   "kurz": "EGH-stat",
+   "name": "Eingliederungshilfe stationär (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 31.0,
+   "f1": 31.0,
+   "pf": 0.0,
+   "k0": 99881.45,
+   "k1": 105645.16,
+   "pk": 5.77,
+   "dA": 178675.0,
+   "menge": 0.0,
+   "preis": 178675.0,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 50 TEUR und ≥ 5 %)",
+   "dok": "HH2027_T1",
+   "seiten": "658"
+  },
+  {
+   "kurz": "EGH-stat",
+   "name": "Eingliederungshilfe stationär (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 31.0,
+   "f1": 29.0,
+   "pf": -6.45,
+   "k0": 105645.16,
+   "k1": 123275.86,
+   "pk": 16.69,
+   "dA": 300000.0,
+   "menge": -228921.02,
+   "preis": 528921.02,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "658"
+  },
+  {
+   "kurz": "EGH-stat",
+   "name": "Eingliederungshilfe stationär (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 31.0,
+   "f1": 29.0,
+   "pf": -6.45,
+   "k0": 99881.45,
+   "k1": 123275.86,
+   "pk": 23.42,
+   "dA": 478675.0,
+   "menge": -223157.31,
+   "preis": 701832.31,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "658"
+  },
+  {
+   "kurz": "EGH-stat",
+   "name": "Eingliederungshilfe stationär (§ 35a SGB VIII)",
+   "produkt": "36343",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 29.0,
+   "f1": 25.0,
+   "pf": -13.79,
+   "k0": 123275.86,
+   "k1": 143000.0,
+   "pk": 16.0,
+   "dA": 0.0,
+   "menge": -532551.72,
+   "preis": 532551.72,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "658"
+  },
+  {
+   "kurz": "IO-einr",
+   "name": "Inobhutnahme in Einrichtungen (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 89.0,
+   "f1": 100.0,
+   "pf": 12.36,
+   "k0": 8164.11,
+   "k1": 7500.0,
+   "pk": -8.13,
+   "dA": 23394.0,
+   "menge": 86152.62,
+   "preis": -62758.62,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "655"
+  },
+  {
+   "kurz": "IO-einr",
+   "name": "Inobhutnahme in Einrichtungen (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 100.0,
+   "f1": 100.0,
+   "pf": 0.0,
+   "k0": 7500.0,
+   "k1": 9000.0,
+   "pk": 20.0,
+   "dA": 150000.0,
+   "menge": 0.0,
+   "preis": 150000.0,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 50 TEUR und ≥ 5 %)",
+   "dok": "HH2027_T1",
+   "seiten": "655"
+  },
+  {
+   "kurz": "IO-einr",
+   "name": "Inobhutnahme in Einrichtungen (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 89.0,
+   "f1": 100.0,
+   "pf": 12.36,
+   "k0": 8164.11,
+   "k1": 9000.0,
+   "pk": 10.24,
+   "dA": 173394.0,
+   "menge": 94402.62,
+   "preis": 78991.38,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 50 TEUR und ≥ 5 %)",
+   "dok": "HH2027_T1",
+   "seiten": "655"
+  },
+  {
+   "kurz": "IO-einr",
+   "name": "Inobhutnahme in Einrichtungen (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 100.0,
+   "f1": 100.0,
+   "pf": 0.0,
+   "k0": 9000.0,
+   "k1": 9000.0,
+   "pk": 0.0,
+   "dA": 0.0,
+   "menge": 0.0,
+   "preis": 0.0,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "655"
+  },
+  {
+   "kurz": "IO-pfl",
+   "name": "Inobhutnahme in Pflegefamilien (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 15.0,
+   "f1": 16.0,
+   "pf": 6.67,
+   "k0": 2413.53,
+   "k1": 3125.0,
+   "pk": 29.48,
+   "dA": 13797.0,
+   "menge": 2769.27,
+   "preis": 11027.73,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "655"
+  },
+  {
+   "kurz": "IO-pfl",
+   "name": "Inobhutnahme in Pflegefamilien (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 16.0,
+   "f1": 11.0,
+   "pf": -31.25,
+   "k0": 3125.0,
+   "k1": 4545.45,
+   "pk": 45.45,
+   "dA": 0.0,
+   "menge": -19176.14,
+   "preis": 19176.14,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "655"
+  },
+  {
+   "kurz": "IO-pfl",
+   "name": "Inobhutnahme in Pflegefamilien (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 15.0,
+   "f1": 11.0,
+   "pf": -26.67,
+   "k0": 2413.53,
+   "k1": 4545.45,
+   "pk": 88.33,
+   "dA": 13797.0,
+   "menge": -13917.98,
+   "preis": 27714.98,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "655"
+  },
+  {
+   "kurz": "IO-pfl",
+   "name": "Inobhutnahme in Pflegefamilien (§ 42 SGB VIII)",
+   "produkt": "36342",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 11.0,
+   "f1": 11.0,
+   "pf": 0.0,
+   "k0": 4545.45,
+   "k1": 4545.45,
+   "pk": 0.0,
+   "dA": 0.0,
+   "menge": 0.0,
+   "preis": 0.0,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "655"
+  },
+  {
+   "kurz": "UMA-hilfe",
+   "name": "UMA Hilfen gesamt",
+   "produkt": "36332",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 65.0,
+   "f1": 55.0,
+   "pf": -15.38,
+   "k0": 68453.94,
+   "k1": 76000.0,
+   "pk": 11.02,
+   "dA": -269506.0,
+   "menge": -722269.69,
+   "preis": 452763.69,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "649"
+  },
+  {
+   "kurz": "UMA-hilfe",
+   "name": "UMA Hilfen gesamt",
+   "produkt": "36332",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 55.0,
+   "f1": 66.0,
+   "pf": 20.0,
+   "k0": 76000.0,
+   "k1": 63333.33,
+   "pk": -16.67,
+   "dA": 0.0,
+   "menge": 766333.33,
+   "preis": -766333.33,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "649"
+  },
+  {
+   "kurz": "UMA-hilfe",
+   "name": "UMA Hilfen gesamt",
+   "produkt": "36332",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 65.0,
+   "f1": 66.0,
+   "pf": 1.54,
+   "k0": 68453.94,
+   "k1": 63333.33,
+   "pk": -7.48,
+   "dA": -269506.0,
+   "menge": 65893.64,
+   "preis": -335399.64,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "649"
+  },
+  {
+   "kurz": "UMA-hilfe",
+   "name": "UMA Hilfen gesamt",
+   "produkt": "36332",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 66.0,
+   "f1": 66.0,
+   "pf": 0.0,
+   "k0": 63333.33,
+   "k1": 63333.33,
+   "pk": 0.0,
+   "dA": 0.0,
+   "menge": 0.0,
+   "preis": 0.0,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "649"
+  },
+  {
+   "kurz": "UMA-io",
+   "name": "UMA Inobhutnahmen",
+   "produkt": "36332",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 12.0,
+   "f1": 25.0,
+   "pf": 108.33,
+   "k0": 41389.67,
+   "k1": 21600.0,
+   "pk": -47.81,
+   "dA": 43324.0,
+   "menge": 409432.83,
+   "preis": -366108.83,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "649"
+  },
+  {
+   "kurz": "UMA-io",
+   "name": "UMA Inobhutnahmen",
+   "produkt": "36332",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 25.0,
+   "f1": 25.0,
+   "pf": 0.0,
+   "k0": 21600.0,
+   "k1": 21600.0,
+   "pk": 0.0,
+   "dA": 0.0,
+   "menge": 0.0,
+   "preis": 0.0,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "649"
+  },
+  {
+   "kurz": "UMA-io",
+   "name": "UMA Inobhutnahmen",
+   "produkt": "36332",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 12.0,
+   "f1": 25.0,
+   "pf": 108.33,
+   "k0": 41389.67,
+   "k1": 21600.0,
+   "pk": -47.81,
+   "dA": 43324.0,
+   "menge": 409432.83,
+   "preis": -366108.83,
+   "rel_jh": "ja",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "649"
+  },
+  {
+   "kurz": "UMA-io",
+   "name": "UMA Inobhutnahmen",
+   "produkt": "36332",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 25.0,
+   "f1": 25.0,
+   "pf": 0.0,
+   "k0": 21600.0,
+   "k1": 21600.0,
+   "pk": 0.0,
+   "dA": 0.0,
+   "menge": 0.0,
+   "preis": 0.0,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "649"
+  },
+  {
+   "kurz": "UVG",
+   "name": "Unterhaltsvorschuss (Fälle im Monatsdurchschnitt = Zahlfälle ÷ 12)",
+   "produkt": "34111",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 2365.0,
+   "f1": 2525.0,
+   "pf": 6.77,
+   "k0": 3954.55,
+   "k1": 3881.19,
+   "pk": -1.86,
+   "dA": 447500.0,
+   "menge": 626858.69,
+   "preis": -179358.69,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "625"
+  },
+  {
+   "kurz": "UVG",
+   "name": "Unterhaltsvorschuss (Fälle im Monatsdurchschnitt = Zahlfälle ÷ 12)",
+   "produkt": "34111",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 2525.0,
+   "f1": 2416.6666666666665,
+   "pf": -4.29,
+   "k0": 3881.19,
+   "k1": 4055.17,
+   "pk": 4.48,
+   "dA": 0.0,
+   "menge": -429886.2,
+   "preis": 429886.2,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "625"
+  },
+  {
+   "kurz": "UVG",
+   "name": "Unterhaltsvorschuss (Fälle im Monatsdurchschnitt = Zahlfälle ÷ 12)",
+   "produkt": "34111",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 2365.0,
+   "f1": 2416.6666666666665,
+   "pf": 2.18,
+   "k0": 3954.55,
+   "k1": 4055.17,
+   "pk": 2.54,
+   "dA": 447500.0,
+   "menge": 206917.71,
+   "preis": 240582.29,
+   "rel_jh": "nein",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "625"
+  },
+  {
+   "kurz": "UVG",
+   "name": "Unterhaltsvorschuss (Fälle im Monatsdurchschnitt = Zahlfälle ÷ 12)",
+   "produkt": "34111",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 2416.6666666666665,
+   "f1": 2500.0,
+   "pf": 3.45,
+   "k0": 4055.17,
+   "k1": 4908.0,
+   "pk": 21.03,
+   "dA": 2470000.0,
+   "menge": 373465.52,
+   "preis": 2096534.48,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "625"
+  },
+  {
+   "kurz": "Kita-EB",
+   "name": "Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt)",
+   "produkt": "36111",
+   "von": 2025,
+   "bis": 2026,
+   "f0": 1371.0,
+   "f1": 1350.0,
+   "pf": -1.53,
+   "k0": 1339.4,
+   "k1": 1530.37,
+   "pk": 14.26,
+   "dA": 229685.0,
+   "menge": -30132.57,
+   "preis": 259817.57,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 50 TEUR und ≥ 5 %)",
+   "dok": "HH2027_T1",
+   "seiten": "628"
+  },
+  {
+   "kurz": "Kita-EB",
+   "name": "Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt)",
+   "produkt": "36111",
+   "von": 2026,
+   "bis": 2027,
+   "f0": 1350.0,
+   "f1": 1350.0,
+   "pf": 0.0,
+   "k0": 1530.37,
+   "k1": 1715.56,
+   "pk": 12.1,
+   "dA": 250000.0,
+   "menge": 0.0,
+   "preis": 250000.0,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "628"
+  },
+  {
+   "kurz": "Kita-EB",
+   "name": "Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt)",
+   "produkt": "36111",
+   "von": 2025,
+   "bis": 2027,
+   "f0": 1371.0,
+   "f1": 1350.0,
+   "pf": -1.53,
+   "k0": 1339.4,
+   "k1": 1715.56,
+   "pk": 28.08,
+   "dA": 479685.0,
+   "menge": -32077.01,
+   "preis": 511762.01,
+   "rel_jh": "ja",
+   "rel_eur": "ja (≥ 250 TEUR)",
+   "dok": "HH2027_T1",
+   "seiten": "628"
+  },
+  {
+   "kurz": "Kita-EB",
+   "name": "Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt)",
+   "produkt": "36111",
+   "von": 2027,
+   "bis": 2030,
+   "f0": 1350.0,
+   "f1": 1400.0,
+   "pf": 3.7,
+   "k0": 1715.56,
+   "k1": 1654.29,
+   "pk": -3.57,
+   "dA": 0.0,
+   "menge": 84246.03,
+   "preis": -84246.03,
+   "rel_jh": "nein",
+   "rel_eur": "nein",
+   "dok": "HH2027_T1",
+   "seiten": "628"
+  }
+ ],
+ "befunde": [
+  {
+   "id": "F-ZUORD",
+   "art": "Abgleich",
+   "bezug": "36363",
+   "dok": "HH2027_T1",
+   "seite": 15,
+   "befund": "Produkt(e) 36363 gehören zum Teilhaushalt 07, sind aber dem Berechtigungsbudget 07 Jugendamt (S. 15) nicht zugeordnet; Summen je Amt (v_amt_*) enthalten sie nicht."
+  },
+  {
+   "id": "F-KOPF-36332",
+   "art": "Druckfehler",
+   "bezug": "36332",
+   "dok": "HH2027_T1",
+   "seite": 649,
+   "befund": "Kennzahl „durchschn. Aufwendungen für Hilfen je UMA im Monat“: Spaltenkopf S. 649 nennt 2024–2029, die übrigen Tabellen derselben Seite 2025–2030; ausgewertet nach Spaltenposition (Spalte 1 = Ergebnis 2025)."
+  },
+  {
+   "id": "F-VZ-HzE-amb2027",
+   "art": "Druckfehler",
+   "bezug": "36331",
+   "dok": "HH2027_T1",
+   "seite": 645,
+   "befund": "„Aufwendungen - Ambulante Hilfen zur Erziehung“ 2027: gedruckt 6.928.000 ohne Minuszeichen, übrige Jahre negativ; ausgewertet als Aufwand 6.928.000 € (Plausibilität: Fallzahl × Kennzahl je Monat × 12)."
+  },
+  {
+   "id": "F-KZ-UMA-hilfe-2025",
+   "art": "Abgleich",
+   "bezug": "36332",
+   "dok": "HH2027_T1",
+   "seite": 649,
+   "befund": "UMA Hilfen gesamt 2025: Fallzahl 65 × gedruckte Kennzahl 4.704 € × 12 = 3.669.120 €, gedruckter Aufwand 4.449.506 € (Abweichung -17,5 %); Produktblatt in sich nicht stimmig."
+  },
+  {
+   "id": "F-KZ-UMA-hilfe-2027",
+   "art": "Abgleich",
+   "bezug": "36332",
+   "dok": "HH2027_T1",
+   "seite": 649,
+   "befund": "UMA Hilfen gesamt 2027: Fallzahl 66 × gedruckte Kennzahl 6.330 € × 12 = 5.013.360 €, gedruckter Aufwand 4.180.000 € (Abweichung +19,9 %); Produktblatt in sich nicht stimmig."
+  },
+  {
+   "id": "F-KZ-UMA-hilfe-2028",
+   "art": "Abgleich",
+   "bezug": "36332",
+   "dok": "HH2027_T1",
+   "seite": 649,
+   "befund": "UMA Hilfen gesamt 2028: Fallzahl 66 × gedruckte Kennzahl 6.330 € × 12 = 5.013.360 €, gedruckter Aufwand 4.180.000 € (Abweichung +19,9 %); Produktblatt in sich nicht stimmig."
+  },
+  {
+   "id": "F-KZ-UMA-hilfe-2029",
+   "art": "Abgleich",
+   "bezug": "36332",
+   "dok": "HH2027_T1",
+   "seite": 649,
+   "befund": "UMA Hilfen gesamt 2029: Fallzahl 66 × gedruckte Kennzahl 6.330 € × 12 = 5.013.360 €, gedruckter Aufwand 4.180.000 € (Abweichung +19,9 %); Produktblatt in sich nicht stimmig."
+  },
+  {
+   "id": "F-KZ-UMA-hilfe-2030",
+   "art": "Abgleich",
+   "bezug": "36332",
+   "dok": "HH2027_T1",
+   "seite": 649,
+   "befund": "UMA Hilfen gesamt 2030: Fallzahl 66 × gedruckte Kennzahl 6.330 € × 12 = 5.013.360 €, gedruckter Aufwand 4.180.000 € (Abweichung +19,9 %); Produktblatt in sich nicht stimmig."
+  },
+  {
+   "id": "F-KZ-UVG-2029",
+   "art": "Abgleich",
+   "bezug": "34111",
+   "dok": "HH2027_T1",
+   "seite": 625,
+   "befund": "Unterhaltsvorschuss (Fälle im Monatsdurchschnitt = Zahlfälle ÷ 12) 2029: Fallzahl 2.500 × gedruckte Kennzahl 4.603 € × 1 = 11.507.500 €, gedruckter Aufwand 11.575.000 € (Abweichung -0,6 %); Produktblatt in sich nicht stimmig."
+  },
+  {
+   "id": "F-KZ-Kita-EB-2029",
+   "art": "Abgleich",
+   "bezug": "36111",
+   "dok": "HH2027_T1",
+   "seite": 628,
+   "befund": "Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt) 2029: Fallzahl 1.400 × gedruckte Kennzahl 1.716 € × 1 = 2.402.400 €, gedruckter Aufwand 2.316.000 € (Abweichung +3,7 %); Produktblatt in sich nicht stimmig."
+  },
+  {
+   "id": "F-KZ-Kita-EB-2030",
+   "art": "Abgleich",
+   "bezug": "36111",
+   "dok": "HH2027_T1",
+   "seite": 628,
+   "befund": "Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt) 2030: Fallzahl 1.400 × gedruckte Kennzahl 1.716 € × 1 = 2.402.400 €, gedruckter Aufwand 2.316.000 € (Abweichung +3,7 %); Produktblatt in sich nicht stimmig."
+  },
+  {
+   "id": "F-VB81-HzE-pfl-Aufwendungen-2025",
+   "art": "Abgleich",
+   "bezug": "36331",
+   "dok": "HH2027_T1",
+   "seite": 81,
+   "befund": "Vollzeitpflege minderjährig (§ 33 SGB VIII lt. S. 644), Aufwendungen 2025: Vorbericht S. 81 4.328.383,00, Produktblatt S. 645 4.328.225,00"
+  },
+  {
+   "id": "F-VB81-JV-pfl-Aufwendungen-2025",
+   "art": "Abgleich",
+   "bezug": "36341",
+   "dok": "HH2027_T1",
+   "seite": 81,
+   "befund": "Junge Volljährige Vollzeitpflege, Aufwendungen 2025: Vorbericht S. 81 166.959,00, Produktblatt S. 652 167.560,00"
+  },
+  {
+   "id": "F-VB81-IO-einr-Aufwendungen-2025",
+   "art": "Abgleich",
+   "bezug": "36342",
+   "dok": "HH2027_T1",
+   "seite": 81,
+   "befund": "Inobhutnahme in Einrichtungen (§ 42 SGB VIII), Aufwendungen 2025: Vorbericht S. 81 726.605,00, Produktblatt S. 655 726.606,00"
+  },
+  {
+   "id": "F-VB81-IO-pfl-Aufwendungen-2025",
+   "art": "Abgleich",
+   "bezug": "36342",
+   "dok": "HH2027_T1",
+   "seite": 81,
+   "befund": "Inobhutnahme in Pflegefamilien (§ 42 SGB VIII), Aufwendungen 2025: Vorbericht S. 81 36.804,00, Produktblatt S. 655 36.203,00"
+  },
+  {
+   "id": "M-PREIS-HzE-amb",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36331",
+   "dok": "HH2027_T1",
+   "seite": 645,
+   "befund": "HzE ambulant (36331): Fallzahl 2027–2030 konstant 280, Aufwand steigt von 6.928.000 € auf 7.003.000 € (+1,1 %); Anstieg der Finanzplanung allein über den Aufwand je Fall."
+  },
+  {
+   "id": "M-PREIS-HzE-stat",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36331",
+   "dok": "HH2027_T1",
+   "seite": 645,
+   "befund": "HzE stationär (§ 34 SGB VIII lt. S. 644): Fallzahl 2027–2030 konstant 268, Aufwand steigt von 24.500.000 € auf 32.190.000 € (+31,4 %); Anstieg der Finanzplanung allein über den Aufwand je Fall."
+  },
+  {
+   "id": "M-REV-HzE-stat",
+   "art": "Muster Planrevision (Hinweis zu Muster 3; ohne Ist 2026 nicht prüfbar)",
+   "bezug": "36331",
+   "dok": "HH2027_T1",
+   "seite": 645,
+   "befund": "HzE stationär (§ 34 SGB VIII lt. S. 644): Fallzahl Ergebnis 2025 247 → Ansatz 2026 242 → Ansatz 2027 268 (Richtungswechsel, 2026→2027 +10,7 %)."
+  },
+  {
+   "id": "M-PREIS-HzE-pfl",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36331",
+   "dok": "HH2027_T1",
+   "seite": 645,
+   "befund": "Vollzeitpflege minderjährig (§ 33 SGB VIII lt. S. 644): Fallzahl 2027–2030 konstant 218, Aufwand steigt von 4.392.000 € auf 4.952.000 € (+12,8 %); Anstieg der Finanzplanung allein über den Aufwand je Fall."
+  },
+  {
+   "id": "M-REV-HzE-pfl",
+   "art": "Muster Planrevision (Hinweis zu Muster 3; ohne Ist 2026 nicht prüfbar)",
+   "bezug": "36331",
+   "dok": "HH2027_T1",
+   "seite": 645,
+   "befund": "Vollzeitpflege minderjährig (§ 33 SGB VIII lt. S. 644): Fallzahl Ergebnis 2025 225 → Ansatz 2026 247 → Ansatz 2027 218 (Richtungswechsel, 2026→2027 -11,7 %)."
+  },
+  {
+   "id": "M-PREIS-JV-amb",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36341",
+   "dok": "HH2027_T1",
+   "seite": 652,
+   "befund": "Junge Volljährige ambulant (§ 41 SGB VIII): Fallzahl 2027–2030 konstant 19, Aufwand steigt von 260.000 € auf 310.000 € (+19,2 %); Anstieg der Finanzplanung allein über den Aufwand je Fall."
+  },
+  {
+   "id": "M-REV-JV-amb",
+   "art": "Muster Planrevision (Hinweis zu Muster 3; ohne Ist 2026 nicht prüfbar)",
+   "bezug": "36341",
+   "dok": "HH2027_T1",
+   "seite": 652,
+   "befund": "Junge Volljährige ambulant (§ 41 SGB VIII): Fallzahl Ergebnis 2025 19 → Ansatz 2026 22 → Ansatz 2027 19 (Richtungswechsel, 2026→2027 -13,6 %)."
+  },
+  {
+   "id": "M-FLACH-JV-stat",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36341",
+   "dok": "HH2027_T1",
+   "seite": 652,
+   "befund": "Junge Volljährige stationär (§ 41 SGB VIII): Aufwand 2027–2030 unverändert 1.565.000 € je Jahr bei Fallzahlen 19/19/19/19 (keine Preisfortschreibung in der Finanzplanung)."
+  },
+  {
+   "id": "M-PREIS-JV-pfl",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36341",
+   "dok": "HH2027_T1",
+   "seite": 652,
+   "befund": "Junge Volljährige Vollzeitpflege: Fallzahl 2027–2030 konstant 9, Aufwand steigt von 195.000 € auf 225.000 € (+15,4 %); Anstieg der Finanzplanung allein über den Aufwand je Fall."
+  },
+  {
+   "id": "M-FLACH-EGH-amb",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36343",
+   "dok": "HH2027_T1",
+   "seite": 658,
+   "befund": "Eingliederungshilfe ambulant (§ 35a SGB VIII): Aufwand 2027–2030 unverändert 4.200.000 € je Jahr bei Fallzahlen 155/155/150/150 (keine Preisfortschreibung in der Finanzplanung)."
+  },
+  {
+   "id": "M-REV-EGH-amb",
+   "art": "Muster Planrevision (Hinweis zu Muster 3; ohne Ist 2026 nicht prüfbar)",
+   "bezug": "36343",
+   "dok": "HH2027_T1",
+   "seite": 658,
+   "befund": "Eingliederungshilfe ambulant (§ 35a SGB VIII): Fallzahl Ergebnis 2025 135 → Ansatz 2026 132 → Ansatz 2027 155 (Richtungswechsel, 2026→2027 +17,4 %)."
+  },
+  {
+   "id": "M-FLACH-EGH-stat",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36343",
+   "dok": "HH2027_T1",
+   "seite": 658,
+   "befund": "Eingliederungshilfe stationär (§ 35a SGB VIII): Aufwand 2027–2030 unverändert 3.575.000 € je Jahr bei Fallzahlen 29/26/25/25 (keine Preisfortschreibung in der Finanzplanung)."
+  },
+  {
+   "id": "M-FLACH-IO-einr",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36342",
+   "dok": "HH2027_T1",
+   "seite": 655,
+   "befund": "Inobhutnahme in Einrichtungen (§ 42 SGB VIII): Aufwand 2027–2030 unverändert 900.000 € je Jahr bei Fallzahlen 100/100/100/100 (keine Preisfortschreibung in der Finanzplanung)."
+  },
+  {
+   "id": "M-FLACH-IO-pfl",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36342",
+   "dok": "HH2027_T1",
+   "seite": 655,
+   "befund": "Inobhutnahme in Pflegefamilien (§ 42 SGB VIII): Aufwand 2027–2030 unverändert 50.000 € je Jahr bei Fallzahlen 11/11/11/11 (keine Preisfortschreibung in der Finanzplanung)."
+  },
+  {
+   "id": "M-REV-IO-pfl",
+   "art": "Muster Planrevision (Hinweis zu Muster 3; ohne Ist 2026 nicht prüfbar)",
+   "bezug": "36342",
+   "dok": "HH2027_T1",
+   "seite": 655,
+   "befund": "Inobhutnahme in Pflegefamilien (§ 42 SGB VIII): Fallzahl Ergebnis 2025 15 → Ansatz 2026 16 → Ansatz 2027 11 (Richtungswechsel, 2026→2027 -31,2 %)."
+  },
+  {
+   "id": "M-FLACH-UMA-hilfe",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36332",
+   "dok": "HH2027_T1",
+   "seite": 649,
+   "befund": "UMA Hilfen gesamt: Aufwand 2027–2030 unverändert 4.180.000 € je Jahr bei Fallzahlen 66/66/66/66 (keine Preisfortschreibung in der Finanzplanung)."
+  },
+  {
+   "id": "M-REV-UMA-hilfe",
+   "art": "Muster Planrevision (Hinweis zu Muster 3; ohne Ist 2026 nicht prüfbar)",
+   "bezug": "36332",
+   "dok": "HH2027_T1",
+   "seite": 649,
+   "befund": "UMA Hilfen gesamt: Fallzahl Ergebnis 2025 65 → Ansatz 2026 55 → Ansatz 2027 66 (Richtungswechsel, 2026→2027 +20,0 %)."
+  },
+  {
+   "id": "M-FLACH-UMA-io",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36332",
+   "dok": "HH2027_T1",
+   "seite": 649,
+   "befund": "UMA Inobhutnahmen: Aufwand 2027–2030 unverändert 540.000 € je Jahr bei Fallzahlen 25/25/25/25 (keine Preisfortschreibung in der Finanzplanung)."
+  },
+  {
+   "id": "M-FLACH-Kita-EB",
+   "art": "Muster wandernde Finanzplanung",
+   "bezug": "36111",
+   "dok": "HH2027_T1",
+   "seite": 628,
+   "befund": "Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt): Aufwand 2027–2030 unverändert 2.316.000 € je Jahr bei Fallzahlen 1.350/1.350/1.400/1.400 (keine Preisfortschreibung in der Finanzplanung)."
+  }
+ ],
+ "vorbericht_s81": [
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 2434832.0,
+    "2024": 3384120.0,
+    "2025": 3789520.0,
+    "2026": 2599000.0,
+    "2027": 3009000.0,
+    "2028": 3012100.0,
+    "2029": 2766100.0,
+    "2030": 2770100.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 23302158.0,
+    "2024": 24451187.0,
+    "2025": 29317815.0,
+    "2026": 33060000.0,
+    "2027": 35820000.0,
+    "2028": 38152000.0,
+    "2029": 40983000.0,
+    "2030": 44145000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 759.75,
+    "2024": 711.0,
+    "2025": 737.0,
+    "2026": 773.0,
+    "2027": 766.0,
+    "2028": 766.0,
+    "2029": 766.0,
+    "2030": 766.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "ambulante Hilfen",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 570395.0,
+    "2024": 654695.0,
+    "2025": 668527.0,
+    "2026": 262000.0,
+    "2027": 617000.0,
+    "2028": 621000.0,
+    "2029": 625000.0,
+    "2030": 629000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "ambulante Hilfen",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 4676116.0,
+    "2024": 4669368.0,
+    "2025": 5650077.0,
+    "2026": 6228000.0,
+    "2027": 6928000.0,
+    "2028": 6952000.0,
+    "2029": 6976000.0,
+    "2030": 7003000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "ambulante Hilfen",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 276.25,
+    "2024": 249.0,
+    "2025": 265.0,
+    "2026": 284.0,
+    "2027": 280.0,
+    "2028": 280.0,
+    "2029": 280.0,
+    "2030": 280.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "stationäre Hilfe",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 402738.0,
+    "2024": 1645905.0,
+    "2025": 1599690.0,
+    "2026": 1050000.0,
+    "2027": 1200000.0,
+    "2028": 1199100.0,
+    "2029": 949100.0,
+    "2030": 949100.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "stationäre Hilfe",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 15032996.0,
+    "2024": 16324096.0,
+    "2025": 19339355.0,
+    "2026": 22530000.0,
+    "2027": 24500000.0,
+    "2028": 26630000.0,
+    "2029": 29250000.0,
+    "2030": 32190000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "stationäre Hilfe",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 233.5,
+    "2024": 231.0,
+    "2025": 247.0,
+    "2026": 242.0,
+    "2027": 268.0,
+    "2028": 268.0,
+    "2029": 268.0,
+    "2030": 268.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "Pflegekinder",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 1461699.0,
+    "2024": 1083521.0,
+    "2025": 1521304.0,
+    "2026": 1287000.0,
+    "2027": 1192000.0,
+    "2028": 1192000.0,
+    "2029": 1192000.0,
+    "2030": 1192000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "Pflegekinder",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 3593046.0,
+    "2024": 3457724.0,
+    "2025": 4328383.0,
+    "2026": 4302000.0,
+    "2027": 4392000.0,
+    "2028": 4570000.0,
+    "2029": 4757000.0,
+    "2030": 4952000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen zur Erziehung - minderjährige (36321, 36331)",
+   "teil": "Pflegekinder",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 250.0,
+    "2024": 231.0,
+    "2025": 225.0,
+    "2026": 247.0,
+    "2027": 218.0,
+    "2028": 218.0,
+    "2029": 218.0,
+    "2030": 218.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 472095.0,
+    "2024": 180371.0,
+    "2025": 139660.0,
+    "2026": 160100.0,
+    "2027": 170100.0,
+    "2028": 165100.0,
+    "2029": 165100.0,
+    "2030": 165100.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 861565.0,
+    "2024": 1234866.0,
+    "2025": 1350344.0,
+    "2026": 1860000.0,
+    "2027": 2020000.0,
+    "2028": 2080000.0,
+    "2029": 2090000.0,
+    "2030": 2100000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 40.08,
+    "2024": 48.0,
+    "2025": 44.0,
+    "2026": 46.0,
+    "2027": 47.0,
+    "2028": 47.0,
+    "2029": 47.0,
+    "2030": 47.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "ambulante Hilfen",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 0.0,
+    "2024": 0.0,
+    "2025": 0.0,
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "ambulante Hilfen",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 269476.0,
+    "2024": 318317.0,
+    "2025": 274458.0,
+    "2026": 370000.0,
+    "2027": 260000.0,
+    "2028": 310000.0,
+    "2029": 310000.0,
+    "2030": 310000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "ambulante Hilfen",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 20.92,
+    "2024": 24.0,
+    "2025": 19.0,
+    "2026": 22.0,
+    "2027": 19.0,
+    "2028": 19.0,
+    "2029": 19.0,
+    "2030": 19.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "stationäre Hilfe",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 389008.0,
+    "2024": 78526.0,
+    "2025": 100037.0,
+    "2026": 75000.0,
+    "2027": 85000.0,
+    "2028": 85000.0,
+    "2029": 85000.0,
+    "2030": 85000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "stationäre Hilfe",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 420091.0,
+    "2024": 753946.0,
+    "2025": 908926.0,
+    "2026": 1315000.0,
+    "2027": 1565000.0,
+    "2028": 1565000.0,
+    "2029": 1565000.0,
+    "2030": 1565000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "stationäre Hilfe",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 7.83,
+    "2024": 13.0,
+    "2025": 15.0,
+    "2026": 15.0,
+    "2027": 19.0,
+    "2028": 19.0,
+    "2029": 19.0,
+    "2030": 19.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "Pflegekinder",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 83087.0,
+    "2024": 101844.0,
+    "2025": 39623.0,
+    "2026": 85100.0,
+    "2027": 85100.0,
+    "2028": 80100.0,
+    "2029": 80100.0,
+    "2030": 80100.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "Pflegekinder",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 171999.0,
+    "2024": 162603.0,
+    "2025": 166959.0,
+    "2026": 175000.0,
+    "2027": 195000.0,
+    "2028": 205000.0,
+    "2029": 215000.0,
+    "2030": 225000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Hilfen für junge Volljährige (36341)",
+   "teil": "Pflegekinder",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 11.33,
+    "2024": 11.0,
+    "2025": 10.0,
+    "2026": 9.0,
+    "2027": 9.0,
+    "2028": 9.0,
+    "2029": 9.0,
+    "2030": 9.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Eingliederungshilfen (36343)",
+   "teil": "",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 129295.0,
+    "2024": 244521.0,
+    "2025": 126809.0,
+    "2026": 141000.0,
+    "2027": 141000.0,
+    "2028": 141000.0,
+    "2029": 141000.0,
+    "2030": 141000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Eingliederungshilfen (36343)",
+   "teil": "",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 4763907.0,
+    "2024": 5598648.0,
+    "2025": 5837304.0,
+    "2026": 6805000.0,
+    "2027": 7775000.0,
+    "2028": 7775000.0,
+    "2029": 7775000.0,
+    "2030": 7775000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Eingliederungshilfen (36343)",
+   "teil": "",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 154.76,
+    "2024": 157.0,
+    "2025": 166.0,
+    "2026": 163.0,
+    "2027": 184.0,
+    "2028": 181.0,
+    "2029": 175.0,
+    "2030": 175.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Eingliederungshilfen (36343)",
+   "teil": "ambulante Hilfen",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 36527.0,
+    "2024": 14469.0,
+    "2025": 0.0,
+    "2026": 11000.0,
+    "2027": 11000.0,
+    "2028": 11000.0,
+    "2029": 11000.0,
+    "2030": 11000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Eingliederungshilfen (36343)",
+   "teil": "ambulante Hilfen",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 1604023.0,
+    "2024": 2163665.0,
+    "2025": 2740979.0,
+    "2026": 3530000.0,
+    "2027": 4200000.0,
+    "2028": 4200000.0,
+    "2029": 4200000.0,
+    "2030": 4200000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Eingliederungshilfen (36343)",
+   "teil": "ambulante Hilfen",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 120.67,
+    "2024": 122.0,
+    "2025": 135.0,
+    "2026": 132.0,
+    "2027": 155.0,
+    "2028": 155.0,
+    "2029": 150.0,
+    "2030": 150.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Eingliederungshilfen (36343)",
+   "teil": "stationäre Hilfe",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 92768.0,
+    "2024": 230052.0,
+    "2025": 126809.0,
+    "2026": 130000.0,
+    "2027": 130000.0,
+    "2028": 130000.0,
+    "2029": 130000.0,
+    "2030": 130000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Eingliederungshilfen (36343)",
+   "teil": "stationäre Hilfe",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 3159884.0,
+    "2024": 3434984.0,
+    "2025": 3096325.0,
+    "2026": 3275000.0,
+    "2027": 3575000.0,
+    "2028": 3575000.0,
+    "2029": 3575000.0,
+    "2030": 3575000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Eingliederungshilfen (36343)",
+   "teil": "stationäre Hilfe",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 34.09,
+    "2024": 35.0,
+    "2025": 31.0,
+    "2026": 31.0,
+    "2027": 29.0,
+    "2028": 26.0,
+    "2029": 25.0,
+    "2030": 25.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Inobhutnahmen (36342)",
+   "teil": "",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 12005.0,
+    "2024": 88077.0,
+    "2025": 49111.0,
+    "2026": 17000.0,
+    "2027": 26000.0,
+    "2028": 26000.0,
+    "2029": 26000.0,
+    "2030": 26000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Inobhutnahmen (36342)",
+   "teil": "",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 399163.0,
+    "2024": 543082.0,
+    "2025": 763409.0,
+    "2026": 800000.0,
+    "2027": 950000.0,
+    "2028": 950000.0,
+    "2029": 950000.0,
+    "2030": 950000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Inobhutnahmen (36342)",
+   "teil": "",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 88.0,
+    "2024": 72.0,
+    "2025": 104.0,
+    "2026": 116.0,
+    "2027": 111.0,
+    "2028": 111.0,
+    "2029": 111.0,
+    "2030": 111.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Inobhutnahmen (36342)",
+   "teil": "im Heim",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 4307.0,
+    "2024": 77572.0,
+    "2025": 46015.0,
+    "2026": 11000.0,
+    "2027": 20000.0,
+    "2028": 20000.0,
+    "2029": 20000.0,
+    "2030": 20000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Inobhutnahmen (36342)",
+   "teil": "im Heim",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 365841.0,
+    "2024": 476045.0,
+    "2025": 726605.0,
+    "2026": 750000.0,
+    "2027": 900000.0,
+    "2028": 900000.0,
+    "2029": 900000.0,
+    "2030": 900000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Inobhutnahmen (36342)",
+   "teil": "im Heim",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 72.0,
+    "2024": 49.0,
+    "2025": 89.0,
+    "2026": 100.0,
+    "2027": 100.0,
+    "2028": 100.0,
+    "2029": 100.0,
+    "2030": 100.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Inobhutnahmen (36342)",
+   "teil": "in Pflegefamilien",
+   "merkmal": "Erträge",
+   "werte": {
+    "2023": 7698.0,
+    "2024": 10506.0,
+    "2025": 3096.0,
+    "2026": 6000.0,
+    "2027": 6000.0,
+    "2028": 6000.0,
+    "2029": 6000.0,
+    "2030": 6000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Inobhutnahmen (36342)",
+   "teil": "in Pflegefamilien",
+   "merkmal": "Aufwendungen",
+   "werte": {
+    "2023": 33322.0,
+    "2024": 67037.0,
+    "2025": 36804.0,
+    "2026": 50000.0,
+    "2027": 50000.0,
+    "2028": 50000.0,
+    "2029": 50000.0,
+    "2030": 50000.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  },
+  {
+   "gruppe": "Inobhutnahmen (36342)",
+   "teil": "in Pflegefamilien",
+   "merkmal": "Fallbestand",
+   "werte": {
+    "2023": 16.0,
+    "2024": 23.0,
+    "2025": 15.0,
+    "2026": 16.0,
+    "2027": 11.0,
+    "2028": 11.0,
+    "2029": 11.0,
+    "2030": 11.0
+   },
+   "dok": "HH2027_T1",
+   "seite": 81
+  }
+ ],
+ "schwellen": {
+  "e011_eur": "ab 50 TEUR und 5 % oder ab 250 TEUR",
+  "e011_jugendhilfe": "Fallzahl oder Aufwand je Fall ≥ 5 %"
+ }
+}

@@ -3,6 +3,19 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-009 · 03.12.2026 · Lieferumfang zur Kreistagssitzung 09.12.2026 (Entscheidung Christian, Konzept-Thread K)
+**Entscheidung:** Bis zur Kreistagssitzung am 09.12.2026 liegen vor:
+1. **Briefing HH 2027 mit Belegen** – kurze Auswertungen zu Jugendhilfe, Stellenplan/Personal, freiwilligen Leistungen und
+   Kreisumlage, jede Zahl mit `dokument_id` und Seite.
+2. **Funktionierendes, durchsuchbares Modell des HH 2027** – geprüfte DB mit einer Oberfläche, in der Christian gezielt suchen
+   und recherchieren kann (Volltext sowie Filter nach Budget/Amt, Produkt, Konto; Beleg je Zahl).
+3. **Wesentliche Entwicklungen** der Stellen, der Budgets und der Ämter.
+**Auslegung (Konzept-Thread, von Christian noch zu bestätigen):** „Entwicklung“ nutzt die Vergleichsspalten im HH-Plan 2027 selbst
+(Ergebnis 2025, Ansatz 2026, Ansatz 2027, Finanzplanung 2028–2030) bzw. Stellenplan 2027 mit Vorjahresangaben. Das ist mit E-007
+vereinbar, da keine Vorjahres-PDFs ausgewertet werden. T3–T5 beginnen vorbereitend parallel zu T2; Zahlen erst nach Prüfung.
+**Verworfen:** Nur geprüfte DB bis 09.12. (zu wenig für die Sitzungsvorbereitung); volles Dashboard 1.0 bis 09.12. (Risiko für die
+Datenprüfung); zusätzlicher Fragenkatalog an die Verwaltung (vorerst nicht gewählt).
+
 ## E-008 · 03.12.2026 · Quellenbeschaffung per Upload durch Christian (löst den Ratsinfo-Teil von E-001 ab)
 **Entscheidung:** Quell-PDFs lädt Christian selbst über die GitHub-Website nach `raw/pdf/` hoch (max. 25 MB je Datei);
 ein Thread prüft, benennt nach Schema, trägt `raw/pdf/MANIFEST.csv` und `04_QUELLEN.md` nach und liefert per PR.

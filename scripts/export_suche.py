@@ -206,7 +206,10 @@ def vorjahr(con27):
     z = ROOT / "analysen" / "personal" / "zeitreihe" / "ergebnis"  # zitierte 2026-Seiten der Stellen-Zeitreihe (T4)
     for f, d, sp in (("stellen_gesamt_zeitreihe.csv", "dokument_id", "seite"), ("stellen_produkt_zeitreihe.csv", "dokument_id_2026", "seite_tsp_2026")):
         if (z / f).exists():
-            zit |= {(r[d], int(r[sp])) for r in csv.DictReader(open(z / f, encoding="utf-8"), delimiter=";") if r[d] == "HH2026_T1" and r[sp]}
+            for r in csv.DictReader(open(z / f, encoding="utf-8"), delimiter=";"):
+                for col in (sp, "seite_tep_2026"):
+                    if r[d] == "HH2026_T1" and r.get(col):
+                        zit.add((r[d], int(r[col])))
     seiten = [r for r in c26.execute("SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND dokument_id IN ('HH2026_T1','HH2026_NT1') ORDER BY 1,2")
               if (r[0], r[1]) in zit]
     return dict(gesamt=gesamt, produkte=prod, nachtrag=nach), doks, seiten

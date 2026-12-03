@@ -1,0 +1,83 @@
+T10 Prüfungen – DB 3b12841cb4be – 81/81 OK
+
+OK   Textbeleg rl_92_stand25 (HH2027_T1 S. 92) – Stand 31.12.2025: 36.485,6 TEUR
+OK   Textbeleg rl_92_zuf (HH2027_T1 S. 92) – Zuführung Ergebnis 2025: 26.950,2 TEUR
+OK   Textbeleg rl_92_reste (HH2027_T1 S. 92) – Haushaltsreste Ergebnishaushalt 2025: -5.657,4 TEUR
+OK   Textbeleg rl_92_ausgl26 (HH2027_T1 S. 92) – Ausgleich Ergebnisplan 2026: -38.112,3 TEUR
+OK   Textbeleg rl_92_stand26 (HH2027_T1 S. 92) – voraussichtlicher Stand 31.12.2026: 19.666,1 TEUR
+OK   Textbeleg rl_92_30mio (HH2027_T1 S. 92) – tatsächlich ca. 30,0 Mio. EUR bestandsmäßig für den Haushaltsausgleich
+OK   Textbeleg srl_92_stand25 (HH2027_T1 S. 92) – Bestand der Sonderrücklage für Investitionen Stand 31.12.2025: 24.638,
+OK   Textbeleg srl_92_zuf (HH2027_T1 S. 92) – Zuführung Jahresergebnis 2025: +1.746,8 TEUR
+OK   Textbeleg srl_92_her (HH2027_T1 S. 92) – Finanzierung Haushaltsermächtigungen netto aus 2025: -22.788,2 TEUR
+OK   Textbeleg srl_92_inv26 (HH2027_T1 S. 92) – Finanzierung Investitionen 2026 -1.428,7 TEUR
+OK   Textbeleg srl_92_stand26 (HH2027_T1 S. 92) – voraussichtlicher Stand 31.12.2026 2.168,2 TEUR
+OK   Textbeleg rl_769_fn (HH2027_T1 S. 769) – *1 stehen zum Haushaltsausgleich zur Verfügung
+OK   Textbeleg rl_769_srl (HH2027_T1 S. 769) – 2.2 für andere Zwecke 24.638,3 2.168,2 *1
+OK   Textbeleg rl_769_ord (HH2027_T1 S. 769) – (nach Haushaltsausgleich) 36.485,6 24.600,0 *1
+OK   Textbeleg bilanz_22_rl (HH2027_T1 S. 22) – Rücklagen 26.562.807,85 31.619.552,04 32.881.367,80 31.230.976,97 36.4
+OK   Textbeleg bilanz_22_srl (HH2027_T1 S. 22) – Sonderrücklage 6.489.422,88 14.352.279,38 16.039.894,18 12.158.909,48 
+OK   Textbeleg bilanz_22_jue (HH2027_T1 S. 22) – Jahresüberschuss 5.801.276,91 5.438.727,14 -1.232.562,31 5.481.490,00 
+OK   Textbeleg liq_25_srl (HH2027_T1 S. 25) – aus der Sonderrücklage für Investitionen (hoher Bestand aufgrund der h
+OK   Textbeleg vorlage_196 (HH2027_VORLAGE S. 1) – Der Bestand der Rücklage beträgt gemäß Jahresabschluss 2025 19,6 Mio. 
+OK   Textbeleg vs_36_tab (HH2027_T1 S. 36) – Verschuldung 47.771,2 48.624,7 48.897,4 45.241,6 42.108,1 38.878,1 47.
+OK   Textbeleg vs_36_ew (HH2027_T1 S. 36) – EUR/EW 261,31 264,30 265,78 247,97 232,22 216,24 265,06
+OK   Textbeleg vs_36_kredit (HH2027_T1 S. 36) – eine Kreditaufnahme in Höhe von 11.745,5 TEUR veranschlagt
+OK   Textbeleg vs_36_tilg (HH2027_T1 S. 36) – Auszahlungen für die Tilgung von Krediten sind in Höhe von 3.300,0 TEU
+OK   Textbeleg vs_36_zins (HH2027_T1 S. 36) – Zinsen 244,6 230,8 347,3 460,9 608,0 667,0 847,1
+OK   Textbeleg vs_37_tilg (HH2027_T1 S. 37) – Tilgung 3.230,0 3.300,0 3.750,0 4.350,0 4.140,0
+OK   Textbeleg vs_94_2030 (HH2027_T1 S. 94) – wird sich die Verschuldung planmäßig im HHJ 2030 bei 69.292,6 TEUR bew
+OK   Textbeleg vs_94_kassenkr (HH2027_T1 S. 94) – Das bedeutet, dass der Schuldendienst nicht mehr aus eigenen Mitteln e
+OK   Textbeleg vs_20_kredit25 (HH2027_T1 S. 20) – Im HHJ 2025 erfolgte die Aufnahme von einem Kommunalkredit in Höhe von
+OK   Textbeleg anl3_14_kredit (HH2027_ANL3 S. 14) – Kreditaufnahme 11.745.500 16.773.700 16.787.100 648.200
+OK   Textbeleg anl3_14_srl (HH2027_ANL3 S. 14) – Entnahme Sonderrücklage 1.428.700 2.168.200
+OK   Textbeleg anl3_14_afa (HH2027_ANL3 S. 14) – die Tilgung hinaus 3.303.900
+OK   Textbeleg anl3_14_zb (HH2027_ANL3 S. 14) – Zuschussbedarf gesamt 11.319.600 20.510.900 23.370.900 23.384.300 7.24
+OK   Textbeleg anl3_14_keine_srl (HH2027_ANL3 S. 14) – Mittel aus der Sonderrücklage für Investitionen stehen nicht mehr zur 
+OK   Textbeleg fin_35 (HH2027_T1 S. 35) – Entnahme Sonderrücklage 2.168,2 TEUR Investitionspauschale 4.176,1 TEU
+OK   Textbeleg liqkr_vorlage (HH2027_VORLAGE S. 2) – Der Höchstbetrag der Liquiditätskredite wird auf 20.000.000 EUR festge
+OK   Textbeleg nt26_strasse (HH2027_T1 S. 21) – Planung von erheblichen, bisher nicht veranschlagten Auszahlungen und 
+OK   Textbeleg nt26_99_4 (HH2027_T1 S. 22) – Budget 99-4 Bauinvestitionen Hoch-/Tiefbau 10.905,3 TEUR
+OK   Textbeleg nt26_kredit (HH2027_T1 S. 22) – Reduzierung Kreditaufnahme 9.622,0 TEUR
+OK   Textbeleg nt26_ve (HH2027_T1 S. 22) – Reduzierung VE 9.125,3 TEUR
+OK   Textbeleg fin26_srl (HH2027_T1 S. 20) – Aufnahme Kommunalkredit sowie einer Entnahme aus der Sonderrücklage.
+OK   Textbeleg sv_94 (HH2027_T1 S. 94) – Von den Mitteln aus dem Infrastrukturvermögen des Bundes in Höhe von 5
+OK   Textbeleg sv_anl3_14 (HH2027_ANL3 S. 14) – Obwohl der Landkreis aus dem Infrastruktursondervermögen des Bundes 56
+OK   Textbeleg sv_anl3_20 (HH2027_ANL3 S. 20) – Die kreisangehörigen Gemeinden im Landkreis Saalekreis erhalten insges
+OK   Textbeleg sv_anl3_20_entl (HH2027_ANL3 S. 20) – stellt die Bereitstellung von Infrastrukturfördermitteln aus dem Sonde
+OK   Textbeleg sv_anl3_20_versch (HH2027_ANL3 S. 20) – müssen daher teils wichtige Investitionen verschoben werden, was aberm
+OK   Textbeleg sv_31_hochbau (HH2027_T1 S. 31) – Fördermittel sind in Höhe von 7.844,5 TEUR veranschlagt, davon 4.255,0
+OK   Textbeleg sv_93_fin (HH2027_T1 S. 93) – Zur Finanzierung der Investitionen stehen Einzahlungen aus Fördermitte
+OK   Textbeleg sv_93_kredit (HH2027_T1 S. 93) – Ein großer Teil der Investitionen muss jedoch über Kommunalkredite fin
+OK   Textbeleg inv_93_volumen (HH2027_T1 S. 93) – Damit sinkt das Volumen im Vergleich zum Vorjahr von 33.464,3 TEUR um 
+OK   Textbeleg m_ftz (HH2027_T1 S. 31) – 500,0 TEUR (gesamt 2026-2029 - 6.000,0 TEUR) Für diese Maßnahme wurden
+OK   Textbeleg m_funk (HH2027_T1 S. 31) – 300,0 TEUR (gesamt 2027-2029 - 7.450,0 TEUR) Für diese Maßnahme wurden
+OK   Textbeleg m_leuna (HH2027_T1 S. 31) – 825,0 TEUR (gesamt 2025-2029 - 8.000,0 TEUR) Für diese Maßnahme wurden
+OK   Textbeleg m_wallwitz (HH2027_T1 S. 31) – 1.708,0 TEUR (gesamt 2026-2029 - 5.500,0 TEUR) Für diese Maßnahme wurd
+OK   Textbeleg m_wallwitz_ve (HH2027_T1 S. 107) – SK "Am Petersberg" Wallwitz VE 3.000,0 VE 3.200,0
+OK   Textbeleg m_wettin (HH2027_T1 S. 107) – Technische Ertüchtigung und Brandschutzmaßnahmen Kunsttrakt - 1.200,0 
+OK   Textbeleg m_wettin_kopf (HH2027_T1 S. 107) – Burg-Gymnasium Wettin 2015 - 2026
+OK   Textbeleg m_landsberg (HH2027_T1 S. 109) – Sondervermögen Infrastruktur (Landesarm §3 Abs. 3 Infra-SVG) 50%
+OK   Textbeleg m_luppe (HH2027_T1 S. 34) – 1.280,0 TEUR (gesamt 2023-2027 - 1.426,8 TEUR) davon gefördert über So
+OK   Textbeleg m_kt917 (HH2027_T1 S. 110) – KT Beschluss 917/26 Sondervermögen
+OK   Textbeleg zins_767 (HH2027_T1 S. 767) – 551701 - Zinsaufwendungen für 611.282,89 670.000 850.000 1.630.000 2.3
+OK   Alle SV-Zeilen der Anlage 3 einer Maßnahme zugeordnet – 13 Zeilen
+OK   Schuldenstand 2027 = 38.878,1 + 11.745,5 − 3.300,0 = 47.323,6 (S. 36)
+OK   Schuldenstand 2030 fortgeschrieben = 69.292,6 (S. 94) – 69.292,6
+OK   Neuverschuldung 2025–2030 = 27.184,5 (S. 94)
+OK   Verbindlichkeiten aus Investitionskrediten Beginn 2026 = Verschuldung Ist 2025 (S. 768/S. 36)
+OK   Verbindlichkeiten aus Investitionskrediten Beginn 2027 = Plan 2026 (S. 768/S. 36)
+OK   Summe Verbindlichkeiten S. 768 rechnet (2026, 2027)
+OK   Rücklagenrechnung S. 92 rechnet: 36.485,6 + 26.950,2 − 5.657,4 − 38.112,3 = 19.666,1
+OK   Sonderrücklage S. 92 rechnet: 24.638,3 + 1.746,8 − 22.788,2 − 1.428,7 = 2.168,2
+OK   Sonderrücklage S. 769 = S. 92 (24.638,3 / 2.168,2)
+OK   Jahresüberschuss 2025 (S. 22) = Zuführung Rücklage 26.950,2 + Sonderrücklage 1.746,8 (S. 92) – Rundungsdifferenz < 0,1 TEUR
+OK   Zuwachs Pos. 1.2.1 (S. 769) = 22.788,2 + 1.428,7 − 1.746,8 = 22.470,1 – 22.470,1
+OK   Ordentliche Rücklage S. 769 ≠ S. 92 (offener Widerspruch P-24, nur ausgewiesen)
+OK   Finanzplan Zeile 25 2027 = 12.018,0 TEUR (S. 121)
+OK   SV Hochbau 2027 (Bundesanteil) = 4.255,0 TEUR (S. 31)
+OK   SV Tiefbau je Jahr = Summenzeile 234600 (S. 112)
+OK   SV 2026–2030 aus Anlage 3 ≈ 32,8 Mio. EUR „verplant“ (S. 94), Abweichung < 0,1 Mio. EUR – 32,9
+OK   Durchschnitt Investitionsauszahlungen 2025–2030 = 24.884,7 TEUR (S. 93) – 24.884,7
+OK   Transferaufwendungen 2026 = 198,1 und 2030 = 216,5 Mio. EUR (S. 120)
+OK   Vor 2026 veranschlagte Kosten aus SV gedeckt (Leuna + Wettin) = 1.450,0 TEUR
+OK   Wallwitz: SV über Auszahlungen 2026–2030 = 372,0 TEUR, Auszahlung 2029 = 0

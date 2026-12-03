@@ -52,7 +52,14 @@ def personal():
 def jugendhilfe():
     """Auswertung T3 (analysen/jugendhilfe/out/jugendhilfe_atlas.json), unverändert übernommen."""
     f = ROOT / "analysen" / "jugendhilfe" / "out" / "jugendhilfe_atlas.json"
-    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    if not f.exists():
+        return None
+    d = json.loads(f.read_text(encoding="utf-8"))
+    je = f.parent / "je_einwohner.csv"  # T3 #117: Hilfen und Zuschuss TB 07 je Einwohner 2016–2027 [R]
+    if je.exists():
+        d["je_einwohner"] = [{k: (v if k.endswith(("_art", "_beleg")) else _zahl(v)) for k, v in r.items()}
+                             for r in csv.DictReader(open(je, encoding="utf-8"))]
+    return d
 
 
 def leuna():
@@ -70,6 +77,13 @@ def leuna():
         for r in csv.DictReader(open(d / "zeitreihe_kreisumlage_gemeinden.csv", encoding="utf-8")):
             gem.setdefault(r["gemeinde"], {})[int(r["jahr"])] = [_zahl(r["kreisumlage_eur"]), f"{r['dokument_id']} S. {r['seite']}"]
         m["langfrist"] = dict(reihe=z["reihe"], pruefungen=z.get("pruefungen", []), gemeinden=gem)
+        je = d / "kreisumlage_je_einwohner.json"  # T7 #115: Kreisumlage je Einwohner [R], Einwohner mit Beleg
+        if je.exists():
+            ew = {}
+            for r in csv.DictReader(open(d / "kreisumlage_je_einwohner.csv", encoding="utf-8")):
+                ew.setdefault(r["gemeinde"], {})[int(r["jahr"])] = [_zahl(r["einwohner"]), _zahl(r["kreisumlage_je_einwohner_eur"]),
+                                                                     f"{r['einwohner_dokument_id']} S. {r['einwohner_seite']}", r["einwohner_stichtag"]]
+            m["langfrist"]["je_ew"] = dict(json.loads(je.read_text(encoding="utf-8")), gemeinden=ew)
     return m
 
 
@@ -110,7 +124,9 @@ def freiwillig_zusatz():
                 verteilung=dict(gemeinden=gem, nachweis=nachweis),
                 # Zeitreihe Leistungen an/für Gemeinden (T5): Summen nur über zeitreihe=ja und zaehlt_in_summe=ja
                 transfer=lang("gemeinde_transfer.csv"), gemeinde_jahr=lang("gemeinde_jahr.csv"),
-                ausreisser=lang("gemeinde_ausreisser.csv"))
+                ausreisser=lang("gemeinde_ausreisser.csv"),
+                normierung=[{k: (v if k in ("produkt", "objekt", "wertart", "einheit", "dokument_id") else _zahl(v)) for k, v in r.items()}
+                            for r in lies(d / "freiwillig" / "normierung.csv", ";")])  # Zuschuss je Nutzer (T5)
 
 
 def bericht():
@@ -138,6 +154,18 @@ def hauptbefunde():
         H.append(dict(id="A4", titel="A4 – " + t.splitlines()[0].split("–", 1)[1].strip(), datei="analysen/hauptbefunde/A4_MITTELABFLUSS.md",
                       kernaussage=kern, tabelle=tab,
                       grafik="data:image/svg+xml;base64," + base64.b64encode(svg.read_bytes()).decode() if svg.exists() else None))
+    # A5 Treffsicherheit (PR #112) ebenso: Kernaussage und beide Grafiken aus den T9-Dateien, solange die JSON keinen A5-Eintrag hat
+    a5 = ROOT / "analysen" / "hauptbefunde" / "A5_TREFFSICHERHEIT.md"
+    if a5.exists() and not any(str(h.get("id", "")).startswith("A5") for h in H):
+        import base64
+        t = a5.read_text(encoding="utf-8")
+        kern = t.split("## Kernaussage", 1)[1].split("\n## ", 1)[0].strip()
+        gr = [dict(src="data:image/svg+xml;base64," + base64.b64encode((out / f).read_bytes()).decode(), alt=alt)
+              for f, alt in (("a5_ergebnis.svg", "Jahresergebnis: Plan gegen Ist 2019–2025"),
+                             ("a5_liquiditaet.svg", "Finanzmittelbestand: Prognosen der Pläne gegen den tatsächlichen Bestand"))
+              if (out / f).exists()]
+        H.append(dict(id="A5", titel="A5 – " + t.splitlines()[0].split("–", 1)[1].strip(), datei="analysen/hauptbefunde/A5_TREFFSICHERHEIT.md",
+                      kernaussage=kern, grafiken=gr))
     return d
 
 
@@ -271,10 +299,18 @@ def langfrist():
         zit |= {tuple(b) for k, v in r.items() if k.startswith("beleg_") and (b := bel(v))}
     zit |= {(r["quelle"], int(r["seite_oder_zeile"])) for r in lies(t4 / "personalbudget_lang.csv") if r["beleg_art"] == "Seite" and r["quelle"].startswith("HH")}
     zit |= {(r["plan"], int(r["seite"])) for r in lies(t4 / "finanzplanung_wandernd.csv")}
+    jz = ROOT / "analysen" / "jugendhilfe" / "out" / "jugendhilfe_atlas.json"  # T3: zitierte Planseiten der Zeitreihen
+    if jz.exists():
+        for h in json.loads(jz.read_text(encoding="utf-8")).get("zeitreihen", {}).get("hilfearten", []):
+            zit |= {(p["dok"], int(p["seite"])) for p in h.get("punkte", []) if str(p.get("seite", "")).isdigit()}
+    for r in csv.DictReader(open(ROOT / "analysen" / "jugendhilfe" / "out" / "je_einwohner.csv", encoding="utf-8")) if (ROOT / "analysen" / "jugendhilfe" / "out" / "je_einwohner.csv").exists() else []:
+        zit |= {tuple(b) for k in ("einwohner_beleg", "zuschuss07_beleg") if (b := bel(r[k]))}
+    for r in lies(ROOT / "analysen" / "aufgabenart" / "freiwillig" / "normierung.csv"):  # T5 Normierung: zitierte Planseiten
+        zit |= {(r["dokument_id"], int(r[k])) for k in ("seite_menge", "seite_zuschuss") if r[k].isdigit()}
     doks, seiten = {}, []
     for f in sorted((ROOT / "db").glob("haushalt_20*.sqlite")):
         c = sqlite3.connect(f)
-        ids = {d for d, _ in zit} & {r[0] for r in c.execute("SELECT dokument_id FROM dokument")}
+        ids = {d for d, _ in zit} & {r[0] for r in c.execute("SELECT dokument_id FROM dokument WHERE geladen=1")}  # nur Dokumente mit Seitentext
         if not ids:
             continue
         ph = ",".join("?" * len(ids))

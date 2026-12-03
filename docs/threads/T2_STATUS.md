@@ -250,3 +250,12 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - H8 Investitionsprogramme: erledigt mit Verweis auf T10 #106 (`analysen/verbindlichkeiten_ruecklagen/out/vorjahresvergleich_modell.csv`); keine eigene Aufnahme durch T2.
 - Nachtrag zur Runde: Personal-Seite mit T4-Langreihe (#111): Stellen 2018–2027 (Stellenübersicht, Beleg je Wert; Textfassungen als „Z.“), Personalbudget Plan/Ergebnis 2019–2027 mit Ausschöpfung [Einstufung T4], Personalaufwand in der Finanzplanung HH 2024–2027, Deckung Soll 2023–2025 [Einstufung T4], aufklappbar Soll und Quote je Amt 2019–2027.
 - T3 #117 (Jugendhilfe ab 2016) folgt nach Merge per Neuexport; Format bleibt gleich.
+
+## 2026-12-03 Nachtschicht – Atlas-Runde 2 (DV 2026-12-03-2215)
+- Atlas Version 38 (DV 2026-12-03-2200) nach Merge #114 veröffentlicht.
+- Übersicht: Hauptbefund A5 Treffsicherheit (T9 #112) als Karte mit Kernaussage und beiden Grafiken; A1–A3 mit Vorjahren über die JSON. Wie A4 ergänzt der Export A5 aus den T9-Dateien, solange die JSON keinen A5-Eintrag hat.
+- Leuna: Kreisumlage je Einwohner 2019–2027 (T7 #115) mit Median, Spannweite, Faktor Leuna; Auffälligkeiten je Gemeinde; Einwohner mit Fundstelle beim Überfahren der Gemeindetabelle.
+- Personal: Aufwand je besetzter Stelle 2023–2025 und Ansatz je Soll-Stelle 2024–2027 je Amt (T4 Abschnitt 6.1), Verweis auf den Bericht.
+- Freiwillige Leistungen: Zuschussbedarf je Besucher/Schüler/Teilnehmer 2023–2030 (T5 normierung.csv) im Objekt-Detail; zitierte Planseiten mit exportiert.
+- T8-Texte (#104) und T5-ID-Umbenennung (#118) durch Neuexport übernommen. T3 #117 noch offen.
+- Nachtrag Runde 2 (DV 2026-12-03-2230): Jugendhilfe-Zeitreihen ab 2016 (T3 #117) durch Neuexport; neuer Abschnitt „Jugendhilfe je Einwohner 2016–2027“ (je_einwohner.csv). Belege der Zeitreihen zu Dokumenten ohne Seitentext im Atlas stehen jetzt als Text statt als toter Link; der Export übernimmt aus den Jahres-DBs nur geladene Dokumente.

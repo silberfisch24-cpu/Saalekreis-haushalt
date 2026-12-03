@@ -1,0 +1,136 @@
+# Prüfbericht – Datenbank HH 2027 (PR #6)
+
+**Prüfgegenstand:** `db/haushalt.sqlite` (Schema 0.2) auf Branch `claude/project-thread-y98hhy`, Commit `17c84ca`
+**Quellen:** `raw/pdf/2027_Beschluss_*` (BV 062/2026, Planstand „Vorlage“)
+**Prüfauftrag:** Christian, 03.12.2026: „Überprüfe die Ergebnisse des Parsers mindestens mit intensiven, unabhängigen Stichproben. Die Datenbasis muss sitzen!“
+**Prüfdatum:** 03.12.2026 · Prüf-Thread „P – Prüfung Parser HH 2027“
+
+## Urteil
+
+**Freigabefähig: nein, noch nicht.** Die erfassten **Beträge sind in allen geprüften Bereichen korrekt**
+(Wert, Vorzeichen, Jahr/Spalte, Einheit). Nicht freigabefähig ist die DB wegen **Zuordnungs- und
+Typisierungsfehlern**, die Auswertungen verfälschen würden:
+
+| Nr. | Befund | Wirkung | Bereich |
+|---|---|---|---|
+| F1 | „darunter“-Zeilen und Gesamtzuschuss in Anl. 1 als `Detail` typisiert | Doppelzählung freiwillige Leistungen (2027: 7.276.600 € statt 3.590.950 €) | Anl. 1 S. 96–97 |
+| F2 | Maßnahme-Nummern in Tiefbau-Anlagen verschoben (Nachbarzeile) | Falsche Maßnahmezuordnung bei 58 Detail- und 25 Summenzeilen | Anl. 2 S. 103–105, Anl. 3 S. 110–112 |
+| F3 | Falscher Objektkontext „VG Burg-Café - 18 (Wettin)“ (von T2 selbst gemeldet) | Falsche Objektzuordnung | Anl. 2 S. 98–105 |
+| F4 | `wert` mit planstand „Entwurf“ auf Konto-Ebene enthält Maßnahmebeträge statt Kontosummen | Entwurf-/Vorlage-Vergleich auf Kontoebene falsch | Anl. 2 BV |
+
+Nach Korrektur von F1–F4 und erfolgreicher Nachprüfung (Abschnitt 6) empfehle ich die Freigabe.
+Die Nebenbefunde N1–N8 können nachgezogen werden und stehen einer Freigabe nicht entgegen.
+
+## 1. Methode
+
+- **Unabhängige Extraktion:** PyMuPDF 1.28 (T2 nutzt pdfplumber/pdftotext). Keine Nutzung von T2-Skripten,
+  -Tests oder -Textextrakten. Werkzeuge in `docs/pruefung/werkzeuge/`.
+- **Spaltenzuordnung über Koordinaten:** Jahreskopf-Positionen (2025 … 2030, VE-Spalte als doppeltes Jahr)
+  bestimmen die Spalte; die Textreihenfolge wird nicht verwendet (im Teilfinanzplan ist sie durcheinander).
+  Gedrehter Randtext wird verworfen.
+- **Zeilen:** über Linien (`get_drawings`) bzw. y-Cluster der Zahlen; Abgleich mit DB-Vektoren per Sequenzabgleich.
+- **Sichtprüfung:** Jede vom Werkzeug gemeldete Abweichung wurde am gerenderten Seitenbild entschieden.
+  Alle Werkzeug-Fehltreffer waren Werkzeugartefakte, keiner ein DB-Fehler (außer den Befunden unten).
+- **Stichproben:** geschichtet, Zufall mit festem Seed (7, 99), damit reproduzierbar.
+
+## 2. Umfang und Ergebnisse je Schicht
+
+| Schicht | Umfang | Ergebnis |
+|---|---|---|
+| Ergebnis-/Finanzplan, alle Ebenen (Gesamt, Teilhaushalt/Budget, Produkt, Sachkonto), 2025–2030 | **Vollvergleich 50.022 Werte** | 0 Abweichungen in Wert, Vorzeichen, Jahr, Art |
+| Seitenkopf Produkt/Teilhaushalt ↔ `produkt_nr`/`budget_kz` | 50.046 Werte | 0 Abweichungen |
+| Verpflichtungsermächtigungen (Spalte VE + Fälligkeiten „VE-Vert“) | alle VE-Zeilen + 24 Fälligkeiten | korrekt; Summe 34.080.100 € = Satzung S. 9 |
+| Produktliste (Übersicht S. 117–118 ↔ DB ↔ Produktblätter) | 147 Produkte | 147/147 |
+| Produktstammdaten (Nr., Bezeichnung, VbE, Bindung, Verantwortung) | 40 | 40/40 (3 ohne VbE wie im Druck) |
+| Amtszuordnung (`budget_produkt`, S. 15) | 187 | 187/187, inkl. Auflösung Produktgruppen |
+| Stellenplan (Kern, Sondervermögen, Teilpläne, Nachwuchs; Soll 2027, Soll 2026, Ist; Detail/Summe) | 390 (2 Seeds) | 390/390 Werte korrekt |
+| Vorbericht Stellenübersicht (S. 38/40) | 84 | 84/84 |
+| Kennzahlen | 200 | alle vorhandenen Werte korrekt; s. N4–N6 |
+| Anlagen 1–3 (freiwillige Leistungen, Erhaltung, Investitionen, Rücklagen, VE-Übersicht) | ca. 290 Einzelwerte + Rastervergleich **aller** Zeilen Anl. 2/3 | Beträge und TEUR→EUR korrekt; VE-Übersicht 59/59; Zuordnungsfehler F1–F3 |
+| Anl. 2 BV (`planaenderung`) | 84 | 84/84 Werte auf der Seite gefunden; F4 |
+| Gemeindewerte (Anl. 3 Anh. 2) | 180 | 180/180 |
+| Sichtprüfung gerenderter Seiten | u. a. S. 96, 97, 103, 104, 108, 110, 112, 126, 630, 700, 742 | korrekt |
+
+**Vollständigkeit:** Jede Plan-Seite hat DB-Werte; Seiten ohne Werte sind Produktinfo-/Kennzahlseiten
+oder (Teil I S. 1, 2, 8, 119, 125, 302 …) per Sichtprüfung leer bzw. Titelseiten.
+**Vorzeichen:** wie gedruckt (Aufwand positiv, Salden negativ). **Einheiten:** EUR-Pläne in EUR,
+Anl. 2/3 und Rücklagen in TEUR gedruckt und korrekt ×1000 umgerechnet.
+**Duplikate:** keine auf dem vollen Schlüssel. Die 23 „doppelten“ Stellen sind getrennt gedruckte Zeilen;
+2 Kennzahl-Duplikate sind dokumentierte Druckfehler.
+
+## 3. Fehlerliste (freigaberelevant)
+
+### F1 – Doppelzählung in Anl. 1 (freiwillige Leistungen)
+- S. 96: `anlage_zeile` zeile_id **106** („Gesamtzuschuss für freiwillige Aufgaben“) und die fünf kursiven
+  „darunter“-Zeilen zu 41431 (zeile_id **73–77**) sind als `Detail` typisiert.
+- Folge: Summe aller Detail-Zeilen 2027 = **7.276.600 €**, gedruckt **3.590.950 €**.
+- S. 97: zeile_id **116** (11171.414107-13.00104, ÖGD-Pakt Förderung) als `Detail` ohne Sachkonto → 27,3 TEUR doppelt.
+- **Soll:** Gesamtzuschuss als `Summe`, „darunter“-Zeilen als eigener Typ (z. B. `Davon`), nicht summierbar.
+  Kontrolle: Summe Detail = gedruckte Gesamtsumme.
+
+### F2 – Verschobene Maßnahme-Nummern (Tiefbau)
+- Anl. 2 Tiefbau S. 103–105: 20 Detail- + 1 Summenzeile; Anl. 3 Tiefbau S. 110–112: 37 Detail- + 24
+  Summen-/Zuschuss-/Rekapitulationszeilen. Die Zeilen tragen die Nummer einer Nachbarmaßnahme.
+- Beispiele: 02.0059 (16,2/10/14/7,5/8,5 TEUR) als 02.0050; S. 110: 02.0000 Grunderwerb als 02.0002,
+  K 2064 Kütten (865,0 TEUR) als 02.0000; S. 112: K 2178 03.0031 als 03.0047; Rekapitulation S. 112 mit 05.0007.
+- S. 103: Zeile „02. 522100“ mit sachkonto 522110 (zeile_id 230); Zeile 522110 (zeile_id 231) ohne Sachkonto
+  und ohne Bezeichnung.
+- Die falschen Nummern setzen sich in `wert.massnahme_nr` bzw. Schlüssel fort. Die **Beträge** stehen in
+  der richtigen Zeile.
+- Vollständige Liste je Zeile mit DB- und Druckwert: `docs/pruefung/P_F2_massnahmen_tiefbau.csv`.
+- **Soll:** Maßnahme = letzte im Druck *über* der Zeile stehende Nummer `\d\d\.\d{4}` desselben Blocks;
+  Summenzeilen ohne Maßnahme.
+
+### F3 – Objektkontext „VG Burg-Café“ (T2-Befund, bestätigt)
+- Von T2 gemeldet: 106 Zeilen Anl. 2 Hochbau S. 98–102 mit Kontext „VG Burg-Café - 18 (Wettin)“, auf S. 98
+  fehlt bei einer 521102-Zeile Produkt 24321. Zusätzlich gefunden: auch die Tiefbau-Zeilen S. 103 tragen
+  diesen Kontext.
+- Korrektur durch T2 angekündigt; Nachprüfung steht aus (Abschnitt 6).
+
+### F4 – „Entwurf“-Werte auf Konto-Ebene (Anl. 2 BV)
+- `wert`-Zeilen mit planstand „Entwurf“ auf Ebene konto enthalten Maßnahmebeträge, keine Kontosummen.
+- In 12 Ergebnisplan-Zeilen gilt Entwurf ≠ Vorlage − Differenz. Beispiel 35172.545501: Entwurf 0, Vorlage
+  207.200, tatsächliche Änderung +81.500.
+- Doppelte Schlüssel auf Planebene: 11171.521102, 35172.414107, 54211.681100, 54211.785200.
+- **Soll:** Entwurf = Vorlage − Summe der Änderungen je Konto, oder Entwurf nur als Änderungssatz
+  (`planaenderung`) führen, nicht als Kontowert.
+
+## 4. Nebenbefunde (nicht freigabehindernd)
+
+- **N1** Stellenplan Nachwuchs S. 278: `funktion`/`besoldung_eg` doppelt („Auszubildende Auszubildende“, „TVAÖD TVAÖD“).
+- **N2** Beamte „Summe“/„insgesamt“ tragen gruppe „Laufbahngruppe 1 - 2. Einstiegsamt“, obwohl gruppenübergreifend.
+- **N3** Kennzahlen: `spalte` läuft auf einigen Seiten (700, 742) 2–7 statt 1–6.
+- **N4** 14 Kennzahlwerte mit fehlerhaftem Druck werden stillschweigend verworfen und nicht in `pruefung`
+  dokumentiert: S. 355 „2.2000“; S. 383 „-184.7000,00“, „-508.,89“; S. 444 „-9.00,00“; S. 447 „-65.76“;
+  S. 481 „2.320.00“ (5×) und „-33.97“ (3×); S. 625 „200.000,“. Soll: als Befund in `pruefung` eintragen.
+- **N5** Geteilte Kennzahl-Bezeichnungen: S. 735 „Veranlagte Haushalte (Objekte) Landkreis“ als zwei Namen
+  (4 + 2 Werte); S. 700 vermischte Bezeichnung „Belehrungen) - online (getrennte“.
+- **N6** S. 447: 2028–2030 positiv gedruckt (1.257,71), so erfasst – Quellbefund, kein DB-Fehler.
+- **N7** Gemeindewerte Anl. 3 Anh. 2: Einheit TEUR steht nicht auf der Seite, von T2 angenommen; Annahme dokumentieren.
+- **N8** Nachwuchs-Ist mit Stichtag 01.10.2026 – entspricht dem Druck, Hinweis für Auswertungen.
+
+## 5. Abdeckungslücken (keine Fehler, aber für Recherche wichtig)
+
+- Anl. 3 Anh. 1 S. 1–4 (Gemeindedaten, Hebesätze/Kreisumlage-Tabellen in TEUR) und die Abwägungstabellen
+  der Anl. 3 sind nur als Seitentext erfasst, nicht strukturiert. Anh. 1 S. 5–7 sind leer.
+- Anl. 3 Anh. 3 (78 Scanseiten der Gemeinden): nur OCR, auf vielen Seiten sehr schlecht (u. a. Teil 1
+  S. 26, 36, 37, 40; Teil 2 S. 3–5, 7, 32–35). Zu Recht keine Zahlen übernommen; die Volltextsuche ist dort
+  aber unzuverlässig. Für das Briefing (Kreisumlage) im Zweifel das PDF-Bild heranziehen.
+- Teil II (Wirtschaftspläne) nur als Text.
+- Hinweis: 32.832,0 TEUR VE auf S. 21 beziehen sich auf HH 2026 – kein Widerspruch zur VE-Summe 2027.
+
+## 6. Nachprüfung nach Korrektur (offen)
+
+Sobald T2s Korrektur-Commit in PR #6 vorliegt, wiederhole ich: Vollvergleich Pläne, Rastervergleich
+Anl. 2/3 S. 97–112 inkl. Maßnahme- und Objektkontext, Typisierung Anl. 1, Entwurf-Prüfung F4. Ergebnis wird
+hier als Abschnitt 7 ergänzt.
+
+## Werkzeuge (Reproduktion)
+
+Aus einem Checkout von PR #6 (DB und PDFs), z. B.:
+```
+python3 -I docs/pruefung/werkzeuge/vergleich_plaene.py db/haushalt.sqlite raw/pdf/<Teil-I>.pdf docs/pruefung/werkzeuge <ausgabe.json>
+python3 -I docs/pruefung/werkzeuge/raster.py db/haushalt.sqlite raw/pdf/<Teil-I>.pdf docs/pruefung/werkzeuge 103 105 zahlzeilen
+```
+`plaene_extract.py` (Plan-Tabellen), `zelle.py` (Zellprüfung), `raster.py` (Anl. 2/3), `stichprobe_*.py`
+(Anlagen, Stellen, Kennzahlen; Argumente: DB, PDF, Werkzeugordner, Ausgabe-JSON, ggf. Seed). Benötigt `pymupdf`.

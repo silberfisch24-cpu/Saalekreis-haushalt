@@ -115,6 +115,38 @@ def liquiditaet():
 
 
 # ---------------------------------------------------------------- Grafiken
+def je_einwohner(E):
+    """D6 (Christian 03.12.2026 22:46): Jahresergebnis, Zuschussbedarf und Kreisumlage je Einwohner über die Jahre."""
+    EW = {}
+    v27 = mehrfach("ew27", "HH2027", r"Einwohner ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) EUR/EW")
+    v26 = mehrfach("ew26", "HH2026", r"Einwohner ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) EUR/EW")
+    for j, v in zip(range(2019, 2027), v26):
+        EW[j] = (v, "ew26")
+    for j, v in zip(range(2021, 2028), v27):
+        EW[j] = (v, "ew27")
+    pruefe("Einwohner 2021–2024: HH 2026 = HH 2027", all(v26[j - 2019] == v27[j - 2021] for j in range(2021, 2025)))
+    pruefe("Einwohner 31.12.2025 = Überblick HH 2027", beleg("ew25_ueb", "HH2027", r"Einwohner: ([\d.]+) \(Stand 31\.12\.2025\)")
+           == EW[2025][0])
+    # Kreisumlage (Konto 418200) und Zuschussbedarf der Teilhaushalte 01–09 (Z. 25) aus den Vergleichsspalten
+    quellen = {2023: ("db/haushalt_2025.sqlite", "HH2025_T1", "Ergebnis"), 2024: ("db/haushalt_2026.sqlite", "HH2026_T1", "Ergebnis"),
+               2025: ("db/haushalt.sqlite", "HH2027_T1", "Ergebnis"), 2026: ("db/haushalt.sqlite", "HH2027_T1", "Ansatz"),
+               2027: ("db/haushalt.sqlite", "HH2027_T1", "Ansatz")}
+    KU, TH = {}, {}
+    for j, (db, dok, art) in quellen.items():
+        c = sqlite3.connect(f"file:{os.path.join(ROOT, db)}?mode=ro", uri=True)
+        ku, sk = c.execute("select sum(betrag_eur), min(seite) from wert where dokument_id=? and ebene='konto' and "
+                           "sachkonto='418200' and plan='Ergebnisplan' and jahr=? and art=?", (dok, j, art)).fetchone()
+        rows = c.execute("select budget_kz, betrag_eur, seite from wert where dokument_id=? and ebene='budget' and "
+                         "plan='Ergebnisplan' and zeile_nr=25 and jahr=? and art=?", (dok, j, art)).fetchall()
+        ges = c.execute("select betrag_eur from wert where dokument_id=? and ebene='gesamt' and plan='Ergebnisplan' and "
+                        "zeile_nr=22 and jahr=? and art=?", (dok, j, art)).fetchone()[0]
+        pruefe(f"Teilhaushalte {j} = Jahresergebnis ({dok})", abs(sum(r[1] for r in rows) - ges) < 1)
+        KU[j] = (ku / 1000, f"{dok} S. {sk}")
+        TH[j] = (sum(r[1] for r in rows if r[0] != "10") / 1000,
+                 f"{dok} S. " + ", ".join(str(r[2]) for r in rows if r[0] != "10"))
+    return EW, KU, TH
+
+
 def svg_ergebnis(E):
     W, H, L, R, O, U = 760, 360, 56, 16, 58, 44
     jahre = list(range(2019, 2028))
@@ -186,7 +218,42 @@ def svg_liqui(P, I):
 
 
 # ---------------------------------------------------------------- Bericht
-def bericht(E, W, P, I):
+def je_ew_text(E, EW, KU, TH, w):
+    eur = lambda teur, j: f"{teur * 1000 / EW[j][0]:,.0f}".replace(",", ".")
+    w("## 4. Je Einwohner\n")
+    w("Jahresergebnis, Zuschussbedarf der Fachbereiche (Teilhaushalte 01–09, Ergebnis Z. 25) und Kreisumlage, je Einwohner "
+      "gerechnet [R]. Einwohnerzahl wie in den Verschuldungstabellen der Pläne. EUR je Einwohner, gerundet.\n")
+    w("| Jahr | Einwohner | Jahresergebnis Plan | Jahresergebnis Ist | Zuschussbedarf TH 01–09 | Kreisumlage |")
+    w("|---|---:|---:|---:|---:|---:|")
+    for j in range(2019, 2028):
+        ist = E.get(("ist", j), E.get(("ber", j)))
+        mark = "" if ("ist", j) in E else " ¹" if ist is not None else ""
+        plan = E.get(("nt", j), E.get(("plan", j)))
+        w(f"| {j}{' (Plan)' if j >= 2026 else ''} | {f'{EW[j][0]:,.0f}'.replace(',', '.')} | "
+          f"{eur(plan, j) if plan is not None else '–'} | {(eur(ist, j) + mark) if ist is not None and j <= 2025 else '–'} | "
+          f"{eur(TH[j][0], j) if j in TH else '–'} | {eur(KU[j][0], j) if j in KU else '–'} |")
+    w("")
+    w(f"¹ bereinigtes Ergebnis laut Vorbericht (Abschnitt 1). Plan = Satzung, 2025 und 2026 nach Nachtrag. Belege Einwohner: "
+      f"2019–2020 {q('ew26')}, 2021–2027 {q('ew27')}. Zuschussbedarf (Teilhaushalte 01–09): 2023 {TH[2023][1]}; 2024 "
+      f"{TH[2024][1]}; 2025–2027 {TH[2025][1]}. Kreisumlage (Konto 418200): 2023 {KU[2023][1]}, 2024 {KU[2024][1]}, 2025–2027 "
+      f"{KU[2025][1]}. 2023 und 2024 Ist laut Ergebnisspalte des Folgeplans, 2025 vorläufig. 2026 ist der Ansatz der Satzung "
+      "ohne Nachtrag.\n")
+    a, b = TH[2023][0] * 1000 / EW[2023][0], TH[2027][0] * 1000 / EW[2027][0]
+    w(f"- **Zuschussbedarf:** Je Einwohner steigt er von {eur(-TH[2023][0], 2023)} EUR (Ist 2023) auf {eur(-TH[2027][0], 2027)} EUR "
+      f"(Plan 2027), um {pz(b / a - 1)} [R]. Absolut sind es {pz(TH[2027][0] / TH[2023][0] - 1)}; der Unterschied kommt von der "
+      f"sinkenden Einwohnerzahl ({f'{EW[2023][0]:,.0f}'.replace(',', '.')} auf {f'{EW[2027][0]:,.0f}'.replace(',', '.')}) [R].")
+    w(f"- **Kreisumlage:** {eur(KU[2023][0], 2023)} EUR je Einwohner 2023, {eur(KU[2024][0], 2024)} EUR 2024, "
+      f"{eur(KU[2025][0], 2025)} EUR 2025 und {eur(KU[2027][0], 2027)} EUR im Plan 2027 [R]. Der Sprung 2025 ist ein Ausreißer: "
+      f"Die Kreisumlage 2025 betrug {mio(KU[2025][0])} Mio. EUR ({KU[2025][1]}) gegenüber {mio(KU[2024][0])} Mio. EUR 2024. [KI] Er "
+      "passt zur stark gestiegenen Steuerkraft einzelner Gemeinden, vor allem Leunas (Analyse T7); er ist kein Dauerzustand, "
+      "wie der niedrigere Ansatz 2027 zeigt.")
+    w(f"- **Plausibilität:** Die Einwohnerzahl 2022 und 2023 ist in allen Plänen gleich ({f'{EW[2022][0]:,.0f}'.replace(',', '.')}); "
+      "die Pläne haben 2023 offenbar keinen neuen Stand eingesetzt [E]. Für 2026 und 2027 nutzt der Plan Prognosen. Der "
+      "Vergleich mit anderen Landkreisen Sachsen-Anhalts (Statistisches Landesamt, Jahresrechnungsstatistik) war heute Nacht "
+      "nicht möglich, weil die Quelle aus der Arbeitsumgebung nicht erreichbar ist; er ist als offener Punkt vermerkt.\n")
+
+
+def bericht(E, W, P, I, X):
     jahre = range(2019, 2026)
     diff = {j: E[("ber", j)] - E[("plan", j)] for j in jahre}
     mittel = sum(diff.values()) / len(diff)
@@ -214,7 +281,7 @@ def bericht(E, W, P, I):
     w("|---|---:|---:|---:|---:|---:|")
     for j in jahre:
         nt = mio(E[("nt", j)]) if ("nt", j) in E else "–"
-        ist = mio(E[("ist", j)]) if ("ist", j) in E else "–"
+        ist = (mio(E[("ist", j)]) + (" (vorläufig) ²" if j == 2025 else "")) if ("ist", j) in E else "–"
         w(f"| {j} | {mio(E[('plan', j)])} | {nt} | {mio(E[('ber', j)])} | {ist} | {'+' if diff[j] > 0 else ''}{mio(diff[j])} |")
     w(f"| 2026 | {mio(E[('plan', 2026)])} | {mio(E[('nt', 2026)])} | Prognose der Verwaltung: rund {mio(E[('prog', 2026)])} besser | – | – |")
     w(f"| 2027 | {mio(p27)} | – | – | – | – |")
@@ -222,6 +289,8 @@ def bericht(E, W, P, I):
     w("Belege Plan: " + "; ".join(f"{j} {q('p' + str(j))}" for j in range(2019, 2027)) + f"; 2027 HH2027_T1 S. {E['s_p2027']}. "
       f"Nachträge: 2025 {q('nt2025')}, 2026 {q('nt2026')}. Ist bereinigt: " + "; ".join(f"{j} {q('b' + str(j))}" for j in jahre)
       + f". Ergebnisrechnung: 2022 {q('u2022')}, 2023 {q('u2023')}, 2024 {q('u2024')}, 2025 HH2027_T1 S. {E['s_u2025']}. "
+      "² 2022–2024 aus dem Jahresabschluss bzw. dessen Ergebnis laut Folgeplan; 2025 vorläufig laut Ergebnisspalte des "
+      "HH 2027, der Jahresabschluss 2025 liegt noch nicht vor. "
       f"Prognose 2026: {q('prog2026')}. 2019 war ausgeglichen geplant (Erträge gleich Aufwendungen, {q('p2019')}).\n")
     w("**Treiber.** Die Vorberichte nennen jedes Jahr dieselben Quellen der Verbesserung: das Personalbudget (unbesetzte Stellen), "
       "Bildung/Schulen, SGB II, Bauordnung und zentrale Finanzleistungen (HH2026_T1 S. 19; HH2027_T1 S. 19/20). Hinzu kommen nicht "
@@ -270,7 +339,8 @@ def bericht(E, W, P, I):
       "(HH 2027) [R].")
     w("- [KI] Die mittelfristige Planung ist eine Fortschreibung mit Sicherheitsabschlag, keine Prognose. Für Entscheidungen ist "
       "der Abstand zwischen Plan und Ist der Vorjahre aussagekräftiger als die Finanzplanungsjahre selbst.\n")
-    w("## 4. Faktencheck\n")
+    je_ew_text(E, *X, w)
+    w("## 5. Faktencheck\n")
     w("| Aussage | Quelle | Zahlen | Bewertung |")
     w("|---|---|---|---|")
     w(f"| „In Abhängigkeit des Mittelabflusses ist davon auszugehen, dass der Landkreis ab dem HHJ 2028/2029 Liquiditätskredite in "
@@ -282,7 +352,7 @@ def bericht(E, W, P, I):
     w(f"| Für 2026 „voraussichtliche Ergebnisverbesserung von ca. 10,0 Mio. EUR“ | {q('prog2026')} | Mittel der Vorjahre "
       f"+{mio(mittel)} Mio. EUR [R] | **plausibel.** Sie liegt im Rahmen der Vorjahre, ist aber schon für den Ausgleich 2027 verplant (A1). |")
     w("")
-    w("## 5. Einordnung\n")
+    w("## 6. Einordnung\n")
     w("1. **[KI] Die Planung ist vorsichtig, nicht falsch.** Ansätze sind Obergrenzen; Vakanzen, Verzögerungen und Mehrerträge "
       "fallen fast immer zugunsten des Ist aus. Das Haushaltsrecht verlangt diese Vorsicht.")
     w("2. **[KI] Für die Bewertung des Defizits 2027 heißt das:** Das Ist dürfte besser ausfallen als −35,0 Mio. EUR. Für die Frage, "
@@ -294,6 +364,8 @@ def bericht(E, W, P, I):
     w("- Ist 2019–2021 nur als vorläufiges, bereinigtes Ergebnis aus den Vorberichten; Jahresabschlüsse 2019–2022 liegen nicht im Repo.")
     w("- Differenz Finanzmittelbestand Ende 2023 zwischen HH 2025 und Jahresabschluss 2023 (Frage an die Kämmerei).")
     w("- Plan-Ist je Produkt 2024 und 2025: A3 Abschnitt 2.")
+    w("- Vergleich je Einwohner mit anderen Landkreisen Sachsen-Anhalts (Statistisches Landesamt, Jahresrechnungsstatistik "
+      "6L202): Quelle aus der Arbeitsumgebung nicht erreichbar; nachholen, sobald zugänglich (z. B. über Christians PC).")
     return "\n".join(L) + "\n"
 
 
@@ -302,7 +374,8 @@ def main():
     W = wandernd()
     P, I = liquiditaet()
     beleg("liq2027", "HH2027", r"In Abhängigkeit des Mittelabflusses ist davon auszugehen, dass der Landkreis ab dem HHJ 2028/2029", None)
-    md = bericht(E, W, P, I)
+    X = je_einwohner(E)
+    md = bericht(E, W, P, I, X)
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(HIER, "A5_TREFFSICHERHEIT.md"), "w", encoding="utf-8").write(md)
     open(os.path.join(OUT, "a5_ergebnis.svg"), "w", encoding="utf-8").write(svg_ergebnis(E))

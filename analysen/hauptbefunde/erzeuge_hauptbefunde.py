@@ -437,7 +437,8 @@ def berechne(D):
 
 
 # ------------------------------------------------------------------ B3/B4 (Nachtschicht): Belege aus Vorjahresplänen und JA
-EXT = {"HH2025_T1": ("db", ROOT / "db" / "haushalt_2025.sqlite"),
+EXT = {"HH2027_T1": ("db", DB),
+       "HH2025_T1": ("db", ROOT / "db" / "haushalt_2025.sqlite"),
        "HH2026_T1": ("db", ROOT / "db" / "haushalt_2026.sqlite"),
        "REG_2023_JA_Jahresabschluss": ("pdf", ROOT / "raw" / "pdf" / "2023_JA_Jahresabschluss.pdf"),
        "REG_2024_JA_Jahresabschluss": ("pdf", ROOT / "raw" / "pdf" / "2024_JA_Jahresabschluss.pdf")}
@@ -510,6 +511,9 @@ def vorjahre_bilanz(R):
     p26 = ext_wert("FMB-Prognose HH 2026", "HH2026_T1", 31, r"2026 Finanzmittelbestand ([-\d.,]+) ([-\d.,]+) ([-\d.,]+)",
                    (1, 2, 3))
     V["hh26_fmb"] = {2024: p26[0] * 1000, 2025: p26[1] * 1000, 2026: p26[2] * 1000}
+    ew = ext_wert("Einwohner 2021–2027 (Verschuldungstabelle)", "HH2027_T1", 36,
+                  r"Einwohner ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+) EUR/EW", tuple(range(1, 8)))
+    V["ew"] = dict(zip(range(2021, 2028), ew))
     return V
 
 
@@ -678,6 +682,10 @@ def a1(R, sha):
     L.append(f"- Vom Entwurf zur Vorlage stieg das Defizit von {teur(-R['entwurf']['alt'])} auf {teur(-R['entwurf']['neu'])} TEUR "
              f"({teur(R['entwurf']['diff'], True)} TEUR), vor allem durch die Kreisumlage ({teur(R['entwurf_ku'], True)} TEUR nach "
              f"den vorläufigen Steuerkraftzahlen) (HH2027_ANL2 S. {R['entwurf']['seite']}).")
+    ew = R["vj"]["ew"]
+    L.append(f"- **Je Einwohner** [R]: Das Defizit 2027 entspricht {fz(-e[2027] / ew[2027], 0)} EUR je Einwohner "
+             f"({fz(ew[2027], 0)} Einwohner laut Plan, S. 36); der Überschuss 2025 lag bei {fz(e[2025] / ew[2025], 0)} EUR je "
+             "Einwohner. Reihe 2019–2027 mit Zuschussbedarf und Kreisumlage je Einwohner: [A5](A5_TREFFSICHERHEIT.md), Abschnitt 4.")
     L.append("")
     L += ruecklage_vorjahre_text(R)
 

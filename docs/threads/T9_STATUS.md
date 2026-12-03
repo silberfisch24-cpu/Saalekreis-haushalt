@@ -38,7 +38,12 @@ Vorjahresdatenaufnahme (E-007).
   - B4 A2: Finanzmittelbestand Ist 2022–2025 gegen Prognosen HH 2025/2026
   - Kopfzeile ohne „Keine Vorjahrespläne“; Belege der Vorjahre werden seitengenau gegen DB-Seitentext bzw. PDF geprüft
     (`out/pruefungen.txt` 95/95)
-  - Nicht lösbar heute Nacht: Ist 2019–2021 nur als vorläufiges, bereinigtes Ergebnis aus Vorberichten (JA 2019–2022 nicht
+  - B7 A4: Nachträge 2020 (Investitionen −1.008,1 TEUR auf 20.449,0, REG_2020_NT1_Haushaltsplan S. 26) und 2022 (VE Digitalpakt;
+    Investitionsansatz nach Nachtrag nicht im Repo) ergänzt; 2019/2021/2023/2024 laut Vorberichten ohne Nachtrag (76/76)
+  - D6 A5 Abschnitt 4 / A1: Jahresergebnis, Zuschussbedarf TH 01–09 und Kreisumlage je Einwohner 2019–2027; Ausreißer
+    Kreisumlage 2025 begründet; Hinweis P zu #112 umgesetzt (Ist 2025 „vorläufig“) (A5 50/50, Hauptbefunde 96/96)
+  - Nicht lösbar heute Nacht: Vergleich je Einwohner mit anderen Landkreisen (Statistisches Landesamt aus der Cloud nicht
+    erreichbar); Ist 2019–2021 nur als vorläufiges, bereinigtes Ergebnis aus Vorberichten (JA 2019–2022 nicht
     im Repo; Christians PC aus); Pläne 2020–2023 nur als Textfassung, Seitenzahlen dort ungeprüft
 
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
@@ -67,7 +72,7 @@ Vorjahresdatenaufnahme (E-007).
 - A4 und Zeitreihen-Vorschlag: Prüfung durch P, Entscheidung Christians zur Rangfolge; bei Zustimmung A5 „Treffsicherheit“
 - Prüfung der Zahlen durch Thread P (über den Koordinator), danach Merge
 - Atlas-Einbindung der Kernaussagen mit T2 abstimmen
-- Nachtschicht offen: A4 um Nachträge 2019–2024 (B7); je-Einwohner-Werte und Plausibilisierung in A1/A5 (D6, Christian 22:46)
+- Offen: Vergleich je Einwohner mit anderen Landkreisen LSA (StaLa 6L202) – Quelle aus der Cloud gesperrt, über Christians PC nachholen
 
 ## Anfragen an andere Threads
 - T0 ist geschlossen; mit Freigabe Christians (03.12.2026) selbst erledigt: T9 in `00_THREAD_PROTOKOLL.md`, BEF-T9-01…03 als P-19 bis P-21 in `05_OFFENE_PUNKTE.md` (Hinweis bei P-01)

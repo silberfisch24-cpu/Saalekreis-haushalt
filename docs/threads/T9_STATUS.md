@@ -36,7 +36,7 @@ Vorjahresdatenaufnahme (E-007).
 - Nach Freigabe der Vorjahres-PDFs (E-007): A3 um Plan-Ist-Vergleich je Produkt (Ansatz 2025 gegen Ist 2025) erweitern
 
 ## Anfragen an andere Threads
-- T0: T9 in `00_THREAD_PROTOKOLL.md` aufnehmen (Pfade `analysen/hauptbefunde/`, `docs/threads/T9_STATUS.md`); BEF-T9-01…03 in 05
+- T0 ist geschlossen; mit Freigabe Christians (03.12.2026) selbst erledigt: T9 in `00_THREAD_PROTOKOLL.md`, BEF-T9-01…03 als P-19 bis P-21 in `05_OFFENE_PUNKTE.md` (Hinweis bei P-01)
 - R: (1) Zählt der Finanzmittelbestand als „Liquiditätsreserve“ im Sinne von § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA, wenn der Plan
   Liquiditätsreserven mit 0 ausweist (S. 122)? (2) Ist nach § 100 Abs. 3 KVG LSA für HH 2027 ein Haushaltskonsolidierungskonzept
   erforderlich, wenn der Ausgleich nur mit einer erhofften Ergebnisverbesserung 2026 erreichbar wäre?

@@ -13,12 +13,20 @@
   Rechtsanspruch/Einzelfallbedarf §§ 27, 35a, 41, 42 SGB VIII, § 79 Abs. 3 (Personalbemessung), § 9 FAG ohne Zweckbindung und nur
   bis 2026 beziffert (S. 27), § 99 Abs. 3 KVG LSA.
 - Befund 5 mit Seiten und Werten an T2 geschickt (Aufnahme in `pruefung`).
+- PR #20 gemergt. Danach `BERICHT.md` im neuen Textmuster nach der Mustervorlage von T8 neu geschrieben (Auftrag Christian
+  03.12.2026): je Einheit ein Absatz (Kernaussage, Treiber, Gegenbewegung, Finanzplanung, Auffälligkeit [Muster]), Zahlen in
+  ganzen Sätzen, Beträge ab 1 Mio. EUR mit einer Nachkommastelle. Neuer **Faktencheck** je Einheit als Dreizeilenblock
+  (Aussage wörtlich, Zahlen, Bewertung) mit den Stufen bestätigt/teilweise/widersprüchlich/nicht belegt/keine Aussage:
+  12 Aussagen, davon 6 bestätigt, 4 teilweise, 1 widersprüchlich (UMA S. 81), 1 nicht belegt (S. 79). Zitate in
+  `faktencheck_zitate.csv`, wörtlich gegen den Seitentext geprüft (TABELLEN T11, Abbruch bei fehlendem Zitat).
+  Neue Einheit Unterhaltsvorschuss (34111); Bewertung T3 heißt jetzt Einschätzung [KI].
 
 ## Ergebnisse (Dateien)
 | Datei | Inhalt |
 |---|---|
 | `analysen/jugendhilfe/BERICHT.md` | Briefing-Abschnitt 1 mit Kernaussagen, Belegen, Befunden, gekennzeichneter Bewertung |
-| `analysen/jugendhilfe/TABELLEN.md` | alle Tabellen T1–T10 mit Belegspalte (maschinell erzeugt) |
+| `analysen/jugendhilfe/TABELLEN.md` | alle Tabellen T1–T11 mit Belegspalte (maschinell erzeugt) |
+| `analysen/jugendhilfe/faktencheck_zitate.csv` | Zitate der Verwaltung mit Seite und Faktencheck-Stufe |
 | `analysen/jugendhilfe/abfragen.sql` | benannte SQL-Abfragen auf `db/haushalt.sqlite` |
 | `analysen/jugendhilfe/auswertung.py` | Auswertung: `python3 -I analysen/jugendhilfe/auswertung.py` |
 | `analysen/jugendhilfe/out/*.csv` | Hilfearten, Zerlegung, Produkte, Vorbericht S. 81, Stellen, Befunde |
@@ -38,7 +46,7 @@ Fakten aus der Quelle, keine Bewertung. Details: `analysen/jugendhilfe/out/befun
    2026 ff. klären (T2/T0), bevor Zeitreihen ab 2025 gebildet werden.
 
 ## Nächster Schritt
-- Nach Merge von PR #19 (T2, Vorbericht-Kennzahlen) prüfen, ob `abfragen.sql`/`auswertung.py` weiter passen; ggf. S. 81 aus `kennzahl` statt Seitentext lesen.
+- PR Textmuster/Faktencheck: Prüfung durch P, danach Merge durch P. Faktencheck-Stufen ggf. in den Atlas übernehmen (T2, `faktencheck_zitate.csv`).
 - JSON-Format `out/jugendhilfe_atlas.json` stabil halten (T2 baut die Atlas-Ansicht darauf); neue Felder nur zusätzlich.
 - Ansicht „Schwerpunkt Jugendhilfe“ im Haushaltsatlas mit T2 abstimmen (Datenpaket liegt vor).
 - Abschnitt 2 / Entscheidungsspur Jugendhilfe 2024–2027 (E-013), sobald Christian die Vorjahres-PDFs freigibt (E-007).

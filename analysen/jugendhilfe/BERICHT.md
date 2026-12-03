@@ -29,7 +29,8 @@
    3,2 Mio. EUR auf zusätzliche Fälle zurück [R]. Der Vorbericht nennt dagegen die Entgelte als maßgeblichen Grund (S. 80).
 3. Der größte Einzelposten sind die stationären Hilfen zur Erziehung mit 268 Fällen und 24,5 Mio. EUR Aufwand (S. 645).
 4. Von zwölf geprüften Aussagen der Verwaltung sind sechs bestätigt, fünf teilweise zutreffend und eine
-   nicht belegt (Abschnitt 8).
+   nicht belegt (Abschnitt 8). Beim Abgleich mit dem Landesrecht widerspricht das Produktblatt der UMA dem eigenen Wirkungskreis nach
+   § 1 Abs. 3 KJHG-LSA (S. 649).
 
 ## 1 Teilhaushalt 07 Jugend (gesamt)
 
@@ -452,6 +453,52 @@ sich aus dem Plan nicht prüfen.
 | Unterhaltsvorschuss: Berechtigte ändern sich nur geringfügig | S. 75 | bestätigt |
 | Unterhaltsvorschuss: keine weitere Anpassung 2027 | S. 75 | teilweise |
 | Personal des Jugendamts | – | keine Aussage |
+| Landesrecht: Kreisanteil an der Förderung der Jugendarbeit 38 % (§ 31 KJHG-LSA) | S. 77 | bestätigt |
+| Landesrecht: Kreispauschalen nach § 12a KiFöG, Steigerung um 3,5 % angenommen | S. 76 | nicht belegt |
+| Landesrecht: UMA (36332) als Pflichtaufgabe im übertragenen Wirkungskreis (§ 1 Abs. 3 KJHG-LSA) | S. 649 | widersprüchlich |
+
+### Abgleich mit dem Landesrecht
+
+Die Vorgaben stammen aus `docs/06_RECHTSGRUNDLAGEN.md`, Abschnitt B.1; Thread R hat den Wortlaut am amtlichen Text geprüft.
+
+**Förderung der Jugendarbeit nach § 31 KJHG-LSA (36251, 36311)**
+
+- *Vorgabe:* Die Landeszuweisung für Fachkräfte und Maßnahmen nach §§ 11 bis 14 SGB VIII setzt eine Beteiligung des Kreises von
+  mindestens 30 % und eine beschlossene Jugendhilfeplanung voraus (§ 31 Abs. 3 KJHG-LSA).
+- *Aussage der Verwaltung:* „Der Eigenanteil des Landkreises liegt wie in den Vorjahren bei 38 v. H.“ (S. 77).
+- *Zahlen:* Für die geförderten Projekte plant der Landkreis 2027 Projektkosten von 1.185,0 TEUR und einen Eigenanteil von
+  450,0 TEUR (S. 85). Davon entfallen 1.050,0 TEUR Projektkosten und 399,0 TEUR Eigenanteil auf die Jugendarbeit (36251) und
+  135,0 TEUR und 51,0 TEUR auf die Jugendsozialarbeit (36311) (S. 96). Der Eigenanteil beträgt damit 38 %; die Mindestbeteiligung
+  von 30 % entspräche 356 TEUR, der Plan liegt rund 95 TEUR darüber [R]. Ob eine beschlossene Jugendhilfeplanung vorliegt, steht
+  nicht im Plan.
+- *Bewertung:* **bestätigt**. Der Anteil liegt über der gesetzlichen Mindestbeteiligung; die zweite Voraussetzung lässt sich aus dem
+  Plan nicht prüfen.
+
+**Kreispauschalen nach § 12a KiFöG (36111)**
+
+- *Vorgabe:* Der Kreis zahlt aus eigenen Mitteln Pauschalen je Kind, seit 01.01.2019 monatlich 129,13 EUR für Kinder unter
+  3 Jahren, 76,37 EUR bis zum Schuleintritt und 35,09 EUR für Schulkinder, jährlich an die Tarifentwicklung angepasst
+  (§ 12a Abs. 1 bis 3 KiFöG).
+- *Aussage der Verwaltung:* „Bei den Landkreiszuweisungen nach § 12 KiFöG wurde auf Basis der für 2026 gezahlten Beträge eine
+  Steigerung um 3,5 v. H. angenommen.“ (S. 76).
+- *Zahlen:* Die Pauschalen 2026 betragen 163,40 EUR, 96,64 EUR und 44,40 EUR je Kind und Monat (S. 76). Das sind in allen drei
+  Stufen 27 % mehr als die Ausgangswerte von 2019 [R]; von 2025 auf 2026 stiegen sie um 4 % (S. 76). Die Sätze für 2027 nennt der
+  Plan nicht. Ein eigenes Konto für die Pauschalen gibt es im Produkt 36111 nicht (S. 629, 630), und Kinderzahlen je Altersstufe
+  fehlen; der Ansatz lässt sich deshalb nicht nachrechnen.
+- *Bewertung:* **nicht belegt**. Die Sätze bis 2026 folgen der gesetzlichen Fortschreibung; ob der Ansatz 2027 dazu passt, zeigt der
+  Plan nicht.
+
+**Wirkungskreis der Jugendhilfe nach § 1 Abs. 3 KJHG-LSA (36332)**
+
+- *Vorgabe:* „Die Aufgaben der örtlichen Träger der öffentlichen Jugendhilfe werden als Pflichtaufgabe des eigenen Wirkungskreises
+  durch das Jugendamt wahrgenommen“ (§ 1 Abs. 3 KJHG-LSA). Das gilt auch für die vorläufige Inobhutnahme unbegleiteter
+  Minderjähriger nach § 42a SGB VIII.
+- *Aussage der Verwaltung:* „100% Pflichtaufgabe im übertragenen Wirkungskreis“ (S. 649, Produkt 36332).
+- *Zahlen:* Die übrigen 14 SGB-VIII-Produkte des Teilhaushalts führen den eigenen Wirkungskreis (S. 628–672). Übertragen sind
+  außerdem der Unterhaltsvorschuss (34111, S. 625) und das Produkt 36371 (S. 674), die nicht nach SGB VIII laufen. Auf die
+  Beträge wirkt sich die Einstufung nicht aus; das Land erstattet die UMA-Kosten (S. 81).
+- *Bewertung:* **widersprüchlich**. Das Produktblatt 36332 nennt den übertragenen Wirkungskreis, das Landesrecht den eigenen. Die
+  Einstufung von T5 (übertragen, nach S. 649) sollte angepasst werden.
 
 ## 9 Finanzierung: Bezug zur Kreisumlage und Ergänzungszuweisung
 

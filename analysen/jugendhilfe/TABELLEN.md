@@ -481,3 +481,6 @@ Die Kreisumlage ist eine allgemeine Deckungsmittel-Position; der Vergleich zeigt
 | FC-10 | HH2027_T1 S. 76 | „Dennoch fallen die Planansätze für das Jahr 2027 in beiden Bereichen geringer aus.“ | bestätigt | ja |
 | FC-11 | HH2027_T1 S. 75 | „Die Zahl der Leistungsberechtigten nach dem Unterhaltsvorschussgesetz (UhVorschG) ändert sich in den Jahren nur geringfügig.“ | bestätigt | ja |
 | FC-12 | HH2027_T1 S. 75 | „Für die Haushaltsplanung 2027 ist keine weitere Anpassung vorgesehen.“ | teilweise | ja |
+| FC-13 | HH2027_T1 S. 77 | „Der Eigenanteil des Landkreises liegt wie in den Vorjahren bei 38 v. H.“ | bestätigt | ja |
+| FC-14 | HH2027_T1 S. 76 | „Bei den Landkreiszuweisungen nach § 12 KiFöG wurde auf Basis der für 2026 gezahlten Beträge eine Steigerung um 3,5 v. H. angenommen.“ | nicht belegt | ja |
+| FC-15 | HH2027_T1 S. 649 | „100% Pflichtaufgabe im übertragenen Wirkungskreis“ | widersprüchlich | ja |

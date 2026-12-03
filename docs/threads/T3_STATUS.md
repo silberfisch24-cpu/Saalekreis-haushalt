@@ -26,6 +26,11 @@
   `out/zeitreihen_hilfearten.csv/.json`, 14 SVG-Grafiken (`out/grafiken/`) und die Blöcke in `BERICHT.md` (Abschnitte 2–6).
   Farbe günstig/ungünstig wie im Atlas (blau/orange gestrichelt, unter 1 % neutral). Atlas-Paket additiv um `zeitreihen` erweitert.
   Vorjahre: weitere Quelle in `QUELLEN` eintragen; Hauptreihe Ist vor Plan, neuester Plan zuerst (erst nach Freigabe, E-007).
+- Auftrag P (16:10): Landesrecht aus docs/06 B.1 in den Faktencheck. Neu in BERICHT.md Abschnitt 8 „Abgleich mit dem
+  Landesrecht“: § 31 KJHG-LSA Kreisanteil 38 % (450,0 von 1.185,0 TEUR, S. 85/96; Mindestanteil 30 %) bestätigt;
+  § 12a KiFöG Kreispauschalen 2026 +27 % ggü. 2019 (S. 76), Ansatz 2027 nicht nachrechenbar, nicht belegt;
+  § 1 Abs. 3 KJHG-LSA vs. Produktblatt 36332 „übertragener Wirkungskreis“ (S. 649) widersprüchlich → T5-Einstufung anpassen.
+  Zitate FC-13 bis FC-15 in faktencheck_zitate.csv (wörtlich geprüft).
 
 ## Ergebnisse (Dateien)
 | Datei | Inhalt |

@@ -3,6 +3,17 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-012 · 03.12.2026 · Abgrenzungsfragen der Pflicht/freiwillig-Liste (Entscheidung Christian, Konzept-Thread K; Anfrage T5)
+**Entscheidung:** Konkretisiert E-010.
+1. **Pflichtaufgaben ohne Spielraum** (z. B. Kfz-Zulassung, Hilfen zur Erziehung) werden in der Liste **aufgeführt**,
+   gekennzeichnet als „Pflicht, kein Spielraum“, und **nicht** in die Summe „gestaltbar“ eingerechnet. Die Liste ist damit vollständig.
+2. **Interne Querschnittsdienste** (IT, Personal, Gebäude, Steuerung) werden als „gestaltbarer Umfang“ gelistet, aber in einem
+   **eigenen Block** getrennt von den Fachaufgaben ausgewiesen.
+3. **Schulträgerschaft** (Schulen, Sporthallen, Schülerbeförderung) wird **insgesamt** gelistet, gekennzeichnet als
+   „Pflicht im Ob, Umfang gestaltbar“, weil das Gesetz kein bezifferbares Mindestniveau festlegt.
+**Verworfen:** Pflichtaufgaben ohne Spielraum weglassen (Vorschlag T5; widerspricht „alles“); Querschnittsdienste nicht listen;
+bei der Schulträgerschaft nur Standards über dem Minimum (Minimum nicht bezifferbar).
+
 ## E-011 · 03.12.2026 · Relevanzschwelle für Haushaltsänderungen (Entscheidung Christian, Konzept-Thread K)
 **Entscheidung:** Eine Änderung einer Haushaltsposition gilt im Briefing als relevant ab **50 TEUR und zugleich 5 %** oder ab
 **250 TEUR** unabhängig vom Prozentsatz. Grundeinstellung für Briefing und Auswertungen; im durchsuchbaren Modell frei einstellbar.

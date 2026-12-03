@@ -1,7 +1,7 @@
 # Wirkungsmodell: Gewerbesteuer Leuna, Umlagen an Land/Bund und Kreis, Finanzausgleich (HH 2027)
 
 > Thread T7 · Stand 03.12.2026 · Datenbasis: `db/haushalt.sqlite` (HH 2027, BV 062/2026, Planstand Vorlage) und
-> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B84; B58–B70 und B82–B84 aus Quellen der Stadt Leuna, des Landes und des StaLa, Stand 03.12.2026). Nachrechnung und
+> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B177; B118–B177 Langfristreihe 2019–2027 aus den Haushalten 2020–2026; B58–B70 und B82–B84 aus Quellen der Stadt Leuna, des Landes und des StaLa, Stand 03.12.2026). Nachrechnung und
 > Rechenbeispiel: [`wirkungsmodell.py`](wirkungsmodell.py), Ausgabe [`wirkungsmodell.json`](wirkungsmodell.json).
 >
 > Kennzeichnung: **[F]** Fakt (Dokument + Seite) · **[N]** Normtext (Quelle unten) · **[M]** Modellannahme / Einstufung
@@ -26,6 +26,10 @@
    (der Pressewert 470 v. H. ist nicht bestätigt). Ein FAG 2027 ist nicht in Kraft. Leuna plant die Gewerbesteuer von
    71,6 Mio. EUR (Ergebnis 2024) auf 16,6 Mio. (2026) und 20,25 Mio. EUR (2027). Offen bleibt, wie das Statistische
    Landesamt die Umlagekraftmesszahl rechnet; die Grundlagen sind nur der Verwaltung zugänglich (Abschnitt 7). [F]
+6. **Langfristig verschiebt sich die Last zu den übrigen 19 Gemeinden.** Ihre Kreisumlage stieg von 2019 bis 2026 von
+   70,0 auf 96,5 Mio. EUR (+38 %), bei allen 19. Leunas Kreisumlage schwankte zwischen 10,1 und 85,9 Mio. EUR. Der Anteil
+   der übrigen stieg von 70 % auf 88 %. Die Finanzplanung des Kreises lag für t+1 bis t+3 um bis zu 16 Mio. EUR daneben
+   (Abschnitt 4a, FC-7). [F][B]
 
 ## 2. Die Beteiligten und die Geldflüsse (Schema)
 
@@ -91,6 +95,71 @@ Grundsteuer B −1,83 Mio. · Grundsteuer A −0,32 Mio. EUR. Rund 66 % des Zuwa
 der Umlagegrundlage Schlüsselzuweisungen. [F berechnet] Dass dieser Anteil auf das Abklingen der Leuna-FAU zurückgeht, ist
 eine Zuordnung von T7: Die Verwaltung nennt die FAU Leunas als „hauptsächlich“ ursächlich (HH2027_ANL3 S. 4); eine Aufteilung
 der Schlüsselzuweisungen je Gemeinde liegt nicht vor. [B]
+
+## 4a. Langfristreihe 2019–2027: Leuna gegen die übrigen 19 Gemeinden [F]
+
+**Kernaussage.** Die Kreisumlage der 19 Gemeinden ohne Leuna ist von 2019 bis 2026 in jedem Jahr außer 2024 gestiegen,
+von 70,0 auf 96,5 Mio. EUR (+26,5 Mio. EUR, +38 %, B118–B131, B165). Alle 19 Gemeinden zahlen 2026 mehr als 2019 (B166).
+Leunas Kreisumlage schwankt im selben Zeitraum zwischen 10,1 Mio. EUR (2023) und 85,9 Mio. EUR (2025). Leunas Anteil an
+der Kreisumlage liegt zwischen 11 % und 49 %. Von 2019 bis 2026 bewegte sich die Kreisumlage insgesamt, außer 2025,
+zwischen 92,9 und 110,2 Mio. EUR, weil die Leuna-Ausschläge den stetigen Zuwachs der übrigen Gemeinden überlagern.
+
+| Jahr | Kreisumlage gesamt | davon Leuna | übrige 19 | Anteil Leuna | Grundlage SKZ GewSt | Grundlage SZW | Belege |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 2019 | 99,66 | 29,66 | 70,00 | 30 % | 119,65 | 23,77 | B118, B125, B132–B133 |
+| 2020 | 96,55 | 25,66 | 70,89 | 27 % | 109,09 | 22,59 | B119, B126, B135–B136 |
+| 2021 | 94,06 | 21,54 | 72,52 | 23 % | 99,51 | 22,61 | B120, B127, B138–B139 |
+| 2022 | 101,24 | 26,83 | 74,41 | 27 % | 113,93 | 22,53 | B121, B128, B141–B142 |
+| 2023 | 92,87 | 10,11 | 82,76 | 11 % | 89,23 | 25,06 | B122, B129, B144–B145 |
+| 2024 | 107,85 | 28,52 | 79,33 | 26 % | 127,19 | 23,14 | B123, B130, B147–B148 |
+| 2025 | 177,07 | 85,91 | 91,16 | 49 % | 270,30 | 27,55 | B124, B131, B04, B07 |
+| 2026 | 110,16 | 13,68 | 96,48 | 12 % | 146,41 | −3,64 | B13, B15, B05, B08 |
+| 2027 (Planung) | 123,65 | 30,57 | 93,09 | 25 % | 155,87 | 19,20 | B14, B16, B06, B09 |
+
+Mio. EUR; Festsetzungen, 2027 Planung. „Übrige 19“ und „Anteil“ sind gerechnet [R]. Die Werte je Gemeinde für alle neun
+Jahre stehen mit Dokument und Seite in [`zeitreihe_kreisumlage_gemeinden.csv`](zeitreihe_kreisumlage_gemeinden.csv)
+(Skript [`zeitreihe_kreisumlage.py`](zeitreihe_kreisumlage.py)). Ergebnis 2018 (Konto 418200): 92,30 Mio. EUR (B152).
+
+**Prüfung der Datenbasis.** Für jedes Jahr ergibt die Summe der 20 Gemeinden die gedruckte Summe auf den Euro. Mit den
+unveränderten Hebesätzen (39/41/45 v. H., seit 2011, B150) und den Umlagegrundlagen lässt sich jede Festsetzung
+2019–2026 und die Planung 2027 auf 1 bis 12 EUR genau nachrechnen. Für die nur 2023 vorhandene „Zuweisung zum Ausgleich
+weiterer Steuerausfälle“ (3,09 Mio. EUR, B151) nennt kein Dokument einen Satz; mit 41 v. H. stimmt die Rechnung auf
+10 EUR, mit 45 v. H. läge sie 123.603 EUR daneben. [M]
+
+**Treiber.** Die Gewerbesteuer-Grundlage aller Gemeinden schwankt zwischen 89,2 Mio. EUR (2023) und 270,3 Mio. EUR (2025).
+Das folgt im Abstand von zwei Jahren dem Gewerbesteueraufkommen, vor allem dem Leunas (`raw/text/2023_plan.txt`
+S. 72; FC-1). Der stetige
+Zuwachs der übrigen Gemeinden kommt aus breiteren Grundlagen: Der Gemeindeanteil an der Einkommensteuer stieg von
+55,3 Mio. EUR (2019) auf 72,7 Mio. EUR (2026, B170, B47). Bei 41 v. H. sind das allein 7,1 Mio. EUR mehr Kreisumlage im
+Jahr, verteilt auf alle Gemeinden [R].
+
+**Gegenbewegung.** In zwei Jahren sank die Kreisumlage der übrigen 19, jeweils um 3,4 Mio. EUR. 2024 fiel die nur 2023
+gezahlte Ausgleichszuweisung für Steuerausfälle weg (−1,3 Mio. EUR Kreisumlage, B151), und die Grundlagen
+Schlüsselzuweisungen (−0,8 Mio. EUR) und Umsatzsteueranteil (−0,5 Mio. EUR) waren niedriger. 2027 (Planung) sinken unter
+anderem die Grundlagen Grundsteuer A und B zusammen um 5,3 Mio. EUR, das sind −2,2 Mio. EUR Kreisumlage (B43–B46). Die
+Ursache des Grundsteuer-Rückgangs nennt Anl. 3 nicht. Die Wirkungen gelten für alle 20 Gemeinden; eine Aufteilung der
+Grundlagen je Gemeinde enthalten die Dokumente nicht. [R]
+
+**Auffälligkeit.** 2023 sank die Kreisumlage um 8,4 Mio. EUR, obwohl die übrigen 19 Gemeinden 8,4 Mio. EUR mehr
+zahlten: Leuna allein zahlte 16,7 Mio. EUR weniger (B128, B129). 2025 ist der Ausschlag nicht nur Leuna: Auch die übrigen
+19 zahlten 11,8 Mio. EUR mehr als 2024. Die Last verschiebt sich damit dauerhaft zu den übrigen Gemeinden: 2019 trugen
+sie 70 % der Kreisumlage, 2026 88 % [R].
+
+**Treffsicherheit der Finanzplanung (Konto 418200).** Die Planung für das jeweils nächste Jahr trifft die Festsetzung
+fast genau, weil die Steuerkraftzahlen dann schon bekannt sind (2020–2026 Abweichung höchstens 0,3 %, z. B. Planung
+2026 109,89 Mio. EUR gegen Festsetzung 110,16 Mio. EUR; B171–B177). Die Jahre der Finanzplanung (t+1 bis t+3) setzt der Kreis
+dagegen als runde Pauschalwerte an. Sie lagen in beide Richtungen um 1 bis 16 Mio. EUR daneben:
+
+| Haushalt (Beleg) | Planjahr | Finanzplanung | Festsetzung / Planung 2027 | Abweichung |
+|---|---|---:|---:|---:|
+| HH 2020 (B153–B155) | 2021 / 2022 / 2023 | 98,50 / 96,55 / 98,30 | 94,06 / 101,24 / 92,87 | −4,4 / +4,7 / −5,4 |
+| HH 2021, Entwurf (B156–B158) | 2022 / 2023 / 2024 | 94,00 / 94,00 / 97,41 | 101,24 / 92,87 / 107,85 | +7,2 / −1,1 / +10,4 |
+| HH 2025 (B159–B161) | 2026 / 2027 / 2028 | 100,85 / 115,00 / 115,00 | 110,16 / 123,65 / – | +9,3 / +8,7 / – |
+| HH 2026 (B162–B164) | 2027 / 2028 / 2029 | 108,00 / 108,00 / 96,50 | 123,65 / – / – | +15,7 / – / – |
+| HH 2027 (B76–B78) | 2028 / 2029 / 2030 | 116,00 / 116,00 / 125,00 | – | – |
+
+Mio. EUR; Abweichung = Festsetzung minus Finanzplanung [R]. Die Finanzpläne der Haushalte 2022–2024 liegen nur als
+Teilextrakte ohne Teilergebnisplan vor und fehlen daher.
 
 ## 5. Rechenbeispiel: ±10 Mio. EUR Gewerbesteuer in Leuna im Jahr t
 
@@ -325,14 +394,29 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   nutzt, kann nur die Kämmerei beantworten. Für 12 Gemeinden (29 % der Kreisumlage 2027) ist der Gegencheck öffentlich
   nicht möglich. [B]
 
+**FC-7** · `raw/text/2023_plan.txt` S. 72, REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage S. 3 · **bestätigt; Finanzplanung systematisch pauschal**
+- *Aussagen der Verwaltung:* (a) Hohe Steuerschwankungen bei Leuna wirken sich „zwei Jahre später“ auf die Kreisumlage
+  aus; die Entwicklung sei „schwer einschätzbar“ (HH 2023, Vorbericht S. 72). (b) Bei einem Rückgang der Steuererträge
+  Leunas auf ein normales Niveau zeichnen sich ab 2026 erhebliche Defizite im Kreishaushalt ab (Anl. 3 HH 2025 S. 3).
+- *Zahlen:* Leunas Kreisumlage folgt dem eigenen Gewerbesteueraufkommen mit zwei Jahren Abstand: Tiefpunkt 2023
+  (10,1 Mio. EUR) nach dem schwachen Steuerjahr 2021, Höchstwert 2025 (85,9 Mio. EUR) nach 2023, Rückgang 2026 auf
+  13,7 Mio. EUR (Abschnitt 4a, B125–B131, B15). Die Kreisumlage fiel 2026 um 66,9 Mio. EUR gegenüber 2025 (B124, B13).
+  Die Finanzplanung des Kreises für die Jahre t+1 bis t+3 lag 2021–2027 um 1 bis 16 Mio. EUR neben dem späteren Wert,
+  in beide Richtungen (Tabelle in Abschnitt 4a).
+- *Bewertung:* **(a) und (b) bestätigt.** Die Zweijahresregel ist in jedem Jahr der Reihe sichtbar. Die Finanzplanung
+  setzt dagegen keine Leuna-Ausschläge an, sondern runde Werte zwischen 94 und 125 Mio. EUR. Das ist bei unsicherer
+  Gewerbesteuer vertretbar, unterschätzt aber den Anstieg der übrigen 19 Gemeinden (+26,5 Mio. EUR seit 2019), der
+  stetig verlief und deshalb planbar gewesen wäre. Für 2028 bedeutet das: Der Kreis plant 116 Mio. EUR (B76), die
+  Gemeinden mit veröffentlichtem Plan setzen deutlich weniger an (FC-6). [B]
+
 ## 7. Lücken, offene Punkte, Befunde
 
 | ID | Gegenstand | Stand |
 |---|---|---|
-| P-T7-01 | **Hebesatz Gewerbesteuer Leuna:** 350 v. H. für 2026 und 2027 (Haushaltssatzung Leuna § 5, B58–B59, Q6). Der Pressewert 470/520 v. H. (Q4) ist damit nicht bestätigt; das Rechenbeispiel rechnet nur noch mit 350 v. H. Offen bleibt der genaue Satz 2022–2025 (Anl. 3 S. 4: „bis 2021 unter“ 350 v. H.); für das Modell ohne Belang, solange er bei 350 liegt. | weitgehend geklärt |
+| P-T7-01 | **Hebesatz Gewerbesteuer Leuna:** 350 v. H. für 2026 und 2027 (Haushaltssatzung Leuna § 5, B58–B59, Q6). Der Pressewert 470/520 v. H. (Q4) ist damit nicht bestätigt; das Rechenbeispiel rechnet nur noch mit 350 v. H. Offen bleibt der genaue Satz 2022–2025 (Anl. 3 S. 4: „bis 2021 unter“ 350 v. H.); für das Modell ohne Belang, solange er bei 350 liegt. Die Anhänge 1 zu Anl. 3 der Haushalte 2024–2026 („…Hebesaetze-KU“) enthalten keine Hebesätze, nur Jahresergebnis, Rücklage, Finanzmittel, Schulden und Anteil freiwilliger Leistungen je Gemeinde (geprüft 03.12.2026). Quelle wären Leunas Haushaltssatzungen 2022–2025 (Website Leuna, aus der Cloud nicht erreichbar): **wartet auf PC**. | weitgehend geklärt |
 | P-T7-02 | Rechnet das StaLa die FAU in die Umlagekraftmesszahl ein (Variante A/B)? Die Berechnungsgrundlagen liegen nur im geschützten Bereich des StaLa-Infoportals (B70, Q8). Nächster Schritt: Kämmerei des Kreises (Festsetzungsbescheid FAG 2026, vorläufige Berechnung 2027). | offen, öffentlich nicht klärbar |
 | P-T7-03 | **FAG 2027:** Zum 03.12.2026 ist kein FAG 2027 in Kraft; aktuellste Fassung mit letzter Änderung vom 25.02.2025, Beträge nur bis 2026 (B69, Q7). Die Kreisplanung 2027 beruht auf vorläufigen StaLa-Zahlen (B21). Sätze (§§ 12, 14, 15) können sich noch ändern. | geklärt (Stand 03.12.2026) |
-| P-T7-04 | **Gewerbesteuer Leuna:** Ergebnis 2024 71.567.249 EUR; Plan 2025 51,2 Mio., 2026 16,6 Mio. (inkl. rd. 7 Mio. Rückzahlung), 2027 20,25 Mio. EUR (B60–B63, Q6). Ist 2023 und Ist 2025 sind darin nicht enthalten. | teilweise geklärt |
+| P-T7-04 | **Gewerbesteuer Leuna:** Ergebnis 2024 71.567.249 EUR; Plan 2025 51,2 Mio., 2026 16,6 Mio. (inkl. rd. 7 Mio. Rückzahlung), 2027 20,25 Mio. EUR (B60–B63, Q6). Ist 2023 und Ist 2025 sind darin nicht enthalten. Die Festsetzungen der Kreisumlage Leuna 2019–2026 (Abschnitt 4a) spiegeln das Aufkommen zwei Jahre zuvor nur über die Steuerkraftzahl, nicht als Ist. Quelle wären Leunas Jahresabschlüsse 2023/2025 oder der Haushaltsplan 2028 (Website Leuna): **wartet auf PC**. | teilweise geklärt |
 | BEF-T7-06 | Kreisumlage Leuna 2027: Leuna plant 30.950.271 EUR (B66), der Kreis 30.565.047 EUR (B16), Δ 385.224 EUR. Vermutlich andere Planungsstände (Leunas Haushalt vom Dez. 2025). | Befund |
 | BEF-T7-07 | Umlage an das Land 2024: Leunas Haushaltsplan nennt als Ergebnis 12.515.848 EUR (B67), das Leuna-Schreiben eine Finanzkraftumlage von 25.899.968 EUR (B31). Ursache (Periodenabgrenzung, Rückstellung, Lesefehler im Scan) offen. | Befund, an P |
 | BEF-T7-01 | Saldo lfd. Verwaltungstätigkeit Leuna 2023: Anh. 2 nennt 176.308,1 TEUR, das Leuna-Schreiben 176.322.141,95 EUR (Δ 14,0 TEUR). | Befund |
@@ -340,6 +424,8 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 | BEF-T7-03 | Anh. 1 (Dateiname „…Hebesaetze-KU“) hat 7 Seiten; S. 5–7 sind leer (nur Seitenzahl). Eine Hebesatz-/Kreisumlage-Tabelle je Gemeinde ist im Dokument nicht enthalten. | Befund |
 | BEF-T7-04 | Anl. 3 S. 1 zitiert das FAG „vom 28.03.2024“, R-Q02 die Bekanntmachung vom 20.03.2024. | Befund (klein) |
 | BEF-T7-05 | Anh. 2, Bad Lauchstädt Ist 2025: gedruckt „1.530.4“ (Punkt statt Komma). In der DB als 1.530,4 TEUR übernommen; Vorzeichen und Zählung in Abschnitt 6a hängen nicht davon ab. | Befund (Druckfehler) |
+| BEF-T7-08 | Umlagegrundlage SKZ Grundsteuer B 2024: Anl. 3 HH 2025 S. 2 druckt „21765937“ (Summe 252.289.178 EUR, B167), Anl. 3 HH 2026 S. 3 nennt 21.248.440 EUR (Summe 251.771.681 EUR, B168). Nur mit dem zweiten Wert lässt sich die Festsetzung 2024 (107.851.246 EUR) nachrechnen (Δ 12 EUR); der erste ergäbe 212.174 EUR mehr. | Befund (Druck-/Übertragungsfehler) |
+| BEF-T7-09 | Festsetzung Kreisumlage 2021: HH 2022 S. 29 nennt 94.055.469 EUR (B169), HH 2023 S. 25 94.055.482 EUR (B120). Die Nachrechnung aus den Grundlagen ergibt 94.055.481 EUR. Die Reihe nutzt den späteren Wert. | Befund (klein) |
 | HINW-T7-01 | Werte aus dem Leuna-Schreiben (Anh. 3, Scan) wurden **visuell gelesen** (keine Textebene); vor Übernahme in Faktentabellen durch P gegenprüfen. Leuna-Kreisumlage nach eigener Buchung (2025: 85,9 Mio., vorl., ggf. inkl. Rückstellungen) ist nicht identisch mit der Festsetzung des Kreises. | Hinweis |
 
 ## 8. Quellen
@@ -384,6 +470,12 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 - Q16 Stadt Braunsbedra: Nachtragshaushaltsplan 2026, Anlage 1 zu Vorlage SR-729/2026 (`EXT_BRAUNSBEDRA_NT2026`,
   Seite = PDF-Seite; Ergebnisplan, Konto 537200, S. 41–42), `ratsinfo-online.de/braunsbedra-bi/vo020.asp?VOLFDNR=1368`,
   abgerufen 03.12.2026.
+- Q17 Ältere Haushalte des Kreises im Repo (`raw/pdf`, `raw/text`, Datenaufnahme Vorjahre E-007): HH 2020
+  (`REG_2020_HH_Plan_Textfassung`, Teil I/II eigene Zählung), Entwurf HH 2021 (`REG_2021_Entwurf_HH_Plan_Textfassung`),
+  Teilextrakte HH 2022 und HH 2023 (`raw/text/2022_plan.txt`, `raw/text/2023_plan.txt`, Vorbericht S. 1–80, noch ohne
+  REG-Kennung), HH 2025 und HH 2026 Teil I (`REG_2025_Beschluss_HH_Plan_Teil_I`, `REG_2026_Beschluss_HH_Plan_Teil_I`,
+  Seite = PDF-Seite), Anl. 3 Abwägung Kreisumlage 2024–2026 (`REG_2024_…`, `REG_2025_…`, `REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage`,
+  Seite = PDF-Seite) und deren Anhänge 1.
 - Q4 (nur Hinweis, keine Datenbasis; Hebesatzangabe durch Q6 nicht bestätigt) Börse Express, „Gewerbesteuer-Krise: Kommunen verlieren Millionen …“,
   `boerse-express.com/news/articles/gewerbesteuer-krise-kommunen-verlieren-millionen-koenigswinter-erhoeht-saetze-915942`
   (Hebesatz Leuna von 470 auf 520 v. H. ab 01/2027; Datum der Meldung unklar).

@@ -14,10 +14,14 @@
 | am_standort | freiwillig_standort | 6.169.199 | 6.180.200 | 6.432.800 | 6.623.500 | 6.618.400 | 8.056.800 | 40.080.899 |
 | am_standort | invest_eigenanteil | – | 586.100 | 733.500 | 483.200 | 223.400 | 15.500 | 2.041.700 |
 | am_standort | mischnutzung | 3.098.423 | 3.770.700 | 2.889.900 | 2.826.900 | 2.541.500 | 2.563.300 | 17.690.723 |
-| am_standort | sondereffekt | 3.139.240 | 3.344.300 | 3.391.000 | 3.704.000 | 3.835.000 | 3.499.000 | 20.912.540 |
 | an_gemeinde | erstattung | 8.545.164 | 9.266.400 | 9.377.400 | 9.507.400 | 9.672.400 | 9.567.400 | 55.936.164 |
 | an_gemeinde | invest_zuweisung | 2.993.618 | 1.817.000 | 1.010.000 | 1.045.000 | 570.000 | 605.000 | 8.040.618 |
 | an_gemeinde | lfd_zuweisung | 37.902.235 | 40.490.100 | 40.235.900 | 40.723.400 | 41.869.400 | 43.159.600 | 244.380.635 |
+| mittelbar | mittelbar_anlage | – | 5.881.700 | 8.508.400 | 15.011.200 | 12.116.400 | 4.087.400 | 45.605.100 |
+| mittelbar | mittelbar_invest | – | 70.400 | 4.400.100 | 10.796.000 | 9.956.000 | 1.100.000 | 26.322.500 |
+| mittelbar | mittelbar_linie5 | 2.383.065 | 2.844.300 | 2.891.000 | 3.204.000 | 3.335.000 | 2.999.000 | 17.656.365 |
+| mittelbar | mittelbar_rw_kanal | – | 1.351.000 | 1.424.000 | 2.000 | 2.000 | 2.000 | 2.781.000 |
+| mittelbar | mittelbar_standort | 18.204.623 | 17.936.100 | 19.908.800 | 15.531.200 | 14.560.700 | 15.005.700 | 101.147.123 |
 | von_gemeinde | erstattung_von_gemeinde | 2.305.995 | 1.938.900 | 2.023.800 | 2.015.000 | 2.011.200 | 2.011.200 | 12.306.095 |
 | von_gemeinde | zuweisung_von_gemeinde | 292 | 300 | 6.300 | 300 | 300 | 300 | 7.792 |
 
@@ -56,7 +60,6 @@ Enthalten: freiwillige Leistungen am Standort, Mischnutzung, Investitions-Eigena
 | am_standort | freiwillig_kreisweit | kreisweit | 2.644.929 | 3.714.500 | 3.709.500 | 3.621.400 | 3.490.900 | 3.522.900 |
 | am_standort | freiwillig_standort | außerhalb | 754.968 | 661.200 | 771.300 | 790.400 | 816.500 | 836.400 |
 | am_standort | invest_eigenanteil | außerhalb | – | 4.000 | 5.000 | 5.000 | 5.000 | 5.000 |
-| am_standort | sondereffekt | Streckengemeinden (Aufteilung offen) | 3.139.240 | 3.344.300 | 3.391.000 | 3.704.000 | 3.835.000 | 3.499.000 |
 | an_gemeinde | erstattung | nicht aufgeteilt | 8.545.164 | 9.266.400 | 9.377.400 | 9.507.400 | 9.672.400 | 9.567.400 |
 | an_gemeinde | invest_zuweisung | nicht aufgeteilt | 2.993.618 | 1.817.000 | 1.010.000 | 1.045.000 | 570.000 | 605.000 |
 | an_gemeinde | lfd_zuweisung | nicht aufgeteilt | 37.902.235 | 40.490.100 | 40.235.900 | 40.723.400 | 41.869.400 | 43.159.600 |
@@ -88,19 +91,127 @@ Enthalten: freiwillige Leistungen am Standort, Mischnutzung, Investitions-Eigena
 | Schraplau | 2027 | 473.416 | 473 | HH2027_ANL3 S. 3 |
 | Nemsdorf-Göhrendorf | 2027 | 283.775 | 354 | HH2027_ANL3 S. 3 |
 
-## 5. Ausreißer einzelner Jahre [Muster]
+## 5. Mittelbar zugeordnet: Leistungen des Landkreises, die einer Gemeinde zugutekommen [R]
+
+Getrennt von den direkten Zahlungen (Abschnitte 1–3). Es sind überwiegend Pflichtaufgaben des Landkreises (Schulen, Kreisstraßen, ÖPNV), die am Ort wirken; die Zuordnung sagt nichts darüber, wer sie nutzt. Sicherheit: hoch = Ort im Plan genannt; mittel = Ortsteil genannt oder Aufteilung nach Produktname; niedrig = auf mehrere Gemeinden gleich verteilt oder über einen Schlüssel geschätzt. Investitionssalden können negativ sein, wenn Fördermittel in einem Jahr höher sind als die Auszahlungen desselben Jahres.
+
+| Kategorie | Inhalt |
+|---|---|
+| mittelbar_standort | Zuschussbedarf von Einrichtungen am Standort (Schulen, Wohnheime) |
+| mittelbar_invest | Investitionen dieser Einrichtungen, Auszahlungen minus Einzahlungen |
+| mittelbar_anlage | Erhaltung und Investitionen mit Ortsangabe (z. B. Kreisstraßen) |
+| mittelbar_rw_kanal | Kostenanteile an Regenwasserkanälen von Gemeinden und Abwasserverbänden beim Kreisstraßenbau |
+| mittelbar_linie5 | Straßenbahn Linie 5, Landkreisanteil nach Haltestellen (Schätzung) |
+
+| Gemeinde | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | Summe 2025–2030 | je EW und Jahr | davon Sicherheit niedrig |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Merseburg | 5.913.270 | 6.988.280 | 8.209.267 | 13.479.900 | 8.688.017 | 5.703.117 | 48.981.850 | 237 | 7.773.341 |
+| Leuna | 4.173.244 | 3.643.630 | 5.067.683 | 4.576.450 | 4.238.083 | 4.178.783 | 25.877.874 | 308 | 4.722.114 |
+| Landsberg | 1.996.319 | 2.972.800 | 4.797.400 | 6.586.100 | 6.070.800 | 2.966.000 | 25.389.419 | 288 | 3.573.000 |
+| Mücheln | 1.110.817 | 2.751.350 | 3.568.350 | 4.164.600 | 4.028.750 | 1.681.450 | 17.305.317 | 359 | 750.000 |
+| Wettin-Löbejün | 2.202.087 | 556.000 | 3.600.000 | 2.092.400 | 2.321.900 | 2.336.300 | 13.108.687 | 231 | 92.500 |
+| Querfurt | 1.287.548 | 2.627.100 | 1.747.500 | 1.559.400 | 1.674.200 | 1.600.500 | 10.496.248 | 177 | 0 |
+| Petersberg | 505.512 | 1.951.000 | 590.300 | 2.381.100 | 1.506.800 | 1.083.700 | 8.018.412 | 145 | 1.648.500 |
+| Braunsbedra | 1.006.658 | 2.457.250 | 1.587.700 | 699.150 | 703.350 | 704.250 | 7.158.358 | 117 | 136.000 |
+| Teutschenthal | 420.748 | 1.529.800 | 427.800 | 3.905.200 | 568.000 | 271.600 | 7.123.148 | 91 | 0 |
+| Kabelsketal | 442.957 | 596.200 | 1.402.800 | 1.651.100 | 2.154.900 | 541.900 | 6.789.857 | 127 | 2.524.500 |
+| Schkopau | 580.752 | 781.540 | 2.595.467 | 957.600 | 1.099.067 | 704.767 | 6.719.193 | 105 | 2.954.182 |
+| Salzatal | 0 | 32.000 | 184.500 | 1.127.000 | 4.752.000 | 152.000 | 6.247.500 | 93 | 92.500 |
+| Bad Lauchstädt | 550.598 | 547.500 | 654.700 | 795.400 | 971.900 | 758.400 | 4.278.498 | 80 | 0 |
+| Bad Dürrenberg | 397.177 | 474.050 | 751.833 | 534.000 | 555.833 | 499.833 | 3.212.727 | 47 | 2.942.727 |
+| Farnstädt | 0 | 100.000 | 1.022.000 | 10.000 | 11.500 | 11.500 | 1.155.000 | 136 | 0 |
+| Nemsdorf-Göhrendorf | 0 | 0 | 900.000 | 0 | 0 | 0 | 900.000 | 187 | 0 |
+| Steigra | 0 | 75.000 | 25.000 | 25.000 | 625.000 | 0 | 750.000 | 121 | 750.000 |
+
+**Nach Kategorie, alle Gemeinden**
+
+| Kategorie | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---:|---:|---:|---:|---:|---:|
+| mittelbar_standort | 18.204.623 | 17.936.100 | 19.908.800 | 15.531.200 | 14.560.700 | 15.005.700 |
+| mittelbar_invest | – | 70.400 | 4.400.100 | 10.796.000 | 9.956.000 | 1.100.000 |
+| mittelbar_anlage | – | 5.881.700 | 8.508.400 | 15.011.200 | 12.116.400 | 4.087.400 |
+| mittelbar_rw_kanal | – | 1.351.000 | 1.424.000 | 2.000 | 2.000 | 2.000 |
+| mittelbar_linie5 | 2.383.065 | 2.844.300 | 2.891.000 | 3.204.000 | 3.335.000 | 2.999.000 |
+
+**Linie 5: Schlüssel und Ergebnis 2027 (Schätzung)**
+
+Methode: Der Landkreisanteil (2027 2,9 Mio. EUR, HH2027_T1 S. 71) wird nach der Zahl der Haltestellen im Kreisgebiet verteilt. Streckenkilometer je Gemeinde ließen sich aus dieser Umgebung nicht belegen (Kartendienste gesperrt); die Haltestellen stammen aus dem Streckenband der Wikipedia. Halle (Saale) ist kreisfrei und bleibt außen vor. Für 2028–2030 nennt der Plan keinen Landkreisanteil; dort gilt die Annahme Zahlung gesamt minus 500 TEUR Landesmittel wie 2026 und 2027.
+
+| Gemeinde | Haltestellen | Anteil | Landkreisanteil 2027 |
+|---|---:|---:|---:|
+| Schkopau | 4 | 13 % | 385.467 |
+| Merseburg | 13 | 43 % | 1.252.767 |
+| Leuna | 8 | 27 % | 770.933 |
+| Bad Dürrenberg | 5 | 17 % | 481.833 |
+
+## 6. Ausreißer einzelner Jahre [Muster]
 
 Regel: Ein Jahr weicht um mehr als 50 % und mehr als 100 TEUR vom Median der Reihe ab. Ein Ausreißer ist ein Hinweis, kein Urteil.
 
 | Ebene | Gemeinde | Kategorie | Posten | Jahr | Wertart | Betrag | Median | Abweichung |
 |---|---|---|---|---|---|---:|---:|---:|
+| Gemeinde und Kategorie | Salzatal | mittelbar_anlage |  | 2029 | Finanzplanung | 4.752.000 | 184.500 | 2476 % |
+| Gemeinde und Kategorie | Merseburg | mittelbar_anlage |  | 2028 | Finanzplanung | 4.365.200 | 694.950 | 528 % |
+| Gemeinde und Kategorie | Merseburg | mittelbar_invest |  | 2028 | Finanzplanung | 3.800.000 | 400.000 | 850 % |
+| Gemeinde und Kategorie | Teutschenthal | mittelbar_anlage |  | 2028 | Finanzplanung | 3.585.100 | 1.118.300 | 221 % |
+| Gemeinde und Kategorie | Landsberg | mittelbar_invest |  | 2030 | Finanzplanung | 300.000 | 2.612.000 | -89 % |
+| Gemeinde und Kategorie | Landsberg | mittelbar_invest |  | 2026 | Ansatz | 500.000 | 2.612.000 | -81 % |
+| Gemeinde und Kategorie | Mücheln | mittelbar_invest |  | 2029 | Finanzplanung | 2.400.000 | 400.000 | 500 % |
+| Gemeinde und Kategorie | Merseburg | mittelbar_invest |  | 2029 | Finanzplanung | 2.400.000 | 400.000 | 500 % |
 | Gemeinde und Kategorie | nicht aufgeteilt | invest_zuweisung |  | 2025 | Ergebnis | 2.993.618 | 1.027.500 | 191 % |
+| Gemeinde und Kategorie | Mücheln | mittelbar_standort |  | 2027 | Ansatz | 3.115.850 | 1.207.775 | 158 % |
+| Gemeinde und Kategorie | Schkopau | mittelbar_anlage |  | 2027 | Ansatz | 1.905.500 | 225.500 | 745 % |
+| Gemeinde und Kategorie | Mücheln | mittelbar_invest |  | 2028 | Finanzplanung | 2.000.000 | 400.000 | 400 % |
+| Gemeinde und Kategorie | Landsberg | mittelbar_invest |  | 2028 | Finanzplanung | 4.010.000 | 2.612.000 | 54 % |
+| Gemeinde und Kategorie | Wettin-Löbejün | mittelbar_invest |  | 2027 | Ansatz | 1.409.600 | 50.500 | 2691 % |
+| Gemeinde und Kategorie | Braunsbedra | mittelbar_standort |  | 2026 | Ansatz | 1.744.000 | 729.600 | 139 % |
+| Gemeinde und Kategorie | Wettin-Löbejün | mittelbar_invest |  | 2026 | Ansatz | -913.900 | 50.500 | -1910 % |
+| Gemeinde und Kategorie | Salzatal | mittelbar_anlage |  | 2028 | Finanzplanung | 1.127.000 | 184.500 | 511 % |
+| Gemeinde und Kategorie | Petersberg | mittelbar_anlage |  | 2028 | Finanzplanung | 1.865.200 | 960.800 | 94 % |
+| Gemeinde und Kategorie | Mücheln | mittelbar_anlage |  | 2028 | Finanzplanung | 1.022.000 | 133.200 | 667 % |
+| Gemeinde und Kategorie | Teutschenthal | mittelbar_anlage |  | 2029 | Finanzplanung | 250.000 | 1.118.300 | -78 % |
+| Gemeinde und Kategorie | Landsberg | mittelbar_standort |  | 2026 | Ansatz | 2.165.800 | 1.301.500 | 66 % |
 | Gemeinde und Kategorie | nicht aufgeteilt | invest_zuweisung |  | 2026 | Ansatz | 1.817.000 | 1.027.500 | 77 % |
+| Gemeinde und Kategorie | Landsberg | mittelbar_anlage |  | 2026 | Ansatz | 307.000 | 1.055.500 | -71 % |
+| Gemeinde und Kategorie | Landsberg | mittelbar_standort |  | 2025 | Ergebnis | 1.996.319 | 1.301.500 | 53 % |
+| Gemeinde und Kategorie | Merseburg | mittelbar_anlage |  | 2030 | Finanzplanung | 15.200 | 694.950 | -98 % |
+| Gemeinde und Kategorie | Kabelsketal | mittelbar_anlage |  | 2030 | Finanzplanung | 110.000 | 781.000 | -86 % |
+| Gemeinde und Kategorie | Leuna | mittelbar_invest |  | 2027 | Ansatz | -335.000 | 307.500 | -209 % |
+| Gemeinde und Kategorie | Mücheln | mittelbar_standort |  | 2026 | Ansatz | 1.848.950 | 1.207.775 | 53 % |
+| Gemeinde und Kategorie | Leuna | mittelbar_anlage |  | 2030 | Finanzplanung | 883.450 | 254.450 | 247 % |
+| Gemeinde und Kategorie | Leuna | mittelbar_anlage |  | 2027 | Ansatz | 881.450 | 254.450 | 246 % |
+| Gemeinde und Kategorie | Leuna | mittelbar_invest |  | 2028 | Finanzplanung | 915.500 | 307.500 | 198 % |
+| Gemeinde und Kategorie | Kabelsketal | mittelbar_anlage |  | 2026 | Ansatz | 185.500 | 781.000 | -76 % |
 | Gemeinde und Kategorie | Querfurt | mischnutzung |  | 2026 | Ansatz | 848.100 | 267.850 | 217 % |
+| Gemeinde und Kategorie | Braunsbedra | mittelbar_anlage |  | 2026 | Ansatz | 593.250 | 13.250 | 4377 % |
+| Gemeinde und Kategorie | Steigra | mittelbar_anlage |  | 2029 | Finanzplanung | 625.000 | 50.000 | 1150 % |
+| Gemeinde und Kategorie | Landsberg | mittelbar_anlage |  | 2030 | Finanzplanung | 1.619.000 | 1.055.500 | 53 % |
+| Gemeinde und Kategorie | Petersberg | mittelbar_invest |  | 2027 | Ansatz | -532.000 | 20.000 | -2760 % |
+| Gemeinde und Kategorie | Petersberg | mittelbar_anlage |  | 2027 | Ansatz | 410.000 | 960.800 | -57 % |
+| Gemeinde und Kategorie | Mücheln | mittelbar_anlage |  | 2029 | Finanzplanung | 632.500 | 133.200 | 375 % |
+| Gemeinde und Kategorie | Kabelsketal | mittelbar_anlage |  | 2028 | Finanzplanung | 1.261.000 | 781.000 | 61 % |
 | Gemeinde und Kategorie | Querfurt | invest_eigenanteil |  | 2030 | Finanzplanung | 4.000 | 471.700 | -99 % |
 | Gemeinde und Kategorie | Querfurt | mischnutzung |  | 2025 | Ergebnis | 719.271 | 267.850 | 169 % |
+| Gemeinde und Kategorie | Querfurt | mittelbar_rw_kanal |  | 2026 | Ansatz | 451.000 | 2.000 | 22450 % |
+| Gemeinde und Kategorie | Leuna | mittelbar_invest |  | 2026 | Ansatz | -141.000 | 307.500 | -146 % |
+| Gemeinde und Kategorie | Leuna | mittelbar_invest |  | 2029 | Finanzplanung | 756.000 | 307.500 | 146 % |
+| Gemeinde und Kategorie | Braunsbedra | mittelbar_anlage |  | 2027 | Ansatz | 445.500 | 13.250 | 3262 % |
+| Gemeinde und Kategorie | Querfurt | mittelbar_anlage |  | 2026 | Ansatz | 1.008.000 | 577.000 | 75 % |
+| Gemeinde und Kategorie | Querfurt | mittelbar_anlage |  | 2028 | Finanzplanung | 150.000 | 577.000 | -74 % |
+| Gemeinde und Kategorie | Wettin-Löbejün | mittelbar_anlage |  | 2027 | Ansatz | 167.500 | 567.000 | -70 % |
+| Gemeinde und Kategorie | Mücheln | mittelbar_invest |  | 2026 | Ansatz | 69.200 | 400.000 | -83 % |
+| Gemeinde und Kategorie | Farnstädt | mittelbar_anlage |  | 2027 | Ansatz | 330.000 | 11.500 | 2770 % |
 | Gemeinde und Kategorie | Querfurt | invest_eigenanteil |  | 2029 | Finanzplanung | 181.900 | 471.700 | -61 % |
+| Gemeinde und Kategorie | Merseburg | mittelbar_invest |  | 2026 | Ansatz | 151.400 | 400.000 | -62 % |
 | Gemeinde und Kategorie | Landsberg | mischnutzung |  | 2026 | Ansatz | 535.300 | 303.200 | 77 % |
+| Gemeinde und Kategorie | Schkopau | mittelbar_anlage |  | 2030 | Finanzplanung | 500 | 225.500 | -100 % |
+| Gemeinde und Kategorie | Leuna | mittelbar_anlage |  | 2028 | Finanzplanung | 34.450 | 254.450 | -86 % |
+| Gemeinde und Kategorie | Petersberg | mittelbar_invest |  | 2026 | Ansatz | 220.000 | 20.000 | 1000 % |
+| Gemeinde und Kategorie | Leuna | mittelbar_anlage |  | 2029 | Finanzplanung | 64.450 | 254.450 | -75 % |
+| Gemeinde und Kategorie | Salzatal | mittelbar_anlage |  | 2026 | Ansatz | 32.000 | 184.500 | -83 % |
+| Gemeinde und Kategorie | Schkopau | mittelbar_anlage |  | 2026 | Ansatz | 75.500 | 225.500 | -67 % |
+| Gemeinde und Kategorie | Schkopau | mittelbar_anlage |  | 2029 | Finanzplanung | 350.500 | 225.500 | 55 % |
+| Gemeinde und Kategorie | Mücheln | mittelbar_anlage |  | 2030 | Finanzplanung | 8.500 | 133.200 | -94 % |
 | Einzelposten | nicht aufgeteilt | invest_zuweisung | 36111 531204 Förderung von Kindern in Tageseinrichtungen/Tagespflege § | 2025 | Ergebnis | 2.769.789 | 963.500 | 187 % |
 | Einzelposten | Querfurt | freiwillig_standort | 25212 Burg Querfurt | 2030 | Finanzplanung | 2.905.600 | 1.759.400 | 65 % |
 | Einzelposten | Querfurt | mischnutzung | 42412 Mehrzweckhalle Querfurt | 2026 | Ansatz | 848.100 | 267.850 | 217 % |

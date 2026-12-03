@@ -345,6 +345,24 @@ Seite in `gemeinde_transfer.csv`. Bis Christian die Vorjahres-PDFs freigibt, sta
 (Ergebnis 2025, Ansatz 2026 und 2027, Finanzplanung 2028–2030, E-007); ältere Pläne nimmt das Skript
 `erzeuge_transfers.py` ohne Codeänderung auf.
 
+**Mittelbar zugeordnet (getrennt von den direkten Zahlungen):** Viele Leistungen des Landkreises wirken an einem Ort, ohne
+dass Geld an die Gemeinde fließt: Schulen und Wohnheime am Standort, Kreisstraßen mit Ortsangabe, Kostenanteile an
+Kanälen und die Linie 5. Rechnet man sie dem Ort zu, liegen 2025 bis 2030 Merseburg mit 49,0 Mio. EUR, Leuna mit
+25,9 Mio. EUR und Landsberg mit 25,4 Mio. EUR vorn; je Einwohner und Jahr führen Mücheln (359 EUR), Leuna (308 EUR) und
+Landsberg (288 EUR) [R]. Den Landkreisanteil der Linie 5 (2027 2,9 Mio. EUR, S. 71) verteilen wir nach Haltestellen im
+Kreisgebiet: Merseburg 1,3 Mio. EUR (13 von 30), Leuna 771 TEUR (8), Bad Dürrenberg 482 TEUR (5), Schkopau 385 TEUR (4)
+[R, Schätzung; Haltestellen laut Wikipedia „Straßenbahnstrecke Halle-Ammendorf–Bad Dürrenberg“, Version vom 10.10.2026].
+Streckenkilometer je Gemeinde ließen sich nicht belegen. Auffällig [Muster]: Beim Ausbau von Kreisstraßen trägt der
+Landkreis Anteile an Regenwasserkanälen von Gemeinden und Abwasserverbänden, 2026 zusammen 1,4 Mio. EUR und 2027
+1,4 Mio. EUR, gebucht als „Immaterielles Vermögen RW-Einleitung“ oder „Unterhaltungsanteil RW-Kanal“; 2027 vor allem
+Farnstädt/Alberstedt 692 TEUR, Leuna 250 TEUR, Kabelsketal 225 TEUR und Petersberg/Drobitz 205 TEUR, 2026 vor allem die
+Stadt Mücheln 700 TEUR und Querfurt/Gatterstädt 451 TEUR (S. 104–105, 110–112) [R]. Die Zuschüsse der Anl. 1 sind
+überwiegend kreisweit oder regional (LEADER-Regionen, Naturparke, Wohlfahrtsverbände); weitere Einzelzuordnungen ließen
+sich dort nicht belegen. Ohne Ort im Plan bleiben drei Schulen („An der Doppelkapelle“, „An der Weinstraße“,
+„J. G. Borlach“) und der Investitionszuschuss an das Klinikum. Jede Zuordnung hat in `gemeinde_transfer.csv` eine
+Sicherheit (hoch, mittel, niedrig), eine Methode und einen Beleg; Tabellen in Abschnitt 5 von
+[`../verteilung/TRANSFERS_TABELLEN.md`](../verteilung/TRANSFERS_TABELLEN.md).
+
 | Gemeinde | Einwohner | Anteil Kreisumlage | Freiwillige Leistungen am Standort | je Einwohner [R] | Mischnutzung | Investitionen Eigenanteil |
 |---|---:|---:|---:|---:|---:|---:|
 | Querfurt | 9.868 | 3,5 % | 2.901.100 | 294 | 262.300 | 699.500 |

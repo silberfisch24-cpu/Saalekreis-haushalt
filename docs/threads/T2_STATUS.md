@@ -176,3 +176,10 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Freiwillige Leistungen: Abschnitt „Leistungen an und für die Gemeinden über mehrere Jahre“ mit Jahresumschaltung und
   Summe über gewählte Jahre (T5 PR #52; Export transfer/gemeinde_jahr/ausreisser, Summen nur zeitreihe=ja und zaehlt_in_summe=ja).
 - Aktiver Filter/Tab sichtbar: gewählter Chip gefüllt in Akzentfarbe mit Haken, aktiver Navigationspunkt unterstrichen.
+
+## 2026-12-03 – Atlas: Bereich „Schulden & Rücklagen“ (T10)
+- `scripts/export_suche.py`: `schulden_sv()` liefert zusätzlich `berichte.v1/v2` (Markdown aus `analysen/verbindlichkeiten_ruecklagen/`, nur gelesen).
+- Atlas (Datenversion 2026-12-03-1815): eigener Bereich `#schulden` mit Kernaussagen, Abschnitten V1/V2 und Faktencheck in voller Breite, Tabellen in T€.
+- Ordentliche Rücklage Beginn 2027: beide Werte als ungeklärter Widerspruch gezeigt, Vorbericht HH2027_T1 S. 92 (19.666,1 T€) und Rücklagenübersicht HH2027_T1 S. 769 (24.600,0 T€), Differenz [R] +4.933,9 T€; Hinweis auf HH2027_VORLAGE S. 1. Keine Auflösung durch T2.
+- Übersicht: Karte T10 verlinkt in den neuen Bereich.
+

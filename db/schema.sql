@@ -1,7 +1,7 @@
 -- Haushaltsmodell Landkreis Saalekreis – SQLite-Schema (Version 0.2, mehrjahresfähig)
 -- Grundsatz: Jede Zahl ist über dokument_id + seite auf die Originalquelle rückführbar.
 -- Mehrjahresfähigkeit: Jeder Wert trägt das Haushaltsjahr des Plans (planjahr) und den Planstand
--- (Entwurf / Beschlussvorlage / Beschluss / Nachtrag / Jahresabschluss). So können später die Pläne 2024–2026
+-- (Vorlage / Beschluss / Nachtrag / Jahresabschluss; E-013: der Entwurf 2027 ist nur als Änderungsliste Anl. 2 erfasst). So können später die Pläne 2024–2026
 -- (und 2020–2023) ohne Schemaänderung ergänzt und Planstände desselben Jahres verglichen werden.
 
 PRAGMA foreign_keys = ON;
@@ -118,7 +118,7 @@ CREATE TABLE IF NOT EXISTS wert (
     dokument_id     TEXT NOT NULL REFERENCES dokument(dokument_id),
     seite           INTEGER,                   -- Belegstelle (Pflicht bei allen Werten ab v0.2)
     planjahr        INTEGER NOT NULL,          -- Haushaltsjahr des Plans, aus dem der Wert stammt
-    planstand       TEXT NOT NULL,             -- 'Entwurf','Beschlussvorlage','Beschluss','Nachtrag1',…,'Jahresabschluss'
+    planstand       TEXT NOT NULL,             -- 'Vorlage','Beschluss','Nachtrag1',…,'Jahresabschluss' (E-013)
     ebene           TEXT NOT NULL CHECK (ebene IN ('gesamt','budget','produkt','konto','massnahme')),
     schluessel      TEXT NOT NULL,             -- 'gesamt' | Budget-Kz | Produkt-Nr | Produkt.Sachkonto | Maßnahme
     budget_kz       TEXT,
@@ -194,7 +194,8 @@ CREATE TABLE IF NOT EXISTS gemeinde_wert (
     hinweis         TEXT
 );
 
--- Änderungsliste zwischen zwei Planständen (z. B. Anlage 2 zur BV: Entwurf → Beschlussvorlage)
+-- Änderungsliste zwischen zwei Ständen (Anlage 2 zur BV: Änderungen zum Entwurf → Vorlage). Nach E-013 Differenzposten
+-- zur Vorlage; der Entwurf wird nicht als eigener Planstand rekonstruiert.
 CREATE TABLE IF NOT EXISTS planaenderung (
     dokument_id     TEXT NOT NULL REFERENCES dokument(dokument_id),
     seite           INTEGER,
@@ -241,6 +242,15 @@ CREATE TABLE IF NOT EXISTS aufgabenart (
     rechtsgrundlage TEXT,
     begruendung     TEXT,
     quelle          TEXT,
+    spielraum       TEXT,                      -- Art des Spielraums (T5), z. B. freiwillig | gestaltbarer_Umfang | Deckungsmittel | kein
+    querschnitt     INTEGER CHECK (querschnitt IN (0,1)),  -- 1 = interne Querschnittsleistung (T5)
+    sicherheit      TEXT,                      -- Sicherheit der Einstufung (T5): hoch | mittel | niedrig
+    block           TEXT,                      -- Block der Liste (T5, E-012): 'A Fachaufgaben' | 'B Interne Querschnittsdienste' |
+                                               -- 'C Pflicht ohne Spielraum' | 'D Deckungsmittel'
+    kennzeichnung   TEXT,                      -- Anzeigetext der Einstufung (T5)
+    in_summe_gestaltbar TEXT CHECK (in_summe_gestaltbar IN ('ja','nein','zusaetzlich')),  -- 'zusaetzlich': Betrag steckt
+                                               -- bereits im Pflichtprodukt, neben der Summe ausweisen, nicht einrechnen
+    anlage_zeile_id INTEGER REFERENCES anlage_zeile(zeile_id),  -- Einzelzuschuss Anl. 1 (ebene 'massnahme')
     PRIMARY KEY (ebene, schluessel, gueltig_ab)
 );
 
@@ -309,3 +319,86 @@ CREATE TABLE IF NOT EXISTS suchobjekt (
 );
 CREATE VIRTUAL TABLE IF NOT EXISTS objektsuche USING fts5(typ, schluessel, bezeichnung, text,
     content='suchobjekt', content_rowid='objekt_id', tokenize="unicode61 remove_diacritics 2");
+
+-- ---------------------------------------------------------------------------
+-- Geografie (E-010): Gemeinde/Ort je Maßnahme bzw. Produkt
+-- Zuordnung nur, wo der Plan einen Ort nennt (Fakt mit Beleg: Feld, Dokument, Seite). Ortsteile werden über das
+-- Ortsteilverzeichnis (Quelle je Eintrag) ihrer Gemeinde zugeordnet; ohne Ortsangabe gilt „kreisweit“.
+-- ---------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS gemeinde (
+    gemeinde        TEXT PRIMARY KEY,          -- Schreibweise wie Anl. 3 Anh. 2 BV
+    dokument_id     TEXT REFERENCES dokument(dokument_id),
+    seite           INTEGER
+);
+CREATE TABLE IF NOT EXISTS ortsteil (
+    ort             TEXT NOT NULL,             -- Ortsteil/Ortschaft, wie im Verzeichnis geschrieben
+    gemeinde        TEXT NOT NULL REFERENCES gemeinde(gemeinde),
+    ortschaft       TEXT,                      -- übergeordnete Ortschaft, falls angegeben
+    quelle          TEXT NOT NULL,             -- URL mit Versionskennung
+    PRIMARY KEY (ort, gemeinde)
+);
+CREATE TABLE IF NOT EXISTS ort_zuordnung (
+    objekt_typ      TEXT NOT NULL CHECK (objekt_typ IN ('anlage_zeile','produkt')),
+    objekt_id       TEXT NOT NULL,             -- anlage_zeile.zeile_id bzw. produkt_nr
+    ort             TEXT NOT NULL,             -- Ortsangabe wie gedruckt
+    gemeinde        TEXT REFERENCES gemeinde(gemeinde),  -- NULL = Gemeinde offen (Ort unbekannt oder mehrdeutig)
+    art             TEXT NOT NULL CHECK (art IN ('Gemeinde genannt','Ortsteil genannt','Ort offen','Produktstandort')),
+    feld            TEXT NOT NULL,             -- kontext | bezeichnung | bemerkung | produkt | anlagen
+    rang            INTEGER NOT NULL,          -- 1 Objekt/Bezeichnung, 2 Bemerkung, 3 Produktstandort
+    hinweis         TEXT,
+    dokument_id     TEXT,
+    seite           INTEGER
+);
+CREATE INDEX IF NOT EXISTS ix_ort_objekt ON ort_zuordnung(objekt_typ, objekt_id);
+
+-- je Objekt: Gemeinden aus der besten Fundstelle (niedrigster Rang mit Treffer); „kreisweit“ ohne Ortsangabe
+CREATE VIEW IF NOT EXISTS v_ort_objekt AS
+WITH best AS (SELECT objekt_typ, objekt_id, MIN(rang) AS rang FROM ort_zuordnung GROUP BY objekt_typ, objekt_id)
+SELECT o.objekt_typ, o.objekt_id,
+       COALESCE((SELECT group_concat(g, '; ') FROM (SELECT DISTINCT z.gemeinde AS g FROM ort_zuordnung z
+                 WHERE z.objekt_typ=o.objekt_typ AND z.objekt_id=o.objekt_id AND z.rang=o.rang AND z.gemeinde IS NOT NULL
+                 ORDER BY z.gemeinde)), 'offen') AS gemeinde,
+       (SELECT group_concat(DISTINCT z.ort) FROM ort_zuordnung z
+         WHERE z.objekt_typ=o.objekt_typ AND z.objekt_id=o.objekt_id AND z.rang=o.rang) AS orte,
+       (SELECT group_concat(DISTINCT z.ort) FROM ort_zuordnung z WHERE z.objekt_typ=o.objekt_typ
+         AND z.objekt_id=o.objekt_id AND z.rang=o.rang AND z.gemeinde IS NULL) AS orte_offen,
+       o.rang
+FROM best o;
+
+-- je Wert (alle Planstände): Gemeinde der Anlagenzeile, sonst Standort des Produkts, sonst „kreisweit“
+-- ACHTUNG: enthält alle Ebenen (gesamt/budget/produkt/konto) und Anlagenwerte nebeneinander – Summen je Gemeinde nur
+-- mit Filter auf eine Ebene und Planart bilden (oder v_gemeinde_anlagen nutzen). Mehrere Gemeinden einer Zeile: „A; B“.
+CREATE VIEW IF NOT EXISTS v_wert_gemeinde AS
+SELECT w.wert_id, w.planstand, w.plan, w.ebene, w.produkt_nr, w.sachkonto, w.massnahme_nr, w.jahr, w.art, w.betrag_eur,
+       COALESCE(a.gemeinde, p.gemeinde, 'kreisweit') AS gemeinde,
+       CASE WHEN a.gemeinde IS NOT NULL THEN 'Anlagenzeile' WHEN p.gemeinde IS NOT NULL THEN 'Produktstandort'
+            ELSE 'keine Ortsangabe' END AS herkunft
+FROM wert w
+LEFT JOIN v_ort_objekt a ON a.objekt_typ='anlage_zeile' AND a.objekt_id=CAST(w.anlage_zeile_id AS TEXT)
+LEFT JOIN v_ort_objekt p ON p.objekt_typ='produkt' AND p.objekt_id=w.produkt_nr AND p.rang=3;
+
+-- E-013: Differenzposten Anl. 2 neben dem Ansatz der Vorlage (nur Ergebnisplan hat Sachkonten in Teil I; Investitions-,
+-- Finanzierungs- und VE-Posten ohne Vorlagewert). Kein abgeleiteter Entwurfswert.
+CREATE VIEW IF NOT EXISTS v_aenderung_vorlage AS
+SELECT a.rowid AS aenderung_id, a.planjahr, a.abschnitt, a.teil, a.budget_kz, a.produkt_nr, a.sachkonto, a.massnahme_nr,
+       a.erlaeuterung, a.differenz, a.betrag_alt AS betrag_entwurf_anl2, a.betrag_neu AS betrag_neu_anl2,
+       a.dokument_id, a.seite,
+       v.betrag_eur AS ansatz_vorlage, v.dokument_id AS vorlage_dokument_id, v.seite AS vorlage_seite
+FROM planaenderung a
+LEFT JOIN wert v ON a.abschnitt LIKE 'Ergebnisplan%' AND v.planstand = 'Vorlage' AND v.plan = 'Ergebnisplan'
+     AND v.ebene = 'konto' AND v.anlage_zeile_id IS NULL AND v.produkt_nr = a.produkt_nr AND v.sachkonto = a.sachkonto
+     AND v.jahr = a.planjahr AND v.art = 'Ansatz'
+WHERE a.zeilentyp = 'Detail';
+
+-- Summen je Gemeinde aus den Anlagen 1–4, nur Einzelzeilen (keine Summen-/Rekapitulationszeilen, keine nachrichtlichen),
+-- getrennt nach Richtung: Aufwand/Auszahlung vs. Ertrag/Einzahlung (Sachkontoklasse 2, 4, 6). Zeilen mit mehreren
+-- Gemeinden („A; B“) werden nicht aufgeteilt, sondern unter dieser Kombination gezählt.
+CREATE VIEW IF NOT EXISTS v_gemeinde_anlagen AS
+SELECT g.gemeinde, a.anlage,
+       CASE WHEN a.sachkonto GLOB '[246]*' THEN 'Ertrag/Einzahlung' ELSE 'Aufwand/Auszahlung' END AS richtung,
+       w.jahr, w.art, ROUND(SUM(w.betrag_eur), 2) AS betrag_eur, COUNT(DISTINCT a.zeile_id) AS zeilen
+FROM wert w
+JOIN anlage_zeile a ON a.zeile_id = w.anlage_zeile_id AND a.zeilentyp = 'Detail'
+     AND a.anlage IN ('Anl1_Zuschuesse','Anl2_Erhaltung','Anl3_Investitionen','Anl4_BeweglichesAV')
+JOIN v_ort_objekt g ON g.objekt_typ = 'anlage_zeile' AND g.objekt_id = CAST(a.zeile_id AS TEXT)
+GROUP BY g.gemeinde, a.anlage, richtung, w.jahr, w.art;

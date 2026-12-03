@@ -1,0 +1,390 @@
+objekt_typ,objekt_id,anlage,dokument_id,seite,ort,gemeinde,art,feld,rang,hinweis,fundstelle_text
+anlage_zeile,17,Anl1_Zuschuesse,HH2027_T1,95,Merseburg,Merseburg,Gemeinde genannt,bemerkung,2,,"Halle Saale Chance, Vocatium Halle und Schkeuditz, Firmenkontaktmesse FH Merseburg, Perspektive 4.0, Start Now"
+anlage_zeile,23,Anl1_Zuschuesse,HH2027_T1,95,Merseburg,Merseburg,Gemeinde genannt,bemerkung,2,,TEUR) Planetarium Merseburg
+anlage_zeile,36,Anl1_Zuschuesse,HH2027_T1,95,Petersberg,Petersberg,Gemeinde genannt,bezeichnung,1,,28121.531801 Museum Petersberg
+anlage_zeile,85,Anl1_Zuschuesse,HH2027_T1,96,Bad Dürrenberg,Bad Dürrenberg,Gemeinde genannt,bemerkung,2,,Betreibung der Schleuse Bad Dürrenberg
+anlage_zeile,87,Anl1_Zuschuesse,HH2027_T1,96,Braunsbedra,Braunsbedra,Gemeinde genannt,bezeichnung,1,,56151.543117-13.0133 Gutachten zur Fliegenbelastung in Braunsbedra am Geiseltalsee
+anlage_zeile,90,Anl1_Zuschuesse,HH2027_T1,96,Merseburger,Merseburg,Gemeinde genannt,bemerkung,2,Adjektiv,"z.B. Leunadialog, Chance, Merseburger Digitaltage, BVMW-Jahresempfang"
+anlage_zeile,121,Anl2_Erhaltung,HH2027_T1,97,Blösien,Merseburg,Ortsteil genannt,kontext,1,,VG Blösien - 12
+anlage_zeile,122,Anl2_Erhaltung,HH2027_T1,97,Blösien,Merseburg,Ortsteil genannt,kontext,1,,VG Blösien - 12
+anlage_zeile,123,Anl2_Erhaltung,HH2027_T1,97,Blösien,Merseburg,Ortsteil genannt,kontext,1,,VG Blösien - 12
+anlage_zeile,124,Anl2_Erhaltung,HH2027_T1,97,Blösien,Merseburg,Ortsteil genannt,kontext,1,,VG Blösien - 12
+anlage_zeile,125,Anl2_Erhaltung,HH2027_T1,98,Blösien,Merseburg,Ortsteil genannt,kontext,1,,VG Blösien - 12
+anlage_zeile,126,Anl2_Erhaltung,HH2027_T1,98,Blösien,Merseburg,Ortsteil genannt,kontext,1,,VG Blösien - 12
+anlage_zeile,127,Anl2_Erhaltung,HH2027_T1,98,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,VG Kirchplan Querfurt - 13
+anlage_zeile,128,Anl2_Erhaltung,HH2027_T1,98,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,VG Kirchplan Querfurt - 13
+anlage_zeile,129,Anl2_Erhaltung,HH2027_T1,98,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,VG Burg-Café - 18 (Wettin)
+anlage_zeile,130,Anl2_Erhaltung,HH2027_T1,98,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,VG Burg-Café - 18 (Wettin)
+anlage_zeile,131,Anl2_Erhaltung,HH2027_T1,98,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Burganlage Querfurt
+anlage_zeile,132,Anl2_Erhaltung,HH2027_T1,98,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Burganlage Querfurt
+anlage_zeile,132,Anl2_Erhaltung,HH2027_T1,98,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,bauliche Ertüchtigung für Dauerausstellung Museum Burg Querfurt im Korn- und 25212-521102-01.3023 Rüsthaus
+anlage_zeile,133,Anl2_Erhaltung,HH2027_T1,98,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Burganlage Querfurt
+anlage_zeile,134,Anl2_Erhaltung,HH2027_T1,98,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Burganlage Querfurt
+anlage_zeile,140,Anl2_Erhaltung,HH2027_T1,98,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,"SK ""A. Holst"" Mücheln"
+anlage_zeile,141,Anl2_Erhaltung,HH2027_T1,98,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,"SK ""A. Holst"" Mücheln"
+anlage_zeile,142,Anl2_Erhaltung,HH2027_T1,98,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,"SK ""A. Holst"" Mücheln"
+anlage_zeile,143,Anl2_Erhaltung,HH2027_T1,98,Leuna,Leuna,Gemeinde genannt,kontext,1,,"SK ""August Bebel"" Leuna"
+anlage_zeile,144,Anl2_Erhaltung,HH2027_T1,98,Leuna,Leuna,Gemeinde genannt,kontext,1,,"SK ""August Bebel"" Leuna"
+anlage_zeile,145,Anl2_Erhaltung,HH2027_T1,98,Braunsbedra,Braunsbedra,Gemeinde genannt,kontext,1,,SK Unteres Geiseltal Braunsbedra
+anlage_zeile,146,Anl2_Erhaltung,HH2027_T1,99,Braunsbedra,Braunsbedra,Gemeinde genannt,kontext,1,,SK Unteres Geiseltal Braunsbedra
+anlage_zeile,147,Anl2_Erhaltung,HH2027_T1,99,Braunsbedra,Braunsbedra,Gemeinde genannt,kontext,1,,SK Unteres Geiseltal Braunsbedra
+anlage_zeile,148,Anl2_Erhaltung,HH2027_T1,99,Braunsbedra,Braunsbedra,Gemeinde genannt,kontext,1,,SK Unteres Geiseltal Braunsbedra
+anlage_zeile,149,Anl2_Erhaltung,HH2027_T1,99,Braunsbedra,Braunsbedra,Gemeinde genannt,kontext,1,,SK Unteres Geiseltal Braunsbedra
+anlage_zeile,150,Anl2_Erhaltung,HH2027_T1,99,Braunsbedra,Braunsbedra,Gemeinde genannt,kontext,1,,SK Unteres Geiseltal Braunsbedra
+anlage_zeile,151,Anl2_Erhaltung,HH2027_T1,99,Braunsbedra,Braunsbedra,Gemeinde genannt,kontext,1,,SK Unteres Geiseltal Braunsbedra
+anlage_zeile,152,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,"SK ""J. W. Goethe"" Merseburg"
+anlage_zeile,153,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,"SK ""J. W. Goethe"" Merseburg"
+anlage_zeile,154,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,"SK ""J. W. Goethe"" Merseburg"
+anlage_zeile,155,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,"SK ""Albrecht Dürer"" Merseburg (Mietobjekt)"
+anlage_zeile,156,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,"SK ""Albrecht Dürer"" Merseburg (Mietobjekt)"
+anlage_zeile,157,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Domgymnasium Merseburg
+anlage_zeile,158,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Domgymnasium Merseburg
+anlage_zeile,159,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Domgymnasium Merseburg
+anlage_zeile,160,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Domgymnasium Merseburg
+anlage_zeile,161,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Domgymnasium Merseburg
+anlage_zeile,162,Anl2_Erhaltung,HH2027_T1,99,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Domgymnasium Merseburg
+anlage_zeile,163,Anl2_Erhaltung,HH2027_T1,99,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Burgstadt Gymnasium Querfurt
+anlage_zeile,164,Anl2_Erhaltung,HH2027_T1,99,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Burgstadt Gymnasium Querfurt
+anlage_zeile,165,Anl2_Erhaltung,HH2027_T1,99,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Burgstadt Gymnasium Querfurt
+anlage_zeile,166,Anl2_Erhaltung,HH2027_T1,99,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Burgstadt Gymnasium Querfurt
+anlage_zeile,167,Anl2_Erhaltung,HH2027_T1,99,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Burg-Gymnasium Wettin
+anlage_zeile,168,Anl2_Erhaltung,HH2027_T1,99,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Burg-Gymnasium Wettin
+anlage_zeile,169,Anl2_Erhaltung,HH2027_T1,99,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Burg-Gymnasium Wettin
+anlage_zeile,170,Anl2_Erhaltung,HH2027_T1,100,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Burg-Gymnasium Wettin
+anlage_zeile,171,Anl2_Erhaltung,HH2027_T1,100,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Burg-Gymnasium Wettin
+anlage_zeile,172,Anl2_Erhaltung,HH2027_T1,100,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Burg-Gymnasium Wettin
+anlage_zeile,173,Anl2_Erhaltung,HH2027_T1,100,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Burg-Gymnasium Wettin
+anlage_zeile,174,Anl2_Erhaltung,HH2027_T1,100,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Gymnasium Landsberg
+anlage_zeile,174,Anl2_Erhaltung,HH2027_T1,100,Landsberg,Landsberg,Gemeinde genannt,bezeichnung,1,,Überpr. Leitungsnetz Wasser/Heizung inkl. Bauwerksabdichtung (im 21715-521102-01.0445 Zusammenhang mit FöS/MZH Landsberg)
+anlage_zeile,175,Anl2_Erhaltung,HH2027_T1,100,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Gymnasium Landsberg
+anlage_zeile,176,Anl2_Erhaltung,HH2027_T1,100,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Gymnasium Landsberg
+anlage_zeile,177,Anl2_Erhaltung,HH2027_T1,100,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Gymnasium Landsberg
+anlage_zeile,178,Anl2_Erhaltung,HH2027_T1,100,Bad Lauchstädt,Bad Lauchstädt,Gemeinde genannt,kontext,1,,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"""
+anlage_zeile,179,Anl2_Erhaltung,HH2027_T1,100,Bad Lauchstädt,Bad Lauchstädt,Gemeinde genannt,kontext,1,,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"""
+anlage_zeile,180,Anl2_Erhaltung,HH2027_T1,100,Bad Lauchstädt,Bad Lauchstädt,Gemeinde genannt,kontext,1,,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"""
+anlage_zeile,181,Anl2_Erhaltung,HH2027_T1,100,Bad Lauchstädt,Bad Lauchstädt,Gemeinde genannt,kontext,1,,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"""
+anlage_zeile,182,Anl2_Erhaltung,HH2027_T1,100,Bad Lauchstädt,Bad Lauchstädt,Gemeinde genannt,kontext,1,,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"""
+anlage_zeile,183,Anl2_Erhaltung,HH2027_T1,100,Bad Lauchstädt,Bad Lauchstädt,Gemeinde genannt,kontext,1,,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"""
+anlage_zeile,184,Anl2_Erhaltung,HH2027_T1,100,Zöschen,Leuna,Ortsteil genannt,kontext,1,,"Gemeinschaftsschule ""Bertolt Brecht"" Zöschen"
+anlage_zeile,185,Anl2_Erhaltung,HH2027_T1,100,Zöschen,Leuna,Ortsteil genannt,kontext,1,,"Gemeinschaftsschule ""Bertolt Brecht"" Zöschen"
+anlage_zeile,186,Anl2_Erhaltung,HH2027_T1,100,Teutschenthal,Teutschenthal,Gemeinde genannt,kontext,1,,"Gemeinschaftsschule ""Würdetal"" Teutschenthal"
+anlage_zeile,187,Anl2_Erhaltung,HH2027_T1,100,Teutschenthal,Teutschenthal,Gemeinde genannt,kontext,1,,"Gemeinschaftsschule ""Würdetal"" Teutschenthal"
+anlage_zeile,188,Anl2_Erhaltung,HH2027_T1,100,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Schule am Südpark FS (L) Merseburg
+anlage_zeile,189,Anl2_Erhaltung,HH2027_T1,100,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Schule am Südpark FS (L) Merseburg
+anlage_zeile,190,Anl2_Erhaltung,HH2027_T1,100,Großkayna,Braunsbedra,Ortsteil genannt,kontext,1,,"FS ""Heinrich Kielhorn"" Großkayna"
+anlage_zeile,191,Anl2_Erhaltung,HH2027_T1,100,Großkayna,Braunsbedra,Ortsteil genannt,kontext,1,,"FS ""Heinrich Kielhorn"" Großkayna"
+anlage_zeile,192,Anl2_Erhaltung,HH2027_T1,100,Großkayna,Braunsbedra,Ortsteil genannt,kontext,1,,"FS ""Heinrich Kielhorn"" Großkayna"
+anlage_zeile,193,Anl2_Erhaltung,HH2027_T1,101,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Regenbogenschule Landsberg
+anlage_zeile,194,Anl2_Erhaltung,HH2027_T1,101,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Regenbogenschule Landsberg
+anlage_zeile,195,Anl2_Erhaltung,HH2027_T1,101,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Regenbogenschule Landsberg
+anlage_zeile,196,Anl2_Erhaltung,HH2027_T1,101,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Regenbogenschule Landsberg
+anlage_zeile,196,Anl2_Erhaltung,HH2027_T1,101,Landsberg,Landsberg,Gemeinde genannt,bezeichnung,1,,22117-521102-01.1051 Heizung und Gebäudeabdichtung (im Zusammenhang mit Gym/MZH Landsberg)
+anlage_zeile,197,Anl2_Erhaltung,HH2027_T1,101,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Regenbogenschule Landsberg
+anlage_zeile,198,Anl2_Erhaltung,HH2027_T1,101,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Regenbogenschule Landsberg
+anlage_zeile,199,Anl2_Erhaltung,HH2027_T1,101,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,Förderschule GE Mücheln
+anlage_zeile,200,Anl2_Erhaltung,HH2027_T1,101,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,Förderschule GE Mücheln
+anlage_zeile,201,Anl2_Erhaltung,HH2027_T1,101,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,Förderschule GE Mücheln
+anlage_zeile,202,Anl2_Erhaltung,HH2027_T1,101,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,Förderschule GE Mücheln
+anlage_zeile,203,Anl2_Erhaltung,HH2027_T1,101,Leuna,Leuna,Gemeinde genannt,kontext,1,,BBS Landkreis Saalekreis Leuna
+anlage_zeile,204,Anl2_Erhaltung,HH2027_T1,101,Leuna,Leuna,Gemeinde genannt,kontext,1,,BBS Landkreis Saalekreis Leuna
+anlage_zeile,205,Anl2_Erhaltung,HH2027_T1,101,Leuna,Leuna,Gemeinde genannt,kontext,1,,BBS Landkreis Saalekreis Leuna
+anlage_zeile,206,Anl2_Erhaltung,HH2027_T1,101,Leuna,Leuna,Gemeinde genannt,kontext,1,,BBS Landkreis Saalekreis Leuna
+anlage_zeile,207,Anl2_Erhaltung,HH2027_T1,101,Leuna,Leuna,Gemeinde genannt,kontext,1,,BBS Landkreis Saalekreis Leuna
+anlage_zeile,208,Anl2_Erhaltung,HH2027_T1,101,Leuna,Leuna,Gemeinde genannt,kontext,1,,Schülerwohnheim Leuna
+anlage_zeile,209,Anl2_Erhaltung,HH2027_T1,101,Leuna,Leuna,Gemeinde genannt,kontext,1,,Schülerwohnheim Leuna
+anlage_zeile,210,Anl2_Erhaltung,HH2027_T1,101,Leuna,Leuna,Gemeinde genannt,kontext,1,,Schülerwohnheim Leuna
+anlage_zeile,211,Anl2_Erhaltung,HH2027_T1,101,Merseburger,Merseburg,Gemeinde genannt,kontext,1,Adjektiv,Merseburger Rischmühlenhalle
+anlage_zeile,212,Anl2_Erhaltung,HH2027_T1,101,Merseburger,Merseburg,Gemeinde genannt,kontext,1,Adjektiv,Merseburger Rischmühlenhalle
+anlage_zeile,213,Anl2_Erhaltung,HH2027_T1,101,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Mehrzweckhalle Querfurt
+anlage_zeile,214,Anl2_Erhaltung,HH2027_T1,101,Querfurt,Querfurt,Gemeinde genannt,kontext,1,,Mehrzweckhalle Querfurt
+anlage_zeile,215,Anl2_Erhaltung,HH2027_T1,102,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Turnhalle Dürerstraße Merseburg
+anlage_zeile,216,Anl2_Erhaltung,HH2027_T1,102,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,Turnhalle Dürerstraße Merseburg
+anlage_zeile,217,Anl2_Erhaltung,HH2027_T1,102,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Mehrzweckhalle Wettin
+anlage_zeile,218,Anl2_Erhaltung,HH2027_T1,102,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Mehrzweckhalle Wettin
+anlage_zeile,219,Anl2_Erhaltung,HH2027_T1,102,Wettin,Wettin-Löbejün,Ortsteil genannt,kontext,1,,Mehrzweckhalle Wettin
+anlage_zeile,220,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,220,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,bezeichnung,1,,42415-521102-01.0660 Heizung (im Zusammenhang mit Gym/FöS Landsberg)
+anlage_zeile,221,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,222,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,223,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,224,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,225,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,226,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,227,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,228,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,229,Anl2_Erhaltung,HH2027_T1,102,Landsberg,Landsberg,Gemeinde genannt,kontext,1,,Mehrzweckhalle Landsberg
+anlage_zeile,237,Anl2_Erhaltung,HH2027_T1,103,Rothenburg,Wettin-Löbejün,Ortsteil genannt,kontext,1,,02.0017 K 2120 2029/2030 FS + OD Rothenburg Deckensanierung
+anlage_zeile,238,Anl2_Erhaltung,HH2027_T1,103,Beesenstedt,Salzatal,Ortsteil genannt,bezeichnung,1,,522100 Beesenstedt - Kreisgrenze MSH
+anlage_zeile,239,Anl2_Erhaltung,HH2027_T1,103,Beesenstedt,Salzatal,Ortsteil genannt,bezeichnung,1,,522110 Lückenbepflanzung Allee Beesenstedt bis KG MSH
+anlage_zeile,240,Anl2_Erhaltung,HH2027_T1,103,Krosigk,Petersberg,Ortsteil genannt,kontext,1,,02.0023 K 2126 jährl. Unterhaltung RW-Kanal Krosigk (RAP aus
+anlage_zeile,241,Anl2_Erhaltung,HH2027_T1,104,Schochwitz,Salzatal,Ortsteil genannt,kontext,1,,02.0027 K 2128 jährl. Unterhaltung RW-Kanal Schochwitz 1. BA (RAP
+anlage_zeile,242,Anl2_Erhaltung,HH2027_T1,104,Braschwitz,Landsberg,Ortsteil genannt,bezeichnung,1,,522100 zwischen B 100 und OD Braschwitz
+anlage_zeile,243,Anl2_Erhaltung,HH2027_T1,104,Braschwitz,Landsberg,Ortsteil genannt,bezeichnung,1,,522110 55 Stück Braschwitz - Niemberg (2027-2031)
+anlage_zeile,243,Anl2_Erhaltung,HH2027_T1,104,Niemberg,Landsberg,Ortsteil genannt,bezeichnung,1,,522110 55 Stück Braschwitz - Niemberg (2027-2031)
+anlage_zeile,244,Anl2_Erhaltung,HH2027_T1,104,Kleinkugel,Kabelsketal,Ortsteil genannt,bezeichnung,1,,522100 Klepzig - L 165 + Zwintschöna - Kleinkugel
+anlage_zeile,244,Anl2_Erhaltung,HH2027_T1,104,Klepzig,Landsberg,Ortsteil genannt,bezeichnung,1,,522100 Klepzig - L 165 + Zwintschöna - Kleinkugel
+anlage_zeile,244,Anl2_Erhaltung,HH2027_T1,104,Zwintschöna,Kabelsketal,Ortsteil genannt,bezeichnung,1,,522100 Klepzig - L 165 + Zwintschöna - Kleinkugel
+anlage_zeile,245,Anl2_Erhaltung,HH2027_T1,104,Osmünde,Kabelsketal,Ortsteil genannt,kontext,1,,02.0043 K 2144 OD Osmünde DSK/DSH
+anlage_zeile,246,Anl2_Erhaltung,HH2027_T1,104,Friedrichsbad,,Ort offen,kontext,1,nicht im Ortsteilverzeichnis,02.0044 K 2145 2029/2030 L 167 (Nähe Friedrichsbad) - LK-Grenze
+anlage_zeile,247,Anl2_Erhaltung,HH2027_T1,104,Raßnitz,Schkopau,Ortsteil genannt,bezeichnung,1,,522100 OD Raßnitz
+anlage_zeile,249,Anl2_Erhaltung,HH2027_T1,104,Hohenweiden,Schkopau,Ortsteil genannt,kontext,1,,02.0050 K 2151 Wartung FGÜ Hohenweiden
+anlage_zeile,250,Anl2_Erhaltung,HH2027_T1,104,Mücheln,Mücheln,Gemeinde genannt,bezeichnung,1,,522100 2026 Unterhaltungsanteil RW-Kanal Stadt Mücheln
+anlage_zeile,253,Anl2_Erhaltung,HH2027_T1,104,Mücheln,Mücheln,Gemeinde genannt,bezeichnung,1,,522110 Pflege der Alleepflanzung Mücheln- Branderoda (2025 bis 2030)
+anlage_zeile,253,Anl2_Erhaltung,HH2027_T1,104,Branderoda,Mücheln,Ortsteil genannt,bezeichnung,1,,522110 Pflege der Alleepflanzung Mücheln- Branderoda (2025 bis 2030)
+anlage_zeile,254,Anl2_Erhaltung,HH2027_T1,104,Roßbach,Braunsbedra,Ortsteil genannt,kontext,1,,02.0060 K 2167 Wartung FGÜ Roßbach
+anlage_zeile,256,Anl2_Erhaltung,HH2027_T1,104,Frankleben,Braunsbedra,Ortsteil genannt,kontext,1,,02.0064 K 2174 jährl. Wartung FGÜ Frankleben + Pumpwerk
+anlage_zeile,256,Anl2_Erhaltung,HH2027_T1,104,Spergau,Leuna,Ortsteil genannt,bezeichnung,1,,522100 Spergau
+anlage_zeile,258,Anl2_Erhaltung,HH2027_T1,105,Leuna,Leuna,Gemeinde genannt,kontext,1,,02.0066 K 2176 Wartung FGÜs Leuna
+anlage_zeile,261,Anl2_Erhaltung,HH2027_T1,105,Alberstedt,Farnstädt,Ortsteil genannt,bezeichnung,1,,522110 Pflege der Ausgleichspflanzung zur Invest-BM OD Alberstedt bis 2030
+anlage_zeile,262,Anl2_Erhaltung,HH2027_T1,105,Gatterstädt,Querfurt,Ortsteil genannt,kontext,1,,02.0081 K 2271 Unterhaltung RW-Kanal Gatterstädt (RAP 2019 bis
+anlage_zeile,262,Anl2_Erhaltung,HH2027_T1,105,Gatterstädt,Querfurt,Ortsteil genannt,bezeichnung,1,,522100 12/2079) Unterhaltung RW-Kanal Gatterstädt Loderslebener Straße (ab 2026)
+anlage_zeile,263,Anl2_Erhaltung,HH2027_T1,105,Beuna,Merseburg,Ortsteil genannt,kontext,1,,02.0088 K 2680 Wartung FGÜ Beuna
+anlage_zeile,264,Anl2_Erhaltung,HH2027_T1,105,Frankleben,Braunsbedra,Ortsteil genannt,bezeichnung,1,,522100 Schienenweg OD (verschoben von DB AG nach 2026) Frankleben
+anlage_zeile,270,Anl3_Investitionen,HH2027_T1,106,Merseburg,Merseburg,Gemeinde genannt,bemerkung,2,,Kauf 50 % Anteil RMH von Stadt Merseburg
+anlage_zeile,274,Anl3_Investitionen,HH2027_T1,106,Blösien,Merseburg,Ortsteil genannt,bezeichnung,1,,"FTZ Blösien VE 1.220,0 VE 4.350,0 (4.350,0) 11171-Q096100-01.0219"
+anlage_zeile,290,Anl3_Investitionen,HH2027_T1,106,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,"SK ""Quer-Bunt"" Querfurt 21611-Q096100-01.0428"
+anlage_zeile,293,Anl3_Investitionen,HH2027_T1,107,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,"SK ""Adolf Holst"" Mücheln"
+anlage_zeile,294,Anl3_Investitionen,HH2027_T1,107,Leuna,Leuna,Gemeinde genannt,bezeichnung,1,,"SK ""August Bebel"" Leuna VE 1.400,0 VE 6.000,0 (6.000,0) 21615-Q096100-01.0132"
+anlage_zeile,300,Anl3_Investitionen,HH2027_T1,107,Braunsbedra,Braunsbedra,Gemeinde genannt,kontext,1,,SK Unteres Geiseltal Braunsbedra
+anlage_zeile,303,Anl3_Investitionen,HH2027_T1,107,Merseburg,Merseburg,Gemeinde genannt,kontext,1,,"SK ""J. W. Goethe"" Merseburg"
+anlage_zeile,304,Anl3_Investitionen,HH2027_T1,107,Gröbers,Kabelsketal,Ortsteil genannt,bezeichnung,1,,"SK ""Prof. Otto Schmeil"" Gröbers 21621-Q096100-01.0136"
+anlage_zeile,305,Anl3_Investitionen,HH2027_T1,107,Petersberg,Petersberg,Gemeinde genannt,bezeichnung,1,,"SK ""Am Petersberg"" Wallwitz VE 3.000,0 VE 3.200,0 (3.200,0) 21625-Q096100-01.0540"
+anlage_zeile,305,Anl3_Investitionen,HH2027_T1,107,Wallwitz,Petersberg,Ortsteil genannt,bezeichnung,1,,"SK ""Am Petersberg"" Wallwitz VE 3.000,0 VE 3.200,0 (3.200,0) 21625-Q096100-01.0540"
+anlage_zeile,308,Anl3_Investitionen,HH2027_T1,107,Merseburg,Merseburg,Gemeinde genannt,bezeichnung,1,,"Gymnasium ""J. G. Herder"" Merseburg 21711-Q096100-01.0241"
+anlage_zeile,309,Anl3_Investitionen,HH2027_T1,107,Merseburg,Merseburg,Gemeinde genannt,bezeichnung,1,,Domgymnasium Merseburg 21712-Q096100-01.0642
+anlage_zeile,310,Anl3_Investitionen,HH2027_T1,107,Wettin,Wettin-Löbejün,Ortsteil genannt,bezeichnung,1,,Burg-Gymnasium Wettin 21714-Q096100-01.0144
+anlage_zeile,310,Anl3_Investitionen,HH2027_T1,107,Wettin,Wettin-Löbejün,Ortsteil genannt,bemerkung,2,,2015 - 2026 Ausbau Burg-Gymnasium Wettin 1. BA Mittelburg
+anlage_zeile,316,Anl3_Investitionen,HH2027_T1,107,Wettin,Wettin-Löbejün,Ortsteil genannt,bemerkung,2,,Ausbau Netzwerk Oberburg - SWH Wettin -
+anlage_zeile,317,Anl3_Investitionen,HH2027_T1,107,Landsberg,Landsberg,Gemeinde genannt,bezeichnung,1,,"Gymnasium Landsberg VE 0,0 21715-Q096100-01.0645"
+anlage_zeile,318,Anl3_Investitionen,HH2027_T1,107,Bad Lauchstädt,Bad Lauchstädt,Gemeinde genannt,bezeichnung,1,,"GmS ""Goethe-Schule Bad Lauchstädt"" 21912-Q096100"
+anlage_zeile,319,Anl3_Investitionen,HH2027_T1,107,Zöschen,Leuna,Ortsteil genannt,bezeichnung,1,,"GmS ""Bertolt Brecht"" Zöschen 21913-Q096100-01.0131"
+anlage_zeile,321,Anl3_Investitionen,HH2027_T1,107,Zöschen,Leuna,Ortsteil genannt,bemerkung,2,,"GMS Zöschen, Außensportanlage - Restarbeiten"
+anlage_zeile,322,Anl3_Investitionen,HH2027_T1,108,Teutschenthal,Teutschenthal,Gemeinde genannt,bezeichnung,1,,"GmS ""Würdetal"" Teutschenthal 21914.Q096100.01.0238"
+anlage_zeile,323,Anl3_Investitionen,HH2027_T1,108,Merseburg,Merseburg,Gemeinde genannt,bezeichnung,1,,Schule am Südpark FS (L) Merseburg 22111-Q096100-01.0248
+anlage_zeile,326,Anl3_Investitionen,HH2027_T1,108,Großkayna,Braunsbedra,Ortsteil genannt,bezeichnung,1,,"FS ""Heinrich Kielhorn"" Großkayna 22116-Q096100-01.0450"
+anlage_zeile,327,Anl3_Investitionen,HH2027_T1,108,Landsberg,Landsberg,Gemeinde genannt,bezeichnung,1,,"Förderschule Landsberg VE 900,0 VE 7.500,0 (4.000) 3.500) 22117-Q096100-01.0851"
+anlage_zeile,328,Anl3_Investitionen,HH2027_T1,108,Merseburg,Merseburg,Gemeinde genannt,bezeichnung,1,,"FS GE Merseburg VE 8.000,0 (4.000) 4.000) 22118-Q096100-01.0263"
+anlage_zeile,331,Anl3_Investitionen,HH2027_T1,108,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Burg Querfurt 25212-Q096100-01.1423
+anlage_zeile,336,Anl3_Investitionen,HH2027_T1,108,Querfurt,Querfurt,Gemeinde genannt,bemerkung,2,,"Burganlage Querfurt, Sanierung Wege & Plätze"
+anlage_zeile,339,Anl3_Investitionen,HH2027_T1,108,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Zuweisungen an Stadt Querfurt 25212-Q231201S-01.0723
+anlage_zeile,340,Anl3_Investitionen,HH2027_T1,108,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Zuweisungen von Stadt Querfurt 25212-Q234200-01.0723
+anlage_zeile,343,Anl3_Investitionen,HH2027_T1,108,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Zuweisungen an Stadt Querfurt 25212-Q231201S-01.1123
+anlage_zeile,344,Anl3_Investitionen,HH2027_T1,108,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Zuweisungen von Stadt Querfurt 25212-Q234200-01.1123
+anlage_zeile,347,Anl3_Investitionen,HH2027_T1,109,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Zuweisungen an Stadt Querfurt 25212-Q231201S-01.1823
+anlage_zeile,348,Anl3_Investitionen,HH2027_T1,109,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Zuweisungen von Stadt Querfurt 25212-Q234200-01.1823
+anlage_zeile,351,Anl3_Investitionen,HH2027_T1,109,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Zuweisungen an Stadt Querfurt 25212-Q231201S-01.2523
+anlage_zeile,352,Anl3_Investitionen,HH2027_T1,109,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Zuweisungen von Stadt Querfurt 25212-Q234200-01.2523
+anlage_zeile,358,Anl3_Investitionen,HH2027_T1,109,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Burg Querfurt 25212-Q096100-01.2923
+anlage_zeile,359,Anl3_Investitionen,HH2027_T1,109,Leuna,Leuna,Gemeinde genannt,bezeichnung,1,,Schülerwohnheim Leuna 36711-Q096100-01.0654
+anlage_zeile,360,Anl3_Investitionen,HH2027_T1,109,Merseburger,Merseburg,Gemeinde genannt,bezeichnung,1,Adjektiv,Merseburger Rischmühlenhalle 42411-Q096100-01.0356
+anlage_zeile,363,Anl3_Investitionen,HH2027_T1,109,Wettin,Wettin-Löbejün,Ortsteil genannt,bezeichnung,1,,Mehrzweckhalle Wettin 42414-Q096100-01.0359
+anlage_zeile,366,Anl3_Investitionen,HH2027_T1,109,Landsberg,Landsberg,Gemeinde genannt,bezeichnung,1,,Mehrzweckhalle Landsberg 42415-Q096100-01.0260
+anlage_zeile,376,Anl3_Investitionen,HH2027_T1,110,Kütten,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0002 K 2064 Kütten
+anlage_zeile,377,Anl3_Investitionen,HH2027_T1,110,Kütten,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0002 K 2064 Kütten
+anlage_zeile,378,Anl3_Investitionen,HH2027_T1,110,Kütten,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0002 K 2064 Kütten
+anlage_zeile,379,Anl3_Investitionen,HH2027_T1,110,Mösthinsdorf,Petersberg,Ortsteil genannt,kontext,1,Druckform „Möhstinsdorf“,54211.02.0003 K 2065 Möhstinsdorf
+anlage_zeile,380,Anl3_Investitionen,HH2027_T1,110,Mösthinsdorf,Petersberg,Ortsteil genannt,kontext,1,Druckform „Möhstinsdorf“,54211.02.0003 K 2065 Möhstinsdorf
+anlage_zeile,381,Anl3_Investitionen,HH2027_T1,110,Mösthinsdorf,Petersberg,Ortsteil genannt,kontext,1,Druckform „Möhstinsdorf“,54211.02.0003 K 2065 Möhstinsdorf
+anlage_zeile,382,Anl3_Investitionen,HH2027_T1,110,Domnitz,Wettin-Löbejün,Ortsteil genannt,kontext,1,,54211.02.0007 K 2110 Domnitz FS
+anlage_zeile,383,Anl3_Investitionen,HH2027_T1,110,Domnitz,Wettin-Löbejün,Ortsteil genannt,kontext,1,,54211.02.0007 K 2110 Domnitz FS
+anlage_zeile,384,Anl3_Investitionen,HH2027_T1,110,Domnitz,Wettin-Löbejün,Ortsteil genannt,kontext,1,,54211.02.0007 K 2110 Domnitz FS
+anlage_zeile,385,Anl3_Investitionen,HH2027_T1,110,Deutleben,Wettin-Löbejün,Ortsteil genannt,kontext,1,,54211.02.0015 K 2118 Neutz FS - Deutleben Hocheinbau FS ab K 2125 bis Deutleben nach
+anlage_zeile,385,Anl3_Investitionen,HH2027_T1,110,Neutz,Wettin-Löbejün,Ortsteil genannt,kontext,1,,54211.02.0015 K 2118 Neutz FS - Deutleben Hocheinbau FS ab K 2125 bis Deutleben nach
+anlage_zeile,386,Anl3_Investitionen,HH2027_T1,110,Petersberg,Petersberg,Gemeinde genannt,kontext,1,,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz
+anlage_zeile,386,Anl3_Investitionen,HH2027_T1,110,Drobitz,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz
+anlage_zeile,386,Anl3_Investitionen,HH2027_T1,110,Trebitz,Petersberg,Ortsteil genannt,kontext,1,mehrdeutig: Petersberg/Salzatal; aufgelöst über weitere Orte derselben Zeile in Petersberg,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz
+anlage_zeile,387,Anl3_Investitionen,HH2027_T1,110,Petersberg,Petersberg,Gemeinde genannt,kontext,1,,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz
+anlage_zeile,387,Anl3_Investitionen,HH2027_T1,110,Drobitz,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz
+anlage_zeile,387,Anl3_Investitionen,HH2027_T1,110,Trebitz,Petersberg,Ortsteil genannt,kontext,1,mehrdeutig: Petersberg/Salzatal; aufgelöst über weitere Orte derselben Zeile in Petersberg,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz
+anlage_zeile,387,Anl3_Investitionen,HH2027_T1,110,Drobitz,Petersberg,Ortsteil genannt,bemerkung,2,,RW-Kanal des WAZV in Drobitz
+anlage_zeile,388,Anl3_Investitionen,HH2027_T1,110,Petersberg,Petersberg,Gemeinde genannt,kontext,1,,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz
+anlage_zeile,388,Anl3_Investitionen,HH2027_T1,110,Drobitz,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz
+anlage_zeile,388,Anl3_Investitionen,HH2027_T1,110,Trebitz,Petersberg,Ortsteil genannt,kontext,1,mehrdeutig: Petersberg/Salzatal; aufgelöst über weitere Orte derselben Zeile in Petersberg,54211.02.0016 K 2119 Trebitz - L145 Petersberg - Drobitz
+anlage_zeile,389,Anl3_Investitionen,HH2027_T1,110,Beesenstedt,Salzatal,Ortsteil genannt,kontext,1,,54211.02.0020 K 2123 K 2124 Beesenstedt - LK-Grenze MSH Dammsicherung Ortsausgang
+anlage_zeile,389,Anl3_Investitionen,HH2027_T1,110,Beesenstedt,Salzatal,Ortsteil genannt,bemerkung,2,,Beesenstedt bis Friedhof
+anlage_zeile,390,Anl3_Investitionen,HH2027_T1,110,Beesenstedt,Salzatal,Ortsteil genannt,kontext,1,,54211.02.0021 K 2124 Beesenstedt - Schwittersdorf
+anlage_zeile,390,Anl3_Investitionen,HH2027_T1,110,Schwittersdorf,Salzatal,Ortsteil genannt,kontext,1,,54211.02.0021 K 2124 Beesenstedt - Schwittersdorf
+anlage_zeile,391,Anl3_Investitionen,HH2027_T1,110,Kaltenmark,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0023 K 2126 - L 145 - Kaltenmark - Krosigk - L 147
+anlage_zeile,391,Anl3_Investitionen,HH2027_T1,110,Krosigk,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0023 K 2126 - L 145 - Kaltenmark - Krosigk - L 147
+anlage_zeile,391,Anl3_Investitionen,HH2027_T1,110,Kaltenmark,Petersberg,Ortsteil genannt,bemerkung,2,,4. BA OD Kaltenmark
+anlage_zeile,392,Anl3_Investitionen,HH2027_T1,110,Pfützthal,Salzatal,Ortsteil genannt,kontext,1,,54211.02.0026 K 2127 Zachswitzsch - Pfützthal Planung und Bau Stationäre
+anlage_zeile,392,Anl3_Investitionen,HH2027_T1,110,Zachswitzsch,,Ort offen,kontext,1,nicht im Ortsteilverzeichnis,54211.02.0026 K 2127 Zachswitzsch - Pfützthal Planung und Bau Stationäre
+anlage_zeile,393,Anl3_Investitionen,HH2027_T1,110,Gorsleben,Salzatal,Ortsteil genannt,kontext,1,,54211.02.0027 K 2128 - L 156 Schochwitz OT Krimpe FS-L 159 2. BA BW 020 bis L 159 Gorsleben
+anlage_zeile,393,Anl3_Investitionen,HH2027_T1,110,Krimpe,Salzatal,Ortsteil genannt,kontext,1,,54211.02.0027 K 2128 - L 156 Schochwitz OT Krimpe FS-L 159 2. BA BW 020 bis L 159 Gorsleben
+anlage_zeile,393,Anl3_Investitionen,HH2027_T1,110,Schochwitz,Salzatal,Ortsteil genannt,kontext,1,,54211.02.0027 K 2128 - L 156 Schochwitz OT Krimpe FS-L 159 2. BA BW 020 bis L 159 Gorsleben
+anlage_zeile,394,Anl3_Investitionen,HH2027_T1,110,Drobitz,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -
+anlage_zeile,394,Anl3_Investitionen,HH2027_T1,110,Kütten,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -
+anlage_zeile,394,Anl3_Investitionen,HH2027_T1,110,Ostrau,Petersberg,Ortsteil genannt,kontext,1,mehrdeutig: Bad Dürrenberg/Petersberg; aufgelöst über weitere Orte derselben Zeile in Petersberg,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -
+anlage_zeile,395,Anl3_Investitionen,HH2027_T1,110,Drobitz,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -
+anlage_zeile,395,Anl3_Investitionen,HH2027_T1,110,Kütten,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -
+anlage_zeile,395,Anl3_Investitionen,HH2027_T1,110,Ostrau,Petersberg,Ortsteil genannt,kontext,1,mehrdeutig: Bad Dürrenberg/Petersberg; aufgelöst über weitere Orte derselben Zeile in Petersberg,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -
+anlage_zeile,395,Anl3_Investitionen,HH2027_T1,110,Drobitz,Petersberg,Ortsteil genannt,bemerkung,2,,RW-Kanal des WAZV in Drobitz
+anlage_zeile,396,Anl3_Investitionen,HH2027_T1,110,Drobitz,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -
+anlage_zeile,396,Anl3_Investitionen,HH2027_T1,110,Kütten,Petersberg,Ortsteil genannt,kontext,1,,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -
+anlage_zeile,396,Anl3_Investitionen,HH2027_T1,110,Ostrau,Petersberg,Ortsteil genannt,kontext,1,mehrdeutig: Bad Dürrenberg/Petersberg; aufgelöst über weitere Orte derselben Zeile in Petersberg,54211.02.0032 K 2133 - L 144 Ostrau - Drobitz - Kütten -
+anlage_zeile,397,Anl3_Investitionen,HH2027_T1,110,Gutenberg,Petersberg,Ortsteil genannt,kontext,1,,"54211.02.0033 K 2134 - K 2135 Oppin - über BAB 14 - Gutenberg - VE: 228,0 1. BA FS Oppin - Höhe BAB 14 (Planung ab"
+anlage_zeile,397,Anl3_Investitionen,HH2027_T1,110,Oppin,Landsberg,Ortsteil genannt,kontext,1,,"54211.02.0033 K 2134 - K 2135 Oppin - über BAB 14 - Gutenberg - VE: 228,0 1. BA FS Oppin - Höhe BAB 14 (Planung ab"
+anlage_zeile,397,Anl3_Investitionen,HH2027_T1,110,Sennewitz,Petersberg,Ortsteil genannt,bezeichnung,1,,Sennewitz - L 145 096200
+anlage_zeile,397,Anl3_Investitionen,HH2027_T1,110,Gutenberg,Petersberg,Ortsteil genannt,bemerkung,2,,2026) 2. BA OD Oppin inkl. BW 010 3. BA FS Höhe BAB 14 - Gutenberg (Planung ab 2029) 4. BA OD Gutenberg (Planung ab 2030)
+anlage_zeile,397,Anl3_Investitionen,HH2027_T1,110,Oppin,Landsberg,Ortsteil genannt,bemerkung,2,,2026) 2. BA OD Oppin inkl. BW 010 3. BA FS Höhe BAB 14 - Gutenberg (Planung ab 2029) 4. BA OD Gutenberg (Planung ab 2030)
+anlage_zeile,398,Anl3_Investitionen,HH2027_T1,111,Kleinkugel,Kabelsketal,Ortsteil genannt,kontext,1,,"54211.02.0038 K 2139 - L 167 Zwintschöna - Kleinkugel - VE: 3.164,0 FS Klepzig - Reußen"
+anlage_zeile,398,Anl3_Investitionen,HH2027_T1,111,Klepzig,Landsberg,Ortsteil genannt,kontext,1,,"54211.02.0038 K 2139 - L 167 Zwintschöna - Kleinkugel - VE: 3.164,0 FS Klepzig - Reußen"
+anlage_zeile,398,Anl3_Investitionen,HH2027_T1,111,Reußen,Landsberg,Ortsteil genannt,kontext,1,,"54211.02.0038 K 2139 - L 167 Zwintschöna - Kleinkugel - VE: 3.164,0 FS Klepzig - Reußen"
+anlage_zeile,398,Anl3_Investitionen,HH2027_T1,111,Zwintschöna,Kabelsketal,Ortsteil genannt,kontext,1,,"54211.02.0038 K 2139 - L 167 Zwintschöna - Kleinkugel - VE: 3.164,0 FS Klepzig - Reußen"
+anlage_zeile,398,Anl3_Investitionen,HH2027_T1,111,Landsberg,Landsberg,Gemeinde genannt,bezeichnung,1,,Naundorf - 096200 über BAB 14 - Klepzig - Reußen - L 143 Landsberg
+anlage_zeile,398,Anl3_Investitionen,HH2027_T1,111,Klepzig,Landsberg,Ortsteil genannt,bezeichnung,1,,Naundorf - 096200 über BAB 14 - Klepzig - Reußen - L 143 Landsberg
+anlage_zeile,398,Anl3_Investitionen,HH2027_T1,111,Naundorf,Kabelsketal,Ortsteil genannt,bezeichnung,1,mehrdeutig: Kabelsketal/Salzatal; aufgelöst über weitere Orte derselben Zeile in Kabelsketal,Naundorf - 096200 über BAB 14 - Klepzig - Reußen - L 143 Landsberg
+anlage_zeile,398,Anl3_Investitionen,HH2027_T1,111,Reußen,Landsberg,Ortsteil genannt,bezeichnung,1,,Naundorf - 096200 über BAB 14 - Klepzig - Reußen - L 143 Landsberg
+anlage_zeile,399,Anl3_Investitionen,HH2027_T1,111,Gröbers,Kabelsketal,Ortsteil genannt,kontext,1,,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -
+anlage_zeile,399,Anl3_Investitionen,HH2027_T1,111,Naundorf,Kabelsketal,Ortsteil genannt,kontext,1,mehrdeutig: Kabelsketal/Salzatal; aufgelöst über weitere Orte derselben Zeile in Kabelsketal,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -
+anlage_zeile,399,Anl3_Investitionen,HH2027_T1,111,Osmünde,Kabelsketal,Ortsteil genannt,kontext,1,,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -
+anlage_zeile,399,Anl3_Investitionen,HH2027_T1,111,Dölbau,Kabelsketal,Ortsteil genannt,bezeichnung,1,,096200 Dölbau - LK-Grenze Stadt Halle
+anlage_zeile,400,Anl3_Investitionen,HH2027_T1,111,Gröbers,Kabelsketal,Ortsteil genannt,kontext,1,,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -
+anlage_zeile,400,Anl3_Investitionen,HH2027_T1,111,Naundorf,Kabelsketal,Ortsteil genannt,kontext,1,mehrdeutig: Kabelsketal/Salzatal; aufgelöst über weitere Orte derselben Zeile in Kabelsketal,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -
+anlage_zeile,400,Anl3_Investitionen,HH2027_T1,111,Osmünde,Kabelsketal,Ortsteil genannt,kontext,1,,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -
+anlage_zeile,400,Anl3_Investitionen,HH2027_T1,111,Kabelsketal,Kabelsketal,Gemeinde genannt,bemerkung,2,,RW-Kanal Kabelsketal i. V. m. Ausbau
+anlage_zeile,401,Anl3_Investitionen,HH2027_T1,111,Gröbers,Kabelsketal,Ortsteil genannt,kontext,1,,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -
+anlage_zeile,401,Anl3_Investitionen,HH2027_T1,111,Naundorf,Kabelsketal,Ortsteil genannt,kontext,1,mehrdeutig: Kabelsketal/Salzatal; aufgelöst über weitere Orte derselben Zeile in Kabelsketal,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -
+anlage_zeile,401,Anl3_Investitionen,HH2027_T1,111,Osmünde,Kabelsketal,Ortsteil genannt,kontext,1,,54211.02.0043 K 2144 - L 168 Gröbers OT Osmünde - Naundorf -
+anlage_zeile,402,Anl3_Investitionen,HH2027_T1,111,Großkugel,Kabelsketal,Ortsteil genannt,kontext,1,,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -
+anlage_zeile,402,Anl3_Investitionen,HH2027_T1,111,Raßnitz,Schkopau,Ortsteil genannt,kontext,1,,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -
+anlage_zeile,402,Anl3_Investitionen,HH2027_T1,111,Röglitz,Schkopau,Ortsteil genannt,kontext,1,,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -
+anlage_zeile,402,Anl3_Investitionen,HH2027_T1,111,Beuditz,Kabelsketal,Ortsteil genannt,bezeichnung,1,,096200 Beuditz - LK-Grenze Land Sachsen
+anlage_zeile,402,Anl3_Investitionen,HH2027_T1,111,Beuditz,Kabelsketal,Ortsteil genannt,bemerkung,2,,OD Beuditz
+anlage_zeile,403,Anl3_Investitionen,HH2027_T1,111,Großkugel,Kabelsketal,Ortsteil genannt,kontext,1,,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -
+anlage_zeile,403,Anl3_Investitionen,HH2027_T1,111,Raßnitz,Schkopau,Ortsteil genannt,kontext,1,,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -
+anlage_zeile,403,Anl3_Investitionen,HH2027_T1,111,Röglitz,Schkopau,Ortsteil genannt,kontext,1,,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -
+anlage_zeile,404,Anl3_Investitionen,HH2027_T1,111,Großkugel,Kabelsketal,Ortsteil genannt,kontext,1,,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -
+anlage_zeile,404,Anl3_Investitionen,HH2027_T1,111,Raßnitz,Schkopau,Ortsteil genannt,kontext,1,,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -
+anlage_zeile,404,Anl3_Investitionen,HH2027_T1,111,Röglitz,Schkopau,Ortsteil genannt,kontext,1,,54211.02.0045 K 2146 L 170 Raßnitz - Röglitz - B 6 Großkugel -
+anlage_zeile,405,Anl3_Investitionen,HH2027_T1,111,Teutschenthal,Teutschenthal,Gemeinde genannt,kontext,1,,54211.02.0046 K 2147 Teutschenthal ü. Zscherben - LK-Grenze Straßenbegleitender Weg zwischen
+anlage_zeile,405,Anl3_Investitionen,HH2027_T1,111,Zscherben,Teutschenthal,Ortsteil genannt,kontext,1,mehrdeutig: Merseburg/Teutschenthal; aufgelöst über weitere Orte derselben Zeile in Teutschenthal,54211.02.0046 K 2147 Teutschenthal ü. Zscherben - LK-Grenze Straßenbegleitender Weg zwischen
+anlage_zeile,405,Anl3_Investitionen,HH2027_T1,111,Teutschenthal,Teutschenthal,Gemeinde genannt,bemerkung,2,,Teutschenthal und Freibad
+anlage_zeile,406,Anl3_Investitionen,HH2027_T1,111,Etzdorf,Teutschenthal,Ortsteil genannt,kontext,1,,54211.02.0047 K 2149 Etzdorf
+anlage_zeile,407,Anl3_Investitionen,HH2027_T1,111,Etzdorf,Teutschenthal,Ortsteil genannt,kontext,1,,54211.02.0047 K 2149 Etzdorf
+anlage_zeile,408,Anl3_Investitionen,HH2027_T1,111,Etzdorf,Teutschenthal,Ortsteil genannt,kontext,1,,54211.02.0047 K 2149 Etzdorf
+anlage_zeile,409,Anl3_Investitionen,HH2027_T1,111,Holleben,Teutschenthal,Ortsteil genannt,kontext,1,,54211.02.0048 K 2150 Holleben
+anlage_zeile,410,Anl3_Investitionen,HH2027_T1,111,Holleben,Teutschenthal,Ortsteil genannt,kontext,1,,54211.02.0048 K 2150 Holleben
+anlage_zeile,411,Anl3_Investitionen,HH2027_T1,111,Holleben,Teutschenthal,Ortsteil genannt,kontext,1,,54211.02.0048 K 2150 Holleben
+anlage_zeile,412,Anl3_Investitionen,HH2027_T1,111,Bündorf,Schkopau,Ortsteil genannt,kontext,1,,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0"
+anlage_zeile,413,Anl3_Investitionen,HH2027_T1,111,Bündorf,Schkopau,Ortsteil genannt,kontext,1,,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0"
+anlage_zeile,414,Anl3_Investitionen,HH2027_T1,111,Bündorf,Schkopau,Ortsteil genannt,kontext,1,,"54211.02.0051 K 2156 Bündorf - DOW Werk VE 1.000,0"
+anlage_zeile,415,Anl3_Investitionen,HH2027_T1,111,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach
+anlage_zeile,415,Anl3_Investitionen,HH2027_T1,111,Albersroda,Steigra,Ortsteil genannt,kontext,1,,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach
+anlage_zeile,415,Anl3_Investitionen,HH2027_T1,111,Schnellroda,Steigra,Ortsteil genannt,kontext,1,,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach
+anlage_zeile,415,Anl3_Investitionen,HH2027_T1,111,Mücheln,Mücheln,Gemeinde genannt,bemerkung,2,,"BM der Stadt Mücheln, ab 2026 Planungsbeginn"
+anlage_zeile,416,Anl3_Investitionen,HH2027_T1,111,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach
+anlage_zeile,416,Anl3_Investitionen,HH2027_T1,111,Albersroda,Steigra,Ortsteil genannt,kontext,1,,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach
+anlage_zeile,416,Anl3_Investitionen,HH2027_T1,111,Schnellroda,Steigra,Ortsteil genannt,kontext,1,,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach
+anlage_zeile,416,Anl3_Investitionen,HH2027_T1,111,Mücheln,Mücheln,Gemeinde genannt,bemerkung,2,,RW-Kanal BM Stadt Mücheln R.-Breitscheid- Str.von Freyburger Str. bis Echo
+anlage_zeile,417,Anl3_Investitionen,HH2027_T1,111,Mücheln,Mücheln,Gemeinde genannt,kontext,1,,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach
+anlage_zeile,417,Anl3_Investitionen,HH2027_T1,111,Albersroda,Steigra,Ortsteil genannt,kontext,1,,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach
+anlage_zeile,417,Anl3_Investitionen,HH2027_T1,111,Schnellroda,Steigra,Ortsteil genannt,kontext,1,,54211.02.0057 K 2163 L163 Mücheln - Schnellroda - Albersroda - Ausbau R.-Breitscheid-Str. ab Echo erst nach
+anlage_zeile,418,Anl3_Investitionen,HH2027_T1,111,Leuna,Leuna,Gemeinde genannt,kontext,1,,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und
+anlage_zeile,418,Anl3_Investitionen,HH2027_T1,111,Daspig,Leuna,Ortsteil genannt,kontext,1,,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und
+anlage_zeile,418,Anl3_Investitionen,HH2027_T1,111,Kröllwitz,Leuna,Ortsteil genannt,kontext,1,,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und
+anlage_zeile,419,Anl3_Investitionen,HH2027_T1,111,Leuna,Leuna,Gemeinde genannt,kontext,1,,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und
+anlage_zeile,419,Anl3_Investitionen,HH2027_T1,111,Daspig,Leuna,Ortsteil genannt,kontext,1,,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und
+anlage_zeile,419,Anl3_Investitionen,HH2027_T1,111,Kröllwitz,Leuna,Ortsteil genannt,kontext,1,,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und
+anlage_zeile,419,Anl3_Investitionen,HH2027_T1,111,Leuna,Leuna,Gemeinde genannt,bemerkung,2,,i.V.m. Ausbau RW-Kanal der Stadt Leuna
+anlage_zeile,420,Anl3_Investitionen,HH2027_T1,111,Leuna,Leuna,Gemeinde genannt,kontext,1,,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und
+anlage_zeile,420,Anl3_Investitionen,HH2027_T1,111,Daspig,Leuna,Ortsteil genannt,kontext,1,,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und
+anlage_zeile,420,Anl3_Investitionen,HH2027_T1,111,Kröllwitz,Leuna,Ortsteil genannt,kontext,1,,54211.02.0066 K 2176 L 187 - Kröllwitz - Daspig - L182 Leuna Merseburger Str. zw. Liebigstraße und
+anlage_zeile,421,Anl3_Investitionen,HH2027_T1,111,Horburg-Maßlau,Leuna,Ortsteil genannt,kontext,1,,54211.02.0068 K 2178 Horburg-Maßlau
+anlage_zeile,422,Anl3_Investitionen,HH2027_T1,111,Nemsdorf-Göhrendorf,Nemsdorf-Göhrendorf,Gemeinde genannt,kontext,1,,54211.02.0076 K 2266 FS Nemsdorf-Göhrendorf - L 172
+anlage_zeile,423,Anl3_Investitionen,HH2027_T1,111,Farnstädt,Farnstädt,Gemeinde genannt,kontext,1,,54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-
+anlage_zeile,423,Anl3_Investitionen,HH2027_T1,111,Alberstedt,Farnstädt,Ortsteil genannt,kontext,1,,54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-
+anlage_zeile,423,Anl3_Investitionen,HH2027_T1,111,Alberstedt,Farnstädt,Ortsteil genannt,bemerkung,2,,OD Alberstedt
+anlage_zeile,424,Anl3_Investitionen,HH2027_T1,111,Farnstädt,Farnstädt,Gemeinde genannt,kontext,1,,54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-
+anlage_zeile,424,Anl3_Investitionen,HH2027_T1,111,Alberstedt,Farnstädt,Ortsteil genannt,kontext,1,,54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-
+anlage_zeile,424,Anl3_Investitionen,HH2027_T1,111,Alberstedt,Farnstädt,Ortsteil genannt,bemerkung,2,,RW-Kanal i.V.m. Ausbau OD Alberstedt
+anlage_zeile,425,Anl3_Investitionen,HH2027_T1,111,Farnstädt,Farnstädt,Gemeinde genannt,kontext,1,,54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-
+anlage_zeile,425,Anl3_Investitionen,HH2027_T1,111,Alberstedt,Farnstädt,Ortsteil genannt,kontext,1,,54211.02.0079 K 2269 - B180(OD Farnstädt)- Alberstedt - LK-
+anlage_zeile,426,Anl3_Investitionen,HH2027_T1,112,Alberstedt,Farnstädt,Ortsteil genannt,kontext,1,,"54211.02.0080 K 2270 K 2269 Alberstedt - LK-Grenze MSH OD Alberstedt, i.V.m. BM K 2269 OD"
+anlage_zeile,426,Anl3_Investitionen,HH2027_T1,112,Alberstedt,Farnstädt,Ortsteil genannt,bemerkung,2,,Alberstedt
+anlage_zeile,427,Anl3_Investitionen,HH2027_T1,112,Leimbach,Querfurt,Ortsteil genannt,kontext,1,,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,"
+anlage_zeile,427,Anl3_Investitionen,HH2027_T1,112,Lodersleben,Querfurt,Ortsteil genannt,kontext,1,,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,"
+anlage_zeile,427,Anl3_Investitionen,HH2027_T1,112,Schmon,Querfurt,Ortsteil genannt,kontext,1,,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,"
+anlage_zeile,427,Anl3_Investitionen,HH2027_T1,112,Gatterstädt,Querfurt,Ortsteil genannt,bezeichnung,1,,096200 Gatterstädt - B 180
+anlage_zeile,427,Anl3_Investitionen,HH2027_T1,112,Gatterstädt,Querfurt,Ortsteil genannt,bemerkung,2,,"BM Abwasserbetrieb QFT RW-Kanal Gatterstädt, BM Abwasserbetrieb"
+anlage_zeile,428,Anl3_Investitionen,HH2027_T1,112,Leimbach,Querfurt,Ortsteil genannt,kontext,1,,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,"
+anlage_zeile,428,Anl3_Investitionen,HH2027_T1,112,Lodersleben,Querfurt,Ortsteil genannt,kontext,1,,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,"
+anlage_zeile,428,Anl3_Investitionen,HH2027_T1,112,Schmon,Querfurt,Ortsteil genannt,kontext,1,,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,"
+anlage_zeile,429,Anl3_Investitionen,HH2027_T1,112,Leimbach,Querfurt,Ortsteil genannt,kontext,1,,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,"
+anlage_zeile,429,Anl3_Investitionen,HH2027_T1,112,Lodersleben,Querfurt,Ortsteil genannt,kontext,1,,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,"
+anlage_zeile,429,Anl3_Investitionen,HH2027_T1,112,Schmon,Querfurt,Ortsteil genannt,kontext,1,,"54211.02.0081 K 2271 OD Schmon - Leimbach - Lodersleben - Ausbau Loderslebener Str. iVm Kanalbau,"
+anlage_zeile,430,Anl3_Investitionen,HH2027_T1,112,Gatterstädt,Querfurt,Ortsteil genannt,kontext,1,,54211.02.0082 K 2272 B 180 - Gatterstädt - LK-Grenze MSH
+anlage_zeile,430,Anl3_Investitionen,HH2027_T1,112,Gatterstädt,Querfurt,Ortsteil genannt,bemerkung,2,,Knoten K 2271/K 2272 OD Gatterstädt
+anlage_zeile,431,Anl3_Investitionen,HH2027_T1,112,Gatterstädt,Querfurt,Ortsteil genannt,kontext,1,,54211.02.0082 K 2272 B 180 - Gatterstädt - LK-Grenze MSH
+anlage_zeile,432,Anl3_Investitionen,HH2027_T1,112,Gatterstädt,Querfurt,Ortsteil genannt,kontext,1,,54211.02.0082 K 2272 B 180 - Gatterstädt - LK-Grenze MSH
+anlage_zeile,433,Anl3_Investitionen,HH2027_T1,112,Luppenau,Schkopau,Ortsteil genannt,bezeichnung,1,,096200 Luppenau/Tragarth
+anlage_zeile,433,Anl3_Investitionen,HH2027_T1,112,Tragarth,Schkopau,Ortsteil genannt,bezeichnung,1,,096200 Luppenau/Tragarth
+anlage_zeile,436,Anl3_Investitionen,HH2027_T1,112,Dölkau,Leuna,Ortsteil genannt,kontext,1,,54211.03.0031 K 2178 010 - Brücke über den Auegraben Dölkau
+anlage_zeile,437,Anl3_Investitionen,HH2027_T1,112,Oberwünsch,Mücheln,Ortsteil genannt,kontext,1,,54211.03.0047 K 2160 010 - Brücke Schwarzeiche Oberwünsch
+anlage_zeile,438,Anl3_Investitionen,HH2027_T1,112,Plößnitz,Landsberg,Ortsteil genannt,kontext,1,,54211.03.0061 K 2135 010 - Riede Plößnitz
+anlage_zeile,439,Anl3_Investitionen,HH2027_T1,112,Schwerz,Landsberg,Ortsteil genannt,kontext,1,,54211.03.0063 K 2135 030 - Bach Schwerz
+anlage_zeile,440,Anl3_Investitionen,HH2027_T1,112,Schwerz,Landsberg,Ortsteil genannt,kontext,1,,54211.03.0064 K 2135 040 - Flutgraben Schwerz
+anlage_zeile,441,Anl3_Investitionen,HH2027_T1,112,Kleinkugel,Kabelsketal,Ortsteil genannt,kontext,1,,54211.03.0065 K 2139 010 - Bach bei Kleinkugel
+anlage_zeile,442,Anl3_Investitionen,HH2027_T1,112,Bad Lauchstädt,Bad Lauchstädt,Gemeinde genannt,bemerkung,2,,L 172 / K 2155 Bad Lauchstädt (Kreisel)
+anlage_zeile,443,Anl3_Investitionen,HH2027_T1,112,Bad Dürrenberg,Bad Dürrenberg,Gemeinde genannt,bemerkung,2,,L187 Bad Dürrenberg
+anlage_zeile,444,Anl3_Investitionen,HH2027_T1,112,Dornstedt,Teutschenthal,Ortsteil genannt,bezeichnung,1,,096200 K 2267 Radweg Dornstedt - Steuden
+anlage_zeile,444,Anl3_Investitionen,HH2027_T1,112,Steuden,Teutschenthal,Ortsteil genannt,bezeichnung,1,,096200 K 2267 Radweg Dornstedt - Steuden
+anlage_zeile,461,Anl4_BeweglichesAV,HH2027_T1,113,Blösien,Merseburg,Ortsteil genannt,bemerkung,2,,"2027: Bus Förderschule Großkayna, Anhänger Hausmeister FTZ Blösien, Anhänger Bautrupp"
+anlage_zeile,461,Anl4_BeweglichesAV,HH2027_T1,113,Großkayna,Braunsbedra,Ortsteil genannt,bemerkung,2,,"2027: Bus Förderschule Großkayna, Anhänger Hausmeister FTZ Blösien, Anhänger Bautrupp"
+anlage_zeile,462,Anl4_BeweglichesAV,HH2027_T1,113,Blösien,Merseburg,Ortsteil genannt,bemerkung,2,,2027: Digitales Schließsystem FTZ Blösien
+anlage_zeile,464,Anl4_BeweglichesAV,HH2027_T1,113,Blösien,Merseburg,Ortsteil genannt,bemerkung,2,,"Hausmeister und Bautrupp - über 1.000€ 2027: Tresor für Kat.Schutz; Teeküche Musikschule Halle, Gefahrstoffregal FTZ Blösien; 2028-2030: Möbel über 1.000 €"
+anlage_zeile,481,Anl4_BeweglichesAV,HH2027_T1,113,Lochau,Schkopau,Ortsteil genannt,bemerkung,2,,"2027: Schlauchpflegeanlage (80,0 T€), Montage DAU Lochau (10,0 T€)"
+anlage_zeile,492,Anl4_BeweglichesAV,HH2027_T1,114,Lochau,Schkopau,Ortsteil genannt,bemerkung,2,,2027: Montage DAU Lochau
+anlage_zeile,501,Anl4_BeweglichesAV,HH2027_T1,114,Merseburg,Merseburg,Gemeinde genannt,bezeichnung,1,,Museum Schloss Merseburg 25211 061100 06
+anlage_zeile,502,Anl4_BeweglichesAV,HH2027_T1,114,Blösien,Merseburg,Ortsteil genannt,bemerkung,2,,"2027: Regale für das Außenlager Blösien; Metallschränke (2,0 T€), 3 Vitrinen (15,0 T€); Kiosksystem Infopult (3,0T€); Monitore BIZ und Davidspforte (2,0 T€); Kamera (2,0 T€); 2028: Regale für das Außenlager Blösien; Metallschränke (2,0 T€); 2029:"
+anlage_zeile,503,Anl4_BeweglichesAV,HH2027_T1,114,Merseburg,Merseburg,Gemeinde genannt,bemerkung,2,,"für das Außenlager Blösien; Metallschränke (2,0 T€) 2029: Medienstation ""Barockschloss Merseburg"" - FöMi (30,0 T€)"
+anlage_zeile,503,Anl4_BeweglichesAV,HH2027_T1,114,Blösien,Merseburg,Ortsteil genannt,bemerkung,2,,"für das Außenlager Blösien; Metallschränke (2,0 T€) 2029: Medienstation ""Barockschloss Merseburg"" - FöMi (30,0 T€)"
+anlage_zeile,505,Anl4_BeweglichesAV,HH2027_T1,114,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Burg Querfurt 25212 082100 06.0068
+anlage_zeile,505,Anl4_BeweglichesAV,HH2027_T1,114,Querfurt,Querfurt,Gemeinde genannt,bemerkung,2,,"2027-2028: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte (2027: Gesamtkosten 95,0 T€ - 40,0 T€ Spende Saalesparkasse, Beschluss KT 148-17/26 Zahlungseingang 2026)"
+anlage_zeile,506,Anl4_BeweglichesAV,HH2027_T1,114,Querfurt,Querfurt,Gemeinde genannt,bemerkung,2,,2027-2028: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte - FöMi
+anlage_zeile,507,Anl4_BeweglichesAV,HH2027_T1,114,Querfurt,Querfurt,Gemeinde genannt,bemerkung,2,,2027: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte - Spende Saalesparkasse
+anlage_zeile,514,Anl4_BeweglichesAV,HH2027_T1,114,Merseburg,Merseburg,Gemeinde genannt,bezeichnung,1,,"KMS ""J. J. Quantz"" Merseburg 26311 082100 06"
+anlage_zeile,516,Anl4_BeweglichesAV,HH2027_T1,114,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,"KMS ""J. J. Quantz"" AS Querfurt 26312 082200 06"
+anlage_zeile,564,Anl4_BeweglichesAV,HH2027_T1,116,Braunsbedra,Braunsbedra,Gemeinde genannt,bezeichnung,1,,Sekundarschule Braunsbedra 21616 082100 06
+anlage_zeile,570,Anl4_BeweglichesAV,HH2027_T1,116,Petersberg,Petersberg,Gemeinde genannt,bezeichnung,1,,"Sekundarschule ""Am Petersberg"" 21625 082100 06"
+anlage_zeile,572,Anl4_BeweglichesAV,HH2027_T1,116,Querfurt,Querfurt,Gemeinde genannt,bezeichnung,1,,Burgstadt Gymnasium Querfurt 21713 082100 06
+anlage_zeile,573,Anl4_BeweglichesAV,HH2027_T1,116,Wettin,Wettin-Löbejün,Ortsteil genannt,bezeichnung,1,,Burggymnasium Wettin 21714 082200 06
+anlage_zeile,575,Anl4_BeweglichesAV,HH2027_T1,116,Landsberg,Landsberg,Gemeinde genannt,bezeichnung,1,,Gymnasium Landsberg 21715 082100 06
+anlage_zeile,583,Anl4_BeweglichesAV,HH2027_T1,116,Landsberg,Landsberg,Gemeinde genannt,bezeichnung,1,,Regenbogenschule Landsberg 22117 082200 06
+anlage_zeile,584,Anl4_BeweglichesAV,HH2027_T1,116,Merseburg,Merseburg,Gemeinde genannt,bezeichnung,1,,Förderschule Merseburg/Mücheln 22118 082200 06
+anlage_zeile,584,Anl4_BeweglichesAV,HH2027_T1,116,Mücheln,Mücheln,Gemeinde genannt,bezeichnung,1,,Förderschule Merseburg/Mücheln 22118 082200 06
+anlage_zeile,585,Anl4_BeweglichesAV,HH2027_T1,116,Leuna,Leuna,Gemeinde genannt,bezeichnung,1,,Berufsbildende Schulen Leuna 23111 082200 06
+anlage_zeile,586,Anl4_BeweglichesAV,HH2027_T1,116,Leuna,Leuna,Gemeinde genannt,bezeichnung,1,,Schülerwohnheim Leuna 36711 082200 06
+produkt,21611,,,,Querfurt,Querfurt,Produktstandort,anlagen,3,HH2027_T1 S. 106,"Sekundarschule ""Quer-Bunt"" - teilweise gebundene"
+produkt,21612,,,,Mücheln,Mücheln,Produktstandort,anlagen,3,HH2027_T1 S. 107; HH2027_T1 S. 98,"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule"
+produkt,21613,,,,Schkopau,Schkopau,Produktstandort,anlagen,3,HH2027_T1 S. 379 (Produktbezeichnung),"Sekundarschule ""Saale-Elster-Auen"" Schkopau"
+produkt,21615,,,,Leuna,Leuna,Produktstandort,anlagen,3,HH2027_T1 S. 107; HH2027_T1 S. 98,"Sekundarschule ""August Bebel"""
+produkt,21616,,,,Braunsbedra,Braunsbedra,Produktstandort,anlagen,3,HH2027_T1 S. 107; HH2027_T1 S. 116; HH2027_T1 S. 98; HH2027_T1 S. 99,Sekundarschule Unteres Geiseltal
+produkt,21619,,,,Merseburg,Merseburg,Produktstandort,anlagen,3,HH2027_T1 S. 107; HH2027_T1 S. 99,"Sekundarschule ""Johann Wolfgang von Goethe"" - offene"
+produkt,21620,,,,Merseburg,Merseburg,Produktstandort,anlagen,3,HH2027_T1 S. 99,"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule"
+produkt,21621,,,,Gröbers,Kabelsketal,Produktstandort,anlagen,3,HH2027_T1 S. 107,"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule"
+produkt,21625,,,,"Petersberg, Wallwitz",Petersberg,Produktstandort,anlagen,3,HH2027_T1 S. 107; HH2027_T1 S. 116; HH2027_T1 S. 406 (Produktbezeichnung),"Sekundarschule ""Am Petersberg"" - vollständig gebundene"
+produkt,21711,,,,Merseburg,Merseburg,Produktstandort,anlagen,3,HH2027_T1 S. 107,"Gymnasium ""J. G. Herder"""
+produkt,21712,,,,Merseburg,Merseburg,Produktstandort,anlagen,3,HH2027_T1 S. 107; HH2027_T1 S. 99,Domgymnasium - offene Ganztagsschule
+produkt,21713,,,,Querfurt,Querfurt,Produktstandort,anlagen,3,HH2027_T1 S. 116; HH2027_T1 S. 415 (Produktbezeichnung); HH2027_T1 S. 99,Burgstadt Gymnasium Querfurt
+produkt,21714,,,,Wettin,Wettin-Löbejün,Produktstandort,anlagen,3,HH2027_T1 S. 100; HH2027_T1 S. 107; HH2027_T1 S. 116; HH2027_T1 S. 418 (Produktbezeichnung); HH2027_T1 S. 99,Burg-Gymnasium Wettin
+produkt,21715,,,,Landsberg,Landsberg,Produktstandort,anlagen,3,HH2027_T1 S. 100; HH2027_T1 S. 107; HH2027_T1 S. 116; HH2027_T1 S. 422 (Produktbezeichnung),Gymnasium Landsberg - teilweise gebundene Ganztagsschule
+produkt,21912,,,,Bad Lauchstädt,Bad Lauchstädt,Produktstandort,anlagen,3,HH2027_T1 S. 100; HH2027_T1 S. 107; HH2027_T1 S. 428 (Produktbezeichnung),"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -"
+produkt,21913,,,,Zöschen,Leuna,Produktstandort,anlagen,3,HH2027_T1 S. 100; HH2027_T1 S. 107,"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule"
+produkt,21914,,,,Teutschenthal,Teutschenthal,Produktstandort,anlagen,3,HH2027_T1 S. 100; HH2027_T1 S. 108; HH2027_T1 S. 434 (Produktbezeichnung),"Gemeinschaftsschule ""Würdetal"" Teutschenthal"
+produkt,22111,,,,Merseburg,Merseburg,Produktstandort,anlagen,3,HH2027_T1 S. 100; HH2027_T1 S. 108,Schule am Südpark Förderschule (L)
+produkt,22116,,,,Großkayna,Braunsbedra,Produktstandort,anlagen,3,HH2027_T1 S. 100; HH2027_T1 S. 108; HH2027_T1 S. 440 (Produktbezeichnung),"Förderschule ""Heinrich Kielhorn"" Großkayna"
+produkt,22117,,,,Landsberg,Landsberg,Produktstandort,anlagen,3,HH2027_T1 S. 101; HH2027_T1 S. 108; HH2027_T1 S. 116; HH2027_T1 S. 443 (Produktbezeichnung),Regenbogenschule Landsberg
+produkt,23111,,,,Leuna,Leuna,Produktstandort,anlagen,3,HH2027_T1 S. 101; HH2027_T1 S. 116,Berufsbildende Schulen des Landkreises Saalekreis
+produkt,25211,,,,Merseburg,Merseburg,Produktstandort,anlagen,3,HH2027_T1 S. 114; HH2027_T1 S. 497 (Produktbezeichnung),Kulturhistorisches Museum Schloss Merseburg
+produkt,25212,,,,Querfurt,Querfurt,Produktstandort,anlagen,3,HH2027_T1 S. 108; HH2027_T1 S. 109; HH2027_T1 S. 114; HH2027_T1 S. 501 (Produktbezeichnung); HH2027_T1 S. 98,Burg Querfurt
+produkt,26311,,,,Merseburg,Merseburg,Produktstandort,anlagen,3,HH2027_T1 S. 114; HH2027_T1 S. 509 (Produktbezeichnung),"Kreismusikschule ""J. J. Quantz"" Merseburg"
+produkt,26312,,,,Querfurt,Querfurt,Produktstandort,anlagen,3,HH2027_T1 S. 114; HH2027_T1 S. 512 (Produktbezeichnung),"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt"
+produkt,36711,,,,Leuna,Leuna,Produktstandort,anlagen,3,HH2027_T1 S. 101; HH2027_T1 S. 109; HH2027_T1 S. 116; HH2027_T1 S. 469 (Produktbezeichnung),Schülerwohnheim Leuna
+produkt,36712,,,,Wettin,Wettin-Löbejün,Produktstandort,anlagen,3,HH2027_T1 S. 472 (Produktbezeichnung),Schülerwohnheim Burg Wettin
+produkt,42411,,,,Merseburger,Merseburg,Produktstandort,anlagen,3,HH2027_T1 S. 101; HH2027_T1 S. 109; HH2027_T1 S. 475 (Produktbezeichnung),Merseburger Rischmühlen-Halle
+produkt,42412,,,,Querfurt,Querfurt,Produktstandort,anlagen,3,HH2027_T1 S. 101; HH2027_T1 S. 478 (Produktbezeichnung),Mehrzweckhalle Querfurt
+produkt,42413,,,,Merseburg,Merseburg,Produktstandort,anlagen,3,HH2027_T1 S. 102; HH2027_T1 S. 481 (Produktbezeichnung),Turnhalle Dürerstraße Merseburg
+produkt,42414,,,,Wettin,Wettin-Löbejün,Produktstandort,anlagen,3,HH2027_T1 S. 102; HH2027_T1 S. 109; HH2027_T1 S. 484 (Produktbezeichnung),Sporthalle Wettin
+produkt,42415,,,,Landsberg,Landsberg,Produktstandort,anlagen,3,HH2027_T1 S. 102; HH2027_T1 S. 109; HH2027_T1 S. 487 (Produktbezeichnung),Sporthalle Landsberg
+produkt,42416,,,,Bad Dürrenberg,Bad Dürrenberg,Produktstandort,anlagen,3,HH2027_T1 S. 490 (Produktbezeichnung),Zweifeldsporthalle Bad Dürrenberg

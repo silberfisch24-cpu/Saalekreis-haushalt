@@ -1,4 +1,4 @@
-"""Plausibilitätsprüfungen für db/haushalt.sqlite (HH 2027, Planstand Beschlussvorlage).
+"""Plausibilitätsprüfungen für db/haushalt.sqlite (HH 2027, Planstand Vorlage).
 
 Aufruf (Repo-Root): python3 -I tests/test_plausibilitaet.py      → Exit-Code 1, wenn eine Summen-/Abgleichsprüfung scheitert
 Wird auch von scripts/build_db.py aufgerufen; Ergebnisse stehen dann in Tabelle `pruefung`.
@@ -24,7 +24,7 @@ def ergebnisplan_identitaeten(con):
     out = []
     g = collections.defaultdict(dict)
     for e, s, z, j, a, v, sei in con.execute("""SELECT ebene, schluessel, zeile_nr, jahr, art, betrag_eur, seite FROM wert
-            WHERE plan='Ergebnisplan' AND ebene IN ('gesamt','budget','produkt') AND planstand='Beschlussvorlage'"""):
+            WHERE plan='Ergebnisplan' AND ebene IN ('gesamt','budget','produkt') AND planstand='Vorlage'"""):
         g[(e, s, j, a)][z] = (v, sei)
     bad, n = [], 0
     for k, z in g.items():
@@ -48,7 +48,7 @@ def summen_hierarchie(con):
     q = """SELECT k.produkt_nr, k.zeile_nr, k.jahr, k.art, ROUND(SUM(k.betrag_eur),2), p.betrag_eur, p.seite
            FROM wert k JOIN wert p ON p.ebene='produkt' AND p.produkt_nr=k.produkt_nr AND p.zeile_nr=k.zeile_nr
                 AND p.jahr=k.jahr AND p.art=k.art AND p.plan='Ergebnisplan' AND p.planstand=k.planstand
-           WHERE k.ebene='konto' AND k.plan='Ergebnisplan' AND k.planstand='Beschlussvorlage'
+           WHERE k.ebene='konto' AND k.plan='Ergebnisplan' AND k.planstand='Vorlage'
            GROUP BY k.produkt_nr, k.zeile_nr, k.jahr, k.art"""
     res = con.execute(q).fetchall()
     bad = [r for r in res if abs(r[4] - r[5]) > TOL]
@@ -56,7 +56,7 @@ def summen_hierarchie(con):
                   f"{len(res)} Produktzeilen mit Konten geprüft, {len(bad)} Abweichungen" + (f"; z. B. {bad[:3]}" if bad else "")))
     # Produktzeilen ohne Konten trotz Betrag
     q = """SELECT p.produkt_nr, p.zeile_nr, p.jahr, p.betrag_eur, p.seite FROM wert p
-           WHERE p.ebene='produkt' AND p.plan='Ergebnisplan' AND p.planstand='Beschlussvorlage' AND p.betrag_eur<>0
+           WHERE p.ebene='produkt' AND p.plan='Ergebnisplan' AND p.planstand='Vorlage' AND p.betrag_eur<>0
              AND p.zeile_nr NOT IN (9,17,18,21,22,25)
              AND NOT EXISTS (SELECT 1 FROM wert k WHERE k.ebene='konto' AND k.produkt_nr=p.produkt_nr AND k.zeile_nr=p.zeile_nr
                              AND k.jahr=p.jahr AND k.art=p.art AND k.planstand=p.planstand)"""
@@ -70,11 +70,11 @@ def summen_hierarchie(con):
                 continue
             q = f"""SELECT {'u.budget_kz' if ober == 'budget' else "'gesamt'"}, u.zeile_nr, u.bereich, u.jahr, u.art,
                           ROUND(SUM(u.betrag_eur),2) FROM wert u
-                    WHERE u.ebene='{unter}' AND u.plan='{plan}' AND u.planstand='Beschlussvorlage'
+                    WHERE u.ebene='{unter}' AND u.plan='{plan}' AND u.planstand='Vorlage'
                     GROUP BY 1,2,3,4,5"""
             sums = {r[:5]: r[5] for r in con.execute(q)}
             q2 = f"""SELECT {'budget_kz' if ober == 'budget' else "'gesamt'"}, zeile_nr, bereich, jahr, art, betrag_eur, seite FROM wert
-                     WHERE ebene='{ober}' AND plan='{plan}' AND planstand='Beschlussvorlage'"""
+                     WHERE ebene='{ober}' AND plan='{plan}' AND planstand='Vorlage'"""
             obs = {r[:5]: (r[5], r[6]) for r in con.execute(q2)}
             if plan == "Finanzplan" and ober == "gesamt":
                 # Teilfinanzpläne (Zeilen 1–16 je Abschnitt) → Gesamtfinanzplan (durchnummeriert 1–30)
@@ -103,7 +103,7 @@ def finanzplan_identitaeten(con):
     bad, rund, n = [], [], 0
     g = collections.defaultdict(dict)
     for e, s, b, z, j, a, v in con.execute("""SELECT ebene, schluessel, bereich, zeile_nr, jahr, art, betrag_eur FROM wert
-            WHERE plan='Finanzplan' AND ebene IN ('budget','gesamt') AND planstand='Beschlussvorlage'"""):
+            WHERE plan='Finanzplan' AND ebene IN ('budget','gesamt') AND planstand='Vorlage'"""):
         g[(e, s, b if e == "budget" else "", j, a)][z] = v
     for k, z in g.items():
         v = lambda i: z.get(i, 0)
@@ -190,32 +190,32 @@ def abgleich_anl2(con):
     # Einzelpositionen ohne Maßnahme: „Plan neu“ = Kontowert 2027 in Teil I
     q = """SELECT a.produkt_nr, a.sachkonto, a.betrag_neu, SUM(w.betrag_eur), MIN(w.seite), COUNT(w.wert_id)
            FROM planaenderung a LEFT JOIN wert w ON w.ebene='konto' AND w.anlage_zeile_id IS NULL AND w.produkt_nr=a.produkt_nr AND w.sachkonto=a.sachkonto
-                AND w.jahr=2027 AND w.art='Ansatz' AND w.plan='Ergebnisplan' AND w.planstand='Beschlussvorlage'
+                AND w.jahr=2027 AND w.art='Ansatz' AND w.plan='Ergebnisplan' AND w.planstand='Vorlage'
            WHERE a.zeilentyp='Detail' AND a.abschnitt LIKE 'Ergebnisplan%' AND a.massnahme_nr IS NULL
                  AND a.sachkonto GLOB '[0-9][0-9][0-9][0-9][0-9][0-9]'
            GROUP BY a.rowid"""
     res = con.execute(q).fetchall()
     gleich = [r for r in res if r[3] is not None and abs(r[2] - r[3]) <= TOL]
     abw = [r for r in res if r not in gleich]
-    # Entwurf je Sachkonto (abgeleitet): eindeutig je Konto und Entwurf + Σ Differenzen = Ansatz der Vorlage
-    q = """SELECT e.schluessel, e.betrag_eur, v.betrag_eur,
-                  (SELECT SUM(a.differenz) FROM planaenderung a WHERE a.zeilentyp='Detail' AND a.abschnitt LIKE 'Ergebnisplan%'
-                          AND a.produkt_nr=e.produkt_nr AND a.sachkonto=e.sachkonto), COUNT(*) OVER (PARTITION BY e.schluessel)
-           FROM wert e JOIN wert v ON v.planstand='Beschlussvorlage' AND v.ebene='konto' AND v.anlage_zeile_id IS NULL
-                AND v.plan='Ergebnisplan' AND v.produkt_nr=e.produkt_nr AND v.sachkonto=e.sachkonto AND v.jahr=2027 AND v.art='Ansatz'
-           WHERE e.planstand='Entwurf'"""
-    res = con.execute(q).fetchall()
-    bad = [r for r in res if r[4] != 1 or abs(r[1] + r[3] - r[2]) > TOL]
-    out.append(_r("Abgleich", "Entwurf je Sachkonto: eindeutig und Entwurf + Σ Änderungen Anl. 2 = Ansatz Vorlage", bool(res) and not bad,
-                  f"{len(res)} Konten, Abweichungen: {bad[:5]}"))
+    # E-013: kein eigener Planstand „Entwurf“; Anl. 2 als Differenzposten, Gegenüberstellung in v_aenderung_vorlage
+    n_ent = con.execute("SELECT COUNT(*) FROM wert WHERE planstand<>'Vorlage'").fetchone()[0]
+    out.append(_r("Vollständigkeit", "E-013: alle Werte im Planstand „Vorlage“, kein Planstand „Entwurf“ in wert", n_ent == 0,
+                  f"{n_ent} Werte mit anderem Planstand"))
+    n_pa = con.execute("SELECT COUNT(*) FROM planaenderung WHERE zeilentyp='Detail'").fetchone()[0]
+    sicht = con.execute("""SELECT COUNT(*), COUNT(DISTINCT aenderung_id), SUM(ansatz_vorlage IS NOT NULL),
+                           SUM(abschnitt LIKE 'Ergebnisplan%' AND produkt_nr GLOB '[0-9][0-9][0-9][0-9][0-9]'
+                               AND sachkonto GLOB '[0-9][0-9][0-9][0-9][0-9][0-9]') FROM v_aenderung_vorlage""").fetchone()
+    out.append(_r("Abgleich", "v_aenderung_vorlage: je Differenzposten genau eine Zeile, Vorlagewert höchstens einmal zugeordnet",
+                  sicht[0] == sicht[1] == n_pa,
+                  f"{n_pa} Differenzposten; Sicht {sicht[0]} Zeilen; Ergebnisplan-Konten {sicht[3]}, davon mit Vorlagewert {sicht[2]}"))
     fehlt = con.execute("""SELECT a.produkt_nr, a.sachkonto, a.differenz, a.seite FROM planaenderung a WHERE a.zeilentyp='Detail'
             AND a.abschnitt LIKE 'Ergebnisplan%' AND a.sachkonto GLOB '[0-9][0-9][0-9][0-9][0-9][0-9]'
             AND a.produkt_nr GLOB '[0-9][0-9][0-9][0-9][0-9]' AND NOT EXISTS (
-            SELECT 1 FROM wert v WHERE v.planstand='Beschlussvorlage' AND v.ebene='konto' AND v.anlage_zeile_id IS NULL
+            SELECT 1 FROM wert v WHERE v.planstand='Vorlage' AND v.ebene='konto' AND v.anlage_zeile_id IS NULL
             AND v.plan='Ergebnisplan' AND v.produkt_nr=a.produkt_nr AND v.sachkonto=a.sachkonto AND v.jahr=2027)""").fetchall()
     if fehlt:
         out.append(_r("Befund Quelle", "Anl. 2 BV: geänderte Konten ohne Zeile im Teilergebnisplan der Vorlage", False,
-                      f"{[(p, k, d) for p, k, d, s in fehlt]} – kein Entwurfswert abgeleitet; Teil I druckt kein Konto "
+                      f"{[(p, k, d) for p, k, d, s in fehlt]} – in v_aenderung_vorlage ohne Vorlagewert; Teil I druckt kein Konto "
                       f"41441.531809 und kein Konto 41411.414003; unter 41411.531809 stehen 25.000 € (S. 692) – Zuordnung "
                       f"der Maßnahme 13.0172 manuell klären", dokument_id="HH2027_ANL2", seite=fehlt[0][3]))
     out.append(_r("Abgleich", "Anl. 2 „Plan neu“ (Positionen ohne Maßnahme) = Sachkonto 2027 in Teil I", True,
@@ -564,10 +564,56 @@ def aemter(con):
     return out
 
 
+def geografie_aufgabenart(con):
+    """E-010 Gemeinde/Ort und T5-Aufgabenart: Verzeichnis, Zuordnung, keine Doppelzählung in den Sichten."""
+    out = []
+    n_gem = con.execute("SELECT COUNT(*) FROM gemeinde").fetchone()[0]
+    out.append(_r("Vollständigkeit", "Gemeindeverzeichnis = 20 Gemeinden der Anl. 3 Anh. 2", n_gem == 20, f"{n_gem} Gemeinden",
+                  dokument_id="HH2027_ANL3_ANH2"))
+    fremd = con.execute("""SELECT DISTINCT gemeinde FROM ortsteil WHERE gemeinde NOT IN (SELECT gemeinde FROM gemeinde)
+                           UNION SELECT DISTINCT gemeinde FROM ort_zuordnung WHERE gemeinde IS NOT NULL
+                           AND gemeinde NOT IN (SELECT gemeinde FROM gemeinde)""").fetchall()
+    out.append(_r("Zuordnung", "Ortsteile und Ortszuordnungen verweisen nur auf Gemeinden des Verzeichnisses", not fremd,
+                  f"unbekannte Gemeinden: {fremd}"))
+    ohne_q = con.execute("SELECT COUNT(*) FROM ortsteil WHERE quelle IS NULL OR quelle=''").fetchone()[0]
+    out.append(_r("Vollständigkeit", "Ortsteilverzeichnis: jeder Eintrag mit Quelle", ohne_q == 0, f"{ohne_q} ohne Quelle"))
+    w = con.execute("SELECT COUNT(*), ROUND(SUM(betrag_eur), 2) FROM wert").fetchone()
+    v = con.execute("SELECT COUNT(*), ROUND(SUM(betrag_eur), 2), COUNT(DISTINCT wert_id) FROM v_wert_gemeinde").fetchone()
+    out.append(_r("Summenprüfung", "v_wert_gemeinde: jeder Wert genau einmal (keine Doppelzählung über Gemeinden)",
+                  w[0] == v[0] == v[2] and w[1] == v[1], f"wert {w[0]} / {w[1]} €; Sicht {v[0]} Zeilen, {v[2]} Werte, {v[1]} €"))
+    ga = con.execute("SELECT ROUND(SUM(betrag_eur), 2), SUM(zeilen) FROM v_gemeinde_anlagen WHERE jahr=2027").fetchone()
+    gd = con.execute("""SELECT ROUND(SUM(w.betrag_eur), 2), COUNT(DISTINCT a.zeile_id) FROM wert w JOIN anlage_zeile a
+                        ON a.zeile_id=w.anlage_zeile_id AND a.zeilentyp='Detail' WHERE w.jahr=2027 AND EXISTS (SELECT 1 FROM
+                        ort_zuordnung o WHERE o.objekt_typ='anlage_zeile' AND o.objekt_id=CAST(a.zeile_id AS TEXT))""").fetchone()
+    out.append(_r("Summenprüfung", "v_gemeinde_anlagen 2027: Σ = Einzelzeilen der Anlagen mit Ortsangabe (keine Doppelzählung)",
+                  ga == gd, f"Sicht {ga[0]} € / {ga[1]} Zeilen; Einzelzeilen {gd[0]} € / {gd[1]} Zeilen"))
+    mehr = con.execute("""SELECT COUNT(*) FROM (SELECT objekt_typ, objekt_id FROM v_ort_objekt GROUP BY 1, 2 HAVING COUNT(*) > 1)""").fetchone()[0]
+    out.append(_r("Zuordnung", "v_ort_objekt: eine Zeile je Objekt", mehr == 0, f"{mehr} Objekte mehrfach"))
+    offen = con.execute("SELECT group_concat(ort || ' (' || hinweis || ')', '; ') FROM ort_zuordnung WHERE art='Ort offen'").fetchone()[0]
+    out.append(_r("Zuordnung (Info)", "Ortsangaben ohne eindeutige Gemeinde („Ort offen“)", True, offen or "keine"))
+    rest = [r for r in con.execute("""SELECT zeile_id, seite, bezeichnung FROM anlage_zeile WHERE anlage='Anl3_Investitionen'""")
+            if re.search(r"\d{5}[.-]Q\d{6}[A-Z]?(?:[.-]\d{2}\.\d{4,5})?\s+\S", r[2] or "")]
+    out.append(_r("Zuordnung", "Anl. 3 Hochbau: keine Objektüberschrift der Folgemaßnahme hinter der eigenen Kennung", not rest,
+                  f"{len(rest)} Zeilen: {rest[:5]}"))
+    n_aa = con.execute("SELECT COUNT(*) FROM aufgabenart").fetchone()[0]
+    if n_aa:
+        bad = con.execute("""SELECT COUNT(*) FROM aufgabenart WHERE ebene='produkt' AND schluessel NOT IN
+                             (SELECT produkt_nr FROM produkt)""").fetchone()[0]
+        out.append(_r("Zuordnung", "aufgabenart (T5): Produktschlüssel existieren im Produktverzeichnis", bad == 0,
+                      f"{n_aa} Einträge, {bad} ohne Produkt"))
+        oz = con.execute("""SELECT COUNT(*) FROM aufgabenart WHERE ebene='massnahme' AND (anlage_zeile_id IS NULL OR
+                            anlage_zeile_id NOT IN (SELECT zeile_id FROM anlage_zeile WHERE anlage='Anl1_Zuschuesse')
+                            OR NOT EXISTS (SELECT 1 FROM wert w WHERE w.anlage_zeile_id=aufgabenart.anlage_zeile_id))""").fetchone()[0]
+        out.append(_r("Zuordnung", "aufgabenart (T5): Einzelzuschüsse verweisen auf eine Anl.-1-Zeile mit Beträgen", oz == 0,
+                      f"{oz} ohne gültige Anlagenzeile"))
+    return out
+
+
 def alle_pruefungen(con):
     res = []
     for fn in (ergebnisplan_identitaeten, summen_hierarchie, finanzplan_identitaeten, abgleich_vorlage, abgleich_anl2,
-               stellenplan, vollstaendigkeit, anlagen, anlagen_summen, massnahmen_zuordnung, aemter, befunde_quelle):
+               stellenplan, vollstaendigkeit, anlagen, anlagen_summen, massnahmen_zuordnung, aemter, geografie_aufgabenart,
+               befunde_quelle):
         res.extend(fn(con))
     return res
 

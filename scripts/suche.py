@@ -28,7 +28,7 @@ def tabelle(kopf, zeilen):
 
 
 def zeitreihe(con, where, args, gruppe="position"):
-    q = f"""SELECT {gruppe}, jahr, SUM(betrag_eur), MIN(seite) FROM wert WHERE {where} AND planstand='Beschlussvorlage'
+    q = f"""SELECT {gruppe}, jahr, SUM(betrag_eur), MIN(seite) FROM wert WHERE {where} AND planstand='Vorlage'
             AND anlage_zeile_id IS NULL GROUP BY {gruppe}, jahr ORDER BY MIN(zeile_nr), {gruppe}, jahr"""
     d, seiten = {}, {}
     for g, j, v, s in con.execute(q, args):

@@ -8,7 +8,7 @@ Inhalt:
     REGISTRIERT (geladen = 0). Eine Datenaufnahme der Vorjahre erfolgt erst nach Freigabe durch Christian.
   - Seitentexte aller 2027er PDFs (+ OCR-Hilfsfassung für Scan-Seiten, falls vorhanden)
   - Werte (Ergebnis-/Finanzpläne, VE, Anlagen), Stellenplan, Kennzahlen, Produktinfos, Gemeindedaten,
-    Änderungsliste Entwurf → Beschlussvorlage (Anl. 2) inkl. abgeleiteter Entwurfswerte
+    Änderungsliste Anl. 2 als Differenzposten zur Vorlage (E-013)
   - Ergebnis der Plausibilitätsprüfungen (tests/test_plausibilitaet.py) in Tabelle pruefung
 
 Der Prototyp 0.1 (Vorbericht-Teiltexte aus Drive) ist in scripts/build_db_v01_prototyp.py archiviert.
@@ -18,11 +18,13 @@ import csv, json, pathlib, re, sqlite3, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "tests"))
+from orte import load_orte  # noqa: E402
 from hhlib import page_texts, sha256  # noqa: E402
 
 DB = ROOT / "db" / "haushalt.sqlite"
 D = ROOT / "data" / "hh2027"
-PLANJAHR, PLANSTAND = 2027, "Beschlussvorlage"
+STAND = {"Beschlussvorlage": "Vorlage"}  # E-013
+PLANJAHR, PLANSTAND = 2027, "Vorlage"  # E-013: Planstand der BV 062/2026 heißt „Vorlage“
 
 
 def rows(name):
@@ -46,7 +48,7 @@ def load_dokumente(con):
         ebene = "scan" if leer == len(texts) else ("teilweise" if leer > 0 else "pdf")
         con.execute("""INSERT INTO dokument (dokument_id,haushaltsjahr,stand,dokumentart,titel,vorlage_nr,sitzung,quelle_url,
                        datei,sha256,seiten,textebene,vollstaendig,geladen,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,1,1,?)""",
-                    (r["dokument_id"], int(r["haushaltsjahr"]), r["stand"], r["dokumentart"], r["titel"], r["vorlage_nr"],
+                    (r["dokument_id"], int(r["haushaltsjahr"]), STAND.get(r["stand"], r["stand"]), r["dokumentart"], r["titel"], r["vorlage_nr"],
                      r["sitzung"], r["quelle_url"], r["datei"], sha256(p), len(texts), ebene,
                      f"{leer} Seite(n) ohne Textebene" if leer else None))
         for i, t in enumerate(texts, 1):
@@ -69,8 +71,8 @@ def load_dokumente(con):
                 continue
             st = r.get("stand", "")
             stand = next((s for s in ("Nachtrag1", "Nachtrag2", "Entwurf", "Beschluss") if s in st), "Sonstiges")
-            if "Beschlussvorlage" in st:
-                stand = "Beschlussvorlage"
+            if "Beschlussvorlage" in st or "Vorlage" in st:
+                stand = "Vorlage"
             did = "REG_" + re.sub(r"\W+", "_", pathlib.Path(r["datei"]).stem)
             seiten = re.match(r"\d+", r.get("seiten", "") or "")
             con.execute("""INSERT OR IGNORE INTO dokument (dokument_id,haushaltsjahr,stand,dokumentart,titel,vorlage_nr,datei,
@@ -149,37 +151,13 @@ def load_werte(con):
                     (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, ebene, schl, n(a["produkt_nr"]), n(a["sachkonto"]),
                      n(a["massnahme_nr"]), r["plan"], a["bezeichnung"][:200], int(r["jahr"]), r["art"], float(r["betrag_eur"]),
                      int(r["zeile_id"]), f"{r['anlage']}, Druckbild {r['roh']}"))
-    # Anlage 2: Änderungsliste + abgeleitete Entwurfswerte (nur geänderte Konten des Ergebnisplans)
-    aend = {}
+    # Anlage 2: Änderungsliste als Differenzposten zur Vorlage (E-013: kein eigener Planstand „Entwurf“ in wert;
+    # Gegenüberstellung je Position in der Sicht v_aenderung_vorlage)
     for r in rows("aenderungen_entwurf.csv"):
         con.execute("""INSERT INTO planaenderung VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                     (r["dokument_id"], int(r["seite"]), PLANJAHR, "Entwurf", PLANSTAND, r["abschnitt"], r["teil"],
                      n(r["budget_kz"]), n(r["produkt_nr"]), n(r["sachkonto"]), n(r["massnahme_nr"]), n(r["erlaeuterung"]),
                      float(r["planentwurf"]), float(r["plan_neu"]), float(r["differenz"]), r["zeilentyp"]))
-        if r["zeilentyp"] == "Detail" and r["abschnitt"].startswith("Ergebnisplan") and \
-                re.fullmatch(r"\d{5}", r["produkt_nr"] or "") and re.fullmatch(r"\d{6}", r["sachkonto"] or ""):
-            aend.setdefault((r["produkt_nr"], r["sachkonto"]), []).append(r)
-    # Entwurf je Sachkonto = Ansatz 2027 der Vorlage − Σ Änderungen lt. Anl. 2. Anl. 2 nennt Maßnahmebeträge, nicht
-    # Kontosummen; deshalb wird der Kontowert abgeleitet. Investitions-/Finanzierungs-/VE-Änderungen bleiben nur in
-    # planaenderung (der Teilfinanzplan hat keine Sachkontenebene, eine Kontosumme ist dort nicht ableitbar).
-    for (pr, sk), rs in sorted(aend.items()):
-        v = con.execute("""SELECT betrag_eur, seite, budget_kz, position FROM wert WHERE planstand=? AND plan='Ergebnisplan'
-                           AND ebene='konto' AND anlage_zeile_id IS NULL AND produkt_nr=? AND sachkonto=? AND jahr=?
-                           AND art='Ansatz'""",
-                        (PLANSTAND, pr, sk, PLANJAHR)).fetchall()
-        if len(v) != 1:
-            print(f"Entwurf {pr}.{sk}: Konto im Teilergebnisplan der Vorlage nicht gefunden ({len(v)}) – nicht abgeleitet")
-            continue
-        vorlage, s_v, bkz, pos = v[0]
-        diff = sum(float(r["differenz"]) for r in rs)
-        mn = ", ".join(sorted({r["massnahme_nr"] for r in rs if r["massnahme_nr"]}))
-        con.execute("""INSERT INTO wert (dokument_id,seite,planjahr,planstand,ebene,schluessel,budget_kz,produkt_nr,sachkonto,
-                       massnahme_nr,plan,bereich,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
-                    (rs[0]["dokument_id"], int(rs[0]["seite"]), PLANJAHR, "Entwurf", "konto", f"{pr}.{sk}", bkz, pr, sk, None,
-                     "Ergebnisplan", None, pos, PLANJAHR, "Ansatz", round(vorlage - diff, 2),
-                     f"abgeleitet: Ansatz Vorlage {vorlage:.2f} (HH2027_T1 S. {s_v}) − Σ Änderungen Anl. 2 {diff:.2f} "
-                     f"({len(rs)} Position(en), S. {', '.join(sorted({r['seite'] for r in rs}))}"
-                     + (f"; Maßnahmen {mn}" if mn else "") + ")"))
 
 
 def load_stellen(con):
@@ -239,6 +217,24 @@ def load_suchindex(con):
     con.execute("INSERT INTO objektsuche(objektsuche) VALUES ('rebuild')")
 
 
+def load_aufgabenart(con):
+    """Einstufung Pflicht/freiwillig (T5, E-003/E-010) aus data/aufgabenart.csv – Einstufung, kein Fakt der Quelle."""
+    f = ROOT / "data" / "aufgabenart.csv"
+    if not f.exists():
+        return
+    with open(f, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            q = r.get("querschnitt")
+            con.execute("""INSERT INTO aufgabenart (ebene,schluessel,gueltig_ab,kategorie,rechtsgrundlage,begruendung,quelle,
+                           spielraum,querschnitt,sicherheit,block,kennzeichnung,in_summe_gestaltbar,anlage_zeile_id)
+                           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                        (r["ebene"], r["schluessel"], int(r.get("gueltig_ab") or 2000), r["kategorie"], n(r.get("rechtsgrundlage")),
+                         n(r.get("begruendung")), n(r.get("quelle")), n(r.get("spielraum")),
+                         int(q) if q not in (None, "") else None, n(r.get("sicherheit")), n(r.get("block")),
+                         n(r.get("kennzeichnung")), n(r.get("in_summe_gestaltbar")),
+                         int(r["anlage_zeile_id"]) if r.get("anlage_zeile_id") else None))
+
+
 def main():
     if DB.exists():
         DB.unlink()
@@ -250,6 +246,8 @@ def main():
     load_stellen(con)
     load_kennzahlen(con)
     load_suchindex(con)
+    load_orte(con)
+    load_aufgabenart(con)
     con.execute("INSERT INTO seitensuche(seitensuche) VALUES ('rebuild')")
     con.execute("INSERT INTO textsuche(textsuche) VALUES ('rebuild')")
     con.commit()
@@ -262,7 +260,8 @@ def main():
     con.commit()
     con.execute("VACUUM")
     for t in ("dokument", "seite", "produkt", "konto", "wert", "anlage_zeile", "stelle", "kennzahl", "gemeinde_wert",
-              "planaenderung", "textabschnitt", "budget", "budget_produkt", "suchobjekt", "pruefung"):
+              "planaenderung", "textabschnitt", "budget", "budget_produkt", "suchobjekt", "gemeinde", "ortsteil",
+              "ort_zuordnung", "aufgabenart", "pruefung"):
         print(f"{t:15s}", con.execute(f"SELECT count(*) FROM {t}").fetchone()[0])
     ok = sum(1 for e in ergebnisse if e["ergebnis"] == "ok")
     print(f"Prüfungen: {ok} ok, {len(ergebnisse) - ok} Abweichungen/Befunde")

@@ -123,17 +123,64 @@ def kennzahl_tables(lns, pno):
             rows.append((t2, lab, unit, vals))
             last = t2
             j += 1
-        # Labelzeilen ohne Werte der nächstgelegenen Wertezeile zuordnen
+        # Werte einer Kennzahl auf zwei Druckzeilen (S. 735 „Veranlagte Haushalte (Objekte) Landkreis“: 2027–2030 oben
+        # ohne Einheit, 2025–2026 darunter mit Einheit) zu einer Wertezeile zusammenführen
         vrows = [r for r in rows if r[3]]
-        for r in rows:
-            if r[3] or not r[1]:
+        for a, b in zip(vrows, vrows[1:]):
+            if a[3] and not a[2] and b[2] and 0 < b[0] - a[0] < 12 and \
+                    max(w[2] for w in b[3]) < min(w[1] for w in a[3]):
+                b[1].extend(a[1]); b[3].extend(a[3]); b[3].sort(key=lambda w: w[1])
+                a[3].clear(); a[1].clear()
+        vrows = [r for r in rows if r[3]]
+        # Labelzeilen ohne Werte der nächstgelegenen Wertezeile zuordnen; mehrzeilige Bezeichnungen als Kette
+        # (Abstand < 12 pt zur Nachbarzeile derselben Bezeichnung, S. 700 „- online (getrennte Erfassung … 2027)“)
+        lrows = sorted([r for r in rows if not r[3] and r[1]], key=lambda r: r[0])
+        ziel = {}
+        for _ in range(3):
+            for r in lrows:
+                if id(r) in ziel:
+                    continue
+                near = min(vrows, key=lambda v: abs(v[0] - r[0])) if vrows else None
+                if near and abs(near[0] - r[0]) < 12:
+                    ziel[id(r)] = (near, abs(near[0] - r[0]))
+                    continue
+                oben = [q for q in lrows if id(q) in ziel and 0 < r[0] - q[0] < 12]
+                unten = [q for q in lrows if id(q) in ziel and 0 < q[0] - r[0] < 12]
+                # zwischen zwei Bezeichnungen: zur oberen nur, wenn diese erkennbar weiterläuft (Trennstrich, Komma,
+                # offene Klammer), sonst beginnt hier die untere (S. 748 „Biotopkartierungen/ Benachrichtigungen …“)
+                if oben:
+                    q = max(oben, key=lambda q: q[0]); txt = " ".join(w[0] for w in q[1])
+                    weiter = re.search(r"[-,/(]$", txt) or txt.count("(") > txt.count(")")
+                if oben and (weiter or not unten):
+                    ziel[id(r)] = (ziel[id(q)][0], 99)
+                elif unten:
+                    ziel[id(r)] = (ziel[id(min(unten, key=lambda q: q[0]))][0], 99)
+        # Wertezeile ohne eigene Bezeichnung, Bezeichnung mittig darum gesetzt (S. 745, 748): unter der Wertezeile höchstens
+        # so viele Zeilen wie darüber; weitere gehören zur nächsten Wertezeile (Anfang ihrer Bezeichnung)
+        for k, v in enumerate(vrows[:-1]):
+            if v[1]:
                 continue
-            near = min(vrows, key=lambda v: abs(v[0] - r[0])) if vrows else None
-            if near and abs(near[0] - r[0]) < 12:
-                near[1].extend(r[1])
+            ab = [r for r in lrows if id(r) in ziel and ziel[id(r)][0] is v and r[0] < v[0]]
+            un = sorted([r for r in lrows if id(r) in ziel and ziel[id(r)][0] is v and r[0] > v[0]], key=lambda r: r[0])
+            if ab and len(un) > len(ab):
+                for r in un[len(ab):]:
+                    if r[0] < vrows[k + 1][0]:
+                        ziel[id(r)] = (vrows[k + 1], 98)
+        for r in lrows:
+            if id(r) in ziel:
+                ziel[id(r)][0][1].extend(r[1])
+        namen = []
         for t2, lab, unit, vals in vrows:
             lab = sorted(lab, key=lambda w: (round(w[3] / 3), w[1]))
-            name = re.sub(r"\s+", " ", " ".join(w[0] for w in sorted(lab, key=lambda w: (w[3], w[1])))).strip()
+            namen.append(re.sub(r"\s+", " ", " ".join(w[0] for w in sorted(lab, key=lambda w: (w[3], w[1])))).strip())
+        # offene Klammer: Fortsetzung bis „)“ gehört zur vorigen Bezeichnung (S. 700 „… (bis 2026 incl. Online- Belehrungen)“)
+        for k in range(len(namen) - 1):
+            a, b = namen[k], namen[k + 1]
+            m = re.match(r"^([^()]*\))\s*(.*)$", b)
+            if a.count("(") > a.count(")") and m:
+                namen[k], namen[k + 1] = f"{a} {m.group(1)}".strip(), m.group(2)
+        start = len(out)
+        for (t2, lab, unit, vals), name in zip(vrows, namen):
             einheit = line_text(unit).strip()
             if not name or name in ("Kennzahlen", "Grundzahlen"):
                 continue  # Kopf-Reste (z. B. Druckfehler „205“ statt 2025)
@@ -149,6 +196,10 @@ def kennzahl_tables(lns, pno):
                 out.append(dict(seite=pno, tabelle=tab, spalte=heads.index(h) + 1, kennzahl=name, einheit=einheit or None,
                                 jahr=h[1], art=h[2], wert=to_num(s) if is_num(s) else float(s.replace(",", ".")),
                                 roh=w[0]))
+        # Spalten fortlaufend über die belegten Spaltenköpfe zählen (S. 700/742: Phantomkopf links verschob 1–6 auf 2–7)
+        belegt = sorted({o["spalte"] for o in out[start:]})
+        for o in out[start:]:
+            o["spalte"] = belegt.index(o["spalte"]) + 1
         i = j
     return out
 

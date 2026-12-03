@@ -1,0 +1,125 @@
+"""Export der Datenbank für die Suchoberfläche (statische Seite ohne Kommandozeile).
+
+Schreibt zwei JSON-Dateien in <outdir>:
+  daten.json   Struktur und Zahlen: Teilhaushalte, Ämter, Produkte (inkl. Produktinfos), Planzeilen mit
+               Zeitreihe 2025–2030 und VE, Anlagenzeilen, Stellen, Kennzahlen, Änderungen zum Entwurf, Prüfungen
+  seiten.json  Seitentexte (Textebene der PDFs, ohne OCR-Hilfsfassung) für die Volltextsuche
+
+Jede Zahl behält ihren Beleg (dokument_id, seite).
+Aufruf (Repo-Root, nach build_db.py): python3 -I scripts/export_suche.py <outdir>
+"""
+import json, pathlib, sqlite3, sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DB = ROOT / "db" / "haushalt.sqlite"
+JAHRE = [2025, 2026, 2027, 2028, 2029, 2030]
+
+
+def main(outdir):
+    out = pathlib.Path(outdir)
+    out.mkdir(parents=True, exist_ok=True)
+    con = sqlite3.connect(DB)
+    q = lambda sql, *a: con.execute(sql, a).fetchall()
+
+    dokumente = {d: dict(titel=t, url=u, seiten=s, stand=st) for d, t, u, s, st in
+                 q("SELECT dokument_id, titel, quelle_url, seiten, stand FROM dokument WHERE geladen=1")}
+    budgets = [dict(kz=k, bez=b, art=a, roh=r, seite=s) for k, b, a, r, s in
+               q("SELECT budget_kz, bezeichnung, art, zuordnung_roh, seite FROM budget ORDER BY art, budget_kz")]
+    amt_prod = {}
+    for k, p in q("""SELECT bp.budget_kz, bp.produkt_nr FROM budget_produkt bp ORDER BY bp.produkt_nr"""):
+        amt_prod.setdefault(k, []).append(p)
+    for b in budgets:
+        if b["art"] != "Fachbudget":
+            b["produkte"] = amt_prod.get(b["kz"], [])
+
+    info = {}
+    for nr, titel, text, s1, s2 in q("""SELECT b.schluessel, t.titel, t.text, t.seite_von, t.seite_bis FROM textabschnitt t
+                                        JOIN textabschnitt_bezug b ON b.abschnitt_id=t.abschnitt_id WHERE b.ebene='produkt'
+                                        ORDER BY t.abschnitt_id"""):
+        info.setdefault(nr, []).append([titel, text, s1])
+    produkte = [dict(nr=p, bez=b, th=t, ver=v, vbe=e, rbg=r, s1=s1, s2=s2, info=info.get(p, []))
+                for p, b, t, v, e, r, s1, s2 in
+                q("""SELECT produkt_nr, bezeichnung, budget_kz, verantwortung, personaleinsatz_vbe, rechtsbindungsgrad,
+                            seite_von, seite_bis FROM produkt ORDER BY produkt_nr""")]
+
+    # Planzeilen: eine Druckzeile = ein Datensatz mit Werten je Jahr
+    zeilen, idx = [], {}
+    for plan, ebene, th, pr, kto, ber, znr, pos, dok, s, j, art, v in q("""
+            SELECT plan, ebene, budget_kz, produkt_nr, sachkonto, bereich, zeile_nr, position, dokument_id, seite,
+                   jahr, art, betrag_eur FROM wert
+            WHERE anlage_zeile_id IS NULL AND planstand='Vorlage'
+            ORDER BY dokument_id, seite, wert_id"""):
+        key = (plan if plan != "VE" else "Finanzplan", ebene, th, pr, kto, ber, znr, dok, s)
+        if key not in idx:
+            idx[key] = len(zeilen)
+            zeilen.append(dict(plan=key[0], ebene=ebene, th=th, pr=pr, kto=kto, ber=ber, z=znr, pos=pos, dok=dok, s=s, w={}))
+        z = zeilen[idx[key]]
+        if plan == "VE":
+            z.setdefault("ve", {})[str(j) if art == "Fälligkeit" else "VE"] = v
+        else:
+            z["w"][str(j)] = v
+
+    anlagen = []
+    werte = {}
+    for zid, j, art, v in q("SELECT anlage_zeile_id, jahr, art, betrag_eur FROM wert WHERE anlage_zeile_id IS NOT NULL"):
+        werte.setdefault(zid, {})[str(j)] = v
+    # E-010: Gemeinde je Anlagenzeile (beste Fundstelle) und Standort je Produkt
+    ort = {i: dict(g=g, o=o) for i, g, o in q("SELECT objekt_id, gemeinde, orte FROM v_ort_objekt WHERE objekt_typ='anlage_zeile'")}
+    standort = {i: g for i, g in q("SELECT objekt_id, gemeinde FROM v_ort_objekt WHERE objekt_typ='produkt'")}
+    for zid, anl, kon, bez, bem, pr, kto, m, typ, dok, s in q("""
+            SELECT zeile_id, anlage, kontext, bezeichnung, bemerkung, produkt_nr, sachkonto, massnahme_nr, zeilentyp,
+                   dokument_id, seite FROM anlage_zeile ORDER BY zeile_id"""):
+        anlagen.append(dict(id=zid, anl=anl, kon=kon, bez=bez, bem=bem, pr=pr, kto=kto, m=m, typ=typ, dok=dok, s=s,
+                            w=werte.get(zid, {}), ort=ort.get(str(zid))))
+
+    stellen = []
+    st = {}
+    for sid, dok, s, ber, art_st, org, orgb, grp, fkt, eg, j, art, n, typ, hw in q("""
+            SELECT stelle_id, dokument_id, seite, bereich, stellenart, organisation, organisation_bez, gruppe, funktion,
+                   besoldung_eg, jahr, art, anzahl, zeilentyp, hinweis FROM stelle ORDER BY stelle_id"""):
+        # die drei Spalten einer Druckzeile wieder zusammenführen
+        # (aufeinanderfolgende stelle_id; gleich lautende Druckzeilen bleiben getrennt)
+        key, spalte = (dok, s, ber, art_st, org, grp, fkt, eg, typ, hw), f"{art} {j}"
+        if not stellen or st.get("key") != key or spalte in stellen[-1]["w"]:
+            st["key"] = key
+            stellen.append(dict(dok=dok, s=s, ber=ber, art=art_st, pr=org, grp=grp, f=fkt, eg=eg, typ=typ, hw=hw, w={}))
+        stellen[-1]["w"][spalte] = n
+
+    kennzahlen = {}
+    for dok, s, pr, tab, k, j, art, v, ein, roh in q("""SELECT dokument_id, seite, produkt_nr, tabelle, kennzahl, jahr, art, wert,
+                                                           einheit, roh FROM kennzahl ORDER BY rowid"""):
+        key = (pr or "", tab, k, s)
+        e = kennzahlen.setdefault(key, dict(pr=pr, tab=tab, k=k, ein=ein, dok=dok, s=s, w={}))
+        e["w"].setdefault(str(j), v)
+
+    aenderungen = [dict(ab=a, teil=t, pr=p, kto=k, m=m, txt=e, alt=x, neu=y, diff=d, typ=z, s=s) for a, t, p, k, m, e, x, y, d, z, s in
+                   q("""SELECT abschnitt, teil, produkt_nr, sachkonto, massnahme_nr, erlaeuterung, betrag_alt, betrag_neu,
+                               differenz, zeilentyp, seite FROM planaenderung ORDER BY rowid""")]
+    gemeinden = [dict(g=g, m=m, j=j, art=a, v=v, s=s) for g, m, j, a, v, s in
+                 q("SELECT gemeinde, merkmal, jahr, art, wert, seite FROM gemeinde_wert")]
+    pruefung = [dict(art=a, bezug=b, befund=f, erg=e, dok=d, s=s) for a, b, f, e, d, s in
+                q("SELECT pruef_art, bezug, befund, ergebnis, dokument_id, seite FROM pruefung")]
+
+    for pr in produkte:
+        pr["ort"] = standort.get(pr["nr"])
+    # Einstufung Pflicht/freiwillig (T5) – Einstufung, kein Fakt der Quelle; Beträge rechnet die Seite aus den Planzeilen
+    aufgaben = [dict(eb=e, key=k, kat=ka, rg=rg, bg=bg, q=qu, sp=sp, qs=qs, si=si, block=bl, kz=kz, sum=su, zid=zid)
+                for e, k, ka, rg, bg, qu, sp, qs, si, bl, kz, su, zid in
+                q("""SELECT ebene, schluessel, kategorie, rechtsgrundlage, begruendung, quelle, spielraum, querschnitt,
+                            sicherheit, block, kennzeichnung, in_summe_gestaltbar, anlage_zeile_id FROM aufgabenart
+                     ORDER BY block, ebene DESC, schluessel""")]
+    daten = dict(stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
+                 budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
+                 kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
+                 aufgaben=aufgaben)
+    (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
+    seiten = q("""SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND length(trim(text)) > 0
+                  ORDER BY dokument_id, seite""")
+    (out / "seiten.json").write_text(json.dumps(seiten, ensure_ascii=False, separators=(",", ":")))
+    for f in ("daten.json", "seiten.json"):
+        print(f, round((out / f).stat().st_size / 1e6, 2), "MB")
+    print(f"{len(zeilen)} Planzeilen, {len(anlagen)} Anlagenzeilen, {len(stellen)} Stellenzeilen, {len(kennzahlen)} Kennzahlen")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

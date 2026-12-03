@@ -108,9 +108,9 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 107,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,11171-521100 allgemeine Werterhaltung,,11171,521100,,Detail
 108,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,11171-521101 Wartung baulicher Anlagen,,11171,521101,,Detail
 109,HH2027_T1,97,Anl2_Erhaltung,11171 - Verwaltungsgebäude / Kultureinichtungen,521102 Erhöhter Erhaltungsaufwand nicht investiver Art:,,11171,521102,,Detail
-110,HH2027_T1,97,Anl2_Erhaltung,VG Schloss - 01 HH-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,"Sanierung Fenster (1. BA - Westflügel, westliche Fassade): Sanierungsarbeiten 11171-521102-01.0201 lt. Gutachten/Sanierung Sandsteingewände/ Restaurierung Sandsteinelemente einschl. Kosten für Sanierung der Büroeinheiten",,11171,521102,01.0201,Detail
-111,HH2027_T1,97,Anl2_Erhaltung,VG Schloss - 01 HH-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,Sanierung innerer Schlosshof inkl. Entwässerung einschl. archäologische 11171-521102-01.0301 Untersuchungen - 800 T€,,11171,521102,01.0301,Detail
-112,HH2027_T1,97,Anl2_Erhaltung,VG Schloss - 01 HH-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,01-11171-521102 gesamt,,11171,521102,,Summe
+110,HH2027_T1,97,Anl2_Erhaltung,VG Schloss - 01,"Sanierung Fenster (1. BA - Westflügel, westliche Fassade): Sanierungsarbeiten 11171-521102-01.0201 lt. Gutachten/Sanierung Sandsteingewände/ Restaurierung Sandsteinelemente einschl. Kosten für Sanierung der Büroeinheiten",,11171,521102,01.0201,Detail
+111,HH2027_T1,97,Anl2_Erhaltung,VG Schloss - 01,Sanierung innerer Schlosshof inkl. Entwässerung einschl. archäologische 11171-521102-01.0301 Untersuchungen - 800 T€,,11171,521102,01.0301,Detail
+112,HH2027_T1,97,Anl2_Erhaltung,VG Schloss - 01,01-11171-521102 gesamt,,11171,521102,,Summe
 113,HH2027_T1,97,Anl2_Erhaltung,VG Amtsvorschloss - 03,Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- 11171-521102-01.0103 Leitungsnetz - 380 T€,,11171,521102,01.0103,Detail
 114,HH2027_T1,97,Anl2_Erhaltung,VG Amtsvorschloss - 03,03-11171-521102 gesamt,,11171,521102,,Summe
 115,HH2027_T1,97,Anl2_Erhaltung,VG Oberaltenburg - 07,Umgestaltungsmaßnahmen/Außenverschattung/Malerarbeiten 11171.521102-13.00104 Errichtung Notstromaggregat (zusätzlich in 2026) ist investiv,,11171,521102,13.00104,Detail
@@ -125,8 +125,8 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 124,HH2027_T1,97,Anl2_Erhaltung,VG Blösien - 12,11171-521102-01.1419 Machbarkeitsstudie zur wirtschaftlichen Herrichtung Haus 1 für Lagerzwecke,,11171,521102,01.1419,Detail
 125,HH2027_T1,98,Anl2_Erhaltung,VG Blösien - 12,11171-521102-01.1119 Erneuerung Dachkonstruktion Technikgebäude,,11171,521102,01.1119,Detail
 126,HH2027_T1,98,Anl2_Erhaltung,VG Blösien - 12,12-11171-521102 gesamt,,11171,521102,,Summe
-127,HH2027_T1,98,Anl2_Erhaltung,VG Kirchplan Querfurt - 1 H3H-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,Austausch Rohrleitungssystem/Kesselanlage/Heizkörper / barrierefreier 11171-521102-01.0213 Gebäudezugang und barrierefreies WC / Umbau Räume 108 u. 209,,11171,521102,01.0213,Detail
-128,HH2027_T1,98,Anl2_Erhaltung,VG Kirchplan Querfurt - 1 H3H-Vermerk: Es können bereits in 2027 Verpflichtungen im Rahmen der geplanten Mittel der Finanzplanung eingegangen werden.,13-11171-521102 gesamt,,11171,521102,,Summe
+127,HH2027_T1,98,Anl2_Erhaltung,VG Kirchplan Querfurt - 13,Austausch Rohrleitungssystem/Kesselanlage/Heizkörper / barrierefreier 11171-521102-01.0213 Gebäudezugang und barrierefreies WC / Umbau Räume 108 u. 209,,11171,521102,01.0213,Detail
+128,HH2027_T1,98,Anl2_Erhaltung,VG Kirchplan Querfurt - 13,13-11171-521102 gesamt,,11171,521102,,Summe
 129,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),11171-521102-01.0118 Fenstersanierung,,11171,521102,01.0118,Detail
 130,HH2027_T1,98,Anl2_Erhaltung,VG Burg-Café - 18 (Wettin),18-11171-521102 gesamt,,11171,521102,,Summe
 131,HH2027_T1,98,Anl2_Erhaltung,Burganlage Querfurt,25212-521102-01.2023 Brandschutzkonzept Korn- und Rüsthaus mit anschl. baul. Umsetzung,,25212,521102,01.2023,Detail
@@ -268,10 +268,10 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 267,HH2027_T1,105,Anl2_Erhaltung,13.0095 Touristische Wegweisung Jährl. Wartung Hinweisschilder,522100 Geiseltalsee,,,522100,13.0095,Detail
 268,HH2027_T1,105,Anl2_Erhaltung,,5221 Summe,,,,,Summe
 269,HH2027_T1,106,Anl3_Investitionen,,Erwerb Grund und Boden/Gebäude 11171.Q032100-01.0000,Grunderwerb Immobilienbewirtschaftung,11171,032100,01.0000,Detail
-270,HH2027_T1,106,Anl3_Investitionen,,42411.Q032100-01.0056 Hochbaumaßnahmen,Kauf 50 % Anteil RMH von Stadt Merseburg,42411,032100,01.0056,Detail
-271,HH2027_T1,106,Anl3_Investitionen,,VG Amtsvorschloss - 03 11171-Q096100-01.0103,Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- Leitungsnetz / Umbaumaßnahme aufgrund Freizug,11171,096100,01.0103,Detail
-272,HH2027_T1,106,Anl3_Investitionen,,"VG Domplatz 2 11171-Q096100-01.0404 VG Domstraße 4 VE 1.000,0 (500,0) (500,0)","Herrichtung ""Backup"" Standort Domplatz 2",11171,096100,01.0404,Detail
-273,HH2027_T1,106,Anl3_Investitionen,,11171-Q096100-01.0205,"bauliche Ertüchtigung Gebäude (Sanierung, barrierefrei, Elektro- und Datennetz, Gebäudehülle)",11171,096100,01.0205,Detail
+270,HH2027_T1,106,Anl3_Investitionen,,42411.Q032100-01.0056,Kauf 50 % Anteil RMH von Stadt Merseburg,42411,032100,01.0056,Detail
+271,HH2027_T1,106,Anl3_Investitionen,Hochbaumaßnahmen,VG Amtsvorschloss - 03 11171-Q096100-01.0103,Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- Leitungsnetz / Umbaumaßnahme aufgrund Freizug,11171,096100,01.0103,Detail
+272,HH2027_T1,106,Anl3_Investitionen,,VG Domplatz 2 11171-Q096100-01.0404,"Herrichtung ""Backup"" Standort Domplatz 2",11171,096100,01.0404,Detail
+273,HH2027_T1,106,Anl3_Investitionen,,"VG Domstraße 4 VE 1.000,0 (500,0) (500,0) 11171-Q096100-01.0205","bauliche Ertüchtigung Gebäude (Sanierung, barrierefrei, Elektro- und Datennetz, Gebäudehülle)",11171,096100,01.0205,Detail
 274,HH2027_T1,106,Anl3_Investitionen,,"FTZ Blösien VE 1.220,0 VE 4.350,0 (4.350,0) 11171-Q096100-01.0219","Modernisierung und Anpassung FTZ 2026 ff. - 3. BA Neubau Halle N2/N3 - 6.000,0 T€",11171,096100,01.0219,Detail
 275,HH2027_T1,106,Anl3_Investitionen,,Zuweisungen vom Land 11171-Q234600-01.0219,"Sondervermögen ""Infrastruktur""",11171,234600,01.0219,Detail
 276,HH2027_T1,106,Anl3_Investitionen,,Zuschuss,"2025 - Planung - 1.400,0 T€",,,,Summe
@@ -301,13 +301,13 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 300,HH2027_T1,107,Anl3_Investitionen,SK Unteres Geiseltal Braunsbedra,21616-Q096100-01.0733,Erneuerung des Kunstoffbelags einschl. Linierung,21616,096100,01.0733,Detail
 301,HH2027_T1,107,Anl3_Investitionen,,Zuweisungen vom Land 21616-Q234100-01.0733,"85% Förderprogramm ""Sachsen-Anhalt Schul(Frei)räume""",21616,234100,01.0733,Detail
 302,HH2027_T1,107,Anl3_Investitionen,,Zuschuss,,,,,Summe
-303,HH2027_T1,107,Anl3_Investitionen,"SK ""J. W. Goethe"" Merseburg","21619-Q096100-01.0134 SK ""Prof. Otto Schmeil"" Gröbers",Restleistungen LPH 9 - Ausbau Gebäude Unteraltenburg 12,21619,096100,01.0134,Detail
-304,HH2027_T1,107,Anl3_Investitionen,,"21621-Q096100-01.0136 SK ""Am Petersberg"" Wallwitz VE 3.000,0 VE 3.200,0 (3.200,0)","Gestaltung Außenanlagen ab 2029 - 600,0 T€",21621,096100,01.0136,Detail
-305,HH2027_T1,107,Anl3_Investitionen,,21625-Q096100-01.0540,"Neubau 1-Feld Sporthalle (Gesamtkosten: 5.500,0 T€)",21625,096100,01.0540,Detail
+303,HH2027_T1,107,Anl3_Investitionen,"SK ""J. W. Goethe"" Merseburg",21619-Q096100-01.0134,Restleistungen LPH 9 - Ausbau Gebäude Unteraltenburg 12,21619,096100,01.0134,Detail
+304,HH2027_T1,107,Anl3_Investitionen,,"SK ""Prof. Otto Schmeil"" Gröbers 21621-Q096100-01.0136","Gestaltung Außenanlagen ab 2029 - 600,0 T€",21621,096100,01.0136,Detail
+305,HH2027_T1,107,Anl3_Investitionen,,"SK ""Am Petersberg"" Wallwitz VE 3.000,0 VE 3.200,0 (3.200,0) 21625-Q096100-01.0540","Neubau 1-Feld Sporthalle (Gesamtkosten: 5.500,0 T€)",21625,096100,01.0540,Detail
 306,HH2027_T1,107,Anl3_Investitionen,,Zuweisungen vom Land 21625-Q234600-01.0540,"Sondervermögen ""Infrastruktur""",21625,234600,01.0540,Detail
 307,HH2027_T1,107,Anl3_Investitionen,,Zuschuss,,,,,Summe
-308,HH2027_T1,107,Anl3_Investitionen,,"Gymnasium ""J. G. Herder"" Merseburg 21711-Q096100-01.0241 Domgymnasium Merseburg","Kapazitätserweiterung Klassenräume ab 2029 - 7.000,0 T€",21711,096100,01.0241,Detail
-309,HH2027_T1,107,Anl3_Investitionen,,21712-Q096100-01.0642,"Kapazitätserweiterung Klassenräume ab 2029 - 3.000,0 T€",21712,096100,01.0642,Detail
+308,HH2027_T1,107,Anl3_Investitionen,,"Gymnasium ""J. G. Herder"" Merseburg 21711-Q096100-01.0241","Kapazitätserweiterung Klassenräume ab 2029 - 7.000,0 T€",21711,096100,01.0241,Detail
+309,HH2027_T1,107,Anl3_Investitionen,,Domgymnasium Merseburg 21712-Q096100-01.0642,"Kapazitätserweiterung Klassenräume ab 2029 - 3.000,0 T€",21712,096100,01.0642,Detail
 310,HH2027_T1,107,Anl3_Investitionen,,Burg-Gymnasium Wettin 21714-Q096100-01.0144,2015 - 2026 Ausbau Burg-Gymnasium Wettin 1. BA Mittelburg,21714,096100,01.0144,Detail
 311,HH2027_T1,107,Anl3_Investitionen,,21714-Q096100-01.0944,"Technische Ertüchtigung und Brandschutzmaßnahmen Kunsttrakt - 1.200,0 T€",21714,096100,01.0944,Detail
 312,HH2027_T1,107,Anl3_Investitionen,,Zuweisungen vom Land 21714-Q234600-01.0944,"Sondervermögen ""Infrastruktur""",21714,234600,01.0944,Detail
@@ -320,14 +320,14 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 319,HH2027_T1,107,Anl3_Investitionen,,"GmS ""Bertolt Brecht"" Zöschen 21913-Q096100-01.0131","3. BA - Trockenlegung Kellergeschoss - ab 2028 - 713,5 T€",21913,096100,01.0131,Detail
 320,HH2027_T1,107,Anl3_Investitionen,,21913-Q096100-01.0231,"4. BA - Freianlagen/Parkplätze, Schulhofgestaltung ab 2028 - 558,0 T€",21913,096100,01.0231,Detail
 321,HH2027_T1,107,Anl3_Investitionen,,21913-Q096100-01.0331,"GMS Zöschen, Außensportanlage - Restarbeiten",21913,096100,01.0331,Detail
-322,HH2027_T1,108,Anl3_Investitionen,,"GmS ""Würdetal"" Teutschenthal 21914.Q096100.01.0238 Schule am Südpark FS (L) Merseburg",Erweiterung Lehrküche - Abluft,21914,096100,01.0238,Detail
-323,HH2027_T1,108,Anl3_Investitionen,,22111-Q096100-01.0248,Honorar LPH 9 - Ausbau Hausmeisterwohnung,22111,096100,01.0248,Detail
+322,HH2027_T1,108,Anl3_Investitionen,,"GmS ""Würdetal"" Teutschenthal 21914.Q096100.01.0238",Erweiterung Lehrküche - Abluft,21914,096100,01.0238,Detail
+323,HH2027_T1,108,Anl3_Investitionen,,Schule am Südpark FS (L) Merseburg 22111-Q096100-01.0248,Honorar LPH 9 - Ausbau Hausmeisterwohnung,22111,096100,01.0248,Detail
 324,HH2027_T1,108,Anl3_Investitionen,,22111-Q096100-01.0448,Sanierung FöS L Standort MER Süd,22111,096100,01.0448,Detail
 325,HH2027_T1,108,Anl3_Investitionen,,22111-Q096100-01.0648,Wirtschaftlichkeitsbetrachtung FöS L Standort MER Süd EmSoz (Sanierung oder Neubau),22111,096100,01.0648,Detail
 326,HH2027_T1,108,Anl3_Investitionen,,"FS ""Heinrich Kielhorn"" Großkayna 22116-Q096100-01.0450",Planung und Realisierung Personenaufzug / brandschutztechnische Ertüchtigung,22116,096100,01.0450,Detail
-327,HH2027_T1,108,Anl3_Investitionen,,"Förderschule Landsberg VE 900,0 VE 7.500,0 (4.000) 3.500) 22117-Q096100-01.0851 FS GE Merseburg VE 8.000,0 (4.000) 4.000)",Planungen in 2026 und 2027 Kapazitätserweiterung Klassenräume- Neubau,22117,096100,01.0851,Detail
-328,HH2027_T1,108,Anl3_Investitionen,,22118-Q096100-01.0263 Zentrale schulbezogene Leistungen,Ersatzneubau Förderschule GE,22118,096100,01.0263,Detail
-329,HH2027_T1,108,Anl3_Investitionen,,24321-Q096100.01.0200,vorbeugender Brandschutz (Sicherung der 2. Flucht- und Rettungswege),24321,096100,01.0200,Detail
+327,HH2027_T1,108,Anl3_Investitionen,,"Förderschule Landsberg VE 900,0 VE 7.500,0 (4.000) 3.500) 22117-Q096100-01.0851",Planungen in 2026 und 2027 Kapazitätserweiterung Klassenräume- Neubau,22117,096100,01.0851,Detail
+328,HH2027_T1,108,Anl3_Investitionen,,"FS GE Merseburg VE 8.000,0 (4.000) 4.000) 22118-Q096100-01.0263",Ersatzneubau Förderschule GE,22118,096100,01.0263,Detail
+329,HH2027_T1,108,Anl3_Investitionen,,Zentrale schulbezogene Leistungen 24321-Q096100.01.0200,vorbeugender Brandschutz (Sicherung der 2. Flucht- und Rettungswege),24321,096100,01.0200,Detail
 330,HH2027_T1,108,Anl3_Investitionen,,"VE 150,0 (150) 24321-Q096100.06.0049",Digitalpakt verschiedene Schulen - Klimatisierung Technikräume,24321,096100,06.0049,Detail
 331,HH2027_T1,108,Anl3_Investitionen,,Burg Querfurt 25212-Q096100-01.1423,"Sanierung Eselstall -749,0 T€",25212,096100,01.1423,Detail
 332,HH2027_T1,108,Anl3_Investitionen,,"KulturInvest/Lebendige Zentren VE 400,00 25212-Q096101-01.0523",Planung und Sanierung Mauern Nord-Burggraben/ West-Burggraben bis Südbastion abhängig vom Fördermittelbescheid des LSA,25212,096101,01.0523,Detail
@@ -357,8 +357,8 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 356,HH2027_T1,109,Anl3_Investitionen,,Zuweisungen vom Land 25212-Q234100-01.2423,35 % Land,25212,234100,01.2423,Detail
 357,HH2027_T1,109,Anl3_Investitionen,,Zuschuss,22 % Eigenanteil,,,,Summe
 358,HH2027_T1,109,Anl3_Investitionen,,Burg Querfurt 25212-Q096100-01.2923,"Zuwegung, Parkplatz eventuell 2031: 401.0",25212,096100,01.2923,Detail
-359,HH2027_T1,109,Anl3_Investitionen,,Schülerwohnheim Leuna 36711-Q096100-01.0654 Merseburger Rischmühlenhalle,Strangsanierung Bäder Rohre aus Friatherm einschl. Malerarbeiten und Netzwerk,36711,096100,01.0654,Detail
-360,HH2027_T1,109,Anl3_Investitionen,,42411-Q096100-01.0356,Erneuerung Trinkwassernetz,42411,096100,01.0356,Detail
+359,HH2027_T1,109,Anl3_Investitionen,,Schülerwohnheim Leuna 36711-Q096100-01.0654,Strangsanierung Bäder Rohre aus Friatherm einschl. Malerarbeiten und Netzwerk,36711,096100,01.0654,Detail
+360,HH2027_T1,109,Anl3_Investitionen,,Merseburger Rischmühlenhalle 42411-Q096100-01.0356,Erneuerung Trinkwassernetz,42411,096100,01.0356,Detail
 361,HH2027_T1,109,Anl3_Investitionen,,Zuweisungen vom Land 42411-Q234100-01.0356,Anteil Sportstättenförderung 50%,42411,234100,01.0356,Detail
 362,HH2027_T1,109,Anl3_Investitionen,,Zuschuss,,,,,Summe
 363,HH2027_T1,109,Anl3_Investitionen,,Mehrzweckhalle Wettin 42414-Q096100-01.0359,Neue RLT und Aufbesserung RLT Sozialtrakt,42414,096100,01.0359,Detail

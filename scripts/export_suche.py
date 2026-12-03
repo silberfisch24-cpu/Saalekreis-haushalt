@@ -52,7 +52,14 @@ def personal():
 def jugendhilfe():
     """Auswertung T3 (analysen/jugendhilfe/out/jugendhilfe_atlas.json), unverändert übernommen."""
     f = ROOT / "analysen" / "jugendhilfe" / "out" / "jugendhilfe_atlas.json"
-    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    if not f.exists():
+        return None
+    d = json.loads(f.read_text(encoding="utf-8"))
+    je = f.parent / "je_einwohner.csv"  # T3 #117: Hilfen und Zuschuss TB 07 je Einwohner 2016–2027 [R]
+    if je.exists():
+        d["je_einwohner"] = [{k: (v if k.endswith(("_art", "_beleg")) else _zahl(v)) for k, v in r.items()}
+                             for r in csv.DictReader(open(je, encoding="utf-8"))]
+    return d
 
 
 def leuna():
@@ -292,12 +299,18 @@ def langfrist():
         zit |= {tuple(b) for k, v in r.items() if k.startswith("beleg_") and (b := bel(v))}
     zit |= {(r["quelle"], int(r["seite_oder_zeile"])) for r in lies(t4 / "personalbudget_lang.csv") if r["beleg_art"] == "Seite" and r["quelle"].startswith("HH")}
     zit |= {(r["plan"], int(r["seite"])) for r in lies(t4 / "finanzplanung_wandernd.csv")}
+    jz = ROOT / "analysen" / "jugendhilfe" / "out" / "jugendhilfe_atlas.json"  # T3: zitierte Planseiten der Zeitreihen
+    if jz.exists():
+        for h in json.loads(jz.read_text(encoding="utf-8")).get("zeitreihen", {}).get("hilfearten", []):
+            zit |= {(p["dok"], int(p["seite"])) for p in h.get("punkte", []) if str(p.get("seite", "")).isdigit()}
+    for r in csv.DictReader(open(ROOT / "analysen" / "jugendhilfe" / "out" / "je_einwohner.csv", encoding="utf-8")) if (ROOT / "analysen" / "jugendhilfe" / "out" / "je_einwohner.csv").exists() else []:
+        zit |= {tuple(b) for k in ("einwohner_beleg", "zuschuss07_beleg") if (b := bel(r[k]))}
     for r in lies(ROOT / "analysen" / "aufgabenart" / "freiwillig" / "normierung.csv"):  # T5 Normierung: zitierte Planseiten
         zit |= {(r["dokument_id"], int(r[k])) for k in ("seite_menge", "seite_zuschuss") if r[k].isdigit()}
     doks, seiten = {}, []
     for f in sorted((ROOT / "db").glob("haushalt_20*.sqlite")):
         c = sqlite3.connect(f)
-        ids = {d for d, _ in zit} & {r[0] for r in c.execute("SELECT dokument_id FROM dokument")}
+        ids = {d for d, _ in zit} & {r[0] for r in c.execute("SELECT dokument_id FROM dokument WHERE geladen=1")}  # nur Dokumente mit Seitentext
         if not ids:
             continue
         ph = ",".join("?" * len(ids))

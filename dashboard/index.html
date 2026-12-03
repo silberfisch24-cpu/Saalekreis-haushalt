@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-2215"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-2230"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -689,6 +689,7 @@ function vJugend(){
   ${fcBerichtSektion("jugendhilfe")}
   <section class="block"><h2>Hilfearten · Aufwand</h2><div class="tbl"><table>${yearHead("Hilfeart")}${hz}</table></div><p class="hint">▸ öffnet Fälle und Aufwand je Fall. Werte in €, Fälle als Jahresdurchschnitt bzw. wie im Produktblatt angegeben.</p></section>
   ${jugendZeitreihen()}
+  ${jugendJeEw()}
   <section class="block"><h2>Menge oder Preis? ${T3}</h2><form class="jzf" onsubmit="return false" style="font-size:13.5px"><label>Zeitraum <select data-jz>${["2025-2026","2026-2027","2025-2027","2027-2030"].map(z=>`<option value="${z}" ${z===JZ?"selected":""}>${z.replace("-"," bis ")}</option>`).join("")}</select></label></form>
   <div id="jz-body">${jugendZerlegung()}</div>
   <p class="hint">Mengeneffekt = Änderung der Fälle × Aufwand je Fall im Ausgangsjahr; Preiseffekt = Rest. Relevanz nach E-011: Jugendhilfe ${esc(G.schwellen.e011_jugendhilfe)}; Euro ${esc(G.schwellen.e011_eur)}.</p></section>
@@ -711,6 +712,13 @@ function jzChart(P,key,bew,f){
     return `<circle cx="${X(p.jahr)}" cy="${Y(p[key])}" r="3.6" fill="${ist?c:"var(--surface)"}" stroke="${c}"><title>${p.jahr} ${p.art}: ${f(p[key])}${ch!=null?` (${pzv(ch)} zum Vorjahr, ${p[bew]||"neutral"})`:""} · ${p.dok.replace("HH2027_","")} S. ${p.seite}</title></circle>`}).join("");
   return `<svg class="jzc" viewBox="0 0 ${W} ${H}" role="img" aria-label="Verlauf ${x0} bis ${x1}">${g}</svg>`;
 }
+function jugendJeEw(){ // T3 #117: Hilfen und Zuschuss Teilhaushalt 07 je Einwohner 2016–2027
+  const E=D.jugend?.je_einwohner; if(!E||!E.length) return "";
+  const e0=v=>v==null?"–":Math.round(v).toLocaleString("de-DE")+" €";
+  return `<section class="block"><h2>Jugendhilfe je Einwohner 2016–2027 ${T3}</h2><div class="tbl"><table><tr><th>Jahr</th><th>Einwohner</th><th>Hilfen</th><th>Hilfen je Einwohner [R]</th><th>Zuschuss Teilhaushalt 07</th><th>Zuschuss je Einwohner [R]</th><th>Belege</th></tr>
+  ${E.map(r=>`<tr><td>${r.jahr}${r.einwohner_art==="Plan"?" (Plan)":""}</td><td class="n">${(+r.einwohner).toLocaleString("de-DE")}</td>${num(r.hilfen_eur)}<td class="n">${e0(r.hilfen_je_ew)}</td>${num(r.zuschuss07_eur)}<td class="n">${e0(r.zuschuss07_je_ew)}${r.zuschuss07_art&&r.zuschuss07_art!=="Ist"?`<div class="snip">${esc(r.zuschuss07_art)}</div>`:""}</td><td class="src">${belT(r.einwohner_beleg)}${r.zuschuss07_beleg?" "+belT(r.zuschuss07_beleg):""}</td></tr>`).join("")}</table></div>
+  <p class="hint">Einwohner und Zuschussbedarf des Teilhaushalts 07 mit Fundstelle, Hilfen wie in der Reihe der Hilfearten. Je-Einwohner-Werte sind Rechnungen von T3; 2026 ist der Ansatz nach dem 1. Nachtrag, 2025 das Ergebnis laut HH 2027.</p></section>`;
+}
 function jugendZeitreihen(){
   const Z=D.jugend?.zeitreihen; if(!Z||!Z.hilfearten?.length) return "";
   const e0=v=>Math.round(v).toLocaleString("de-DE"), f1=v=>v.toLocaleString("de-DE",{maximumFractionDigits:v<100?1:0});
@@ -719,7 +727,7 @@ function jugendZeitreihen(){
   return `<section class="block"><h2>Fallzahl und Aufwand je Fall je Hilfeart ${T3}</h2>
   <p class="hint" style="max-width:95ch">Reihe: ${esc(Z.regel_hauptreihe||"")}. Farbe je Abschnitt nach der Veränderung zum Vorjahr: blau durchgezogen = sinkt (günstig für den Kreishaushalt), orange gestrichelt = steigt (ungünstig), grau = unter 1 %. Das ist keine Aussage über den Hilfebedarf. Gefüllte Punkte: Ist bzw. Ergebnis; hohle Punkte: Plan; grau hinterlegt: Finanzplanung. Werte und Seitenbeleg beim Zeigen auf einen Punkt.</p>
   <div class="jzgrid">${Z.hilfearten.map(h=>{const P=[...h.punkte].sort((a,b)=>a.jahr-b.jahr), ein=h.einheit_je_fall==="Monat"?"je Fall und Monat":h.einheit_je_fall==="Jahr"?"je Fall und Jahr":"je Inobhutnahme";
-    const bl=[...new Map(P.map(p=>[p.dok+"|"+p.seite,p])).values()].map(p=>beleg(p.dok,+p.seite)).join(", ");
+    const bl=[...new Map(P.map(p=>[p.dok+"|"+p.seite,p])).values()].map(p=>belT(p.dok+" S. "+p.seite)).join(", ");
     return `<div class="jzcard"><h3>${esc(h.name)} <span class="hint"><a href="#p-${h.produkt}">${h.produkt}</a></span></h3>
     <div class="jzcharts"><div><small>Fälle</small>${jzChart(P,"f","bew_f",f1)}</div><div><small>Aufwand ${ein} in €</small>${jzChart(P,"k","bew_k",e0)}</div></div>
     <p class="jzsatz">${satz(P,"f","Die Fallzahl",f1)} ${satz(P,"k",`Der Aufwand ${ein}`,v=>e0(v)+" €")}</p><p class="hint">Belege: ${bl}</p></div>`}).join("")}</div></section>`;

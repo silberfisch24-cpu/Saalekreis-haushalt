@@ -7,9 +7,10 @@
 ## Aktueller Stand
 - **Version:** 0.1 (Prototyp, 02.12.2026)
 - **Fokus (Vorgabe Christian, 03.12.2026, E-007):** HH 2027 vollständig erfassen und modellieren. Vorjahre: nur Modell
-  vorbereiten, **keine Datenaufnahme**, bis Christian bestätigt, dass alle PDFs korrekt vorliegen.
-- **Nächster Schritt:** Phase 2 für HH 2027 – Parser/DB auf Basis der Voll-PDFs BV 062/2026 (Thread „HH-Entwurf 2027 erfassen
-  und modellieren“). Parallel: fehlende Vorjahres-PDFs per Upload (E-008), Lückenliste in `docs/threads/T1_STATUS.md`.
+  vorbereiten, **keine Datenaufnahme**, bis Christian bestätigt, dass alle PDFs korrekt vorliegen. Fehlende Dateien liefert
+  Christian über die Claude-App auf seinem PC nach (voraussichtlich Abend 03.12.2026).
+- **Zweck HH 2027:** Vorbereitung der Kreistagssitzung am **09.12.2026** (BV 062/2026 ist Stand 03.12.2026 Vorlage, noch nicht beschlossen).
+- **Nächster Schritt:** Phase 2 für HH 2027 – Parser/DB auf Basis der Voll-PDFs BV 062/2026 (Thread „T2 HH 2027 erfassen und modellieren“). Parallel: fehlende Vorjahres-PDFs per Upload (E-008), Lückenliste in `docs/threads/T1_STATUS.md`.
 - **Quellenlage:** HH 2027 (BV 062/2026) vollständig als PDF in `raw/pdf/` (PR #1 und #2 gemergt; Anl 3 Anh 3 nur Scan, OCR nötig).
   Vorjahre nur teilweise als PDF, teils nur als Textfassung.
 - **Einschränkungen:** Ratsinfo aus der Cloud gesperrt; Drive-Connector max. 10 MB; Chat-Upload wandelt große PDFs in .txt um.

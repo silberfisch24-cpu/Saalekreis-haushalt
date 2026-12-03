@@ -11,13 +11,17 @@ Lückenliste: `docs/threads/T1_STATUS.md`.
 Rechenzentrums-IPs); der Drive-Connector lädt nur bis 10 MB; der Chat-Upload wandelt große PDFs in .txt um
 (Spalten zusammengezogen, Seitenzahlen unsicher – nur Hilfsfassung, keine Primärquelle).
 **Verworfen:** Download aus Ratsinfo in der Cloud (gesperrt); Chat-Upload als Primärquelle (Textfassung statt PDF).
-**Offen:** ob ein lokaler Ratsinfo-Download auf Christians PC (ursprünglicher T1-Auftrag) weiter verfolgt wird.
+**Ergänzung (Christian, 03.12.2026):** Fehlende Dateien liefert Christian über die Claude-App auf seinem PC nach, sobald der PC
+online ist (voraussichtlich am Abend des 03.12.2026). Der PC ist nicht dauerhaft erreichbar.
 
 ## E-007 · 03.12.2026 · HH 2027 zuerst, Vorjahre ruhen (Vorgabe Christian)
 **Entscheidung:** HH 2027 wird vollständig erfasst und modelliert. Für die Vorjahre wird nur das Modell vorbereitet
 (Schema, Parser-Struktur, Planstände); **keine Datenaufnahme der Vorjahre**, bis Christian bestätigt, dass alle PDFs korrekt
 vorliegen. Konkretisiert die Reihenfolge innerhalb von Stufe 1 (E-004), ändert das Gesamtziel nicht.
-**Begründung:** HH 2027 liegt seit 03.12.2026 vollständig als PDF vor; für 2024–2026 fehlen noch Primär-PDFs.
+**Begründung:** HH 2027 liegt seit 03.12.2026 vollständig als PDF vor; für 2024–2026 fehlen noch Primär-PDFs. Zugleich ist 2027
+der wichtigste Haushalt, weil er aktuell zu entscheiden ist: Die Arbeit dient der Vorbereitung der Kreistagssitzung am 09.12.2026.
+**Planstand:** BV 062/2026 ist die **Beschlussvorlage** (Stand 03.12.2026 nicht beschlossen, Verabschiedung am 09.12.2026
+erwartet). Daten werden als Planstand „Vorlage zur Beschlussfassung“ erfasst, nicht als „Beschluss“ (siehe P-07).
 
 ## E-006 · 02.12.2026 · Rollenmodell Koordinator + ausführende Threads (löst die Rollenverteilung aus E-001 ab)
 **Entscheidung:** Das Projekt läuft als Claude-Projekt mit einem **Koordinator (Master)** und ausführenden Threads

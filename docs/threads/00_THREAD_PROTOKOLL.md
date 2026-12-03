@@ -22,8 +22,21 @@
 | T5 | **Freiwillige Leistungen & Einstufung** | Tabelle `aufgabenart`: Pflicht/freiwillig je Position mit Rechtsgrundlage | `analysen/aufgabenart/`, `data/aufgabenart.csv` |
 | T6 | **Dashboard & Darstellung** | Interaktive Auswertungen auf DB-Basis | `dashboard/` |
 
-Alle Threads sind Claude-Code-Sessions in der Cloud. Der Koordinator kann Threads auch mit freiem Namen starten
-(z. B. „HH-Entwurf 2027 erfassen und modellieren“); der Auftrag nennt dann, welcher Zuständigkeit (Tx) und welchen Pfaden er folgt.
+Alle Threads sind Claude-Code-Sessions in der Cloud.
+
+### Namen und Nummern (Vorgabe Christian, 03.12.2026)
+- Jeder Thread-Name beginnt mit seiner **Auftragsnummer** (Thread-Name = Auftragsnummer + Aufgabe). Die Namen vergibt der Koordinator.
+- Aktuelle Threads (Stand 03.12.2026):
+
+| Thread-Name | Auftrag | Zuständigkeit |
+|---|---|---|
+| `T0 Projektführung aktualisieren` | Pflege der Führungsdokumente im Auftrag des Koordinators | T0 |
+| `T1 Quell-PDFs beschaffen` | `T1_AUFTRAG.md`, Status `T1_STATUS.md` | T1 |
+| `T2 HH 2027 erfassen und modellieren` | `T2_AUFTRAG.md` (zunächst nur HH 2027), Status `T2_STATUS.md` | T2 |
+
+- Je Nummer ist höchstens **ein Thread aktiv**; Folgeaufträge laufen im selben Thread oder unter derselben Nummer.
+- T3–T6 erhalten Namen nach demselben Muster, wenn der Koordinator sie startet. Neue Nummern (T7 …) nur durch den Koordinator,
+  mit Eintrag in dieser Tabelle.
 
 ## Spielregeln für jeden Thread
 1. **Start:** `CLAUDE.md`, `docs/00_PROJEKTAUFTRAG.md`, `docs/01_PHASENPLAN.md`, dieses Dokument und den eigenen Auftrag lesen.

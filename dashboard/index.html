@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-1950"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-2115"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -348,6 +348,7 @@ function vProdukt(nr){
     ${kz.length?`<section class="block"><h2>Grund- und Kennzahlen</h2>${kennzahlTabelle(kz)}</section>`:""}
   </div>
   ${personalProdukt(nr)}
+  ${zrProdukt(nr)}
   ${D.jugend&&D.jugend.hilfearten.some(h=>h.produkt===nr)?`<p class="hint">Fälle, Aufwand je Fall und Befunde zu diesem Produkt: <a href="#jugendhilfe">Schwerpunkt Jugendhilfe</a></p>`:""}
   ${anl.length?`<section class="block"><h2>In den Anlagen zum Vorbericht</h2>${anlagenTabelle(anl)}</section>`:""}
   <section class="block"><h2>Produktinformationen</h2>${info.map(i=>`<details ${i[0]==="Produktbeschreibung"?"open":""}><summary>${esc(i[0])} <span class="hint">S. ${i[2]}</span></summary><p>${esc(i[1])}</p></details>`).join("")||'<p class="hint">Keine Produktinformationen.</p>'}</section>`;
@@ -416,6 +417,25 @@ function vTeilhaushalte(){
   ${Object.values(TH).map(b=>{const e=D.zeilen.find(z=>z.plan==="Ergebnisplan"&&z.ebene==="budget"&&z.th===b.kz&&z.z===22);return `<tr class="click" data-go="t-${b.kz}"><td><a href="#t-${b.kz}">${b.kz}</a> ${esc(b.bez)}</td>${yearCells(e?.w||{})}<td>${spark(e?.w||{},RT.saldo)}</td><td class="src">${e?beleg(e.dok,e.s):""}</td></tr>`}).join("")}
   </table></div></section>`;
 }
+function zrGesamt(){
+  const Z=D.personal?.zr; if(!Z||!Z.gesamt.length) return "";
+  const f=v=>v==null?"–":(+v).toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:3});
+  const T=`<span class="badge" title="Rechnung bzw. Einstufung des Threads T4 aus den Plandaten – keine Angabe des Landkreises">Einstufung T4</span>`;
+  const am=[...Z.amt].sort((a,b)=>String(a.amt_kz).localeCompare(String(b.amt_kz)));
+  return `<section class="block"><h2>Stellen über die Jahre (Stellenplan je Haushaltsjahr)</h2><div class="tbl"><table><tr><th>Haushaltsjahr</th><th>Beamte</th><th>davon Sondervermögen</th><th>Beschäftigte</th><th>Dauerstellen</th><th>neue Dauerstellen</th><th>Besetzung 30.06. Vorjahr</th><th>Besetzungsquote</th><th>Beleg</th></tr>
+  ${Z.gesamt.map(r=>`<tr><td>${r.haushaltsjahr}</td><td class="n">${f(r.beamte)}</td><td class="n">${f(r.beamte_sv)}</td><td class="n">${f(r.beschaeftigte)}</td><td class="n">${f(r.dauerstellen)}</td><td class="n">${f(r.neue_dauerstellen)}</td><td class="n">${f(r.ist_30_06_vj)}</td><td class="n">${pz(r.quote_proz)}</td><td class="src">${beleg(r.dokument_id,r.seite)}</td></tr>`).join("")}
+  </table></div><p class="hint">Werte wie im Vorbericht gedruckt (Stellenübersicht). Die Besetzung bezieht sich auf den 30.06. des Vorjahres.</p></section>
+  <section class="block"><h2>Stellen und Personalaufwand je Amt, 2025 bis 2027</h2><div class="tbl"><table class="wrapth"><tr><th>Amt</th><th>Soll 2025</th><th>Soll 2026 (HH 2026)</th><th>Soll 2026 (HH 2027)</th><th>Soll 2027</th><th>Ist 30.06.2025</th><th>Ist 30.06.2026</th><th>Personal­aufwand Ergebnis 2024</th><th>Ergebnis 2025</th><th>Ansatz 2026</th><th>Ansatz 2027</th><th>Quote 2026 ${T}</th></tr>
+  ${am.map(r=>`<tr class="click" data-go="a-${esc(r.amt_kz)}"><td><a href="#a-${esc(r.amt_kz)}">${esc(r.amt_kz)}</a> ${esc(r.amt)}</td><td class="n">${f(r.soll_2025)}</td><td class="n">${f(r.soll_2026_hh2026)}</td><td class="n">${f(r.soll_2026_hh2027)}</td><td class="n y27">${f(r.soll_2027)}</td><td class="n">${f(r.ist_30_06_2025)}</td><td class="n">${f(r.ist_30_06_2026)}</td>${num(r.pa_2024_ergebnis)}${num(r.pa_2025_ergebnis)}${num(r.pa_2026_ansatz_hh2027)}${num(r.pa_2027_ansatz,"y27")}<td class="n">${pz(r.einst_quote_2026_proz)}</td></tr>`).join("")}
+  </table></div><p class="hint">Summe der Teilstellenpläne und Teilergebnispläne (Zeile 10 Personalaufwand) der Produkte je Amt; Belege je Produkt auf den Produktseiten. Soll 2026 steht doppelt, weil der HH 2026 und der HH 2027 den Ansatz 2026 jeweils selbst drucken. Quote = Ist 30.06.2026 / Soll 2026 (Rechnung T4). Quelle der Auswertung: analysen/personal/zeitreihe (T4).</p></section>`;
+}
+function zrProdukt(nr){
+  const r=(D.personal?.zr?.produkt||[]).find(x=>x.produkt_nr===nr); if(!r) return "";
+  const f=v=>v==null?"–":(+v).toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:3});
+  return `<section class="block"><h2>Stellen und Personalaufwand 2025 bis 2027</h2><div class="tbl"><table class="wrapth"><tr><th>Soll 2025</th><th>Soll 2026</th><th>Soll 2027</th><th>Ist 30.06.2025</th><th>Ist 30.06.2026</th><th>Personal­aufwand Ergebnis 2024</th><th>Ergebnis 2025</th><th>Ansatz 2026</th><th>Ansatz 2027</th><th>Beleg</th></tr>
+  <tr><td class="n">${f(r.soll_2025)}</td><td class="n">${f(r.soll_2026_hh2027)}</td><td class="n y27">${f(r.soll_2027)}</td><td class="n">${f(r.ist_30_06_2025)}</td><td class="n">${f(r.ist_30_06_2026)}</td>${num(r.pa_2024_ergebnis)}${num(r.pa_2025_ergebnis)}${num(r.pa_2026_ansatz_hh2027)}${num(r.pa_2027_ansatz,"y27")}<td class="src">${beleg(r.dokument_id_2026,r.seite_tsp_2026)} ${beleg(r.dokument_id_2027,r.seite_tsp_2027)}</td></tr></table></div>
+  <p class="hint">Stellen aus den Teilstellenplänen HH 2026 und HH 2027, Personalaufwand aus Zeile 10 der Teilergebnispläne (Auswertung T4).</p></section>`;
+}
 function vStellen(){
   const vb=D.kennzahlen.filter(k=>k.tab==="Vorbericht Stellenübersicht");
   const jahre=[2022,2023,2024,2025,2026,2027];
@@ -426,6 +446,7 @@ function vStellen(){
   ${vb.map(k=>`<tr><td>${esc(k.k)}</td>${jahre.map(j=>`<td class="n ${j===2027?"y27":""}">${k.w[j]!==undefined?(k.ein==="%"?k.w[j].toLocaleString("de-DE",{minimumFractionDigits:2})+" %":k.w[j].toLocaleString("de-DE",{minimumFractionDigits:3})):""}</td>`).join("")}<td class="src">${beleg(k.dok,k.s)}</td></tr>`).join("")}
   </table></div></section>
   <section class="block"><h2>Stellenplan Kernverwaltung (Summenzeilen)</h2>${stellenTabelle(D.stellen.filter(s=>["Kernverwaltung","Sondervermögen","Nachwuchs"].includes(s.ber)&&s.typ!=="Detail"))}</section>
+  ${zrGesamt()}
   ${personalUebersicht()}`;
 }
 function vAenderungen(){

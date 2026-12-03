@@ -607,7 +607,7 @@ KONTEXT = {
     ("26311", "26312", "26313"): (279, ("Übernahme Honorarkräfte,", "Musikschullehrer/ in 09c 15,500 13,365 bis 31.12.2027",
                                          "Kreistagsbeschluss"),
                                   "Der Stellenplan weist dazu 15,5 befristete Stellen Musikschullehrer/in bis 31.12.2027 aus, "
-                                  "erläutert mit „Übernahme Honorarkräfte“ vorbehaltlich Kreistagsbeschluss; am 30.6.2026 waren "
+                                  "erläutert mit „Übernahme Honorarkräfte“ vorbehaltlich Kreistagsbeschluss; am 01.10.2026 waren "
                                   "13,365 davon besetzt (S. 279)."),
 }
 

@@ -1,0 +1,46 @@
+# T9 – Status
+
+**Stand:** 03.12.2026 (Thread „T9 – Hauptbefunde Gesamtebene vertiefen“, Auftrag vom Koordinator nach Christians Bitte,
+zu den Hauptbefunden auf Gesamtebene je eine detaillierte Analyse zu erstellen; KISS, korrekt, verständlich, prägnant)
+
+## Auftrag
+Zu jedem Hauptbefund der Gesamtebene des Textberichts T8 („Auf einen Blick“) eine Vertiefung: Kernaussage oben, dann Treiber,
+Zahlen mit Seitenbeleg, Fakt und Einschätzung getrennt. Bereits vertiefte Themen nur verknüpfen (T3 Jugendhilfe, T4 Personal,
+T5 freiwillige Leistungen, T7 Kreisumlage/Leuna/FAG). Grundlage: geprüfte DB in `main`, Rechtsgrundlagen `docs/06`. Keine
+Vorjahresdatenaufnahme (E-007).
+
+## Erledigt
+- Generator `analysen/hauptbefunde/erzeuge_hauptbefunde.py` (liest `db/haushalt.sqlite` nur lesend, reproduzierbar)
+- `A1_DEFIZIT_HAUSHALTSAUSGLEICH.md` – Defizit 2027, Rücklagenrechnung, Treiber nach Teilhaushalten, Rechtsrahmen
+  (§ 98 Abs. 3, § 100 Abs. 3 KVG LSA), Größenordnungen (Hebesatzpunkt, freiwillige Leistungen, Eigenkapital)
+- `A2_LIQUIDITAET.md` – Finanzmittelbestand 2025–2030, Zerlegung laufend/investiv/Finanzierung, Liquiditätskredite gegen
+  Satzung und Genehmigungsgrenze § 110 Abs. 3, gebundene Mittel und übertragene Ermächtigungen
+- `A3_ANSAETZE_VS_IST.md` – Plan/Nachtrag/Ist 2025 und 2026 laut Vorbericht, 26 Produkte mit Ansatz weit über Ist 2025
+  (Gruppen, Spitze 2027 vs. dauerhaft), Abgleich mit den Ergebnisverbesserungen 2025, Beispiel Personal
+- `README.md` (Übersicht, Zuordnung zu T8 Nr. 1–7), `out/pruefungen.txt` (69/69 OK, inkl. 41 wörtlicher Textbelege),
+  `out/ansaetze_vs_ist.csv`, `out/hauptbefunde_atlas.json`
+- Abgleich mit T8: Produktmenge „Plan weit vom Ist“ identisch (34 Produkte)
+
+## Befunde (→ T0 / 05_OFFENE_PUNKTE)
+- BEF-T9-01 HH2027_VORLAGE S. 1: „Der Bestand der Rücklage beträgt gemäß Jahresabschluss 2025 19,6 Mio. EUR.“ Laut HH2027_T1
+  S. 92 beträgt die Rücklage 36.485,6 TEUR zum 31.12.2025 und voraussichtlich 19.666,1 TEUR zum 31.12.2026.
+- BEF-T9-02 HH2027_T1 S. 19: „Budget 02-1 Amt für IT & Kommunikation“; laut S. 15 ist 02-1 das Personalamt, 02-4 das Amt für IT.
+  (Möglich: andere Budgetnummer 2025.)
+- BEF-T9-03 HH2027_T1 S. 121, Spalte 2025: Kreditaufnahme 70.035,0 / Tilgung 72.195,6 TEUR; der Vorbericht nennt für 2025 nur
+  einen aufgenommenen Kommunalkredit von 2.000,0 TEUR (S. 20). Zeilen enthalten sonstige Finanzierungsvorgänge; Klärung offen.
+- Hinweis R: Tilgung 2027 im Finanzplan 3.609,5 TEUR (S. 121), Vorbericht S. 37 nennt 3.300,0 TEUR – noch zu klären.
+- Hinweis: Der Begriff „Haushaltskonsolidierungskonzept“ kommt in keinem Dokument der BV 062/2026 vor (Volltextsuche).
+
+## Nächster Schritt
+- Prüfung der Zahlen durch Thread P (über den Koordinator), danach Merge
+- Atlas-Einbindung der Kernaussagen mit T2 abstimmen
+- Nach Freigabe der Vorjahres-PDFs (E-007): A3 um Plan-Ist-Vergleich je Produkt (Ansatz 2025 gegen Ist 2025) erweitern
+
+## Anfragen an andere Threads
+- T0 ist geschlossen; mit Freigabe Christians (03.12.2026) selbst erledigt: T9 in `00_THREAD_PROTOKOLL.md`, BEF-T9-01…03 als P-19 bis P-21 in `05_OFFENE_PUNKTE.md` (Hinweis bei P-01)
+- R (beantwortet 03.12.2026, in A1 Nr. 5.3 und A2 Abschnitt 3 eingearbeitet): (1) Zählt der Finanzmittelbestand als „Liquiditätsreserve“ im Sinne von § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA, wenn der Plan
+  Liquiditätsreserven mit 0 ausweist (S. 122)? (2) Ist nach § 100 Abs. 3 KVG LSA für HH 2027 ein Haushaltskonsolidierungskonzept
+  erforderlich, wenn der Ausgleich nur mit einer erhofften Ergebnisverbesserung 2026 erreichbar wäre?
+- T2: Atlas – `out/hauptbefunde_atlas.json`, Schlüssel `gesamt.hauptbefunde[]` mit `id`, `titel`, `datei`, `kernaussage` (Markdown)
+- P: Nachprüfung der Zahlen in A1–A3 gegen PDF, insbesondere Rücklagenrechnung (S. 92), Eigenkapital (S. 22), Plan/Ist 2025
+  (S. 19), Liquiditätstabelle (S. 121/122), Umlagegrundlagen (Anl. 3 S. 3)

@@ -5,7 +5,7 @@
 ## Offen
 | Nr | Bezug | Befund / Frage | Nächster Schritt |
 |---|---|---|---|
-| P-01 | Rücklage 31.12.2025 | Vorbericht HH 2026: voraussichtlich **33.951,3 TEUR** Rücklage aus Überschüssen zum 31.12.2025. BV 062/2026: Bestand lt. Jahresabschluss 2025 = **19,6 Mio. EUR**. Differenz ≈ 14,4 Mio. EUR. | Jahresabschluss 2025 + Vorbericht HH 2027 auswerten; Rücklagenbegriffe abgleichen |
+| P-01 | Rücklage 31.12.2025 | Vorbericht HH 2026: voraussichtlich **33.951,3 TEUR** Rücklage aus Überschüssen zum 31.12.2025. BV 062/2026: Bestand lt. Jahresabschluss 2025 = **19,6 Mio. EUR**. Differenz ≈ 14,4 Mio. EUR. | Jahresabschluss 2025 + Vorbericht HH 2027 auswerten; Rücklagenbegriffe abgleichen. Hinweis T9: HH 2027 Teil I S. 92 nennt 36.485,6 TEUR zum 31.12.2025 und 19.666,1 TEUR voraussichtlich zum 31.12.2026; die 19,6 Mio. EUR der BV entsprechen dem Stand 31.12.2026 (siehe P-19). |
 | P-02 | NotebookLM-Analyse 2024–2026 | Fallzahlen/Kosten je Fall Jugendhilfe weichen vom Vorbericht 2026 ab (dort HzE minderjährig 711–773 Fälle, 23–31 Mio. EUR). | Analyse nur noch als Hinweis; Zahlen ausschließlich aus Originalen |
 | P-03 | Datenbasis | Drive-Texte enden nach S. 80; Stellenplan (ab S. ~133) und Teilhaushalte fehlen. Für HH 2027 seit 03.12.2026 durch Voll-PDF behoben. | Vorjahre: PDFs per Upload (E-008), Lückenliste `docs/threads/T1_STATUS.md`; Datenaufnahme erst nach Freigabe Christian (E-007) |
 | P-04 | Parser 0.1 | Stellenplan-Übersicht nur im Format 2022 vollständig erkannt; Jugendhilfe-Tabelle nur Format 2026; Budgets 07–10 und 2020 nicht erkannt. | In Phase 2 an Volltexten nachziehen |
@@ -20,6 +20,9 @@
 | P-16 | HH 2027 Teil I S. 742, Produkt 54211 (BEF-T8-02) | Kennzahl „Unterhaltung pro Straßenkilometer“ 2027 gedruckt −163.224,96 €, aus den Grundzahlen ergeben sich −13.224,96 €. | Druckfehler vermutet; Grundzahlen maßgeblich |
 | P-17 | HH 2027 Teil I S. 399, Produkt 21622 (BEF-T8-03) | Klassenstärke 2026 gedruckt 36,34 (= Wert „Bewirtschaftungskosten je qm“); Schüler/Klassen = 24,05. | Druckfehler vermutet; Grundzahlen maßgeblich |
 | P-18 | HH 2027 Teil I, Schul-Produktblätter (BEF-T8-04) | Kennzahlen 2026 passen in mehreren Schulen nicht zu den eigenen Grundzahlen 2026 (`analysen/gesamtbericht/out/kennzahlen_nachrechnung.csv`); 21615/21616/21619 mit identischen Werten 2026 (S. 383, 387, 390). | Bei Auswertung Kennzahlen aus Grundzahlen nachrechnen; ggf. Hinweis an Verwaltung |
+| P-19 | BV 062/2026 S. 1 (BEF-T9-01) | „Der Bestand der Rücklage beträgt gemäß Jahresabschluss 2025 19,6 Mio. EUR.“ Laut HH 2027 Teil I S. 92: 36.485,6 TEUR zum 31.12.2025, voraussichtlich 19.666,1 TEUR zum 31.12.2026 (nach Ausgleich 2026). | Werte aus S. 92 verwenden; ggf. Hinweis an Verwaltung |
+| P-20 | HH 2027 Teil I S. 19 (BEF-T9-02) | „Budget 02-1 Amt für IT & Kommunikation“; laut S. 15 ist 02-1 das Personalamt, 02-4 das Amt für IT (ggf. andere Budgetnummer 2025). | Mit Plan 2025 klären (nach Freigabe, E-007) |
+| P-21 | HH 2027 Teil I S. 121, Spalte 2025 (BEF-T9-03) | Kreditaufnahme 70.035,0 / Tilgung 72.195,6 TEUR; Vorbericht nennt 2025 nur einen aufgenommenen Kommunalkredit von 2.000,0 TEUR (S. 20). Zeilen enthalten sonstige Finanzierungsvorgänge. | Spalte 2025 für Kredite nicht vergleichen; mit Jahresabschluss 2025 klären |
 | P-05 | HH 2027 | Entwurf (Einbringung) vs. Beschlussfassung: Anl. 2 listet Änderungen zum Entwurf – beide Planstände getrennt abbilden. | Phase 1/2 |
 
 ## Geklärt

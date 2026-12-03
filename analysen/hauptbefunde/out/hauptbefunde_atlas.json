@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "thread": "T9",
+  "planjahr": 2027,
+  "planstand": "Vorlage",
+  "dokument_id": "HH2027_T1",
+  "db_sha256": "4d4a9c3e8e608919778cc9f3cbf8218877de458267a6f84ac6af59acbff3abdb",
+  "kennzeichnung": "[R] Rechnung · [E] Einstufung T5 · [KI] Einschätzung der KI"
+ },
+ "gesamt": {
+  "hauptbefunde": [
+   {
+    "id": "A1",
+    "titel": "A1 – Defizit 2027 und Haushaltsausgleich",
+    "datei": "analysen/hauptbefunde/A1_DEFIZIT_HAUSHALTSAUSGLEICH.md",
+    "kernaussage": "Der Haushalt 2027 ist **nach Plan nicht ausgeglichen**. Dem Defizit von **35,0 Mio. EUR** steht eine Rücklage von voraussichtlich **19,7 Mio. EUR** gegenüber; es fehlen **15,4 Mio. EUR** [R], mit der von der Verwaltung erhofften Verbesserung 2026 noch rund 5,0 Mio. EUR [R] (S. 92). Ab 2028 gibt es keine Rücklage mehr: Die Fehlbeträge 2028–2030 von zusammen 133,2 Mio. EUR [R] sind ungedeckt und zehren das Eigenkapital nach einfacher Fortschreibung bis 2030 auf [R]. Ein Haushaltskonsolidierungskonzept enthält die Vorlage nicht."
+   },
+   {
+    "id": "A2",
+    "titel": "A2 – Liquidität: Finanzmittelbestand ab 2028 negativ",
+    "datei": "analysen/hauptbefunde/A2_LIQUIDITAET.md",
+    "kernaussage": "Das Geld geht in der **laufenden Verwaltung** verloren, nicht bei den Investitionen. Von 109,2 Mio. EUR Ende 2025 fällt der Finanzmittelbestand bis 2030 auf **−85,1 Mio. EUR** (S. 122). Von diesem Rückgang um 194,3 Mio. EUR stammen 178,4 Mio. EUR (92 %) aus Defiziten der laufenden Verwaltungstätigkeit [R]. Ab 2028 braucht der Kreis **Liquiditätskredite, um laufende Ausgaben zu bezahlen**. Die frei verfügbare Liquidität ist kleiner als der Bestand: 2025 waren rund 80 % gebunden (S. 35)."
+   },
+   {
+    "id": "A3",
+    "titel": "A3 – Ansätze 2026/2027 gegenüber dem Ist 2025",
+    "datei": "analysen/hauptbefunde/A3_ANSAETZE_VS_IST.md",
+    "kernaussage": "Der Kreis schließt **besser ab, als er plant**: 2025 lag das Ist +17,2 Mio. EUR über dem Nachtragsplan (S. 19), für 2026 erwartet die Verwaltung rund 10 Mio. EUR Verbesserung (S. 92). Zugleich setzen die Ansätze 2026 und 2027 bei **26 Produkten** deutlich mehr Zuschuss an als 2025 tatsächlich gebraucht wurde, zusammen **41,7 Mio. EUR** (Ansatz 2027 gegenüber Ist 2025) [R]. Ein Teil davon ist erklärbar (Fallzahlen, Tarife, Einmalmaßnahmen 2027). Wie viel Puffer im Defizit 2027 steckt, lässt sich erst mit dem Plan-Ist-Vergleich der Vorjahre belegen (E-007)."
+   }
+  ]
+ }
+}

@@ -3,6 +3,19 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-013 · 03.12.2026 · Planstände HH 2027 und Auswertung „Entscheidungsspur“ (Christian, Konzept-Thread K)
+**Entscheidung:**
+1. **P-07, Dateinamen:** Christian überlässt die Lösung dem Konzept-Thread. Festgelegt: Die Dateien `2027_Beschluss_…` werden in
+   `2027_Vorlage_…` umbenannt (Umsetzung T1, `MANIFEST.csv` und `04_QUELLEN.md` nachziehen); Planstand in der DB „Vorlage“.
+   Nach dem 09.12.2026 wird der Beschluss als eigener Planstand ergänzt (Änderungen aus der Sitzung).
+2. **P-05, Entwurf vs. Vorlage:** Christian überlässt die Lösung dem Konzept-Thread. Festgelegt: Kein eigener Planstand „Entwurf“; die
+   Änderungen aus Anl. 2 (Änderungen zum Entwurf) werden als Differenzposten zur Vorlage erfasst (Umsetzung T2).
+3. **Auswertung „Entscheidungsspur 2024–2027“** (von Christian bestätigt): je Thema Beschluss (HH 2025, HH 2026, Nachträge),
+   Wirkung in Plan und Ist, Umgang im HH 2027 – mit Belegen. Beginn mit Stellenplan und Jugendhilfe, sobald die Vorjahres-PDFs
+   freigegeben sind (E-007). Bewertung („Fehlentscheidung“) getrennt gekennzeichnet; Musterprüfungen nach E-011.
+**Begründung:** BV 062/2026 ist bis 09.12.2026 nicht beschlossen (E-007); ein Entwurf liegt nur als Änderungsliste vor.
+**Verworfen:** Stand nur im Manifest kennzeichnen (Dateiname bliebe irreführend); Entwurf als vollständigen Planstand rekonstruieren.
+
 ## E-012 · 03.12.2026 · Abgrenzungsfragen der Pflicht/freiwillig-Liste (Entscheidung Christian, Konzept-Thread K; Anfrage T5)
 **Entscheidung:** Konkretisiert E-010.
 1. **Pflichtaufgaben ohne Spielraum** (z. B. Kfz-Zulassung, Hilfen zur Erziehung) werden in der Liste **aufgeführt**,

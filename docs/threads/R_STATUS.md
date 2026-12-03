@@ -1,6 +1,6 @@
 # R – Rechtsgrundlagen LSA · Status
 
-**Stand:** 03.12.2026 · Auftrag vom Koordinator (E-014, PR #10)
+**Stand:** 03.12.2026 abends · Auftrag vom Koordinator (E-014, PR #10)
 
 ## Erledigt
 - `docs/06_RECHTSGRUNDLAGEN.md` erstellt: Grundlagen (Wirkungskreise, Systematik zu `aufgabenart`), Teil B (Aufgaben des
@@ -12,6 +12,12 @@
 - Abschnitt 5 in 06 ergänzt: Anwendung § 98 Abs. 3 Nr. 1/2 und § 100 Abs. 3–6 KVG LSA auf HH 2027 (Anfrage T9); Prüfpunkt P-R11.
 
 - Abschnitt 5.3 in 06: Rücklagenstand S. 92 (19.666,1 TEUR) gegenüber S. 769 (24.600,0 TEUR), Normen und Folgen; Prüfpunkt P-R12.
+
+- Abschnitt 5.3 in 06: Rücklagenstand S. 92 (19.666,1 TEUR) gegenüber S. 769 (24.600,0 TEUR); KomHVO §§ 1, 6, 22–24 am Wortlaut.
+- Über Chrome auf Christians PC: KVG aktuell (Stand 17.12.2025), KomHVO, Infra-SVG gelesen; LuKIFG, Art. 143h GG.
+  Wortlaut-Auszüge in `docs/recht/WORTLAUT_AUSZUEGE.md`. Abschnitt 5.4 (Sondervermögen, Anfrage T10).
+- **Korrektur:** § 98 Abs. 3 Satz 2 Nr. 2 KVG gilt erst ab 01.01.2028 (nicht 2026). Betrifft 5.1 und T9-Berichte.
+- **Neu:** § 99 Abs. 3 KVG (Kreisumlage) neu gefasst: gleichrangige Abwägung, Mindestausstattung über 9 Jahre. Betrifft T7.
 
 ## Befunde (an Koordinator)
 - `landesrecht.sachsen-anhalt.de` ist aus der Cloud gesperrt (TLS-Reset, wie Ratsinfo). Alle LSA-Fachgesetze außer KVG und FAG

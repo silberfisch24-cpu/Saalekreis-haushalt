@@ -253,6 +253,18 @@ def stellenplan(con):
             gs = s(f"bereich IN ('Kernverwaltung','Sondervermögen') AND stellenart='{teil}' AND zeilentyp='Detail'", jahr, art)
             out.append(_r("Abgleich", f"Stellenplan: Σ Teilpläne = Gesamtstellenplan ({teil}, {art} {jahr})", abs(tp - gs) <= 0.02,
                           f"Teilpläne {tp} / Gesamt {gs} (Differenz {round(tp - gs, 3)}; Rundung der Stellenanteile)"))
+    # Vermerke: Entdopplung nur S. 278–280 (Textlayer doppelt, Befund T4); echte Doppelvermerke sonst erhalten (Befund P)
+    def doppelt(t):
+        w = (t or "").split(); h = len(w) // 2
+        return bool(w) and len(w) % 2 == 0 and w[:h] == w[h:]
+    dop = collections.defaultdict(set)
+    for seite, h in con.execute("SELECT seite, hinweis FROM stelle WHERE hinweis IS NOT NULL"):
+        if doppelt(h):
+            dop["innen" if 278 <= seite <= 280 else "aussen"].add(seite)
+    out.append(_r("Extraktion", "Stellenplan-Anlage S. 278–280: Vermerke nicht doppelt aus dem Textlayer", not dop["innen"],
+                  f"Seiten mit Doppelung: {sorted(dop['innen'])}", dokument_id="HH2027_T1", seite=278))
+    out.append(_r("Extraktion", "Stellenplan: gedruckte Doppelvermerke erhalten (S. 173 21611, S. 248 36371)", {173, 248} <= dop["aussen"],
+                  f"Seiten mit zwei gleichlautenden Vermerken: {sorted(dop['aussen'])}", dokument_id="HH2027_T1", seite=173))
     # Nachwuchs/Projekt/befristet: Summenzeilen
     for teil in ("Projektstellen", "Befristete Stellen"):
         d = s(f"bereich='Nachwuchs' AND stellenart='{teil}' AND zeilentyp='Detail'", 2027, "Soll")
@@ -349,6 +361,39 @@ def befunde_quelle(con):
             out.append(_r("Druckfehler", f"Kennzahl S. {r['seite']} {r['tabelle']} „{r['zeile'] or '–'}“", False,
                           f"Druckbild „{r['roh']}“ keine gültige Zahl – Wert nicht übernommen", dokument_id=r["dokument_id"],
                           seite=int(r["seite"])))
+    # Befunde T3 (Jugendhilfe), je aus der DB nachgewiesen
+    kz = lambda s, k, j: con.execute("SELECT wert FROM kennzahl WHERE seite=? AND kennzahl LIKE ? AND jahr=?", (s, k, j)).fetchone()
+    a, b = kz(649, "durchschn. Aufwendungen für Hilfen je UMA%", 2029), kz(649, "Hilfen UMA - gesamt", 2030)
+    if a and b:
+        out.append(_r("Druckfehler", "Kennzahl 36332 „durchschn. Aufwendungen für Hilfen je UMA im Monat“", False,
+                      "Tabellenkopf der Zeile 2024–2029 statt 2025–2030 (übrige Zeilen 2025–2030); Wert 6.330 €/Monat passt "
+                      "nur 2026 zu Fallzahl und Aufwand (Befund T3)", dokument_id="HH2027_T1", seite=649))
+    for (s1, k1, s2, k2, jj, txt) in ((628, "Kinder, für die eine Erstattung%", 76, "Anzahl der Kinder im Jahresdurchschnitt%",
+                                        (2029, 2030), "Kita-Elternbeiträge Kinder"),
+                                       (625, "durchschn. Kosten je Zahlfall%", 74, "durchschn. Kosten je Zahlfall%", (2029,),
+                                        "UVG Kosten je Zahlfall")):
+        for j in jj:
+            x, y = kz(s1, k1, j), kz(s2, k2, j)
+            if x and y and abs(abs(x[0]) - abs(y[0])) > 0.5:
+                out.append(_r("Befund Quelle", f"{txt} {j}: Produktblatt S. {s1} ≠ Vorbericht S. {s2}", False,
+                              f"Produktblatt {abs(x[0]):,.2f} / Vorbericht {abs(y[0]):,.2f} (Befund T3)".replace(",", "X")
+                              .replace(".", ",").replace("X", "."), dokument_id="HH2027_T1", seite=s1))
+    # Befund 5 T3: Vorbericht S. 81 (Jugendhilfe) gegen Produktblätter, alle Jahre
+    for (s2, k2, s1, k1, txt) in (
+            (81, "Hilfen zur Erziehung - minderjährige%Pflegekinder: Aufwendungen", 645, "Aufwendungen - Pflegekinder - minderjährig",
+             "Pflegekinder minderjährig"),
+            (81, "Hilfen für junge Volljährige%Pflegekinder: Aufwendungen", 652, "Aufwendungen - Pflegekinder - volljährig",
+             "Pflegekinder volljährig"),
+            (81, "Inobhutnahmen%in Pflegefamilien: Aufwendungen", 655, "Aufwendungen - Inobhutnahmen in Pflegefamilien",
+             "Inobhutnahme in Pflegefamilien"),
+            (81, "Inobhutnahmen%im Heim: Aufwendungen", 655, "Aufwendungen - Inobhutnahmen in Einrichtungen",
+             "Inobhutnahme im Heim/Einrichtungen")):
+        for (j,) in con.execute("SELECT DISTINCT jahr FROM kennzahl WHERE seite=? AND kennzahl LIKE ? ORDER BY jahr", (s1, k1)):
+            x, y = kz(s1, k1, j), kz(s2, k2, j)
+            if x and y and abs(abs(x[0]) - abs(y[0])) > 0.5:
+                out.append(_r("Befund Quelle", f"{txt} {j}: Produktblatt S. {s1} ≠ Vorbericht S. {s2}", False,
+                              f"Aufwand Produktblatt {abs(x[0]):,.0f} € / Vorbericht {abs(y[0]):,.0f} € (Befund T3)".replace(",", ".")
+                              , dokument_id="HH2027_T1", seite=s1))
     # Annahme: Anl. 3 Anh. 2 nennt keine Einheit auf der Seite; Größenordnung und Vorlage sprechen für TEUR
     n = con.execute("SELECT COUNT(*), MIN(seite) FROM gemeinde_wert WHERE einheit='TEUR'").fetchone()
     out.append(_r("Annahme", "Anl. 3 Anh. 2 Gemeindewerte: Einheit TEUR", False,
@@ -609,10 +654,34 @@ def geografie_aufgabenart(con):
     return out
 
 
+def vorbericht_jugendhilfe(con):
+    """Vorbericht S. 81: Hilfeart insgesamt = Σ ambulant/stationär/Pflege bzw. Heim/Pflegefamilie (je Jahr und Merkmal)."""
+    out, bad, n = [], [], 0
+    rows = con.execute("""SELECT kennzahl, jahr, wert FROM kennzahl WHERE tabelle='Vorbericht Jugendhilfe' AND seite=81""").fetchall()
+    ges, teil = {}, collections.defaultdict(float)
+    for k, j, v in rows:
+        g, m = k.split(": ", 1)
+        if " – " in g:
+            teil[(g.split(" – ")[0], m, j)] += v
+        else:
+            ges[(g, m, j)] = v
+    for key, v in ges.items():
+        if key in teil:
+            n += 1
+            if abs(teil[key] - v) > 1.5:  # Druck auf volle Euro gerundet: je Teilbetrag ±0,5 €
+                bad.append((key, v, round(teil[key], 2)))
+    out.append(_r("Summenprüfung", "Vorbericht S. 81 Jugendhilfe: Hilfeart = Σ Unterarten (Erträge, Aufwendungen, Fallbestand; Rundung ±1,5 €)",
+                  n > 0 and not bad, f"{n} Summen geprüft, Abweichungen: {bad[:5]}", dokument_id="HH2027_T1", seite=81))
+    m = con.execute("""SELECT COUNT(*) FROM kennzahl WHERE tabelle='Vorbericht Jugendhilfe'""").fetchone()[0]
+    out.append(_r("Vollständigkeit", "Vorbericht Jugendhilfe S. 74/76/81: 54 Zeilen × 8 Jahre", m == 432, f"{m} Werte",
+                  dokument_id="HH2027_T1", seite=81))
+    return out
+
+
 def alle_pruefungen(con):
     res = []
     for fn in (ergebnisplan_identitaeten, summen_hierarchie, finanzplan_identitaeten, abgleich_vorlage, abgleich_anl2,
-               stellenplan, vollstaendigkeit, anlagen, anlagen_summen, massnahmen_zuordnung, aemter, geografie_aufgabenart,
+               stellenplan, vollstaendigkeit, anlagen, anlagen_summen, massnahmen_zuordnung, aemter, geografie_aufgabenart, vorbericht_jugendhilfe,
                befunde_quelle):
         res.extend(fn(con))
     return res

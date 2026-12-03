@@ -222,6 +222,10 @@ def finalize(rows):
         if "_gruppe" in r or r.get("_pending") is not None:
             continue
         r = {k: r.get(k) for k in FIELDS}
+        if r.get("erlaeuterung") and 278 <= int(r["seite"]) <= 280:
+            # Nur S. 278–280: dort stehen einzeilige Vermerke im Textlayer doppelt, im Druck einmal (Befund T4).
+            # Sonst nicht: z. B. S. 173 (21611) und S. 248 (36371) drucken zwei gleichlautende KU-Vermerke (Befund P).
+            r["erlaeuterung"] = entdoppeln(r["erlaeuterung"])
         if r["bereich"] == "Nachwuchs":
             r["funktion"], r["besoldung_eg"] = entdoppeln(r["funktion"]), entdoppeln(r["besoldung_eg"])
         elif r["zeilentyp"] == "Summe":

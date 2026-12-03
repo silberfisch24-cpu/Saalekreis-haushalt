@@ -12,7 +12,7 @@ und den Betrag im Druckbild enthält.
 | Anlagen zum Vorbericht / Übersichten | 2.915 | 200 | 200 | 0 |
 | Anl. 2 Änderungen zum Entwurf | 75 | 75 | 75 | 0 |
 | Stellenplan | 4.874 | 200 | 200 | 0 |
-| Kennzahlen (Produktblätter. Vorbericht) | 3.008 | 200 | 199 | 1 |
+| Kennzahlen (Produktblätter. Vorbericht) | 3.440 | 200 | 199 | 1 |
 | Gemeinden (Anl. 3 Anh. 2) | 180 | 180 | 179 | 1 |
 | **Summe** | | **1350** | **1348** | **2** |
 

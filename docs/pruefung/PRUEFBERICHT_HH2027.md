@@ -449,6 +449,12 @@ Netto 0 in allen Jahren ✓. Das Volumen 2027 von **1.395,2 TEUR** ist die Summe
 - **Empfehlung:** Die Einstufung von Thread R zu § 98 Abs. 3 Nr. 2 und § 100 Abs. 3 (zitiert in A1 Nr. 3 und A2 Abschnitt 3)
   steht noch nicht in `docs/06_RECHTSGRUNDLAGEN.md`. R sollte sie dort festhalten, damit der Verweis belegbar bleibt.
 
+## 15. Gesamtreview Projektstand (03.12.2026, `main` auf `861bb4a`)
+
+Eigener Bericht: [`GESAMTREVIEW_2026-12-03.md`](GESAMTREVIEW_2026-12-03.md). Ergebnis: Datenbasis bestätigt (200/200
+Zufallswerte, Kernzahlen, 131 Prüfungen grün, alle Generatoren reproduzierbar, Atlas = `main`). Kritisch: Rücklage zu Beginn
+2027 auf S. 92 und S. 769 verschieden (P-24). Stichprobe: `werkzeuge/gesamtreview_stichprobe.py`.
+
 ## Werkzeuge (Reproduktion)
 
 Aus einem Checkout von PR #6 (DB und PDFs), z. B.:

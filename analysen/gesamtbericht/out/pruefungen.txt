@@ -50,3 +50,11 @@ OK  Faktencheck-Zitat Produkt 36332 HH2027_T1 S. 81
 OK  Faktencheck-Zitat Produkt 42111 HH2027_T1 S. 57
 OK  Faktencheck-Zitat Produkt 53711 HH2027_T1 S. 89
 OK  Faktencheck-Zitat Produkt 54711 HH2027_T1 S. 69
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2024: 5,481,490.00 / 5,481,490.00 / 5,481,490.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2025: 11,501,800.00 / 11,501,800.00 / 11,501,800.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2026: -35,456,100.00 / -35,456,100.00 / -35,456,100.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2027: -39,688,600.00 / -39,688,600.00 / -39,688,600.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2028: -48,645,800.00 / -48,645,800.00 / -48,645,800.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2029: -64,066,800.00 / -64,066,800.00 / -64,066,800.00
+OK  Produkte HH 2027 im HH 2026 vorhanden: 147 von 147
+HINWEIS Produkte nur im HH 2026: 31332 (Ergebnis 2024: 6,037.80), 31352 (Ergebnis 2024: 2,307.71)

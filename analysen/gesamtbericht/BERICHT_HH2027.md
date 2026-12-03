@@ -1,8 +1,8 @@
 # Haushalt 2027 von oben nach unten – Textbericht
 
-> **Thread T8** · maschinell erzeugt mit `python3 -I analysen/gesamtbericht/erzeuge_bericht.py` aus `db/haushalt.sqlite` (SHA-256 607176e1417b…). Planjahr 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vergleichsspalten des Plans: 2025 Ergebnis · 2026 Ansatz · 2027 Ansatz · 2028–2030 Finanzplanung. Keine Vorjahrespläne (E-007).
+> **Thread T8** · maschinell erzeugt mit `python3 -I analysen/gesamtbericht/erzeuge_bericht.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). Planjahr 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vergleichsspalten des Plans: 2025 Ergebnis · 2026 Ansatz · 2027 Ansatz · 2028–2030 Finanzplanung. Vorjahresplan: HH 2026 (Planstand Beschluss, `HH2026_T1`, `db/haushalt_2026.sqlite`) für das Ergebnis 2024, den Ansatz 2025 (Plan-Ist) und die Finanzplanung 2027 (wandernde Finanzplanung) (E-007).
 >
-> **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I). Beträge in TEUR, wenn nicht anders angegeben. Ergebnis = Zeile 25 des Teilergebnisplans (nach interner Leistungsverrechnung); negativ = Zuschussbedarf.
+> **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); „HH2026_T1 S.“ = PDF-Seite im HH 2026. Beträge in TEUR, wenn nicht anders angegeben. Ergebnis = Zeile 25 des Teilergebnisplans (nach interner Leistungsverrechnung); negativ = Zuschussbedarf.
 >
 > **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 (begründete Annahme) · **[Muster]** = regelbasierter Hinweis nach E-011, kein Urteil · **[KI]** = KI-Einschätzung, nur in Abschnitt 6, nicht Teil der Datenbasis. Die politische Bewertung bleibt Christian vorbehalten.
 >
@@ -10,30 +10,33 @@
 
 ## Auf einen Blick
 
-1. **Defizit in allen Planjahren.** Nach einem Überschuss von 28,7 Mio. EUR im Ist 2025 plant der Kreis 2026 einen Fehlbetrag von 38,1 Mio. EUR, 2027 einen **Fehlbetrag von 35,0 Mio. EUR** und 2030 einen Fehlbetrag von 48,0 Mio. EUR (S. 120). Von 2028 bis 2030 summieren sich die Fehlbeträge auf 133,2 Mio. EUR [R].
+1. **Defizit in allen Planjahren.** Nach einem Überschuss von 5,5 Mio. EUR im Ist 2024 (HH2026_T1 S. 128) und einem Überschuss von 28,7 Mio. EUR im Ist 2025 plant der Kreis 2026 einen Fehlbetrag von 38,1 Mio. EUR, 2027 einen **Fehlbetrag von 35,0 Mio. EUR** und 2030 einen Fehlbetrag von 48,0 Mio. EUR (S. 120). Von 2028 bis 2030 summieren sich die Fehlbeträge auf 133,2 Mio. EUR [R].
 2. **Die Rücklage reicht nach Plan nicht für 2027.** Die ordentliche Rücklage liegt voraussichtlich bei 19.666,1 TEUR zum 31.12.2026; nur mit einer erhofften Ergebnisverbesserung 2026 von ca. 10 Mio. EUR stünden ca. 30 Mio. EUR zur Verfügung (S. 92). Gegenüber dem Defizit 2027 von 35.019,9 TEUR fehlen damit 15.353,8 TEUR ohne bzw. rund 5.020 TEUR mit dieser Annahme [R]. Die Verwaltung schreibt selbst, der Ausgleich „wäre … zunächst nicht vollständig gesichert“ (S. 26).
 3. **Liquidität kippt 2028.** Der Finanzmittelbestand am Jahresende sinkt von 31,7 Mio. EUR (2027) auf −7,2 Mio. EUR (2028) und erreicht 2030 **−85,1 Mio. EUR** (S. 122). Der Höchstbetrag der Liquiditätskredite in der Satzung 2027 beträgt 20,0 Mio. EUR (S. 9).
 4. **Teilhaushalte** [R]: Gegenüber 2026 braucht der Kreis 2027 vor allem in 07 Jugend (+4,1 Mio. EUR), 04 Schulen und Sport (+3,9 Mio. EUR), 02 Interner Service (+3,9 Mio. EUR) mehr Zuschuss. Besser fallen vor allem 10 Zentrale Finanzleistungen (+13,7 Mio. EUR) und 09 Räumliche Planung (+1,6 Mio. EUR) aus (Ergebnis Z. 25, Abschnitt 2).
 5. **Kreisumlage schwankt stark.** Sie betrug 2025 im Ist 177,1 Mio. EUR, ist 2026 mit 109,9 Mio. EUR angesetzt und 2027 mit **123,7 Mio. EUR**, bei unveränderten Hebesätzen (S. 765, S. 28). Für 2028 und 2029 plant der Kreis je 116,0 Mio. EUR, für 2030 125,0 Mio. EUR. Die Schwankung geht auf den Leuna-Effekt zurück (S. 29; Vertiefung T7).
 6. **Investitionen steigen deutlich.** Die Auszahlungen steigen von 22,2 Mio. EUR (2026) auf **33,4 Mio. EUR** (2027) und 2028 auf 43,3 Mio. EUR. 2027 nimmt der Kreis 12,0 Mio. EUR Kredit auf und tilgt 3,6 Mio. EUR (S. 121).
-7. **Musterprüfung** [Muster]: 76 regelbasierte Hinweise, u. a. 34 × Plan weit vom Ist, 12 × Spitze im Planjahr, 13 × schleichend, 3 × Delle im Vorjahresansatz, 2 × Vorzeichenwechsel, 2 × neu, 9 × weggefallen, 1 × Finanzplanung eingefroren (Abschnitt 3, `out/auffaelligkeiten.csv`).
+7. **Ergebnis 2025 besser als geplant, Finanzplanung verschoben.** Der HH 2026 hatte für 2025 einen Überschuss von 11,5 Mio. EUR angesetzt (HH2026_T1 S. 128), der HH 2027 weist als Ergebnis einen Überschuss von 28,7 Mio. EUR aus (S. 120), 17,2 Mio. EUR mehr [R]. Die Finanzplanung des HH 2026 sah Fehlbeträge von 39,7 (2027), 48,6 (2028) und 64,1 Mio. EUR (2029) vor; der HH 2027 plant für dieselben Jahre 35,0, 40,5 und 44,7 Mio. EUR [R]. Den Ansatz 2026 hat der 1. Nachtrag von 35,5 auf 38,1 Mio. EUR Fehlbetrag erhöht (S. 22).
+8. **Musterprüfung** [Muster]: 145 regelbasierte Hinweise, u. a. 34 × Plan weit vom Ist, 12 × Spitze im Planjahr, 13 × schleichend, 3 × Delle im Vorjahresansatz, 2 × Vorzeichenwechsel, 2 × neu, 9 × weggefallen, 1 × Finanzplanung eingefroren, 31 × Plan-Ist-Abweichung, 38 × Planverschiebung (Abschnitt 3, `out/auffaelligkeiten.csv`).
 
 ## 1 Gesamthaushalt
 
 ### 1.1 Ergebnisplan (S. 120)
 
-| Mio. EUR | 2025 Ist | 2026 | **2027** | 2030 | Δ 2026 zu 2027 | Δ 2027 zu 2030 |
-|---|---:|---:|---:|---:|---:|---:|
-| Z. 2 Zuwendungen und allgemeine Umlagen | 374,2 | 340,5 | 354,3 | 358,1 | +13,8 (+4,0 %) | +3,8 (+1,1 %) |
-| Z. 5 privatrechtl. Entgelte, Kostenerstattungen | 75,2 | 77,0 | 77,8 | 81,1 | +0,8 (+1,0 %) | +3,2 (+4,1 %) |
-| **Z. 9 Ordentliche Erträge** | 499,5 | 465,6 | **480,3** | 491,7 | +14,6 (+3,1 %) | +11,4 (+2,4 %) |
-| Z. 10 Personalaufwendungen | 73,8 | 79,3 | 81,8 | 87,2 | +2,5 (+3,2 %) | +5,3 (+6,5 %) |
-| Z. 12 Aufwendungen für Sach- und Dienstleistungen | 55,2 | 57,9 | 59,4 | 54,1 | +1,5 (+2,7 %) | −5,4 (−9,0 %) |
-| Z. 13 Transferaufwendungen | 187,7 | 198,1 | 202,1 | 216,5 | +4,0 (+2,0 %) | +14,4 (+7,1 %) |
-| Z. 14 sonstige ordentliche Aufwendungen | 135,2 | 151,0 | 153,0 | 155,5 | +2,0 (+1,3 %) | +2,6 (+1,7 %) |
-| Z. 16 bilanzielle Abschreibungen | 15,4 | 16,7 | 18,0 | 23,9 | +1,2 (+7,2 %) | +6,0 (+33,3 %) |
-| **Z. 17 Ordentliche Aufwendungen** | 470,8 | 503,8 | **515,3** | 539,6 | +11,5 (+2,3 %) | +24,3 (+4,7 %) |
-| **Z. 22 Jahresergebnis** | 28,7 | −38,1 | **−35,0** | −48,0 | +3,1 (+8,1 %) | −13,0 (−37,0 %) |
+| Mio. EUR | 2024 Ist¹ | 2025 Ist | 2026 | **2027** | 2030 | Δ 2026 zu 2027 | Δ 2027 zu 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Z. 2 Zuwendungen und allgemeine Umlagen | 323,7 | 374,2 | 340,5 | 354,3 | 358,1 | +13,8 (+4,0 %) | +3,8 (+1,1 %) |
+| Z. 5 privatrechtl. Entgelte, Kostenerstattungen | 73,9 | 75,2 | 77,0 | 77,8 | 81,1 | +0,8 (+1,0 %) | +3,2 (+4,1 %) |
+| **Z. 9 Ordentliche Erträge** | 439,4 | 499,5 | 465,6 | **480,3** | 491,7 | +14,6 (+3,1 %) | +11,4 (+2,4 %) |
+| Z. 10 Personalaufwendungen | 68,4 | 73,8 | 79,3 | 81,8 | 87,2 | +2,5 (+3,2 %) | +5,3 (+6,5 %) |
+| Z. 12 Aufwendungen für Sach- und Dienstleistungen | 46,0 | 55,2 | 57,9 | 59,4 | 54,1 | +1,5 (+2,7 %) | −5,4 (−9,0 %) |
+| Z. 13 Transferaufwendungen | 172,3 | 187,7 | 198,1 | 202,1 | 216,5 | +4,0 (+2,0 %) | +14,4 (+7,1 %) |
+| Z. 14 sonstige ordentliche Aufwendungen | 134,3 | 135,2 | 151,0 | 153,0 | 155,5 | +2,0 (+1,3 %) | +2,6 (+1,7 %) |
+| Z. 16 bilanzielle Abschreibungen | 12,3 | 15,4 | 16,7 | 18,0 | 23,9 | +1,2 (+7,2 %) | +6,0 (+33,3 %) |
+| **Z. 17 Ordentliche Aufwendungen** | 433,9 | 470,8 | 503,8 | **515,3** | 539,6 | +11,5 (+2,3 %) | +24,3 (+4,7 %) |
+| **Z. 22 Jahresergebnis** | 5,5 | 28,7 | −38,1 | **−35,0** | −48,0 | +3,1 (+8,1 %) | −13,0 (−37,0 %) |
+
+¹ Ergebnis 2024 laut HH 2026 (HH2026_T1 S. 128); alle anderen Spalten laut HH 2027.
 
 **Strukturkennzahlen 2027** [R]: Personalaufwand 15,9 % der ordentlichen Aufwendungen (2025: 15,7 %, 2030: 16,2 %); Transferaufwand 39,2 %; Aufwandsdeckung durch Erträge 93,2 % (2030: 91,1 %); Kreisumlage 25,7 % der ordentlichen Erträge.
 
@@ -73,20 +76,57 @@ Ergebniswirkung (+ = entlastet den Haushalt, − = belastet). Summe über alle P
 - Liquiditätskredite sind ab dem Betrag von einem Fünftel der laufenden Einzahlungen genehmigungspflichtig (§ 110 Abs. 3 KVG LSA, `docs/06_RECHTSGRUNDLAGEN.md` A.7). 2030: ein Fünftel von 473,5 Mio. EUR = 94,7 Mio. EUR, Fehlbestand 85,1 Mio. EUR [R].
 - Ist der Haushalt nicht ausgeglichen, verlangt § 100 Abs. 3 KVG LSA ein Haushaltskonsolidierungskonzept (06, A.4). Der Vorbericht: „Die mittelfristige Finanzplanung bis zum HHJ 2030 ist in den Erträgen und Aufwendungen nicht ausgeglichen.“ (S. 92); im Jahr 2027 keine allgemeine Deckungsreserve (S. 92).
 
+### 1.4 Planung im Zeitvergleich: Plan-Ist 2025 und wandernde Finanzplanung [R]
+
+Verglichen werden die Planspalten zweier Haushalte: HH 2026 (Planstand Beschluss, HH2026_T1) und HH 2027 (Planstand Vorlage, HH2027_T1). Das Ergebnis 2025 ist die Spalte „Ergebnis des Vorvorjahres“ im HH 2027, das Ergebnis 2024 die entsprechende Spalte im HH 2026; Jahresabschlüsse sind nicht eingerechnet. Ein Plan-Ist-Vergleich 2024 folgt mit dem HH 2025 (T2).
+
+| Mio. EUR | 2024 Ergebnis | 2025 Ansatz (HH 2026) | 2025 Ergebnis (HH 2027) | Plan-Ist 2025 | 2026 Ansatz (HH 2026) | 2026 Ansatz (HH 2027) |
+|---|---:|---:|---:|---:|---:|---:|
+| Erträge (Z. 9) | 439,4 | 493,8 | 499,5 | +5,7 | 461,6 | 465,6 |
+| Aufwendungen (Z. 17) | 433,9 | 482,3 | 470,8 | +11,5 | 497,0 | 503,8 |
+| Jahresergebnis (Z. 22) | 5,5 | 11,5 | 28,7 | +17,2 | −35,5 | −38,1 |
+
+| Mio. EUR | Erträge HH 2026 | Erträge HH 2027 | Aufwand HH 2026 | Aufwand HH 2027 | Ergebnis HH 2026 | Ergebnis HH 2027 | Verschiebung |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 463,2 | 480,3 | 502,9 | 515,3 | −39,7 | −35,0 | +4,7 |
+| 2028 | 468,6 | 479,7 | 517,3 | 520,2 | −48,6 | −40,5 | +8,1 |
+| 2029 | 458,9 | 481,9 | 523,0 | 526,6 | −64,1 | −44,7 | +19,4 |
+
+Belege: HH2026_T1 S. 128; HH 2027 S. 120; 1. Nachtrag 2026: S. 22. Plan-Ist und Verschiebung als Wirkung auf das Ergebnis: + = günstiger für den Kreishaushalt (bei Aufwendungen: weniger Aufwand als geplant).
+
+Das Ergebnis 2025 fiel um 17,2 Mio. EUR günstiger aus als geplant: Die Erträge lagen um 5,7 Mio. EUR über dem Ansatz, die Aufwendungen um 11,5 Mio. EUR unter dem Ansatz [R].
+
+Am stärksten weichen die Teilhaushalte 09 Räumliche Planung (+4,5 Mio. EUR), 02 Interner Service (+3,5 Mio. EUR), 06 Soziales (+3,1 Mio. EUR) ab (Tabelle) [R].
+
+| TH | 2024 Ergebnis | 2025 Ansatz | 2025 Ergebnis | Plan-Ist 2025 | 2027 FP (HH 2026) | 2027 Ansatz | Verschiebung 2027 | Beleg HH 2026 |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 01 Verwaltungssteuerung | −3.611,4 | −8.350,5 | −5.690,0 | **+2.660,5** | −4.179,3 | −3.825,6 | **+353,7** | S. 294–309 |
+| 02 Interner Service | −13.718,2 | −17.169,8 | −13.667,7 | **+3.502,1** | −18.847,7 | −22.701,6 | **−3.853,9** | S. 315–355 |
+| 03 Sicherheit und Ordnung | −4.388,3 | −4.356,8 | −4.815,3 | **−458,5** | −5.286,3 | −5.090,0 | +196,3 | S. 362–374 |
+| 04 Schulen und Sport | −33.825,8 | −41.083,9 | −38.582,6 | **+2.501,3** | −41.661,9 | −46.837,9 | **−5.176,0** | S. 383–510 |
+| 05 Kultur | −7.377,5 | −8.716,0 | −7.497,4 | **+1.218,6** | −7.939,7 | −8.332,8 | **−393,1** | S. 476–536 |
+| 06 Soziales | −36.500,0 | −44.717,9 | −41.626,6 | **+3.091,3** | −48.616,1 | −47.633,8 | **+982,3** | S. 544–627 |
+| 07 Jugend | −54.856,1 | −61.423,7 | −62.156,5 | **−732,8** | −69.379,2 | −73.991,5 | **−4.612,3** | S. 635–683 |
+| 08 Gesundheit | −5.462,6 | −6.304,1 | −6.233,9 | +70,2 | −7.072,5 | −7.171,4 | −98,9 | S. 690–712 |
+| 09 Räumliche Planung | −19.556,4 | −28.944,7 | −24.419,5 | **+4.525,2** | −21.941,4 | −21.188,1 | **+753,3** | S. 719–764 |
+| 10 Zentrale Finanzleistungen | 184.769,3 | 232.569,2 | 233.386,5 | **+817,3** | 185.235,5 | 201.752,8 | **+16.517,3** | S. 769, 771 |
+
+TEUR, Ergebnis Z. 25; fett = Abweichung ≥ 250 TEUR. Werte des HH 2026 als Summe der Produkte in der Zuordnung des HH 2027; 26311, 26312, 26313 wechseln von 04 zu 05. Die Produkte mit den größten Abweichungen stehen in Abschnitt 3 (Muster „Plan-Ist-Abweichung“ und „Planverschiebung“).
+
 ## 2 Teilhaushalte
 
-| TH | Bezeichnung | 2025 Ist | 2026 | **2027** | 2030 | Δ 2026 zu 2027 | Δ 2027 zu 2030 | Inv.-Saldo 2027 | Beleg |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 01 | Verwaltungssteuerung | −5.690,0 | −4.056,5 | **−3.825,6** | −4.019,5 | +230,9 (+5,7 %) | −193,9 | 0,0 | S. 282 |
-| 02 | Interner Service, Finanzmanagement, Kommunala | −13.667,7 | −18.778,3 | **−22.701,6** | −23.681,3 | −3.923,3 (−20,9 %) | −979,7 | −1.000,0 | S. 304 |
-| 03 | Sicherheit und Ordnung, Verkehrsangelegenheit | −4.815,3 | −5.025,1 | **−5.090,0** | −5.631,7 | −64,9 (−1,3 %) | −541,7 | −866,0 | S. 350 |
-| 04 | Schulen und Sport | −38.582,6 | −42.899,0 | **−46.837,9** | −40.572,7 | −3.938,9 (−9,2 %) | +6.265,2 | −7.625,3 | S. 370 |
-| 05 | Kultur | −7.497,4 | −8.045,6 | **−8.332,8** | −9.958,7 | −287,2 (−3,6 %) | −1.625,9 | −743,5 | S. 495 |
-| 06 | Soziales | −41.626,6 | −47.974,8 | **−47.633,8** | −49.855,5 | +341,0 (+0,7 %) | −2.221,7 | 0,0 | S. 536 |
-| 07 | Jugend | −62.156,5 | −69.865,1 | **−73.991,5** | −84.997,6 | −4.126,4 (−5,9 %) | −11.006,1 | 0,0 | S. 623 |
-| 08 | Gesundheit, Veterinär- und Lebensmittelüberwa | −6.233,9 | −6.772,5 | **−7.171,4** | −7.655,8 | −398,9 (−5,9 %) | −484,4 | −1,1 | S. 678 |
-| 09 | Räumliche Planung, Bauen und Umwelt | −24.419,5 | −22.760,5 | **−21.188,1** | −23.441,5 | +1.572,4 (+6,9 %) | −2.253,4 | −7.853,9 | S. 709 |
-| 10 | Zentrale Finanzleistungen | 233.386,5 | 188.065,1 | **201.752,8** | 201.839,6 | +13.687,7 (+7,3 %) | +86,8 | 4.176,1 | S. 762 |
+| TH | Bezeichnung | 2024 Ist | 2025 Ist | 2026 | **2027** | 2030 | Δ 2026 zu 2027 | Δ 2027 zu 2030 | Inv.-Saldo 2027 | Beleg |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 01 | Verwaltungssteuerung | −3.611,4 | −5.690,0 | −4.056,5 | **−3.825,6** | −4.019,5 | +230,9 (+5,7 %) | −193,9 | 0,0 | S. 282; HH2026_T1 S. 294–309 |
+| 02 | Interner Service, Finanzmanagement, Kommunala | −13.718,2 | −13.667,7 | −18.778,3 | **−22.701,6** | −23.681,3 | −3.923,3 (−20,9 %) | −979,7 | −1.000,0 | S. 304; HH2026_T1 S. 315–355 |
+| 03 | Sicherheit und Ordnung, Verkehrsangelegenheit | −4.388,3 | −4.815,3 | −5.025,1 | **−5.090,0** | −5.631,7 | −64,9 (−1,3 %) | −541,7 | −866,0 | S. 350; HH2026_T1 S. 362–374 |
+| 04 | Schulen und Sport | −33.825,8 | −38.582,6 | −42.899,0 | **−46.837,9** | −40.572,7 | −3.938,9 (−9,2 %) | +6.265,2 | −7.625,3 | S. 370; HH2026_T1 S. 383–510 |
+| 05 | Kultur | −7.377,5 | −7.497,4 | −8.045,6 | **−8.332,8** | −9.958,7 | −287,2 (−3,6 %) | −1.625,9 | −743,5 | S. 495; HH2026_T1 S. 476–536 |
+| 06 | Soziales | −36.500,0 | −41.626,6 | −47.974,8 | **−47.633,8** | −49.855,5 | +341,0 (+0,7 %) | −2.221,7 | 0,0 | S. 536; HH2026_T1 S. 544–627 |
+| 07 | Jugend | −54.856,1 | −62.156,5 | −69.865,1 | **−73.991,5** | −84.997,6 | −4.126,4 (−5,9 %) | −11.006,1 | 0,0 | S. 623; HH2026_T1 S. 635–683 |
+| 08 | Gesundheit, Veterinär- und Lebensmittelüberwa | −5.462,6 | −6.233,9 | −6.772,5 | **−7.171,4** | −7.655,8 | −398,9 (−5,9 %) | −484,4 | −1,1 | S. 678; HH2026_T1 S. 690–712 |
+| 09 | Räumliche Planung, Bauen und Umwelt | −19.556,4 | −24.419,5 | −22.760,5 | **−21.188,1** | −23.441,5 | +1.572,4 (+6,9 %) | −2.253,4 | −7.853,9 | S. 709; HH2026_T1 S. 719–764 |
+| 10 | Zentrale Finanzleistungen | 184.769,3 | 233.386,5 | 188.065,1 | **201.752,8** | 201.839,6 | +13.687,7 (+7,3 %) | +86,8 | 4.176,1 | S. 762; HH2026_T1 S. 769, 771 |
 
 Summe der Teilhaushalte = Jahresergebnis des Gesamtergebnisplans in allen Spalten [R, `out/pruefungen.txt`]. Δ-Vorzeichen: + = Verbesserung für den Kreishaushalt. Inv.-Saldo = Saldo Investitionstätigkeit des Teilfinanzplans.
 
@@ -94,21 +134,21 @@ Summe der Teilhaushalte = Jahresergebnis des Gesamtergebnisplans in allen Spalte
 
 ### 2.1 Teilhaushalt 01 – Verwaltungssteuerung
 
-Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 231 TEUR auf 3,8 Mio. EUR (Vorjahr 4,1 Mio. EUR, −6 %; S. 282). Den Rückgang tragen vor allem Verwaltungssteuerung, Kreistag (11111) (−148 TEUR) und Rechnungsprüfung (11122) (−91 TEUR), jeweils vor allem durch weniger Personalaufwand (S. 286, 296). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,0 Mio. EUR (+5 %), vor allem durch Verwaltungssteuerung, Kreistag (11111) (+88 TEUR, mehr Personalaufwand, S. 286). Auffällig [Muster] bei Wirtschaftliche Unternehmen (57311): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 86 TEUR und 2027 ein Zuschussbedarf von 56 TEUR (S. 301).
+Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 231 TEUR auf 3,8 Mio. EUR (Vorjahr 4,1 Mio. EUR, −6 %; S. 282). Den Rückgang tragen vor allem Verwaltungssteuerung, Kreistag (11111) (−148 TEUR) und Rechnungsprüfung (11122) (−91 TEUR), jeweils vor allem durch weniger Personalaufwand (S. 286, 296). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,0 Mio. EUR (+5 %), vor allem durch Verwaltungssteuerung, Kreistag (11111) (+88 TEUR, mehr Personalaufwand, S. 286). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 3,6 Mio. EUR (HH2026_T1 S. 294–309), im Ergebnis 2025 5,7 Mio. EUR; der Ansatz 2027 liegt um 214 TEUR über dem Wert von 2024 (+6 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 2,7 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 8,4 Mio. EUR angesetzt (HH2026_T1 S. 294–309), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 5,7 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 4,2 Mio. EUR vor (HH2026_T1 S. 294–309); der Ansatz 2027 fällt um 354 TEUR günstiger aus. Auffällig [Muster] bei Wirtschaftliche Unternehmen (57311): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 86 TEUR und 2027 ein Zuschussbedarf von 56 TEUR. Der Ansatz 2025 lag dagegen um 2,7 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 309); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 301).
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
 - 01-1 Stabsstelle Landrat / Beteiligungen: **teilweise** (S. 44)
 - 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA: **bestätigt** (S. 45)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 01-1 Stabsstelle Landrat / Beteiligungen | 4 | −2.705,9 | **−2.529,5** | +176,4 | −2.625,6 | teilweise |
-| 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftr | 2 | −1.350,6 | **−1.296,1** | +54,5 | −1.393,9 | bestätigt |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 01-1 Stabsstelle Landrat / Beteiligungen | 4 | −2.196,0 | −2.705,9 | **−2.529,5** | +176,4 | −2.625,6 | teilweise |
+| 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftr | 2 | −1.415,4 | −1.350,6 | **−1.296,1** | +54,5 | −1.393,9 | bestätigt |
 
-**Amt 01-1 Stabsstelle Landrat / Beteiligungen.** Der Zuschussbedarf des Amts sinkt 2027 um 176 TEUR auf 2,5 Mio. EUR (Vorjahr 2,7 Mio. EUR, −7 %; S. 286–301). Den Rückgang tragen vor allem Verwaltungssteuerung, Kreistag (11111) (−148 TEUR) und Wirtschaftliche Unternehmen (57311) (−30 TEUR), jeweils vor allem durch weniger Personalaufwand (S. 286, 301). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 2,6 Mio. EUR). Auffällig [Muster] bei Wirtschaftliche Unternehmen (57311): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 86 TEUR und 2027 ein Zuschussbedarf von 56 TEUR (S. 301).
+**Amt 01-1 Stabsstelle Landrat / Beteiligungen.** Der Zuschussbedarf des Amts sinkt 2027 um 176 TEUR auf 2,5 Mio. EUR (Vorjahr 2,7 Mio. EUR, −7 %; S. 286–301). Den Rückgang tragen vor allem Verwaltungssteuerung, Kreistag (11111) (−148 TEUR) und Wirtschaftliche Unternehmen (57311) (−30 TEUR), jeweils vor allem durch weniger Personalaufwand (S. 286, 301). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 2,6 Mio. EUR). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 2,2 Mio. EUR (HH2026_T1 S. 294–309), im Ergebnis 2025 4,3 Mio. EUR; der Ansatz 2027 liegt um 334 TEUR über dem Wert von 2024 (+15 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 2,7 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 6,9 Mio. EUR angesetzt (HH2026_T1 S. 294–309), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 4,3 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 2,8 Mio. EUR vor (HH2026_T1 S. 294–309); der Ansatz 2027 fällt um 234 TEUR günstiger aus. Auffällig [Muster] bei Wirtschaftliche Unternehmen (57311): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 86 TEUR und 2027 ein Zuschussbedarf von 56 TEUR. Der Ansatz 2025 lag dagegen um 2,7 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 309); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 301).
 
-**Amt 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA.** Der Zuschussbedarf des Amts sinkt 2027 leicht um 55 TEUR auf 1,3 Mio. EUR (Vorjahr 1,4 Mio. EUR, −4 %, unter der Relevanzschwelle; S. 289, 296). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,4 Mio. EUR (+8 %), vor allem durch Rechnungsprüfung (11122) (+75 TEUR, mehr Personalaufwand, S. 296).
+**Amt 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA.** Der Zuschussbedarf des Amts sinkt 2027 leicht um 55 TEUR auf 1,3 Mio. EUR (Vorjahr 1,4 Mio. EUR, −4 %, unter der Relevanzschwelle; S. 289, 296). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,4 Mio. EUR (+8 %), vor allem durch Rechnungsprüfung (11122) (+75 TEUR, mehr Personalaufwand, S. 296). Über die Jahre sinkt der Zuschussbedarf: Im Ergebnis 2024 betrug er 1,4 Mio. EUR (HH2026_T1 S. 297, 304), im Ergebnis 2025 1,4 Mio. EUR; der Ansatz 2027 liegt um 119 TEUR unter dem Wert von 2024 (−8 %) [R]. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 1,4 Mio. EUR vor (HH2026_T1 S. 297, 304); der Ansatz 2027 fällt um 120 TEUR günstiger aus.
 
 *Faktencheck Amt 01-1:*
 
@@ -118,20 +158,20 @@ Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 231 TEUR auf 3,8 Mio. EUR (Vorj
 
 **Produkte mit relevanter Veränderung** (2 von 6; größte 2, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Verwaltungssteuerung, Kreistag (11111)** | −1.962,5 | −1.815,0 | +147,5 | −1.902,6 | relevant | S. 286 |
-| **Rechnungsprüfung (11122)** | −1.026,9 | −935,7 | +91,2 | −1.010,3 | relevant | S. 296 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Verwaltungssteuerung, Kreistag (11111)** | −1.684,7 | −1.962,5 | −1.815,0 | +147,5 | −1.902,6 | relevant | S. 286 |
+| **Rechnungsprüfung (11122)** | −1.089,1 | −1.026,9 | −935,7 | +91,2 | −1.010,3 | relevant | S. 296 |
 
-**Auffälligkeiten** [Muster] (1 Hinweise zu 1 Produkten/Konten, die wichtigsten 1; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (2 Hinweise zu 1 Produkten/Konten, die wichtigsten 1; alle in `out/auffaelligkeiten.csv`):
 
-- *Plan weit vom Ist* bei Wirtschaftliche Unternehmen (57311): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 86 TEUR und 2027 ein Zuschussbedarf von 56 TEUR (S. 301).
+- *Plan weit vom Ist* bei Wirtschaftliche Unternehmen (57311): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 86 TEUR und 2027 ein Zuschussbedarf von 56 TEUR. Der Ansatz 2025 lag dagegen um 2,7 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 309); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 301).
 
 ### 2.2 Teilhaushalt 02 – Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten
 
-Der Zuschussbedarf im Teilhaushalt steigt 2027 um 3,9 Mio. EUR auf 22,7 Mio. EUR (Vorjahr 18,8 Mio. EUR, +21 %; S. 304). Den Anstieg tragen vor allem Personalmanagement (11141) (+3,0 Mio. EUR) und Informationsverarbeitung (11161) (+1,5 Mio. EUR), jeweils vor allem durch mehr Personalaufwand (S. 316, 325). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 23,7 Mio. EUR (+4 %), vor allem durch Informationsverarbeitung (11161) (+627 TEUR, S. 325). Auffällig [Muster] bei Informationsverarbeitung (11161): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 4,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,8 Mio. EUR und 2027 ein Zuschussbedarf von 9,4 Mio. EUR (S. 325).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 3,9 Mio. EUR auf 22,7 Mio. EUR (Vorjahr 18,8 Mio. EUR, +21 %; S. 304). Den Anstieg tragen vor allem Personalmanagement (11141) (+3,0 Mio. EUR) und Informationsverarbeitung (11161) (+1,5 Mio. EUR), jeweils vor allem durch mehr Personalaufwand (S. 316, 325). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 23,7 Mio. EUR (+4 %), vor allem durch Informationsverarbeitung (11161) (+627 TEUR, S. 325). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 13,7 Mio. EUR (HH2026_T1 S. 315–355), im Ergebnis 2025 13,7 Mio. EUR; der Ansatz 2027 liegt um 9,0 Mio. EUR über dem Wert von 2024 (+65 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 3,5 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 17,2 Mio. EUR angesetzt (HH2026_T1 S. 315–355), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 13,7 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 18,8 Mio. EUR vor (HH2026_T1 S. 315–355); der Ansatz 2027 fällt um 3,9 Mio. EUR ungünstiger aus. Auffällig [Muster] bei Informationsverarbeitung (11161): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 4,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,8 Mio. EUR und 2027 ein Zuschussbedarf von 9,4 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 2,2 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 333) [R] (S. 325).
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
@@ -141,62 +181,62 @@ Der Zuschussbedarf im Teilhaushalt steigt 2027 um 3,9 Mio. EUR auf 22,7 Mio. EUR
 - 02-4 Amt für IT und Kommunikation: **bestätigt** (S. 46)
 - 02-5 Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz: **bestätigt** (S. 47)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 02-1 Personalamt | 1 | −4.022,6 | **−7.020,5** | −2.997,9 | −7.284,5 | bestätigt |
-| 02-2 Rechtsamt, öffentliche Ordnung | 7 | −3.453,1 | **−2.913,9** | +539,2 | −3.065,2 | bestätigt |
-| 02-3 Amt für Finanzwesen | 1 | −1.854,9 | **−1.430,7** | +424,2 | −1.558,4 | bestätigt |
-| 02-4 Amt für IT und Kommunikation | 1 | −7.823,2 | **−9.354,1** | −1.530,9 | −9.981,0 | bestätigt |
-| 02-5 Stabsstelle Organisation, Controlling, Vergabest | 5 | −1.624,5 | **−1.982,4** | −357,9 | −1.792,2 | bestätigt |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 02-1 Personalamt | 1 | −2.877,9 | −4.022,6 | **−7.020,5** | −2.997,9 | −7.284,5 | bestätigt |
+| 02-2 Rechtsamt, öffentliche Ordnung | 7 | −2.822,8 | −3.453,1 | **−2.913,9** | +539,2 | −3.065,2 | bestätigt |
+| 02-3 Amt für Finanzwesen | 1 | −1.856,3 | −1.854,9 | **−1.430,7** | +424,2 | −1.558,4 | bestätigt |
+| 02-4 Amt für IT und Kommunikation | 1 | −4.983,9 | −7.823,2 | **−9.354,1** | −1.530,9 | −9.981,0 | bestätigt |
+| 02-5 Stabsstelle Organisation, Controlling, Vergabest | 5 | −1.177,4 | −1.624,5 | **−1.982,4** | −357,9 | −1.792,2 | bestätigt |
 
-**Amt 02-1 Personalamt.** Der Zuschussbedarf des Amts steigt 2027 um 3,0 Mio. EUR auf 7,0 Mio. EUR (Vorjahr 4,0 Mio. EUR, +75 %; S. 316). Den Anstieg tragen vor allem Personalmanagement (11141) (+3,0 Mio. EUR); bei Personalmanagement vor allem mehr Personalaufwand (+2,8 Mio. EUR) (S. 316). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 7,3 Mio. EUR (+4 %), vor allem durch Personalmanagement (11141) (+264 TEUR, mehr Personalaufwand, S. 316). Auffällig [Muster] bei Personalmanagement (11141): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 3,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 4,0 Mio. EUR und 2027 ein Zuschussbedarf von 7,0 Mio. EUR (S. 316).
+**Amt 02-1 Personalamt.** Der Zuschussbedarf des Amts steigt 2027 um 3,0 Mio. EUR auf 7,0 Mio. EUR (Vorjahr 4,0 Mio. EUR, +75 %; S. 316). Den Anstieg tragen vor allem Personalmanagement (11141) (+3,0 Mio. EUR); bei Personalmanagement vor allem mehr Personalaufwand (+2,8 Mio. EUR) (S. 316). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 7,3 Mio. EUR (+4 %), vor allem durch Personalmanagement (11141) (+264 TEUR, mehr Personalaufwand, S. 316). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 2,9 Mio. EUR (HH2026_T1 S. 324), im Ergebnis 2025 3,2 Mio. EUR; der Ansatz 2027 liegt um 4,1 Mio. EUR über dem Wert von 2024 (+144 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 279 TEUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 3,5 Mio. EUR angesetzt (HH2026_T1 S. 324), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 3,2 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 4,1 Mio. EUR vor (HH2026_T1 S. 324); der Ansatz 2027 fällt um 2,9 Mio. EUR ungünstiger aus. Auffällig [Muster] bei Personalmanagement (11141): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 3,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 4,0 Mio. EUR und 2027 ein Zuschussbedarf von 7,0 Mio. EUR. Der Ansatz 2025 lag dagegen um 279 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 324); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 316).
 
-**Amt 02-2 Rechtsamt, öffentliche Ordnung.** Der Zuschussbedarf des Amts sinkt 2027 um 539 TEUR auf 2,9 Mio. EUR (Vorjahr 3,5 Mio. EUR, −16 %; S. 319–347). Den Rückgang tragen vor allem Wahlen (12121) (−497 TEUR); bei Wahlen vor allem weniger Aufwand für „Erstattungen an Gemeinden/ Gemeindeverbände“ (−405 TEUR) (S. 335). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 3,1 Mio. EUR (+5 %), vor allem durch Öffentliche Ordnungsangelegenheiten und Gewerbewesen (12211) (+54 TEUR, mehr Personalaufwand, S. 338). Auffällig [Muster] bei Wahlen (12121): Das Konto 545200 „Erstattungen an Gemeinden/ Gemeindeverbände“ (Aufwand) entfällt 2027; 2026 waren 405 TEUR angesetzt (S. 334).
+**Amt 02-2 Rechtsamt, öffentliche Ordnung.** Der Zuschussbedarf des Amts sinkt 2027 um 539 TEUR auf 2,9 Mio. EUR (Vorjahr 3,5 Mio. EUR, −16 %; S. 319–347). Den Rückgang tragen vor allem Wahlen (12121) (−497 TEUR); bei Wahlen vor allem weniger Aufwand für „Erstattungen an Gemeinden/ Gemeindeverbände“ (−405 TEUR) (S. 335). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 3,1 Mio. EUR (+5 %), vor allem durch Öffentliche Ordnungsangelegenheiten und Gewerbewesen (12211) (+54 TEUR, mehr Personalaufwand, S. 338). Über die Jahre bleibt der Zuschussbedarf etwa auf dem Niveau des Ergebnisses 2024 von 2,8 Mio. EUR (HH2026_T1 S. 327–355; Ergebnis 2025: 2,7 Mio. EUR). Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 259 TEUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 2,9 Mio. EUR angesetzt (HH2026_T1 S. 327–355), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 2,7 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 3,1 Mio. EUR vor (HH2026_T1 S. 327–355); der Ansatz 2027 fällt um 212 TEUR günstiger aus. Auffällig [Muster] bei Wahlen (12121): Das Konto 545200 „Erstattungen an Gemeinden/ Gemeindeverbände“ (Aufwand) entfällt 2027; 2026 waren 405 TEUR angesetzt (S. 334).
 
-**Amt 02-3 Amt für Finanzwesen.** Der Zuschussbedarf des Amts sinkt 2027 um 424 TEUR auf 1,4 Mio. EUR (Vorjahr 1,9 Mio. EUR, −23 %; S. 310). Den Rückgang tragen vor allem Finanzmanagement (11121) (−424 TEUR); bei Finanzmanagement vor allem weniger Personalaufwand (−455 TEUR) (S. 310). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,6 Mio. EUR (+9 %), vor allem durch Finanzmanagement (11121) (+128 TEUR, mehr Personalaufwand, S. 310).
+**Amt 02-3 Amt für Finanzwesen.** Der Zuschussbedarf des Amts sinkt 2027 um 424 TEUR auf 1,4 Mio. EUR (Vorjahr 1,9 Mio. EUR, −23 %; S. 310). Den Rückgang tragen vor allem Finanzmanagement (11121) (−424 TEUR); bei Finanzmanagement vor allem weniger Personalaufwand (−455 TEUR) (S. 310). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,6 Mio. EUR (+9 %), vor allem durch Finanzmanagement (11121) (+128 TEUR, mehr Personalaufwand, S. 310). Über die Jahre sinkt der Zuschussbedarf: Im Ergebnis 2024 betrug er 1,9 Mio. EUR (HH2026_T1 S. 318), im Ergebnis 2025 1,8 Mio. EUR; der Ansatz 2027 liegt um 426 TEUR unter dem Wert von 2024 (−23 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 133 TEUR ungünstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 1,7 Mio. EUR angesetzt (HH2026_T1 S. 318), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 1,8 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 2,0 Mio. EUR vor (HH2026_T1 S. 318); der Ansatz 2027 fällt um 528 TEUR günstiger aus.
 
-**Amt 02-4 Amt für IT und Kommunikation.** Der Zuschussbedarf des Amts steigt 2027 um 1,5 Mio. EUR auf 9,4 Mio. EUR (Vorjahr 7,8 Mio. EUR, +20 %; S. 325). Den Anstieg tragen vor allem Informationsverarbeitung (11161) (+1,5 Mio. EUR); bei Informationsverarbeitung vor allem mehr Personalaufwand (+1,4 Mio. EUR) (S. 325). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 10,0 Mio. EUR (+7 %), vor allem durch Informationsverarbeitung (11161) (+627 TEUR, S. 325). Auffällig [Muster] bei Informationsverarbeitung (11161): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 4,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,8 Mio. EUR und 2027 ein Zuschussbedarf von 9,4 Mio. EUR (S. 325).
+**Amt 02-4 Amt für IT und Kommunikation.** Der Zuschussbedarf des Amts steigt 2027 um 1,5 Mio. EUR auf 9,4 Mio. EUR (Vorjahr 7,8 Mio. EUR, +20 %; S. 325). Den Anstieg tragen vor allem Informationsverarbeitung (11161) (+1,5 Mio. EUR); bei Informationsverarbeitung vor allem mehr Personalaufwand (+1,4 Mio. EUR) (S. 325). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 10,0 Mio. EUR (+7 %), vor allem durch Informationsverarbeitung (11161) (+627 TEUR, S. 325). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 5,0 Mio. EUR (HH2026_T1 S. 333), im Ergebnis 2025 4,6 Mio. EUR; der Ansatz 2027 liegt um 4,4 Mio. EUR über dem Wert von 2024 (+88 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 2,2 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 6,8 Mio. EUR angesetzt (HH2026_T1 S. 333), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 4,6 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 7,9 Mio. EUR vor (HH2026_T1 S. 333); der Ansatz 2027 fällt um 1,4 Mio. EUR ungünstiger aus. Auffällig [Muster] bei Informationsverarbeitung (11161): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 4,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,8 Mio. EUR und 2027 ein Zuschussbedarf von 9,4 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 2,2 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 333) [R] (S. 325).
 
-**Amt 02-5 Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz.** Der Zuschussbedarf des Amts steigt 2027 um 358 TEUR auf 2,0 Mio. EUR (Vorjahr 1,6 Mio. EUR, +22 %; S. 307–332). Den Anstieg tragen vor allem Stabsstelle Organisation (11162) (+268 TEUR) und Stabsstelle für Informationssicherheit und Informationsfreiheit (11164) (+148 TEUR); bei Stabsstelle Organisation vor allem mehr Aufwand für „Sonstige Dienstleistungen“ (+300 TEUR) (S. 328, 332). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 1,8 Mio. EUR (−10 %), vor allem durch Stabsstelle Organisation (11162) (−249 TEUR, weniger Aufwand für „Sonstige Dienstleistungen“, S. 328). Auffällig [Muster] bei Stabsstelle Organisation (11162): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 716 TEUR, geplant sind 2026 ein Zuschussbedarf von 883 TEUR und 2027 ein Zuschussbedarf von 1,2 Mio. EUR (S. 328).
+**Amt 02-5 Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz.** Der Zuschussbedarf des Amts steigt 2027 um 358 TEUR auf 2,0 Mio. EUR (Vorjahr 1,6 Mio. EUR, +22 %; S. 307–332). Den Anstieg tragen vor allem Stabsstelle Organisation (11162) (+268 TEUR) und Stabsstelle für Informationssicherheit und Informationsfreiheit (11164) (+148 TEUR); bei Stabsstelle Organisation vor allem mehr Aufwand für „Sonstige Dienstleistungen“ (+300 TEUR) (S. 328, 332). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 1,8 Mio. EUR (−10 %), vor allem durch Stabsstelle Organisation (11162) (−249 TEUR, weniger Aufwand für „Sonstige Dienstleistungen“, S. 328). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 1,2 Mio. EUR (HH2026_T1 S. 315–340), im Ergebnis 2025 1,4 Mio. EUR; der Ansatz 2027 liegt um 805 TEUR über dem Wert von 2024 (+68 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 900 TEUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 2,3 Mio. EUR angesetzt (HH2026_T1 S. 315–340), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 1,4 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 1,7 Mio. EUR vor (HH2026_T1 S. 315–340); der Ansatz 2027 fällt um 306 TEUR ungünstiger aus. Auffällig [Muster] bei Stabsstelle Organisation (11162): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 716 TEUR, geplant sind 2026 ein Zuschussbedarf von 883 TEUR und 2027 ein Zuschussbedarf von 1,2 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 1,1 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 336) [R] (S. 328).
 
 **Produkte mit relevanter Veränderung** (8 von 15; größte 5, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Personalmanagement (11141)** | −4.022,6 | −7.020,5 | −2.997,9 | −7.284,5 | Plan weit vom Ist | S. 316 |
-| **Informationsverarbeitung (11161)** | −7.823,2 | −9.354,1 | −1.530,9 | −9.981,0 | Plan weit vom Ist, schleichend | S. 325 |
-| **Wahlen (12121)** | −580,0 | −83,0 | +497,0 | −88,7 | relevant | S. 335 |
-| **Finanzmanagement (11121)** | −1.854,9 | −1.430,7 | +424,2 | −1.558,4 | relevant | S. 310 |
-| **Stabsstelle Organisation (11162)** | −882,6 | −1.150,7 | −268,1 | −901,5 | Plan weit vom Ist, Spitze im Planjahr | S. 328 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Personalmanagement (11141)** | −2.877,9 | −4.022,6 | −7.020,5 | −2.997,9 | −7.284,5 | Plan weit vom Ist, Plan-Ist-Abweichung, Planverschiebung | S. 316 |
+| **Informationsverarbeitung (11161)** | −4.983,9 | −7.823,2 | −9.354,1 | −1.530,9 | −9.981,0 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 325 |
+| **Wahlen (12121)** | −326,6 | −580,0 | −83,0 | +497,0 | −88,7 | relevant | S. 335 |
+| **Finanzmanagement (11121)** | −1.856,3 | −1.854,9 | −1.430,7 | +424,2 | −1.558,4 | Planverschiebung | S. 310 |
+| **Stabsstelle Organisation (11162)** | −732,9 | −882,6 | −1.150,7 | −268,1 | −901,5 | Plan weit vom Ist, Spitze im Planjahr, Plan-Ist-Abweichung, Planverschiebung | S. 328 |
 
-**Auffälligkeiten** [Muster] (6 Hinweise zu 4 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (13 Hinweise zu 5 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
-- *Plan weit vom Ist* bei Informationsverarbeitung (11161): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 4,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,8 Mio. EUR und 2027 ein Zuschussbedarf von 9,4 Mio. EUR (S. 325).
-- *Plan weit vom Ist* bei Personalmanagement (11141): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 3,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 4,0 Mio. EUR und 2027 ein Zuschussbedarf von 7,0 Mio. EUR (S. 316).
-- *Plan weit vom Ist* bei Stabsstelle Organisation (11162): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 716 TEUR, geplant sind 2026 ein Zuschussbedarf von 883 TEUR und 2027 ein Zuschussbedarf von 1,2 Mio. EUR (S. 328).
+- *Plan weit vom Ist* bei Informationsverarbeitung (11161): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 4,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,8 Mio. EUR und 2027 ein Zuschussbedarf von 9,4 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 2,2 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 333) [R] (S. 325).
+- *Plan weit vom Ist* bei Personalmanagement (11141): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 3,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 4,0 Mio. EUR und 2027 ein Zuschussbedarf von 7,0 Mio. EUR. Der Ansatz 2025 lag dagegen um 279 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 324); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 316).
+- *Plan weit vom Ist* bei Stabsstelle Organisation (11162): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 716 TEUR, geplant sind 2026 ein Zuschussbedarf von 883 TEUR und 2027 ein Zuschussbedarf von 1,2 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 1,1 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 336) [R] (S. 328).
 - *weggefallen* bei Wahlen (12121): Das Konto 545200 „Erstattungen an Gemeinden/ Gemeindeverbände“ (Aufwand) entfällt 2027; 2026 waren 405 TEUR angesetzt (S. 334).
 
 Vertiefung: Personal/Querbudget 99-1: [`analysen/personal/BERICHT.md`](../personal/BERICHT.md) (T4)
 
 ### 2.3 Teilhaushalt 03 – Sicherheit und Ordnung, Verkehrsangelegenheiten
 
-Der Zuschussbedarf im Teilhaushalt steigt 2027 leicht um 65 TEUR auf 5,1 Mio. EUR (Vorjahr 5,0 Mio. EUR, +1 %, unter der Relevanzschwelle; S. 350). Dahinter verschieben sich Beträge zwischen Produkten [R]: Fahrerlaubnisse, Kfz-Angelegenheiten (12261) (−200 TEUR) und Brandschutz (12621) (+162 TEUR) (S. 357, 360). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 5,6 Mio. EUR (+11 %), vor allem durch Brandschutz (12621) (+225 TEUR, höhere Abschreibungen, S. 360). Auffällig [Muster] bei Katastrophenschutz (12811): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 613 TEUR, geplant sind 2026 ein Zuschussbedarf von 853 TEUR und 2027 ein Zuschussbedarf von 947 TEUR (S. 366).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 leicht um 65 TEUR auf 5,1 Mio. EUR (Vorjahr 5,0 Mio. EUR, +1 %, unter der Relevanzschwelle; S. 350). Dahinter verschieben sich Beträge zwischen Produkten [R]: Fahrerlaubnisse, Kfz-Angelegenheiten (12261) (−200 TEUR) und Brandschutz (12621) (+162 TEUR) (S. 357, 360). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 5,6 Mio. EUR (+11 %), vor allem durch Brandschutz (12621) (+225 TEUR, höhere Abschreibungen, S. 360). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 4,4 Mio. EUR (HH2026_T1 S. 362–374), im Ergebnis 2025 4,8 Mio. EUR; der Ansatz 2027 liegt um 702 TEUR über dem Wert von 2024 (+16 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 458 TEUR ungünstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 4,4 Mio. EUR angesetzt (HH2026_T1 S. 362–374), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 4,8 Mio. EUR aus. Auffällig [Muster] bei Katastrophenschutz (12811): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 613 TEUR, geplant sind 2026 ein Zuschussbedarf von 853 TEUR und 2027 ein Zuschussbedarf von 947 TEUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 69 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 374) [R] (S. 366).
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
 - 03-1 Amt für Brand- und Katastrophenschutz: **bestätigt** (S. 47)
 - 03-2 Straßenverkehrsamt: **teilweise** (S. 50)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 03-1 Amt für Brand- und Katastrophenschutz | 3 | −3.839,9 | **−4.080,8** | −240,9 | −4.463,0 | bestätigt |
-| 03-2 Straßenverkehrsamt | 2 | −1.185,2 | **−1.009,2** | +176,0 | −1.168,7 | teilweise |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 03-1 Amt für Brand- und Katastrophenschutz | 3 | −3.259,5 | −3.839,9 | **−4.080,8** | −240,9 | −4.463,0 | bestätigt |
+| 03-2 Straßenverkehrsamt | 2 | −1.128,8 | −1.185,2 | **−1.009,2** | +176,0 | −1.168,7 | teilweise |
 
-**Amt 03-1 Amt für Brand- und Katastrophenschutz.** Der Zuschussbedarf des Amts steigt 2027 um 241 TEUR auf 4,1 Mio. EUR (Vorjahr 3,8 Mio. EUR, +6 %; S. 360, 363, 366). Den Anstieg tragen vor allem Brandschutz (12621) (+162 TEUR) und Katastrophenschutz (12811) (+94 TEUR); bei Brandschutz vor allem mehr Aufwand für „Unterhaltung des sonst. bewegl. Vermögens“ (+92 TEUR) (S. 360, 366). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,5 Mio. EUR (+9 %), vor allem durch Brandschutz (12621) (+225 TEUR, höhere Abschreibungen, S. 360). Auffällig [Muster] bei Katastrophenschutz (12811): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 613 TEUR, geplant sind 2026 ein Zuschussbedarf von 853 TEUR und 2027 ein Zuschussbedarf von 947 TEUR (S. 366).
+**Amt 03-1 Amt für Brand- und Katastrophenschutz.** Der Zuschussbedarf des Amts steigt 2027 um 241 TEUR auf 4,1 Mio. EUR (Vorjahr 3,8 Mio. EUR, +6 %; S. 360, 363, 366). Den Anstieg tragen vor allem Brandschutz (12621) (+162 TEUR) und Katastrophenschutz (12811) (+94 TEUR); bei Brandschutz vor allem mehr Aufwand für „Unterhaltung des sonst. bewegl. Vermögens“ (+92 TEUR) (S. 360, 366). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,5 Mio. EUR (+9 %), vor allem durch Brandschutz (12621) (+225 TEUR, höhere Abschreibungen, S. 360). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 3,3 Mio. EUR (HH2026_T1 S. 368, 371, 374), im Ergebnis 2025 3,5 Mio. EUR; der Ansatz 2027 liegt um 821 TEUR über dem Wert von 2024 (+25 %) [R]. Auffällig [Muster] bei Katastrophenschutz (12811): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 613 TEUR, geplant sind 2026 ein Zuschussbedarf von 853 TEUR und 2027 ein Zuschussbedarf von 947 TEUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 69 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 374) [R] (S. 366).
 
-**Amt 03-2 Straßenverkehrsamt.** Der Zuschussbedarf des Amts sinkt 2027 um 176 TEUR auf 1,0 Mio. EUR (Vorjahr 1,2 Mio. EUR, −15 %; S. 354, 357). Den Rückgang tragen vor allem Fahrerlaubnisse, Kfz-Angelegenheiten (12261) (−200 TEUR); bei Fahrerlaubnisse, Kfz-Angelegenheiten vor allem weniger Personalaufwand (−158 TEUR) (S. 357). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,2 Mio. EUR (+16 %), vor allem durch Fahrerlaubnisse, Kfz-Angelegenheiten (12261) (+150 TEUR, mehr Personalaufwand, S. 357). Auffällig [Muster] bei Fahrerlaubnisse, Kfz-Angelegenheiten (12261): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 799 TEUR, geplant sind 2026 ein Zuschussbedarf von 685 TEUR und 2027 ein Zuschussbedarf von 485 TEUR (S. 357).
+**Amt 03-2 Straßenverkehrsamt.** Der Zuschussbedarf des Amts sinkt 2027 um 176 TEUR auf 1,0 Mio. EUR (Vorjahr 1,2 Mio. EUR, −15 %; S. 354, 357). Den Rückgang tragen vor allem Fahrerlaubnisse, Kfz-Angelegenheiten (12261) (−200 TEUR); bei Fahrerlaubnisse, Kfz-Angelegenheiten vor allem weniger Personalaufwand (−158 TEUR) (S. 357). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 1,2 Mio. EUR (+16 %), vor allem durch Fahrerlaubnisse, Kfz-Angelegenheiten (12261) (+150 TEUR, mehr Personalaufwand, S. 357). Über die Jahre sinkt der Zuschussbedarf: Im Ergebnis 2024 betrug er 1,1 Mio. EUR (HH2026_T1 S. 362, 365), im Ergebnis 2025 1,3 Mio. EUR; der Ansatz 2027 liegt um 120 TEUR unter dem Wert von 2024 (−11 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 419 TEUR ungünstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 893 TEUR angesetzt (HH2026_T1 S. 362, 365), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 1,3 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 1,3 Mio. EUR vor (HH2026_T1 S. 362, 365); der Ansatz 2027 fällt um 288 TEUR günstiger aus. Auffällig [Muster] bei Fahrerlaubnisse, Kfz-Angelegenheiten (12261): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 799 TEUR, geplant sind 2026 ein Zuschussbedarf von 685 TEUR und 2027 ein Zuschussbedarf von 485 TEUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 289 TEUR günstiger als das Ergebnis (HH2026_T1 S. 365) [R] (S. 357).
 
 *Faktencheck Amt 03-2:*
 
@@ -206,77 +246,77 @@ Der Zuschussbedarf im Teilhaushalt steigt 2027 leicht um 65 TEUR auf 5,1 Mio. EU
 
 **Produkte mit relevanter Veränderung** (3 von 5; größte 3, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Fahrerlaubnisse, Kfz-Angelegenheiten (12261)** | −684,9 | −484,5 | +200,4 | −634,5 | Plan weit vom Ist | S. 357 |
-| **Brandschutz (12621)** | −2.972,2 | −3.134,0 | −161,8 | −3.359,2 | relevant | S. 360 |
-| **Katastrophenschutz (12811)** | −852,7 | −946,8 | −94,1 | −1.103,8 | Plan weit vom Ist, schleichend | S. 366 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Fahrerlaubnisse, Kfz-Angelegenheiten (12261)** | −714,9 | −684,9 | −484,5 | +200,4 | −634,5 | Plan weit vom Ist, Plan-Ist-Abweichung, Planverschiebung | S. 357 |
+| **Brandschutz (12621)** | −2.666,2 | −2.972,2 | −3.134,0 | −161,8 | −3.359,2 | relevant | S. 360 |
+| **Katastrophenschutz (12811)** | −542,5 | −852,7 | −946,8 | −94,1 | −1.103,8 | Plan weit vom Ist, schleichend | S. 366 |
 
-**Auffälligkeiten** [Muster] (3 Hinweise zu 2 Produkten/Konten, die wichtigsten 2; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (5 Hinweise zu 2 Produkten/Konten, die wichtigsten 2; alle in `out/auffaelligkeiten.csv`):
 
-- *Plan weit vom Ist* bei Katastrophenschutz (12811): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 613 TEUR, geplant sind 2026 ein Zuschussbedarf von 853 TEUR und 2027 ein Zuschussbedarf von 947 TEUR (S. 366).
-- *Plan weit vom Ist* bei Fahrerlaubnisse, Kfz-Angelegenheiten (12261): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 799 TEUR, geplant sind 2026 ein Zuschussbedarf von 685 TEUR und 2027 ein Zuschussbedarf von 485 TEUR (S. 357).
+- *Plan weit vom Ist* bei Katastrophenschutz (12811): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 613 TEUR, geplant sind 2026 ein Zuschussbedarf von 853 TEUR und 2027 ein Zuschussbedarf von 947 TEUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 69 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 374) [R] (S. 366).
+- *Plan weit vom Ist* bei Fahrerlaubnisse, Kfz-Angelegenheiten (12261): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 799 TEUR, geplant sind 2026 ein Zuschussbedarf von 685 TEUR und 2027 ein Zuschussbedarf von 485 TEUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 289 TEUR günstiger als das Ergebnis (HH2026_T1 S. 365) [R] (S. 357).
 
 ### 2.4 Teilhaushalt 04 – Schulen und Sport
 
-Der Zuschussbedarf im Teilhaushalt steigt 2027 um 3,9 Mio. EUR auf 46,8 Mio. EUR (Vorjahr 42,9 Mio. EUR, +9 %; S. 370). Den Anstieg tragen vor allem Zentrale schulbezogene Leistungen (24321) (+4,1 Mio. EUR), GB Schule Merseburg/ Mücheln (22118) (+1,9 Mio. EUR) und Burg-Gymnasium Wettin (21714) (+1,0 Mio. EUR); bei Zentrale schulbezogene Leistungen vor allem mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (+2,4 Mio. EUR) (S. 421, 449, 461). Gegenläufig entwickelt sich Medienzentrum (24322) (−1,9 Mio. EUR), vor allem durch weniger Personalaufwand (−1,2 Mio. EUR) (S. 464). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 15,7 Mio. EUR [R]. Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 40,6 Mio. EUR (−13 %), vor allem durch GB Schule Merseburg/ Mücheln (22118) (−1,6 Mio. EUR, weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 449). Auffällig [Muster] bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 461).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 3,9 Mio. EUR auf 46,8 Mio. EUR (Vorjahr 42,9 Mio. EUR, +9 %; S. 370). Den Anstieg tragen vor allem Zentrale schulbezogene Leistungen (24321) (+4,1 Mio. EUR), GB Schule Merseburg/ Mücheln (22118) (+1,9 Mio. EUR) und Burg-Gymnasium Wettin (21714) (+1,0 Mio. EUR); bei Zentrale schulbezogene Leistungen vor allem mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (+2,4 Mio. EUR) (S. 421, 449, 461). Gegenläufig entwickelt sich Medienzentrum (24322) (−1,9 Mio. EUR), vor allem durch weniger Personalaufwand (−1,2 Mio. EUR) (S. 464). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 15,7 Mio. EUR [R]. Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 40,6 Mio. EUR (−13 %), vor allem durch GB Schule Merseburg/ Mücheln (22118) (−1,6 Mio. EUR, weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 449). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 33,8 Mio. EUR (HH2026_T1 S. 383–510), im Ergebnis 2025 38,6 Mio. EUR; der Ansatz 2027 liegt um 13,0 Mio. EUR über dem Wert von 2024 (+38 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 2,5 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 41,1 Mio. EUR angesetzt (HH2026_T1 S. 383–510), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 38,6 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 41,7 Mio. EUR vor (HH2026_T1 S. 383–510); der Ansatz 2027 fällt um 5,2 Mio. EUR ungünstiger aus. Auffällig [Muster] bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 1,3 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 469) [R] (S. 461). Umgliederung: Die Produkte 26311, 26312, 26313 gehörten im HH 2026 zum Teilhaushalt 04, im HH 2027 zum Teilhaushalt 05 (HH2026_T1 S. 476, 479, 482; S. 511, 515, 518). Die Vorjahreswerte sind hier nach der Zuordnung 2027 gerechnet [R].
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
 - 04-1 Amt für Bildung und Ausbildungsförderung: **bestätigt** (S. 50)
 - 04-2 Amt für Bildung und Ausbildungsförderung - Bau: **bestätigt** (S. 55)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 04-1 Amt für Bildung und Ausbildungsförderung ¹ | 38 | −42.899,0 | **−46.837,9** | −3.938,9 | −40.572,7 | bestätigt |
-| 04-2 Amt für Bildung und Ausbildungsförderung - Bau ¹ | 34 | −26.878,4 | **−31.808,1** | −4.929,7 | −25.532,0 | bestätigt |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 04-1 Amt für Bildung und Ausbildungsförderung ¹ | 38 | −33.825,8 | −42.899,0 | **−46.837,9** | −3.938,9 | −40.572,7 | bestätigt |
+| 04-2 Amt für Bildung und Ausbildungsförderung - Bau ¹ | 34 | −22.629,5 | −26.878,4 | **−31.808,1** | −4.929,7 | −25.532,0 | bestätigt |
 
 ¹ Produkte sind mehreren Ämtern zugeordnet (z. B. Schulen: Bildung und Bildung – Bau); Amtssummen nicht addieren.
 
-**Amt 04-1 Amt für Bildung und Ausbildungsförderung.** Der Zuschussbedarf des Amts steigt 2027 um 3,9 Mio. EUR auf 46,8 Mio. EUR (Vorjahr 42,9 Mio. EUR, +9 %; S. 375–492). Den Anstieg tragen vor allem Zentrale schulbezogene Leistungen (24321) (+4,1 Mio. EUR), GB Schule Merseburg/ Mücheln (22118) (+1,9 Mio. EUR) und Burg-Gymnasium Wettin (21714) (+1,0 Mio. EUR); bei Zentrale schulbezogene Leistungen vor allem mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (+2,4 Mio. EUR) (S. 421, 449, 461). Gegenläufig entwickelt sich Medienzentrum (24322) (−1,9 Mio. EUR), vor allem durch weniger Personalaufwand (−1,2 Mio. EUR) (S. 464). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 15,7 Mio. EUR [R]. Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 40,6 Mio. EUR (−13 %), vor allem durch GB Schule Merseburg/ Mücheln (22118) (−1,6 Mio. EUR, weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 449). Auffällig [Muster] bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 461).
+**Amt 04-1 Amt für Bildung und Ausbildungsförderung.** Der Zuschussbedarf des Amts steigt 2027 um 3,9 Mio. EUR auf 46,8 Mio. EUR (Vorjahr 42,9 Mio. EUR, +9 %; S. 375–492). Den Anstieg tragen vor allem Zentrale schulbezogene Leistungen (24321) (+4,1 Mio. EUR), GB Schule Merseburg/ Mücheln (22118) (+1,9 Mio. EUR) und Burg-Gymnasium Wettin (21714) (+1,0 Mio. EUR); bei Zentrale schulbezogene Leistungen vor allem mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (+2,4 Mio. EUR) (S. 421, 449, 461). Gegenläufig entwickelt sich Medienzentrum (24322) (−1,9 Mio. EUR), vor allem durch weniger Personalaufwand (−1,2 Mio. EUR) (S. 464). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 15,7 Mio. EUR [R]. Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 40,6 Mio. EUR (−13 %), vor allem durch GB Schule Merseburg/ Mücheln (22118) (−1,6 Mio. EUR, weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 449). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 33,8 Mio. EUR (HH2026_T1 S. 383–510), im Ergebnis 2025 38,6 Mio. EUR; der Ansatz 2027 liegt um 13,0 Mio. EUR über dem Wert von 2024 (+38 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 2,5 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 41,1 Mio. EUR angesetzt (HH2026_T1 S. 383–510), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 38,6 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 41,7 Mio. EUR vor (HH2026_T1 S. 383–510); der Ansatz 2027 fällt um 5,2 Mio. EUR ungünstiger aus. Auffällig [Muster] bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 1,3 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 469) [R] (S. 461).
 
-**Amt 04-2 Amt für Bildung und Ausbildungsförderung - Bau.** Der Zuschussbedarf des Amts steigt 2027 um 4,9 Mio. EUR auf 31,8 Mio. EUR (Vorjahr 26,9 Mio. EUR, +18 %; S. 375–492). Den Anstieg tragen vor allem Zentrale schulbezogene Leistungen (24321) (+4,1 Mio. EUR), GB Schule Merseburg/ Mücheln (22118) (+1,9 Mio. EUR) und Burg-Gymnasium Wettin (21714) (+1,0 Mio. EUR); bei Zentrale schulbezogene Leistungen vor allem mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (+2,4 Mio. EUR) (S. 421, 449, 461). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 25,5 Mio. EUR (−20 %), vor allem durch GB Schule Merseburg/ Mücheln (22118) (−1,6 Mio. EUR, weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 449). Auffällig [Muster] bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 461).
+**Amt 04-2 Amt für Bildung und Ausbildungsförderung - Bau.** Der Zuschussbedarf des Amts steigt 2027 um 4,9 Mio. EUR auf 31,8 Mio. EUR (Vorjahr 26,9 Mio. EUR, +18 %; S. 375–492). Den Anstieg tragen vor allem Zentrale schulbezogene Leistungen (24321) (+4,1 Mio. EUR), GB Schule Merseburg/ Mücheln (22118) (+1,9 Mio. EUR) und Burg-Gymnasium Wettin (21714) (+1,0 Mio. EUR); bei Zentrale schulbezogene Leistungen vor allem mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (+2,4 Mio. EUR) (S. 421, 449, 461). Bis 2030 sinkt der Zuschussbedarf laut Finanzplanung auf 25,5 Mio. EUR (−20 %), vor allem durch GB Schule Merseburg/ Mücheln (22118) (−1,6 Mio. EUR, weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 449). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 22,6 Mio. EUR (HH2026_T1 S. 383–510), im Ergebnis 2025 25,6 Mio. EUR; der Ansatz 2027 liegt um 9,2 Mio. EUR über dem Wert von 2024 (+41 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 1,9 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 27,6 Mio. EUR angesetzt (HH2026_T1 S. 383–510), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 25,6 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 25,3 Mio. EUR vor (HH2026_T1 S. 383–510); der Ansatz 2027 fällt um 6,5 Mio. EUR ungünstiger aus. Auffällig [Muster] bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 1,3 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 469) [R] (S. 461).
 
 **Produkte mit relevanter Veränderung** (24 von 38; größte 5, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Zentrale schulbezogene Leistungen (24321)** | −3.530,7 | −7.580,8 | −4.050,1 | −6.623,5 | Plan weit vom Ist, Spitze im Planjahr | S. 461 |
-| **GB Schule Merseburg/ Mücheln (22118)** | −908,1 | −2.850,1 | −1.942,0 | −1.249,5 | Plan weit vom Ist, Spitze im Planjahr | S. 449 |
-| **Medienzentrum (24322)** | −2.073,4 | −171,2 | +1.902,2 | −141,5 | relevant | S. 464 |
-| **Burg-Gymnasium Wettin (21714)** | −1.019,9 | −2.022,9 | −1.003,0 | −1.652,3 | relevant | S. 421 |
-| **Schülerbeförderung (24111)** | −13.227,3 | −14.180,9 | −953,6 | −14.227,0 | Plan weit vom Ist, schleichend | S. 455 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Zentrale schulbezogene Leistungen (24321)** | −2.389,2 | −3.530,7 | −7.580,8 | −4.050,1 | −6.623,5 | Plan weit vom Ist, Spitze im Planjahr, Plan-Ist-Abweichung, Planverschiebung | S. 461 |
+| **GB Schule Merseburg/ Mücheln (22118)** | −973,1 | −908,1 | −2.850,1 | −1.942,0 | −1.249,5 | Plan weit vom Ist, Spitze im Planjahr, Planverschiebung | S. 449 |
+| **Medienzentrum (24322)** | −1.104,1 | −2.073,4 | −171,2 | +1.902,2 | −141,5 | Planverschiebung | S. 464 |
+| **Burg-Gymnasium Wettin (21714)** | −1.283,5 | −1.019,9 | −2.022,9 | −1.003,0 | −1.652,3 | Plan-Ist-Abweichung, Planverschiebung | S. 421 |
+| **Schülerbeförderung (24111)** | −9.672,2 | −13.227,3 | −14.180,9 | −953,6 | −14.227,0 | Plan weit vom Ist, schleichend, Planverschiebung | S. 455 |
 
-**Auffälligkeiten** [Muster] (25 Hinweise zu 20 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (43 Hinweise zu 26 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
-- *Plan weit vom Ist* bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 461).
-- *Plan weit vom Ist* bei Schülerbeförderung (24111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 10,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,2 Mio. EUR und 2027 ein Zuschussbedarf von 14,2 Mio. EUR (S. 455).
-- *Plan weit vom Ist* bei GB Schule Merseburg/ Mücheln (22118): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 756 TEUR, geplant sind 2026 ein Zuschussbedarf von 908 TEUR und 2027 ein Zuschussbedarf von 2,9 Mio. EUR (S. 449).
-- *Plan weit vom Ist* bei Sekundarschule "Adolf Holst" - offene Ganztagsschule (21612): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 733 TEUR, geplant sind 2026 ein Zuschussbedarf von 1,4 Mio. EUR und 2027 ein Zuschussbedarf von 1,7 Mio. EUR (S. 378).
+- *Plan weit vom Ist* bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 1,3 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 469) [R] (S. 461).
+- *Plan weit vom Ist* bei Schülerbeförderung (24111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 10,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,2 Mio. EUR und 2027 ein Zuschussbedarf von 14,2 Mio. EUR. Der Ansatz 2025 lag dagegen nahe am Ergebnis (Zuschussbedarf von 10,8 Mio. EUR; HH2026_T1 S. 463); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 455).
+- *Plan weit vom Ist* bei GB Schule Merseburg/ Mücheln (22118): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 756 TEUR, geplant sind 2026 ein Zuschussbedarf von 908 TEUR und 2027 ein Zuschussbedarf von 2,9 Mio. EUR. Der Ansatz 2025 lag dagegen um 132 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 457); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 449).
+- *Plan weit vom Ist* bei Sekundarschule "Adolf Holst" - offene Ganztagsschule (21612): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 733 TEUR, geplant sind 2026 ein Zuschussbedarf von 1,4 Mio. EUR und 2027 ein Zuschussbedarf von 1,7 Mio. EUR. Der Ansatz 2025 lag dagegen um 66 TEUR günstiger als das Ergebnis (HH2026_T1 S. 386); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 378).
 
 Vertiefung: Einstufung Schulträgerschaft: [`analysen/aufgabenart/BERICHT.md`](../aufgabenart/BERICHT.md) (T5)
 
 ### 2.5 Teilhaushalt 05 – Kultur
 
-Der Zuschussbedarf im Teilhaushalt steigt 2027 um 287 TEUR auf 8,3 Mio. EUR (Vorjahr 8,0 Mio. EUR, +4 %; S. 495). Den Anstieg tragen vor allem Kreismusikschule "J. J. Quantz" Merseburg (26311) (+318 TEUR), Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312) (+191 TEUR) und Kreismusikschule "Carl Loewe" Halle (26313) (+110 TEUR), jeweils vor allem durch mehr Personalaufwand (S. 511, 515, 518). Gegenläufig entwickelt sich Burg Querfurt (25212) (−288 TEUR), vor allem durch weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (−160 TEUR) (S. 504). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 1,2 Mio. EUR [R]. Ein Teil der Entlastung ist nur verlagert [R]: Werterhaltung und Wartung von 273 TEUR, die 2026 in fünf Produkten geplant waren, stehen 2027 gebündelt im Produkt Immobilienmanagement (11171) (S. 716; Anlage 2 S. 97). Vergleichbar gerechnet steigt der Zuschussbedarf damit um 560 TEUR statt um 287 TEUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 10,0 Mio. EUR (+20 %), vor allem durch Burg Querfurt (25212) (+1,2 Mio. EUR, mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 504). Auffällig [Muster]: Bei drei Produkten lag der Personalansatz 2026 deutlich unter dem Ist 2025 und steigt 2027 wieder (26311, 26312, 26313; S. 510, 513, 517). Der Anstieg 2027 ist deshalb zum Teil eine Rückkehr auf das Niveau des Ist [R]. Der Stellenplan weist dazu 15,5 befristete Stellen Musikschullehrer/in bis 31.12.2027 aus, erläutert mit „Übernahme Honorarkräfte“ vorbehaltlich Kreistagsbeschluss; am 01.10.2026 waren 13,365 davon besetzt (S. 279).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 287 TEUR auf 8,3 Mio. EUR (Vorjahr 8,0 Mio. EUR, +4 %; S. 495). Den Anstieg tragen vor allem Kreismusikschule "J. J. Quantz" Merseburg (26311) (+318 TEUR), Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312) (+191 TEUR) und Kreismusikschule "Carl Loewe" Halle (26313) (+110 TEUR), jeweils vor allem durch mehr Personalaufwand (S. 511, 515, 518). Gegenläufig entwickelt sich Burg Querfurt (25212) (−288 TEUR), vor allem durch weniger Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen“ (−160 TEUR) (S. 504). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 1,2 Mio. EUR [R]. Ein Teil der Entlastung ist nur verlagert [R]: Werterhaltung und Wartung von 273 TEUR, die 2026 in fünf Produkten geplant waren, stehen 2027 gebündelt im Produkt Immobilienmanagement (11171) (S. 716; Anlage 2 S. 97). Vergleichbar gerechnet steigt der Zuschussbedarf damit um 560 TEUR statt um 287 TEUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 10,0 Mio. EUR (+20 %), vor allem durch Burg Querfurt (25212) (+1,2 Mio. EUR, mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 504). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 7,4 Mio. EUR (HH2026_T1 S. 476–536), im Ergebnis 2025 7,5 Mio. EUR; der Ansatz 2027 liegt um 955 TEUR über dem Wert von 2024 (+13 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 1,2 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 8,7 Mio. EUR angesetzt (HH2026_T1 S. 476–536), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 7,5 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 7,9 Mio. EUR vor (HH2026_T1 S. 476–536); der Ansatz 2027 fällt um 393 TEUR ungünstiger aus. Vergleichsbasis: Der Ansatz 2026 lautet im HH 2027 auf einen Zuschussbedarf von 8,0 Mio. EUR; beschlossen war im HH 2026 ein Zuschussbedarf von 7,6 Mio. EUR (HH2026_T1 S. 476–536). Auffällig [Muster]: Bei drei Produkten lag der Personalansatz 2026 deutlich unter dem Ist 2025 und steigt 2027 wieder (26311, 26312, 26313; S. 510, 513, 517). Der Anstieg 2027 ist deshalb zum Teil eine Rückkehr auf das Niveau des Ist [R]. Der Stellenplan weist dazu 15,5 befristete Stellen Musikschullehrer/in bis 31.12.2027 aus, erläutert mit „Übernahme Honorarkräfte“ vorbehaltlich Kreistagsbeschluss; am 01.10.2026 waren 13,365 davon besetzt (S. 279). Umgliederung: Die Produkte 26311, 26312, 26313 gehörten im HH 2026 zum Teilhaushalt 04, im HH 2027 zum Teilhaushalt 05 (HH2026_T1 S. 476, 479, 482; S. 511, 515, 518). Die Vorjahreswerte sind hier nach der Zuordnung 2027 gerechnet [R].
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
 - 05-1 Stabsstelle Wirtschaftsförderung und Tourismus: **teilweise** (S. 55)
 - 05-2 Amt für Kultur und Sport: **teilweise** (S. 57)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 05-1 Stabsstelle Wirtschaftsförderung und Tourismus | 3 | −1.393,7 | **−1.447,0** | −53,3 | −1.426,0 | teilweise |
-| 05-2 Amt für Kultur und Sport | 8 | −6.651,9 | **−6.885,8** | −233,9 | −8.532,7 | teilweise |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 05-1 Stabsstelle Wirtschaftsförderung und Tourismus | 3 | −749,2 | −1.393,7 | **−1.447,0** | −53,3 | −1.426,0 | teilweise |
+| 05-2 Amt für Kultur und Sport | 8 | −6.628,2 | −6.651,9 | **−6.885,8** | −233,9 | −8.532,7 | teilweise |
 
-**Amt 05-1 Stabsstelle Wirtschaftsförderung und Tourismus.** Der Zuschussbedarf des Amts steigt 2027 leicht um 53 TEUR auf 1,4 Mio. EUR (Vorjahr 1,4 Mio. EUR, +4 %, unter der Relevanzschwelle; S. 525, 528, 531). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 1,4 Mio. EUR). Auffällig [Muster] bei Tourismus (57511): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 245 TEUR, geplant sind 2026 ein Zuschussbedarf von 655 TEUR und 2027 ein Zuschussbedarf von 592 TEUR (S. 531).
+**Amt 05-1 Stabsstelle Wirtschaftsförderung und Tourismus.** Der Zuschussbedarf des Amts steigt 2027 leicht um 53 TEUR auf 1,4 Mio. EUR (Vorjahr 1,4 Mio. EUR, +4 %, unter der Relevanzschwelle; S. 525, 528, 531). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 1,4 Mio. EUR). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 749 TEUR (HH2026_T1 S. 530, 533, 536), im Ergebnis 2025 962 TEUR; der Ansatz 2027 liegt um 698 TEUR über dem Wert von 2024 (+93 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 586 TEUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 1,5 Mio. EUR angesetzt (HH2026_T1 S. 530, 533, 536), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 962 TEUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 1,0 Mio. EUR vor (HH2026_T1 S. 530, 533, 536); der Ansatz 2027 fällt um 407 TEUR ungünstiger aus. Vergleichsbasis: Der Ansatz 2026 lautet im HH 2027 auf einen Zuschussbedarf von 1,4 Mio. EUR; beschlossen war im HH 2026 ein Zuschussbedarf von 1,0 Mio. EUR (HH2026_T1 S. 530, 533, 536). Auffällig [Muster] bei Tourismus (57511): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 245 TEUR, geplant sind 2026 ein Zuschussbedarf von 655 TEUR und 2027 ein Zuschussbedarf von 592 TEUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 445 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 536) [R] (S. 531).
 
-**Amt 05-2 Amt für Kultur und Sport.** Der Zuschussbedarf des Amts steigt 2027 leicht um 234 TEUR auf 6,9 Mio. EUR (Vorjahr 6,7 Mio. EUR, +4 %, unter der Relevanzschwelle; S. 500–523). Dahinter verschieben sich Beträge zwischen Produkten [R]: Kreismusikschule "J. J. Quantz" Merseburg (26311) (+318 TEUR) und Burg Querfurt (25212) (−288 TEUR) (S. 504, 511). Ein Teil der Entlastung ist nur verlagert [R]: Werterhaltung und Wartung von 273 TEUR, die 2026 in fünf Produkten geplant waren, stehen 2027 gebündelt im Produkt Immobilienmanagement (11171) (S. 716; Anlage 2 S. 97). Vergleichbar gerechnet steigt der Zuschussbedarf damit um 507 TEUR statt um 234 TEUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 8,5 Mio. EUR (+24 %), vor allem durch Burg Querfurt (25212) (+1,2 Mio. EUR, mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 504). Auffällig [Muster]: Bei drei Produkten lag der Personalansatz 2026 deutlich unter dem Ist 2025 und steigt 2027 wieder (26311, 26312, 26313; S. 510, 513, 517). Der Anstieg 2027 ist deshalb zum Teil eine Rückkehr auf das Niveau des Ist [R]. Der Stellenplan weist dazu 15,5 befristete Stellen Musikschullehrer/in bis 31.12.2027 aus, erläutert mit „Übernahme Honorarkräfte“ vorbehaltlich Kreistagsbeschluss; am 01.10.2026 waren 13,365 davon besetzt (S. 279).
+**Amt 05-2 Amt für Kultur und Sport.** Der Zuschussbedarf des Amts steigt 2027 leicht um 234 TEUR auf 6,9 Mio. EUR (Vorjahr 6,7 Mio. EUR, +4 %, unter der Relevanzschwelle; S. 500–523). Dahinter verschieben sich Beträge zwischen Produkten [R]: Kreismusikschule "J. J. Quantz" Merseburg (26311) (+318 TEUR) und Burg Querfurt (25212) (−288 TEUR) (S. 504, 511). Ein Teil der Entlastung ist nur verlagert [R]: Werterhaltung und Wartung von 273 TEUR, die 2026 in fünf Produkten geplant waren, stehen 2027 gebündelt im Produkt Immobilienmanagement (11171) (S. 716; Anlage 2 S. 97). Vergleichbar gerechnet steigt der Zuschussbedarf damit um 507 TEUR statt um 234 TEUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 8,5 Mio. EUR (+24 %), vor allem durch Burg Querfurt (25212) (+1,2 Mio. EUR, mehr Aufwand für „Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung“, S. 504). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 6,6 Mio. EUR (HH2026_T1 S. 476–528), im Ergebnis 2025 6,5 Mio. EUR; der Ansatz 2027 liegt um 258 TEUR über dem Wert von 2024 (+4 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 633 TEUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 7,2 Mio. EUR angesetzt (HH2026_T1 S. 476–528), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 6,5 Mio. EUR aus. Auffällig [Muster]: Bei drei Produkten lag der Personalansatz 2026 deutlich unter dem Ist 2025 und steigt 2027 wieder (26311, 26312, 26313; S. 510, 513, 517). Der Anstieg 2027 ist deshalb zum Teil eine Rückkehr auf das Niveau des Ist [R]. Der Stellenplan weist dazu 15,5 befristete Stellen Musikschullehrer/in bis 31.12.2027 aus, erläutert mit „Übernahme Honorarkräfte“ vorbehaltlich Kreistagsbeschluss; am 01.10.2026 waren 13,365 davon besetzt (S. 279).
 
 *Faktencheck Amt 05-1:*
 
@@ -292,28 +332,28 @@ Der Zuschussbedarf im Teilhaushalt steigt 2027 um 287 TEUR auf 8,3 Mio. EUR (Vor
 
 **Produkte mit relevanter Veränderung** (7 von 11; größte 5, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Kreismusikschule "J. J. Quantz" Merseburg (26311)** | −837,6 | −1.155,8 | −318,2 | −1.261,0 | Delle im Vorjahresansatz | S. 511 |
-| **Burg Querfurt (25212)** | −2.011,4 | −1.723,1 | +288,3 | −2.905,6 | relevant | S. 504 |
-| **Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312)** | −591,0 | −782,1 | −191,1 | −851,4 | Delle im Vorjahresansatz | S. 515 |
-| **Kreismusikschule "Carl Loewe" Halle (26313)** | −661,2 | −771,3 | −110,1 | −836,4 | Delle im Vorjahresansatz | S. 518 |
-| **Kulturhistorisches Museum Schloss Merseburg (25211)** | −1.083,1 | −1.001,1 | +82,0 | −1.084,4 | relevant | S. 500 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Kreismusikschule "J. J. Quantz" Merseburg (26311)** | −958,5 | −837,6 | −1.155,8 | −318,2 | −1.261,0 | Delle im Vorjahresansatz, Planverschiebung | S. 511 |
+| **Burg Querfurt (25212)** | −2.025,9 | −2.011,4 | −1.723,1 | +288,3 | −2.905,6 | Planverschiebung | S. 504 |
+| **Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312)** | −747,8 | −591,0 | −782,1 | −191,1 | −851,4 | Delle im Vorjahresansatz | S. 515 |
+| **Kreismusikschule "Carl Loewe" Halle (26313)** | −719,4 | −661,2 | −771,3 | −110,1 | −836,4 | Delle im Vorjahresansatz | S. 518 |
+| **Kulturhistorisches Museum Schloss Merseburg (25211)** | −900,7 | −1.083,1 | −1.001,1 | +82,0 | −1.084,4 | relevant | S. 500 |
 
-**Auffälligkeiten** [Muster] (4 Hinweise zu 4 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (8 Hinweise zu 5 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
 - *Delle im Vorjahresansatz* bei Kreismusikschule "J. J. Quantz" Merseburg (26311): Der Personalansatz 2026 (1,2 Mio. EUR) lag deutlich unter dem Ist 2025 (1,4 Mio. EUR); 2027 steigt er wieder auf 1,6 Mio. EUR (S. 510).
 - *Delle im Vorjahresansatz* bei Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312): Der Personalansatz 2026 (758 TEUR) lag deutlich unter dem Ist 2025 (975 TEUR); 2027 steigt er wieder auf 1,0 Mio. EUR (S. 513).
 - *Delle im Vorjahresansatz* bei Kreismusikschule "Carl Loewe" Halle (26313): Der Personalansatz 2026 (789 TEUR) lag deutlich unter dem Ist 2025 (967 TEUR); 2027 steigt er wieder auf 943 TEUR (S. 517).
-- *Plan weit vom Ist* bei Tourismus (57511): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 245 TEUR, geplant sind 2026 ein Zuschussbedarf von 655 TEUR und 2027 ein Zuschussbedarf von 592 TEUR (S. 531).
+- *Plan weit vom Ist* bei Tourismus (57511): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 245 TEUR, geplant sind 2026 ein Zuschussbedarf von 655 TEUR und 2027 ein Zuschussbedarf von 592 TEUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 445 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 536) [R] (S. 531).
 
 Vertiefung: Freiwillige Leistungen: [`analysen/aufgabenart/BERICHT.md`](../aufgabenart/BERICHT.md) (T5)
 
 ### 2.6 Teilhaushalt 06 – Soziales
 
-Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 341 TEUR auf 47,6 Mio. EUR (Vorjahr 48,0 Mio. EUR, −1 %; S. 536). Den Rückgang tragen vor allem Leistungen in besonderen Fällen nach § 2 AsylbLG (31311) (−1,7 Mio. EUR), Grundleistungen nach § 3 AsylbLG (31321) (−1,5 Mio. EUR) und Hilfe zur Gesundheit (5. Kap. SGB XII) (31141) (−607 TEUR); bei Leistungen in besonderen Fällen nach § 2 AsylbLG vor allem höhere Erträge aus „Kostenerstattung vom Land“ (+1,9 Mio. EUR) (S. 552, 577, 581). Gegenläufig entwickelt sich Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331) (+2,7 Mio. EUR), vor allem durch mehr Aufwand für „Soziale Leistungen an natürl Personen außerhalb v. Einrichtungen - Krankheit, Schwangerschaft & Gebu“ (+1,1 Mio. EUR) (S. 586). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 8,5 Mio. EUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 49,9 Mio. EUR (+5 %), vor allem durch ÖPNV (54711) (+1,1 Mio. EUR, geringere Erträge aus „Zuweisungen vom Land - Investitionen im ÖPNV“, S. 619). Auffällig [Muster] bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR (S. 619).
+Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 341 TEUR auf 47,6 Mio. EUR (Vorjahr 48,0 Mio. EUR, −1 %; S. 536). Den Rückgang tragen vor allem Leistungen in besonderen Fällen nach § 2 AsylbLG (31311) (−1,7 Mio. EUR), Grundleistungen nach § 3 AsylbLG (31321) (−1,5 Mio. EUR) und Hilfe zur Gesundheit (5. Kap. SGB XII) (31141) (−607 TEUR); bei Leistungen in besonderen Fällen nach § 2 AsylbLG vor allem höhere Erträge aus „Kostenerstattung vom Land“ (+1,9 Mio. EUR) (S. 552, 577, 581). Gegenläufig entwickelt sich Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331) (+2,7 Mio. EUR), vor allem durch mehr Aufwand für „Soziale Leistungen an natürl Personen außerhalb v. Einrichtungen - Krankheit, Schwangerschaft & Gebu“ (+1,1 Mio. EUR) (S. 586). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 8,5 Mio. EUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 49,9 Mio. EUR (+5 %), vor allem durch ÖPNV (54711) (+1,1 Mio. EUR, geringere Erträge aus „Zuweisungen vom Land - Investitionen im ÖPNV“, S. 619). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 36,5 Mio. EUR (HH2026_T1 S. 544–627), im Ergebnis 2025 41,6 Mio. EUR; der Ansatz 2027 liegt um 11,1 Mio. EUR über dem Wert von 2024 (+31 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 3,1 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 44,7 Mio. EUR angesetzt (HH2026_T1 S. 544–627), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 41,6 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 48,6 Mio. EUR vor (HH2026_T1 S. 544–627); der Ansatz 2027 fällt um 982 TEUR günstiger aus. Vergleichsbasis: Der Ansatz 2026 lautet im HH 2027 auf einen Zuschussbedarf von 48,0 Mio. EUR; beschlossen war im HH 2026 ein Zuschussbedarf von 46,9 Mio. EUR (HH2026_T1 S. 544–627). Auffällig [Muster] bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR. Der Ansatz 2025 lag dagegen um 294 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 627); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 619).
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
@@ -322,20 +362,20 @@ Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 341 TEUR auf 47,6 Mio. EUR (Vor
 - 06-3 Stabsstelle Soziale Steuerung, ÖPNV: **bestätigt** (S. 65)
 - 06-4 SGB II: **bestätigt** (S. 71)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 06-1 Sozialamt | 12 | −13.695,8 | **−12.877,8** | +818,0 | −13.565,6 | bestätigt |
-| 06-2 Ausländeramt | 11 | −3.581,6 | **−3.205,6** | +376,0 | −3.644,3 | bestätigt |
-| 06-3 Stabsstelle Soziale Steuerung, ÖPNV | 2 | −14.524,9 | **−15.359,2** | −834,3 | −16.268,9 | bestätigt |
-| 06-4 SGB II | 6 | −16.172,5 | **−16.191,2** | −18,7 | −16.376,7 | bestätigt |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 06-1 Sozialamt | 12 | −9.796,6 | −13.695,8 | **−12.877,8** | +818,0 | −13.565,6 | bestätigt |
+| 06-2 Ausländeramt | 11 | −2.451,4 | −3.581,6 | **−3.205,6** | +376,0 | −3.644,3 | bestätigt |
+| 06-3 Stabsstelle Soziale Steuerung, ÖPNV | 2 | −9.669,6 | −14.524,9 | **−15.359,2** | −834,3 | −16.268,9 | bestätigt |
+| 06-4 SGB II | 6 | −14.574,1 | −16.172,5 | **−16.191,2** | −18,7 | −16.376,7 | bestätigt |
 
-**Amt 06-1 Sozialamt.** Der Zuschussbedarf des Amts sinkt 2027 um 818 TEUR auf 12,9 Mio. EUR (Vorjahr 13,7 Mio. EUR, −6 %; S. 546–613). Den Rückgang tragen vor allem Hilfe zur Gesundheit (5. Kap. SGB XII) (31141) (−607 TEUR); bei Hilfe zur Gesundheit (5. Kap. SGB XII) vor allem weniger Aufwand für „Erstattungen an sonstigen öffentlichen Bereich“ (−600 TEUR) (S. 552). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 13,6 Mio. EUR (+5 %), vor allem durch Hilfe zum Lebensunterhalt (3. Kap. SGB XII) (31111) (+236 TEUR, mehr Aufwand für „Soziale Leistungen an natürliche Personen außerhalb von Einrichtungen“, S. 546). Auffällig [Muster] bei Hilfe zum Lebensunterhalt (3. Kap. SGB XII) (31111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,1 Mio. EUR und 2027 ein Zuschussbedarf von 3,1 Mio. EUR (S. 546).
+**Amt 06-1 Sozialamt.** Der Zuschussbedarf des Amts sinkt 2027 um 818 TEUR auf 12,9 Mio. EUR (Vorjahr 13,7 Mio. EUR, −6 %; S. 546–613). Den Rückgang tragen vor allem Hilfe zur Gesundheit (5. Kap. SGB XII) (31141) (−607 TEUR); bei Hilfe zur Gesundheit (5. Kap. SGB XII) vor allem weniger Aufwand für „Erstattungen an sonstigen öffentlichen Bereich“ (−600 TEUR) (S. 552). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 13,6 Mio. EUR (+5 %), vor allem durch Hilfe zum Lebensunterhalt (3. Kap. SGB XII) (31111) (+236 TEUR, mehr Aufwand für „Soziale Leistungen an natürliche Personen außerhalb von Einrichtungen“, S. 546). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 9,8 Mio. EUR (HH2026_T1 S. 550–621), im Ergebnis 2025 10,9 Mio. EUR; der Ansatz 2027 liegt um 3,1 Mio. EUR über dem Wert von 2024 (+31 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 1,4 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 12,3 Mio. EUR angesetzt (HH2026_T1 S. 550–621), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 10,9 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 14,0 Mio. EUR vor (HH2026_T1 S. 550–621); der Ansatz 2027 fällt um 1,1 Mio. EUR günstiger aus. Auffällig [Muster] bei Hilfe zum Lebensunterhalt (3. Kap. SGB XII) (31111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,1 Mio. EUR und 2027 ein Zuschussbedarf von 3,1 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 161 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 550) [R] (S. 546).
 
-**Amt 06-2 Ausländeramt.** Der Zuschussbedarf des Amts sinkt 2027 um 376 TEUR auf 3,2 Mio. EUR (Vorjahr 3,6 Mio. EUR, −10 %; S. 540–593). Den Rückgang tragen vor allem Leistungen in besonderen Fällen nach § 2 AsylbLG (31311) (−1,7 Mio. EUR), Grundleistungen nach § 3 AsylbLG (31321) (−1,5 Mio. EUR) und Aufenthalt von Ausländern (12281) (−77 TEUR); bei Leistungen in besonderen Fällen nach § 2 AsylbLG vor allem höhere Erträge aus „Kostenerstattung vom Land“ (+1,9 Mio. EUR) (S. 543, 577, 581). Gegenläufig entwickelt sich Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331) (+2,7 Mio. EUR), vor allem durch mehr Aufwand für „Soziale Leistungen an natürl Personen außerhalb v. Einrichtungen - Krankheit, Schwangerschaft & Gebu“ (+1,1 Mio. EUR) (S. 586). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 6,3 Mio. EUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 3,6 Mio. EUR (+14 %), vor allem durch Aufenthalt von Ausländern (12281) (+335 TEUR, geringere Erträge aus „Kostenerstattung vom Land - Personal“, S. 543). Auffällig [Muster] bei Leistungen in besonderen Fällen nach § 2 AsylbLG (31311): Das Ergebnis wechselt von einem Zuschussbedarf von 258 TEUR (2026) zu einem Überschuss von 1,5 Mio. EUR (2027) (S. 577).
+**Amt 06-2 Ausländeramt.** Der Zuschussbedarf des Amts sinkt 2027 um 376 TEUR auf 3,2 Mio. EUR (Vorjahr 3,6 Mio. EUR, −10 %; S. 540–593). Den Rückgang tragen vor allem Leistungen in besonderen Fällen nach § 2 AsylbLG (31311) (−1,7 Mio. EUR), Grundleistungen nach § 3 AsylbLG (31321) (−1,5 Mio. EUR) und Aufenthalt von Ausländern (12281) (−77 TEUR); bei Leistungen in besonderen Fällen nach § 2 AsylbLG vor allem höhere Erträge aus „Kostenerstattung vom Land“ (+1,9 Mio. EUR) (S. 543, 577, 581). Gegenläufig entwickelt sich Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331) (+2,7 Mio. EUR), vor allem durch mehr Aufwand für „Soziale Leistungen an natürl Personen außerhalb v. Einrichtungen - Krankheit, Schwangerschaft & Gebu“ (+1,1 Mio. EUR) (S. 586). Netto verdeckt das größere Verschiebungen: Die Produkte bewegen sich zusammen um 6,3 Mio. EUR [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 3,6 Mio. EUR (+14 %), vor allem durch Aufenthalt von Ausländern (12281) (+335 TEUR, geringere Erträge aus „Kostenerstattung vom Land - Personal“, S. 543). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 2,5 Mio. EUR (HH2026_T1 S. 544–601), im Ergebnis 2025 3,0 Mio. EUR; der Ansatz 2027 liegt um 754 TEUR über dem Wert von 2024 (+31 %) [R]. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 4,0 Mio. EUR vor (HH2026_T1 S. 544–601); der Ansatz 2027 fällt um 763 TEUR günstiger aus. Auffällig [Muster] bei Leistungen in besonderen Fällen nach § 2 AsylbLG (31311): Das Ergebnis wechselt von einem Zuschussbedarf von 258 TEUR (2026) zu einem Überschuss von 1,5 Mio. EUR (2027) (S. 577).
 
-**Amt 06-3 Stabsstelle Soziale Steuerung, ÖPNV.** Der Zuschussbedarf des Amts steigt 2027 um 834 TEUR auf 15,4 Mio. EUR (Vorjahr 14,5 Mio. EUR, +6 %; S. 616, 619). Den Anstieg tragen vor allem ÖPNV (54711) (+831 TEUR); bei ÖPNV vor allem mehr Aufwand für „Zuschüsse für laufende Zwecke an sonstige öffentliche Sonderrechnungen“ (+1,5 Mio. EUR) (S. 619). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 16,3 Mio. EUR (+6 %), vor allem durch ÖPNV (54711) (+1,1 Mio. EUR, geringere Erträge aus „Zuweisungen vom Land - Investitionen im ÖPNV“, S. 619). Auffällig [Muster] bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR (S. 619).
+**Amt 06-3 Stabsstelle Soziale Steuerung, ÖPNV.** Der Zuschussbedarf des Amts steigt 2027 um 834 TEUR auf 15,4 Mio. EUR (Vorjahr 14,5 Mio. EUR, +6 %; S. 616, 619). Den Anstieg tragen vor allem ÖPNV (54711) (+831 TEUR); bei ÖPNV vor allem mehr Aufwand für „Zuschüsse für laufende Zwecke an sonstige öffentliche Sonderrechnungen“ (+1,5 Mio. EUR) (S. 619). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 16,3 Mio. EUR (+6 %), vor allem durch ÖPNV (54711) (+1,1 Mio. EUR, geringere Erträge aus „Zuweisungen vom Land - Investitionen im ÖPNV“, S. 619). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 9,7 Mio. EUR (HH2026_T1 S. 624, 627), im Ergebnis 2025 12,8 Mio. EUR; der Ansatz 2027 liegt um 5,7 Mio. EUR über dem Wert von 2024 (+59 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 343 TEUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 13,2 Mio. EUR angesetzt (HH2026_T1 S. 624, 627), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 12,8 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 14,0 Mio. EUR vor (HH2026_T1 S. 624, 627); der Ansatz 2027 fällt um 1,4 Mio. EUR ungünstiger aus. Vergleichsbasis: Der Ansatz 2026 lautet im HH 2027 auf einen Zuschussbedarf von 14,5 Mio. EUR; beschlossen war im HH 2026 ein Zuschussbedarf von 13,2 Mio. EUR (HH2026_T1 S. 624, 627). Auffällig [Muster] bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR. Der Ansatz 2025 lag dagegen um 294 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 627); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 619).
 
-**Amt 06-4 SGB II.** Der Zuschussbedarf des Amts bleibt 2027 mit 16,2 Mio. EUR nahezu unverändert (Vorjahr 16,2 Mio. EUR; S. 563–573). Dahinter verschieben sich Beträge zwischen Produkten [R]: Einmalige Leistungen (31231) (−130 TEUR) und Leistungen für Unterkunft und Heizung (31211) (+88 TEUR) (S. 563, 567). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 16,4 Mio. EUR). Auffällig [Muster] bei Leistungen für Unterkunft und Heizung (31211): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 14,0 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 15,0 Mio. EUR und 2027 ein Zuschussbedarf von 15,1 Mio. EUR (S. 563).
+**Amt 06-4 SGB II.** Der Zuschussbedarf des Amts bleibt 2027 mit 16,2 Mio. EUR nahezu unverändert (Vorjahr 16,2 Mio. EUR; S. 563–573). Dahinter verschieben sich Beträge zwischen Produkten [R]: Einmalige Leistungen (31231) (−130 TEUR) und Leistungen für Unterkunft und Heizung (31211) (+88 TEUR) (S. 563, 567). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 16,4 Mio. EUR). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 14,6 Mio. EUR (HH2026_T1 S. 567–577), im Ergebnis 2025 14,9 Mio. EUR; der Ansatz 2027 liegt um 1,6 Mio. EUR über dem Wert von 2024 (+11 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 1,3 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 16,2 Mio. EUR angesetzt (HH2026_T1 S. 567–577), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 14,9 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 16,6 Mio. EUR vor (HH2026_T1 S. 567–577); der Ansatz 2027 fällt um 447 TEUR günstiger aus. Vergleichsbasis: Der Ansatz 2026 lautet im HH 2027 auf einen Zuschussbedarf von 16,2 Mio. EUR; beschlossen war im HH 2026 ein Zuschussbedarf von 16,5 Mio. EUR (HH2026_T1 S. 567–577). Auffällig [Muster] bei Leistungen für Unterkunft und Heizung (31211): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 14,0 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 15,0 Mio. EUR und 2027 ein Zuschussbedarf von 15,1 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 836 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 567) [R] (S. 563).
 
 *Faktencheck Amt 06-2:*
 
@@ -365,75 +405,75 @@ Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 341 TEUR auf 47,6 Mio. EUR (Vor
 
 **Produkte mit relevanter Veränderung** (11 von 29; größte 5, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331)** | −167,8 | −2.863,0 | −2.695,2 | −2.875,4 | relevant | S. 586 |
-| **Leistungen in besonderen Fällen nach § 2 AsylbLG (31311)** | −258,4 | 1.460,3 | +1.718,7 | 1.443,3 | Vorzeichenwechsel | S. 577 |
-| **Grundleistungen nach § 3 AsylbLG (31321)** | −683,4 | 829,3 | +1.512,7 | 802,1 | Vorzeichenwechsel | S. 581 |
-| **ÖPNV (54711)** | −13.926,8 | −14.757,4 | −830,6 | −15.835,9 | Plan weit vom Ist, schleichend | S. 619 |
-| **Hilfe zur Gesundheit (5. Kap. SGB XII) (31141)** | −2.473,0 | −1.865,9 | +607,1 | −1.869,2 | Plan weit vom Ist | S. 552 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331)** | −956,7 | −167,8 | −2.863,0 | −2.695,2 | −2.875,4 | Plan-Ist-Abweichung, Planverschiebung | S. 586 |
+| **Leistungen in besonderen Fällen nach § 2 AsylbLG (31311)** | 730,0 | −258,4 | 1.460,3 | +1.718,7 | 1.443,3 | Vorzeichenwechsel, Plan-Ist-Abweichung, Planverschiebung | S. 577 |
+| **Grundleistungen nach § 3 AsylbLG (31321)** | −327,9 | −683,4 | 829,3 | +1.512,7 | 802,1 | Vorzeichenwechsel, Plan-Ist-Abweichung, Planverschiebung | S. 581 |
+| **ÖPNV (54711)** | −9.167,8 | −13.926,8 | −14.757,4 | −830,6 | −15.835,9 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 619 |
+| **Hilfe zur Gesundheit (5. Kap. SGB XII) (31141)** | −1.196,4 | −2.473,0 | −1.865,9 | +607,1 | −1.869,2 | Plan weit vom Ist, Plan-Ist-Abweichung, Planverschiebung | S. 552 |
 
-**Auffälligkeiten** [Muster] (11 Hinweise zu 9 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (25 Hinweise zu 12 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
-- *Plan weit vom Ist* bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR (S. 619).
-- *Plan weit vom Ist* bei Leistungen für Unterkunft und Heizung (31211): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 14,0 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 15,0 Mio. EUR und 2027 ein Zuschussbedarf von 15,1 Mio. EUR (S. 563).
-- *Plan weit vom Ist* bei Hilfe zum Lebensunterhalt (3. Kap. SGB XII) (31111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,1 Mio. EUR und 2027 ein Zuschussbedarf von 3,1 Mio. EUR (S. 546).
-- *Plan weit vom Ist* bei Eingliederungshilfe nach SGB IX (31411): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,8 Mio. EUR und 2027 ein Zuschussbedarf von 2,9 Mio. EUR (S. 596).
+- *Plan weit vom Ist* bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR. Der Ansatz 2025 lag dagegen um 294 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 627); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 619).
+- *Plan weit vom Ist* bei Leistungen für Unterkunft und Heizung (31211): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 14,0 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 15,0 Mio. EUR und 2027 ein Zuschussbedarf von 15,1 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 836 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 567) [R] (S. 563).
+- *Plan weit vom Ist* bei Hilfe zum Lebensunterhalt (3. Kap. SGB XII) (31111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,1 Mio. EUR und 2027 ein Zuschussbedarf von 3,1 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 161 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 550) [R] (S. 546).
+- *Plan weit vom Ist* bei Eingliederungshilfe nach SGB IX (31411): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,8 Mio. EUR und 2027 ein Zuschussbedarf von 2,9 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 192 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 604) [R] (S. 596).
 
 Vertiefung: Freiwillige Leistungen/Zuschüsse: [`analysen/aufgabenart/BERICHT.md`](../aufgabenart/BERICHT.md) (T5)
 
 ### 2.7 Teilhaushalt 07 – Jugend
 
-Der Zuschussbedarf im Teilhaushalt steigt 2027 um 4,1 Mio. EUR auf 74,0 Mio. EUR (Vorjahr 69,9 Mio. EUR, +6 %; S. 623). Den Anstieg tragen vor allem Hilfen zur Erziehung (36331) (+2,5 Mio. EUR) und Eingliederungshilfe für seelisch behinderte Kinder und (36343) (+1,0 Mio. EUR); bei Hilfen zur Erziehung vor allem mehr Aufwand für „Soziale Leistungen an natürliche Personen in Einrichtungen“ (+2,0 Mio. EUR) (S. 648, 660). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 85,0 Mio. EUR (+15 %), vor allem durch Hilfen zur Erziehung (36331) (+8,7 Mio. EUR, mehr Aufwand für „Soziale Leistungen an natürliche Personen in Einrichtungen“, S. 648). Auffällig [Muster] bei Hilfen zur Erziehung (36331): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 27,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 32,1 Mio. EUR und 2027 ein Zuschussbedarf von 34,6 Mio. EUR (S. 648).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 4,1 Mio. EUR auf 74,0 Mio. EUR (Vorjahr 69,9 Mio. EUR, +6 %; S. 623). Den Anstieg tragen vor allem Hilfen zur Erziehung (36331) (+2,5 Mio. EUR) und Eingliederungshilfe für seelisch behinderte Kinder und (36343) (+1,0 Mio. EUR); bei Hilfen zur Erziehung vor allem mehr Aufwand für „Soziale Leistungen an natürliche Personen in Einrichtungen“ (+2,0 Mio. EUR) (S. 648, 660). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 85,0 Mio. EUR (+15 %), vor allem durch Hilfen zur Erziehung (36331) (+8,7 Mio. EUR, mehr Aufwand für „Soziale Leistungen an natürliche Personen in Einrichtungen“, S. 648). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 54,9 Mio. EUR (HH2026_T1 S. 635–683), im Ergebnis 2025 62,2 Mio. EUR; der Ansatz 2027 liegt um 19,1 Mio. EUR über dem Wert von 2024 (+35 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 733 TEUR ungünstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 61,4 Mio. EUR angesetzt (HH2026_T1 S. 635–683), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 62,2 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 69,4 Mio. EUR vor (HH2026_T1 S. 635–683); der Ansatz 2027 fällt um 4,6 Mio. EUR ungünstiger aus. Vergleichsbasis: Der Ansatz 2026 lautet im HH 2027 auf einen Zuschussbedarf von 69,9 Mio. EUR; beschlossen war im HH 2026 ein Zuschussbedarf von 66,7 Mio. EUR (HH2026_T1 S. 635–683). Auffällig [Muster] bei Hilfen zur Erziehung (36331): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 27,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 32,1 Mio. EUR und 2027 ein Zuschussbedarf von 34,6 Mio. EUR. Der Ansatz 2025 lag dagegen um 882 TEUR günstiger als das Ergebnis (HH2026_T1 S. 656); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 648).
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
 - 07 Jugendamt: **bestätigt** (S. 74)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 07 Jugendamt | 16 | −69.803,6 | **−73.929,0** | −4.125,4 | −84.931,0 | bestätigt |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 07 Jugendamt | 16 | −54.856,1 | −69.803,6 | **−73.929,0** | −4.125,4 | −84.931,0 | bestätigt |
 
 **Produkte mit relevanter Veränderung** (7 von 17; größte 5, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Hilfen zur Erziehung (36331)** | −32.119,3 | −34.646,1 | −2.526,8 | −43.383,6 | Plan weit vom Ist, schleichend | S. 648 |
-| **Eingliederungshilfe für seelisch behinderte Kinder und (36343)** | −7.489,8 | −8.487,1 | −997,3 | −8.544,4 | Plan weit vom Ist, schleichend | S. 660 |
-| **Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ (36111)** | −17.505,2 | −17.836,5 | −331,3 | −19.448,3 | Plan weit vom Ist, schleichend | S. 631 |
-| **Hilfen für junge Volljährige, Inobhutnahme (36341)** | −2.133,8 | −2.303,2 | −169,4 | −2.418,7 | Plan weit vom Ist, schleichend | S. 654 |
-| **Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen, (36342)** | −1.073,9 | −1.238,9 | −165,0 | −1.260,2 | Plan weit vom Ist, schleichend | S. 657 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Hilfen zur Erziehung (36331)** | −22.406,5 | −32.119,3 | −34.646,1 | −2.526,8 | −43.383,6 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 648 |
+| **Eingliederungshilfe für seelisch behinderte Kinder und (36343)** | −6.045,7 | −7.489,8 | −8.487,1 | −997,3 | −8.544,4 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 660 |
+| **Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ (36111)** | −15.889,2 | −17.505,2 | −17.836,5 | −331,3 | −19.448,3 | Plan weit vom Ist, schleichend, Planverschiebung | S. 631 |
+| **Hilfen für junge Volljährige, Inobhutnahme (36341)** | −1.504,4 | −2.133,8 | −2.303,2 | −169,4 | −2.418,7 | Plan weit vom Ist, schleichend, Planverschiebung | S. 654 |
+| **Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen, (36342)** | −686,3 | −1.073,9 | −1.238,9 | −165,0 | −1.260,2 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung | S. 657 |
 
-**Auffälligkeiten** [Muster] (15 Hinweise zu 9 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (25 Hinweise zu 10 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
-- *Plan weit vom Ist* bei Hilfen zur Erziehung (36331): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 27,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 32,1 Mio. EUR und 2027 ein Zuschussbedarf von 34,6 Mio. EUR (S. 648).
-- *Plan weit vom Ist* bei Eingliederungshilfe für seelisch behinderte Kinder und (36343): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 6,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,5 Mio. EUR und 2027 ein Zuschussbedarf von 8,5 Mio. EUR (S. 660).
-- *Plan weit vom Ist* bei Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ (36111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 16,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 17,5 Mio. EUR und 2027 ein Zuschussbedarf von 17,8 Mio. EUR (S. 631).
-- *Plan weit vom Ist* bei Hilfen für junge Volljährige, Inobhutnahme (36341): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,7 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,1 Mio. EUR und 2027 ein Zuschussbedarf von 2,3 Mio. EUR (S. 654).
+- *Plan weit vom Ist* bei Hilfen zur Erziehung (36331): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 27,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 32,1 Mio. EUR und 2027 ein Zuschussbedarf von 34,6 Mio. EUR. Der Ansatz 2025 lag dagegen um 882 TEUR günstiger als das Ergebnis (HH2026_T1 S. 656); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 648).
+- *Plan weit vom Ist* bei Eingliederungshilfe für seelisch behinderte Kinder und (36343): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 6,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,5 Mio. EUR und 2027 ein Zuschussbedarf von 8,5 Mio. EUR. Der Ansatz 2025 lag dagegen um 379 TEUR günstiger als das Ergebnis (HH2026_T1 S. 668); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 660).
+- *Plan weit vom Ist* bei Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ (36111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 16,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 17,5 Mio. EUR und 2027 ein Zuschussbedarf von 17,8 Mio. EUR. Der Ansatz 2025 lag dagegen nahe am Ergebnis (Zuschussbedarf von 16,7 Mio. EUR; HH2026_T1 S. 639); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 631).
+- *Plan weit vom Ist* bei Hilfen für junge Volljährige, Inobhutnahme (36341): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,7 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,1 Mio. EUR und 2027 ein Zuschussbedarf von 2,3 Mio. EUR. Der Ansatz 2025 lag dagegen um 215 TEUR günstiger als das Ergebnis (HH2026_T1 S. 662); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 654).
 
 Vertiefung: Jugendhilfe im Detail: [`analysen/jugendhilfe/BERICHT.md`](../jugendhilfe/BERICHT.md) (T3)
 
 ### 2.8 Teilhaushalt 08 – Gesundheit, Veterinär- und Lebensmittelüberwachung
 
-Der Zuschussbedarf im Teilhaushalt steigt 2027 um 399 TEUR auf 7,2 Mio. EUR (Vorjahr 6,8 Mio. EUR, +6 %; S. 678). Den Anstieg tragen vor allem Gesundheitsschutz (41441) (+338 TEUR) und Lebensmittelüberwachung (12231) (+123 TEUR); bei Gesundheitsschutz vor allem geringere Erträge aus „Zuweisungen vom Land - Personal“ (−272 TEUR) (S. 682, 703). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 7,7 Mio. EUR (+7 %), vor allem durch Gesundheitshilfe (41431) (+154 TEUR, mehr Personalaufwand, S. 699). Auffällig [Muster] bei Gesundheitshilfe (41431): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,3 Mio. EUR und 2027 ein Zuschussbedarf von 2,2 Mio. EUR (S. 699).
+Der Zuschussbedarf im Teilhaushalt steigt 2027 um 399 TEUR auf 7,2 Mio. EUR (Vorjahr 6,8 Mio. EUR, +6 %; S. 678). Den Anstieg tragen vor allem Gesundheitsschutz (41441) (+338 TEUR) und Lebensmittelüberwachung (12231) (+123 TEUR); bei Gesundheitsschutz vor allem geringere Erträge aus „Zuweisungen vom Land - Personal“ (−272 TEUR) (S. 682, 703). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 7,7 Mio. EUR (+7 %), vor allem durch Gesundheitshilfe (41431) (+154 TEUR, mehr Personalaufwand, S. 699). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 5,5 Mio. EUR (HH2026_T1 S. 690–712), im Ergebnis 2025 6,2 Mio. EUR; der Ansatz 2027 liegt um 1,7 Mio. EUR über dem Wert von 2024 (+31 %) [R]. Auffällig [Muster] bei Gesundheitshilfe (41431): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,3 Mio. EUR und 2027 ein Zuschussbedarf von 2,2 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 184 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 706) [R] (S. 699).
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
 - 08-1 Veterinär-u.Lebensmittelüberwachungsamt: **teilweise** (S. 86)
 - 08-2 Gesundheitsamt: **bestätigt** (S. 86)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 08-1 Veterinär-u.Lebensmittelüberwachungsamt | 3 | −2.552,2 | **−2.692,3** | −140,1 | −2.865,9 | teilweise |
-| 08-2 Gesundheitsamt | 3 | −4.220,3 | **−4.479,1** | −258,8 | −4.789,9 | bestätigt |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 08-1 Veterinär-u.Lebensmittelüberwachungsamt | 3 | −2.331,5 | −2.552,2 | **−2.692,3** | −140,1 | −2.865,9 | teilweise |
+| 08-2 Gesundheitsamt | 3 | −3.131,2 | −4.220,3 | **−4.479,1** | −258,8 | −4.789,9 | bestätigt |
 
-**Amt 08-1 Veterinär-u.Lebensmittelüberwachungsamt.** Der Zuschussbedarf des Amts steigt 2027 um 140 TEUR auf 2,7 Mio. EUR (Vorjahr 2,6 Mio. EUR, +5 %; S. 682, 685, 688). Den Anstieg tragen vor allem Lebensmittelüberwachung (12231) (+123 TEUR) und Tierseuchenbekämpfung und Tierschutz (12241) (+42 TEUR); bei Lebensmittelüberwachung vor allem mehr Personalaufwand (+128 TEUR) (S. 682, 688). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 2,9 Mio. EUR (+6 %), vor allem durch Lebensmittelüberwachung (12231) (+96 TEUR, mehr Personalaufwand, S. 682).
+**Amt 08-1 Veterinär-u.Lebensmittelüberwachungsamt.** Der Zuschussbedarf des Amts steigt 2027 um 140 TEUR auf 2,7 Mio. EUR (Vorjahr 2,6 Mio. EUR, +5 %; S. 682, 685, 688). Den Anstieg tragen vor allem Lebensmittelüberwachung (12231) (+123 TEUR) und Tierseuchenbekämpfung und Tierschutz (12241) (+42 TEUR); bei Lebensmittelüberwachung vor allem mehr Personalaufwand (+128 TEUR) (S. 682, 688). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 2,9 Mio. EUR (+6 %), vor allem durch Lebensmittelüberwachung (12231) (+96 TEUR, mehr Personalaufwand, S. 682). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 2,3 Mio. EUR (HH2026_T1 S. 690, 693, 696), im Ergebnis 2025 2,6 Mio. EUR; der Ansatz 2027 liegt um 361 TEUR über dem Wert von 2024 (+15 %) [R].
 
-**Amt 08-2 Gesundheitsamt.** Der Zuschussbedarf des Amts steigt 2027 um 259 TEUR auf 4,5 Mio. EUR (Vorjahr 4,2 Mio. EUR, +6 %; S. 693, 699, 703). Den Anstieg tragen vor allem Gesundheitsschutz (41441) (+338 TEUR); bei Gesundheitsschutz vor allem geringere Erträge aus „Zuweisungen vom Land - Personal“ (−272 TEUR) (S. 703). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,8 Mio. EUR (+7 %), vor allem durch Gesundheitshilfe (41431) (+154 TEUR, mehr Personalaufwand, S. 699). Auffällig [Muster] bei Gesundheitshilfe (41431): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,3 Mio. EUR und 2027 ein Zuschussbedarf von 2,2 Mio. EUR (S. 699).
+**Amt 08-2 Gesundheitsamt.** Der Zuschussbedarf des Amts steigt 2027 um 259 TEUR auf 4,5 Mio. EUR (Vorjahr 4,2 Mio. EUR, +6 %; S. 693, 699, 703). Den Anstieg tragen vor allem Gesundheitsschutz (41441) (+338 TEUR); bei Gesundheitsschutz vor allem geringere Erträge aus „Zuweisungen vom Land - Personal“ (−272 TEUR) (S. 703). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,8 Mio. EUR (+7 %), vor allem durch Gesundheitshilfe (41431) (+154 TEUR, mehr Personalaufwand, S. 699). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 3,1 Mio. EUR (HH2026_T1 S. 701, 706, 710), im Ergebnis 2025 3,6 Mio. EUR; der Ansatz 2027 liegt um 1,3 Mio. EUR über dem Wert von 2024 (+43 %) [R]. Auffällig [Muster] bei Gesundheitshilfe (41431): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,3 Mio. EUR und 2027 ein Zuschussbedarf von 2,2 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 184 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 706) [R] (S. 699).
 
 *Faktencheck Amt 08-1:*
 
@@ -443,21 +483,22 @@ Der Zuschussbedarf im Teilhaushalt steigt 2027 um 399 TEUR auf 7,2 Mio. EUR (Vor
 
 **Produkte mit relevanter Veränderung** (2 von 7; größte 2, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Gesundheitsschutz (41441)** | −834,3 | −1.172,2 | −337,9 | −1.253,7 | relevant | S. 703 |
-| **Lebensmittelüberwachung (12231)** | −1.287,1 | −1.409,7 | −122,6 | −1.506,0 | relevant | S. 682 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Gesundheitsschutz (41441)** | −803,6 | −834,3 | −1.172,2 | −337,9 | −1.253,7 | Planverschiebung | S. 703 |
+| **Lebensmittelüberwachung (12231)** | −1.187,6 | −1.287,1 | −1.409,7 | −122,6 | −1.506,0 | relevant | S. 682 |
 
-**Auffälligkeiten** [Muster] (2 Hinweise zu 2 Produkten/Konten, die wichtigsten 2; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (3 Hinweise zu 3 Produkten/Konten, die wichtigsten 3; alle in `out/auffaelligkeiten.csv`):
 
-- *Plan weit vom Ist* bei Gesundheitshilfe (41431): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,3 Mio. EUR und 2027 ein Zuschussbedarf von 2,2 Mio. EUR (S. 699).
+- *Plan weit vom Ist* bei Gesundheitshilfe (41431): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 1,9 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 2,3 Mio. EUR und 2027 ein Zuschussbedarf von 2,2 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 184 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 706) [R] (S. 699).
 - *weggefallen* bei Gesundheitsschutz (41441): Das Konto 414105 „Zuweisungen vom Land - Personal“ (Ertrag) entfällt 2027; 2026 waren 272 TEUR angesetzt (S. 702).
+- *Planverschiebung* bei Gesundheitsschutz (41441): Der Ansatz 2027 fällt um 291 TEUR ungünstiger aus als die Finanzplanung im HH 2026 (Zuschussbedarf von 882 TEUR; HH2026_T1 S. 710) (S. 710).
 
 ### 2.9 Teilhaushalt 09 – Räumliche Planung, Bauen und Umwelt
 
-Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 1,6 Mio. EUR auf 21,2 Mio. EUR (Vorjahr 22,8 Mio. EUR, −7 %; S. 709). Den Rückgang tragen vor allem Bau und Unterhaltung der Kreisstraßen (54211) (−1,7 Mio. EUR); bei Bau und Unterhaltung der Kreisstraßen vor allem weniger Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“ (−1,3 Mio. EUR) (S. 744). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 23,4 Mio. EUR (+11 %), vor allem durch Bau und Unterhaltung der Kreisstraßen (54211) (+1,9 Mio. EUR, mehr Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“, S. 744). Auffällig [Muster] bei Bau und Unterhaltung der Kreisstraßen (54211): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 13,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 9,2 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 744).
+Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 1,6 Mio. EUR auf 21,2 Mio. EUR (Vorjahr 22,8 Mio. EUR, −7 %; S. 709). Den Rückgang tragen vor allem Bau und Unterhaltung der Kreisstraßen (54211) (−1,7 Mio. EUR); bei Bau und Unterhaltung der Kreisstraßen vor allem weniger Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“ (−1,3 Mio. EUR) (S. 744). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 23,4 Mio. EUR (+11 %), vor allem durch Bau und Unterhaltung der Kreisstraßen (54211) (+1,9 Mio. EUR, mehr Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“, S. 744). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 19,6 Mio. EUR (HH2026_T1 S. 719–764), im Ergebnis 2025 24,4 Mio. EUR; der Ansatz 2027 liegt um 1,6 Mio. EUR über dem Wert von 2024 (+8 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 4,5 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 28,9 Mio. EUR angesetzt (HH2026_T1 S. 719–764), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 24,4 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 21,9 Mio. EUR vor (HH2026_T1 S. 719–764); der Ansatz 2027 fällt um 753 TEUR günstiger aus. Vergleichsbasis: Der Ansatz 2026 lautet im HH 2027 auf einen Zuschussbedarf von 22,8 Mio. EUR; beschlossen war im HH 2026 ein Zuschussbedarf von 23,3 Mio. EUR (HH2026_T1 S. 719–764). Auffällig [Muster] bei Bau und Unterhaltung der Kreisstraßen (54211): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 13,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 9,2 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR. Der Ansatz 2025 lag dagegen um 1,9 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 749); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 744).
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
@@ -465,17 +506,17 @@ Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 1,6 Mio. EUR auf 21,2 Mio. EUR 
 - 09-2 Bauamt: **bestätigt** (S. 88)
 - 09-3 Umweltamt: **teilweise** (S. 89)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 09-1 Amt für Bauordnung und Denkmalschutz | 5 | −65,0 | **175,8** | +240,8 | −1,3 | bestätigt |
-| 09-2 Bauamt | 5 | −18.791,5 | **−17.380,3** | +1.411,2 | −19.124,3 | bestätigt |
-| 09-3 Umweltamt | 7 | −3.904,0 | **−3.983,6** | −79,6 | −4.315,9 | teilweise |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 09-1 Amt für Bauordnung und Denkmalschutz | 5 | 70,6 | −65,0 | **175,8** | +240,8 | −1,3 | bestätigt |
+| 09-2 Bauamt | 5 | −16.025,5 | −18.791,5 | **−17.380,3** | +1.411,2 | −19.124,3 | bestätigt |
+| 09-3 Umweltamt | 7 | −3.601,5 | −3.904,0 | **−3.983,6** | −79,6 | −4.315,9 | teilweise |
 
-**Amt 09-1 Amt für Bauordnung und Denkmalschutz.** Das Ergebnis des Amts dreht 2027: Aus einem Zuschussbedarf von 65 TEUR im Vorjahr wird ein Überschuss von 176 TEUR (S. 724–734). Den Anstieg tragen vor allem Aufgaben der Bauordnung und Bauaufsicht (52111) (+210 TEUR) und Räumliche Planung (51111) (+95 TEUR); bei Aufgaben der Bauordnung und Bauaufsicht vor allem weniger Aufwand für „Aufwendungen für sonstige Dienstleistungen - Gefahrenabwehr“ (−150 TEUR) (S. 726, 729). Bis 2030 dreht das Ergebnis laut Finanzplanung zu einem Zuschussbedarf von 1 TEUR, vor allem durch Aufgaben der Bauordnung und Bauaufsicht (52111) (−124 TEUR, mehr Personalaufwand, S. 729). Auffällig [Muster] bei Aufgaben der Bauordnung und Bauaufsicht (52111): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Überschuss von 751 TEUR, geplant sind 2026 ein Überschuss von 925 TEUR und 2027 ein Überschuss von 1,1 Mio. EUR (S. 729).
+**Amt 09-1 Amt für Bauordnung und Denkmalschutz.** Das Ergebnis des Amts dreht 2027: Aus einem Zuschussbedarf von 65 TEUR im Vorjahr wird ein Überschuss von 176 TEUR (S. 724–734). Den Anstieg tragen vor allem Aufgaben der Bauordnung und Bauaufsicht (52111) (+210 TEUR) und Räumliche Planung (51111) (+95 TEUR); bei Aufgaben der Bauordnung und Bauaufsicht vor allem weniger Aufwand für „Aufwendungen für sonstige Dienstleistungen - Gefahrenabwehr“ (−150 TEUR) (S. 726, 729). Bis 2030 dreht das Ergebnis laut Finanzplanung zu einem Zuschussbedarf von 1 TEUR, vor allem durch Aufgaben der Bauordnung und Bauaufsicht (52111) (−124 TEUR, mehr Personalaufwand, S. 729). Über die Jahre: Das Ergebnis 2024 war ein Überschuss von 71 TEUR (HH2026_T1 S. 729–739), das Ergebnis 2025 ein Zuschussbedarf von 238 TEUR, geplant ist 2027 ein Überschuss von 176 TEUR. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 486 TEUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 724 TEUR angesetzt (HH2026_T1 S. 729–739), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 238 TEUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Zuschussbedarf von 531 TEUR vor (HH2026_T1 S. 729–739); der Ansatz 2027 fällt um 707 TEUR günstiger aus. Vergleichsbasis: Der Ansatz 2026 lautet im HH 2027 auf einen Zuschussbedarf von 65 TEUR; beschlossen war im HH 2026 ein Zuschussbedarf von 415 TEUR (HH2026_T1 S. 729–739). Auffällig [Muster] bei Aufgaben der Bauordnung und Bauaufsicht (52111): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Überschuss von 751 TEUR, geplant sind 2026 ein Überschuss von 925 TEUR und 2027 ein Überschuss von 1,1 Mio. EUR. Der Ansatz 2025 lag dagegen um 490 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 734); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 729).
 
-**Amt 09-2 Bauamt.** Der Zuschussbedarf des Amts sinkt 2027 um 1,4 Mio. EUR auf 17,4 Mio. EUR (Vorjahr 18,8 Mio. EUR, −8 %; S. 713–744). Den Rückgang tragen vor allem Bau und Unterhaltung der Kreisstraßen (54211) (−1,7 Mio. EUR); bei Bau und Unterhaltung der Kreisstraßen vor allem weniger Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“ (−1,3 Mio. EUR) (S. 744). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 19,1 Mio. EUR (+10 %), vor allem durch Bau und Unterhaltung der Kreisstraßen (54211) (+1,9 Mio. EUR, mehr Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“, S. 744). Auffällig [Muster] bei Bau und Unterhaltung der Kreisstraßen (54211): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 13,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 9,2 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 744).
+**Amt 09-2 Bauamt.** Der Zuschussbedarf des Amts sinkt 2027 um 1,4 Mio. EUR auf 17,4 Mio. EUR (Vorjahr 18,8 Mio. EUR, −8 %; S. 713–744). Den Rückgang tragen vor allem Bau und Unterhaltung der Kreisstraßen (54211) (−1,7 Mio. EUR); bei Bau und Unterhaltung der Kreisstraßen vor allem weniger Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“ (−1,3 Mio. EUR) (S. 744). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 19,1 Mio. EUR (+10 %), vor allem durch Bau und Unterhaltung der Kreisstraßen (54211) (+1,9 Mio. EUR, mehr Aufwand für „Unterhaltung des sonstig. unbewegl. Vermögens“, S. 744). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 16,0 Mio. EUR (HH2026_T1 S. 719–749), im Ergebnis 2025 21,1 Mio. EUR; der Ansatz 2027 liegt um 1,4 Mio. EUR über dem Wert von 2024 (+8 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 3,3 Mio. EUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 24,3 Mio. EUR angesetzt (HH2026_T1 S. 719–749), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 21,1 Mio. EUR aus. Auffällig [Muster] bei Bau und Unterhaltung der Kreisstraßen (54211): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 13,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 9,2 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR. Der Ansatz 2025 lag dagegen um 1,9 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 749); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 744).
 
-**Amt 09-3 Umweltamt.** Der Zuschussbedarf des Amts steigt 2027 leicht um 80 TEUR auf 4,0 Mio. EUR (Vorjahr 3,9 Mio. EUR, +2 %, unter der Relevanzschwelle; S. 738–759). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,3 Mio. EUR (+8 %), vor allem durch Öffentliche Gewässer / Wasserbauliche Anlagen (55211) (+126 TEUR, mehr Personalaufwand, S. 747). Auffällig [Muster] bei BgA duale Systeme (53711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 276 TEUR, geplant sind 2026 ein Zuschussbedarf von 0 TEUR und 2027 ein Zuschussbedarf von 85 TEUR (S. 741).
+**Amt 09-3 Umweltamt.** Der Zuschussbedarf des Amts steigt 2027 leicht um 80 TEUR auf 4,0 Mio. EUR (Vorjahr 3,9 Mio. EUR, +2 %, unter der Relevanzschwelle; S. 738–759). Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 4,3 Mio. EUR (+8 %), vor allem durch Öffentliche Gewässer / Wasserbauliche Anlagen (55211) (+126 TEUR, mehr Personalaufwand, S. 747). Über die Jahre wächst der Zuschussbedarf: Im Ergebnis 2024 betrug er 3,6 Mio. EUR (HH2026_T1 S. 743–764), im Ergebnis 2025 3,1 Mio. EUR; der Ansatz 2027 liegt um 382 TEUR über dem Wert von 2024 (+11 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 777 TEUR günstiger aus als geplant; der HH 2026 hatte einen Zuschussbedarf von 3,9 Mio. EUR angesetzt (HH2026_T1 S. 743–764), der HH 2027 weist als Ergebnis einen Zuschussbedarf von 3,1 Mio. EUR aus. Auffällig [Muster] bei BgA duale Systeme (53711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 276 TEUR, geplant sind 2026 ein ausgeglichenes Ergebnis und 2027 ein Zuschussbedarf von 85 TEUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 276 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 746) [R] (S. 741).
 
 *Faktencheck Amt 09-3:*
 
@@ -485,53 +526,54 @@ Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 1,6 Mio. EUR auf 21,2 Mio. EUR 
 
 **Produkte mit relevanter Veränderung** (8 von 17; größte 5, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Bau und Unterhaltung der Kreisstraßen (54211)** | −9.245,6 | −7.555,9 | +1.689,7 | −9.422,6 | Plan weit vom Ist, Spitze im Planjahr | S. 744 |
-| **Immobilienmanagement (11171)** | −6.879,3 | −7.132,2 | −252,9 | −6.853,2 | Plan weit vom Ist | S. 717 |
-| **Aufgaben der Bauordnung und Bauaufsicht (52111)** | 924,7 | 1.134,4 | +209,7 | 1.010,2 | Plan weit vom Ist | S. 729 |
-| **Zentrale Dienste (11131)** | −910,9 | −1.023,0 | −112,1 | −1.067,5 | relevant | S. 713 |
-| **Räumliche Planung (51111)** | −405,5 | −311,0 | +94,5 | −323,1 | relevant | S. 726 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Bau und Unterhaltung der Kreisstraßen (54211)** | −7.687,3 | −9.245,6 | −7.555,9 | +1.689,7 | −9.422,6 | Plan weit vom Ist, Spitze im Planjahr, Plan-Ist-Abweichung, Planverschiebung | S. 744 |
+| **Immobilienmanagement (11171)** | −5.991,8 | −6.879,3 | −7.132,2 | −252,9 | −6.853,2 | Plan weit vom Ist, Plan-Ist-Abweichung, Planverschiebung | S. 717 |
+| **Aufgaben der Bauordnung und Bauaufsicht (52111)** | 1.046,1 | 924,7 | 1.134,4 | +209,7 | 1.010,2 | Plan weit vom Ist, Plan-Ist-Abweichung, Planverschiebung | S. 729 |
+| **Zentrale Dienste (11131)** | −852,4 | −910,9 | −1.023,0 | −112,1 | −1.067,5 | relevant | S. 713 |
+| **Räumliche Planung (51111)** | −434,4 | −405,5 | −311,0 | +94,5 | −323,1 | relevant | S. 726 |
 
-**Auffälligkeiten** [Muster] (7 Hinweise zu 5 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (15 Hinweise zu 5 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
-- *Plan weit vom Ist* bei Bau und Unterhaltung der Kreisstraßen (54211): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 13,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 9,2 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR (S. 744).
-- *Plan weit vom Ist* bei Immobilienmanagement (11171): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 5,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 6,9 Mio. EUR und 2027 ein Zuschussbedarf von 7,1 Mio. EUR (S. 717).
-- *Plan weit vom Ist* bei Aufgaben der Bauordnung und Bauaufsicht (52111): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Überschuss von 751 TEUR, geplant sind 2026 ein Überschuss von 925 TEUR und 2027 ein Überschuss von 1,1 Mio. EUR (S. 729).
-- *Plan weit vom Ist* bei BgA duale Systeme (53711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 276 TEUR, geplant sind 2026 ein Zuschussbedarf von 0 TEUR und 2027 ein Zuschussbedarf von 85 TEUR (S. 741).
+- *Plan weit vom Ist* bei Bau und Unterhaltung der Kreisstraßen (54211): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 13,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 9,2 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR. Der Ansatz 2025 lag dagegen um 1,9 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 749); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 744).
+- *Plan weit vom Ist* bei Immobilienmanagement (11171): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 5,2 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 6,9 Mio. EUR und 2027 ein Zuschussbedarf von 7,1 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 1,4 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 723) [R] (S. 717).
+- *Plan weit vom Ist* bei Aufgaben der Bauordnung und Bauaufsicht (52111): Beide Ansätze liegen deutlich günstiger als das Ist 2025: Das Ist ergab einen Überschuss von 751 TEUR, geplant sind 2026 ein Überschuss von 925 TEUR und 2027 ein Überschuss von 1,1 Mio. EUR. Der Ansatz 2025 lag dagegen um 490 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 734); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 729).
+- *Plan weit vom Ist* bei BgA duale Systeme (53711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 276 TEUR, geplant sind 2026 ein ausgeglichenes Ergebnis und 2027 ein Zuschussbedarf von 85 TEUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 276 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 746) [R] (S. 741).
 
 ### 2.10 Teilhaushalt 10 – Zentrale Finanzleistungen
 
-Der Überschuss im Teilhaushalt steigt 2027 um 13,7 Mio. EUR auf 201,8 Mio. EUR (Vorjahr 188,1 Mio. EUR, +7 %; S. 762). Den Anstieg tragen vor allem Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111) (+14,4 Mio. EUR); bei Steuern, allgemeine Zuweisungen, allgemeine Umlagen vor allem höhere Erträge aus „Kreisumlage“ (+13,8 Mio. EUR) (S. 765). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 201,8 Mio. EUR). Auffällig [Muster] bei Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 232,5 Mio. EUR, geplant sind 2026 ein Überschuss von 186,4 Mio. EUR und 2027 ein Überschuss von 200,8 Mio. EUR (S. 765).
+Der Überschuss im Teilhaushalt steigt 2027 um 13,7 Mio. EUR auf 201,8 Mio. EUR (Vorjahr 188,1 Mio. EUR, +7 %; S. 762). Den Anstieg tragen vor allem Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111) (+14,4 Mio. EUR); bei Steuern, allgemeine Zuweisungen, allgemeine Umlagen vor allem höhere Erträge aus „Kreisumlage“ (+13,8 Mio. EUR) (S. 765). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 201,8 Mio. EUR). Über die Jahre wächst der Überschuss: Im Ergebnis 2024 betrug er 184,8 Mio. EUR (HH2026_T1 S. 769, 771), im Ergebnis 2025 233,4 Mio. EUR; der Ansatz 2027 liegt um 17,0 Mio. EUR über dem Wert von 2024 (+9 %) [R]. Treffsicherheit der Planung [R]: 2025 fiel das Ergebnis um 817 TEUR günstiger aus als geplant; der HH 2026 hatte einen Überschuss von 232,6 Mio. EUR angesetzt (HH2026_T1 S. 769, 771), der HH 2027 weist als Ergebnis einen Überschuss von 233,4 Mio. EUR aus. Planverschiebung [R]: Die Finanzplanung im HH 2026 sah für 2027 einen Überschuss von 185,2 Mio. EUR vor (HH2026_T1 S. 769, 771); der Ansatz 2027 fällt um 16,5 Mio. EUR günstiger aus. Vergleichsbasis: Der Ansatz 2026 lautet im HH 2027 auf einen Überschuss von 188,1 Mio. EUR; beschlossen war im HH 2026 ein Überschuss von 186,6 Mio. EUR (HH2026_T1 S. 769, 771). Auffällig [Muster] bei Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 232,5 Mio. EUR, geplant sind 2026 ein Überschuss von 186,4 Mio. EUR und 2027 ein Überschuss von 200,8 Mio. EUR. Der Ansatz 2025 lag dagegen um 318 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 769); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 765).
 
 **Faktencheck** (Abgleich mit dem Vorbericht, je Amt; Einzelheiten beim Amt)
 
 - 10 zentrale Finanzleistungen: **bestätigt** (S. 91)
 
-| Amt | Produkte | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
-|---|---:|---:|---:|---:|---:|---|
-| 10 zentrale Finanzleistungen | 2 | 188.065,1 | **201.752,8** | +13.687,7 | 201.839,6 | bestätigt |
+| Amt | Produkte | 2024 Ist | 2026 | **2027** | Veränderung | 2030 | Faktencheck |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 10 zentrale Finanzleistungen | 2 | 184.769,3 | 188.065,1 | **201.752,8** | +13.687,7 | 201.839,6 | bestätigt |
 
 **Produkte mit relevanter Veränderung** (2 von 2; größte 2, alle im Atlas und in `out/produkte.csv`):
 
-Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.
+Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; 2024 Ist aus dem HH 2026 (HH2026_T1).
 
-| Produkt | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
-|---|---:|---:|---:|---:|---|---|
-| **Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111)** | 186.422,9 | 200.790,9 | +14.368,0 | 204.127,7 | Plan weit vom Ist, Spitze im Planjahr | S. 765 |
-| **Sonstige allgemeine Finanzwirtschaft (61211)** | 1.642,2 | 961,9 | −680,3 | −2.288,1 | relevant | S. 767 |
+| Produkt | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
+|---|---:|---:|---:|---:|---:|---|---|
+| **Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111)** | 183.187,4 | 186.422,9 | 200.790,9 | +14.368,0 | 204.127,7 | Plan weit vom Ist, Spitze im Planjahr, Plan-Ist-Abweichung, Planverschiebung | S. 765 |
+| **Sonstige allgemeine Finanzwirtschaft (61211)** | 1.582,0 | 1.642,2 | 961,9 | −680,3 | −2.288,1 | Plan-Ist-Abweichung, Planverschiebung | S. 767 |
 
-**Auffälligkeiten** [Muster] (2 Hinweise zu 1 Produkten/Konten, die wichtigsten 1; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (6 Hinweise zu 2 Produkten/Konten, die wichtigsten 2; alle in `out/auffaelligkeiten.csv`):
 
-- *Plan weit vom Ist* bei Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 232,5 Mio. EUR, geplant sind 2026 ein Überschuss von 186,4 Mio. EUR und 2027 ein Überschuss von 200,8 Mio. EUR (S. 765).
+- *Plan weit vom Ist* bei Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Überschuss von 232,5 Mio. EUR, geplant sind 2026 ein Überschuss von 186,4 Mio. EUR und 2027 ein Überschuss von 200,8 Mio. EUR. Der Ansatz 2025 lag dagegen um 318 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 769); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 765).
+- *Plan-Ist-Abweichung* bei Sonstige allgemeine Finanzwirtschaft (61211): Das Ergebnis 2025 fiel um 500 TEUR günstiger aus als im HH 2026 angesetzt (Überschuss von 342 TEUR geplant, Überschuss von 842 TEUR erreicht; HH2026_T1 S. 771) (S. 771).
 
 Vertiefung: Kreisumlage/FAG/Leuna: [`analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md`](../leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md) (T7)
 
 ## 3 Muster und Auffälligkeiten (E-011) im Überblick
 
-Regeln (nur innerhalb des Plans 2027 prüfbar; „wandernde Finanzplanung“ und echte Planungsfehler brauchen die Vorjahrespläne, E-007/E-009 Abschnitt 2):
+Regeln: die ersten acht innerhalb des Plans 2027; „Plan-Ist-Abweichung“ und „Planverschiebung“ vergleichen mit dem HH 2026 (E-007/E-009 Abschnitt 2). Ein Plan-Ist-Vergleich 2024 folgt mit dem HH 2025.
 
 | Muster | Regel | Anzahl | Volumen TEUR |
 |---|---|---:|---:|
@@ -543,8 +585,30 @@ Regeln (nur innerhalb des Plans 2027 prüfbar; „wandernde Finanzplanung“ und
 | neu | Sachkonto ohne Ansatz 2026, mit ≥ 250 TEUR in 2027 | 2 | 1.002,5 |
 | weggefallen | Sachkonto mit ≥ 250 TEUR in 2026, ohne Ansatz 2027 | 9 | 5.155,1 |
 | Finanzplanung eingefroren | Sachkonto ≥ 1 Mio. EUR mit identischem Betrag in allen Finanzplanungsjahren, relevant abweichend von 2027 | 1 | 500,0 |
+| Plan-Ist-Abweichung | Produktergebnis 2025: Ansatz im HH 2026 weicht relevant und um ≥ 250 TEUR vom Ergebnis laut HH 2027 ab (Treffsicherheit der Planung) | 31 | 23.069,9 |
+| Planverschiebung | Produktergebnis 2027: Finanzplanung im HH 2026 weicht relevant und um ≥ 250 TEUR vom Ansatz 2027 ab (wandernde Finanzplanung) | 38 | 54.588,0 |
 
 Volumen = Summe der Beträge je Befund (Veränderung bzw. Ansatz), nicht additiv mit anderen Mustern [R]. Umschichtungen innerhalb eines Teilhaushalts stehen in Abschnitt 2.
+
+**„Plan weit vom Ist“ gegen das echte Plan-Ist 2025 geprüft** [R]: Bei 19 von 34 Produkten lag schon der Ansatz 2025 im HH 2026 in derselben Richtung neben dem Ergebnis; der Abstand wiederholt sich also. Bei 15 Produkten traf der Ansatz 2025 das Ergebnis besser; der Abstand entsteht erst mit den Ansätzen ab 2026. Einzelfälle: 11141 (neu); 11161 (wiederholt); 11162 (wiederholt); 11171 (wiederholt); 12261 (wiederholt); 12811 (wiederholt); 21612 (neu); 21619 (wiederholt); 21913 (wiederholt); 22118 (neu); 24111 (neu); 24321 (wiederholt); 31111 (wiederholt); 31141 (wiederholt); 31211 (wiederholt); 31411 (wiederholt); 36111 (neu); 36311 (wiederholt); 36321 (wiederholt); 36331 (neu); 36341 (neu); 36342 (neu); 36343 (neu); 41431 (wiederholt); 42411 (neu); 42414 (wiederholt); 52111 (neu); 53711 (wiederholt); 54211 (neu); 54711 (neu); 55411 (wiederholt); 57311 (neu); 57511 (wiederholt); 61111 (neu).
+
+**Plan-Ist-Abweichung** (31 Produkte; 24 günstiger, 7 ungünstiger als geplant). Die größten:
+
+- Wirtschaftliche Unternehmen (57311): Das Ergebnis 2025 fiel um 2,7 Mio. EUR günstiger aus als im HH 2026 angesetzt (Zuschussbedarf von 4,6 Mio. EUR geplant, Zuschussbedarf von 1,9 Mio. EUR erreicht; HH2026_T1 S. 309).
+- Informationsverarbeitung (11161): Das Ergebnis 2025 fiel um 2,2 Mio. EUR günstiger aus als im HH 2026 angesetzt (Zuschussbedarf von 6,8 Mio. EUR geplant, Zuschussbedarf von 4,6 Mio. EUR erreicht; HH2026_T1 S. 333).
+- Bau und Unterhaltung der Kreisstraßen (54211): Das Ergebnis 2025 fiel um 1,9 Mio. EUR günstiger aus als im HH 2026 angesetzt (Zuschussbedarf von 15,2 Mio. EUR geplant, Zuschussbedarf von 13,2 Mio. EUR erreicht; HH2026_T1 S. 749).
+- Immobilienmanagement (11171): Das Ergebnis 2025 fiel um 1,4 Mio. EUR günstiger aus als im HH 2026 angesetzt (Zuschussbedarf von 6,6 Mio. EUR geplant, Zuschussbedarf von 5,2 Mio. EUR erreicht; HH2026_T1 S. 723).
+- Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331): Das Ergebnis 2025 fiel um 1,4 Mio. EUR ungünstiger aus als im HH 2026 angesetzt (Zuschussbedarf von 146 TEUR geplant, Zuschussbedarf von 1,5 Mio. EUR erreicht; HH2026_T1 S. 590).
+- Zentrale schulbezogene Leistungen (24321): Das Ergebnis 2025 fiel um 1,3 Mio. EUR günstiger aus als im HH 2026 angesetzt (Zuschussbedarf von 4,0 Mio. EUR geplant, Zuschussbedarf von 2,6 Mio. EUR erreicht; HH2026_T1 S. 469).
+
+**Planverschiebung** (38 Produkte; 17 günstiger, 21 ungünstiger als die Finanzplanung des HH 2026). Die größten:
+
+- Steuern, allgemeine Zuweisungen, allgemeine Umlagen (61111): Der Ansatz 2027 fällt um 14,9 Mio. EUR günstiger aus als die Finanzplanung im HH 2026 (Überschuss von 185,9 Mio. EUR; HH2026_T1 S. 769).
+- Hilfen zur Erziehung (36331): Der Ansatz 2027 fällt um 4,0 Mio. EUR ungünstiger aus als die Finanzplanung im HH 2026 (Zuschussbedarf von 30,7 Mio. EUR; HH2026_T1 S. 656).
+- Zentrale schulbezogene Leistungen (24321): Der Ansatz 2027 fällt um 3,9 Mio. EUR ungünstiger aus als die Finanzplanung im HH 2026 (Zuschussbedarf von 3,7 Mio. EUR; HH2026_T1 S. 469).
+- Personalmanagement (11141): Der Ansatz 2027 fällt um 2,9 Mio. EUR ungünstiger aus als die Finanzplanung im HH 2026 (Zuschussbedarf von 4,1 Mio. EUR; HH2026_T1 S. 324).
+- Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331): Der Ansatz 2027 fällt um 2,7 Mio. EUR ungünstiger aus als die Finanzplanung im HH 2026 (Zuschussbedarf von 175 TEUR; HH2026_T1 S. 590).
+- Medienzentrum (24322): Der Ansatz 2027 fällt um 2,1 Mio. EUR günstiger aus als die Finanzplanung im HH 2026 (Zuschussbedarf von 2,3 Mio. EUR; HH2026_T1 S. 473).
 
 ## 4 Kennzahlen der Produktblätter – Ausreißer 2026 zu 2027
 
@@ -603,13 +667,17 @@ Lesehilfe und Prüfauftrag, keine Feststellung und keine politische Bewertung.
    Damit stellt sich die Frage nach einem Haushaltskonsolidierungskonzept (§ 100 Abs. 3 KVG LSA). Den Bedarf daran beurteilt
    die KI nicht abschließend.
 
-3. **Die Ansätze liegen häufig ungünstiger als das letzte Ist.** Bei 26 Produkten planen beide Ansätze (2026 und 2027)
-   einen relevant höheren Zuschussbedarf als das Ist 2025. Der Abstand zwischen Ist 2025 und Ansatz 2027 beträgt bei diesen
-   Produkten zusammen 41,7 Mio. EUR [R]. Bei 7 Produkten liegt der Ansatz 2027 günstiger als das Ist, mit zusammen 9,6 Mio. EUR
-   Abstand [R] (`out/auffaelligkeiten.csv`, Muster „Plan weit vom Ist“, ohne Produkt 61111). Das passt zur
-   erwarteten Ergebnisverbesserung 2026 (S. 92). Nach Einschätzung der KI könnte das Defizit 2027 im Plan deshalb höher
-   ausgewiesen sein, als es am Ende eintritt. Belastbar ist das erst mit dem Plan-Ist-Vergleich der Vorjahre (E-007).
-   Es ist ein Schwerpunkt für die Prüfung auf Planungsfehler.
+3. **Die Ansätze liegen häufig ungünstiger als das letzte Ist, und das wiederholt sich.** Bei 26 Produkten planen beide
+   Ansätze (2026 und 2027) einen relevant höheren Zuschussbedarf als das Ist 2025, zusammen 41,7 Mio. EUR Abstand zwischen
+   Ist 2025 und Ansatz 2027 [R]. Bei 7 Produkten liegt der Ansatz 2027 günstiger als das Ist, mit zusammen 9,6 Mio. EUR
+   Abstand [R] (`out/auffaelligkeiten.csv`, Muster „Plan weit vom Ist“, ohne Produkt 61111). Der Plan-Ist-Vergleich mit
+   dem HH 2026 zeigt, dass das überwiegend kein neuer Effekt ist: Bei 16 der 26 Produkte lag schon der Ansatz 2025 deutlich in derselben Richtung
+   neben dem Ergebnis (Abschnitt 3). Insgesamt fiel das Ergebnis 2025 um 17,2 Mio. EUR günstiger aus als im HH 2026
+   angesetzt, und die Finanzplanung wandert ebenfalls nach oben: Für 2027 bis 2029 plant der HH 2027 um 4,7, 8,1 und
+   19,4 Mio. EUR geringere Fehlbeträge als der HH 2026 (Abschnitt 1.4) [R]. Nach Einschätzung der KI spricht das für eine
+   vorsichtige Planung; das Defizit 2027 dürfte im Plan eher höher ausgewiesen sein, als es am Ende eintritt. Wie groß
+   dieser Puffer regelmäßig ist, lässt ein einziges Vergleichsjahr nicht sicher sagen; der Plan-Ist-Vergleich 2024 folgt
+   mit dem HH 2025. Es bleibt ein Schwerpunkt für die Prüfung auf Planungsfehler.
 
 4. **Die Erträge schwanken stark und sind pauschal geplant.** Die Kreisumlage schwankt zwischen 110 und 177 Mio. EUR
    (2025–2027), weil Leunas Steueraufkommen zeitversetzt durchschlägt (Vertiefung T7). Für 2028 und 2029 sind je 116,0 Mio.
@@ -640,7 +708,7 @@ Lesehilfe und Prüfauftrag, keine Feststellung und keine politische Bewertung.
 ## 7 Methode und Grenzen
 
 - Datenbasis: Tabelle `wert` (Ergebnisplan gesamt/Teilhaushalt/Produkt/Konto, Finanzplan), `budget_produkt`, `kennzahl`, `aufgabenart`, Seitentexte `seite`. Keine Zahlen aus anderen Berichten; Verweise dienen nur der Vertiefung.
-- Vergleiche beziehen sich auf die Spalten des Plans 2027. Ein Plan-Ist-Vergleich desselben Jahres (Ansatz 2025 vs. Ergebnis 2025) und die Prüfung „wandernde Finanzplanung“ folgen, sobald die Vorjahrespläne freigegeben sind (E-007).
+- Vergleiche beziehen sich auf die Spalten des Plans 2027. Zusätzlich aus dem HH 2026 (Beschluss, HH2026_T1): Ergebnis 2024, Plan-Ist 2025 (Ansatz laut HH 2026 gegen Ergebnis laut HH 2027) und wandernde Finanzplanung (Finanzplanung 2027–2029 laut HH 2026 gegen HH 2027). Ämter werden in beiden Jahren über dieselben Produkte (Zuordnung HH 2027) summiert, Teilhaushalte über den Teilergebnisplan. Plan-Ist 2024 folgt mit dem HH 2025 (T2). Jahresabschlüsse sind nicht eingerechnet; Ergebnisspalten späterer Pläne können davon abweichen.
 - Faktencheck: Aussagen und Tabellen des Vorberichts (S. 37–93) werden maschinell gelesen. Zwei Produktaussagen ohne Tabelle (12711 S. 49, 36332 S. 81) sind im Skript wörtlich hinterlegt. Die Kontenabgrenzung der Querbudgets 99-4 (Konten 521100–521102 der fünf Produkte) und 99-7 (522100, 522110, 522120 in 54211) hat T8 aus den Tabellen S. 42 abgeleitet; die Summen 2027 stimmen exakt [R]. Die Bewertung ist eine Einstufung nach diesen Regeln, kein Urteil über die Verwaltung.
 - Muster sind Hinweise nach festen Regeln, keine Feststellung von Fehlern. Zitate der Verwaltung sind wörtlich und gegen den Seitentext geprüft (`textbelege.csv`).
 - Ämter: Summe der zugeordneten Produkte; Mehrfachzuordnungen (¹) nicht addieren. Produkte ohne Amt laut S. 15 fehlen in den Amtssummen.

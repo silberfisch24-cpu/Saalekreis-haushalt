@@ -30,6 +30,9 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
 - Neue Befunde BEF-T7-06 (Kreisumlage Leuna 2027: Leuna 30.950.271 vs. Kreis 30.565.047 EUR) und BEF-T7-07
   (Umlage an das Land 2024: Leuna-Haushalt 12,5 Mio. vs. Leuna-Schreiben 25,9 Mio. EUR).
 - belege.csv B58–B70; B33 CSV-Quoting repariert (Komma im Hinweis).
+- Prüfvermerk P (PR #66, gemergt 03.12.2026): B58–B70 wurden über Christians Browser erhoben und von P **nicht
+  unabhängig gegengeprüft** (leuna.de aus der Cloud gesperrt). Geprüft sind innere Stimmigkeit (B65 = B25; Δ B66–B16
+  = 385.224 EUR) und der Modelllauf. Vor Übernahme in Faktentabellen erneut gegen die Leuna-PDFs prüfen.
 
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T7-05 Anh. 2 Bad Lauchstädt Ist 2025 „1.530.4“ (Druckfehler, ohne Einfluss auf die Zählung)

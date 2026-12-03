@@ -94,5 +94,6 @@ OK   Vorjahresbeleg FMB Ende 2023 (REG_2023_JA_Jahresabschluss S. 86)
 OK   Vorjahresbeleg FMB Ende 2024 (REG_2024_JA_Jahresabschluss S. 92)
 OK   Vorjahresbeleg FMB-Prognose HH 2025 (HH2025_T1 S. 30)
 OK   Vorjahresbeleg FMB-Prognose HH 2026 (HH2026_T1 S. 31)
+OK   Vorjahresbeleg Einwohner 2021–2027 (Verschuldungstabelle) (HH2027_T1 S. 36)
 
-Ergebnis: alle OK (95/95)
+Ergebnis: alle OK (96/96)

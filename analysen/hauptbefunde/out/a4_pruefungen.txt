@@ -1,4 +1,4 @@
-A4 Prüfungen: 72/72 OK
+A4 Prüfungen: 76/76 OK
 OK   Beleg he2018 REG_2020_HH_Plan_Textfassung S. 20
 OK   Beleg an2019 REG_2020_HH_Plan_Textfassung S. 20
 OK   Beleg ist2019 REG_2021_Entwurf_HH_Plan_Textfassung S. 20
@@ -23,6 +23,10 @@ OK   Beleg ist2025 HH2027_T1 S. 20
 OK   Beleg he2025 HH2027_T1 S. 20
 OK   Beleg an2026 HH2027_T1 S. 20
 OK   Beleg an2027 HH2027_T1 S. 9
+OK   Beleg nt2020 REG_2020_NT1_Haushaltsplan S. 26
+OK   Beleg nt2020_grund REG_2020_NT1_Haushaltsplan S. 25
+OK   Beleg nt2022 raw/text/2023_plan.txt (Teilextrakt) S. 28
+OK   Nachtrag 2020: Ansatz Satzung − 1.008,1 = Nachtrag 
 OK   Beleg nt2025 REG_2025_NT1_HH_Plan_Lesefassung S. 21
 OK   Beleg nt2026 HH2026_NT1 S. 52
 OK   Beleg ja23_inv REG_2023_JA_Jahresabschluss S. 88

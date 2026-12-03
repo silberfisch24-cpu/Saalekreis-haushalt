@@ -81,6 +81,7 @@ DOK = {
     "HH2023": ("raw/text/2023_plan.txt (Teilextrakt)", "txt", "raw/text/2023_plan.txt"),
     "HH2024K": ("REG_2024_Beschluss_HH_Plan_Kurzfassung", "pdf", "raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf"),
     "HH2025": ("REG_2025_Beschluss_HH_Plan_Teil_I", "pdf", "raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf"),
+    "HH2020NT": ("REG_2020_NT1_Haushaltsplan", "pdf", "raw/pdf/2020_NT1_Haushaltsplan.pdf"),
     "HH2025NT": ("REG_2025_NT1_HH_Plan_Lesefassung", "pdf", "raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf"),
     "HH2026": ("HH2026_T1", "db", ("db/haushalt_2026.sqlite", "HH2026_T1")),
     "HH2026NT": ("HH2026_NT1", "db", ("db/haushalt_2026.sqlite", "HH2026_NT1")),
@@ -170,6 +171,13 @@ def reihe():
     D[("ansatz", 2026)] = beleg("an2026", "HH2027", r"investive Maßnahmen wurden mit ([\d.,]+) TEUR veranschlagt")
     D[("ansatz", 2027)] = beleg("an2027", "HH2027", r"Auszahlungen aus der Investitionstätigkeit auf ([\d.,]+) EUR") / 1000
     # Nachträge
+    D[("nt", 2020)] = beleg("nt2020", "HH2020NT", r"Die Auszahlungen aus der Investitionstätigkeit vermindern sich um "
+                            r"1\.008,1 TEUR auf ([\d.,]+) TEUR")
+    beleg("nt2020_grund", "HH2020NT", r"Investitionsprogramm im Tiefbau musste aufgrund der erheblichen Reduzierung von "
+          r"Zuweisungen für den kommunalen Straßenbau angepasst werden", None)
+    beleg("nt2022", "HH2023", r"Mit Nachtragshaushalt 2022 wurde für das Bauvorhaben Umsetzung des Förderprogramms "
+          r"„Digitalpakt Schule“ eine VE in Höhe von insgesamt ([\d.,]+) TEUR veranschlagt")
+    pruefe("Nachtrag 2020: Ansatz Satzung − 1.008,1 = Nachtrag", abs(D[("ansatz", 2020)] - 1008.1 - D[("nt", 2020)]) < 0.15)
     D[("nt", 2025)] = beleg("nt2025", "HH2025NT", r"22 = Auszahlungen aus Investitionstätigkeit 59\.705\.200 412\.500 0 ([\d.]+)") / 1000
     D[("nt", 2026)] = beleg("nt2026", "HH2026NT", r"22 = Auszahlungen aus Investitionstätigkeit 28\.184\.400 0 5\.944\.600 ([\d.]+)") / 1000
     # Querprüfung Ist gegen Jahresabschluss
@@ -405,9 +413,16 @@ def bericht(D, T, TH, S, B, E, Lf):
           f"{j}: Ansatz {q('an' + str(j))}" + (f", Ist {q('ist' + str(j))}, Übertrag {q('he' + str(j))}" if j <= 2025 else "")
           for j in range(2019, 2028)) + f"; Übertrag 2018 {q('he2018')}.\n")
     w("Lesehilfe und Grenzen:")
-    w(f"- Ansatz = beschlossene Satzung ohne Nachträge, damit alle Jahre gleich behandelt werden. Nachträge: 2025 +0,4 Mio. EUR "
-      f"auf {mio(D[('nt', 2025)])} {qs('nt2025')}, 2026 −5,9 Mio. EUR auf {mio(D[('nt', 2026)])} {qs('nt2026')}; "
-      "für 2019–2024 sind Nachträge nicht erfasst.")
+    q20 = D[("ist", 2020)] / (D[("nt", 2020)] + D[("he", 2019)])
+    w(f"- Ansatz = beschlossene Satzung ohne Nachträge, damit alle Jahre gleich behandelt werden. **Nachträge mit Wirkung auf die "
+      f"Investitionen:** 2020 −1,0 Mio. EUR auf {mio(D[('nt', 2020)])} Mio. EUR, weil das Investitionsprogramm im Tiefbau wegen "
+      f"geringerer Zuweisungen für den Straßenbau angepasst wurde {qs('nt2020')}; die Quote Ist/verfügbar 2020 läge damit bei "
+      f"{p(q20)} statt {p(D[('ist', 2020)] / (D[('ansatz', 2020)] + D[('he', 2019)]))} [R]. 2022 gab es einen Nachtrag, der "
+      f"unter anderem eine Verpflichtungsermächtigung für den Digitalpakt Schule veranschlagte {qs('nt2022')}; der "
+      "Investitionsansatz nach diesem Nachtrag liegt im Repo nicht vor. 2025 +0,4 Mio. EUR "
+      f"auf {mio(D[('nt', 2025)])} {qs('nt2025')}, 2026 −5,9 Mio. EUR auf {mio(D[('nt', 2026)])} {qs('nt2026')}. Für 2019, "
+      "2021, 2023 und 2024 nennen die vorliegenden Vorberichte keinen Nachtrag. Die Nachträge ändern die Quoten höchstens um "
+      "rund einen Prozentpunkt; die Aussage bleibt gleich [R].")
     w(f"- Das Ist enthält auch Auszahlungen auf Ermächtigungen der Vorjahre und über- oder außerplanmäßige Mittel "
       f"(Jahresabschluss 2023, {q('ja23_inv')}). Deshalb ist die Quote Ist/Ansatz 2023 über 100 %. Aussagekräftig ist die Quote "
       "Ist/verfügbar.")

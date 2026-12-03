@@ -33,6 +33,7 @@ Der Haushalt 2027 ist **nach Plan nicht ausgeglichen**. Dem Defizit von **35,0 M
 - 2027 ist keine allgemeine Deckungsreserve veranschlagt (S. 92).
 - Für die Folgejahre schreibt die Verwaltung: Der Haushaltsausgleich (mit Inanspruchnahme Rücklage) ist „ab dem HHJ 2028 nicht mehr gegeben“ (S. 94).
 - Vom Entwurf zur Vorlage stieg das Defizit von 30.823,2 auf 35.019,9 TEUR (−4.196,7 TEUR), vor allem durch die Kreisumlage (−6.045,3 TEUR nach den vorläufigen Steuerkraftzahlen) (HH2027_ANL2 S. 1).
+- **Je Einwohner** [R]: Das Defizit 2027 entspricht 196 EUR je Einwohner (178.534 Einwohner laut Plan, S. 36); der Überschuss 2025 lag bei 158 EUR je Einwohner. Reihe 2019–2027 mit Zuschussbedarf und Kreisumlage je Einwohner: [A5](A5_TREFFSICHERHEIT.md), Abschnitt 4.
 
 **Rücklage über die Zeit** (frei verfügbarer Teil der Rücklage aus Überschüssen, „Sicherung des Haushaltsausgleichs künftiger Jahre“):
 

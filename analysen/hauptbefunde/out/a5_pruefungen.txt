@@ -1,4 +1,4 @@
-A5 Prüfungen: 40/40 OK
+A5 Prüfungen: 50/50 OK
 OK   Beleg p2019 REG_2021_Entwurf_HH_Plan_Textfassung S. 19
 OK   2019 ausgeglichen geplant (Erträge = Aufwendungen) 
 OK   Beleg p2020 raw/text/2022_plan.txt (Teilextrakt) S. 21
@@ -38,4 +38,14 @@ OK   Beleg ja24_end REG_2024_JA_Jahresabschluss S. 92
 OK   Ist 2025 Z. 30 = Vorbericht-Tabelle HH 2027 
 OK   Ende 2022: HH 2024 ≈ JA 2023 (Anfangsbestand) 48036.9 / 48032.1
 OK   Beleg liq2027 HH2027_T1 S. 35
+OK   Beleg ew27 HH2027_T1 S. 36
+OK   Beleg ew26 HH2026_T1 S. 32
+OK   Einwohner 2021–2024: HH 2026 = HH 2027 
+OK   Beleg ew25_ueb HH2027_T1 S. 5
+OK   Einwohner 31.12.2025 = Überblick HH 2027 
+OK   Teilhaushalte 2023 = Jahresergebnis (HH2025_T1) 
+OK   Teilhaushalte 2024 = Jahresergebnis (HH2026_T1) 
+OK   Teilhaushalte 2025 = Jahresergebnis (HH2027_T1) 
+OK   Teilhaushalte 2026 = Jahresergebnis (HH2027_T1) 
+OK   Teilhaushalte 2027 = Jahresergebnis (HH2027_T1) 
 OK   alle Jahre 2019–2025 Ist bereinigt besser als Plan 

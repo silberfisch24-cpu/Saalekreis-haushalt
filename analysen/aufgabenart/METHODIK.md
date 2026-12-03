@@ -43,6 +43,10 @@ werden können; `sicherheit` (hoch/mittel/niedrig) für die Belastbarkeit der Ei
 5. **Prüfhinweise:** Zuschuss-Konten (531…) in Produkten ohne Spielraum werden markiert, aber nicht summiert –
    dort ist zu prüfen, ob die Förderung selbst gesetzlich geschuldet ist (z. B. KiFöG-Zuweisungen an Gemeinden).
 
+**Vollständigkeit:** `konten_2027.csv` und `produkte_2027.csv` enthalten **alle** Positionen, auch Pflicht ohne
+Spielraum und Deckungsmittel – erkennbar an `gelistet = nein`. Filtert man nicht nach `gelistet`, ist der ganze
+Haushalt mit Kennzeichnung sichtbar (Vorsorge für Konzeptfrage 1).
+
 ## 4. Sortier- und Filterkriterien (je Zeile)
 Teilhaushalt · Amt (Berechtigungsbudget, Mehrfachzuordnung möglich) · Produktbereich · Produkt · Kontenart
 (Personal, Sachaufwand, Transfer/Zuschüsse mit Unterart, Abschreibungen, Zinsen, Interne Leistungen, Ertrag) ·

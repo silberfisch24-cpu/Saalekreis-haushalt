@@ -24,7 +24,8 @@ from hhlib import page_texts, sha256  # noqa: E402
 # Je Haushaltsjahr eine eigene DB (gleiches Schema), damit bestehende Auswertungen ohne planjahr-Filter
 # unverändert bleiben. 2027 = Vorlage BV 062/2026 (E-013); 2026 = Beschluss BV 871/2025, Nachtrag 1 als planaenderung.
 JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
-         2026: dict(db="haushalt_2026.sqlite", stand="Beschluss", t1="HH2026_T1")}
+         2026: dict(db="haushalt_2026.sqlite", stand="Beschluss", t1="HH2026_T1"),
+         2025: dict(db="haushalt_2025.sqlite", stand="Beschluss", t1="HH2025_T1")}
 PLANJAHR = int(sys.argv[1]) if len(sys.argv) > 1 else 2027
 CFG = JAHRE[PLANJAHR]
 DB = ROOT / "db" / CFG["db"]

@@ -1,0 +1,34 @@
+dokument_id,seite,abschnitt,budget_kz,produkt_nr,sachkonto,massnahme_nr,erlaeuterung,zeilentyp,plan_alt,neu_e,diff_e,neu_a,diff_a
+HH2025_NT1,18,Ergebnisplan,01,57311,531506,,Erhöhung Investitionszuschuss Klinikum,Detail,2000000.0,,,4500000.0,2500000.0
+HH2025_NT1,18,Ergebnisplan,02,11162,529100,,Organisationsuntersuchung,Detail,100000.0,,,900000.0,800000.0
+HH2025_NT1,18,Ergebnisplan,04,21616,521100,,Erneuerung Kunststoffbelag einschl. Linierung - Zuordnung Investhaushalt,Detail,235100.0,,,135100.0,-100000.0
+HH2025_NT1,18,Ergebnisplan,04,42411,521102,01.0556,Erstellung Brandschutzkonzept,Detail,0.0,,,335000.0,335000.0
+HH2025_NT1,18,Ergebnisplan,05,57511,531200,,Zuschüsse zur Verbesserung der Radverkehrsführung,Detail,0.0,,,250000.0,250000.0
+HH2025_NT1,18,Ergebnisplan,06,31141,545400,,Sozialamt - Krankenhilfe,Detail,1700000.0,,,2700000.0,1000000.0
+HH2025_NT1,18,Ergebnisplan,06,35172,527100,,"Studie ""Whats Up""",Detail,20000.0,,,67200.0,47200.0
+HH2025_NT1,18,Ergebnisplan,06,54711,531500,14.0003,ÖPNV - Zuschuss PNVG,Detail,7900000.0,,,8000000.0,100000.0
+HH2025_NT1,18,Ergebnisplan,06,54711,531700,14.0005,ÖPNV - Mehrbedarf OBS,Detail,7528300.0,,,7758900.0,230600.0
+HH2025_NT1,18,Ergebnisplan,07,34111,421299,,UVG - Erträge § 7a,Detail,3600000.0,1000000.0,-2600000.0,,
+HH2025_NT1,18,Ergebnisplan,07,34111,533900,,UVG - soziale Leistungen,Detail,10300000.0,,,9500000.0,-800000.0
+HH2025_NT1,18,Ergebnisplan,07,34111,547305,,pauschale Wertberichtigung,Detail,2100000.0,,,300000.0,-1800000.0
+HH2025_NT1,18,Ergebnisplan,07,36111,531207,51.0071,KiFöG,Detail,9700000.0,,,9403000.0,-297000.0
+HH2025_NT1,18,Ergebnisplan,07,36111,531700,51.0071,KiFöG,Detail,3186000.0,,,3100000.0,-86000.0
+HH2025_NT1,18,Ergebnisplan,07,36111,531809,51.0071,KiFöG,Detail,1217000.0,,,1130000.0,-87000.0
+HH2025_NT1,18,Ergebnisplan,07,36331,533200,51,Hilfen zur Erziehung,Detail,13500000.0,,,15500000.0,2000000.0
+HH2025_NT1,18,Ergebnisplan,08,12241,529125,13.0156,Veterinäramt - Tierfortnahme 2024 Fall Sitte,Detail,0.0,,,343500.0,343500.0
+HH2025_NT1,18,Ergebnisplan,09,54211,522120,02,"Unterhaltungsmaßnahmen Kreisstraßen Umstufungsverfahren [Lesart: Altwert im Druck leer, als 0 gelesen; durch Summenzeile gedeckt]",Detail,,,,250000.0,250000.0
+HH2025_NT1,18,Ergebnisplan,10,61111,405300,,Sobez,Detail,0.0,900000.0,900000.0,,
+HH2025_NT1,18,Ergebnisplan,10,61111,411104,,FAG - BEZ Kinder- und Jugendhilfe,Detail,10239500.0,10299500.0,60000.0,,
+HH2025_NT1,18,Ergebnisplan,10,61111,411107,,Schlüsselzuweisung Einmalzahlung,Detail,0.0,473700.0,473700.0,,
+HH2025_NT1,18,Ergebnisplan,10,61111,413101,,FAG - Auftragskostenpauschale,Detail,32702400.0,32890100.0,187700.0,,
+HH2025_NT1,18,Ergebnisplan,,,,,Veränderung durch Nachtrag,Summe,,,-978600.0,,4686300.0
+HH2025_NT1,18,Ergebnisplan,,,,,Saldo aus lfd. Verwaltungstätigkeit 11.501.800,Summe,17166700.0,,,,
+HH2025_NT1,19,Investitionsplan,04,21616,Q096100,01.0733,Erneuerung Kunststoffbelag einschl. Linierung,Detail,0.0,,,100000.0,100000.0
+HH2025_NT1,19,Investitionsplan,04,21616,Q234100,01.0733,Fördermittel,Detail,0.0,85000.0,85000.0,,
+HH2025_NT1,19,Investitionsplan,03,12621,Q073100,01.0719,Errichtung einer Gleisanlage für Übungszwecke,Detail,0.0,,,112500.0,112500.0
+HH2025_NT1,19,Investitionsplan,03,12811,Q071100,06,Arzttruppkraftwagen,Detail,110000.0,,,310000.0,200000.0
+HH2025_NT1,19,Investitionsplan,,,,,Veränderung durch Nachtrag,Summe,,,85000.0,,412500.0
+HH2025_NT1,19,Investitionsplan,,,,,Saldo aus Investitionstätigkeit -18.313.500,Summe,-17986000.0,,,,
+HH2025_NT1,19,Finanzierungstätigkeit,01,57311,131510,13.0097,Erhöhung Liqiuditätsrahmenkredit,Detail,0.0,,,2000000.0,2000000.0
+HH2025_NT1,19,Finanzierungstätigkeit,,,,,"Veränderung durch Nachtrag [Lesart: Summe in Spalte Plan neu gedruckt, als Änderung gelesen]",Summe,0.0,0.0,,,2000000.0
+HH2025_NT1,19,Finanzierungstätigkeit,,,,,Saldo aus Finanzierungstätigkeit -5.377.000,Summe,-3377000.0,,,,

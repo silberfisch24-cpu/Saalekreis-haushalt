@@ -2,8 +2,9 @@
 
 1) zeitreihe_werte.csv (lang): jeder gedruckte Wert ohne Sachkonto aus Ergebnis- und Finanzplan (Gesamt, Budget, Produkt)
    mit Quelle (Planjahr des Dokuments), Art (Ergebnis/Ansatz/Finanzplanung), dokument_id und Seite.
-2) plan_ist_produkt.csv: je Produkt/Budget/Gesamt und Ergebniszeile: Ansatz eines Jahres (aus dem Plan des Jahres und aus
-   der Vorjahresspalte des Folgeplans) gegenüber dem Ergebnis (aus dem Plan zwei Jahre später).
+2) plan_ist.csv: je Produkt/Budget/Gesamt und Ergebniszeile: Ansatz eines Jahres (aus dem Plan des Jahres und aus der
+   Vorjahresspalte des Folgeplans, die Nachträge enthalten kann) gegenüber der Ergebnisspalte des Plans zwei Jahre später
+   (vorläufiges Ergebnis laut Plan, nicht der Jahresabschluss). Differenz gegen den Ansatz laut Folgeplan (sonst Planjahr).
 3) fp_wandernd.csv: Wert für ein Zieljahr, wie ihn die Pläne nacheinander ausweisen (Finanzplanung → Ansatz).
 
 Nur Fakten aus den DBs; Differenzen sind Rechnungen (Spalten diff_*). Aufruf: python3 -I scripts/zeitreihe.py
@@ -19,7 +20,11 @@ def lade():
     rows = []
     for f in DBS:
         con = sqlite3.connect(f)
-        pj, stand = con.execute("SELECT MIN(planjahr), MIN(planstand) FROM wert").fetchone()
+        pj = con.execute("SELECT MIN(planjahr) FROM wert").fetchone()[0]
+        staende = [r[0] for r in con.execute("SELECT DISTINCT planstand FROM wert")]
+        if len(staende) != 1:  # ausdrückliche Wahl nötig, sobald eine DB mehrere Planstände in wert führt (Hinweis P)
+            raise SystemExit(f"{f.name}: mehrere Planstände in wert {staende} – Auswahl in zeitreihe.py festlegen")
+        stand = staende[0]
         for r in con.execute("""
                 SELECT plan, ebene, COALESCE(produkt_nr, budget_kz, 'gesamt'), bereich, zeile_nr, position, jahr, art,
                        betrag_eur, dokument_id, seite
@@ -63,8 +68,10 @@ def main():
                            beleg_ansatz_planjahr=f"{a0['dokument_id']} S. {a0['seite']}" if a0 else "",
                            ansatz_lt_folgeplan=a1["betrag_eur"] if a1 else None,
                            beleg_ansatz_folgeplan=f"{a1['dokument_id']} S. {a1['seite']}" if a1 else "",
-                           ergebnis=ist, beleg_ergebnis=f"{e['dokument_id']} S. {e['seite']}",
-                           diff_ergebnis_minus_ansatz=round(ist - (a1 or a0)["betrag_eur"], 2)))
+                           stand_ansatz_planjahr=a0["quelle_planstand"] if a0 else "",
+                           stand_ansatz_folgeplan="Vorjahresspalte HH " + str(j + 1) + " (kann Nachträge enthalten)" if a1 else "",
+                           ergebnis_lt_plan=ist, beleg_ergebnis=f"{e['dokument_id']} S. {e['seite']}",
+                           diff_ergebnis_minus_ansatz_folgeplan=round(ist - (a1 or a0)["betrag_eur"], 2)))
     schreibe("plan_ist.csv", pi)
     fp = []
     for k, pos in sorted(keys.items(), key=lambda x: tuple(str(v) for v in x[0])):

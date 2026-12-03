@@ -443,6 +443,21 @@ def anlagen_summen(con):
         t, seite = tot.get(bez, (collections.Counter(), None))
         out.append(_r("Summenprüfung", f"Anl. 4 bewegliches AV: „{bez}“ = Σ Einzelzeilen", bool(t) and gleich(s, t),
                       f"Σ {dict(s)} / gedruckt {dict(t)}", dokument_id="HH2027_T1", seite=seite))
+    # Anl. 4: Folgezeilen eines Produkts tragen dessen Produktnummer (Befund P, S. 113–116)
+    ohne = [(seite, bez) for zid, anl, seite, bez, sk, typ in Z if anl == "Anl4_BeweglichesAV" and typ == "Detail"
+            and not con.execute("SELECT produkt_nr FROM anlage_zeile WHERE zeile_id=?", (zid,)).fetchone()[0]]
+    out.append(_r("Zuordnung", "Anl. 4 bewegliches AV: jede Einzelzeile hat eine Produktnummer", not ohne,
+                  f"{len(ohne)} Zeilen ohne Produkt {ohne[:5]}", dokument_id="HH2027_T1", seite=113))
+    # Anl. 4: Bemerkung gehört zur eigenen Zeile, nicht um eine Zeile verschoben (Befund P, S. 114)
+    bem = {}
+    for p, k, b in con.execute("""SELECT produkt_nr, sachkonto, bemerkung FROM anlage_zeile
+                                  WHERE anlage='Anl4_BeweglichesAV' AND seite=114 ORDER BY zeile_id"""):
+        bem.setdefault((p, k), b)  # erste Zeile je Produkt/Konto (Maßnahmezeilen mit gleichem Konto folgen)
+    ok_bem = bem.get(("25211", "061100")) == "2027-2030: Ankäufe für die Sammlungen" and \
+        (bem.get(("12811", "082100")) or "").endswith("Erwerb Geräte KatS und med. Geräte BHP 50") and \
+        (bem.get(("25213", "082100")) or "").endswith("Anschaffung Pferd u. Esel (5,0 T€)")
+    out.append(_r("Zuordnung", "Anl. 4 bewegliches AV: Bemerkung der eigenen Zeile zugeordnet (Stichprobe S. 114)", ok_bem,
+                  "Museum 061100, KatS 082100, Kreisbauernmuseum 082100", dokument_id="HH2027_T1", seite=114))
     # Anl. 3: Gesamteinnahmen Hochbau = Σ Zuwendungen (Konten 234…) S. 106–109
     ein, tot = collections.Counter(), None
     for zid, anl, seite, bez, sk, typ in Z:

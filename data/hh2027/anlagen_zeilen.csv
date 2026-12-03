@@ -455,115 +455,115 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 454,HH2027_T1,112,Anl3_Investitionen,,Zuschuss Tiefbau gesamt,,,,,Summe
 455,HH2027_T1,112,Anl3_Investitionen,,"VE 7.452,1",,,,,Nachrichtlich
 456,HH2027_T1,113,Anl4_BeweglichesAV,,Informationsverarbeitung 11161 012100 06,IT-Arbeitsplatzausstattung Software/Lizenzen über 150 € netto,11161,012100,,Detail
-457,HH2027_T1,113,Anl4_BeweglichesAV,,012110 13.0102,Rechenzentrum-Software/Lizenzen,,012110,13.0102,Detail
-458,HH2027_T1,113,Anl4_BeweglichesAV,,082107 06,IT-Arbeitsplatzausstattung Hardware über 1.000 € netto,,082107,,Detail
-459,HH2027_T1,113,Anl4_BeweglichesAV,,082207 06,IT-Arbeitsplatzausstattung Hardware von 150 € bis 1.000 € netto,,082207,,Detail
-460,HH2027_T1,113,Anl4_BeweglichesAV,,082110 13.0102,2027-2030: Rechenzentrum - Aufrechterhaltung der zentr. Betriebsinfrastruktur,,082110,13.0102,Detail
+457,HH2027_T1,113,Anl4_BeweglichesAV,,012110 13.0102,Rechenzentrum-Software/Lizenzen,11161,012110,13.0102,Detail
+458,HH2027_T1,113,Anl4_BeweglichesAV,,082107 06,IT-Arbeitsplatzausstattung Hardware über 1.000 € netto,11161,082107,,Detail
+459,HH2027_T1,113,Anl4_BeweglichesAV,,082207 06,IT-Arbeitsplatzausstattung Hardware von 150 € bis 1.000 € netto,11161,082207,,Detail
+460,HH2027_T1,113,Anl4_BeweglichesAV,,082110 13.0102,2027-2030: Rechenzentrum - Aufrechterhaltung der zentr. Betriebsinfrastruktur,11161,082110,13.0102,Detail
 461,HH2027_T1,113,Anl4_BeweglichesAV,,Immobilienmanagement 11171 071100 06,"2027: Bus Förderschule Großkayna, Anhänger Hausmeister FTZ Blösien, Anhänger Bautrupp",11171,071100,,Detail
-462,HH2027_T1,113,Anl4_BeweglichesAV,,073100 06,2027: Digitales Schließsystem FTZ Blösien,,073100,,Detail
-463,HH2027_T1,113,Anl4_BeweglichesAV,,082100 06,"2027: Wegeleitsystem (ca. 78,0 TEUR), Trennschneider für Bautrupp (2,0 TEUR); 2028-2030: Geräte und Werkzeuge für",,082100,,Detail
-464,HH2027_T1,113,Anl4_BeweglichesAV,,082108 06,"Hausmeister und Bautrupp - über 1.000€ 2027: Tresor für Kat.Schutz; Teeküche Musikschule Halle, Gefahrstoffregal FTZ Blösien; 2028-2030: Möbel über 1.000 €",,082108,,Detail
-465,HH2027_T1,113,Anl4_BeweglichesAV,,082200 06,gesamte Verwaltung 2027-2030: Geräte und Werkzeuge Hausmeister und Bautrupp,,082200,,Detail
-466,HH2027_T1,113,Anl4_BeweglichesAV,,082208 06,"2027-2030: Möbel unter 1.000 € netto für gesamte Verwaltung, Ersatz- und Ergänzungsgbeschaffungen, Ausstattung von Sharingarbeitsplätzen, ergonomische Arbeitsplatzausstattungen infolge von gesundheitlichen Anforderungen",,082208,,Detail
+462,HH2027_T1,113,Anl4_BeweglichesAV,,073100 06,2027: Digitales Schließsystem FTZ Blösien,11171,073100,,Detail
+463,HH2027_T1,113,Anl4_BeweglichesAV,,082100 06,"2027: Wegeleitsystem (ca. 78,0 TEUR), Trennschneider für Bautrupp (2,0 TEUR); 2028-2030: Geräte und Werkzeuge für Hausmeister und Bautrupp - über 1.000€",11171,082100,,Detail
+464,HH2027_T1,113,Anl4_BeweglichesAV,,082108 06,"2027: Tresor für Kat.Schutz; Teeküche Musikschule Halle, Gefahrstoffregal FTZ Blösien; 2028-2030: Möbel über 1.000 € gesamte Verwaltung",11171,082108,,Detail
+465,HH2027_T1,113,Anl4_BeweglichesAV,,082200 06,2027-2030: Geräte und Werkzeuge Hausmeister und Bautrupp,11171,082200,,Detail
+466,HH2027_T1,113,Anl4_BeweglichesAV,,082208 06,"2027-2030: Möbel unter 1.000 € netto für gesamte Verwaltung, Ersatz- und Ergänzungsgbeschaffungen, Ausstattung von Sharingarbeitsplätzen, ergonomische Arbeitsplatzausstattungen infolge von gesundheitlichen Anforderungen",11171,082208,,Detail
 467,HH2027_T1,113,Anl4_BeweglichesAV,,Hochbaumanagement 11172 082200 06,2027: Fotokamera zur Baudokumentation,11172,082200,,Detail
 468,HH2027_T1,113,Anl4_BeweglichesAV,,Lebensmittelüberwachung 12231 082200 06,2027 -2030: eichfähiges Thermometer,12231,082200,,Detail
 469,HH2027_T1,113,Anl4_BeweglichesAV,,Schlachttier- und Fleischuntersuchung 12232 082200 06,2027: 2 Mikroskope,12232,082200,,Detail
-470,HH2027_T1,113,Anl4_BeweglichesAV,,082100 06,,,082100,,Detail
+470,HH2027_T1,113,Anl4_BeweglichesAV,,082100 06,,12232,082100,,Detail
 471,HH2027_T1,113,Anl4_BeweglichesAV,,Aufenthalt von Ausländern 12281 082200 06,,12281,082200,,Detail
 472,HH2027_T1,113,Anl4_BeweglichesAV,,Brandschutz 12621 234100 06.0058,2027: Fördermittel für Beladungsmodul Atemschutz,12621,234100,06.0058,Detail
-473,HH2027_T1,113,Anl4_BeweglichesAV,,012100 06.0064,,,012100,06.0064,Detail
-474,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06,,,071100,,Detail
-475,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0055,2028: Abrollbehälter (AB) Aufenthalt,,071100,06.0055,Detail
-476,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0056,,,071100,06.0056,Detail
-477,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0057,,,071100,06.0057,Detail
-478,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0069,"2027: VE 200,0 T€ 2029: Wechselladerfahrzeug",,071100,06.0069,Detail
-479,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0070,2030: Wechselladerfahrzeug mit Ladekran,,071100,06.0070,Detail
-480,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0071,2030: CBRN - Anhänger Ausbildung GGE/FD ABC,,071100,06.0071,Detail
-481,HH2027_T1,113,Anl4_BeweglichesAV,,073100 06,"2027: Schlauchpflegeanlage (80,0 T€), Montage DAU Lochau (10,0 T€)",,073100,,Detail
-482,HH2027_T1,113,Anl4_BeweglichesAV,,081100 01.0719,"2027: Errichtung Gleisanlage für Übungszwecke (265,0 T€), 3 Wagon Gleisanlage (40,0 T€)",,081100,01.0719,Detail
-483,HH2027_T1,113,Anl4_BeweglichesAV,,082100 06,"2027: Technikumbau FuTrKw Nord (22,3 T€), 5 Chemikalienschutzanzüge (25,0 T€), Fire&Sound Box (12,3 T€), Rettungspuppe mit beweglichen Gelenken für Kreisausbildung (2,5 T€), Nebelmaschine für Kreisausbildung (2,3 T€),",,082100,,Detail
-484,HH2027_T1,113,Anl4_BeweglichesAV,,082100 06.0058,2027: Beladungsmodul Atemschutz,,082100,06.0058,Detail
-485,HH2027_T1,113,Anl4_BeweglichesAV,,082200 06,"2027: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (8,0T€) techn. Ausstattung der Einheiten für besondere Einsätze (10,0T€), 2 Schleifkorbtragen (1,3T€), 4 Fahrgestell Schleifkorbtrage (1,8T€),",,082200,,Detail
+473,HH2027_T1,113,Anl4_BeweglichesAV,,012100 06.0064,,12621,012100,06.0064,Detail
+474,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06,,12621,071100,,Detail
+475,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0055,2028: Abrollbehälter (AB) Aufenthalt,12621,071100,06.0055,Detail
+476,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0056,,12621,071100,06.0056,Detail
+477,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0057,,12621,071100,06.0057,Detail
+478,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0069,"2027: VE 200,0 T€ 2029: Wechselladerfahrzeug",12621,071100,06.0069,Detail
+479,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0070,2030: Wechselladerfahrzeug mit Ladekran,12621,071100,06.0070,Detail
+480,HH2027_T1,113,Anl4_BeweglichesAV,,071100 06.0071,2030: CBRN - Anhänger Ausbildung GGE/FD ABC,12621,071100,06.0071,Detail
+481,HH2027_T1,113,Anl4_BeweglichesAV,,073100 06,"2027: Schlauchpflegeanlage (80,0 T€), Montage DAU Lochau (10,0 T€)",12621,073100,,Detail
+482,HH2027_T1,113,Anl4_BeweglichesAV,,081100 01.0719,"2027: Errichtung Gleisanlage für Übungszwecke (265,0 T€), 3 Wagon Gleisanlage (40,0 T€)",12621,081100,01.0719,Detail
+483,HH2027_T1,113,Anl4_BeweglichesAV,,082100 06,"2027: Technikumbau FuTrKw Nord (22,3 T€), 5 Chemikalienschutzanzüge (25,0 T€), Fire&Sound Box (12,3 T€), Rettungspuppe mit beweglichen Gelenken für Kreisausbildung (2,5 T€), Nebelmaschine für Kreisausbildung (2,3 T€), Rettungsgerät Rettungszylinder/Zubehör (8,5 T€), Reinigungsgerät Atemschutztechnik TopClean (96,0 T€), Brandmeldanlage- Tafel (5,5 T€), 4 Rollwagen (12,0 T€), Modelhaus für takt. Ausbildung (2,0 T€), Prestor 5000 (10,8 T€), Elektroprüfmessgerät (3,2 T€), Dräger X-Dock 6600 Master (13,2 T€), Elektronischer Schlüsselschrank (10,0 T€), 2028: 5 Chemikalienschutzanzüge (25,0 T€), Übungstür Kreisausbildung (9,0 T€), Weber Hebesatz (7,0 T€), Weber Hebekissensatz (7,0 T€), Mehrzweckzug (4,0 T€), Trennschleifer Stihl (2,3 T€), Rettungsgerät (8,5 T€) 2029: Messgerät ThreatID GGE (95,3 T€), 5 Chemikalienschutzanzüge (25,0 T€), 13 Pressluftatmer (22,0 T€), Büffelwinde (3,0 T€), Prüfrahmen für Büffelwinden (4,0 T€), 6 Rollwagen (19,0 T€), Rettungsgerät (8,5 T€) 2030: 5 Chemikalienschutzanzüge (25,0 T€), 13 Pressluftatmer (22,0 T€)",12621,082100,,Detail
+484,HH2027_T1,113,Anl4_BeweglichesAV,,082100 06.0058,2027: Beladungsmodul Atemschutz,12621,082100,06.0058,Detail
+485,HH2027_T1,113,Anl4_BeweglichesAV,,082200 06,"2027: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (8,0T€) techn. Ausstattung der Einheiten für besondere Einsätze (10,0T€), 2 Schleifkorbtragen (1,3T€), 4 Fahrgestell Schleifkorbtrage (1,8T€), Druckminderer (0,5T€), 2 LED Flair Satz (0,5T€), Stahlrohr (0,9T€), 10 PA Flaschen 6,8l CFK Typ 3 (11,8 T€), verschiedene Materialien für die Kreisausbildung (10,9T€) 2028: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€), 5 Schleifkorbtragen (5,2T€), 12 Fahrgestelle (8,0 T€), 10 PA Flaschen 6,8l CFK Typ 3 (11,8 T€), verschiedene Materialien für die Kreisausbildung (12,8 T€) 2029 + 2030: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€), 10 PA Flaschen 6,8l CFK Typ 3 (11,8 T€), technische Ausstattung der Einheiten für besondere Einsätze (10,0T€)",12621,082200,,Detail
 486,HH2027_T1,114,Anl4_BeweglichesAV,,Rettungsdienst 12711 012100 06.0064,,12711,012100,06.0064,Detail
-487,HH2027_T1,114,Anl4_BeweglichesAV,,012100 06.0067,,,012100,06.0067,Detail
-488,HH2027_T1,114,Anl4_BeweglichesAV,,012100 06,"2027: Fireboard (1,9 T€), Erweiterung UCRI Schnittstelle Anbindung Matrix (6,5 T€), TAKWA (3,9 T€), Alarmdispatcher (7,0 T€),",,012100,,Detail
-489,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0072,"IVT Modul Imansys (8,1 T€) 2027: VE für Kommandowagen 2029: Beschaffung Kommandowagen Rettungsdienst für MANV",,071100,06.0072,Detail
-490,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0073,2030: Beschaffung ELW für MANV leitender Notarzt,,071100,06.0073,Detail
-491,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0074,2030: Beschaffung GW Rettungsdienst für MANV,,071100,06.0074,Detail
-492,HH2027_T1,114,Anl4_BeweglichesAV,,073100 06,2027: Montage DAU Lochau,,073100,,Detail
-493,HH2027_T1,114,Anl4_BeweglichesAV,,082100 06,"2027: 3 Tabletts iPad inkl. Zubehör TAKWA (4,9 T€), Material SEG (Schnelle Einsatzgruppe 25,0 T€)",,082100,,Detail
-494,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,"2027: 10 Dig. Funkmeldeempfänger (5,1 T€), Rucksackbefüllung (2,0 T€), 2028-2030: Rucksackbefüllung (2,0 T€)",,082200,,Detail
+487,HH2027_T1,114,Anl4_BeweglichesAV,,012100 06.0067,,12711,012100,06.0067,Detail
+488,HH2027_T1,114,Anl4_BeweglichesAV,,012100 06,"2027: Fireboard (1,9 T€), Erweiterung UCRI Schnittstelle Anbindung Matrix (6,5 T€), TAKWA (3,9 T€), Alarmdispatcher (7,0 T€), IVT Modul Imansys (8,1 T€)",12711,012100,,Detail
+489,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0072,2027: VE für Kommandowagen 2029: Beschaffung Kommandowagen Rettungsdienst für MANV,12711,071100,06.0072,Detail
+490,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0073,2030: Beschaffung ELW für MANV leitender Notarzt,12711,071100,06.0073,Detail
+491,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0074,2030: Beschaffung GW Rettungsdienst für MANV,12711,071100,06.0074,Detail
+492,HH2027_T1,114,Anl4_BeweglichesAV,,073100 06,2027: Montage DAU Lochau,12711,073100,,Detail
+493,HH2027_T1,114,Anl4_BeweglichesAV,,082100 06,"2027: 3 Tabletts iPad inkl. Zubehör TAKWA (4,9 T€), Material SEG (Schnelle Einsatzgruppe 25,0 T€)",12711,082100,,Detail
+494,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,"2027: 10 Dig. Funkmeldeempfänger (5,1 T€), Rucksackbefüllung (2,0 T€), 2028-2030: Rucksackbefüllung (2,0 T€)",12711,082200,,Detail
 495,HH2027_T1,114,Anl4_BeweglichesAV,,Katastrophenschutz 12811 071100 06,2027: Rettungsboot 2028: Rettungsboot DLRG Halle/SK FD Wasserrettung 2029: Rettungsboot,12811,071100,,Detail
-496,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0059,Gerätewagen Logistik,,071100,06.0059,Detail
-497,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0060,"2027: VE 400,0 T€ 2028: Gerätewagen Dekontamination Personal",,071100,06.0060,Detail
-498,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0066,2030: Fahrzeug Hilfsorganisation ELW/MTF,,071100,06.0066,Detail
-499,HH2027_T1,114,Anl4_BeweglichesAV,,082100 06,"2027: Erwerb Geräte KatS (5,0T€), medizinische Geräte für BHP 50 (10,0T€), Rollwagen für GWL 1 (30,0T€), 2 Rollcontainer GW-L1 (4,8 T€), Rollcontainer FD Logistik (5,5 T€), Antennen-, Lichtmast für Kamera (1,5 T€), Monitorbefestigung (1,5 T€)",,082100,,Detail
-500,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,"Erwerb Geräte KatS und med. Geräte BHP 50 2027: Erwerb Geräte und Einsatzausstattung KatS (14,5T€), Ausstattung BHP 50 (2,5T€), 3 Thermoboxen (1,5 T€), 15 Funkgeräte SRG2229 (13,0T€), Material ATW (3,1 T€), Material GW W 96/01 (1,8 T€), Nassausrüstung Strömungsretter (3,4",,082200,,Detail
-501,HH2027_T1,114,Anl4_BeweglichesAV,,Museum Schloss Merseburg 25211 061100 06,"Erwerb Geräte und Einsatzausstattung KatS (10,0T€), Ausstattung BHP 50 (2,5T€) 2027-2030: Ankäufe für die Sammlungen",25211,061100,,Detail
-502,HH2027_T1,114,Anl4_BeweglichesAV,,082100 06,"2027: Regale für das Außenlager Blösien; Metallschränke (2,0 T€), 3 Vitrinen (15,0 T€); Kiosksystem Infopult (3,0T€); Monitore BIZ und Davidspforte (2,0 T€); Kamera (2,0 T€); 2028: Regale für das Außenlager Blösien; Metallschränke (2,0 T€); 2029:",,082100,,Detail
-503,HH2027_T1,114,Anl4_BeweglichesAV,,234100 06,"für das Außenlager Blösien; Metallschränke (2,0 T€) 2029: Medienstation ""Barockschloss Merseburg"" - FöMi (30,0 T€)",,234100,,Detail
-504,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,2027: Kreuzlinienlaser; mobiles Whiteboard,,082200,,Detail
+496,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0059,Gerätewagen Logistik,12811,071100,06.0059,Detail
+497,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0060,"2027: VE 400,0 T€ 2028: Gerätewagen Dekontamination Personal",12811,071100,06.0060,Detail
+498,HH2027_T1,114,Anl4_BeweglichesAV,,071100 06.0066,2030: Fahrzeug Hilfsorganisation ELW/MTF,12811,071100,06.0066,Detail
+499,HH2027_T1,114,Anl4_BeweglichesAV,,082100 06,"2027: Erwerb Geräte KatS (5,0T€), medizinische Geräte für BHP 50 (10,0T€), Rollwagen für GWL 1 (30,0T€), 2 Rollcontainer GW-L1 (4,8 T€), Rollcontainer FD Logistik (5,5 T€), Antennen-, Lichtmast für Kamera (1,5 T€), Monitorbefestigung (1,5 T€) Material ATW (9,9 T€) 2028: Erwerb Geräte KatS (5,0 T€), medizinische Geräte für BHP 50 (10,0T€), 3 Etagenwagen Eurokraft (5,6T€), Beschaffung von Technik zur Umsetzung Sicherstellungskonzept (500,0 T€), Rohrdichtkissen (2,9 T€), Dichtkissen (1,8 T€), Schleifkorbtrage (1,8 T€), Mobiles Beleuchtungssystem (2,3 T€), Einsatzstellenbeleuchtung Setolite (2,9 T€) 2029 + 2030: Erwerb Geräte KatS und med. Geräte BHP 50",12811,082100,,Detail
+500,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,"2027: Erwerb Geräte und Einsatzausstattung KatS (14,5T€), Ausstattung BHP 50 (2,5T€), 3 Thermoboxen (1,5 T€), 15 Funkgeräte SRG2229 (13,0T€), Material ATW (3,1 T€), Material GW W 96/01 (1,8 T€), Nassausrüstung Strömungsretter (3,4 T€) 2 LW Kabel (2,1 T€) 2028: Erwerb Geräte und Einsatzausstattung KatS (16,7T€), Ausstattung BHP 50 (2,5T€) 2029+2030: Erwerb Geräte und Einsatzausstattung KatS (10,0T€), Ausstattung BHP 50 (2,5T€)",12811,082200,,Detail
+501,HH2027_T1,114,Anl4_BeweglichesAV,,Museum Schloss Merseburg 25211 061100 06,2027-2030: Ankäufe für die Sammlungen,25211,061100,,Detail
+502,HH2027_T1,114,Anl4_BeweglichesAV,,082100 06,"2027: Regale für das Außenlager Blösien; Metallschränke (2,0 T€), 3 Vitrinen (15,0 T€); Kiosksystem Infopult (3,0T€); Monitore BIZ und Davidspforte (2,0 T€); Kamera (2,0 T€); 2028: Regale für das Außenlager Blösien; Metallschränke (2,0 T€); 2029: Medienstation ""Barockschloss Merseburg"" (60,0 T€); Regale für das Außenlager Blösien; Metallschränke (2,0 T€); 2030: Regale für das Außenlager Blösien; Metallschränke (2,0 T€)",25211,082100,,Detail
+503,HH2027_T1,114,Anl4_BeweglichesAV,,234100 06,"2029: Medienstation ""Barockschloss Merseburg"" - FöMi (30,0 T€)",25211,234100,,Detail
+504,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,2027: Kreuzlinienlaser; mobiles Whiteboard,25211,082200,,Detail
 505,HH2027_T1,114,Anl4_BeweglichesAV,,Burg Querfurt 25212 082100 06.0068,"2027-2028: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte (2027: Gesamtkosten 95,0 T€ - 40,0 T€ Spende Saalesparkasse, Beschluss KT 148-17/26 Zahlungseingang 2026)",25212,082100,06.0068,Detail
-506,HH2027_T1,114,Anl4_BeweglichesAV,,234100 06.0068,2027-2028: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte - FöMi,,234100,06.0068,Detail
-507,HH2027_T1,114,Anl4_BeweglichesAV,,234600 06.0068,2027: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte - Spende Saalesparkasse,,234600,06.0068,Detail
-508,HH2027_T1,114,Anl4_BeweglichesAV,,082100 06,"(Beschluss KT 148-17/26 Zahlungseingang 2026) 2027: Elektro-Veranstaltungsfahrzeug (3,5T€); Fotoapparat (1,8T€); Strahler (2,0T€); Tageslichtbeamer (5,0T€);",,082100,,Detail
-509,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,"Bohnermaschine (5,0T€) 2027: 5 Heizstrahler (1,5 T€); Werkzeug (2,0 T€); Schleifgerät (0,8 T€); Bistrositzgruppe (2,5 T€); 2 Aluschaukästen (1,2 T€); 2 Whiteboard (0,4 T€); 2 Tablets für Führungen (0,8 T€); antiker Handleiterwagen für Transport Projektmaterial (0,4 T€);",,082200,,Detail
-510,HH2027_T1,114,Anl4_BeweglichesAV,,25213 082100 06 Kreisbauernmuseum,"Bilderrahmen (3,0T€) 2027: 2 Vitrinen (3,0 T€); Tor Wiese (5,0 T€); Medienstation Traktorhalle (5,0 T€); Paddockmatten Stall (7,6 T€); Steckfixhorden mit Hütte und Tür (1,8 T€); Weidehütte (7,0 T€); 2 Frontwände f. Weidehütte (4,0 T€); Trennwände f. Weidehütte (1,7 T€);",25213,082100,,Detail
-511,HH2027_T1,114,Anl4_BeweglichesAV,,082100 13.0162,"Anschaffung Pferd u. Esel (5,0 T€)",,082100,13.0162,Detail
-512,HH2027_T1,114,Anl4_BeweglichesAV,,234100 13.0162,,,234100,13.0162,Detail
-513,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,"2027: Bild-Erklär-Tafel versch. Tiere (1,0 T€); Bildschirm Schäfer-Ausstellung (0,5 T€); Schwerlastregale/Metallschränke f.",,082200,,Detail
-514,HH2027_T1,114,Anl4_BeweglichesAV,,"KMS ""J. J. Quantz"" Merseburg 26311 082100 06","Magazin (2,0 T€); Induktionsherd f. Projekte (0,5 T€)",26311,082100,,Detail
-515,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,2027-2030: Musikinstrumente,,082200,,Detail
+506,HH2027_T1,114,Anl4_BeweglichesAV,,234100 06.0068,2027-2028: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte - FöMi,25212,234100,06.0068,Detail
+507,HH2027_T1,114,Anl4_BeweglichesAV,,234600 06.0068,2027: Dauerausstellung Burg Querfurt - Über 1000 Jahre Geschichte - Spende Saalesparkasse (Beschluss KT 148-17/26 Zahlungseingang 2026),25212,234600,06.0068,Detail
+508,HH2027_T1,114,Anl4_BeweglichesAV,,082100 06,"2027: Elektro-Veranstaltungsfahrzeug (3,5T€); Fotoapparat (1,8T€); Strahler (2,0T€); Tageslichtbeamer (5,0T€); Bohnermaschine (5,0T€)",25212,082100,,Detail
+509,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,"2027: 5 Heizstrahler (1,5 T€); Werkzeug (2,0 T€); Schleifgerät (0,8 T€); Bistrositzgruppe (2,5 T€); 2 Aluschaukästen (1,2 T€); 2 Whiteboard (0,4 T€); 2 Tablets für Führungen (0,8 T€); antiker Handleiterwagen für Transport Projektmaterial (0,4 T€); Bilderrahmen (3,0T€)",25212,082200,,Detail
+510,HH2027_T1,114,Anl4_BeweglichesAV,,25213 082100 06 Kreisbauernmuseum,"2027: 2 Vitrinen (3,0 T€); Tor Wiese (5,0 T€); Medienstation Traktorhalle (5,0 T€); Paddockmatten Stall (7,6 T€); Steckfixhorden mit Hütte und Tür (1,8 T€); Weidehütte (7,0 T€); 2 Frontwände f. Weidehütte (4,0 T€); Trennwände f. Weidehütte (1,7 T€); Anschaffung Pferd u. Esel (5,0 T€)",25213,082100,,Detail
+511,HH2027_T1,114,Anl4_BeweglichesAV,,082100 13.0162,,25213,082100,13.0162,Detail
+512,HH2027_T1,114,Anl4_BeweglichesAV,,234100 13.0162,,25213,234100,13.0162,Detail
+513,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,"2027: Bild-Erklär-Tafel versch. Tiere (1,0 T€); Bildschirm Schäfer-Ausstellung (0,5 T€); Schwerlastregale/Metallschränke f. Magazin (2,0 T€); Induktionsherd f. Projekte (0,5 T€)",25213,082200,,Detail
+514,HH2027_T1,114,Anl4_BeweglichesAV,,"KMS ""J. J. Quantz"" Merseburg 26311 082100 06",,26311,082100,,Detail
+515,HH2027_T1,114,Anl4_BeweglichesAV,,082200 06,2027-2030: Musikinstrumente,26311,082200,,Detail
 516,HH2027_T1,114,Anl4_BeweglichesAV,,"KMS ""J. J. Quantz"" AS Querfurt 26312 082200 06",2027-2030: Musikinstrumente,26312,082200,,Detail
 517,HH2027_T1,114,Anl4_BeweglichesAV,,KMS Carl Loewe Halle 26313 082100 06,2027-2030: Musikinstrumente,26313,082100,,Detail
 518,HH2027_T1,115,Anl4_BeweglichesAV,,Gesundheitsförderung 41411 071100 13.00104,,41411,071100,13.00104,Detail
-519,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,,231100,13.00104,Detail
-520,HH2027_T1,115,Anl4_BeweglichesAV,,082100 13.00104,,,082100,13.00104,Detail
-521,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,,231100,13.00104,Detail
-522,HH2027_T1,115,Anl4_BeweglichesAV,,082108 13.00104,,,082108,13.00104,Detail
-523,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.00104,,,234100,13.00104,Detail
-524,HH2027_T1,115,Anl4_BeweglichesAV,,082200 13.00104,,,082200,13.00104,Detail
-525,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,,231100,13.00104,Detail
+519,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,41411,231100,13.00104,Detail
+520,HH2027_T1,115,Anl4_BeweglichesAV,,082100 13.00104,,41411,082100,13.00104,Detail
+521,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,41411,231100,13.00104,Detail
+522,HH2027_T1,115,Anl4_BeweglichesAV,,082108 13.00104,,41411,082108,13.00104,Detail
+523,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.00104,,41411,234100,13.00104,Detail
+524,HH2027_T1,115,Anl4_BeweglichesAV,,082200 13.00104,,41411,082200,13.00104,Detail
+525,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,41411,231100,13.00104,Detail
 526,HH2027_T1,115,Anl4_BeweglichesAV,,Gesundheitshilfe 41431 071100 13.00104,,41431,071100,13.00104,Detail
-527,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,,231100,13.00104,Detail
-528,HH2027_T1,115,Anl4_BeweglichesAV,,082100 13.00104,,,082100,13.00104,Detail
-529,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,,231100,13.00104,Detail
-530,HH2027_T1,115,Anl4_BeweglichesAV,,082108 13.00104,,,082108,13.00104,Detail
-531,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.00104,,,234100,13.00104,Detail
-532,HH2027_T1,115,Anl4_BeweglichesAV,,082200 13.00104,,,082200,13.00104,Detail
-533,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,,231100,13.00104,Detail
+527,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,41431,231100,13.00104,Detail
+528,HH2027_T1,115,Anl4_BeweglichesAV,,082100 13.00104,,41431,082100,13.00104,Detail
+529,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,41431,231100,13.00104,Detail
+530,HH2027_T1,115,Anl4_BeweglichesAV,,082108 13.00104,,41431,082108,13.00104,Detail
+531,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.00104,,41431,234100,13.00104,Detail
+532,HH2027_T1,115,Anl4_BeweglichesAV,,082200 13.00104,,41431,082200,13.00104,Detail
+533,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,41431,231100,13.00104,Detail
 534,HH2027_T1,115,Anl4_BeweglichesAV,,Gesundheitsschutz 41441 071100 13.00104,,41441,071100,13.00104,Detail
-535,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,,231100,13.00104,Detail
-536,HH2027_T1,115,Anl4_BeweglichesAV,,082100 13.00104,,,082100,13.00104,Detail
-537,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,,231100,13.00104,Detail
-538,HH2027_T1,115,Anl4_BeweglichesAV,,082108 13.00104,,,082108,13.00104,Detail
-539,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.00104,,,234100,13.00104,Detail
-540,HH2027_T1,115,Anl4_BeweglichesAV,,082200 13.00104,,,082200,13.00104,Detail
-541,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,,231100,13.00104,Detail
+535,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,41441,231100,13.00104,Detail
+536,HH2027_T1,115,Anl4_BeweglichesAV,,082100 13.00104,,41441,082100,13.00104,Detail
+537,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,41441,231100,13.00104,Detail
+538,HH2027_T1,115,Anl4_BeweglichesAV,,082108 13.00104,,41441,082108,13.00104,Detail
+539,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.00104,,41441,234100,13.00104,Detail
+540,HH2027_T1,115,Anl4_BeweglichesAV,,082200 13.00104,,41441,082200,13.00104,Detail
+541,HH2027_T1,115,Anl4_BeweglichesAV,,231100 13.00104,,41441,231100,13.00104,Detail
 542,HH2027_T1,115,Anl4_BeweglichesAV,,ÖPNV 54711 014100 06.0010,2027-2030: Busförderung an PNVG,54711,014100,06.0010,Detail
-543,HH2027_T1,115,Anl4_BeweglichesAV,,234100 06.0010,2027-2030: Busförderung an PNVG - Fördermittel,,234100,06.0010,Detail
+543,HH2027_T1,115,Anl4_BeweglichesAV,,234100 06.0010,2027-2030: Busförderung an PNVG - Fördermittel,54711,234100,06.0010,Detail
 544,HH2027_T1,115,Anl4_BeweglichesAV,,Öffentliche Gewässer/ wasserbaul. Anl. 55211 082100 06,2027: 30 PS Außenbordmotor für Boot,55211,082100,,Detail
-545,HH2027_T1,115,Anl4_BeweglichesAV,,082200 06,2027: Multifunktionsmessgerät (elektrische Leitfähigkeit und pH-Wert) für Wasser-Vor-Ort-Messungen,,082200,,Detail
-546,HH2027_T1,115,Anl4_BeweglichesAV,,Naturschutz- und Landschaftspflege 55411 082100 06,"2027: Baumscheren/Freischneider (3,2 T€), Hochentaster (1,5 T€), Kettensägen (3,0 T€); 2028: Balkenmäher (12,0 TEUR);",55411,082100,,Detail
-547,HH2027_T1,115,Anl4_BeweglichesAV,,082200 06,"2029: Freischneider (1,5 TEUR), Kettensäge (1,2 T€); 2030: Freischneider (1,5 TEUR) 2027: Kärcher (0,8 T€), Amphibienschutzzäune (3,5 T€); 2028-2030: Amphibienschutzzaun",,082200,,Detail
+545,HH2027_T1,115,Anl4_BeweglichesAV,,082200 06,2027: Multifunktionsmessgerät (elektrische Leitfähigkeit und pH-Wert) für Wasser-Vor-Ort-Messungen,55211,082200,,Detail
+546,HH2027_T1,115,Anl4_BeweglichesAV,,Naturschutz- und Landschaftspflege 55411 082100 06,"2027: Baumscheren/Freischneider (3,2 T€), Hochentaster (1,5 T€), Kettensägen (3,0 T€); 2028: Balkenmäher (12,0 TEUR); 2029: Freischneider (1,5 TEUR), Kettensäge (1,2 T€); 2030: Freischneider (1,5 TEUR)",55411,082100,,Detail
+547,HH2027_T1,115,Anl4_BeweglichesAV,,082200 06,"2027: Kärcher (0,8 T€), Amphibienschutzzäune (3,5 T€); 2028-2030: Amphibienschutzzaun",55411,082200,,Detail
 548,HH2027_T1,115,Anl4_BeweglichesAV,,Wirtschaftsförderung 57111 019100 13.0177,"2027-2028: LEADER-Kooperationsprojekt „See-Safety-Guide Geiseltalsee“; VE in 2027 über 70,0 TEUR",57111,019100,13.0177,Detail
-549,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.0177,Fördermittel Land „See-Safety-Guide Geiseltalsee“,,234100,13.0177,Detail
+549,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.0177,Fördermittel Land „See-Safety-Guide Geiseltalsee“,57111,234100,13.0177,Detail
 550,HH2027_T1,115,Anl4_BeweglichesAV,,Tourismus 57511 081100 13.0122,,57511,081100,13.0122,Detail
-551,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.0122,,,234100,13.0122,Detail
+551,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.0122,,57511,234100,13.0122,Detail
 552,HH2027_T1,115,Anl4_BeweglichesAV,,Gesamtausgaben Verwaltung:,,,,,Summe
 553,HH2027_T1,115,Anl4_BeweglichesAV,,Zuwendungen Verwaltung:,,,,,Summe
 554,HH2027_T1,115,Anl4_BeweglichesAV,,Zuschuss Verwaltung:,,,,,Summe
 555,HH2027_T1,115,Anl4_BeweglichesAV,,"Bezeichnung konto 2028 2029 2030 Breitband - ""Graue Flecken"" 53611 014100 13.0135",,53611,014100,13.0135,Detail
-556,HH2027_T1,115,Anl4_BeweglichesAV,,014100 13.0136,"Ausbau ""Graue Flecken 2026""",,014100,13.0136,Detail
-557,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.0136,"Fördermittel Land ""Graue Flecken 2026""",,234100,13.0136,Detail
-558,HH2027_T1,115,Anl4_BeweglichesAV,,234000 13.0136,,,234000,13.0136,Detail
+556,HH2027_T1,115,Anl4_BeweglichesAV,,014100 13.0136,"Ausbau ""Graue Flecken 2026""",53611,014100,13.0136,Detail
+557,HH2027_T1,115,Anl4_BeweglichesAV,,234100 13.0136,"Fördermittel Land ""Graue Flecken 2026""",53611,234100,13.0136,Detail
+558,HH2027_T1,115,Anl4_BeweglichesAV,,234000 13.0136,,53611,234000,13.0136,Detail
 559,HH2027_T1,115,Anl4_BeweglichesAV,,Gesamtausgaben Breitband:,,,,,Summe
 560,HH2027_T1,115,Anl4_BeweglichesAV,,Zuwendungen Breitband:,,,,,Summe
 561,HH2027_T1,115,Anl4_BeweglichesAV,,Zuschuss Breitband:,,,,,Summe
 562,HH2027_T1,116,Anl4_BeweglichesAV,,"Sekundarschule ""Adolf Holst"" 21612 082200 06",,21612,082200,,Detail
 563,HH2027_T1,116,Anl4_BeweglichesAV,,"Sekundarschule ""August Bebel"" 21615 082200 06",2028: Ausstattung nach Sanierung,21615,082200,,Detail
 564,HH2027_T1,116,Anl4_BeweglichesAV,,Sekundarschule Braunsbedra 21616 082100 06,2027: Ausstattung Hauswirtschaftsküche,21616,082100,,Detail
-565,HH2027_T1,116,Anl4_BeweglichesAV,,082200 06,2027: Ausstattung Lehrerzimmer und Nebenräume,,082200,,Detail
+565,HH2027_T1,116,Anl4_BeweglichesAV,,082200 06,2027: Ausstattung Lehrerzimmer und Nebenräume,21616,082200,,Detail
 566,HH2027_T1,116,Anl4_BeweglichesAV,,"Sekundarschule ""J. W. v. Goethe"" 21619 082200 06.0054",2026-2027: Ausstattung Startchancen-Programm (80%),21619,082200,06.0054,Detail
 567,HH2027_T1,116,Anl4_BeweglichesAV,,21619 234100 06.0054,2026-2027: Ausstattung Startchancen-Programm (80%),21619,234100,06.0054,Detail
 568,HH2027_T1,116,Anl4_BeweglichesAV,,21619 082200 06,2027: Ausstattung Produktives Lernen,21619,082200,,Detail
@@ -572,33 +572,33 @@ zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachk
 571,HH2027_T1,116,Anl4_BeweglichesAV,,Domgymnasium 21712 082200 06,,21712,082200,,Detail
 572,HH2027_T1,116,Anl4_BeweglichesAV,,Burgstadt Gymnasium Querfurt 21713 082100 06,2027: Ausstattung FUR Chemie Haus 1,21713,082100,,Detail
 573,HH2027_T1,116,Anl4_BeweglichesAV,,Burggymnasium Wettin 21714 082200 06,"2027: Ausstattung Anpassung Kunsttrakt - Brandschutz; 2028: Ausstattung 6 UR Unterburg,",21714,082200,,Detail
-574,HH2027_T1,116,Anl4_BeweglichesAV,,082209 06,"2028: Ausstattung 6 UR Unterburg, interaktive Tafeln + Technik",,082209,,Detail
-575,HH2027_T1,116,Anl4_BeweglichesAV,,Gymnasium Landsberg 21715 082100 06,2027: Ausstattung Lernraum Churer-Modell; 2028: Vitrinen Flur - Brandschutz;,21715,082100,,Detail
-576,HH2027_T1,116,Anl4_BeweglichesAV,,"Gemeinschaftsschule ""J. G. Borlach"" 21911 082100 06",2029-2030: Ausstattung Erweiterungsbau 2028: Ausstattung FUR Technik,21911,082100,,Detail
+574,HH2027_T1,116,Anl4_BeweglichesAV,,082209 06,"2028: Ausstattung 6 UR Unterburg, interaktive Tafeln + Technik",21714,082209,,Detail
+575,HH2027_T1,116,Anl4_BeweglichesAV,,Gymnasium Landsberg 21715 082100 06,2027: Ausstattung Lernraum Churer-Modell; 2028: Vitrinen Flur - Brandschutz; 2029-2030: Ausstattung Erweiterungsbau,21715,082100,,Detail
+576,HH2027_T1,116,Anl4_BeweglichesAV,,"Gemeinschaftsschule ""J. G. Borlach"" 21911 082100 06",2028: Ausstattung FUR Technik,21911,082100,,Detail
 577,HH2027_T1,116,Anl4_BeweglichesAV,,"Gemeinschaftsschule ""Goethe-Schule"" 21912 082100 06",2027: Ausstattung FUR Chemie Haus 1,21912,082100,,Detail
-578,HH2027_T1,116,Anl4_BeweglichesAV,,073100 06,2027: Schließanlage Klassenräume - Brandschutz,,073100,,Detail
+578,HH2027_T1,116,Anl4_BeweglichesAV,,073100 06,2027: Schließanlage Klassenräume - Brandschutz,21912,073100,,Detail
 579,HH2027_T1,116,Anl4_BeweglichesAV,,"Gemeinschaftsschule ""Bertold Brecht"" 21913 082200 06",,21913,082200,,Detail
 580,HH2027_T1,116,Anl4_BeweglichesAV,,"Gemeinschaftsschule ""Würdetal"" 21914 082100 06",2027: Ausstattung Physikraum,21914,082100,,Detail
 581,HH2027_T1,116,Anl4_BeweglichesAV,,"Förderschule ""Schule am Südpark"" 22111 082200 06",2027: Spielgeräte Schulhof (kleine Klassen),22111,082200,,Detail
 582,HH2027_T1,116,Anl4_BeweglichesAV,,"Förderschule ""Heinrich Kielhorn"" 22116 082200 06",,22116,082200,,Detail
 583,HH2027_T1,116,Anl4_BeweglichesAV,,Regenbogenschule Landsberg 22117 082200 06,"2027: Garderobenspinde, Schränke, Bänke für Flur - Brandschutz",22117,082200,,Detail
-584,HH2027_T1,116,Anl4_BeweglichesAV,,Förderschule Merseburg/Mücheln 22118 082200 06,"2027: SpielgeräteSchulhof/ Spielplatz (20,0); Ausstattung Erweiterung Containeranlage (25,0);",22118,082200,,Detail
-585,HH2027_T1,116,Anl4_BeweglichesAV,,Berufsbildende Schulen Leuna 23111 082200 06,2029-2030: Ausstattung Neubau 2027: Ausstattung 14 Räume nach Sanierung der Fenster,23111,082200,,Detail
+584,HH2027_T1,116,Anl4_BeweglichesAV,,Förderschule Merseburg/Mücheln 22118 082200 06,"2027: SpielgeräteSchulhof/ Spielplatz (20,0); Ausstattung Erweiterung Containeranlage (25,0); 2029-2030: Ausstattung Neubau",22118,082200,,Detail
+585,HH2027_T1,116,Anl4_BeweglichesAV,,Berufsbildende Schulen Leuna 23111 082200 06,2027: Ausstattung 14 Räume nach Sanierung der Fenster,23111,082200,,Detail
 586,HH2027_T1,116,Anl4_BeweglichesAV,,Schülerwohnheim Leuna 36711 082200 06,2027: Sportgeräte,36711,082200,,Detail
 587,HH2027_T1,116,Anl4_BeweglichesAV,,Zentrale schulbezogene Leistungen 24321 073100 06,,24321,073100,,Detail
-588,HH2027_T1,116,Anl4_BeweglichesAV,,082200 06,2027-2030: Ausstattung aller schulischen Einrichtungen,,082200,,Detail
-589,HH2027_T1,116,Anl4_BeweglichesAV,,012109 06,2027-2030: Investitionen IT aller schulischen Einrichtungen,,012109,,Detail
-590,HH2027_T1,116,Anl4_BeweglichesAV,,082109 06,2027-2030: Investitionen IT aller schulischen Einrichtungen über 1.000 EUR netto,,082109,,Detail
-591,HH2027_T1,116,Anl4_BeweglichesAV,,082209 06,2027-2030: Investitionen IT aller schulischen Einrichtungen von 150 EUR bis 1.000 EUR netto,,082209,,Detail
-592,HH2027_T1,116,Anl4_BeweglichesAV,,082100 06.0062,,,082100,06.0062,Detail
-593,HH2027_T1,116,Anl4_BeweglichesAV,,234100 06.0062,,,234100,06.0062,Detail
-594,HH2027_T1,116,Anl4_BeweglichesAV,,082100 06.0063,2027: IKT-Förderung (80%),,082100,06.0063,Detail
-595,HH2027_T1,116,Anl4_BeweglichesAV,,234100 06.0063,2027: IKT-Förderung (80%),,234100,06.0063,Detail
+588,HH2027_T1,116,Anl4_BeweglichesAV,,082200 06,2027-2030: Ausstattung aller schulischen Einrichtungen,24321,082200,,Detail
+589,HH2027_T1,116,Anl4_BeweglichesAV,,012109 06,2027-2030: Investitionen IT aller schulischen Einrichtungen,24321,012109,,Detail
+590,HH2027_T1,116,Anl4_BeweglichesAV,,082109 06,2027-2030: Investitionen IT aller schulischen Einrichtungen über 1.000 EUR netto,24321,082109,,Detail
+591,HH2027_T1,116,Anl4_BeweglichesAV,,082209 06,2027-2030: Investitionen IT aller schulischen Einrichtungen von 150 EUR bis 1.000 EUR netto,24321,082209,,Detail
+592,HH2027_T1,116,Anl4_BeweglichesAV,,082100 06.0062,,24321,082100,06.0062,Detail
+593,HH2027_T1,116,Anl4_BeweglichesAV,,234100 06.0062,,24321,234100,06.0062,Detail
+594,HH2027_T1,116,Anl4_BeweglichesAV,,082100 06.0063,2027: IKT-Förderung (80%),24321,082100,06.0063,Detail
+595,HH2027_T1,116,Anl4_BeweglichesAV,,234100 06.0063,2027: IKT-Förderung (80%),24321,234100,06.0063,Detail
 596,HH2027_T1,116,Anl4_BeweglichesAV,,Medienzentrum 24322 082200 06,2027-2030: VR-Brillen,24322,082200,,Detail
 597,HH2027_T1,116,Anl4_BeweglichesAV,,Kreisvolkshochschule 27111 082100 06,2027: Ausstattung Lehrküche und Mobiliar; 2028-2030: div. Ausstattung,27111,082100,,Detail
-598,HH2027_T1,116,Anl4_BeweglichesAV,,234700 06,2027: Ausstattung Lehrküche und Mobiliar - Versicherungserstattung,,234700,,Detail
-599,HH2027_T1,116,Anl4_BeweglichesAV,,082100 06.0052,,,082100,06.0052,Detail
-600,HH2027_T1,116,Anl4_BeweglichesAV,,234100 06.0052,,,234100,06.0052,Detail
+598,HH2027_T1,116,Anl4_BeweglichesAV,,234700 06,2027: Ausstattung Lehrküche und Mobiliar - Versicherungserstattung,27111,234700,,Detail
+599,HH2027_T1,116,Anl4_BeweglichesAV,,082100 06.0052,,27111,082100,06.0052,Detail
+600,HH2027_T1,116,Anl4_BeweglichesAV,,234100 06.0052,,27111,234100,06.0052,Detail
 601,HH2027_T1,116,Anl4_BeweglichesAV,,Gesamtausgaben Schulen:,,,,,Summe
 602,HH2027_T1,116,Anl4_BeweglichesAV,,Zuwendungen Schulen:,,,,,Summe
 603,HH2027_T1,116,Anl4_BeweglichesAV,,Zuschuss Schulen:,,,,,Summe

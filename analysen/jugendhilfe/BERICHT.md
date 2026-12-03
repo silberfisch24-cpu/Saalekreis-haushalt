@@ -28,7 +28,7 @@
 2. Den Anstieg 2027 tragen vor allem mehr Fälle, nicht höhere Preise: Von 4,0 Mio. EUR Mehraufwand der Hilfen gehen rechnerisch
    3,2 Mio. EUR auf zusätzliche Fälle zurück [R]. Der Vorbericht nennt dagegen die Entgelte als maßgeblichen Grund (S. 80).
 3. Der größte Einzelposten sind die stationären Hilfen zur Erziehung mit 268 Fällen und 24,5 Mio. EUR Aufwand (S. 645).
-4. Von zwölf geprüften Aussagen der Verwaltung sind sechs bestätigt, vier teilweise zutreffend, eine widersprüchlich und eine
+4. Von zwölf geprüften Aussagen der Verwaltung sind sechs bestätigt, fünf teilweise zutreffend und eine
    nicht belegt (Abschnitt 8).
 
 ## 1 Teilhaushalt 07 Jugend (gesamt)
@@ -127,8 +127,10 @@ mehr als veranschlagt (S. 649) [R].
 **Faktencheck** (Abgleich mit dem Vorbericht)
 
 - *Aussage der Verwaltung:* „Die Planansätze für 2027 wurden trotz sinkender Fallzahlen nicht verändert.“ (S. 81).
-- *Zahlen:* Das Produktblatt plant 66 UMA-Fälle nach 55 im Ansatz 2026; im Ergebnis 2025 waren es 65 (S. 649).
-- *Bewertung:* **widersprüchlich**. Der Text nennt sinkende, die Tabelle steigende Fallzahlen.
+- *Zahlen:* Der Aufwand bleibt 2027 mit 4,2 Mio. EUR auf dem Stand von 2026 (S. 649). Das Produktblatt plant aber 66 UMA-Fälle
+  nach 55 im Ansatz 2026; im Ergebnis 2025 waren es 65 (S. 649). Laufende Fallzahlen 2026 enthält der Plan nicht.
+- *Bewertung:* **teilweise**. Der unveränderte Ansatz ist belegt; sinkende Fallzahlen zeigt der Plan nicht, sie können sich aber
+  auf den laufenden Bestand 2026 beziehen, der im Plan fehlt.
 
 - *Aussage der Verwaltung:* „Die entstehenden Kosten für die Leistungen der Jugendhilfe für die UMA (inkl. Volljähriger) und auch
   die Dolmetscherkosten werden vom Land erstattet.“ (S. 81).
@@ -179,11 +181,15 @@ Leistungen laut Finanzplanung auf 12,3 Mio. EUR und der Zuschussbedarf auf 3,8 M
 
 ## 7 Personal des Jugendamts
 
-Der Personalaufwand des Teilhaushalts 07 steigt 2027 um 317 TEUR auf 11,2 Mio. EUR (+3 %; S. 623) bei unverändert 135,933
+Der Personalaufwand des ganzen Teilhaushalts 07 steigt 2027 um 317 TEUR auf 11,2 Mio. EUR (+3 %; S. 623) bei unverändert 135,933
 Soll-Stellen (S. 222–248). Der Anstieg kommt damit aus den Kosten je Stelle; die Detailanalyse liegt bei T4. Bis 2030 steigt der
 Personalaufwand laut Finanzplanung auf 11,5 Mio. EUR (+3 %; S. 623) [R]. Auffällig [Muster]: Am 30.06.2026 waren 125,273 Stellen
 besetzt, 10,660 Stellen oder 8 % weniger als im Soll 2027, mit den größten Lücken bei den Hilfen zur Erziehung (2,292), der
 Beistandschaft (1,588) und der Eingliederungshilfe (1,417) (S. 222–248) [R].
+
+*Abgrenzung:* Gezählt ist der ganze Teilhaushalt 07 (Zeile 10, S. 623) einschließlich des Produkts 36363, das keinem Amt
+zugeordnet ist und 2027 einen Personalaufwand von 60 TEUR hat (S. 673). Für das Amt 07 ohne dieses Produkt, wie bei T4, sind es
+11,1 Mio. EUR (Produktblätter S. 626–675) [R].
 
 *Faktencheck:* **keine Aussage**. Der Vorbericht erläutert den Personalaufwand nur für das gesamte Personalbudget (S. 37).
 
@@ -200,7 +206,7 @@ sich aus dem Plan nicht prüfen.
 | Lebenshaltungskosten wirken bei stationären Hilfen | S. 80 | teilweise |
 | Erhöhter Hilfebedarf ambulant und stationär | S. 80 | teilweise |
 | Jugendamt als Ausfallbürge im Schulbereich | S. 80 | bestätigt |
-| UMA: Ansätze trotz sinkender Fallzahlen unverändert | S. 81 | widersprüchlich |
+| UMA: Ansätze trotz sinkender Fallzahlen unverändert | S. 81 | teilweise |
 | UMA-Kosten werden vom Land erstattet | S. 81 | bestätigt |
 | Erstattung der Elternbeiträge erhöht | S. 76 | bestätigt |
 | Kita-Zuweisungen in beiden Bereichen geringer | S. 76 | bestätigt |
@@ -240,7 +246,7 @@ Preissprung steckt schon im Ansatz 2026; ob dieser Ansatz gereicht hat, zeigt er
 Die Finanzplanung 2028 bis 2030 ist uneinheitlich. Bei den Hilfen zur Erziehung steigen nur die Preise, bei Eingliederungshilfe,
 Inobhutnahmen und UMA bleiben die Beträge fast gleich. Das Defizit dieser Jahre hängt stark von diesen Annahmen ab.
 
-Der Widerspruch bei den UMA, die abweichenden Kita-Zahlen und die eigene Aussage, solide Ansätze seien nicht möglich, sprechen für
+Die unstimmigen UMA-Fallzahlen, die abweichenden Kita-Zahlen und die eigene Aussage, solide Ansätze seien nicht möglich, sprechen für
 Nachfragen zur Planungsmethode. Mögliche Fragen für die Sitzung:
 - Welche Fallzahl- und Entgeltannahmen liegen den Ansätzen für Hilfen zur Erziehung und Eingliederungshilfe zugrunde?
 - Warum sinkt der Aufwand je stationärer Hilfe 2027, obwohl die Tagessätze steigen?

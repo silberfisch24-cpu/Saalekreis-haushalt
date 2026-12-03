@@ -192,3 +192,9 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Kernprüfungen 2026 ohne Abweichung: Ergebnisplan-Identitäten (5.754), Kontensummen (5.496), Produkt→Budget (1.500), Budget→Gesamt (150), Finanzplan.
 - Parser leicht verallgemeinert (Anl. 2 Erhaltung „20xx bis 20xx“, „keine Planung“ in Anh. 2); 2027-Ausgaben unverändert, 2027-Tests 132/0.
 - **Offen 2026 (Parser-Lücken, Zahlen dort noch nicht verwenden):** Stellenplan-Abschnitt Sondervermögen nicht erkannt (6 Beamte in Kernverwaltung), Summenzeile Arbeitnehmer liest 0, Projektstellen 25,8 statt 21,8; Anl. 2 Erhaltung (komprimiertes Layout, 61 Summenabweichungen, Folgezeilen ohne Produkt); Anl. 4 Druck-Summen nicht gefunden; Anl. 3 Rekapitulationen; Anl. 2 Änderungen zum Entwurf nicht gelesen. Übrige Testfehler sind 2027-spezifische Seitenprüfungen.
+
+## 2026-12-03 – Nachtrag 1/2026 als Änderungsebene
+- `scripts/extract_nachtrag.py` liest „Änderungen zum Plan 2026 – 1. Nachtrag“ (HH2026_NT1 S. 20–24) → `data/hh2026/nachtrag_aenderungen.csv` (74 Einzelzeilen).
+- In `planaenderung` mit stand_alt „Beschluss“, stand_neu „Nachtrag1“, getrennt nach Erträge/Aufwendungen bzw. Ein-/Auszahlungen.
+- Sicht `v_nachtrag_konto`: Ansatz Beschluss + Änderung = Ansatz nach Nachtrag je Konto (Ergebnisplan). „Plan 2026“ im Nachtrag ist teils je Maßnahme, nicht je Konto; deshalb rechnet die Sicht mit dem Konto-Ansatz aus dem Beschluss. Ohne Konto-Ansatz: Werterhaltung (WE, ohne Produkt), 11141/501999 (pauschale Personalkürzung), 12261/545200.
+- Prüfungen: Σ Einzeländerungen = gedruckte „Veränderung durch Nachtrag“ in allen 5 Teilen; Plan neu = alt + Änderung in allen Zeilen. Anker: Jahresergebnis alt −35.456.100 € und Saldo Investitionstätigkeit alt −15.337.900 € stimmen mit HH2026_T1 S. 128/129.

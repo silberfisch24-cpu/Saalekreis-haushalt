@@ -22,12 +22,12 @@ Basis: `https://ratsinfo.saalekreis.de/bi/` · Vorlage: `vo0050.asp?__kvonr=<id>
 ### Weitere bekannte Vorlagen
 | Vorlage | Inhalt | Kreistag | Dokument-IDs | Status |
 |---|---|---|---|---|
-| BV 833/2025 | 1. Nachtragshaushalt 2025 | 10.09.2025 | Vorlage 68910; NTHHPlan Lesefassung 68929; Korrektur Vorbericht/Rücklagen 69995 | ✅ Lesefassung + Korrektur (aus Drive) · ⏳ Vorlage |
-| BV 973/2026 | 1. Nachtragshaushalt 2026 | 30.06.2026 | – | ✅ NTHHPlan Lesefassung (93 S., Upload) `raw/pdf/2026_NT1_HH-Plan_Lesefassung.pdf` · ⏳ Vorlage |
-| BV 871/2025 | Haushalt 2026 | Dez. 2025 | – | ✅ Vorlage, Teil II WP, Anl 2, Anl 3, Anh 1–2 · 🟡 Teil I als vollständige Textfassung (Upload), PDF und Anh 3 nur Drive |
-| BV 724/2024 | Haushalt 2025 | 11.12.2024 | – | ✅ Teil II WP Teil 3–4 · 🟡 Teil I (14,3 MB) und Teil II WP Teil 1–2 nur Drive |
-| BV 575/2023/1 | Haushalt 2024 | 06.12.2023 | – | ✅ Teil II WP Teil 2 · 🟡 Kurzfassung als vollständige Textfassung (Upload; PDF 11,4 MB nur Drive), Teil II WP Teil 1 und 3 nur Drive; vollständiger Teil I ⏳ |
-| (n. n.) | Jahresabschlüsse 2023, 2024, 2025 | – | – | ⏳ suchen (nicht in Drive; dortige „Feststellung Jahresabschluss 2024/2025“ betreffen die KES GmbH) |
+| BV 833/2025 | 1. Nachtragshaushalt 2025 | 10.09.2025 | `__kvonr=4996` · Vorlage 68910; NTHHPlan Lesefassung 68929; Korrektur Vorbericht/Rücklagen 69995 | ✅ vollständig (Vorlage seit 03.12.2026: `raw/pdf/2025_NT1_Vorlage.pdf`) |
+| BV 973/2026 | 1. Nachtragshaushalt 2026 | 30.06.2026 | `__kvonr=5149` · Vorlage 77404; NTHHPlan Lesefassung 77405 | ✅ vollständig (Lesefassung `raw/pdf/2026_NT1_HH-Plan_Lesefassung.pdf`, Vorlage `raw/pdf/2026_NT1_Vorlage.pdf`) |
+| BV 871/2025 | Haushalt 2026 | Dez. 2025 | `__kvonr=5041` · Teil I 72107; Anl 3 Anh 3 72123 | ✅ vollständig als PDF (Teil I 774 S. und Anl 3 Anh 3 seit 03.12.2026); Textfassung Teil I nur noch Hilfsfassung |
+| BV 724/2024/1 | Haushalt 2025 (Neufassung; Erstfassung BV 724/2024 `__kvonr=3885`) | 11.12.2024 | `__kvonr=3905` · Vorlage 61613; Teil I 61614; WP 61604–61607; Anl 2 61603; Anl 3 61609; Anh 1 61608; Anh 2 61610 | ✅ vollständig als PDF (Teil I 778 S.); WP Teil 3–4 im Repo bytegleich mit 61606/61607 |
+| BV 575/2023/1 | Haushalt 2024 (Neufassung; Erstfassung BV 575/2023 `__kvonr=3716`) | 06.12.2023 | `__kvonr=3728` · Vorlage 55789; Kurzfassung 55825; WP 55792–55794; Anl 2 55797; Anl 3 55823; Anh 1 55795; Anh 2 55796 | ✅ vollständig als PDF. **Ein vollständiger Teil I ist in Ratsinfo nicht veröffentlicht, nur die Kurzfassung (318 S.).** |
+| BV 767/2025 · BV 916/2026 | Jahresabschluss 2023 (`__kvonr=4920`) · Jahresabschluss 2024 (`__kvonr=5088`) | – | JA 2023: Vorlage 64534, JAB 64535, Prüfbericht 64536 · JA 2024: Vorlage 73467, JAB 73504, Prüfbericht RPA 73470, Stellungnahme 73647 | ✅ als PDF (`raw/pdf/2023_JA_*`, `raw/pdf/2024_JA_*`). JA 2025 noch nicht in Ratsinfo (Stand 03.12.2026); JA 2022: `__kvonr=4919` (nicht geladen) |
 | BV 014/2026 | Wirtschaftsplan 2027 EfA (Jobcenter) | 09.12.2026 | – | ⏳ optional |
 | BV 048/2026 | Beteiligungsbericht 2025 | 09.12.2026 | – | ⏳ optional |
 
@@ -69,6 +69,12 @@ Christian lädt Dokumente daher selbst hoch. Textfassungen stehen in `raw/text/`
 | `raw/text/2020_NT1_Haushaltsplan_Textfassung.txt` | 1. NT 2020 | 119 (vollständig; S. 2–4 ohne Seitenzahl) | Text | Textfassung zu `raw/pdf/2020_NT1_Haushaltsplan.pdf`; außerhalb Kernzeitraum, nur Kontext |
 
 Nicht übernommen: Upload „Nachtrags HH 2026.pdf“ (2 S.) ist **kein Nachtragshaushaltsplan**, sondern ein Redebeitrag im Kreistag zum 1. NT 2026 (politische Stellungnahme, keine Primärquelle). Der NT 2026 (BV 973/2026) bleibt offen.
+
+### Aus Ratsinfo übernommen am 03.12.2026 (T1, über Christians Chrome)
+Ratsinfo ist von Christians PC erreichbar. T1 hat die Dokumente über Claude in Chrome einzeln abgerufen (je Vorlage gezielt,
+kein ID-Scan), als ZIP in Christians Download-Ordner gespeichert und per Ordnerzugriff übernommen. 29 Dateien, ZIP-Prüfsummen ok;
+SHA-256, Seiten, Bytes und getfile-id in `raw/pdf/MANIFEST.csv`. Davon neu im Repo: 27 (WP 2025 Teil 3–4 waren bytegleich vorhanden).
+Ohne Textebene (Bild, OCR nötig): große Teile von 2024 WP Teil 1 (48/105 S.) und Teil 3 (44/95 S.), 2025 WP Teil 2 (31/35 S.).
 
 ## Google Drive (Bestand Christian)
 | Datei | Drive-ID | Status |

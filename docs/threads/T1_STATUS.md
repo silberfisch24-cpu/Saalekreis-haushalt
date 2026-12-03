@@ -52,6 +52,14 @@
   `data/dokumente_2027.csv`, `scripts/extract_2027.py` und `docs/pruefung/PRUEFBERICHT_HH2027.md` im selben PR angepasst (abgestimmt mit T2); die DB baut T2 nach dem Merge neu.
   Nach dem Kreistag kommt der Beschluss als eigene Dateien `2027_Beschluss_…` hinzu.
 
+- 03.12.2026 abends: Ratsinfo über Christians Chrome (Claude in Chrome) erreichbar. Vorlagen über die Recherche gezielt gesucht
+  (Haushaltssatzung, Jahresabschluss), je Vorlage die Dokumentliste gelesen, 29 PDFs als ein ZIP in Christians Download-Ordner
+  geladen (Einzel-Downloads blockte Chrome nach dem ersten), per Ordnerzugriff übernommen, ZIP-CRC ok. 27 neu in `raw/pdf/`,
+  2 (WP 2025 Teil 3–4) bytegleich mit vorhandenen Dateien → bestätigt: Repo-Fassung = BV 724/2024/1.
+  Alle 27 gültige PDFs (Kopf/Ende, Seitenzahl pdfinfo = pdfplumber). Ohne Textebene: 2024 WP Teil 1 (48/105 S.), Teil 3 (44/95),
+  2025 WP Teil 2 (31/35); übrige nur Leer-/Einzelseiten. HH 2025 Teil I (Neufassung) hat 778 S., der Entwurf (Text) 776 S.
+  Keine Datenaufnahme (wartet auf Christians Freigabe, E-007).
+
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,
   2026_Beschluss_HH-Plan_Teil-II-WP, 2026_Beschluss_Anl2/Anl3/Anl3-Anh1/Anl3-Anh2, 2025_Beschluss_HH-Plan_Teil-II-WP_Teil-3/-4,
@@ -60,15 +68,12 @@
 ## Nicht beschafft (offen)
 | Priorität | Dokument | Grund |
 |---|---|---|
-| – | ~~BV 062/2026 HH 2027~~ | ✅ seit 03.12.2026 vollständig als PDF (Anh 3 nur Scan) |
-| 2 | Entwurf HH 2027 | nicht in Drive; Ratsinfo nötig |
-| 3 | 1. NT 2026 – BV 973/2026 Vorlage (Beschlussvorlage selbst) | Lesefassung liegt als PDF vor; Vorlage nicht in Drive |
-| 4 | HH 2026 Teil I (BV 871/2025) als PDF | vollständige Textfassung liegt vor; PDF für Zahlenprüfung offen |
-| 5 | BV 833/2025 Vorlage (68910) | nicht in Drive |
-| 6 | HH 2025 Teil I beschlossene Fassung (14,3 MB; Entwurf liegt als Text vor), HH 2024 vollständiger Plan (nur Kurzfassung 11,4 MB in Drive) | > Limit bzw. nicht vorhanden |
-| 6a | Teil II WP 2025 Teil 1–2, Teil II WP 2024 Teil 1 und 3, HH 2026 Anl 3 Anh 3, HH 2024 Kurzfassung als PDF | nur Drive bzw. nur Textfassung |
-| 7 | Jahresabschlüsse 2023–2025 Landkreis | nicht in Drive |
-| 8 | Beteiligungsbericht 2025, Wirtschaftsplan 2027 EfA | optional, nicht gesucht |
+| 1 | Jahresabschluss 2025 Landkreis | noch nicht in Ratsinfo (Stand 03.12.2026) |
+| 2 | Entwurf HH 2027 als eigene Vorlage | in Ratsinfo nicht gefunden; Änderungen liegen als Anl 2 zur BV 062/2026 vor (E-013) |
+| – | HH 2024 vollständiger Teil I | in Ratsinfo nicht veröffentlicht, nur Kurzfassung → keine Lücke mehr |
+| 3 | Beteiligungsbericht 2025, Wirtschaftsplan 2027 EfA, JA 2022 | optional, nicht geladen |
+
+Stufe-1-Quellen 2024–2027 und Jahresabschlüsse 2023/2024 liegen damit vollständig als PDF vor.
 
 ## Befunde (→ T0)
 - **P-06 klärbar:** 1. Nachtragshaushalt 2026 hat die Vorlage-Nr. **BV 973/2026** (Dateiname in Drive).

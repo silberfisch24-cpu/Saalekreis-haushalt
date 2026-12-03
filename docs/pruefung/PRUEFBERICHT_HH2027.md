@@ -7,7 +7,7 @@
 
 ## Urteil
 
-**Stand 17c84ca – freigabefähig: nein, noch nicht.** (Nachprüfung auf `c7074b0`: Abschnitt 7.) Die erfassten **Beträge sind in allen geprüften Bereichen korrekt**
+**Endurteil auf Commit `d433c2c`: freigabefähig JA** (Abschnitt 8). Ursprünglicher Stand 17c84ca: nein, noch nicht. Die erfassten **Beträge sind in allen geprüften Bereichen korrekt**
 (Wert, Vorzeichen, Jahr/Spalte, Einheit). Nicht freigabefähig ist die DB wegen **Zuordnungs- und
 Typisierungsfehlern**, die Auswertungen verfälschen würden:
 
@@ -154,6 +154,26 @@ identisch. Die Stichprobenergebnisse aus Abschnitt 2 gelten damit fort.
    (Entwurf = Vorlage − Summe der Änderungen); alternativ Entwurf nur in `planaenderung`.
 2. F5: Zeile 116 umtypisieren.
 3. Empfohlen (nicht freigabehindernd): Nebenbefunde N1–N5 und Kontexttext „Kirchplan Querfurt“.
+
+## 8. Gegenprüfung auf Commit `d433c2c` (03.12.2026) – Endurteil
+
+**Urteil: freigabefähig JA.**
+
+**Unverändert gegenüber `c7074b0`:** alle `wert`-Zeilen außer planstand „Entwurf“ (Seite, Plan, Jahr, Art,
+Betrag identisch), alle Tabellen außer `anlage_zeile` (nur Z. 116 und 229), `stelle` (nur Textfelder),
+`wert` (Entwurf) und `pruefung`. Der Vollvergleich der Pläne (Abschnitt 7) gilt damit fort.
+
+| Punkt | Ergebnis |
+|---|---|
+| **F4** Entwurf | **behoben.** 53 Entwurfszeilen, ebene konto, Ergebnisplan 2027, ohne Maßnahme, ohne Doppelschlüssel. Für alle 53 gilt Entwurf = Vorlage (genau eine Kontozeile) − Σ Änderungen Anl. 2; Herleitung im Feld `hinweis`. Ohne Entwurf bleiben 5 Änderungskonten: 41411.414003 und 41441.531809 (Quellbefund, in `pruefung` als offen dokumentiert; 41411.531809 S. 692 = 25.000 € bestätigt) sowie „verschiedene“/„Schulen“ (kein einzelnes Sachkonto, Ableitung nicht möglich – sachgerecht). Investitions-, Finanzierungs- und VE-Änderungen nur in `planaenderung`. |
+| **F5** Z. 116 S. 97 | **behoben**, jetzt `Nachrichtlich`; „07-11171-521102 gesamt“ = Summe der Detailzeilen. Z. 229 (S. 102 „Zuschuss“) jetzt `Summe`, sachgerecht. |
+| **N1** Nachwuchs S. 278 | **behoben**, Dopplungen in `funktion`/`besoldung_eg` entfernt (122/124 Zeilen); `anzahl` unverändert. |
+| **N2** Gruppe bei Summen | **behoben**, 252 Beamten-/Beschäftigten-Summenzeilen ohne Gruppe. Stichprobe Org. 11112: „Insgesamt“ 2,0 = 1,0 (LG 2/2. EA) + 1,0 (LG 2/1. EA), also gruppenübergreifend – richtig. |
+| **F2** drei von T2 bestrittene Zeilen | **T2 hat recht, DB richtig.** S. 111 (115/1.562/1.602 TEUR) gehört zu 02.0038, S. 112 oben „(Richtung Erdeborn)“ zu 02.0080 (Fortsetzung von S. 111), Radweg K 2267 zu 05.0007 (Kopfzeile „54211.05.0007“ im Seitenbild). Diese Zeilen hatte ich in Abschnitt 7 bereits als Werkzeugartefakte (Seitenwechsel) eingestuft; sie waren nie Teil von F2. |
+
+**Verbleibend, nicht freigabehindernd (Folge-PR):** N3 (Kennzahl-Spaltenindex), N5 (geteilte
+Kennzahl-Bezeichnungen), verstümmelter Kontexttext „VG Kirchplan Querfurt - 1 H3H-Vermerk“ (S. 98),
+Abdeckungslücken aus Abschnitt 5 (Anl. 3 Anh. 1 nur Text, Scanseiten Anl. 3 Anh. 3 nur OCR).
 
 ## Werkzeuge (Reproduktion)
 

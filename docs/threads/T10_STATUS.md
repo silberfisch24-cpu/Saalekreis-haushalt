@@ -1,6 +1,6 @@
 # T10 – Status
 
-**Stand:** 03.12.2026 (Thread „T10 – Verbindlichkeiten, Rücklagen & Sondervermögen“, Auftrag vom Koordinator nach
+**Stand:** 03.12.2026, Nachtschicht (Thread „T10 – Verbindlichkeiten, Rücklagen & Sondervermögen“, Auftrag vom Koordinator nach
 Christians Nachricht vom 03.12.2026, 15:41 Uhr UTC)
 
 ## Auftrag
@@ -21,6 +21,28 @@ Vorjahresvergleich nur als Modell (E-007). Rechtsfragen mit R. Zahlen vor Merge 
   Textbelege wörtlich gegen Seitentext), `out/t10_atlas.json`
 - T10 in `00_THREAD_PROTOKOLL.md` eingetragen
 
+## Nachtschicht 03.12.2026 (Auftrag Ü, Checkliste B13/B14; Freigabe 2024/2025 durch Christian, E-007)
+- B14 erledigt: `out/vorjahresvergleich_modell.csv` gefüllt (13 Maßnahmen × Plan 2024 KF, 2025, 2026, 1. NT 2026),
+  57 Belegzeilen wörtlich gegen Seitentext geprüft; 2025 direkt aus `raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf`
+  (nicht aus `haushalt_2025.sqlite`, Anlagen dort ungeprüft), 2024 aus der Kurzfassung (PDF), 2026 aus `haushalt_2026.sqlite`.
+  V2 Abschnitt 3.1, 3.2, 3.3, 3.4, 4, 5 und 6 aktualisiert. Ergebnis: 12 von 13 Maßnahmen standen in früheren Plänen,
+  7 als Investition ohne Bundesmittel (23.783,0 TEUR im HH 2026), vier Straßen als Erhaltungsaufwand.
+- B13 erledigt: V1 um Bilanzwerte 2022–2024 (`JA2023`, `JA2024`) ergänzt: Investitionskredite, Kreditaufnahmen,
+  freie und gebundene ordentliche Rücklage, Sonderrücklage, liquide Mittel; Abgleich mit S. 22 und S. 36. Kopfvermerk
+  „Keine Vorjahrespläne“ entfernt. Prüfungen 282/282 OK.
+- BEF-T10-05 (Wallwitz 372 TEUR) aufgeklärt: = Haushaltsrest 312,0 + Rechnungsergebnis 2025 60,0 TEUR (`HH2026_NT1` S. 39);
+  ebenso Leuna 500,0 = HHR 500,0 und Wettin 950,0 = HHR 919,1 + RE 30,9.
+- Neue Befunde:
+  - BEF-T10-06 S. 36 „Ist + HER“: Verschuldung 2022–2024 liegt um 4.617,8 / 4.000,0 / 2.000,0 TEUR über der Bilanz;
+    entspricht genau den ermächtigten, erst später aufgenommenen Krediten (`JA2023` S. 25, `JA2024` S. 27, S. 20).
+  - BEF-T10-07 Domnitz (167,0) und Holleben (550,0 TEUR): Erhaltungsansatz 2026 bleibt im Nachtrag neben der neuen
+    Investition stehen (`HH2026_NT1` S. 35–36, 43–44) – Frage an die Verwaltung.
+  - BEF-T10-08 Vorbericht S. 31 Wallwitz „gesamt 2026–2029“; laut Plan 2024 Auszahlungen ab 2024 (`HH2024_KF` S. 102).
+  - BEF-T10-09 Nachtrag 2026 S. 21 „bisher nicht veranschlagt“: K 2272 Gatterstädt stand mit 553,0 TEUR im HH 2026 (S. 120).
+  - Hinweis JA 2023: Entnahme Sonderrücklage 2.489.289,58 (S. 24) gegen 2.489.296,58 EUR (S. 25).
+- Nicht lösbar: rechtlicher Maßnahmebeginn (Stichtag § 4 LuKIFG) und Abfluss der Ansätze 2023/2024 für Wettin und
+  Wallwitz stehen in keinem Plan; JA 2025 liegt noch nicht vor (Bilanz 2025 nur über HH 2027 S. 22).
+
 ## Befunde (→ Koordinator / 05_OFFENE_PUNKTE)
 - BEF-T10-01 HH2027_T1 S. 769: Fußnote *1 „stehen zum Haushaltsausgleich zur Verfügung“ auch an der Sonderrücklage für
   Investitionen (2.168,2 TEUR); S. 35 setzt denselben Betrag zur Investitionsfinanzierung 2027 ein.
@@ -38,8 +60,7 @@ Vorjahresvergleich nur als Modell (E-007). Rechtsfragen mit R. Zahlen vor Merge 
 ## Nächster Schritt
 - Prüfung der Zahlen durch P (über den Koordinator), danach Merge und Atlas-Einbindung mit T2
   (`out/t10_atlas.json`, Schlüssel `gesamt.hauptbefunde[]` wie T9)
-- Nach Freigabe der Vorjahres-PDFs (E-007): `out/vorjahresvergleich_modell.csv` füllen (Investitionsprogramme 2024–2026,
-  inkl. Nachtrag 2026) und V2 Abschnitt 3.1 abschließen
+- Prüfung der Nachtschicht-Ergänzungen (V1 1, 3.1, 4, 5; V2 3.1–3.4, 4, 6) durch P, danach Atlas über T2
 
 ## Anfragen an andere Threads
 - R (03.12.2026 beantwortet, eingearbeitet in V2 Abschnitt 5 und V1 Abschnitt 4; Fundstellen docs/06 Abschnitt 5.4, PR #58): Förderfähigkeit begonnener/früher veranschlagter Maßnahmen nach LuKIFG und Infra-SVG LSA

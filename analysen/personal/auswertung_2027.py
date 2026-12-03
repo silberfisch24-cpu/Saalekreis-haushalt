@@ -184,7 +184,7 @@ def eg_rang(x):
 ku_rows = []
 for z in gsp:
     for m in re.finditer(r"(\d+,\d+)\*\s*(KU|KW)\s*(\S+)?\s*(\d{2}\.\d{2}\.\d{4})?\s*(?:von\s+(EG\s*\S+|[AS]\d+\S*)\s+zu\s+"
-                         r"(EG\s*\S+|[AS]\d+\S*))?\s*(.*)", (z["hinweis"] or "").replace("\n", " ")):
+                         r"(EG\s*\S+|[AS]\d+\S*))?\s*(.*?)(?=\s*\d+,\d+\*|$)", (z["hinweis"] or "").replace("\n", " ")):
         anz = float(m.group(1).replace(",", "."))
         von, zu = m.group(5), m.group(6)
         richtung = ""
@@ -195,7 +195,7 @@ for z in gsp:
             else:
                 richtung = "Wechsel Tarifbereich (SuE ↔ TVöD)"
         ku_rows.append([z["bereich"], z["stellenart"], z["funktion"], z["eg"], m.group(2), anz, m.group(4) or "",
-                        von or "", zu or "", richtung, re.sub(r"\s+", " ", (m.group(7) or "")).strip(),
+                        von or "", zu or "", richtung, re.sub(r"\s+", " ", (m.group(7) or "")).strip().rstrip(",;"),
                         "neu im Plan 2027 (Stichtag 31.12.2026)" if m.group(4) == "31.12.2026" else
                         "Vermerk ohne Stichtag 2026 (älter, Herkunft ohne Vorjahrespläne nicht prüfbar)",
                         r3(z["soll26"]), r3(z["soll27"]), DOK, z["seite"]])

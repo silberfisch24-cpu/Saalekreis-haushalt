@@ -28,10 +28,10 @@ Bewertung. Abschnitt **B** enthält die Bewertung von T4; sie ist als solche gek
 
 - Der Vorbericht nennt „keine signifikanten Veränderungen“ und „keine zusätzlichen Dauerstellen“; Bedarfe würden durch Umwidmung
   frei werdender Stellen gedeckt. „Mittels KU-Vermerk werden 4 Beamtenstellen … in Tarifstellen umgewandelt“ (S. 38).
-- Die Summe bleibt gleich, **darunter bewegt sich viel**: Im Gesamtstellenplan ändern sich 110 Zeilen, brutto **69,769 Stellen
+- Die Summe bleibt gleich. Im Gesamtstellenplan ändern sich 110 Zeilen, brutto **69,769 Stellen
   Zugang und 69,769 Stellen Abgang** (S. 126–136, `stellen_gesamt_aenderungen.csv`). In den Teilstellenplänen je Produkt ändern
   sich 241 Zeilen (S. 138–277, `stellen_aenderungen_2027.csv`).
-- **KU-Vermerke mit Stichtag 31.12.2026** (neu im Plan 2027, Sp. 6, S. 126–135): **32 Stellen Hebung**, 6 Stellen Absenkung,
+- **KU-Vermerke mit Stichtag 31.12.2026** (neu im Plan 2027, Sp. 6, S. 126–135): **35 Stellen Hebung**, 6 Stellen Absenkung,
   1 Stelle Wechsel S14 → EG 9b. Größte Einzelposten: 7 Schulhausmeister EG 5 → EG 7 (S. 134), 3 Schichtführer Leitstelle EG 9a
   → 9b (S. 130), 2 SB Beurkundungen/Unterhalt EG 8 → 9a (S. 132), SB Bauaufsicht EG 6 → 11 (S. 128), AL Kultur und Sport
   EG 11 → 14 (S. 127), je 1 Beamtenstelle A14 → A15 und A10 → A11 (S. 126). Liste: `ku_kw_vermerke_2027.csv`.
@@ -110,8 +110,8 @@ Gesamtergebnisplan Zeile 10 „Personalaufwendungen“ (S. 120), EUR:
 - Querbudget 99-1 „Personalbudget“ (andere Abgrenzung, S. 15, S. 37): Aufwendungen Ergebnis 2025 73.869.425,63, Plan 2026
   78.752.500, Plan 2027 81.280.000; Zuschuss +3.359,4 TEUR. Begründung lt. Vorbericht: Stufenaufstiege, Höhergruppierungen,
   Tarif +3 % ab 01.04.2027, Besoldung +2 % ab 01.03.2027; zugleich unterstellt der Landkreis „eine ähnlich hohe
-  Mitarbeiterfluktuation“ und rechnet die Budgetschwankungen den Tarifsteigerungen „vollständig entgegen“. Erträge sinken durch
-  Wegfall Pakt ÖGD (2.627,1 → 1.795,2 TEUR) (S. 37).
+  Mitarbeiterfluktuation“ und rechnet die Budgetschwankungen den Tarifsteigerungen „vollständig entgegen“. Erträge des Personalbudgets
+  sinken von 2.627,1 auf 1.795,2 TEUR; als ein Grund wird der Wegfall der Förderungen aus dem Pakt ÖGD genannt (S. 37).
 - Sachkonten (Σ aller Produkte, `personalaufwand_sachkonten.csv`): 501200 Dienstaufwendungen Tarifbeschäftigte
   54,06 → 55,73 Mio. (+3,1 %); 503200 Sozialversicherung +3,3 %; 501100 Dienstaufwendungen Beamte 5,22 → 4,92 Mio. (−5,8 %);
   502100 Versorgungskassen Beamte 5,13 → 5,44 Mio. (+6,2 %); 501201 Leistungsentgelt § 18 TVöD +11,5 %.
@@ -182,7 +182,7 @@ Auffällige Fälle (Fakten mit Seite, Einstufung = Regel):
 4. **Stellenmehrung trotz Vakanz (P6):** 02-4 IT +12,9 Stellen bei Ist 24,551 von 27,000; 03-1 Brand-/Katastrophenschutz +1,0 bei
    Ist 39,757 von 43,300 (Produkte 12621, 12711); 36331 Hilfen zur Erziehung +0,09 bei Ist 31,861 von 34,063.
 5. **Sinkender Personalaufwand ohne Stellenabbau (P2):** 08-2 Gesundheitsamt −503,7 TEUR (−11,3 %) bei unveränderten 50,293 Stellen,
-   v. a. 41431 Gesundheitshilfe −412,2 TEUR und 41411 Gesundheitsförderung −221,5 TEUR (Personalaufwand gesamt, S. 691, 697); Vorbericht nennt den Wegfall des Pakts ÖGD (S. 37).
+   v. a. 41431 Gesundheitshilfe −412,2 TEUR und 41411 Gesundheitsförderung −221,5 TEUR (Personalaufwand gesamt, S. 691, 697). Der Vorbericht nennt den Wegfall der Förderungen aus dem Pakt ÖGD nur bei den Erträgen des Personalbudgets (S. 37); einen Zusammenhang mit dem Personalaufwand führt er nicht aus.
    02-3 Finanzwesen −218,3 TEUR (−11,1 %) bei unveränderten 27 Stellen (S. 309).
 6. **Ansatz 2026 über Ergebnis 2025 (P7):** gesamt +5,52 Mio. (+7,5 %), in 14 von 22 Ämtern relevant. Ob der Ansatz 2025
    ähnlich über seinem Ergebnis lag (systematische Überplanung), zeigt erst der Plan 2025 (Abschnitt 2).
@@ -202,9 +202,9 @@ Einstufung: Muster „Umschichtung bei stabiler Summe“ (E-011, Muster 2), ohne
 Die folgenden Punkte sind Einschätzungen von T4 auf Grundlage der Fakten oben. Sie eignen sich als **Fragen an die Verwaltung**
 für den 09.12.2026; ein Urteil im Sinne „Fehlentscheidung“ ist ohne die Vorjahrespläne nicht belegbar.
 
-1. **„Keine Veränderung“ ist zu kurz.** Die Gesamtzahl bleibt gleich, aber 32 Stellen werden zum 31.12.2026 höher bewertet und
+1. **„Keine Veränderung“ ist zu kurz.** Die Gesamtzahl bleibt gleich, aber 35 Stellen werden zum 31.12.2026 höher bewertet und
    rund 70 Stellen wechseln Funktion, Gruppe oder Produkt. Hebungen erhöhen den Personalaufwand dauerhaft, ohne dass eine Stelle
-   dazukommt. Frage: Welcher Mehraufwand entsteht 2027 aus den 32 Hebungen?
+   dazukommt. Frage: Welcher Mehraufwand entsteht 2027 aus den 35 Hebungen?
 2. **Die Planung der Personalkosten ist schwer prüfbar.** Die Reserve halbiert sich 2027 und fällt ab 2028 weg, während die
    Finanzplanung 2028–2030 nur +1,7 % bis +2,1 % je Jahr vorsieht – weniger als die für 2027 genannte Tarifannahme von 3 %. Wenn
    die Fluktuationsannahme nicht trägt, fehlt der Ausgleich. Frage: Welche Tarif- und Fluktuationsannahme liegt 2028–2030 zugrunde?

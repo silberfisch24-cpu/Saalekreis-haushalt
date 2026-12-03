@@ -163,3 +163,10 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Anl. 3 (S. 106–112): kein Fall, alle Einzelzeilen haben Produkt. Anl. 2 Tiefbau (S. 103–105): 38 Zeilen ohne
   Produkt, dort ist im Druck keine Produktnummer gedruckt (nur Projekt 02.xxxx) – bewusst nicht ergänzt.
 - 2 neue Prüfungen (131, 0 fehlgeschlagen).
+
+## Atlas: Lesbarkeit und T5-Ergänzungen (03.12.2026, DV 2026-12-03-1235)
+- Aufklappbereiche über die volle Tabellenbreite: Freiwillige Leistungen (Kennzahlenleiste, Auffälligkeiten in Sätzen,
+  Kontentabelle mit vollen Kontonamen und Seitenbeleg), Pflicht/freiwillig (Begründung), Anlagen-Bemerkungen,
+  Stellenplan-Hinweise, Stellenänderungen, befristete Stellen. Personal als Kennzahlenleiste. Keine Pfeilketten mehr.
+- Export `freiwillig_zusatz` (PR #43 T5): Faktencheck und Analysesätze je Objekt, Kultur-Fundstellen, Verteilung auf
+  Gemeinden mit Einzelnachweis. faktencheck.csv Zeile 26311 hat „;“ statt „|“ vor der Bewertung – Export rückt das zurecht.

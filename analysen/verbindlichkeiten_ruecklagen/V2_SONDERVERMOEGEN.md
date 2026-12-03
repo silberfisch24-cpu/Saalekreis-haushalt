@@ -6,7 +6,7 @@
 
 ## Kernaussage
 
-Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im Investitionsprogramm 2026–2030 sind davon 32,9 Mio. EUR für 12 Maßnahmen eingeplant, 23,8 Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Plan belegt einen Teil von Christians These: Mindestens 3 Maßnahmen haben vor 2026 begonnen, bei 2 davon decken die Bundesmittel auch vorher veranschlagte Kosten von zusammen 1.450,0 TEUR [R], und bei 5 Maßnahmen trägt das Sondervermögen die gesamten Kosten. Mit dem Nachtrag 2026, der die ersten Straßenbaumaßnahmen aus dem Sondervermögen brachte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR (S. 21–22, S. 110–112); einen ausdrücklichen Zusammenhang nennt der Vorbericht nicht. Dass dadurch Sozialausgaben finanziert werden, steht so in keinem Dokument; der Weg dahin läuft über die gemeinsame Kasse und ist nur mittelbar zu zeigen. Ob die Maßnahmen schon in früheren Plänen standen, lässt sich erst mit den Vorjahres-PDFs prüfen.
+Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im Investitionsprogramm 2026–2030 sind davon 32,9 Mio. EUR für 12 Maßnahmen eingeplant, 23,8 Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Plan belegt einen Teil von Christians These: Mindestens 3 Maßnahmen führen laut Plan schon vor 2026 Kosten, bei 2 davon decken die Bundesmittel auch vorher veranschlagte Kosten von zusammen 1.450,0 TEUR [R], und bei 5 Maßnahmen trägt das Sondervermögen die gesamten Kosten. Mit dem Nachtrag 2026, der die ersten Straßenbaumaßnahmen aus dem Sondervermögen brachte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR (S. 21–22, S. 110–112); einen ausdrücklichen Zusammenhang nennt der Vorbericht nicht. Dass dadurch Sozialausgaben finanziert werden, steht so in keinem Dokument; der Weg dahin läuft über die gemeinsame Kasse und ist nur mittelbar zu zeigen. Ob die Maßnahmen schon in früheren Plänen standen, lässt sich erst mit den Vorjahres-PDFs prüfen.
 
 ## 1 Was der Plan zum Sondervermögen sagt
 
@@ -29,7 +29,7 @@ Die Summe aus Anlage 3 (32.885,7 TEUR) passt zu den „32,8 Mio. EUR“ auf S. 9
 
 ## 2 Die Maßnahmen
 
-| Maßnahme | Beginn laut Plan | Gesamtkosten | Auszahlungen 2026–30 | Sondervermögen 2026–30 | SV minus Auszahlungen | Beleg |
+| Maßnahme | Laufzeit ab (laut Plan) | Gesamtkosten | Auszahlungen 2026–30 | Sondervermögen 2026–30 | SV minus Auszahlungen | Beleg |
 |---|---|---:|---:|---:|---:|---|
 | FTZ Blösien, Neubau Kfz-Halle | 2026 | 6.000,0 | 6.000,0 | 6.000,0 | 0,0 | S. 106, 31 |
 | FTZ Blösien, Neubau Funktionsgebäude | 2027 | 7.450,0 | 7.450,0 | 7.450,0 | 0,0 | S. 106, 31 |
@@ -45,7 +45,7 @@ Die Summe aus Anlage 3 (32.885,7 TEUR) passt zu den „32,8 Mio. EUR“ auf S. 9
 | K 2272 Knoten Gatterstädt | 2026 | – | 1.000,0 | 553,0 | −447,0 | S. 112 |
 | K 2177 Brücke über die Luppe | 2023 | 1.426,8 | 1.280,0 | 1.280,0 | 0,0 | S. 112, 34 |
 
-TEUR. Beginn und Gesamtkosten aus dem Vorbericht (S. 31–34) bzw. der Maßnahmenbeschreibung in Anlage 3; Auszahlungen und Sondervermögen aus Anlage 3. Volle Liste: `out/sv_massnahmen.csv`.
+TEUR. Laufzeitbeginn (nicht rechtlicher Maßnahmebeginn, siehe Abschnitt 5) und Gesamtkosten aus dem Vorbericht (S. 31–34) bzw. der Maßnahmenbeschreibung in Anlage 3; Auszahlungen und Sondervermögen aus Anlage 3. Volle Liste: `out/sv_massnahmen.csv`.
 
 ## 3 Prüfung der These
 
@@ -53,7 +53,7 @@ TEUR. Beginn und Gesamtkosten aus dem Vorbericht (S. 31–34) bzw. der Maßnahme
 
 Die These hat drei Teile. Der Plan 2027 allein erlaubt folgende Aussagen:
 
-### 3.1 Bereits begonnene oder geplante Vorhaben im Sondervermögen – **im Plan belegt, teilweise**
+### 3.1 Vor 2026 laufende oder geplante Vorhaben im Sondervermögen – **im Plan belegt, teilweise**
 
 Fakten:
 - **SekS Leuna:** Laufzeit „gesamt 2025–2029“, Gesamtkosten 8.000,0 TEUR, beantragt aus dem Sondervermögen 8.000,0 TEUR (S. 31). In Anlage 3 fließen 2026 schon 150,0 TEUR Bundesmittel ohne Auszahlung, 2027 1.175,0 TEUR bei 825,0 TEUR Auszahlung (S. 107). Über 2026–2029 stehen 8.000,0 TEUR Bundesmittel 7.500,0 TEUR Auszahlungen gegenüber; da die Laufzeit 2025 beginnt, betreffen die 500,0 TEUR Differenz Ausgaben, die schon 2025 veranschlagt waren [R].
@@ -88,13 +88,13 @@ Fakten:
 - Transferaufwendungen steigen von 198,1 Mio. EUR (2026) auf 216,5 Mio. EUR (2030) (S. 120).
 - Die Rücklagenübersicht erklärt auch die Sonderrücklage für Investitionen als „zum Haushaltsausgleich zur Verfügung“ stehend (S. 769, V1 Abschnitt 4).
 
-[KI] Rechtlich dürfen Investitionskredite und Investitionszuweisungen nicht für laufende Ausgaben eingesetzt werden (Prüfung bei R). Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene Mittel oder Kredite ersetzt, lässt den Finanzmittelbestand später ins Minus laufen und verschiebt den Zeitpunkt der Kassenkredite, aus denen dann auch die laufenden Fehlbeträge bezahlt werden. In diesem Sinn ist die These plausibel. Dass gezielt eigene Investitionen zugunsten von Sozialausgaben gestrichen werden, lässt sich aus dem Plan 2027 nicht belegen. Der Rückgang der Investitionen ab 2029 ist dokumentiert, die Ursache nennt der Plan mit der Finanzlage allgemein.
+[KI] Rechtlich dürfen Investitionskredite und Investitionszuweisungen nicht für laufende Ausgaben eingesetzt werden (§ 108 Abs. 1 KVG LSA, `docs/06` Abschnitt 5.4, hier Abschnitt 5); auch die Sonderrücklage steht nach `docs/06` Abschnitt 5.3 nicht für den Haushaltsausgleich zur Verfügung. Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene Mittel oder Kredite ersetzt, lässt den Finanzmittelbestand später ins Minus laufen und verschiebt den Zeitpunkt der Kassenkredite, aus denen dann auch die laufenden Fehlbeträge bezahlt werden. In diesem Sinn ist die These plausibel. Dass gezielt eigene Investitionen zugunsten von Sozialausgaben gestrichen werden, lässt sich aus dem Plan 2027 nicht belegen. Der Rückgang der Investitionen ab 2029 ist dokumentiert, die Ursache nennt der Plan mit der Finanzlage allgemein.
 
 ### 3.4 Ergebnis
 
 | Teil der These | Stand | Belege |
 |---|---|---|
-| Früher begonnene Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, Luppe); Straßenbau 2026 war neu; Wallwitz: 372,0 TEUR ungeklärt | S. 21, 31, 34, 107 |
+| Früher geplante Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, Luppe); Straßenbau 2026 war neu; Wallwitz: 372,0 TEUR ungeklärt | S. 21, 31, 34, 107 |
 | Eigenmittel werden frei, Haushalt wird entlastet | belegt für Kredite und Kasse; nicht für den Ergebnishaushalt | S. 22, 107, `HH2027_ANL3` S. 14 |
 | Mehr Sozialausgaben zu Lasten eigener Investitionen über Bundesschulden | nicht direkt belegt; über die gemeinsame Kasse mittelbar plausibel | S. 120–122, 769, `HH2027_ANL3` S. 20 |
 | Vorjahresplanung der Maßnahmen | offen bis zur Freigabe der Vorjahres-PDFs (E-007) | – |
@@ -111,7 +111,21 @@ Fakten:
 
 ## 5 Rechtliche Einordnung
 
-Bei Thread R angefragt (03.12.2026): Förderfähigkeit bereits begonnener Maßnahmen und Stichtag nach Bundes- und Landesrecht (LuKIFG, Infra-SVG LSA), Zusätzlichkeit, Förderquote bis 100 %, Verwendung der Sonderrücklage für den Haushaltsausgleich, Bindung von Investitionskrediten (§ 108 KVG LSA). Die Antwort wird hier eingearbeitet; bis dahin keine rechtliche Bewertung.
+Einordnung durch Thread R (03.12.2026), Fundstellen und Wortlaut in `docs/06_RECHTSGRUNDLAGEN.md` Abschnitt 5.3 (Rücklagen) und 5.4 (Sondervermögen), Wortlaut in `docs/recht/WORTLAUT_AUSZUEGE.md`:
+
+- **Stichtag:** Förderfähig sind Maßnahmen, „sofern sie nicht vor dem 1. Januar 2025 begonnen wurden“ (§ 4 Abs. 1 LuKIFG). Früher begonnene Vorhaben nur als selbständiger Abschnitt. Für Maßnahmen mit Beginn vor dem 01.01.2026 verlangt § 9 Abs. 1 Satz 2 Infra-SVG eine nachgeholte Anzeige.
+- **Zusätzlichkeit:** Für Kommunen gibt es keine Zusätzlichkeitsklausel und kein Verbot, bereits geplante Vorhaben umzufinanzieren. Art. 143h Abs. 1 Satz 2 GG misst Zusätzlichkeit nur am Bundeshaushalt.
+- **Förderquote:** Das Pauschalbudget (Saalekreis laut Anlage zum Infra-SVG 56.752.675 EUR, im Plan 56,7 Mio. EUR) wird ohne Eigenanteil erstattet, also bis 100 % (§ 7 Abs. 4 Infra-SVG); beim Landesarm ist Vollfinanzierung zulässig (§ 6).
+- **Erstattung bereits bezahlter Ausgaben:** nach § 11 Abs. 1 Infra-SVG („bereits fällig“) wahrscheinlich, aber nicht sicher; die Verwaltungsvereinbarung ist nicht geprüft.
+- **Kredite:** nur für Investitionen, Investitionsförderung und Umschuldung (§ 108 Abs. 1 KVG LSA) und nachrangig, wenn eine andere Finanzierung möglich ist (§ 99 Abs. 5). Sondervermögen senkt den Kreditbedarf, finanziert aber nichts Konsumtives; der Ergebnishaushalt wird nur mittelbar entlastet (frei bleibende Eigenmittel, Zinsen).
+
+**Laufzeit laut Plan ist nicht Maßnahmebeginn.** Die Laufzeiten in diesem Bericht („gesamt 2023–2027“ usw., S. 31–34) geben an, ab wann der Plan Kosten führt. Maßgeblich nach § 4 Abs. 1 LuKIFG ist der rechtliche Maßnahmebeginn (in der Regel Vergabe oder Baubeginn); den nennt der Plan für kein Vorhaben. Eine Laufzeit ab 2023 ist deshalb ein Hinweis auf einen Beginn vor dem Stichtag 01.01.2025, kein Beleg.
+
+Folgen für diesen Bericht:
+
+- Die Umfinanzierung früher geplanter Vorhaben (Abschnitt 3.1) ist **rechtlich zulässig**. „Sanierung des Kreishaushalts“ bleibt eine Bewertung, kein Rechtsverstoß.
+- **Brücke über die Luppe:** Laufzeit laut Plan „gesamt 2023–2027“ (S. 34), also Kosten vor 2025. Liegt auch der rechtliche Maßnahmebeginn vor dem 01.01.2025, ist sie nur als selbständiger Abschnitt förderfähig; den Maßnahmebeginn nennt der Plan nicht (Frage an die Verwaltung).
+- **Leuna (Laufzeit laut Plan ab 2025) und Wettin (Kosten vor 2026):** zulässig, sofern der rechtliche Maßnahmebeginn am oder nach dem 01.01.2025 liegt; bei Beginn vor 2026 ist die Anzeige nachzuholen (§ 9 Abs. 1 Satz 2 Infra-SVG). Den Beginn nennt der Plan auch hier nicht.
 
 ## 6 Vorjahresvergleich (Modell, noch ohne Daten)
 

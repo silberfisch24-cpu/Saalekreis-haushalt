@@ -40,6 +40,11 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
   Verteilungsverordnung nach § 4 Abs. 2 liegt nicht vor. Belege B71–B75, Quelle Q9.
 - ÖPNVG § 9 und AufnG § 2 hat der Koordinator an T8 gegeben.
 
+## Nachtrag 03.12.2026 (Frage Christian: Leuna in der mittelfristigen Planung?)
+- Faktencheck FC-5: Kreisplan 2028–2030 nur teilweise im Einklang mit Leunas eigener Planung. Leunas Kreisumlage sinkt
+  2028 um 25,8 Mio. EUR, die Kreisumlage im Kreisplan nur um 7,65 Mio. EUR; übrige Gemeinden müssten rund 17,8 Mio. EUR
+  (+19 %) mehr zahlen (Basis 2027: Kreiswert Leuna 30,57 Mio.; Korrektur nach Prüfung P). Belege B76–B84. Empfehlung: Verwaltung nach angesetzter Leuna-Kreisumlage 2028–2030 fragen.
+
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T7-05 Anh. 2 Bad Lauchstädt Ist 2025 „1.530.4“ (Druckfehler, ohne Einfluss auf die Zählung)
 - BEF-T7-01 Saldo lfd. VT Leuna 2023: Anh. 2 176.308,1 TEUR vs. Leuna-Schreiben 176.322.141,95 EUR

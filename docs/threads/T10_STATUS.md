@@ -36,15 +36,14 @@ Vorjahresvergleich nur als Modell (E-007). Rechtsfragen mit R. Zahlen vor Merge 
 - Hinweis: S. 35 Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle S. 35 und S. 122 −85.128,6 TEUR.
 
 ## Nächster Schritt
-- Antwort von R einarbeiten (V2 Abschnitt 5, V1 Abschnitt 4)
 - Prüfung der Zahlen durch P (über den Koordinator), danach Merge und Atlas-Einbindung mit T2
   (`out/t10_atlas.json`, Schlüssel `gesamt.hauptbefunde[]` wie T9)
 - Nach Freigabe der Vorjahres-PDFs (E-007): `out/vorjahresvergleich_modell.csv` füllen (Investitionsprogramme 2024–2026,
   inkl. Nachtrag 2026) und V2 Abschnitt 3.1 abschließen
 
 ## Anfragen an andere Threads
-- R (03.12.2026 gestellt): Förderfähigkeit begonnener/früher veranschlagter Maßnahmen nach LuKIFG und Infra-SVG LSA
+- R (03.12.2026 beantwortet, eingearbeitet in V2 Abschnitt 5 und V1 Abschnitt 4; Fundstellen docs/06 Abschnitt 5.4, PR #58): Förderfähigkeit begonnener/früher veranschlagter Maßnahmen nach LuKIFG und Infra-SVG LSA
   (Stichtag, Zusätzlichkeit, Förderquote 100 %); Verwendung der Sonderrücklage für Investitionen zum Haushaltsausgleich;
   Bindung von Investitionskrediten (§ 108 KVG LSA).
 - P: Nachprüfung V1/V2 gegen PDF, insbesondere S. 92, 106–112, 121–122, 768–769, `HH2027_ANL3` S. 14 und 20.
-- Atlas: Einbindung selbst umgesetzt (export_suche.py `schulden`, Block auf der Übersicht, DV 2026-12-03-1700), Abstimmung P.
+- Atlas: Einbindung umgesetzt (PR #60) und veröffentlicht (export_suche.py `schulden`, Block auf der Übersicht, DV 2026-12-03-1700), Abstimmung P.

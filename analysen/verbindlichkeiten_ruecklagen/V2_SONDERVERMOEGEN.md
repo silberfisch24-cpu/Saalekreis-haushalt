@@ -88,7 +88,7 @@ Fakten:
 - Transferaufwendungen steigen von 198,1 Mio. EUR (2026) auf 216,5 Mio. EUR (2030) (S. 120).
 - Die Rücklagenübersicht erklärt auch die Sonderrücklage für Investitionen als „zum Haushaltsausgleich zur Verfügung“ stehend (S. 769, V1 Abschnitt 4).
 
-[KI] Rechtlich dürfen Investitionskredite und Investitionszuweisungen nicht für laufende Ausgaben eingesetzt werden (Prüfung bei R). Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene Mittel oder Kredite ersetzt, lässt den Finanzmittelbestand später ins Minus laufen und verschiebt den Zeitpunkt der Kassenkredite, aus denen dann auch die laufenden Fehlbeträge bezahlt werden. In diesem Sinn ist die These plausibel. Dass gezielt eigene Investitionen zugunsten von Sozialausgaben gestrichen werden, lässt sich aus dem Plan 2027 nicht belegen. Der Rückgang der Investitionen ab 2029 ist dokumentiert, die Ursache nennt der Plan mit der Finanzlage allgemein.
+[KI] Rechtlich dürfen Investitionskredite und Investitionszuweisungen nicht für laufende Ausgaben eingesetzt werden (§ 108 Abs. 1 KVG LSA, Einordnung R in Abschnitt 5). Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene Mittel oder Kredite ersetzt, lässt den Finanzmittelbestand später ins Minus laufen und verschiebt den Zeitpunkt der Kassenkredite, aus denen dann auch die laufenden Fehlbeträge bezahlt werden. In diesem Sinn ist die These plausibel. Dass gezielt eigene Investitionen zugunsten von Sozialausgaben gestrichen werden, lässt sich aus dem Plan 2027 nicht belegen. Der Rückgang der Investitionen ab 2029 ist dokumentiert, die Ursache nennt der Plan mit der Finanzlage allgemein.
 
 ### 3.4 Ergebnis
 
@@ -111,7 +111,19 @@ Fakten:
 
 ## 5 Rechtliche Einordnung
 
-Bei Thread R angefragt (03.12.2026): Förderfähigkeit bereits begonnener Maßnahmen und Stichtag nach Bundes- und Landesrecht (LuKIFG, Infra-SVG LSA), Zusätzlichkeit, Förderquote bis 100 %, Verwendung der Sonderrücklage für den Haushaltsausgleich, Bindung von Investitionskrediten (§ 108 KVG LSA). Die Antwort wird hier eingearbeitet; bis dahin keine rechtliche Bewertung.
+Einordnung durch Thread R (03.12.2026), Fundstellen und Wortlaut in `docs/06_RECHTSGRUNDLAGEN.md` Abschnitt 5.4 und `docs/recht/WORTLAUT_AUSZUEGE.md`:
+
+- **Stichtag:** Förderfähig sind Maßnahmen, „sofern sie nicht vor dem 1. Januar 2025 begonnen wurden“ (§ 4 Abs. 1 LuKIFG). Früher begonnene Vorhaben nur als selbständiger Abschnitt. Für Maßnahmen mit Beginn vor dem 01.01.2026 verlangt § 9 Abs. 1 Satz 2 Infra-SVG eine nachgeholte Anzeige.
+- **Zusätzlichkeit:** Für Kommunen gibt es keine Zusätzlichkeitsklausel und kein Verbot, bereits geplante Vorhaben umzufinanzieren. Art. 143h Abs. 1 Satz 2 GG misst Zusätzlichkeit nur am Bundeshaushalt.
+- **Förderquote:** Das Pauschalbudget (Saalekreis laut Anlage zum Infra-SVG 56.752.675 EUR, im Plan 56,7 Mio. EUR) wird ohne Eigenanteil erstattet, also bis 100 % (§ 7 Abs. 4 Infra-SVG); beim Landesarm ist Vollfinanzierung zulässig (§ 6).
+- **Erstattung bereits bezahlter Ausgaben:** nach § 11 Abs. 1 Infra-SVG („bereits fällig“) wahrscheinlich, aber nicht sicher; die Verwaltungsvereinbarung ist nicht geprüft.
+- **Kredite:** nur für Investitionen, Investitionsförderung und Umschuldung (§ 108 Abs. 1 KVG LSA) und nachrangig, wenn eine andere Finanzierung möglich ist (§ 99 Abs. 5). Sondervermögen senkt den Kreditbedarf, finanziert aber nichts Konsumtives; der Ergebnishaushalt wird nur mittelbar entlastet (frei bleibende Eigenmittel, Zinsen).
+
+Folgen für diesen Bericht:
+
+- Die Umfinanzierung früher geplanter Vorhaben (Abschnitt 3.1) ist **rechtlich zulässig**. „Sanierung des Kreishaushalts“ bleibt eine Bewertung, kein Rechtsverstoß.
+- **Brücke über die Luppe:** Der Plan nennt „gesamt 2023–2027“ (S. 34), also Kosten vor 2025. Förderfähig ist sie dann nur als selbständiger Abschnitt; den Baubeginn nennt der Plan nicht (Frage an die Verwaltung).
+- **Leuna (Laufzeit ab 2025) und Wettin (Kosten vor 2026):** zulässig, sofern nach dem 01.01.2025 begonnen; Beginn vor 2026 erfordert die nachgeholte Anzeige (§ 9 Abs. 1 Satz 2 Infra-SVG).
 
 ## 6 Vorjahresvergleich (Modell, noch ohne Daten)
 

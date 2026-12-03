@@ -388,9 +388,11 @@ def bericht_v1(d, sha):
              "Anlagevermögen gebunden und nicht mehr verfügbar.\n")
     L.append("**Widerspruch in der Zweckbestimmung.** S. 769 versieht auch die Sonderrücklage von 2.168,2 TEUR mit der "
              "Fußnote „stehen zum Haushaltsausgleich zur Verfügung“. Der Vorbericht setzt denselben Betrag für die "
-             "Investitionsfinanzierung 2027 ein (S. 35). Der Betrag kann nur einmal verwendet werden. Ob eine "
-             "Sonderrücklage für Investitionen zum Ausgleich des Ergebnishaushalts herangezogen werden darf, ist bei "
-             "Thread R angefragt.\n")
+             "Investitionsfinanzierung 2027 ein (S. 35). Der Betrag kann nur einmal verwendet werden. Nach Einordnung von "
+             "Thread R bildet die Kommune Sonderrücklagen „vorrangig zu § 23“ (§ 22 Satz 3 KomHVO), und § 23 nennt für den "
+             "Ausgleich nur die Ergebnisrücklagen; die Fußnote ist damit nach dieser Lesart nicht gedeckt "
+             "(`docs/06_RECHTSGRUNDLAGEN.md` Abschnitt 5.4). Für 2027 ändert das nichts, weil auch alle Rücklagen "
+             "zusammen das Defizit nicht decken [R].\n")
     L.append("**Auffälligkeit 2026.** Die Finanzierungstabelle weist für 2026 „erwirtschaftete Abschreibung über die "
              "Tilgung hinaus“ von 3.303,9 TEUR aus (`HH2027_ANL3` S. 14), obwohl der Ergebnisplan 2026 einen "
              "Fehlbetrag von 38.112,3 TEUR hat (S. 120). [KI] Bei einem Fehlbetrag wird keine Abschreibung "
@@ -594,7 +596,7 @@ def bericht_v2(d, sha, sv, v1):
     L.append("- Die Rücklagenübersicht erklärt auch die Sonderrücklage für Investitionen als „zum Haushaltsausgleich "
              "zur Verfügung“ stehend (S. 769, V1 Abschnitt 4).")
     L.append("\n[KI] Rechtlich dürfen Investitionskredite und Investitionszuweisungen nicht für laufende Ausgaben "
-             "eingesetzt werden (Prüfung bei R). Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene "
+             "eingesetzt werden (§ 108 Abs. 1 KVG LSA, Einordnung R in Abschnitt 5). Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene "
              "Mittel oder Kredite ersetzt, lässt den Finanzmittelbestand später ins Minus laufen und verschiebt den "
              "Zeitpunkt der Kassenkredite, aus denen dann auch die laufenden Fehlbeträge bezahlt werden. In diesem "
              "Sinn ist die These plausibel. Dass gezielt eigene Investitionen zugunsten von Sozialausgaben gestrichen "
@@ -627,11 +629,29 @@ def bericht_v2(d, sha, sv, v1):
              "Vorhaben trifft auf diese Maßnahmen nicht zu; der Vorbericht nennt die frühere Laufzeit aber offen. |\n")
 
     L.append("## 5 Rechtliche Einordnung\n")
-    L.append("Bei Thread R angefragt (03.12.2026): Förderfähigkeit bereits begonnener Maßnahmen und Stichtag nach "
-             "Bundes- und Landesrecht (LuKIFG, Infra-SVG LSA), Zusätzlichkeit, Förderquote bis 100 %, Verwendung "
-             "der Sonderrücklage für den Haushaltsausgleich, Bindung von Investitionskrediten (§ 108 KVG LSA). Die "
-             "Antwort wird hier eingearbeitet; bis dahin keine rechtliche Bewertung.\n")
-
+    L.append("Einordnung durch Thread R (03.12.2026), Fundstellen und Wortlaut in `docs/06_RECHTSGRUNDLAGEN.md` "
+             "Abschnitt 5.4 und `docs/recht/WORTLAUT_AUSZUEGE.md`:\n")
+    L.append("- **Stichtag:** Förderfähig sind Maßnahmen, „sofern sie nicht vor dem 1. Januar 2025 begonnen wurden“ "
+             "(§ 4 Abs. 1 LuKIFG). Früher begonnene Vorhaben nur als selbständiger Abschnitt. Für Maßnahmen mit Beginn "
+             "vor dem 01.01.2026 verlangt § 9 Abs. 1 Satz 2 Infra-SVG eine nachgeholte Anzeige.")
+    L.append("- **Zusätzlichkeit:** Für Kommunen gibt es keine Zusätzlichkeitsklausel und kein Verbot, bereits geplante "
+             "Vorhaben umzufinanzieren. Art. 143h Abs. 1 Satz 2 GG misst Zusätzlichkeit nur am Bundeshaushalt.")
+    L.append("- **Förderquote:** Das Pauschalbudget (Saalekreis laut Anlage zum Infra-SVG 56.752.675 EUR, im Plan "
+             "56,7 Mio. EUR) wird ohne Eigenanteil erstattet, also bis 100 % (§ 7 Abs. 4 Infra-SVG); beim Landesarm ist "
+             "Vollfinanzierung zulässig (§ 6).")
+    L.append("- **Erstattung bereits bezahlter Ausgaben:** nach § 11 Abs. 1 Infra-SVG („bereits fällig“) wahrscheinlich, "
+             "aber nicht sicher; die Verwaltungsvereinbarung ist nicht geprüft.")
+    L.append("- **Kredite:** nur für Investitionen, Investitionsförderung und Umschuldung (§ 108 Abs. 1 KVG LSA) und "
+             "nachrangig, wenn eine andere Finanzierung möglich ist (§ 99 Abs. 5). Sondervermögen senkt den Kreditbedarf, "
+             "finanziert aber nichts Konsumtives; der Ergebnishaushalt wird nur mittelbar entlastet (frei bleibende "
+             "Eigenmittel, Zinsen).\n")
+    L.append("Folgen für diesen Bericht:\n")
+    L.append("- Die Umfinanzierung früher geplanter Vorhaben (Abschnitt 3.1) ist **rechtlich zulässig**. „Sanierung des "
+             "Kreishaushalts“ bleibt eine Bewertung, kein Rechtsverstoß.")
+    L.append("- **Brücke über die Luppe:** Der Plan nennt „gesamt 2023–2027“ (S. 34), also Kosten vor 2025. Förderfähig "
+             "ist sie dann nur als selbständiger Abschnitt; den Baubeginn nennt der Plan nicht (Frage an die Verwaltung).")
+    L.append("- **Leuna (Laufzeit ab 2025) und Wettin (Kosten vor 2026):** zulässig, sofern nach dem 01.01.2025 begonnen; "
+             "Beginn vor 2026 erfordert die nachgeholte Anzeige (§ 9 Abs. 1 Satz 2 Infra-SVG).\n")
     L.append("## 6 Vorjahresvergleich (Modell, noch ohne Daten)\n")
     L.append("Nach Freigabe der Vorjahres-PDFs (E-007) wird für jede Maßnahme aus Abschnitt 2 geprüft:\n")
     L.append("1. Stand die Maßnahme im Investitionsprogramm 2024, 2025 oder 2026 (Ursprungsplan und Nachtrag)?")

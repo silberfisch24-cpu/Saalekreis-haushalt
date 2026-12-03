@@ -1,0 +1,473 @@
+{
+ "quelle": "Auswertung T7, analysen/leuna_kreisumlage (Belege: belege.csv)",
+ "zeitreihen": [
+  {
+   "id": "kreisumlage_kreis",
+   "label": "Kreisumlage (Ertrag Landkreis)",
+   "einheit": "EUR",
+   "sicht_kreis": 1,
+   "werte": [
+    {
+     "jahr": 2025,
+     "wert": 177070329.0,
+     "art": "Ergebnis",
+     "beleg": "B17",
+     "vorlaeufig": false
+    },
+    {
+     "jahr": 2026,
+     "wert": 110155329,
+     "art": "Festsetzung",
+     "beleg": "B13",
+     "vorlaeufig": false
+    },
+    {
+     "jahr": 2027,
+     "wert": 123654730,
+     "art": "Planung",
+     "beleg": "B14",
+     "vorlaeufig": false
+    }
+   ]
+  },
+  {
+   "id": "schluesselzuweisung_kreis",
+   "label": "Schlüsselzuweisung an den Landkreis (§ 12 Abs. 3 FAG)",
+   "einheit": "EUR",
+   "sicht_kreis": 1,
+   "werte": [
+    {
+     "jahr": 2024,
+     "wert": 21877009,
+     "art": "Festsetzung",
+     "beleg": "B19",
+     "vorlaeufig": false
+    },
+    {
+     "jahr": 2025,
+     "wert": 0,
+     "art": "Festsetzung",
+     "beleg": "B18",
+     "vorlaeufig": false
+    },
+    {
+     "jahr": 2026,
+     "wert": 20657665,
+     "art": "Festsetzung",
+     "beleg": "B20",
+     "vorlaeufig": false
+    },
+    {
+     "jahr": 2027,
+     "wert": 21038700,
+     "art": "Planung",
+     "beleg": "B21",
+     "vorlaeufig": false
+    }
+   ]
+  },
+  {
+   "id": "gewst_umlage_leuna",
+   "label": "Gewerbesteuerumlage Leuna (an Bund/Land)",
+   "einheit": "EUR",
+   "sicht_kreis": 0,
+   "werte": [
+    {
+     "jahr": 2023,
+     "wert": 15708112.33,
+     "art": "lt. Stadt Leuna",
+     "beleg": "B27",
+     "vorlaeufig": true,
+     "kennzeichen": "vorläufig (Scan, Prüfung P offen)"
+    },
+    {
+     "jahr": 2024,
+     "wert": 14075166.85,
+     "art": "lt. Stadt Leuna",
+     "beleg": "B28",
+     "vorlaeufig": true,
+     "kennzeichen": "vorläufig (Scan, Prüfung P offen)"
+    },
+    {
+     "jahr": 2025,
+     "wert": 6591991.0,
+     "art": "lt. Stadt Leuna",
+     "beleg": "B29",
+     "vorlaeufig": true,
+     "kennzeichen": "vorläufig (Scan, Prüfung P offen)"
+    }
+   ]
+  },
+  {
+   "id": "finanzausgleichsumlage_leuna",
+   "label": "Finanzausgleichsumlage Leuna (lt. Leuna „Finanzkraftumlage“)",
+   "einheit": "EUR",
+   "sicht_kreis": 0,
+   "werte": [
+    {
+     "jahr": 2023,
+     "wert": 49176187.0,
+     "art": "lt. Stadt Leuna",
+     "beleg": "B30",
+     "vorlaeufig": true,
+     "kennzeichen": "vorläufig (Scan, Prüfung P offen)"
+    },
+    {
+     "jahr": 2024,
+     "wert": 25899968.0,
+     "art": "lt. Stadt Leuna",
+     "beleg": "B31",
+     "vorlaeufig": true,
+     "kennzeichen": "vorläufig (Scan, Prüfung P offen)"
+    },
+    {
+     "jahr": 2025,
+     "wert": 46259915.0,
+     "art": "lt. Stadt Leuna",
+     "beleg": "B32",
+     "vorlaeufig": true,
+     "kennzeichen": "vorläufig (Scan, Prüfung P offen)"
+    }
+   ]
+  }
+ ],
+ "pruefung_kreisumlage": [
+  {
+   "jahr": 2025,
+   "berechnet": 177070337,
+   "anl3_bzw_ergebnis": 177070329.0,
+   "db_418200": 177070329.0,
+   "abweichung": 8
+  },
+  {
+   "jahr": 2026,
+   "berechnet": 110155337,
+   "anl3_bzw_ergebnis": 110155329,
+   "db_418200": 109887400.0,
+   "abweichung": 8
+  },
+  {
+   "jahr": 2027,
+   "berechnet": 123654740,
+   "anl3_bzw_ergebnis": 123654730,
+   "db_418200": 123654700.0,
+   "abweichung": 10
+  }
+ ],
+ "zerlegung_2026_2027": {
+  "von": 2026,
+  "bis": 2027,
+  "posten": [
+   {
+    "key": "GrStA",
+    "label": "Steuerkraftzahl Grundsteuer A × 41 %",
+    "wert": -323112,
+    "belege": [
+     "B43",
+     "B44",
+     "B02"
+    ]
+   },
+   {
+    "key": "GrStB",
+    "label": "Steuerkraftzahl Grundsteuer B × 41 %",
+    "wert": -1833210,
+    "belege": [
+     "B45",
+     "B46",
+     "B02"
+    ]
+   },
+   {
+    "key": "GewSt",
+    "label": "Steuerkraftzahl Gewerbesteuer × 45 %",
+    "wert": 4257306,
+    "belege": [
+     "B05",
+     "B06",
+     "B01"
+    ]
+   },
+   {
+    "key": "ESt",
+    "label": "Gemeindeanteil Einkommensteuer × 41 %",
+    "wert": 2149096,
+    "belege": [
+     "B47",
+     "B48",
+     "B02"
+    ]
+   },
+   {
+    "key": "USt",
+    "label": "Gemeindeanteil Umsatzsteuer × 41 %",
+    "wert": 341906,
+    "belege": [
+     "B49",
+     "B50",
+     "B02"
+    ]
+   },
+   {
+    "key": "SZW",
+    "label": "Schlüsselzuweisungen Vorjahr (abzgl. FAU) × 39 %",
+    "wert": 8907416,
+    "belege": [
+     "B08",
+     "B09",
+     "B03"
+    ]
+   }
+  ],
+  "summe": 13499401,
+  "summe_beleg": [
+   "B13",
+   "B14"
+  ],
+  "rundungsdifferenz": 1,
+  "hinweis": "Satz × Veränderung der Umlagegrundlage; Rundungsdifferenz aus Rundung je Gemeinde im Dokument"
+ },
+ "rechenbeispiel": {
+  "art": "Rechenbeispiel (Auswertung T7), kein Planwert",
+  "labels": {
+   "Leuna_GewSt": "Gewerbesteuer Leuna",
+   "Leuna_GewSt_Umlage": "Gewerbesteuerumlage Leuna",
+   "Bund": "Anteil Bund an der Gewerbesteuerumlage",
+   "Land": "Anteil Land an der Gewerbesteuerumlage",
+   "Steuerkraftzahl_GewSt": "Steuerkraftzahl Gewerbesteuer (Bemessungsgröße)",
+   "Kreis_Kreisumlage": "Kreisumlage (Ertrag Landkreis)",
+   "Leuna_Kreisumlage": "Kreisumlage (Zahlung Leuna)",
+   "Leuna_FAU": "Finanzausgleichsumlage Leuna",
+   "Teilschluesselmasse_Gemeinden_LSA": "Zufluss Teilschlüsselmasse kreisangehörige Gemeinden LSA",
+   "Kreis_Schluesselzuweisung": "Schlüsselzuweisung an den Landkreis",
+   "netto_kreis": "Saldo Landkreis (t+2 und t+3)",
+   "netto_leuna": "Saldo Leuna"
+  },
+  "sicht_kreis": {
+   "Leuna_GewSt": 0,
+   "Leuna_GewSt_Umlage": 0,
+   "Bund": 0,
+   "Land": 0,
+   "Steuerkraftzahl_GewSt": 0,
+   "Kreis_Kreisumlage": 1,
+   "Leuna_Kreisumlage": 0,
+   "Leuna_FAU": 0,
+   "Teilschluesselmasse_Gemeinden_LSA": 0,
+   "Kreis_Schluesselzuweisung": 1,
+   "netto_kreis": 1,
+   "netto_leuna": 0
+  },
+  "annahmen": [
+   "Rechenbeispiel (Auswertung T7), kein Planwert; Marginalwirkung einer Änderung des GewSt-Istaufkommens Leuna im Jahr t.",
+   "Umlagesätze Kreisumlage 45 v. H. (GewSt) und 39 v. H. (Schlüsselzuweisungen) lt. Satzungsentwurf (B01, B03).",
+   "Normsätze FAG-Fassung 2024–2026 unverändert: 350 v. H. Normhebesatz (§ 14), FAU 25 % (§ 12 Abs. 4), 90 % Ausgleich und 40 % Umlagekraft (§§ 12 Abs. 3, 15); FAG 2027 nicht beschlossen (P-T7-03).",
+   "Vervielfältiger Gewerbesteuerumlage 35 % = Bund 14,5 + Land 20,5 (§ 6 GemFinRefG).",
+   "Hebesatz Leuna nicht amtlich belegt (P-T7-01): gerechnet mit 350 v. H. und 470 v. H. (Pressehinweis).",
+   "Leuna bleibt abundant (FAU greift; Finanzkraftumlage jedes Jahr 2018–2025, B30–B32); Kreis erhält Schlüsselzuweisungen (B20, B21).",
+   "Variante A: FAU mindert die Umlagekraftmesszahl (§ 15 i. V. m. § 12 Abs. 4 Satz 2 FAG); Variante B: nicht. Rechenweise StaLa offen (P-T7-02).",
+   "Ohne Grundbetrag-Rückwirkung und ohne Rückfluss der FAU über die Schlüsselzuweisungen anderer Gemeinden."
+  ],
+  "faelle": [
+   {
+    "delta_ist": 10000000.0,
+    "hebesatz_leuna": 3.5,
+    "variante_fau_in_ukmz": true,
+    "t": {
+     "Leuna_GewSt": 10000000.0,
+     "Leuna_GewSt_Umlage": -1000000.0,
+     "Bund": 414285.7142857143,
+     "Land": 585714.2857142857
+    },
+    "t+2": {
+     "Steuerkraftzahl_GewSt": 9000000.0,
+     "Kreis_Kreisumlage": 4050000.0,
+     "Leuna_Kreisumlage": -4050000.0,
+     "Leuna_FAU": -2250000.0,
+     "Teilschluesselmasse_Gemeinden_LSA": 2250000.0,
+     "Kreis_Schluesselzuweisung": -2430000.0
+    },
+    "t+3": {
+     "Kreis_Kreisumlage": -877500.0,
+     "Leuna_Kreisumlage": 877500.0
+    },
+    "netto_kreis": 742500.0,
+    "netto_leuna": 3577500.0
+   },
+   {
+    "delta_ist": 10000000.0,
+    "hebesatz_leuna": 3.5,
+    "variante_fau_in_ukmz": false,
+    "t": {
+     "Leuna_GewSt": 10000000.0,
+     "Leuna_GewSt_Umlage": -1000000.0,
+     "Bund": 414285.7142857143,
+     "Land": 585714.2857142857
+    },
+    "t+2": {
+     "Steuerkraftzahl_GewSt": 9000000.0,
+     "Kreis_Kreisumlage": 4050000.0,
+     "Leuna_Kreisumlage": -4050000.0,
+     "Leuna_FAU": -2250000.0,
+     "Teilschluesselmasse_Gemeinden_LSA": 2250000.0,
+     "Kreis_Schluesselzuweisung": -3240000.0
+    },
+    "t+3": {
+     "Kreis_Kreisumlage": -877500.0,
+     "Leuna_Kreisumlage": 877500.0
+    },
+    "netto_kreis": -67500.0,
+    "netto_leuna": 3577500.0
+   },
+   {
+    "delta_ist": -10000000.0,
+    "hebesatz_leuna": 3.5,
+    "variante_fau_in_ukmz": true,
+    "t": {
+     "Leuna_GewSt": -10000000.0,
+     "Leuna_GewSt_Umlage": 1000000.0,
+     "Bund": -414285.7142857143,
+     "Land": -585714.2857142857
+    },
+    "t+2": {
+     "Steuerkraftzahl_GewSt": -9000000.0,
+     "Kreis_Kreisumlage": -4050000.0,
+     "Leuna_Kreisumlage": 4050000.0,
+     "Leuna_FAU": 2250000.0,
+     "Teilschluesselmasse_Gemeinden_LSA": -2250000.0,
+     "Kreis_Schluesselzuweisung": 2430000.0
+    },
+    "t+3": {
+     "Kreis_Kreisumlage": 877500.0,
+     "Leuna_Kreisumlage": -877500.0
+    },
+    "netto_kreis": -742500.0,
+    "netto_leuna": -3577500.0
+   },
+   {
+    "delta_ist": -10000000.0,
+    "hebesatz_leuna": 3.5,
+    "variante_fau_in_ukmz": false,
+    "t": {
+     "Leuna_GewSt": -10000000.0,
+     "Leuna_GewSt_Umlage": 1000000.0,
+     "Bund": -414285.7142857143,
+     "Land": -585714.2857142857
+    },
+    "t+2": {
+     "Steuerkraftzahl_GewSt": -9000000.0,
+     "Kreis_Kreisumlage": -4050000.0,
+     "Leuna_Kreisumlage": 4050000.0,
+     "Leuna_FAU": 2250000.0,
+     "Teilschluesselmasse_Gemeinden_LSA": -2250000.0,
+     "Kreis_Schluesselzuweisung": 3240000.0
+    },
+    "t+3": {
+     "Kreis_Kreisumlage": 877500.0,
+     "Leuna_Kreisumlage": -877500.0
+    },
+    "netto_kreis": 67500.0,
+    "netto_leuna": -3577500.0
+   },
+   {
+    "delta_ist": 10000000.0,
+    "hebesatz_leuna": 4.7,
+    "variante_fau_in_ukmz": true,
+    "t": {
+     "Leuna_GewSt": 10000000.0,
+     "Leuna_GewSt_Umlage": -744680.8510638297,
+     "Bund": 308510.6382978723,
+     "Land": 436170.21276595735
+    },
+    "t+2": {
+     "Steuerkraftzahl_GewSt": 6702127.659574468,
+     "Kreis_Kreisumlage": 3015957.4468085105,
+     "Leuna_Kreisumlage": -3015957.4468085105,
+     "Leuna_FAU": -1675531.914893617,
+     "Teilschluesselmasse_Gemeinden_LSA": 1675531.914893617,
+     "Kreis_Schluesselzuweisung": -1809574.4680851062
+    },
+    "t+3": {
+     "Kreis_Kreisumlage": -653457.4468085106,
+     "Leuna_Kreisumlage": 653457.4468085106
+    },
+    "netto_kreis": 552925.5319148937,
+    "netto_leuna": 5217287.234042554
+   },
+   {
+    "delta_ist": 10000000.0,
+    "hebesatz_leuna": 4.7,
+    "variante_fau_in_ukmz": false,
+    "t": {
+     "Leuna_GewSt": 10000000.0,
+     "Leuna_GewSt_Umlage": -744680.8510638297,
+     "Bund": 308510.6382978723,
+     "Land": 436170.21276595735
+    },
+    "t+2": {
+     "Steuerkraftzahl_GewSt": 6702127.659574468,
+     "Kreis_Kreisumlage": 3015957.4468085105,
+     "Leuna_Kreisumlage": -3015957.4468085105,
+     "Leuna_FAU": -1675531.914893617,
+     "Teilschluesselmasse_Gemeinden_LSA": 1675531.914893617,
+     "Kreis_Schluesselzuweisung": -2412765.9574468085
+    },
+    "t+3": {
+     "Kreis_Kreisumlage": -653457.4468085106,
+     "Leuna_Kreisumlage": 653457.4468085106
+    },
+    "netto_kreis": -50265.95744680858,
+    "netto_leuna": 5217287.234042554
+   },
+   {
+    "delta_ist": -10000000.0,
+    "hebesatz_leuna": 4.7,
+    "variante_fau_in_ukmz": true,
+    "t": {
+     "Leuna_GewSt": -10000000.0,
+     "Leuna_GewSt_Umlage": 744680.8510638297,
+     "Bund": -308510.6382978723,
+     "Land": -436170.21276595735
+    },
+    "t+2": {
+     "Steuerkraftzahl_GewSt": -6702127.659574468,
+     "Kreis_Kreisumlage": -3015957.4468085105,
+     "Leuna_Kreisumlage": 3015957.4468085105,
+     "Leuna_FAU": 1675531.914893617,
+     "Teilschluesselmasse_Gemeinden_LSA": -1675531.914893617,
+     "Kreis_Schluesselzuweisung": 1809574.4680851062
+    },
+    "t+3": {
+     "Kreis_Kreisumlage": 653457.4468085106,
+     "Leuna_Kreisumlage": -653457.4468085106
+    },
+    "netto_kreis": -552925.5319148937,
+    "netto_leuna": -5217287.234042554
+   },
+   {
+    "delta_ist": -10000000.0,
+    "hebesatz_leuna": 4.7,
+    "variante_fau_in_ukmz": false,
+    "t": {
+     "Leuna_GewSt": -10000000.0,
+     "Leuna_GewSt_Umlage": 744680.8510638297,
+     "Bund": -308510.6382978723,
+     "Land": -436170.21276595735
+    },
+    "t+2": {
+     "Steuerkraftzahl_GewSt": -6702127.659574468,
+     "Kreis_Kreisumlage": -3015957.4468085105,
+     "Leuna_Kreisumlage": 3015957.4468085105,
+     "Leuna_FAU": 1675531.914893617,
+     "Teilschluesselmasse_Gemeinden_LSA": -1675531.914893617,
+     "Kreis_Schluesselzuweisung": 2412765.9574468085
+    },
+    "t+3": {
+     "Kreis_Kreisumlage": 653457.4468085106,
+     "Leuna_Kreisumlage": -653457.4468085106
+    },
+    "netto_kreis": 50265.95744680858,
+    "netto_leuna": -5217287.234042554
+   }
+  ]
+ }
+}

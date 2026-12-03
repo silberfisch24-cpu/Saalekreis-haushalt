@@ -9,15 +9,15 @@ Basis: `https://ratsinfo.saalekreis.de/bi/` · Vorlage: `vo0050.asp?__kvonr=<id>
 ### HH 2027 – BV 062/2026 (Kreistag 09.12.2026, TOP Ö 13) · `__kvonr=5244`
 | Datei | getfile-id | Größe | Status |
 |---|---|---|---|
-| Vorlage (Beschlussvorlage) | 81353 | 0,1 MB / 2 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_Vorlage.pdf` |
-| Anl 1 HH-Plan 2027 Teil I | 81366 | 14,5 MB / 770 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_HH-Plan_Teil-I.pdf` · Textfassung in `raw/text/` nur noch Hilfsfassung |
-| Anl 1 HH-Plan 2027 Teil II WP | 81393 | 8,9 MB / 285 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_HH-Plan_Teil-II-WP.pdf` (wenige Bildseiten, u. a. S. 14, 26) · Textfassung nur noch Hilfsfassung |
-| Anl 2 Änderungen HHP zum Entwurf 2027 | 81368 | 0,1 MB / 1 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_Anl2_Aenderungen-zum-Entwurf.pdf` |
-| Anl 3 Abwägungsprozess Kreisumlage 2027 | 81422 | 0,4 MB / 21 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf` |
-| Anl 3 Anh 1 HH-Daten Gemeinden Hebesätze KU | 81375 | 0,2 MB / 7 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_Anl3-Anh1_HH-Daten-Gemeinden-Hebesaetze-KU.pdf` (S. 5–7 leer) |
-| Anl 3 Anh 2 Saldo lfd. Verwaltungstätigkeit | 81376 | 0,1 MB / 1 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_Anl3-Anh2_Saldo-lfd-Verwaltungstaetigkeit.pdf` |
-| Anl 3 Anh 3 Teil 1 Abfrage HH-Daten Städte/Gem. | 81377 | 19,4 MB / 43 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_Anl3-Anh3-Teil1_Abfrage-HH-Daten-Staedte-Gemeinden.pdf` · ⚠️ reiner Scan, keine Textebene (OCR nötig) |
-| Anl 3 Anh 3 Teil 2 Abfrage HH-Daten Städte/Gem. | 81378 | 16,7 MB / 35 S. | ✅ PDF (Upload) `raw/pdf/2027_Beschluss_Anl3-Anh3-Teil2_Abfrage-HH-Daten-Staedte-Gemeinden.pdf` · ⚠️ reiner Scan, keine Textebene (OCR nötig) |
+| Vorlage (Beschlussvorlage) | 81353 | 0,1 MB / 2 S. | ✅ PDF (Upload) `raw/pdf/2027_Vorlage_Vorlage.pdf` |
+| Anl 1 HH-Plan 2027 Teil I | 81366 | 14,5 MB / 770 S. | ✅ PDF (Upload) `raw/pdf/2027_Vorlage_HH-Plan_Teil-I.pdf` · Textfassung in `raw/text/` nur noch Hilfsfassung |
+| Anl 1 HH-Plan 2027 Teil II WP | 81393 | 8,9 MB / 285 S. | ✅ PDF (Upload) `raw/pdf/2027_Vorlage_HH-Plan_Teil-II-WP.pdf` (wenige Bildseiten, u. a. S. 14, 26) · Textfassung nur noch Hilfsfassung |
+| Anl 2 Änderungen HHP zum Entwurf 2027 | 81368 | 0,1 MB / 1 S. | ✅ PDF (Upload) `raw/pdf/2027_Vorlage_Anl2_Aenderungen-zum-Entwurf.pdf` |
+| Anl 3 Abwägungsprozess Kreisumlage 2027 | 81422 | 0,4 MB / 21 S. | ✅ PDF (Upload) `raw/pdf/2027_Vorlage_Anl3_Abwaegung-Kreisumlage.pdf` |
+| Anl 3 Anh 1 HH-Daten Gemeinden Hebesätze KU | 81375 | 0,2 MB / 7 S. | ✅ PDF (Upload) `raw/pdf/2027_Vorlage_Anl3-Anh1_HH-Daten-Gemeinden-Hebesaetze-KU.pdf` (S. 5–7 leer) |
+| Anl 3 Anh 2 Saldo lfd. Verwaltungstätigkeit | 81376 | 0,1 MB / 1 S. | ✅ PDF (Upload) `raw/pdf/2027_Vorlage_Anl3-Anh2_Saldo-lfd-Verwaltungstaetigkeit.pdf` |
+| Anl 3 Anh 3 Teil 1 Abfrage HH-Daten Städte/Gem. | 81377 | 19,4 MB / 43 S. | ✅ PDF (Upload) `raw/pdf/2027_Vorlage_Anl3-Anh3-Teil1_Abfrage-HH-Daten-Staedte-Gemeinden.pdf` · ⚠️ reiner Scan, keine Textebene (OCR nötig) |
+| Anl 3 Anh 3 Teil 2 Abfrage HH-Daten Städte/Gem. | 81378 | 16,7 MB / 35 S. | ✅ PDF (Upload) `raw/pdf/2027_Vorlage_Anl3-Anh3-Teil2_Abfrage-HH-Daten-Staedte-Gemeinden.pdf` · ⚠️ reiner Scan, keine Textebene (OCR nötig) |
 
 ### Weitere bekannte Vorlagen
 | Vorlage | Inhalt | Kreistag | Dokument-IDs | Status |

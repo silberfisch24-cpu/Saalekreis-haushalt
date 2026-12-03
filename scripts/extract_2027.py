@@ -10,7 +10,7 @@ import pathlib, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PDF = ROOT / "raw" / "pdf"
 OUT = ROOT / "data" / "hh2027"
-T1 = PDF / "2027_Beschluss_HH-Plan_Teil-I.pdf"
+T1 = PDF / "2027_Vorlage_HH-Plan_Teil-I.pdf"
 
 
 def run(*args):
@@ -27,5 +27,5 @@ if __name__ == "__main__":
     run(S / "extract_anlagen.py", T1, "HH2027_T1", OUT)
     run(S / "extract_aemter.py", T1, "HH2027_T1", OUT / "produkte.csv", OUT)
     run(S / "extract_vorbericht.py", T1, "HH2027_T1", OUT)
-    run(S / "extract_bv_anlagen.py", PDF / "2027_Beschluss_Anl2_Aenderungen-zum-Entwurf.pdf", "HH2027_ANL2",
-        PDF / "2027_Beschluss_Anl3-Anh2_Saldo-lfd-Verwaltungstaetigkeit.pdf", "HH2027_ANL3_ANH2", OUT)
+    run(S / "extract_bv_anlagen.py", PDF / "2027_Vorlage_Anl2_Aenderungen-zum-Entwurf.pdf", "HH2027_ANL2",
+        PDF / "2027_Vorlage_Anl3-Anh2_Saldo-lfd-Verwaltungstaetigkeit.pdf", "HH2027_ANL3_ANH2", OUT)

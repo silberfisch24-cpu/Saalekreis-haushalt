@@ -1,0 +1,19 @@
+id;ebene;schluessel;dokument_id;seite;zitat;verwendung
+TB01;gesamt;gesamt;HH2027_T1;26;Das Haushaltsdefizit beläuft sich somit auf 35.019,9 TEUR.;Defizit 2027 laut Vorbericht
+TB02;gesamt;gesamt;HH2027_T1;26;so dass der Haushaltsausgleich im Ergebnisplan 2027 zunächst nicht vollständig gesichert wäre.;Haushaltsausgleich 2027 laut Verwaltung nicht gesichert
+TB03;gesamt;gesamt;HH2027_T1;26;Unabhängig davon ist es die Zielstellung, dass im Jahresergebnis 2027 der Haushalt unter Einsatz der Rücklage ausgeglichen ist.;Ziel Ausgleich über Rücklage
+TB04;gesamt;gesamt;HH2027_T1;92;voraussichtlicher Stand 31.12.2026: 19.666,1 TEUR;Ordentliche Rücklage 31.12.2026 (voraussichtlich)
+TB05;gesamt;gesamt;HH2027_T1;92;durch eine vor- aussichtliche Ergebnisverbesserung von ca. 10,0 Mio. EUR tatsächlich ca. 30,0 Mio. EUR bestandsmäßig für den Haushaltsausgleich 2027 zur Verfügung stehen könnten.;Annahme Verwaltung: Ergebnisverbesserung 2026
+TB06;gesamt;gesamt;HH2027_T1;92;Die mittelfristige Finanzplanung bis zum HHJ 2030 ist in den Erträgen und Aufwendungen nicht ausgeglichen.;Finanzplanung nicht ausgeglichen
+TB07;gesamt;gesamt;HH2027_T1;92;Ab den HHJ 2028/2029 wird zunehmend die Inanspruchnahme von Kassenkrediten erforderlich sein.;Kassenkredite ab 2028/2029
+TB08;gesamt;gesamt;HH2027_T1;35;reduziert sich der Finanzmittelbestand durch die Fehlbeträge im Ergebnishaushalt auf minus 85.098,6 TEUR.;Finanzmittelbestand 2030 im Text
+TB09;gesamt;gesamt;HH2027_T1;35;Finanzmittelbestand 109.185,2 67.171,3 31.676,7 -7.170,9 -40.417,2 -85.128,6;Finanzmittelbestand 2030 in der Tabelle derselben Seite
+TB10;gesamt;gesamt;HH2027_T1;9;Der Höchstbetrag der Liquiditätskredite wird festgesetzt auf 20.000.000,00 EUR;Satzung § 4
+TB11;gesamt;gesamt;HH2027_T1;9;39 v.H. der Schlüsselzuweisungen;Satzung § 5 Hebesatz Kreisumlage
+TB12;gesamt;gesamt;HH2027_T1;9;45 v.H. der Steuerkraftzahl Gewerbesteuer;Satzung § 5 Hebesatz Kreisumlage
+TB13;gesamt;gesamt;HH2027_T1;28;die Hebesätze der Kreisumlage unverändert zum Vorjahr zum Ansatz gebracht.;Hebesätze unverändert
+TB14;gesamt;gesamt;HH2027_T1;29;Im Ergebnis muss die Stadt Leuna im Vergleich zum Vorjahr 16,9 Mio. EUR mehr Kreis- umlage an den Landkreis zahlen;Leuna-Effekt Kreisumlage
+TB15;gesamt;gesamt;HH2027_T1;35;Aufnahme Kommunalkredit 11.745,5 TEUR;Finanzierung Investitionen
+TB16;gesamt;gesamt;HH2027_T1;92;Im HHJ 2027 wird aufgrund des defizitären Haushaltes keine allgemeine Deckungsreserve veranschlagt.;Keine Deckungsreserve 2027
+TB17;budget;07;HH2027_T1;79;nicht möglich, für die Produkte 36321, 36331, 36341, 36342 und 36343 solide Planansätze zu bilden;Jugendhilfe: Planungsunsicherheit laut Verwaltung
+TB18;gesamt;gesamt;HH2027_T1;93;hat der Landkreis für die Planung der Folgejahre die mittelfristige Finanzplanung der Stadt Leuna zugrunde gelegt.;Planung Kreisumlage Folgejahre auf Basis FiPla Leuna (KI-Einschätzung Nr. 4)

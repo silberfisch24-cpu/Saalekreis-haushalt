@@ -51,7 +51,7 @@ HILFEN = {
     "IO-pfl": ("Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII)", "Inobhutnahme", 1, (81, IO + "in Pflegefamilien: Fallbestand (kumuliert)", IO + "in Pflegefamilien: Aufwendungen")),
     "UMA-hilfe": ("Hilfen für unbegleitete minderjährige Ausländer (UMA)", "Monat", 12, None),
     "UMA-io": ("Inobhutnahmen UMA", "Inobhutnahme", 1, None),
-    "UVG": ("Unterhaltsvorschuss", "Jahr", 1, (74, "Monatsdurchschnitt", "Aufwendungen für Unterhaltsvorschuss- leistungen insgesamt in EUR")),
+    "UVG": ("Unterhaltsvorschuss", "Jahr", 1, (74, "Zahlfälle insgesamt", "Aufwendungen für Unterhaltsvorschuss- leistungen insgesamt in EUR")),
     "Kita-EB": ("Kita: Erstattung von Elternbeiträgen", "Jahr", 1, (76, "Anzahl der Kinder im Jahresdurchschnitt für die eine Erstattung von Elternbeiträgen erfolgt", "Aufwendungen in EUR")),
 }
 HINWEISE = {
@@ -128,7 +128,8 @@ def lade_zeilen(con):
                 f, a = vb.get((kf, s, j)), vb.get((ka, s, j))
                 if not f or not a:
                     raise SystemExit(f"Vorbericht S. {s}: Kennzahl für {k} {j} fehlt")
-                zeilen.append(dict(kuerzel=k, jahr=j, art="Ist", fallzahl=f[0], aufwand_eur=abs(a[0]), planjahr_quelle=qu["planjahr"],
+                fz = f[0] / 12 if k == "UVG" else f[0]  # UVG: Zahlfälle ÷ 12 wie in den Planjahren (S. 74)
+                zeilen.append(dict(kuerzel=k, jahr=j, art="Ist", fallzahl=fz, aufwand_eur=abs(a[0]), planjahr_quelle=qu["planjahr"],
                                    planstand=qu["planstand"], quelle="Vorbericht", dokument_id=f[1], seite=str(s)))
     return zeilen
 

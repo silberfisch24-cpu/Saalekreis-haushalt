@@ -412,7 +412,7 @@ Leistungen laut Finanzplanung auf 12,3 Mio. EUR und der Zuschussbedarf auf 3,8 M
 | Fälle im Monatsdurchschnitt | 2.487 | 2.477 | 2.365 | 2.525 | 2.417 | 2.458 | 2.500 | 2.500 |
 | Veränderung zum Vorjahr |  | −0 % | −5 % | +7 % | −4 % | +2 % | +2 % | ±0 % |
 | Aufwand in TEUR | 8.054 | 9.604 | 9.352 | 9.800 | 9.800 | 10.920 | 11.575 | 12.270 |
-| Aufwand EUR je Fall und Jahr [R] | 3.239 | 3.877 | 3.955 | 3.881 | 4.055 | 4.442 | 4.630 | 4.908 |
+| Aufwand EUR je Fall und Jahr [R] | 3.238 | 3.877 | 3.955 | 3.881 | 4.055 | 4.442 | 4.630 | 4.908 |
 | Veränderung zum Vorjahr |  | +20 % | +2 % | −2 % | +4 % | +10 % | +4 % | +6 % |
 
 *Unterhaltsvorschuss.* Belege (HH2027_T1): 2023–2024: S. 74; 2025–2030: S. 625. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Fälle im Monatsdurchschnitt = Zahlfälle ÷ 12; Aufwand je Fall wie im Plan je Jahr (S. 74).

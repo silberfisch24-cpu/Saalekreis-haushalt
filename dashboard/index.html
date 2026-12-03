@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-1815"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-1830"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -696,7 +696,8 @@ function vLeuna(){
   <section class="block"><h2>Rechenbeispiel: ±10 Mio. € Gewerbesteuer in Leuna ${T7}</h2>
   <form class="lbf" onsubmit="return false" style="display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13.5px">
    <label>Änderung im Jahr t <select data-l="d"><option value="1" ${LB.d===1?"selected":""}>+10 Mio. €</option><option value="-1" ${LB.d===-1?"selected":""}>−10 Mio. €</option></select></label>
-   <label>Hebesatz Leuna <select data-l="h"><option value="3.5" ${LB.h===3.5?"selected":""}>350 v. H.</option><option value="4.7" ${LB.h===4.7?"selected":""}>470 v. H.</option></select></label>
+   ${(()=>{const HS=[...new Set(L.rechenbeispiel.faelle.map(f=>f.hebesatz_leuna))].sort((a,b)=>a-b),t=h=>Math.round(h*100)+" v. H.";if(!HS.includes(LB.h))LB.h=HS[0];
+     return HS.length>1?`<label>Hebesatz Leuna <select data-l="h">${HS.map(h=>`<option value="${h}" ${LB.h===h?"selected":""}>${t(h)}</option>`).join("")}</select></label>`:`<span>Hebesatz Leuna ${t(HS[0])}</span>`})()}
    <label>FAU in der Umlagekraftmesszahl <select data-l="v"><option value="1" ${LB.v?"selected":""}>Variante A: mindert</option><option value="0" ${!LB.v?"selected":""}>Variante B: mindert nicht</option></select></label>
   </form><div id="lb-body">${leunaBeispiel()}</div>
   <details><summary>Annahmen des Rechenbeispiels</summary><ul>${L.rechenbeispiel.annahmen.map(a=>`<li class="snip">${esc(a)}</li>`).join("")}</ul></details></section>

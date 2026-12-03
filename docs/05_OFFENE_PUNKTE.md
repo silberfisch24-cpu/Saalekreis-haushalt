@@ -16,6 +16,10 @@
 | P-12 | HH 2027 Anl 3 (BEF-T7-02) | Einheitenfehler: S. 7 „Mio. EUR“ statt TEUR; S. 9 „TEUR“ statt Mio. EUR. | Bei Auswertung beachten; ggf. Hinweis an Verwaltung |
 | P-13 | HH 2027 Anl 3 Anh 1 (BEF-T7-03) | S. 5–7 leer; keine Hebesatz-Tabelle je Gemeinde enthalten. | Hebesätze aus anderer Quelle (siehe P-T7-01 in `T7_STATUS.md`) |
 | P-14 | HH 2027 Anl 3 S. 1 (BEF-T7-04) | FAG zitiert „vom 28.03.2024“, Bekanntmachung laut Fundstelle 20.03.2024. | Fundstelle prüfen (Thread R) |
+| P-15 | HH 2027 Teil I S. 35 (BEF-T8-01) | Finanzmittelbestand 2030 im Text „minus 85.098,6 TEUR“, in der Tabelle derselben Seite und S. 122: −85.128,6 TEUR. | Tabellenwert verwenden; ggf. Hinweis an Verwaltung |
+| P-16 | HH 2027 Teil I S. 742, Produkt 54211 (BEF-T8-02) | Kennzahl „Unterhaltung pro Straßenkilometer“ 2027 gedruckt −163.224,96 €, aus den Grundzahlen ergeben sich −13.224,96 €. | Druckfehler vermutet; Grundzahlen maßgeblich |
+| P-17 | HH 2027 Teil I S. 399, Produkt 21622 (BEF-T8-03) | Klassenstärke 2026 gedruckt 36,34 (= Wert „Bewirtschaftungskosten je qm“); Schüler/Klassen = 24,05. | Druckfehler vermutet; Grundzahlen maßgeblich |
+| P-18 | HH 2027 Teil I, Schul-Produktblätter (BEF-T8-04) | Kennzahlen 2026 passen in mehreren Schulen nicht zu den eigenen Grundzahlen 2026 (`analysen/gesamtbericht/out/kennzahlen_nachrechnung.csv`); 21615/21616/21619 mit identischen Werten 2026 (S. 383, 387, 390). | Bei Auswertung Kennzahlen aus Grundzahlen nachrechnen; ggf. Hinweis an Verwaltung |
 | P-05 | HH 2027 | Entwurf (Einbringung) vs. Beschlussfassung: Anl. 2 listet Änderungen zum Entwurf – beide Planstände getrennt abbilden. | Phase 1/2 |
 
 ## Geklärt

@@ -27,7 +27,10 @@
   Dort liegen amtliche Lesefassungen von KVG LSA und FAG. Für SchulG LSA, KiFöG, ÖPNVG LSA, KJHG-LSA, KomHVO und die
   Ausführungsgesetze zu SGB II/IX/XII wurde keine aktuelle Lesefassung gefunden (mb.sachsen-anhalt.de hat die
   Schulgesetz-PDFs nach einem Umbau entfernt).
-- **Folge:** Alle Landesfachgesetze außer KVG LSA und FAG stehen unten mit ◐ oder ○. Nachprüfung über einen Rechner mit
+- **Nachtrag 03.12.2026, ca. 16:50 Uhr:** Über Chrome auf Christians PC ist `landesrecht.sachsen-anhalt.de` erreichbar. Gelesen und
+  mit Wortlaut in `docs/recht/WORTLAUT_AUSZUEGE.md` abgelegt: KVG LSA in aktueller Fassung (R-Q14), KomHVO (R-Q15), Infra-SVG
+  (R-Q16), dazu LuKIFG (R-Q17) und Art. 143h GG (R-Q18). Die übrigen Landesfachgesetze (P-R03 bis P-R08) sind weiter offen.
+- **Folge:** Alle Landesfachgesetze außer KVG LSA, KomHVO und FAG stehen unten mit ◐ oder ○. Nachprüfung über einen Rechner mit
   normalem Internetzugang (Christians PC) ist vorgesehen, siehe Abschnitt 4 (Prüfliste).
 
 ### 0.2 Quellenverzeichnis
@@ -46,9 +49,17 @@
 | R-Q10 | HH-Plan 2027 Teil I (BV 062/2026), Vorbericht und Produktblätter | Beschlussvorlage | `raw/pdf/2027_Beschluss_HH-Plan_Teil-I.pdf`, dokument_id `HH2027_T1`, Seite = PDF-Seite | Repo |
 | R-Q11 | HH 2027, Anl. 3 Abwägung Kreisumlage | Beschlussvorlage | `raw/pdf/2027_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf` | Repo |
 | R-Q12 | MID LSA, Seite „Aufgabenträger des öffentlichen Personennahverkehrs“ | Webseite | `mid.sachsen-anhalt.de/infrastruktur/verkehr/nahverkehr/aufgabentraeger-des-oeffentlichen-personennahverkehrs` (nur über Suchindex gelesen, Direktabruf 404) | 03.12.2026 |
+| R-Q14 | KVG LSA, aktuelle konsolidierte Fassung | zuletzt geändert durch Art. 1 G v. 17.12.2025 (GVBl. LSA S. 834) | `landesrecht.sachsen-anhalt.de`, Dokument `jlr-NNLST00004167` (Auszüge: `docs/recht/WORTLAUT_AUSZUEGE.md`) | 03.12.2026 |
+| R-Q15 | Kommunalhaushaltsverordnung (KomHVO) v. 16.12.2015 (GVBl. LSA S. 636) | letzte berücksichtigte Änderung VO v. 12.12.2016 (GVBl. LSA S. 380) | `landesrecht.sachsen-anhalt.de`, Dokument `jlr-NNLST00004382` (Auszüge dto.) | 03.12.2026 |
+| R-Q16 | Infrastruktur-Sondervermögensgesetz LSA (Infra-SVG) v. 17.12.2025 | gültig ab 01.01.2026 | `landesrecht.sachsen-anhalt.de`, Dokument `jlr-NNLST0000416F` (Auszüge dto.) | 03.12.2026 |
+| R-Q17 | Länder-und-Kommunal-Infrastrukturfinanzierungsgesetz (LuKIFG) v. 20.10.2025 (BGBl. 2025 I Nr. 246) | geändert durch Art. 19 G v. 22.07.2026 (BGBl. 2026 I Nr. 224) | `gesetze-im-internet.de/lukifg/` | 03.12.2026 |
+| R-Q18 | Grundgesetz Art. 143h | aktuelle Fassung | `gesetze-im-internet.de/gg/art_143h.html` | 03.12.2026 |
 | R-Q13 | LVerfG LSA, Beschluss v. 24.08.2021 – LVG 21/14 (zitiert § 71 SchulG LSA auszugsweise) | – | `verfassungsgericht.sachsen-anhalt.de/…/LVerfG-LSA_20210824_21-14_Beschluss.pdf` (nur über Suchindex gelesen) | 03.12.2026 |
 
-Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Ob das KVG LSA danach geändert wurde, ist **offen** (Prüfliste P-R01).
+Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Das KVG LSA wurde danach geändert (zuletzt 17.12.2025, R-Q14).
+Normalisierter Wortlautvergleich: §§ 5, 100–111 (ohne 99), 118, 138, 143–151 sind unverändert; Seitenzahlen aus R-Q01 bleiben
+dafür gültig. Geändert sind § 98 (Inkrafttreten Abs. 3 Satz 2 Nr. 2 verschoben auf **01.01.2028**), § 99 Abs. 3 (Kreisumlage,
+neue Abwägungs- und Mindestausstattungsregeln) und § 120 (Abs. 1 wortgleich).
 Die Broschüre weist selbst darauf hin, dass nur der Text im GVBl. LSA rechtsverbindlich ist.
 
 ### 0.3 Systematik: Wirkungskreise und Pflichtgrad (Grundlage für `aufgabenart`)
@@ -302,14 +313,20 @@ Alle Normen in Teil A: KVG LSA, R-Q01, ✔, Seitenzahl = Broschüre; FAG, R-Q02,
   1. Ergebnishaushalt: Erträge ≥ Aufwendungen; gilt als erfüllt, wenn ein Fehlbetrag durch Rücklagen aus Überschüssen gedeckt
      werden kann;
   2. Finanzhaushalt: Saldo laufende Verwaltungstätigkeit deckt mindestens die planmäßige Tilgung von Investitionskrediten; gilt
-     als erfüllt, wenn ein Fehlbetrag durch Liquiditätsreserven gedeckt werden kann. Laut Fußnote der Lesefassung tritt § 98
-     Abs. 3 Satz 2 Nr. 2 am **1. Januar 2026** in Kraft – für HH 2027 also anzuwenden.
+     als erfüllt, wenn ein Fehlbetrag durch Liquiditätsreserven gedeckt werden kann. ~~Laut Fußnote der Lesefassung tritt § 98
+     Abs. 3 Satz 2 Nr. 2 am 1. Januar 2026 in Kraft.~~ **Korrektur (R-Q14 ✔):** Nach der Änderung vom 17.12.2025 tritt Nr. 2 erst
+     am **1. Januar 2028** in Kraft; für HH 2027 gilt sie noch nicht.
 - **§ 98 Abs. 4–5** (S. 59): Zahlungsfähigkeit sichern; keine Überschuldung (Eigenkapital aufgebraucht oder „Nicht durch
   Eigenkapital gedeckter Fehlbetrag“).
 - **§ 99 Abs. 2** (S. 59): Finanzmittel vorrangig aus Entgelten, „soweit dies vertretbar und geboten ist“, im Übrigen aus Steuern.
 - **§ 99 Abs. 5**: Kredite nur, wenn andere Finanzierung nicht möglich oder wirtschaftlich unzweckmäßig.
 
 ### A.2 Kreisumlage und Finanzausgleich
+- **§ 99 Abs. 3 KVG LSA, neue Fassung (R-Q14 ✔):** Vor der Festsetzung der Umlagesätze hat der Landkreis den Finanzbedarf der
+  kreisangehörigen Gemeinden zu ermitteln und **gleichrangig mit dem eigenen abzuwägen**; er muss das Gebot der finanziellen
+  Mindestausstattung wahren. Es gilt als gewahrt, wenn in neun Jahren (Festsetzungsjahr und die Vorjahre) höchstens ein Viertel der
+  Gemeinden weniger als drei ausgeglichene Salden aus laufender Verwaltungstätigkeit hat und keine Gemeinde nur unausgeglichene
+  Salden. Wortlaut: `docs/recht/WORTLAUT_AUSZUEGE.md`. Die folgende Zusammenfassung der alten Fassung gilt im Übrigen weiter:
 - **§ 99 Abs. 3 KVG LSA** (S. 59–60): Der Landkreis erhebt, „soweit seine sonstigen Erträge und Einzahlungen nicht ausreichen“,
   eine Kreisumlage, „um seinen erforderlichen Bedarf zu decken“. Umlagesätze sind in der Haushaltssatzung **für jedes Jahr**
   festzusetzen. Eine **genehmigungspflichtige Erhöhung** ist nur zulässig, wenn die anderen Möglichkeiten zum Haushaltsausgleich
@@ -444,8 +461,8 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 
 | ID | Gegenstand | Weg |
 |---|---|---|
-| P-R01 | KVG LSA: Änderungen nach 16.05.2024? | landesrecht.sachsen-anhalt.de vom PC aus |
-| P-R02 | KomHVO: §§ 1–8 (Gliederung, § 5 Stellenplan), § 19 (Übertragbarkeit), Deckungsfähigkeit | dto. |
+| P-R01 | ~~KVG LSA: Änderungen nach 16.05.2024?~~ **Erledigt 03.12.2026** (R-Q14): § 98, § 99 Abs. 3, § 120 geändert | – |
+| P-R02 | KomHVO: §§ 1, 6, 21–24 erledigt (R-Q15); offen: § 5 Stellenplan, § 19 Übertragbarkeit, Deckungsfähigkeit | landesrecht vom PC aus |
 | P-R03 | SchulG LSA: Schulträgerschaft, § 71 (Abs. 1, 2, 6) Schülerbeförderung, Gastschulbeiträge | dto. (aktuelle Änderung 2025 beachten) |
 | P-R04 | FAG 2027 / Übergangs-FAG 2027/2028: beschlossen? Beträge für Landkreise | mf.sachsen-anhalt.de, GVBl. LSA |
 | P-R05 | KJHG-LSA (§ 1 Träger, § 31 Landesförderung Jugendarbeit), KiFöG LSA (Finanzierung, Stand Änderung 16.02.2026 laut Suchindex), FamFöG LSA | landesrecht |
@@ -454,7 +471,9 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 | P-R08 | BrSchG, RettDG LSA, KatSG LSA, GDG LSA, PsychKG LSA, StrG LSA, AbfG LSA, DenkmSchG LSA u. a. (B.5) | landesrecht |
 | P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
 | P-R10 | Erlasse der Kommunalaufsicht zu freiwilligen Leistungen bei Konsolidierung | MI LSA / LVwA |
-| P-R11 | KomHVO § 21 Abs. 2 (Begriff Liquiditätsreserven) und § 47 Nr. 9: zählen zweckgebundene Mittel als Liquiditätsreserve? | landesrecht |
+| P-R11 | KomHVO § 21 Abs. 2 erledigt (Mittel müssen „für ihren Zweck rechtzeitig verfügbar“ sein); offen: § 47 Nr. 9. Für 2027 ohne Bedeutung, weil § 98 Abs. 3 Nr. 2 erst ab 2028 gilt | landesrecht |
+| P-R12 | KomHVO §§ 1, 6, 22–24 erledigt (5.3). Offen: verbindliches Muster der Rücklagenübersicht (Verwaltungsvorschrift) | landesrecht |
+| P-R13 | Verwaltungsvereinbarung Bund–Länder zum LuKIFG und Förderhinweise der Investitionsbank LSA zum Infra-SVG (Erstattung bereits geleisteter Ausgaben, Abschnittsbildung) | MF LSA / IB LSA |
 
 ---
 
@@ -467,7 +486,8 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 ### 5.1 Finanzhaushalt: § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA (Liquiditätsreserve)
 **Norm ✔ (R-Q01, S. 59):** Der Saldo aus laufender Verwaltungstätigkeit muss mindestens die planmäßige Tilgung von
 Investitionskrediten decken; das gilt als erfüllt, wenn ein Fehlbetrag durch die Inanspruchnahme von Liquiditätsreserven gedeckt
-werden kann. Laut Fußnote der Lesefassung gilt Nr. 2 seit 01.01.2026.
+werden kann. ~~Laut Fußnote der Lesefassung gilt Nr. 2 seit 01.01.2026.~~ **Korrektur (R-Q14 ✔, 03.12.2026 abends):** Nr. 2 tritt
+nach der KVG-Änderung vom 17.12.2025 erst am **01.01.2028** in Kraft. Für 2027 ist sie noch keine Ausgleichsvoraussetzung.
 
 **Fakten (`HH2027_T1`):**
 | Größe | 2027 | Beleg |
@@ -481,14 +501,15 @@ werden kann. Laut Fußnote der Lesefassung gilt Nr. 2 seit 01.01.2026.
 | „Nachrichtlich: Bestand an Liquiditätsreserven“ | 0 (alle Jahre) | S. 122 |
 | Anteil gebundener Mittel am Zahlungsmittelbestand 31.12.2025 | „ca. 80 v. H.“ | S. 35 |
 
-Begriff laut Plan: Liquiditätsreserven nach § 21 Abs. 2 KomHVO = Kontengruppe 143 und Kontenbereich 18 (`HH2027_T1`, S. 122) ◐;
-KomHVO-Wortlaut nicht geprüft (P-R11).
+Begriff laut Plan: Liquiditätsreserven nach § 21 Abs. 2 KomHVO = Kontengruppe 143 und Kontenbereich 18 (`HH2027_T1`, S. 122).
+**§ 21 Abs. 2 KomHVO ✔ (R-Q15):** Liquiditätsreserven sind die liquiden Mittel und die Aktivposten, die ohne erheblichen Zeit- und
+Wertverlust zu Geld gemacht werden können; „die vorgehaltenen Mittel müssen für ihren Zweck rechtzeitig verfügbar sein“.
 
-**Einstufung R:** Nr. 2 ist 2027 aus eigener Kraft verfehlt (der Saldo ist negativ). Maßgeblich ist nur die Tilgung von Investitionskrediten (3.300,0 TEUR), nicht die ganze Z. 26;
+**Einstufung R (korrigiert):** Nr. 2 gilt 2027 noch nicht (Inkrafttreten 01.01.2028). Rechnerisch wäre sie 2027 verfehlt (der Saldo ist negativ). Maßgeblich ist nur die Tilgung von Investitionskrediten (3.300,0 TEUR), nicht die ganze Z. 26;
 die Lücke beträgt damit rund 33,3 Mio. EUR (29.989,4 + 3.300,0 TEUR). Die Ersatzregel
 „Deckung durch Liquiditätsreserven“ ist 2027 rechnerisch erfüllbar, aber nur, wenn die vorhandenen Finanzmittel einschließlich
-gebundener Mittel als Reserve zählen; das ist offen (P-R11). Ab 2028 ist der Finanzmittelbestand negativ, die Ersatzregel greift
-dann nicht mehr. Die Nachrichtlich-Zeile mit 0 widerspricht dem positiven Finanzmittelbestand; sie ist nicht erläutert.
+gebundener Mittel als Reserve zählen; das ist offen (P-R11). Ab 2028, wenn Nr. 2 gilt, ist der Finanzmittelbestand negativ; die Ersatzregel greift
+dann nicht. Die Nachrichtlich-Zeile mit 0 widerspricht dem positiven Finanzmittelbestand; sie ist nicht erläutert.
 
 ### 5.2 Ergebnishaushalt und Konsolidierungskonzept: § 98 Abs. 3 Satz 2 Nr. 1, § 100 Abs. 3–6 KVG LSA
 **Norm ✔ (R-Q01, S. 59–61):** Ausgleich „in Planung und Rechnung“; Nr. 1 gilt als erfüllt, wenn ein Fehlbetrag durch Rücklagen aus
@@ -499,10 +520,114 @@ Beschluss spätestens mit der Haushaltssatzung (§ 100 Abs. 6).
 **Fakten (`HH2027_T1`, S. 26):** Defizit Ergebnisplan 2027 35.019,9 TEUR. Ordentliche Rücklage, voraussichtlicher Stand 31.12.2026
 laut Plan **19.666,1 TEUR** (36.485,6 + 26.950,2 − 5.657,4 − 38.112,3 TEUR, `HH2027_T1`, S. 92); „etwa 30 Mio. EUR“ nur bei der
 erhofften Ergebnisverbesserung 2026 von ca. 10,0 Mio. EUR (S. 26 und S. 92). Beide Werte liegen unter dem Defizit. Verwaltung: Haushaltsausgleich im Ergebnisplan 2027 „zunächst nicht vollständig gesichert“, Ziel Ausgleich im Jahresergebnis
-2027 unter Einsatz der Rücklage. Ein Haushaltskonsolidierungskonzept wurde in Teil I per Textsuche nicht gefunden.
+2027 unter Einsatz der Rücklage. Ein Haushaltskonsolidierungskonzept wurde in Teil I per Textsuche nicht gefunden. Nach **§ 1 Abs. 2 Nr. 7 KomHVO ✔ (R-Q15)** ist
+das Konzept „soweit erforderlich“ dem Haushaltsplan beizufügen. Die Rücklage darf nach **§ 23 Abs. 2 KomHVO ✔** nur eingesetzt
+werden, wenn „alle Einsparungsmöglichkeiten genutzt und alle Ertragsmöglichkeiten ausgeschöpft“ sind, soweit vertretbar und geboten.
 
 **Einstufung R:** Nach dem Wortlaut spricht viel für eine Pflicht zum Konsolidierungskonzept schon für 2027, weil der Ausgleich nach
 Nr. 1 „in Planung“ weder mit der geplanten (19,7 Mio. EUR) noch mit der erhofften Rücklage (ca. 30 Mio. EUR) erreicht wird. Spätestens ab 2028 folgt die Pflicht zusätzlich aus Nr. 2
 (siehe 5.1). § 100 Abs. 5 (Zahlungsfähigkeit nur über der Grenze des § 110 Abs. 3) greift nach den Planzahlen knapp nicht: Ein
 Fünftel der Einzahlungen aus laufender Verwaltungstätigkeit 2030 (473.455.000 EUR, Finanzplan Z. 8, S. 121) sind rund 94,7 Mio. EUR;
 der Finanzmittelbestand Ende 2030 liegt bei −85,1 Mio. EUR (S. 122), also rund 9,6 Mio. EUR unter der Grenze. Erlasse der Kommunalaufsicht zur Auslegung: nicht geprüft (P-R10).
+
+### 5.3 Rücklagenstand: Vorbericht (S. 92) gegenüber Pflichtanlage (S. 769)
+**Kernaussage:** Die Abweichung ändert das Ergebnis nicht. Das Defizit 2027 (35.019,9 TEUR) ist mit keinem der beiden Werte
+gedeckt, auch nicht mit allen Rücklagen aus S. 769 zusammen. Der Ausgleich nach § 98 Abs. 3 Satz 2 Nr. 1 KVG LSA ist „in Planung“
+verfehlt, die Konsolidierungspflicht aus 5.2 bleibt. Die Abweichung ist ein Mangel der Pflichtbeilagen nach § 1 Abs. 2 KomHVO, der vor dem Beschluss
+berichtigt oder erklärt werden sollte. Die Fußnote auf S. 769, nach der auch die Sonderrücklage für Investitionen für den Ausgleich
+bereitstehe, findet in § 23 KomHVO keine Stütze. Keiner der beiden Werte setzt den Rücklagenbestand rechtlich fest; das tut erst der Jahresabschluss 2026.
+
+**Fakten (`HH2027_T1`):**
+| Größe (TEUR) | S. 92 Vorbericht | S. 769 Anlage |
+|---|---:|---:|
+| Ordentliche Rücklage, Stand 31.12.2025 bzw. Beginn 2026 | 36.485,6 | 36.485,6 |
+| Ordentliche Rücklage, voraussichtlich 31.12.2026 bzw. Beginn 2027 | **19.666,1** (hergeleitet) | **24.600,0** (ohne Herleitung) |
+| Rücklage aus Überschüssen des außerordentlichen Ergebnisses | – | 1.015,9 |
+| Sonderrücklage für Investitionen, voraussichtlich Beginn 2027 | 2.168,2 | 2.168,2, Fußnote „stehen zum Haushaltsausgleich zur Verfügung“ |
+| Defizit Ergebnisplan 2027 (S. 26) | 35.019,9 | 35.019,9 |
+
+Selbst die Summe aller in S. 769 genannten verfügbaren Rücklagen (24.600,0 + 1.015,9 + 2.168,2 = 27.784,1 TEUR) liegt rund
+7,2 Mio. EUR unter dem Defizit; mit dem Wert aus S. 92 beträgt die ungedeckte Lücke rund 15,4 Mio. EUR, mit S. 769 rund 10,4 Mio. EUR
+(nur ordentliche Rücklage). Die Differenz von 4.933,9 TEUR ist im Dokument nicht erklärt (Befund P).
+
+**Normen:**
+| Frage | Norm | Status |
+|---|---|---|
+| Haushaltsplan ist Teil der Haushaltssatzung, enthält Ergebnis-, Finanz- und Stellenplan; verbindlich nur „nach Maßgabe“ von Gesetz und Verordnung; begründet keine Ansprüche | § 101 Abs. 1–3 KVG LSA (R-Q01, S. 61) | ✔ |
+| Verordnungsermächtigung für Inhalt und Gestaltung des Haushaltsplans und für Bildung und Verwendung von Rücklagen | § 161 Abs. 1 Nr. 1 und 4 KVG LSA (R-Q01, S. 85) | ✔ |
+| Rücklagen werden aus Überschüssen der Ergebnisrechnung gebildet; weitere zweckgebundene Rücklagen zulässig | § 111 Abs. 1 KVG LSA (R-Q01, S. 65) | ✔ |
+| Ausgleichsfiktion: Fehlbetrag gedeckt durch „Inanspruchnahme von Rücklagen aus Überschüssen der Ergebnisse“ | § 98 Abs. 3 Satz 2 Nr. 1 KVG LSA (R-Q01, S. 59) | ✔ |
+| Dem Haushaltsplan „sind beizufügen“: Nr. 1 der Vorbericht, Nr. 3 „eine Übersicht über den voraussichtlichen Stand der Rücklagen und der Verbindlichkeiten zu Beginn des Haushaltsjahres“, Nr. 7 das Konsolidierungskonzept, soweit erforderlich | § 1 Abs. 2 KomHVO (R-Q15) | ✔ |
+| Der Vorbericht muss u. a. darstellen, wie sich Vermögen, **Eigenkapital** und Verbindlichkeiten im Vorjahr entwickelt haben und im Planjahr entwickeln werden | § 6 Nr. 1 KomHVO (R-Q15) | ✔ |
+| Rücklagenarten: Rücklage aus Überschüssen des ordentlichen und des außerordentlichen Ergebnisses; Sonderrücklagen (Kapitalzuschüsse § 34 Abs. 5; „für andere Zwecke … vorrangig zu § 23“) | § 22 KomHVO (R-Q15) | ✔ |
+| Haushaltsausgleich: ordentliche Ergebnisrücklage nur nach Ausschöpfung aller Einsparungs- und Ertragsmöglichkeiten (Abs. 2); danach außerordentliche Rücklage (Abs. 3); Sonderrücklagen sind nicht genannt | § 23 KomHVO (R-Q15) | ✔ |
+| Fehlbetrag der Ergebnisrechnung „kann mittels der Rücklagen aus Überschüssen der Ergebnisse ausgeglichen werden“; sonst Vortrag, Ausgleich spätestens im 5. Jahr nach der Finanzplanung | § 24 Abs. 1 KomHVO (R-Q15) | ✔ |
+| Bestand der Rücklagen wird mit dem Jahresabschluss festgestellt; Beschluss der Vertretung bis 31.12. des Folgejahres | §§ 118, 120 Abs. 1 KVG LSA (R-Q01, S. 68–69) | ✔ |
+| Vorlage der Haushaltssatzung an die Kommunalaufsicht | § 102 Abs. 1 KVG LSA (R-Q01, S. 61) | ✔ |
+| Kommunalaufsicht: Landesverwaltungsamt; Unterrichtung, Beanstandung, Anordnung | §§ 144 Abs. 3, 145, 146, 147 KVG LSA (R-Q01, S. 81) | ✔ |
+
+**Einstufung R (kein Rechtsgutachten):**
+1. *Welcher Wert ist maßgeblich?* Eine Rangfolge zwischen Vorbericht und Anlage regelt das KVG nicht. Maßgeblich für § 98 Abs. 3
+   Nr. 1 „in Planung“ ist der voraussichtliche Bestand, den die Kommune im Plan unterstellt; er muss nachvollziehbar sein. Belegt
+   ist nur der Wert aus S. 92 (Herleitung rechnerisch richtig). Der Wert aus S. 769 ist die formale Pflichtübersicht, aber ohne
+   Rechenweg; eine eigene Bindungswirkung hat er nicht, weil die Anlage den Bestand nicht festsetzt (§ 101 Abs. 3). „In Rechnung“ zählt
+   allein der Bestand laut Jahresabschluss 2026 (§§ 118, 120).
+2. *Was zählt zur Deckung?* Nach § 98 Abs. 3 Nr. 1 KVG und §§ 23, 24 KomHVO zählen die ordentliche und (nachrangig) die
+   außerordentliche Ergebnisrücklage. Sonderrücklagen „für andere Zwecke“ werden nach § 22 Satz 3 KomHVO „vorrangig zu § 23“, also
+   vor dem Haushaltsausgleich, gebildet; § 23 sieht ihren Einsatz zum Ausgleich nicht vor. Die Fußnote auf S. 769, nach der auch die
+   Sonderrücklage für Investitionen (2.168,2 TEUR) „zum Haushaltsausgleich zur Verfügung“ stehe, ist damit nach dieser Lesart nicht
+   gedeckt; zulässig wäre allenfalls, die Zweckbindung durch Beschluss aufzuheben (nicht geregelt, nicht geprüft). Der Vorbericht
+   (S. 92) setzt sie im Übrigen für Investitionen ein. Für das Ergebnis ist das ohne Bedeutung, weil auch die Summe nicht reicht.
+3. *Folgen der Abweichung:* Vorbericht und Übersicht sind beide Pflichtbeilagen (§ 1 Abs. 2 Nr. 1 und 3 KomHVO); der Vorbericht
+   muss die Entwicklung des Eigenkapitals darstellen (§ 6 Nr. 1). Zwei Pflichtbestandteile nennen also für dieselbe Größe zum selben
+   Stichtag verschiedene Beträge. Die Ermächtigungen der Satzung (Ergebnis- und Finanzplan, Kredit, VE, Umlagehebesatz) hängen nicht an der
+   Anlage. Die Abweichung macht die Satzung nach dieser Lesart nicht unwirksam, ist aber ein Mangel der Beratungsunterlage: Der
+   Kreistag soll auf zwei verschiedenen Rücklagenständen beschließen. Naheliegend ist eine Berichtigung (Austauschblatt oder
+   Erklärung der Verwaltung) vor dem Beschluss am 09.12.2026. Eine ausdrückliche Korrekturpflicht für Anlagen regeln weder KVG noch
+   KomHVO.
+4. *Rolle der Kommunalaufsicht:* Das Landesverwaltungsamt erhält die Satzung (§ 102 Abs. 1), kann Auskunft und Unterlagen verlangen
+   (§ 145) und rechtswidrige Beschlüsse beanstanden (§ 146). Anlass dafür ist eher die fehlende Konsolidierung (5.2) als die
+   Zahlendifferenz selbst. Wie das Landesverwaltungsamt solche Abweichungen behandelt (Erlasse, Genehmigungspraxis), ist nicht geprüft
+   (P-R10).
+
+**Offene Frage an die Kämmerei (Vorschlag):** Woraus ergeben sich die 24.600,0 TEUR auf S. 769, und welcher Wert gilt?
+
+### 5.4 Sondervermögen Infrastruktur: Förderfähigkeit bereits geplanter Vorhaben, Förderquote, Kredite
+> Auf Anfrage von T10 (03.12.2026). Einstufung R, kein Rechtsgutachten. Wortlaut: `docs/recht/WORTLAUT_AUSZUEGE.md`.
+
+**Kernaussage:** Das Recht verbietet nicht, Vorhaben, die schon in früheren Haushalten geplant waren, jetzt aus dem
+Sondervermögen zu finanzieren. Die Grenze ist der Maßnahmebeginn: Vorhaben, die **vor dem 01.01.2025 begonnen** wurden, sind
+nicht förderfähig, außer als selbständiger Abschnitt. Eine Zusätzlichkeitspflicht gibt es für die Kommune nicht; Art. 143h GG
+misst Zusätzlichkeit nur an der Investitionsquote im Bundeshaushalt. Das kommunale Pauschalbudget wird ohne Eigenanteil bis zu
+seiner Höhe erstattet. Ob die Umfinanzierung politisch eine „Sanierung“ des Kreishaushalts ist, ist eine Bewertung, keine
+Rechtsfrage.
+
+**Normen und Befund:**
+| Frage | Norm | Inhalt | Status |
+|---|---|---|---|
+| Stichtag Maßnahmebeginn | § 4 Abs. 1 LuKIFG (R-Q17) | finanzierbar, „sofern sie nicht vor dem 1. Januar 2025 begonnen wurden“; gilt auch für selbständige Abschnitte eines vor dem 01.01.2025 begonnenen Vorhabens | ✔ |
+| Vorhaben, die vor Inkrafttreten des Landesgesetzes (01.01.2026) begonnen wurden | § 9 Abs. 1 Satz 2 Infra-SVG (R-Q16) | Anzeige bei der IB LSA „unverzüglich nach Inkrafttreten“ nachzuholen; das Gesetz setzt solche Vorhaben also als förderfähig voraus | ✔ |
+| Zusätzlichkeit, Verbot der Umfinanzierung | Art. 143h Abs. 1 Satz 2 GG (R-Q18); LuKIFG, Infra-SVG | Zusätzlichkeit „liegt vor, wenn im jeweiligen Haushaltsjahr eine angemessene Investitionsquote im Bundeshaushalt erreicht wird“; LuKIFG und Infra-SVG enthalten keine Zusätzlichkeitsklausel und kein Umfinanzierungsverbot für Kommunen (Wortsuche „zusätzlich“ im LuKIFG ohne Treffer) | ✔ |
+| Förderquote, Eigenanteil (Kommunalarm) | § 3 Abs. 2, § 7 Abs. 3–4 Infra-SVG | Pauschales Budget „zur freien Verwendung innerhalb der Vorgaben“; maßnahmenbezogene Erstattungen bis zur Höhe des Budgets; ein Eigenanteil ist nicht vorgesehen. Budget Saalekreis laut Anlage: **56.752.675 €** | ✔ |
+| Förderquote (Landesarm, Zuwendungen an Dritte) | § 6 Satz 1 Infra-SVG | Zuwendungen aus Landesmitteln „als Vollfinanzierung“ zulässig | ✔ |
+| Eigenanteile anderer Bundesprogramme | § 4a LuKIFG | SV-Mittel dürfen Eigenanteile vollständig ersetzen, sofern keine Überförderung | ✔ |
+| Auszahlung | § 11 Abs. 1 Infra-SVG | Erstattung auf Nachweis für Ausgaben, „die bereits fällig sind oder deren Fälligkeit innerhalb von drei Monaten bevorsteht“; Voraussetzung Bewilligung nach § 9 Abs. 4 | ✔ |
+| Förderbereiche, Mindestvolumen | § 3 Abs. 1, 5 LuKIFG | u. a. Verkehrs-, Bildungs-, Betreuungsinfrastruktur, Digitalisierung; mindestens 50.000 € Investitionsvolumen | ✔ |
+| Vorläufige Haushaltsführung | § 14 Infra-SVG | SV-Investitionen auch ohne beschlossenen Haushalt, wenn die Vertretung beschließt | ✔ |
+| Kreditaufnahme | § 108 Abs. 1, § 99 Abs. 5 KVG LSA (R-Q01 S. 64 und 59, unverändert laut R-Q14) | Kredite nur für Investitionen, Investitionsfördermaßnahmen und Umschuldung, und nur, wenn eine andere Finanzierung nicht möglich oder wirtschaftlich unzweckmäßig ist | ✔ |
+
+**Einstufung R:**
+1. *Refinanzierung früherer Auszahlungen:* Übersteigen die SV-Zuweisungen 2026–2029 die Auszahlungen einer Maßnahme im selben
+   Zeitraum (Beispiele laut T10: Anlage 3, `HH2027_T1`, S. 106–112), werden offenbar Auszahlungen aus 2025 oder früher erstattet.
+   Das ist nach § 4 Abs. 1 LuKIFG zulässig, soweit die Maßnahme 2025 oder später begonnen wurde. Für Maßnahmen mit Beginn vor 2025
+   (z. B. eine Laufzeit „2023–2027“) ist es nur für einen selbständigen Abschnitt zulässig. Ob § 11 Abs. 1 Infra-SVG die Erstattung
+   bereits bezahlter Ausgaben deckt („bereits fällig“), ist nach dem Wortlaut wahrscheinlich, aber nicht sicher; maßgeblich sind die
+   Verwaltungsvereinbarung und die Förderpraxis der IB LSA (P-R13). Den Maßnahmebeginn je Vorhaben nennt der Plan nicht; das ist
+   eine Frage an die Kämmerei.
+2. *Kredite und SV-Mittel:* SV-Mittel sind Investitionsmittel (§ 8 Abs. 1 Infra-SVG). Sie ersetzen Eigenmittel oder Kredite für
+   Investitionen. Wegen § 99 Abs. 5 KVG LSA muss der Landkreis vorrangig sie statt Krediten einsetzen. Konsumtive Aufwendungen
+   dürfen weder mit SV-Mitteln noch mit Investitionskrediten bezahlt werden. Eine Entlastung des Ergebnishaushalts entsteht nur
+   mittelbar: Eigenmittel und Liquidität, die sonst in Investitionen geflossen wären, bleiben verfügbar, und Zinsen für vermiedene
+   Kredite entfallen.
+3. *Nicht geprüft:* die Verwaltungsvereinbarung Bund–Länder zum LuKIFG, die Förderhinweise der IB LSA und die bilanzielle Behandlung
+   der Zuweisungen (Sonderposten) im Ergebnishaushalt.

@@ -49,3 +49,10 @@ B47,Umlagegrundlage SKZ Gemeindeanteil Einkommensteuer (alle Gemeinden),2026,726
 B48,Umlagegrundlage SKZ Gemeindeanteil Einkommensteuer (alle Gemeinden),2027,77920390,EUR,HH2027_ANL3,3,Fakt,vorläufig (StaLa 28.09.2026)
 B49,Umlagegrundlage SKZ Gemeindeanteil Umsatzsteuer (alle Gemeinden),2026,14619354,EUR,HH2027_ANL3,3,Fakt,
 B50,Umlagegrundlage SKZ Gemeindeanteil Umsatzsteuer (alle Gemeinden),2027,15453271,EUR,HH2027_ANL3,3,Fakt,vorläufig (StaLa 28.09.2026)
+B51,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2019,-8502.1,TEUR,HH2027_ANL3_ANH2,1,Fakt,Prüfung § 99 Abs. 3 KVG LSA (Abschnitt 6a)
+B52,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2020,12578.9,TEUR,HH2027_ANL3_ANH2,1,Fakt,
+B53,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2021,-9778.9,TEUR,HH2027_ANL3_ANH2,1,Fakt,
+B54,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2022,19081.5,TEUR,HH2027_ANL3_ANH2,1,Fakt,
+B55,Saldo lfd. Verwaltungstätigkeit Leuna (Ist),2024,25331.4,TEUR,HH2027_ANL3_ANH2,1,Fakt,
+B56,Saldo lfd. Verwaltungstätigkeit Leuna (Plan),2026,-21651.5,TEUR,HH2027_ANL3_ANH2,1,Fakt,
+B57,Aussage Abwägung: keine Gemeinde 2019–2027 mit weniger als drei ausgeglichenen Salden,2027,,Text,HH2027_ANL3,15,Fakt,Abschnitt 3.2.1; von T7 nachgezählt (Minimum 3: Farnstädt; Teutschenthal)

@@ -16,7 +16,12 @@ inkl. Zeitversatz und Rückkopplungen über den Finanzausgleich LSA. Erklärung,
   Gewerbesteuerumlage, Finanzkraftumlage 2018–2025)
 - Normen: FAG §§ 12, 14, 15, 19 (R-Q02, selbst nachgelesen), § 6 GemFinRefG (gesetze-im-internet.de, XML)
 
+## Nachtrag 03.12.2026 nachmittags (Auftrag P über Koordinator)
+- Bericht um § 99 Abs. 3 KVG LSA n. F. (G v. 17.12.2025, R-Q14) ergänzt: Normzeile in Abschnitt 3, neuer Abschnitt 6a
+  (Prüfung der Mindestausstattung in Anl. 3 nachgezählt; Leuna 4 von 9 ausgeglichenen Salden 2019–2027), Belege B51–B57
+
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
+- BEF-T7-05 Anh. 2 Bad Lauchstädt Ist 2025 „1.530.4“ (Druckfehler, ohne Einfluss auf die Zählung)
 - BEF-T7-01 Saldo lfd. VT Leuna 2023: Anh. 2 176.308,1 TEUR vs. Leuna-Schreiben 176.322.141,95 EUR
 - BEF-T7-02 Druckfehler Anl. 3: S. 7 „Mio. EUR“ statt TEUR; S. 9 „TEUR“ statt Mio. EUR
 - BEF-T7-03 Anl. 3 Anh. 1 S. 5–7 leer; keine Hebesatz-Tabelle je Gemeinde enthalten

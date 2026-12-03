@@ -366,6 +366,22 @@ def befunde_quelle(con):
                 out.append(_r("Befund Quelle", f"{txt} {j}: Produktblatt S. {s1} ≠ Vorbericht S. {s2}", False,
                               f"Produktblatt {abs(x[0]):,.2f} / Vorbericht {abs(y[0]):,.2f} (Befund T3)".replace(",", "X")
                               .replace(".", ",").replace("X", "."), dokument_id="HH2027_T1", seite=s1))
+    # Befund 5 T3: Vorbericht S. 81 (Jugendhilfe) gegen Produktblätter, alle Jahre
+    for (s2, k2, s1, k1, txt) in (
+            (81, "Hilfen zur Erziehung - minderjährige%Pflegekinder: Aufwendungen", 645, "Aufwendungen - Pflegekinder - minderjährig",
+             "Pflegekinder minderjährig"),
+            (81, "Hilfen für junge Volljährige%Pflegekinder: Aufwendungen", 652, "Aufwendungen - Pflegekinder - volljährig",
+             "Pflegekinder volljährig"),
+            (81, "Inobhutnahmen%in Pflegefamilien: Aufwendungen", 655, "Aufwendungen - Inobhutnahmen in Pflegefamilien",
+             "Inobhutnahme in Pflegefamilien"),
+            (81, "Inobhutnahmen%im Heim: Aufwendungen", 655, "Aufwendungen - Inobhutnahmen in Einrichtungen",
+             "Inobhutnahme im Heim/Einrichtungen")):
+        for (j,) in con.execute("SELECT DISTINCT jahr FROM kennzahl WHERE seite=? AND kennzahl LIKE ? ORDER BY jahr", (s1, k1)):
+            x, y = kz(s1, k1, j), kz(s2, k2, j)
+            if x and y and abs(abs(x[0]) - abs(y[0])) > 0.5:
+                out.append(_r("Befund Quelle", f"{txt} {j}: Produktblatt S. {s1} ≠ Vorbericht S. {s2}", False,
+                              f"Aufwand Produktblatt {abs(x[0]):,.0f} € / Vorbericht {abs(y[0]):,.0f} € (Befund T3)".replace(",", ".")
+                              , dokument_id="HH2027_T1", seite=s1))
     # Annahme: Anl. 3 Anh. 2 nennt keine Einheit auf der Seite; Größenordnung und Vorlage sprechen für TEUR
     n = con.execute("SELECT COUNT(*), MIN(seite) FROM gemeinde_wert WHERE einheit='TEUR'").fetchone()
     out.append(_r("Annahme", "Anl. 3 Anh. 2 Gemeindewerte: Einheit TEUR", False,

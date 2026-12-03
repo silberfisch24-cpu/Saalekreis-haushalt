@@ -15,6 +15,8 @@ Grundsätze
   - Zeitreihe: je Haushaltsjahr der Wert aus dem jüngsten Plan, Vorrang Ergebnis vor Ansatz vor Finanzplanung.
   - zaehlt_in_summe = nein, wenn der Betrag schon in einer anderen Zeile steckt (z. B. Zuweisung innerhalb eines
     freiwilligen Produkts, dessen Zuschussbedarf schon gezählt ist). Summen nur über zaehlt_in_summe = ja.
+  - in_summe_mittelbar = ja für Summen der Ansicht „mittelbar“; mittelbare Zeilen haben immer zaehlt_in_summe = nein,
+    damit sie nie mit den direkten Zahlungen zusammen summiert werden.
   - zeitreihe = ja markiert genau die Zeile, die für Haushaltsjahr, Posten und Gemeinde gilt (Absprache T2).
   - in_summe_freiwillig = ja für die Summe „freiwillige Leistungen“ (Standort und kreisweit); Mischnutzung und
     Investitions-Eigenanteil stehen außerhalb dieser Summe.
@@ -54,7 +56,7 @@ SONDEREFFEKTE = [
 
 FELDER = ['planjahr', 'haushaltsjahr', 'wertart', 'richtung', 'kategorie', 'aufgabenart', 'gemeinde', 'aufteilung',
           'produkt_nr', 'sachkonto', 'massnahme_nr', 'bezeichnung', 'betrag_eur', 'zaehlt_in_summe', 'in_summe_freiwillig',
-          'zeitreihe', 'sicherheit', 'methode', 'dokument_id', 'seite', 'beleg']
+          'zeitreihe', 'in_summe_mittelbar', 'sicherheit', 'methode', 'dokument_id', 'seite', 'beleg']
 
 
 def lies(name, delim='|'):
@@ -116,6 +118,12 @@ def main():
             if len(set(se)) > 1:
                 z['beleg'] = (z['beleg'] + '; ' if z['beleg'] else '') + 'Seiten ' + ', '.join(str(x) for x in sorted(set(se)))
             z['seite'] = min(se) if se else ''
+            # mittelbar: eigenes Summenfeld; nie mit den direkten Zahlungen summieren (Prüfung P zu PR #55)
+            if z['richtung'] == 'mittelbar':
+                z['in_summe_mittelbar'] = z['zaehlt_in_summe']
+                z['zaehlt_in_summe'] = 'nein'
+            else:
+                z['in_summe_mittelbar'] = 'nein'
             z['in_summe_freiwillig'] = 'ja' if (z['zaehlt_in_summe'] == 'ja' and (
                 z['kategorie'] in ('freiwillig_standort', 'freiwillig_kreisweit') or
                 (z['richtung'] == 'an_gemeinde' and z['aufgabenart'] == 'freiwillig'))) else 'nein'
@@ -297,8 +305,8 @@ def main():
         # Anlagenzeilen mit Ortsangabe außerhalb der Standortprodukte (z. B. Kreisstraßen, Verwaltungsgebäude)
         produkte_mit_ort = direkt | set(standort)
         ueber = {r['schluessel']: r for r in lies('zuordnung_mittelbar.csv') if r['objekt_typ'] == 'anlage_zeile'}
-        for zid, an, p, sk, m, bez, bem, se, gems, rang in c.execute(
-                "SELECT a.zeile_id, a.anlage, a.produkt_nr, a.sachkonto, a.massnahme_nr, a.bezeichnung, a.bemerkung, a.seite, v.gemeinde, "
+        for zid, an, p, sk, m, bez, bem, ktx, se, gems, rang in c.execute(
+                "SELECT a.zeile_id, a.anlage, a.produkt_nr, a.sachkonto, a.massnahme_nr, a.bezeichnung, a.bemerkung, a.kontext, a.seite, v.gemeinde, "
                 "(SELECT GROUP_CONCAT(DISTINCT z.art) FROM ort_zuordnung z WHERE z.objekt_typ='anlage_zeile' "
                 " AND z.objekt_id=CAST(a.zeile_id AS TEXT)) FROM anlage_zeile a JOIN v_ort_objekt v ON v.objekt_typ='anlage_zeile' "
                 "AND v.objekt_id=CAST(a.zeile_id AS TEXT) WHERE a.zeilentyp='Detail' AND v.gemeinde <> 'offen' "
@@ -315,7 +323,8 @@ def main():
                 liste, ant, sich = [u['gemeinde']], float(u['anteil']), u['sicherheit']
                 belegtext = f"{u['beleg_dokument']} S. {u['beleg_seite']}: {u['begruendung']}"
             # Kostenanteile des Landkreises an Regenwasserkanälen der Gemeinden oder Abwasserverbände (Kreisstraßenbau)
-            rw = (sk or '') in ('014100', '522100') and bool(re.search(r'RW-(Kanal|Einleitung)', f"{bez} {bem or ''}"))
+            rw = (sk or '') in ('014100', '522100') and (bool(re.search(r'RW-(Kanal|Einleitung)', f"{bez} {bem or ''}"))
+                                                         or ('Unterhaltung RW-Kanal' in (ktx or '') and 'Decke' not in (bez or '')))  # Zeile 240 mischt RW-Kanal und Deckenbau
             kat_a = 'mittelbar_rw_kanal' if rw else 'mittelbar_anlage'
             sk_ = sk or ''
             # Einzahlung: Zuweisungen (2…, außer 231… an Gemeinden) und Finanzierungsanteile Dritter („096200H Anteil …“,
@@ -376,7 +385,7 @@ def main():
     for _, z in bester.values():
         z['zeitreihe'] = 'ja'
     schreib('gemeinde_transfer.csv', FELDER, zeilen)
-    reihe = [z for z in zeilen if z['zeitreihe'] == 'ja' and z['zaehlt_in_summe'] == 'ja']
+    reihe = [z for z in zeilen if z['zeitreihe'] == 'ja' and 'ja' in (z['zaehlt_in_summe'], z['in_summe_mittelbar'])]
     jahre_alle = sorted({int(z['haushaltsjahr']) for z in reihe})
     wertart_j = {}
     for z in reihe:

@@ -17,10 +17,10 @@
 | an_gemeinde | erstattung | 8.545.164 | 9.266.400 | 9.377.400 | 9.507.400 | 9.672.400 | 9.567.400 | 55.936.164 |
 | an_gemeinde | invest_zuweisung | 2.993.618 | 1.817.000 | 1.010.000 | 1.045.000 | 570.000 | 605.000 | 8.040.618 |
 | an_gemeinde | lfd_zuweisung | 37.902.235 | 40.490.100 | 40.235.900 | 40.723.400 | 41.869.400 | 43.159.600 | 244.380.635 |
-| mittelbar | mittelbar_anlage | – | 5.881.700 | 8.508.400 | 15.011.200 | 12.116.400 | 4.087.400 | 45.605.100 |
+| mittelbar | mittelbar_anlage | – | 5.879.700 | 8.506.400 | 15.009.200 | 12.114.400 | 4.085.400 | 45.595.100 |
 | mittelbar | mittelbar_invest | – | 70.400 | 4.400.100 | 10.796.000 | 9.956.000 | 1.100.000 | 26.322.500 |
 | mittelbar | mittelbar_linie5 | 2.383.065 | 2.844.300 | 2.891.000 | 3.204.000 | 3.335.000 | 2.999.000 | 17.656.365 |
-| mittelbar | mittelbar_rw_kanal | – | 1.351.000 | 1.424.000 | 2.000 | 2.000 | 2.000 | 2.781.000 |
+| mittelbar | mittelbar_rw_kanal | – | 1.353.000 | 1.426.000 | 4.000 | 4.000 | 4.000 | 2.791.000 |
 | mittelbar | mittelbar_standort | 18.204.623 | 17.936.100 | 19.908.800 | 15.531.200 | 14.560.700 | 15.005.700 | 101.147.123 |
 | von_gemeinde | erstattung_von_gemeinde | 2.305.995 | 1.938.900 | 2.023.800 | 2.015.000 | 2.011.200 | 2.011.200 | 12.306.095 |
 | von_gemeinde | zuweisung_von_gemeinde | 292 | 300 | 6.300 | 300 | 300 | 300 | 7.792 |
@@ -129,8 +129,8 @@ Getrennt von den direkten Zahlungen (Abschnitte 1–3). Es sind überwiegend Pfl
 |---|---:|---:|---:|---:|---:|---:|
 | mittelbar_standort | 18.204.623 | 17.936.100 | 19.908.800 | 15.531.200 | 14.560.700 | 15.005.700 |
 | mittelbar_invest | – | 70.400 | 4.400.100 | 10.796.000 | 9.956.000 | 1.100.000 |
-| mittelbar_anlage | – | 5.881.700 | 8.508.400 | 15.011.200 | 12.116.400 | 4.087.400 |
-| mittelbar_rw_kanal | – | 1.351.000 | 1.424.000 | 2.000 | 2.000 | 2.000 |
+| mittelbar_anlage | – | 5.879.700 | 8.506.400 | 15.009.200 | 12.114.400 | 4.085.400 |
+| mittelbar_rw_kanal | – | 1.353.000 | 1.426.000 | 4.000 | 4.000 | 4.000 |
 | mittelbar_linie5 | 2.383.065 | 2.844.300 | 2.891.000 | 3.204.000 | 3.335.000 | 2.999.000 |
 
 **Linie 5: Schlüssel und Ergebnis 2027 (Schätzung)**
@@ -150,7 +150,7 @@ Regel: Ein Jahr weicht um mehr als 50 % und mehr als 100 TEUR vom Median der Rei
 
 | Ebene | Gemeinde | Kategorie | Posten | Jahr | Wertart | Betrag | Median | Abweichung |
 |---|---|---|---|---|---|---:|---:|---:|
-| Gemeinde und Kategorie | Salzatal | mittelbar_anlage |  | 2029 | Finanzplanung | 4.752.000 | 184.500 | 2476 % |
+| Gemeinde und Kategorie | Salzatal | mittelbar_anlage |  | 2029 | Finanzplanung | 4.750.000 | 182.500 | 2503 % |
 | Gemeinde und Kategorie | Merseburg | mittelbar_anlage |  | 2028 | Finanzplanung | 4.365.200 | 694.950 | 528 % |
 | Gemeinde und Kategorie | Merseburg | mittelbar_invest |  | 2028 | Finanzplanung | 3.800.000 | 400.000 | 850 % |
 | Gemeinde und Kategorie | Teutschenthal | mittelbar_anlage |  | 2028 | Finanzplanung | 3.585.100 | 1.118.300 | 221 % |
@@ -166,7 +166,7 @@ Regel: Ein Jahr weicht um mehr als 50 % und mehr als 100 TEUR vom Median der Rei
 | Gemeinde und Kategorie | Wettin-Löbejün | mittelbar_invest |  | 2027 | Ansatz | 1.409.600 | 50.500 | 2691 % |
 | Gemeinde und Kategorie | Braunsbedra | mittelbar_standort |  | 2026 | Ansatz | 1.744.000 | 729.600 | 139 % |
 | Gemeinde und Kategorie | Wettin-Löbejün | mittelbar_invest |  | 2026 | Ansatz | -913.900 | 50.500 | -1910 % |
-| Gemeinde und Kategorie | Salzatal | mittelbar_anlage |  | 2028 | Finanzplanung | 1.127.000 | 184.500 | 511 % |
+| Gemeinde und Kategorie | Salzatal | mittelbar_anlage |  | 2028 | Finanzplanung | 1.125.000 | 182.500 | 516 % |
 | Gemeinde und Kategorie | Petersberg | mittelbar_anlage |  | 2028 | Finanzplanung | 1.865.200 | 960.800 | 94 % |
 | Gemeinde und Kategorie | Mücheln | mittelbar_anlage |  | 2028 | Finanzplanung | 1.022.000 | 133.200 | 667 % |
 | Gemeinde und Kategorie | Teutschenthal | mittelbar_anlage |  | 2029 | Finanzplanung | 250.000 | 1.118.300 | -78 % |
@@ -208,7 +208,7 @@ Regel: Ein Jahr weicht um mehr als 50 % und mehr als 100 TEUR vom Median der Rei
 | Gemeinde und Kategorie | Leuna | mittelbar_anlage |  | 2028 | Finanzplanung | 34.450 | 254.450 | -86 % |
 | Gemeinde und Kategorie | Petersberg | mittelbar_invest |  | 2026 | Ansatz | 220.000 | 20.000 | 1000 % |
 | Gemeinde und Kategorie | Leuna | mittelbar_anlage |  | 2029 | Finanzplanung | 64.450 | 254.450 | -75 % |
-| Gemeinde und Kategorie | Salzatal | mittelbar_anlage |  | 2026 | Ansatz | 32.000 | 184.500 | -83 % |
+| Gemeinde und Kategorie | Salzatal | mittelbar_anlage |  | 2026 | Ansatz | 30.000 | 182.500 | -84 % |
 | Gemeinde und Kategorie | Schkopau | mittelbar_anlage |  | 2026 | Ansatz | 75.500 | 225.500 | -67 % |
 | Gemeinde und Kategorie | Schkopau | mittelbar_anlage |  | 2029 | Finanzplanung | 350.500 | 225.500 | 55 % |
 | Gemeinde und Kategorie | Mücheln | mittelbar_anlage |  | 2030 | Finanzplanung | 8.500 | 133.200 | -94 % |

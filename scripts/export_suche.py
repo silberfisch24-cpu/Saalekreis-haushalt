@@ -4,7 +4,7 @@ Schreibt zwei JSON-Dateien in <outdir>:
   daten.json   Struktur und Zahlen: Teilhaushalte, Ämter, Produkte (inkl. Produktinfos), Planzeilen mit
                Zeitreihe 2025–2030 und VE, Anlagenzeilen, Stellen, Kennzahlen, Änderungen zum Entwurf, Prüfungen
                sowie (nur lesend aus analysen/) Personal je Amt/Produkt (Auswertung T4), Schwerpunkt Jugendhilfe (Auswertung T3)
-               Wirkungsmodell Leuna/Kreisumlage (Auswertung T7) freiwillige Leistungen (Einstufung T5) und Textbausteine je Ebene (T8)
+               Wirkungsmodell Leuna/Kreisumlage (Auswertung T7) freiwillige Leistungen (Einstufung T5) Textbausteine je Ebene (T8) und Hauptbefunde (T9)
   seiten.json  Seitentexte (Textebene der PDFs, ohne OCR-Hilfsfassung) für die Volltextsuche
 
 Jede Zahl behält ihren Beleg (dokument_id, seite).
@@ -67,6 +67,12 @@ def freiwillig():
 def bericht():
     """Textbausteine T8 je Ebene (analysen/gesamtbericht/out/bericht_atlas.json), unverändert übernommen."""
     f = ROOT / "analysen" / "gesamtbericht" / "out" / "bericht_atlas.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def hauptbefunde():
+    """Hauptbefund-Analysen T9 (analysen/hauptbefunde/out/hauptbefunde_atlas.json), unverändert übernommen."""
+    f = ROOT / "analysen" / "hauptbefunde" / "out" / "hauptbefunde_atlas.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
 
 
@@ -166,7 +172,7 @@ def main(outdir):
     daten = dict(stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
-                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), bericht=bericht())
+                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), bericht=bericht(), hauptbefunde=hauptbefunde())
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     seiten = q("""SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND length(trim(text)) > 0
                   ORDER BY dokument_id, seite""")

@@ -31,6 +31,7 @@ Der Haushalt 2027 ist **nach Plan nicht ausgeglichen**. Dem Defizit von **35,0 M
 
 - Die Verwaltung: Der Ausgleich „wäre … zunächst nicht vollständig gesichert“ (S. 26). Ziel sei, den Haushalt „durch Konsolidierungsmaßnahmen, einer sparsamen Bewirtschaftung der Haushaltsmittel und der noch vorhandenen ordentlichen Rücklage“ im Jahresergebnis auszugleichen (S. 92). Beträge für die Konsolidierungsmaßnahmen nennt der Plan nicht.
 - 2027 ist keine allgemeine Deckungsreserve veranschlagt (S. 92).
+- Für die Folgejahre schreibt die Verwaltung: Der Haushaltsausgleich (mit Inanspruchnahme Rücklage) ist „ab dem HHJ 2028 nicht mehr gegeben“ (S. 94).
 - Vom Entwurf zur Vorlage stieg das Defizit von 30.823,2 auf 35.019,9 TEUR (−4.196,7 TEUR), vor allem durch die Kreisumlage (−6.045,3 TEUR nach den vorläufigen Steuerkraftzahlen) (HH2027_ANL2 S. 1).
 
 ## 2 Treiber

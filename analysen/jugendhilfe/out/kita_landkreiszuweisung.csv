@@ -1,0 +1,38 @@
+jahr,art,betrag_eur,planjahr_quelle,planstand,fassung,dokument_id,seite
+2017,Ist,10113673.0,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),62
+2018,Ist,10258591.0,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),62
+2018,Ist,10258591.0,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),60
+2019,Ist,11095571.0,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),62
+2019,Ist,11095571.0,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),60
+2020,Ist,11670793.0,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),62
+2020,Ist,11670793.0,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),60
+2021,Ansatz,11746200.0,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),62
+2021,Stand 31.05.,12000979.0,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),62
+2021,Ist,12000979.0,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),60
+2021,Ist,12000978.72,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,68
+2022,Ansatz,12558000.0,2022,Stand nicht angegeben,Teilextrakt,raw/text/2022_plan.txt (Teilextrakt),62
+2022,Ansatz,12558000.0,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),60
+2022,Ist,11996903.52,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,68
+2022,Ist,11996903.52,2026,Beschluss,PDF (DB),HH2026_T1,72
+2023,Ansatz,12695400.0,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),60
+2023,Ist,12855217.56,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,68
+2023,Ist,12855217.56,2026,Beschluss,PDF (DB),HH2026_T1,72
+2024,Ansatz,12888000.0,2023,Stand nicht angegeben,Teilextrakt,raw/text/2023_plan.txt (Teilextrakt),60
+2024,Stand 30.10.,13421964.96,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,68
+2024,Ist,13421964.96,2026,Beschluss,PDF (DB),HH2026_T1,72
+2025,Ansatz,14103000.0,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,68
+2025,Ansatz,13633000.0,2026,Beschluss,PDF (DB),HH2026_T1,72
+2025,Ansatz [R] Konten,13633000.0,2026,Beschluss,PDF (DB),HH2026_T1,637/638
+2026,Finanzplanung,14808000.0,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,68
+2026,Ansatz,14449000.0,2026,Beschluss,PDF (DB),HH2026_T1,72
+2026,Ansatz [R] Konten,14449000.0,2026,Beschluss,PDF (DB),HH2026_T1,637/638
+2026,Ansatz [R] Konten,14449000.0,2027,Vorlage,PDF (DB),HH2027_T1,629/630
+2027,Finanzplanung,15549000.0,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,68
+2027,Finanzplanung [R] Konten,15316000.0,2026,Beschluss,PDF (DB),HH2026_T1,637/638
+2027,Ansatz [R] Konten,14103000.0,2027,Vorlage,PDF (DB),HH2027_T1,629/630
+2028,Finanzplanung,16327000.0,2025,Beschluss,PDF,REG_2025_Beschluss_HH_Plan_Teil_I,68
+2028,Finanzplanung [R] Konten,16234000.0,2026,Beschluss,PDF (DB),HH2026_T1,637/638
+2028,Finanzplanung [R] Konten,14600000.0,2027,Vorlage,PDF (DB),HH2027_T1,629/630
+2029,Finanzplanung [R] Konten,17208000.0,2026,Beschluss,PDF (DB),HH2026_T1,637/638
+2029,Finanzplanung [R] Konten,15111000.0,2027,Vorlage,PDF (DB),HH2027_T1,629/630
+2030,Finanzplanung [R] Konten,15640000.0,2027,Vorlage,PDF (DB),HH2027_T1,629/630

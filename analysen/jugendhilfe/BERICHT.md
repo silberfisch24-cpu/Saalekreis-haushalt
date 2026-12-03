@@ -1,13 +1,16 @@
 # Jugendhilfe im Haushalt 2027 (Teilhaushalt 07 Jugend)
 
 > **Stand:** 03.12.2026 · Thread „T3 – Analyse Jugendhilfe“ · Grundlage: `db/haushalt.sqlite` auf `main`, Haushaltsplan 2027
-> als **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Ausgewertet werden nur die Vergleichsspalten des Plans 2027: Ergebnis 2025,
-> Ansatz 2026, Ansatz 2027 und Finanzplanung 2028 bis 2030 (E-009, E-007). Pläne der Vorjahre fehlen noch.
+> als **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Ausgewertet werden die Vergleichsspalten des Plans 2027 (Ergebnis 2025,
+> Ansatz 2026, Ansatz 2027, Finanzplanung 2028 bis 2030) und seit dem 03./04.12.2026 die Vorjahrespläne 2020 bis 2026 mit den
+> Nachträgen 2025 und 2026 (E-007, E-013; Abschnitt 1.1). Ältere Pläne liegen teils nur als Textfassung oder Teilextrakt vor; ihre
+> Belege tragen den Dateinamen bzw. die `dokument_id` mit diesem Vermerk. Tabellen dazu: [`TABELLEN_VORJAHRE.md`](TABELLEN_VORJAHRE.md).
 >
 > **Aufbau** nach der Mustervorlage von T8 (`/mnt/project-files/t8/MUSTERVORLAGE_ANALYSETEXT.md`): je Einheit ein Absatz in der
 > Reihenfolge Kernaussage, Treiber, Gegenbewegung, Finanzplanung, Auffälligkeit; darunter der **Faktencheck** gegen den Vorbericht.
 >
-> **Belege:** „S.“ ist die PDF-Seite in `HH2027_T1` (Haushaltsplan 2027 Teil I). Die Tabellen mit Belegspalte stehen in
+> **Belege:** „S.“ ohne Zusatz ist die PDF-Seite in `HH2027_T1` (Haushaltsplan 2027 Teil I); Belege aus anderen Plänen nennen die
+> `dokument_id`. Die Tabellen mit Belegspalte stehen in
 > [`TABELLEN.md`](TABELLEN.md); sie werden mit `auswertung.py` aus den Abfragen in `abfragen.sql` erzeugt.
 >
 > **Kennzeichnung:** Ohne Zusatz ist ein Satz ein **Fakt** aus dem Plan. **[R]** ist eine eigene Rechnung aus Planzahlen,
@@ -28,8 +31,13 @@
 2. Den Anstieg 2027 tragen vor allem mehr Fälle, nicht höhere Preise: Von 4,0 Mio. EUR Mehraufwand der Hilfen gehen rechnerisch
    3,2 Mio. EUR auf zusätzliche Fälle zurück [R]. Der Vorbericht nennt dagegen die Entgelte als maßgeblichen Grund (S. 80).
 3. Der größte Einzelposten sind die stationären Hilfen zur Erziehung mit 268 Fällen und 24,5 Mio. EUR Aufwand (S. 645).
-4. Von zwölf geprüften Aussagen der Verwaltung sind sechs bestätigt, fünf teilweise zutreffend und eine
-   nicht belegt (Abschnitt 8). Beim Abgleich mit dem Landesrecht widerspricht das Produktblatt der UMA dem eigenen Wirkungskreis nach
+4. Seit 2016 hat sich der Aufwand der zehn Hilfearten von 13,1 auf 37,3 Mio. EUR (Ist 2025) fast verdreifacht. Bis 2020 trugen
+   mehr Fälle und höhere Kosten je Fall je etwa die Hälfte, seit 2020 allein die Kosten je Fall [R]. Die Ansätze lagen in fünf von
+   sieben Jahren unter dem Ist, 2025 um 15 % (Abschnitt 1.1).
+5. Je Einwohner stieg der Aufwand der zehn Hilfearten von 70 EUR (2016) auf 206 EUR (Ist 2025); die Kosten je Fall der großen
+   Hilfearten sind in sich stimmig, auffällig sind die ambulante Eingliederungshilfe, die Inobhutnahmen und die UMA-Kennzahl
+   (Abschnitt 1.2).
+6. Von zwölf geprüften Aussagen der Verwaltung sind sieben bestätigt und fünf teilweise zutreffend (Abschnitt 8). Beim Abgleich mit dem Landesrecht widerspricht das Produktblatt der UMA dem eigenen Wirkungskreis nach
    § 1 Abs. 3 KJHG-LSA (S. 649).
 
 ## 1 Teilhaushalt 07 Jugend (gesamt)
@@ -53,6 +61,145 @@ deren Erträge um 1,9 Mio. EUR sinken (S. 623, 631) [R].
 Spielraum und vier als Pflicht mit gestaltbarem Umfang ein, nämlich 36231, 36251, 36311 und 36321 [E].
 Tabellen: TABELLEN T1 (Teilhaushalt) und T2 (Produkte; die Summe der 17 Produkte stimmt in jedem Jahr auf den Cent).
 
+## 1.1 Entwicklung seit 2016, Treffsicherheit der Planung und Entscheidungsspur 2024–2027
+
+Der Zuschussbedarf des Jugendamts (Teilbudget 07 ohne Querbudgets) ist von 32,9 Mio. EUR im Ist 2019 auf 52,4 Mio. EUR im Ist
+2025 gestiegen (+59 %; REG_2021_Entwurf_HH_Plan_Textfassung S. 60, S. 74) [R]; für 2027 sind 63,4 Mio. EUR veranschlagt (S. 74).
+Den Anstieg treiben die zehn Hilfearten der Hilfen zur Erziehung, der Eingliederungshilfe, der Hilfen für junge Volljährige und der
+Inobhutnahmen. Ihr Aufwand hat sich von 13,1 Mio. EUR im Ist 2016 auf 37,3 Mio. EUR im Ist 2025 fast verdreifacht
+(REG_2020_HH_Plan_Textfassung S. 57–60, S. 645–658) [R]. Von 2016 bis 2020 kamen 6,0 Mio. EUR des Mehraufwands aus mehr Fällen und
+5,8 Mio. EUR aus höheren Kosten je Fall, von 2020 bis 2025 kamen 12,5 Mio. EUR aus den Kosten je Fall, während die Fälle in der
+Summe gleich blieben [R]. Der größte Posten sind die stationären Hilfen zur Erziehung mit 171 Fällen und 6,4 Mio. EUR im Ist 2016
+und 247 Fällen und 19,3 Mio. EUR im Ist 2025; der Aufwand je Fall hat sich von 3.145 auf 6.525 EUR im Monat mehr als verdoppelt [R].
+Gegenläufig sinken seit 2021 die ambulanten Hilfen zur Erziehung von 333 auf 265 Fälle und seit 2020 die stationären
+Eingliederungshilfen von 39 auf 31 Fälle (REG_2025_Beschluss_HH_Plan_Teil_I S. 72, 73; S. 645, 658). Auffällig [Muster]: Die
+Ansätze für die zehn Hilfearten lagen in fünf von sieben Jahren unter dem Ist, 2024 um 9 % und 2025 um 15 %; der Zuschuss des
+Teilbudgets lag 2022 und 2023 unter, 2024 und 2025 je 5 % über dem Ansatz [R].
+
+**Ansatz im Plan des Jahres und Ist**
+
+<!-- VORJAHRE:planist -->
+![Jugendhilfe: Ansatz im Plan des Jahres und Ist](out/grafiken/plan_ist_jugendhilfe.svg)
+
+Mio. EUR. Ansatz = Ansatz im Haushaltsplan des jeweiligen Jahres (Planstand in TABELLEN_VORJAHRE V1), Ist = Rechnungsergebnis laut
+späterem Plan. Hilfen = Summe der zehn Hilfearten (HzE ambulant, stationär, Pflege; junge Volljährige ambulant, stationär,
+Pflege; Inobhutnahmen in Einrichtungen und Pflegefamilien; Eingliederungshilfe ambulant und stationär) [R].
+
+| Jahr | Ansatz Hilfen | Ist Hilfen | Abweichung | Ansatz Zuschuss TB 07 | Ist Zuschuss TB 07 | Abweichung |
+|---:|---:|---:|---:|---:|---:|---:|
+| 2019 | 17,2 | 21,6 | +25 % | – | 32,9 |  |
+| 2020 | 21,1 | 24,9 | +18 % | – | 36,2 |  |
+| 2021 | 25,0 | 27,5 | +10 % | 39,3 | 39,1 | ±0 % |
+| 2022 | 28,2 | 27,3 | −3 % | 41,6 | 39,1 | −6 % |
+| 2023 | 29,9 | 29,3 | −2 % | 44,0 | 42,7 | −3 % |
+| 2024 | 29,3 | 31,8 | +9 % | 43,8 | 46,0 | +5 % |
+| 2025 | 32,4 | 37,3 | +15 % | 49,8 | 52,4 | +5 % |
+| 2026 | 37,6 | – |  | 56,3 | – |  |
+| 2027 | 46,6 | – |  | 63,4 | – |  |
+
+Belege: Ansätze Hilfen REG_2020_HH_Plan_Textfassung, REG_2021_Entwurf_HH_Plan_Textfassung, REG_2024_Beschluss_HH_Plan_Kurzfassung, REG_2025_Beschluss_HH_Plan_Teil_I, raw/text/2022_plan.txt (Teilextrakt), raw/text/2023_plan.txt (Teilextrakt) und für 2026/2027 die Produktblätter HH2026_T1 S. 653–666 und HH2027_T1 S. 645–658; Ist Hilfen wie TABELLEN_VORJAHRE V2. Zuschuss Teilbudget 07: 2021: Ansatz REG_2021_Entwurf_HH_Plan_Textfassung S. 60; 2022: Ansatz raw/text/2022_plan.txt (Teilextrakt) S. 59; 2023: Ansatz raw/text/2023_plan.txt (Teilextrakt) S. 58; 2024: Ansatz REG_2024_Beschluss_HH_Plan_Kurzfassung S. 63; 2025: Ansatz REG_2025_Beschluss_HH_Plan_Teil_I S. 65; 2026: Ansatz HH2026_T1 S. 69; 2027: Ansatz HH2027_T1 S. 74; Ist 2019: REG_2021_Entwurf_HH_Plan_Textfassung S. 60; 2020: raw/text/2022_plan.txt (Teilextrakt) S. 59; 2021: raw/text/2023_plan.txt (Teilextrakt) S. 58; 2022: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 63; 2023: REG_2025_Beschluss_HH_Plan_Teil_I S. 65; 2024: HH2026_T1 S. 69; 2025: HH2027_T1 S. 74. Der Zuschuss 2019/2020 hat keinen vergleichbaren Ansatz, weil HH 2020 nur den „Teilabschluss“ ausweist (V4).
+<!-- /VORJAHRE -->
+
+**Entscheidungsspur 2024–2027** (E-013): Für 2025 beschloss der Kreistag einen Zuschuss von 49,8 Mio. EUR
+(REG_2025_Beschluss_HH_Plan_Teil_I S. 65). Der 1. Nachtrag 2025 erhöhte ihn um 1,5 Mio. EUR auf 51,3 Mio. EUR
+(REG_2025_NT1_HH_Plan_Lesefassung S. 12), darin 2,0 Mio. EUR mehr für die stationäre Heimerziehung (HH2026_T1 S. 76); das Ist
+lag mit 52,4 Mio. EUR noch 1,1 Mio. EUR darüber (S. 74) [R]. Für 2026 beschloss der Kreistag 56,3 Mio. EUR (HH2026_T1 S. 69),
+der 1. Nachtrag 2026 erhöhte um 3,2 Mio. EUR auf 59,5 Mio. EUR, davon 1,9 Mio. EUR für die Hilfen zur Erziehung und 730 TEUR für
+die Eingliederungshilfe (HH2026_NT1 S. 12). Der Plan 2027 übernimmt den Nachtragsstand für 2026 (S. 74). Für die zehn Hilfearten
+sah die Finanzplanung des Plans 2026 im Jahr 2027 38,2 Mio. EUR vor (HH2026_T1 S. 653–666), der Plan 2027 veranschlagt
+46,6 Mio. EUR, 22 % mehr (S. 645–658) [R]. Die Ansätze wurden damit Jahr für Jahr nach oben an das Ist angepasst, und in beiden
+Jahren 2025 und 2026 war ein Nachtrag nötig.
+
+<!-- VORJAHRE:spur -->
+TEUR; Hilfen = Summe der zehn Hilfearten, HH 2026 nach Produktblättern; Ist = Rechnungsergebnis laut späterem Plan.
+
+| Plan (Planstand) | Größe | 2024 | 2025 | 2026 | 2027 | Beleg |
+|---|---|---:|---:|---:|---:|---|
+| HH2024 (Beschluss) | Hilfen | 29.315 |  |  |  | REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69, S. 70 |
+| HH2025 (Beschluss) | Hilfen | 29.200 | 32.365 |  |  | REG_2025_Beschluss_HH_Plan_Teil_I S. 72, S. 73 |
+| HH2026 (Beschluss) | Hilfen | 31.798 (Ist) | 33.465 | 37.615 | 38.227 (FP) | HH2026_T1 S. 653, S. 660, S. 663, S. 666 |
+| HH2027 (Vorlage) | Hilfen | 31.828 (Ist) | 37.269 (Ist) | 42.525 | 46.565 | HH2027_T1 S. 645, S. 652, S. 655, S. 658, S. 81 |
+| HH2024 (Beschluss) | Zuschuss Teilbudget 07 | 43.754 |  |  |  | REG_2024_Beschluss_HH_Plan_Kurzfassung S. 63 |
+| HH2025 (Beschluss) | Zuschuss Teilbudget 07 | 43.673 | 49.792 |  |  | REG_2025_Beschluss_HH_Plan_Teil_I S. 65 |
+| HH2025 (Nachtrag 1) | Zuschuss Teilbudget 07 |  | 51.322 |  |  | REG_2025_NT1_HH_Plan_Lesefassung S. 12 |
+| HH2026 (Beschluss) | Zuschuss Teilbudget 07 | 46.028 (Ist) | 51.319 | 56.311 |  | HH2026_T1 S. 69 |
+| HH2026 (Nachtrag 1) | Zuschuss Teilbudget 07 |  |  | 59.521 |  | HH2026_NT1 S. 12 |
+| HH2027 (Vorlage) | Zuschuss Teilbudget 07 |  | 52.381 (Ist) | 59.521 | 63.414 | HH2027_T1 S. 74 |
+<!-- /VORJAHRE -->
+
+*Faktencheck:* Die Aussage, solide Planansätze seien für die Hilfeprodukte nicht möglich (S. 79), steht seit dem Plan 2022 in
+jedem Vorbericht (z. B. REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70); Abschnitt 2 prüft sie jetzt gegen die Vorjahre.
+
+*Datenlage:* Die Hilfearten-Tabelle des Vorberichts gibt es in jedem Plan seit 2020 mit vier Ist- und zwei Planjahren. Seit 2021
+zählen die Fälle die im Monat laufenden Hilfen statt des Stichtags am Monatsende (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70);
+Zeitvergleiche über 2020/2021 enthalten diesen Bruch. Weichen Pläne beim gleichen Ist-Jahr voneinander ab, gilt der jüngste; die
+Abweichungen stehen in Abschnitt 12 und TABELLEN_VORJAHRE V3.
+
+## 1.2 Je Einwohner und je Fall: Normierung und Plausibilität
+
+Je Einwohner hat sich der Aufwand der zehn Hilfearten von 70 EUR im Ist 2016 auf 206 EUR im Ist 2025 fast verdreifacht; der
+Zuschussbedarf des Teilbudgets 07 (ohne Querbudgets) stieg von 179 EUR (Ist 2019) auf 289 EUR (Ist 2025) und soll 2027 355 EUR
+erreichen [R]. Die Einwohnerzahl sank in dieser Zeit nur leicht, von 185.951 auf 181.327 (−2 %; raw/text/2023_plan.txt
+(Teilextrakt) S. 31, S. 36) [R]; der Anstieg je Einwohner kommt also fast vollständig aus den Ausgaben. Treiber sind die Kosten je
+Fall: Ein Monat stationärer Hilfe zur Erziehung kostete im Ist 2016 3.145 EUR, im Ist 2025 6.525 EUR, das sind rund 78.300 EUR je
+Fall und Jahr (REG_2020_HH_Plan_Textfassung S. 57, S. 645) [R]. Die Prüfung nach fünf Regeln (Kleinzahl, gegenläufige Sprünge,
+Rangfolge stationär vor Pflege und ambulant, Stetigkeit, Planbezug) ergibt für die vier großen Hilfearten (Hilfen zur Erziehung
+ambulant, stationär, Vollzeitpflege; Eingliederungshilfe stationär) stimmige Werte: Stationär ist in jedem Jahr teurer als Pflege und
+ambulant, die Kosten je Fall steigen 2020 bis 2025 um 3 bis 13 % im Jahr, im Mittel aller zehn Hilfearten um 11 % [R].
+
+Auffällig [Muster] sind vier Punkte. Erstens steigt die ambulante Eingliederungshilfe je Fall seit 2020 um 19 % im Jahr (722 auf
+1.692 EUR im Monat), und der Ansatz 2027 setzt mit 2.258 EUR noch einmal 16 % im Jahr darauf (REG_2025_Beschluss_HH_Plan_Teil_I S. 73,
+S. 658) [R]; der Grund ist im Plan nicht genannt (Frage). Zweitens taugen die Kosten je Inobhutnahme in Einrichtungen nicht als Preis:
+Sie schwanken zwischen 1.813 und 9.715 EUR und bewegen sich in fünf von neun Jahren gegen die Fallzahl, weil der Aufwand eher an der
+Dauer der Inobhutnahmen hängt als an ihrer Zahl (TABELLEN_NORMIERUNG N4) [R]. Drittens kostet ein Monat ambulanter Hilfe zur
+Erziehung seit 2021 mehr als ein Monat Vollzeitpflege, vorher weniger; der Wechsel fällt mit der neuen Zählweise und mit sinkenden
+ambulanten Fallzahlen zusammen (333 auf 265; REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70, S. 645) [R]. Viertens passen bei den UMA
+Grundzahlen und Kennzahl nicht zusammen (S. 649): Aus 4.449.506 EUR für 65 Hilfen ergeben sich für das Ergebnis 2025 5.704 EUR je
+Hilfe und Monat, gedruckt sind 4.704 EUR, genau 1.000 EUR weniger [R]. 2025 kosteten 12 Inobhutnahmen 496.676 EUR, also 41.390 EUR
+je Inobhutnahme gegen 11.932 EUR bei 70 Inobhutnahmen im Ist 2024 (HH2026_T1 S. 657) [R]. Für das Jahr 2026 plante der Plan 2026 66
+Hilfen und 75 Inobhutnahmen, der Plan 2027 nennt für dasselbe Jahr 55 und 25, jeweils mit unveränderten Beträgen (HH2026_T1 S. 657,
+S. 649). Für den Kreishaushalt sind die UMA-Werte kaum relevant, weil das Land erstattet: 2025 kamen 4.809.851,70 EUR vom Land, das
+Produkt schloss mit −313.965,27 EUR (S. 650, 651).
+
+<!-- NORMIERUNG -->
+| Jahr | Einwohner | Zehn Hilfearten je Einwohner | Zuschuss Teilbudget 07 je Einwohner |
+|---|---:|---:|---:|
+| 2016 | 185.951 | 70 € | – |
+| 2019 | 183.815 | 117 € | 179 € |
+| 2020 | 183.434 | 136 € | 198 € |
+| 2023 | 183.974 | 159 € | 232 € |
+| 2024 | 182.451 | 174 € | 252 € |
+| 2025 | 181.327 | 206 € | 289 € |
+| 2026 Plan | 179.789 | 237 € | 331 € |
+| 2027 Plan | 178.534 | 261 € | 355 € |
+
+| Hilfeart | je Fall 2016 → 2025 | je Jahr 2020–25 | Einstufung |
+|---|---|---:|---|
+| HzE ambulant | 739 → 1.777 € je Monat | +13 % | plausibel |
+| HzE stationär | 3.145 → 6.525 € je Monat | +7 % | plausibel |
+| Vollzeitpflege Minderjährige | 868 → 1.603 € je Monat | +8 % | plausibel |
+| Junge Volljährige ambulant | 546 → 1.204 € je Monat | +10 % | nicht belastbar (Kleinzahl) – P1 Kleinzahl; P2 2020 (+19 % je Fall, −21 % Fälle); 2023 (+32 % je Fall, −17 % Fälle) |
+| Junge Volljährige stationär | 2.534 → 5.050 € je Monat | +3 % | nicht belastbar (Kleinzahl) – P1 Kleinzahl |
+| Junge Volljährige Vollzeitpflege | 983 → 1.396 € je Monat | +7 % | nicht belastbar (Kleinzahl) – P1 Kleinzahl |
+| Inobhutnahmen Einrichtung | 1.813 → 8.164 € je Fall | +23 % | auffällig – P2 2019 (−31 % je Fall, +13 % Fälle); 2020 (−26 % je Fall, +52 % Fälle); 2021 (+28 % je Fall, −46 % Fälle); 2024 (+91 % je Fall, −32 % Fälle); 2025 (−16 % je Fall, +82 % Fälle); P4 +23 % je Jahr (Mittel +11 %) |
+| Inobhutnahmen Pflegefamilie | 1.662 → 2.414 € je Fall | +16 % | nicht belastbar (Kleinzahl) – P1 Kleinzahl; P2 2017 (+30 % je Fall, −62 % Fälle); 2021 (−53 % je Fall, +67 % Fälle) |
+| Eingliederungshilfe ambulant | 622 → 1.692 € je Monat | +19 % | auffällig – P5 Ansatz 2027 +16 % je Jahr |
+| Eingliederungshilfe stationär | 5.522 → 8.323 € je Monat | +3 % | plausibel |
+
+Tabellen, Prüfregeln und Belege: [TABELLEN_NORMIERUNG.md](TABELLEN_NORMIERUNG.md) N1–N6 [R].
+<!-- /NORMIERUNG -->
+
+*Fragen an das Jugendamt:* Was treibt die Kosten je Fall der ambulanten Eingliederungshilfe? Wie lange dauern Inobhutnahmen im
+Mittel, und zählt die Fallzahl Zugänge oder laufende Fälle? Ist die UMA-Kennzahl 2025 (4.704 EUR) ein Druckfehler für 5.704 EUR,
+und warum sanken die UMA-Inobhutnahmen 2025 von 70 auf 12, ihr Aufwand aber nur um 41 % (835.260 auf 496.676 EUR) [R]?
+
+*Datenlage:* Die Einwohnerzahl steht in jedem Plan in der Tabelle „Entwicklung der Verschuldung“; alle Pläne nennen für dasselbe
+Ist-Jahr dieselbe Zahl. Für 2022 und 2023 steht in den Plänen 2025 bis 2027 derselbe Wert (183.974), der Plan 2025 nennt ihn mit
+„Stand 31.12.2022“ (REG_2025_Beschluss_HH_Plan_Teil_I S. 5, S. 30); 2023 ist also vermutlich fortgeschrieben. Nicht möglich waren
+der Zuschuss je Einwohner unter 21 Jahren und der Vergleich mit Landes- und Bundeswerten: Die Altersgliederung und die
+Kinder- und Jugendhilfestatistik (Statistisches Landesamt Sachsen-Anhalt, Destatis) liegen nicht im Repo, und die Statistikseiten
+sind aus der Cloud gesperrt. Mit einem Download über Christians Rechner lässt sich beides nachholen (TABELLEN_NORMIERUNG N2, N6).
+
 ## 2 Hilfen zur Erziehung (36331)
 
 Der Zuschussbedarf der Hilfen zur Erziehung steigt 2027 um 2,5 Mio. EUR auf 34,6 Mio. EUR (Vorjahr 32,1 Mio. EUR, +8 %; S. 648).
@@ -61,7 +208,10 @@ sowie die ambulanten Hilfen, deren Aufwand je Fall um 13 % auf 2.062 EUR im Mona
 Gegenläufig sinkt die Zahl der Kinder in Vollzeitpflege von 247 auf 218; die Entlastung von rechnerisch 545 TEUR wird durch
 höhere Kosten je Pflegekind fast aufgezehrt, sodass der Aufwand nur um 90 TEUR steigt (S. 645) [R]. Bis 2030 steigt der
 Zuschussbedarf laut Finanzplanung auf 43,4 Mio. EUR (+25 %), weil der Aufwand je stationärer Hilfe bei gleichbleibend 268 Fällen
-auf 10.009 EUR im Monat wächst (S. 645, 648). Auffällig [Muster]: Der Aufwand je stationärer Hilfe sinkt 2027 leicht von 7.758 auf
+auf 10.009 EUR im Monat wächst (S. 645, 648). Langfristig sind die stationären Hilfen der Kostentreiber: Seit 2016 stiegen die Fälle
+um 45 % und der Aufwand je Fall um 107 %; von den 12,9 Mio. EUR Mehraufwand bis 2025 gehen 8,5 Mio. EUR auf die Kosten je Fall
+zurück (REG_2020_HH_Plan_Textfassung S. 57, S. 645) [R]. Die ambulanten Hilfen haben heute weniger Fälle als 2016 (265 statt 290),
+kosten aber je Fall 2,4-mal so viel (1.777 statt 739 EUR im Monat) [R]. Auffällig [Muster]: Der Aufwand je stationärer Hilfe sinkt 2027 leicht von 7.758 auf
 7.618 EUR im Monat, nachdem er vom Ergebnis 2025 zum Ansatz 2026 um 19 % gestiegen war (S. 645) [R].
 
 **Faktencheck** (Abgleich mit dem Vorbericht)
@@ -69,9 +219,10 @@ auf 10.009 EUR im Monat wächst (S. 645, 648). Auffällig [Muster]: Der Aufwand 
 - *Aussage der Verwaltung:* „Wie bereits in den letzten Jahren ist es zum jetzigen Zeitpunkt nicht möglich, für die Produkte
   36321, 36331, 36341, 36342 und 36343 solide Planansätze zu bilden.“ (S. 79).
 - *Zahlen:* Die Tabelle des Vorberichts weist für diese fünf Produkte ohne Querbudgets einen Anstieg um 3.687.900 EUR auf
-  43.597.100 EUR aus, davon 2.426.900 EUR bei den Hilfen zur Erziehung (S. 79). Die Produktblätter enthalten trotzdem für jede
-  Hilfeart Fallzahlen und Kosten je Fall bis 2030 (S. 645–658). Wie sicher diese Ansätze sind, lässt sich erst am Ist 2026 prüfen.
-- *Bewertung:* **nicht belegt**. Die Aussage betrifft die Planungssicherheit, die sich aus den Planzahlen nicht prüfen lässt.
+  43.597.100 EUR aus, davon 2.426.900 EUR bei den Hilfen zur Erziehung (S. 79). In den Vorjahren lagen die Ansätze der Hilfen zur
+  Erziehung im Plan des Jahres oft deutlich neben dem Ist, bei den stationären Hilfen 2019 bis 2021 um 17 % bis 39 % zu niedrig, 2024
+  um 13 % und 2025 um 16 % zu niedrig (TABELLEN_VORJAHRE V5) [R].
+- *Bewertung:* **bestätigt**. Die Vorjahre zeigen, dass die Ansätze das Ist regelmäßig verfehlen, meist nach unten (Abschnitt 1.1).
 
 - *Aussage der Verwaltung:* „Hier tragen die stetig steigenden Kosten für Fachleistungsstunden und Tagessätze maßgeblich zur
   Ausgabenentwicklung bei.“ (S. 80).
@@ -96,22 +247,22 @@ auf 10.009 EUR im Monat wächst (S. 645, 648). Auffällig [Muster]: Der Aufwand 
 Tabellen: TABELLEN T3 (Hilfearten mit Fallzahl und Aufwand je Fall), T4 (Mengen- und Preiseffekt) und T6 (Vorbericht S. 81).
 
 
-**Fälle und Aufwand je Fall** (Ist 2023 bis Finanzplanung 2030)
+**Fälle und Aufwand je Fall** (Ist 2016 bis Finanzplanung 2030)
 
 #### Stationäre Hilfen zur Erziehung
 
 <!-- ZEITREIHE:HzE-stat -->
 ![Stationäre Hilfen zur Erziehung (§ 34 SGB VIII): Fälle und Aufwand je Fall](out/grafiken/HzE-stat.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fälle im Jahresdurchschnitt | 233,50 | 231 | 247 | 242 | 268 | 268 | 268 | 268 |
-| Veränderung zum Vorjahr |  | −1 % | +7 % | −2 % | +11 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 15.033 | 16.324 | 19.339 | 22.530 | 24.500 | 26.630 | 29.250 | 32.190 |
-| Aufwand EUR je Fall und Monat [R] | 5.365 | 5.889 | 6.525 | 7.758 | 7.618 | 8.280 | 9.095 | 10.009 |
-| Veränderung zum Vorjahr |  | +10 % | +11 % | +19 % | −2 % | +9 % | +10 % | +10 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fälle im Jahresdurchschnitt | 170,74 | 172,83 | 195,92 | 211,99 | 232,84 | 249 | 238,34 | 233,50 | 231 | 247 | 242 | 268 | 268 | 268 | 268 |
+| Veränderung zum Vorjahr |  | +1 % | +13 % | +8 % | +10 % | +7 % | −4 % | −2 % | −1 % | +7 % | −2 % | +11 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 6.445 | 7.073 | 9.071 | 10.370 | 12.886 | 14.209 | 13.892 | 15.033 | 16.324 | 19.339 | 22.530 | 24.500 | 26.630 | 29.250 | 32.190 |
+| Aufwand EUR je Fall und Monat [R] | 3.145 | 3.410 | 3.858 | 4.077 | 4.612 | 4.755 | 4.857 | 5.365 | 5.889 | 6.525 | 7.758 | 7.618 | 8.280 | 9.095 | 10.009 |
+| Veränderung zum Vorjahr |  | +8 % | +13 % | +6 % | +13 % | +3 % | +2 % | +10 % | +10 % | +11 % | +19 % | −2 % | +9 % | +10 % | +10 % |
 
-*Stationäre Hilfen zur Erziehung (§ 34 SGB VIII).* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 645. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
+*Stationäre Hilfen zur Erziehung (§ 34 SGB VIII).* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 57; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 65; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 72; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 645. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Bis 2020 zählen die Fälle zum Stichtag Monatsende, ab 2021 die im Monat laufenden Hilfen (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70). Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
 <!-- /ZEITREIHE -->
 
 #### Ambulante Hilfen zur Erziehung
@@ -119,15 +270,15 @@ Tabellen: TABELLEN T3 (Hilfearten mit Fallzahl und Aufwand je Fall), T4 (Mengen-
 <!-- ZEITREIHE:HzE-amb -->
 ![Ambulante Hilfen zur Erziehung: Fälle und Aufwand je Fall](out/grafiken/HzE-amb.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fälle im Jahresdurchschnitt | 276,25 | 249 | 265 | 284 | 280 | 280 | 280 | 280 |
-| Veränderung zum Vorjahr |  | −10 % | +6 % | +7 % | −1 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 4.676 | 4.669 | 5.650 | 6.228 | 6.928 | 6.952 | 6.976 | 7.003 |
-| Aufwand EUR je Fall und Monat [R] | 1.411 | 1.563 | 1.777 | 1.827 | 2.062 | 2.069 | 2.076 | 2.084 |
-| Veränderung zum Vorjahr |  | +11 % | +14 % | +3 % | +13 % | +0 % | +0 % | +0 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fälle im Jahresdurchschnitt | 290,34 | 278,66 | 296,33 | 320,50 | 332,08 | 333,09 | 288,91 | 276,25 | 249 | 265 | 284 | 280 | 280 | 280 | 280 |
+| Veränderung zum Vorjahr |  | −4 % | +6 % | +8 % | +4 % | +0 % | −13 % | −4 % | −10 % | +6 % | +7 % | −1 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 2.576 | 2.499 | 2.678 | 3.363 | 3.874 | 4.684 | 4.167 | 4.676 | 4.669 | 5.650 | 6.228 | 6.928 | 6.952 | 6.976 | 7.003 |
+| Aufwand EUR je Fall und Monat [R] | 739 | 747 | 753 | 874 | 972 | 1.172 | 1.202 | 1.411 | 1.563 | 1.777 | 1.827 | 2.062 | 2.069 | 2.076 | 2.084 |
+| Veränderung zum Vorjahr |  | +1 % | +1 % | +16 % | +11 % | +21 % | +3 % | +17 % | +11 % | +14 % | +3 % | +13 % | +0 % | +0 % | +0 % |
 
-*Ambulante Hilfen zur Erziehung.* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 645. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
+*Ambulante Hilfen zur Erziehung.* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 57; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 65; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 72; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 645. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Bis 2020 zählen die Fälle zum Stichtag Monatsende, ab 2021 die im Monat laufenden Hilfen (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70). Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
 <!-- /ZEITREIHE -->
 
 #### Vollzeitpflege Minderjährige
@@ -135,15 +286,15 @@ Tabellen: TABELLEN T3 (Hilfearten mit Fallzahl und Aufwand je Fall), T4 (Mengen-
 <!-- ZEITREIHE:HzE-pfl -->
 ![Vollzeitpflege Minderjährige (§ 33 SGB VIII): Fälle und Aufwand je Fall](out/grafiken/HzE-pfl.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fälle im Jahresdurchschnitt | 250 | 231 | 225 | 247 | 218 | 218 | 218 | 218 |
-| Veränderung zum Vorjahr |  | −8 % | −3 % | +10 % | −12 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 3.593 | 3.458 | 4.328 | 4.302 | 4.392 | 4.570 | 4.757 | 4.952 |
-| Aufwand EUR je Fall und Monat [R] | 1.198 | 1.247 | 1.603 | 1.451 | 1.679 | 1.747 | 1.818 | 1.893 |
-| Veränderung zum Vorjahr |  | +4 % | +29 % | −9 % | +16 % | +4 % | +4 % | +4 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fälle im Jahresdurchschnitt | 214,42 | 224,50 | 226,59 | 224,25 | 226,25 | 241,58 | 248,50 | 250 | 231 | 225 | 247 | 218 | 218 | 218 | 218 |
+| Veränderung zum Vorjahr |  | +5 % | +1 % | −1 % | +1 % | +7 % | +3 % | +1 % | −8 % | −3 % | +10 % | −12 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 2.233 | 2.546 | 2.646 | 2.786 | 2.963 | 3.125 | 3.400 | 3.593 | 3.458 | 4.328 | 4.302 | 4.392 | 4.570 | 4.757 | 4.952 |
+| Aufwand EUR je Fall und Monat [R] | 868 | 945 | 973 | 1.035 | 1.091 | 1.078 | 1.140 | 1.198 | 1.247 | 1.603 | 1.451 | 1.679 | 1.747 | 1.818 | 1.893 |
+| Veränderung zum Vorjahr |  | +9 % | +3 % | +6 % | +5 % | −1 % | +6 % | +5 % | +4 % | +29 % | −9 % | +16 % | +4 % | +4 % | +4 % |
 
-*Vollzeitpflege Minderjährige (§ 33 SGB VIII).* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 645. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
+*Vollzeitpflege Minderjährige (§ 33 SGB VIII).* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 57; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 65; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 72; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 645. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Bis 2020 zählen die Fälle zum Stichtag Monatsende, ab 2021 die im Monat laufenden Hilfen (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70). Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
 <!-- /ZEITREIHE -->
 
 ## 3 Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche (36343)
@@ -154,7 +305,11 @@ stationären Hilfen, bei denen trotz 29 statt 31 Fällen der Aufwand je Fall um 
 300 TEUR steigt (S. 658) [R]. Bis 2030 bleibt der Zuschussbedarf laut Finanzplanung fast unverändert bei 8,5 Mio. EUR (+1 %), weil
 beide Hilfearten mit dem Betrag von 2027 fortgeschrieben werden (S. 658, 660) [R]. Auffällig [Muster]: Dafür sinken die geplanten
 Fallzahlen bis 2030 auf 150 ambulante und 25 stationäre Hilfen, und der Aufwand je stationärer Hilfe steigt auf 11.917 EUR im
-Monat, während der Vorbericht steigende Fallzahlen und Anträge nennt (S. 658, 80).
+Monat, während der Vorbericht steigende Fallzahlen und Anträge nennt (S. 658, 80). Langfristig hat sich die ambulante
+Eingliederungshilfe von 53 Fällen und 392 TEUR im Ist 2016 auf 135 Fälle und 2,7 Mio. EUR im Ist 2025 entwickelt; die stationäre
+stieg bis 2020 auf 39 Fälle und sinkt seitdem auf 31 (REG_2020_HH_Plan_Textfassung S. 60, REG_2025_Beschluss_HH_Plan_Teil_I S. 73,
+S. 658) [R]. Das Ist der ambulanten lag 2024 und 2025 um 55 % und 52 % über dem Ansatz, das der stationären um 6 % und 15 %
+darunter (TABELLEN_VORJAHRE V5) [R].
 
 **Faktencheck** (Abgleich mit dem Vorbericht)
 
@@ -166,22 +321,22 @@ Monat, während der Vorbericht steigende Fallzahlen und Anträge nennt (S. 658, 
 - *Bewertung:* **bestätigt**. Die Zahlen passen in Richtung und Größe; die Ursache selbst zeigt der Plan nicht.
 
 
-**Fälle und Aufwand je Fall** (Ist 2023 bis Finanzplanung 2030)
+**Fälle und Aufwand je Fall** (Ist 2016 bis Finanzplanung 2030)
 
 #### Eingliederungshilfe ambulant
 
 <!-- ZEITREIHE:EGH-amb -->
 ![Eingliederungshilfe ambulant (§ 35a SGB VIII): Fälle und Aufwand je Fall](out/grafiken/EGH-amb.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fälle im Jahresdurchschnitt | 120,67 | 122 | 135 | 132 | 155 | 155 | 150 | 150 |
-| Veränderung zum Vorjahr |  | +1 % | +11 % | −2 % | +17 % | ±0 % | −3 % | ±0 % |
-| Aufwand in TEUR | 1.604 | 2.164 | 2.741 | 3.530 | 4.200 | 4.200 | 4.200 | 4.200 |
-| Aufwand EUR je Fall und Monat [R] | 1.108 | 1.478 | 1.692 | 2.229 | 2.258 | 2.258 | 2.333 | 2.333 |
-| Veränderung zum Vorjahr |  | +33 % | +14 % | +32 % | +1 % | ±0 % | +3 % | ±0 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fälle im Jahresdurchschnitt | 52,50 | 51 | 75 | 94,33 | 96,67 | 96,83 | 101,33 | 120,67 | 122 | 135 | 132 | 155 | 155 | 150 | 150 |
+| Veränderung zum Vorjahr |  | −3 % | +47 % | +26 % | +2 % | +0 % | +5 % | +19 % | +1 % | +11 % | −2 % | +17 % | ±0 % | −3 % | ±0 % |
+| Aufwand in TEUR | 392 | 445 | 721 | 949 | 837 | 1.078 | 1.222 | 1.604 | 2.164 | 2.741 | 3.530 | 4.200 | 4.200 | 4.200 | 4.200 |
+| Aufwand EUR je Fall und Monat [R] | 622 | 728 | 801 | 838 | 722 | 928 | 1.005 | 1.108 | 1.478 | 1.692 | 2.229 | 2.258 | 2.258 | 2.333 | 2.333 |
+| Veränderung zum Vorjahr |  | +17 % | +10 % | +5 % | −14 % | +29 % | +8 % | +10 % | +33 % | +14 % | +32 % | +1 % | ±0 % | +3 % | ±0 % |
 
-*Eingliederungshilfe ambulant (§ 35a SGB VIII).* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 658. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
+*Eingliederungshilfe ambulant (§ 35a SGB VIII).* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 60; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 66; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 73; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 658. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Bis 2020 zählen die Fälle zum Stichtag Monatsende, ab 2021 die im Monat laufenden Hilfen (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70). Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
 <!-- /ZEITREIHE -->
 
 #### Eingliederungshilfe stationär
@@ -189,15 +344,15 @@ Monat, während der Vorbericht steigende Fallzahlen und Anträge nennt (S. 658, 
 <!-- ZEITREIHE:EGH-stat -->
 ![Eingliederungshilfe stationär (§ 35a SGB VIII): Fälle und Aufwand je Fall](out/grafiken/EGH-stat.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fälle im Jahresdurchschnitt | 34,09 | 35 | 31 | 31 | 29 | 26 | 25 | 25 |
-| Veränderung zum Vorjahr |  | +3 % | −11 % | ±0 % | −6 % | −10 % | −4 % | ±0 % |
-| Aufwand in TEUR | 3.160 | 3.435 | 3.096 | 3.275 | 3.575 | 3.575 | 3.575 | 3.575 |
-| Aufwand EUR je Fall und Monat [R] | 7.724 | 8.179 | 8.323 | 8.804 | 10.273 | 11.458 | 11.917 | 11.917 |
-| Veränderung zum Vorjahr |  | +6 % | +2 % | +6 % | +17 % | +12 % | +4 % | ±0 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fälle im Jahresdurchschnitt | 15,75 | 21,67 | 27,75 | 37,25 | 38,67 | 38,51 | 37,25 | 34,09 | 35 | 31 | 31 | 29 | 26 | 25 | 25 |
+| Veränderung zum Vorjahr |  | +38 % | +28 % | +34 % | +4 % | −0 % | −3 % | −8 % | +3 % | −11 % | ±0 % | −6 % | −10 % | −4 % | ±0 % |
+| Aufwand in TEUR | 1.044 | 1.642 | 1.931 | 3.170 | 3.272 | 3.418 | 3.406 | 3.160 | 3.435 | 3.096 | 3.275 | 3.575 | 3.575 | 3.575 | 3.575 |
+| Aufwand EUR je Fall und Monat [R] | 5.522 | 6.315 | 5.798 | 7.092 | 7.051 | 7.397 | 7.619 | 7.724 | 8.179 | 8.323 | 8.804 | 10.273 | 11.458 | 11.917 | 11.917 |
+| Veränderung zum Vorjahr |  | +14 % | −8 % | +22 % | −1 % | +5 % | +3 % | +1 % | +6 % | +2 % | +6 % | +17 % | +12 % | +4 % | ±0 % |
 
-*Eingliederungshilfe stationär (§ 35a SGB VIII).* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 658. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
+*Eingliederungshilfe stationär (§ 35a SGB VIII).* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 60; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 66; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 73; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 658. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Bis 2020 zählen die Fälle zum Stichtag Monatsende, ab 2021 die im Monat laufenden Hilfen (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70). Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
 <!-- /ZEITREIHE -->
 
 ## 4 Junge Volljährige, Inobhutnahmen und UMA (36341, 36342, 36332)
@@ -209,15 +364,19 @@ ambulanten Hilfen für junge Volljährige von 22 auf 19 Fälle und um 110 TEUR a
 Zuschussbedarf laut Finanzplanung nur auf 3,8 Mio. EUR (+4 %), weil die meisten Beträge auf dem Stand von 2027 bleiben (S. 651,
 654, 657) [R]. Auffällig [Muster]: Bei den unbegleiteten minderjährigen Ausländern (UMA) steigt die Fallzahl von 55 auf 66, Aufwand
 (4,2 Mio. EUR) und Kennzahl (6.330 EUR je Fall und Monat) bleiben aber gleich; mit 66 Fällen ergäben sich 5,0 Mio. EUR, also 20 %
-mehr als veranschlagt (S. 649) [R].
+mehr als veranschlagt (S. 649) [R]. Langfristig haben sich die stationären Hilfen für junge Volljährige von 3 Fällen und 96 TEUR
+im Ist 2016 auf 15 Fälle und 909 TEUR im Ist 2025 entwickelt, zu zwei Dritteln durch mehr Fälle (REG_2020_HH_Plan_Textfassung S. 58,
+S. 652) [R]. Die Inobhutnahmen in Einrichtungen schwanken stark, zwischen 38 und 117 im Jahr; ihr Ansatz lag 2025 bei 350 TEUR, das
+Ist bei 727 TEUR (REG_2025_Beschluss_HH_Plan_Teil_I S. 72, S. 655) [R].
 
 **Faktencheck** (Abgleich mit dem Vorbericht)
 
 - *Aussage der Verwaltung:* „Die Planansätze für 2027 wurden trotz sinkender Fallzahlen nicht verändert.“ (S. 81).
-- *Zahlen:* Der Aufwand bleibt 2027 mit 4,2 Mio. EUR auf dem Stand von 2026 (S. 649). Das Produktblatt plant aber 66 UMA-Fälle
-  nach 55 im Ansatz 2026; im Ergebnis 2025 waren es 65 (S. 649). Laufende Fallzahlen 2026 enthält der Plan nicht.
-- *Bewertung:* **teilweise**. Der unveränderte Ansatz ist belegt; sinkende Fallzahlen zeigt der Plan nicht, sie können sich aber
-  auf den laufenden Bestand 2026 beziehen, der im Plan fehlt.
+- *Zahlen:* Der Aufwand bleibt 2027 mit 4,2 Mio. EUR auf dem Stand von 2026 (S. 649). Die UMA-Hilfen sanken von 74 Fällen im Ist
+  2024 (HH2026_T1 S. 657) auf 65 im Ergebnis 2025 (S. 649), −12 % [R]. Das Produktblatt plant aber 66 Fälle für 2027 nach 55 im
+  Ansatz 2026 (S. 649).
+- *Bewertung:* **teilweise**. Der unveränderte Ansatz und sinkende Fallzahlen bis 2025 sind belegt; die geplante Fallzahl 2027
+  steigt dagegen wieder.
 
 - *Aussage der Verwaltung:* „Die entstehenden Kosten für die Leistungen der Jugendhilfe für die UMA (inkl. Volljähriger) und auch
   die Dolmetscherkosten werden vom Land erstattet.“ (S. 81).
@@ -226,22 +385,22 @@ mehr als veranschlagt (S. 649) [R].
 - *Bewertung:* **bestätigt**. Die Erstattung deckt den Aufwand bis auf einen kleinen Rest.
 
 
-**Fälle und Aufwand je Fall** (Ist 2023 bis Finanzplanung 2030)
+**Fälle und Aufwand je Fall** (Ist 2016 bis Finanzplanung 2030; UMA ab Ist 2024)
 
 #### Junge Volljährige ambulant
 
 <!-- ZEITREIHE:JV-amb -->
 ![Junge Volljährige ambulant (§ 41 SGB VIII): Fälle und Aufwand je Fall](out/grafiken/JV-amb.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fälle im Jahresdurchschnitt | 20,92 | 24 | 19 | 22 | 19 | 19 | 19 | 19 |
-| Veränderung zum Vorjahr |  | +15 % | −21 % | +16 % | −14 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 269 | 318 | 274 | 370 | 260 | 310 | 310 | 310 |
-| Aufwand EUR je Fall und Monat [R] | 1.073 | 1.105 | 1.204 | 1.402 | 1.140 | 1.360 | 1.360 | 1.360 |
-| Veränderung zum Vorjahr |  | +3 % | +9 % | +16 % | −19 % | +19 % | ±0 % | ±0 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fälle im Jahresdurchschnitt | 9,83 | 12,08 | 17,25 | 18,25 | 14,33 | 28,50 | 25,25 | 20,92 | 24 | 19 | 22 | 19 | 19 | 19 | 19 |
+| Veränderung zum Vorjahr |  | +23 % | +43 % | +6 % | −21 % | +99 % | −11 % | −17 % | +15 % | −21 % | +16 % | −14 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 64 | 92 | 136 | 137 | 128 | 279 | 247 | 269 | 318 | 274 | 370 | 260 | 310 | 310 | 310 |
+| Aufwand EUR je Fall und Monat [R] | 546 | 631 | 655 | 626 | 744 | 816 | 815 | 1.073 | 1.105 | 1.204 | 1.402 | 1.140 | 1.360 | 1.360 | 1.360 |
+| Veränderung zum Vorjahr |  | +16 % | +4 % | −4 % | +19 % | +10 % | −0 % | +32 % | +3 % | +9 % | +16 % | −19 % | +19 % | ±0 % | ±0 % |
 
-*Junge Volljährige ambulant (§ 41 SGB VIII).* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 652. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
+*Junge Volljährige ambulant (§ 41 SGB VIII).* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 58; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 66; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 72; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 652. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Bis 2020 zählen die Fälle zum Stichtag Monatsende, ab 2021 die im Monat laufenden Hilfen (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70). Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
 <!-- /ZEITREIHE -->
 
 #### Junge Volljährige stationär
@@ -249,15 +408,15 @@ mehr als veranschlagt (S. 649) [R].
 <!-- ZEITREIHE:JV-stat -->
 ![Junge Volljährige stationär (§ 41 SGB VIII): Fälle und Aufwand je Fall](out/grafiken/JV-stat.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fälle im Jahresdurchschnitt | 7,83 | 13 | 15 | 15 | 19 | 19 | 19 | 19 |
-| Veränderung zum Vorjahr |  | +66 % | +15 % | ±0 % | +27 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 420 | 754 | 909 | 1.315 | 1.565 | 1.565 | 1.565 | 1.565 |
-| Aufwand EUR je Fall und Monat [R] | 4.471 | 4.833 | 5.050 | 7.306 | 6.864 | 6.864 | 6.864 | 6.864 |
-| Veränderung zum Vorjahr |  | +8 % | +4 % | +45 % | −6 % | ±0 % | ±0 % | ±0 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fälle im Jahresdurchschnitt | 3,16 | 6,09 | 4,75 | 6,41 | 7,75 | 6,67 | 14,25 | 7,83 | 13 | 15 | 15 | 19 | 19 | 19 | 19 |
+| Veränderung zum Vorjahr |  | +93 % | −22 % | +35 % | +21 % | −14 % | +114 % | −45 % | +66 % | +15 % | ±0 % | +27 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 96 | 211 | 173 | 282 | 406 | 334 | 683 | 420 | 754 | 909 | 1.315 | 1.565 | 1.565 | 1.565 | 1.565 |
+| Aufwand EUR je Fall und Monat [R] | 2.534 | 2.890 | 3.028 | 3.664 | 4.369 | 4.174 | 3.995 | 4.471 | 4.833 | 5.050 | 7.306 | 6.864 | 6.864 | 6.864 | 6.864 |
+| Veränderung zum Vorjahr |  | +14 % | +5 % | +21 % | +19 % | −4 % | −4 % | +12 % | +8 % | +4 % | +45 % | −6 % | ±0 % | ±0 % | ±0 % |
 
-*Junge Volljährige stationär (§ 41 SGB VIII).* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 652. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
+*Junge Volljährige stationär (§ 41 SGB VIII).* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 58; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 66; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 72; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 652. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Bis 2020 zählen die Fälle zum Stichtag Monatsende, ab 2021 die im Monat laufenden Hilfen (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70). Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
 <!-- /ZEITREIHE -->
 
 #### Junge Volljährige in Vollzeitpflege
@@ -265,15 +424,15 @@ mehr als veranschlagt (S. 649) [R].
 <!-- ZEITREIHE:JV-pfl -->
 ![Junge Volljährige in Vollzeitpflege: Fälle und Aufwand je Fall](out/grafiken/JV-pfl.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fälle im Jahresdurchschnitt | 11,33 | 11 | 10 | 9 | 9 | 9 | 9 | 9 |
-| Veränderung zum Vorjahr |  | −3 % | −9 % | −10 % | ±0 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 172 | 163 | 168 | 175 | 195 | 205 | 215 | 225 |
-| Aufwand EUR je Fall und Monat [R] | 1.265 | 1.232 | 1.396 | 1.620 | 1.806 | 1.898 | 1.991 | 2.083 |
-| Veränderung zum Vorjahr |  | −3 % | +13 % | +16 % | +11 % | +5 % | +5 % | +5 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fälle im Jahresdurchschnitt | 8,42 | 12,42 | 12,83 | 16,92 | 15,50 | 12 | 11,75 | 11,33 | 11 | 10 | 9 | 9 | 9 | 9 | 9 |
+| Veränderung zum Vorjahr |  | +48 % | +3 % | +32 % | −8 % | −23 % | −2 % | −4 % | −3 % | −9 % | −10 % | ±0 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 99 | 148 | 156 | 212 | 188 | 149 | 164 | 172 | 163 | 168 | 175 | 195 | 205 | 215 | 225 |
+| Aufwand EUR je Fall und Monat [R] | 983 | 995 | 1.016 | 1.043 | 1.013 | 1.035 | 1.160 | 1.265 | 1.232 | 1.396 | 1.620 | 1.806 | 1.898 | 1.991 | 2.083 |
+| Veränderung zum Vorjahr |  | +1 % | +2 % | +3 % | −3 % | +2 % | +12 % | +9 % | −3 % | +13 % | +16 % | +11 % | +5 % | +5 % | +5 % |
 
-*Junge Volljährige in Vollzeitpflege.* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 652. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
+*Junge Volljährige in Vollzeitpflege.* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 58; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 66; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 72; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 652. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Bis 2020 zählen die Fälle zum Stichtag Monatsende, ab 2021 die im Monat laufenden Hilfen (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70). Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt).
 <!-- /ZEITREIHE -->
 
 #### Inobhutnahmen in Einrichtungen
@@ -281,15 +440,15 @@ mehr als veranschlagt (S. 649) [R].
 <!-- ZEITREIHE:IO-einr -->
 ![Inobhutnahmen in Einrichtungen (§ 42 SGB VIII): Fälle und Aufwand je Fall](out/grafiken/IO-einr.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Inobhutnahmen im Jahr (kumuliert) | 72 | 49 | 89 | 100 | 100 | 100 | 100 | 100 |
-| Veränderung zum Vorjahr |  | −32 % | +82 % | +12 % | ±0 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 366 | 476 | 727 | 750 | 900 | 900 | 900 | 900 |
-| Aufwand EUR je Inobhutnahme [R] | 5.081 | 9.715 | 8.164 | 7.500 | 9.000 | 9.000 | 9.000 | 9.000 |
-| Veränderung zum Vorjahr |  | +91 % | −16 % | −8 % | +20 % | ±0 % | ±0 % | ±0 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Inobhutnahmen im Jahr (kumuliert) | 38 | 46 | 68 | 77 | 117 | 63 | 47 | 72 | 49 | 89 | 100 | 100 | 100 | 100 | 100 |
+| Veränderung zum Vorjahr |  | +21 % | +48 % | +13 % | +52 % | −46 % | −25 % | +53 % | −32 % | +82 % | +12 % | ±0 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 69 | 227 | 382 | 298 | 333 | 229 | 150 | 366 | 476 | 727 | 750 | 900 | 900 | 900 | 900 |
+| Aufwand EUR je Inobhutnahme [R] | 1.813 | 4.926 | 5.618 | 3.877 | 2.850 | 3.641 | 3.191 | 5.081 | 9.715 | 8.164 | 7.500 | 9.000 | 9.000 | 9.000 | 9.000 |
+| Veränderung zum Vorjahr |  | +172 % | +14 % | −31 % | −26 % | +28 % | −12 % | +59 % | +91 % | −16 % | −8 % | +20 % | ±0 % | ±0 % | ±0 % |
 
-*Inobhutnahmen in Einrichtungen (§ 42 SGB VIII).* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 655. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Inobhutnahmen werden im Jahr kumuliert gezählt; Aufwand je Fall gilt je Inobhutnahme.
+*Inobhutnahmen in Einrichtungen (§ 42 SGB VIII).* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 59; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 66; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 72; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 655. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Inobhutnahmen werden im Jahr kumuliert gezählt; Aufwand je Fall gilt je Inobhutnahme.
 <!-- /ZEITREIHE -->
 
 #### Inobhutnahmen in Pflegefamilien
@@ -297,15 +456,15 @@ mehr als veranschlagt (S. 649) [R].
 <!-- ZEITREIHE:IO-pfl -->
 ![Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII): Fälle und Aufwand je Fall](out/grafiken/IO-pfl.svg)
 
-| | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Inobhutnahmen im Jahr (kumuliert) | 16 | 23 | 15 | 16 | 11 | 11 | 11 | 11 |
-| Veränderung zum Vorjahr |  | +44 % | −35 % | +7 % | −31 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 33 | 67 | 36 | 50 | 50 | 50 | 50 | 50 |
-| Aufwand EUR je Inobhutnahme [R] | 2.083 | 2.915 | 2.414 | 3.125 | 4.545 | 4.545 | 4.545 | 4.545 |
-| Veränderung zum Vorjahr |  | +40 % | −17 % | +29 % | +45 % | ±0 % | ±0 % | ±0 % |
+| | 2016 Ist | 2017 Ist | 2018 Ist | 2019 Ist | 2020 Ist | 2021 Ist | 2022 Ist | 2023 Ist | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Inobhutnahmen im Jahr (kumuliert) | 24 | 9 | 9 | 15 | 6 | 10 | 10 | 16 | 23 | 15 | 16 | 11 | 11 | 11 | 11 |
+| Veränderung zum Vorjahr |  | −62 % | ±0 % | +67 % | −60 % | +67 % | ±0 % | +60 % | +44 % | −35 % | +7 % | −31 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 40 | 20 | 10 | 18 | 7 | 5 | 14 | 33 | 67 | 36 | 50 | 50 | 50 | 50 | 50 |
+| Aufwand EUR je Inobhutnahme [R] | 1.662 | 2.167 | 1.111 | 1.187 | 1.133 | 530 | 1.390 | 2.083 | 2.915 | 2.414 | 3.125 | 4.545 | 4.545 | 4.545 | 4.545 |
+| Veränderung zum Vorjahr |  | +30 % | −49 % | +7 % | −4 % | −53 % | +162 % | +50 % | +40 % | −17 % | +29 % | +45 % | ±0 % | ±0 % | ±0 % |
 
-*Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII).* Belege (HH2027_T1): 2023–2024: S. 81; 2025–2030: S. 655. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Inobhutnahmen werden im Jahr kumuliert gezählt; Aufwand je Fall gilt je Inobhutnahme.
+*Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII).* Belege: 2016: REG_2020_HH_Plan_Textfassung S. 59; 2017: raw/text/2022_plan.txt (Teilextrakt) S. 66; 2018: raw/text/2023_plan.txt (Teilextrakt) S. 64; 2019: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70; 2020–2022: REG_2025_Beschluss_HH_Plan_Teil_I S. 72; 2023–2024: HH2027_T1 S. 81; 2025–2030: HH2027_T1 S. 655. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Inobhutnahmen werden im Jahr kumuliert gezählt; Aufwand je Fall gilt je Inobhutnahme.
 <!-- /ZEITREIHE -->
 
 #### Hilfen für UMA
@@ -313,15 +472,15 @@ mehr als veranschlagt (S. 649) [R].
 <!-- ZEITREIHE:UMA-hilfe -->
 ![Hilfen für unbegleitete minderjährige Ausländer (UMA): Fälle und Aufwand je Fall](out/grafiken/UMA-hilfe.svg)
 
-| | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|
-| Fälle im Jahresdurchschnitt | 65 | 55 | 66 | 66 | 66 | 66 |
-| Veränderung zum Vorjahr |  | −15 % | +20 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 4.450 | 4.180 | 4.180 | 4.180 | 4.180 | 4.180 |
-| Aufwand EUR je Fall und Monat [R] | 5.704 | 6.333 | 5.278 | 5.278 | 5.278 | 5.278 |
-| Veränderung zum Vorjahr |  | +11 % | −17 % | ±0 % | ±0 % | ±0 % |
+| | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Fälle im Jahresdurchschnitt | 74 | 65 | 55 | 66 | 66 | 66 | 66 |
+| Veränderung zum Vorjahr |  | −12 % | −15 % | +20 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 3.572 | 4.450 | 4.180 | 4.180 | 4.180 | 4.180 | 4.180 |
+| Aufwand EUR je Fall und Monat [R] | 4.022 | 5.704 | 6.333 | 5.278 | 5.278 | 5.278 | 5.278 |
+| Veränderung zum Vorjahr |  | +42 % | +11 % | −17 % | ±0 % | ±0 % | ±0 % |
 
-*Hilfen für unbegleitete minderjährige Ausländer (UMA).* Belege (HH2027_T1): 2025–2030: S. 649. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Die gedruckte Kennzahl bleibt bei 66 statt 55 Fällen gleich; der Aufwand passt dazu nicht (S. 649; Prüfbefund).
+*Hilfen für unbegleitete minderjährige Ausländer (UMA).* Belege: 2024: HH2026_T1 S. 657; 2025–2030: HH2027_T1 S. 649. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Die gedruckte Kennzahl bleibt bei 66 statt 55 Fällen gleich; der Aufwand passt dazu nicht (S. 649; Prüfbefund).
 <!-- /ZEITREIHE -->
 
 #### Inobhutnahmen UMA
@@ -329,15 +488,15 @@ mehr als veranschlagt (S. 649) [R].
 <!-- ZEITREIHE:UMA-io -->
 ![Inobhutnahmen UMA: Fälle und Aufwand je Fall](out/grafiken/UMA-io.svg)
 
-| | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
-|---|---:|---:|---:|---:|---:|---:|
-| Inobhutnahmen im Jahr (kumuliert) | 12 | 25 | 25 | 25 | 25 | 25 |
-| Veränderung zum Vorjahr |  | +108 % | ±0 % | ±0 % | ±0 % | ±0 % |
-| Aufwand in TEUR | 497 | 540 | 540 | 540 | 540 | 540 |
-| Aufwand EUR je Inobhutnahme [R] | 41.390 | 21.600 | 21.600 | 21.600 | 21.600 | 21.600 |
-| Veränderung zum Vorjahr |  | −48 % | ±0 % | ±0 % | ±0 % | ±0 % |
+| | 2024 Ist | 2025 Ist | 2026 Plan | 2027 Plan | 2028 FP | 2029 FP | 2030 FP |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Inobhutnahmen im Jahr (kumuliert) | 70 | 12 | 25 | 25 | 25 | 25 | 25 |
+| Veränderung zum Vorjahr |  | −83 % | +108 % | ±0 % | ±0 % | ±0 % | ±0 % |
+| Aufwand in TEUR | 835 | 497 | 540 | 540 | 540 | 540 | 540 |
+| Aufwand EUR je Inobhutnahme [R] | 11.932 | 41.390 | 21.600 | 21.600 | 21.600 | 21.600 | 21.600 |
+| Veränderung zum Vorjahr |  | +247 % | −48 % | ±0 % | ±0 % | ±0 % | ±0 % |
 
-*Inobhutnahmen UMA.* Belege (HH2027_T1): 2025–2030: S. 649. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Inobhutnahmen werden im Jahr kumuliert gezählt; Aufwand je Fall gilt je Inobhutnahme.
+*Inobhutnahmen UMA.* Belege: 2024: HH2026_T1 S. 657; 2025–2030: HH2027_T1 S. 649. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Inobhutnahmen werden im Jahr kumuliert gezählt; Aufwand je Fall gilt je Inobhutnahme.
 <!-- /ZEITREIHE -->
 
 ## 5 Kindertagesbetreuung (36111)
@@ -348,7 +507,9 @@ steigt (S. 628), und der Wegfall der Landeszuweisung nach § 13a KiFöG von 300 
 die Gemeinden um 307 TEUR auf 39,3 Mio. EUR und damit stärker als die laufenden Landeszuweisungen, die um 143 TEUR auf 43,1 Mio. EUR
 sinken (S. 629, 630) [R]. Bis 2030 steigt der Zuschussbedarf laut Finanzplanung auf 19,4 Mio. EUR (+9 %; S. 631) [R]. Auffällig
 [Muster]: Für 2029 und 2030 nennt das Produktblatt 1.400 Kinder, der Vorbericht 1.350, bei gleichem Betrag von 2,3 Mio. EUR; nur die
-Fassung des Vorberichts ist mit 1.716 EUR je Kind in sich stimmig (S. 628, 76) [R].
+Fassung des Vorberichts ist mit 1.716 EUR je Kind in sich stimmig (S. 628, 76) [R]. Langfristig stieg die eigene Zahlung des
+Kreises an die Kita-Träger nach § 12a KiFöG von 10,3 Mio. EUR im Ist 2018 auf 13,4 Mio. EUR im Ist 2024 (+31 %); für 2027 ergibt sich
+aus den Konten ein Ansatz von 14,1 Mio. EUR (Tabelle unten, Abgleich mit dem Landesrecht) [R].
 
 **Faktencheck** (Abgleich mit dem Vorbericht)
 
@@ -377,7 +538,7 @@ Fassung des Vorberichts ist mit 1.716 EUR je Kind in sich stimmig (S. 628, 76) [
 | Aufwand EUR je Fall und Jahr [R] | 1.134 | 1.278 | 1.339 | 1.530 | 1.716 | 1.716 | 1.654 | 1.654 |
 | Veränderung zum Vorjahr |  | +13 % | +5 % | +14 % | +12 % | ±0 % | −4 % | ±0 % |
 
-*Kita: Erstattung von Elternbeiträgen.* Belege (HH2027_T1): 2023–2024: S. 76; 2025–2030: S. 628. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Für 2029 und 2030 nennt das Produktblatt 1.400 Kinder, der Vorbericht 1.350 bei gleichem Betrag (S. 628, 76; Prüfbefund).
+*Kita: Erstattung von Elternbeiträgen.* Belege: 2023–2024: HH2027_T1 S. 76; 2025–2030: HH2027_T1 S. 628. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Für 2029 und 2030 nennt das Produktblatt 1.400 Kinder, der Vorbericht 1.350 bei gleichem Betrag (S. 628, 76; Prüfbefund).
 <!-- /ZEITREIHE -->
 
 ## 6 Unterhaltsvorschuss (34111)
@@ -434,7 +595,7 @@ Auffällig [Muster]: Der Plan rechnet ab 2026 mit 2,3 bis 2,8 Mio. EUR Rückgrif
 | Aufwand EUR je Fall und Jahr [R] | 3.238 | 3.877 | 3.955 | 3.881 | 4.055 | 4.442 | 4.630 | 4.908 |
 | Veränderung zum Vorjahr |  | +20 % | +2 % | −2 % | +4 % | +10 % | +4 % | +6 % |
 
-*Unterhaltsvorschuss.* Belege (HH2027_T1): 2023–2024: S. 74; 2025–2030: S. 625. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Fälle im Monatsdurchschnitt = Zahlfälle ÷ 12; Aufwand je Fall wie im Plan je Jahr (S. 74).
+*Unterhaltsvorschuss.* Belege: 2023–2024: HH2027_T1 S. 74; 2025–2030: HH2027_T1 S. 625. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt). Fälle im Monatsdurchschnitt = Zahlfälle ÷ 12; Aufwand je Fall wie im Plan je Jahr (S. 74).
 <!-- /ZEITREIHE -->
 
 ## 7 Personal des Jugendamts
@@ -459,7 +620,7 @@ sich aus dem Plan nicht prüfen.
 | Aussage der Verwaltung (Kurzfassung) | Seite | Bewertung |
 |---|---|---|
 | Zuschuss im Budget 07 steigt um 3.893,0 TEUR | S. 74 | bestätigt |
-| Solide Planansätze für fünf Hilfeprodukte nicht möglich | S. 79 | nicht belegt |
+| Solide Planansätze für fünf Hilfeprodukte nicht möglich | S. 79 | bestätigt (Vorjahre) |
 | Steigende Fachleistungsstunden und Tagessätze maßgeblich | S. 80 | teilweise |
 | Lebenshaltungskosten wirken bei stationären Hilfen | S. 80 | teilweise |
 | Erhöhter Hilfebedarf ambulant und stationär | S. 80 | teilweise |
@@ -472,7 +633,7 @@ sich aus dem Plan nicht prüfen.
 | Unterhaltsvorschuss: keine weitere Anpassung 2027 | S. 75 | teilweise |
 | Personal des Jugendamts | – | keine Aussage |
 | Landesrecht: Kreisanteil an der Förderung der Jugendarbeit 38 % (§ 31 KJHG-LSA) | S. 77 | bestätigt |
-| Landesrecht: Kreispauschalen nach § 12a KiFöG, Steigerung um 3,5 % angenommen | S. 76 | nicht belegt |
+| Landesrecht: Kreispauschalen nach § 12a KiFöG, Steigerung um 3,5 % angenommen | S. 76 | teilweise |
 | Landesrecht: UMA (36332) als Pflichtaufgabe im übertragenen Wirkungskreis (§ 1 Abs. 3 KJHG-LSA) | S. 649 | widersprüchlich |
 | Landesrecht: Unterhaltsvorschuss, Lastenteilung 30/70 (§§ 23, 24 FamBeFöG LSA); keine Aussage im Vorbericht | S. 626–627 | teilweise |
 
@@ -501,11 +662,26 @@ Die Vorgaben stammen aus `docs/06_RECHTSGRUNDLAGEN.md`, Abschnitt B.1; Thread R 
 - *Aussage der Verwaltung:* „Bei den Landkreiszuweisungen nach § 12 KiFöG wurde auf Basis der für 2026 gezahlten Beträge eine
   Steigerung um 3,5 v. H. angenommen.“ (S. 76).
 - *Zahlen:* Die Pauschalen 2026 betragen 163,40 EUR, 96,64 EUR und 44,40 EUR je Kind und Monat (S. 76). Das sind in allen drei
-  Stufen 27 % mehr als die Ausgangswerte von 2019 [R]; von 2025 auf 2026 stiegen sie um 4 % (S. 76). Die Sätze für 2027 nennt der
-  Plan nicht. Ein eigenes Konto für die Pauschalen gibt es im Produkt 36111 nicht (S. 629, 630), und Kinderzahlen je Altersstufe
-  fehlen; der Ansatz lässt sich deshalb nicht nachrechnen.
-- *Bewertung:* **nicht belegt**. Die Sätze bis 2026 folgen der gesetzlichen Fortschreibung; ob der Ansatz 2027 dazu passt, zeigt der
-  Plan nicht.
+  Stufen 27 % mehr als die Ausgangswerte von 2019 [R]; von 2025 auf 2026 stiegen sie um 4 % (S. 76). Ein eigenes Konto für die
+  Pauschalen gibt es im Produkt 36111 nicht. Der Kreisanteil lässt sich aber aus den Konten ableiten: Zahlungen an die Träger
+  (531207, 531700, 531809) abzüglich der Landeszuweisung (414107). Für die Ansätze 2025 und 2026 trifft diese Rechnung die Tabelle
+  „Landkreiszuweisung § 12a KiFöG“ des Vorberichts 2026 auf den Euro (HH2026_T1 S. 72, 637, 638) [R]. Für 2027 ergibt sie
+  14,1 Mio. EUR, 346 TEUR oder 2 % weniger als der Ansatz 2026 von 14,4 Mio. EUR (S. 629, 630) [R]. Bei 3,5 % Steigerung entspricht
+  das gezahlten Beträgen 2026 von rund 13,6 Mio. EUR, 6 % unter dem Ansatz 2026 und 2 % über dem Ist 2024 von 13,4 Mio. EUR
+  (HH2026_T1 S. 72) [R]. Die gezahlten Beträge 2026 selbst nennt der Plan nicht.
+- *Bewertung:* **teilweise**. Der Ansatz 2027 lässt sich jetzt aus den Konten nachrechnen und ist mit dem Ist der Vorjahre
+  vereinbar. Ob 3,5 % auf die tatsächlich gezahlten Beträge 2026 zutreffen, zeigt der Plan nicht. Seit 2021 stiegen die Zahlungen
+  langsamer als die Pauschalen (Ist 2021 bis 2024: +12 %, Pauschale unter 3 Jahren: +11 %, Ansatz 2027 gegen Ist 2024: +5 %, Pauschale
+  bis 2026: +7 %), was zu sinkenden Kinderzahlen passt (REG_2025_Beschluss_HH_Plan_Teil_I S. 67, 68) [R].
+
+<!-- VORJAHRE:kita -->
+| Mio. EUR | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ansatz im Plan des Jahres |  |  |  |  | 12,56 | 12,70 |  | 14,10 | 14,45 | 14,10 |
+| Ist | 10,26 | 11,10 | 11,67 | 12,00 | 12,00 | 12,86 | 13,42 |  |  |  |
+
+Belege: Ist 2018: raw/text/2023_plan.txt (Teilextrakt) S. 60; 2019: raw/text/2023_plan.txt (Teilextrakt) S. 60; 2020: raw/text/2023_plan.txt (Teilextrakt) S. 60; 2021: REG_2025_Beschluss_HH_Plan_Teil_I S. 68; 2022: HH2026_T1 S. 72; 2023: HH2026_T1 S. 72; 2024: HH2026_T1 S. 72. Ansatz 2022: raw/text/2022_plan.txt (Teilextrakt) S. 62; 2023: raw/text/2023_plan.txt (Teilextrakt) S. 60; 2025: REG_2025_Beschluss_HH_Plan_Teil_I S. 68; 2026: HH2026_T1 S. 72; 2027: HH2027_T1 S. 629/630 [R].
+<!-- /VORJAHRE -->
 
 **Wirkungskreis der Jugendhilfe nach § 1 Abs. 3 KJHG-LSA (36332)**
 
@@ -552,11 +728,15 @@ Die Finanzplanung 2028 bis 2030 ist uneinheitlich. Bei den Hilfen zur Erziehung 
 Inobhutnahmen und UMA bleiben die Beträge fast gleich. Das Defizit dieser Jahre hängt stark von diesen Annahmen ab.
 
 Die unstimmigen UMA-Fallzahlen, die abweichenden Kita-Zahlen und die eigene Aussage, solide Ansätze seien nicht möglich, sprechen für
-Nachfragen zur Planungsmethode. Mögliche Fragen für die Sitzung:
+Nachfragen zur Planungsmethode. Die Vorjahre stützen das: Das Ist lag in fünf von sieben Jahren über dem Ansatz, 2025 und 2026 waren
+Nachträge nötig, und der Ansatz 2027 für die Hilfen liegt 22 % über der Finanzplanung des Vorjahres. Ein Ansatz, der näher am
+jüngsten Ist und an der Kostenentwicklung je Fall der letzten Jahre liegt, würde spätere Nachträge kleiner machen. Mögliche Fragen
+für die Sitzung:
 - Welche Fallzahl- und Entgeltannahmen liegen den Ansätzen für Hilfen zur Erziehung und Eingliederungshilfe zugrunde?
 - Warum sinkt der Aufwand je stationärer Hilfe 2027, obwohl die Tagessätze steigen?
 - Warum bleiben Eingliederungshilfe und Inobhutnahmen bis 2030 fast unverändert?
 - Wie hoch war das Ist 2026 je Hilfeart, und wie steht es um die 10,7 unbesetzten Stellen im Jugendamt?
+- Warum lag das Ist der Hilfen seit 2019 meist über dem Ansatz, und wie fließt das in die Planung 2027 ein?
 
 ## 12 Prüfbefunde im Plan
 
@@ -571,6 +751,27 @@ Diese Befunde sind an T2 gemeldet und stehen in der Tabelle `pruefung` der Daten
 - Im Ist 2025 weichen Vorbericht S. 81 und Produktblätter in vier Fällen um bis zu 601 EUR ab (Pflegekinder und Inobhutnahmen,
   S. 645, 652, 655). Die Planjahre stimmen überein.
 - Das Produkt 36363 gehört zum Teilhaushalt 07, ist aber keinem Amt zugeordnet (S. 15).
+- Auf S. 649 ergibt sich für das Ergebnis 2025 aus Aufwand und Fällen 5.704 EUR je UMA-Hilfe und Monat; gedruckt sind 4.704 EUR
+  (Abschnitt 1.2). Für 2026 nennt S. 649 55 Hilfen und 25 Inobhutnahmen, der Plan 2026 66 und 75 bei gleichen Beträgen
+  (HH2026_T1 S. 657).
+- Die Einwohnerzahl für 2023 ist in allen Plänen gleich der für 2022 (183.974, Stand 31.12.2022; S. 36,
+  REG_2025_Beschluss_HH_Plan_Teil_I S. 5, 30).
+
+**Befunde aus den Vorjahresplänen** (TABELLEN_VORJAHRE V3, V8; noch nicht an T2 gemeldet):
+- Im Plan 2025 wiederholen die Spalten „Ergebnis 2023“ bei den stationären Hilfen für junge Volljährige die Werte von 2022
+  (683,2 TEUR, 14,25 Fälle) und weichen bei den ambulanten in der Fallzahl ab (25,25 statt 20,92); der Plan 2027 nennt 420,1 TEUR und
+  7,83 Fälle (REG_2025_Beschluss_HH_Plan_Teil_I S. 72; S. 81). Die Zeitreihe folgt dem Plan 2027.
+- Die stationäre Eingliederungshilfe 2023 steht im Plan 2025 mit 3.115,1 TEUR, im Plan 2027 mit 3.159,9 TEUR; für 2024 nennt der
+  Plan 2026 3.405,0 TEUR, der Plan 2027 3.435,0 TEUR (REG_2025_Beschluss_HH_Plan_Teil_I S. 73, HH2026_T1 S. 666, S. 81).
+- Der Teilextrakt des Plans 2022 nennt für die stationären Hilfen zur Erziehung 2020 12.866,4 TEUR, die Pläne 2024 und 2025
+  12.886,4 TEUR; für Pflegekinder junger Volljähriger 2020 190,4 statt 188,5 TEUR (raw/text/2022_plan.txt S. 65, 66).
+- Im Plan 2026 weichen Vorbericht und Produktblätter bei den Hilfen zur Erziehung ab: Für 2026 nennt der Vorbericht 30,9 Mio. EUR,
+  die Produktblätter 29,7 Mio. EUR, für die stationären Hilfen 2025 19,3 statt 17,3 Mio. EUR (HH2026_T1 S. 78, 653). Der
+  Vorbericht 2025 enthält offenbar schon den Nachtrag 2025 (+2,0 Mio. EUR, HH2026_T1 S. 76), der für 2026 die Änderungen zum
+  Entwurf (HzE-Aufwand +1,4 Mio. EUR, HH2026_ANL2 S. 1); die Produktblätter zeigen den Stand davor. Das ist eine Vermutung und
+  sollte bei der Kämmerei erfragt werden.
+- Den Ansatz 2024 des Teilbudgets nennt der Plan 2024 mit 43.754,0 TEUR, der Plan 2025 mit 43.672,8 TEUR
+  (REG_2024_Beschluss_HH_Plan_Kurzfassung S. 63, REG_2025_Beschluss_HH_Plan_Teil_I S. 65).
 
 ## 13 Methode und Grenzen
 
@@ -587,8 +788,21 @@ Diese Befunde sind an T2 gemeldet und stehen in der Tabelle `pruefung` der Daten
   2024 stammen aus dem Vorbericht des Plans 2027 (S. 74, 76, 81), 2025 bis 2030 aus den Produktblättern. Je Jahr gilt ein Wert:
   Ist vor Plan, bei gleicher Art der neueste Plan. Die Farbe zeigt die Veränderung zum Vorjahr aus Sicht des Kreishaushalts (weniger
   Fälle oder weniger Aufwand je Fall = günstig, unter 1 % neutral); sie ist kein Urteil über den Hilfebedarf. Daten für den Atlas:
-  `out/zeitreihen_hilfearten.csv` und `.json`. Vorjahrespläne werden später als weitere Quelle angehängt (E-007, E-013).
-- Es gibt nur die Vergleichsspalten des Plans 2027. Der Vergleich von Planständen und mit dem Ist 2024 bis 2026 folgt in der
-  Entscheidungsspur (E-013), sobald Christian die Vorjahres-PDFs freigibt (E-007).
+  `out/zeitreihen_hilfearten.csv` und `.json`. Die Vorjahre 2016 bis 2022 stammen aus den Vorberichten der Pläne 2020 bis 2025, die
+  Ansätze älterer Pläne stehen mit `in_hauptreihe = nein` in derselben Datei.
+- **Normierung** (`normierung.py`, Abschnitt 1.2): Einwohner aus der Tabelle „Entwicklung der Verschuldung“ der Vorberichte, Ist aus
+  dem jüngsten Plan, 2026/2027 Prognose des Plans 2027. Je Einwohner: Aufwand der zehn Hilfearten und Zuschussbedarf Teilbudget 07
+  ohne Querbudgets (ab 2019; der Plan 2020 grenzt das Teilbudget anders ab). Kosten je Fall werden mit fünf Regeln geprüft
+  (TABELLEN_NORMIERUNG N3); unter 20 Fällen im Mittel wird der Wert je Fall nicht bewertet.
+- **Vorjahre** liest `vorjahre.py` aus dem Bestand im Repo: Vorberichte HH 2020 (Textfassung), HH 2021 (Entwurf, Textfassung),
+  HH 2022 und 2023 (Teilextrakte ohne Angabe des Planstands), HH 2024 (Kurzfassung, Beschluss), HH 2025 (Beschluss) mit 1. Nachtrag,
+  HH 2026 (Beschluss, Vorbericht und Produktblätter) mit 1. Nachtrag. Jede Zahl wird per Suchmuster aus dem Seitentext gelesen, die
+  Seite ermittelt das Skript. Textfassungen und Teilextrakte sind nicht gegen ein PDF geprüft; die Beschlussfassungen 2021 bis 2023
+  fehlen als PDF (T3_STATUS). Ergebnisse: `TABELLEN_VORJAHRE.md`, `out/vorjahre_hilfearten.csv`, `out/budget07.csv`,
+  `out/plan_ist_hilfearten.csv`, `out/zerlegung_langfrist.csv`, `out/kita_landkreiszuweisung.csv`, `out/grafiken/plan_ist_jugendhilfe.svg`.
+- **Plan-Ist** vergleicht den Ansatz im Plan des jeweiligen Jahres mit dem Ist laut späterem Plan; der Ansatz 2019 stammt aus der
+  Spalte „Plan 2019“ des Plans 2020. Ist-Werte aus einem Jahresabschluss (REG_2023_JA, REG_2024_JA) sind für die Hilfearten nicht
+  verwendet, weil die Abschlüsse keine Hilfearten ausweisen; das Teilbudget ohne Querbudgets gibt es im Abschluss ebenfalls nicht.
+- **Entscheidungsspur** (E-013) zeigt denselben Jahreswert in aufeinanderfolgenden Plänen und Nachträgen (Abschnitt 1.1).
 - Alle Zahlen lassen sich neu erzeugen: `python3 -I analysen/jugendhilfe/auswertung.py` aus dem Repo-Root. Die Ausgaben stehen in
   `TABELLEN.md` und `out/`; `out/jugendhilfe_atlas.json` ist das Datenpaket für den Haushaltsatlas.

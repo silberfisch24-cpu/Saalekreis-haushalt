@@ -7,8 +7,9 @@ Quellen der Hauptreihe (je Hilfeart und Jahr genau ein Wert):
   1. Produktblätter HH 2027 (Ergebnis 2025, Ansatz 2026/2027, Finanzplanung 2028–2030) aus out/hilfearten.csv
   2. Vorbericht HH 2027 für Ist 2023 und 2024 (S. 81 Hilfen, S. 74 Unterhaltsvorschuss, S. 76 Kita-Elternbeiträge)
 
-Vorjahre anhängen (erst nach Freigabe der PDFs durch Christian, E-007): weitere Quellen in QUELLEN eintragen. Jede Zeile
-trägt `planjahr_quelle`. Regel für die Hauptreihe: Ist/Ergebnis geht vor Plan; bei gleicher Art gilt der neueste Plan.
+  3. Vorjahre aus out/vorjahre_hilfearten.csv (erzeugt von vorjahre.py): Vorberichte HH 2020 bis HH 2026 (Ist ab 2016) und
+     Produktblätter HH 2026 (Ist 2024, Ansätze 2025/2026, Finanzplanung 2027–2029); Freigabe E-007 und Nachtschicht 03.12.2026.
+Jede Zeile trägt `planjahr_quelle`. Regel für die Hauptreihe: Ist/Ergebnis geht vor Plan; bei gleicher Art gilt der neueste Plan.
 Ältere Planansätze bleiben als Zeilen mit `in_hauptreihe = nein` in der CSV (Planstandsvergleich, E-013).
 
 Ausgaben (analysen/jugendhilfe/out/):
@@ -131,6 +132,16 @@ def lade_zeilen(con):
                 fz = f[0] / 12 if k == "UVG" else f[0]  # UVG: Zahlfälle ÷ 12 wie in den Planjahren (S. 74)
                 zeilen.append(dict(kuerzel=k, jahr=j, art="Ist", fallzahl=fz, aufwand_eur=abs(a[0]), planjahr_quelle=qu["planjahr"],
                                    planstand=qu["planstand"], quelle="Vorbericht", dokument_id=f[1], seite=str(s)))
+    # 3. Vorjahre (vorjahre.py)
+    p = OUT / "vorjahre_hilfearten.csv"
+    if p.exists():
+        with open(p, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r["kuerzel"] not in HILFEN:
+                    continue
+                zeilen.append(dict(kuerzel=r["kuerzel"], jahr=int(r["jahr"]), art=r["art"], fallzahl=float(r["fallzahl"]),
+                                   aufwand_eur=float(r["aufwand_eur"]), planjahr_quelle=int(r["planjahr_quelle"]),
+                                   planstand=r["planstand"], quelle=r["quelle"], dokument_id=r["dokument_id"], seite=r["seite"]))
     return zeilen
 
 
@@ -211,7 +222,7 @@ def svg_feld(R, wert, titel, x0, w, h, fmt):
 
 def svg(k, R):
     name, einheit = HILFEN[k][0], HILFEN[k][1]
-    w, h, gap = 360, 190, 24
+    w, h, gap = max(360, 28 * len(R) + 16), 190, 24
     ft = FALL_TEXT_KITA if k == "Kita-EB" else FALL_TEXT_UVG if k == "UVG" else FALL_TEXT[einheit]
     fall = svg_feld(R, "fallzahl", ft, 0, w, h, de_fall)
     kost = svg_feld(R, "je_fall", f"Aufwand {JE_TEXT[einheit]}", w + gap, w, h, lambda v: de(v, 0))
@@ -262,11 +273,14 @@ def md_block(k, R):
     belege = {}
     for z in R:
         belege.setdefault((z["dokument_id"], z["seite"]), []).append(z["jahr"])
-    bel = "; ".join(f"{min(j)}–{max(j)}: S. {s}" if len(j) > 1 else f"{j[0]}: S. {s}" for (d, s), j in belege.items())
+    bel = "; ".join((f"{min(j)}–{max(j)}" if len(j) > 1 else f"{j[0]}") + f": {d} S. {s}" for (d, s), j in belege.items())
+    bruch = (" Bis 2020 zählen die Fälle zum Stichtag Monatsende, ab 2021 die im Monat laufenden Hilfen "
+             "(REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70)." if R[0]["jahr"] <= 2020 and HILFEN[k][1] == "Monat" else "")
     return "\n".join([
         f"![{name}: Fälle und Aufwand je Fall](out/grafiken/{k}.svg)", "",
         kopf, sep, *zeilen, "",
-        f"*{name}.* Belege ({R[0]['dokument_id']}): {bel}. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]. "
+        f"*{name}.* Belege: {bel}. Ist = Ergebnis, Plan = Ansatz, FP = Finanzplanung. Aufwand je Fall ist eine Rechnung aus Aufwand und Fallzahl [R]."
+        + bruch + " "
         "Farbe in der Grafik: Veränderung zum Vorjahr aus Sicht des Kreishaushalts (blau sinkt, orange gestrichelt steigt)."
         + (f" {HINWEISE[k]}" if k in HINWEISE else ""),
     ])

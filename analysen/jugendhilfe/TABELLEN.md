@@ -470,7 +470,7 @@ Die Kreisumlage ist eine allgemeine Deckungsmittel-Position; der Vergleich zeigt
 | ID | Beleg | Zitat | Bewertung (BERICHT.md) | geprüft |
 |---|---|---|---|---|
 | FC-01 | HH2027_T1 S. 74 | „Der Zuschuss im Budget 07 erhöht sich zum Vorjahr um 3.893,0 TEUR.“ | bestätigt | ja |
-| FC-02 | HH2027_T1 S. 79 | „Wie bereits in den letzten Jahren ist es zum jetzigen Zeitpunkt nicht möglich, für die Produkte 36321, 36331, 36341, 36342 und 36343 solide Planansätze zu bilden.“ | nicht belegt | ja |
+| FC-02 | HH2027_T1 S. 79 | „Wie bereits in den letzten Jahren ist es zum jetzigen Zeitpunkt nicht möglich, für die Produkte 36321, 36331, 36341, 36342 und 36343 solide Planansätze zu bilden.“ | bestätigt | ja |
 | FC-03 | HH2027_T1 S. 80 | „Hier tragen die stetig steigenden Kosten für Fachleistungsstunden und Tagessätze maßgeblich zur Ausgabenentwicklung bei.“ | teilweise | ja |
 | FC-04 | HH2027_T1 S. 80 | „Insbesondere im Bereich der stationären Hilfen wirken sich zudem die gestiegenen Lebenshaltungskosten aus.“ | teilweise | ja |
 | FC-05 | HH2027_T1 S. 80 | „Darüber hinaus ist wieder ein erhöhter Hilfebedarf bei den ambulanten und stationären Hilfen zur Erziehung erkennbar.“ | teilweise | ja |
@@ -482,7 +482,7 @@ Die Kreisumlage ist eine allgemeine Deckungsmittel-Position; der Vergleich zeigt
 | FC-11 | HH2027_T1 S. 75 | „Die Zahl der Leistungsberechtigten nach dem Unterhaltsvorschussgesetz (UhVorschG) ändert sich in den Jahren nur geringfügig.“ | bestätigt | ja |
 | FC-12 | HH2027_T1 S. 75 | „Für die Haushaltsplanung 2027 ist keine weitere Anpassung vorgesehen.“ | teilweise | ja |
 | FC-13 | HH2027_T1 S. 77 | „Der Eigenanteil des Landkreises liegt wie in den Vorjahren bei 38 v. H.“ | bestätigt | ja |
-| FC-14 | HH2027_T1 S. 76 | „Bei den Landkreiszuweisungen nach § 12 KiFöG wurde auf Basis der für 2026 gezahlten Beträge eine Steigerung um 3,5 v. H. angenommen.“ | nicht belegt | ja |
+| FC-14 | HH2027_T1 S. 76 | „Bei den Landkreiszuweisungen nach § 12 KiFöG wurde auf Basis der für 2026 gezahlten Beträge eine Steigerung um 3,5 v. H. angenommen.“ | teilweise | ja |
 | FC-15 | HH2027_T1 S. 649 | „100% Pflichtaufgabe im übertragenen Wirkungskreis“ | widersprüchlich | ja |
 
 ## T12 Unterhaltsvorschuss – Lastenteilung Land/Kreis (34111)

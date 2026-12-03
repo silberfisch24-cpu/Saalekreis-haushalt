@@ -150,7 +150,7 @@ footer{font-size:12px;color:var(--muted)}
   </div>
   <div class="wrap"><nav class="quick" aria-label="Schnellzugriff">
     <a href="#start">Übersicht</a><a href="#gesamt">Gesamtplan</a><a href="#aemter">Ämter</a><a href="#teilhaushalte">Teilhaushalte</a>
-    <a href="#stellen">Personal</a><a href="#jugendhilfe">Jugendhilfe</a><a href="#leuna">Leuna &amp; Kreisumlage</a><a href="#aufgaben">Pflicht/freiwillig</a><a href="#freiwillig">Freiwillige Leistungen</a><a href="#orte">Gemeinden</a><a href="#aenderungen">Änderungen zum Entwurf</a><a href="#pruefung">Datenprüfung</a>
+    <a href="#stellen">Personal</a><a href="#jugendhilfe">Jugendhilfe</a><a href="#leuna">Leuna &amp; Kreisumlage</a><a href="#aufgaben">Pflicht/freiwillig</a><a href="#freiwillig">Freiwillige Leistungen</a><a href="#schulden">Schulden &amp; Rücklagen</a><a href="#orte">Gemeinden</a><a href="#aenderungen">Änderungen zum Entwurf</a><a href="#pruefung">Datenprüfung</a>
   </nav></div>
 </header>
 
@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-1810"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-1815"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -902,16 +902,16 @@ function fcBerichtSektion(key){
 }
 
 /* ---------- Textbausteine je Ebene (T8): Markdown mit Belegen und Kennzeichen ---------- */
-const BK={"KI":"Einschätzung der KI – keine Feststellung","R":"Rechnung aus Planwerten","E":"Einstufung T5","Muster":"regelbasierter Hinweis nach E-011","R, Produktseiten":"Rechnung aus den Produktseiten (T8)","Muster, R":"Hinweis nach E-011 mit Rechnung"};
+const BK={"KI":"Einschätzung der KI – keine Feststellung","R":"Rechnung aus Planwerten","E":"Einstufung T5","Muster":"regelbasierter Hinweis nach E-011","R, Produktseiten":"Rechnung aus den Produktseiten (T8)","Muster, R":"Hinweis nach E-011 mit Rechnung","These":"These Christian, wird geprüft – keine Feststellung"};
 const GH="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/gesamtbericht/";
 function mdInline(t){
   const dok=D.bericht?.meta?.dokument_id||"HH2027_T1";
-  let h=esc(t);
+  let h=esc(String(t??"").replace(/`(HH\d{4}_[A-Z0-9_]+)`/g,"$1"));  // Dokumentkennung in Code-Schrift: Beleg trotzdem verlinken
   // Links: relative Pfade (Berichte im Repo) auf GitHub (main) umschreiben
   h=h.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,txt,u)=>{let url=u.replace(/&amp;/g,"&");if(!/^https?:/.test(url)){try{url=new URL(url,GH).href}catch(e){return txt}}
     return `<a href="${esc(url)}" target="_blank" rel="noopener">${txt.replace(/`/g,"")} ↗</a>`});
   h=h.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g,"$1<i>$2</i>").replace(/`([^`]+)`/g,"<code>$1</code>");
-  h=h.replace(/\[((?:R|E|KI|Muster)(?:, [^\]]+)?)\]/g,(m,k)=>`<span class="badge" title="${esc(BK[k.replace(/<[^>]+>/g,"")]||"Kennzeichen T8: "+k.replace(/<[^>]+>/g,""))}">${k}</span>`);
+  h=h.replace(/\[((?:R|E|KI|These|Muster)(?:, [^\]]+)?)\]/g,(m,k)=>`<span class="badge" title="${esc(BK[k.replace(/<[^>]+>/g,"")]||"Kennzeichen T8: "+k.replace(/<[^>]+>/g,""))}">${k}</span>`);
   const L=(d,s)=>beleg(d,+s).replace(/>[^<]*<\/a>$/,`>S. ${s}</a>`);
   h=h.replace(/\b(HH\d{4}_[A-Z0-9_]+)\s+S\.\s?(\d{1,3})\b/g,(m,d,s)=>D.dokumente[d]?d.replace("HH2027_","")+" "+L(d,s):m);
   h=h.replace(/(^|[^\w>])S\.\s?(\d{1,3})\b/g,(m,pre,s)=>pre+L(dok,s));
@@ -924,7 +924,8 @@ function md(t){
     if(/^\s*\|/.test(l)){ const rows=[]; while(i<L.length&&/^\s*\|/.test(L[i])){rows.push(L[i]);i++;}
       const cells=r=>r.trim().replace(/^\||\|$/g,"").split("|").map(c=>c.trim());
       const head=cells(rows[0]), body=rows.slice(rows[1]&&/^[\s|:-]+$/.test(rows[1])?2:1);
-      out+=`<div class="tbl"><table><tr>${head.map(c=>`<th>${mdInline(c)}</th>`).join("")}</tr>${body.map(r=>`<tr>${cells(r).map((c,j)=>`<td class="${j&&/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c)?"n":""}">${mdInline(c)}</td>`).join("")}</tr>`).join("")}</table></div>`; continue; }
+      const isN=c=>/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c), txtCol=head.map((_,j)=>!j||!body.some(r=>isN(cells(r)[j]||"")));
+      out+=`<div class="tbl"><table><tr>${head.map((c,j)=>`<th${txtCol[j]?' style="text-align:left"':""}>${mdInline(c)}</th>`).join("")}</tr>${body.map(r=>`<tr>${cells(r).map((c,j)=>`<td class="${j&&/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c)?"n":""}">${mdInline(c)}</td>`).join("")}</tr>`).join("")}</table></div>`; continue; }
     if(/^\s*(\d+\.|-)\s/.test(l)){ const ol=/^\s*\d+\./.test(l); const st=ol?parseInt(l):1; const it=[];
       while(i<L.length&&(/^\s*(\d+\.|-)\s/.test(L[i])||(/^\s{2,}\S/.test(L[i])&&it.length))){ if(/^\s*(\d+\.|-)\s/.test(L[i])) it.push(L[i].replace(/^\s*(\d+\.|-)\s/,"")); else it[it.length-1]+=" "+L[i].trim(); i++; }
       out+=`<${ol?`ol start="${st}"`:"ul"} class="bt-list">${it.map(x=>`<li>${mdInline(x)}</li>`).join("")}</${ol?"ol":"ul"}>`; continue; }
@@ -933,6 +934,31 @@ function md(t){
     out+=`<p>${mdInline(p.join(" "))}</p>`;
   }
   return out;
+}
+const T10B=`<span class="badge" title="Analyse des Threads T10 aus den Plandaten – keine Angabe des Landkreises">Analyse T10</span>`;
+function t10Abschnitte(text){
+  // Markdown-Bericht in Abschnitte „## …“ zerlegen; Kopf und Kernaussage stehen oben als Karte
+  const teile=String(text||"").split(/^## /m).slice(1);
+  return teile.map(t=>{const nl=t.indexOf("\n"), titel=t.slice(0,nl).trim(), body=t.slice(nl+1).replace(/^### (.+)$/gm,"**$1**").replace(/^> ?/gm,"");
+    if(/^Kernaussage/.test(titel)) return "";
+    const fc=/Faktencheck/.test(titel);
+    return `<section class="block bericht"><h2>${mdInline(titel.replace(/^\d+(\.\d+)?\s+/,""))}</h2>${fc?`<div class="fcbox" style="margin-top:0"><h3>Aussage der Verwaltung und Planzahlen</h3><div class="bt">${md(body)}</div></div>`:`<div class="bt">${md(body)}</div>`}</section>`}).join("");
+}
+function vSchulden(){
+  const T=D.schulden; if(!T) return `<div><p class="eyebrow">Analyse</p><h1>Schulden, Rücklagen und Sondervermögen</h1><p class="hint">Die Auswertung T10 ist in diesem Datenstand nicht geladen.</p></div>`;
+  const H=T.gesamt?.hauptbefunde||[], v1=T.berichte?.v1||"";
+  const m=v1.match(/\*\*voraussichtlich 31\.12\.2026 \/ Beginn 2027\*\*\s*\|\s*\*\*([\d.,]+)\*\*\s*\|\s*\*\*([\d.,]+)\*\*/), dm=m?[0,"+"+(zahl(m[2])-zahl(m[1])).toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1})]:null;
+  const teur=x=>x+" T€";
+  const widerspruch=m?`<section class="block" style="border-left:4px solid var(--schlecht)"><h2>Ungeklärter Widerspruch: ordentliche Rücklage zu Beginn 2027 <span class="badge bad">ungeklärt</span></h2>
+    ${kpi([["Vorbericht "+beleg("HH2027_T1",92),teur(m[1])],["Rücklagenübersicht "+beleg("HH2027_T1",769),teur(m[2])],["Differenz <span class=\"badge\">R</span>",dm?teur(dm[1]):"–"]])}
+    <p style="max-width:95ch;line-height:1.6">Der Haushaltsplan nennt für dieselbe Rücklage und denselben Stichtag zwei verschiedene Stände. Der Vorbericht leitet ${teur(m[1])} her, die Rücklagenübersicht nennt ${teur(m[2])} ohne Herleitung. Die Beschlussvorlage spricht von 19,6 Mio. € „gemäß Jahresabschluss 2025“ (${beleg("HH2027_VORLAGE",1)}), das entspricht dem Wert des Vorberichts. Welcher Stand gilt, ist offen; der Atlas zeigt beide Werte und löst den Widerspruch nicht auf.</p></section>`:"";
+  return `<div><p class="eyebrow">Analyse · ${T10B} · Beträge aus dem Haushaltsplan, Tabellen in T€</p><h1>Schulden, Rücklagen und Sondervermögen</h1>
+  <p class="hint" style="max-width:85ch">Kreditschulden, Verbindlichkeiten, Rücklagen, Kassenlage und das Infrastruktur-Sondervermögen des Bundes im Haushalt 2027. „S.“ ohne Zusatz = Seite im Haushaltsplan Teil I. Kennzeichen: ohne Zusatz Fakt aus dem Plan, <span class="badge">R</span> Rechnung, <span class="badge">These</span> These, die geprüft wird, <span class="badge">KI</span> Einschätzung der KI.</p></div>
+  <section class="block bericht"><h2>Kernaussagen ${T10B}</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px">
+  ${H.map(h=>`<article style="border:1px solid var(--line);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px;text-transform:none;letter-spacing:0;color:var(--fg)">${esc(h.titel)}</h3><div class="bt"><p>${mdInline(h.kernaussage)}</p></div></article>`).join("")}</div></section>
+  ${widerspruch}
+  <h2 style="margin:8px 0 0">Verbindlichkeiten und Rücklagen</h2>${t10Abschnitte(v1)}
+  <h2 style="margin:8px 0 0">Sondervermögen Infrastruktur des Bundes</h2>${t10Abschnitte(T.berichte?.v2)}`;
 }
 function hauptbefundeBlock(){
   const H=D.hauptbefunde?.gesamt?.hauptbefunde; if(!H||!H.length) return "";
@@ -949,7 +975,7 @@ function schuldenBlock(){
   return `<section class="block bericht"><h2>Schulden, Rücklagen und Sondervermögen <span class="badge" title="Analysen Thread T10 aus der Datenbasis, Planstand ${esc(S.meta?.planstand||"")}">Analyse T10</span></h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
   ${H.map(h=>`<article style="border:1px solid var(--line,#ddd);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px">${esc(h.titel)}</h3><div class="bt">${md(h.kernaussage)}</div>
-   ${h.datei?`<p class="hint"><a href="${GHR}${esc(h.datei)}" target="_blank" rel="noopener">Ganze Analyse lesen ↗</a></p>`:""}</article>`).join("")}</div>
+   <p class="hint"><a href="#schulden">Ganze Analyse im Bereich Schulden &amp; Rücklagen</a>${h.datei?` · <a href="${GHR}${esc(h.datei)}" target="_blank" rel="noopener">Bericht auf GitHub ↗</a>`:""}</p></article>`).join("")}</div>
   <p class="hint">Kennzeichen: Fakt ohne Zusatz · <span class="badge">R</span> Rechnung · <span class="badge">These</span> These Christian, keine Feststellung · <span class="badge">KI</span> Einschätzung der KI. „S. n“ führt zur Seite in Teil I.</p></section>`;
 }
 function berichtBlock(ebene,key){
@@ -1092,6 +1118,7 @@ function route(){
   else if(h==="jugendhilfe") html=vJugend();
   else if(h==="leuna") html=vLeuna();
   else if(h==="freiwillig") html=vFreiwillig();
+  else if(h==="schulden") html=vSchulden();
   else if(h==="pruefung") html=vPruefung();
   else if(lastQuery.trim()) html=vSuche(lastQuery);
   else html=vStart();

@@ -28,6 +28,7 @@ Vorjahresdatenaufnahme (E-007).
   (Möglich: andere Budgetnummer 2025.)
 - BEF-T9-03 HH2027_T1 S. 121, Spalte 2025: Kreditaufnahme 70.035,0 / Tilgung 72.195,6 TEUR; der Vorbericht nennt für 2025 nur
   einen aufgenommenen Kommunalkredit von 2.000,0 TEUR (S. 20). Zeilen enthalten sonstige Finanzierungsvorgänge; Klärung offen.
+- Hinweis R: Tilgung 2027 im Finanzplan 3.609,5 TEUR (S. 121), Vorbericht S. 37 nennt 3.300,0 TEUR – noch zu klären.
 - Hinweis: Der Begriff „Haushaltskonsolidierungskonzept“ kommt in keinem Dokument der BV 062/2026 vor (Volltextsuche).
 
 ## Nächster Schritt
@@ -37,7 +38,7 @@ Vorjahresdatenaufnahme (E-007).
 
 ## Anfragen an andere Threads
 - T0 ist geschlossen; mit Freigabe Christians (03.12.2026) selbst erledigt: T9 in `00_THREAD_PROTOKOLL.md`, BEF-T9-01…03 als P-19 bis P-21 in `05_OFFENE_PUNKTE.md` (Hinweis bei P-01)
-- R: (1) Zählt der Finanzmittelbestand als „Liquiditätsreserve“ im Sinne von § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA, wenn der Plan
+- R (beantwortet 03.12.2026, in A1 Nr. 5.3 und A2 Abschnitt 3 eingearbeitet): (1) Zählt der Finanzmittelbestand als „Liquiditätsreserve“ im Sinne von § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA, wenn der Plan
   Liquiditätsreserven mit 0 ausweist (S. 122)? (2) Ist nach § 100 Abs. 3 KVG LSA für HH 2027 ein Haushaltskonsolidierungskonzept
   erforderlich, wenn der Ausgleich nur mit einer erhofften Ergebnisverbesserung 2026 erreichbar wäre?
 - T2: Atlas – `out/hauptbefunde_atlas.json`, Schlüssel `gesamt.hauptbefunde[]` mit `id`, `titel`, `datei`, `kernaussage` (Markdown)

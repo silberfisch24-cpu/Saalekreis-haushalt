@@ -82,7 +82,7 @@ Rechengrößen zur Einordnung, keine Empfehlung:
 
 1. **2027 ist knapp, ab 2028 strukturell.** Der Ausgleich 2027 hängt an einem besseren Abschluss 2026. Dass das möglich ist, zeigt 2025: Das Ist lag +17,2 Mio. EUR über dem Nachtragsplan (S. 19, A3). Danach ist die Rücklage aber verbraucht, und jedes Jahr fehlen 40 bis 48 Mio. EUR.
 2. **Die Lücke ist zu groß für Einzelmaßnahmen.** Selbst der vollständige Verzicht auf alle freiwilligen Leistungen deckte nicht einmal die Lücke 2027. Nennenswert wirken nur Kreisumlage, Finanzausgleich des Landes und die Standards in den großen Pflichtbereichen (Jugend, Soziales, Schule). Die Verwaltung selbst verweist auf eine „auskömmliche Finanzausstattung durch das Land“ (S. 92).
-3. **Ohne Konsolidierungskonzept fehlt der Weg zum Ausgleich.** Nach dem Wortlaut von § 100 Abs. 3 KVG LSA liegt ein Konzept nahe, wenn der Plan den Ausgleich nicht darstellt. Ob die Kommunalaufsicht es für 2027 verlangt, beurteilt die KI nicht; Rechtsfrage an Thread R.
+3. **Ohne Konsolidierungskonzept fehlt der Weg zum Ausgleich.** Nach dem Wortlaut von § 100 Abs. 3 KVG LSA liegt ein Konzept nahe, wenn der Plan den Ausgleich nicht darstellt. Thread R stuft ein: Nach dem Wortlaut spricht viel für eine Pflicht schon 2027, spätestens ab 2028; abschließend urteilt die Kommunalaufsicht (Landesverwaltungsamt, § 144 Abs. 3 KVG LSA, 06 A.9).
 4. **Unklar in den Unterlagen:** die aktuelle Prognose für das Ergebnis 2026, Inhalt und Betrag der „Konsolidierungsmaßnahmen“ (S. 92) sowie die Rücklagenangabe der Vorlage („gemäß Jahresabschluss 2025 19,6 Mio. EUR“, HH2027_VORLAGE S. 1) gegenüber 36.485,6 TEUR zum 31.12.2025 und 19.666,1 TEUR voraussichtlich zum 31.12.2026 (S. 92).
 
 ## Verknüpfungen

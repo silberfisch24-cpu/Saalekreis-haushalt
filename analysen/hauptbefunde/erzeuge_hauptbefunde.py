@@ -558,8 +558,9 @@ def a1(R, sha):
              "Standards in den großen Pflichtbereichen (Jugend, Soziales, Schule). Die Verwaltung selbst verweist auf eine "
              "„auskömmliche Finanzausstattung durch das Land“ (S. 92).")
     L.append("3. **Ohne Konsolidierungskonzept fehlt der Weg zum Ausgleich.** Nach dem Wortlaut von § 100 Abs. 3 KVG LSA "
-             "liegt ein Konzept nahe, wenn der Plan den Ausgleich nicht darstellt. Ob die Kommunalaufsicht es für 2027 verlangt, "
-             "beurteilt die KI nicht; Rechtsfrage an Thread R.")
+             "liegt ein Konzept nahe, wenn der Plan den Ausgleich nicht darstellt. Thread R stuft ein: Nach dem Wortlaut spricht viel "
+             "für eine Pflicht schon 2027, spätestens ab 2028; abschließend urteilt die Kommunalaufsicht (Landesverwaltungsamt, "
+             "§ 144 Abs. 3 KVG LSA, 06 A.9).")
     L.append("4. **Unklar in den Unterlagen:** die aktuelle Prognose für das Ergebnis 2026, Inhalt und Betrag der "
              "„Konsolidierungsmaßnahmen“ (S. 92) sowie die Rücklagenangabe der Vorlage („gemäß Jahresabschluss 2025 19,6 Mio. "
              f"EUR“, HH2027_VORLAGE S. 1) gegenüber {teur(rl['stand25'])} TEUR zum 31.12.2025 und {teur(rl['stand26'])} TEUR "
@@ -638,8 +639,9 @@ def a2(R, sha):
     L.append(f"- **Ausgleich Finanzhaushalt** (§ 98 Abs. 3 Nr. 2 KVG LSA, ab 2026 anzuwenden, 06 A.1): Der Saldo der laufenden "
              f"Verwaltungstätigkeit soll mindestens die planmäßige Tilgung decken. 2027: Saldo {mio(fp[16][2027])}, Tilgung "
              f"{mio(fp[26][2027])} Mio. EUR – nicht erfüllt aus dem Saldo [R]. Die Regel gilt als erfüllt, wenn der Fehlbetrag "
-             "durch Liquiditätsreserven gedeckt werden kann; der Plan weist Liquiditätsreserven mit 0 aus (S. 122). Ob der "
-             "Finanzmittelbestand hier anzurechnen ist, ist eine Rechtsfrage (Anfrage an R).")
+             "durch Liquiditätsreserven gedeckt werden kann; der Plan weist Liquiditätsreserven mit 0 aus (S. 122). Thread R "
+             "stuft ein: 2027 rechnerisch deckbar, sofern die gebundenen Mittel als Reserve zählen (offen); ab 2028 ist die Regel "
+             "verfehlt.")
     L.append("- Die Verwaltung: Ab 2028/2029 seien Liquiditätskredite nötig (S. 35, S. 92); der Schuldendienst könne „nicht mehr aus "
              "eigenen Mitteln erbracht werden“ und müsse „über Kassenkredite finanziert werden“ (S. 94).\n")
 

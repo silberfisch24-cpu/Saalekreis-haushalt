@@ -52,12 +52,20 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
   Generator vorliegt. Produkte 31332 und 31352 gibt es nur im HH 2026 (Ergebnis 2024 6,0 bzw. 2,3 TEUR, danach 0) – unerheblich.
   Der 1. Nachtrag 2026 liegt nicht als Planebene in der DB; nur Gesamt (S. 22: Defizit 2026 +2.656,2 TEUR auf 38.112,3 TEUR) ist belegt.
 
+- **D4 Zuschuss je Mengeneinheit (Vorgabe Christian 03.12., 21:46):** 57 Produkte mit Mengengröße aus den Grundzahlen
+  (Besucher, Schüler, Fälle, BG, Leistungsberechtigte …): Satz „Je <Einheit> beträgt der Zuschussbedarf …“ (Ist 2024, Ist 2025,
+  Plan 2027, Plan 2030) und Tabellenzeilen Menge/Zuschuss je Einheit. Plausibilität als [Muster]: Menge pauschal geplant (9),
+  Mengenplanung weicht vom Ist ab (16), Sprung je Einheit (32), Menge und Zuschuss gegenläufig (5). Abschnitt 3: Vergleich
+  Sekundarschulen/Gymnasien je Schüler (Median 1.178 EUR, vier Ausreißer ≥ 1,5-fach). Kennzahlen HH 2025 nicht verwendet (P).
+  Abgeglichen mit T5-Pilot (#113, normierung.csv): Formulierung und zwei Nachkommastellen übernommen, Ist 2023/Plan 2024 aus
+  HH 2025 nur mit wörtlichem PDF-Beleg; Mengen und Werte je Einheit identisch (neue Prüfung, 56 Werte grün).
+
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T8-01 S. 35: Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle derselben Seite und S. 122: −85.128,6 TEUR
 - BEF-T8-02 S. 742 (54211): Kennzahl „Unterhaltung pro Straßenkilometer“ 2027 gedruckt −163.224,96 €, Grundzahlen ergeben −13.224,96 €
 - BEF-T8-03 S. 399 (21622): Klassenstärke 2026 gedruckt 36,34 (= Wert „Bewirtschaftungskosten je qm“), Schüler/Klassen = 24,05
-- BEF-T8-05 Querbudget 99-1: Ansatz 2026 Aufwendungen 79.752,5 TEUR im Vorbericht HH 2026 (HH2026_T1 S. 33), 78.752,5 TEUR im
-  Vorbericht HH 2027 (S. 37); Zuschuss 77.125,4 vs. 76.125,4 TEUR – genau 1,0 Mio. EUR, Ursache (Nachtrag?) nicht belegt
+- BEF-T8-05 Querbudget 99-1: Ansatz 2026 79.752,5 (HH2026_T1 S. 33) vs. 78.752,5 TEUR (S. 37) – **geschlossen**: durch den
+  1. Nachtrag 2026 erklärt (HH2026_NT1 S. 21, 99-1/11141/501999 „Reduzierung Personalbudget“, S. 8; Prüfung P zu #104)
 - BEF-T8-04 Schul-Produktblätter: Kennzahlen 2026 passen in mehreren Schulen nicht zu den eigenen Grundzahlen 2026
   (`out/kennzahlen_nachrechnung.csv`); 21615/21616/21619 mit identischen Werten 2026 (S. 383, 387, 390)
 

@@ -561,8 +561,11 @@ def fipla_satz(D, e, treiber=None):
 
 MUSTER_RANG = {"Delle im Vorjahresansatz": 0, "Plan weit vom Ist": 1, "Spitze im Planjahr": 2, "Vorzeichenwechsel": 3,
                "schleichend": 4, "neu": 5, "weggefallen": 6, "Finanzplanung eingefroren": 7, "Plan-Ist-Abweichung": 8,
-               "Planverschiebung": 9}
-MUSTER_VJ = ("Plan-Ist-Abweichung", "Planverschiebung")   # aus dem Vorjahresplan; im Text als eigener Satz
+               "Planverschiebung": 9, "Menge pauschal geplant": 10, "Mengenplanung weicht vom Ist ab": 11,
+               "Sprung je Einheit": 12, "Menge und Zuschuss gegenläufig": 13}
+MUSTER_VJ = ("Plan-Ist-Abweichung", "Planverschiebung")
+MUSTER_MENGE = ("Menge pauschal geplant", "Mengenplanung weicht vom Ist ab", "Sprung je Einheit",
+                "Menge und Zuschuss gegenläufig")   # aus dem Vorjahresplan; im Text als eigener Satz
 
 
 # Werterhaltung und Wartung (521100, 521101) werden ab dem Planjahr gebündelt geplant (Anlage 2 Erhaltungsaufwand Hochbau,
@@ -825,6 +828,11 @@ def muster_vorjahr(D, MP):
                             text="", satz=(f"Der Ansatz {Y} fällt um {betrag(a27 - f27)} {guenstig(a27, f27)} aus als die "
                                            f"Finanzplanung im HH {V.pj} ({erg_np(f27, art=False)}; {st})."),
                             betrag_eur=round(a27 - f27, 2), dokument_id=V.dok, seite=V.ps_(p), jahr=Y))
+    for p in D.PRODS:
+        for name, satz in menge_saetze(D, p)[1]:
+            neu.append(dict(ebene="produkt", schluessel=p, teilhaushalt=D.PM.get(p, {}).get("th"), muster=name, text="",
+                            satz=satz, betrag_eur=round(D.p(p, 25, Y) - D.p(p, 25, D.Y_IST), 2), dokument_id=D.dok,
+                            seite=D.ps_(p), jahr=Y))
     for m in neu:
         m["text"] = f"{m['schluessel']} {D.PM.get(m['schluessel'], {}).get('bez', '')}: {m['satz']}"
     MP.extend(neu)
@@ -849,10 +857,201 @@ def pruefungen_vj(D):
         out.append(f"{'OK ' if neu_ok else 'ABW'} Produkte HH {D.Y} im HH {V.pj} vorhanden: {len(D.PRODS) - len(fehlt)} von "
                    f"{len(D.PRODS)}" + (f" (fehlen, erst ab {V.pj + 1} geplant: {', '.join(fehlt)})" if fehlt else ""))
         weg = [p for p in V.PRODS if p not in D.P]
+        if V is D.V:   # einmal: Zuschuss je Nutzer gegen T5-Normierung (analysen/aufgabenart/freiwillig/normierung.csv)
+            nf = ROOT / "analysen/aufgabenart/freiwillig/normierung.csv"
+            if nf.exists():
+                abw_n, n_n = [], 0
+                for row in csv.DictReader(open(nf, encoding="utf-8"), delimiter=";"):
+                    r_, md_ = menge_reihe(D, row["produkt"])
+                    if not md_ or row["einheit"].lower()[:6] not in md_[1].lower():   # gleiche Mengenart (T5 hat teils zwei)
+                        continue
+                    sp = f"{row['jahr']} {'Ist' if row['wertart'] == 'Ergebnis' else 'Plan'}" \
+                        if row["wertart"] == "Ergebnis" or int(row["jahr"]) < D.Y_VJ else row["jahr"]
+                    if not r_ or sp not in r_:
+                        continue
+                    n_n += 1
+                    if abs(float(row["menge"]) - r_[sp][0]) > 0.5:
+                        abw_n.append(f"{row['produkt']} {sp}: T5 {row['menge']} / T8 {r_[sp][0]}")
+                ok &= not abw_n
+                out.extend("ABW Menge " + x for x in abw_n)
+                out.append(f"{'OK ' if not abw_n else 'ABW'} Mengen je Produkt = T5-Normierung (normierung.csv), {n_n} Werte")
         if weg:
             out.append(f"HINWEIS Produkte nur im HH {V.pj}: " + ", ".join(
                 f"{p} (Ergebnis {V.Y_IST}: {V.p(p, 25, V.Y_IST):,.2f})" for p in weg))
     return ok, out
+
+
+# ---------------------------------------------------------------- Zuschuss je Mengeneinheit (Vorgabe Christian 03.12., Checkliste D4)
+# Mengengröße = Grundzahl des Produktblatts (Anzahl). Jahre: Ist 2024 und Plan 2025 aus dem HH 2026, Ist 2025 bis 2030 aus dem
+# HH 2027. Kennzahlen des HH 2025 sind ungeprüft (Vorgabe P) und werden nicht verwendet. Zuschuss = −Ergebnis Z. 25, also mit
+# Personal, Abschreibungen und interner Leistungsverrechnung. Mehrere gleichartige Mengen werden nur dort addiert, wo sie
+# dieselbe Einheit zählen (kuratiert in MENGE_SUMME); uneinheitliche Mengen bleiben ohne Kennzahl.
+RE_MENGE = re.compile(r"besucher|schülerzahl|schüleranzahl|^schüler$|fälle|nutzer|kursteilnehmer|bedarfsgemeinschaft|"
+                      r"leistungsberechtigte|^anträge$|^personen|kinder, für die|beistandschaften|amtsvormundschaften|"
+                      r"geförderte projekte|wohnform", re.I)
+MENGE_WAHL = {   # Produkt -> (Grundzahlen, die addiert werden, Einheit im Singular)
+    "24111": (("Schüleranzahl - Insgesamt",), "Schüler"),
+    "31161": (("Bedarfsgemeinschaften (BG) - bei Erwersminderung (Jahresdurchschnitt)",
+               "Bedarfsgemeinschaft (BG) - im Alter (Jahresdurchscnitt)"), "Bedarfsgemeinschaft"),
+    "31211": (("Bedarfsgemeinschaft (BG)",), "Bedarfsgemeinschaft"),
+    "34511": (("Anzahl der bearbeiteten Fälle",), "Fall"),
+    "36331": (("Ambulante Hilfen zur Erziehung", "Sationäre Hilfen zur Erziehung", "Pflegkinder - minderjährig"), "Hilfefall"),
+    "36332": (("Hilfen UMA - gesamt",), "Hilfefall"),
+    "36341": (("Ambulante Hilfen für junge Volljährige", "Stationäre Hilfen für junge Volljährige", "Pflegkinder - volljährig"),
+              "Hilfefall"),
+    "36342": (("Inobhutnahmen in Einrichtungen", "Inobhutnahmen in Pflegefamilien"), "Inobhutnahme"),
+    "36343": (("Ambulante Eingliederungshilfen", "Sationäre Eingliederungshilfen"), "Hilfefall"),
+}
+MENGE_OHNE = {"31151", "41431"}   # uneinheitliche Fallarten (Bestattung/Blindenhilfe/§ 67; Psychiatrie/KJPD/Sucht)
+
+
+def menge_einheit(name):
+    n = name.lower()
+    for key, wort in (("besucher", "Besucher"), ("schüler", "Schüler"), ("kursteilnehmer", "Kursteilnehmer"),
+                      ("bedarfsgemeinschaft", "Bedarfsgemeinschaft"), ("leistungsberechtigte", "Leistungsberechtigten"),
+                      ("anträge", "Antrag"), ("personen", "Person"), ("kinder", "Kind"), ("beistandschaft", "Beistandschaft"),
+                      ("vormundschaft", "Vormundschaft"), ("projekte", "Projekt"), ("wohnform", "Fall"), ("fälle", "Fall"),
+                      ("nutzer", "Nutzer")):
+        if key in n:
+            return wort
+    return "Einheit"
+
+
+def menge_def(D, p):
+    """(Liste Grundzahlen, Einheit) oder None."""
+    if p in MENGE_OHNE:
+        return None
+    if p in MENGE_WAHL:
+        namen, einheit = MENGE_WAHL[p]
+        return (list(namen), einheit) if all((p, n) in D.GZ for n in namen) else None
+    kand = [kn for (pp, kn) in D.GZ if pp == p and RE_MENGE.search(kn)
+            and (next(iter(D.GZ[(pp, kn)].values()))[1] in ("Anzahl", "BG", None))]
+    if len(kand) != 1:
+        return None
+    return [kand[0]], menge_einheit(kand[0])
+
+
+def menge_reihe(D, p):
+    """Mengen je Spalte: Ist J0 und Plan Y_IST aus HH Vorjahr, sonst HH Planjahr. Rückgabe dict Spalte -> (Menge, Seite, Dok)."""
+    md = menge_def(D, p)
+    if not md:
+        return None, None
+    namen, einheit = md
+    V, J0 = D.V, D.V.Y_IST
+    def summe(Dx, j):
+        werte = [Dx.GZ.get((p, n), {}).get(j) for n in namen]
+        if any(w is None or w[0] is None for w in werte):
+            return None
+        return sum(w[0] for w in werte), werte[0][2], Dx.dok
+    r = {}
+    V2 = getattr(D, "V2", None)
+    pdf_v2 = {}
+    if V2 and len(namen) == 1 and (p, namen[0]) not in V2.GZ and p in V2.PM:
+        # Grundzahl im HH 2025 nicht in der DB: Zeile „<Name> Anzahl n1 n2 …“ direkt aus dem Seitentext des Produkts (wie T5)
+        rx = re.compile(r"^" + re.escape(namen[0]) + r" Anzahl ((?:[0-9.]+ ?){2,6})$", re.M)
+        for sx in range(V2.PM[p]["s1"] or 0, (V2.PM[p]["s2"] or 0) + 1):
+            m_ = rx.search(V2.seiten.get((V2.dok, sx), ""))
+            if m_:
+                zz = [float(z.replace(".", "")) for z in m_.group(1).split()]
+                pdf_v2 = {V2.Y_IST: (zz[0], sx, V2.dok), J0: (zz[1], sx, V2.dok)}
+                break
+    if V2:   # HH 2025: Kennzahlen ungeprüft (P) -> nur, wenn jede Zahl wörtlich auf der PDF-Seite steht (Abgleich T5-Pilot)
+        for sp, j in ((f"{V2.Y_IST} Ist", V2.Y_IST), (f"{J0} Plan", J0)):
+            if j in pdf_v2:
+                r[sp] = pdf_v2[j]
+                continue
+            x = summe(V2, j)
+            if x and x[0] and x[0] > 0:
+                txt = norm(V2.seiten.get((V2.dok, x[1]), ""))
+                belegt = all(any(f" {t} " in f" {txt} " for t in (de(w[0], 0), str(int(w[0]))))
+                             for w in [V2.GZ[(p, n)][j] for n in namen] if w[0] == int(w[0]))
+                if belegt:
+                    r[sp] = x
+    for sp, Dx, j in ((f"{J0} Ist", V, J0), (f"{D.Y_IST} Plan", V, D.Y_IST), (f"{D.Y_IST} Ist", D, D.Y_IST),
+                      (str(D.Y_VJ), D, D.Y_VJ), (str(D.Y), D, D.Y), (str(D.Y_END), D, D.Y_END)):
+        x = summe(Dx, j)
+        if x and x[0] and x[0] > 0:
+            r[sp] = x
+    return (r, (namen, einheit)) if len(r) >= 3 else (None, None)
+
+
+def je_wert(eur, menge):
+    return f"{de(eur / menge, 2)} EUR"   # wie T5-Pilot (NORMIERUNG.md): zwei Nachkommastellen
+
+
+def menge_saetze(D, p):
+    """Satz „Zuschuss je <Einheit>“ über die Jahre [R] und Plausibilitätshinweise [Muster]. Rückgabe (Sätze, Musterliste, Tabellenzeilen)."""
+    r, md = menge_reihe(D, p)
+    if not r:
+        return [], [], []
+    namen, einheit = md
+    V, J0, Y_IST, Y_VJ, Y, Y_END = D.V, D.V.Y_IST, D.Y_IST, D.Y_VJ, D.Y, D.Y_END
+    V2 = D.V2
+    zu = {f"{V2.Y_IST} Ist": -V2.p(p, 25, V2.Y_IST), f"{J0} Plan": -V2.p(p, 25, J0), f"{J0} Ist": -V.p(p, 25, J0), f"{Y_IST} Plan": -V.p(p, 25, Y_IST), f"{Y_IST} Ist": -D.p(p, 25, Y_IST),
+          str(Y_VJ): -D.p(p, 25, Y_VJ), str(Y): -D.p(p, 25, Y), str(Y_END): -D.p(p, 25, Y_END)}
+    if zu.get(str(Y), 0) <= 0:
+        return [], [], []          # Überschuss: keine Zuschusskennzahl
+    je = {sp: zu[sp] / r[sp][0] for sp in r if zu.get(sp, 0) > 0}
+    mname = namen[0] if len(namen) == 1 else " + ".join(namen)
+    bel = "; ".join(sorted({f"{d_} S. {s}" if d_ != D.dok else f"S. {s}" for _, s, d_ in r.values()}))
+    reihe = [sp for sp in (f"{V2.Y_IST} Ist", f"{J0} Ist", f"{Y_IST} Ist", str(Y), str(Y_END)) if sp in je]
+    txt = [f"{je_wert(zu[sp], r[sp][0])} im {'Ist ' + sp.split()[0] if 'Ist' in sp else 'Plan ' + sp}" for sp in reihe]
+    saetze = [f"Je {einheit} beträgt der Zuschussbedarf " + (", ".join(txt[:-1]) + " und " + txt[-1] if len(txt) > 1 else txt[0])
+              + f" [R]; Mengengröße „{mname}“ laut Produktblatt ({bel})."]
+    muster = []
+    # 1 pauschale Mengenplanung: gleiche Planmenge in allen Planjahren, Ist weicht relevant ab
+    plan_jahre = [j for j in range(Y_VJ, Y_END + 1)]
+    pm = [sum(D.GZ.get((p, n), {}).get(j, (None,))[0] or 0 for n in namen) for j in plan_jahre]
+    ist = r.get(f"{Y_IST} Ist", (None,))[0]
+    if len(set(pm)) == 1 and ist and abs(pm[0] - ist) / ist >= 0.05:
+        muster.append(("Menge pauschal geplant",
+                       f"Die Planmenge ist von {Y_VJ} bis {Y_END} gleich {de(pm[0], 0)} und liegt damit {proz(pm[0], ist)} "
+                       f"{'über' if pm[0] > ist else 'unter'} dem Ist {Y_IST} ({de(ist, 0)}); der Zuschuss je {einheit} im Plan "
+                       f"hängt an dieser Annahme."))
+    # 2 Planmenge gegen Ist (Treffsicherheit der Mengenplanung), 2024 und 2025
+    teile = []
+    for jj, Vx in ((J0, V2), (Y_IST, V)):
+        pl, iw = r.get(f"{jj} Plan", (None,))[0], r.get(f"{jj} Ist", (None,))[0]
+        if pl and iw and abs(pl - iw) / iw >= 0.10:
+            teile.append(f"für {jj} waren {de(pl, 0)} geplant ({vj_beleg(D, [r[f'{jj} Plan'][1]], Vx)}), erreicht wurden "
+                         f"{de(iw, 0)} ({'+' if iw > pl else '−'}{proz(iw, pl)})")
+    if teile:
+        muster.append(("Mengenplanung weicht vom Ist ab", "Mengenplanung: " + "; ".join(teile) + "."))
+    # 3 Sprung des Zuschusses je Einheit vom Ist zum Plan
+    if f"{Y_IST} Ist" in je and str(Y) in je:
+        a, b = je[f"{Y_IST} Ist"], je[str(Y)]
+        if abs(b - a) / a >= 0.20 and relevant(zu[str(Y)] - zu[f"{Y_IST} Ist"], zu[f"{Y_IST} Ist"]):
+            dm = (r[str(Y)][0] - ist) / ist if ist else 0
+            muster.append(("Sprung je Einheit",
+                           f"Der Zuschuss je {einheit} steigt vom Ist {Y_IST} zum Plan {Y} um {proz(b, a)}" if b > a else
+                           f"Der Zuschuss je {einheit} sinkt vom Ist {Y_IST} zum Plan {Y} um {proz(b, a)}")
+                           )
+            m = muster[-1]
+            zusatz = (f", die Menge {'steigt' if dm > 0 else 'sinkt'} dabei um {de(abs(dm) * 100, 0)} %" if abs(dm) >= 0.02
+                      else ", bei nahezu gleicher Menge")
+            muster[-1] = (m[0], m[1] + zusatz + ".")
+    # 3b Sprung je Einheit in der Finanzplanung (Planjahr -> Endjahr)
+    if str(Y) in je and str(Y_END) in je:
+        a, b = je[str(Y)], je[str(Y_END)]
+        if abs(b - a) / a >= 0.20 and relevant(zu[str(Y_END)] - zu[str(Y)], zu[str(Y)]):
+            muster.append(("Sprung je Einheit",
+                           f"Bis {Y_END} {'steigt' if b > a else 'sinkt'} der Zuschuss je {einheit} laut Finanzplanung auf "
+                           f"{je_wert(zu[str(Y_END)], r[str(Y_END)][0])} ({'+' if b > a else '−'}{proz(b, a)} gegenüber {Y})"
+                           + (", bei gleicher Planmenge." if abs(r[str(Y_END)][0] - r[str(Y)][0]) < 1 else ".")))
+    # 4 Gegenläufig: Menge sinkt, Zuschuss steigt (oder umgekehrt) zwischen Ist und Plan
+    if ist and str(Y) in r:
+        dm = r[str(Y)][0] - ist
+        dz = zu[str(Y)] - zu[f"{Y_IST} Ist"]
+        if abs(dm) / ist >= 0.05 and relevant(dz, zu[f"{Y_IST} Ist"]) and (dm > 0) != (dz > 0):
+            muster.append(("Menge und Zuschuss gegenläufig",
+                           f"Vom Ist {Y_IST} zum Plan {Y} {'sinkt' if dm < 0 else 'steigt'} die Menge um {proz(r[str(Y)][0], ist)}, "
+                           f"der Zuschussbedarf {'steigt' if dz > 0 else 'sinkt'} um {betrag(dz)}."))
+    if muster:
+        saetze.append("Plausibilität [Muster]: " + " ".join(m[1] for m in muster))
+    spalten = (f"{V2.Y_IST} Ist", f"{J0} Plan", f"{J0} Ist", f"{Y_IST} Plan", f"{Y_IST} Ist", str(Y_VJ), str(Y), str(Y_END))
+    zeilen = [f"| {mname[:40]} | " + " | ".join(de(r[sp][0], 0) if sp in r else "–" for sp in spalten) + " |",
+              f"| Zuschuss je {einheit} (EUR) | " + " | ".join(de(je[sp], 2) if sp in je else "–" for sp in spalten) + " |"]
+    return saetze, muster, zeilen
 
 
 def produkt_text(D, p, MP):
@@ -881,8 +1080,10 @@ def produkt_text(D, p, MP):
     saetze.append(fipla_satz(D, e, tr if relevant(dz, e[Y]) else None))
     H = hist_werte(D, [p])
     saetze += hist_saetze(D, e, *H)
+    m_saetze, _, m_zeilen = menge_saetze(D, p)
+    saetze += m_saetze
     ms_alle = [m for m in MP if m["schluessel"] == p or m["schluessel"].startswith(p + ".")]
-    ms = [m for m in ms_alle if m["muster"] not in MUSTER_VJ]   # Plan-Ist/Planverschiebung stehen schon im Text
+    ms = [m for m in ms_alle if m["muster"] not in MUSTER_VJ + MUSTER_MENGE]   # stehen schon als eigener Satz im Text
     if ms:
         m = sorted(ms, key=lambda m: (MUSTER_RANG.get(m["muster"], 9), -abs(m["betrag_eur"])))[0]
         weitere = sorted({x["muster"] for x in ms} - {m["muster"]})
@@ -896,6 +1097,7 @@ def produkt_text(D, p, MP):
     for z, n in ((9, "Erträge (Z. 9)"), (17, "Aufwendungen (Z. 17)"), (25, "Ergebnis (Z. 25)")):
         tab.append(f"| {n} | {teur(V2.p(p, z, V2.Y_IST))} | {teur(V2.p(p, z, J0))} | {teur(V.p(p, z, J0))} | "
                    f"{teur(V.p(p, z, Y_IST))} | " + " | ".join(teur(D.p(p, z, j)) for j in (Y_IST, Y_VJ, Y, Y_END)) + " |")
+    tab += m_zeilen
     tab.append(f"\nBeleg: Teilergebnisplan {S(s)}; {J0} Ist und {Y_IST} Plan aus dem HH {V.pj} ({vj_beleg(D, H[1])}); "
                f"{V2.Y_IST} Ist und {J0} Plan aus dem HH {V2.pj} ({vj_beleg(D, H[3], V2)}).")
     return " ".join(saetze), "\n".join(tab), rel, [m["muster"] for m in ms_alle if m["ebene"] == "produkt"]
@@ -963,7 +1165,7 @@ def mengen_text(D, prods, subjekt, seiten_kern, MP, hist=None):
     if hist:
         saetze += hist_saetze(D, e, *hist)
     # Auffälligkeit
-    ms = [m for m in MP if m["schluessel"].split(".")[0] in prods and m["muster"] not in MUSTER_VJ]
+    ms = [m for m in MP if m["schluessel"].split(".")[0] in prods and m["muster"] not in MUSTER_VJ + MUSTER_MENGE]
     if ms:
         delle = [m for m in ms if m["muster"] == "Delle im Vorjahresansatz"]
         if len(delle) >= 2:
@@ -1883,6 +2085,12 @@ def bericht(D, tb, pruef_ok):
                                f"≥ 250 TEUR vom Ergebnis laut HH {V.pj} bzw. {Y} ab (Treffsicherheit der Planung; je Jahr ein Befund)",
         "Planverschiebung": f"Produktergebnis {Y}: Finanzplanung im HH {V.pj} weicht relevant und um ≥ 250 TEUR vom Ansatz {Y} ab "
                             f"(wandernde Finanzplanung)",
+        "Menge pauschal geplant": f"Mengengröße des Produktblatts {Y_VJ}–{Y_END} unverändert, Ist {Y_IST} weicht um ≥ 5 % ab",
+        "Mengenplanung weicht vom Ist ab": f"Planmenge {Y_IST} (HH {V.pj}) weicht um ≥ 10 % vom Ist {Y_IST} ab",
+        "Sprung je Einheit": f"Zuschuss je Mengeneinheit ändert sich vom Ist {Y_IST} zum Plan {Y} oder von {Y} bis {Y_END} um ≥ 20 %, "
+                             f"Zuschussänderung relevant",
+        "Menge und Zuschuss gegenläufig": f"Ist {Y_IST} zu Plan {Y}: Menge ändert sich um ≥ 5 %, Zuschuss relevant in die "
+                                          f"Gegenrichtung",
     }
     w("| Muster | Regel | Anzahl | Volumen TEUR |")
     w("|---|---|---:|---:|")
@@ -1923,6 +2131,28 @@ def bericht(D, tb, pruef_ok):
         w("")
         for m in lst[:6]:
             w(f"- {pname(D, m['schluessel'])}: {m['satz']}")
+        w("")
+    # Zuschuss je Mengeneinheit: Überblick und Vergleich gleichartiger Produkte (Schulen)
+    mr = {p: menge_reihe(D, p) for p in D.PRODS}
+    mit = [p for p, (r_, md_) in mr.items() if r_ and D.p(p, 25, Y) < 0]
+    w(f"**Zuschuss je Mengeneinheit** [R] (Vorgabe Christian 03.12.): Für {len(mit)} Produkte nennt das Produktblatt eine "
+      f"Mengengröße (Besucher, Schüler, Fälle, Bedarfsgemeinschaften, Leistungsberechtigte u. a.); der Zuschuss je Einheit "
+      f"steht im Produkttext des Atlas mit Plausibilitätsprüfung. Regeln und Zahl der Hinweise: Tabelle oben (letzte vier Muster).")
+    w("")
+    schulen = sorted(((-D.p(p, 25, Y) / mr[p][0][str(Y)][0], p) for p in mit
+                      if mr[p][1][1] == "Schüler" and str(Y) in mr[p][0] and p.startswith("21")), reverse=True)
+    if len(schulen) >= 5:
+        werte = sorted(x for x, _ in schulen)
+        med = werte[len(werte) // 2]
+        hoch = [(x, p) for x, p in schulen if x >= 1.5 * med]
+        w(f"Sekundarschulen und Gymnasien im Vergleich ({len(schulen)} Produkte 21xxx mit Schülerzahl, Plan {Y}): Der Zuschuss je Schüler liegt zwischen "
+          f"{de(werte[0], 0)} und {de(werte[-1], 0)} EUR, der Median bei {de(med, 0)} EUR [R]. Mindestens das 1,5-Fache des "
+          f"Medians [Muster]: " + ("; ".join(f"{pname(D, p)} {de(x, 0)} EUR ({S(D.ps_(p))})" for x, p in hoch) if hoch else "keine")
+          + ".")
+        sp_ = [p for _, p in hoch if any(m["schluessel"] == p and m["muster"] == "Spitze im Planjahr" for m in MP)]
+        if hoch:
+            w(f"Davon mit Muster „Spitze im Planjahr“ (Zuschuss {Y} höher als {Y_VJ} und {Y + 1}): "
+              + f"{len(sp_)} von {len(hoch)}" + (f" ({', '.join(sp_)})" if sp_ else "") + ".")
         w("")
     kern_muster = (f"8. **Musterprüfung** [Muster]: {len(MP)} regelbasierte Hinweise, u. a. "
                    + ", ".join(f"{zaehl[n][0]} × {n}" for n in regeln if zaehl.get(n, [0])[0]) +
@@ -2001,6 +2231,11 @@ def bericht(D, tb, pruef_ok):
       "Tabelle (12711 S. 49, 36332 S. 81) sind im Skript wörtlich hinterlegt. Die Kontenabgrenzung der Querbudgets 99-4 "
       "(Konten 521100–521102 der fünf Produkte) und 99-7 (522100, 522110, 522120 in 54211) hat T8 aus den Tabellen S. 42 "
       "abgeleitet; die Summen 2027 stimmen exakt [R]. Die Bewertung ist eine Einstufung nach diesen Regeln, kein Urteil über die Verwaltung.")
+    w(f"- Zuschuss je Mengeneinheit: Ergebnis Z. 25 (mit Personal, Abschreibungen, interner Leistungsverrechnung) geteilt durch die "
+      f"Mengengröße der Grundzahlen des Produktblatts; Ist {D.V.Y_IST} und Plan {Y_IST} aus dem HH {D.V.pj}, sonst HH {Y}. "
+      f"Kennzahlen des HH {D.V2.pj} sind noch ungeprüft und nicht verwendet. Mehrere Mengen werden nur addiert, wo sie dieselbe "
+      f"Einheit zählen (z. B. Hilfen zur Erziehung ambulant + stationär + Pflegekinder); uneinheitliche Fallarten (31151, 41431) "
+      f"bleiben ohne Kennzahl.")
     w("- Muster sind Hinweise nach festen Regeln, keine Feststellung von Fehlern. Zitate der Verwaltung sind wörtlich und gegen den "
       "Seitentext geprüft (`textbelege.csv`).")
     w("- Ämter: Summe der zugeordneten Produkte; Mehrfachzuordnungen (¹) nicht addieren. Produkte ohne Amt laut S. 15 fehlen in den Amtssummen.")

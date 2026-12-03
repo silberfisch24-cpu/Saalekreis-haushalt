@@ -241,3 +241,10 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Prüfungen in `data/ja/ja_pruefungen.txt`: 21/21 ok (Aktiva = Passiva je Stichtag, Bilanz 2024 Vorjahresspalte = Bilanz 2023, Erträge − Aufwendungen = Ergebnis, Ein − Aus = Saldo).
 - `plan_ist.csv` hat jetzt `ist_lt_jahresabschluss` (Gesamtzeilen 9/17/18/22, 2023/2024). Jahresergebnis: 2023 −1.232.562,31 €, 2024 +5.481.490,00 € (JA) = Ergebnisspalte der Pläne.
 - Druckfehler Quelle: Bilanz 2023 Pos. 2.3.2 „3.249.331.11“ (Punkt statt Komma), als 3.249.331,11 gelesen.
+- Druckbild-Befund (Hinweis P zu #107): `ja_pruefungen.txt` führt ihn jetzt als Zeile „HINWEIS Druckbild“ (REG_2023_JA_Jahresabschluss S. 12).
+
+## 2026-12-03 Nachtschicht – Atlas-Sammelrunde (B15), DV 2026-12-03-2200
+- Leuna & Kreisumlage: neuer Abschnitt „Langfristreihe 2019–2027“ aus T7 (#103, `zeitreihe_kreisumlage.json` und `…_gemeinden.csv`): Grafik gesamt/Leuna/übrige 19, Tabelle mit Fundstelle je Jahr, aufklappbar je Gemeinde 2019–2027 mit Δ 2019–2026 [R]. Fundstellen außerhalb der HH-Pläne 2024–2027 stehen als Text.
+- Jahresvergleich (#jahre, Menüpunkt jetzt „Jahresvergleich“): drei neue Abschnitte aus H4–H6: Plan-Ist 2023–2025 der Gesamtzeilen 9/17/18/22 (Ansatz, Ansatz lt. Folgeplan, Ergebnis lt. Plan, Ist lt. JA), wandernde Finanzplanung je Zieljahr 2025–2029 (HH 2024–2027), Bilanz 31.12.2022–2024 und Finanzrechnungssalden Plan/Ist 2023/2024. Zitierte Seiten aus HH2024_KF und HH2025_T1 sind im Atlas aufrufbar.
+- T10 (#106): `t10_atlas.json` durch Neuexport übernommen. T8 (#104) war bei der Runde noch offen; nach Merge genügt ein Neuexport (keine Codeänderung nötig).
+- H8 Investitionsprogramme: erledigt mit Verweis auf T10 #106 (`analysen/verbindlichkeiten_ruecklagen/out/vorjahresvergleich_modell.csv`); keine eigene Aufnahme durch T2.

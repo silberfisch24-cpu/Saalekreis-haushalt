@@ -150,7 +150,7 @@ footer{font-size:12px;color:var(--muted)}
   </div>
   <div class="wrap"><nav class="quick" aria-label="Schnellzugriff">
     <a href="#start">Übersicht</a><a href="#gesamt">Gesamtplan</a><a href="#aemter">Ämter</a><a href="#teilhaushalte">Teilhaushalte</a>
-    <a href="#stellen">Personal</a><a href="#jugendhilfe">Jugendhilfe</a><a href="#leuna">Leuna &amp; Kreisumlage</a><a href="#aufgaben">Pflicht/freiwillig</a><a href="#freiwillig">Freiwillige Leistungen</a><a href="#schulden">Schulden &amp; Rücklagen</a><a href="#orte">Gemeinden</a><a href="#jahre">2026/2027</a><a href="#aenderungen">Änderungen zum Entwurf</a><a href="#pruefung">Datenprüfung</a>
+    <a href="#stellen">Personal</a><a href="#jugendhilfe">Jugendhilfe</a><a href="#leuna">Leuna &amp; Kreisumlage</a><a href="#aufgaben">Pflicht/freiwillig</a><a href="#freiwillig">Freiwillige Leistungen</a><a href="#schulden">Schulden &amp; Rücklagen</a><a href="#orte">Gemeinden</a><a href="#jahre">Jahresvergleich</a><a href="#aenderungen">Änderungen zum Entwurf</a><a href="#pruefung">Datenprüfung</a>
   </nav></div>
 </header>
 
@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-2130"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-2200"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -464,7 +464,7 @@ function vJahre(){
   const zeile=(r,label)=>`<tr${r.key!=="gesamt"?` class="click" data-go="p-${r.key}"`:""}><td>${label}</td>${num(r.e24)}${num(r.b26)}${num(r.nt)}${num(r.n26)}${num(r.p27,"y27")}${num(d(r))}<td class="src">${beleg(r.b[0],r.b[1])} ${beleg(r.b27[0],r.b27[1])}</td></tr>`;
   const sortiert=[...P26].sort((a,b)=>Math.abs(d(b)??0)-Math.abs(d(a)??0));
   const nt=V.nachtrag;
-  return `<div><p class="eyebrow">Jahresvergleich Ergebnisplan</p><h1>Plan 2026 und Plan 2027</h1>
+  return `<div><p class="eyebrow">Jahresvergleich Ergebnisplan</p><h1>Plan 2026 und Plan 2027, langfristige Reihen</h1>
   <p class="hint">Plan 2026 = Haushaltsbeschluss BV 871/2025 (HH2026_T1). Nachtrag = 1. Nachtragshaushalt 2026, BV 973/2026 (HH2026_NT1). Plan 2027 = Vorlage BV 062/2026. Ergebnis 2024 = Ist laut Plan 2026. Stellenplan und Anlagen 2026 sind noch nicht geprüft und deshalb hier nicht enthalten.</p></div>
   <section class="block"><h2>Gesamtergebnisplan</h2><div class="tbl"><table>${kopf}${V.gesamt.map(r=>zeile(r,esc(r.pos))).join("")}</table></div>
   <p class="hint">Abgleich: Die Spalte „Ansatz 2026“ im Plan 2027 stimmt in allen vier Gesamtzeilen mit „Plan 2026 nach Nachtrag“ überein (${V.gesamt.every(r=>r.ok)?"bestätigt":"Abweichung"}). Der Plan 2027 vergleicht also mit dem Stand nach dem 1. Nachtrag.</p></section>
@@ -472,7 +472,31 @@ function vJahre(){
   <p class="hint">Ergebnis = Erträge − Aufwendungen; negativ heißt Zuschussbedarf. Bei ${ab.length} Produkten weicht „Ansatz 2026“ im Plan 2027 von „Plan 2026 nach Nachtrag“ ab, zusammen um ${fmt(ab.reduce((a,r)=>a+(r.v26-r.n26),0))} €. Das ist genau der Saldo der Nachtragszeilen zur Werterhaltung ohne Produktangabe (+1.425.700 − 205.000 − 931.400 € ${beleg("HH2026_NT1",21)}). Die pauschale Personalkürzung (−1.000.000 €, Produkt 11141) steht im Plan 2027 unter Produkt 61211. Abweichende Produkte: ${ab.map(r=>`<a href="#p-${r.key}">${r.key}</a> (${fmt(r.v26-r.n26)})`).join(", ")}.</p></section>
   <section class="block"><h2>Änderungen durch den 1. Nachtrag 2026 (${nt.length} Positionen)</h2><div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Teil</th><th>Plan 2026</th><th>Plan neu</th><th>Änderung</th><th>Beleg</th></tr>
   ${nt.map(a=>`<tr><td><span class="k">${esc([a.bkz,a.pr,a.kto,a.m].filter(Boolean).join(" "))}</span> ${esc(a.txt||"")}${a.pr&&P[a.pr]?` · <a href="#p-${a.pr}">${esc(P[a.pr].bez)}</a>`:""}</td><td>${esc(a.ab.replace("Finanzierungstätigkeit","Finanzierung"))}: ${esc(a.teil)}</td>${num(a.alt)}${num(a.neu)}${num(a.diff)}<td class="src">${beleg("HH2026_NT1",a.s)}</td></tr>`).join("")}
-  </table></div><p class="hint">Quelle zeigt bei 99-1 11141 501999 „Reduzierung Personalbudget“ Plan 0 und Plan neu 0, aber Änderung −1.000.000 € (Druckbild so). Bei 14.0025 (414114/531602) fehlt im Druck der Altwert; gelesen als 0, gedeckt durch die Summenzeile.</p></section>`;
+  </table></div><p class="hint">Quelle zeigt bei 99-1 11141 501999 „Reduzierung Personalbudget“ Plan 0 und Plan neu 0, aber Änderung −1.000.000 € (Druckbild so). Bei 14.0025 (414114/531602) fehlt im Druck der Altwert; gelesen als 0, gedeckt durch die Summenzeile.</p></section>${langfristBlock()}`;
+}
+function belT(t){const m=String(t||"").match(/^(\S+) S\. (\d+)$/);if(m&&D.dokumente[m[1]]) return beleg(m[1],+m[2]);const k=String(t||"").replace(/^REG_(\d{4})_JA_Jahresabschluss/,"JA $1");return `<span title="${esc(t||"")} – Dokument außerhalb der Haushaltspläne 2024–2027">${esc(k)}</span>`}
+function langfristBlock(){ // H4–H6 Nachtschicht: Plan-Ist, wandernde Finanzplanung, Jahresabschlüsse
+  const L=D.langfrist; if(!L) return "";
+  const bl=b=>b?beleg(b[0],b[1]):"";
+  const pi=L.plan_ist.map(r=>{const a=r.a1??r.a0;return `<tr><td>${esc(r.pos)}</td><td>${r.j}</td>${num(r.a0)}${num(r.a1)}${num(r.e)}${num(r.ja)}${num(r.e!=null&&a!=null?Math.round((r.e-a)*100)/100:null)}
+    <td class="src">${[bl(r.b0),bl(r.b1),bl(r.be),r.bja?belT(r.bja):""].filter(Boolean).join(" ")}</td></tr>`}).join("");
+  const PJ=[...new Set(L.fp.flatMap(r=>r.w.map(x=>x[0])))].sort();
+  const fp=L.fp.map(r=>{const w=Object.fromEntries(r.w.map(x=>[x[0],x]));const a=r.w[0],b=r.w[r.w.length-1];
+    return `<tr><td>${esc(r.pos)}</td><td>${r.ziel}</td>${PJ.map(j=>w[j]?`<td class="n${j===r.ziel?" y27":""}" title="${j===r.ziel?"Ansatz":"Finanzplanung"}">${fmt(w[j][1])}<div class="snip">${bl(w[j][2])}</div></td>`:`<td class="n"><span class="hint">–</span></td>`).join("")}${num(Math.round((b[1]-a[1])*100)/100)}</tr>`}).join("");
+  const J=L.ja, jj=[...new Set(J.map(r=>r.j))].sort();
+  const bil=["Summe: Anlagevermögen","2.4 liquide Mittel","Summe AKTIVA","1.1 Rücklagen","Summe: Eigenkapital","Summe: Sonderposten","Summe: Rückstellungen",
+    "4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsförderungsmaßnahmen","4.3 Verbindlichkeiten aus Liquiditätskrediten","Summe: Verbindlichkeiten"];
+  const st=[jj[0]-1,...jj];
+  const bv=(pos,y)=>{const ja=y<jj[0]?jj[0]:y;return J.find(r=>r.rw==="Bilanz"&&r.j===ja&&r.pos===pos&&r.sp===`31.12.${y}`)};
+  const bz=bil.map(pos=>`<tr><td>${esc(pos.replace(/^Summe: /,"").replace(" und zu bilanzierende Investitionsförderungsmaßnahmen",""))}</td>${st.map(y=>{const r=bv(pos,y);return r?`<td class="n">${fmt(r.v)}<div class="snip">${belT(r.b)}</div></td>`:`<td class="n"><span class="hint">–</span></td>`}).join("")}</tr>`).join("");
+  const fr=["Laufende Verwaltungstätigkeit","Investitionstätigkeit","Finanzierungstätigkeit"].map(ab=>`<tr><td>Saldo ${esc(ab)}</td>${jj.map(j=>["Plan","Ist"].map(sp=>{const r=J.find(x=>x.rw==="Finanzrechnung"&&x.j===j&&x.ab===ab&&x.pos==="Saldo"&&x.sp===`${sp} ${j}`);return r?`<td class="n">${fmt(r.v)}<div class="snip">${belT(r.b)}</div></td>`:"<td></td>"}).join("")).join("")}</tr>`).join("");
+  return `<section class="block"><h2>Langfristig: Ansatz, Ergebnis und Jahresabschluss 2023–2025</h2><div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Jahr</th><th>Ansatz lt. Plan des Jahres</th><th>Ansatz lt. Folgeplan</th><th>Ergebnis lt. Plan (2 Jahre später)</th><th>Ist lt. Jahresabschluss</th><th>Ergebnis − Ansatz [R]</th><th>Belege</th></tr>${pi}</table></div>
+  <p class="hint">Ansatz lt. Folgeplan = Vorjahresspalte des nächsten Plans (kann Nachträge enthalten); daran wird die Abweichung gemessen, sonst am Ansatz des Planjahres. Der Plan 2023 liegt nicht vor, daher fehlt für 2023 der Ansatz des Planjahres. Ergebnis lt. Plan = Spalte „Ergebnis“ im Plan zwei Jahre später; für 2023 und 2024 stimmt sie mit dem Jahresabschluss überein, für 2025 ist sie ein vorläufiges Ergebnis (Jahresabschluss 2025 liegt nicht vor). Jahresabschlüsse sind keine Dokumente des Atlas; ihre Fundstelle steht als Text.</p></section>
+  <section class="block"><h2>Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt</h2><div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Zieljahr</th>${PJ.map(j=>`<th>lt. HH ${j}</th>`).join("")}<th>letzter − erster Plan [R]</th></tr>${fp}</table></div>
+  <p class="hint">Je Zieljahr der Wert, den die Pläne nacheinander ausweisen: Finanzplanung, im Zieljahr selbst der Ansatz (hervorgehoben). HH 2024 nur als Kurzfassung (Teil I); die Gesamtzeilen sind vollständig.</p></section>
+  <section class="block"><h2>Bilanz laut Jahresabschluss (31.12.)</h2><div class="tbl"><table><tr><th style="text-align:left">Position</th>${st.map(y=>`<th>${y}</th>`).join("")}</tr>${bz}</table></div>
+  <p class="hint">Stand 31.12.${st[0]} aus der Vorjahresspalte des Jahresabschlusses ${jj[0]}. Summe Aktiva = Summe Passiva in allen Jahren; die Vorjahresspalte stimmt mit dem Vorjahresabschluss überein (Prüfungen in data/ja/ja_pruefungen.txt).</p>
+  <h3 style="font-size:14px;margin:12px 0 6px">Finanzrechnung: Salden Plan und Ist</h3><div class="tbl"><table><tr><th style="text-align:left">Saldo</th>${jj.map(j=>`<th>Plan ${j}</th><th>Ist ${j}</th>`).join("")}</tr>${fr}</table></div></section>`;
 }
 function vPruefung(){
   const ok=D.pruefung.filter(p=>p.erg==="ok").length;
@@ -728,6 +752,7 @@ function vLeuna(){
   <p class="hint" style="max-width:80ch">Werte aus dem Haushaltsplan 2027 und Anl. 3 zur BV 062/2026 mit Anhängen, je Wert mit Beleg. Zerlegung und Rechenbeispiel sind ${T7}: Rechnungen aus diesen Zahlen, keine Angaben des Landkreises. Werte aus dem Schreiben der Stadt Leuna stehen im Dokument nur als Scan; sie sind gelesen und von der Prüfung P am Seitenbild bestätigt (${VORL}). <a href="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md" target="_blank" rel="noopener">Bericht T7 lesen ↗</a></p></div>
   <section class="block"><h2>Zeitleiste 2023–2027</h2><div class="tbl"><table><tr><th>Reihe</th>${jahre.map(j=>`<th class="${j===2027?"y27":""}">${j}</th>`).join("")}<th>Verlauf</th></tr>${zr}</table></div>
   <p class="hint">Linie blau: Veränderung günstig für den Kreishaushalt; orange gestrichelt: ungünstig; grau: Zahlungen Leunas (neutral). Hohle Punkte: Werte lt. Stadt Leuna (Scan, geprüft); „vorläufig“ = von Leuna selbst als vorläufiges Ist bezeichnet. Die Kreisumlage 2023/2024 ist im HH 2027 nicht abgedruckt.</p></section>
+  ${leunaLangfrist(L.langfrist)}
   <section class="block"><h2>Kreisumlage: woher die Veränderung von 2026 auf 2027 kommt ${T7}</h2>
   <div class="tbl"><table><tr><th>Umlagegrundlage × Satz</th><th>Beitrag</th><th>Δ €</th><th>Belege</th></tr>
   ${lBalken(Z.posten.map(p=>({label:esc(p.label),wert:p.wert,sk:1,extra:p.belege.map(lBel).join(", ")})),zmax)}
@@ -744,6 +769,26 @@ function vLeuna(){
   <section class="block"><h2>Nachrechnung der Kreisumlage ${T7}</h2><div class="tbl"><table><tr><th>Jahr</th><th>nachgerechnet</th><th>Anl. 3 bzw. Ergebnis</th><th>Konto 418200 (DB)</th><th>Abweichung €</th></tr>
   ${pk.map(p=>`<tr><td>${p.jahr}</td>${num(p.berechnet)}${num(p.anl3_bzw_ergebnis)}${num(p.db_418200)}<td class="n">${p.abweichung}</td></tr>`).join("")}</table></div>
   <p class="hint">Nachgerechnet aus Umlagegrundlagen × Hebesätzen (Belege ${["B01","B02","B03","B10","B11","B12"].map(lBel).join(", ")}). Abweichung = nachgerechnet − Anl. 3 bzw. Ergebnis (Rundung je Gemeinde). Für 2026 weicht der Ansatz 418200 im HH 2027 von der Festsetzung ab.</p></section>`;
+}
+function leunaLangfrist(Z){ // Langfristreihe 2019–2027 (T7 #103); Belege als Fundstelle (Dokumente außerhalb des HH 2027)
+  if(!Z) return "";
+  const mio=v=>(v/1e6).toLocaleString("de-DE",{minimumFractionDigits:2,maximumFractionDigits:2});
+  const R=Z.reihe,W=640,H=170,P=40,j0=R[0].jahr,j1=R[R.length-1].jahr,mx=Math.max(...R.map(r=>r.kreisumlage_gesamt));
+  const X=j=>P+(j-j0)/(j1-j0)*(W-P-10),Y=v=>H-22-v/mx*(H-34);
+  const lin=(k,c,da)=>`<path d="${R.map((r,i)=>(i?"L":"M")+X(r.jahr).toFixed(1)+" "+Y(r[k]).toFixed(1)).join("")}" stroke="${c}" stroke-width="2" fill="none" ${da?'stroke-dasharray="4 3"':""}/>`+
+    R.map(r=>`<circle cx="${X(r.jahr).toFixed(1)}" cy="${Y(r[k]).toFixed(1)}" r="3" fill="${c}"><title>${r.jahr}: ${mio(r[k])} Mio. €</title></circle>`).join("");
+  const svg=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Kreisumlage 2019 bis 2027" style="max-width:100%">
+    ${[0,50,100,150].filter(v=>v*1e6<=mx).map(v=>`<line x1="${P}" x2="${W-10}" y1="${Y(v*1e6)}" y2="${Y(v*1e6)}" stroke="var(--line)"/><text x="${P-4}" y="${Y(v*1e6)+4}" text-anchor="end" font-size="10" fill="var(--muted)">${v}</text>`).join("")}
+    ${R.map(r=>`<text x="${X(r.jahr)}" y="${H-6}" text-anchor="middle" font-size="10" fill="var(--muted)">${r.jahr}</text>`).join("")}
+    ${lin("kreisumlage_gesamt","var(--muted)")}${lin("uebrige_19","var(--gut)")}${lin("leuna","var(--warn)",1)}</svg>`;
+  const rows=R.map(r=>`<tr><td>${r.jahr}${r.art!=="Festsetzung"?" ("+esc(r.art)+")":""}</td><td class="n">${mio(r.kreisumlage_gesamt)}</td><td class="n">${mio(r.leuna)}</td><td class="n">${mio(r.uebrige_19)} <span class="hint">[R]</span></td><td class="n">${r.anteil_leuna_pct.toLocaleString("de-DE")} % <span class="hint">[R]</span></td><td class="src">${belT(r.beleg_kreisumlage)}</td></tr>`).join("");
+  const J=R.map(r=>r.jahr),G=Object.entries(Z.gemeinden);
+  const gem=G.map(([g,w])=>{const a=w[2019]?.[0],b=w[2026]?.[0];return `<tr><td>${esc(g)}</td>${J.map(j=>`<td class="n" title="${esc(w[j]?.[1]||"")}">${w[j]?mio(w[j][0]):"–"}</td>`).join("")}<td class="n">${a!=null&&b!=null?mio(b-a):"–"}</td></tr>`}).join("");
+  return `<section class="block"><h2>Langfristreihe 2019–2027: Leuna und die übrigen 19 Gemeinden</h2>
+  <p class="hint" style="max-width:80ch">Festgesetzte Kreisumlage je Jahr (2027: Planung) in Mio. €, aus den Haushaltsplänen und Abwägungsanlagen der Jahre 2021–2027; Fundstelle je Zeile. „Übrige 19“ und „Anteil Leuna“ sind gerechnet [R]. Die Summe der 20 Gemeinden ergibt in jedem Jahr die gedruckte Summe. Fundstellen außerhalb der Haushaltspläne 2024–2027 stehen als Text. <a href="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md#4a-langfristreihe-20192027-leuna-gegen-die-übrigen-19-gemeinden-f" target="_blank" rel="noopener">Abschnitt 4a im Bericht T7 ↗</a></p>
+  ${svg}<p class="hint">Grau: Kreisumlage gesamt; blau: übrige 19 Gemeinden; orange gestrichelt: Leuna.</p>
+  <div class="tbl"><table><tr><th>Jahr</th><th>Kreisumlage gesamt</th><th>davon Leuna</th><th>übrige 19</th><th>Anteil Leuna</th><th>Fundstelle</th></tr>${rows}</table></div>
+  <details><summary>Kreisumlage je Gemeinde 2019–2027 (Mio. €, Fundstelle beim Überfahren)</summary><div class="tbl"><table><tr><th>Gemeinde</th>${J.map(j=>`<th>${j}</th>`).join("")}<th>Δ 2019–2026 [R]</th></tr>${gem}</table></div></details></section>`;
 }
 function leunaBeispiel(){
   const R=D.leuna.rechenbeispiel,f=R.faelle.find(x=>Math.sign(x.delta_ist)===LB.d&&x.hebesatz_leuna===LB.h&&x.variante_fau_in_ukmz===LB.v);

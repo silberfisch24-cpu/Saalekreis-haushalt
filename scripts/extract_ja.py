@@ -14,6 +14,7 @@ import pdfplumber
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "ja"
 NUM = r"-?\d{1,3}(?:\.\d{3})*(?:[.,]\d{2})?"
+DRUCKBILD = []  # Druckbild-Befunde (Hinweis P zu #107)
 
 
 def zahl(s):
@@ -48,6 +49,9 @@ def bilanz(pdf, dok, jahr, out):
             if not label:
                 continue
             for j, v in ((vj, mm.group(2)), (jahr, mm.group(3))):
+                if re.fullmatch(r"-?\d{1,3}(\.\d{3})+\.\d{2}", v):
+                    de = f"{zahl(v):,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+                    DRUCKBILD.append(f"{dok} S. {pno}: „{label}“ 31.12.{j} gedruckt als „{v}“ (Punkt statt Komma vor den Cent), gelesen als {de} EUR")
                 out.append(dict(ja_jahr=jahr, rechenwerk="Bilanz", abschnitt=seite_art, position=label, spalte=f"31.12.{j}",
                                 betrag_eur=zahl(v), dokument_id=dok, seite=pno, roh=v))
 
@@ -119,6 +123,8 @@ def main():
     with open(OUT / "ja_pruefungen.txt", "w", encoding="utf-8") as fh:
         for b, ok, d in pr:
             fh.write(f"{'OK ' if ok else '!! '}{b}: {d}\n")
+        for d in DRUCKBILD:
+            fh.write(f"HINWEIS Druckbild: {d}\n")
     print(sum(1 for x in pr if x[1]), "von", len(pr), "Prüfungen ok")
     from collections import Counter
     print(len(out), "Werte", Counter((r["ja_jahr"], r["rechenwerk"]) for r in out))

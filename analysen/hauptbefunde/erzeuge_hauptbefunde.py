@@ -129,6 +129,9 @@ TEXTBELEGE = {
     "bud_0201_it": (DOK, 19, "Budget 02-1 Amt für IT & Kommunikation"),
     "bud_s15_0201": (DOK, 15, "02-1 Personalamt"),
     "bud_s15_0204": (DOK, 15, "02-4 Amt für IT und Kommunikation"),
+    "tilgung_s37": (DOK, 37, "Tilgung 3.230,0 3.300,0 3.750,0 4.350,0 4.140,0"),
+    "ausgleich_ab_2028": (DOK, 94, "Gemäß vorliegender mittelfristiger Finanzplanung ist der Haushaltsausgleich (mit "
+                                   "Inanspruchnahme Rücklage) ab dem HHJ 2028 nicht mehr gegeben."),
     "kredit_2025_text": (DOK, 20, "Im HHJ 2025 erfolgte die Aufnahme von einem Kommunalkredit in Höhe von 2.000,0 TEUR"),
 }
 
@@ -419,6 +422,13 @@ def berechne(D):
     # Personalbudget 99-1 (S. 37)
     R["pb_ist25"], R["pb_26"], R["pb_27"] = 73_869_425.63, 78_752_500, 81_280_000
     R["pers"] = {j: D.e(10, j) for j in JAHRE}
+    # Tilgung 2027: Kredittilgung (S. 37) + Ausleihungen an EFA (Anl. 2, Konto 795530)
+    R["tilg_kredit_27"] = 3_300_000
+    r = c.execute("select betrag_neu, seite from planaenderung where abschnitt='Finanzierungstätigkeit' and "
+                  "sachkonto='795530'").fetchone()
+    R["tilg_efa_27"], R["tilg_efa_s"] = r
+    pruefe("Tilgung 2027 = Kredittilgung S. 37 + Ausleihungen EFA Anl. 2",
+           abs(R["tilg_kredit_27"] + R["tilg_efa_27"] - D.f(26, 2027)) < 1)
     R["vk"] = K.get(("502100", 10, "11141"), {})
     return R
 
@@ -474,6 +484,8 @@ def a1(R, sha):
              "ordentlichen Rücklage“ im Jahresergebnis auszugleichen (S. 92). Beträge für die Konsolidierungsmaßnahmen nennt "
              "der Plan nicht.")
     L.append(f"- 2027 ist keine allgemeine Deckungsreserve veranschlagt (S. 92).")
+    L.append("- Für die Folgejahre schreibt die Verwaltung: Der Haushaltsausgleich (mit Inanspruchnahme Rücklage) ist „ab dem "
+             "HHJ 2028 nicht mehr gegeben“ (S. 94).")
     L.append(f"- Vom Entwurf zur Vorlage stieg das Defizit von {teur(-R['entwurf']['alt'])} auf {teur(-R['entwurf']['neu'])} TEUR "
              f"({teur(R['entwurf']['diff'], True)} TEUR), vor allem durch die Kreisumlage ({teur(R['entwurf_ku'], True)} TEUR nach "
              f"den vorläufigen Steuerkraftzahlen) (HH2027_ANL2 S. {R['entwurf']['seite']}).")
@@ -637,8 +649,9 @@ def a2(R, sha):
              f"{mio(R['schulden_inv_2030'])} Mio. EUR 2030 (S. 94). Mit dem Fehlbestand 2030 zusammen rund "
              f"{mio(R['schulden_2030_gesamt'])} Mio. EUR Kredite [R].")
     L.append(f"- **Ausgleich Finanzhaushalt** (§ 98 Abs. 3 Nr. 2 KVG LSA, ab 2026 anzuwenden, 06 A.1): Der Saldo der laufenden "
-             f"Verwaltungstätigkeit soll mindestens die planmäßige Tilgung decken. 2027: Saldo {mio(fp[16][2027])}, Tilgung "
-             f"{mio(fp[26][2027])} Mio. EUR – nicht erfüllt aus dem Saldo [R]. Die Regel gilt als erfüllt, wenn der Fehlbetrag "
+             f"Verwaltungstätigkeit soll mindestens die planmäßige Tilgung decken. 2027: Saldo {mio(fp[16][2027])} Mio. EUR, "
+             f"Tilgung {teur(fp[26][2027])} TEUR, davon {teur(R['tilg_kredit_27'])} TEUR Tilgung von Krediten (S. 37) und "
+             f"{teur(R['tilg_efa_27'])} TEUR Ausleihungen an die EFA (HH2027_ANL2 S. {R['tilg_efa_s']}) – nicht erfüllt aus dem Saldo [R]. Die Regel gilt als erfüllt, wenn der Fehlbetrag "
              "durch Liquiditätsreserven gedeckt werden kann; der Plan weist Liquiditätsreserven mit 0 aus (S. 122). Thread R "
              "stuft ein: 2027 rechnerisch deckbar, sofern die gebundenen Mittel als Reserve zählen (offen); ab 2028 ist die Regel "
              "verfehlt.")

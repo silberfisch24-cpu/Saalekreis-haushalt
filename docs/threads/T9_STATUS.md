@@ -28,7 +28,7 @@ Vorjahresdatenaufnahme (E-007).
   (Möglich: andere Budgetnummer 2025.)
 - BEF-T9-03 HH2027_T1 S. 121, Spalte 2025: Kreditaufnahme 70.035,0 / Tilgung 72.195,6 TEUR; der Vorbericht nennt für 2025 nur
   einen aufgenommenen Kommunalkredit von 2.000,0 TEUR (S. 20). Zeilen enthalten sonstige Finanzierungsvorgänge; Klärung offen.
-- Hinweis R: Tilgung 2027 im Finanzplan 3.609,5 TEUR (S. 121), Vorbericht S. 37 nennt 3.300,0 TEUR – noch zu klären.
+- Hinweis R, geklärt (Hinweis P): Tilgung 2027 3.609,5 TEUR (S. 121) = 3.300,0 TEUR Kredittilgung (S. 37) + 309,5 TEUR Ausleihungen an EFA (Anl. 2); in A2 aufgeschlüsselt.
 - Hinweis: Der Begriff „Haushaltskonsolidierungskonzept“ kommt in keinem Dokument der BV 062/2026 vor (Volltextsuche).
 
 ## Nächster Schritt

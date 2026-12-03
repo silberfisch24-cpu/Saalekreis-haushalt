@@ -39,6 +39,8 @@ OK   Textbeleg anl3_keine_ruecklagen (HH2027_ANL3 S. 21)
 OK   Textbeleg bud_0201_it (HH2027_T1 S. 19)
 OK   Textbeleg bud_s15_0201 (HH2027_T1 S. 15)
 OK   Textbeleg bud_s15_0204 (HH2027_T1 S. 15)
+OK   Textbeleg tilgung_s37 (HH2027_T1 S. 37)
+OK   Textbeleg ausgleich_ab_2028 (HH2027_T1 S. 94)
 OK   Textbeleg kredit_2025_text (HH2027_T1 S. 20)
 OK   Ergebnis = Erträge − Aufwendungen (alle Jahre)
 OK   Rücklagenrechnung S. 92 geht auf
@@ -68,5 +70,6 @@ OK   Planzeilen der 26 Produkte = Summe Abstand
 OK   Nachtrag 2025: 17.166,7 − 5.664,9 = 11.501,8
 OK   Nachtrag 2026: −35.456,1 − 2.656,2 = −38.112,3
 OK   Nachtrag 2026 = Ansatz 2026 im Plan 2027
+OK   Tilgung 2027 = Kredittilgung S. 37 + Ausleihungen EFA Anl. 2
 
-Ergebnis: alle OK (69/69)
+Ergebnis: alle OK (72/72)

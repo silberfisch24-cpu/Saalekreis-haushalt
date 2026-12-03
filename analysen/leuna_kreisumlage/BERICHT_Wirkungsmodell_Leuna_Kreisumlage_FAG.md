@@ -285,8 +285,8 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 
 **FC-6** · HH2027_ANL3 S. 3, Haushaltspläne der Gemeinden · **2027 bestätigt, ab 2028 nicht gedeckt (Teilprüfung)**
 - *Frage:* Passt die Kreisumlage, die der Kreis plant, zu dem, was die Gemeinden selbst in ihren Haushalten ansetzen?
-  Geprüft sind die 8 größten Zahler (Stand 03.12.2026). Für 6 davon ist ein Plan mit Kreisumlage öffentlich auffindbar.
-  Diese 6 zahlen nach Anl. 3 zusammen 64 % der Kreisumlage 2027.
+  Gesucht wurde für alle 20 Gemeinden (Stand 03.12.2026). Für 8 ist ein Plan mit Kreisumlage öffentlich auffindbar.
+  Diese 8 zahlen nach Anl. 3 zusammen 71 % der Kreisumlage 2027.
 - *Zahlen (Mio. EUR, Kreis = Planung 2027 je Gemeinde, Anl. 3 S. 3; Gemeinde = eigener Ansatz Kreisumlage):*
 
   | Gemeinde | Kreis 2027 | Gemeinde 2027 | Δ 2027 | Gemeinde 2028 | Gemeinde 2029 | Gemeinde 2030 | Beleg |
@@ -297,25 +297,33 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   | Schkopau | 8,62 | 8,83 | +0,20 | 6,03 | 6,17 | – | B86, B92–B94 |
   | Bad Dürrenberg⁶ | 5,13 | 5,24 | +0,12 | 5,05 | 5,05 | – | B99–B102 |
   | Wettin-Löbejün | 5,04 | 5,00 | −0,04 | 5,00 | 5,00 | – | B103–B106 |
-  | Summe der 6 [R] | 79,36 | 82,50 | +3,14 | 54,06 | 62,47 | – | |
-  | Kabelsketal, Teutschenthal | 13,71 | nicht gefunden⁴ | | | | | B98 |
-  | übrige 12 Gemeinden | 30,59 | noch nicht geprüft | | | | | [R] |
+  | Querfurt⁷ | 4,39 | 4,10 | −0,29 | 4,00 | 4,00 | – | B107–B110 |
+  | Braunsbedra⁸ | 4,24 | 4,27 | +0,03 | 4,40 | 4,47 | – | B111–B114 |
+  | Summe der 8 [R] | 87,99 | 90,87 | +2,88 | 62,46 | 70,94 | – | |
+  | nicht veröffentlicht⁴ (Teutschenthal, Salzatal, Petersberg, 6 Gemeinden der VG Weida-Land) | 21,05 | – | | | | | B115 |
+  | veröffentlicht, aber nicht auswertbar⁹ (Kabelsketal, Mücheln) | 10,29 | – | | | | | B116 |
+  | nicht gefunden (Bad Lauchstädt) | 4,33 | – | | | | | B117 |
   | Kreis gesamt (Konto 418200) | 123,65 | | | 116,00⁵ | 116,00⁵ | 125,00⁵ | B14, B76–B78 |
 
   ³ Landsberg hat keinen beschlossenen Haushalt 2026; Werte aus dem vorläufigen Haushaltsplan 2026 (Stand 08.06.2026),
-  der pauschal 12,2 Mio. EUR fortschreibt. ⁴ Bis 03.12.2026 kein Plan mit Kreisumlage gefunden: Teutschenthal hat kein
-  öffentliches Ratsinfo, Kabelsketal für 2026 nur die Informationsvorlage IV/0173/2026. Was nicht veröffentlicht ist,
-  klärt die Anfrage an die Kämmerei (`/mnt/project-files/t7/Anfrage_Kaemmerei_Kreisumlage_2028-2030.md`).
-  ⁵ Kreisplan gesamt, ohne Aufteilung je Gemeinde. ⁶ Haushaltsplan 2026 im Stand 16.09.2025, der dem Stadtrat am
-  20.11.2025 zur Beschlussempfehlung vorlag (BV 78-8-2025). Spalte „Kreis 2027“ der Zeilen 8–9 = Anl. 3 S. 3, Summe der
-  jeweiligen Gemeinden [R].
-- *Bewertung:* **2027 bestätigt.** Die sechs Gemeinden setzen 2027 zusammen 3,1 Mio. EUR (4 %) mehr an als der Kreis;
-  ohne Landsberg sind es 0,9 Mio. EUR (1 %). Gemeinden planen die Umlage also eher vorsichtig hoch. **Ab 2028 nicht
-  gedeckt.** Die sechs Gemeinden planen 2028 zusammen 28,4 Mio. EUR weniger als im eigenen Ansatz 2027 (25,3 Mio.
-  weniger als der Kreisansatz 2027), vor allem Leuna (−25,8 Mio. EUR) und Schkopau (−2,8 Mio. EUR). Der Kreis plant
-  insgesamt nur 7,65 Mio. EUR weniger. Damit verschärft der Gegencheck den Befund aus FC-5: Die restlichen 14 Gemeinden
-  müssten 2028 rund 61,9 Mio. EUR statt 44,3 Mio. EUR zahlen (+40 %) [R]. Ob der Kreis andere Grundlagen nutzt, kann
-  nur die Kämmerei beantworten. Die Prüfung der übrigen Gemeinden läuft weiter; FC-6 wird fortgeschrieben. [B]
+  der pauschal 12,2 Mio. EUR fortschreibt. ⁴ Teutschenthal und Petersberg haben kein öffentliches Ratsinfo und keinen
+  Plan auf der Website; Salzatal hat die Haushaltssatzung 2026 am 05.05.2026 beschlossen, im Ratsinfo liegt dazu kein
+  Dokument; das Ratsinfo der VG Weida-Land (Barnstädt, Farnstädt, Nemsdorf-Göhrendorf, Obhausen, Schraplau, Steigra)
+  enthält nur Beschlusstexte, keine Pläne. Diese Lücke klärt nur die Anfrage an die Kämmerei
+  (`/mnt/project-files/t7/Anfrage_Kaemmerei_Kreisumlage_2028-2030.md`). ⁵ Kreisplan gesamt, ohne Aufteilung je
+  Gemeinde. ⁶ Haushaltsplan 2026 im Stand 16.09.2025, der dem Stadtrat am 20.11.2025 zur Beschlussempfehlung vorlag
+  (BV 78-8-2025). ⁷ 1. Nachtragshaushaltsplan 2026. ⁸ Nachtragshaushaltsplan 2026 zum Doppelhaushalt 2025/2026
+  (Vorlage SR-729/2026 vom 24.04.2026). ⁹ Kabelsketal: für 2026 nur die Informationsvorlage IV/0173/2026; Mücheln:
+  Beschlussvorlage BV/303/2026 „Haushalt 2027“. Beide Dokumente ließen sich am 03.12.2026 technisch nicht herunterladen.
+  Spalte „Kreis 2027“ der Zeilen 10–12 = Anl. 3 S. 3, Summe der jeweiligen Gemeinden [R].
+- *Bewertung:* **2027 bestätigt.** Die acht Gemeinden setzen 2027 zusammen 2,9 Mio. EUR (3 %) mehr an als der Kreis;
+  ohne Landsberg sind es 0,6 Mio. EUR (1 %). **Ab 2028 nicht gedeckt.** Die acht Gemeinden planen 2028 zusammen
+  28,4 Mio. EUR weniger als im eigenen Ansatz 2027 (25,5 Mio. weniger als der Kreisansatz 2027), vor allem Leuna
+  (−25,8 Mio. EUR) und Schkopau (−2,8 Mio. EUR). Der Kreis plant insgesamt nur 7,65 Mio. EUR weniger. Damit verschärft
+  der Gegencheck den Befund aus FC-5: Die übrigen 12 Gemeinden müssten 2028 rund 53,5 Mio. EUR statt 35,7 Mio. EUR
+  zahlen (+50 %) [R]. Keine der acht geprüften Gemeinden plant einen solchen Anstieg. Ob der Kreis andere Grundlagen
+  nutzt, kann nur die Kämmerei beantworten. Für 12 Gemeinden (29 % der Kreisumlage 2027) ist der Gegencheck öffentlich
+  nicht möglich. [B]
 
 ## 7. Lücken, offene Punkte, Befunde
 
@@ -370,6 +378,12 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 - Q14 Stadt Wettin-Löbejün: Haushaltsplan 2026, Anlage zur 13. Sitzung des Stadtrates (`EXT_WETTINLOEBEJUEN_HHPLAN_2026`,
   Seite = PDF-Seite; Teilergebnisplan 611100, Konto 53720000, S. 154),
   `stadt-wettin-loebejuen.mein-intra.net/data/file/councilservice/1/0/9/9/9/3/Haushalt_2026_Stadt_W-L.pdf`, abgerufen 03.12.2026.
+- Q15 Stadt Querfurt: Unterlagen 1. Nachtragshaushaltssatzung 2026 (`EXT_QUERFURT_NT2026`, Seite = PDF-Seite;
+  Teilergebnisplan 611100, Konto 537210, S. 106),
+  `querfurt.mein-intra.net/data/file/councilservice/6/2/2/0/40_A_Unterlagen_1._Nachtragshaushaltssatzung_2026.pdf`, abgerufen 03.12.2026.
+- Q16 Stadt Braunsbedra: Nachtragshaushaltsplan 2026, Anlage 1 zu Vorlage SR-729/2026 (`EXT_BRAUNSBEDRA_NT2026`,
+  Seite = PDF-Seite; Ergebnisplan, Konto 537200, S. 41–42), `ratsinfo-online.de/braunsbedra-bi/vo020.asp?VOLFDNR=1368`,
+  abgerufen 03.12.2026.
 - Q4 (nur Hinweis, keine Datenbasis; Hebesatzangabe durch Q6 nicht bestätigt) Börse Express, „Gewerbesteuer-Krise: Kommunen verlieren Millionen …“,
   `boerse-express.com/news/articles/gewerbesteuer-krise-kommunen-verlieren-millionen-koenigswinter-erhoeht-saetze-915942`
   (Hebesatz Leuna von 470 auf 520 v. H. ab 01/2027; Datum der Meldung unklar).

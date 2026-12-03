@@ -415,8 +415,9 @@ def bericht(D, T, TH, S, B, E, Lf):
     w("Lesehilfe und Grenzen:")
     q20 = D[("ist", 2020)] / (D[("nt", 2020)] + D[("he", 2019)])
     w(f"- Ansatz = beschlossene Satzung ohne Nachträge, damit alle Jahre gleich behandelt werden. **Nachträge mit Wirkung auf die "
-      f"Investitionen:** 2020 −1,0 Mio. EUR auf {mio(D[('nt', 2020)])} Mio. EUR, weil das Investitionsprogramm im Tiefbau wegen "
-      f"geringerer Zuweisungen für den Straßenbau angepasst wurde {qs('nt2020')}; die Quote Ist/verfügbar 2020 läge damit bei "
+      f"Investitionen:** 2020 −1,0 Mio. EUR auf {mio(D[('nt', 2020)])} Mio. EUR {qs('nt2020')}, unter anderem weil das "
+      f"Investitionsprogramm im Tiefbau wegen geringerer Zuweisungen für den Straßenbau angepasst wurde ({q('nt2020_grund')}; "
+      "der Nettobetrag enthält auch Mehrmittel für IKT und Digitalpakt); die Quote Ist/verfügbar 2020 läge damit bei "
       f"{p(q20)} statt {p(D[('ist', 2020)] / (D[('ansatz', 2020)] + D[('he', 2019)]))} [R]. 2022 gab es einen Nachtrag, der "
       f"unter anderem eine Verpflichtungsermächtigung für den Digitalpakt Schule veranschlagte {qs('nt2022')}; der "
       "Investitionsansatz nach diesem Nachtrag liegt im Repo nicht vor. 2025 +0,4 Mio. EUR "

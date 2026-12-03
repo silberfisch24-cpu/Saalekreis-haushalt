@@ -59,6 +59,10 @@ def jugendhilfe():
     if je.exists():
         d["je_einwohner"] = [{k: (v if k.endswith(("_art", "_beleg")) else _zahl(v)) for k, v in r.items()}
                              for r in csv.DictReader(open(je, encoding="utf-8"))]
+    pl = f.parent / "plausibilitaet_je_fall.csv"  # T3: Plausibilisierung Aufwand je Fall 2016/2020/2025, Einstufung T3
+    if pl.exists():
+        d["plausi"] = [{k: (v if k in ("kuerzel", "hilfeart", "einheit", "befunde", "einstufung") or k.startswith("beleg") else _zahl(v))
+                        for k, v in r.items()} for r in csv.DictReader(open(pl, encoding="utf-8"))]
     return d
 
 
@@ -305,6 +309,9 @@ def langfrist():
             zit |= {(p["dok"], int(p["seite"])) for p in h.get("punkte", []) if str(p.get("seite", "")).isdigit()}
     for r in csv.DictReader(open(ROOT / "analysen" / "jugendhilfe" / "out" / "je_einwohner.csv", encoding="utf-8")) if (ROOT / "analysen" / "jugendhilfe" / "out" / "je_einwohner.csv").exists() else []:
         zit |= {tuple(b) for k in ("einwohner_beleg", "zuschuss07_beleg") if (b := bel(r[k]))}
+    pl = ROOT / "analysen" / "jugendhilfe" / "out" / "plausibilitaet_je_fall.csv"
+    for r in csv.DictReader(open(pl, encoding="utf-8")) if pl.exists() else []:
+        zit |= {tuple(b) for k in ("beleg_2016", "beleg_2020", "beleg_2025") if (b := bel(r[k]))}
     for r in lies(ROOT / "analysen" / "aufgabenart" / "freiwillig" / "normierung.csv"):  # T5 Normierung: zitierte Planseiten
         zit |= {(r["dokument_id"], int(r[k])) for k in ("seite_menge", "seite_zuschuss") if r[k].isdigit()}
     doks, seiten = {}, []

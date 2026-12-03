@@ -99,8 +99,8 @@ Fakten aus der Quelle, keine Bewertung. Details: `analysen/jugendhilfe/out/befun
 - PR Textmuster/Faktencheck: Prüfung durch P, danach Merge durch P. Faktencheck-Stufen ggf. in den Atlas übernehmen (T2, `faktencheck_zitate.csv`).
 - JSON-Format `out/jugendhilfe_atlas.json` stabil halten (T2 baut die Atlas-Ansicht darauf); neue Felder nur zusätzlich.
 - Ansicht „Schwerpunkt Jugendhilfe“ im Haushaltsatlas mit T2 abstimmen (Datenpaket liegt vor).
-- PR Nachtschicht (Vorjahre): Prüfung und Merge durch P; T2 über verlängerte Zeitreihen informieren (Format unverändert).
-- D3 erledigt bis auf zwei Punkte (unten); liegt im Nacht-PR #117 (Branch-Vorgabe: nur `claude/project-thread-21oyrv`).
+- PR #117 (Nachtschicht Vorjahre + D3) von P geprüft und gemergt (03.12.2026 23:02). Folge-PR: Kennzeichnung „Ist 2025 = Ergebnis laut HH 2027“ im Bericht (Hinweis P).
+- D3 erledigt und gemergt (PR #117) bis auf zwei Punkte (unten).
 
 **Nicht lösbar in der Nachtschicht (Grund):**
 - Beschlussfassungen HH 2021, 2022, 2023 fehlen als PDF (nur Entwurf 2021 als Textfassung, 2022/2023 als Teilextrakte ohne

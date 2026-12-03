@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-1830"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-1845"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -658,7 +658,8 @@ const T7=`<span class="badge" title="Rechnung bzw. Modell des Threads T7 – kei
 const VORL=`<span class="badge ok" title="aus einem Scan (ohne Textebene) gelesen; von Prüfung P am Seitenbild ziffergenau bestätigt (Prüfbericht Abschnitt 10.1)">Scan, geprüft</span>`;
 let LB={d:1,h:3.5,v:true};
 function lBel(nr){const b=D.leuna?.belege?.[nr]; if(!b) return esc(nr);
-  return `<span title="${esc(nr+": "+b.merkmal+(b.hinweis?" – "+b.hinweis:""))}">${beleg(b.dokument_id,b.seite)}</span>`}
+  const ziel=typeof b.seite==="number"?beleg(b.dokument_id,b.seite):esc(String(b.dokument_id).replace(/^EXT_/,"")+" "+b.seite);  // Normzitat statt Seite
+  return `<span title="${esc(nr+": "+b.merkmal+(b.hinweis?" – "+b.hinweis:""))}">${ziel}</span>`}
 const LFARBE=(d,sk)=>!sk||!d?"var(--muted)":(d*sk>0?"var(--gut)":"var(--schlecht)");
 function lKurve(r,jahre){
   const W=230,H=46,pts=r.werte.filter(w=>jahre.includes(w.jahr));

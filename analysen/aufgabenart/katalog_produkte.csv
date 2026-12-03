@@ -1,0 +1,148 @@
+produkt_nr;kategorie;spielraum;querschnitt;rechtsgrundlage;begruendung;sicherheit
+11111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;KVG LSA (Organe Kreistag/Landrat, Entschädigung per Satzung, Fraktionszuwendungen);Organe und Sitzungsbetrieb sind gesetzlich vorgegeben, Höhe der Entschädigungen, Fraktionszuwendungen, Ausstattung und Leitungsstab legt der Landkreis selbst fest.;mittel
+11112;Pflicht_eigen_gebunden;kein;1;PersVG LSA, SGB IX (Schwerbehindertenvertretung), KVG LSA (Gleichstellungsbeauftragte);Vertretungen und Freistellungen sind gesetzlich bestimmt. Veranstaltungen (Gesundheitstag, Gleichstellung) laut Anl. 1 als freiwillig ausgewiesen, werden dort einzeln gelistet.;mittel
+11114;freiwillig;freiwillig;0;keine gesetzliche Pflicht;Demografiebeauftragter, Bündnis für Familie, Förderprogramm. Verwaltung stuft selbst als 100 % freiwillig ein.;hoch
+11115;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;KVG LSA (ordnungsgemäße Verwaltung), keine Pflicht zu einer Controllingstelle;Interne Steuerungsfunktion, Umfang frei organisierbar. Verwaltung: freiwillige interne Querschnittsaufgabe.;mittel
+11121;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;KVG LSA, KomHVO, KomKBVO;Haushalts-, Kassen- und Rechnungswesen ist Pflicht, Personal- und Sachausstattung gestaltbar.;mittel
+11122;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;KVG LSA (Rechnungsprüfungsamt, § 136 lt. Verwaltung);Einrichtung eines Rechnungsprüfungsamts ist Pflicht, Prüfungsdichte und Ausstattung gestaltbar.;mittel
+11131;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;Archivgesetz LSA (Kreisarchiv), sonst interne Dienstanweisungen;Zentrale Dienste und Kreisarchiv. Archivpflicht gesetzlich, Umfang und Bildungsarbeit gestaltbar.;mittel
+11132;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;GWB, VgV, LVG LSA, KomHVO;Vergaberecht bindet das Verfahren, eine zentrale Vergabestelle ist Organisationsentscheidung.;mittel
+11141;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;KVG LSA, Arbeits- und Dienstrecht;Personalverwaltung ist unvermeidlich, Umfang (Personalentwicklung, Ausbildungsmessen, Kantinenzuschuss) gestaltbar.;mittel
+11142;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;IZG LSA (Pflichtteil), sonst Organisationsbeschluss;Rechtsamt als Querschnitt, nur Informationszugang ausdrücklich Pflicht.;mittel
+11151;Pflicht_uebertragen;kein;0;KVG LSA (Kommunalaufsicht über Gemeinden);Rechtsaufsicht im übertragenen Wirkungskreis, Ob und Umfang gesetzlich.;hoch
+11161;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;KVG LSA, OZG/E-Government-Pflichten, IT-Sicherheitsvorgaben;IT-Betrieb ist faktisch unverzichtbar, Ausstattungsstandard und Projekte gestaltbar. Verwaltung: freiwillige Querschnittsaufgabe.;mittel
+11162;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;keine spezielle Rechtspflicht;Organisationsberatung und Stellenbemessung als interne Steuerung. Verwaltung: freiwillig.;mittel
+11163;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;DSGVO Art. 37 (Benennung Datenschutzbeauftragter);Benennung ist Pflicht, Ausstattung gestaltbar. Verwaltung: freiwillig.;mittel
+11164;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;IT-Sicherheitsvorgaben (BSI, Kommunalaufsicht), Informationsfreiheit;Vorgaben bestehen, Umfang gestaltbar.;mittel
+11171;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;keine spezielle Rechtspflicht (Kreistagsbeschlüsse);Gebäudebewirtschaftung der Verwaltungsgebäude, Zahl und Standard der Standorte gestaltbar.;mittel
+11172;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;1;keine spezielle Rechtspflicht (VOB, HOAI als Verfahrensrecht);Bauherrenaufgaben für eigene Gebäude, Umfang folgt den Investitionsentscheidungen.;mittel
+11182;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;VwVfG, EU-Dienstleistungsrichtlinie (einheitlicher Ansprechpartner);Bürgerinformation an drei Standorten (Merseburg, Querfurt, Halle), Zahl und Öffnung gestaltbar.;mittel
+11183;freiwillig;freiwillig;0;Bekanntmachungspflichten (Amtsblatt) nach Hauptsatzung, sonst keine Pflicht;Öffentlichkeitsarbeit, Veranstaltungen, Bürgerbeteiligung. Verwaltung: vorwiegend freiwillig. Pflichtanteil Amtsblatt nicht getrennt ausgewiesen.;mittel
+12121;Pflicht_uebertragen;kein;0;BWahlG, LWG LSA, KWG LSA;Wahldurchführung gesetzlich bestimmt.;hoch
+12211;Pflicht_uebertragen;kein;0;SOG LSA, GewO, GastG, ProstSchG u. a.;Gefahrenabwehr und Gewerbeaufsicht im übertragenen Wirkungskreis.;hoch
+12212;Pflicht_uebertragen;kein;0;BJagdG, LJagdG LSA, WaffG, SprengG, FischG LSA;Übertragener Wirkungskreis. Abschussprämie (Anl. 1) als freiwillig ausgewiesen.;hoch
+12231;Pflicht_uebertragen;kein;0;VO (EU) 2017/625, LFGB;Amtliche Lebensmittelkontrolle, Kontrollfrequenzen weitgehend vorgegeben.;hoch
+12232;Pflicht_uebertragen;kein;0;VO (EU) 2017/625;Gebührenfinanzierte Fleischuntersuchung.;hoch
+12241;Pflicht_uebertragen;kein;0;TierGesG, TierSchG, VO (EU) 2016/429;Übertragener Wirkungskreis. Abschussprämie an Jäger (Anl. 1) als freiwillig ausgewiesen.;hoch
+12251;Pflicht_uebertragen;kein;0;StVG, StVO, PBefG;95 % übertragen. 5 % Verkehrserziehung freiwillig laut Verwaltung, im Plan nicht kontenscharf getrennt.;hoch
+12261;Pflicht_uebertragen;kein;0;StVG, FeV, FZV;Fahrerlaubnis- und Zulassungsbehörde.;hoch
+12271;Pflicht_uebertragen;kein;0;PStG;Fachaufsicht Standesämter.;hoch
+12272;Pflicht_uebertragen;kein;0;StAG;Einbürgerung. Willkommensveranstaltung für Eingebürgerte (Anl. 1) freiwillig.;hoch
+12281;Pflicht_uebertragen;kein;0;AufenthG, AsylG;Ausländerbehörde.;hoch
+12621;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;BrSchG LSA (Aufgaben der Landkreise im überörtlichen Brandschutz);Kreisaufgaben im Brandschutz sind Pflicht, Ausstattung (Feuerwehrtechnisches Zentrum, Ausbildung, Kreisfeuerwehrverband) gestaltbar.;mittel
+12622;Pflicht_uebertragen;kein;0;BauO LSA, BrSchG LSA, VO Brandsicherheitsschau;Vorbeugender Brandschutz, Fristen der Brandsicherheitsschau vorgegeben.;hoch
+12711;Pflicht_eigen_gebunden;kein;0;RettDG LSA;Träger des Rettungsdienstes, Bedarf über Bereichsplan, Finanzierung über Entgelte der Kostenträger (Ergebnis 0).;hoch
+12811;Pflicht_uebertragen;kein;0;KatSG LSA;Katastrophenschutzbehörde. Zuschüsse an Hilfsorganisationen (Anl. 1) freiwillig.;hoch
+21611;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;Schulträgerschaft Pflicht, Standortzahl, Ausstattung, Ganztagsangebot und Gebäudestandard gestaltbar.;mittel
+21612;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21613;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21615;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21616;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21619;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21620;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21621;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21622;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21624;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21625;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21711;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21712;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21713;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21714;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21715;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21911;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21912;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21913;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+21914;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+22111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611 (Förderschule);mittel
+22116;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611 (Förderschule);mittel
+22117;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611 (Förderschule);mittel
+22118;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611 (Förderschule);mittel
+23111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft berufsbildende Schulen);wie 21611;mittel
+24111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA § 71 (Träger der Schülerbeförderung), Satzung Schülerbeförderung;Ob gesetzlich. Mindestentfernungen und Beförderungsform legt der Landkreis nach § 71 Abs. 6 per Satzung fest, damit ist der Umfang gestaltbar.;hoch
+24211;Pflicht_uebertragen;kein;0;BAföG, AFBG;Übertragener Wirkungskreis.;hoch
+24321;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA, VO über pauschalierte Gastschulbeiträge;Gastschulbeiträge gebunden, übrige zentrale Schulleistungen (Ausstattung, Innovationszuschuss) gestaltbar. Nicht kontenscharf getrennt.;mittel
+24322;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;keine Auftragsgrundlage im Produktblatt;Medienzentrum. Verwaltung: Pflichtaufgabe, eine gesetzliche Grundlage ist im Produktblatt nicht genannt. Prüfen.;niedrig
+25211;freiwillig;freiwillig;0;keine gesetzliche Pflicht (Kreistagsbeschlüsse);Museum. Verwaltung: 100 % freiwillig.;hoch
+25212;freiwillig;freiwillig;0;keine gesetzliche Pflicht (Kreistagsbeschlüsse);Museum Burg Querfurt. Verwaltung: 100 % freiwillig.;hoch
+25213;freiwillig;freiwillig;0;keine gesetzliche Pflicht (Kreistagsbeschlüsse);Kreisbauernmuseum. Verwaltung: 100 % freiwillig.;hoch
+26311;freiwillig;freiwillig;0;Musikschulgesetz LSA regelt nur Anerkennung und Landesförderung;Kreismusikschule. Verwaltung: 100 % freiwillig.;hoch
+26312;freiwillig;freiwillig;0;Musikschulgesetz LSA regelt nur Anerkennung und Landesförderung;Kreismusikschule Außenstelle Querfurt. Verwaltung: 100 % freiwillig.;hoch
+26313;freiwillig;freiwillig;0;Musikschulgesetz LSA regelt nur Anerkennung und Landesförderung;Kreismusikschule Carl Loewe (Halle). Verwaltung: 100 % freiwillig.;hoch
+27111;freiwillig;freiwillig;0;EBG LSA regelt Anerkennung und Landesförderung;Kreisvolkshochschule. Verwaltung: 100 % freiwillig.;hoch
+28121;freiwillig;freiwillig;0;keine gesetzliche Pflicht, Förderrichtlinie des Landkreises;Kulturförderung, Goethe-Theater, Museum Petersberg. Verwaltung: 100 % freiwillig.;hoch
+31111;Pflicht_eigen_gebunden;kein;0;SGB XII 3. Kapitel;Rechtsanspruch auf Hilfe zum Lebensunterhalt.;hoch
+31121;Pflicht_uebertragen;kein;0;SGB XII 7. Kapitel, AG SGB XII LSA;Hilfe zur Pflege, Rechtsanspruch.;hoch
+31141;Pflicht_eigen_gebunden;kein;0;SGB XII 5. Kapitel;Rechtsanspruch.;hoch
+31151;Pflicht_eigen_gebunden;kein;0;SGB XII 8. und 9. Kapitel (u. a. Blindenhilfe);Rechtsanspruch.;hoch
+31161;Pflicht_uebertragen;kein;0;SGB XII 4. Kapitel;Grundsicherung, Bundeserstattung.;hoch
+31211;Pflicht_eigen_gebunden;kein;0;SGB II § 22, § 6a/6b (Optionskommune);Kosten der Unterkunft, Rechtsanspruch, Angemessenheitsgrenzen per Richtlinie (Standard teils gestaltbar, nicht quantifizierbar).;hoch
+31221;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB II § 16a (kommunale Eingliederungsleistungen);Ermessensleistungen (Schuldner-, Sucht-, psychosoziale Beratung, Kinderbetreuung).;mittel
+31231;Pflicht_eigen_gebunden;kein;0;SGB II § 24 Abs. 3;Einmalige Leistungen, Rechtsanspruch.;hoch
+31241;Pflicht_eigen_gebunden;kein;0;SGB II, Optionskommune;Bürgergeld aus Bundesmitteln (Ergebnis 0).;hoch
+31251;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB II §§ 16 ff., Optionskommune;Eingliederungsleistungen aus Bundesbudget (Ergebnis 0), Ausgestaltung gestaltbar, kein Kreisgeld.;mittel
+31261;Pflicht_eigen_gebunden;kein;0;SGB II § 28;Bildung und Teilhabe, Rechtsanspruch.;hoch
+31311;Pflicht_uebertragen;kein;0;AsylbLG § 2;Rechtsanspruch.;hoch
+31321;Pflicht_uebertragen;kein;0;AsylbLG § 3;Rechtsanspruch. Unterbringungsstandard teils gestaltbar, nicht quantifizierbar.;hoch
+31322;Pflicht_uebertragen;kein;0;AsylbLG § 3;ZAST, ohne Werte 2027.;hoch
+31331;Pflicht_uebertragen;kein;0;AsylbLG § 4;Rechtsanspruch.;hoch
+31341;freiwillig;freiwillig;0;AsylbLG § 5 (Arbeitsgelegenheiten, Soll-Vorschrift);Zuschüsse an Träger für Arbeitsgelegenheiten. Verwaltung: 100 % freiwillig.;mittel
+31342;Pflicht_uebertragen;kein;0;AsylbLG § 5;ZAST, ohne Werte 2027.;hoch
+31351;Pflicht_uebertragen;kein;0;AsylbLG § 6;Ermessensleistungen im Einzelfall, aber gesetzlich gebunden.;hoch
+31411;Pflicht_uebertragen;kein;0;SGB IX Teil 2, AG SGB IX LSA;Eingliederungshilfe, Rechtsanspruch.;hoch
+33111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB XII §§ 5, 11, KVG LSA, Förderrichtlinie des Landkreises;Förderung der Wohlfahrtspflege und Behindertenfahrdienst. Verwaltung: je nach Förderart 50 % bis 100 % Pflicht. Höhe der Förderung legt der Landkreis fest.;mittel
+34111;Pflicht_uebertragen;kein;0;UVG;Rechtsanspruch.;hoch
+34311;Pflicht_eigen_gebunden;kein;0;BtOG (vormals BtBG), BGB;Betreuungsbehörde.;hoch
+34411;Pflicht_uebertragen;kein;0;StrRehaG (SED-Unrechtsbereinigung);Rechtsanspruch.;hoch
+34511;Pflicht_uebertragen;kein;0;BKGG § 6b;Rechtsanspruch.;hoch
+34611;Pflicht_uebertragen;kein;0;WoGG;Rechtsanspruch.;hoch
+35171;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;InsO § 305 mit Landes-AusführungsVO (Insolvenzberatung), SGB II § 16a, SGB XII § 11 (Schuldnerberatung);Beratungsangebot Pflicht, Umfang (Personal, Wartezeiten) gestaltbar.;mittel
+35172;freiwillig;freiwillig;0;Organisationsanweisung ORGA 2017.04;Stabsstelle Soziale Steuerung mit Integrations- und Arbeitsmarktprojekten. Verwaltung: Pflicht- und freiwillige Aufgabe, eine gesetzliche Grundlage nennt das Produktblatt nicht.;mittel
+36111;Pflicht_eigen_gebunden;kein;0;SGB VIII §§ 22-24, 90, KiFöG LSA;Rechtsanspruch auf Kinderbetreuung, Finanzierungsanteile gesetzlich geregelt.;hoch
+36231;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII §§ 11, 12, 79 Abs. 2;Jugendarbeit ist Pflicht, Umfang nur als angemessener Anteil bestimmt.;hoch
+36251;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII §§ 11, 12, 79 Abs. 2, KJHG-LSA § 31;Jugendarbeit ist Pflicht, Umfang gestaltbar. Landesförderung nach § 31 KJHG-LSA setzt Eigenanteil voraus.;hoch
+36311;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII §§ 13, 14;Jugendsozialarbeit und Jugendschutz als Soll-Leistungen, Umfang gestaltbar (Schulsozialarbeit als Förderprogramm).;hoch
+36321;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII §§ 16-21, FamFöG LSA;Familienförderung § 16 gestaltbar, Beratung §§ 17, 18 mit Anspruch. Nicht kontenscharf getrennt.;mittel
+36331;Pflicht_eigen_gebunden;kein;0;SGB VIII §§ 27-35;Rechtsanspruch auf Hilfen zur Erziehung. Entgelt- und Qualitätsstandards (§§ 78a ff.) sind verhandelbar, aus dem Plan nicht quantifizierbar.;hoch
+36332;Pflicht_uebertragen;kein;0;SGB VIII §§ 42a-f;Unbegleitete Minderjährige, Landeserstattung.;hoch
+36341;Pflicht_eigen_gebunden;kein;0;SGB VIII §§ 41, 42;Rechtsanspruch, Schutzauftrag.;hoch
+36342;Pflicht_eigen_gebunden;kein;0;SGB VIII §§ 8a, 42;Schutzauftrag.;hoch
+36343;Pflicht_eigen_gebunden;kein;0;SGB VIII § 35a;Rechtsanspruch.;hoch
+36351;Pflicht_eigen_gebunden;kein;0;BGB §§ 1712 ff., SGB VIII;Beistandschaft auf Antrag.;hoch
+36352;Pflicht_eigen_gebunden;kein;0;AdVermiG, SGB VIII § 51;Adoptionsvermittlung.;hoch
+36353;Pflicht_eigen_gebunden;kein;0;SGB VIII § 52, JGG;Mitwirkung im Jugendstrafverfahren.;hoch
+36354;Pflicht_eigen_gebunden;kein;0;SGB VIII § 55, BGB;Amtsvormundschaft.;hoch
+36363;Pflicht_eigen_gebunden;kein;0;SGB VIII § 10b;Verfahrenslotse.;hoch
+36371;Pflicht_uebertragen;kein;0;BEEG;Elterngeldstelle.;hoch
+36711;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII, Schulentwicklungsplanung, Erlasslage LSA;Pflicht nur für Fachklassen soweit vorgehalten, sonst freiwillig (Angabe Verwaltung).;niedrig
+36712;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII, Schulentwicklungsplanung, Erlasslage LSA;Pflicht nur für Kunstklassen, sonst freiwillig (Angabe Verwaltung).;niedrig
+41411;Pflicht_uebertragen;kein;0;GDG LSA §§ 1, 9, 17, SGB V § 21 (Gruppenprophylaxe);99,9 % übertragen. Zuschüsse Gesundheitsförderung (Anl. 1) freiwillig.;hoch
+41431;Pflicht_uebertragen;kein;0;GDG LSA, PsychKG LSA, BestattG LSA;92 % übertragen, 8 % freiwillig (Gesundheitsberatung). Freiwillige Leistungen stehen kontenscharf in Anl. 1.;hoch
+41441;Pflicht_uebertragen;kein;0;GDG LSA, IfSG, TrinkwV;97 % übertragen.;hoch
+41442;Pflicht_uebertragen;kein;0;IfSG;Impfzentrum, ohne Werte 2027.;mittel
+42111;freiwillig;freiwillig;0;keine gesetzliche Pflicht, Sportförderrichtlinie des Landkreises;Sportförderung. Verwaltung: 100 % freiwillig.;hoch
+42411;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulsport);Schulsport Pflicht, Vereinssport freiwillig. Anteil im Plan nicht getrennt.;mittel
+42412;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulsport);wie 42411;mittel
+42413;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulsport);wie 42411;mittel
+42414;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulsport);wie 42411;mittel
+42415;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulsport);wie 42411;mittel
+42416;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulsport);wie 42411;mittel
+51111;Pflicht_uebertragen;kein;0;ROG, LEntwG LSA, BauGB;Übertragener Wirkungskreis.;hoch
+51151;Pflicht_uebertragen;kein;0;Vermögensrecht, GrdstVG;Verwaltung: Pflichtaufgabe.;mittel
+52111;Pflicht_uebertragen;kein;0;BauO LSA;Untere Bauaufsicht.;hoch
+52211;Pflicht_uebertragen;kein;0;WoFG;Übertragener Wirkungskreis.;hoch
+52311;Pflicht_uebertragen;kein;0;DenkmSchG LSA (untere Denkmalschutzbehörde);Behördenaufgabe übertragen. Zuschüsse Denkmalpflege (Anl. 1) freiwillig.;hoch
+53611;freiwillig;freiwillig;0;keine gesetzliche Pflicht, Förderrichtlinien Breitband;Breitbandkoordination. Verwaltung: 100 % freiwillig.;hoch
+53710;Pflicht_eigen_gebunden;kein;0;KrWG § 20, AbfG LSA, Gebührensatzung;Öffentlich-rechtlicher Entsorgungsträger, gebührenfinanziert.;hoch
+53711;Pflicht_eigen_gebunden;kein;0;VerpackG, KrWG;Betrieb gewerblicher Art, entgeltfinanziert.;hoch
+54211;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;StrG LSA (Straßenbaulast Kreisstraßen);Verkehrssicherung Pflicht, Ausbau- und Sanierungsumfang und Zeitpunkt gestaltbar.;hoch
+54711;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;ÖPNVG LSA § 4 (Aufgabenträger, Pflichtaufgabe im eigenen Wirkungskreis), PBefG § 8;Aufgabenträgerschaft Pflicht, Angebotsumfang über den Nahverkehrsplan gestaltbar.;hoch
+55211;Pflicht_uebertragen;kein;0;WHG, WG LSA;Untere Wasserbehörde. Zuschuss GESA Schleuse Bad Dürrenberg (Anl. 1) freiwillig.;hoch
+55411;Pflicht_uebertragen;kein;0;BNatSchG, NatSchG LSA;95 % übertragen, 5 % freiwillig. Naturpark-Zuschüsse (Anl. 1) freiwillig.;hoch
+55511;Pflicht_uebertragen;kein;0;BWaldG, LWaldG LSA;Untere Forstbehörde.;hoch
+56141;Pflicht_uebertragen;kein;0;BImSchG;Untere Immissionsschutzbehörde.;hoch
+56151;Pflicht_uebertragen;kein;0;KrWG, BBodSchG;Untere Abfall- und Bodenschutzbehörde.;hoch
+57111;freiwillig;freiwillig;0;keine gesetzliche Pflicht;Wirtschaftsförderung, LEADER, Gründernetzwerk. Verwaltung: 100 % freiwillig.;hoch
+57311;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;KVG LSA (wirtschaftliche Betätigung, Beteiligungsverwaltung);Beteiligungssteuerung Pflicht, solange Beteiligungen bestehen. Die Beteiligungen selbst sind gesondert zu bewerten (Teil II).;mittel
+57511;freiwillig;freiwillig;0;keine gesetzliche Pflicht;Tourismus, Radverkehr. Verwaltung: 100 % freiwillig.;hoch
+61111;Pflicht_eigen_gebunden;Deckungsmittel;0;FAG LSA, KVG LSA (Kreisumlage);Allgemeine Deckungsmittel (Kreisumlage, Schlüsselzuweisungen), keine Aufgabe.;hoch
+61211;Pflicht_eigen_gebunden;Deckungsmittel;0;KVG LSA, KomHVO;Zinsen, Kreditbeschaffung, sonstige Finanzwirtschaft, vertraglich gebunden.;hoch

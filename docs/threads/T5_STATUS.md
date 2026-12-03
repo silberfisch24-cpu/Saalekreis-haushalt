@@ -114,7 +114,7 @@
 - Verteilung: `erzeuge_grunddaten.py` neu (Einwohner und Kreisumlage je Gemeinde 2023–2027 aus Teil I S. 7 und
   Anlage 3 S. 3; HH 2024/2025 direkt aus dem PDF), `kreisumlage_reihe.csv` neu; `erzeuge_transfers.py` mit mehreren
   Plänen (2024 aus HH 2026, ab 2025 aus HH 2027), `VERTEILUNG_2026_TABELLEN.md` neu.
-- Dokument-IDs ohne DB-Eintrag: `HH2024_KF` (Kurzfassung 2024) und `HH2024_ANL3`; Datei jeweils in `quelle_datei`. → T2
+- Dokument-IDs ohne DB-Eintrag: `HH2024_KF` (Kurzfassung 2024) und `REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage`; Datei jeweils in `quelle_datei`. → T2
 - Offen: Transfers für 2023 (Anlagenzeilen und Gemeindewerte HH 2025 noch ungeprüft); Langfristreihe 2020–2023
   (Prüfung folgt nach Pilot Normierung je Besucher, Teil D).
 - Befunde (→ T0): Ansätze der freiwilligen Produkte lagen 2024 um 5 % und 2025 um 17 % über dem Ist; VHS 2024 −39 %,

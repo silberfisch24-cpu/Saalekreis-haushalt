@@ -7,7 +7,7 @@ Quellen (je Plan dieselben Seiten):
     Spalte 1 = Festsetzung des Vorjahres, Spalte 2 = Planung (vorläufige Kreisumlage) des Planjahres.
 
 HH 2027 und HH 2026 liegen in den Datenbanken (Seitentexte), HH 2025 und HH 2024 werden aus den PDFs in raw/pdf gelesen.
-Dokument-IDs für 2024/2025 nach dem Muster der DB (HH2025_T1, HH2025_ANL3, HH2024_KF, HH2024_ANL3); die Datei steht in
+Dokument-IDs für 2024/2025 nach dem Muster der DB (HH2025_T1, HH2025_ANL3, HH2024_KF, REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage); die Datei steht in
 der Spalte quelle_datei.
 
 Ausgaben (Ordner dieses Skripts, Trenner „|“)
@@ -38,7 +38,7 @@ PLAENE = {
     2025: (('pdf', 'raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf', 'HH2025_T1', 7),
            ('pdf', 'raw/pdf/2025_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf', 'HH2025_ANL3', 3)),
     2024: (('pdf', 'raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf', 'HH2024_KF', 7),
-           ('pdf', 'raw/pdf/2024_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf', 'HH2024_ANL3', 3)),
+           ('pdf', 'raw/pdf/2024_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf', 'REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage', 3)),
 }
 
 

@@ -68,7 +68,7 @@ Enthalten: freiwillige Leistungen am Standort, Mischnutzung, Investitions-Eigena
 
 ## 4. Gegenrichtung: Kreisumlage je Gemeinde [R]
 
-Quelle: Anlage 3 (Abwägung Kreisumlage), S. 3, der Pläne 2024 bis 2027 (HH2024_ANL3, HH2025_ANL3, HH2026_ANL3, HH2027_ANL3). F = Festsetzung (Ist, im Folgeplan genannt), P = Planung (vorläufige Kreisumlage). Einzelwerte mit Quelle in `kreisumlage_reihe.csv`.
+Quelle: Anlage 3 (Abwägung Kreisumlage), S. 3, der Pläne 2024 bis 2027 (REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage, HH2025_ANL3, HH2026_ANL3, HH2027_ANL3). F = Festsetzung (Ist, im Folgeplan genannt), P = Planung (vorläufige Kreisumlage). Einzelwerte mit Quelle in `kreisumlage_reihe.csv`.
 
 | Gemeinde | 2023 | 2024 | 2025 | 2026 | 2027 | je EW 2027 |
 |---|---:|---:|---:|---:|---:|---:|

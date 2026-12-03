@@ -27,7 +27,7 @@ JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
          2026: dict(db="haushalt_2026.sqlite", stand="Beschluss", t1="HH2026_T1"),
          2025: dict(db="haushalt_2025.sqlite", stand="Beschluss", t1="HH2025_T1"),
          2024: dict(db="haushalt_2024.sqlite", stand="Beschluss", t1="HH2024_KF")}
-# Tabellen, deren Inhalt für ein Planjahr noch nicht geprüft/freigegeben ist (Hinweis P, 03.12.2026): als Prüfzeile
+# Freigabestand je Tabelle und Planjahr; ohne Angabe „nicht freigegeben“. Tabellen, deren Inhalt noch nicht geprüft ist (Hinweis P, 03.12.2026): als Prüfzeile
 # „nicht freigegeben“ in pruefung, damit kein Thread sie ungeprüft verwendet. Werte (wert, Ergebnis-/Finanzplan) sind geprüft.
 NICHT_FREI = {
     2026: {"stelle": "Stellenplan-Parser: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen (für Stellen T4-Zeitreihe nutzen)",
@@ -36,7 +36,9 @@ NICHT_FREI = {
     2025: {"stelle": "Stellenplan-Parser: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen (für Stellen T4-Zeitreihe nutzen)",
            "anlage_zeile": "Anl. 1–4 des Vorberichts: Summenprüfungen offen (Druckbild 2025)",
            "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
-    2024: {"wert": "Budget 10 (S. 314–315) ist ein Scan ohne Textebene und fehlt; Gesamtsummen deshalb nicht gegen Budgets prüfbar"},
+    2024: {"wert": ("freigegeben mit Einschränkung",
+                    "Freigegeben (P, 03.12.2026). Budget 10 fehlt (Scan S. 314–315); Gesamtwerte gelten, Budget-10-Werte nur "
+                    "rechnerisch als Lücke Gesamt − Σ Budgets 01–09")},
 }
 PLANJAHR = int(sys.argv[1]) if len(sys.argv) > 1 else 2027
 CFG = JAHRE[PLANJAHR]
@@ -301,8 +303,10 @@ def main():
                     (e["art"], e["bezug"], e.get("dokument_id"), e.get("seite"), e["befund"], e["ergebnis"],
                      "geklaert" if e["ergebnis"] == "ok" else "offen"))
     for tab, grund in NICHT_FREI.get(PLANJAHR, {}).items():
+        erg, grund = grund if isinstance(grund, tuple) else ("nicht freigegeben", grund)
         con.execute("INSERT INTO pruefung (pruef_art,bezug,dokument_id,seite,befund,ergebnis,status) VALUES (?,?,?,?,?,?,?)",
-                    ("Freigabe", f"Tabelle {tab} (Planjahr {PLANJAHR})", T1, None, grund, "nicht freigegeben", "offen"))
+                    ("Freigabe", f"Tabelle {tab} (Planjahr {PLANJAHR})", T1, None, grund, erg,
+                     "geklaert" if erg.startswith("freigegeben") else "offen"))
     con.commit()
     con.execute("VACUUM")
     for t in ("dokument", "seite", "produkt", "konto", "wert", "anlage_zeile", "stelle", "kennzahl", "gemeinde_wert",

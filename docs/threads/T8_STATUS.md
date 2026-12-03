@@ -26,6 +26,8 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
   Ergebnis: 18 Ämter bestätigt, 6 teilweise (01-1, 03-2, 05-1, 05-2, 08-1, 09-3), 0 widersprüchlich.
 - Neues Muster „Delle im Vorjahresansatz“ (Personalansatz Vj unter Ist, Planjahr wieder höher): Musikschulen 26311/26312/26313.
 - Mustervorlage für T3/T4/T5: `analysen/gesamtbericht/MUSTERVORLAGE_ANALYSETEXT.md`.
+- Abstimmung T5 (PR #43): Werterhaltung/Wartung (521100, 521101) ab 2027 gebündelt in 11171 (Kultur) bzw. 24321 (Schulen), Anlage 2 S. 97–98.
+  Wird als „nur verlagert“ ausgewiesen, mit Vergleichsrechnung (05-2: +507 statt +234 TEUR). Musikschulen: Kontext Stellenplan S. 279.
 
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T8-01 S. 35: Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle derselben Seite und S. 122: −85.128,6 TEUR

@@ -293,6 +293,14 @@ def pruefungen(D):
         ok &= gefunden
         out.append(f"{'OK ' if gefunden else 'FEHLT'} Textbeleg {r['id']} {r['dokument_id']} S. {r['seite']}")
         tb[r["id"]] = r
+    for q, (sx, zitat) in VERLAGERUNG_ZIEL.items():
+        gefunden = norm(zitat) in norm(D.seiten.get((D.dok, sx), ""))
+        ok &= gefunden
+        out.append(f"{'OK ' if gefunden else 'FEHLT'} Sammelprodukt Werterhaltung {q} {D.dok} S. {sx}")
+    for schl, (sx, pruef, _) in KONTEXT.items():
+        gefunden = all(norm(x) in norm(D.seiten.get((D.dok, sx), "")) for x in pruef)
+        ok &= gefunden
+        out.append(f"{'OK ' if gefunden else 'FEHLT'} Kontext {'/'.join(schl)} {D.dok} S. {sx}")
     for p, (sx, zitat, _) in PRODUKT_AUSSAGEN.items():
         gefunden = norm(zitat) in norm(D.seiten.get((D.dok, sx), ""))
         ok &= gefunden
@@ -551,6 +559,66 @@ MUSTER_RANG = {"Delle im Vorjahresansatz": 0, "Plan weit vom Ist": 1, "Spitze im
                "schleichend": 4, "neu": 5, "weggefallen": 6, "Finanzplanung eingefroren": 7}
 
 
+# Werterhaltung und Wartung (521100, 521101) werden ab dem Planjahr gebündelt geplant (Anlage 2 Erhaltungsaufwand Hochbau,
+# S. 97–98): Kultureinrichtungen in 11171, Schulen in 24321. Entfällt das Konto in einem Produkt, ist das eine
+# Verlagerung, keine Einsparung. Prüftexte werden gegen den Seitentext geprüft.
+VERLAGERUNG_KONTEN = ("521100", "521101")
+VERLAGERUNG_ZIEL = {"11171": (97, "11171 - Verwaltungsgebäude / Kultureinichtungen"),
+                    "24321": (98, "24321 - zentrale schulbezogene Leistungen")}
+
+
+def verlagerungen(D, prods):
+    """Werterhaltung/Wartung, die im Planjahr in den Produkten der Menge entfällt und im Sammelprodukt geplant ist [R]."""
+    Y_VJ, Y = D.Y_VJ, D.Y
+    ziel = {}
+    for p in prods:
+        q = "24321" if D.PM.get(p, {}).get("th") == "04" else "11171"
+        if p == q or q in prods:
+            continue
+        for kto in VERLAGERUNG_KONTEN:
+            key = (p, kto)
+            if key in D.K and D.k(key, Y_VJ) >= 1 and abs(D.k(key, Y)) < 1 \
+                    and D.k((q, kto), Y) > D.k((q, kto), Y_VJ):
+                zz = ziel.setdefault(q, dict(betrag=0.0, konten=set(), quellen=set(), seiten={D.ks((q, kto))}))
+                zz["betrag"] += D.k(key, Y_VJ)
+                zz["konten"].add(kto)
+                zz["quellen"].add(p)
+    return {q: v for q, v in ziel.items() if v["betrag"] >= SCHWELLE_ABS}
+
+
+def verlagerung_satz(D, prods, mit_vergleich=True):
+    """Satz zur Verlagerung und Vergleichsrechnung; Rückgabe (Satz, verlagerter Betrag)."""
+    vl = verlagerungen(D, prods)
+    if not vl:
+        return None, 0.0
+    teile, summe = [], 0.0
+    for q, v in sorted(vl.items(), key=lambda kv: -kv[1]["betrag"]):
+        summe += v["betrag"]
+        quellen = sorted(v["quellen"])
+        wo = (f"in {ZAHLWORT.get(len(quellen), len(quellen))} Produkten" if len(quellen) > 1 else "hier")
+        teile.append(f"Werterhaltung und Wartung von {betrag(v['betrag'])}, die {D.Y_VJ} {wo} geplant waren, stehen {D.Y} "
+                     f"gebündelt im Produkt {pname(D, q)} ({seiten_text(v['seiten'])}; Anlage 2 S. {VERLAGERUNG_ZIEL[q][0]})")
+    satz = "Ein Teil der Entlastung ist nur verlagert [R]: " + "; ".join(teile) + "."
+    return satz, summe
+
+
+# Zusatzinformation aus anderen Planteilen (wörtlich, gegen den Seitentext geprüft): Produkte -> (Seite, Prüftexte, Satz)
+KONTEXT = {
+    ("26311", "26312", "26313"): (279, ("Übernahme Honorarkräfte,", "Musikschullehrer/ in 09c 15,500 13,365 bis 31.12.2027",
+                                         "Kreistagsbeschluss"),
+                                  "Der Stellenplan weist dazu 15,5 befristete Stellen Musikschullehrer/in bis 31.12.2027 aus, "
+                                  "erläutert mit „Übernahme Honorarkräfte“ vorbehaltlich Kreistagsbeschluss; am 30.6.2026 waren "
+                                  "13,365 davon besetzt (S. 279)."),
+}
+
+
+def kontext_satz(prods):
+    for schl, (sx, _, satz) in KONTEXT.items():
+        if set(schl) & set(prods):
+            return satz
+    return None
+
+
 def produkt_text(D, p, MP):
     """Analysetext für ein Produkt (2–5 Sätze) und Kerntabelle darunter."""
     Y_IST, Y_VJ, Y, Y_END = D.Y_IST, D.Y_VJ, D.Y, D.Y_END
@@ -568,6 +636,9 @@ def produkt_text(D, p, MP):
                           + " vor allem " + " und ".join(phrase_s(x) for x in gleich) + ".")
         if gegen:
             saetze.append(f"Gegenläufig wirken {phrase_s(gegen[0])}.")
+    vs, vb = verlagerung_satz(D, [p])
+    if vs:
+        saetze.append(vs)
     eff_end = konto_effekte(D, [p], Y, Y_END)
     dz = e[Y_END] - e[Y]
     tr = next((phrase_s(x) for x in eff_end if (x["wirkung"] > 0) == (dz > 0) and abs(x["wirkung"]) >= 0.4 * abs(dz)), None)
@@ -627,6 +698,13 @@ def mengen_text(D, prods, subjekt, seiten_kern, MP):
         (d2, p2) = next(((x, q) for x, q in pd[1:] if (x > 0) != (d1 > 0)), pd[1])
         saetze.append(f"Dahinter verschieben sich Beträge zwischen Produkten [R]: {pname(D, p1)} ({vzb(sgn(d1))}) und "
                       f"{pname(D, p2)} ({vzb(sgn(d2))}) ({seiten_text([D.ps_(p1), D.ps_(p2)])}).")
+    vs, vb = verlagerung_satz(D, prods)
+    if vs:
+        if zuschuss:
+            n0, n1 = -e[Y_VJ], -e[Y] + vb
+            vs += (f" Vergleichbar gerechnet {'steigt' if n1 > n0 else 'sinkt'} der Zuschussbedarf damit um "
+                   f"{betrag(n1 - n0)} statt um {betrag(-e[Y] - n0)} [R].")
+        saetze.append(vs)
     # Finanzplanung
     dz = e[Y_END] - e[Y]
     tr = None
@@ -647,7 +725,7 @@ def mengen_text(D, prods, subjekt, seiten_kern, MP):
             saetze.append(f"Auffällig [Muster]: Bei {ZAHLWORT.get(len(delle), len(delle))} Produkten lag der Personalansatz {Y_VJ} deutlich unter dem "
                           f"Ist {Y_IST} und steigt {Y} wieder ({', '.join(m['schluessel'] for m in delle)}; "
                           f"{seiten_text([m['seite'] for m in delle])}). Der Anstieg {Y} ist deshalb zum Teil eine Rückkehr "
-                          f"auf das Niveau des Ist [R].")
+                          f"auf das Niveau des Ist [R]." + (f" {kontext_satz(prods)}" if kontext_satz(prods) else ""))
         else:
             m = sorted(ms, key=lambda m: (MUSTER_RANG.get(m["muster"], 9), -abs(m["betrag_eur"])))[0]
             saetze.append(f"Auffällig [Muster] bei {pname(D, m['schluessel'].split('.')[0])}: {m['satz'][:-1]} (S. {m['seite']}).")
@@ -879,6 +957,14 @@ def faktencheck(D, key, prods, VBT, VBA, mehrfach=False):
                     and abs(pers) >= 50_000:
                 satz_v += f"; allein der Personalaufwand {'sinkt' if pers > 0 else 'steigt'} um {teur(abs(pers))} TEUR"
             zahlen.append(satz_v + f" ({seiten_text([D.ps_(p) for p in prods])}).")
+            vl = verlagerungen(D, prods) if voll[Y] <= 0 else {}
+            if vl:
+                vb_ = sum(v["betrag"] for v in vl.values())
+                ziele = ", ".join(sorted(vl))
+                dv -= vb_
+                zahlen.append(f"Rechnet man die {D.Y} nach {ziele} verlagerte Werterhaltung und Wartung von {teur(vb_)} TEUR "
+                              f"mit (Anlage 2 S. {', '.join(str(VERLAGERUNG_ZIEL[q][0]) for q in sorted(vl))}), "
+                              f"{'steigt' if dv < 0 else 'sinkt'} der Zuschussbedarf vergleichbar um {teur(abs(dv))} TEUR [R].")
             if bew is None:
                 gleich = (dv > 0) == (dt > 0) or (not relevant(dv, voll[Y_VJ]) and not relevant(dt, a if tab else voll[Y_VJ]))
                 if gleich and not tab:

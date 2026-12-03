@@ -52,6 +52,7 @@ ZEILEN_AUFWAND = range(10, 17)
 
 # ---------------------------------------------------------------- Format-Helfer
 def de(x, nk=1):
+    x = round(x, nk) + 0.0  # kein „−0,0“
     s = f"{x:,.{nk}f}"
     return s.replace(",", "§").replace(".", ",").replace("§", ".").replace("-", "−")
 
@@ -395,6 +396,74 @@ def amt_produktliste(D, prods, MP):
     return ("\n\nProdukte (Ergebnis Z. 25 " + f"{Y_VJ} → {Y}; fett = relevant nach E-011):\n\n" + "\n".join(zeilen)) if zeilen else ""
 
 
+QB_KONTEN = {  # Querbudgets, deren Abgrenzung lt. S. 15 nur aus Sachkonto-Präfixen besteht → aus Konten nachrechenbar
+    "99-2": (("4531", "4534", "4571", "4581"), ("5711", "5471")),
+    "99-3": (("481100",), ("581100", "581102")),  # exakt lt. S. 15 (ohne 481101/581101)
+}
+RE_QB_BETRAG = re.compile(r"Budget - Zuschuss/Überschuss (-?[0-9.]+(?:,[0-9]+)?) (-?[0-9.]+(?:,[0-9]+)?) (-?[0-9.]+(?:,[0-9]+)?)")
+
+
+def querbudget_texte(D, tb):
+    """Kurztexte je Querbudget 99-n: Zweck/Abgrenzung (S. 15), Beträge lt. Vorbericht oder [R] aus Sachkonten."""
+    zahl = lambda x: float(x.replace(".", "").replace(",", "."))
+    res = {}
+    qb = D._q("SELECT budget_kz,bezeichnung,zuordnung_roh,seite FROM budget WHERE haushaltsjahr=? AND art='Querbudget' "
+              "ORDER BY budget_kz", D.pj)
+    for kz, bez, zuo, s15 in qb:
+        teile = [f"Querbudget {kz} {bez}. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. {s15}): {norm(zuo or '')}."]
+        prods = D._q("SELECT produkt_nr FROM budget_produkt WHERE haushaltsjahr=? AND budget_kz=?", D.pj, kz)
+        if prods:
+            teile.append("Zugeordnete Produkte: " + ", ".join(f"{p} {D.PM.get(p, {}).get('bez', '')} ({S(D.ps_(p))})"
+                                                              for (p,) in prods) + ".")
+        # Vorbericht: Abschnitt „Querbudget 99-n“ mit Zeile „Budget - Zuschuss/Überschuss Ist Vj-1, Plan Vj, Plan Pj“
+        fund = None
+        for (dok, sx), t in sorted(D.seiten.items(), key=lambda x: x[0][1]):
+            if sx > 125:
+                continue
+            nt = norm(t)
+            i = nt.find(f"{kz} ")
+            j = nt.find("Querbudget " + kz)
+            if j < 0:
+                continue
+            m = RE_QB_BETRAG.search(nt, j)
+            if m:
+                fund = (sx, [zahl(m.group(k)) for k in (1, 2, 3)], nt[m.end():m.end() + 400])
+                break
+        if fund:
+            sx, (a, b, c), rest = fund
+            teile.append(f"Vorbericht (Querbudget, Ergebnis {D.Y_IST} · Plan {D.Y_VJ} · Plan {D.Y}): {teur(a)} · {teur(b)} · "
+                         f"**{teur(c)} TEUR**, {D.Y_VJ}→{D.Y} {teur(c - b, vz=True)} TEUR ({pct(c, b)}) (S. {sx}).")
+            satz = re.match(r"\s*((?:Der|Das|Die) [^.]*?(?:Querbudget|Budget)[^.]*?[0-9],[0-9] TEUR)", rest)
+            if satz:
+                teile.append(f"Vorbericht: „{satz.group(1)}“ (S. {sx}).")
+        elif kz in QB_KONTEN:
+            ert, aufw = QB_KONTEN[kz]
+            def summe(praef, j):
+                return sum(D.k(key, j) for key in D.K
+                           if (key[1] == praef if len(praef) == 6 else key[1].startswith(praef)))
+            e = {j: sum(summe(x, j) for x in ert) - sum(summe(x, j) for x in aufw) for j in D.jahre}
+            vol = {j: sum(summe(x, j) for x in aufw) for j in D.jahre}
+            teile.append(f"Nachgerechnet aus den Sachkonten der Teilergebnispläne [R]: "
+                         f"Erträge − Aufwendungen {teur(e[D.Y_IST])} ({D.Y_IST}) · {teur(e[D.Y_VJ])} ({D.Y_VJ}) · "
+                         f"**{teur(e[D.Y])} TEUR** ({D.Y}) · {teur(e[D.Y_END])} ({D.Y_END}); Aufwendungen {D.Y} "
+                         f"{teur(vol[D.Y])} TEUR.")
+            if kz == "99-2" and "TB21" in tb:
+                teile.append(f"Der Vorbericht nennt dieselben Werte als „Nettoabschreibungen inkl. Wertveränderungen“ "
+                             f"(S. {tb['TB21']['seite']}).")
+            if kz == "99-3":
+                teile.append("Interne Leistungen gleichen sich im Gesamthaushalt aus (Erträge = Aufwendungen), sie verschieben "
+                             "nur Kosten zwischen Produkten.")
+        elif kz == "99-5" and "TB19" in tb:
+            teile.append(f"Investives Querbudget, keine Ergebnisplanzeile. Der Vorbericht nennt für {D.Y} „{tb['TB19']['zitat']}“ "
+                         f"und „{tb['TB20']['zitat']}“ (S. {tb['TB19']['seite']}).")
+        if kz == "99-1":
+            n = sum(1 for p in D.PRODS if D.p(p, 10, D.Y))
+            teile.append(f"Betrifft {n} Produkte mit Personalaufwand im Ansatz {D.Y} [R]. Vertiefung: Bericht T4 Personal.")
+        res[kz] = dict(bezeichnung=bez, teilhaushalt=None, produkte=[p for (p,) in prods], text=" ".join(teile),
+                       vorbericht=dict(seite=fund[0]) if fund else None, art="Querbudget")
+    return res
+
+
 def umschichtung(D, kz):
     """Brutto-Bewegung der Produkte im Teilhaushalt vs. Nettoveränderung (Hinweis auf Umschichtung)."""
     prods = [p for p in D.PRODS if D.PM.get(p, {}).get("th") == kz]
@@ -736,6 +805,8 @@ def bericht(D, tb, pruef_ok):
         T.append("")
         L.extend(T)
         atlas["teilhaushalt"][kz] = dict(bezeichnung=bez, text="\n".join(T[2:]))
+
+    atlas["amt"].update(querbudget_texte(D, tb))
 
     # Produkte für Atlas/CSV
     prod_rows = []

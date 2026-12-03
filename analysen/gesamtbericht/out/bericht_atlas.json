@@ -490,6 +490,98 @@
     "text": "Der Überschuss im Budget 10 erhöht sich zum Vorjahr um 14.020,7 TEUR",
     "seite": 91
    }
+  },
+  "99-1": {
+   "bezeichnung": "Personal",
+   "teilhaushalt": null,
+   "produkte": [],
+   "text": "Querbudget 99-1 Personal. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): 50+51+501903+541105+545501+545502+ 414005+414101+414105+448101+448111+ 448201+448401+448501+448804 ohne 501900,501901,501902,501904,501907, 501908,503902,503903,503904. Vorbericht (Querbudget, Ergebnis 2025 · Plan 2026 · Plan 2027): −71.158,0 · −76.125,4 · **−79.484,8 TEUR**, 2026→2027 −3.359,4 TEUR (−4,4 %) (S. 37). Betrifft 136 Produkte mit Personalaufwand im Ansatz 2027 [R]. Vertiefung: Bericht T4 Personal.",
+   "vorbericht": {
+    "seite": 37
+   },
+   "art": "Querbudget"
+  },
+  "99-2": {
+   "bezeichnung": "Abschreibungen + Wertveränderung",
+   "teilhaushalt": null,
+   "produkte": [],
+   "text": "Querbudget 99-2 Abschreibungen + Wertveränderung. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): SK 4531+4534+5711+4571+4581+5471. Nachgerechnet aus den Sachkonten der Teilergebnispläne [R]: Erträge − Aufwendungen −5.699,4 (2025) · −6.533,9 (2026) · **−6.975,6 TEUR** (2027) · −7.906,6 (2030); Aufwendungen 2027 18.115,3 TEUR. Der Vorbericht nennt dieselben Werte als „Nettoabschreibungen inkl. Wertveränderungen“ (S. 37).",
+   "vorbericht": null,
+   "art": "Querbudget"
+  },
+  "99-3": {
+   "bezeichnung": "interne Leistungsverrechnung",
+   "teilhaushalt": null,
+   "produkte": [],
+   "text": "Querbudget 99-3 interne Leistungsverrechnung. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): SK 481100+581100+581102. Nachgerechnet aus den Sachkonten der Teilergebnispläne [R]: Erträge − Aufwendungen 0,0 (2025) · 0,0 (2026) · **0,0 TEUR** (2027) · 0,0 (2030); Aufwendungen 2027 1.371,2 TEUR. Interne Leistungen gleichen sich im Gesamthaushalt aus (Erträge = Aufwendungen), sie verschieben nur Kosten zwischen Produkten.",
+   "vorbericht": null,
+   "art": "Querbudget"
+  },
+  "99-4": {
+   "bezeichnung": "Hochbau Werterhaltung & Investitionen (VWG & Kultur)",
+   "teilhaushalt": null,
+   "produkte": [
+    "11171",
+    "25211",
+    "25212",
+    "25213",
+    "26312"
+   ],
+   "text": "Querbudget 99-4 Hochbau Werterhaltung & Investitionen (VWG & Kultur). Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): 11171, 25211, 25212, 25213, 26312. Zugeordnete Produkte: 11171 Immobilienmanagement (S. 717), 25211 Kulturhistorisches Museum Schloss Merseburg (S. 500), 25212 Burg Querfurt (S. 504), 25213 Kreisbauernmuseum (S. 508), 26312 Kreismusikschule \"J. J. Quantz\" Außenstelle Querfurt (S. 515). Vorbericht (Querbudget, Ergebnis 2025 · Plan 2026 · Plan 2027): −1.423,2 · −1.978,3 · **−1.894,5 TEUR**, 2026→2027 +83,8 TEUR (+4,2 %) (S. 42).",
+   "vorbericht": {
+    "seite": 42
+   },
+   "art": "Querbudget"
+  },
+  "99-5": {
+   "bezeichnung": "Investitionen IT + Möbel Verwaltung",
+   "teilhaushalt": null,
+   "produkte": [],
+   "text": "Querbudget 99-5 Investitionen IT + Möbel Verwaltung. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): alle Produkte. Investives Querbudget, keine Ergebnisplanzeile. Der Vorbericht nennt für 2027 „Hard- und Software für gesamte Verwaltung, 1.000,0 TEUR“ und „Mobiliar für gesamte Verwaltung 113,0 TEUR“ (S. 35).",
+   "vorbericht": null,
+   "art": "Querbudget"
+  },
+  "99-6": {
+   "bezeichnung": "Fachliteratur",
+   "teilhaushalt": null,
+   "produkte": [],
+   "text": "Querbudget 99-6 Fachliteratur. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): alle Produkte. Vorbericht (Querbudget, Ergebnis 2025 · Plan 2026 · Plan 2027): −117,8 · −165,3 · **−135,0 TEUR**, 2026→2027 +30,3 TEUR (+18,3 %) (S. 42). Vorbericht: „Der Zuschuss im Querbudget Fachliteratur verringert sich zum Vorjahr um 30,3 TEUR“ (S. 42).",
+   "vorbericht": {
+    "seite": 42
+   },
+   "art": "Querbudget"
+  },
+  "99-7": {
+   "bezeichnung": "Tiefbau Werterhaltung & Invest",
+   "teilhaushalt": null,
+   "produkte": [
+    "54211"
+   ],
+   "text": "Querbudget 99-7 Tiefbau Werterhaltung & Invest. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): 54211. Zugeordnete Produkte: 54211 Bau und Unterhaltung der Kreisstraßen (S. 744). Vorbericht (Querbudget, Ergebnis 2025 · Plan 2026 · Plan 2027): −10.523,0 · −6.166,7 · **−4.613,0 TEUR**, 2026→2027 +1.553,7 TEUR (+25,2 %) (S. 42).",
+   "vorbericht": {
+    "seite": 42
+   },
+   "art": "Querbudget"
+  },
+  "99-8": {
+   "bezeichnung": "IT Miete & Wartung",
+   "teilhaushalt": null,
+   "produkte": [],
+   "text": "Querbudget 99-8 IT Miete & Wartung. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): alle Produkte der Kernverwaltung. Vorbericht (Querbudget, Ergebnis 2025 · Plan 2026 · Plan 2027): −980,6 · −1.235,3 · **−1.418,3 TEUR**, 2026→2027 −183,0 TEUR (−14,8 %) (S. 43). Vorbericht: „Der Zuschuss im Querbudget IT Miete und Wartung erhöht sich zum Vorjahr um 183,0 TEUR“ (S. 43).",
+   "vorbericht": {
+    "seite": 43
+   },
+   "art": "Querbudget"
+  },
+  "99-9": {
+   "bezeichnung": "Qualifizierung",
+   "teilhaushalt": null,
+   "produkte": [],
+   "text": "Querbudget 99-9 Qualifizierung. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): alle Produkte. Vorbericht (Querbudget, Ergebnis 2025 · Plan 2026 · Plan 2027): −425,7 · −437,3 · **−625,6 TEUR**, 2026→2027 −188,3 TEUR (−43,1 %) (S. 43).",
+   "vorbericht": {
+    "seite": 43
+   },
+   "art": "Querbudget"
   }
  },
  "produkt": {

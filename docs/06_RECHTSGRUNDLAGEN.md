@@ -455,6 +455,7 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 | P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
 | P-R10 | Erlasse der Kommunalaufsicht zu freiwilligen Leistungen bei Konsolidierung | MI LSA / LVwA |
 | P-R11 | KomHVO § 21 Abs. 2 (Begriff Liquiditätsreserven) und § 47 Nr. 9: zählen zweckgebundene Mittel als Liquiditätsreserve? | landesrecht |
+| P-R12 | KomHVO § 1 (Pflichtanlagen, Rücklagenübersicht), § 6 (Vorbericht), Rücklagen-Paragraph (§ 22?): darf eine zweckgebundene Sonderrücklage zum Ausgleich des Ergebnishaushalts eingesetzt werden? Muster der Anlage | landesrecht |
 
 ---
 
@@ -506,3 +507,58 @@ Nr. 1 „in Planung“ weder mit der geplanten (19,7 Mio. EUR) noch mit der erho
 (siehe 5.1). § 100 Abs. 5 (Zahlungsfähigkeit nur über der Grenze des § 110 Abs. 3) greift nach den Planzahlen knapp nicht: Ein
 Fünftel der Einzahlungen aus laufender Verwaltungstätigkeit 2030 (473.455.000 EUR, Finanzplan Z. 8, S. 121) sind rund 94,7 Mio. EUR;
 der Finanzmittelbestand Ende 2030 liegt bei −85,1 Mio. EUR (S. 122), also rund 9,6 Mio. EUR unter der Grenze. Erlasse der Kommunalaufsicht zur Auslegung: nicht geprüft (P-R10).
+
+### 5.3 Rücklagenstand: Vorbericht (S. 92) gegenüber Pflichtanlage (S. 769)
+**Kernaussage:** Die Abweichung ändert das Ergebnis nicht. Das Defizit 2027 (35.019,9 TEUR) ist mit keinem der beiden Werte
+gedeckt, auch nicht mit allen Rücklagen aus S. 769 zusammen. Der Ausgleich nach § 98 Abs. 3 Satz 2 Nr. 1 KVG LSA ist „in Planung“
+verfehlt, die Konsolidierungspflicht aus 5.2 bleibt. Die Abweichung ist ein Mangel der Unterlagen, der vor dem Beschluss berichtigt
+oder erklärt werden sollte. Keiner der beiden Werte setzt den Rücklagenbestand rechtlich fest; das tut erst der Jahresabschluss 2026.
+
+**Fakten (`HH2027_T1`):**
+| Größe (TEUR) | S. 92 Vorbericht | S. 769 Anlage |
+|---|---:|---:|
+| Ordentliche Rücklage, Stand 31.12.2025 bzw. Beginn 2026 | 36.485,6 | 36.485,6 |
+| Ordentliche Rücklage, voraussichtlich 31.12.2026 bzw. Beginn 2027 | **19.666,1** (hergeleitet) | **24.600,0** (ohne Herleitung) |
+| Rücklage aus Überschüssen des außerordentlichen Ergebnisses | – | 1.015,9 |
+| Sonderrücklage für Investitionen, voraussichtlich Beginn 2027 | 2.168,2 | 2.168,2, Fußnote „stehen zum Haushaltsausgleich zur Verfügung“ |
+| Defizit Ergebnisplan 2027 (S. 26) | 35.019,9 | 35.019,9 |
+
+Selbst die Summe aller in S. 769 genannten verfügbaren Rücklagen (24.600,0 + 1.015,9 + 2.168,2 = 27.784,1 TEUR) liegt rund
+7,2 Mio. EUR unter dem Defizit; mit dem Wert aus S. 92 beträgt die ungedeckte Lücke rund 15,4 Mio. EUR, mit S. 769 rund 10,4 Mio. EUR
+(nur ordentliche Rücklage). Die Differenz von 4.933,9 TEUR ist im Dokument nicht erklärt (Befund P).
+
+**Normen:**
+| Frage | Norm | Status |
+|---|---|---|
+| Haushaltsplan ist Teil der Haushaltssatzung, enthält Ergebnis-, Finanz- und Stellenplan; verbindlich nur „nach Maßgabe“ von Gesetz und Verordnung; begründet keine Ansprüche | § 101 Abs. 1–3 KVG LSA (R-Q01, S. 61) | ✔ |
+| Verordnungsermächtigung für Inhalt und Gestaltung des Haushaltsplans und für Bildung und Verwendung von Rücklagen | § 161 Abs. 1 Nr. 1 und 4 KVG LSA (R-Q01, S. 85) | ✔ |
+| Rücklagen werden aus Überschüssen der Ergebnisrechnung gebildet; weitere zweckgebundene Rücklagen zulässig | § 111 Abs. 1 KVG LSA (R-Q01, S. 65) | ✔ |
+| Ausgleichsfiktion: Fehlbetrag gedeckt durch „Inanspruchnahme von Rücklagen aus Überschüssen der Ergebnisse“ | § 98 Abs. 3 Satz 2 Nr. 1 KVG LSA (R-Q01, S. 59) | ✔ |
+| Pflichtanlagen zum Haushaltsplan (Vorbericht, Übersicht über den voraussichtlichen Stand der Rücklagen) | § 1 KomHVO LSA | ○ Wortlaut nicht geprüft; der Plan selbst führt die Übersicht unter „Anlagen“ (S. 4) |
+| Inhalt des Vorberichts | § 6 KomHVO LSA | ○ |
+| Rücklagen (Arten, Verwendung) | § 22 KomHVO LSA | ○ (Paragraphennummer nur aus einem Suchergebnis, nicht geprüft) |
+| Bestand der Rücklagen wird mit dem Jahresabschluss festgestellt; Beschluss der Vertretung bis 31.12. des Folgejahres | §§ 118, 120 Abs. 1 KVG LSA (R-Q01, S. 68–69) | ✔ |
+| Vorlage der Haushaltssatzung an die Kommunalaufsicht | § 102 Abs. 1 KVG LSA (R-Q01, S. 61) | ✔ |
+| Kommunalaufsicht: Landesverwaltungsamt; Unterrichtung, Beanstandung, Anordnung | §§ 144 Abs. 3, 145, 146, 147 KVG LSA (R-Q01, S. 81) | ✔ |
+
+**Einstufung R (kein Rechtsgutachten):**
+1. *Welcher Wert ist maßgeblich?* Eine Rangfolge zwischen Vorbericht und Anlage regelt das KVG nicht. Maßgeblich für § 98 Abs. 3
+   Nr. 1 „in Planung“ ist der voraussichtliche Bestand, den die Kommune im Plan unterstellt; er muss nachvollziehbar sein. Belegt
+   ist nur der Wert aus S. 92 (Herleitung rechnerisch richtig). Der Wert aus S. 769 ist die formale Pflichtübersicht, aber ohne
+   Rechenweg; eine eigene Bindungswirkung hat er nicht, weil die Anlage den Bestand nicht festsetzt (§ 101 Abs. 3). „In Rechnung“ zählt
+   allein der Bestand laut Jahresabschluss 2026 (§§ 118, 120).
+2. *Was zählt zur Deckung?* Nach dem Wortlaut „Rücklagen aus Überschüssen der Ergebnisse“ zählen die ordentliche und die
+   außerordentliche Ergebnisrücklage. Die Sonderrücklage für Investitionen ist zweckgebunden (§ 111 Abs. 1 Satz 2); ob sie trotz der
+   Fußnote auf S. 769 für den Ausgleich des Ergebnishaushalts eingesetzt werden darf, hängt an der KomHVO und ihrem Zweck und ist offen
+   (P-R12). Für das Ergebnis ist das ohne Bedeutung, weil auch die Summe nicht reicht.
+3. *Folgen der Abweichung:* Die Ermächtigungen der Satzung (Ergebnis- und Finanzplan, Kredit, VE, Umlagehebesatz) hängen nicht an der
+   Anlage. Die Abweichung macht die Satzung nach dieser Lesart nicht unwirksam, ist aber ein Mangel der Beratungsunterlage: Der
+   Kreistag soll auf zwei verschiedenen Rücklagenständen beschließen. Naheliegend ist eine Berichtigung (Austauschblatt oder
+   Erklärung der Verwaltung) vor dem Beschluss am 09.12.2026. Eine ausdrückliche Korrekturpflicht für Anlagen ist im KVG nicht
+   geregelt; KomHVO nicht geprüft.
+4. *Rolle der Kommunalaufsicht:* Das Landesverwaltungsamt erhält die Satzung (§ 102 Abs. 1), kann Auskunft und Unterlagen verlangen
+   (§ 145) und rechtswidrige Beschlüsse beanstanden (§ 146). Anlass dafür ist eher die fehlende Konsolidierung (5.2) als die
+   Zahlendifferenz selbst. Wie das Landesverwaltungsamt solche Abweichungen behandelt (Erlasse, Genehmigungspraxis), ist nicht geprüft
+   (P-R10).
+
+**Offene Frage an die Kämmerei (Vorschlag):** Woraus ergeben sich die 24.600,0 TEUR auf S. 769, und welcher Wert gilt?

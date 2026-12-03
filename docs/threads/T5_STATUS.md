@@ -105,3 +105,18 @@
 - 27111 Kreisvolkshochschule bleibt freiwillig; Hinweis § 1 Abs. 7 EBG („sind gehalten“).
 - 55511 Untere Forstbehörde: §§ 32, 33 LWaldG, Sicherheit hoch → mittel (übertragen nur Teil 6).
 - Summen gestaltbar 119.343.300 EUR und freiwillig 10.132.800 EUR (Produktebene) unverändert; keine Spielraum-Änderung.
+
+## Nachtschicht 03./04.12.2026: mehrjährige Auswertung (B10, B11, C3, C4)
+- Freiwillige Leistungen mehrjährig: Ist 2023 und Ansatz 2024 aus HH 2025 (`HH2025_T1`, nur Produkte/Konten, von P
+  geprüft), Ist 2024 und Ansatz 2025 aus HH 2026 (`HH2026_T1`). Steckbriefe, `kennzahlen.csv` (zb_2023, plan_2024_hh2025,
+  zb_2024, plan_2025_hh2026, plan_2026_hh2026), `KULTUR_DETAIL.md` (Abschnitt 0, Werterhaltung ab 2023), `AUSWERTUNG.md`
+  (alle Abschnitte mit Verlauf und Plan-Ist, Faktencheck Klinikum, Musikschulen, Museum Petersberg ergänzt).
+- Verteilung: `erzeuge_grunddaten.py` neu (Einwohner und Kreisumlage je Gemeinde 2023–2027 aus Teil I S. 7 und
+  Anlage 3 S. 3; HH 2024/2025 direkt aus dem PDF), `kreisumlage_reihe.csv` neu; `erzeuge_transfers.py` mit mehreren
+  Plänen (2024 aus HH 2026, ab 2025 aus HH 2027), `VERTEILUNG_2026_TABELLEN.md` neu.
+- Dokument-IDs ohne DB-Eintrag: `HH2024_KF` (Kurzfassung 2024) und `HH2024_ANL3`; Datei jeweils in `quelle_datei`. → T2
+- Offen: Transfers für 2023 (Anlagenzeilen und Gemeindewerte HH 2025 noch ungeprüft); Langfristreihe 2020–2023
+  (Prüfung folgt nach Pilot Normierung je Besucher, Teil D).
+- Befunde (→ T0): Ansätze der freiwilligen Produkte lagen 2024 um 5 % und 2025 um 17 % über dem Ist; VHS 2024 −39 %,
+  2025 −51 % unter Ansatz. Klinikum 2025: 4,5 Mio. (HH2026_T1 S. 39, 92) / 2,5 Mio. (HH2027_T1 S. 19) / Ist 2,0 Mio.
+  Musikschulen: Umstellung Honorar auf Tarif bereits 2024 (Honorare 474 → 147 TEUR).

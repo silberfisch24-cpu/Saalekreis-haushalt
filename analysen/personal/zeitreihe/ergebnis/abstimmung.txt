@@ -1,0 +1,7 @@
+Vorbericht 2023 neue_dauerstellen: HH2026 S. 34 = 4.000, HH2027 S. 38 = 6.955
+Gesamtstellenplan 2026: Beamte [132.0, 133.0, 121.701] (S. 134), Arbeitnehmer [883.599, 863.497, 754.408] (S. 143), Sondervermögen Beamte [6.0, 6.0, 4.75] (S. 144)
+  Soll 2026 = 1021.599, Soll 2025 = 1002.497, Ist 30.06.2025 = 880.859; Vorbericht S. 34 nennt Ist 879.862 (Differenz +0.997)
+Summe Teilstellenpläne HH2026: Soll HJ 1022.099, Soll VJ 1002.500, Ist VJ 880.862; Gesamtstellenplan 1021.599
+Summe Teilstellenpläne HH2027: Soll HJ 1021.603, Soll VJ 1021.603, Ist VJ 920.556
+Σ Produkte Soll 2025 1002.500 gegen Vorbericht HH2026 S. 34 Dauerstellen 2025 1002.497
+Σ Produkte Soll 2027 1021.603 gegen Vorbericht HH2027 S. 38 1021.599

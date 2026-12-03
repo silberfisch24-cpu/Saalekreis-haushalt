@@ -63,10 +63,14 @@ def main(outdir):
     werte = {}
     for zid, j, art, v in q("SELECT anlage_zeile_id, jahr, art, betrag_eur FROM wert WHERE anlage_zeile_id IS NOT NULL"):
         werte.setdefault(zid, {})[str(j)] = v
+    # E-010: Gemeinde je Anlagenzeile (beste Fundstelle) und Standort je Produkt
+    ort = {i: dict(g=g, o=o) for i, g, o in q("SELECT objekt_id, gemeinde, orte FROM v_ort_objekt WHERE objekt_typ='anlage_zeile'")}
+    standort = {i: g for i, g in q("SELECT objekt_id, gemeinde FROM v_ort_objekt WHERE objekt_typ='produkt'")}
     for zid, anl, kon, bez, bem, pr, kto, m, typ, dok, s in q("""
             SELECT zeile_id, anlage, kontext, bezeichnung, bemerkung, produkt_nr, sachkonto, massnahme_nr, zeilentyp,
                    dokument_id, seite FROM anlage_zeile ORDER BY zeile_id"""):
-        anlagen.append(dict(anl=anl, kon=kon, bez=bez, bem=bem, pr=pr, kto=kto, m=m, typ=typ, dok=dok, s=s, w=werte.get(zid, {})))
+        anlagen.append(dict(id=zid, anl=anl, kon=kon, bez=bez, bem=bem, pr=pr, kto=kto, m=m, typ=typ, dok=dok, s=s,
+                            w=werte.get(zid, {}), ort=ort.get(str(zid))))
 
     stellen = []
     st = {}
@@ -96,9 +100,18 @@ def main(outdir):
     pruefung = [dict(art=a, bezug=b, befund=f, erg=e, dok=d, s=s) for a, b, f, e, d, s in
                 q("SELECT pruef_art, bezug, befund, ergebnis, dokument_id, seite FROM pruefung")]
 
-    daten = dict(stand="Beschlussvorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
+    for pr in produkte:
+        pr["ort"] = standort.get(pr["nr"])
+    # Einstufung Pflicht/freiwillig (T5) – Einstufung, kein Fakt der Quelle; Beträge rechnet die Seite aus den Planzeilen
+    aufgaben = [dict(eb=e, key=k, kat=ka, rg=rg, bg=bg, q=qu, sp=sp, qs=qs, si=si, block=bl, kz=kz, sum=su, zid=zid)
+                for e, k, ka, rg, bg, qu, sp, qs, si, bl, kz, su, zid in
+                q("""SELECT ebene, schluessel, kategorie, rechtsgrundlage, begruendung, quelle, spielraum, querschnitt,
+                            sicherheit, block, kennzeichnung, in_summe_gestaltbar, anlage_zeile_id FROM aufgabenart
+                     ORDER BY block, ebene DESC, schluessel""")]
+    daten = dict(stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
-                 kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung)
+                 kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
+                 aufgaben=aufgaben)
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     seiten = q("""SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND length(trim(text)) > 0
                   ORDER BY dokument_id, seite""")

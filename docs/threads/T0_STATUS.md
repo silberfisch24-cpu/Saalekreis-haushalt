@@ -3,7 +3,7 @@
 **Stand:** 03.12.2026 · Version 0.1
 ## Rolle
 Koordinator (Master) im Claude-Projekt: vergibt Aufträge, gibt Arbeit frei, überwacht die Abstimmung der Threads,
-mergt PRs nur mit Christians Freigabe je PR-Nummer; programmiert und recherchiert nicht selbst (E-006). Abstimmung mit Christian.
+darf PRs freigeben und mergen (Ausnahme: Konzept-Thread K, Freigabe nur durch Christian); programmiert und recherchiert nicht selbst (E-006). Abstimmung mit Christian.
 ## Erledigt
 - 02.12.2026 (Frühstart, ein claude.ai-Chat): Quellenlage geklärt, Architektur E-001 … E-005, Leitdokumente, Prototyp-DB 0.1
 - 02./03.12.2026: Quellenbeschaffung über T1 + Uploads Christian; PR #1 und #2 gemergt, HH 2027 (BV 062/2026) vollständig als PDF

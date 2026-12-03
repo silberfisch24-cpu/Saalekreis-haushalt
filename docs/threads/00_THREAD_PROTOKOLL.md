@@ -7,8 +7,8 @@
 ## Rollen
 - **Christian** – Auftraggeber, fachliche Abnahme, lädt Quell-PDFs über die GitHub-Website nach `raw/pdf/` hoch (E-008).
 - **Koordinator (Master, T0)** – stimmt sich mit Christian ab, startet Threads und vergibt Aufträge, gibt Arbeit frei,
-  überwacht, dass die Threads sich abstimmen. **Programmiert und recherchiert nicht selbst.** Mergt PRs nur mit Christians
-  Freigabe für die jeweilige PR-Nummer (siehe Spielregel 3).
+  überwacht, dass die Threads sich abstimmen, **darf PRs freigeben und mergen** (Ausnahme: Konzept-Thread K, siehe Spielregel 3).
+  **Programmiert und recherchiert nicht selbst.**
 - **Ausführende Threads** – arbeiten je einen Auftrag ab, auf eigenem Branch, und liefern per Pull Request.
 
 ## Threads (Zuständigkeiten)
@@ -51,8 +51,8 @@ Alle Threads sind Claude-Code-Sessions in der Cloud.
 ## Spielregeln für jeden Thread
 1. **Start:** `CLAUDE.md`, `docs/00_PROJEKTAUFTRAG.md`, `docs/01_PHASENPLAN.md`, dieses Dokument und den eigenen Auftrag lesen.
 2. **Zuständigkeit:** Nur in den eigenen Pfaden schreiben. Bedarf an anderen Bereichen → an den Koordinator bzw. Eintrag in `docs/threads/Tx_STATUS.md` unter „Anfragen an andere Threads“.
-3. **Lieferung und Merge:** eigener Branch, Pull Request. **Gemergt wird nur mit Christians Freigabe für die jeweilige
-   PR-Nummer** (z. B. „#12 freigegeben“); eine allgemeine oder vom Koordinator weitergegebene Zusage ersetzt das nicht.
+3. **Lieferung und Freigabe (Klarstellung Christian, 03.12.2026):** eigener Branch, Pull Request. Der **Koordinator darf PRs
+   freigeben** und mergen. **Ausnahme Konzept-Thread K:** Fragen, Entscheidungskarten und PRs aus K gibt **nur Christian** frei.
 4. **Ende jeder Session:** `docs/threads/Tx_STATUS.md` aktualisieren (Erledigt · Ergebnisse · Befunde · Nächster Schritt · Anfragen) und committen.
 5. **Befunde** (Widersprüche, Auffälligkeiten) gehen zusätzlich an den Koordinator → `docs/05_OFFENE_PUNKTE.md`.
 6. **Zahlen** nur aus `db/haushalt.sqlite` bzw. Originaldokumenten, nie aus anderen Analysen oder Erinnerung.
@@ -61,8 +61,8 @@ Alle Threads sind Claude-Code-Sessions in der Cloud.
 
 ## Ablauf
 Christian ↔ Koordinator klären Ziel und Prioritäten → Koordinator startet Thread mit Auftrag → Thread arbeitet auf eigenem
-Branch, aktualisiert STATUS, öffnet PR → Koordinator prüft und legt den PR Christian vor → Merge erst nach Christians Freigabe
-für diese PR-Nummer → Koordinator aktualisiert Phasenplan, erteilt nächsten Auftrag.
+Branch, aktualisiert STATUS, öffnet PR → Koordinator prüft und gibt frei (PRs aus K: Freigabe durch Christian) → Merge →
+Koordinator aktualisiert Phasenplan, erteilt nächsten Auftrag.
 
 ## Quellen ins Repo bringen
 Ratsinfo blockt Cloud-Zugriffe, der Drive-Connector lädt max. 10 MB, der Chat-Upload wandelt große PDFs in .txt um.

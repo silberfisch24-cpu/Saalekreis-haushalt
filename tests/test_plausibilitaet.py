@@ -253,6 +253,18 @@ def stellenplan(con):
             gs = s(f"bereich IN ('Kernverwaltung','Sondervermögen') AND stellenart='{teil}' AND zeilentyp='Detail'", jahr, art)
             out.append(_r("Abgleich", f"Stellenplan: Σ Teilpläne = Gesamtstellenplan ({teil}, {art} {jahr})", abs(tp - gs) <= 0.02,
                           f"Teilpläne {tp} / Gesamt {gs} (Differenz {round(tp - gs, 3)}; Rundung der Stellenanteile)"))
+    # Vermerke: Entdopplung nur S. 278–280 (Textlayer doppelt, Befund T4); echte Doppelvermerke sonst erhalten (Befund P)
+    def doppelt(t):
+        w = (t or "").split(); h = len(w) // 2
+        return bool(w) and len(w) % 2 == 0 and w[:h] == w[h:]
+    dop = collections.defaultdict(set)
+    for seite, h in con.execute("SELECT seite, hinweis FROM stelle WHERE hinweis IS NOT NULL"):
+        if doppelt(h):
+            dop["innen" if 278 <= seite <= 280 else "aussen"].add(seite)
+    out.append(_r("Extraktion", "Stellenplan-Anlage S. 278–280: Vermerke nicht doppelt aus dem Textlayer", not dop["innen"],
+                  f"Seiten mit Doppelung: {sorted(dop['innen'])}", dokument_id="HH2027_T1", seite=278))
+    out.append(_r("Extraktion", "Stellenplan: gedruckte Doppelvermerke erhalten (S. 173 21611, S. 248 36371)", {173, 248} <= dop["aussen"],
+                  f"Seiten mit zwei gleichlautenden Vermerken: {sorted(dop['aussen'])}", dokument_id="HH2027_T1", seite=173))
     # Nachwuchs/Projekt/befristet: Summenzeilen
     for teil in ("Projektstellen", "Befristete Stellen"):
         d = s(f"bereich='Nachwuchs' AND stellenart='{teil}' AND zeilentyp='Detail'", 2027, "Soll")

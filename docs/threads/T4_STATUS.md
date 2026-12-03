@@ -12,7 +12,7 @@
 ## Ergebnisse (Dateien)
 - `analysen/personal/BERICHT.md` – Bericht Abschnitt 1, seit 03.12. im Textmuster der Mustervorlage T8
   (`/mnt/project-files/t8/MUSTERVORLAGE_ANALYSETEXT.md`): je Einheit Kernaussage, Treiber, Gegenbewegung, Finanzplanung,
-  Auffälligkeit [Muster]; Faktencheck-Blöcke (Aussage der Verwaltung mit Seite, Zahlen, Bewertung) zu 20 Aussagen des
+  Auffälligkeit [Muster]; Faktencheck-Blöcke (Aussage der Verwaltung mit Seite, Zahlen, Bewertung) zu 19 Aussagen des
   Vorberichts und der Produktblätter; Übersichtstabelle Faktencheck; KI-Einschätzung in eigenem Abschnitt [KI].
 - `analysen/personal/auswertung_2027.py` – erzeugt alle Tabellen (`python3 -I analysen/personal/auswertung_2027.py`)
 - `analysen/personal/ergebnis_2027/` – `amt_2027.csv`, `produkt_2027.csv`, `stellen_aenderungen_2027.csv`,

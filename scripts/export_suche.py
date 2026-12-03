@@ -3,7 +3,8 @@
 Schreibt zwei JSON-Dateien in <outdir>:
   daten.json   Struktur und Zahlen: Teilhaushalte, Ämter, Produkte (inkl. Produktinfos), Planzeilen mit
                Zeitreihe 2025–2030 und VE, Anlagenzeilen, Stellen, Kennzahlen, Änderungen zum Entwurf, Prüfungen
-               sowie (nur lesend aus analysen/) Personal je Amt/Produkt (Auswertung T4) und Schwerpunkt Jugendhilfe (Auswertung T3)
+               sowie (nur lesend aus analysen/) Personal je Amt/Produkt (Auswertung T4), Schwerpunkt Jugendhilfe (Auswertung T3)
+               und Wirkungsmodell Leuna/Kreisumlage (Auswertung T7)
   seiten.json  Seitentexte (Textebene der PDFs, ohne OCR-Hilfsfassung) für die Volltextsuche
 
 Jede Zahl behält ihren Beleg (dokument_id, seite).
@@ -40,6 +41,17 @@ def jugendhilfe():
     """Auswertung T3 (analysen/jugendhilfe/out/jugendhilfe_atlas.json), unverändert übernommen."""
     f = ROOT / "analysen" / "jugendhilfe" / "out" / "jugendhilfe_atlas.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def leuna():
+    """Auswertung T7 (analysen/leuna_kreisumlage): Wirkungsmodell und Belegliste; nichts davon geht in die Faktentabellen."""
+    d = ROOT / "analysen" / "leuna_kreisumlage"
+    if not (d / "wirkungsmodell.json").exists():
+        return None
+    m = json.loads((d / "wirkungsmodell.json").read_text(encoding="utf-8"))
+    m["belege"] = {r["nr"]: dict(r, wert=_zahl(r["wert"]), seite=int(r["seite"]))
+                   for r in csv.DictReader(open(d / "belege.csv", encoding="utf-8"))}
+    return m
 
 
 def main(outdir):
@@ -138,7 +150,7 @@ def main(outdir):
     daten = dict(stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
-                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe())
+                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna())
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     seiten = q("""SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND length(trim(text)) > 0
                   ORDER BY dokument_id, seite""")

@@ -267,14 +267,18 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
   |---|---:|---:|---:|---:|---|
   | Kreisumlage gesamt, Plan Kreis (Konto 418200) | 123,65 | 116,00 | 116,00 | 125,00 | B14, B76–B78 |
   | Schlüsselzuweisung Kreis (Konto 411101) | 21,04 | 26,00 | 26,00 | 22,00 | B21, B79–B81 |
+  | Kreisumlage Leuna lt. Kreis (Anl. 3 S. 3) | 30,57 | – | – | – | B16 |
   | Kreisumlage lt. Haushaltsplan Leuna | 30,95 | 5,15 | 12,34 | 15,72 | B66, B82–B84 |
-  | Rest für die übrigen Gemeinden [R] | 92,70 | 110,85 | 103,66 | 109,28 | Differenz |
+  | Rest für die übrigen Gemeinden [R] | 93,09¹ | 110,85² | 103,66² | 109,28² | Differenz |
+
+  ¹ 2027 mit dem Kreiswert für Leuna (Anl. 3 S. 3); Leuna selbst setzt 2027 385 TEUR mehr an (BEF-T7-06).
+  ² 2028–2030 mit Leunas eigenen Ansätzen, da der Kreis keine Werte je Gemeinde nennt.
 
   Leunas Ansätze passen zum eigenen Gewerbesteuerplan: Ist 2026 16,6 Mio. EUR (B62) wirkt 2028 (t+2). Leunas Kreisumlage
   sinkt 2028 um 25,80 Mio. EUR, die Kreisumlage im Kreisplan nur um 7,65 Mio. EUR [R].
 - *Bewertung:* **teilweise berücksichtigt.** Die Richtung stimmt: Die Kreisumlage sinkt 2028, und die Schlüsselzuweisung
   steigt um 4,96 Mio. EUR (wie das Wirkungsmodell erwarten lässt, Abschnitt 5). Die Höhe ist nicht nachvollziehbar. Mit
-  Leunas eigenen Ansätzen müssten die übrigen Gemeinden 2028 rund 18,1 Mio. EUR (+19,6 %) mehr zahlen als 2027. Dafür nennt
+  Leunas eigenen Ansätzen müssten die übrigen Gemeinden 2028 rund 17,8 Mio. EUR (+19 %) mehr zahlen als 2027. Dafür nennt
   der Plan keinen Grund, und eine Aufteilung je Gemeinde für 2028 ff. fehlt. Möglich ist, dass der Kreis neuere
   Leuna-Daten nutzt, etwa ein höheres Gewerbesteuer-Ist 2025; belegt ist das nicht. Empfehlung: Die Verwaltung fragen,
   welche Leuna-Kreisumlage sie für 2028–2030 angesetzt hat. [B]

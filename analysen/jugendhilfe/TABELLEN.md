@@ -390,7 +390,7 @@ Nur Konten mit mindestens 50 TEUR in einem Jahr.
 
 ## T8 Größenvergleich Zuschussbedarf Jugend ↔ Kreisumlage (Rechnung, keine Zweckbindung)
 
-Die Kreisumlage ist eine allgemeine Deckungsmittel-Position; der Vergleich zeigt nur Größenordnungen. Ergebnis 2025 weggelassen: 2025 Kreisumlage 177,1 Mio. EUR bei Schlüsselzuweisungen 0 EUR (S. 765) – Vergleichbarkeit mit den Ansätzen ungeklärt (an T0 gemeldet).
+Die Kreisumlage ist eine allgemeine Deckungsmittel-Position; der Vergleich zeigt nur Größenordnungen. Ergebnis 2025 weggelassen: Die Kreisumlage 2025 (177,1 Mio. EUR, S. 765) ist durch den Sondereffekt der Finanzausgleichsumlage der Stadt Leuna geprägt (Vorbericht S. 29; Vertiefung T7) und nicht mit 2026 ff. vergleichbar.
 
 | | 2026 | 2027 | 2028 | 2029 | 2030 | Beleg |
 |---|---:|---:|---:|---:|---:|---|
@@ -464,3 +464,20 @@ Die Kreisumlage ist eine allgemeine Deckungsmittel-Position; der Vergleich zeigt
 | M-REV-UMA-hilfe | Muster Planrevision (Hinweis zu Muster 3; ohne Ist 2026 nicht prüfbar) | 36332 | HH2027_T1 S. 649 | UMA Hilfen gesamt: Fallzahl Ergebnis 2025 65 → Ansatz 2026 55 → Ansatz 2027 66 (Richtungswechsel, 2026→2027 +20,0 %). |
 | M-FLACH-UMA-io | Muster wandernde Finanzplanung | 36332 | HH2027_T1 S. 649 | UMA Inobhutnahmen: Aufwand 2027–2030 unverändert 540.000 € je Jahr bei Fallzahlen 25/25/25/25 (keine Preisfortschreibung in der Finanzplanung). |
 | M-FLACH-Kita-EB | Muster wandernde Finanzplanung | 36111 | HH2027_T1 S. 628 | Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt): Aufwand 2027–2030 unverändert 2.316.000 € je Jahr bei Fallzahlen 1.350/1.350/1.400/1.400 (keine Preisfortschreibung in der Finanzplanung). |
+
+## T11 Faktencheck – Zitate der Verwaltung (wörtlich gegen den Seitentext geprüft)
+
+| ID | Beleg | Zitat | Bewertung (BERICHT.md) | geprüft |
+|---|---|---|---|---|
+| FC-01 | HH2027_T1 S. 74 | „Der Zuschuss im Budget 07 erhöht sich zum Vorjahr um 3.893,0 TEUR.“ | bestätigt | ja |
+| FC-02 | HH2027_T1 S. 79 | „Wie bereits in den letzten Jahren ist es zum jetzigen Zeitpunkt nicht möglich, für die Produkte 36321, 36331, 36341, 36342 und 36343 solide Planansätze zu bilden.“ | nicht belegt | ja |
+| FC-03 | HH2027_T1 S. 80 | „Hier tragen die stetig steigenden Kosten für Fachleistungsstunden und Tagessätze maßgeblich zur Ausgabenentwicklung bei.“ | teilweise | ja |
+| FC-04 | HH2027_T1 S. 80 | „Insbesondere im Bereich der stationären Hilfen wirken sich zudem die gestiegenen Lebenshaltungskosten aus.“ | teilweise | ja |
+| FC-05 | HH2027_T1 S. 80 | „Darüber hinaus ist wieder ein erhöhter Hilfebedarf bei den ambulanten und stationären Hilfen zur Erziehung erkennbar.“ | teilweise | ja |
+| FC-06 | HH2027_T1 S. 80 | „Bei den Eingliederungshilfen ist festzustellen, dass das Jugendamt (Fachteam Eingliederungshilfe (EGH)) zunehmend als Ausfallbürge für die Überlastungen in bestehenden Regelsystemen, insbesondere im Schulbereich, fungiert.“ | bestätigt | ja |
+| FC-07 | HH2027_T1 S. 81 | „Die Planansätze für 2027 wurden trotz sinkender Fallzahlen nicht verändert.“ | widersprüchlich | ja |
+| FC-08 | HH2027_T1 S. 81 | „Die entstehenden Kosten für die Leistungen der Jugendhilfe für die UMA (inkl. Volljähriger) und auch die Dolmetscherkosten werden vom Land erstattet.“ | bestätigt | ja |
+| FC-09 | HH2027_T1 S. 76 | „Die Planansätze für die Erstattung der Elternbeiträge mussten auch für 2027 erhöht werden.“ | bestätigt | ja |
+| FC-10 | HH2027_T1 S. 76 | „Dennoch fallen die Planansätze für das Jahr 2027 in beiden Bereichen geringer aus.“ | bestätigt | ja |
+| FC-11 | HH2027_T1 S. 75 | „Die Zahl der Leistungsberechtigten nach dem Unterhaltsvorschussgesetz (UhVorschG) ändert sich in den Jahren nur geringfügig.“ | bestätigt | ja |
+| FC-12 | HH2027_T1 S. 75 | „Für die Haushaltsplanung 2027 ist keine weitere Anpassung vorgesehen.“ | teilweise | ja |

@@ -402,8 +402,8 @@ def main():
     J2 = [j for j in JAHRE if j >= 2026]
     md += ["## T8 Größenvergleich Zuschussbedarf Jugend ↔ Kreisumlage (Rechnung, keine Zweckbindung)", "",
            "Die Kreisumlage ist eine allgemeine Deckungsmittel-Position; der Vergleich zeigt nur Größenordnungen. "
-           "Ergebnis 2025 weggelassen: 2025 Kreisumlage 177,1 Mio. EUR bei Schlüsselzuweisungen 0 EUR (S. 765) – "
-           "Vergleichbarkeit mit den Ansätzen ungeklärt (an T0 gemeldet).", "",
+           "Ergebnis 2025 weggelassen: Die Kreisumlage 2025 (177,1 Mio. EUR, S. 765) ist durch den Sondereffekt der "
+           "Finanzausgleichsumlage der Stadt Leuna geprägt (Vorbericht S. 29; Vertiefung T7) und nicht mit 2026 ff. vergleichbar.", "",
            "| | " + " | ".join(str(j) for j in J2) + " | Beleg |", "|---|" + "---:|" * len(J2) + "---|",
            "| Kreisumlage 61111.418200 TEUR | " + " | ".join(teur(KU[j][0]) for j in J2) + f" | {DOK} S. {KU[2027][1]} |",
            "| Zuschussbedarf TH 07 (Z. 25) TEUR | " + " | ".join(teur(-th[25]['w'][j]) for j in J2) + f" | {DOK} S. {th[25]['s']} |",
@@ -467,6 +467,23 @@ def main():
     for b in befunde:
         md.append(f"| {b[0]} | {b[1]} | {b[2]} | {b[3]} S. {b[4] if b[4] else '–'} | {b[5]} |")
     md.append("")
+    # ------------------------------------------------------------------ Faktencheck: Zitate wörtlich prüfen
+    norm = lambda t: re.sub(r"\s+", " ", re.sub(r"-\n", "", t)).strip()
+    fehlt = []
+    with open(HIER / "faktencheck_zitate.csv", encoding="utf-8") as f:
+        zitate = list(csv.DictReader(f))
+    for z in zitate:
+        t = con.execute("SELECT text FROM seite WHERE dokument_id=? AND seite=? AND verfahren='pdfplumber'",
+                        (z["dokument_id"], int(z["seite"]))).fetchone()
+        if not t or norm(z["zitat"]) not in norm(t[0]):
+            fehlt.append(z["id"])
+    md += ["## T11 Faktencheck – Zitate der Verwaltung (wörtlich gegen den Seitentext geprüft)", "",
+           "| ID | Beleg | Zitat | Bewertung (BERICHT.md) | geprüft |", "|---|---|---|---|---|"]
+    for z in zitate:
+        md.append(f"| {z['id']} | {z['dokument_id']} S. {z['seite']} | „{z['zitat']}“ | {z['bewertung']} | {'nein' if z['id'] in fehlt else 'ja'} |")
+    md.append("")
+    if fehlt:
+        raise SystemExit(f"Zitat nicht im Seitentext gefunden: {', '.join(fehlt)}")
     (HIER / "TABELLEN.md").write_text("\n".join(md), encoding="utf-8")
 
     # ------------------------------------------------------------------ Atlas-Paket (T2)

@@ -231,6 +231,10 @@ def parse(pdf, dok, hj=None):
                 if not anchors:
                     continue
                 t = line_text(l)
+                if not t.startswith("HH-Vermerk"):
+                    # S. 98: Überschrift „VG Kirchplan Querfurt - 13“ überlappt die HH-Vermerk-Zeile; pdfplumber mischt
+                    # die Zeichen („- 1 H3H-Vermerk: …“). Ziffern zurück an die Überschrift, Vermerktext abtrennen.
+                    t = re.sub(r"\s*H(\d*)H-Vermerk:.*$", r"\1", t)
                 a = min(anchors, key=lambda a: abs(a["top"] - top))
                 left = l[0][1] < x_first - 120 if len(l) else False
                 pid = ids(line_text(l))
@@ -311,10 +315,25 @@ def zeilentypen_anl1(zeilen):
             z["kontext"] = eltern["bezeichnung"]
 
 
+HB_ID = re.compile(r"\b\d{5}[.-]Q\d{6}[A-Z]?(?:[.-]\d{2}\.\d{4,5})?")
+
+
 def zeilentypen_anl3(zeilen):
     """Investitionsprogramm: abgeleitete Zeilen als 'Summe' (Zuschuss je Maßnahme = Ausgaben − Zuweisungen,
     Rekapitulation Hochbau/Tiefbau nach Sachkonten), VE-Hinweiszeilen als 'Nachrichtlich'."""
     a3 = [z for z in zeilen if z["anlage"] == "Anl3_Investitionen"]
+    for i, z in enumerate(a3[:-1]):
+        # Hochbau: Objektüberschrift steht im Druck über der Kennungszeile der nächsten Maßnahme (z. B. S. 107
+        # „SK "Prof. Otto Schmeil" Gröbers“ über 21621-…-01.0136); Text nach der letzten Kennung gehört zur Folgezeile
+        ms = list(HB_ID.finditer(z["bezeichnung"]))
+        rest = z["bezeichnung"][ms[-1].end():].strip() if ms else ""
+        if rest and a3[i + 1]["seite"] - z["seite"] in (0, 1) and \
+                not re.match(r"^(Zuschuss|Gesamtausgaben|Gesamteinnahmen)\b", a3[i + 1]["bezeichnung"]):
+            z["bezeichnung"] = z["bezeichnung"][:ms[-1].end()].strip()
+            if re.fullmatch(r"(Hoch|Tief)baumaßnahmen", rest):
+                a3[i + 1]["kontext"] = a3[i + 1]["kontext"] or rest  # Abschnittsüberschrift, keine Objektbezeichnung
+            else:
+                a3[i + 1]["bezeichnung"] = f"{rest} {a3[i + 1]['bezeichnung']}".strip()
     for i, z in enumerate(a3):
         b = z["bezeichnung"]
         m = re.match(r"^Zuschuss (?!\w+ gesamt)(?!Hochbau$)(.+)$", b)

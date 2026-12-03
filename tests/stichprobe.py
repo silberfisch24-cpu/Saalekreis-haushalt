@@ -75,9 +75,9 @@ def main(n=60, seed=20261209):
     dateien = dict(con.execute("SELECT dokument_id, datei FROM dokument"))
     schichten = {
         "Sachkonto (Teilergebnis-/Teilfinanzplan)": """SELECT w.wert_id, w.dokument_id, w.seite, w.sachkonto, w.zeile_nr, w.position, w.jahr, w.art, w.betrag_eur, w.plan
-              FROM wert w WHERE w.ebene='konto' AND w.planstand='Beschlussvorlage' AND w.anlage_zeile_id IS NULL""",
+              FROM wert w WHERE w.ebene='konto' AND w.planstand='Vorlage' AND w.anlage_zeile_id IS NULL""",
         "Produkt-/Budget-/Gesamtzeile": """SELECT w.wert_id, w.dokument_id, w.seite, NULL, w.zeile_nr, w.position, w.jahr, w.art, w.betrag_eur, w.plan
-              FROM wert w WHERE w.ebene IN ('produkt','budget','gesamt') AND w.plan IN ('Ergebnisplan','Finanzplan') AND w.planstand='Beschlussvorlage'""",
+              FROM wert w WHERE w.ebene IN ('produkt','budget','gesamt') AND w.plan IN ('Ergebnisplan','Finanzplan') AND w.planstand='Vorlage'""",
         "Verpflichtungsermächtigung": """SELECT w.wert_id, w.dokument_id, w.seite, w.sachkonto, w.zeile_nr, w.position, w.jahr, w.art, w.betrag_eur, w.plan
               FROM wert w WHERE w.plan='VE'""",
         "Anlagen zum Vorbericht / Übersichten": """SELECT w.wert_id, w.dokument_id, w.seite, a.sachkonto, NULL, a.bezeichnung, w.jahr, w.art, w.betrag_eur, a.anlage

@@ -1,6 +1,6 @@
 # V2 – Bundes-Sondervermögen Infrastruktur im Haushalt 2027
 
-> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 3b12841cb4be…). HH 2027, Planstand **Vorlage**. Kein Abgleich mit Vorjahresplänen (E-007); das Vergleichsmodell liegt bereit (`out/vorjahresvergleich_modell.csv`).
+> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 607176e1417b…). HH 2027, Planstand **Vorlage**. Kein Abgleich mit Vorjahresplänen (E-007); das Vergleichsmodell liegt bereit (`out/vorjahresvergleich_modell.csv`).
 >
 > **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[These]** = These von Christian (Bewertung, keine Feststellung) · **[KI]** = Einschätzung der KI.
 

@@ -3,16 +3,43 @@
 Schreibt zwei JSON-Dateien in <outdir>:
   daten.json   Struktur und Zahlen: Teilhaushalte, Ämter, Produkte (inkl. Produktinfos), Planzeilen mit
                Zeitreihe 2025–2030 und VE, Anlagenzeilen, Stellen, Kennzahlen, Änderungen zum Entwurf, Prüfungen
+               sowie (nur lesend aus analysen/) Personal je Amt/Produkt (Auswertung T4) und Schwerpunkt Jugendhilfe (Auswertung T3)
   seiten.json  Seitentexte (Textebene der PDFs, ohne OCR-Hilfsfassung) für die Volltextsuche
 
 Jede Zahl behält ihren Beleg (dokument_id, seite).
 Aufruf (Repo-Root, nach build_db.py): python3 -I scripts/export_suche.py <outdir>
 """
-import json, pathlib, sqlite3, sys
+import csv, json, pathlib, sqlite3, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DB = ROOT / "db" / "haushalt.sqlite"
 JAHRE = [2025, 2026, 2027, 2028, 2029, 2030]
+
+
+def _zahl(v):
+    try:
+        return float(v) if v not in ("", None) else None
+    except ValueError:
+        return v
+
+
+def personal():
+    """Auswertung T4 (analysen/personal/ergebnis_2027): Fakten mit Beleg, Spalten einst_* sind Einstufung T4."""
+    d = ROOT / "analysen" / "personal" / "ergebnis_2027"
+    text = {"amt_kz", "amt", "produkte", "produkt_nr", "produkt", "dokument_id", "belege", "stellenart", "laufbahngruppe",
+            "funktion", "besoldung_eg", "erlaeuterung_sp6", "kategorie", "entgelt", "befristet_bis", "erlaeuterung"}
+    lies = lambda f: [{k: (v if k in text or k.startswith("einst_") and not k.startswith("einst_p") else _zahl(v))
+                       for k, v in r.items()} for r in csv.DictReader(open(d / f, encoding="utf-8"), delimiter=";")]
+    if not (d / "amt_2027.csv").exists():
+        return None
+    return dict(amt=lies("amt_2027.csv"), produkt=lies("produkt_2027.csv"), aend=lies("stellen_aenderungen_2027.csv"),
+                befristet=lies("befristet_projekt_2027.csv"))
+
+
+def jugendhilfe():
+    """Auswertung T3 (analysen/jugendhilfe/out/jugendhilfe_atlas.json), unverändert übernommen."""
+    f = ROOT / "analysen" / "jugendhilfe" / "out" / "jugendhilfe_atlas.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
 
 
 def main(outdir):
@@ -111,7 +138,7 @@ def main(outdir):
     daten = dict(stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
-                 aufgaben=aufgaben)
+                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe())
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     seiten = q("""SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND length(trim(text)) > 0
                   ORDER BY dokument_id, seite""")

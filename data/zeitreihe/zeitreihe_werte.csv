@@ -25781,6 +25781,1668 @@ quelle_planjahr;quelle_planstand;plan;ebene;schluessel;bereich;zeile_nr;position
 2027;Vorlage;Ergebnisplan;produkt;61211;;23;Erträge aus internen Leistungsbeziehungen;2030;Finanzplanung;0.0;HH2027_T1;767
 2027;Vorlage;Ergebnisplan;produkt;61211;;24;Aufwendungen aus internen Leistungsbeziehungen;2030;Finanzplanung;0.0;HH2027_T1;767
 2027;Vorlage;Ergebnisplan;produkt;61211;;25;Ergebnis;2030;Finanzplanung;-2288100.0;HH2027_T1;767
+2024;Beschluss;Ergebnisplan;budget;01;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;43256.8;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;3;sonstige Transfererträge;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;197108.2;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;6;sonstige ordentliche Erträge;2022;Ergebnis;4978.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;7;Finanzerträge;2022;Ergebnis;126262.5;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;9;Ordentliche Erträge;2022;Ergebnis;371605.5;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;10;Personalaufwendungen;2022;Ergebnis;2890521.37;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;172686.33;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;13;Transferaufwendungen;2022;Ergebnis;1000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;479720.97;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;16;bilanzielle Abschreibungen;2022;Ergebnis;21444.48;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;17;Ordentliche Aufwendungen;2022;Ergebnis;3565373.15;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;18;Ordentliches Ergebnis;2022;Ergebnis;-3193767.65;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;19;Außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;20;Außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2022;Ergebnis;-3193767.65;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;23;Erträge aus internen Leistungsbeziehungen;2022;Ergebnis;133628.55;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;24;Aufwendungen aus internen Leistungsbeziehungen;2022;Ergebnis;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;25;Ergebnis;2022;Ergebnis;-3060139.1;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;1;Steuern und ähnliche Abgaben;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;80000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;3;sonstige Transfererträge;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;210000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;6;sonstige ordentliche Erträge;2023;Ansatz;1200.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;7;Finanzerträge;2023;Ansatz;126000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;9;Ordentliche Erträge;2023;Ansatz;417200.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;10;Personalaufwendungen;2023;Ansatz;2930900.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;225700.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;13;Transferaufwendungen;2023;Ansatz;3000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;560400.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;16;bilanzielle Abschreibungen;2023;Ansatz;16500.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;17;Ordentliche Aufwendungen;2023;Ansatz;3736500.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;18;Ordentliches Ergebnis;2023;Ansatz;-3319300.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;19;Außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;20;Außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;Ansatz;-3319300.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;23;Erträge aus internen Leistungsbeziehungen;2023;Ansatz;134500.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;24;Aufwendungen aus internen Leistungsbeziehungen;2023;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;25;Ergebnis;2023;Ansatz;-3184800.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;1;Steuern und ähnliche Abgaben;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;80000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;3;sonstige Transfererträge;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;222000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;6;sonstige ordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;7;Finanzerträge;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;9;Ordentliche Erträge;2024;Ansatz;302000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;10;Personalaufwendungen;2024;Ansatz;3183400.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;290700.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;13;Transferaufwendungen;2024;Ansatz;3000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;670700.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;16;bilanzielle Abschreibungen;2024;Ansatz;11000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;17;Ordentliche Aufwendungen;2024;Ansatz;4158800.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;18;Ordentliches Ergebnis;2024;Ansatz;-3856800.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;19;Außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;20;Außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;Ansatz;-3856800.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;23;Erträge aus internen Leistungsbeziehungen;2024;Ansatz;152000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;24;Aufwendungen aus internen Leistungsbeziehungen;2024;Ansatz;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;25;Ergebnis;2024;Ansatz;-3704800.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;80000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;3;sonstige Transfererträge;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;222000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;6;sonstige ordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;7;Finanzerträge;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;9;Ordentliche Erträge;2025;Finanzplanung;302000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;10;Personalaufwendungen;2025;Finanzplanung;3246900.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;275100.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;13;Transferaufwendungen;2025;Finanzplanung;3000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;674800.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;16;bilanzielle Abschreibungen;2025;Finanzplanung;15500.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;17;Ordentliche Aufwendungen;2025;Finanzplanung;4215300.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;18;Ordentliches Ergebnis;2025;Finanzplanung;-3913300.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;19;Außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;20;Außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;Finanzplanung;-3913300.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;23;Erträge aus internen Leistungsbeziehungen;2025;Finanzplanung;152000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;24;Aufwendungen aus internen Leistungsbeziehungen;2025;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;25;Ergebnis;2025;Finanzplanung;-3761300.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;80000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;3;sonstige Transfererträge;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;222000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;6;sonstige ordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;7;Finanzerträge;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;9;Ordentliche Erträge;2026;Finanzplanung;302000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;10;Personalaufwendungen;2026;Finanzplanung;3310600.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;254600.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;13;Transferaufwendungen;2026;Finanzplanung;3000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;671400.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;16;bilanzielle Abschreibungen;2026;Finanzplanung;12400.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;17;Ordentliche Aufwendungen;2026;Finanzplanung;4252000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;18;Ordentliches Ergebnis;2026;Finanzplanung;-3950000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;19;Außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;20;Außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2026;Finanzplanung;-3950000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;23;Erträge aus internen Leistungsbeziehungen;2026;Finanzplanung;152000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;24;Aufwendungen aus internen Leistungsbeziehungen;2026;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;25;Ergebnis;2026;Finanzplanung;-3798000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;80000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;3;sonstige Transfererträge;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;222000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;6;sonstige ordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;7;Finanzerträge;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;9;Ordentliche Erträge;2027;Finanzplanung;302000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;10;Personalaufwendungen;2027;Finanzplanung;3374100.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;253600.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;13;Transferaufwendungen;2027;Finanzplanung;3000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;671700.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;16;bilanzielle Abschreibungen;2027;Finanzplanung;10100.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;17;Ordentliche Aufwendungen;2027;Finanzplanung;4312500.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;18;Ordentliches Ergebnis;2027;Finanzplanung;-4010500.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;19;Außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;20;Außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2027;Finanzplanung;-4010500.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;23;Erträge aus internen Leistungsbeziehungen;2027;Finanzplanung;152000.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;24;Aufwendungen aus internen Leistungsbeziehungen;2027;Finanzplanung;0.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;01;;25;Ergebnis;2027;Finanzplanung;-3858500.0;HH2024_KF;274
+2024;Beschluss;Ergebnisplan;budget;02;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;24192.84;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;3;sonstige Transfererträge;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;809.15;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;380694.18;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;6;sonstige ordentliche Erträge;2022;Ergebnis;257956.59;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;7;Finanzerträge;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;9;Ordentliche Erträge;2022;Ergebnis;663652.76;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;10;Personalaufwendungen;2022;Ergebnis;8035962.29;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;1889309.87;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;13;Transferaufwendungen;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;1443577.4;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;16;bilanzielle Abschreibungen;2022;Ergebnis;976993.68;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;17;Ordentliche Aufwendungen;2022;Ergebnis;12345843.24;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;18;Ordentliches Ergebnis;2022;Ergebnis;-11682190.48;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;19;Außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;20;Außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2022;Ergebnis;-11682190.48;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;23;Erträge aus internen Leistungsbeziehungen;2022;Ergebnis;730616.75;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;24;Aufwendungen aus internen Leistungsbeziehungen;2022;Ergebnis;1202.9;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;25;Ergebnis;2022;Ergebnis;-10952776.63;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;1;Steuern und ähnliche Abgaben;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;6400.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;3;sonstige Transfererträge;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;1000.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;294600.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;6;sonstige ordentliche Erträge;2023;Ansatz;179200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;7;Finanzerträge;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;9;Ordentliche Erträge;2023;Ansatz;481200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;10;Personalaufwendungen;2023;Ansatz;8907500.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;3347900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;13;Transferaufwendungen;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;1637900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;16;bilanzielle Abschreibungen;2023;Ansatz;964800.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;17;Ordentliche Aufwendungen;2023;Ansatz;14858100.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;18;Ordentliches Ergebnis;2023;Ansatz;-14376900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;19;Außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;20;Außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;Ansatz;-14376900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;23;Erträge aus internen Leistungsbeziehungen;2023;Ansatz;624000.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;24;Aufwendungen aus internen Leistungsbeziehungen;2023;Ansatz;1800.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;25;Ergebnis;2023;Ansatz;-13754700.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;1;Steuern und ähnliche Abgaben;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;3;sonstige Transfererträge;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;288200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;6;sonstige ordentliche Erträge;2024;Ansatz;143200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;7;Finanzerträge;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;9;Ordentliche Erträge;2024;Ansatz;432300.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;10;Personalaufwendungen;2024;Ansatz;9562900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;4253700.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;13;Transferaufwendungen;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;1809900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;16;bilanzielle Abschreibungen;2024;Ansatz;887100.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;17;Ordentliche Aufwendungen;2024;Ansatz;16513600.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;18;Ordentliches Ergebnis;2024;Ansatz;-16081300.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;19;Außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;20;Außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;Ansatz;-16081300.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;23;Erträge aus internen Leistungsbeziehungen;2024;Ansatz;721400.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;24;Aufwendungen aus internen Leistungsbeziehungen;2024;Ansatz;2200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;25;Ergebnis;2024;Ansatz;-15362100.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;3;sonstige Transfererträge;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;288200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;6;sonstige ordentliche Erträge;2025;Finanzplanung;135800.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;7;Finanzerträge;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;9;Ordentliche Erträge;2025;Finanzplanung;424900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;10;Personalaufwendungen;2025;Finanzplanung;9754400.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;4721200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;13;Transferaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;1686500.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;16;bilanzielle Abschreibungen;2025;Finanzplanung;1050100.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;17;Ordentliche Aufwendungen;2025;Finanzplanung;17212200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;18;Ordentliches Ergebnis;2025;Finanzplanung;-16787300.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;19;Außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;20;Außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;Finanzplanung;-16787300.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;23;Erträge aus internen Leistungsbeziehungen;2025;Finanzplanung;721400.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;24;Aufwendungen aus internen Leistungsbeziehungen;2025;Finanzplanung;2200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;25;Ergebnis;2025;Finanzplanung;-16068100.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;3;sonstige Transfererträge;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;293200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;6;sonstige ordentliche Erträge;2026;Finanzplanung;131800.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;7;Finanzerträge;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;9;Ordentliche Erträge;2026;Finanzplanung;425900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;10;Personalaufwendungen;2026;Finanzplanung;9945500.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;4628500.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;13;Transferaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;1863800.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;16;bilanzielle Abschreibungen;2026;Finanzplanung;854100.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;17;Ordentliche Aufwendungen;2026;Finanzplanung;17291900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;18;Ordentliches Ergebnis;2026;Finanzplanung;-16866000.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;19;Außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;20;Außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2026;Finanzplanung;-16866000.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;23;Erträge aus internen Leistungsbeziehungen;2026;Finanzplanung;721400.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;24;Aufwendungen aus internen Leistungsbeziehungen;2026;Finanzplanung;2200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;25;Ergebnis;2026;Finanzplanung;-16146800.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;3;sonstige Transfererträge;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;288200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;6;sonstige ordentliche Erträge;2027;Finanzplanung;128800.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;7;Finanzerträge;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;9;Ordentliche Erträge;2027;Finanzplanung;417900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;10;Personalaufwendungen;2027;Finanzplanung;10136800.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;4530500.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;13;Transferaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;1687500.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;16;bilanzielle Abschreibungen;2027;Finanzplanung;807200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;17;Ordentliche Aufwendungen;2027;Finanzplanung;17162000.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;18;Ordentliches Ergebnis;2027;Finanzplanung;-16744100.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;19;Außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;20;Außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2027;Finanzplanung;-16744100.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;23;Erträge aus internen Leistungsbeziehungen;2027;Finanzplanung;721400.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;24;Aufwendungen aus internen Leistungsbeziehungen;2027;Finanzplanung;2200.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;02;;25;Ergebnis;2027;Finanzplanung;-16024900.0;HH2024_KF;278
+2024;Beschluss;Ergebnisplan;budget;03;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;128315.89;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;3;sonstige Transfererträge;2022;Ergebnis;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;2450232.42;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;1776815.77;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;6;sonstige ordentliche Erträge;2022;Ergebnis;312364.01;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;7;Finanzerträge;2022;Ergebnis;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;9;Ordentliche Erträge;2022;Ergebnis;4667728.09;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;10;Personalaufwendungen;2022;Ergebnis;7057899.54;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;1143624.65;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;13;Transferaufwendungen;2022;Ergebnis;70644.6;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;1117589.26;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;168439.87;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;16;bilanzielle Abschreibungen;2022;Ergebnis;389940.23;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;17;Ordentliche Aufwendungen;2022;Ergebnis;9948138.15;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;18;Ordentliches Ergebnis;2022;Ergebnis;-5280410.06;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;19;Außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;20;Außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2022;Ergebnis;-5280410.06;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;23;Erträge aus internen Leistungsbeziehungen;2022;Ergebnis;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;24;Aufwendungen aus internen Leistungsbeziehungen;2022;Ergebnis;91336.95;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;25;Ergebnis;2022;Ergebnis;-5371747.01;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;1;Steuern und ähnliche Abgaben;2023;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;121600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;3;sonstige Transfererträge;2023;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;2475900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;1597700.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;6;sonstige ordentliche Erträge;2023;Ansatz;521800.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;7;Finanzerträge;2023;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;9;Ordentliche Erträge;2023;Ansatz;4717000.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;10;Personalaufwendungen;2023;Ansatz;7518300.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;996900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;13;Transferaufwendungen;2023;Ansatz;65300.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;1245100.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;1000.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;16;bilanzielle Abschreibungen;2023;Ansatz;416000.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;17;Ordentliche Aufwendungen;2023;Ansatz;10242600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;18;Ordentliches Ergebnis;2023;Ansatz;-5525600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;19;Außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;20;Außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;Ansatz;-5525600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;23;Erträge aus internen Leistungsbeziehungen;2023;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;24;Aufwendungen aus internen Leistungsbeziehungen;2023;Ansatz;99500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;25;Ergebnis;2023;Ansatz;-5625100.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;1;Steuern und ähnliche Abgaben;2024;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;127100.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;3;sonstige Transfererträge;2024;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;2621500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;1810600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;6;sonstige ordentliche Erträge;2024;Ansatz;419300.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;7;Finanzerträge;2024;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;9;Ordentliche Erträge;2024;Ansatz;4978500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;10;Personalaufwendungen;2024;Ansatz;7421500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;1176400.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;13;Transferaufwendungen;2024;Ansatz;71400.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;1258000.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;1600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;16;bilanzielle Abschreibungen;2024;Ansatz;556000.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;17;Ordentliche Aufwendungen;2024;Ansatz;10484900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;18;Ordentliches Ergebnis;2024;Ansatz;-5506400.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;19;Außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;20;Außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;Ansatz;-5506400.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;23;Erträge aus internen Leistungsbeziehungen;2024;Ansatz;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;24;Aufwendungen aus internen Leistungsbeziehungen;2024;Ansatz;108200.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;25;Ergebnis;2024;Ansatz;-5614600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;127100.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;3;sonstige Transfererträge;2025;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;2491500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;2037900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;6;sonstige ordentliche Erträge;2025;Finanzplanung;369800.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;7;Finanzerträge;2025;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;9;Ordentliche Erträge;2025;Finanzplanung;5026300.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;10;Personalaufwendungen;2025;Finanzplanung;7569500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;1016500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;13;Transferaufwendungen;2025;Finanzplanung;71400.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;1273500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;1600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;16;bilanzielle Abschreibungen;2025;Finanzplanung;820900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;17;Ordentliche Aufwendungen;2025;Finanzplanung;10753400.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;18;Ordentliches Ergebnis;2025;Finanzplanung;-5727100.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;19;Außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;20;Außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;Finanzplanung;-5727100.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;23;Erträge aus internen Leistungsbeziehungen;2025;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;24;Aufwendungen aus internen Leistungsbeziehungen;2025;Finanzplanung;108200.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;25;Ergebnis;2025;Finanzplanung;-5835300.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;127100.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;3;sonstige Transfererträge;2026;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;2491500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;2053800.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;6;sonstige ordentliche Erträge;2026;Finanzplanung;196500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;7;Finanzerträge;2026;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;9;Ordentliche Erträge;2026;Finanzplanung;4868900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;10;Personalaufwendungen;2026;Finanzplanung;7717200.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;1017800.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;13;Transferaufwendungen;2026;Finanzplanung;71400.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;1298700.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;1600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;16;bilanzielle Abschreibungen;2026;Finanzplanung;675500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;17;Ordentliche Aufwendungen;2026;Finanzplanung;10782200.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;18;Ordentliches Ergebnis;2026;Finanzplanung;-5913300.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;19;Außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;20;Außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2026;Finanzplanung;-5913300.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;23;Erträge aus internen Leistungsbeziehungen;2026;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;24;Aufwendungen aus internen Leistungsbeziehungen;2026;Finanzplanung;108200.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;25;Ergebnis;2026;Finanzplanung;-6021500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;127100.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;3;sonstige Transfererträge;2027;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;2491500.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;2071400.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;6;sonstige ordentliche Erträge;2027;Finanzplanung;190900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;7;Finanzerträge;2027;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;9;Ordentliche Erträge;2027;Finanzplanung;4880900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;10;Personalaufwendungen;2027;Finanzplanung;7865200.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;1020000.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;13;Transferaufwendungen;2027;Finanzplanung;71400.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;1324000.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;1600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;16;bilanzielle Abschreibungen;2027;Finanzplanung;655600.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;17;Ordentliche Aufwendungen;2027;Finanzplanung;10937800.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;18;Ordentliches Ergebnis;2027;Finanzplanung;-6056900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;19;Außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;20;Außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2027;Finanzplanung;-6056900.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;23;Erträge aus internen Leistungsbeziehungen;2027;Finanzplanung;0.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;24;Aufwendungen aus internen Leistungsbeziehungen;2027;Finanzplanung;108200.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;03;;25;Ergebnis;2027;Finanzplanung;-6165100.0;HH2024_KF;282
+2024;Beschluss;Ergebnisplan;budget;04;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;747810.55;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;3;sonstige Transfererträge;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;2379124.75;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;6;sonstige ordentliche Erträge;2022;Ergebnis;1576874.61;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;7;Finanzerträge;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;9;Ordentliche Erträge;2022;Ergebnis;4703809.91;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;10;Personalaufwendungen;2022;Ergebnis;9177093.05;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;8937934.05;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;13;Transferaufwendungen;2022;Ergebnis;2000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;11171228.53;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;16;bilanzielle Abschreibungen;2022;Ergebnis;4794246.6;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;17;Ordentliche Aufwendungen;2022;Ergebnis;34082502.23;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;18;Ordentliches Ergebnis;2022;Ergebnis;-29378692.32;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;19;Außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;20;Außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2022;Ergebnis;-29378692.32;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;23;Erträge aus internen Leistungsbeziehungen;2022;Ergebnis;31283.75;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;24;Aufwendungen aus internen Leistungsbeziehungen;2022;Ergebnis;300984.65;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;25;Ergebnis;2022;Ergebnis;-29648393.22;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;1;Steuern und ähnliche Abgaben;2023;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;766300.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;3;sonstige Transfererträge;2023;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;100.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;1998000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;6;sonstige ordentliche Erträge;2023;Ansatz;1381800.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;7;Finanzerträge;2023;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;9;Ordentliche Erträge;2023;Ansatz;4146200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;10;Personalaufwendungen;2023;Ansatz;10026800.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;10774900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;13;Transferaufwendungen;2023;Ansatz;13900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;12048200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;16;bilanzielle Abschreibungen;2023;Ansatz;5191800.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;17;Ordentliche Aufwendungen;2023;Ansatz;38055600.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;18;Ordentliches Ergebnis;2023;Ansatz;-33909400.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;19;Außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;20;Außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;Ansatz;-33909400.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;23;Erträge aus internen Leistungsbeziehungen;2023;Ansatz;46900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;24;Aufwendungen aus internen Leistungsbeziehungen;2023;Ansatz;334400.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;25;Ergebnis;2023;Ansatz;-34196900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;1;Steuern und ähnliche Abgaben;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;749700.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;3;sonstige Transfererträge;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;2191300.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;6;sonstige ordentliche Erträge;2024;Ansatz;1485700.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;7;Finanzerträge;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;9;Ordentliche Erträge;2024;Ansatz;4426700.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;10;Personalaufwendungen;2024;Ansatz;10854100.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;12848100.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;13;Transferaufwendungen;2024;Ansatz;22300.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;13772800.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;16;bilanzielle Abschreibungen;2024;Ansatz;5632400.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;17;Ordentliche Aufwendungen;2024;Ansatz;43129700.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;18;Ordentliches Ergebnis;2024;Ansatz;-38703000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;19;Außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;20;Außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;Ansatz;-38703000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;23;Erträge aus internen Leistungsbeziehungen;2024;Ansatz;50900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;24;Aufwendungen aus internen Leistungsbeziehungen;2024;Ansatz;352100.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;25;Ergebnis;2024;Ansatz;-39004200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;502400.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;3;sonstige Transfererträge;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;2205200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;6;sonstige ordentliche Erträge;2025;Finanzplanung;2339000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;7;Finanzerträge;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;9;Ordentliche Erträge;2025;Finanzplanung;5046600.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;10;Personalaufwendungen;2025;Finanzplanung;11035200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;13715500.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;13;Transferaufwendungen;2025;Finanzplanung;22600.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;13774900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;16;bilanzielle Abschreibungen;2025;Finanzplanung;7103600.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;17;Ordentliche Aufwendungen;2025;Finanzplanung;45651800.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;18;Ordentliches Ergebnis;2025;Finanzplanung;-40605200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;19;Außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;20;Außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;Finanzplanung;-40605200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;23;Erträge aus internen Leistungsbeziehungen;2025;Finanzplanung;50900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;24;Aufwendungen aus internen Leistungsbeziehungen;2025;Finanzplanung;352100.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;25;Ergebnis;2025;Finanzplanung;-40906400.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;502400.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;3;sonstige Transfererträge;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;2207000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;6;sonstige ordentliche Erträge;2026;Finanzplanung;2084900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;7;Finanzerträge;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;9;Ordentliche Erträge;2026;Finanzplanung;4794300.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;10;Personalaufwendungen;2026;Finanzplanung;11230800.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;11904100.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;13;Transferaufwendungen;2026;Finanzplanung;23000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;13777300.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;16;bilanzielle Abschreibungen;2026;Finanzplanung;6789100.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;17;Ordentliche Aufwendungen;2026;Finanzplanung;43724300.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;18;Ordentliches Ergebnis;2026;Finanzplanung;-38930000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;19;Außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;20;Außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2026;Finanzplanung;-38930000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;23;Erträge aus internen Leistungsbeziehungen;2026;Finanzplanung;50900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;24;Aufwendungen aus internen Leistungsbeziehungen;2026;Finanzplanung;352100.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;25;Ergebnis;2026;Finanzplanung;-39231200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;493900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;3;sonstige Transfererträge;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;2208800.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;6;sonstige ordentliche Erträge;2027;Finanzplanung;2069000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;7;Finanzerträge;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;9;Ordentliche Erträge;2027;Finanzplanung;4771700.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;10;Personalaufwendungen;2027;Finanzplanung;11420300.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;11302200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;13;Transferaufwendungen;2027;Finanzplanung;13400.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;13777200.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;16;bilanzielle Abschreibungen;2027;Finanzplanung;7087400.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;17;Ordentliche Aufwendungen;2027;Finanzplanung;43600500.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;18;Ordentliches Ergebnis;2027;Finanzplanung;-38828800.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;19;Außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;20;Außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2027;Finanzplanung;-38828800.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;23;Erträge aus internen Leistungsbeziehungen;2027;Finanzplanung;50900.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;24;Aufwendungen aus internen Leistungsbeziehungen;2027;Finanzplanung;352100.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;04;;25;Ergebnis;2027;Finanzplanung;-39130000.0;HH2024_KF;288
+2024;Beschluss;Ergebnisplan;budget;05;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;189370.95;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;3;sonstige Transfererträge;2022;Ergebnis;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;1600.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;155044.88;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;6;sonstige ordentliche Erträge;2022;Ergebnis;178953.06;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;7;Finanzerträge;2022;Ergebnis;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;9;Ordentliche Erträge;2022;Ergebnis;524968.89;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;10;Personalaufwendungen;2022;Ergebnis;1867708.36;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;1486405.15;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;13;Transferaufwendungen;2022;Ergebnis;723111.74;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;356982.96;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;16;bilanzielle Abschreibungen;2022;Ergebnis;213429.61;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;17;Ordentliche Aufwendungen;2022;Ergebnis;4647637.82;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;18;Ordentliches Ergebnis;2022;Ergebnis;-4122668.93;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;19;Außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;20;Außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2022;Ergebnis;-4122668.93;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;23;Erträge aus internen Leistungsbeziehungen;2022;Ergebnis;4865.94;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;24;Aufwendungen aus internen Leistungsbeziehungen;2022;Ergebnis;192342.04;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;25;Ergebnis;2022;Ergebnis;-4310145.03;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;1;Steuern und ähnliche Abgaben;2023;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;145300.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;3;sonstige Transfererträge;2023;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;1100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;210100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;6;sonstige ordentliche Erträge;2023;Ansatz;2865000.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;7;Finanzerträge;2023;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;9;Ordentliche Erträge;2023;Ansatz;3221500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;10;Personalaufwendungen;2023;Ansatz;2149100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;1897900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;13;Transferaufwendungen;2023;Ansatz;798400.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;293700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;16;bilanzielle Abschreibungen;2023;Ansatz;3313300.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;17;Ordentliche Aufwendungen;2023;Ansatz;8452400.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;18;Ordentliches Ergebnis;2023;Ansatz;-5230900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;19;Außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;20;Außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;Ansatz;-5230900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;23;Erträge aus internen Leistungsbeziehungen;2023;Ansatz;7600.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;24;Aufwendungen aus internen Leistungsbeziehungen;2023;Ansatz;207600.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;25;Ergebnis;2023;Ansatz;-5430900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;1;Steuern und ähnliche Abgaben;2024;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;213100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;3;sonstige Transfererträge;2024;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;1500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;393600.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;6;sonstige ordentliche Erträge;2024;Ansatz;1695700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;7;Finanzerträge;2024;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;9;Ordentliche Erträge;2024;Ansatz;2303900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;10;Personalaufwendungen;2024;Ansatz;2301200.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;1915500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;13;Transferaufwendungen;2024;Ansatz;732900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;214400.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;16;bilanzielle Abschreibungen;2024;Ansatz;2017800.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;17;Ordentliche Aufwendungen;2024;Ansatz;7181800.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;18;Ordentliches Ergebnis;2024;Ansatz;-4877900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;19;Außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;20;Außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;Ansatz;-4877900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;23;Erträge aus internen Leistungsbeziehungen;2024;Ansatz;6900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;24;Aufwendungen aus internen Leistungsbeziehungen;2024;Ansatz;231700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;25;Ergebnis;2024;Ansatz;-5102700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;204400.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;3;sonstige Transfererträge;2025;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;1500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;399100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;6;sonstige ordentliche Erträge;2025;Finanzplanung;2971700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;7;Finanzerträge;2025;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;9;Ordentliche Erträge;2025;Finanzplanung;3576700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;10;Personalaufwendungen;2025;Finanzplanung;2346000.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;1784400.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;13;Transferaufwendungen;2025;Finanzplanung;728500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;214000.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;16;bilanzielle Abschreibungen;2025;Finanzplanung;3457800.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;17;Ordentliche Aufwendungen;2025;Finanzplanung;8530700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;18;Ordentliches Ergebnis;2025;Finanzplanung;-4954000.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;19;Außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;20;Außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;Finanzplanung;-4954000.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;23;Erträge aus internen Leistungsbeziehungen;2025;Finanzplanung;6900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;24;Aufwendungen aus internen Leistungsbeziehungen;2025;Finanzplanung;231700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;25;Ergebnis;2025;Finanzplanung;-5178800.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;213100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;3;sonstige Transfererträge;2026;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;1500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;396100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;6;sonstige ordentliche Erträge;2026;Finanzplanung;3005400.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;7;Finanzerträge;2026;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;9;Ordentliche Erträge;2026;Finanzplanung;3616100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;10;Personalaufwendungen;2026;Finanzplanung;2391200.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;1904100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;13;Transferaufwendungen;2026;Finanzplanung;728500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;214000.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;16;bilanzielle Abschreibungen;2026;Finanzplanung;3498500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;17;Ordentliche Aufwendungen;2026;Finanzplanung;8736300.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;18;Ordentliches Ergebnis;2026;Finanzplanung;-5120200.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;19;Außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;20;Außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2026;Finanzplanung;-5120200.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;23;Erträge aus internen Leistungsbeziehungen;2026;Finanzplanung;6900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;24;Aufwendungen aus internen Leistungsbeziehungen;2026;Finanzplanung;231700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;25;Ergebnis;2026;Finanzplanung;-5345000.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;204400.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;3;sonstige Transfererträge;2027;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;1500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;399100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;6;sonstige ordentliche Erträge;2027;Finanzplanung;3016800.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;7;Finanzerträge;2027;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;9;Ordentliche Erträge;2027;Finanzplanung;3621800.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;10;Personalaufwendungen;2027;Finanzplanung;2436100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;1502700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;13;Transferaufwendungen;2027;Finanzplanung;728500.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;214000.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;16;bilanzielle Abschreibungen;2027;Finanzplanung;3512800.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;17;Ordentliche Aufwendungen;2027;Finanzplanung;8394100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;18;Ordentliches Ergebnis;2027;Finanzplanung;-4772300.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;19;Außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;20;Außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2027;Finanzplanung;-4772300.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;23;Erträge aus internen Leistungsbeziehungen;2027;Finanzplanung;6900.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;24;Aufwendungen aus internen Leistungsbeziehungen;2027;Finanzplanung;231700.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;05;;25;Ergebnis;2027;Finanzplanung;-4997100.0;HH2024_KF;292
+2024;Beschluss;Ergebnisplan;budget;06;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;89056592.09;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;3;sonstige Transfererträge;2022;Ergebnis;716101.82;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;139671.7;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;36574123.75;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;6;sonstige ordentliche Erträge;2022;Ergebnis;509389.69;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;7;Finanzerträge;2022;Ergebnis;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;9;Ordentliche Erträge;2022;Ergebnis;126995879.05;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;10;Personalaufwendungen;2022;Ergebnis;8623736.99;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;1203321.72;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;13;Transferaufwendungen;2022;Ergebnis;56478719.21;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;90099190.78;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;2717.26;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;16;bilanzielle Abschreibungen;2022;Ergebnis;395348.64;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;17;Ordentliche Aufwendungen;2022;Ergebnis;156803034.6;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;18;Ordentliches Ergebnis;2022;Ergebnis;-29807155.55;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;19;Außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;20;Außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2022;Ergebnis;-29807155.55;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;23;Erträge aus internen Leistungsbeziehungen;2022;Ergebnis;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;24;Aufwendungen aus internen Leistungsbeziehungen;2022;Ergebnis;358.5;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;25;Ergebnis;2022;Ergebnis;-29807514.05;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;1;Steuern und ähnliche Abgaben;2023;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;98543100.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;3;sonstige Transfererträge;2023;Ansatz;805900.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;115200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;40464500.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;6;sonstige ordentliche Erträge;2023;Ansatz;394900.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;7;Finanzerträge;2023;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;9;Ordentliche Erträge;2023;Ansatz;140323600.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;10;Personalaufwendungen;2023;Ansatz;9547900.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;310300.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;13;Transferaufwendungen;2023;Ansatz;61233200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;105197500.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;5000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;16;bilanzielle Abschreibungen;2023;Ansatz;423300.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;17;Ordentliche Aufwendungen;2023;Ansatz;176717200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;18;Ordentliches Ergebnis;2023;Ansatz;-36393600.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;19;Außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;20;Außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;Ansatz;-36393600.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;23;Erträge aus internen Leistungsbeziehungen;2023;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;24;Aufwendungen aus internen Leistungsbeziehungen;2023;Ansatz;13100.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;25;Ergebnis;2023;Ansatz;-36406700.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;1;Steuern und ähnliche Abgaben;2024;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;101781200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;3;sonstige Transfererträge;2024;Ansatz;667700.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;145000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;39839400.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;6;sonstige ordentliche Erträge;2024;Ansatz;400600.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;7;Finanzerträge;2024;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;9;Ordentliche Erträge;2024;Ansatz;142833900.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;10;Personalaufwendungen;2024;Ansatz;11304200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;345000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;13;Transferaufwendungen;2024;Ansatz;60447200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;108698200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;5000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;16;bilanzielle Abschreibungen;2024;Ansatz;419000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;17;Ordentliche Aufwendungen;2024;Ansatz;181218600.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;18;Ordentliches Ergebnis;2024;Ansatz;-38384700.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;19;Außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;20;Außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;Ansatz;-38384700.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;23;Erträge aus internen Leistungsbeziehungen;2024;Ansatz;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;24;Aufwendungen aus internen Leistungsbeziehungen;2024;Ansatz;5200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;25;Ergebnis;2024;Ansatz;-38389900.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;101870400.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;3;sonstige Transfererträge;2025;Finanzplanung;667700.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;145000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;40700400.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;6;sonstige ordentliche Erträge;2025;Finanzplanung;511500.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;7;Finanzerträge;2025;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;9;Ordentliche Erträge;2025;Finanzplanung;143895000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;10;Personalaufwendungen;2025;Finanzplanung;11466400.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;308100.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;13;Transferaufwendungen;2025;Finanzplanung;61231400.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;109776800.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;5000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;16;bilanzielle Abschreibungen;2025;Finanzplanung;518600.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;17;Ordentliche Aufwendungen;2025;Finanzplanung;183306300.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;18;Ordentliches Ergebnis;2025;Finanzplanung;-39411300.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;19;Außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;20;Außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;Finanzplanung;-39411300.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;23;Erträge aus internen Leistungsbeziehungen;2025;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;24;Aufwendungen aus internen Leistungsbeziehungen;2025;Finanzplanung;5200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;25;Ergebnis;2025;Finanzplanung;-39416500.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;103077500.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;3;sonstige Transfererträge;2026;Finanzplanung;667700.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;145000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;41665400.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;6;sonstige ordentliche Erträge;2026;Finanzplanung;370000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;7;Finanzerträge;2026;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;9;Ordentliche Erträge;2026;Finanzplanung;145925600.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;10;Personalaufwendungen;2026;Finanzplanung;11691100.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;311000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;13;Transferaufwendungen;2026;Finanzplanung;63149800.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;110926900.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;5000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;16;bilanzielle Abschreibungen;2026;Finanzplanung;369800.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;17;Ordentliche Aufwendungen;2026;Finanzplanung;186453600.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;18;Ordentliches Ergebnis;2026;Finanzplanung;-40528000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;19;Außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;20;Außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2026;Finanzplanung;-40528000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;23;Erträge aus internen Leistungsbeziehungen;2026;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;24;Aufwendungen aus internen Leistungsbeziehungen;2026;Finanzplanung;5200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;25;Ergebnis;2026;Finanzplanung;-40533200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;104282700.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;3;sonstige Transfererträge;2027;Finanzplanung;667700.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;145000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;42761400.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;6;sonstige ordentliche Erträge;2027;Finanzplanung;286300.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;7;Finanzerträge;2027;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;9;Ordentliche Erträge;2027;Finanzplanung;148143100.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;10;Personalaufwendungen;2027;Finanzplanung;11915900.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;333300.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;13;Transferaufwendungen;2027;Finanzplanung;65180100.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;112073500.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;5000.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;16;bilanzielle Abschreibungen;2027;Finanzplanung;280600.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;17;Ordentliche Aufwendungen;2027;Finanzplanung;189788400.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;18;Ordentliches Ergebnis;2027;Finanzplanung;-41645300.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;19;Außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;20;Außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2027;Finanzplanung;-41645300.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;23;Erträge aus internen Leistungsbeziehungen;2027;Finanzplanung;0.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;24;Aufwendungen aus internen Leistungsbeziehungen;2027;Finanzplanung;5200.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;06;;25;Ergebnis;2027;Finanzplanung;-41650500.0;HH2024_KF;298
+2024;Beschluss;Ergebnisplan;budget;07;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;38989732.57;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;3;sonstige Transfererträge;2022;Ergebnis;5030288.07;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;15035243.27;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;6;sonstige ordentliche Erträge;2022;Ergebnis;978184.1;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;7;Finanzerträge;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;9;Ordentliche Erträge;2022;Ergebnis;60033448.01;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;10;Personalaufwendungen;2022;Ergebnis;7814287.21;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;236205.82;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;13;Transferaufwendungen;2022;Ergebnis;87123498.93;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;11586682.47;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;16;bilanzielle Abschreibungen;2022;Ergebnis;42319.58;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;17;Ordentliche Aufwendungen;2022;Ergebnis;106802994.01;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;18;Ordentliches Ergebnis;2022;Ergebnis;-46769546.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;19;Außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;20;Außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2022;Ergebnis;-46769546.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;23;Erträge aus internen Leistungsbeziehungen;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;24;Aufwendungen aus internen Leistungsbeziehungen;2022;Ergebnis;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;25;Ergebnis;2022;Ergebnis;-46769546.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;1;Steuern und ähnliche Abgaben;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;44041900.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;3;sonstige Transfererträge;2023;Ansatz;4192200.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;14674600.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;6;sonstige ordentliche Erträge;2023;Ansatz;400000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;7;Finanzerträge;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;9;Ordentliche Erträge;2023;Ansatz;63308700.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;10;Personalaufwendungen;2023;Ansatz;9243700.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;257600.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;13;Transferaufwendungen;2023;Ansatz;96680600.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;9935100.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;16;bilanzielle Abschreibungen;2023;Ansatz;31100.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;17;Ordentliche Aufwendungen;2023;Ansatz;116148100.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;18;Ordentliches Ergebnis;2023;Ansatz;-52839400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;19;Außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;20;Außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;Ansatz;-52839400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;23;Erträge aus internen Leistungsbeziehungen;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;24;Aufwendungen aus internen Leistungsbeziehungen;2023;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;25;Ergebnis;2023;Ansatz;-52839400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;1;Steuern und ähnliche Abgaben;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;42852900.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;3;sonstige Transfererträge;2024;Ansatz;4462000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;15556000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;6;sonstige ordentliche Erträge;2024;Ansatz;825000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;7;Finanzerträge;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;9;Ordentliche Erträge;2024;Ansatz;63695900.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;10;Personalaufwendungen;2024;Ansatz;10374100.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;373600.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;13;Transferaufwendungen;2024;Ansatz;96274000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;10287400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;16;bilanzielle Abschreibungen;2024;Ansatz;14400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;17;Ordentliche Aufwendungen;2024;Ansatz;117323500.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;18;Ordentliches Ergebnis;2024;Ansatz;-53627600.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;19;Außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;20;Außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;Ansatz;-53627600.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;23;Erträge aus internen Leistungsbeziehungen;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;24;Aufwendungen aus internen Leistungsbeziehungen;2024;Ansatz;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;25;Ergebnis;2024;Ansatz;-53627600.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;45706800.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;3;sonstige Transfererträge;2025;Finanzplanung;4462000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;15560800.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;6;sonstige ordentliche Erträge;2025;Finanzplanung;626000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;7;Finanzerträge;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;9;Ordentliche Erträge;2025;Finanzplanung;66355600.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;10;Personalaufwendungen;2025;Finanzplanung;10581800.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;372900.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;13;Transferaufwendungen;2025;Finanzplanung;101820000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;10323200.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;16;bilanzielle Abschreibungen;2025;Finanzplanung;7100.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;17;Ordentliche Aufwendungen;2025;Finanzplanung;123105000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;18;Ordentliches Ergebnis;2025;Finanzplanung;-56749400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;19;Außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;20;Außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;Finanzplanung;-56749400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;23;Erträge aus internen Leistungsbeziehungen;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;24;Aufwendungen aus internen Leistungsbeziehungen;2025;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;25;Ergebnis;2025;Finanzplanung;-56749400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;48742600.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;3;sonstige Transfererträge;2026;Finanzplanung;4462000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;15560800.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;6;sonstige ordentliche Erträge;2026;Finanzplanung;400000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;7;Finanzerträge;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;9;Ordentliche Erträge;2026;Finanzplanung;69165400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;10;Personalaufwendungen;2026;Finanzplanung;10787200.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;359400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;13;Transferaufwendungen;2026;Finanzplanung;105459000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;10357200.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;16;bilanzielle Abschreibungen;2026;Finanzplanung;3700.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;17;Ordentliche Aufwendungen;2026;Finanzplanung;126966500.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;18;Ordentliches Ergebnis;2026;Finanzplanung;-57801100.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;19;Außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;20;Außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2026;Finanzplanung;-57801100.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;23;Erträge aus internen Leistungsbeziehungen;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;24;Aufwendungen aus internen Leistungsbeziehungen;2026;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;25;Ergebnis;2026;Finanzplanung;-57801100.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;52006700.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;3;sonstige Transfererträge;2027;Finanzplanung;4462000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;15560800.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;6;sonstige ordentliche Erträge;2027;Finanzplanung;400000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;7;Finanzerträge;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;9;Ordentliche Erträge;2027;Finanzplanung;72429500.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;10;Personalaufwendungen;2027;Finanzplanung;10992700.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;361400.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;13;Transferaufwendungen;2027;Finanzplanung;109332000.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;10393200.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;16;bilanzielle Abschreibungen;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;17;Ordentliche Aufwendungen;2027;Finanzplanung;131079300.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;18;Ordentliches Ergebnis;2027;Finanzplanung;-58649800.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;19;Außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;20;Außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2027;Finanzplanung;-58649800.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;23;Erträge aus internen Leistungsbeziehungen;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;24;Aufwendungen aus internen Leistungsbeziehungen;2027;Finanzplanung;0.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;07;;25;Ergebnis;2027;Finanzplanung;-58649800.0;HH2024_KF;303
+2024;Beschluss;Ergebnisplan;budget;08;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;1218188.84;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;3;sonstige Transfererträge;2022;Ergebnis;261.21;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;285640.74;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;1010346.76;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;6;sonstige ordentliche Erträge;2022;Ergebnis;28263.57;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;7;Finanzerträge;2022;Ergebnis;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;9;Ordentliche Erträge;2022;Ergebnis;2542701.12;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;10;Personalaufwendungen;2022;Ergebnis;6388243.08;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;421185.2;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;13;Transferaufwendungen;2022;Ergebnis;514371.89;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;290264.82;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;16;bilanzielle Abschreibungen;2022;Ergebnis;65485.42;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;17;Ordentliche Aufwendungen;2022;Ergebnis;7679550.41;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;18;Ordentliches Ergebnis;2022;Ergebnis;-5136849.29;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;19;Außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;20;Außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2022;Ergebnis;-5136849.29;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;23;Erträge aus internen Leistungsbeziehungen;2022;Ergebnis;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;24;Aufwendungen aus internen Leistungsbeziehungen;2022;Ergebnis;206654.64;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;25;Ergebnis;2022;Ergebnis;-5343503.93;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;1;Steuern und ähnliche Abgaben;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;1090000.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;3;sonstige Transfererträge;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;325600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;118400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;6;sonstige ordentliche Erträge;2023;Ansatz;55800.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;7;Finanzerträge;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;9;Ordentliche Erträge;2023;Ansatz;1589800.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;10;Personalaufwendungen;2023;Ansatz;6241000.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;220400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;13;Transferaufwendungen;2023;Ansatz;604800.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;164400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;16;bilanzielle Abschreibungen;2023;Ansatz;55000.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;17;Ordentliche Aufwendungen;2023;Ansatz;7285600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;18;Ordentliches Ergebnis;2023;Ansatz;-5695800.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;19;Außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;20;Außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;Ansatz;-5695800.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;23;Erträge aus internen Leistungsbeziehungen;2023;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;24;Aufwendungen aus internen Leistungsbeziehungen;2023;Ansatz;13900.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;25;Ergebnis;2023;Ansatz;-5709700.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;1;Steuern und ähnliche Abgaben;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;1020600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;3;sonstige Transfererträge;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;271400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;13500.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;6;sonstige ordentliche Erträge;2024;Ansatz;89100.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;7;Finanzerträge;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;9;Ordentliche Erträge;2024;Ansatz;1394600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;10;Personalaufwendungen;2024;Ansatz;6445200.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;229400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;13;Transferaufwendungen;2024;Ansatz;660500.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;132300.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;16;bilanzielle Abschreibungen;2024;Ansatz;86500.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;17;Ordentliche Aufwendungen;2024;Ansatz;7553900.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;18;Ordentliches Ergebnis;2024;Ansatz;-6159300.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;19;Außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;20;Außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;Ansatz;-6159300.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;23;Erträge aus internen Leistungsbeziehungen;2024;Ansatz;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;24;Aufwendungen aus internen Leistungsbeziehungen;2024;Ansatz;37600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;25;Ergebnis;2024;Ansatz;-6196900.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;1000400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;3;sonstige Transfererträge;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;271400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;9000.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;6;sonstige ordentliche Erträge;2025;Finanzplanung;114200.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;7;Finanzerträge;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;9;Ordentliche Erträge;2025;Finanzplanung;1395000.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;10;Personalaufwendungen;2025;Finanzplanung;6573400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;173100.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;13;Transferaufwendungen;2025;Finanzplanung;734900.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;130200.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;16;bilanzielle Abschreibungen;2025;Finanzplanung;113900.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;17;Ordentliche Aufwendungen;2025;Finanzplanung;7725500.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;18;Ordentliches Ergebnis;2025;Finanzplanung;-6330500.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;19;Außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;20;Außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;Finanzplanung;-6330500.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;23;Erträge aus internen Leistungsbeziehungen;2025;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;24;Aufwendungen aus internen Leistungsbeziehungen;2025;Finanzplanung;37600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;25;Ergebnis;2025;Finanzplanung;-6368100.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;942600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;3;sonstige Transfererträge;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;271400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;9000.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;6;sonstige ordentliche Erträge;2026;Finanzplanung;62300.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;7;Finanzerträge;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;9;Ordentliche Erträge;2026;Finanzplanung;1285300.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;10;Personalaufwendungen;2026;Finanzplanung;6697600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;153000.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;13;Transferaufwendungen;2026;Finanzplanung;792200.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;122700.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;16;bilanzielle Abschreibungen;2026;Finanzplanung;59900.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;17;Ordentliche Aufwendungen;2026;Finanzplanung;7825400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;18;Ordentliches Ergebnis;2026;Finanzplanung;-6540100.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;19;Außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;20;Außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2026;Finanzplanung;-6540100.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;23;Erträge aus internen Leistungsbeziehungen;2026;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;24;Aufwendungen aus internen Leistungsbeziehungen;2026;Finanzplanung;37600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;25;Ergebnis;2026;Finanzplanung;-6577700.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;938600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;3;sonstige Transfererträge;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;271400.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;9000.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;6;sonstige ordentliche Erträge;2027;Finanzplanung;39700.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;7;Finanzerträge;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;9;Ordentliche Erträge;2027;Finanzplanung;1258700.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;10;Personalaufwendungen;2027;Finanzplanung;6825700.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;146900.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;13;Transferaufwendungen;2027;Finanzplanung;846200.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;122800.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;16;bilanzielle Abschreibungen;2027;Finanzplanung;35300.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;17;Ordentliche Aufwendungen;2027;Finanzplanung;7976900.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;18;Ordentliches Ergebnis;2027;Finanzplanung;-6718200.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;19;Außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;20;Außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2027;Finanzplanung;-6718200.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;23;Erträge aus internen Leistungsbeziehungen;2027;Finanzplanung;0.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;24;Aufwendungen aus internen Leistungsbeziehungen;2027;Finanzplanung;37600.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;08;;25;Ergebnis;2027;Finanzplanung;-6755800.0;HH2024_KF;306
+2024;Beschluss;Ergebnisplan;budget;09;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;48962.79;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;3;sonstige Transfererträge;2022;Ergebnis;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;18511557.3;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;3084258.13;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;6;sonstige ordentliche Erträge;2022;Ergebnis;2665033.08;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;7;Finanzerträge;2022;Ergebnis;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;9;Ordentliche Erträge;2022;Ergebnis;24309811.3;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;10;Personalaufwendungen;2022;Ergebnis;8882156.11;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;20263218.5;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;13;Transferaufwendungen;2022;Ergebnis;391583.04;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;3460945.47;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;1290139.58;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;16;bilanzielle Abschreibungen;2022;Ergebnis;4139666.54;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;17;Ordentliche Aufwendungen;2022;Ergebnis;38427709.24;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;18;Ordentliches Ergebnis;2022;Ergebnis;-14117897.94;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;19;Außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;20;Außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2022;Ergebnis;-14117897.94;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;23;Erträge aus internen Leistungsbeziehungen;2022;Ergebnis;203206.69;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;24;Aufwendungen aus internen Leistungsbeziehungen;2022;Ergebnis;310722.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;25;Ergebnis;2022;Ergebnis;-14225413.25;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;1;Steuern und ähnliche Abgaben;2023;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;140400.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;3;sonstige Transfererträge;2023;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;17370700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;2839100.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;6;sonstige ordentliche Erträge;2023;Ansatz;2925300.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;7;Finanzerträge;2023;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;9;Ordentliche Erträge;2023;Ansatz;23275500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;10;Personalaufwendungen;2023;Ansatz;9724900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;24397500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;13;Transferaufwendungen;2023;Ansatz;297500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;2305300.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;16;bilanzielle Abschreibungen;2023;Ansatz;4276300.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;17;Ordentliche Aufwendungen;2023;Ansatz;41001700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;18;Ordentliches Ergebnis;2023;Ansatz;-17726200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;19;Außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;20;Außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;Ansatz;-17726200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;23;Erträge aus internen Leistungsbeziehungen;2023;Ansatz;197200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;24;Aufwendungen aus internen Leistungsbeziehungen;2023;Ansatz;339900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;25;Ergebnis;2023;Ansatz;-17868900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;1;Steuern und ähnliche Abgaben;2024;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;107200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;3;sonstige Transfererträge;2024;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;16620200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;3343900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;6;sonstige ordentliche Erträge;2024;Ansatz;3321800.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;7;Finanzerträge;2024;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;9;Ordentliche Erträge;2024;Ansatz;23393100.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;10;Personalaufwendungen;2024;Ansatz;10673300.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;25852600.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;13;Transferaufwendungen;2024;Ansatz;314500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;1924000.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;16;bilanzielle Abschreibungen;2024;Ansatz;4224700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;17;Ordentliche Aufwendungen;2024;Ansatz;42989300.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;18;Ordentliches Ergebnis;2024;Ansatz;-19596200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;19;Außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;20;Außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;Ansatz;-19596200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;23;Erträge aus internen Leistungsbeziehungen;2024;Ansatz;211200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;24;Aufwendungen aus internen Leistungsbeziehungen;2024;Ansatz;405400.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;25;Ergebnis;2024;Ansatz;-19790400.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;197200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;3;sonstige Transfererträge;2025;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;17619500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;3413900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;6;sonstige ordentliche Erträge;2025;Finanzplanung;2302000.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;7;Finanzerträge;2025;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;9;Ordentliche Erträge;2025;Finanzplanung;23532600.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;10;Personalaufwendungen;2025;Finanzplanung;10885500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;24182700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;13;Transferaufwendungen;2025;Finanzplanung;214500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;1948600.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;637700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;16;bilanzielle Abschreibungen;2025;Finanzplanung;4536700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;17;Ordentliche Aufwendungen;2025;Finanzplanung;42405700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;18;Ordentliches Ergebnis;2025;Finanzplanung;-18873100.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;19;Außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;20;Außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;Finanzplanung;-18873100.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;23;Erträge aus internen Leistungsbeziehungen;2025;Finanzplanung;211200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;24;Aufwendungen aus internen Leistungsbeziehungen;2025;Finanzplanung;405400.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;25;Ergebnis;2025;Finanzplanung;-19067300.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;197200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;3;sonstige Transfererträge;2026;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;17626800.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;3413900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;6;sonstige ordentliche Erträge;2026;Finanzplanung;2349400.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;7;Finanzerträge;2026;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;9;Ordentliche Erträge;2026;Finanzplanung;23587300.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;10;Personalaufwendungen;2026;Finanzplanung;11097900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;24572700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;13;Transferaufwendungen;2026;Finanzplanung;214500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;1975800.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;626000.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;16;bilanzielle Abschreibungen;2026;Finanzplanung;4590100.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;17;Ordentliche Aufwendungen;2026;Finanzplanung;43077000.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;18;Ordentliches Ergebnis;2026;Finanzplanung;-19489700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;19;Außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;20;Außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2026;Finanzplanung;-19489700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;23;Erträge aus internen Leistungsbeziehungen;2026;Finanzplanung;211200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;24;Aufwendungen aus internen Leistungsbeziehungen;2026;Finanzplanung;405400.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;25;Ergebnis;2026;Finanzplanung;-19683900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;17200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;3;sonstige Transfererträge;2027;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;17620800.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;3413900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;6;sonstige ordentliche Erträge;2027;Finanzplanung;2347000.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;7;Finanzerträge;2027;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;9;Ordentliche Erträge;2027;Finanzplanung;23398900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;10;Personalaufwendungen;2027;Finanzplanung;11310300.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;24261600.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;13;Transferaufwendungen;2027;Finanzplanung;209500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;1773600.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;613100.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;16;bilanzielle Abschreibungen;2027;Finanzplanung;4511500.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;17;Ordentliche Aufwendungen;2027;Finanzplanung;42679600.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;18;Ordentliches Ergebnis;2027;Finanzplanung;-19280700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;19;Außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;20;Außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2027;Finanzplanung;-19280700.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;23;Erträge aus internen Leistungsbeziehungen;2027;Finanzplanung;211200.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;24;Aufwendungen aus internen Leistungsbeziehungen;2027;Finanzplanung;405400.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;budget;09;;25;Ergebnis;2027;Finanzplanung;-19474900.0;HH2024_KF;311
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;1;Steuern und ähnliche Abgaben;2022;Ergebnis;6542677.52;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;277365514.32;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;3;sonstige Transfererträge;2022;Ergebnis;5746651.1;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;21389511.31;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;60592759.69;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;6;sonstige ordentliche Erträge;2022;Ergebnis;8339459.7;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;7;Finanzerträge;2022;Ergebnis;150742.9;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2022;Ergebnis;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;9;Ordentliche Erträge;2022;Ergebnis;380127316.54;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;10;Personalaufwendungen;2022;Ergebnis;60737608.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;11;Versorgungsaufwendungen;2022;Ergebnis;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;12;Aufwendungen für Sach- und Dienstleistungen;2022;Ergebnis;35753891.29;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;13;Transferaufwendungen;2022;Ergebnis;145304929.41;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;14;sonstige ordentliche Aufwendungen;2022;Ergebnis;120006182.66;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;15;Zinsen und sonstige Finanzaufwendungen;2022;Ergebnis;1847103.26;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;16;bilanzielle Abschreibungen;2022;Ergebnis;11038874.78;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;17;Ordentliche Aufwendungen;2022;Ergebnis;374688589.4;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;18;Ordentliches Ergebnis;2022;Ergebnis;5438727.14;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;19;außerordentliche Erträge;2022;Ergebnis;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;20;außerordentliche Aufwendungen;2022;Ergebnis;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;21;Außerordentliches Ergebnis;2022;Ergebnis;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;22;Jahresergebnis;2022;Ergebnis;5438727.14;HH2024_KF;116
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;1;Steuern und ähnliche Abgaben;2022;Ergebnis;6542677.52;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;2;Zuwendungen und allgemeine Umlagen;2022;Ergebnis;278735253.8;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;3;sonstige Transfereinzahlungen;2022;Ergebnis;2489620.28;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;4;öffentlich-rechtliche Leistungsentgelte;2022;Ergebnis;21448780.35;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2022;Ergebnis;59136346.54;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;6;sonstige Einzahlungen;2022;Ergebnis;279851.06;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;7;Zinsen und ähnliche;2022;Ergebnis;146772.64;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;8;Einzahlungen aus laufender Verwaltungstätigkeit;2022;Ergebnis;368779302.19;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;9;Personalauszahlungen;2022;Ergebnis;61006315.06;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;10;Versorgungsauszahlungen;2022;Ergebnis;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;11;Auszahlungen für Sach- und Dienstleistungen;2022;Ergebnis;35526531.62;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;12;Transferauszahlungen;2022;Ergebnis;146195513.84;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;13;sonstige Auszahlungen;2022;Ergebnis;115785424.59;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;14;Zinsen und ähnliche;2022;Ergebnis;334368.74;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;15;Auszahlungen aus laufender Verwaltungstätigkeit;2022;Ergebnis;358848153.85;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;16;Saldo aus laufender Verwaltungstätigkeit;2022;Ergebnis;9931148.34;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;17;Einzahlungen aus Zuwendungen für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen und aus Investitions;2022;Ergebnis;16809700.53;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;18;Einzahlungen aus der Veränderung des Anlagevermögens;2022;Ergebnis;14249.1;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;19;Einzahlungen aus;2022;Ergebnis;16823949.63;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;20;Auszahlungen für eigene Investitionen;2022;Ergebnis;19208383.5;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;21;Auszahlungen von Zuwendungen für zu bilanzierende Investitionsfördermaßnahmen;2022;Ergebnis;85969.59;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;22;Auszahlungen aus;2022;Ergebnis;19294353.09;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;23;Saldo aus Investitionstätigkeit;2022;Ergebnis;-2470403.46;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;24;Finanzmittelüberschuss/- fehlbetrag;2022;Ergebnis;7460744.88;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;25;Einzahlungen aus der Aufnahme von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonst;2022;Ergebnis;13888781.15;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;26;Auszahlungen für die Tilgung von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonsti;2022;Ergebnis;11567281.04;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;27;Saldo aus;2022;Ergebnis;2321500.11;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;28;Änderung des Finanzmittelbestandes im Haushaltsjahr;2022;Ergebnis;9782244.99;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;29;Voraussichtlicher Bestand an Finanzmitteln am Anfang des Haushaltsjahres;2022;Ergebnis;38254657.99;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;30;Voraussichtlicher Bestand an Finanzmitteln am Ende des Haushaltsjahres;2022;Ergebnis;48036902.98;HH2024_KF;118
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;1;Steuern und ähnliche Abgaben;2023;Ansatz;4682000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;296057700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;3;sonstige Transfererträge;2023;Ansatz;4998100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;20289600.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;62407000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;6;sonstige ordentliche Erträge;2023;Ansatz;10626600.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;7;Finanzerträge;2023;Ansatz;351600.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;9;Ordentliche Erträge;2023;Ansatz;399412600.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;10;Personalaufwendungen;2023;Ansatz;66290100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;11;Versorgungsaufwendungen;2023;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;12;Aufwendungen für Sach- und Dienstleistungen;2023;Ansatz;42429100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;13;Transferaufwendungen;2023;Ansatz;159696700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;14;sonstige ordentliche Aufwendungen;2023;Ansatz;133487600.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;15;Zinsen und sonstige Finanzaufwendungen;2023;Ansatz;576200.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;16;bilanzielle Abschreibungen;2023;Ansatz;14688100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;17;Ordentliche Aufwendungen;2023;Ansatz;417167800.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;18;Ordentliches Ergebnis;2023;Ansatz;-17755200.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;19;außerordentliche Erträge;2023;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;20;außerordentliche Aufwendungen;2023;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;21;Außerordentliches Ergebnis;2023;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;22;Jahresergebnis;2023;Ansatz;-17755200.0;HH2024_KF;116
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;1;Steuern und ähnliche Abgaben;2023;Ansatz;4682000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;2;Zuwendungen und allgemeine Umlagen;2023;Ansatz;296057700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;3;sonstige Transfereinzahlungen;2023;Ansatz;4998100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;4;öffentlich-rechtliche Leistungsentgelte;2023;Ansatz;20289600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;Ansatz;62407000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;6;sonstige Einzahlungen;2023;Ansatz;323100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;7;Zinsen und ähnliche;2023;Ansatz;351600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;8;Einzahlungen aus laufender Verwaltungstätigkeit;2023;Ansatz;389109100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;9;Personalauszahlungen;2023;Ansatz;66672300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;10;Versorgungsauszahlungen;2023;Ansatz;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;11;Auszahlungen für Sach- und Dienstleistungen;2023;Ansatz;42463100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;12;Transferauszahlungen;2023;Ansatz;159696700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;13;sonstige Auszahlungen;2023;Ansatz;131205000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;14;Zinsen und ähnliche;2023;Ansatz;570000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;15;Auszahlungen aus laufender Verwaltungstätigkeit;2023;Ansatz;400607100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;16;Saldo aus laufender Verwaltungstätigkeit;2023;Ansatz;-11498000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;17;Einzahlungen aus Zuwendungen für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen und aus Investitions;2023;Ansatz;7135200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;18;Einzahlungen aus der Veränderung des Anlagevermögens;2023;Ansatz;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;19;Einzahlungen aus;2023;Ansatz;7135200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;20;Auszahlungen für eigene Investitionen;2023;Ansatz;14810300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;21;Auszahlungen von Zuwendungen für zu bilanzierende Investitionsfördermaßnahmen;2023;Ansatz;170200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;22;Auszahlungen aus;2023;Ansatz;14980500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;23;Saldo aus Investitionstätigkeit;2023;Ansatz;-7845300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;24;Finanzmittelüberschuss/- fehlbetrag;2023;Ansatz;-19343300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;25;Einzahlungen aus der Aufnahme von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonst;2023;Ansatz;4248000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;26;Auszahlungen für die Tilgung von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonsti;2023;Ansatz;4492800.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;27;Saldo aus;2023;Ansatz;-244800.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;28;Änderung des Finanzmittelbestandes im Haushaltsjahr;2023;Ansatz;-19588100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;29;Voraussichtlicher Bestand an Finanzmitteln am Anfang des Haushaltsjahres;2023;Ansatz;48036903.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;30;Voraussichtlicher Bestand an Finanzmitteln am Ende des Haushaltsjahres;2023;Ansatz;28448803.0;HH2024_KF;118
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;1;Steuern und ähnliche Abgaben;2024;Ansatz;4182000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;323454700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;3;sonstige Transfererträge;2024;Ansatz;5129700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;19660500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;63658500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;6;sonstige ordentliche Erträge;2024;Ansatz;10424500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;7;Finanzerträge;2024;Ansatz;1147300.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;9;Ordentliche Erträge;2024;Ansatz;427657200.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;10;Personalaufwendungen;2024;Ansatz;70619900.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;11;Versorgungsaufwendungen;2024;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;12;Aufwendungen für Sach- und Dienstleistungen;2024;Ansatz;47285000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;13;Transferaufwendungen;2024;Ansatz;158525800.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;14;sonstige ordentliche Aufwendungen;2024;Ansatz;138867700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;15;Zinsen und sonstige Finanzaufwendungen;2024;Ansatz;621100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;16;bilanzielle Abschreibungen;2024;Ansatz;13848900.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;17;Ordentliche Aufwendungen;2024;Ansatz;429768400.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;18;Ordentliches Ergebnis;2024;Ansatz;-2111200.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;19;außerordentliche Erträge;2024;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;20;außerordentliche Aufwendungen;2024;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;21;Außerordentliches Ergebnis;2024;Ansatz;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;22;Jahresergebnis;2024;Ansatz;-2111200.0;HH2024_KF;116
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;1;Steuern und ähnliche Abgaben;2024;Ansatz;4182000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;2;Zuwendungen und allgemeine Umlagen;2024;Ansatz;323454700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;3;sonstige Transfereinzahlungen;2024;Ansatz;5129700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;4;öffentlich-rechtliche Leistungsentgelte;2024;Ansatz;19660500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;Ansatz;63658500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;6;sonstige Einzahlungen;2024;Ansatz;278200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;7;Zinsen und ähnliche;2024;Ansatz;1147300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;8;Einzahlungen aus laufender Verwaltungstätigkeit;2024;Ansatz;417510900.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;9;Personalauszahlungen;2024;Ansatz;70777700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;10;Versorgungsauszahlungen;2024;Ansatz;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;11;Auszahlungen für Sach- und Dienstleistungen;2024;Ansatz;47319600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;12;Transferauszahlungen;2024;Ansatz;158525800.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;13;sonstige Auszahlungen;2024;Ansatz;136575500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;14;Zinsen und ähnliche;2024;Ansatz;570000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;15;Auszahlungen aus laufender Verwaltungstätigkeit;2024;Ansatz;413768600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;16;Saldo aus laufender Verwaltungstätigkeit;2024;Ansatz;3742300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;17;Einzahlungen aus Zuwendungen für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen und aus Investitions;2024;Ansatz;13512100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;18;Einzahlungen aus der Veränderung des Anlagevermögens;2024;Ansatz;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;19;Einzahlungen aus;2024;Ansatz;13512100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;20;Auszahlungen für eigene Investitionen;2024;Ansatz;23535200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;21;Auszahlungen von Zuwendungen für zu bilanzierende Investitionsfördermaßnahmen;2024;Ansatz;208300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;22;Auszahlungen aus;2024;Ansatz;23743500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;23;Saldo aus Investitionstätigkeit;2024;Ansatz;-10231400.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;24;Finanzmittelüberschuss/- fehlbetrag;2024;Ansatz;-6489100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;25;Einzahlungen aus der Aufnahme von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonst;2024;Ansatz;2320000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;26;Auszahlungen für die Tilgung von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonsti;2024;Ansatz;4095000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;27;Saldo aus;2024;Ansatz;-1775000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;28;Änderung des Finanzmittelbestandes im Haushaltsjahr;2024;Ansatz;-8264100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;29;Voraussichtlicher Bestand an Finanzmitteln am Anfang des Haushaltsjahres;2024;Ansatz;28448803.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;30;Voraussichtlicher Bestand an Finanzmitteln am Ende des Haushaltsjahres;2024;Ansatz;20184703.0;HH2024_KF;118
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;4070000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;335211700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;3;sonstige Transfererträge;2025;Finanzplanung;5129700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;20529800.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;64836500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;6;sonstige ordentliche Erträge;2025;Finanzplanung;11550000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;7;Finanzerträge;2025;Finanzplanung;902000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;9;Ordentliche Erträge;2025;Finanzplanung;442229700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;10;Personalaufwendungen;2025;Finanzplanung;71959100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;11;Versorgungsaufwendungen;2025;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;12;Aufwendungen für Sach- und Dienstleistungen;2025;Finanzplanung;46549500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;13;Transferaufwendungen;2025;Finanzplanung;164826300.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;14;sonstige ordentliche Aufwendungen;2025;Finanzplanung;139902500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;15;Zinsen und sonstige Finanzaufwendungen;2025;Finanzplanung;1368100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;16;bilanzielle Abschreibungen;2025;Finanzplanung;17624200.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;17;Ordentliche Aufwendungen;2025;Finanzplanung;442229700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;18;Ordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;19;außerordentliche Erträge;2025;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;20;außerordentliche Aufwendungen;2025;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;21;Außerordentliches Ergebnis;2025;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;22;Jahresergebnis;2025;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;1;Steuern und ähnliche Abgaben;2025;Finanzplanung;4070000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;2;Zuwendungen und allgemeine Umlagen;2025;Finanzplanung;335211700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;3;sonstige Transfereinzahlungen;2025;Finanzplanung;5129700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;4;öffentlich-rechtliche Leistungsentgelte;2025;Finanzplanung;20529800.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;Finanzplanung;64836500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;6;sonstige Einzahlungen;2025;Finanzplanung;272900.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;7;Zinsen und ähnliche;2025;Finanzplanung;902000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;8;Einzahlungen aus laufender Verwaltungstätigkeit;2025;Finanzplanung;430952600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;9;Personalauszahlungen;2025;Finanzplanung;72118900.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;10;Versorgungsauszahlungen;2025;Finanzplanung;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;11;Auszahlungen für Sach- und Dienstleistungen;2025;Finanzplanung;46584500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;12;Transferauszahlungen;2025;Finanzplanung;164826300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;13;sonstige Auszahlungen;2025;Finanzplanung;137660300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;14;Zinsen und ähnliche;2025;Finanzplanung;680000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;15;Auszahlungen aus laufender Verwaltungstätigkeit;2025;Finanzplanung;421870000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;16;Saldo aus laufender Verwaltungstätigkeit;2025;Finanzplanung;9082600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;17;Einzahlungen aus Zuwendungen für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen und aus Investitions;2025;Finanzplanung;36010100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;18;Einzahlungen aus der Veränderung des Anlagevermögens;2025;Finanzplanung;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;19;Einzahlungen aus;2025;Finanzplanung;36010100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;20;Auszahlungen für eigene Investitionen;2025;Finanzplanung;45646400.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;21;Auszahlungen von Zuwendungen für zu bilanzierende Investitionsfördermaßnahmen;2025;Finanzplanung;55300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;22;Auszahlungen aus;2025;Finanzplanung;45701700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;23;Saldo aus Investitionstätigkeit;2025;Finanzplanung;-9691600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;24;Finanzmittelüberschuss/- fehlbetrag;2025;Finanzplanung;-609000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;25;Einzahlungen aus der Aufnahme von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonst;2025;Finanzplanung;6128200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;26;Auszahlungen für die Tilgung von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonsti;2025;Finanzplanung;3430000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;27;Saldo aus;2025;Finanzplanung;2698200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;28;Änderung des Finanzmittelbestandes im Haushaltsjahr;2025;Finanzplanung;2089200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;29;Voraussichtlicher Bestand an Finanzmitteln am Anfang des Haushaltsjahres;2025;Finanzplanung;20184703.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;30;Voraussichtlicher Bestand an Finanzmitteln am Ende des Haushaltsjahres;2025;Finanzplanung;22273903.0;HH2024_KF;118
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;3970000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;326560400.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;3;sonstige Transfererträge;2026;Finanzplanung;5129700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;20537100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;65821200.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;6;sonstige ordentliche Erträge;2026;Finanzplanung;10936100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;7;Finanzerträge;2026;Finanzplanung;652000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2026;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;9;Ordentliche Erträge;2026;Finanzplanung;433606500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;10;Personalaufwendungen;2026;Finanzplanung;73369100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;11;Versorgungsaufwendungen;2026;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;12;Aufwendungen für Sach- und Dienstleistungen;2026;Finanzplanung;45105200.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;13;Transferaufwendungen;2026;Finanzplanung;170441400.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;14;sonstige ordentliche Aufwendungen;2026;Finanzplanung;141307800.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;15;Zinsen und sonstige Finanzaufwendungen;2026;Finanzplanung;1316600.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;16;bilanzielle Abschreibungen;2026;Finanzplanung;16853100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;17;Ordentliche Aufwendungen;2026;Finanzplanung;448393200.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;18;Ordentliches Ergebnis;2026;Finanzplanung;-14786700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;19;außerordentliche Erträge;2026;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;20;außerordentliche Aufwendungen;2026;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;21;Außerordentliches Ergebnis;2026;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;22;Jahresergebnis;2026;Finanzplanung;-14786700.0;HH2024_KF;116
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;1;Steuern und ähnliche Abgaben;2026;Finanzplanung;3970000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;2;Zuwendungen und allgemeine Umlagen;2026;Finanzplanung;326560400.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;3;sonstige Transfereinzahlungen;2026;Finanzplanung;5129700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;4;öffentlich-rechtliche Leistungsentgelte;2026;Finanzplanung;20537100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2026;Finanzplanung;65821200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;6;sonstige Einzahlungen;2026;Finanzplanung;270900.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;7;Zinsen und ähnliche;2026;Finanzplanung;652000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;8;Einzahlungen aus laufender Verwaltungstätigkeit;2026;Finanzplanung;422941300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;9;Personalauszahlungen;2026;Finanzplanung;73531300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;10;Versorgungsauszahlungen;2026;Finanzplanung;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;11;Auszahlungen für Sach- und Dienstleistungen;2026;Finanzplanung;45140200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;12;Transferauszahlungen;2026;Finanzplanung;170441400.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;13;sonstige Auszahlungen;2026;Finanzplanung;139065600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;14;Zinsen und ähnliche;2026;Finanzplanung;640000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;15;Auszahlungen aus laufender Verwaltungstätigkeit;2026;Finanzplanung;428818500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;16;Saldo aus laufender Verwaltungstätigkeit;2026;Finanzplanung;-5877200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;17;Einzahlungen aus Zuwendungen für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen und aus Investitions;2026;Finanzplanung;8699100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;18;Einzahlungen aus der Veränderung des Anlagevermögens;2026;Finanzplanung;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;19;Einzahlungen aus;2026;Finanzplanung;8699100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;20;Auszahlungen für eigene Investitionen;2026;Finanzplanung;18889300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;21;Auszahlungen von Zuwendungen für zu bilanzierende Investitionsfördermaßnahmen;2026;Finanzplanung;217500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;22;Auszahlungen aus;2026;Finanzplanung;19106800.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;23;Saldo aus Investitionstätigkeit;2026;Finanzplanung;-10407700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;24;Finanzmittelüberschuss/- fehlbetrag;2026;Finanzplanung;-16284900.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;25;Einzahlungen aus der Aufnahme von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonst;2026;Finanzplanung;15193300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;26;Auszahlungen für die Tilgung von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonsti;2026;Finanzplanung;3450000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;27;Saldo aus;2026;Finanzplanung;11743300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;28;Änderung des Finanzmittelbestandes im Haushaltsjahr;2026;Finanzplanung;-4541600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;29;Voraussichtlicher Bestand an Finanzmitteln am Anfang des Haushaltsjahres;2026;Finanzplanung;22273903.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;30;Voraussichtlicher Bestand an Finanzmitteln am Ende des Haushaltsjahres;2026;Finanzplanung;17732303.0;HH2024_KF;118
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;3870000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;330828500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;3;sonstige Transfererträge;2027;Finanzplanung;5129700.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;20531100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;66934600.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;6;sonstige ordentliche Erträge;2027;Finanzplanung;10978900.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;7;Finanzerträge;2027;Finanzplanung;252000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;8;aktivierte Eigenleistungen, Bestandsveränderungen;2027;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;9;Ordentliche Erträge;2027;Finanzplanung;438524800.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;10;Personalaufwendungen;2027;Finanzplanung;74777100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;11;Versorgungsaufwendungen;2027;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;12;Aufwendungen für Sach- und Dienstleistungen;2027;Finanzplanung;43712200.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;13;Transferaufwendungen;2027;Finanzplanung;176384100.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;14;sonstige ordentliche Aufwendungen;2027;Finanzplanung;142137500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;15;Zinsen und sonstige Finanzaufwendungen;2027;Finanzplanung;1504000.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;16;bilanzielle Abschreibungen;2027;Finanzplanung;16900500.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;17;Ordentliche Aufwendungen;2027;Finanzplanung;455415400.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;18;Ordentliches Ergebnis;2027;Finanzplanung;-16890600.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;19;außerordentliche Erträge;2027;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;20;außerordentliche Aufwendungen;2027;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;21;Außerordentliches Ergebnis;2027;Finanzplanung;0.0;HH2024_KF;116
+2024;Beschluss;Ergebnisplan;gesamt;gesamt;;22;Jahresergebnis;2027;Finanzplanung;-16890600.0;HH2024_KF;116
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;1;Steuern und ähnliche Abgaben;2027;Finanzplanung;3870000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;2;Zuwendungen und allgemeine Umlagen;2027;Finanzplanung;330828500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;3;sonstige Transfereinzahlungen;2027;Finanzplanung;5129700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;4;öffentlich-rechtliche Leistungsentgelte;2027;Finanzplanung;20531100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2027;Finanzplanung;66934600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;6;sonstige Einzahlungen;2027;Finanzplanung;267400.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;7;Zinsen und ähnliche;2027;Finanzplanung;252000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;8;Einzahlungen aus laufender Verwaltungstätigkeit;2027;Finanzplanung;427813300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;9;Personalauszahlungen;2027;Finanzplanung;74941200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;10;Versorgungsauszahlungen;2027;Finanzplanung;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;11;Auszahlungen für Sach- und Dienstleistungen;2027;Finanzplanung;43747200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;12;Transferauszahlungen;2027;Finanzplanung;176384100.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;13;sonstige Auszahlungen;2027;Finanzplanung;139895300.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;14;Zinsen und ähnliche;2027;Finanzplanung;840000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;15;Auszahlungen aus laufender Verwaltungstätigkeit;2027;Finanzplanung;435807800.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;lfd;16;Saldo aus laufender Verwaltungstätigkeit;2027;Finanzplanung;-7994500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;17;Einzahlungen aus Zuwendungen für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen und aus Investitions;2027;Finanzplanung;5344800.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;18;Einzahlungen aus der Veränderung des Anlagevermögens;2027;Finanzplanung;0.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;19;Einzahlungen aus;2027;Finanzplanung;5344800.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;20;Auszahlungen für eigene Investitionen;2027;Finanzplanung;12208400.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;21;Auszahlungen von Zuwendungen für zu bilanzierende Investitionsfördermaßnahmen;2027;Finanzplanung;70600.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;22;Auszahlungen aus;2027;Finanzplanung;12279000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;23;Saldo aus Investitionstätigkeit;2027;Finanzplanung;-6934200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;inv;24;Finanzmittelüberschuss/- fehlbetrag;2027;Finanzplanung;-14928700.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;25;Einzahlungen aus der Aufnahme von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonst;2027;Finanzplanung;7184200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;26;Auszahlungen für die Tilgung von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen, sonsti;2027;Finanzplanung;3450000.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;27;Saldo aus;2027;Finanzplanung;3734200.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;fin;28;Änderung des Finanzmittelbestandes im Haushaltsjahr;2027;Finanzplanung;-11194500.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;29;Voraussichtlicher Bestand an Finanzmitteln am Anfang des Haushaltsjahres;2027;Finanzplanung;17732303.0;HH2024_KF;117
+2024;Beschluss;Finanzplan;gesamt;gesamt;bestand;30;Voraussichtlicher Bestand an Finanzmitteln am Ende des Haushaltsjahres;2027;Finanzplanung;6537803.0;HH2024_KF;118
 2025;Beschluss;Ergebnisplan;budget;01;;1;Steuern und ähnliche Abgaben;2023;Ergebnis;0.0;HH2025_T1;284
 2025;Beschluss;Ergebnisplan;budget;01;;2;Zuwendungen und allgemeine Umlagen;2023;Ergebnis;108785.98;HH2025_T1;284
 2025;Beschluss;Ergebnisplan;budget;01;;3;sonstige Transfererträge;2023;Ergebnis;0.0;HH2025_T1;284

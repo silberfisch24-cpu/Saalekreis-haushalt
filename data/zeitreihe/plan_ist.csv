@@ -1,453 +1,678 @@
 plan;ebene;schluessel;zeile_nr;position;jahr;ansatz_planjahr;beleg_ansatz_planjahr;ansatz_lt_folgeplan;beleg_ansatz_folgeplan;stand_ansatz_planjahr;stand_ansatz_folgeplan;ergebnis_lt_plan;beleg_ergebnis;diff_ergebnis_minus_ansatz_folgeplan
-Ergebnisplan;budget;01;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;1;Steuern und ähnliche Abgaben;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;1;Steuern und ähnliche Abgaben;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;10;Personalaufwendungen;2024;;;3183400.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);3234176.37;HH2026_T1 S. 290;50776.37
+Ergebnisplan;budget;01;10;Personalaufwendungen;2023;;;2930900.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);2969822.36;HH2025_T1 S. 284;38922.36
+Ergebnisplan;budget;01;10;Personalaufwendungen;2024;3183400.0;HH2024_KF S. 274;3183400.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);3234176.37;HH2026_T1 S. 290;50776.37
 Ergebnisplan;budget;01;10;Personalaufwendungen;2025;3676400.0;HH2025_T1 S. 284;3379100.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);3329550.44;HH2027_T1 S. 282;-49549.56
-Ergebnisplan;budget;01;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;290700.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);167596.71;HH2026_T1 S. 290;-123103.29
+Ergebnisplan;budget;01;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;225700.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);233438.61;HH2025_T1 S. 284;7738.61
+Ergebnisplan;budget;01;12;Aufwendungen für Sach- und Dienstleistungen;2024;290700.0;HH2024_KF S. 274;290700.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);167596.71;HH2026_T1 S. 290;-123103.29
 Ergebnisplan;budget;01;12;Aufwendungen für Sach- und Dienstleistungen;2025;368000.0;HH2025_T1 S. 284;254300.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);179929.84;HH2027_T1 S. 282;-74370.16
-Ergebnisplan;budget;01;13;Transferaufwendungen;2024;;;3000.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1000.0;HH2026_T1 S. 290;-2000.0
+Ergebnisplan;budget;01;13;Transferaufwendungen;2023;;;3000.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1000.0;HH2025_T1 S. 284;-2000.0
+Ergebnisplan;budget;01;13;Transferaufwendungen;2024;3000.0;HH2024_KF S. 274;3000.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1000.0;HH2026_T1 S. 290;-2000.0
 Ergebnisplan;budget;01;13;Transferaufwendungen;2025;2003000.0;HH2025_T1 S. 284;4503000.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2011600.0;HH2027_T1 S. 282;-2491400.0
-Ergebnisplan;budget;01;14;sonstige ordentliche Aufwendungen;2024;;;670700.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);736048.06;HH2026_T1 S. 290;65348.06
+Ergebnisplan;budget;01;14;sonstige ordentliche Aufwendungen;2023;;;560400.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);510160.82;HH2025_T1 S. 284;-50239.18
+Ergebnisplan;budget;01;14;sonstige ordentliche Aufwendungen;2024;670700.0;HH2024_KF S. 274;670700.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);736048.06;HH2026_T1 S. 290;65348.06
 Ergebnisplan;budget;01;14;sonstige ordentliche Aufwendungen;2025;672900.0;HH2025_T1 S. 284;668900.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);615847.33;HH2027_T1 S. 282;-53052.67
-Ergebnisplan;budget;01;15;Zinsen und sonstige Finanzaufwendungen;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;15;Zinsen und sonstige Finanzaufwendungen;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;15;Zinsen und sonstige Finanzaufwendungen;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;15;Zinsen und sonstige Finanzaufwendungen;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;16;bilanzielle Abschreibungen;2024;;;11000.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);14322.0;HH2026_T1 S. 290;3322.0
+Ergebnisplan;budget;01;16;bilanzielle Abschreibungen;2023;;;16500.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);16962.93;HH2025_T1 S. 284;462.93
+Ergebnisplan;budget;01;16;bilanzielle Abschreibungen;2024;11000.0;HH2024_KF S. 274;11000.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);14322.0;HH2026_T1 S. 290;3322.0
 Ergebnisplan;budget;01;16;bilanzielle Abschreibungen;2025;16600.0;HH2025_T1 S. 284;16600.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);12390.08;HH2027_T1 S. 282;-4209.92
-Ergebnisplan;budget;01;17;Ordentliche Aufwendungen;2024;;;4158800.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4153143.14;HH2026_T1 S. 290;-5656.86
+Ergebnisplan;budget;01;17;Ordentliche Aufwendungen;2023;;;3736500.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);3731384.72;HH2025_T1 S. 284;-5115.28
+Ergebnisplan;budget;01;17;Ordentliche Aufwendungen;2024;4158800.0;HH2024_KF S. 274;4158800.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4153143.14;HH2026_T1 S. 290;-5656.86
 Ergebnisplan;budget;01;17;Ordentliche Aufwendungen;2025;6736900.0;HH2025_T1 S. 284;8821900.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);6149317.69;HH2027_T1 S. 282;-2672582.31
-Ergebnisplan;budget;01;18;Ordentliches Ergebnis;2024;;;-3856800.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-3760629.58;HH2026_T1 S. 290;96170.42
+Ergebnisplan;budget;01;18;Ordentliches Ergebnis;2023;;;-3319300.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-3300245.52;HH2025_T1 S. 284;19054.48
+Ergebnisplan;budget;01;18;Ordentliches Ergebnis;2024;-3856800.0;HH2024_KF S. 274;-3856800.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-3760629.58;HH2026_T1 S. 290;96170.42
 Ergebnisplan;budget;01;18;Ordentliches Ergebnis;2025;-6419900.0;HH2025_T1 S. 284;-8504900.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-5835756.94;HH2027_T1 S. 282;2669143.06
-Ergebnisplan;budget;01;19;Außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;19;Außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;19;Außerordentliche Erträge;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;19;Außerordentliche Erträge;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;2;Zuwendungen und allgemeine Umlagen;2024;;;80000.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);22622.94;HH2026_T1 S. 290;-57377.06
+Ergebnisplan;budget;01;2;Zuwendungen und allgemeine Umlagen;2023;;;80000.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);108785.98;HH2025_T1 S. 284;28785.98
+Ergebnisplan;budget;01;2;Zuwendungen und allgemeine Umlagen;2024;80000.0;HH2024_KF S. 274;80000.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);22622.94;HH2026_T1 S. 290;-57377.06
 Ergebnisplan;budget;01;2;Zuwendungen und allgemeine Umlagen;2025;80000.0;HH2025_T1 S. 284;80000.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);44776.51;HH2027_T1 S. 282;-35223.49
-Ergebnisplan;budget;01;20;Außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;20;Außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;20;Außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;20;Außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;;;-3856800.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-3760629.58;HH2026_T1 S. 290;96170.42
+Ergebnisplan;budget;01;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;;;-3319300.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-3300245.52;HH2025_T1 S. 284;19054.48
+Ergebnisplan;budget;01;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;-3856800.0;HH2024_KF S. 274;-3856800.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-3760629.58;HH2026_T1 S. 290;96170.42
 Ergebnisplan;budget;01;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;-6419900.0;HH2025_T1 S. 284;-8504900.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-5835756.94;HH2027_T1 S. 282;2669143.06
-Ergebnisplan;budget;01;23;Erträge aus internen Leistungsbeziehungen;2024;;;152000.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);149207.08;HH2026_T1 S. 290;-2792.92
+Ergebnisplan;budget;01;23;Erträge aus internen Leistungsbeziehungen;2023;;;134500.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);138815.07;HH2025_T1 S. 284;4315.07
+Ergebnisplan;budget;01;23;Erträge aus internen Leistungsbeziehungen;2024;152000.0;HH2024_KF S. 274;152000.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);149207.08;HH2026_T1 S. 290;-2792.92
 Ergebnisplan;budget;01;23;Erträge aus internen Leistungsbeziehungen;2025;343700.0;HH2025_T1 S. 284;154400.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);145786.87;HH2027_T1 S. 282;-8613.13
-Ergebnisplan;budget;01;24;Aufwendungen aus internen Leistungsbeziehungen;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;24;Aufwendungen aus internen Leistungsbeziehungen;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;24;Aufwendungen aus internen Leistungsbeziehungen;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;24;Aufwendungen aus internen Leistungsbeziehungen;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;25;Ergebnis;2024;;;-3704800.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-3611422.5;HH2026_T1 S. 290;93377.5
+Ergebnisplan;budget;01;25;Ergebnis;2023;;;-3184800.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-3161430.45;HH2025_T1 S. 284;23369.55
+Ergebnisplan;budget;01;25;Ergebnis;2024;-3704800.0;HH2024_KF S. 274;-3704800.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-3611422.5;HH2026_T1 S. 290;93377.5
 Ergebnisplan;budget;01;25;Ergebnis;2025;-6076200.0;HH2025_T1 S. 284;-8350500.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-5689970.07;HH2027_T1 S. 282;2660529.93
-Ergebnisplan;budget;01;3;sonstige Transfererträge;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;3;sonstige Transfererträge;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;3;sonstige Transfererträge;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;3;sonstige Transfererträge;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;4;öffentlich-rechtliche Leistungsentgelte;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;4;öffentlich-rechtliche Leistungsentgelte;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;4;öffentlich-rechtliche Leistungsentgelte;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;4;öffentlich-rechtliche Leistungsentgelte;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1275.0;HH2027_T1 S. 282;1275.0
-Ergebnisplan;budget;01;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;222000.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);104605.32;HH2026_T1 S. 290;-117394.68
+Ergebnisplan;budget;01;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;210000.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);193613.72;HH2025_T1 S. 284;-16386.28
+Ergebnisplan;budget;01;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;222000.0;HH2024_KF S. 274;222000.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);104605.32;HH2026_T1 S. 290;-117394.68
 Ergebnisplan;budget;01;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;237000.0;HH2025_T1 S. 284;237000.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);141246.74;HH2027_T1 S. 282;-95753.26
-Ergebnisplan;budget;01;6;sonstige ordentliche Erträge;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);139022.8;HH2026_T1 S. 290;139022.8
+Ergebnisplan;budget;01;6;sonstige ordentliche Erträge;2023;;;1200.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);2477.0;HH2025_T1 S. 284;1277.0
+Ergebnisplan;budget;01;6;sonstige ordentliche Erträge;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);139022.8;HH2026_T1 S. 290;139022.8
 Ergebnisplan;budget;01;6;sonstige ordentliche Erträge;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;7;Finanzerträge;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);126262.5;HH2026_T1 S. 290;126262.5
+Ergebnisplan;budget;01;7;Finanzerträge;2023;;;126000.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);126262.5;HH2025_T1 S. 284;262.5
+Ergebnisplan;budget;01;7;Finanzerträge;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);126262.5;HH2026_T1 S. 290;126262.5
 Ergebnisplan;budget;01;7;Finanzerträge;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);126262.5;HH2027_T1 S. 282;126262.5
-Ergebnisplan;budget;01;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
+Ergebnisplan;budget;01;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 284;0.0
+Ergebnisplan;budget;01;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 274;0.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 290;0.0
 Ergebnisplan;budget;01;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 284;0.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 282;0.0
-Ergebnisplan;budget;01;9;Ordentliche Erträge;2024;;;302000.0;HH2025_T1 S. 284;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);392513.56;HH2026_T1 S. 290;90513.56
+Ergebnisplan;budget;01;9;Ordentliche Erträge;2023;;;417200.0;HH2024_KF S. 274;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);431139.2;HH2025_T1 S. 284;13939.2
+Ergebnisplan;budget;01;9;Ordentliche Erträge;2024;302000.0;HH2024_KF S. 274;302000.0;HH2025_T1 S. 284;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);392513.56;HH2026_T1 S. 290;90513.56
 Ergebnisplan;budget;01;9;Ordentliche Erträge;2025;317000.0;HH2025_T1 S. 284;317000.0;HH2026_T1 S. 290;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);313560.75;HH2027_T1 S. 282;-3439.25
-Ergebnisplan;budget;02;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;1;Steuern und ähnliche Abgaben;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;1;Steuern und ähnliche Abgaben;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;10;Personalaufwendungen;2024;;;8640900.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10227496.92;HH2026_T1 S. 312;1586596.92
+Ergebnisplan;budget;02;10;Personalaufwendungen;2023;;;8907500.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);7534319.27;HH2025_T1 S. 310;-1373180.73
+Ergebnisplan;budget;02;10;Personalaufwendungen;2024;9562900.0;HH2024_KF S. 278;8640900.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10227496.92;HH2026_T1 S. 312;1586596.92
 Ergebnisplan;budget;02;10;Personalaufwendungen;2025;9702600.0;HH2025_T1 S. 310;11530600.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);11087005.65;HH2027_T1 S. 304;-443594.35
-Ergebnisplan;budget;02;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;4213600.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2920880.07;HH2026_T1 S. 312;-1292719.93
+Ergebnisplan;budget;02;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;3347900.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);2281049.78;HH2025_T1 S. 310;-1066850.22
+Ergebnisplan;budget;02;12;Aufwendungen für Sach- und Dienstleistungen;2024;4253700.0;HH2024_KF S. 278;4213600.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2920880.07;HH2026_T1 S. 312;-1292719.93
 Ergebnisplan;budget;02;12;Aufwendungen für Sach- und Dienstleistungen;2025;4458000.0;HH2025_T1 S. 310;5373100.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2633322.59;HH2027_T1 S. 304;-2739777.41
-Ergebnisplan;budget;02;13;Transferaufwendungen;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;13;Transferaufwendungen;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;13;Transferaufwendungen;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;13;Transferaufwendungen;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;14;sonstige ordentliche Aufwendungen;2024;;;1457900.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1489470.95;HH2026_T1 S. 312;31570.95
+Ergebnisplan;budget;02;14;sonstige ordentliche Aufwendungen;2023;;;1637900.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1153338.75;HH2025_T1 S. 310;-484561.25
+Ergebnisplan;budget;02;14;sonstige ordentliche Aufwendungen;2024;1809900.0;HH2024_KF S. 278;1457900.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1489470.95;HH2026_T1 S. 312;31570.95
 Ergebnisplan;budget;02;14;sonstige ordentliche Aufwendungen;2025;1080600.0;HH2025_T1 S. 310;1313500.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1123637.92;HH2027_T1 S. 304;-189862.08
-Ergebnisplan;budget;02;15;Zinsen und sonstige Finanzaufwendungen;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;15;Zinsen und sonstige Finanzaufwendungen;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;15;Zinsen und sonstige Finanzaufwendungen;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;15;Zinsen und sonstige Finanzaufwendungen;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;16;bilanzielle Abschreibungen;2024;;;884200.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);803521.2;HH2026_T1 S. 312;-80678.8
+Ergebnisplan;budget;02;16;bilanzielle Abschreibungen;2023;;;964800.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);858405.1;HH2025_T1 S. 310;-106394.9
+Ergebnisplan;budget;02;16;bilanzielle Abschreibungen;2024;887100.0;HH2024_KF S. 278;884200.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);803521.2;HH2026_T1 S. 312;-80678.8
 Ergebnisplan;budget;02;16;bilanzielle Abschreibungen;2025;846900.0;HH2025_T1 S. 310;848100.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);758856.22;HH2027_T1 S. 304;-89243.78
-Ergebnisplan;budget;02;17;Ordentliche Aufwendungen;2024;;;15196600.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);15441369.14;HH2026_T1 S. 312;244769.14
+Ergebnisplan;budget;02;17;Ordentliche Aufwendungen;2023;;;14858100.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);11827112.9;HH2025_T1 S. 310;-3030987.1
+Ergebnisplan;budget;02;17;Ordentliche Aufwendungen;2024;16513600.0;HH2024_KF S. 278;15196600.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);15441369.14;HH2026_T1 S. 312;244769.14
 Ergebnisplan;budget;02;17;Ordentliche Aufwendungen;2025;16088100.0;HH2025_T1 S. 310;19065300.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);15602822.38;HH2027_T1 S. 304;-3462477.62
-Ergebnisplan;budget;02;18;Ordentliches Ergebnis;2024;;;-14764700.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-14341077.81;HH2026_T1 S. 312;423622.19
+Ergebnisplan;budget;02;18;Ordentliches Ergebnis;2023;;;-14376900.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-11282373.19;HH2025_T1 S. 310;3094526.81
+Ergebnisplan;budget;02;18;Ordentliches Ergebnis;2024;-16081300.0;HH2024_KF S. 278;-14764700.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-14341077.81;HH2026_T1 S. 312;423622.19
 Ergebnisplan;budget;02;18;Ordentliches Ergebnis;2025;-15581100.0;HH2025_T1 S. 310;-18078500.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-14418498.06;HH2027_T1 S. 304;3660001.94
-Ergebnisplan;budget;02;19;Außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;19;Außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;19;Außerordentliche Erträge;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;19;Außerordentliche Erträge;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;2;Zuwendungen und allgemeine Umlagen;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4864.28;HH2026_T1 S. 312;4864.28
+Ergebnisplan;budget;02;2;Zuwendungen und allgemeine Umlagen;2023;;;6400.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);10597.63;HH2025_T1 S. 310;4197.63
+Ergebnisplan;budget;02;2;Zuwendungen und allgemeine Umlagen;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4864.28;HH2026_T1 S. 312;4864.28
 Ergebnisplan;budget;02;2;Zuwendungen und allgemeine Umlagen;2025;0.0;HH2025_T1 S. 310;200.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);6952.27;HH2027_T1 S. 304;6752.27
-Ergebnisplan;budget;02;20;Außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;20;Außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;20;Außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;20;Außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;;;-14764700.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-14341077.81;HH2026_T1 S. 312;423622.19
+Ergebnisplan;budget;02;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;;;-14376900.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-11282373.19;HH2025_T1 S. 310;3094526.81
+Ergebnisplan;budget;02;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;-16081300.0;HH2024_KF S. 278;-14764700.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-14341077.81;HH2026_T1 S. 312;423622.19
 Ergebnisplan;budget;02;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;-15581100.0;HH2025_T1 S. 310;-18078500.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-14418498.06;HH2027_T1 S. 304;3660001.94
-Ergebnisplan;budget;02;23;Erträge aus internen Leistungsbeziehungen;2024;;;669500.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);623900.44;HH2026_T1 S. 312;-45599.56
+Ergebnisplan;budget;02;23;Erträge aus internen Leistungsbeziehungen;2023;;;624000.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);581144.11;HH2025_T1 S. 310;-42855.89
+Ergebnisplan;budget;02;23;Erträge aus internen Leistungsbeziehungen;2024;721400.0;HH2024_KF S. 278;669500.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);623900.44;HH2026_T1 S. 312;-45599.56
 Ergebnisplan;budget;02;23;Erträge aus internen Leistungsbeziehungen;2025;722000.0;HH2025_T1 S. 310;911300.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);750802.24;HH2027_T1 S. 304;-160497.76
-Ergebnisplan;budget;02;24;Aufwendungen aus internen Leistungsbeziehungen;2024;;;2200.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);993.8;HH2026_T1 S. 312;-1206.2
+Ergebnisplan;budget;02;24;Aufwendungen aus internen Leistungsbeziehungen;2023;;;1800.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1277.55;HH2025_T1 S. 310;-522.45
+Ergebnisplan;budget;02;24;Aufwendungen aus internen Leistungsbeziehungen;2024;2200.0;HH2024_KF S. 278;2200.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);993.8;HH2026_T1 S. 312;-1206.2
 Ergebnisplan;budget;02;24;Aufwendungen aus internen Leistungsbeziehungen;2025;2600.0;HH2025_T1 S. 310;2600.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;-2600.0
-Ergebnisplan;budget;02;25;Ergebnis;2024;;;-14097400.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-13718171.17;HH2026_T1 S. 312;379228.83
+Ergebnisplan;budget;02;25;Ergebnis;2023;;;-13754700.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-10702506.63;HH2025_T1 S. 310;3052193.37
+Ergebnisplan;budget;02;25;Ergebnis;2024;-15362100.0;HH2024_KF S. 278;-14097400.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-13718171.17;HH2026_T1 S. 312;379228.83
 Ergebnisplan;budget;02;25;Ergebnis;2025;-14861700.0;HH2025_T1 S. 310;-17169800.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-13667695.82;HH2027_T1 S. 304;3502104.18
-Ergebnisplan;budget;02;3;sonstige Transfererträge;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;3;sonstige Transfererträge;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;3;sonstige Transfererträge;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;3;sonstige Transfererträge;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;4;öffentlich-rechtliche Leistungsentgelte;2024;;;500.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);295165.12;HH2026_T1 S. 312;294665.12
+Ergebnisplan;budget;02;4;öffentlich-rechtliche Leistungsentgelte;2023;;;1000.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);3724.22;HH2025_T1 S. 310;2724.22
+Ergebnisplan;budget;02;4;öffentlich-rechtliche Leistungsentgelte;2024;900.0;HH2024_KF S. 278;500.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);295165.12;HH2026_T1 S. 312;294665.12
 Ergebnisplan;budget;02;4;öffentlich-rechtliche Leistungsentgelte;2025;400.0;HH2025_T1 S. 310;304400.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);284513.32;HH2027_T1 S. 304;-19886.68
-Ergebnisplan;budget;02;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;288200.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);404455.22;HH2026_T1 S. 312;116255.22
+Ergebnisplan;budget;02;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;294600.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);323569.27;HH2025_T1 S. 310;28969.27
+Ergebnisplan;budget;02;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;288200.0;HH2024_KF S. 278;288200.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);404455.22;HH2026_T1 S. 312;116255.22
 Ergebnisplan;budget;02;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;324400.0;HH2025_T1 S. 310;362600.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);533797.51;HH2027_T1 S. 304;171197.51
-Ergebnisplan;budget;02;6;sonstige ordentliche Erträge;2024;;;143200.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);395806.71;HH2026_T1 S. 312;252606.71
+Ergebnisplan;budget;02;6;sonstige ordentliche Erträge;2023;;;179200.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);206848.59;HH2025_T1 S. 310;27648.59
+Ergebnisplan;budget;02;6;sonstige ordentliche Erträge;2024;143200.0;HH2024_KF S. 278;143200.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);395806.71;HH2026_T1 S. 312;252606.71
 Ergebnisplan;budget;02;6;sonstige ordentliche Erträge;2025;182200.0;HH2025_T1 S. 310;319600.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);359061.22;HH2027_T1 S. 304;39461.22
-Ergebnisplan;budget;02;7;Finanzerträge;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;7;Finanzerträge;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;7;Finanzerträge;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;7;Finanzerträge;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
+Ergebnisplan;budget;02;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 310;0.0
+Ergebnisplan;budget;02;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 278;0.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 312;0.0
 Ergebnisplan;budget;02;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 310;0.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 304;0.0
-Ergebnisplan;budget;02;9;Ordentliche Erträge;2024;;;431900.0;HH2025_T1 S. 310;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1100291.33;HH2026_T1 S. 312;668391.33
+Ergebnisplan;budget;02;9;Ordentliche Erträge;2023;;;481200.0;HH2024_KF S. 278;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);544739.71;HH2025_T1 S. 310;63539.71
+Ergebnisplan;budget;02;9;Ordentliche Erträge;2024;432300.0;HH2024_KF S. 278;431900.0;HH2025_T1 S. 310;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1100291.33;HH2026_T1 S. 312;668391.33
 Ergebnisplan;budget;02;9;Ordentliche Erträge;2025;507000.0;HH2025_T1 S. 310;986800.0;HH2026_T1 S. 312;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1184324.32;HH2027_T1 S. 304;197524.32
-Ergebnisplan;budget;03;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
+Ergebnisplan;budget;03;1;Steuern und ähnliche Abgaben;2023;;;0.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 340;0.0
+Ergebnisplan;budget;03;1;Steuern und ähnliche Abgaben;2024;0.0;HH2024_KF S. 282;0.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
 Ergebnisplan;budget;03;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 340;0.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 350;0.0
-Ergebnisplan;budget;03;10;Personalaufwendungen;2024;;;7421500.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5996803.58;HH2026_T1 S. 358;-1424696.42
+Ergebnisplan;budget;03;10;Personalaufwendungen;2023;;;7518300.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);7046323.87;HH2025_T1 S. 340;-471976.13
+Ergebnisplan;budget;03;10;Personalaufwendungen;2024;7421500.0;HH2024_KF S. 282;7421500.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5996803.58;HH2026_T1 S. 358;-1424696.42
 Ergebnisplan;budget;03;10;Personalaufwendungen;2025;7462900.0;HH2025_T1 S. 340;5932200.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);6264731.06;HH2027_T1 S. 350;332531.06
-Ergebnisplan;budget;03;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
+Ergebnisplan;budget;03;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 340;0.0
+Ergebnisplan;budget;03;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 282;0.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
 Ergebnisplan;budget;03;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 340;0.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);12704.84;HH2027_T1 S. 350;12704.84
-Ergebnisplan;budget;03;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;1176400.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1193335.15;HH2026_T1 S. 358;16935.15
+Ergebnisplan;budget;03;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;996900.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1101965.65;HH2025_T1 S. 340;105065.65
+Ergebnisplan;budget;03;12;Aufwendungen für Sach- und Dienstleistungen;2024;1176400.0;HH2024_KF S. 282;1176400.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1193335.15;HH2026_T1 S. 358;16935.15
 Ergebnisplan;budget;03;12;Aufwendungen für Sach- und Dienstleistungen;2025;1168300.0;HH2025_T1 S. 340;1166900.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1135184.5;HH2027_T1 S. 350;-31715.5
-Ergebnisplan;budget;03;13;Transferaufwendungen;2024;;;71400.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);123079.23;HH2026_T1 S. 358;51679.23
+Ergebnisplan;budget;03;13;Transferaufwendungen;2023;;;65300.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);72015.81;HH2025_T1 S. 340;6715.81
+Ergebnisplan;budget;03;13;Transferaufwendungen;2024;71400.0;HH2024_KF S. 282;71400.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);123079.23;HH2026_T1 S. 358;51679.23
 Ergebnisplan;budget;03;13;Transferaufwendungen;2025;83200.0;HH2025_T1 S. 340;83200.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);129574.64;HH2027_T1 S. 350;46374.64
-Ergebnisplan;budget;03;14;sonstige ordentliche Aufwendungen;2024;;;1258000.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1195797.01;HH2026_T1 S. 358;-62202.99
+Ergebnisplan;budget;03;14;sonstige ordentliche Aufwendungen;2023;;;1245100.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1191035.09;HH2025_T1 S. 340;-54064.91
+Ergebnisplan;budget;03;14;sonstige ordentliche Aufwendungen;2024;1258000.0;HH2024_KF S. 282;1258000.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1195797.01;HH2026_T1 S. 358;-62202.99
 Ergebnisplan;budget;03;14;sonstige ordentliche Aufwendungen;2025;1304300.0;HH2025_T1 S. 340;1075400.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1256810.24;HH2027_T1 S. 350;181410.24
-Ergebnisplan;budget;03;15;Zinsen und sonstige Finanzaufwendungen;2024;;;1600.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);9077.43;HH2026_T1 S. 358;7477.43
+Ergebnisplan;budget;03;15;Zinsen und sonstige Finanzaufwendungen;2023;;;1000.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);247198.8;HH2025_T1 S. 340;246198.8
+Ergebnisplan;budget;03;15;Zinsen und sonstige Finanzaufwendungen;2024;1600.0;HH2024_KF S. 282;1600.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);9077.43;HH2026_T1 S. 358;7477.43
 Ergebnisplan;budget;03;15;Zinsen und sonstige Finanzaufwendungen;2025;6000.0;HH2025_T1 S. 340;6000.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);52323.67;HH2027_T1 S. 350;46323.67
-Ergebnisplan;budget;03;16;bilanzielle Abschreibungen;2024;;;556000.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);364595.15;HH2026_T1 S. 358;-191404.85
+Ergebnisplan;budget;03;16;bilanzielle Abschreibungen;2023;;;416000.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);359271.48;HH2025_T1 S. 340;-56728.52
+Ergebnisplan;budget;03;16;bilanzielle Abschreibungen;2024;556000.0;HH2024_KF S. 282;556000.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);364595.15;HH2026_T1 S. 358;-191404.85
 Ergebnisplan;budget;03;16;bilanzielle Abschreibungen;2025;730600.0;HH2025_T1 S. 340;729400.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);463371.07;HH2027_T1 S. 350;-266028.93
-Ergebnisplan;budget;03;17;Ordentliche Aufwendungen;2024;;;10484900.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);8882687.55;HH2026_T1 S. 358;-1602212.45
+Ergebnisplan;budget;03;17;Ordentliche Aufwendungen;2023;;;10242600.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);10017810.7;HH2025_T1 S. 340;-224789.3
+Ergebnisplan;budget;03;17;Ordentliche Aufwendungen;2024;10484900.0;HH2024_KF S. 282;10484900.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);8882687.55;HH2026_T1 S. 358;-1602212.45
 Ergebnisplan;budget;03;17;Ordentliche Aufwendungen;2025;10755300.0;HH2025_T1 S. 340;8993100.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);9314700.02;HH2027_T1 S. 350;321600.02
-Ergebnisplan;budget;03;18;Ordentliches Ergebnis;2024;;;-5506400.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4284061.58;HH2026_T1 S. 358;1222338.42
+Ergebnisplan;budget;03;18;Ordentliches Ergebnis;2023;;;-5525600.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-5135909.69;HH2025_T1 S. 340;389690.31
+Ergebnisplan;budget;03;18;Ordentliches Ergebnis;2024;-5506400.0;HH2024_KF S. 282;-5506400.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4284061.58;HH2026_T1 S. 358;1222338.42
 Ergebnisplan;budget;03;18;Ordentliches Ergebnis;2025;-5507700.0;HH2025_T1 S. 340;-4225300.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-4701515.53;HH2027_T1 S. 350;-476215.53
-Ergebnisplan;budget;03;19;Außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
+Ergebnisplan;budget;03;19;Außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 340;0.0
+Ergebnisplan;budget;03;19;Außerordentliche Erträge;2024;0.0;HH2024_KF S. 282;0.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
 Ergebnisplan;budget;03;19;Außerordentliche Erträge;2025;0.0;HH2025_T1 S. 340;0.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 350;0.0
-Ergebnisplan;budget;03;2;Zuwendungen und allgemeine Umlagen;2024;;;127100.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);184437.06;HH2026_T1 S. 358;57337.06
+Ergebnisplan;budget;03;2;Zuwendungen und allgemeine Umlagen;2023;;;121600.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);135986.7;HH2025_T1 S. 340;14386.7
+Ergebnisplan;budget;03;2;Zuwendungen und allgemeine Umlagen;2024;127100.0;HH2024_KF S. 282;127100.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);184437.06;HH2026_T1 S. 358;57337.06
 Ergebnisplan;budget;03;2;Zuwendungen und allgemeine Umlagen;2025;137000.0;HH2025_T1 S. 340;136800.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);181117.93;HH2027_T1 S. 350;44317.93
-Ergebnisplan;budget;03;20;Außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
+Ergebnisplan;budget;03;20;Außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 340;0.0
+Ergebnisplan;budget;03;20;Außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 282;0.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
 Ergebnisplan;budget;03;20;Außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 340;0.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 350;0.0
-Ergebnisplan;budget;03;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
+Ergebnisplan;budget;03;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 340;0.0
+Ergebnisplan;budget;03;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 282;0.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
 Ergebnisplan;budget;03;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 340;0.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 350;0.0
-Ergebnisplan;budget;03;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;;;-5506400.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4284061.58;HH2026_T1 S. 358;1222338.42
+Ergebnisplan;budget;03;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;;;-5525600.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-5135909.69;HH2025_T1 S. 340;389690.31
+Ergebnisplan;budget;03;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;-5506400.0;HH2024_KF S. 282;-5506400.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4284061.58;HH2026_T1 S. 358;1222338.42
 Ergebnisplan;budget;03;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;-5507700.0;HH2025_T1 S. 340;-4225300.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-4701515.53;HH2027_T1 S. 350;-476215.53
-Ergebnisplan;budget;03;23;Erträge aus internen Leistungsbeziehungen;2024;;;0.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
+Ergebnisplan;budget;03;23;Erträge aus internen Leistungsbeziehungen;2023;;;0.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 340;0.0
+Ergebnisplan;budget;03;23;Erträge aus internen Leistungsbeziehungen;2024;0.0;HH2024_KF S. 282;0.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
 Ergebnisplan;budget;03;23;Erträge aus internen Leistungsbeziehungen;2025;0.0;HH2025_T1 S. 340;0.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 350;0.0
-Ergebnisplan;budget;03;24;Aufwendungen aus internen Leistungsbeziehungen;2024;;;108200.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);104238.27;HH2026_T1 S. 358;-3961.73
+Ergebnisplan;budget;03;24;Aufwendungen aus internen Leistungsbeziehungen;2023;;;99500.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);95187.57;HH2025_T1 S. 340;-4312.43
+Ergebnisplan;budget;03;24;Aufwendungen aus internen Leistungsbeziehungen;2024;108200.0;HH2024_KF S. 282;108200.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);104238.27;HH2026_T1 S. 358;-3961.73
 Ergebnisplan;budget;03;24;Aufwendungen aus internen Leistungsbeziehungen;2025;131500.0;HH2025_T1 S. 340;131500.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);113779.61;HH2027_T1 S. 350;-17720.39
-Ergebnisplan;budget;03;25;Ergebnis;2024;;;-5614600.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4388299.85;HH2026_T1 S. 358;1226300.15
+Ergebnisplan;budget;03;25;Ergebnis;2023;;;-5625100.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-5231097.26;HH2025_T1 S. 340;394002.74
+Ergebnisplan;budget;03;25;Ergebnis;2024;-5614600.0;HH2024_KF S. 282;-5614600.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4388299.85;HH2026_T1 S. 358;1226300.15
 Ergebnisplan;budget;03;25;Ergebnis;2025;-5639200.0;HH2025_T1 S. 340;-4356800.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-4815295.14;HH2027_T1 S. 350;-458495.14
-Ergebnisplan;budget;03;3;sonstige Transfererträge;2024;;;0.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
+Ergebnisplan;budget;03;3;sonstige Transfererträge;2023;;;0.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 340;0.0
+Ergebnisplan;budget;03;3;sonstige Transfererträge;2024;0.0;HH2024_KF S. 282;0.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
 Ergebnisplan;budget;03;3;sonstige Transfererträge;2025;0.0;HH2025_T1 S. 340;0.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 350;0.0
-Ergebnisplan;budget;03;4;öffentlich-rechtliche Leistungsentgelte;2024;;;2621500.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2512238.65;HH2026_T1 S. 358;-109261.35
+Ergebnisplan;budget;03;4;öffentlich-rechtliche Leistungsentgelte;2023;;;2475900.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);2526340.67;HH2025_T1 S. 340;50440.67
+Ergebnisplan;budget;03;4;öffentlich-rechtliche Leistungsentgelte;2024;2621500.0;HH2024_KF S. 282;2621500.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2512238.65;HH2026_T1 S. 358;-109261.35
 Ergebnisplan;budget;03;4;öffentlich-rechtliche Leistungsentgelte;2025;2798000.0;HH2025_T1 S. 340;2494000.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2529990.08;HH2027_T1 S. 350;35990.08
-Ergebnisplan;budget;03;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;1810600.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1559627.98;HH2026_T1 S. 358;-250972.02
+Ergebnisplan;budget;03;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;1597700.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1554048.48;HH2025_T1 S. 340;-43651.52
+Ergebnisplan;budget;03;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;1810600.0;HH2024_KF S. 282;1810600.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1559627.98;HH2026_T1 S. 358;-250972.02
 Ergebnisplan;budget;03;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;1775000.0;HH2025_T1 S. 340;1736800.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1714841.86;HH2027_T1 S. 350;-21958.14
-Ergebnisplan;budget;03;6;sonstige ordentliche Erträge;2024;;;419300.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);342322.28;HH2026_T1 S. 358;-76977.72
+Ergebnisplan;budget;03;6;sonstige ordentliche Erträge;2023;;;521800.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);665525.16;HH2025_T1 S. 340;143725.16
+Ergebnisplan;budget;03;6;sonstige ordentliche Erträge;2024;419300.0;HH2024_KF S. 282;419300.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);342322.28;HH2026_T1 S. 358;-76977.72
 Ergebnisplan;budget;03;6;sonstige ordentliche Erträge;2025;537600.0;HH2025_T1 S. 340;400200.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);187234.62;HH2027_T1 S. 350;-212965.38
-Ergebnisplan;budget;03;7;Finanzerträge;2024;;;0.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
+Ergebnisplan;budget;03;7;Finanzerträge;2023;;;0.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 340;0.0
+Ergebnisplan;budget;03;7;Finanzerträge;2024;0.0;HH2024_KF S. 282;0.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
 Ergebnisplan;budget;03;7;Finanzerträge;2025;0.0;HH2025_T1 S. 340;0.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 350;0.0
-Ergebnisplan;budget;03;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
+Ergebnisplan;budget;03;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 340;0.0
+Ergebnisplan;budget;03;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 282;0.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 358;0.0
 Ergebnisplan;budget;03;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 340;0.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 350;0.0
-Ergebnisplan;budget;03;9;Ordentliche Erträge;2024;;;4978500.0;HH2025_T1 S. 340;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4598625.97;HH2026_T1 S. 358;-379874.03
+Ergebnisplan;budget;03;9;Ordentliche Erträge;2023;;;4717000.0;HH2024_KF S. 282;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);4881901.01;HH2025_T1 S. 340;164901.01
+Ergebnisplan;budget;03;9;Ordentliche Erträge;2024;4978500.0;HH2024_KF S. 282;4978500.0;HH2025_T1 S. 340;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4598625.97;HH2026_T1 S. 358;-379874.03
 Ergebnisplan;budget;03;9;Ordentliche Erträge;2025;5247600.0;HH2025_T1 S. 340;4767800.0;HH2026_T1 S. 358;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);4613184.49;HH2027_T1 S. 350;-154615.51
-Ergebnisplan;budget;04;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;1;Steuern und ähnliche Abgaben;2023;;;0.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;0.0
+Ergebnisplan;budget;04;1;Steuern und ähnliche Abgaben;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;10;Personalaufwendungen;2024;;;10854100.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10881814.09;HH2026_T1 S. 378;27714.09
+Ergebnisplan;budget;04;10;Personalaufwendungen;2023;;;10026800.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);9941467.4;HH2025_T1 S. 370;-85332.6
+Ergebnisplan;budget;04;10;Personalaufwendungen;2024;10854100.0;HH2024_KF S. 288;10854100.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10881814.09;HH2026_T1 S. 378;27714.09
 Ergebnisplan;budget;04;10;Personalaufwendungen;2025;11572200.0;HH2025_T1 S. 370;11572200.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);8119064.25;HH2027_T1 S. 370;-3453135.75
-Ergebnisplan;budget;04;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;0.0
+Ergebnisplan;budget;04;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;12848100.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);12873425.44;HH2026_T1 S. 378;25325.44
+Ergebnisplan;budget;04;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;10774900.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);7843768.86;HH2025_T1 S. 370;-2931131.14
+Ergebnisplan;budget;04;12;Aufwendungen für Sach- und Dienstleistungen;2024;12848100.0;HH2024_KF S. 288;12848100.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);12873425.44;HH2026_T1 S. 378;25325.44
 Ergebnisplan;budget;04;12;Aufwendungen für Sach- und Dienstleistungen;2025;16681600.0;HH2025_T1 S. 370;16916600.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);15741808.16;HH2027_T1 S. 370;-1174791.84
-Ergebnisplan;budget;04;13;Transferaufwendungen;2024;;;22300.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);25316.44;HH2026_T1 S. 378;3016.44
+Ergebnisplan;budget;04;13;Transferaufwendungen;2023;;;13900.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);5000.0;HH2025_T1 S. 370;-8900.0
+Ergebnisplan;budget;04;13;Transferaufwendungen;2024;22300.0;HH2024_KF S. 288;22300.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);25316.44;HH2026_T1 S. 378;3016.44
 Ergebnisplan;budget;04;13;Transferaufwendungen;2025;24400.0;HH2025_T1 S. 370;24400.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);24400.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;14;sonstige ordentliche Aufwendungen;2024;;;13772800.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);11726939.17;HH2026_T1 S. 378;-2045860.83
+Ergebnisplan;budget;04;14;sonstige ordentliche Aufwendungen;2023;;;12048200.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);12473344.0;HH2025_T1 S. 370;425144.0
+Ergebnisplan;budget;04;14;sonstige ordentliche Aufwendungen;2024;13772800.0;HH2024_KF S. 288;13772800.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);11726939.17;HH2026_T1 S. 378;-2045860.83
 Ergebnisplan;budget;04;14;sonstige ordentliche Aufwendungen;2025;12963800.0;HH2025_T1 S. 370;12963800.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);12866778.35;HH2027_T1 S. 370;-97021.65
-Ergebnisplan;budget;04;15;Zinsen und sonstige Finanzaufwendungen;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;15;Zinsen und sonstige Finanzaufwendungen;2023;;;0.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;0.0
+Ergebnisplan;budget;04;15;Zinsen und sonstige Finanzaufwendungen;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;15;Zinsen und sonstige Finanzaufwendungen;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;16;bilanzielle Abschreibungen;2024;;;5632400.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5483260.17;HH2026_T1 S. 378;-149139.83
+Ergebnisplan;budget;04;16;bilanzielle Abschreibungen;2023;;;5191800.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);5010165.17;HH2025_T1 S. 370;-181634.83
+Ergebnisplan;budget;04;16;bilanzielle Abschreibungen;2024;5632400.0;HH2024_KF S. 288;5632400.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5483260.17;HH2026_T1 S. 378;-149139.83
 Ergebnisplan;budget;04;16;bilanzielle Abschreibungen;2025;6710700.0;HH2025_T1 S. 370;6710700.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);6278455.91;HH2027_T1 S. 370;-432244.09
-Ergebnisplan;budget;04;17;Ordentliche Aufwendungen;2024;;;43129700.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);40990755.31;HH2026_T1 S. 378;-2138944.69
+Ergebnisplan;budget;04;17;Ordentliche Aufwendungen;2023;;;38055600.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);35273745.43;HH2025_T1 S. 370;-2781854.57
+Ergebnisplan;budget;04;17;Ordentliche Aufwendungen;2024;43129700.0;HH2024_KF S. 288;43129700.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);40990755.31;HH2026_T1 S. 378;-2138944.69
 Ergebnisplan;budget;04;17;Ordentliche Aufwendungen;2025;47952700.0;HH2025_T1 S. 370;48187700.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);43030506.67;HH2027_T1 S. 370;-5157193.33
-Ergebnisplan;budget;04;18;Ordentliches Ergebnis;2024;;;-38703000.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-35973873.4;HH2026_T1 S. 378;2729126.6
+Ergebnisplan;budget;04;18;Ordentliches Ergebnis;2023;;;-33909400.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-30858560.64;HH2025_T1 S. 370;3050839.36
+Ergebnisplan;budget;04;18;Ordentliches Ergebnis;2024;-38703000.0;HH2024_KF S. 288;-38703000.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-35973873.4;HH2026_T1 S. 378;2729126.6
 Ergebnisplan;budget;04;18;Ordentliches Ergebnis;2025;-43039300.0;HH2025_T1 S. 370;-43274300.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-38460086.81;HH2027_T1 S. 370;4814213.19
-Ergebnisplan;budget;04;19;Außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;19;Außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;0.0
+Ergebnisplan;budget;04;19;Außerordentliche Erträge;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;19;Außerordentliche Erträge;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;2;Zuwendungen und allgemeine Umlagen;2024;;;749700.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1019611.87;HH2026_T1 S. 378;269911.87
+Ergebnisplan;budget;04;2;Zuwendungen und allgemeine Umlagen;2023;;;766300.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);815503.14;HH2025_T1 S. 370;49203.14
+Ergebnisplan;budget;04;2;Zuwendungen und allgemeine Umlagen;2024;749700.0;HH2024_KF S. 288;749700.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1019611.87;HH2026_T1 S. 378;269911.87
 Ergebnisplan;budget;04;2;Zuwendungen und allgemeine Umlagen;2025;577300.0;HH2025_T1 S. 370;577300.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);201120.2;HH2027_T1 S. 370;-376179.8
-Ergebnisplan;budget;04;20;Außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;20;Außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;0.0
+Ergebnisplan;budget;04;20;Außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;20;Außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;0.0
+Ergebnisplan;budget;04;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;;;-38703000.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-35973873.4;HH2026_T1 S. 378;2729126.6
+Ergebnisplan;budget;04;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;;;-33909400.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-30858560.64;HH2025_T1 S. 370;3050839.36
+Ergebnisplan;budget;04;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;-38703000.0;HH2024_KF S. 288;-38703000.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-35973873.4;HH2026_T1 S. 378;2729126.6
 Ergebnisplan;budget;04;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;-43039300.0;HH2025_T1 S. 370;-43274300.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-38460086.81;HH2027_T1 S. 370;4814213.19
-Ergebnisplan;budget;04;23;Erträge aus internen Leistungsbeziehungen;2024;;;50900.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);69162.65;HH2026_T1 S. 378;18262.65
+Ergebnisplan;budget;04;23;Erträge aus internen Leistungsbeziehungen;2023;;;46900.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);37332.15;HH2025_T1 S. 370;-9567.85
+Ergebnisplan;budget;04;23;Erträge aus internen Leistungsbeziehungen;2024;50900.0;HH2024_KF S. 288;50900.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);69162.65;HH2026_T1 S. 378;18262.65
 Ergebnisplan;budget;04;23;Erträge aus internen Leistungsbeziehungen;2025;50100.0;HH2025_T1 S. 370;50100.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);51219.38;HH2027_T1 S. 370;1119.38
-Ergebnisplan;budget;04;24;Aufwendungen aus internen Leistungsbeziehungen;2024;;;352100.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);346788.27;HH2026_T1 S. 378;-5311.73
+Ergebnisplan;budget;04;24;Aufwendungen aus internen Leistungsbeziehungen;2023;;;334400.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);314228.98;HH2025_T1 S. 370;-20171.02
+Ergebnisplan;budget;04;24;Aufwendungen aus internen Leistungsbeziehungen;2024;352100.0;HH2024_KF S. 288;352100.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);346788.27;HH2026_T1 S. 378;-5311.73
 Ergebnisplan;budget;04;24;Aufwendungen aus internen Leistungsbeziehungen;2025;429700.0;HH2025_T1 S. 370;429700.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);173732.58;HH2027_T1 S. 370;-255967.42
-Ergebnisplan;budget;04;25;Ergebnis;2024;;;-39004200.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-36251499.02;HH2026_T1 S. 378;2752700.98
+Ergebnisplan;budget;04;25;Ergebnis;2023;;;-34196900.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-31135457.47;HH2025_T1 S. 370;3061442.53
+Ergebnisplan;budget;04;25;Ergebnis;2024;-39004200.0;HH2024_KF S. 288;-39004200.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-36251499.02;HH2026_T1 S. 378;2752700.98
 Ergebnisplan;budget;04;25;Ergebnis;2025;-43418900.0;HH2025_T1 S. 370;-43653900.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-38582600.01;HH2027_T1 S. 370;5071299.99
-Ergebnisplan;budget;04;3;sonstige Transfererträge;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;3;sonstige Transfererträge;2023;;;0.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;0.0
+Ergebnisplan;budget;04;3;sonstige Transfererträge;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;3;sonstige Transfererträge;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;4;öffentlich-rechtliche Leistungsentgelte;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;4;öffentlich-rechtliche Leistungsentgelte;2023;;;100.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;-100.0
+Ergebnisplan;budget;04;4;öffentlich-rechtliche Leistungsentgelte;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;4;öffentlich-rechtliche Leistungsentgelte;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);6.0;HH2027_T1 S. 370;6.0
-Ergebnisplan;budget;04;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;2191300.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2245133.99;HH2026_T1 S. 378;53833.99
+Ergebnisplan;budget;04;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;1998000.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);2077413.01;HH2025_T1 S. 370;79413.01
+Ergebnisplan;budget;04;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;2191300.0;HH2024_KF S. 288;2191300.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2245133.99;HH2026_T1 S. 378;53833.99
 Ergebnisplan;budget;04;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;2118800.0;HH2025_T1 S. 370;2118800.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1565303.89;HH2027_T1 S. 370;-553496.11
-Ergebnisplan;budget;04;6;sonstige ordentliche Erträge;2024;;;1485700.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1752136.05;HH2026_T1 S. 378;266436.05
+Ergebnisplan;budget;04;6;sonstige ordentliche Erträge;2023;;;1381800.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1522268.64;HH2025_T1 S. 370;140468.64
+Ergebnisplan;budget;04;6;sonstige ordentliche Erträge;2024;1485700.0;HH2024_KF S. 288;1485700.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1752136.05;HH2026_T1 S. 378;266436.05
 Ergebnisplan;budget;04;6;sonstige ordentliche Erträge;2025;2217300.0;HH2025_T1 S. 370;2217300.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2803989.77;HH2027_T1 S. 370;586689.77
-Ergebnisplan;budget;04;7;Finanzerträge;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;7;Finanzerträge;2023;;;0.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;0.0
+Ergebnisplan;budget;04;7;Finanzerträge;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;7;Finanzerträge;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
+Ergebnisplan;budget;04;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 370;0.0
+Ergebnisplan;budget;04;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 288;0.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 378;0.0
 Ergebnisplan;budget;04;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 370;0.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 370;0.0
-Ergebnisplan;budget;04;9;Ordentliche Erträge;2024;;;4426700.0;HH2025_T1 S. 370;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5016881.91;HH2026_T1 S. 378;590181.91
+Ergebnisplan;budget;04;9;Ordentliche Erträge;2023;;;4146200.0;HH2024_KF S. 288;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);4415184.79;HH2025_T1 S. 370;268984.79
+Ergebnisplan;budget;04;9;Ordentliche Erträge;2024;4426700.0;HH2024_KF S. 288;4426700.0;HH2025_T1 S. 370;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5016881.91;HH2026_T1 S. 378;590181.91
 Ergebnisplan;budget;04;9;Ordentliche Erträge;2025;4913400.0;HH2025_T1 S. 370;4913400.0;HH2026_T1 S. 378;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);4570419.86;HH2027_T1 S. 370;-342980.14
-Ergebnisplan;budget;05;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
+Ergebnisplan;budget;05;1;Steuern und ähnliche Abgaben;2023;;;0.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 510;0.0
+Ergebnisplan;budget;05;1;Steuern und ähnliche Abgaben;2024;0.0;HH2024_KF S. 292;0.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
 Ergebnisplan;budget;05;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 510;0.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 495;0.0
-Ergebnisplan;budget;05;10;Personalaufwendungen;2024;;;2301200.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2100088.63;HH2026_T1 S. 512;-201111.37
+Ergebnisplan;budget;05;10;Personalaufwendungen;2023;;;2149100.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);2048436.5;HH2025_T1 S. 510;-100663.5
+Ergebnisplan;budget;05;10;Personalaufwendungen;2024;2301200.0;HH2024_KF S. 292;2301200.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2100088.63;HH2026_T1 S. 512;-201111.37
 Ergebnisplan;budget;05;10;Personalaufwendungen;2025;2297300.0;HH2025_T1 S. 510;2297300.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);5464520.44;HH2027_T1 S. 495;3167220.44
-Ergebnisplan;budget;05;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
+Ergebnisplan;budget;05;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 510;0.0
+Ergebnisplan;budget;05;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 292;0.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
 Ergebnisplan;budget;05;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 510;0.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 495;0.0
-Ergebnisplan;budget;05;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;1915500.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1976910.84;HH2026_T1 S. 512;61410.84
+Ergebnisplan;budget;05;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;1897900.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1124486.72;HH2025_T1 S. 510;-773413.28
+Ergebnisplan;budget;05;12;Aufwendungen für Sach- und Dienstleistungen;2024;1915500.0;HH2024_KF S. 292;1915500.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1976910.84;HH2026_T1 S. 512;61410.84
 Ergebnisplan;budget;05;12;Aufwendungen für Sach- und Dienstleistungen;2025;2264800.0;HH2025_T1 S. 510;2264800.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2023396.85;HH2027_T1 S. 495;-241403.15
-Ergebnisplan;budget;05;13;Transferaufwendungen;2024;;;732900.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);702813.05;HH2026_T1 S. 512;-30086.95
+Ergebnisplan;budget;05;13;Transferaufwendungen;2023;;;798400.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);742311.84;HH2025_T1 S. 510;-56088.16
+Ergebnisplan;budget;05;13;Transferaufwendungen;2024;732900.0;HH2024_KF S. 292;732900.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);702813.05;HH2026_T1 S. 512;-30086.95
 Ergebnisplan;budget;05;13;Transferaufwendungen;2025;748500.0;HH2025_T1 S. 510;998500.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);732285.2;HH2027_T1 S. 495;-266214.8
-Ergebnisplan;budget;05;14;sonstige ordentliche Aufwendungen;2024;;;214400.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);374596.94;HH2026_T1 S. 512;160196.94
+Ergebnisplan;budget;05;14;sonstige ordentliche Aufwendungen;2023;;;293700.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);363565.21;HH2025_T1 S. 510;69865.21
+Ergebnisplan;budget;05;14;sonstige ordentliche Aufwendungen;2024;214400.0;HH2024_KF S. 292;214400.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);374596.94;HH2026_T1 S. 512;160196.94
 Ergebnisplan;budget;05;14;sonstige ordentliche Aufwendungen;2025;230400.0;HH2025_T1 S. 510;230400.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);346607.24;HH2027_T1 S. 495;116207.24
-Ergebnisplan;budget;05;15;Zinsen und sonstige Finanzaufwendungen;2024;;;0.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
+Ergebnisplan;budget;05;15;Zinsen und sonstige Finanzaufwendungen;2023;;;0.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 510;0.0
+Ergebnisplan;budget;05;15;Zinsen und sonstige Finanzaufwendungen;2024;0.0;HH2024_KF S. 292;0.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
 Ergebnisplan;budget;05;15;Zinsen und sonstige Finanzaufwendungen;2025;0.0;HH2025_T1 S. 510;0.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 495;0.0
-Ergebnisplan;budget;05;16;bilanzielle Abschreibungen;2024;;;2017800.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);866453.26;HH2026_T1 S. 512;-1151346.74
+Ergebnisplan;budget;05;16;bilanzielle Abschreibungen;2023;;;3313300.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);530033.61;HH2025_T1 S. 510;-2783266.39
+Ergebnisplan;budget;05;16;bilanzielle Abschreibungen;2024;2017800.0;HH2024_KF S. 292;2017800.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);866453.26;HH2026_T1 S. 512;-1151346.74
 Ergebnisplan;budget;05;16;bilanzielle Abschreibungen;2025;3456200.0;HH2025_T1 S. 510;3456200.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);3187611.44;HH2027_T1 S. 495;-268588.56
-Ergebnisplan;budget;05;17;Ordentliche Aufwendungen;2024;;;7181800.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);6020862.72;HH2026_T1 S. 512;-1160937.28
+Ergebnisplan;budget;05;17;Ordentliche Aufwendungen;2023;;;8452400.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);4808833.88;HH2025_T1 S. 510;-3643566.12
+Ergebnisplan;budget;05;17;Ordentliche Aufwendungen;2024;7181800.0;HH2024_KF S. 292;7181800.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);6020862.72;HH2026_T1 S. 512;-1160937.28
 Ergebnisplan;budget;05;17;Ordentliche Aufwendungen;2025;8997200.0;HH2025_T1 S. 510;9247200.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);11754421.17;HH2027_T1 S. 495;2507221.17
-Ergebnisplan;budget;05;18;Ordentliches Ergebnis;2024;;;-4877900.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4749274.56;HH2026_T1 S. 512;128625.44
+Ergebnisplan;budget;05;18;Ordentliches Ergebnis;2023;;;-5230900.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-3999398.58;HH2025_T1 S. 510;1231501.42
+Ergebnisplan;budget;05;18;Ordentliches Ergebnis;2024;-4877900.0;HH2024_KF S. 292;-4877900.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4749274.56;HH2026_T1 S. 512;128625.44
 Ergebnisplan;budget;05;18;Ordentliches Ergebnis;2025;-5592800.0;HH2025_T1 S. 510;-5842800.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-7065769.26;HH2027_T1 S. 495;-1222969.26
-Ergebnisplan;budget;05;19;Außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
+Ergebnisplan;budget;05;19;Außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 510;0.0
+Ergebnisplan;budget;05;19;Außerordentliche Erträge;2024;0.0;HH2024_KF S. 292;0.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
 Ergebnisplan;budget;05;19;Außerordentliche Erträge;2025;0.0;HH2025_T1 S. 510;0.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 495;0.0
-Ergebnisplan;budget;05;2;Zuwendungen und allgemeine Umlagen;2024;;;213100.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);180760.9;HH2026_T1 S. 512;-32339.1
+Ergebnisplan;budget;05;2;Zuwendungen und allgemeine Umlagen;2023;;;145300.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);72507.76;HH2025_T1 S. 510;-72792.24
+Ergebnisplan;budget;05;2;Zuwendungen und allgemeine Umlagen;2024;213100.0;HH2024_KF S. 292;213100.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);180760.9;HH2026_T1 S. 512;-32339.1
 Ergebnisplan;budget;05;2;Zuwendungen und allgemeine Umlagen;2025;204600.0;HH2025_T1 S. 510;204600.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);772714.45;HH2027_T1 S. 495;568114.45
-Ergebnisplan;budget;05;20;Außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
+Ergebnisplan;budget;05;20;Außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 510;0.0
+Ergebnisplan;budget;05;20;Außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 292;0.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
 Ergebnisplan;budget;05;20;Außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 510;0.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 495;0.0
-Ergebnisplan;budget;05;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
+Ergebnisplan;budget;05;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 510;0.0
+Ergebnisplan;budget;05;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 292;0.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
 Ergebnisplan;budget;05;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 510;0.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 495;0.0
-Ergebnisplan;budget;05;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;;;-4877900.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4749274.56;HH2026_T1 S. 512;128625.44
+Ergebnisplan;budget;05;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;;;-5230900.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-3999398.58;HH2025_T1 S. 510;1231501.42
+Ergebnisplan;budget;05;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;-4877900.0;HH2024_KF S. 292;-4877900.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4749274.56;HH2026_T1 S. 512;128625.44
 Ergebnisplan;budget;05;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;-5592800.0;HH2025_T1 S. 510;-5842800.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-7065769.26;HH2027_T1 S. 495;-1222969.26
-Ergebnisplan;budget;05;23;Erträge aus internen Leistungsbeziehungen;2024;;;6900.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);6392.18;HH2026_T1 S. 512;-507.82
+Ergebnisplan;budget;05;23;Erträge aus internen Leistungsbeziehungen;2023;;;7600.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);5223.14;HH2025_T1 S. 510;-2376.86
+Ergebnisplan;budget;05;23;Erträge aus internen Leistungsbeziehungen;2024;6900.0;HH2024_KF S. 292;6900.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);6392.18;HH2026_T1 S. 512;-507.82
 Ergebnisplan;budget;05;23;Erträge aus internen Leistungsbeziehungen;2025;7700.0;HH2025_T1 S. 510;7700.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);6178.97;HH2027_T1 S. 495;-1521.03
-Ergebnisplan;budget;05;24;Aufwendungen aus internen Leistungsbeziehungen;2024;;;231700.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);208872.88;HH2026_T1 S. 512;-22827.12
+Ergebnisplan;budget;05;24;Aufwendungen aus internen Leistungsbeziehungen;2023;;;207600.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);210527.51;HH2025_T1 S. 510;2927.51
+Ergebnisplan;budget;05;24;Aufwendungen aus internen Leistungsbeziehungen;2024;231700.0;HH2024_KF S. 292;231700.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);208872.88;HH2026_T1 S. 512;-22827.12
 Ergebnisplan;budget;05;24;Aufwendungen aus internen Leistungsbeziehungen;2025;310900.0;HH2025_T1 S. 510;310900.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);437765.9;HH2027_T1 S. 495;126865.9
-Ergebnisplan;budget;05;25;Ergebnis;2024;;;-5102700.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4951755.26;HH2026_T1 S. 512;150944.74
+Ergebnisplan;budget;05;25;Ergebnis;2023;;;-5430900.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-4204702.95;HH2025_T1 S. 510;1226197.05
+Ergebnisplan;budget;05;25;Ergebnis;2024;-5102700.0;HH2024_KF S. 292;-5102700.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-4951755.26;HH2026_T1 S. 512;150944.74
 Ergebnisplan;budget;05;25;Ergebnis;2025;-5896000.0;HH2025_T1 S. 510;-6146000.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-7497356.19;HH2027_T1 S. 495;-1351356.19
-Ergebnisplan;budget;05;3;sonstige Transfererträge;2024;;;0.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
+Ergebnisplan;budget;05;3;sonstige Transfererträge;2023;;;0.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 510;0.0
+Ergebnisplan;budget;05;3;sonstige Transfererträge;2024;0.0;HH2024_KF S. 292;0.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
 Ergebnisplan;budget;05;3;sonstige Transfererträge;2025;0.0;HH2025_T1 S. 510;0.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 495;0.0
-Ergebnisplan;budget;05;4;öffentlich-rechtliche Leistungsentgelte;2024;;;1500.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1150.0;HH2026_T1 S. 512;-350.0
+Ergebnisplan;budget;05;4;öffentlich-rechtliche Leistungsentgelte;2023;;;1100.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1000.0;HH2025_T1 S. 510;-100.0
+Ergebnisplan;budget;05;4;öffentlich-rechtliche Leistungsentgelte;2024;1500.0;HH2024_KF S. 292;1500.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1150.0;HH2026_T1 S. 512;-350.0
 Ergebnisplan;budget;05;4;öffentlich-rechtliche Leistungsentgelte;2025;1500.0;HH2025_T1 S. 510;1500.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1950.0;HH2027_T1 S. 495;450.0
-Ergebnisplan;budget;05;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;393600.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);242635.61;HH2026_T1 S. 512;-150964.39
+Ergebnisplan;budget;05;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;210100.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);181157.15;HH2025_T1 S. 510;-28942.85
+Ergebnisplan;budget;05;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;393600.0;HH2024_KF S. 292;393600.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);242635.61;HH2026_T1 S. 512;-150964.39
 Ergebnisplan;budget;05;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;227100.0;HH2025_T1 S. 510;227100.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1113513.82;HH2027_T1 S. 495;886413.82
-Ergebnisplan;budget;05;6;sonstige ordentliche Erträge;2024;;;1695700.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);847041.65;HH2026_T1 S. 512;-848658.35
+Ergebnisplan;budget;05;6;sonstige ordentliche Erträge;2023;;;2865000.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);554770.39;HH2025_T1 S. 510;-2310229.61
+Ergebnisplan;budget;05;6;sonstige ordentliche Erträge;2024;1695700.0;HH2024_KF S. 292;1695700.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);847041.65;HH2026_T1 S. 512;-848658.35
 Ergebnisplan;budget;05;6;sonstige ordentliche Erträge;2025;2971200.0;HH2025_T1 S. 510;2971200.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2800473.64;HH2027_T1 S. 495;-170726.36
-Ergebnisplan;budget;05;7;Finanzerträge;2024;;;0.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
+Ergebnisplan;budget;05;7;Finanzerträge;2023;;;0.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 510;0.0
+Ergebnisplan;budget;05;7;Finanzerträge;2024;0.0;HH2024_KF S. 292;0.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
 Ergebnisplan;budget;05;7;Finanzerträge;2025;0.0;HH2025_T1 S. 510;0.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 495;0.0
-Ergebnisplan;budget;05;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
+Ergebnisplan;budget;05;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 510;0.0
+Ergebnisplan;budget;05;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 292;0.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 512;0.0
 Ergebnisplan;budget;05;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 510;0.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 495;0.0
-Ergebnisplan;budget;05;9;Ordentliche Erträge;2024;;;2303900.0;HH2025_T1 S. 510;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1271588.16;HH2026_T1 S. 512;-1032311.84
+Ergebnisplan;budget;05;9;Ordentliche Erträge;2023;;;3221500.0;HH2024_KF S. 292;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);809435.3;HH2025_T1 S. 510;-2412064.7
+Ergebnisplan;budget;05;9;Ordentliche Erträge;2024;2303900.0;HH2024_KF S. 292;2303900.0;HH2025_T1 S. 510;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1271588.16;HH2026_T1 S. 512;-1032311.84
 Ergebnisplan;budget;05;9;Ordentliche Erträge;2025;3404400.0;HH2025_T1 S. 510;3404400.0;HH2026_T1 S. 512;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);4688651.91;HH2027_T1 S. 495;1284251.91
-Ergebnisplan;budget;06;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
+Ergebnisplan;budget;06;1;Steuern und ähnliche Abgaben;2023;;;0.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 540;0.0
+Ergebnisplan;budget;06;1;Steuern und ähnliche Abgaben;2024;0.0;HH2024_KF S. 298;0.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
 Ergebnisplan;budget;06;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 540;0.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 536;0.0
-Ergebnisplan;budget;06;10;Personalaufwendungen;2024;;;11304200.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10238980.13;HH2026_T1 S. 540;-1065219.87
+Ergebnisplan;budget;06;10;Personalaufwendungen;2023;;;9547900.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);9408766.17;HH2025_T1 S. 540;-139133.83
+Ergebnisplan;budget;06;10;Personalaufwendungen;2024;11304200.0;HH2024_KF S. 298;11304200.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10238980.13;HH2026_T1 S. 540;-1065219.87
 Ergebnisplan;budget;06;10;Personalaufwendungen;2025;11706200.0;HH2025_T1 S. 540;11706200.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);11239819.51;HH2027_T1 S. 536;-466380.49
-Ergebnisplan;budget;06;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);13952.92;HH2026_T1 S. 540;13952.92
+Ergebnisplan;budget;06;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 540;0.0
+Ergebnisplan;budget;06;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 298;0.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);13952.92;HH2026_T1 S. 540;13952.92
 Ergebnisplan;budget;06;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 540;0.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 536;0.0
-Ergebnisplan;budget;06;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;345000.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);381101.64;HH2026_T1 S. 540;36101.64
+Ergebnisplan;budget;06;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;310300.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);291895.99;HH2025_T1 S. 540;-18404.01
+Ergebnisplan;budget;06;12;Aufwendungen für Sach- und Dienstleistungen;2024;345000.0;HH2024_KF S. 298;345000.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);381101.64;HH2026_T1 S. 540;36101.64
 Ergebnisplan;budget;06;12;Aufwendungen für Sach- und Dienstleistungen;2025;777100.0;HH2025_T1 S. 540;824300.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);393307.12;HH2027_T1 S. 536;-430992.88
-Ergebnisplan;budget;06;13;Transferaufwendungen;2024;;;60447200.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);69360101.91;HH2026_T1 S. 540;8912901.91
+Ergebnisplan;budget;06;13;Transferaufwendungen;2023;;;61233200.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);60333071.62;HH2025_T1 S. 540;-900128.38
+Ergebnisplan;budget;06;13;Transferaufwendungen;2024;60447200.0;HH2024_KF S. 298;60447200.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);69360101.91;HH2026_T1 S. 540;8912901.91
 Ergebnisplan;budget;06;13;Transferaufwendungen;2025;68082300.0;HH2025_T1 S. 540;68412900.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);73597977.64;HH2027_T1 S. 536;5185077.64
-Ergebnisplan;budget;06;14;sonstige ordentliche Aufwendungen;2024;;;108698200.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);106095596.55;HH2026_T1 S. 540;-2602603.45
+Ergebnisplan;budget;06;14;sonstige ordentliche Aufwendungen;2023;;;105197500.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);99254314.97;HH2025_T1 S. 540;-5943185.03
+Ergebnisplan;budget;06;14;sonstige ordentliche Aufwendungen;2024;108698200.0;HH2024_KF S. 298;108698200.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);106095596.55;HH2026_T1 S. 540;-2602603.45
 Ergebnisplan;budget;06;14;sonstige ordentliche Aufwendungen;2025;113431000.0;HH2025_T1 S. 540;114431000.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);105411547.29;HH2027_T1 S. 536;-9019452.71
-Ergebnisplan;budget;06;15;Zinsen und sonstige Finanzaufwendungen;2024;;;5000.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2802.88;HH2026_T1 S. 540;-2197.12
+Ergebnisplan;budget;06;15;Zinsen und sonstige Finanzaufwendungen;2023;;;5000.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);3493.53;HH2025_T1 S. 540;-1506.47
+Ergebnisplan;budget;06;15;Zinsen und sonstige Finanzaufwendungen;2024;5000.0;HH2024_KF S. 298;5000.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2802.88;HH2026_T1 S. 540;-2197.12
 Ergebnisplan;budget;06;15;Zinsen und sonstige Finanzaufwendungen;2025;3500.0;HH2025_T1 S. 540;3500.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);5459.11;HH2027_T1 S. 536;1959.11
-Ergebnisplan;budget;06;16;bilanzielle Abschreibungen;2024;;;419000.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);452244.07;HH2026_T1 S. 540;33244.07
+Ergebnisplan;budget;06;16;bilanzielle Abschreibungen;2023;;;423300.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);435093.43;HH2025_T1 S. 540;11793.43
+Ergebnisplan;budget;06;16;bilanzielle Abschreibungen;2024;419000.0;HH2024_KF S. 298;419000.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);452244.07;HH2026_T1 S. 540;33244.07
 Ergebnisplan;budget;06;16;bilanzielle Abschreibungen;2025;353000.0;HH2025_T1 S. 540;353000.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);369197.49;HH2027_T1 S. 536;16197.49
-Ergebnisplan;budget;06;17;Ordentliche Aufwendungen;2024;;;181218600.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);186544780.1;HH2026_T1 S. 540;5326180.1
+Ergebnisplan;budget;06;17;Ordentliche Aufwendungen;2023;;;176717200.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);169726635.71;HH2025_T1 S. 540;-6990564.29
+Ergebnisplan;budget;06;17;Ordentliche Aufwendungen;2024;181218600.0;HH2024_KF S. 298;181218600.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);186544780.1;HH2026_T1 S. 540;5326180.1
 Ergebnisplan;budget;06;17;Ordentliche Aufwendungen;2025;194353100.0;HH2025_T1 S. 540;195730900.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);191017308.16;HH2027_T1 S. 536;-4713591.84
-Ergebnisplan;budget;06;18;Ordentliches Ergebnis;2024;;;-38384700.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-36490690.13;HH2026_T1 S. 540;1894009.87
+Ergebnisplan;budget;06;18;Ordentliches Ergebnis;2023;;;-36393600.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-32267933.03;HH2025_T1 S. 540;4125666.97
+Ergebnisplan;budget;06;18;Ordentliches Ergebnis;2024;-38384700.0;HH2024_KF S. 298;-38384700.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-36490690.13;HH2026_T1 S. 540;1894009.87
 Ergebnisplan;budget;06;18;Ordentliches Ergebnis;2025;-43336500.0;HH2025_T1 S. 540;-44714300.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-41623277.6;HH2027_T1 S. 536;3091022.4
-Ergebnisplan;budget;06;19;Außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
+Ergebnisplan;budget;06;19;Außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 540;0.0
+Ergebnisplan;budget;06;19;Außerordentliche Erträge;2024;0.0;HH2024_KF S. 298;0.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
 Ergebnisplan;budget;06;19;Außerordentliche Erträge;2025;0.0;HH2025_T1 S. 540;0.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 536;0.0
-Ergebnisplan;budget;06;2;Zuwendungen und allgemeine Umlagen;2024;;;101781200.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);102143945.05;HH2026_T1 S. 540;362745.05
+Ergebnisplan;budget;06;2;Zuwendungen und allgemeine Umlagen;2023;;;98543100.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);95146637.53;HH2025_T1 S. 540;-3396462.47
+Ergebnisplan;budget;06;2;Zuwendungen und allgemeine Umlagen;2024;101781200.0;HH2024_KF S. 298;101781200.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);102143945.05;HH2026_T1 S. 540;362745.05
 Ergebnisplan;budget;06;2;Zuwendungen und allgemeine Umlagen;2025;103601200.0;HH2025_T1 S. 540;103601200.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);100359091.69;HH2027_T1 S. 536;-3242108.31
-Ergebnisplan;budget;06;20;Außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
+Ergebnisplan;budget;06;20;Außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 540;0.0
+Ergebnisplan;budget;06;20;Außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 298;0.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
 Ergebnisplan;budget;06;20;Außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 540;0.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 536;0.0
-Ergebnisplan;budget;06;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
+Ergebnisplan;budget;06;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 540;0.0
+Ergebnisplan;budget;06;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 298;0.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
 Ergebnisplan;budget;06;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 540;0.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 536;0.0
-Ergebnisplan;budget;06;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;;;-38384700.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-36490690.13;HH2026_T1 S. 540;1894009.87
+Ergebnisplan;budget;06;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;;;-36393600.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-32267933.03;HH2025_T1 S. 540;4125666.97
+Ergebnisplan;budget;06;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;-38384700.0;HH2024_KF S. 298;-38384700.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-36490690.13;HH2026_T1 S. 540;1894009.87
 Ergebnisplan;budget;06;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;-43336500.0;HH2025_T1 S. 540;-44714300.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-41623277.6;HH2027_T1 S. 536;3091022.4
-Ergebnisplan;budget;06;23;Erträge aus internen Leistungsbeziehungen;2024;;;0.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
+Ergebnisplan;budget;06;23;Erträge aus internen Leistungsbeziehungen;2023;;;0.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 540;0.0
+Ergebnisplan;budget;06;23;Erträge aus internen Leistungsbeziehungen;2024;0.0;HH2024_KF S. 298;0.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
 Ergebnisplan;budget;06;23;Erträge aus internen Leistungsbeziehungen;2025;0.0;HH2025_T1 S. 540;0.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 536;0.0
-Ergebnisplan;budget;06;24;Aufwendungen aus internen Leistungsbeziehungen;2024;;;5200.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);926.23;HH2026_T1 S. 540;-4273.77
+Ergebnisplan;budget;06;24;Aufwendungen aus internen Leistungsbeziehungen;2023;;;13100.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1394.96;HH2025_T1 S. 540;-11705.04
+Ergebnisplan;budget;06;24;Aufwendungen aus internen Leistungsbeziehungen;2024;5200.0;HH2024_KF S. 298;5200.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);926.23;HH2026_T1 S. 540;-4273.77
 Ergebnisplan;budget;06;24;Aufwendungen aus internen Leistungsbeziehungen;2025;3600.0;HH2025_T1 S. 540;3600.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);3300.0;HH2027_T1 S. 536;-300.0
-Ergebnisplan;budget;06;25;Ergebnis;2024;;;-38389900.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-36491616.36;HH2026_T1 S. 540;1898283.64
+Ergebnisplan;budget;06;25;Ergebnis;2023;;;-36406700.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-32269327.99;HH2025_T1 S. 540;4137372.01
+Ergebnisplan;budget;06;25;Ergebnis;2024;-38389900.0;HH2024_KF S. 298;-38389900.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-36491616.36;HH2026_T1 S. 540;1898283.64
 Ergebnisplan;budget;06;25;Ergebnis;2025;-43340100.0;HH2025_T1 S. 540;-44717900.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-41626577.6;HH2027_T1 S. 536;3091322.4
-Ergebnisplan;budget;06;3;sonstige Transfererträge;2024;;;667700.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);810297.29;HH2026_T1 S. 540;142597.29
+Ergebnisplan;budget;06;3;sonstige Transfererträge;2023;;;805900.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);598695.03;HH2025_T1 S. 540;-207204.97
+Ergebnisplan;budget;06;3;sonstige Transfererträge;2024;667700.0;HH2024_KF S. 298;667700.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);810297.29;HH2026_T1 S. 540;142597.29
 Ergebnisplan;budget;06;3;sonstige Transfererträge;2025;627800.0;HH2025_T1 S. 540;627800.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1485830.14;HH2027_T1 S. 536;858030.14
-Ergebnisplan;budget;06;4;öffentlich-rechtliche Leistungsentgelte;2024;;;145000.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);159969.15;HH2026_T1 S. 540;14969.15
+Ergebnisplan;budget;06;4;öffentlich-rechtliche Leistungsentgelte;2023;;;115200.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);162832.55;HH2025_T1 S. 540;47632.55
+Ergebnisplan;budget;06;4;öffentlich-rechtliche Leistungsentgelte;2024;145000.0;HH2024_KF S. 298;145000.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);159969.15;HH2026_T1 S. 540;14969.15
 Ergebnisplan;budget;06;4;öffentlich-rechtliche Leistungsentgelte;2025;175000.0;HH2025_T1 S. 540;175000.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);240014.6;HH2027_T1 S. 536;65014.6
-Ergebnisplan;budget;06;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;39839400.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);46277744.9;HH2026_T1 S. 540;6438344.9
+Ergebnisplan;budget;06;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;40464500.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);40961846.05;HH2025_T1 S. 540;497346.05
+Ergebnisplan;budget;06;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;39839400.0;HH2024_KF S. 298;39839400.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);46277744.9;HH2026_T1 S. 540;6438344.9
 Ergebnisplan;budget;06;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;46228500.0;HH2025_T1 S. 540;46228500.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);46729822.04;HH2027_T1 S. 536;501322.04
-Ergebnisplan;budget;06;6;sonstige ordentliche Erträge;2024;;;400600.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);662133.58;HH2026_T1 S. 540;261533.58
+Ergebnisplan;budget;06;6;sonstige ordentliche Erträge;2023;;;394900.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);588691.52;HH2025_T1 S. 540;193791.52
+Ergebnisplan;budget;06;6;sonstige ordentliche Erträge;2024;400600.0;HH2024_KF S. 298;400600.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);662133.58;HH2026_T1 S. 540;261533.58
 Ergebnisplan;budget;06;6;sonstige ordentliche Erträge;2025;384100.0;HH2025_T1 S. 540;384100.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);579272.09;HH2027_T1 S. 536;195172.09
-Ergebnisplan;budget;06;7;Finanzerträge;2024;;;0.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
+Ergebnisplan;budget;06;7;Finanzerträge;2023;;;0.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 540;0.0
+Ergebnisplan;budget;06;7;Finanzerträge;2024;0.0;HH2024_KF S. 298;0.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
 Ergebnisplan;budget;06;7;Finanzerträge;2025;0.0;HH2025_T1 S. 540;0.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 536;0.0
-Ergebnisplan;budget;06;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
+Ergebnisplan;budget;06;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 540;0.0
+Ergebnisplan;budget;06;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 298;0.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 540;0.0
 Ergebnisplan;budget;06;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 540;0.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 536;0.0
-Ergebnisplan;budget;06;9;Ordentliche Erträge;2024;;;142833900.0;HH2025_T1 S. 540;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);150054089.97;HH2026_T1 S. 540;7220189.97
+Ergebnisplan;budget;06;9;Ordentliche Erträge;2023;;;140323600.0;HH2024_KF S. 298;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);137458702.68;HH2025_T1 S. 540;-2864897.32
+Ergebnisplan;budget;06;9;Ordentliche Erträge;2024;142833900.0;HH2024_KF S. 298;142833900.0;HH2025_T1 S. 540;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);150054089.97;HH2026_T1 S. 540;7220189.97
 Ergebnisplan;budget;06;9;Ordentliche Erträge;2025;151016600.0;HH2025_T1 S. 540;151016600.0;HH2026_T1 S. 540;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);149394030.56;HH2027_T1 S. 536;-1622569.44
-Ergebnisplan;budget;07;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;1;Steuern und ähnliche Abgaben;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;1;Steuern und ähnliche Abgaben;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;10;Personalaufwendungen;2024;;;10374100.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);9238256.02;HH2026_T1 S. 631;-1135843.98
+Ergebnisplan;budget;07;10;Personalaufwendungen;2023;;;9243700.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);8865767.87;HH2025_T1 S. 635;-377932.13
+Ergebnisplan;budget;07;10;Personalaufwendungen;2024;10374100.0;HH2024_KF S. 303;10374100.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);9238256.02;HH2026_T1 S. 631;-1135843.98
 Ergebnisplan;budget;07;10;Personalaufwendungen;2025;10579000.0;HH2025_T1 S. 635;10579000.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);10113862.07;HH2027_T1 S. 623;-465137.93
-Ergebnisplan;budget;07;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;373600.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);283736.97;HH2026_T1 S. 631;-89863.03
+Ergebnisplan;budget;07;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;257600.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);247594.0;HH2025_T1 S. 635;-10006.0
+Ergebnisplan;budget;07;12;Aufwendungen für Sach- und Dienstleistungen;2024;373600.0;HH2024_KF S. 303;373600.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);283736.97;HH2026_T1 S. 631;-89863.03
 Ergebnisplan;budget;07;12;Aufwendungen für Sach- und Dienstleistungen;2025;224000.0;HH2025_T1 S. 635;224000.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);322276.8;HH2027_T1 S. 623;98276.8
-Ergebnisplan;budget;07;13;Transferaufwendungen;2024;;;96274000.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);101140439.63;HH2026_T1 S. 631;4866439.63
+Ergebnisplan;budget;07;13;Transferaufwendungen;2023;;;96680600.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);94939410.92;HH2025_T1 S. 635;-1741189.08
+Ergebnisplan;budget;07;13;Transferaufwendungen;2024;96274000.0;HH2024_KF S. 303;96274000.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);101140439.63;HH2026_T1 S. 631;4866439.63
 Ergebnisplan;budget;07;13;Transferaufwendungen;2025;107718000.0;HH2025_T1 S. 635;108448000.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);110377108.81;HH2027_T1 S. 623;1929108.81
-Ergebnisplan;budget;07;14;sonstige ordentliche Aufwendungen;2024;;;10287400.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10180140.01;HH2026_T1 S. 631;-107259.99
+Ergebnisplan;budget;07;14;sonstige ordentliche Aufwendungen;2023;;;9935100.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);11145494.46;HH2025_T1 S. 635;1210394.46
+Ergebnisplan;budget;07;14;sonstige ordentliche Aufwendungen;2024;10287400.0;HH2024_KF S. 303;10287400.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10180140.01;HH2026_T1 S. 631;-107259.99
 Ergebnisplan;budget;07;14;sonstige ordentliche Aufwendungen;2025;11594300.0;HH2025_T1 S. 635;9794300.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);10450851.07;HH2027_T1 S. 623;656551.07
-Ergebnisplan;budget;07;15;Zinsen und sonstige Finanzaufwendungen;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;15;Zinsen und sonstige Finanzaufwendungen;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;15;Zinsen und sonstige Finanzaufwendungen;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;15;Zinsen und sonstige Finanzaufwendungen;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;16;bilanzielle Abschreibungen;2024;;;14400.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);17357.38;HH2026_T1 S. 631;2957.38
+Ergebnisplan;budget;07;16;bilanzielle Abschreibungen;2023;;;31100.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);32388.83;HH2025_T1 S. 635;1288.83
+Ergebnisplan;budget;07;16;bilanzielle Abschreibungen;2024;14400.0;HH2024_KF S. 303;14400.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);17357.38;HH2026_T1 S. 631;2957.38
 Ergebnisplan;budget;07;16;bilanzielle Abschreibungen;2025;4600.0;HH2025_T1 S. 635;4600.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);12255.96;HH2027_T1 S. 623;7655.96
-Ergebnisplan;budget;07;17;Ordentliche Aufwendungen;2024;;;117323500.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);120859930.01;HH2026_T1 S. 631;3536430.01
+Ergebnisplan;budget;07;17;Ordentliche Aufwendungen;2023;;;116148100.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);115230656.08;HH2025_T1 S. 635;-917443.92
+Ergebnisplan;budget;07;17;Ordentliche Aufwendungen;2024;117323500.0;HH2024_KF S. 303;117323500.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);120859930.01;HH2026_T1 S. 631;3536430.01
 Ergebnisplan;budget;07;17;Ordentliche Aufwendungen;2025;130119900.0;HH2025_T1 S. 635;129049900.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);131276354.71;HH2027_T1 S. 623;2226454.71
-Ergebnisplan;budget;07;18;Ordentliches Ergebnis;2024;;;-53627600.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-54856111.99;HH2026_T1 S. 631;-1228511.99
+Ergebnisplan;budget;07;18;Ordentliches Ergebnis;2023;;;-52839400.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-51176994.78;HH2025_T1 S. 635;1662405.22
+Ergebnisplan;budget;07;18;Ordentliches Ergebnis;2024;-53627600.0;HH2024_KF S. 303;-53627600.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-54856111.99;HH2026_T1 S. 631;-1228511.99
 Ergebnisplan;budget;07;18;Ordentliches Ergebnis;2025;-59893700.0;HH2025_T1 S. 635;-61423700.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-62156475.43;HH2027_T1 S. 623;-732775.43
-Ergebnisplan;budget;07;19;Außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;19;Außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;19;Außerordentliche Erträge;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;19;Außerordentliche Erträge;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;2;Zuwendungen und allgemeine Umlagen;2024;;;42852900.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);42161641.86;HH2026_T1 S. 631;-691258.14
+Ergebnisplan;budget;07;2;Zuwendungen und allgemeine Umlagen;2023;;;44041900.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);42275468.41;HH2025_T1 S. 635;-1766431.59
+Ergebnisplan;budget;07;2;Zuwendungen und allgemeine Umlagen;2024;42852900.0;HH2024_KF S. 303;42852900.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);42161641.86;HH2026_T1 S. 631;-691258.14
 Ergebnisplan;budget;07;2;Zuwendungen und allgemeine Umlagen;2025;44625600.0;HH2025_T1 S. 635;44625600.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);45477340.18;HH2027_T1 S. 623;851740.18
-Ergebnisplan;budget;07;20;Außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;20;Außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;20;Außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;20;Außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;;;-53627600.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-54856111.99;HH2026_T1 S. 631;-1228511.99
+Ergebnisplan;budget;07;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;;;-52839400.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-51176994.78;HH2025_T1 S. 635;1662405.22
+Ergebnisplan;budget;07;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;-53627600.0;HH2024_KF S. 303;-53627600.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-54856111.99;HH2026_T1 S. 631;-1228511.99
 Ergebnisplan;budget;07;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;-59893700.0;HH2025_T1 S. 635;-61423700.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-62156475.43;HH2027_T1 S. 623;-732775.43
-Ergebnisplan;budget;07;23;Erträge aus internen Leistungsbeziehungen;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;23;Erträge aus internen Leistungsbeziehungen;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;23;Erträge aus internen Leistungsbeziehungen;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;23;Erträge aus internen Leistungsbeziehungen;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;24;Aufwendungen aus internen Leistungsbeziehungen;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;24;Aufwendungen aus internen Leistungsbeziehungen;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;24;Aufwendungen aus internen Leistungsbeziehungen;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;24;Aufwendungen aus internen Leistungsbeziehungen;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;25;Ergebnis;2024;;;-53627600.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-54856111.99;HH2026_T1 S. 631;-1228511.99
+Ergebnisplan;budget;07;25;Ergebnis;2023;;;-52839400.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-51176994.78;HH2025_T1 S. 635;1662405.22
+Ergebnisplan;budget;07;25;Ergebnis;2024;-53627600.0;HH2024_KF S. 303;-53627600.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-54856111.99;HH2026_T1 S. 631;-1228511.99
 Ergebnisplan;budget;07;25;Ergebnis;2025;-59893700.0;HH2025_T1 S. 635;-61423700.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-62156475.43;HH2027_T1 S. 623;-732775.43
-Ergebnisplan;budget;07;3;sonstige Transfererträge;2024;;;4462000.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2686528.78;HH2026_T1 S. 631;-1775471.22
+Ergebnisplan;budget;07;3;sonstige Transfererträge;2023;;;4192200.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);4569818.11;HH2025_T1 S. 635;377618.11
+Ergebnisplan;budget;07;3;sonstige Transfererträge;2024;4462000.0;HH2024_KF S. 303;4462000.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2686528.78;HH2026_T1 S. 631;-1775471.22
 Ergebnisplan;budget;07;3;sonstige Transfererträge;2025;4866500.0;HH2025_T1 S. 635;2266500.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2188813.57;HH2027_T1 S. 623;-77686.43
-Ergebnisplan;budget;07;4;öffentlich-rechtliche Leistungsentgelte;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;4;öffentlich-rechtliche Leistungsentgelte;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;4;öffentlich-rechtliche Leistungsentgelte;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;4;öffentlich-rechtliche Leistungsentgelte;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;15556000.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);19648221.48;HH2026_T1 S. 631;4092221.48
+Ergebnisplan;budget;07;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;14674600.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);16116756.79;HH2025_T1 S. 635;1442156.79
+Ergebnisplan;budget;07;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;15556000.0;HH2024_KF S. 303;15556000.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);19648221.48;HH2026_T1 S. 631;4092221.48
 Ergebnisplan;budget;07;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;19983100.0;HH2025_T1 S. 635;19983100.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);19927817.35;HH2027_T1 S. 623;-55282.65
-Ergebnisplan;budget;07;6;sonstige ordentliche Erträge;2024;;;825000.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1507425.9;HH2026_T1 S. 631;682425.9
+Ergebnisplan;budget;07;6;sonstige ordentliche Erträge;2023;;;400000.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1091617.99;HH2025_T1 S. 635;691617.99
+Ergebnisplan;budget;07;6;sonstige ordentliche Erträge;2024;825000.0;HH2024_KF S. 303;825000.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1507425.9;HH2026_T1 S. 631;682425.9
 Ergebnisplan;budget;07;6;sonstige ordentliche Erträge;2025;751000.0;HH2025_T1 S. 635;751000.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1525908.18;HH2027_T1 S. 623;774908.18
-Ergebnisplan;budget;07;7;Finanzerträge;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;7;Finanzerträge;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;7;Finanzerträge;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;7;Finanzerträge;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
+Ergebnisplan;budget;07;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 635;0.0
+Ergebnisplan;budget;07;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 303;0.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 631;0.0
 Ergebnisplan;budget;07;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 635;0.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 623;0.0
-Ergebnisplan;budget;07;9;Ordentliche Erträge;2024;;;63695900.0;HH2025_T1 S. 635;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);66003818.02;HH2026_T1 S. 631;2307918.02
+Ergebnisplan;budget;07;9;Ordentliche Erträge;2023;;;63308700.0;HH2024_KF S. 303;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);64053661.3;HH2025_T1 S. 635;744961.3
+Ergebnisplan;budget;07;9;Ordentliche Erträge;2024;63695900.0;HH2024_KF S. 303;63695900.0;HH2025_T1 S. 635;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);66003818.02;HH2026_T1 S. 631;2307918.02
 Ergebnisplan;budget;07;9;Ordentliche Erträge;2025;70226200.0;HH2025_T1 S. 635;67626200.0;HH2026_T1 S. 631;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);69119879.28;HH2027_T1 S. 623;1493679.28
-Ergebnisplan;budget;08;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;1;Steuern und ähnliche Abgaben;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;1;Steuern und ähnliche Abgaben;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 678;0.0
-Ergebnisplan;budget;08;10;Personalaufwendungen;2024;;;6445200.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5814007.54;HH2026_T1 S. 686;-631192.46
+Ergebnisplan;budget;08;10;Personalaufwendungen;2023;;;6241000.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);5371885.79;HH2025_T1 S. 688;-869114.21
+Ergebnisplan;budget;08;10;Personalaufwendungen;2024;6445200.0;HH2024_KF S. 306;6445200.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5814007.54;HH2026_T1 S. 686;-631192.46
 Ergebnisplan;budget;08;10;Personalaufwendungen;2025;6343800.0;HH2025_T1 S. 688;6343800.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);6488688.43;HH2027_T1 S. 678;144888.43
-Ergebnisplan;budget;08;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 678;0.0
-Ergebnisplan;budget;08;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;229400.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);507646.36;HH2026_T1 S. 686;278246.36
+Ergebnisplan;budget;08;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;220400.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);275685.35;HH2025_T1 S. 688;55285.35
+Ergebnisplan;budget;08;12;Aufwendungen für Sach- und Dienstleistungen;2024;229400.0;HH2024_KF S. 306;229400.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);507646.36;HH2026_T1 S. 686;278246.36
 Ergebnisplan;budget;08;12;Aufwendungen für Sach- und Dienstleistungen;2025;341800.0;HH2025_T1 S. 688;685300.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);657732.84;HH2027_T1 S. 678;-27567.16
-Ergebnisplan;budget;08;13;Transferaufwendungen;2024;;;660500.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);626295.82;HH2026_T1 S. 686;-34204.18
+Ergebnisplan;budget;08;13;Transferaufwendungen;2023;;;604800.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);583184.23;HH2025_T1 S. 688;-21615.77
+Ergebnisplan;budget;08;13;Transferaufwendungen;2024;660500.0;HH2024_KF S. 306;660500.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);626295.82;HH2026_T1 S. 686;-34204.18
 Ergebnisplan;budget;08;13;Transferaufwendungen;2025;666300.0;HH2025_T1 S. 688;666300.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);635028.24;HH2027_T1 S. 678;-31271.76
-Ergebnisplan;budget;08;14;sonstige ordentliche Aufwendungen;2024;;;132300.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);201066.0;HH2026_T1 S. 686;68766.0
+Ergebnisplan;budget;08;14;sonstige ordentliche Aufwendungen;2023;;;164400.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);167213.62;HH2025_T1 S. 688;2813.62
+Ergebnisplan;budget;08;14;sonstige ordentliche Aufwendungen;2024;132300.0;HH2024_KF S. 306;132300.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);201066.0;HH2026_T1 S. 686;68766.0
 Ergebnisplan;budget;08;14;sonstige ordentliche Aufwendungen;2025;137300.0;HH2025_T1 S. 688;137300.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);200673.14;HH2027_T1 S. 678;63373.14
-Ergebnisplan;budget;08;15;Zinsen und sonstige Finanzaufwendungen;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;15;Zinsen und sonstige Finanzaufwendungen;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;15;Zinsen und sonstige Finanzaufwendungen;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;15;Zinsen und sonstige Finanzaufwendungen;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 678;0.0
-Ergebnisplan;budget;08;16;bilanzielle Abschreibungen;2024;;;86500.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);151119.43;HH2026_T1 S. 686;64619.43
+Ergebnisplan;budget;08;16;bilanzielle Abschreibungen;2023;;;55000.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);84915.94;HH2025_T1 S. 688;29915.94
+Ergebnisplan;budget;08;16;bilanzielle Abschreibungen;2024;86500.0;HH2024_KF S. 306;86500.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);151119.43;HH2026_T1 S. 686;64619.43
 Ergebnisplan;budget;08;16;bilanzielle Abschreibungen;2025;187200.0;HH2025_T1 S. 688;187200.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);178700.58;HH2027_T1 S. 678;-8499.42
-Ergebnisplan;budget;08;17;Ordentliche Aufwendungen;2024;;;7553900.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);7300135.15;HH2026_T1 S. 686;-253764.85
+Ergebnisplan;budget;08;17;Ordentliche Aufwendungen;2023;;;7285600.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);6482884.93;HH2025_T1 S. 688;-802715.07
+Ergebnisplan;budget;08;17;Ordentliche Aufwendungen;2024;7553900.0;HH2024_KF S. 306;7553900.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);7300135.15;HH2026_T1 S. 686;-253764.85
 Ergebnisplan;budget;08;17;Ordentliche Aufwendungen;2025;7676400.0;HH2025_T1 S. 688;8019900.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);8160823.23;HH2027_T1 S. 678;140923.23
-Ergebnisplan;budget;08;18;Ordentliches Ergebnis;2024;;;-6159300.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-5420599.44;HH2026_T1 S. 686;738700.56
+Ergebnisplan;budget;08;18;Ordentliches Ergebnis;2023;;;-5695800.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-4922341.39;HH2025_T1 S. 688;773458.61
+Ergebnisplan;budget;08;18;Ordentliches Ergebnis;2024;-6159300.0;HH2024_KF S. 306;-6159300.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-5420599.44;HH2026_T1 S. 686;738700.56
 Ergebnisplan;budget;08;18;Ordentliches Ergebnis;2025;-5919200.0;HH2025_T1 S. 688;-6262700.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-6041844.16;HH2027_T1 S. 678;220855.84
-Ergebnisplan;budget;08;19;Außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;19;Außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;19;Außerordentliche Erträge;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;19;Außerordentliche Erträge;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 678;0.0
-Ergebnisplan;budget;08;2;Zuwendungen und allgemeine Umlagen;2024;;;1020600.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1375501.08;HH2026_T1 S. 686;354901.08
+Ergebnisplan;budget;08;2;Zuwendungen und allgemeine Umlagen;2023;;;1090000.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1050016.81;HH2025_T1 S. 688;-39983.19
+Ergebnisplan;budget;08;2;Zuwendungen und allgemeine Umlagen;2024;1020600.0;HH2024_KF S. 306;1020600.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1375501.08;HH2026_T1 S. 686;354901.08
 Ergebnisplan;budget;08;2;Zuwendungen und allgemeine Umlagen;2025;1224900.0;HH2025_T1 S. 688;1224900.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1564082.55;HH2027_T1 S. 678;339182.55
-Ergebnisplan;budget;08;20;Außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;20;Außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;20;Außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;20;Außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 678;0.0
-Ergebnisplan;budget;08;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 678;0.0
-Ergebnisplan;budget;08;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;;;-6159300.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-5420599.44;HH2026_T1 S. 686;738700.56
+Ergebnisplan;budget;08;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;;;-5695800.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-4922341.39;HH2025_T1 S. 688;773458.61
+Ergebnisplan;budget;08;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;-6159300.0;HH2024_KF S. 306;-6159300.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-5420599.44;HH2026_T1 S. 686;738700.56
 Ergebnisplan;budget;08;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;-5919200.0;HH2025_T1 S. 688;-6262700.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-6041844.16;HH2027_T1 S. 678;220855.84
-Ergebnisplan;budget;08;23;Erträge aus internen Leistungsbeziehungen;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;23;Erträge aus internen Leistungsbeziehungen;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;23;Erträge aus internen Leistungsbeziehungen;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;23;Erträge aus internen Leistungsbeziehungen;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);65458.63;HH2027_T1 S. 678;65458.63
-Ergebnisplan;budget;08;24;Aufwendungen aus internen Leistungsbeziehungen;2024;;;37600.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);41954.57;HH2026_T1 S. 686;4354.57
+Ergebnisplan;budget;08;24;Aufwendungen aus internen Leistungsbeziehungen;2023;;;13900.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);43387.97;HH2025_T1 S. 688;29487.97
+Ergebnisplan;budget;08;24;Aufwendungen aus internen Leistungsbeziehungen;2024;37600.0;HH2024_KF S. 306;37600.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);41954.57;HH2026_T1 S. 686;4354.57
 Ergebnisplan;budget;08;24;Aufwendungen aus internen Leistungsbeziehungen;2025;41400.0;HH2025_T1 S. 688;41400.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);257533.31;HH2027_T1 S. 678;216133.31
-Ergebnisplan;budget;08;25;Ergebnis;2024;;;-6196900.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-5462554.01;HH2026_T1 S. 686;734345.99
+Ergebnisplan;budget;08;25;Ergebnis;2023;;;-5709700.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-4965729.36;HH2025_T1 S. 688;743970.64
+Ergebnisplan;budget;08;25;Ergebnis;2024;-6196900.0;HH2024_KF S. 306;-6196900.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-5462554.01;HH2026_T1 S. 686;734345.99
 Ergebnisplan;budget;08;25;Ergebnis;2025;-5960600.0;HH2025_T1 S. 688;-6304100.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-6233918.84;HH2027_T1 S. 678;70181.16
-Ergebnisplan;budget;08;3;sonstige Transfererträge;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;3;sonstige Transfererträge;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;3;sonstige Transfererträge;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;3;sonstige Transfererträge;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 678;0.0
-Ergebnisplan;budget;08;4;öffentlich-rechtliche Leistungsentgelte;2024;;;271400.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);310615.41;HH2026_T1 S. 686;39215.41
+Ergebnisplan;budget;08;4;öffentlich-rechtliche Leistungsentgelte;2023;;;325600.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);327887.06;HH2025_T1 S. 688;2287.06
+Ergebnisplan;budget;08;4;öffentlich-rechtliche Leistungsentgelte;2024;271400.0;HH2024_KF S. 306;271400.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);310615.41;HH2026_T1 S. 686;39215.41
 Ergebnisplan;budget;08;4;öffentlich-rechtliche Leistungsentgelte;2025;331500.0;HH2025_T1 S. 688;331500.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);301683.65;HH2027_T1 S. 678;-29816.35
-Ergebnisplan;budget;08;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;13500.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);20984.29;HH2026_T1 S. 686;7484.29
+Ergebnisplan;budget;08;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;118400.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);92315.07;HH2025_T1 S. 688;-26084.93
+Ergebnisplan;budget;08;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;13500.0;HH2024_KF S. 306;13500.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);20984.29;HH2026_T1 S. 686;7484.29
 Ergebnisplan;budget;08;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;8400.0;HH2025_T1 S. 688;8400.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);38046.46;HH2027_T1 S. 678;29646.46
-Ergebnisplan;budget;08;6;sonstige ordentliche Erträge;2024;;;89100.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);172434.93;HH2026_T1 S. 686;83334.93
+Ergebnisplan;budget;08;6;sonstige ordentliche Erträge;2023;;;55800.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);90324.6;HH2025_T1 S. 688;34524.6
+Ergebnisplan;budget;08;6;sonstige ordentliche Erträge;2024;89100.0;HH2024_KF S. 306;89100.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);172434.93;HH2026_T1 S. 686;83334.93
 Ergebnisplan;budget;08;6;sonstige ordentliche Erträge;2025;192400.0;HH2025_T1 S. 688;192400.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);215166.41;HH2027_T1 S. 678;22766.41
-Ergebnisplan;budget;08;7;Finanzerträge;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;7;Finanzerträge;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;7;Finanzerträge;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;7;Finanzerträge;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 678;0.0
-Ergebnisplan;budget;08;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
+Ergebnisplan;budget;08;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 688;0.0
+Ergebnisplan;budget;08;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 306;0.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 686;0.0
 Ergebnisplan;budget;08;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 688;0.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 678;0.0
-Ergebnisplan;budget;08;9;Ordentliche Erträge;2024;;;1394600.0;HH2025_T1 S. 688;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1879535.71;HH2026_T1 S. 686;484935.71
+Ergebnisplan;budget;08;9;Ordentliche Erträge;2023;;;1589800.0;HH2024_KF S. 306;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1560543.54;HH2025_T1 S. 688;-29256.46
+Ergebnisplan;budget;08;9;Ordentliche Erträge;2024;1394600.0;HH2024_KF S. 306;1394600.0;HH2025_T1 S. 688;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);1879535.71;HH2026_T1 S. 686;484935.71
 Ergebnisplan;budget;08;9;Ordentliche Erträge;2025;1757200.0;HH2025_T1 S. 688;1757200.0;HH2026_T1 S. 686;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2118979.07;HH2027_T1 S. 678;361779.07
-Ergebnisplan;budget;09;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
+Ergebnisplan;budget;09;1;Steuern und ähnliche Abgaben;2023;;;0.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 717;0.0
+Ergebnisplan;budget;09;1;Steuern und ähnliche Abgaben;2024;0.0;HH2024_KF S. 311;0.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
 Ergebnisplan;budget;09;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 717;0.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 709;0.0
-Ergebnisplan;budget;09;10;Personalaufwendungen;2024;;;11595300.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10661814.12;HH2026_T1 S. 715;-933485.88
+Ergebnisplan;budget;09;10;Personalaufwendungen;2023;;;9724900.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);9929249.69;HH2025_T1 S. 717;204349.69
+Ergebnisplan;budget;09;10;Personalaufwendungen;2024;10673300.0;HH2024_KF S. 311;11595300.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10661814.12;HH2026_T1 S. 715;-933485.88
 Ergebnisplan;budget;09;10;Personalaufwendungen;2025;11499300.0;HH2025_T1 S. 717;11499300.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);11691370.3;HH2027_T1 S. 709;192070.3
-Ergebnisplan;budget;09;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
+Ergebnisplan;budget;09;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 717;0.0
+Ergebnisplan;budget;09;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 311;0.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
 Ergebnisplan;budget;09;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 717;0.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 709;0.0
-Ergebnisplan;budget;09;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;25892700.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);25712302.96;HH2026_T1 S. 715;-180397.04
+Ergebnisplan;budget;09;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;24397500.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);20379820.53;HH2025_T1 S. 717;-4017679.47
+Ergebnisplan;budget;09;12;Aufwendungen für Sach- und Dienstleistungen;2024;25852600.0;HH2024_KF S. 311;25892700.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);25712302.96;HH2026_T1 S. 715;-180397.04
 Ergebnisplan;budget;09;12;Aufwendungen für Sach- und Dienstleistungen;2025;35376500.0;HH2025_T1 S. 717;35626500.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);32144278.86;HH2027_T1 S. 709;-3482221.14
-Ergebnisplan;budget;09;13;Transferaufwendungen;2024;;;314500.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);309697.4;HH2026_T1 S. 715;-4802.6
+Ergebnisplan;budget;09;13;Transferaufwendungen;2023;;;297500.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);267338.74;HH2025_T1 S. 717;-30161.26
+Ergebnisplan;budget;09;13;Transferaufwendungen;2024;314500.0;HH2024_KF S. 311;314500.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);309697.4;HH2026_T1 S. 715;-4802.6
 Ergebnisplan;budget;09;13;Transferaufwendungen;2025;214500.0;HH2025_T1 S. 717;214500.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);210618.4;HH2027_T1 S. 709;-3881.6
-Ergebnisplan;budget;09;14;sonstige ordentliche Aufwendungen;2024;;;2276000.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2308135.11;HH2026_T1 S. 715;32135.11
+Ergebnisplan;budget;09;14;sonstige ordentliche Aufwendungen;2023;;;2305300.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);3521143.39;HH2025_T1 S. 717;1215843.39
+Ergebnisplan;budget;09;14;sonstige ordentliche Aufwendungen;2024;1924000.0;HH2024_KF S. 311;2276000.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2308135.11;HH2026_T1 S. 715;32135.11
 Ergebnisplan;budget;09;14;sonstige ordentliche Aufwendungen;2025;2677200.0;HH2025_T1 S. 717;2677200.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2909517.58;HH2027_T1 S. 709;232317.58
-Ergebnisplan;budget;09;15;Zinsen und sonstige Finanzaufwendungen;2024;;;200.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);25.55;HH2026_T1 S. 715;-174.45
+Ergebnisplan;budget;09;15;Zinsen und sonstige Finanzaufwendungen;2023;;;200.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 717;-200.0
+Ergebnisplan;budget;09;15;Zinsen und sonstige Finanzaufwendungen;2024;200.0;HH2024_KF S. 311;200.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);25.55;HH2026_T1 S. 715;-174.45
 Ergebnisplan;budget;09;15;Zinsen und sonstige Finanzaufwendungen;2025;200.0;HH2025_T1 S. 717;200.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);2660862.81;HH2027_T1 S. 709;2660662.81
-Ergebnisplan;budget;09;16;bilanzielle Abschreibungen;2024;;;4227600.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4148564.83;HH2026_T1 S. 715;-79035.17
+Ergebnisplan;budget;09;16;bilanzielle Abschreibungen;2023;;;4276300.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);4146339.54;HH2025_T1 S. 717;-129960.46
+Ergebnisplan;budget;09;16;bilanzielle Abschreibungen;2024;4224700.0;HH2024_KF S. 311;4227600.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4148564.83;HH2026_T1 S. 715;-79035.17
 Ergebnisplan;budget;09;16;bilanzielle Abschreibungen;2025;4288200.0;HH2025_T1 S. 717;4288200.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);4156386.04;HH2027_T1 S. 709;-131813.96
-Ergebnisplan;budget;09;17;Ordentliche Aufwendungen;2024;;;44306300.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);43140539.97;HH2026_T1 S. 715;-1165760.03
+Ergebnisplan;budget;09;17;Ordentliche Aufwendungen;2023;;;41001700.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);38243891.89;HH2025_T1 S. 717;-2757808.11
+Ergebnisplan;budget;09;17;Ordentliche Aufwendungen;2024;42989300.0;HH2024_KF S. 311;44306300.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);43140539.97;HH2026_T1 S. 715;-1165760.03
 Ergebnisplan;budget;09;17;Ordentliche Aufwendungen;2025;54055900.0;HH2025_T1 S. 717;54305900.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);53773033.99;HH2027_T1 S. 709;-532866.01
-Ergebnisplan;budget;09;18;Ordentliches Ergebnis;2024;;;-20912800.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-19411520.97;HH2026_T1 S. 715;1501279.03
+Ergebnisplan;budget;09;18;Ordentliches Ergebnis;2023;;;-17726200.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-15416062.78;HH2025_T1 S. 717;2310137.22
+Ergebnisplan;budget;09;18;Ordentliches Ergebnis;2024;-19596200.0;HH2024_KF S. 311;-20912800.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-19411520.97;HH2026_T1 S. 715;1501279.03
 Ergebnisplan;budget;09;18;Ordentliches Ergebnis;2025;-28490900.0;HH2025_T1 S. 717;-28740900.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-24386156.7;HH2027_T1 S. 709;4354743.3
-Ergebnisplan;budget;09;19;Außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
+Ergebnisplan;budget;09;19;Außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 717;0.0
+Ergebnisplan;budget;09;19;Außerordentliche Erträge;2024;0.0;HH2024_KF S. 311;0.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
 Ergebnisplan;budget;09;19;Außerordentliche Erträge;2025;0.0;HH2025_T1 S. 717;0.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 709;0.0
-Ergebnisplan;budget;09;2;Zuwendungen und allgemeine Umlagen;2024;;;107200.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);30407.81;HH2026_T1 S. 715;-76792.19
+Ergebnisplan;budget;09;2;Zuwendungen und allgemeine Umlagen;2023;;;140400.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);97264.94;HH2025_T1 S. 717;-43135.06
+Ergebnisplan;budget;09;2;Zuwendungen und allgemeine Umlagen;2024;107200.0;HH2024_KF S. 311;107200.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);30407.81;HH2026_T1 S. 715;-76792.19
 Ergebnisplan;budget;09;2;Zuwendungen und allgemeine Umlagen;2025;335300.0;HH2025_T1 S. 717;335300.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);166259.53;HH2027_T1 S. 709;-169040.47
-Ergebnisplan;budget;09;20;Außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
+Ergebnisplan;budget;09;20;Außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 717;0.0
+Ergebnisplan;budget;09;20;Außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 311;0.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
 Ergebnisplan;budget;09;20;Außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 717;0.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 709;0.0
-Ergebnisplan;budget;09;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
+Ergebnisplan;budget;09;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 717;0.0
+Ergebnisplan;budget;09;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 311;0.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
 Ergebnisplan;budget;09;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 717;0.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 709;0.0
-Ergebnisplan;budget;09;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;;;-20912800.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-19411520.97;HH2026_T1 S. 715;1501279.03
+Ergebnisplan;budget;09;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2023;;;-17726200.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-15416062.78;HH2025_T1 S. 717;2310137.22
+Ergebnisplan;budget;09;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2024;-19596200.0;HH2024_KF S. 311;-20912800.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-19411520.97;HH2026_T1 S. 715;1501279.03
 Ergebnisplan;budget;09;22;Ergebnis vor Berücksichtigung der internen Leistungsbeziehungen;2025;-28490900.0;HH2025_T1 S. 717;-28740900.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-24386156.7;HH2027_T1 S. 709;4354743.3
-Ergebnisplan;budget;09;23;Erträge aus internen Leistungsbeziehungen;2024;;;263100.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);243850.15;HH2026_T1 S. 715;-19249.85
+Ergebnisplan;budget;09;23;Erträge aus internen Leistungsbeziehungen;2023;;;197200.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);244229.68;HH2025_T1 S. 717;47029.68
+Ergebnisplan;budget;09;23;Erträge aus internen Leistungsbeziehungen;2024;211200.0;HH2024_KF S. 311;263100.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);243850.15;HH2026_T1 S. 715;-19249.85
 Ergebnisplan;budget;09;23;Erträge aus internen Leistungsbeziehungen;2025;263000.0;HH2025_T1 S. 717;263000.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);346623.54;HH2027_T1 S. 709;83623.54
-Ergebnisplan;budget;09;24;Aufwendungen aus internen Leistungsbeziehungen;2024;;;405400.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);388738.48;HH2026_T1 S. 715;-16661.52
+Ergebnisplan;budget;09;24;Aufwendungen aus internen Leistungsbeziehungen;2023;;;339900.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);340739.61;HH2025_T1 S. 717;839.61
+Ergebnisplan;budget;09;24;Aufwendungen aus internen Leistungsbeziehungen;2024;405400.0;HH2024_KF S. 311;405400.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);388738.48;HH2026_T1 S. 715;-16661.52
 Ergebnisplan;budget;09;24;Aufwendungen aus internen Leistungsbeziehungen;2025;466800.0;HH2025_T1 S. 717;466800.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);379958.23;HH2027_T1 S. 709;-86841.77
-Ergebnisplan;budget;09;25;Ergebnis;2024;;;-21055100.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-19556409.3;HH2026_T1 S. 715;1498690.7
+Ergebnisplan;budget;09;25;Ergebnis;2023;;;-17868900.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-15512572.71;HH2025_T1 S. 717;2356327.29
+Ergebnisplan;budget;09;25;Ergebnis;2024;-19790400.0;HH2024_KF S. 311;-21055100.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);-19556409.3;HH2026_T1 S. 715;1498690.7
 Ergebnisplan;budget;09;25;Ergebnis;2025;-28694700.0;HH2025_T1 S. 717;-28944700.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);-24419491.39;HH2027_T1 S. 709;4525208.61
-Ergebnisplan;budget;09;3;sonstige Transfererträge;2024;;;0.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
+Ergebnisplan;budget;09;3;sonstige Transfererträge;2023;;;0.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 717;0.0
+Ergebnisplan;budget;09;3;sonstige Transfererträge;2024;0.0;HH2024_KF S. 311;0.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
 Ergebnisplan;budget;09;3;sonstige Transfererträge;2025;0.0;HH2025_T1 S. 717;0.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 709;0.0
-Ergebnisplan;budget;09;4;öffentlich-rechtliche Leistungsentgelte;2024;;;16620600.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);17399997.16;HH2026_T1 S. 715;779397.16
+Ergebnisplan;budget;09;4;öffentlich-rechtliche Leistungsentgelte;2023;;;17370700.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);17129078.33;HH2025_T1 S. 717;-241621.67
+Ergebnisplan;budget;09;4;öffentlich-rechtliche Leistungsentgelte;2024;16620200.0;HH2024_KF S. 311;16620600.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);17399997.16;HH2026_T1 S. 715;779397.16
 Ergebnisplan;budget;09;4;öffentlich-rechtliche Leistungsentgelte;2025;18419100.0;HH2025_T1 S. 717;18419100.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);22356541.02;HH2027_T1 S. 709;3937441.02
-Ergebnisplan;budget;09;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;3343900.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);3354641.9;HH2026_T1 S. 715;10741.9
+Ergebnisplan;budget;09;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;2839100.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);2911527.38;HH2025_T1 S. 717;72427.38
+Ergebnisplan;budget;09;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;3343900.0;HH2024_KF S. 311;3343900.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);3354641.9;HH2026_T1 S. 715;10741.9
 Ergebnisplan;budget;09;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;3856700.0;HH2025_T1 S. 717;3856700.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);3412702.79;HH2027_T1 S. 709;-443997.21
-Ergebnisplan;budget;09;6;sonstige ordentliche Erträge;2024;;;3321800.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2943972.13;HH2026_T1 S. 715;-377827.87
+Ergebnisplan;budget;09;6;sonstige ordentliche Erträge;2023;;;2925300.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);2689958.46;HH2025_T1 S. 717;-235341.54
+Ergebnisplan;budget;09;6;sonstige ordentliche Erträge;2024;3321800.0;HH2024_KF S. 311;3321800.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2943972.13;HH2026_T1 S. 715;-377827.87
 Ergebnisplan;budget;09;6;sonstige ordentliche Erträge;2025;2953900.0;HH2025_T1 S. 717;2953900.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);3451373.95;HH2027_T1 S. 709;497473.95
-Ergebnisplan;budget;09;7;Finanzerträge;2024;;;0.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
+Ergebnisplan;budget;09;7;Finanzerträge;2023;;;0.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 717;0.0
+Ergebnisplan;budget;09;7;Finanzerträge;2024;0.0;HH2024_KF S. 311;0.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
 Ergebnisplan;budget;09;7;Finanzerträge;2025;0.0;HH2025_T1 S. 717;0.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 709;0.0
-Ergebnisplan;budget;09;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
+Ergebnisplan;budget;09;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 717;0.0
+Ergebnisplan;budget;09;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 311;0.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 715;0.0
 Ergebnisplan;budget;09;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 717;0.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 709;0.0
-Ergebnisplan;budget;09;9;Ordentliche Erträge;2024;;;23393500.0;HH2025_T1 S. 717;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);23729019.0;HH2026_T1 S. 715;335519.0
+Ergebnisplan;budget;09;9;Ordentliche Erträge;2023;;;23275500.0;HH2024_KF S. 311;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);22827829.11;HH2025_T1 S. 717;-447670.89
+Ergebnisplan;budget;09;9;Ordentliche Erträge;2024;23393100.0;HH2024_KF S. 311;23393500.0;HH2025_T1 S. 717;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);23729019.0;HH2026_T1 S. 715;335519.0
 Ergebnisplan;budget;09;9;Ordentliche Erträge;2025;25565000.0;HH2025_T1 S. 717;25565000.0;HH2026_T1 S. 715;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);29386877.29;HH2027_T1 S. 709;3821877.29
 Ergebnisplan;budget;10;1;Steuern und ähnliche Abgaben;2024;;;4182000.0;HH2025_T1 S. 770;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4606783.05;HH2026_T1 S. 766;424783.05
 Ergebnisplan;budget;10;1;Steuern und ähnliche Abgaben;2025;3692000.0;HH2025_T1 S. 770;4592000.0;HH2026_T1 S. 766;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);4884319.77;HH2027_T1 S. 762;292319.77
@@ -499,49 +724,71 @@ Ergebnisplan;budget;10;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024
 Ergebnisplan;budget;10;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 770;0.0;HH2026_T1 S. 766;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 762;0.0
 Ergebnisplan;budget;10;9;Ordentliche Erträge;2024;;;183896300.0;HH2025_T1 S. 770;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);185350413.34;HH2026_T1 S. 766;1454113.34
 Ergebnisplan;budget;10;9;Ordentliche Erträge;2025;231805500.0;HH2025_T1 S. 770;233426900.0;HH2026_T1 S. 766;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);234073132.96;HH2027_T1 S. 762;646232.96
-Ergebnisplan;gesamt;gesamt;1;Steuern und ähnliche Abgaben;2024;;;4182000.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4606783.05;HH2026_T1 S. 128;424783.05
+Ergebnisplan;gesamt;gesamt;1;Steuern und ähnliche Abgaben;2023;;;4682000.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);4459283.46;HH2025_T1 S. 122;-222716.54
+Ergebnisplan;gesamt;gesamt;1;Steuern und ähnliche Abgaben;2024;4182000.0;HH2024_KF S. 116;4182000.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);4606783.05;HH2026_T1 S. 128;424783.05
 Ergebnisplan;gesamt;gesamt;1;Steuern und ähnliche Abgaben;2025;3692000.0;HH2025_T1 S. 122;4592000.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);4884319.77;HH2027_T1 S. 120;292319.77
-Ergebnisplan;gesamt;gesamt;10;Personalaufwendungen;2024;;;70619900.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);68393437.4;HH2026_T1 S. 128;-2226462.6
+Ergebnisplan;gesamt;gesamt;10;Personalaufwendungen;2023;;;66290100.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);63116038.92;HH2025_T1 S. 122;-3174061.08
+Ergebnisplan;gesamt;gesamt;10;Personalaufwendungen;2024;70619900.0;HH2024_KF S. 116;70619900.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);68393437.4;HH2026_T1 S. 128;-2226462.6
 Ergebnisplan;gesamt;gesamt;10;Personalaufwendungen;2025;74839700.0;HH2025_T1 S. 122;74839700.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);73798612.15;HH2027_T1 S. 120;-1041087.85
-Ergebnisplan;gesamt;gesamt;11;Versorgungsaufwendungen;2024;;;0.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);13952.92;HH2026_T1 S. 128;13952.92
+Ergebnisplan;gesamt;gesamt;11;Versorgungsaufwendungen;2023;;;0.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 122;0.0
+Ergebnisplan;gesamt;gesamt;11;Versorgungsaufwendungen;2024;0.0;HH2024_KF S. 116;0.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);13952.92;HH2026_T1 S. 128;13952.92
 Ergebnisplan;gesamt;gesamt;11;Versorgungsaufwendungen;2025;0.0;HH2025_T1 S. 122;0.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);12704.84;HH2027_T1 S. 120;12704.84
-Ergebnisplan;gesamt;gesamt;12;Aufwendungen für Sach- und Dienstleistungen;2024;;;47285000.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);46016936.14;HH2026_T1 S. 128;-1268063.86
+Ergebnisplan;gesamt;gesamt;12;Aufwendungen für Sach- und Dienstleistungen;2023;;;42429100.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);33779705.49;HH2025_T1 S. 122;-8649394.51
+Ergebnisplan;gesamt;gesamt;12;Aufwendungen für Sach- und Dienstleistungen;2024;47285000.0;HH2024_KF S. 116;47285000.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);46016936.14;HH2026_T1 S. 128;-1268063.86
 Ergebnisplan;gesamt;gesamt;12;Aufwendungen für Sach- und Dienstleistungen;2025;61660100.0;HH2025_T1 S. 122;63335800.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);55231237.56;HH2027_T1 S. 120;-8104562.44
-Ergebnisplan;gesamt;gesamt;13;Transferaufwendungen;2024;;;158525800.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);172288743.48;HH2026_T1 S. 128;13762943.48
+Ergebnisplan;gesamt;gesamt;13;Transferaufwendungen;2023;;;159696700.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);156943333.16;HH2025_T1 S. 122;-2753366.84
+Ergebnisplan;gesamt;gesamt;13;Transferaufwendungen;2024;158525800.0;HH2024_KF S. 116;158525800.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);172288743.48;HH2026_T1 S. 128;13762943.48
 Ergebnisplan;gesamt;gesamt;13;Transferaufwendungen;2025;179540200.0;HH2025_T1 S. 122;183350800.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);187718592.93;HH2027_T1 S. 120;4367792.93
-Ergebnisplan;gesamt;gesamt;14;sonstige ordentliche Aufwendungen;2024;;;138867700.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);134307789.8;HH2026_T1 S. 128;-4559910.2
+Ergebnisplan;gesamt;gesamt;14;sonstige ordentliche Aufwendungen;2023;;;133487600.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);129779610.31;HH2025_T1 S. 122;-3707989.69
+Ergebnisplan;gesamt;gesamt;14;sonstige ordentliche Aufwendungen;2024;138867700.0;HH2024_KF S. 116;138867700.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);134307789.8;HH2026_T1 S. 128;-4559910.2
 Ergebnisplan;gesamt;gesamt;14;sonstige ordentliche Aufwendungen;2025;144191800.0;HH2025_T1 S. 122;143391800.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);135182270.85;HH2027_T1 S. 120;-8209529.15
-Ergebnisplan;gesamt;gesamt;15;Zinsen und sonstige Finanzaufwendungen;2024;;;621100.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);592989.74;HH2026_T1 S. 128;-28110.26
+Ergebnisplan;gesamt;gesamt;15;Zinsen und sonstige Finanzaufwendungen;2023;;;576200.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);642290.31;HH2025_T1 S. 122;66090.31
+Ergebnisplan;gesamt;gesamt;15;Zinsen und sonstige Finanzaufwendungen;2024;621100.0;HH2024_KF S. 116;621100.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);592989.74;HH2026_T1 S. 128;-28110.26
 Ergebnisplan;gesamt;gesamt;15;Zinsen und sonstige Finanzaufwendungen;2025;767400.0;HH2025_T1 S. 122;767400.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);3405314.02;HH2027_T1 S. 120;2637914.02
-Ergebnisplan;gesamt;gesamt;16;bilanzielle Abschreibungen;2024;;;13848900.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);12301437.49;HH2026_T1 S. 128;-1547462.51
+Ergebnisplan;gesamt;gesamt;16;bilanzielle Abschreibungen;2023;;;14688100.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);11473576.03;HH2025_T1 S. 122;-3214523.97
+Ergebnisplan;gesamt;gesamt;16;bilanzielle Abschreibungen;2024;13848900.0;HH2024_KF S. 116;13848900.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);12301437.49;HH2026_T1 S. 128;-1547462.51
 Ergebnisplan;gesamt;gesamt;16;bilanzielle Abschreibungen;2025;16594000.0;HH2025_T1 S. 122;16594000.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);15417224.79;HH2027_T1 S. 120;-1176775.21
-Ergebnisplan;gesamt;gesamt;17;Ordentliche Aufwendungen;2024;;;429768400.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);433915286.97;HH2026_T1 S. 128;4146886.97
+Ergebnisplan;gesamt;gesamt;17;Ordentliche Aufwendungen;2023;;;417167800.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);395734554.22;HH2025_T1 S. 122;-21433245.78
+Ergebnisplan;gesamt;gesamt;17;Ordentliche Aufwendungen;2024;429768400.0;HH2024_KF S. 116;429768400.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);433915286.97;HH2026_T1 S. 128;4146886.97
 Ergebnisplan;gesamt;gesamt;17;Ordentliche Aufwendungen;2025;477593200.0;HH2025_T1 S. 122;482279500.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);470765957.14;HH2027_T1 S. 120;-11513542.86
-Ergebnisplan;gesamt;gesamt;18;Ordentliches Ergebnis;2024;;;-2111200.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5481490.0;HH2026_T1 S. 128;7592690.0
+Ergebnisplan;gesamt;gesamt;18;Ordentliches Ergebnis;2023;;;-17755200.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-1232562.31;HH2025_T1 S. 122;16522637.69
+Ergebnisplan;gesamt;gesamt;18;Ordentliches Ergebnis;2024;-2111200.0;HH2024_KF S. 116;-2111200.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5481490.0;HH2026_T1 S. 128;7592690.0
 Ergebnisplan;gesamt;gesamt;18;Ordentliches Ergebnis;2025;17166700.0;HH2025_T1 S. 122;11501800.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);28697083.35;HH2027_T1 S. 120;17195283.35
-Ergebnisplan;gesamt;gesamt;19;außerordentliche Erträge;2024;;;0.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 128;0.0
+Ergebnisplan;gesamt;gesamt;19;außerordentliche Erträge;2023;;;0.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 122;0.0
+Ergebnisplan;gesamt;gesamt;19;außerordentliche Erträge;2024;0.0;HH2024_KF S. 116;0.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 128;0.0
 Ergebnisplan;gesamt;gesamt;19;außerordentliche Erträge;2025;0.0;HH2025_T1 S. 122;0.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 120;0.0
-Ergebnisplan;gesamt;gesamt;2;Zuwendungen und allgemeine Umlagen;2024;;;323454700.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);323653277.85;HH2026_T1 S. 128;198577.85
+Ergebnisplan;gesamt;gesamt;2;Zuwendungen und allgemeine Umlagen;2023;;;296057700.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);289924615.9;HH2025_T1 S. 122;-6133084.1
+Ergebnisplan;gesamt;gesamt;2;Zuwendungen und allgemeine Umlagen;2024;323454700.0;HH2024_KF S. 116;323454700.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);323653277.85;HH2026_T1 S. 128;198577.85
 Ergebnisplan;gesamt;gesamt;2;Zuwendungen und allgemeine Umlagen;2025;375519300.0;HH2025_T1 S. 122;376240700.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);374245873.07;HH2027_T1 S. 120;-1994826.93
-Ergebnisplan;gesamt;gesamt;20;außerordentliche Aufwendungen;2024;;;0.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 128;0.0
+Ergebnisplan;gesamt;gesamt;20;außerordentliche Aufwendungen;2023;;;0.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 122;0.0
+Ergebnisplan;gesamt;gesamt;20;außerordentliche Aufwendungen;2024;0.0;HH2024_KF S. 116;0.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 128;0.0
 Ergebnisplan;gesamt;gesamt;20;außerordentliche Aufwendungen;2025;0.0;HH2025_T1 S. 122;0.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 120;0.0
-Ergebnisplan;gesamt;gesamt;21;Außerordentliches Ergebnis;2024;;;0.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 128;0.0
+Ergebnisplan;gesamt;gesamt;21;Außerordentliches Ergebnis;2023;;;0.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 122;0.0
+Ergebnisplan;gesamt;gesamt;21;Außerordentliches Ergebnis;2024;0.0;HH2024_KF S. 116;0.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 128;0.0
 Ergebnisplan;gesamt;gesamt;21;Außerordentliches Ergebnis;2025;0.0;HH2025_T1 S. 122;0.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 120;0.0
-Ergebnisplan;gesamt;gesamt;22;Jahresergebnis;2024;;;-2111200.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5481490.0;HH2026_T1 S. 128;7592690.0
+Ergebnisplan;gesamt;gesamt;22;Jahresergebnis;2023;;;-17755200.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);-1232562.31;HH2025_T1 S. 122;16522637.69
+Ergebnisplan;gesamt;gesamt;22;Jahresergebnis;2024;-2111200.0;HH2024_KF S. 116;-2111200.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);5481490.0;HH2026_T1 S. 128;7592690.0
 Ergebnisplan;gesamt;gesamt;22;Jahresergebnis;2025;17166700.0;HH2025_T1 S. 122;11501800.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);28697083.35;HH2027_T1 S. 120;17195283.35
-Ergebnisplan;gesamt;gesamt;3;sonstige Transfererträge;2024;;;5129700.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);3496826.07;HH2026_T1 S. 128;-1632873.93
+Ergebnisplan;gesamt;gesamt;3;sonstige Transfererträge;2023;;;4998100.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);5168513.14;HH2025_T1 S. 122;170413.14
+Ergebnisplan;gesamt;gesamt;3;sonstige Transfererträge;2024;5129700.0;HH2024_KF S. 116;5129700.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);3496826.07;HH2026_T1 S. 128;-1632873.93
 Ergebnisplan;gesamt;gesamt;3;sonstige Transfererträge;2025;5494300.0;HH2025_T1 S. 122;2894300.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);3674643.71;HH2027_T1 S. 120;780343.71
-Ergebnisplan;gesamt;gesamt;4;öffentlich-rechtliche Leistungsentgelte;2024;;;19660500.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);20679135.49;HH2026_T1 S. 128;1018635.49
+Ergebnisplan;gesamt;gesamt;4;öffentlich-rechtliche Leistungsentgelte;2023;;;20289600.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);20150862.83;HH2025_T1 S. 122;-138737.17
+Ergebnisplan;gesamt;gesamt;4;öffentlich-rechtliche Leistungsentgelte;2024;19660500.0;HH2024_KF S. 116;19660500.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);20679135.49;HH2026_T1 S. 128;1018635.49
 Ergebnisplan;gesamt;gesamt;4;öffentlich-rechtliche Leistungsentgelte;2025;21725500.0;HH2025_T1 S. 122;21725500.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);25715973.67;HH2027_T1 S. 120;3990473.67
-Ergebnisplan;gesamt;gesamt;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;;;63658500.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);73858050.69;HH2026_T1 S. 128;10199550.69
+Ergebnisplan;gesamt;gesamt;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2023;;;62407000.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);64412246.92;HH2025_T1 S. 122;2005246.92
+Ergebnisplan;gesamt;gesamt;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2024;63658500.0;HH2024_KF S. 116;63658500.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);73858050.69;HH2026_T1 S. 128;10199550.69
 Ergebnisplan;gesamt;gesamt;5;privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen;2025;74759000.0;HH2025_T1 S. 122;74759000.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);75177092.46;HH2027_T1 S. 120;418092.46
-Ergebnisplan;gesamt;gesamt;6;sonstige ordentliche Erträge;2024;;;10424500.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10813397.95;HH2026_T1 S. 128;388897.95
+Ergebnisplan;gesamt;gesamt;6;sonstige ordentliche Erträge;2023;;;10626600.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);9334129.19;HH2025_T1 S. 122;-1292470.81
+Ergebnisplan;gesamt;gesamt;6;sonstige ordentliche Erträge;2024;10424500.0;HH2024_KF S. 116;10424500.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);10813397.95;HH2026_T1 S. 128;388897.95
 Ergebnisplan;gesamt;gesamt;6;sonstige ordentliche Erträge;2025;12369800.0;HH2025_T1 S. 122;12369800.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);14110175.83;HH2027_T1 S. 120;1740375.83
-Ergebnisplan;gesamt;gesamt;7;Finanzerträge;2024;;;1147300.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2289305.87;HH2026_T1 S. 128;1142005.87
+Ergebnisplan;gesamt;gesamt;7;Finanzerträge;2023;;;351600.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);1052340.47;HH2025_T1 S. 122;700740.47
+Ergebnisplan;gesamt;gesamt;7;Finanzerträge;2024;1147300.0;HH2024_KF S. 116;1147300.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);2289305.87;HH2026_T1 S. 128;1142005.87
 Ergebnisplan;gesamt;gesamt;7;Finanzerträge;2025;1200000.0;HH2025_T1 S. 122;1200000.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);1654961.98;HH2027_T1 S. 120;454961.98
-Ergebnisplan;gesamt;gesamt;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;;;0.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 128;0.0
+Ergebnisplan;gesamt;gesamt;8;aktivierte Eigenleistungen, Bestandsveränderungen;2023;;;0.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);0.0;HH2025_T1 S. 122;0.0
+Ergebnisplan;gesamt;gesamt;8;aktivierte Eigenleistungen, Bestandsveränderungen;2024;0.0;HH2024_KF S. 116;0.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 128;0.0
 Ergebnisplan;gesamt;gesamt;8;aktivierte Eigenleistungen, Bestandsveränderungen;2025;0.0;HH2025_T1 S. 122;0.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 120;0.0
-Ergebnisplan;gesamt;gesamt;9;Ordentliche Erträge;2024;;;427657200.0;HH2025_T1 S. 122;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);439396776.97;HH2026_T1 S. 128;11739576.97
+Ergebnisplan;gesamt;gesamt;9;Ordentliche Erträge;2023;;;399412600.0;HH2024_KF S. 116;;Vorjahresspalte HH 2024 (kann Nachträge enthalten);394501991.91;HH2025_T1 S. 122;-4910608.09
+Ergebnisplan;gesamt;gesamt;9;Ordentliche Erträge;2024;427657200.0;HH2024_KF S. 116;427657200.0;HH2025_T1 S. 122;Beschluss;Vorjahresspalte HH 2025 (kann Nachträge enthalten);439396776.97;HH2026_T1 S. 128;11739576.97
 Ergebnisplan;gesamt;gesamt;9;Ordentliche Erträge;2025;494759900.0;HH2025_T1 S. 122;493781300.0;HH2026_T1 S. 128;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);499463040.49;HH2027_T1 S. 120;5681740.49
 Ergebnisplan;produkt;11111;1;Steuern und ähnliche Abgaben;2024;;;0.0;HH2025_T1 S. 287;;Vorjahresspalte HH 2025 (kann Nachträge enthalten);0.0;HH2026_T1 S. 293;0.0
 Ergebnisplan;produkt;11111;1;Steuern und ähnliche Abgaben;2025;0.0;HH2025_T1 S. 287;0.0;HH2026_T1 S. 293;Beschluss;Vorjahresspalte HH 2026 (kann Nachträge enthalten);0.0;HH2027_T1 S. 285;0.0

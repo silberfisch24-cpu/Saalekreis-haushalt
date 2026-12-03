@@ -183,3 +183,12 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Ordentliche Rücklage Beginn 2027: beide Werte als ungeklärter Widerspruch gezeigt, Vorbericht HH2027_T1 S. 92 (19.666,1 T€) und Rücklagenübersicht HH2027_T1 S. 769 (24.600,0 T€), Differenz [R] +4.933,9 T€; Hinweis auf HH2027_VORLAGE S. 1. Keine Auflösung durch T2.
 - Übersicht: Karte T10 verlinkt in den neuen Bereich.
 
+
+## 2026-12-03 – Vorjahr 2026 eingearbeitet (Beschluss BV 871/2025)
+- Entscheidung (Christian/Koordinator): Plan 2026 = Beschluss vollständig; Nachtrag 1/2026 (BV 973/2026) folgt als Änderungsebene (`planaenderung`).
+- Eine DB je Planjahr, gleiches Schema: `db/haushalt.sqlite` (2027 Vorlage), `db/haushalt_2026.sqlite` (2026 Beschluss). Aufbau: `python3 -I scripts/build_db.py 2026`, Prüfung: `python3 -I tests/test_plausibilitaet.py db/haushalt_2026.sqlite`.
+- Quellen: `data/dokumente_2026.csv` (HH2026_T1, _T2WP, _ANL2, _ANL3, _ANL3_ANH1–3, NT1-Vorlage und Lesefassung); Zwischendaten `data/hh2026/`.
+- Umfang: 54.679 Werte, 149 Produkte, 5.957 Stellenzeilen, 20 Gemeinden.
+- Kernprüfungen 2026 ohne Abweichung: Ergebnisplan-Identitäten (5.754), Kontensummen (5.496), Produkt→Budget (1.500), Budget→Gesamt (150), Finanzplan.
+- Parser leicht verallgemeinert (Anl. 2 Erhaltung „20xx bis 20xx“, „keine Planung“ in Anh. 2); 2027-Ausgaben unverändert, 2027-Tests 132/0.
+- **Offen 2026 (Parser-Lücken, Zahlen dort noch nicht verwenden):** Stellenplan-Abschnitt Sondervermögen nicht erkannt (6 Beamte in Kernverwaltung), Summenzeile Arbeitnehmer liest 0, Projektstellen 25,8 statt 21,8; Anl. 2 Erhaltung (komprimiertes Layout, 61 Summenabweichungen, Folgezeilen ohne Produkt); Anl. 4 Druck-Summen nicht gefunden; Anl. 3 Rekapitulationen; Anl. 2 Änderungen zum Entwurf nicht gelesen. Übrige Testfehler sind 2027-spezifische Seitenprüfungen.

@@ -69,13 +69,16 @@ def anh2(pdf, dok):
             if not years:
                 continue
             # Zahlen (auch fehlerhaft gedruckte wie '1.530.4') rechts der Namensspalte
-            vals = [w for w in l if re.fullmatch(r"-?[\d.]+,\d|-?\d{1,3}(\.\d{3})*\.\d", w[0])]
+            l = [w for i, w in enumerate(l) if not (w[0] == "Planung" and i and l[i - 1][0] == "keine")]  # „keine Planung“ (HH 2026)
+            vals = [w for w in l if w[0] == "keine" or re.fullmatch(r"-?[\d.]+,\d|-?\d{1,3}(\.\d{3})*\.\d", w[0])]
             name = " ".join(w[0] for w in l if w not in vals).strip()
             if len(vals) != len(years) or not name:
                 continue
             for (y, a), w in zip(zip(years, arts), vals):
                 roh = w[0]
                 hinweis = None
+                if roh == "keine":
+                    continue  # Gemeinde hat keine Planung gemeldet
                 if re.fullmatch(r"-?\d{1,3}(\.\d{3})*\.\d", roh):
                     v = float(roh.replace(".", "", roh.count(".") - 1))  # '1.530.4' -> 1530.4 (Druckfehler Dezimalpunkt)
                     hinweis = f"Druckbild '{roh}' (Punkt statt Komma) als {v} gelesen"
@@ -90,8 +93,9 @@ if __name__ == "__main__":
     a2, d2, h2, dh2, outdir = sys.argv[1:6]
     outdir = pathlib.Path(outdir)
     rows = anl2(a2, d2)
-    with open(outdir / "aenderungen_entwurf.csv", "w", newline="") as fh:
-        wr = csv.DictWriter(fh, fieldnames=list(rows[0])); wr.writeheader(); wr.writerows(rows)
+    if rows:  # HH 2026: Anl. 2 in verdichtetem Druckbild (Konto und Maßnahme ohne Abstand) – noch nicht gelesen
+        with open(outdir / "aenderungen_entwurf.csv", "w", newline="") as fh:
+            wr = csv.DictWriter(fh, fieldnames=list(rows[0])); wr.writeheader(); wr.writerows(rows)
     g = anh2(h2, dh2)
     with open(outdir / "gemeinden_saldo.csv", "w", newline="") as fh:
         wr = csv.DictWriter(fh, fieldnames=list(g[0])); wr.writeheader(); wr.writerows(g)

@@ -1,0 +1,11 @@
+dokument_id,haushaltsjahr,stand,dokumentart,titel,vorlage_nr,sitzung,quelle_url,datei
+HH2026_VORLAGE,2026,Beschluss,Vorlage,Beschlussvorlage Haushaltssatzung 2026,BV 871/2025,,,raw/pdf/2026_Beschluss_Vorlage.pdf
+HH2026_T1,2026,Beschluss,HH-Plan Teil I,Haushaltsplan 2026 Teil I (BV 871/2025),BV 871/2025,,https://ratsinfo.saalekreis.de/bi/getfile.asp?id=72107&type=do,raw/pdf/2026_Beschluss_HH-Plan_Teil-I.pdf
+HH2026_T2WP,2026,Beschluss,HH-Plan Teil II,Haushaltsplan 2026 Teil II – Wirtschaftspläne der Beteiligungen,BV 871/2025,,,raw/pdf/2026_Beschluss_HH-Plan_Teil-II-WP.pdf
+HH2026_ANL2,2026,Beschluss,Anlage 2,Änderungen des Haushaltsplanes zum Entwurf 2026,BV 871/2025,,,raw/pdf/2026_Beschluss_Anl2_Aenderungen-zum-Entwurf.pdf
+HH2026_ANL3,2026,Beschluss,Anlage 3,Abwägungsprozess zur Festsetzung der Hebesätze der Kreisumlage 2026,BV 871/2025,,,raw/pdf/2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf
+HH2026_ANL3_ANH1,2026,Beschluss,Anlage 3 Anhang 1,Haushaltsdaten der Städte und Gemeinden für die Festsetzung der Hebesätze der Kreisumlage 2026,BV 871/2025,,,raw/pdf/2026_Beschluss_Anl3-Anh1_HH-Daten-Gemeinden-Hebesaetze-KU.pdf
+HH2026_ANL3_ANH2,2026,Beschluss,Anlage 3 Anhang 2,Saldo laufende Verwaltungstätigkeit der Gemeinden 2026,BV 871/2025,,,raw/pdf/2026_Beschluss_Anl3-Anh2_Saldo-lfd-Verwaltungstaetigkeit.pdf
+HH2026_ANL3_ANH3,2026,Beschluss,Anlage 3 Anhang 3,Abfrage Haushaltsdaten Städte/Gemeinden 2026 (Scan),BV 871/2025,,https://ratsinfo.saalekreis.de/bi/getfile.asp?id=72123&type=do,raw/pdf/2026_Beschluss_Anl3-Anh3_Abfrage-HH-Daten-Staedte-Gemeinden.pdf
+HH2026_NT1_VORLAGE,2026,Nachtrag1,Vorlage,Beschlussvorlage 1. Nachtragshaushaltssatzung 2026,BV 973/2026,,https://ratsinfo.saalekreis.de/bi/getfile.asp?id=77404&type=do,raw/pdf/2026_NT1_Vorlage.pdf
+HH2026_NT1,2026,Nachtrag1,HH-Plan Nachtrag,1. Nachtragshaushaltsplan 2026 (Lesefassung),BV 973/2026,,,raw/pdf/2026_NT1_HH-Plan_Lesefassung.pdf

@@ -24,7 +24,7 @@ from hhlib import words, lines, line_text, is_num, to_num
 
 ANLAGEN = [  # (kürzel, Titel-Regex, plan, Faktor in EUR)
     ("Anl1_Zuschuesse", r"Zuweisungen und Zuschüsse des Landkreises", "Zuschuss", 1),
-    ("Anl2_Erhaltung", r"Erhaltungsaufwand 20\d\d bis 20\d\d", "Erhaltung", 1000),
+    ("Anl2_Erhaltung", r"Erhaltungsaufwand 20\d\d ?(bis|-) ?20\d\d", "Erhaltung", 1000),
     ("Anl3_Investitionen", r"Investitionsprogramm 20\d\d (bis|-) 20\d\d", "Investition", 1000),
     ("Anl4_BeweglichesAV", r"Investitionen bewegliches Anlagevermögen", "Investition", 1),
     ("VE_Uebersicht", r"Übersicht über die aus Verpflichtungsermächtigungen", "VE", 1),

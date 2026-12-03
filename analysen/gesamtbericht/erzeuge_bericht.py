@@ -52,6 +52,7 @@ ZEILEN_AUFWAND = range(10, 17)
 
 # ---------------------------------------------------------------- Format-Helfer
 def de(x, nk=1):
+    x = round(x, nk) + 0.0  # kein „−0,0“
     s = f"{x:,.{nk}f}"
     return s.replace(",", "§").replace(".", ",").replace("§", ".").replace("-", "−")
 
@@ -397,7 +398,7 @@ def amt_produktliste(D, prods, MP):
 
 QB_KONTEN = {  # Querbudgets, deren Abgrenzung lt. S. 15 nur aus Sachkonto-Präfixen besteht → aus Konten nachrechenbar
     "99-2": (("4531", "4534", "4571", "4581"), ("5711", "5471")),
-    "99-3": (("4811",), ("5811",)),
+    "99-3": (("481100",), ("581100", "581102")),  # exakt lt. S. 15 (ohne 481101/581101)
 }
 RE_QB_BETRAG = re.compile(r"Budget - Zuschuss/Überschuss (-?[0-9.]+(?:,[0-9]+)?) (-?[0-9.]+(?:,[0-9]+)?) (-?[0-9.]+(?:,[0-9]+)?)")
 
@@ -438,13 +439,17 @@ def querbudget_texte(D, tb):
         elif kz in QB_KONTEN:
             ert, aufw = QB_KONTEN[kz]
             def summe(praef, j):
-                return sum(D.k(key, j) for key in D.K if key[1].startswith(praef))
+                return sum(D.k(key, j) for key in D.K
+                           if (key[1] == praef if len(praef) == 6 else key[1].startswith(praef)))
             e = {j: sum(summe(x, j) for x in ert) - sum(summe(x, j) for x in aufw) for j in D.jahre}
             vol = {j: sum(summe(x, j) for x in aufw) for j in D.jahre}
-            teile.append(f"Kein eigener Abschnitt im Vorbericht. Nachgerechnet aus den Sachkonten der Teilergebnispläne [R]: "
+            teile.append(f"Nachgerechnet aus den Sachkonten der Teilergebnispläne [R]: "
                          f"Erträge − Aufwendungen {teur(e[D.Y_IST])} ({D.Y_IST}) · {teur(e[D.Y_VJ])} ({D.Y_VJ}) · "
                          f"**{teur(e[D.Y])} TEUR** ({D.Y}) · {teur(e[D.Y_END])} ({D.Y_END}); Aufwendungen {D.Y} "
                          f"{teur(vol[D.Y])} TEUR.")
+            if kz == "99-2" and "TB21" in tb:
+                teile.append(f"Der Vorbericht nennt dieselben Werte als „Nettoabschreibungen inkl. Wertveränderungen“ "
+                             f"(S. {tb['TB21']['seite']}).")
             if kz == "99-3":
                 teile.append("Interne Leistungen gleichen sich im Gesamthaushalt aus (Erträge = Aufwendungen), sie verschieben "
                              "nur Kosten zwischen Produkten.")

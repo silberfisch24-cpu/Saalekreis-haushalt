@@ -505,7 +505,7 @@
    "bezeichnung": "Abschreibungen + Wertveränderung",
    "teilhaushalt": null,
    "produkte": [],
-   "text": "Querbudget 99-2 Abschreibungen + Wertveränderung. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): SK 4531+4534+5711+4571+4581+5471. Kein eigener Abschnitt im Vorbericht. Nachgerechnet aus den Sachkonten der Teilergebnispläne [R]: Erträge − Aufwendungen −5.699,4 (2025) · −6.533,9 (2026) · **−6.975,6 TEUR** (2027) · −7.906,6 (2030); Aufwendungen 2027 18.115,3 TEUR.",
+   "text": "Querbudget 99-2 Abschreibungen + Wertveränderung. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): SK 4531+4534+5711+4571+4581+5471. Nachgerechnet aus den Sachkonten der Teilergebnispläne [R]: Erträge − Aufwendungen −5.699,4 (2025) · −6.533,9 (2026) · **−6.975,6 TEUR** (2027) · −7.906,6 (2030); Aufwendungen 2027 18.115,3 TEUR. Der Vorbericht nennt dieselben Werte als „Nettoabschreibungen inkl. Wertveränderungen“ (S. 37).",
    "vorbericht": null,
    "art": "Querbudget"
   },
@@ -513,7 +513,7 @@
    "bezeichnung": "interne Leistungsverrechnung",
    "teilhaushalt": null,
    "produkte": [],
-   "text": "Querbudget 99-3 interne Leistungsverrechnung. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): SK 481100+581100+581102. Kein eigener Abschnitt im Vorbericht. Nachgerechnet aus den Sachkonten der Teilergebnispläne [R]: Erträge − Aufwendungen 0,0 (2025) · 0,0 (2026) · **0,0 TEUR** (2027) · 0,0 (2030); Aufwendungen 2027 1.395,2 TEUR. Interne Leistungen gleichen sich im Gesamthaushalt aus (Erträge = Aufwendungen), sie verschieben nur Kosten zwischen Produkten.",
+   "text": "Querbudget 99-3 interne Leistungsverrechnung. Abgrenzung lt. Übersicht Berechtigungsbudgets (S. 15): SK 481100+581100+581102. Nachgerechnet aus den Sachkonten der Teilergebnispläne [R]: Erträge − Aufwendungen 0,0 (2025) · 0,0 (2026) · **0,0 TEUR** (2027) · 0,0 (2030); Aufwendungen 2027 1.371,2 TEUR. Interne Leistungen gleichen sich im Gesamthaushalt aus (Erträge = Aufwendungen), sie verschieben nur Kosten zwischen Produkten.",
    "vorbericht": null,
    "art": "Querbudget"
   },

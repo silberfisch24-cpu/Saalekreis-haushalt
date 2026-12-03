@@ -10,9 +10,13 @@
 2. **Funktionierendes, durchsuchbares Modell des HH 2027** – geprüfte DB mit einer Oberfläche, in der Christian gezielt suchen
    und recherchieren kann (Volltext sowie Filter nach Budget/Amt, Produkt, Konto; Beleg je Zahl).
 3. **Wesentliche Entwicklungen** der Stellen, der Budgets und der Ämter.
-**Auslegung (Konzept-Thread, von Christian noch zu bestätigen):** „Entwicklung“ nutzt die Vergleichsspalten im HH-Plan 2027 selbst
-(Ergebnis 2025, Ansatz 2026, Ansatz 2027, Finanzplanung 2028–2030) bzw. Stellenplan 2027 mit Vorjahresangaben. Das ist mit E-007
-vereinbar, da keine Vorjahres-PDFs ausgewertet werden. T3–T5 beginnen vorbereitend parallel zu T2; Zahlen erst nach Prüfung.
+**Abschnitt 1 (bestätigt von Christian, 03.12.2026):** „Entwicklung“ nutzt zunächst die Vergleichsspalten im HH-Plan 2027 selbst
+(Ergebnis 2025, Ansatz 2026, Ansatz 2027, Finanzplanung 2028–2030) bzw. den Stellenplan 2027 mit seinen Vorjahresangaben.
+Das ist mit E-007 vereinbar, da keine Vorjahres-PDFs ausgewertet werden. T3–T5 beginnen vorbereitend parallel zu T2; Zahlen
+erst nach Prüfung.
+**Abschnitt 2 (Christian, 03.12.2026):** Ab dem Abend des 03.12.2026 sollen die PDFs der Vorjahre vorliegen. Danach werden die
+Entwicklungen im Haushalt mit den Originalplänen der Vorjahre genauer abgebildet. Die Datenaufnahme beginnt erst, wenn Christian
+die PDFs nach E-007 freigegeben hat.
 **Verworfen:** Nur geprüfte DB bis 09.12. (zu wenig für die Sitzungsvorbereitung); volles Dashboard 1.0 bis 09.12. (Risiko für die
 Datenprüfung); zusätzlicher Fragenkatalog an die Verwaltung (vorerst nicht gewählt).
 

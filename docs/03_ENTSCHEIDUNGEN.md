@@ -3,6 +3,26 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-010 · 03.12.2026 · Enge Pflichtdefinition für die Einstufung, Sortierung und Geografie (Entscheidung Christian, Konzept-Thread K)
+**Auftrag (Christian):** Alles identifizieren, was nach enger Definition keine gesetzliche Pflichtaufgabe des Landkreises ist,
+nach geeigneten Haushaltskriterien und, wo möglich, geografisch sortiert.
+**Entscheidung – Definition:** Als „Pflicht im engen Sinn“ gilt eine Position nur, wenn das Gesetz die Aufgabe (Ob) **und** deren
+Umfang/Standard festlegt. Alles andere wird gelistet: freiwillige Leistungen, Pflichtaufgaben mit gestaltbarem Umfang,
+Standards über dem gesetzlichen Minimum. Konkretisiert E-003; die Kategorien in `aufgabenart` bleiben bestehen,
+gelistet werden `freiwillig`, `Pflicht_eigen_gestaltbar` sowie Standards oberhalb des Minimums in den übrigen Kategorien.
+**Umsetzung (Konzeptvorschlag, Konzept-Thread):**
+- Granularität bis Konto/Maßnahme (nicht nur Produkt), damit wirklich alle Positionen erfasst sind.
+- Sortierung: Budget/Amt → Produktbereich/Produkt → Kontenart (Personal, Sachaufwand, Transfer/Zuschüsse, Investition);
+  zusätzlich Art des Spielraums (freiwillig / Standard über Minimum / gestaltbarer Umfang) und Zuschussbedarf in EUR.
+- Geografie: Zuordnung zu Gemeinde/Ort, wo der Plan Ort oder Empfänger nennt (Zuschussempfänger, Investitionsmaßnahmen,
+  Schulstandorte, Kreisstraßen, ÖPNV); sonst „kreisweit“. **Schemaänderung:** neues Feld Gemeinde/Ort (Umsetzung T2).
+- Einstufung bleibt begründete Annahme mit Rechtsgrundlage, getrennt von Fakten (Projektauftrag, Grundsatz 4).
+**Reihenfolge (Christian):** HH 2027 hat Vorrang. Die Entwicklungen ab 2024 (HH 2025, HH 2026 und Nachträge) spielen eine
+wichtige Rolle, weil dort getroffene Entscheidungen im HH 2027 aus Christians Sicht nicht angegangen werden.
+**Vorschlag (noch nicht entschieden):** eigene Auswertung „Entscheidungsspur 2024–2027“: je Thema Beschluss (HH/Nachtrag), Wirkung
+in Plan und Ist, Umgang im HH 2027 – mit Belegen; Bewertung als „Fehlentscheidung“ getrennt gekennzeichnet (Christian).
+**Verworfen:** nur Positionen ohne jede Rechtspflicht (gestaltbare Standards fehlten); zusätzlich Ermessensaufgaben einzeln markieren.
+
 ## E-009 · 03.12.2026 · Lieferumfang zur Kreistagssitzung 09.12.2026 (Entscheidung Christian, Konzept-Thread K)
 **Entscheidung:** Bis zur Kreistagssitzung am 09.12.2026 liegen vor:
 1. **Briefing HH 2027 mit Belegen** – kurze Auswertungen zu Jugendhilfe, Stellenplan/Personal, freiwilligen Leistungen und

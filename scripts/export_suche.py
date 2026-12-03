@@ -34,8 +34,13 @@ def personal():
                        for k, v in r.items()} for r in csv.DictReader(open(d / f, encoding="utf-8"), delimiter=";")]
     if not (d / "amt_2027.csv").exists():
         return None
+    z = ROOT / "analysen" / "personal" / "zeitreihe" / "ergebnis"
+    lz = lambda f: [{k: (v if k in text or k.startswith("dokument_id") else _zahl(v)) for k, v in r.items()}
+                    for r in csv.DictReader(open(z / f, encoding="utf-8"), delimiter=";")] if (z / f).exists() else []
     return dict(amt=lies("amt_2027.csv"), produkt=lies("produkt_2027.csv"), aend=lies("stellen_aenderungen_2027.csv"),
-                befristet=lies("befristet_projekt_2027.csv"))
+                befristet=lies("befristet_projekt_2027.csv"),
+                zr=dict(gesamt=lz("stellen_gesamt_zeitreihe.csv"), amt=lz("stellen_amt_zeitreihe.csv"),
+                        produkt=lz("stellen_produkt_zeitreihe.csv")))
 
 
 def jugendhilfe():
@@ -198,6 +203,13 @@ def vorjahr(con27):
     doks = {d: dict(titel=t, url=u, seiten=s, stand=st) for d, t, u, s, st in
             c26.execute("SELECT dokument_id, titel, quelle_url, seiten, stand FROM dokument WHERE dokument_id IN ('HH2026_T1','HH2026_NT1')")}
     zit = {("HH2026_T1", r["b"][1]) for r in gesamt + prod if r["b"][1]} | {("HH2026_NT1", n["s"]) for n in nach}
+    z = ROOT / "analysen" / "personal" / "zeitreihe" / "ergebnis"  # zitierte 2026-Seiten der Stellen-Zeitreihe (T4)
+    for f, d, sp in (("stellen_gesamt_zeitreihe.csv", "dokument_id", "seite"), ("stellen_produkt_zeitreihe.csv", "dokument_id_2026", "seite_tsp_2026")):
+        if (z / f).exists():
+            for r in csv.DictReader(open(z / f, encoding="utf-8"), delimiter=";"):
+                for col in (sp, "seite_tep_2026"):
+                    if r[d] == "HH2026_T1" and r.get(col):
+                        zit.add((r[d], int(r[col])))
     seiten = [r for r in c26.execute("SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND dokument_id IN ('HH2026_T1','HH2026_NT1') ORDER BY 1,2")
               if (r[0], r[1]) in zit]
     return dict(gesamt=gesamt, produkte=prod, nachtrag=nach), doks, seiten

@@ -35,6 +35,17 @@
 - CSV-Spalten unverändert (Atlas T2 nicht betroffen); Zahlen unverändert gegenüber PR #15, Seitenbelege je Amt gegen
   `stelle`/`wert` neu geprüft. PR prüft P, danach merged P.
 
+## Zeitreihe Stellenplan, Stufe 1 (03.12.2026 abends)
+- Auftrag Christian über Koordinator: Entwicklung Stellenplan und Stellen je Amt, Besetzung über die Zeit, Abbildung des
+  Stellenplans in der Kostenplanung (100 % oder Mischkalkulation), Vergleich über HH-Jahre.
+- Ergebnis: `analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md` mit drei SVG-Grafiken, CSVs in `zeitreihe/ergebnis/`
+  (`stellen_gesamt_zeitreihe.csv`, `stellen_amt_zeitreihe.csv`, `stellen_produkt_zeitreihe.csv`, `teilstellenplaene.csv`,
+  `personalbudget_plan_ist.csv`, `abstimmung.txt`). DBs unverändert; Stellenplan 2026 eigener Parser (mit T2 abgestimmt).
+- Befunde an T0/T2: Teilstellenpläne 2026 = 1.022,099 gegen Gesamtstellenplan 1.021,599 (Differenz in 6 Entgeltgruppen);
+  Vorbericht 2026 Ist 30.06.2025 879,862 gegen Stellenplan 880,859; neue Dauerstellen 2023: 4,000 (HH2026 S. 34) gegen 6,955
+  (HH2027 S. 38); Vorjahresspalte Soll 2026 im Plan 2027 weicht bei 18 Produkten vom Beschluss 2026 ab.
+- Stufe 2 offen (E-007): Stellenpläne 2024/2025 und Vorberichte Personalbudget 2021–2025, erst nach Freigabe durch Christian.
+
 ## Nächster Schritt
 - Ansicht „Personal“ im Haushaltsatlas mit T2 abstimmen (Datenquelle: CSVs in `ergebnis_2027/`).
 - Abschnitt 2 nach Freigabe der Vorjahres-PDFs (E-007/E-013): Plan-Ist je Amt, Fortschreibung befristeter Stellen,

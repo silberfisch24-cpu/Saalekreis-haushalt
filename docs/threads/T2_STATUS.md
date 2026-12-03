@@ -170,3 +170,9 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
   Stellenplan-Hinweise, Stellenänderungen, befristete Stellen. Personal als Kennzahlenleiste. Keine Pfeilketten mehr.
 - Export `freiwillig_zusatz` (PR #43 T5): Faktencheck und Analysesätze je Objekt, Kultur-Fundstellen, Verteilung auf
   Gemeinden mit Einzelnachweis. faktencheck.csv Zeile 26311 hat „;“ statt „|“ vor der Bewertung – Export rückt das zurecht.
+
+## Atlas: Jugendhilfe-Diagramme, Gemeinden über Jahre, aktive Filter (03.12.2026, DV 2026-12-03-1345)
+- Jugendhilfe: je Hilfeart Diagramme Fallzahl und Aufwand je Fall 2023–2030 (Daten T3 PR #51/#53, keine Exportänderung nötig).
+- Freiwillige Leistungen: Abschnitt „Leistungen an und für die Gemeinden über mehrere Jahre“ mit Jahresumschaltung und
+  Summe über gewählte Jahre (T5 PR #52; Export transfer/gemeinde_jahr/ausreisser, Summen nur zeitreihe=ja und zaehlt_in_summe=ja).
+- Aktiver Filter/Tab sichtbar: gewählter Chip gefüllt in Akzentfarbe mit Haken, aktiver Navigationspunkt unterstrichen.

@@ -47,4 +47,4 @@ Vorjahresvergleich nur als Modell (E-007). Rechtsfragen mit R. Zahlen vor Merge 
   (Stichtag, Zusätzlichkeit, Förderquote 100 %); Verwendung der Sonderrücklage für Investitionen zum Haushaltsausgleich;
   Bindung von Investitionskrediten (§ 108 KVG LSA).
 - P: Nachprüfung V1/V2 gegen PDF, insbesondere S. 92, 106–112, 121–122, 768–769, `HH2027_ANL3` S. 14 und 20.
-- T2: Atlas-Einbindung nach Merge.
+- Atlas: Einbindung selbst umgesetzt (export_suche.py `schulden`, Block auf der Übersicht, DV 2026-12-03-1700), Abstimmung P.

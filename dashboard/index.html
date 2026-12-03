@@ -160,7 +160,7 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-1600"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-03-1700"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -249,6 +249,7 @@ function vStart(){
   <p class="hint" style="max-width:75ch">Alle Zahlen stammen aus der Beschlussvorlage BV 062/2026 für den Kreistag am 09.12.2026 und tragen ihren Beleg (Dokument und Seite).
   Ergebnis 2025 ist das Rechnungsergebnis, 2026 der Ansatz des Vorjahres, 2027 der Planansatz, 2028–2030 die Finanzplanung. Suchen Sie oben nach Begriffen, Produkt- oder Kontonummern.</p></div>
   ${hauptbefundeBlock()}
+  ${schuldenBlock()}
   ${berichtBlock("gesamt")}
   <section class="block"><h2>Gesamtergebnisplan (Eckzeilen)</h2><div class="tbl"><table>${yearHead("Zeile")}
     ${pick.map(z=>`<tr class="${[18,22].includes(z.z)?"sum":""}"><td>${z.z} ${esc(z.pos)}</td>${yearCells(z.w)}<td>${spark(z.w,richt(z))}</td><td class="src">${beleg(z.dok,z.s)}</td></tr>`).join("")}
@@ -941,6 +942,15 @@ function hauptbefundeBlock(){
   ${H.map(h=>`<article style="border:1px solid var(--line,#ddd);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px">${esc(h.titel)}</h3><div class="bt">${md(h.kernaussage)}</div>
    ${h.datei?`<p class="hint"><a href="${GHR}${esc(h.datei)}" target="_blank" rel="noopener">Ganze Analyse lesen ↗</a></p>`:""}</article>`).join("")}</div>
   <p class="hint">Kennzeichen: Fakt ohne Zusatz · <span class="badge">R</span> Rechnung · <span class="badge">E</span> Einstufung T5 · <span class="badge">KI</span> Einschätzung der KI. „S. n“ führt zur Seite in Teil I.</p></section>`;
+}
+function schuldenBlock(){
+  const S=D.schulden, H=S?.gesamt?.hauptbefunde; if(!H||!H.length) return "";
+  const GHR="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/";
+  return `<section class="block bericht"><h2>Schulden, Rücklagen und Sondervermögen <span class="badge" title="Analysen Thread T10 aus der Datenbasis, Planstand ${esc(S.meta?.planstand||"")}">Analyse T10</span></h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
+  ${H.map(h=>`<article style="border:1px solid var(--line,#ddd);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px">${esc(h.titel)}</h3><div class="bt">${md(h.kernaussage)}</div>
+   ${h.datei?`<p class="hint"><a href="${GHR}${esc(h.datei)}" target="_blank" rel="noopener">Ganze Analyse lesen ↗</a></p>`:""}</article>`).join("")}</div>
+  <p class="hint">Kennzeichen: Fakt ohne Zusatz · <span class="badge">R</span> Rechnung · <span class="badge">These</span> These Christian, keine Feststellung · <span class="badge">KI</span> Einschätzung der KI. „S. n“ führt zur Seite in Teil I.</p></section>`;
 }
 function berichtBlock(ebene,key){
   const B=D.bericht; if(!B) return "";

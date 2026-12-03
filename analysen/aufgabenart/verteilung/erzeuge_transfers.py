@@ -7,7 +7,7 @@ Ergänzt `erzeuge_verteilung.py` (nur freiwillige Leistungen, ein Planjahr) um
   - Sondereffekte (Straßenbahn Linie 5 im Saalekreis),
   - mittelbar zugeordnete Leistungen (Standorte, Kreisstraßen, Kanalanteile, Linie 5 nach Haltestellen) mit Sicherheit,
   - die Gegenrichtung (Zuweisungen und Erstattungen von Gemeinden; Kreisumlage nur in gemeinde_jahr.csv),
-  - je Haushaltsjahr 2021–2030, soweit ein Plan in der DB liegt.
+  - je Haushaltsjahr 2021–2030, soweit ein Plan in einer der DBs liegt (HH 2027 Vorlage, HH 2026 Beschluss, …).
 
 Grundsätze
   - Standortprinzip wie in `erzeuge_verteilung.py`; Gemeinde nur mit Beleg (Spalte beleg), sonst „nicht aufgeteilt“.
@@ -20,8 +20,8 @@ Grundsätze
   - zeitreihe = ja markiert genau die Zeile, die für Haushaltsjahr, Posten und Gemeinde gilt (Absprache T2).
   - in_summe_freiwillig = ja für die Summe „freiwillige Leistungen“ (Standort und kreisweit); Mischnutzung und
     Investitions-Eigenanteil stehen außerhalb dieser Summe.
-  - Vorjahre (Planjahre vor 2027) werden erst eingelesen, wenn Christian die PDFs freigibt (E-007); das Skript
-    nimmt jedes Planjahr, das in der DB liegt, ohne Codeänderung.
+  - Mehrere Pläne: je Quelle (DB und Planstand) jedes Planjahr, das dort liegt. Zeilen-IDs von Anlagen sind je DB
+    verschieden; Zuordnungen auf Anlagenzeilen gelten deshalb nur für den Plan, dessen Dokument sie belegen.
 
 Ausgaben (Ordner dieses Skripts, Trenner „;“)
   gemeinde_transfer.csv      lange Tabelle, eine Zeile je Posten, Gemeinde, Planjahr und Haushaltsjahr
@@ -30,7 +30,7 @@ Ausgaben (Ordner dieses Skripts, Trenner „;“)
   TRANSFERS_TABELLEN.md      Übersicht je Jahr, kumuliert, je Einwohner, Ausreißer
 
 Aufruf aus dem Repo-Root:
-  python3 -I analysen/aufgabenart/verteilung/erzeuge_transfers.py [--db PFAD] [--planstand Vorlage]
+  python3 -I analysen/aufgabenart/verteilung/erzeuge_transfers.py [--quelle db/haushalt.sqlite:Vorlage --quelle …]
 """
 import argparse
 import csv
@@ -83,11 +83,14 @@ def betrag(x):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--db', default=os.path.join(ROOT, 'db', 'haushalt.sqlite'))
-    ap.add_argument('--planstand', default='Vorlage')
+    ap.add_argument('--quelle', action='append',
+                    help='DB-Pfad:Planstand, mehrfach; Standard HH 2027 Vorlage und HH 2026 Beschluss')
     a = ap.parse_args()
-    c = sqlite3.connect(a.db)
-    PS = a.planstand
+    quellen = [q.rsplit(':', 1) for q in (a.quelle or ['db/haushalt.sqlite:Vorlage', 'db/haushalt_2026.sqlite:Beschluss'])]
+    quellen = [(os.path.join(ROOT, p) if not os.path.isabs(p) else p, ps) for p, ps in quellen if os.path.exists(
+        os.path.join(ROOT, p) if not os.path.isabs(p) else p)]
+    c = sqlite3.connect(quellen[0][0])
+    PS = quellen[0][1]
     grund = lies('gemeinde_grunddaten.csv')
     zuord = lies('zuordnung_standorte.csv')
     katalog = {r['produkt_nr']: r for r in lies(os.path.join('..', 'katalog_produkte.csv'), ';')}
@@ -100,10 +103,13 @@ def main():
         k = katalog.get(p)
         return '' if not k else ('freiwillig' if k['spielraum'] == 'freiwillig' else 'pflicht')
 
-    planjahre = [r[0] for r in c.execute("SELECT DISTINCT planjahr FROM wert WHERE planstand=? ORDER BY 1", (PS,))]
-    zeilen = []
-
-    for pj in planjahre:
+    zeilen, planjahre, plaene = [], [], []
+    for db_pfad, PS in quellen:
+      c = sqlite3.connect(db_pfad)
+      pj_db = [r[0] for r in c.execute("SELECT DISTINCT planjahr FROM wert WHERE planstand=? ORDER BY 1", (PS,))]
+      planjahre += pj_db
+      plaene += [f'HH {p} {PS}' for p in pj_db]
+      for pj in pj_db:
         dok = c.execute("SELECT MIN(dokument_id) FROM seite WHERE dokument_id LIKE ?", (f'HH{pj}_T1',)).fetchone()[0] \
             or f'HH{pj}_T1'
         jahre = c.execute("SELECT DISTINCT jahr, art FROM wert WHERE planjahr=? AND planstand=? AND plan='Ergebnisplan' "
@@ -226,13 +232,17 @@ def main():
             # an: Zuweisung schon im Zuschussbedarf des freiwilligen Produkts; von: Erstattung steckt netto im
             # Zuschussbedarf eines Standort- oder Mischnutzungsprodukts (z. B. 42411.448200)
             schon = (richtung == 'an_gemeinde' and p in freiwillig_gezaehlt) or (richtung == 'von_gemeinde' and p in zugeordnet)
+            linie5 = p == '54711' and any(abs(abs(b) - float(r['zahlung_gesamt_eur'])) < 1 and int(r['haushaltsjahr']) == j
+                                          for r in lies('linie5_landkreisanteil.csv') if r['dokument_id'].startswith(f'HH{pj}_'))
             pb = (c.execute("SELECT bezeichnung FROM produkt WHERE produkt_nr=?", (p,)).fetchone() or [''])[0] or ''
             neu(haushaltsjahr=j, wertart=art, richtung=richtung, kategorie=kat, aufgabenart=aufgabenart(p),
                 gemeinde='nicht aufgeteilt', aufteilung='offen', produkt_nr=p, sachkonto=sk,
                 bezeichnung=f"{pb}: {kb or sk}", betrag_eur=round(abs(b), 2), seite=s,
-                zaehlt_in_summe='nein' if schon else 'ja',
+                zaehlt_in_summe='nein' if (schon or linie5) else 'ja',
                 beleg='Teilergebnisplan nennt keine Empfänger' + (' (netto im Zuschussbedarf des Produkts enthalten)'
-                                                                 if schon else ''))
+                                                                 if schon else '')
+                + (' (Zahlung Linie 5 an die HAVAG, Betrag identisch mit der Tabelle der Verwaltung; siehe sondereffekt)'
+                   if linie5 else ''))
 
         # ---- 3. Investitionen mit genannter Gemeinde (Anl. 3: „Zuweisungen an/von Stadt …“) ----
         for zid, p, sk, m, bez, bem, se, j, b in c.execute(
@@ -256,6 +266,9 @@ def main():
                 beleg=f"Gemeinde in der Bezeichnung der Anl. 3 (S. {se})"
                       + (' (im Investitions-Eigenanteil des Standorts enthalten)' if p in zugeordnet else ''))
 
+        # Linie-5-Tabelle der Verwaltung aus genau diesem Plan (HH 2027 S. 71, HH 2026 S. 66)
+        lka_pj = {int(r['haushaltsjahr']): r for r in lies('linie5_landkreisanteil.csv') if r['dokument_id'].startswith(f'HH{pj}_')}
+
         # ---- 4. Sondereffekte ----
         for se_ in SONDEREFFEKTE:
             p, sk = se_['schluessel'].split('.')
@@ -265,11 +278,16 @@ def main():
                 v2, s2 = konto(p2, sk2, j)
                 if v is None:
                     continue
+                wert, skt, sei, zus = v - abs(v2 or 0), f"{sk}−{sk2}", (f"{s},{s2}" if s2 else s), ''
+                if wert <= 0 and j in lka_pj:
+                    # 2024: Zahlung lief über 54711.531200 (Betrag identisch mit der Tabelle HH2026_T1 S. 66)
+                    wert, skt, sei = float(lka_pj[j]['zahlung_gesamt_eur']), '531200', lka_pj[j]['seite']
+                    zus = f"; Konto 531602 leer, Zahlung gesamt laut Tabelle S. {lka_pj[j]['seite']} ({lka_pj[j]['hinweis']})"
                 neu(haushaltsjahr=j, wertart=art, richtung='am_standort', kategorie='sondereffekt',
                     aufgabenart=se_['aufgabenart'], gemeinde=se_['gemeinde'], aufteilung='offen', produkt_nr=p,
-                    sachkonto=f"{sk}−{sk2}", bezeichnung=se_['bezeichnung'], betrag_eur=round(v - abs(v2 or 0), 2),
-                    seite=f"{s},{s2}" if s2 else s, zaehlt_in_summe='nein',
-                    beleg=se_['beleg'] + '; Landkreisanteil als mittelbar_linie5 auf die Haltestellengemeinden verteilt')
+                    sachkonto=skt, bezeichnung=se_['bezeichnung'], betrag_eur=round(wert, 2),
+                    seite=sei, zaehlt_in_summe='nein',
+                    beleg=se_['beleg'] + zus + '; Landkreisanteil als mittelbar_linie5 auf die Haltestellengemeinden verteilt')
 
         # ---- 5. Mittelbar zugeordnet: Leistungen des Landkreises, die einer Gemeinde zugutekommen ----
         # Getrennt von den direkten Zahlungen (richtung = mittelbar). Sicherheit: hoch = Ort im Plan genannt,
@@ -304,7 +322,8 @@ def main():
                             methode='Investitionen Anl. 3 und 4 des Produkts', beleg=bel)
         # Anlagenzeilen mit Ortsangabe außerhalb der Standortprodukte (z. B. Kreisstraßen, Verwaltungsgebäude)
         produkte_mit_ort = direkt | set(standort)
-        ueber = {r['schluessel']: r for r in lies('zuordnung_mittelbar.csv') if r['objekt_typ'] == 'anlage_zeile'}
+        ueber = {r['schluessel']: r for r in lies('zuordnung_mittelbar.csv') if r['objekt_typ'] == 'anlage_zeile'
+                 and r['beleg_dokument'].startswith(f'HH{pj}_')}      # Zeilen-IDs gelten nur in der DB dieses Plans
         for zid, an, p, sk, m, bez, bem, ktx, se, gems, rang in c.execute(
                 "SELECT a.zeile_id, a.anlage, a.produkt_nr, a.sachkonto, a.massnahme_nr, a.bezeichnung, a.bemerkung, a.kontext, a.seite, v.gemeinde, "
                 "(SELECT GROUP_CONCAT(DISTINCT z.art) FROM ort_zuordnung z WHERE z.objekt_typ='anlage_zeile' "
@@ -347,16 +366,18 @@ def main():
         # Linie 5: Landkreisanteil nach Haltestellen im Kreisgebiet (Schätzung)
         hst = lies('linie5_schluessel.csv')
         n_ges = sum(int(r['anzahl']) for r in hst)
-        lka = {int(r['haushaltsjahr']): r for r in lies('linie5_landkreisanteil.csv')}
         for j, art in jahre:
-            if j in lka:
-                basis, sich, quelle, seite = float(lka[j]['landkreisanteil_eur']), 'niedrig', 'Landkreisanteil laut Tabelle', 71
+            if j in lka_pj:
+                basis, sich, quelle, seite = (float(lka_pj[j]['landkreisanteil_eur']), 'niedrig', 'Landkreisanteil laut Tabelle',
+                                              int(lka_pj[j]['seite']))
             else:
                 v, s = konto('54711', '531602', j)
                 v2, _ = konto('54711', '414114', j)
                 if v is None:
                     continue
                 basis = v - abs(v2 or 0) - 500_000
+                if basis <= 0:
+                    continue
                 sich, quelle, seite = 'niedrig', 'Annahme: Zahlung gesamt minus 500 TEUR Landesmittel § 8 ÖPNVG wie 2026/2027', s
             for r in hst:
                 a_ = int(r['anzahl']) / n_ges
@@ -373,8 +394,15 @@ def main():
     schreib('gemeinde_jahr.csv', list(gj[0]), gj)
 
     # ---- Zeitreihe: je Haushaltsjahr bester Wert (jüngster Plan, Ergebnis vor Ansatz vor Finanzplanung) ----
+    # Je Haushaltsjahr gilt genau ein Plan: der jüngste, der das Jahr enthält. Posten sind zwischen den Plänen nicht
+    # sicher gleich benannt (Anlagenzeilen, Bemerkungen); eine Auswahl je Posten würde Beträge doppelt zählen.
+    plan_fuer_jahr = {}
+    for z in zeilen:
+        plan_fuer_jahr[z['haushaltsjahr']] = max(plan_fuer_jahr.get(z['haushaltsjahr'], 0), int(z['planjahr']))
     bester = {}
     for z in zeilen:
+        if int(z['planjahr']) != plan_fuer_jahr[z['haushaltsjahr']]:
+            continue
         k = (z['richtung'], z['kategorie'], z['gemeinde'], z['produkt_nr'], z['sachkonto'], z['massnahme_nr'],
              z['bezeichnung'], z['haushaltsjahr'])
         rang = (RANG.get(z['wertart'], 3), -int(z['planjahr']))
@@ -426,16 +454,22 @@ def main():
     ew = {r['gemeinde']: int(r['einwohner']) for r in grund if int(r['planjahr']) == max(int(x['planjahr']) for x in grund)}
     ew_ges = sum(ew.values())
     md = ['# Leistungen und Zahlungen zwischen Landkreis und Gemeinden – mehrere Haushaltsjahre', '',
-          f"> Automatisch erzeugt mit `erzeuge_transfers.py` (Planstand „{PS}“, Pläne: {', '.join(f'HH {p}' for p in planjahre)}). "
-          'Je Haushaltsjahr der Wert aus dem jüngsten Plan, Ergebnis vor Ansatz vor Finanzplanung. Einzelposten mit Seite in '
+          f"> Automatisch erzeugt mit `erzeuge_transfers.py` (Pläne: {', '.join(plaene)}). "
+          'Je Haushaltsjahr gilt der jüngste Plan, der das Jahr enthält (2024 aus HH 2026, ab 2025 aus HH 2027); innerhalb des '
+          'Plans Ergebnis vor Ansatz vor Finanzplanung. Investitionen nennen die Pläne nur als Ansatz, für 2024 und 2025 deshalb '
+          'keine Werte. Einzelposten mit Seite in '
           '`gemeinde_transfer.csv`. [R] = eigene Rechnung, [Muster] = regelbasierter Hinweis. Keine Bewertung.', '',
           '- Wertart je Jahr: ' + '; '.join(f"{j} {'/'.join(sorted(wertart_j[j]))}" for j in jahre_alle) + '.',
-          f'- Einwohner für „je Einwohner“: Stand des jüngsten Plans ({eur(ew_ges)} gesamt); für Vorjahre werden die '
-          'Einwohner des jeweiligen Plans genutzt, sobald diese Pläne eingelesen sind.',
+          f'- Einwohner für „je Einwohner“: Stand des jüngsten Plans ({eur(ew_ges)} gesamt). Die Einwohner der früheren '
+          'Pläne stehen in `gemeinde_jahr.csv` (HH 2024 bis HH 2027, je Teil I S. 7); sie ändern sich je Gemeinde um wenige '
+          'Prozent und verschieben die Reihenfolge nicht.',
           '- sondereffekt Linie 5 = Zahlung gesamt an die HAVAG (Konto 54711.531602 abzüglich durchgeleiteter '
           'Investitionsmittel 414114). Sie enthält 0,5 Mio. EUR Landesmittel nach § 8 ÖPNVG; der Landkreisanteil 2027 '
           'beträgt 2,9 Mio. EUR (S. 71). 2025 weicht der Kontowert (3,1 Mio. EUR) von der Tabelle auf S. 71 (2,8 Mio. EUR) ab; '
-          'die Differenz ist offen.', '']
+          'die Differenz ist offen. 2024 lief die Zahlung über Konto 54711.531200 „Zuweisungen an Gemeinden“; der Betrag '
+          '(2.263.773 EUR) ist identisch mit der Tabelle in HH2026_T1 S. 66 und zählt deshalb nicht als Zuweisung an Gemeinden. '
+          'Landkreisanteil 2024 laut derselben Tabelle 1.793.105 EUR. Der Plan 2026 nannte für 2026 noch 2,6 Mio. EUR '
+          'Landkreisanteil (HH2026_T1 S. 66), der Plan 2027 nennt 2,8 Mio. EUR (S. 71).', '']
 
     md += ['## 1. Summen je Kategorie und Jahr [R]', '',
            '| Richtung | Kategorie | ' + ' | '.join(str(j) for j in jahre_alle) + ' | Summe |',
@@ -475,11 +509,38 @@ def main():
         md.append(f"| {k[0]} | {k[1]} | {k[2]} | " + ' | '.join(eur(w.get(j)) for j in jahre_alle) + ' |')
     md.append('')
 
-    md += ['## 4. Gegenrichtung: Kreisumlage je Gemeinde (Planjahr) [R]', '', '| Gemeinde | Jahr | Kreisumlage | je EW | S. |',
-           '|---|---|---:|---:|---|']
-    for r in sorted(grund, key=lambda x: (x['planjahr'], -float(x['kreisumlage_eur']))):
-        md.append(f"| {r['gemeinde']} | {r['planjahr']} | {eur(float(r['kreisumlage_eur']))} | "
-                  f"{float(r['kreisumlage_eur']) / int(r['einwohner']):.0f} | {r['dokument_id_ku']} S. {r['seite_ku']} |")
+    # Kreisumlage je Gemeinde: Festsetzung, wo vorhanden, sonst Planung (Anlage 3, S. 3 der Pläne 2024–2027)
+    kur = lies('kreisumlage_reihe.csv')
+    ku_j = sorted({int(r['haushaltsjahr']) for r in kur})
+    ku = defaultdict(dict)
+    for r in kur:
+        ku[(r['gemeinde'], int(r['haushaltsjahr']))][r['art']] = r
+    def ku_wert(g, j):
+        d = ku.get((g, j), {})
+        r = d.get('Festsetzung') or d.get('Planung')
+        return (float(r['kreisumlage_eur']), r['art'][0]) if r else (None, '')
+    md += ['## 4. Gegenrichtung: Kreisumlage je Gemeinde [R]', '',
+           'Quelle: Anlage 3 (Abwägung Kreisumlage), S. 3, der Pläne 2024 bis 2027 (HH2024_ANL3, HH2025_ANL3, HH2026_ANL3, '
+           'HH2027_ANL3). F = Festsetzung (Ist, im Folgeplan genannt), P = Planung (vorläufige Kreisumlage). '
+           'Einzelwerte mit Quelle in `kreisumlage_reihe.csv`.', '',
+           '| Gemeinde | ' + ' | '.join(str(j) for j in ku_j) + f' | je EW {ku_j[-1]} |', '|---|' + '---:|' * (len(ku_j) + 1)]
+    for g in sorted(ew, key=lambda x: -(ku_wert(x, ku_j[-1])[0] or 0)):
+        werte = [ku_wert(g, j) for j in ku_j]
+        md.append(f"| {g} | " + ' | '.join(f"{eur(v)} {a}" if v is not None else '–' for v, a in werte) +
+                  f" | {(werte[-1][0] or 0) / ew[g]:.0f} |")
+    md.append(f"| **Summe** | " + ' | '.join(eur(sum(ku_wert(g, j)[0] or 0 for g in ew)) for j in ku_j) +
+              f" | {sum(ku_wert(g, ku_j[-1])[0] or 0 for g in ew) / ew_ges:.0f} |")
+    md += ['', '**Planung gegen Festsetzung desselben Jahres** (Abweichung = Festsetzung − Planung)', '',
+           '| Gemeinde | ' + ' | '.join(f'{j} Planung | {j} Festsetzung | Abw.' for j in ku_j if
+                                          all(a in ku.get((g, j), {}) for g in ew for a in ('Planung', 'Festsetzung'))) + ' |']
+    beide = [j for j in ku_j if all(a in ku.get((g, j), {}) for g in ew for a in ('Planung', 'Festsetzung'))]
+    md.append('|---|' + '---:|---:|---:|' * len(beide))
+    for g in sorted(ew):
+        z = []
+        for j in beide:
+            p_, f_ = float(ku[(g, j)]['Planung']['kreisumlage_eur']), float(ku[(g, j)]['Festsetzung']['kreisumlage_eur'])
+            z += [eur(p_), eur(f_), eur(f_ - p_)]
+        md.append(f"| {g} | " + ' | '.join(z) + ' |')
     md.append('')
 
     mk = ['mittelbar_standort', 'mittelbar_invest', 'mittelbar_anlage', 'mittelbar_rw_kanal', 'mittelbar_linie5']

@@ -11,12 +11,12 @@ Eingaben
   zuordnung_standorte.csv         Objekt → Gemeinde, Kategorie (freiwillig_laufend | mischnutzung), Gültigkeit
   ../katalog_produkte.csv         Einstufung T5 (spielraum = freiwillig → Rest „kreisweit“)
 
-Mehrjährig: Für jedes Planjahr in `gemeinde_grunddaten.csv`, zu dem die DB Werte im gewählten Planstand hat, wird eine
-Auswertung erzeugt; die Zeitreihe steht in `verteilung_zeitreihe.csv`. Vorjahre werden erst ergänzt, wenn ihre PDFs
-freigegeben und eingelesen sind (E-007). Fehlt ein Planjahr in der DB, meldet das Skript das und überspringt es.
+Mehrjährig: Für jedes Planjahr in `gemeinde_grunddaten.csv`, zu dem eine der Quellen (DB und Planstand) Werte hat, wird
+eine Auswertung erzeugt (Ansatz des Planjahres); die Zeitreihe steht in `verteilung_zeitreihe.csv`. Fehlt ein Planjahr in
+allen Quellen, meldet das Skript das und überspringt es (HH 2024 und HH 2025 liegen noch nicht in einer DB).
 
 Aufruf aus dem Repo-Root:
-  python3 -I analysen/aufgabenart/verteilung/erzeuge_verteilung.py [--db PFAD] [--planstand Vorlage]
+  python3 -I analysen/aufgabenart/verteilung/erzeuge_verteilung.py [--quelle db/haushalt.sqlite:Vorlage --quelle …]
 """
 import argparse
 import csv
@@ -43,10 +43,11 @@ def eur(x):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--db', default=os.path.join(ROOT, 'db', 'haushalt.sqlite'))
-    ap.add_argument('--planstand', default='Vorlage')
+    ap.add_argument('--quelle', action='append',
+                    help='DB-Pfad:Planstand, mehrfach; Standard HH 2027 Vorlage und HH 2026 Beschluss')
     a = ap.parse_args()
-    c = sqlite3.connect(a.db)
+    quellen = [q.rsplit(':', 1) for q in (a.quelle or ['db/haushalt.sqlite:Vorlage', 'db/haushalt_2026.sqlite:Beschluss'])]
+    quellen = [(os.path.join(ROOT, p), ps) for p, ps in quellen if os.path.exists(os.path.join(ROOT, p))]
     grund = lies('gemeinde_grunddaten.csv')
     zuord = lies('zuordnung_standorte.csv')
     katalog = {r['produkt_nr']: r for r in lies(os.path.join('..', 'katalog_produkte.csv'), ';')}
@@ -54,9 +55,14 @@ def main():
     zeitreihe = []
 
     for pj in planjahre:
-        vorhanden = c.execute("SELECT COUNT(*) FROM wert WHERE planjahr=? AND planstand=?", (pj, a.planstand)).fetchone()[0]
-        if not vorhanden:
-            print(f"Planjahr {pj}: keine Werte im Planstand {a.planstand} – übersprungen")
+        c = None
+        for pfad, ps in quellen:
+            k = sqlite3.connect(pfad)
+            if k.execute("SELECT COUNT(*) FROM wert WHERE planjahr=? AND planstand=?", (pj, ps)).fetchone()[0]:
+                c, a.planstand = k, ps
+                break
+        if c is None:
+            print(f"Planjahr {pj}: in keiner Quelle – übersprungen")
             continue
 
         def produkt_zb(p):
@@ -108,7 +114,7 @@ def main():
             je[z['gemeinde']]['invest'] += inv
             zeilen.append({'planjahr': pj, 'gemeinde': z['gemeinde'], 'kategorie': z['kategorie'], 'objekt_typ': z['objekt_typ'],
                            'schluessel': z['schluessel'], 'bezeichnung': z['bezeichnung'], 'betrag_eur': v,
-                           'invest_eigenanteil_eur': inv or '', 'dokument_id': 'HH2027_T1' if pj == 2027 else '',
+                           'invest_eigenanteil_eur': inv or '', 'dokument_id': f'HH{pj}_T1',
                            'seite_betrag': s, 'beleg_ort_seite': z['beleg_seite'], 'hinweis': z['hinweis']})
         # Rest der freiwilligen Produkte ohne Ort: kreisweit
         for p, k in katalog.items():
@@ -122,7 +128,7 @@ def main():
             zeilen.append({'planjahr': pj, 'gemeinde': 'kreisweit', 'kategorie': 'freiwillig_laufend', 'objekt_typ': 'produkt',
                            'schluessel': p, 'bezeichnung': c.execute("SELECT bezeichnung FROM produkt WHERE produkt_nr=?",
                                                                        (p,)).fetchone()[0] or '',
-                           'betrag_eur': v, 'invest_eigenanteil_eur': '', 'dokument_id': 'HH2027_T1' if pj == 2027 else '',
+                           'betrag_eur': v, 'invest_eigenanteil_eur': '', 'dokument_id': f'HH{pj}_T1',
                            'seite_betrag': s, 'beleg_ort_seite': '',
                            'hinweis': 'ohne Ortsangabe' + (' (ohne einzeln zugeordnete Konten)' if p in konto_in_produkt else '')})
 
@@ -158,9 +164,10 @@ def main():
             w.writerows(zeilen)
 
         md = [f'# Verteilung der nicht pflichtigen Leistungen auf die Gemeinden – Tabellen {pj}', '',
-              f'> Automatisch erzeugt mit `erzeuge_verteilung.py` (Planstand „{a.planstand}“). Standortprinzip, Belege je Objekt '
-              f'in `verteilung_{pj}_nachweis.csv`. Einwohner: HH2027_T1 S. 7 (Stand 31.12.2025); Kreisumlage: HH2027_ANL3 S. 3 '
-              '(Planung 2027). [R] = eigene Rechnung. Keine Bewertung.', '',
+              f'> Automatisch erzeugt mit `erzeuge_verteilung.py` (HH {pj}, Planstand „{a.planstand}“, Ansatz {pj}). Standortprinzip, '
+              f'Belege je Objekt in `verteilung_{pj}_nachweis.csv`. Einwohner: HH{pj}_T1 S. 7 (Stand '
+              f"{next(iter(g.values()))['einwohner_stichtag']}); Kreisumlage: HH{pj}_ANL3 S. 3 (Planung {pj}). "
+              '[R] = eigene Rechnung. Keine Bewertung.', '',
               f'- [R] Freiwillige laufende Leistungen gesamt {eur(fl_ges)} EUR, davon einer Gemeinde zugeordnet {eur(fl_geo)} EUR, '
               f"kreisweit {eur(kreisweit)} EUR, Standort außerhalb {eur(sum(v['freiwillig_laufend'] for k, v in je.items() if k.startswith('außerhalb')))} EUR, "
               f"Ort offen {eur(je['offen']['freiwillig_laufend'])} EUR.",

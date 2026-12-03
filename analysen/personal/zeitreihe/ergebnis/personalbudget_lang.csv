@@ -1,0 +1,39 @@
+jahr;art;betrag_eur;quelle;seite_oder_zeile;beleg_art
+2019;Ergebnis 99-1 Aufwand;53426468.82;TXT2021_ENTWURF;1010;Zeile der Textfassung
+2020;Plan 99-1 Aufwand;55505400.0;TXT2021_ENTWURF;1010;Zeile der Textfassung
+2020;Ergebnis 99-1 Aufwand;55368089.53;TXT2022_VB;1085;Zeile der Textfassung
+2021;Plan 99-1 Aufwand;59041300.0;TXT2022_VB;1085;Zeile der Textfassung
+2021;Ergebnis 99-1 Aufwand;57363652.94;TXT2023_VB;1035;Zeile der Textfassung
+2022;Plan 99-1 Aufwand;62689200.0;TXT2023_VB;1035;Zeile der Textfassung
+2022;Ergebnis 99-1 Aufwand;60374949.73;HH2024_KF;32;Seite
+2023;Plan 99-1 Aufwand;65385900.0;JA2023;54;Seite
+2023;Ergebnis 99-1 Aufwand;62754124.9;JA2023;54;Seite
+2024;Plan 99-1 Aufwand;69619900.0;JA2024;57;Seite
+2024;Ergebnis 99-1 Aufwand;68348723.73;JA2024;57;Seite
+2025;Plan 99-1 Aufwand;74322900.0;HH2025_T1;32;Seite
+2025;Ergebnis 99-1 Aufwand;73869425.63;HH2027_T1;37;Seite
+2026;Plan 99-1 Aufwand;79752500.0;HH2026_NT1;8;Seite
+2026;Plan 99-1 Aufwand nach Nachtrag;78752500.0;HH2026_NT1;8;Seite
+2027;Plan 99-1 Aufwand;81280000.0;HH2027_T1;37;Seite
+2022;Ergebnis Zeile 10;60737608.0;HH2024_KF;116;Seite
+2023;Ansatz Zeile 10;66290100.0;HH2024_KF;116;Seite
+2024;Ansatz Zeile 10;70619900.0;HH2024_KF;116;Seite
+2023;Ergebnis Zeile 10;63116038.92;HH2025_T1;122;Seite
+2025;Ansatz Zeile 10;74839700.0;HH2025_T1;122;Seite
+2024;Ergebnis Zeile 10;68393437.4;HH2026_T1;128;Seite
+2026;Ansatz Zeile 10;80315300.0;HH2026_T1;128;Seite
+2025;Ergebnis Zeile 10;73798612.15;HH2027_T1;120;Seite
+2026;Ansatz Zeile 10 nach Nachtrag;79315300.0;HH2027_T1;120;Seite
+2027;Ansatz Zeile 10;81837200.0;HH2027_T1;120;Seite
+2020;einst_ausschoepfung_99-1_proz;99.8;[R];;
+2020;einst_unterschreitung_99-1_eur;-137310.47;[R];;
+2021;einst_ausschoepfung_99-1_proz;97.2;[R];;
+2021;einst_unterschreitung_99-1_eur;-1677647.06;[R];;
+2022;einst_ausschoepfung_99-1_proz;96.3;[R];;
+2022;einst_unterschreitung_99-1_eur;-2314250.27;[R];;
+2023;einst_ausschoepfung_99-1_proz;96.0;[R];;
+2023;einst_unterschreitung_99-1_eur;-2631775.1;[R];;
+2024;einst_ausschoepfung_99-1_proz;98.2;[R];;
+2024;einst_unterschreitung_99-1_eur;-1271176.27;[R];;
+2025;einst_ausschoepfung_99-1_proz;99.4;[R];;
+2025;einst_unterschreitung_99-1_eur;-453474.37;[R];;

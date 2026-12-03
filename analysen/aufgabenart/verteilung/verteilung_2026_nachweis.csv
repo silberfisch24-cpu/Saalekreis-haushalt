@@ -1,0 +1,28 @@
+planjahr;gemeinde;kategorie;objekt_typ;schluessel;bezeichnung;betrag_eur;invest_eigenanteil_eur;dokument_id;seite_betrag;beleg_ort_seite;hinweis
+2026;Merseburg;freiwillig_laufend;produkt;25211;Kulturhistorisches Museum Schloss Merseburg;1083100.0;3000.0;HH2026_T1;516;497;Standort im Produktnamen
+2026;Querfurt;freiwillig_laufend;produkt;25212;Burg Querfurt;1921400.0;526500.0;HH2026_T1;520;501;Standort im Produktnamen
+2026;Merseburg;freiwillig_laufend;produkt;26311;Kreismusikschule Merseburg;837600.0;12000.0;HH2026_T1;476;509;Standort im Produktnamen
+2026;Querfurt;freiwillig_laufend;produkt;26312;Kreismusikschule Außenstelle Querfurt;591000.0;4000.0;HH2026_T1;479;512;im Pächterwohnhaus der Burg Querfurt (S. 512)
+2026;außerhalb: Halle (Saale);freiwillig_laufend;produkt;26313;Kreismusikschule Carl Loewe Halle;661200.0;4000.0;HH2026_T1;482;516;"Standort außerhalb des Landkreises; Nutzer aus dem nördlichen Saalekreis (S. 516)"
+2026;Querfurt;freiwillig_laufend;produkt;25213;Kreisbauernmuseum;417400.0;11600.0;HH2026_T1;523;505;"S. 505 „Kulturpflege … der Region Querfurt“; Maßnahme 01.1823 „Bauernmuseum“ über Lebendige Zentren mit der Stadt Querfurt (S. 108–109); Stelle „Burgmanager Burg Querfurt u. Bauernmuseum“ (S. 127)"
+2026;Bad Lauchstädt;freiwillig_laufend;konto;28121.531703;Goethe-Theater Bad Lauchstädt (Zuschuss);410000.0;;HH2026_T1;525;58;Empfänger Historische Kuranlagen und Goethe-Theater Bad Lauchstädt GmbH
+2026;Petersberg;freiwillig_laufend;konto;28121.531801;Museum Petersberg (Zuschuss);184000.0;;HH2026_T1;525;58;Empfänger Förderverein Erholungsgebiet Petersberg e. V.
+2026;Merseburg;mischnutzung;produkt;42411;Merseburger Rischmühlen-Halle;423500.0;;HH2026_T1;495;475;Schul- und Vereinssport
+2026;Querfurt;mischnutzung;produkt;42412;Mehrzweckhalle Querfurt;628100.0;;HH2026_T1;498;478;Schul- und Vereinssport
+2026;Merseburg;mischnutzung;produkt;42413;Turnhalle Dürerstraße Merseburg;267600.0;;HH2026_T1;501;481;Schul- und Vereinssport
+2026;Wettin-Löbejün;mischnutzung;produkt;42414;Sporthalle Wettin;516200.0;;HH2026_T1;504;484;Schul- und Vereinssport
+2026;Landsberg;mischnutzung;produkt;42415;Sporthalle Landsberg;552300.0;;HH2026_T1;507;487;Schul- und Vereinssport
+2026;Bad Dürrenberg;mischnutzung;produkt;42416;Zweifeldsporthalle Bad Dürrenberg;263300.0;;HH2026_T1;510;490;Schul- und Vereinssport
+2026;Leuna;mischnutzung;produkt;36711;Schülerwohnheim Leuna;545700.0;;HH2026_T1;489;469;
+2026;Wettin-Löbejün;mischnutzung;produkt;36712;Schülerwohnheim Burg Wettin;411000.0;;HH2026_T1;492;472;
+2026;Merseburg;freiwillig_laufend;anlage_zeile;18;Planetarium Merseburg (Zuschuss, Anl. 1);1500.0;;HH2026_T1;91;91;"freiwilliger Einzelzuschuss in Pflichtprodukt 24321; Zeilen-ID der DB HH 2026"
+2026;Bad Dürrenberg;freiwillig_laufend;anlage_zeile;76;Zuschuss an GESA mbH (Anl. 1);8000.0;;HH2026_T1;92;92;"freiwilliger Einzelzuschuss in Pflichtprodukt 55211; Ort laut T2-Zuordnung; Zeilen-ID der DB HH 2026"
+2026;kreisweit;freiwillig_laufend;produkt;11114;Demografiebeauftragter;143800.0;;HH2026_T1;300;;ohne Ortsangabe
+2026;kreisweit;freiwillig_laufend;produkt;11183;Kommunikation/Öffentlichkeitsarbeit;513700.0;;HH2026_T1;307;;ohne Ortsangabe
+2026;kreisweit;freiwillig_laufend;produkt;27111;Kreisvolkshochschule Saalekreis;584000.0;;HH2026_T1;486;;ohne Ortsangabe
+2026;kreisweit;freiwillig_laufend;produkt;28121;Kulturförderung;356200.0;;HH2026_T1;526;;ohne Ortsangabe (ohne einzeln zugeordnete Konten)
+2026;kreisweit;freiwillig_laufend;produkt;35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;598100.0;;HH2026_T1;624;;ohne Ortsangabe
+2026;kreisweit;freiwillig_laufend;produkt;42111;Förderung des Sports;125000.0;;HH2026_T1;528;;ohne Ortsangabe
+2026;kreisweit;freiwillig_laufend;produkt;53611;Breitband;320900.0;;HH2026_T1;530;;ohne Ortsangabe
+2026;kreisweit;freiwillig_laufend;produkt;57111;Wirtschaftsförderung;418200.0;;HH2026_T1;533;;ohne Ortsangabe
+2026;kreisweit;freiwillig_laufend;produkt;57511;Tourismus;304600.0;;HH2026_T1;536;;ohne Ortsangabe

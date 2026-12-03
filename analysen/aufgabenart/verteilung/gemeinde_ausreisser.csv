@@ -1,13 +1,14 @@
 planjahr;ebene;richtung;kategorie;gemeinde;posten;haushaltsjahr;wertart;betrag_eur;median_eur;abweichung_proz;regel
-2027;Gemeinde und Kategorie;am_standort;mischnutzung;Querfurt;;2025;Ergebnis;719271.12;267850.0;169;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Gemeinde und Kategorie;am_standort;mischnutzung;Querfurt;;2026;Ansatz;848100.0;267850.0;217;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Gemeinde und Kategorie;am_standort;mischnutzung;Landsberg;;2026;Ansatz;535300.0;303200.0;77;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;am_standort;mischnutzung;Querfurt;;2025;Ergebnis;719271.12;267100.0;169;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;am_standort;mischnutzung;Querfurt;;2026;Ansatz;848100.0;267100.0;218;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;am_standort;mischnutzung;Landsberg;;2026;Ansatz;535300.0;297700.0;80;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;am_standort;mischnutzung;Landsberg;;2028;Finanzplanung;452200.0;297700.0;52;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;am_standort;invest_eigenanteil;Querfurt;;2029;Finanzplanung;181900.0;471700.0;-61;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;am_standort;invest_eigenanteil;Querfurt;;2030;Finanzplanung;4000.0;471700.0;-99;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Gemeinde und Kategorie;an_gemeinde;invest_zuweisung;nicht aufgeteilt;;2025;Ergebnis;2993618.08;1027500.0;191;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Gemeinde und Kategorie;an_gemeinde;invest_zuweisung;nicht aufgeteilt;;2026;Ansatz;1817000.0;1027500.0;77;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Mücheln;;2026;Ansatz;1848950.0;1207775.0;53;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Mücheln;;2027;Ansatz;3115850.0;1207775.0;158;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;an_gemeinde;invest_zuweisung;nicht aufgeteilt;;2025;Ergebnis;2993618.08;1010000.0;196;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;an_gemeinde;invest_zuweisung;nicht aufgeteilt;;2026;Ansatz;1817000.0;1010000.0;80;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Mücheln;;2026;Ansatz;1848950.0;1142600.0;62;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Mücheln;;2027;Ansatz;3115850.0;1142600.0;173;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Mücheln;;2026;Ansatz;69200.0;400000.0;-83;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Mücheln;;2028;Finanzplanung;2000000.0;400000.0;400;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Mücheln;;2029;Finanzplanung;2400000.0;400000.0;500;|Wert − Median| > 100.000 EUR und > 50 % des Medians
@@ -15,7 +16,7 @@ planjahr;ebene;richtung;kategorie;gemeinde;posten;haushaltsjahr;wertart;betrag_e
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Leuna;;2027;Ansatz;-335000.0;307500.0;-209;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Leuna;;2028;Finanzplanung;915500.0;307500.0;198;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Leuna;;2029;Finanzplanung;756000.0;307500.0;146;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Braunsbedra;;2026;Ansatz;1744000.0;729600.0;139;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Braunsbedra;;2026;Ansatz;1744000.0;768200.0;127;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Merseburg;;2026;Ansatz;151400.0;400000.0;-62;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Merseburg;;2028;Finanzplanung;3800000.0;400000.0;850;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Merseburg;;2029;Finanzplanung;2400000.0;400000.0;500;|Wert − Median| > 100.000 EUR und > 50 % des Medians
@@ -23,8 +24,8 @@ planjahr;ebene;richtung;kategorie;gemeinde;posten;haushaltsjahr;wertart;betrag_e
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Petersberg;;2027;Ansatz;-532000.0;20000.0;-2760;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Wettin-Löbejün;;2026;Ansatz;-913900.0;50500.0;-1910;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Wettin-Löbejün;;2027;Ansatz;1409600.0;50500.0;2691;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Landsberg;;2025;Ergebnis;1996318.63;1301500.0;53;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Landsberg;;2026;Ansatz;2165800.0;1301500.0;66;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Landsberg;;2024;Ergebnis;2195142.38;1354400.0;62;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Gemeinde und Kategorie;mittelbar;mittelbar_standort;Landsberg;;2026;Ansatz;2165800.0;1354400.0;60;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Landsberg;;2026;Ansatz;500000.0;2612000.0;-81;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Landsberg;;2028;Finanzplanung;4010000.0;2612000.0;54;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_invest;Landsberg;;2030;Finanzplanung;300000.0;2612000.0;-89;|Wert − Median| > 100.000 EUR und > 50 % des Medians
@@ -61,18 +62,25 @@ planjahr;ebene;richtung;kategorie;gemeinde;posten;haushaltsjahr;wertart;betrag_e
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_anlage;Teutschenthal;;2028;Finanzplanung;3585100.0;1118300.0;221;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_anlage;Teutschenthal;;2029;Finanzplanung;250000.0;1118300.0;-78;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Gemeinde und Kategorie;mittelbar;mittelbar_anlage;Steigra;;2029;Finanzplanung;625000.0;50000.0;1150;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;am_standort;freiwillig_standort;Querfurt;25212 Burg Querfurt;2030;Finanzplanung;2905600.0;1759400.0;65;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;am_standort;mischnutzung;Merseburg;42411 Merseburger Rischmühlen-Halle;2025;Ergebnis;648545.04;382150.0;70;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;am_standort;mischnutzung;Querfurt;42412 Mehrzweckhalle Querfurt;2025;Ergebnis;719271.12;267850.0;169;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;am_standort;mischnutzung;Querfurt;42412 Mehrzweckhalle Querfurt;2026;Ansatz;848100.0;267850.0;217;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;am_standort;mischnutzung;Merseburg;42413 Turnhalle Dürerstraße Merseburg;2026;Ansatz;267600.0;159100.0;68;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;am_standort;mischnutzung;Wettin-Löbejün;42414 Sporthalle Wettin;2027;Ansatz;622600.0;329150.0;89;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;am_standort;mischnutzung;Landsberg;42415 Sporthalle Landsberg;2026;Ansatz;535300.0;303200.0;77;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;freiwillig_standort;Querfurt;25212 Burg Querfurt;2030;Finanzplanung;2905600.0;1795700.0;62;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Merseburg;42411 Merseburger Rischmühlen-Halle;2025;Ergebnis;648545.04;383500.0;69;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Querfurt;42412 Mehrzweckhalle Querfurt;2025;Ergebnis;719271.12;267100.0;169;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Querfurt;42412 Mehrzweckhalle Querfurt;2026;Ansatz;848100.0;267100.0;218;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Merseburg;42413 Turnhalle Dürerstraße Merseburg;2026;Ansatz;267600.0;159800.0;67;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Wettin-Löbejün;42414 Sporthalle Wettin;2027;Ansatz;622600.0;356100.0;75;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Landsberg;42415 Sporthalle Landsberg;2026;Ansatz;535300.0;297700.0;80;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;mischnutzung;Landsberg;42415 Sporthalle Landsberg;2028;Finanzplanung;452200.0;297700.0;52;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;am_standort;invest_eigenanteil;Querfurt;25212 Burg Querfurt: Investitionen, Auszahlungen minus Einzahlungen;2029;Finanzplanung;177900.0;497100.0;-64;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;am_standort;freiwillig_kreisweit;kreisweit;57511 Tourismus;2025;Ergebnis;244749.74;582550.0;-58;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;freiwillig_kreisweit;kreisweit;57511 Tourismus;2024;Ergebnis;254922.99;580500.0;-56;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;freiwillig_kreisweit;kreisweit;57511 Tourismus;2025;Ergebnis;244749.74;580500.0;-58;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;von_gemeinde;erstattung_von_gemeinde;nicht aufgeteilt;36111 448203 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Erstattung von Gemeinden - Gastkinder § 12c KiFöG;2025;Ergebnis;36084.6;150000.0;-76;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;von_gemeinde;erstattung_von_gemeinde;nicht aufgeteilt;36331 448204 Hilfen zur Erziehung: Erstattung von Gemeinden/Gemeindeverbänden;2024;Ergebnis;830067.94;228000.0;264;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;von_gemeinde;erstattung_von_gemeinde;nicht aufgeteilt;36331 448204 Hilfen zur Erziehung: Erstattung von Gemeinden/Gemeindeverbänden;2025;Ergebnis;548496.1;228000.0;141;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;an_gemeinde;invest_zuweisung;nicht aufgeteilt;36111 531204 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Zuweisungen an Gemeinden und Gemeindeverbände - Investive Maßnahmen Kita;2025;Ergebnis;2769789.02;963500.0;187;|Wert − Median| > 100.000 EUR und > 50 % des Medians
-2027;Einzelposten;an_gemeinde;invest_zuweisung;nicht aufgeteilt;54711 531210 ÖPNV: Zuweisungen an Gemeinden für Investitionen im ÖPNV;2025;Ergebnis;223829.06;517500.0;-57;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;von_gemeinde;erstattung_von_gemeinde;nicht aufgeteilt;36343 448204 Eingliederungshilfe für seelisch behinderte Kinder und: Erstattung von Gemeinden/Gemeindeverbänden;2024;Ergebnis;117157.67;10000.0;1072;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;an_gemeinde;invest_zuweisung;nicht aufgeteilt;36111 531204 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Zuweisungen an Gemeinden und Gemeindeverbände - Investive Maßnahmen Kita;2025;Ergebnis;2769789.02;510000.0;443;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;an_gemeinde;invest_zuweisung;nicht aufgeteilt;36111 531204 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Zuweisungen an Gemeinden und Gemeindeverbände - Investive Maßnahmen Kita;2026;Ansatz;1417000.0;510000.0;178;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;an_gemeinde;lfd_zuweisung;nicht aufgeteilt;54711 531207 ÖPNV: Zuweisungen für laufende Zwecke an Gemeinden und Gemeindeverbände;2024;Ergebnis;544312.94;309000.0;76;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;an_gemeinde;invest_zuweisung;nicht aufgeteilt;54711 531210 ÖPNV: Zuweisungen an Gemeinden für Investitionen im ÖPNV;2025;Ergebnis;223829.06;535000.0;-58;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;an_gemeinde;erstattung;nicht aufgeteilt;12121 545200 Wahlen: Erstattungen an Gemeinden/ Gemeindeverbände;2026;Ansatz;405000.0;137769.04;194;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;an_gemeinde;erstattung;nicht aufgeteilt;12711 545200 Rettungsdienst: Erstattungen an Gemeinden/ Gemeindeverbände;2025;Ergebnis;124704.01;600000.0;-79;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;an_gemeinde;erstattung;nicht aufgeteilt;12711 545200 Rettungsdienst: Erstattungen an Gemeinden/ Gemeindeverbände;2026;Ansatz;100000.0;600000.0;-83;|Wert − Median| > 100.000 EUR und > 50 % des Medians

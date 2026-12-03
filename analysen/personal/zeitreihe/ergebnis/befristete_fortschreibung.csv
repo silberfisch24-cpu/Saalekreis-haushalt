@@ -1,0 +1,48 @@
+planjahr;dokument_id;seite;funktion;entgelt;anzahl;besetzt;befristet_bis;erlaeuterung;einst_im_folgeplan;folge_bis;folge_anzahl;folge_seite
+2024;HH2024_KF;269;Fachberatung KITA;S11b;1.0;0.821;2024-12-31;Projekt: Fachberatung KITA;ja;2025-12-31;1.0;279
+2024;HH2024_KF;269;Fachberatung KITA;S11b;1.0;1.0;2024-12-31;Projekt: Fachberatung KITA;ja;2025-12-31;1.0;279
+2024;HH2024_KF;269;"Projektmitarbeiter/ -in ""STADTLand+""";09b;1.0;1.0;2024-12-31;"Projekt: ""STADTLand+""";ja;2025-12-31;1.0;279
+2024;HH2024_KF;269;Sekretär/in;05;1.0;0.0;2024-12-31;Einarbeitungsstelle ATZ 1862;nein;;;
+2024;HH2024_KF;270;Lebensmittelkontrolleur/in;09a;1.0;1.0;2024-12-31;;nein;;;
+2024;HH2024_KF;270;SB Inventarisierung;05;1.0;1.0;2024-12-31;;ja;2027-06-30;1.0;281
+2024;HH2024_KF;270;SB Hilfe zur Pflege;09a;0.5;0.0;2024-12-31;vorübergehender Mehrbedarf;nein;;;
+2024;HH2024_KF;271;SB Eingliederungshilfe;09b;0.513;0.513;2024-08-31;;nein;;;
+2024;HH2024_KF;271;SB Wohngeld/ BuT;09a;1.0;1.0;2024-12-31;;ja;2026-07-31;1.0;281
+2024;HH2024_KF;271;Mitarbeiter/-in LAGA;07;1.0;1.0;2024-12-31;;nein;;;
+2024;HH2024_KF;271;Mitarbeiter/-in LAGA;07;1.0;1.0;2024-10-31;;nein;;;
+2025;HH2025_T1;279;Familienintegrationscoach;S11b;1.0;1.0;2025-09-30;;ja;2027-12-31;1.0;285
+2025;HH2025_T1;279;Familienintegrationscoach;S11b;1.0;1.0;2025-09-30;;ja;2027-12-31;1.0;285
+2025;HH2025_T1;279;SB Projektassistenz;05;0.5;0.5;2025-09-30;;ja;2027-12-31;0.5;285
+2025;HH2025_T1;279;Fachberatung KITA;S11b;1.0;0.821;2025-12-31;Projekt: Fachberatung KITA;ja;2026-06-30;1.0;285
+2025;HH2025_T1;279;Fachberatung KITA;S11b;1.0;0.821;2025-12-31;Projekt: Fachberatung KITA;ja;2026-06-30;1.0;285
+2025;HH2025_T1;280;SB Fördermittel;05;1.0;1.0;2025-10-31;Einarbeitungsstelle ATZ 3247;nein;;;
+2025;HH2025_T1;279;"Projektmitarbeiter/ -in ""STADTLand+""";09b;1.0;1.0;2025-12-31;"Projekt: ""STADTLand+""";nein;;;
+2025;HH2025_T1;280;SB Fahrerlaubniswesen/Gutachten;09c;1.0;0.0;2025-07-31;Einarbeitungsstelle 1962;nein;;;
+2025;HH2025_T1;280;SB IT-Systemadministration;11;1.0;0.0;2025-08-31;;nein;;;
+2025;HH2025_T1;281;Musikschullehrer/ in;09c;15.5;13.73;2025-12-31;Übernahme Honorarkräfte;ja;2027-12-31;15.5;286
+2025;HH2025_T1;281;Musikschullehrer/ in;09c;0.5;0.5;2025-10-31;;ja;2027-12-31;15.5;286
+2025;HH2025_T1;281;Musikschullehrer/ in;09c;0.25;0.25;2025-12-31;;ja;2027-12-31;15.5;286
+2025;HH2025_T1;281;Schulsekretär/ -in;05;1.0;1.0;2025-07-04;Mutterschutz-/;nein;;;
+2025;HH2025_T1;281;SB Dokumentationsassistenz;05;1.0;1.0;2025-06-30;;ja;2027-12-31;1.0;286
+2025;HH2025_T1;281;Büroassistenz Betreuungsbehörde;05;1.0;1.0;2025-06-30;;ja;2027-12-31;1.0;286
+2025;HH2025_T1;281;Sozialarbeiter/ -in Fachdienst;S12;1.0;1.0;2025-12-31;vorübergehender Mehrbedarf;ja;2027-12-31;1.0;286
+2025;HH2025_T1;281;Sozialarbeiter/ -in Fachdienst;S12;1.0;0.0;2025-12-31;vorübergehender Mehrbedarf;ja;2027-12-31;1.0;286
+2025;HH2025_T1;281;Sozialarbeiter/ -in Fachdienst;S12;1.0;0.0;2025-12-31;vorübergehender Mehrbedarf;ja;2027-12-31;1.0;286
+2025;HH2025_T1;281;SB BuT (Teilaufgaben);05;1.0;1.0;2025-06-30;;ja;2026-06-30;1.0;287
+2025;HH2025_T1;281;"Mitarbeiter/ -in ""Demokratie leben""";09a;0.5;0.0;2025-06-30;;nein;;;
+2025;HH2025_T1;282;Breitbandkoordinator/in;11;1.0;0.513;2025-07-31;;nein;;;
+2025;HH2025_T1;282;SB Gründungs-/Fördermittelberatung;09b;0.513;0.513;2025-05-31;;nein;;;
+2026;HH2026_T1;285;Fachberatung KITA;S11b;1.0;0.769;2026-06-30;Projekt: Fachberatung KITA;ja;2027-06-30;1.0;278
+2026;HH2026_T1;285;Fachberatung KITA;S11b;1.0;1.0;2026-06-30;Projekt: Fachberatung KITA;ja;2027-06-30;1.0;278
+2026;HH2026_T1;285;SB Fördermittel;06;1.0;1.0;2026-12-31;Umsetzung ÖGD-Pakt;nein;;;
+2026;HH2026_T1;285;Medizinische/r Fachangestellte/r;05;1.0;0.821;2026-12-31;Umsetzung ÖGD-Pakt;nein;;;
+2026;HH2026_T1;285;Koordination Bildungsmanagement;10;1.0;0.0;2026-10-31;Einarbeitungsstelle ATZ 2249;nein;;;
+2026;HH2026_T1;285;Schulhausmeister/ -in;05;1.0;0.0;2026-01-31;Einarbeitungsstelle ATZ 2324;nein;;;
+2026;HH2026_T1;286;SB Archiv/ Kurierdienste;04;1.0;1.0;2026-06-30;Krankheitsfälle und erhöhtem;ja;2027-12-31;1.0;279
+2026;HH2026_T1;286;SB Archiv/ Kurierdienste;04;1.0;1.0;2026-06-30;Krankheitsfälle und erhöhtem;ja;2027-12-31;1.0;279
+2026;HH2026_T1;286;SB Archiv/ Kurierdienste;04;1.0;0.385;2026-12-31;Krankheitsfälle und erhöhtem;ja;2027-12-31;1.0;279
+2026;HH2026_T1;287;Sozialarbeiter/ -in Fachdienst;S12;1.0;0.0;2026-12-31;vorübergehender Mehrbedarf;ja;2027-12-31;1.0;279
+2026;HH2026_T1;287;SB Wohngeld/ BuT;09a;1.0;0.0;2026-08-31;der Org-Untersuchung;ja;2027-10-31;1.0;279
+2026;HH2026_T1;287;SB BuT (Teilaufgaben);05;1.0;1.0;2026-06-30;;nein;;;
+2026;HH2026_T1;287;SB Ausländerangelegenheiten;09a;1.0;0.0;2026-12-31;;nein;;;
+2026;HH2026_T1;287;SB Ausgabe/ Kfz-Zulassung;03;1.0;1.0;2026-06-30;Mehrbedarf nach Umsetzung;nein;;;

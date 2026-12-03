@@ -1,6 +1,6 @@
 # T4 – Status
 
-**Stand:** 03.12.2026 · Thread „T4 – Stellenplan & Personal“ · Branch `claude/project-thread-lm220x`
+**Stand:** 03.12.2026, Nachtschicht · Thread „T4 – Stellenplan & Personal“ · Branch `claude/project-thread-lm220x`
 
 ## Erledigt
 - Abschnitt 1 (nur Plan 2027, E-007/E-009): Stellenveränderungen 2026 → 2027 je Zeile, Amt und Laufbahn/Entgeltgruppe;
@@ -44,12 +44,43 @@
 - Befunde an T0/T2: Teilstellenpläne 2026 = 1.022,099 gegen Gesamtstellenplan 1.021,599 (Differenz in 6 Entgeltgruppen);
   Vorbericht 2026 Ist 30.06.2025 879,862 gegen Stellenplan 880,859; neue Dauerstellen 2023: 4,000 (HH2026 S. 34) gegen 6,955
   (HH2027 S. 38); Vorjahresspalte Soll 2026 im Plan 2027 weicht bei 18 Produkten vom Beschluss 2026 ab.
-- Stufe 2 offen (E-007): Stellenpläne 2024/2025 und Vorberichte Personalbudget 2021–2025, erst nach Freigabe durch Christian.
+- Stufe 1 gemergt (PR #95, P ohne Befund).
+
+## Zeitreihe Stellenplan, Stufe 2 und Langfristreihe (Nachtschicht 03./04.12.2026)
+- Auftrag Ü (Nachtschicht-Checkliste B9, H7, C1), Freigabe 2024/2025 durch Christian (E-007, 03.12. 22:27).
+- Ergebnis: `BERICHT_ZEITREIHE.md` Abschnitte 4–10 (Langfristreihe 2017–2027, Ämter 2019–2027, Methode der Personalkostenplanung
+  2020–2027 mit Faktencheck zu 9 Aussagen, wandernde Finanzplanung, befristete Stellen, ältere KU/KW-Vermerke, Grenzen, [KI]).
+  `personal/BERICHT.md`: „Offene Punkte für Abschnitt 2“ durch Ergebnisse mit Verweisen ersetzt.
+- Neue Skripte: `quellen.py`, `personalaufwand_2025.py`, `langfrist.py`, `befristete.py`, `ku_vermerke.py`; `teilstellenplaene.py`
+  um 2020, 2021, 2024, 2025 erweitert; `grafiken.py` um zwei Grafiken.
+- Neue CSVs in `zeitreihe/ergebnis/`: `stellen_gesamt_lang.csv`, `stellen_amt_lang.csv`, `stellen_revisionen.csv`,
+  `personalbudget_lang.csv`, `finanzplanung_wandernd.csv`, `personalaufwand_hh2025.csv`, `befristete_zeilen.csv`,
+  `befristete_fortschreibung.csv`, `ku_kw_herkunft.csv`, `belegpruefung.txt` (67 Belege, alle gefunden). Spalten mit Präfix
+  `einst_` sind Einstufungen oder Rechnungen.
+- Abgleich: Personalaufwand je Produkt aus dem PDF 2025 = Tabelle `wert` in `db/haushalt_2025.sqlite` (1.800 Werte, 0 Abweichungen;
+  dabei Parserfehler 502100 bei 36111 über Seitenwechsel gefunden und behoben). Tabelle `stelle` 2025 nicht verwendet (ungeprüft, Hinweis P).
+- Befunde an T0: (1) Methodenwechsel belegt: bis 2022 Vollansatz, ab 2023 Verrechnung mit Tarifsteigerung, Abschläge 2024 −1,5,
+  NT 2026 −1,0, 2027 −0,5 Mio. EUR; Unterschreitung 2023 −2,6 bis 2025 −0,5 Mio. EUR. (2) Ist 30.06.2024 dreifach: VB 858,831,
+  Gesamtstellenplan 858,062, Teilstellenpläne 859,829 (HH2025_T1 S. 33, 128/137/138, 140–278). (3) Quote-Definition im VB seit 2026
+  geändert ohne Hinweis (2022: 88,43 % gegen 90,97 %). (4) Finanzplanung Personal wandert je Plan um 3–4 Mio. EUR nach oben.
+
+- Nachtrag D5 (Christian über Ü, 03.12. 22:46): Personalaufwand je Stelle je Amt 2023–2027 [R] mit TVöD-Abgleich in Abschnitt 6.1;
+  Deckung des Soll durch den Ansatz 94,8 % (2023), 91,9 % (2024), 89,0 % (2025); Ausreißer je Amt erklärt oder als Frage markiert
+  (09-1, 01-1, 06-3, 06-4, 02-1). Neue CSV `deckung_soll.csv`, neue Spalten in `stellen_amt_lang.csv`.
+
+## Nicht lösbar (mit Grund)
+- Stellen je Amt für die Stichtage 30.06.2021 und 30.06.2022: Für 2022 und 2023 liegen nur die Vorberichte als Textfassung vor, kein
+  Teilstellenplan.
+- Ansatz 2023 je Produkt aus dem Beschluss 2023/2024: Die Kurzfassung 2024 hat keine Teilergebnispläne; genutzt wird die Vorjahresspalte
+  des Plans 2025 (kann Nachträge enthalten).
+- Je-Amt-Werte 2019–2021 nur aus Textfassungen (2021 Entwurf); Summen weichen vom Vorbericht ab (30.06.2019: 813,2 gegen 819,0).
+- Gesamtstellentabelle Vorbericht 2024 ist ein Bild ohne Text; Werte 2024 aus späteren Vorberichten.
+- JA 2024 „47 freie Planstellen berücksichtigt“: im Plan keine Zahl dazu, nicht prüfbar.
+- Zwei ältere KU-Vermerke („nach Stellenbewertung“, ohne Datum) nicht eindeutig zurückverfolgbar.
 
 ## Nächster Schritt
 - Ansicht „Personal“ im Haushaltsatlas mit T2 abstimmen (Datenquelle: CSVs in `ergebnis_2027/`).
-- Abschnitt 2 nach Freigabe der Vorjahres-PDFs (E-007/E-013): Plan-Ist je Amt, Fortschreibung befristeter Stellen,
-  wandernde Finanzplanung Personalaufwand, Herkunft älterer KU-Vermerke.
+- Stufe 2 an P zur Prüfung; danach T2 die neuen CSVs für den Atlas melden.
 
 ## Anfragen an andere Threads
 - **T2:** Atlas-Ansicht „Personal“ aus `analysen/personal/ergebnis_2027/amt_2027.csv` und `produkt_2027.csv` (Spalten mit Präfix

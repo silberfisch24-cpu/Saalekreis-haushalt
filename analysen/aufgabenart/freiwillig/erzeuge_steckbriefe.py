@@ -152,6 +152,7 @@ def main():
           'oder ab 250 TEUR).', '']
     kz_rows = []
     gruppe_alt = None
+    produkt_objekte = {o['schluessel'] for o in objekte if o['typ'] == 'produkt'}
     for o in objekte:
         if o['gruppe'] != gruppe_alt:
             md += [f"## {o['gruppe']}", '']
@@ -159,7 +160,13 @@ def main():
         nr, typ, titel = o['nr'], o['typ'], o['titel']
         md += [f"### {nr}. {titel}", '']
         auff = []
-        row = {'nr': nr, 'gruppe': o['gruppe'], 'titel': titel, 'typ': typ, 'schluessel': o['schluessel']}
+        row = {'nr': nr, 'gruppe': o['gruppe'], 'titel': titel, 'typ': typ, 'schluessel': o['schluessel'],
+               'in_summe': 'ja', 'teil_von': '', 'dokument_id': DOK}
+        if typ == 'konto':
+            # Konto-Objekt, dessen Produkt selbst als Objekt gelistet ist: nicht doppelt summieren
+            p_obj = o['schluessel'].lstrip('-').split('.')[0]
+            if p_obj in produkt_objekte:
+                row['in_summe'], row['teil_von'] = 'nein', p_obj
         if typ == 'produkt':
             p = o['schluessel']
             pr = prod[p]
@@ -292,7 +299,7 @@ def main():
 
     with open(os.path.join(HIER, 'STECKBRIEFE.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(md) + '\n')
-    felder = ['nr', 'gruppe', 'titel', 'typ', 'schluessel', 'zb_2025', 'zb_2026', 'zb_2027', 'zb_2028', 'zb_2029', 'zb_2030',
+    felder = ['nr', 'gruppe', 'titel', 'typ', 'schluessel', 'in_summe', 'teil_von', 'dokument_id', 'zb_2025', 'zb_2026', 'zb_2027', 'zb_2028', 'zb_2029', 'zb_2030',
               'ertraege_2027', 'aufwendungen_2027', 'personal_2027', 'kostendeckung_2027_proz', 'vbe', 'stellen_soll_2026',
               'stellen_soll_2027', 'invest_saldo_2027', 'invest_saldo_2026_2030', 've_2027', 'seite', 'auffaelligkeiten']
     with open(os.path.join(HIER, 'kennzahlen.csv'), 'w', encoding='utf-8', newline='') as f:

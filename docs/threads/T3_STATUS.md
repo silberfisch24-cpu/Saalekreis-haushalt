@@ -31,6 +31,10 @@
   § 12a KiFöG Kreispauschalen 2026 +27 % ggü. 2019 (S. 76), Ansatz 2027 nicht nachrechenbar, nicht belegt;
   § 1 Abs. 3 KJHG-LSA vs. Produktblatt 36332 „übertragener Wirkungskreis“ (S. 649) widersprüchlich → T5-Einstufung anpassen.
   Zitate FC-13 bis FC-15 in faktencheck_zitate.csv (wörtlich geprüft).
+- Auftrag P (16:19), docs/06 A-14: Unterhaltsvorschuss-Lastenteilung 30/70 (§§ 23, 24 FamBeFöG LSA) im Faktencheck
+  (BERICHT.md Abschnitt 6) und neue Tabelle T12 (`out/uvg_lastenteilung.csv`). 2027: Landesanteil 68,7 % (126 TEUR unter 70 %),
+  Erstattung an das Land 35 % des gebuchten Rückgriffs (810 TEUR unter 70 %); Kreis-Nettolast gesetzlich 2.250 TEUR, nach Plan
+  1.566 TEUR [R]; Bewertung teilweise.
 
 ## Ergebnisse (Dateien)
 | Datei | Inhalt |

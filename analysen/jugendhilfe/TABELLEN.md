@@ -484,3 +484,16 @@ Die Kreisumlage ist eine allgemeine Deckungsmittel-Position; der Vergleich zeigt
 | FC-13 | HH2027_T1 S. 77 | „Der Eigenanteil des Landkreises liegt wie in den Vorjahren bei 38 v. H.“ | bestätigt | ja |
 | FC-14 | HH2027_T1 S. 76 | „Bei den Landkreiszuweisungen nach § 12 KiFöG wurde auf Basis der für 2026 gezahlten Beträge eine Steigerung um 3,5 v. H. angenommen.“ | nicht belegt | ja |
 | FC-15 | HH2027_T1 S. 649 | „100% Pflichtaufgabe im übertragenen Wirkungskreis“ | widersprüchlich | ja |
+
+## T12 Unterhaltsvorschuss – Lastenteilung Land/Kreis (34111)
+
+Vorgabe (docs/06, A-14): Kreis trägt 30 % der Geldleistungen (§ 23 Abs. 2 FamBeFöG LSA), 70 % der Rückgriffseinnahmen nach § 7 UVG gehen an das Land (§ 24 Abs. 1). Gesetzliche Kreis-Nettolast = 30 % der Leistungen − 30 % der Rückgriffe (**abgeleitet**). Plan-Nettolast = Leistungen − Landeserstattung − Rückgriff + Erstattung an das Land (**abgeleitet**). Rückgriff als Anordnungssoll (Vorbericht S. 74). TEUR.
+
+| Jahr | Leistungen | Landeserstattung | Anteil Land | Rückgriff § 7 | Erstattung an Land | Anteil am Rückgriff | Nettolast gesetzlich | Nettolast Plan | Beleg |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 2025 Ergebnis | 9.352,5 | 6.438,3 | 68,8 % | 919,3 | 730,0 | 79,4 % | 2.530,0 | 2.724,9 | HH2027_T1 S. 626–627 |
+| 2026 Ansatz | 9.800,0 | 6.734,0 | 68,7 % | 2.500,0 | 800,0 | 32,0 % | 2.190,0 | 1.366,0 | HH2027_T1 S. 626–627 |
+| 2027 Ansatz | 9.800,0 | 6.734,0 | 68,7 % | 2.300,0 | 800,0 | 34,8 % | 2.250,0 | 1.566,0 | HH2027_T1 S. 626–627 |
+| 2028 Finanzplanung | 10.920,0 | 7.518,0 | 68,8 % | 2.800,0 | 900,0 | 32,1 % | 2.436,0 | 1.502,0 | HH2027_T1 S. 626–627 |
+| 2029 Finanzplanung | 11.575,0 | 7.976,0 | 68,9 % | 2.800,0 | 900,0 | 32,1 % | 2.632,5 | 1.699,0 | HH2027_T1 S. 626–627 |
+| 2030 Finanzplanung | 12.270,0 | 8.463,0 | 69,0 % | 2.800,0 | 1.000,0 | 35,7 % | 2.841,0 | 2.007,0 | HH2027_T1 S. 626–627 |

@@ -3,6 +3,69 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-012 · 03.12.2026 · Abgrenzungsfragen der Pflicht/freiwillig-Liste (Entscheidung Christian, Konzept-Thread K; Anfrage T5)
+**Entscheidung:** Konkretisiert E-010.
+1. **Pflichtaufgaben ohne Spielraum** (z. B. Kfz-Zulassung, Hilfen zur Erziehung) werden in der Liste **aufgeführt**,
+   gekennzeichnet als „Pflicht, kein Spielraum“, und **nicht** in die Summe „gestaltbar“ eingerechnet. Die Liste ist damit vollständig.
+2. **Interne Querschnittsdienste** (IT, Personal, Gebäude, Steuerung) werden als „gestaltbarer Umfang“ gelistet, aber in einem
+   **eigenen Block** getrennt von den Fachaufgaben ausgewiesen.
+3. **Schulträgerschaft** (Schulen, Sporthallen, Schülerbeförderung) wird **insgesamt** gelistet, gekennzeichnet als
+   „Pflicht im Ob, Umfang gestaltbar“, weil das Gesetz kein bezifferbares Mindestniveau festlegt.
+**Verworfen:** Pflichtaufgaben ohne Spielraum weglassen (Vorschlag T5; widerspricht „alles“); Querschnittsdienste nicht listen;
+bei der Schulträgerschaft nur Standards über dem Minimum (Minimum nicht bezifferbar).
+
+## E-011 · 03.12.2026 · Relevanzschwelle für Haushaltsänderungen (Entscheidung Christian, Konzept-Thread K)
+**Entscheidung:** Eine Änderung einer Haushaltsposition gilt im Briefing als relevant ab **50 TEUR und zugleich 5 %** oder ab
+**250 TEUR** unabhängig vom Prozentsatz. Grundeinstellung für Briefing und Auswertungen; im durchsuchbaren Modell frei einstellbar.
+**Anlass (Christian):** Änderungen um wenige hundert Euro sind nicht sinnvoll. Schwerpunkte der Entwicklung ab 2024: Stellenplan
+und Jugendhilfe; darüber hinaus sollen gerade die „versteckten“ Entwicklungen erkannt werden.
+**Musterprüfungen (Entscheidung Christian, 03.12.2026):** alle fünf Muster plus Sonderregeln Stellenplan/Jugendhilfe;
+**Schwerpunkt Planungsfehler** (Muster 3).
+- Schwelle auch kumuliert 2024–2027 anwenden (schleichende Entwicklung).
+- Muster-Prüfungen: Umschichtung bei stabiler Budgetsumme; systematische Planfehler (Plan-Ist, Nachträge); wandernde Finanzplanung
+  (dasselbe Jahr in aufeinanderfolgenden Plänen); neue/verschwundene Positionen ohne Erläuterung.
+- Stellenplan ohne Euro-Schwelle: jede Stellenänderung relevant; zusätzlich Personalaufwand ohne Stellenmehrung, fortgeschriebene
+  befristete/Projektstellen.
+- Jugendhilfe: Änderungen ≥ 5 % bei Fallzahl oder Kosten je Fall je Hilfeart; Zerlegung Fallzahl- vs. Kosten-je-Fall-Effekt.
+**Verworfen:** 100 TEUR und 10 % / ab 500 TEUR (Empfehlung Konzept-Thread); 250 TEUR und 10 % / ab 1 Mio. EUR (zu grob);
+nur Muster 1 und 3; keine Musterprüfung.
+
+## E-010 · 03.12.2026 · Enge Pflichtdefinition für die Einstufung, Sortierung und Geografie (Entscheidung Christian, Konzept-Thread K)
+**Auftrag (Christian):** Alles identifizieren, was nach enger Definition keine gesetzliche Pflichtaufgabe des Landkreises ist,
+nach geeigneten Haushaltskriterien und, wo möglich, geografisch sortiert.
+**Entscheidung – Definition:** Als „Pflicht im engen Sinn“ gilt eine Position nur, wenn das Gesetz die Aufgabe (Ob) **und** deren
+Umfang/Standard festlegt. Alles andere wird gelistet: freiwillige Leistungen, Pflichtaufgaben mit gestaltbarem Umfang,
+Standards über dem gesetzlichen Minimum. Konkretisiert E-003; die Kategorien in `aufgabenart` bleiben bestehen,
+gelistet werden `freiwillig`, `Pflicht_eigen_gestaltbar` sowie Standards oberhalb des Minimums in den übrigen Kategorien.
+**Umsetzung (Konzeptvorschlag, Konzept-Thread):**
+- Granularität bis Konto/Maßnahme (nicht nur Produkt), damit wirklich alle Positionen erfasst sind.
+- Sortierung: Budget/Amt → Produktbereich/Produkt → Kontenart (Personal, Sachaufwand, Transfer/Zuschüsse, Investition);
+  zusätzlich Art des Spielraums (freiwillig / Standard über Minimum / gestaltbarer Umfang) und Zuschussbedarf in EUR.
+- Geografie: Zuordnung zu Gemeinde/Ort, wo der Plan Ort oder Empfänger nennt (Zuschussempfänger, Investitionsmaßnahmen,
+  Schulstandorte, Kreisstraßen, ÖPNV); sonst „kreisweit“. **Schemaänderung:** neues Feld Gemeinde/Ort (Umsetzung T2).
+- Einstufung bleibt begründete Annahme mit Rechtsgrundlage, getrennt von Fakten (Projektauftrag, Grundsatz 4).
+**Reihenfolge (Christian):** HH 2027 hat Vorrang. Die Entwicklungen ab 2024 (HH 2025, HH 2026 und Nachträge) spielen eine
+wichtige Rolle, weil dort getroffene Entscheidungen im HH 2027 aus Christians Sicht nicht angegangen werden.
+**Vorschlag (noch nicht entschieden):** eigene Auswertung „Entscheidungsspur 2024–2027“: je Thema Beschluss (HH/Nachtrag), Wirkung
+in Plan und Ist, Umgang im HH 2027 – mit Belegen; Bewertung als „Fehlentscheidung“ getrennt gekennzeichnet (Christian).
+**Verworfen:** nur Positionen ohne jede Rechtspflicht (gestaltbare Standards fehlten); zusätzlich Ermessensaufgaben einzeln markieren.
+
+## E-009 · 03.12.2026 · Lieferumfang zur Kreistagssitzung 09.12.2026 (Entscheidung Christian, Konzept-Thread K)
+**Entscheidung:** Bis zur Kreistagssitzung am 09.12.2026 liegen vor:
+1. **Briefing HH 2027 mit Belegen** – kurze Auswertungen zu Jugendhilfe, Stellenplan/Personal, freiwilligen Leistungen und
+   Kreisumlage, jede Zahl mit `dokument_id` und Seite.
+2. **Funktionierendes, durchsuchbares Modell des HH 2027** – geprüfte DB mit einer Oberfläche, in der Christian gezielt suchen
+   und recherchieren kann (Volltext sowie Filter nach Budget/Amt, Produkt, Konto; Beleg je Zahl).
+3. **Wesentliche Entwicklungen** der Stellen, der Budgets und der Ämter.
+**Abschnitt 1 (bestätigt von Christian, 03.12.2026):** „Entwicklung“ nutzt zunächst die Vergleichsspalten im HH-Plan 2027 selbst
+(Ergebnis 2025, Ansatz 2026, Ansatz 2027, Finanzplanung 2028–2030) bzw. den Stellenplan 2027 mit seinen Vorjahresangaben.
+Das ist mit E-007 vereinbar, da keine Vorjahres-PDFs ausgewertet werden.
+**Abschnitt 2 (Christian, 03.12.2026):** Ab dem Abend des 03.12.2026 sollen die PDFs der Vorjahre vorliegen. Danach werden die
+Entwicklungen im Haushalt mit den Originalplänen der Vorjahre genauer abgebildet. Die Datenaufnahme beginnt erst, wenn Christian
+die PDFs nach E-007 freigegeben hat.
+**Verworfen:** Nur geprüfte DB bis 09.12. (zu wenig für die Sitzungsvorbereitung); volles Dashboard 1.0 bis 09.12. (Risiko für die
+Datenprüfung); zusätzlicher Fragenkatalog an die Verwaltung (vorerst nicht gewählt).
+
 ## E-008 · 03.12.2026 · Quellenbeschaffung per Upload durch Christian (löst den Ratsinfo-Teil von E-001 ab)
 **Entscheidung:** Quell-PDFs lädt Christian selbst über die GitHub-Website nach `raw/pdf/` hoch (max. 25 MB je Datei);
 ein Thread prüft, benennt nach Schema, trägt `raw/pdf/MANIFEST.csv` und `04_QUELLEN.md` nach und liefert per PR.

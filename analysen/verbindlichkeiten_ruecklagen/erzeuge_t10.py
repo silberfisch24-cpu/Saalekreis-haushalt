@@ -938,8 +938,9 @@ def bericht_v2(d, sha, sv, v1, vj):
              "sank von 553,0 auf 447,0 TEUR (`HH2026_T1` S. 120, `HH2026_NT1` S. 45). K 2064 Kütten (150,0), K 2110 "
              "Domnitz (167,0), K 2149 Etzdorf (920,0) und K 2150 Holleben (550,0 TEUR) standen vorher als "
              "Erhaltungsaufwand im Ergebnishaushalt (`HH2025_T1` S. 105–106, `HH2026_T1` S. 110–111). Als Investitionen "
-             f"mit 800,0 bis 1.645,3 TEUR sind sie neu und deutlich größer; zu {fz(100 * tb26_s / tb26_a, 0)} % trägt "
-             f"sie das Sondervermögen ({teur(tb26_s)} von {teur(tb26_a)} TEUR) [R].")
+             f"mit 800,0 bis 1.645,3 TEUR sind sie neu und deutlich größer. Alle sechs Straßenmaßnahmen 2026 zusammen "
+             f"(einschließlich K 2065 und K 2272) trägt das Sondervermögen zu {fz(100 * tb26_s / tb26_a, 0)} % "
+             f"({teur(tb26_s)} von {teur(tb26_a)} TEUR) [R].")
     L.append("\nGegenbefund:")
     L.append("- Kein Vorhaben ist nur umetikettiert: Bei Kfz-Halle, Wallwitz und den Straßen ist der Umfang gewachsen, "
              "die Bundesmittel bezahlen also auch Neues.")

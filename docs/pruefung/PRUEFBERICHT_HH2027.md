@@ -382,6 +382,32 @@ steht für 2027 Konto 521102 „Unterhaltung Grundstücke, bauliche Anlagen ohne
 - KI Nr. 4: Neben der Einschätzung „eher Platzhalter“ sollte stehen, dass die Verwaltung die Folgejahre nach der
   mittelfristigen Finanzplanung der Stadt Leuna plant (S. 93).
 
+## 13. Prüfung PR #33 – T8 Texte Querbudgets 99-1 bis 99-9 (Commit `8898e06`, 03.12.2026)
+
+**Urteil: in der vorliegenden Fassung nein, nach einer kleinen Korrektur ja.** Alle Vorberichtsbeträge und Zitate stimmen. Das
+Volumen von 99-3 passt nicht zur im selben Text genannten Abgrenzung (13.3).
+
+### 13.1 Vorberichtsbeträge (Ergebnis 2025 · Plan 2026 · Plan 2027, „Budget - Zuschuss/Überschuss“)
+Gegen den PDF-Text gelesen: 99-1 −71.158,0 · −76.125,4 · −79.484,8 TEUR (S. 37); 99-4 −1.423,2 · −1.978,3 · −1.894,5
+(S. 42); 99-7 −10.523,0 · −6.166,7 · −4.613,0 (S. 42); 99-6 −117,8 · −165,3 · −135,0 (S. 42); 99-8 −980,6 · −1.235,3 ·
+−1.418,3 (S. 43); 99-9 −425,7 · −437,3 · −625,6 (S. 43) ✓. Δ und Prozentwerte nachgerechnet ✓; die Zitate zu 99-6 und 99-8
+wörtlich ✓. Abgrenzungen 99-1 bis 99-9 entsprechen S. 15 ✓. 99-1 „136 Produkte mit Personalaufwand 2027“ ✓.
+
+### 13.2 99-2 und 99-5
+- **99-2** aus den Sachkonten (Präfixe laut S. 15: Erträge 4531, 4534, 4571, 4581; Aufwand 5711, 5471) nachgerechnet:
+  −5.699,4 (2025) · −6.533,9 (2026) · **−6.975,6** (2027) · −7.906,6 TEUR (2030); Aufwendungen 2027 18.115,3 TEUR ✓.
+  **Empfehlung:** „Kein eigener Abschnitt im Vorbericht“ stimmt, aber die Tabelle auf **S. 37** („Nettoabschreibungen inkl.
+  Wertveränderungen“ 6.533,9 / 6.975,6 / 7.264,8 / 7.545,7 / 7.906,6 TEUR; Abschreibungen 17.950,3 + Wertveränderungen 165,0
+  = 18.115,3) bestätigt die Rechnung genau und sollte als Beleg genannt werden.
+- **99-5:** beide Zitate S. 35 wörtlich ✓.
+
+### 13.3 99-3 – zu korrigieren
+Netto 0 in allen Jahren ✓. Das Volumen 2027 von **1.395,2 TEUR** ist die Summe aller Konten 4811*/5811* (Skript
+`QB_KONTEN["99-3"]`). Die im Text zitierte Abgrenzung S. 15 nennt aber nur **481100 + 581100 + 581102**. Danach beträgt das Volumen
+**1.371,2 TEUR**. Die Differenz von 24,0 TEUR sind die Konten 481101/581101, die S. 15 nicht nennt (2026: 38,4 TEUR; 2030:
+48,0 TEUR). Korrektur: entweder 1.371,2 TEUR nach S. 15 ausweisen oder ausdrücklich „alle internen Leistungskonten
+(einschl. 481101/581101, nicht in S. 15)“ schreiben.
+
 ## Werkzeuge (Reproduktion)
 
 Aus einem Checkout von PR #6 (DB und PDFs), z. B.:

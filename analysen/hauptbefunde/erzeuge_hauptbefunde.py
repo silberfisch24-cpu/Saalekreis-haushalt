@@ -442,6 +442,19 @@ KOPF = ("> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeug
         "`docs/06_RECHTSGRUNDLAGEN.md` (Abschnitt in Klammern).")
 
 
+def faktencheck(L, punkte):
+    """Abschnitt Faktencheck (Vorgabe Christian 03.12.2026): Aussage der Verwaltung wörtlich mit Seite (Textbeleg geprüft),
+    Zahlen aus dem Plan, Bewertung bestätigt / teilweise / widersprüchlich / nicht belegt."""
+    L.append("## Faktencheck\n")
+    L.append("Aussagen der Verwaltung, wörtlich und gegen den Seitentext geprüft, neben den Planzahlen.\n")
+    for i, (key, zahlen, stufe, begr) in enumerate(punkte, 1):
+        dok, s, ausschnitt = TEXTBELEGE[key]
+        L.append(f"**FC-{i}** · {S(s, dok)} · **{stufe}**\n")
+        L.append(f"- *Aussage der Verwaltung:* „{ausschnitt}“ ({S(s, dok)}).")
+        L.append(f"- *Zahlen:* {zahlen}")
+        L.append(f"- *Bewertung:* **{stufe}**. {begr}\n")
+
+
 def a1(R, sha):
     rl = R["rl"]
     e = R["erg"]
@@ -498,9 +511,9 @@ def a1(R, sha):
     top = sorted([x for x in R["th"] if x[0] != "10"], key=lambda x: x[2])[:3]
     L.append(", ".join(f"{x[0]} {R['thbez'].get(x[0], '')} {mio(-x[2])} Mio. EUR (S. {x[3]})" for x in top) + ".\n")
     thj = R["thj"]
-    L.append(f"**Vom Überschuss 2025 zum Defizit 2027** (Jahresergebnis {mio(e[2025])} → {mio(e[2027])} Mio. EUR, "
+    L.append(f"**Vom Überschuss 2025 zum Defizit 2027** (Jahresergebnis von {mio(e[2025])} auf {mio(e[2027])} Mio. EUR, "
              f"{mio(e[2027] - e[2025], True)} Mio. EUR) nach Teilhaushalten [R]:\n")
-    L.append("| Teilhaushalt, Mio. EUR (Ergebnis Z. 25) | Ist 2025 | 2027 | Δ 2025→2027 | 2030 | Δ 2027→2030 | Beleg |")
+    L.append("| Teilhaushalt, Mio. EUR (Ergebnis Z. 25) | Ist 2025 | 2027 | Δ 2025 zu 2027 | 2030 | Δ 2027 zu 2030 | Beleg |")
     L.append("|---|---:|---:|---:|---:|---:|---|")
     ths = {x[0]: x[3] for x in R["th"]}
     for kz in sorted(thj, key=lambda k: thj[k][2027] - thj[k][2025]):
@@ -519,7 +532,7 @@ def a1(R, sha):
     L.append(f"- **Die andere Hälfte ({mio(rest, True)} Mio. EUR) ist höherer Zuschussbedarf der Fachbereiche** [R], vor allem "
              "Jugend, Interner Service (dort u. a. IT und Personalmanagement), Schulen und Soziales.\n")
     z = R["zeilen_27_30"]
-    L.append(f"**Nach 2027 wächst das Defizit weiter** auf {mio(e[2030])} Mio. EUR (2030). Die Aufwendungen steigen 2027→2030 um "
+    L.append(f"**Nach 2027 wächst das Defizit weiter** auf {mio(e[2030])} Mio. EUR (2030). Die Aufwendungen steigen von 2027 bis 2030 um "
              f"{mio(R['aufw'][2030] - R['aufw'][2027], True)}, die Erträge um {mio(R['ertr'][2030] - R['ertr'][2027], True)} Mio. "
              f"EUR (S. {R['s_erg']}). Größte Treiber nach Planzeilen [R]: Transferaufwendungen {mio(z[13], True)}, Abschreibungen "
              f"{mio(z[16], True)} (Folge der Investitionen, A2), Personal {mio(z[10], True)} Mio. EUR Ergebniswirkung; "
@@ -560,6 +573,21 @@ def a1(R, sha):
              f"Die Fehlbeträge 2026–2030 ({mio(-R['fehl_26_30'])} Mio. EUR) übersteigen das Eigenkapital. Das ist eine einfache "
              "Fortschreibung ohne andere Eigenkapitalbewegungen; eine Bilanzplanung enthält der Plan nicht. Überschuldung ist "
              "unzulässig (§ 98 Abs. 5 KVG LSA, 06 A.1).\n")
+
+    faktencheck(L, [
+        ("konsolidierungsmassnahmen",
+         f"Defizit 2027 {teur(-e[2027])} TEUR (S. {R['s_erg']}), Rücklage voraussichtlich {teur(rl['stand26'])} TEUR zum "
+         f"31.12.2026 (S. 92), ungedeckt {teur(R['luecke_ohne'])} TEUR [R]. Beträge für Konsolidierungsmaßnahmen nennt der Plan nicht.",
+         "nicht belegt", "Das Ziel ist genannt, aber nicht mit Maßnahmen und Beträgen hinterlegt."),
+        ("ruecklage_30mio",
+         f"Rücklage {teur(rl['stand26'])} TEUR plus erhoffte Verbesserung ca. 10.000,0 TEUR ergibt rund 30 Mio. EUR [R]; "
+         f"gegenüber dem Defizit von {teur(-e[2027])} TEUR fehlen dann noch rund {teur(R['luecke_mit'])} TEUR [R].",
+         "teilweise", "Die Rechnung stimmt, die Verbesserung 2026 ist aber eine Erwartung, und auch mit ihr bleibt eine Lücke."),
+        ("ausgleich_ab_2028",
+         f"Fehlbeträge 2028–2030 zusammen {teur(-(e[2028] + e[2029] + e[2030]))} TEUR (S. {R['s_erg']}) [R]; nach Plan ist die "
+         "Rücklage mit dem Ausgleich 2027 aufgebraucht.",
+         "bestätigt", "Für 2028 ff. deckt keine Rücklage die Fehlbeträge; für 2027 siehe FC-2."),
+    ])
 
     L.append("## 5 Einschätzung [KI]\n")
     L.append(f"1. **2027 ist knapp, ab 2028 strukturell.** Der Ausgleich 2027 hängt an einem besseren Abschluss 2026. Dass das "
@@ -610,7 +638,7 @@ def a2(R, sha):
     L.append("")
 
     L.append("## 2 Treiber\n")
-    L.append(f"**Zerlegung 2026–2030** [R]: Bestand {mio(fp[30][2025])} → {mio(fp[30][2030])} Mio. EUR = {mio(c26['aend'], True)}:\n")
+    L.append(f"**Zerlegung 2026–2030** [R]: Der Bestand sinkt von {mio(fp[30][2025])} auf {mio(fp[30][2030])} Mio. EUR, also um {mio(c26['aend'], True)} Mio. EUR:\n")
     L.append("| Mio. EUR, Summe 2026–2030 | Betrag | Anteil |")
     L.append("|---|---:|---:|")
     for k, n in (("lfd", "laufende Verwaltungstätigkeit"), ("inv", "Investitionstätigkeit"),
@@ -624,8 +652,8 @@ def a2(R, sha):
              f"Netto belasten Investitionen und Kredite zusammen den Bestand nur um {mio(-eigen)} Mio. EUR [R].")
     L.append(f"- **Laufende Verwaltung 2027–2030:** {mio(c27['lfd'], True)} Mio. EUR [R]. Der Saldo folgt dem Defizit im "
              f"Ergebnisplan (A1); er ist weniger negativ als das Jahresergebnis, weil Abschreibungen nicht zahlungswirksam sind.")
-    L.append(f"- **Folgekosten:** Zinsauszahlungen {mio(fp[14][2026])} (2026) → {mio(fp[14][2030])} Mio. EUR (2030) "
-             f"(Z. 14, S. {R['s_fp']}); Abschreibungen steigen 2027→2030 um {mio(R['zeilen_27_30'][16] * -1)} Mio. EUR (A1).\n")
+    L.append(f"- **Folgekosten:** Zinsauszahlungen steigen von {mio(fp[14][2026])} Mio. EUR (2026) auf {mio(fp[14][2030])} Mio. EUR (2030) "
+             f"(Z. 14, S. {R['s_fp']}); Abschreibungen steigen von 2027 bis 2030 um {mio(R['zeilen_27_30'][16] * -1)} Mio. EUR (A1).\n")
 
     L.append("## 3 Kredite und Grenzen\n")
     L.append("| Mio. EUR | 2027 | 2028 | 2029 | 2030 |")
@@ -668,6 +696,22 @@ def a2(R, sha):
     L.append(f"- **Spalte 2025:** Kreditaufnahme {mio(fp[25][2025])} und Tilgung {mio(fp[26][2025])} Mio. EUR (S. {R['s_fp']}) enthalten "
              "laut Zeilentext auch sonstige Ein- und Auszahlungen aus Finanzierungstätigkeit; aufgenommen wurde 2025 laut "
              "Vorbericht ein Kommunalkredit von 2.000,0 TEUR (S. 20). Die Spalte 2025 ist deshalb für Kredite nicht vergleichbar.\n")
+
+    faktencheck(L, [
+        ("liquiditaet_2025",
+         f"Zahlungsmittelbestand 31.12.2025 {teur(fp[30][2025])} TEUR (S. 35, S. 122); Verbindlichkeiten aus "
+         "Liquiditätskrediten 0 EUR (S. 768).",
+         "bestätigt", "Für 2025 decken die Zahlen die Aussage."),
+        ("kassenkredite_2028",
+         f"Finanzmittelbestand Ende 2027 {teur(fp[30][2027])} TEUR, Ende 2028 {teur(fp[30][2028])} TEUR, Ende 2030 "
+         f"{teur(fp[30][2030])} TEUR (S. 122).",
+         "bestätigt", "Der Bestand wird 2028 negativ. Weil rund 80 % des Bestands gebunden sind (S. 35), kann der Bedarf an "
+         "Kassenkrediten nach Einschätzung der KI schon früher entstehen [KI]."),
+        ("schuldendienst",
+         f"Saldo der laufenden Verwaltungstätigkeit 2027 {teur(fp[16][2027])} TEUR, Tilgung {teur(fp[26][2027])} TEUR "
+         f"(S. {R['s_fp']}) [R].",
+         "bestätigt", "Schon 2027 deckt der laufende Saldo die Tilgung nicht."),
+    ])
 
     L.append("## 5 Einschätzung [KI]\n")
     L.append("1. **Kassenkredite werden zur Dauerfinanzierung.** Nach Plan überbrücken sie ab 2028 keine kurzfristigen Engpässe, "
@@ -744,7 +788,7 @@ def a3(R, sha):
                  f"{r['einstufung_t5']} | S. {r['seite']} |")
     L.append("\nAlle Produkte: `out/ansaetze_vs_ist.csv`.\n")
     z = R["ung_zeilen"]
-    L.append("**Wo der Abstand entsteht** (Planzeilen dieser Produkte, Ergebniswirkung Ist 2025 → 2027) [R]: " +
+    L.append("**Wo der Abstand entsteht** (Planzeilen dieser Produkte, Ergebniswirkung vom Ist 2025 zum Ansatz 2027) [R]: " +
              ", ".join(f"Z. {k} {ZEILEN_NAME[k]} {mio(v, True)}" for k, v in sorted(z.items(), key=lambda kv: kv[1])
                        if abs(v) >= 1_000_000) + " Mio. EUR.\n")
 
@@ -764,6 +808,22 @@ def a3(R, sha):
              "Tarifanpassung je Jahr; zugleich erwartet die Verwaltung, dass Mittel durch Nichtbesetzung von Stellen "
              "„kompensiert werden können“ (S. 93). Die anteilige Besetzung lag am 30.06.2026 bei 90,11 % (S. 38). "
              "Vertiefung: `analysen/personal/` (T4).\n")
+
+    faktencheck(L, [
+        ("ist_2025_besser",
+         f"Jahresergebnis Ist 2025 {teur(e[2025], True)} TEUR (S. {R['s_erg']}), Nachtragsplan {teur(R['nachtrag25'], True)} "
+         f"TEUR (S. 19); auch bereinigt {teur(R['bereinigt25'] - R['nachtrag25'], True)} TEUR über dem Nachtrag [R].",
+         "bestätigt", "Das Ist 2025 liegt deutlich über dem Plan."),
+        ("personal_tarif",
+         f"Personalaufwand Querbudget 99-1: Ist 2025 {teur(R['pb_ist25'])} TEUR, Plan 2027 {teur(R['pb_27'])} TEUR, "
+         f"also {proz(R['pb_27'] / R['pb_ist25'] - 1)} in zwei Jahren (S. 37) [R].",
+         "teilweise", "Der Anstieg liegt deutlich über zweimal 2 %; die Tarifannahme erklärt ihn nur zum Teil "
+         "(weitere Gründe: Stellen und niedriger Ansatz 2026, T4)."),
+        ("personal_kompensation",
+         f"Anteilige Besetzung 30.06.2026 90,11 % (S. 38). Als pauschale Kürzung steht 2027 eine Personaldeckungsreserve "
+         f"von −500.000 EUR im Plan (Konto 61211.501999, S. 767).",
+         "nicht belegt", "Wie viel durch Nichtbesetzung kompensiert wird, beziffert der Plan über die Deckungsreserve hinaus nicht."),
+    ])
 
     L.append("## 4 Einschätzung [KI]\n")
     L.append("1. **Die Planung ist eher vorsichtig.** Zweimal in Folge fällt das Ergebnis besser aus als der (nachträglich "
@@ -795,16 +855,16 @@ def readme(R, sha):
     L.append(f"| [A1 Defizit und Haushaltsausgleich](A1_DEFIZIT_HAUSHALTSAUSGLEICH.md) | Defizit 2027 {mio(-e[2027])} Mio. EUR, "
              f"Rücklage {mio(rl['stand26'])} Mio. EUR: es fehlen {mio(R['luecke_ohne'])} Mio. EUR; ab 2028 keine Rücklage, "
              f"Eigenkapital rechnerisch bis {R['ek_negativ_ab']} aufgezehrt; kein Konsolidierungskonzept. |")
-    L.append(f"| [A2 Liquidität](A2_LIQUIDITAET.md) | Bestand {mio(fp[30][2025])} → {mio(fp[30][2030])} Mio. EUR (2025→2030), "
+    L.append(f"| [A2 Liquidität](A2_LIQUIDITAET.md) | Bestand sinkt von {mio(fp[30][2025])} Mio. EUR (Ende 2025) auf {mio(fp[30][2030])} Mio. EUR (Ende 2030), "
              f"zu {proz(R['c26']['lfd'] / R['c26']['aend'], 0)} durch laufende Defizite; ab 2028 Kassenkredite für laufende "
              "Ausgaben. |")
     L.append(f"| [A3 Ansätze vs. Ist 2025](A3_ANSAETZE_VS_IST.md) | Ist besser als Plan (2025: "
              f"{mio(e[2025] - R['nachtrag25'], True)} Mio. EUR); {len(R['weit_ung'])} Produkte planen zusammen "
              f"{mio(-R['sum_ung'])} Mio. EUR mehr Zuschuss als das Ist 2025. |")
     L.append("")
-    L.append("**Zuordnung zu T8 „Auf einen Blick“:** Nr. 1 Defizit und Nr. 2 Rücklage → A1 · Nr. 3 Liquidität und Nr. 6 "
-             "Investitionen/Kredite → A2 · Nr. 4 Teilhaushalte → A1 Abschnitt 2, Vertiefung T3 (Jugend), T4 (Personal) · "
-             "Nr. 5 Kreisumlage → T7 · Nr. 7 Musterprüfung → A3.\n")
+    L.append("**Zuordnung zu T8 „Auf einen Blick“:** Nr. 1 Defizit und Nr. 2 Rücklage: A1 · Nr. 3 Liquidität und Nr. 6 "
+             "Investitionen/Kredite: A2 · Nr. 4 Teilhaushalte: A1 Abschnitt 2, Vertiefung T3 (Jugend), T4 (Personal) · "
+             "Nr. 5 Kreisumlage: T7 · Nr. 7 Musterprüfung: A3.\n")
     L.append("**Dateien:** `erzeuge_hauptbefunde.py` (Generator) · `out/pruefungen.txt` (Abstimmungen und Textbelege) · "
              "`out/ansaetze_vs_ist.csv` · `out/hauptbefunde_atlas.json` (Kernaussagen für den Haushaltsatlas).\n")
     L.append("**Grenzen:** Nur Plan 2027 mit seinen Vergleichsspalten und Aussagen des Vorberichts; kein Plan-Ist-Vergleich je "

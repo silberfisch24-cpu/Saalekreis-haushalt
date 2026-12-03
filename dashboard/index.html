@@ -1,0 +1,1113 @@
+<title>Haushaltsatlas Saalekreis 2027</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: Kopfzeile mit Suche, darunter eine Arbeitsfläche (Ergebnisliste oder Detailblatt); Zahlen tabellarisch rechtsbündig */
+:root{
+  --bg:#f5f7f6; --surface:#ffffff; --sunken:#eaefed; --line:#d5dedb; --fg:#17211f; --muted:#5b6b67;
+  --accent:#0c6466; --accent-soft:#d9ecea; --neg:#a3362b; --pos:#2f6b3a; --warn:#8a5a00; --warn-soft:#fbefd5; --mark:#ffe58a; --gut:#0072b2; --schlecht:#c84f00;
+  --f-head:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-num:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111816; --surface:#18211f; --sunken:#0d1312; --line:#2c3a37; --fg:#e4ece9; --muted:#97a8a3;
+  --accent:#5fc2bf; --accent-soft:#173634; --neg:#ef8a7c; --pos:#86c995; --warn:#e6b65c; --warn-soft:#3a2e14; --mark:#6b5a12; --gut:#56b4e9; --schlecht:#f08a3c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111816; --surface:#18211f; --sunken:#0d1312; --line:#2c3a37; --fg:#e4ece9; --muted:#97a8a3;
+  --accent:#5fc2bf; --accent-soft:#173634; --neg:#ef8a7c; --pos:#86c995; --warn:#e6b65c; --warn-soft:#3a2e14; --mark:#6b5a12; --gut:#56b4e9; --schlecht:#f08a3c; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.45}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-block:12px}
+.brand{display:flex;flex-direction:column;min-width:0}
+.brand b{font-family:var(--f-head);font-weight:600;font-size:19px;letter-spacing:.01em}
+.brand span{font-size:12px;color:var(--muted)}
+.searchbox{flex:1 1 320px;display:flex;gap:8px;min-width:0}
+.searchbox input{flex:1;min-width:0;font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg)}
+.unit{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.unit button{font:inherit;font-size:13px;padding:6px 10px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.unit button[aria-pressed="true"]{background:var(--accent);color:var(--surface);font-weight:600}
+.chip{cursor:pointer;font:inherit;font-size:13px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:600}
+.chip[aria-pressed="true"]::before{content:"✓";margin-right:2px}
+.chip[aria-pressed="true"]:hover{border-color:var(--fg)}
+label:has(>input[type="checkbox"]:checked){font-weight:600;color:var(--accent)}
+nav.quick a[aria-current="page"]{font-weight:600;color:var(--fg);border-bottom:2px solid var(--accent);padding-bottom:1px}
+nav.quick{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;padding-block:0 10px}
+main.wrap{padding-block:18px 60px;display:flex;flex-direction:column;gap:22px}
+h1{font-family:var(--f-head);font-weight:600;font-size:26px;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-family:var(--f-head);font-weight:600;font-size:18px;margin:0 0 8px}
+h3{font-family:var(--f-head);font-weight:500;font-size:15px;margin:0 0 6px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--muted)}
+.meta b{color:var(--fg);font-weight:500}
+section.block{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--muted);text-align:right;white-space:nowrap;font-size:12.5px}
+th:first-child,td:first-child{text-align:left}
+td.n{text-align:right;font-family:var(--f-num);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12.5px}
+td.n.neg{color:var(--neg)}
+td.src{white-space:nowrap;font-size:12px}
+tr.sum td{font-weight:600;background:var(--sunken)}
+tr.sub td:first-child{padding-left:26px;color:var(--muted)}
+tr.click{cursor:pointer}
+tr.click:hover td{background:var(--accent-soft)}
+th.y27,td.y27{background:color-mix(in srgb,var(--accent-soft) 55%,transparent)}
+.hint{font-size:12.5px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;gap:6px;align-items:baseline;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;background:var(--bg);color:var(--fg)}
+.chip:hover{border-color:var(--accent);text-decoration:none}
+.chip small{color:var(--muted);font-family:var(--f-num);font-size:11.5px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.grid2>*{min-width:0}
+.res h2 small{font-family:var(--f-body);font-weight:400;color:var(--muted);font-size:13px;margin-left:6px}
+.res ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.res li{padding:7px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;justify-content:space-between;align-items:baseline;min-width:0}
+.res li>div{min-width:0}
+.res li .k{font-family:var(--f-num);font-size:12.5px;color:var(--muted);margin-right:8px}
+.res li .v{font-family:var(--f-num);font-size:12.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.snip{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+mark{background:var(--mark);color:inherit;padding:0 1px;border-radius:2px}
+details{border-top:1px solid var(--line);padding:8px 0}
+details summary{cursor:pointer;font-weight:500}
+details p,.pre{white-space:pre-wrap;margin:6px 0 0;font-size:14px;max-width:80ch}
+.badge{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:4px;background:var(--sunken);color:var(--muted);white-space:nowrap}
+.bericht .bt p{margin:0 0 8px;max-width:85ch;line-height:1.55}.bericht .bt-list{margin:0 0 10px 1.2em;padding:0;max-width:85ch;line-height:1.55}.bericht .bt-list li{margin:0 0 6px}
+.bericht .ki{margin:12px 0 6px;padding:10px 14px;border-left:4px solid var(--warn);background:var(--warn-soft);border-radius:4px}.bericht .ki p{max-width:85ch;line-height:1.55;margin:4px 0}
+.fcbox{margin:14px 0 6px;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;background:var(--surface)}
+.fcbox h3{font-size:14.5px;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}.fcbox p,.fcbox li{max-width:85ch;line-height:1.55}
+.badge.fc{font-weight:600}.badge.bad{background:var(--schlecht);color:#fff}
+.badge.warn{background:var(--warn-soft);color:var(--warn)}
+.badge.ok{background:var(--accent-soft);color:var(--accent)}
+.spark{display:block}
+.spark path{fill:none;stroke:var(--muted);stroke-width:1.6}
+.spark circle{fill:var(--muted);stroke:var(--muted);stroke-width:1.4}
+.spark.t-gut path{stroke:var(--gut)}
+.spark.t-schlecht path{stroke:var(--schlecht);stroke-dasharray:3 2}
+.spark circle.a-gut{fill:var(--gut);stroke:var(--gut)}
+.spark circle.a-schlecht{fill:var(--surface);stroke:var(--schlecht);stroke-width:1.8}
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:12px;color:var(--muted);margin-top:6px}
+.legende svg{vertical-align:middle;margin-right:4px}
+.pagetext{font-family:var(--f-num);font-size:12.5px;white-space:pre-wrap;background:var(--sunken);padding:12px;border-radius:6px;overflow-x:auto}
+.loading{padding:40px 0;color:var(--muted)}
+tr.hasx>td{border-bottom:0}
+tr.xrow>td{padding:0 8px 12px;border-bottom:1px solid var(--line)}
+.xbox{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:12px 16px;font-size:14px;line-height:1.6;color:var(--fg)}
+.xbox p{margin:0 0 8px;max-width:100ch}.xbox p:last-child{margin-bottom:0}
+.xbox h4{font-size:12.5px;font-weight:600;margin:14px 0 4px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.xbox h4:first-child{margin-top:0}
+.xbox .tbl table{width:auto;min-width:min(100%,680px);font-size:13.5px;background:var(--surface)}
+.xbox .tbl td,.xbox .tbl th{padding:6px 10px}
+.xnote{font-size:13.5px;color:var(--muted);line-height:1.6;max-width:110ch}
+.kpi{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.kpi>div{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 12px;min-width:128px}
+.kpi small{display:block;font-size:11.5px;color:var(--muted);line-height:1.3}
+.kpi b{font-family:var(--f-num);font-weight:500;font-size:14px;font-variant-numeric:tabular-nums}
+.xt{font:inherit;font-size:12.5px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--accent);cursor:pointer;padding:1px 10px;margin:4px 6px 0 0}
+.xt[aria-expanded="true"]{background:var(--accent-soft)}
+td.txt{font-size:13.5px;line-height:1.55}
+.jzgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:14px}
+.jzcard{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--surface);min-width:0}
+.jzcard h3{font-size:14.5px;text-transform:none;letter-spacing:0;color:var(--fg);margin:0 0 2px}
+.jzcharts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.jzcharts>div{min-width:0}.jzcharts small{font-size:12px;color:var(--muted)}
+.jzc{width:100%;height:auto;display:block;overflow:visible}
+.jzc text{font-family:var(--f-num);font-size:10px;fill:var(--muted)}
+.jzc .fp{fill:var(--sunken)}
+.jzc .ax{stroke:var(--line);stroke-width:1}
+.jzc .s-g{stroke:var(--gut);stroke-width:2;fill:none}
+.jzc .s-u{stroke:var(--schlecht);stroke-width:2;fill:none;stroke-dasharray:4 3}
+.jzc .s-n{stroke:var(--muted);stroke-width:2;fill:none}
+.jzc circle{stroke-width:1.6}
+.jzsatz{font-size:13.5px;line-height:1.55;margin:8px 0 4px}
+.xt{white-space:nowrap}
+table.wrapth th{white-space:normal;vertical-align:bottom;min-width:70px}
+.tog{font:inherit;font-size:12px;border:0;background:none;color:var(--accent);cursor:pointer;padding:0}
+footer{font-size:12px;color:var(--muted)}
+@media (max-width:560px){h1{font-size:22px}.brand span{display:none}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><b>Haushaltsatlas Saalekreis 2027</b><span>Beschlussvorlage BV 062/2026 · Kreistag 09.12.2026</span></div>
+    <form class="searchbox" id="f" role="search">
+      <input id="q" type="search" placeholder="Suche: Produkt, Konto, Amt, Maßnahme, Stichwort … z. B. Schülerbeförderung, 36331, 533100" autocomplete="off" aria-label="Suchbegriff">
+    </form>
+    <div class="unit" role="group" aria-label="Einheit">
+      <button type="button" data-u="1" aria-pressed="false">€</button>
+      <button type="button" data-u="1000" aria-pressed="true">T€</button>
+      <button type="button" data-u="1000000" aria-pressed="false">Mio. €</button>
+    </div>
+  </div>
+  <div class="wrap"><nav class="quick" aria-label="Schnellzugriff">
+    <a href="#start">Übersicht</a><a href="#gesamt">Gesamtplan</a><a href="#aemter">Ämter</a><a href="#teilhaushalte">Teilhaushalte</a>
+    <a href="#stellen">Personal</a><a href="#jugendhilfe">Jugendhilfe</a><a href="#leuna">Leuna &amp; Kreisumlage</a><a href="#aufgaben">Pflicht/freiwillig</a><a href="#freiwillig">Freiwillige Leistungen</a><a href="#orte">Gemeinden</a><a href="#aenderungen">Änderungen zum Entwurf</a><a href="#pruefung">Datenprüfung</a>
+  </nav></div>
+</header>
+
+<main class="wrap" id="app"><p class="loading" id="load">Daten werden geladen …</p></main>
+
+<script>
+"use strict";
+const J=[2025,2026,2027,2028,2029,2030];
+const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
+const DV="2026-12-03-1600"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss");
+try{const u=localStorage.getItem("hh27-unit-v2"); if(u) U=+u;}catch(e){}
+
+function fmt(v,dec){
+  if(v===undefined||v===null||v==="") return "";
+  const x=v/U; const d=dec!==undefined?dec:(U===1?0:(U===1000?1:2));
+  return x.toLocaleString("de-DE",{minimumFractionDigits:d,maximumFractionDigits:d});
+}
+function num(v,cls=""){return `<td class="n ${cls} ${v<0?"neg":""}">${fmt(v)}</td>`}
+function docIdx(d){return Object.keys(D.dokumente).indexOf(d)}
+function beleg(dok,s){
+  if(!dok||!s) return "";
+  const short=dok.replace("HH2027_","");
+  return `<a href="#s-${docIdx(dok)}-${s}" title="${esc(D.dokumente[dok]?.titel||dok)}, Seite ${s}">${esc(short)} S. ${s}</a>`;
+}
+function pdfLink(dok,s){const u=D.dokumente[dok]?.url; return u?`<a href="${esc(u)}#page=${s}" target="_blank" rel="noopener">Original-PDF (Ratsinfo) ↗</a>`:""}
+/* Richtung je Zeile: +1 = höher ist gut für den Kreishaushalt (Erträge, Einzahlungen, Salden), −1 = höher ist schlecht
+   (Aufwand, Auszahlung), 0 = neutral (Kredite/Tilgung). Salden: Vorzeichen selbst ist die Aussage (Fehlbetrag < 0). */
+function richt(z){
+  const pos=String(z&&z.pos||""), kto=String(z&&z.kto||"");
+  if(kto) return {p:/^[46]/.test(kto)?1:/^[57]/.test(kto)?-1:0,saldo:false};
+  // Vorzeichen als Aussage nur im Gesamtplan; Produkte/Ämter/Teilhaushalte haben fast immer Zuschussbedarf (< 0),
+  // dort zählt die Veränderung gegenüber dem Vorjahr
+  if(/Ergebnis|Saldo|überschuss|fehlbetrag|Änderung des Finanzmittel|Bestand an Finanzmitteln/i.test(pos)) return {p:1,saldo:!z.ebene||z.ebene==="gesamt"};
+  if(/Kredit|Tilgung/i.test(pos)) return {p:0,saldo:false};
+  if(/Aufwend|Auszahl|Abschreib/i.test(pos)) return {p:-1,saldo:false};
+  if(z&&z.plan==="Finanzplan"&&z.z===14) return {p:-1,saldo:false};
+  return {p:1,saldo:false};
+}
+const RT={ertrag:{p:1,saldo:false},aufwand:{p:-1,saldo:false},saldo:{p:1,saldo:false}};  // saldo: Ergebnis je Amt/Produkt
+function bewertung(w,r){
+  // aktueller Wert: Salden nach Vorzeichen 2027, Ströme nach Veränderung 2027 ggü. 2026; Trend: Finanzplanung 2027 → 2030
+  const rel=(a,b)=>a===undefined||b===undefined?null:(Math.abs(b-a)<=Math.max(Math.abs(a),Math.abs(b))*0.01?0:Math.sign(b-a));
+  const urteil=x=>x===null||!r.p?"neutral":(x*r.p>0?"gut":x*r.p<0?"schlecht":"neutral");
+  const akt=r.saldo?(!w[2027]?"neutral":w[2027]<0?"schlecht":"gut"):urteil(rel(w[2026],w[2027]));
+  const tr=urteil(rel(w[2027],w[2030]??w[2029]??w[2028]));
+  return {akt,tr};
+}
+const BW={gut:"günstig",schlecht:"ungünstig",neutral:"unverändert/neutral"};
+function spark(w,r){
+  const v=J.map(j=>w[j]).filter(x=>x!==undefined);
+  if(v.length<2) return "";
+  r=r||{p:0,saldo:false};
+  const {akt,tr}=bewertung(w,r);
+  const mn=Math.min(...v),mx=Math.max(...v),W=70,H=20,r_=mx-mn||1;
+  const pts=J.map((j,i)=>w[j]===undefined?null:[3+i*(W-6)/5,H-3-(w[j]-mn)/r_*(H-6)]).filter(Boolean);
+  const pa=pts.map((q,i)=>(i?"L":"M")+q[0].toFixed(1)+" "+q[1].toFixed(1)).join("");
+  const c=pts[2]||pts[pts.length-1];
+  const tip=`Plan 2027: ${BW[akt]} · Trend bis 2030: ${BW[tr]}`;
+  return `<svg class="spark t-${tr}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${tip}"><title>${tip}</title><path d="${pa}"/><circle class="a-${akt}" cx="${c[0]}" cy="${c[1]}" r="2.6"/></svg>`;
+}
+function yearHead(first,extra=""){
+  return `<tr><th>${first}</th>${J.map(j=>`<th class="${j===2027?"y27":""}">${JL[j]}</th>`).join("")}${extra}<th>Verlauf</th><th>Beleg</th></tr>`;
+}
+function yearCells(w){return J.map(j=>num(w[j],j===2027?"y27":"")).join("")}
+
+/* ---------- Indizes ---------- */
+let P={},TH={},AMT={},PROD_AMT={},KONTO={};
+function indexe(){
+  D.produkte.forEach(p=>P[p.nr]=p);
+  D.budgets.forEach(b=>{ if(b.art==="Fachbudget") TH[b.kz]=b; else AMT[b.kz]=b; });
+  D.budgets.filter(b=>b.art==="Berechtigungsbudget").forEach(b=>(b.produkte||[]).forEach(p=>(PROD_AMT[p]=PROD_AMT[p]||[]).push(b.kz)));
+  D.zeilen.forEach(z=>{ if(z.kto){ (KONTO[z.kto]=KONTO[z.kto]||{kto:z.kto,pos:z.pos,rows:[]}).rows.push(z);} });
+}
+function produktErgebnis(nr){
+  const r=D.zeilen.filter(z=>z.plan==="Ergebnisplan"&&z.ebene==="produkt"&&z.pr===nr);
+  const g=k=>r.find(z=>z.z===k);
+  return {ertr:g(9),aufw:g(17),erg:g(25)||g(22)||g(18)};
+}
+function sumW(list){const o={};list.forEach(w=>J.forEach(j=>{if(w&&w[j]!==undefined)o[j]=(o[j]||0)+w[j]}));return o}
+
+/* ---------- Ansichten ---------- */
+function vStart(){
+  const g=D.zeilen.filter(z=>z.plan==="Ergebnisplan"&&z.ebene==="gesamt");
+  const pick=[9,17,18,21,22].map(k=>g.find(z=>z.z===k)).filter(Boolean);
+  const th=Object.values(TH).map(b=>{
+    const e=D.zeilen.find(z=>z.plan==="Ergebnisplan"&&z.ebene==="budget"&&z.th===b.kz&&z.z===22);
+    return {b,e};
+  });
+  return `
+  <div><p class="eyebrow">Landkreis Saalekreis · Haushaltsplan 2027</p>
+  <h1>Was steht im Haushalt 2027?</h1>
+  <p class="hint" style="max-width:75ch">Alle Zahlen stammen aus der Beschlussvorlage BV 062/2026 für den Kreistag am 09.12.2026 und tragen ihren Beleg (Dokument und Seite).
+  Ergebnis 2025 ist das Rechnungsergebnis, 2026 der Ansatz des Vorjahres, 2027 der Planansatz, 2028–2030 die Finanzplanung. Suchen Sie oben nach Begriffen, Produkt- oder Kontonummern.</p></div>
+  ${hauptbefundeBlock()}
+  ${berichtBlock("gesamt")}
+  <section class="block"><h2>Gesamtergebnisplan (Eckzeilen)</h2><div class="tbl"><table>${yearHead("Zeile")}
+    ${pick.map(z=>`<tr class="${[18,22].includes(z.z)?"sum":""}"><td>${z.z} ${esc(z.pos)}</td>${yearCells(z.w)}<td>${spark(z.w,richt(z))}</td><td class="src">${beleg(z.dok,z.s)}</td></tr>`).join("")}
+  </table></div><p class="hint"><a href="#gesamt">Ganzen Gesamtergebnis- und Finanzplan zeigen</a></p></section>
+  <div class="grid2">
+    <section class="block"><h2>Teilhaushalte</h2><p class="hint">Ergebnis vor interner Leistungsverrechnung (Zeile 22), Plan 2027</p>
+      <div class="tbl"><table>${th.map(({b,e})=>`<tr class="click" data-go="t-${b.kz}"><td><a href="#t-${b.kz}">${b.kz} ${esc(b.bez)}</a></td>${num(e?.w[2027])}</tr>`).join("")}</table></div></section>
+    <section class="block"><h2>Ämter und Stabsstellen</h2><p class="hint">Berechtigungsbudgets lt. Haushaltsplan S. 15</p>
+      <div class="chips">${Object.values(AMT).filter(a=>a.art==="Berechtigungsbudget").map(a=>`<a class="chip" href="#a-${a.kz}"><small>${a.kz}</small>${esc(a.bez)}</a>`).join("")}</div></section>
+  </div>`;
+}
+
+function planTabelle(rows,{konten=true}={}){
+  // Hauptzeilen (ohne Konto) mit aufklappbaren Kontenzeilen
+  const main=rows.filter(z=>!z.kto);
+  const sorted=[];
+  const bereiche=[...new Set(main.map(z=>z.ber||""))];
+  let html="";
+  bereiche.forEach(ber=>{
+    if(ber) html+=`<tr><td colspan="${J.length+3}" class="eyebrow" style="padding-top:12px">${{lfd:"Laufende Verwaltungstätigkeit",inv:"Investitionstätigkeit",fin:"Finanzierungstätigkeit",bestand:"Finanzmittelbestand"}[ber]||ber}</td></tr>`;
+    main.filter(z=>(z.ber||"")===ber).forEach(z=>{
+      const kids=konten?rows.filter(k=>k.kto&&k.z===z.z&&(k.ber||"")===ber&&k.pr===z.pr):[];
+      const sum=[9,17,18,21,22,25].includes(z.z)&&z.plan==="Ergebnisplan"||[8,15,16].includes(z.z)&&z.plan==="Finanzplan";
+      html+=`<tr class="${sum?"sum":""}"><td>${z.z??""} ${esc(z.pos)} ${kids.length?`<button class="tog" data-t="${z.plan}-${ber}-${z.z}">▸ ${kids.length} Konten</button>`:""}${z.ve?` <span class="badge" title="Verpflichtungsermächtigung und Fälligkeiten">VE ${fmt(z.ve.VE)}</span>`:""}</td>${yearCells(z.w)}<td>${spark(z.w,richt(z))}</td><td class="src">${beleg(z.dok,z.s)}</td></tr>`;
+      kids.forEach(k=>html+=`<tr class="sub" data-p="${z.plan}-${ber}-${z.z}" hidden><td><a href="#k-${k.kto}">${k.kto}</a> ${esc(k.pos)}${k.ve?` <span class="badge">VE ${fmt(k.ve.VE)}</span>`:""}</td>${yearCells(k.w)}<td>${spark(k.w,richt(k))}</td><td class="src">${beleg(k.dok,k.s)}</td></tr>`);
+    });
+  });
+  return `<div class="tbl"><table>${yearHead("Zeile")}${html}</table></div>`;
+}
+
+function vGesamt(){
+  const g=D.zeilen.filter(z=>z.ebene==="gesamt");
+  return `<div><p class="eyebrow">Gesamthaushalt</p><h1>Gesamtergebnisplan und Gesamtfinanzplan 2027</h1></div>
+  <section class="block"><h2>Gesamtergebnisplan</h2>${planTabelle(g.filter(z=>z.plan==="Ergebnisplan"))}</section>
+  <section class="block"><h2>Gesamtfinanzplan</h2>${planTabelle(g.filter(z=>z.plan==="Finanzplan"))}</section>`;
+}
+
+function stellenTabelle(list,{gruppiert=false}={}){
+  if(!list.length) return `<p class="hint">Keine Stellen im Teilstellenplan.</p>`;
+  const cols=["Soll 2027","Soll 2026","Ist-Besetzung 2026"];
+  return `<div class="tbl"><table><tr><th>Funktion</th><th>Bes./EG</th>${cols.map(c=>`<th>${c==="Ist-Besetzung 2026"?"Ist 30.06.2026":c}</th>`).join("")}<th>Beleg</th></tr>
+  ${list.map(s=>`<tr class="${s.typ!=="Detail"?"sum":""}${s.hw?" hasx":""}"><td>${esc(s.f)}</td><td>${esc(s.eg||"")}</td>${cols.map(c=>`<td class="n">${s.w[c]!==undefined?s.w[c].toLocaleString("de-DE",{minimumFractionDigits:3}):""}</td>`).join("")}<td class="src">${beleg(s.dok,s.s)}</td></tr>${s.hw?nRow(6,esc(s.hw)):""}`).join("")}
+  </table></div>`;
+}
+function stellenSumme(prods){
+  const o={};
+  D.stellen.filter(s=>s.ber==="Teilplan"&&s.typ==="Detail"&&prods.includes(s.pr)).forEach(s=>{
+    Object.entries(s.w).forEach(([k,v])=>{o[s.art]=o[s.art]||{};o[s.art][k]=(o[s.art][k]||0)+v});
+  });
+  return o;
+}
+function stellenKurz(o){
+  const cols=["Soll 2027","Soll 2026","Ist-Besetzung 2026"];
+  const arts=Object.keys(o); if(!arts.length) return `<p class="hint">Keine Stellen in den Teilstellenplänen.</p>`;
+  const tot={}; arts.forEach(a=>cols.forEach(c=>tot[c]=(tot[c]||0)+(o[a][c]||0)));
+  const f=v=>(v||0).toLocaleString("de-DE",{minimumFractionDigits:3,maximumFractionDigits:3});
+  return `<div class="tbl"><table><tr><th>Stellenart</th><th>Soll 2027</th><th>Soll 2026</th><th>Ist 30.06.2026</th></tr>
+  ${arts.map(a=>`<tr><td>${a}</td>${cols.map(c=>`<td class="n">${f(o[a][c])}</td>`).join("")}</tr>`).join("")}
+  <tr class="sum"><td>Zusammen</td>${cols.map(c=>`<td class="n">${f(tot[c])}</td>`).join("")}</tr></table></div>`;
+}
+
+function kennzahlTabelle(list){
+  if(!list.length) return "";
+  return `<div class="tbl"><table><tr><th>Kennzahl</th><th>Einheit</th>${J.map(j=>`<th class="${j===2027?"y27":""}">${j}</th>`).join("")}<th>Beleg</th></tr>
+  ${list.map(k=>`<tr><td>${esc(k.k)}<div class="snip">${esc(k.tab||"")}</div></td><td>${esc(k.ein||"")}</td>${J.map(j=>`<td class="n ${j===2027?"y27":""}">${k.w[j]!==undefined?k.w[j].toLocaleString("de-DE",{maximumFractionDigits:3}):""}</td>`).join("")}<td class="src">${beleg(k.dok,k.s)}</td></tr>`).join("")}
+  </table></div>`;
+}
+
+function anlagenTabelle(list){
+  if(!list.length) return "";
+  const jahre=[...new Set(list.flatMap(a=>Object.keys(a.w)))].sort();
+  const name={Anl1_Zuschuesse:"Anl. 1 Zuschüsse",Anl2_Erhaltung:"Anl. 2 Erhaltung",Anl3_Investitionen:"Anl. 3 Investitionen",Anl4_BeweglichesAV:"Anl. 4 bewegl. AV",VE_Uebersicht:"VE-Übersicht",Verbindlichkeiten:"Verbindlichkeiten",Ruecklagen:"Rücklagen",Fraktionen:"Fraktionen"};
+  return `<div class="tbl"><table><tr><th>Anlage / Position</th>${jahre.map(j=>`<th>${j}</th>`).join("")}<th>Beleg</th></tr>
+  ${list.map(a=>{const lang=a.bem&&a.bem.length>180;return `<tr class="${a.typ!=="Detail"?"sum":""}${a.bem?" hasx":""}"><td><span class="badge">${name[a.anl]||a.anl}</span> ${esc(a.bez)}${a.ort?` <span class="badge" title="Gemeinde lt. Ortsangabe (${esc(a.ort.o||"")})">${a.ort.g==="offen"?"Ort offen":esc(a.ort.g)}</span>`:""}${lang?"<br>"+xBtn("Bemerkung"):""}</td>${jahre.map(j=>num(a.w[j])).join("")}<td class="src">${beleg(a.dok,a.s)}</td></tr>${a.bem?(lang?xRow(jahre.length+2,`<p>${esc(a.bem)}</p>`):nRow(jahre.length+2,esc(a.bem))):""}`}).join("")}
+  </table></div>`;
+}
+
+function vProdukt(nr){
+  const p=P[nr]; if(!p) return `<p>Produkt ${esc(nr)} nicht gefunden.</p>`;
+  const rows=D.zeilen.filter(z=>z.pr===nr);
+  const aemter=(PROD_AMT[nr]||[]).map(k=>`<a href="#a-${k}">${k} ${esc(AMT[k].bez)}</a>`).join(", ")||"keinem Amt zugeordnet (S. 15)";
+  const info=p.info.filter(i=>!["Produktverantwortung","Personaleinsatz"].includes(i[0]));
+  const st=D.stellen.filter(s=>s.ber==="Teilplan"&&s.pr===nr);
+  const kz=D.kennzahlen.filter(k=>k.pr===nr);
+  const anl=D.anlagen.filter(a=>a.pr===nr);
+  return `<div><p class="eyebrow">Produkt · Teilhaushalt <a href="#t-${p.th}">${p.th} ${esc(TH[p.th]?.bez||"")}</a></p>
+  <h1>${nr} ${esc(p.bez)}</h1>
+  <div class="meta" style="margin-top:8px"><span>Amt: <b>${aemter}</b></span><span>Verantwortung: <b>${esc(p.ver||"–")}</b></span>${p.ort?`<span>Standort: <b>${esc(p.ort)}</b></span>`:""}${(D.aufgaben||[]).filter(x=>x.eb==="produkt"&&x.key===nr).map(x=>`<span>Einstufung (T5): <a href="#aufgaben"><b>${esc(x.kz||x.kat)}</b></a></span>`).join("")}
+  <span>Personaleinsatz: <b>${p.vbe!=null?p.vbe.toLocaleString("de-DE")+" VbE":"–"}</b></span><span>Rechtsbindungsgrad lt. Plan: <b>${esc(p.rbg||"–")}</b></span>
+  <span>Produktblatt: ${beleg("HH2027_T1",p.s1)}${p.s2!==p.s1?"–"+p.s2:""}</span></div></div>
+  ${berichtBlock("produkt",nr)}
+  <section class="block"><h2>Teilergebnisplan</h2>${planTabelle(rows.filter(z=>z.plan==="Ergebnisplan"))}</section>
+  ${rows.some(z=>z.plan==="Finanzplan")?`<section class="block"><h2>Teilfinanzplan (Konten)</h2>${planTabelle(rows.filter(z=>z.plan==="Finanzplan").map(z=>Object.assign({},z,{kto:null,pos:(z.kto?z.kto+" ":"")+z.pos})),{konten:false})}</section>`:""}
+  <div class="grid2">
+    <section class="block"><h2>Stellen (Teilstellenplan)</h2>${stellenTabelle(st)}</section>
+    ${kz.length?`<section class="block"><h2>Grund- und Kennzahlen</h2>${kennzahlTabelle(kz)}</section>`:""}
+  </div>
+  ${personalProdukt(nr)}
+  ${D.jugend&&D.jugend.hilfearten.some(h=>h.produkt===nr)?`<p class="hint">Fälle, Aufwand je Fall und Befunde zu diesem Produkt: <a href="#jugendhilfe">Schwerpunkt Jugendhilfe</a></p>`:""}
+  ${anl.length?`<section class="block"><h2>In den Anlagen zum Vorbericht</h2>${anlagenTabelle(anl)}</section>`:""}
+  <section class="block"><h2>Produktinformationen</h2>${info.map(i=>`<details ${i[0]==="Produktbeschreibung"?"open":""}><summary>${esc(i[0])} <span class="hint">S. ${i[2]}</span></summary><p>${esc(i[1])}</p></details>`).join("")||'<p class="hint">Keine Produktinformationen.</p>'}</section>`;
+}
+
+function vAmt(kz){
+  const a=AMT[kz]; if(!a) return `<p>Amt ${esc(kz)} nicht gefunden.</p>`;
+  const prods=a.produkte||[];
+  const lines=prods.map(nr=>({nr,p:P[nr],e:P[nr]?produktErgebnis(nr):{}}));
+  const tot={ertr:sumW(lines.map(l=>l.e.ertr?.w)),aufw:sumW(lines.map(l=>l.e.aufw?.w)),erg:sumW(lines.map(l=>l.e.erg?.w))};
+  const quer=a.art==="Querbudget";
+  return `<div><p class="eyebrow">${quer?"Querbudget":"Amt / Stabsstelle (Berechtigungsbudget)"} · ${beleg("HH2027_T1",a.seite||15)}</p>
+  <h1>${kz} ${esc(a.bez)}</h1><p class="hint">Zuordnung lt. Druck: ${esc(a.roh||"")}</p></div>${berichtBlock("amt",kz)}
+  ${quer?"":`<section class="block"><h2>Summe der zugeordneten Produkte</h2>
+  <div class="tbl"><table>${yearHead("")}
+  <tr><td>Ordentliche Erträge</td>${yearCells(tot.ertr)}<td>${spark(tot.ertr,RT.ertrag)}</td><td></td></tr>
+  <tr><td>Ordentliche Aufwendungen</td>${yearCells(tot.aufw)}<td>${spark(tot.aufw,RT.aufwand)}</td><td></td></tr>
+  <tr class="sum"><td>Ergebnis nach interner Leistungsverrechnung</td>${yearCells(tot.erg)}<td>${spark(tot.erg,RT.saldo)}</td><td></td></tr></table></div>
+  <p class="hint">Summe der Produkt-Teilergebnispläne. Einige Produkte sind mehreren Ämtern zugeordnet (z. B. Schulen: 04-1 und 04-2), Amtssummen deshalb nicht addieren.</p></section>`}
+  <section class="block"><h2>Produkte · Ergebnis nach interner Leistungsverrechnung</h2><div class="tbl"><table>${yearHead("Produkt")}
+  ${lines.map(l=>l.p?`<tr class="click" data-go="p-${l.nr}"><td><a href="#p-${l.nr}">${l.nr}</a> ${esc(l.p.bez)}</td>${yearCells(l.e.erg?.w||{})}<td>${spark(l.e.erg?.w||{},RT.saldo)}</td><td class="src">${l.e.erg?beleg(l.e.erg.dok,l.e.erg.s):""}</td></tr>`:`<tr><td>${l.nr} <span class="badge warn">kein Produktblatt in Teil I</span></td>${J.map(()=>"<td></td>").join("")}<td></td><td></td></tr>`).join("")}
+  </table></div></section>
+  ${quer?"":`<section class="block"><h2>Stellen der zugeordneten Produkte</h2>${stellenKurz(stellenSumme(prods))}</section>`}
+  ${quer?"":personalAmt(kz)}`;
+}
+
+function vTeilhaushalt(kz){
+  const b=TH[kz]; if(!b) return `<p>Teilhaushalt ${esc(kz)} nicht gefunden.</p>`;
+  const rows=D.zeilen.filter(z=>z.ebene==="budget"&&z.th===kz);
+  const prods=D.produkte.filter(p=>p.th===kz);
+  return `<div><p class="eyebrow">Teilhaushalt (Fachbudget)</p><h1>${kz} ${esc(b.bez)}</h1></div>${berichtBlock("teilhaushalt",kz)}
+  <section class="block"><h2>Teilergebnisplan</h2>${planTabelle(rows.filter(z=>z.plan==="Ergebnisplan"))}</section>
+  <section class="block"><h2>Teilfinanzplan</h2>${planTabelle(rows.filter(z=>z.plan==="Finanzplan"))}</section>
+  <section class="block"><h2>Produkte · Ergebnis nach interner Leistungsverrechnung</h2><div class="tbl"><table>${yearHead("Produkt")}
+  ${prods.map(p=>{const e=produktErgebnis(p.nr).erg;return `<tr class="click" data-go="p-${p.nr}"><td><a href="#p-${p.nr}">${p.nr}</a> ${esc(p.bez)}</td>${yearCells(e?.w||{})}<td>${spark(e?.w||{},RT.saldo)}</td><td class="src">${e?beleg(e.dok,e.s):""}</td></tr>`}).join("")}
+  </table></div></section>
+  <section class="block"><h2>Stellen der Produkte</h2>${stellenKurz(stellenSumme(prods.map(p=>p.nr)))}</section>`;
+}
+
+function vKonto(kto){
+  const k=KONTO[kto]; if(!k) return `<p>Sachkonto ${esc(kto)} nicht gefunden.</p>`;
+  const plans=[...new Set(k.rows.map(z=>z.plan))];
+  return `<div><p class="eyebrow">Sachkonto</p><h1>${kto} ${esc(k.pos)}</h1><p class="hint">Gebucht in ${new Set(k.rows.map(z=>z.pr)).size} Produkten</p></div>
+  ${plans.map(pl=>{const r=k.rows.filter(z=>z.plan===pl);const t=sumW(r.map(z=>z.w));return `<section class="block"><h2>${pl==="Ergebnisplan"?"Teilergebnispläne":"Teilfinanzpläne"}</h2><div class="tbl"><table>${yearHead("Produkt")}
+  ${r.map(z=>`<tr class="click" data-go="p-${z.pr}"><td><a href="#p-${z.pr}">${z.pr}</a> ${esc(P[z.pr]?.bez||"")}</td>${yearCells(z.w)}<td>${spark(z.w,richt(z))}</td><td class="src">${beleg(z.dok,z.s)}</td></tr>`).join("")}
+  <tr class="sum"><td>Summe</td>${yearCells(t)}<td>${spark(t,richt({kto}))}</td><td></td></tr></table></div></section>`}).join("")}
+  ${(()=>{const a=D.anlagen.filter(x=>x.kto===kto);return a.length?`<section class="block"><h2>In den Anlagen zum Vorbericht</h2>${anlagenTabelle(a)}</section>`:""})()}`;
+}
+
+function vAemter(){
+  const rows=Object.values(AMT).filter(a=>a.art==="Berechtigungsbudget").map(a=>{
+    const t=sumW((a.produkte||[]).map(nr=>P[nr]?produktErgebnis(nr).erg?.w:null));
+    const st=stellenSumme(a.produkte||[]); let s27=0; Object.values(st).forEach(o=>s27+=o["Soll 2027"]||0);
+    return {a,t,s27};
+  });
+  return `<div><p class="eyebrow">Organisation</p><h1>Ämter und Stabsstellen</h1><p class="hint">Berechtigungsbudgets lt. Haushaltsplan S. 15 mit der Summe ihrer Produkte (Ergebnis nach interner Leistungsverrechnung) und den Stellen Soll 2027 aus den Teilstellenplänen.</p></div>
+  <section class="block"><div class="tbl"><table>${yearHead("Amt",'<th>Stellen 2027</th>')}
+  ${rows.map(({a,t,s27})=>`<tr class="click" data-go="a-${a.kz}"><td><a href="#a-${a.kz}">${a.kz}</a> ${esc(a.bez)}</td>${yearCells(t)}<td class="n">${s27.toLocaleString("de-DE",{maximumFractionDigits:3})}</td><td>${spark(t,RT.saldo)}</td><td class="src">${beleg("HH2027_T1",15)}</td></tr>`).join("")}
+  </table></div></section>
+  <section class="block"><h2>Querbudgets</h2><div class="tbl"><table><tr><th>Querbudget</th><th style="text-align:left">Zuordnung lt. Druck</th></tr>
+  ${Object.values(AMT).filter(a=>a.art==="Querbudget").map(a=>`<tr><td>${a.kz} ${esc(a.bez)}</td><td>${esc(a.roh)}</td></tr>`).join("")}</table></div></section>`;
+}
+function vTeilhaushalte(){
+  return `<div><p class="eyebrow">Gliederung</p><h1>Teilhaushalte 01–10</h1></div>
+  <section class="block"><div class="tbl"><table>${yearHead("Teilhaushalt · Ergebnis vor ILV (Zeile 22)")}
+  ${Object.values(TH).map(b=>{const e=D.zeilen.find(z=>z.plan==="Ergebnisplan"&&z.ebene==="budget"&&z.th===b.kz&&z.z===22);return `<tr class="click" data-go="t-${b.kz}"><td><a href="#t-${b.kz}">${b.kz}</a> ${esc(b.bez)}</td>${yearCells(e?.w||{})}<td>${spark(e?.w||{},RT.saldo)}</td><td class="src">${e?beleg(e.dok,e.s):""}</td></tr>`}).join("")}
+  </table></div></section>`;
+}
+function vStellen(){
+  const vb=D.kennzahlen.filter(k=>k.tab==="Vorbericht Stellenübersicht");
+  const jahre=[2022,2023,2024,2025,2026,2027];
+  const sum=b=>{const o={};D.stellen.filter(s=>s.ber===b&&s.typ!=="Detail").forEach(s=>{o[s.art]=s})};
+  return `<div><p class="eyebrow">Personal</p><h1>Personal und Stellen</h1><p class="hint">Übersicht aus dem Vorbericht (Stellenplan je Haushaltsjahr). Einzelstellen siehe Produkte und Ämter.</p></div>
+  ${fcBerichtSektion("personal")}
+  <section class="block"><div class="tbl"><table><tr><th>Stellenart</th>${jahre.map(j=>`<th class="${j===2027?"y27":""}">${j}</th>`).join("")}<th>Beleg</th></tr>
+  ${vb.map(k=>`<tr><td>${esc(k.k)}</td>${jahre.map(j=>`<td class="n ${j===2027?"y27":""}">${k.w[j]!==undefined?(k.ein==="%"?k.w[j].toLocaleString("de-DE",{minimumFractionDigits:2})+" %":k.w[j].toLocaleString("de-DE",{minimumFractionDigits:3})):""}</td>`).join("")}<td class="src">${beleg(k.dok,k.s)}</td></tr>`).join("")}
+  </table></div></section>
+  <section class="block"><h2>Stellenplan Kernverwaltung (Summenzeilen)</h2>${stellenTabelle(D.stellen.filter(s=>["Kernverwaltung","Sondervermögen","Nachwuchs"].includes(s.ber)&&s.typ!=="Detail"))}</section>
+  ${personalUebersicht()}`;
+}
+function vAenderungen(){
+  const det=D.aenderungen;
+  return `<div><p class="eyebrow">Anlage 2 zur BV 062/2026</p><h1>Änderungen gegenüber dem Entwurf</h1></div>
+  <section class="block"><div class="tbl"><table><tr><th>Position</th><th>Entwurf</th><th>Plan neu</th><th>Differenz</th><th>Beleg</th></tr>
+  ${det.map(a=>`<tr class="${a.typ!=="Detail"?"sum":""}"><td>${a.typ==="Detail"?`<span class="k">${esc(a.pr||"")} ${esc(a.kto||"")}</span> `:""}${esc(a.txt||a.teil||a.ab)}${a.pr&&P[a.pr]?` · <a href="#p-${a.pr}">${esc(P[a.pr].bez)}</a>`:""}</td>${num(a.alt)}${num(a.neu)}${num(a.diff)}<td class="src">${beleg("HH2027_ANL2",a.s)}</td></tr>`).join("")}
+  </table></div></section>`;
+}
+function vPruefung(){
+  const ok=D.pruefung.filter(p=>p.erg==="ok").length;
+  return `<div><p class="eyebrow">Datenqualität</p><h1>Prüfungen der Datenbasis</h1><p class="hint">${ok} von ${D.pruefung.length} Prüfungen bestätigt; die übrigen sind dokumentierte Befunde in der Quelle (Druckfehler, Rundung, Zuordnungslücken).</p></div>
+  <section class="block"><div class="tbl"><table><tr><th>Art</th><th style="text-align:left">Prüfung</th><th style="text-align:left">Ergebnis</th><th>Beleg</th></tr>
+  ${D.pruefung.map(p=>`<tr><td><span class="badge ${p.erg==="ok"?"ok":"warn"}">${esc(p.art)}</span></td><td>${esc(p.bezug)}</td><td class="snip">${esc(p.befund)}</td><td class="src">${beleg(p.dok,p.s)}</td></tr>`).join("")}
+  </table></div></section>`;
+}
+function vSeite(di,s){
+  const dok=Object.keys(D.dokumente)[di];
+  const show=t=>`<div><p class="eyebrow">${esc(D.dokumente[dok]?.titel||dok)}</p><h1>Seite ${s}</h1><p class="meta">${pdfLink(dok,s)}
+    ${s>1?`<a href="#s-${di}-${s-1}">← Seite ${s-1}</a>`:""}<a href="#s-${di}-${+s+1}">Seite ${+s+1} →</a></p></div>
+    <section class="block"><div class="pagetext">${t}</div></section>`;
+  if(!SEITEN){ladeSeiten().then(route);return show("Seitentexte werden geladen …");}
+  const e=SEITEN.find(x=>x[0]===dok&&x[1]===+s);
+  let t=esc(e?e[2]:"(keine Textebene auf dieser Seite)");
+  const q=lastQuery.trim(); if(q) q.split(/\s+/).filter(w=>w.length>2).forEach(w=>{t=t.replace(new RegExp("("+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi"),"<mark>$1</mark>")});
+  return show(t);
+}
+
+/* ---------- Suche ---------- */
+let lastQuery="";
+function matcher(q){
+  const t=norm(q).split(/\s+/).filter(Boolean);
+  return s=>{const n=norm(s);return t.every(w=>n.includes(w))};
+}
+function snippet(text,q){
+  const n=norm(text),w=norm(q).split(/\s+/).filter(Boolean)[0]||"";const i=Math.max(0,n.indexOf(w));
+  let s=text.slice(Math.max(0,i-70),i+130).replace(/\s+/g," ");
+  let h=esc(s); norm(q).split(/\s+/).filter(x=>x.length>1).forEach(x=>{h=h.replace(new RegExp("("+x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi"),"<mark>$1</mark>")});
+  return (i>70?"… ":"")+h+" …";
+}
+function group(title,items,render,max=12){
+  if(!items.length) return "";
+  return `<section class="block res"><h2>${title}<small>${items.length} Treffer</small></h2><ul>${items.slice(0,max).map(render).join("")}</ul>
+  ${items.length>max?`<p class="hint">… und ${items.length-max} weitere. Suchbegriff verfeinern.</p>`:""}</section>`;
+}
+function vSuche(q){
+  const m=matcher(q);
+  const aemter=Object.values(AMT).filter(a=>m(a.kz+" "+a.bez+" "+(a.roh||"")));
+  const ths=Object.values(TH).filter(b=>m(b.kz+" "+b.bez));
+  const prods=D.produkte.filter(p=>m(p.nr+" "+p.bez+" "+(p.ver||"")));
+  const pinfo=D.produkte.filter(p=>!prods.includes(p)&&p.info.some(i=>m(i[1])));
+  const konten=Object.values(KONTO).filter(k=>m(k.kto+" "+k.pos));
+  const anl=D.anlagen.filter(a=>m([a.bez,a.bem,a.kon,a.m,a.kto,a.pr].join(" ")));
+  const st=D.stellen.filter(s=>s.typ==="Detail"&&m([s.f,s.eg,s.hw].join(" ")));
+  const kz=D.kennzahlen.filter(k=>m(k.k));
+  let seiten=[];
+  if(SEITEN&&q.trim().length>2) seiten=SEITEN.filter(e=>m(e[2]));
+  const total=aemter.length+ths.length+prods.length+pinfo.length+konten.length+anl.length+st.length+kz.length+seiten.length;
+  const e27=nr=>{const e=produktErgebnis(nr).erg;return e?fmt(e.w[2027]):""};
+  return `<div><p class="eyebrow">Suche</p><h1>„${esc(q)}“</h1><p class="hint">${total} Treffer${SEITEN?"":" · Seitentexte werden noch geladen"}</p></div>
+  ${group("Ämter und Budgets",aemter,a=>`<li><div><span class="k">${a.kz}</span><a href="#a-${a.kz}">${esc(a.bez)}</a> <span class="badge">${a.art==="Querbudget"?"Querbudget":"Amt"}</span></div></li>`)}
+  ${group("Teilhaushalte",ths,b=>`<li><div><span class="k">${b.kz}</span><a href="#t-${b.kz}">${esc(b.bez)}</a></div></li>`)}
+  ${group("Produkte",prods,p=>`<li><div><span class="k">${p.nr}</span><a href="#p-${p.nr}">${esc(p.bez)}</a> <span class="hint">TH ${p.th}</span></div><span class="v" title="Ergebnis nach ILV, Plan 2027">${e27(p.nr)}</span></li>`,20)}
+  ${group("Sachkonten",konten,k=>{const t=sumW(k.rows.filter(z=>z.plan==="Ergebnisplan").map(z=>z.w));return `<li><div><span class="k">${k.kto}</span><a href="#k-${k.kto}">${esc(k.pos)}</a> <span class="hint">${new Set(k.rows.map(z=>z.pr)).size} Produkte</span></div><span class="v" title="Summe Plan 2027">${fmt(t[2027])}</span></li>`},20)}
+  ${group("Maßnahmen und Positionen in den Anlagen",anl,a=>`<li><div>${esc(a.bez)}${a.bem?`<div class="snip">${esc(a.bem)}</div>`:""}</div><span class="v">${fmt(a.w[2027])} <span class="hint">${beleg(a.dok,a.s)}</span></span></li>`,15)}
+  ${group("Produktinformationen",pinfo,p=>{const i=p.info.find(i=>m(i[1]));return `<li><div><span class="k">${p.nr}</span><a href="#p-${p.nr}">${esc(p.bez)}</a> · ${esc(i[0])}<div class="snip">${snippet(i[1],q)}</div></div></li>`})}
+  ${group("Stellen",st,s=>`<li><div>${esc(s.f)} <span class="hint">${esc(s.eg||"")} · ${s.pr?`<a href="#p-${s.pr}">${s.pr} ${esc(P[s.pr]?.bez||"")}</a>`:esc(s.ber)}</span></div><span class="v">${(s.w["Soll 2027"]??0).toLocaleString("de-DE",{minimumFractionDigits:3})} <span class="hint">${beleg(s.dok,s.s)}</span></span></li>`,15)}
+  ${group("Kennzahlen",kz,k=>`<li><div>${esc(k.k)} <span class="hint">${k.pr?`<a href="#p-${k.pr}">${k.pr}</a>`:esc(k.tab)}</span></div><span class="v">${k.w[2027]!==undefined?k.w[2027].toLocaleString("de-DE"):""} ${esc(k.ein||"")}</span></li>`)}
+  ${group("Seiten im Volltext",seiten,e=>`<li><div><a href="#s-${docIdx(e[0])}-${e[1]}">${esc(e[0].replace("HH2027_",""))} S. ${e[1]}</a><div class="snip">${snippet(e[2],q)}</div></div></li>`,25)}
+  ${total?"":`<section class="block"><p>Keine Treffer. Versuchen Sie einen kürzeren Begriff, eine Produktnummer (z. B. 36331) oder ein Sachkonto (z. B. 533100).</p></section>`}`;
+}
+
+/* ---------- Routing ---------- */
+
+/* ---------- Personal (Auswertung T4, Fakten mit Beleg; Spalten einst_* = Einstufung T4) ---------- */
+const PJ={2025:"2025_ergebnis",2026:"2026_ansatz",2027:"2027_ansatz",2028:"2028_fp",2029:"2029_fp",2030:"2030_fp"};
+const paW=r=>{const w={};J.forEach(j=>{const v=r["personalaufwand_"+PJ[j]];if(v!==null&&v!==undefined)w[j]=v});return w};
+const st3=v=>v===null||v===undefined?"–":v.toLocaleString("de-DE",{minimumFractionDigits:3,maximumFractionDigits:3});
+const pz=v=>v===null||v===undefined||v===""?"–":(+v).toLocaleString("de-DE",{maximumFractionDigits:1})+" %";
+const eur=v=>v===null||v===undefined||v===""?"–":fmt(v)+(U===1?" €":U===1000?" T€":" Mio. €");
+/* ---------- Aufklappbereiche über die volle Tabellenbreite ---------- */
+const xBtn=label=>`<button type="button" class="xt" data-x aria-expanded="false">${label} ▸</button>`;
+const xRow=(n,html)=>`<tr class="xrow" hidden><td colspan="${n}"><div class="xbox">${html}</div></td></tr>`;
+const nRow=(n,html)=>`<tr class="xrow"><td colspan="${n}"><div class="xnote">${html}</div></td></tr>`;
+const kpi=L=>`<div class="kpi">${L.filter(x=>x&&x[1]!==undefined&&x[1]!==null&&x[1]!==""&&x[1]!=="–").map(([l,v,b])=>`<div><small>${l}</small><b>${v}</b>${b||""}</div>`).join("")}</div>`;
+const pzv=x=>(x>0?"+":x<0?"−":"")+Math.abs(x).toLocaleString("de-DE",{maximumFractionDigits:1})+" %";
+const zahl=t=>+String(t).replace(/\./g,"").replace(",",".");
+// Fließtext ohne Pfeilketten: „a → b → c“ wird „a, danach b, danach c“; „2026→2027“ wird „2026 auf 2027“
+const ohnePfeil=t=>String(t).replace(/(\d{4})\s*→\s*(\d{4})/g,"$1 auf $2").replace(/\s*→\s*/g,", danach ");
+const KTO_ABK={"Betriebsaufwendg.":"Betriebsaufwendungen","lfd.":"laufende","Einrichtg.":"Einrichtungen","Leist.":"Leistungen","Erstausstattg.":"Erstausstattung","incl.":"inklusive","Budgetverantw.":"Budgetverantwortung","u.":"und"};
+let KTO_NAME=null;
+function ktoName(k,fallback){
+  if(!KTO_NAME){KTO_NAME={};D.zeilen.forEach(z=>{if(z.kto&&!KTO_NAME[z.kto])KTO_NAME[z.kto]=z.pos})}
+  return (KTO_NAME[k]||fallback||"").split(" ").map(w=>KTO_ABK[w]||w).join(" ");
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-x]"); if(!b) return;
+  const x=b.closest("tr")?.nextElementSibling; if(!x||!x.classList.contains("xrow")) return;
+  const o=b.getAttribute("aria-expanded")!=="true"; b.setAttribute("aria-expanded",o); x.hidden=!o;
+  b.textContent=b.textContent.replace(o?"▸":"▾",o?"▾":"▸");
+});
+const T4=`<span class="badge" title="Rechnung bzw. Einstufung des Threads T4 aus den Plandaten – keine Angabe des Landkreises">Einstufung T4</span>`;
+function musterBadges(m,kurz){return String(m||"").split("|").map(x=>x.trim()).filter(Boolean).map(x=>{const c=x.match(/^P\d+/);return `<span class="badge warn" title="${esc(x)}">${esc(kurz&&c?c[0]:x)}</span>`}).join(" ")}
+function personalBlock(r,bel){
+  // bel: {stellen:[dok,s], aufwand:[dok,s], extra:""}
+  const w=paW(r);
+  return `<div class="tbl"><table>${yearHead("")}
+  <tr><td>Personalaufwand (Zeile 10 Teilergebnisplan)</td>${yearCells(w)}<td>${spark(w,RT.aufwand)}</td><td class="src">${bel.aufwand?beleg(...bel.aufwand):""}</td></tr></table></div>
+  <div style="height:12px"></div>
+  ${kpi([["Soll-Stellen 2026",st3(r.stellen_soll_2026)],["Soll-Stellen 2027",st3(r.stellen_soll_2027)],["Veränderung der Stellen",st3(r.stellen_differenz)],
+    ["Ist-Besetzung 30.06.2026",st3(r.stellen_ist_30_06_2026)],["Besetzung im Verhältnis zum Soll 2026",pz(r.besetzungsquote_ist_zu_soll2026_proz)],
+    ["Versorgungskassen Beamte (Konto 502100) 2026",eur(r.konto502100_2026)],["Versorgungskassen Beamte (Konto 502100) 2027",eur(r.konto502100_2027)]])}
+  <div class="meta" style="margin:-2px 0 12px">${bel.stellen?`<span>Stellen: ${beleg(...bel.stellen)}</span>`:""}${bel.extra||""}</div>
+  <p style="margin:0 0 6px">${T4}</p>
+  ${kpi([["Veränderung Personalaufwand ohne Konto 502100",eur(r.einst_personalaufwand_ohne_502100_diff)+(r.einst_personalaufwand_ohne_502100_diff_proz!=null&&r.einst_personalaufwand_ohne_502100_diff_proz!==""?" ("+pz(r.einst_personalaufwand_ohne_502100_diff_proz)+")":"")],
+    ["Aufwand je Soll-Stelle 2026",eur(r.einst_pa_je_sollstelle_2026)],["Aufwand je Soll-Stelle 2027",eur(r.einst_pa_je_sollstelle_2027)],
+    ["relevant nach E-011",esc(r.einst_relevant_E011_personalaufwand||"–")]])}
+  ${r.einst_muster_E011?`<p style="margin-top:8px">Muster (E-011): ${musterBadges(r.einst_muster_E011)}</p>`:""}`;
+}
+function personalAmt(kz){
+  const PE=D.personal; if(!PE) return "";
+  if(kz==="04-2") return `<section class="block"><h2>Personal ${T4}</h2><p class="hint">Die Produkte dieses Amts sind zugleich 04-1 zugeordnet. Die Personalauswertung zählt sie einmal, unter <a href="#a-04-1">04-1</a>.</p></section>`;
+  const r=PE.amt.find(x=>x.amt_kz===kz); if(!r) return "";
+  return `<section class="block"><h2>Personal</h2>${personalBlock(r,{extra:`<span>Zuordnung der Produkte: ${beleg(r.dokument_id,r.seite_amtszuordnung)}; ${esc(String(r.belege||"").replace(/, siehe produkt_2027\.csv/,""))} (je Produkt auf den Produktseiten)</span>`})}</section>`;
+}
+function aendTabelle(list){
+  if(!list.length) return `<p class="hint">Keine Stellenänderungen 2027.</p>`;
+  return `<div class="tbl"><table><tr><th>Funktion</th><th>EG/BesGr</th><th>Soll 2026</th><th>Soll 2027</th><th>Δ</th><th>Ist 30.06.26</th><th style="text-align:left">Art der Änderung ${T4}</th><th>Beleg</th></tr>
+  ${list.map(a=>`<tr${a.erlaeuterung_sp6?' class="hasx"':""}><td>${esc(a.funktion)}${a.pr_link||""}</td><td>${esc(a.besoldung_eg)}</td><td class="n">${st3(a.soll_2026)}</td><td class="n">${st3(a.soll_2027)}</td><td class="n ${a.differenz<0?"neg":""}">${st3(a.differenz)}</td><td class="n">${st3(a.ist_30_06_2026)}</td><td class="snip">${esc(a.einst_aenderungsart)}</td><td class="src">${beleg(a.dokument_id,a.seite)}</td></tr>${a.erlaeuterung_sp6?nRow(8,"Erläuterung im Stellenplan: "+esc(a.erlaeuterung_sp6)):""}`).join("")}</table></div>`;
+}
+function personalProdukt(nr){
+  const PE=D.personal; if(!PE) return "";
+  const r=PE.produkt.find(x=>x.produkt_nr===nr); if(!r) return "";
+  const ae=PE.aend.filter(a=>a.produkt_nr===nr);
+  return `<section class="block"><h2>Personal</h2>${personalBlock(r,{stellen:[r.dokument_id,r.seite_teilstellenplan],aufwand:[r.dokument_id,r.seite_teilergebnisplan],
+    extra:r.vbe_produktblatt!=null?`<span>Personaleinsatz lt. Produktblatt: <b>${st3(r.vbe_produktblatt)} VbE</b> ${beleg(r.dokument_id,r.seite_produktblatt)}</span>`:""})}
+    <h3 style="margin-top:14px;font-size:14px">Stellenänderungen 2027</h3>${aendTabelle(ae)}</section>`;
+}
+function personalUebersicht(){
+  const PE=D.personal; if(!PE) return "";
+  const arts={}; PE.aend.forEach(a=>(arts[a.einst_aenderungsart]=arts[a.einst_aenderungsart]||[]).push(a));
+  return `<section class="block"><h2>Personal je Amt</h2><p class="hint">Fakten aus Teilstellenplänen und Teilergebnisplänen (Zeile 10), je Amt summiert über die Produkte lt. S. 15; Produkte in 04-1 und 04-2 zählen einmal bei 04-1. Muster nach E-011 sind ${T4}.</p>
+  <div class="tbl"><table><tr><th>Amt</th><th>Soll 2026</th><th>Soll 2027</th><th>Δ</th><th>Ist 30.06.26</th><th>Besetzung</th><th>PA Ansatz 2026</th><th>PA Plan 2027</th><th>Δ %</th><th>Verlauf</th><th style="text-align:left">Muster ${T4}</th></tr>
+  ${PE.amt.map(r=>{const w=paW(r),link=AMT[r.amt_kz]?`<a href="#a-${r.amt_kz}">${esc(r.amt_kz)}</a>`:(r.amt_kz==="ohne"?"":esc(r.amt_kz));
+    return `<tr><td>${link} ${esc(r.amt)}</td><td class="n">${st3(r.stellen_soll_2026)}</td><td class="n">${st3(r.stellen_soll_2027)}</td><td class="n ${r.stellen_differenz<0?"neg":""}">${st3(r.stellen_differenz)}</td><td class="n">${st3(r.stellen_ist_30_06_2026)}</td><td class="n">${pz(r.besetzungsquote_ist_zu_soll2026_proz)}</td>${num(w[2026])}${num(w[2027],"y27")}<td class="n">${pz(r.personalaufwand_diff_proz)}</td><td>${spark(w,RT.aufwand)}</td><td>${musterBadges(r.einst_muster_E011,true)}</td></tr>`}).join("")}
+  ${(()=>{const L=PE.amt.filter(r=>r.amt_kz!=="10"),s=k=>L.reduce((t,r)=>t+(r[k]||0),0),w={};J.forEach(j=>w[j]=s("personalaufwand_"+PJ[j]));
+    return `<tr class="sum"><td>Ämter zusammen (ohne 10 Personaldeckungsreserve)</td><td class="n">${st3(s("stellen_soll_2026"))}</td><td class="n">${st3(s("stellen_soll_2027"))}</td><td class="n">${st3(s("stellen_differenz"))}</td><td class="n">${st3(s("stellen_ist_30_06_2026"))}</td><td></td>${num(w[2026])}${num(w[2027],"y27")}<td></td><td>${spark(w,RT.aufwand)}</td><td></td></tr>`})()}
+  </table></div><p class="hint">Muster: P1 Personalaufwand steigt relevant ohne Stellenzuwachs · P2 sinkt relevant ohne Stellenabbau · P3 Stellenzuwachs ohne höheren Personalaufwand · P4 Stellenabbau, Personalaufwand steigt dennoch · P5 Stellen ohne Personalaufwand oder umgekehrt · P6 Stellenmehrung trotz unbesetzter Stellen · P7 Ansatz 2026 relevant über Ergebnis 2025 · P8 Aufwand je Soll-Stelle unter 50 % des Durchschnitts · P9 Ansatz 2026 relevant unter Ergebnis 2025, 2027 wieder höher (Einstufung T4; Euro-Schwelle E-011).</p>
+  <p class="hint">Teilstellenpläne ${beleg("HH2027_T1",138)}–277; Amtszuordnung ${beleg("HH2027_T1",15)}. „10 zentrale Finanzleistungen“ enthält nur die Personaldeckungsreserve (globaler Minderansatz, keine Stellen).</p></section>
+  <section class="block"><h2>Stellenänderungen 2027</h2><p class="hint">Einzelstellen mit Änderung zwischen Soll 2026 und Soll 2027; Art der Änderung ist ${T4}.</p>
+  ${Object.keys(arts).sort().map(k=>`<details><summary>${esc(k)} <span class="hint">${arts[k].length} Zeilen · Δ ${st3(arts[k].reduce((t,a)=>t+(a.differenz||0),0))}</span></summary>${aendTabelle(arts[k].map(a=>Object.assign({},a,{pr_link:` <span class="hint"><a href="#p-${a.produkt_nr}">${esc(a.produkt_nr)}</a> ${esc(a.produkt)}</span>`})))}</details>`).join("")}</section>
+  <section class="block"><h2>Nachwuchs, Projekt- und befristete Stellen 2027</h2><div class="tbl"><table><tr><th>Kategorie</th><th>Funktion</th><th>Entgelt</th><th>Soll 2027</th><th>Ist 01.10.2026</th><th>befristet bis</th><th>Beleg</th></tr>
+  ${PE.befristet.map(b=>`<tr${b.erlaeuterung||b.einst_hinweis?' class="hasx"':""}><td>${esc(b.kategorie)}</td><td>${esc(b.funktion)}</td><td>${esc(b.entgelt)}</td><td class="n">${st3(b.soll_2027)}</td><td class="n">${st3(b.ist_01_10_2026)}</td><td>${esc(b.befristet_bis||"")}</td><td class="src">${beleg(b.dokument_id,b.seite)}</td></tr>${b.erlaeuterung||b.einst_hinweis?nRow(7,[b.erlaeuterung?"Erläuterung im Stellenplan: "+esc(b.erlaeuterung):"",b.einst_hinweis?`${T4} ${esc(b.einst_hinweis)}`:""].filter(Boolean).join("<br>")):""}`).join("")}</table></div></section>`;
+}
+
+/* ---------- Schwerpunkt Jugendhilfe (Auswertung T3) ---------- */
+const T3=`<span class="badge" title="Rechnung des Threads T3 aus den Plandaten – keine Angabe des Landkreises">Auswertung T3</span>`;
+let JZ="2026-2027";
+function vJugend(){
+  const G=D.jugend; if(!G) return `<div><p class="eyebrow">Schwerpunkt</p><h1>Jugendhilfe</h1><p class="hint">Die Auswertung T3 ist in diesem Datenstand nicht geladen.</p></div>`;
+  const sb=h=>h.seiten.map(s=>beleg("HH2027_T1",s)).join(", ");
+  const n0=v=>v===null||v===undefined?"":v.toLocaleString("de-DE",{maximumFractionDigits:v<100?1:0});
+  const hz=G.hilfearten.map((h,i)=>{const R=h.reihe,a={},f={};J.forEach(j=>{const x=R[j];if(x){if(x.a!=null)a[j]=x.a;if(x.f!=null)f[j]=x.f}});
+    return `<tr class="sum"><td><button class="tog" data-t="jh${i}">▸</button> ${esc(h.name)} <span class="hint"><a href="#p-${h.produkt}">${h.produkt}</a></span></td>${yearCells(a)}<td>${spark(a,RT.aufwand)}</td><td class="src">${sb(h)}</td></tr>
+    <tr class="sub" data-p="jh${i}" hidden><td>Fälle</td>${J.map(j=>`<td class="n ${j===2027?"y27":""}">${n0(R[j]?.f)}</td>`).join("")}<td></td><td class="src">${sb(h)}</td></tr>
+    <tr class="sub" data-p="jh${i}" hidden><td>Aufwand je Fall und Jahr ${T3}</td>${J.map(j=>`<td class="n ${j===2027?"y27":""}">${R[j]?.k!=null?Math.round(R[j].k).toLocaleString("de-DE"):""}</td>`).join("")}<td></td><td></td></tr>
+    <tr class="sub" data-p="jh${i}" hidden><td>gedruckte Kennzahl je Fall</td>${J.map(j=>`<td class="n ${j===2027?"y27":""}">${n0(R[j]?.kd)}</td>`).join("")}<td></td><td class="src">${sb(h)}</td></tr>`}).join("");
+  return `<div><p class="eyebrow">Schwerpunkt · Teilhaushalt 07 Jugendamt</p><h1>Jugendhilfe: Fälle, Aufwand, Aufwand je Fall</h1>
+  <p class="hint" style="max-width:80ch">Fallzahlen, Aufwand und gedruckte Kennzahlen stammen aus den Produktblättern (Beleg je Zeile). Aufwand je Fall, die Zerlegung in Mengen- und Preiseffekt und die Muster sind ${T3}: Rechnungen aus diesen Zahlen, keine Angaben des Landkreises. Spalten: ${J.map(j=>`${j} ${esc(G.art[j]||"")}`).join(", ")}.</p></div>
+  ${fcBerichtSektion("jugendhilfe")}
+  <section class="block"><h2>Hilfearten · Aufwand</h2><div class="tbl"><table>${yearHead("Hilfeart")}${hz}</table></div><p class="hint">▸ öffnet Fälle und Aufwand je Fall. Werte in €, Fälle als Jahresdurchschnitt bzw. wie im Produktblatt angegeben.</p></section>
+  ${jugendZeitreihen()}
+  <section class="block"><h2>Menge oder Preis? ${T3}</h2><form class="jzf" onsubmit="return false" style="font-size:13.5px"><label>Zeitraum <select data-jz>${["2025-2026","2026-2027","2025-2027","2027-2030"].map(z=>`<option value="${z}" ${z===JZ?"selected":""}>${z.replace("-"," bis ")}</option>`).join("")}</select></label></form>
+  <div id="jz-body">${jugendZerlegung()}</div>
+  <p class="hint">Mengeneffekt = Änderung der Fälle × Aufwand je Fall im Ausgangsjahr; Preiseffekt = Rest. Relevanz nach E-011: Jugendhilfe ${esc(G.schwellen.e011_jugendhilfe)}; Euro ${esc(G.schwellen.e011_eur)}.</p></section>
+  <section class="block"><h2>Befunde ${T3}</h2>${jugendBefunde()}</section>`;
+}
+function jzChart(P,key,bew,f){
+  const W=300,H=130,l=44,r=8,t=10,b=22, pts=P.filter(p=>p[key]!=null);
+  if(pts.length<2) return '<p class="hint">Keine Reihe.</p>';
+  const yrs=pts.map(p=>p.jahr), x0=Math.min(...yrs), x1=Math.max(...yrs);
+  let lo=Math.min(...pts.map(p=>p[key])), hi=Math.max(...pts.map(p=>p[key])); const pad=(hi-lo)*0.12||Math.abs(hi)*0.1||1; lo=Math.max(0,lo-pad); hi=hi+pad;
+  const X=j=>l+(W-l-r)*(j-x0)/Math.max(1,x1-x0), Y=v=>t+(H-t-b)*(1-(v-lo)/(hi-lo));
+  const fp=pts.filter(p=>p.art==="Finanzplanung"), dx=(W-l-r)/Math.max(1,x1-x0)/2;
+  let g=fp.length?`<rect class="fp" x="${X(Math.min(...fp.map(p=>p.jahr)))-dx}" y="${t}" width="${X(Math.max(...fp.map(p=>p.jahr)))-X(Math.min(...fp.map(p=>p.jahr)))+2*dx}" height="${H-t-b}"><title>Finanzplanung</title></rect>`:"";
+  g+=`<line class="ax" x1="${l}" x2="${W-r}" y1="${H-b}" y2="${H-b}"/><text x="${l-4}" y="${Y(hi)+4}" text-anchor="end">${f(hi)}</text><text x="${l-4}" y="${H-b}" text-anchor="end">${f(lo)}</text>`;
+  g+=pts.map(p=>`<text x="${X(p.jahr)}" y="${H-6}" text-anchor="middle">${String(p.jahr).slice(2)}</text>`).join("");
+  for(let i=1;i<pts.length;i++){const a=pts[i-1],c=pts[i],k=c[bew]==="günstig"?"s-g":c[bew]==="ungünstig"?"s-u":"s-n";
+    g+=`<line class="${k}" x1="${X(a.jahr)}" y1="${Y(a[key])}" x2="${X(c.jahr)}" y2="${Y(c[key])}"/>`}
+  g+=pts.map(p=>{const c=p[bew]==="günstig"?"var(--gut)":p[bew]==="ungünstig"?"var(--schlecht)":"var(--muted)",ist=p.art==="Ist"||p.art==="Ergebnis";
+    const ch=key==="f"?p.pf:p.pk;
+    return `<circle cx="${X(p.jahr)}" cy="${Y(p[key])}" r="3.6" fill="${ist?c:"var(--surface)"}" stroke="${c}"><title>${p.jahr} ${p.art}: ${f(p[key])}${ch!=null?` (${pzv(ch)} zum Vorjahr, ${p[bew]||"neutral"})`:""} · ${p.dok.replace("HH2027_","")} S. ${p.seite}</title></circle>`}).join("");
+  return `<svg class="jzc" viewBox="0 0 ${W} ${H}" role="img" aria-label="Verlauf ${x0} bis ${x1}">${g}</svg>`;
+}
+function jugendZeitreihen(){
+  const Z=D.jugend?.zeitreihen; if(!Z||!Z.hilfearten?.length) return "";
+  const e0=v=>Math.round(v).toLocaleString("de-DE"), f1=v=>v.toLocaleString("de-DE",{maximumFractionDigits:v<100?1:0});
+  const satz=(P,key,was,fm)=>{const a=P.find(p=>p.jahr===2026),c=P.find(p=>p.jahr===2027);if(!a||!c||a[key]==null||c[key]==null)return "";
+    const ch=key==="f"?c.pf:c.pk; return `${was} ${c[key]>a[key]?"steigt":c[key]<a[key]?"sinkt":"bleibt"} von ${fm(a[key])} (Ansatz 2026) ${c[key]===a[key]?"bei":"auf"} ${fm(c[key])} (Plan 2027)${ch!=null&&c[key]!==a[key]?`, das sind ${pzv(ch)}`:""}.`};
+  return `<section class="block"><h2>Fallzahl und Aufwand je Fall je Hilfeart ${T3}</h2>
+  <p class="hint" style="max-width:95ch">Reihe: ${esc(Z.regel_hauptreihe||"")}. Farbe je Abschnitt nach der Veränderung zum Vorjahr: blau durchgezogen = sinkt (günstig für den Kreishaushalt), orange gestrichelt = steigt (ungünstig), grau = unter 1 %. Das ist keine Aussage über den Hilfebedarf. Gefüllte Punkte: Ist bzw. Ergebnis; hohle Punkte: Plan; grau hinterlegt: Finanzplanung. Werte und Seitenbeleg beim Zeigen auf einen Punkt.</p>
+  <div class="jzgrid">${Z.hilfearten.map(h=>{const P=[...h.punkte].sort((a,b)=>a.jahr-b.jahr), ein=h.einheit_je_fall==="Monat"?"je Fall und Monat":h.einheit_je_fall==="Jahr"?"je Fall und Jahr":"je Inobhutnahme";
+    const bl=[...new Map(P.map(p=>[p.dok+"|"+p.seite,p])).values()].map(p=>beleg(p.dok,+p.seite)).join(", ");
+    return `<div class="jzcard"><h3>${esc(h.name)} <span class="hint"><a href="#p-${h.produkt}">${h.produkt}</a></span></h3>
+    <div class="jzcharts"><div><small>Fälle</small>${jzChart(P,"f","bew_f",f1)}</div><div><small>Aufwand ${ein} in €</small>${jzChart(P,"k","bew_k",e0)}</div></div>
+    <p class="jzsatz">${satz(P,"f","Die Fallzahl",f1)} ${satz(P,"k",`Der Aufwand ${ein}`,v=>e0(v)+" €")}</p><p class="hint">Belege: ${bl}</p></div>`}).join("")}</div></section>`;
+}
+function jugendZerlegung(){
+  const [v,b]=JZ.split("-").map(Number);
+  const Z=D.jugend.zerlegung.filter(z=>z.von===v&&z.bis===b);
+  const p=x=>x===null||x===undefined?"":(x>0?"+":"")+x.toLocaleString("de-DE",{maximumFractionDigits:1})+" %";
+  const rb=(x,t)=>String(x||"").startsWith("ja")?`<span class="badge warn" title="${esc(t)}">${esc(x)}</span>`:`<span class="hint">${esc(x||"")}</span>`;
+  const n1=x=>x===null||x===undefined?"":x.toLocaleString("de-DE",{maximumFractionDigits:1});
+  const r0=x=>Math.round(x||0).toLocaleString("de-DE");
+  return `<div class="tbl"><table><tr><th>Hilfeart</th><th>Fälle ${v}</th><th>Fälle ${b}</th><th>Aufwand je Fall ${v}</th><th>Aufwand je Fall ${b}</th><th>Δ Aufwand</th><th>Mengeneffekt</th><th>Preiseffekt</th><th style="text-align:left">relevant</th><th>Beleg</th></tr>
+  ${Z.map(z=>`<tr><td>${esc(z.name)}</td><td class="n">${n1(z.f0)}</td><td class="n">${n1(z.f1)}<div class="snip">${p(z.pf)}</div></td><td class="n">${r0(z.k0)}</td><td class="n">${r0(z.k1)}<div class="snip">${p(z.pk)}</div></td>${num(z.dA)}${num(z.menge)}${num(z.preis)}<td>Fälle/je Fall: ${rb(z.rel_jh,"Fallzahl oder Aufwand je Fall ≥ 5 %")}<br>Euro: ${rb(z.rel_eur,"E-011 Euro-Schwelle")}</td><td class="src">${String(z.seiten).split(/[,; ]+/).filter(Boolean).map(s=>beleg(z.dok,+s)).join(", ")}</td></tr>`).join("")}</table></div>`;
+}
+function jugendBefunde(){
+  const by={}; D.jugend.befunde.forEach(b=>(by[b.art]=by[b.art]||[]).push(b));
+  return Object.keys(by).map(k=>`<details ${k==="Abgleich"?"open":""}><summary>${esc(k)} <span class="hint">${by[k].length}</span></summary><div class="tbl"><table><tr><th>Bezug</th><th style="text-align:left">Befund</th><th>Beleg</th></tr>
+  ${by[k].map(b=>`<tr><td>${/^\d{5}$/.test(b.bezug)?`<a href="#p-${b.bezug}">${b.bezug}</a>`:esc(b.bezug)}</td><td class="txt">${esc(ohnePfeil(b.befund))}</td><td class="src">${beleg(b.dok,b.seite)}</td></tr>`).join("")}</table></div></details>`).join("");
+}
+document.addEventListener("change",e=>{
+  const s=e.target.closest(".jzf [data-jz]"); if(!s) return;
+  JZ=s.value; const b=document.getElementById("jz-body"); if(b) b.innerHTML=jugendZerlegung();
+});
+
+/* ---------- Leuna, Kreisumlage, Finanzausgleich (Auswertung T7) ---------- */
+const T7=`<span class="badge" title="Rechnung bzw. Modell des Threads T7 – keine Angabe des Landkreises">Auswertung T7</span>`;
+const VORL=`<span class="badge ok" title="aus einem Scan (ohne Textebene) gelesen; von Prüfung P am Seitenbild ziffergenau bestätigt (Prüfbericht Abschnitt 10.1)">Scan, geprüft</span>`;
+let LB={d:1,h:3.5,v:true};
+function lBel(nr){const b=D.leuna?.belege?.[nr]; if(!b) return esc(nr);
+  return `<span title="${esc(nr+": "+b.merkmal+(b.hinweis?" – "+b.hinweis:""))}">${beleg(b.dokument_id,b.seite)}</span>`}
+const LFARBE=(d,sk)=>!sk||!d?"var(--muted)":(d*sk>0?"var(--gut)":"var(--schlecht)");
+function lKurve(r,jahre){
+  const W=230,H=46,pts=r.werte.filter(w=>jahre.includes(w.jahr));
+  if(pts.length<2) return "";
+  const v=pts.map(p=>p.wert),mn=Math.min(0,...v),mx=Math.max(...v),rg=mx-mn||1;
+  const X=j=>8+(jahre.indexOf(j))*(W-16)/(jahre.length-1),Y=x=>H-6-(x-mn)/rg*(H-12);
+  let g="";
+  for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i],c=LFARBE(b.wert-a.wert,r.sicht_kreis);
+    g+=`<path d="M${X(a.jahr).toFixed(1)} ${Y(a.wert).toFixed(1)}L${X(b.jahr).toFixed(1)} ${Y(b.wert).toFixed(1)}" stroke="${c}" stroke-width="2" fill="none" ${r.sicht_kreis&&(b.wert-a.wert)*r.sicht_kreis<0?'stroke-dasharray="4 3"':""}/>`;}
+  g+=pts.map(p=>`<circle cx="${X(p.jahr).toFixed(1)}" cy="${Y(p.wert).toFixed(1)}" r="3" fill="${p.vorlaeufig?"var(--surface)":"var(--muted)"}" stroke="var(--muted)" stroke-width="1.4"><title>${p.jahr} ${p.art}: ${fmt(p.wert)}${p.vorlaeufig?" (Scan, geprüft)":""}</title></circle>`).join("");
+  return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Verlauf ${esc(r.label)}">${g}</svg>`;
+}
+function lBalken(items,max){ // items: {label,wert,sk,extra}
+  return items.map(it=>{const w=Math.abs(it.wert)/max*100;const c=LFARBE(it.wert,it.sk);
+    return `<tr><td>${it.label}</td><td style="width:42%"><div style="display:flex;${it.wert<0?"justify-content:flex-end;":""}width:50%;${it.wert<0?"":"margin-left:50%"}"><div style="height:14px;width:${(w).toFixed(1)}%;background:${c};border-radius:2px" title="${fmt(it.wert)}"></div></div></td>${num(it.wert)}<td class="src">${it.extra||""}</td></tr>`}).join("");
+}
+function vLeuna(){
+  const L=D.leuna; if(!L) return `<div><p class="eyebrow">Wirkungsmodell</p><h1>Leuna und Kreisumlage</h1><p class="hint">Die Auswertung T7 ist in diesem Datenstand nicht geladen.</p></div>`;
+  const jahre=[2023,2024,2025,2026,2027];
+  const zr=L.zeitreihen.map(r=>`<tr><td>${esc(r.label)}<div class="snip">${r.sicht_kreis?"aus Sicht des Kreishaushalts: mehr ist günstig":"Zahlung Leunas – für den Kreishaushalt neutral"}</div></td>
+    ${jahre.map(j=>{const w=r.werte.find(x=>x.jahr===j);return w?`<td class="n ${j===2027?"y27":""}" style="min-width:9.5em" title="${esc(w.art)}">${fmt(w.wert)}<div class="snip" style="white-space:normal;font-family:inherit">${esc(w.art)}${/vorläufig/.test(D.leuna.belege[w.beleg]?.merkmal||"")?" (vorläufig)":""}<br>${lBel(w.beleg)}${w.vorlaeufig?"<br>"+VORL:""}</div></td>`:`<td class="n ${j===2027?"y27":""}"><span class="hint">–</span></td>`}).join("")}
+    <td>${lKurve(r,jahre)}</td></tr>`).join("");
+  const Z=L.zerlegung_2026_2027,zmax=Math.max(...Z.posten.map(p=>Math.abs(p.wert)));
+  const b13=L.belege[Z.summe_beleg[0]],b14=L.belege[Z.summe_beleg[1]];
+  const pk=L.pruefung_kreisumlage;
+  return `<div><p class="eyebrow">Wirkungsmodell · Leuna, Kreisumlage, Finanzausgleich</p><h1>Wie die Gewerbesteuer Leunas im Kreishaushalt ankommt</h1>
+  <p class="hint" style="max-width:80ch">Werte aus dem Haushaltsplan 2027 und Anl. 3 zur BV 062/2026 mit Anhängen, je Wert mit Beleg. Zerlegung und Rechenbeispiel sind ${T7}: Rechnungen aus diesen Zahlen, keine Angaben des Landkreises. Werte aus dem Schreiben der Stadt Leuna stehen im Dokument nur als Scan; sie sind gelesen und von der Prüfung P am Seitenbild bestätigt (${VORL}). <a href="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md" target="_blank" rel="noopener">Bericht T7 lesen ↗</a></p></div>
+  <section class="block"><h2>Zeitleiste 2023–2027</h2><div class="tbl"><table><tr><th>Reihe</th>${jahre.map(j=>`<th class="${j===2027?"y27":""}">${j}</th>`).join("")}<th>Verlauf</th></tr>${zr}</table></div>
+  <p class="hint">Linie blau: Veränderung günstig für den Kreishaushalt; orange gestrichelt: ungünstig; grau: Zahlungen Leunas (neutral). Hohle Punkte: Werte lt. Stadt Leuna (Scan, geprüft); „vorläufig“ = von Leuna selbst als vorläufiges Ist bezeichnet. Die Kreisumlage 2023/2024 ist im HH 2027 nicht abgedruckt.</p></section>
+  <section class="block"><h2>Kreisumlage: woher die Veränderung von 2026 auf 2027 kommt ${T7}</h2>
+  <div class="tbl"><table><tr><th>Umlagegrundlage × Satz</th><th>Beitrag</th><th>Δ €</th><th>Belege</th></tr>
+  ${lBalken(Z.posten.map(p=>({label:esc(p.label),wert:p.wert,sk:1,extra:p.belege.map(lBel).join(", ")})),zmax)}
+  <tr class="sum"><td>Summe = Kreisumlage 2027 (${fmt(b14.wert)}) − 2026 (${fmt(b13.wert)})</td><td></td>${num(Z.summe)}<td class="src">${Z.summe_beleg.map(lBel).join(", ")}</td></tr></table></div>
+  <p class="hint">${esc(Z.hinweis||"")}${Z.rundungsdifferenz?` (Rundungsdifferenz ${fmt(Z.rundungsdifferenz)} €)`:""}. Blau: erhöht die Kreisumlage (günstig für den Kreishaushalt), orange: mindert sie.</p></section>
+  <section class="block"><h2>Rechenbeispiel: ±10 Mio. € Gewerbesteuer in Leuna ${T7}</h2>
+  <form class="lbf" onsubmit="return false" style="display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13.5px">
+   <label>Änderung im Jahr t <select data-l="d"><option value="1" ${LB.d===1?"selected":""}>+10 Mio. €</option><option value="-1" ${LB.d===-1?"selected":""}>−10 Mio. €</option></select></label>
+   <label>Hebesatz Leuna <select data-l="h"><option value="3.5" ${LB.h===3.5?"selected":""}>350 v. H.</option><option value="4.7" ${LB.h===4.7?"selected":""}>470 v. H.</option></select></label>
+   <label>FAU in der Umlagekraftmesszahl <select data-l="v"><option value="1" ${LB.v?"selected":""}>Variante A: mindert</option><option value="0" ${!LB.v?"selected":""}>Variante B: mindert nicht</option></select></label>
+  </form><div id="lb-body">${leunaBeispiel()}</div>
+  <details><summary>Annahmen des Rechenbeispiels</summary><ul>${L.rechenbeispiel.annahmen.map(a=>`<li class="snip">${esc(a)}</li>`).join("")}</ul></details></section>
+  <section class="block"><h2>Nachrechnung der Kreisumlage ${T7}</h2><div class="tbl"><table><tr><th>Jahr</th><th>nachgerechnet</th><th>Anl. 3 bzw. Ergebnis</th><th>Konto 418200 (DB)</th><th>Abweichung €</th></tr>
+  ${pk.map(p=>`<tr><td>${p.jahr}</td>${num(p.berechnet)}${num(p.anl3_bzw_ergebnis)}${num(p.db_418200)}<td class="n">${p.abweichung}</td></tr>`).join("")}</table></div>
+  <p class="hint">Nachgerechnet aus Umlagegrundlagen × Hebesätzen (Belege ${["B01","B02","B03","B10","B11","B12"].map(lBel).join(", ")}). Abweichung = nachgerechnet − Anl. 3 bzw. Ergebnis (Rundung je Gemeinde). Für 2026 weicht der Ansatz 418200 im HH 2027 von der Festsetzung ab.</p></section>`;
+}
+function leunaBeispiel(){
+  const R=D.leuna.rechenbeispiel,f=R.faelle.find(x=>Math.sign(x.delta_ist)===LB.d&&x.hebesatz_leuna===LB.h&&x.variante_fau_in_ukmz===LB.v);
+  if(!f) return `<p class="hint">Fall nicht vorhanden.</p>`;
+  const lab=k=>esc(R.labels[k]||k),sk=k=>R.sicht_kreis[k]||0;
+  const kreis=[["t+2","Kreis_Kreisumlage"],["t+2","Kreis_Schluesselzuweisung"],["t+3","Kreis_Kreisumlage"]].filter(([t,k])=>f[t]&&f[t][k]!==undefined)
+    .map(([t,k])=>({label:`${t}: ${lab(k)}`,wert:f[t][k],sk:sk(k)}));
+  kreis.push({label:`<b>${lab("netto_kreis")}</b>`,wert:f.netto_kreis,sk:1});
+  const mx=Math.max(...kreis.map(x=>Math.abs(x.wert)),1);
+  const alle=["t","t+2","t+3"].map(t=>Object.entries(f[t]||{}).map(([k,v])=>`<tr><td>${t}</td><td>${lab(k)}</td>${num(v)}<td>${sk(k)?'<span class="badge ok">Kreis</span>':'<span class="hint">übrige</span>'}</td></tr>`).join("")).join("");
+  return `<h3 style="font-size:14px;margin:12px 0 6px">Wirkung auf den Kreishaushalt</h3><div class="tbl"><table><tr><th>Posten</th><th></th><th>€</th><th></th></tr>${lBalken(kreis,mx)}</table></div>
+  <p class="hint">Saldo Leuna in diesem Fall: ${fmt(f.netto_leuna)} €. Blau: günstig für den Kreishaushalt, orange: ungünstig.</p>
+  <details><summary>Alle Geldflüsse dieses Falls</summary><div class="tbl"><table><tr><th>Jahr</th><th style="text-align:left">Posten</th><th>€</th><th></th></tr>${alle}</table></div></details>`;
+}
+document.addEventListener("change",e=>{
+  const s=e.target.closest(".lbf [data-l]"); if(!s) return;
+  const k=s.dataset.l; LB[k]=k==="v"?s.value==="1":+s.value;
+  const b=document.getElementById("lb-body"); if(b) b.innerHTML=leunaBeispiel();
+});
+
+/* ---------- Freiwillige Leistungen (Einstufung T5, Detailauswertung) ---------- */
+const T5B=`<span class="badge" title="Auswahl und Einstufung durch Thread T5 – keine Angabe des Landkreises">Einstufung T5</span>`;
+let FWG="alle";
+const FW_GRP={"5":"getrennt ausgewiesen: Zuwendungen innerhalb von Pflichtaufgaben – nicht in „freiwillig“ eingerechnet","6":"getrennt ausgewiesen: Liegenschaften mit Mischnutzung (Pflicht im Ob) – nicht in „freiwillig“ eingerechnet"};
+const fwSlug=t=>String(t).toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu,"").replace(/\s/g,"-");
+const FW_MD="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/aufgabenart/freiwillig/STECKBRIEFE.md";
+const fwW=r=>{const w={};J.forEach(j=>{const v=r["zb_"+j];if(v!==null&&v!==undefined&&v!=="")w[j]=v});return w};
+function vFreiwillig(){
+  const F=D.freiwillig; if(!F) return `<div><p class="eyebrow">Einstufung</p><h1>Freiwillige Leistungen</h1><p class="hint">Die Detailauswertung T5 ist in diesem Datenstand nicht geladen.</p></div>`;
+  const grp=[...new Set(F.map(r=>r.gruppe))];
+  return `<div><p class="eyebrow">Detailauswertung · ${T5B} · Beträge aus dem Haushaltsplan</p><h1>Freiwillige Leistungen im Einzelnen</h1>
+  <p class="hint" style="max-width:80ch">Zuschussbedarf = Aufwand abzüglich Ertrag des Produkts (bei Einzelkonten: Betrag des Kontos, Erträge abgezogen). Welche Objekte als freiwillig gelten, ist eine Einstufung von T5 mit Begründung im <a href="${FW_MD}" target="_blank" rel="noopener">Steckbrief ↗</a>, keine Angabe des Landkreises. Zuschüsse, die schon in einem Produkt enthalten sind, werden gezeigt, aber nicht addiert. Gruppe 5 und 6 stehen getrennt und zählen nicht zu „freiwillig“.</p></div>
+  <section class="block"><div class="chips fwg">${["alle",...grp].map(g=>`<button type="button" class="chip" data-fwg="${esc(g)}" aria-pressed="${g===FWG}">${esc(g==="alle"?"Alle Gruppen":g)}</button>`).join("")}</div></section>
+  <div id="fw-body">${fwBody()}</div>`;
+}
+function fwDetail(r){
+  const n=v=>v!==null&&v!==undefined&&v!=="";
+  let h=`<h4>Kennzahlen 2027</h4>`+kpi([["Ertrag 2027",n(r.ertraege_2027)?eur(r.ertraege_2027):null],["Aufwand 2027",n(r.aufwendungen_2027)?eur(r.aufwendungen_2027):null],
+    ["davon Personalaufwand",n(r.personal_2027)?eur(r.personal_2027):null],["Kostendeckung",n(r.kostendeckung_2027_proz)?(+r.kostendeckung_2027_proz).toLocaleString("de-DE",{maximumFractionDigits:1})+" %":null],
+    ["Personaleinsatz",n(r.vbe)?(+r.vbe).toLocaleString("de-DE",{maximumFractionDigits:2})+" VbE":null],["Investitionen 2026–2030 (Saldo)",n(r.invest_saldo_2026_2030)&&+r.invest_saldo_2026_2030?eur(r.invest_saldo_2026_2030):null]]);
+  const satz=[],konten=[],rest=[];
+  for(const a of String(r.auffaelligkeiten||"").split(" | ").filter(Boolean)){
+    let m;
+    if(m=a.match(/^Zuschussbedarf ([\d.]+) → ([\d.]+) \(([+-]?[\d.]+) %\)(.*E-011)?/)){
+      const x=zahl(m[1]),y=zahl(m[2]);
+      satz.push(`Der Zuschussbedarf ${y<x?"sinkt":"steigt"} von ${eur(x)} im Ansatz 2026 auf ${eur(y)} im Plan 2027, das sind ${pzv(+m[3])}.${m[4]?" Die Veränderung liegt über der Relevanzschwelle E-011.":""}`);
+    }else if(m=a.match(/^Finanzplanung: Zuschussbedarf (\d{4}) ([\d.]+) → (\d{4}) ([\d.]+) \(([+-]?[\d.]+) %\)/)){
+      const x=zahl(m[2]),y=zahl(m[4]);
+      satz.push(`In der Finanzplanung ${y<x?"sinkt":"steigt"} der Zuschussbedarf von ${eur(x)} (${m[1]}) auf ${eur(y)} (${m[3]}), das sind ${pzv(+m[5])}.`);
+    }else if(m=a.match(/^Zuschussbedarf (\d{4}) je „(.+)“: ([\d.,]+) EUR$/)){
+      satz.push(`Bezogen auf die Kennzahl „${esc(m[2])}“ beträgt der Zuschussbedarf ${m[1]} rund ${zahl(m[3]).toLocaleString("de-DE")} € je Einheit.`);
+    }else if(m=a.match(/^Konto (\d{6}) (.+?): (-?[\d.]+) → (-?[\d.]+) \((neu|[+-]?[\d.]+ %)\) \((\d+)\)$/)){
+      konten.push({k:m[1],n:ktoName(m[1],m[2]),x:zahl(m[3]),y:zahl(m[4]),p:m[5]==="neu"?"neu":pzv(parseFloat(m[5])),s:+m[6]});
+    }else rest.push(esc(ohnePfeil(a)));
+  }
+  if(satz.length||rest.length) h+=`<h4>Auffälligkeiten</h4>${satz.map(t=>`<p>${t}</p>`).join("")}${rest.map(t=>`<p>${t}</p>`).join("")}`;
+  if(konten.length) h+=`<h4>Größte Veränderungen einzelner Konten</h4><div class="tbl"><table><tr><th>Konto</th><th style="text-align:left">Bezeichnung</th><th>Ansatz 2026</th><th>Plan 2027</th><th>Veränderung</th><th>Beleg</th></tr>
+    ${konten.map(k=>`<tr><td>${k.k}</td><td>${esc(k.n)}</td>${num(k.x)}${num(k.y,"y27")}<td class="n">${fmt(k.y-k.x)}<div class="snip">${k.p}</div></td><td class="src">${beleg(r.dokument_id,k.s)}</td></tr>`).join("")}</table></div>`;
+  const Z=D.freiwillig_zusatz||{}, key=String(r.schluessel);
+  const zs=(Z.zusatz||[]).filter(z=>z.schluessel===key), fc=(Z.faktencheck||[]).filter(f=>f.schluessel===key);
+  if(zs.length) h+=`<h4>Analyse ${T5B}</h4>${zs.map(z=>`<p>${mdInline(z.satz.replace(/Alle Fundstellen außerhalb des Produkts: KULTUR_DETAIL\.md\.?/,"Alle Fundstellen außerhalb des Produkts stehen im Abschnitt „Burg Querfurt und Kultur: Fundstellen im gesamten Plan“ am Ende dieser Seite."))}</p>`).join("")}`;
+  if(fc.length) h+=`<div class="fcbox"><h3>Faktencheck: Aussage der Verwaltung und Planzahlen</h3>${fc.map(f=>`<p><b>Verwaltung</b> (${beleg("HH2027_T1",+f.seite)}): „${esc(f.aussage)}“</p><p><b>Planzahlen:</b> ${mdInline(f.zahlen)}</p><p>${fcBadge(f.bewertung)} ${esc(f.begruendung)}</p>`).join('<hr style="border:0;border-top:1px solid var(--line);margin:10px 0">')}</div>`;
+  return h+`<p class="hint" style="margin-top:8px">Zahlen aus dem Haushaltsplan; Auswahl der Auffälligkeiten, Analyse und Faktencheck durch ${T5B}.</p>`;
+}
+let GTJ=[2027], GTV="direkt";
+const GT_MV=[["alle","Mittelbar zugeordnet zusammen",r=>true],["st","Einrichtungen des Kreises am Standort",r=>r.kategorie==="mittelbar_standort"],
+  ["inv","Investitionen des Kreises am Ort",r=>r.kategorie==="mittelbar_invest"],["anl","Maßnahmen aus den Anlagen (Erhaltung, Investition)",r=>r.kategorie==="mittelbar_anlage"],
+  ["rw","Regenwasserkanäle",r=>r.kategorie==="mittelbar_rw_kanal"],["l5","Linie 5, Anteil des Landkreises",r=>r.kategorie==="mittelbar_linie5"]];
+const GT_SI={hoch:"ok",mittel:"warn",niedrig:"bad"};
+const GT_SP=[["fw","Freiwillige Leistungen",r=>r.in_summe_freiwillig==="ja"],["misch","Mischnutzung (Hallen, Wohnheime)",r=>r.kategorie==="mischnutzung"],
+  ["inv","Investitionen Eigenanteil am Standort",r=>r.kategorie==="invest_eigenanteil"],["an","Zuweisungen und Erstattungen an die Gemeinde",r=>r.richtung==="an_gemeinde"],
+  ["von","Zahlungen der Gemeinde an den Kreis (ohne Kreisumlage)",r=>r.richtung==="von_gemeinde"],["sonder","Sondereffekt",r=>r.kategorie==="sondereffekt"]];
+const GT_KAT={freiwillig_standort:"freiwillig, am Standort",freiwillig_kreisweit:"freiwillig, kreisweit",mischnutzung:"Mischnutzung",lfd_zuweisung:"laufende Zuweisung an die Gemeinde",
+  erstattung:"Erstattung an die Gemeinde",invest_zuweisung:"Investitionszuweisung an die Gemeinde",invest_eigenanteil:"Investition, Eigenanteil des Kreises",sondereffekt:"Sondereffekt",
+  erstattung_von_gemeinde:"Erstattung der Gemeinde an den Kreis",mittelbar_standort:"mittelbar: Einrichtung am Standort",mittelbar_invest:"mittelbar: Investition am Ort",mittelbar_anlage:"mittelbar: Maßnahme aus den Anlagen",mittelbar_rw_kanal:"mittelbar: Regenwasserkanal",mittelbar_linie5:"mittelbar: Linie 5",zuweisung_von_gemeinde:"Zuweisung der Gemeinde an den Kreis",invest_zuweisung_von_gemeinde:"Investitionszuweisung der Gemeinde an den Kreis"};
+function fwTransfer(){
+  const Z=D.freiwillig_zusatz; if(!Z||!Z.transfer?.length) return "";
+  const M=GTV==="mittelbar", T=Z.transfer.filter(r=>r.zeitreihe==="ja"&&(M?r.in_summe_mittelbar==="ja":r.zaehlt_in_summe==="ja"&&r.richtung!=="mittelbar"));
+  const jahre=[...new Set(T.map(r=>r.haushaltsjahr))].sort(), wa={};T.forEach(r=>wa[r.haushaltsjahr]=r.wertart);
+  GTJ=GTJ.filter(j=>jahre.includes(j)); if(!GTJ.length) GTJ=[jahre.includes(2027)?2027:jahre[0]];
+  const S=T.filter(r=>GTJ.includes(r.haushaltsjahr)), sum=(L,f)=>L.filter(f).reduce((t,r)=>t+(r.betrag_eur||0),0);
+  const SP=(M?GT_MV:GT_SP).filter(([,,f],i)=>i===0||sum(S,f)); // Spalten ohne Betrag in der Auswahl ausblenden
+  const EW={},alle=[];(Z.gemeinde_jahr||[]).forEach(g=>{if(!(g.gemeinde in EW)){EW[g.gemeinde]=g.einwohner;alle.push(g.gemeinde)}});
+  const sonder=["Streckengemeinden (Aufteilung offen)","nicht aufgeteilt","kreisweit","außerhalb"];
+  const fwEW=g=>EW[g]?sum(S.filter(r=>r.gemeinde===g),SP[0][2])/EW[g]/GTJ.length:0;
+  const reihen=[...alle.sort((a,b)=>fwEW(b)-fwEW(a)||a.localeCompare(b)),...[...new Set(S.map(r=>r.gemeinde))].filter(g=>!alle.includes(g)).sort((a,b)=>sonder.indexOf(a)-sonder.indexOf(b))];
+  const AR=M?[]:(Z.ausreisser||[]).filter(a=>GTJ.includes(a.haushaltsjahr));
+  const e0=v=>Math.round(v).toLocaleString("de-DE"), n=SP.length+3;
+  const posten=L=>{const by=new Map();L.forEach(r=>{const k=[r.kategorie,r.produkt_nr,r.sachkonto,r.massnahme_nr,r.bezeichnung].join("|");if(!by.has(k))by.set(k,{r,w:{},b:new Set()});const x=by.get(k);x.w[r.haushaltsjahr]=(x.w[r.haushaltsjahr]||0)+r.betrag_eur;x.b.add(r.dokument_id+"|"+r.seite)});
+    return `<div class="tbl"><table><tr><th>Posten</th><th style="text-align:left">Art</th>${GTJ.map(j=>`<th>${j}</th>`).join("")}${GTJ.length>1?"<th>Summe</th>":""}<th>Beleg</th></tr>
+    ${[...by.values()].map(({r,w,b})=>`<tr><td>${/^\d{5}$/.test(r.produkt_nr)?`<a href="#p-${r.produkt_nr}">${r.produkt_nr}</a> `:""}${esc(r.bezeichnung||"")}${r.sachkonto?` <span class="hint">Konto ${esc(r.sachkonto)}</span>`:""}${r.beleg?`<div class="snip">${esc(r.beleg)}</div>`:""}${r.methode?`<div class="snip">Methode: ${esc(r.methode)}</div>`:""}</td><td>${esc(GT_KAT[r.kategorie]||r.kategorie)}${r.sicherheit?` <span class="badge ${GT_SI[r.sicherheit]||""}" title="Sicherheit der Zuordnung (Einstufung T5)">Sicherheit ${esc(r.sicherheit)}</span>`:""}${r.aufteilung==="offen"?' <span class="badge" title="Aufteilung auf die Gemeinden im Plan nicht angegeben">Aufteilung offen</span>':""}</td>${GTJ.map(j=>num(w[j])).join("")}${GTJ.length>1?num(GTJ.reduce((t,j)=>t+(w[j]||0),0)):""}<td class="src">${[...b].map(x=>{const[d,sx]=x.split("|");return beleg(d,+sx)}).join(", ")}</td></tr>`).join("")}</table></div>`};
+  const zeile=g=>{const L=S.filter(r=>r.gemeinde===g), ar=AR.filter(a=>a.gemeinde===g);
+    const tip=ar.map(a=>`${a.haushaltsjahr} ${GT_KAT[a.kategorie]||a.kategorie}: ${e0(a.betrag_eur)} € bei Median ${e0(a.median_eur)} € (${a.abweichung_proz>0?"+":""}${e0(a.abweichung_proz)} %)`).join("; ");
+    return `<tr${L.length?' class="hasx"':""}><td>${esc(g)}${ar.length?` <span class="badge warn" title="${esc(tip)}">Ausreißer</span>`:""}${L.length?"<br>"+xBtn(L.length===1?"1 Posten":L.length+" Posten"):""}</td><td class="n">${EW[g]?e0(EW[g]):""}</td>
+    ${SP.map(([k,,f],i)=>{const v=sum(L,f);return `<td class="n">${v?eur(v):"–"}${i===0&&EW[g]&&v?`<div class="snip">${e0(v/EW[g]/GTJ.length)} € je Einwohner${GTJ.length>1?" und Jahr":""}</div>`:""}</td>`}).join("")}<td></td></tr>${L.length?xRow(n,(ar.length?`<p><b>Ausreißer ${T5B}:</b> ${esc(tip)}. Regel: ${esc(ar[0].regel)}.</p>`:"")+posten(L)):""}`};
+  return `<section class="block"><h2>Leistungen an und für die Gemeinden über mehrere Jahre ${T5B}</h2>
+  <p style="max-width:95ch;line-height:1.6">Jahre wählen: Ein Jahr zeigt dessen Werte, mehrere Jahre werden addiert. Gezeigt wird je Haushaltsjahr der Wert aus dem Haushaltsplan 2027 (${jahre.map(j=>`${j} ${wa[j]==="Ansatz"&&j===2027?"Plan":wa[j]}`).join(", ")}).</p>
+  <div class="chips" style="margin:6px 0 8px">${[["direkt","Direkte Zahlungen"],["mittelbar","Mittelbar zugeordnet"]].map(([k,t])=>`<button type="button" class="chip" data-gtv="${k}" aria-pressed="${GTV===k}">${t}</button>`).join("")}</div>
+  ${M?`<p style="max-width:95ch;line-height:1.6;margin:0 0 6px"><b>Mittelbar zugeordnet</b> zeigt Ausgaben des Kreises, die einer Gemeinde zugutekommen, ohne dass Geld an sie fließt, etwa Schulen, Straßen und Einrichtungen am Ort. Diese Beträge sind nicht in den direkten Zahlungen enthalten und werden nie mit ihnen addiert. Die Zuordnung ist eine Einschätzung von T5 mit Sicherheitsangabe je Posten.</p>`:""}
+  <div class="chips" style="margin:6px 0 12px">${jahre.map(j=>`<button type="button" class="chip" data-gtj="${j}" aria-pressed="${GTJ.includes(j)}">${j}</button>`).join("")}<button type="button" class="chip" data-gtj="alle" aria-pressed="false">alle Jahre</button></div>
+  <div class="tbl"><table class="wrapth"><tr><th>Gemeinde</th><th>Einwohner</th>${SP.map(([,t])=>`<th>${t}</th>`).join("")}<th></th></tr>
+  ${reihen.map(zeile).join("")}
+  <tr class="sum"><td>Zusammen</td><td class="n">${e0(Object.values(EW).reduce((t,v)=>t+(v||0),0))}</td>${SP.map(([,,f])=>`<td class="n">${eur(sum(S,f))}</td>`).join("")}<td></td></tr></table></div>
+  ${M?`<p class="hint">Je Einwohner mit Einwohnern zum 31.12.2025 ${beleg("HH2027_T1",7)}. Sicherheit hoch = Standort im Plan genannt, mittel = aus Ortsangaben abgeleitet, niedrig = rechnerisch verteilt (Methode je Posten). Zuordnung und Verteilung sind ${T5B}.</p></section>`:`<p class="hint">Freiwillige Leistungen = Zuschussbedarf der freiwilligen Objekte am Standort bzw. kreisweit (Summe wie oben). Mischnutzung, Investitionen und Sondereffekt stehen getrennt und sind darin nicht enthalten. Je Einwohner mit Einwohnern zum 31.12.2025 ${beleg("HH2027_T1",7)}. Zuordnung zur Gemeinde, Ausreißer und Summenregeln sind ${T5B}; „Aufteilung offen“: der Plan nennt keine Aufteilung auf die Gemeinden. Sondereffekt: Zahlung für die Linie 5 einschließlich 0,5 Mio. € Landesmittel, keine reine Belastung des Kreises. Erstattungen, die schon in einem anderen Posten stecken, zählen nicht doppelt.</p></section>`}`;
+}
+document.addEventListener("click",e=>{
+  const w=e.target.closest("[data-gtv]"); if(w){GTV=w.dataset.gtv;const t=document.getElementById("gt-body");if(t)t.innerHTML=fwTransfer();return;}
+  const b=e.target.closest("[data-gtj]"); if(!b) return;
+  const v=b.dataset.gtj, jahre=[...new Set((D.freiwillig_zusatz?.transfer||[]).filter(r=>r.zeitreihe==="ja").map(r=>r.haushaltsjahr))].sort();
+  if(v==="alle") GTJ=jahre; else {const j=+v; GTJ=GTJ.includes(j)?GTJ.filter(x=>x!==j):[...GTJ,j].sort();}
+  const t=document.getElementById("gt-body"); if(t) t.innerHTML=fwTransfer();
+});
+function fwVerteilung(){
+  const V=D.freiwillig_zusatz?.verteilung; if(!V||!V.gemeinden.length) return "";
+  const G=[...V.gemeinden].sort((a,b)=>(b.freiwillig_standort_je_ew||0)-(a.freiwillig_standort_je_ew||0)||a.gemeinde.localeCompare(b.gemeinde));
+  const N=V.nachweis, sum=(L,k)=>L.reduce((t,x)=>t+(x[k]||0),0);
+  const ew=sum(G,"einwohner"), zug=sum(G,"freiwillig_standort_eur"), max=Math.max(...G.map(g=>g.freiwillig_standort_je_ew||0));
+  const aus=N.filter(n=>n.gemeinde!=="kreisweit"&&!G.some(g=>g.gemeinde===n.gemeinde)), kw=N.filter(n=>n.gemeinde==="kreisweit");
+  const e0=v=>v==null?"–":Math.round(v).toLocaleString("de-DE"), p1=v=>v==null?"–":(+v).toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1})+" %";
+  const zeile=g=>{const L=N.filter(n=>n.gemeinde===g.gemeinde);
+    return `<tr${L.length?' class="hasx"':""}><td>${esc(g.gemeinde)}${L.length?"<br>"+xBtn(L.length===1?"1 Objekt":L.length+" Objekte"):""}</td><td class="n">${e0(g.einwohner)}</td><td class="n">${eur(g.freiwillig_standort_eur)}</td>
+    <td class="n"><b>${e0(g.freiwillig_standort_je_ew)} €</b></td><td style="min-width:120px"><svg width="110" height="10" aria-hidden="true"><rect width="${max?Math.max(g.freiwillig_standort_je_ew?2:0,110*(g.freiwillig_standort_je_ew||0)/max):0}" height="10" rx="2" fill="var(--accent)"/></svg></td>
+    <td class="n">${eur(g.kreisumlage_eur)}</td><td class="n">${e0(g.kreisumlage_je_ew)} €</td><td class="n">${p1(g.anteil_einwohner_proz)}</td><td class="n">${p1(g.anteil_kreisumlage_proz)}</td>
+    <td class="n">${g.mischnutzung_eur?eur(g.mischnutzung_eur):"–"}</td><td class="n">${g.invest_eigenanteil_eur?eur(g.invest_eigenanteil_eur):"–"}</td></tr>${L.length?xRow(11,nwTab(L)):""}`};
+  const nwTab=L=>`<div class="tbl"><table><tr><th>Objekt</th><th style="text-align:left">Zuordnung</th><th>Zuschussbedarf 2027</th><th>Investitionen Eigenanteil</th><th>Beleg</th></tr>${L.map(n=>`<tr><td>${/^\d{5}$/.test(n.schluessel)?`<a href="#p-${n.schluessel}">${n.schluessel}</a>`:esc(n.schluessel)} ${esc(n.bezeichnung||"")}</td><td>${n.kategorie&&n.kategorie!=="freiwillig_laufend"?`<span class="badge">${n.kategorie==="mischnutzung"?"Mischnutzung, nicht in der Summe":esc(n.kategorie)}</span> `:""}${esc(n.hinweis||"")}</td>${num(n.betrag_eur)}${num(n.invest_eigenanteil_eur)}<td class="src">${beleg(n.dokument_id,n.seite_betrag)}${n.beleg_ort_seite?", Ort "+beleg(n.dokument_id,n.beleg_ort_seite):""}</td></tr>`).join("")}</table></div>`;
+  const rest=(t,L)=>L.length?`<tr class="hasx"><td>${t}<br>${xBtn(L.length+" Objekte")}</td><td></td><td class="n">${eur(sum(L,"betrag_eur"))}</td><td colspan="8"></td></tr>${xRow(11,nwTab(L))}`:"";
+  return `<section class="block"><h2>Verteilung auf die Gemeinden ${T5B}</h2>
+  <p style="max-width:95ch;line-height:1.6">Von den freiwilligen laufenden Leistungen 2027 lassen sich ${eur(zug)} einem Standort in einer Gemeinde des Kreises zuordnen, das sind im Kreisdurchschnitt ${e0(zug/ew)} € je Einwohner. ${eur(sum(kw,"betrag_eur"))} wirken kreisweit ohne Standort, ${eur(sum(aus,"betrag_eur"))} fließen an Standorte außerhalb des Kreises.</p>
+  <div class="tbl"><table class="wrapth"><tr><th>Gemeinde</th><th>Einwohner</th><th>Freiwillige Leistungen am Standort</th><th>je Einwohner</th><th></th><th>Kreisumlage 2027</th><th>Kreisumlage je Einwohner</th><th>Anteil Einwohner</th><th>Anteil Kreisumlage</th><th>Mischnutzung (Hallen, Wohnheime)</th><th>Investitionen Eigenanteil</th></tr>
+  ${G.map(zeile).join("")}${rest("kreisweit, ohne Standort",kw)}${rest("Standort außerhalb des Kreises",aus)}</table></div>
+  <p class="hint">Standortprinzip: Ein Objekt zählt bei der Gemeinde, in der es liegt; das sagt nichts darüber, wer es nutzt. Einwohner ${beleg("HH2027_T1",7)} (Stand 31.12.2025), Kreisumlage 2027 ${beleg("HH2027_ANL3",3)}. Je-Einwohner-Werte und Anteile sind eigene Rechnung von T5. Mischnutzung und Investitionen sind nicht in den freiwilligen Leistungen enthalten.</p></section>`;
+}
+function fwKultur(){
+  const K=D.freiwillig_zusatz?.kultur; if(!K||!K.length) return "";
+  const anl={Anl2_Erhaltung:"Anl. 2 Erhaltung",Anl3_Investitionen:"Anl. 3 Investitionen",Anl4_BeweglichesAV:"Anl. 4 bewegl. AV"};
+  const A=K.filter(k=>k.quelle!=="Text"), T=K.filter(k=>k.quelle==="Text");
+  const sauber=t=>String(t||"").replace(/\b\d{5}[-.]Q?\d{6}[A-Z]?(?:[-.]\d{2}\.\d{4,5})?\b/g,"").replace(/\s{2,}/g," ").trim();
+  const jahre=[2026,2027,2028,2029,2030];
+  return `<section class="block"><h2>Burg Querfurt und Kultur: Fundstellen im gesamten Plan ${T5B}</h2>
+  <p class="hint" style="max-width:95ch">Alle Zeilen der Anlagen 2 bis 4 mit Bezug zu Kultur oder Querfurt. „im Fachprodukt“ = Betrag steht im Kulturprodukt selbst; „nein“ = Betrag steht in einem anderen Produkt (z. B. Immobilienmanagement 11171). Einzahlungen sind Fördermittel und Zuweisungen.</p>
+  <div class="tbl"><table><tr><th>Anlage / Bezeichnung</th><th>Produkt</th>${jahre.map(j=>`<th class="${j===2027?"y27":""}">${j}</th>`).join("")}<th>im Fachprodukt</th><th>Beleg</th></tr>
+  ${A.map(k=>`<tr><td><span class="badge">${anl[k.quelle]||esc(k.quelle)}</span> ${esc(sauber(k.text))}${k.kontext?` <span class="hint">(${esc(k.kontext)})</span>`:""}<div class="snip">${esc(k.art)}</div></td><td>${/^\d{5}$/.test(k.produkt_nr)?`<a href="#p-${k.produkt_nr}">${k.produkt_nr}</a>`:esc(k.produkt_nr)}</td>${jahre.map(j=>num(k["w_"+j],j===2027?"y27":"")).join("")}<td>${esc(k.im_fachprodukt)}</td><td class="src">${beleg(k.dokument_id,+k.seite)}</td></tr>`).join("")}</table></div>
+  ${T.length?`<details><summary>Textstellen im Vorbericht und in den Erläuterungen <span class="hint">${T.length}</span></summary><div class="tbl"><table><tr><th style="text-align:left">Textstelle</th><th>Beleg</th></tr>${T.map(k=>`<tr><td class="txt">${esc(k.text)}</td><td class="src">${beleg(k.dokument_id,+k.seite)}</td></tr>`).join("")}</table></div></details>`:""}</section>`;
+}
+function fwBody(){
+  const F=D.freiwillig, grp=[...new Set(F.map(r=>r.gruppe))];
+  const summe=(L,label,cls="sum")=>{const w=sumW(L.filter(r=>r.in_summe==="ja").map(fwW));return `<tr class="${cls}"><td>${label}</td>${yearCells(w)}<td>${spark(w,RT.aufwand)}</td><td></td></tr>`};
+  const kopf=F.filter(r=>/^[1-4]/.test(r.gruppe));
+  let html=`<section class="block"><h2>Übersicht Zuschussbedarf</h2><div class="tbl"><table>${yearHead("")}
+    ${grp.map(g=>summe(F.filter(r=>r.gruppe===g),esc(g),"")).join("")}
+    ${summe(kopf,"Freiwillige Leistungen zusammen (Gruppen 1–4)")}</table></div>
+    <p class="hint">Gruppen 5 und 6 sind nicht in der Summe. Verlauf orange: Zuschussbedarf steigt (ungünstig für den Kreishaushalt), blau: sinkt.</p></section>${FWG==="alle"?fwVerteilung()+`<div id="gt-body">${fwTransfer()}</div>`:""}`;
+  for(const g of grp.filter(g=>FWG==="alle"||g===FWG)){
+    const L=F.filter(r=>r.gruppe===g);
+    html+=`<section class="block"><h2>${esc(g)}</h2>${FW_GRP[g[0]]?`<p class="hint">${FW_GRP[g[0]]}</p>`:""}<div class="tbl"><table>${yearHead("Objekt")}
+    ${L.map(r=>{const w=fwW(r),pr=r.typ==="produkt"?r.schluessel:String(r.schluessel).split(".")[0];
+      const meta0=[r.ertraege_2027!=null?`Ertrag 2027 ${fmt(r.ertraege_2027)}`:"",r.aufwendungen_2027!=null?`Aufwand 2027 ${fmt(r.aufwendungen_2027)}`:"",r.personal_2027!=null?`davon Personal ${fmt(r.personal_2027)}`:"",r.kostendeckung_2027_proz!=null?`Kostendeckung ${r.kostendeckung_2027_proz.toLocaleString("de-DE")} %`:"",r.vbe!=null?`${r.vbe.toLocaleString("de-DE")} VbE`:"",r.invest_saldo_2026_2030?`Investitionen 2026–2030 ${fmt(r.invest_saldo_2026_2030)}`:""].filter(Boolean).join(" · ");
+      return `<tr class="hasx ${r.in_summe==="ja"?"":"sub"}"><td><span class="k">${r.nr}</span> ${esc(r.titel)} <span class="hint"><a href="#p-${pr}">${pr}</a>${r.typ==="konto"?" · "+String(r.schluessel).split(",").map((k,i)=>(k.startsWith("-")?"− ":i?"+ ":"")+"Konto "+esc(k.split(".")[1]||k)).join(" "):""}</span>${r.in_summe!=="ja"?` <span class="badge">Teil von <a href="#p-${esc(r.teil_von)}">${esc(r.teil_von)}</a>, nicht addiert</span>`:""}
+        <div>${xBtn(r.auffaelligkeiten?"Kennzahlen und Auffälligkeiten":"Kennzahlen")}${(D.freiwillig_zusatz?.faktencheck||[]).some(f=>f.schluessel===String(r.schluessel))?'<span class="badge fc ok" style="margin-right:6px">Faktencheck</span>':""}<a class="hint" href="${FW_MD}#${fwSlug(r.nr+". "+r.titel)}" target="_blank" rel="noopener">Steckbrief ↗</a></div></td>
+        ${yearCells(w)}<td>${spark(w,RT.aufwand)}</td><td class="src">${beleg(r.dokument_id,r.seite)}</td></tr>${xRow(J.length+3,fwDetail(r))}`}).join("")}
+    ${summe(L,"Summe "+esc(g.split(" ")[0])+(L.some(r=>r.in_summe!=="ja")?" (ohne enthaltene Zuschüsse)":""))}</table></div></section>`;
+  }
+  return html+(FWG==="alle"||FWG.startsWith("1")?fwKultur():"");
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-fwg]"); if(!b) return;
+  FWG=b.dataset.fwg; document.querySelectorAll("[data-fwg]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.fwg===FWG));
+  const t=document.getElementById("fw-body"); if(t) t.innerHTML=fwBody();
+});
+
+/* ---------- Faktencheck: Abgleich mit der Begründung der Verwaltung (Vorbericht) ---------- */
+const FCK={"bestätigt":"ok","teilweise":"warn","widersprüchlich":"bad","nicht belegt":"warn","keine Aussage":""};
+const FC_DEF="bestätigt = Aussage rechnerisch stimmig und mit allen Kosten in derselben Richtung · teilweise = für das Budget ohne Querbudgets zutreffend, mit allen Kosten aber gegenläufig oder nur zum Teil · widersprüchlich = Aussage passt nicht zu Tabelle oder Planzahlen · nicht belegt = aus den Planzahlen nicht nachvollziehbar · keine Aussage = der Vorbericht äußert sich nicht";
+const fcBadge=b=>b?`<span class="badge fc ${FCK[b]??""}" title="${esc(FC_DEF)}">${esc(b)}</span>`:"";
+function fcBadges(html){return html.replace(/<b>(bestätigt|teilweise|widersprüchlich|nicht belegt|keine Aussage)<\/b>/g,(m,b)=>fcBadge(b))}
+function fcSplit(t){ // trennt Faktencheck-Blöcke aus dem Markdown-Text
+  const L=String(t||"").split("\n"),rest=[],fc=[];let i=0;
+  while(i<L.length){
+    if(/^\*\*Faktencheck\*\*/.test(L[i])){const kopf=L[i].replace(/^\*\*Faktencheck\*\*\s*/,"");let j=i+1,b=[];
+      while(j<L.length&&(!L[j].trim()||/^(- |  )/.test(L[j]))){b.push(L[j]);j++;}
+      fc.push({kopf,md:b.join("\n").trim()});i=j;continue;}
+    rest.push(L[i]);i++;
+  }
+  return {rest:rest.join("\n"),fc};
+}
+function fcBox(inhalt,bew,seite,titel){
+  return `<div class="fcbox"><h3>Faktencheck <span class="hint">Abgleich mit der Begründung der Verwaltung${seite?` · Vorbericht ${beleg(D.bericht?.meta?.dokument_id||"HH2027_T1",seite)}`:""}</span> ${bew?fcBadge(bew):""}</h3>${titel?`<p class="eyebrow">${esc(titel)}</p>`:""}${inhalt}</div>`;
+}
+function fcBerichtSektion(key){
+  const F=D.faktencheck?.[key]; if(!F) return "";
+  const GHR="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/";
+  return `<section class="block bericht"><h2>Faktencheck: Abgleich mit der Begründung der Verwaltung <span class="badge">${esc(F.titel)}</span></h2>
+  <p class="hint" style="max-width:85ch">Aussagen des Vorberichts neben den Planzahlen. Die Bewertung vergleicht nur Aussage und Zahlen; ob eine genannte Ursache stimmt, lässt sich aus dem Plan nicht prüfen. <a href="${GHR}${esc(F.datei)}" target="_blank" rel="noopener">Ganzer Bericht ↗</a></p>
+  ${F.uebersicht?`<div class="bt">${fcBadges(md(F.uebersicht.split("\n").filter(l=>/^\s*\|/.test(l)).join("\n")).replace(/<td class="">(bestätigt|teilweise|widersprüchlich|nicht belegt|keine Aussage)<\/td>/g,(m,b)=>`<td>${fcBadge(b)}</td>`))}</div>`:""}
+  ${F.bloecke.map(b=>`<details><summary>${esc(b.abschnitt)} ${(b.md.match(/<?\*\*(bestätigt|teilweise|widersprüchlich|nicht belegt|keine Aussage)\*\*/g)||[]).map(x=>fcBadge(x.replace(/\*/g,""))).join(" ")}</summary><div class="bt">${fcBadges(md(b.md))}</div></details>`).join("")}
+  <p class="hint">${esc(FC_DEF)}</p></section>`;
+}
+
+/* ---------- Textbausteine je Ebene (T8): Markdown mit Belegen und Kennzeichen ---------- */
+const BK={"KI":"Einschätzung der KI – keine Feststellung","R":"Rechnung aus Planwerten","E":"Einstufung T5","Muster":"regelbasierter Hinweis nach E-011","R, Produktseiten":"Rechnung aus den Produktseiten (T8)","Muster, R":"Hinweis nach E-011 mit Rechnung"};
+const GH="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/gesamtbericht/";
+function mdInline(t){
+  const dok=D.bericht?.meta?.dokument_id||"HH2027_T1";
+  let h=esc(t);
+  // Links: relative Pfade (Berichte im Repo) auf GitHub (main) umschreiben
+  h=h.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,txt,u)=>{let url=u.replace(/&amp;/g,"&");if(!/^https?:/.test(url)){try{url=new URL(url,GH).href}catch(e){return txt}}
+    return `<a href="${esc(url)}" target="_blank" rel="noopener">${txt.replace(/`/g,"")} ↗</a>`});
+  h=h.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g,"$1<i>$2</i>").replace(/`([^`]+)`/g,"<code>$1</code>");
+  h=h.replace(/\[((?:R|E|KI|Muster)(?:, [^\]]+)?)\]/g,(m,k)=>`<span class="badge" title="${esc(BK[k.replace(/<[^>]+>/g,"")]||"Kennzeichen T8: "+k.replace(/<[^>]+>/g,""))}">${k}</span>`);
+  const L=(d,s)=>beleg(d,+s).replace(/>[^<]*<\/a>$/,`>S. ${s}</a>`);
+  h=h.replace(/\b(HH\d{4}_[A-Z0-9_]+)\s+S\.\s?(\d{1,3})\b/g,(m,d,s)=>D.dokumente[d]?d.replace("HH2027_","")+" "+L(d,s):m);
+  h=h.replace(/(^|[^\w>])S\.\s?(\d{1,3})\b/g,(m,pre,s)=>pre+L(dok,s));
+  return h;
+}
+function md(t){
+  const L=String(t||"").split("\n"); let out="",i=0;
+  while(i<L.length){
+    const l=L[i];
+    if(/^\s*\|/.test(l)){ const rows=[]; while(i<L.length&&/^\s*\|/.test(L[i])){rows.push(L[i]);i++;}
+      const cells=r=>r.trim().replace(/^\||\|$/g,"").split("|").map(c=>c.trim());
+      const head=cells(rows[0]), body=rows.slice(rows[1]&&/^[\s|:-]+$/.test(rows[1])?2:1);
+      out+=`<div class="tbl"><table><tr>${head.map(c=>`<th>${mdInline(c)}</th>`).join("")}</tr>${body.map(r=>`<tr>${cells(r).map((c,j)=>`<td class="${j&&/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c)?"n":""}">${mdInline(c)}</td>`).join("")}</tr>`).join("")}</table></div>`; continue; }
+    if(/^\s*(\d+\.|-)\s/.test(l)){ const ol=/^\s*\d+\./.test(l); const st=ol?parseInt(l):1; const it=[];
+      while(i<L.length&&(/^\s*(\d+\.|-)\s/.test(L[i])||(/^\s{2,}\S/.test(L[i])&&it.length))){ if(/^\s*(\d+\.|-)\s/.test(L[i])) it.push(L[i].replace(/^\s*(\d+\.|-)\s/,"")); else it[it.length-1]+=" "+L[i].trim(); i++; }
+      out+=`<${ol?`ol start="${st}"`:"ul"} class="bt-list">${it.map(x=>`<li>${mdInline(x)}</li>`).join("")}</${ol?"ol":"ul"}>`; continue; }
+    if(!l.trim()){i++;continue;}
+    const p=[]; while(i<L.length&&L[i].trim()&&!/^\s*(\||\d+\.\s|-\s)/.test(L[i])){p.push(L[i].trim());i++;}
+    out+=`<p>${mdInline(p.join(" "))}</p>`;
+  }
+  return out;
+}
+function hauptbefundeBlock(){
+  const H=D.hauptbefunde?.gesamt?.hauptbefunde; if(!H||!H.length) return "";
+  const GHR="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/";
+  return `<section class="block bericht"><h2>Hauptbefunde <span class="badge" title="Analysen Thread T9 aus der Datenbasis, Planstand ${esc(D.hauptbefunde.meta?.planstand||"")}">Analyse T9</span></h2>
+  <div class="grid3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
+  ${H.map(h=>`<article style="border:1px solid var(--line,#ddd);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px">${esc(h.titel)}</h3><div class="bt">${md(h.kernaussage)}</div>
+   ${h.datei?`<p class="hint"><a href="${GHR}${esc(h.datei)}" target="_blank" rel="noopener">Ganze Analyse lesen ↗</a></p>`:""}</article>`).join("")}</div>
+  <p class="hint">Kennzeichen: Fakt ohne Zusatz · <span class="badge">R</span> Rechnung · <span class="badge">E</span> Einstufung T5 · <span class="badge">KI</span> Einschätzung der KI. „S. n“ führt zur Seite in Teil I.</p></section>`;
+}
+function berichtBlock(ebene,key){
+  const B=D.bericht; if(!B) return "";
+  const e=key===undefined?B[ebene]:B[ebene]?.[key]; if(!e||!e.text) return "";
+  const badges=ebene==="produkt"?`${e.relevant?'<span class="badge warn" title="Veränderung von 2026 auf 2027 über der Relevanzschwelle E-011">relevant nach E-011</span> ':""}${(e.muster||[]).map(m=>`<span class="badge warn" title="regelbasierter Hinweis (Musterprüfung T8)">${esc(m)}</span>`).join(" ")}`:"";
+  const ki=e.ki_einschaetzung||e.ki;
+  const alt=e.ki_db_sha256&&B.meta?.db_sha256&&e.ki_db_sha256!==B.meta.db_sha256;
+  return `<section class="block bericht"><h2>Auf einen Blick <span class="badge" title="Textbericht Thread T8 aus der Datenbasis, Planstand ${esc(B.meta?.planstand||"")}">Textbericht T8</span> ${badges}</h2>
+  ${(()=>{const sp=fcSplit(e.text),fc=e.faktencheck;
+    const box=sp.fc.length?fcBox(sp.fc.map(f=>(f.kopf&&!/^\(Abgleich mit dem Vorbericht\)$/.test(f.kopf.trim())?`<p class="hint">${mdInline(f.kopf)}</p>`:"")+fcBadges(md(f.md))).join(""),fc?.bewertung,fc?.seite)
+      :fc?fcBox(fc.bewertung==="keine Aussage"?`<p class="hint">Der Vorbericht enthält zu ${ebene==="produkt"?"diesem Produkt":"dieser Einheit"} keine eigene Aussage.</p>`:"",fc.bewertung,fc.seite):"";
+    return `<div class="bt">${md(sp.rest)}</div>${box}`;})()}
+  ${ki?`<div class="ki"><p class="eyebrow">Einschätzung der KI · keine Feststellung, keine politische Bewertung</p>${alt?`<p><span class="badge warn">Hinweis</span> Diese Einschätzung wurde zu einem älteren Datenstand geschrieben (${esc(e.ki_db_sha256)} statt ${esc(B.meta.db_sha256)}); Zahlen bitte im Text oben prüfen.</p>`:""}${md(ki)}</div>`:""}
+  <p class="hint">Kennzeichen: Fakt ohne Zusatz · ${Object.entries({R:"Rechnung",E:"Einstufung T5",Muster:"Hinweis nach E-011"}).map(([k,v])=>`<span class="badge">${k}</span> ${v}`).join(" · ")}. „S. n“ führt zur Seite in Teil I.</p></section>`;
+}
+
+/* ---------- Pflicht/freiwillig (Einstufung T5) ---------- */
+let SCH={abs:50000,pct:5,hoch:250000,nur:false};
+try{const s=JSON.parse(localStorage.getItem("hh27-schwelle")||"null"); if(s) SCH={...SCH,...s};}catch(e){}
+const BLOCK={"A Fachaufgaben":"Fachaufgaben mit Gestaltungsspielraum","B Interne Querschnittsdienste":"Interne Querschnittsdienste (IT, Personal, Gebäude, Steuerung)","C Pflicht ohne Spielraum":"Pflichtaufgaben ohne Spielraum – nicht in der Summe „gestaltbar“","D Deckungsmittel":"Deckungsmittel (Kreisumlage, Zuweisungen) – keine Aufgabe"};
+function relevant(a,b){
+  if(a===undefined||b===undefined) return false;
+  const d=Math.abs(b-a);
+  if(d>=SCH.hoch) return true;
+  return d>=SCH.abs && (a===0 || d/Math.abs(a)*100>=SCH.pct);
+}
+function aufgabeZeile(x){
+  let w={}, link, bez, beleg_="";
+  if(x.eb==="produkt"){
+    const e=produktErgebnis(x.key).erg; if(e) J.forEach(j=>{if(e.w[j]!==undefined) w[j]=-e.w[j]});
+    link=`<a href="#p-${x.key}">${x.key}</a>`; bez=P[x.key]?.bez||""; if(e) beleg_=beleg(e.dok,e.s);
+  } else {
+    const a=D.anlagen.find(z=>z.id===x.zid); if(a){J.forEach(j=>{if(a.w[j]!==undefined) w[j]=a.w[j]}); beleg_=beleg(a.dok,a.s);}
+    const pr=x.key.split(".")[0];
+    link=`<a href="#p-${pr}">${pr}</a>`; bez=(a?a.bez:x.key)+(a&&a.kon?` <span class="hint">(${esc(a.kon)})</span>`:"");
+  }
+  return {x,w,link,bez,beleg_,rel:relevant(w[2026],w[2027])};
+}
+function vAufgaben(){
+  if(!D.aufgaben||!D.aufgaben.length) return `<div><p class="eyebrow">Einstufung</p><h1>Pflicht und freiwillig</h1><p class="hint">Die Einstufung (Thread T5) ist in diesem Datenstand noch nicht geladen.</p></div>`;
+  return `<div><p class="eyebrow">Einstufung (Bewertung durch T5, kein Fakt der Quelle) · Beträge aus dem Haushaltsplan</p>
+  <h1>Pflichtaufgaben und freiwillige Leistungen</h1>
+  <p class="hint" style="max-width:80ch">Zuschussbedarf je Produkt = negatives Ergebnis nach interner Leistungsverrechnung (Zeile 25 des Teilergebnisplans). Die Einstufung je Produkt stammt aus der Auswertung des Threads T5 mit Rechtsgrundlage und Begründung; sie ist eine Einschätzung, keine Angabe des Landkreises. Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1) stecken bereits im Produktbetrag und werden daneben gezeigt, nicht addiert.</p></div>
+  <section class="block"><h2>Relevanzschwelle (E-011)</h2>
+  <form class="schwelle" onsubmit="return false" style="display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;font-size:13.5px">
+    <label>Änderung ab <input type="number" min="0" step="10" data-k="abs" value="${SCH.abs/1000}" style="width:6em"> T€</label>
+    <label>und ab <input type="number" min="0" step="1" data-k="pct" value="${SCH.pct}" style="width:4.5em"> %</label>
+    <label>oder ab <input type="number" min="0" step="50" data-k="hoch" value="${SCH.hoch/1000}" style="width:6em"> T€</label>
+    <label><input type="checkbox" data-k="nur" ${SCH.nur?"checked":""}> nur relevante Änderungen zeigen</label>
+    <button type="button" data-reset>Grundeinstellung</button>
+  </form><p class="hint">Verglichen wird Plan 2027 mit Ansatz 2026. Bei Ansatz 2026 = 0 genügt der Betrag.</p></section>
+  <div id="aa-body">${aufgabenBody()}</div>`;
+}
+function aufgabenBody(){
+  const rows=D.aufgaben.map(aufgabeZeile);
+  const blocks=[...new Set(D.aufgaben.map(x=>x.block))].sort();
+  const head=`<tr><th>Produkt / Position</th><th>Einstufung</th>${J.map(j=>`<th class="${j===2027?"y27":""}">${JL[j]}</th>`).join("")}<th>Δ 27/26</th><th>Beleg</th></tr>`;
+  const zeile=r=>{const d=(r.w[2027]??0)-(r.w[2026]??0);
+    return `<tr class="hasx"${SCH.nur&&!r.rel?" hidden":""}><td>${r.link} ${r.bez}<br>${xBtn("Begründung")}</td>
+    <td><span class="badge ${r.x.kat==="freiwillig"?"warn":""}">${esc(r.x.kz||r.x.kat)}</span></td>${yearCells(r.w)}<td class="n">${r.rel?`<span class="badge warn" title="über der Relevanzschwelle">${fmt(d)}</span>`:fmt(d)}</td><td class="src">${r.beleg_}</td></tr>${SCH.nur&&!r.rel?"":xRow(J.length+4,`${r.x.rg?`<h4>Rechtsgrundlage</h4><p>${esc(r.x.rg)}</p>`:""}${r.x.bg?`<h4>Begründung der Einstufung</h4><p>${esc(r.x.bg)}</p>`:""}<p class="hint">${esc(r.x.q||"")} · Sicherheit der Einstufung: ${esc(r.x.si||"–")}</p>`)}`};
+  const summe=(list,label,cls="sum")=>`<tr class="${cls}"><td>${label}</td><td></td>${yearCells(sumW(list.map(r=>r.w)))}<td></td><td></td></tr>`;
+  let html="", gest=[], zus=[];
+  for(const b of blocks){
+    const prod=rows.filter(r=>r.x.block===b&&r.x.eb==="produkt"), mass=rows.filter(r=>r.x.block===b&&r.x.eb!=="produkt");
+    gest.push(...prod.filter(r=>r.x.sum==="ja")); zus.push(...mass.filter(r=>r.x.sum==="zusaetzlich"));
+    const nRel=prod.concat(mass).filter(r=>r.rel).length;
+    html+=`<section class="block"><h2>${esc(b)}</h2><p class="hint">${esc(BLOCK[b]||"")} · ${prod.length} Produkte${mass.length?`, ${mass.length} Einzelzuschüsse`:""} · ${nRel} über der Schwelle</p>
+    <div class="tbl"><table>${head}${prod.map(zeile).join("")}${summe(prod,`Summe ${esc(b.split(" ")[0])} (Produkte)`)}
+    ${mass.length?`<tr><td colspan="${J.length+4}"><b>Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1) – bereits in den Produktbeträgen enthalten</b></td></tr>${mass.map(zeile).join("")}${summe(mass,"Summe Einzelzuschüsse (nicht addiert)","sub")}`:""}
+    </table></div></section>`;
+  }
+  const tot=`<section class="block"><h2>Zusammenfassung</h2><div class="tbl"><table><tr><th></th><th></th>${J.map(j=>`<th class="${j===2027?"y27":""}">${JL[j]}</th>`).join("")}<th></th><th></th></tr>
+    ${summe(gest,"Summe gestaltbar (Blöcke A und B)")}${summe(zus,"zusätzlich: freiwillige Einzelzuschüsse in Pflichtprodukten (nicht eingerechnet)","")}
+    ${blocks.map(b=>summe(rows.filter(r=>r.x.block===b&&r.x.eb==="produkt"),esc(b),"")).join("")}</table></div></section>`;
+  return tot+html;
+}
+document.addEventListener("input",e=>{
+  const i=e.target.closest(".schwelle [data-k]"); if(!i) return;
+  const k=i.dataset.k; SCH[k]=k==="nur"?i.checked:(+i.value||0)*(k==="pct"?1:1000);
+  try{localStorage.setItem("hh27-schwelle",JSON.stringify(SCH))}catch(err){}
+  const b=document.getElementById("aa-body"); if(b) b.innerHTML=aufgabenBody();
+});
+document.addEventListener("click",e=>{ if(e.target.closest("[data-reset]")){SCH={abs:50000,pct:5,hoch:250000,nur:false};try{localStorage.removeItem("hh27-schwelle")}catch(err){};route();} });
+
+/* ---------- Gemeinden (E-010): nur Einzelzeilen der Anlagen, Filter voreingestellt ---------- */
+let OF={jahr:2027,richtung:"Aufwand/Auszahlung",anl:["Anl1_Zuschuesse","Anl2_Erhaltung","Anl3_Investitionen","Anl4_BeweglichesAV"]};
+const ANL_N={Anl1_Zuschuesse:"Anl. 1 Zuschüsse",Anl2_Erhaltung:"Anl. 2 Erhaltung",Anl3_Investitionen:"Anl. 3 Investitionen",Anl4_BeweglichesAV:"Anl. 4 bewegl. AV"};
+const richtung=a=>/^[246]/.test(a.kto||"")?"Ertrag/Einzahlung":"Aufwand/Auszahlung";
+function vOrte(){
+  return `<div><p class="eyebrow">Ortsbezug der Maßnahmen (E-010)</p><h1>Maßnahmen nach Gemeinden</h1>
+  <p class="hint" style="max-width:80ch">Summiert werden nur Einzelzeilen der Anlagen 1–4 (Zuschüsse, Erhaltung, Investitionen, bewegliches Anlagevermögen) mit Ortsangabe – keine Summen- oder Rekapitulationszeilen und keine Planzeilen anderer Ebenen, damit nichts doppelt zählt. Zeilen mit mehreren Gemeinden (Straßenzüge) stehen unter der Kombination „A; B“ und werden nicht aufgeteilt. Der Ort stammt aus Kopf, Bezeichnung oder Bemerkung der Zeile; Ortsteile sind über ein Verzeichnis (Wikipedia, abgerufen 03.12.2026) ihrer Gemeinde zugeordnet.</p></div>
+  <section class="block"><form class="ortfilter" onsubmit="return false" style="display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:13.5px">
+    <label>Jahr <select data-o="jahr">${J.map(j=>`<option ${j===OF.jahr?"selected":""}>${j}</option>`).join("")}</select></label>
+    <label>Richtung <select data-o="richtung">${["Aufwand/Auszahlung","Ertrag/Einzahlung"].map(r=>`<option ${r===OF.richtung?"selected":""}>${r}</option>`).join("")}</select></label>
+    ${Object.entries(ANL_N).map(([k,n])=>`<label><input type="checkbox" data-o="anl" value="${k}" ${OF.anl.includes(k)?"checked":""}> ${n}</label>`).join("")}
+  </form></section><div id="orte-body">${orteBody()}</div>`;
+}
+function orteBody(){
+  const rows=D.anlagen.filter(a=>a.ort&&a.typ==="Detail"&&OF.anl.includes(a.anl)&&richtung(a)===OF.richtung&&a.w[OF.jahr]!==undefined);
+  const by={};
+  rows.forEach(a=>{const g=a.ort.g==="offen"?"Ort offen":a.ort.g;(by[g]=by[g]||[]).push(a)});
+  const gs=Object.keys(by).sort((x,y)=>by[y].reduce((s,a)=>s+a.w[OF.jahr],0)-by[x].reduce((s,a)=>s+a.w[OF.jahr],0));
+  const anl=OF.anl;
+  const tot=gs.reduce((s,g)=>s+by[g].reduce((t,a)=>t+a.w[OF.jahr],0),0);
+  let html=`<section class="block"><div class="tbl"><table><tr><th>Gemeinde</th>${anl.map(k=>`<th>${ANL_N[k]}</th>`).join("")}<th>Summe ${OF.jahr}</th><th>Zeilen</th></tr>
+  ${gs.map((g,i)=>{const s=k=>by[g].filter(a=>a.anl===k).reduce((t,a)=>t+a.w[OF.jahr],0);const sum=by[g].reduce((t,a)=>t+a.w[OF.jahr],0);
+    return `<tr><td><button class="tog" data-t="og${i}">▸</button> ${esc(g)}</td>${anl.map(k=>num(s(k))).join("")}${num(sum)}<td class="n">${by[g].length}</td></tr>`+
+    by[g].map(a=>`<tr class="sub" data-p="og${i}" hidden><td>${a.pr?`<a href="#p-${a.pr}">${a.pr}</a> `:""}${esc(a.kon?a.kon+" · ":"")}${esc(a.bez)} <span class="hint">(${esc(a.ort.o||"")})</span></td>${anl.map(k=>k===a.anl?num(a.w[OF.jahr]):"<td></td>").join("")}<td></td><td class="src">${beleg(a.dok,a.s)}</td></tr>`).join("")}).join("")}
+  <tr class="sum"><td>Zusammen (mit Ortsangabe)</td>${anl.map(()=>"<td></td>").join("")}${num(tot)}<td class="n">${rows.length}</td></tr></table></div></section>`;
+  const st={};D.produkte.filter(p=>p.ort).forEach(p=>(st[p.ort]=st[p.ort]||[]).push(p));
+  html+=`<section class="block"><h2>Standorte von Produkten</h2><p class="hint">Schulen, Hallen, Museen u. a., deren Produkt genau einer Gemeinde zugeordnet ist. Ohne Betragssumme: Das Produktergebnis enthält auch Leistungen ohne Ortsbezug.</p>
+  <div class="tbl"><table><tr><th>Gemeinde</th><th style="text-align:left">Produkte</th></tr>${Object.keys(st).sort().map(g=>`<tr><td>${esc(g)}</td><td>${st[g].map(p=>`<a href="#p-${p.nr}">${p.nr}</a> ${esc(p.bez)}`).join("<br>")}</td></tr>`).join("")}</table></div></section>`;
+  return html;
+}
+document.addEventListener("change",e=>{
+  const i=e.target.closest(".ortfilter [data-o]"); if(!i) return;
+  const k=i.dataset.o;
+  if(k==="anl") OF.anl=[...document.querySelectorAll('.ortfilter [data-o="anl"]:checked')].map(x=>x.value);
+  else OF[k]=k==="jahr"?+i.value:i.value;
+  const b=document.getElementById("orte-body"); if(b) b.innerHTML=orteBody();
+});
+
+function route(){
+  if(!D) return;
+  const h=decodeURIComponent(location.hash.slice(1));
+  const bereich=h===""?"start":/^p-|^k-|^s-/.test(h)?"":/^a-/.test(h)?"aemter":/^t-/.test(h)?"teilhaushalte":h;
+  document.querySelectorAll("nav.quick a").forEach(a=>{if(a.getAttribute("href")==="#"+bereich)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  let html;
+  const m=h.match(/^(p|a|t|k)-(.+)$/), s=h.match(/^s-(\d+)-(\d+)$/), q=h.match(/^q-(.+)$/);
+  if(m) html={p:vProdukt,a:vAmt,t:vTeilhaushalt,k:vKonto}[m[1]](m[2]);
+  else if(s) html=vSeite(+s[1],+s[2]);
+  else if(h==="gesamt") html=vGesamt();
+  else if(h==="aemter") html=vAemter();
+  else if(h==="teilhaushalte") html=vTeilhaushalte();
+  else if(h==="stellen") html=vStellen();
+  else if(h==="aenderungen") html=vAenderungen();
+  else if(h==="aufgaben") html=vAufgaben();
+  else if(h==="orte") html=vOrte();
+  else if(h==="jugendhilfe") html=vJugend();
+  else if(h==="leuna") html=vLeuna();
+  else if(h==="freiwillig") html=vFreiwillig();
+  else if(h==="pruefung") html=vPruefung();
+  else if(lastQuery.trim()) html=vSuche(lastQuery);
+  else html=vStart();
+  $("#app").innerHTML=html+`<footer>Quelle: Haushaltsplan 2027 des Landkreises Saalekreis, Beschlussvorlage BV 062/2026 mit Anlagen (Ratsinfo). Werte wie gedruckt; „Beleg“ führt zur Seite. Datenversion ${DV}.${/class="spark/.test(html)?`<div class="legende" aria-label="Legende der Verlaufskurven"><b>Kurven:</b> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--gut)" stroke-width="1.6"/></svg>Trend 2027 bis 2030 günstig</span> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--schlecht)" stroke-width="1.6" stroke-dasharray="3 2"/></svg>Trend ungünstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--gut)"/></svg>Plan 2027 günstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--surface)" stroke="var(--schlecht)" stroke-width="1.8"/></svg>Plan 2027 ungünstig</span> <span>grau: neutral (unter 1 % Änderung; Kredite/Tilgung)</span> <span>„Günstig“ aus Sicht des Kreishaushalts: weniger Aufwand/Auszahlung, mehr Ertrag/Einzahlung. Plan 2027 wird mit Ansatz 2026 verglichen; bei Salden des Gesamtplans zählt das Vorzeichen (Fehlbetrag = ungünstig), bei Produkten und Ämtern die Veränderung des Zuschussbedarfs.</span></div>`:""}</footer>`;
+}
+document.addEventListener("click",e=>{
+  const t=e.target.closest(".tog");
+  if(t){const open=t.textContent.startsWith("▸");document.querySelectorAll(`tr[data-p="${t.dataset.t}"]`).forEach(r=>r.hidden=!open);t.textContent=t.textContent.replace(open?"▸":"▾",open?"▾":"▸");return;}
+  const tr=e.target.closest("tr[data-go]"); if(tr&&!e.target.closest("a")) location.hash=tr.dataset.go;
+  const u=e.target.closest(".unit button");
+  if(u){U=+u.dataset.u;try{localStorage.setItem("hh27-unit-v2",U)}catch(err){};document.querySelectorAll(".unit button").forEach(b=>b.setAttribute("aria-pressed",b===u));route();}
+});
+let timer;
+$("#q").addEventListener("input",e=>{clearTimeout(timer);timer=setTimeout(()=>{lastQuery=e.target.value;if(location.hash&&location.hash!=="#start"&&lastQuery.trim()){history.replaceState(null,"",location.pathname+location.search);}route();},200)});
+$("#f").addEventListener("submit",e=>{e.preventDefault();lastQuery=$("#q").value;history.replaceState(null,"",location.pathname+location.search);route();});
+window.addEventListener("hashchange",()=>{if(location.hash==="#start"){lastQuery="";$("#q").value="";}route();window.scrollTo(0,0)});
+document.querySelectorAll(".unit button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.u===U));
+
+async function holen(url,label){
+  const r=await fetch(url); if(!r.ok) throw new Error(url+" "+r.status);
+  const rd=r.body.getReader(); const parts=[]; let n=0;
+  for(;;){const {done,value}=await rd.read(); if(done)break; parts.push(value); n+=value.length; const l=$("#load"); if(l&&label) l.textContent=`${label} … ${(n/1e6).toFixed(1)} MB`;}
+  return JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
+}
+let seitenPromise=null;
+function ladeSeiten(){return seitenPromise||(seitenPromise=holen("seiten.json?v="+DV).then(x=>{SEITEN=x;if(lastQuery.trim()||/^#s-/.test(location.hash))route();}).catch(()=>{}));}
+holen("daten.json?v="+DV,"Haushaltsdaten werden geladen").then(x=>{D=x;indexe();route();ladeSeiten();})
+  .catch(err=>{$("#app").innerHTML=`<p class="loading">Die Daten konnten nicht geladen werden (${esc(err.message)}). Seite neu laden.</p>`});
+</script>

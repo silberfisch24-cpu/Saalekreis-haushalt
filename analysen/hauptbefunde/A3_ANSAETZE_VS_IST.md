@@ -1,6 +1,6 @@
 # A3 – Ansätze 2026/2027 gegenüber dem Ist 2025
 
-> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 4d4a9c3e8e60…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
+> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 3b12841cb4be…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); andere Dokumente mit Kennung. **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 · **[KI]** = Einschätzung der KI, keine Feststellung und keine politische Bewertung. Rechtsnormen nach `docs/06_RECHTSGRUNDLAGEN.md` (Abschnitt in Klammern).
 
@@ -59,7 +59,7 @@ Mio. EUR, Ergebnis Z. 25 (negativ = Zuschussbedarf). Abstand = Ansatz 2027 − I
 
 Alle Produkte: `out/ansaetze_vs_ist.csv`.
 
-**Wo der Abstand entsteht** (Planzeilen dieser Produkte, Ergebniswirkung Ist 2025 → 2027) [R]: Z. 12 Sach- und Dienstleistungen −12,4, Z. 13 Transferaufwendungen −11,9, Z. 10 Personalaufwendungen −6,8, Z. 14 sonstige ordentliche Aufwendungen −6,1, Z. 5 privatrechtl. Entgelte, Kostenerstattungen −3,4, Z. 6 sonstige ordentliche Erträge −1,4, Z. 16 Abschreibungen −1,1, Z. 2 Zuwendungen, allg. Umlagen +1,2 Mio. EUR.
+**Wo der Abstand entsteht** (Planzeilen dieser Produkte, Ergebniswirkung vom Ist 2025 zum Ansatz 2027) [R]: Z. 12 Sach- und Dienstleistungen −12,4, Z. 13 Transferaufwendungen −11,9, Z. 10 Personalaufwendungen −6,8, Z. 14 sonstige ordentliche Aufwendungen −6,1, Z. 5 privatrechtl. Entgelte, Kostenerstattungen −3,4, Z. 6 sonstige ordentliche Erträge −1,4, Z. 16 Abschreibungen −1,1, Z. 2 Zuwendungen, allg. Umlagen +1,2 Mio. EUR.
 
 ## 3 Abgleich mit den Verbesserungen 2025
 
@@ -78,6 +78,28 @@ Alle Produkte: `out/ansaetze_vs_ist.csv`.
 In 6 der neun Budgets, die 2025 besser abschlossen als geplant, liegen auch die neuen Ansätze einzelner Produkte weit über dem Ist 2025 [R]. ¹ Kennung wie gedruckt; laut S. 15 ist 02-1 das Personalamt und 02-4 das Amt für IT und Kommunikation. Zuordnung hier nach dem Namen.
 
 **Beispiel Personal** (Querbudget 99-1, S. 37): Aufwand Ist 2025 73.869,4 TEUR, Plan 2027 81.280,0 TEUR, also 10,0 % mehr in zwei Jahren [R]. Eingeplant sind laut Vorbericht „ca. 2 v. H.“ Tarifanpassung je Jahr; zugleich erwartet die Verwaltung, dass Mittel durch Nichtbesetzung von Stellen „kompensiert werden können“ (S. 93). Die anteilige Besetzung lag am 30.06.2026 bei 90,11 % (S. 38). Vertiefung: `analysen/personal/` (T4).
+
+## Faktencheck
+
+Aussagen der Verwaltung, wörtlich und gegen den Seitentext geprüft, neben den Planzahlen.
+
+**FC-1** · S. 19 · **bestätigt**
+
+- *Aussage der Verwaltung:* „Die Jahresrechnung 2025 weist gegenüber der Planung ein besseres Ergebnis aus. Das bereinigte Jahresergebnis (abzüglich gebundener Mittel) beträgt 21.292,8 TEUR.“ (S. 19).
+- *Zahlen:* Jahresergebnis Ist 2025 +28.697,1 TEUR (S. 120), Nachtragsplan +11.501,8 TEUR (S. 19); auch bereinigt +9.791,0 TEUR über dem Nachtrag [R].
+- *Bewertung:* **bestätigt**. Das Ist 2025 liegt deutlich über dem Plan.
+
+**FC-2** · S. 93 · **teilweise**
+
+- *Aussage der Verwaltung:* „In den Personalaufwendungen ist jährlich eine Erhöhung von ca. 2 v. H. für Tarifanpassungen eingeplant.“ (S. 93).
+- *Zahlen:* Personalaufwand Querbudget 99-1: Ist 2025 73.869,4 TEUR, Plan 2027 81.280,0 TEUR, also 10,0 % in zwei Jahren (S. 37) [R].
+- *Bewertung:* **teilweise**. Der Anstieg liegt deutlich über zweimal 2 %; die Tarifannahme erklärt ihn nur zum Teil (weitere Gründe: Stellen und niedriger Ansatz 2026, T4).
+
+**FC-3** · S. 93 · **nicht belegt**
+
+- *Aussage der Verwaltung:* „Erfahrungsgemäß ist jedoch davon auszugehen, dass durch die Nichtbesetzung von Stellen, Elternzeiten und Abgängen aus anderen Gründen erforderliche Mittel kompensiert werden können.“ (S. 93).
+- *Zahlen:* Anteilige Besetzung 30.06.2026 90,11 % (S. 38). Als pauschale Kürzung steht 2027 eine Personaldeckungsreserve von −500.000 EUR im Plan (Konto 61211.501999, S. 767).
+- *Bewertung:* **nicht belegt**. Wie viel durch Nichtbesetzung kompensiert wird, beziffert der Plan über die Deckungsreserve hinaus nicht.
 
 ## 4 Einschätzung [KI]
 

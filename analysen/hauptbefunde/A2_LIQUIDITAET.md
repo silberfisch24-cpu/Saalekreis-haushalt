@@ -1,6 +1,6 @@
 # A2 – Liquidität: Finanzmittelbestand ab 2028 negativ
 
-> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 4d4a9c3e8e60…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
+> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 3b12841cb4be…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); andere Dokumente mit Kennung. **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 · **[KI]** = Einschätzung der KI, keine Feststellung und keine politische Bewertung. Rechtsnormen nach `docs/06_RECHTSGRUNDLAGEN.md` (Abschnitt in Klammern).
 
@@ -21,7 +21,7 @@ Das Geld geht in der **laufenden Verwaltung** verloren, nicht bei den Investitio
 
 ## 2 Treiber
 
-**Zerlegung 2026–2030** [R]: Bestand 109,2 → −85,1 Mio. EUR = −194,3:
+**Zerlegung 2026–2030** [R]: Der Bestand sinkt von 109,2 auf −85,1 Mio. EUR, also um −194,3 Mio. EUR:
 
 | Mio. EUR, Summe 2026–2030 | Betrag | Anteil |
 |---|---:|---:|
@@ -32,7 +32,7 @@ Das Geld geht in der **laufenden Verwaltung** verloren, nicht bei den Investitio
 
 - **Investitionen 2027–2030:** Auszahlungen 115,3, Einzahlungen (v. a. Fördermittel) 67,2, Kreditaufnahme 56,9, Tilgung 16,6 Mio. EUR (S. 121). Netto belasten Investitionen und Kredite zusammen den Bestand nur um 7,8 Mio. EUR [R].
 - **Laufende Verwaltung 2027–2030:** −144,5 Mio. EUR [R]. Der Saldo folgt dem Defizit im Ergebnisplan (A1); er ist weniger negativ als das Jahresergebnis, weil Abschreibungen nicht zahlungswirksam sind.
-- **Folgekosten:** Zinsauszahlungen 0,7 (2026) → 2,3 Mio. EUR (2030) (Z. 14, S. 121); Abschreibungen steigen 2027→2030 um 6,0 Mio. EUR (A1).
+- **Folgekosten:** Zinsauszahlungen steigen von 0,7 Mio. EUR (2026) auf 2,3 Mio. EUR (2030) (Z. 14, S. 121); Abschreibungen steigen von 2027 bis 2030 um 6,0 Mio. EUR (A1).
 
 ## 3 Kredite und Grenzen
 
@@ -54,6 +54,28 @@ Das Geld geht in der **laufenden Verwaltung** verloren, nicht bei den Investitio
 - **Übertragene Ermächtigungen:** Aus 2025 wurden investive Ermächtigungen von 51.286,6 TEUR nach 2026 übertragen (S. 20), dazu Haushaltsreste im Ergebnishaushalt von 5.657,4 TEUR (S. 92). Die Spalte 2026 des Finanzplans enthält Ansätze; ob die Übertragungen in der Bestandsentwicklung (S. 122) berücksichtigt sind, geht aus dem Plan nicht hervor.
 - **Unterjährig:** Die Tabelle zeigt Jahresendstände. Der Liquiditätsbedarf im Jahresverlauf kann höher sein.
 - **Spalte 2025:** Kreditaufnahme 70,0 und Tilgung 72,2 Mio. EUR (S. 121) enthalten laut Zeilentext auch sonstige Ein- und Auszahlungen aus Finanzierungstätigkeit; aufgenommen wurde 2025 laut Vorbericht ein Kommunalkredit von 2.000,0 TEUR (S. 20). Die Spalte 2025 ist deshalb für Kredite nicht vergleichbar.
+
+## Faktencheck
+
+Aussagen der Verwaltung, wörtlich und gegen den Seitentext geprüft, neben den Planzahlen.
+
+**FC-1** · S. 20 · **bestätigt**
+
+- *Aussage der Verwaltung:* „Die Liquidität war über das gesamte Haushaltsjahr gesichert, Kassenverstärkungskredite wurden nicht benötigt.“ (S. 20).
+- *Zahlen:* Zahlungsmittelbestand 31.12.2025 109.185,2 TEUR (S. 35, S. 122); Verbindlichkeiten aus Liquiditätskrediten 0 EUR (S. 768).
+- *Bewertung:* **bestätigt**. Für 2025 decken die Zahlen die Aussage.
+
+**FC-2** · S. 92 · **bestätigt**
+
+- *Aussage der Verwaltung:* „Ab den HHJ 2028/2029 wird zunehmend die Inanspruchnahme von Kassenkrediten erforderlich sein.“ (S. 92).
+- *Zahlen:* Finanzmittelbestand Ende 2027 31.676,7 TEUR, Ende 2028 −7.170,9 TEUR, Ende 2030 −85.128,6 TEUR (S. 122).
+- *Bewertung:* **bestätigt**. Der Bestand wird 2028 negativ. Weil rund 80 % des Bestands gebunden sind (S. 35), kann der Bedarf an Kassenkrediten nach Einschätzung der KI schon früher entstehen [KI].
+
+**FC-3** · S. 94 · **bestätigt**
+
+- *Aussage der Verwaltung:* „Das bedeutet, dass der Schuldendienst nicht mehr aus eigenen Mitteln erbracht werden kann und zukünftig über Kassenkredite finanziert werden muss.“ (S. 94).
+- *Zahlen:* Saldo der laufenden Verwaltungstätigkeit 2027 −29.989,4 TEUR, Tilgung 3.609,5 TEUR (S. 121) [R].
+- *Bewertung:* **bestätigt**. Schon 2027 deckt der laufende Saldo die Tilgung nicht.
 
 ## 5 Einschätzung [KI]
 

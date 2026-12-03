@@ -609,10 +609,34 @@ def geografie_aufgabenart(con):
     return out
 
 
+def vorbericht_jugendhilfe(con):
+    """Vorbericht S. 81: Hilfeart insgesamt = Σ ambulant/stationär/Pflege bzw. Heim/Pflegefamilie (je Jahr und Merkmal)."""
+    out, bad, n = [], [], 0
+    rows = con.execute("""SELECT kennzahl, jahr, wert FROM kennzahl WHERE tabelle='Vorbericht Jugendhilfe' AND seite=81""").fetchall()
+    ges, teil = {}, collections.defaultdict(float)
+    for k, j, v in rows:
+        g, m = k.split(": ", 1)
+        if " – " in g:
+            teil[(g.split(" – ")[0], m, j)] += v
+        else:
+            ges[(g, m, j)] = v
+    for key, v in ges.items():
+        if key in teil:
+            n += 1
+            if abs(teil[key] - v) > 1.5:  # Druck auf volle Euro gerundet: je Teilbetrag ±0,5 €
+                bad.append((key, v, round(teil[key], 2)))
+    out.append(_r("Summenprüfung", "Vorbericht S. 81 Jugendhilfe: Hilfeart = Σ Unterarten (Erträge, Aufwendungen, Fallbestand; Rundung ±1,5 €)",
+                  n > 0 and not bad, f"{n} Summen geprüft, Abweichungen: {bad[:5]}", dokument_id="HH2027_T1", seite=81))
+    m = con.execute("""SELECT COUNT(*) FROM kennzahl WHERE tabelle='Vorbericht Jugendhilfe'""").fetchone()[0]
+    out.append(_r("Vollständigkeit", "Vorbericht Jugendhilfe S. 74/76/81: 54 Zeilen × 8 Jahre", m == 432, f"{m} Werte",
+                  dokument_id="HH2027_T1", seite=81))
+    return out
+
+
 def alle_pruefungen(con):
     res = []
     for fn in (ergebnisplan_identitaeten, summen_hierarchie, finanzplan_identitaeten, abgleich_vorlage, abgleich_anl2,
-               stellenplan, vollstaendigkeit, anlagen, anlagen_summen, massnahmen_zuordnung, aemter, geografie_aufgabenart,
+               stellenplan, vollstaendigkeit, anlagen, anlagen_summen, massnahmen_zuordnung, aemter, geografie_aufgabenart, vorbericht_jugendhilfe,
                befunde_quelle):
         res.extend(fn(con))
     return res

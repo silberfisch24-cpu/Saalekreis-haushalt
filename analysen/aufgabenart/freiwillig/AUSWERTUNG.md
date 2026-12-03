@@ -207,6 +207,20 @@ ansetzt (S. 465–466). Bis 2030 bleibt der Bedarf bei rund 524 TEUR.
 | Musikschule Carl Loewe Halle (26313) | 754.968 | 661.200 | 771.300 | 836.400 | 907 EUR (850 Schüler) | 516, 518 |
 | Kreisvolkshochschule (27111) | 356.008 | 584.000 | 539.300 | 524.400 | 102 EUR (5.300 Teilnehmer) | 465, 468 |
 
+**Faktencheck Landesförderung Musikschulen (06 A-16, § 7 Abs. 1 MSG)**
+
+- *Aussage der Verwaltung:* „Mehrerträge in Höhe von 90,4 TEUR ergeben sich durch höhere Zuweisungen vom Land sowie bei den
+  privatrechtlichen Leistungsentgelten der Musikschulen und der Burg Querfurt.“ (S. 57). Zur Höhe der Trägerbeteiligung
+  sagt der Vorbericht nichts.
+- *Zahlen:* Die Landeszuweisungen (Konto 414100) der drei Musikschulen betragen 2027 zusammen 575.000 EUR (245.000, 180.000
+  und 150.000 EUR), 2026 525.000 EUR und im Ist 2025 592.339 EUR (S. 510, 513, 517). Der Kreis trägt 2027 einen
+  Zuschussbedarf von 2.709.200 EUR (S. 511, 515, 518). Bei Gesamtkosten von 4.127.800 EUR (Erträge 1.418.600 EUR plus
+  Zuschussbedarf, also einschließlich interner Leistungsverrechnung) sind das 13,9 % Land, 65,6 % Kreis und 20,4 % Entgelte
+  und übrige Erträge [R].
+- *Bewertung:* **bestätigt** für die Richtung, denn die Landeszuweisung steigt um 50 TEUR. Die 90,4 TEUR umfassen auch die
+  Burg Querfurt und lassen sich nicht nach Musikschulen trennen. § 7 Abs. 1 MSG verlangt eine „angemessene“ Beteiligung des
+  Trägers, beziffert sie aber nicht. Mit 65,6 % ist diese Bedingung erkennbar erfüllt; eine Untergrenze lässt sich aus dem Gesetz nicht ablesen.
+
 ### 2.4 Wirtschaft, Tourismus, Breitband – 1,4 Mio. EUR (2027)
 
 Der Zuschussbedarf der drei Produkte steigt 2027 um 53 TEUR auf 1,4 Mio. EUR (S. 525–531) [R]. Den Anstieg trägt die
@@ -274,7 +288,7 @@ gehören ebenfalls in diese Gruppe, werden aber im Thread T3 ausgewertet und sin
 
 - *Aussage der Verwaltung:* Anl. 1 führt Gemeindepsychiatrischen Verbund (13.0093), Patientenfürsprecher (13.0101) und
   Fachstelle Psychiatriekoordinatorin (13.0106) als „Zuschüsse für freiwillige Aufgaben“, die beiden letzten mit
-  „100 v.H. Förderung“ (S. 96). Der Vorbericht nennt Projektkosten von 10,9 TEUR und 120,6 TEUR, „für beide Projekte erhält
+  „100 v.H. Förderung“ (S. 96). Der Vorbericht nennt Projektkosten von 10,9 TEUR und 120,6 TEUR, „Für beide Projekte erhält
   der Landkreis 100 v. H. Fördermittel“ (S. 87).
 - *Zahlen:* Ansatz 2027 je 0 EUR, Ergebnis 2025 1.020 EUR (Verbund) und 4.481 EUR (Koordinatorin) (S. 96).
   Nach §§ 6–8 PsychKG LSA muss der Kreis alle drei Stellen einrichten; die Koordination gehört zur übertragenen Aufgabe

@@ -508,3 +508,6 @@ HILFE_REIHE = {}
 
 if __name__ == "__main__":
     main()
+    # Zeitreihen je Hilfeart (Tabellen, Grafiken, Atlas-Paket) bauen auf out/hilfearten.csv auf
+    import runpy
+    runpy.run_path(str(HIER / "zeitreihen.py"), run_name="__main__")

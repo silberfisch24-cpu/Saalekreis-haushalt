@@ -1,0 +1,109 @@
+kuerzel,hilfeart,produkt_nr,jahr,art,fallzahl,aufwand_eur,einheit_je_fall,aufwand_je_fall_eur,veraenderung_fall_prozent,veraenderung_je_fall_prozent,bewertung_fall,bewertung_je_fall,in_hauptreihe,planjahr_quelle,planstand,quelle,dokument_id,seite
+HzE-amb,Ambulante Hilfen zur Erziehung,36331,2023,Ist,276.25,4676116.0,Monat,1410.59,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+HzE-amb,Ambulante Hilfen zur Erziehung,36331,2024,Ist,249.0,4669368.0,Monat,1562.71,-9.9,10.8,günstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+HzE-amb,Ambulante Hilfen zur Erziehung,36331,2025,Ergebnis,265.0,5650077.0,Monat,1776.75,6.4,13.7,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-amb,Ambulante Hilfen zur Erziehung,36331,2026,Ansatz,284.0,6228000.0,Monat,1827.46,7.2,2.9,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-amb,Ambulante Hilfen zur Erziehung,36331,2027,Ansatz,280.0,6928000.0,Monat,2061.9,-1.4,12.8,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-amb,Ambulante Hilfen zur Erziehung,36331,2028,Finanzplanung,280.0,6952000.0,Monat,2069.05,0.0,0.3,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-amb,Ambulante Hilfen zur Erziehung,36331,2029,Finanzplanung,280.0,6976000.0,Monat,2076.19,0.0,0.3,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-amb,Ambulante Hilfen zur Erziehung,36331,2030,Finanzplanung,280.0,7003000.0,Monat,2084.23,0.0,0.4,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-stat,Stationäre Hilfen zur Erziehung (§ 34 SGB VIII),36331,2023,Ist,233.5,15032996.0,Monat,5365.09,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+HzE-stat,Stationäre Hilfen zur Erziehung (§ 34 SGB VIII),36331,2024,Ist,231.0,16324096.0,Monat,5888.92,-1.1,9.8,günstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+HzE-stat,Stationäre Hilfen zur Erziehung (§ 34 SGB VIII),36331,2025,Ergebnis,247.0,19339355.0,Monat,6524.75,6.9,10.8,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-stat,Stationäre Hilfen zur Erziehung (§ 34 SGB VIII),36331,2026,Ansatz,242.0,22530000.0,Monat,7758.26,-2.0,18.9,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-stat,Stationäre Hilfen zur Erziehung (§ 34 SGB VIII),36331,2027,Ansatz,268.0,24500000.0,Monat,7618.16,10.7,-1.8,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-stat,Stationäre Hilfen zur Erziehung (§ 34 SGB VIII),36331,2028,Finanzplanung,268.0,26630000.0,Monat,8280.47,0.0,8.7,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-stat,Stationäre Hilfen zur Erziehung (§ 34 SGB VIII),36331,2029,Finanzplanung,268.0,29250000.0,Monat,9095.15,0.0,9.8,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-stat,Stationäre Hilfen zur Erziehung (§ 34 SGB VIII),36331,2030,Finanzplanung,268.0,32190000.0,Monat,10009.33,0.0,10.1,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-pfl,Vollzeitpflege Minderjährige (§ 33 SGB VIII),36331,2023,Ist,250.0,3593046.0,Monat,1197.68,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+HzE-pfl,Vollzeitpflege Minderjährige (§ 33 SGB VIII),36331,2024,Ist,231.0,3457724.0,Monat,1247.38,-7.6,4.1,günstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+HzE-pfl,Vollzeitpflege Minderjährige (§ 33 SGB VIII),36331,2025,Ergebnis,225.0,4328225.0,Monat,1603.05,-2.6,28.5,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-pfl,Vollzeitpflege Minderjährige (§ 33 SGB VIII),36331,2026,Ansatz,247.0,4302000.0,Monat,1451.42,9.8,-9.5,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-pfl,Vollzeitpflege Minderjährige (§ 33 SGB VIII),36331,2027,Ansatz,218.0,4392000.0,Monat,1678.9,-11.7,15.7,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-pfl,Vollzeitpflege Minderjährige (§ 33 SGB VIII),36331,2028,Finanzplanung,218.0,4570000.0,Monat,1746.94,0.0,4.1,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-pfl,Vollzeitpflege Minderjährige (§ 33 SGB VIII),36331,2029,Finanzplanung,218.0,4757000.0,Monat,1818.43,0.0,4.1,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+HzE-pfl,Vollzeitpflege Minderjährige (§ 33 SGB VIII),36331,2030,Finanzplanung,218.0,4952000.0,Monat,1892.97,0.0,4.1,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,645
+EGH-amb,Eingliederungshilfe ambulant (§ 35a SGB VIII),36343,2023,Ist,120.67,1604023.0,Monat,1107.72,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+EGH-amb,Eingliederungshilfe ambulant (§ 35a SGB VIII),36343,2024,Ist,122.0,2163665.0,Monat,1477.91,1.1,33.4,ungünstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+EGH-amb,Eingliederungshilfe ambulant (§ 35a SGB VIII),36343,2025,Ergebnis,135.0,2740979.0,Monat,1691.96,10.7,14.5,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-amb,Eingliederungshilfe ambulant (§ 35a SGB VIII),36343,2026,Ansatz,132.0,3530000.0,Monat,2228.54,-2.2,31.7,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-amb,Eingliederungshilfe ambulant (§ 35a SGB VIII),36343,2027,Ansatz,155.0,4200000.0,Monat,2258.06,17.4,1.3,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-amb,Eingliederungshilfe ambulant (§ 35a SGB VIII),36343,2028,Finanzplanung,155.0,4200000.0,Monat,2258.06,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-amb,Eingliederungshilfe ambulant (§ 35a SGB VIII),36343,2029,Finanzplanung,150.0,4200000.0,Monat,2333.33,-3.2,3.3,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-amb,Eingliederungshilfe ambulant (§ 35a SGB VIII),36343,2030,Finanzplanung,150.0,4200000.0,Monat,2333.33,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-stat,Eingliederungshilfe stationär (§ 35a SGB VIII),36343,2023,Ist,34.09,3159884.0,Monat,7724.37,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+EGH-stat,Eingliederungshilfe stationär (§ 35a SGB VIII),36343,2024,Ist,35.0,3434984.0,Monat,8178.53,2.7,5.9,ungünstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+EGH-stat,Eingliederungshilfe stationär (§ 35a SGB VIII),36343,2025,Ergebnis,31.0,3096325.0,Monat,8323.45,-11.4,1.8,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-stat,Eingliederungshilfe stationär (§ 35a SGB VIII),36343,2026,Ansatz,31.0,3275000.0,Monat,8803.76,0.0,5.8,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-stat,Eingliederungshilfe stationär (§ 35a SGB VIII),36343,2027,Ansatz,29.0,3575000.0,Monat,10272.99,-6.5,16.7,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-stat,Eingliederungshilfe stationär (§ 35a SGB VIII),36343,2028,Finanzplanung,26.0,3575000.0,Monat,11458.33,-10.3,11.5,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-stat,Eingliederungshilfe stationär (§ 35a SGB VIII),36343,2029,Finanzplanung,25.0,3575000.0,Monat,11916.67,-3.8,4.0,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+EGH-stat,Eingliederungshilfe stationär (§ 35a SGB VIII),36343,2030,Finanzplanung,25.0,3575000.0,Monat,11916.67,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,658
+JV-amb,Junge Volljährige ambulant (§ 41 SGB VIII),36341,2023,Ist,20.92,269476.0,Monat,1073.44,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+JV-amb,Junge Volljährige ambulant (§ 41 SGB VIII),36341,2024,Ist,24.0,318317.0,Monat,1105.27,14.7,3.0,ungünstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+JV-amb,Junge Volljährige ambulant (§ 41 SGB VIII),36341,2025,Ergebnis,19.0,274458.0,Monat,1203.76,-20.8,8.9,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-amb,Junge Volljährige ambulant (§ 41 SGB VIII),36341,2026,Ansatz,22.0,370000.0,Monat,1401.52,15.8,16.4,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-amb,Junge Volljährige ambulant (§ 41 SGB VIII),36341,2027,Ansatz,19.0,260000.0,Monat,1140.35,-13.6,-18.6,günstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-amb,Junge Volljährige ambulant (§ 41 SGB VIII),36341,2028,Finanzplanung,19.0,310000.0,Monat,1359.65,0.0,19.2,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-amb,Junge Volljährige ambulant (§ 41 SGB VIII),36341,2029,Finanzplanung,19.0,310000.0,Monat,1359.65,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-amb,Junge Volljährige ambulant (§ 41 SGB VIII),36341,2030,Finanzplanung,19.0,310000.0,Monat,1359.65,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-stat,Junge Volljährige stationär (§ 41 SGB VIII),36341,2023,Ist,7.83,420091.0,Monat,4470.96,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+JV-stat,Junge Volljährige stationär (§ 41 SGB VIII),36341,2024,Ist,13.0,753946.0,Monat,4832.99,66.0,8.1,ungünstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+JV-stat,Junge Volljährige stationär (§ 41 SGB VIII),36341,2025,Ergebnis,15.0,908926.0,Monat,5049.59,15.4,4.5,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-stat,Junge Volljährige stationär (§ 41 SGB VIII),36341,2026,Ansatz,15.0,1315000.0,Monat,7305.56,0.0,44.7,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-stat,Junge Volljährige stationär (§ 41 SGB VIII),36341,2027,Ansatz,19.0,1565000.0,Monat,6864.04,26.7,-6.0,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-stat,Junge Volljährige stationär (§ 41 SGB VIII),36341,2028,Finanzplanung,19.0,1565000.0,Monat,6864.04,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-stat,Junge Volljährige stationär (§ 41 SGB VIII),36341,2029,Finanzplanung,19.0,1565000.0,Monat,6864.04,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-stat,Junge Volljährige stationär (§ 41 SGB VIII),36341,2030,Finanzplanung,19.0,1565000.0,Monat,6864.04,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-pfl,Junge Volljährige in Vollzeitpflege,36341,2023,Ist,11.33,171999.0,Monat,1265.07,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+JV-pfl,Junge Volljährige in Vollzeitpflege,36341,2024,Ist,11.0,162603.0,Monat,1231.84,-2.9,-2.6,günstig,günstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+JV-pfl,Junge Volljährige in Vollzeitpflege,36341,2025,Ergebnis,10.0,167560.0,Monat,1396.33,-9.1,13.4,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-pfl,Junge Volljährige in Vollzeitpflege,36341,2026,Ansatz,9.0,175000.0,Monat,1620.37,-10.0,16.0,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-pfl,Junge Volljährige in Vollzeitpflege,36341,2027,Ansatz,9.0,195000.0,Monat,1805.56,0.0,11.4,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-pfl,Junge Volljährige in Vollzeitpflege,36341,2028,Finanzplanung,9.0,205000.0,Monat,1898.15,0.0,5.1,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-pfl,Junge Volljährige in Vollzeitpflege,36341,2029,Finanzplanung,9.0,215000.0,Monat,1990.74,0.0,4.9,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+JV-pfl,Junge Volljährige in Vollzeitpflege,36341,2030,Finanzplanung,9.0,225000.0,Monat,2083.33,0.0,4.7,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,652
+IO-einr,Inobhutnahmen in Einrichtungen (§ 42 SGB VIII),36342,2023,Ist,72.0,365841.0,Inobhutnahme,5081.12,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+IO-einr,Inobhutnahmen in Einrichtungen (§ 42 SGB VIII),36342,2024,Ist,49.0,476045.0,Inobhutnahme,9715.2,-31.9,91.2,günstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+IO-einr,Inobhutnahmen in Einrichtungen (§ 42 SGB VIII),36342,2025,Ergebnis,89.0,726606.0,Inobhutnahme,8164.11,81.6,-16.0,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-einr,Inobhutnahmen in Einrichtungen (§ 42 SGB VIII),36342,2026,Ansatz,100.0,750000.0,Inobhutnahme,7500.0,12.4,-8.1,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-einr,Inobhutnahmen in Einrichtungen (§ 42 SGB VIII),36342,2027,Ansatz,100.0,900000.0,Inobhutnahme,9000.0,0.0,20.0,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-einr,Inobhutnahmen in Einrichtungen (§ 42 SGB VIII),36342,2028,Finanzplanung,100.0,900000.0,Inobhutnahme,9000.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-einr,Inobhutnahmen in Einrichtungen (§ 42 SGB VIII),36342,2029,Finanzplanung,100.0,900000.0,Inobhutnahme,9000.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-einr,Inobhutnahmen in Einrichtungen (§ 42 SGB VIII),36342,2030,Finanzplanung,100.0,900000.0,Inobhutnahme,9000.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-pfl,Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII),36342,2023,Ist,16.0,33322.0,Inobhutnahme,2082.62,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+IO-pfl,Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII),36342,2024,Ist,23.0,67037.0,Inobhutnahme,2914.65,43.8,40.0,ungünstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,81
+IO-pfl,Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII),36342,2025,Ergebnis,15.0,36203.0,Inobhutnahme,2413.53,-34.8,-17.2,günstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-pfl,Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII),36342,2026,Ansatz,16.0,50000.0,Inobhutnahme,3125.0,6.7,29.5,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-pfl,Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII),36342,2027,Ansatz,11.0,50000.0,Inobhutnahme,4545.45,-31.2,45.5,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-pfl,Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII),36342,2028,Finanzplanung,11.0,50000.0,Inobhutnahme,4545.45,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-pfl,Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII),36342,2029,Finanzplanung,11.0,50000.0,Inobhutnahme,4545.45,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+IO-pfl,Inobhutnahmen in Pflegefamilien (§ 42 SGB VIII),36342,2030,Finanzplanung,11.0,50000.0,Inobhutnahme,4545.45,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,655
+UMA-hilfe,Hilfen für unbegleitete minderjährige Ausländer (UMA),36332,2025,Ergebnis,65.0,4449506.0,Monat,5704.49,,,,,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-hilfe,Hilfen für unbegleitete minderjährige Ausländer (UMA),36332,2026,Ansatz,55.0,4180000.0,Monat,6333.33,-15.4,11.0,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-hilfe,Hilfen für unbegleitete minderjährige Ausländer (UMA),36332,2027,Ansatz,66.0,4180000.0,Monat,5277.78,20.0,-16.7,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-hilfe,Hilfen für unbegleitete minderjährige Ausländer (UMA),36332,2028,Finanzplanung,66.0,4180000.0,Monat,5277.78,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-hilfe,Hilfen für unbegleitete minderjährige Ausländer (UMA),36332,2029,Finanzplanung,66.0,4180000.0,Monat,5277.78,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-hilfe,Hilfen für unbegleitete minderjährige Ausländer (UMA),36332,2030,Finanzplanung,66.0,4180000.0,Monat,5277.78,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-io,Inobhutnahmen UMA,36332,2025,Ergebnis,12.0,496676.0,Inobhutnahme,41389.67,,,,,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-io,Inobhutnahmen UMA,36332,2026,Ansatz,25.0,540000.0,Inobhutnahme,21600.0,108.3,-47.8,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-io,Inobhutnahmen UMA,36332,2027,Ansatz,25.0,540000.0,Inobhutnahme,21600.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-io,Inobhutnahmen UMA,36332,2028,Finanzplanung,25.0,540000.0,Inobhutnahme,21600.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-io,Inobhutnahmen UMA,36332,2029,Finanzplanung,25.0,540000.0,Inobhutnahme,21600.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UMA-io,Inobhutnahmen UMA,36332,2030,Finanzplanung,25.0,540000.0,Inobhutnahme,21600.0,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,649
+UVG,Unterhaltsvorschuss,34111,2023,Ist,2487.0,8054208.87,Jahr,3238.52,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,74
+UVG,Unterhaltsvorschuss,34111,2024,Ist,2477.0,9603580.89,Jahr,3877.1,-0.4,19.7,neutral,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,74
+UVG,Unterhaltsvorschuss,34111,2025,Ergebnis,2365.0,9352500.0,Jahr,3954.55,-4.5,2.0,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,625
+UVG,Unterhaltsvorschuss,34111,2026,Ansatz,2525.0,9800000.0,Jahr,3881.19,6.8,-1.9,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,625
+UVG,Unterhaltsvorschuss,34111,2027,Ansatz,2416.6666666666665,9800000.0,Jahr,4055.17,-4.3,4.5,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,625
+UVG,Unterhaltsvorschuss,34111,2028,Finanzplanung,2458.3333333333335,10920000.0,Jahr,4442.03,1.7,9.5,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,625
+UVG,Unterhaltsvorschuss,34111,2029,Finanzplanung,2500.0,11575000.0,Jahr,4630.0,1.7,4.2,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,625
+UVG,Unterhaltsvorschuss,34111,2030,Finanzplanung,2500.0,12270000.0,Jahr,4908.0,0.0,6.0,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,625
+Kita-EB,Kita: Erstattung von Elternbeiträgen,36111,2023,Ist,1280.0,1451008.63,Jahr,1133.6,,,,,ja,2027,Vorlage,Vorbericht,HH2027_T1,76
+Kita-EB,Kita: Erstattung von Elternbeiträgen,36111,2024,Ist,1310.0,1674240.47,Jahr,1278.05,2.3,12.7,ungünstig,ungünstig,ja,2027,Vorlage,Vorbericht,HH2027_T1,76
+Kita-EB,Kita: Erstattung von Elternbeiträgen,36111,2025,Ergebnis,1371.0,1836315.0,Jahr,1339.4,4.7,4.8,ungünstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,628
+Kita-EB,Kita: Erstattung von Elternbeiträgen,36111,2026,Ansatz,1350.0,2066000.0,Jahr,1530.37,-1.5,14.3,günstig,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,628
+Kita-EB,Kita: Erstattung von Elternbeiträgen,36111,2027,Ansatz,1350.0,2316000.0,Jahr,1715.56,0.0,12.1,neutral,ungünstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,628
+Kita-EB,Kita: Erstattung von Elternbeiträgen,36111,2028,Finanzplanung,1350.0,2316000.0,Jahr,1715.56,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,628
+Kita-EB,Kita: Erstattung von Elternbeiträgen,36111,2029,Finanzplanung,1400.0,2316000.0,Jahr,1654.29,3.7,-3.6,ungünstig,günstig,ja,2027,Vorlage,Produktblatt,HH2027_T1,628
+Kita-EB,Kita: Erstattung von Elternbeiträgen,36111,2030,Finanzplanung,1400.0,2316000.0,Jahr,1654.29,0.0,0.0,neutral,neutral,ja,2027,Vorlage,Produktblatt,HH2027_T1,628

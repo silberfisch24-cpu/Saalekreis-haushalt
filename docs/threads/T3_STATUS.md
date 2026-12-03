@@ -21,6 +21,11 @@
   (Bezug vermutlich laufender Bestand 2026); Abgrenzung Personal TH 07 (11,2 Mio. EUR) vs. Amt 07 bei T4 (11,1 Mio. EUR) ergänzt. Zitate in
   `faktencheck_zitate.csv`, wörtlich gegen den Seitentext geprüft (TABELLEN T11, Abbruch bei fehlendem Zitat).
   Neue Einheit Unterhaltsvorschuss (34111); Bewertung T3 heißt jetzt Einschätzung [KI].
+- Auftrag Christian 03.12.2026 (12:27): Fälle und Aufwand je Fall je Hilfeart als Tabelle und Grafik. `zeitreihen.py` baut für
+  14 Hilfearten die Reihe Ist 2023–2024 (Vorbericht S. 74, 76, 81) und 2025–2030 (Produktblätter), schreibt
+  `out/zeitreihen_hilfearten.csv/.json`, 14 SVG-Grafiken (`out/grafiken/`) und die Blöcke in `BERICHT.md` (Abschnitte 2–6).
+  Farbe günstig/ungünstig wie im Atlas (blau/orange gestrichelt, unter 1 % neutral). Atlas-Paket additiv um `zeitreihen` erweitert.
+  Vorjahre: weitere Quelle in `QUELLEN` eintragen; Hauptreihe Ist vor Plan, neuester Plan zuerst (erst nach Freigabe, E-007).
 
 ## Ergebnisse (Dateien)
 | Datei | Inhalt |
@@ -29,6 +34,8 @@
 | `analysen/jugendhilfe/TABELLEN.md` | alle Tabellen T1–T11 mit Belegspalte (maschinell erzeugt) |
 | `analysen/jugendhilfe/faktencheck_zitate.csv` | Zitate der Verwaltung mit Seite und Faktencheck-Stufe |
 | `analysen/jugendhilfe/abfragen.sql` | benannte SQL-Abfragen auf `db/haushalt.sqlite` |
+| `analysen/jugendhilfe/zeitreihen.py` | Zeitreihen je Hilfeart, Grafiken, Blöcke im Bericht (läuft am Ende von `auswertung.py`) |
+| `analysen/jugendhilfe/out/zeitreihen_hilfearten.*`, `out/grafiken/*.svg` | Fälle und Aufwand je Fall je Hilfeart, Grafiken |
 | `analysen/jugendhilfe/auswertung.py` | Auswertung: `python3 -I analysen/jugendhilfe/auswertung.py` |
 | `analysen/jugendhilfe/out/*.csv` | Hilfearten, Zerlegung, Produkte, Vorbericht S. 81, Stellen, Befunde |
 | `analysen/jugendhilfe/out/jugendhilfe_atlas.json` | Datenpaket für die Ansicht „Schwerpunkt Jugendhilfe“ im Haushaltsatlas (T2) |

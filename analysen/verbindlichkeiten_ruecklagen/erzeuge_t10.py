@@ -480,7 +480,7 @@ def bericht_v2(d, sha, sv, v1):
              f"Investitionsprogramm 2026–2030 sind davon {mio(sv_sum)} Mio. EUR für {sum(1 for m in sv if bund(m))} Maßnahmen eingeplant, "
              f"{mio(rest)} Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Plan belegt einen Teil von "
              f"Christians These: Mindestens {len(vor26)} Maßnahmen haben vor 2026 begonnen, bei {len(ueber)} davon decken "
-             f"die Bundesmittel auch vorher veranschlagte Kosten von zusammen {mio(ueber_sum)} Mio. EUR [R], und bei "
+             f"die Bundesmittel auch vorher veranschlagte Kosten von zusammen {teur(ueber_sum)} TEUR [R], und bei "
              f"{len(voll)} Maßnahmen trägt das Sondervermögen die gesamten Kosten. Mit dem Nachtrag 2026, der die ersten "
              "Straßenbaumaßnahmen aus dem Sondervermögen brachte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR "
              "(S. 21–22, S. 110–112); einen ausdrücklichen Zusammenhang nennt der Vorbericht nicht. Dass dadurch "

@@ -1,4 +1,4 @@
-T10 Prüfungen – DB 607176e1417b – 81/81 OK
+T10 Prüfungen – DB eb99cf37294d – 282/282 OK
 
 OK   Textbeleg rl_92_stand25 (HH2027_T1 S. 92) – Stand 31.12.2025: 36.485,6 TEUR
 OK   Textbeleg rl_92_zuf (HH2027_T1 S. 92) – Zuführung Ergebnis 2025: 26.950,2 TEUR
@@ -61,6 +61,178 @@ OK   Textbeleg m_luppe (HH2027_T1 S. 34) – 1.280,0 TEUR (gesamt 2023-2027 - 1.
 OK   Textbeleg m_kt917 (HH2027_T1 S. 110) – KT Beschluss 917/26 Sondervermögen
 OK   Textbeleg zins_767 (HH2027_T1 S. 767) – 551701 - Zinsaufwendungen für 611.282,89 670.000 850.000 1.630.000 2.3
 OK   Alle SV-Zeilen der Anlage 3 einer Maßnahme zugeordnet – 13 Zeilen
+OK   Textbeleg vj_leuna_fm (HH2025_T1 S. 108) – Rahmen eines Förderprogramms geplant
+OK   Textbeleg vj_ftz_6000 (HH2026_NT1 S. 38) – 2026 ff. - 3. BA Neubau Halle N2/N3 - 6.000,0 T€
+OK   Textbeleg vj_ftz_1350 (HH2024_KF S. 102) – 2027 -3. BA Neubau Halle B - 1.350,0 T€
+OK   Textbeleg vj_funk_5200 (HH2025_T1 S. 108) – 2028/29 - Neubau Funktionsgebäude - 5.200,0 T€
+OK   Textbeleg vj_wallwitz_5500 (HH2026_NT1 S. 39) – Neubau 1-Feld Sporthalle (Gesamtkosten: 5.500,0 T€)
+OK   Textbeleg vj_wallwitz_ve (HH2024_KF S. 102) – SK "Am Petersberg" Wallwitz VE 1.800,0
+OK   Textbeleg vj_wettin_1200 (HH2026_T1 S. 115) – Kunsttrakt - 1.200,0 T€
+OK   Textbeleg vj_wettin_zuschuss (HH2026_NT1 S. 39) – Zuschuss 250,0 -950,0 0,0 0,0 0,0
+OK   Textbeleg vj_landsberg_fm (HH2026_NT1 S. 42) – FöMi für Hallenbeleuchtung 2026 erneut beantragt
+OK   Textbeleg vj_landsberg_50 (HH2025_T1 S. 112) – Anteil Sportstättenförderung 50%
+OK   Textbeleg vj_luppe_ve (HH2024_KF S. 107) – Luppe bei VE: 865,0
+OK   Textbeleg vj_gatter_zuschuss (HH2026_NT1 S. 45) – Zuschuss 553,0 447,0 0,0 0,0 0,0
+OK   Textbeleg vj_nt_leuna (HH2026_NT1 S. 22) – 99-4 21615 Q096100 01.0132 5.000.000 0 0 0 -5.000.000 SekS Leuna
+OK   Textbeleg vj_nt_kt917 (HH2026_NT1 S. 43) – KT Beschluss 917/26 Sondervermögen
+OK   Textbeleg ja23_rl (JA2023 S. 13) – 1.1 Rücklagen 115.757.481,74 119.471.824,58
+OK   Textbeleg ja23_ord (JA2023 S. 13) – 1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses 66.615.65
+OK   Textbeleg ja23_srl (JA2023 S. 13) – 1.2 Sonderrücklagen 14.352.279,38 16.039.894,18
+OK   Textbeleg ja23_jer (JA2023 S. 13) – Jahresfehlbetrag) 5.438.727,14 -1.232.562,31
+OK   Textbeleg ja23_kred (JA2023 S. 13) – 4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen 44.006.891
+OK   Textbeleg ja23_liqkr (JA2023 S. 13) – 4.3 Verbindlichkeiten aus Liquiditätskrediten 0,00 0,00
+OK   Textbeleg ja23_vb (JA2023 S. 13) – Summe: Verbindlichkeiten 61.450.092,50 61.819.608,95
+OK   Textbeleg ja23_liq (JA2023 S. 22) – Liquide Mittel 48.032.133,98 40.849.571,39
+OK   Textbeleg ja23_frei (JA2023 S. 24) – Davon stehen allerdings nur 32.881.367,80 EUR zum Haushaltsausgleich
+OK   Textbeleg ja23_finav (JA2023 S. 24) – Anlagevermögen 34.996.098,00 37.485.394,58
+OK   Textbeleg ja23_srl_entn (JA2023 S. 24) – 2.489.289,58 EUR der Sonderrücklage für Investitionen entnommen
+OK   Textbeleg ja23_srl_entn2 (JA2023 S. 25) – Entnahme aus der Sonderrücklage in Höhe von 2.489.296,58 EUR
+OK   Textbeleg ja23_kredit (JA2023 S. 25) – Kreditaufnahmen in Höhe von 4.617.800 EUR aus Kreditermächtigungen des
+OK   Textbeleg ja23_inv (JA2023 S. 25) – Im HHJ 2023 beträgt der Saldo aus der Investitionstätigkeit -8.660.144
+OK   Textbeleg ja24_rl (JA2024 S. 13) – 1.1 Rücklagen 119.471.824,58 122.122.699,47
+OK   Textbeleg ja24_ord (JA2024 S. 13) – 1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses 70.366.76
+OK   Textbeleg ja24_srl (JA2024 S. 13) – 1.2 Sonderrücklagen 16.039.894,18 12.158.909,48
+OK   Textbeleg ja24_jer (JA2024 S. 13) – Jahresfehlbetrag) -1.232.562,31 5.481.490,00
+OK   Textbeleg ja24_kred (JA2024 S. 13) – 4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen 44.897.395
+OK   Textbeleg ja24_liqkr (JA2024 S. 13) – 4.3 Verbindlichkeiten aus Liquiditätskrediten 0,00 0,00
+OK   Textbeleg ja24_vb (JA2024 S. 13) – Summe: Verbindlichkeiten 61.819.608,95 61.458.068,30
+OK   Textbeleg ja24_liq (JA2024 S. 25) – 2.4 Liquide Mittel 40.849.571,39 45.716.591,19
+OK   Textbeleg ja24_frei (JA2024 S. 26) – Davon stehen allerdings nur 31.230.976,97 EUR zum Haushaltsausgleich
+OK   Textbeleg ja24_finav (JA2024 S. 26) – Anlagevermögen 37.485.394,58 41.784.207,80
+OK   Textbeleg ja24_kredit (JA2024 S. 27) – Kreditaufnahmen in Höhe von 2.000.000 EUR aus Kreditermächtigungen des
+OK   Textbeleg ja24_srl_entn (JA2024 S. 27) – Entnahme aus der Sonderrücklage in Höhe von 4.298.813,22 EUR
+OK   Textbeleg ja24_inv (JA2024 S. 27) – Im HHJ 2024 beträgt der Saldo aus der Investitionstätigkeit -7.909.402
+OK   Textbeleg hh27_kredit25 (HH2027_T1 S. 20) – Aufnahme von einem Kommunalkredit in Höhe von 2.000,0 TEUR aus der Kre
+OK   Textbeleg nt_rz (HH2026_NT1 S. 22) – 99-4 11171 Q096100 01.0419 3.350.000 0 0 0 -3.350.000 FTZ Blösien, Neu
+OK   Textbeleg nt_fs (HH2026_NT1 S. 22) – 99-4 22118 Q096100 01.0263 2.400.000 0 0 100.000 -2.300.000 Ersatzneub
+OK   Textbeleg hh26_rz (HH2026_T1 S. 114) – 11171-Q096100-01.0419 1.400,0 3.350,0 0,0 0,0 0,0
+OK   Textbeleg hh27_rz (HH2027_T1 S. 106) – 11171-Q096100-01.0419 0,0 2.100,0 0,0 0,0 0,0 2027 - Neubau Rechenzent
+OK   Textbeleg hh27_fs (HH2027_T1 S. 108) – 22118-Q096100-01.0263 100,0 550,0 4.000,0 4.000,0 0,0 Ersatzneubau För
+OK   Textbeleg hh27_her (HH2027_T1 S. 36) – Ist 2021 Ist 2022 Ist 2023 Ist 2024 Ist 2025 Plan 2026 Plan + HER + HE
+OK   Vorjahresbeleg 01.0219 Inv (HH2024_KF S. 102) – 11171-Q096100-01.0219 0,0 0,0 0,0 250,0 1.350,0
+OK   Vorjahresbeleg 01.0219 Inv HH2024_KF: Spaltenzahl – [0.0, 0.0, 0.0, 250.0, 1350.0]
+OK   Vorjahresbeleg 01.0219 Inv (HH2025_T1 S. 108) – 11171-Q096100-01.0219 0,0 600,0 1.450,0 0,0 0,0
+OK   Vorjahresbeleg 01.0219 Inv HH2025_T1: Spaltenzahl – [0.0, 600.0, 1450.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0219 Inv (HH2026_T1 S. 114) – 11171-Q096100-01.0219 600,0 1.450,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0219 Inv HH2026_T1: Spaltenzahl – [600.0, 1450.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0219 Inv (HH2026_NT1 S. 38) – 11171-Q096100-01.0219 0,0 1.450,0 150,0 500,0 4.350,0 1.000,0
+OK   Vorjahresbeleg 01.0219 Inv HH2026_NT1: Spaltenzahl – [0.0, 1450.0, 150.0, 500.0, 4350.0, 1000.0]
+OK   Vorjahresbeleg 01.0219 SV (HH2026_NT1 S. 38) – 11171-Q234600-01.0219 0,0 150,0 500,0 4.350,0 1.000,0
+OK   Vorjahresbeleg 01.0219 SV HH2026_NT1: Spaltenzahl – [0.0, 150.0, 500.0, 4350.0, 1000.0]
+OK   Vorjahresbeleg 01.0519 Inv (HH2025_T1 S. 108) – 11171-Q096100-01.0519 0,0 0,0 0,0 2.250,0 2.600,0
+OK   Vorjahresbeleg 01.0519 Inv HH2025_T1: Spaltenzahl – [0.0, 0.0, 0.0, 2250.0, 2600.0]
+OK   Vorjahresbeleg 01.0519 Inv (HH2026_T1 S. 114) – 11171-Q096100-01.0519 0,0 0,0 2.250,0 2.600,0 2.600,0
+OK   Vorjahresbeleg 01.0519 Inv HH2026_T1: Spaltenzahl – [0.0, 0.0, 2250.0, 2600.0, 2600.0]
+OK   Vorjahresbeleg 01.0519 Inv (HH2026_NT1 S. 38) – 11171-Q096100-01.0519 0,0 0,0 0,0 300,0 1.700,0 5.450,0
+OK   Vorjahresbeleg 01.0519 Inv HH2026_NT1: Spaltenzahl – [0.0, 0.0, 0.0, 300.0, 1700.0, 5450.0]
+OK   Vorjahresbeleg 01.0519 SV (HH2026_NT1 S. 38) – 11171-Q234600-01.0519 0,0 0,0 300,0 1.700,0 5.450,0
+OK   Vorjahresbeleg 01.0519 SV HH2026_NT1: Spaltenzahl – [0.0, 0.0, 300.0, 1700.0, 5450.0]
+OK   Vorjahresbeleg 01.0132 Inv (HH2024_KF S. 102) – 21615-Q096100-01.0132 0,0 0,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0132 Inv HH2024_KF: Spaltenzahl – [0.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0132 Inv (HH2025_T1 S. 108) – 21615-Q096100-01.0132 0,0 500,0 5.000,0 2.500,0 0,0
+OK   Vorjahresbeleg 01.0132 Inv HH2025_T1: Spaltenzahl – [0.0, 500.0, 5000.0, 2500.0, 0.0]
+OK   Vorjahresbeleg 01.0132 Inv (HH2026_T1 S. 115) – 21615-Q096100-01.0132 500,0 5.000,0 2.500,0 0,0 0,0
+OK   Vorjahresbeleg 01.0132 Inv HH2026_T1: Spaltenzahl – [500.0, 5000.0, 2500.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0132 Inv (HH2026_NT1 S. 39) – 21615-Q096100-01.0132 500,0 5.000,0 0,0 825,0 6.075,0 600,0
+OK   Vorjahresbeleg 01.0132 Inv HH2026_NT1: Spaltenzahl – [500.0, 5000.0, 0.0, 825.0, 6075.0, 600.0]
+OK   Vorjahresbeleg 01.0132 SV (HH2026_NT1 S. 39) – 21615-Q234600-01.0132 0,0 150,0 1.175,0 6.075,0 600,0
+OK   Vorjahresbeleg 01.0132 SV HH2026_NT1: Spaltenzahl – [0.0, 150.0, 1175.0, 6075.0, 600.0]
+OK   Vorjahresbeleg 01.0540 Inv (HH2024_KF S. 102) – 21625-Q096100-01.0540 0,0 400,0 1.800,0 0,0 0,0
+OK   Vorjahresbeleg 01.0540 Inv HH2024_KF: Spaltenzahl – [0.0, 400.0, 1800.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0540 Inv (HH2025_T1 S. 109) – 21625-Q096100-01.0540 400,0 3.800,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0540 Inv HH2025_T1: Spaltenzahl – [400.0, 3800.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0540 Inv (HH2026_T1 S. 115) – 21625-Q096100-01.0540 3.800,0 0,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0540 Inv HH2026_T1: Spaltenzahl – [3800.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0540 Inv (HH2026_NT1 S. 39) – 21625-Q096100-01.0540 312,0 0,0 200,0 1.708,0 3.220,0 0,0
+OK   Vorjahresbeleg 01.0540 Inv HH2026_NT1: Spaltenzahl – [312.0, 0.0, 200.0, 1708.0, 3220.0, 0.0]
+OK   Vorjahresbeleg 01.0540 RE (HH2026_NT1 S. 39) – Rechnungsergebnisse VJ 60,0 21625-Q234600-01.0540
+OK   Vorjahresbeleg 01.0540 RE HH2026_NT1: Spaltenzahl – [60.0]
+OK   Vorjahresbeleg 01.0540 SV (HH2026_NT1 S. 39) – 21625-Q234600-01.0540 0,0 0,0 2.280,0 3.220,0 0,0
+OK   Vorjahresbeleg 01.0540 SV HH2026_NT1: Spaltenzahl – [0.0, 0.0, 2280.0, 3220.0, 0.0]
+OK   Vorjahresbeleg 01.0944 Inv (HH2024_KF S. 102) – 21714-Q096100-01.0944 50,0 550,0 600,0 0,0 0,0
+OK   Vorjahresbeleg 01.0944 Inv HH2024_KF: Spaltenzahl – [50.0, 550.0, 600.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0944 Inv (HH2025_T1 S. 109) – 21714-Q096100-01.0944 550,0 400,0 250,0 0,0 0,0
+OK   Vorjahresbeleg 01.0944 Inv HH2025_T1: Spaltenzahl – [550.0, 400.0, 250.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0944 Inv (HH2026_T1 S. 115) – 21714-Q096100-01.0944 400,0 250,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0944 Inv HH2026_T1: Spaltenzahl – [400.0, 250.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0944 Inv (HH2026_NT1 S. 39) – 21714-Q096100-01.0944 919,1 250,0 250,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0944 Inv HH2026_NT1: Spaltenzahl – [919.1, 250.0, 250.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0944 RE (HH2026_NT1 S. 39) – Rechnungsergebnisse VJ 30,9 21714-Q234600-01.0944
+OK   Vorjahresbeleg 01.0944 RE HH2026_NT1: Spaltenzahl – [30.9]
+OK   Vorjahresbeleg 01.0944 SV (HH2026_NT1 S. 39) – 21714-Q234600-01.0944 0,0 1.200,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0944 SV HH2026_NT1: Spaltenzahl – [0.0, 1200.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0260 Inv (HH2024_KF S. 105) – 42415-Q096100-01.0260 30,0 80,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0260 Inv HH2024_KF: Spaltenzahl – [30.0, 80.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0260 Inv (HH2025_T1 S. 112) – 42415-Q096100-01.0260 80,0 262,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0260 Inv HH2025_T1: Spaltenzahl – [80.0, 262.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0260 Inv (HH2026_T1 S. 118) – 42415-Q096100-01.0260 262,0 0,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0260 Inv HH2026_T1: Spaltenzahl – [262.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 01.0260 Inv (HH2026_NT1 S. 42) – 42415-Q096100-01.0260 325,9 0,0 0,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 01.0260 Inv HH2026_NT1: Spaltenzahl – [325.9, 0.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0002 Erh (HH2025_T1 S. 105) – 522100 K 2064 0,0 150,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0002 Erh HH2025_T1: Spaltenzahl – [0.0, 150.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0002 Erh (HH2026_T1 S. 110) – 02.0002 K 2064 dOB Kütten-Kreisgrenze 522100 150,0 0,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0002 Erh HH2026_T1: Spaltenzahl – [150.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0002 Inv (HH2026_NT1 S. 43) – 54211.02.0002 K 2064 Kütten 096200 150,0 0,0 865,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0002 Inv HH2026_NT1: Spaltenzahl – [150.0, 0.0, 865.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0002 SV (HH2026_NT1 S. 43) – 234600 Zuwendungen Sondervermögen Infrastruktur 0,0 0,0 500,0 0,0 0,0 
+OK   Vorjahresbeleg 02.0002 SV HH2026_NT1: Spaltenzahl – [0.0, 0.0, 500.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0003 Erh (HH2026_NT1 S. 35) – 02.0003 K 2065 K2065 Sanierung nördl. Möhstinsdorf 9,7 0,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0003 Erh HH2026_NT1: Spaltenzahl – [9.7, 0.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0003 Inv (HH2026_NT1 S. 43) – 54211.02.0003 K 2065 Möhstinsdorf 096200 20,4 0,0 1.082,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0003 Inv HH2026_NT1: Spaltenzahl – [20.4, 0.0, 1082.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0007 Erh (HH2026_T1 S. 110) – 02.0007 K 2110 Teilinstandsetzung Fahrbahn 522100 (Ersatz Großpflaster
+OK   Vorjahresbeleg 02.0007 Erh HH2026_T1: Spaltenzahl – [0.0, 167.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0007 Erh (HH2026_NT1 S. 35) – 02.0007 K 2110 Teilinstandsetzung Fahrbahn 34,9 167,0 167,0 0,0 0,0 0,
+OK   Vorjahresbeleg 02.0007 Erh HH2026_NT1: Spaltenzahl – [34.9, 167.0, 167.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0007 Inv (HH2026_NT1 S. 43) – 54211.02.0007 K 2110 Domnitz FS 096200 36,4 0,0 1.000,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0007 Inv HH2026_NT1: Spaltenzahl – [36.4, 0.0, 1000.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0047 Erh (HH2024_KF S. 100) – 02.0047 K 2149 Deckensanierung 522100 2027: BW 020 bis Abzweig nach Hö
+OK   Vorjahresbeleg 02.0047 Erh HH2024_KF: Spaltenzahl – [0.0, 0.0, 0.0, 0.0, 240.0]
+OK   Vorjahresbeleg 02.0047 Erh (HH2025_T1 S. 106) – FS LK-Grenze MSH bis L 164 0,0 920,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0047 Erh HH2025_T1: Spaltenzahl – [0.0, 920.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0047 Erh (HH2026_T1 S. 111) – FS LK-Grenze MSH bis L 164 920,0 0,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0047 Erh HH2026_T1: Spaltenzahl – [920.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0047 Erh (HH2026_NT1 S. 36) – 02.0047 K 2149 Deckensanierung FS LK-Grenze MSH Rollsdorf-LK-Grenze be
+OK   Vorjahresbeleg 02.0047 Erh HH2026_NT1: Spaltenzahl – [606.3, 0.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0047 Inv (HH2026_NT1 S. 44) – 54211.02.0047 K 2149 Etzdorf 096200 150,0 0,0 800,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0047 Inv HH2026_NT1: Spaltenzahl – [150.0, 0.0, 800.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0048 Erh (HH2026_T1 S. 111) – 02.0048 K 2150 Deckensanierung 522100 BAB 143 - L 173 0,0 550,0 0,0 0,
+OK   Vorjahresbeleg 02.0048 Erh HH2026_T1: Spaltenzahl – [0.0, 550.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0048 Erh (HH2026_NT1 S. 36) – 02.0048 K 2150 Deckensanierung 94,2 550,0 550,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0048 Erh HH2026_NT1: Spaltenzahl – [94.2, 550.0, 550.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0048 Inv (HH2026_NT1 S. 44) – 54211.02.0048 K 2150 Holleben 096200 18,7 0,0 1.645,3 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0048 Inv HH2026_NT1: Spaltenzahl – [18.7, 0.0, 1645.3, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0082 Erh (HH2025_T1 S. 107) – 02.0082 K 2272 Deckensanierung 522100 B 180 - Gatterstädt 0,0 380,0 0,
+OK   Vorjahresbeleg 02.0082 Erh HH2025_T1: Spaltenzahl – [0.0, 380.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0082 Erh (HH2026_T1 S. 112) – 02.0082 K 2272 Deckensanierung 522100 B 180 - Gatterstädt 380,0 0,0 0,
+OK   Vorjahresbeleg 02.0082 Erh HH2026_T1: Spaltenzahl – [380.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0082 Inv (HH2026_T1 S. 120) – 54211.02.0082 K 2272 B 180 - Gatterstädt - LK-Grenze MSH 096200(Richtu
+OK   Vorjahresbeleg 02.0082 Inv HH2026_T1: Spaltenzahl – [0.0, 553.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0082 Inv (HH2026_NT1 S. 45) – 096200 0,0 553,0 1.000,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 02.0082 Inv HH2026_NT1: Spaltenzahl – [0.0, 553.0, 1000.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 02.0082 SV (HH2026_NT1 S. 45) – 234600 Zuwendungen Sondervermögen Infrastruktur 0,0 0,0 553,0 0,0 0,0 
+OK   Vorjahresbeleg 02.0082 SV HH2026_NT1: Spaltenzahl – [0.0, 0.0, 553.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 03.0030 Inv (HH2024_KF S. 107) – 03.0030 67,0 30,0 865,0 0,0 0,0
+OK   Vorjahresbeleg 03.0030 Inv HH2024_KF: Spaltenzahl – [67.0, 30.0, 865.0, 0.0, 0.0]
+OK   Vorjahresbeleg 03.0030 Inv (HH2025_T1 S. 114) – 096200 Luppenau/Tragarth 30,0 1.280,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 03.0030 Inv HH2025_T1: Spaltenzahl – [30.0, 1280.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 03.0030 Inv (HH2026_T1 S. 120) – 096200Luppenau/Tragarth 1.280,0 0,0 0,0 0,0 0,0
+OK   Vorjahresbeleg 03.0030 Inv HH2026_T1: Spaltenzahl – [1280.0, 0.0, 0.0, 0.0, 0.0]
+OK   Vorjahresbeleg 03.0030 Inv (HH2026_NT1 S. 45) – 096200 Luppenau/Tragarth 122,4 0,0 0,0 1.280,0 0,0 0,0
+OK   Vorjahresbeleg 03.0030 Inv HH2026_NT1: Spaltenzahl – [122.4, 0.0, 0.0, 1280.0, 0.0, 0.0]
+OK   Vorjahresbeleg 03.0030 SV (HH2026_NT1 S. 45) – 234600 Zuwendungen Sondervermögen Infrastruktur 0,0 0,0 0,0 1.280,0 0,
+OK   Vorjahresbeleg 03.0030 SV HH2026_NT1: Spaltenzahl – [0.0, 0.0, 0.0, 1280.0, 0.0, 0.0]
+OK   01.0519 steht nicht in HH2024_KF (Anlagen S. 96–108)
+OK   02.0002 steht nicht in HH2024_KF (Anlagen S. 96–108)
+OK   02.0003 steht nicht in HH2024_KF (Anlagen S. 96–108)
+OK   02.0003 steht nicht in HH2025_T1 (Anlagen S. 103–115)
+OK   02.0003 steht nicht in HH2026_T1 (Anlagen S. 108–120)
+OK   02.0007 steht nicht in HH2024_KF (Anlagen S. 96–108)
+OK   02.0007 steht nicht in HH2025_T1 (Anlagen S. 103–115)
+OK   02.0048 steht nicht in HH2024_KF (Anlagen S. 96–108)
+OK   02.0048 steht nicht in HH2025_T1 (Anlagen S. 103–115)
+OK   02.0082 steht nicht in HH2024_KF (Anlagen S. 96–108)
 OK   Schuldenstand 2027 = 38.878,1 + 11.745,5 − 3.300,0 = 47.323,6 (S. 36)
 OK   Schuldenstand 2030 fortgeschrieben = 69.292,6 (S. 94) – 69.292,6
 OK   Neuverschuldung 2025–2030 = 27.184,5 (S. 94)
@@ -73,6 +245,24 @@ OK   Sonderrücklage S. 769 = S. 92 (24.638,3 / 2.168,2)
 OK   Jahresüberschuss 2025 (S. 22) = Zuführung Rücklage 26.950,2 + Sonderrücklage 1.746,8 (S. 92) – Rundungsdifferenz < 0,1 TEUR
 OK   Zuwachs Pos. 1.2.1 (S. 769) = 22.788,2 + 1.428,7 − 1.746,8 = 22.470,1 – 22.470,1
 OK   Ordentliche Rücklage S. 769 ≠ S. 92 (offener Widerspruch P-24, nur ausgewiesen)
+OK   JA 2024 Vorjahresspalte = JA 2023 (rl) – 119.471.824,58
+OK   JA 2024 Vorjahresspalte = JA 2023 (ord) – 70.366.762,38
+OK   JA 2024 Vorjahresspalte = JA 2023 (srl) – 16.039.894,18
+OK   JA 2024 Vorjahresspalte = JA 2023 (jer) – −1.232.562,31
+OK   JA 2024 Vorjahresspalte = JA 2023 (kred) – 44.897.395,79
+OK   JA 2024 Vorjahresspalte = JA 2023 (vb) – 61.819.608,95
+OK   JA 2024 Vorjahresspalte = JA 2023 (liq) – 40.849.571,39
+OK   JA 2024 Vorjahresspalte = JA 2023 (finav) – 37.485.394,58
+OK   Ordentliche Rücklage 2023 = frei verfügbar + Gegenkonto Finanzierung Anlagevermögen (JA)
+OK   Ordentliche Rücklage 2024 = frei verfügbar + Gegenkonto Finanzierung Anlagevermögen (JA)
+OK   Freie ordentliche Rücklage 2022–2024 (JA) = Zeile „Rücklagen“ S. 22
+OK   Sonderrücklage 2022–2024 (JA) = S. 22
+OK   Jahresergebnis 2022–2024 (JA) = S. 22
+OK   Investitionskredite Bilanz 2023 = Vorjahr + Aufnahme − Tilgung (S. 36), Abweichung < 0,1 TEUR
+OK   Investitionskredite Bilanz 2024 = Vorjahr + Aufnahme − Tilgung (S. 36), Abweichung < 0,1 TEUR
+OK   S. 36 minus Bilanz 2022 = Kreditaufnahme 2023 aus Ermächtigung 2022 (4.617,8 TEUR)
+OK   S. 36 minus Bilanz 2023 = Aufnahmen 2024 und 2025 aus Ermächtigung 2023 (2 × 2.000,0 TEUR)
+OK   S. 36 minus Bilanz 2024 = 2.000,0 TEUR (2025 aufgenommen, Ermächtigung 2023, S. 20)
 OK   Finanzplan Zeile 25 2027 = 12.018,0 TEUR (S. 121)
 OK   SV Hochbau 2027 (Bundesanteil) = 4.255,0 TEUR (S. 31)
 OK   SV Tiefbau je Jahr = Summenzeile 234600 (S. 112)
@@ -81,3 +271,14 @@ OK   Durchschnitt Investitionsauszahlungen 2025–2030 = 24.884,7 TEUR (S. 93) �
 OK   Transferaufwendungen 2026 = 198,1 und 2030 = 216,5 Mio. EUR (S. 120)
 OK   Vor 2026 veranschlagte Kosten aus SV gedeckt (Leuna + Wettin) = 1.450,0 TEUR
 OK   Wallwitz: SV über Auszahlungen 2026–2030 = 372,0 TEUR, Auszahlung 2029 = 0
+OK   01.0132: SV minus Auszahlungen 2026–2030 (HH 2027) = HHR VJ + Rechnungsergebnis VJ (NT 2026) – 500,0 = 500,0 + 0,0
+OK   01.0540: SV minus Auszahlungen 2026–2030 (HH 2027) = HHR VJ + Rechnungsergebnis VJ (NT 2026) – 372,0 = 312,0 + 60,0
+OK   01.0944: SV minus Auszahlungen 2026–2030 (HH 2027) = HHR VJ + Rechnungsergebnis VJ (NT 2026) – 950,0 = 919,1 + 30,9
+OK   01.0219: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 150,0
+OK   01.0519: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 0,0
+OK   01.0132: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 150,0
+OK   01.0540: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 0,0
+OK   01.0944: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 1.200,0
+OK   02.0002: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 500,0
+OK   02.0082: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 553,0
+OK   03.0030: Sondervermögen 2027 im Nachtrag 2026 = HH 2027 – 1.280,0

@@ -1,0 +1,151 @@
+dokument_id,budget_kz,budget_bez,produkt_nr,bezeichnung,seite_von,seite_bis
+HH2025_T1,01,Verwaltungssteuerung,11111,"Verwaltungssteuerung, Kreistag",286,288
+HH2025_T1,01,Verwaltungssteuerung,11112,Beschäftigtenvertretung,289,291
+HH2025_T1,01,Verwaltungssteuerung,11114,Demografiebeauftragter,292,294
+HH2025_T1,01,Verwaltungssteuerung,11122,Rechnungsprüfung,295,298
+HH2025_T1,01,Verwaltungssteuerung,11163,Datenschutz,299,300
+HH2025_T1,01,Verwaltungssteuerung,11164,Stabsstelle für Informationssicherheit und Informationsfreiheit,301,302
+HH2025_T1,01,Verwaltungssteuerung,11183,Kommunikation/Öffentlichkeitsarbeit,303,305
+HH2025_T1,01,Verwaltungssteuerung,57311,Wirtschaftliche Unternehmen,306,307
+HH2025_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11121,Finanzmanagement,312,314
+HH2025_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11132,Vergabestelle,315,316
+HH2025_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11141,Personalmanagement,317,319
+HH2025_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11142,Rechtsangelegenheiten,320,322
+HH2025_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11151,Kommunalaufsicht,323,325
+HH2025_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11161,Informationsverarbeitung,326,328
+HH2025_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11162,Organisation/Controlling,329,331
+HH2025_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",12121,Wahlen,332,334
+HH2025_T1,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",51151,Grundstücksneuordnung und grundstücksbezogene,335,337
+HH2025_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12211,Öffentliche Ordnungsangelegenheiten und Gewerbewesen,342,344
+HH2025_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12212,"Jagd- und Fischereiwesen, Waffen",345,347
+HH2025_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12251,Angelegenheiten des Straßenverkehrs,348,350
+HH2025_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12261,"Fahrerlaubnisse, Kfz-Angelegenheiten",351,353
+HH2025_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12271,Personenstand,354,356
+HH2025_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12621,Brandschutz,357,360
+HH2025_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12711,Rettungsdienst,361,363
+HH2025_T1,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12811,Katastrophenschutz,364,366
+HH2025_T1,04,Schulen und Sport,21611,"Sekundarschule ""Quer-Bunt"" - teilweise gebundene",372,375
+HH2025_T1,04,Schulen und Sport,21612,"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule",376,378
+HH2025_T1,04,Schulen und Sport,21613,"Sekundarschule ""Saale-Elster-Auen"" Schkopau",379,381
+HH2025_T1,04,Schulen und Sport,21615,"Sekundarschule ""August Bebel""",382,385
+HH2025_T1,04,Schulen und Sport,21616,Sekundarschule Unteres Geiseltal,386,389
+HH2025_T1,04,Schulen und Sport,21619,"Sekundarschule ""Johann Wolfgang von Goethe"" - offene",390,392
+HH2025_T1,04,Schulen und Sport,21620,"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule",393,395
+HH2025_T1,04,Schulen und Sport,21621,"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule",396,398
+HH2025_T1,04,Schulen und Sport,21622,"Sekundarschule ""An der Doppelkapelle"" - teilgebundene",399,401
+HH2025_T1,04,Schulen und Sport,21623,"Sekundarschule ""Würdetal"" Teutschenthal (ab 2024 im Produkt",402,404
+HH2025_T1,04,Schulen und Sport,21624,"Sekundarschule ""An der Weinstraße"" - teilweise gebundene",405,408
+HH2025_T1,04,Schulen und Sport,21625,"Sekundarschule ""Am Petersberg"" - vollständig gebundene",409,411
+HH2025_T1,04,Schulen und Sport,21711,"Gymnasium ""J. G. Herder""",412,414
+HH2025_T1,04,Schulen und Sport,21712,Domgymnasium - offene Ganztagsschule,415,417
+HH2025_T1,04,Schulen und Sport,21713,Burgstadt Gymnasium Querfurt,418,420
+HH2025_T1,04,Schulen und Sport,21714,Burg-Gymnasium Wettin,421,424
+HH2025_T1,04,Schulen und Sport,21715,Gymnasium Landsberg - teilweise gebundene Ganztagsschule,425,427
+HH2025_T1,04,Schulen und Sport,21911,Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -,428,430
+HH2025_T1,04,Schulen und Sport,21912,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -",431,433
+HH2025_T1,04,Schulen und Sport,21913,"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule",434,437
+HH2025_T1,04,Schulen und Sport,21914,"Gemeinschaftsschule ""Würdetal"" Teutschenthal",438,440
+HH2025_T1,04,Schulen und Sport,22111,Schule am Südpark Förderschule (L),441,443
+HH2025_T1,04,Schulen und Sport,22116,"Förderschule ""Heinrich Kielhorn"" Großkayna",444,446
+HH2025_T1,04,Schulen und Sport,22117,Regenbogenschule Landsberg,447,450
+HH2025_T1,04,Schulen und Sport,22118,GB Schule Merseburg/ Mücheln,451,453
+HH2025_T1,04,Schulen und Sport,23111,Berufsbildende Schulen des Landkreises Saalekreis,454,456
+HH2025_T1,04,Schulen und Sport,24111,Schülerbeförderung,457,459
+HH2025_T1,04,Schulen und Sport,24211,Ausbildungsförderung,460,462
+HH2025_T1,04,Schulen und Sport,24321,Zentrale schulbezogene Leistungen,463,466
+HH2025_T1,04,Schulen und Sport,24322,IT Schulen/Medienzentrum,467,469
+HH2025_T1,04,Schulen und Sport,26311,"Kreismusikschule ""Johann Joachim Quantz"" Merseburg",470,472
+HH2025_T1,04,Schulen und Sport,26312,"Kreismusikschule ""Johann Joachim Quantz"" Außenstelle",473,476
+HH2025_T1,04,Schulen und Sport,26313,"Kreismusikschule ""Carl Loewe"" Halle",477,479
+HH2025_T1,04,Schulen und Sport,27111,Kreisvolkshochschule Saalekreis,480,483
+HH2025_T1,04,Schulen und Sport,36711,Schülerwohnheim Leuna,484,486
+HH2025_T1,04,Schulen und Sport,36712,Schülerwohnheim Burg Wettin,487,489
+HH2025_T1,04,Schulen und Sport,42411,Merseburger Rischmühlen-Halle,490,492
+HH2025_T1,04,Schulen und Sport,42412,Mehrzweckhalle Querfurt,493,495
+HH2025_T1,04,Schulen und Sport,42413,Turnhalle Dürerstraße Merseburg,496,498
+HH2025_T1,04,Schulen und Sport,42414,Sporthalle Wettin,499,501
+HH2025_T1,04,Schulen und Sport,42415,Sporthalle Landsberg,502,504
+HH2025_T1,04,Schulen und Sport,42416,Zweifeldsporthalle Bad Dürrenberg,505,507
+HH2025_T1,05,Kultur,25211,Kulturhistorisches Museum Schloss Merseburg,512,515
+HH2025_T1,05,Kultur,25212,Burg Querfurt,516,519
+HH2025_T1,05,Kultur,25213,Kreisbauernmuseum,520,522
+HH2025_T1,05,Kultur,28121,Kulturförderung,523,525
+HH2025_T1,05,Kultur,42111,Förderung des Sports,526,527
+HH2025_T1,05,Kultur,53611,Breitband,528,529
+HH2025_T1,05,Kultur,57111,Wirtschaftsförderung,530,532
+HH2025_T1,05,Kultur,57511,Tourismus,533,535
+HH2025_T1,06,Soziales,12272,Staatsangehörigkeitsangelegenheiten,542,544
+HH2025_T1,06,Soziales,12281,Aufenthalt von Ausländern,545,547
+HH2025_T1,06,Soziales,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),548,551
+HH2025_T1,06,Soziales,31121,Hilfe zur Pflege (7. Kap. SGB XII),552,554
+HH2025_T1,06,Soziales,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),555,557
+HH2025_T1,06,Soziales,31151,Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und,558,560
+HH2025_T1,06,Soziales,31161,Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.,561,564
+HH2025_T1,06,Soziales,31211,Leistungen für Unterkunft und Heizung,565,567
+HH2025_T1,06,Soziales,31221,Eingliederungsleistungen,568,569
+HH2025_T1,06,Soziales,31231,Einmalige Leistungen,570,571
+HH2025_T1,06,Soziales,31241,Arbeitslosengeld II (ohne KdU)/Optionsgemeinde,572,573
+HH2025_T1,06,Soziales,31251,Eingliederungsleistungen/Optionsgemeinde,574,575
+HH2025_T1,06,Soziales,31261,Leistungen für Bildung und Teilhabe nach § 28 SGB II,576,577
+HH2025_T1,06,Soziales,31311,Leistungen in besonderen Fällen nach § 2 AsylbLG,578,581
+HH2025_T1,06,Soziales,31321,Grundleistungen nach § 3 AsylbLG,582,585
+HH2025_T1,06,Soziales,31322,ZAST Grundleistungen nach § 3 AsylbLG - notwendiger,586,587
+HH2025_T1,06,Soziales,31331,"Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4",588,590
+HH2025_T1,06,Soziales,31332,"ZAST Leistungen bei Krankheit, Schwangerschaft und Geburt",591,592
+HH2025_T1,06,Soziales,31341,Arbeitsangelegenheiten nach § 5 AsylbLG,593,594
+HH2025_T1,06,Soziales,31342,ZAST Arbeitsangelegenheiten nach § 5 AsylbLG,595,596
+HH2025_T1,06,Soziales,31351,Sonstige Leistungen nach § 6 AsylbLG,597,599
+HH2025_T1,06,Soziales,31352,ZAST Sonstige Leistungen nach § 6 AsylbLG,600,601
+HH2025_T1,06,Soziales,31411,Eingliederungshilfe nach SGB IX,602,604
+HH2025_T1,06,Soziales,31551,Unterbringung Kriegsflüchtlinge Ukraine - Merseburger,605,606
+HH2025_T1,06,Soziales,31552,Unterbringung Kriegsflüchtlinge Ukraine - Gebäudewirtschaft,607,608
+HH2025_T1,06,Soziales,33111,Förderung von Trägern der Wohlfahrtspflege: laufende,609,611
+HH2025_T1,06,Soziales,34311,Betreuungsleistungen,612,614
+HH2025_T1,06,Soziales,34411,Hilfen für politische Häftlinge,615,616
+HH2025_T1,06,Soziales,34511,Leistungen für Bildung und Teilhabe nach BKGG,617,619
+HH2025_T1,06,Soziales,34611,Wohngeld,620,622
+HH2025_T1,06,Soziales,35171,Sonstige soziale Angelegenheiten - Schuldnerberatung,623,625
+HH2025_T1,06,Soziales,35172,Stabstelle Soziale Steuerung,626,628
+HH2025_T1,06,Soziales,54711,ÖPNV,629,631
+HH2025_T1,07,Jugend,34111,Unterhaltsvorschussleistungen,637,639
+HH2025_T1,07,Jugend,36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,640,643
+HH2025_T1,07,Jugend,36231,Internationale Jugendarbeit,644,646
+HH2025_T1,07,Jugend,36251,Sonstige Jugendarbeit,647,649
+HH2025_T1,07,Jugend,36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",650,653
+HH2025_T1,07,Jugend,36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",654,656
+HH2025_T1,07,Jugend,36331,Hilfen zur Erziehung,657,660
+HH2025_T1,07,Jugend,36332,Hilfen für unbegleitete minderjährige Flüchtlinge,661,663
+HH2025_T1,07,Jugend,36341,"Hilfen für junge Volljährige, Inobhutnahme",664,666
+HH2025_T1,07,Jugend,36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",667,669
+HH2025_T1,07,Jugend,36343,Eingliederungshilfe für seelisch behinderte Kinder und,670,672
+HH2025_T1,07,Jugend,36351,Beistandschaft,673,675
+HH2025_T1,07,Jugend,36352,Adoptionsvermittlung,676,677
+HH2025_T1,07,Jugend,36353,Jugendgerichtshilfen,678,679
+HH2025_T1,07,Jugend,36354,"Amtspflegschaft, Amtsvormundschaft",680,682
+HH2025_T1,07,Jugend,36371,Bundeselterngeld,683,685
+HH2025_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",12231,Lebensmittelüberwachung,690,692
+HH2025_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",12232,Schlachttier- und Fleischuntersuchung,693,695
+HH2025_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",12241,Tierseuchenbekämpfung und Tierschutz,696,698
+HH2025_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41411,Gesundheitsförderung,699,703
+HH2025_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41431,Gesundheitshilfe,704,708
+HH2025_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41441,Gesundheitsschutz,709,711
+HH2025_T1,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41442,Impfzentrum,712,714
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",11131,Zentrale Dienste,719,721
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",11171,Immobilienmanagement,722,725
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",11172,Hochbaumanagement,726,728
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",11182,Bürgerinformationsdienste,729,731
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",12622,Brandsicherheitsschauen/-schutzprüfung,732,733
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",51111,Räumliche Planung,734,735
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",52111,Aufgaben der Bauordnung und Bauaufsicht,736,738
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",52211,Wohnungsbauförderung,739,740
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",52311,Denkmalschutz und Denkmalpflege,741,743
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",53710,Abfallwirtschaft,744,747
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",53711,BgA duale Systeme,748,750
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",54211,Bau und Unterhaltung der Kreisstraßen,751,753
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",55211,Öffentliche Gewässer / Wasserbauliche Anlagen,754,756
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",55411,Naturschutz und Landschaftspflege,757,759
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",55511,Land- und Forstwirtschaft,760,762
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",56141,Immissionsschutz,763,765
+HH2025_T1,09,"Räumliche Planung, Bauen und Umwelt",56151,"Altlastbedingte Gefahren, Bodenschutz und Abfall",766,768
+HH2025_T1,10,Zentrale Finanzleistungen,61111,"Steuern, allgemeine Zuweisungen, allgemeine Umlagen",772,773
+HH2025_T1,10,Zentrale Finanzleistungen,61211,Sonstige allgemeine Finanzwirtschaft,774,775

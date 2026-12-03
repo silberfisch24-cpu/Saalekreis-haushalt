@@ -1,0 +1,21 @@
+OK 2023 Bilanz 31.12.2022: Summe AKTIVA = Summe PASSIVA: 343878392.03 / 343878392.03
+OK 2023 Bilanz 31.12.2023: Summe AKTIVA = Summe PASSIVA: 348327340.06 / 348327340.06
+OK 2023 Ergebnisrechnung Plan: Erträge − Aufwendungen = Ergebnis: 399412600.0 − 417167800.0 = -17755200.0
+OK 2023 Ergebnisrechnung Ergebnis: Erträge − Aufwendungen = Ergebnis: 394501991.91 − 395734554.22 = -1232562.31
+OK 2023 Finanzrechnung Laufende Verwaltungstätigkeit Plan: Ein − Aus = Saldo: 389109100.0 − 400607100.0 = -11498000.0
+OK 2023 Finanzrechnung Laufende Verwaltungstätigkeit Ist: Ein − Aus = Saldo: 382338359.1 − 381836890.39 = 501468.71
+OK 2023 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 7135200.0 − 14980500.0 = -7845300.0
+OK 2023 Finanzrechnung Investitionstätigkeit Ist: Ein − Aus = Saldo: 12051547.19 − 20711692.08 = -8660144.89
+OK 2023 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 4248000.0 − 4492800.0 = -244800.0
+OK 2023 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 4950584.51 − 3902438.2 = 1048146.31
+OK 2024 Bilanz 31.12.2023: Summe AKTIVA = Summe PASSIVA: 348327340.06 / 348327340.06
+OK 2024 Bilanz 31.12.2024: Summe AKTIVA = Summe PASSIVA: 390098624.55 / 390098624.55
+OK 2024 Bilanz: Vorjahresspalte = Bilanz 2023: 69 Positionen, Abweichungen []
+OK 2024 Ergebnisrechnung Plan: Erträge − Aufwendungen = Ergebnis: 427657200.0 − 429768400.0 = -2111200.0
+OK 2024 Ergebnisrechnung Ergebnis: Erträge − Aufwendungen = Ergebnis: 439396776.97 − 433915286.97 = 5481490.0
+OK 2024 Finanzrechnung Laufende Verwaltungstätigkeit Plan: Ein − Aus = Saldo: 417510900.0 − 413768600.0 = 3742300.0
+OK 2024 Finanzrechnung Laufende Verwaltungstätigkeit Ist: Ein − Aus = Saldo: 425433614.46 − 413231438.7 = 12202175.76
+OK 2024 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 13512100.0 − 23743500.0 = -10231400.0
+OK 2024 Finanzrechnung Investitionstätigkeit Ist: Ein − Aus = Saldo: 12726823.25 − 20636225.43 = -7909402.18
+OK 2024 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 2320000.0 − 4095000.0 = -1775000.0
+OK 2024 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 5255396.12 − 4715924.07 = 539472.05

@@ -116,3 +116,63 @@ B114,Kreisumlage Braunsbedra (Plan lt. Stadt Braunsbedra),2029,4472300,EUR,EXT_B
 B115,"Kreisumlage Teutschenthal, Salzatal, Petersberg, VG Weida-Land (6 Gemeinden) (Planung Kreis, Summe)",2027,21046045,EUR,HH2027_ANL3,3,Rechnung,6.812.165 + 4.972.253 + 4.731.131 + 506.119 + 1.683.031 + 283.775 + 1.004.603 + 473.416 + 579.552 EUR
 B116,"Kreisumlage Kabelsketal, Mücheln (Planung Kreis, Summe)",2027,10288214,EUR,HH2027_ANL3,3,Rechnung,6.893.919 + 3.394.295 EUR
 B117,Kreisumlage Bad Lauchstädt (Planung Kreis),2027,4334001,EUR,HH2027_ANL3,3,Fakt,Tabelle je Gemeinde
+B118,Kreisumlage gesamt (Festsetzung),2019,99664136,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,26,Fakt,Summenzeile Tabelle je Gemeinde; = Summe der 20 Gemeinden
+B119,Kreisumlage gesamt (Festsetzung),2020,96549067,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,26,Fakt,Summenzeile Tabelle je Gemeinde; = Summe der 20 Gemeinden
+B120,Kreisumlage gesamt (Festsetzung),2021,94055482,EUR,raw/text/2023_plan.txt (Teilextrakt),25,Fakt,Summenzeile Tabelle je Gemeinde; = Summe der 20 Gemeinden
+B121,Kreisumlage gesamt (Festsetzung),2022,101240756,EUR,raw/text/2023_plan.txt (Teilextrakt),25,Fakt,Summenzeile Tabelle je Gemeinde; = Summe der 20 Gemeinden
+B122,Kreisumlage gesamt (Festsetzung),2023,92870756,EUR,REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,Summenzeile Tabelle je Gemeinde; = Summe der 20 Gemeinden
+B123,Kreisumlage gesamt (Festsetzung),2024,107851246,EUR,REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,Summenzeile Tabelle je Gemeinde; = Summe der 20 Gemeinden
+B124,Kreisumlage gesamt (Festsetzung),2025,177070329,EUR,REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,Summenzeile Tabelle je Gemeinde; = Summe der 20 Gemeinden
+B125,Kreisumlage Leuna (Festsetzung),2019,29660901,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,26,Fakt,Tabelle je Gemeinde
+B126,Kreisumlage Leuna (Festsetzung),2020,25664057,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,26,Fakt,Tabelle je Gemeinde
+B127,Kreisumlage Leuna (Festsetzung),2021,21535545,EUR,raw/text/2023_plan.txt (Teilextrakt),25,Fakt,Tabelle je Gemeinde
+B128,Kreisumlage Leuna (Festsetzung),2022,26829862,EUR,raw/text/2023_plan.txt (Teilextrakt),25,Fakt,Tabelle je Gemeinde
+B129,Kreisumlage Leuna (Festsetzung),2023,10109717,EUR,REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,Tabelle je Gemeinde
+B130,Kreisumlage Leuna (Festsetzung),2024,28522917,EUR,REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,Tabelle je Gemeinde
+B131,Kreisumlage Leuna (Festsetzung),2025,85911386,EUR,REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,Tabelle je Gemeinde
+B132,Umlagegrundlage SKZ Gewerbesteuer (alle Gemeinden),2019,119654289,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,25,Fakt,festgesetzte SKZ des Umlagejahres (Steuerkraft t-2)
+B133,Umlagegrundlage Schlüsselzuweisungen (alle Gemeinden),2019,23772945,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,25,Fakt,SZW des Vorjahres
+B134,Umlagegrundlagen gesamt,2019,232569349,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,25,Fakt,
+B135,Umlagegrundlage SKZ Gewerbesteuer (alle Gemeinden),2020,109086796,EUR,raw/text/2022_plan.txt (Teilextrakt),28,Fakt,festgesetzte SKZ des Umlagejahres (Steuerkraft t-2)
+B136,Umlagegrundlage Schlüsselzuweisungen (alle Gemeinden),2020,22585931,EUR,raw/text/2022_plan.txt (Teilextrakt),28,Fakt,SZW des Vorjahres
+B137,Umlagegrundlagen gesamt,2020,225944692,EUR,raw/text/2022_plan.txt (Teilextrakt),28,Fakt,
+B138,Umlagegrundlage SKZ Gewerbesteuer (alle Gemeinden),2021,99508573,EUR,raw/text/2023_plan.txt (Teilextrakt),24,Fakt,festgesetzte SKZ des Umlagejahres (Steuerkraft t-2)
+B139,Umlagegrundlage Schlüsselzuweisungen (alle Gemeinden),2021,22605801,EUR,raw/text/2023_plan.txt (Teilextrakt),24,Fakt,SZW des Vorjahres
+B140,Umlagegrundlagen gesamt,2021,220798180,EUR,raw/text/2023_plan.txt (Teilextrakt),24,Fakt,
+B141,Umlagegrundlage SKZ Gewerbesteuer (alle Gemeinden),2022,113934606,EUR,REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage,2,Fakt,festgesetzte SKZ des Umlagejahres (Steuerkraft t-2)
+B142,Umlagegrundlage Schlüsselzuweisungen (alle Gemeinden),2022,22532798,EUR,REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage,2,Fakt,SZW des Vorjahres
+B143,Umlagegrundlagen gesamt,2022,236912289,EUR,REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage,2,Fakt,
+B144,Umlagegrundlage SKZ Gewerbesteuer (alle Gemeinden),2023,89232413,EUR,REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage,2,Fakt,festgesetzte SKZ des Umlagejahres (Steuerkraft t-2)
+B145,Umlagegrundlage Schlüsselzuweisungen (alle Gemeinden),2023,25061694,EUR,REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage,2,Fakt,SZW des Vorjahres
+B146,Umlagegrundlagen gesamt,2023,219030983,EUR,REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage,2,Fakt,
+B147,Umlagegrundlage SKZ Gewerbesteuer (alle Gemeinden),2024,127192678,EUR,REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,festgesetzte SKZ des Umlagejahres (Steuerkraft t-2)
+B148,Umlagegrundlage Schlüsselzuweisungen (alle Gemeinden),2024,23141910,EUR,REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,SZW des Vorjahres
+B149,Umlagegrundlagen gesamt,2024,251771681,EUR,REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,
+B150,Hebesätze Kreisumlage 39/41/45 v. H.,2024,39/41/45,v. H.,REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage,2,Fakt,„Seit dem Haushaltsjahr 2011 sind die Hebesätze unverändert.“
+B151,Zuweisung zum Ausgleich weiterer Steuerausfälle (Umlagegrundlage),2023,3089829,EUR,REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage,2,Fakt,Satz nicht genannt; 41 v. H. trifft Festsetzung 2023 auf 10 EUR (Annahme T7)
+B152,Kreisumlage Ergebnis (Konto 418200),2018,92304635,EUR,REG_2020_HH_Plan_Textfassung,Teil II 592,Fakt,Spalte Ergebnis 2018
+B153,Kreisumlage Finanzplanung Konto 418200 (HH 2020),2021,98500000,EUR,REG_2020_HH_Plan_Textfassung,Teil II 592,Fakt,Spalten Finanzplanung
+B154,Kreisumlage Finanzplanung Konto 418200 (HH 2020),2022,96550000,EUR,REG_2020_HH_Plan_Textfassung,Teil II 592,Fakt,Spalten Finanzplanung
+B155,Kreisumlage Finanzplanung Konto 418200 (HH 2020),2023,98295100,EUR,REG_2020_HH_Plan_Textfassung,Teil II 592,Fakt,Spalten Finanzplanung
+B156,Kreisumlage Finanzplanung Konto 418200 (HH 2021 (Entwurf)),2022,94000000,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,603,Fakt,Spalten Finanzplanung
+B157,Kreisumlage Finanzplanung Konto 418200 (HH 2021 (Entwurf)),2023,94000000,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,603,Fakt,Spalten Finanzplanung
+B158,Kreisumlage Finanzplanung Konto 418200 (HH 2021 (Entwurf)),2024,97408600,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,603,Fakt,Spalten Finanzplanung
+B159,Kreisumlage Finanzplanung Konto 418200 (HH 2025),2026,100854500,EUR,REG_2025_Beschluss_HH_Plan_Teil_I,773,Fakt,Spalten Finanzplanung (Seite = PDF-Seite bei REG_*_Beschluss)
+B160,Kreisumlage Finanzplanung Konto 418200 (HH 2025),2027,115000000,EUR,REG_2025_Beschluss_HH_Plan_Teil_I,773,Fakt,Spalten Finanzplanung (Seite = PDF-Seite bei REG_*_Beschluss)
+B161,Kreisumlage Finanzplanung Konto 418200 (HH 2025),2028,115000000,EUR,REG_2025_Beschluss_HH_Plan_Teil_I,773,Fakt,Spalten Finanzplanung (Seite = PDF-Seite bei REG_*_Beschluss)
+B162,Kreisumlage Finanzplanung Konto 418200 (HH 2026),2027,108000000,EUR,REG_2026_Beschluss_HH_Plan_Teil_I,769,Fakt,Spalten Finanzplanung (Seite = PDF-Seite bei REG_*_Beschluss)
+B163,Kreisumlage Finanzplanung Konto 418200 (HH 2026),2028,108000000,EUR,REG_2026_Beschluss_HH_Plan_Teil_I,769,Fakt,Spalten Finanzplanung (Seite = PDF-Seite bei REG_*_Beschluss)
+B164,Kreisumlage Finanzplanung Konto 418200 (HH 2026),2029,96500000,EUR,REG_2026_Beschluss_HH_Plan_Teil_I,769,Fakt,Spalten Finanzplanung (Seite = PDF-Seite bei REG_*_Beschluss)
+B165,"Kreisumlage übrige 19 Gemeinden (ohne Leuna), Veränderung 2019->2026",2026,26473250,EUR,zeitreihe_kreisumlage_gemeinden.csv,–,Rechnung,96476485 - 70003235 (Festsetzungen)
+B166,Gemeinden (ohne Leuna) mit höherer Kreisumlage 2026 als 2019,2026,19,Anzahl,zeitreihe_kreisumlage_gemeinden.csv,–,Rechnung,"von 19; kleinster Anstieg Petersberg +43.076 EUR, größter Merseburg +4.418.617 EUR"
+B167,SKZ Grundsteuer B 2024 (Umlagegrundlage),2024,21765937,EUR,REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage,2,Fakt,gedruckt „21765937“; Summe 252.289.178; vgl. BEF-T7-08
+B168,SKZ Grundsteuer B 2024 (Umlagegrundlage),2024,21248440,EUR,REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,Summe 251.771.681; nur damit Festsetzung 2024 nachrechenbar (Δ 12 EUR)
+B169,Kreisumlage gesamt (Festsetzung 2021 lt. HH 2022),2021,94055469,EUR,raw/text/2022_plan.txt (Teilextrakt),29,Fakt,HH 2023 S. 25 nennt 94.055.482 (Δ 13 EUR); vgl. BEF-T7-09
+B170,Umlagegrundlage SKZ Gemeindeanteil Einkommensteuer (alle Gemeinden),2019,55279204,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,25,Fakt,
+B171,Kreisumlage gesamt (Planung im Haushalt des Jahres),2020,96546846,EUR,REG_2020_HH_Plan_Textfassung,Teil I 25,Fakt,1. Orientierung; Festsetzung 96.549.067 (B119)
+B172,Kreisumlage gesamt (Planung im Haushalt des Jahres),2021,93998269,EUR,REG_2021_Entwurf_HH_Plan_Textfassung,26,Fakt,1. Orientierung (Entwurf); Festsetzung 94.055.482 (B120)
+B173,Kreisumlage gesamt (Planung im Haushalt des Jahres),2022,101207762,EUR,raw/text/2022_plan.txt (Teilextrakt),29,Fakt,Festsetzung 101.240.756 (B121)
+B174,Kreisumlage gesamt (Planung im Haushalt des Jahres),2023,92856594,EUR,raw/text/2023_plan.txt (Teilextrakt),25,Fakt,Festsetzung 92.870.756 (B122)
+B175,Kreisumlage gesamt (Planung im Haushalt des Jahres),2024,107845110,EUR,REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,"gedruckt 107.845.109,58; Festsetzung 107.851.246 (B123)"
+B176,Kreisumlage gesamt (Planung im Haushalt des Jahres),2025,177052809,EUR,REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,"gedruckt 177.052.809,34; Festsetzung 177.070.329 (B124)"
+B177,Kreisumlage gesamt (Planung im Haushalt des Jahres),2026,109887484,EUR,REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage,3,Fakt,"Festsetzung 110.155.329 (B13); Abweichung 0,24 %"

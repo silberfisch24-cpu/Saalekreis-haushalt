@@ -97,6 +97,7 @@ if __name__ == "__main__":
         with open(outdir / "aenderungen_entwurf.csv", "w", newline="") as fh:
             wr = csv.DictWriter(fh, fieldnames=list(rows[0])); wr.writeheader(); wr.writerows(rows)
     g = anh2(h2, dh2)
-    with open(outdir / "gemeinden_saldo.csv", "w", newline="") as fh:
-        wr = csv.DictWriter(fh, fieldnames=list(g[0])); wr.writeheader(); wr.writerows(g)
+    if g:  # HH 2025: Anhang 2 ist die Abfrage der Gemeinden (Scans), keine Saldo-Tabelle
+      with open(outdir / "gemeinden_saldo.csv", "w", newline="") as fh:
+          wr = csv.DictWriter(fh, fieldnames=list(g[0])); wr.writeheader(); wr.writerows(g)
     print(f"Anl2: {len(rows)} Zeilen; Anh2: {len(g)} Werte")

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """T10 – Verbindlichkeiten, Rücklagen und Bundes-Sondervermögen Infrastruktur (HH 2027).
 
-Erzeugt aus db/haushalt.sqlite (nur lesend):
+Erzeugt aus db/haushalt.sqlite, db/haushalt_2026.sqlite und den PDFs HH 2024/2025, JA 2023/2024 (nur lesend):
   V1_VERBINDLICHKEITEN_RUECKLAGEN.md   – Schulden, Verbindlichkeiten, Rücklagen, Sonderrücklage 2025–2030
   V2_SONDERVERMOEGEN.md                – Sondervermögen Infrastruktur im Plan und Prüfung der These Christians
   README.md                            – Übersicht
   out/sv_massnahmen.csv                – alle Maßnahmen mit Mitteln aus dem Sondervermögen (Anlage 3)
-  out/vorjahresvergleich_modell.csv    – leeres Modell für den Abgleich mit Vorjahresplänen (E-007: noch keine Daten)
+  out/vorjahresvergleich_modell.csv    – Abgleich der SV-Maßnahmen mit den Plänen 2024–2026 und dem 1. Nachtrag 2026
   out/pruefungen.txt                   – Abstimmungen und Textbelegprüfung (müssen alle OK sein)
   out/t10_atlas.json                   – Kernaussagen für den Haushaltsatlas
 
@@ -153,6 +153,205 @@ MASSNAHMEN = {
 }
 AUSZ_KONTEN = ("096100", "096101", "096104", "096200", "014100")
 
+# ------------------------------------------------------------------ Vorjahrespläne und Jahresabschlüsse
+# Freigabe der Datenaufnahme 2024/2025 durch Christian am 03.12.2026 (E-007). Seiten = PDF-Seiten.
+DB26 = ROOT / "db" / "haushalt_2026.sqlite"                  # HH2026_T1 (Satzung) und HH2026_NT1 (1. Nachtrag)
+PDF = {"HH2024_KF": "raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf",
+       "HH2025_T1": "raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf",
+       "JA2023": "raw/pdf/2023_JA_Jahresabschluss.pdf",
+       "JA2024": "raw/pdf/2024_JA_Jahresabschluss.pdf"}
+PLAN = {"HH2024_KF": (2024, "Beschluss (Kurzfassung, BV 575/2023/1)"), "HH2025_T1": (2025, "Beschluss (BV 724/2024/1)"),
+        "HH2026_T1": (2026, "Beschluss (BV 871/2025)"), "HH2026_NT1": (2026, "1. Nachtrag (BV 973/2026)")}
+SPALTEN = {"HH2024_KF": [2023, 2024, 2025, 2026, 2027], "HH2025_T1": [2024, 2025, 2026, 2027, 2028],
+           "HH2026_T1": [2025, 2026, 2027, 2028, 2029],
+           "NT_INV": ["hhr", "alt", 2026, 2027, 2028, 2029],      # HHR VJ · 2026 bisher · Plan neu 2026 · 2027–2029
+           "NT_SV": ["alt", 2026, 2027, 2028, 2029],              # Hochbau-Zeile 234600 ohne HHR-Spalte
+           "NT_SVT": ["hhr", "alt", 2026, 2027, 2028, 2029],      # Tiefbau-Zeile 234600
+           "NT_ERH": ["rs", "alt", 2026, 2027, 2028, 2029],       # Erhaltung: Rückstellung 2025 · 2026 bisher · neu …
+           "RE": ["re"]}                                          # Rechnungsergebnis Vorjahr
+# (Maßnahme, Dokument, Seite, wörtlicher Ausschnitt, Art, Spaltenlayout); Art: Inv = Investitionsauszahlung,
+# Erh = Erhaltungsaufwand (Ergebnishaushalt, Konto 522100), SV = Sondervermögen 234600, RE = Rechnungsergebnis VJ
+VJ = [
+    ("01.0219", "HH2024_KF", 102, "11171-Q096100-01.0219 0,0 0,0 0,0 250,0 1.350,0", "Inv", "HH2024_KF"),
+    ("01.0219", "HH2025_T1", 108, "11171-Q096100-01.0219 0,0 600,0 1.450,0 0,0 0,0", "Inv", "HH2025_T1"),
+    ("01.0219", "HH2026_T1", 114, "11171-Q096100-01.0219 600,0 1.450,0 0,0 0,0 0,0", "Inv", "HH2026_T1"),
+    ("01.0219", "HH2026_NT1", 38, "11171-Q096100-01.0219 0,0 1.450,0 150,0 500,0 4.350,0 1.000,0", "Inv", "NT_INV"),
+    ("01.0219", "HH2026_NT1", 38, "11171-Q234600-01.0219 0,0 150,0 500,0 4.350,0 1.000,0", "SV", "NT_SV"),
+    ("01.0519", "HH2025_T1", 108, "11171-Q096100-01.0519 0,0 0,0 0,0 2.250,0 2.600,0", "Inv", "HH2025_T1"),
+    ("01.0519", "HH2026_T1", 114, "11171-Q096100-01.0519 0,0 0,0 2.250,0 2.600,0 2.600,0", "Inv", "HH2026_T1"),
+    ("01.0519", "HH2026_NT1", 38, "11171-Q096100-01.0519 0,0 0,0 0,0 300,0 1.700,0 5.450,0", "Inv", "NT_INV"),
+    ("01.0519", "HH2026_NT1", 38, "11171-Q234600-01.0519 0,0 0,0 300,0 1.700,0 5.450,0", "SV", "NT_SV"),
+    ("01.0132", "HH2024_KF", 102, "21615-Q096100-01.0132 0,0 0,0 0,0 0,0 0,0", "Inv", "HH2024_KF"),
+    ("01.0132", "HH2025_T1", 108, "21615-Q096100-01.0132 0,0 500,0 5.000,0 2.500,0 0,0", "Inv", "HH2025_T1"),
+    ("01.0132", "HH2026_T1", 115, "21615-Q096100-01.0132 500,0 5.000,0 2.500,0 0,0 0,0", "Inv", "HH2026_T1"),
+    ("01.0132", "HH2026_NT1", 39, "21615-Q096100-01.0132 500,0 5.000,0 0,0 825,0 6.075,0 600,0", "Inv", "NT_INV"),
+    ("01.0132", "HH2026_NT1", 39, "21615-Q234600-01.0132 0,0 150,0 1.175,0 6.075,0 600,0", "SV", "NT_SV"),
+    ("01.0540", "HH2024_KF", 102, "21625-Q096100-01.0540 0,0 400,0 1.800,0 0,0 0,0", "Inv", "HH2024_KF"),
+    ("01.0540", "HH2025_T1", 109, "21625-Q096100-01.0540 400,0 3.800,0 0,0 0,0 0,0", "Inv", "HH2025_T1"),
+    ("01.0540", "HH2026_T1", 115, "21625-Q096100-01.0540 3.800,0 0,0 0,0 0,0 0,0", "Inv", "HH2026_T1"),
+    ("01.0540", "HH2026_NT1", 39, "21625-Q096100-01.0540 312,0 0,0 200,0 1.708,0 3.220,0 0,0", "Inv", "NT_INV"),
+    ("01.0540", "HH2026_NT1", 39, "Rechnungsergebnisse VJ 60,0 21625-Q234600-01.0540", "RE", "RE"),
+    ("01.0540", "HH2026_NT1", 39, "21625-Q234600-01.0540 0,0 0,0 2.280,0 3.220,0 0,0", "SV", "NT_SV"),
+    ("01.0944", "HH2024_KF", 102, "21714-Q096100-01.0944 50,0 550,0 600,0 0,0 0,0", "Inv", "HH2024_KF"),
+    ("01.0944", "HH2025_T1", 109, "21714-Q096100-01.0944 550,0 400,0 250,0 0,0 0,0", "Inv", "HH2025_T1"),
+    ("01.0944", "HH2026_T1", 115, "21714-Q096100-01.0944 400,0 250,0 0,0 0,0 0,0", "Inv", "HH2026_T1"),
+    ("01.0944", "HH2026_NT1", 39, "21714-Q096100-01.0944 919,1 250,0 250,0 0,0 0,0 0,0", "Inv", "NT_INV"),
+    ("01.0944", "HH2026_NT1", 39, "Rechnungsergebnisse VJ 30,9 21714-Q234600-01.0944", "RE", "RE"),
+    ("01.0944", "HH2026_NT1", 39, "21714-Q234600-01.0944 0,0 1.200,0 0,0 0,0 0,0", "SV", "NT_SV"),
+    ("01.0260", "HH2024_KF", 105, "42415-Q096100-01.0260 30,0 80,0 0,0 0,0 0,0", "Inv", "HH2024_KF"),
+    ("01.0260", "HH2025_T1", 112, "42415-Q096100-01.0260 80,0 262,0 0,0 0,0 0,0", "Inv", "HH2025_T1"),
+    ("01.0260", "HH2026_T1", 118, "42415-Q096100-01.0260 262,0 0,0 0,0 0,0 0,0", "Inv", "HH2026_T1"),
+    ("01.0260", "HH2026_NT1", 42, "42415-Q096100-01.0260 325,9 0,0 0,0 0,0 0,0 0,0", "Inv", "NT_INV"),
+    ("02.0002", "HH2025_T1", 105, "522100 K 2064 0,0 150,0 0,0 0,0 0,0", "Erh", "HH2025_T1"),
+    ("02.0002", "HH2026_T1", 110, "02.0002 K 2064 dOB Kütten-Kreisgrenze 522100 150,0 0,0 0,0 0,0 0,0", "Erh", "HH2026_T1"),
+    ("02.0002", "HH2026_NT1", 43, "54211.02.0002 K 2064 Kütten 096200 150,0 0,0 865,0 0,0 0,0 0,0", "Inv", "NT_INV"),
+    ("02.0002", "HH2026_NT1", 43, "234600 Zuwendungen Sondervermögen Infrastruktur 0,0 0,0 500,0 0,0 0,0 0,0 KT", "SV",
+     "NT_SVT"),
+    ("02.0003", "HH2026_NT1", 35, "02.0003 K 2065 K2065 Sanierung nördl. Möhstinsdorf 9,7 0,0 0,0 0,0 0,0 0,0", "Erh",
+     "NT_ERH"),
+    ("02.0003", "HH2026_NT1", 43, "54211.02.0003 K 2065 Möhstinsdorf 096200 20,4 0,0 1.082,0 0,0 0,0 0,0", "Inv",
+     "NT_INV"),
+    ("02.0007", "HH2026_T1", 110, "02.0007 K 2110 Teilinstandsetzung Fahrbahn 522100 (Ersatz Großpflaster durch "
+                                  "Aspalteinbau) 0,0 167,0 0,0 0,0 0,0", "Erh", "HH2026_T1"),
+    ("02.0007", "HH2026_NT1", 35, "02.0007 K 2110 Teilinstandsetzung Fahrbahn 34,9 167,0 167,0 0,0 0,0 0,0", "Erh",
+     "NT_ERH"),
+    ("02.0007", "HH2026_NT1", 43, "54211.02.0007 K 2110 Domnitz FS 096200 36,4 0,0 1.000,0 0,0 0,0 0,0", "Inv", "NT_INV"),
+    ("02.0047", "HH2024_KF", 100, "02.0047 K 2149 Deckensanierung 522100 2027: BW 020 bis Abzweig nach Höhnstedt "
+                                  "0,0 0,0 0,0 0,0 240,0", "Erh", "HH2024_KF"),
+    ("02.0047", "HH2025_T1", 106, "FS LK-Grenze MSH bis L 164 0,0 920,0 0,0 0,0 0,0", "Erh", "HH2025_T1"),
+    ("02.0047", "HH2026_T1", 111, "FS LK-Grenze MSH bis L 164 920,0 0,0 0,0 0,0 0,0", "Erh", "HH2026_T1"),
+    ("02.0047", "HH2026_NT1", 36, "02.0047 K 2149 Deckensanierung FS LK-Grenze MSH Rollsdorf-LK-Grenze bei B 80 + "
+                                  "606,3 0,0 0,0 0,0 0,0 0,0", "Erh", "NT_ERH"),
+    ("02.0047", "HH2026_NT1", 44, "54211.02.0047 K 2149 Etzdorf 096200 150,0 0,0 800,0 0,0 0,0 0,0", "Inv", "NT_INV"),
+    ("02.0048", "HH2026_T1", 111, "02.0048 K 2150 Deckensanierung 522100 BAB 143 - L 173 0,0 550,0 0,0 0,0 0,0", "Erh",
+     "HH2026_T1"),
+    ("02.0048", "HH2026_NT1", 36, "02.0048 K 2150 Deckensanierung 94,2 550,0 550,0 0,0 0,0 0,0", "Erh", "NT_ERH"),
+    ("02.0048", "HH2026_NT1", 44, "54211.02.0048 K 2150 Holleben 096200 18,7 0,0 1.645,3 0,0 0,0 0,0", "Inv", "NT_INV"),
+    ("02.0082", "HH2025_T1", 107, "02.0082 K 2272 Deckensanierung 522100 B 180 - Gatterstädt 0,0 380,0 0,0 0,0 0,0",
+     "Erh", "HH2025_T1"),
+    ("02.0082", "HH2026_T1", 112, "02.0082 K 2272 Deckensanierung 522100 B 180 - Gatterstädt 380,0 0,0 0,0 0,0 0,0",
+     "Erh", "HH2026_T1"),
+    ("02.0082", "HH2026_T1", 120, "54211.02.0082 K 2272 B 180 - Gatterstädt - LK-Grenze MSH 096200(Richtung Allstedt) "
+                                  "0,0 553,0 0,0 0,0 0,0", "Inv", "HH2026_T1"),
+    ("02.0082", "HH2026_NT1", 45, "096200 0,0 553,0 1.000,0 0,0 0,0 0,0", "Inv", "NT_INV"),
+    ("02.0082", "HH2026_NT1", 45, "234600 Zuwendungen Sondervermögen Infrastruktur 0,0 0,0 553,0 0,0 0,0 0,0", "SV",
+     "NT_SVT"),
+    ("03.0030", "HH2024_KF", 107, "03.0030 67,0 30,0 865,0 0,0 0,0", "Inv", "HH2024_KF"),
+    ("03.0030", "HH2025_T1", 114, "096200 Luppenau/Tragarth 30,0 1.280,0 0,0 0,0 0,0", "Inv", "HH2025_T1"),
+    ("03.0030", "HH2026_T1", 120, "096200Luppenau/Tragarth 1.280,0 0,0 0,0 0,0 0,0", "Inv", "HH2026_T1"),
+    ("03.0030", "HH2026_NT1", 45, "096200 Luppenau/Tragarth 122,4 0,0 0,0 1.280,0 0,0 0,0", "Inv", "NT_INV"),
+    ("03.0030", "HH2026_NT1", 45, "234600 Zuwendungen Sondervermögen Infrastruktur 0,0 0,0 0,0 1.280,0 0,0 0,0", "SV",
+     "NT_SVT"),
+]
+# Maßnahmen, die in einem Vorjahresplan nicht vorkommen: geprüft über die Seiten der Anlagen (Erhaltung, Investitionen)
+ANL_SEITEN = {"HH2024_KF": range(96, 109), "HH2025_T1": range(103, 116), "HH2026_T1": range(108, 121)}
+TB_VJ = {
+    "vj_leuna_fm": ("HH2025_T1", 108, "Rahmen eines Förderprogramms geplant"),
+    "vj_ftz_6000": ("HH2026_NT1", 38, "2026 ff. - 3. BA Neubau Halle N2/N3 - 6.000,0 T€"),
+    "vj_ftz_1350": ("HH2024_KF", 102, "2027 -3. BA Neubau Halle B - 1.350,0 T€"),
+    "vj_funk_5200": ("HH2025_T1", 108, "2028/29 - Neubau Funktionsgebäude - 5.200,0 T€"),
+    "vj_wallwitz_5500": ("HH2026_NT1", 39, "Neubau 1-Feld Sporthalle (Gesamtkosten: 5.500,0 T€)"),
+    "vj_wallwitz_ve": ("HH2024_KF", 102, "SK \"Am Petersberg\" Wallwitz VE 1.800,0"),
+    "vj_wettin_1200": ("HH2026_T1", 115, "Kunsttrakt - 1.200,0 T€"),
+    "vj_wettin_zuschuss": ("HH2026_NT1", 39, "Zuschuss 250,0 -950,0 0,0 0,0 0,0"),
+    "vj_landsberg_fm": ("HH2026_NT1", 42, "FöMi für Hallenbeleuchtung 2026 erneut beantragt"),
+    "vj_landsberg_50": ("HH2025_T1", 112, "Anteil Sportstättenförderung 50%"),
+    "vj_luppe_ve": ("HH2024_KF", 107, "Luppe bei VE: 865,0"),
+    "vj_gatter_zuschuss": ("HH2026_NT1", 45, "Zuschuss 553,0 447,0 0,0 0,0 0,0"),
+    "vj_nt_leuna": ("HH2026_NT1", 22, "99-4 21615 Q096100 01.0132 5.000.000 0 0 0 -5.000.000 SekS Leuna"),
+    "vj_nt_kt917": ("HH2026_NT1", 43, "KT Beschluss 917/26 Sondervermögen"),
+    # Jahresabschlüsse (Bilanz Passiva und Anhang)
+    "ja23_rl": ("JA2023", 13, "1.1 Rücklagen 115.757.481,74 119.471.824,58"),
+    "ja23_ord": ("JA2023", 13, "1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses 66.615.650,04 70.366.762,38"),
+    "ja23_srl": ("JA2023", 13, "1.2 Sonderrücklagen 14.352.279,38 16.039.894,18"),
+    "ja23_jer": ("JA2023", 13, "Jahresfehlbetrag) 5.438.727,14 -1.232.562,31"),
+    "ja23_kred": ("JA2023", 13, "4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen 44.006.891,08 44.897.395,79"),
+    "ja23_liqkr": ("JA2023", 13, "4.3 Verbindlichkeiten aus Liquiditätskrediten 0,00 0,00"),
+    "ja23_vb": ("JA2023", 13, "Summe: Verbindlichkeiten 61.450.092,50 61.819.608,95"),
+    "ja23_liq": ("JA2023", 22, "Liquide Mittel 48.032.133,98 40.849.571,39"),
+    "ja23_frei": ("JA2023", 24, "Davon stehen allerdings nur 32.881.367,80 EUR zum Haushaltsausgleich"),
+    "ja23_finav": ("JA2023", 24, "Anlagevermögen 34.996.098,00 37.485.394,58"),
+    "ja23_srl_entn": ("JA2023", 24, "2.489.289,58 EUR der Sonderrücklage für Investitionen entnommen"),
+    "ja23_srl_entn2": ("JA2023", 25, "Entnahme aus der Sonderrücklage in Höhe von 2.489.296,58 EUR"),
+    "ja23_kredit": ("JA2023", 25, "Kreditaufnahmen in Höhe von 4.617.800 EUR aus Kreditermächtigungen des Vorjahres"),
+    "ja23_inv": ("JA2023", 25, "Im HHJ 2023 beträgt der Saldo aus der Investitionstätigkeit -8.660.144,89 EUR."),
+    "ja24_rl": ("JA2024", 13, "1.1 Rücklagen 119.471.824,58 122.122.699,47"),
+    "ja24_ord": ("JA2024", 13, "1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses 70.366.762,38 73.015.184,77"),
+    "ja24_srl": ("JA2024", 13, "1.2 Sonderrücklagen 16.039.894,18 12.158.909,48"),
+    "ja24_jer": ("JA2024", 13, "Jahresfehlbetrag) -1.232.562,31 5.481.490,00"),
+    "ja24_kred": ("JA2024", 13, "4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen 44.897.395,79 43.241.633,07"),
+    "ja24_liqkr": ("JA2024", 13, "4.3 Verbindlichkeiten aus Liquiditätskrediten 0,00 0,00"),
+    "ja24_vb": ("JA2024", 13, "Summe: Verbindlichkeiten 61.819.608,95 61.458.068,30"),
+    "ja24_liq": ("JA2024", 25, "2.4 Liquide Mittel 40.849.571,39 45.716.591,19"),
+    "ja24_frei": ("JA2024", 26, "Davon stehen allerdings nur 31.230.976,97 EUR zum Haushaltsausgleich"),
+    "ja24_finav": ("JA2024", 26, "Anlagevermögen 37.485.394,58 41.784.207,80"),
+    "ja24_kredit": ("JA2024", 27, "Kreditaufnahmen in Höhe von 2.000.000 EUR aus Kreditermächtigungen des Vorjahres"),
+    "ja24_srl_entn": ("JA2024", 27, "Entnahme aus der Sonderrücklage in Höhe von 4.298.813,22 EUR"),
+    "ja24_inv": ("JA2024", 27, "Im HHJ 2024 beträgt der Saldo aus der Investitionstätigkeit -7.909.402,18 EUR."),
+    "hh27_kredit25": (DOK, 20, "Aufnahme von einem Kommunalkredit in Höhe von 2.000,0 TEUR aus der Kreditermächtigung des "
+                               "HHJ 2023"),
+    "nt_rz": ("HH2026_NT1", 22, "99-4 11171 Q096100 01.0419 3.350.000 0 0 0 -3.350.000 FTZ Blösien, Neubau Rechenzentrum"),
+    "nt_fs": ("HH2026_NT1", 22, "99-4 22118 Q096100 01.0263 2.400.000 0 0 100.000 -2.300.000 Ersatzneubau Förderschule GE"),
+    "hh26_rz": ("HH2026_T1", 114, "11171-Q096100-01.0419 1.400,0 3.350,0 0,0 0,0 0,0"),
+    "hh27_rz": (DOK, 106, "11171-Q096100-01.0419 0,0 2.100,0 0,0 0,0 0,0 2027 - Neubau Rechenzentrum"),
+    "hh27_fs": (DOK, 108, "22118-Q096100-01.0263 100,0 550,0 4.000,0 4.000,0 0,0 Ersatzneubau Förderschule GE"),
+    "hh27_her": (DOK, 36, "Ist 2021 Ist 2022 Ist 2023 Ist 2024 Ist 2025 Plan 2026 Plan + HER + HER + HER + HER 2027"),
+}
+
+
+def zahl(s):
+    return float(s.replace(".", "").replace(",", "."))
+
+
+class Quellen:
+    """Seitentexte der Vorjahresdokumente: HH 2026 aus db/haushalt_2026.sqlite, übrige aus dem PDF (pdfplumber)."""
+
+    def __init__(self):
+        self._s, self._pdf = {}, {}
+        self.c26 = sqlite3.connect(f"file:{DB26}?mode=ro", uri=True)
+
+    def seite(self, dok, s):
+        if (dok, s) not in self._s:
+            if dok.startswith("HH2026"):
+                r = self.c26.execute("select text from seite where dokument_id=? and seite=?", (dok, s)).fetchone()
+                t = r[0] if r else ""
+            else:
+                import pdfplumber
+                if dok not in self._pdf:
+                    self._pdf[dok] = pdfplumber.open(ROOT / PDF[dok])
+                t = self._pdf[dok].pages[s - 1].extract_text() or ""
+            self._s[(dok, s)] = norm(t)
+        return self._s[(dok, s)]
+
+
+def vorjahre(d, q, sv):
+    """Liest die Belege der Vorjahrespläne, prüft sie wörtlich und rechnet die Vergleichswerte (TEUR)."""
+    for k, (dok, s, txt) in TB_VJ.items():
+        seite = d.seite(dok, s) if dok == DOK else q.seite(dok, s)
+        ok = norm(txt) in seite
+        pruefe(f"Textbeleg {k} ({dok} S. {s})", ok, txt[:70])
+        if not ok:
+            print("FEHLT Textbeleg:", k, dok, s, txt, file=sys.stderr)
+    zeilen = {}
+    for mn, dok, s, txt, art, sp in VJ:
+        ok = norm(txt) in q.seite(dok, s)
+        pruefe(f"Vorjahresbeleg {mn} {art} ({dok} S. {s})", ok, txt[:70])
+        if not ok:
+            print("FEHLT Vorjahresbeleg:", mn, dok, s, txt, file=sys.stderr)
+        zahlen = [zahl(x) for x in re.findall(r"-?\d{1,3}(?:\.\d{3})*,\d(?!\d)", txt)]
+        lay = SPALTEN[sp]
+        werte = dict(zip(lay, zahlen[-len(lay):]))
+        pruefe(f"Vorjahresbeleg {mn} {art} {dok}: Spaltenzahl", len(zahlen) >= len(lay), str(zahlen))
+        zeilen.setdefault(mn, []).append(dict(dok=dok, s=s, art=art, w=werte))
+    # Fehlende Maßnahmen: nicht auf den Anlagenseiten des Vorjahresplans
+    for m in sv:
+        mn = m["massnahme"]
+        for dok, rng in ANL_SEITEN.items():
+            if not any(z["dok"] == dok for z in zeilen.get(mn, [])):
+                frei = all(mn not in q.seite(dok, s) for s in rng)
+                pruefe(f"{mn} steht nicht in {dok} (Anlagen S. {rng.start}–{rng.stop - 1})", frei)
+    return zeilen
+
 PRUEF = []
 
 
@@ -230,7 +429,7 @@ def sv_massnahmen(d):
     return res
 
 
-def schreibe_csv(sv):
+def schreibe_csv(sv, vj):
     with open(OUT / "sv_massnahmen.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, delimiter=";")
         w.writerow(["produkt", "massnahme", "bezeichnung", "beginn_laut_plan", "gesamtkosten_teur_laut_plan",
@@ -244,20 +443,89 @@ def schreibe_csv(sv):
                         "Landesarm Infra-SVG" if m["landesarm"] else "Sondervermögen Infrastruktur (234600)",
                         *[f"{m['ausz'][j]:.2f}" for j in JAHRE_FP], *[f"{m['sv'][j]:.2f}" for j in JAHRE_FP],
                         f"{a:.2f}", f"{s:.2f}", f"{s - a:.2f}", f"{ant:.4f}" if ant != "" else "", DOK, m["seite"]])
-    # Modell Vorjahresvergleich (leer bis zur Freigabe der Vorjahres-PDFs, E-007)
+    # Vorjahresvergleich: je Maßnahme und Plan (2024, 2025, 2026, 1. Nachtrag 2026)
     with open(OUT / "vorjahresvergleich_modell.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, delimiter=";")
         w.writerow(["produkt", "massnahme", "bezeichnung", "sv_2026_2030_eur_hh2027", "planjahr_vergleich",
                     "planstand_vergleich", "dokument_id_vergleich", "seite_vergleich", "im_vorjahresplan_enthalten",
                     "auszahlungen_vorjahresplan_eur", "finanzierung_vorjahresplan", "eigenmittel_kredit_vorjahresplan_eur",
-                    "foerdermittel_vorjahresplan_eur", "bemerkung"])
+                    "foerdermittel_vorjahresplan_eur", "erhaltungsaufwand_vorjahresplan_eur", "bemerkung"])
         for m in sv:
-            for pj in (2024, 2025, 2026):
-                w.writerow([m["produkt"], m["massnahme"], m["name"], f"{sum(m['sv'].values()):.2f}", pj,
-                            "", "", "", "", "", "", "", "", "noch nicht erfasst (E-007)"])
+            mn = m["massnahme"]
+            for dok, (pj, ps) in PLAN.items():
+                zs = [z for z in vj.get(mn, []) if z["dok"] == dok]
+                inv = sum(v for z in zs if z["art"] == "Inv" for kk, v in z["w"].items() if isinstance(kk, int))
+                erh = sum(v for z in zs if z["art"] == "Erh" for kk, v in z["w"].items() if isinstance(kk, int))
+                fm = sum(v for z in zs if z["art"] == "SV" for kk, v in z["w"].items() if isinstance(kk, int))
+                arten = sorted({z["art"] for z in zs if z["art"] in ("Inv", "Erh")})
+                enth = ("nein" if not arten else "ja (" + ", ".join({"Inv": "Investition", "Erh": "Erhaltungsaufwand"}[a]
+                                                                      for a in arten) + ")")
+                if dok == "HH2026_NT1":
+                    fin = f"Sondervermögen {fz(fm)} TEUR" if fm else "ohne Sondervermögen"
+                elif mn == "01.0260":
+                    fin = "eigene Mittel/Kredit; 50 % Sportstättenförderung (Sammelzeile 01.0260/360/460)"
+                else:
+                    fin = "eigene Mittel/Kredit (kein Fördermittelansatz)" if inv else ""
+                if erh:
+                    fin = (fin + "; " if fin else "") + "Erhaltungsaufwand im Ergebnishaushalt"
+                bem = []
+                for z in zs:
+                    teile = [f"{kk}: {fz(v)}" for kk, v in z["w"].items() if v]
+                    bem.append(f"{z['art']} S. {z['s']} ({', '.join(teile) or 'alle 0,0'})")
+                w.writerow([m["produkt"], mn, m["name"], f"{sum(m['sv'].values()):.2f}", pj, ps, dok if zs else "",
+                            ",".join(str(x) for x in sorted({z["s"] for z in zs})), enth,
+                            f"{inv * 1e3:.2f}" if zs else "", fin,
+                            f"{(inv - fm) * 1e3:.2f}" if inv else "", f"{fm * 1e3:.2f}" if fm else "",
+                            f"{erh * 1e3:.2f}" if erh else "",
+                            "; ".join(bem) + ("" if zs else "nicht in den Anlagen dieses Plans") + " (TEUR; hhr = "
+                            "Haushaltsrest Vorjahr, re = Rechnungsergebnis Vorjahr, rs = Rückstellung 2025, alt = 2026 "
+                            "vor Nachtrag; Nachtrag: eigenmittel negativ = Sondervermögen deckt auch Reste aus 2025)" * bool(zs)])
+
+
+def vj_kennzahlen(sv, vj):
+    """Kennzahlen des Vorjahresabgleichs in TEUR."""
+    svm = {m["massnahme"]: m for m in sv}
+
+    def summe(mn, dok, art):
+        return sum(v for z in vj.get(mn, []) if z["dok"] == dok and z["art"] == art
+                   for kk, v in z["w"].items() if isinstance(kk, int))
+
+    def feld(mn, art, key):
+        return sum(z["w"].get(key, 0.0) for z in vj.get(mn, []) if z["dok"] == "HH2026_NT1" and z["art"] == art)
+
+    vor = ("HH2024_KF", "HH2025_T1", "HH2026_T1")
+    frueher = [mn for mn in svm if any(z["dok"] in vor for z in vj.get(mn, []))]
+    inv26 = [mn for mn in svm if summe(mn, "HH2026_T1", "Inv") > 0 and not svm[mn]["landesarm"]]
+    hhr = {mn: feld(mn, "Inv", "hhr") for mn in ("01.0132", "01.0540", "01.0944")}
+    re_ = {mn: feld(mn, "RE", "re") for mn in hhr}
+    zelle, restzelle = {}, {}
+    for mn in svm:
+        zelle[mn] = {}
+        for dok in vor:
+            i, e = summe(mn, dok, "Inv"), summe(mn, dok, "Erh")
+            da = any(z["dok"] == dok for z in vj.get(mn, []))
+            teile = ([f"{fz(i)} I"] if i or any(z["dok"] == dok and z["art"] == "Inv" for z in vj.get(mn, [])) else []) \
+                + ([f"{fz(e)} E"] if e else [])
+            zelle[mn][dok] = " + ".join(teile) if da and teile else "–"
+        r = feld(mn, "Inv", "hhr") + feld(mn, "RE", "re") + feld(mn, "Erh", "rs")
+        restzelle[mn] = fz(r) if r else "–"
+    nt_sv = {}
+    for mn in svm:
+        for z in vj.get(mn, []):
+            if z["dok"] == "HH2026_NT1" and z["art"] == "SV":
+                j = 2027 if mn == "03.0030" else 2026
+                nt_sv[mn] = (j, z["w"][j])
+    return dict(svm=svm, frueher=frueher, inv26=inv26, inv26_sum=sum(summe(mn, "HH2026_T1", "Inv") for mn in inv26),
+                inv26_sv=sum(sum(svm[mn]["sv"].values()) for mn in inv26) / 1e3, hhr=hhr, re=re_,
+                rest={mn: hhr[mn] + re_[mn] for mn in hhr}, zelle=zelle, restzelle=restzelle, nt_sv=nt_sv)
 
 
 # ------------------------------------------------------------------ Bericht V1
+def tbz(key):
+    """Euro-Beträge (mit zwei Nachkommastellen) aus einem Textbeleg TB_VJ, in Reihenfolge."""
+    return [zahl(x) for x in re.findall(r"-?\d{1,3}(?:\.\d{3})*,\d{2}(?!\d)", TB_VJ[key][2])]
+
+
 def bericht_v1(d, sha):
     J = [2025, 2026, 2027, 2028, 2029, 2030]
     z25 = {j: d.f(25, j) for j in J}
@@ -304,15 +572,44 @@ def bericht_v1(d, sha):
     diff_ord = rl["ord"][1] - ord92
     pruefe("Ordentliche Rücklage S. 769 ≠ S. 92 (offener Widerspruch P-24, nur ausgewiesen)", round(diff_ord) == 4933900)
     sonst = {j: z25[j] - kred[j] for j in kred}
+    # Jahresabschlüsse 2023/2024 (Bilanz Passiva; Spalten Vorjahr | Berichtsjahr)
+    ja = {}
+    for kz in ("rl", "ord", "srl", "jer", "kred", "vb", "liq", "finav"):
+        a23, b23 = tbz(f"ja23_{kz}")
+        a24, b24 = tbz(f"ja24_{kz}")
+        pruefe(f"JA 2024 Vorjahresspalte = JA 2023 ({kz})", abs(a24 - b23) < 0.01, fz(b23, 2))
+        ja[kz] = {2022: a23, 2023: b23, 2024: b24}
+    ja["frei"] = {2022: ja["ord"][2022] - ja["finav"][2022], 2023: tbz("ja23_frei")[0], 2024: tbz("ja24_frei")[0]}
+    for j in (2023, 2024):
+        pruefe(f"Ordentliche Rücklage {j} = frei verfügbar + Gegenkonto Finanzierung Anlagevermögen (JA)",
+               abs(ja["frei"][j] + ja["finav"][j] - ja["ord"][j]) < 0.01)
+    pruefe("Freie ordentliche Rücklage 2022–2024 (JA) = Zeile „Rücklagen“ S. 22",
+           [round(ja["frei"][j], 2) for j in (2022, 2023, 2024)] == [31619552.04, 32881367.80, 31230976.97])
+    pruefe("Sonderrücklage 2022–2024 (JA) = S. 22", [round(ja["srl"][j], 2) for j in (2022, 2023, 2024)]
+           == [14352279.38, 16039894.18, 12158909.48])
+    pruefe("Jahresergebnis 2022–2024 (JA) = S. 22", [round(ja["jer"][j], 2) for j in (2022, 2023, 2024)]
+           == [5438727.14, -1232562.31, 5481490.00])
+    kr_auf = {2023: 4617800.0, 2024: 2000000.0}                       # JA2023 S. 25, JA2024 S. 27
+    tilg_ist = {2023: 3727300.0, 2024: 3655800.0}                     # S. 36
+    for j in (2023, 2024):
+        pruefe(f"Investitionskredite Bilanz {j} = Vorjahr + Aufnahme − Tilgung (S. 36), Abweichung < 0,1 TEUR",
+               abs(ja["kred"][j - 1] + kr_auf[j] - tilg_ist[j] - ja["kred"][j]) < 100)
+    vs36 = {2022: 48624700.0, 2023: 48897400.0, 2024: 45241600.0}     # S. 36 „Ist + HER“
+    her = {j: vs36[j] - ja["kred"][j] for j in vs36}
+    pruefe("S. 36 minus Bilanz 2022 = Kreditaufnahme 2023 aus Ermächtigung 2022 (4.617,8 TEUR)", round(her[2022], -2) == 4617800)
+    pruefe("S. 36 minus Bilanz 2023 = Aufnahmen 2024 und 2025 aus Ermächtigung 2023 (2 × 2.000,0 TEUR)",
+           round(her[2023], -2) == 4000000)
+    pruefe("S. 36 minus Bilanz 2024 = 2.000,0 TEUR (2025 aufgenommen, Ermächtigung 2023, S. 20)", round(her[2024], -2) == 2000000)
     pruefe("Finanzplan Zeile 25 2027 = 12.018,0 TEUR (S. 121)", z25[2027] == 12018000.0)
 
     L = []
     L.append("# V1 – Verbindlichkeiten, Rücklagen und Sonderrücklage 2025–2030\n")
     L.append(f"> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus "
              f"`db/haushalt.sqlite` (SHA-256 {sha[:12]}…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag "
-             "09.12.2026). Keine Vorjahrespläne (E-007).\n>\n> **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Teil I); "
-             "andere Dokumente mit Kennung (`HH2027_ANL3` = Anlage 3 Abwägung Kreisumlage, `HH2027_VORLAGE` = "
-             "Beschlussvorlage). **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · "
+             "09.12.2026). Ist-Werte 2022–2024 aus den Jahresabschlüssen 2023 und 2024.\n>\n> **Belege:** „S.“ = "
+             "PDF-Seite in `HH2027_T1` (Teil I); andere Dokumente mit Kennung (`HH2027_ANL3` = Anlage 3 Abwägung "
+             "Kreisumlage, `HH2027_VORLAGE` = Beschlussvorlage, `JA2023`/`JA2024` = Jahresabschluss 2023 bzw. 2024, "
+             "BV 767/2025 und BV 916/2026, jeweils PDF-Seite). **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · "
              "**[KI]** = Einschätzung der KI, keine Feststellung.\n")
     L.append("## Kernaussage\n")
     L.append(f"Die Kreditschulden des Landkreises sinken bis Ende 2026 auf {mio(stand[2026])} Mio. EUR und steigen dann "
@@ -322,19 +619,40 @@ def bericht_v1(d, sha):
              "nahezu verbraucht: Die Sonderrücklage für Investitionen sinkt von 24,6 auf 2,2 Mio. EUR, weil sie die aus "
              "2025 übertragenen Investitionen bezahlt (S. 92). Für die ordentliche Rücklage nennt der Plan zwei "
              f"verschiedene Stände zum Jahresbeginn 2027, {teur(ord92)} TEUR (S. 92) und {teur(rl['ord'][1])} TEUR "
-             f"(S. 769); die Differenz von {teur(diff_ord)} TEUR ist ungeklärt.\n")
+             f"(S. 769); die Differenz von {teur(diff_ord)} TEUR ist ungeklärt. Die Jahresabschlüsse 2023 und 2024 "
+             f"zeigen, woher der Kreis kommt: Die Investitionskredite lagen laut Bilanz Ende 2022 bis 2024 stabil bei "
+             f"{mio(ja['kred'][2022])}, {mio(ja['kred'][2023])} und {mio(ja['kred'][2024])} Mio. EUR, die frei verfügbare "
+             f"ordentliche Rücklage zwischen {mio(min(ja['frei'].values()))} und {mio(max(ja['frei'].values()))} Mio. EUR, Kassenkredite gab "
+             "es nicht (`JA2023` S. 13, 24, `JA2024` S. 13, 26). Bis 2030 steigen die Schulden damit auf mehr als das "
+             "Anderthalbfache des Standes von 2024, und die Rücklage, die 2022 bis 2025 bei rund 31 bis 36 Mio. EUR lag, "
+             "ist 2026 weitgehend aufgebraucht [R].\n")
 
     L.append("## 1 Kreditschulden (Investitionskredite)\n")
     L.append("| TEUR | Ist 2021 | Ist 2022 | Ist 2023 | Ist 2024 | Ist 2025 | Plan 2026 | Plan 2027 | 2028 [R] | "
              "2029 [R] | 2030 |\n|---|" + "---:|" * 10)
     L.append("| Schuldenstand 31.12. | 47.771,2 | 48.624,7 | 48.897,4 | 45.241,6 | 42.108,1 | 38.878,1 | 47.323,6 | "
              f"{teur(stand[2028])} | {teur(stand[2029])} | {teur(stand[2030])} |")
-    L.append("| Kreditaufnahme | | | | | 2.000,0 | – | 11.745,5 | 16.773,7 | 16.787,1 | 648,2 |")
+    L.append(f"| darunter laut Bilanz (JA) | | {teur(ja['kred'][2022])} | {teur(ja['kred'][2023])} | "
+             f"{teur(ja['kred'][2024])} | | | | | | |")
+    L.append("| Kreditaufnahme | | | 4.617,8 | 2.000,0 | 2.000,0 | – | 11.745,5 | 16.773,7 | 16.787,1 | 648,2 |")
     L.append("| Tilgung | 3.795,0 | 3.764,3 | 3.727,3 | 3.655,8 | 3.133,5 | 3.230,0 | 3.300,0 | 3.750,0 | 4.350,0 | "
              "4.140,0 |\n")
     L.append("Belege: Stände 2021–2027, Tilgung bis 2027 und Euro je Einwohner S. 36; Tilgung 2028–2030 S. 37; "
-             "Kreditaufnahme 2027–2030 `HH2027_ANL3` S. 14; Kredit 2025 S. 20; Stand 2030 S. 94. 2028 und 2029 sind "
+             "Kreditaufnahme 2027–2030 `HH2027_ANL3` S. 14; Kredit 2025 S. 20; Kredit 2023 `JA2023` S. 25, 2024 `JA2024` "
+             "S. 27; Bilanzstände `JA2023` S. 13, `JA2024` S. 13; Stand 2030 S. 94. 2028 und 2029 sind "
              "fortgeschrieben [R]; die Fortschreibung trifft den Stand 2030 auf S. 94 genau.\n")
+    L.append("**Plan-Stände und Bilanz.** Die Ist-Werte auf S. 36 sind als „Ist + HER“ bezeichnet und liegen über der "
+             f"Bilanz: 2022 um {teur(her[2022])}, 2023 um {teur(her[2023])} und 2024 um {teur(her[2024])} TEUR [R]. Die "
+             "Differenzen entsprechen genau den Krediten, die am Jahresende ermächtigt, aber noch nicht aufgenommen "
+             "waren: Ende 2022 die 4.617,8 TEUR, die 2023 aus der Ermächtigung 2022 aufgenommen wurden (`JA2023` S. 25); "
+             "Ende 2023 zweimal 2.000,0 TEUR aus der Ermächtigung 2023, aufgenommen 2024 und 2025 (`JA2024` S. 27, "
+             "S. 20); Ende 2024 die verbliebenen 2.000,0 TEUR [R]. Die Bilanz zeigt damit "
+             "die tatsächlich aufgenommenen Kredite, S. 36 die ermächtigten. Die Bilanzstände lassen sich aus "
+             "Vorjahresstand, Aufnahme und Tilgung (S. 36) auf weniger als 0,1 TEUR genau fortschreiben [R].\n")
+    L.append(f"In den Ist-Jahren war der Investitionshaushalt klein: Der Saldo aus Investitionstätigkeit betrug 2023 "
+             f"−8.660,1 TEUR und 2024 −7.909,4 TEUR; finanziert wurde er aus Krediten, Abschreibungen und Entnahmen aus "
+             f"der Sonderrücklage (`JA2023` S. 25, `JA2024` S. 27). Für 2027 plant der Kreis einen Saldo von "
+             f"{teur(d.f(19, 2027) - d.f(22, 2027))} TEUR (S. 121, Zeilen 19 und 22) [R], also fast doppelt so viel.\n")
     L.append("Je Einwohner steigt die Verschuldung von 216,24 EUR (Plan 2026) auf 265,06 EUR (Plan 2027) (S. 36). Die "
              "Zinsen für Kommunalkredite steigen von 670,0 TEUR (2026) auf 2.300,0 TEUR (2030) (S. 767, Konto 551701).\n")
     L.append("**Auffälligkeit Finanzplan Zeile 25 (S. 121).** Die Zeile „Einzahlungen aus der Aufnahme von Krediten "
@@ -369,9 +687,26 @@ def bericht_v1(d, sha):
              "„stehen zum Haushaltsausgleich zur Verfügung“. Die Beschlussvorlage nennt 19,6 Mio. EUR „gemäß "
              "Jahresabschluss 2025“ (`HH2027_VORLAGE` S. 1), das entspricht dem Wert von S. 92. Welcher Stand gilt, "
              "entscheidet Christian (P-24); dieser Bericht löst den Widerspruch nicht auf.\n")
-    L.append("Bilanzwerte (S. 22): Rücklagen 2021 bis 2025 26,6 · 31,6 · 32,9 · 31,2 · 36,5 Mio. EUR; der "
-             "Jahresüberschuss 2025 von 28,7 Mio. EUR teilt sich auf in 26.950,2 TEUR für die ordentliche Rücklage und "
-             "1.746,8 TEUR für die Sonderrücklage (S. 92) [R].\n")
+    L.append("### 3.1 Rücklagen in den Jahresabschlüssen 2022–2024\n")
+    L.append("| TEUR | 31.12.2022 | 31.12.2023 | 31.12.2024 | 31.12.2025 |\n|---|---:|---:|---:|---:|")
+    L.append("| Rücklage aus Überschüssen des ordentlichen Ergebnisses (Bilanz) | " +
+             " | ".join(teur(ja["ord"][j]) for j in (2022, 2023, 2024)) + " | – |")
+    L.append("| davon frei für den Haushaltsausgleich | " + " | ".join(teur(ja["frei"][j]) for j in (2022, 2023, 2024)) +
+             " | 36.485,6 |")
+    L.append("| davon Gegenkonto „Finanzierung von Anlagevermögen“ | " +
+             " | ".join(teur(ja["finav"][j]) for j in (2022, 2023, 2024)) + " | – |")
+    L.append("| Sonderrücklage für Investitionen | " + " | ".join(teur(ja["srl"][j]) for j in (2022, 2023, 2024)) +
+             " | 24.638,3 |")
+    L.append("| Jahresergebnis | " + " | ".join(teur(ja["jer"][j]) for j in (2022, 2023, 2024)) + " | 28.697,1 |\n")
+    L.append("Belege: `JA2023` S. 13 und 24, `JA2024` S. 13 und 26; 2025 S. 22 und S. 92. Der freie Teil 2022 ist "
+             "Bilanzwert minus Gegenkonto [R].\n")
+    L.append("Die Bilanz weist eine sehr hohe ordentliche Rücklage aus (2024: 73,0 Mio. EUR). Mehr als die Hälfte davon "
+             "ist aber nur das Gegenkonto zu verbrauchten Sonderrücklagen, also in Anlagevermögen gebunden. Für den "
+             "Haushaltsausgleich standen 2024 „nur 31.230.976,97 EUR“ zur Verfügung (`JA2024` S. 26). Genau diese freien "
+             "Beträge stehen im Plan 2027 als „Rücklagen“ (S. 22) [R]. Der freie Teil lag 2022 bis 2024 stabil bei "
+             "31 bis 33 Mio. EUR, stieg mit dem Überschuss 2025 auf 36,5 Mio. EUR und fällt nach dem Defizit 2026 auf "
+             "19,7 Mio. EUR (S. 92). Der Jahresüberschuss 2025 von 28,7 Mio. EUR teilt sich auf in 26.950,2 TEUR für die "
+             "ordentliche Rücklage und 1.746,8 TEUR für die Sonderrücklage (S. 92) [R].\n")
 
     L.append("## 4 Sonderrücklage für Investitionen\n")
     L.append("| TEUR | Betrag |\n|---|---:|")
@@ -382,6 +717,11 @@ def bericht_v1(d, sha):
              "(S. 35, `HH2027_ANL3` S. 14); danach stehen „Mittel aus der Sonderrücklage für Investitionen … nicht mehr "
              "zur Verfügung“ (`HH2027_ANL3` S. 14). Der hohe Bestand Ende 2025 erklärt sich aus den hohen übertragenen "
              "Ermächtigungen (S. 25): 51.286,6 TEUR investive Ermächtigungen wurden nach 2026 übertragen (S. 20).\n")
+    L.append(f"Verlauf: Die Sonderrücklage stand Ende 2022 bei {mio(ja['srl'][2022])}, 2023 bei {mio(ja['srl'][2023])} "
+             f"und 2024 bei {mio(ja['srl'][2024])} Mio. EUR; entnommen wurden 2023 2.489,3 TEUR und 2024 4.298,8 TEUR "
+             "für Investitionen (`JA2023` S. 25, `JA2024` S. 27). Ende 2025 waren es 24,6 Mio. EUR, Ende 2026 noch "
+             "2,2 Mio. EUR (S. 92). Hinweis: Der Jahresabschluss 2023 nennt die Entnahme 2023 an zwei Stellen "
+             "unterschiedlich, 2.489.289,58 EUR (S. 24) und 2.489.296,58 EUR (S. 25), Differenz 7,00 EUR.\n")
     L.append(f"Gegenbuchung: Die Position 1.2.1 „Finanzierung von Investitionen aus Sonderrücklage (Anlagevermögen)“ "
              f"wächst von {teur(rl['inv'][0])} auf {teur(rl['inv'][1])} TEUR, also um {teur(d_inv)} TEUR (S. 769). Das "
              "ist genau der Verbrauch der Sonderrücklage abzüglich der Zuführung 2025 [R]. Das Geld ist also in "
@@ -404,6 +744,11 @@ def bericht_v1(d, sha):
     L.append("Ab 2028 ist der Bestand negativ. Der Höchstbetrag der Liquiditätskredite liegt 2027 bei 20,0 Mio. EUR "
              f"(`HH2027_VORLAGE` S. 2); 2030 fehlen nach Plan {mio(-fmb[2030])} Mio. EUR. Laut S. 35 sind ca. 80 % des "
              "Bestands Ende 2025 gebundene Mittel. Details: T9 A2 (Liquidität).\n")
+    L.append(f"Zum Vergleich die Bilanz: Liquide Mittel Ende 2022 {teur(ja['liq'][2022])}, 2023 {teur(ja['liq'][2023])} "
+             f"und 2024 {teur(ja['liq'][2024])} TEUR, Verbindlichkeiten aus Liquiditätskrediten jeweils 0 (`JA2023` "
+             "S. 13 und 22, `JA2024` S. 13 und 25). [KI] Liquide Mittel der Bilanz und Finanzmittelbestand des Plans "
+             "sind nicht deckungsgleich abgegrenzt; der Sprung auf 109,2 Mio. EUR Ende 2025 passt zu den hohen "
+             "übertragenen Ermächtigungen (S. 20) und dem Überschuss 2025.\n")
 
     L.append("## 6 Faktencheck\n")
     L.append("| Aussage der Verwaltung | Zahlen im Plan | Bewertung |\n|---|---|---|")
@@ -417,6 +762,9 @@ def bericht_v1(d, sha):
     L.append(f"| „Neuverschuldung von 27.184,5 TEUR“ bis 2030 (S. 94) | Fortschreibung aus Kreditaufnahme "
              f"(`HH2027_ANL3` S. 14) und Tilgung (S. 37) ergibt {teur(stand[2030] - stand[2025])} TEUR [R]. | Stimmt. "
              "Kassenkredite kommen hinzu und sind darin nicht enthalten. |")
+    L.append(f"| „Verschuldung Ist 2023: 48.897,4 TEUR“ (S. 36, „Ist + HER“) | Bilanz 31.12.2023: "
+             f"{teur(ja['kred'][2023])} TEUR (`JA2023` S. 13). | Stimmt mit dem Zusatz „+ HER“ (ermächtigte, später "
+             "aufgenommene Kredite); als Bilanzstand zu hoch. |")
     L.append("| „Die Liquidität war über das gesamte Haushaltsjahr gesichert“ (2025, S. 20) | Bestand Ende 2025 "
              "109.185,2 TEUR (S. 122), davon ca. 80 % gebunden (S. 35). | Stimmt für 2025. |")
     L.append("")
@@ -435,7 +783,7 @@ def bericht_v1(d, sha):
 
 
 # ------------------------------------------------------------------ Bericht V2
-def bericht_v2(d, sha, sv, v1):
+def bericht_v2(d, sha, sv, v1, vj):
     tot = lambda key, flt=lambda m: True: {j: sum(m[key][j] for m in sv if flt(m)) for j in JAHRE_FP}
     bund = lambda m: not m["landesarm"]
     sv_j = tot("sv", bund)
@@ -469,26 +817,42 @@ def bericht_v2(d, sha, sv, v1):
     tb26 = [m for m in sv if m["produkt"] == "54211" and m["massnahme"].startswith("02.")]
     tb26_a = sum(sum(m["ausz"].values()) for m in tb26)
     tb26_s = sum(sum(m["sv"].values()) for m in tb26)
+    # Vorjahresabgleich (TEUR aus den Belegzeilen VJ)
+    vz = vj_kennzahlen(sv, vj)
+    svm, k = vz["svm"], vz
+    for mn in ("01.0132", "01.0540", "01.0944"):
+        m = svm[mn]
+        pruefe(f"{mn}: SV minus Auszahlungen 2026–2030 (HH 2027) = HHR VJ + Rechnungsergebnis VJ (NT 2026)",
+               abs((sum(m["sv"].values()) - sum(m["ausz"].values())) / 1e3 - k["rest"][mn]) < 0.05,
+               f"{teur(sum(m['sv'].values()) - sum(m['ausz'].values()))} = {fz(k['hhr'][mn])} + {fz(k['re'][mn])}")
+    for mn, (jahr, wert) in k["nt_sv"].items():
+        pruefe(f"{mn}: Sondervermögen {jahr} im Nachtrag 2026 = HH 2027", abs(svm[mn]["sv"][jahr] / 1e3 - wert) < 0.05,
+               fz(wert))
 
     L = []
     L.append("# V2 – Bundes-Sondervermögen Infrastruktur im Haushalt 2027\n")
     L.append(f"> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus "
-             f"`db/haushalt.sqlite` (SHA-256 {sha[:12]}…). HH 2027, Planstand **Vorlage**. Kein Abgleich mit "
-             "Vorjahresplänen (E-007); das Vergleichsmodell liegt bereit (`out/vorjahresvergleich_modell.csv`).\n>\n"
+             f"`db/haushalt.sqlite` (SHA-256 {sha[:12]}…). HH 2027, Planstand **Vorlage**. Vorjahresabgleich mit den "
+             "Plänen 2024–2026 und dem 1. Nachtrag 2026 (Abschnitt 3.1 und 6, `out/vorjahresvergleich_modell.csv`).\n>\n"
+             "> **Belege:** „S.“ = PDF-Seite in `HH2027_T1`; `HH2024_KF` = Haushalt 2024 Kurzfassung (BV 575/2023/1), "
+             "`HH2025_T1` = Haushalt 2025 Teil I (BV 724/2024/1), `HH2026_T1` = Haushalt 2026 Teil I (BV 871/2025), "
+             "`HH2026_NT1` = 1. Nachtrag 2026 (BV 973/2026), jeweils PDF-Seite.\n>\n"
              "> **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[These]** = "
              "These von Christian (Bewertung, keine Feststellung) · **[KI]** = Einschätzung der KI.\n")
     L.append("## Kernaussage\n")
     L.append(f"Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im "
              f"Investitionsprogramm 2026–2030 sind davon {mio(sv_sum)} Mio. EUR für {sum(1 for m in sv if bund(m))} Maßnahmen eingeplant, "
-             f"{mio(rest)} Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Plan belegt einen Teil von "
-             f"Christians These: Mindestens {len(vor26)} Maßnahmen führen laut Plan schon vor 2026 Kosten, bei {len(ueber)} davon decken "
-             f"die Bundesmittel auch vorher veranschlagte Kosten von zusammen {teur(ueber_sum)} TEUR [R], und bei "
-             f"{len(voll)} Maßnahmen trägt das Sondervermögen die gesamten Kosten. Mit dem Nachtrag 2026, der die ersten "
-             "Straßenbaumaßnahmen aus dem Sondervermögen brachte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR "
-             "(S. 21–22, S. 110–112); einen ausdrücklichen Zusammenhang nennt der Vorbericht nicht. Dass dadurch "
-             "Sozialausgaben finanziert werden, steht so in keinem Dokument; der Weg dahin läuft über die gemeinsame "
-             "Kasse und ist nur mittelbar zu zeigen. Ob die Maßnahmen schon in früheren Plänen standen, lässt sich erst "
-             "mit den Vorjahres-PDFs prüfen.\n")
+             f"{mio(rest)} Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Abgleich mit den Haushalten "
+             f"2024 bis 2026 bestätigt den ersten Teil von Christians These weitgehend: {len(k['frueher'])} der "
+             f"{len(sv)} Maßnahmen standen schon in früheren Plänen. {len(k['inv26'])} davon waren im Haushalt 2026 "
+             f"für 2025 bis 2029 als Investitionen ohne Bundesmittel mit zusammen {fz(k['inv26_sum'])} TEUR veranschlagt, also aus "
+             f"eigenen Mitteln oder Krediten [R]; jetzt trägt das Sondervermögen dort {fz(k['inv26_sv'])} TEUR. Die "
+             f"Straßenmaßnahmen standen vorher überwiegend als kleinere Erhaltungsansätze im Ergebnishaushalt. Bei "
+             f"Leuna, Wallwitz und Wettin decken die Bundesmittel zusätzlich Haushaltsreste und Zahlungen aus 2025 von "
+             f"zusammen {fz(sum(k['rest'].values()))} TEUR [R]. Mit dem Nachtrag 2026, der das Sondervermögen "
+             "einführte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR (S. 22). Dass dadurch Sozialausgaben finanziert "
+             "werden, steht in keinem Dokument; der Weg dahin läuft über die gemeinsame Kasse und ist nur mittelbar "
+             "zu zeigen.\n")
 
     L.append("## 1 Was der Plan zum Sondervermögen sagt\n")
     L.append("- Der Landkreis erhält 56,7 Mio. EUR, die kreisangehörigen Gemeinden zusammen 71,2 Mio. EUR "
@@ -531,40 +895,65 @@ def bericht_v2(d, sha, sv, v1):
     L.append("**[These]** Vorhaben, die schon in Vorjahren geplant waren, laufen jetzt als „neue“ Investitionen über "
              "das Sondervermögen. Das ist faktisch eine Sanierung des Kreishaushalts: Eigenmittel werden frei, und mit "
              "Bundesschulden werden mehr Sozialausgaben zu Lasten eigener Investitionen finanziert.\n")
-    L.append("Die These hat drei Teile. Der Plan 2027 allein erlaubt folgende Aussagen:\n")
-    L.append("### 3.1 Vor 2026 laufende oder geplante Vorhaben im Sondervermögen – **im Plan belegt, teilweise**\n")
+    L.append("Die These hat drei Teile. Grundlage sind der Plan 2027 und die Pläne 2024 bis 2026 einschließlich "
+             "des 1. Nachtrags 2026:\n")
+    L.append(f"### 3.1 Früher geplante Vorhaben im Sondervermögen – **belegt für {len(k['frueher'])} von "
+             f"{len(sv)} Maßnahmen**\n")
+    L.append("Wo die Maßnahmen in den Plänen standen (TEUR, Summe der Planjahre im jeweiligen Plan; I = "
+             "Investition ohne Bundesmittel, E = Erhaltungsaufwand im Ergebnishaushalt):\n")
+    L.append("| Maßnahme | Plan 2024 (2023–27) | Plan 2025 (2024–28) | Plan 2026 (2025–29) | Nachtrag 2026: Reste "
+             "2025 | Sondervermögen 2026–30 (HH 2027) |\n|---|---:|---:|---:|---:|---:|")
+    for m in sv:
+        mn = m["massnahme"]
+        zellen = [k["zelle"][mn][dok] for dok in ("HH2024_KF", "HH2025_T1", "HH2026_T1")]
+        L.append(f"| {m['name']} | " + " | ".join(zellen) + f" | {k['restzelle'][mn]} | {teur(sum(m['sv'].values()))} |")
+    L.append("\nBelege: `out/vorjahresvergleich_modell.csv` (Dokument und Seite je Zeile). Reste 2025 = Haushaltsrest "
+             "(HHR VJ) plus Rechnungsergebnis Vorjahr bzw. Rückstellung 2025 laut Nachtrag (`HH2026_NT1` S. 35–45).\n")
     L.append("Fakten:")
-    L.append("- **SekS Leuna:** Laufzeit „gesamt 2025–2029“, Gesamtkosten 8.000,0 TEUR, beantragt aus dem "
-             "Sondervermögen 8.000,0 TEUR (S. 31). In Anlage 3 fließen 2026 schon 150,0 TEUR Bundesmittel ohne "
-             "Auszahlung, 2027 1.175,0 TEUR bei 825,0 TEUR Auszahlung (S. 107). Über 2026–2029 stehen 8.000,0 TEUR "
-             "Bundesmittel 7.500,0 TEUR Auszahlungen gegenüber; da die Laufzeit 2025 beginnt, betreffen die 500,0 TEUR Differenz "
-             "Ausgaben, die schon 2025 veranschlagt waren [R].")
-    L.append("- **Burg-Gymnasium Wettin, Kunsttrakt:** Gesamtkosten 1.200,0 TEUR, Auszahlung ab 2026 nur noch "
-             "250,0 TEUR, Bundesmittel 2026 aber 1.200,0 TEUR, „Zuschuss“ −950,0 TEUR (S. 107). Das Objekt läuft unter "
-             "„Burg-Gymnasium Wettin 2015 - 2026“. 950,0 TEUR der Kosten stehen nicht mehr im Programm ab 2026, waren "
-             "also vorher veranschlagt (bezahlt oder als Ermächtigung übertragen), und werden nun aus dem "
-             "Sondervermögen gedeckt [R].")
-    L.append("- **Brücke über die Luppe (K 2177):** Laufzeit „gesamt 2023–2027“, 1.426,8 TEUR; 1.280,0 TEUR (90 %) "
-             "kommen aus dem Sondervermögen (S. 34). Die übrigen 146,8 TEUR fielen vor 2026 an und blieben beim Landkreis [R].")
-    L.append(f"- **Vollfinanzierung:** Bei {len(voll)} Maßnahmen ({'; '.join(m['name'] for m in voll)}) "
-             "entsprechen die eingeplanten Bundesmittel den gesamten Kosten (S. 31, S. 106–107). Ein Eigenanteil des Landkreises "
-             "ist dort nicht vorgesehen.")
+    L.append(f"- **{len(k['frueher'])} von {len(sv)} Maßnahmen** standen schon in einem der Pläne 2024 bis 2026. Nur "
+             "K 2065 Möhstinsdorf taucht in keinem davon auf; der Nachtrag 2026 nennt aber auch dort Reste aus 2025 "
+             "(Rückstellung 9,7 TEUR, Haushaltsrest 20,4 TEUR, `HH2026_NT1` S. 35, 43).")
+    L.append(f"- **Gleiche Kosten, neue Finanzierung:** Das FTZ-Funktionsgebäude stand im Plan 2025 mit 2.250,0 TEUR "
+             "Planung 2027 und „2028/29 - Neubau Funktionsgebäude - 5.200,0 T€“, zusammen 7.450,0 TEUR, im Plan 2026 mit "
+             "7.450,0 TEUR für 2027 bis 2029 (`HH2025_T1` S. 108, `HH2026_T1` S. 114), Leuna mit 8.000,0 TEUR "
+             "(500,0 + 5.000,0 + 2.500,0; `HH2025_T1` S. 108, `HH2026_T1` S. 115) und der Kunsttrakt Wettin seit dem Plan "
+             "2024 mit 1.200,0 TEUR (`HH2024_KF` S. 102). Fördermittel waren dort nicht veranschlagt; für Leuna stand "
+             "nur der Hinweis „Finanzierung im Rahmen eines Förderprogramms geplant“. Heute zahlt das Sondervermögen "
+             "jeweils genau diese Summe (Abschnitt 2).")
+    L.append("- **Teurer geworden:** Die Kfz-Halle im FTZ (3. Bauabschnitt) stand 2024 mit 1.600,0 TEUR im Plan "
+             "(`HH2024_KF` S. 102), 2025 und 2026 mit 2.050,0 TEUR, seit dem Nachtrag mit 6.000,0 TEUR (`HH2026_NT1` "
+             "S. 38). Die Sporthalle Wallwitz stieg von 2.200,0 TEUR (Plan 2024, Auszahlungen ab 2024) über 4.200,0 TEUR "
+             "(Plan 2025) auf 5.500,0 TEUR (`HH2026_NT1` S. 39).")
+    L.append("- **Verschoben:** Die Luppe-Brücke war für 2025 veranschlagt (Plan 2024: 865,0 TEUR mit "
+             "Verpflichtungsermächtigung, Pläne 2025 und 2026: 1.280,0 TEUR) und steht jetzt mit denselben 1.280,0 TEUR "
+             "für 2027 im Plan, voll aus dem Sondervermögen (`HH2026_NT1` S. 45). Leuna wanderte von 2025/2026 nach "
+             "2027 bis 2029.")
+    L.append(f"- **Reste aus 2025 werden mitfinanziert:** Die Spalte „SV minus Auszahlungen“ aus Abschnitt 2 erklärt "
+             f"sich vollständig aus dem Nachtrag 2026: Leuna 500,0 TEUR = Haushaltsrest 500,0 TEUR; Wallwitz "
+             f"372,0 TEUR = Haushaltsrest 312,0 + Rechnungsergebnis 2025 60,0 TEUR; Wettin 950,0 TEUR = Haushaltsrest "
+             f"919,1 + Rechnungsergebnis 30,9 TEUR (`HH2026_NT1` S. 39) [R]. Die Bundesmittel decken also auch Geld, das "
+             f"2025 schon ermächtigt oder ausgegeben war, zusammen {fz(sum(k['rest'].values()))} TEUR.")
+    L.append("- **Straßenbau:** K 2272 Gatterstädt stand im Plan 2026 schon als Investition mit 553,0 TEUR; der "
+             "Nachtrag erhöhte auf 1.000,0 TEUR und deckt genau 553,0 TEUR aus dem Sondervermögen, der eigene Anteil "
+             "sank von 553,0 auf 447,0 TEUR (`HH2026_T1` S. 120, `HH2026_NT1` S. 45). K 2064 Kütten (150,0), K 2110 "
+             "Domnitz (167,0), K 2149 Etzdorf (920,0) und K 2150 Holleben (550,0 TEUR) standen vorher als "
+             "Erhaltungsaufwand im Ergebnishaushalt (`HH2025_T1` S. 105–106, `HH2026_T1` S. 110–111). Als Investitionen "
+             f"mit 800,0 bis 1.645,3 TEUR sind sie neu und deutlich größer. Alle sechs Straßenmaßnahmen 2026 zusammen "
+             f"(einschließlich K 2065 und K 2272) trägt das Sondervermögen zu {fz(100 * tb26_s / tb26_a, 0)} % "
+             f"({teur(tb26_s)} von {teur(tb26_a)} TEUR) [R].")
     L.append("\nGegenbefund:")
-    L.append(f"- Die sechs Straßenmaßnahmen von 2026 (K 2064, K 2065, K 2110, K 2149, K 2150, K 2272) kamen laut "
-             "Vorbericht mit dem Nachtrag 2026 als „bisher nicht veranschlagte Auszahlungen … im Bereich Straßenbau“ "
-             f"hinzu (S. 21), fünf davon mit Kreistagsbeschluss 917/26 (S. 110–112). Sie sind zu "
-             f"{fz(100 * tb26_s / tb26_a, 0)} % aus dem Sondervermögen finanziert ({teur(tb26_s)} von {teur(tb26_a)} "
-             "TEUR) [R], der Rest aus eigenen Mitteln. Gegenüber dem Haushalt 2026 waren sie also neu.")
-    L.append("- FTZ-Funktionsgebäude (ab 2027) und Hallenbeleuchtung Landsberg (2027) beginnen laut Plan erst mit "
-             "dem Sondervermögen; SekS Wallwitz läuft laut Plan 2026–2029 (S. 31).")
+    L.append("- Kein Vorhaben ist nur umetikettiert: Bei Kfz-Halle, Wallwitz und den Straßen ist der Umfang gewachsen, "
+             "die Bundesmittel bezahlen also auch Neues.")
+    L.append("- Die Hallenbeleuchtung Landsberg läuft seit dem Plan 2024 und war schon zur Hälfte gefördert "
+             "(Sportstättenförderung 50 %, `HH2025_T1` S. 112); der Landesarm ersetzt hier eine frühere Landesförderung.")
     L.append("\nAuffälligkeit:")
-    L.append(f"- **SekS Wallwitz, Sporthalle:** Laufzeit „gesamt 2026–2029“, Gesamtkosten 5.500,0 TEUR, alles aus dem "
-             f"Sondervermögen beantragt (S. 31). Anlage 3 zeigt 2026–2030 nur {teur(sum(ww['ausz'].values()))} TEUR "
-             f"Auszahlungen, 2029 0,0 TEUR, aber 5.500,0 TEUR Bundesmittel (S. 107). {teur(ww_diff)} TEUR Bundesmittel "
-             "stehen keiner Auszahlung im Programm gegenüber [R]. Vor 2026 kann der Betrag nach der Laufzeit nicht "
-             "veranschlagt sein; die Ursache ist offen (Frage an die Verwaltung).")
-    L.append("\nOffen: Ob die Maßnahmen in früheren Haushalten oder Finanzplanungen mit Eigenmitteln oder Krediten "
-             "vorgesehen waren, zeigt nur der Abgleich mit den Plänen 2024–2026. Das Modell dafür steht bereit (Abschnitt 6).\n")
+    L.append("- **Erhaltung und Investition nebeneinander:** Für K 2110 Domnitz (167,0 TEUR) und K 2150 Holleben "
+             "(550,0 TEUR) bleibt der Erhaltungsansatz 2026 im Nachtrag stehen, obwohl dieselbe Straße zusätzlich als "
+             "Investition mit 1.000,0 bzw. 1.645,3 TEUR veranschlagt ist (`HH2026_NT1` S. 35–36, 43–44). Ob es sich um "
+             "verschiedene Abschnitte handelt, sagt der Plan nicht (Frage an die Verwaltung).")
+    L.append("- **Laufzeit Wallwitz:** Der Vorbericht 2027 nennt „gesamt 2026–2029“ (S. 31). Tatsächlich standen "
+             "Auszahlungen ab 2024 im Plan (`HH2024_KF` S. 102, Verpflichtungsermächtigung 1.800,0 TEUR), 2025 wurden "
+             "60,0 TEUR ausgegeben (`HH2026_NT1` S. 39).\n")
 
     L.append("### 3.2 Entlastung des Kreishaushalts – **im Finanzhaushalt belegt**\n")
     L.append("Fakten:")
@@ -572,9 +961,13 @@ def bericht_v2(d, sha, sv, v1):
              "Kreditaufnahme um 9.622,0 TEUR und die Verpflichtungsermächtigungen um 9.125,3 TEUR gesenkt (S. 22), "
              "obwohl gleichzeitig neue Straßenbaumaßnahmen dazukamen (S. 21). 2026 ist nach dem Nachtrag kein "
              "Kommunalkredit mehr eingeplant (`HH2027_ANL3` S. 14).")
-    L.append("- Ein Teil der Bundesmittel deckt Ausgaben, die vor 2026 mit eigenen Mitteln veranschlagt waren "
-             f"(Leuna, Wettin, zusammen {teur(ueber_sum)} TEUR [R]). Dieses Geld fließt in die "
-             "Kasse zurück bzw. bleibt dort.")
+    L.append(f"- Für {len(k['inv26'])} Vorhaben, die der Haushalt 2026 mit {fz(k['inv26_sum'])} TEUR ohne "
+             f"Bundesmittel veranschlagt hatte, stehen jetzt {fz(k['inv26_sv'])} TEUR Sondervermögen im Plan [R] "
+             "(Abschnitt 3.1). Im Nachtrag 2026 fielen dadurch 2026 allein bei Kfz-Halle, Leuna, Wettin und "
+             "Gatterstädt eigene Ansätze weg oder wurden durch Bundesmittel ersetzt (`HH2026_NT1` S. 22–23, 38–39, 45).")
+    L.append(f"- Ein Teil der Bundesmittel deckt Ausgaben, die 2025 schon ermächtigt oder bezahlt waren (Leuna, "
+             f"Wallwitz, Wettin, zusammen {fz(sum(k['rest'].values()))} TEUR [R]). Dieses Geld fließt in die Kasse "
+             "zurück bzw. bleibt dort.")
     L.append("- Trotzdem bleibt ein eigener Finanzierungsbedarf von 20,5 Mio. EUR 2027 und 23,4 Mio. EUR 2028 und 2029, "
              "der überwiegend über Kredite gedeckt wird (`HH2027_ANL3` S. 14). Die Kreditschulden steigen bis 2030 um "
              "27,2 Mio. EUR (S. 94, V1).")
@@ -592,6 +985,10 @@ def bericht_v2(d, sha, sv, v1):
              "33.464,3 auf 24.884,7 TEUR (S. 93).")
     L.append("- Die Verwaltung schreibt selbst, dass „teils wichtige Investitionen verschoben werden“ müssen "
              "(`HH2027_ANL3` S. 20).")
+    L.append("- Derselbe Nachtrag 2026 schob eigenfinanzierte Vorhaben nach hinten: Das Rechenzentrum im FTZ "
+             "(Plan 2026: 3.350,0 TEUR in 2026) entfiel 2026 und steht jetzt mit 2.100,0 TEUR für 2027 im Plan; der "
+             "Ersatzneubau der Förderschule GE sank 2026 von 2.400,0 auf 100,0 TEUR und folgt ab 2027 "
+             "(`HH2026_T1` S. 114, `HH2026_NT1` S. 22, S. 106 und 108).")
     L.append("- Transferaufwendungen steigen von 198,1 Mio. EUR (2026) auf 216,5 Mio. EUR (2030) (S. 120).")
     L.append("- Die Rücklagenübersicht erklärt auch die Sonderrücklage für Investitionen als „zum Haushaltsausgleich "
              "zur Verfügung“ stehend (S. 769, V1 Abschnitt 4).")
@@ -601,18 +998,21 @@ def bericht_v2(d, sha, sv, v1):
              "Mittel oder Kredite ersetzt, lässt den Finanzmittelbestand später ins Minus laufen und verschiebt den "
              "Zeitpunkt der Kassenkredite, aus denen dann auch die laufenden Fehlbeträge bezahlt werden. In diesem "
              "Sinn ist die These plausibel. Dass gezielt eigene Investitionen zugunsten von Sozialausgaben gestrichen "
-             "werden, lässt sich aus dem Plan 2027 nicht belegen. Der Rückgang der Investitionen ab 2029 ist "
+             "werden, lässt sich aus den Plänen nicht belegen; die Verschiebungen im Nachtrag 2026 nennen keinen solchen Grund. Der Rückgang der Investitionen ab 2029 ist "
              "dokumentiert, die Ursache nennt der Plan mit der Finanzlage allgemein.\n")
 
     L.append("### 3.4 Ergebnis\n")
     L.append("| Teil der These | Stand | Belege |\n|---|---|---|")
-    L.append("| Früher geplante Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, "
-             "Luppe); Straßenbau 2026 war neu; Wallwitz: 372,0 TEUR ungeklärt | S. 21, 31, 34, 107 |")
+    L.append(f"| Früher geplante Vorhaben laufen über das Sondervermögen | weitgehend belegt: {len(k['frueher'])} "
+             f"von {len(sv)} Maßnahmen in früheren Plänen, {len(k['inv26'])} davon als eigenfinanzierte Investition "
+             f"({fz(k['inv26_sum'])} TEUR im Plan 2026); Umfang teils gewachsen, Straßen vorher nur Erhaltung | "
+             "Abschnitt 3.1, `HH2024_KF`, `HH2025_T1`, `HH2026_T1`, `HH2026_NT1` |")
     L.append("| Eigenmittel werden frei, Haushalt wird entlastet | belegt für Kredite und Kasse; nicht für den "
              "Ergebnishaushalt | S. 22, 107, `HH2027_ANL3` S. 14 |")
     L.append("| Mehr Sozialausgaben zu Lasten eigener Investitionen über Bundesschulden | nicht direkt belegt; "
              "über die gemeinsame Kasse mittelbar plausibel | S. 120–122, 769, `HH2027_ANL3` S. 20 |")
-    L.append("| Vorjahresplanung der Maßnahmen | offen bis zur Freigabe der Vorjahres-PDFs (E-007) | – |\n")
+    L.append("| Eigene Investitionen werden verschoben | belegt für Rechenzentrum FTZ und Förderschule GE im "
+             "Nachtrag 2026; ein Bezug zu Sozialausgaben steht nicht im Plan | `HH2026_NT1` S. 22 |\n")
 
     L.append("## 4 Faktencheck\n")
     L.append("| Aussage der Verwaltung | Zahlen im Plan | Bewertung |\n|---|---|---|")
@@ -625,9 +1025,15 @@ def bericht_v2(d, sha, sv, v1):
              "27,2 Mio. EUR bis 2030 (S. 94). | Stimmt. |")
     L.append("| Hochbau 2027: „davon 4.255,0 TEUR aus dem Sondervermögen“ (S. 31) | Anlage 3: " + teur(hb_sv[2027]) +
              " TEUR [R]. | Stimmt. |")
-    L.append("| Maßnahmen werden als Investitionen 2027 dargestellt (S. 31–34) | Leuna „gesamt 2025–2029“, Luppe "
-             "„gesamt 2023–2027“, Wettin-Erstattung 950,0 TEUR für Ausgaben vor 2026. | Darstellung als neue "
-             "Vorhaben trifft auf diese Maßnahmen nicht zu; der Vorbericht nennt die frühere Laufzeit aber offen. |\n")
+    L.append("| Maßnahmen werden als Investitionen 2027 dargestellt (S. 31–34) | 12 von 13 Maßnahmen standen in den "
+             "Plänen 2024–2026, Funktionsgebäude, Leuna und Wettin mit denselben Kosten (Abschnitt 3.1). | Darstellung "
+             "als neue Vorhaben trifft nicht zu; der Vorbericht nennt frühere Laufzeiten nur teilweise. |")
+    L.append("| „bisher nicht veranschlagte Auszahlungen … im Bereich Straßenbau“ (Nachtrag 2026, S. 21) | K 2272 "
+             "Gatterstädt war mit 553,0 TEUR veranschlagt (`HH2026_T1` S. 120); vier weitere Straßen standen als "
+             "Erhaltungsaufwand im Plan. | Für die Investitionen überwiegend richtig, für Gatterstädt nicht. |")
+    L.append("| SekS Wallwitz „gesamt 2026–2029“ (S. 31) | Plan 2024: 400,0 TEUR in 2024 und 1.800,0 TEUR in 2025; "
+             "Ausgabe 2025 60,0 TEUR (`HH2024_KF` S. 102, `HH2026_NT1` S. 39). | Ungenau, das Vorhaben läuft seit "
+             "2024. |\n")
 
     L.append("## 5 Rechtliche Einordnung\n")
     L.append("Einordnung durch Thread R (03.12.2026), Fundstellen und Wortlaut in `docs/06_RECHTSGRUNDLAGEN.md` "
@@ -658,16 +1064,29 @@ def bericht_v2(d, sha, sv, v1):
              "Maßnahmebeginn nennt der Plan nicht (Frage an die Verwaltung).")
     L.append("- **Leuna (Laufzeit laut Plan ab 2025) und Wettin (Kosten vor 2026):** zulässig, sofern der rechtliche "
              "Maßnahmebeginn am oder nach dem 01.01.2025 liegt; bei Beginn vor 2026 ist die Anzeige nachzuholen "
-             "(§ 9 Abs. 1 Satz 2 Infra-SVG). Den Beginn nennt der Plan auch hier nicht.\n")
-    L.append("## 6 Vorjahresvergleich (Modell, noch ohne Daten)\n")
-    L.append("Nach Freigabe der Vorjahres-PDFs (E-007) wird für jede Maßnahme aus Abschnitt 2 geprüft:\n")
-    L.append("1. Stand die Maßnahme im Investitionsprogramm 2024, 2025 oder 2026 (Ursprungsplan und Nachtrag)?")
-    L.append("2. Mit welchen Auszahlungen und welcher Finanzierung (Eigenmittel, Kredit, Sonderrücklage, andere "
-             "Fördermittel)?")
-    L.append("3. Welche eigenen Mittel ersetzt das Sondervermögen also gegenüber dem Vorjahresplan [R]?")
-    L.append("4. Welche Maßnahmen sind gegenüber den Vorjahresplänen weggefallen oder nach hinten geschoben?\n")
-    L.append("Die Tabelle `out/vorjahresvergleich_modell.csv` enthält dafür je Maßnahme und Vorjahr eine leere Zeile "
-             "mit Belegfeldern (Dokument, Seite).\n")
+             "(§ 9 Abs. 1 Satz 2 Infra-SVG). Den Beginn nennt der Plan auch hier nicht.")
+    L.append("- **Hinweis aus den Vorjahresplänen:** Für den Kunsttrakt Wettin standen schon 2023 und 2024 "
+             "Auszahlungen im Plan (50,0 und 550,0 TEUR, `HH2024_KF` S. 102), für Wallwitz ab 2024 (400,0 TEUR). Lag der "
+             "rechtliche Maßnahmebeginn vor dem 01.01.2025, wären sie nur als selbständiger Abschnitt förderfähig; ob "
+             "die Ansätze abgeflossen sind, zeigen die Pläne nicht (Frage an die Verwaltung).\n")
+    L.append("## 6 Vorjahresvergleich – Methode und Daten\n")
+    L.append("Geprüft wurden die Investitionsprogramme und Erhaltungsübersichten der Haushalte 2024 (nur Kurzfassung "
+             "veröffentlicht), 2025 und 2026 sowie der 1. Nachtrag 2026, jeweils über Produkt und Maßnahmennummer. "
+             f"{len(VJ)} Belegzeilen sind wörtlich gegen den Seitentext geprüft (`out/pruefungen.txt`); dass eine "
+             "Maßnahme in einem Plan fehlt, ist über alle Seiten der Anlagen geprüft. Ergebnis je Maßnahme und Plan: "
+             "`out/vorjahresvergleich_modell.csv` (Auszahlungen, Erhaltungsaufwand, Finanzierung, Dokument, Seite).\n")
+    L.append("Antworten auf die vier Prüffragen:\n")
+    L.append(f"1. **Enthalten?** {len(k['frueher'])} von {len(sv)} Maßnahmen: {len(k['inv26'])} als Investition ohne "
+             "Fördermittel, die Hallenbeleuchtung Landsberg als geförderte Investition und vier Straßen als "
+             "Erhaltungsaufwand (Abschnitt 3.1).")
+    L.append("2. **Finanzierung vorher?** Ohne Fördermittel, also aus Investitionspauschale, Sonderrücklage oder "
+             "Kredit; einzige Ausnahme ist die Hallenbeleuchtung Landsberg (50 % Sportstättenförderung).")
+    L.append(f"3. **Ersetzte eigene Mittel [R]:** Gegenüber dem Haushalt 2026 vor dem Nachtrag {fz(k['inv26_sum'])} TEUR "
+             f"Investitionsansätze ohne Bundesmittel, dazu {fz(sum(k['rest'].values()))} TEUR Reste aus 2025. Ein Teil "
+             "des Sondervermögens bezahlt zusätzlich die Kostensteigerungen.")
+    L.append("4. **Weggefallen oder verschoben?** Keine Maßnahme ist weggefallen; verschoben wurden Luppe-Brücke "
+             "(2025 → 2027) und Leuna (2025/26 → 2027–29). Im selben Nachtrag wurden das Rechenzentrum FTZ und die "
+             "Förderschule GE auf 2027 ff. verschoben (Abschnitt 3.3).\n")
     atlas = {"id": "V2", "titel": "V2 – Bundes-Sondervermögen Infrastruktur",
              "datei": "analysen/verbindlichkeiten_ruecklagen/V2_SONDERVERMOEGEN.md",
              "kernaussage": L[L.index("## Kernaussage\n") + 1].strip()}
@@ -683,21 +1102,25 @@ def main():
     OUT.mkdir(exist_ok=True)
     textbelege(d)
     sv = sv_massnahmen(d)
-    schreibe_csv(sv)
+    q = Quellen()
+    vj = vorjahre(d, q, sv)
+    schreibe_csv(sv, vj)
     v1, a1, v1d = bericht_v1(d, sha)
-    v2, a2 = bericht_v2(d, sha, sv, v1d)
+    v2, a2 = bericht_v2(d, sha, sv, v1d, vj)
     (OUT_DIR / "V1_VERBINDLICHKEITEN_RUECKLAGEN.md").write_text(v1 + "\n", encoding="utf-8")
     (OUT_DIR / "V2_SONDERVERMOEGEN.md").write_text(v2 + "\n", encoding="utf-8")
     readme = ["# T10 – Verbindlichkeiten, Rücklagen und Sondervermögen (HH 2027)\n",
               "Erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` (liest `db/haushalt.sqlite` "
-              "nur lesend). Planstand Vorlage, keine Vorjahresdaten (E-007).\n",
+              "nur lesend), die Vorjahrespläne 2024–2026 (`db/haushalt_2026.sqlite`, PDFs 2024/2025) und die "
+              "Jahresabschlüsse 2023/2024 (PDF). Planstand Vorlage.\n",
               "| Datei | Inhalt |\n|---|---|",
               "| `V1_VERBINDLICHKEITEN_RUECKLAGEN.md` | Kreditschulden 2021–2030, Verbindlichkeiten (S. 768), ordentliche "
               "Rücklage (Widerspruch S. 92/S. 769), Sonderrücklage, Kassenlage, Faktencheck |",
               "| `V2_SONDERVERMOEGEN.md` | Sondervermögen Infrastruktur, Maßnahmen, Prüfung der These, Faktencheck, "
               "Vorjahresmodell |",
               "| `out/sv_massnahmen.csv` | Maßnahmen mit Sondervermögen je Jahr (Anlage 3) |",
-              "| `out/vorjahresvergleich_modell.csv` | leeres Vergleichsmodell für die Pläne 2024–2026 |",
+              "| `out/vorjahresvergleich_modell.csv` | Vorjahresabgleich der Maßnahmen mit den Plänen 2024–2026 und dem "
+              "1. Nachtrag 2026 |",
               "| `out/pruefungen.txt` | Abstimmungen und Textbelege |",
               "| `out/t10_atlas.json` | Kernaussagen für den Haushaltsatlas |\n",
               "Verweise: T9 A1 (Defizit, Rücklage), T9 A2 (Liquidität), T7 (Kreisumlage), `docs/06_RECHTSGRUNDLAGEN.md`.\n",

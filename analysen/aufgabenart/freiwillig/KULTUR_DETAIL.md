@@ -1,6 +1,24 @@
 # Burg Querfurt und Amt für Kultur und Sport – Mittel im gesamten Plan (HH 2027)
 
-> Automatisch erzeugt aus `db/haushalt.sqlite` (Planstand „Vorlage“). Beleg `HH2027_T1`, Seite in Klammern. Fakt ohne Zusatz, eigene Rechnung [R]. Keine Bewertung.
+> Automatisch erzeugt aus `db/haushalt.sqlite` (Planstand „Vorlage“). Beleg `HH2027_T1`, Seite in Klammern. Fakt ohne Zusatz, eigene Rechnung [R]. Keine Bewertung. Abschnitt 0 und die Spalten 2023/2024 in Abschnitt 2 zusätzlich aus HH 2025 (`HH2025_T1`) und HH 2026 (`HH2026_T1`), beide Planstand „Beschluss“.
+
+## 0. Zuschussbedarf der Produkte des Amts 05-2, 2023 bis 2030 [R]
+
+Zuschussbedarf = negatives Ergebnis Zeile 25 des Teilergebnisplans. Seiten: HH 2025 / HH 2026 / HH 2027.
+
+| Produkt | Erg. 2023 | Plan 2024 | Erg. 2024 | Plan 2025 | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2030 | S. |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 25211 Kulturhistorisches Museum Schloss Merseburg | 833.799 | 1.021.000 | 900.679 | 1.239.900 | 1.024.981 | 1.083.100 | 1.001.100 | 1.084.400 | 515 / 516 / 500 |
+| 25212 Burg Querfurt | 1.338.208 | 1.603.300 | 2.025.947 | 1.888.200 | 1.703.122 | 2.011.400 | 1.723.100 | 2.905.600 | 519 / 520 / 504 |
+| 25213 Kreisbauernmuseum | 243.922 | 284.500 | 282.970 | 441.400 | 371.944 | 392.400 | 395.900 | 524.000 | 522 / 523 / 508 |
+| 26311 Kreismusikschule "J. J. Quantz" Merseburg | 802.601 | 965.500 | 958.474 | 1.017.000 | 933.774 | 837.600 | 1.155.800 | 1.261.000 | 472 / 476 / 511 |
+| 26312 Kreismusikschule "J. J. Quantz" Außenstelle Q | 632.678 | 689.200 | 747.832 | 810.200 | 776.909 | 591.000 | 782.100 | 851.400 | 476 / 479 / 515 |
+| 26313 Kreismusikschule "Carl Loewe" Halle | 601.720 | 726.300 | 719.391 | 742.800 | 754.968 | 661.200 | 771.300 | 836.400 | 479 / 482 / 518 |
+| 28121 Kulturförderung | 882.972 | 918.100 | 893.499 | 929.100 | 870.761 | 950.200 | 956.500 | 969.900 | 525 / 526 / 521 |
+| 42111 Förderung des Sports | 84.936 | 100.000 | 99.456 | 100.000 | 99.332 | 125.000 | 100.000 | 100.000 | 527 / 528 / 523 |
+| **Summe** | **5.420.837** | **6.307.900** | **6.628.247** | **7.168.600** | **6.535.792** | **6.651.900** | **6.885.800** | **8.532.700** | |
+
+- [R] Ist: 5.420.837 EUR (2023), 6.628.247 EUR (2024), 6.535.792 EUR (2025); Plan 2027 6.885.800 EUR. Plan-Ist: Ansatz 2024 6.307.900 EUR gegen Ist 6.628.247 EUR (+5 %), Ansatz 2025 7.168.600 EUR gegen Ist 6.535.792 EUR (-9 %).
 
 ## 1. Anlagenzeilen mit Bezug zu Kultur oder Querfurt
 
@@ -51,22 +69,22 @@
 
 ## 2. Allgemeine Werterhaltung und Wartung: Verlagerung nach 11171
 
-Konten 521100 (allgemeine Werterhaltung) und 521101 (Wartung baulicher Anlagen), Teilergebnispläne:
+Konten 521100 (allgemeine Werterhaltung) und 521101 (Wartung baulicher Anlagen), Teilergebnispläne; Seiten HH 2025 / HH 2026 / HH 2027:
 
-| Konto | Produkt | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | S. |
-|---|---|---:|---:|---:|---:|---|
-| 521100 | 11171 | 408.494 | 488.000 | 827.200 | 846.800 | 716 |
-| 521100 | 25211 | 70.378 | 16.100 | 0 | 0 | 499 |
-| 521100 | 25212 | 114.869 | 159.600 | 0 | 0 | 503 |
-| 521100 | 25213 | 9.470 | 17.000 | 0 | 0 | 506 |
-| 521100 | 26311 | -43 | 3.400 | 0 | 0 | 510 |
-| 521100 | 26312 | 10.752 | 15.800 | 0 | 0 | 514 |
-| 521101 | 11171 | 113.603 | 180.000 | 255.300 | 255.300 | 716 |
-| 521101 | 25211 | 7.777 | 8.300 | 0 | 0 | 499 |
-| 521101 | 25212 | 43.593 | 39.000 | 0 | 0 | 503 |
-| 521101 | 25213 | 6.396 | 600 | 0 | 0 | 506 |
-| 521101 | 26311 | 536 | 2.000 | 0 | 0 | 510 |
-| 521101 | 26312 | 9.379 | 11.000 | 0 | 0 | 514 |
+| Konto | Produkt | Erg. 2023 | Erg. 2024 | Erg. 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | S. |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| 521100 | 11171 | 300.240 | 621.243 | 408.494 | 488.000 | 827.200 | 846.800 | 724 / 722 / 716 |
+| 521100 | 25211 | 23.823 | 22.437 | 70.378 | 16.100 | 0 | 0 | 514 / 515 / 499 |
+| 521100 | 25212 | 47.484 | 86.753 | 114.869 | 159.600 | 0 | 0 | 518 / 519 / 503 |
+| 521100 | 25213 | 9.373 | 5.885 | 9.470 | 17.000 | 0 | 0 | 521 / 522 / 506 |
+| 521100 | 26311 | 6.211 | 2.132 | -43 | 3.400 | 0 | 0 | 471 / 475 / 510 |
+| 521100 | 26312 | 21.146 | 20.162 | 10.752 | 15.800 | 0 | 0 | 475 / 479 / 514 |
+| 521101 | 11171 | 89.326 | 113.956 | 113.603 | 180.000 | 255.300 | 255.300 | 724 / 722 / 716 |
+| 521101 | 25211 | 6.786 | 6.612 | 7.777 | 8.300 | 0 | 0 | 514 / 515 / 499 |
+| 521101 | 25212 | 30.550 | 39.337 | 43.593 | 39.000 | 0 | 0 | 518 / 519 / 503 |
+| 521101 | 25213 | 292 | 298 | 6.396 | 600 | 0 | 0 | 521 / 522 / 506 |
+| 521101 | 26311 | 373 | 373 | 536 | 2.000 | 0 | 0 | 471 / 475 / 510 |
+| 521101 | 26312 | 6.617 | 8.016 | 9.379 | 11.000 | 0 | 0 | 475 / 479 / 514 |
 
 - [R] 521100: Kulturprodukte zusammen 211.900 EUR (2026) und 0 EUR (2027); 11171 Immobilienmanagement 488.000 EUR (2026) und 827.200 EUR (2027); Summe beider 699.900 EUR (2026) und 827.200 EUR (2027).
 - [R] 521101: Kulturprodukte zusammen 60.900 EUR (2026) und 0 EUR (2027); 11171 Immobilienmanagement 180.000 EUR (2026) und 255.300 EUR (2027); Summe beider 240.900 EUR (2026) und 255.300 EUR (2027).

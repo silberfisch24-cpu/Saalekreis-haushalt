@@ -1,6 +1,6 @@
 # Verteilung der nicht pflichtigen Leistungen auf die Gemeinden – Tabellen 2027
 
-> Automatisch erzeugt mit `erzeuge_verteilung.py` (Planstand „Vorlage“). Standortprinzip, Belege je Objekt in `verteilung_2027_nachweis.csv`. Einwohner: HH2027_T1 S. 7 (Stand 31.12.2025); Kreisumlage: HH2027_ANL3 S. 3 (Planung 2027). [R] = eigene Rechnung. Keine Bewertung.
+> Automatisch erzeugt mit `erzeuge_verteilung.py` (HH 2027, Planstand „Vorlage“, Ansatz 2027). Standortprinzip, Belege je Objekt in `verteilung_2027_nachweis.csv`. Einwohner: HH2027_T1 S. 7 (Stand 31.12.2025); Kreisumlage: HH2027_ANL3 S. 3 (Planung 2027). [R] = eigene Rechnung. Keine Bewertung.
 
 - [R] Freiwillige laufende Leistungen gesamt 10.142.300 EUR, davon einer Gemeinde zugeordnet 5.661.500 EUR, kreisweit 3.709.500 EUR, Standort außerhalb 771.300 EUR, Ort offen 0 EUR.
 - [R] Einwohner gesamt 181.327, Kreisumlage gesamt 123.654.730 EUR; Kreisdurchschnitt der zugeordneten freiwilligen Leistungen 31,22 EUR je Einwohner.

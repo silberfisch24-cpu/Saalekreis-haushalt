@@ -213,3 +213,10 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 ## 2026-12-03 – Atlas: Hauptbefund A4 Mittelabfluss (DV 2026-12-03-2130)
 - Übersicht/Hauptbefunde: vierte Karte A4 mit Kernaussage aus `analysen/hauptbefunde/A4_MITTELABFLUSS.md`, Grafik `out/a4_mittelabfluss.svg` (als Bild eingebettet) und aufklappbarer Jahrestabelle aus `out/a4_mittelabfluss.csv`.
 - A4 steht nicht in `hauptbefunde_atlas.json`; der Export ergänzt die Karte aus den T9-Dateien, sobald dort kein A4-Eintrag ist (ein späterer JSON-Eintrag von T9 hat Vorrang).
+
+## 2026-12-03 Nachtschicht – Zeitreihen Plan-Ist und wandernde Finanzplanung (H5/H6)
+- `scripts/zeitreihe.py` liest alle `db/haushalt*.sqlite` und schreibt nach `data/zeitreihe/`:
+  - `zeitreihe_werte.csv`: jeder gedruckte Wert ohne Sachkonto (Ergebnis- und Finanzplan; Gesamt, Budget, Produkt) mit Quellplan, Art, Beleg.
+  - `plan_ist.csv`: Ansatz eines Jahres (aus dem Plan des Jahres und aus der Vorjahresspalte des Folgeplans) gegenüber dem Ergebnis aus dem Plan zwei Jahre später; Differenz = Rechnung.
+  - `fp_wandernd.csv`: Wert eines Zieljahres nacheinander laut HH-Plänen (Finanzplanung → Ansatz), mit Beleg je Plan.
+- Stand jetzt: aus HH 2026 und HH 2027 (Plan-Ist 2025 nur mit Ansatz laut Folgeplan HH 2026). Nach Aufnahme HH 2025 einfach neu laufen lassen.

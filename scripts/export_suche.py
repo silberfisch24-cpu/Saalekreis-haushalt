@@ -153,6 +153,56 @@ def faktencheck_bericht(rel, titel):
     return dict(titel=titel, datei=rel, uebersicht=uebersicht, bloecke=bloecke)
 
 
+def vorjahr(con27):
+    """Jahresvergleich 2026/2027 aus db/haushalt_2026.sqlite (Beschluss + 1. Nachtrag) und der 2027-DB.
+    Ergebnisplan: Gesamtzeilen 9/17/18/22 und Produkt-Ergebnis (Zeile 25). Stellenplan und Anl. 2–4 2026 sind
+    noch nicht geprüft und werden nicht exportiert."""
+    f26 = ROOT / "db" / "haushalt_2026.sqlite"
+    if not f26.exists():
+        return None, {}, []
+    c26 = sqlite3.connect(f26)
+    def werte(con, ebene, zeilen):
+        out = {}
+        for key, z, pos, j, art, v, dok, s in con.execute(f"""
+                SELECT {"produkt_nr" if ebene == "produkt" else "'gesamt'"}, zeile_nr, position, jahr, art, betrag_eur,
+                       dokument_id, seite FROM wert
+                WHERE ebene=? AND plan='Ergebnisplan' AND anlage_zeile_id IS NULL AND sachkonto IS NULL
+                  AND zeile_nr IN ({",".join("?" * len(zeilen))})""", (ebene, *zeilen)):
+            e = out.setdefault((key, z), dict(pos=pos.split(" (")[0].split(" Produkt :")[0]))
+            e.setdefault(f"{j} {art}", (v, dok, s))
+        return out
+    nt = {}
+    for ab, teil, pr, d in c26.execute("""SELECT abschnitt, teil, produkt_nr, differenz FROM planaenderung
+                                          WHERE stand_neu='Nachtrag1' AND zeilentyp='Detail' AND abschnitt='Ergebnisplan'"""):
+        nt[pr] = nt.get(pr, 0) + (d if teil == "Erträge" else -d)
+    nt_ges = {9: sum(r[0] for r in c26.execute("SELECT differenz FROM planaenderung WHERE stand_neu='Nachtrag1' AND zeilentyp='Summe' AND teil='Erträge'")),
+              17: sum(r[0] for r in c26.execute("SELECT differenz FROM planaenderung WHERE stand_neu='Nachtrag1' AND zeilentyp='Summe' AND teil='Aufwendungen'"))}
+    nt_ges[18] = nt_ges[22] = nt_ges[9] - nt_ges[17]
+    def zeile(key, z, w26, w27, d):
+        g = lambda w, k: w.get(k, (None, None, None))
+        e24, b26, f27 = g(w26, "2024 Ergebnis"), g(w26, "2026 Ansatz"), g(w26, "2027 Finanzplanung")
+        v26, p27 = g(w27, "2026 Ansatz"), g(w27, "2027 Ansatz")
+        nn = None if b26[0] is None else round(b26[0] + (d or 0), 2)
+        return dict(key=key, z=z, pos=(w26 or w27).get("pos"), e24=e24[0], b26=b26[0], nt=d, n26=nn, v26=v26[0],
+                    f27=f27[0], p27=p27[0], ok=None if nn is None or v26[0] is None else abs(nn - v26[0]) < 0.5,
+                    b=[b26[1], b26[2]], b27=[p27[1], p27[2]])
+    g26, g27 = werte(c26, "gesamt", (9, 17, 18, 22)), werte(con27, "gesamt", (9, 17, 18, 22))
+    gesamt = [zeile("gesamt", z, g26.get(("gesamt", z), {}), g27.get(("gesamt", z), {}), nt_ges[z]) for z in (9, 17, 18, 22)]
+    p26, p27 = werte(c26, "produkt", (25,)), werte(con27, "produkt", (25,))
+    prod = [zeile(pr, 25, p26.get((pr, 25), {}), p27.get((pr, 25), {}), nt.get(pr))
+            for pr in sorted({k[0] for k in p26} | {k[0] for k in p27})]
+    nach = [dict(ab=a, teil=t, bkz=b, pr=p, kto=k, m=m, txt=e, alt=x, neu=y, diff=d, s=s) for a, t, b, p, k, m, e, x, y, d, s in
+            c26.execute("""SELECT abschnitt, teil, budget_kz, produkt_nr, sachkonto, massnahme_nr, erlaeuterung, betrag_alt,
+                                  betrag_neu, differenz, seite FROM planaenderung WHERE stand_neu='Nachtrag1' AND zeilentyp='Detail'
+                           ORDER BY rowid""")]
+    doks = {d: dict(titel=t, url=u, seiten=s, stand=st) for d, t, u, s, st in
+            c26.execute("SELECT dokument_id, titel, quelle_url, seiten, stand FROM dokument WHERE dokument_id IN ('HH2026_T1','HH2026_NT1')")}
+    zit = {("HH2026_T1", r["b"][1]) for r in gesamt + prod if r["b"][1]} | {("HH2026_NT1", n["s"]) for n in nach}
+    seiten = [r for r in c26.execute("SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND dokument_id IN ('HH2026_T1','HH2026_NT1') ORDER BY 1,2")
+              if (r[0], r[1]) in zit]
+    return dict(gesamt=gesamt, produkte=prod, nachtrag=nach), doks, seiten
+
+
 def main(outdir):
     out = pathlib.Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -246,7 +296,9 @@ def main(outdir):
                 q("""SELECT ebene, schluessel, kategorie, rechtsgrundlage, begruendung, quelle, spielraum, querschnitt,
                             sicherheit, block, kennzeichnung, in_summe_gestaltbar, anlage_zeile_id FROM aufgabenart
                      ORDER BY block, ebene DESC, schluessel""")]
-    daten = dict(stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
+    vj, doks26, seiten26 = vorjahr(con)
+    dokumente.update(doks26)
+    daten = dict(vorjahr=vj, stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
                  aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), freiwillig_zusatz=freiwillig_zusatz(), bericht=bericht(), hauptbefunde=hauptbefunde(), schulden=schulden_sv(),
@@ -254,7 +306,7 @@ def main(outdir):
                                   jugendhilfe=faktencheck_bericht("analysen/jugendhilfe/BERICHT.md", "Jugendhilfe (T3)")))
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     seiten = q("""SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND length(trim(text)) > 0
-                  ORDER BY dokument_id, seite""")
+                  ORDER BY dokument_id, seite""") + seiten26
     (out / "seiten.json").write_text(json.dumps(seiten, ensure_ascii=False, separators=(",", ":")))
     for f in ("daten.json", "seiten.json"):
         print(f, round((out / f).stat().st_size / 1e6, 2), "MB")

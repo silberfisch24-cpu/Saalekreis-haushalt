@@ -198,3 +198,9 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - In `planaenderung` mit stand_alt „Beschluss“, stand_neu „Nachtrag1“, getrennt nach Erträge/Aufwendungen bzw. Ein-/Auszahlungen.
 - Sicht `v_nachtrag_konto`: Ansatz Beschluss + Änderung = Ansatz nach Nachtrag je Konto (Ergebnisplan). „Plan 2026“ im Nachtrag ist teils je Maßnahme, nicht je Konto; deshalb rechnet die Sicht mit dem Konto-Ansatz aus dem Beschluss. Ohne Konto-Ansatz: Werterhaltung (WE, ohne Produkt), 11141/501999 (pauschale Personalkürzung), 12261/545200.
 - Prüfungen: Σ Einzeländerungen = gedruckte „Veränderung durch Nachtrag“ in allen 5 Teilen; Plan neu = alt + Änderung in allen Zeilen. Anker: Jahresergebnis alt −35.456.100 € und Saldo Investitionstätigkeit alt −15.337.900 € stimmen mit HH2026_T1 S. 128/129.
+
+## 2026-12-03 – Atlas: Jahresvergleich 2026/2027 (DV 2026-12-03-1950)
+- Neuer Bereich `#jahre` „2026/2027“: Gesamtergebnisplan und alle Produkte (Zeile 25) mit Ergebnis 2024, Plan 2026 Beschluss, Nachtrag, Plan 2026 nach Nachtrag, Plan 2027 und Veränderung; dazu die 74 Nachtragspositionen mit Beleg.
+- Befund (Fakt): „Ansatz 2026“ im HH 2027 = Plan 2026 nach 1. Nachtrag (alle 4 Gesamtzeilen). Je Produkt weichen 21 Produkte ab, zusammen +289.300 € = Saldo der Werterhaltungszeilen ohne Produkt (NT1 S. 21); die Personalkürzung −1 Mio. € steht im HH 2027 bei 61211 statt 11141.
+- Export: `vorjahr()` in export_suche.py liest db/haushalt_2026.sqlite; Seitentexte nur für zitierte 2026-Seiten. Stellenplan und Anl. 2–4 2026 werden nicht exportiert (P: noch nicht verwenden).
+- Nachtrag-Zeilen tragen Lesart-Vermerke (P-Hinweise zu 11141/501999 und 14.0025).

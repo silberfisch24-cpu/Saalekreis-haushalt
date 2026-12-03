@@ -13,10 +13,10 @@ HH2026_NT1,20,Ergebnisplan,06-3,54711,414107,14.0008,Zuweisungen ÖPNV-Landesnet
 HH2026_NT1,20,Ergebnisplan,06-3,54711,414107,14.0016,Zuweisungen ÖPNV-Landesnetz L 350,Detail,510000.0,548000.0,38000.0,0.0,0.0
 HH2026_NT1,20,Ergebnisplan,06-3,54711,414107,14.0022,Zuweisungen ÖPNV-Landesnetz L 330,Detail,501000.0,517000.0,16000.0,0.0,0.0
 HH2026_NT1,20,Ergebnisplan,06-3,54711,414107,14.0026,Zuweisungen ÖPNV-Landesnetz Neuaufnahme der Linie L 312,Detail,0.0,128000.0,128000.0,0.0,0.0
-HH2026_NT1,20,Ergebnisplan,06-3,54711,414114,14.0025,Zuweisung ÖPNV - Investitionen HAVAG,Detail,,1333400.0,1333400.0,0.0,0.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,414114,14.0025,"Zuweisung ÖPNV - Investitionen HAVAG [Lesart: Altwert im Druck leer, als 0 gelesen; durch Summenzeile gedeckt]",Detail,,1333400.0,1333400.0,0.0,0.0
 HH2026_NT1,20,Ergebnisplan,06-3,54711,531500,14.0003,Kostenerhöhung - Durchführung des ÖPNV (PNVG),Detail,8064000.0,0.0,0.0,9164000.0,1100000.0
 HH2026_NT1,20,Ergebnisplan,06-3,54711,531602,14.0024,Zuweisung ÖPNV - Investitionen HAVAG,Detail,3092800.0,0.0,0.0,3344300.0,251500.0
-HH2026_NT1,20,Ergebnisplan,06-3,54711,531602,14.0025,Zuweisung ÖPNV - Investitionen HAVAG,Detail,,0.0,0.0,1333400.0,1333400.0
+HH2026_NT1,20,Ergebnisplan,06-3,54711,531602,14.0025,"Zuweisung ÖPNV - Investitionen HAVAG [Lesart: Altwert im Druck leer, als 0 gelesen; durch Summenzeile gedeckt]",Detail,,0.0,0.0,1333400.0,1333400.0
 HH2026_NT1,20,Ergebnisplan,06-3,54711,531700,14.0005,Kostenerhöhung - Durchführung des ÖPNV (OBS),Detail,8000000.0,0.0,0.0,9000000.0,1000000.0
 HH2026_NT1,20,Ergebnisplan,06-3,54711,531500,14.0008,Zuweisungen ÖPNV-Landesnetz L 728,Detail,510000.0,0.0,0.0,499000.0,-11000.0
 HH2026_NT1,20,Ergebnisplan,06-3,54711,531700,14.0016,Zuweisungen ÖPNV-Landesnetz L 350,Detail,510000.0,0.0,0.0,548000.0,38000.0
@@ -33,7 +33,7 @@ HH2026_NT1,20,Ergebnisplan,09-1,52111,431101,,Mehrerträge durch große Bauvorha
 HH2026_NT1,20,Ergebnisplan,09-1,52111,529117,,Mehrbedarf Ersatzvornahmen i.R. Gefahrenabwehr,Detail,100000.0,0.0,0.0,250000.0,150000.0
 HH2026_NT1,21,Ergebnisplan,09-2,54211,522100,02.0000,"Mehrbedarf Straßenmeisterei, Schneezäune",Detail,2860000.0,0.0,0.0,3100000.0,240000.0
 HH2026_NT1,21,Ergebnisplan,10,61211,461700,,Mehrerträge Zinsen,Detail,800000.0,1300000.0,500000.0,0.0,0.0
-HH2026_NT1,21,Ergebnisplan,99-1,11141,501999,,Reduzierung Personalbudget,Detail,0.0,0.0,0.0,0.0,-1000000.0
+HH2026_NT1,21,Ergebnisplan,99-1,11141,501999,,Reduzierung Personalbudget [Quelle: Plan neu ≠ Plan alt + Änderung; nur die Änderung verwenden],Detail,0.0,0.0,0.0,0.0,-1000000.0
 HH2026_NT1,21,Ergebnisplan,WE,,458200,,Auflösung Rückstellung Werterhaltung,Detail,0.0,1425700.0,1425700.0,0.0,0.0
 HH2026_NT1,21,Ergebnisplan,WE,,414107,13.00104,Fördermittel ÖGD-Pakt Werterhaltung,Detail,232300.0,27300.0,-205000.0,0.0,0.0
 HH2026_NT1,21,Ergebnisplan,WE,,5211*,,Mehrbedarf Werterhaltung,Detail,9698600.0,0.0,0.0,10630000.0,931400.0

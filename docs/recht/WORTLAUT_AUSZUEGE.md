@@ -462,3 +462,45 @@ Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004192`, abgeruf
 - § 11 (Gefahrenabwehr): „Bei den unteren Wasserbehörden gehören diese Aufgaben zum übertragenen Wirkungskreis.“ (nur für die Gefahrenabwehr ausdrücklich)
 - § 78 Abs. 1: „Die Abwasserbeseitigung nehmen die Gemeinden im eigenen Wirkungskreis wahr.“ (nicht der Kreis)
 
+
+
+---
+
+# Landesrecht LSA, Nachtrag 4 (03.12.2026, R-Q43 bis R-Q46)
+Text in „…“ ist Wortlaut, sonst sinngemäße Zusammenfassung.
+
+---
+
+## R-Q43 · Musikschulgesetz (MSG) (jlr-NNLST00004598), v. 17.02.2006, gültig ab 31.03.2006 (kein Änderungsvermerk auf der Seite)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004598`, abgerufen 03.12.2026.
+
+- § 2: „Träger von Musikschulen können Kommunen oder andere juristische Personen des öffentlichen Rechts sowie natürliche oder juristische Personen des privaten Rechts sein.“ (keine Trägerpflicht)
+- § 4 Abs. 1: „Mindestens die Hälfte ihrer Tätigkeit leisten sie im Trägerinteresse als musikalische Grundversorgung in ihrer Region.“
+- § 6: Förderfähige Musikschulen „können im Rahmen der verfügbaren Haushaltsmittel nach Maßgabe der ... Richtlinien gefördert werden.“ (Landesförderung, kein Anspruch)
+- § 7 Abs. 1: Landesförderung nur, „wenn sich der Träger der Musikschule an den Gesamtkosten für die Musikschule angemessen beteiligt“ (Höhe nicht beziffert).
+
+---
+
+## R-Q44 · Erwachsenenbildungsgesetz (EBG LSA) (jlr-NNLST0000411B), v. 25.03.2021, gültig ab 01.01.2021; § 1 Fassung ab 05.04.2024
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000411B`, abgerufen 03.12.2026.
+
+- § 1 Abs. 7: „Gemeinden, Verbandsgemeinden und Landkreise sind gehalten, im Zusammenwirken mit anderen Trägern für ein bedarfsgerechtes Angebot an Erwachsenenbildung zu sorgen. Gemeinden, Verbandsgemeinden und Landkreise sollen den nach diesem Gesetz anerkannten Einrichtungen der Erwachsenenbildung die Benutzung geeigneter Einrichtungen und Anlagen ermöglichen, soweit deren planmäßige Nutzung dem nicht entgegensteht.“
+- § 12: Land fördert anerkannte Einrichtungen 2026 und 2027 jeweils mit 5.295.800 € (2024/2025: 5.090.100 €).
+- Kein Satz zu Wirkungskreis oder Kostenanteil der Kreise.
+
+---
+
+## R-Q45 · Landeswaldgesetz (LWaldG) (jlr-NNLST0000420A), v. 25.02.2016, zuletzt geändert G v. 02.07.2024 (GVBl. LSA S. 196)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000420A`, abgerufen 03.12.2026.
+
+- § 32 (Teil 6, Betreten, Nutzen und Schutz der freien Landschaft) Abs. 1: zuständig für Feldflächen die Gemeinden, für Waldflächen die Forstbehörden. Abs. 2: „Die Aufgaben werden im übertragenen Wirkungskreis wahrgenommen. Soweit die Kosten nicht durch Gebühren und Auslagenerstattung gedeckt sind, sind sie durch die Zuweisungen nach dem Finanzausgleichsgesetz abgegolten.“
+- § 33 Abs. 1: „Untere Forstbehörden sind die Landkreise und kreisfreien Städte.“ Abs. 2: untere Forstbehörde zuständig, soweit nichts anderes bestimmt. Kein allgemeiner Wirkungskreis-Satz für die übrigen Forstbehördenaufgaben (◐).
+
+---
+
+## R-Q46 · Landesjagdgesetz (LJagdG) (jlr-NNLST0000410E), v. 23.07.1991 (Änderungsstand auf der Seite nicht eindeutig ablesbar; Abruf 03.12.2026)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000410E`, abgerufen 03.12.2026.
+
+- § 38 Abs. 1: „Die Aufgaben der Jagdbehörde und der zuständigen Behörde im Sinne des Bundesjagdgesetzes nehmen die Landkreise und kreisfreien Städte als Aufgabe des übertragenen Wirkungskreises wahr.“
+- § 48a: Für Eigenjagdbezirke von Land und Bund, die durch deren Forstbetriebe verwaltet werden, „erhalten die Landkreise und kreisfreien Städte ab dem Jahr 2011 jährlich 25 Euro je Eigenjagdbezirk“.
+

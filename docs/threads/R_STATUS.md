@@ -23,6 +23,7 @@
   aktualisiert, Kernsätze in `docs/recht/WORTLAUT_AUSZUEGE.md`. P-R03, P-R05 bis P-R08 weitgehend erledigt.
 - Nachtrag 3 (R-Q33 bis R-Q42): PsychKG, DenkmSchG, SOG, FamBeFöG (mit UVG), AllgZustVO-Kom, Schulentwicklungsplanung,
   Gastschulbeitrags-VO, BauO, NatSchG, WG. Neue Abgleichpunkte A-11 bis A-15 in 06.
+- Nachtrag 4 (R-Q43 bis R-Q46): Musikschulgesetz, EBG, LWaldG, LJagdG; A-16, A-17 in 06.
 
 ## Befunde (an Koordinator)
 - `landesrecht.sachsen-anhalt.de` ist aus der Cloud gesperrt (TLS-Reset, wie Ratsinfo). Alle LSA-Fachgesetze außer KVG und FAG
@@ -35,7 +36,7 @@
 - FAG-Beträge gelten nur bis 2026; FAG 2027 laut Vorbericht HH 2027 (S. 27) noch nicht beschlossen (P-R04).
 
 ## Nächster Schritt
-- Offen (nur über Christians PC): LWaldG, LJagdG, Musikschul- und Erwachsenenbildungsgesetz, BEEG/BAföG-Zuständigkeit,
+- Offen (nur über Christians PC): BEEG/BAföG-Zuständigkeit,
   InsO-AusführungsG, Nachfolge der SEPl-VO ab 01.08.2027; Kostentragung bei Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) im HH-Plan prüfen.
 
 ## Anfragen an andere Threads

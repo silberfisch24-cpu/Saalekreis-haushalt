@@ -107,6 +107,13 @@ def hauptbefunde():
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
 
 
+def schulden_sv():
+    """Analysen T10 Verbindlichkeiten, Rücklagen, Sondervermögen (analysen/verbindlichkeiten_ruecklagen/out/t10_atlas.json),
+    unverändert übernommen."""
+    f = ROOT / "analysen" / "verbindlichkeiten_ruecklagen" / "out" / "t10_atlas.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
 def faktencheck_bericht(rel, titel):
     """Faktencheck-Blöcke (Abgleich mit dem Vorbericht) aus einem Bericht in analysen/ – Überblickstabelle und Einzelblöcke
     je Abschnitt; Text unverändert (Markdown)."""
@@ -236,7 +243,7 @@ def main(outdir):
     daten = dict(stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
-                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), freiwillig_zusatz=freiwillig_zusatz(), bericht=bericht(), hauptbefunde=hauptbefunde(),
+                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), freiwillig_zusatz=freiwillig_zusatz(), bericht=bericht(), hauptbefunde=hauptbefunde(), schulden=schulden_sv(),
                  faktencheck=dict(personal=faktencheck_bericht("analysen/personal/BERICHT.md", "Stellenplan und Personal (T4)"),
                                   jugendhilfe=faktencheck_bericht("analysen/jugendhilfe/BERICHT.md", "Jugendhilfe (T3)")))
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))

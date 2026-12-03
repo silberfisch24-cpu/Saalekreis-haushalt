@@ -9,6 +9,11 @@
   Fallzahl, Aufwand je Fall und Zerlegung Mengen-/Preiseffekt (E-011), Erstattungen und Netto (Vorbericht S. 81), Kita 36111,
   Größenvergleich Kreisumlage, Stellen und Personalaufwand, Muster- und Stimmigkeitsprüfungen.
 
+- PR #16 gemergt (03.12.2026). Danach Abschnitt 1a „Rechtlicher Rahmen“ aus `docs/06_RECHTSGRUNDLAGEN.md` (PR #14) ergänzt:
+  Rechtsanspruch/Einzelfallbedarf §§ 27, 35a, 41, 42 SGB VIII, § 79 Abs. 3 (Personalbemessung), § 9 FAG ohne Zweckbindung und nur
+  bis 2026 beziffert (S. 27), § 99 Abs. 3 KVG LSA.
+- Befund 5 mit Seiten und Werten an T2 geschickt (Aufnahme in `pruefung`).
+
 ## Ergebnisse (Dateien)
 | Datei | Inhalt |
 |---|---|
@@ -33,8 +38,9 @@ Fakten aus der Quelle, keine Bewertung. Details: `analysen/jugendhilfe/out/befun
    2026 ff. klären (T2/T0), bevor Zeitreihen ab 2025 gebildet werden.
 
 ## Nächster Schritt
+- Nach Merge von PR #19 (T2, Vorbericht-Kennzahlen) prüfen, ob `abfragen.sql`/`auswertung.py` weiter passen; ggf. S. 81 aus `kennzahl` statt Seitentext lesen.
+- JSON-Format `out/jugendhilfe_atlas.json` stabil halten (T2 baut die Atlas-Ansicht darauf); neue Felder nur zusätzlich.
 - Ansicht „Schwerpunkt Jugendhilfe“ im Haushaltsatlas mit T2 abstimmen (Datenpaket liegt vor).
-- `docs/06_RECHTSGRUNDLAGEN.md` nach Merge (Thread R) für knappe Rechtsbezüge einarbeiten.
 - Abschnitt 2 / Entscheidungsspur Jugendhilfe 2024–2027 (E-013), sobald Christian die Vorjahres-PDFs freigibt (E-007).
 
 ## Anfragen an andere Threads

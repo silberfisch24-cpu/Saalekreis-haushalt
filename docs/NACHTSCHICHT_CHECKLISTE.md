@@ -50,7 +50,7 @@
 | B12 | Leuna/Kreisumlage/FAG `BERICHT_Wirkungsmodell…` | Ist 2023/2025 Leuna offen (P-T7-04), Hebesatz 2022–2025 offen | H9; Leuna-JA (nur über Christians PC) | T7 | ✅ #103; P-T7-01/04 ⏳ wartet auf PC |
 | B13 | V1 Verbindlichkeiten/Rücklagen | „Keine Vorjahrespläne“ | H4 | T10 | ✅ #106 |
 | B14 | V2 Sondervermögen, Abschn. 3.1 und 6, `out/vorjahresvergleich_modell.csv` leer | Maßnahmen in früheren Plänen? | H8 | T10 | ✅ #106 |
-| B15 | Haushaltsatlas: neue Reihen und aktualisierte Texte sichtbar | – | B1–B14 | T2 | ✅ Atlas DV 2026-12-03-2230 (#121); letzte Runde mit T8 #122 bei T2 |
+| B15 | Haushaltsatlas: neue Reihen und aktualisierte Texte sichtbar | – | B1–B14 | T2 | ✅ Atlas DV 2026-12-03-2300 (#114, #121, #126, #128; Version 41) |
 
 ## C Langfristreihen vor 2024 (Nutzen je Thema bewertet)
 
@@ -92,3 +92,4 @@ begründen oder als Frage markieren. Mengen nur mit Beleg (Produktblatt-Kennzahl
 | 03.12. 22:46 | Gemergt: #101 Plan-Ist 2025, #102 HH 2025, #103 Kreisumlage-Reihe, #105 HH 2024; #106 T10 V1/V2; bei P: #104 T8, #107 JA-Eckwerte | Neue Vorgabe Christian: Teil D Normierung auf Mengen, Pilot T5 |
 | 03.12. 23:01 | Gemergt zusätzlich: #104 T8, #107, #110, #111, #112, #113, #114 (Atlas DV 2200), #115, #116, #118 | offen: T3 #117 (P), T9 #119 (P), D3 T3, D4 T8, nächste Atlas-Runde |
 | 03.12. 23:12 | Gemergt zusätzlich: #117, #119, #121 (Atlas DV 2230), #122, #123. Keine offenen PRs. Gegenprobe Ü: alle 147 Produkttexte enthalten 2023; keine Restvermerke „Vorjahre fehlen“ in analysen/ | offen nur letzte Atlas-Runde (T2) und „wartet auf PC“ |
+| 03.12. 23:15 | Gemergt: #125 (T8 Belege), #126/#128 (Atlas DV 2245/2300), #127 (T8 Text 36342). Keine offenen PRs; alle Threads melden Nachtschicht abgeschlossen | nur noch „wartet auf PC“ |

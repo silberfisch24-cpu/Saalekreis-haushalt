@@ -17,7 +17,7 @@
 5. **Kreisumlage schwankt stark.** Sie betrug 2025 im Ist 177,1 Mio. EUR, ist 2026 mit 109,9 Mio. EUR angesetzt und 2027 mit **123,7 Mio. EUR**, bei unveränderten Hebesätzen (S. 765, S. 28). Für 2028 und 2029 plant der Kreis je 116,0 Mio. EUR, für 2030 125,0 Mio. EUR. Die Schwankung geht auf den Leuna-Effekt zurück (S. 29; Vertiefung T7).
 6. **Investitionen steigen deutlich.** Die Auszahlungen steigen von 22,2 Mio. EUR (2026) auf **33,4 Mio. EUR** (2027) und 2028 auf 43,3 Mio. EUR. 2027 nimmt der Kreis 12,0 Mio. EUR Kredit auf und tilgt 3,6 Mio. EUR (S. 121).
 7. **Ergebnisse besser als geplant, Finanzplanung wandert.** 2024 plante der HH 2025 einen Fehlbetrag von 2,1 Mio. EUR (HH2025_T1 S. 122), erreicht wurde ein Überschuss von 5,5 Mio. EUR (HH2026_T1 S. 128). 2025 plante der HH 2026 einen Überschuss von 11,5 Mio. EUR, der HH 2027 weist ein Ergebnis mit Überschuss von 28,7 Mio. EUR aus (S. 120), 17,2 Mio. EUR mehr [R]. Für 2027 sah die Finanzplanung im HH 2025 einen Fehlbetrag von 15,8 Mio. EUR vor, im HH 2026 einen Fehlbetrag von 39,7 Mio. EUR; angesetzt ist jetzt ein Fehlbetrag von 35,0 Mio. EUR. Für 2028 sank der geplante Fehlbetrag von 48,6 (HH 2026) auf 40,5 Mio. EUR, für 2029 von 64,1 auf 44,7 Mio. EUR [R]. Den Ansatz 2026 hat der 1. Nachtrag von 35,5 auf 38,1 Mio. EUR Fehlbetrag erhöht (S. 22). Einzelheiten Abschnitt 1.4.
-8. **Musterprüfung** [Muster]: 171 regelbasierte Hinweise, u. a. 34 × Plan weit vom Ist, 12 × Spitze im Planjahr, 13 × schleichend, 3 × Delle im Vorjahresansatz, 2 × Vorzeichenwechsel, 2 × neu, 9 × weggefallen, 1 × Finanzplanung eingefroren, 57 × Plan-Ist-Abweichung, 38 × Planverschiebung (Abschnitt 3, `out/auffaelligkeiten.csv`).
+8. **Musterprüfung** [Muster]: 233 regelbasierte Hinweise, u. a. 34 × Plan weit vom Ist, 12 × Spitze im Planjahr, 13 × schleichend, 3 × Delle im Vorjahresansatz, 2 × Vorzeichenwechsel, 2 × neu, 9 × weggefallen, 1 × Finanzplanung eingefroren, 57 × Plan-Ist-Abweichung, 38 × Planverschiebung, 9 × Menge pauschal geplant, 16 × Mengenplanung weicht vom Ist ab, 32 × Sprung je Einheit, 5 × Menge und Zuschuss gegenläufig (Abschnitt 3, `out/auffaelligkeiten.csv`).
 
 ## 1 Gesamthaushalt
 
@@ -290,12 +290,12 @@ Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant 
 | Produkt | 2023 Ist | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | **Zentrale schulbezogene Leistungen (24321)** | −2.869,8 | −2.389,2 | −3.530,7 | −7.580,8 | −4.050,1 | −6.623,5 | Plan weit vom Ist, Spitze im Planjahr, Plan-Ist-Abweichung, Planverschiebung | S. 461 |
-| **GB Schule Merseburg/ Mücheln (22118)** | −545,6 | −973,1 | −908,1 | −2.850,1 | −1.942,0 | −1.249,5 | Plan weit vom Ist, Spitze im Planjahr, Planverschiebung | S. 449 |
+| **GB Schule Merseburg/ Mücheln (22118)** | −545,6 | −973,1 | −908,1 | −2.850,1 | −1.942,0 | −1.249,5 | Plan weit vom Ist, Spitze im Planjahr, Planverschiebung, Sprung je Einheit | S. 449 |
 | **Medienzentrum (24322)** | −1.041,0 | −1.104,1 | −2.073,4 | −171,2 | +1.902,2 | −141,5 | Plan-Ist-Abweichung, Planverschiebung | S. 464 |
-| **Burg-Gymnasium Wettin (21714)** | −865,0 | −1.283,5 | −1.019,9 | −2.022,9 | −1.003,0 | −1.652,3 | Plan-Ist-Abweichung, Planverschiebung | S. 421 |
-| **Schülerbeförderung (24111)** | −10.203,7 | −9.672,2 | −13.227,3 | −14.180,9 | −953,6 | −14.227,0 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 455 |
+| **Burg-Gymnasium Wettin (21714)** | −865,0 | −1.283,5 | −1.019,9 | −2.022,9 | −1.003,0 | −1.652,3 | Plan-Ist-Abweichung, Planverschiebung, Menge und Zuschuss gegenläufig | S. 421 |
+| **Schülerbeförderung (24111)** | −10.203,7 | −9.672,2 | −13.227,3 | −14.180,9 | −953,6 | −14.227,0 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung, Sprung je Einheit | S. 455 |
 
-**Auffälligkeiten** [Muster] (48 Hinweise zu 27 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (75 Hinweise zu 32 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
 - *Plan weit vom Ist* bei Zentrale schulbezogene Leistungen (24321): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 2,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 3,5 Mio. EUR und 2027 ein Zuschussbedarf von 7,6 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 1,3 Mio. EUR ungünstiger als das Ergebnis (HH2026_T1 S. 469), 2024 um 1,2 Mio. EUR (HH2025_T1 S. 466) [R] (S. 461).
 - *Plan weit vom Ist* bei Schülerbeförderung (24111): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 10,6 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,2 Mio. EUR und 2027 ein Zuschussbedarf von 14,2 Mio. EUR. Der Ansatz 2025 lag dagegen nahe am Ergebnis (Zuschussbedarf von 10,8 Mio. EUR; HH2026_T1 S. 463); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 455).
@@ -341,12 +341,12 @@ Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant 
 | Produkt | 2023 Ist | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | **Kreismusikschule "J. J. Quantz" Merseburg (26311)** | −802,6 | −958,5 | −837,6 | −1.155,8 | −318,2 | −1.261,0 | Delle im Vorjahresansatz, Planverschiebung | S. 511 |
-| **Burg Querfurt (25212)** | −1.338,2 | −2.025,9 | −2.011,4 | −1.723,1 | +288,3 | −2.905,6 | Plan-Ist-Abweichung, Planverschiebung | S. 504 |
-| **Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312)** | −632,7 | −747,8 | −591,0 | −782,1 | −191,1 | −851,4 | Delle im Vorjahresansatz | S. 515 |
+| **Burg Querfurt (25212)** | −1.338,2 | −2.025,9 | −2.011,4 | −1.723,1 | +288,3 | −2.905,6 | Plan-Ist-Abweichung, Planverschiebung, Sprung je Einheit | S. 504 |
+| **Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312)** | −632,7 | −747,8 | −591,0 | −782,1 | −191,1 | −851,4 | Delle im Vorjahresansatz, Menge pauschal geplant, Mengenplanung weicht vom Ist ab | S. 515 |
 | **Kreismusikschule "Carl Loewe" Halle (26313)** | −601,7 | −719,4 | −661,2 | −771,3 | −110,1 | −836,4 | Delle im Vorjahresansatz | S. 518 |
-| **Kulturhistorisches Museum Schloss Merseburg (25211)** | −833,8 | −900,7 | −1.083,1 | −1.001,1 | +82,0 | −1.084,4 | relevant | S. 500 |
+| **Kulturhistorisches Museum Schloss Merseburg (25211)** | −833,8 | −900,7 | −1.083,1 | −1.001,1 | +82,0 | −1.084,4 | Menge pauschal geplant, Mengenplanung weicht vom Ist ab | S. 500 |
 
-**Auffälligkeiten** [Muster] (9 Hinweise zu 5 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (17 Hinweise zu 7 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
 - *Delle im Vorjahresansatz* bei Kreismusikschule "J. J. Quantz" Merseburg (26311): Der Personalansatz 2026 (1,2 Mio. EUR) lag deutlich unter dem Ist 2025 (1,4 Mio. EUR); 2027 steigt er wieder auf 1,6 Mio. EUR (S. 510).
 - *Delle im Vorjahresansatz* bei Kreismusikschule "J. J. Quantz" Außenstelle Querfurt (26312): Der Personalansatz 2026 (758 TEUR) lag deutlich unter dem Ist 2025 (975 TEUR); 2027 steigt er wieder auf 1,0 Mio. EUR (S. 513).
@@ -417,9 +417,9 @@ Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant 
 | **Leistungen in besonderen Fällen nach § 2 AsylbLG (31311)** | 11.179,7 | 730,0 | −258,4 | 1.460,3 | +1.718,7 | 1.443,3 | Vorzeichenwechsel, Plan-Ist-Abweichung, Planverschiebung | S. 577 |
 | **Grundleistungen nach § 3 AsylbLG (31321)** | −10.109,0 | −327,9 | −683,4 | 829,3 | +1.512,7 | 802,1 | Vorzeichenwechsel, Plan-Ist-Abweichung, Planverschiebung | S. 581 |
 | **ÖPNV (54711)** | −8.454,0 | −9.167,8 | −13.926,8 | −14.757,4 | −830,6 | −15.835,9 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 619 |
-| **Hilfe zur Gesundheit (5. Kap. SGB XII) (31141)** | −650,5 | −1.196,4 | −2.473,0 | −1.865,9 | +607,1 | −1.869,2 | Plan weit vom Ist, Plan-Ist-Abweichung, Planverschiebung | S. 552 |
+| **Hilfe zur Gesundheit (5. Kap. SGB XII) (31141)** | −650,5 | −1.196,4 | −2.473,0 | −1.865,9 | +607,1 | −1.869,2 | Plan weit vom Ist, Plan-Ist-Abweichung, Planverschiebung, Mengenplanung weicht vom Ist ab, Sprung je Einheit | S. 552 |
 
-**Auffälligkeiten** [Muster] (32 Hinweise zu 12 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (40 Hinweise zu 15 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
 - *Plan weit vom Ist* bei ÖPNV (54711): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 12,3 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 13,9 Mio. EUR und 2027 ein Zuschussbedarf von 14,8 Mio. EUR. Der Ansatz 2025 lag dagegen um 294 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 627); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 619).
 - *Plan weit vom Ist* bei Leistungen für Unterkunft und Heizung (31211): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 14,0 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 15,0 Mio. EUR und 2027 ein Zuschussbedarf von 15,1 Mio. EUR. Der Plan-Ist-Vergleich 2025 zeigt dasselbe: Schon der Ansatz 2025 lag um 836 TEUR ungünstiger als das Ergebnis (HH2026_T1 S. 567), 2024 um 728 TEUR (HH2025_T1 S. 567) [R] (S. 563).
@@ -446,13 +446,13 @@ Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant 
 
 | Produkt | 2023 Ist | 2024 Ist | 2026 | 2027 | Veränderung | 2030 | Hinweis | Beleg |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| **Hilfen zur Erziehung (36331)** | −21.485,0 | −22.406,5 | −32.119,3 | −34.646,1 | −2.526,8 | −43.383,6 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 648 |
+| **Hilfen zur Erziehung (36331)** | −21.485,0 | −22.406,5 | −32.119,3 | −34.646,1 | −2.526,8 | −43.383,6 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung, Sprung je Einheit | S. 648 |
 | **Eingliederungshilfe für seelisch behinderte Kinder und (36343)** | −5.300,8 | −6.045,7 | −7.489,8 | −8.487,1 | −997,3 | −8.544,4 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 660 |
 | **Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ (36111)** | −15.133,9 | −15.889,2 | −17.505,2 | −17.836,5 | −331,3 | −19.448,3 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 631 |
-| **Hilfen für junge Volljährige, Inobhutnahme (36341)** | −776,9 | −1.504,4 | −2.133,8 | −2.303,2 | −169,4 | −2.418,7 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung | S. 654 |
-| **Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen, (36342)** | −599,3 | −686,3 | −1.073,9 | −1.238,9 | −165,0 | −1.260,2 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung | S. 657 |
+| **Hilfen für junge Volljährige, Inobhutnahme (36341)** | −776,9 | −1.504,4 | −2.133,8 | −2.303,2 | −169,4 | −2.418,7 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Planverschiebung, Sprung je Einheit | S. 654 |
+| **Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen, (36342)** | −599,3 | −686,3 | −1.073,9 | −1.238,9 | −165,0 | −1.260,2 | Plan weit vom Ist, schleichend, Plan-Ist-Abweichung, Mengenplanung weicht vom Ist ab | S. 657 |
 
-**Auffälligkeiten** [Muster] (31 Hinweise zu 10 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
+**Auffälligkeiten** [Muster] (50 Hinweise zu 15 Produkten/Konten, die wichtigsten 4; alle in `out/auffaelligkeiten.csv`):
 
 - *Plan weit vom Ist* bei Hilfen zur Erziehung (36331): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 27,4 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 32,1 Mio. EUR und 2027 ein Zuschussbedarf von 34,6 Mio. EUR. Der Ansatz 2025 lag dagegen um 882 TEUR günstiger als das Ergebnis (HH2026_T1 S. 656); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 648).
 - *Plan weit vom Ist* bei Eingliederungshilfe für seelisch behinderte Kinder und (36343): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 6,5 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 7,5 Mio. EUR und 2027 ein Zuschussbedarf von 8,5 Mio. EUR. Der Ansatz 2025 lag dagegen um 379 TEUR günstiger als das Ergebnis (HH2026_T1 S. 668); der Abstand entsteht erst mit den Ansätzen ab 2026 [R] (S. 660).
@@ -591,6 +591,10 @@ Regeln: die ersten acht innerhalb des Plans 2027; „Plan-Ist-Abweichung“ und 
 | Finanzplanung eingefroren | Sachkonto ≥ 1 Mio. EUR mit identischem Betrag in allen Finanzplanungsjahren, relevant abweichend von 2027 | 1 | 500,0 |
 | Plan-Ist-Abweichung | Produktergebnis 2024 bzw. 2025: Ansatz im HH 2025 bzw. 2026 weicht relevant und um ≥ 250 TEUR vom Ergebnis laut HH 2026 bzw. 2027 ab (Treffsicherheit der Planung; je Jahr ein Befund) | 57 | 41.077,3 |
 | Planverschiebung | Produktergebnis 2027: Finanzplanung im HH 2026 weicht relevant und um ≥ 250 TEUR vom Ansatz 2027 ab (wandernde Finanzplanung) | 38 | 54.588,0 |
+| Menge pauschal geplant | Mengengröße des Produktblatts 2026–2030 unverändert, Ist 2025 weicht um ≥ 5 % ab | 9 | 1.127,3 |
+| Mengenplanung weicht vom Ist ab | Planmenge 2025 (HH 2026) weicht um ≥ 10 % vom Ist 2025 ab | 16 | 2.901,6 |
+| Sprung je Einheit | Zuschuss je Mengeneinheit ändert sich vom Ist 2025 zum Plan 2027 oder von 2027 bis 2030 um ≥ 20 %, Zuschussänderung relevant | 32 | 30.106,1 |
+| Menge und Zuschuss gegenläufig | Ist 2025 zu Plan 2027: Menge ändert sich um ≥ 5 %, Zuschuss relevant in die Gegenrichtung | 5 | 745,3 |
 
 Volumen = Summe der Beträge je Befund (Veränderung bzw. Ansatz), nicht additiv mit anderen Mustern [R]. Umschichtungen innerhalb eines Teilhaushalts stehen in Abschnitt 2.
 
@@ -613,6 +617,11 @@ Volumen = Summe der Beträge je Befund (Veränderung bzw. Ansatz), nicht additiv
 - Personalmanagement (11141): Der Ansatz 2027 fällt um 2,9 Mio. EUR ungünstiger aus als die Finanzplanung im HH 2026 (Zuschussbedarf von 4,1 Mio. EUR; HH2026_T1 S. 324).
 - Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 (31331): Der Ansatz 2027 fällt um 2,7 Mio. EUR ungünstiger aus als die Finanzplanung im HH 2026 (Zuschussbedarf von 175 TEUR; HH2026_T1 S. 590).
 - Medienzentrum (24322): Der Ansatz 2027 fällt um 2,1 Mio. EUR günstiger aus als die Finanzplanung im HH 2026 (Zuschussbedarf von 2,3 Mio. EUR; HH2026_T1 S. 473).
+
+**Zuschuss je Mengeneinheit** [R] (Vorgabe Christian 03.12.): Für 57 Produkte nennt das Produktblatt eine Mengengröße (Besucher, Schüler, Fälle, Bedarfsgemeinschaften, Leistungsberechtigte u. a.); der Zuschuss je Einheit steht im Produkttext des Atlas mit Plausibilitätsprüfung. Regeln und Zahl der Hinweise: Tabelle oben (letzte vier Muster).
+
+Sekundarschulen und Gymnasien im Vergleich (18 Produkte 21xxx mit Schülerzahl, Plan 2027): Der Zuschuss je Schüler liegt zwischen 760 und 5.933 EUR, der Median bei 1.178 EUR [R]. Mindestens das 1,5-Fache des Medians [Muster]: Sekundarschule "Adolf Holst" - offene Ganztagsschule (21612) 5.933 EUR (S. 378); Sekundarschule "Johann Wolfgang von Goethe" - offene (21619) 2.570 EUR (S. 392); Burg-Gymnasium Wettin (21714) 2.467 EUR (S. 421); Domgymnasium - offene Ganztagsschule (21712) 2.117 EUR (S. 414).
+Davon mit Muster „Spitze im Planjahr“ (Zuschuss 2027 höher als 2026 und 2028): 1 von 4 (21612).
 
 ## 4 Kennzahlen der Produktblätter – Ausreißer 2026 zu 2027
 
@@ -715,6 +724,7 @@ Lesehilfe und Prüfauftrag, keine Feststellung und keine politische Bewertung.
 - Datenbasis: Tabelle `wert` (Ergebnisplan gesamt/Teilhaushalt/Produkt/Konto, Finanzplan), `budget_produkt`, `kennzahl`, `aufgabenart`, Seitentexte `seite`. Keine Zahlen aus anderen Berichten; Verweise dienen nur der Vertiefung.
 - Vergleiche beziehen sich auf die Spalten des Plans 2027. Zusätzlich aus dem HH 2026 (Beschluss, HH2026_T1) und dem HH 2025 (Beschluss, HH2025_T1): Ergebnisse 2023 und 2024, Plan-Ist 2024 (Ansatz HH 2025 gegen Ergebnis HH 2026) und 2025 (Ansatz HH 2026 gegen Ergebnis HH 2027), wandernde Finanzplanung. Aus dem HH 2025 nur Ergebnispläne (Vorgabe P: Stellen, Anlagen, Kennzahlen, Gemeinden und Vorbericht noch ungeprüft). Ämter und Teilhaushalte werden in allen Jahren über dieselben Produkte (Zuordnung HH 2027) summiert. Jahresabschlüsse sind nicht eingerechnet; Ergebnisspalten späterer Pläne können davon abweichen.
 - Faktencheck: Aussagen und Tabellen des Vorberichts (S. 37–93) werden maschinell gelesen. Zwei Produktaussagen ohne Tabelle (12711 S. 49, 36332 S. 81) sind im Skript wörtlich hinterlegt. Die Kontenabgrenzung der Querbudgets 99-4 (Konten 521100–521102 der fünf Produkte) und 99-7 (522100, 522110, 522120 in 54211) hat T8 aus den Tabellen S. 42 abgeleitet; die Summen 2027 stimmen exakt [R]. Die Bewertung ist eine Einstufung nach diesen Regeln, kein Urteil über die Verwaltung.
+- Zuschuss je Mengeneinheit: Ergebnis Z. 25 (mit Personal, Abschreibungen, interner Leistungsverrechnung) geteilt durch die Mengengröße der Grundzahlen des Produktblatts; Ist 2024 und Plan 2025 aus dem HH 2026, sonst HH 2027. Kennzahlen des HH 2025 sind noch ungeprüft und nicht verwendet. Mehrere Mengen werden nur addiert, wo sie dieselbe Einheit zählen (z. B. Hilfen zur Erziehung ambulant + stationär + Pflegekinder); uneinheitliche Fallarten (31151, 41431) bleiben ohne Kennzahl.
 - Muster sind Hinweise nach festen Regeln, keine Feststellung von Fehlern. Zitate der Verwaltung sind wörtlich und gegen den Seitentext geprüft (`textbelege.csv`).
 - Ämter: Summe der zugeordneten Produkte; Mehrfachzuordnungen (¹) nicht addieren. Produkte ohne Amt laut S. 15 fehlen in den Amtssummen.
 

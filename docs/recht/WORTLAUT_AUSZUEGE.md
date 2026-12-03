@@ -228,3 +228,137 @@ Quelle: `www.gesetze-im-internet.de/gg/art_143h.html`.
 zusätzliche Investitionen zur Erreichung der Klimaneutralität bis zum Jahr 2045 mit einem Volumen von bis zu 500 Milliarden Euro
 errichten. Zusätzlichkeit liegt vor, wenn im jeweiligen Haushaltsjahr eine angemessene Investitionsquote im Bundeshaushalt
 erreicht wird. […]
+
+
+---
+
+# Landesfachgesetze LSA (Nachtrag 03.12.2026, R-Q19 bis R-Q32)
+Text in „…“ ist Wortlaut, sonst sinngemäße Zusammenfassung der Norm. „Wortsuche ohne Treffer“ bezieht sich auf die Volltextsuche in der Gesamtausgabe.
+
+---
+
+## R-Q19 · SchulG LSA (jlr-NNLST0000418A), i.d.F. Bek. 09.08.2018, zuletzt geändert G v. 02.12.2025 (GVBl. LSA S. 819)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000418A` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 64 Abs. 1: Schulträger „haben das Schulangebot und die Schulanlagen im erforderlichen Umfang vorzuhalten, mit der notwendigen Einrichtung auszustatten und ordnungsgemäß zu unterhalten“; Schülerwohnheime können zu erforderlichen Schulanlagen gehören (überregionaler Einzugsbereich, Bedarf festgestellt).
+- § 64 Abs. 3 S. 1: „Die Schulträgerschaft gehört zum eigenen Wirkungskreis der Schulträger.“
+- § 65 Abs. 1: Grundschulen: Gemeinden/VerbGem; Abs. 2: „Schulträger der anderen Schulformen sind die Landkreise und die kreisfreien Städte.“ Abs. 3: Übertragung auf Gemeinde auf Antrag; Landkreis verpflichtet zur Übernahme bei fehlender Finanzkraft der Gemeinde.
+- § 70 Abs. 1: Schulträger tragen Sachkosten, inkl. nicht in § 69 genannter Personalkosten, inkl. Personal an Schülerwohnheimen.
+- § 71 Abs. 1: „Die Landkreise und kreisfreien Städte sind Träger der Schülerbeförderung.“ Abs. 2: Schüler allgemeinbildender Schulen bis Jg. 10 (Förderschulen darüber hinaus), BVJ, 1. Jg. bestimmter BFS „unter zumutbaren Bedingungen zur Schule zu befördern oder ... notwendige Aufwendungen ... zu erstatten“; Wahl per Satzung; nur bis nächstgelegene Schule der gewählten Schulform. Abs. 4a: Sek II/BFS/FS/FOS/BG: Entlastung von Fahrtkosten bei ÖPNV/freigestelltem Schülerverkehr. Abs. 5: andere Schüler „können ... Zuschüsse ... erhalten“ (freiwillig). Abs. 6: Träger „bestimmen die Mindestentfernung“; Belastbarkeit und Sicherheit berücksichtigen; bei Behinderung Pflicht in jedem Fall. Abs. 7: Land beteiligt sich nach FAG.
+- § 74 Abs. 1: Landkreis „kann“ Gemeinden Zuwendungen für Schulbau gewähren (freiwillig); Abs. 2 Kreisschulbaukasse möglich.
+
+---
+
+## R-Q20 · KiFöG LSA (jlr-NNLST00004156), v. 05.03.2003, letzte Änderung: §§ 12d, 12e neu durch G v. 16.02.2026 (GVBl. LSA S. 46)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004156` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 10 Abs. 1: örtliche Träger der öff. Jugendhilfe „sind verantwortlich für die Vorhaltung einer ... zahlenmäßig ausreichenden und wirtschaftlichen Struktur von Tageseinrichtungen“; Bedarfsplanung nach § 80 SGB VIII; Benehmen mit Gemeinden.
+- § 11 Abs. 1: Finanzierung gemeinsam durch Land, örtliche Träger, Gemeinden/VerbGem und Eltern; Land und örtliche Träger „durch Zuweisungen“.
+- § 12 Abs. 1: Land gewährt örtlichen Trägern Zuweisung je betreutem Kind (Bemessung nach Personalkosten, Mindestpersonalschlüssel, Betreuungszeit, Kinderzahl).
+- § 12a Abs. 1: örtliche Träger leiten Landeszuweisungen weiter und „gewähren darüber hinaus aus eigenen Mitteln Zuweisungen für jedes betreute Kind“; Abs. 2: ab 01.01.2019 monatlich 129,13 € (U3), 76,37 € (3 J. bis Schule), 35,09 € (Schulkinder); Abs. 3: jährliche Anpassung an TVöD-SuE-Personalkosten; Abs. 5: Weiterleitung nur an Einrichtungen in der Bedarfsplanung.
+- § 12b: Gemeinde/VerbGem trägt den verbleibenden Finanzbedarf; Kostenbeiträge § 13.
+- Kein ausdrücklicher Wirkungskreis-Satz im KiFöG gefunden (Wortsuche „Wirkungskreis“ ohne Treffer).
+
+---
+
+## R-Q21 · KJHG-LSA (jlr-NNLST0000414F), v. 05.05.2000, zuletzt geändert Art. 2 G v. 12.03.2026 (GVBl. LSA S. 72, 76)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000414F` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 1 Abs. 1: „Die örtlichen Träger der öffentlichen Jugendhilfe sind die Landkreise und kreisfreien Städte.“ Abs. 3: „Die Aufgaben der örtlichen Träger der öffentlichen Jugendhilfe werden als Pflichtaufgabe des eigenen Wirkungskreises durch das Jugendamt wahrgenommen.“
+- § 31 Abs. 1: Land gewährt Landkreisen/kreisfreien Städten Zuweisungen für Fachkräfte und örtliche Maßnahmen nach §§ 11–14 SGB VIII, insgesamt 8.194.100 € jährlich, ab 2024 +2 % p. a. (Erhöhung für Personalkosten). Abs. 2: Verteilung 10 % Fläche, 90 % Anteil 6- bis unter 27-Jährige (Landkreise 70 %, kreisfreie Städte 30 %). Abs. 3: Voraussetzung „Beteiligung des örtlichen Trägers ... in Höhe von mindestens 30 v. H.“ und beschlossene Jugendhilfeplanung; Erklärung über Eigenanteil bis 31.05.; Planung bis 31.10. des Vorjahres; sonst Rückforderung.
+- Wortsuche „Schulsozialarbeit“, „unbegleitet“: keine Treffer im KJHG-LSA.
+
+---
+
+## R-Q22 · ÖPNVG LSA (jlr-NNLST000046C1), v. 31.07.2012, zuletzt geändert G v. 04.08.2026 (GVBl. LSA S. 382)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000046C1` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 1 Abs. 1: ÖPNV „ist eine Aufgabe der Daseinsvorsorge“. Abs. 2: „Der Straßenpersonennahverkehr ist eine Pflichtaufgabe der Landkreise und kreisfreien Städte im eigenen Wirkungskreis.“
+- § 4 Abs. 1: Landkreise/kreisfreie Städte sind Aufgabenträger i. S. v. § 8 Abs. 3 PBefG, § 1 Abs. 2 RegG, zuständige Stelle § 8a Abs. 1 S. 3 PBefG. Abs. 2: Gemeinden können Aufgaben wahrnehmen ohne Aufgabenträger zu werden (Zustimmung).
+- § 8 Abs. 1: „Die Finanzverantwortung obliegt dem jeweiligen Aufgabenträger.“ Abs. 2: grundsätzlich Finanzierung durch Fahrgelderlöse; Zuwendungen an Unternehmen als Ausgleich gemeinwirtschaftlicher Verpflichtungen zulässig. Abs. 3: zweckgebundene Landeszuweisungen aus RegG-Mitteln (2011: 40 Mio. €, dynamisiert).
+- § 9 Abs. 1: Land zahlt jährlich 31 Mio. € (dynamisiert mit RegG-Mitteln) für Rabatte im Ausbildungsverkehr; Anteil Saalekreis 11,10 v. H.
+
+---
+
+## R-Q23 · AG SGB XII (jlr-NNLST0000414D), v. 11.01.2005, zuletzt geändert Art. 3 Abs. 3 G v. 12.03.2026 (GVBl. LSA S. 72)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000414D` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 1: „Örtliche Träger der Sozialhilfe sind die Landkreise und kreisfreien Städte. Sie erfüllen die ihnen obliegenden Aufgaben vorbehaltlich Satz 3 im eigenen Wirkungskreis. Soweit Geldleistungen nach dem Vierten Kapitel [Grundsicherung im Alter/EM] ... erbracht werden, erfüllen sie diese Aufgaben im übertragenen Wirkungskreis.“
+- § 2 Abs. 1: Überörtlicher Träger ist das Land.
+- § 3 Abs. 1: überörtlicher Träger sachlich zuständig für 1. Hilfe zur Pflege (§§ 61–66 SGB XII), 2. Hilfe in besonderen sozialen Schwierigkeiten (teil-/stationär), 3. Blindenhilfe (§ 72). Abs. 1a: BuT (3. Kap. 3. Abschn.) örtliche Träger; Abs. 1b: Land erstattet BuT-Ausgaben (außer Klassenfahrten, Schulbedarf). Abs. 1c: Sofortzuschlag § 145 örtliche Träger, Land erstattet.
+- § 4 Abs. 1: Aufgaben des überörtlichen Trägers nimmt das LSJG (Landesamt für Soziales, Jugend und Gesundheit) wahr; „Die örtlichen Träger der Sozialhilfe werden zur Ausführung der dem Landesamt ... obliegenden Aufgaben herangezogen, soweit dieses nicht selbst Aufgaben nach Absatz 2 wahrnimmt.“ Abs. 2: LSJG selbst u. a. Planung, Vereinbarungen §§ 75 ff., Prüfungen, Kostenerstattung.
+- § 5: Landkreise können Gemeinden/VerbGem heranziehen (nicht für 4. Kapitel). § 6: Herangezogene entscheiden im Namen des zuständigen Trägers.
+- Kostentragung der Heranziehung (wer zahlt Hilfe zur Pflege): im AG SGB XII nicht gefunden; offen.
+
+---
+
+## R-Q24 · AG SGB IX (jlr-NNLST0000414E), v. 05.12.2019, geändert Art. 3 Abs. 2 G v. 12.03.2026 (GVBl. LSA S. 72, 76)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000414E` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 1: „Träger der Eingliederungshilfe im Sinne von § 94 Abs. 1 [SGB IX] ... ist das Land.“
+- § 2 Abs. 1: Aufgaben nimmt das LSJG wahr; „Die Landkreise und kreisfreien Städte werden zur Durchführung der dem Landesamt ... obliegenden Aufgaben herangezogen, soweit diese nicht selbst Aufgaben nach den Absätzen 2 und 3 wahrnimmt.“ Abs. 2: LSJG selbst: Planung, Vereinbarungen §§ 123–127, 130, 134, Prüfungen, Zielvereinbarungen u. a. Abs. 3: Ministerium: Rahmenverträge, Schiedsstelle.
+- Wortsuche „Wirkungskreis“, „Kosten“, „erstatt“ im AG SGB IX: keine Treffer. Kostentragung offen.
+
+---
+
+## R-Q25 · Grundsicherungsgesetz LSA (AG SGB II/BKGG) (jlr-NNLST000045AF), v. 20.01.2012, zuletzt geändert Art. 3 G v. 23.05.2022 (GVBl. LSA S. 127)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000045AF` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 1 Abs. 1: Landkreise und kreisfreie Städte sind kommunale Träger nach § 6 Abs. 1 S. 1 Nr. 2 SGB II und Träger BuT nach § 6b BKGG; „Sie nehmen die Aufgaben nach § 6 Abs. 1 Satz 1 Nr. 2 [SGB II], § 6a [SGB II] in Verbindung mit § 6b Abs. 1 [SGB II] und § 6b [BKGG] als Pflichtaufgaben im eigenen Wirkungskreis wahr.“ (gilt also auch für Optionskommune)
+- § 1 Abs. 2: zugelassener kommunaler Träger kann BuT-Aufgaben auf seine besondere Einrichtung übertragen.
+- § 4 Abs. 1: Land zahlt kommunalen Trägern 84 % des LSA-Betrags nach § 11 Abs. 3 FAG (Bund, Sonderlasten struktureller Arbeitslosigkeit) und die Wohngeld-Einsparung des Landes von 56,8 Mio. € jährlich; Abs. 2: Verteilung per Verordnung.
+
+---
+
+## R-Q26 · AufnG LSA (jlr-NNLST000041C6), v. 21.01.1998, letzte Änderung G v. 30.04.2025 (§§ 1, 1a, 2, 3 geändert, § 2a aufgehoben)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000041C6` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 1 Abs. 1: Aufnahme von Spätaussiedlern (Nr. 1), § 22/23/24 AufenthG (Nr. 2–3a), anerkannten Schutzberechtigten (Nr. 4), Asylbewerbern (Nr. 5), Geduldeten/Ausreisepflichtigen (Nr. 6), sonstigen AsylbLG-Berechtigten (Nr. 7), Anordnung § 23 Abs. 1/§ 60a AufenthG (Nr. 8) „obliegt den Landkreisen und kreisfreien Städten als Aufgabe des übertragenen Wirkungskreises“.
+- § 1 Abs. 2: Aufnahme umfasst Unterbringung und bei Bedarf Leistungen nach den Leistungsgesetzen, deren Ausführung den Landkreisen obliegt, sowie Eingliederungsmaßnahmen; Beratung/Betreuung für Nr. 5–8.
+- § 2 Abs. 1: Kosten für Nr. 1–4 „werden im Rahmen des Finanzausgleiches gedeckt“. Abs. 2: Kosten für Nr. 5–8 mit AsylbLG-Leistungen werden vierteljährlich als Pauschale je Person erstattet (ohne Verwaltungspersonalkosten; jährlich bis 31.03. überprüft); Krankheit/Schwangerschaft/Geburt/Hilfe zur Pflege gesondert, soweit > 10.000 € je Person und Jahr. Abs. 3: Sondererstattung für Standorte von Landesaufnahmeeinrichtungen.
+
+---
+
+## R-Q27 · BrSchG LSA (jlr-NNLST00004700), Fassung Bek. 07.06.2001, zuletzt geändert Art. 1 G v. 24.03.2020 (GVBl. LSA S. 108)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004700` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 2 Abs. 1: Gemeinden: Brandschutz und Hilfeleistung (außer Brandsicherheitsschau) „als Aufgaben des eigenen Wirkungskreises“.
+- § 3 Abs. 1: „Den Landkreisen obliegen mit Ausnahme der Brandsicherheitsschau die übergemeindlichen Aufgaben des Brandschutzes und der Hilfeleistung als Aufgaben des eigenen Wirkungskreises.“ Abs. 3: Beratung/Unterstützung der Gemeinden, Überprüfung der Feuerwehren. Abs. 4: „Den Landkreisen obliegt die Brandsicherheitsschau als Aufgabe des übertragenen Wirkungskreises.“
+
+---
+
+## R-Q28 · RettDG LSA (jlr-NNLST000040E4), v. 18.12.2012, zuletzt §§ 18a, 24a eingefügt durch G v. 17.06.2026 (GVBl. LSA S. 312)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000040E4` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 4 Abs. 1: „Die Aufgaben nach diesem Gesetz obliegen den Landkreisen und kreisfreien Städten als Trägern des Rettungsdienstes als Aufgabe des eigenen Wirkungskreises, soweit nicht etwas anderes bestimmt ist.“
+
+---
+
+## R-Q29 · KatSG-LSA (jlr-NNLST000046A2), Fassung Bek. 05.08.2002, zuletzt geändert Art. 6 G v. 29.11.2018 (GVBl. LSA S. 406, 408)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000046A2` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 2 Abs. 1: „Untere Katastrophenschutzbehörden sind die Landkreise und kreisfreien Städte.“ § 2a Abs. 1: „Der Katastrophenschutz obliegt den unteren Katastrophenschutzbehörden als Aufgabe des übertragenen Wirkungskreises.“
+
+---
+
+## R-Q30 · GDG LSA (jlr-NNLST000040F2), v. 21.11.1997, zuletzt geändert § 2 Abs. 2 G v. 16.06.2026 (GVBl. LSA S. 287, 295)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000040F2` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 19 Abs. 2 (Absatznummer laut Kontext): „Kommunale Träger des Öffentlichen Gesundheitsdienstes sind die Landkreise und kreisfreien Städte. Sie erfüllen die Aufgaben nach §§ 2, 3, 7, 8, 9 Abs. 2 Satz 2, § 10 Abs. 1 und 3 sowie § 12 Abs. 1 als Angelegenheiten des eigenen Wirkungskreises nach ihrem finanziellen Leistungsvermögen. Die übrigen Aufgaben erfüllen die Landkreise und kreisfreien Städte als Angelegenheiten des übertragenen Wirkungskreises (untere Gesundheitsbehörden).“
+- eigener WK betrifft: § 2 Dienstleistungen, § 3 Zusammenarbeit/Koordinierung, § 7 Gesundheitsförderung, § 8 Sexual-/Schwangeren-/Mütterberatung, genetische Beratung, § 9 Abs. 2 S. 2 (KJGD, Teil), § 10 Abs. 1 und 3 (Beratung/Betreuung bei besonderen …), § 12 Abs. 1 Gesundheitsplanung.
+
+---
+
+## R-Q31 · StrG LSA (jlr-NNLST00004150), v. 06.07.1993, zuletzt u. a. §§ 9a, 37a–37f eingefügt durch G v. 25.02.2026 (GVBl. LSA S. 63)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST00004150` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 42 Abs. 1: „Das Land ist Träger der Straßenbaulast für die Landesstraßen. Die Landkreise und die kreisfreien Städte sind Träger der Straßenbaulast für die Kreisstraßen. Die Gemeinden sind Baulastträger der Gemeindestraßen.“
+
+---
+
+## R-Q32 · AbfG LSA (jlr-NNLST000041F2), Fassung Bek. 01.02.2010, zuletzt geändert § 1 G v. 10.12.2015 (GVBl. LSA S. 610)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000041F2` (Gesamtausgabe), abgerufen 03.12.2026.
+
+- § 3 Abs. 1: Zuständige Körperschaften nach § 17 Abs. 1 KrWG sind die Landkreise und kreisfreien Städte (öffentlich-rechtliche Entsorgungsträger). „Ihre Aufgaben richten sich nach § 20 des Kreislaufwirtschaftsgesetzes und gehören zum eigenen Wirkungskreis.“
+- § 31: Untere Abfallbehörden (Landkreise und kreisfreie Städte): Vollzug „gehören ... zum übertragenen Wirkungskreis“.
+

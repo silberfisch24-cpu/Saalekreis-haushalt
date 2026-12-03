@@ -30,7 +30,10 @@
 - **Nachtrag 03.12.2026, ca. 16:50 Uhr:** Über Chrome auf Christians PC ist `landesrecht.sachsen-anhalt.de` erreichbar. Gelesen und
   mit Wortlaut in `docs/recht/WORTLAUT_AUSZUEGE.md` abgelegt: KVG LSA in aktueller Fassung (R-Q14), KomHVO (R-Q15), Infra-SVG
   (R-Q16), dazu LuKIFG (R-Q17) und Art. 143h GG (R-Q18). Die übrigen Landesfachgesetze (P-R03 bis P-R08) sind weiter offen.
-- **Folge:** Alle Landesfachgesetze außer KVG LSA, KomHVO und FAG stehen unten mit ◐ oder ○. Nachprüfung über einen Rechner mit
+- **Nachtrag 2, 03.12.2026 abends:** Die Landesfachgesetze R-Q19 bis R-Q32 sind am Wortlaut geprüft (Kernsätze in
+  `docs/recht/WORTLAUT_AUSZUEGE.md`). Weiter offen (○): PsychKG, DenkmSchG, SOG, BauO, NatSchG, WG, LWaldG, LJagdG, AllgZustVO-Kom,
+  FamFöG, Musikschul- und Erwachsenenbildungsgesetz, SEPl-VO, GastschulbeitragsVO und die Zuständigkeiten für UVG, WoGG, BEEG, BAföG.
+- **Folge:** Landesfachgesetze ohne R-Q-Nummer stehen unten weiter mit ◐ oder ○. Nachprüfung über einen Rechner mit
   normalem Internetzugang (Christians PC) ist vorgesehen, siehe Abschnitt 4 (Prüfliste).
 
 ### 0.2 Quellenverzeichnis
@@ -54,6 +57,20 @@
 | R-Q16 | Infrastruktur-Sondervermögensgesetz LSA (Infra-SVG) v. 17.12.2025 | gültig ab 01.01.2026 | `landesrecht.sachsen-anhalt.de`, Dokument `jlr-NNLST0000416F` (Auszüge dto.) | 03.12.2026 |
 | R-Q17 | Länder-und-Kommunal-Infrastrukturfinanzierungsgesetz (LuKIFG) v. 20.10.2025 (BGBl. 2025 I Nr. 246) | geändert durch Art. 19 G v. 22.07.2026 (BGBl. 2026 I Nr. 224) | `gesetze-im-internet.de/lukifg/` | 03.12.2026 |
 | R-Q18 | Grundgesetz Art. 143h | aktuelle Fassung | `gesetze-im-internet.de/gg/art_143h.html` | 03.12.2026 |
+| R-Q19 | Schulgesetz LSA (SchulG LSA) i. d. F. d. Bek. v. 09.08.2018 | zuletzt geändert durch G v. 02.12.2025 (GVBl. LSA S. 819) | landesrecht, `jlr-NNLST0000418A` | 03.12.2026 |
+| R-Q20 | Kinderförderungsgesetz (KiFöG) v. 05.03.2003 | §§ 12d, 12e eingefügt durch G v. 16.02.2026 (GVBl. LSA S. 46) | landesrecht, `jlr-NNLST00004156` | 03.12.2026 |
+| R-Q21 | Kinder- und Jugendhilfegesetz LSA (KJHG-LSA) v. 05.05.2000 | zuletzt geändert durch Art. 2 G v. 12.03.2026 (GVBl. LSA S. 72, 76) | landesrecht, `jlr-NNLST0000414F` | 03.12.2026 |
+| R-Q22 | ÖPNVG LSA v. 31.07.2012 | zuletzt geändert durch G v. 04.08.2026 (GVBl. LSA S. 382) | landesrecht, `jlr-NNLST000046C1` | 03.12.2026 |
+| R-Q23 | AG SGB XII v. 11.01.2005 | zuletzt geändert durch Art. 3 Abs. 3 G v. 12.03.2026 (GVBl. LSA S. 72) | landesrecht, `jlr-NNLST0000414D` | 03.12.2026 |
+| R-Q24 | AG SGB IX v. 05.12.2019 | geändert durch Art. 3 Abs. 2 G v. 12.03.2026 (GVBl. LSA S. 72, 76) | landesrecht, `jlr-NNLST0000414E` | 03.12.2026 |
+| R-Q25 | Grundsicherungsgesetz LSA (Ausführung SGB II und BKGG) v. 20.01.2012 | zuletzt geändert durch Art. 3 G v. 23.05.2022 (GVBl. LSA S. 127) | landesrecht, `jlr-NNLST000045AF` | 03.12.2026 |
+| R-Q26 | Aufnahmegesetz (AufnG) v. 21.01.1998 | §§ 1, 1a, 2, 3 geändert durch G v. 30.04.2025 | landesrecht, `jlr-NNLST000041C6` | 03.12.2026 |
+| R-Q27 | Brandschutzgesetz (BrSchG) i. d. F. d. Bek. v. 07.06.2001 | zuletzt geändert durch Art. 1 G v. 24.03.2020 (GVBl. LSA S. 108) | landesrecht, `jlr-NNLST00004700` | 03.12.2026 |
+| R-Q28 | Rettungsdienstgesetz LSA (RettDG LSA) v. 18.12.2012 | §§ 18a, 24a eingefügt durch G v. 17.06.2026 (GVBl. LSA S. 312) | landesrecht, `jlr-NNLST000040E4` | 03.12.2026 |
+| R-Q29 | Katastrophenschutzgesetz (KatSG-LSA) i. d. F. d. Bek. v. 05.08.2002 | zuletzt geändert durch Art. 6 G v. 29.11.2018 (GVBl. LSA S. 406, 408) | landesrecht, `jlr-NNLST000046A2` | 03.12.2026 |
+| R-Q30 | Gesundheitsdienstgesetz (GDG LSA) v. 21.11.1997 | zuletzt geändert durch § 2 Abs. 2 G v. 16.06.2026 (GVBl. LSA S. 287, 295) | landesrecht, `jlr-NNLST000040F2` | 03.12.2026 |
+| R-Q31 | Straßengesetz LSA (StrG LSA) v. 06.07.1993 | zuletzt geändert durch G v. 25.02.2026 (GVBl. LSA S. 63) | landesrecht, `jlr-NNLST00004150` | 03.12.2026 |
+| R-Q32 | Abfallgesetz LSA (AbfG LSA) i. d. F. d. Bek. v. 01.02.2010 | zuletzt geändert durch § 1 G v. 10.12.2015 (GVBl. LSA S. 610) | landesrecht, `jlr-NNLST000041F2` | 03.12.2026 |
 | R-Q13 | LVerfG LSA, Beschluss v. 24.08.2021 – LVG 21/14 (zitiert § 71 SchulG LSA auszugsweise) | – | `verfassungsgericht.sachsen-anhalt.de/…/LVerfG-LSA_20210824_21-14_Beschluss.pdf` (nur über Suchindex gelesen) | 03.12.2026 |
 
 Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Das KVG LSA wurde danach geändert (zuletzt 17.12.2025, R-Q14).
@@ -115,10 +132,21 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 **Trägerschaft und Wirkungskreis**
 - § 69 Abs. 1 SGB VIII ✔ (R-Q03): Die Träger der öffentlichen Jugendhilfe werden durch Landesrecht bestimmt. § 69 Abs. 3: Jeder
   örtliche Träger errichtet ein Jugendamt.
-- Landesrecht: KJHG-LSA § 1 (örtliche Träger, Jugendamt) ○ – Wortlaut nicht geprüft.
+- **§ 1 KJHG-LSA ✔ (R-Q21):** Örtliche Träger sind die Landkreise und kreisfreien Städte (Abs. 1). „Die Aufgaben der örtlichen
+  Träger der öffentlichen Jugendhilfe werden als **Pflichtaufgabe des eigenen Wirkungskreises** durch das Jugendamt wahrgenommen“
+  (Abs. 3).
+- **§ 31 KJHG-LSA ✔:** Landeszuweisungen für Fachkräfte und Maßnahmen nach §§ 11–14 SGB VIII (landesweit 8.194.100 € ab 2024
+  +2 % p. a.); Voraussetzung ist eine **Beteiligung des Kreises von mindestens 30 %** und eine beschlossene Jugendhilfeplanung
+  (Abs. 3). Einstufung R: Wer die Jugendarbeit unter die 30-%-Schwelle kürzt, verliert die Landeszuweisung.
+- **KiFöG ✔ (R-Q20):** Der örtliche Träger ist „verantwortlich für die Vorhaltung“ einer ausreichenden Struktur von
+  Tageseinrichtungen und plant den Bedarf (§ 10 Abs. 1). Er leitet die Landeszuweisungen weiter und zahlt **aus eigenen Mitteln**
+  feste Pauschalen je Kind (§ 12a Abs. 1–3: seit 01.01.2019 monatlich 129,13 € unter 3 Jahren, 76,37 € bis Schuleintritt,
+  35,09 € Schulkinder, jährlich an die Tarifentwicklung angepasst). Den Rest tragen die Gemeinden (§ 12b). Einstufung R: Umfang
+  der Kreisbeteiligung gesetzlich beziffert, also gebunden.
 - Wirkungskreis: **eigener** – gestützt auf § 3 Nr. 2 Buchst. a, § 6 und § 9 FAG ✔ (R-Q02, S. 4–5): besondere
   Ergänzungszuweisung „für die Wahrnehmung von Aufgaben nach dem Achten Buch Sozialgesetzbuch“ als Zuweisung für den eigenen
-  Wirkungskreis. Ausnahmen (übertragen) ergeben sich nur, wo Landesrecht dies anordnet (○, z. B. Elterngeld, UVG – siehe B.4).
+  Wirkungskreis; seit 03.12.2026 zusätzlich ausdrücklich durch § 1 Abs. 3 KJHG-LSA ✔ belegt. Ausnahmen (übertragen) ergeben sich
+  nur, wo Landesrecht dies anordnet (○, z. B. Elterngeld, UVG – siehe B.4).
 - § 85 Abs. 1 SGB VIII ✔: Der örtliche Träger ist sachlich zuständig, soweit nicht der überörtliche Träger zuständig ist.
 
 **Steuerungsnormen (für den ganzen Bereich)**
@@ -151,18 +179,26 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 | Eingliederungshilfe seelisch behinderte Kinder | § 35a Abs. 1 ✔ | „haben Anspruch auf Eingliederungshilfe“; Hilfe „nach dem Bedarf im Einzelfall“ (Abs. 2) | e | G | G (Einzelfall) | 36343 |
 | Hilfe für junge Volljährige | § 41 Abs. 1 ✔ | „erhalten geeignete und notwendige Hilfe“, i. d. R. bis 21 | e | G | G (Einzelfall) | 36341 |
 | Inobhutnahme | § 42 Abs. 1 ✔ | „berechtigt und verpflichtet“ | e | G | G | 36341, 36342 |
-| Vorläufige Inobhutnahme unbegleitete Minderjährige | § 42a Abs. 1 ✔; Landeserstattung ○ | „berechtigt und verpflichtet“ | e (WK laut T5: ü – ○) | G | G | 36332 |
+| Vorläufige Inobhutnahme unbegleitete Minderjährige | § 42a Abs. 1 ✔; Landeserstattung ○ | „berechtigt und verpflichtet“ | e (§ 1 Abs. 3 KJHG-LSA ✔; T5 führt ü) | G | G | 36332 |
 | Schutzauftrag, Verfahrenslotse, Beistandschaft, Adoption, Jugendgerichtshilfe, Vormundschaft | §§ 8a, 10b, 50–52, 55 SGB VIII ○ (nicht einzeln geprüft); § 2 Abs. 3 ✔ listet sie als „andere Aufgaben“ | – | e | G | G | 36342, 36351–36354, 36363 |
 
 ### B.2 Schulträgerschaft und Schülerbeförderung – Budget Schule, Produktbereiche 21–24, 42
 
-- **Schulträgerschaft (Sachkostenträger):** SchulG LSA ○ (Abschnitt Schulträgerschaft; Paragraphen nicht geprüft). Nach T5
-  und E-012 „Pflicht im Ob, Umfang gestaltbar“. Schulentwicklungsplanung: SEPl-VO ○.
+- **Schulträgerschaft (Sachkostenträger) ✔ (R-Q19):** Schulträger der Schulformen außer Grundschulen sind die Landkreise und
+  kreisfreien Städte (§ 65 Abs. 2 SchulG). „Die Schulträgerschaft gehört zum **eigenen Wirkungskreis** der Schulträger“
+  (§ 64 Abs. 3). Sie haben Schulangebot und Schulanlagen „im erforderlichen Umfang vorzuhalten, mit der notwendigen Einrichtung
+  auszustatten und ordnungsgemäß zu unterhalten“ (§ 64 Abs. 1); dazu können Schülerwohnheime gehören. Die Schulträger tragen die
+  Sachkosten einschließlich des nicht in § 69 genannten Personals, auch an Schülerwohnheimen (§ 70 Abs. 1). Zuwendungen des
+  Kreises an Gemeinden für Schulbau „kann“ der Kreis gewähren (§ 74 Abs. 1, freiwillig). Schulentwicklungsplanung: SEPl-VO ○.
 - **Schülerbeförderung:**
-  - § 71 Abs. 1 SchulG LSA ◐ (R-Q13): Landkreise und kreisfreie Städte sind Träger der Schülerbeförderung.
-  - § 71 Abs. 2 SchulG LSA ◐ (nur sinngemäß aus kommunaler Satzung): Pflicht, Schüler unter zumutbaren Bedingungen zu befördern
-    oder notwendige Kosten zu erstatten.
-  - § 71 Abs. 6 SchulG LSA (Mindestentfernungen per Satzung) ○ – von T5 als Gestaltungshebel genannt, Wortlaut nicht geprüft.
+  - § 71 Abs. 1 SchulG LSA ✔ (R-Q19): „Die Landkreise und kreisfreien Städte sind Träger der Schülerbeförderung.“
+  - § 71 Abs. 2 ✔: Schüler allgemeinbildender Schulen bis Jahrgang 10 (Förderschulen darüber hinaus), BVJ und erster Jahrgang
+    bestimmter Berufsfachschulen sind „unter zumutbaren Bedingungen zur Schule zu befördern“ oder die notwendigen Aufwendungen
+    zu erstatten; die Wahl trifft der Träger per Satzung; Pflicht nur bis zur nächstgelegenen Schule der gewählten Schulform.
+  - § 71 Abs. 4a ✔: Sekundarstufe II und berufliche Schulen: Entlastung von Fahrtkosten im ÖPNV (Pflicht).
+  - § 71 Abs. 5 ✔: Zuschüsse für andere Schüler „können“ gewährt werden (freiwillig).
+  - § 71 Abs. 6 ✔: Die Träger „bestimmen die Mindestentfernung“ und berücksichtigen dabei Belastbarkeit und Sicherheit des
+    Schulweges; bei Behinderung besteht die Pflicht immer. § 71 Abs. 7 ✔: Landesbeteiligung nach FAG.
   - Wirkungskreis **eigener**: § 10 FAG ✔ (R-Q02, S. 5) – besondere Ergänzungszuweisung „für die Wahrnehmung der Aufgabe der
     Schülerbeförderung“ (eigener WK nach § 3 Nr. 2 FAG).
   - Schnittstelle Sozialleistung: § 28 Abs. 4 SGB II ✔ (Schülerbeförderung als Bedarf für Bildung und Teilhabe, „soweit sie
@@ -172,11 +208,11 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 
 | Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkte |
 |---|---|---|---|---|---|
-| Schulträgerschaft allgemeinbildende Schulen, Förderschulen, BbS | SchulG LSA ○ | e | G | F (kein beziffertes Minimum, E-012) | 21611–21914, 22111–22118, 23111 |
-| Schülerbeförderung | § 71 SchulG LSA ◐/○; § 10 FAG ✔ | e | G | gestaltbar per Satzung (○) | 24111 |
+| Schulträgerschaft allgemeinbildende Schulen, Förderschulen, BbS | §§ 64, 65, 70 SchulG ✔ | e | G | F (kein beziffertes Minimum, E-012) | 21611–21914, 22111–22118, 23111 |
+| Schülerbeförderung | § 71 Abs. 1, 2, 4a, 6 SchulG ✔; § 10 FAG ✔ | e | G | teils gestaltbar (Satzung, Mindestentfernung); Zuschüsse nach Abs. 5 frei | 24111 |
 | Zentrale schulbezogene Leistungen, Gastschulbeiträge | SchulG LSA, GastschulbeitragsVO ○ | e | G | teils G (Gastschulbeiträge), sonst F | 24321 |
 | Medienzentrum | keine Norm gefunden ○ | e | ○ | ○ | 24322 |
-| Schülerwohnheime | SchulG LSA, Erlasslage ○ | e | ○ | ○ | 36711, 36712 |
+| Schülerwohnheime | § 64 Abs. 1 Satz 2, § 70 Abs. 1 SchulG ✔ (nur wenn Bedarf festgestellt) | e | G bei festgestelltem Bedarf | F | 36711, 36712 |
 
 ### B.3 Öffentlicher Personennahverkehr
 
@@ -185,13 +221,15 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
   Verkehrsangebotes** … in der Regel in einem **Nahverkehrsplan**.“ → Der Umfang wird vom Aufgabenträger selbst festgelegt.
 - § 8 Abs. 4 PBefG ✔: Verkehrsleistungen sind grundsätzlich eigenwirtschaftlich zu erbringen; sonst gilt § 8a i. V. m.
   VO (EG) 1370/2007 (öffentliche Dienstleistungsaufträge, Direktvergabe).
-- ÖPNVG LSA ◐ (R-Q12): Landkreise und kreisfreie Städte sind Aufgabenträger für den Straßenpersonennahverkehr; der SPNV liegt beim
-  Land (NASA GmbH). § 4 ÖPNVG LSA („Aufgabenträger im Straßenpersonennahverkehr“) und die Einordnung als **Pflichtaufgabe im
-  eigenen Wirkungskreis** sind **nicht** am Wortlaut geprüft ○. Landeszuweisungen nach ÖPNVG LSA ○.
+- **ÖPNVG LSA ✔ (R-Q22):** „Der Straßenpersonennahverkehr ist eine **Pflichtaufgabe** der Landkreise und kreisfreien Städte **im
+  eigenen Wirkungskreis**“ (§ 1 Abs. 2). Sie sind Aufgabenträger nach § 8 Abs. 3 PBefG (§ 4 Abs. 1). „Die Finanzverantwortung
+  obliegt dem jeweiligen Aufgabenträger“; der ÖPNV ist „grundsätzlich durch Fahrgelderlöse zu finanzieren“ (§ 8 Abs. 1, 2).
+  Landeszuweisungen: zweckgebunden aus Regionalisierungsmitteln (§ 8 Abs. 3) und jährlich 31 Mio. € für Rabatte im
+  Ausbildungsverkehr, davon Saalekreis 11,10 % (§ 9 Abs. 1).
 
 | Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkt |
 |---|---|---|---|---|---|
-| ÖPNV-Aufgabenträgerschaft (Straße) | § 8 Abs. 3 PBefG ✔; § 4 ÖPNVG LSA ◐/○ | e (○) | G | F (Nahverkehrsplan) | 54711 |
+| ÖPNV-Aufgabenträgerschaft (Straße) | § 8 Abs. 3 PBefG ✔; §§ 1, 4, 8 ÖPNVG LSA ✔ | e | G | F (Nahverkehrsplan) | 54711 |
 
 ### B.4 Soziales
 
@@ -199,8 +237,15 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 - § 3 Abs. 2 SGB XII ✔ (R-Q05): Örtliche Träger sind „die kreisfreien Städte und die Kreise, soweit nicht nach Landesrecht
   etwas anderes bestimmt wird“. § 97 Abs. 1 ✔: sachlich zuständig ist der örtliche Träger, soweit nicht der überörtliche.
   § 97 Abs. 3 ✔: Ohne landesrechtliche Bestimmung ist der **überörtliche** Träger zuständig u. a. für Hilfe zur Pflege (§§ 61–66),
-  Hilfe in besonderen sozialen Schwierigkeiten (§§ 67–69) und Blindenhilfe (§ 72). Die LSA-Regelung (AG SGB XII LSA,
-  ggf. Heranziehung der Landkreise) ist ○ – davon hängt ab, ob diese Leistungen beim Landkreis eigener oder übertragener WK sind.
+  Hilfe in besonderen sozialen Schwierigkeiten (§§ 67–69) und Blindenhilfe (§ 72).
+- **AG SGB XII ✔ (R-Q23):** Örtliche Träger sind die Landkreise und kreisfreien Städte; sie erfüllen ihre Aufgaben **im eigenen
+  Wirkungskreis**, Geldleistungen nach dem 4. Kapitel (Grundsicherung im Alter und bei Erwerbsminderung) **im übertragenen**
+  (§ 1). Überörtlicher Träger ist das **Land** (§ 2); es ist sachlich zuständig für **Hilfe zur Pflege**, stationäre Hilfe in
+  besonderen sozialen Schwierigkeiten und Blindenhilfe (§ 3 Abs. 1). Diese Aufgaben nimmt das Landesamt für Soziales, Jugend und
+  Gesundheit wahr; „die örtlichen Träger … werden zur Ausführung … **herangezogen**“ (§ 4 Abs. 1). Herangezogene entscheiden im
+  Namen des zuständigen Trägers (§ 6). Bildung und Teilhabe nach SGB XII und der Sofortzuschlag (§ 145) erstattet das Land
+  (§ 3 Abs. 1b, 1c). Einstufung R: Hilfe zur Pflege ist beim Kreis keine eigene Aufgabe, sondern Ausführung einer Landesaufgabe;
+  wer die Kosten endgültig trägt, regelt das AG SGB XII nicht (Wortsuche ohne Treffer) – ○, im Plan zu prüfen.
 - § 46a Abs. 1 SGB XII ✔: Der Bund erstattet den Ländern **100 %** der Nettoausgaben für Geldleistungen der Grundsicherung im
   Alter und bei Erwerbsminderung (4. Kapitel). Nach § 6 Abs. 3 KVG LSA ✔ gehören Aufgaben aus Bundesgesetzen, die das Land im
   Auftrag des Bundes ausführt, zum übertragenen Wirkungskreis (Einstufung R: stützt T5 „übertragen“ für 31161).
@@ -212,6 +257,10 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 - § 6 Abs. 1 Satz 1 Nr. 2 SGB II ✔ (R-Q04): Kreise sind **kommunale Träger** für § 16a, für das Grundsicherungsgeld für Unterkunft
   und Heizung (§ 19 i. V. m. § 22), § 24 Abs. 3 Nr. 1 und 2 und § 28 (Bildung und Teilhabe). Hinweis: Das SGB II spricht in der
   Fassung R-Q04 von „Grundsicherungsgeld“ (nicht mehr „Bürgergeld“).
+- **Grundsicherungsgesetz LSA ✔ (R-Q25):** Landkreise sind kommunale Träger nach § 6 Abs. 1 Nr. 2 SGB II und Träger der BuT
+  nach § 6b BKGG; sie nehmen diese Aufgaben und die Aufgaben als zugelassener kommunaler Träger (§ 6a i. V. m. § 6b Abs. 1
+  SGB II) „als **Pflichtaufgaben im eigenen Wirkungskreis**“ wahr (§ 1 Abs. 1). Das Land leitet 84 % des Bundesbetrags nach § 11
+  Abs. 3 FAG (Bund) und seine Wohngeld-Einsparung von 56,8 Mio. € jährlich an die kommunalen Träger weiter (§ 4 Abs. 1).
 - §§ 6a, 6b SGB II ✔: zugelassene kommunale Träger („Optionskommune“) übernehmen auch die Aufgaben der Bundesagentur; der
   **Bund trägt** diese Aufwendungen einschließlich Verwaltungskosten (§ 6b Abs. 2). Der Saalekreis führt die Produkte
   31241/31251 als „…/Optionsgemeinden“ und den Eigenbetrieb für Arbeit – Jobcenter Saalekreis (`HH2027_T1`, S. 118 und S. 4) ◐.
@@ -225,10 +274,20 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
 
 **Eingliederungshilfe (SGB IX Teil 2)**
 - § 94 Abs. 1 SGB IX ✔ (R-Q06): „Die Länder bestimmen die für die Durchführung dieses Teils zuständigen Träger der
-  Eingliederungshilfe.“ LSA-Regelung (AG SGB IX LSA, Heranziehung der Landkreise) ○ → WK-Einordnung von 31411 offen.
+  Eingliederungshilfe.“
+- **AG SGB IX ✔ (R-Q24):** „Träger der Eingliederungshilfe … ist das **Land**“ (§ 1). Das Landesamt für Soziales, Jugend und
+  Gesundheit nimmt die Aufgaben wahr; die Landkreise „werden zur Durchführung … **herangezogen**“ (§ 2 Abs. 1). Planung,
+  Leistungsvereinbarungen und Prüfungen bleiben beim Landesamt (§ 2 Abs. 2). Einstufung R wie bei der Hilfe zur Pflege;
+  Kostentragung im AG SGB IX nicht geregelt (Wortsuche ohne Treffer) – ○.
 
 **Asylbewerberleistungen (AsylbLG)**
-- § 10 AsylbLG ✔ (R-Q07): Die Landesregierungen bestimmen zuständige Behörden und Kostenträger. LSA-Regelung (AufnG LSA) ○.
+- § 10 AsylbLG ✔ (R-Q07): Die Landesregierungen bestimmen zuständige Behörden und Kostenträger.
+- **AufnG ✔ (R-Q26):** Die Aufnahme von Spätaussiedlern, Schutzberechtigten, Asylbewerbern, Geduldeten und sonstigen
+  AsylbLG-Berechtigten „obliegt den Landkreisen und kreisfreien Städten als Aufgabe des **übertragenen Wirkungskreises**“
+  (§ 1 Abs. 1); dazu gehören Unterbringung und Leistungen nach den Leistungsgesetzen (§ 1 Abs. 2). Kosten: für anerkannte
+  Schutzberechtigte u. a. „im Rahmen des Finanzausgleiches“ (§ 2 Abs. 1); für AsylbLG-Berechtigte **Pauschale je Person**,
+  vierteljährlich, ohne Personalkosten der Verwaltung; Krankheits- und Pflegekosten über 10.000 € je Person und Jahr gesondert
+  (§ 2 Abs. 2).
 - § 5 Abs. 1 Satz 2 AsylbLG ✔: „Im Übrigen **sollen soweit wie möglich** Arbeitsgelegenheiten bei staatlichen, bei kommunalen und
   bei gemeinnützigen Trägern zur Verfügung gestellt werden, wenn das Arbeitsergebnis der Allgemeinheit dient.“
 
@@ -238,16 +297,16 @@ LSA-Zuständigkeitsregelungen und die WK-Zuordnung wurden nicht geprüft.
 
 | Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkte |
 |---|---|---|---|---|---|
-| Hilfe zum Lebensunterhalt, Hilfen zur Gesundheit, andere Lebenslagen | SGB XII 3., 5., 8., 9. Kap. ✔ (Bundesrecht); § 3 Abs. 2 ✔ | e (○ AG SGB XII) | G | G | 31111, 31141, 31151 |
-| Hilfe zur Pflege | SGB XII 7. Kap.; § 97 Abs. 3 Nr. 2 ✔ (überörtlich, wenn Landesrecht nichts bestimmt) | ○ | G | G | 31121 |
+| Hilfe zum Lebensunterhalt, Hilfen zur Gesundheit, andere Lebenslagen | SGB XII 3., 5., 8., 9. Kap. ✔ (Bundesrecht); § 3 Abs. 2 ✔; § 1 AG SGB XII ✔ | e | G | G | 31111, 31141, 31151 |
+| Hilfe zur Pflege | SGB XII 7. Kap.; §§ 2–4 AG SGB XII ✔: Land ist Träger, Kreis herangezogen | Landesaufgabe, Ausführung durch Heranziehung | G | G | 31121 |
 | Grundsicherung Alter/Erwerbsminderung | SGB XII 4. Kap.; § 46a ✔; § 6 Abs. 3 KVG LSA ✔ | ü | G | G | 31161 |
-| Kosten der Unterkunft und Heizung | § 6 Abs. 1 Nr. 2, § 22 SGB II ✔ | e (○) | G | G, Angemessenheitsgrenze vom Träger gesetzt | 31211 |
+| Kosten der Unterkunft und Heizung | § 6 Abs. 1 Nr. 2, § 22 SGB II ✔; § 1 Grundsicherungsgesetz LSA ✔ | e | G | G, Angemessenheitsgrenze vom Träger gesetzt | 31211 |
 | Kommunale Eingliederungsleistungen | § 16a SGB II ✔ | e | E | E | 31221 |
 | Einmalige Leistungen, Bildung und Teilhabe | § 24 Abs. 3, § 28 SGB II ✔ | e | G | G | 31231, 31261 |
-| SGB-II-Leistungen der Optionskommune (Bundesmittel) | §§ 6a, 6b SGB II ✔ | ○ | G | G (Bund trägt) | 31241, 31251 |
-| Eingliederungshilfe | § 94 SGB IX ✔ + AG SGB IX LSA ○ | ○ | G | G | 31411 |
-| AsylbLG-Grundleistungen | AsylbLG §§ 2–4, 6 (Bundesrecht) ○ einzeln; § 10 ✔ | ü (laut T5, ○) | G | G | 31311–31351 |
-| Arbeitsgelegenheiten AsylbLG | § 5 Abs. 1 AsylbLG ✔ | ü (○) | S | F („soweit wie möglich“) | 31341 |
+| SGB-II-Leistungen der Optionskommune (Bundesmittel) | §§ 6a, 6b SGB II ✔; § 1 Grundsicherungsgesetz LSA ✔ | e | G | G (Bund trägt) | 31241, 31251 |
+| Eingliederungshilfe | § 94 SGB IX ✔; §§ 1, 2 AG SGB IX ✔: Land ist Träger, Kreis herangezogen | Landesaufgabe, Ausführung durch Heranziehung | G | G | 31411 |
+| AsylbLG-Grundleistungen | AsylbLG §§ 2–4, 6 (Bundesrecht) ○ einzeln; § 10 ✔; §§ 1, 2 AufnG ✔ | ü | G | G | 31311–31351 |
+| Arbeitsgelegenheiten AsylbLG | § 5 Abs. 1 AsylbLG ✔; § 1 AufnG ✔ | ü | S | F („soweit wie möglich“) | 31341 |
 | Förderung Wohlfahrtspflege | § 5 Abs. 3 SGB XII ✔ | e | S | F | 33111 |
 | Schuldner-/Insolvenzberatung | § 11 Abs. 4 SGB XII ✔; § 16a SGB II ✔; InsO-AusführungsG LSA ○ | e | S/E | F | 35171 |
 
@@ -260,17 +319,18 @@ AllgZustVO-Kom), sind **nicht** am Wortlaut geprüft ○. Bundesrechtlich geprü
 
 | Aufgabe | Norm (Status) | Wortlaut-Kern | WK | Ob | Umfang | Produkte |
 |---|---|---|---|---|---|---|
-| Abfallentsorgung (öffentlich-rechtlicher Entsorgungsträger) | § 17 Abs. 1, § 20 Abs. 1 KrWG ✔; AbfG LSA ○ | Überlassungspflicht an den „nach Landesrecht zur Entsorgung verpflichteten“ Träger; dieser „hat … zu verwerten oder … zu beseitigen“ | e (○) | G | G (gebührenfinanziert) | 53710, 53711 |
-| Brandschutz (Kreisaufgaben) | BrSchG LSA ○ | – | e (○) | G | F | 12621 |
-| Vorbeugender Brandschutz | BrSchG LSA ○ | – | ü (○) | G | G | 12622 |
-| Rettungsdienst | RettDG LSA ○ | – | e (○) | G | G (Bedarfsplan, Entgelte) | 12711 |
-| Katastrophenschutz | KatSG LSA ○ | – | ü (○) | G | G; Zuschüsse an Hilfsorganisationen freiwillig (Anl. 1) | 12811 |
-| Gesundheitsamt | GDG LSA, IfSG, PsychKG LSA ○ | – | ü (○) | G | G | 41411–41442 |
+| Abfallentsorgung (öffentlich-rechtlicher Entsorgungsträger) | § 17 Abs. 1, § 20 Abs. 1 KrWG ✔; § 3 Abs. 1 AbfG LSA ✔ (eigener WK; untere Abfallbehörde nach § 31 übertragen) | Überlassungspflicht an den „nach Landesrecht zur Entsorgung verpflichteten“ Träger; dieser „hat … zu verwerten oder … zu beseitigen“ | e | G | G (gebührenfinanziert) | 53710, 53711 |
+| Brandschutz (Kreisaufgaben) | § 3 Abs. 1, 3 BrSchG ✔ | übergemeindliche Aufgaben des Brandschutzes und der Hilfeleistung „als Aufgaben des eigenen Wirkungskreises“ | e | G | F | 12621 |
+| Vorbeugender Brandschutz | § 3 Abs. 4 BrSchG ✔ | „Brandsicherheitsschau als Aufgabe des übertragenen Wirkungskreises“ | ü | G | G | 12622 |
+| Rettungsdienst | § 4 Abs. 1 RettDG LSA ✔ | Landkreise als Träger des Rettungsdienstes „als Aufgabe des eigenen Wirkungskreises“ | e | G | G (Bedarfsplan, Entgelte) | 12711 |
+| Katastrophenschutz | §§ 2, 2a KatSG-LSA ✔ | Landkreise sind untere Katastrophenschutzbehörden; Katastrophenschutz „als Aufgabe des übertragenen Wirkungskreises“ | ü | G | G; Zuschüsse an Hilfsorganisationen freiwillig (Anl. 1) | 12811 |
+| Gesundheitsamt | § 19 Abs. 2 GDG LSA ✔; IfSG, PsychKG LSA ○ | eigener WK „nach ihrem finanziellen Leistungsvermögen“ für §§ 2, 3, 7, 8, 9 Abs. 2 Satz 2, § 10 Abs. 1 und 3, § 12 Abs. 1 GDG (u. a. Gesundheitsförderung, Schwangeren- und Sexualberatung, Gesundheitsplanung); alle übrigen Aufgaben übertragen (untere Gesundheitsbehörde) | e/ü gemischt | G | ü: G; e: gestaltbar („nach ihrem finanziellen Leistungsvermögen“) | 41411–41442 |
 
 ### B.6 Kreisstraßen
 - § 11 FAG ✔ (R-Q02, S. 5): besondere Ergänzungszuweisung „für die Wahrnehmung der Aufgabe der Unterhaltung der Kreisstraßen“
   (eigener WK); § 16a FAG ✔ (Inhaltsübersicht): Zuweisungen für Investitionen an Kreisstraßen.
-- Straßenbaulast: StrG LSA ○.
+- Straßenbaulast ✔ (R-Q31): „Die Landkreise und die kreisfreien Städte sind Träger der Straßenbaulast für die Kreisstraßen“
+  (§ 42 Abs. 1 StrG LSA).
 - Einstufung R: Ob (Baulast, Verkehrssicherung) gebunden; Ausbau- und Sanierungsumfang gestaltbar (Produkt 54211).
 
 ### B.7 Freiwillige Aufgaben (Kultur, Bildung, Sport, Wirtschaft, Tourismus)
@@ -447,13 +507,13 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 | A-1 | 31341 Arbeitsgelegenheiten § 5 AsylbLG | `freiwillig` (Rechtsgrundlage nennt selbst „Soll-Vorschrift“) | § 5 Abs. 1 Satz 2 AsylbLG ✔: „sollen soweit wie möglich … zur Verfügung gestellt werden“. Einstufung R: Ob im Regelfall gebunden, Umfang offen → eher `Pflicht_…_gestaltbar` als `freiwillig`. Wer in LSA zuständig ist (§ 10 AsylbLG) ○. |
 | A-2 | 36311 Jugendsozialarbeit/Schulsozialarbeit | §§ 13, 14 SGB VIII | § 13a SGB VIII ✔ (Schulsozialarbeit, Umfang per Landesrecht) fehlt als Rechtsgrundlage. Einstufung unverändert. |
 | A-3 | 11122 Rechnungsprüfung | „§ 136 lt. Verwaltung“ | § 136 KVG LSA ✔ regelt nur die örtliche Prüfung allgemein; die Pflicht des Landkreises zum RPA steht in **§ 138 Abs. 1** ✔, die Gemeindeprüfung in § 137 Abs. 1 ✔. Fundstelle korrigieren; auch das Produktblatt nennt § 136 (`HH2027_T1`, S. 293). |
-| A-4 | 31121 Hilfe zur Pflege | `Pflicht_uebertragen` (AG SGB XII LSA) | § 97 Abs. 3 Nr. 2 SGB XII ✔: ohne Landesrecht überörtlicher Träger. Ob der Landkreis die Aufgabe eigen oder übertragen (Heranziehung) wahrnimmt, hängt am AG SGB XII LSA ○. T5 behandelt 31111/31141/31151 als eigen, 31121 als übertragen – Abgrenzung nicht belegt. Auswirkung auf E-010 gering (alle „kein Spielraum“). |
-| A-5 | 31411 Eingliederungshilfe | `Pflicht_uebertragen` (AG SGB IX LSA) | § 94 Abs. 1 SGB IX ✔: Länder bestimmen den Träger. WK-Zuordnung ○. Spielraum-Einstufung unberührt. |
-| A-6 | 54711 ÖPNV | „ÖPNVG LSA § 4 (Pflichtaufgabe im eigenen Wirkungskreis)“ | § 4 ÖPNVG LSA und die Einordnung als Pflichtaufgabe sind nicht am Wortlaut geprüft ○; Aufgabenträgerschaft der Landkreise nur über MID-Seite ◐. Einstufung „gestaltbar“ ist über § 8 Abs. 3 PBefG ✔ trotzdem gestützt. |
-| A-7 | 24111 Schülerbeförderung | „§ 71 Abs. 6 Satzung Mindestentfernungen“, Sicherheit hoch | § 71 Abs. 1 ◐, Abs. 6 ○ – nicht am Wortlaut geprüft; Sicherheit „hoch“ derzeit nicht durch amtlichen Text belegt. |
+| A-4 | 31121 Hilfe zur Pflege | `Pflicht_uebertragen` (AG SGB XII LSA) | **Präzisieren.** §§ 2–4 AG SGB XII ✔ (R-Q23): Träger ist das Land; der Kreis wird zur Ausführung **herangezogen** und entscheidet im Namen des Landes (§ 6). Das ist weder eigener noch übertragener Wirkungskreis im Sinne des Kreises, sondern Ausführung einer Landesaufgabe. Die Abgrenzung zu 31111/31141/31151 (eigener WK nach § 1 AG SGB XII ✔) ist damit belegt. Kostentragung ○. Spielraum-Einstufung („kein Spielraum“) unberührt. |
+| A-5 | 31411 Eingliederungshilfe | `Pflicht_uebertragen` (AG SGB IX LSA) | **Präzisieren** wie A-4: §§ 1, 2 AG SGB IX ✔ (R-Q24): Land ist Träger, Kreis herangezogen. Kostentragung ○. Spielraum-Einstufung unberührt. |
+| A-6 | 54711 ÖPNV | „ÖPNVG LSA § 4 (Pflichtaufgabe im eigenen Wirkungskreis)“ | **Bestätigt** ✔ (R-Q22). Die Einordnung steht in § 1 Abs. 2, die Aufgabenträgerschaft in § 4 Abs. 1 ÖPNVG LSA; Zitat bei T5 auf „§§ 1 Abs. 2, 4 Abs. 1“ ergänzen. Finanzverantwortung beim Kreis (§ 8 Abs. 1). |
+| A-7 | 24111 Schülerbeförderung | „§ 71 Abs. 6 Satzung Mindestentfernungen“, Sicherheit hoch | **Bestätigt** ✔ (R-Q19): Der Träger „bestimmt die Mindestentfernung“ (§ 71 Abs. 6). Grenze: Belastbarkeit und Sicherheit des Schulweges, Behinderung. Pflichtkern nach Abs. 2 und 4a bleibt; Zuschüsse nach Abs. 5 sind freiwillig. Sicherheit „hoch“ jetzt belegt. |
 | A-8 | 31241 | „Bürgergeld aus Bundesmitteln“ | SGB II spricht in der aktuellen Fassung ✔ von „Grundsicherungsgeld“ (§ 6 Abs. 1 Nr. 2). Nur Begriff; Einstufung unberührt. |
-| A-9 | 12711 Rettungsdienst, 12621 Brandschutz, 36332 UMA, 41411 ff. Gesundheit | Paragraphen allgemein | Landesgesetze ○, nicht prüfbar aus der Cloud; Einstufungen bleiben ungeprüft (Prüfliste). |
-| A-10 | allgemein | „Sicherheit hoch“ bei Landesrecht | Bei allen Einträgen, die sich nur auf LSA-Fachgesetze stützen, ist „hoch“ derzeit nicht durch geprüften Wortlaut belegt. Vorschlag: bis zur Prüfung „mittel“. |
+| A-9 | 12711 Rettungsdienst, 12621 Brandschutz, 36332 UMA, 41411 ff. Gesundheit | Paragraphen allgemein | **Weitgehend geprüft** ✔: Rettungsdienst eigener WK (§ 4 Abs. 1 RettDG), Brandschutz eigener WK (§ 3 Abs. 1 BrSchG), Brandsicherheitsschau übertragen (§ 3 Abs. 4), Katastrophenschutz übertragen (§ 2a KatSG). Gesundheitsamt **gemischt** (§ 19 Abs. 2 GDG): eigener WK nur für die dort genannten Aufgaben, „nach ihrem finanziellen Leistungsvermögen“, übrige übertragen. T5 führt 41411 ff. pauschal als übertragen – nach Aufgaben trennen. UMA: § 1 Abs. 3 KJHG-LSA ✔ (eigener WK); PsychKG ○. |
+| A-10 | allgemein | „Sicherheit hoch“ bei Landesrecht | Für die mit R-Q19 bis R-Q32 geprüften Gesetze ist „hoch“ jetzt belegt. Für die noch offenen (PsychKG, DenkmSchG, SOG, BauO, NatSchG, WG, FamFöG, VOs) bleibt der Vorschlag: bis zur Prüfung „mittel“. |
 
 ---
 
@@ -463,12 +523,12 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 |---|---|---|
 | P-R01 | ~~KVG LSA: Änderungen nach 16.05.2024?~~ **Erledigt 03.12.2026** (R-Q14): § 98, § 99 Abs. 3, § 120 geändert | – |
 | P-R02 | KomHVO: §§ 1, 6, 21–24 erledigt (R-Q15); offen: § 5 Stellenplan, § 19 Übertragbarkeit, Deckungsfähigkeit | landesrecht vom PC aus |
-| P-R03 | SchulG LSA: Schulträgerschaft, § 71 (Abs. 1, 2, 6) Schülerbeförderung, Gastschulbeiträge | dto. (aktuelle Änderung 2025 beachten) |
+| P-R03 | SchulG LSA ✔ erledigt (R-Q19). Offen: Gastschulbeitrags-VO, SEPl-VO | landesrecht |
 | P-R04 | FAG 2027 / Übergangs-FAG 2027/2028: beschlossen? Beträge für Landkreise | mf.sachsen-anhalt.de, GVBl. LSA |
-| P-R05 | KJHG-LSA (§ 1 Träger, § 31 Landesförderung Jugendarbeit), KiFöG LSA (Finanzierung, Stand Änderung 16.02.2026 laut Suchindex), FamFöG LSA | landesrecht |
-| P-R06 | ÖPNVG LSA § 4 und Zuweisungen | landesrecht |
-| P-R07 | AG SGB XII LSA, AG SGB IX LSA, AG SGB II LSA, AufnG LSA (Wirkungskreis, Heranziehung) | landesrecht |
-| P-R08 | BrSchG, RettDG LSA, KatSG LSA, GDG LSA, PsychKG LSA, StrG LSA, AbfG LSA, DenkmSchG LSA u. a. (B.5) | landesrecht |
+| P-R05 | KJHG-LSA und KiFöG ✔ erledigt (R-Q20, R-Q21). Offen: FamFöG LSA | landesrecht |
+| P-R06 | ÖPNVG LSA ✔ erledigt (R-Q22) | – |
+| P-R07 | AG SGB XII, AG SGB IX, Grundsicherungsgesetz, AufnG ✔ erledigt (R-Q23 bis R-Q26). Offen: Kostentragung bei Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) | landesrecht / HH-Plan |
+| P-R08 | BrSchG, RettDG, KatSG, GDG, StrG, AbfG ✔ erledigt (R-Q27 bis R-Q32). Offen: PsychKG, DenkmSchG, SOG, BauO, NatSchG, WG, LWaldG, LJagdG, AllgZustVO-Kom | landesrecht |
 | P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
 | P-R10 | Erlasse der Kommunalaufsicht zu freiwilligen Leistungen bei Konsolidierung | MI LSA / LVwA |
 | P-R11 | KomHVO § 21 Abs. 2 erledigt (Mittel müssen „für ihren Zweck rechtzeitig verfügbar“ sein); offen: § 47 Nr. 9. Für 2027 ohne Bedeutung, weil § 98 Abs. 3 Nr. 2 erst ab 2028 gilt | landesrecht |

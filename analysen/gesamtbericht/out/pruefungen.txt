@@ -33,3 +33,8 @@ OK  Textbeleg TB18 HH2027_T1 S. 93
 OK  Textbeleg TB19 HH2027_T1 S. 35
 OK  Textbeleg TB20 HH2027_T1 S. 35
 OK  Textbeleg TB21 HH2027_T1 S. 37
+OK  Faktencheck-Zitat Produkt 12711 HH2027_T1 S. 49
+OK  Faktencheck-Zitat Produkt 36332 HH2027_T1 S. 81
+OK  Faktencheck-Zitat Produkt 42111 HH2027_T1 S. 57
+OK  Faktencheck-Zitat Produkt 53711 HH2027_T1 S. 89
+OK  Faktencheck-Zitat Produkt 54711 HH2027_T1 S. 69

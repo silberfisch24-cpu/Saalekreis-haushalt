@@ -337,6 +337,32 @@ Der Zuschussbedarf im Teilhaushalt sinkt 2027 um 341 TEUR auf 47,6 Mio. EUR (Vor
 
 **Amt 06-4 SGB II.** Der Zuschussbedarf des Amts bleibt 2027 mit 16,2 Mio. EUR nahezu unverändert (Vorjahr 16,2 Mio. EUR; S. 563–573). Dahinter verschieben sich Beträge zwischen Produkten [R]: Einmalige Leistungen (31231) (−130 TEUR) und Leistungen für Unterkunft und Heizung (31211) (+88 TEUR) (S. 563, 567). Bis 2030 sieht die Finanzplanung kaum Veränderung vor (2030: 16,4 Mio. EUR). Auffällig [Muster] bei Leistungen für Unterkunft und Heizung (31211): Beide Ansätze liegen deutlich ungünstiger als das Ist 2025: Das Ist ergab einen Zuschussbedarf von 14,0 Mio. EUR, geplant sind 2026 ein Zuschussbedarf von 15,0 Mio. EUR und 2027 ein Zuschussbedarf von 15,1 Mio. EUR (S. 563).
 
+*Faktencheck Amt 06-2:*
+
+- *Aussage der Verwaltung:* „Der Zuschuss im Budget 06-2 verringert sich um 328,6 TEUR.“ (S. 63).
+- *Zahlen:* Laut Tabelle des Vorberichts sinkt der Zuschuss von 443,1 TEUR (2026) auf 114,5 TEUR (2027), also um 328,6 TEUR (S. 63); die Aussage ist rechnerisch stimmig [R]. Aus den Sachkonten der Produkte ohne Personal, Abschreibungen, interne Leistungen und Bauunterhaltung lässt sich die Tabelle nur bis auf 251,6 TEUR nachrechnen; die Differenz ist nicht aufgeklärt (etwa weitere Querbudgets wie IT oder Qualifizierung) [R]. Mit Personal, Abschreibungen und interner Leistungsverrechnung sinkt der Zuschussbedarf der Produkte von 3.581,6 TEUR auf 3.205,6 TEUR, also um 376,0 TEUR [R] (S. 540–593).
+- *Bewertung:* **bestätigt**. Budget ohne Querbudgets und Vollkosten entwickeln sich in dieselbe Richtung.
+
+**Faktencheck Landesrecht** (§ 2 AufnG, Kostenerstattung Asyl)
+
+- *Rechtsgrundlage:* Für AsylbLG-Berechtigte erstattet das Land eine vierteljährliche Pauschale je Person, ohne Personalkosten der Verwaltung; Krankheits- und Pflegekosten über 10.000 EUR je Person und Jahr werden gesondert erstattet (§ 2 Abs. 2 AufnG; `docs/06_RECHTSGRUNDLAGEN.md`, R-Q26).
+- *Aussage der Verwaltung:* „Derzeit beträgt die Fallpauschale 13.500,00 EUR pro Leistungsempfänger und Jahr.“ Die Kosten je Person liegen 2027 „mit 14.652,85 EUR über dieser Fallpauschale“; einen Eigenanteil plant der Kreis nicht, weil es eine Aufgabe im übertragenen Wirkungskreis ist (S. 64).
+- *Zahlen:* Geplant sind 2027 1.300 Leistungsberechtigte und Transferaufwendungen von 19.148,7 TEUR (S. 63). Ohne die Arbeitsgelegenheiten (100,0 TEUR, freiwillig, nicht erstattet, S. 64) ergeben sich 14.652,85 EUR je Person; die Angabe der Verwaltung ist rechnerisch stimmig [R]. Die Pauschale ergibt bei 1.300 Personen 17.550,0 TEUR [R]. Geplant sind dagegen Erstattungen des Landes von 18.911,7 TEUR (Konto 448100 17.029,4, 448106 1.782,3, 448105 Krankenkosten über 10.000 EUR 100,0 TEUR; S. 575, 579), also 1.361,7 TEUR mehr [R].
+- *Bewertung:* **teilweise**. Die Kostenangabe ist stimmig. Die geplanten Erstattungen setzen aber mehr voraus, als die Pauschale bei 1.300 Personen ergibt; ob das Land die Mehrkosten übernimmt, ist laut Verwaltung offen (S. 64).
+
+*Faktencheck Amt 06-3:*
+
+- *Aussage der Verwaltung:* „Der Zuschuss im Budget 06-3 erhöht sich zum Vorjahr um 801,5 TEUR.“ (S. 65).
+- *Zahlen:* Laut Tabelle des Vorberichts steigt der Zuschuss von 13.915,0 TEUR (2026) auf 14.716,5 TEUR (2027), also um 801,5 TEUR (S. 65); die Aussage ist rechnerisch stimmig [R]. Die Tabelle lässt sich aus den Sachkonten der Produkte ohne Personal, Abschreibungen, interne Leistungen und Bauunterhaltung nachrechnen [R]. Mit Personal, Abschreibungen und interner Leistungsverrechnung steigt der Zuschussbedarf der Produkte von 14.524,9 TEUR auf 15.359,2 TEUR, also um 834,3 TEUR [R]; allein der Personalaufwand sinkt um 91,6 TEUR (S. 616, 619).
+- *Bewertung:* **bestätigt**. Budget ohne Querbudgets und Vollkosten entwickeln sich in dieselbe Richtung.
+
+**Faktencheck Landesrecht** (§ 9 ÖPNVG LSA, Ausbildungsverkehr)
+
+- *Rechtsgrundlage:* Das Land zahlt jährlich 31 Mio. EUR für Rabatte im Ausbildungsverkehr, davon entfallen 11,10 % auf den Saalekreis (§ 9 Abs. 1 ÖPNVG LSA; `docs/06_RECHTSGRUNDLAGEN.md`, R-Q22).
+- *Aussage der Verwaltung:* „Gem. § 9 ÖPNVG LSA wird der Landkreis im Jahr 2027 3.441,0 TEUR erhalten.“ (S. 69).
+- *Zahlen:* 31 Mio. EUR mal 11,10 % ergeben 3.441,0 TEUR [R]. Der Kreis leitet den Betrag an die OBS (2.007,5 TEUR) und die PNVG (1.433,5 TEUR) weiter, zusammen 3.441,0 TEUR (S. 70) [R]. Im Teilergebnisplan steckt er im Konto 414107 „Zuweisungen für laufende Zwecke vom Land“ mit 10.557,0 TEUR (S. 618), das auch die Mittel nach § 8 ÖPNVG enthält; eine eigene Zeile gibt es nicht.
+- *Bewertung:* **bestätigt**. Planansatz, Gesetz und Weiterleitung stimmen überein; für den Kreis ist der Betrag ein durchlaufender Posten.
+
 **Produkte mit relevanter Veränderung** (11 von 29; größte 5, alle im Atlas und in `out/produkte.csv`):
 
 Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.

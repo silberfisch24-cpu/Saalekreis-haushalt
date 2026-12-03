@@ -29,6 +29,10 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
 - Abstimmung T5 (PR #43): Werterhaltung/Wartung (521100, 521101) ab 2027 gebündelt in 11171 (Kultur) bzw. 24321 (Schulen), Anlage 2 S. 97–98.
   Wird als „nur verlagert“ ausgewiesen, mit Vergleichsrechnung (05-2: +507 statt +234 TEUR). Musikschulen: Kontext Stellenplan S. 279.
 
+- Faktencheck Landesrecht (nach PR #67, R): § 9 ÖPNVG LSA bei 54711/06-3 (3.441,0 TEUR = 31 Mio. × 11,10 %, bestätigt)
+  und Hinweis bei 24111; § 2 AufnG bei 06-2/31311/31321: Kosten je Person 14.652,85 EUR stimmig, geplante Landeserstattungen
+  18.911,7 TEUR liegen 1.361,7 TEUR über Pauschale × 1.300 Personen (teilweise; Übernahme laut Verwaltung offen, S. 64).
+
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T8-01 S. 35: Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle derselben Seite und S. 122: −85.128,6 TEUR
 - BEF-T8-02 S. 742 (54211): Kennzahl „Unterhaltung pro Straßenkilometer“ 2027 gedruckt −163.224,96 €, Grundzahlen ergeben −13.224,96 €

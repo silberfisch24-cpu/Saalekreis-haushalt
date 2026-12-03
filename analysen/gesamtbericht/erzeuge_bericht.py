@@ -301,6 +301,10 @@ def pruefungen(D):
         gefunden = all(norm(x) in norm(D.seiten.get((D.dok, sx), "")) for x in pruef)
         ok &= gefunden
         out.append(f"{'OK ' if gefunden else 'FEHLT'} Kontext {'/'.join(schl)} {D.dok} S. {sx}")
+    for sx, zitat in RECHT_BELEGE:
+        gefunden = norm(zitat) in norm(D.seiten.get((D.dok, sx), ""))
+        ok &= gefunden
+        out.append(f"{'OK ' if gefunden else 'FEHLT'} Beleg Faktencheck Landesrecht {D.dok} S. {sx}")
     for p, (sx, zitat, _) in PRODUKT_AUSSAGEN.items():
         gefunden = norm(zitat) in norm(D.seiten.get((D.dok, sx), ""))
         ok &= gefunden
@@ -876,6 +880,70 @@ def saldo_satz(D, a, b, seite):
             f"(S. {seite}).")
 
 
+# ---------------------------------------------------------------- Faktencheck Landesrecht (Auftrag nach PR #67, R)
+# Normtext aus docs/06_RECHTSGRUNDLAGEN.md (R-Q22 ÖPNVG LSA, R-Q26 AufnG); Planwerte aus dem Haushalt, Zitate geprüft.
+RECHT_BELEGE = [  # (Seite, wörtlicher Prüftext)
+    (69, "Gem. § 9 ÖPNVG LSA wird der Landkreis im Jahr 2027 3.441,0 TEUR erhalten."),
+    (70, "Anteil aus Mitteln § 9 ÖPNVG 2.007.479,40 € 2.007.479,40 € 2.007.479,40 €"),
+    (70, "Anteil aus Mitteln § 9 ÖPNVG 1.433.520,60 € 1.433.520,60 € 1.433.520,60 €"),
+    (63, "Personen 1.909 1.355 1.200 1.300"),
+    (63, "Transferaufwendungen 15.674,9 15.979,8 18.008,9 19.148,7"),
+    (64, "Derzeit beträgt die Fallpauschale 13.500,00 EUR pro Leistungsempfänger und Jahr."),
+    (64, "mit 14.652,85 EUR über dieser Fallpauschale. Die Fallpauschale ist somit nicht auskömmlich."),
+    (64, "Planmäßig geht der Landkreis jedoch nicht davon aus"),
+    (64, "Für das HHJ 2027 werden - analog zum Vorjahr - 100,0 TEUR eingeplant"),
+]
+OEPNVG9_GESAMT, OEPNVG9_ANTEIL = 31_000_000, 0.1110          # § 9 Abs. 1 ÖPNVG LSA (docs/06, R-Q22)
+ASYL_PRODUKTE = ("31311", "31321", "31331", "31341", "31351")
+
+
+def recht_check(D, key):
+    """Zusätzlicher Faktencheck gegen Landesrecht für die betroffenen Einheiten; None, wenn nicht betroffen."""
+    Y = D.Y
+    if key in ("54711", "06-3"):
+        soll = OEPNVG9_GESAMT * OEPNVG9_ANTEIL
+        k = ("54711", "414107")
+        return ("**Faktencheck Landesrecht** (§ 9 ÖPNVG LSA, Ausbildungsverkehr)\n\n"
+                f"- *Rechtsgrundlage:* Das Land zahlt jährlich 31 Mio. EUR für Rabatte im Ausbildungsverkehr, davon entfallen "
+                f"11,10 % auf den Saalekreis (§ 9 Abs. 1 ÖPNVG LSA; `docs/06_RECHTSGRUNDLAGEN.md`, R-Q22).\n"
+                f"- *Aussage der Verwaltung:* „Gem. § 9 ÖPNVG LSA wird der Landkreis im Jahr {Y} 3.441,0 TEUR erhalten.“ (S. 69).\n"
+                f"- *Zahlen:* 31 Mio. EUR mal 11,10 % ergeben {teur(soll)} TEUR [R]. Der Kreis leitet den Betrag an die OBS "
+                f"(2.007,5 TEUR) und die PNVG (1.433,5 TEUR) weiter, zusammen 3.441,0 TEUR (S. 70) [R]. Im Teilergebnisplan steckt "
+                f"er im Konto 414107 „Zuweisungen für laufende Zwecke vom Land“ mit {teur(D.k(k, Y))} TEUR ({S(D.ks(k))}), das "
+                f"auch die Mittel nach § 8 ÖPNVG enthält; eine eigene Zeile gibt es nicht.\n"
+                f"- *Bewertung:* **bestätigt**. Planansatz, Gesetz und Weiterleitung stimmen überein; für den Kreis ist der Betrag "
+                f"ein durchlaufender Posten.")
+    if key == "24111":
+        return ("**Faktencheck Landesrecht** (§ 9 ÖPNVG LSA)\n\n"
+                f"- *Hinweis:* Die Landesmittel für den Ausbildungsverkehr nach § 9 ÖPNVG LSA (für den Saalekreis 3.441,0 TEUR, "
+                f"S. 69) fließen über das Produkt ÖPNV (54711) an die Verkehrsunternehmen (S. 70). Die Schülerbeförderung selbst "
+                f"plant {Y} keine Erträge ({S(D.ps_('24111', 9))}); sie entlasten dieses Produkt also nicht unmittelbar [R].")
+    if key in ("06-2", "31311", "31321"):
+        pausch, pers, transfer, agh = 13_500, 1_300, 19_148_700, 100_000
+        land = {kto: sum(D.k((p, kto), Y) for p in ASYL_PRODUKTE if (p, kto) in D.K)
+                for kto in ("448100", "448106", "448105")}
+        summe = sum(land.values())
+        seiten = sorted({D.ks((p, k)) for p in ASYL_PRODUKTE for k in land if (p, k) in D.K and D.k((p, k), Y)})
+        return ("**Faktencheck Landesrecht** (§ 2 AufnG, Kostenerstattung Asyl)\n\n"
+                f"- *Rechtsgrundlage:* Für AsylbLG-Berechtigte erstattet das Land eine vierteljährliche Pauschale je Person, ohne "
+                f"Personalkosten der Verwaltung; Krankheits- und Pflegekosten über 10.000 EUR je Person und Jahr werden gesondert "
+                f"erstattet (§ 2 Abs. 2 AufnG; `docs/06_RECHTSGRUNDLAGEN.md`, R-Q26).\n"
+                f"- *Aussage der Verwaltung:* „Derzeit beträgt die Fallpauschale 13.500,00 EUR pro Leistungsempfänger und Jahr.“ "
+                f"Die Kosten je Person liegen {Y} „mit 14.652,85 EUR über dieser Fallpauschale“; einen Eigenanteil plant der Kreis "
+                f"nicht, weil es eine Aufgabe im übertragenen Wirkungskreis ist (S. 64).\n"
+                f"- *Zahlen:* Geplant sind {Y} 1.300 Leistungsberechtigte und Transferaufwendungen von 19.148,7 TEUR (S. 63). Ohne die "
+                f"Arbeitsgelegenheiten (100,0 TEUR, freiwillig, nicht erstattet, S. 64) ergeben sich "
+                f"{de((transfer - agh) / pers, 2)} EUR je Person; die Angabe der Verwaltung ist rechnerisch stimmig [R]. "
+                f"Die Pauschale ergibt bei 1.300 Personen {teur(pausch * pers)} TEUR [R]. Geplant sind dagegen Erstattungen des "
+                f"Landes von {teur(summe)} TEUR (Konto 448100 {teur(land['448100'])}, 448106 {teur(land['448106'])}, "
+                f"448105 Krankenkosten über 10.000 EUR {teur(land['448105'])} TEUR; {seiten_text(seiten)}), also "
+                f"{teur(summe - pausch * pers)} TEUR mehr [R].\n"
+                f"- *Bewertung:* **teilweise**. Die Kostenangabe ist stimmig. Die geplanten Erstattungen setzen aber mehr voraus, "
+                f"als die Pauschale bei 1.300 Personen ergibt; ob das Land die Mehrkosten übernimmt, ist laut Verwaltung offen "
+                f"(S. 64).")
+    return None
+
+
 def faktencheck(D, key, prods, VBT, VBA, mehrfach=False):
     """Abgleich der Aussage der Verwaltung mit den Planzahlen. Rückgabe: (Markdown, Bewertung, Seite)."""
     Y_VJ, Y = D.Y_VJ, D.Y
@@ -1326,6 +1394,9 @@ def bericht(D, tb, pruef_ok):
             mehrfach = any(len(D.PROD_AMT[p]) > 1 for p in prods)
             txt_a, ea = mengen_text(D, prods, "des Amts", [D.ps_(p) for p in prods], MP)
             fc_md, bew, fs = faktencheck(D, a, prods, VBT, VB, mehrfach=mehrfach)
+            rc = recht_check(D, a)
+            if rc:
+                fc_md += "\n\n" + rc
             FC[a] = bew
             fc_th.append((a, bew, fs))
             amt_bl.append((a, prods, ea, txt_a, fc_md, bew, mehrfach))
@@ -1365,7 +1436,7 @@ def bericht(D, tb, pruef_ok):
             for a, prods, ea, txt_a, fc_md, bew, mf in amt_bl:
                 pass
         for a, prods, ea, txt_a, fc_md, bew, mf in amt_bl:
-            if bew in ("teilweise", "widersprüchlich", "nicht belegt"):
+            if bew in ("teilweise", "widersprüchlich", "nicht belegt") or "Faktencheck Landesrecht" in fc_md:
                 T += ["", f"*Faktencheck Amt {a}:*", "", fc_md.split("\n\n", 1)[1]]
         tab = produkt_tabelle(D, prods_th, MP, nur_relevant=True, max_n=MAX_PRODUKTE_JE_TH)
         if tab:
@@ -1396,6 +1467,9 @@ def bericht(D, tb, pruef_ok):
         aa = D.AA.get(p)
         txt, ktab, rel, ms = produkt_text(D, p, MP)
         fc_md, bew, fs = faktencheck(D, p, [p], VBT, {})
+        rc = recht_check(D, p)
+        if rc:
+            fc_md += "\n\n" + rc
         FC[p] = bew
         atlas["produkt"][p] = dict(teilhaushalt=D.PM.get(p, {}).get("th"), aemter=D.PROD_AMT.get(p, []),
                                    text=f"{txt}\n\n{fc_md}\n\n{ktab}", relevant=rel, muster=ms,

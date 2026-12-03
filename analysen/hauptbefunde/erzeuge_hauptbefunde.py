@@ -849,7 +849,7 @@ def readme(R, sha):
     L = []
     L.append("# Hauptbefunde HH 2027 – Vertiefung auf Gesamtebene (T9)\n")
     L.append(KOPF.format(sha=sha) + "\n")
-    L.append("Drei Analysen zu den Hauptbefunden aus dem Gesamtbericht (T8, „Auf einen Blick“). Jede beginnt mit einer "
+    L.append("Analysen zu den Hauptbefunden aus dem Gesamtbericht (T8, „Auf einen Blick“). Jede beginnt mit einer "
              "Kernaussage, dann Zahlen mit Seitenbeleg, Treiber, Rechtsrahmen und getrennt die Einschätzung der KI.\n")
     L.append("| Analyse | Kernaussage |")
     L.append("|---|---|")
@@ -863,6 +863,11 @@ def readme(R, sha):
     L.append(f"| [A3 Ansätze vs. Ist 2025](A3_ANSAETZE_VS_IST.md) | Ist besser als Plan (2025: "
              f"{mio(e[2025] - R['nachtrag25'], True)} Mio. EUR); {len(R['weit_ung'])} Produkte planen zusammen "
              f"{mio(-R['sum_ung'])} Mio. EUR mehr Zuschuss als das Ist 2025. |")
+    L.append("| [A4 Mittelabfluss](A4_MITTELABFLUSS.md) | Seit 2019 fließt höchstens rund die Hälfte der verfügbaren "
+             "Investitionsmittel ab, 2025 nur 14 %; Übertrag nach 2026 51,3 Mio. EUR. Eigener Generator "
+             "`erzeuge_a4_mittelabfluss.py` mit Zeitreihe 2019–2027. |")
+    L.append("| [Zeitreihen: Prioritäten](Z_ZEITREIHEN_PRIORITAETEN.md) | Vorschlag, wo Vorjahresreihen am meisten bringen: "
+             "1 Mittelabfluss, 2 Treffsicherheit der Planung, 3 Personal/Stellenplan. |")
     L.append("")
     L.append("**Zuordnung zu T8 „Auf einen Blick“:** Nr. 1 Defizit und Nr. 2 Rücklage: A1 · Nr. 3 Liquidität und Nr. 6 "
              "Investitionen/Kredite: A2 · Nr. 4 Teilhaushalte: A1 Abschnitt 2, Vertiefung T3 (Jugend), T4 (Personal) · "

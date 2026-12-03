@@ -1,0 +1,73 @@
+A4 Prüfungen: 72/72 OK
+OK   Beleg he2018 REG_2020_HH_Plan_Textfassung S. 20
+OK   Beleg an2019 REG_2020_HH_Plan_Textfassung S. 20
+OK   Beleg ist2019 REG_2021_Entwurf_HH_Plan_Textfassung S. 20
+OK   Beleg he2019 REG_2021_Entwurf_HH_Plan_Textfassung S. 20
+OK   Beleg an2020 REG_2021_Entwurf_HH_Plan_Textfassung S. 20
+OK   Beleg ist2020 raw/text/2022_plan.txt (Teilextrakt) S. 23
+OK   Beleg he2020 raw/text/2022_plan.txt (Teilextrakt) S. 23
+OK   Beleg an2021 raw/text/2022_plan.txt (Teilextrakt) S. 25
+OK   Beleg ist2021 raw/text/2023_plan.txt (Teilextrakt) S. 19
+OK   Beleg he2021 raw/text/2023_plan.txt (Teilextrakt) S. 19
+OK   Beleg an2022 raw/text/2023_plan.txt (Teilextrakt) S. 20
+OK   Beleg ist2022 REG_2024_Beschluss_HH_Plan_Kurzfassung S. 19
+OK   Beleg he2022 REG_2024_Beschluss_HH_Plan_Kurzfassung S. 19
+OK   Beleg an2023 REG_2024_Beschluss_HH_Plan_Kurzfassung S. 20
+OK   Beleg ist2023 REG_2025_Beschluss_HH_Plan_Teil_I S. 19
+OK   Beleg he2023 REG_2025_Beschluss_HH_Plan_Teil_I S. 19
+OK   Beleg an2024 REG_2025_Beschluss_HH_Plan_Teil_I S. 20
+OK   Beleg ist2024 HH2026_T1 S. 19
+OK   Beleg he2024 HH2026_T1 S. 19
+OK   Beleg an2025 HH2026_T1 S. 20
+OK   Beleg ist2025 HH2027_T1 S. 20
+OK   Beleg he2025 HH2027_T1 S. 20
+OK   Beleg an2026 HH2027_T1 S. 20
+OK   Beleg an2027 HH2027_T1 S. 9
+OK   Beleg nt2025 REG_2025_NT1_HH_Plan_Lesefassung S. 21
+OK   Beleg nt2026 HH2026_NT1 S. 52
+OK   Beleg ja23_inv REG_2023_JA_Jahresabschluss S. 88
+OK   Beleg ja24_inv REG_2024_JA_Jahresabschluss S. 94
+OK   Ist 2023 Vorbericht = Jahresabschluss 20711.7
+OK   Ist 2024 Vorbericht = Jahresabschluss 20636.2
+OK   Beleg ja23_satz REG_2023_JA_Jahresabschluss S. 51
+OK   Ansatz 2023 Vorbericht = Satzung lt. JA 
+OK   Beleg ja24_satz REG_2024_JA_Jahresabschluss S. 54
+OK   Ansatz 2024 Vorbericht = Satzung lt. JA 
+OK   Beleg rpa_he2022 REG_2023_JA_Pruefbericht S. 14
+OK   HE 2022 Vorbericht ≈ RPA RPA 28.5 / VB 28769.0
+OK   Beleg rpa_he2023 REG_2023_JA_Pruefbericht S. 14
+OK   HE 2023 Vorbericht ≈ RPA RPA 22.5 / VB 22582.9
+OK   Beleg rpa_he2024 REG_2024_JA_Pruefbericht_RPA S. 12
+OK   HE 2024 Vorbericht ≈ RPA RPA 24.1 / VB 24117.1
+OK   Quote 2019 zwischen 0 und 1 
+OK   Quote 2020 zwischen 0 und 1 
+OK   Quote 2021 zwischen 0 und 1 
+OK   Quote 2022 zwischen 0 und 1 
+OK   Quote 2023 zwischen 0 und 1 
+OK   Quote 2024 zwischen 0 und 1 
+OK   Quote 2025 zwischen 0 und 1 
+OK   Summe TH Ansatz 2024 = 23.743,5 23743.5
+OK   Summe TH Ist 2024 = 20.636,2 20636.2
+OK   Summe TH Ansatz 2025 = 60.117,7 (mit Nachtrag) 60117.7
+OK   Summe TH Ist 2025 = 11.771,5 11771.5
+OK   Breitband 2025: Gesamtausgaben 31.050.000 (HH 2026) S. [124]
+OK   Breitband 2025: Zuwendungen 31.000.000 
+OK   Beleg rueck24 REG_2024_JA_Jahresabschluss S. 31
+OK   Beleg he_erg25 HH2027_T1 S. 92
+OK   Beleg he_erg23 REG_2023_JA_Jahresabschluss S. 54
+OK   Beleg he_erg24 REG_2024_JA_Jahresabschluss S. 57
+OK   Beleg wert23 REG_2023_JA_Jahresabschluss S. 49
+OK   Beleg hochbau_nt26 HH2026_NT1 S. 15
+OK   Beleg nt26_rpa HH2026_NT1 S. 16
+OK   Beleg nt26_zins HH2026_NT1 S. 15
+OK   Beleg rpa_vorrat REG_2024_JA_Pruefbericht_RPA S. 14
+OK   Beleg rpa_bauamt REG_2023_JA_Pruefbericht S. 14
+OK   Beleg rpa_k2121 REG_2024_JA_Pruefbericht_RPA S. 13
+OK   Beleg rpa_k2144 REG_2024_JA_Pruefbericht_RPA S. 13
+OK   Beleg rpa_k2269 REG_2024_JA_Pruefbericht_RPA S. 13
+OK   Beleg rpa_leuna REG_2023_JA_Pruefbericht S. 14
+OK   Beleg lfd23_an REG_2023_JA_Jahresabschluss S. 87
+OK   Beleg lfd23_ist REG_2023_JA_Jahresabschluss S. 87
+OK   Beleg lfd24_an REG_2024_JA_Jahresabschluss S. 93
+OK   Beleg lfd24_ist REG_2024_JA_Jahresabschluss S. 93
+OK   Mittel Ist 2019–2025 > 0 

@@ -1,0 +1,470 @@
+{
+ "je_jahr": {
+  "2019": {
+   "kreis_je_ew": 539.95,
+   "uebrige19_je_ew": 410.3,
+   "leuna_je_ew": 2123.34,
+   "median_19": 346.53,
+   "min_19": [
+    297.24,
+    "Steigra"
+   ],
+   "max_19": [
+    694.98,
+    "Schkopau"
+   ],
+   "leuna_faktor_median": 6.1,
+   "einwohner_stichtag": "31.12.2018"
+  },
+  "2020": {
+   "kreis_je_ew": 523.07,
+   "uebrige19_je_ew": 415.47,
+   "leuna_je_ew": 1837.22,
+   "median_19": 371.46,
+   "min_19": [
+    316.49,
+    "Petersberg"
+   ],
+   "max_19": [
+    588.57,
+    "Schkopau"
+   ],
+   "leuna_faktor_median": 4.9,
+   "einwohner_stichtag": "31.12.2018"
+  },
+  "2021": {
+   "kreis_je_ew": 509.56,
+   "uebrige19_je_ew": 425.06,
+   "leuna_je_ew": 1541.67,
+   "median_19": 376.37,
+   "min_19": [
+    295.69,
+    "Steigra"
+   ],
+   "max_19": [
+    617.78,
+    "Schkopau"
+   ],
+   "leuna_faktor_median": 4.1,
+   "einwohner_stichtag": "31.12.2018"
+  },
+  "2022": {
+   "kreis_je_ew": 551.92,
+   "uebrige19_je_ew": 438.93,
+   "leuna_je_ew": 1929.37,
+   "median_19": 370.56,
+   "min_19": [
+    314.04,
+    "Obhausen"
+   ],
+   "max_19": [
+    684.05,
+    "Kabelsketal"
+   ],
+   "leuna_faktor_median": 5.2,
+   "einwohner_stichtag": "31.12.2020"
+  },
+  "2023": {
+   "kreis_je_ew": 508.01,
+   "uebrige19_je_ew": 489.96,
+   "leuna_je_ew": 727.37,
+   "median_19": 421.24,
+   "min_19": [
+    362.84,
+    "Steigra"
+   ],
+   "max_19": [
+    820.82,
+    "Schkopau"
+   ],
+   "leuna_faktor_median": 1.7,
+   "einwohner_stichtag": "31.12.2021"
+  },
+  "2024": {
+   "kreis_je_ew": 586.23,
+   "uebrige19_je_ew": 466.74,
+   "leuna_je_ew": 2035.75,
+   "median_19": 383.77,
+   "min_19": [
+    286.24,
+    "Schraplau"
+   ],
+   "max_19": [
+    741.52,
+    "Kabelsketal"
+   ],
+   "leuna_faktor_median": 5.3,
+   "einwohner_stichtag": "31.12.2022"
+  },
+  "2025": {
+   "kreis_je_ew": 962.46,
+   "uebrige19_je_ew": 536.76,
+   "leuna_je_ew": 6073.62,
+   "median_19": 444.3,
+   "min_19": [
+    373.57,
+    "Barnstädt"
+   ],
+   "max_19": [
+    1021.95,
+    "Schkopau"
+   ],
+   "leuna_faktor_median": 13.7,
+   "einwohner_stichtag": "30.06.2023"
+  },
+  "2026": {
+   "kreis_je_ew": 603.75,
+   "uebrige19_je_ew": 573.17,
+   "leuna_je_ew": 968.0,
+   "median_19": 495.68,
+   "min_19": [
+    385.6,
+    "Petersberg"
+   ],
+   "max_19": [
+    929.31,
+    "Farnstädt"
+   ],
+   "leuna_faktor_median": 2.0,
+   "einwohner_stichtag": "31.12.2024"
+  },
+  "2027": {
+   "kreis_je_ew": 681.94,
+   "uebrige19_je_ew": 556.38,
+   "leuna_je_ew": 2181.19,
+   "median_19": 513.08,
+   "min_19": [
+    354.28,
+    "Nemsdorf-Göhrendorf"
+   ],
+   "max_19": [
+    1186.9,
+    "Farnstädt"
+   ],
+   "leuna_faktor_median": 4.3,
+   "einwohner_stichtag": "31.12.2025"
+  }
+ },
+ "auffaellig": [
+  {
+   "jahr": 2019,
+   "gemeinde": "Leuna",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 2123.34,
+   "median": 346.53
+  },
+  {
+   "jahr": 2019,
+   "gemeinde": "Schkopau",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 694.98,
+   "median": 346.53
+  },
+  {
+   "jahr": 2020,
+   "gemeinde": "Braunsbedra",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 381.32,
+   "vorjahr": 298.67,
+   "veraenderung_pct": 27.7
+  },
+  {
+   "jahr": 2020,
+   "gemeinde": "Leuna",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 1837.22,
+   "median": 371.46
+  },
+  {
+   "jahr": 2020,
+   "gemeinde": "Steigra",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 460.43,
+   "vorjahr": 297.24,
+   "veraenderung_pct": 54.9
+  },
+  {
+   "jahr": 2021,
+   "gemeinde": "Leuna",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 1541.67,
+   "median": 376.37
+  },
+  {
+   "jahr": 2021,
+   "gemeinde": "Steigra",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 295.69,
+   "vorjahr": 460.43,
+   "veraenderung_pct": -35.8
+  },
+  {
+   "jahr": 2022,
+   "gemeinde": "Kabelsketal",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 684.05,
+   "vorjahr": 521.3,
+   "veraenderung_pct": 31.2
+  },
+  {
+   "jahr": 2022,
+   "gemeinde": "Leuna",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 1929.37,
+   "median": 370.56
+  },
+  {
+   "jahr": 2022,
+   "gemeinde": "Leuna",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 1929.37,
+   "vorjahr": 1541.67,
+   "veraenderung_pct": 25.1
+  },
+  {
+   "jahr": 2022,
+   "gemeinde": "Steigra",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 523.64,
+   "vorjahr": 295.69,
+   "veraenderung_pct": 77.1
+  },
+  {
+   "jahr": 2023,
+   "gemeinde": "Barnstädt",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 447.87,
+   "vorjahr": 320.99,
+   "veraenderung_pct": 39.5
+  },
+  {
+   "jahr": 2023,
+   "gemeinde": "Leuna",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 727.37,
+   "vorjahr": 1929.37,
+   "veraenderung_pct": -62.3
+  },
+  {
+   "jahr": 2023,
+   "gemeinde": "Nemsdorf-Göhrendorf",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 571.29,
+   "vorjahr": 364.99,
+   "veraenderung_pct": 56.5
+  },
+  {
+   "jahr": 2023,
+   "gemeinde": "Schkopau",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 820.82,
+   "vorjahr": 614.0,
+   "veraenderung_pct": 33.7
+  },
+  {
+   "jahr": 2023,
+   "gemeinde": "Steigra",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 362.84,
+   "vorjahr": 523.64,
+   "veraenderung_pct": -30.7
+  },
+  {
+   "jahr": 2024,
+   "gemeinde": "Kabelsketal",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 741.52,
+   "vorjahr": 588.99,
+   "veraenderung_pct": 25.9
+  },
+  {
+   "jahr": 2024,
+   "gemeinde": "Leuna",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 2035.75,
+   "median": 383.77
+  },
+  {
+   "jahr": 2024,
+   "gemeinde": "Leuna",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 2035.75,
+   "vorjahr": 727.37,
+   "veraenderung_pct": 179.9
+  },
+  {
+   "jahr": 2024,
+   "gemeinde": "Nemsdorf-Göhrendorf",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 340.18,
+   "vorjahr": 571.29,
+   "veraenderung_pct": -40.5
+  },
+  {
+   "jahr": 2024,
+   "gemeinde": "Schraplau",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 286.24,
+   "vorjahr": 421.24,
+   "veraenderung_pct": -32.0
+  },
+  {
+   "jahr": 2025,
+   "gemeinde": "Farnstädt",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 543.0,
+   "vorjahr": 408.0,
+   "veraenderung_pct": 33.1
+  },
+  {
+   "jahr": 2025,
+   "gemeinde": "Leuna",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 6073.62,
+   "median": 444.3
+  },
+  {
+   "jahr": 2025,
+   "gemeinde": "Leuna",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 6073.62,
+   "vorjahr": 2035.75,
+   "veraenderung_pct": 198.3
+  },
+  {
+   "jahr": 2025,
+   "gemeinde": "Petersberg",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 469.06,
+   "vorjahr": 363.11,
+   "veraenderung_pct": 29.2
+  },
+  {
+   "jahr": 2025,
+   "gemeinde": "Schkopau",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 1021.95,
+   "median": 444.3
+  },
+  {
+   "jahr": 2025,
+   "gemeinde": "Schkopau",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 1021.95,
+   "vorjahr": 722.09,
+   "veraenderung_pct": 41.5
+  },
+  {
+   "jahr": 2025,
+   "gemeinde": "Schraplau",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 405.72,
+   "vorjahr": 286.24,
+   "veraenderung_pct": 41.7
+  },
+  {
+   "jahr": 2025,
+   "gemeinde": "Teutschenthal",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 511.68,
+   "vorjahr": 365.16,
+   "veraenderung_pct": 40.1
+  },
+  {
+   "jahr": 2026,
+   "gemeinde": "Barnstädt",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 484.73,
+   "vorjahr": 373.57,
+   "veraenderung_pct": 29.8
+  },
+  {
+   "jahr": 2026,
+   "gemeinde": "Farnstädt",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 929.31,
+   "vorjahr": 543.0,
+   "veraenderung_pct": 71.1
+  },
+  {
+   "jahr": 2026,
+   "gemeinde": "Leuna",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 968.0,
+   "vorjahr": 6073.62,
+   "veraenderung_pct": -84.1
+  },
+  {
+   "jahr": 2026,
+   "gemeinde": "Nemsdorf-Göhrendorf",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 627.43,
+   "vorjahr": 377.26,
+   "veraenderung_pct": 66.3
+  },
+  {
+   "jahr": 2026,
+   "gemeinde": "Obhausen",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 581.81,
+   "vorjahr": 409.79,
+   "veraenderung_pct": 42.0
+  },
+  {
+   "jahr": 2027,
+   "gemeinde": "Farnstädt",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 1186.9,
+   "median": 513.08
+  },
+  {
+   "jahr": 2027,
+   "gemeinde": "Farnstädt",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 1186.9,
+   "vorjahr": 929.31,
+   "veraenderung_pct": 27.7
+  },
+  {
+   "jahr": 2027,
+   "gemeinde": "Leuna",
+   "regel": "Niveau > 2 x Median",
+   "je_ew": 2181.19,
+   "median": 513.08
+  },
+  {
+   "jahr": 2027,
+   "gemeinde": "Leuna",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 2181.19,
+   "vorjahr": 968.0,
+   "veraenderung_pct": 125.3
+  },
+  {
+   "jahr": 2027,
+   "gemeinde": "Nemsdorf-Göhrendorf",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 354.28,
+   "vorjahr": 627.43,
+   "veraenderung_pct": -43.5
+  },
+  {
+   "jahr": 2027,
+   "gemeinde": "Petersberg",
+   "regel": "Vorjahr > ±25 %",
+   "je_ew": 513.08,
+   "vorjahr": 385.6,
+   "veraenderung_pct": 33.1
+  }
+ ],
+ "pruefungen": [
+  "HH 2020: Einwohner zum 31.12.2018, Summe 20 Gemeinden 184,582 / Saalekreis 184,582 / Δ 0",
+  "HH 2021: Einwohner zum 31.12.2018, Summe 20 Gemeinden 184,582 / Saalekreis 184,582 / Δ 0",
+  "HH 2022: Einwohner zum 31.12.2020, Summe 20 Gemeinden 183,434 / Saalekreis 183,434 / Δ 0",
+  "HH 2023: Einwohner zum 31.12.2021, Summe 20 Gemeinden 182,814 / Saalekreis 182,814 / Δ 0",
+  "HH 2024: Einwohner zum 31.12.2022, Summe 20 Gemeinden 183,974 / Saalekreis 183,974 / Δ 0",
+  "HH 2025: Einwohner zum 30.06.2023, Summe 20 Gemeinden 183,976 / Saalekreis 183,976 / Δ 0",
+  "HH 2026: Einwohner zum 31.12.2024, Summe 20 Gemeinden 182,451 / Saalekreis 182,451 / Δ 0",
+  "HH 2027: Einwohner zum 31.12.2025, Summe 20 Gemeinden 181,327 / Saalekreis 181,327 / Δ 0"
+ ]
+}

@@ -1,7 +1,7 @@
 # Wirkungsmodell: Gewerbesteuer Leuna, Umlagen an Land/Bund und Kreis, Finanzausgleich (HH 2027)
 
 > Thread T7 · Stand 03.12.2026 · Datenbasis: `db/haushalt.sqlite` (HH 2027, BV 062/2026, Planstand Vorlage) und
-> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B177; B118–B177 Langfristreihe 2019–2027 aus den Haushalten 2020–2026; B58–B70 und B82–B84 aus Quellen der Stadt Leuna, des Landes und des StaLa, Stand 03.12.2026). Nachrechnung und
+> Anl. 3 zur BV 062/2026 mit Anhängen. Belegliste: [`belege.csv`](belege.csv) (B01–B190; B118–B177 Langfristreihe 2019–2027, B178–B190 je Einwohner, aus den Haushalten 2020–2027; B58–B70 und B82–B84 aus Quellen der Stadt Leuna, des Landes und des StaLa, Stand 03.12.2026). Nachrechnung und
 > Rechenbeispiel: [`wirkungsmodell.py`](wirkungsmodell.py), Ausgabe [`wirkungsmodell.json`](wirkungsmodell.json).
 >
 > Kennzeichnung: **[F]** Fakt (Dokument + Seite) · **[N]** Normtext (Quelle unten) · **[M]** Modellannahme / Einstufung
@@ -30,6 +30,8 @@
    70,0 auf 96,5 Mio. EUR (+38 %), bei allen 19. Leunas Kreisumlage schwankte zwischen 10,1 und 85,9 Mio. EUR. Der Anteil
    der übrigen stieg von 70 % auf 88 %. Die Finanzplanung des Kreises lag für t+1 bis t+3 um bis zu 16 Mio. EUR daneben
    (Abschnitt 4a, FC-7). [F][B]
+7. **Je Einwohner** zahlten die übrigen 19 Gemeinden 2019 410 EUR und 2026 573 EUR (+40 %), Leuna das 1,7- bis
+   13,7-Fache ihres Medians. Ungeklärt ist der Anstieg in Farnstädt auf 1.187 EUR je Einwohner 2027 (Abschnitt 4b). [R][B]
 
 ## 2. Die Beteiligten und die Geldflüsse (Schema)
 
@@ -160,6 +162,48 @@ dagegen als runde Pauschalwerte an. Sie lagen in beide Richtungen um 1 bis 16 Mi
 
 Mio. EUR; Abweichung = Festsetzung minus Finanzplanung [R]. Die Finanzpläne der Haushalte 2022–2024 liegen nur als
 Teilextrakte ohne Teilergebnisplan vor und fehlen daher.
+
+## 4b. Kreisumlage je Einwohner 2019–2027 und Plausibilitätsprüfung [F][R]
+
+**Kernaussage.** Je Einwohner zahlten die 19 Gemeinden ohne Leuna 2019 im Schnitt 410 EUR Kreisumlage und 2026
+573 EUR (+40 %); 2027 sind 556 EUR geplant. Leuna zahlte je Einwohner das 1,7- bis 13,7-Fache des Medians der übrigen
+19, im Jahr 2025 6.074 EUR je Einwohner. Unter den übrigen 19 liegen Schkopau und Kabelsketal fast durchgehend oben, die
+kleinen Gemeinden der Verbandsgemeinde Weida-Land schwanken stark. Auffällig und ungeklärt ist Farnstädt: von 408 EUR
+(2024) auf 1.187 EUR je Einwohner (Planung 2027).
+
+| Jahr | Kreis je EW | übrige 19 je EW | Leuna je EW | Median der 19 | Leuna / Median | niedrigster / höchster Wert der 19 | Einwohner zum |
+|---|---:|---:|---:|---:|---:|---|---|
+| 2019 | 540 | 410 | 2.123 | 347 | 6,1 | Steigra 297 / Schkopau 695 | 31.12.2018 |
+| 2020 | 523 | 415 | 1.837 | 371 | 4,9 | Petersberg 316 / Schkopau 589 | 31.12.2018 |
+| 2021 | 510 | 425 | 1.542 | 376 | 4,1 | Steigra 296 / Schkopau 618 | 31.12.2018¹ |
+| 2022 | 552 | 439 | 1.929 | 371 | 5,2 | Obhausen 314 / Kabelsketal 684 | 31.12.2020 |
+| 2023 | 508 | 490 | 727 | 421 | 1,7 | Steigra 363 / Schkopau 821 | 31.12.2021 |
+| 2024 | 586 | 467 | 2.036 | 384 | 5,3 | Schraplau 286 / Kabelsketal 742 | 31.12.2022 |
+| 2025 | 962 | 537 | 6.074 | 444 | 13,7 | Barnstädt 374 / Schkopau 1.022 | 30.06.2023 |
+| 2026 | 604 | 573 | 968 | 496 | 2,0 | Petersberg 386 / Farnstädt 929 | 31.12.2024 |
+| 2027 (Planung) | 682 | 556 | 2.181 | 513 | 4,3 | Nemsdorf-Göhrendorf 354 / Farnstädt 1.187 | 31.12.2025 |
+
+EUR je Einwohner [R]. Kreisumlage aus Abschnitt 4a; Einwohner je Gemeinde aus der Tabelle „Gemeinden /
+Verbandsgemeinden“ im Vorbericht des jeweiligen Haushalts (S. 7, 2019 aus HH 2020). Je Haushalt ergibt die Summe der
+20 Gemeinden die gedruckte Kreissumme genau (B178–B185). Alle 180 Werte mit Dokument und Seite:
+[`kreisumlage_je_einwohner.csv`](kreisumlage_je_einwohner.csv) (Skript [`kreisumlage_je_einwohner.py`](kreisumlage_je_einwohner.py)).
+Anlage 3 enthält keine einheitliche Einwohnertabelle je Gemeinde, nur Einzelangaben der Gemeinden mit verschiedenen
+Stichtagen; deshalb der Vorbericht. ¹ Der Entwurf HH 2021 übernimmt den Stand 31.12.2018 aus dem HH 2020 unverändert.
+
+**Prüfregel und Ergebnis.** Auffällig ist ein Wert, der mehr als doppelt so hoch ist wie der Median der übrigen 19 im
+selben Jahr, oder der sich je Einwohner um mehr als 25 % zum Vorjahr ändert. Das trifft 40 Mal zu, bei 12 Gemeinden.
+Die Fälle lassen sich in vier Gruppen ordnen:
+
+| Gruppe | Fälle | Einstufung |
+|---|---|---|
+| Leuna | alle Jahre über dem doppelten Median außer 2023 und 2026; Änderungen −84 % bis +198 % | **begründet (Leuna-Effekt)**: Gewerbesteuer mit zwei Jahren Verzug (FC-1, Abschnitt 4a). Hinzu kommt eine höhere Abschöpfung: 2018–2025 zahlte Leuna 51,50 % seines Ist-Steueraufkommens als Kreisumlage, der Kreisdurchschnitt liegt bei 40,76 %. Die Verwaltung erklärt das mit einem Gewerbesteuer-Hebesatz unter dem FAG-Hebesatz bis 2021 (HH2027_ANL3 S. 4–5, B186–B187). [F] |
+| Gewerbe- und Industriestandorte | Schkopau 2019, 2023, 2025 (2025: 1.022 EUR je EW, +3,3 Mio. EUR); Kabelsketal 2022, 2024; Braunsbedra 2020 | **plausibel**: Der Vorbericht nennt Schkopau, Kabelsketal und Braunsbedra als bedeutende Gewerbe- und Industriegebiete (HH2027_T1 S. 5, B188). Die Steuerkraft je Gemeinde steht in keinem Dokument; die Ursache im einzelnen Jahr ist daher nicht belegt. [B] |
+| Kleine Gemeinden der VG Weida-Land (800–2.250 EW) | Steigra 2020–2023, Barnstädt 2023/2026, Nemsdorf-Göhrendorf 2023/2024/2026/2027, Schraplau 2024/2025, Obhausen 2026 | **plausibel wegen kleiner Basis**: Die Änderung je Jahr beträgt höchstens 0,34 Mio. EUR; ein einzelner Gewerbesteuerzahler verschiebt hier den Wert je Einwohner um ein Drittel. Ursache nicht belegt. [B] |
+| Übrige Ausreißer | **Farnstädt** 2025 +33 %, 2026 +71 %, 2027 +28 % (Kreisumlage 0,60 Mio. EUR 2024 → 1,68 Mio. EUR 2027; 2027 mehr als der doppelte Median). **Teutschenthal** 2025 +40 % (+1,85 Mio. EUR). **Petersberg** 2025 +29 % und 2027 +33 % (+1,13 Mio. EUR) | **Frage**: Keine Unterlage erklärt den Anstieg. Bei Farnstädt passt er nicht zur niedrigsten Abschöpfungsquote aller Gemeinden 2018–2025 (31,99 %, HH2027_ANL3 S. 4, B189). Zur Klärung: Steuerkraftzahlen je Gemeinde 2023–2025 bei der Kämmerei erfragen (P-T7-05). [B] |
+
+**Gegenprobe.** Die Kreisumlage 2018–2025 aus dieser Reihe (Ergebnis 2018 plus Festsetzungen 2019–2025) summiert sich
+auf 861,61 Mio. EUR. Anl. 3 HH 2027 nennt für denselben Zeitraum 861,57 Mio. EUR „gezahlte Kreisumlage“
+(HH2027_ANL3 S. 5, B190). Die Abweichung von 34.933 EUR (0,004 %) erklärt sich vermutlich aus Ist gegenüber Festsetzung. [R][B]
 
 ## 5. Rechenbeispiel: ±10 Mio. EUR Gewerbesteuer in Leuna im Jahr t
 
@@ -424,6 +468,7 @@ Aussagen der Verwaltung, wörtlich gegen den Seitentext geprüft, neben den Zahl
 | BEF-T7-03 | Anh. 1 (Dateiname „…Hebesaetze-KU“) hat 7 Seiten; S. 5–7 sind leer (nur Seitenzahl). Eine Hebesatz-/Kreisumlage-Tabelle je Gemeinde ist im Dokument nicht enthalten. | Befund |
 | BEF-T7-04 | Anl. 3 S. 1 zitiert das FAG „vom 28.03.2024“, R-Q02 die Bekanntmachung vom 20.03.2024. | Befund (klein) |
 | BEF-T7-05 | Anh. 2, Bad Lauchstädt Ist 2025: gedruckt „1.530.4“ (Punkt statt Komma). In der DB als 1.530,4 TEUR übernommen; Vorzeichen und Zählung in Abschnitt 6a hängen nicht davon ab. | Befund (Druckfehler) |
+| P-T7-05 | **Kreisumlage-Anstieg Farnstädt (2025–2027), Teutschenthal (2025), Petersberg (2025, 2027)** ohne Erklärung in den Unterlagen (Abschnitt 4b). Steuerkraftzahlen je Gemeinde liegen nicht vor. Nächster Schritt: bei der Kämmerei erfragen (gemeinsam mit der Anfrage zu 2028–2030). | offen, Frage |
 | BEF-T7-08 | Umlagegrundlage SKZ Grundsteuer B 2024: Anl. 3 HH 2025 S. 2 druckt „21765937“ (Summe 252.289.178 EUR, B167), Anl. 3 HH 2026 S. 3 nennt 21.248.440 EUR (Summe 251.771.681 EUR, B168). Nur mit dem zweiten Wert lässt sich die Festsetzung 2024 (107.851.246 EUR) nachrechnen (Δ 12 EUR); der erste ergäbe 212.174 EUR mehr. | Befund (Druck-/Übertragungsfehler) |
 | BEF-T7-09 | Festsetzung Kreisumlage 2021: HH 2022 S. 29 nennt 94.055.469 EUR (B169), HH 2023 S. 25 94.055.482 EUR (B120). Die Nachrechnung aus den Grundlagen ergibt 94.055.481 EUR. Die Reihe nutzt den späteren Wert. | Befund (klein) |
 | HINW-T7-01 | Werte aus dem Leuna-Schreiben (Anh. 3, Scan) wurden **visuell gelesen** (keine Textebene); vor Übernahme in Faktentabellen durch P gegenprüfen. Leuna-Kreisumlage nach eigener Buchung (2025: 85,9 Mio., vorl., ggf. inkl. Rückstellungen) ist nicht identisch mit der Festsetzung des Kreises. | Hinweis |

@@ -538,7 +538,7 @@ Merseburg (HH2026_T1 S. 7, HH2026_ANL3 S. 3) [R]. Tabellen:
 
 **Kreisumlage 2023 bis 2027 (Gegenrichtung):** Die Kreisumlage aller Gemeinden lag bei 92,9 Mio. EUR (2023),
 107,9 Mio. EUR (2024), 177,1 Mio. EUR (2025) und 110,2 Mio. EUR (2026), jeweils festgesetzt; für 2027 sind 123,7 Mio. EUR
-geplant (Anlage 3 S. 3 der Haushalte 2024 bis 2027: HH2024_ANL3, HH2025_ANL3, HH2026_ANL3, HH2027_ANL3) [R]. Treiber
+geplant (Anlage 3 S. 3 der Haushalte 2024 bis 2027: REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage, HH2025_ANL3, HH2026_ANL3, HH2027_ANL3) [R]. Treiber
 ist Leuna mit 10,1 Mio. EUR, 28,5 Mio. EUR, 85,9 Mio. EUR, 13,7 Mio. EUR und 30,6 Mio. EUR; das sind 11 %, 26 %, 49 %,
 12 % und 25 % der Kreisumlage. Gegenbewegung: Ohne Leuna wächst die Kreisumlage gleichmäßiger, von 82,8 Mio. EUR (2023)
 auf 93,1 Mio. EUR (2027) [R]. Über die fünf Jahre zahlte Leuna 27,6 % der Kreisumlage, Querfurt 3,6 % und Merseburg

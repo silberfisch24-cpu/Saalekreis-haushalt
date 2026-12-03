@@ -520,7 +520,7 @@ def main():
         r = d.get('Festsetzung') or d.get('Planung')
         return (float(r['kreisumlage_eur']), r['art'][0]) if r else (None, '')
     md += ['## 4. Gegenrichtung: Kreisumlage je Gemeinde [R]', '',
-           'Quelle: Anlage 3 (Abwägung Kreisumlage), S. 3, der Pläne 2024 bis 2027 (HH2024_ANL3, HH2025_ANL3, HH2026_ANL3, '
+           'Quelle: Anlage 3 (Abwägung Kreisumlage), S. 3, der Pläne 2024 bis 2027 (REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage, HH2025_ANL3, HH2026_ANL3, '
            'HH2027_ANL3). F = Festsetzung (Ist, im Folgeplan genannt), P = Planung (vorläufige Kreisumlage). '
            'Einzelwerte mit Quelle in `kreisumlage_reihe.csv`.', '',
            '| Gemeinde | ' + ' | '.join(str(j) for j in ku_j) + f' | je EW {ku_j[-1]} |', '|---|' + '---:|' * (len(ku_j) + 1)]

@@ -4,6 +4,7 @@
 
 - Wertart je Jahr: 2025 Ergebnis; 2026 Ansatz; 2027 Ansatz; 2028 Finanzplanung; 2029 Finanzplanung; 2030 Finanzplanung.
 - Einwohner für „je Einwohner“: Stand des jüngsten Plans (181.327 gesamt); für Vorjahre werden die Einwohner des jeweiligen Plans genutzt, sobald diese Pläne eingelesen sind.
+- sondereffekt Linie 5 = Zahlung gesamt an die HAVAG (Konto 54711.531602 abzüglich durchgeleiteter Investitionsmittel 414114). Sie enthält 0,5 Mio. EUR Landesmittel nach § 8 ÖPNVG; der Landkreisanteil 2027 beträgt 2,9 Mio. EUR (S. 71). 2025 weicht der Kontowert (3,1 Mio. EUR) von der Tabelle auf S. 71 (2,8 Mio. EUR) ab; die Differenz ist offen.
 
 ## 1. Summen je Kategorie und Jahr [R]
 
@@ -17,8 +18,8 @@
 | an_gemeinde | erstattung | 8.545.164 | 9.266.400 | 9.377.400 | 9.507.400 | 9.672.400 | 9.567.400 | 55.936.164 |
 | an_gemeinde | invest_zuweisung | 2.993.618 | 1.817.000 | 1.010.000 | 1.045.000 | 570.000 | 605.000 | 8.040.618 |
 | an_gemeinde | lfd_zuweisung | 37.902.235 | 40.490.100 | 40.235.900 | 40.723.400 | 41.869.400 | 43.159.600 | 244.380.635 |
-| von_gemeinde | erstattung_von_gemeinde | 2.502.076 | 2.067.900 | 2.149.800 | 2.141.000 | 2.137.200 | 2.137.200 | 13.135.176 |
-| von_gemeinde | zuweisung_von_gemeinde | 292 | 300 | 6.300 | 300 | 300 | 6.300 | 13.792 |
+| von_gemeinde | erstattung_von_gemeinde | 2.305.995 | 1.938.900 | 2.023.800 | 2.015.000 | 2.011.200 | 2.011.200 | 12.306.095 |
+| von_gemeinde | zuweisung_von_gemeinde | 292 | 300 | 6.300 | 300 | 300 | 300 | 7.792 |
 
 ## 2. Je Gemeinde: Leistungen am Standort und genannte Zuweisungen, je Jahr und kumuliert [R]
 
@@ -59,8 +60,8 @@ Enthalten: freiwillige Leistungen am Standort, Mischnutzung, Investitions-Eigena
 | an_gemeinde | erstattung | nicht aufgeteilt | 8.545.164 | 9.266.400 | 9.377.400 | 9.507.400 | 9.672.400 | 9.567.400 |
 | an_gemeinde | invest_zuweisung | nicht aufgeteilt | 2.993.618 | 1.817.000 | 1.010.000 | 1.045.000 | 570.000 | 605.000 |
 | an_gemeinde | lfd_zuweisung | nicht aufgeteilt | 37.902.235 | 40.490.100 | 40.235.900 | 40.723.400 | 41.869.400 | 43.159.600 |
-| von_gemeinde | erstattung_von_gemeinde | nicht aufgeteilt | 2.502.076 | 2.067.900 | 2.149.800 | 2.141.000 | 2.137.200 | 2.137.200 |
-| von_gemeinde | zuweisung_von_gemeinde | nicht aufgeteilt | 292 | 300 | 6.300 | 300 | 300 | 6.300 |
+| von_gemeinde | erstattung_von_gemeinde | nicht aufgeteilt | 2.305.995 | 1.938.900 | 2.023.800 | 2.015.000 | 2.011.200 | 2.011.200 |
+| von_gemeinde | zuweisung_von_gemeinde | nicht aufgeteilt | 292 | 300 | 6.300 | 300 | 300 | 300 |
 
 ## 4. Gegenrichtung: Kreisumlage je Gemeinde (Planjahr) [R]
 

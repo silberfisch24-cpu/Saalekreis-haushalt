@@ -42,10 +42,12 @@ ROOT = os.path.abspath(os.path.join(HIER, '..', '..', '..'))
 RANG = {'Ergebnis': 0, 'Ansatz': 1, 'Finanzplanung': 2}
 # Ausreißerregel [Muster]: Abweichung vom Median der Reihe um mehr als 50 % und mehr als 100 TEUR
 AUSREISSER_PROZ, AUSREISSER_EUR = 50, 100_000
-# Sondereffekte: Zahlung ohne durchgeleitete Landesmittel = Aufwandskonto − Ertragskonto
+# Sondereffekte: Zahlung an den Verkehrsträger = Aufwandskonto − Ertragskonto der durchgeleiteten Investitionsmittel.
+# Linie 5: Zahlung gesamt enthält 0,5 Mio. EUR Landesmittel nach § 8 ÖPNVG; Landkreisanteil laut S. 71 (2027 2,9 Mio. EUR).
+# Die Kategorie ist deshalb keine reine Kreisbelastung.
 SONDEREFFEKTE = [
     {'schluessel': '54711.531602', 'minus': '54711.414114', 'bezeichnung': 'Straßenbahn Linie 5 im Saalekreis (HAVAG), '
-     'Zahlung ohne durchgeleitete Investitionsmittel', 'gemeinde': 'Streckengemeinden (Aufteilung offen)',
+     'Zahlung gesamt einschließlich Landesmittel § 8 ÖPNVG (Landkreisanteil siehe S. 71)', 'gemeinde': 'Streckengemeinden (Aufteilung offen)',
      'beleg': 'Plan nennt „Linie 5 auf dem Gebiet des Saalekreises“ (S. 70), keine Gemeinden', 'aufgabenart': 'pflicht'},
 ]
 
@@ -212,13 +214,15 @@ def main():
                 richtung, kat = 'von_gemeinde', 'zuweisung_von_gemeinde'
             else:
                 richtung, kat = 'von_gemeinde', 'erstattung_von_gemeinde'
-            schon = richtung == 'an_gemeinde' and p in freiwillig_gezaehlt
+            # an: Zuweisung schon im Zuschussbedarf des freiwilligen Produkts; von: Erstattung steckt netto im
+            # Zuschussbedarf eines Standort- oder Mischnutzungsprodukts (z. B. 42411.448200)
+            schon = (richtung == 'an_gemeinde' and p in freiwillig_gezaehlt) or (richtung == 'von_gemeinde' and p in zugeordnet)
             pb = (c.execute("SELECT bezeichnung FROM produkt WHERE produkt_nr=?", (p,)).fetchone() or [''])[0] or ''
             neu(haushaltsjahr=j, wertart=art, richtung=richtung, kategorie=kat, aufgabenart=aufgabenart(p),
                 gemeinde='nicht aufgeteilt', aufteilung='offen', produkt_nr=p, sachkonto=sk,
                 bezeichnung=f"{pb}: {kb or sk}", betrag_eur=round(abs(b), 2), seite=s,
                 zaehlt_in_summe='nein' if schon else 'ja',
-                beleg='Teilergebnisplan nennt keine Empfänger' + (' (im Zuschussbedarf des freiwilligen Produkts enthalten)'
+                beleg='Teilergebnisplan nennt keine Empfänger' + (' (netto im Zuschussbedarf des Produkts enthalten)'
                                                                  if schon else ''))
 
         # ---- 3. Investitionen mit genannter Gemeinde (Anl. 3: „Zuweisungen an/von Stadt …“) ----
@@ -321,7 +325,11 @@ def main():
           '`gemeinde_transfer.csv`. [R] = eigene Rechnung, [Muster] = regelbasierter Hinweis. Keine Bewertung.', '',
           '- Wertart je Jahr: ' + '; '.join(f"{j} {'/'.join(sorted(wertart_j[j]))}" for j in jahre_alle) + '.',
           f'- Einwohner für „je Einwohner“: Stand des jüngsten Plans ({eur(ew_ges)} gesamt); für Vorjahre werden die '
-          'Einwohner des jeweiligen Plans genutzt, sobald diese Pläne eingelesen sind.', '']
+          'Einwohner des jeweiligen Plans genutzt, sobald diese Pläne eingelesen sind.',
+          '- sondereffekt Linie 5 = Zahlung gesamt an die HAVAG (Konto 54711.531602 abzüglich durchgeleiteter '
+          'Investitionsmittel 414114). Sie enthält 0,5 Mio. EUR Landesmittel nach § 8 ÖPNVG; der Landkreisanteil 2027 '
+          'beträgt 2,9 Mio. EUR (S. 71). 2025 weicht der Kontowert (3,1 Mio. EUR) von der Tabelle auf S. 71 (2,8 Mio. EUR) ab; '
+          'die Differenz ist offen.', '']
 
     md += ['## 1. Summen je Kategorie und Jahr [R]', '',
            '| Richtung | Kategorie | ' + ' | '.join(str(j) for j in jahre_alle) + ' | Summe |',

@@ -1,6 +1,10 @@
 # T2 – Parser & Datenbank · Auftrag 01 (Phase 2, startet nach T1)
 
-**Werkzeug:** Claude Code (lokal oder Web – Repo ist die Grundlage).
+> **Hinweis (03.12.2026, E-007):** Datenaufnahme zunächst nur für **HH 2027** (BV 062/2026, Voll-PDF in `raw/pdf/`). Für 2024–2026
+> Parser und Modell nur vorbereiten, keine Daten laden, bis Christian die Vorjahres-PDFs freigibt. Die Arbeit an 2027 läuft im
+> Thread „HH-Entwurf 2027 erfassen und modellieren“.
+
+**Werkzeug:** Claude-Code-Thread in der Cloud (eigener Branch, Lieferung per PR).
 **Ziel:** Volltext-PDFs HH 2024–2027 strukturiert in `db/haushalt.sqlite` (Schema `db/schema.sql`, Erläuterung `docs/02_DATENMODELL.md`).
 
 ## Ausgangslage (Version 0.1)

@@ -1,5 +1,10 @@
 # T1 – Quellen & Download · Auftrag 01 (Phase 1)
 
+> ⚠️ **Teilweise überholt (03.12.2026).** Der Download aus dem Ratsinfo ist aus der Cloud nicht möglich; Quellen lädt Christian
+> per GitHub-Website nach `raw/pdf/` hoch (E-008). BV 062/2026 (Priorität 1) liegt vollständig vor. Aktuelle Lückenliste:
+> `docs/threads/T1_STATUS.md`. Ob ein lokaler Ratsinfo-Download auf Christians PC noch verfolgt wird, ist offen (Koordinator/Christian).
+> Weiter gültig: Dateinamensschema, Manifest- und Quellenpflege, Größenlimits.
+
 **Werkzeug:** Claude Code **lokal auf Christians PC** (Ratsinfo ist nur von dort erreichbar).
 **Ziel:** Alle Quelldokumente für Stufe 1 (HH 2024–2027) als PDF im Repo unter `raw/pdf/`, vollständig im Quellenverzeichnis.
 

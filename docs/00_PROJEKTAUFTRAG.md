@@ -1,7 +1,7 @@
 # 00 – Projektauftrag: Haushaltsmodell Landkreis Saalekreis
 
 > **Leitdokument.** Änderungen nur bewusst und mit Eintrag in `03_ENTSCHEIDUNGEN.md`.
-> Jede Session (claude.ai oder Claude Code) beginnt mit dem Lesen dieses Dokuments.
+> Jeder Thread (und der Koordinator) beginnt mit dem Lesen dieses Dokuments.
 
 ## Ziel
 Die Haushaltssatzungen und Haushaltspläne des Landkreises Saalekreis über mehrere Jahre **möglichst vollständig** in einer
@@ -23,6 +23,9 @@ Leitgedanke: **Tiefes Verständnis statt Oberflächenkennzahlen.** Jede Zahl ist
 ## Zeitlicher Umfang
 - **Stufe 1:** Haushaltsjahre **2024–2027** vollständig (Plan, Nachträge, Ist aus Jahresabschlüssen soweit verfügbar).
 - **Stufe 2:** Erweiterung rückwirkend ab 2020 (ggf. früher), sobald Stufe 1 trägt.
+- **Reihenfolge innerhalb Stufe 1 (Vorgabe Christian, 03.12.2026, E-007):** zuerst **HH 2027** vollständig erfassen und
+  modellieren. Für 2024–2026 wird nur das Modell vorbereitet; **keine Datenaufnahme der Vorjahre**, bis Christian bestätigt,
+  dass alle PDFs korrekt vorliegen.
 
 ## Leitfragen
 - Wie haben sich Aufwand, Ertrag und Zuschussbedarf je Budget/Produkt entwickelt – Plan vs. Ist?
@@ -34,7 +37,7 @@ Leitgedanke: **Tiefes Verständnis statt Oberflächenkennzahlen.** Jede Zahl ist
 ## Ergebnisse (Deliverables)
 - `db/haushalt.sqlite` – geprüfte Datenbank (Schema: `db/schema.sql`, Erläuterung: `02_DATENMODELL.md`)
 - Reproduzierbare Pipeline `scripts/` (PDF → Text → Tabellen → DB)
-- Auswertungen/Dashboard in claude.ai auf Basis der DB
+- Auswertungen/Dashboard auf Basis der DB (Berichte in `analysen/`, Darstellung in `dashboard/`)
 - Prüfprotokoll offener Befunde (`05_OFFENE_PUNKTE.md`, Tabelle `pruefung`)
 
 ## Qualitätsgrundsätze
@@ -49,7 +52,10 @@ Leitgedanke: **Tiefes Verständnis statt Oberflächenkennzahlen.** Jede Zahl ist
 - Wirtschaftspläne der Beteiligungsunternehmen (Teil II) – nur Eckdaten, Detail ggf. später
 - Haushalte der kreisangehörigen Gemeinden – nur soweit für Kreisumlage relevant (Anl. 3 zur BV)
 
-## Rollen
-- **Christian** – Auftraggeber, fachliche Abnahme, politische Einordnung
-- **claude.ai** – Recherche, Analyse, Auswertungen, Dashboards, Pflege der Leitdokumente
-- **Claude Code (lokal)** – Download aus Ratsinformationssystem, PDF-Parsing, DB-Aufbau, Tests
+## Rollen (Stand 03.12.2026, E-006)
+- **Christian** – Auftraggeber, fachliche Abnahme, politische Einordnung, Beschaffung der Quell-PDFs (Upload, siehe E-008)
+- **Koordinator (Master, T0)** – koordiniert im Claude-Projekt die ausführenden Threads: stimmt sich mit Christian ab, vergibt
+  Aufträge, gibt Arbeit frei, überwacht die Abstimmung der Threads untereinander, darf PRs mergen und pushen.
+  Programmiert und recherchiert **nicht** selbst.
+- **Ausführende Threads (T1–T6 u. a.)** – Claude-Code-Sessions in der Cloud, je ein Auftrag; arbeiten im Repo auf eigenem
+  Branch und liefern per Pull Request (Details: `docs/threads/00_THREAD_PROTOKOLL.md`).

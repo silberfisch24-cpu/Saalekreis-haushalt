@@ -1,6 +1,7 @@
 # T3–T6 – Analyse- und Darstellungs-Threads (starten nach T2, Phase 3–5)
 
-Diese Threads starten erst, wenn die DB Volltextdaten 2024–2027 enthält (Version ≥ 0.3).
+Diese Threads starten erst, wenn die DB Volltextdaten enthält (Version ≥ 0.3); nach E-007 zunächst nur HH 2027.
+Start und Freigabe durch den Koordinator.
 Bis dahin dürfen sie mit der Prototyp-DB 0.1 **vorbereiten** (Fragestellungen, Abfragen, Gliederung), aber keine Endergebnisse liefern.
 
 ## T3 – Analyse Jugendhilfe
@@ -25,4 +26,4 @@ Bis dahin dürfen sie mit der Prototyp-DB 0.1 **vorbereiten** (Fragestellungen, 
 ## T6 – Dashboard & Darstellung
 - Interaktives Dashboard auf Basis der DB (Gesamtentwicklung, Drilldown Budget → Produkt → Konto, Schwerpunkte T3–T5)
 - Jede Zahl mit Beleg (Dokument/Seite) per Tooltip
-- Ergebnis: `dashboard/` + veröffentlichtes Artefakt in claude.ai
+- Ergebnis: `dashboard/` (ggf. zusätzlich als veröffentlichtes Artefakt)

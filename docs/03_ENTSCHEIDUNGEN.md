@@ -3,6 +3,30 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-008 · 03.12.2026 · Quellenbeschaffung per Upload durch Christian (löst den Ratsinfo-Teil von E-001 ab)
+**Entscheidung:** Quell-PDFs lädt Christian selbst über die GitHub-Website nach `raw/pdf/` hoch (max. 25 MB je Datei);
+ein Thread prüft, benennt nach Schema, trägt `raw/pdf/MANIFEST.csv` und `04_QUELLEN.md` nach und liefert per PR.
+Lückenliste: `docs/threads/T1_STATUS.md`.
+**Begründung:** `ratsinfo.saalekreis.de` blockt Zugriffe aus der Cloud (TLS-Abbruch, vermutlich Sperre von
+Rechenzentrums-IPs); der Drive-Connector lädt nur bis 10 MB; der Chat-Upload wandelt große PDFs in .txt um
+(Spalten zusammengezogen, Seitenzahlen unsicher – nur Hilfsfassung, keine Primärquelle).
+**Verworfen:** Download aus Ratsinfo in der Cloud (gesperrt); Chat-Upload als Primärquelle (Textfassung statt PDF).
+**Offen:** ob ein lokaler Ratsinfo-Download auf Christians PC (ursprünglicher T1-Auftrag) weiter verfolgt wird.
+
+## E-007 · 03.12.2026 · HH 2027 zuerst, Vorjahre ruhen (Vorgabe Christian)
+**Entscheidung:** HH 2027 wird vollständig erfasst und modelliert. Für die Vorjahre wird nur das Modell vorbereitet
+(Schema, Parser-Struktur, Planstände); **keine Datenaufnahme der Vorjahre**, bis Christian bestätigt, dass alle PDFs korrekt
+vorliegen. Konkretisiert die Reihenfolge innerhalb von Stufe 1 (E-004), ändert das Gesamtziel nicht.
+**Begründung:** HH 2027 liegt seit 03.12.2026 vollständig als PDF vor; für 2024–2026 fehlen noch Primär-PDFs.
+
+## E-006 · 02.12.2026 · Rollenmodell Koordinator + ausführende Threads (löst die Rollenverteilung aus E-001 ab)
+**Entscheidung:** Das Projekt läuft als Claude-Projekt mit einem **Koordinator (Master)** und ausführenden Threads
+(Claude-Code-Sessions in der Cloud). Der Koordinator programmiert und recherchiert nicht, sondern vergibt Aufträge,
+gibt Arbeit frei, überwacht die Abstimmung der Threads, darf PRs mergen und pushen und stimmt sich mit Christian ab.
+Threads liefern über eigene Branches und Pull Requests.
+**Begründung:** Der Frühstart lief in einem einzelnen claude.ai-Chat; die Aufteilung in Leitstand (claude.ai) und
+Claude Code lokal (E-001, `UEBERGABE_CLAUDE_AI_PROJEKT.md`) ist durch das Projekt mit Threads überholt.
+
 ## E-005 · 02.12.2026 · Leitdokumente von Beginn an
 **Entscheidung:** Projekt wird über Leitdokumente in `docs/` gesteuert (Auftrag, Phasenplan, Datenmodell, Entscheidungen,
 Quellen, offene Punkte); `CLAUDE.md` verweist verbindlich darauf.
@@ -28,6 +52,8 @@ kein Server nötig.
 PostgreSQL (Serverbetrieb unnötig).
 
 ## E-001 · 02.12.2026 · Mischprojekt claude.ai + Claude Code, GitHub-Repo als Drehscheibe
+> Teilweise abgelöst: Rollen durch E-006, Quellenbeschaffung durch E-008. Gilt weiter: GitHub-Repo als einzige gemeinsame Wahrheit.
+
 **Entscheidung:** Privates GitHub-Repo `silberfisch24-cpu/saalekreis-haushalt`. Claude Code (lokal) beschafft PDFs aus dem
 Ratsinformationssystem und baut die DB; claude.ai analysiert und visualisiert.
 **Begründung:** Ratsinfo ist aus der Cloud-Umgebung nicht erreichbar (Proxy 403); Drive-Connector begrenzt auf 10 MB bzw.

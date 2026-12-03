@@ -1,33 +1,45 @@
-# Thread-Organisation (Arbeitsumgebung mit mehreren Threads)
+# Thread-Organisation (Koordinator + ausführende Threads)
 
-> **Leitdokument.** Das Projekt wird in getrennten Arbeits-Threads (Chats / Claude-Code-Sessions) bearbeitet.
-> Jeder Thread hat einen klaren Auftrag, eigene Zuständigkeit und berichtet über eine Statusdatei im Repo.
-> Das GitHub-Repo ist die **einzige gemeinsame Wahrheit** – Threads tauschen sich nur über Dateien im Repo aus.
+> **Leitdokument.** Das Projekt läuft als Claude-Projekt mit einem **Koordinator** und getrennten, ausführenden **Threads**
+> (Claude-Code-Sessions in der Cloud), siehe E-006. Jeder Thread hat einen klaren Auftrag und eigene Zuständigkeit.
+> Das GitHub-Repo ist die **einzige gemeinsame Wahrheit**: Ergebnisse gelten erst, wenn sie per PR in `main` gemergt sind.
 
-## Threads
+## Rollen
+- **Christian** – Auftraggeber, fachliche Abnahme, lädt Quell-PDFs über die GitHub-Website nach `raw/pdf/` hoch (E-008).
+- **Koordinator (Master, T0)** – stimmt sich mit Christian ab, startet Threads und vergibt Aufträge, gibt Arbeit frei,
+  überwacht, dass die Threads sich abstimmen, darf PRs mergen und pushen. **Programmiert und recherchiert nicht selbst.**
+- **Ausführende Threads** – arbeiten je einen Auftrag ab, auf eigenem Branch, und liefern per Pull Request.
 
-| ID | Thread | Werkzeug | Zuständig für | Schreibt in |
-|---|---|---|---|---|
-| T0 | **Leitstand** (Projektleitung) | claude.ai | Leitdokumente, Priorisierung, Integration, Abnahme, Entscheidungslog | `docs/00–05`, `docs/threads/*_AUFTRAG.md` |
-| T1 | **Quellen & Download** | Claude Code lokal | Dokumente aus Ratsinfo beschaffen, Quellenverzeichnis, Prüfsummen | `raw/pdf/`, `docs/04_QUELLEN.md` (Tabellenzeilen) |
-| T2 | **Parser & Datenbank** | Claude Code (lokal oder Web) | PDF → Text → Tabellen → SQLite, Plausibilitätsprüfungen, Tests | `scripts/`, `db/`, `data/`, `tests/` |
-| T3 | **Analyse Jugendhilfe** | claude.ai | Budget 07 / PB 36: Entwicklung, Fallzahlen, Kosten je Fall, Treiber | `analysen/jugendhilfe/` |
-| T4 | **Analyse Stellenplan & Personal** | claude.ai | Stellen, Mehrungen, Besetzung, Personalaufwand | `analysen/personal/` |
-| T5 | **Freiwillige Leistungen & Einstufung** | claude.ai | Tabelle `aufgabenart`: Pflicht/freiwillig je Position mit Rechtsgrundlage | `analysen/aufgabenart/`, `data/aufgabenart.csv` |
-| T6 | **Dashboard & Darstellung** | claude.ai | Interaktive Auswertungen auf DB-Basis | `dashboard/` |
+## Threads (Zuständigkeiten)
+
+| ID | Thread | Zuständig für | Schreibt in |
+|---|---|---|---|
+| T0 | **Koordinator** | Leitdokumente, Priorisierung, Integration, Abnahme, Entscheidungslog, Merge | `docs/00–05`, `docs/threads/*_AUFTRAG.md` (Änderungen setzt ein beauftragter Thread um) |
+| T1 | **Quellen** | Uploads prüfen, benennen, Quellenverzeichnis, Prüfsummen, Lückenliste | `raw/pdf/`, `raw/text/`, `docs/04_QUELLEN.md` (Tabellenzeilen) |
+| T2 | **Parser & Datenbank** | PDF → Text → Tabellen → SQLite, Plausibilitätsprüfungen, Tests | `scripts/`, `db/`, `data/`, `tests/` |
+| T3 | **Analyse Jugendhilfe** | Budget 07 / PB 36: Entwicklung, Fallzahlen, Kosten je Fall, Treiber | `analysen/jugendhilfe/` |
+| T4 | **Analyse Stellenplan & Personal** | Stellen, Mehrungen, Besetzung, Personalaufwand | `analysen/personal/` |
+| T5 | **Freiwillige Leistungen & Einstufung** | Tabelle `aufgabenart`: Pflicht/freiwillig je Position mit Rechtsgrundlage | `analysen/aufgabenart/`, `data/aufgabenart.csv` |
+| T6 | **Dashboard & Darstellung** | Interaktive Auswertungen auf DB-Basis | `dashboard/` |
+
+Alle Threads sind Claude-Code-Sessions in der Cloud. Der Koordinator kann Threads auch mit freiem Namen starten
+(z. B. „HH-Entwurf 2027 erfassen und modellieren“); der Auftrag nennt dann, welcher Zuständigkeit (Tx) und welchen Pfaden er folgt.
 
 ## Spielregeln für jeden Thread
-1. **Start:** `CLAUDE.md`, `docs/00_PROJEKTAUFTRAG.md`, `docs/01_PHASENPLAN.md` und den eigenen `docs/threads/Tx_AUFTRAG.md` lesen.
-2. **Zuständigkeit:** Nur in den eigenen Pfaden schreiben. Bedarf an anderen Bereichen → Eintrag in `docs/threads/Tx_STATUS.md` unter „Anfragen an andere Threads“.
-3. **Ende jeder Session:** `docs/threads/Tx_STATUS.md` aktualisieren (Erledigt · Ergebnisse · Befunde · Nächster Schritt · Anfragen) und committen.
-4. **Befunde** (Widersprüche, Auffälligkeiten) gehen zusätzlich an T0 → `docs/05_OFFENE_PUNKTE.md` (nur T0 pflegt diese Datei).
-5. **Zahlen** nur aus `db/haushalt.sqlite` bzw. Originaldokumenten, nie aus anderen Analysen oder Erinnerung.
-6. **Grundsatzänderungen** (Ziel, Umfang, Schema) nur über T0 und `docs/03_ENTSCHEIDUNGEN.md`.
+1. **Start:** `CLAUDE.md`, `docs/00_PROJEKTAUFTRAG.md`, `docs/01_PHASENPLAN.md`, dieses Dokument und den eigenen Auftrag lesen.
+2. **Zuständigkeit:** Nur in den eigenen Pfaden schreiben. Bedarf an anderen Bereichen → an den Koordinator bzw. Eintrag in `docs/threads/Tx_STATUS.md` unter „Anfragen an andere Threads“.
+3. **Lieferung:** eigener Branch, Pull Request; gemergt wird durch den Koordinator (oder Christian).
+4. **Ende jeder Session:** `docs/threads/Tx_STATUS.md` aktualisieren (Erledigt · Ergebnisse · Befunde · Nächster Schritt · Anfragen) und committen.
+5. **Befunde** (Widersprüche, Auffälligkeiten) gehen zusätzlich an den Koordinator → `docs/05_OFFENE_PUNKTE.md`.
+6. **Zahlen** nur aus `db/haushalt.sqlite` bzw. Originaldokumenten, nie aus anderen Analysen oder Erinnerung.
+7. **Grundsatzänderungen** (Ziel, Umfang, Schema) nur über den Koordinator nach Abstimmung mit Christian und `docs/03_ENTSCHEIDUNGEN.md`.
+8. **Umfang aktuell (E-007):** Datenaufnahme nur HH 2027; Vorjahre nur Modell vorbereiten, bis Christian die PDFs freigibt.
 
 ## Ablauf
-T0 schreibt Auftrag → Thread arbeitet → Thread aktualisiert STATUS + committet → T0 liest STATUS, integriert, aktualisiert Phasenplan, erteilt nächsten Auftrag.
+Christian ↔ Koordinator klären Ziel und Prioritäten → Koordinator startet Thread mit Auftrag → Thread arbeitet auf eigenem
+Branch, aktualisiert STATUS, öffnet PR → Koordinator prüft, merged, aktualisiert Phasenplan, erteilt nächsten Auftrag.
 
-## Thread starten (Vorlage für die erste Nachricht)
-> Du bist Thread **Tx – <Name>** im Projekt Haushaltsmodell Saalekreis (Repo `silberfisch24-cpu/saalekreis-haushalt`).
-> Lies `CLAUDE.md`, `docs/00_PROJEKTAUFTRAG.md`, `docs/01_PHASENPLAN.md`, `docs/threads/00_THREAD_PROTOKOLL.md` und `docs/threads/Tx_AUFTRAG.md`.
-> Arbeite den Auftrag ab und aktualisiere am Ende `docs/threads/Tx_STATUS.md`.
+## Quellen ins Repo bringen
+Ratsinfo blockt Cloud-Zugriffe, der Drive-Connector lädt max. 10 MB, der Chat-Upload wandelt große PDFs in .txt um.
+Funktionierender Weg: Christian lädt PDFs über die GitHub-Website nach `raw/pdf/` hoch (max. 25 MB je Datei); ein Thread prüft,
+benennt nach Schema `<HHJahr>_<Stand>_<Kurzname>.pdf` und pflegt `raw/pdf/MANIFEST.csv` und `docs/04_QUELLEN.md`.

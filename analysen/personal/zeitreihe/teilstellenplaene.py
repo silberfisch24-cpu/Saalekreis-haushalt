@@ -9,9 +9,28 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 OUT = Path(__file__).resolve().parent / "ergebnis"
-QUELLEN = [  # (Haushaltsjahr, Datenbank, dokument_id)
-    (2026, ROOT / "db/haushalt_2026.sqlite", "HH2026_T1"),
-    (2027, ROOT / "db/haushalt.sqlite", "HH2027_T1"),
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from quellen import seiten  # noqa: E402
+
+TEXTE = {  # Textfassungen (Upload Christian, raw/text) – Beleg ist die Zeilennummer der Textdatei
+    "TXT2020_HH": ROOT / "raw/text/2020_HH-Plan_Textfassung.txt",
+    "TXT2021_ENTWURF": ROOT / "raw/text/2021_Entwurf_HH-Plan_Textfassung.txt",
+}
+
+
+def text_seiten(dok):
+    """Textfassung als eine 'Seite' je Zeile: (Zeilennummer, Zeile)."""
+    with open(TEXTE[dok], encoding="utf-8", errors="replace") as f:
+        return [(i, line) for i, line in enumerate(f, 1)]
+
+
+QUELLEN = [  # (Haushaltsjahr, dokument_id, Seiten der Teilstellenpläne bzw. None = ganze Textfassung)
+    (2020, "TXT2020_HH", None),
+    (2021, "TXT2021_ENTWURF", None),
+    (2024, "HH2024_KF", (136, 268)),
+    (2025, "HH2025_T1", (140, 278)),
+    (2026, "HH2026_T1", (146, 284)),
+    (2027, "HH2027_T1", (138, 277)),
 ]
 NUM = r"(-?\d{1,3}(?:\.\d{3})*,\d{3})"
 KOPF = re.compile(r"Anlage zum Teilplan (\d{5})\s*(.*)")
@@ -22,21 +41,19 @@ def zahl(s):
     return float(s.replace(".", "").replace(",", "."))
 
 
-def lese(jahr, db, dok):
-    con = sqlite3.connect(db)
+def lese(jahr, dok, bereich):
     zeilen = {}
     aktuell = None
     teil = None
-    for seite, text in con.execute(
-        "select seite, text from seite where dokument_id=? order by seite", (dok,)
-    ):
+    quelle = text_seiten(dok) if bereich is None else seiten(dok, *bereich)
+    for seite, text in quelle:
         for line in text.splitlines():
             line = line.strip()
             m = KOPF.search(line)
             if m:
                 nr = m.group(1)
                 if nr not in zeilen:
-                    zeilen[nr] = {"produkt_nr": nr, "bezeichnung": m.group(2).strip(), "seite": seite}
+                    zeilen[nr] = {"produkt_nr": nr, "bezeichnung": re.sub(r"\(cid:\d+\)", "", m.group(2)).strip(), "seite": seite}
                 aktuell, teil = nr, None
                 continue
             if aktuell is None:
@@ -54,15 +71,20 @@ def lese(jahr, db, dok):
                 z[f"seite_{teil}"] = seite
                 if teil == "an":
                     aktuell = None  # Produkt abgeschlossen
-        if seite > 400 and not zeilen:
-            break
     rows = []
     for z in zeilen.values():
+        z.setdefault("hinweis", "")
         for k in ("beamte", "an"):
             if f"{k}_soll_hj" not in z:
-                raise SystemExit(f"fehlende Summe {jahr} {z['produkt_nr']} {k}")
+                if dok not in TEXTE:
+                    raise SystemExit(f"fehlende Summe {jahr} {z['produkt_nr']} {k}")
+                # Textfassung: Teil ohne Summenzeile = keine Stellen dieses Teils (im PDF-Layout leer)
+                z[f"{k}_soll_hj"] = z[f"{k}_soll_vj"] = z[f"{k}_ist_vj"] = 0.0
+                z.setdefault(f"seite_{k}", z["seite"])
+                z["hinweis"] += f"Teil {k} ohne Summenzeile, als 0 gezählt; "
         rows.append({
-            "haushaltsjahr": jahr, "dokument_id": dok, "produkt_nr": z["produkt_nr"],
+            "haushaltsjahr": jahr, "dokument_id": dok,
+            "beleg_art": "Zeile der Textfassung" if dok in TEXTE else "Seite", "produkt_nr": z["produkt_nr"],
             "bezeichnung": z["bezeichnung"],
             "soll_hj": round(z["beamte_soll_hj"] + z["an_soll_hj"], 3),
             "soll_vj": round(z["beamte_soll_vj"] + z["an_soll_vj"], 3),
@@ -70,7 +92,7 @@ def lese(jahr, db, dok):
             "beamte_soll_hj": z["beamte_soll_hj"], "beamte_soll_vj": z["beamte_soll_vj"],
             "beamte_ist_vj": z["beamte_ist_vj"],
             "an_soll_hj": z["an_soll_hj"], "an_soll_vj": z["an_soll_vj"], "an_ist_vj": z["an_ist_vj"],
-            "seite_von": z["seite"], "seite_bis": z["seite_an"],
+            "seite_von": z["seite"], "seite_bis": z["seite_an"], "hinweis": z["hinweis"],
         })
     return rows
 
@@ -78,8 +100,8 @@ def lese(jahr, db, dok):
 def main():
     OUT.mkdir(exist_ok=True)
     alle = []
-    for jahr, db, dok in QUELLEN:
-        r = lese(jahr, db, dok)
+    for jahr, dok, bereich in QUELLEN:
+        r = lese(jahr, dok, bereich)
         print(jahr, dok, len(r), "Produkte; Soll HJ", round(sum(x["soll_hj"] for x in r), 3),
               "Soll VJ", round(sum(x["soll_vj"] for x in r), 3), "Ist VJ", round(sum(x["ist_30_06_vj"] for x in r), 3))
         alle += r

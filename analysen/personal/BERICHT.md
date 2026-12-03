@@ -361,9 +361,21 @@ den 09.12.2026. Ob es sich um Fehlentscheidungen handelt, lässt sich ohne die V
 5. **Versorgungskasse:** Die Bündelung von 2,7 Mio. EUR beim Personalamt verändert die Summe kaum, erschwert aber jeden Vergleich
    der Ämter mit den Vorjahren. Für die Entscheidungsspur (E-013) muss sie herausgerechnet werden.
 
-## Offene Punkte für Abschnitt 2 (nach Freigabe der Vorjahres-PDFs, E-007/E-013)
+## Abschnitt 2: Vorjahre (erledigt in der Zeitreihe, Stand 03.12.2026)
 
-- Ansatz 2024 und 2025 gegen das Ergebnis je Amt (Muster Planungsfehler) und wandernde Finanzplanung beim Personalaufwand.
-- Befristete und Projektstellen: tatsächliche Fortschreibung je Zeile von 2025 über 2026 bis 2027.
-- KU- und KW-Vermerke ohne Stichtag 2026 (13 Stellen, ältere Vermerke): Herkunft und Umsetzung.
-- Zuordnung der Musikschulen zum Budget 04 im Jahr 2026 (S. 50, 57) für den Ämtervergleich.
+Die offenen Punkte aus Abschnitt 1 sind mit den freigegebenen Vorjahresplänen (E-007) in
+[`zeitreihe/BERICHT_ZEITREIHE.md`](zeitreihe/BERICHT_ZEITREIHE.md) bearbeitet:
+
+- **Ansatz gegen Ergebnis je Amt 2024 und 2025:** Abschnitt 5 (Spalten Ausschöpfung). 2024 verbrauchten die Produkte 94,6 % ihres
+  Ansatzes; der zentrale Abschlag von −1,5 Mio. EUR stand beim Produkt 61211 (HH2025_T1 S. 775) [R]. Schwach besetzte Ämter wie die
+  Wirtschaftsförderung (67 % und 70 %) und das Ausländeramt (85 % und 84 %) lassen am meisten liegen [R].
+- **Wandernde Finanzplanung Personalaufwand:** Abschnitt 7. Jeder Plan 2024 bis 2026 setzte dieselben Jahre höher an; 2027 liegt
+  erstmals 1,0 Mio. EUR unter dem Vorjahresplan (HH2026_T1 S. 128; HH2027_T1 S. 120) [R]. Das stützt Frage 2 oben.
+- **Methode Vollfinanzierung oder Abschlag:** Abschnitt 6. Bis 2022 volle Stellen, ab 2023 Verrechnung mit Tarifsteigerungen, Abschläge
+  2024, 2026 (Nachtrag) und 2027.
+- **Befristete und Projektstellen:** Abschnitt 8. 2025 wurden 26,8 von 33,8 auslaufenden Stellen verlängert, darunter 15,5 Stellen
+  Musikschullehrkräfte bis 31.12.2027 (HH2025_T1 S. 281; HH2026_T1 S. 286) [R]. Das betrifft Frage 4 oben.
+- **Ältere KU- und KW-Vermerke (13 Stellen):** Abschnitt 8. Neun der elf Vermerke sind 08/2017 bis 12/2020 beschlossen und stehen
+  unverändert seit mindestens dem Plan 2024 im Stellenplan; zwei sind ohne Datum nicht eindeutig zuzuordnen.
+- **Musikschulen im Budget 04 (2026):** Der Ämtervergleich der Zeitreihe ordnet alle Jahre nach dem Plan 2027 zu (HH2027_T1 S. 15).
+  Die Musikschulen zählen damit in allen Jahren zum Amt für Kultur und Sport (05-2); die Umorganisation verzerrt die Reihe nicht.

@@ -36,6 +36,15 @@ OK  Textbeleg TB21 HH2027_T1 S. 37
 OK  Sammelprodukt Werterhaltung 11171 HH2027_T1 S. 97
 OK  Sammelprodukt Werterhaltung 24321 HH2027_T1 S. 98
 OK  Kontext 26311/26312/26313 HH2027_T1 S. 279
+OK  Beleg Faktencheck Landesrecht HH2027_T1 S. 69
+OK  Beleg Faktencheck Landesrecht HH2027_T1 S. 70
+OK  Beleg Faktencheck Landesrecht HH2027_T1 S. 70
+OK  Beleg Faktencheck Landesrecht HH2027_T1 S. 63
+OK  Beleg Faktencheck Landesrecht HH2027_T1 S. 63
+OK  Beleg Faktencheck Landesrecht HH2027_T1 S. 64
+OK  Beleg Faktencheck Landesrecht HH2027_T1 S. 64
+OK  Beleg Faktencheck Landesrecht HH2027_T1 S. 64
+OK  Beleg Faktencheck Landesrecht HH2027_T1 S. 64
 OK  Faktencheck-Zitat Produkt 12711 HH2027_T1 S. 49
 OK  Faktencheck-Zitat Produkt 36332 HH2027_T1 S. 81
 OK  Faktencheck-Zitat Produkt 42111 HH2027_T1 S. 57

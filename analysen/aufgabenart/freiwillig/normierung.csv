@@ -29,3 +29,53 @@ produkt;objekt;jahr;wertart;einheit;menge;zuschussbedarf_eur;je_nutzer_eur;entge
 25213;Kreisbauernmuseum;2028;Finanzplanung;Besucher;3000;404800.0;134.93;15000.0;5.0;HH2027_T1;505;508;2027
 25213;Kreisbauernmuseum;2029;Finanzplanung;Besucher;3000;414200.0;138.07;15000.0;5.0;HH2027_T1;505;508;2027
 25213;Kreisbauernmuseum;2030;Finanzplanung;Besucher;3000;524000.0;174.67;15000.0;5.0;HH2027_T1;505;508;2027
+26311;Kreismusikschule Merseburg;2023;Ergebnis;Schüler;749;802601.28;1071.56;281359.0;375.65;HH2025_T1;470;472;2025
+26311;Kreismusikschule Merseburg;2024;Ergebnis;Schüler;758;958474.25;1264.48;307766.5;406.02;HH2026_T1;474;476;2026
+26311;Kreismusikschule Merseburg;2024;Ansatz;Schüler;750;965500.0;1287.33;310000.0;413.33;HH2025_T1;470;472;2025
+26311;Kreismusikschule Merseburg;2025;Ergebnis;Schüler;751;933774.36;1243.37;320064.89;426.18;HH2027_T1;509;511;2027
+26311;Kreismusikschule Merseburg;2025;Ansatz;Schüler;755;1017000.0;1347.02;315000.0;417.22;HH2026_T1;474;476;2026
+26311;Kreismusikschule Merseburg;2026;Ansatz;Schüler;744;837600.0;1125.81;316000.0;424.73;HH2027_T1;509;511;2027
+26311;Kreismusikschule Merseburg;2027;Ansatz;Schüler;775;1155800.0;1491.35;317000.0;409.03;HH2027_T1;509;511;2027
+26311;Kreismusikschule Merseburg;2028;Finanzplanung;Schüler;775;1186800.0;1531.35;320000.0;412.9;HH2027_T1;509;511;2027
+26311;Kreismusikschule Merseburg;2029;Finanzplanung;Schüler;775;1238000.0;1597.42;320000.0;412.9;HH2027_T1;509;511;2027
+26311;Kreismusikschule Merseburg;2030;Finanzplanung;Schüler;775;1261000.0;1627.1;320000.0;412.9;HH2027_T1;509;511;2027
+26312;Kreismusikschule Außenstelle Querfurt;2023;Ergebnis;Schüler;567;632678.2;1115.83;201178.25;354.81;HH2025_T1;473;476;2025
+26312;Kreismusikschule Außenstelle Querfurt;2024;Ergebnis;Schüler;568;747832.29;1316.61;218403.25;384.51;HH2026_T1;477;479;2026
+26312;Kreismusikschule Außenstelle Querfurt;2024;Ansatz;Schüler;660;689200.0;1044.24;236000.0;357.58;HH2025_T1;473;476;2025
+26312;Kreismusikschule Außenstelle Querfurt;2025;Ergebnis;Schüler;597;776908.72;1301.35;227249.75;380.65;HH2027_T1;512;515;2027
+26312;Kreismusikschule Außenstelle Querfurt;2025;Ansatz;Schüler;660;810200.0;1227.58;236000.0;357.58;HH2026_T1;477;479;2026
+26312;Kreismusikschule Außenstelle Querfurt;2026;Ansatz;Schüler;660;591000.0;895.45;230000.0;348.48;HH2027_T1;512;515;2027
+26312;Kreismusikschule Außenstelle Querfurt;2027;Ansatz;Schüler;660;782100.0;1185.0;230000.0;348.48;HH2027_T1;512;515;2027
+26312;Kreismusikschule Außenstelle Querfurt;2028;Finanzplanung;Schüler;660;803500.0;1217.42;230000.0;348.48;HH2027_T1;512;515;2027
+26312;Kreismusikschule Außenstelle Querfurt;2029;Finanzplanung;Schüler;660;828900.0;1255.91;230000.0;348.48;HH2027_T1;512;515;2027
+26312;Kreismusikschule Außenstelle Querfurt;2030;Finanzplanung;Schüler;660;851400.0;1290.0;230000.0;348.48;HH2027_T1;512;515;2027
+26313;Kreismusikschule „Carl Loewe“ Halle;2023;Ergebnis;Schüler;792;601719.68;759.75;165180.18;208.56;HH2025_T1;477;479;2025
+26313;Kreismusikschule „Carl Loewe“ Halle;2024;Ergebnis;Schüler;750;719390.92;959.19;187989.69;250.65;HH2026_T1;480;482;2026
+26313;Kreismusikschule „Carl Loewe“ Halle;2024;Ansatz;Schüler;800;726300.0;907.88;190000.0;237.5;HH2025_T1;477;479;2025
+26313;Kreismusikschule „Carl Loewe“ Halle;2025;Ergebnis;Schüler;750;754968.23;1006.62;202652.5;270.2;HH2027_T1;516;518;2027
+26313;Kreismusikschule „Carl Loewe“ Halle;2025;Ansatz;Schüler;800;742800.0;928.5;200000.0;250.0;HH2026_T1;480;482;2026
+26313;Kreismusikschule „Carl Loewe“ Halle;2026;Ansatz;Schüler;800;661200.0;826.5;190000.0;237.5;HH2027_T1;516;518;2027
+26313;Kreismusikschule „Carl Loewe“ Halle;2027;Ansatz;Schüler;850;771300.0;907.41;200000.0;235.29;HH2027_T1;516;518;2027
+26313;Kreismusikschule „Carl Loewe“ Halle;2028;Finanzplanung;Schüler;850;790400.0;929.88;200000.0;235.29;HH2027_T1;516;518;2027
+26313;Kreismusikschule „Carl Loewe“ Halle;2029;Finanzplanung;Schüler;850;816500.0;960.59;200000.0;235.29;HH2027_T1;516;518;2027
+26313;Kreismusikschule „Carl Loewe“ Halle;2030;Finanzplanung;Schüler;900;836400.0;929.33;200000.0;222.22;HH2027_T1;516;518;2027
+27111;Kreisvolkshochschule;2023;Ergebnis;Teilnehmer;6794;336537.17;49.53;212699.06;31.31;HH2025_T1;480;483;2025
+27111;Kreisvolkshochschule;2024;Ergebnis;Teilnehmer;6226;286589.31;46.03;222534.43;35.74;HH2026_T1;483;486;2026
+27111;Kreisvolkshochschule;2024;Ansatz;Teilnehmer;6500;472000.0;72.62;240000.0;36.92;HH2025_T1;480;483;2025
+27111;Kreisvolkshochschule;2025;Ergebnis;Teilnehmer;5584;356008.09;63.76;208345.87;37.31;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2025;Ansatz;Teilnehmer;6500;720000.0;110.77;280000.0;43.08;HH2026_T1;483;486;2026
+27111;Kreisvolkshochschule;2026;Ansatz;Teilnehmer;6500;584000.0;89.85;280000.0;43.08;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2027;Ansatz;Teilnehmer;5300;539300.0;101.75;210000.0;39.62;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2028;Finanzplanung;Teilnehmer;5800;525200.0;90.55;210000.0;36.21;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2029;Finanzplanung;Teilnehmer;6300;524200.0;83.21;210000.0;33.33;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2030;Finanzplanung;Teilnehmer;6500;524400.0;80.68;210000.0;32.31;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2023;Ergebnis;Kursstunde;13443;336537.17;25.03;212699.06;15.82;HH2025_T1;480;483;2025
+27111;Kreisvolkshochschule;2024;Ergebnis;Kursstunde;10889;286589.31;26.32;222534.43;20.44;HH2026_T1;483;486;2026
+27111;Kreisvolkshochschule;2024;Ansatz;Kursstunde;16000;472000.0;29.5;240000.0;15.0;HH2025_T1;480;483;2025
+27111;Kreisvolkshochschule;2025;Ergebnis;Kursstunde;10612;356008.09;33.55;208345.87;19.63;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2025;Ansatz;Kursstunde;16000;720000.0;45.0;280000.0;17.5;HH2026_T1;483;486;2026
+27111;Kreisvolkshochschule;2026;Ansatz;Kursstunde;16000;584000.0;36.5;280000.0;17.5;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2027;Ansatz;Kursstunde;10000;539300.0;53.93;210000.0;21.0;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2028;Finanzplanung;Kursstunde;11000;525200.0;47.75;210000.0;19.09;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2029;Finanzplanung;Kursstunde;12000;524200.0;43.68;210000.0;17.5;HH2027_T1;465;468;2027
+27111;Kreisvolkshochschule;2030;Finanzplanung;Kursstunde;12500;524400.0;41.95;210000.0;16.8;HH2027_T1;465;468;2027

@@ -34,7 +34,14 @@ OBJEKTE = [
     ('25212', 'Burg Querfurt', r'Besucherzahlen\s+Anzahl', 'Besucher', '446102'),
     ('25211', 'Kulturhistorisches Museum Schloss Merseburg', r'Besucherzahlen\s+Anzahl', 'Besucher', '446102'),
     ('25213', 'Kreisbauernmuseum', r'Besucherzahlen\s+Anzahl', 'Besucher', '446102'),
+    ('26311', 'Kreismusikschule Merseburg', r'Schüler\s+Anzahl', 'Schüler', '446102'),
+    ('26312', 'Kreismusikschule Außenstelle Querfurt', r'Schüler\s+Anzahl', 'Schüler', '446102'),
+    ('26313', 'Kreismusikschule „Carl Loewe“ Halle', r'Schüler\s+Anzahl', 'Schüler', '446102'),
+    ('27111', 'Kreisvolkshochschule', r'Anzahl der Kursteilnehmer\s+Anzahl', 'Teilnehmer', '446102'),
+    ('27111', 'Kreisvolkshochschule', r'Gesamtkursstunden\s+Anzahl', 'Kursstunde', '446102'),
 ]
+# Ohne Nutzerzahl im Plan (nur Fläche oder keine Grundzahlen): Sporthallen 42411–42416 (Bruttogrundfläche),
+# Schülerwohnheime 36711/36712 (Fläche, keine Belegung), Wirtschaftsförderung, Tourismus, Breitband, Kulturförderung.
 ZAHL = r'(\d{1,3}(?:\.\d{3})*|\d+)'
 
 
@@ -88,7 +95,7 @@ def werte(pj, produkt, konto):
 
 
 def main():
-    zeilen, md = [], ['# Normierung freiwilliger Leistungen auf Nutzer – Pilot Burg Querfurt und Museen', '',
+    zeilen, md = [], ['# Normierung freiwilliger Leistungen auf Nutzer (Besucher, Schüler, Teilnehmer)', '',
                       '> Automatisch erzeugt mit `erzeuge_normierung.py`. Mengen aus der Zeile „Grundzahlen“ des '
                       'Produktblatts, Zuschussbedarf = −Zeile 25 des Teilergebnisplans, Entgelte = Konto 446102 '
                       '(„Sonstige privatrechtliche Leistungsentgelte“). Je Jahr der jüngste Plan, Ist aus dem Folgeplan. '
@@ -116,8 +123,10 @@ def main():
         rows = sorted((r for r in reihe.values() if r['wertart'] != 'Finanzplanung'
                        or r['planjahr_quelle'] == juengster[r['jahr']]),
                       key=lambda r: (r['jahr'], rang[r['wertart']]))
+        for r in rows:
+            r['einheit'] = einheit
         zeilen += rows
-        md += [f'## {name} ({produkt})', '',
+        md += [f'## {name} ({produkt}) – je {einheit}', '',
                f'| Jahr | Wertart | Quelle | {einheit} | Zuschussbedarf | je {einheit} [R] | Entgelte {konto} | Entgelte je {einheit} [R] | S. Menge / Zuschuss |',
                '|---|---|---|---:|---:|---:|---:|---:|---|']
         for r in rows:
@@ -128,7 +137,7 @@ def main():
         md.append('')
         for j in sorted({r['jahr'] for r in rows}):
             ist = reihe.get((j, 'Ergebnis'))
-            plan_vj = [r for r in zeilen if r['produkt'] == produkt and r['jahr'] == j and r['wertart'] == 'Ansatz']
+            plan_vj = [r for r in rows if r['jahr'] == j and r['wertart'] == 'Ansatz']
             if ist and plan_vj:
                 p_ = plan_vj[0]
                 md.append(f"- [R] {j}: Ist {eur(ist['menge'])} {einheit} gegen Plan {eur(p_['menge'])} "

@@ -120,3 +120,13 @@
 - Befunde (→ T0): Ansätze der freiwilligen Produkte lagen 2024 um 5 % und 2025 um 17 % über dem Ist; VHS 2024 −39 %,
   2025 −51 % unter Ansatz. Klinikum 2025: 4,5 Mio. (HH2026_T1 S. 39, 92) / 2,5 Mio. (HH2027_T1 S. 19) / Ist 2,0 Mio.
   Musikschulen: Umstellung Honorar auf Tarif bereits 2024 (Honorare 474 → 147 TEUR).
+
+## Normierung je Nutzer (Teil D, Christian 03.12. 21:46)
+- D1 Pilot und D2: `analysen/aufgabenart/freiwillig/erzeuge_normierung.py`, `NORMIERUNG.md`, `normierung.csv`;
+  Text in `AUSWERTUNG.md` Abschnitt 2.8. Objekte mit Mengen im Plan: Burg Querfurt, Museum Merseburg, Bauernmuseum
+  (Besucher), drei Musikschulen (Schüler), VHS (Teilnehmer, Kursstunden). Ohne Nutzerzahl: Sporthallen (nur Fläche),
+  Schülerwohnheime, Kulturförderung, Wirtschaftsförderung, Tourismus, Breitband.
+- Befunde (→ T0): Burg je Besucher 55 → 36 EUR (2023–2025), Museum Merseburg 61 → 85 EUR; Besuchersprung Burg 2024 +82 %
+  bei Eintritt +20 % (Frage Zählweise); Bauernmuseum 2025 Besucher −42 %, Entgelte ×2; Musikschule Merseburg je Schüler
+  1.072 EUR (2023) → Plan 2027 1.491 EUR; VHS je Kursstunde Plan 2027 rund 60 % über Ist 2025.
+- Fremdvergleiche (Rechnungshof BW, VdM über miz.org) nur als [KI]-Suchauszug; Volltext noch zu prüfen.

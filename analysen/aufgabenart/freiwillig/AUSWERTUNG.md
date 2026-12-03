@@ -37,8 +37,9 @@
    (Abschnitt 2).
 8. **Je Besucher wird die Burg günstiger, das Museum Merseburg teurer.** Der Zuschussbedarf je Besucher sank auf der Burg
    von 55 EUR (2023) auf 36 EUR (2025), im Museum Merseburg stieg er von 61 EUR auf 85 EUR [R]. Den Besuchersprung der Burg
-   2024 (+82 %) spiegeln die Eintrittsentgelte nur zu einem Teil wider (+20 %); das ist eine Frage an die Verwaltung
-   (Abschnitt 2.8).
+   2024 (+82 %) spiegeln die Eintrittsentgelte nur zu einem Teil wider (+20 %); das ist eine Frage an die Verwaltung.
+   Ein Musikschüler in Merseburg kostet 2027 laut Plan 1.491 EUR (Ist 2023: 1.072 EUR), ein VHS-Teilnehmer 102 EUR
+   (Ist 2025: 64 EUR) (Abschnitt 2.8) [R].
 9. **Der Faktencheck bestätigt die meisten Aussagen der Verwaltung.** Zwei Aussagen widersprechen den Planzahlen
    (Förderquote „Dicker Heinrich“, Klinikum-Zuschuss 2025), eine ist nicht belegt (Ursache Linie 5) (Abschnitt 5).
 
@@ -404,7 +405,9 @@ S. 486–507, HH2026_T1 S. 489–510).
 | Schülerwohnheim Leuna (36711) | 371.948 | 368.010 | 485.895 | 545.700 | 534.800 | | ²486, ¹489, 471 |
 | Schülerwohnheim Burg Wettin (36712) | 319.244 | 361.947 | 355.105 | 411.000 | 458.500 | | ²489, ¹492, 474 |
 
-### 2.8 Zuschuss je Besucher – Burg Querfurt und Museen (Pilot Normierung)
+### 2.8 Zuschuss je Nutzer – Besucher, Schüler, Teilnehmer (Normierung)
+
+**Burg Querfurt und Museen (je Besucher)**
 
 Die Burg Querfurt kostet je Besucher immer weniger, das Museum Schloss Merseburg immer mehr. Im Ist sank der
 Zuschussbedarf der Burg von 54,59 EUR je Besucher (2023) über 45,32 EUR (2024) auf 35,61 EUR (2025); im Museum Merseburg
@@ -444,6 +447,51 @@ das Fürstenhaus saniert wird (S. 98) [R]. Das Kreisbauernmuseum liegt mit 107 b
   64 EUR (ZKM 2014, Denkschrift 2017) und 70 EUR (Technoseum, Denkschrift 2015). Die Werte gelten für große Landesmuseen,
   andere Jahre und eine andere Abgrenzung; sie zeigen nur die Größenordnung. Öffentliche Besucherzahlen der Burg Querfurt
   für 2024 fanden sich nicht.
+
+**Musikschulen (je Schüler)**
+
+Ein Musikschüler kostet den Landkreis immer mehr, obwohl die Schülerzahl fast gleich bleibt. In Merseburg stieg der
+Zuschussbedarf je Schüler von 1.071,56 EUR (2023) auf 1.264,48 EUR (2024) und 1.243,37 EUR (2025); der Plan 2027 setzt
+1.491,35 EUR an [R]. Die Schülerzahl lag bei 749, 758 und 751 (HH2025_T1 S. 470, HH2026_T1 S. 474, S. 509). Treiber ist
+das Personal nach der Umstellung von Honorar auf Tarif 2024 (Abschnitt 2.3). Gegenbewegung: Die Entgelte je Schüler steigen
+leicht, in Merseburg von 375,65 EUR auf 426,18 EUR (Konto 446102) [R]. In der Außenstelle Querfurt kostet ein Schüler im
+Ist 2025 1.301,35 EUR, in Halle 1.006,62 EUR [R].
+
+**Plausibilitätsprüfung [R]**
+
+- *Schülerzahlen:* Querfurt plant seit Jahren 660 Schüler und erreicht 568 (2024, −14 %) und 597 (2025, −10 %); Halle plant
+  800 und erreicht 750 (−6 %) (HH2025_T1 S. 473, 477; HH2026_T1 S. 477, 480; S. 512, 516). Der Plan 2027 setzt Halle sogar
+  mit 850 Schülern an. Mit den Schülern des Ist 2025 läge der Zuschuss je Schüler 2027 in Merseburg bei 1.539 EUR, in
+  Querfurt bei 1.310 EUR und in Halle bei 1.028 EUR statt 1.491, 1.185 und 907 EUR.
+- *Entgelte:* Die Entgelte je Schüler bewegen sich gleichmäßig mit der Schülerzahl; die gezählten Schüler sind damit
+  plausibel.
+- *Fremdvergleich [KI, Suchauszug, Volltext nicht geprüft]:* Nach der Statistik des Verbands deutscher Musikschulen
+  (über miz.org, Rechnungsjahr 2021) stammten in Sachsen-Anhalt rund 75 bis 77 % der Einnahmen der Musikschulen aus
+  öffentlichen Mitteln, davon rund 13 % vom Land und rund 40 bis 42 % von den Kreisen; je Einwohner waren es 9,52 bis
+  9,57 EUR (https://miz.org/en/statistics/einnahmen-der-musikschulen-im-vdm-aus-offentlichen-mitteln-nach-bundeslandern).
+  Im Saalekreis trägt der Kreis 2027 65,6 % und das Land 13,9 % (Abschnitt 2.3); der Zuschussbedarf des Kreises lag 2025 bei
+  13,60 EUR je Einwohner (2.465.651 EUR, 181.327 Einwohner, HH2027_T1 S. 7) [R]. Der Landesanteil passt zum Landesschnitt; der
+  Kreisanteil liegt höher, weil im Saalekreis keine Gemeinde mitfinanziert. Die Abgrenzungen unterscheiden sich
+  (Zuschussbedarf mit Abschreibungen gegen Einnahmen).
+
+**Volkshochschule (je Teilnehmer und je Kursstunde)**
+
+Die Volkshochschule verliert Teilnehmer, der Plan setzt trotzdem deutlich mehr Zuschuss an. Die Teilnehmer sanken von
+6.794 (2023) über 6.226 (2024) auf 5.584 (2025), die Kursstunden von 13.443 auf 10.612 (−21 %) (HH2025_T1 S. 480,
+HH2026_T1 S. 483, S. 465). Im Ist kostete ein Teilnehmer 49,53 EUR, 46,03 EUR und 63,76 EUR, eine Kursstunde 25,03 EUR,
+26,32 EUR und 33,55 EUR [R]. Der Plan 2027 senkt die Mengen auf das Ist-Niveau (5.300 Teilnehmer, 10.000 Stunden), setzt
+aber 539 TEUR Zuschussbedarf an; das ergibt 101,75 EUR je Teilnehmer und 53,93 EUR je Kursstunde, rund 60 % mehr als im Ist
+2025 [R]. Gegenbewegung: Die Entgelte je Teilnehmer sind stabil (31,31 EUR bis 37,31 EUR).
+
+**Plausibilitätsprüfung [R]:** Bis zum Plan 2026 setzte die Verwaltung jedes Jahr 16.000 Kursstunden und 6.500 Teilnehmer
+an; erreicht wurden zuletzt 10.612 Stunden (−34 %) und 5.584 Teilnehmer (−14 %). Erst der Plan 2027 senkt die Mengen.
+Der Zuschussbedarf blieb dagegen in jedem Jahr weit unter dem Ansatz (Abschnitt 2.3). → Frage an die Verwaltung: Warum
+steigt der Zuschuss je Kursstunde im Plan 2027 um rund 60 % gegenüber dem Ist 2025, obwohl die Tarifentgelte sinken
+(S. 466)?
+
+**Ohne Nutzerzahl im Plan:** Für die Sporthallen nennt der Plan nur Bruttogrundfläche und Bewirtschaftungskosten, für die
+Schülerwohnheime keine Belegung, für Kulturförderung, Wirtschaftsförderung, Tourismus und Breitband keine Mengen. Eine
+Normierung je Nutzer ist dort nicht möglich (offener Punkt 6).
 
 ## 3. Ausreißer und besonders hervorzuhebende Kennzahlen
 
@@ -585,8 +633,8 @@ Sicherheit (hoch, mittel, niedrig), eine Methode und einen Beleg; Tabellen in Ab
    unter dem Ansatz (HH2025_T1, HH2026_T1, Seiten in Abschnitt 2). Ob die Folgepläne Gründe nennen, ist noch nicht
    geprüft.
 9. Klinikum: Wie setzen sich die 4,5 Mio. EUR (HH2026_T1 S. 39, 92) zusammen, und wo stehen die nicht ausgezahlten Mittel?
-10. Besucherzählung Burg Querfurt und Bauernmuseum: Zählweise und Anteil Veranstaltungen; Entgelte Bauernmuseum 2025
-    (Abschnitt 2.8).
+10. Besucherzählung Burg Querfurt und Bauernmuseum: Zählweise und Anteil Veranstaltungen; Entgelte Bauernmuseum 2025;
+    Volkshochschule: Zuschuss je Kursstunde im Plan 2027 rund 60 % über dem Ist 2025 (Abschnitt 2.8).
 
 ## 7. Bewertung
 

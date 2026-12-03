@@ -74,3 +74,12 @@ B72,Leistungen des Landes – Umsetzung SGB II (Konto 405200),2027,3919200,EUR,H
 B73,Sonderbedarfs-BEZ Sachsen-Anhalt nach § 11 Abs. 3 FinAusglG (Bund),2027,6732000,EUR,EXT_FINAUSGLG,§ 11 Abs. 3,Fakt (Norm),jährlicher Betrag; Stand Art. 2 G v. 20.11.2026; davon 84 % an kommunale Träger (§ 4 GrSiG LSA)
 B74,Sonderbedarfs-Bundesergänzungszuweisungen und Landesmittel (Konto 405300) Ergebnis,2025,902876.41,EUR,HH2027_T1,765,Fakt,
 B75,Leistungen des Landes – Umsetzung SGB II (Konto 405200) Ergebnis,2025,3981443.36,EUR,HH2027_T1,765,Fakt,
+B76,Kreisumlage gesamt (Finanzplanung Konto 418200),2028,116000000,EUR,HH2027_T1,765,Fakt,
+B77,Kreisumlage gesamt (Finanzplanung Konto 418200),2029,116000000,EUR,HH2027_T1,765,Fakt,
+B78,Kreisumlage gesamt (Finanzplanung Konto 418200),2030,125000000,EUR,HH2027_T1,765,Fakt,
+B79,Schlüsselzuweisungen Landkreis (Finanzplanung Konto 411101),2028,26000000,EUR,HH2027_T1,765,Fakt,
+B80,Schlüsselzuweisungen Landkreis (Finanzplanung Konto 411101),2029,26000000,EUR,HH2027_T1,765,Fakt,
+B81,Schlüsselzuweisungen Landkreis (Finanzplanung Konto 411101),2030,22000000,EUR,HH2027_T1,765,Fakt,
+B82,Kreisumlage Leuna (Plan lt. Stadt Leuna),2028,5150327,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,Vorbericht 4.3
+B83,Kreisumlage Leuna (Plan lt. Stadt Leuna),2029,12335490,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,Vorbericht 4.3
+B84,Kreisumlage Leuna (Plan lt. Stadt Leuna),2030,15718204,EUR,EXT_LEUNA_HHPLAN_2026_27,56,Fakt,Vorbericht 4.3

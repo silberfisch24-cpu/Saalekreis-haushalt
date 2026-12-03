@@ -54,6 +54,22 @@
 - Laut Produktblättern sind alle 17 Produkte „100 % Pflichtaufgabe“ (eigener oder übertragener Wirkungskreis, z. B. S. 644). Nach T5
   sind 36231, 36251, 36311, 36321 „Pflicht im Ob, Umfang gestaltbar“, alle übrigen „Pflicht, kein Spielraum“ [Einstufung T5].
 
+## 1a Rechtlicher Rahmen (knapp, aus `docs/06_RECHTSGRUNDLAGEN.md`, E-014)
+
+Nur was für das Lesen der Zahlen nötig ist. ✔ = Wortlaut von Thread R am amtlichen Text geprüft, ○ = offen; Quellen-IDs siehe 06.
+- **Leistungen mit Rechtsanspruch und Einzelfallbedarf:** HzE § 27 Abs. 1–2 SGB VIII ✔ („Art und Umfang … nach dem erzieherischen
+  Bedarf im Einzelfall“), Eingliederungshilfe § 35a ✔, junge Volljährige § 41 ✔, Inobhutnahme §§ 42, 42a ✔, Kita § 24 ✔ (06, B.1).
+  Die Fallzahl ist damit nicht frei planbar; gestaltbar sind nach 06 vor allem die **Entgelte** (§§ 78a ff. SGB VIII ○) und die
+  Steuerung im Einzelfall. Das passt zur Zerlegung in Abschnitt 2: Mengeneffekt = Bedarf, Preiseffekt = u. a. Entgelte.
+- **Personal:** § 79 Abs. 3 SGB VIII ✔ verlangt eine dem Bedarf entsprechende Zahl von Fachkräften und ein Verfahren zur
+  Personalbemessung (06, B.1/B.8) – Bezug zu Abschnitt 5 (unveränderte Stellen bei steigenden Fallzahlen).
+- **Finanzierung:** Die besondere Ergänzungszuweisung SGB VIII nach **§ 9 FAG** ✔ ist eine Zuweisung für den eigenen Wirkungskreis;
+  über die Verwendung entscheidet der Landkreis, soweit keine Zweckbindung bestimmt ist (§ 6 FAG ✔). Die Beträge der §§ 9–11 FAG
+  gelten nur für 2024–2026; die Planung 2027 beruht laut Vorbericht auf vorläufigen Zahlen, ein Übergangs-FAG ist geplant
+  (HH2027_T1 S. 27; 06, A.2). Der Ansatz 10.459,6 TEUR (S. 765) ist deshalb unsicherer als die Vorjahreswerte [Rechnung aus Fakten].
+- **Kreisumlage:** § 99 Abs. 3 KVG LSA ✔ – Erhebung, „soweit seine sonstigen Erträge … nicht ausreichen“; die Kreisumlage deckt den
+  Bedarf insgesamt, nicht einzelne Aufgaben (Lesart für den Größenvergleich in Abschnitt 4).
+
 ## 2 Hilfearten: Fallzahl × Aufwand je Fall (TABELLEN T3, T4)
 
 **Methode [Rechnung]:** Aus den Grundzahlen der Produktblätter (Fallzahl, Aufwand je Hilfeart) wird der Aufwand je Fall abgeleitet
@@ -199,8 +215,8 @@ Weitere Leistungen im Budget 07 (TABELLEN T3/T4):
 - Nur Vergleichsspalten des Plans 2027 (E-009 Abschnitt 1). Ein Planstand-Vergleich (z. B. Ansatz 2026 lt. Plan 2026 und Nachtrag gegen
   Ansatz 2026 lt. Plan 2027) und Plan-Ist über 2024–2026 folgen in Abschnitt 2 / **Entscheidungsspur** (E-013), sobald Christian die
   Vorjahres-PDFs freigibt (E-007).
-- Rechtliche Einordnung nur, soweit sie der Plan selbst angibt (Rechtsbindungsgrad, Auftragsgrundlage) bzw. T5 eingestuft hat; das
-  Nachschlagewerk `docs/06_RECHTSGRUNDLAGEN.md` (Thread R) liegt noch nicht auf `main` und wird nach dem Merge eingearbeitet.
+- Rechtliche Einordnung nur knapp (Abschnitt 1a) nach `docs/06_RECHTSGRUNDLAGEN.md` (PR #14); mit ○ markierte Normen
+  (u. a. Entgelte §§ 78a ff. SGB VIII, KiFöG LSA, Landeserstattung UMA) sind dort noch nicht am Wortlaut geprüft.
 - Zerlegung je Hilfeart: Verschiebungen zwischen Hilfearten (Mix-Effekt) stecken in den Summen, nicht getrennt.
 
 ## Reproduzierbarkeit

@@ -602,7 +602,8 @@ def bericht(D, tb, pruef_ok):
         mp_th[m["teilhaushalt"]].append(m)
 
     atlas = {"meta": dict(planjahr=Y, planstand=D.ps, dokument_id=D.dok, db_sha256=dbhash,
-                          kennzeichnung="Fakt ohne Zusatz; [R] Rechnung; [E] Einstufung T5; [Muster] Hinweis E-011"),
+                          kennzeichnung="Fakt ohne Zusatz; [R] Rechnung aus Planzahlen; [E] Einstufung T5 (begründete Annahme); [Muster] regelbasierter Hinweis nach E-011, kein Urteil; KI-Einschätzung nur im Feld gesamt.ki_einschaetzung",
+                          belege="S. n = PDF-Seite in dokument_id; abweichende Dokumente werden als '<dokument_id> S. n' ausgewiesen"),
              "gesamt": {}, "teilhaushalt": {}, "amt": {}, "produkt": {}}
 
     for kz, bez in D.TH.items():
@@ -809,7 +810,10 @@ def bericht(D, tb, pruef_ok):
         if m and m.group(1) != dbhash:
             w(f"> ⚠ Die Einschätzung wurde zu DB-Stand {m.group(1)} geschrieben, die DB ist jetzt {dbhash}. Zahlen prüfen.")
             w("")
-        w(re.sub(r"<!--.*?-->", "", txt, flags=re.S).strip())
+        ki_text = re.sub(r"<!--.*?-->", "", txt, flags=re.S).strip()
+        w(ki_text)
+        atlas["gesamt"]["ki_einschaetzung"] = ki_text
+        atlas["gesamt"]["ki_db_sha256"] = m.group(1) if m else None
     else:
         w("(keine Einschätzung hinterlegt)")
     w("")

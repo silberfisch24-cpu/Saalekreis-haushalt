@@ -473,8 +473,9 @@ werden kann. Laut Fußnote der Lesefassung gilt Nr. 2 seit 01.01.2026.
 | Größe | 2027 | Beleg |
 |---|---:|---|
 | Saldo aus laufender Verwaltungstätigkeit (Finanzplan Z. 16) | −29.989.400 EUR | S. 121 |
-| Auszahlungen für Tilgung u. a. (Finanzplan Z. 26) | 3.609.500 EUR | S. 121 |
-| Tilgung laut Vorbericht | 3.300,0 TEUR | S. 37 |
+| Auszahlungen Finanzierungstätigkeit (Finanzplan Z. 26: Tilgung und sonstige) | 3.609.500 EUR | S. 121 |
+| davon Tilgung von Investitionskrediten laut Vorbericht | 3.300,0 TEUR | S. 37 |
+| davon Ausleihungen an den EfA (Konto 795530, Produkt 31211) | 309.500 EUR | `HH2027_ANL2`, S. 1 |
 | Finanzmittelbestand Anfang / Ende 2027 (Z. 29 / 30) | 67.171.299 / 31.676.699 EUR | S. 122 |
 | Finanzmittelbestand Ende 2028 / 2030 | −7.170.900 / −85.128.600 EUR | S. 122 |
 | „Nachrichtlich: Bestand an Liquiditätsreserven“ | 0 (alle Jahre) | S. 122 |
@@ -483,7 +484,8 @@ werden kann. Laut Fußnote der Lesefassung gilt Nr. 2 seit 01.01.2026.
 Begriff laut Plan: Liquiditätsreserven nach § 21 Abs. 2 KomHVO = Kontengruppe 143 und Kontenbereich 18 (`HH2027_T1`, S. 122) ◐;
 KomHVO-Wortlaut nicht geprüft (P-R11).
 
-**Einstufung R:** Nr. 2 ist 2027 aus eigener Kraft verfehlt (der Saldo ist negativ, Lücke rund 33,6 Mio. EUR). Die Ersatzregel
+**Einstufung R:** Nr. 2 ist 2027 aus eigener Kraft verfehlt (der Saldo ist negativ). Maßgeblich ist nur die Tilgung von Investitionskrediten (3.300,0 TEUR), nicht die ganze Z. 26;
+die Lücke beträgt damit rund 33,3 Mio. EUR (29.989,4 + 3.300,0 TEUR). Die Ersatzregel
 „Deckung durch Liquiditätsreserven“ ist 2027 rechnerisch erfüllbar, aber nur, wenn die vorhandenen Finanzmittel einschließlich
 gebundener Mittel als Reserve zählen; das ist offen (P-R11). Ab 2028 ist der Finanzmittelbestand negativ, die Ersatzregel greift
 dann nicht mehr. Die Nachrichtlich-Zeile mit 0 widerspricht dem positiven Finanzmittelbestand; sie ist nicht erläutert.
@@ -494,12 +496,13 @@ dann nicht mehr. Die Nachrichtlich-Zeile mit 0 widerspricht dem positiven Finanz
 (§ 100 Abs. 3); Ausgleich spätestens im fünften Jahr nach dem mittelfristigen Planungszeitraum; Maßnahmen grundsätzlich bindend,
 Beschluss spätestens mit der Haushaltssatzung (§ 100 Abs. 6).
 
-**Fakten (`HH2027_T1`, S. 26):** Defizit Ergebnisplan 2027 35.019,9 TEUR; Rücklagen aus Überschüssen zum 31.12.2026 „etwa 30 Mio.
-EUR“; Verwaltung: Haushaltsausgleich im Ergebnisplan 2027 „zunächst nicht vollständig gesichert“, Ziel Ausgleich im Jahresergebnis
+**Fakten (`HH2027_T1`, S. 26):** Defizit Ergebnisplan 2027 35.019,9 TEUR. Ordentliche Rücklage, voraussichtlicher Stand 31.12.2026
+laut Plan **19.666,1 TEUR** (36.485,6 + 26.950,2 − 5.657,4 − 38.112,3 TEUR, `HH2027_T1`, S. 92); „etwa 30 Mio. EUR“ nur bei der
+erhofften Ergebnisverbesserung 2026 von ca. 10,0 Mio. EUR (S. 26 und S. 92). Beide Werte liegen unter dem Defizit. Verwaltung: Haushaltsausgleich im Ergebnisplan 2027 „zunächst nicht vollständig gesichert“, Ziel Ausgleich im Jahresergebnis
 2027 unter Einsatz der Rücklage. Ein Haushaltskonsolidierungskonzept wurde in Teil I per Textsuche nicht gefunden.
 
 **Einstufung R:** Nach dem Wortlaut spricht viel für eine Pflicht zum Konsolidierungskonzept schon für 2027, weil der Ausgleich nach
-Nr. 1 „in Planung“ mit den angegebenen Rücklagen nicht erreicht wird. Spätestens ab 2028 folgt die Pflicht zusätzlich aus Nr. 2
+Nr. 1 „in Planung“ weder mit der geplanten (19,7 Mio. EUR) noch mit der erhofften Rücklage (ca. 30 Mio. EUR) erreicht wird. Spätestens ab 2028 folgt die Pflicht zusätzlich aus Nr. 2
 (siehe 5.1). § 100 Abs. 5 (Zahlungsfähigkeit nur über der Grenze des § 110 Abs. 3) greift nach den Planzahlen knapp nicht: Ein
-Fünftel der Einzahlungen aus laufender Verwaltungstätigkeit 2027 (465.501.400 EUR, Finanzplan Z. 8, S. 121) sind rund 93,1 Mio. EUR,
-der tiefste Finanzmittelbestand liegt bei −85,1 Mio. EUR (2030). Erlasse der Kommunalaufsicht zur Auslegung: nicht geprüft (P-R10).
+Fünftel der Einzahlungen aus laufender Verwaltungstätigkeit 2030 (473.455.000 EUR, Finanzplan Z. 8, S. 121) sind rund 94,7 Mio. EUR;
+der Finanzmittelbestand Ende 2030 liegt bei −85,1 Mio. EUR (S. 122), also rund 9,6 Mio. EUR unter der Grenze. Erlasse der Kommunalaufsicht zur Auslegung: nicht geprüft (P-R10).

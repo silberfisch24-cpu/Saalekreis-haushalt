@@ -50,3 +50,19 @@ OK  Faktencheck-Zitat Produkt 36332 HH2027_T1 S. 81
 OK  Faktencheck-Zitat Produkt 42111 HH2027_T1 S. 57
 OK  Faktencheck-Zitat Produkt 53711 HH2027_T1 S. 89
 OK  Faktencheck-Zitat Produkt 54711 HH2027_T1 S. 69
+OK  HH2025_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2023: -1,232,562.31 / -1,232,562.31 / -1,232,562.31
+OK  HH2025_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2024: -2,111,200.00 / -2,111,200.00 / -2,111,200.00
+OK  HH2025_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2025: 17,166,700.00 / 17,166,700.00 / 17,166,700.00
+OK  HH2025_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2026: -28,274,300.00 / -28,274,300.00 / -28,274,300.00
+OK  HH2025_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2027: -15,843,700.00 / -15,843,700.00 / -15,843,700.00
+OK  HH2025_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2028: -23,233,600.00 / -23,233,600.00 / -23,233,600.00
+OK  Produkte HH 2027 im HH 2025 vorhanden: 145 von 147 (fehlen, erst ab 2026 geplant: 11115, 36363)
+HINWEIS Produkte nur im HH 2025: 21623 (Ergebnis 2023: -325,535.75), 31332 (Ergebnis 2023: -4,852.68), 31352 (Ergebnis 2023: -3,859.40), 31551 (Ergebnis 2023: -4,276.86), 31552 (Ergebnis 2023: -9,878.90)
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2024: 5,481,490.00 / 5,481,490.00 / 5,481,490.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2025: 11,501,800.00 / 11,501,800.00 / 11,501,800.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2026: -35,456,100.00 / -35,456,100.00 / -35,456,100.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2027: -39,688,600.00 / -39,688,600.00 / -39,688,600.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2028: -48,645,800.00 / -48,645,800.00 / -48,645,800.00
+OK  HH2026_T1 Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, 2029: -64,066,800.00 / -64,066,800.00 / -64,066,800.00
+OK  Produkte HH 2027 im HH 2026 vorhanden: 147 von 147
+HINWEIS Produkte nur im HH 2026: 31332 (Ergebnis 2024: 6,037.80), 31352 (Ergebnis 2024: 2,307.71)

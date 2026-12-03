@@ -343,7 +343,7 @@ def muster_produkte(D):
         p = schl.split(".")[0]
         befunde.append(dict(ebene=ebene, schluessel=schl, teilhaushalt=th, muster=muster,
                             text=f"{schl} {D.PM.get(p, {}).get('bez', '')}: {satz}", satz=satz,
-                            betrag_eur=round(betrag_, 2), dokument_id=D.dok, seite=seite))
+                            betrag_eur=round(betrag_, 2), dokument_id=D.dok, seite=seite, jahr=D.Y))
 
     for pnr in D.PRODS:
         th = D.PM.get(pnr, {}).get("th")
@@ -363,14 +363,14 @@ def muster_produkte(D):
                     f"Das Ergebnis {Y} liegt um {betrag(d1)} {'günstiger' if d1 > 0 else 'ungünstiger'} als {Y_VJ}, "
                     f"{n} aber wieder um {betrag(d2)} {'günstiger' if d2 > 0 else 'ungünstiger'}; die Veränderung betrifft "
                     f"nur das Planjahr.", d1, s)
-        # Abstand Ist → Plan (Hinweis auf Planungsgenauigkeit; Planungsfehler erst mit Vorjahresplänen prüfbar)
+        # Abstand Ist → Plan (Hinweis auf Planungsgenauigkeit; gegen das echte Plan-Ist geprüft in muster_vorjahr)
         if e[Y_IST] and relevant(e[Y] - e[Y_IST], e[Y_IST]) and relevant(e[Y_VJ] - e[Y_IST], e[Y_IST]) \
                 and (e[Y] - e[Y_IST] > 0) == (e[Y_VJ] - e[Y_IST] > 0) \
                 and abs(e[Y] - e[Y_IST]) >= SCHWELLE_GROSS:
             add("produkt", pnr, th, "Plan weit vom Ist",
                 f"Beide Ansätze liegen deutlich {'ungünstiger' if e[Y] < e[Y_IST] else 'günstiger'} als das Ist {Y_IST}: "
-                f"Das Ist ergab einen {erg_wort(e[Y_IST])}, geplant sind {Y_VJ} ein {erg_wort(e[Y_VJ])} und {Y} ein "
-                f"{erg_wort(e[Y])}.", e[Y] - e[Y_IST], s)
+                f"Das Ist ergab {erg_np(e[Y_IST], akk=True)}, geplant sind {Y_VJ} {erg_np(e[Y_VJ])} und {Y} "
+                f"{erg_np(e[Y])}.", e[Y] - e[Y_IST], s)
         # schleichende Entwicklung: jedes Jahr ungünstiger, Ist→Ende relevant und > 15 %
         folge = [e[j] for j in D.jahre]
         if all(b < a for a, b in zip(folge, folge[1:])) and e[Y_IST] < 0 and \
@@ -560,7 +560,9 @@ def fipla_satz(D, e, treiber=None):
 
 
 MUSTER_RANG = {"Delle im Vorjahresansatz": 0, "Plan weit vom Ist": 1, "Spitze im Planjahr": 2, "Vorzeichenwechsel": 3,
-               "schleichend": 4, "neu": 5, "weggefallen": 6, "Finanzplanung eingefroren": 7}
+               "schleichend": 4, "neu": 5, "weggefallen": 6, "Finanzplanung eingefroren": 7, "Plan-Ist-Abweichung": 8,
+               "Planverschiebung": 9}
+MUSTER_VJ = ("Plan-Ist-Abweichung", "Planverschiebung")   # aus dem Vorjahresplan; im Text als eigener Satz
 
 
 # Werterhaltung und Wartung (521100, 521101) werden ab dem Planjahr gebündelt geplant (Anlage 2 Erhaltungsaufwand Hochbau,
@@ -623,6 +625,236 @@ def kontext_satz(prods):
     return None
 
 
+# ---------------------------------------------------------------- Vorjahrespläne HH 2025 und HH 2026 (E-007, Nachtschicht B1)
+# HH 2026 (Beschluss, HH2026_T1): Ergebnis 2024, Ansatz 2025 (fortgeschrieben), Finanzplanung 2027–2029.
+# HH 2025 (Beschluss, HH2025_T1): Ergebnis 2023, Ansatz 2024, Finanzplanung 2026–2028.
+# Verglichen wird nur Plan mit Plan bzw. Planspalte „Ergebnis“ mit Planspalte „Ergebnis“; Jahresabschlüsse fließen nicht ein.
+# Aus dem HH 2025 nur Ergebnispläne und Konten (Vorgabe P: Stellen, Anlagen, Kennzahlen, Gemeinden, Vorbericht ungeprüft).
+DB_VJ = ROOT / "db/haushalt_2026.sqlite"
+DB_VVJ = ROOT / "db/haushalt_2025.sqlite"
+
+
+def vj_beleg(D, seiten, Vx=None):
+    Vx = Vx or D.V
+    st = seiten_text(seiten)
+    return f"{Vx.dok} {st}" if st else Vx.dok
+
+
+def hist_werte(D, prods=None, kz=None, gesamt=False):
+    """Ergebnis aus den Vorjahresplänen: Gesamt Z. 22 oder Summe der Produkte Z. 25 in der Zuordnung des Planjahrs.
+    Rückgabe (h, Seiten) für HH Vorjahr und (h2, Seiten2) für HH Vorvorjahr (h2 = None, wenn nicht geladen)."""
+    V, V2 = D.V, getattr(D, "V2", None)
+    if gesamt:
+        return ({j: V.g(22, j) for j in V.jahre}, [V.gs(22)],
+                ({j: V2.g(22, j) for j in V2.jahre} if V2 else None), ([V2.gs(22)] if V2 else []))
+    if kz:   # über die Produkte in der Zuordnung des HH-Planjahrs, damit Umgliederungen den Vergleich nicht verzerren
+        prods = [p for p in D.PRODS if D.PM.get(p, {}).get("th") == kz]
+    h = {j: sum(V.p(p, 25, j) for p in prods) for j in V.jahre}
+    hs = [V.ps_(p) for p in prods if p in V.P]
+    if not V2 or not any(p in V2.P for p in prods):
+        return h, hs, None, []
+    return (h, hs, {j: sum(V2.p(p, 25, j) for p in prods) for j in V2.jahre}, [V2.ps_(p) for p in prods if p in V2.P])
+
+
+def umgliederung_satz(D, kz):
+    """Produkte, die zwischen den Plänen den Teilhaushalt gewechselt haben oder weggefallen sind (für Teilhaushalt kz)."""
+    saetze = []
+    gruppen = defaultdict(list)   # (Produkte, alt, neu) -> Pläne
+    for Vx in [x for x in (getattr(D, "V2", None), D.V) if x]:
+        wechsel = [p for p in D.PRODS if p in Vx.PM and Vx.PM[p]["th"] != D.PM.get(p, {}).get("th")
+                   and kz in (Vx.PM[p]["th"], D.PM.get(p, {}).get("th"))]
+        if wechsel:
+            gruppen[(tuple(wechsel), tuple(sorted({Vx.PM[p]["th"] for p in wechsel})),
+                     tuple(sorted({D.PM[p]["th"] for p in wechsel})))].append(Vx)
+    for (wechsel, alt, neu), plaene in gruppen.items():
+        saetze.append(f"Umgliederung: Die Produkte {', '.join(wechsel)} gehörten im HH {' und '.join(str(x.pj) for x in plaene)} "
+                      f"zum Teilhaushalt {', '.join(alt)}, im HH {D.Y} zum Teilhaushalt {', '.join(neu)} "
+                      f"({'; '.join(vj_beleg(D, [x.ps_(p) for p in wechsel], x) for x in plaene)}; "
+                      f"{seiten_text([D.ps_(p) for p in wechsel])}).")
+    for Vx in [x for x in (getattr(D, "V2", None), D.V) if x]:
+        weg = [p for p in Vx.PRODS if p not in D.P and Vx.PM.get(p, {}).get("th") == kz
+               and abs(Vx.p(p, 25, Vx.Y_IST)) >= SCHWELLE_ABS]
+        for p in weg:
+            v = Vx.p(p, 25, Vx.Y_IST)
+            saetze.append(f"Nicht enthalten ist das Produkt {p} „{Vx.PM[p]['bez']}“, das es im HH {D.Y} nicht mehr gibt "
+                          f"(Ergebnis {Vx.Y_IST}: {erg_wort(v)}; {vj_beleg(D, [Vx.ps_(p)], Vx)}).")
+    if not saetze:
+        return None
+    return " ".join(saetze) + f" Die Vorjahreswerte sind nach der Zuordnung {D.Y} gerechnet [R]."
+
+
+def erg_np(v, akk=False, art=True):
+    """Ergebnis als Nominalgruppe; Beträge unter 500 EUR gelten als ausgeglichen (sonst „Zuschussbedarf von 0 TEUR“)."""
+    if abs(v) < 500:
+        return "ein ausgeglichenes Ergebnis" if art else "ausgeglichen"
+    return (("einen " if akk else "ein ") if art else "") + erg_wort(v)
+
+
+def guenstig(neu, alt):
+    return "günstiger" if neu > alt else "ungünstiger"
+
+
+def hist_saetze(D, e, h, hs, h2=None, hs2=None, kurz_vj=False):
+    """Sätze zur längeren Entwicklung (Ergebnis 2023/2024 bis Ansatz Planjahr), zur Treffsicherheit (Plan-Ist 2024 und 2025),
+    zur wandernden Finanzplanung (FP Planjahr in HH 2025/2026 gegen Ansatz) und zur Vergleichsbasis Vorjahr.
+    Plan-Ist, FP und Basis nur bei Relevanz (E-011)."""
+    V, V2 = D.V, getattr(D, "V2", None)
+    J0, Y_IST, Y_VJ, Y = V.Y_IST, D.Y_IST, D.Y_VJ, D.Y
+    st = vj_beleg(D, hs)
+    st2 = vj_beleg(D, hs2, V2) if V2 and h2 is not None else ""
+    out = []
+    # Reihe der Ergebnisse
+    reihe = []
+    if h2 is not None:
+        reihe.append((V2.Y_IST, h2.get(V2.Y_IST, 0.0), st2))
+    reihe += [(J0, h.get(J0, 0.0), st), (Y_IST, e[Y_IST], None)]
+    a = e[Y]
+    alle_null = max(abs(v) for _, v, _ in reihe) < 500 and abs(a) < 500
+    j_erst = reihe[0][0]
+    while len(reihe) > 1 and abs(reihe[0][1]) < 500:   # Reihe beginnt mit dem ersten Jahr, in dem es ein Ergebnis gibt
+        reihe.pop(0)
+    jb, vb, _ = reihe[0]
+    werte = [v for _, v, _ in reihe] + [a]
+    if alle_null:
+        out.append(f"Das Ergebnis ist wie {j_erst}–{Y_IST} ausgeglichen ({st2 + '; ' if st2 else ''}{st}).")
+    elif all(v <= 0 for v in werte) or all(v > 0 for v in werte):
+        wort = "Zuschussbedarf" if a <= 0 else "Überschuss"
+        n = lambda v: -v if wort == "Zuschussbedarf" else v
+        teile = [f"{j} {betrag(n(v))}" + (f" ({b})" if b else "") for j, v, b in reihe]
+        if len(reihe) == 1:
+            out.append(f"Ein Ergebnis gibt es erst ab {jb} ({betrag(n(vb))}); der Ansatz {Y} liegt "
+                       + (f"um {betrag(n(a) - n(vb))} {'darüber' if n(a) > n(vb) else 'darunter'} [R]." if relevant(a - vb, vb)
+                          else "etwa auf diesem Niveau."))
+        elif relevant(a - vb, vb):
+            out.append(f"Über die Jahre {'wächst' if n(a) > n(vb) else 'sinkt'} der {wort}: Im Ergebnis betrug er "
+                       + ", ".join(teile[:-1]) + f" und {teile[-1]}; der Ansatz {Y} liegt um {betrag(n(a) - n(vb))} "
+                       f"{'über' if n(a) > n(vb) else 'unter'} dem Wert von {jb} ({'+' if n(a) > n(vb) else '−'}"
+                       f"{proz(n(a), n(vb))}) [R].")
+        else:
+            out.append(f"Über die Jahre bleibt der {wort} etwa auf dem Niveau des Ergebnisses {jb} (Ergebnis "
+                       + ", ".join(teile[:-1]) + f" und {teile[-1]}; Ansatz {Y}: {betrag(n(a))}).")
+    else:
+        out.append("Über die Jahre: " + "; ".join(f"Ergebnis {j} {erg_np(v, art=False)}" + (f" ({b})" if b else "")
+                                                  for j, v, b in reihe) + f"; geplant ist {Y} {erg_np(a)}.")
+    # Treffsicherheit: Plan-Ist der beiden letzten Ergebnisjahre
+    pi = []
+    if h2 is not None:
+        a24, i24 = h2.get(J0, 0.0), h.get(J0, 0.0)
+        if relevant(i24 - a24, a24):
+            pi.append((J0, i24 - a24, f"der HH {V2.pj} hatte {erg_np(a24, akk=True)} angesetzt ({st2}), das Ergebnis laut "
+                                       f"HH {V.pj} ist {erg_np(i24)}"))
+    a25, i25 = h.get(Y_IST, 0.0), e[Y_IST]
+    if relevant(i25 - a25, a25):
+        pi.append((Y_IST, i25 - a25, f"der HH {V.pj} hatte {erg_np(a25, akk=True)} angesetzt ({st}), das Ergebnis laut "
+                                     f"HH {Y} ist {erg_np(i25)}"))
+    if pi:
+        s = "Treffsicherheit der Planung [R]: " + " ".join(
+            f"{j} fiel das Ergebnis um {betrag(d)} {'günstiger' if d > 0 else 'ungünstiger'} aus als geplant; {t}."
+            for j, d, t in pi)
+        if len(pi) == 2 and (pi[0][1] > 0) == (pi[1][1] > 0):
+            s += f" In beiden Jahren war das Ergebnis {'günstiger' if pi[0][1] > 0 else 'ungünstiger'} als geplant."
+        out.append(s)
+    # Wandernde Finanzplanung für das Planjahr
+    f27 = h.get(Y, 0.0)
+    f27b = h2.get(Y) if h2 is not None else None
+    if relevant(a - f27, f27) or (f27b is not None and relevant(a - f27b, f27b)):
+        s = f"Planverschiebung [R]: Für {Y} sah die Finanzplanung "
+        if f27b is not None:
+            s += f"im HH {V2.pj} {erg_np(f27b, akk=True)} vor ({st2}), im HH {V.pj} {erg_np(f27, akk=True)} ({st})"
+        else:
+            s += f"im HH {V.pj} {erg_np(f27, akk=True)} vor ({st})"
+        s += f"; der Ansatz {Y} fällt um {betrag(a - f27)} {guenstig(a, f27)} aus als zuletzt geplant."
+        out.append(s)
+    a26 = h.get(Y_VJ, 0.0)
+    if not kurz_vj and relevant(e[Y_VJ] - a26, a26):
+        out.append(f"Vergleichsbasis: Der Ansatz {Y_VJ} lautet im HH {Y} auf {erg_np(e[Y_VJ], akk=True)}; beschlossen war im "
+                   f"HH {V.pj} {erg_np(a26)} ({st}).")
+    return out
+
+
+def muster_vorjahr(D, MP):
+    """Plan-Ist 2025 und Planverschiebung 2027 je Produkt als Muster (≥ 250 TEUR); prüft „Plan weit vom Ist“ gegen das echte Plan-Ist."""
+    V = D.V
+    Y_IST, Y = D.Y_IST, D.Y
+    for m in MP:
+        if m["muster"] != "Plan weit vom Ist":
+            continue
+        p = m["schluessel"]
+        a25, i25 = V.p(p, 25, Y_IST), D.p(p, 25, Y_IST)
+        a27 = D.p(p, 25, Y)
+        st = vj_beleg(D, [V.ps_(p)])
+        if relevant(i25 - a25, a25) and (a25 < i25) == (a27 < i25) and abs(i25 - a25) >= 0.2 * abs(i25 - a27):
+            m["planist"] = "wiederholt"
+            V2, J0 = D.V2, V.Y_IST
+            a24, i24 = V2.p(p, 25, J0), V.p(p, 25, J0)
+            auch24 = relevant(i24 - a24, a24) and (a24 < i24) == (a25 < i25)
+            m["planist24"] = auch24
+            m["satz"] = (m["satz"] + f" Der Plan-Ist-Vergleich {Y_IST} zeigt dasselbe: Schon der Ansatz {Y_IST} lag um "
+                         f"{betrag(i25 - a25)} {guenstig(a25, i25)} als das Ergebnis ({st})"
+                         + (f", {J0} um {betrag(i24 - a24)} ({vj_beleg(D, [V2.ps_(p)], V2)})" if auch24 else "") + " [R].")
+        else:
+            m["planist"] = "neu"
+            m["satz"] = (m["satz"] + f" Der Ansatz {Y_IST} lag dagegen "
+                         + (f"nahe am Ergebnis ({erg_np(a25, art=False)}; {st}); " if not relevant(i25 - a25, a25) else
+                            f"um {betrag(i25 - a25)} {guenstig(a25, i25)} als das Ergebnis ({st}); ")
+                         + f"der Abstand entsteht erst mit den Ansätzen ab {D.Y_VJ} [R].")
+    neu = []
+    V2, J0 = D.V2, V.Y_IST
+    for p in D.PRODS:
+        if p not in V.P:
+            continue
+        th = D.PM.get(p, {}).get("th")
+        st = vj_beleg(D, [V.ps_(p)])
+        if p in V2.P:
+            a24, i24 = V2.p(p, 25, J0), V.p(p, 25, J0)
+            if relevant(i24 - a24, a24) and abs(i24 - a24) >= SCHWELLE_GROSS:
+                neu.append(dict(ebene="produkt", schluessel=p, teilhaushalt=th, muster="Plan-Ist-Abweichung",
+                                text="", satz=(f"Das Ergebnis {J0} fiel um {betrag(i24 - a24)} {guenstig(i24, a24)} aus als im "
+                                               f"HH {V2.pj} angesetzt ({erg_np(a24, art=False)} geplant, "
+                                               f"{erg_np(i24, art=False)} erreicht; {vj_beleg(D, [V2.ps_(p)], V2)}; {st})."),
+                                betrag_eur=round(i24 - a24, 2), dokument_id=V2.dok, seite=V2.ps_(p), jahr=J0))
+        a25, i25 = V.p(p, 25, Y_IST), D.p(p, 25, Y_IST)
+        if relevant(i25 - a25, a25) and abs(i25 - a25) >= SCHWELLE_GROSS:
+            neu.append(dict(ebene="produkt", schluessel=p, teilhaushalt=th, muster="Plan-Ist-Abweichung",
+                            text="", satz=(f"Das Ergebnis {Y_IST} fiel um {betrag(i25 - a25)} {guenstig(i25, a25)} aus als im "
+                                           f"HH {V.pj} angesetzt ({erg_np(a25, art=False)} geplant, {erg_np(i25, art=False)} erreicht; {st})."),
+                            betrag_eur=round(i25 - a25, 2), dokument_id=V.dok, seite=V.ps_(p), jahr=Y_IST))
+        f27, a27 = V.p(p, 25, Y), D.p(p, 25, Y)
+        if relevant(a27 - f27, f27) and abs(a27 - f27) >= SCHWELLE_GROSS:
+            neu.append(dict(ebene="produkt", schluessel=p, teilhaushalt=th, muster="Planverschiebung",
+                            text="", satz=(f"Der Ansatz {Y} fällt um {betrag(a27 - f27)} {guenstig(a27, f27)} aus als die "
+                                           f"Finanzplanung im HH {V.pj} ({erg_np(f27, art=False)}; {st})."),
+                            betrag_eur=round(a27 - f27, 2), dokument_id=V.dok, seite=V.ps_(p), jahr=Y))
+    for m in neu:
+        m["text"] = f"{m['schluessel']} {D.PM.get(m['schluessel'], {}).get('bez', '')}: {m['satz']}"
+    MP.extend(neu)
+    return MP
+
+
+def pruefungen_vj(D):
+    """Vorjahrespläne in sich stimmig: Summe Teilhaushalte = Summe Produkte = Gesamt Z. 22, alle Jahre; Produktabdeckung."""
+    out, ok = [], True
+    for V in (D.V2, D.V):
+        for j in V.jahre:
+            sg = V.g(22, j)
+            sb = sum(V.b(kz, 25, j) for kz in V.TH)
+            sp = sum(V.p(p, 25, j) for p in V.PRODS)
+            stimmt = abs(sb - sg) < 1 and abs(sp - sg) < 1
+            ok &= stimmt
+            out.append(f"{'OK ' if stimmt else 'ABW'} {V.dok} Summe Teilhaushalte/Produkte Z.25 = Gesamt Z.22, {j}: "
+                       f"{sb:,.2f} / {sp:,.2f} / {sg:,.2f}")
+        fehlt = [p for p in D.PRODS if p not in V.P]
+        neu_ok = all(abs(D.V.p(p, 25, D.V.Y_IST)) < 1 for p in fehlt)   # fehlende Produkte müssen im Ergebnis 2024 leer sein
+        ok &= neu_ok
+        out.append(f"{'OK ' if neu_ok else 'ABW'} Produkte HH {D.Y} im HH {V.pj} vorhanden: {len(D.PRODS) - len(fehlt)} von "
+                   f"{len(D.PRODS)}" + (f" (fehlen, erst ab {V.pj + 1} geplant: {', '.join(fehlt)})" if fehlt else ""))
+        weg = [p for p in V.PRODS if p not in D.P]
+        if weg:
+            out.append(f"HINWEIS Produkte nur im HH {V.pj}: " + ", ".join(
+                f"{p} (Ergebnis {V.Y_IST}: {V.p(p, 25, V.Y_IST):,.2f})" for p in weg))
+    return ok, out
+
+
 def produkt_text(D, p, MP):
     """Analysetext für ein Produkt (2–5 Sätze) und Kerntabelle darunter."""
     Y_IST, Y_VJ, Y, Y_END = D.Y_IST, D.Y_VJ, D.Y, D.Y_END
@@ -647,7 +879,10 @@ def produkt_text(D, p, MP):
     dz = e[Y_END] - e[Y]
     tr = next((phrase_s(x) for x in eff_end if (x["wirkung"] > 0) == (dz > 0) and abs(x["wirkung"]) >= 0.4 * abs(dz)), None)
     saetze.append(fipla_satz(D, e, tr if relevant(dz, e[Y]) else None))
-    ms = [m for m in MP if m["schluessel"] == p or m["schluessel"].startswith(p + ".")]
+    H = hist_werte(D, [p])
+    saetze += hist_saetze(D, e, *H)
+    ms_alle = [m for m in MP if m["schluessel"] == p or m["schluessel"].startswith(p + ".")]
+    ms = [m for m in ms_alle if m["muster"] not in MUSTER_VJ]   # Plan-Ist/Planverschiebung stehen schon im Text
     if ms:
         m = sorted(ms, key=lambda m: (MUSTER_RANG.get(m["muster"], 9), -abs(m["betrag_eur"])))[0]
         weitere = sorted({x["muster"] for x in ms} - {m["muster"]})
@@ -655,14 +890,18 @@ def produkt_text(D, p, MP):
     aa = D.AA.get(p)
     if aa:
         saetze.append(f"Einstufung T5: {aa[1]} [E].")
-    tab = [f"| TEUR | {Y_IST} Ist | {Y_VJ} | {Y} | {Y_END} |", "|---|---:|---:|---:|---:|"]
+    V, V2, J0 = D.V, D.V2, D.V.Y_IST
+    tab = [f"| TEUR | {V2.Y_IST} Ist | {J0} Plan | {J0} Ist | {Y_IST} Plan | {Y_IST} Ist | {Y_VJ} | {Y} | {Y_END} |",
+           "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for z, n in ((9, "Erträge (Z. 9)"), (17, "Aufwendungen (Z. 17)"), (25, "Ergebnis (Z. 25)")):
-        tab.append(f"| {n} | " + " | ".join(teur(D.p(p, z, j)) for j in (Y_IST, Y_VJ, Y, Y_END)) + " |")
-    tab.append(f"\nBeleg: Teilergebnisplan {S(s)}.")
-    return " ".join(saetze), "\n".join(tab), rel, [m["muster"] for m in ms if m["ebene"] == "produkt"]
+        tab.append(f"| {n} | {teur(V2.p(p, z, V2.Y_IST))} | {teur(V2.p(p, z, J0))} | {teur(V.p(p, z, J0))} | "
+                   f"{teur(V.p(p, z, Y_IST))} | " + " | ".join(teur(D.p(p, z, j)) for j in (Y_IST, Y_VJ, Y, Y_END)) + " |")
+    tab.append(f"\nBeleg: Teilergebnisplan {S(s)}; {J0} Ist und {Y_IST} Plan aus dem HH {V.pj} ({vj_beleg(D, H[1])}); "
+               f"{V2.Y_IST} Ist und {J0} Plan aus dem HH {V2.pj} ({vj_beleg(D, H[3], V2)}).")
+    return " ".join(saetze), "\n".join(tab), rel, [m["muster"] for m in ms_alle if m["ebene"] == "produkt"]
 
 
-def mengen_text(D, prods, subjekt, seiten_kern, MP):
+def mengen_text(D, prods, subjekt, seiten_kern, MP, hist=None):
     """Analysetext für eine Produktmenge (Amt oder Teilhaushalt)."""
     Y_IST, Y_VJ, Y, Y_END = D.Y_IST, D.Y_VJ, D.Y, D.Y_END
     e = {j: sum(D.p(p, 25, j) for p in prods) for j in D.jahre}
@@ -721,8 +960,10 @@ def mengen_text(D, prods, subjekt, seiten_kern, MP):
                   + (f", {phrase(g, mit_betrag=False)}" if g and abs(g['wirkung']) >= 0.5 * abs(dp) else "")
                   + f", {S(D.ps_(p))})")
     saetze.append(fipla_satz(D, e, tr))
+    if hist:
+        saetze += hist_saetze(D, e, *hist)
     # Auffälligkeit
-    ms = [m for m in MP if m["schluessel"].split(".")[0] in prods]
+    ms = [m for m in MP if m["schluessel"].split(".")[0] in prods and m["muster"] not in MUSTER_VJ]
     if ms:
         delle = [m for m in ms if m["muster"] == "Delle im Vorjahresansatz"]
         if len(delle) >= 2:
@@ -732,13 +973,18 @@ def mengen_text(D, prods, subjekt, seiten_kern, MP):
                           f"auf das Niveau des Ist [R]." + (f" {kontext_satz(prods)}" if kontext_satz(prods) else ""))
         else:
             m = sorted(ms, key=lambda m: (MUSTER_RANG.get(m["muster"], 9), -abs(m["betrag_eur"])))[0]
-            saetze.append(f"Auffällig [Muster] bei {pname(D, m['schluessel'].split('.')[0])}: {m['satz'][:-1]} (S. {m['seite']}).")
+            sz = m["satz"][:-1]
+            rz = " [R]" if sz.endswith(" [R]") else ""
+            saetze.append(f"Auffällig [Muster] bei {pname(D, m['schluessel'].split('.')[0])}: {sz[:len(sz) - len(rz)]} "
+                          f"(S. {m['seite']}){rz}.")
     return " ".join(saetze), e
 
 
 def produkt_tabelle(D, prods, MP, nur_relevant=False, max_n=None):
-    Y_VJ, Y, Y_END = D.Y_VJ, D.Y, D.Y_END
-    zeilen = [f"| Produkt | {Y_VJ} | {Y} | Veränderung | {Y_END} | Hinweis | Beleg |", "|---|---:|---:|---:|---:|---|---|"]
+    Y_VJ, Y, Y_END, J0 = D.Y_VJ, D.Y, D.Y_END, D.V.Y_IST
+    J00 = D.V2.Y_IST
+    zeilen = [f"| Produkt | {J00} Ist | {J0} Ist | {Y_VJ} | {Y} | Veränderung | {Y_END} | Hinweis | Beleg |",
+              "|---|---:|---:|---:|---:|---:|---:|---|---|"]
     n = 0
     for p in sorted(prods, key=lambda p: -abs(D.p(p, 25, Y) - D.p(p, 25, Y_VJ))):
         a0, a1 = D.p(p, 25, Y_VJ), D.p(p, 25, Y)
@@ -748,13 +994,14 @@ def produkt_tabelle(D, prods, MP, nur_relevant=False, max_n=None):
         n += 1
         if max_n and n > max_n:
             break
-        ms = sorted({m["muster"] for m in MP if m["ebene"] == "produkt" and m["schluessel"] == p})
+        ms = sorted({m["muster"] for m in MP if m["ebene"] == "produkt" and m["schluessel"] == p}, key=lambda x: MUSTER_RANG.get(x, 9))
         name = pname(D, p)
-        zeilen.append(f"| {'**' + name + '**' if rel else name} | {teur(a0)} | {teur(a1)} | {teur(a1 - a0, vz=True)} | "
+        zeilen.append(f"| {'**' + name + '**' if rel else name} | {teur(D.V2.p(p, 25, J00))} | {teur(D.V.p(p, 25, J0))} | {teur(a0)} | {teur(a1)} | {teur(a1 - a0, vz=True)} | "
                       f"{teur(D.p(p, 25, Y_END))} | {', '.join(ms) if ms else ('relevant' if rel else '')} | {S(D.ps_(p))} |")
     if len(zeilen) == 2:
         return ""
-    return ("Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011.\n\n" + "\n".join(zeilen))
+    return (f"Ergebnis Z. 25 in TEUR (negativ = Zuschussbedarf); fett = Veränderung relevant nach E-011; {J00} Ist aus dem "
+            f"HH {D.V2.pj} ({D.V2.dok}), {J0} Ist aus dem HH {D.V.pj} ({D.V.dok}).\n\n" + "\n".join(zeilen))
 
 
 # ---------------------------------------------------------------- Faktencheck: Aussagen der Verwaltung gegen die Planzahlen
@@ -1080,19 +1327,20 @@ def querbudget_texte(D, tb):
             teile.append("Zugeordnet sind " + ", ".join(f"{D.PM.get(p, {}).get('bez', '')} ({p}, {S(D.ps_(p))})"
                                                        for (p,) in prods) + ".")
         # Vorbericht: Abschnitt „Querbudget 99-n“ mit Zeile „Budget - Zuschuss/Überschuss Ist Vj-1, Plan Vj, Plan Pj“
-        fund = None
-        for (dok, sx), t in sorted(D.seiten.items(), key=lambda x: x[0][1]):
-            if sx > 125:
-                continue
-            nt = norm(t)
-            i = nt.find(f"{kz} ")
-            j = nt.find("Querbudget " + kz)
-            if j < 0:
-                continue
-            m = RE_QB_BETRAG.search(nt, j)
-            if m:
-                fund = (sx, [zahl(m.group(k)) for k in (1, 2, 3)], nt[m.end():m.end() + 400])
-                break
+        def qb_vorbericht(Dx):
+            for (dok, sx), t in sorted(Dx.seiten.items(), key=lambda x: x[0][1]):
+                if sx > 125:
+                    continue
+                nt = norm(t)
+                j = nt.find("Querbudget " + kz)
+                if j < 0:
+                    continue
+                m = RE_QB_BETRAG.search(nt, j)
+                if m:
+                    return (sx, [zahl(m.group(k)) for k in (1, 2, 3)], nt[m.end():m.end() + 400])
+            return None
+        fund = qb_vorbericht(D)
+        fund_vj = qb_vorbericht(D.V) if getattr(D, "V", None) else None
         if fund:
             sx, (a, b, c), rest = fund
             wort = "Zuschuss" if c <= 0 else "Überschuss"
@@ -1102,16 +1350,42 @@ def querbudget_texte(D, tb):
             satz = re.match(r"\s*((?:Der|Das|Die) [^.]*?(?:Querbudget|Budget)[^.]*?[0-9],[0-9] TEUR)", rest)
             if satz:
                 teile.append(f"Vorbericht: „{satz.group(1)}“ (S. {sx}).")
+            if fund_vj:
+                sv, (a0, b0, c0), _ = fund_vj
+                st = f"{D.V.dok} S. {sv}"
+                teile.append(f"Über die Jahre: Der Vorbericht des HH {D.V.pj} nennt für das Ist {D.V.Y_IST} {teur(abs(a0))} TEUR ({st}); "
+                             f"bis zum Ansatz {D.Y} sind das {teur(abs(c) - abs(a0), vz=True)} TEUR ({'+' if abs(c) > abs(a0) else '−'}"
+                             f"{proz(abs(c), abs(a0))}) [R].")
+                if relevant(abs(a) - abs(b0), b0):
+                    teile.append(f"Treffsicherheit der Planung [R]: Für {D.Y_IST} waren im HH {D.V.pj} {teur(abs(b0))} TEUR "
+                                 f"angesetzt ({st}), das Ist lag mit {teur(abs(a))} TEUR um {teur(abs(abs(a) - abs(b0)))} TEUR "
+                                 f"{'darüber' if abs(a) > abs(b0) else 'darunter'}.")
+                if abs(c0 - b) >= 1 and relevant(abs(b) - abs(c0), c0):
+                    teile.append(f"Den Ansatz {D.Y_VJ} nennt der Vorbericht des HH {D.V.pj} mit {teur(abs(c0))} TEUR ({st}), "
+                                 f"der des HH {D.Y} mit {teur(abs(b))} TEUR.")
         elif kz in QB_KONTEN:
             ert, aufw = QB_KONTEN[kz]
-            def summe(praef, j):
-                return sum(D.k(key, j) for key in D.K
+            def summe(Dx, praef, j):
+                return sum(Dx.k(key, j) for key in Dx.K
                            if (key[1] == praef if len(praef) == 6 else key[1].startswith(praef)))
-            e = {j: sum(summe(x, j) for x in ert) - sum(summe(x, j) for x in aufw) for j in D.jahre}
-            vol = {j: sum(summe(x, j) for x in aufw) for j in D.jahre}
+            e = {j: sum(summe(D, x, j) for x in ert) - sum(summe(D, x, j) for x in aufw) for j in D.jahre}
+            vol = {j: sum(summe(D, x, j) for x in aufw) for j in D.jahre}
             teile.append(f"Aus den Sachkonten der Teilergebnispläne nachgerechnet [R] ergibt sich {D.Y} ein Saldo aus Erträgen "
                          f"und Aufwendungen von **{teur(e[D.Y])} TEUR** (Vorjahr {teur(e[D.Y_VJ])} TEUR, {D.Y_END} "
                          f"{teur(e[D.Y_END])} TEUR). Die Aufwendungen betragen {D.Y} {teur(vol[D.Y])} TEUR.")
+            if getattr(D, "V", None):
+                V = D.V
+                ev = {j: sum(summe(V, x, j) for x in ert) - sum(summe(V, x, j) for x in aufw) for j in V.jahre}
+                volv = {j: sum(summe(V, x, j) for x in aufw) for j in V.jahre}
+                st = f"{V.dok}, Sachkonten der Teilergebnispläne"
+                teile.append(f"Über die Jahre [R]: Im Ergebnis {V.Y_IST} betrugen die Aufwendungen {teur(volv[V.Y_IST])} TEUR "
+                             f"({st}), im Ergebnis {D.Y_IST} {teur(vol[D.Y_IST])} TEUR; bis zum Ansatz {D.Y} sind das "
+                             f"{teur(vol[D.Y] - volv[V.Y_IST], vz=True)} TEUR gegenüber {V.Y_IST}.")
+                if relevant(vol[D.Y_IST] - volv[D.Y_IST], volv[D.Y_IST]):
+                    teile.append(f"Treffsicherheit der Planung [R]: Für {D.Y_IST} waren im HH {V.pj} Aufwendungen von "
+                                 f"{teur(volv[D.Y_IST])} TEUR angesetzt, das Ergebnis lag mit {teur(vol[D.Y_IST])} TEUR um "
+                                 f"{teur(abs(vol[D.Y_IST] - volv[D.Y_IST]))} TEUR "
+                                 f"{'darüber' if vol[D.Y_IST] > volv[D.Y_IST] else 'darunter'}.")
             if kz == "99-2" and "TB21" in tb:
                 teile.append(f"Der Vorbericht nennt dieselben Werte als „Nettoabschreibungen inkl. Wertveränderungen“ "
                              f"(S. {tb['TB21']['seite']}).")
@@ -1193,6 +1467,7 @@ def kennzahl_nachrechnung(D):
 # ---------------------------------------------------------------- Bericht
 def bericht(D, tb, pruef_ok):
     Y_IST, Y_VJ, Y, Y_END = D.Y_IST, D.Y_VJ, D.Y, D.Y_END
+    V, J0 = D.V, D.V.Y_IST
     L = []
     w = L.append
     sp = f"{Y_IST} Ergebnis · {Y_VJ} Ansatz · {Y} Ansatz · {Y + 1}–{Y_END} Finanzplanung"
@@ -1202,9 +1477,11 @@ def bericht(D, tb, pruef_ok):
     w("")
     w(f"> **Thread T8** · maschinell erzeugt mit `python3 -I analysen/gesamtbericht/erzeuge_bericht.py` aus "
       f"`db/haushalt.sqlite` (SHA-256 {dbhash}…). Planjahr {Y}, Planstand **{D.ps}** (BV 062/2026, Kreistag 09.12.2026). "
-      f"Vergleichsspalten des Plans: {sp}. Keine Vorjahrespläne (E-007).")
+      f"Vergleichsspalten des Plans: {sp}. Vorjahrespläne (E-007): HH {V.pj} (Planstand {V.ps}, `{V.dok}`) und HH {D.V2.pj} "
+      f"(Planstand {D.V2.ps}, `{D.V2.dok}`, nur Ergebnispläne) für die Ergebnisse {D.V2.Y_IST} und {J0}, Plan-Ist {J0} und "
+      f"{Y_IST} sowie die wandernde Finanzplanung.")
     w(">")
-    w(f"> **Belege:** „S.“ = PDF-Seite in `{D.dok}` (Haushaltsplan Teil I). Beträge in TEUR, wenn nicht anders angegeben. "
+    w(f"> **Belege:** „S.“ = PDF-Seite in `{D.dok}` (Haushaltsplan Teil I); „{V.dok} S.“ bzw. „{D.V2.dok} S.“ = PDF-Seite im HH {V.pj} bzw. {D.V2.pj}. Beträge in TEUR, wenn nicht anders angegeben. "
       "Ergebnis = Zeile 25 des Teilergebnisplans (nach interner Leistungsverrechnung); negativ = Zuschussbedarf.")
     w(">")
     w("> **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 "
@@ -1228,7 +1505,9 @@ def bericht(D, tb, pruef_ok):
     w("## Auf einen Blick")
     w("")
     ew = lambda v: f"{'Überschuss' if v > 0 else 'Fehlbetrag'} von {mio(abs(v))} Mio. EUR"
-    w(f"1. **Defizit in allen Planjahren.** Nach einem {ew(erg[Y_IST])} im Ist {Y_IST} plant der Kreis {Y_VJ} einen "
+    w(f"1. **Defizit in allen Planjahren.** Nach einem {ew(D.V2.g(22, D.V2.Y_IST))} im Ist {D.V2.Y_IST} "
+      f"({vj_beleg(D, [D.V2.gs(22)], D.V2)}), einem {ew(V.g(22, J0))} im Ist {J0} ({vj_beleg(D, [V.gs(22)])}) und einem "
+      f"{ew(erg[Y_IST])} im Ist {Y_IST} plant der Kreis {Y_VJ} einen "
       f"{ew(erg[Y_VJ])}, {Y} einen **{ew(erg[Y])}** und {Y_END} einen {ew(erg[Y_END])} ({S(s_eg)}). "
       f"Von {Y + 1} bis {Y_END} summieren sich die Fehlbeträge auf {mio(abs(kum))} Mio. EUR [R].")
     if "TB04" in tb and "TB05" in tb:
@@ -1256,6 +1535,16 @@ def bericht(D, tb, pruef_ok):
     w(f"6. **Investitionen steigen deutlich.** Die Auszahlungen steigen von {mio(D.f(22, Y_VJ))} Mio. EUR ({Y_VJ}) auf "
       f"**{mio(inv_a)} Mio. EUR** ({Y}) und {Y + 1} auf {mio(D.f(22, Y + 1))} Mio. EUR. {Y} nimmt der Kreis "
       f"{mio(D.f(25, Y))} Mio. EUR Kredit auf und tilgt {mio(D.f(26, Y))} Mio. EUR ({S(D.fs(22))}).")
+    V2 = D.V2
+    a24v, i24v, a25v = V2.g(22, J0), V.g(22, J0), V.g(22, Y_IST)
+    w(f"7. **Ergebnisse besser als geplant, Finanzplanung wandert.** {J0} plante der HH {V2.pj} einen {ew(a24v)} "
+      f"({vj_beleg(D, [V2.gs(22)], V2)}), erreicht wurde ein {ew(i24v)} ({vj_beleg(D, [V.gs(22)])}). {Y_IST} plante der "
+      f"HH {V.pj} einen {ew(a25v)}, der HH {Y} weist ein Ergebnis mit {ew(erg[Y_IST])} aus ({S(s_eg)}), "
+      f"{mio(abs(erg[Y_IST] - a25v))} Mio. EUR {'mehr' if erg[Y_IST] > a25v else 'weniger'} [R]. Für {Y} sah die Finanzplanung "
+      f"im HH {V2.pj} einen {ew(V2.g(22, Y))} vor, im HH {V.pj} einen {ew(V.g(22, Y))}; angesetzt ist jetzt ein {ew(erg[Y])}. "
+      f"Für {Y + 1} sank der geplante Fehlbetrag von {mio(-V.g(22, Y + 1))} (HH {V.pj}) auf {mio(-erg[Y + 1])} Mio. EUR, "
+      f"für {Y + 2} von {mio(-V.g(22, Y + 2))} auf {mio(-erg[Y + 2])} Mio. EUR [R]. Den Ansatz {Y_VJ} hat der 1. Nachtrag von "
+      f"{mio(-V.g(22, Y_VJ))} auf {mio(-erg[Y_VJ])} Mio. EUR Fehlbetrag erhöht (S. 22). Einzelheiten Abschnitt 1.4.")
     L.append("@@KERN_MUSTER@@")
     w("")
 
@@ -1264,16 +1553,19 @@ def bericht(D, tb, pruef_ok):
     w("")
     w(f"### 1.1 Ergebnisplan ({S(D.gs(9))})")
     w("")
-    w(f"| Mio. EUR | {Y_IST} Ist | {Y_VJ} | **{Y}** | {Y_END} | Δ {Y_VJ} zu {Y} | Δ {Y} zu {Y_END} |")
-    w("|---|---:|---:|---:|---:|---:|---:|")
+    w(f"| Mio. EUR | {D.V2.Y_IST} Ist¹ | {J0} Ist¹ | {Y_IST} Ist | {Y_VJ} | **{Y}** | {Y_END} | Δ {Y_VJ} zu {Y} | Δ {Y} zu {Y_END} |")
+    w("|---|---:|---:|---:|---:|---:|---:|---:|---:|")
     for z in (2, 5, 9, 10, 12, 13, 14, 16, 17, 22):
         name = D.G_pos.get(z, "")
         name = {22: "Jahresergebnis", 2: "Zuwendungen und allgemeine Umlagen", 5: "privatrechtl. Entgelte, Kostenerstattungen"}.get(z, name)
         fett = z in (9, 17, 22)
         f_ = (lambda s: f"**{s}**") if fett else (lambda s: s)
-        w(f"| {f_(f'Z. {z} {name}')} | {mio(D.g(z, Y_IST))} | {mio(D.g(z, Y_VJ))} | {f_(mio(D.g(z, Y)))} | {mio(D.g(z, Y_END))} | "
+        w(f"| {f_(f'Z. {z} {name}')} | {mio(D.V2.g(z, D.V2.Y_IST))} | {mio(V.g(z, J0))} | {mio(D.g(z, Y_IST))} | {mio(D.g(z, Y_VJ))} | {f_(mio(D.g(z, Y)))} | {mio(D.g(z, Y_END))} | "
           f"{mio(D.g(z, Y) - D.g(z, Y_VJ), vz=True)} ({pct(D.g(z, Y), D.g(z, Y_VJ))}) | "
           f"{mio(D.g(z, Y_END) - D.g(z, Y), vz=True)} ({pct(D.g(z, Y_END), D.g(z, Y))}) |")
+    w("")
+    w(f"¹ Ergebnis {D.V2.Y_IST} laut HH {D.V2.pj} ({vj_beleg(D, [D.V2.gs(9), D.V2.gs(22)], D.V2)}), Ergebnis {J0} laut HH "
+      f"{V.pj} ({vj_beleg(D, [V.gs(9), V.gs(22)])}); alle anderen Spalten laut HH {Y}.")
     w("")
     # Kennzahlen Gesamt
     a17, a9 = D.g(17, Y), D.g(9, Y)
@@ -1339,18 +1631,100 @@ def bericht(D, tb, pruef_ok):
       f"(S. {tb['TB16']['seite']}).")
     w("")
 
+    # ---------------- 1.4 Plan und Ergebnis im Zeitvergleich (Vorjahrespläne)
+    V2, J00 = D.V2, D.V2.Y_IST
+    w(f"### 1.4 Planung im Zeitvergleich: Plan-Ist {J0}/{Y_IST} und wandernde Finanzplanung [R]")
+    w("")
+    w(f"Verglichen werden die Planspalten dreier Haushalte: HH {V2.pj} ({V2.ps}, {V2.dok}), HH {V.pj} ({V.ps}, {V.dok}) und "
+      f"HH {Y} ({D.ps}, {D.dok}). Das Ergebnis eines Jahres ist die Spalte „Ergebnis des Vorvorjahres“ im zwei Jahre späteren "
+      f"Plan; Jahresabschlüsse sind nicht eingerechnet. Plan-Ist = Ergebnis minus Ansatz, + = günstiger für den Kreishaushalt.")
+    w("")
+    w(f"**Jahresergebnis (Z. 22) in Mio. EUR je Haushaltsplan** – erste Zahl je Zeile = Ergebnis (Ist), danach Ansätze und "
+      f"Finanzplanung:")
+    w("")
+    jahre_all = list(range(J00, D.Y_END + 1))
+    w("| Plan | " + " | ".join(str(j) for j in jahre_all) + " | Beleg |")
+    w("|---|" + "---:|" * len(jahre_all) + "---|")
+    for Dx, beleg in ((V2, vj_beleg(D, [V2.gs(22)], V2)), (V, vj_beleg(D, [V.gs(22)])), (D, f"{D.dok} {S(D.gs(22))}")):
+        zellen = []
+        for j in jahre_all:
+            if j not in Dx.jahre:
+                zellen.append("")
+            else:
+                v = mio(Dx.g(22, j))
+                zellen.append(f"*{v}*" if j == Dx.Y_IST else (f"**{v}**" if j == Dx.Y else v))
+        w(f"| HH {Dx.pj} ({Dx.ps}) | " + " | ".join(zellen) + f" | {beleg} |")
+    w("")
+    w(f"*kursiv* = Ergebnis, **fett** = Ansatz des Planjahrs. Den Ansatz {Y_VJ} im HH {Y} hat der 1. Nachtrag {Y_VJ} gegenüber "
+      f"dem Beschluss um {mio(V.g(22, Y_VJ) - D.g(22, Y_VJ))} Mio. EUR erhöht (S. 22). Den Ansatz {Y_IST} führt der HH {V.pj} "
+      f"mit {mio(V.g(22, Y_IST))} Mio. EUR, beschlossen waren im HH {V2.pj} {mio(V2.g(22, Y_IST))} Mio. EUR.")
+    w("")
+    w(f"| Mio. EUR | {J0} Ansatz (HH {V2.pj}) | {J0} Ergebnis (HH {V.pj}) | Plan-Ist {J0} | {Y_IST} Ansatz (HH {V2.pj}) | "
+      f"{Y_IST} Ansatz (HH {V.pj}) | {Y_IST} Ergebnis (HH {Y}) | Plan-Ist {Y_IST}¹ |")
+    w("|---|---:|---:|---:|---:|---:|---:|---:|")
+    for z, name in ((9, "Erträge (Z. 9)"), (17, "Aufwendungen (Z. 17)"), (22, "Jahresergebnis (Z. 22)")):
+        sg = -1 if z == 17 else 1
+        w(f"| {name} | {mio(V2.g(z, J0))} | {mio(V.g(z, J0))} | {mio((V.g(z, J0) - V2.g(z, J0)) * sg, vz=True)} | "
+          f"{mio(V2.g(z, Y_IST))} | {mio(V.g(z, Y_IST))} | {mio(D.g(z, Y_IST))} | "
+          f"{mio((D.g(z, Y_IST) - V.g(z, Y_IST)) * sg, vz=True)} |")
+    w("")
+    w(f"¹ gegen den Ansatz laut HH {V.pj}. Bei Aufwendungen bedeutet + weniger Aufwand als geplant. Belege: "
+      f"{vj_beleg(D, [V2.gs(9), V2.gs(22)], V2)}; {vj_beleg(D, [V.gs(9), V.gs(22)])}; {D.dok} {S(D.gs(22))}.")
+    w("")
+    d24 = V.g(22, J0) - V2.g(22, J0)
+    d25 = D.g(22, Y_IST) - V.g(22, Y_IST)
+    de9, de17 = D.g(9, Y_IST) - V.g(9, Y_IST), D.g(17, Y_IST) - V.g(17, Y_IST)
+    w(f"Beide Ergebnisjahre fielen {'günstiger' if d24 > 0 and d25 > 0 else 'anders'} aus als geplant: {J0} um "
+      f"{mio(abs(d24))} Mio. EUR, {Y_IST} um {mio(abs(d25))} Mio. EUR. {Y_IST} lagen die Erträge um {mio(abs(de9))} Mio. EUR "
+      f"{'über' if de9 > 0 else 'unter'} und die Aufwendungen um {mio(abs(de17))} Mio. EUR {'über' if de17 > 0 else 'unter'} "
+      f"dem Ansatz [R]. Die Finanzplanung für {Y} hat sich dagegen von Plan zu Plan verschlechtert und dann leicht verbessert: "
+      f"HH {V2.pj} {mio(V2.g(22, Y))}, HH {V.pj} {mio(V.g(22, Y))}, Ansatz {mio(D.g(22, Y))} Mio. EUR [R]."
+      if V2.g(22, Y) > V.g(22, Y) < D.g(22, Y) else
+      f"Beide Ergebnisjahre im Vergleich zum Plan: {J0} {mio(d24, vz=True)} Mio. EUR, {Y_IST} {mio(d25, vz=True)} Mio. EUR [R].")
+    w("")
+    # je Teilhaushalt
+    th_pi = []
+    for kz in D.TH:
+        h, hs, h2, hs2 = hist_werte(D, kz=kz)
+        th_pi.append((kz, h, hs, h2, hs2, h[J0] - h2[J0], D.b(kz, 25, Y_IST) - h[Y_IST], D.b(kz, 25, Y) - h[Y]))
+    top = sorted(th_pi, key=lambda x: -abs(x[5] + x[6]))[:3]
+    w(f"Je Teilhaushalt weichen zusammen über beide Jahre am stärksten " + ", ".join(
+        f"{x[0]} {D.TH[x[0]].split(',')[0]} ({vzb(x[5] + x[6])})" for x in top) + " ab [R].")
+    w("")
+    w(f"| TH | {J00} Ergebnis | Plan-Ist {J0} | Plan-Ist {Y_IST} | {Y} FP HH {V2.pj} | {Y} FP HH {V.pj} | {Y} Ansatz | "
+      f"Verschiebung {Y}² | Beleg |")
+    w("|---|---:|---:|---:|---:|---:|---:|---:|---|")
+    b1 = lambda x: f"**{teur(x, vz=True)}**" if abs(x) >= SCHWELLE_GROSS else teur(x, vz=True)
+    for kz, h, hs, h2, hs2, dpi24, dpi25, dfp in th_pi:
+        w(f"| {kz} {D.TH[kz].split(',')[0][:30]} | {teur(h2[J00])} | {b1(dpi24)} | {b1(dpi25)} | {teur(h2[Y])} | {teur(h[Y])} | "
+          f"{teur(D.b(kz, 25, Y))} | {b1(dfp)} | {V2.dok} {seiten_text(hs2)}; {V.dok} {seiten_text(hs)} |")
+    w("")
+    umg = defaultdict(list)
+    for Vx in (V2, V):
+        for p in D.PRODS:
+            if p in Vx.PM and Vx.PM[p]["th"] != D.PM[p]["th"]:
+                umg[(Vx.PM[p]["th"], D.PM[p]["th"])].append(p)
+    umg_fuss = "".join(f"; {', '.join(sorted(set(ps)))} wechseln von {a_} zu {b_}" for (a_, b_), ps in umg.items())
+    weg = [(Vx, p) for Vx in (V2, V) for p in Vx.PRODS if p not in D.P and abs(Vx.p(p, 25, Vx.Y_IST)) >= SCHWELLE_ABS]
+    umg_fuss += "".join(f"; nicht enthalten: {p} (TH {Vx.PM[p]['th']}, Ergebnis {Vx.Y_IST} {teur(Vx.p(p, 25, Vx.Y_IST))} TEUR, "
+                        f"{vj_beleg(D, [Vx.ps_(p)], Vx)}), im HH {Y} nicht mehr geführt" for Vx, p in weg)
+    w(f"TEUR, Ergebnis Z. 25; fett = Abweichung ≥ 250 TEUR. ² Ansatz {Y} gegen FP im HH {V.pj}. Werte der Vorjahrespläne als "
+      f"Summe der Produkte in der Zuordnung des HH {Y}{umg_fuss}. Die Produkte mit den größten Abweichungen stehen in "
+      f"Abschnitt 3 (Muster „Plan-Ist-Abweichung“ und „Planverschiebung“).")
+    w("")
+
     # ---------------- 2 Teilhaushalte
     VB = vorbericht_aussagen(D)
     w("## 2 Teilhaushalte")
     w("")
-    w(f"| TH | Bezeichnung | {Y_IST} Ist | {Y_VJ} | **{Y}** | {Y_END} | Δ {Y_VJ} zu {Y} | Δ {Y} zu {Y_END} | Inv.-Saldo {Y} | Beleg |")
-    w("|---|---|---:|---:|---:|---:|---:|---:|---:|---|")
+    w(f"| TH | Bezeichnung | {D.V2.Y_IST} Ist | {J0} Ist | {Y_IST} Ist | {Y_VJ} | **{Y}** | {Y_END} | Δ {Y_VJ} zu {Y} | Δ {Y} zu {Y_END} | Inv.-Saldo {Y} | Beleg |")
+    w("|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|")
     for kz, bez in D.TH.items():
         e = {j: D.b(kz, 25, j) for j in D.jahre}
         inv = D.BF[kz].get(("inv", 16), {}).get(Y, (0, None))[0]
-        w(f"| {kz} | {bez[:45]} | {teur(e[Y_IST])} | {teur(e[Y_VJ])} | **{teur(e[Y])}** | {teur(e[Y_END])} | "
+        w(f"| {kz} | {bez[:45]} | {teur(hist_werte(D, kz=kz)[2][D.V2.Y_IST])} | {teur(hist_werte(D, kz=kz)[0][J0])} | {teur(e[Y_IST])} | {teur(e[Y_VJ])} | **{teur(e[Y])}** | {teur(e[Y_END])} | "
           f"{teur(e[Y] - e[Y_VJ], vz=True)} ({pct(e[Y], e[Y_VJ])}) | {teur(e[Y_END] - e[Y], vz=True)} | {teur(inv)} | "
-          f"{S(D.bs(kz))} |")
+          f"{S(D.bs(kz))}; {vj_beleg(D, hist_werte(D, kz=kz)[1])}; {vj_beleg(D, hist_werte(D, kz=kz)[3], D.V2)} |")
     w("")
     w(f"Summe der Teilhaushalte = Jahresergebnis des Gesamtergebnisplans in allen Spalten [R, `out/pruefungen.txt`]. "
       f"Δ-Vorzeichen: + = Verbesserung für den Kreishaushalt. Inv.-Saldo = Saldo Investitionstätigkeit des Teilfinanzplans.")
@@ -1366,7 +1740,7 @@ def bericht(D, tb, pruef_ok):
       "bestätigt sind; alle Faktenchecks stehen im Haushaltsatlas.")
     w("")
 
-    MP = muster_produkte(D)
+    MP = muster_vorjahr(D, muster_produkte(D))
     mp_th = defaultdict(list)
     for m in MP:
         mp_th[m["teilhaushalt"]].append(m)
@@ -1382,7 +1756,9 @@ def bericht(D, tb, pruef_ok):
         s = D.bs(kz)
         prods_th = [p for p in D.PRODS if D.PM.get(p, {}).get("th") == kz]
         T = [f"### 2.{int(kz)} Teilhaushalt {kz} – {bez}", ""]
-        txt_th, _ = mengen_text(D, prods_th, "im Teilhaushalt", [s], MP)
+        txt_th, _ = mengen_text(D, prods_th, "im Teilhaushalt", [s], MP, hist=hist_werte(D, kz=kz))
+        if umgliederung_satz(D, kz):
+            txt_th += " " + umgliederung_satz(D, kz)
         T.append(txt_th)
         amter = [a for a in D.AMT if (a == kz) or a.startswith(kz + "-")]
         # Ämter: Analysetext + Faktencheck
@@ -1392,7 +1768,7 @@ def bericht(D, tb, pruef_ok):
             if not prods:
                 continue
             mehrfach = any(len(D.PROD_AMT[p]) > 1 for p in prods)
-            txt_a, ea = mengen_text(D, prods, "des Amts", [D.ps_(p) for p in prods], MP)
+            txt_a, ea = mengen_text(D, prods, "des Amts", [D.ps_(p) for p in prods], MP, hist=hist_werte(D, prods))
             fc_md, bew, fs = faktencheck(D, a, prods, VBT, VB, mehrfach=mehrfach)
             rc = recht_check(D, a)
             if rc:
@@ -1416,10 +1792,10 @@ def bericht(D, tb, pruef_ok):
             fc_txt = "**Faktencheck:** Zu diesem Teilhaushalt ist keine bezifferte Aussage des Vorberichts erfasst."
         T += ["", fc_txt]
         if amt_bl:
-            T += ["", f"| Amt | Produkte | {Y_VJ} | **{Y}** | Veränderung | {Y_END} | Faktencheck |",
-                  "|---|---:|---:|---:|---:|---:|---|"]
+            T += ["", f"| Amt | Produkte | {D.V2.Y_IST} Ist | {J0} Ist | {Y_VJ} | **{Y}** | Veränderung | {Y_END} | Faktencheck |",
+                  "|---|---:|---:|---:|---:|---:|---:|---:|---|"]
             for a, prods, ea, _, _, bew, mf in amt_bl:
-                T.append(f"| {a} {D.AMT[a][:48]}{' ¹' if mf else ''} | {len(prods)} | {teur(ea[Y_VJ])} | **{teur(ea[Y])}** | "
+                T.append(f"| {a} {D.AMT[a][:48]}{' ¹' if mf else ''} | {len(prods)} | {teur(hist_werte(D, prods)[2][D.V2.Y_IST])} | {teur(hist_werte(D, prods)[0][J0])} | {teur(ea[Y_VJ])} | **{teur(ea[Y])}** | "
                          f"{teur(ea[Y] - ea[Y_VJ], vz=True)} | {teur(ea[Y_END])} | {bew} |")
             if any(x[6] for x in amt_bl):
                 T += ["", "¹ Produkte sind mehreren Ämtern zugeordnet (z. B. Schulen: Bildung und Bildung – Bau); "
@@ -1489,8 +1865,8 @@ def bericht(D, tb, pruef_ok):
         zaehl[m["muster"]][1] += abs(m["betrag_eur"])
     w("## 3 Muster und Auffälligkeiten (E-011) im Überblick")
     w("")
-    w("Regeln (nur innerhalb des Plans " + str(Y) + " prüfbar; „wandernde Finanzplanung“ und echte Planungsfehler brauchen die "
-      "Vorjahrespläne, E-007/E-009 Abschnitt 2):")
+    w(f"Regeln: die ersten acht innerhalb des Plans {Y}; „Plan-Ist-Abweichung“ und „Planverschiebung“ vergleichen mit den "
+      f"HH {D.V2.pj} und {V.pj} (E-007/E-009 Abschnitt 2).")
     w("")
     regeln = {
         "Plan weit vom Ist": f"Produktergebnis: beide Ansätze {Y_VJ} und {Y} weichen relevant und in gleicher Richtung vom Ist {Y_IST} ab, "
@@ -1503,6 +1879,10 @@ def bericht(D, tb, pruef_ok):
         "neu": f"Sachkonto ohne Ansatz {Y_VJ}, mit ≥ 250 TEUR in {Y}",
         "weggefallen": f"Sachkonto mit ≥ 250 TEUR in {Y_VJ}, ohne Ansatz {Y}",
         "Finanzplanung eingefroren": f"Sachkonto ≥ 1 Mio. EUR mit identischem Betrag in allen Finanzplanungsjahren, relevant abweichend von {Y}",
+        "Plan-Ist-Abweichung": f"Produktergebnis {J0} bzw. {Y_IST}: Ansatz im HH {D.V2.pj} bzw. {V.pj} weicht relevant und um "
+                               f"≥ 250 TEUR vom Ergebnis laut HH {V.pj} bzw. {Y} ab (Treffsicherheit der Planung; je Jahr ein Befund)",
+        "Planverschiebung": f"Produktergebnis {Y}: Finanzplanung im HH {V.pj} weicht relevant und um ≥ 250 TEUR vom Ansatz {Y} ab "
+                            f"(wandernde Finanzplanung)",
     }
     w("| Muster | Regel | Anzahl | Volumen TEUR |")
     w("|---|---|---:|---:|")
@@ -1513,7 +1893,38 @@ def bericht(D, tb, pruef_ok):
     w("Volumen = Summe der Beträge je Befund (Veränderung bzw. Ansatz), nicht additiv mit anderen Mustern [R]. "
       "Umschichtungen innerhalb eines Teilhaushalts stehen in Abschnitt 2.")
     w("")
-    kern_muster = (f"7. **Musterprüfung** [Muster]: {len(MP)} regelbasierte Hinweise, u. a. "
+    pw = [m for m in MP if m["muster"] == "Plan weit vom Ist"]
+    if pw:
+        nw = sum(1 for m in pw if m.get("planist") == "wiederholt")
+        w(f"**„Plan weit vom Ist“ gegen das echte Plan-Ist {Y_IST} geprüft** [R]: Bei {nw} von {len(pw)} Produkten lag schon der "
+          f"Ansatz {Y_IST} im HH {V.pj} in derselben Richtung neben dem Ergebnis; der Abstand wiederholt sich also. Bei "
+          f"{len(pw) - nw} Produkten traf der Ansatz {Y_IST} das Ergebnis besser; der Abstand entsteht erst mit den Ansätzen ab "
+          f"{Y_VJ}. Von den wiederholten Fällen lag bei {sum(1 for m in pw if m.get('planist24'))} auch der Ansatz {J0} "
+          f"(HH {D.V2.pj}) in derselben Richtung relevant neben dem Ergebnis. Einzelfälle: " + "; ".join(f"{m['schluessel']} ({'wiederholt' if m.get('planist') == 'wiederholt' else 'neu'})"
+                                               for m in pw) + ".")
+        w("")
+    for name in MUSTER_VJ:
+        lst = sorted((m for m in MP if m["muster"] == name), key=lambda m: -abs(m["betrag_eur"]))
+        if not lst:
+            continue
+        pos = sum(1 for m in lst if m["betrag_eur"] > 0)
+        if name == "Plan-Ist-Abweichung":
+            je = {j: [m for m in lst if m.get("jahr") == j] for j in (J0, Y_IST)}
+            beide = {m["schluessel"] for m in je[J0]} & {m["schluessel"] for m in je[Y_IST]}
+            gl = [p for p in beide if (next(m for m in je[J0] if m["schluessel"] == p)["betrag_eur"] > 0)
+                  == (next(m for m in je[Y_IST] if m["schluessel"] == p)["betrag_eur"] > 0)]
+            w(f"**{name}** ({len(lst)} Befunde: {J0} {len(je[J0])}, davon {sum(1 for m in je[J0] if m['betrag_eur'] > 0)} "
+              f"günstiger als geplant; {Y_IST} {len(je[Y_IST])}, davon {sum(1 for m in je[Y_IST] if m['betrag_eur'] > 0)} "
+              f"günstiger). In beiden Jahren und in derselben Richtung weichen {len(gl)} Produkte ab"
+              + (f": {', '.join(sorted(gl))}" if gl else "") + " [R]. Die größten Abweichungen:")
+        else:
+            w(f"**{name}** ({len(lst)} Produkte; {pos} günstiger, {len(lst) - pos} ungünstiger als die Finanzplanung des "
+              f"HH {V.pj}). Die größten:")
+        w("")
+        for m in lst[:6]:
+            w(f"- {pname(D, m['schluessel'])}: {m['satz']}")
+        w("")
+    kern_muster = (f"8. **Musterprüfung** [Muster]: {len(MP)} regelbasierte Hinweise, u. a. "
                    + ", ".join(f"{zaehl[n][0]} × {n}" for n in regeln if zaehl.get(n, [0])[0]) +
                    " (Abschnitt 3, `out/auffaelligkeiten.csv`).")
 
@@ -1580,8 +1991,12 @@ def bericht(D, tb, pruef_ok):
     w("")
     w(f"- Datenbasis: Tabelle `wert` (Ergebnisplan gesamt/Teilhaushalt/Produkt/Konto, Finanzplan), `budget_produkt`, `kennzahl`, "
       f"`aufgabenart`, Seitentexte `seite`. Keine Zahlen aus anderen Berichten; Verweise dienen nur der Vertiefung.")
-    w(f"- Vergleiche beziehen sich auf die Spalten des Plans {Y}. Ein Plan-Ist-Vergleich desselben Jahres (Ansatz {Y_IST} vs. Ergebnis "
-      f"{Y_IST}) und die Prüfung „wandernde Finanzplanung“ folgen, sobald die Vorjahrespläne freigegeben sind (E-007).")
+    w(f"- Vergleiche beziehen sich auf die Spalten des Plans {Y}. Zusätzlich aus dem HH {V.pj} ({V.ps}, {V.dok}) und dem "
+      f"HH {D.V2.pj} ({D.V2.ps}, {D.V2.dok}): Ergebnisse {D.V2.Y_IST} und {J0}, Plan-Ist {J0} (Ansatz HH {D.V2.pj} gegen "
+      f"Ergebnis HH {V.pj}) und {Y_IST} (Ansatz HH {V.pj} gegen Ergebnis HH {Y}), wandernde Finanzplanung. Aus dem HH {D.V2.pj} "
+      f"nur Ergebnispläne (Vorgabe P: Stellen, Anlagen, Kennzahlen, Gemeinden und Vorbericht noch ungeprüft). Ämter und "
+      f"Teilhaushalte werden in allen Jahren über dieselben Produkte (Zuordnung HH {Y}) summiert. Jahresabschlüsse sind "
+      f"nicht eingerechnet; Ergebnisspalten späterer Pläne können davon abweichen.")
     w("- Faktencheck: Aussagen und Tabellen des Vorberichts (S. 37–93) werden maschinell gelesen. Zwei Produktaussagen ohne "
       "Tabelle (12711 S. 49, 36332 S. 81) sind im Skript wörtlich hinterlegt. Die Kontenabgrenzung der Querbudgets 99-4 "
       "(Konten 521100–521102 der fünf Produkte) und 99-7 (522100, 522110, 522120 in 54211) hat T8 aus den Tabellen S. 42 "
@@ -1604,12 +2019,19 @@ def main():
     a = ap.parse_args()
     con = sqlite3.connect(f"file:{ROOT / 'db/haushalt.sqlite'}?mode=ro", uri=True)
     D = Daten(con, a.planjahr, a.planstand)
+    con_vj = sqlite3.connect(f"file:{DB_VJ}?mode=ro", uri=True)
+    D.V = Daten(con_vj, a.planjahr - 1, "Beschluss")
+    D.V2 = Daten(sqlite3.connect(f"file:{DB_VVJ}?mode=ro", uri=True), a.planjahr - 2, "Beschluss")
     ok, prot, tb = pruefungen(D)
+    ok_vj, prot_vj = pruefungen_vj(D)
+    ok &= ok_vj
+    prot += prot_vj
     md, MP, prod_rows, atlas = bericht(D, tb, ok)
     OUT.mkdir(exist_ok=True)
     (HIER / f"BERICHT_HH{a.planjahr}.md").write_text(md + "\n", encoding="utf-8")
     with open(OUT / "auffaelligkeiten.csv", "w", newline="", encoding="utf-8") as f:
-        wr = csv.DictWriter(f, fieldnames=list(MP[0].keys()) if MP else ["muster"])
+        wr = csv.DictWriter(f, fieldnames=["ebene", "schluessel", "teilhaushalt", "muster", "jahr", "text", "satz", "betrag_eur",
+                                           "dokument_id", "seite"], extrasaction="ignore")
         wr.writeheader()
         wr.writerows(sorted(MP, key=lambda m: (m["teilhaushalt"] or "", m["muster"], -abs(m["betrag_eur"]))))
     with open(OUT / "produkte.csv", "w", newline="", encoding="utf-8") as f:

@@ -1,6 +1,6 @@
 # T8 – Status
 
-**Stand:** 03.12.2026 (Thread „T8 – Textbericht HH 2027 von oben nach unten“, Auftrag vom Koordinator nach Christians Bitte
+**Stand:** 03.12.2026, Nachtschicht (Thread „T8 – Textbericht HH 2027 von oben nach unten“, Auftrag vom Koordinator nach Christians Bitte
 „KI-basierte Auswertung als Text … von oben nach unten“)
 
 ## Auftrag
@@ -33,10 +33,31 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
   und Hinweis bei 24111; § 2 AufnG bei 06-2/31311/31321: Kosten je Person 14.652,85 EUR stimmig, geplante Landeserstattungen
   18.911,7 TEUR liegen 1.361,7 TEUR über Pauschale × 1.300 Personen (teilweise; Übernahme laut Verwaltung offen, S. 64).
 
+- **Nachtschicht 03./04.12. (B1/B2, Checkliste Ü):** Vorjahresplan HH 2026 (Beschluss, `db/haushalt_2026.sqlite`, HH2026_T1)
+  eingebunden. Alle Atlas-Texte (Gesamt, 10 TH, 24 Ämter, 147 Produkte, Querbudgets 99-1/2/3/6/8/9) mit Satz „Über die Jahre“
+  (Ergebnis 2024 bis Ansatz 2027), bei Relevanz „Treffsicherheit der Planung“ (Plan-Ist 2025), „Planverschiebung“ (FP 2027 im
+  HH 2026 gegen Ansatz 2027) und „Vergleichsbasis“ (Ansatz 2026 laut HH 2026 vs. HH 2027). Tabellen mit Spalte 2024 Ist,
+  Produkttabellen zusätzlich 2025 Plan. Neuer Abschnitt 1.4 (Plan-Ist 2025, wandernde Finanzplanung, je Teilhaushalt),
+  „Auf einen Blick“ Nr. 7, neue Muster „Plan-Ist-Abweichung“ (31) und „Planverschiebung“ (38). „Plan weit vom Ist“ gegen das
+  echte Plan-Ist geprüft: 19 von 34 wiederholt (Ansatz 2025 lag schon ≥ 20 % des heutigen Abstands daneben). Teilhaushalte
+  werden über die Produktzuordnung 2027 summiert (Musikschulen 26311–26313 wechseln von TH 04 zu 05). Neue Prüfungen:
+  HH 2026 Summe TH = Summe Produkte = Gesamt Z.22, alle Jahre grün; 147/147 Produkte vorhanden. KI-Einschätzung Nr. 3 aktualisiert.
+- **Nachtschicht, Teil 2 (nach T2 #102):** HH 2025 (Beschluss, `db/haushalt_2025.sqlite`, HH2025_T1, nur Ergebnispläne laut
+  Vorgabe P) eingebunden: Reihe Ergebnis 2023 bis FP 2030, Plan-Ist 2024 (Ansatz HH 2025 gegen Ergebnis HH 2026), FP 2027 aus
+  HH 2025 und 2026. Abschnitt 1.4 mit Dreieck „wandernde Finanzplanung“ (Z. 22 je Plan), Plan-Ist 2024/2025 gesamt und je TH.
+  Muster „Plan-Ist-Abweichung“ jetzt je Jahr (2024: 26, 2025: 31; 11 Produkte in beiden Jahren gleichgerichtet).
+  Umgliederungen 11163/11164 (01→02), 12211/12212/12271 (03→02), 26311–26313 (04→05); 21623 (nur 2023, −325,5 TEUR) als
+  „nicht enthalten“ ausgewiesen. Gegenprobe gegen T2 `plan_ist.csv`/`fp_wandernd.csv`: 292 Plan-Ist- und 147 FP-Werte identisch.
+- **Nicht lösbar (Nachtschicht):** Querbudgets 99-4, 99-5, 99-7 ohne Zeitreihe, weil schon für 2027 keine Ergebniszeile/Kontenabgrenzung im
+  Generator vorliegt. Produkte 31332 und 31352 gibt es nur im HH 2026 (Ergebnis 2024 6,0 bzw. 2,3 TEUR, danach 0) – unerheblich.
+  Der 1. Nachtrag 2026 liegt nicht als Planebene in der DB; nur Gesamt (S. 22: Defizit 2026 +2.656,2 TEUR auf 38.112,3 TEUR) ist belegt.
+
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
 - BEF-T8-01 S. 35: Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle derselben Seite und S. 122: −85.128,6 TEUR
 - BEF-T8-02 S. 742 (54211): Kennzahl „Unterhaltung pro Straßenkilometer“ 2027 gedruckt −163.224,96 €, Grundzahlen ergeben −13.224,96 €
 - BEF-T8-03 S. 399 (21622): Klassenstärke 2026 gedruckt 36,34 (= Wert „Bewirtschaftungskosten je qm“), Schüler/Klassen = 24,05
+- BEF-T8-05 Querbudget 99-1: Ansatz 2026 Aufwendungen 79.752,5 TEUR im Vorbericht HH 2026 (HH2026_T1 S. 33), 78.752,5 TEUR im
+  Vorbericht HH 2027 (S. 37); Zuschuss 77.125,4 vs. 76.125,4 TEUR – genau 1,0 Mio. EUR, Ursache (Nachtrag?) nicht belegt
 - BEF-T8-04 Schul-Produktblätter: Kennzahlen 2026 passen in mehreren Schulen nicht zu den eigenen Grundzahlen 2026
   (`out/kennzahlen_nachrechnung.csv`); 21615/21616/21619 mit identischen Werten 2026 (S. 383, 387, 390)
 
@@ -45,7 +66,7 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
 ## Nächster Schritt
 - Prüfung der Zahlen durch Thread P (über den Koordinator angefragt)
 - Einbindung `out/bericht_atlas.json` in den Haushaltsatlas mit T2 abstimmen
-- Nach Freigabe der Vorjahres-PDFs (E-007): Plan-Ist-Vergleich gleicher Jahre und „wandernde Finanzplanung“ ergänzen
+- Querbudget-Vorberichte und Kennzahlen des HH 2025 erst nach Prüfung durch P einbeziehen; ältere Pläne (HH 2024 nur Kurzfassung) offen
 
 ## Anfragen an andere Threads
 - T0: T8 in `00_THREAD_PROTOKOLL.md` aufnehmen (Pfade `analysen/gesamtbericht/`, `docs/threads/T8_STATUS.md`); Befunde BEF-T8-01…04 in 05

@@ -349,6 +349,23 @@ def befunde_quelle(con):
             out.append(_r("Druckfehler", f"Kennzahl S. {r['seite']} {r['tabelle']} „{r['zeile'] or '–'}“", False,
                           f"Druckbild „{r['roh']}“ keine gültige Zahl – Wert nicht übernommen", dokument_id=r["dokument_id"],
                           seite=int(r["seite"])))
+    # Befunde T3 (Jugendhilfe), je aus der DB nachgewiesen
+    kz = lambda s, k, j: con.execute("SELECT wert FROM kennzahl WHERE seite=? AND kennzahl LIKE ? AND jahr=?", (s, k, j)).fetchone()
+    a, b = kz(649, "durchschn. Aufwendungen für Hilfen je UMA%", 2029), kz(649, "Hilfen UMA - gesamt", 2030)
+    if a and b:
+        out.append(_r("Druckfehler", "Kennzahl 36332 „durchschn. Aufwendungen für Hilfen je UMA im Monat“", False,
+                      "Tabellenkopf der Zeile 2024–2029 statt 2025–2030 (übrige Zeilen 2025–2030); Wert 6.330 €/Monat passt "
+                      "nur 2026 zu Fallzahl und Aufwand (Befund T3)", dokument_id="HH2027_T1", seite=649))
+    for (s1, k1, s2, k2, jj, txt) in ((628, "Kinder, für die eine Erstattung%", 76, "Anzahl der Kinder im Jahresdurchschnitt%",
+                                        (2029, 2030), "Kita-Elternbeiträge Kinder"),
+                                       (625, "durchschn. Kosten je Zahlfall%", 74, "durchschn. Kosten je Zahlfall%", (2029,),
+                                        "UVG Kosten je Zahlfall")):
+        for j in jj:
+            x, y = kz(s1, k1, j), kz(s2, k2, j)
+            if x and y and abs(abs(x[0]) - abs(y[0])) > 0.5:
+                out.append(_r("Befund Quelle", f"{txt} {j}: Produktblatt S. {s1} ≠ Vorbericht S. {s2}", False,
+                              f"Produktblatt {abs(x[0]):,.2f} / Vorbericht {abs(y[0]):,.2f} (Befund T3)".replace(",", "X")
+                              .replace(".", ",").replace("X", "."), dokument_id="HH2027_T1", seite=s1))
     # Annahme: Anl. 3 Anh. 2 nennt keine Einheit auf der Seite; Größenordnung und Vorlage sprechen für TEUR
     n = con.execute("SELECT COUNT(*), MIN(seite) FROM gemeinde_wert WHERE einheit='TEUR'").fetchone()
     out.append(_r("Annahme", "Anl. 3 Anh. 2 Gemeindewerte: Einheit TEUR", False,

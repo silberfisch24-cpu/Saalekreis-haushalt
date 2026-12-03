@@ -29,36 +29,36 @@ produkt_nr;kategorie;spielraum;querschnitt;rechtsgrundlage;begruendung;sicherhei
 12271;Pflicht_uebertragen;kein;0;PStG;Fachaufsicht Standesämter.;hoch
 12272;Pflicht_uebertragen;kein;0;StAG;Einbürgerung. Willkommensveranstaltung für Eingebürgerte (Anl. 1) freiwillig.;hoch
 12281;Pflicht_uebertragen;kein;0;AufenthG, AsylG;Ausländerbehörde.;hoch
-12621;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;BrSchG LSA (Aufgaben der Landkreise im überörtlichen Brandschutz);Kreisaufgaben im Brandschutz sind Pflicht, Ausstattung (Feuerwehrtechnisches Zentrum, Ausbildung, Kreisfeuerwehrverband) gestaltbar.;mittel
-12622;Pflicht_uebertragen;kein;0;BauO LSA, BrSchG LSA, VO Brandsicherheitsschau;Vorbeugender Brandschutz, Fristen der Brandsicherheitsschau vorgegeben.;mittel
-12711;Pflicht_eigen_gebunden;kein;0;RettDG LSA;Träger des Rettungsdienstes, Bedarf über Bereichsplan, Finanzierung über Entgelte der Kostenträger (Ergebnis 0).;mittel
-12811;Pflicht_uebertragen;kein;0;KatSG LSA;Katastrophenschutzbehörde. Zuschüsse an Hilfsorganisationen (Anl. 1) freiwillig.;mittel
-21611;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;Schulträgerschaft Pflicht, Standortzahl, Ausstattung, Ganztagsangebot und Gebäudestandard gestaltbar.;mittel
-21612;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21613;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21615;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21616;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21619;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
+12621;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§ 3 Abs. 1, 3 BrSchG LSA (übergemeindlicher Brandschutz, eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.5, A-9);Kreisaufgaben im Brandschutz sind Pflicht, Ausstattung (Feuerwehrtechnisches Zentrum, Ausbildung, Kreisfeuerwehrverband) gestaltbar.;hoch
+12622;Pflicht_uebertragen;kein;0;§ 3 Abs. 4 BrSchG LSA (Brandsicherheitsschau, übertragener Wirkungskreis), BauO LSA, VO Brandsicherheitsschau (06_RECHTSGRUNDLAGEN B.5, A-9);Vorbeugender Brandschutz, Fristen der Brandsicherheitsschau vorgegeben.;hoch
+12711;Pflicht_eigen_gebunden;kein;0;§ 4 Abs. 1 RettDG LSA (Träger des Rettungsdienstes, eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.5, A-9);Träger des Rettungsdienstes, Bedarf über Bereichsplan, Finanzierung über Entgelte der Kostenträger (Ergebnis 0).;hoch
+12811;Pflicht_uebertragen;kein;0;§§ 2, 2a KatSG-LSA (untere Katastrophenschutzbehörde, übertragener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.5, A-9);Katastrophenschutzbehörde. Zuschüsse an Hilfsorganisationen (Anl. 1) freiwillig.;hoch
+21611;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);Schulträgerschaft Pflicht, Standortzahl, Ausstattung, Ganztagsangebot und Gebäudestandard gestaltbar.;hoch
+21612;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21613;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21615;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21616;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21619;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
 21620;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
 21621;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
 21622;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
 21624;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
 21625;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21711;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21712;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21713;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21714;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21715;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21911;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21912;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21913;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-21914;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611;mittel
-22111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611 (Förderschule);mittel
-22116;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611 (Förderschule);mittel
-22117;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611 (Förderschule);mittel
-22118;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft, Sachkosten), SEPl-VO;wie 21611 (Förderschule);mittel
-23111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA (Schulträgerschaft berufsbildende Schulen);wie 21611;mittel
-24111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA § 71 Abs. 1, 2, 6 (nicht am Wortlaut geprüft), § 10 FAG (eigener Wirkungskreis), Satzung Schülerbeförderung;Ob gesetzlich. Mindestentfernungen und Beförderungsform legt der Landkreis nach § 71 Abs. 6 per Satzung fest, damit ist der Umfang gestaltbar.;mittel
+21711;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21712;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21713;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21714;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21715;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21911;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21912;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21913;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+21914;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+22111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611 (Förderschule);hoch
+22116;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611 (Förderschule);hoch
+22117;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611 (Förderschule);hoch
+22118;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611 (Förderschule);hoch
+23111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§§ 64 Abs. 1, 3, 65 Abs. 2, 70 Abs. 1 SchulG LSA (Schulträgerschaft, eigener Wirkungskreis, Sachkosten), SEPl-VO (06_RECHTSGRUNDLAGEN B.2);wie 21611;hoch
+24111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§ 71 Abs. 1, 2, 4a, 5, 6 SchulG LSA (Abs. 5 Zuschüsse freiwillig), § 10 FAG (eigener Wirkungskreis), Satzung Schülerbeförderung (06_RECHTSGRUNDLAGEN B.2, A-7);Ob gesetzlich. Mindestentfernungen und Beförderungsform legt der Landkreis nach § 71 Abs. 6 per Satzung fest, damit ist der Umfang gestaltbar.;hoch
 24211;Pflicht_uebertragen;kein;0;BAföG, AFBG;Übertragener Wirkungskreis.;hoch
 24321;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SchulG LSA, VO über pauschalierte Gastschulbeiträge;Gastschulbeiträge gebunden, übrige zentrale Schulleistungen (Ausstattung, Innovationszuschuss) gestaltbar. Nicht kontenscharf getrennt.;mittel
 24322;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;keine Auftragsgrundlage im Produktblatt;Medienzentrum. Verwaltung: Pflichtaufgabe, eine gesetzliche Grundlage ist im Produktblatt nicht genannt. Prüfen.;niedrig
@@ -70,25 +70,25 @@ produkt_nr;kategorie;spielraum;querschnitt;rechtsgrundlage;begruendung;sicherhei
 26313;freiwillig;freiwillig;0;"KVG LSA § 5 Abs. 1 Nr. 2 (freiwillig übernommene Aufgabe); Musikschulgesetz LSA regelt nur Anerkennung und Landesförderung";Kreismusikschule Carl Loewe (Halle). Verwaltung: 100 % freiwillig.;hoch
 27111;freiwillig;freiwillig;0;"KVG LSA § 5 Abs. 1 Nr. 2 (freiwillig übernommene Aufgabe); EBG LSA regelt Anerkennung und Landesförderung";Kreisvolkshochschule. Verwaltung: 100 % freiwillig.;hoch
 28121;freiwillig;freiwillig;0;"KVG LSA § 5 Abs. 1 Nr. 2 (freiwillig übernommene Aufgabe); keine gesetzliche Pflicht, Förderrichtlinie des Landkreises";Kulturförderung, Goethe-Theater, Museum Petersberg. Verwaltung: 100 % freiwillig.;hoch
-31111;Pflicht_eigen_gebunden;kein;0;SGB XII 3. Kapitel, § 3 Abs. 2 SGB XII (örtlicher Träger), AG SGB XII LSA (nicht geprüft);Rechtsanspruch auf Hilfe zum Lebensunterhalt.;hoch
-31121;Pflicht_uebertragen;kein;0;SGB XII 7. Kapitel, § 97 Abs. 3 Nr. 2 SGB XII, AG SGB XII LSA (nicht geprüft);Hilfe zur Pflege, Rechtsanspruch. Wirkungskreis OFFEN: ohne Landesrecht überörtlicher Träger (§ 97 Abs. 3 Nr. 2), Heranziehung der Landkreise nach AG SGB XII LSA nicht belegt. Kategorie übertragen = Angabe Verwaltung. Spielraum unberührt.;mittel
-31141;Pflicht_eigen_gebunden;kein;0;SGB XII 5. Kapitel, § 3 Abs. 2 SGB XII (örtlicher Träger), AG SGB XII LSA (nicht geprüft);Rechtsanspruch.;hoch
-31151;Pflicht_eigen_gebunden;kein;0;SGB XII 8. und 9. Kapitel (u. a. Blindenhilfe), § 3 Abs. 2 SGB XII (örtlicher Träger), AG SGB XII LSA (nicht geprüft);Rechtsanspruch.;hoch
+31111;Pflicht_eigen_gebunden;kein;0;SGB XII 3. Kapitel, § 3 Abs. 2 SGB XII (örtlicher Träger), § 1 AG SGB XII LSA (eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4);Rechtsanspruch auf Hilfe zum Lebensunterhalt.;hoch
+31121;Pflicht_uebertragen;kein;0;"SGB XII 7. Kapitel; §§ 2–4, 6 AG SGB XII LSA (Land Träger, Landkreis zur Ausführung herangezogen)";"Hilfe zur Pflege, Rechtsanspruch. Landesaufgabe, Ausführung durch Heranziehung; der Kreis entscheidet im Namen des Landes (06_RECHTSGRUNDLAGEN B.4, A-4). Kategorie bleibt übertragen (keine eigene Kategorie für Heranziehung). Kostenträgerschaft offen. Spielraum unberührt.";hoch
+31141;Pflicht_eigen_gebunden;kein;0;SGB XII 5. Kapitel, § 3 Abs. 2 SGB XII (örtlicher Träger), § 1 AG SGB XII LSA (eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4);Rechtsanspruch.;hoch
+31151;Pflicht_eigen_gebunden;kein;0;SGB XII 8. und 9. Kapitel (u. a. Blindenhilfe), § 3 Abs. 2 SGB XII (örtlicher Träger), § 1 AG SGB XII LSA (eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4);Rechtsanspruch.;hoch
 31161;Pflicht_uebertragen;kein;0;SGB XII 4. Kapitel, § 46a SGB XII (100 % Bundeserstattung), KVG LSA § 6 Abs. 3;Grundsicherung, Bundeserstattung.;hoch
-31211;Pflicht_eigen_gebunden;kein;0;SGB II § 6 Abs. 1 Satz 1 Nr. 2, § 22 Abs. 1 (angemessene Aufwendungen), § 46 Abs. 5–7 (Bundesbeteiligung);Kosten der Unterkunft, Rechtsanspruch, Angemessenheitsgrenzen per Richtlinie (Standard teils gestaltbar, nicht quantifizierbar).;hoch
+31211;Pflicht_eigen_gebunden;kein;0;"SGB II § 6 Abs. 1 Satz 1 Nr. 2, § 22 Abs. 1 (angemessene Aufwendungen), § 46 Abs. 5–7 (Bundesbeteiligung); § 1 Abs. 1 Grundsicherungsgesetz LSA (eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";Kosten der Unterkunft, Rechtsanspruch, Angemessenheitsgrenzen per Richtlinie (Standard teils gestaltbar, nicht quantifizierbar).;hoch
 31221;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB II § 16a (kann-Leistungen, Ermessen);Ermessensleistungen (Schuldner-, Sucht-, psychosoziale Beratung, Kinderbetreuung).;mittel
-31231;Pflicht_eigen_gebunden;kein;0;SGB II § 6 Abs. 1 Satz 1 Nr. 2, § 24 Abs. 3;Einmalige Leistungen, Rechtsanspruch.;hoch
-31241;Pflicht_eigen_gebunden;kein;0;SGB II §§ 6a, 6b (zugelassener kommunaler Träger);Grundsicherungsgeld (vormals Bürgergeld) aus Bundesmitteln, Bund trägt die Aufwendungen (§ 6b Abs. 2 SGB II), Ergebnis 0.;hoch
-31251;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB II §§ 6a, 6b, 16 ff. (Bund trägt Aufwendungen);Eingliederungsleistungen aus Bundesbudget (Ergebnis 0), Ausgestaltung gestaltbar, kein Kreisgeld.;mittel
-31261;Pflicht_eigen_gebunden;kein;0;SGB II § 6 Abs. 1 Satz 1 Nr. 2, § 28;Bildung und Teilhabe, Rechtsanspruch.;hoch
-31311;Pflicht_uebertragen;kein;0;AsylbLG § 2;Rechtsanspruch.;hoch
-31321;Pflicht_uebertragen;kein;0;AsylbLG § 3;Rechtsanspruch. Unterbringungsstandard teils gestaltbar, nicht quantifizierbar.;hoch
-31322;Pflicht_uebertragen;kein;0;AsylbLG § 3;ZAST, ohne Werte 2027.;hoch
-31331;Pflicht_uebertragen;kein;0;AsylbLG § 4;Rechtsanspruch.;hoch
-31341;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;AsylbLG § 5 Abs. 1 Satz 2 (Soll-Vorschrift, „soweit wie möglich“), § 10 AsylbLG (Zuständigkeit nach Landesrecht);Arbeitsgelegenheiten sollen soweit wie möglich zur Verfügung gestellt werden: Ob im Regelfall gebunden, Umfang offen (06_RECHTSGRUNDLAGEN A-1). Verwaltung: 100 % freiwillig. Wirkungskreis in LSA (AufnG LSA) offen.;mittel
-31342;Pflicht_uebertragen;kein;0;AsylbLG § 5;ZAST, ohne Werte 2027.;hoch
-31351;Pflicht_uebertragen;kein;0;AsylbLG § 6;Ermessensleistungen im Einzelfall, aber gesetzlich gebunden.;hoch
-31411;Pflicht_uebertragen;kein;0;SGB IX Teil 2, § 94 Abs. 1 SGB IX, AG SGB IX LSA (nicht geprüft);Eingliederungshilfe, Rechtsanspruch. Wirkungskreis OFFEN: Träger bestimmt das Land (§ 94 Abs. 1), LSA-Regelung nicht belegt. Kategorie übertragen = Angabe Verwaltung. Spielraum unberührt.;mittel
+31231;Pflicht_eigen_gebunden;kein;0;"SGB II § 6 Abs. 1 Satz 1 Nr. 2, § 24 Abs. 3; § 1 Abs. 1 Grundsicherungsgesetz LSA (eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";Einmalige Leistungen, Rechtsanspruch.;hoch
+31241;Pflicht_eigen_gebunden;kein;0;"SGB II §§ 6a, 6b (zugelassener kommunaler Träger); § 1 Abs. 1 Grundsicherungsgesetz LSA (eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";Grundsicherungsgeld (vormals Bürgergeld) aus Bundesmitteln, Bund trägt die Aufwendungen (§ 6b Abs. 2 SGB II), Ergebnis 0.;hoch
+31251;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;"SGB II §§ 6a, 6b, 16 ff. (Bund trägt Aufwendungen); § 1 Abs. 1 Grundsicherungsgesetz LSA (eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";Eingliederungsleistungen aus Bundesbudget (Ergebnis 0), Ausgestaltung gestaltbar, kein Kreisgeld.;mittel
+31261;Pflicht_eigen_gebunden;kein;0;"SGB II § 6 Abs. 1 Satz 1 Nr. 2, § 28; § 1 Abs. 1 Grundsicherungsgesetz LSA (eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";Bildung und Teilhabe, Rechtsanspruch.;hoch
+31311;Pflicht_uebertragen;kein;0;"AsylbLG § 2; § 10 AsylbLG; §§ 1, 2 AufnG LSA (übertragener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";Rechtsanspruch.;hoch
+31321;Pflicht_uebertragen;kein;0;"AsylbLG § 3; § 10 AsylbLG; §§ 1, 2 AufnG LSA (übertragener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";Rechtsanspruch. Unterbringungsstandard teils gestaltbar, nicht quantifizierbar.;hoch
+31322;Pflicht_uebertragen;kein;0;"AsylbLG § 3; § 10 AsylbLG; §§ 1, 2 AufnG LSA (übertragener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";ZAST, ohne Werte 2027.;hoch
+31331;Pflicht_uebertragen;kein;0;"AsylbLG § 4; § 10 AsylbLG; §§ 1, 2 AufnG LSA (übertragener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";Rechtsanspruch.;hoch
+31341;Pflicht_uebertragen;gestaltbarer_Umfang;0;"AsylbLG § 5 Abs. 1 Satz 2 (Soll-Vorschrift, „soweit wie möglich“), § 10 AsylbLG; § 1 AufnG LSA (übertragener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4, A-1)";Arbeitsgelegenheiten sollen soweit wie möglich zur Verfügung gestellt werden: Ob im Regelfall gebunden, Umfang offen (06_RECHTSGRUNDLAGEN A-1). Wirkungskreis übertragen nach § 1 AufnG LSA. Verwaltung: 100 % freiwillig.;mittel
+31342;Pflicht_uebertragen;kein;0;"AsylbLG § 5; § 10 AsylbLG; §§ 1, 2 AufnG LSA (übertragener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";ZAST, ohne Werte 2027.;hoch
+31351;Pflicht_uebertragen;kein;0;"AsylbLG § 6; § 10 AsylbLG; §§ 1, 2 AufnG LSA (übertragener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.4)";Ermessensleistungen im Einzelfall, aber gesetzlich gebunden.;hoch
+31411;Pflicht_uebertragen;kein;0;"SGB IX Teil 2, § 94 Abs. 1 SGB IX; §§ 1, 2 AG SGB IX LSA (Land Träger, Landkreis zur Ausführung herangezogen)";Eingliederungshilfe, Rechtsanspruch. Landesaufgabe, Ausführung durch Heranziehung (06_RECHTSGRUNDLAGEN B.4, A-5). Kategorie bleibt übertragen (keine eigene Kategorie für Heranziehung). Kostenträgerschaft offen. Spielraum unberührt.;hoch
 33111;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB XII § 5 Abs. 3 (Soll: Wohlfahrtsverbände angemessen unterstützen), § 11, Förderrichtlinie des Landkreises;Förderung der Wohlfahrtspflege und Behindertenfahrdienst. Verwaltung: je nach Förderart 50 % bis 100 % Pflicht. Höhe der Förderung legt der Landkreis fest.;mittel
 34111;Pflicht_uebertragen;kein;0;UVG;Rechtsanspruch.;hoch
 34311;Pflicht_eigen_gebunden;kein;0;BtOG (vormals BtBG), BGB;Betreuungsbehörde.;hoch
@@ -103,7 +103,7 @@ produkt_nr;kategorie;spielraum;querschnitt;rechtsgrundlage;begruendung;sicherhei
 36311;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII §§ 13, 13a (Schulsozialarbeit, Näheres per Landesrecht), 14, 74 Abs. 3;Jugendsozialarbeit und Jugendschutz als Soll-Leistungen, Umfang gestaltbar (Schulsozialarbeit als Förderprogramm).;hoch
 36321;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII § 16 (Soll), §§ 17, 18 (Anspruch), FamFöG LSA (nicht geprüft);Familienförderung § 16 gestaltbar, Beratung §§ 17, 18 mit Anspruch. Nicht kontenscharf getrennt.;mittel
 36331;Pflicht_eigen_gebunden;kein;0;SGB VIII § 27 Abs. 1, 2 (Anspruch, Umfang nach Einzelfallbedarf), §§ 28–35, 78a ff.;Rechtsanspruch auf Hilfen zur Erziehung. Entgelt- und Qualitätsstandards (§§ 78a ff.) sind verhandelbar, aus dem Plan nicht quantifizierbar.;hoch
-36332;Pflicht_uebertragen;kein;0;SGB VIII § 42a (berechtigt und verpflichtet), Landeserstattung (nicht geprüft);Unbegleitete Minderjährige, Landeserstattung. Wirkungskreis: Verwaltung übertragen, nach 06_RECHTSGRUNDLAGEN eher eigen (SGB VIII, § 9 FAG) – offen. Spielraum unberührt.;hoch
+36332;Pflicht_eigen_gebunden;kein;0;"SGB VIII § 42a Abs. 1 (berechtigt und verpflichtet); § 1 Abs. 3 KJHG-LSA (eigener Wirkungskreis); Landeserstattung nicht geprüft";"Unbegleitete Minderjährige, vorläufige Inobhutnahme. Eigener Wirkungskreis nach § 1 Abs. 3 KJHG-LSA (06_RECHTSGRUNDLAGEN B.1, A-9); Hinweis Widerspruch: Das Produktblatt nennt „100% Pflichtaufgabe im übertragenen Wirkungskreis“ (HH2027_T1, S. 649); T3 führt das im Faktencheck. Spielraum unberührt.";hoch
 36341;Pflicht_eigen_gebunden;kein;0;SGB VIII §§ 41, 42;Rechtsanspruch, Schutzauftrag.;hoch
 36342;Pflicht_eigen_gebunden;kein;0;SGB VIII §§ 8a, 42;Schutzauftrag.;hoch
 36343;Pflicht_eigen_gebunden;kein;0;SGB VIII § 35a Abs. 1, 2;Rechtsanspruch.;hoch
@@ -113,8 +113,8 @@ produkt_nr;kategorie;spielraum;querschnitt;rechtsgrundlage;begruendung;sicherhei
 36354;Pflicht_eigen_gebunden;kein;0;SGB VIII § 55, BGB;Amtsvormundschaft.;hoch
 36363;Pflicht_eigen_gebunden;kein;0;SGB VIII § 10b;Verfahrenslotse.;hoch
 36371;Pflicht_uebertragen;kein;0;BEEG;Elterngeldstelle.;hoch
-36711;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII, Schulentwicklungsplanung, Erlasslage LSA;Pflicht nur für Fachklassen soweit vorgehalten, sonst freiwillig (Angabe Verwaltung).;niedrig
-36712;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;SGB VIII, Schulentwicklungsplanung, Erlasslage LSA;Pflicht nur für Kunstklassen, sonst freiwillig (Angabe Verwaltung).;niedrig
+36711;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§ 64 Abs. 1 Satz 2, § 70 Abs. 1 SchulG LSA (Schülerwohnheime, nur bei festgestelltem Bedarf) (06_RECHTSGRUNDLAGEN B.2);Pflicht nur für Fachklassen soweit vorgehalten, sonst freiwillig (Angabe Verwaltung).;mittel
+36712;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§ 64 Abs. 1 Satz 2, § 70 Abs. 1 SchulG LSA (Schülerwohnheime, nur bei festgestelltem Bedarf) (06_RECHTSGRUNDLAGEN B.2);Pflicht nur für Kunstklassen, sonst freiwillig (Angabe Verwaltung).;mittel
 41411;Pflicht_uebertragen;kein;0;GDG LSA §§ 1, 9, 17, SGB V § 21 (Gruppenprophylaxe);99,9 % übertragen. Zuschüsse Gesundheitsförderung (Anl. 1) freiwillig.;mittel
 41431;Pflicht_uebertragen;kein;0;GDG LSA, PsychKG LSA, BestattG LSA;92 % übertragen, 8 % freiwillig (Gesundheitsberatung). Freiwillige Leistungen stehen kontenscharf in Anl. 1.;mittel
 41441;Pflicht_uebertragen;kein;0;GDG LSA, IfSG, TrinkwV;97 % übertragen.;mittel
@@ -132,10 +132,10 @@ produkt_nr;kategorie;spielraum;querschnitt;rechtsgrundlage;begruendung;sicherhei
 52211;Pflicht_uebertragen;kein;0;WoFG;Übertragener Wirkungskreis.;mittel
 52311;Pflicht_uebertragen;kein;0;DenkmSchG LSA (untere Denkmalschutzbehörde);Behördenaufgabe übertragen. Zuschüsse Denkmalpflege (Anl. 1) freiwillig.;mittel
 53611;freiwillig;freiwillig;0;"KVG LSA § 5 Abs. 1 Nr. 2 (freiwillig übernommene Aufgabe); keine gesetzliche Pflicht, Förderrichtlinien Breitband";Breitbandkoordination. Verwaltung: 100 % freiwillig.;hoch
-53710;Pflicht_eigen_gebunden;kein;0;KrWG §§ 17 Abs. 1, 20 Abs. 1, AbfG LSA (nicht geprüft), Gebührensatzung;Öffentlich-rechtlicher Entsorgungsträger, gebührenfinanziert.;hoch
+53710;Pflicht_eigen_gebunden;kein;0;KrWG §§ 17 Abs. 1, 20 Abs. 1, § 3 Abs. 1 AbfG LSA (eigener Wirkungskreis) (06_RECHTSGRUNDLAGEN B.5), Gebührensatzung;Öffentlich-rechtlicher Entsorgungsträger, gebührenfinanziert.;hoch
 53711;Pflicht_eigen_gebunden;kein;0;VerpackG, KrWG;Betrieb gewerblicher Art, entgeltfinanziert.;hoch
-54211;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;StrG LSA (Straßenbaulast Kreisstraßen, nicht geprüft), § 11 FAG (eigener Wirkungskreis);Verkehrssicherung Pflicht, Ausbau- und Sanierungsumfang und Zeitpunkt gestaltbar.;mittel
-54711;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;PBefG § 8 Abs. 3 (Aufgabenträger legt Umfang und Qualität im Nahverkehrsplan fest), ÖPNVG LSA § 4 (Aufgabenträger, nicht am Wortlaut geprüft);Aufgabenträgerschaft Pflicht, Angebotsumfang legt der Aufgabenträger selbst im Nahverkehrsplan fest (§ 8 Abs. 3 PBefG). Einordnung als Pflichtaufgabe im eigenen Wirkungskreis nach ÖPNVG LSA noch nicht am Wortlaut geprüft.;mittel
+54211;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;§ 42 Abs. 1 StrG LSA (Straßenbaulast Kreisstraßen) (06_RECHTSGRUNDLAGEN B.6), § 11 FAG (eigener Wirkungskreis);Verkehrssicherung Pflicht, Ausbau- und Sanierungsumfang und Zeitpunkt gestaltbar.;mittel
+54711;Pflicht_eigen_gestaltbar;gestaltbarer_Umfang;0;"§ 8 Abs. 3 PBefG; §§ 1 Abs. 2, 4 Abs. 1, 8 Abs. 1 ÖPNVG LSA (Pflichtaufgabe im eigenen Wirkungskreis, Finanzverantwortung) (06_RECHTSGRUNDLAGEN B.3, A-6)";Aufgabenträgerschaft Pflicht im eigenen Wirkungskreis, Angebotsumfang legt der Aufgabenträger selbst im Nahverkehrsplan fest (§ 8 Abs. 3 PBefG).;hoch
 55211;Pflicht_uebertragen;kein;0;WHG, WG LSA;Untere Wasserbehörde. Zuschuss GESA Schleuse Bad Dürrenberg (Anl. 1) freiwillig.;mittel
 55411;Pflicht_uebertragen;kein;0;BNatSchG, NatSchG LSA;95 % übertragen, 5 % freiwillig. Naturpark-Zuschüsse (Anl. 1) freiwillig.;mittel
 55511;Pflicht_uebertragen;kein;0;BWaldG, LWaldG LSA;Untere Forstbehörde.;hoch

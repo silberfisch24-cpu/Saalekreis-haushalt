@@ -69,3 +69,18 @@
   mittelbar_standort, mittelbar_invest, mittelbar_anlage, mittelbar_rw_kanal, mittelbar_linie5; neue Spalten
   sicherheit, methode. Linie 5 nach Haltestellen (Wikipedia, 30 im Kreisgebiet); Kilometer nicht belegbar, weil
   Kartendienste aus der Cloud gesperrt sind. Anl.-3-Zeile „096200H Anteil MDSE“ ist Finanzierungsanteil Dritter (S. 111).
+
+## Einstufungen an 06_RECHTSGRUNDLAGEN angepasst (03.12.2026, Auftrag P über Koordinator)
+- Nur Änderungen, die 06 belegt; jede Zeile im Katalog nennt Paragraph und Abschnitt (B.x / A-n).
+- Kategorie geändert: 36332 UMA übertragen → `Pflicht_eigen_gebunden` (§ 1 Abs. 3 KJHG-LSA; Widerspruch zum Produktblatt
+  HH2027_T1, S. 649, vermerkt, T3 führt ihn im Faktencheck). 31341 Arbeitsgelegenheiten eigen → `Pflicht_uebertragen`
+  (§ 1 AufnG LSA), Spielraum bleibt gestaltbar.
+- Präzisiert, Kategorie bleibt: 31121 Hilfe zur Pflege und 31411 Eingliederungshilfe = Landesaufgabe, Kreis herangezogen
+  (§§ 2–4, 6 AG SGB XII; §§ 1, 2 AG SGB IX). Kostenträgerschaft offen.
+- Fundstellen ergänzt, Sicherheit auf „hoch“ (A-10): Schulträgerschaft (§§ 64, 65, 70 SchulG), Schülerbeförderung (§ 71),
+  ÖPNV (ÖPNVG §§ 1, 4, 8), Brandschutz (§ 3 Abs. 1, 3, 4 BrSchG), Rettungsdienst (§ 4 RettDG), Katastrophenschutz
+  (§§ 2, 2a KatSG). Schülerwohnheime 36711/36712 niedrig → mittel. Ohne Sicherheitsänderung ergänzt: KdU/SGB II
+  (§ 1 Grundsicherungsgesetz LSA), AsylbLG (§§ 1, 2 AufnG), SGB XII örtlich (§ 1 AG SGB XII), Abfall (§ 3 AbfG), Kreisstraßen (§ 42 StrG).
+- Summen „gestaltbar“ (E-012) neu gerechnet: unverändert, weil keine Spielraum-Einstufung geändert wurde.
+- Offen: Gesundheitsamt 41411 ff. nach § 19 Abs. 2 GDG aufteilen (A-9); eigene Kategorie für „Heranziehung“ wäre
+  Konzeptfrage für K/Christian.

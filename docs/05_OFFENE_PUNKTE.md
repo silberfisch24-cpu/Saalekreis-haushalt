@@ -12,7 +12,6 @@
 | P-07 | HH 2027 Dateinamen | Dateien in `raw/pdf/` heißen `2027_Beschluss_…`, die Satzung ist aber erst am 09.12.2026 zur Beschlussfassung (Stand 03.12.2026 nicht beschlossen). | T1: Dateinamen/Manifest prüfen (z. B. `2027_Vorlage_…`) oder Stand im Manifest kennzeichnen; T2: Planstand als Vorlage erfassen; nach 09.12.2026 Beschluss nachtragen (Änderungen in der Sitzung?) |
 | P-08 | HH 2027, Straßenbahn Linie 5 (Befund T5, PR #25) | Ergebnis 2025 im Konto 54711.531602: 318 TEUR werden durch die Tabelle HH 2027 Teil I S. 70–71 nicht erklärt (2026/2027 netto deckungsgleich mit S. 71). | Nachfrage Verwaltung bzw. Jahresabschluss 2025 |
 | P-09 | HH 2027, Investitionszuschuss Klinikum 2025 (Befund T5, PR #25) | Vorbericht HH 2027 Teil I S. 19: 2,5 Mio. EUR; Konto S. 301: 2,0 Mio. EUR. | Klären, welcher Betrag gilt (Nachtrag, Teilbetrag?) |
-| P-10 | HH 2027, Musikschulen (Befund T5, PR #25) | Personalaufwand der drei Musikschulen 2026 → 2027 deutlich gestiegen (Teilergebnispläne 511, 515, 518); im Budgettext keine Begründung gefunden. | Nachfrage Verwaltung |
 | P-05 | HH 2027 | Entwurf (Einbringung) vs. Beschlussfassung: Anl. 2 listet Änderungen zum Entwurf – beide Planstände getrennt abbilden. | Phase 1/2 |
 
 ## Geklärt

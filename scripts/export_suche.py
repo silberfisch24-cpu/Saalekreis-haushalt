@@ -50,7 +50,7 @@ def leuna():
     if not (d / "wirkungsmodell.json").exists():
         return None
     m = json.loads((d / "wirkungsmodell.json").read_text(encoding="utf-8"))
-    m["belege"] = {r["nr"]: dict(r, wert=_zahl(r["wert"]), seite=int(r["seite"]))
+    m["belege"] = {r["nr"]: dict(r, wert=_zahl(r["wert"]), seite=int(r["seite"]) if r["seite"].isdigit() else r["seite"])  # Normzitat (z. B. „§ 11 Abs. 3“) statt Seite
                    for r in csv.DictReader(open(d / "belege.csv", encoding="utf-8"))}
     return m
 

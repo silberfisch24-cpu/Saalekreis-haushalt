@@ -17,7 +17,7 @@ Beispiel: IT, Organisation und Datenschutz nennt die Verwaltung „freiwillig“
 ## 2. Enge Pflichtdefinition (E-010)
 Pflicht im engen Sinn = das Gesetz legt **das Ob und den Umfang/Standard** fest. Daraus folgt der `spielraum`:
 
-| spielraum | Bedeutung | gelistet? | typische kategorie |
+| spielraum | Bedeutung | in Summe „gestaltbar“? | typische kategorie |
 |---|---|---|---|
 | `freiwillig` | keine Rechtspflicht | **ja** | `freiwillig` |
 | `gestaltbarer_Umfang` | Ob vorgegeben, Umfang/Standard/Form vom Landkreis bestimmt | **ja** | `Pflicht_eigen_gestaltbar` |
@@ -54,7 +54,7 @@ werden können; `sicherheit` (hoch/mittel/niedrig) für die Belastbarkeit der Ei
    dort ist zu prüfen, ob die Förderung selbst gesetzlich geschuldet ist (z. B. KiFöG-Zuweisungen an Gemeinden).
 
 **Vollständigkeit:** `konten_2027.csv` und `produkte_2027.csv` enthalten **alle** Positionen, auch Pflicht ohne
-Spielraum und Deckungsmittel – erkennbar an `in_summe_gestaltbar = nein`. Filtert man nicht nach `gelistet`, ist der ganze
+Spielraum und Deckungsmittel – erkennbar an `in_summe_gestaltbar = nein`. Filtert man nicht nach `in_summe_gestaltbar`, ist der ganze
 Haushalt mit Kennzeichnung sichtbar (E-012).
 
 ## 4. Sortier- und Filterkriterien (je Zeile)

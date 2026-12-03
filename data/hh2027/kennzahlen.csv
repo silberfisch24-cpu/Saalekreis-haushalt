@@ -2653,18 +2653,18 @@ HH2027_T1,745,55211,Grundzahlen,3,"wasserrechtliche Genehmigungen (Ü-Gebiet, ba
 HH2027_T1,745,55211,Grundzahlen,4,"wasserrechtliche Genehmigungen (Ü-Gebiet, bauliche Anlagen, Schonstreifen)",Anzahl,2028,Plan,100.0,100
 HH2027_T1,745,55211,Grundzahlen,5,"wasserrechtliche Genehmigungen (Ü-Gebiet, bauliche Anlagen, Schonstreifen)",Anzahl,2029,Plan,100.0,100
 HH2027_T1,745,55211,Grundzahlen,6,"wasserrechtliche Genehmigungen (Ü-Gebiet, bauliche Anlagen, Schonstreifen)",Anzahl,2030,Plan,100.0,100
-HH2027_T1,745,55211,Grundzahlen,1,wasserrechtliche Befreiungen TWSG) Anzeigebestätigungen,Anzahl,2025,Ergebnis,0.0,0
-HH2027_T1,745,55211,Grundzahlen,2,wasserrechtliche Befreiungen TWSG) Anzeigebestätigungen,Anzahl,2026,Plan,44.0,44
-HH2027_T1,745,55211,Grundzahlen,3,wasserrechtliche Befreiungen TWSG) Anzeigebestätigungen,Anzahl,2027,Plan,20.0,20
-HH2027_T1,745,55211,Grundzahlen,4,wasserrechtliche Befreiungen TWSG) Anzeigebestätigungen,Anzahl,2028,Plan,20.0,20
-HH2027_T1,745,55211,Grundzahlen,5,wasserrechtliche Befreiungen TWSG) Anzeigebestätigungen,Anzahl,2029,Plan,20.0,20
-HH2027_T1,745,55211,Grundzahlen,6,wasserrechtliche Befreiungen TWSG) Anzeigebestätigungen,Anzahl,2030,Plan,20.0,20
-HH2027_T1,745,55211,Grundzahlen,1,"(erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2025,Ergebnis,184.0,184
-HH2027_T1,745,55211,Grundzahlen,2,"(erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2026,Plan,164.0,164
-HH2027_T1,745,55211,Grundzahlen,3,"(erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2027,Plan,150.0,150
-HH2027_T1,745,55211,Grundzahlen,4,"(erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2028,Plan,150.0,150
-HH2027_T1,745,55211,Grundzahlen,5,"(erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2029,Plan,150.0,150
-HH2027_T1,745,55211,Grundzahlen,6,"(erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2030,Plan,150.0,150
+HH2027_T1,745,55211,Grundzahlen,1,wasserrechtliche Befreiungen TWSG),Anzahl,2025,Ergebnis,0.0,0
+HH2027_T1,745,55211,Grundzahlen,2,wasserrechtliche Befreiungen TWSG),Anzahl,2026,Plan,44.0,44
+HH2027_T1,745,55211,Grundzahlen,3,wasserrechtliche Befreiungen TWSG),Anzahl,2027,Plan,20.0,20
+HH2027_T1,745,55211,Grundzahlen,4,wasserrechtliche Befreiungen TWSG),Anzahl,2028,Plan,20.0,20
+HH2027_T1,745,55211,Grundzahlen,5,wasserrechtliche Befreiungen TWSG),Anzahl,2029,Plan,20.0,20
+HH2027_T1,745,55211,Grundzahlen,6,wasserrechtliche Befreiungen TWSG),Anzahl,2030,Plan,20.0,20
+HH2027_T1,745,55211,Grundzahlen,1,"Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2025,Ergebnis,184.0,184
+HH2027_T1,745,55211,Grundzahlen,2,"Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2026,Plan,164.0,164
+HH2027_T1,745,55211,Grundzahlen,3,"Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2027,Plan,150.0,150
+HH2027_T1,745,55211,Grundzahlen,4,"Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2028,Plan,150.0,150
+HH2027_T1,745,55211,Grundzahlen,5,"Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2029,Plan,150.0,150
+HH2027_T1,745,55211,Grundzahlen,6,"Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider)",Anzahl,2030,Plan,150.0,150
 HH2027_T1,745,55211,Grundzahlen,1,Verordnungen (TWSG),Anzahl,2025,Ergebnis,0.0,0
 HH2027_T1,745,55211,Grundzahlen,2,Verordnungen (TWSG),Anzahl,2026,Plan,1.0,1
 HH2027_T1,745,55211,Grundzahlen,3,Verordnungen (TWSG),Anzahl,2027,Plan,1.0,1
@@ -2737,18 +2737,18 @@ HH2027_T1,748,55411,Grundzahlen,3,Negativzeugnisse Vorkaufsrecht nach Naturschut
 HH2027_T1,748,55411,Grundzahlen,4,Negativzeugnisse Vorkaufsrecht nach Naturschutzrecht,Anzahl,2028,Plan,600.0,600
 HH2027_T1,748,55411,Grundzahlen,5,Negativzeugnisse Vorkaufsrecht nach Naturschutzrecht,Anzahl,2029,Plan,600.0,600
 HH2027_T1,748,55411,Grundzahlen,6,Negativzeugnisse Vorkaufsrecht nach Naturschutzrecht,Anzahl,2030,Plan,600.0,600
-HH2027_T1,748,55411,Grundzahlen,1,ordnungsbehördliche Maßnahmen Biotopkartierungen/,Anzahl,2025,Ergebnis,6.0,6
-HH2027_T1,748,55411,Grundzahlen,2,ordnungsbehördliche Maßnahmen Biotopkartierungen/,Anzahl,2026,Plan,10.0,10
-HH2027_T1,748,55411,Grundzahlen,3,ordnungsbehördliche Maßnahmen Biotopkartierungen/,Anzahl,2027,Plan,10.0,10
-HH2027_T1,748,55411,Grundzahlen,4,ordnungsbehördliche Maßnahmen Biotopkartierungen/,Anzahl,2028,Plan,10.0,10
-HH2027_T1,748,55411,Grundzahlen,5,ordnungsbehördliche Maßnahmen Biotopkartierungen/,Anzahl,2029,Plan,10.0,10
-HH2027_T1,748,55411,Grundzahlen,6,ordnungsbehördliche Maßnahmen Biotopkartierungen/,Anzahl,2030,Plan,10.0,10
-HH2027_T1,748,55411,Grundzahlen,1,Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2025,Ergebnis,204.0,204
-HH2027_T1,748,55411,Grundzahlen,2,Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2026,Plan,400.0,400
-HH2027_T1,748,55411,Grundzahlen,3,Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2027,Plan,400.0,400
-HH2027_T1,748,55411,Grundzahlen,4,Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2028,Plan,400.0,400
-HH2027_T1,748,55411,Grundzahlen,5,Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2029,Plan,400.0,400
-HH2027_T1,748,55411,Grundzahlen,6,Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2030,Plan,400.0,400
+HH2027_T1,748,55411,Grundzahlen,1,ordnungsbehördliche Maßnahmen,Anzahl,2025,Ergebnis,6.0,6
+HH2027_T1,748,55411,Grundzahlen,2,ordnungsbehördliche Maßnahmen,Anzahl,2026,Plan,10.0,10
+HH2027_T1,748,55411,Grundzahlen,3,ordnungsbehördliche Maßnahmen,Anzahl,2027,Plan,10.0,10
+HH2027_T1,748,55411,Grundzahlen,4,ordnungsbehördliche Maßnahmen,Anzahl,2028,Plan,10.0,10
+HH2027_T1,748,55411,Grundzahlen,5,ordnungsbehördliche Maßnahmen,Anzahl,2029,Plan,10.0,10
+HH2027_T1,748,55411,Grundzahlen,6,ordnungsbehördliche Maßnahmen,Anzahl,2030,Plan,10.0,10
+HH2027_T1,748,55411,Grundzahlen,1,Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2025,Ergebnis,204.0,204
+HH2027_T1,748,55411,Grundzahlen,2,Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2026,Plan,400.0,400
+HH2027_T1,748,55411,Grundzahlen,3,Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2027,Plan,400.0,400
+HH2027_T1,748,55411,Grundzahlen,4,Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2028,Plan,400.0,400
+HH2027_T1,748,55411,Grundzahlen,5,Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2029,Plan,400.0,400
+HH2027_T1,748,55411,Grundzahlen,6,Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope,Anzahl,2030,Plan,400.0,400
 HH2027_T1,748,55411,Grundzahlen,1,praktische Naturschutzmaßnahme n,Anzahl,2025,Ergebnis,68.0,68
 HH2027_T1,748,55411,Grundzahlen,2,praktische Naturschutzmaßnahme n,Anzahl,2026,Plan,30.0,30
 HH2027_T1,748,55411,Grundzahlen,3,praktische Naturschutzmaßnahme n,Anzahl,2027,Plan,30.0,30

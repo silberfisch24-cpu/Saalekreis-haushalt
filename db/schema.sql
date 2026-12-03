@@ -366,6 +366,8 @@ SELECT o.objekt_typ, o.objekt_id,
 FROM best o;
 
 -- je Wert (alle Planstände): Gemeinde der Anlagenzeile, sonst Standort des Produkts, sonst „kreisweit“
+-- ACHTUNG: enthält alle Ebenen (gesamt/budget/produkt/konto) und Anlagenwerte nebeneinander – Summen je Gemeinde nur
+-- mit Filter auf eine Ebene und Planart bilden (oder v_gemeinde_anlagen nutzen). Mehrere Gemeinden einer Zeile: „A; B“.
 CREATE VIEW IF NOT EXISTS v_wert_gemeinde AS
 SELECT w.wert_id, w.planstand, w.plan, w.ebene, w.produkt_nr, w.sachkonto, w.massnahme_nr, w.jahr, w.art, w.betrag_eur,
        COALESCE(a.gemeinde, p.gemeinde, 'kreisweit') AS gemeinde,
@@ -387,3 +389,16 @@ LEFT JOIN wert v ON a.abschnitt LIKE 'Ergebnisplan%' AND v.planstand = 'Vorlage'
      AND v.ebene = 'konto' AND v.anlage_zeile_id IS NULL AND v.produkt_nr = a.produkt_nr AND v.sachkonto = a.sachkonto
      AND v.jahr = a.planjahr AND v.art = 'Ansatz'
 WHERE a.zeilentyp = 'Detail';
+
+-- Summen je Gemeinde aus den Anlagen 1–4, nur Einzelzeilen (keine Summen-/Rekapitulationszeilen, keine nachrichtlichen),
+-- getrennt nach Richtung: Aufwand/Auszahlung vs. Ertrag/Einzahlung (Sachkontoklasse 2, 4, 6). Zeilen mit mehreren
+-- Gemeinden („A; B“) werden nicht aufgeteilt, sondern unter dieser Kombination gezählt.
+CREATE VIEW IF NOT EXISTS v_gemeinde_anlagen AS
+SELECT g.gemeinde, a.anlage,
+       CASE WHEN a.sachkonto GLOB '[246]*' THEN 'Ertrag/Einzahlung' ELSE 'Aufwand/Auszahlung' END AS richtung,
+       w.jahr, w.art, ROUND(SUM(w.betrag_eur), 2) AS betrag_eur, COUNT(DISTINCT a.zeile_id) AS zeilen
+FROM wert w
+JOIN anlage_zeile a ON a.zeile_id = w.anlage_zeile_id AND a.zeilentyp = 'Detail'
+     AND a.anlage IN ('Anl1_Zuschuesse','Anl2_Erhaltung','Anl3_Investitionen','Anl4_BeweglichesAV')
+JOIN v_ort_objekt g ON g.objekt_typ = 'anlage_zeile' AND g.objekt_id = CAST(a.zeile_id AS TEXT)
+GROUP BY g.gemeinde, a.anlage, richtung, w.jahr, w.art;

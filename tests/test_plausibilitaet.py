@@ -581,6 +581,12 @@ def geografie_aufgabenart(con):
     v = con.execute("SELECT COUNT(*), ROUND(SUM(betrag_eur), 2), COUNT(DISTINCT wert_id) FROM v_wert_gemeinde").fetchone()
     out.append(_r("Summenprüfung", "v_wert_gemeinde: jeder Wert genau einmal (keine Doppelzählung über Gemeinden)",
                   w[0] == v[0] == v[2] and w[1] == v[1], f"wert {w[0]} / {w[1]} €; Sicht {v[0]} Zeilen, {v[2]} Werte, {v[1]} €"))
+    ga = con.execute("SELECT ROUND(SUM(betrag_eur), 2), SUM(zeilen) FROM v_gemeinde_anlagen WHERE jahr=2027").fetchone()
+    gd = con.execute("""SELECT ROUND(SUM(w.betrag_eur), 2), COUNT(DISTINCT a.zeile_id) FROM wert w JOIN anlage_zeile a
+                        ON a.zeile_id=w.anlage_zeile_id AND a.zeilentyp='Detail' WHERE w.jahr=2027 AND EXISTS (SELECT 1 FROM
+                        ort_zuordnung o WHERE o.objekt_typ='anlage_zeile' AND o.objekt_id=CAST(a.zeile_id AS TEXT))""").fetchone()
+    out.append(_r("Summenprüfung", "v_gemeinde_anlagen 2027: Σ = Einzelzeilen der Anlagen mit Ortsangabe (keine Doppelzählung)",
+                  ga == gd, f"Sicht {ga[0]} € / {ga[1]} Zeilen; Einzelzeilen {gd[0]} € / {gd[1]} Zeilen"))
     mehr = con.execute("""SELECT COUNT(*) FROM (SELECT objekt_typ, objekt_id FROM v_ort_objekt GROUP BY 1, 2 HAVING COUNT(*) > 1)""").fetchone()[0]
     out.append(_r("Zuordnung", "v_ort_objekt: eine Zeile je Objekt", mehr == 0, f"{mehr} Objekte mehrfach"))
     offen = con.execute("SELECT group_concat(ort || ' (' || hinweis || ')', '; ') FROM ort_zuordnung WHERE art='Ort offen'").fetchone()[0]

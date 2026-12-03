@@ -155,6 +155,17 @@ def kennzahl_tables(lns, pno):
                     ziel[id(r)] = (ziel[id(q)][0], 99)
                 elif unten:
                     ziel[id(r)] = (ziel[id(min(unten, key=lambda q: q[0]))][0], 99)
+        # Wertezeile ohne eigene Bezeichnung, Bezeichnung mittig darum gesetzt (S. 745, 748): unter der Wertezeile höchstens
+        # so viele Zeilen wie darüber; weitere gehören zur nächsten Wertezeile (Anfang ihrer Bezeichnung)
+        for k, v in enumerate(vrows[:-1]):
+            if v[1]:
+                continue
+            ab = [r for r in lrows if id(r) in ziel and ziel[id(r)][0] is v and r[0] < v[0]]
+            un = sorted([r for r in lrows if id(r) in ziel and ziel[id(r)][0] is v and r[0] > v[0]], key=lambda r: r[0])
+            if ab and len(un) > len(ab):
+                for r in un[len(ab):]:
+                    if r[0] < vrows[k + 1][0]:
+                        ziel[id(r)] = (vrows[k + 1], 98)
         for r in lrows:
             if id(r) in ziel:
                 ziel[id(r)][0][1].extend(r[1])

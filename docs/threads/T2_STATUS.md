@@ -95,11 +95,9 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
    (OCR geprüft) – keine fehlenden Zahlen. Anl. 3 Anh. 3 (Abfrage Gemeinden) liegt nur als Scan vor; OCR nur für die Suche.
 9. **Dateinamen (P-07, E-013):** erledigt durch T1 (PR #11, `2027_Vorlage_…`, inkl. `data/dokumente_2027.csv` und
    `scripts/extract_2027.py`); die DB wird im Folge-PR mit den neuen Namen gebaut.
-10. **Ortsangaben ohne Gemeinde:** „Nähe Friedrichsbad“ (K 2145, S. 104) und „Zachswitzsch“ (K 2127, S. 110, vermutlich
-   Druckform; kein Ort dieses Namens im Verzeichnis) bleiben „Ort offen“.
-11. **Kennzahl-Bezeichnungen, Rest:** S. 745 „wasserrechtliche Befreiungen TWSG) Anzeigebestätigungen“ und S. 748
-   „ordnungsbehördliche Maßnahmen Biotopkartierungen/“ – Bezeichnungszeilen liegen im Druck gleich weit von zwei Wertezeilen;
-   Werte und Jahre stimmen, nur der Name ist unscharf.
+10. **Ortsangaben ohne Gemeinde:** „Nähe Friedrichsbad“ (K 2145, S. 104) und „Zachswitzsch“ (K 2127, S. 110) bleiben
+   „Ort offen“. „Zachswitzsch“ ist vermutlich die Druckform von Zaschwitz (Wettin-Löbejün; eine Straße Zaschwitz–Pfützthal
+   existiert), eine Quelle für die Bezeichnung K 2127 fehlt aber – daher keine Zuordnung ohne Beleg.
 
 ## Folge-PR nach PR #6 (03.12.2026)
 - **E-010 Gemeinde/Ort:** Tabellen `gemeinde` (20 Gemeinden aus Anl. 3 Anh. 2), `ortsteil` (325 Einträge aus
@@ -120,7 +118,10 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - **S. 98:** Kontext „VG Kirchplan Querfurt - 1 H3H-Vermerk …“ → „VG Kirchplan Querfurt - 13“.
 - **N3/N5 Kennzahlen:** Spalten fortlaufend 1–6 (S. 314, 317, 700, 701, 735, 742); mehrzeilige Bezeichnungen vollständig
   (u. a. S. 700, 735, 742, 745, 748, 757). Alle 2.924 Kennzahlwerte unverändert.
-- Prüfungen: 115, 0 fehlgeschlagen. Stichprobe unverändert 1.348/1.350.
+- Nach Prüfung P (PR #13): S. 745/748 Kennzahl-Bezeichnung korrigiert (mittig gesetzte Bezeichnung); Sicht
+  `v_gemeinde_anlagen` (nur Einzelzeilen der Anl. 1–4, getrennt nach Aufwand/Auszahlung und Ertrag/Einzahlung) und
+  Warnhinweis an `v_wert_gemeinde` (alle Ebenen nebeneinander, Summen nur mit Ebenenfilter).
+- Prüfungen: 115 (117 mit `data/aufgabenart.csv`), 0 fehlgeschlagen. Stichprobe unverändert 1.348/1.350.
 
 ## Nächster Schritt
 - Nach Abnahme durch den Prüf-Thread: Merge; danach Auswertungs-Threads (T3–T6) können auf `db/haushalt.sqlite` aufsetzen.

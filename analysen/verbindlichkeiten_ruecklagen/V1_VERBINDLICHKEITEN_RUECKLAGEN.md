@@ -1,6 +1,6 @@
 # V1 – Verbindlichkeiten, Rücklagen und Sonderrücklage 2025–2030
 
-> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 3b12841cb4be…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
+> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 607176e1417b…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Keine Vorjahrespläne (E-007).
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Teil I); andere Dokumente mit Kennung (`HH2027_ANL3` = Anlage 3 Abwägung Kreisumlage, `HH2027_VORLAGE` = Beschlussvorlage). **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[KI]** = Einschätzung der KI, keine Feststellung.
 

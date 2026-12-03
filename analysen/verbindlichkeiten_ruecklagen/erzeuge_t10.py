@@ -391,7 +391,7 @@ def bericht_v1(d, sha):
              "Investitionsfinanzierung 2027 ein (S. 35). Der Betrag kann nur einmal verwendet werden. Nach Einordnung von "
              "Thread R bildet die Kommune Sonderrücklagen „vorrangig zu § 23“ (§ 22 Satz 3 KomHVO), und § 23 nennt für den "
              "Ausgleich nur die Ergebnisrücklagen; die Fußnote ist damit nach dieser Lesart nicht gedeckt "
-             "(`docs/06_RECHTSGRUNDLAGEN.md` Abschnitt 5.4). Für 2027 ändert das nichts, weil auch alle Rücklagen "
+             "(`docs/06_RECHTSGRUNDLAGEN.md` Abschnitt 5.3). Für 2027 ändert das nichts, weil auch alle Rücklagen "
              "zusammen das Defizit nicht decken [R].\n")
     L.append("**Auffälligkeit 2026.** Die Finanzierungstabelle weist für 2026 „erwirtschaftete Abschreibung über die "
              "Tilgung hinaus“ von 3.303,9 TEUR aus (`HH2027_ANL3` S. 14), obwohl der Ergebnisplan 2026 einen "
@@ -481,7 +481,7 @@ def bericht_v2(d, sha, sv, v1):
     L.append(f"Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im "
              f"Investitionsprogramm 2026–2030 sind davon {mio(sv_sum)} Mio. EUR für {sum(1 for m in sv if bund(m))} Maßnahmen eingeplant, "
              f"{mio(rest)} Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Plan belegt einen Teil von "
-             f"Christians These: Mindestens {len(vor26)} Maßnahmen haben vor 2026 begonnen, bei {len(ueber)} davon decken "
+             f"Christians These: Mindestens {len(vor26)} Maßnahmen führen laut Plan schon vor 2026 Kosten, bei {len(ueber)} davon decken "
              f"die Bundesmittel auch vorher veranschlagte Kosten von zusammen {teur(ueber_sum)} TEUR [R], und bei "
              f"{len(voll)} Maßnahmen trägt das Sondervermögen die gesamten Kosten. Mit dem Nachtrag 2026, der die ersten "
              "Straßenbaumaßnahmen aus dem Sondervermögen brachte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR "
@@ -517,14 +517,14 @@ def bericht_v2(d, sha, sv, v1):
              "(Rundung). Der Landesarm für Landsberg (7,7 TEUR) ist nicht mitgezählt.\n")
 
     L.append("## 2 Die Maßnahmen\n")
-    L.append("| Maßnahme | Beginn laut Plan | Gesamtkosten | Auszahlungen 2026–30 | Sondervermögen 2026–30 | "
+    L.append("| Maßnahme | Laufzeit ab (laut Plan) | Gesamtkosten | Auszahlungen 2026–30 | Sondervermögen 2026–30 | "
              "SV minus Auszahlungen | Beleg |\n|---|---|---:|---:|---:|---:|---|")
     for m in sv:
         a, s = sum(m["ausz"].values()), sum(m["sv"].values())
         g = fz(m["gesamt_teur"]) if m["gesamt_teur"] else "–"
         L.append(f"| {m['name']} | {m['beginn']} | {g} | {teur(a)} | {teur(s)} | {teur(s - a, True)} | "
                  f"S. {m['seite']}{', ' + str(TB[m['beleg']][1]) if m['beleg'] not in (None, 'm_kt917') and TB[m['beleg']][1] != m['seite'] else ''} |")
-    L.append("\nTEUR. Beginn und Gesamtkosten aus dem Vorbericht (S. 31–34) bzw. der Maßnahmenbeschreibung in Anlage 3; "
+    L.append("\nTEUR. Laufzeitbeginn (nicht rechtlicher Maßnahmebeginn, siehe Abschnitt 5) und Gesamtkosten aus dem Vorbericht (S. 31–34) bzw. der Maßnahmenbeschreibung in Anlage 3; "
              "Auszahlungen und Sondervermögen aus Anlage 3. Volle Liste: `out/sv_massnahmen.csv`.\n")
 
     L.append("## 3 Prüfung der These\n")
@@ -532,7 +532,7 @@ def bericht_v2(d, sha, sv, v1):
              "das Sondervermögen. Das ist faktisch eine Sanierung des Kreishaushalts: Eigenmittel werden frei, und mit "
              "Bundesschulden werden mehr Sozialausgaben zu Lasten eigener Investitionen finanziert.\n")
     L.append("Die These hat drei Teile. Der Plan 2027 allein erlaubt folgende Aussagen:\n")
-    L.append("### 3.1 Bereits begonnene oder geplante Vorhaben im Sondervermögen – **im Plan belegt, teilweise**\n")
+    L.append("### 3.1 Vor 2026 laufende oder geplante Vorhaben im Sondervermögen – **im Plan belegt, teilweise**\n")
     L.append("Fakten:")
     L.append("- **SekS Leuna:** Laufzeit „gesamt 2025–2029“, Gesamtkosten 8.000,0 TEUR, beantragt aus dem "
              "Sondervermögen 8.000,0 TEUR (S. 31). In Anlage 3 fließen 2026 schon 150,0 TEUR Bundesmittel ohne "
@@ -596,7 +596,8 @@ def bericht_v2(d, sha, sv, v1):
     L.append("- Die Rücklagenübersicht erklärt auch die Sonderrücklage für Investitionen als „zum Haushaltsausgleich "
              "zur Verfügung“ stehend (S. 769, V1 Abschnitt 4).")
     L.append("\n[KI] Rechtlich dürfen Investitionskredite und Investitionszuweisungen nicht für laufende Ausgaben "
-             "eingesetzt werden (§ 108 Abs. 1 KVG LSA, Einordnung R in Abschnitt 5). Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene "
+             "eingesetzt werden (§ 108 Abs. 1 KVG LSA, `docs/06` Abschnitt 5.4, hier Abschnitt 5); auch die Sonderrücklage "
+             "steht nach `docs/06` Abschnitt 5.3 nicht für den Haushaltsausgleich zur Verfügung. Der Kreis hat aber nur eine Kasse: Jeder Euro Bundesmittel, der eigene "
              "Mittel oder Kredite ersetzt, lässt den Finanzmittelbestand später ins Minus laufen und verschiebt den "
              "Zeitpunkt der Kassenkredite, aus denen dann auch die laufenden Fehlbeträge bezahlt werden. In diesem "
              "Sinn ist die These plausibel. Dass gezielt eigene Investitionen zugunsten von Sozialausgaben gestrichen "
@@ -605,7 +606,7 @@ def bericht_v2(d, sha, sv, v1):
 
     L.append("### 3.4 Ergebnis\n")
     L.append("| Teil der These | Stand | Belege |\n|---|---|---|")
-    L.append("| Früher begonnene Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, "
+    L.append("| Früher geplante Vorhaben laufen über das Sondervermögen | teilweise belegt (Leuna, Wettin, "
              "Luppe); Straßenbau 2026 war neu; Wallwitz: 372,0 TEUR ungeklärt | S. 21, 31, 34, 107 |")
     L.append("| Eigenmittel werden frei, Haushalt wird entlastet | belegt für Kredite und Kasse; nicht für den "
              "Ergebnishaushalt | S. 22, 107, `HH2027_ANL3` S. 14 |")
@@ -630,7 +631,7 @@ def bericht_v2(d, sha, sv, v1):
 
     L.append("## 5 Rechtliche Einordnung\n")
     L.append("Einordnung durch Thread R (03.12.2026), Fundstellen und Wortlaut in `docs/06_RECHTSGRUNDLAGEN.md` "
-             "Abschnitt 5.4 und `docs/recht/WORTLAUT_AUSZUEGE.md`:\n")
+             "Abschnitt 5.3 (Rücklagen) und 5.4 (Sondervermögen), Wortlaut in `docs/recht/WORTLAUT_AUSZUEGE.md`:\n")
     L.append("- **Stichtag:** Förderfähig sind Maßnahmen, „sofern sie nicht vor dem 1. Januar 2025 begonnen wurden“ "
              "(§ 4 Abs. 1 LuKIFG). Früher begonnene Vorhaben nur als selbständiger Abschnitt. Für Maßnahmen mit Beginn "
              "vor dem 01.01.2026 verlangt § 9 Abs. 1 Satz 2 Infra-SVG eine nachgeholte Anzeige.")
@@ -645,13 +646,19 @@ def bericht_v2(d, sha, sv, v1):
              "nachrangig, wenn eine andere Finanzierung möglich ist (§ 99 Abs. 5). Sondervermögen senkt den Kreditbedarf, "
              "finanziert aber nichts Konsumtives; der Ergebnishaushalt wird nur mittelbar entlastet (frei bleibende "
              "Eigenmittel, Zinsen).\n")
+    L.append("**Laufzeit laut Plan ist nicht Maßnahmebeginn.** Die Laufzeiten in diesem Bericht („gesamt 2023–2027“ "
+             "usw., S. 31–34) geben an, ab wann der Plan Kosten führt. Maßgeblich nach § 4 Abs. 1 LuKIFG ist der "
+             "rechtliche Maßnahmebeginn (in der Regel Vergabe oder Baubeginn); den nennt der Plan für kein Vorhaben. Eine "
+             "Laufzeit ab 2023 ist deshalb ein Hinweis auf einen Beginn vor dem Stichtag 01.01.2025, kein Beleg.\n")
     L.append("Folgen für diesen Bericht:\n")
     L.append("- Die Umfinanzierung früher geplanter Vorhaben (Abschnitt 3.1) ist **rechtlich zulässig**. „Sanierung des "
              "Kreishaushalts“ bleibt eine Bewertung, kein Rechtsverstoß.")
-    L.append("- **Brücke über die Luppe:** Der Plan nennt „gesamt 2023–2027“ (S. 34), also Kosten vor 2025. Förderfähig "
-             "ist sie dann nur als selbständiger Abschnitt; den Baubeginn nennt der Plan nicht (Frage an die Verwaltung).")
-    L.append("- **Leuna (Laufzeit ab 2025) und Wettin (Kosten vor 2026):** zulässig, sofern nach dem 01.01.2025 begonnen; "
-             "Beginn vor 2026 erfordert die nachgeholte Anzeige (§ 9 Abs. 1 Satz 2 Infra-SVG).\n")
+    L.append("- **Brücke über die Luppe:** Laufzeit laut Plan „gesamt 2023–2027“ (S. 34), also Kosten vor 2025. Liegt auch "
+             "der rechtliche Maßnahmebeginn vor dem 01.01.2025, ist sie nur als selbständiger Abschnitt förderfähig; den "
+             "Maßnahmebeginn nennt der Plan nicht (Frage an die Verwaltung).")
+    L.append("- **Leuna (Laufzeit laut Plan ab 2025) und Wettin (Kosten vor 2026):** zulässig, sofern der rechtliche "
+             "Maßnahmebeginn am oder nach dem 01.01.2025 liegt; bei Beginn vor 2026 ist die Anzeige nachzuholen "
+             "(§ 9 Abs. 1 Satz 2 Infra-SVG). Den Beginn nennt der Plan auch hier nicht.\n")
     L.append("## 6 Vorjahresvergleich (Modell, noch ohne Daten)\n")
     L.append("Nach Freigabe der Vorjahres-PDFs (E-007) wird für jede Maßnahme aus Abschnitt 2 geprüft:\n")
     L.append("1. Stand die Maßnahme im Investitionsprogramm 2024, 2025 oder 2026 (Ursprungsplan und Nachtrag)?")

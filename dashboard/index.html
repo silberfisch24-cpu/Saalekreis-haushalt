@@ -168,6 +168,10 @@ const DV="2026-12-04-0600"; // Datenversion: bei jeder Veröffentlichung ändern
 const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
 let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
 const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub
+function berPfad(p){ // vorhandener Bericht zu einem Pfad, sonst null; eindeutiger Dateiende-Treffer als Rückfall
+  const L=D?.berichte_pfade||[]; if(L.includes(p)) return p;
+  const k=L.filter(x=>x.endsWith("/"+p.replace(/^(\.\.\/)+/,"")));return k.length===1?k[0]:null;
+}
 function repoPfad(u,basis){ // Link → [Pfad im Repo, Anker] oder null (fremde Seite)
   let m=u.match(/^https:\/\/github\.com\/silberfisch24-cpu\/Saalekreis-haushalt\/(?:blob|tree)\/main\/([^#?]+)(?:#(.*))?$/i);
   if(m) return [decodeURIComponent(m[1]),m[2]||""];
@@ -1063,10 +1067,11 @@ function mdInline(t){
   // Links: Berichte (.md) im Repo öffnen im Atlas (#b-…); andere Repo-Dateien (CSV, Skripte) bleiben Text; fremde Seiten neues Fenster
   h=h.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,txt,u)=>{const url=u.replace(/&amp;/g,"&"),t=txt.replace(/`/g,"");
     if(url.startsWith("#")) return `<a href="${esc(url)}">${t}</a>`;
-    const r=repoPfad(url,MDB); if(r) return /\.md$/i.test(r[0])?`<a href="${esc(BER(r[0],r[1]))}">${t}</a>`:t;
+    const r=repoPfad(url,MDB); if(r){const q=/\.md$/i.test(r[0])&&(berPfad(r[0])||berPfad(url.split("#")[0]));return q?`<a href="${esc(BER(q,r[1]))}">${t}</a>`:t;}
+    if(/^\/mnt\//.test(url)) return t;
     return `<a href="${esc(url)}" target="_blank" rel="noopener">${t} ↗</a>`});
   h=h.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g,"$1<i>$2</i>").replace(/`([^`]+)`/g,(m,c)=>{ // Dateiname eines Berichts in Code-Schrift: im Atlas öffnen
-    if(/^[\w./ -]+\.md$/.test(c)){const r=/^(analysen|docs)\//.test(c)?[c,""]:repoPfad(c,MDB);if(r)return `<a href="${esc(BER(r[0],r[1]))}"><code>${c}</code></a>`}
+    if(/^[\w./ -]+\.md$/.test(c)&&!c.startsWith("/")){const r=/^(analysen|docs)\//.test(c)?[c,""]:repoPfad(c,MDB),q=r&&(berPfad(r[0])||berPfad(c));if(q)return `<a href="${esc(BER(q,r[1]))}"><code>${c}</code></a>`}
     return `<code>${c}</code>`});
   h=h.replace(/\[((?:R|E|KI|These|Muster)(?:, [^\]]+)?)\]/g,(m,k)=>`<span class="badge" title="${esc(BK[k.replace(/<[^>]+>/g,"")]||"Kennzeichen T8: "+k.replace(/<[^>]+>/g,""))}">${k}</span>`);
   const L=(d,s)=>beleg(d,+s).replace(/>[^<]*<\/a>$/,`>S. ${s}</a>`);
@@ -1315,7 +1320,7 @@ async function holen(url,label){
 }
 let seitenPromise=null;
 let BERICHTE=null,berPromise=null;
-function ladeBerichte(){return berPromise||(berPromise=holen("berichte.json?v="+DV).then(x=>{BERICHTE=x;if(/^#b-/.test(location.hash))route();}).catch(()=>{BERICHTE={}}));}
+function ladeBerichte(){return berPromise||(berPromise=holen("berichte.json?v="+DV).then(x=>{BERICHTE=x;if(/^#b-/.test(location.hash)){route();berichtAnker();}}).catch(()=>{BERICHTE={}}));}
 function vBericht(pfad){
   if(!BERICHTE){ladeBerichte();return `<div><p class="eyebrow">Bericht</p><h1>Bericht wird geladen …</h1></div>`;}
   const t=BERICHTE[pfad]; if(t==null) return `<div><p class="eyebrow">Bericht</p><h1>Nicht gefunden</h1><p class="hint">Der Bericht ${esc(pfad)} ist in diesem Datenstand nicht enthalten.</p></div>`;

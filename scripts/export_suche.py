@@ -454,7 +454,10 @@ def main(outdir):
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     seiten = q("""SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND length(trim(text)) > 0
                   ORDER BY dokument_id, seite""") + seiten26
-    (out / "berichte.json").write_text(json.dumps(berichte_md(), ensure_ascii=False, separators=(",", ":")))
+    ber = berichte_md()
+    (out / "berichte.json").write_text(json.dumps(ber, ensure_ascii=False, separators=(",", ":")))
+    daten["berichte_pfade"] = sorted(ber)  # Atlas verlinkt nur Berichte, die es auch zeigt (Hinweis P zu #131)
+    (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     (out / "seiten.json").write_text(json.dumps(seiten, ensure_ascii=False, separators=(",", ":")))
     for f in ("daten.json", "seiten.json"):
         print(f, round((out / f).stat().st_size / 1e6, 2), "MB")

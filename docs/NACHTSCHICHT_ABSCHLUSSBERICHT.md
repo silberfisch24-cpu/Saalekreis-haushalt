@@ -3,7 +3,7 @@
 *Thread Ü · Stand 04.12.2026, 06:40 · Grundlage: `docs/NACHTSCHICHT_CHECKLISTE.md` in main*
 
 ## Kernaussage
-Alle 41 Punkte der Checkliste sind geliefert, von P geprüft und gemergt (PRs #101–#130). Kein Text sagt mehr
+Alle 36 geplanten Punkte der Checkliste sind geliefert (C6, Kontenreihe 2020–2023, bewusst nicht geplant), von P geprüft und gemergt (PRs #101–#130). Kein Text sagt mehr
 „Vorjahre fehlen“. Offen sind nur Punkte, die Christians PC brauchen, und drei begründet nicht lösbare Lücken.
 
 ## Erledigt

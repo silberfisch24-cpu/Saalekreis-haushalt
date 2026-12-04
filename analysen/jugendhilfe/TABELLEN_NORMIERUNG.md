@@ -26,7 +26,7 @@ Auffälligkeit: Ist 2022 und Ist 2023 sind in allen Plänen ab HH 2025 gleich (1
 
 ## N2 Jugendhilfe je Einwohner [R]
 
-| Jahr | Einwohner | Zehn Hilfearten, Aufwand | je Einwohner | Zuschuss Teilbudget 07 | je Einwohner |
+| Jahr | Einwohner | Zehn Hilfearten, Aufwand | je Einwohner | Zuschuss Teilbudget 07 (ohne Querbudgets) | je Einwohner |
 |---|---:|---:|---:|---:|---:|
 | 2016 | 185.951 | 13,1 Mio. € | 70 € | – | – |
 | 2017 | 185.494 | 14,9 Mio. € | 80 € | – | – |

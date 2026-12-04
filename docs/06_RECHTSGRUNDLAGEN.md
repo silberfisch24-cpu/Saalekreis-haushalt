@@ -87,6 +87,16 @@
 | R-Q44 | Erwachsenenbildungsgesetz (EBG LSA) v. 25.03.2021 | § 1 i. d. F. ab 05.04.2024 | landesrecht, `jlr-NNLST0000411B` | 03.12.2026 |
 | R-Q45 | Landeswaldgesetz (LWaldG) v. 25.02.2016 | zuletzt geändert durch G v. 02.07.2024 (GVBl. LSA S. 196) | landesrecht, `jlr-NNLST0000420A` | 03.12.2026 |
 | R-Q46 | Landesjagdgesetz (LJagdG) v. 23.07.1991 | Änderungsstand auf der Seite nicht eindeutig | landesrecht, `jlr-NNLST0000410E` | 03.12.2026 |
+| R-Q47 | Verfassung des Landes Sachsen-Anhalt, Art. 87, 88 (GVBl. LSA 1992, 600) | Art. 87 und 88 laut Portal gültig ab 18.07.1992, ohne spätere Änderung | landesrecht, `jlr-NNLST0000411DNN00000000140`, `…141` (erst von T12 gelesen, von R am Wortlaut gegengelesen) | 04.12.2026 |
+| R-Q48 | Grundgesetz Art. 84 Abs. 1 Satz 7, Art. 85 Abs. 1 Satz 2, Art. 104a | aktuelle Fassung | `gesetze-im-internet.de/gg/art_84.html`, `art_104a.html` (von R gegengelesen); Art. 85 nur von T12 gelesen ◐ | 04.12.2026 |
+| R-Q49 | SGB IV § 7 Abs. 1, § 127 (Übergangsregelung Lehrtätigkeiten) | § 127 i. d. F. Art. 3 des Dreizehnten Gesetzes zur Änderung des SGB II und anderer Gesetze v. 16.04.2026, BGBl. 2026 I Nr. 107, m. W. v. 23.04.2026 (Fundstelle über buzer.de ◐; BGBl-PDF aus der Cloud gesperrt) | `gesetze-im-internet.de/sgb_4/__7.html`, `__127.html` | 04.12.2026 |
+| R-Q50 | BSG, Urt. v. 28.06.2022 – B 12 R 3/20 R („Herrenberg“) | Leitsätze | `bsg.bund.de/SharedDocs/Entscheidungen/DE/2022/2022_06_28_B_12_R_03_20_R.html` | 04.12.2026 |
+| R-Q51 | Verordnung zur Förderung der Musikschulen v. 19.03.2013 (GVBl. LSA 2013, 130) | in Kraft mit Wirkung vom 01.01.2013 | landesrecht, `jlr-NNLST000044E2` | 04.12.2026 |
+| R-Q52 | OVG LSA, Urt. v. 24.11.2022 – 1 L 124/19 (parallel 1 L 125/19, 1 L 126/19) | Leitsätze | landesrecht, `NJRE001524057` | 04.12.2026 |
+| R-Q53 | Musikschulrichtlinie LSA, Erl. StK v. 01.02.2024 – StK-62-57001, MBl. LSA 2024, 192 | gültig 19.03.2024 bis 30.06.2027 | landesrecht, `VVST-VVST000013277` | 04.12.2026 |
+| R-Q54 | Richtlinie Zusammenhangstätigkeiten Musikschulen, Erl. StK v. 26.09.2022 – StK-62-57300, MBl. LSA 2022, 525 | gültig 15.10.2022 bis 31.05.2027 | landesrecht, `VVST-VVST000012554` | 04.12.2026 |
+| R-Q55 | Kulturfördergesetz LSA (KulturFöG LSA) v. 17.06.2026 (GVBl. LSA 2026, 304) | gültig ab 01.07.2026 | landesrecht, `jlr-NNLST000040E5` | 04.12.2026 |
+| R-Q56 | TzBfG § 14 | aktuelle Fassung | `gesetze-im-internet.de/tzbfg/__14.html` | 04.12.2026 |
 | R-Q13 | LVerfG LSA, Beschluss v. 24.08.2021 – LVG 21/14 (zitiert § 71 SchulG LSA auszugsweise) | – | `verfassungsgericht.sachsen-anhalt.de/…/LVerfG-LSA_20210824_21-14_Beschluss.pdf` (nur über Suchindex gelesen) | 03.12.2026 |
 
 Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Das KVG LSA wurde danach geändert (zuletzt 17.12.2025, R-Q14).
@@ -135,6 +145,38 @@ Regelfall gebunden, Abweichung nur in atypischen Fällen; der **Umfang** bleibt 
 gestaltbar. Rechtsanspruch mit Bedarfsprüfung im Einzelfall (z. B. § 27 SGB VIII) → Umfang durch den Einzelfallbedarf gebunden,
 nicht durch Haushaltsbeschluss. Unbestimmte Rechtsbegriffe („angemessen“, „ausreichend“, „erforderlich“) binden das Ob, setzen
 aber kein beziffertes Niveau; der Umfang gilt dann nach E-010 als gestaltbar.
+
+### 0.4 Konnexität: Verfassungsrahmen (R-Q47, R-Q48; Anlass T12)
+
+**Fakt (Wortlaut ✔):**
+- Art. 87 Abs. 2 Verf LSA: Die Kommunen sind „berechtigt und im Rahmen ihrer Leistungsfähigkeit verpflichtet, in ihrem Gebiet
+  alle öffentlichen Aufgaben selbständig wahrzunehmen“, soweit nicht Gesetze sie anderen Stellen übertragen.
+- Art. 87 Abs. 3: „Den Kommunen können durch Gesetz Pflichtaufgaben zur Erfüllung in eigener Verantwortung zugewiesen und
+  staatliche Aufgaben zur Erfüllung nach Weisung übertragen werden. Dabei ist gleichzeitig die Deckung der Kosten zu regeln. Führt
+  die Aufgabenwahrnehmung zu einer Mehrbelastung der Kommunen, ist ein angemessener Ausgleich zu schaffen.“
+- Art. 88 Abs. 1: „Das Land sorgt dafür, daß die Kommunen über Finanzmittel verfügen, die zur angemessenen Erfüllung ihrer
+  Aufgaben erforderlich sind.“ Abs. 2: Finanzkraftausgleich „auf Grund eines Gesetzes“.
+- Art. 84 Abs. 1 Satz 7 GG: „Durch Bundesgesetz dürfen Gemeinden und Gemeindeverbänden Aufgaben nicht übertragen werden.“
+  Art. 104a Abs. 1, 3, 5 GG: Trennungsprinzip; Bundesbeteiligung an Geldleistungen; bei den Kosten der Unterkunft (SGB II)
+  Bundesauftragsverwaltung erst ab drei Vierteln Bundesanteil; Verwaltungsausgaben trägt, wer die Behörde unterhält.
+- FAG ✔ (R-Q02, S. 3–4): Auftragskostenpauschale für den übertragenen Wirkungskreis, Landkreise 280.473.100 € (2024),
+  287.780.400 € (2025), 295.290.400 € (2026), Verteilung nach Einwohnern (§ 4). Für Jahre nach 2026 ist die Ausstattung
+  „rechtzeitig zu ermitteln und anzupassen“; Maßstab sind „die notwendigen kommunalen Aufgaben bei effizienter Aufgabenerfüllung“
+  (§ 2 Abs. 3).
+
+**Einstufung R:**
+- Art. 87 Abs. 3 Verf LSA gilt für beide Arten zugewiesener Aufgaben: Pflichtaufgaben im eigenen Wirkungskreis **und**
+  übertragene Aufgaben. Satz 2 verlangt eine Kostenregel im zuweisenden Gesetz, Satz 3 bei Mehrbelastung einen **angemessenen**,
+  nicht zwingend vollen Ausgleich. Freiwillige Aufgaben fallen nicht darunter.
+- Weil der Bund seit der Föderalismusreform 2006 Kommunen keine Aufgaben mehr übertragen darf (Art. 84 Abs. 1 Satz 7 GG), richtet
+  sich ein Ausgleichsanspruch für neue oder geänderte Aufgaben an das Land, soweit dieses die Aufgabe durch Landesgesetz zuweist
+  (AG SGB XII, Grundsicherungsgesetz LSA, KJHG-LSA, AufnG, FamBeFöG). Zuweisungen aus Bundesrecht vor 2006 gelten fort
+  (Art. 125a GG ○, nicht am Wortlaut geprüft); ob und wann die LSA-Ausführungsgesetze sie in Landeszuweisungen überführt haben,
+  ist je Gesetz zu prüfen.
+- Heranziehung (Hilfe zur Pflege, Eingliederungshilfe): Der Kreis handelt im Namen des Landes (§ 6 AG SGB XII, § 2 AG SGB IX);
+  das ist weder eigener noch übertragener Wirkungskreis des Kreises. Eine Kostenregel dafür fehlt in beiden Ausführungsgesetzen
+  (Wortsuche ohne Treffer). Ob sie anderswo steht (FAG, Verordnung), ist ○.
+- Offen ○: Rechtsprechung des LVerfG LSA zu Art. 87 Abs. 3 und Art. 88 (P-R09, erweitert).
 
 ---
 
@@ -387,6 +429,32 @@ ausdrücklichen Satz zum Wirkungskreis; wo er fehlt, steht ◐. Seit Nachtrag 4 
   Landesförderung 2026 und 2027 je 5.295.800 € an anerkannte Einrichtungen (§ 12). Einstufung R: „gehalten“ ist eine schwache
   Hinwirkungspflicht ohne Vorgabe zu Form oder Umfang; eine eigene Kreisvolkshochschule (27111) ist damit nicht vorgeschrieben,
   „freiwillig“ bleibt vertretbar, sollte aber den Hinweis auf § 1 Abs. 7 EBG tragen.
+- **Musikschulen, vertieft (Anlass T14, R-Q49 bis R-Q56):**
+  - *Kulturfördergesetz ✔:* Kommunen „nehmen die Aufgaben der Kulturförderung im Rahmen ihrer Selbstverwaltung in eigener
+    Verantwortung wahr“; Land und Kommunen „ergänzen sich“ (§ 1 Abs. 3 KulturFöG). Das Land fördert u. a. „die strukturelle
+    Verbesserung der Arbeitsbedingungen von Musikschulen“ (§ 14 Abs. 2 Nr. 2); die Musikschulförderung selbst „richtet sich nach“
+    dem MSG (§ 14 Abs. 3). Einstufung R: keine Pflichtaufgabe, keine Mindestquote; Kreismusikschule bleibt freiwillig.
+  - *Musikschul-VO ✔:* mindestens 120 Wochenstunden; „Der Träger soll dafür Sorge tragen, dass der überwiegende Anteil der
+    Wochenstunden durch festangestellte Lehrkräfte geleistet wird“ (§ 2 Abs. 4). **Aber:** OVG LSA, Urt. v. 24.11.2022 –
+    1 L 124/19 ✔ (Leitsatz 2): § 2 Abs. 4 Satz 2 findet im MSG „keine geeignete Ermächtigungsgrundlage“; die Festanstellung ist
+    „kein Merkmal der Qualifizierung“ (Leitsatz 1). Einstufung R: Als Fördervoraussetzung des Landes ist die Festanstellungsquote
+    damit nicht durchsetzbar.
+  - *Richtlinien ✔:* Musikschulrichtlinie (MBl. LSA 2024, 192): Projektförderung, Festbetrag, Land „kann bis zu 50 v. H. des
+    gesamten Unterrichtsvolumens“ fördern (Nr. 5.1); gilt bis **30.06.2027**. Richtlinie Zusammenhangstätigkeiten (MBl. LSA 2022,
+    525): nur bei mindestens 50 % Unterricht durch Festangestellte (Nr. 4.2), öffentliche Träger „müssen“ nach TVöD beschäftigen
+    (Nr. 4.3), Trägerzuschuss „darf nicht niedriger als die jeweilige Höhe des Finanzjahres 2021 sein“ (Nr. 4.4), bis 1.600 € je
+    Zeitstunde (Nr. 5.4); gilt bis **31.05.2027**. Nachfolgeregelungen am 04.12.2026 im Portal nicht gefunden ○.
+  - *Sozialversicherung ✔:* „Anhaltspunkte für eine Beschäftigung sind eine Tätigkeit nach Weisungen und eine Eingliederung in die
+    Arbeitsorganisation des Weisungsgebers“ (§ 7 Abs. 1 Satz 2 SGB IV). BSG B 12 R 3/20 R, Leitsatz 1: Versicherungspflicht von
+    Musikschul-Lehrkräften ist „nicht deshalb von vornherein ausgeschlossen, weil die Beteiligten erkennbar eine selbstständige
+    Tätigkeit vereinbaren wollten“. § 127 SGB IV: Versicherungspflicht erst ab **01.01.2028**, wenn beide Parteien bei
+    Vertragsschluss von Selbständigkeit ausgingen und die Lehrkraft zustimmt; ohne Feststellung bis 31.12.2027 keine Versicherungs-
+    und Beitragspflicht (Abs. 1).
+  - *Befristung ✔ (§ 14 TzBfG):* Ohne Sachgrund höchstens zwei Jahre, bis zu dreimal verlängerbar, nicht bei Vorbeschäftigung
+    beim selben Arbeitgeber (Abs. 2); Tarifverträge können abweichen. Einstufung R (Risikohinweis, keine Rechtsberatung): Eine
+    Befristung vom 01.04.2024 bis 31.12.2027 (45 Monate) überschreitet die zwei Jahre und trägt nur mit Sachgrund nach Abs. 1
+    (in Betracht: Nr. 1 vorübergehender Bedarf, Nr. 7 Haushaltsmittel für befristete Beschäftigung). Abweichende Regeln im TVöD,
+    Rechtsfolgen (§§ 16, 17 TzBfG) und BAG-Rechtsprechung zu Nr. 7 bei kommunalen Haushalten: ○, nicht geprüft.
 - Haushaltsrechtliche Bindung: Bei unausgeglichenem Haushalt verlangt das Konsolidierungskonzept Maßnahmen zum Ausgleich
   (§ 100 Abs. 3 KVG LSA ✔). Eine ausdrückliche Norm, die freiwillige Leistungen bei Defizit beschränkt, enthält das KVG LSA in der
   Lesefassung R-Q01 **nicht**; Erlasse der Kommunalaufsicht dazu ○.
@@ -585,7 +653,7 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 | P-R06 | ÖPNVG LSA ✔ erledigt (R-Q22) | – |
 | P-R07 | AG SGB XII, AG SGB IX, Grundsicherungsgesetz, AufnG ✔ erledigt (R-Q23 bis R-Q26). Offen: Kostentragung bei Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) | landesrecht / HH-Plan |
 | P-R08 | BrSchG, RettDG, KatSG, GDG, StrG, AbfG ✔ erledigt (R-Q27 bis R-Q32). PsychKG, DenkmSchG, SOG, AllgZustVO-Kom, BauO, NatSchG, WG ✔ erledigt (R-Q33 bis R-Q42). LWaldG, LJagdG ✔ (R-Q45, R-Q46) | landesrecht |
-| P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
+| P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) und zu Art. 87 Abs. 3, Art. 88 Verf LSA (Konnexität, T12); Art. 125a GG am Wortlaut – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
 | P-R10 | Erlasse der Kommunalaufsicht zu freiwilligen Leistungen bei Konsolidierung | MI LSA / LVwA |
 | P-R11 | KomHVO § 21 Abs. 2 erledigt (Mittel müssen „für ihren Zweck rechtzeitig verfügbar“ sein); offen: § 47 Nr. 9. Für 2027 ohne Bedeutung, weil § 98 Abs. 3 Nr. 2 erst ab 2028 gilt | landesrecht |
 | P-R12 | KomHVO §§ 1, 6, 22–24 erledigt (5.3). Offen: verbindliches Muster der Rücklagenübersicht (Verwaltungsvorschrift) | landesrecht |

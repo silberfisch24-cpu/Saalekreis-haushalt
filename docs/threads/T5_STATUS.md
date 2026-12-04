@@ -142,3 +142,35 @@
 - Nutzen deshalb gering. Wenn Christian eine längere Reihe will: Beschluss-PDFs HH 2022 und 2023 (Teil I mit Produktblättern)
   beschaffen und von T2 einlesen lassen. Hinweis als Kontext: Der Entwurf 2021 nennt 817/660/787 Musikschüler (Ist 2019),
   2025 sind es 751/597/750 (ungeprüfte Textfassung).
+
+## Gesamtübersicht 2023–2030 (04.12.2026, Auftrag Christian 14:20 über Koordinator)
+- Neues Skript `analysen/aufgabenart/freiwillig/erzeuge_gesamtuebersicht.py`: alle 30 Objekte, Ist 2023–2025, Plan 2026/2027,
+  FiPla 2028–2030, je Nutzer aus `normierung.csv`. Ausgaben `gesamtuebersicht.csv`, `grafiken/gesamt_jahre.svg`,
+  `grafiken/gesamt_veraenderung.svg` (Mittellinie, orange Anstieg oben, blau Rückgang unten), Tabelle in AUSWERTUNG.md
+  Abschnitt 1 unter „Weitere Details“ (Marker GESAMT).
+- „Auf einen Blick“ Punkt 1 neu: freiwillige Produkte 7,4 → 10,1 → 11,6 Mio. EUR (2023/2027/2030, +56 %), alle Objekte
+  11,8 → 18,2 Mio. EUR. Keine Jahre vor 2023 (Christian). Musikschul-Text nicht verändert (kommt aus T14).
+
+## Kosten je Nutzer 2023–2027 (04.12.2026, Christian 14:31 „Gesamtauswertung Kosten/Nutzer nicht sichtbar“)
+- Neuer Abschnitt 1a in AUSWERTUNG.md mit „Auf einen Blick“, Grafik (zunächst Sammelgrafik, ab 04.12. 15 Uhr ersetzt durch Einzelgrafiken je Objekt)
+  (Veränderung je Nutzer Ist 2023 → Plan 2027 in %, Strich = Ist 2025), Tabelle unter „Weitere Details“ (Marker JENUTZER).
+- Skript `erzeuge_je_nutzer.py`, Daten `je_nutzer.csv` (aus `normierung.csv`). 7 Objekte mit Nutzerzahl (8 Kennzahlen);
+  23 Objekte ohne Nutzerzahl im Plan benannt (Sporthallen/Wohnheime nur Fläche, Linie 5 nur EUR, übrige ohne Grundzahlen).
+- Musikschul-Tiefe bleibt bei T14.
+- 04.12. (Christian 14:46): Sammelgrafik ersetzt durch je Objekt eine Grafik `grafiken/je_nutzer_<produkt>.svg`
+  (links Nutzer, rechts Kosten je Nutzer, gestrichelt ohne Gebäudeunterhalt 521100/521101, der ab 2027 in 11171 steht).
+  Burg je Besucher ohne Gebäudeunterhalt 51,40 → 34,46 EUR (−33 %) statt 54,59 → 34,46 EUR (−37 %).
+
+## Gegencheck Besucher und Main Finding Kultur (04.12.2026, Christian 14:49/14:53)
+- `erzeuge_gegencheck.py`: Erlös 446102 ÷ Eintrittspreis (Spanne 3–6 EUR, Bauernmuseum 2–6 EUR, Recherche 04.12.) gegen
+  gemeldete Besucher Ist 2023–2025; Grafik `grafiken/gegencheck_besucher.svg`, Tabelle in AUSWERTUNG 2.8 (Marker GEGENCHECK).
+- `MAIN_FINDING_KULTUR.md`: fünf Befunde Burg/Museen (Zählung, Eintritt 27–54 %, Konto 446111 = 0, Gebäudeunterhalt nach
+  11171, Bauernmuseum-Erlös zu hoch). Platz im Atlas klärt Koordinator mit Christian; T2 baut vorerst Block oben auf #freiwillig.
+
+## Burg-Befund in Gesamtauswertung und Burg-Detail, Investitionen geprüft (04.12.2026, Christian 14:58)
+- `erzeuge_burg_befund.py`: `grafiken/burg_befund.svg` (Besucher gemeldet/zahlend, Gebäudeunterhalt 25212 2023–2027) und
+  `grafiken/gebaeudeunterhalt_verlagerung.svg` (521100+521101 Kulturprodukte vs. 11171, 2023–2028), `gebaeudeunterhalt.csv`.
+- AUSWERTUNG: Abschnitt 1 „Datenlage Kultur [R]“ mit zwei Grafiken; 2.1 „Kernaussage Befund [R]“ mit Grafik und
+  „Investitionen geprüft [R]“; Auf einen Blick Punkt 8 neu. MAIN_FINDING_KULTUR um Investitionen ergänzt.
+- Investitionen: Plan 2026–2030 vollständig (Anl. 3/4), Lücken: kein Ist je Maßnahme, Förderung Dicker Heinrich fehlt,
+  nur Zuwegung/Parkplatz verschoben (Eselstall/Dicker Heinrich 2025: Bau offen; Spaltenverschiebung Anl. 3 beachten), Scheune Bauernmuseum im Burg-Produkt, Fürstenhaus als Unterhaltung.

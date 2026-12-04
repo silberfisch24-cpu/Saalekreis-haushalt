@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="262" viewBox="0 0 720 262" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Musikschule Merseburg: Schüler und Kosten je Schüler">
+<style>
+  .t{fill:#1f2328}.m{fill:#59636e}.g{stroke:#d0d7de}.linie{stroke:#59636e;stroke-width:2;fill:none}
+  .ohne{stroke:#59636e;stroke-width:1.5;stroke-dasharray:4 3;fill:none}
+  .ist{fill:#6e7781}.plan{fill:#0f766e}
+  @media (prefers-color-scheme: dark){.t{fill:#e6edf3}.m{fill:#9198a1}.g{stroke:#3d444d}
+  .linie{stroke:#9198a1}.ohne{stroke:#9198a1}.ist{fill:#9198a1}.plan{fill:#2dd4bf}}
+</style>
+<text class="t" x="16" y="22" font-size="15" font-weight="bold">Musikschule Merseburg</text>
+<text class="t" x="16" y="48" font-size="12" font-weight="bold">Schüler (Anzahl)</text>
+<line class="g" x1="16" x2="336" y1="182" y2="182"/>
+<polyline class="linie" points="34.0,83.7 105.0,82.5 176.0,83.5 247.0,84.4 318.0,80.3"/>
+<circle class="ist" cx="34.0" cy="83.7" r="4"/>
+<text class="t" x="34.0" y="74.7" font-size="11" text-anchor="middle">749</text>
+<text class="m" x="34.0" y="198" font-size="11" text-anchor="middle">2023</text>
+<text class="m" x="34.0" y="211" font-size="9.5" text-anchor="middle">Ist</text>
+<circle class="ist" cx="105.0" cy="82.5" r="4"/>
+<text class="t" x="105.0" y="73.5" font-size="11" text-anchor="middle">758</text>
+<text class="m" x="105.0" y="198" font-size="11" text-anchor="middle">2024</text>
+<text class="m" x="105.0" y="211" font-size="9.5" text-anchor="middle">Ist</text>
+<circle class="ist" cx="176.0" cy="83.5" r="4"/>
+<text class="t" x="176.0" y="74.5" font-size="11" text-anchor="middle">751</text>
+<text class="m" x="176.0" y="198" font-size="11" text-anchor="middle">2025</text>
+<text class="m" x="176.0" y="211" font-size="9.5" text-anchor="middle">Ist</text>
+<circle class="plan" cx="247.0" cy="84.4" r="4"/>
+<text class="t" x="247.0" y="75.4" font-size="11" text-anchor="middle">744</text>
+<text class="m" x="247.0" y="198" font-size="11" text-anchor="middle">2026</text>
+<text class="m" x="247.0" y="211" font-size="9.5" text-anchor="middle">Plan</text>
+<circle class="plan" cx="318.0" cy="80.3" r="4"/>
+<text class="t" x="318.0" y="71.3" font-size="11" text-anchor="middle">775</text>
+<text class="m" x="318.0" y="198" font-size="11" text-anchor="middle">2027</text>
+<text class="m" x="318.0" y="211" font-size="9.5" text-anchor="middle">Plan</text>
+<text class="t" x="380" y="48" font-size="12" font-weight="bold">Zuschussbedarf je Schüler (EUR)</text>
+<line class="g" x1="380" x2="700" y1="182" y2="182"/>
+<polyline class="ohne" points="398.0,109.5 469.0,96.0 540.0,97.3 611.0,105.7 682.0,80.3"/>
+<polyline class="linie" points="398.0,108.9 469.0,95.8 540.0,97.2 611.0,105.2 682.0,80.3"/>
+<circle class="ist" cx="398.0" cy="108.9" r="4"/>
+<text class="t" x="398.0" y="99.9" font-size="11" text-anchor="middle">1.072</text>
+<text class="m" x="398.0" y="198" font-size="11" text-anchor="middle">2023</text>
+<text class="m" x="398.0" y="211" font-size="9.5" text-anchor="middle">Ist</text>
+<circle class="ist" cx="469.0" cy="95.8" r="4"/>
+<text class="t" x="469.0" y="86.8" font-size="11" text-anchor="middle">1.264</text>
+<text class="m" x="469.0" y="198" font-size="11" text-anchor="middle">2024</text>
+<text class="m" x="469.0" y="211" font-size="9.5" text-anchor="middle">Ist</text>
+<circle class="ist" cx="540.0" cy="97.2" r="4"/>
+<text class="t" x="540.0" y="88.2" font-size="11" text-anchor="middle">1.243</text>
+<text class="m" x="540.0" y="198" font-size="11" text-anchor="middle">2025</text>
+<text class="m" x="540.0" y="211" font-size="9.5" text-anchor="middle">Ist</text>
+<circle class="plan" cx="611.0" cy="105.2" r="4"/>
+<text class="t" x="611.0" y="96.2" font-size="11" text-anchor="middle">1.126</text>
+<text class="m" x="611.0" y="198" font-size="11" text-anchor="middle">2026</text>
+<text class="m" x="611.0" y="211" font-size="9.5" text-anchor="middle">Plan</text>
+<circle class="plan" cx="682.0" cy="80.3" r="4"/>
+<text class="t" x="682.0" y="71.3" font-size="11" text-anchor="middle">1.491</text>
+<text class="m" x="682.0" y="198" font-size="11" text-anchor="middle">2027</text>
+<text class="m" x="682.0" y="211" font-size="9.5" text-anchor="middle">Plan</text>
+<text class="m" x="16" y="238" font-size="10">Punkte: grau Ist, petrol Plan · gestrichelt: ohne Gebäudeunterhalt (ab 2027 im Immobilienmanagement)</text>
+<text class="m" x="16" y="252" font-size="10">Quelle: HH2025_T1 S. 470/472, HH2026_T1 S. 474/476, HH2027_T1 S. 509/511 (Nutzer/Zuschuss). [R]</text>
+</svg>

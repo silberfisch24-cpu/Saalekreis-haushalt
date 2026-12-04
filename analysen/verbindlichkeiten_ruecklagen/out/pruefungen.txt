@@ -1,4 +1,4 @@
-T10 Prüfungen – DB eb99cf37294d – 282/282 OK
+T10 Prüfungen – DB eb99cf37294d – 400/400 OK
 
 OK   Textbeleg rl_92_stand25 (HH2027_T1 S. 92) – Stand 31.12.2025: 36.485,6 TEUR
 OK   Textbeleg rl_92_zuf (HH2027_T1 S. 92) – Zuführung Ergebnis 2025: 26.950,2 TEUR
@@ -60,6 +60,26 @@ OK   Textbeleg m_landsberg (HH2027_T1 S. 109) – Sondervermögen Infrastruktur 
 OK   Textbeleg m_luppe (HH2027_T1 S. 34) – 1.280,0 TEUR (gesamt 2023-2027 - 1.426,8 TEUR) davon gefördert über So
 OK   Textbeleg m_kt917 (HH2027_T1 S. 110) – KT Beschluss 917/26 Sondervermögen
 OK   Textbeleg zins_767 (HH2027_T1 S. 767) – 551701 - Zinsaufwendungen für 611.282,89 670.000 850.000 1.630.000 2.3
+OK   Textbeleg s36_stand (HH2027_T1 S. 36) – Verschuldung 47.771,2 48.624,7 48.897,4 45.241,6 42.108,1 38.878,1 47.
+OK   Textbeleg s36_sd (HH2027_T1 S. 36) – Schuldendienst 4.039,6 3.995,1 4.074,6 4.116,7 3.741,5 3.897,0 4.147,1
+OK   Textbeleg s36_zins (HH2027_T1 S. 36) – Zinsen 244,6 230,8 347,3 460,9 608,0 667,0 847,1 (inkl. Negativzins)
+OK   Textbeleg s36_tilg (HH2027_T1 S. 36) – Tilgung 3.795,0 3.764,3 3.727,3 3.655,8 3.133,5 3.230,0 3.300,0
+OK   Textbeleg s36_text (HH2027_T1 S. 36) – Auszahlungen für die Tilgung von Krediten sind in Höhe von 3.300,0 TEU
+OK   Textbeleg s37_tilg (HH2027_T1 S. 37) – Tilgung 3.230,0 3.300,0 3.750,0 4.350,0 4.140,0
+OK   Textbeleg zertr_767 (HH2027_T1 S. 767) – 461700 - Zinserträge von 1.417.151,19 1.300.000 1.300.000 0 0 0 Kredit
+OK   Textbeleg zins15_767 (HH2027_T1 S. 767) – 15 + Zinsen und sonstige 686.668,43 720.000 912.600 1.692.600 2.402.60
+OK   Textbeleg zins_92 (HH2027_T1 S. 92) – Die Zinsaufwendungen für Kommunalkredite steigen um 180,0 TEUR, die Zi
+OK   Textbeleg kk_92 (HH2027_T1 S. 92) – Ab den HHJ 2028/2029 wird zunehmend die Inanspruchnahme von Kassenkred
+OK   Textbeleg kk_94 (HH2027_T1 S. 94) – Schuldendienst nicht mehr aus eigenen Mitteln erbracht werden kann und
+OK   Textbeleg kk_anl3 (HH2027_ANL3 S. 20) – den Schuldendienst mit Kassenkrediten finanzieren müssen
+OK   Textbeleg ve27_s9 (HH2027_T1 S. 9) – 34.080.100,00 EUR die künftige Haushaltsjahre mit Auszahlungen für Inv
+OK   Textbeleg ve27_s34 (HH2027_T1 S. 34) – Im Haushaltsplan 2027 sind Verpflichtungsermächtigungen in Höhe von 34
+OK   Textbeleg ve27_s34_ber (HH2027_T1 S. 34) – Hochbau 30.050,0 TEUR Tiefbau 3.060,1 TEUR Brand- und Katastrophenschu
+OK   Textbeleg ve27_s124 (HH2027_T1 S. 124) – Summe: 34.080.100 25.730.100 8.350.000
+OK   Textbeleg ve25_s19 (HH2027_T1 S. 19) – Die Verpflichtungsermächtigungen wurden auf 34.960,0 TEUR festgesetzt.
+OK   Textbeleg ve26_s21 (HH2027_T1 S. 21) – Die Verpflichtungsermächtigungen wurden auf 32.832,0 TEUR festgesetzt.
+OK   Textbeleg ve26_s22 (HH2027_T1 S. 22) – Reduzierung VE 9.125,3 TEUR
+OK   Textbeleg ja25_rpa (HH2027_T1 S. 22) – Der Jahresabschluss 2025 wurde vollständig erstellt und dem Rechnungsp
 OK   Alle SV-Zeilen der Anlage 3 einer Maßnahme zugeordnet – 13 Zeilen
 OK   Textbeleg vj_leuna_fm (HH2025_T1 S. 108) – Rahmen eines Förderprogramms geplant
 OK   Textbeleg vj_ftz_6000 (HH2026_NT1 S. 38) – 2026 ff. - 3. BA Neubau Halle N2/N3 - 6.000,0 T€
@@ -109,6 +129,28 @@ OK   Textbeleg hh26_rz (HH2026_T1 S. 114) – 11171-Q096100-01.0419 1.400,0 3.35
 OK   Textbeleg hh27_rz (HH2027_T1 S. 106) – 11171-Q096100-01.0419 0,0 2.100,0 0,0 0,0 0,0 2027 - Neubau Rechenzent
 OK   Textbeleg hh27_fs (HH2027_T1 S. 108) – 22118-Q096100-01.0263 100,0 550,0 4.000,0 4.000,0 0,0 Ersatzneubau För
 OK   Textbeleg hh27_her (HH2027_T1 S. 36) – Ist 2021 Ist 2022 Ist 2023 Ist 2024 Ist 2025 Plan 2026 Plan + HER + HE
+OK   Textbeleg ve22_kf (HH2024_KF S. 19) – Die Verpflichtungsermächtigungen wurden auf 4.930,0 TEUR festgesetzt.
+OK   Textbeleg ve23_kf (HH2024_KF S. 20) – Die Verpflichtungsermächtigungen wurden auf 15.691,1 TEUR festgesetzt.
+OK   Textbeleg ve24_kf (HH2024_KF S. 9) – Verpflichtungen, 47.382.000,00 EUR die künftige Haushaltsjahre
+OK   Textbeleg ve25_sum (HH2025_T1 S. 126) – Summe: 34.960.000 23.388.000 11.547.000 25.000
+OK   Textbeleg ve25_leuna (HH2025_T1 S. 125) – 01.0132: Ausbau Nebengebäude bei Umwandlung in 7.500.000 5.000.000 2.5
+OK   Textbeleg ve25_gyla (HH2025_T1 S. 125) – 01.0645: 15.000.000 8.000.000 7.000.000
+OK   Textbeleg ve25_burg (HH2025_T1 S. 125) – 01.0523: Planung/Sanierung Mauern Nord- 400.000 400.000
+OK   Textbeleg ve25_ftz (HH2025_T1 S. 125) – 01.0219: 1.450.000 1.450.000 FTZ Blösien
+OK   Textbeleg ve25_k2139 (HH2025_T1 S. 125) – 02.0038: K 2139 - L 167 Dieskau OT Zwintschöna -3.164.000 1.562.000 1.
+OK   Textbeleg ve26_sum (HH2026_T1 S. 132) – Summe: 32.832.000 29.501.000 3.331.000
+OK   Textbeleg ve26_geraet (HH2026_T1 S. 131) – 06.0060: 400.000 400.000
+OK   Textbeleg ve26_leuna (HH2026_T1 S. 131) – 01.0132: Ausbau Nebengebäude bei Umwandlung in 2.500.000 2.500.000
+OK   Textbeleg ve26_gyla (HH2026_T1 S. 131) – 01.0645: 14.000.000 12.500.000 1.500.000
+OK   Textbeleg ve26_foes (HH2026_T1 S. 131) – 01.0263: 4.600.000 4.600.000
+OK   Textbeleg ve26_burg (HH2026_T1 S. 131) – 01.0523: Planung/Sanierung Mauern Nord- 400.000 400.000
+OK   Textbeleg ve26_breit (HH2026_T1 S. 131) – 13.0136: 7.000.000 7.000.000
+OK   Textbeleg ve26_k2139 (HH2026_T1 S. 132) – 02.0038: K 2139 - L 167 Dieskau OT Zwintschöna -3.164.000 1.562.000 1.
+OK   Textbeleg vent_53a (HH2026_NT1 S. 53) – 400.000 400.000 0 400.000 400.000 0 1.400.000 825.000 575.000 1.400.00
+OK   Textbeleg vent_53b (HH2026_NT1 S. 53) – 1.394.600 1.394.600 0 1.394.600 1.394.600 0 0 0 0 0 0 0 900.000 900.00
+OK   Textbeleg vent_54a (HH2026_NT1 S. 54) – 400.000 400.000 0 400.000 400.000 0 7.000.000 7.000.000 0 0 7.000.000 
+OK   Textbeleg vent_54b (HH2026_NT1 S. 54) – 1.220.000 500.000 720.000 1.220.000 500.000 720.000 228.000 149.000 79
+OK   Textbeleg vent_sum (HH2026_NT1 S. 54) – 7.452.100 5.771.100 1.681.000 23.706.700 19.280.700 4.426.000
 OK   Vorjahresbeleg 01.0219 Inv (HH2024_KF S. 102) – 11171-Q096100-01.0219 0,0 0,0 0,0 250,0 1.350,0
 OK   Vorjahresbeleg 01.0219 Inv HH2024_KF: Spaltenzahl – [0.0, 0.0, 0.0, 250.0, 1350.0]
 OK   Vorjahresbeleg 01.0219 Inv (HH2025_T1 S. 108) – 11171-Q096100-01.0219 0,0 600,0 1.450,0 0,0 0,0
@@ -282,3 +324,79 @@ OK   01.0944: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 1.200,0
 OK   02.0002: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 500,0
 OK   02.0082: Sondervermögen 2026 im Nachtrag 2026 = HH 2027 – 553,0
 OK   03.0030: Sondervermögen 2027 im Nachtrag 2026 = HH 2027 – 1.280,0
+OK   Tilgung 2026/2027 S. 36 = S. 37
+OK   Schuldendienst S. 36 = Zinsen + Tilgung (2021–2027) – Rundung ≤ 0,1 TEUR
+OK   Schuldenstand 2025–2027 S. 36 = V1
+OK   Kreditaufnahme 2027–2030 = VE-Übersicht nachrichtlich (S. 124)
+OK   Plan 2026: keine Kreditaufnahme (Stand 2026 = Stand 2025 − Tilgung, S. 36)
+OK   Finanzplan Zeile 26 2027 ≥ Tilgung S. 37 (Zeile enthält sonstige Auszahlungen)
+OK   Finanzplan Zeile 26 2028 ≥ Tilgung S. 37 (Zeile enthält sonstige Auszahlungen)
+OK   Finanzplan Zeile 26 2029 ≥ Tilgung S. 37 (Zeile enthält sonstige Auszahlungen)
+OK   Finanzplan Zeile 26 2030 ≥ Tilgung S. 37 (Zeile enthält sonstige Auszahlungen)
+OK   2024/2025 Kreditaufnahme < Tilgung
+OK   Kreditaufnahme 2028 ≈ 2029 (je 16,8 Mio. EUR)
+OK   Kreditaufnahme 2027–2030 rund dreimal so hoch wie Tilgung (Faktor 2,8–3,2) [R]
+OK   Zinsaufwand 551701 2025: Beleg = DB
+OK   Zinsertrag 461700 2025: Beleg = DB
+OK   Zinsaufwand 551701 2026: Beleg = DB
+OK   Zinsertrag 461700 2026: Beleg = DB
+OK   Zinsaufwand 551701 2027: Beleg = DB
+OK   Zinsertrag 461700 2027: Beleg = DB
+OK   Zinsaufwand 551701 2028: Beleg = DB
+OK   Zinsertrag 461700 2028: Beleg = DB
+OK   Zinsaufwand 551701 2029: Beleg = DB
+OK   Zinsertrag 461700 2029: Beleg = DB
+OK   Zinsaufwand 551701 2030: Beleg = DB
+OK   Zinsertrag 461700 2030: Beleg = DB
+OK   Zinsaufwand 2027 steigt um 180,0 TEUR (S. 92 = S. 767)
+OK   Zins-Einzahlungen 2027 sinken um 111,0 TEUR (S. 92 = Finanzplan Zeile 7, S. 121)
+OK   Zinsen Kommunalkredite 2027–2030 = 7.120,0 TEUR [R]
+OK   Kein weiteres Zinskonto 5517xx (z. B. Liquiditätskredite) im Plan
+OK   Betrag 4.930,0 TEUR steht im Beleg ve22_kf
+OK   Betrag 15.691,1 TEUR steht im Beleg ve23_kf
+OK   Betrag 47.382,0 TEUR steht im Beleg ve24_kf
+OK   Betrag 34.960,0 TEUR steht im Beleg ve25_s19
+OK   Betrag 32.832,0 TEUR steht im Beleg ve26_s21
+OK   Betrag 23.706,7 TEUR steht im Beleg vent_sum
+OK   Betrag 34.080,1 TEUR steht im Beleg ve27_s9
+OK   VE 2026 nach Nachtrag = 32.832,0 − 9.125,3 (S. 22)
+OK   VE 2027 06.0069: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 06.0072: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 06.0060: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 01.0132: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 01.0540: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 01.0851: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 01.0263: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 06.0049: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 13.0177: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 01.0205: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 01.0219: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 05.0007: Fälligkeiten 2028 + 2029 = VE
+OK   VE 2027 Summe der Maßnahmen = 34.080,1 TEUR (S. 9, S. 34, S. 124)
+OK   VE 2027 fällig 2028/2029 = 25.730,1 / 8.350,0 (S. 124)
+OK   VE-Bereiche S. 34 ergeben 34.080,1 TEUR
+OK   VE 2025 fällig 2026–2028 = 34.960,0
+OK   VE 2026 fällig 2027/2028 = 32.832,0
+OK   VE 2026 nach Nachtrag fällig 2027/2028 = 23.706,7
+OK   Betrag 7.500,0 TEUR steht im Beleg ve25_leuna
+OK   Betrag 2.500,0 TEUR steht im Beleg ve26_leuna
+OK   Betrag 1.400,0 TEUR steht im Beleg vent_53a
+OK   Betrag 15.000,0 TEUR steht im Beleg ve25_gyla
+OK   Betrag 14.000,0 TEUR steht im Beleg ve26_gyla
+OK   Betrag 4.600,0 TEUR steht im Beleg ve26_foes
+OK   Betrag 1.450,0 TEUR steht im Beleg ve25_ftz
+OK   Betrag 1.220,0 TEUR steht im Beleg vent_54b
+OK   Betrag 3.164,0 TEUR steht im Beleg ve25_k2139
+OK   Betrag 3.164,0 TEUR steht im Beleg ve26_k2139
+OK   Betrag 3.164,0 TEUR steht im Beleg vent_54b
+OK   Betrag 7.000,0 TEUR steht im Beleg ve26_breit
+OK   Betrag 7.000,0 TEUR steht im Beleg vent_54a
+OK   Betrag 400,0 TEUR steht im Beleg ve25_burg
+OK   Betrag 400,0 TEUR steht im Beleg ve26_burg
+OK   Betrag 400,0 TEUR steht im Beleg vent_54a
+OK   Betrag 400,0 TEUR steht im Beleg ve26_geraet
+OK   Betrag 400,0 TEUR steht im Beleg vent_53a
+OK   Betrag 3.000,0 TEUR steht im Beleg vent_53a
+OK   Betrag 900,0 TEUR steht im Beleg vent_53b
+OK   Betrag 3.060,1 TEUR steht im Beleg vent_54b
+OK   Leuna steht in allen vier VE-Listen 2025–2027

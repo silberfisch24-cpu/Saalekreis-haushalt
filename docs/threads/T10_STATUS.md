@@ -43,6 +43,14 @@ Vorjahresvergleich nur als Modell (E-007). Rechtsfragen mit R. Zahlen vor Merge 
 - Nicht lösbar: rechtlicher Maßnahmebeginn (Stichtag § 4 LuKIFG) und Abfluss der Ansätze 2023/2024 für Wettin und
   Wallwitz stehen in keinem Plan; JA 2025 liegt noch nicht vor (Bilanz 2025 nur über HH 2027 S. 22).
 
+## V3 Tilgung, Zinsen, Verpflichtungsermächtigungen (Auftrag Christian über Koordinator, 04.12.2026)
+- `V3_SCHULDENDIENST_VE.md` aus `erzeuge_t10.py`: je Teil Worum es geht, Auf einen Blick, Weitere Details; Faktencheck.
+- Grafikdaten in `out/t10_atlas.json` unter `schuldendienst` (Serien mit Jahr, Wert, Ist/Plan/Finanzplanung, Beleg);
+  `scripts/export_suche.py` liefert `berichte.v3`. Einbindung in `vSchulden` macht T11 nach dem Merge.
+- Kern: Zinsen Kommunalkredite 2027–2030 7.120,0 TEUR (S. 767); Kreditaufnahme 2027–2030 45.954,5 gegen Tilgung
+  15.540,0 TEUR; VE 2027 34.080,1 TEUR, davon 25.730,1 fällig 2028 (59 % der Investitionsauszahlungen 2028).
+- 400/400 Prüfungen OK.
+
 ## Befunde (→ Koordinator / 05_OFFENE_PUNKTE)
 - BEF-T10-01 HH2027_T1 S. 769: Fußnote *1 „stehen zum Haushaltsausgleich zur Verfügung“ auch an der Sonderrücklage für
   Investitionen (2.168,2 TEUR); S. 35 setzt denselben Betrag zur Investitionsfinanzierung 2027 ein.
@@ -55,9 +63,13 @@ Vorjahresvergleich nur als Modell (E-007). Rechtsfragen mit R. Zahlen vor Merge 
 - BEF-T10-05 SekS Wallwitz: Laufzeit 2026–2029 (S. 31), aber 372,0 TEUR Bundesmittel über den Auszahlungen 2026–2030
   (S. 107), Auszahlung 2029 = 0,0; Ursache offen (Korrektur nach Prüfung P).
 - Bestätigt (zu P-24): ordentliche Rücklage S. 92 19.666,1 TEUR gegen S. 769 24.600,0 TEUR, Differenz 4.933,9 TEUR.
+- BEF-T10-10 Zinsen für Kassenkredite fehlen im Plan, obwohl der Finanzmittelbestand ab 2028 negativ ist (S. 122, S. 767);
+  Modell [M]: je Prozentpunkt Zins rund 0,9 Mio. EUR 2028–2030.
+- BEF-T10-11 Dieselben Maßnahmen erhalten Jahr für Jahr neue VE (Leuna 2025–2027 viermal, K 2139 dreimal 3.164,0 TEUR).
 - Hinweis: S. 35 Text „minus 85.098,6 TEUR“ Finanzmittelbestand 2030, Tabelle S. 35 und S. 122 −85.128,6 TEUR.
 
 ## Nächster Schritt
+- V3: Prüfung durch P, danach Merge; T11 bindet in `vSchulden` ein, T2 veröffentlicht.
 - Prüfung der Zahlen durch P (über den Koordinator), danach Merge und Atlas-Einbindung mit T2
   (`out/t10_atlas.json`, Schlüssel `gesamt.hauptbefunde[]` wie T9)
 - Prüfung der Nachtschicht-Ergänzungen (V1 1, 3.1, 4, 5; V2 3.1–3.4, 4, 6) durch P, danach Atlas über T2

@@ -84,3 +84,6 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
 ### 03.12.2026, nach Merge #122 – Hinweis P umgesetzt
 - Muster „Mengenplanung weicht vom Ist ab“: erreichtes Ist trägt jetzt eigenen Beleg (z. B. 44.699 → HH2026_T1 S. 517). Nur Belegzeile, keine Zahl geändert.
 - Hinweis P nach #125: Bei Mengen aus mehreren Grundzahlzeilen (36342 Inobhutnahmen) nennt das Muster „Mengenplanung weicht vom Ist ab“ die Summe als [R] und die Bestandteile getrennt (Einrichtungen 100 geplant / 89 erreicht, Pflegefamilien 16 / 15). Keine Zahl geändert.
+
+### 04.12.2026 – Mustervorlage: Verweisregel für den Atlas
+- Auf Bitte von T2 (Atlas zeigt .md-Berichte als eigene Seiten, PR #131): Abschnitt „Verweise auf andere Berichte“ in MUSTERVORLAGE_ANALYSETEXT.md. Relative .md-Links, keine github.com-Adressen, Beleg ist Dokument + Seite. Bestehende Texte unverändert.

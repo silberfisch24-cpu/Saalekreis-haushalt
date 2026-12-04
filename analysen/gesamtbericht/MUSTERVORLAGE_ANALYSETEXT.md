@@ -1,4 +1,4 @@
-# Mustervorlage Analysetext mit Faktencheck (T8, Stand 03.12.2026)
+# Mustervorlage Analysetext mit Faktencheck (T8, Stand 04.12.2026)
 
 Gilt für den Textbericht T8 und die Spezialberichte T3, T4, T5. Ziel (Christian): KISS – korrekt, aussagekräftig,
 verständlich, prägnant. Kernaussage zuerst, Fakt und Bewertung getrennt, jede Zahl mit Seite.
@@ -59,6 +59,12 @@ nicht „widersprüchlich“.
 - Währung „EUR“, nicht „€“. Stellen mit einer Nachkommastelle, außer der Plan hat mehr.
 - Keine Zahlenketten mit „→“ oder „-->“ und keine „·“-Reihen im Text; Zeitreihen gehören in die Tabelle.
 - Seite: „(S. 503)“, mehrere „(S. 503, 517)“, Bereich „(S. 495–517)“; fremdes Dokument „(HH2027_T2 S. 12)“.
+
+## Verweise auf andere Berichte
+
+- Verweise auf andere Berichte immer als relativer Markdown-Link auf die .md-Datei, gern mit Abschnittsanker, z. B. [Bericht T4, Abschnitt 6.1](../personal/zeitreihe/BERICHT_ZEITREIHE.md#61-…). Der Atlas öffnet ihn als eigene Seite.
+- Keine github.com-Adressen in Texten.
+- Verweise auf CSV oder Skripte erscheinen im Atlas nur als Text. Für den Leser zählen deshalb Dokument und Seite (z. B. HH2027_T1 S. 92) als Beleg, nicht der Dateiname.
 
 ## Beispiel (Amt 05-2 Kultur und Sport, Entwurf, Zahlen werden vor PR von P geprüft)
 

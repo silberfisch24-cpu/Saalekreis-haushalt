@@ -79,3 +79,17 @@ Freigabe Christian 04.12.2026 („Gern mit Kurznamen … visuell nutzbar … Ums
   mit den drei Arten. Damit sind die bisher blauen bzw. orangen Einzelreihen (z. B. Zuschussbedarf freiwillige Leistungen)
   jetzt nach Jahresart gefärbt; Veränderungsgrafiken bleiben blau/orange.
 - Prüfskript um Kopfzeilenhöhe, aktive Reiter, Stufe 3 und Jahresfarben ergänzt; Checkliste 1.9, 4.3, 5.
+
+## Korrekturen Runde 3 und Hilfe & Info (04.12.2026)
+Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vorzeichen) und Auftrag „Hilfe und Info in einem 3. Hauptbereich“.
+- Vorzeichenregel (Checkliste 4.6): Vorzeichen gehört zur genannten Größe und ist in Text und Grafik gleich; Farbe = Wirkung.
+  `grafVeraenderung` mit Art zuschuss/ergebnis/posten. Behoben: TH 10 und alle Einheiten mit Überschuss oder drehendem
+  Ergebnis (zeigten Zuschussbedarf statt Ergebnis), Änderungen zum Entwurf (zeigten „Zuschussbedarf“ für Ertrags-/Aufwandsposten),
+  Jahresvergleich (gemischte Produkte jetzt Ergebnis), Leuna-Schaubild (keine doppelte Verneinung). Einführungstext TH/Amt
+  nennt Überschuss statt Zuschuss, wo zutreffend. Prüfskript vergleicht Vorzeichen Text/Grafik: vorher 16 Seiten mit Widerspruch, jetzt 0.
+- Stufe 3 in der Kopfzeile, bleibt ab Tablet sichtbar; Sprungleiste markiert den aktuellen Abschnitt. Jede Stufe einzeilig
+  (Ämter ohne Nummer in der Zeile, Nummer im Tooltip; bei offenen Querbudgets „Ämter 01–10“).
+- Schriften: Navigation durchgehend IBM Plex Sans (keine Monoschrift mehr in Stufe 3), Größen je Stufe festgelegt, h2 der
+  Übersichtskarten auf 18 px; Tabelle 1a in der Checkliste. Beschriftung links kursiv grau mit Trennstrich.
+- Hilfe & Info (#hilfe, #hilfe-farben, #hilfe-begriffe, #hilfe-quellen, dazu Datenprüfung): Bedienung, Farben und Vorzeichen,
+  15 Begriffe, Quellen, Stand, Grenzen.

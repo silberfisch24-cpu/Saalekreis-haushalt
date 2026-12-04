@@ -6,7 +6,7 @@ await p.goto((process.env.ATLAS_URL||'http://127.0.0.1:8765/index.html'));await 
 const keys=await p.evaluate(()=>({a:Object.keys(AMT),t:Object.keys(TH),p:Object.keys(P)}));
 const NS=['gesamt','teilhaushalte','aemter','orte','jahre','aenderungen',...keys.t.map(k=>'t-'+k),...keys.a.filter(k=>!k.startsWith('99')).map(k=>'a-'+k),...keys.p.map(k=>'p-'+k)];
 const AU=['lage','schulden','leuna','stellen','jugendhilfe','aufgaben','freiwillig'];
-const SO=['start','auswertungen','querbudgets','pruefung'];
+const SO=['start','auswertungen','querbudgets','pruefung','hilfe','hilfe-farben','hilfe-begriffe','hilfe-quellen'];
 const rows=[];
 for(const h of [...NS,...AU,...SO]){errs.length=0;
   await p.evaluate(x=>{location.hash=x},h);await p.waitForTimeout(h.startsWith('p-')?60:250);
@@ -26,7 +26,13 @@ for(const h of [...NS,...AU,...SO]){errs.length=0;
   if(['aenderungen',...AU].includes(h)) await p.waitForTimeout(150); // Sprungleiste wird nach musterAnwenden() gezeichnet
   const nv=await p.evaluate(()=>({kopf:document.querySelector('header.top').offsetHeight,n2akt:!!document.querySelector('nav.n2 [aria-current]'),
     n3:document.querySelectorAll('#nav3 .wrap > a, #nav3 .wrap > button, #nav3 .grp > a').length,n3akt:!!document.querySelector('#nav3 [aria-current]'),
-    jahre:[...document.querySelectorAll('figure.graf rect.plan')].filter(r=>r.closest('svg').querySelector('rect.j-ist,rect.j-27')).length}));
+    jahre:[...document.querySelectorAll('figure.graf rect.plan')].filter(r=>r.closest('svg').querySelector('rect.j-ist,rect.j-27')).length,
+    // Vorzeichen (Checkliste 4.6): Produktnummer mit Vorzeichen im Text der Kurzfassung = Vorzeichen derselben Zeile in der Veränderungsgrafik
+    vz:(()=>{const k=(document.querySelector('.m-kern')?.textContent||'').split(/Bis 20\d\d/)[0],f=[]; /* nur 2026 bis 2027; die Finanzplanung bis 2030 hat eigene Zahlen */const g={};
+      document.querySelectorAll('figure.graf .hbz').forEach(z=>{const m=z.querySelector('.hbl')?.textContent.match(/^(\d{5})/),v=z.querySelector('.hbb b')?.textContent.trim();if(m&&v)g[m[1]]=v[0]});
+      for(const m of k.matchAll(/\((\d{5})\)\s*\(([+−-])/g)){if(g[m[1]]&&(g[m[1]]==='+')!==(m[2]==='+'))f.push(m[1]+' Text '+m[2]+' Grafik '+g[m[1]]);}
+      const ohne=[...document.querySelectorAll('figure.graf')].filter(x=>x.querySelector('.hbb b')&&/^[+−]/.test(x.querySelector('.hbb b').textContent)&&!/Veränderung (des|je)/.test(x.querySelector('figcaption').textContent)).length;
+      if(ohne)f.push(ohne+' Grafik(en) mit Vorzeichen ohne genannte Größe');return f;})()}));
   rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':'S',...r,...nv,err:errs.join('|')});
 }
 fs.writeFileSync('atlas_konsistenz.json',JSON.stringify(rows,null,1));
@@ -43,11 +49,12 @@ for(const r of rows){const f=[];
   if(r.spez)f.push('„Spezialisten“');if(r.pfeil)f.push('Pfeil');if(r.teil==='N'&&r.muster)f.push('[Muster] sichtbar');if(r.teil==='N'&&r.bew)f.push(`${r.bew} Wertungen sichtbar`);
   if(r.sumsOhne.length)f.push('Aufklapper ohne „Weitere Details“: '+r.sumsOhne.slice(0,3).join(' / '));
   // Reiter in drei Stufen (Checkliste 1.9): Kopfzeile kompakt, aktiver Reiter markiert, Stufe 3 wo vorgesehen
-  if(r.kopf>130)f.push(`Kopfzeile ${r.kopf} px hoch`);
+  if(r.kopf>160)f.push(`Kopfzeile ${r.kopf} px hoch`); // drei Stufen einzeilig
   if(!['start','auswertungen','gesamt','orte','jahre','pruefung'].includes(r.h)&&!r.n2akt&&!r.h.startsWith('p-')&&!/^[tak]-/.test(r.h))f.push('kein aktiver Reiter in Stufe 2');
   if(/^(t|a|p)-/.test(r.h)||['teilhaushalte','aemter','querbudgets'].includes(r.h)){if(!r.n3)f.push('ohne Stufe 3');else if(!r.n3akt&&!['teilhaushalte','aemter'].includes(r.h))f.push('Stufe 3 ohne markierten Eintrag');}
   if(['aenderungen',...AU].includes(r.h)&&r.n3<3)f.push(`Sprungleiste mit ${r.n3} Einträgen`);
   if(r.jahre)f.push('Jahresfarben und Plan-Schraffur gemischt');
+  if(r.vz&&r.vz.length)f.push('Vorzeichen: '+r.vz.join(', '));
   if(f.length)fehler.push(r.h+': '+f.join('; '));}
 const n=rows.filter(r=>r.teil==='N'), pr=n.filter(r=>r.h.startsWith('p-'));
 console.log('Seiten geprüft:',rows.length,'davon Produkte',pr.length);

@@ -135,7 +135,7 @@ table.wrapth th{white-space:normal;vertical-align:bottom;min-width:70px}
 footer{font-size:12px;color:var(--muted)}
 @media (max-width:560px){h1{font-size:22px}.brand span{display:none}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-.bt .mdh{font-family:var(--f-head);text-transform:none;letter-spacing:0;color:var(--fg);margin:22px 0 8px;scroll-margin-top:140px}
+.bt .mdh{font-family:var(--f-head);text-transform:none;letter-spacing:0;color:var(--fg);margin:22px 0 8px;scroll-margin-top:calc(var(--kopfh,140px) + 10px)}
 .bt h2.mdh{font-size:20px}.bt h3.mdh{font-size:18px}.bt h4.mdh{font-size:15.5px}.bt h5.mdh,.bt h6.mdh{font-size:14.5px}
 .bt img{display:block;max-width:min(100%,820px)}.mdq{margin:8px 0;padding:6px 12px;border-left:3px solid var(--line);color:var(--muted)}
 .mdpre{background:var(--sunken);padding:8px 10px;border-radius:4px;overflow:auto;font-size:12.5px}
@@ -169,11 +169,11 @@ details.spez[open]>summary{margin-bottom:8px}
 .spez-in{display:flex;flex-direction:column;gap:8px}
 .awgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px}
 .awk{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:14px 16px;min-width:0}
-.awk h2{font-size:19px;margin:2px 0 6px}.awk p{max-width:80ch;line-height:1.55;margin:4px 0}
+.awk h2{font-size:18px;margin:2px 0 6px}.awk p{max-width:80ch;line-height:1.55;margin:4px 0}
 .fragen{margin:0;padding-left:1.2em;line-height:1.8}
-.einstieg .block h2{font-size:20px}.einstieg ul{margin:6px 0 0;padding-left:1.2em;line-height:1.8}
+.einstieg .block h2{font-size:18px}.einstieg ul{margin:6px 0 0;padding-left:1.2em;line-height:1.8}
 nav.sprung{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
-section.block[id]{scroll-margin-top:150px}
+section.block[id]{scroll-margin-top:calc(var(--kopfh,150px) + 10px)}
 @media (max-width:560px){header.top{position:static}section.block[id]{scroll-margin-top:12px}figure.graf text{font-size:17px}figure.graf text.val{font-size:17px}nav.quick .navlbl{min-width:0;width:100%}}
 /* T11 Runde 2: Weitere Details, Querbudgets */
 section.weitere>h2{font-size:15px;color:var(--muted);margin-bottom:2px}
@@ -185,24 +185,23 @@ details.qb[open]>summary{margin-bottom:8px}
 .navs{flex-direction:row;align-items:center;justify-content:flex-start;padding-bottom:8px}
 header.top .wrap{padding-block:10px}header.top .wrap.navs{padding-block:0 8px}
 .n1{display:flex;flex:none;border:1px solid var(--accent);border-radius:7px;overflow:hidden}
-.n1 a{padding:4px 12px;font-size:13.5px;font-weight:600;color:var(--accent);white-space:nowrap}
+.n1 a{padding:4px 12px;font-size:14px;font-weight:600;color:var(--accent);white-space:nowrap}
 .n1 a+a{border-left:1px solid var(--accent)}
 .n1 a[aria-current="page"]{background:var(--accent);color:var(--surface)}
 .n1 a:hover{text-decoration:none;background:var(--accent-soft)}.n1 a[aria-current="page"]:hover{background:var(--accent)}
-nav.n2{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;min-width:0}
+nav.n2{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;min-width:0}
 nav.n2 a{white-space:nowrap;color:var(--fg);padding-block:2px}
 nav.n2 a[aria-current="page"]{font-weight:600;color:var(--accent);border-bottom:2px solid var(--accent)}
-#nav3{background:var(--sunken);border-bottom:1px solid var(--line)}
+#nav3{background:var(--sunken);border-top:1px solid var(--line)}
 #nav3:empty{display:none}
-#nav3 .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 4px;padding-block:6px}
-#nav3 .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600;margin-right:6px}
-#nav3 a,#nav3 button{font:inherit;font-size:13px;line-height:1.4;padding:2px 9px;border-radius:999px;border:1px solid transparent;color:var(--fg);background:none;cursor:pointer;white-space:nowrap}
+#nav3 .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:3px 2px;padding-block:5px}
+#nav3 .lbl{font-size:12.5px;font-style:italic;color:var(--muted);padding:2px 10px 2px 0;margin-right:4px;border-right:2px solid var(--line)}
+#nav3 a,#nav3 button{font:inherit;font-family:var(--f-body);font-size:13.5px;line-height:1.4;padding:2px 6px;border-radius:999px;border:1px solid transparent;color:var(--fg);background:none;cursor:pointer;white-space:nowrap}
 #nav3 a:hover,#nav3 button:hover{border-color:var(--accent);text-decoration:none}
-#nav3 a[aria-current="page"]{background:var(--accent);color:var(--surface);font-weight:600}
-#nav3 button.th{color:var(--muted);font-family:var(--f-num);font-size:12.5px}
+#nav3 a[aria-current]{background:var(--accent);color:var(--surface);font-weight:600}
+#nav3 button.th{color:var(--muted)}
 #nav3 .grp{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1px 3px}
-#nav3 button.th.qb{font-family:var(--f-body);font-size:13px}
-#nav3 .grp button.th{color:var(--accent);font-family:var(--f-body);font-weight:600;font-size:13px}
+#nav3 .grp button.th{color:var(--accent);font-weight:600}
 #nav3 button.th[aria-current]{background:var(--accent);color:var(--surface)}
 #nav3 select{display:none}
 @media (max-width:900px){.brand span{display:none}}
@@ -213,12 +212,16 @@ nav.n2 a[aria-current="page"]{font-weight:600;color:var(--accent);border-bottom:
 figure.graf rect.j-ist{fill:var(--ist)}figure.graf rect.j-27{fill:var(--accent)}figure.graf rect.j-plan{fill:url(#schraffur-hell);stroke:var(--accent);stroke-width:1;stroke-opacity:.6}
 figure.graf .legende i.j-ist{background:var(--ist)}figure.graf .legende i.j-27{background:var(--accent)}
 figure.graf .legende i.j-plan{background:repeating-linear-gradient(45deg,var(--surface) 0 2px,color-mix(in srgb,var(--accent) 45%,var(--surface)) 2px 4px);border:1px solid color-mix(in srgb,var(--accent) 60%,var(--surface))}
+.hilfe ul.hl{margin:0;padding-left:1.2em;line-height:1.6;max-width:85ch}.hilfe ul.hl li{margin:3px 0}
+.hilfe .fb{display:inline-block;width:12px;height:12px;border-radius:2px;background:var(--c);margin-right:6px;vertical-align:-1px}
+dl.begriffe{display:grid;grid-template-columns:minmax(10em,16em) 1fr;gap:6px 18px;margin:0;max-width:110ch}dl.begriffe dt{font-weight:600}dl.begriffe dd{margin:0;line-height:1.55}
+@media (max-width:560px){dl.begriffe{grid-template-columns:1fr}dl.begriffe dd{margin-bottom:6px}}
 </style>
 
 <header class="top">
   <div class="wrap">
     <div class="brand"><b>Haushaltsatlas Saalekreis 2027</b><span>Beschlussvorlage BV 062/2026 · Kreistag 09.12.2026</span></div>
-    <nav class="n1" id="nav1" aria-label="Teile des Atlas"><a href="#start">Haushalt 2027</a><a href="#auswertungen">Auswertungen</a></nav>
+    <nav class="n1" id="nav1" aria-label="Teile des Atlas"><a href="#start">Haushalt 2027</a><a href="#auswertungen">Auswertungen</a><a href="#hilfe">Hilfe &amp; Info</a></nav>
     <form class="searchbox" id="f" role="search">
       <input id="q" type="search" placeholder="Suche: Produkt, Konto, Amt, Maßnahme, Stichwort … z. B. Schülerbeförderung, 36331, 533100" autocomplete="off" aria-label="Suchbegriff">
     </form>
@@ -229,8 +232,8 @@ figure.graf .legende i.j-plan{background:repeating-linear-gradient(45deg,var(--s
     </div>
   </div>
   <div class="wrap navs" id="navs"></div>
+  <nav id="nav3" aria-label="Unterpunkte"></nav>
 </header>
-<nav id="nav3" aria-label="Unterpunkte"></nav>
 
 <main class="wrap" id="app"><p class="loading" id="load">Daten werden geladen …</p></main>
 
@@ -548,10 +551,10 @@ function grafJugendMenge(){ // Zerlegung T3, Plan 2027 gegen Ansatz 2026, zehn H
 function grafLeunaWeg(){ // Rechenbeispiel T7, Variante A: Wirkung von 10 Mio. EUR mehr Gewerbesteuer im Jahr t auf den Kreis
   const R=D.leuna?.rechenbeispiel, F=R?.faelle?.find(f=>f.delta_ist===1e7&&f.variante_fau_in_ukmz), B=R?.faelle?.find(f=>f.delta_ist===1e7&&!f.variante_fau_in_ukmz); if(!F) return "";
   const fv=v=>(v>0?"+":v<0?"−":"")+mio(Math.abs(v),2);
-  return hbalken({titel:"Was von 10 Mio. EUR mehr Gewerbesteuer in Leuna beim Kreis ankommt",unter:`Mio. EUR; Rechenbeispiel ${KZ("M")}, t = Jahr der Gewerbesteuer`,fv,items:[
-    {label:"Jahr t+2: mehr Kreisumlage",wert:F["t+2"].Kreis_Kreisumlage,farbe:"var(--gut)"},
-    {label:"Jahr t+2: weniger Schlüsselzuweisung an den Kreis",wert:F["t+2"].Kreis_Schluesselzuweisung,farbe:"var(--schlecht)"},
-    {label:"Jahr t+3: weniger Kreisumlage",wert:F["t+3"].Kreis_Kreisumlage,farbe:"var(--schlecht)"},
+  return hbalken({titel:"Was von 10 Mio. EUR mehr Gewerbesteuer in Leuna beim Kreis ankommt",unter:`Mio. EUR; Rechenbeispiel ${KZ("M")}, t = Jahr der Gewerbesteuer. Veränderung je Posten: + = mehr Geld für den Kreis; blau = günstiger, orange = ungünstiger`,fv,items:[
+    {label:"Jahr t+2: Kreisumlage",wert:F["t+2"].Kreis_Kreisumlage,farbe:"var(--gut)"},
+    {label:"Jahr t+2: Schlüsselzuweisung an den Kreis",wert:F["t+2"].Kreis_Schluesselzuweisung,farbe:"var(--schlecht)"},
+    {label:"Jahr t+3: Kreisumlage",wert:F["t+3"].Kreis_Kreisumlage,farbe:"var(--schlecht)"},
     {label:"<b>bleibt dem Kreis</b>",wert:F.netto_kreis,farbe:"var(--accent)"}],
     quelle:`Auswertung T7, Abschnitt „Rechenbeispiel“, Variante A${B?`; in Variante B bleiben ${fv(B.netto_kreis)} Mio. EUR, also rund 0`:""}`});}
 function grafA5(){ // Auswertung T9 A5, Tabelle „Plan gegen Ist“ (Mio. EUR, Belege je Jahr in der Analyse)
@@ -710,31 +713,41 @@ function nachKopf({eyebrow,titel,meta="",einf,ebene,key,grafiken=[]}){
 /* Grafiken für Einheiten (Produkt, Amt, Teilhaushalt): Werte = Ergebnis nach ILV (Zeile 25), negativ = Zuschussbedarf */
 function einheitFv(werte){const mx=Math.max(...werte.map(v=>Math.abs(v||0)));
   return mx<2e6?{fv:(v,d)=>Math.round(v/1000).toLocaleString("de-DE"),einheit:"TEUR"}:{fv:(v,d=1)=>mio(v,d),einheit:"Mio. EUR"};}
+/* Zuschussbedarf oder Ergebnis? Wie im Text der Seite (T8): Zuschussbedarf nur, wenn 2026 und 2027 ein Zuschussbedarf besteht;
+   dreht das Ergebnis oder gibt es einen Überschuss, zeigen Text und Grafiken das Ergebnis (+ = besser). */
+const istZB=w=>!!w&&w[2027]<0&&(w[2026]==null||w[2026]<0);
 function grafZuschuss(w,wem,quelle){
   const jahre=J.filter(j=>w[j]!=null); if(jahre.length<2) return "";
-  const zb=jahre.filter(j=>w[j]<0).length>=jahre.length/2, v={}; jahre.forEach(j=>v[j]=zb?-w[j]:w[j]);
+  const zb=istZB(w), v={}; jahre.forEach(j=>v[j]=zb?-w[j]:w[j]);
   const {fv,einheit}=einheitFv(Object.values(v));
   return grafik({titel:`${zb?"Zuschussbedarf":"Ergebnis"} ${wem} 2025 bis 2030`,unter:`${einheit}; 2025 Ergebnis, 2026 Ansatz, ab 2027 Plan und Finanzplanung${zb?"":"; positiv = Überschuss"}`,
     jahre,fv,einheit,serien:[{name:zb?"Zuschussbedarf":"Ergebnis",werte:v,plan:plan25}],hoehe:210,quelle});
 }
-/* Veränderung des Zuschussbedarfs je Posten (waagerecht, mit Vorzeichen): orange = mehr Zuschussbedarf, blau = weniger */
-function grafVeraenderung({titel,unter,items,quelle,max=6}){ // items: {label, d} mit d = Veränderung des Ergebnisses (negativ = mehr Zuschussbedarf)
+/* Veränderungen je Posten (waagerecht, mit Vorzeichen). Vorzeichenregel (Christian, 04.12.2026, Checkliste 4.6):
+   Das Vorzeichen gehört zu der Größe, die im Untertitel genannt ist, und ist dasselbe wie im Text der Seite.
+   Die Farbe zeigt immer die Wirkung auf den Kreishaushalt: blau = günstiger, orange = ungünstiger.
+   art "zuschuss": Veränderung des Zuschussbedarfs (+ = mehr Zuschussbedarf), für Ämter und Teilhaushalte mit Zuschussbedarf;
+   art "ergebnis": Veränderung des Ergebnisses (+ = besser), für Einheiten mit Überschuss und gemischte Listen;
+   art "posten": Veränderung des Ertrags bzw. Aufwands selbst (+ = mehr), z. B. Änderungsliste Anlage 2. */
+const VZART={zuschuss:"Veränderung des Zuschussbedarfs: + = mehr Zuschussbedarf",ergebnis:"Veränderung des Ergebnisses: + = mehr Überschuss bzw. weniger Zuschussbedarf",posten:"Veränderung des Postens: + = mehr Ertrag bzw. mehr Aufwand"};
+function grafVeraenderung({titel,unter,items,quelle,max=6,art="zuschuss"}){ // items: {label, d, w}; d = Wirkung auf das Ergebnis (+ = günstiger), w = Betrag des Postens (nur art "posten")
   const x=items.filter(i=>Math.abs(i.d)>0).sort((a,b)=>Math.abs(b.d)-Math.abs(a.d)).slice(0,max); if(x.length<2) return "";
-  const {fv,einheit}=einheitFv(x.map(i=>i.d));
-  return hbalken({titel,unter:`${unter||""}${unter?"; ":""}${einheit}, Veränderung des Zuschussbedarfs; orange = mehr, blau = weniger`,fv:v=>(v>0?"+":v<0?"−":"")+fv(Math.abs(v)),einheit,
-    items:x.map(i=>({label:i.label,wert:-i.d,farbe:i.d<0?"var(--schlecht)":"var(--gut)"})),quelle});
+  const {fv,einheit}=einheitFv(x.map(i=>i.d)), wert=i=>art==="zuschuss"?-i.d:art==="posten"?i.w:i.d;
+  return hbalken({titel,unter:`${unter||""}${unter?"; ":""}${einheit}. ${VZART[art]}; blau = günstiger, orange = ungünstiger für den Kreishaushalt`,fv:v=>(v>0?"+":v<0?"−":"")+fv(Math.abs(v)),einheit,
+    items:x.map(i=>({label:i.label,wert:wert(i),farbe:i.d<0?"var(--schlecht)":"var(--gut)"})),quelle});
 }
-function grafProdukteVeraenderung(prods,quelle){
-  return grafVeraenderung({titel:"Was sich 2027 gegenüber 2026 ändert",unter:"größte Veränderungen je Produkt",quelle,
+function grafProdukteVeraenderung(prods,quelle,zb=true){
+  return grafVeraenderung({titel:"Was sich 2027 gegenüber 2026 ändert",unter:"größte Veränderungen je Produkt",quelle,art:zb?"zuschuss":"ergebnis",
     items:prods.map(nr=>{const e=P[nr]?produktErgebnis(nr).erg:null;return e&&e.w[2027]!=null&&e.w[2026]!=null?{label:`${nr} ${esc(P[nr].bez)}`,d:e.w[2027]-e.w[2026]}:null}).filter(Boolean)});
 }
 /* ---------- T11 Runde 3: Reiter in drei Stufen (Christian, 04.12.2026) ----------
    Stufe 1: die zwei Teile. Stufe 2: Reiter des aktiven Teils. Beide bleiben beim Scrollen in der Kopfzeile.
-   Stufe 3 steht unter der Kopfzeile und scrollt mit weg. Zwei Arten, gleich dargestellt:
+   Stufe 3 steht in der Kopfzeile darunter und bleibt ab Tablet ebenfalls sichtbar (Christian, 04.12.2026). Zwei Arten, gleich dargestellt:
    A Unterseiten (Teilhaushalte, Ämter nach Teilhaushalt, Querbudgets), B Sprungleiste zu den Abschnitten langer Seiten.
    Auf dem Handy wird Stufe 3 zur Auswahlliste. Einträge höchstens zwei Wörter, voller Titel im Tooltip. */
 const NAV2={hh:[["start","Übersicht"],["gesamt","Gesamtplan"],["teilhaushalte","Teilhaushalte"],["aemter","Ämter"],["orte","Gemeinden"],["jahre","Jahresvergleich"],["aenderungen","Änderungen zum Entwurf"]],
-  aw:[["auswertungen","Alle Auswertungen"],["lage","Haushaltslage"],["schulden","Schulden & Rücklagen"],["leuna","Kreisumlage & Leuna"],["stellen","Personal"],["jugendhilfe","Jugendhilfe"],["aufgaben","Pflicht/freiwillig"],["freiwillig","Freiwillige Leistungen"]]};
+  aw:[["auswertungen","Alle Auswertungen"],["lage","Haushaltslage"],["schulden","Schulden & Rücklagen"],["leuna","Kreisumlage & Leuna"],["stellen","Personal"],["jugendhilfe","Jugendhilfe"],["aufgaben","Pflicht/freiwillig"],["freiwillig","Freiwillige Leistungen"]],
+  hi:[["hilfe","So nutzt du den Atlas"],["hilfe-farben","Farben und Vorzeichen"],["hilfe-begriffe","Begriffe"],["hilfe-quellen","Quellen und Stand"],["pruefung","Datenprüfung"]]};
 const THKURZ={"01":"Steuerung","02":"Innere Verwaltung","03":"Sicherheit","04":"Schulen","05":"Kultur","06":"Soziales","07":"Jugend","08":"Gesundheit","09":"Bauen/Umwelt","10":"Finanzen"};
 const QBKURZ={"99-1":"Personal","99-2":"Abschreibungen","99-3":"ILV","99-4":"Hochbau","99-5":"IT-Invest","99-6":"Fachliteratur","99-7":"Tiefbau","99-8":"IT-Miete","99-9":"Qualifizierung"};
 /* Sprungleisten: [Eintrag, Ziel] – Ziel ist eine id ("#…") oder ein Muster für die Abschnittsüberschrift (h2) */
@@ -749,10 +762,11 @@ const SPRUNG={
   freiwillig:[["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt/]]};
 let GRUPPE="hh", N3={};
 function navOben(h,bereich){
-  const g=NAV2.aw.some(x=>x[0]===bereich)?"aw":NAV2.hh.some(x=>x[0]===bereich)?"hh":null; if(g) GRUPPE=g;
+  const g=["aw","hh","hi"].find(k=>NAV2[k].some(x=>x[0]===bereich)); if(g) GRUPPE=g;
   const n=$("#navs"); if(!n) return;
-  document.querySelectorAll("#nav1 a").forEach(a=>{if((a.getAttribute("href")==="#start")===(GRUPPE==="hh"))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-  n.innerHTML=`<nav class="n2" aria-label="${GRUPPE==="hh"?"Haushalt 2027":"Auswertungen"}">${NAV2[GRUPPE].map(([k,l])=>`<a href="#${k}"${k===bereich?' aria-current="page"':""}>${esc(l)}</a>`).join("")}</nav>`;
+  const ziel={hh:"#start",aw:"#auswertungen",hi:"#hilfe"}[GRUPPE];
+  document.querySelectorAll("#nav1 a").forEach(a=>{if(a.getAttribute("href")===ziel)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  n.innerHTML=`<nav class="n2" aria-label="${{hh:"Haushalt 2027",aw:"Auswertungen",hi:"Hilfe und Info"}[GRUPPE]}">${NAV2[GRUPPE].map(([k,l])=>`<a href="#${k}"${k===bereich?' aria-current="page"':""}>${esc(l)}</a>`).join("")}</nav>`;
   const a=n.querySelector('nav.n2 [aria-current]'), n2=n.querySelector("nav.n2");
   if(a&&n2.scrollWidth>n2.clientWidth) n2.scrollLeft=Math.max(0,a.offsetLeft-n2.offsetLeft-24);
 }
@@ -790,13 +804,15 @@ function nav3Zeichnen(){
   } else if(bereich==="aemter"){
     lbl="Ämter";
     const amts=Object.keys(AMTKURZ).sort(), gr=[...Object.keys(THKURZ).sort(),"99"];
+    if(N3.offen==="99") inner+=`<button type="button" class="th" data-th="" aria-expanded="false" title="Teilhaushalte 01 bis 10 mit ihren Ämtern zeigen">Ämter 01–10</button>`; // Querbudgets offen: Teilhaushalte zusammengefasst, damit die Zeile einzeilig bleibt
     gr.forEach(t=>{
+      if(N3.offen==="99"&&t!=="99"){const nm=THKURZ[t]; opt+=`<optgroup label="${t} ${esc(nm)}">${amts.filter(k=>k.split("-")[0]===t).map(k=>`<option value="#a-${k}">${esc((k.includes("-")?k+" ":"")+AMTKURZ[k])}</option>`).join("")}</optgroup>`; return;}
       const name=t==="99"?"Querbudgets":THKURZ[t], liste=t==="99"?Object.keys(QBKURZ):amts.filter(k=>k.split("-")[0]===t);
-      const kurz=k=>t==="99"?QBKURZ[k]:(k.includes("-")?k+" ":"")+AMTKURZ[k], ziel=k=>"#a-"+k;
+      const kurz=k=>t==="99"?QBKURZ[k]:AMTKURZ[k], ziel=k=>"#a-"+k; // Nummer steht im Tooltip und in der Auswahlliste, damit die Zeile einzeilig bleibt
       const aktiv=k=>N3.akt===k;
-      if(t===N3.offen) inner+=`<span class="grp"><button type="button" class="th" data-th="${t}" aria-expanded="true"${!N3.akt&&P[(h.match(/^p-(.+)$/)||[])[1]]?.th===t?' aria-current="page"':""} title="${esc(t==="99"?"Querbudgets 99-1 bis 99-9 (keine Ämter)":"Teilhaushalt "+t+" "+(TH[t]?.bez||""))}">${t==="99"?"Querbudgets":t+" "+esc(name)}</button>${t==="99"?a("#querbudgets","alle",`Alle Querbudgets`,h==="querbudgets"):""}${liste.map(k=>a(ziel(k),kurz(k),(AMT[k]?.bez||""),aktiv(k))).join("")}</span>`;
+      if(t===N3.offen) inner+=`<span class="grp"><button type="button" class="th" data-th="${t}" aria-expanded="true"${!N3.akt&&P[(h.match(/^p-(.+)$/)||[])[1]]?.th===t?' aria-current="page"':""} title="${esc(t==="99"?"Querbudgets 99-1 bis 99-9 (keine Ämter)":"Teilhaushalt "+t+" "+(TH[t]?.bez||""))}">${t==="99"?"Querbudgets":t+" "+esc(name)}</button>${t==="99"?a("#querbudgets","alle",`Alle Querbudgets`,h==="querbudgets"):""}${liste.map(k=>a(ziel(k),kurz(k),k+" "+(AMT[k]?.bez||""),aktiv(k))).join("")}</span>`;
       else inner+=`<button type="button" class="th${t==="99"?" qb":""}" data-th="${t}" aria-expanded="false" title="${esc(t==="99"?"Querbudgets":"Teilhaushalt "+t+" "+(TH[t]?.bez||""))}">${t==="99"?"Querbudgets":N3.offen?t:t+" "+esc(name)}</button>`;
-      opt+=`<optgroup label="${t==="99"?"Querbudgets":t+" "+esc(name)}">${t==="99"?`<option value="#querbudgets"${h==="querbudgets"?" selected":""}>Alle Querbudgets</option>`:""}${liste.map(k=>`<option value="${ziel(k)}"${N3.akt===k?" selected":""}>${esc(kurz(k))}</option>`).join("")}</optgroup>`;
+      opt+=`<optgroup label="${t==="99"?"Querbudgets":t+" "+esc(name)}">${t==="99"?`<option value="#querbudgets"${h==="querbudgets"?" selected":""}>Alle Querbudgets</option>`:""}${liste.map(k=>`<option value="${ziel(k)}"${N3.akt===k?" selected":""}>${esc((t!=="99"&&k.includes("-")?k+" ":"")+kurz(k))}</option>`).join("")}</optgroup>`;
     });
     if(!N3.akt&&h!=="querbudgets") opt=`<option value="" selected>Amt wählen …</option>`+opt;
   } else if(SPRUNG[bereich]){
@@ -805,15 +821,99 @@ function nav3Zeichnen(){
     if(z.length<2){inner="";} else opt=`<option value="" selected>Zu Abschnitt springen …</option>`+opt;
   }
   n.innerHTML=inner?`<div class="wrap"><span class="lbl">${lbl}</span>${inner}<select aria-label="${lbl}">${opt}</select></div>`:"";
+  kopfHoehe(); sprungAktiv();
 }
-function zuAbschnitt(id){const el=document.getElementById(id); if(!el) return; const k=document.querySelector("header.top");
-  el.style.scrollMarginTop=(getComputedStyle(k).position==="sticky"?k.offsetHeight+10:10)+"px"; el.scrollIntoView({block:"start"});}
+function kopfHoehe(){const k=document.querySelector("header.top"); const h=getComputedStyle(k).position==="sticky"?k.offsetHeight:0; document.documentElement.style.setProperty("--kopfh",h+"px"); return h;}
+function zuAbschnitt(id){const el=document.getElementById(id); if(!el) return; el.style.scrollMarginTop=(kopfHoehe()+10)+"px"; el.scrollIntoView({block:"start"}); setTimeout(sprungAktiv,50);}
+/* Sprungleiste: der Abschnitt, in dem man gerade liest, ist markiert */
+function sprungAktiv(){const L=[...document.querySelectorAll("#nav3 a[data-s3]")]; if(!L.length) return; const g=kopfHoehe()+40; let akt=null;
+  L.forEach(a=>{const e=document.getElementById(a.dataset.s3); if(e&&e.getBoundingClientRect().top<=g) akt=a;});
+  L.forEach(a=>{if(a===akt)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});}
+let sprungT=0; window.addEventListener("scroll",()=>{if(!sprungT)sprungT=requestAnimationFrame(()=>{sprungT=0;sprungAktiv()})},{passive:true});
+window.addEventListener("resize",()=>kopfHoehe());
 document.addEventListener("click",e=>{
-  const b=e.target.closest("#nav3 button.th"); if(b){N3.offen=N3.offen===b.dataset.th?null:b.dataset.th; nav3Zeichnen(); const f=document.querySelector(`#nav3 button.th[data-th="${b.dataset.th}"]`); if(f) f.focus(); return;}
+  const b=e.target.closest("#nav3 button.th"); if(b){N3.offen=N3.offen===b.dataset.th||!b.dataset.th?null:b.dataset.th; nav3Zeichnen(); const f=document.querySelector(`#nav3 button.th[data-th="${b.dataset.th||"99"}"]`); if(f) f.focus(); return;}
   const s=e.target.closest("#nav3 a[data-s3]"); if(s){e.preventDefault(); zuAbschnitt(s.dataset.s3);}
 });
 document.addEventListener("change",e=>{const s=e.target.closest("#nav3 select"); if(!s||!s.value) return;
   if(s.value[0]==="@"){zuAbschnitt(s.value.slice(1)); s.value="";} else location.hash=s.value;});
+/* ---------- T11: dritter Hauptbereich „Hilfe & Info“ (Christian, 04.12.2026: „prägnant und hilfreich“) ---------- */
+function hilfeSeite(titel,einf,kern,teile){
+  return `<div><p class="eyebrow">Hilfe &amp; Info</p><h1>${titel}</h1></div>
+  <section class="block muster"><div class="m-einf"><h3>Worum es geht</h3><p>${einf}</p></div><div class="m-kern"><h3>Auf einen Blick</h3><p>${kern}</p></div></section>`
+  +teile.map(([h,x])=>`<section class="block hilfe"><h2>${h}</h2>${x}</section>`).join("");
+}
+const HL=a=>`<ul class="hl">${a.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+function vHilfe(){
+  return hilfeSeite("So nutzt du den Atlas",
+    "Der Atlas zeigt den Haushaltsplan 2027 des Saalekreises und unsere Auswertungen dazu. Diese Seite erklärt in zwei Minuten, wie man ihn liest.",
+    "Unter „Haushalt 2027“ steht der Plan, wie er beschlossen werden soll, nur mit Fakten und Seitenbeleg. Unter „Auswertungen“ stehen unsere Analysen mit Kernaussage und Bewertung. Jede Seite ist gleich aufgebaut: Erst steht, worum es geht, dann das Wichtigste, dann eine Grafik; Tabellen und Belege sind unter „Weitere Details“ eingeklappt.",
+    [["Navigation",HL([
+      "<b>Oberste Reiter:</b> Haushalt 2027, Auswertungen, Hilfe &amp; Info.",
+      "<b>Zweite Zeile:</b> die Seiten des gewählten Bereichs, z. B. Teilhaushalte oder Personal.",
+      "<b>Dritte Zeile (grau):</b> Unterseiten wie Ämter und Querbudgets oder die Abschnitte einer langen Seite. Ein Klick springt dorthin; der markierte Eintrag zeigt, wo du bist.",
+      "Auf dem Handy wird die dritte Zeile zu einer Auswahlliste, die zweite Zeile lässt sich seitlich wischen."])],
+     ["Suche und Einheiten",HL([
+      "<b>Suche</b> oben: Produkt, Konto, Amt, Maßnahme oder Stichwort, auch Nummern wie 36331 (Produkt) oder 533100 (Konto).",
+      "<b>€ · T€ · Mio. €</b> schaltet die Einheit der Tabellen um. Texte und Grafiken nennen ihre Einheit selbst (Mio. EUR oder TEUR).",
+      "<b>Weitere Details</b> öffnet Eingeklapptes: Tabellen, Belege, Einordnung und Faktencheck."])],
+     ["Belege und Kennzeichen",`<p class="abs-einf">Jede Zahl hat einen Beleg. „T1 S. 762“ öffnet die Seite 762 des Haushaltsplans (Teil 1) direkt im Atlas.</p>`+HL([
+      `${KZ("R")} eigene Rechnung aus Planwerten`,`${KZ("E")} Einstufung, z. B. Pflicht oder freiwillig`,`${KZ("M")} Modellrechnung mit Annahmen`,
+      `${KZ("KI")} Einschätzung der KI, keine Feststellung`,`${KZ("Muster")} regelbasierter Hinweis auf eine Auffälligkeit`,"ohne Kennzeichen: Wert wie im Plan gedruckt"])]]);
+}
+function vHilfeFarben(){
+  const lg=(k,t)=>`<span><i class="${k}"></i>${t}</span>`;
+  return hilfeSeite("Farben und Vorzeichen",
+    "Farben und Vorzeichen sind im ganzen Atlas gleich. Wer die Regeln einmal kennt, liest jede Grafik richtig.",
+    "Blau ist günstig für den Kreishaushalt, Orange ist ungünstig, Grau ist Bezug oder neutral. Bei Säulen je Jahr ist das Ist grau, der Plan 2027 kräftig in Petrol, die übrigen Planjahre hell schraffiert. Ein Vorzeichen gehört immer zu der Größe, die über der Grafik genannt ist.",
+    [["Säulen je Jahr",`<figure class="graf"><div class="legende">${lg("j-ist","Ist: abgeschlossenes Jahr, Ergebnis laut Jahresabschluss")}${lg("j-27","Plan 2027: der Haushalt, der beschlossen werden soll")}${lg("j-plan","übrige Planjahre: Ansatz 2026 und Finanzplanung 2028 bis 2030")}</div></figure>`],
+     ["Farben",HL([`<span class="fb" style="--c:var(--gut)"></span><b>Blau:</b> günstig für den Kreishaushalt, z. B. weniger Zuschussbedarf oder mehr Ertrag.`,
+      `<span class="fb" style="--c:var(--schlecht)"></span><b>Orange:</b> ungünstig, z. B. mehr Zuschussbedarf oder ein Fehlbetrag.`,
+      `<span class="fb" style="--c:var(--muted)"></span><b>Grau:</b> Bezug oder nicht gestaltbar, z. B. das Soll oder Pflichtaufgaben ohne Spielraum.`,
+      `<span class="fb" style="--c:var(--accent)"></span><b>Petrol:</b> Plan 2027, Summen und Navigation.`])
+      +`<p class="hint">Blau und Orange sind auch bei Rot-Grün-Schwäche gut zu unterscheiden.</p>`],
+     ["Vorzeichen",`<p class="abs-einf">Das Vorzeichen gehört zu der Größe, die im Text oder über der Grafik steht. Text und Grafik einer Seite nutzen dieselbe Größe und damit dasselbe Vorzeichen.</p>`+HL([
+      "<b>Zuschussbedarf</b> (Ämter und Teilhaushalte, die mehr ausgeben als einnehmen): +0,8 heißt 0,8 Mio. EUR mehr Zuschussbedarf, das ist ungünstig und orange.",
+      "<b>Ergebnis bzw. Überschuss</b> (z. B. Teilhaushalt 10 mit Kreisumlage und Zuweisungen): +14,4 heißt 14,4 Mio. EUR mehr Überschuss, das ist günstig und blau.",
+      "<b>Posten</b> (z. B. Änderungen zum Entwurf): +2,0 heißt 2,0 Mio. EUR mehr Ertrag bzw. mehr Aufwand; die Farbe zeigt, ob das dem Kreishaushalt hilft.",
+      "In Tabellen steht das Ergebnis wie im Plan: negativ ist Zuschussbedarf, positiv ist Überschuss."])],
+     ["Kurven in Tabellen",`<p class="abs-einf">Die kleinen Kurven zeigen den Verlauf 2025 bis 2030: blau durchgezogen, wenn sich der Wert für den Kreishaushalt günstig entwickelt, orange gestrichelt, wenn ungünstig, grau, wenn neutral.</p>`]]);
+}
+function vHilfeBegriffe(){
+  const B=[["Ergebnisplan","Erträge und Aufwendungen eines Jahres, vergleichbar mit einer Gewinn- und Verlustrechnung. Sein Saldo ist das Jahresergebnis."],
+    ["Finanzplan","Ein- und Auszahlungen, also was tatsächlich über das Konto fließt, einschließlich Investitionen und Krediten."],
+    ["Jahresergebnis","Erträge minus Aufwendungen. Positiv ist ein Überschuss, negativ ein Fehlbetrag."],
+    ["Zuschussbedarf","Was eine Aufgabe mehr kostet, als sie selbst einbringt, nach Verrechnung interner Leistungen. Gedeckt wird er vor allem aus Kreisumlage und Zuweisungen."],
+    ["Ergebnis, Ansatz, Plan, Finanzplanung","2025 Ergebnis (abgeschlossenes Jahr), 2026 Ansatz (geltender Haushalt), 2027 Plan (zur Beschlussfassung), 2028 bis 2030 Finanzplanung (Vorschau)."],
+    ["Teilhaushalt","Gliederung des Plans nach Aufgabenbereichen, 01 bis 10, z. B. 06 Soziales."],
+    ["Amt (Berechtigungsbudget)","Die Produkte, die ein Amt bewirtschaftet. Schulen sind zwei Ämtern zugleich zugeordnet."],
+    ["Querbudget","Kosten, die quer über alle Ämter zentral bewirtschaftet werden, z. B. Personal, Abschreibungen, IT. Querbudgets sind keine Ämter."],
+    ["Produkt","Kleinste Einheit des Plans mit eigener Seite, z. B. 36331 Hilfe zur Erziehung."],
+    ["Interne Leistungsverrechnung (ILV)","Beträge, die sich Ämter gegenseitig für Leistungen berechnen. Für den Kreis insgesamt gleichen sie sich aus."],
+    ["Kreisumlage","Abgabe der Städte und Gemeinden an den Kreis, berechnet aus ihrer Steuerkraft und ihren Schlüsselzuweisungen. Eine der größten Einnahmen des Kreises."],
+    ["Schlüsselzuweisung","Allgemeine Zuweisung des Landes nach dem Finanzausgleichsgesetz (FAG)."],
+    ["Rücklage","Reserve aus Überschüssen früherer Jahre, mit der Fehlbeträge ausgeglichen werden."],
+    ["Investitionskredit, Liquiditätskredit","Investitionskredite finanzieren Bauten und Anlagen langfristig. Liquiditätskredite (Kassenkredite) überbrücken kurzfristige Engpässe in der Kasse."],
+    ["Pflicht und freiwillig","Pflichtaufgaben schreibt das Gesetz vor; bei manchen ist der Umfang gestaltbar. Freiwillige Leistungen entscheidet der Kreistag selbst."]];
+  return hilfeSeite("Begriffe kurz erklärt",
+    "Der Haushalt hat eine eigene Sprache. Hier stehen die Begriffe, die im Atlas am häufigsten vorkommen, in einem Satz erklärt.",
+    "Am wichtigsten sind drei Begriffe: Das Jahresergebnis zeigt, ob der Kreis mit seinen Erträgen auskommt. Der Zuschussbedarf zeigt, was eine Aufgabe unter dem Strich kostet. Die Kreisumlage ist eine der größten Einnahmen, die diesen Bedarf decken.",
+    [["Begriffe",`<dl class="begriffe">${B.map(([t,d])=>`<dt>${t}</dt><dd>${d}</dd>`).join("")}</dl>`]]);
+}
+function vHilfeQuellen(){
+  return hilfeSeite("Quellen, Stand und Grenzen",
+    "Woher die Zahlen kommen, wie aktuell sie sind und was der Atlas nicht leisten kann.",
+    `Alle Zahlen stammen aus dem Haushaltsplan 2027 (Beschlussvorlage BV 062/2026 mit Anlagen) und den Haushaltsplänen und Jahresabschlüssen der Vorjahre. Ein unabhängiger Prüfschritt hat die Datenbasis und jede Auswertung vor der Veröffentlichung kontrolliert. Dieser Stand ist die Datenversion ${DV}.`,
+    [["Quellen",HL(["Haushaltsplan 2027, Beschlussvorlage BV 062/2026 mit Anlagen, Kreistag am 09.12.2026 (Ratsinfo).",
+      "Haushaltspläne 2024 bis 2026 (2026 mit 1. Nachtrag) und Jahresabschlüsse für Vergleiche und Treffsicherheit.",
+      "Werte wie gedruckt; jede Zahl führt über ihren Beleg zur Seite im Plan."])],
+     ["Stand",`<p class="abs-einf">Datenversion ${DV}, unten auf jeder Seite. Neue Versionen erscheinen unter demselben Link; ein Neuladen der Seite zeigt den neuesten Stand.</p><p class="abs-einf"><a href="#pruefung">Prüfungen der Datenbasis</a>: welche Summen und Querbezüge kontrolliert wurden und welche Befunde es in der Quelle gibt.</p>`],
+     ["Grenzen",HL(["Plan ist nicht Ist: Werte ab 2026 sind Planungen und können sich ändern.",
+      "Bewertungen, Einstufungen und Modellrechnungen sind unsere Analyse und als solche gekennzeichnet; sie stehen in den Auswertungen, nicht im Nachschlagewerk.",
+      "Einschätzungen der KI sind Hinweise, keine Feststellungen.",
+      "Wo der Plan sich widerspricht, nennen wir beide Werte und die offene Frage, z. B. bei der Rücklage zu Beginn 2027.",
+      "Rundungen: Summen können um 0,1 abweichen."])]]);
+}
 function vQuerbudgets(offen){
   const Q=Object.values(AMT).filter(a=>a.art==="Querbudget");
   return `<div><p class="eyebrow">Haushalt 2027 · Ämter</p><h1>Querbudgets</h1>
@@ -964,10 +1064,11 @@ function vAmt(kz){
   const lines=prods.map(nr=>({nr,p:P[nr],e:P[nr]?produktErgebnis(nr):{}}));
   const tot={ertr:sumW(lines.map(l=>l.e.ertr?.w)),aufw:sumW(lines.map(l=>l.e.aufw?.w)),erg:sumW(lines.map(l=>l.e.erg?.w))};
   const th=[...new Set(prods.map(nr=>P[nr]?.th).filter(Boolean))].sort();
-  const einf=`Zum Budget „${esc(a.bez)}“ gehören ${prods.length===1?"ein Produkt":prods.length+" Produkte"}${th.length?` aus ${th.length===1?"dem Teilhaushalt":"den Teilhaushalten"} ${th.map(t=>`<a href="#t-${t}">${t} ${esc(TH[t]?.bez||"")}</a>`).join(", ")}`:""} (${S27(a.seite||15)}). Die Grafik zeigt, was diese Produkte zusammen an Zuschuss brauchen, die Tabelle darunter jedes Produkt einzeln.${kz==="04-1"||kz==="04-2"?" Die Schulen sind 04-1 und 04-2 zugleich zugeordnet.":""}`;
+  const tot0=sumW(prods.map(nr=>P[nr]?produktErgebnis(nr).erg?.w:null));
+  const einf=`Zum Budget „${esc(a.bez)}“ gehören ${prods.length===1?"ein Produkt":prods.length+" Produkte"}${th.length?` aus ${th.length===1?"dem Teilhaushalt":"den Teilhaushalten"} ${th.map(t=>`<a href="#t-${t}">${t} ${esc(TH[t]?.bez||"")}</a>`).join(", ")}`:""} (${S27(a.seite||15)}). Die Grafik zeigt, ${istZB(tot0)?"was diese Produkte zusammen an Zuschuss brauchen":"welchen Überschuss diese Produkte zusammen erzielen"}, die Tabelle darunter jedes Produkt einzeln.${kz==="04-1"||kz==="04-2"?" Die Schulen sind 04-1 und 04-2 zugleich zugeordnet.":""}`;
   const q=`Summe der Teilergebnispläne Zeile 25 der Produkte (${S27(a.seite||15)} Zuordnung)`;
   return nachKopf({eyebrow:`Amt · Berechtigungsbudget · <a href="#aemter">alle Ämter</a>`,titel:`${kz} ${esc(a.bez)}`,einf,ebene:"amt",key:kz,
-    grafiken:[grafZuschuss(tot.erg,"des Amts",q),grafProdukteVeraenderung(prods,q)]})
+    grafiken:[grafZuschuss(tot.erg,"des Amts",q),grafProdukteVeraenderung(prods,q,istZB(tot.erg))]})
   +`<section class="block"><h2>Produkte</h2><p class="hint">Ergebnis nach interner Leistungsverrechnung (Zeile 25), negativ = Zuschussbedarf. Ein Klick öffnet das Produkt.</p><div class="tbl"><table>${yearHead("Produkt")}
   ${lines.map(l=>l.p?`<tr class="click" data-go="p-${l.nr}"><td><a href="#p-${l.nr}">${l.nr}</a> ${esc(l.p.bez)}</td>${yearCells(l.e.erg?.w||{})}<td>${spark(l.e.erg?.w||{},RT.saldo)}</td><td class="src">${l.e.erg?beleg(l.e.erg.dok,l.e.erg.s):""}</td></tr>`:`<tr><td>${l.nr} <span class="badge warn">kein Produktblatt in Teil I</span></td>${J.map(()=>"<td></td>").join("")}<td></td><td></td></tr>`).join("")}
   </table></div></section>`
@@ -987,9 +1088,9 @@ function vTeilhaushalt(kz){
   const prods=D.produkte.filter(p=>p.th===kz);
   const am=[...new Set(prods.flatMap(p=>PROD_AMT[p.nr]||[]))].sort();
   const z25=rows.find(z=>z.plan==="Ergebnisplan"&&z.z===25)||rows.find(z=>z.plan==="Ergebnisplan"&&z.z===22);
-  const einf=`Der Teilhaushalt ${kz} ${esc(b.bez)} umfasst ${prods.length===1?"ein Produkt":prods.length+" Produkte"}${am.length?`. Bewirtschaftet werden sie von ${am.length===1?"dem Amt":"den Ämtern"} ${am.map(k=>`<a href="#a-${k}">${k} ${esc(AMTKURZ[k]||AMT[k]?.bez||"")}</a>`).join(", ")}`:""}. Die Grafik zeigt den Zuschussbedarf des Teilhaushalts, die Tabelle darunter jedes Produkt.`;
+  const einf=`Der Teilhaushalt ${kz} ${esc(b.bez)} umfasst ${prods.length===1?"ein Produkt":prods.length+" Produkte"}${am.length?`. Bewirtschaftet werden sie von ${am.length===1?"dem Amt":"den Ämtern"} ${am.map(k=>`<a href="#a-${k}">${k} ${esc(AMTKURZ[k]||AMT[k]?.bez||"")}</a>`).join(", ")}`:""}. Die Grafik zeigt ${z25&&!istZB(z25.w)?"das Ergebnis (Überschuss)":"den Zuschussbedarf"} des Teilhaushalts, die Tabelle darunter jedes Produkt.`;
   return nachKopf({eyebrow:`Teilhaushalt (Fachbudget) · <a href="#teilhaushalte">alle Teilhaushalte</a>`,titel:`${kz} ${esc(b.bez)}`,einf,ebene:"teilhaushalt",key:kz,
-    grafiken:[z25?grafZuschuss(z25.w,"des Teilhaushalts",`Teilergebnisplan Zeile ${z25.z}, ${beleg(z25.dok,z25.s)}`):"",grafProdukteVeraenderung(prods.map(p=>p.nr),`Teilergebnispläne Zeile 25 der Produkte`)]})
+    grafiken:[z25?grafZuschuss(z25.w,"des Teilhaushalts",`Teilergebnisplan Zeile ${z25.z}, ${beleg(z25.dok,z25.s)}`):"",grafProdukteVeraenderung(prods.map(p=>p.nr),`Teilergebnispläne Zeile 25 der Produkte`,z25?istZB(z25.w):true)]})
   +`<section class="block"><h2>Produkte</h2><p class="hint">Ergebnis nach interner Leistungsverrechnung (Zeile 25), negativ = Zuschussbedarf. Ein Klick öffnet das Produkt.</p><div class="tbl"><table>${yearHead("Produkt")}
   ${prods.map(p=>{const e=produktErgebnis(p.nr).erg;return `<tr class="click" data-go="p-${p.nr}"><td><a href="#p-${p.nr}">${p.nr}</a> ${esc(p.bez)}</td>${yearCells(e?.w||{})}<td>${spark(e?.w||{},RT.saldo)}</td><td class="src">${e?beleg(e.dok,e.s):""}</td></tr>`}).join("")}
   </table></div></section>`
@@ -1105,8 +1206,8 @@ function vAenderungen(){
   const dE=s("Ergebnisplan Anlage 2","Erträge"),dA=s("Ergebnisplan Anlage 2","Aufwendungen"),dI=s("Investitionsplan","Auszahlungen"),dIe=s("Investitionsplan","Einzahlungen");
   const nE=d.filter(a=>a.ab==="Ergebnisplan Anlage 2").length;
   const vz=v=>(v>0?"+":v<0?"−":"")+mio(Math.abs(v),2);
-  const graf=grafVeraenderung({titel:"Die größten Änderungen im Ergebnisplan",unter:"je Position",quelle:`Anlage 2 zur BV 062/2026 ${KZ("R")}`,
-    items:d.filter(a=>a.ab==="Ergebnisplan Anlage 2").map(a=>({label:`${esc(a.txt||a.kto||"")}${a.pr?` (${esc(a.pr)})`:""}, ${a.teil==="Erträge"?"Ertrag":"Aufwand"}`,d:a.teil==="Erträge"?a.diff:-a.diff}))});
+  const graf=grafVeraenderung({titel:"Die größten Änderungen im Ergebnisplan",unter:"je Position",quelle:`Anlage 2 zur BV 062/2026 ${KZ("R")}`,art:"posten",
+    items:d.filter(a=>a.ab==="Ergebnisplan Anlage 2").map(a=>({label:`${esc(a.txt||a.kto||"")}${a.pr?` (${esc(a.pr)})`:""}, ${a.teil==="Erträge"?"Ertrag":"Aufwand"}`,w:a.diff,d:a.teil==="Erträge"?a.diff:-a.diff}))});
   return `<div><p class="eyebrow">Haushalt 2027 · Anlage 2 zur BV 062/2026</p><h1>Änderungen gegenüber dem Entwurf</h1></div>
   <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.aenderungen}</p></div>
   <div class="m-kern"><h3>Auf einen Blick</h3><p>Die Verwaltung hat ${d.length} Positionen gegenüber dem Entwurf geändert, ${nE} davon im Ergebnisplan. Dort ändern sich die Erträge um ${vz(dE)} Mio. EUR und die Aufwendungen um ${vz(dA)} Mio. EUR; das Jahresergebnis ändert sich damit um ${vz(dE-dA)} Mio. EUR ${KZ("R")}${(()=>{const z=det.find(x=>x.typ!=="Detail"&&x.txt==="Ergebnisplan");return z?`, von ${mio(z.alt)} Mio. EUR im Entwurf auf ${mio(z.neu)} Mio. EUR (${beleg("HH2027_ANL2",z.s)})`:""})()}. Im Investitionsplan ändern sich die Auszahlungen um ${vz(dI)} Mio. EUR und die Einzahlungen um ${vz(dIe)} Mio. EUR ${KZ("R")}.</p></div>
@@ -1125,7 +1226,7 @@ function vJahre(){
   const nt=V.nachtrag, G=k=>V.gesamt.find(r=>r.z===k);
   const e9=G(9),e17=G(17),e22=G(22), vz=v=>(v>0?"+":v<0?"−":"")+mio(Math.abs(v));
   const mehr=P26.filter(r=>(d(r)??0)<0).length, weniger=P26.filter(r=>(d(r)??0)>0).length;
-  const graf=grafVeraenderung({titel:"Größte Veränderungen 2027 gegenüber 2026 je Produkt",unter:"Plan 2027 gegenüber Plan 2026 nach Nachtrag",max:8,quelle:`Teilergebnispläne Zeile 25 im HH 2026 und HH 2027 ${KZ("R")}`,
+  const graf=grafVeraenderung({titel:"Größte Veränderungen 2027 gegenüber 2026 je Produkt",unter:"Plan 2027 gegenüber Plan 2026 nach Nachtrag",max:8,art:"ergebnis",quelle:`Teilergebnispläne Zeile 25 im HH 2026 und HH 2027 ${KZ("R")}`,
     items:P26.filter(r=>d(r)!=null).map(r=>({label:`<a href="#p-${r.key}">${esc(r.key)}</a> ${esc(P[r.key]?.bez||"")}`,d:d(r)}))});
   return `<div><p class="eyebrow">Haushalt 2027</p><h1>Jahresvergleich: Plan 2026 und Plan 2027</h1></div>
   <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.jahre}</p></div>
@@ -1905,6 +2006,10 @@ function route(){
   else if(h==="freiwillig") html=vFreiwillig();
   else if(h==="schulden") html=vSchulden();
   else if(h==="pruefung") html=vPruefung();
+  else if(h==="hilfe") html=vHilfe();
+  else if(h==="hilfe-farben") html=vHilfeFarben();
+  else if(h==="hilfe-begriffe") html=vHilfeBegriffe();
+  else if(h==="hilfe-quellen") html=vHilfeQuellen();
   else if(lastQuery.trim()) html=vSuche(lastQuery);
   else html=vStart();
   $("#app").innerHTML=html+`<footer>Quelle: Haushaltsplan 2027 des Landkreises Saalekreis, Beschlussvorlage BV 062/2026 mit Anlagen (Ratsinfo). Werte wie gedruckt; „Beleg“ führt zur Seite. Datenversion ${DV}.${/class="spark/.test(html)?`<div class="legende" aria-label="Legende der Verlaufskurven"><b>Kurven:</b> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--gut)" stroke-width="1.6"/></svg>Trend 2027 bis 2030 günstig</span> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--schlecht)" stroke-width="1.6" stroke-dasharray="3 2"/></svg>Trend ungünstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--gut)"/></svg>Plan 2027 günstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--surface)" stroke="var(--schlecht)" stroke-width="1.8"/></svg>Plan 2027 ungünstig</span> <span>grau: neutral (unter 1 % Änderung; Kredite/Tilgung)</span> <span>„Günstig“ aus Sicht des Kreishaushalts: weniger Aufwand/Auszahlung, mehr Ertrag/Einzahlung. Plan 2027 wird mit Ansatz 2026 verglichen; bei Salden des Gesamtplans zählt das Vorzeichen (Fehlbetrag = ungünstig), bei Produkten und Ämtern die Veränderung des Zuschussbedarfs.</span></div>`:""}<p>Über die Daten: <a href="#pruefung">Prüfungen der Datenbasis</a></p></footer>`;

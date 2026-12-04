@@ -1,6 +1,6 @@
 # Konsistenz-Checkliste Haushaltsatlas
 
-Stand 04.12.2026 (T11, Vorgaben Christian vom 04.12.2026, Runde 3: Reiter in drei Stufen, Jahresfarben). Jede neue oder geänderte Seite wird gegen diese Liste
+Stand 04.12.2026 (T11, Vorgaben Christian vom 04.12.2026; Runde 3: Reiter in drei Stufen, Jahresfarben, Vorzeichenregel, Schriften, Hilfe & Info). Jede neue oder geänderte Seite wird gegen diese Liste
 geprüft, bevor sie gemergt wird. P prüft Zahlen **und** Checkliste. Die maschinell prüfbaren Punkte (✓M) prüft
 `tests/atlas_konsistenz.js` über alle Seiten (Aufruf siehe unten).
 
@@ -20,7 +20,21 @@ klarsten zeigt (Christian, 04.12.2026: „aussagekräftig und auf den entscheide
 | 1.6 | Auswertungen: **keine** offene Tabelle; Teilabschnitte mit eigener Einführung, Tabellen eingeklappt. | ✓M |
 | 1.7 | Eingeklapptes heißt immer **„Weitere Details“**: als Präfix im Aufklapper oder als Block „Weitere Details“ am Seitenende. | ✓M |
 | 1.8 | Viele Teilabschnitte mit nur einer Tabelle werden zu Gruppen zusammengefasst (`AW[..].gruppen`). | Sicht |
-| 1.9 | Reiter in drei Stufen: Stufe 1 die zwei Teile, Stufe 2 die Reiter des aktiven Teils (beide in der Kopfzeile; ab Tablet bleiben sie beim Scrollen stehen, auf dem Handy scrollt die Kopfzeile bewusst mit, damit mehr Platz für den Inhalt bleibt). Stufe 3 unter der Kopfzeile, scrollt mit weg: Unterseiten (Teilhaushalte, Ämter, Querbudgets) oder Sprungleiste ab vier Abschnitten. Einträge höchstens zwei Wörter, voller Titel im Tooltip, aktiver Eintrag markiert, auf dem Handy Auswahlliste. Neue Seite: Eintrag in `NAV2`, bei langen Seiten Sprungziele in `SPRUNG`. Kopfzeile auf dem Tablet höchstens 130 px. | ✓M |
+| 1.9 | Reiter in drei Stufen, alle in der Kopfzeile: Stufe 1 die drei Hauptbereiche (Haushalt 2027, Auswertungen, Hilfe & Info), Stufe 2 die Reiter des aktiven Bereichs, Stufe 3 Unterseiten (Teilhaushalte, Ämter, Querbudgets) oder Sprungleiste ab vier Abschnitten; der Abschnitt, in dem man liest, ist markiert. Ab Tablet bleibt die ganze Kopfzeile beim Scrollen stehen; auf dem Handy scrollt sie bewusst mit, Stufe 3 ist dort eine Auswahlliste. Jede Stufe einzeilig, Einträge höchstens zwei Wörter, voller Titel im Tooltip, aktiver Eintrag markiert, Beschriftung links durch Strich abgesetzt. Neue Seite: Eintrag in `NAV2`, bei langen Seiten Sprungziele in `SPRUNG`. Kopfzeile bei 1280 px höchstens 160 px. | ✓M |
+
+## 1a Schriften
+
+| Element | Schrift |
+|---|---|
+| Stufe 1 | IBM Plex Sans 14 px, halbfett, Petrol |
+| Stufe 2 | IBM Plex Sans 14 px, aktiv halbfett mit Petrol-Strich |
+| Stufe 3 | IBM Plex Sans 13,5 px, aktiv weiß auf Petrol; Beschriftung kursiv grau, durch Strich abgesetzt |
+| Seitentitel (h1) | IBM Plex Sans Condensed 26 px, halbfett |
+| Abschnitt (h2) | IBM Plex Sans Condensed 18 px, halbfett (auch Karten auf Übersichtsseiten) |
+| „Worum es geht“, „Auf einen Blick“, „Kernaussage“ | IBM Plex Sans Condensed 15 px, Großbuchstaben, grau |
+| Grafiktitel | IBM Plex Sans Condensed 15 px, halbfett; Zeile darunter 12,5 px grau |
+| Fließtext | IBM Plex Sans 15 px |
+| Zahlen in Tabellen und Achsen | IBM Plex Mono (nur dort) |
 
 ## 2 Begriffe
 
@@ -54,6 +68,7 @@ klarsten zeigt (Christian, 04.12.2026: „aussagekräftig und auf den entscheide
 | 4.3 | Säulen je Jahr mit einer Reihe (Christian, 04.12.2026): Ist kräftig grau (`--ist`), Plan 2027 voll in der Akzentfarbe, übrige Planjahre (Ansatz 2026, Finanzplanung) hell schraffiert; die Legende nennt die drei Arten. Mehrere Reihen: Ist voll, Plan schraffiert. Linien: Plan hohle Punkte und gestrichelt. |
 | 4.4 | Farblogik wie in Abschnitt 5; Bezugsreihen (Soll, Plan) grau. |
 | 4.5 | Grafiken lesbar im hellen und dunklen Modus und auf dem Handy (keine Bilder mit festem weißem Hintergrund). |
+| 4.6 | **Vorzeichen** (Christian, 04.12.2026): Das Vorzeichen gehört zu der Größe, die im Text bzw. im Untertitel der Grafik genannt ist, und ist in Text und Grafik einer Seite dasselbe. Zuschussbedarf (nur wenn 2026 und 2027 Zuschussbedarf): + = mehr Zuschussbedarf. Ergebnis (Überschuss oder drehendes Ergebnis, gemischte Listen): + = besser. Posten (z. B. Anlage 2): + = mehr Ertrag bzw. Aufwand. Die Farbe zeigt immer die Wirkung: blau günstiger, orange ungünstiger. Jede Grafik mit Vorzeichen nennt die Größe im Untertitel („Veränderung des …“). Keine doppelte Verneinung („weniger … −2,4“). ✓M: Produktnummern mit Vorzeichen in der Kurzfassung (2026 bis 2027) haben dasselbe Vorzeichen wie in der Grafik. |
 
 ## 5 Farblogik (geltend; Vorschlag zur Weiterentwicklung in `FARBKONZEPT_VORSCHLAG.md`)
 

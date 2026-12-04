@@ -263,7 +263,7 @@ i.kx-gk{background:repeating-linear-gradient(45deg,var(--schlecht) 0 3px,var(--s
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-04-1615"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-04-1630"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
 let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
 const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub
@@ -1157,7 +1157,7 @@ const SPRUNG={
   stellen:[["Faktencheck",/^Faktencheck/],["Stellen",/^Stellen insgesamt/],["je Amt",/je Amt/],["Budget",/^Personalbudget/],["Änderungen 2027",/^Stellenänderungen/],["Wer zahlt mit?",/^Wer zahlt mit/]],
   jugendhilfe:[["Faktencheck",/^Faktencheck/],["Hilfearten",/^Hilfearten/],["Fälle/Kosten",/^Fallzahl/],["je Einwohner",/^Jugendhilfe je Einwohner/],["Nachbarkreise",/^Vergleich Nachbarkreise/],["Plausibilität",/^Plausibilität/],["Wer zahlt mit?",/^Wer zahlt mit/],["Menge/Preis",/^Menge oder Preis/],["Befunde",/^Befunde/]],
   aufgaben:[["Wer zahlt mit?",/^Wer zahlt mit/],["Überblick",/^Zusammenfassung/],["A Fachaufgaben",/^A Fach/],["B Interne Dienste",/^B Interne/],["C Pflicht",/^C Pflicht/],["D Deckungsmittel",/^D Deckung/]],
-  freiwillig:[["Wer zahlt mit?",/^Wer zahlt mit/],["Je Nutzer","#jenutzer"],["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt/]]};
+  freiwillig:[["Befund Burg/Museen","#befund-kultur"],["Wer zahlt mit?",/^Wer zahlt mit/],["Je Nutzer","#jenutzer"],["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt und Kultur/]]};
 let GRUPPE="hh", N3={};
 function navOben(h,bereich){
   const g=["aw","hh","hi"].find(k=>NAV2[k].some(x=>x[0]===bereich)); if(g) GRUPPE=g;
@@ -2160,24 +2160,35 @@ function vFreiwillig(){
   const grp=[...new Set(F.map(r=>r.gruppe))];
   return `${kopf("freiwillig",`<p>Zuschussbedarf = Aufwand abzüglich Ertrag des Produkts (bei Einzelkonten: Betrag des Kontos, Erträge abgezogen). Welche Objekte als freiwillig gelten, ist eine Einstufung von T5 mit Begründung im <a href="${FW_MD}">Steckbrief</a>, keine Angabe des Landkreises. Zuschüsse, die schon in einem Produkt enthalten sind, werden gezeigt, aber nicht addiert. Gruppe 5 und 6 stehen getrennt und zählen nicht zu „freiwillig“. Ausführlich: <a href="${BER("analysen/aufgabenart/freiwillig/AUSWERTUNG.md")}">Auswertung T5</a>.</p>`)}
   <section class="block"><div class="chips fwg">${["alle",...grp].map(g=>`<button type="button" class="chip" data-fwg="${esc(g)}" aria-pressed="${g===FWG}">${esc(g==="alle"?"Alle Gruppen":g)}</button>`).join("")}</div></section>
+  ${fwMainFinding()}
   ${wzmFreiwillig()}
   ${fwJeNutzer()}
   <div id="fw-body">${fwBody()}</div>`;
 }
-function fwJeNutzer(){ // Abschnitt „1a. Kosten je Nutzer 2023–2027“ (T5), Text und Grafiken unverändert aus AUSWERTUNG.md
-  const A=D.freiwillig_zusatz?.je_nutzer; if(!A) return "";
-  const P=A.text.split(/\n\s*\n/).map(x=>x.replace(/<!--[\s\S]*?-->/g,"").trim()).filter(Boolean), weg=new Set();
+/* Block im Format der T5-Abschnitte: „Worum es geht“ (Einführung), „Kernaussage“/„Auf einen Blick“ (Kasten), weitere sichtbare
+   Absätze und Grafiken; Rest unter „Weitere Details“. Text und Grafiken unverändert aus den T5-Berichten. */
+function t5Block({id,titel,text,details="",sichtbar=()=>true,mehr="",link=""}){
+  const P=text.split(/\n\s*\n/).map(x=>x.replace(/<!--[\s\S]*?-->/g,"").trim()).filter(Boolean), weg=new Set();
   const lab=re=>{const i=P.findIndex(x=>re.test(x)); if(i<0) return ""; weg.add(i); return P[i].replace(re,"").trim();};
-  const einf=lab(/^\*\*Worum es geht:\*\*\s*/), kern=lab(/^\*\*Auf einen Blick:\*\*\s*/);
-  const geb=P.findIndex(x=>/^\*\*Gebäudeunterhalt\b/.test(x)); if(geb>=0) weg.add(geb);
-  const gr=P.map((x,i)=>/^!\[/.test(x)?i:-1).filter(i=>i>=0); gr.forEach(i=>weg.add(i));
-  const rest=P.filter((_,i)=>!weg.has(i)).join("\n\n"), titel=A.titel.replace(/^1a\.\s*/,"");
-  return `<section class="block" id="jenutzer"><h2>${esc(titel)} ${T5B}</h2>
+  const einf=lab(/^\*\*Worum es geht:\*\*\s*/), kern=lab(/^\*\*(?:Auf einen Blick|Kernaussage):\*\*\s*/);
+  const vis=P.map((x,i)=>!weg.has(i)&&(/^!\[/.test(x)||sichtbar(x))?i:-1).filter(i=>i>=0); vis.forEach(i=>weg.add(i));
+  const rest=[P.filter((_,i)=>!weg.has(i)).join("\n\n"),details].filter(Boolean).join("\n\n");
+  return `<section class="block" id="${id}"><h2>${esc(titel)} ${T5B}</h2>
   ${einf?`<p class="abs-einf">${mdInline(einf)}</p>`:""}
   ${kern?`<div class="m-kern"><p>${mdInline(kern)}</p></div>`:""}
-  ${geb>=0?md(P[geb]):""}
-  ${gr.map(i=>md(P[i])).join("")}
-  <details class="spez"><summary>${WD}: Treiber, Auffälligkeit, Objekte ohne Nutzerzahl</summary><div class="spez-in">${md(rest)}<p><a href="${BER("analysen/aufgabenart/freiwillig/AUSWERTUNG.md",fwSlug(A.titel))}">Ausführlich mit Tabelle: Auswertung T5, Abschnitt 1a</a></p></div></details></section>`;
+  ${vis.map(i=>md(P[i])).join("")}
+  ${rest||link?`<details class="spez"><summary>${WD}${mehr?": "+mehr:""}</summary><div class="spez-in">${rest?md(rest):""}${link?`<p>${link}</p>`:""}</div></details>`:""}</section>`;
+}
+function fwJeNutzer(){ // Abschnitt „1a. Kosten je Nutzer 2023–2027“ (T5, PR #180/#184)
+  const A=D.freiwillig_zusatz?.je_nutzer; if(!A) return "";
+  return t5Block({id:"jenutzer",titel:A.titel.replace(/^1a\.\s*/,""),text:A.text,sichtbar:x=>/^\*\*Gebäudeunterhalt\b/.test(x),
+    mehr:"Treiber, Auffälligkeit, Objekte ohne Nutzerzahl",
+    link:`<a href="${BER("analysen/aufgabenart/freiwillig/AUSWERTUNG.md",fwSlug(A.titel))}">Ausführlich mit Tabelle: Auswertung T5, Abschnitt 1a</a>`});
+}
+function fwMainFinding(){ // Main Finding Kultur: Burg Querfurt und Museen (T5, PR #186); Platz vorläufig oben auf #freiwillig
+  const A=D.freiwillig_zusatz?.main_finding; if(!A) return "";
+  return t5Block({id:"befund-kultur",titel:A.titel,text:A.text,details:A.details,mehr:"Die fünf Befunde mit Belegen, Gegenprobe, Fragen an die Verwaltung",
+    link:`<a href="${BER(A.datei)}">Als Bericht öffnen</a>`});
 }
 function fwDetail(r){
   const n=v=>v!==null&&v!==undefined&&v!=="";

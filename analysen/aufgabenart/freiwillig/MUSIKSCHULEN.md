@@ -19,7 +19,7 @@ welche Kostenrisiken aus der Rechtslage folgen.
 ## Kernaussage
 
 **Die Musikschulen kosten den Kreis 2027 netto 2,7 Mio. EUR, ein Drittel mehr als 2021.** Der Kreis trägt zwei Drittel
-der Kosten, das Land 14 %, die Eltern und Schüler über Entgelte 18 % (S. 510–518) [R]. Den Anstieg trägt fast nur das
+der Kosten, das Land 14 %, die Eltern und Schüler über Entgelte 19 % (S. 510–518) [R]. Den Anstieg trägt fast nur das
 Personal: Die Festanstellung von 52 früheren Honorarlehrkräften auf 15,5 befristeten Stellen kostet 2027 laut Verwaltung
 1,15 Mio. EUR (BV 845/2025). Das größte Kostenrisiko liegt nicht im Urteil selbst, denn der Kreis hat schon umgestellt,
 sondern in **zwei Daten im Jahr 2027**: Die Landesförderrichtlinien laufen am 31.05. und 30.06.2027 aus, und die
@@ -42,7 +42,7 @@ unter „Weitere Details“.
 - Halle hat durchgehend die niedrigsten Kosten je Schüler (Ist 2025: 1.523 EUR), Merseburg (2.034 EUR) und Querfurt
   (2.079 EUR) liegen gleichauf [R].
 - Der Ansatz 2026 lag mit 3,43 Mio. EUR Kosten deutlich unter dem Ist 2025 (3,91 Mio. EUR) und unter dem Plan 2027
-  (4,13 Mio. EUR) (HH2026_T1 S. 474–482; S. 510–518) [R]. Der Knick 2026 in der Grafik ist also ein Planwert, kein
+  (4,13 Mio. EUR) (S. 510–518) [R]. Der Knick 2026 in der Grafik ist also ein Planwert, kein
   Rückgang.
 - **Auffällig [Muster]:** Die geplanten Schülerzahlen liegen über allen Ist-Werten seit 2021 (Ist 2.064 bis 2.108;
   Ansatz 2022: 2.160, Ansatz 2026: 2.204, Plan 2027: 2.285) [R]. Kommen 2027 wieder nur rund 2.100 Schüler, liegen die
@@ -98,8 +98,8 @@ von 332 TEUR (Ist 2021) auf 592 TEUR (Ist 2025) und 575 TEUR (Plan 2027) [R]. Bi
 Finanzplanung auf 2,9 Mio. EUR (+9 %) (S. 511, 515, 518) [R].
 
 **Wer zahlt 2027?** Von den Gesamtkosten von 4,13 Mio. EUR einschließlich interner Leistungsverrechnung trägt der Kreis
-2,71 Mio. EUR (65,6 %), die Eltern und Schüler über Entgelte 747 TEUR (18,1 %), das Land 575 TEUR (13,9 %); übrige
-Erträge sind 97 TEUR (2,3 %) (S. 510–518) [R].
+2,71 Mio. EUR (65,6 %), die Eltern und Schüler über Entgelte 769 TEUR (18,6 %), das Land 575 TEUR (13,9 %); übrige
+Erträge sind 75 TEUR (1,8 %) (S. 510–518) [R].
 
 **Personal im Produktblatt:** Der Personaleinsatz steht von 2023 bis 2027 fast gleich bei 32,5 bis 32,7 VbE (HH2023
 S. 449, 452, 456; S. 509, 512, 516) [R], obwohl 2024 die 15,5 befristeten Stellen dazukamen. Ob die befristeten Stellen im VbE-Wert

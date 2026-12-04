@@ -14,8 +14,8 @@ günstiger aussieht, als er ist.
 1. Wer als Besucher gezählt wird, steht nicht im Plan; 2024 stiegen die gemeldeten Besucher der Burg um 82 %, der
    Eintrittserlös nur um 20 %.
 2. Der Eintritt deckt nur einen Teil der gemeldeten Burg-Besucher: 13.033 bis 26.065 Zahlende gegen 47.830 (2025).
-3. Das Konto „Eintritt Veranstaltungen“ der Burg steht im Ist 2024 und 2025 auf 0 EUR, die Erlöse liegen auf einem
-   anderen Konto.
+3. Das Konto „Eintritt Veranstaltungen“ der Burg steht im Ist 2024 und 2025 auf 0 EUR; die Erlöse stehen vermutlich
+   auf 446110 [E].
 4. Der Gebäudeunterhalt der Burg (199 TEUR im Plan 2026) steht ab 2027 im Immobilienmanagement; vom Rückgang des
    Zuschussbedarfs 2027 (−288 TEUR) sind 199 TEUR nur eine Verlagerung.
 5. Das Kreisbauernmuseum nimmt 2025 mehr Eintritt ein, als die gemeldeten Besucher selbst beim Höchstpreis zahlen könnten.
@@ -39,7 +39,7 @@ im Plan „Sonstige privatrechtliche Leistungsentgelte“; dass es den Eintritt 
 zahlendem Besucher lag der Zuschussbedarf 2025 bei 65 bis 131 EUR (1.703.122 EUR, S. 504), ohne Gebäudeunterhalt bei 59 bis
 119 EUR [R].
 
-**3. Veranstaltungserlöse auf dem falschen Konto [E].** Konto 446111 „Leistungsentgelte – Eintritt Veranstaltungen“: Ist
+**3. Konto für Veranstaltungserlöse im Ist leer [E].** Konto 446111 „Leistungsentgelte – Eintritt Veranstaltungen“: Ist
 2024 0 EUR (HH2026_T1 S. 518), Ist 2025 0 EUR, Plan 2026 20.000 EUR, Plan 2027 0 EUR, Plan 2028 30.000 EUR (S. 502).
 Konto 446110 „Sonstige privatrechtliche Leistungsentgelte“: 3.862 EUR (2023), 26.266 EUR (2024), 31.241 EUR (2025),
 Plan 2027 72.000 EUR, bis 2030 80.000 EUR (HH2025_T1 S. 517, HH2026_T1 S. 518, S. 502). Der Sprung 2024 passt zu

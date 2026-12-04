@@ -31,8 +31,10 @@
 
 1. Der Zuschussbedarf der Jugendhilfe steigt 2027 um 4,1 Mio. EUR auf 74,0 Mio. EUR (+6 %) und bis 2030 laut Finanzplanung auf
    85,0 Mio. EUR (S. 623).
-2. Den Anstieg 2027 tragen vor allem mehr Fälle, nicht höhere Preise: Von 4,0 Mio. EUR Mehraufwand der Hilfen gehen rechnerisch
-   3,2 Mio. EUR auf zusätzliche Fälle zurück [R]. Der Vorbericht nennt dagegen die Entgelte als maßgeblichen Grund (S. 80).
+2. Den Anstieg 2027 tragen mehr Fälle stärker als höhere Preise: Von 4,0 Mio. EUR Mehraufwand der zwölf SGB-VIII-Hilfearten gehen
+   rechnerisch 3,2 Mio. EUR auf zusätzliche Fälle zurück, ohne die vom Land erstatteten UMA 2,4 Mio. EUR [R]. Mit Unterhaltsvorschuss
+   und Kita-Elternbeiträgen (alle 14 Hilfearten, wie die Zerlegung im Atlas) sind es 2,8 von 4,3 Mio. EUR [R]. Der Vorbericht nennt
+   dagegen die Entgelte als maßgeblichen Grund (S. 80).
 3. Der größte Einzelposten sind die stationären Hilfen zur Erziehung mit 268 Fällen und 24,5 Mio. EUR Aufwand (S. 645).
 4. Seit 2016 hat sich der Aufwand der zehn Hilfearten von 13,1 auf 37,3 Mio. EUR (Ist 2025) fast verdreifacht. Bis 2020 trugen
    mehr Fälle und höhere Kosten je Fall je etwa die Hälfte, seit 2020 allein die Kosten je Fall [R]. Die Ansätze lagen in fünf von
@@ -230,7 +232,10 @@ kosten aber je Fall 2,4-mal so viel (1.777 statt 739 EUR im Monat) [R]. Auffäll
 - *Aussage der Verwaltung:* „Hier tragen die stetig steigenden Kosten für Fachleistungsstunden und Tagessätze maßgeblich zur
   Ausgabenentwicklung bei.“ (S. 80).
 - *Zahlen:* Der Aufwand der SGB-VIII-Hilfearten steigt 2027 um 4,0 Mio. EUR; davon gehen rechnerisch 3,2 Mio. EUR auf mehr Fälle
-  und 848 TEUR auf höhere Kosten je Fall zurück, ohne UMA sind es 2,4 Mio. EUR und 1,6 Mio. EUR (S. 645–658) [R]. Vom Ergebnis
+  und 848 TEUR auf höhere Kosten je Fall zurück, ohne UMA sind es 2,4 Mio. EUR und 1,6 Mio. EUR (S. 645–658) [R]. Bei den UMA
+  ist der Mengeneffekt von 766 TEUR rein rechnerisch: Der Plan setzt 11 Fälle mehr bei gleichem Aufwand an (S. 649). Mit
+  Unterhaltsvorschuss und Kita-Elternbeiträgen steigt der Aufwand um 4,3 Mio. EUR, davon 2,8 Mio. EUR Mengen- und 1,5 Mio. EUR
+  Preiseffekt (S. 625, 628) [R]; das ist die Summe der Zerlegungstabelle im Atlas (TABELLEN T4). Vom Ergebnis
   2025 zum Ansatz 2026 lag der Preiseffekt dagegen bei 4,9 Mio. EUR [R].
 - *Bewertung:* **teilweise**. Die Preise treiben vor allem den Sprung im Ansatz 2026; im Schritt auf 2027 überwiegt die Fallzahl.
 

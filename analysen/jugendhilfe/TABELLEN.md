@@ -245,17 +245,25 @@ Methode (symmetrisch, ohne Rest): Aufwand A = F × k (k = Aufwand je Fall). Meng
 | Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt) | 2025→2027 | 1.371→1.350 | -1,5 % | 1.339→1.716 | +28,1 % | 479,7 | -32,1 | 511,8 | ja | ja (≥ 250 TEUR) |
 | Kita: Erstattung Elternbeiträge (Kinder im Jahresdurchschnitt) | 2027→2030 | 1.350→1.400 | +3,7 % | 1.716→1.654 | -3,6 % | 0,0 | 84,2 | -84,2 | nein | nein |
 
-Summen über die SGB-VIII-Hilfearten (ohne UVG und Kita-Elternbeiträge), TEUR:
+Summen der Zerlegung je Abgrenzung, TEUR (Mix-Effekte zwischen Hilfearten nicht getrennt):
 
 | Paar | Kreis | ΔA | Mengeneffekt | Preiseffekt |
 |---|---|---:|---:|---:|
-| 2025→2026 | alle SGB-VIII-Hilfearten | 5.030,1 | 119,9 | 4.910,2 |
+| 2025→2026 | alle 14 Hilfearten einschl. UVG und Kita-Elternbeiträge (Summe der Atlas-Tabelle) | 5.707,3 | 716,6 | 4.990,7 |
+| 2025→2026 | zwölf SGB-VIII-Hilfearten (ohne UVG und Kita-Elternbeiträge) | 5.030,1 | 119,9 | 4.910,2 |
+| 2025→2026 | zehn SGB-VIII-Hilfearten ohne UMA | 5.256,3 | 432,7 | 4.823,6 |
 | 2025→2026 | davon HzE 36331 (amb./stat./Pflege) | 3.742,3 | 385,6 | 3.356,8 |
-| 2026→2027 | alle SGB-VIII-Hilfearten | 4.040,0 | 3.192,4 | 847,6 |
+| 2026→2027 | alle 14 Hilfearten einschl. UVG und Kita-Elternbeiträge (Summe der Atlas-Tabelle) | 4.290,0 | 2.762,5 | 1.527,5 |
+| 2026→2027 | zwölf SGB-VIII-Hilfearten (ohne UVG und Kita-Elternbeiträge) | 4.040,0 | 3.192,4 | 847,6 |
+| 2026→2027 | zehn SGB-VIII-Hilfearten ohne UMA | 4.040,0 | 2.426,1 | 1.613,9 |
 | 2026→2027 | davon HzE 36331 (amb./stat./Pflege) | 2.760,0 | 1.760,7 | 999,3 |
-| 2025→2027 | alle SGB-VIII-Hilfearten | 9.070,1 | 3.063,0 | 6.007,1 |
+| 2025→2027 | alle 14 Hilfearten einschl. UVG und Kita-Elternbeiträge (Summe der Atlas-Tabelle) | 9.997,3 | 3.237,9 | 6.759,4 |
+| 2025→2027 | zwölf SGB-VIII-Hilfearten (ohne UVG und Kita-Elternbeiträge) | 9.070,1 | 3.063,0 | 6.007,1 |
+| 2025→2027 | zehn SGB-VIII-Hilfearten ohne UMA | 9.296,3 | 2.587,7 | 6.708,6 |
 | 2025→2027 | davon HzE 36331 (amb./stat./Pflege) | 6.502,3 | 1.989,6 | 4.512,7 |
-| 2027→2030 | alle SGB-VIII-Hilfearten | 8.405,0 | -670,3 | 9.075,3 |
+| 2027→2030 | alle 14 Hilfearten einschl. UVG und Kita-Elternbeiträge (Summe der Atlas-Tabelle) | 10.875,0 | -212,6 | 11.087,6 |
+| 2027→2030 | zwölf SGB-VIII-Hilfearten (ohne UVG und Kita-Elternbeiträge) | 8.405,0 | -670,3 | 9.075,3 |
+| 2027→2030 | zehn SGB-VIII-Hilfearten ohne UMA | 8.405,0 | -670,3 | 9.075,3 |
 | 2027→2030 | davon HzE 36331 (amb./stat./Pflege) | 8.325,0 | 0,0 | 8.325,0 |
 
 ## T5 Vorbericht S. 81 – Hilfearten mit Erträgen, Ist 2023–2025 und Plan 2026–2030

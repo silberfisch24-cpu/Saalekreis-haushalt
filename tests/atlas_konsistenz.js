@@ -32,7 +32,12 @@ for(const h of [...NS,...AU,...SO]){errs.length=0;
       document.querySelectorAll('figure.graf .hbz').forEach(z=>{const m=z.querySelector('.hbl')?.textContent.match(/^(\d{5})/),v=z.querySelector('.hbb b')?.textContent.trim();if(m&&v)g[m[1]]=v[0]});
       for(const m of k.matchAll(/\((\d{5})\)\s*\(([+−-])/g)){if(g[m[1]]&&(g[m[1]]==='+')!==(m[2]==='+'))f.push(m[1]+' Text '+m[2]+' Grafik '+g[m[1]]);}
       const ohne=[...document.querySelectorAll('figure.graf')].filter(x=>x.querySelector('.hbb b')&&/^[+−]/.test(x.querySelector('.hbb b').textContent)&&!/Veränderung (des|je)/.test(x.querySelector('figcaption').textContent)).length;
-      if(ohne)f.push(ohne+' Grafik(en) mit Vorzeichen ohne genannte Größe');return f;})()}));
+      if(ohne)f.push(ohne+' Grafik(en) mit Vorzeichen ohne genannte Größe');
+      /* Reihenfolge nach Wirkung (Checkliste 4.7): von der größten Belastung (orange) zur größten Entlastung (blau) */
+      document.querySelectorAll('figure.graf.rang').forEach(fg=>{
+        const w=[...fg.querySelectorAll('.hbz')].map(z=>{const i=z.querySelector('.hbb i'),v=parseFloat((z.querySelector('.hbb b')?.textContent||'0').replace(/[+−]/g,'').replace(/\./g,'').replace(',','.'));return /schlecht/.test(i?.getAttribute('style')||'')?-v:v;});
+        for(let n=1;n<w.length;n++)if(w[n]<w[n-1]-1e-9){f.push('Reihenfolge nicht nach Wirkung: '+(fg.querySelector('figcaption b')?.textContent||''));break;}});
+      return f;})()}));
   rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':'S',...r,...nv,err:errs.join('|')});
 }
 fs.writeFileSync('atlas_konsistenz.json',JSON.stringify(rows,null,1));

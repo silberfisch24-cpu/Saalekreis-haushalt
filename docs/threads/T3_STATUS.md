@@ -1,6 +1,6 @@
 # T3 – Status
 
-**Stand:** 03./04.12.2026 (Nachtschicht) · Thread „T3 – Analyse Jugendhilfe“ · Branch `claude/project-thread-21oyrv`
+**Stand:** 04.12.2026 (Vergleich Nachbarkreise) · Thread „T3 – Analyse Jugendhilfe“ · Branch `claude/project-thread-21oyrv`
 
 ## Erledigt
 - Briefing Jugendhilfe HH 2027, **Abschnitt 1** (E-009): Entwicklung aus den Vergleichsspalten des Plans 2027 (Ergebnis 2025,
@@ -50,6 +50,14 @@
   Teilbudget 07 je Einwohner 2019–2027 (179 → 289 → 355 EUR), Kosten je Fall je Hilfeart 2016–2025 mit fünf Prüfregeln (P1 Kleinzahl,
   P2 gegenläufiger Sprung, P3 Rangfolge, P4 Stetigkeit, P5 Planbezug) und UMA-Sonderprüfung S. 649. `BERICHT.md` Abschnitt 1.2 neu,
   Auf einen Blick Punkt 5, Abschnitt 12 und 13 ergänzt; Tabellen in `TABELLEN_NORMIERUNG.md` (N1–N6).
+
+- **Vergleich Nachbarkreise (04.12.2026, Freigabe Christian 13:10 über Koordinator):** neuer Abschnitt 1.3 im Bericht,
+  `nachbarkreise.py`, `TABELLEN_NACHBARKREISE.md`, `out/nachbarkreise.csv`, `out/nachbarkreise_posten.csv` (279 gelesene
+  Kontozeilen mit Seite), Schlüssel `nachbarkreise` in `out/jugendhilfe_atlas.json` (Struktur mit T11 abgestimmt; Atlas zeichnet
+  selbst, SVGs nur für den Bericht). Abgrenzung: Konten 533 in HzE + junge Volljährige/Inobhutnahme/§ 35a, ohne Personal, ohne UMA.
+  Quellen: HH 2027 Saalekreis/ABI/MSH, HH 2026 BLK (Entwurf 2027 nicht veröffentlicht, T1), Ist 2024 aus HH 2026 (SK, MSH).
+  Ergebnis 2027 je Einwohner: SK 249 €, ABI 252 €, BLK 235 € (Finanzplanung), MSH 428 €; Anstieg Ist 2025 → 2027: SK +25 %,
+  ABI +13 %, MSH +31 %. Fallzahlen nur im SK-Plan; Kosten je Fall zwischen Kreisen nicht vergleichbar.
 
 ## Ergebnisse (Dateien)
 | Datei | Inhalt |

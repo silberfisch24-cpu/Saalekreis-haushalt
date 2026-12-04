@@ -5700,5 +5700,542 @@
     ]
    }
   ]
+ },
+ "nachbarkreise": {
+  "titel": "Vergleich Nachbarkreise",
+  "einfuehrung": "Wie steht der Saalekreis bei den Hilfen zur Erziehung, der Hilfe für junge Volljährige, der Inobhutnahme und der Eingliederungshilfe für seelisch behinderte Kinder im Vergleich zu den Nachbarkreisen da? Grundlage sind die öffentlichen Haushaltspläne der Kreise, gleich abgegrenzt und auf die Einwohnerzahl umgerechnet.",
+  "aussage": "Je Einwohner plant der Saalekreis 2027 für Hilfen an junge Menschen 249 Euro ein, so viel wie Anhalt-Bitterfeld (252 €) und weit weniger als Mansfeld-Südharz (428 €). Vom Ergebnis 2025 zum Ansatz 2027 steigt er um 25 %, stärker als in Anhalt-Bitterfeld (+13 %), schwächer als in Mansfeld-Südharz (+31 %).",
+  "abgrenzung": "Soziale Leistungen (Kontengruppe 533) in den Produkten „Hilfe zur Erziehung“ und „Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe (§ 35a)“; ohne Personal- und Sachaufwand, ohne Zuschüsse an Beratungsstellen, ohne Erstattungen an andere Jugendämter, ohne Hilfen für unbegleitete minderjährige Ausländer.",
+  "je_einwohner_2027": [
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "betrag_eur": 45357000.0,
+    "art": "Ansatz",
+    "einwohner": 182451,
+    "stichtag_einwohner": "31.12.2024",
+    "je_einwohner_eur": 248.6,
+    "produkte": "36331, 36341, 36342, 36343",
+    "abgrenzung": "Konten 533, ohne Personal, ohne UMA",
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660",
+    "quelle": "ratsinfo.saalekreis.de, BV 062/2026 (HH 2027) bzw. BV 871/2025 (HH 2026)",
+    "einwohner_beleg": "MSH_FA-7-2026_Blitzumfrage-Landkreistag-2026.pdf S. 1"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "kuerzel": "ABI",
+    "betrag_eur": 38562300.0,
+    "art": "Ansatz",
+    "einwohner": 153035,
+    "stichtag_einwohner": "31.12.2024",
+    "je_einwohner_eur": 251.98,
+    "produkte": "3.6.3.3.01, 3.6.3.4.01",
+    "abgrenzung": "Konten 533, ohne Personal, ohne UMA",
+    "beleg": "ABI_HH2027_Teil-3 S. 2296, 2297, 2308, 2309",
+    "quelle": "ratsinfo.anhalt-bitterfeld.de, kvonr 5535, getfile 61316 (HH 2027, Entwurf)",
+    "einwohner_beleg": "MSH_FA-7-2026_Blitzumfrage-Landkreistag-2026.pdf S. 1"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "betrag_eur": 40773500.0,
+    "art": "Finanzplanung",
+    "einwohner": 173684,
+    "stichtag_einwohner": "31.12.2024",
+    "je_einwohner_eur": 234.76,
+    "produkte": "3.6.3.30, 3.6.3.40",
+    "abgrenzung": "Konten 533, ohne Personal, ohne UMA",
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525",
+    "quelle": "ratsinfo-online.de/blk-bi, Vorlage 26/0186, VOLFDNR 3225 (HH 2026, Entwurf 21.01.2026)",
+    "einwohner_beleg": "MSH_FA-7-2026_Blitzumfrage-Landkreistag-2026.pdf S. 1"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "betrag_eur": 55209400.0,
+    "art": "Ansatz",
+    "einwohner": 129029,
+    "stichtag_einwohner": "31.12.2024",
+    "je_einwohner_eur": 427.88,
+    "produkte": "36.3.3.01, 36.3.4.01",
+    "abgrenzung": "Konten 533, ohne Personal, ohne UMA",
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662",
+    "quelle": "session.mansfeldsuedharz.de, KT 184/2026, getfile 74411 (HH 2027, Entwurf 11.11.2026); KT 123/2026 (HH 2026)",
+    "einwohner_beleg": "MSH_FA-7-2026_Blitzumfrage-Landkreistag-2026.pdf S. 1"
+   }
+  ],
+  "reihen": [
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2024,
+    "art": "Ergebnis",
+    "betrag_eur": 30886124.29,
+    "je_einwohner_eur": 169.28,
+    "beleg": "HH2026_T1 S. 655, 662, 664, 665, 668"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2025,
+    "art": "Ergebnis",
+    "betrag_eur": 36328800.32,
+    "je_einwohner_eur": 199.12,
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2026,
+    "art": "Ansatz",
+    "betrag_eur": 41317000.0,
+    "je_einwohner_eur": 226.46,
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2027,
+    "art": "Ansatz",
+    "betrag_eur": 45357000.0,
+    "je_einwohner_eur": 248.6,
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2028,
+    "art": "Finanzplanung",
+    "betrag_eur": 47749000.0,
+    "je_einwohner_eur": 261.71,
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2029,
+    "art": "Finanzplanung",
+    "betrag_eur": 50590000.0,
+    "je_einwohner_eur": 277.28,
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2030,
+    "art": "Finanzplanung",
+    "betrag_eur": 53762000.0,
+    "je_einwohner_eur": 294.67,
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "kuerzel": "ABI",
+    "jahr": 2025,
+    "art": "Ergebnis",
+    "betrag_eur": 34205368.4,
+    "je_einwohner_eur": 223.51,
+    "beleg": "ABI_HH2027_Teil-3 S. 2296, 2297, 2308, 2309"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "kuerzel": "ABI",
+    "jahr": 2026,
+    "art": "Ansatz",
+    "betrag_eur": 31597400.0,
+    "je_einwohner_eur": 206.47,
+    "beleg": "ABI_HH2027_Teil-3 S. 2296, 2297, 2308, 2309"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "kuerzel": "ABI",
+    "jahr": 2027,
+    "art": "Ansatz",
+    "betrag_eur": 38562300.0,
+    "je_einwohner_eur": 251.98,
+    "beleg": "ABI_HH2027_Teil-3 S. 2296, 2297, 2308, 2309"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2024,
+    "art": "Ergebnis",
+    "betrag_eur": 33730447.06,
+    "je_einwohner_eur": 194.21,
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2025,
+    "art": "Ansatz",
+    "betrag_eur": 36687000.0,
+    "je_einwohner_eur": 211.23,
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2026,
+    "art": "Ansatz",
+    "betrag_eur": 40873500.0,
+    "je_einwohner_eur": 235.33,
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2027,
+    "art": "Finanzplanung",
+    "betrag_eur": 40773500.0,
+    "je_einwohner_eur": 234.76,
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2028,
+    "art": "Finanzplanung",
+    "betrag_eur": 40673500.0,
+    "je_einwohner_eur": 234.18,
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2029,
+    "art": "Finanzplanung",
+    "betrag_eur": 40573500.0,
+    "je_einwohner_eur": 233.61,
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2024,
+    "art": "Ergebnis",
+    "betrag_eur": 41126216.33,
+    "je_einwohner_eur": 318.74,
+    "beleg": "MSH_HH2026_Teil-I S. 656, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2025,
+    "art": "Ergebnis",
+    "betrag_eur": 42049147.41,
+    "je_einwohner_eur": 325.89,
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2026,
+    "art": "Ansatz",
+    "betrag_eur": 49460500.0,
+    "je_einwohner_eur": 383.33,
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2027,
+    "art": "Ansatz",
+    "betrag_eur": 55209400.0,
+    "je_einwohner_eur": 427.88,
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2028,
+    "art": "Finanzplanung",
+    "betrag_eur": 56621400.0,
+    "je_einwohner_eur": 438.83,
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2029,
+    "art": "Finanzplanung",
+    "betrag_eur": 56621400.0,
+    "je_einwohner_eur": 438.83,
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2030,
+    "art": "Finanzplanung",
+    "betrag_eur": 56621400.0,
+    "je_einwohner_eur": 438.83,
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   }
+  ],
+  "steigerung": [
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2025,
+    "proz": 17.6,
+    "basis": "Ergebnis 2024 → Ergebnis 2025",
+    "beleg": "HH2026_T1 S. 655, 662, 664, 665, 668; HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2026,
+    "proz": 13.7,
+    "basis": "Ergebnis 2025 → Ansatz 2026",
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660; HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2027,
+    "proz": 9.8,
+    "basis": "Ansatz 2026 → Ansatz 2027",
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660; HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2028,
+    "proz": 5.3,
+    "basis": "Ansatz 2027 → Finanzplanung 2028",
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660; HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2029,
+    "proz": 5.9,
+    "basis": "Finanzplanung 2028 → Finanzplanung 2029",
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660; HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "jahr": 2030,
+    "proz": 6.3,
+    "basis": "Finanzplanung 2029 → Finanzplanung 2030",
+    "beleg": "HH2027_T1 S. 647, 654, 657, 660; HH2027_T1 S. 647, 654, 657, 660"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "kuerzel": "ABI",
+    "jahr": 2026,
+    "proz": -7.6,
+    "basis": "Ergebnis 2025 → Ansatz 2026",
+    "beleg": "ABI_HH2027_Teil-3 S. 2296, 2297, 2308, 2309; ABI_HH2027_Teil-3 S. 2296, 2297, 2308, 2309"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "kuerzel": "ABI",
+    "jahr": 2027,
+    "proz": 22.0,
+    "basis": "Ansatz 2026 → Ansatz 2027",
+    "beleg": "ABI_HH2027_Teil-3 S. 2296, 2297, 2308, 2309; ABI_HH2027_Teil-3 S. 2296, 2297, 2308, 2309"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2025,
+    "proz": 8.8,
+    "basis": "Ergebnis 2024 → Ansatz 2025",
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525; BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2026,
+    "proz": 11.4,
+    "basis": "Ansatz 2025 → Ansatz 2026",
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525; BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2027,
+    "proz": -0.2,
+    "basis": "Ansatz 2026 → Finanzplanung 2027",
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525; BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2028,
+    "proz": -0.2,
+    "basis": "Finanzplanung 2027 → Finanzplanung 2028",
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525; BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "jahr": 2029,
+    "proz": -0.2,
+    "basis": "Finanzplanung 2028 → Finanzplanung 2029",
+    "beleg": "BLK_HH2026_Entwurf S. 518, 524, 525; BLK_HH2026_Entwurf S. 518, 524, 525"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2025,
+    "proz": 2.2,
+    "basis": "Ergebnis 2024 → Ergebnis 2025",
+    "beleg": "MSH_HH2026_Teil-I S. 656, 662; MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2026,
+    "proz": 17.6,
+    "basis": "Ergebnis 2025 → Ansatz 2026",
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662; MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2027,
+    "proz": 11.6,
+    "basis": "Ansatz 2026 → Ansatz 2027",
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662; MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2028,
+    "proz": 2.6,
+    "basis": "Ansatz 2027 → Finanzplanung 2028",
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662; MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2029,
+    "proz": 0.0,
+    "basis": "Finanzplanung 2028 → Finanzplanung 2029",
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662; MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "jahr": 2030,
+    "proz": 0.0,
+    "basis": "Finanzplanung 2029 → Finanzplanung 2030",
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 657, 662; MSH_HH2027_Entwurf_Teil-I S. 657, 662"
+   }
+  ],
+  "heimerziehung_2027": [
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "betrag_eur": 24500000,
+    "je_einwohner_eur": 134.28,
+    "posten": "Grundzahlen „Aufwendungen - Stationäre Hilfen zur Erziehung“, Plan 2027 (Kennzahlentabelle; Konto 533200 in 36331 auf S. 647: 23,3 Mio. €, das wären 128 € je Einwohner)",
+    "beleg": "HH2027_T1 S. 645"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "kuerzel": "ABI",
+    "betrag_eur": 20650000,
+    "je_einwohner_eur": 134.94,
+    "posten": "Konto 533217 „Unterbringungs- und Betreuungsaufwendungen in Einrichtungen gemäß § 34 SGB VIII“",
+    "beleg": "ABI_HH2027_Teil-3 S. 2297"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "betrag_eur": 20600000,
+    "je_einwohner_eur": 118.61,
+    "posten": "Konto 533223 „Heimkinder“, Ansatz 2026",
+    "beleg": "BLK_HH2026_Entwurf S. 518"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "betrag_eur": 24333000,
+    "je_einwohner_eur": 188.59,
+    "posten": "Erläuterung Konto 533200 „für Heimerziehung gem. § 34 SGB VIII“",
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 659"
+   }
+  ],
+  "fallzahlen": [
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "angabe": "Stationäre Hilfen zur Erziehung: 247 Fälle (Ergebnis 2025), 268 (Plan 2027); Jahresdurchschnitt laut Kennzahlentabelle",
+    "beleg": "HH2027_T1 S. 645"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "kuerzel": "ABI",
+    "angabe": "Stationäre Hilfen: 463 (2024), 522 (2025); gezählt sind junge Menschen im Jahr, einschließlich junger Volljähriger",
+    "beleg": "ABI_2026_Jugendhilfebericht S. 28"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "angabe": "Keine Fallzahl; nur Kennzahl 00363026: Anteil der 0- bis 18-Jährigen in stationärer HzE 2,09 (Ist 2025), Plan 2026 bis 2030 jeweils 1,00",
+    "beleg": "MSH_HH2027_Entwurf_Teil-I S. 280"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "angabe": "Keine Fallzahlen; der Kreis verzichtet im Haushaltsplan ausdrücklich auf Kennzahlen",
+    "beleg": "BLK_HH2026_Entwurf S. 25"
+   }
+  ],
+  "amtliche_statistik_2024": [
+   {
+    "kreis": "Saalekreis",
+    "kuerzel": "SK",
+    "teur_2023": 38345,
+    "teur_2024": 41760,
+    "je_einwohner_2024_eur": 228.88,
+    "steigerung_proz": 8.9,
+    "beleg": "StaLA_6K501_2024-A.pdf S. 68 (Tab. 6.4); StaLA_6K501_2023_Korrektur.pdf S. 68"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "kuerzel": "ABI",
+    "teur_2023": 35716,
+    "teur_2024": 39504,
+    "je_einwohner_2024_eur": 258.14,
+    "steigerung_proz": 10.6,
+    "beleg": "StaLA_6K501_2024-A.pdf S. 68 (Tab. 6.4); StaLA_6K501_2023_Korrektur.pdf S. 68"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "kuerzel": "BLK",
+    "teur_2023": 41648,
+    "teur_2024": 47188,
+    "je_einwohner_2024_eur": 271.69,
+    "steigerung_proz": 13.3,
+    "beleg": "StaLA_6K501_2024-A.pdf S. 68 (Tab. 6.4); StaLA_6K501_2023_Korrektur.pdf S. 68"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "kuerzel": "MSH",
+    "teur_2023": 38987,
+    "teur_2024": 50959,
+    "je_einwohner_2024_eur": 394.94,
+    "steigerung_proz": 30.7,
+    "beleg": "StaLA_6K501_2024-A.pdf S. 68 (Tab. 6.4); StaLA_6K501_2023_Korrektur.pdf S. 68"
+   }
+  ],
+  "hinweise": [
+   "Abgrenzung: Soziale Leistungen (Kontengruppe 533) in den Produkten „Hilfe zur Erziehung“ und „Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe (§ 35a)“; ohne Personal- und Sachaufwand, ohne Zuschüsse an Beratungsstellen, ohne Erstattungen an andere Jugendämter, ohne Hilfen für unbegleitete minderjährige Ausländer.",
+   "Einwohner: Blitzumfrage Landkreistag Sachsen-Anhalt, Stand 27.03.2026 (Einwohner 31.12.2024), MSH_FA-7-2026_Blitzumfrage-Landkreistag-2026.pdf S. 1; für alle Jahre dieselbe Zahl.",
+   "Burgenlandkreis: Ein Haushaltsentwurf 2027 ist noch nicht veröffentlicht (T1, Stand 04.12.2026). 2027 ist die Finanzplanung des Haushalts 2026; 2025 ist dort nur als Ansatz enthalten.",
+   "Anhalt-Bitterfeld: Der Haushalt 2027 zeigt Konten nur für 2025 bis 2027; ein Ergebnis 2024 liegt öffentlich nicht vor. Der Ansatz 2026 (mit 1. Nachtrag) liegt unter dem Ergebnis 2025.",
+   "Steigerung zum Vorjahr: Ergebnis und Ansatz werden so verglichen, wie sie im jeweiligen Plan stehen; der Schritt vom letzten Ergebnis zum ersten Ansatz enthält auch Planungsreserven.",
+   "Fallzahlen: Nur der Saalekreis veröffentlicht sie im Haushaltsplan. Kosten je Fall sind zwischen den Kreisen deshalb nicht vergleichbar.",
+   "Je Einwohner, nicht je junger Mensch: Die Einwohner unter 21 Jahren je Kreis liegen öffentlich nicht vor; Unterschiede in der Altersstruktur bleiben unberücksichtigt.",
+   "Abschnitt 1.2 rechnet für den Saalekreis anders (zehn Hilfearten, Einwohner des jeweiligen Jahres); die Werte je Einwohner weichen deshalb leicht ab.",
+   "Halle (Saale) ist nicht enthalten: kreisfreie Stadt mit anderer Aufgabenstruktur; eine gleiche Abgrenzung ist nicht geprüft."
+  ],
+  "stand": "04.12.2026"
  }
 }

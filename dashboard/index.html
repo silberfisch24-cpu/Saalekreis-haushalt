@@ -74,6 +74,7 @@ th.y27,td.y27{background:color-mix(in srgb,var(--accent-soft) 55%,transparent)}
 .res ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .res li{padding:7px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;justify-content:space-between;align-items:baseline;min-width:0}
 .res li>div{min-width:0}
+.res li[data-go]{cursor:pointer;-webkit-tap-highlight-color:transparent}.res li[data-go]:hover{background:var(--hover,rgba(0,0,0,.04))}
 .res li .k{font-family:var(--f-num);font-size:12.5px;color:var(--muted);margin-right:8px}
 .res li .v{font-family:var(--f-num);font-size:12.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .snip{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
@@ -263,7 +264,7 @@ i.kx-gk{background:repeating-linear-gradient(45deg,var(--schlecht) 0 3px,var(--s
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-04-1645"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-05-0010"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
 let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
 const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub
@@ -1803,9 +1804,11 @@ function snippet(text,q){
   let h=esc(s); norm(q).split(/\s+/).filter(x=>x.length>1).forEach(x=>{h=h.replace(new RegExp("("+x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi"),"<mark>$1</mark>")});
   return (i>70?"… ":"")+h+" …";
 }
+/* Suchtreffer: ganze Zeile führt zur Fundstelle (Ziel = erster Link der Zeile), auch per Fingertipp auf Tablet und Handy */
+const zeileKlickbar=x=>{const m=x.match(/href="#([^"]+)"/); return m?x.replace(/^<li>/,`<li data-go="${m[1]}">`):x;};
 function group(title,items,render,max=12){
   if(!items.length) return "";
-  return `<section class="block res"><h2>${title}<small>${items.length} Treffer</small></h2><ul>${items.slice(0,max).map(render).join("")}</ul>
+  return `<section class="block res"><h2>${title}<small>${items.length} Treffer</small></h2><ul>${items.slice(0,max).map(render).map(zeileKlickbar).join("")}</ul>
   ${items.length>max?`<p class="hint">… und ${items.length-max} weitere. Suchbegriff verfeinern.</p>`:""}</section>`;
 }
 function vSuche(q){
@@ -1827,10 +1830,10 @@ function vSuche(q){
   ${group("Teilhaushalte",ths,b=>`<li><div><span class="k">${b.kz}</span><a href="#t-${b.kz}">${esc(b.bez)}</a></div></li>`)}
   ${group("Produkte",prods,p=>`<li><div><span class="k">${p.nr}</span><a href="#p-${p.nr}">${esc(p.bez)}</a> <span class="hint">TH ${p.th}</span></div><span class="v" title="Ergebnis nach ILV, Plan 2027">${e27(p.nr)}</span></li>`,20)}
   ${group("Sachkonten",konten,k=>{const t=sumW(k.rows.filter(z=>z.plan==="Ergebnisplan").map(z=>z.w));return `<li><div><span class="k">${k.kto}</span><a href="#k-${k.kto}">${esc(k.pos)}</a> <span class="hint">${new Set(k.rows.map(z=>z.pr)).size} Produkte</span></div><span class="v" title="Summe Plan 2027">${fmt(t[2027])}</span></li>`},20)}
-  ${group("Maßnahmen und Positionen in den Anlagen",anl,a=>`<li><div>${esc(a.bez)}${a.bem?`<div class="snip">${esc(a.bem)}</div>`:""}</div><span class="v">${fmt(a.w[2027])} <span class="hint">${beleg(a.dok,a.s)}</span></span></li>`,15)}
+  ${group("Maßnahmen und Positionen in den Anlagen",anl,a=>`<li><div>${P[a.pr]?`<span class="k">${a.pr}</span><a href="#p-${a.pr}">${esc(a.bez)}</a>`:`<a href="#s-${docIdx(a.dok)}-${a.s}">${esc(a.bez)}</a>`}${a.bem?`<div class="snip">${esc(a.bem)}</div>`:""}</div><span class="v">${fmt(a.w[2027])} <span class="hint">${beleg(a.dok,a.s)}</span></span></li>`,15)}
   ${group("Produktinformationen",pinfo,p=>{const i=p.info.find(i=>m(i[1]));return `<li><div><span class="k">${p.nr}</span><a href="#p-${p.nr}">${esc(p.bez)}</a> · ${esc(i[0])}<div class="snip">${snippet(i[1],q)}</div></div></li>`})}
-  ${group("Stellen",st,s=>`<li><div>${esc(s.f)} <span class="hint">${esc(s.eg||"")} · ${s.pr?`<a href="#p-${s.pr}">${s.pr} ${esc(P[s.pr]?.bez||"")}</a>`:esc(s.ber)}</span></div><span class="v">${(s.w["Soll 2027"]??0).toLocaleString("de-DE",{minimumFractionDigits:3})} <span class="hint">${beleg(s.dok,s.s)}</span></span></li>`,15)}
-  ${group("Kennzahlen",kz,k=>`<li><div>${esc(k.k)} <span class="hint">${k.pr?`<a href="#p-${k.pr}">${k.pr}</a>`:esc(k.tab)}</span></div><span class="v">${k.w[2027]!==undefined?k.w[2027].toLocaleString("de-DE"):""} ${esc(k.ein||"")}</span></li>`)}
+  ${group("Stellen",st,s=>`<li><div>${s.pr&&P[s.pr]?`<a href="#p-${s.pr}">${esc(s.f)}</a>`:s.dok&&s.s?`<a href="#s-${docIdx(s.dok)}-${s.s}">${esc(s.f)}</a>`:esc(s.f)} <span class="hint">${esc(s.eg||"")} · ${s.pr?`<a href="#p-${s.pr}">${s.pr} ${esc(P[s.pr]?.bez||"")}</a>`:esc(s.ber)}</span></div><span class="v">${(s.w["Soll 2027"]??0).toLocaleString("de-DE",{minimumFractionDigits:3})} <span class="hint">${beleg(s.dok,s.s)}</span></span></li>`,15)}
+  ${group("Kennzahlen",kz,k=>`<li><div>${k.pr&&P[k.pr]?`<a href="#p-${k.pr}">${esc(k.k)}</a>`:k.dok&&k.s?`<a href="#s-${docIdx(k.dok)}-${k.s}">${esc(k.k)}</a>`:esc(k.k)} <span class="hint">${k.pr?`<a href="#p-${k.pr}">${k.pr}</a>`:esc(k.tab)}</span></div><span class="v">${k.w[2027]!==undefined?k.w[2027].toLocaleString("de-DE"):""} ${esc(k.ein||"")}</span></li>`)}
   ${group("Seiten im Volltext",seiten,e=>`<li><div><a href="#s-${docIdx(e[0])}-${e[1]}">${esc(e[0].replace("HH2027_",""))} S. ${e[1]}</a><div class="snip">${snippet(e[2],q)}</div></div></li>`,25)}
   ${total?"":`<section class="block"><p>Keine Treffer. Versuchen Sie einen kürzeren Begriff, eine Produktnummer (z. B. 36331) oder ein Sachkonto (z. B. 533100).</p></section>`}`;
 }
@@ -2652,7 +2655,7 @@ function route(){
 document.addEventListener("click",e=>{
   const t=e.target.closest(".tog");
   if(t){const open=t.textContent.startsWith("▸");document.querySelectorAll(`tr[data-p="${t.dataset.t}"]`).forEach(r=>r.hidden=!open);t.textContent=t.textContent.replace(open?"▸":"▾",open?"▾":"▸");return;}
-  const tr=e.target.closest("tr[data-go]"); if(tr&&!e.target.closest("a")) location.hash=tr.dataset.go;
+  const tr=e.target.closest("tr[data-go],li[data-go]"); if(tr&&!e.target.closest("a")) location.hash=tr.dataset.go;
   const u=e.target.closest(".unit button");
   if(u){U=+u.dataset.u;try{localStorage.setItem("hh27-unit-v2",U)}catch(err){};document.querySelectorAll(".unit button").forEach(b=>b.setAttribute("aria-pressed",b===u));route();}
 });

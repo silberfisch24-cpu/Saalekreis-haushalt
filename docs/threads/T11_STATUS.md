@@ -99,3 +99,9 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - `grafVeraenderung`: Balken gehen von einer Mittellinie aus, Kopfzeile „← sinkt | steigt →“, Reihenfolge nach Wirkung bleibt.
 - Tabellen sind nach Wirkung sortiert: Jahresvergleich (alle Produkte), Konten im Steckbrief der freiwilligen Leistungen, Kreisumlage-Zerlegung (Leuna), Jugendhilfe Menge/Preis, Stellenänderungen.
 - Checkliste 4.7 ist ergänzt. tests/atlas_konsistenz.js prüft die Richtung jetzt nach dem Vorzeichen der angezeigten Zahl. 202 Seiten sind geprüft; es bleiben nur die 2 bekannten Fehlmeldungen (t-05, a-06-1).
+
+## Baustein „Wer zahlt mit?“ (Gegenfinanzierung, 04.12.2026, Freigabe Christian 11:08)
+- Grundlage nur HH 2027: Ertragskonten der Teilergebnispläne (Zeilen 1–8) je Produkt 2025–2030, Aufwand Zeile 17. Die Kontensummen stimmen in allen 147 Produkten mit Zeile 9 überein.
+- Geldgeber je Konto (Bund, Land, Gemeinden, übrige Dritte, allgemeine Deckungsmittel) sind eine Einstufung [E] nach der Kontenbezeichnung: analysen/gegenfinanzierung/GELDGEBER_KONTEN.md. T5 prüft sie.
+- Der Abschnitt steht auf allen Seiten zu Produkt, Amt, Teilhaushalt und Gesamtplan sowie in den Auswertungen Haushaltslage, Freiwillige Leistungen, Pflicht/freiwillig (je Block und Art), Jugendhilfe (brutto/netto je Produkt) und Personal (Förderung je Projekt- und befristeter Stelle aus Vorbericht S. 65–85 und Anlage 1 S. 95–96, sonst „nicht ausgewiesen“).
+- Checkliste 4.8 ist neu, das Prüfskript prüft den Abschnitt. 202 Seiten sind geprüft; es bleiben nur die 2 bekannten Fehlmeldungen.

@@ -76,6 +76,7 @@ def lesen():
             z[f'nutzer_{j}'] = n
             z[f'zuschussbedarf_{j}'] = round(zb, 2)
             z[f'gebaeudeunterhalt_{j}'] = round(g, 2)
+            z[f'seite_geb_{j}'] = sg
             z[f'je_nutzer_{j}'] = round(zb / n, 2)
             z[f'je_nutzer_ohne_geb_{j}'] = round((zb - g) / n, 2)
             z[f'beleg_{j}'] = f"{r['dokument_id']} S. {r['seite_menge']}/{r['seite_zuschuss']}"
@@ -143,7 +144,9 @@ def tabelle(zeilen):
             t.append(f"| ohne Gebäudeunterhalt | je {z['einheit']} | "
                      + ' | '.join(eur(z[f'je_nutzer_ohne_geb_{j}'], 2) for j, _ in JAHRE)
                      + f" | Gebäudeunterhalt: {' / '.join(eur(z[f'gebaeudeunterhalt_{j}']) for j, _ in JAHRE)} EUR | "
-                     f"{vz(z['veraenderung_ohne_geb_2023_2027_pct'])} | Konten 521100, 521101 im Teilergebnisplan |")
+                     f"{vz(z['veraenderung_ohne_geb_2023_2027_pct'])} | Konten 521100, 521101: "
+                     f"{QUELLE[2023][3]} S. {z['seite_geb_2023']}; {QUELLE[2024][3]} S. {z['seite_geb_2024']}; "
+                     f"{QUELLE[2025][3]} S. {z['seite_geb_2025']} |")
     return t
 
 

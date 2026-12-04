@@ -218,15 +218,15 @@ und Plan-Ist der Nutzerzahlen in Abschnitt 2.8, alle Jahre bis 2030 in [`NORMIER
 | Objekt | Einheit | Ist 2023 | Ist 2024 | Ist 2025 | Plan 2026 | Plan 2027 | Nutzer 2023 → 2025 → 2027 | Veränd. 2023→2027 | Belege (Nutzer/Zuschuss) |
 |---|---|---:|---:|---:|---:|---:|---|---:|---|
 | Burg Querfurt | je Besucher | 54,59 | 45,32 | 35,61 | 40,23 | 34,46 | 24.515 → 47.830 → 50.000 | −37 % | HH2025_T1 S. 516/519; HH2026_T1 S. 517/520; HH2027_T1 S. 501/504 |
-| ohne Gebäudeunterhalt | je Besucher | 51,40 | 42,50 | 32,29 | 36,26 | 34,46 | Gebäudeunterhalt: 78.035 / 126.090 / 158.462 / 198.600 / 0 EUR | −33 % | Konten 521100, 521101 im Teilergebnisplan |
+| ohne Gebäudeunterhalt | je Besucher | 51,40 | 42,50 | 32,29 | 36,26 | 34,46 | Gebäudeunterhalt: 78.035 / 126.090 / 158.462 / 198.600 / 0 EUR | −33 % | Konten 521100, 521101: HH2025_T1 S. 518; HH2026_T1 S. 519; HH2027_T1 S. 503 |
 | Museum Schloss Merseburg | je Besucher | 61,37 | 65,46 | 84,64 | 72,21 | 66,74 | 13.587 → 12.110 → 15.000 | +9 % | HH2025_T1 S. 512/515; HH2026_T1 S. 514/516; HH2027_T1 S. 497/500 |
-| ohne Gebäudeunterhalt | je Besucher | 59,11 | 63,35 | 78,19 | 70,58 | 66,74 | Gebäudeunterhalt: 30.609 / 29.049 / 78.155 / 24.400 / 0 EUR | +13 % | Konten 521100, 521101 im Teilergebnisplan |
+| ohne Gebäudeunterhalt | je Besucher | 59,11 | 63,35 | 78,19 | 70,58 | 66,74 | Gebäudeunterhalt: 30.609 / 29.049 / 78.155 / 24.400 / 0 EUR | +13 % | Konten 521100, 521101: HH2025_T1 S. 514; HH2026_T1 S. 515; HH2027_T1 S. 499 |
 | Kreisbauernmuseum | je Besucher | 158,29 | 107,39 | 243,26 | 130,80 | 131,97 | 1.541 → 1.529 → 3.000 | −17 % | HH2025_T1 S. 520/522; HH2026_T1 S. 521/523; HH2027_T1 S. 505/508 |
-| ohne Gebäudeunterhalt | je Besucher | 152,02 | 105,04 | 232,88 | 124,93 | 131,97 | Gebäudeunterhalt: 9.664 / 6.183 / 15.867 / 17.600 / 0 EUR | −13 % | Konten 521100, 521101 im Teilergebnisplan |
+| ohne Gebäudeunterhalt | je Besucher | 152,02 | 105,04 | 232,88 | 124,93 | 131,97 | Gebäudeunterhalt: 9.664 / 6.183 / 15.867 / 17.600 / 0 EUR | −13 % | Konten 521100, 521101: HH2025_T1 S. 521; HH2026_T1 S. 522; HH2027_T1 S. 506 |
 | Musikschule Merseburg | je Schüler | 1.071,56 | 1.264,48 | 1.243,37 | 1.125,81 | 1.491,35 | 749 → 751 → 775 | +39 % | HH2025_T1 S. 470/472; HH2026_T1 S. 474/476; HH2027_T1 S. 509/511 |
-| ohne Gebäudeunterhalt | je Schüler | 1.062,77 | 1.261,17 | 1.242,72 | 1.118,55 | 1.491,35 | Gebäudeunterhalt: 6.585 / 2.505 / 493 / 5.400 / 0 EUR | +40 % | Konten 521100, 521101 im Teilergebnisplan |
+| ohne Gebäudeunterhalt | je Schüler | 1.062,77 | 1.261,17 | 1.242,72 | 1.118,55 | 1.491,35 | Gebäudeunterhalt: 6.585 / 2.505 / 493 / 5.400 / 0 EUR | +40 % | Konten 521100, 521101: HH2025_T1 S. 471; HH2026_T1 S. 475; HH2027_T1 S. 510 |
 | Musikschule Querfurt | je Schüler | 1.115,83 | 1.316,61 | 1.301,35 | 895,45 | 1.185,00 | 567 → 597 → 660 | +6 % | HH2025_T1 S. 473/476; HH2026_T1 S. 477/479; HH2027_T1 S. 512/515 |
-| ohne Gebäudeunterhalt | je Schüler | 1.066,87 | 1.267,00 | 1.267,64 | 854,85 | 1.185,00 | Gebäudeunterhalt: 27.763 / 28.177 / 20.130 / 26.800 / 0 EUR | +11 % | Konten 521100, 521101 im Teilergebnisplan |
+| ohne Gebäudeunterhalt | je Schüler | 1.066,87 | 1.267,00 | 1.267,64 | 854,85 | 1.185,00 | Gebäudeunterhalt: 27.763 / 28.177 / 20.130 / 26.800 / 0 EUR | +11 % | Konten 521100, 521101: HH2025_T1 S. 475; HH2026_T1 S. 479; HH2027_T1 S. 514 |
 | Musikschule Halle | je Schüler | 759,75 | 959,19 | 1.006,62 | 826,50 | 907,41 | 792 → 750 → 850 | +19 % | HH2025_T1 S. 477/479; HH2026_T1 S. 480/482; HH2027_T1 S. 516/518 |
 | Volkshochschule | je Teilnehmer | 49,53 | 46,03 | 63,76 | 89,85 | 101,75 | 6.794 → 5.584 → 5.300 | +105 % | HH2025_T1 S. 480/483; HH2026_T1 S. 483/486; HH2027_T1 S. 465/468 |
 | Volkshochschule | je Kursstunde | 25,03 | 26,32 | 33,55 | 36,50 | 53,93 | 13.443 → 10.612 → 10.000 | +116 % | HH2025_T1 S. 480/483; HH2026_T1 S. 483/486; HH2027_T1 S. 465/468 |

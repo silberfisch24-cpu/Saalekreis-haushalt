@@ -153,7 +153,7 @@ mit Seite in [`kennzahlen.csv`](kennzahlen.csv).
 
 **Worum es geht:** Was kostet ein Besucher, ein Musikschüler oder ein VHS-Teilnehmer den Landkreis netto? Dafür wird der
 Zuschussbedarf eines Objekts durch die Nutzerzahl geteilt, die der Plan selbst in der Zeile „Grundzahlen“ nennt [R].
-Das geht nur für 7 der 30 Objekte (unten).
+Das geht nur für 7 der 30 Objekte; welche Objekte keine Nutzerzahl haben, steht unter „Ohne Nutzerzahl im Plan“.
 
 **Auf einen Blick:** Je Nutzer werden bis 2027 nur die Burg Querfurt (55 EUR auf 34 EUR je Besucher, −37 %) und laut
 Plan das Kreisbauernmuseum (−17 %) günstiger, am stärksten verteuert sich die Volkshochschule (50 EUR auf 102 EUR je Teilnehmer, +105 %) [R]. Für die
@@ -171,8 +171,8 @@ durch Personal (Einzelheiten Abschnitt 2.3 und Thema Musikschulen).
 **Auffälligkeit [R]:** Die Pläne setzen bei den Museen mehr Besucher an, als im Ist kamen. Das Kreisbauernmuseum plant
 2027 mit 3.000 Besuchern, im Ist 2025 waren es 1.529 (S. 505); mit dieser Zahl kostete ein Besucher 2027 nicht 132 EUR,
 sondern 259 EUR. Beim Museum Schloss Merseburg wären es 83 EUR statt 67 EUR (15.000 geplant, 12.110 im Ist 2025, S. 497).
-Der Strich (Ist 2025) liegt deshalb bei beiden Museen und den Musikschulen Halle und Querfurt rechts vom Balken des
-Plans 2027: Das letzte Ist war je Nutzer teurer als der Plan.
+Der Strich (Ist 2025) liegt deshalb bei beiden Museen und den Musikschulen Halle und Querfurt deutlich rechts vom Balken
+des Plans 2027, bei der Burg knapp: Das letzte Ist war je Nutzer teurer als der Plan.
 
 **Ohne Nutzerzahl im Plan (23 Objekte):** Die Sporthallen (Rischmühlen-Halle, Mehrzweckhalle Querfurt, Turnhalle
 Dürerstraße, Wettin, Landsberg, Bad Dürrenberg) und die Schülerwohnheime Leuna und Burg Wettin nennen nur Fläche und

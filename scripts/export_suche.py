@@ -175,14 +175,15 @@ def hauptbefunde():
 
 def schulden_sv():
     """Analysen T10 Verbindlichkeiten, Rücklagen, Sondervermögen (analysen/verbindlichkeiten_ruecklagen/out/t10_atlas.json),
-    unverändert übernommen; dazu die Berichte V1/V2 als Markdown für den eigenen Bereich „Schulden & Rücklagen“."""
+    unverändert übernommen; dazu die Berichte V1–V3 als Markdown für den eigenen Bereich „Schulden & Rücklagen“."""
     d = ROOT / "analysen" / "verbindlichkeiten_ruecklagen"
     f = d / "out" / "t10_atlas.json"
     if not f.exists():
         return None
     out = json.loads(f.read_text(encoding="utf-8"))
     out["berichte"] = {k: (d / n).read_text(encoding="utf-8") for k, n in
-                       (("v1", "V1_VERBINDLICHKEITEN_RUECKLAGEN.md"), ("v2", "V2_SONDERVERMOEGEN.md")) if (d / n).exists()}
+                       (("v1", "V1_VERBINDLICHKEITEN_RUECKLAGEN.md"), ("v2", "V2_SONDERVERMOEGEN.md"),
+                        ("v3", "V3_SCHULDENDIENST_VE.md")) if (d / n).exists()}
     return out
 
 

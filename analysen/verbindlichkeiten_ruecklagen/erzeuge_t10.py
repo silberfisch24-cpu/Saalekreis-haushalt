@@ -4,6 +4,7 @@
 Erzeugt aus db/haushalt.sqlite, db/haushalt_2026.sqlite und den PDFs HH 2024/2025, JA 2023/2024 (nur lesend):
   V1_VERBINDLICHKEITEN_RUECKLAGEN.md   – Schulden, Verbindlichkeiten, Rücklagen, Sonderrücklage 2025–2030
   V2_SONDERVERMOEGEN.md                – Sondervermögen Infrastruktur im Plan und Prüfung der These Christians
+  V3_SCHULDENDIENST_VE.md              – Tilgung, Zinsen und Verpflichtungsermächtigungen 2021–2030
   README.md                            – Übersicht
   out/sv_massnahmen.csv                – alle Maßnahmen mit Mitteln aus dem Sondervermögen (Anlage 3)
   out/vorjahresvergleich_modell.csv    – Abgleich der SV-Maßnahmen mit den Plänen 2024–2026 und dem 1. Nachtrag 2026
@@ -133,6 +134,31 @@ TB = {
                          "„Infrastruktur“ 1.280,0 TEUR"),
     "m_kt917": (DOK, 110, "KT Beschluss 917/26 Sondervermögen"),
     "zins_767": (DOK, 767, "551701 - Zinsaufwendungen für 611.282,89 670.000 850.000 1.630.000 2.340.000 2.300.000 Kommunalkredite"),
+    # V3 Schuldendienst und Verpflichtungsermächtigungen
+    "s36_stand": (DOK, 36, "Verschuldung 47.771,2 48.624,7 48.897,4 45.241,6 42.108,1 38.878,1 47.323,6"),
+    "s36_sd": (DOK, 36, "Schuldendienst 4.039,6 3.995,1 4.074,6 4.116,7 3.741,5 3.897,0 4.147,1"),
+    "s36_zins": (DOK, 36, "Zinsen 244,6 230,8 347,3 460,9 608,0 667,0 847,1 (inkl. Negativzins)"),
+    "s36_tilg": (DOK, 36, "Tilgung 3.795,0 3.764,3 3.727,3 3.655,8 3.133,5 3.230,0 3.300,0"),
+    "s36_text": (DOK, 36, "Auszahlungen für die Tilgung von Krediten sind in Höhe von 3.300,0 TEUR geplant."),
+    "s37_tilg": (DOK, 37, "Tilgung 3.230,0 3.300,0 3.750,0 4.350,0 4.140,0"),
+    "zertr_767": (DOK, 767, "461700 - Zinserträge von 1.417.151,19 1.300.000 1.300.000 0 0 0 Kreditinstituten"),
+    "zins15_767": (DOK, 767, "15 + Zinsen und sonstige 686.668,43 720.000 912.600 1.692.600 2.402.600 2.362.600 "
+                             "Finanzaufwendungen"),
+    "zins_92": (DOK, 92, "Die Zinsaufwendungen für Kommunalkredite steigen um 180,0 TEUR, die Zinserträge sinken um "
+                         "111,0 TEUR."),
+    "kk_92": (DOK, 92, "Ab den HHJ 2028/2029 wird zunehmend die Inanspruchnahme von Kassenkrediten erforderlich sein."),
+    "kk_94": (DOK, 94, "Schuldendienst nicht mehr aus eigenen Mitteln erbracht werden kann und zukünftig über "
+                       "Kassenkredite finanziert werden muss."),
+    "kk_anl3": ("HH2027_ANL3", 20, "den Schuldendienst mit Kassenkrediten finanzieren müssen"),
+    "ve27_s9": (DOK, 9, "34.080.100,00 EUR die künftige Haushaltsjahre mit Auszahlungen für Investitionen"),
+    "ve27_s34": (DOK, 34, "Im Haushaltsplan 2027 sind Verpflichtungsermächtigungen in Höhe von 34.080,1 TEUR veranschlagt."),
+    "ve27_s34_ber": (DOK, 34, "Hochbau 30.050,0 TEUR Tiefbau 3.060,1 TEUR Brand- und Katastrophenschutzamt 750,0 TEUR "
+                              "Digitalpakt 150,0 TEUR Wirtschaftsförderung 70,0 TEUR"),
+    "ve27_s124": (DOK, 124, "Summe: 34.080.100 25.730.100 8.350.000"),
+    "ve25_s19": (DOK, 19, "Die Verpflichtungsermächtigungen wurden auf 34.960,0 TEUR festgesetzt."),
+    "ve26_s21": (DOK, 21, "Die Verpflichtungsermächtigungen wurden auf 32.832,0 TEUR festgesetzt."),
+    "ve26_s22": (DOK, 22, "Reduzierung VE 9.125,3 TEUR"),
+    "ja25_rpa": (DOK, 22, "Der Jahresabschluss 2025 wurde vollständig erstellt und dem Rechnungsprüfungsamt übergeben."),
 }
 
 # Maßnahmen mit Sondervermögen: Schlüssel (produkt, massnahme) → Name, Beginn laut Plan, Gesamtkosten TEUR, Belegschlüssel
@@ -296,6 +322,34 @@ TB_VJ = {
     "hh27_rz": (DOK, 106, "11171-Q096100-01.0419 0,0 2.100,0 0,0 0,0 0,0 2027 - Neubau Rechenzentrum"),
     "hh27_fs": (DOK, 108, "22118-Q096100-01.0263 100,0 550,0 4.000,0 4.000,0 0,0 Ersatzneubau Förderschule GE"),
     "hh27_her": (DOK, 36, "Ist 2021 Ist 2022 Ist 2023 Ist 2024 Ist 2025 Plan 2026 Plan + HER + HER + HER + HER 2027"),
+    # V3: Verpflichtungsermächtigungen früherer Haushaltssatzungen (Beträge und Fälligkeiten)
+    "ve22_kf": ("HH2024_KF", 19, "Die Verpflichtungsermächtigungen wurden auf 4.930,0 TEUR festgesetzt."),
+    "ve23_kf": ("HH2024_KF", 20, "Die Verpflichtungsermächtigungen wurden auf 15.691,1 TEUR festgesetzt."),
+    "ve24_kf": ("HH2024_KF", 9, "Verpflichtungen, 47.382.000,00 EUR die künftige Haushaltsjahre"),
+    "ve25_sum": ("HH2025_T1", 126, "Summe: 34.960.000 23.388.000 11.547.000 25.000"),
+    "ve25_leuna": ("HH2025_T1", 125, "01.0132: Ausbau Nebengebäude bei Umwandlung in 7.500.000 5.000.000 2.500.000"),
+    "ve25_gyla": ("HH2025_T1", 125, "01.0645: 15.000.000 8.000.000 7.000.000"),
+    "ve25_burg": ("HH2025_T1", 125, "01.0523: Planung/Sanierung Mauern Nord- 400.000 400.000"),
+    "ve25_ftz": ("HH2025_T1", 125, "01.0219: 1.450.000 1.450.000 FTZ Blösien"),
+    "ve25_k2139": ("HH2025_T1", 125, "02.0038: K 2139 - L 167 Dieskau OT Zwintschöna -3.164.000 1.562.000 1.602.000"),
+    "ve26_sum": ("HH2026_T1", 132, "Summe: 32.832.000 29.501.000 3.331.000"),
+    "ve26_geraet": ("HH2026_T1", 131, "06.0060: 400.000 400.000"),
+    "ve26_leuna": ("HH2026_T1", 131, "01.0132: Ausbau Nebengebäude bei Umwandlung in 2.500.000 2.500.000"),
+    "ve26_gyla": ("HH2026_T1", 131, "01.0645: 14.000.000 12.500.000 1.500.000"),
+    "ve26_foes": ("HH2026_T1", 131, "01.0263: 4.600.000 4.600.000"),
+    "ve26_burg": ("HH2026_T1", 131, "01.0523: Planung/Sanierung Mauern Nord- 400.000 400.000"),
+    "ve26_breit": ("HH2026_T1", 131, "13.0136: 7.000.000 7.000.000"),
+    "ve26_k2139": ("HH2026_T1", 132, "02.0038: K 2139 - L 167 Dieskau OT Zwintschöna -3.164.000 1.562.000 1.602.000"),
+    # 1. Nachtrag 2026: Beträge stehen spaltenweise getrennt von den Namen; Zuordnung über die Zeilenfolge S. 53/54
+    "vent_53a": ("HH2026_NT1", 53, "400.000 400.000 0 400.000 400.000 0 1.400.000 825.000 575.000 1.400.000 825.000 575.000 "
+                                   "3.000.000 1.700.000 1.300.000"),
+    "vent_53b": ("HH2026_NT1", 53, "1.394.600 1.394.600 0 1.394.600 1.394.600 0 0 0 0 0 0 0 900.000 900.000 0 900.000 "
+                                   "900.000 0 0 0 0 0 0 0"),
+    "vent_54a": ("HH2026_NT1", 54, "400.000 400.000 0 400.000 400.000 0 7.000.000 7.000.000 0 0 7.000.000 7.000.000 0 0 "
+                                   "390.000"),
+    "vent_54b": ("HH2026_NT1", 54, "1.220.000 500.000 720.000 1.220.000 500.000 720.000 228.000 149.000 79.000 3.164.000 "
+                                   "1.562.000 1.602.000 1.000.000 1.000.000 0 3.060.100 3.060.100 0"),
+    "vent_sum": ("HH2026_NT1", 54, "7.452.100 5.771.100 1.681.000 23.706.700 19.280.700 4.426.000"),
 }
 
 
@@ -779,7 +833,7 @@ def bericht_v1(d, sha):
     atlas = {"id": "V1", "titel": "V1 – Verbindlichkeiten, Rücklagen und Sonderrücklage",
              "datei": "analysen/verbindlichkeiten_ruecklagen/V1_VERBINDLICHKEITEN_RUECKLAGEN.md",
              "kernaussage": L[L.index("## Kernaussage\n") + 1].strip()}
-    return "\n".join(L), atlas, dict(stand=stand, fmb=fmb)
+    return "\n".join(L), atlas, dict(stand=stand, fmb=fmb, kred=kred, kr_ist={**kr_auf, 2025: 2000000.0})
 
 
 # ------------------------------------------------------------------ Bericht V2
@@ -1093,6 +1147,396 @@ def bericht_v2(d, sha, sv, v1, vj):
     return "\n".join(L), atlas
 
 
+# ------------------------------------------------------------------ Bericht V3 (Schuldendienst und VE)
+def zahlen(txt):
+    """Alle Beträge eines Textbelegs (deutsches Format, auch ganze Euro ohne Nachkommastellen), in Reihenfolge."""
+    return [zahl(x) if "," in x else float(x.replace(".", ""))
+            for x in re.findall(r"(?<![\d.,])-?\d{1,3}(?:\.\d{3})*(?:,\d+)?(?![\d.,]*\d)", txt)]
+
+
+def tb(key):
+    return (TB.get(key) or TB_VJ[key])
+
+
+def belegt(key, eur):
+    """Prüft, dass der Betrag (EUR) im Textbeleg steht (als ganze Euro oder als TEUR mit einer Nachkommastelle)."""
+    txt = tb(key)[2]
+    e = f"{round(eur):,}".replace(",", ".")
+    t = fz(eur / 1e3, 1)
+    ok = e in txt or t in txt
+    pruefe(f"Betrag {t} TEUR steht im Beleg {key}", ok)
+    return eur
+
+
+def quelle(key):
+    dok, s, _ = tb(key)
+    return f"S. {s}" if dok == DOK else f"`{dok}` S. {s}"
+
+
+# Kurznamen der VE-Maßnahmen 2027 (Anlage VE-Übersicht S. 123–124)
+VE_NAMEN = {"01.0263": "Förderschule G Merseburg, Neubau", "01.0851": "Regenbogenschule Landsberg, Klassenräume",
+            "01.0132": "Sekundarschule Leuna, Sanierung Gebäudeteil", "01.0219": "FTZ Blösien, Neubau Halle B",
+            "01.0540": "Sekundarschule Wallwitz, Sporthalle", "05.0007": "Radweg an der K 2267 Dornstedt–Steuden",
+            "01.0205": "Verwaltungsgebäude Domstraße 4, Datennetz", "06.0060": "Gerätewagen Dekontamination",
+            "06.0069": "Wechselladerfahrzeug", "06.0072": "Kommandowagen Rettungsdienst",
+            "06.0049": "Digitalpakt", "13.0177": "LEADER-Projekt Geiseltalsee"}
+VE_SV = {"01.0132", "01.0219", "01.0540"}          # Maßnahmen mit Sondervermögen (V2, MASSNAHMEN)
+# Wiederkehrende VE: Satzung 2025 · Satzung 2026 · 1. Nachtrag 2026 · Entwurf 2027 (TEUR, Belegschlüssel); 2027 aus der DB
+VE_WIEDER = [
+    ("01.0132", "Sekundarschule Leuna", [(7500.0, "ve25_leuna"), (2500.0, "ve26_leuna"), (1400.0, "vent_53a")]),
+    ("01.0645", "Gymnasium Landsberg, Klassenräume", [(15000.0, "ve25_gyla"), (14000.0, "ve26_gyla"), (0.0, "vent_53b")]),
+    ("01.0263", "Förderschule G Merseburg", [None, (4600.0, "ve26_foes"), (0.0, "vent_53b")]),
+    ("01.0219", "FTZ Blösien, Halle B", [(1450.0, "ve25_ftz"), None, (1220.0, "vent_54b")]),
+    ("02.0038", "K 2139 Dieskau–Naundorf", [(3164.0, "ve25_k2139"), (3164.0, "ve26_k2139"), (3164.0, "vent_54b")]),
+    ("13.0136", "Breitband „Graue Flecken 26“", [None, (7000.0, "ve26_breit"), (7000.0, "vent_54a")]),
+    ("01.0523", "Burg Querfurt, Mauern", [(400.0, "ve25_burg"), (400.0, "ve26_burg"), (400.0, "vent_54a")]),
+    ("06.0060", "Gerätewagen Dekontamination", [None, (400.0, "ve26_geraet"), (400.0, "vent_53a")]),
+    ("01.0540", "Sekundarschule Wallwitz, Sporthalle", [None, None, (3000.0, "vent_53a")]),
+    ("01.0851", "Regenbogenschule Landsberg", [None, None, (900.0, "vent_53b")]),
+    ("05.0007", "Radweg an der K 2267", [None, None, (3060.1, "vent_54b")]),
+]
+
+
+def bericht_v3(d, sha, v1):
+    J = list(range(2021, 2031))
+    FP = [2027, 2028, 2029, 2030]
+    # Tilgung: Ist 2021–2025 und Plan 2026/2027 S. 36, 2028–2030 S. 37 (TEUR → EUR)
+    t36 = dict(zip(range(2021, 2028), [x * 1e3 for x in zahlen(TB["s36_tilg"][2])[-7:]]))
+    t37 = dict(zip(range(2026, 2031), [x * 1e3 for x in zahlen(TB["s37_tilg"][2])[-5:]]))
+    pruefe("Tilgung 2026/2027 S. 36 = S. 37", t36[2026] == t37[2026] and t36[2027] == t37[2027])
+    tilg = {**t36, **t37}
+    z36 = dict(zip(range(2021, 2028), [x * 1e3 for x in zahlen(TB["s36_zins"][2])[-7:]]))
+    sd36 = dict(zip(range(2021, 2028), [x * 1e3 for x in zahlen(TB["s36_sd"][2])[-7:]]))
+    pruefe("Schuldendienst S. 36 = Zinsen + Tilgung (2021–2027)",
+           all(abs(sd36[j] - z36[j] - t36[j]) < 150 for j in sd36), "Rundung ≤ 0,1 TEUR")
+    stand = dict(zip(range(2021, 2028), [x * 1e3 for x in zahlen(TB["s36_stand"][2])[-7:]]))
+    stand.update({j: v1["stand"][j] for j in (2028, 2029, 2030)})
+    pruefe("Schuldenstand 2025–2027 S. 36 = V1", all(round(stand[j]) == round(v1["stand"][j]) for j in (2025, 2026, 2027)))
+    kred = {2026: 0.0, **v1["kred"], **v1["kr_ist"]}
+    pruefe("Kreditaufnahme 2027–2030 = VE-Übersicht nachrichtlich (S. 124)",
+           all(d.c.execute("select betrag_eur from wert w join anlage_zeile z on z.zeile_id=w.anlage_zeile_id where "
+                           "z.anlage='VE_Uebersicht' and z.zeilentyp='Nachrichtlich' and w.jahr=?", (j,)).fetchone()[0]
+               == kred[j] for j in FP))
+    pruefe("Plan 2026: keine Kreditaufnahme (Stand 2026 = Stand 2025 − Tilgung, S. 36)",
+           round(stand[2025] - tilg[2026]) == round(stand[2026]))
+    for j in FP:
+        pruefe(f"Finanzplan Zeile 26 {j} ≥ Tilgung S. 37 (Zeile enthält sonstige Auszahlungen)", d.f(26, j) >= tilg[j])
+    t_fp = sum(tilg[j] for j in FP)
+    k_fp = sum(kred[j] for j in FP)
+    pruefe("2024/2025 Kreditaufnahme < Tilgung", all(kred[j] < tilg[j] for j in (2024, 2025)))
+    pruefe("Kreditaufnahme 2028 ≈ 2029 (je 16,8 Mio. EUR)", mio(kred[2028]) == mio(kred[2029]) == "16,8")
+    pruefe("Kreditaufnahme 2027–2030 rund dreimal so hoch wie Tilgung (Faktor 2,8–3,2) [R]", 2.8 < k_fp / t_fp < 3.2)
+    netto = {j: kred[j] - tilg[j] for j in range(2023, 2031)}
+    dauer = {j: stand[j] / tilg[j] for j in (2021, 2024, 2025, 2027, 2030)}
+
+    # Zinsen: Konto 551701 (Kommunalkredite) und 461700 (Zinserträge von Kreditinstituten), Produkt 61211, S. 767
+    zk = dict(zip(range(2025, 2031), zahlen(TB["zins_767"][2])[-6:]))
+    ze = dict(zip(range(2025, 2031), zahlen(TB["zertr_767"][2])[-6:]))
+    z15 = dict(zip(range(2025, 2031), zahlen(TB["zins15_767"][2])[-6:]))
+    for j in range(2025, 2031):
+        db = d.c.execute("select betrag_eur from wert where planjahr=? and sachkonto='551701' and jahr=?", (PJ, j)).fetchone()
+        pruefe(f"Zinsaufwand 551701 {j}: Beleg = DB", db and abs(db[0] - zk[j]) < 0.01)
+        db = d.c.execute("select betrag_eur from wert where planjahr=? and sachkonto='461700' and jahr=?", (PJ, j)).fetchone()
+        pruefe(f"Zinsertrag 461700 {j}: Beleg = DB", db and abs(db[0] - ze[j]) < 0.01)
+    pruefe("Zinsaufwand 2027 steigt um 180,0 TEUR (S. 92 = S. 767)", round(zk[2027] - zk[2026]) == 180000)
+    pruefe("Zins-Einzahlungen 2027 sinken um 111,0 TEUR (S. 92 = Finanzplan Zeile 7, S. 121)",
+           round(d.f(7, 2026) - d.f(7, 2027)) == 111000)
+    zins = {**{j: z36[j] for j in range(2021, 2026)}, **{j: zk[j] for j in range(2026, 2031)}}
+    z_fp = sum(zk[j] for j in FP)
+    pruefe("Zinsen Kommunalkredite 2027–2030 = 7.120,0 TEUR [R]", round(z_fp) == 7120000)
+    z_fp_fin = sum(d.f(14, j) for j in FP)
+    z_alt = sum(z36[j] for j in (2023, 2024, 2025)) + zk[2026]
+    netto_z = {j: ze[j] - zins[j] for j in range(2025, 2031)}          # Aufwand wie Tabelle (2025: S. 36)
+    satz = {j: zk[j] / ((stand[j - 1] + stand[j]) / 2) for j in range(2026, 2031)}
+    # Kassenkredite: Modell [M] – mittlerer negativer Bestand je Jahr = Mittel aus Anfangs- und Endbestand, nur negative Teile
+    fmb = {j: d.f(30, j) for j in range(2025, 2031)}
+    neg = {j: (max(0.0, -fmb[j - 1]) + max(0.0, -fmb[j])) / 2 for j in (2028, 2029, 2030)}
+    je_pp = sum(neg.values()) * 0.01
+    kk_konto = d.c.execute("select count(*) from wert where planjahr=? and sachkonto like '5517%' and sachkonto<>'551701'",
+                           (PJ,)).fetchone()[0]
+    pruefe("Kein weiteres Zinskonto 5517xx (z. B. Liquiditätskredite) im Plan", kk_konto == 0)
+
+    # Verpflichtungsermächtigungen
+    ve_s = {"2022": (4930.0, "ve22_kf"), "2023": (15691.1, "ve23_kf"), "2024": (47382.0, "ve24_kf"),
+            "2025": (34960.0, "ve25_s19"), "2026": (32832.0, "ve26_s21"), "2026 nach 1. Nachtrag": (23706.7, "vent_sum"),
+            "2027 (Entwurf)": (34080.1, "ve27_s9")}
+    for k, (v, key) in ve_s.items():
+        belegt(key, v * 1e3)
+    pruefe("VE 2026 nach Nachtrag = 32.832,0 − 9.125,3 (S. 22)", round((32832.0 - 9125.3) * 10) == round(23706.7 * 10))
+    rows = d.c.execute("select z.zeile_id, z.massnahme_nr from anlage_zeile z where z.anlage='VE_Uebersicht' and "
+                       "z.zeilentyp='Detail'").fetchall()
+    ve27 = []
+    for zid, mn in rows:
+        w = d.zeile_jahre(zid)
+        ve27.append(dict(mn=mn, name=VE_NAMEN[mn], ve=w[2027], f28=w.get(2028, 0.0), f29=w.get(2029, 0.0),
+                         sv=mn in VE_SV))
+        pruefe(f"VE 2027 {mn}: Fälligkeiten 2028 + 2029 = VE", abs(w.get(2028, 0) + w.get(2029, 0) - w[2027]) < 1)
+    ve27.sort(key=lambda m: -m["ve"])
+    ve_sum = sum(m["ve"] for m in ve27)
+    f28, f29 = sum(m["f28"] for m in ve27), sum(m["f29"] for m in ve27)
+    pruefe("VE 2027 Summe der Maßnahmen = 34.080,1 TEUR (S. 9, S. 34, S. 124)", round(ve_sum) == 34080100)
+    pruefe("VE 2027 fällig 2028/2029 = 25.730,1 / 8.350,0 (S. 124)", (round(f28), round(f29)) == (25730100, 8350000))
+    ber = dict(zip(["Hochbau", "Tiefbau", "Brand- und Katastrophenschutz", "Digitalpakt", "Wirtschaftsförderung"],
+                   zahlen(TB["ve27_s34_ber"][2])))
+    pruefe("VE-Bereiche S. 34 ergeben 34.080,1 TEUR", round(sum(ber.values()) * 10) == 340801)
+    ve_sv = sum(m["ve"] for m in ve27 if m["sv"])
+    inv = {j: d.f(22, j) for j in (2028, 2029)}
+    # Fälligkeiten der VE nach Satzung (TEUR): Satzung → {Jahr: Betrag}
+    faell = {"VE 2025 (Satzung)": dict(zip([2026, 2027, 2028], zahlen(TB_VJ["ve25_sum"][2])[1:])),
+             "VE 2026 (Satzung)": dict(zip([2027, 2028], zahlen(TB_VJ["ve26_sum"][2])[1:])),
+             "VE 2026 (nach 1. Nachtrag)": dict(zip([2027, 2028], zahlen(TB_VJ["vent_sum"][2])[4:])),
+             "VE 2027 (Entwurf)": {2028: f28, 2029: f29}}
+    pruefe("VE 2025 fällig 2026–2028 = 34.960,0", round(sum(faell["VE 2025 (Satzung)"].values())) == 34960000)
+    pruefe("VE 2026 fällig 2027/2028 = 32.832,0", round(sum(faell["VE 2026 (Satzung)"].values())) == 32832000)
+    pruefe("VE 2026 nach Nachtrag fällig 2027/2028 = 23.706,7",
+           round(sum(faell["VE 2026 (nach 1. Nachtrag)"].values())) == 23706700)
+    # Wiederkehrende Maßnahmen: Belege prüfen, 2027 aus der DB
+    v27 = {m["mn"]: m["ve"] / 1e3 for m in ve27}
+    wieder = []
+    for mn, name, werte in VE_WIEDER:
+        for w in werte:
+            if w and w[0]:
+                belegt(w[1], w[0] * 1e3)
+        wieder.append((mn, name, [w[0] if w else None for w in werte] + [v27.get(mn)]))
+    leuna4 = [x for x in wieder if x[0] == "01.0132"][0][2]
+    pruefe("Leuna steht in allen vier VE-Listen 2025–2027", all(x for x in leuna4))
+
+    # ------------------------------------------------------------ Text
+    q = {k: quelle(k) for k in ("s36_tilg", "s37_tilg", "zins_767", "ve27_s124")}
+    L = []
+    L.append("# V3 – Tilgung, Zinsen und Verpflichtungsermächtigungen 2021–2030\n")
+    L.append(f"> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus "
+             f"`db/haushalt.sqlite` (SHA-256 {sha[:12]}…). HH 2027, Planstand **Vorlage**; Ist und Finanzplanung so, wie "
+             "der HH 2027 sie ausweist. Frühere VE aus den Haushaltsplänen 2024–2026.\n>\n> **Belege:** „S.“ = PDF-Seite "
+             "in `HH2027_T1`; andere Dokumente mit Kennung (`HH2024_KF`, `HH2025_T1`, `HH2026_T1`, `HH2026_NT1` = "
+             "1. Nachtrag 2026, `HH2027_ANL3`, `HH2027_VORLAGE`). **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · "
+             "**[R]** = Rechnung · **[M]** = Modellrechnung mit Annahme · **[KI]** = Einschätzung der KI, keine "
+             "Feststellung.\n")
+    L.append("## Kernaussage\n")
+    kern = (f"Für Zinsen auf seine Investitionskredite plant der Landkreis 2027 bis 2030 zusammen **{mio(z_fp)} Mio. EUR**; "
+            f"der Jahresbetrag steigt von {fz(zk[2027] / 1e6, 2)} Mio. EUR (2027) auf {fz(zk[2030] / 1e6, 2)} Mio. EUR (2030) "
+            f"(S. 767). Die Tilgung wächst nur leicht auf {fz(min(tilg[j] for j in FP) / 1e6, 2)} bis "
+            f"{fz(max(tilg[j] for j in FP) / 1e6, 2)} Mio. EUR im Jahr; weil der Kreis 2027 bis 2030 dreimal so viel neue Kredite "
+            f"aufnimmt ({mio(k_fp)} Mio. EUR) wie er tilgt ({mio(t_fp)} Mio. EUR), steigen die Schulden bis 2030 auf "
+            f"{mio(stand[2030])} Mio. EUR [R]. Zinsen für die ab 2028 erwarteten Kassenkredite sind nicht veranschlagt; "
+            f"je Prozentpunkt Zins kämen 2028 bis 2030 rund {mio(je_pp)} Mio. EUR hinzu [M]. Mit dem HH 2027 sollen "
+            f"Verpflichtungsermächtigungen von {mio(ve_sum)} Mio. EUR beschlossen werden; sie binden 2028 bereits "
+            f"{mio(f28)} Mio. EUR, {fz(100 * f28 / inv[2028], 0)} % der für 2028 geplanten Investitionsauszahlungen [R] "
+            "(S. 124, S. 121). Dieselben Großprojekte stehen seit 2025 Jahr für Jahr mit neuen VE im Plan, allen voran "
+            "die Sekundarschule Leuna.")
+    L.append(kern + "\n")
+
+    # 1 Tilgung
+    L.append("## 1 Tilgung\n")
+    L.append("### Worum es geht\n")
+    L.append("Tilgung ist die Rückzahlung der Kredite, mit denen der Kreis Schulen, Straßen und andere Investitionen "
+             "bezahlt hat. Sie läuft über den Finanzhaushalt und muss aus laufenden Einzahlungen erwirtschaftet werden. "
+             "Ob die Schulden sinken oder steigen, hängt davon ab, ob der Kreis mehr tilgt als er neu aufnimmt.\n")
+    L.append("### Auf einen Blick\n")
+    L.append(f"Bis 2025 sank die Tilgung von {teur(tilg[2021])} TEUR (2021) auf {teur(tilg[2025])} TEUR "
+             f"({q['s36_tilg']}); 2024 und 2025 nahm der Kreis je {mio(kred[2024])} Mio. EUR neue Kredite auf, "
+             f"weniger als er tilgte. Ab 2027 steigt sie wieder, auf {teur(tilg[2029])} TEUR im Jahr 2029 "
+             f"({q['s37_tilg']}). Zugleich nimmt der Kreis 2027 bis 2029 jedes Jahr {mio(kred[2027])} bis "
+             f"{mio(kred[2029])} Mio. EUR neue Kredite auf (S. 124). Zusammen tilgt er 2027 bis 2030 {mio(t_fp)} Mio. EUR "
+             f"und leiht sich {mio(k_fp)} Mio. EUR; die Schulden steigen dadurch um {mio(k_fp - t_fp)} Mio. EUR auf "
+             f"{mio(stand[2030])} Mio. EUR [R]. Nach 2026 tilgt der Kreis erst 2030 wieder mehr, als er aufnimmt.\n")
+    L.append("**Grafik (Atlas):** Säulen je Jahr 2021–2030, Tilgung und Kreditaufnahme nebeneinander; Linie Schuldenstand "
+             "(Daten: `out/t10_atlas.json`, Schlüssel `schuldendienst.tilgung`).\n")
+    L.append("### Weitere Details\n")
+    L.append("| TEUR | " + " | ".join(("Ist " if j <= 2025 else "Plan " if j <= 2027 else "") + str(j) for j in J) + " |")
+    L.append("|---|" + "---:|" * len(J))
+    L.append("| Tilgung | " + " | ".join(teur(tilg[j]) for j in J) + " |")
+    L.append("| Kreditaufnahme | " + " | ".join(teur(kred[j]) if j in kred else "" for j in J) + " |")
+    L.append("| Saldo (Aufnahme − Tilgung) [R] | " + " | ".join(teur(netto[j], True) if j in netto else "" for j in J) + " |")
+    L.append("| Schuldenstand 31.12. | " + " | ".join(teur(stand[j]) for j in J) + " |\n")
+    L.append(f"Belege: Tilgung 2021–2027 und Schuldenstand bis 2027 {q['s36_tilg']}, Tilgung 2028–2030 {q['s37_tilg']}; "
+             "Kreditaufnahme 2023 `JA2023` S. 25, 2024 `JA2024` S. 27, 2025 S. 20, 2026 keine (Stand 2026 = Stand 2025 "
+             "minus Tilgung, S. 36) [R], 2027–2030 S. 124 und `HH2027_ANL3` S. 14; Schuldenstand 2028–2030 fortgeschrieben, "
+             "2030 = S. 94 (V1). Schuldenstände bis 2024 „Ist + HER“, also einschließlich ermächtigter, noch nicht "
+             "aufgenommener Kredite (V1, Abschnitt 1).\n")
+    L.append(f"- **Rückzahlungsdauer [R]:** Schuldenstand geteilt durch Jahrestilgung: 2021 {fz(dauer[2021])} Jahre, "
+             f"2025 {fz(dauer[2025])} Jahre, 2027 {fz(dauer[2027])} Jahre, 2030 {fz(dauer[2030])} Jahre. Die neuen Kredite "
+             "werden also langsamer getilgt als die alten [KI].")
+    L.append(f"- **Finanzplan Zeile 26** (S. 121) liegt über der Tilgung, 2027 bei {teur(d.f(26, 2027))} TEUR statt "
+             f"{teur(tilg[2027])} TEUR: Die Zeile enthält neben der Tilgung „sonstige Auszahlungen aus "
+             "Finanzierungstätigkeit“. Diese Analyse verwendet die Tilgung laut S. 36/37.")
+    L.append("- Ab 2028 rechnet der Kreis damit, Tilgung und Zinsen nicht mehr aus eigenen Mitteln zahlen zu können: "
+             f"„{TB['kk_94'][2]}“ (S. 94).\n")
+    L.append("")
+
+    # 2 Zinsen
+    L.append("## 2 Zinsen\n")
+    L.append("### Worum es geht\n")
+    L.append("Zinsen sind der Preis der Kredite. Sie belasten anders als die Tilgung direkt das Jahresergebnis und "
+             "erhöhen damit das Defizit. Umgekehrt bringen Guthaben bei Banken Zinserträge, solange der Kreis Geld auf "
+             "dem Konto hat.\n")
+    L.append("### Auf einen Blick\n")
+    L.append(f"Die Zinsen für Kommunalkredite steigen von {teur(zins[2021])} TEUR (2021) und {teur(zins[2025])} TEUR "
+             f"(Ist 2025) auf {teur(zk[2027])} TEUR (2027) und {teur(zk[2029])} TEUR (2029) (S. 36, {q['zins_767']}). "
+             f"**2027 bis 2030 sind es zusammen {mio(z_fp)} Mio. EUR** [R], {fz(z_fp / z_alt)}-mal so viel wie in den vier Jahren "
+             f"2023 bis 2026 ({mio(z_alt)} Mio. EUR) [R]. Zugleich plant der Kreis ab 2028 keine Zinserträge von Banken "
+             f"mehr; 2027 sind es noch {mio(ze[2027])} Mio. EUR ({q['zins_767']}, Konto 461700). Netto dreht das "
+             f"Zinsergebnis damit von {teur(netto_z[2027], True)} TEUR (2027) auf {teur(netto_z[2028], True)} TEUR "
+             f"(2028) [R]. Nicht eingeplant sind Zinsen für Kassenkredite, obwohl der Plan selbst sagt, dass sie ab "
+             f"2028/2029 nötig werden (S. 92); je Prozentpunkt Zins wären das 2028 bis 2030 rund {mio(je_pp)} Mio. EUR "
+             "[M].\n")
+    L.append("**Grafik (Atlas):** Säulen Zinsaufwand 2021–2030 (Summe 2027–2030 hervorgehoben); dazu Zinserträge von "
+             "Banken 2025–2030, die ab 2028 wegfallen (Daten: `schuldendienst.zinsen`).\n")
+    L.append("### Weitere Details\n")
+    L.append("| TEUR | " + " | ".join(("Ist " if j <= 2025 else "Plan " if j <= 2027 else "") + str(j) for j in J) + " |")
+    L.append("|---|" + "---:|" * len(J))
+    L.append("| Zinsaufwand Kredite | " + " | ".join(teur(zins[j]) for j in J) + " |")
+    L.append("| Zinserträge von Banken (461700) | " + " | ".join(teur(ze[j]) if j in ze else "" for j in J) + " |")
+    L.append("| Zinssaldo (Erträge − Aufwand der Zeile darüber) [R] | " + " | ".join(teur(netto_z[j], True) if j in netto_z else "" for j in J) + " |")
+    L.append("| Zinsen in % des mittleren Schuldenstands [R] | " +
+             " | ".join(fz(100 * satz[j], 1) if j in satz else "" for j in J) + " |\n")
+    L.append(f"Belege: 2021–2025 Zeile „Zinsen (inkl. Negativzins)“ S. 36; 2026–2030 Konto 551701 „Zinsaufwendungen für "
+             f"Kommunalkredite“ und 461700 „Zinserträge von Kreditinstituten“, Produkt 61211, {q['zins_767']} "
+             f"(Ist 2025 dort {teur(zk[2025])} TEUR). S. 36 weist für 2026/2027 je rund 3 TEUR weniger aus "
+             f"({teur(z36[2026])} und {teur(z36[2027])} TEUR) als S. 767.\n")
+    L.append(f"- **Weitere Abgrenzungen:** Die gesamte Zeile 15 „Zinsen und sonstige Finanzaufwendungen“ des Produkts "
+             f"61211 enthält zusätzlich sonstige Finanzaufwendungen und die Aufzinsung der Deponie-Rückstellung; sie "
+             f"beträgt 2027 bis 2030 {teur(sum(z15[j] for j in FP))} TEUR ({q['zins_767']}). Als Auszahlung "
+             f"(Finanzplan Zeile 14, S. 121) sind 2027 bis 2030 {teur(z_fp_fin)} TEUR geplant.")
+    L.append(f"- **Zinssatz [R]:** Zinsaufwand geteilt durch den mittleren Schuldenstand steigt von "
+             f"{fz(100 * satz[2027])} % (2027) auf {fz(100 * satz[2029])} % (2029). Der Plan unterstellt damit für die "
+             "neuen Kredite deutlich höhere Zinsen als für den Altbestand [KI].")
+    L.append(f"- **Kassenkredite [M]:** Der Finanzmittelbestand fällt auf {mio(fmb[2028])} (2028), {mio(fmb[2029])} "
+             f"(2029) und {mio(fmb[2030])} Mio. EUR (2030) (S. 122). Ein Zinskonto für Liquiditätskredite gibt es im Plan "
+             f"nicht. Modell: mittlerer Fehlbestand je Jahr = Mittel aus Anfangs- und Endbestand, wobei ein positiver Bestand "
+             f"als null zählt "
+             f"({mio(neg[2028])}, {mio(neg[2029])} und {mio(neg[2030])} Mio. EUR); je Prozentpunkt Zins ergibt das "
+             f"zusammen {mio(je_pp)} Mio. EUR für 2028–2030. Annahme: gleichmäßiger Abfluss über das Jahr; der "
+             "tatsächliche Verlauf ist nicht bekannt.")
+    L.append(f"- **Schuldendienst gesamt [R]:** Tilgung und Zinsen für Kommunalkredite zusammen 2027–2030: "
+             f"{mio(t_fp + z_fp)} Mio. EUR ({mio(t_fp)} Tilgung, {mio(z_fp)} Zinsen).\n")
+    L.append("")
+
+    # 3 VE
+    L.append("## 3 Verpflichtungsermächtigungen (VE)\n")
+    L.append("### Worum es geht\n")
+    L.append("Eine Verpflichtungsermächtigung erlaubt der Verwaltung, schon heute Bauaufträge zu vergeben, die erst in "
+             "den Folgejahren bezahlt werden. Sie ist also ein Vorgriff auf künftige Haushalte: Wird sie genutzt, stehen "
+             "die Zahlungen fest, bevor der Kreistag über diese Haushalte beschließt. Eine nicht genutzte VE erlischt "
+             "mit der nächsten Haushaltssatzung (§ 107 KVG LSA).\n")
+    L.append("### Auf einen Blick\n")
+    top = ve27[:3]
+    L.append(f"Mit dem HH 2027 sollen VE von {teur(ve_sum)} TEUR beschlossen werden (S. 9, S. 34). Davon werden "
+             f"{teur(f28)} TEUR im Jahr 2028 und {teur(f29)} TEUR im Jahr 2029 fällig ({q['ve27_s124']}). Die VE für 2028 "
+             f"entsprechen {fz(100 * f28 / inv[2028], 0)} % der Investitionsauszahlungen, die der Finanzplan für 2028 "
+             f"vorsieht ({mio(inv[2028])} Mio. EUR, S. 121) [R]; dieser Teil des Investitionsprogramms ist damit "
+             f"faktisch vorentschieden [KI]. Die drei größten Posten sind {top[0]['name']} ({teur(top[0]['ve'])} TEUR), "
+             f"{top[1]['name']} ({teur(top[1]['ve'])} TEUR) und {top[2]['name']} ({teur(top[2]['ve'])} TEUR). "
+             f"{teur(ve_sv)} TEUR ({fz(100 * ve_sv / ve_sum, 0)} %) betreffen Maßnahmen, die auch Mittel aus dem "
+             "Sondervermögen Infrastruktur erhalten (V2) [R].\n")
+    L.append(f"Die VE früherer Jahre schwanken stark: {teur(ve_s['2022'][0] * 1e3)} TEUR (2022), "
+             f"{teur(ve_s['2024'][0] * 1e3)} TEUR (2024), {teur(ve_s['2026'][0] * 1e3)} TEUR (2026, im Nachtrag auf "
+             f"{teur(ve_s['2026 nach 1. Nachtrag'][0] * 1e3)} TEUR gekürzt). Auffällig ist, dass dieselben Maßnahmen "
+             "Jahr für Jahr neu ermächtigt werden: Die Sekundarschule Leuna steht in allen vier VE-Listen seit 2025, "
+             "die K 2139 dreimal mit demselben Betrag von 3.164,0 TEUR, das FTZ Blösien dreimal. Eine genutzte VE "
+             "müsste nicht erneuert werden; die Wiederholung spricht dafür, dass die Aufträge noch nicht vergeben waren "
+             "und sich die Projekte verschieben [KI].\n")
+    L.append("**Grafik (Atlas):** liegende Balken VE 2027 je Maßnahme, größte oben, geteilt nach Fälligkeit 2028/2029; "
+             "dazu Säulen VE je Haushaltssatzung 2022–2027 (Daten: `schuldendienst.ve`).\n")
+    L.append("### Weitere Details\n")
+    L.append("**VE 2027 nach Maßnahme** (TEUR; S. 123–124)\n")
+    L.append("| Maßnahme | Nr. | VE 2027 | fällig 2028 | fällig 2029 | Sondervermögen |\n|---|---|---:|---:|---:|---|")
+    for m in ve27:
+        L.append(f"| {m['name']} | {m['mn']} | {teur(m['ve'])} | {teur(m['f28']) if m['f28'] else ''} | "
+                 f"{teur(m['f29']) if m['f29'] else ''} | {'ja' if m['sv'] else ''} |")
+    L.append(f"| **Summe** | | **{teur(ve_sum)}** | **{teur(f28)}** | **{teur(f29)}** | |\n")
+    L.append("Nach Bereichen (S. 34): " + ", ".join(f"{k} {fz(v)} TEUR" for k, v in ber.items()) + ".\n")
+    L.append("**VE je Haushaltssatzung** (TEUR)\n")
+    L.append("| Haushalt | VE | Beleg |\n|---|---:|---|")
+    for k, (v, key) in ve_s.items():
+        L.append(f"| {k} | {fz(v)} | {quelle(key)} |")
+    L.append("")
+    L.append("**Wann die VE fällig werden** (TEUR, laut der jeweiligen Übersicht)\n")
+    L.append("| VE aus | 2026 | 2027 | 2028 | 2029 | Beleg |\n|---|---:|---:|---:|---:|---|")
+    fb = {"VE 2025 (Satzung)": "`HH2025_T1` S. 126", "VE 2026 (Satzung)": "`HH2026_T1` S. 132",
+          "VE 2026 (nach 1. Nachtrag)": "`HH2026_NT1` S. 54", "VE 2027 (Entwurf)": "S. 124"}
+    for k, w in faell.items():
+        L.append(f"| {k} | " + " | ".join(teur(w[j]) if j in w else "" for j in (2026, 2027, 2028, 2029)) +
+                 f" | {fb[k]} |")
+    L.append("")
+    L.append("Die Zeilen lassen sich nicht addieren: Eine VE gilt nur bis zur nächsten Haushaltssatzung, und dieselben "
+             "Maßnahmen werden mehrfach ermächtigt. Welche früheren VE tatsächlich durch Aufträge gebunden sind, weist "
+             "der Plan nicht aus; deren Zahlungen stecken dann in den Auszahlungsansätzen 2027 ff.\n")
+    L.append("**Maßnahmen mit wiederholter VE** (TEUR; leer = keine VE)\n")
+    L.append("| Maßnahme | Nr. | Satzung 2025 | Satzung 2026 | 1. Nachtrag 2026 | Entwurf 2027 |\n|---|---|---:|---:|---:|---:|")
+    for mn, name, w in wieder:
+        L.append(f"| {name} | {mn} | " + " | ".join("" if x is None else fz(x) for x in w) + " |")
+    L.append("")
+    L.append("Belege: `HH2025_T1` S. 125, `HH2026_T1` S. 131–132, `HH2026_NT1` S. 53–54 (Beträge dort spaltenweise; "
+             "Zuordnung über die Zeilenfolge), S. 123–124. Im Nachtrag 2026 wurden die VE für das Gymnasium Landsberg "
+             "(14.000,0 TEUR) und die Förderschule (4.600,0 TEUR) auf null gesetzt; die Förderschule kommt 2027 mit "
+             "8.000,0 TEUR wieder.\n")
+    L.append("**Rechtlicher Rahmen.** VE sind nur für Investitionen zulässig, belasten höchstens die drei Folgejahre und "
+             "dürfen den Ausgleich künftiger Haushalte nicht gefährden. Sie sind genehmigungspflichtig, soweit in den "
+             "Jahren der Fälligkeit Kreditaufnahmen vorgesehen sind (§ 107 KVG LSA, `docs/06_RECHTSGRUNDLAGEN.md` A.7). "
+             f"Das trifft für 2028 und 2029 zu (Kreditaufnahme je rund {mio(kred[2028])} Mio. EUR, S. 124); die VE "
+             "2027 brauchen also die Genehmigung der Kommunalaufsicht [R]. Die Aufsicht stellt sie zurück, bis der "
+             "Jahresabschluss 2025 dem Rechnungsprüfungsamt vorliegt (§ 102 Abs. 3); laut Plan ist er übergeben (S. 22).\n")
+    L.append("")
+
+    # 4 Faktencheck
+    L.append("## 4 Faktencheck\n")
+    L.append("| Aussage der Verwaltung | Zahlen im Plan | Bewertung |\n|---|---|---|")
+    L.append(f"| „{TB['s36_text'][2]}“ (S. 36) | Tilgung 3.300,0 TEUR (S. 36, S. 37); Satzung § 1 nennt "
+             f"{teur(d.f(26, 2027))} TEUR Auszahlungen aus Finanzierungstätigkeit (S. 9, S. 121). | Stimmt; die "
+             "Differenz sind sonstige Finanzierungsauszahlungen. |")
+    L.append(f"| „{TB['zins_92'][2]}“ (S. 92) | Konto 551701: {teur(zk[2026])} → {teur(zk[2027])} TEUR (S. 767); "
+             f"Zins-Einzahlungen {teur(d.f(7, 2026))} → {teur(d.f(7, 2027))} TEUR (S. 121). | Stimmt. Nicht erwähnt: "
+             f"ab 2028 steigen die Zinsen auf {teur(zk[2028])} TEUR und die Bankzinsen entfallen. |")
+    L.append(f"| „{TB['kk_92'][2]}“ (S. 92); Schuldendienst künftig über Kassenkredite (S. 94, `HH2027_ANL3` S. 20) | "
+             f"Finanzmittelbestand {mio(fmb[2028])} / {mio(fmb[2029])} / {mio(fmb[2030])} Mio. EUR (S. 122); kein "
+             "Zinsansatz für Liquiditätskredite. | Aussage stimmt; die Zinskosten dafür fehlen im Plan [R]. |")
+    L.append(f"| VE 2027 „in Höhe von 34.080,1 TEUR“ (S. 34) | Satzung § 3 (S. 9), Übersicht S. 124 und die Summe der "
+             f"Maßnahmen ergeben {teur(ve_sum)} TEUR [R]. | Stimmt. |")
+    L.append(f"| „Reduzierung VE 9.125,3 TEUR“ im 1. Nachtrag 2026 (S. 22) | 32.832,0 − 23.706,7 = 9.125,3 TEUR "
+             "(S. 21, `HH2026_NT1` S. 54) [R]. | Stimmt. |\n")
+    atlas = {"id": "V3", "titel": "V3 – Tilgung, Zinsen und Verpflichtungsermächtigungen",
+             "datei": "analysen/verbindlichkeiten_ruecklagen/V3_SCHULDENDIENST_VE.md", "kernaussage": kern}
+
+    # ------------------------------------------------------------ Grafikdaten für den Atlas
+    def art(j):
+        return "Ist" if j <= 2025 else ("Plan" if j <= 2027 else "Finanzplanung")
+
+    def serie(name, werte, belege):
+        return {"name": name, "einheit": "TEUR",
+                "werte": [{"jahr": j, "wert": round(v / 1e3, 1), "art": art(j), "beleg": belege(j)}
+                          for j, v in sorted(werte.items())]}
+
+    b_t = lambda j: "HH2027_T1 S. 36" if j <= 2027 else "HH2027_T1 S. 37"
+    b_k = {2023: "JA2023 S. 25", 2024: "JA2024 S. 27", 2025: "HH2027_T1 S. 20", 2026: "HH2027_T1 S. 36 [R]"}
+    b_s = lambda j: "HH2027_T1 S. 36" if j <= 2027 else ("HH2027_T1 S. 94" if j == 2030 else "[R] V1")
+    b_z = lambda j: "HH2027_T1 S. 36" if j <= 2025 else "HH2027_T1 S. 767"
+    sd = {
+        "einfuehrung": {"tilgung": L[L.index("## 1 Tilgung\n") + 2].strip(),
+                        "zinsen": L[L.index("## 2 Zinsen\n") + 2].strip(),
+                        "ve": L[L.index("## 3 Verpflichtungsermächtigungen (VE)\n") + 2].strip()},
+        "kernaussage": {"tilgung": L[L.index("## 1 Tilgung\n") + 4].strip(),
+                        "zinsen": L[L.index("## 2 Zinsen\n") + 4].strip(),
+                        "ve": L[L.index("## 3 Verpflichtungsermächtigungen (VE)\n") + 4].strip()},
+        "tilgung": {"serien": [serie("Tilgung", tilg, b_t),
+                               serie("Kreditaufnahme", kred, lambda j: b_k.get(j, "HH2027_T1 S. 124")),
+                               serie("Schuldenstand 31.12.", stand, b_s)],
+                    "summe_2027_2030": {"tilgung": round(t_fp / 1e3, 1), "kreditaufnahme": round(k_fp / 1e3, 1)}},
+        "zinsen": {"serien": [serie("Zinsaufwand Kommunalkredite", zins, b_z),
+                              serie("Zinserträge von Banken", ze, lambda j: "HH2027_T1 S. 767")],
+                   "summe_2027_2030": round(z_fp / 1e3, 1),
+                   "kassenkredite_je_prozentpunkt_2028_2030": {"wert": round(je_pp / 1e3, 1), "kennzeichnung": "[M]"}},
+        "ve": {"massnahmen_2027": [{"name": m["name"], "massnahme": m["mn"], "ve": round(m["ve"] / 1e3, 1),
+                                    "faellig_2028": round(m["f28"] / 1e3, 1), "faellig_2029": round(m["f29"] / 1e3, 1),
+                                    "sondervermoegen": m["sv"], "beleg": "HH2027_T1 S. 123–124"} for m in ve27],
+               "je_satzung": [{"haushalt": k, "wert": v, "einheit": "TEUR",
+                               "beleg": f"{tb(key)[0]} S. {tb(key)[1]}"} for k, (v, key) in ve_s.items()],
+               "faelligkeit": {k: {str(j): round(v / 1e3, 1) for j, v in w.items()} for k, w in faell.items()},
+               "anteil_investitionen_2028_prozent": round(100 * f28 / inv[2028], 1)},
+    }
+    return "\n".join(L), atlas, sd
+
+
 def main():
     if not DB.exists():
         sys.exit("DB fehlt: " + str(DB))
@@ -1107,7 +1551,9 @@ def main():
     schreibe_csv(sv, vj)
     v1, a1, v1d = bericht_v1(d, sha)
     v2, a2 = bericht_v2(d, sha, sv, v1d, vj)
+    v3, a3, sd = bericht_v3(d, sha, v1d)
     (OUT_DIR / "V1_VERBINDLICHKEITEN_RUECKLAGEN.md").write_text(v1 + "\n", encoding="utf-8")
+    (OUT_DIR / "V3_SCHULDENDIENST_VE.md").write_text(v3 + "\n", encoding="utf-8")
     (OUT_DIR / "V2_SONDERVERMOEGEN.md").write_text(v2 + "\n", encoding="utf-8")
     readme = ["# T10 – Verbindlichkeiten, Rücklagen und Sondervermögen (HH 2027)\n",
               "Erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` (liest `db/haushalt.sqlite` "
@@ -1118,18 +1564,21 @@ def main():
               "Rücklage (Widerspruch S. 92/S. 769), Sonderrücklage, Kassenlage, Faktencheck |",
               "| `V2_SONDERVERMOEGEN.md` | Sondervermögen Infrastruktur, Maßnahmen, Prüfung der These, Faktencheck, "
               "Vorjahresmodell |",
+              "| `V3_SCHULDENDIENST_VE.md` | Tilgung, Zinsen 2021–2030 (Summe 2027–2030, Kassenkredite) und "
+              "Verpflichtungsermächtigungen 2022–2027 |",
               "| `out/sv_massnahmen.csv` | Maßnahmen mit Sondervermögen je Jahr (Anlage 3) |",
               "| `out/vorjahresvergleich_modell.csv` | Vorjahresabgleich der Maßnahmen mit den Plänen 2024–2026 und dem "
               "1. Nachtrag 2026 |",
               "| `out/pruefungen.txt` | Abstimmungen und Textbelege |",
               "| `out/t10_atlas.json` | Kernaussagen für den Haushaltsatlas |\n",
               "Verweise: T9 A1 (Defizit, Rücklage), T9 A2 (Liquidität), T7 (Kreisumlage), `docs/06_RECHTSGRUNDLAGEN.md`.\n",
-              "## Kernaussagen\n", "**V1:** " + a1["kernaussage"] + "\n", "**V2:** " + a2["kernaussage"] + "\n"]
+              "## Kernaussagen\n", "**V1:** " + a1["kernaussage"] + "\n", "**V2:** " + a2["kernaussage"] + "\n",
+              "**V3:** " + a3["kernaussage"] + "\n"]
     (OUT_DIR / "README.md").write_text("\n".join(readme) + "\n", encoding="utf-8")
     (OUT / "t10_atlas.json").write_text(json.dumps(
         {"meta": {"thread": "T10", "planjahr": PJ, "planstand": PS, "dokument_id": DOK, "db_sha256": sha,
-                  "kennzeichnung": "[R] Rechnung · [These] These Christian · [KI] Einschätzung der KI"},
-         "gesamt": {"hauptbefunde": [a1, a2]}}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+                  "kennzeichnung": "[R] Rechnung · [M] Modellrechnung · [These] These Christian · [KI] Einschätzung der KI"},
+         "gesamt": {"hauptbefunde": [a1, a2, a3]}, "schuldendienst": sd}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     ok = all(p[1] for p in PRUEF)
     with open(OUT / "pruefungen.txt", "w", encoding="utf-8") as fh:
         fh.write(f"T10 Prüfungen – DB {sha[:12]} – {sum(p[1] for p in PRUEF)}/{len(PRUEF)} OK\n\n")

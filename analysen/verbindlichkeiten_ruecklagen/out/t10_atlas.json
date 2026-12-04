@@ -5,7 +5,7 @@
   "planstand": "Vorlage",
   "dokument_id": "HH2027_T1",
   "db_sha256": "eb99cf37294d600e8b13194024fad0e836c88e5487655c6a431df64d7985662e",
-  "kennzeichnung": "[R] Rechnung · [These] These Christian · [KI] Einschätzung der KI"
+  "kennzeichnung": "[R] Rechnung · [M] Modellrechnung · [These] These Christian · [KI] Einschätzung der KI"
  },
  "gesamt": {
   "hauptbefunde": [
@@ -20,7 +20,512 @@
     "titel": "V2 – Bundes-Sondervermögen Infrastruktur",
     "datei": "analysen/verbindlichkeiten_ruecklagen/V2_SONDERVERMOEGEN.md",
     "kernaussage": "Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im Investitionsprogramm 2026–2030 sind davon 32,9 Mio. EUR für 12 Maßnahmen eingeplant, 23,8 Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Abgleich mit den Haushalten 2024 bis 2026 bestätigt den ersten Teil von Christians These weitgehend: 12 der 13 Maßnahmen standen schon in früheren Plänen. 7 davon waren im Haushalt 2026 für 2025 bis 2029 als Investitionen ohne Bundesmittel mit zusammen 23.783,0 TEUR veranschlagt, also aus eigenen Mitteln oder Krediten [R]; jetzt trägt das Sondervermögen dort 29.983,0 TEUR. Die Straßenmaßnahmen standen vorher überwiegend als kleinere Erhaltungsansätze im Ergebnishaushalt. Bei Leuna, Wallwitz und Wettin decken die Bundesmittel zusätzlich Haushaltsreste und Zahlungen aus 2025 von zusammen 1.822,0 TEUR [R]. Mit dem Nachtrag 2026, der das Sondervermögen einführte, sank die Kreditaufnahme 2026 um 9,6 Mio. EUR (S. 22). Dass dadurch Sozialausgaben finanziert werden, steht in keinem Dokument; der Weg dahin läuft über die gemeinsame Kasse und ist nur mittelbar zu zeigen."
+   },
+   {
+    "id": "V3",
+    "titel": "V3 – Tilgung, Zinsen und Verpflichtungsermächtigungen",
+    "datei": "analysen/verbindlichkeiten_ruecklagen/V3_SCHULDENDIENST_VE.md",
+    "kernaussage": "Für Zinsen auf seine Investitionskredite plant der Landkreis 2027 bis 2030 zusammen **7,1 Mio. EUR**; der Jahresbetrag steigt von 0,85 Mio. EUR (2027) auf 2,30 Mio. EUR (2030) (S. 767). Die Tilgung wächst nur leicht auf 3,30 bis 4,35 Mio. EUR im Jahr; weil der Kreis 2027 bis 2030 dreimal so viel neue Kredite aufnimmt (46,0 Mio. EUR) wie er tilgt (15,5 Mio. EUR), steigen die Schulden bis 2030 auf 69,3 Mio. EUR [R]. Zinsen für die ab 2028 erwarteten Kassenkredite sind nicht veranschlagt; je Prozentpunkt Zins kämen 2028 bis 2030 rund 0,9 Mio. EUR hinzu [M]. Mit dem HH 2027 sollen Verpflichtungsermächtigungen von 34,1 Mio. EUR beschlossen werden; sie binden 2028 bereits 25,7 Mio. EUR, 59 % der für 2028 geplanten Investitionsauszahlungen [R] (S. 124, S. 121). Dieselben Großprojekte stehen seit 2025 Jahr für Jahr mit neuen VE im Plan, allen voran die Sekundarschule Leuna."
    }
   ]
+ },
+ "schuldendienst": {
+  "einfuehrung": {
+   "tilgung": "Tilgung ist die Rückzahlung der Kredite, mit denen der Kreis Schulen, Straßen und andere Investitionen bezahlt hat. Sie läuft über den Finanzhaushalt und muss aus laufenden Einzahlungen erwirtschaftet werden. Ob die Schulden sinken oder steigen, hängt davon ab, ob der Kreis mehr tilgt als er neu aufnimmt.",
+   "zinsen": "Zinsen sind der Preis der Kredite. Sie belasten anders als die Tilgung direkt das Jahresergebnis und erhöhen damit das Defizit. Umgekehrt bringen Guthaben bei Banken Zinserträge, solange der Kreis Geld auf dem Konto hat.",
+   "ve": "Eine Verpflichtungsermächtigung erlaubt der Verwaltung, schon heute Bauaufträge zu vergeben, die erst in den Folgejahren bezahlt werden. Sie ist also ein Vorgriff auf künftige Haushalte: Wird sie genutzt, stehen die Zahlungen fest, bevor der Kreistag über diese Haushalte beschließt. Eine nicht genutzte VE erlischt mit der nächsten Haushaltssatzung (§ 107 KVG LSA)."
+  },
+  "kernaussage": {
+   "tilgung": "Bis 2025 sank die Tilgung von 3.795,0 TEUR (2021) auf 3.133,5 TEUR (S. 36); 2024 und 2025 nahm der Kreis je 2,0 Mio. EUR neue Kredite auf, weniger als er tilgte. Ab 2027 steigt sie wieder, auf 4.350,0 TEUR im Jahr 2029 (S. 37). Zugleich nimmt der Kreis 2027 bis 2029 jedes Jahr 11,7 bis 16,8 Mio. EUR neue Kredite auf (S. 124). Zusammen tilgt er 2027 bis 2030 15,5 Mio. EUR und leiht sich 46,0 Mio. EUR; die Schulden steigen dadurch um 30,4 Mio. EUR auf 69,3 Mio. EUR [R]. Nach 2026 tilgt der Kreis erst 2030 wieder mehr, als er aufnimmt.",
+   "zinsen": "Die Zinsen für Kommunalkredite steigen von 244,6 TEUR (2021) und 608,0 TEUR (Ist 2025) auf 850,0 TEUR (2027) und 2.340,0 TEUR (2029) (S. 36, S. 767). **2027 bis 2030 sind es zusammen 7,1 Mio. EUR** [R], 3,4-mal so viel wie in den vier Jahren 2023 bis 2026 (2,1 Mio. EUR) [R]. Zugleich plant der Kreis ab 2028 keine Zinserträge von Banken mehr; 2027 sind es noch 1,3 Mio. EUR (S. 767, Konto 461700). Netto dreht das Zinsergebnis damit von +450,0 TEUR (2027) auf −1.630,0 TEUR (2028) [R]. Nicht eingeplant sind Zinsen für Kassenkredite, obwohl der Plan selbst sagt, dass sie ab 2028/2029 nötig werden (S. 92); je Prozentpunkt Zins wären das 2028 bis 2030 rund 0,9 Mio. EUR [M].",
+   "ve": "Mit dem HH 2027 sollen VE von 34.080,1 TEUR beschlossen werden (S. 9, S. 34). Davon werden 25.730,1 TEUR im Jahr 2028 und 8.350,0 TEUR im Jahr 2029 fällig (S. 124). Die VE für 2028 entsprechen 59 % der Investitionsauszahlungen, die der Finanzplan für 2028 vorsieht (43,3 Mio. EUR, S. 121) [R]; dieser Teil des Investitionsprogramms ist damit faktisch vorentschieden [KI]. Die drei größten Posten sind Förderschule G Merseburg, Neubau (8.000,0 TEUR), Regenbogenschule Landsberg, Klassenräume (7.500,0 TEUR) und Sekundarschule Leuna, Sanierung Gebäudeteil (6.000,0 TEUR). 13.550,0 TEUR (40 %) betreffen Maßnahmen, die auch Mittel aus dem Sondervermögen Infrastruktur erhalten (V2) [R]."
+  },
+  "tilgung": {
+   "serien": [
+    {
+     "name": "Tilgung",
+     "einheit": "TEUR",
+     "werte": [
+      {
+       "jahr": 2021,
+       "wert": 3795.0,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2022,
+       "wert": 3764.3,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2023,
+       "wert": 3727.3,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2024,
+       "wert": 3655.8,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2025,
+       "wert": 3133.5,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2026,
+       "wert": 3230.0,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2027,
+       "wert": 3300.0,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2028,
+       "wert": 3750.0,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 37"
+      },
+      {
+       "jahr": 2029,
+       "wert": 4350.0,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 37"
+      },
+      {
+       "jahr": 2030,
+       "wert": 4140.0,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 37"
+      }
+     ]
+    },
+    {
+     "name": "Kreditaufnahme",
+     "einheit": "TEUR",
+     "werte": [
+      {
+       "jahr": 2023,
+       "wert": 4617.8,
+       "art": "Ist",
+       "beleg": "JA2023 S. 25"
+      },
+      {
+       "jahr": 2024,
+       "wert": 2000.0,
+       "art": "Ist",
+       "beleg": "JA2024 S. 27"
+      },
+      {
+       "jahr": 2025,
+       "wert": 2000.0,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 20"
+      },
+      {
+       "jahr": 2026,
+       "wert": 0.0,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 36 [R]"
+      },
+      {
+       "jahr": 2027,
+       "wert": 11745.5,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 124"
+      },
+      {
+       "jahr": 2028,
+       "wert": 16773.7,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 124"
+      },
+      {
+       "jahr": 2029,
+       "wert": 16787.1,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 124"
+      },
+      {
+       "jahr": 2030,
+       "wert": 648.2,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 124"
+      }
+     ]
+    },
+    {
+     "name": "Schuldenstand 31.12.",
+     "einheit": "TEUR",
+     "werte": [
+      {
+       "jahr": 2021,
+       "wert": 47771.2,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2022,
+       "wert": 48624.7,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2023,
+       "wert": 48897.4,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2024,
+       "wert": 45241.6,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2025,
+       "wert": 42108.1,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2026,
+       "wert": 38878.1,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2027,
+       "wert": 47323.6,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2028,
+       "wert": 60347.3,
+       "art": "Finanzplanung",
+       "beleg": "[R] V1"
+      },
+      {
+       "jahr": 2029,
+       "wert": 72784.4,
+       "art": "Finanzplanung",
+       "beleg": "[R] V1"
+      },
+      {
+       "jahr": 2030,
+       "wert": 69292.6,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 94"
+      }
+     ]
+    }
+   ],
+   "summe_2027_2030": {
+    "tilgung": 15540.0,
+    "kreditaufnahme": 45954.5
+   }
+  },
+  "zinsen": {
+   "serien": [
+    {
+     "name": "Zinsaufwand Kommunalkredite",
+     "einheit": "TEUR",
+     "werte": [
+      {
+       "jahr": 2021,
+       "wert": 244.6,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2022,
+       "wert": 230.8,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2023,
+       "wert": 347.3,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2024,
+       "wert": 460.9,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2025,
+       "wert": 608.0,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 36"
+      },
+      {
+       "jahr": 2026,
+       "wert": 670.0,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 767"
+      },
+      {
+       "jahr": 2027,
+       "wert": 850.0,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 767"
+      },
+      {
+       "jahr": 2028,
+       "wert": 1630.0,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 767"
+      },
+      {
+       "jahr": 2029,
+       "wert": 2340.0,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 767"
+      },
+      {
+       "jahr": 2030,
+       "wert": 2300.0,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 767"
+      }
+     ]
+    },
+    {
+     "name": "Zinserträge von Banken",
+     "einheit": "TEUR",
+     "werte": [
+      {
+       "jahr": 2025,
+       "wert": 1417.2,
+       "art": "Ist",
+       "beleg": "HH2027_T1 S. 767"
+      },
+      {
+       "jahr": 2026,
+       "wert": 1300.0,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 767"
+      },
+      {
+       "jahr": 2027,
+       "wert": 1300.0,
+       "art": "Plan",
+       "beleg": "HH2027_T1 S. 767"
+      },
+      {
+       "jahr": 2028,
+       "wert": 0.0,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 767"
+      },
+      {
+       "jahr": 2029,
+       "wert": 0.0,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 767"
+      },
+      {
+       "jahr": 2030,
+       "wert": 0.0,
+       "art": "Finanzplanung",
+       "beleg": "HH2027_T1 S. 767"
+      }
+     ]
+    }
+   ],
+   "summe_2027_2030": 7120.0,
+   "kassenkredite_je_prozentpunkt_2028_2030": {
+    "wert": 901.5,
+    "kennzeichnung": "[M]"
+   }
+  },
+  "ve": {
+   "massnahmen_2027": [
+    {
+     "name": "Förderschule G Merseburg, Neubau",
+     "massnahme": "01.0263",
+     "ve": 8000.0,
+     "faellig_2028": 4000.0,
+     "faellig_2029": 4000.0,
+     "sondervermoegen": false,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "Regenbogenschule Landsberg, Klassenräume",
+     "massnahme": "01.0851",
+     "ve": 7500.0,
+     "faellig_2028": 4000.0,
+     "faellig_2029": 3500.0,
+     "sondervermoegen": false,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "Sekundarschule Leuna, Sanierung Gebäudeteil",
+     "massnahme": "01.0132",
+     "ve": 6000.0,
+     "faellig_2028": 6000.0,
+     "faellig_2029": 0.0,
+     "sondervermoegen": true,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "FTZ Blösien, Neubau Halle B",
+     "massnahme": "01.0219",
+     "ve": 4350.0,
+     "faellig_2028": 4350.0,
+     "faellig_2029": 0.0,
+     "sondervermoegen": true,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "Sekundarschule Wallwitz, Sporthalle",
+     "massnahme": "01.0540",
+     "ve": 3200.0,
+     "faellig_2028": 3200.0,
+     "faellig_2029": 0.0,
+     "sondervermoegen": true,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "Radweg an der K 2267 Dornstedt–Steuden",
+     "massnahme": "05.0007",
+     "ve": 3060.1,
+     "faellig_2028": 3060.1,
+     "faellig_2029": 0.0,
+     "sondervermoegen": false,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "Verwaltungsgebäude Domstraße 4, Datennetz",
+     "massnahme": "01.0205",
+     "ve": 1000.0,
+     "faellig_2028": 500.0,
+     "faellig_2029": 500.0,
+     "sondervermoegen": false,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "Gerätewagen Dekontamination",
+     "massnahme": "06.0060",
+     "ve": 400.0,
+     "faellig_2028": 400.0,
+     "faellig_2029": 0.0,
+     "sondervermoegen": false,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "Wechselladerfahrzeug",
+     "massnahme": "06.0069",
+     "ve": 200.0,
+     "faellig_2028": 0.0,
+     "faellig_2029": 200.0,
+     "sondervermoegen": false,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "Kommandowagen Rettungsdienst",
+     "massnahme": "06.0072",
+     "ve": 150.0,
+     "faellig_2028": 0.0,
+     "faellig_2029": 150.0,
+     "sondervermoegen": false,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "Digitalpakt",
+     "massnahme": "06.0049",
+     "ve": 150.0,
+     "faellig_2028": 150.0,
+     "faellig_2029": 0.0,
+     "sondervermoegen": false,
+     "beleg": "HH2027_T1 S. 123–124"
+    },
+    {
+     "name": "LEADER-Projekt Geiseltalsee",
+     "massnahme": "13.0177",
+     "ve": 70.0,
+     "faellig_2028": 70.0,
+     "faellig_2029": 0.0,
+     "sondervermoegen": false,
+     "beleg": "HH2027_T1 S. 123–124"
+    }
+   ],
+   "je_satzung": [
+    {
+     "haushalt": "2022",
+     "wert": 4930.0,
+     "einheit": "TEUR",
+     "beleg": "HH2024_KF S. 19"
+    },
+    {
+     "haushalt": "2023",
+     "wert": 15691.1,
+     "einheit": "TEUR",
+     "beleg": "HH2024_KF S. 20"
+    },
+    {
+     "haushalt": "2024",
+     "wert": 47382.0,
+     "einheit": "TEUR",
+     "beleg": "HH2024_KF S. 9"
+    },
+    {
+     "haushalt": "2025",
+     "wert": 34960.0,
+     "einheit": "TEUR",
+     "beleg": "HH2027_T1 S. 19"
+    },
+    {
+     "haushalt": "2026",
+     "wert": 32832.0,
+     "einheit": "TEUR",
+     "beleg": "HH2027_T1 S. 21"
+    },
+    {
+     "haushalt": "2026 nach 1. Nachtrag",
+     "wert": 23706.7,
+     "einheit": "TEUR",
+     "beleg": "HH2026_NT1 S. 54"
+    },
+    {
+     "haushalt": "2027 (Entwurf)",
+     "wert": 34080.1,
+     "einheit": "TEUR",
+     "beleg": "HH2027_T1 S. 9"
+    }
+   ],
+   "faelligkeit": {
+    "VE 2025 (Satzung)": {
+     "2026": 23388.0,
+     "2027": 11547.0,
+     "2028": 25.0
+    },
+    "VE 2026 (Satzung)": {
+     "2027": 29501.0,
+     "2028": 3331.0
+    },
+    "VE 2026 (nach 1. Nachtrag)": {
+     "2027": 19280.7,
+     "2028": 4426.0
+    },
+    "VE 2027 (Entwurf)": {
+     "2028": 25730.1,
+     "2029": 8350.0
+    }
+   },
+   "anteil_investitionen_2028_prozent": 59.4
+  }
  }
 }

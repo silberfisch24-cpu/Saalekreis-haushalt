@@ -104,7 +104,7 @@ tr.hasx>td{border-bottom:0}
 tr.xrow>td{padding:0 8px 12px;border-bottom:1px solid var(--line)}
 .xbox{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:12px 16px;font-size:14px;line-height:1.6;color:var(--fg)}
 .xbox p{margin:0 0 8px;max-width:100ch}.xbox p:last-child{margin-bottom:0}
-.xbox h4{font-size:12.5px;font-weight:600;margin:14px 0 4px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.xbox h4:first-child{margin-top:0}
+.xbox h4,.spez-in h4{font-size:12.5px;font-weight:600;margin:14px 0 4px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.xbox h4:first-child,.spez-in h4:first-child{margin-top:0}
 .xbox .tbl table{width:auto;min-width:min(100%,680px);font-size:13.5px;background:var(--surface)}
 .xbox .tbl td,.xbox .tbl th{padding:6px 10px}
 .xnote{font-size:13.5px;color:var(--muted);line-height:1.6;max-width:110ch}
@@ -729,6 +729,7 @@ const TA={
     {z:/^Hilfearten · Aufwand/,t:()=>`Am meisten kostet die stationäre Hilfe zur Erziehung: 24,5 Mio. EUR 2027, bis 2030 steigt sie auf 32,2 Mio. EUR. Die meisten Hilfearten sind 2027 höher angesetzt als 2026, weniger nur die ambulanten Hilfen für junge Volljährige.`},
     {z:/^Fallzahl und Aufwand je Fall je Hilfeart/,t:()=>`Bei den stationären Hilfen steigen 2027 vor allem die Fälle (242 auf 268), bei den ambulanten Hilfen und der Vollzeitpflege vor allem die Kosten je Fall. In der Finanzplanung bis 2030 bleiben die Fallzahlen meist gleich, nur die Kosten je Fall steigen.`},
     {z:/^Jugendhilfe je Einwohner/,t:()=>`Die Hilfen je Einwohner sind von 70 EUR 2016 auf 261 EUR 2027 gestiegen, obwohl die Einwohnerzahl sinkt ${KZ("R")}. Der Zuschuss des Teilbudgets 07 (ohne Querbudgets wie Personal) je Einwohner hat sich von 179 EUR 2019 auf 355 EUR 2027 fast verdoppelt.`},
+    {z:/^Vergleich Nachbarkreise/,t:()=>D.jugend?.nachbarkreise?.aussage,g:()=>grafNachbarn()},
     {z:/^Plausibilität: Aufwand je Fall/,t:()=>`Bei vier Hilfearten passen die Kosten je Fall zur bisherigen Entwicklung. Auffällig sind die Inobhutnahmen in Einrichtungen und die ambulante Eingliederungshilfe, deren Kosten je Fall seit 2020 jährlich um 23,4 % und 18,6 % steigen ${KZ("R")}.`},
     {z:/^Menge oder Preis\?/,t:()=>`Bei der stationären Hilfe zur Erziehung treibt die Menge den Anstieg: 26 Fälle mehr kosten 2,4 Mio. EUR ${KZ("R")}. Bei der ambulanten Hilfe, der Vollzeitpflege und der stationären Eingliederungshilfe steigt dagegen vor allem der Preis je Fall.`},
     {z:/^Befunde/,t:()=>`T3 hat 34 Unstimmigkeiten in den Produktblättern gefunden, meist Abweichungen zwischen Fallzahl mal Kosten je Fall und dem gedruckten Aufwand (13) und Finanzplanungen, die von Plan zu Plan wandern (13). Zwei Druckfehler betreffen Kennzahlen der UMA und der ambulanten Hilfe zur Erziehung.`}],
@@ -1117,7 +1118,7 @@ const SPRUNG={
   schulden:[["Widerspruch",/Widerspruch/],["Kredite",/^Kreditschulden/],["Verbindlichkeiten",/^Übersicht der Verbindlichkeiten/],["Rücklagen",/^Ordentliche Rücklage/],["Kasse",/^Finanzmittelbestand/],["Sondervermögen",/Sondervermögen/],["Schuldendienst",/^Tilgung$/],["Offene Fragen",/^Offene Fragen/],["Hintergrund",/^Hintergrund/]],
   leuna:[["Zeitleiste",/^Zeitleiste/],["Langfristreihe",/^Langfristreihe/],["Anstieg 2027",/woher die Veränderung/],["Rechenbeispiel",/^Rechenbeispiel/],["Nachrechnung",/^Nachrechnung/]],
   stellen:[["Faktencheck",/^Faktencheck/],["Stellen",/^Stellen insgesamt/],["je Amt",/je Amt/],["Budget",/^Personalbudget/],["Änderungen 2027",/^Stellenänderungen/],["Wer zahlt mit?",/^Wer zahlt mit/]],
-  jugendhilfe:[["Faktencheck",/^Faktencheck/],["Hilfearten",/^Hilfearten/],["Fälle/Kosten",/^Fallzahl/],["je Einwohner",/je Einwohner/],["Plausibilität",/^Plausibilität/],["Wer zahlt mit?",/^Wer zahlt mit/],["Menge/Preis",/^Menge oder Preis/],["Befunde",/^Befunde/]],
+  jugendhilfe:[["Faktencheck",/^Faktencheck/],["Hilfearten",/^Hilfearten/],["Fälle/Kosten",/^Fallzahl/],["je Einwohner",/^Jugendhilfe je Einwohner/],["Nachbarkreise",/^Vergleich Nachbarkreise/],["Plausibilität",/^Plausibilität/],["Wer zahlt mit?",/^Wer zahlt mit/],["Menge/Preis",/^Menge oder Preis/],["Befunde",/^Befunde/]],
   aufgaben:[["Wer zahlt mit?",/^Wer zahlt mit/],["Überblick",/^Zusammenfassung/],["A Fachaufgaben",/^A Fach/],["B Interne Dienste",/^B Interne/],["C Pflicht",/^C Pflicht/],["D Deckungsmittel",/^D Deckung/]],
   freiwillig:[["Wer zahlt mit?",/^Wer zahlt mit/],["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt/]]};
 let GRUPPE="hh", N3={};
@@ -1898,6 +1899,7 @@ function vJugend(){
   ${wzmJugend()}
   ${jugendZeitreihen()}
   ${jugendJeEw()}
+  ${jugendNachbarn()}
   ${jugendPlausi()}
   <section class="block"><h2>Menge oder Preis? ${T3}</h2><form class="jzf" onsubmit="return false" style="font-size:13.5px"><label>Zeitraum <select data-jz>${["2025-2026","2026-2027","2025-2027","2027-2030"].map(z=>`<option value="${z}" ${z===JZ?"selected":""}>${z.replace("-"," bis ")}</option>`).join("")}</select></label></form>
   <div id="jz-body">${jugendZerlegung()}</div>
@@ -1927,6 +1929,47 @@ function jugendJeEw(){ // T3 #117: Hilfen und Zuschuss Teilbudget 07 (ohne Querb
   return `<section class="block"><h2>Jugendhilfe je Einwohner 2016–2027 ${T3}</h2><div class="tbl"><table><tr><th>Jahr</th><th>Einwohner</th><th>Hilfen</th><th>Hilfen je Einwohner [R]</th><th>Zuschuss Teilbudget 07 (ohne Querbudgets)</th><th>Zuschuss je Einwohner [R]</th><th>Belege</th></tr>
   ${E.map(r=>`<tr><td>${r.jahr}${r.einwohner_art==="Plan"?" (Plan)":""}</td><td class="n">${(+r.einwohner).toLocaleString("de-DE")}</td>${num(r.hilfen_eur)}<td class="n">${e0(r.hilfen_je_ew)}</td>${num(r.zuschuss07_eur)}<td class="n">${e0(r.zuschuss07_je_ew)}${r.zuschuss07_art&&r.zuschuss07_art!=="Ist"?`<div class="snip">${esc(r.zuschuss07_art)}</div>`:""}</td><td class="src">${belT(r.einwohner_beleg)}${r.zuschuss07_beleg?" "+belT(r.zuschuss07_beleg):""}</td></tr>`).join("")}</table></div>
   <p class="hint">Einwohner und Zuschussbedarf des Teilhaushalts 07 mit Fundstelle, Hilfen wie in der Reihe der Hilfearten. Je-Einwohner-Werte sind Rechnungen von T3; 2026 ist der Ansatz nach dem 1. Nachtrag, 2025 das Ergebnis laut HH 2027.</p></section>`;
+}
+function nbBel(s){ // Belege der Nachbarkreise: „DOK S. 1, 2; DOK2 S. 3“; eigene Pläne verlinkt, fremde als Text
+  return String(s||"").split(/;\s*/).filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i).map(x=>{const m=x.match(/^(\S+) S\. (.+)$/);
+    return m&&D.dokumente[m[1]]?m[2].split(/,\s*/).map(p=>beleg(m[1],+p)).join(", "):`<span title="${esc(x)} – Haushaltsplan bzw. Quelle eines anderen Kreises">${esc(x)}</span>`}).join("; ")}
+const nbE=v=>v==null?"–":Math.round(v).toLocaleString("de-DE")+" €";
+const nbFarbe=k=>k==="SK"?"var(--accent)":"var(--muted)"; // Kreisvergleich ohne gut/schlecht: Saalekreis hervorgehoben, übrige neutral
+function grafNachbarn(){
+  const N=D.jugend?.nachbarkreise; if(!N) return "";
+  const g1=hbalken({titel:"Hilfen je Einwohner 2027",unter:"Hilfen zur Erziehung, junge Volljährige, Inobhutnahme, Eingliederungshilfe § 35a; ohne Personal, ohne UMA. Vergleich ohne Wertung, Saalekreis hervorgehoben.",
+    items:[...N.je_einwohner_2027].sort((a,b)=>b.je_einwohner_eur-a.je_einwohner_eur).map(k=>({label:k.kreis+(k.art!=="Ansatz"?` (${k.art})`:""),wert:k.je_einwohner_eur,farbe:nbFarbe(k.kuerzel)})),
+    fv:v=>Math.round(v).toLocaleString("de-DE"),einheit:"EUR je Einwohner",quelle:"Haushaltspläne der Kreise, Einwohner 31.12.2024; Rechnung T3"});
+  /* Steigerung zum Vorjahr 2025–2027 je Kreis: Balken von der Mittellinie (steigt rechts, sinkt links), Farbe nur zur Hervorhebung */
+  const S=N.steigerung.filter(s=>s.jahr>=2025&&s.jahr<=2027), kr=[...new Set(N.je_einwohner_2027.map(k=>k.kuerzel))];
+  const mx=Math.max(...S.map(s=>Math.abs(s.proz)))||1, fz=v=>(v>0?"+":v<0?"−":"±")+Math.abs(v).toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1});
+  const zeile=s=>{const bar=`<i style="width:${(Math.abs(s.proz)/mx*100).toFixed(1)}%;--c:${nbFarbe(s.kuerzel)}"></i>`, z=`<b>${fz(s.proz)}</b>`;
+    return `<div class="hbz" title="${esc(s.kreis)} ${s.jahr}: ${fz(s.proz)} % (${esc(ohnePfeil(s.basis))})"><span class="hbl">${esc(s.kreis)} ${s.jahr}</span><span class="hbb dvb"><span class="dl">${s.proz<0?z+bar:""}</span><span class="dr">${s.proz>=0?bar+z:""}</span></span></div>`};
+  const g2=`<figure class="graf vgl"><figcaption><b>Steigerung zum Vorjahr 2025 bis 2027</b><span>Veränderung des Betrags der Hilfen zum Vorjahr in Prozent, je Kreis in zeitlicher Folge. Balken nach rechts: steigt, nach links: sinkt. Vergleich ohne Wertung, Saalekreis hervorgehoben.</span></figcaption>
+  <div class="hb"><div class="hbz dvkopf" aria-hidden="true"><span class="hbl"></span><span class="hbb dvb"><span class="dl">← sinkt</span><span class="dr">steigt →</span></span></div>${kr.map(k=>S.filter(s=>s.kuerzel===k).sort((a,b)=>a.jahr-b.jahr).map(zeile).join("")).join("")}</div>
+  <p class="hint">Quelle: Haushaltspläne der Kreise; Rechnung T3. Verglichen wird, wie es im jeweiligen Plan steht (Ergebnis bzw. Ansatz); Anhalt-Bitterfeld ohne Ergebnis 2024, Burgenlandkreis 2027 nur Finanzplanung.</p></figure>`;
+  return `<div class="m-graf">${g1}${g2}</div>`;
+}
+function jugendNachbarn(){ // T3 #171: Vergleich mit den Nachbarkreisen (Hilfen je Einwohner), ohne gut/schlecht
+  const N=D.jugend?.nachbarkreise; if(!N) return "";
+  const kr=[...new Set(N.reihen.map(r=>r.kuerzel))], nm=k=>N.reihen.find(r=>r.kuerzel===k).kreis, jr=[...new Set(N.reihen.map(r=>r.jahr))].sort();
+  const zelle=(k,j)=>{const r=N.reihen.find(x=>x.kuerzel===k&&x.jahr===j); return r?`<td class="n">${nbE(r.je_einwohner_eur)}<div class="snip">${esc(r.art)}</div></td>`:`<td class="n">–</td>`};
+  const pz=v=>(v>0?"+":v<0?"−":"")+Math.abs(+v).toLocaleString("de-DE",{maximumFractionDigits:1})+" %";
+  return `<section class="block"><h2>${esc(N.titel)} ${T3}</h2><p class="abs-einf">${esc(N.einfuehrung)}</p>
+  <details class="spez"><summary>${WD}: Werte je Kreis, Steigerung zum Vorjahr, Fallzahlen, amtliche Statistik und Hinweise</summary><div class="spez-in">
+  <h4>Hilfen je Einwohner 2027</h4><div class="tbl"><table class="wrapth"><tr><th style="text-align:left">Kreis</th><th>Hilfen 2027</th><th>Art</th><th>Einwohner 31.12.2024</th><th>je Einwohner [R]</th><th style="text-align:left">Produkte</th><th>Belege</th></tr>
+  ${N.je_einwohner_2027.map(k=>`<tr${k.kuerzel==="SK"?' class="sum"':""}><td>${esc(k.kreis)}</td>${num(k.betrag_eur)}<td>${esc(k.art)}</td><td class="n">${(+k.einwohner).toLocaleString("de-DE")}</td><td class="n">${nbE(k.je_einwohner_eur)}</td><td>${esc(k.produkte)}</td><td class="src">${nbBel(k.beleg)}</td></tr>`).join("")}</table></div>
+  <p class="hint">Abgrenzung: ${esc(N.abgrenzung)}</p>
+  <h4>Hilfen je Einwohner im Zeitverlauf</h4><div class="tbl"><table><tr><th style="text-align:left">Kreis</th>${jr.map(j=>`<th>${j}</th>`).join("")}<th>Belege</th></tr>
+  ${kr.map(k=>`<tr${k==="SK"?' class="sum"':""}><td>${esc(nm(k))}</td>${jr.map(j=>zelle(k,j)).join("")}<td class="src">${nbBel(N.reihen.filter(r=>r.kuerzel===k).map(r=>r.beleg).join("; "))}</td></tr>`).join("")}</table></div>
+  <h4>Steigerung zum Vorjahr</h4><div class="tbl"><table><tr><th style="text-align:left">Kreis</th><th>Jahr</th><th style="text-align:left">Vergleich</th><th>Veränderung [R]</th><th>Belege</th></tr>
+  ${N.steigerung.map(s=>`<tr><td>${esc(s.kreis)}</td><td>${s.jahr}</td><td>${esc(ohnePfeil(s.basis))}</td><td class="n">${pz(s.proz)}</td><td class="src">${nbBel(s.beleg)}</td></tr>`).join("")}</table></div>
+  <h4>Fallzahlen und Heimerziehung</h4><div class="tbl"><table class="wrapth"><tr><th style="text-align:left">Kreis</th><th>Heimerziehung 2027</th><th>je Einwohner [R]</th><th style="text-align:left">Posten</th><th style="text-align:left">Fallzahlen</th><th>Belege</th></tr>
+  ${N.heimerziehung_2027.map(h=>{const f=N.fallzahlen.find(x=>x.kuerzel===h.kuerzel);return `<tr><td>${esc(h.kreis)}</td>${num(h.betrag_eur)}<td class="n">${nbE(h.je_einwohner_eur)}</td><td class="txt">${esc(h.posten)}</td><td class="txt">${f?esc(f.angabe):"–"}</td><td class="src">${nbBel(h.beleg)}${f?"; "+nbBel(f.beleg):""}</td></tr>`}).join("")}</table></div>
+  <h4>Amtliche Statistik 2024</h4><div class="tbl"><table><tr><th style="text-align:left">Kreis</th><th>Ausgaben 2023 (Tsd. €)</th><th>Ausgaben 2024 (Tsd. €)</th><th>Veränderung [R]</th><th>je Einwohner 2024 [R]</th><th>Belege</th></tr>
+  ${N.amtliche_statistik_2024.map(a=>`<tr${a.kuerzel==="SK"?' class="sum"':""}><td>${esc(a.kreis)}</td><td class="n">${(+a.teur_2023).toLocaleString("de-DE")}</td><td class="n">${(+a.teur_2024).toLocaleString("de-DE")}</td><td class="n">${pz(a.steigerung_proz)}</td><td class="n">${nbE(a.je_einwohner_2024_eur)}</td><td class="src">${nbBel(a.beleg)}</td></tr>`).join("")}</table></div>
+  <p class="hint">Statistisches Landesamt Sachsen-Anhalt, Ausgaben der Kinder- und Jugendhilfe; andere Abgrenzung als die Haushaltspläne.</p>
+  <h4>Hinweise zum Vergleich</h4><ul class="hint">${N.hinweise.map(h=>`<li>${esc(h)}</li>`).join("")}</ul><p class="hint">Stand ${esc(N.stand)}.</p></div></details></section>`;
 }
 function jugendPlausi(){ // T3: Plausibilisierung Aufwand je Fall (Normierung), Einstufung T3
   const P=D.jugend?.plausi; if(!P||!P.length) return "";

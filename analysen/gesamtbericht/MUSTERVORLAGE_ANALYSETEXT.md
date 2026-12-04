@@ -38,13 +38,23 @@ Er hat deshalb zwei getrennte Teile: **Haushalt 2027** (Nachschlagewerk wie in d
 1. **Einführung** – zwei, drei Sätze: worum es geht und warum es zählt, ohne Fachjargon.
 2. **Kernaussage mit ein bis zwei Grafiken** – die Grafik trägt die Aussage, der Text erklärt sie in ganzen Sätzen
    (Zahlen mit Seite, Kennzeichen [R], [E], [KI] wie unten). Lieber ein Satz weniger als einer zu viel.
-3. **Für Spezialisten** – Tabellen, Zahlenreihen, Methodik und Belege, im Atlas standardmäßig eingeklappt.
+3. **Weitere Details** – Tabellen, Zahlenreihen, Methodik und Belege, im Atlas standardmäßig eingeklappt
+   (Begriff seit 04.12.2026 statt „Für Spezialisten“, Vorgabe Christian).
 
 Regeln: Zahlen in Einführung, Kernaussage und Grafik stammen aus der geprüften Auswertung (keine neuen Rechnungen);
 Grafiken rechnen nur mit Werten der Datenbasis und nennen ihre Quelle. Jede neue Auswertung liefert für den Atlas
 Einführung, Kernaussage (höchstens vier Sätze), Frage als Überschrift und Kurzfassung (ein Satz) mit; T2 bzw. der
 Atlas-Thread trägt sie in `AW` in `dashboard/index.html` ein, Einführungen der Teilabschnitte in `AW[..].abschnitte`.
 „Weniger ist mehr.“
+
+Seiten des Nachschlagewerks (Gesamtplan, Teilhaushalte, Ämter, Produkte) folgen demselben Aufbau, nur heißt die
+Zusammenfassung dort **„Auf einen Blick“** und enthält nur Fakten: Kernaussage, Treiber, Gegenbewegung, Finanzplanung
+(3–5 Sätze). Vorjahre, Treffsicherheit, Planverschiebung, Rechensätze [R] zu Verlagerungen, Muster, Faktencheck und
+Einschätzung der KI stehen eingeklappt unter „Weitere Details: Einordnung (Auswertung)“. Der Atlas trennt den T8-Text
+an den festen Satzanfängen („Über die Jahre“, „Treffsicherheit“, „Planverschiebung“, „Vergleichsbasis“, „Auffällig“,
+„Netto verdeckt“, „Ein Teil der … ist nur verlagert“ …); wer die Reihenfolge in `erzeuge_bericht.py` ändert, muss das
+mitprüfen oder die Felder `kurz` und `einordnung` in `bericht_atlas.json` liefern (der Atlas nimmt sie dann vorrangig).
+Die vollständige Prüfliste steht in `dashboard/KONSISTENZ_CHECKLISTE.md`.
 
 ## Bewertungsstufen (fest)
 

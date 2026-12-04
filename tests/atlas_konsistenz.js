@@ -1,0 +1,47 @@
+// Prüft jede Seite des Atlas gegen dashboard/KONSISTENZ_CHECKLISTE.md (T11). Aufruf: ATLAS_URL=http://127.0.0.1:8765/index.html node tests/atlas_konsistenz.js
+// Ergebnis: Befundliste auf der Konsole, Einzelwerte je Seite in atlas_konsistenz.json im aktuellen Ordner.
+const {chromium}=require('playwright');const fs=require('fs');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+await p.goto((process.env.ATLAS_URL||'http://127.0.0.1:8765/index.html'));await p.waitForSelector('footer',{timeout:30000});
+const keys=await p.evaluate(()=>({a:Object.keys(AMT),t:Object.keys(TH),p:Object.keys(P)}));
+const NS=['gesamt','teilhaushalte','aemter','orte','jahre','aenderungen',...keys.t.map(k=>'t-'+k),...keys.a.filter(k=>!k.startsWith('99')).map(k=>'a-'+k),...keys.p.map(k=>'p-'+k)];
+const AU=['lage','schulden','leuna','stellen','jugendhilfe','aufgaben','freiwillig'];
+const SO=['start','auswertungen','querbudgets','pruefung'];
+const rows=[];
+for(const h of [...NS,...AU,...SO]){errs.length=0;
+  await p.evaluate(x=>{location.hash=x},h);await p.waitForTimeout(h.startsWith('p-')?60:250);
+  const r=await p.evaluate(()=>{const app=document.getElementById('app');
+    const vis=el=>{for(let e=el.parentElement;e&&e!==app;e=e.parentElement){if(e.tagName==='DETAILS'&&!e.open&&!el.closest('summary'))return false}return true};
+    const txt=n=>{const w=document.createTreeWalker(n,NodeFilter.SHOW_TEXT);let s="",x;while(x=w.nextNode()){const el=x.parentElement;if(el.closest('table,figure,summary,svg,select,option,nav'))continue;if(!vis(el))continue;s+=x.textContent+" "}return s};
+    const m=app.querySelector('section.muster');const h3=m?[...m.querySelectorAll('h3')].filter(x=>!x.closest('details')).map(x=>x.textContent.trim()):[];
+    const kern=m?.querySelector('.m-kern');const kt=kern?kern.textContent.replace(/^(Auf einen Blick|Kernaussage)/,'').trim():"";
+    const tabs=[...app.querySelectorAll('.tbl')].filter(vis);
+    const sums=[...app.querySelectorAll('details.spez > summary')].map(s=>s.textContent.trim()).filter(t=>!/^Weitere Details/.test(t));
+    const sumsOhne=[...app.querySelectorAll('details.spez > summary')].filter(s=>!/^Weitere Details/.test(s.textContent.trim())&&!s.closest('section.weitere')&&!s.closest('section[data-g]')).map(s=>s.textContent.trim().slice(0,50));
+    const all=txt(app);
+    const bw=[...app.querySelectorAll('.ki, .fcbox, .badge.warn')].filter(vis).filter(x=>!/kein Produktblatt/.test(x.textContent));const bewertungSichtbar=bw.length;window.__bw=bw.map(x=>x.outerHTML.slice(0,120));
+    return {h3,kernW:kt.split(/\s+/).filter(Boolean).length,kernS:(kt.replace(/\b(Mio|Mrd|S|Nr|bzw|z|B|u|a|lt|Abs|vgl|ca|i|d|v|H|Anl|Z|Tz|ggf|insb|Ziff)\./g,"$1").match(/[.!?](?=\s+[A-ZÄÖÜ„(]|\s*$)/g)||[]).length,graf:app.querySelectorAll('section.muster figure.graf').length,
+      offTab:tabs.length,offZeilen:tabs.reduce((t,x)=>t+x.querySelectorAll('tr').length,0),worte:all.split(/\s+/).filter(Boolean).length,
+      spez:/Spezialisten/.test(app.innerText),pfeil:/-->|→/.test(all),muster:/\[Muster\]/.test(all),bew:bewertungSichtbar,sumsOhne};});
+  rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':'S',...r,err:errs.join('|')});
+}
+fs.writeFileSync('atlas_konsistenz.json',JSON.stringify(rows,null,1));
+const fehler=[];
+for(const r of rows){const f=[];
+  if(r.err)f.push('JS-Fehler '+r.err);
+  if(r.teil!=='S'){ if(!r.h3.includes('Worum es geht'))f.push('ohne „Worum es geht“');
+    const soll=r.teil==='N'?'Auf einen Blick':'Kernaussage'; if(!r.h3.includes(soll)&&!(r.h.startsWith('p-')))f.push('ohne „'+soll+'“');
+    if(r.h3.includes(r.teil==='N'?'Kernaussage':'Auf einen Blick'))f.push('falscher Begriff');
+    if(r.kernS>6)f.push(`Kurzfassung ${r.kernS} Sätze`);
+    if(!r.graf&&!r.h.startsWith('p-'))f.push('keine Grafik');}
+  if(r.teil==='N'&&r.offTab>1)f.push(`${r.offTab} offene Tabellen`);
+  if(r.teil==='A'&&r.offTab>0)f.push(`${r.offTab} offene Tabellen`);
+  if(r.spez)f.push('„Spezialisten“');if(r.pfeil)f.push('Pfeil');if(r.teil==='N'&&r.muster)f.push('[Muster] sichtbar');if(r.teil==='N'&&r.bew)f.push(`${r.bew} Wertungen sichtbar`);
+  if(r.sumsOhne.length)f.push('Aufklapper ohne „Weitere Details“: '+r.sumsOhne.slice(0,3).join(' / '));
+  if(f.length)fehler.push(r.h+': '+f.join('; '));}
+const n=rows.filter(r=>r.teil==='N'), pr=n.filter(r=>r.h.startsWith('p-'));
+console.log('Seiten geprüft:',rows.length,'davon Produkte',pr.length);
+console.log('Produkte ohne „Auf einen Blick“:',pr.filter(r=>!r.h3.includes('Auf einen Blick')).length,' ohne Grafik:',pr.filter(r=>!r.graf).length);
+const kw=n.filter(r=>r.kernW).map(r=>r.kernW).sort((a,b)=>a-b);console.log('Kurzfassung Wörter Median',kw[kw.length>>1],'max',kw[kw.length-1]);
+console.log('Befunde:',fehler.length);console.log(fehler.slice(0,60).join('\n'));
+await b.close();})();

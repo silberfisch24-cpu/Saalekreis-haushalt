@@ -87,6 +87,8 @@
 | R-Q44 | Erwachsenenbildungsgesetz (EBG LSA) v. 25.03.2021 | § 1 i. d. F. ab 05.04.2024 | landesrecht, `jlr-NNLST0000411B` | 03.12.2026 |
 | R-Q45 | Landeswaldgesetz (LWaldG) v. 25.02.2016 | zuletzt geändert durch G v. 02.07.2024 (GVBl. LSA S. 196) | landesrecht, `jlr-NNLST0000420A` | 03.12.2026 |
 | R-Q46 | Landesjagdgesetz (LJagdG) v. 23.07.1991 | Änderungsstand auf der Seite nicht eindeutig | landesrecht, `jlr-NNLST0000410E` | 03.12.2026 |
+| R-Q47 | Verfassung des Landes Sachsen-Anhalt, Art. 87, 88 (GVBl. LSA 1992, 600) | Art. 87 und 88 laut Portal gültig ab 18.07.1992, ohne spätere Änderung | landesrecht, `jlr-NNLST0000411DNN00000000140`, `…141` (erst von T12 gelesen, von R am Wortlaut gegengelesen) | 04.12.2026 |
+| R-Q48 | Grundgesetz Art. 84 Abs. 1 Satz 7, Art. 85 Abs. 1 Satz 2, Art. 104a | aktuelle Fassung | `gesetze-im-internet.de/gg/art_84.html`, `art_104a.html` (von R gegengelesen); Art. 85 nur von T12 gelesen ◐ | 04.12.2026 |
 | R-Q13 | LVerfG LSA, Beschluss v. 24.08.2021 – LVG 21/14 (zitiert § 71 SchulG LSA auszugsweise) | – | `verfassungsgericht.sachsen-anhalt.de/…/LVerfG-LSA_20210824_21-14_Beschluss.pdf` (nur über Suchindex gelesen) | 03.12.2026 |
 
 Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Das KVG LSA wurde danach geändert (zuletzt 17.12.2025, R-Q14).
@@ -135,6 +137,38 @@ Regelfall gebunden, Abweichung nur in atypischen Fällen; der **Umfang** bleibt 
 gestaltbar. Rechtsanspruch mit Bedarfsprüfung im Einzelfall (z. B. § 27 SGB VIII) → Umfang durch den Einzelfallbedarf gebunden,
 nicht durch Haushaltsbeschluss. Unbestimmte Rechtsbegriffe („angemessen“, „ausreichend“, „erforderlich“) binden das Ob, setzen
 aber kein beziffertes Niveau; der Umfang gilt dann nach E-010 als gestaltbar.
+
+### 0.4 Konnexität: Verfassungsrahmen (R-Q47, R-Q48; Anlass T12)
+
+**Fakt (Wortlaut ✔):**
+- Art. 87 Abs. 2 Verf LSA: Die Kommunen sind „berechtigt und im Rahmen ihrer Leistungsfähigkeit verpflichtet, in ihrem Gebiet
+  alle öffentlichen Aufgaben selbständig wahrzunehmen“, soweit nicht Gesetze sie anderen Stellen übertragen.
+- Art. 87 Abs. 3: „Den Kommunen können durch Gesetz Pflichtaufgaben zur Erfüllung in eigener Verantwortung zugewiesen und
+  staatliche Aufgaben zur Erfüllung nach Weisung übertragen werden. Dabei ist gleichzeitig die Deckung der Kosten zu regeln. Führt
+  die Aufgabenwahrnehmung zu einer Mehrbelastung der Kommunen, ist ein angemessener Ausgleich zu schaffen.“
+- Art. 88 Abs. 1: „Das Land sorgt dafür, daß die Kommunen über Finanzmittel verfügen, die zur angemessenen Erfüllung ihrer
+  Aufgaben erforderlich sind.“ Abs. 2: Finanzkraftausgleich „auf Grund eines Gesetzes“.
+- Art. 84 Abs. 1 Satz 7 GG: „Durch Bundesgesetz dürfen Gemeinden und Gemeindeverbänden Aufgaben nicht übertragen werden.“
+  Art. 104a Abs. 1, 3, 5 GG: Trennungsprinzip; Bundesbeteiligung an Geldleistungen; bei den Kosten der Unterkunft (SGB II)
+  Bundesauftragsverwaltung erst ab drei Vierteln Bundesanteil; Verwaltungsausgaben trägt, wer die Behörde unterhält.
+- FAG ✔ (R-Q02, S. 3–4): Auftragskostenpauschale für den übertragenen Wirkungskreis, Landkreise 280.473.100 € (2024),
+  287.780.400 € (2025), 295.290.400 € (2026), Verteilung nach Einwohnern (§ 4). Für Jahre nach 2026 ist die Ausstattung
+  „rechtzeitig zu ermitteln und anzupassen“; Maßstab sind „die notwendigen kommunalen Aufgaben bei effizienter Aufgabenerfüllung“
+  (§ 2 Abs. 3).
+
+**Einstufung R:**
+- Art. 87 Abs. 3 Verf LSA gilt für beide Arten zugewiesener Aufgaben: Pflichtaufgaben im eigenen Wirkungskreis **und**
+  übertragene Aufgaben. Satz 2 verlangt eine Kostenregel im zuweisenden Gesetz, Satz 3 bei Mehrbelastung einen **angemessenen**,
+  nicht zwingend vollen Ausgleich. Freiwillige Aufgaben fallen nicht darunter.
+- Weil der Bund seit der Föderalismusreform 2006 Kommunen keine Aufgaben mehr übertragen darf (Art. 84 Abs. 1 Satz 7 GG), richtet
+  sich ein Ausgleichsanspruch für neue oder geänderte Aufgaben an das Land, soweit dieses die Aufgabe durch Landesgesetz zuweist
+  (AG SGB XII, Grundsicherungsgesetz LSA, KJHG-LSA, AufnG, FamBeFöG). Zuweisungen aus Bundesrecht vor 2006 gelten fort
+  (Art. 125a GG ○, nicht am Wortlaut geprüft); ob und wann die LSA-Ausführungsgesetze sie in Landeszuweisungen überführt haben,
+  ist je Gesetz zu prüfen.
+- Heranziehung (Hilfe zur Pflege, Eingliederungshilfe): Der Kreis handelt im Namen des Landes (§ 6 AG SGB XII, § 2 AG SGB IX);
+  das ist weder eigener noch übertragener Wirkungskreis des Kreises. Eine Kostenregel dafür fehlt in beiden Ausführungsgesetzen
+  (Wortsuche ohne Treffer). Ob sie anderswo steht (FAG, Verordnung), ist ○.
+- Offen ○: Rechtsprechung des LVerfG LSA zu Art. 87 Abs. 3 und Art. 88 (P-R09, erweitert).
 
 ---
 
@@ -585,7 +619,7 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 | P-R06 | ÖPNVG LSA ✔ erledigt (R-Q22) | – |
 | P-R07 | AG SGB XII, AG SGB IX, Grundsicherungsgesetz, AufnG ✔ erledigt (R-Q23 bis R-Q26). Offen: Kostentragung bei Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) | landesrecht / HH-Plan |
 | P-R08 | BrSchG, RettDG, KatSG, GDG, StrG, AbfG ✔ erledigt (R-Q27 bis R-Q32). PsychKG, DenkmSchG, SOG, AllgZustVO-Kom, BauO, NatSchG, WG ✔ erledigt (R-Q33 bis R-Q42). LWaldG, LJagdG ✔ (R-Q45, R-Q46) | landesrecht |
-| P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
+| P-R09 | Rechtsprechung LVerfG LSA zur Kreisumlage (Urteile v. 21.01.2025, Dateien 23-05, 23-06) und zu Art. 87 Abs. 3, Art. 88 Verf LSA (Konnexität, T12); Art. 125a GG am Wortlaut – nur falls für Analysen nötig | mf.sachsen-anhalt.de (erreichbar) |
 | P-R10 | Erlasse der Kommunalaufsicht zu freiwilligen Leistungen bei Konsolidierung | MI LSA / LVwA |
 | P-R11 | KomHVO § 21 Abs. 2 erledigt (Mittel müssen „für ihren Zweck rechtzeitig verfügbar“ sein); offen: § 47 Nr. 9. Für 2027 ohne Bedeutung, weil § 98 Abs. 3 Nr. 2 erst ab 2028 gilt | landesrecht |
 | P-R12 | KomHVO §§ 1, 6, 22–24 erledigt (5.3). Offen: verbindliches Muster der Rücklagenübersicht (Verwaltungsvorschrift) | landesrecht |

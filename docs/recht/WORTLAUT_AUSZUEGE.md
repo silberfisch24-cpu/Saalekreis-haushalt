@@ -504,3 +504,30 @@ Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000410E`, abgeruf
 - § 38 Abs. 1: „Die Aufgaben der Jagdbehörde und der zuständigen Behörde im Sinne des Bundesjagdgesetzes nehmen die Landkreise und kreisfreien Städte als Aufgabe des übertragenen Wirkungskreises wahr.“
 - § 48a: Für Eigenjagdbezirke von Land und Bund, die durch deren Forstbetriebe verwaltet werden, „erhalten die Landkreise und kreisfreien Städte ab dem Jahr 2011 jährlich 25 Euro je Eigenjagdbezirk“.
 
+
+---
+
+## R-Q47 · Verfassung des Landes Sachsen-Anhalt, Art. 87 und 88 (GVBl. LSA 1992, 600), gültig ab 18.07.1992
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000411DNN00000000140` und `…141`, abgerufen 04.12.2026.
+
+**Art. 87** (1) Die Kommunen (Gemeinden und Landkreise) und die Gemeindeverbände verwalten ihre Angelegenheiten im Rahmen der Gesetze
+in eigener Verantwortung. (2) Die Kommunen sind berechtigt und im Rahmen ihrer Leistungsfähigkeit verpflichtet, in ihrem Gebiet alle
+öffentlichen Aufgaben selbständig wahrzunehmen, soweit nicht bestimmte Aufgaben im öffentlichen Interesse durch Gesetz anderen Stellen
+übertragen sind. (3) Den Kommunen können durch Gesetz Pflichtaufgaben zur Erfüllung in eigener Verantwortung zugewiesen und staatliche
+Aufgaben zur Erfüllung nach Weisung übertragen werden. Dabei ist gleichzeitig die Deckung der Kosten zu regeln. Führt die
+Aufgabenwahrnehmung zu einer Mehrbelastung der Kommunen, ist ein angemessener Ausgleich zu schaffen. (4) Das Land sichert durch seine
+Aufsicht, daß die Gesetze beachtet und die nach Absatz 3 übertragenen Aufgaben weisungsgemäß ausgeführt werden. […]
+
+**Art. 88** (1) Das Land sorgt dafür, daß die Kommunen über Finanzmittel verfügen, die zur angemessenen Erfüllung ihrer Aufgaben
+erforderlich sind. (2) Die unterschiedliche Finanzkraft der Kommunen ist auf Grund eines Gesetzes angemessen auszugleichen. Bei
+besonderen Zuweisungen des Landes an leistungsschwache Kommunen oder bei der Bereitstellung sonstiger Fördermittel ist das
+Selbstverwaltungsrecht zu wahren. (3) Die Kommunen haben nach Maßgabe der Gesetze das Recht, eigene Steuern und Abgaben zu erheben.
+
+## R-Q48 · Grundgesetz (Auszüge), abgerufen 04.12.2026
+Quelle: `gesetze-im-internet.de/gg/art_84.html`, `art_104a.html`.
+
+- Art. 84 Abs. 1 Satz 7: „Durch Bundesgesetz dürfen Gemeinden und Gemeindeverbänden Aufgaben nicht übertragen werden.“
+- Art. 104a Abs. 3 Satz 3: „Bei der Gewährung von Leistungen für Unterkunft und Heizung auf dem Gebiet der Grundsicherung für
+  Arbeitsuchende wird das Gesetz im Auftrage des Bundes ausgeführt, wenn der Bund drei Viertel der Ausgaben oder mehr trägt.“
+- Art. 104a Abs. 5 Satz 1: „Der Bund und die Länder tragen die bei ihren Behörden entstehenden Verwaltungsausgaben und haften im
+  Verhältnis zueinander für eine ordnungsmäßige Verwaltung.“

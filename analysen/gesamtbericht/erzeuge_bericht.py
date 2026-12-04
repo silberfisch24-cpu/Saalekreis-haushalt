@@ -786,6 +786,9 @@ def muster_vorjahr(D, MP):
         a25, i25 = V.p(p, 25, Y_IST), D.p(p, 25, Y_IST)
         a27 = D.p(p, 25, Y)
         st = vj_beleg(D, [V.ps_(p)])
+        # eigene Seite (HH Planjahr) an den Grundsatz hängen, bevor Vorjahresbelege folgen (sonst steht sie hinter HH2025_T1 …)
+        m["satz"] = m["satz"][:-1] + f" (S. {m['seite']})."
+        m["beleg_im_satz"] = True
         if relevant(i25 - a25, a25) and (a25 < i25) == (a27 < i25) and abs(i25 - a25) >= 0.2 * abs(i25 - a27):
             m["planist"] = "wiederholt"
             V2, J0 = D.V2, V.Y_IST
@@ -1184,8 +1187,9 @@ def mengen_text(D, prods, subjekt, seiten_kern, MP, hist=None):
             m = sorted(ms, key=lambda m: (MUSTER_RANG.get(m["muster"], 9), -abs(m["betrag_eur"])))[0]
             sz = m["satz"][:-1]
             rz = " [R]" if sz.endswith(" [R]") else ""
-            saetze.append(f"Auffällig [Muster] bei {pname(D, m['schluessel'].split('.')[0])}: {sz[:len(sz) - len(rz)]} "
-                          f"(S. {m['seite']}){rz}.")
+            bel = "" if m.get("beleg_im_satz") else f" (S. {m['seite']})"
+            saetze.append(f"Auffällig [Muster] bei {pname(D, m['schluessel'].split('.')[0])}: {sz[:len(sz) - len(rz)]}"
+                          f"{bel}{rz}.")
     return " ".join(saetze), e
 
 
@@ -2037,7 +2041,14 @@ def bericht(D, tb, pruef_ok):
                       f"{min(len(je), MAX_MUSTER_JE_TH)}; alle in `out/auffaelligkeiten.csv`):", ""]
             for schl, lst in list(je.items())[:MAX_MUSTER_JE_TH]:
                 m = lst[0]
-                T.append(f"- *{m['muster']}* bei {pname(D, schl.split('.')[0])}: {m['satz'][:-1]} (S. {m['seite']}).")
+                dok_m = m.get("dokument_id") or D.dok
+                if m.get("beleg_im_satz"):
+                    bel_m = ""
+                elif dok_m == D.dok:
+                    bel_m = f" (S. {m['seite']})"
+                else:   # Vorjahresmuster: Seite gehört zum Vorjahresplan; nur anhängen, wenn der Satz sie nicht schon nennt
+                    bel_m = "" if f"{dok_m} S. {m['seite']}" in m["satz"] else f" ({dok_m} S. {m['seite']})"
+                T.append(f"- *{m['muster']}* bei {pname(D, schl.split('.')[0])}: {m['satz'][:-1]}{bel_m}.")
         if kz in TH_VERWEIS:
             T += ["", f"Vertiefung: {TH_VERWEIS[kz]}"]
         T.append("")
@@ -2269,6 +2280,13 @@ def main():
     ok &= ok_vj
     prot += prot_vj
     md, MP, prod_rows, atlas = bericht(D, tb, ok)
+    # Seitenangaben ohne Dokumentkennung gelten für den Plan selbst: keine darf hinter dessen letzter Seite liegen (Hinweis P, 61211)
+    s_max = max(sx for d_, sx in D.seiten if d_ == D.dok)
+    ohne = re.sub(r"HH20\d\d_T\d+ S\. [0-9–, ]+", "", md)
+    zu_gross = sorted({int(z) for g in re.findall(r"S\. ([0-9][0-9–, ]*)", ohne) for z in re.findall(r"\b\d{1,4}\b", g)
+                       if int(z) > s_max})
+    prot.append(("OK " if not zu_gross else "FEHLER ") + f"Seitenangaben ohne Dokumentkennung ≤ {s_max} ({D.dok})"
+                + (f": {zu_gross}" if zu_gross else ""))
     OUT.mkdir(exist_ok=True)
     (HIER / f"BERICHT_HH{a.planjahr}.md").write_text(md + "\n", encoding="utf-8")
     with open(OUT / "auffaelligkeiten.csv", "w", newline="", encoding="utf-8") as f:

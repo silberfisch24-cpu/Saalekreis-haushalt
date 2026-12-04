@@ -87,3 +87,9 @@ Relevanz und Musterprüfungen nach E-011. Reproduzierbar aus der DB (Skript + Te
 
 ### 04.12.2026 – Mustervorlage: Verweisregel für den Atlas
 - Auf Bitte von T2 (Atlas zeigt .md-Berichte als eigene Seiten, PR #131): Abschnitt „Verweise auf andere Berichte“ in MUSTERVORLAGE_ANALYSETEXT.md. Relative .md-Links, keine github.com-Adressen, Beleg ist Dokument + Seite. Bestehende Texte unverändert.
+
+### 04.12.2026 – Seitenangaben ohne Dokumentkennung (Befund P aus #152)
+- Vorjahresmuster (Plan-Ist-Abweichung, Planverschiebung) bekamen in der Auffälligkeitenliste eine angehängte „(S. n)“ ohne Kennung, die zur Seite im HH 2026/2025 gehörte (61211: „HH2026_T1 S. 771) (S. 771)“, 41441 analog). Jetzt entfällt sie, wenn der Satz sie schon nennt, sonst mit Kennung.
+- „Plan weit vom Ist“: Die eigene Seite (HH 2027) stand hinter den Vorjahresbelegen („HH2025_T1 S. 328) (S. 325)“, 15 Stellen). Sie steht jetzt direkt am Grundsatz.
+- Neue Prüfung in pruefungen.txt: keine Seitenangabe ohne Kennung hinter der letzten Seite von HH2027_T1 (770). Gegenprobe: alte Fassung hätte 771 gemeldet.
+- Nur Belegstellen verschoben/entfernt, Text sonst identisch (Diff ohne Seitenangaben leer).

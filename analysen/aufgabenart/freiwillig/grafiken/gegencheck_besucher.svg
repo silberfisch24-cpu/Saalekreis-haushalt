@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="446" viewBox="0 0 720 446" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Gemeldete und aus Eintritt geschätzte Besucher">
+<style>
+  .t{fill:#1f2328}.m{fill:#59636e}.g{stroke:#d0d7de}.ist{fill:#6e7781}.band{fill:#0f766e;opacity:.35}
+  .bandrand{stroke:#0f766e;stroke-width:1.5}
+  @media (prefers-color-scheme: dark){.t{fill:#e6edf3}.m{fill:#9198a1}.g{stroke:#3d444d}.ist{fill:#9198a1}
+  .band{fill:#2dd4bf}.bandrand{stroke:#2dd4bf}}
+</style>
+<text class="t" x="16" y="24" font-size="16" font-weight="bold">Passen Besucherzahl und Eintrittserlös zusammen?</text>
+<text class="m" x="16" y="42" font-size="12">grauer Balken: gemeldete Besucher (Ist laut Plan) · grünes Band: zahlende Besucher, geschätzt aus dem Erlös [R]</text>
+<text class="m" x="16" y="57" font-size="12">Jedes Objekt mit eigener Skala. Kinder bis 18 zahlen keinen Eintritt und fehlen im Band.</text>
+<text class="t" x="16" y="82" font-size="13" font-weight="bold">Burg Querfurt</text>
+<text class="m" x="100" y="102" font-size="11" text-anchor="end">Ist 2023</text>
+<rect class="ist" x="110" y="91" width="180.3" height="8"/>
+<rect class="band" x="186.7" y="101" width="76.7" height="8"/>
+<line class="bandrand" x1="186.7" x2="186.7" y1="101" y2="109"/>
+<line class="bandrand" x1="263.5" x2="263.5" y1="101" y2="109"/>
+<text class="t" x="510" y="99" font-size="10.5">24.515 gemeldet</text>
+<text class="t" x="510" y="110" font-size="10.5">10.433–20.866 zahlend</text>
+<text class="m" x="100" y="128" font-size="11" text-anchor="end">Ist 2024</text>
+<rect class="ist" x="110" y="117" width="328.8" height="8"/>
+<rect class="band" x="202.1" y="127" width="92.1" height="8"/>
+<line class="bandrand" x1="202.1" x2="202.1" y1="127" y2="135"/>
+<line class="bandrand" x1="294.3" x2="294.3" y1="127" y2="135"/>
+<text class="t" x="510" y="125" font-size="10.5">44.699 gemeldet</text>
+<text class="t" x="510" y="136" font-size="10.5">12.524–25.048 zahlend</text>
+<text class="m" x="100" y="154" font-size="11" text-anchor="end">Ist 2025</text>
+<rect class="ist" x="110" y="143" width="351.9" height="8"/>
+<rect class="band" x="205.9" y="153" width="95.9" height="8"/>
+<line class="bandrand" x1="205.9" x2="205.9" y1="153" y2="161"/>
+<line class="bandrand" x1="301.7" x2="301.7" y1="153" y2="161"/>
+<text class="t" x="510" y="151" font-size="10.5">47.830 gemeldet</text>
+<text class="t" x="510" y="162" font-size="10.5">13.033–26.065 zahlend</text>
+<text class="t" x="16" y="194" font-size="13" font-weight="bold">Museum Schloss Merseburg</text>
+<text class="m" x="100" y="214" font-size="11" text-anchor="end">Ist 2023</text>
+<rect class="ist" x="110" y="203" width="293.4" height="8"/>
+<rect class="band" x="245.4" y="213" width="135.4" height="8"/>
+<line class="bandrand" x1="245.4" x2="245.4" y1="213" y2="221"/>
+<line class="bandrand" x1="380.8" x2="380.8" y1="213" y2="221"/>
+<text class="t" x="510" y="211" font-size="10.5">13.587 gemeldet</text>
+<text class="t" x="510" y="222" font-size="10.5">6.270–12.540 zahlend</text>
+<text class="m" x="100" y="240" font-size="11" text-anchor="end">Ist 2024</text>
+<rect class="ist" x="110" y="229" width="297.1" height="8"/>
+<rect class="band" x="285.9" y="239" width="175.9" height="8"/>
+<line class="bandrand" x1="285.9" x2="285.9" y1="239" y2="247"/>
+<line class="bandrand" x1="461.9" x2="461.9" y1="239" y2="247"/>
+<text class="t" x="510" y="237" font-size="10.5">13.759 gemeldet</text>
+<text class="t" x="510" y="248" font-size="10.5">8.147–16.294 zahlend</text>
+<text class="m" x="100" y="266" font-size="11" text-anchor="end">Ist 2025</text>
+<rect class="ist" x="110" y="255" width="261.5" height="8"/>
+<rect class="band" x="278.9" y="265" width="168.9" height="8"/>
+<line class="bandrand" x1="278.9" x2="278.9" y1="265" y2="273"/>
+<line class="bandrand" x1="447.8" x2="447.8" y1="265" y2="273"/>
+<text class="t" x="510" y="263" font-size="10.5">12.110 gemeldet</text>
+<text class="t" x="510" y="274" font-size="10.5">7.822–15.644 zahlend</text>
+<text class="t" x="16" y="306" font-size="13" font-weight="bold">Kreisbauernmuseum</text>
+<text class="m" x="100" y="326" font-size="11" text-anchor="end">Ist 2023</text>
+<rect class="ist" x="110" y="315" width="74.0" height="8"/>
+<rect class="band" x="163.6" y="325" width="107.1" height="8"/>
+<line class="bandrand" x1="163.6" x2="163.6" y1="325" y2="333"/>
+<line class="bandrand" x1="270.7" x2="270.7" y1="325" y2="333"/>
+<text class="t" x="510" y="323" font-size="10.5">1.541 gemeldet</text>
+<text class="t" x="510" y="334" font-size="10.5">1.116–3.348 zahlend</text>
+<text class="m" x="100" y="352" font-size="11" text-anchor="end">Ist 2024</text>
+<rect class="ist" x="110" y="341" width="126.4" height="8"/>
+<rect class="band" x="167.9" y="351" width="115.8" height="8"/>
+<line class="bandrand" x1="167.9" x2="167.9" y1="351" y2="359"/>
+<line class="bandrand" x1="283.7" x2="283.7" y1="351" y2="359"/>
+<text class="t" x="510" y="349" font-size="10.5">2.635 gemeldet</text>
+<text class="t" x="510" y="360" font-size="10.5">1.206–3.619 zahlend</text>
+<text class="m" x="100" y="378" font-size="11" text-anchor="end">Ist 2025</text>
+<rect class="ist" x="110" y="367" width="73.4" height="8"/>
+<rect class="band" x="227.3" y="377" width="234.6" height="8"/>
+<line class="bandrand" x1="227.3" x2="227.3" y1="377" y2="385"/>
+<line class="bandrand" x1="461.9" x2="461.9" y1="377" y2="385"/>
+<text class="t" x="510" y="375" font-size="10.5">1.529 gemeldet</text>
+<text class="t" x="510" y="386" font-size="10.5">2.444–7.332 zahlend</text>
+<text class="m" x="16" y="422" font-size="10">Erlös: Konto 446102; Besucher: Zeile „Grundzahlen“. HH2025_T1, HH2026_T1, HH2027_T1, Seiten in der Tabelle.</text>
+<text class="m" x="16" y="436" font-size="10">Preise: Burg 3–6 EUR, Museum Merseburg 3–6 EUR, Bauernmuseum 2–6 EUR (Recherche 04.12.2026). [R]</text>
+</svg>

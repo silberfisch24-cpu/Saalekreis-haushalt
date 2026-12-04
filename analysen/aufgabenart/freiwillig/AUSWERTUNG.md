@@ -596,6 +596,47 @@ das Fürstenhaus saniert wird (S. 98) [R]. Das Kreisbauernmuseum liegt mit 107 b
   andere Jahre und eine andere Abgrenzung; sie zeigen nur die Größenordnung. Öffentliche Besucherzahlen der Burg Querfurt
   für 2024 fanden sich nicht.
 
+**Gegencheck Besucher über den Eintritt [R]**
+
+Teilt man die Erlöse auf Konto 446102 („Sonstige privatrechtliche Leistungsentgelte“, hier als Eintritt eingestuft [E])
+durch den Eintrittspreis, erhält man die Zahl zahlender Besucher. Preise laut Recherche am 04.12.2026: Burg Querfurt 6 EUR,
+ermäßigt 4 EUR, Kinder bis 18 frei, Burghof frei ([burg-querfurt.de](http://www.burg-querfurt.de/de/eintrittspreise.html);
+ältere Seite 5 und 3 EUR); Museum Merseburg 6 und 4 EUR, Kinder frei (nur Drittseiten, z. B.
+[tourispo.de](https://tourispo.de/schloss-burg/merseburger-schloss_preise-und-oeffnungszeiten.html)); Kreisbauernmuseum
+ohne belastbaren Preis (eine Bewertung nennt 2 EUR). Gerechnet wird deshalb mit Spannen: 3 bis 6 EUR, beim Bauernmuseum 2
+bis 6 EUR. Kinder fehlen in der Schätzung.
+
+- *Burg Querfurt:* 2025 bezahlten 13.033 bis 26.065 Menschen Eintritt, gemeldet sind 47.830 Besucher (27 bis 54 %). Der
+  Abstand wächst seit 2024, als die gemeldeten Besucher um 82 % stiegen, der Erlös aber nur um 20 % [R]. Für Veranstaltungen
+  gibt es das Konto 446111 „Leistungsentgelte – Eintritt Veranstaltungen“; dort stehen im Ist 2024 und 2025 jeweils 0 EUR
+  (HH2026_T1 S. 518, S. 502). Erlöse in ähnlicher Größe stehen stattdessen auf 446110 „Sonstige privatrechtliche
+  Leistungsentgelte“: 3.862 EUR (2023), 26.266 EUR (2024), 31.241 EUR (2025), Plan 2027 72.000 EUR (HH2025_T1 S. 517,
+  HH2026_T1 S. 518, S. 502) [E: wahrscheinlich Veranstaltungen].
+- *Museum Schloss Merseburg:* Erlös und gemeldete Besucher passen zusammen (2025: 7.822 bis 15.644 Zahlende bei 12.110
+  gemeldeten Besuchern) [R].
+- *Kreisbauernmuseum:* 2025 reicht der Erlös selbst beim Höchstpreis von 6 EUR für 2.444 Zahlende, gemeldet sind 1.529
+  Besucher; je gemeldetem Besucher kamen 9,59 EUR herein [R]. Besucherzahl oder Kontierung stimmen nicht.
+- *Museum Petersberg, Goethe-Theater:* Der Landkreis zahlt nur einen Zuschuss; Besucher und Erlöse stehen nicht im Plan.
+
+→ Fragen an die Verwaltung: Wie werden Besucher gezählt (Museum, Burghof, Veranstaltungen)? Auf welchem Konto stehen die
+Veranstaltungserlöse? Gibt es eine Entgeltordnung mit den Preisen je Jahr? Bewertung und Folgen: [`MAIN_FINDING_KULTUR.md`](MAIN_FINDING_KULTUR.md).
+
+![Gemeldete Besucher und aus dem Eintrittserlös geschätzte zahlende Besucher, Ist 2023–2025](grafiken/gegencheck_besucher.svg)
+
+<!-- GEGENCHECK:START -->
+| Objekt | Jahr | Besucher gemeldet | Erlös 446102 | Preisspanne | zahlende Besucher [R] | Anteil an gemeldeten [R] | Erlös je gemeldetem Besucher [R] | Belege (Besucher; Erlös) |
+|---|---|---:|---:|---|---:|---:|---:|---|
+| Burg Querfurt | Ist 2023 | 24.515 | 62.598 EUR | 3–6 EUR | 10.433–20.866 | 43–85 % | 2,55 EUR | HH2025_T1 S. 516; HH2025_T1 S. 517 |
+| Burg Querfurt | Ist 2024 | 44.699 | 75.143 EUR | 3–6 EUR | 12.524–25.048 | 28–56 % | 1,68 EUR | HH2026_T1 S. 517; HH2026_T1 S. 518 |
+| Burg Querfurt | Ist 2025 | 47.830 | 78.195 EUR | 3–6 EUR | 13.033–26.065 | 27–54 % | 1,63 EUR | HH2027_T1 S. 501; HH2027_T1 S. 502 |
+| Museum Schloss Merseburg | Ist 2023 | 13.587 | 37.619 EUR | 3–6 EUR | 6.270–12.540 | 46–92 % | 2,77 EUR | HH2025_T1 S. 512; HH2025_T1 S. 513 |
+| Museum Schloss Merseburg | Ist 2024 | 13.759 | 48.883 EUR | 3–6 EUR | 8.147–16.294 | 59–118 % | 3,55 EUR | HH2026_T1 S. 514; HH2026_T1 S. 515 |
+| Museum Schloss Merseburg | Ist 2025 | 12.110 | 46.932 EUR | 3–6 EUR | 7.822–15.644 | 65–129 % | 3,88 EUR | HH2027_T1 S. 497; HH2027_T1 S. 498 |
+| Kreisbauernmuseum | Ist 2023 | 1.541 | 6.696 EUR | 2–6 EUR | 1.116–3.348 | 72–217 % | 4,35 EUR | HH2025_T1 S. 520; HH2025_T1 S. 521 |
+| Kreisbauernmuseum | Ist 2024 | 2.635 | 7.238 EUR | 2–6 EUR | 1.206–3.619 | 46–137 % | 2,75 EUR | HH2026_T1 S. 521; HH2026_T1 S. 522 |
+| Kreisbauernmuseum | Ist 2025 | 1.529 | 14.665 EUR | 2–6 EUR | 2.444–7.332 | 160–480 % | 9,59 EUR | HH2027_T1 S. 505; HH2027_T1 S. 506 |
+<!-- GEGENCHECK:END -->
+
 **Musikschulen (je Schüler)**
 
 Ein Musikschüler kostet den Landkreis immer mehr, obwohl die Schülerzahl fast gleich bleibt. In Merseburg stieg der
@@ -796,5 +837,6 @@ python3 -I analysen/aufgabenart/freiwillig/erzeuge_kultur_detail.py   # Burg/Kul
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_normierung.py      # Zuschuss je Besucher/Nutzer
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_gesamtuebersicht.py # Gesamtübersicht 2023–2030 + Grafiken (nach Normierung)
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_je_nutzer.py         # Kosten je Nutzer 2023–2027 + Grafik (nach Normierung)
+python3 -I analysen/aufgabenart/freiwillig/erzeuge_gegencheck.py        # Gegencheck Besucher über Eintrittserlöse + Grafik
 python3 -I analysen/aufgabenart/verteilung/erzeuge_verteilung.py      # Verteilung auf die Gemeinden
 ```

@@ -160,3 +160,9 @@
 - 04.12. (Christian 14:46): Sammelgrafik ersetzt durch je Objekt eine Grafik `grafiken/je_nutzer_<produkt>.svg`
   (links Nutzer, rechts Kosten je Nutzer, gestrichelt ohne Gebäudeunterhalt 521100/521101, der ab 2027 in 11171 steht).
   Burg je Besucher ohne Gebäudeunterhalt 51,40 → 34,46 EUR (−33 %) statt 54,59 → 34,46 EUR (−37 %).
+
+## Gegencheck Besucher und Main Finding Kultur (04.12.2026, Christian 14:49/14:53)
+- `erzeuge_gegencheck.py`: Erlös 446102 ÷ Eintrittspreis (Spanne 3–6 EUR, Bauernmuseum 2–6 EUR, Recherche 04.12.) gegen
+  gemeldete Besucher Ist 2023–2025; Grafik `grafiken/gegencheck_besucher.svg`, Tabelle in AUSWERTUNG 2.8 (Marker GEGENCHECK).
+- `MAIN_FINDING_KULTUR.md`: fünf Befunde Burg/Museen (Zählung, Eintritt 27–54 %, Konto 446111 = 0, Gebäudeunterhalt nach
+  11171, Bauernmuseum-Erlös zu hoch). Platz im Atlas klärt Koordinator mit Christian; T2 baut vorerst Block oben auf #freiwillig.

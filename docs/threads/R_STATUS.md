@@ -23,6 +23,8 @@
   aktualisiert, Kernsätze in `docs/recht/WORTLAUT_AUSZUEGE.md`. P-R03, P-R05 bis P-R08 weitgehend erledigt.
 - Nachtrag 3 (R-Q33 bis R-Q42): PsychKG, DenkmSchG, SOG, FamBeFöG (mit UVG), AllgZustVO-Kom, Schulentwicklungsplanung,
   Gastschulbeitrags-VO, BauO, NatSchG, WG. Neue Abgleichpunkte A-11 bis A-15 in 06.
+- 04.12.2026: Musikschulen (Anlass T14) R-Q49 bis R-Q56: SGB IV §§ 7, 127, BSG Herrenberg, Musikschul-VO, OVG LSA
+  1 L 124/19, beide StK-Richtlinien, KulturFöG, TzBfG § 14. Ergänzung in B.7.
 - 04.12.2026: Konnexität (Anlass T12, PR #175) übernommen: R-Q47 Verf LSA Art. 87, 88 am Wortlaut gegengelesen, R-Q48 GG
   Art. 84, 104a gegengelesen; FAG § 2 Abs. 3, § 4 gegengelesen. Neuer Abschnitt 0.4 in 06.
 - Nachtrag 4 (R-Q43 bis R-Q46): Musikschulgesetz, EBG, LWaldG, LJagdG; A-16, A-17 in 06.

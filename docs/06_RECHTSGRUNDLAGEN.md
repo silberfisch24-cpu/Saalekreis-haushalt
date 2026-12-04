@@ -89,6 +89,14 @@
 | R-Q46 | Landesjagdgesetz (LJagdG) v. 23.07.1991 | Änderungsstand auf der Seite nicht eindeutig | landesrecht, `jlr-NNLST0000410E` | 03.12.2026 |
 | R-Q47 | Verfassung des Landes Sachsen-Anhalt, Art. 87, 88 (GVBl. LSA 1992, 600) | Art. 87 und 88 laut Portal gültig ab 18.07.1992, ohne spätere Änderung | landesrecht, `jlr-NNLST0000411DNN00000000140`, `…141` (erst von T12 gelesen, von R am Wortlaut gegengelesen) | 04.12.2026 |
 | R-Q48 | Grundgesetz Art. 84 Abs. 1 Satz 7, Art. 85 Abs. 1 Satz 2, Art. 104a | aktuelle Fassung | `gesetze-im-internet.de/gg/art_84.html`, `art_104a.html` (von R gegengelesen); Art. 85 nur von T12 gelesen ◐ | 04.12.2026 |
+| R-Q49 | SGB IV § 7 Abs. 1, § 127 (Übergangsregelung Lehrtätigkeiten) | § 127 i. d. F. Art. 3 des Dreizehnten Gesetzes zur Änderung des SGB II und anderer Gesetze v. 16.04.2026, BGBl. 2026 I Nr. 107, m. W. v. 23.04.2026 (Fundstelle über buzer.de ◐; BGBl-PDF aus der Cloud gesperrt) | `gesetze-im-internet.de/sgb_4/__7.html`, `__127.html` | 04.12.2026 |
+| R-Q50 | BSG, Urt. v. 28.06.2022 – B 12 R 3/20 R („Herrenberg“) | Leitsätze | `bsg.bund.de/SharedDocs/Entscheidungen/DE/2022/2022_06_28_B_12_R_03_20_R.html` | 04.12.2026 |
+| R-Q51 | Verordnung zur Förderung der Musikschulen v. 19.03.2013 (GVBl. LSA 2013, 130) | in Kraft mit Wirkung vom 01.01.2013 | landesrecht, `jlr-NNLST000044E2` | 04.12.2026 |
+| R-Q52 | OVG LSA, Urt. v. 24.11.2022 – 1 L 124/19 (parallel 1 L 125/19, 1 L 126/19) | Leitsätze | landesrecht, `NJRE001524057` | 04.12.2026 |
+| R-Q53 | Musikschulrichtlinie LSA, Erl. StK v. 01.02.2024 – StK-62-57001, MBl. LSA 2024, 192 | gültig 19.03.2024 bis 30.06.2027 | landesrecht, `VVST-VVST000013277` | 04.12.2026 |
+| R-Q54 | Richtlinie Zusammenhangstätigkeiten Musikschulen, Erl. StK v. 26.09.2022 – StK-62-57300, MBl. LSA 2022, 525 | gültig 15.10.2022 bis 31.05.2027 | landesrecht, `VVST-VVST000012554` | 04.12.2026 |
+| R-Q55 | Kulturfördergesetz LSA (KulturFöG LSA) v. 17.06.2026 (GVBl. LSA 2026, 304) | gültig ab 01.07.2026 | landesrecht, `jlr-NNLST000040E5` | 04.12.2026 |
+| R-Q56 | TzBfG § 14 | aktuelle Fassung | `gesetze-im-internet.de/tzbfg/__14.html` | 04.12.2026 |
 | R-Q13 | LVerfG LSA, Beschluss v. 24.08.2021 – LVG 21/14 (zitiert § 71 SchulG LSA auszugsweise) | – | `verfassungsgericht.sachsen-anhalt.de/…/LVerfG-LSA_20210824_21-14_Beschluss.pdf` (nur über Suchindex gelesen) | 03.12.2026 |
 
 Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Das KVG LSA wurde danach geändert (zuletzt 17.12.2025, R-Q14).
@@ -421,6 +429,32 @@ ausdrücklichen Satz zum Wirkungskreis; wo er fehlt, steht ◐. Seit Nachtrag 4 
   Landesförderung 2026 und 2027 je 5.295.800 € an anerkannte Einrichtungen (§ 12). Einstufung R: „gehalten“ ist eine schwache
   Hinwirkungspflicht ohne Vorgabe zu Form oder Umfang; eine eigene Kreisvolkshochschule (27111) ist damit nicht vorgeschrieben,
   „freiwillig“ bleibt vertretbar, sollte aber den Hinweis auf § 1 Abs. 7 EBG tragen.
+- **Musikschulen, vertieft (Anlass T14, R-Q49 bis R-Q56):**
+  - *Kulturfördergesetz ✔:* Kommunen „nehmen die Aufgaben der Kulturförderung im Rahmen ihrer Selbstverwaltung in eigener
+    Verantwortung wahr“; Land und Kommunen „ergänzen sich“ (§ 1 Abs. 3 KulturFöG). Das Land fördert u. a. „die strukturelle
+    Verbesserung der Arbeitsbedingungen von Musikschulen“ (§ 14 Abs. 2 Nr. 2); die Musikschulförderung selbst „richtet sich nach“
+    dem MSG (§ 14 Abs. 3). Einstufung R: keine Pflichtaufgabe, keine Mindestquote; Kreismusikschule bleibt freiwillig.
+  - *Musikschul-VO ✔:* mindestens 120 Wochenstunden; „Der Träger soll dafür Sorge tragen, dass der überwiegende Anteil der
+    Wochenstunden durch festangestellte Lehrkräfte geleistet wird“ (§ 2 Abs. 4). **Aber:** OVG LSA, Urt. v. 24.11.2022 –
+    1 L 124/19 ✔ (Leitsatz 2): § 2 Abs. 4 Satz 2 findet im MSG „keine geeignete Ermächtigungsgrundlage“; die Festanstellung ist
+    „kein Merkmal der Qualifizierung“ (Leitsatz 1). Einstufung R: Als Fördervoraussetzung des Landes ist die Festanstellungsquote
+    damit nicht durchsetzbar.
+  - *Richtlinien ✔:* Musikschulrichtlinie (MBl. LSA 2024, 192): Projektförderung, Festbetrag, Land „kann bis zu 50 v. H. des
+    gesamten Unterrichtsvolumens“ fördern (Nr. 5.1); gilt bis **30.06.2027**. Richtlinie Zusammenhangstätigkeiten (MBl. LSA 2022,
+    525): nur bei mindestens 50 % Unterricht durch Festangestellte (Nr. 4.2), öffentliche Träger „müssen“ nach TVöD beschäftigen
+    (Nr. 4.3), Trägerzuschuss „darf nicht niedriger als die jeweilige Höhe des Finanzjahres 2021 sein“ (Nr. 4.4), bis 1.600 € je
+    Zeitstunde (Nr. 5.4); gilt bis **31.05.2027**. Nachfolgeregelungen am 04.12.2026 im Portal nicht gefunden ○.
+  - *Sozialversicherung ✔:* „Anhaltspunkte für eine Beschäftigung sind eine Tätigkeit nach Weisungen und eine Eingliederung in die
+    Arbeitsorganisation des Weisungsgebers“ (§ 7 Abs. 1 Satz 2 SGB IV). BSG B 12 R 3/20 R, Leitsatz 1: Versicherungspflicht von
+    Musikschul-Lehrkräften ist „nicht deshalb von vornherein ausgeschlossen, weil die Beteiligten erkennbar eine selbstständige
+    Tätigkeit vereinbaren wollten“. § 127 SGB IV: Versicherungspflicht erst ab **01.01.2028**, wenn beide Parteien bei
+    Vertragsschluss von Selbständigkeit ausgingen und die Lehrkraft zustimmt; ohne Feststellung bis 31.12.2027 keine Versicherungs-
+    und Beitragspflicht (Abs. 1).
+  - *Befristung ✔ (§ 14 TzBfG):* Ohne Sachgrund höchstens zwei Jahre, bis zu dreimal verlängerbar, nicht bei Vorbeschäftigung
+    beim selben Arbeitgeber (Abs. 2); Tarifverträge können abweichen. Einstufung R (Risikohinweis, keine Rechtsberatung): Eine
+    Befristung vom 01.04.2024 bis 31.12.2027 (45 Monate) überschreitet die zwei Jahre und trägt nur mit Sachgrund nach Abs. 1
+    (in Betracht: Nr. 1 vorübergehender Bedarf, Nr. 7 Haushaltsmittel für befristete Beschäftigung). Abweichende Regeln im TVöD,
+    Rechtsfolgen (§§ 16, 17 TzBfG) und BAG-Rechtsprechung zu Nr. 7 bei kommunalen Haushalten: ○, nicht geprüft.
 - Haushaltsrechtliche Bindung: Bei unausgeglichenem Haushalt verlangt das Konsolidierungskonzept Maßnahmen zum Ausgleich
   (§ 100 Abs. 3 KVG LSA ✔). Eine ausdrückliche Norm, die freiwillige Leistungen bei Defizit beschränkt, enthält das KVG LSA in der
   Lesefassung R-Q01 **nicht**; Erlasse der Kommunalaufsicht dazu ○.

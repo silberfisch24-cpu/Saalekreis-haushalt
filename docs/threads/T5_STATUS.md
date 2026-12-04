@@ -166,3 +166,11 @@
   gemeldete Besucher Ist 2023–2025; Grafik `grafiken/gegencheck_besucher.svg`, Tabelle in AUSWERTUNG 2.8 (Marker GEGENCHECK).
 - `MAIN_FINDING_KULTUR.md`: fünf Befunde Burg/Museen (Zählung, Eintritt 27–54 %, Konto 446111 = 0, Gebäudeunterhalt nach
   11171, Bauernmuseum-Erlös zu hoch). Platz im Atlas klärt Koordinator mit Christian; T2 baut vorerst Block oben auf #freiwillig.
+
+## Burg-Befund in Gesamtauswertung und Burg-Detail, Investitionen geprüft (04.12.2026, Christian 14:58)
+- `erzeuge_burg_befund.py`: `grafiken/burg_befund.svg` (Besucher gemeldet/zahlend, Gebäudeunterhalt 25212 2023–2027) und
+  `grafiken/gebaeudeunterhalt_verlagerung.svg` (521100+521101 Kulturprodukte vs. 11171, 2023–2028), `gebaeudeunterhalt.csv`.
+- AUSWERTUNG: Abschnitt 1 „Datenlage Kultur [R]“ mit zwei Grafiken; 2.1 „Kernaussage Befund [R]“ mit Grafik und
+  „Investitionen geprüft [R]“; Auf einen Blick Punkt 8 neu. MAIN_FINDING_KULTUR um Investitionen ergänzt.
+- Investitionen: Plan 2026–2030 vollständig (Anl. 3/4), Lücken: kein Ist je Maßnahme, Förderung Dicker Heinrich fehlt,
+  Eselstall/Zuwegung ohne Begründung auf 0, Scheune Bauernmuseum im Burg-Produkt, Fürstenhaus als Unterhaltung.

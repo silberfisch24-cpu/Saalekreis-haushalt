@@ -36,9 +36,10 @@
    (−5 %); für 2025 waren es 10,6 Mio. EUR gegen 8,8 Mio. EUR im Ist (−17 %) [R]. Am deutlichsten bleiben
    Volkshochschule, Wirtschaftsförderung, Tourismus und Öffentlichkeitsarbeit in beiden Jahren unter dem Ansatz
    (Abschnitt 2).
-8. **Je Besucher wird die Burg günstiger, das Museum Merseburg teurer.** Der Zuschussbedarf je Besucher sank auf der Burg
-   von 55 EUR (2023) auf 36 EUR (2025), im Museum Merseburg stieg er von 61 EUR auf 85 EUR [R]. Den Besuchersprung der Burg
-   2024 (+82 %) spiegeln die Eintrittsentgelte nur zu einem Teil wider (+20 %); das ist eine Frage an die Verwaltung.
+8. **Je gemeldetem Besucher wird die Burg günstiger, aber die Zählung trägt nicht.** Der Zuschussbedarf je Besucher sank
+   auf der Burg von 55 EUR (2023) auf 36 EUR (2025), im Museum Merseburg stieg er von 61 EUR auf 85 EUR [R]. Auf der Burg
+   zahlten 2025 nur 27 bis 54 % der gemeldeten Besucher Eintritt, je zahlendem Besucher lag der Bedarf bei 65 bis 131 EUR;
+   der Gebäudeunterhalt steht ab 2027 nicht mehr im Produkt (Abschnitt 1, 2.1 und 2.8) [R].
    Ein Musikschüler in Merseburg kostet 2027 laut Plan 1.491 EUR (Ist 2023: 1.072 EUR), ein VHS-Teilnehmer 102 EUR
    (Ist 2025: 64 EUR) (Abschnitt 1a und 2.8) [R].
 9. **Der Faktencheck bestätigt die meisten Aussagen der Verwaltung.** Zwei Aussagen widersprechen den Planzahlen
@@ -62,6 +63,18 @@ Werte je Objekt und Seite in der Tabelle unter „Weitere Details“.
 ![Zuschussbedarf je Jahr 2023–2030: freiwillige Produkte und alle 30 Objekte](grafiken/gesamt_jahre.svg)
 
 ![Veränderung des Zuschussbedarfs Ist 2023 → Plan 2027 je Objekt](grafiken/gesamt_veraenderung.svg)
+
+**Datenlage Kultur [R]:** Zwei Punkte verzerren die Zahlen der Kultureinrichtungen. Erstens wandert der Gebäudeunterhalt
+(Werterhaltung und Wartung) 2027 aus den Kulturprodukten ins Immobilienmanagement 11171: 2026 standen in den
+Kulturprodukten 273 TEUR, 2027 0 EUR; 11171 steigt von 668 TEUR auf 1.083 TEUR (S. 716). Der Rückgang der Kulturprodukte
+2027 ist damit zum Teil nur eine Umbuchung. Zweitens passen gemeldete Besucher und Eintrittserlöse nicht überall zusammen:
+Auf der Burg Querfurt zahlten 2025 nur 27 bis 54 % der gemeldeten Besucher Eintritt, beim Kreisbauernmuseum ist der Erlös
+höher, als die gemeldeten Besucher zahlen könnten; beim Museum Merseburg passt es (Abschnitt 2.8, Befund Burg/Museen in
+[`MAIN_FINDING_KULTUR.md`](MAIN_FINDING_KULTUR.md)).
+
+![Gebäudeunterhalt der Kulturprodukte und des Immobilienmanagements 2023–2028](grafiken/gebaeudeunterhalt_verlagerung.svg)
+
+![Gemeldete Besucher und aus dem Eintrittserlös geschätzte zahlende Besucher, Ist 2023–2025](grafiken/gegencheck_besucher.svg)
 
 ### Weitere Details
 
@@ -273,6 +286,30 @@ Werterhaltung der Kultureinrichtungen in 11171 schwankt stark: 300 TEUR (2023), 
   Kulturgebäude dort seit 2027 nicht mehr einzeln je Einrichtung geplant ist.
 
 ### 2.1 Burg Querfurt – Treffer außerhalb des Fachprodukts
+
+**Kernaussage Befund [R]:** Zwei Lücken machen die Burg-Zahlen 2027 günstiger, als sie sind. Erstens zahlte 2025 nur
+ein Viertel bis die Hälfte der gemeldeten 47.830 Besucher Eintritt (13.033 bis 26.065 Zahlende, Erlös 78.195 EUR auf
+Konto 446102, S. 501–502); wie gezählt wird, sagt der Plan nicht. Zweitens steht der Gebäudeunterhalt (78 TEUR 2023 bis
+199 TEUR Plan 2026) ab 2027 nicht mehr im Produkt, sondern im Immobilienmanagement 11171 (S. 503, 716). Vom Rückgang des
+Zuschussbedarfs 2027 (−288 TEUR) sind 199 TEUR nur diese Verlagerung. Einzelheiten: Befund Burg/Museen
+([`MAIN_FINDING_KULTUR.md`](MAIN_FINDING_KULTUR.md)) und Abschnitt 2.8.
+
+![Burg Querfurt: gemeldete und zahlende Besucher 2023–2025, Gebäudeunterhalt im Produkt 2023–2027](grafiken/burg_befund.svg)
+
+**Investitionen geprüft [R]:** Die Bauinvestitionen in die Burg sind für 2026 bis 2030 vollständig mit Maßnahmennummer in
+Anl. 3 und 4 geplant (S. 108–109, 114) und stehen in der Tabelle unten. Sauber abgebildet ist das aber nicht in allen
+Punkten:
+- Ist-Auszahlungen je Maßnahme für 2023 bis 2025 stehen in keinem Plan; ob geplante Maßnahmen gebaut wurden, ist aus dem
+  Haushalt nicht prüfbar.
+- „Dicker Heinrich“: Der Haushalt 2026 plante 1,0 Mio. EUR für 2025 und 350 TEUR für 2026 (HH2026_T1 S. 117), der
+  Haushalt 2027 nur noch die 350 TEUR für 2026, ohne die genannte Förderung von Bund und Land (S. 109).
+- Eselstall und Zuwegung/Parkplatz: Der Haushalt 2026 plante 300 TEUR für 2025 und 401 TEUR für 2027 (HH2026_T1
+  S. 116–117); der Haushalt 2027 setzt 0 EUR an, mit den Vermerken „−749,0 T€“ und „eventuell 2031“ (S. 108–109). Eine
+  Begründung fehlt.
+- Die Maßnahme „Planung und Dachsanierung Scheune Bauernmuseum“ (45 TEUR 2027, 380 TEUR 2028) steht im Produkt der Burg,
+  nicht beim Kreisbauernmuseum (S. 108–109; HH2026_T1 S. 117).
+- Die Sanierung des Fürstenhauses (1,2 Mio. EUR 2030) ist als Unterhaltung im Ergebnisplan geplant (Konto 521102, Anl. 2
+  S. 98), nicht als Investition; sie erhöht den Zuschussbedarf 2030 direkt.
 
 Der laufende Zuschussbedarf der Burg sinkt 2027 um 288 TEUR auf 1,7 Mio. EUR (S. 504). Den Rückgang tragen die
 Werterhaltung und Wartung, die 2026 mit 199 TEUR im Produkt standen und 2027 mit 0 EUR (Konten 521100 und 521101, S. 503),
@@ -838,5 +875,6 @@ python3 -I analysen/aufgabenart/freiwillig/erzeuge_normierung.py      # Zuschuss
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_gesamtuebersicht.py # Gesamtübersicht 2023–2030 + Grafiken (nach Normierung)
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_je_nutzer.py         # Kosten je Nutzer 2023–2027 + Grafik (nach Normierung)
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_gegencheck.py        # Gegencheck Besucher über Eintrittserlöse + Grafik
+python3 -I analysen/aufgabenart/freiwillig/erzeuge_burg_befund.py       # Grafiken Burg-Befund und Verlagerung Gebäudeunterhalt
 python3 -I analysen/aufgabenart/verteilung/erzeuge_verteilung.py      # Verteilung auf die Gemeinden
 ```

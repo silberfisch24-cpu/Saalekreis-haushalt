@@ -40,7 +40,7 @@
    von 55 EUR (2023) auf 36 EUR (2025), im Museum Merseburg stieg er von 61 EUR auf 85 EUR [R]. Den Besuchersprung der Burg
    2024 (+82 %) spiegeln die Eintrittsentgelte nur zu einem Teil wider (+20 %); das ist eine Frage an die Verwaltung.
    Ein Musikschüler in Merseburg kostet 2027 laut Plan 1.491 EUR (Ist 2023: 1.072 EUR), ein VHS-Teilnehmer 102 EUR
-   (Ist 2025: 64 EUR) (Abschnitt 2.8) [R].
+   (Ist 2025: 64 EUR) (Abschnitt 1a und 2.8) [R].
 9. **Der Faktencheck bestätigt die meisten Aussagen der Verwaltung.** Zwei Aussagen widersprechen den Planzahlen
    (Förderquote „Dicker Heinrich“, Klinikum-Zuschuss 2025), eine ist nicht belegt (Ursache Linie 5) (Abschnitt 5).
 
@@ -148,6 +148,61 @@ mit Seite in [`kennzahlen.csv`](kennzahlen.csv).
 | **Freiwillige Produkte (Gruppen 1–4)** | **7.433.516** | **8.693.647** | **8.804.628** | **9.885.200** | **10.132.800** | **10.244.900** | **10.109.300** | **11.579.700** | **+2.699.284** | |
 | **Alle 30 Objekte** | **11.784.603** | **13.807.422** | **17.468.606** | **17.500.400** | **16.920.300** | **17.288.700** | **17.013.200** | **18.177.800** | **+5.135.697** | |
 <!-- GESAMT:END -->
+
+## 1a. Kosten je Nutzer 2023–2027
+
+**Worum es geht:** Was kostet ein Besucher, ein Musikschüler oder ein VHS-Teilnehmer den Landkreis netto? Dafür wird der
+Zuschussbedarf eines Objekts durch die Nutzerzahl geteilt, die der Plan selbst in der Zeile „Grundzahlen“ nennt [R].
+Das geht nur für 7 der 30 Objekte (unten).
+
+**Auf einen Blick:** Je Nutzer werden bis 2027 nur die Burg Querfurt (55 EUR auf 34 EUR je Besucher, −37 %) und laut
+Plan das Kreisbauernmuseum (−17 %) günstiger, am stärksten verteuert sich die Volkshochschule (50 EUR auf 102 EUR je Teilnehmer, +105 %) [R]. Für die
+Museen plant der Landkreis 2027 mit deutlich mehr Besuchern, als zuletzt kamen; mit den Besuchern des Ist 2025 läge der
+Wert dort nicht niedriger, sondern höher [R].
+
+![Veränderung des Zuschussbedarfs je Nutzer Ist 2023 → Plan 2027 je Objekt](grafiken/je_nutzer_veraenderung.svg)
+
+**Treiber [R]:** Bei der Burg steigen die Besucher schneller als der Zuschussbedarf (24.515 im Ist 2023, 47.830 im Ist
+2025, 50.000 im Plan 2027; HH2025_T1 S. 516, S. 501). Bei der Volkshochschule wächst der Zuschussbedarf von 337 TEUR auf
+539 TEUR, während der Plan 2027 weniger Teilnehmer (5.300 statt 6.794) und weniger Kursstunden (10.000 statt 13.443)
+ansetzt (HH2025_T1 S. 480, 483; S. 465, 468). Bei den Musikschulen steigt der Bedarf je Schüler um 6 bis 39 %, vor allem
+durch Personal (Einzelheiten Abschnitt 2.3 und Thema Musikschulen).
+
+**Auffälligkeit [R]:** Die Pläne setzen bei den Museen mehr Besucher an, als im Ist kamen. Das Kreisbauernmuseum plant
+2027 mit 3.000 Besuchern, im Ist 2025 waren es 1.529 (S. 505); mit dieser Zahl kostete ein Besucher 2027 nicht 132 EUR,
+sondern 259 EUR. Beim Museum Schloss Merseburg wären es 83 EUR statt 67 EUR (15.000 geplant, 12.110 im Ist 2025, S. 497).
+Der Strich (Ist 2025) liegt deshalb bei beiden Museen und den Musikschulen Halle und Querfurt rechts vom Balken des
+Plans 2027: Das letzte Ist war je Nutzer teurer als der Plan.
+
+**Ohne Nutzerzahl im Plan (23 Objekte):** Die Sporthallen (Rischmühlen-Halle, Mehrzweckhalle Querfurt, Turnhalle
+Dürerstraße, Wettin, Landsberg, Bad Dürrenberg) und die Schülerwohnheime Leuna und Burg Wettin nennen nur Fläche und
+Bewirtschaftungskosten, keine Nutzer oder Belegung (z. B. S. 469, 472, 475). Diese Liegenschaften werden gemischt genutzt
+(Schul- und Vereinssport, Wohnheim); eine Kennzahl je Nutzer ließe sich erst mit Belegungszahlen der Verwaltung bilden.
+Linie 5 und MDV (Produkt 54711) nennen nur Investitionszuweisungen in EUR (S. 617), das Produkt 31341 nur
+Leistungsberechtigte nach § 4 AsylbLG, nicht die Teilnehmer der Arbeitsgelegenheiten (S. 587). Kulturförderung mit
+Goethe-Theater und Museum Petersberg, Wirtschaftsförderung, Tourismus, Breitband, Öffentlichkeitsarbeit, Demografie,
+Soziale Steuerung, Sportförderung, Klinikum und Wohlfahrtspflege haben auf ihrem Produktblatt keine Zeile „Grundzahlen“
+mit Nutzern [R]. → Frage an die Verwaltung: Besucherzahlen Goethe-Theater und Petersberg, Belegung der Sporthallen und
+Wohnheime.
+
+### Weitere Details
+
+Zuschussbedarf je Nutzer in EUR [R]; Ist aus dem jeweils folgenden Haushalt, Plan 2026/2027 aus HH 2027. Plausibilität
+und Plan-Ist der Nutzerzahlen in Abschnitt 2.8, alle Jahre bis 2030 in [`NORMIERUNG.md`](NORMIERUNG.md), Daten in
+[`je_nutzer.csv`](je_nutzer.csv).
+
+<!-- JENUTZER:START -->
+| Objekt | Einheit | Ist 2023 | Ist 2024 | Ist 2025 | Plan 2026 | Plan 2027 | Nutzer 2023 → 2025 → 2027 | Veränd. je Nutzer 2023→2027 | Belege (Nutzer/Zuschuss) |
+|---|---|---:|---:|---:|---:|---:|---|---:|---|
+| Burg Querfurt | je Besucher | 54,59 | 45,32 | 35,61 | 40,23 | 34,46 | 24.515 → 47.830 → 50.000 | −37 % | HH2025_T1 S. 516/519; HH2026_T1 S. 517/520; HH2027_T1 S. 501/504 |
+| Museum Schloss Merseburg | je Besucher | 61,37 | 65,46 | 84,64 | 72,21 | 66,74 | 13.587 → 12.110 → 15.000 | +9 % | HH2025_T1 S. 512/515; HH2026_T1 S. 514/516; HH2027_T1 S. 497/500 |
+| Kreisbauernmuseum | je Besucher | 158,29 | 107,39 | 243,26 | 130,80 | 131,97 | 1.541 → 1.529 → 3.000 | −17 % | HH2025_T1 S. 520/522; HH2026_T1 S. 521/523; HH2027_T1 S. 505/508 |
+| Musikschule Merseburg | je Schüler | 1.071,56 | 1.264,48 | 1.243,37 | 1.125,81 | 1.491,35 | 749 → 751 → 775 | +39 % | HH2025_T1 S. 470/472; HH2026_T1 S. 474/476; HH2027_T1 S. 509/511 |
+| Musikschule Querfurt | je Schüler | 1.115,83 | 1.316,61 | 1.301,35 | 895,45 | 1.185,00 | 567 → 597 → 660 | +6 % | HH2025_T1 S. 473/476; HH2026_T1 S. 477/479; HH2027_T1 S. 512/515 |
+| Musikschule Halle | je Schüler | 759,75 | 959,19 | 1.006,62 | 826,50 | 907,41 | 792 → 750 → 850 | +19 % | HH2025_T1 S. 477/479; HH2026_T1 S. 480/482; HH2027_T1 S. 516/518 |
+| Volkshochschule | je Teilnehmer | 49,53 | 46,03 | 63,76 | 89,85 | 101,75 | 6.794 → 5.584 → 5.300 | +105 % | HH2025_T1 S. 480/483; HH2026_T1 S. 483/486; HH2027_T1 S. 465/468 |
+| Volkshochschule | je Kursstunde | 25,03 | 26,32 | 33,55 | 36,50 | 53,93 | 13.443 → 10.612 → 10.000 | +116 % | HH2025_T1 S. 480/483; HH2026_T1 S. 483/486; HH2027_T1 S. 465/468 |
+<!-- JENUTZER:END -->
 
 ## 2. Amt für Kultur und Sport (05-2) – Mittel im ganzen Plan
 
@@ -712,5 +767,6 @@ python3 -I analysen/aufgabenart/freiwillig/erzeuge_steckbriefe.py     # Steckbri
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_kultur_detail.py   # Burg/Kultur im ganzen Plan
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_normierung.py      # Zuschuss je Besucher/Nutzer
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_gesamtuebersicht.py # Gesamtübersicht 2023–2030 + Grafiken (nach Normierung)
+python3 -I analysen/aufgabenart/freiwillig/erzeuge_je_nutzer.py         # Kosten je Nutzer 2023–2027 + Grafik (nach Normierung)
 python3 -I analysen/aufgabenart/verteilung/erzeuge_verteilung.py      # Verteilung auf die Gemeinden
 ```

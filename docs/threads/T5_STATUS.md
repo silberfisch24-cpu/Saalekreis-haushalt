@@ -150,3 +150,10 @@
   Abschnitt 1 unter „Weitere Details“ (Marker GESAMT).
 - „Auf einen Blick“ Punkt 1 neu: freiwillige Produkte 7,4 → 10,1 → 11,6 Mio. EUR (2023/2027/2030, +56 %), alle Objekte
   11,8 → 18,2 Mio. EUR. Keine Jahre vor 2023 (Christian). Musikschul-Text nicht verändert (kommt aus T14).
+
+## Kosten je Nutzer 2023–2027 (04.12.2026, Christian 14:31 „Gesamtauswertung Kosten/Nutzer nicht sichtbar“)
+- Neuer Abschnitt 1a in AUSWERTUNG.md mit „Auf einen Blick“, Grafik `grafiken/je_nutzer_veraenderung.svg`
+  (Veränderung je Nutzer Ist 2023 → Plan 2027 in %, Strich = Ist 2025), Tabelle unter „Weitere Details“ (Marker JENUTZER).
+- Skript `erzeuge_je_nutzer.py`, Daten `je_nutzer.csv` (aus `normierung.csv`). 7 Objekte mit Nutzerzahl (8 Kennzahlen);
+  23 Objekte ohne Nutzerzahl im Plan benannt (Sporthallen/Wohnheime nur Fläche, Linie 5 nur EUR, übrige ohne Grundzahlen).
+- Musikschul-Tiefe bleibt bei T14.

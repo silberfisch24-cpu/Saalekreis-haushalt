@@ -67,6 +67,8 @@ def main():
         d["z"].setdefault(z, {})[j] = d["z"].setdefault(z, {}).get(j, 0) + b
         d["seiten"].add(s)
     bez = dict(q("SELECT produkt_nr, bezeichnung FROM produkt WHERE haushaltsjahr=2027"))
+    # In der DB fehlt die Bezeichnung für 53611, im Plan „Produkt 05-53611 Breitband“ (Textfassung Teil I)
+    bez = {p: (n or {"53611": "Breitband"}.get(p, "")) for p, n in bez.items()}
     kw = {}
     for pr, k, j, b in q("""SELECT produkt_nr, sachkonto, jahr, betrag_eur FROM wert WHERE dokument_id=? AND plan='Ergebnisplan'
             AND ebene='konto' AND planjahr=2027""", (DOK,)):
@@ -170,6 +172,7 @@ def main():
 
     with open(HIER / "hinweise.csv", encoding="utf-8") as f:
         hinweise = list(csv.DictReader(f, delimiter=";"))
+    assert all(None not in h and None not in h.values() for h in hinweise), "hinweise.csv: Spalten verrutscht (Semikolon im Text?)"
     res = {"stand": "HH 2027 (BV 062/2026), Teilergebnispläne; Ist 2025, Ansatz 2026, Plan 2027, Finanzplanung 2028–2030",
            "dokument_id": DOK, "aufgaben": erg, "summen": summen,
            "fag": {k: {"bez": v["bez"], "seite": v["s"], "w": v["w"]} for k, v in fag.items()

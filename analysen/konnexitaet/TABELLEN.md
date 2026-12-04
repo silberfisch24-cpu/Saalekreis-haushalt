@@ -178,7 +178,7 @@ Pool = Zuschussbedarf (Aufwand minus Erträge) der Produkte mit Kennzeichen „i
 | 28121 | Kulturförderung | freiwillig | 963,7 |
 | 35172 | Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung | freiwillig | 601,8 |
 | 42111 | Förderung des Sports | freiwillig | 100,0 |
-| 53611 |  | freiwillig | 370,6 |
+| 53611 | Breitband | freiwillig | 370,6 |
 | 53710 | Abfallwirtschaft | Pflicht_eigen_gebunden | −425,7 |
 | 53711 | BgA duale Systeme | Pflicht_eigen_gebunden | −2,7 |
 | 57111 | Wirtschaftsförderung | freiwillig | 484,8 |

@@ -1225,11 +1225,8 @@
    "produkt": "31161 Grundsicherung im Alter und bei Erwerbsminderung",
    "im_plan": "Erstattung 13,6 Mio. EUR als „Kostenerstattung vom Land“ (Konto 448100)",
    "seiten": "557",
-   "rechtslage": "Das Geld stammt vom Bund, der den Ländern 100 % der Geldleistungen erstattet (§ 46a Abs. 1 SGB XII)",
-   "folge": " das Land leitet weiter.",
-   "null": [
-    "Hier als Bund gezählt."
-   ]
+   "rechtslage": "Das Geld stammt vom Bund, der den Ländern 100 % der Geldleistungen erstattet (§ 46a Abs. 1 SGB XII). Das Land leitet weiter.",
+   "folge": "Hier als Bund gezählt."
   },
   {
    "produkt": "31121 Hilfe zur Pflege, 31411 Eingliederungshilfe",
@@ -1250,10 +1247,7 @@
    "im_plan": "„100% Pflichtaufgabe im übertragenen Wirkungskreis“",
    "seiten": "649",
    "rechtslage": "Jugendhilfe ist Pflichtaufgabe des eigenen Wirkungskreises (§ 1 Abs. 3 KJHG-LSA).",
-   "folge": "Gehört nicht zum Bereich der Auftragskostenpauschale",
-   "null": [
-    " die Landeserstattung folgt eigener Regel."
-   ]
+   "folge": "Gehört nicht zum Bereich der Auftragskostenpauschale. Die Landeserstattung folgt eigener Regel."
   },
   {
    "produkt": "34511 Bildung und Teilhabe nach BKGG",
@@ -1264,20 +1258,15 @@
   },
   {
    "produkt": "31341 Arbeitsgelegenheiten nach § 5 AsylbLG",
-   "im_plan": "„100 % freiwillige Aufgabe im eigenen Wirkungskreis“",
-   "seiten": " im Vorbericht „freiwillige Aufgabe des Landkreises“",
-   "rechtslage": "587,64",
-   "folge": "Arbeitsgelegenheiten „sollen soweit wie möglich“ bereitgestellt werden (§ 5 Abs. 1 Satz 2 AsylbLG)",
-   "null": [
-    " Aufnahme und Leistungen sind übertragener Wirkungskreis (§ 1 AufnG).",
-    "Pflicht dem Grunde nach, Umfang offen",
-    " „freiwillig“ trägt nicht (110 TEUR)."
-   ]
+   "im_plan": "„100 % freiwillige Aufgabe im eigenen Wirkungskreis“, im Vorbericht „freiwillige Aufgabe des Landkreises“",
+   "seiten": "587,64",
+   "rechtslage": "Arbeitsgelegenheiten „sollen soweit wie möglich“ bereitgestellt werden (§ 5 Abs. 1 Satz 2 AsylbLG). Aufnahme und Leistungen sind übertragener Wirkungskreis (§ 1 AufnG).",
+   "folge": "Pflicht dem Grunde nach, Umfang offen. „Freiwillig“ trägt nicht (106 TEUR, S. 588)."
   },
   {
-   "produkt": "41411 Gesundheitsförderung, 41431 Gesundheitshilfe",
-   "im_plan": "Teile als „freiwillige Aufgaben im eigenen Wirkungskreis gem. §§ 7, 8 u. tw. 10 GDG LSA“",
-   "seiten": "689,695",
+   "produkt": "41431 Gesundheitshilfe (Teil, 8 %)",
+   "im_plan": "„freiwillige Aufgaben im eigenen Wirkungskreis gem. §§ 7, 8 u. tw. 10 GDG LSA“",
+   "seiten": "695",
    "rechtslage": "Die Kreise „erfüllen“ diese Aufgaben im eigenen Wirkungskreis „nach ihrem finanziellen Leistungsvermögen“ (§ 19 Abs. 2 GDG LSA).",
    "folge": "Pflicht mit gestaltbarem Umfang, nicht freiwillig."
   },

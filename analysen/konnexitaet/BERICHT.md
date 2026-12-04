@@ -25,8 +25,10 @@ Pflichtaufgaben im eigenen Wirkungskreis, vor allem Jugendhilfe (46,5 Mio. EUR),
 Wenn das Land den Kommunen durch Gesetz Pflichtaufgaben zuweist oder staatliche Aufgaben überträgt, ist „gleichzeitig die Deckung der
 Kosten zu regeln“; führt die Aufgabe zu einer Mehrbelastung, „ist ein angemessener Ausgleich zu schaffen“ (Art. 87 Abs. 3 Verf LSA,
 Wortlaut in [RECHT.md](RECHT.md)). Der Bund darf Gemeinden und Kreisen durch Bundesgesetz keine Aufgaben übertragen (Art. 84 Abs. 1
-Satz 7, Art. 85 Abs. 1 Satz 2 GG). Ansprechpartner des Kreises für einen Ausgleich ist deshalb das Land, auch bei Leistungen aus
+Satz 7, Art. 85 Abs. 1 Satz 2 GG). Ansprechpartner des Kreises für einen Ausgleich ist deshalb in der Regel das Land, auch bei Leistungen aus
 Bundesgesetzen; der Bund zahlt nur, wo ein Bundesgesetz Geldleistungen ganz oder teilweise übernimmt (Art. 104a Abs. 3 GG) [E].
+Das Verbot gilt erst für Bundesgesetze seit 2006, ältere Zuweisungen gelten fort (Art. 125a GG). Sicher ist der Anspruch gegen das Land
+nur, wo ein Landesgesetz die Aufgabe zuweist oder neu fasst; das ist hier nicht je Gesetz geprüft.
 
 Das Land gleicht auf drei Wegen aus (§ 3 FAG, R-Q02): mit der **Auftragskostenpauschale** für alle übertragenen Aufgaben zusammen
 (§ 4 FAG), mit **besonderen Ergänzungszuweisungen** für Jugendhilfe, Schülerbeförderung und Kreisstraßen (§§ 9–11 FAG) und mit
@@ -171,15 +173,17 @@ Fakt ist jeweils die Angabe im Plan, die Abweichung ist eine Einstufung [E] nach
 | 31151 Blindenhilfe (Teil) | „Pflichtaufgabe im übertragenen Wirkungskreis (24 % der Personal- und Sachkosten)“ (S. 553) | Blindenhilfe ist Aufgabe des Landes als überörtlicher Träger, der Kreis wird herangezogen (§ 3 Abs. 1, § 4 AG SGB XII) | wie oben, Betrag klein |
 | 36332 Unbegleitete minderjährige Ausländer | „100% Pflichtaufgabe im übertragenen Wirkungskreis“ (S. 649) | Jugendhilfe ist Pflichtaufgabe des eigenen Wirkungskreises (§ 1 Abs. 3 KJHG-LSA, R-Q21) | Die Landeserstattung beruht auf eigener Regel; die Aufgabe zählt nicht zur Auftragskostenpauschale |
 | 34511 Bildung und Teilhabe nach BKGG | „100 % Pflichtaufgabe im übertragenen Wirkungskreis“ (S. 605) | „Pflichtaufgaben im eigenen Wirkungskreis“ (§ 1 Abs. 1 Grundsicherungsgesetz LSA, R-Q25) | wie bei UMA |
-| 31341 Arbeitsgelegenheiten nach § 5 AsylbLG | „100 % freiwillige Aufgabe im eigenen Wirkungskreis“ (S. 587); Vorbericht: „freiwillige Aufgabe des Landkreises“, nicht vom Land erstattet (S. 64) | Arbeitsgelegenheiten „sollen soweit wie möglich“ zur Verfügung gestellt werden (§ 5 Abs. 1 Satz 2 AsylbLG); Aufnahme und Leistungen sind übertragener Wirkungskreis (§ 1 AufnG; R-Q07, R-Q26). T5 stuft das Produkt als Pflicht ein | Pflicht dem Grunde nach mit offenem Umfang; die Bezeichnung „freiwillig“ trägt nicht. Betrag 2027: 110 TEUR (S. 588) |
-| 41431 Gesundheitshilfe, 41411 Gesundheitsförderung | Teile als „freiwillige Aufgaben im eigenen Wirkungskreis gem. §§ 7, 8 u. tw. 10 GDG LSA“ (S. 689, 695) | Diese Aufgaben „erfüllen“ die Kreise „als Angelegenheiten des eigenen Wirkungskreises nach ihrem finanziellen Leistungsvermögen“ (§ 19 Abs. 2 GDG LSA, R-Q30) | Pflicht mit gestaltbarem Umfang, nicht freiwillig |
+| 31341 Arbeitsgelegenheiten nach § 5 AsylbLG | „100 % freiwillige Aufgabe im eigenen Wirkungskreis“ (S. 587); Vorbericht: „freiwillige Aufgabe des Landkreises“, nicht vom Land erstattet (S. 64) | Arbeitsgelegenheiten „sollen soweit wie möglich“ zur Verfügung gestellt werden (§ 5 Abs. 1 Satz 2 AsylbLG); Aufnahme und Leistungen sind übertragener Wirkungskreis (§ 1 AufnG; R-Q07, R-Q26). T5 stuft das Produkt als Pflicht ein | Pflicht dem Grunde nach mit offenem Umfang; die Bezeichnung „freiwillig“ trägt nicht. Betrag 2027: 106 TEUR (S. 588), im Vorbericht 100,0 TEUR (S. 64) |
+| 41431 Gesundheitshilfe (Teil, 8 %) | „freiwillige Aufgaben im eigenen Wirkungskreis gem. §§ 7, 8 u. tw. 10 GDG LSA“ (S. 695) | Diese Aufgaben „erfüllen“ die Kreise „als Angelegenheiten des eigenen Wirkungskreises nach ihrem finanziellen Leistungsvermögen“ (§ 19 Abs. 2 GDG LSA, R-Q30) | Pflicht mit gestaltbarem Umfang, nicht freiwillig |
 | 34111 Unterhaltsvorschuss, 34611 Wohngeld | „100 % Pflichtaufgabe im übertragenen Wirkungskreis“ (S. 625, 608) | Die Gesetze enthalten keinen Satz zum Wirkungskreis (R-Q36, R-Q37) | Einstufung des Plans übernommen, nicht belegt |
 
 ## 8 Faktencheck
 
 **Asyl: Pauschale nicht auskömmlich**
-- *Aussage der Verwaltung:* „Die Fallpauschale ist somit nicht auskömmlich.“ Der Landkreis geht „planmäßig“ dennoch von voller
-  Kostenübernahme aus, „da es sich um eine Aufgabe im übertragenen Wirkungskreis handelt“ (S. 64).
+- *Aussage der Verwaltung:* „Die Fallpauschale ist somit nicht auskömmlich.“ Weiter: „Ob eine vollständige Kostenübernahme durch das
+  Land erfolgt, ist derzeit offen. Es kann nicht ausgeschlossen werden, dass ein Eigenanteil aus kreiseigenen Haushaltsmitteln
+  erforderlich wird. Planmäßig geht der Landkreis jedoch nicht davon aus, da es sich um eine Aufgabe im übertragenen Wirkungskreis
+  handelt.“ (S. 64).
 - *Zahlen:* Die Pauschale beträgt 13.500 EUR je Person und Jahr, die geplanten Kosten 14.652,85 EUR (S. 64). Der Plan setzt Erstattungen
   des Landes von 18,9 Mio. EUR bei 19,2 Mio. EUR Leistungen an (S. 63, 575–580). Gilt die Pauschale für alle 1.300 geplanten
   Leistungsberechtigten, fehlen bis zu 1,5 Mio. EUR [R].
@@ -188,7 +192,7 @@ Fakt ist jeweils die Angabe im Plan, die Abweichung ist eine Einstufung [E] nach
 **Finanzausstattung durch das Land**
 - *Aussage der Verwaltung:* „Ohne eine auskömmliche Finanzausstattung durch das Land setzt sich jedoch die defizitäre Entwicklung der
   Kreisfinanzen fort“, genannt werden u. a. Personal, soziale Leistungen, Jugendhilfe, ÖPNV und Schülerbeförderung (S. 92); bei neuen
-  übertragenen Aufgaben sei auf einen „auskömmlichen Finanzausgleich“ hinzuwirken (S. 93).
+  übertragenen Aufgaben sei darauf hinzuwirken, dass „ein auskömmlicher Finanzausgleich durch das Land hergestellt wird“ (S. 93).
 - *Zahlen:* Für die zugewiesenen Aufgaben trägt der Kreis 2027 168,1 Mio. EUR selbst [R][M]. 94 % davon entfallen auf Pflichtaufgaben im
   eigenen Wirkungskreis; bei den übertragenen Aufgaben deckt die Pauschale die Kosten in den Produkten und fehlen nur die Gemeinkosten
   (Abschnitt 3).

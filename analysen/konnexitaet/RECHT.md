@@ -59,6 +59,10 @@ Quelle: `gesetze-im-internet.de/gg/art_84.html`, `art_85.html`, `art_104a.html`,
   Satz 2 verlangt eine Kostenregel, Satz 3 bei Mehrbelastung einen angemessenen, nicht zwingend vollen Ausgleich.
 - Wegen Art. 84 Abs. 1 Satz 7 GG richtet sich ein Ausgleichsanspruch für Leistungen aus Bundesgesetzen an das Land, das die Aufgabe durch
   Landesgesetz zuweist (AG SGB XII, Grundsicherungsgesetz LSA, KJHG-LSA, AufnG, FamBeFöG).
+  Einschränkung (Hinweis R, 04.12.): Das Verbot gilt nur für Bundesgesetze seit der Föderalismusreform 2006. Ältere bundesrechtliche
+  Aufgabenzuweisungen gelten nach Art. 125a GG fort (Wortlaut nicht geprüft). Der Ausgleichsanspruch gegen das Land trägt daher sicher nur,
+  wo ein Landesgesetz die Aufgabe zuweist oder neu fasst. Das ist je Gesetz zu begründen und hier nicht pauschal festgestellt.
+  Die Normen sind in docs/06_RECHTSGRUNDLAGEN.md als R-Q47 (Art. 87, 88 Verf LSA) und R-Q48 (GG) geführt (PR #176).
 - Die Heranziehung (Hilfe zur Pflege, Eingliederungshilfe) ist weder eigener noch übertragener Wirkungskreis; der Kreis handelt im Namen
   des Landes (§ 6 AG SGB XII). Eine Kostenregel dafür hat R in den Ausführungsgesetzen nicht gefunden.
 - Nicht ausgewertet: Rechtsprechung des LVerfG LSA zu Art. 87 Abs. 3 und Art. 88 Verf LSA.

@@ -263,7 +263,7 @@ i.kx-gk{background:repeating-linear-gradient(45deg,var(--schlecht) 0 3px,var(--s
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-04-1530"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-04-1545"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
 let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
 const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub
@@ -1157,7 +1157,7 @@ const SPRUNG={
   stellen:[["Faktencheck",/^Faktencheck/],["Stellen",/^Stellen insgesamt/],["je Amt",/je Amt/],["Budget",/^Personalbudget/],["Änderungen 2027",/^Stellenänderungen/],["Wer zahlt mit?",/^Wer zahlt mit/]],
   jugendhilfe:[["Faktencheck",/^Faktencheck/],["Hilfearten",/^Hilfearten/],["Fälle/Kosten",/^Fallzahl/],["je Einwohner",/^Jugendhilfe je Einwohner/],["Nachbarkreise",/^Vergleich Nachbarkreise/],["Plausibilität",/^Plausibilität/],["Wer zahlt mit?",/^Wer zahlt mit/],["Menge/Preis",/^Menge oder Preis/],["Befunde",/^Befunde/]],
   aufgaben:[["Wer zahlt mit?",/^Wer zahlt mit/],["Überblick",/^Zusammenfassung/],["A Fachaufgaben",/^A Fach/],["B Interne Dienste",/^B Interne/],["C Pflicht",/^C Pflicht/],["D Deckungsmittel",/^D Deckung/]],
-  freiwillig:[["Wer zahlt mit?",/^Wer zahlt mit/],["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt/]]};
+  freiwillig:[["Wer zahlt mit?",/^Wer zahlt mit/],["Je Nutzer","#jenutzer"],["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt/]]};
 let GRUPPE="hh", N3={};
 function navOben(h,bereich){
   const g=["aw","hh","hi"].find(k=>NAV2[k].some(x=>x[0]===bereich)); if(g) GRUPPE=g;
@@ -2161,7 +2161,20 @@ function vFreiwillig(){
   return `${kopf("freiwillig",`<p>Zuschussbedarf = Aufwand abzüglich Ertrag des Produkts (bei Einzelkonten: Betrag des Kontos, Erträge abgezogen). Welche Objekte als freiwillig gelten, ist eine Einstufung von T5 mit Begründung im <a href="${FW_MD}">Steckbrief</a>, keine Angabe des Landkreises. Zuschüsse, die schon in einem Produkt enthalten sind, werden gezeigt, aber nicht addiert. Gruppe 5 und 6 stehen getrennt und zählen nicht zu „freiwillig“. Ausführlich: <a href="${BER("analysen/aufgabenart/freiwillig/AUSWERTUNG.md")}">Auswertung T5</a>.</p>`)}
   <section class="block"><div class="chips fwg">${["alle",...grp].map(g=>`<button type="button" class="chip" data-fwg="${esc(g)}" aria-pressed="${g===FWG}">${esc(g==="alle"?"Alle Gruppen":g)}</button>`).join("")}</div></section>
   ${wzmFreiwillig()}
+  ${fwJeNutzer()}
   <div id="fw-body">${fwBody()}</div>`;
+}
+function fwJeNutzer(){ // Abschnitt „1a. Kosten je Nutzer 2023–2027“ (T5, PR #180), Text und Grafik unverändert aus AUSWERTUNG.md
+  const A=D.freiwillig_zusatz?.je_nutzer; if(!A) return "";
+  const P=A.text.split(/\n\s*\n/), weg=new Set(), lab=re=>{const i=P.findIndex(x=>re.test(x)); if(i<0) return ""; weg.add(i); return P[i].replace(re,"").trim();};
+  const einf=lab(/^\*\*Worum es geht:\*\*\s*/), kern=lab(/^\*\*Auf einen Blick:\*\*\s*/);
+  const gi=P.findIndex(x=>/^!\[/.test(x.trim())); if(gi>=0) weg.add(gi);
+  const rest=P.filter((_,i)=>!weg.has(i)).join("\n\n"), titel=A.titel.replace(/^1a\.\s*/,"");
+  return `<section class="block" id="jenutzer"><h2>${esc(titel)} ${T5B}</h2>
+  ${einf?`<p class="abs-einf">${mdInline(einf)}</p>`:""}
+  ${kern?`<div class="m-kern"><p>${mdInline(kern)}</p></div>`:""}
+  ${gi>=0?md(P[gi]):""}
+  <details class="spez"><summary>${WD}: Treiber, Auffälligkeit, Objekte ohne Nutzerzahl</summary><div class="spez-in">${md(rest)}<p><a href="${BER("analysen/aufgabenart/freiwillig/AUSWERTUNG.md",fwSlug(A.titel))}">Ausführlich mit Tabelle: Auswertung T5, Abschnitt 1a</a></p></div></details></section>`;
 }
 function fwDetail(r){
   const n=v=>v!==null&&v!==undefined&&v!=="";

@@ -116,3 +116,8 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - Neuer Reiter `#stellenplan` in „Haushalt 2027“ (nach Ämter): Worum es geht, Auf einen Blick (Kernverwaltung 1.015,599 Stellen, Beamte 128 / Beschäftigte 887,599, Sondervermögen 6, Besetzung 30.06.2026, Anlage Nachwuchs/Projekt/befristet), Grafiken Stellen je Teilhaushalt und Veränderung je Produkt.
 - Weitere Details: Stellen je Teilhaushalt und je Amt, Stellenplan Teil A und Teil B, Sondervermögen, Anlage, Stellenübersicht Vorbericht.
 - `grafVeraenderung` kann andere Einheiten (`fmt`) und hat die Art „stellen“. Checkliste 4.10, Prüfskript prüft die Seite mit.
+
+## Aussage je Teilauswertung (04.12.2026, Christian 11:33)
+- Jede Teilauswertung der sieben Auswertungen hat oben „Auf einen Blick:“ in höchstens zwei Sätzen (63 Aussagen), sechs neue Grafiken: Personalbudget Plan/Ergebnis, Personalaufwand je Amt, Anstieg der Kreisumlage nach Umlagegrundlage, Tilgung und neue Kredite, Zinsaufwand und Zinserträge, VE je Satzung.
+- Texte in Konstante `TA` (index.html), angewendet durch `taAnwenden()` aus `musterAnwenden()`. Liste: dashboard/TEILAUSWERTUNGEN.md. Checkliste 1.10, Prüfskript meldet Teilauswertungen ohne Aussage.
+- V3 (T10, PR #162) in Schulden & Rücklagen eingebunden: Abschnitte Tilgung, Zinsen, Verpflichtungsermächtigungen und Faktencheck (`t10V3`, `grafSchuldendienst`), Sprungleiste „Schuldendienst“.

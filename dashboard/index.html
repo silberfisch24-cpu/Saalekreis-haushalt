@@ -150,6 +150,9 @@ nav.quick{padding-block:0 4px}
 .muster h3{margin:0 0 4px}.muster p{margin:0;max-width:85ch;line-height:1.6}
 .m-kern{background:var(--accent-soft);border-radius:6px;padding:10px 14px;font-size:15.5px;line-height:1.6}
 .m-kern p{margin:0;max-width:90ch}
+.ta-kern{background:var(--accent-soft);border-radius:6px;padding:8px 12px;margin:8px 0 10px;font-size:14.5px;line-height:1.55}
+.ta-kern p{margin:0;max-width:90ch}
+.ta-kern figure.graf{margin-top:10px}
 .m-graf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
 figure.graf{margin:8px 0 4px;min-width:0}figure.graf figcaption{display:flex;flex-direction:column;margin-bottom:4px}
 figure.graf figcaption b{font-family:var(--f-head);font-weight:600;font-size:15px}figure.graf figcaption span{font-size:12.5px;color:var(--muted)}
@@ -636,16 +639,135 @@ function vLage(){
 }
 /* Nach dem Rendern: Einführung je Teilabschnitt, Faktencheck-Zusammenfassung, Tabellen unter „Weitere Details“ einklappen */
 let AKT="";
+/* ---------- T11: Aussage je Teilauswertung (Christian, 04.12.2026 11:33: „Gehe in jeder Auswertung noch einmal jede Teilauswertung
+   durch. Erstelle eine 2 Satz Aussage und – wo es wirklich hilft – eine Grafik“) ----------
+   Jede Teilauswertung (Abschnitt h2, Zwischenüberschrift h3, eigener Aufklappblock) bekommt oben eine Aussage „Auf einen Blick“ in
+   höchstens zwei Sätzen: das Ergebnis, nicht nur, was die Tabelle enthält. Zahlen aus den geprüften Auswertungen bzw. aus daten.json;
+   Rechnungen sind [R], Einstufungen tragen das Kennzeichen des Threads. Liste aller Einträge: dashboard/TEILAUSWERTUNGEN.md.
+   Eintrag: {z: Muster für die Überschrift, t: Aussage, g: Grafik (optional)}. Prüfskript: jede Teilauswertung hat eine Aussage. */
+const m1=v=>mio(v,1), tsd=v=>mio(v*1000,1), pz1=v=>(+v).toLocaleString("de-DE",{maximumFractionDigits:1})+" %";
+const sgn=(v,f=m1)=>(v>0?"+":v<0?"−":"")+f(Math.abs(v));
+function taAufgabenBlock(b){ // Block der Auswertung Pflicht/freiwillig: Summe, Veränderung, größte Produkte [R]
+  const rows=D.aufgaben.filter(x=>x.block===b&&x.eb==="produkt").map(aufgabeZeile), w=sumW(rows.map(r=>r.w));
+  const d=(w[2027]||0)-(w[2026]||0), top=[...rows].sort((a,c)=>Math.abs(c.w[2027]||0)-Math.abs(a.w[2027]||0)).slice(0,3);
+  const nm=r=>`${esc(P[r.x.key]?.bez||r.x.key)} (${m1(Math.abs(r.w[2027]||0))} Mio. EUR)`;
+  if((w[2027]||0)<0) return `Die Deckungsmittel bringen 2027 ${m1(-w[2027])} Mio. EUR, ${m1(Math.abs(d))} Mio. EUR ${d<0?"mehr":"weniger"} als 2026 ${KZ("R")}. Fast alles davon steht im Produkt „${esc(P[top[0].x.key]?.bez||top[0].x.key)}“ (${m1(Math.abs(top[0].w[2027]))} Mio. EUR), also Kreisumlage und Zuweisungen nach dem FAG.`;
+  const mx=[...rows].sort((a,c)=>Math.abs(((c.w[2027]||0)-(c.w[2026]||0)))-Math.abs(((a.w[2027]||0)-(a.w[2026]||0))))[0], dm=(mx.w[2027]||0)-(mx.w[2026]||0);
+  return `${rows.length} Produkte brauchen 2027 zusammen ${m1(w[2027])} Mio. EUR Zuschuss, ${m1(Math.abs(d))} Mio. EUR ${d>0?"mehr":"weniger"} als 2026 ${KZ("R")}. Am meisten entfällt auf ${top.map(nm).join(", ")}; am stärksten ändert sich ${esc(P[mx.x.key]?.bez||mx.x.key)} (${sgn(dm)} Mio. EUR).`;
+}
+function taFwGruppe(g){ // Gruppe der freiwilligen Leistungen [R]
+  const L=D.freiwillig.filter(r=>r.gruppe===g&&r.in_summe==="ja"); if(!L.length) return "";
+  const s=j=>L.reduce((t,r)=>t+(+r["zb_"+j]||0),0), d=s(2027)-s(2026);
+  const top=[...L].sort((a,b)=>(b.zb_2027||0)-(a.zb_2027||0))[0], mx=[...L].sort((a,b)=>Math.abs((b.zb_2027||0)-(b.zb_2026||0))-Math.abs((a.zb_2027||0)-(a.zb_2026||0)))[0], dm=(mx.zb_2027||0)-(mx.zb_2026||0);
+  const s30=s(2030), d30=s30-s(2027);
+  return `Die Gruppe braucht 2027 ${m1(s(2027))} Mio. EUR Zuschuss, ${Math.abs(d)<50000?"etwa so viel wie 2026":`${m1(Math.abs(d))} Mio. EUR ${d>0?"mehr":"weniger"} als 2026`}; den größten Anteil hat ${esc(top.titel)} mit ${m1(top.zb_2027)} Mio. EUR ${KZ("R")}. ${Math.abs(dm)>=50000?`Am stärksten ändert sich ${esc(mx.titel)} (${sgn(dm)} Mio. EUR)`:"Die einzelnen Objekte ändern sich kaum"}${Math.abs(d30)>=0.1*s(2027)?`, bis 2030 ${d30>0?"steigt":"sinkt"} die Gruppe auf ${m1(s30)} Mio. EUR`:""}.`;
+}
+function grafPersonalAmt(){ // Veränderung des Personalaufwands je Amt 2027 gegenüber 2026 (T4, Zeile 10) [R]
+  const L=(D.personal?.amt||[]).filter(r=>r.personalaufwand_diff_2026_2027!=null&&!["10","ohne"].includes(r.amt_kz));
+  return grafVeraenderung({titel:"Personalaufwand 2027 gegenüber 2026 je Amt",unter:"größte Veränderungen; Zeile 10 der Teilergebnispläne",art:"posten",max:8,
+    items:L.map(r=>({label:`${esc(r.amt_kz)} ${esc(AMTKURZ[r.amt_kz]||r.amt)}`,w:r.personalaufwand_diff_2026_2027,d:-r.personalaufwand_diff_2026_2027})),quelle:`Auswertung T4 (analysen/personal) ${KZ("R")}`});
+}
+function grafPersonalbudget(){ // Plan und Ergebnis 99-1 2019–2027
+  const B=D.personal?.lang?.budget||[], pl={}, er={};
+  B.forEach(r=>{const j=+r.jahr; if(r.art==="Plan 99-1 Aufwand") pl[j]=r.betrag_eur; if(r.art==="Ergebnis 99-1 Aufwand") er[j]=r.betrag_eur;});
+  const jahre=[...new Set([...Object.keys(pl),...Object.keys(er)].map(Number))].sort();
+  return grafik({titel:"Personalbudget 99-1: Plan und Ergebnis",unter:"Mio. EUR; Plan laut Haushalt des Jahres, Ergebnis laut Jahresabschluss bzw. Folgeplan",jahre,fv:(v,d=1)=>mio(v,d),
+    serien:[{name:"Plan",werte:pl,ref:true},{name:"Ergebnis",werte:er,farbe:"var(--accent)"}],hoehe:200,quelle:`Auswertung T4, Belege in der Tabelle`});
+}
+const TA={
+  lage:[
+    {z:/^Bilanz laut Jahresabschluss/,t:()=>`Das Eigenkapital ist 2022 bis 2024 fast gleich geblieben (135,5 auf 139,8 Mio. EUR), die liquiden Mittel lagen jeweils zwischen 40 und 48 Mio. EUR. Liquiditätskredite hatte der Kreis zu keinem Stichtag (JA 2023 und 2024, S. 12 f.).`},
+    {z:/^Finanzrechnung: Salden Plan und Ist/,t:()=>`In beiden Jahren war die laufende Verwaltung im Ist deutlich besser als geplant: 2023 +0,5 statt −11,5 Mio. EUR, 2024 +12,2 statt +3,7 Mio. EUR. Bei den Investitionen lagen Plan und Ist näher beieinander.`},
+    {z:/^Langfristig: Ansatz, Ergebnis und Jahresabschluss/,t:()=>`Das Jahresergebnis war 2023 um 16,5 Mio. EUR, 2024 um 7,6 Mio. EUR und 2025 um 17,2 Mio. EUR besser als geplant ${KZ("R")}. 2023 und 2025 kam das vor allem von geringeren Aufwendungen, 2024 von höheren Erträgen.`},
+    {z:/^Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt/,t:()=>`Für 2027 hat jeder neue Plan die Aufwendungen höher angesetzt, von 455,4 Mio. EUR im Plan 2024 auf 515,3 Mio. EUR jetzt (+59,9 Mio. EUR) ${KZ("R")}. Die Erträge wurden weniger stark angehoben (+41,7 Mio. EUR), deshalb ist das geplante Defizit 2027 um 18,1 Mio. EUR größer geworden.`}],
+  schulden:[
+    {z:/^Ungeklärter Widerspruch/,t:()=>`Für die ordentliche Rücklage zu Beginn 2027 nennt der Plan 19,7 Mio. EUR (${S27(92)}) und 24,6 Mio. EUR (${S27(769)}). Die Differenz von 4,9 Mio. EUR erklärt der Plan nicht ${KZ("R")}.`},
+    {z:/^Kreditschulden/,t:()=>`Die Kreditschulden sinken bis Ende 2026 auf 38,9 Mio. EUR, weil der Kreis seit 2024 weniger neue Kredite aufnimmt, als er tilgt. Ab 2027 nimmt er wieder neue Kredite auf (11,7 Mio. EUR 2027, je 16,8 Mio. EUR 2028 und 2029), der Stand steigt bis 2029 auf 72,8 Mio. EUR.`},
+    {z:/^Übersicht der Verbindlichkeiten/,t:()=>`Alle Verbindlichkeiten zusammen sinken laut Plan von 60,1 Mio. EUR zu Beginn 2026 auf 56,4 Mio. EUR zu Beginn 2027 (${S27(768)}). Gut zwei Drittel davon sind Investitionskredite, Liquiditätskredite gibt es zu Beginn 2027 nicht.`},
+    {z:/^Ordentliche Rücklage/,t:()=>`Die Herleitung im Vorbericht ergibt 19,7 Mio. EUR, die Rücklagenübersicht nennt 24,6 Mio. EUR ohne Herleitung. Beide Stände reichen nicht, um den Fehlbetrag 2027 von 35,0 Mio. EUR auszugleichen.`},
+    {z:/^Sonderrücklage für Investitionen/,t:()=>`Von 24,6 Mio. EUR Ende 2025 bleiben Ende 2026 voraussichtlich nur 2,2 Mio. EUR. Fast alles, 22,8 Mio. EUR, bezahlt Investitionen, die aus 2025 übertragen wurden.`},
+    {z:/^Finanzmittelbestand und Kassenkredite/,t:()=>`Das Geld auf den Konten sinkt von 109,2 Mio. EUR Ende 2025 auf 31,7 Mio. EUR Ende 2027 und ist ab 2028 negativ (${S27(122)}). Ende 2030 fehlen 85,1 Mio. EUR, die der Kreis über Kassenkredite überbrücken muss.`},
+    {z:/^Offene Fragen an die Verwaltung/,t:()=>{const n=document.querySelectorAll("#app section.block h2")&&[...document.querySelectorAll("#app section.block")].find(s=>/^Offene Fragen/.test(s.querySelector("h2")?.textContent||""))?.querySelectorAll("li").length;return `${n?n+" Fragen":"Einige Fragen"} lassen sich aus dem Plan allein nicht beantworten. Am wichtigsten ist der Stand der ordentlichen Rücklage zu Beginn 2027, weil davon abhängt, wie viel vom Fehlbetrag 2027 gedeckt ist.`}},
+    {z:/^Was der Plan zum Sondervermögen sagt/,t:()=>`Aus dem Sondervermögen plant der Kreis 2026 bis 2030 zusammen 32,9 Mio. EUR ein, davon 28,2 Mio. EUR für den Hochbau ${KZ("R")}. Das sind knapp zwei Fünftel aller Investitionseinzahlungen dieser Jahre (84,7 Mio. EUR).`},
+    {z:/^Die Maßnahmen/,t:()=>`13 Maßnahmen werden aus dem Sondervermögen bezahlt; die größten sind die Sekundarschule Leuna (8,0 Mio. EUR) und die beiden Bauten im Feuerwehrtechnischen Zentrum Blösien (6,0 und 7,5 Mio. EUR). Bei den großen Hochbauten trägt das Sondervermögen die Auszahlungen ganz, bei den Kreisstraßen gut die Hälfte ${KZ("R")}.`},
+    {z:/^Aussage der Verwaltung und Planzahlen/,t:()=>`Vier der fünf Aussagen zu Schulden und Rücklagen stimmen mit den Planzahlen überein, die zur Sonderrücklage allerdings erst ab 2028. Ungenau ist die Angabe zur ordentlichen Rücklage, weil der Stichtag falsch bezeichnet ist.`},
+    {z:/^Aussage der Verwaltung und Planzahlen/,t:()=>`Die Beträge zum Sondervermögen stimmen, nur eine Zeitangabe zu Wallwitz ist ungenau. Nicht zutreffend ist die Darstellung der Maßnahmen als neue Vorhaben, denn 12 der 13 standen schon in früheren Plänen.`},
+    {z:/^Tilgung$/,t:()=>`Der Kreis tilgt 2027 bis 2030 zusammen 15,5 Mio. EUR, nimmt aber 46,0 Mio. EUR neue Kredite auf; die Schulden steigen dadurch auf 69,3 Mio. EUR ${KZ("R")}. Erst 2030 tilgt er wieder mehr, als er neu aufnimmt (${S27(124)}).`,g:()=>grafSchuldendienst("tilgung")},
+    {z:/^Zinsen$/,t:()=>`Die Kreditzinsen steigen von 0,6 Mio. EUR (Ist 2025) auf 2,3 Mio. EUR 2029; 2027 bis 2030 sind es zusammen 7,1 Mio. EUR ${KZ("R")}. Weil ab 2028 auch die Zinserträge von Banken wegfallen, dreht das Zinsergebnis von +0,45 Mio. EUR 2027 auf −1,63 Mio. EUR 2028 ${KZ("R")}.`,g:()=>grafSchuldendienst("zinsen")},
+    {z:/^Verpflichtungsermächtigungen/,t:()=>`Mit dem Haushalt 2027 sollen Verpflichtungsermächtigungen von 34,1 Mio. EUR beschlossen werden, 25,7 Mio. EUR davon werden 2028 fällig (${S27(9)}, ${S27(124)}). Das sind 59 % der Investitionsauszahlungen, die der Finanzplan für 2028 vorsieht ${KZ("R")}.`,g:()=>grafSchuldendienst("ve")},
+    {z:/^Aussage der Verwaltung und Planzahlen/,t:()=>`Alle fünf Aussagen zu Tilgung, Zinsen und Verpflichtungsermächtigungen stimmen mit den Planzahlen überein. Der Vorbericht erwähnt aber nicht, dass ab 2028 die Zinsen steigen und die Bankzinsen entfallen, und für die angekündigten Kassenkredite plant er keine Zinsen ein ${KZ("R")}.`},
+    {z:/^Prüfung der These/,t:()=>`12 der 13 Maßnahmen standen schon in früheren Plänen; sie werden jetzt aus dem Sondervermögen statt aus eigenen Mitteln bezahlt. Das senkt Kreditbedarf und Kassenabfluss, den Fehlbetrag im Ergebnisplan senkt es nicht.`}],
+  leuna:[
+    {z:/^Zeitleiste/,t:()=>`Die Kreisumlage folgt der Gewerbesteuer Leunas: 177,1 Mio. EUR 2025, 110,2 Mio. EUR 2026, 123,7 Mio. EUR 2027. Zahlt Leuna viel, sinken zwei Jahre später die Schlüsselzuweisungen an den Kreis; 2025 erhielt er keine.`},
+    {z:/^Langfristreihe/,t:()=>`Leunas Anteil an der Kreisumlage schwankt zwischen 10,9 % (2023) und 48,5 % (2025), 2027 sind es 24,7 % ${KZ("R")}. Die übrigen 19 Gemeinden zahlen dagegen stetig mehr, von 70,0 Mio. EUR 2019 auf 93,1 Mio. EUR 2027.`},
+    {z:/^Kreisumlage je Einwohner/,t:()=>`Je Einwohner zahlt Leuna 2027 2.181 EUR Kreisumlage, gut viermal so viel wie eine mittlere Gemeinde (513 EUR) ${KZ("R")}. Unter den übrigen Gemeinden reicht die Spanne von 354 EUR (Nemsdorf-Göhrendorf) bis 1.187 EUR (Farnstädt).`},
+    {z:/^Auffälligkeiten je Gemeinde/,t:()=>`2027 fallen Leuna und Farnstädt auf: Beide zahlen je Einwohner mehr als das Doppelte des Medians und über 25 % mehr als im Vorjahr. Leuna ist in jedem Jahr seit 2019 auffällig, meist mit beiden Regeln.`},
+    {z:/^Kreisumlage je Gemeinde 2019/,t:()=>`Nach Leuna (30,6 Mio. EUR) zahlt Merseburg 2027 die höchste Kreisumlage (20,1 Mio. EUR). Seit 2019 ist ihr Betrag um 5,8 Mio. EUR gestiegen, so stark wie bei keiner anderen Gemeinde ${KZ("R")}.`},
+    {z:/^Kreisumlage: woher die Veränderung/,t:()=>`Die Kreisumlage steigt 2027 um 13,5 Mio. EUR. Zwei Drittel davon (8,9 Mio. EUR) kommen aus den höheren Schlüsselzuweisungen der Gemeinden im Vorjahr, 4,3 Mio. EUR aus der Gewerbesteuer ${KZ("R")}.`,
+     g:()=>{const it=[["Schlüsselzuweisungen der Gemeinden",8907.4],["Gewerbesteuer",4257.3],["Einkommensteuer",2149.1],["Umsatzsteuer",341.9],["Grundsteuer A",-323.1],["Grundsteuer B",-1833.2]].map(([l,v])=>({label:l,w:v*1000,d:v*1000}));
+       return grafVeraenderung({titel:"Woher der Anstieg der Kreisumlage 2027 kommt",unter:"Beitrag je Umlagegrundlage",art:"posten",items:it,quelle:`Anlage 3, S. 3; Zerlegung T7 ${KZ("R")}`});}},
+    {z:/^Wirkung auf den Kreishaushalt/,t:()=>`Nimmt Leuna 10 Mio. EUR mehr Gewerbesteuer ein, bleiben dem Kreis mit den voreingestellten Annahmen nach drei Jahren nur 0,74 Mio. EUR ${KZ("M")}. Von 4,05 Mio. EUR mehr Kreisumlage gehen 2,43 Mio. EUR Schlüsselzuweisung und 0,88 Mio. EUR Kreisumlage im Folgejahr wieder ab.`},
+    {z:/^Nachrechnung der Kreisumlage/,t:()=>`Die gedruckte Kreisumlage lässt sich für 2025 bis 2027 aus Umlagegrundlagen und Hebesätzen bis auf wenige Euro nachrechnen. Nur das Konto 418200 weicht 2026 ab, es nennt 109,9 statt 110,2 Mio. EUR.`}],
+  stellen:[
+    {z:/^Stellenübersicht aus dem Vorbericht/,t:()=>`Die Dauerstellen sind von 932,2 (2022) auf 1.021,6 (2026) gestiegen und bleiben 2027 gleich; neue Dauerstellen gibt es 2027 keine (${S27(38)}). Besetzt sind seit Jahren knapp 90 % der Stellen.`},
+    {z:/^Stellenplan Kernverwaltung/,t:()=>`Die Kernverwaltung hat 2027 128 Beamtenstellen und 887,599 Stellen für Beschäftigte, zusammen genauso viele wie 2026. Am 30.06.2026 waren davon 915,802 besetzt ${KZ("R")}.`},
+    {z:/^Stellen über die Jahre/,t:()=>`Seit 2022 sind 89,4 Dauerstellen dazugekommen, die meisten 2025 (37,5 neue Dauerstellen) ${KZ("R")}. Die Besetzungsquote schwankt dabei nur zwischen 87,8 % und 91,0 %.`},
+    {z:/^Stellen langfristig/,t:()=>`Von 2018 bis 2021 blieben die Dauerstellen bei gut 900, seitdem sind sie um 115,5 auf 1.021,6 gestiegen ${KZ("R")}. Die befristeten, aus dem Haushalt bezahlten Stellen haben sich von 10,6 (2018) auf 53,0 (2027) verfünffacht.`},
+    {z:/^Nachwuchs, Projekt- und befristete Stellen/,t:()=>`2027 sind 31 Stellen für Nachwuchskräfte, 15,8 Projektstellen und 53,039 befristete Stellen vorgesehen. Die Projektstellen sinken gegenüber 2026 von 21,8 auf 15,8 (${S27(40)}).`},
+    {z:/^Stellen und Personalaufwand je Amt, 2025/,t:()=>{const L=(D.personal?.amt||[]).filter(r=>r.besetzungsquote_ist_zu_soll2026_proz!=null&&r.amt_kz!=="ohne").sort((a,b)=>a.besetzungsquote_ist_zu_soll2026_proz-b.besetzungsquote_ist_zu_soll2026_proz);
+      return `Die Stellen ändern sich 2027 vor allem durch eine Verlagerung: Das Amt für IT bekommt 12,9 Stellen mehr, das Amt für Bildung hat 11,9 weniger (Medienzentrum). Am schwächsten besetzt waren am 30.06.2026: ${L.slice(0,2).map(r=>`${esc(r.amt)} (${pz1(r.besetzungsquote_ist_zu_soll2026_proz)})`).join(" und ")} ${KZ("R")}.`}},
+    {z:/^Personal je Amt$/,t:()=>{const L=(D.personal?.amt||[]).filter(r=>r.personalaufwand_diff_2026_2027!=null&&!["10","ohne"].includes(r.amt_kz)).sort((a,b)=>b.personalaufwand_diff_2026_2027-a.personalaufwand_diff_2026_2027);
+      const nm=r=>`im ${esc(r.amt)} (${sgn(r.personalaufwand_diff_2026_2027)} Mio. EUR, ${sgn(r.personalaufwand_diff_proz,pz1)})`, n=L.filter(r=>/P\d/.test(r.einst_muster_E011||"")).length, n7=L.filter(r=>/P7/.test(r.einst_muster_E011||"")).length;
+      return `Am stärksten steigt der Personalaufwand 2027 ${nm(L[0])} und ${nm(L[1])}, am stärksten sinkt er ${nm(L[L.length-1])} ${KZ("R")}. Bei ${n} Ämtern findet T4 mindestens ein Muster, bei ${n7} davon liegt der Ansatz 2026 über dem Ergebnis 2025 (P7) ${T4}.`},g:grafPersonalAmt},
+    {z:/^Personalbudget: Plan und Ergebnis/,t:()=>`Der Kreis hat sein Personalbudget von 2020 bis 2025 in jedem Jahr nicht ganz ausgeschöpft, am stärksten 2023 mit 2,6 Mio. EUR (96,0 %) ${T4}. Zuletzt lag das Ergebnis nur noch 0,5 Mio. EUR unter dem Plan (2025: 99,4 %).`,g:grafPersonalbudget},
+    {z:/^Personalaufwand \(Zeile 10\) in der Finanzplanung/,t:()=>`Für 2027 haben die Pläne den Personalaufwand immer höher angesetzt: 74,8 Mio. EUR im Plan 2024, 78,6 Mio. EUR im Plan 2025, 82,9 Mio. EUR im Plan 2026. Der Plan 2027 setzt mit 81,8 Mio. EUR erstmals weniger an als der Vorjahresplan.`},
+    {z:/^Deckt der Ansatz das Soll\?/,t:()=>`Der Ansatz reichte 2023 für 94,8 % der Soll-Stellen, 2025 nur noch für 89,0 % ${T4}. Weil nur knapp 88 % der Stellen besetzt waren, hat das Budget trotzdem gereicht.`},
+    {z:/^Soll-Stellen, Besetzungsquote und Personalaufwand je Stelle je Amt/,t:()=>`Die Besetzungsquote 2026 reicht je Amt von 63,5 % (Wirtschaftsförderung) bis 98,1 % (Organisation und Controlling), im Mittel sind es 90,1 % ${T4}. Das Ergebnis je besetzter Stelle ist von 2023 bis 2025 in 21 von 23 Ämtern gestiegen, insgesamt von 69.388 EUR auf 78.080 EUR.`},
+    {z:/^Stellenänderungen 2027/,t:()=>{const a=D.personal?.aend||[], k=x=>a.filter(r=>r.einst_aenderungsart.startsWith(x)), s=L=>L.reduce((t,r)=>t+(r.differenz||0),0);
+      return `Bei ${k("Mehrung").length} Einzelstellen steigt das Soll 2027 um zusammen ${fSt(s(k("Mehrung")))} Stellen, bei ${k("Minderung").length} sinkt es um ${fSt(-s(k("Minderung")))}; in der Summe bleibt der Stellenplan gleich ${T4}. Dazu werden ${k("Umbewertung").length} Stellen anders bewertet und ${k("Verlagerung").length} zwischen Produkten verschoben.`}}],
+  jugendhilfe:[
+    {z:/^Hilfearten · Aufwand/,t:()=>`Am meisten kostet die stationäre Hilfe zur Erziehung: 24,5 Mio. EUR 2027, bis 2030 steigt sie auf 32,2 Mio. EUR. Fast alle Hilfearten sind 2027 höher angesetzt als 2026, weniger nur die ambulanten Hilfen für junge Volljährige.`},
+    {z:/^Fallzahl und Aufwand je Fall je Hilfeart/,t:()=>`Bei den stationären Hilfen steigen 2027 vor allem die Fälle (242 auf 268), bei den ambulanten Hilfen und der Vollzeitpflege vor allem die Kosten je Fall. In der Finanzplanung bis 2030 bleiben die Fallzahlen meist gleich, nur die Kosten je Fall steigen.`},
+    {z:/^Jugendhilfe je Einwohner/,t:()=>`Die Hilfen je Einwohner sind von 70 EUR 2016 auf 261 EUR 2027 gestiegen, obwohl die Einwohnerzahl sinkt ${KZ("R")}. Der Zuschuss des Teilhaushalts je Einwohner hat sich von 179 EUR 2019 auf 355 EUR 2027 fast verdoppelt.`},
+    {z:/^Plausibilität: Aufwand je Fall/,t:()=>`Bei vier Hilfearten passen die Kosten je Fall zur bisherigen Entwicklung. Auffällig sind die Inobhutnahmen in Einrichtungen und die ambulante Eingliederungshilfe, deren Kosten je Fall seit 2020 jährlich um 23,4 % und 18,6 % steigen ${KZ("R")}.`},
+    {z:/^Menge oder Preis\?/,t:()=>`Bei der stationären Hilfe zur Erziehung treibt die Menge den Anstieg: 26 Fälle mehr kosten 2,4 Mio. EUR ${KZ("R")}. Bei der ambulanten Hilfe, der Vollzeitpflege und der stationären Eingliederungshilfe steigt dagegen vor allem der Preis je Fall.`},
+    {z:/^Befunde/,t:()=>`T3 hat 34 Unstimmigkeiten in den Produktblättern gefunden, meist Abweichungen zwischen Fallzahl mal Kosten je Fall und dem gedruckten Aufwand (13) und Finanzplanungen, die von Plan zu Plan wandern (13). Zwei Druckfehler betreffen Kennzahlen der UMA und der ambulanten Hilfe zur Erziehung.`}],
+  aufgaben:[
+    {z:/^Zusammenfassung/,t:()=>`Gestaltbar sind 2027 119,3 Mio. EUR Zuschussbedarf (Blöcke A und B), 8,1 Mio. EUR mehr als 2026; fast genauso viel, 117,4 Mio. EUR, ist Pflicht ohne Spielraum ${KZ("R")} ${KZ("E")}. Bis 2030 wächst der Block C am stärksten, auf 131,5 Mio. EUR.`},
+    {z:/^A Fachaufgaben/,t:()=>taAufgabenBlock("A Fachaufgaben")},
+    {z:/^B Interne Querschnittsdienste/,t:()=>taAufgabenBlock("B Interne Querschnittsdienste")},
+    {z:/^C Pflicht ohne Spielraum/,t:()=>taAufgabenBlock("C Pflicht ohne Spielraum")},
+    {z:/^D Deckungsmittel/,t:()=>taAufgabenBlock("D Deckungsmittel")}],
+  freiwillig:[
+    {z:/^Übersicht Zuschussbedarf/,t:()=>`Die freiwilligen Leistungen (Gruppen 1 bis 4) brauchen 2027 10,1 Mio. EUR Zuschuss, 0,2 Mio. EUR mehr als 2026 ${KZ("R")}. Bis 2030 steigen sie auf 11,6 Mio. EUR, vor allem weil 2030 die Sanierung der Burg Querfurt ansteht (1,2 Mio. EUR, ${S27(98)}).`},
+    {z:/^Verteilung auf die Gemeinden/,t:()=>`Am meisten freiwillige Leistungen kommen in Querfurt an: 2,9 Mio. EUR, 294 EUR je Einwohner, vor allem durch die Burg ${KZ("E")}. Merseburg folgt mit 2,2 Mio. EUR, das sind 63 EUR je Einwohner.`},
+    {z:/^Leistungen an und für die Gemeinden/,t:()=>`Rechnet man Hallen, Wohnheime und Investitionen am Standort hinzu, bleibt Querfurt vorn: Zu den 2,9 Mio. EUR freiwilliger Leistungen kommen 0,3 Mio. EUR für die Mehrzweckhalle und 0,7 Mio. EUR eigene Investitionen ${KZ("E")}. In Merseburg kommen vor allem Hallen hinzu (0,5 Mio. EUR).`},
+    ...["1 Kultur und Museen","2 Musikschulen und Volkshochschule","3 Wirtschaft, Tourismus, Breitband","4 Weitere freiwillige Aufgaben","5 Vergleichbare Zuwendungen in Pflichtaufgaben","6 Liegenschaften mit Mischnutzung"].map(g=>({z:new RegExp("^"+g.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")),t:()=>taFwGruppe(g)})),
+    {z:/^Burg Querfurt und Kultur: Fundstellen/,t:()=>`Die größten Beträge sind Investitionen in die Burg Querfurt: 4,4 Mio. EUR 2026 und 2027 aus dem Programm KulturInvest, die zu 50 % der Bund und zu 35 % das Land bezahlen (${S27(108)}). Außerhalb der Kulturprodukte stehen vor allem Erhaltungsmaßnahmen an Gebäuden in Querfurt (${S27(98)} bis 101).`}]
+};
+function taAnwenden(){
+  const L=TA[AKT]; if(!L) return; const app=$("#app"); if(!app) return;
+  const heads=[...app.querySelectorAll("h2,h3,summary")].filter(h=>!h.closest(".muster")&&!h.closest(".ta-kern"));
+  L.forEach(e=>{
+    const h=heads.find(x=>!x.dataset.ta&&e.z.test(x.textContent.trim().replace(/\s+/g," "))); if(!h) return;
+    let t=""; try{t=e.t()}catch(err){console.warn("Teilauswertung",e.z,err)} if(!t) return; h.dataset.ta="1";
+    let g=""; try{g=e.g?e.g():""}catch(err){console.warn("Teilauswertung Grafik",e.z,err)}
+    const html=`<div class="ta-kern"><p><b>Auf einen Blick:</b> ${t}</p>${g||""}</div>`;
+    if(h.tagName==="SUMMARY") h.parentElement.insertAdjacentHTML("beforebegin",html);
+    else if(h.tagName==="H2"){const sec=h.parentElement, ae=sec.querySelector(":scope > .abs-einf, :scope > p.hint"); (ae&&ae.previousElementSibling===h?ae:h).insertAdjacentHTML("afterend",html);}
+    else h.insertAdjacentHTML("afterend",html);
+  });
+}
 function musterAnwenden(){
   const app=$("#app"); if(!app) return;
   if(SEITE[AKT]&&!app.querySelector(".m-einf")){const k=app.querySelector(":scope > div:first-child");if(k&&!k.querySelector(".einf"))k.insertAdjacentHTML("beforeend",`<p class="einf">${SEITE[AKT]}</p>`);}
-  const A=AW[AKT]; if(!A||AKT==="lage") return;
+  const A=AW[AKT]; if(!A||AKT==="lage") return taAnwenden();
   app.querySelectorAll("section.block").forEach(sec=>{
     if(sec.classList.contains("muster")||sec.dataset.m) return; sec.dataset.m="1";
     const h=sec.querySelector(":scope > h2"); const t=h?h.textContent.trim():"";
     if(/^Faktencheck/.test(t)){const c={};sec.querySelectorAll(".badge.fc").forEach(b=>{if(b.closest("details"))return;c[b.textContent]=(c[b.textContent]||0)+1});
       const s=Object.entries(c).map(([k,v])=>`${v} ${k}`).join(", ");
-      h.insertAdjacentHTML("afterend",`<p class="abs-einf">Hier stehen die Aussagen der Verwaltung im Vorbericht neben den Planzahlen.${s?` Ergebnis: ${s}.`:""}</p>`);}
+      h.insertAdjacentHTML("afterend",`<p class="abs-einf">Hier stehen die Aussagen der Verwaltung im Vorbericht neben den Planzahlen.</p>${s?`<div class="ta-kern"><p><b>Auf einen Blick:</b> So halten die Aussagen der Verwaltung der Prüfung an den Planzahlen stand: ${s}.</p></div>`:""}`);}
     else if(h){const e=Object.entries(A.abschnitte||{}).find(([k])=>t.startsWith(k));if(e)h.insertAdjacentHTML("afterend",`<p class="abs-einf">${e[1]}</p>`);}
     // lange Fließtexte (Berichtsabschnitte): erster Absatz sichtbar, Rest zum Aufklappen
     if(sec.classList.contains("bericht")&&!/^Faktencheck|^Kernaussagen/.test(t)){const bt=sec.querySelector(":scope > .bt");
@@ -668,6 +790,7 @@ function musterAnwenden(){
     t.before(d); inn.append(t);
     let s=d.nextElementSibling; while(s&&s.matches("p.hint")){const x=s.nextElementSibling; inn.append(s); s=x;}
   });
+  taAnwenden();
 }
 new MutationObserver(()=>{if(!musterAnwenden.lauf){musterAnwenden.lauf=1;requestAnimationFrame(()=>{musterAnwenden.lauf=0;musterAnwenden()})}}).observe(document.getElementById("app"),{childList:true,subtree:true});
 
@@ -991,7 +1114,7 @@ const QBKURZ={"99-1":"Personal","99-2":"Abschreibungen","99-3":"ILV","99-4":"Hoc
 const SPRUNG={
   aenderungen:[["Ergebnisplan","#ae-0"],["Investitionen","#ae-1"],["Finanzierung","#ae-2"]],
   lage:[["Ausgleich","#A1"],["Kasse","#A2"],["Vorsicht","#A3"],["Investitionen","#A4"],["Treffsicherheit","#A5"],["Wer zahlt mit?","#wzm"]],
-  schulden:[["Widerspruch",/Widerspruch/],["Kredite",/^Kreditschulden/],["Verbindlichkeiten",/^Übersicht der Verbindlichkeiten/],["Rücklagen",/^Ordentliche Rücklage/],["Kasse",/^Finanzmittelbestand/],["Sondervermögen",/Sondervermögen/],["Offene Fragen",/^Offene Fragen/],["Hintergrund",/^Hintergrund/]],
+  schulden:[["Widerspruch",/Widerspruch/],["Kredite",/^Kreditschulden/],["Verbindlichkeiten",/^Übersicht der Verbindlichkeiten/],["Rücklagen",/^Ordentliche Rücklage/],["Kasse",/^Finanzmittelbestand/],["Sondervermögen",/Sondervermögen/],["Schuldendienst",/^Tilgung$/],["Offene Fragen",/^Offene Fragen/],["Hintergrund",/^Hintergrund/]],
   leuna:[["Zeitleiste",/^Zeitleiste/],["Langfristreihe",/^Langfristreihe/],["Anstieg 2027",/woher die Veränderung/],["Rechenbeispiel",/^Rechenbeispiel/],["Nachrechnung",/^Nachrechnung/]],
   stellen:[["Faktencheck",/^Faktencheck/],["Stellen",/^Stellen insgesamt/],["je Amt",/je Amt/],["Budget",/^Personalbudget/],["Änderungen 2027",/^Stellenänderungen/],["Wer zahlt mit?",/^Wer zahlt mit/]],
   jugendhilfe:[["Faktencheck",/^Faktencheck/],["Hilfearten",/^Hilfearten/],["Fälle/Kosten",/^Fallzahl/],["je Einwohner",/je Einwohner/],["Plausibilität",/^Plausibilität/],["Wer zahlt mit?",/^Wer zahlt mit/],["Menge/Preis",/^Menge oder Preis/],["Befunde",/^Befunde/]],
@@ -2204,7 +2327,34 @@ function vSchulden(){
   ${H.map(h=>`<article style="border:1px solid var(--line);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px;text-transform:none;letter-spacing:0;color:var(--fg)">${esc(h.titel)}</h3><div class="bt"><p>${mdInline(h.kernaussage)}</p></div></article>`).join("")}</div></div>`)}
   ${widerspruch}
   <h2 style="margin:8px 0 0">Verbindlichkeiten und Rücklagen</h2>${t10Abschnitte(v1)}
-  <h2 style="margin:8px 0 0">Sondervermögen Infrastruktur des Bundes</h2>${t10Abschnitte(T.berichte?.v2)}`;
+  <h2 style="margin:8px 0 0">Sondervermögen Infrastruktur des Bundes</h2>${t10Abschnitte(T.berichte?.v2)}
+  ${T.berichte?.v3?`<h2 style="margin:8px 0 0">Schuldendienst und Verpflichtungsermächtigungen</h2>${t10V3(T.berichte.v3)}`:""}`;
+}
+/* V3 (T10): Tilgung, Zinsen, Verpflichtungsermächtigungen. Je Teil: Worum es geht → Aussage in zwei Sätzen mit Grafik (TA) →
+   ausführliche Kernaussage und Tabellen von T10 eingeklappt. Daten: D.schulden.schuldendienst. */
+function t10V3(text){
+  const teile=String(text||"").split(/^## /m).slice(1);
+  return teile.map(t=>{const nl=t.indexOf("\n"), titel=t.slice(0,nl).trim().replace(/^\d+\s+/,""), body=t.slice(nl+1);
+    if(/^Kernaussage/.test(titel)) return "";
+    if(/Faktencheck/.test(titel)) return `<section class="block"><h2>Faktencheck</h2><div class="fcbox" style="margin-top:0"><h3>Aussage der Verwaltung und Planzahlen</h3><div class="bt">${md(body.replace(/^> ?/gm,""))}</div></div></section>`;
+    const sub={}; body.split(/^### /m).slice(1).forEach(x=>{const i=x.indexOf("\n"); sub[x.slice(0,i).trim()]=x.slice(i+1).replace(/^> ?/gm,"").trim();});
+    const rest=[sub["Auf einen Blick"]&&`**Ausführlich (Auswertung T10)**\n\n${sub["Auf einen Blick"]}`,sub["Weitere Details"]].filter(Boolean).join("\n\n");
+    return `<section class="block"><h2>${mdInline(titel)}</h2>${sub["Worum es geht"]?`<p class="abs-einf">${mdInline(sub["Worum es geht"])}</p>`:""}
+      ${rest?`<details class="spez"><summary>${WD}: ausführliche Kernaussage, Tabellen und Belege</summary><div class="spez-in bericht"><div class="bt">${md(rest)}</div></div></details>`:""}</section>`;}).join("");
+}
+const sdW=(serie)=>{const o={};(serie?.werte||[]).forEach(x=>o[x.jahr]=x.wert*1000);return o};
+function grafSchuldendienst(art){
+  const SD=D.schulden?.schuldendienst; if(!SD) return "";
+  if(art==="tilgung"){const S=SD.tilgung.serien, ti=sdW(S.find(x=>x.name==="Tilgung")), ka=sdW(S.find(x=>x.name==="Kreditaufnahme"));
+    return grafik({titel:"Tilgung und neue Kredite 2021 bis 2030",unter:"Mio. EUR; bis 2025 Ist, ab 2026 Plan und Finanzplanung",jahre:[2021,2022,2023,2024,2025,2026,2027,2028,2029,2030],
+      serien:[{name:"Tilgung (senkt die Schulden)",werte:ti,farbe:"var(--gut)",plan:plan25},{name:"neue Kredite (erhöhen die Schulden)",werte:ka,farbe:"var(--schlecht)",plan:plan25}],hoehe:210,quelle:`${S27(36)}, ${S27(124)}, Jahresabschlüsse 2023 und 2024; Auswertung T10`});}
+  if(art==="zinsen"){const S=SD.zinsen.serien, za=sdW(S.find(x=>/Zinsaufwand/.test(x.name))), ze=sdW(S.find(x=>/Zinserträge/.test(x.name)));
+    return grafik({titel:"Zinsaufwand und Zinserträge 2021 bis 2030",unter:"Mio. EUR; bis 2025 Ist, ab 2026 Plan und Finanzplanung",jahre:[2021,2022,2023,2024,2025,2026,2027,2028,2029,2030],fv:(v,d=1)=>mio(v,d),
+      serien:[{name:"Zinsaufwand Kommunalkredite",werte:za,farbe:"var(--schlecht)",plan:plan25},{name:"Zinserträge von Banken",werte:ze,farbe:"var(--gut)",plan:plan25}],hoehe:210,quelle:`${S27(36)}, ${S27(767)}; Auswertung T10`});}
+  if(art==="ve"){const L=SD.ve.je_satzung||[];
+    return hbalken({titel:"Verpflichtungsermächtigungen je Haushaltssatzung",unter:"Mio. EUR; Vorgriff auf Investitionsauszahlungen der Folgejahre",
+      items:L.map(x=>({label:esc(x.haushalt),wert:x.wert*1000,farbe:/2027/.test(x.haushalt)?"var(--accent)":"var(--muted)"})),quelle:`Haushaltssatzungen, Belege in der Tabelle; Auswertung T10`});}
+  return "";
 }
 function berichtBlock(ebene,key){
   const B=D.bericht; if(!B) return "";

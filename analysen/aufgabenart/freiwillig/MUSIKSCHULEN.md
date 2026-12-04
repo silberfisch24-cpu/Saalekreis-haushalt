@@ -1,7 +1,9 @@
-# Musikschulen des Landkreises – Abschnittsentwurf (T14)
+# Musikschulen des Landkreises (T14)
 
-> **Entwurf zur Freigabe durch Christian** · Stand 04.12.2026 · T14 · noch nicht von P geprüft, noch nicht im Atlas.
-> Teil der Auswertung „Freiwillige Leistungen“ (ergänzt dort Abschnitt 2.3 und die Kennzahl „Zuschuss je Schüler“).
+> Stand 04.12.2026 · T14 · Einbau in den Atlas freigegeben von Christian (04.12.2026, 23:14 Uhr), Prüfung durch P ausstehend.
+> Kapitel „Musikschulen“ auf der Seite „Freiwillige Leistungen im Einzelnen“ (#freiwillig). Ergänzt dort Gruppe 2 und
+> Abschnitt „Kosten je Nutzer“; der Zuschuss je Schüler ist dort und hier gleich abgegrenzt (Ergebnis nach interner
+> Leistungsverrechnung ÷ Schüler laut Produktblatt).
 > Belege: „S.“ = Seite in `HH2027_T1`; Vorjahre `HH2023` (raw/pdf/2023_Beschluss_HH-Plan.pdf), `HH2025_T1`, `HH2026_T1`.
 > Ratsinfo: BV 845/2025 (kvonr 5011, Beschluss Kreistag 29.10.2025, TOP 9). Webquellen mit Abrufdatum am Ende.
 > Kennzeichnung: ohne Zusatz = Fakt · **[R]** = eigene Rechnung · **[KI]** = Einschätzung, nur im eigenen Abschnitt.
@@ -21,7 +23,30 @@ der Kosten, das Land 14 %, die Eltern und Schüler über Entgelte 18 % (S. 510�
 Personal: Die Festanstellung von 52 früheren Honorarlehrkräften auf 15,5 befristeten Stellen kostet 2027 laut Verwaltung
 1,15 Mio. EUR (BV 845/2025). Das größte Kostenrisiko liegt nicht im Urteil selbst, denn der Kreis hat schon umgestellt,
 sondern in **zwei Daten im Jahr 2027**: Die Landesförderrichtlinien laufen am 31.05. und 30.06.2027 aus, und die
-15,5 Stellen sind bis 31.12.2027 befristet.
+15,5 Stellen sind bis 31.12.2027 befristet. Die Schülerzahl ist dabei kaum gewachsen, deshalb steigen die Kosten je
+Schüler: im Ist von 1.440 EUR (2021) auf 1.864 EUR (2025), um 29 % [R].
+
+## Zeitreihe: Schüler und Kosten je Schüler
+
+**Auf einen Blick:** Die Schülerzahl liegt seit 2021 im Ist fast unverändert bei rund 2.100, die Kosten je Schüler sind
+bis 2025 um 29 % gestiegen [R]. Der Plan 2027 rechnet mit 2.285 Schülern, 9 % mehr als im Ist 2025; nur deshalb sinken
+die Kosten je Schüler im Plan leicht auf 1.806 EUR [R].
+
+Gezeigt wird je Schule das Ist, wo es vorliegt (2021, 2023, 2024, 2025), sonst der Plan (2022 und 2026 Ansatz, 2027 Plan,
+2028 bis 2030 Finanzplanung). Für 2022 gibt es kein Ist, weil der Plan 2024 nur als Kurzfassung veröffentlicht ist.
+**Kosten** sind die ordentlichen Aufwendungen und die interne Leistungsverrechnung des Produkts (Zeilen 17 und 24),
+**Zuschuss** ist der Betrag, den der Kreis nach Abzug aller Erträge trägt (Zeile 25). Schüler laut Kennzahl im
+Produktblatt. Je Schüler ist Rechnung [R]. Werte je Jahr und Schule mit Belegen in der Tabelle „Zeitreihe je Schule“
+unter „Weitere Details“.
+
+- Halle hat durchgehend die niedrigsten Kosten je Schüler (Ist 2025: 1.523 EUR), Merseburg (2.034 EUR) und Querfurt
+  (2.079 EUR) liegen gleichauf [R].
+- Der Ansatz 2026 lag mit 3,43 Mio. EUR Kosten deutlich unter dem Ist 2025 (3,91 Mio. EUR) und unter dem Plan 2027
+  (4,13 Mio. EUR) (HH2026_T1 S. 474–482; S. 510–518) [R]. Der Knick 2026 in der Grafik ist also ein Planwert, kein
+  Rückgang.
+- **Auffällig [Muster]:** Die geplanten Schülerzahlen liegen über allen Ist-Werten seit 2021 (Ist 2.064 bis 2.108;
+  Ansatz 2022: 2.160, Ansatz 2026: 2.204, Plan 2027: 2.285) [R]. Kommen 2027 wieder nur rund 2.100 Schüler, liegen die
+  Kosten je Schüler bei rund 1.960 EUR statt 1.806 EUR [R].
 
 ## 1. Was es gibt: Träger, Standorte, Schüler
 
@@ -72,12 +97,14 @@ Bedarf um 32 % [R]. Treiber sind die Tarifentgelte (Konto 501200), die von 1,6 M
 von 332 TEUR (Ist 2021) auf 592 TEUR (Ist 2025) und 575 TEUR (Plan 2027) [R]. Bis 2030 steigt der Zuschussbedarf laut
 Finanzplanung auf 2,9 Mio. EUR (+9 %) (S. 511, 515, 518) [R].
 
-**Grafik 1 (Atlas): Wer zahlt 2027?** Gestapelter Balken, Gesamtkosten 4,13 Mio. EUR einschließlich interner
-Leistungsverrechnung: Kreis 2,71 Mio. EUR (65,6 %), Entgelte 747 TEUR (18,1 %), Land 575 TEUR (13,9 %), übrige Erträge
-97 TEUR (2,3 %) (S. 510–518) [R].
+**Wer zahlt 2027?** Von den Gesamtkosten von 4,13 Mio. EUR einschließlich interner Leistungsverrechnung trägt der Kreis
+2,71 Mio. EUR (65,6 %), die Eltern und Schüler über Entgelte 747 TEUR (18,1 %), das Land 575 TEUR (13,9 %); übrige
+Erträge sind 97 TEUR (2,3 %) (S. 510–518) [R].
 
-**Grafik 2 (Atlas): Von Honorar zu Festanstellung, 2021 bis 2030.** Linien in TEUR: Zuschussbedarf Kreis, Tarifentgelte,
-Honorare, Landeszuweisung (Tabelle unten).
+**Personal im Produktblatt:** Der Personaleinsatz steht von 2023 bis 2027 fast gleich bei 32,5 bis 32,7 VbE (HH2023
+S. 449, 452, 456; S. 509, 512, 516) [R], obwohl 2024 die 15,5 befristeten Stellen dazukamen. Ob die befristeten Stellen im VbE-Wert
+des Produktblatts enthalten sind, sagt der Plan nicht; der Personalaufwand (Tarifentgelte) zeigt den Anstieg deutlich
+(Tabelle unten).
 
 **Auffällig [Muster]: Die Schülerzahl im Haushalt ist größer als die Zahl der Verwaltung.** Der Plan nennt für 2025
 zusammen 2.098 Schüler, die Beschlussvorlage zum selben Jahr 1.874 Schüler plus 499 in Kooperationen (S. 509, 512, 516;
@@ -137,7 +164,8 @@ und der Anteil der Schüler aus Halle.
    in den Grundzahlen enthalten?
 3. Stand des angekündigten Musikschulkonzepts und Pläne für die Zeit nach dem 31.12.2027.
 4. Erwartete Landesförderung ab 07/2027 und Stand der Nachfolgeregelung für beide Richtlinien.
-5. Hat eine Betriebsprüfung der Rentenversicherung die Honorarzeit geprüft? Gibt es Rückstellungen?
+5. Sind die 15,5 befristeten Stellen im Personaleinsatz der Produktblätter (32,7 VbE) enthalten?
+6. Hat eine Betriebsprüfung der Rentenversicherung die Honorarzeit geprüft? Gibt es Rückstellungen?
 
 ## Weitere Details
 
@@ -149,6 +177,53 @@ und der Anteil der Schüler aus Halle.
 | Tarifentgelte (501200) | 1.644 | 1.693 | 2.302 | 2.526 | 2.070 | 2.641 | 2.820 | HH2023 S. 450/453/457; HH2025_T1 S. 471/474/478; HH2026_T1 S. 475/478/481; S. 510/513/517 |
 | Honorare (501900) | 376 | 474 | 147 | 8 | 8 | 13 | 13 | wie oben |
 | Landeszuweisung (414100) | 332 | 406 | 466 | 592 | 525 | 575 | 575 | wie oben |
+
+**Zeitreihe je Schule** (Ist, wo vorhanden, sonst Plan; Kosten und Zuschuss in EUR; je Schüler [R]). Maschinenlesbar:
+`musikschulen_reihe.csv`, erzeugt mit `erzeuge_musikschulen.py`. Belege: Ist 2021 und Ansatz 2022 HH2023 S. 449–458,
+Ist 2023 HH2025_T1 S. 470–479, Ist 2024 HH2026_T1 S. 474–482, ab Ist 2025 HH2027_T1 S. 509–518.
+
+| Schule | Jahr | Art | Stellen (VbE) | Schüler | Kosten | Kosten je Schüler | Zuschuss | Zuschuss je Schüler |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| Merseburg | 2021 | Ist | – | 749 | 1.162.803 | 1.552 | 767.522 | 1.025 |
+| Merseburg | 2022 | Plan | – | 750 | 1.289.100 | 1.719 | 871.500 | 1.162 |
+| Merseburg | 2023 | Ist | 13,829 | 749 | 1.272.452 | 1.699 | 802.601 | 1.072 |
+| Merseburg | 2024 | Ist | – | 758 | 1.479.729 | 1.952 | 958.474 | 1.264 |
+| Merseburg | 2025 | Ist | 13,854 | 751 | 1.527.505 | 2.034 | 933.774 | 1.243 |
+| Merseburg | 2026 | Plan | 13,688 | 744 | 1.402.500 | 1.885 | 837.600 | 1.126 |
+| Merseburg | 2027 | Plan | 13,738 | 775 | 1.732.300 | 2.235 | 1.155.800 | 1.491 |
+| Merseburg | 2028 | Finanzplanung | – | 775 | 1.765.100 | 2.278 | 1.186.800 | 1.531 |
+| Merseburg | 2029 | Finanzplanung | – | 775 | 1.815.700 | 2.343 | 1.238.000 | 1.597 |
+| Merseburg | 2030 | Finanzplanung | – | 775 | 1.838.700 | 2.373 | 1.261.000 | 1.627 |
+| Querfurt | 2021 | Ist | – | 575 | 933.220 | 1.623 | 627.809 | 1.092 |
+| Querfurt | 2022 | Plan | – | 660 | 980.000 | 1.485 | 644.000 | 976 |
+| Querfurt | 2023 | Ist | 8,923 | 567 | 1.008.088 | 1.778 | 632.678 | 1.116 |
+| Querfurt | 2024 | Ist | – | 568 | 1.156.294 | 2.036 | 747.832 | 1.317 |
+| Querfurt | 2025 | Ist | 8,923 | 597 | 1.241.191 | 2.079 | 776.909 | 1.301 |
+| Querfurt | 2026 | Plan | 9,090 | 660 | 1.044.000 | 1.582 | 591.000 | 895 |
+| Querfurt | 2027 | Plan | 9,140 | 660 | 1.256.600 | 1.904 | 782.100 | 1.185 |
+| Querfurt | 2028 | Finanzplanung | – | 660 | 1.278.000 | 1.936 | 803.500 | 1.217 |
+| Querfurt | 2029 | Finanzplanung | – | 660 | 1.303.300 | 1.975 | 828.900 | 1.256 |
+| Querfurt | 2030 | Finanzplanung | – | 660 | 1.325.600 | 2.008 | 851.400 | 1.290 |
+| Halle | 2021 | Ist | – | 740 | 876.684 | 1.185 | 652.135 | 881 |
+| Halle | 2022 | Plan | – | 750 | 908.400 | 1.211 | 671.000 | 895 |
+| Halle | 2023 | Ist | 9,769 | 792 | 880.392 | 1.112 | 601.720 | 760 |
+| Halle | 2024 | Ist | – | 750 | 1.049.284 | 1.399 | 719.391 | 959 |
+| Halle | 2025 | Ist | 9,756 | 750 | 1.142.372 | 1.523 | 754.968 | 1.007 |
+| Halle | 2026 | Plan | 9,756 | 800 | 985.900 | 1.232 | 661.200 | 826 |
+| Halle | 2027 | Plan | 9,806 | 850 | 1.138.900 | 1.340 | 771.300 | 907 |
+| Halle | 2028 | Finanzplanung | – | 850 | 1.157.800 | 1.362 | 790.400 | 930 |
+| Halle | 2029 | Finanzplanung | – | 850 | 1.183.600 | 1.392 | 816.500 | 961 |
+| Halle | 2030 | Finanzplanung | – | 900 | 1.203.200 | 1.337 | 836.400 | 929 |
+| **Summe** | 2021 | Ist | – | 2.064 | 2.972.707 | 1.440 | 2.047.466 | 992 |
+| **Summe** | 2022 | Plan | – | 2.160 | 3.177.500 | 1.471 | 2.186.500 | 1.012 |
+| **Summe** | 2023 | Ist | 32,521 | 2.108 | 3.160.933 | 1.499 | 2.036.999 | 966 |
+| **Summe** | 2024 | Ist | – | 2.076 | 3.685.307 | 1.775 | 2.425.697 | 1.168 |
+| **Summe** | 2025 | Ist | 32,533 | 2.098 | 3.911.068 | 1.864 | 2.465.651 | 1.175 |
+| **Summe** | 2026 | Plan | 32,534 | 2.204 | 3.432.400 | 1.557 | 2.089.800 | 948 |
+| **Summe** | 2027 | Plan | 32,684 | 2.285 | 4.127.800 | 1.806 | 2.709.200 | 1.186 |
+| **Summe** | 2028 | Finanzplanung | – | 2.285 | 4.200.900 | 1.838 | 2.780.700 | 1.217 |
+| **Summe** | 2029 | Finanzplanung | – | 2.285 | 4.302.600 | 1.883 | 2.883.400 | 1.262 |
+| **Summe** | 2030 | Finanzplanung | – | 2.335 | 4.367.500 | 1.870 | 2.948.800 | 1.263 |
 
 **Je Schule 2027** (S. 510–518)
 

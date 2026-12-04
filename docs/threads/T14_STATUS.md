@@ -18,5 +18,11 @@ Erst Recherche und Entwurf an Christian; Atlas erst nach Freigabe; danach PR an 
 ## Anfragen an andere Threads
 - R: Normenabgleich erledigt (PR #176, R-Q49–R-Q56), eingearbeitet 04.12.2026.
 
+- Freigabe Christian 04.12.2026, 23:14 Uhr: Einbau mit Zeitreihe Schüler und Kosten je Schüler (Ist, wo vorhanden,
+  sonst Plan). Erledigt: `erzeuge_musikschulen.py` → `musikschulen_reihe.csv` (2021–2030, je Schule und Summe),
+  Export `freiwillig_zusatz.musikschulen` in `scripts/export_suche.py`, Kapitel `fwMusikschulen()` in
+  `dashboard/index.html` (#musikschulen, Sprungleiste, Verweise aus Gruppe 2 und „Je Nutzer“). Prüfskript ohne neue Befunde.
+
 ## Nächster Schritt
-- Freigabe Christian → Einbau in Atlas (Abschnitt freiwillige Leistungen) → PR an P → T2.
+- Prüfung durch P (PR), danach Meldung an T2 zum Veröffentlichen (DV erhöhen).
+- Offen bei Christian: Kasten „Was heißt das für den Kreistag?“ (angeboten, keine Antwort).

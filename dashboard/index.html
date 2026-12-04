@@ -1157,7 +1157,7 @@ const SPRUNG={
   stellen:[["Faktencheck",/^Faktencheck/],["Stellen",/^Stellen insgesamt/],["je Amt",/je Amt/],["Budget",/^Personalbudget/],["Änderungen 2027",/^Stellenänderungen/],["Wer zahlt mit?",/^Wer zahlt mit/]],
   jugendhilfe:[["Faktencheck",/^Faktencheck/],["Hilfearten",/^Hilfearten/],["Fälle/Kosten",/^Fallzahl/],["je Einwohner",/^Jugendhilfe je Einwohner/],["Nachbarkreise",/^Vergleich Nachbarkreise/],["Plausibilität",/^Plausibilität/],["Wer zahlt mit?",/^Wer zahlt mit/],["Menge/Preis",/^Menge oder Preis/],["Befunde",/^Befunde/]],
   aufgaben:[["Wer zahlt mit?",/^Wer zahlt mit/],["Überblick",/^Zusammenfassung/],["A Fachaufgaben",/^A Fach/],["B Interne Dienste",/^B Interne/],["C Pflicht",/^C Pflicht/],["D Deckungsmittel",/^D Deckung/]],
-  freiwillig:[["Befund Burg/Museen","#befund-kultur"],["Wer zahlt mit?",/^Wer zahlt mit/],["Je Nutzer","#jenutzer"],["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt und Kultur/]]};
+  freiwillig:[["Befund Burg/Museen","#befund-kultur"],["Wer zahlt mit?",/^Wer zahlt mit/],["Je Nutzer","#jenutzer"],["Musikschulen","#musikschulen"],["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt und Kultur/]]};
 let GRUPPE="hh", N3={};
 function navOben(h,bereich){
   const g=["aw","hh","hi"].find(k=>NAV2[k].some(x=>x[0]===bereich)); if(g) GRUPPE=g;
@@ -2163,6 +2163,7 @@ function vFreiwillig(){
   ${fwMainFinding()}
   ${wzmFreiwillig()}
   ${fwJeNutzer()}
+  ${fwMusikschulen()}
   <div id="fw-body">${fwBody()}</div>`;
 }
 /* Block im Format der T5-Abschnitte: „Worum es geht“ (Einführung), „Kernaussage“/„Auf einen Blick“ (Kasten), weitere sichtbare
@@ -2196,7 +2197,28 @@ function fwJeNutzer(){ // Abschnitt „1a. Kosten je Nutzer 2023–2027“ (T5, 
   const A=D.freiwillig_zusatz?.je_nutzer; if(!A) return "";
   return t5Block({id:"jenutzer",titel:A.titel.replace(/^1a\.\s*/,""),text:A.text,sichtbar:x=>/^\*\*Gebäudeunterhalt\b/.test(x),
     mehr:"Treiber, Auffälligkeit, Objekte ohne Nutzerzahl",
-    link:`<a href="${BER("analysen/aufgabenart/freiwillig/AUSWERTUNG.md",fwSlug(A.titel))}">Ausführlich mit Tabelle: Auswertung T5, Abschnitt 1a</a>`});
+    link:`<a href="${BER("analysen/aufgabenart/freiwillig/AUSWERTUNG.md",fwSlug(A.titel))}">Ausführlich mit Tabelle: Auswertung T5, Abschnitt 1a</a>${D.freiwillig_zusatz?.musikschulen?` · Musikschulen je Schule seit 2021: <a href="#freiwillig" onclick="zuAbschnitt('musikschulen');return false">Kapitel Musikschulen</a>`:""}`});
+}
+/* Kapitel Musikschulen (T14, Christian 04.12.2026 23:14): Zeitreihe je Schule, Ist wo vorhanden, sonst Plan.
+   Texte aus analysen/aufgabenart/freiwillig/MUSIKSCHULEN.md, Werte aus musikschulen_reihe.csv. Vergleich der Schulen ohne Wertung. */
+const T14=`<span class="badge" title="Rechnung des Threads T14 aus den Haushaltsplänen – keine Angabe des Landkreises">Auswertung T14</span>`;
+const MS_SCHULE=[["Merseburg","Merseburg (Quantz)","var(--accent)"],["Querfurt","Querfurt (Burgmusikschule)","var(--ist)"],["Halle","Halle (Carl Loewe)","var(--fg)"]];
+function fwMusikschulen(){
+  const A=D.freiwillig_zusatz?.musikschulen; if(!A?.reihe?.length) return "";
+  const R=A.reihe, jahre=[...new Set(R.map(r=>r.jahr))].sort((a,b)=>a-b);
+  const ser=feld=>MS_SCHULE.map(([k,name,farbe])=>{const w={},pl={}; R.filter(r=>r.schule===k).forEach(r=>{w[r.jahr]=r[feld]; pl[r.jahr]=r.wertart!=="Ist";}); return {name,werte:w,plan:j=>pl[j],farbe};});
+  const gz=v=>Math.round(v).toLocaleString("de-DE"), lb=(_,i)=>[2027,2030].includes(jahre[i]); // Werte nur an Plan 2027 und 2030; sonst überlagern sich die Beschriftungen
+  const P=A.text.split(/\n\s*\n/).map(x=>x.trim()), lab=re=>(P.find(x=>re.test(x))||"").replace(re,"").trim();
+  const einf=lab(/^\*\*Worum es geht:\*\*\s*/), kern=lab(/^\*\*Kernaussage:\*\*\s*/);
+  const Z=A.zeitreihe.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean), zb=(Z.find(x=>/^\*\*Auf einen Blick:\*\*/.test(x))||"").replace(/^\*\*Auf einen Blick:\*\*\s*/,""), zrest=Z.filter(x=>!/^\*\*Auf einen Blick:\*\*/.test(x)).join("\n\n");
+  const q=`Produktblätter 26311, 26312, 26313: Ist 2021 und Ansatz 2022 HH2023 S. 449 bis 458 (Plan 2023, nicht im Atlas), Ist 2023 ${beleg("HH2025_T1",470)} bis 479, Ist 2024 und Ansatz 2026 ${beleg("HH2026_T1",474)} bis 482, ab Ist 2025 ${S27(509)} bis 518; je Schüler ${KZ("R")}`;
+  const g1=grafik({titel:"Schüler je Musikschule",unter:"Anzahl laut Produktblatt; Ist 2021 und 2023 bis 2025, sonst Plan bzw. Finanzplanung",typ:"linie",jahre,serien:ser("schueler"),fv:gz,einheit:"Schüler",quelle:q,labels:lb});
+  const g2=grafik({titel:"Kosten je Schüler",unter:"EUR je Schüler; ordentliche Aufwendungen und interne Leistungsverrechnung geteilt durch Schüler. Vergleich der Schulen ohne Wertung.",typ:"linie",jahre,serien:ser("kosten_je_schueler"),fv:gz,einheit:"EUR je Schüler",quelle:q,labels:lb});
+  return mitBasis(T5DIR,()=>`<section class="block" id="musikschulen"><h2>Musikschulen ${T14}</h2>
+  ${einf?`<p class="abs-einf">${mdInline(einf)}</p>`:""}${kern?`<div class="m-kern"><p>${mdInline(kern)}</p></div>`:""}
+  <h3>Zeitreihe: Schüler und Kosten je Schüler</h3>${zb?`<div class="ta-kern"><p><b>Auf einen Blick:</b> ${mdInline(zb)}</p></div>`:""}
+  <div class="m-graf">${g1}${g2}</div>
+  <details class="spez"><summary>${WD}: Abgrenzung, Zeitreihe je Schule mit Belegen, Standorte und Gemeinden, Kosten, Rechtslage, Kostenrisiko, Fragen an die Verwaltung</summary><div class="spez-in">${md(zrest)}${md(A.details.replace(/^## Weitere Details\s*$/m,"### Tabellen"))}<p><a href="${BER(A.datei)}">Als Bericht öffnen</a></p></div></details></section>`);
 }
 function fwMainFinding(){ // Main Finding Kultur: Burg Querfurt und Museen (T5, PR #186); Platz vorläufig oben auf #freiwillig
   const A=D.freiwillig_zusatz?.main_finding; if(!A) return "";
@@ -2328,7 +2350,7 @@ function fwBody(){
     ${t5Sichtbar(D.freiwillig_zusatz?.datenlage_kultur,{ohneBild:/gegencheck_besucher|zahlende Besucher/})}</section>${FWG==="alle"?fwVerteilung()+`<div id="gt-body">${fwTransfer()}</div>`:""}`;
   for(const g of grp.filter(g=>FWG==="alle"||g===FWG)){
     const L=F.filter(r=>r.gruppe===g);
-    html+=`<section class="block"><h2>${esc(g)}</h2>${FW_GRP[g[0]]?`<p class="hint">${FW_GRP[g[0]]}</p>`:""}<div class="tbl"><table>${yearHead("Objekt")}
+    html+=`<section class="block"><h2>${esc(g)}</h2>${FW_GRP[g[0]]?`<p class="hint">${FW_GRP[g[0]]}</p>`:""}${g[0]==="2"&&D.freiwillig_zusatz?.musikschulen?`<p class="hint">Musikschulen mit Zeitreihe der Schüler und Kosten je Schüler, Standorten und Rechtslage: <a href="#freiwillig" onclick="zuAbschnitt('musikschulen');return false">Kapitel Musikschulen</a>.</p>`:""}<div class="tbl"><table>${yearHead("Objekt")}
     ${L.map(r=>{const w=fwW(r),pr=r.typ==="produkt"?r.schluessel:String(r.schluessel).split(".")[0];
       const meta0=[r.ertraege_2027!=null?`Ertrag 2027 ${fmt(r.ertraege_2027)}`:"",r.aufwendungen_2027!=null?`Aufwand 2027 ${fmt(r.aufwendungen_2027)}`:"",r.personal_2027!=null?`davon Personal ${fmt(r.personal_2027)}`:"",r.kostendeckung_2027_proz!=null?`Kostendeckung ${r.kostendeckung_2027_proz.toLocaleString("de-DE")} %`:"",r.vbe!=null?`${r.vbe.toLocaleString("de-DE")} VbE`:"",r.invest_saldo_2026_2030?`Investitionen 2026–2030 ${fmt(r.invest_saldo_2026_2030)}`:""].filter(Boolean).join(" · ");
       return `<tr class="hasx ${r.in_summe==="ja"?"":"sub"}"><td><span class="k">${r.nr}</span> ${esc(r.titel)} <span class="hint"><a href="#p-${pr}">${pr}</a>${r.typ==="konto"?" · "+String(r.schluessel).split(",").map((k,i)=>(k.startsWith("-")?"− ":i?"+ ":"")+"Konto "+esc(k.split(".")[1]||k)).join(" "):""}</span>${r.in_summe!=="ja"?` <span class="badge">Teil von <a href="#p-${esc(r.teil_von)}">${esc(r.teil_von)}</a>, nicht addiert</span>`:""}

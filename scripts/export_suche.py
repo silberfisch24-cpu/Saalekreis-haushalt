@@ -124,19 +124,29 @@ def freiwillig_zusatz():
     num = {"planjahr", "haushaltsjahr", "betrag_eur", "seite", "einwohner", "kreisumlage_eur", "seite_ew", "seite_ku",
            "median_eur", "abweichung_proz"}
     lang = lambda name: [{k: (_zahl(v) if k in num else v) for k, v in r.items()} for r in lies(d / "verteilung" / name, ";")]
-    # Abschnitt „1a. Kosten je Nutzer“ (T5, PR #180) als eigener Block auf der Seite: Text bis „Weitere Details“, Grafik als data-URI
-    je_nutzer = None
+    # Abschnitt „1a. Kosten je Nutzer“ (T5, PR #180) als eigener Block auf der Seite: Text bis „Weitere Details“, Grafiken als data-URI
+    import base64
+    def bilder(t, basis):
+        def b(m):
+            g = basis / m.group(2)
+            return (f"![{m.group(1)}](data:image/svg+xml;base64,{base64.b64encode(g.read_bytes()).decode()})"
+                    if g.suffix == ".svg" and g.exists() else m.group(0))
+        return re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", b, t)
+    je_nutzer = main_finding = None
     aus = d / "freiwillig" / "AUSWERTUNG.md"
     if aus.exists():
-        import base64
         m = re.search(r"^## (1a\. [^\n]+)\n(.*?)(?=^### Weitere Details|^## )", aus.read_text(encoding="utf-8"), re.M | re.S)
         if m:
-            def bild(b):
-                g = aus.parent / b.group(2)
-                return (f"![{b.group(1)}](data:image/svg+xml;base64,{base64.b64encode(g.read_bytes()).decode()})"
-                        if g.suffix == ".svg" and g.exists() else b.group(0))
-            je_nutzer = dict(titel=m.group(1), text=re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", bild, m.group(2).strip()))
-    return dict(faktencheck=fc, zusatz=lies(d / "freiwillig" / "analyse_zusatz.csv", "|"), kultur=kultur, je_nutzer=je_nutzer,
+            je_nutzer = dict(titel=m.group(1), text=bilder(m.group(2).strip(), aus.parent))
+    # Main Finding Kultur (T5, PR #186): Titel, sichtbarer Teil bis „### Weitere Details“, Rest eingeklappt
+    mf = d / "freiwillig" / "MAIN_FINDING_KULTUR.md"
+    if mf.exists():
+        t = mf.read_text(encoding="utf-8")
+        kopf, _, rest = t.partition("\n### Weitere Details")
+        titel, _, sichtbar = kopf.partition("\n")
+        main_finding = dict(titel=titel.lstrip("# ").strip(), datei=str(mf.relative_to(ROOT)),
+                            text=bilder(sichtbar.strip(), mf.parent), details=bilder(rest.strip(), mf.parent))
+    return dict(faktencheck=fc, zusatz=lies(d / "freiwillig" / "analyse_zusatz.csv", "|"), kultur=kultur, je_nutzer=je_nutzer, main_finding=main_finding,
                 verteilung=dict(gemeinden=gem, nachweis=nachweis),
                 # Zeitreihe Leistungen an/für Gemeinden (T5): Summen nur über zeitreihe=ja und zaehlt_in_summe=ja
                 transfer=lang("gemeinde_transfer.csv"), gemeinde_jahr=lang("gemeinde_jahr.csv"),

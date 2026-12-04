@@ -16,8 +16,7 @@ Erst Recherche und Entwurf an Christian; Atlas erst nach Freigabe; danach PR an 
 - Beide Landesförderrichtlinien laufen 2027 aus (31.05. / 30.06.2027); 15,5 Stellen befristet bis 31.12.2027.
 
 ## Anfragen an andere Threads
-- R: Normenabgleich (§ 7/§ 127 SGB IV mit BGBl-Fundstelle, MusikschulVO § 2 Abs. 4, beide Richtlinien, Kulturfördergesetz LSA,
-  § 14 TzBfG) – angefragt 04.12.2026.
+- R: Normenabgleich erledigt (PR #176, R-Q49–R-Q56), eingearbeitet 04.12.2026.
 
 ## Nächster Schritt
 - Freigabe Christian → Einbau in Atlas (Abschnitt freiwillige Leistungen) → PR an P → T2.

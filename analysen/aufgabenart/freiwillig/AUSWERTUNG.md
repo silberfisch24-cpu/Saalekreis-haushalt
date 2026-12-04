@@ -14,10 +14,11 @@
 
 ## Auf einen Blick
 
-1. **Die 15 freiwilligen Produkte kosten 2027 netto 10,1 Mio. EUR.** Das sind 248 TEUR mehr als 2026 und 1,3 Mio. EUR
-   mehr als im Ist 2025 [R]. Im Ist 2023 waren es 7,4 Mio. EUR, im Ist 2024 8,7 Mio. EUR; der Plan 2027 liegt damit 36 %
-   über dem Ist 2023 (HH2025_T1, HH2026_T1, Seiten je Objekt in Abschnitt 2) [R]. Ihr Anteil am Zuschussbedarf aller
-   Aufgaben liegt bei rund 4,3 % [R, E].
+1. **Die freiwilligen Leistungen wachsen von 2023 bis 2030 um mehr als die Hälfte.** Die 15 freiwilligen Produkte kosten
+   netto 7,4 Mio. EUR im Ist 2023, 10,1 Mio. EUR im Plan 2027 und 11,6 Mio. EUR laut Finanzplanung 2030 (+56 %) [R]. Alle
+   30 ausgewerteten Objekte steigen im selben Zeitraum von 11,8 auf 18,2 Mio. EUR [R]. Fast jedes Objekt kostet 2027 mehr
+   als 2023; nur zwei Sporthallen sinken (Abschnitt 1, Seiten je Objekt in der Tabelle dort). Der Anteil der freiwilligen
+   Produkte am Zuschussbedarf aller Aufgaben liegt 2027 bei rund 4,3 % [R, E].
 2. **Das Amt für Kultur und Sport braucht 2027 mehr Geld, als die Zahlen zeigen.** Sein Zuschussbedarf steigt um
    234 TEUR auf 6,9 Mio. EUR. Dazu kommen 273 TEUR Werterhaltung der Kultureinrichtungen, die 2026 noch in den
    Fachprodukten standen und ab 2027 gesammelt im Immobilienmanagement (11171) geplant sind (S. 97, 716) [R].
@@ -43,9 +44,28 @@
 9. **Der Faktencheck bestätigt die meisten Aussagen der Verwaltung.** Zwei Aussagen widersprechen den Planzahlen
    (Förderquote „Dicker Heinrich“, Klinikum-Zuschuss 2025), eine ist nicht belegt (Ursache Linie 5) (Abschnitt 5).
 
-## 1. Gesamtbild
+## 1. Gesamtentwicklung 2023–2030 aller Objekte
 
-Die ausgewerteten 30 Objekte kosten 2027 zusammen 16,9 Mio. EUR, 580 TEUR weniger als 2026 [R]. Im Ist waren es
+**Worum es geht:** Was kosten die freiwilligen Leistungen und die vergleichbaren Zuwendungen den Landkreis netto, und wie
+entwickelt sich das vom Ist 2023 bis zur Finanzplanung 2030? Je Jahr gilt der jüngste Plan: Ist 2023 aus dem Haushalt 2025,
+Ist 2024 aus dem Haushalt 2026, Ist 2025 bis Finanzplanung 2030 aus dem Haushalt 2027.
+
+**Kernaussage:** Die 15 freiwilligen Produkte steigen vom Ist 2023 (7,4 Mio. EUR) auf 10,1 Mio. EUR im Plan 2027 (+36 %)
+und laut Finanzplanung auf 11,6 Mio. EUR im Jahr 2030 (+56 % gegen 2023) [R]. Alle 30 Objekte zusammen steigen von
+11,8 Mio. EUR auf 16,9 Mio. EUR (2027) und 18,2 Mio. EUR (2030) [R]. Treiber ist kein einzelner Posten: Fast jedes Objekt
+kostet 2027 mehr als 2023, am meisten die Linie 5, die Burg Querfurt, die Sporthalle Wettin (nur 2027 erhöht, 2028 wieder 356 TEUR), der Tourismus und die
+Musikschule Merseburg (je rund 0,35 bis 1,3 Mio. EUR mehr) [R]. Gegenbewegung: Nur zwei Sporthallen sinken, und die
+Ansätze lagen 2024 und 2025 jeweils über dem Ist (Abschnitt 1, „Mehrjährig“). Auffällig [R]: Der Sprung 2030 bei den
+freiwilligen Produkten (+1,5 Mio. EUR gegen 2029) kommt zum größten Teil aus der Sanierung des Fürstenhauses der Burg (S. 98).
+Werte je Objekt und Seite in der Tabelle unter „Weitere Details“.
+
+![Zuschussbedarf je Jahr 2023–2030: freiwillige Produkte und alle 30 Objekte](grafiken/gesamt_jahre.svg)
+
+![Veränderung des Zuschussbedarfs Ist 2023 → Plan 2027 je Objekt](grafiken/gesamt_veraenderung.svg)
+
+### Weitere Details
+
+**Plan 2027 gegen 2026 [R]:** Die ausgewerteten 30 Objekte kosten 2027 zusammen 16,9 Mio. EUR, 580 TEUR weniger als 2026 [R]. Im Ist waren es
 11,8 Mio. EUR (2023), 13,8 Mio. EUR (2024) und 17,5 Mio. EUR (2025) [R]; den Sprung 2025 tragen der einmalige
 Investitionszuschuss an das Klinikum (2,0 Mio. EUR, S. 301) und die Linie 5 (+0,9 Mio. EUR gegen 2024). Den Rückgang tragen
 die Liegenschaften mit Mischnutzung (−881 TEUR, vor allem das 2026 einmalig sanierte Dach der Mehrzweckhalle Querfurt,
@@ -83,6 +103,51 @@ Tabelle der Verwaltung (2.046.951 EUR, HH2025_T1 S. 62; 2.263.773 EUR, HH2026_T1
 
 Goethe-Theater und Museum Petersberg sind in der Kulturförderung enthalten und nicht doppelt gezählt. Werte je Objekt
 mit Seite in [`kennzahlen.csv`](kennzahlen.csv).
+
+**Alle 30 Objekte je Jahr [R]** (Zuschussbedarf in EUR; je Nutzer aus Abschnitt 2.8):
+
+<!-- GESAMT:START -->
+| Objekt | Ist 2023 | Ist 2024 | Ist 2025 | Plan 2026 | Plan 2027 | FiPla 2028 | FiPla 2029 | FiPla 2030 | Veränd. 2023→2027 | je Nutzer Ist 2025 / Plan 2027 [R] |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| **1 Kultur und Museen** | | | | | | | | | | |
+| Burg Querfurt | 1.338.208 | 2.025.947 | 1.703.122 | 2.011.400 | 1.723.100 | 1.795.700 | 1.689.600 | 2.905.600 | +384.892 | 36 / 34 EUR je Besucher |
+| Kulturhistorisches Museum Schloss Merseburg | 833.799 | 900.679 | 1.024.981 | 1.083.100 | 1.001.100 | 1.048.300 | 1.037.200 | 1.084.400 | +167.301 | 85 / 67 EUR je Besucher |
+| Kreisbauernmuseum | 243.922 | 282.970 | 371.944 | 392.400 | 395.900 | 404.800 | 414.200 | 524.000 | +151.978 | 243 / 132 EUR je Besucher |
+| Kulturförderung (gesamt) | 882.972 | 893.499 | 870.761 | 950.200 | 956.500 | 958.600 | 966.900 | 969.900 | +73.528 |  |
+| davon Goethe-Theater Bad Lauchstädt (Zuschuss) | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 410.000 | 0 |  |
+| davon Museum Petersberg (Zuschuss) | 164.000 | 164.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | 184.000 | +20.000 |  |
+| **2 Musikschulen und Volkshochschule** | | | | | | | | | | |
+| Kreismusikschule „J. J. Quantz“ Merseburg | 802.601 | 958.474 | 933.774 | 837.600 | 1.155.800 | 1.186.800 | 1.238.000 | 1.261.000 | +353.199 | 1.243 / 1.491 EUR je Schüler |
+| Kreismusikschule Außenstelle Querfurt | 632.678 | 747.832 | 776.909 | 591.000 | 782.100 | 803.500 | 828.900 | 851.400 | +149.422 | 1.301 / 1.185 EUR je Schüler |
+| Kreismusikschule „Carl Loewe“ Halle | 601.720 | 719.391 | 754.968 | 661.200 | 771.300 | 790.400 | 816.500 | 836.400 | +169.580 | 1.007 / 907 EUR je Schüler |
+| Kreisvolkshochschule Saalekreis | 336.537 | 286.589 | 356.008 | 584.000 | 539.300 | 525.200 | 524.200 | 524.400 | +202.763 | 64 / 102 EUR je Teilnehmer |
+| **3 Wirtschaft, Tourismus, Breitband** | | | | | | | | | | |
+| Wirtschaftsförderung | 451.062 | 329.697 | 336.087 | 418.200 | 484.800 | 513.200 | 460.100 | 484.900 | +33.738 |  |
+| Tourismus | 205.696 | 254.923 | 244.750 | 654.600 | 591.600 | 580.500 | 580.400 | 584.600 | +385.904 |  |
+| Breitband und Digitalisierung | 164.108 | 164.585 | 380.727 | 320.900 | 370.600 | 372.400 | 374.700 | 356.500 | +206.492 |  |
+| **4 Weitere freiwillige Aufgaben** | | | | | | | | | | |
+| Kommunikation/Öffentlichkeitsarbeit | 343.923 | 421.613 | 324.142 | 513.700 | 512.600 | 493.200 | 503.100 | 511.000 | +168.677 |  |
+| Demografiebeauftragter | 116.937 | 106.220 | 117.459 | 143.800 | 146.300 | 148.200 | 150.600 | 152.600 | +29.363 |  |
+| Stabsstelle Soziale Steuerung | 394.416 | 501.771 | 509.662 | 598.100 | 601.800 | 524.100 | 424.900 | 433.000 | +207.384 |  |
+| Förderung des Sports | 84.936 | 99.456 | 99.332 | 125.000 | 100.000 | 100.000 | 100.000 | 100.000 | +15.064 |  |
+| **5 Vergleichbare Zuwendungen in Pflichtaufgaben** | | | | | | | | | | |
+| Straßenbahn Linie 5 (HAVAG) | 2.046.951 | 2.263.773 | 3.139.240 | 3.344.300 | 3.391.000 | 3.704.000 | 3.835.000 | 3.499.000 | +1.344.049 |  |
+| Gesellschafterzuschuss Mitteldeutscher Verkehrsverbund (MDV) | 118.332 | 125.658 | 128.800 | 135.300 | 137.300 | 140.800 | 144.300 | 147.900 | +18.968 |  |
+| Investitionszuschuss Carl-von-Basedow-Klinikum | 0 | 0 | 2.000.000 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Förderung der Wohlfahrtspflege und Behindertenfahrdienst | 186.354 | 174.774 | 246.555 | 264.900 | 263.300 | 266.100 | 277.100 | 281.900 | +76.946 |  |
+| Arbeitsgelegenheiten § 5 AsylbLG | 0 | 0 | 50.961 | 100.000 | 106.000 | 106.000 | 106.000 | 106.000 | +106.000 |  |
+| **6 Liegenschaften mit Mischnutzung** | | | | | | | | | | |
+| Merseburger Rischmühlen-Halle | 269.174 | 391.225 | 648.545 | 533.500 | 375.200 | 377.700 | 380.800 | 383.500 | +106.026 |  |
+| Mehrzweckhalle Querfurt | 233.473 | 264.029 | 719.271 | 848.100 | 262.300 | 264.000 | 267.100 | 268.600 | +28.827 |  |
+| Turnhalle Dürerstraße Merseburg | 160.302 | 159.859 | 146.936 | 267.600 | 157.400 | 158.400 | 159.800 | 161.000 | −2.902 |  |
+| Sporthalle Wettin | 229.933 | 497.272 | 231.188 | 366.200 | 622.600 | 356.100 | 300.200 | 302.200 | +392.667 |  |
+| Sporthalle Landsberg | 225.259 | 265.086 | 293.187 | 535.300 | 308.700 | 452.200 | 296.100 | 297.700 | +83.441 |  |
+| Zweifeldsporthalle Bad Dürrenberg | 190.119 | 242.142 | 218.297 | 263.300 | 170.400 | 171.500 | 172.900 | 174.000 | −19.719 |  |
+| Schülerwohnheim Leuna | 371.948 | 368.010 | 485.895 | 545.700 | 534.800 | 581.500 | 489.200 | 495.600 | +162.852 |  |
+| Schülerwohnheim Burg Wettin | 319.244 | 361.946 | 355.105 | 411.000 | 458.500 | 465.500 | 475.400 | 480.700 | +139.256 |  |
+| **Freiwillige Produkte (Gruppen 1–4)** | **7.433.516** | **8.693.647** | **8.804.628** | **9.885.200** | **10.132.800** | **10.244.900** | **10.109.300** | **11.579.700** | **+2.699.284** | |
+| **Alle 30 Objekte** | **11.784.603** | **13.807.422** | **17.468.606** | **17.500.400** | **16.920.300** | **17.288.700** | **17.013.200** | **18.177.800** | **+5.135.697** | |
+<!-- GESAMT:END -->
 
 ## 2. Amt für Kultur und Sport (05-2) – Mittel im ganzen Plan
 
@@ -646,5 +711,6 @@ Bleibt Christian vorbehalten.
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_steckbriefe.py     # Steckbriefe, kennzahlen.csv
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_kultur_detail.py   # Burg/Kultur im ganzen Plan
 python3 -I analysen/aufgabenart/freiwillig/erzeuge_normierung.py      # Zuschuss je Besucher/Nutzer
+python3 -I analysen/aufgabenart/freiwillig/erzeuge_gesamtuebersicht.py # Gesamtübersicht 2023–2030 + Grafiken (nach Normierung)
 python3 -I analysen/aufgabenart/verteilung/erzeuge_verteilung.py      # Verteilung auf die Gemeinden
 ```

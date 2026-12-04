@@ -142,3 +142,11 @@
 - Nutzen deshalb gering. Wenn Christian eine längere Reihe will: Beschluss-PDFs HH 2022 und 2023 (Teil I mit Produktblättern)
   beschaffen und von T2 einlesen lassen. Hinweis als Kontext: Der Entwurf 2021 nennt 817/660/787 Musikschüler (Ist 2019),
   2025 sind es 751/597/750 (ungeprüfte Textfassung).
+
+## Gesamtübersicht 2023–2030 (04.12.2026, Auftrag Christian 14:20 über Koordinator)
+- Neues Skript `analysen/aufgabenart/freiwillig/erzeuge_gesamtuebersicht.py`: alle 30 Objekte, Ist 2023–2025, Plan 2026/2027,
+  FiPla 2028–2030, je Nutzer aus `normierung.csv`. Ausgaben `gesamtuebersicht.csv`, `grafiken/gesamt_jahre.svg`,
+  `grafiken/gesamt_veraenderung.svg` (Mittellinie, orange Anstieg oben, blau Rückgang unten), Tabelle in AUSWERTUNG.md
+  Abschnitt 1 unter „Weitere Details“ (Marker GESAMT).
+- „Auf einen Blick“ Punkt 1 neu: freiwillige Produkte 7,4 → 10,1 → 11,6 Mio. EUR (2023/2027/2030, +56 %), alle Objekte
+  11,8 → 18,2 Mio. EUR. Keine Jahre vor 2023 (Christian). Musikschul-Text nicht verändert (kommt aus T14).

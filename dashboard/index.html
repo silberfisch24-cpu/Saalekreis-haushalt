@@ -225,10 +225,10 @@ figure.graf .legende i.j-plan{background:repeating-linear-gradient(45deg,var(--s
 dl.begriffe{display:grid;grid-template-columns:minmax(10em,16em) 1fr;gap:6px 18px;margin:0;max-width:110ch}dl.begriffe dt{font-weight:600}dl.begriffe dd{margin:0;line-height:1.55}
 @media (max-width:560px){dl.begriffe{grid-template-columns:1fr}dl.begriffe dd{margin-bottom:6px}}
 /* Baustein „Wer zahlt mit?“ (T11): Mittel anderer in Blautönen, Eigenanteil des Kreises orange */
-:root{--gg-bund:#08467a;--gg-land:#0072b2;--gg-gem:#5aa6d6;--gg-dritte:#a8cfe9;--gg-allg:#9aa7a4}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--gg-bund:#2f7fc0;--gg-land:#56b4e9;--gg-gem:#8fcdf2;--gg-dritte:#c6e5f8;--gg-allg:#6f7d79}}
-:root[data-theme="dark"]{--gg-bund:#2f7fc0;--gg-land:#56b4e9;--gg-gem:#8fcdf2;--gg-dritte:#c6e5f8;--gg-allg:#6f7d79}
-.gg-bund{--c:var(--gg-bund)}.gg-land{--c:var(--gg-land)}.gg-gem{--c:var(--gg-gem)}.gg-dritte{--c:var(--gg-dritte)}.gg-allg{--c:var(--gg-allg)}.gg-kreis{--c:var(--schlecht)}
+:root{--gg-bund:#08467a;--gg-land:#0072b2;--gg-gem:#5aa6d6;--gg-dritte:#a8cfe9;--gg-allg:#9aa7a4;--gg-ohne:#d3dad8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--gg-bund:#2f7fc0;--gg-land:#56b4e9;--gg-gem:#8fcdf2;--gg-dritte:#c6e5f8;--gg-allg:#6f7d79;--gg-ohne:#3f4b48}}
+:root[data-theme="dark"]{--gg-bund:#2f7fc0;--gg-land:#56b4e9;--gg-gem:#8fcdf2;--gg-dritte:#c6e5f8;--gg-allg:#6f7d79;--gg-ohne:#3f4b48}
+.gg-bund{--c:var(--gg-bund)}.gg-land{--c:var(--gg-land)}.gg-gem{--c:var(--gg-gem)}.gg-dritte{--c:var(--gg-dritte)}.gg-allg{--c:var(--gg-allg)}.gg-ohne{--c:var(--gg-ohne)}.gg-kreis{--c:var(--schlecht)}
 rect.gg{fill:var(--c);stroke:var(--surface);stroke-width:.8}
 line.gg-aufw{stroke:var(--fg);stroke-width:1.6}text.ax.b27{font-weight:700;fill:var(--fg)}
 figure.graf .legende i.gg-aufw-l{background:var(--fg);height:2px;vertical-align:3px}
@@ -753,8 +753,7 @@ function grafVeraenderung({titel,unter,items,quelle,max=6,art="zuschuss"}){ // i
      unten die größte Entlastung – bei Erträgen also Mindereinnahme oben, Mehreinnahme unten (Checkliste 4.7) */
   const x=items.filter(i=>Math.abs(i.d)>0).sort((a,b)=>Math.abs(b.d)-Math.abs(a.d)).slice(0,max).sort((a,b)=>a.d-b.d); if(x.length<2) return "";
   const {fv,einheit}=einheitFv(x.map(i=>i.d)), wert=i=>art==="zuschuss"?-i.d:art==="posten"?i.w:i.d;
-  /* Balken mit Nulllinie in der Mitte (Christian, 04.12.2026): Belastung läuft nach rechts (orange), Entlastung nach links (blau),
-     unabhängig davon, ob es ein Aufwand oder ein Ertrag ist; das Vorzeichen der Zahl folgt der genannten Größe (4.6) */
+  /* Balken mit Nulllinie in der Mitte; das Vorzeichen der Zahl folgt der genannten Größe (4.6) */
   const fz=v=>{const t=fv(Math.abs(v));return (v>0?"+":v<0?"−":"")+(t==="0,0"?mio(Math.abs(v),2):t)}, mx=Math.max(...x.map(i=>Math.abs(i.d)))||1;
   /* Richtung = Vorzeichen der genannten Größe (steigt rechts, sinkt links), Farbe = Wirkung (Christian, 04.12. 11:05) */
   const zeile=i=>{const w=(Math.abs(i.d)/mx*100).toFixed(1), bar=`<i style="width:${w}%;--c:${i.d<0?"var(--schlecht)":"var(--gut)"}"></i>`, v=wert(i), z=`<b>${fz(v)}</b>`;
@@ -780,11 +779,15 @@ const NAV2={hh:[["start","Übersicht"],["gesamt","Gesamtplan"],["teilhaushalte",
    Die Zuordnung der Ertragskonten zu den Geldgebern folgt der Kontenbezeichnung im Plan und ist eine Einstufung [E]
    (Liste aller Konten: analysen/gegenfinanzierung/GELDGEBER_KONTEN.md). Deckungsquote = Erträge von Dritten ÷ ordentliche Aufwendungen [R].
    Farben: Mittel anderer in Blautönen (entlasten den Kreis), Eigenanteil des Kreises orange (Farblogik Checkliste 5). */
-const GGK=[["bund","Bund"],["land","Land"],["gem","Gemeinden"],["dritte","übrige Dritte"],["allg","allgemeine Deckungsmittel"]];
+const GGK=[["bund","Bund"],["land","Land"],["gem","Gemeinden"],["dritte","übrige Dritte"],["ohne","ohne Geldgeber (nicht zahlungswirksam)"],["allg","allgemeine Deckungsmittel"]];
+const GG_NICHT_FREMD=["allg","ohne"]; // zählen nicht als Mitfinanzierung durch andere (Prüfung T5, 04.12.2026)
+/* Durchgeleitete Landesmittel (Hinweis T5, Einstufung [E]): finanzieren keine eigene Aufgabe des Kreises mit */
+const GG_DURCH={"414107":{pr:"36111",b:39300000,t:"Kita-Zuweisung, an die Gemeinden weitergeleitet",s:630},"448104":{t:"Erstattung Geschwisterregelung, an die Gemeinden weitergeleitet",s:630},"414114":{pr:"54711",t:"ÖPNV-Zuweisung, an die HAVAG weitergeleitet",s:618}};
 const GGN=Object.fromEntries(GGK);
 function geldgeber(kto,pr){ // Einstufung T11 nach Kontenbezeichnung (Kontenrahmen LSA), siehe analysen/gegenfinanzierung/GELDGEBER_KONTEN.md
   const k=String(kto||"");
-  if(pr==="61111") return "allg";                      // Kreisumlage, Schlüsselzuweisungen, Auftragskostenpauschale u. a. (Produkt 61111)
+  if(pr==="61111"||/^(461500|461700|469300)$/.test(k)) return "allg"; // Kreisumlage, FAG (Produkt 61111), Zins- und Finanzerträge (61211)
+  if(/^(453100|453400|458|459101|459102)/.test(k)) return "ohne";     // Auflösung Sonderposten, Rückstellungen, Wertberichtigungen (T5)
   if(/^4190|^4191|^4192|^4193|^4140|^4480/.test(k)) return "bund"; // Zuweisungen/Kostenerstattung vom Bund, Bundesleistungen SGB II
   if(/^405|^411|^413|^4141|^4481/.test(k)) return "land";  // Zuweisungen/Kostenerstattung vom Land, FAG
   if(/^418|^4142/.test(k)||(/^4482/.test(k)&&k!=="448206")) return "gem"; // Zuweisungen/Erstattung von Gemeinden
@@ -813,29 +816,31 @@ function gfSumme(prods){const I=gfIndex(),r={aufw:{},ertr:{},g:{},u:{},kto:[],n:
       if(k==="dritte"){const u=geldgeberUnter(z.kto); r.u[u]=r.u[u]||{}; J.forEach(j=>{r.u[u][j]=(r.u[u][j]||0)+(z.w[j]||0);});}
       r.kto.push(z);});});
   r.kreis={}; r.quote={}; r.fremd={};
-  J.forEach(j=>{const a=r.aufw[j]||0, f=(r.ertr[j]||0)-(r.g.allg[j]||0); r.fremd[j]=f; r.kreis[j]=a-(r.ertr[j]||0); r.quote[j]=a>0?f/a:null;});
+  J.forEach(j=>{const a=r.aufw[j]||0, f=(r.ertr[j]||0)-(r.g.allg[j]||0)-(r.g.ohne[j]||0); r.fremd[j]=f; r.kreis[j]=a-(r.ertr[j]||0); r.quote[j]=a>0?f/a:null;});
   return r;}
 const pzQ=q=>q==null?"–":Math.round(q*100).toLocaleString("de-DE")+" %";
 function gfBetrag(v,ref){const {fv,einheit}=einheitFv([ref??v]); return `${fv(v)} ${einheit==="TEUR"?"TEUR":"Mio. EUR"}`;}
 /* Kernaussage: Deckungsquote 2027, Geldgeber, Entwicklung; Auffälligkeit, wenn Mittel von Bund und Land deutlich sinken [Muster] */
 function gfKern(S,wem,gesamt=false){
   const a=S.aufw[2027]||0; if(a<=0) return "";
-  const ref=Math.max(...J.map(j=>Math.abs(S.aufw[j]||0))), b=v=>gfBetrag(v,ref);
-  const teile=GGK.filter(([k])=>k!=="allg"&&(S.g[k][2027]||0)>=0.005*a).map(([k,n])=>[n,S.g[k][2027]]).sort((x,y)=>y[1]-x[1]);
+  const ref=Math.max(...J.map(j=>Math.abs(S.aufw[j]||0))), b=v=>Math.abs(v)<5e4&&ref>=2e6?`${Math.round(v/1000).toLocaleString("de-DE")} TEUR`:gfBetrag(v,ref);
+  const teile=GGK.filter(([k])=>!GG_NICHT_FREMD.includes(k)&&(S.g[k][2027]||0)>=0.005*a).map(([k,n])=>[n,S.g[k][2027]]).sort((x,y)=>y[1]-x[1]);
   const liste=teile.map(([n,v])=>`${n==="übrige Dritte"?"übrige Dritte":n==="Bund"?"der Bund":n==="Land"?"das Land":"die Gemeinden"} ${b(v)}`);
   const lst=liste.length>1?liste.slice(0,-1).join(", ")+" und "+liste[liste.length-1]:liste[0]||"";
   let t;
   if(gesamt){const al=S.g.allg[2027]||0;
-    t=`Die Aufwendungen ${wem} 2027 von ${b(a)} decken zu ${pzQ(S.quote[2027])} Gelder, die an Aufgaben gebunden sind: ${lst} ${KZ("R")}. Weitere ${pzQ(al/a)} (${b(al)}) decken allgemeine Deckungsmittel, vor allem Kreisumlage und Zuweisungen nach dem FAG. ${S.kreis[2027]>0?`Es bleibt ein Fehlbetrag von ${b(S.kreis[2027])} (ordentliches Ergebnis, Erträge minus Aufwendungen).`:`Es bleibt ein Überschuss von ${b(-S.kreis[2027])}.`}`;}
+    t=`Die Aufwendungen ${wem} 2027 von ${b(a)} decken zu ${pzQ(S.quote[2027])} Gelder, die an Aufgaben gebunden sind: ${lst} ${KZ("R")}. Weitere ${pzQ(al/a)} (${b(al)}) decken allgemeine Deckungsmittel, vor allem Kreisumlage und Zuweisungen nach dem FAG, sowie Zins- und Finanzerträge${(S.g.ohne[2027]||0)>0?`; ${pzQ(S.g.ohne[2027]/a)} (${b(S.g.ohne[2027])}) sind Erträge ohne Geldgeber, vor allem die Auflösung von Sonderposten`:""}. ${S.kreis[2027]>0?`Es bleibt ein Fehlbetrag von ${b(S.kreis[2027])} (ordentliches Ergebnis, Erträge minus Aufwendungen).`:`Es bleibt ein Überschuss von ${b(-S.kreis[2027])}.`}`;}
   else if((S.quote[2027]||0)<0.005) t=`Die Aufwendungen ${wem} 2027 (${b(a)}) trägt der Kreis selbst; Erträge von anderen gibt es nicht oder kaum ${KZ("R")}.`;
   else if(S.quote[2027]>1) t=`Die Erträge ${wem} von anderen sind 2027 mit ${b(S.fremd[2027])}${lst?` (${lst})`:""} höher als die Aufwendungen von ${b(a)} ${KZ("R")}.`;
   else{t=`Von den Aufwendungen ${wem} 2027 (${b(a)}) bezahlen andere ${pzQ(S.quote[2027])}${lst?`: ${lst}`:""} ${KZ("R")}. `;
     t+=S.kreis[2027]>=0?`Selbst trägt der Kreis ${b(S.kreis[2027])}.`:`Die Erträge übersteigen den Aufwand um ${b(-S.kreis[2027])}.`;
   }
   if(!gesamt&&(S.g.allg[2027]||0)>0){t+=` Dazu kommen allgemeine Deckungsmittel (Kreisumlage, Zuweisungen nach dem FAG) von ${b(S.g.allg[2027])}; sie sind nicht an eine Aufgabe gebunden und zählen hier nicht als Mitfinanzierung.`;}
+  if(!gesamt&&(S.g.ohne[2027]||0)>=0.01*a) t+=` Weitere ${b(S.g.ohne[2027])} sind Erträge ohne Geldgeber, vor allem die Auflösung von Sonderposten; sie fließen 2027 nicht als Geld zu.`;
+  const du=gfDurch(S); if(du.sum>=0.02*a) t+=` Von den Landesmitteln leitet der Kreis ${b(du.sum)} weiter (${du.txt}) ${KZ("E")}.`;
   const q25=S.quote[2025],q30=S.quote[2030];
   if(q25!=null&&q30!=null&&Math.max(q25,q30,S.quote[2027])<=1&&(S.quote[2027]>=0.005||q25>=0.01||q30>=0.01)){const d=Math.round(q30*100)-Math.round(S.quote[2027]*100);
-    t+=` Im Ergebnis 2025 lag der Anteil anderer bei ${pzQ(q25)}; bis 2030 ${Math.abs(d)<2?"bleibt er etwa gleich":d>0?`steigt er auf ${pzQ(q30)}`:`sinkt er auf ${pzQ(q30)}`}.`;}
+    t+=` Bis 2030 ${Math.abs(d)<2?`bleibt der Anteil anderer gegenüber 2027 etwa gleich (${pzQ(q30)})`:d>0?`steigt der Anteil anderer gegenüber 2027 auf ${pzQ(q30)}`:`sinkt der Anteil anderer gegenüber 2027 auf ${pzQ(q30)}`}; im Ergebnis 2025 lag er bei ${pzQ(q25)}.`;}
   const BL=j=>(S.g.bund[j]||0)+(S.g.land[j]||0), schwelle=Math.max(25000,0.02*a);
   for(const j of [2027,2028,2029,2030]){const v0=BL(j-1),v1=BL(j);
     if(v0>0&&v0-v1>=schwelle&&(v0-v1)/v0>=0.2){const da=(S.aufw[j]||0)-(S.aufw[j-1]||0);
@@ -843,6 +848,8 @@ function gfKern(S,wem,gesamt=false){
       break;}}
   return t;
 }
+function gfDurch(S){const o={sum:0,t:[]};S.kto.forEach(z=>{const x=GG_DURCH[z.kto]; if(!x||(x.pr&&x.pr!==z.pr)) return; const v=Math.min(x.b??Infinity,z.w[2027]||0); if(v>0){o.sum+=v; o.t.push(`${x.t}, ${S27(x.s)}`);}});
+  o.txt=[...new Set(o.t)].join("; "); return o;}
 /* Grafik: je Jahr eine gestapelte Säule – Aufwand, davon Bund, Land, Gemeinden, übrige Dritte (blau) und Kreis selbst (orange) */
 function grafGeldgeber(S,{titel,unter="",quelle=""}){
   const jahre=J.filter(j=>(S.aufw[j]||0)>0); if(jahre.length<2) return "";
@@ -867,10 +874,10 @@ function grafGeldgeber(S,{titel,unter="",quelle=""}){
 /* Anteile 2027 je Einheit als 100-%-Balken (z. B. Blöcke Pflicht/freiwillig, freiwillige Produkte), sortiert nach Eigenanteil */
 function grafGeldgeberAnteile({titel,unter="",rows,quelle=""}){ // rows: {label,S}
   const R=rows.filter(x=>(x.S.aufw[2027]||0)>0).map(x=>({...x,q:x.S.quote[2027]||0})).sort((a,b)=>a.q-b.q); if(!R.length) return "";
-  const zeile=x=>{const a=x.S.aufw[2027],tl=GGK.filter(([k])=>k!=="allg").map(([k])=>[k,Math.max(0,x.S.g[k][2027]||0)/a]),kr=Math.max(0,1-tl.reduce((s,y)=>s+y[1],0));
+  const zeile=x=>{const a=x.S.aufw[2027],tl=GGK.filter(([k])=>!GG_NICHT_FREMD.includes(k)).map(([k])=>[k,Math.max(0,x.S.g[k][2027]||0)/a]),kr=Math.max(0,1-tl.reduce((s,y)=>s+y[1],0));
     return `<div class="hbz" title="${esc(String(x.label).replace(/<[^>]+>/g,""))}: ${pzQ(x.q)} von anderen bezahlt"><span class="hbl">${x.label}</span><span class="hbb ggb"><span class="ggs">${tl.filter(y=>y[1]>0).map(([k,v])=>`<i class="gg-${k}" style="width:${(Math.min(1,v)*100).toFixed(1)}%"></i>`).join("")}<i class="gg-kreis" style="width:${(kr*100).toFixed(1)}%"></i></span><b>${pzQ(x.q)}</b></span></div>`;};
   return `<figure class="graf"><figcaption><b>${titel}</b><span>Anteile am Aufwand 2027; Zahl: Anteil, den andere bezahlen${unter?"; "+unter:""}. Blau: Bund, Land, Gemeinden und übrige Dritte; orange: Eigenanteil des Kreises. Oben steht der höchste Eigenanteil.</span></figcaption>
-  <div class="hb">${R.map(zeile).join("")}</div><div class="legende">${GGK.filter(([k])=>k!=="allg").map(([k,n])=>`<span><i class="gg-${k}"></i>${n}</span>`).join("")}<span><i class="gg-kreis"></i>trägt der Kreis selbst</span></div>${quelle?`<p class="hint">Quelle: ${quelle}</p>`:""}</figure>`;
+  <div class="hb">${R.map(zeile).join("")}</div><div class="legende">${GGK.filter(([k])=>!GG_NICHT_FREMD.includes(k)).map(([k,n])=>`<span><i class="gg-${k}"></i>${n}</span>`).join("")}<span><i class="gg-kreis"></i>trägt der Kreis selbst</span></div>${quelle?`<p class="hint">Quelle: ${quelle}</p>`:""}</figure>`;
 }
 /* Tabelle unter „Weitere Details“: Beträge je Geldgeber und die größten Ertragskonten 2027 */
 function gfTabelle(S){
@@ -883,7 +890,7 @@ function gfTabelle(S){
     ${z("Ordentliche Aufwendungen (Zeile 17)",S.aufw,"sum")}
     ${GGK.filter(([k])=>J.some(j=>Math.abs(S.g[k][j]||0)>0.5)).map(([k,n])=>z(`davon bezahlt: ${n} ${KZ("E")}`,S.g[k])+(k==="dritte"?unter.map(([u,w])=>z(`<span class="ein">${esc(u)}</span>`,w,"sub")).join(""):"")).join("")}
     ${z("trägt der Kreis selbst (Aufwand minus Erträge)",S.kreis,"sum")}${qz}</table></div>
-    <p class="hint">Erträge = ordentliche Erträge (Zeilen 1–8) der Teilergebnispläne, je Sachkonto. Wer zahlt, ist aus der Kontenbezeichnung im Plan abgeleitet (${KZ("E")}, Liste aller Konten in <a href="${BER("analysen/gegenfinanzierung/GELDGEBER_KONTEN.md")}">GELDGEBER_KONTEN.md</a>). „Trägt der Kreis selbst“ weicht vom Zuschussbedarf (Zeile 25) um Finanzerträge und -aufwendungen sowie die interne Leistungsverrechnung ab. Auflösungen von Sonderposten sind frühere Zuschüsse für Investitionen, die über die Nutzungsdauer als Ertrag gebucht werden.</p>
+    <p class="hint">Erträge = ordentliche Erträge (Zeilen 1–8) der Teilergebnispläne, je Sachkonto. Wer zahlt, ist aus der Kontenbezeichnung im Plan abgeleitet (${KZ("E")}, Liste aller Konten in <a href="${BER("analysen/gegenfinanzierung/GELDGEBER_KONTEN.md")}">GELDGEBER_KONTEN.md</a>). „Trägt der Kreis selbst“ weicht vom Zuschussbedarf (Zeile 25) um Finanzerträge und -aufwendungen sowie die interne Leistungsverrechnung ab. Erträge „ohne Geldgeber“ sind Buchungen ohne Zahlung: die Auflösung von Sonderposten (frühere Zuschüsse für Investitionen, verteilt über die Nutzungsdauer), von Rückstellungen und Wertberichtigungen. Sie zählen nicht zur Deckungsquote. Zins- und Finanzerträge zählen zu den allgemeinen Deckungsmitteln.</p>
     ${top.length?`<h4>Die größten Ertragskonten 2027</h4><div class="tbl"><table><tr><th>Konto</th><th style="text-align:left">Bezeichnung</th><th style="text-align:left">Geldgeber ${KZ("E")}</th><th>Ansatz 2026</th><th>Plan 2027</th><th>FP 2030</th><th>Beleg</th></tr>
     ${top.map(x=>{const k=geldgeber(x.kto,S.kto.find(y=>y.kto===x.kto)?.pr);return `<tr><td><a href="#k-${x.kto}">${x.kto}</a></td><td>${esc(ktoName(x.kto,x.pos))}</td><td>${GGN[k]}${k==="dritte"?`<div class="snip">${esc(geldgeberUnter(x.kto))}</div>`:""}</td>${num(x.w[2026])}${num(x.w[2027],"y27")}${num(x.w[2030])}<td class="src">${[...new Map(x.b.map(b=>[b.join("|"),b])).values()].slice(0,3).map(b=>beleg(b[0],b[1])).join(", ")}</td></tr>`}).join("")}</table></div>`:""}`;
 }

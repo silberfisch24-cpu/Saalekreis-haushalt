@@ -13,16 +13,28 @@ Die Zuordnung folgt der Kontenbezeichnung im Plan (Kontenrahmen Sachsen-Anhalt).
 
 | Geldgeber | Konten | Begründung |
 |---|---|---|
-| allgemeine Deckungsmittel | alle Ertragskonten des Produkts 61111 | Kreisumlage, Schlüsselzuweisungen, Bedarfszuweisungen und Auftragskostenpauschale nach dem FAG, Leistungen des Landes SGB II: nicht an eine Aufgabe gebunden. Sie zählen nicht als Mitfinanzierung einer Aufgabe. |
-| Bund | 4140xx, 4480xx, 4190xx–4193xx | „Zuweisungen/Kostenerstattung vom Bund“; Erträge SGB II (Bürgergeld, Unterkunft, Eingliederung) als Bundesleistungen. |
-| Land | 405xxx, 411xxx, 413xxx, 4141xx, 4481xx | „Zuweisungen/Kostenerstattung vom Land“, Zuweisungen nach dem FAG außerhalb 61111. |
-| Gemeinden | 418xxx, 4142xx, 4482xx außer 448206 | „Zuweisungen/Erstattung von Gemeinden“. 448206 („Erstattung vom Sozialamt“) zählt zu den übrigen Dritten. |
-| übrige Dritte | alle anderen | Gebühren, Entgelte, Kostenbeiträge Privater, Sozialleistungsträger, sonstige öffentliche Stellen, Auflösung von Sonderposten, sonstige Erträge. |
+| allgemeine Deckungsmittel | alle Ertragskonten des Produkts 61111; 461500, 461700, 469300 (Produkt 61211) | Kreisumlage, Schlüsselzuweisungen, Bedarfszuweisungen und Auftragskostenpauschale nach dem FAG, Leistungen des Landes SGB II, Zins- und Finanzerträge: an keine Aufgabe gebunden. Sie zählen nicht als Mitfinanzierung. |
+| ohne Geldgeber (nicht zahlungswirksam) | 453100, 453400, 458xxx, 459101, 459102 | Auflösung von Sonderposten (frühere Investitionszuschüsse gegen die Abschreibung), Auflösung von Rückstellungen, zweifelhafte Forderungen, Niederschlagungen, Wertberichtigungen: Buchungen ohne Zahlung 2027. Sie zählen nicht zur Deckungsquote, mindern aber den Eigenanteil. |
+| Bund | 4140xx, 4480xx, 4190xx–4193xx | „Zuweisungen/Kostenerstattung vom Bund“. SGB II: 419100 Bundesbeteiligung an den Kosten der Unterkunft (S. 73), 419200 Bürgergeld und 419300 Eingliederung trägt bei der Optionskommune der Bund (§ 6b Abs. 2 SGB II). Bildung und Teilhabe (Bund) in 448003. |
+| Land | 405xxx, 411xxx, 413xxx, 4141xx, 4481xx (außerhalb 61111) | „Zuweisungen/Kostenerstattung vom Land“. |
+| Gemeinden | 418xxx, 4142xx, 4482xx außer 448206 | „Zuweisungen/Erstattung von Gemeinden“. 448206 „Erstattung vom Sozialamt“ (36331, S. 646) ist wohl die Erstattung eines anderen Trägers und zählt zu den übrigen Dritten. |
+| übrige Dritte | alle anderen | Gebühren (auch 453300 Gebührenausgleich), Entgelte, Kostenbeiträge Privater, Sozialleistungsträger, sonstige öffentliche Stellen, sonstige Erträge. |
 
-Offene Punkte für die Prüfung durch T5:
+## Durchgeleitete Landesmittel
 
-- Die Erträge SGB II (419xxx) sind dem Bund zugeordnet. Die Bezeichnung nennt den Geldgeber nicht; der Kreis führt das Jobcenter als Optionskommune.
-- Auflösungen von Sonderposten (453xxx) stammen oft aus früheren Zuschüssen von Bund und Land für Investitionen. Der Plan nennt den Geber nicht, deshalb zählen sie zu den übrigen Dritten.
+Ein Teil der Landesmittel geht weiter an andere und finanziert keine eigene Aufgabe des Kreises mit. Diese Mittel bleiben beim Land, die Kernaussage nennt sie aber gesondert, wenn sie mindestens 2 % des Aufwands ausmachen (Einstufung [E], Hinweis T5):
+
+| Konto | Weitergeleitet 2027 | an | Beleg |
+|---|---:|---|---|
+| 414107 (36111) | 39.300.000 von 43,1 Mio. EUR Kita-Zuweisung | Gemeinden (531207) | S. 629–630 |
+| 448104 | ganzer Betrag (Geschwisterregelung) | Gemeinden (545204) | S. 630 |
+| 414114 | ganzer Betrag (ÖPNV) | HAVAG | S. 618 |
+
+414104 Kita-Investitionen (1,0 Mio. EUR, S. 629) ist nicht als durchgeleitet gekennzeichnet, weil der Plan den Empfänger nicht nennt.
+
+## Prüfung
+
+T5 hat die Liste am 04.12.2026 geprüft. Die Korrekturen zu Zinsen, Sonderposten, Bewertungsbuchungen und Durchleitung sind eingearbeitet; die SGB-II-Zuordnung ist bestätigt. P hat die Summen unabhängig nachgerechnet.
 
 ## Summen Plan 2027
 
@@ -31,8 +43,9 @@ Offene Punkte für die Prüfung durch T5:
 | Bund | 113.919.300 |
 | Land | 113.329.500 |
 | Gemeinden | 2.106.100 |
-| übrige Dritte | 50.116.000 |
-| allgemeine Deckungsmittel | 200.790.900 |
+| übrige Dritte | 38.977.200 |
+| ohne Geldgeber (nicht zahlungswirksam) | 9.764.300 |
+| allgemeine Deckungsmittel | 202.165.400 |
 
 ## Alle Ertragskonten
 
@@ -163,10 +176,10 @@ Offene Punkte für die Prüfung durch T5:
 | 448804 | Kostenerstattung von übrigen Bereichen-Personal | 5 | übrige Dritte | Kostenbeiträge, Unterhalt, Erstattungen Privater | 2 | 0 |
 | 448807 | Kostenerstattung von übrigen Bereichen-Qualifizierung | 5 | übrige Dritte | Kostenbeiträge, Unterhalt, Erstattungen Privater | 1 | 500 |
 | 452100 | Erstattungen von Steuern | 6 | übrige Dritte | sonstige Erträge | 1 | 0 |
-| 453100 | Auflösung von Sonderposten | 6 | übrige Dritte | Auflösung von Sonderposten | 58 | 8.199.300 |
+| 453100 | Auflösung von Sonderposten | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 58 | 8.199.300 |
 | 453103 | Auflösung der Investpauschale/-hilfe | 6 | allgemeine Deckungsmittel |  | 1 | 2.505.000 |
 | 453300 | Erträge aus der Auflösung von Sonderposten für den Gebührenausgleich | 6 | übrige Dritte | Auflösung von Sonderposten | 2 | 1.172.600 |
-| 453400 | Erträge aus der Auflösung von sonstigen Sonderposten | 6 | übrige Dritte | Auflösung von Sonderposten | 10 | 435.400 |
+| 453400 | Erträge aus der Auflösung von sonstigen Sonderposten | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 10 | 435.400 |
 | 456100 | Bußgelder | 6 | übrige Dritte | sonstige Erträge | 7 | 55.500 |
 | 456101 | Zwangsgelder | 6 | übrige Dritte | sonstige Erträge | 9 | 26.600 |
 | 456102 | Verwarngelder | 6 | übrige Dritte | sonstige Erträge | 1 | 800 |
@@ -179,16 +192,16 @@ Offene Punkte für die Prüfung durch T5:
 | 456207 | Vollstreckungskosten Allgemein | 6 | übrige Dritte | sonstige Erträge | 1 | 12.300 |
 | 456208 | Gebühr Vollstreckungsankündigung | 6 | übrige Dritte | sonstige Erträge | 1 | 30.000 |
 | 456209 | Gebühr für die Festsetzung eines Zahlungsplans | 6 | übrige Dritte | sonstige Erträge | 1 | 2.000 |
-| 458100 | Erträge aus Zuschreibungen | 6 | übrige Dritte | sonstige Erträge | 3 | 0 |
-| 458200 | Erträge aus der Auflösung oder Herabsetzung von Rückstellungen - Bau | 6 | übrige Dritte | sonstige Erträge | 37 | 0 |
-| 458201 | Erträge aus der Auflösung oder Herabsetzung von Rückstellungen - Personal | 6 | übrige Dritte | sonstige Erträge | 2 | 0 |
-| 458202 | Erträge aus der Auflösung oder Herabsetzung von Rückstellungen | 6 | übrige Dritte | sonstige Erträge | 1 | 106.000 |
-| 458300 | Erträge aus der Auflösung zweifelhafter Forderungen | 6 | übrige Dritte | sonstige Erträge | 42 | 431.300 |
-| 458310 | Wertminderung aus Sonderposten | 6 | übrige Dritte | sonstige Erträge | 4 | 0 |
+| 458100 | Erträge aus Zuschreibungen | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 3 | 0 |
+| 458200 | Erträge aus der Auflösung oder Herabsetzung von Rückstellungen - Bau | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 37 | 0 |
+| 458201 | Erträge aus der Auflösung oder Herabsetzung von Rückstellungen - Personal | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 2 | 0 |
+| 458202 | Erträge aus der Auflösung oder Herabsetzung von Rückstellungen | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 1 | 106.000 |
+| 458300 | Erträge aus der Auflösung zweifelhafter Forderungen | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 42 | 431.300 |
+| 458310 | Wertminderung aus Sonderposten | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 4 | 0 |
 | 459100 | Andere sonst. ordentl. Erträge | 6 | übrige Dritte | sonstige Erträge | 5 | 3.000 |
-| 459101 | Erträge aus Auflösung Niederschlagung | 6 | übrige Dritte | sonstige Erträge | 24 | 577.400 |
-| 459102 | Erträge aus der Auflösung von Wertberichtigungen aus öffentlich- rechtlichen Forderungen | 6 | übrige Dritte | sonstige Erträge | 9 | 14.900 |
-| 461500 | Zinserträge von verbundenen Unternehmen, Beteiligungen und Sondervermögen | 7 | übrige Dritte | sonstige Erträge | 1 | 39.000 |
-| 461700 | Zinserträge von Kreditinstituten | 7 | übrige Dritte | sonstige Erträge | 1 | 1.300.000 |
+| 459101 | Erträge aus Auflösung Niederschlagung | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 24 | 577.400 |
+| 459102 | Erträge aus der Auflösung von Wertberichtigungen aus öffentlich- rechtlichen Forderungen | 6 | ohne Geldgeber (nicht zahlungswirksam) |  | 9 | 14.900 |
+| 461500 | Zinserträge von verbundenen Unternehmen, Beteiligungen und Sondervermögen | 7 | allgemeine Deckungsmittel |  | 1 | 39.000 |
+| 461700 | Zinserträge von Kreditinstituten | 7 | allgemeine Deckungsmittel |  | 1 | 1.300.000 |
 | 465100 | Erträge von Gewinnanteile aus verbundenen Unternehmen und Beteiligungen | 7 | übrige Dritte | sonstige Erträge | 1 | 0 |
-| 469300 | Sonstige Finanzerträge - Verzinsung des Anlagekapitals | 7 | übrige Dritte | sonstige Erträge | 1 | 35.500 |
+| 469300 | Sonstige Finanzerträge - Verzinsung des Anlagekapitals | 7 | allgemeine Deckungsmittel |  | 1 | 35.500 |

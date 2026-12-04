@@ -637,7 +637,7 @@ function vLage(){
 let AKT="";
 function musterAnwenden(){
   const app=$("#app"); if(!app) return;
-  if(SEITE[AKT]){const k=app.querySelector(":scope > div:first-child");if(k&&!k.querySelector(".einf"))k.insertAdjacentHTML("beforeend",`<p class="einf">${SEITE[AKT]}</p>`);}
+  if(SEITE[AKT]&&!app.querySelector(".m-einf")){const k=app.querySelector(":scope > div:first-child");if(k&&!k.querySelector(".einf"))k.insertAdjacentHTML("beforeend",`<p class="einf">${SEITE[AKT]}</p>`);}
   const A=AW[AKT]; if(!A||AKT==="lage") return;
   app.querySelectorAll("section.block").forEach(sec=>{
     if(sec.classList.contains("muster")||sec.dataset.m) return; sec.dataset.m="1";
@@ -755,7 +755,7 @@ function grafVeraenderung({titel,unter,items,quelle,max=6,art="zuschuss"}){ // i
   const {fv,einheit}=einheitFv(x.map(i=>i.d)), wert=i=>art==="zuschuss"?-i.d:art==="posten"?i.w:i.d;
   /* Balken mit Nulllinie in der Mitte (Christian, 04.12.2026): Belastung läuft nach rechts (orange), Entlastung nach links (blau),
      unabhängig davon, ob es ein Aufwand oder ein Ertrag ist; das Vorzeichen der Zahl folgt der genannten Größe (4.6) */
-  const fz=v=>(v>0?"+":v<0?"−":"")+fv(Math.abs(v)), mx=Math.max(...x.map(i=>Math.abs(i.d)))||1;
+  const fz=v=>{const t=fv(Math.abs(v));return (v>0?"+":v<0?"−":"")+(t==="0,0"?mio(Math.abs(v),2):t)}, mx=Math.max(...x.map(i=>Math.abs(i.d)))||1;
   /* Richtung = Vorzeichen der genannten Größe (steigt rechts, sinkt links), Farbe = Wirkung (Christian, 04.12. 11:05) */
   const zeile=i=>{const w=(Math.abs(i.d)/mx*100).toFixed(1), bar=`<i style="width:${w}%;--c:${i.d<0?"var(--schlecht)":"var(--gut)"}"></i>`, v=wert(i), z=`<b>${fz(v)}</b>`;
     return `<div class="hbz" title="${esc(i.label.replace(/<[^>]+>/g,""))}: ${fz(wert(i))} ${einheit}, ${i.d<0?"belastet":"entlastet"} den Kreishaushalt"><span class="hbl">${i.label}</span><span class="hbb dvb"><span class="dl">${v<0?z+bar:""}</span><span class="dr">${v>0?bar+z:""}</span></span></div>`;};
@@ -1147,17 +1147,56 @@ function vHilfeQuellen(){
       "Wo der Plan sich widerspricht, nennen wir beide Werte und die offene Frage, z. B. bei der Rücklage zu Beginn 2027.",
       "Rundungen: Summen können um 0,1 abweichen."])]]);
 }
+/* Querbudgets nach dem Muster der Nachschlage-Seiten (Christian, 04.12.2026 11:17: „Zu den Querbudgets fehlt die Zusammenfassung
+   und ein/zwei Grafiken“). Werte 2025–2027 aus den Budgettabellen im Vorbericht (S. 37–43); 99-2 und 99-3 stehen dort nicht
+   und sind aus den Sachkonten laut Zuordnung S. 15 gerechnet [R]. 99-5 enthält nur Investitionen (Finanzplan). */
+const QBW={"99-1":{s:37,e:[2711423.33,2627100,1795200],a:[73869425.63,78752500,81280000]},
+  "99-4":{s:42,e:[685075.13,32300,5000],a:[2108290.73,2010600,1899500]},
+  "99-6":{s:42,e:[0,0,0],a:[117753.60,165300,135000]},
+  "99-7":{s:42,e:[54567.71,0,0],a:[10577613.81,6166700,4613000]},
+  "99-8":{s:43,e:[103698.01,15000,15000],a:[1084285.71,1250300,1433300]},
+  "99-9":{s:43,e:[14914.23,12500,500],a:[440574.91,449800,626100]}};
+const QBSK={"99-2":{e:k=>/^(4531|4534|4571|4581)/.test(k),a:k=>/^(5711|5471)/.test(k)},"99-3":{e:k=>k==="481100",a:k=>k==="581100"||k==="581102"}};
+function qbWerte(kz){const JJ=[2025,2026,2027],o={e:{},a:{},z:{},r:false,s:null};
+  if(QBW[kz]){const q=QBW[kz];JJ.forEach((j,i)=>{o.e[j]=q.e[i];o.a[j]=q.a[i];});o.s=q.s;}
+  else if(QBSK[kz]){const f=QBSK[kz];o.r=true;JJ.forEach(j=>{o.e[j]=0;o.a[j]=0;});
+    D.zeilen.forEach(z=>{if(z.plan!=="Ergebnisplan"||z.ebene!=="konto") return; const t=f.e(z.kto)?"e":f.a(z.kto)?"a":null; if(t) JJ.forEach(j=>o[t][j]+=z.w[j]||0);});}
+  else return null;
+  JJ.forEach(j=>o.z[j]=o.e[j]-o.a[j]); return o;}
+function qbBeleg(kz,W){return W.r?`Summe der Sachkonten laut Zuordnung ${S27(15)} ${KZ("R")}`:`Budgettabelle im Vorbericht ${S27(W.s)}`;}
 function vQuerbudgets(offen){
-  const Q=Object.values(AMT).filter(a=>a.art==="Querbudget");
-  return `<div><p class="eyebrow">Haushalt 2027 · Ämter</p><h1>Querbudgets</h1>
-  <p class="einf">Querbudgets sind keine Ämter. Sie fassen bestimmte Kosten über alle Ämter hinweg in einem Budget zusammen, zum Beispiel alle Personalkosten (${S27(15)}). Ein Klick öffnet das Querbudget.</p></div>
-  <section class="block">${Q.map(a=>{const T=berichtTeile("amt",a.kz);
+  const Q=Object.values(AMT).filter(a=>a.art==="Querbudget"), W={}; Q.forEach(a=>W[a.kz]=qbWerte(a.kz));
+  const mit=Q.filter(a=>W[a.kz]&&Math.abs(W[a.kz].z[2027])>0.5), kurz=a=>`${a.kz} ${esc(QBKURZ[a.kz]||a.bez)}`;
+  const zs=j=>mit.reduce((t,a)=>t+(-W[a.kz].z[j]),0), z27=zs(2027), z26=zs(2026);
+  const gr=[...mit].sort((x,y)=>W[x.kz].z[2027]-W[y.kz].z[2027])[0];
+  const dl=mit.map(a=>({a,d:W[a.kz].z[2027]-W[a.kz].z[2026]})).sort((x,y)=>x.d-y.d), auf=dl[0], ab=dl[dl.length-1];
+  const vz=v=>(v>0?"+":v<0?"−":"")+mio(Math.abs(v));
+  const kern=`Die Querbudgets brauchen 2027 zusammen ${mio(z27)} Mio. EUR Zuschuss, ${mio(Math.abs(z27-z26))} Mio. EUR ${z27>=z26?"mehr":"weniger"} als im Ansatz 2026 ${KZ("R")}. Mit Abstand am größten ist das Budget ${kurz(gr)} mit ${mio(-W[gr.kz].z[2027])} Mio. EUR, das sind ${Math.round(-W[gr.kz].z[2027]/z27*100)} % (${S27(W[gr.kz].s)}). Am stärksten steigt der Zuschuss bei ${kurz(auf.a)} (${vz(-auf.d)} Mio. EUR)${ab.d>0?`, am stärksten sinkt er bei ${kurz(ab.a)} (${vz(-ab.d)} Mio. EUR)`:""}. Die interne Leistungsverrechnung (99-3) gleicht sich im Kreis aus; das Budget 99-5 (IT und Möbel) enthält nur Investitionen und steht im Finanzplan.`;
+  const g1=hbalken({titel:"Zuschussbedarf je Querbudget 2027",unter:"Mio. EUR; Aufwendungen minus Erträge",items:[...mit].filter(a=>W[a.kz].z[2027]<0).sort((x,y)=>W[x.kz].z[2027]-W[y.kz].z[2027]).map(a=>({label:`<a href="#q-${a.kz}">${kurz(a)}</a>`,wert:-W[a.kz].z[2027],farbe:"var(--accent)"})),quelle:`Vorbericht ${S27(37)}–43; 99-2 aus Sachkonten ${KZ("R")}`});
+  const g2=grafVeraenderung({titel:"Was sich 2027 gegenüber 2026 ändert",unter:"je Querbudget",art:"zuschuss",max:9,quelle:`Vorbericht ${S27(37)}–43; 99-2 aus Sachkonten ${KZ("R")}`,
+    items:mit.map(a=>({label:`<a href="#q-${a.kz}">${kurz(a)}</a>`,d:W[a.kz].z[2027]-W[a.kz].z[2026]}))});
+  const tab=`<div class="tbl"><table><tr><th>Querbudget</th><th>Ergebnis 2025</th><th>Ansatz 2026</th><th class="y27">Plan 2027</th><th>Beleg</th></tr>
+    ${Q.map(a=>{const w=W[a.kz];return `<tr><td><a href="#q-${a.kz}">${kurz(a)}</a></td>${w?num(-w.z[2025])+num(-w.z[2026])+num(-w.z[2027],"y27"):`<td colspan="3" class="hint">nur Investitionen (Finanzplan)</td>`}<td class="src">${w?qbBeleg(a.kz,w):S27(15)}</td></tr>`}).join("")}</table></div><p class="hint">Zuschussbedarf = Aufwendungen minus Erträge in €.</p>`;
+  return `<div><p class="eyebrow">Haushalt 2027 · Ämter</p><h1>Querbudgets</h1></div>
+  <section class="block muster nach">
+    <div class="m-einf"><h3>Worum es geht</h3><p>Querbudgets sind keine Ämter. Sie fassen bestimmte Kosten über alle Ämter hinweg in einem Budget zusammen, zum Beispiel alle Personalkosten. Jedes Querbudget hat einen Budgetverantwortlichen, der es im Rahmen seines Finanzrahmens bewirtschaftet (${S27(11)}, Zuordnung ${S27(15)}). In den Budgets der Ämter sind diese Kosten nicht enthalten (${S27(44)}).</p></div>
+    <div class="m-kern"><h3>Auf einen Blick</h3><p>${kern}</p></div>
+    <div class="m-graf">${g1}${g2}</div>
+  </section>
+  <section class="block"><h2>Die Querbudgets einzeln</h2><p class="hint">Ein Klick öffnet das Querbudget.</p>${Q.map(a=>{const T=berichtTeile("amt",a.kz),w=W[a.kz];
     const prods=(a.produkte||[]).filter(nr=>P[nr]).map(nr=>`<a href="#p-${nr}">${nr}</a> ${esc(P[nr].bez)}`);
+    const d=w?w.z[2027]-w.z[2026]:0, zb=w&&w.z[2027]<0;
+    const satz=!w?`Dieses Budget enthält nur Investitionen; sie stehen im Finanzplan der Produkte (${S27(15)}).`
+      :Math.abs(w.z[2027])<0.5&&Math.abs(w.z[2026])<0.5?`Erträge und Aufwendungen gleichen sich aus: 2027 je ${mio(w.a[2027])} Mio. EUR ${KZ("R")}. Die Ämter verrechnen damit Leistungen untereinander; für den Kreis insgesamt ist das neutral.`
+      :(()=>{const B=v=>gfBetrag(v,w.a[2027]);return `2027 ${zb?`braucht das Budget ${B(-w.z[2027])} Zuschuss`:`erzielt das Budget einen Überschuss von ${B(w.z[2027])}`} (Aufwendungen ${B(w.a[2027])}, Erträge ${B(w.e[2027])}). Gegenüber dem Ansatz 2026 ${Math.abs(d)<500?"bleibt der Zuschuss fast gleich":`${-d>0?"steigt":"sinkt"} der Zuschuss um ${B(Math.abs(d))}`} (${qbBeleg(a.kz,w)}).`})();
+    const gz=w&&Math.abs(w.z[2027])>0.5?grafZuschuss(w.z,"des Querbudgets",qbBeleg(a.kz,w)):"";
     return `<details class="qb" id="q-${a.kz}"${offen===a.kz?" open":""}><summary><b>${a.kz} ${esc(a.bez)}</b> <span class="hint">${esc(QBTEXT[a.kz]||"")}</span></summary><div class="spez-in">
-      ${T&&T.kurz?`<div class="m-kern"><h3>Auf einen Blick</h3><div class="bt">${md(T.kurz)}</div></div>`:""}
+      <div class="m-kern"><h3>Auf einen Blick</h3><p>${satz}${a.kz==="99-1"?` Mehr dazu in der Auswertung <a href="#stellen">Personal</a>.`:""}</p>${T&&T.kurz?`<div class="bt">${md(T.kurz)}</div>`:""}</div>
+      ${gz}
       ${prods.length?`<p>Produkte: ${prods.join(", ")}</p>`:""}
       <details class="spez"><summary>${WD}: Zuordnung laut Haushaltsplan</summary><div class="spez-in"><p>${esc(a.roh||"")} (${S27(a.seite||15)})</p><p class="hint">Zahlen sind Sachkonten (z. B. 50 = Personalaufwand), fünfstellige Zahlen Produkte.</p></div></details>
-      ${einordnung("amt",a.kz,T)}</div></details>`}).join("")}</section>`;
+      ${einordnung("amt",a.kz,T)}</div></details>`}).join("")}</section>`
+  +weitere([["Zuschussbedarf je Querbudget 2025 bis 2027",tab]]);
 }
 
 /* ---------- Ansichten ---------- */
@@ -1505,8 +1544,14 @@ function langfristTeile(){ // H4–H6 Nachtschicht: Plan-Ist, wandernde Finanzpl
 }
 function vPruefung(){
   const ok=D.pruefung.filter(p=>p.erg==="ok").length;
-  return `<div><p class="eyebrow">Datenqualität</p><h1>Prüfungen der Datenbasis</h1><p class="hint">${ok} von ${D.pruefung.length} Prüfungen bestätigt; die übrigen sind dokumentierte Befunde in der Quelle (Druckfehler, Rundung, Zuordnungslücken).</p></div>
-  <section class="block"><div class="tbl"><table><tr><th>Art</th><th style="text-align:left">Prüfung</th><th style="text-align:left">Ergebnis</th><th>Beleg</th></tr>
+  const art={};D.pruefung.forEach(p=>{const k=p.erg==="ok"?"ok":"ab";(art[p.art]=art[p.art]||{ok:0,ab:0})[k]++;});
+  const items=Object.entries(art).sort((x,y)=>(y[1].ok+y[1].ab)-(x[1].ok+x[1].ab)).slice(0,8);
+  const g=`<figure class="graf"><figcaption><b>Prüfungen nach Art</b><span>Anzahl; blau bestätigt, grau dokumentierter Befund in der Quelle</span></figcaption><div class="hb">${items.map(([k,v])=>{const n=v.ok+v.ab,mx=Math.max(...items.map(x=>x[1].ok+x[1].ab));return `<div class="hbz"><span class="hbl">${esc(k)}</span><span class="hbb ggb"><span class="ggs" style="max-width:${(n/mx*100).toFixed(1)}%"><i style="width:${(v.ok/n*100).toFixed(1)}%;--c:var(--gut)"></i><i style="width:${(v.ab/n*100).toFixed(1)}%;--c:var(--muted)"></i></span><b>${n}</b></span></div>`}).join("")}</div></figure>`;
+  return `<div><p class="eyebrow">Haushalt 2027 · Datenqualität</p><h1>Prüfungen der Datenbasis</h1></div>
+  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.pruefung} Jede Zahl im Atlas stammt aus den Original-PDFs; Summen, Zuordnungen und Abgleiche wurden maschinell und von einem unabhängigen Prüf-Thread nachgerechnet.</p></div>
+  <div class="m-kern"><h3>Auf einen Blick</h3><p>${ok} von ${D.pruefung.length} Prüfungen sind bestätigt. Die übrigen ${D.pruefung.length-ok} sind dokumentierte Befunde in der Quelle selbst, vor allem Druckfehler, Rundungen und Zuordnungslücken im Haushaltsplan; sie sind in der Tabelle einzeln mit Beleg aufgeführt.</p></div>
+  <div class="m-graf">${g}</div></section>
+  <section class="block"><h2>Alle Prüfungen</h2><div class="tbl"><table><tr><th>Art</th><th style="text-align:left">Prüfung</th><th style="text-align:left">Ergebnis</th><th>Beleg</th></tr>
   ${D.pruefung.map(p=>`<tr><td><span class="badge ${p.erg==="ok"?"ok":"warn"}">${esc(p.art)}</span></td><td>${esc(p.bezug)}</td><td class="snip">${esc(p.befund)}</td><td class="src">${beleg(p.dok,p.s)}</td></tr>`).join("")}
   </table></div></section>`;
 }

@@ -105,3 +105,9 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - Geldgeber je Konto (Bund, Land, Gemeinden, übrige Dritte, allgemeine Deckungsmittel) sind eine Einstufung [E] nach der Kontenbezeichnung: analysen/gegenfinanzierung/GELDGEBER_KONTEN.md. T5 prüft sie.
 - Der Abschnitt steht auf allen Seiten zu Produkt, Amt, Teilhaushalt und Gesamtplan sowie in den Auswertungen Haushaltslage, Freiwillige Leistungen, Pflicht/freiwillig (je Block und Art), Jugendhilfe (brutto/netto je Produkt) und Personal (Förderung je Projekt- und befristeter Stelle aus Vorbericht S. 65–85 und Anlage 1 S. 95–96, sonst „nicht ausgewiesen“).
 - Checkliste 4.8 ist neu, das Prüfskript prüft den Abschnitt. 202 Seiten sind geprüft; es bleiben nur die 2 bekannten Fehlmeldungen.
+
+## Querbudgets nach Muster (04.12.2026, Christian 11:17)
+- Der Reiter Querbudgets hat jetzt „Worum es geht“, „Auf einen Blick“ und zwei Grafiken: den Zuschussbedarf je Querbudget 2027 und die Veränderung 2026→2027 mit Mittellinie. Jedes Querbudget hat einen eigenen Kurztext und eine Grafik 2025–2027.
+- Die Werte stammen aus den Budgettabellen im Vorbericht S. 37–43. 99-2 und 99-3 stehen dort nicht und sind aus den Sachkonten laut S. 15 gerechnet [R]. 99-5 enthält nur Investitionen.
+- Die Prüfungsseite hat jetzt dasselbe Muster. Ein Fehler ist behoben: Auf Seiten mit „Worum es geht“ stand die Einführung doppelt (z. B. beim Gesamtplan).
+- In Veränderungsgrafiken erscheinen sehr kleine Werte mit zwei Nachkommastellen statt „−0,0“.

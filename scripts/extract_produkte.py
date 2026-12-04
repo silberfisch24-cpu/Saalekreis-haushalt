@@ -29,7 +29,7 @@ def product_title(lns):
     for i, (top, l) in enumerate(lns):
         if len(l) >= 3 and l[0][0] == "Produkt" and re.fullmatch(r"\d{2}-\d{5}", l[1][0]):
             x = l[2][1]
-            parts = [line_text(l[3:])] if l[2][0].startswith("B") else [line_text(l[2:])]
+            parts = [line_text(l[3:])] if re.fullmatch(r"B\d{2}", l[2][0]) else [line_text(l[2:])]
             for top2, l2 in lns[i + 1:i + 3]:
                 if top2 - top < 14 and l2 and abs(l2[0][1] - l[3][1] if len(l) > 3 else 99) < 4:
                     parts.append(line_text(l2))

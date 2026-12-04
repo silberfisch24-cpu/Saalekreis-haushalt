@@ -734,10 +734,12 @@ function grafZuschuss(w,wem,quelle){
    art "posten": Veränderung des Ertrags bzw. Aufwands selbst (+ = mehr), z. B. Änderungsliste Anlage 2. */
 const VZART={zuschuss:"Veränderung des Zuschussbedarfs: + = mehr Zuschussbedarf",ergebnis:"Veränderung des Ergebnisses: + = mehr Überschuss bzw. weniger Zuschussbedarf",posten:"Veränderung des Postens: + = mehr Ertrag bzw. mehr Aufwand"};
 function grafVeraenderung({titel,unter,items,quelle,max=6,art="zuschuss"}){ // items: {label, d, w}; d = Wirkung auf das Ergebnis (+ = günstiger), w = Betrag des Postens (nur art "posten")
-  const x=items.filter(i=>Math.abs(i.d)>0).sort((a,b)=>Math.abs(b.d)-Math.abs(a.d)).slice(0,max); if(x.length<2) return "";
+  /* Auswahl: die größten Veränderungen; Reihenfolge nach Wirkung (Christian, 04.12.2026): oben die größte Belastung,
+     unten die größte Entlastung – bei Erträgen also Mindereinnahme oben, Mehreinnahme unten (Checkliste 4.7) */
+  const x=items.filter(i=>Math.abs(i.d)>0).sort((a,b)=>Math.abs(b.d)-Math.abs(a.d)).slice(0,max).sort((a,b)=>a.d-b.d); if(x.length<2) return "";
   const {fv,einheit}=einheitFv(x.map(i=>i.d)), wert=i=>art==="zuschuss"?-i.d:art==="posten"?i.w:i.d;
-  return hbalken({titel,unter:`${unter||""}${unter?"; ":""}${einheit}. ${VZART[art]}; blau = günstiger, orange = ungünstiger für den Kreishaushalt`,fv:v=>(v>0?"+":v<0?"−":"")+fv(Math.abs(v)),einheit,
-    items:x.map(i=>({label:i.label,wert:wert(i),farbe:i.d<0?"var(--schlecht)":"var(--gut)"})),quelle});
+  return hbalken({titel,unter:`${unter||""}${unter?"; ":""}${einheit}. ${VZART[art]}; orange = ungünstiger (oben), blau = günstiger (unten) für den Kreishaushalt`,fv:v=>(v>0?"+":v<0?"−":"")+fv(Math.abs(v)),einheit,
+    items:x.map(i=>({label:i.label,wert:wert(i),farbe:i.d<0?"var(--schlecht)":"var(--gut)"})),quelle}).replace('<figure class="graf"','<figure class="graf rang"');
 }
 function grafProdukteVeraenderung(prods,quelle,zb=true){
   return grafVeraenderung({titel:"Was sich 2027 gegenüber 2026 ändert",unter:"größte Veränderungen je Produkt",quelle,art:zb?"zuschuss":"ergebnis",
@@ -880,6 +882,7 @@ function vHilfeFarben(){
       "<b>Zuschussbedarf</b> (Ämter und Teilhaushalte, die mehr ausgeben als einnehmen): +0,8 heißt 0,8 Mio. EUR mehr Zuschussbedarf, das ist ungünstig und orange.",
       "<b>Ergebnis bzw. Überschuss</b> (z. B. Teilhaushalt 10 mit Kreisumlage und Zuweisungen): +14,4 heißt 14,4 Mio. EUR mehr Überschuss, das ist günstig und blau.",
       "<b>Posten</b> (z. B. Änderungen zum Entwurf): +2,0 heißt 2,0 Mio. EUR mehr Ertrag bzw. mehr Aufwand; die Farbe zeigt, ob das dem Kreishaushalt hilft.",
+      "<b>Reihenfolge:</b> In Grafiken mit Veränderungen steht oben die größte Belastung für den Kreishaushalt, unten die größte Entlastung. Eine Mindereinnahme steht deshalb oben, eine Mehreinnahme unten.",
       "In Tabellen steht das Ergebnis wie im Plan: negativ ist Zuschussbedarf, positiv ist Überschuss."])],
      ["Kurven in Tabellen",`<p class="abs-einf">Die kleinen Kurven zeigen den Verlauf 2025 bis 2030: blau durchgezogen, wenn sich der Wert für den Kreishaushalt günstig entwickelt, orange gestrichelt, wenn ungünstig, grau, wenn neutral.</p>`]]);
 }

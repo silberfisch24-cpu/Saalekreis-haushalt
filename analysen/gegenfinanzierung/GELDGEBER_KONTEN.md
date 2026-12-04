@@ -26,7 +26,7 @@ Ein Teil der Landesmittel geht weiter an andere und finanziert keine eigene Aufg
 
 | Konto | Weitergeleitet 2027 | an | Beleg |
 |---|---:|---|---|
-| 414107 (36111) | 39.300.000 von 43,1 Mio. EUR Kita-Zuweisung | Gemeinden (531207) | S. 629–630 |
+| 414107 (36111) | 39.252.000 (531207 an Gemeinden) von 43,1 Mio. EUR Kita-Zuweisung | Gemeinden (531207) | S. 629–630 |
 | 448104 | ganzer Betrag (Geschwisterregelung) | Gemeinden (545204) | S. 630 |
 | 414114 | ganzer Betrag (ÖPNV) | HAVAG | S. 618 |
 

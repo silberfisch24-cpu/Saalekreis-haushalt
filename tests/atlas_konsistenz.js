@@ -43,6 +43,13 @@ for(const h of [...NS,...AU,...SO]){errs.length=0;
       document.querySelectorAll('section.wzm').forEach(s=>{if(!s.querySelector('.abs-einf')||!s.querySelector('.m-kern'))f.push('Wer zahlt mit: Einführung oder Kernaussage fehlt');
         s.querySelectorAll('figure.ggraf text.val').forEach(x=>{const q=parseFloat(x.textContent);if(q>100||q<0)f.push('Deckungsquote außerhalb 0–100 %: '+x.textContent);});});
       if(/^(lage|freiwillig|aufgaben|jugendhilfe|stellen|gesamt)$/.test(location.hash.slice(1))&&!document.querySelector('section.wzm'))f.push('Abschnitt „Wer zahlt mit?“ fehlt');
+      /* Jede Teilauswertung hat eine Aussage (Checkliste 1.8, Christian 04.12.2026 11:33): Abschnitt mit h2, Zwischenüberschrift h3
+         und Aufklappblock einer Gruppe; ausgenommen „Weitere Details“ und „Hintergrund“ (Recht und Methode) */
+      if(/^(lage|schulden|leuna|stellen|jugendhilfe|aufgaben|freiwillig)$/.test(location.hash.slice(1))){
+        document.querySelectorAll('#app section.block').forEach(s=>{const h=s.querySelector(':scope > h2');if(!h||s.classList.contains('muster')||s.classList.contains('weitere')||/^(Hintergrund|Weitere Details)/.test(h.textContent.trim()))return;
+          if(!s.querySelector('.ta-kern,.m-kern'))f.push('Teilauswertung ohne Aussage: '+h.textContent.trim().slice(0,60));
+          s.querySelectorAll('h3').forEach(x=>{if(x.closest('details,.muster,figure,.ta-kern'))return;const n=x.nextElementSibling;if(!n||!n.classList.contains('ta-kern'))f.push('Zwischenüberschrift ohne Aussage: '+x.textContent.trim().slice(0,60));});
+          if(s.dataset.g)s.querySelectorAll(':scope > details').forEach(d=>{const p=d.previousElementSibling;if(!p||!p.classList.contains('ta-kern'))f.push('Aufklappblock ohne Aussage: '+d.querySelector('summary').textContent.trim().slice(0,60));});});}
       return f;})()}));
   rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':'S',...r,...nv,err:errs.join('|')});
 }

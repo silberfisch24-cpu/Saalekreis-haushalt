@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="436" viewBox="0 0 720 436" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Veränderung des Zuschussbedarfs je Objekt">
+<style>
+  .t{fill:#1f2328}.m{fill:#59636e}.g{stroke:#d0d7de}.ist{fill:#6e7781}.plan{fill:#0f766e}.fipla{fill:#5eb5ac}
+  .gut{fill:#2563eb}.schlecht{fill:#ea580c}.achse{stroke:#59636e}
+  @media (prefers-color-scheme: dark){.t{fill:#e6edf3}.m{fill:#9198a1}.g{stroke:#3d444d}.ist{fill:#9198a1}
+  .plan{fill:#2dd4bf}.fipla{fill:#99e3da}.gut{fill:#60a5fa}.schlecht{fill:#fb923c}.achse{stroke:#9198a1}}
+</style>
+<text class="t" x="16" y="26" font-size="16" font-weight="bold">Wo der Zuschussbedarf seit 2023 wächst</text>
+<text class="m" x="16" y="46" font-size="12">Veränderung des Zuschussbedarfs, Ist 2023 → Plan 2027, in TEUR · die 10 größten Anstiege (orange) und alle 2 Rückgänge (blau)</text>
+<text class="m" x="364" y="72" font-size="11" text-anchor="end">← sinkt</text>
+<text class="m" x="376" y="72" font-size="11">steigt →</text>
+<text class="t" x="16" y="99" font-size="12">Straßenbahn Linie 5 (HAVAG)</text>
+<rect class="schlecht" x="370.0" y="88" width="270.0" height="18"/>
+<text class="t" x="646.0" y="99" font-size="11">+1.344</text>
+<text class="t" x="16" y="125" font-size="12">Sporthalle Wettin</text>
+<rect class="schlecht" x="370.0" y="114" width="78.9" height="18"/>
+<text class="t" x="454.9" y="125" font-size="11">+393</text>
+<text class="t" x="16" y="151" font-size="12">Tourismus</text>
+<rect class="schlecht" x="370.0" y="140" width="77.5" height="18"/>
+<text class="t" x="453.5" y="151" font-size="11">+386</text>
+<text class="t" x="16" y="177" font-size="12">Burg Querfurt</text>
+<rect class="schlecht" x="370.0" y="166" width="77.3" height="18"/>
+<text class="t" x="453.3" y="177" font-size="11">+385</text>
+<text class="t" x="16" y="203" font-size="12">Kreismusikschule „J. J. Quantz“ Merseburg</text>
+<rect class="schlecht" x="370.0" y="192" width="71.0" height="18"/>
+<text class="t" x="447.0" y="203" font-size="11">+353</text>
+<text class="t" x="16" y="229" font-size="12">Stabsstelle Soziale Steuerung</text>
+<rect class="schlecht" x="370.0" y="218" width="41.7" height="18"/>
+<text class="t" x="417.7" y="229" font-size="11">+207</text>
+<text class="t" x="16" y="255" font-size="12">Breitband und Digitalisierung</text>
+<rect class="schlecht" x="370.0" y="244" width="41.5" height="18"/>
+<text class="t" x="417.5" y="255" font-size="11">+206</text>
+<text class="t" x="16" y="281" font-size="12">Kreisvolkshochschule Saalekreis</text>
+<rect class="schlecht" x="370.0" y="270" width="40.7" height="18"/>
+<text class="t" x="416.7" y="281" font-size="11">+203</text>
+<text class="t" x="16" y="307" font-size="12">Kreismusikschule „Carl Loewe“ Halle</text>
+<rect class="schlecht" x="370.0" y="296" width="34.1" height="18"/>
+<text class="t" x="410.1" y="307" font-size="11">+170</text>
+<text class="t" x="16" y="333" font-size="12">Kommunikation/Öffentlichkeitsarbeit</text>
+<rect class="schlecht" x="370.0" y="322" width="33.9" height="18"/>
+<text class="t" x="409.9" y="333" font-size="11">+169</text>
+<text class="t" x="16" y="359" font-size="12">Turnhalle Dürerstraße Merseburg</text>
+<rect class="gut" x="368.5" y="348" width="1.5" height="18"/>
+<text class="t" x="376.0" y="359" font-size="11">−3</text>
+<text class="t" x="16" y="385" font-size="12">Zweifeldsporthalle Bad Dürrenberg</text>
+<rect class="gut" x="366.0" y="374" width="4.0" height="18"/>
+<text class="t" x="376.0" y="385" font-size="11">−20</text>
+<line class="achse" x1="370" x2="370" y1="80" y2="396"/>
+<text class="m" x="16" y="422" font-size="10">Ist 2023: HH2025_T1, Plan 2027: HH2027_T1; Linie 5 2023 laut Tabelle HH2025_T1 S. 62. [R]</text>
+</svg>

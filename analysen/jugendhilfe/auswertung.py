@@ -273,11 +273,18 @@ def main():
                                    "dokument_id", "seiten"], zz)
 
     # Summen der Zerlegung je Vergleichspaar (Summe über Hilfearten; Mix-Effekte zwischen Hilfearten nicht getrennt)
-    md += ["Summen über die SGB-VIII-Hilfearten (ohne UVG und Kita-Elternbeiträge), TEUR:", "",
+    # Abgrenzung (Klärung 04.12.2026): Der Bericht nennt die zwölf SGB-VIII-Hilfearten und die zehn ohne UMA; die Atlas-Tabelle
+    # „Zerlegung“ zeigt alle 14 Zeilen einschließlich Unterhaltsvorschuss und Kita-Elternbeiträge. Alle drei Summen stehen hier.
+    sgb = [k for k in {z[0] for z in zz} if k not in ("UVG", "Kita-EB")]
+    kreise = (("alle 14 Hilfearten einschl. UVG und Kita-Elternbeiträge (Summe der Atlas-Tabelle)", None),
+              ("zwölf SGB-VIII-Hilfearten (ohne UVG und Kita-Elternbeiträge)", sgb),
+              ("zehn SGB-VIII-Hilfearten ohne UMA", [k for k in sgb if not k.startswith("UMA")]),
+              ("davon HzE 36331 (amb./stat./Pflege)", ("HzE-amb", "HzE-stat", "HzE-pfl")))
+    md += ["Summen der Zerlegung je Abgrenzung, TEUR (Mix-Effekte zwischen Hilfearten nicht getrennt):", "",
            "| Paar | Kreis | ΔA | Mengeneffekt | Preiseffekt |", "|---|---|---:|---:|---:|"]
     for j0, j1 in PAARE:
-        for kreis, ks in (("alle SGB-VIII-Hilfearten", None), ("davon HzE 36331 (amb./stat./Pflege)", ("HzE-amb", "HzE-stat", "HzE-pfl"))):
-            zs_ = [z for z in zz if z[3] == j0 and z[4] == j1 and z[0] not in ("UVG", "Kita-EB") and (ks is None or z[0] in ks)]
+        for kreis, ks in kreise:
+            zs_ = [z for z in zz if z[3] == j0 and z[4] == j1 and (ks is None or z[0] in ks)]
             md.append(f"| {j0}→{j1} | {kreis} | {teur(sum(z[11] for z in zs_))} | {teur(sum(z[12] for z in zs_))} | "
                       f"{teur(sum(z[13] for z in zs_))} |")
     md.append("")

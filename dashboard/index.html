@@ -1954,14 +1954,14 @@ function jugendNachbarn(){ // T3 #171: Vergleich mit den Nachbarkreisen (Hilfen 
   const N=D.jugend?.nachbarkreise; if(!N) return "";
   const kr=[...new Set(N.reihen.map(r=>r.kuerzel))], nm=k=>N.reihen.find(r=>r.kuerzel===k).kreis, jr=[...new Set(N.reihen.map(r=>r.jahr))].sort();
   const zelle=(k,j)=>{const r=N.reihen.find(x=>x.kuerzel===k&&x.jahr===j); return r?`<td class="n">${nbE(r.je_einwohner_eur)}<div class="snip">${esc(r.art)}</div></td>`:`<td class="n">–</td>`};
-  const pz=v=>(v>0?"+":"")+(+v).toLocaleString("de-DE",{maximumFractionDigits:1})+" %";
+  const pz=v=>(v>0?"+":v<0?"−":"")+Math.abs(+v).toLocaleString("de-DE",{maximumFractionDigits:1})+" %";
   return `<section class="block"><h2>${esc(N.titel)} ${T3}</h2><p class="abs-einf">${esc(N.einfuehrung)}</p>
   <details class="spez"><summary>${WD}: Werte je Kreis, Steigerung zum Vorjahr, Fallzahlen, amtliche Statistik und Hinweise</summary><div class="spez-in">
   <h4>Hilfen je Einwohner 2027</h4><div class="tbl"><table class="wrapth"><tr><th style="text-align:left">Kreis</th><th>Hilfen 2027</th><th>Art</th><th>Einwohner 31.12.2024</th><th>je Einwohner [R]</th><th style="text-align:left">Produkte</th><th>Belege</th></tr>
   ${N.je_einwohner_2027.map(k=>`<tr${k.kuerzel==="SK"?' class="sum"':""}><td>${esc(k.kreis)}</td>${num(k.betrag_eur)}<td>${esc(k.art)}</td><td class="n">${(+k.einwohner).toLocaleString("de-DE")}</td><td class="n">${nbE(k.je_einwohner_eur)}</td><td>${esc(k.produkte)}</td><td class="src">${nbBel(k.beleg)}</td></tr>`).join("")}</table></div>
   <p class="hint">Abgrenzung: ${esc(N.abgrenzung)}</p>
   <h4>Hilfen je Einwohner im Zeitverlauf</h4><div class="tbl"><table><tr><th style="text-align:left">Kreis</th>${jr.map(j=>`<th>${j}</th>`).join("")}<th>Belege</th></tr>
-  ${kr.map(k=>`<tr${k==="SK"?' class="sum"':""}><td>${esc(nm(k))}</td>${jr.map(j=>zelle(k,j)).join("")}<td class="src">${nbBel(N.reihen.find(r=>r.kuerzel===k).beleg)}</td></tr>`).join("")}</table></div>
+  ${kr.map(k=>`<tr${k==="SK"?' class="sum"':""}><td>${esc(nm(k))}</td>${jr.map(j=>zelle(k,j)).join("")}<td class="src">${nbBel(N.reihen.filter(r=>r.kuerzel===k).map(r=>r.beleg).join("; "))}</td></tr>`).join("")}</table></div>
   <h4>Steigerung zum Vorjahr</h4><div class="tbl"><table><tr><th style="text-align:left">Kreis</th><th>Jahr</th><th style="text-align:left">Vergleich</th><th>Veränderung [R]</th><th>Belege</th></tr>
   ${N.steigerung.map(s=>`<tr><td>${esc(s.kreis)}</td><td>${s.jahr}</td><td>${esc(ohnePfeil(s.basis))}</td><td class="n">${pz(s.proz)}</td><td class="src">${nbBel(s.beleg)}</td></tr>`).join("")}</table></div>
   <h4>Fallzahlen und Heimerziehung</h4><div class="tbl"><table class="wrapth"><tr><th style="text-align:left">Kreis</th><th>Heimerziehung 2027</th><th>je Einwohner [R]</th><th style="text-align:left">Posten</th><th style="text-align:left">Fallzahlen</th><th>Belege</th></tr>

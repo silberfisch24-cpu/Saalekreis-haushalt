@@ -39,6 +39,10 @@ for(const h of [...NS,...AU,...SO]){errs.length=0;
         for(let n=1;n<w.length;n++)if(w[n]<w[n-1]-1e-9){f.push('Reihenfolge nicht nach Wirkung: '+(fg.querySelector('figcaption b')?.textContent||''));break;}
         /* Richtung = Vorzeichen der genannten Größe: + rechts der Mittellinie, − links; Farbe = Wirkung (Checkliste 4.7) */
         fg.querySelectorAll('.hbz:not(.dvkopf) .hbb').forEach(hb=>{const i=hb.querySelector('i'),b=hb.querySelector('b');if(!i||!b)return;const r=!!i.closest('.dr'),plus=b.textContent.trim().startsWith('+');if(r!==plus)f.push('Balkenrichtung falsch: '+(hb.closest('.hbz').querySelector('.hbl')?.textContent||''));});});
+      /* Baustein „Wer zahlt mit?“ (Checkliste 4.8): Abschnitt mit Einführung und Kernaussage; Deckungsquote in den Säulen 0–100 % */
+      document.querySelectorAll('section.wzm').forEach(s=>{if(!s.querySelector('.abs-einf')||!s.querySelector('.m-kern'))f.push('Wer zahlt mit: Einführung oder Kernaussage fehlt');
+        s.querySelectorAll('figure.ggraf text.val').forEach(x=>{const q=parseFloat(x.textContent);if(q>100||q<0)f.push('Deckungsquote außerhalb 0–100 %: '+x.textContent);});});
+      if(/^(lage|freiwillig|aufgaben|jugendhilfe|stellen|gesamt)$/.test(location.hash.slice(1))&&!document.querySelector('section.wzm'))f.push('Abschnitt „Wer zahlt mit?“ fehlt');
       return f;})()}));
   rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':'S',...r,...nv,err:errs.join('|')});
 }

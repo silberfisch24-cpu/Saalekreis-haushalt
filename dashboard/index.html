@@ -235,6 +235,7 @@ dl.begriffe{display:grid;grid-template-columns:minmax(10em,16em) 1fr;gap:6px 18p
 rect.gg{fill:var(--c);stroke:var(--surface);stroke-width:.8}
 line.gg-aufw{stroke:var(--fg);stroke-width:1.6}text.ax.b27{font-weight:700;fill:var(--fg)}
 figure.graf .legende i.gg-aufw-l{background:var(--fg);height:2px;vertical-align:3px}
+i.kx-gk{background:repeating-linear-gradient(45deg,var(--schlecht) 0 3px,var(--surface) 3px 5px)!important}
 .hbb.ggb{display:flex;gap:8px;align-items:center}.ggs{display:flex;flex:1;min-width:0}.hbb.ggb i{height:14px;border-radius:0;flex:none;background:var(--c)}.hbb.ggb i:first-child{border-radius:3px 0 0 3px}
 .auff{display:block;margin-top:6px}
 </style>
@@ -519,8 +520,44 @@ const LAGE=[
   {id:"A5",frage:"Wie treffsicher ist die Planung?",
    einf:`Hier steht das geplante Jahresergebnis laut Haushaltssatzung neben dem tatsächlichen Ergebnis, Jahr für Jahr seit 2019.`,
    kern:()=>`Der Kreis hat sein Jahresergebnis seit 2019 in jedem Jahr zu schlecht geplant, um 2,0 bis 16,2 Mio. EUR, im Mittel um 9,5 Mio. EUR ${KZ("R")}. Ein großer Teil dieser Verbesserung ist aber kein Sparen, sondern nicht ausgegebenes Geld, etwa durch unbesetzte Stellen und nicht abgeflossene Mittel ${KZ("KI")}.`,
-   graf:()=>grafA5()}
+   graf:()=>grafA5()},
+  {id:"A6",frage:"Bezahlen Bund und Land die Aufgaben, die sie dem Kreis zuweisen?",
+   einf:`Konnexität heißt: Wer dem Kreis eine Aufgabe zuweist, muss für die Kosten sorgen (Art. 87 Abs. 3 Landesverfassung). Für die 20 Pflichtaufgaben aus Bundes- und Landesgesetzen zeigt dieser Abschnitt, wer sie 2027 bezahlt: Bund, Land, Dritte oder der Kreis selbst, auch die versteckten Kosten für Personalverwaltung, IT und Gebäude.`,
+   kern:()=>konnexKern(),
+   graf:()=>grafKonnex()+grafKonnexAKP()}
 ];
+/* ---------- T12: Konnexität (Auswertung analysen/konnexitaet, Block D.konnex) ----------
+   Kosten der zugewiesenen Aufgaben ohne Durchleitungen plus Gemeinkosten der Querschnittsdienste [M]; wer zahlt: Bund, Land
+   (zweckgebunden und Ergänzungszuweisungen nach FAG), Gemeinden und Dritte, Rest trägt der Kreis. Farben wie „Wer zahlt mit?“:
+   Geld anderer in Blautönen, Eigenanteil orange, Gemeinkosten [M] orange schraffiert. Oben die größte Belastung (Checkliste 4.7). */
+const KX_WK={"ü":"übertragen","e":"eigener Wirkungskreis, Pflicht","h":"Landesaufgabe, Kreis herangezogen"};
+function kxTeile(v){const kd=Math.max(0,v.luecke-v.gemein);return {bund:Math.max(0,v.zahlt_bund),land:Math.max(0,v.zahlt_land),dritte:Math.max(0,v.zahlt_dritte),kreis:kd,gemein:Math.max(0,v.gemein)};}
+function konnexKern(){const K=D.konnex;if(!K)return "";const a=K.summen.alle[2027],u=K.ue[2027];
+  const kosten=a.aufw-a.dl_bund-a.dl_land+a.gemein,kreis=a.luecke-u.akp;
+  const top=[...K.aufgaben].sort((x,y)=>y.w[2027].luecke-x.w[2027].luecke).slice(0,3).map(x=>`${x.kurz} (${mio(x.w[2027].luecke)} Mio. EUR)`);
+  return `Die Aufgaben, die Bund und Land dem Kreis zuweisen, kosten 2027 rund ${mio(kosten,0)} Mio. EUR; ${mio(kreis)} Mio. EUR davon trägt der Kreis selbst, darunter ${mio(a.gemein)} Mio. EUR versteckte Gemeinkosten ${KZ("R")} ${KZ("M")}. Die größten Lücken liegen bei Pflichtaufgaben im eigenen Wirkungskreis: ${top.slice(0,-1).join(", ")} und ${top[top.length-1]}. Bei den übertragenen Aufgaben deckt die Auftragskostenpauschale von ${mio(u.akp)} Mio. EUR (${S27(K.akp_seite)}) die Kosten in den Produkten (${mio(u.direkt-u.fag)} Mio. EUR), mit Gemeinkosten fehlen ${mio(u.luecke_nach_akp_ist25)} bis ${mio(u.luecke_nach_akp)} Mio. EUR ${KZ("M")}.`;}
+function grafKonnex(){const K=D.konnex;if(!K)return "";
+  const R=K.aufgaben.map(x=>({x,t:kxTeile(x.w[2027])})).filter(r=>Object.values(r.t).reduce((s,v)=>s+v,0)>5e4).sort((a,b)=>b.x.w[2027].luecke-a.x.w[2027].luecke);
+  const mx=Math.max(...R.map(r=>Object.values(r.t).reduce((s,v)=>s+v,0)));
+  const seg=(k,v,c)=>v>0?`<i class="${c}" style="width:${(v/mx*100).toFixed(2)}%"></i>`:"";
+  const zeile=r=>{const t=r.t,ges=t.bund+t.land+t.dritte+t.kreis+t.gemein;
+    return `<div class="hbz" title="${esc(r.x.aufgabe)}: Kosten ${mio(ges)} Mio. EUR, davon Bund ${mio(t.bund)}, Land ${mio(t.land)}, Dritte ${mio(t.dritte)}, Kreis ${mio(t.kreis)} und Gemeinkosten ${mio(t.gemein)} Mio. EUR"><span class="hbl">${esc(r.x.kurz)}</span><span class="hbb ggb"><span class="ggs">${seg("bund",t.bund,"gg-bund")}${seg("land",t.land,"gg-land")}${seg("dritte",t.dritte,"gg-dritte")}${seg("kreis",t.kreis,"gg-kreis")}${seg("gemein",t.gemein,"gg-kreis kx-gk")}</span><b>${mio(r.x.w[2027].luecke)}</b></span></div>`;};
+  return `<figure class="graf"><figcaption><b>Wer bezahlt die zugewiesenen Aufgaben 2027?</b><span>Mio. EUR; Balken: Kosten ohne Durchleitungen einschließlich Gemeinkosten; Zahl: Betrag, den der Kreis trägt (vor Auftragskostenpauschale). Oben die größte Last für den Kreis.</span></figcaption>
+  <div class="hb">${R.map(zeile).join("")}</div><div class="legende"><span><i class="gg-bund"></i>Bund</span><span><i class="gg-land"></i>Land</span><span><i class="gg-dritte"></i>Gemeinden und Dritte</span><span><i class="gg-kreis"></i>trägt der Kreis</span><span><i class="gg-kreis kx-gk"></i>Gemeinkosten ${KZ("M")}</span></div>
+  <p class="hint">Quelle: Teilergebnispläne HH 2027, Auswertung T12 ${KZ("R")} ${KZ("M")}, <a href="${BER("analysen/konnexitaet/BERICHT.md")}">Bericht mit Belegen</a></p></figure>`;}
+function grafKonnexAKP(){const K=D.konnex;if(!K)return "";const J6=Object.keys(K.ue).map(Number),w=f=>Object.fromEntries(J6.map(j=>[j,f(K.ue[j])]));
+  return grafik({titel:"Übertragene Aufgaben: Kosten und Auftragskostenpauschale",unter:"Mio. EUR; Kosten nach Erstattungen und Gebühren; 2025 Ergebnis, ab 2026 Plan",jahre:J6,
+    serien:[{name:"Auftragskostenpauschale des Landes",werte:w(u=>u.akp),plan:plan25,farbe:"var(--gut)"},{name:"Kosten in den Produkten",werte:w(u=>u.direkt-u.fag),plan:plan25,ref:true},{name:"Kosten mit Gemeinkosten [M]",werte:w(u=>u.luecke),plan:plan25,farbe:"var(--schlecht)"}],
+    quelle:`Auftragskostenpauschale Konto 413101, ${S27(K.akp_seite)}; Kosten: Auswertung T12 ${KZ("R")} ${KZ("M")}`});}
+function konnexDetails(){const K=D.konnex;if(!K)return "";
+  const rows=[...K.aufgaben].sort((a,b)=>b.w[2027].luecke-a.w[2027].luecke).map(x=>{const v=x.w[2027],t=kxTeile(v);
+    return `<tr><td>${esc(x.aufgabe)}</td><td>${esc(KX_WK[x.wk]||"")}</td>${num(v.aufw-v.dl_bund-v.dl_land)}${num(v.pers)}${num(t.bund)}${num(t.land)}${num(t.dritte)}${num(v.gemein)}${num(v.luecke)}<td class="src">${S27(x.seiten[0])}${x.seiten[1]!==x.seiten[0]?"–"+x.seiten[1]:""}</td></tr>`;}).join("");
+  const hw=(K.hinweise||[]).map(h=>`<tr><td>${esc(h.produkt)}</td><td>${esc(h.im_plan)} (${String(h.seiten).split(",").map(n=>S27(+n)).join(", ")})</td><td>${esc(h.rechtslage)}</td><td>${esc(h.folge)}</td></tr>`).join("");
+  return `<details class="spez"><summary>${WD}: Kosten und Erstattungen je Aufgabe 2027</summary><div class="spez-in"><p>Ohne Geld, das der Kreis nur weiterleitet. Land einschließlich der Ergänzungszuweisungen nach §§ 9–11 FAG; die Auftragskostenpauschale ist keiner Aufgabe zugeordnet. Gemeinkosten ${KZ("M")}: Kosten der Querschnittsdienste (IT, Personal, Gebäude, Finanzen, Leitung), verteilt nach Personalaufwand, 2027 ${K.zuschlag[2027].toLocaleString("de-DE")} EUR je Euro Personal. Wirkungskreis ${KZ("E")} nach der Rechtslage. Die Tabelle zeigt, wer zahlt, nicht wer zahlen muss: Ob der Kreis einen Ausgleich vom Land verlangen kann, hängt je Gesetz davon ab, ob ein Landesgesetz die Aufgabe zuweist. Ältere Bundesgesetze aus der Zeit vor 2006 gelten fort (Art. 125a GG). Das ist hier nicht je Gesetz geprüft.</p>
+    <div class="tbl"><table><tr><th>Aufgabe</th><th>Wirkungskreis ${KZ("E")}</th><th>Kosten</th><th>davon Personal</th><th>Bund</th><th>Land</th><th>Gemeinden und Dritte</th><th>Gemeinkosten ${KZ("M")}</th><th>trägt der Kreis</th><th>Beleg</th></tr>${rows}</table></div></div></details>
+  <details class="spez"><summary>${WD}: Benennung im Plan und Rechtslage</summary><div class="spez-in"><p>Bei diesen Produkten weicht die Angabe im Haushaltsplan von der Rechtslage ab ${KZ("E")}. Normen mit Fundstelle im Bericht und in den Rechtsgrundlagen.</p>
+    <div class="tbl"><table><tr><th>Produkt</th><th>im Plan</th><th>Rechtslage</th><th>Folge</th></tr>${hw}</table></div></div></details>
+  <p class="hint"><a href="${esc(BER("analysen/konnexitaet/BERICHT.md"))}">Ganze Analyse lesen</a> · <a href="${esc(BER("analysen/konnexitaet/TABELLEN.md"))}">alle Tabellen 2025, 2027, 2030</a></p>`;}
 
 /* ---------- Grafiken (nur Werte aus daten.json) ---------- */
 function grafJahresergebnis(){const z=gz("Ergebnisplan","gesamt",22);if(!z)return "";
@@ -633,8 +670,8 @@ function vLage(){
     ${h?`<details class="spez"><summary>${WD}: ausführliche Kernaussage${h.tabelle?" und Zahlen je Jahr":""} (${esc(h.titel)})</summary><div class="spez-in bericht"><div class="bt">${md(h.kernaussage)}</div>
       ${x.id==="A4"?bildT9("A4"):""}${x.id==="A5"?bildT9("A5",1)+langfristTeile().planist+langfristTeile().fp:""}${x.id==="A2"?langfristTeile().bilanz:""}
       ${h.tabelle?`<div class="tbl"><table><tr><th>Jahr</th><th>verfügbar [R]</th><th>Ist</th><th>Quote [R]</th><th>Übertrag</th></tr>${h.tabelle.map(r=>`<tr><td>${esc(r.jahr)}</td>${num(r.verfuegbar_teur!=null?r.verfuegbar_teur*1000:null)}${num(r.ist_teur!=null?r.ist_teur*1000:null)}<td class="n">${r.quote_verfuegbar!=null?Math.round(r.quote_verfuegbar*100)+" %":""}</td>${num(r.uebertrag_folgejahr_teur!=null?r.uebertrag_folgejahr_teur*1000:null)}</tr>`).join("")}</table></div>`:""}
-      ${h.datei?`<p class="hint"><a href="${esc(BER(h.datei))}">Ganze Analyse lesen</a></p>`:""}</div></details>`:""}</section>`}).join("");
-  return kopf("lage",`<p>Grundlage sind die Hauptbefunde A1 bis A5 der Auswertung T9 aus der Datenbasis (Planstand ${esc(D.hauptbefunde?.meta?.planstand||"")}). „S. n“ führt zur Seite im Haushaltsplan Teil I. Die Jahresabschlüsse 2023 und 2024 und ältere Pläne sind mit eigener Fundstelle belegt.</p>`)
+      ${h.datei?`<p class="hint"><a href="${esc(BER(h.datei))}">Ganze Analyse lesen</a></p>`:""}</div></details>`:""}${x.id==="A6"?konnexDetails():""}</section>`}).join("");
+  return kopf("lage",`<p>Grundlage sind die Hauptbefunde A1 bis A5 der Auswertung T9 und A6 Konnexität (Auswertung T12) aus der Datenbasis (Planstand ${esc(D.hauptbefunde?.meta?.planstand||"")}). „S. n“ führt zur Seite im Haushaltsplan Teil I. Die Jahresabschlüsse 2023 und 2024 und ältere Pläne sind mit eigener Fundstelle belegt.</p>`)
   +abschn+wzmGesamt();
 }
 /* Nach dem Rendern: Einführung je Teilabschnitt, Faktencheck-Zusammenfassung, Tabellen unter „Weitere Details“ einklappen */
@@ -1114,7 +1151,7 @@ const QBKURZ={"99-1":"Personal","99-2":"Abschreibungen","99-3":"ILV","99-4":"Hoc
 /* Sprungleisten: [Eintrag, Ziel] – Ziel ist eine id ("#…") oder ein Muster für die Abschnittsüberschrift (h2) */
 const SPRUNG={
   aenderungen:[["Ergebnisplan","#ae-0"],["Investitionen","#ae-1"],["Finanzierung","#ae-2"]],
-  lage:[["Ausgleich","#A1"],["Kasse","#A2"],["Vorsicht","#A3"],["Investitionen","#A4"],["Treffsicherheit","#A5"],["Wer zahlt mit?","#wzm"]],
+  lage:[["Ausgleich","#A1"],["Kasse","#A2"],["Vorsicht","#A3"],["Investitionen","#A4"],["Treffsicherheit","#A5"],["Konnexität","#A6"],["Wer zahlt mit?","#wzm"]],
   schulden:[["Widerspruch",/Widerspruch/],["Kredite",/^Kreditschulden/],["Verbindlichkeiten",/^Übersicht der Verbindlichkeiten/],["Rücklagen",/^Ordentliche Rücklage/],["Kasse",/^Finanzmittelbestand/],["Sondervermögen",/Sondervermögen/],["Schuldendienst",/^Tilgung$/],["Offene Fragen",/^Offene Fragen/],["Hintergrund",/^Hintergrund/]],
   leuna:[["Zeitleiste",/^Zeitleiste/],["Langfristreihe",/^Langfristreihe/],["Anstieg 2027",/woher die Veränderung/],["Rechenbeispiel",/^Rechenbeispiel/],["Nachrechnung",/^Nachrechnung/]],
   stellen:[["Faktencheck",/^Faktencheck/],["Stellen",/^Stellen insgesamt/],["je Amt",/je Amt/],["Budget",/^Personalbudget/],["Änderungen 2027",/^Stellenänderungen/],["Wer zahlt mit?",/^Wer zahlt mit/]],

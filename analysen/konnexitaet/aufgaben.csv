@@ -1,0 +1,21 @@
+aufgabe_id;aufgabe;kurz;rechtsquelle_aufgabe;wk_recht;wk_beleg;produkte;fag_zuordnung;hinweis
+B1;SGB II und BKGG: Unterkunft, Heizung, Bildung und Teilhabe;SGB II: Unterkunft, Bildung und Teilhabe;Bund (SGB II, BKGG), Zuweisung durch Land (Grundsicherungsgesetz LSA);e;§ 1 Abs. 1 Grundsicherungsgesetz LSA (R-Q25);31211,31221,31231,31261,34511;405200,405300;
+B2;SGB II Optionskommune: Grundsicherungsgeld und Eingliederung;SGB II Optionskommune (Bund);Bund (§§ 6a, 6b SGB II);e;§ 1 Abs. 1 Grundsicherungsgesetz LSA (R-Q25), § 6b Abs. 2 SGB II (R-Q04);31241,31251;;
+B3;Grundsicherung im Alter und bei Erwerbsminderung (SGB XII, 4. Kapitel);Grundsicherung im Alter;Bund (SGB XII), Zuweisung durch Land (AG SGB XII);ü;§ 1 AG SGB XII (R-Q23), § 46a SGB XII (R-Q05);31161;;
+B4;Sozialhilfe: Lebensunterhalt, Gesundheit, besondere Lebenslagen (SGB XII);Sozialhilfe (SGB XII);Bund (SGB XII), Zuweisung durch Land (AG SGB XII);e;§ 1 AG SGB XII (R-Q23);31111,31141,31151;;
+B5;Hilfe zur Pflege (SGB XII, 7. Kapitel);Hilfe zur Pflege;Bund (SGB XII), Träger ist das Land (AG SGB XII);h;§§ 2–4 AG SGB XII (R-Q23);31121;;
+B6;Eingliederungshilfe (SGB IX);Eingliederungshilfe;Bund (SGB IX), Träger ist das Land (AG SGB IX);h;§§ 1, 2 AG SGB IX (R-Q24);31411;;
+B7;Asylbewerberleistungen und Aufnahme;Asyl;Bund (AsylbLG), Zuweisung durch Land (AufnG);ü;§ 1 Abs. 1, § 2 AufnG (R-Q26);31311,31321,31322,31331,31341,31342,31351;;
+B8;Unterhaltsvorschuss;Unterhaltsvorschuss;Bund (UVG), Zuständigkeit und Kostenteilung durch Land (FamBeFöG);ü;§§ 23, 24 FamBeFöG LSA (R-Q36), Wirkungskreis laut HH;34111;;
+B9;Wohngeld, Elterngeld, BAföG, Häftlingshilfe;Wohngeld, Elterngeld, BAföG;Bund (WoGG, BEEG, BAföG, StrRehaG), Zuständigkeit durch Land;ü;§ 3 Abs. 3 AllgZustVO-Kom (R-Q37), sonst Wirkungskreis laut HH;34611,36371,24211,34411;;
+B10;Kinder- und Jugendhilfe (ohne Kita und UMA);Kinder- und Jugendhilfe;Bund (SGB VIII), Zuweisung durch Land (KJHG-LSA);e;§ 1 Abs. 3 KJHG-LSA (R-Q21);36231,36251,36311,36321,36331,36341,36342,36343,36351,36352,36353,36354,36363;411104;
+B11;Unbegleitete minderjährige Ausländer (UMA);Unbegleitete Minderjährige;Bund (SGB VIII), Zuweisung durch Land (KJHG-LSA);e;§ 1 Abs. 3 KJHG-LSA (R-Q21);36332;;
+B12;Kindertagesbetreuung;Kita;Bund (SGB VIII) und Land (KiFöG);e;§ 1 Abs. 3 KJHG-LSA (R-Q21), §§ 10–12b KiFöG (R-Q20);36111;;
+L1;Schülerbeförderung;Schülerbeförderung;Land (SchulG LSA);e;§ 71 SchulG LSA (R-Q19), § 10 FAG (R-Q02);24111;411105;
+L2;Schulträgerschaft (Schulen, Schülerwohnheime, Schulsporthallen);Schulträgerschaft;Land (SchulG LSA);e;§§ 64, 70 SchulG LSA (R-Q19);21611,21612,21613,21615,21616,21619,21620,21621,21622,21624,21625,21711,21712,21713,21714,21715,21911,21912,21913,21914,22111,22116,22117,22118,23111,24321,24322,36711,36712,42411,42412,42413,42414,42415,42416;;
+L3;Kreisstraßen;Kreisstraßen;Land (StrG LSA);e;StrG LSA (R-Q31), § 11 FAG (R-Q02);54211;411106;
+L4;ÖPNV;ÖPNV;Land (ÖPNVG LSA);e;§ 1 Abs. 2, § 8 ÖPNVG LSA (R-Q22);54711;;
+L5;Gesundheitsamt;Gesundheitsamt;Land (GDG LSA, PsychKG LSA) und Bund (IfSG);ü;§ 19 Abs. 2 GDG LSA (R-Q30), § 4 PsychKG LSA (R-Q33);41411,41431,41441,41442;;
+L6;Veterinär- und Lebensmittelüberwachung;Veterinär, Lebensmittel;Bund und EU (Fachrecht), Zuständigkeit durch Land;ü;Wirkungskreis laut HH (R: nicht einzeln geprüft);12231,12232,12241;;
+L7;Übrige Aufgaben im übertragenen Wirkungskreis (Ordnung, Verkehr, Ausländerbehörde, Bauaufsicht, Umwelt);Übrige übertragene Aufgaben;Land und Bund (Fachrecht);ü;§ 6 KVG LSA (R-Q01), einzeln Abschnitt B.5 in 06_RECHTSGRUNDLAGEN;11151,12121,12211,12212,12251,12261,12271,12272,12281,12622,12811,51111,51151,52111,52211,52311,55211,55411,55511,56141,56151;;
+L8;Übrige Pflichtaufgaben im eigenen Wirkungskreis (Brandschutz, Betreuungsbehörde, Schuldnerberatung, Wohlfahrtspflege);Übrige Pflichtaufgaben;Land und Bund (Fachrecht);e;§ 3 BrSchG (R-Q27), § 5 SGB XII, § 11 SGB XII (R-Q05);12621,34311,35171,33111;;

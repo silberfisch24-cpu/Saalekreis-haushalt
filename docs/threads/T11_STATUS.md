@@ -111,3 +111,8 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - Die Werte stammen aus den Budgettabellen im Vorbericht S. 37–43. 99-2 und 99-3 stehen dort nicht und sind aus den Sachkonten laut S. 15 gerechnet [R]. 99-5 enthält nur Investitionen.
 - Die Prüfungsseite hat jetzt dasselbe Muster. Ein Fehler ist behoben: Auf Seiten mit „Worum es geht“ stand die Einführung doppelt (z. B. beim Gesamtplan).
 - In Veränderungsgrafiken erscheinen sehr kleine Werte mit zwei Nachkommastellen statt „−0,0“.
+
+## Reiter „Stellenplan“ im Nachschlagewerk (04.12.2026, Christian 11:30)
+- Neuer Reiter `#stellenplan` in „Haushalt 2027“ (nach Ämter): Worum es geht, Auf einen Blick (Kernverwaltung 1.015,599 Stellen, Beamte 128 / Beschäftigte 887,599, Sondervermögen 6, Besetzung 30.06.2026, Anlage Nachwuchs/Projekt/befristet), Grafiken Stellen je Teilhaushalt und Veränderung je Produkt.
+- Weitere Details: Stellen je Teilhaushalt und je Amt, Stellenplan Teil A und Teil B, Sondervermögen, Anlage, Stellenübersicht Vorbericht.
+- `grafVeraenderung` kann andere Einheiten (`fmt`) und hat die Art „stellen“. Checkliste 4.10, Prüfskript prüft die Seite mit.

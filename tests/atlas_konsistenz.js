@@ -4,7 +4,7 @@ const {chromium}=require('playwright');const fs=require('fs');
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
 await p.goto((process.env.ATLAS_URL||'http://127.0.0.1:8765/index.html'));await p.waitForSelector('footer',{timeout:30000});
 const keys=await p.evaluate(()=>({a:Object.keys(AMT),t:Object.keys(TH),p:Object.keys(P)}));
-const NS=['gesamt','teilhaushalte','aemter','orte','jahre','aenderungen',...keys.t.map(k=>'t-'+k),...keys.a.filter(k=>!k.startsWith('99')).map(k=>'a-'+k),...keys.p.map(k=>'p-'+k)];
+const NS=['gesamt','teilhaushalte','aemter','stellenplan','orte','jahre','aenderungen',...keys.t.map(k=>'t-'+k),...keys.a.filter(k=>!k.startsWith('99')).map(k=>'a-'+k),...keys.p.map(k=>'p-'+k)];
 const AU=['lage','schulden','leuna','stellen','jugendhilfe','aufgaben','freiwillig'];
 const SO=['start','auswertungen','querbudgets','pruefung','hilfe','hilfe-farben','hilfe-begriffe','hilfe-quellen'];
 const rows=[];

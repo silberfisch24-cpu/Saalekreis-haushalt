@@ -1798,8 +1798,17 @@ function mdInline(t){
     return `<code>${c}</code>`});
   h=h.replace(/\[((?:R|E|KI|These|Muster)(?:, [^\]]+)?)\]/g,(m,k)=>`<span class="badge" title="${esc(BK[k.replace(/<[^>]+>/g,"")]||"Kennzeichen T8: "+k.replace(/<[^>]+>/g,""))}">${k}</span>`);
   const L=(d,s)=>beleg(d,+s).replace(/>[^<]*<\/a>$/,`>S. ${s}</a>`);
-  h=h.replace(/\b(HH\d{4}_[A-Z0-9_]+)\s+S\.\s?(\d{1,3})\b/g,(m,d,s)=>D.dokumente[d]?d.replace("HH2027_","")+" "+L(d,s):m);
-  h=h.replace(/(^|[^\w>])S\.\s?(\d{1,3})\b/g,(m,pre,s)=>pre+L(dok,s));
+  // Seitenbelege in einem Durchgang, von links nach rechts: Eine Dokumentkennung gilt für alle folgenden „S. n“ (auch „S. 773, 775“)
+  // bis zum Ende des Belegs ( „(“ „)“ „;“ „|“ Zeilenende ). Fremde Kennungen (REG_…) und Gesetzblätter (GVBl., BGBl. …) werden nicht verlinkt.
+  let cur, inA=false;
+  h=h.replace(/<\/?a\b[^>]*>|<[^>]*>|\b(HH\d{4}_[A-Z0-9_]+|REG_[\wÄÖÜäöüß…]+)|\b(?:GVBl|BGBl|ABl|MBl|BAnz)\.|[();|\[\n]|\bS\.\s?(\d{1,3})((?:\s?,\s?\d{1,3}\b(?![.,]\d))*)/g,(m,id,s,mehr)=>{
+    if(m[0]==="<"){ if(/^<a\b/i.test(m)) inA=true; else if(/^<\/a/i.test(m)) inA=false; return m; }
+    if(id){ cur=D.dokumente[id]?id:null; return D.dokumente[id]?id.replace("HH2027_",""):m; }
+    if(s===undefined){ cur=/^[();|\[\n]$/.test(m)?undefined:null; return m; }
+    if(inA||cur===null) return m;
+    const d=cur||dok, max=D.dokumente[d]?.seiten||999, ok=n=>+n>=1&&+n<=max;  // Seite jenseits des Dokuments: Text statt Fehllink
+    return (ok(s)?L(d,s):`S. ${s}`)+(mehr||"").replace(/\d{1,3}/g,n=>ok(n)?beleg(d,+n).replace(/>[^<]*<\/a>$/,`>${n}</a>`):n);
+  });
   return h;
 }
 function md(t){
@@ -1815,7 +1824,10 @@ function md(t){
     if(/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(l)){ out+="<hr>"; i++; continue; }
     if(/^\s*\|/.test(l)){ const rows=[]; while(i<L.length&&/^\s*\|/.test(L[i])){rows.push(L[i]);i++;}
       const cells=r=>r.trim().replace(/^\||\|$/g,"").split("|").map(c=>c.trim());
-      const head=cells(rows[0]), body=rows.slice(rows[1]&&/^[\s|:-]+$/.test(rows[1])?2:1);
+      const head=cells(rows[0]); let body=rows.slice(rows[1]&&/^[\s|:-]+$/.test(rows[1])?2:1);
+      // Kopf „Belege (HH2025_T1 / HH2026_T1 / HH2027_T1)“: die n-te Seitenangabe der Zelle gehört zum n-ten Dokument
+      const kd=head.map(c=>{const m=c.match(/\(([^)]*)\)/);const ids=m?m[1].split("/").map(x=>x.trim().replace(/`/g,"")):[];return ids.length>1&&ids.every(x=>D.dokumente[x])?ids:null});
+      if(kd.some(Boolean)) body=body.map(r=>"| "+cells(r).map((c,j)=>{const ids=kd[j],tl=c.split(" / ");return ids&&tl.length===ids.length?tl.map((x,k)=>x.replace(/^(\s*)S\./,`$1${ids[k]} S.`)).join(" / "):c}).join(" | ")+" |");
       const isN=c=>/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c), txtCol=head.map((_,j)=>!j||!body.some(r=>isN(cells(r)[j]||"")));
       out+=`<div class="tbl"><table><tr>${head.map((c,j)=>`<th${txtCol[j]?' style="text-align:left"':""}>${mdInline(c)}</th>`).join("")}</tr>${body.map(r=>`<tr>${cells(r).map((c,j)=>`<td class="${j&&/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c)?"n":""}">${mdInline(c)}</td>`).join("")}</tr>`).join("")}</table></div>`; continue; }
     if(/^\s*(\d+\.|-)\s/.test(l)){ const ol=/^\s*\d+\./.test(l); const st=ol?parseInt(l):1; const it=[];

@@ -203,6 +203,7 @@ nav.n2 a[aria-current="page"]{font-weight:600;color:var(--accent);border-bottom:
 #nav3 .grp{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1px 3px}
 #nav3 button.th.qb{font-family:var(--f-body);font-size:13px}
 #nav3 .grp button.th{color:var(--accent);font-family:var(--f-body);font-weight:600;font-size:13px}
+#nav3 button.th[aria-current]{background:var(--accent);color:var(--surface)}
 #nav3 select{display:none}
 @media (max-width:900px){.brand span{display:none}}
 @media (max-width:560px){.n1{width:100%;order:3}.n1 a{flex:1;text-align:center;padding:6px 8px}
@@ -793,7 +794,7 @@ function nav3Zeichnen(){
       const name=t==="99"?"Querbudgets":THKURZ[t], liste=t==="99"?Object.keys(QBKURZ):amts.filter(k=>k.split("-")[0]===t);
       const kurz=k=>t==="99"?QBKURZ[k]:(k.includes("-")?k+" ":"")+AMTKURZ[k], ziel=k=>"#a-"+k;
       const aktiv=k=>N3.akt===k;
-      if(t===N3.offen) inner+=`<span class="grp"><button type="button" class="th" data-th="${t}" aria-expanded="true" title="${esc(t==="99"?"Querbudgets 99-1 bis 99-9 (keine Ämter)":"Teilhaushalt "+t+" "+(TH[t]?.bez||""))}">${t==="99"?"Querbudgets":t+" "+esc(name)}</button>${t==="99"?a("#querbudgets","alle",`Alle Querbudgets`,h==="querbudgets"):""}${liste.map(k=>a(ziel(k),kurz(k),(AMT[k]?.bez||""),aktiv(k))).join("")}</span>`;
+      if(t===N3.offen) inner+=`<span class="grp"><button type="button" class="th" data-th="${t}" aria-expanded="true"${!N3.akt&&P[(h.match(/^p-(.+)$/)||[])[1]]?.th===t?' aria-current="page"':""} title="${esc(t==="99"?"Querbudgets 99-1 bis 99-9 (keine Ämter)":"Teilhaushalt "+t+" "+(TH[t]?.bez||""))}">${t==="99"?"Querbudgets":t+" "+esc(name)}</button>${t==="99"?a("#querbudgets","alle",`Alle Querbudgets`,h==="querbudgets"):""}${liste.map(k=>a(ziel(k),kurz(k),(AMT[k]?.bez||""),aktiv(k))).join("")}</span>`;
       else inner+=`<button type="button" class="th${t==="99"?" qb":""}" data-th="${t}" aria-expanded="false" title="${esc(t==="99"?"Querbudgets":"Teilhaushalt "+t+" "+(TH[t]?.bez||""))}">${t==="99"?"Querbudgets":N3.offen?t:t+" "+esc(name)}</button>`;
       opt+=`<optgroup label="${t==="99"?"Querbudgets":t+" "+esc(name)}">${t==="99"?`<option value="#querbudgets"${h==="querbudgets"?" selected":""}>Alle Querbudgets</option>`:""}${liste.map(k=>`<option value="${ziel(k)}"${N3.akt===k?" selected":""}>${esc(kurz(k))}</option>`).join("")}</optgroup>`;
     });

@@ -1,0 +1,1293 @@
+{
+ "aufgaben": [
+  {
+   "id": "B1",
+   "aufgabe": "SGB II und BKGG: Unterkunft, Heizung, Bildung und Teilhabe",
+   "kurz": "SGB II: Unterkunft, Bildung und Teilhabe",
+   "wk": "e",
+   "seiten": [
+    562,
+    607
+   ],
+   "w": {
+    "2025": {
+     "aufw": 52016875.24,
+     "dl_bund": 15160984.86,
+     "dl_land": 0.0,
+     "pers": 957736.33,
+     "zahlt_bund": 21922130.04,
+     "zahlt_land": 3981443.36,
+     "zahlt_dritte": 546928.07,
+     "direkt": 15293008.68,
+     "fag": 4884319.77,
+     "gemein": 382094.05,
+     "luecke": 10790782.96
+    },
+    "2027": {
+     "aufw": 51974900.0,
+     "dl_bund": 12628000.0,
+     "dl_land": 0.0,
+     "pers": 843200.0,
+     "zahlt_bund": 22612100.0,
+     "zahlt_land": 3919200.0,
+     "zahlt_dritte": 554600.0,
+     "direkt": 16668700.0,
+     "fag": 4383700.0,
+     "gemein": 462146.0,
+     "luecke": 12747146.0
+    },
+    "2030": {
+     "aufw": 52510300.0,
+     "dl_bund": 12260000.0,
+     "dl_land": 0.0,
+     "pers": 900400.0,
+     "zahlt_bund": 23317200.0,
+     "zahlt_land": 4000000.0,
+     "zahlt_dritte": 583400.0,
+     "direkt": 16853700.0,
+     "fag": 4480000.0,
+     "gemein": 479212.8,
+     "luecke": 12852912.8
+    }
+   }
+  },
+  {
+   "id": "B2",
+   "aufgabe": "SGB II Optionskommune: Grundsicherungsgeld und Eingliederung",
+   "kurz": "SGB II Optionskommune (Bund)",
+   "wk": "e",
+   "seiten": [
+    569,
+    571
+   ],
+   "w": {
+    "2025": {
+     "aufw": 67689312.38,
+     "dl_bund": 67683517.58,
+     "dl_land": 0.0,
+     "pers": 0.0,
+     "zahlt_bund": 5700.0,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 94.8,
+     "direkt": 0.0,
+     "fag": 0,
+     "gemein": 0.0,
+     "luecke": 0.0
+    },
+    "2027": {
+     "aufw": 78546000.0,
+     "dl_bund": 78546000.0,
+     "dl_land": 0.0,
+     "pers": 0.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 0.0,
+     "fag": 0,
+     "gemein": 0.0,
+     "luecke": 0.0
+    },
+    "2030": {
+     "aufw": 80440000.0,
+     "dl_bund": 80440000.0,
+     "dl_land": 0.0,
+     "pers": 0.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 0.0,
+     "fag": 0,
+     "gemein": 0.0,
+     "luecke": 0.0
+    }
+   }
+  },
+  {
+   "id": "B3",
+   "aufgabe": "Grundsicherung im Alter und bei Erwerbsminderung (SGB XII, 4. Kapitel)",
+   "kurz": "Grundsicherung im Alter",
+   "wk": "ü",
+   "seiten": [
+    557,
+    560
+   ],
+   "w": {
+    "2025": {
+     "aufw": 14125874.69,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 882226.8,
+     "zahlt_bund": 12719214.4,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 488117.95,
+     "direkt": 918542.34,
+     "fag": 0,
+     "gemein": 351969.12,
+     "luecke": 1270511.46
+    },
+    "2027": {
+     "aufw": 15202000.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1131700.0,
+     "zahlt_bund": 13579600.0,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 485000.0,
+     "direkt": 1137400.0,
+     "fag": 0,
+     "gemein": 620268.78,
+     "luecke": 1757668.78
+    },
+    "2030": {
+     "aufw": 17187600.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1208500.0,
+     "zahlt_bund": 15489600.0,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 485000.0,
+     "direkt": 1213000.0,
+     "fag": 0,
+     "gemein": 643190.43,
+     "luecke": 1856190.43
+    }
+   }
+  },
+  {
+   "id": "B4",
+   "aufgabe": "Sozialhilfe: Lebensunterhalt, Gesundheit, besondere Lebenslagen (SGB XII)",
+   "kurz": "Sozialhilfe (SGB XII)",
+   "wk": "e",
+   "seiten": [
+    545,
+    555
+   ],
+   "w": {
+    "2025": {
+     "aufw": 4494380.93,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 683977.73,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 149816.0,
+     "direkt": 4344564.93,
+     "fag": 0,
+     "gemein": 272876.59,
+     "luecke": 4617441.52
+    },
+    "2027": {
+     "aufw": 5539700.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 743900.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 7000.0,
+     "zahlt_dritte": 109500.0,
+     "direkt": 5423200.0,
+     "fag": 0,
+     "gemein": 407721.08,
+     "luecke": 5830921.08
+    },
+    "2030": {
+     "aufw": 5790100.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 794400.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 7000.0,
+     "zahlt_dritte": 109500.0,
+     "direkt": 5673600.0,
+     "fag": 0,
+     "gemein": 422797.25,
+     "luecke": 6096397.25
+    }
+   }
+  },
+  {
+   "id": "B5",
+   "aufgabe": "Hilfe zur Pflege (SGB XII, 7. Kapitel)",
+   "kurz": "Hilfe zur Pflege",
+   "wk": "h",
+   "seiten": [
+    548,
+    549
+   ],
+   "w": {
+    "2025": {
+     "aufw": 610590.85,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 608387.02,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 600.0,
+     "direkt": 609990.85,
+     "fag": 0,
+     "gemein": 242719.27,
+     "luecke": 852710.12
+    },
+    "2027": {
+     "aufw": 593300.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 591700.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 593300.0,
+     "fag": 0,
+     "gemein": 324302.41,
+     "luecke": 917602.41
+    },
+    "2030": {
+     "aufw": 632600.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 631900.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 0.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 632600.0,
+     "fag": 0,
+     "gemein": 336311.16,
+     "luecke": 968911.16
+    }
+   }
+  },
+  {
+   "id": "B6",
+   "aufgabe": "Eingliederungshilfe (SGB IX)",
+   "kurz": "Eingliederungshilfe",
+   "wk": "h",
+   "seiten": [
+    595,
+    596
+   ],
+   "w": {
+    "2025": {
+     "aufw": 2497318.97,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 2477147.88,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 77923.01,
+     "zahlt_dritte": 4126.0,
+     "direkt": 2415269.96,
+     "fag": 0,
+     "gemein": 988271.44,
+     "luecke": 3403541.4
+    },
+    "2027": {
+     "aufw": 2970900.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 2958200.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 81500.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 2889400.0,
+     "fag": 0,
+     "gemein": 1621347.62,
+     "luecke": 4510747.62
+    },
+    "2030": {
+     "aufw": 3169200.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 3159000.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 81500.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 3087700.0,
+     "fag": 0,
+     "gemein": 1681289.68,
+     "luecke": 4768989.68
+    }
+   }
+  },
+  {
+   "id": "B7",
+   "aufgabe": "Asylbewerberleistungen und Aufnahme",
+   "kurz": "Asyl",
+   "wk": "ü",
+   "seiten": [
+    575,
+    593
+   ],
+   "w": {
+    "2025": {
+     "aufw": 17144991.51,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 896409.92,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 14958624.02,
+     "zahlt_dritte": 1098098.1,
+     "direkt": 1088269.39,
+     "fag": 0,
+     "gemein": 357627.55,
+     "luecke": 1445896.94
+    },
+    "2027": {
+     "aufw": 20249100.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1016700.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 18911700.0,
+     "zahlt_dritte": 237000.0,
+     "direkt": 1100400.0,
+     "fag": 0,
+     "gemein": 557238.9,
+     "luecke": 1657638.9
+    },
+    "2030": {
+     "aufw": 20318200.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1085800.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 18911700.0,
+     "zahlt_dritte": 237000.0,
+     "direkt": 1169500.0,
+     "fag": 0,
+     "gemein": 577886.78,
+     "luecke": 1747386.78
+    }
+   }
+  },
+  {
+   "id": "B8",
+   "aufgabe": "Unterhaltsvorschuss",
+   "kurz": "Unterhaltsvorschuss",
+   "wk": "ü",
+   "seiten": [
+    626,
+    627
+   ],
+   "w": {
+    "2025": {
+     "aufw": 11985649.62,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1145923.49,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 6454724.12,
+     "zahlt_dritte": 1982569.24,
+     "direkt": 3548356.26,
+     "fag": 0,
+     "gemein": 457172.32,
+     "luecke": 4005528.58
+    },
+    "2027": {
+     "aufw": 13140200.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1259700.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 6734000.0,
+     "zahlt_dritte": 3150000.0,
+     "direkt": 3256200.0,
+     "fag": 0,
+     "gemein": 690423.77,
+     "luecke": 3946623.77
+    },
+    "2030": {
+     "aufw": 15945100.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1345300.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 8463000.0,
+     "zahlt_dritte": 3650000.0,
+     "direkt": 3832100.0,
+     "fag": 0,
+     "gemein": 715998.42,
+     "luecke": 4548098.42
+    }
+   }
+  },
+  {
+   "id": "B9",
+   "aufgabe": "Wohngeld, Elterngeld, BAföG, Häftlingshilfe",
+   "kurz": "Wohngeld, Elterngeld, BAföG",
+   "wk": "ü",
+   "seiten": [
+    457,
+    676
+   ],
+   "w": {
+    "2025": {
+     "aufw": 1336640.03,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1263143.04,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 10764.0,
+     "zahlt_dritte": 6485.05,
+     "direkt": 1319390.98,
+     "fag": 0,
+     "gemein": 503937.69,
+     "luecke": 1823328.67
+    },
+    "2027": {
+     "aufw": 1498700.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1482500.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 13900.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 1484800.0,
+     "fag": 0,
+     "gemein": 812537.3,
+     "luecke": 2297337.3
+    },
+    "2030": {
+     "aufw": 1598500.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1583300.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 13900.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 1584600.0,
+     "fag": 0,
+     "gemein": 842667.28,
+     "luecke": 2427267.28
+    }
+   }
+  },
+  {
+   "id": "B10",
+   "aufgabe": "Kinder- und Jugendhilfe (ohne Kita und UMA)",
+   "kurz": "Kinder- und Jugendhilfe",
+   "wk": "e",
+   "seiten": [
+    633,
+    673
+   ],
+   "w": {
+    "2025": {
+     "aufw": 47808038.55,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 7420247.09,
+     "zahlt_bund": 134951.0,
+     "zahlt_land": 12787075.4,
+     "zahlt_dritte": 3609498.0,
+     "direkt": 41576105.15,
+     "fag": 10299591.0,
+     "gemein": 2960347.39,
+     "luecke": 34236861.54
+    },
+    "2027": {
+     "aufw": 57466200.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 8133500.0,
+     "zahlt_bund": 140000.0,
+     "zahlt_land": 12835000.0,
+     "zahlt_dritte": 2445800.0,
+     "direkt": 52505000.0,
+     "fag": 10459600.0,
+     "gemein": 4457856.41,
+     "luecke": 46503256.41
+    },
+    "2030": {
+     "aufw": 65484200.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 8288400.0,
+     "zahlt_bund": 140000.0,
+     "zahlt_land": 12321100.0,
+     "zahlt_dritte": 2327400.0,
+     "direkt": 61295700.0,
+     "fag": 10600000.0,
+     "gemein": 4411269.81,
+     "luecke": 55106969.81
+    }
+   }
+  },
+  {
+   "id": "B11",
+   "aufgabe": "Unbegleitete minderjährige Ausländer (UMA)",
+   "kurz": "Unbegleitete Minderjährige",
+   "wk": "e",
+   "seiten": [
+    650,
+    651
+   ],
+   "w": {
+    "2025": {
+     "aufw": 5160939.04,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 118478.43,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 4834435.56,
+     "zahlt_dritte": 12538.21,
+     "direkt": 313965.27,
+     "fag": 0,
+     "gemein": 47267.61,
+     "luecke": 361232.88
+    },
+    "2027": {
+     "aufw": 5060300.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 138200.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 4930000.0,
+     "zahlt_dritte": 5000.0,
+     "direkt": 125300.0,
+     "fag": 0,
+     "gemein": 75745.47,
+     "luecke": 201045.47
+    },
+    "2030": {
+     "aufw": 5069700.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 147600.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 4930000.0,
+     "zahlt_dritte": 5000.0,
+     "direkt": 134700.0,
+     "fag": 0,
+     "gemein": 78555.98,
+     "luecke": 213255.98
+    }
+   }
+  },
+  {
+   "id": "B12",
+   "aufgabe": "Kindertagesbetreuung",
+   "kurz": "Kita",
+   "wk": "e",
+   "seiten": [
+    629,
+    631
+   ],
+   "w": {
+    "2025": {
+     "aufw": 66037802.94,
+     "dl_bund": 0.0,
+     "dl_land": 42575869.52,
+     "pers": 1145648.51,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 6971309.76,
+     "zahlt_dritte": 56499.47,
+     "direkt": 16434124.19,
+     "fag": 0,
+     "gemein": 457062.62,
+     "luecke": 16891186.81
+    },
+    "2027": {
+     "aufw": 67888200.0,
+     "dl_bund": 0.0,
+     "dl_land": 44852000.0,
+     "pers": 1393700.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 5025700.0,
+     "zahlt_dritte": 174000.0,
+     "direkt": 17836500.0,
+     "fag": 0,
+     "gemein": 763867.27,
+     "luecke": 18600367.27
+    },
+    "2030": {
+     "aufw": 71060000.0,
+     "dl_bund": 0.0,
+     "dl_land": 47810000.0,
+     "pers": 1474500.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 3627700.0,
+     "zahlt_dritte": 174000.0,
+     "direkt": 19448300.0,
+     "fag": 0,
+     "gemein": 784761.52,
+     "luecke": 20233061.52
+    }
+   }
+  },
+  {
+   "id": "L1",
+   "aufgabe": "Schülerbeförderung",
+   "kurz": "Schülerbeförderung",
+   "wk": "e",
+   "seiten": [
+    454,
+    455
+   ],
+   "w": {
+    "2025": {
+     "aufw": 10633512.53,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 243169.98,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 2123725.0,
+     "zahlt_dritte": 6006.2,
+     "direkt": 10627506.33,
+     "fag": 2123725.0,
+     "gemein": 97013.97,
+     "luecke": 8600795.3
+    },
+    "2027": {
+     "aufw": 14180900.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 248600.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 2116600.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 14180900.0,
+     "fag": 2116600.0,
+     "gemein": 136254.15,
+     "luecke": 12200554.15
+    },
+    "2030": {
+     "aufw": 14227000.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 296900.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 2116600.0,
+     "zahlt_dritte": 0.0,
+     "direkt": 14227000.0,
+     "fag": 2116600.0,
+     "gemein": 158016.75,
+     "luecke": 12268416.75
+    }
+   }
+  },
+  {
+   "id": "L2",
+   "aufgabe": "Schulträgerschaft (Schulen, Schülerwohnheime, Schulsporthallen)",
+   "kurz": "Schulträgerschaft",
+   "wk": "e",
+   "seiten": [
+    374,
+    492
+   ],
+   "w": {
+    "2025": {
+     "aufw": 31246640.52,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 6915979.48,
+     "zahlt_bund": 9203.32,
+     "zahlt_land": 75593.5,
+     "zahlt_dritte": 3731419.34,
+     "direkt": 27465064.26,
+     "fag": 0,
+     "gemein": 2759167.12,
+     "luecke": 30224231.38
+    },
+    "2027": {
+     "aufw": 35484000.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 6000400.0,
+     "zahlt_bund": 55800.0,
+     "zahlt_land": 50000.0,
+     "zahlt_dritte": 3393400.0,
+     "direkt": 31979300.0,
+     "fag": 0,
+     "gemein": 3288734.44,
+     "luecke": 35268034.44
+    },
+    "2030": {
+     "aufw": 29440800.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 6409900.0,
+     "zahlt_bund": 55800.0,
+     "zahlt_land": 50000.0,
+     "zahlt_dritte": 3656000.0,
+     "direkt": 25673500.0,
+     "fag": 0,
+     "gemein": 3411490.56,
+     "luecke": 29084990.56
+    }
+   }
+  },
+  {
+   "id": "L3",
+   "aufgabe": "Kreisstraßen",
+   "kurz": "Kreisstraßen",
+   "wk": "e",
+   "seiten": [
+    743,
+    744
+   ],
+   "w": {
+    "2025": {
+     "aufw": 15240806.86,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1129544.51,
+     "zahlt_bund": 3633.96,
+     "zahlt_land": 2615298.39,
+     "zahlt_dritte": 2000353.53,
+     "direkt": 13236455.98,
+     "fag": 2614935.0,
+     "gemein": 450637.84,
+     "luecke": 11072158.82
+    },
+    "2027": {
+     "aufw": 9835600.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1066000.0,
+     "zahlt_bund": 3600.0,
+     "zahlt_land": 2626600.0,
+     "zahlt_dritte": 2275800.0,
+     "direkt": 7555900.0,
+     "fag": 2626300.0,
+     "gemein": 584259.54,
+     "luecke": 5513859.54
+    },
+    "2030": {
+     "aufw": 11863300.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 1138400.0,
+     "zahlt_bund": 3600.0,
+     "zahlt_land": 2626600.0,
+     "zahlt_dritte": 2436800.0,
+     "direkt": 9422600.0,
+     "fag": 2626300.0,
+     "gemein": 605881.66,
+     "luecke": 7402181.66
+    }
+   }
+  },
+  {
+   "id": "L4",
+   "aufgabe": "ÖPNV",
+   "kurz": "ÖPNV",
+   "wk": "e",
+   "seiten": [
+    618,
+    619
+   ],
+   "w": {
+    "2025": {
+     "aufw": 26400263.95,
+     "dl_bund": 0.0,
+     "dl_land": 162099.17,
+     "pers": 153897.1,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 13115569.27,
+     "zahlt_dritte": 813559.75,
+     "direkt": 12309035.76,
+     "fag": 0,
+     "gemein": 61398.07,
+     "luecke": 12370433.83
+    },
+    "2027": {
+     "aufw": 28864300.0,
+     "dl_bund": 0.0,
+     "dl_land": 3278100.0,
+     "pers": 218600.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 10557000.0,
+     "zahlt_dritte": 271800.0,
+     "direkt": 14757400.0,
+     "fag": 0,
+     "gemein": 119811.57,
+     "luecke": 14877211.57
+    },
+    "2030": {
+     "aufw": 28225900.0,
+     "dl_bund": 0.0,
+     "dl_land": 878300.0,
+     "pers": 233500.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 11259000.0,
+     "zahlt_dritte": 252700.0,
+     "direkt": 15835900.0,
+     "fag": 0,
+     "gemein": 124273.86,
+     "luecke": 15960173.86
+    }
+   }
+  },
+  {
+   "id": "L5",
+   "aufgabe": "Gesundheitsamt",
+   "kurz": "Gesundheitsamt",
+   "wk": "ü",
+   "seiten": [
+    691,
+    705
+   ],
+   "w": {
+    "2025": {
+     "aufw": 5166703.63,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 4079848.72,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 1337291.19,
+     "zahlt_dritte": 399562.46,
+     "direkt": 3609277.93,
+     "fag": 0,
+     "gemein": 1627677.54,
+     "luecke": 5236955.47
+    },
+    "2027": {
+     "aufw": 5186200.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 4033300.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 315000.0,
+     "zahlt_dritte": 421500.0,
+     "direkt": 4479100.0,
+     "fag": 0,
+     "gemein": 2210594.73,
+     "luecke": 6689694.73
+    },
+    "2030": {
+     "aufw": 5395500.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 4299700.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 315900.0,
+     "zahlt_dritte": 320000.0,
+     "direkt": 4789900.0,
+     "fag": 0,
+     "gemein": 2288395.45,
+     "luecke": 7078295.45
+    }
+   }
+  },
+  {
+   "id": "L6",
+   "aufgabe": "Veterinär- und Lebensmittelüberwachung",
+   "kurz": "Veterinär, Lebensmittel",
+   "wk": "ü",
+   "seiten": [
+    681,
+    688
+   ],
+   "w": {
+    "2025": {
+     "aufw": 2994119.6,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 2408839.71,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 133969.79,
+     "zahlt_dritte": 248155.63,
+     "direkt": 2624640.91,
+     "fag": 0,
+     "gemein": 961019.53,
+     "luecke": 3585660.44
+    },
+    "2027": {
+     "aufw": 2930800.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 2667000.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 100.0,
+     "zahlt_dritte": 256900.0,
+     "direkt": 2692300.0,
+     "fag": 0,
+     "gemein": 1461745.01,
+     "luecke": 4154045.01
+    },
+    "2030": {
+     "aufw": 3104200.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 2847300.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 100.0,
+     "zahlt_dritte": 256700.0,
+     "direkt": 2865900.0,
+     "fag": 0,
+     "gemein": 1515396.04,
+     "luecke": 4381296.04
+    }
+   }
+  },
+  {
+   "id": "L7",
+   "aufgabe": "Übrige Aufgaben im übertragenen Wirkungskreis (Ordnung, Verkehr, Ausländerbehörde, Bauaufsicht, Umwelt)",
+   "kurz": "Übrige übertragene Aufgaben",
+   "wk": "ü",
+   "seiten": [
+    321,
+    759
+   ],
+   "w": {
+    "2025": {
+     "aufw": 18337471.95,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 14217129.4,
+     "zahlt_bund": 13737.0,
+     "zahlt_land": 150430.7,
+     "zahlt_dritte": 8602799.09,
+     "direkt": 9570505.16,
+     "fag": 0,
+     "gemein": 5672000.05,
+     "luecke": 15242505.21
+    },
+    "2027": {
+     "aufw": 18753500.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 15408500.0,
+     "zahlt_bund": 41200.0,
+     "zahlt_land": 360100.0,
+     "zahlt_dritte": 8365700.0,
+     "direkt": 9986500.0,
+     "fag": 0,
+     "gemein": 8445181.1,
+     "luecke": 18431681.1
+    },
+    "2030": {
+     "aufw": 19802700.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 16488800.0,
+     "zahlt_bund": 41200.0,
+     "zahlt_land": 86200.0,
+     "zahlt_dritte": 8342300.0,
+     "direkt": 11333000.0,
+     "fag": 0,
+     "gemein": 8775704.08,
+     "luecke": 20108704.08
+    }
+   }
+  },
+  {
+   "id": "L8",
+   "aufgabe": "Übrige Pflichtaufgaben im eigenen Wirkungskreis (Brandschutz, Betreuungsbehörde, Schuldnerberatung, Wohlfahrtspflege)",
+   "kurz": "Übrige Pflichtaufgaben",
+   "wk": "e",
+   "seiten": [
+    359,
+    613
+   ],
+   "w": {
+    "2025": {
+     "aufw": 4667313.58,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 2975034.77,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 354208.29,
+     "zahlt_dritte": 111557.89,
+     "direkt": 4201547.4,
+     "fag": 0,
+     "gemein": 1186906.08,
+     "luecke": 5388453.48
+    },
+    "2027": {
+     "aufw": 5124600.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 2972400.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 453900.0,
+     "zahlt_dritte": 257600.0,
+     "direkt": 4413100.0,
+     "fag": 0,
+     "gemein": 1629130.43,
+     "luecke": 6042230.43
+    },
+    "2030": {
+     "aufw": 5368200.0,
+     "dl_bund": 0.0,
+     "dl_land": 0.0,
+     "pers": 3174300.0,
+     "zahlt_bund": 0.0,
+     "zahlt_land": 416900.0,
+     "zahlt_dritte": 260400.0,
+     "direkt": 4690900.0,
+     "fag": 0,
+     "gemein": 1689432.67,
+     "luecke": 6380332.67
+    }
+   }
+  }
+ ],
+ "ue": {
+  "2025": {
+   "direkt": 22678982.97,
+   "fag": 0,
+   "gemein": 9931403.8,
+   "luecke": 32610386.77,
+   "akp": 32890129.0,
+   "luecke_nach_akp": -279742.23,
+   "luecke_nach_akp_ist25": -279742.23
+  },
+  "2026": {
+   "direkt": 25273100.0,
+   "fag": 0,
+   "gemein": 12905253.94,
+   "luecke": 38178353.94,
+   "akp": 33903500.0,
+   "luecke_nach_akp": 4274853.94,
+   "luecke_nach_akp_ist25": 2410410.47
+  },
+  "2027": {
+   "direkt": 24136700.0,
+   "fag": 0,
+   "gemein": 14797989.59,
+   "luecke": 38934689.59,
+   "akp": 34006300.0,
+   "luecke_nach_akp": 4928389.59,
+   "luecke_nach_akp_ist25": 901955.49
+  },
+  "2028": {
+   "direkt": 24902100.0,
+   "fag": 0,
+   "gemein": 14981745.94,
+   "luecke": 39883845.94,
+   "akp": 34100000.0,
+   "luecke_nach_akp": 5783845.94,
+   "luecke_nach_akp_ist25": 1802017.54
+  },
+  "2029": {
+   "direkt": 26082000.0,
+   "fag": 0,
+   "gemein": 14942852.68,
+   "luecke": 41024852.68,
+   "akp": 34200000.0,
+   "luecke_nach_akp": 6824852.68,
+   "luecke_nach_akp_ist25": 3170960.7
+  },
+  "2030": {
+   "direkt": 26788000.0,
+   "fag": 0,
+   "gemein": 15359238.48,
+   "luecke": 42147238.48,
+   "akp": 34300000.0,
+   "luecke_nach_akp": 7847238.48,
+   "luecke_nach_akp_ist25": 4001333.2
+  }
+ },
+ "summen": {
+  "bund": {
+   "2025": {
+    "aufw": 290908414.75,
+    "dl_bund": 82844502.44,
+    "dl_land": 42575869.52,
+    "pers": 17599326.24,
+    "zahlt_bund": 34781995.44,
+    "zahlt_land": 50076299.23,
+    "zahlt_dritte": 7955370.89,
+    "direkt": 87861588.0,
+    "fag": 15183910.77,
+    "gemein": 7021345.65,
+    "luecke": 79699022.88
+   },
+   "2027": {
+    "aufw": 320129500.0,
+    "dl_bund": 91174000.0,
+    "dl_land": 44852000.0,
+    "pers": 19693000.0,
+    "zahlt_bund": 36331700.0,
+    "zahlt_land": 52458000.0,
+    "zahlt_dritte": 7160900.0,
+    "direkt": 103020200.0,
+    "fag": 14843300.0,
+    "gemein": 10793455.01,
+    "luecke": 98970355.01
+   },
+   "2030": {
+    "aufw": 339205500.0,
+    "dl_bund": 92700000.0,
+    "dl_land": 47810000.0,
+    "pers": 20619100.0,
+    "zahlt_bund": 38946800.0,
+    "zahlt_land": 52355900.0,
+    "zahlt_dritte": 7571300.0,
+    "direkt": 114925500.0,
+    "fag": 15080000.0,
+    "gemein": 10973941.11,
+    "luecke": 110819441.11
+   }
+  },
+  "land": {
+   "2025": {
+    "aufw": 114686832.62,
+    "dl_bund": 0.0,
+    "dl_land": 162099.17,
+    "pers": 32123443.67,
+    "zahlt_bund": 26574.28,
+    "zahlt_land": 19906086.13,
+    "zahlt_dritte": 15913413.89,
+    "direkt": 83644033.73,
+    "fag": 4738660.0,
+    "gemein": 12815820.2,
+    "luecke": 91721193.93
+   },
+   "2027": {
+    "aufw": 120359900.0,
+    "dl_bund": 0.0,
+    "dl_land": 3278100.0,
+    "pers": 32614800.0,
+    "zahlt_bund": 100600.0,
+    "zahlt_land": 16479300.0,
+    "zahlt_dritte": 15242700.0,
+    "direkt": 90044500.0,
+    "fag": 4742900.0,
+    "gemein": 17875710.97,
+    "luecke": 103177310.97
+   },
+   "2030": {
+    "aufw": 117427600.0,
+    "dl_bund": 0.0,
+    "dl_land": 878300.0,
+    "pers": 34888800.0,
+    "zahlt_bund": 100600.0,
+    "zahlt_land": 16871300.0,
+    "zahlt_dritte": 15524900.0,
+    "direkt": 88838700.0,
+    "fag": 4742900.0,
+    "gemein": 18568591.07,
+    "luecke": 102664391.07
+   }
+  },
+  "alle": {
+   "2025": {
+    "aufw": 405595247.37,
+    "dl_bund": 82844502.44,
+    "dl_land": 42737968.69,
+    "pers": 49722769.91,
+    "zahlt_bund": 34808569.72,
+    "zahlt_land": 69982385.36,
+    "zahlt_dritte": 23868784.78,
+    "direkt": 171505621.73,
+    "fag": 19922570.77,
+    "gemein": 19837165.85,
+    "luecke": 171420216.81
+   },
+   "2027": {
+    "aufw": 440489400.0,
+    "dl_bund": 91174000.0,
+    "dl_land": 48130100.0,
+    "pers": 52307800.0,
+    "zahlt_bund": 36432300.0,
+    "zahlt_land": 68937300.0,
+    "zahlt_dritte": 22403600.0,
+    "direkt": 193064700.0,
+    "fag": 19586200.0,
+    "gemein": 28669165.98,
+    "luecke": 202147665.98
+   },
+   "2030": {
+    "aufw": 456633100.0,
+    "dl_bund": 92700000.0,
+    "dl_land": 48688300.0,
+    "pers": 55507900.0,
+    "zahlt_bund": 39047400.0,
+    "zahlt_land": 69227200.0,
+    "zahlt_dritte": 23096200.0,
+    "direkt": 203764200.0,
+    "fag": 19822900.0,
+    "gemein": 29542532.18,
+    "luecke": 213483832.18
+   }
+  }
+ },
+ "h2027": 5428350.03,
+ "akp": {
+  "2025": 32890129.0,
+  "2026": 33903500.0,
+  "2027": 34006300.0,
+  "2028": 34100000.0,
+  "2029": 34200000.0,
+  "2030": 34300000.0
+ },
+ "akp_seite": 765,
+ "zuschlag": {
+  "2025": 0.399,
+  "2026": 0.466,
+  "2027": 0.548,
+  "2028": 0.543,
+  "2029": 0.528,
+  "2030": 0.532
+ },
+ "hinweise": [
+  {
+   "produkt": "31161 Grundsicherung im Alter und bei Erwerbsminderung",
+   "im_plan": "Erstattung 13,6 Mio. EUR als „Kostenerstattung vom Land“ (Konto 448100)",
+   "seiten": "557",
+   "rechtslage": "Das Geld stammt vom Bund, der den Ländern 100 % der Geldleistungen erstattet (§ 46a Abs. 1 SGB XII)",
+   "folge": " das Land leitet weiter.",
+   "null": [
+    "Hier als Bund gezählt."
+   ]
+  },
+  {
+   "produkt": "31121 Hilfe zur Pflege, 31411 Eingliederungshilfe",
+   "im_plan": "„100 % Pflichtaufgabe im übertragenen Wirkungskreis“",
+   "seiten": "547,594",
+   "rechtslage": "Träger ist das Land, der Kreis wird nur zur Durchführung herangezogen (§§ 2–4 AG SGB XII, §§ 1, 2 AG SGB IX).",
+   "folge": "Ob die Auftragskostenpauschale die 5,4 Mio. EUR Personal und Gemeinkosten abdeckt, ist ungeklärt."
+  },
+  {
+   "produkt": "31151 Blindenhilfe (Teil)",
+   "im_plan": "„Pflichtaufgabe im übertragenen Wirkungskreis (24 % der Personal- und Sachkosten)“",
+   "seiten": "553",
+   "rechtslage": "Aufgabe des Landes als überörtlicher Träger, der Kreis wird herangezogen (§ 3 Abs. 1, § 4 AG SGB XII).",
+   "folge": "Wie oben, kleiner Betrag."
+  },
+  {
+   "produkt": "36332 Unbegleitete minderjährige Ausländer",
+   "im_plan": "„100% Pflichtaufgabe im übertragenen Wirkungskreis“",
+   "seiten": "649",
+   "rechtslage": "Jugendhilfe ist Pflichtaufgabe des eigenen Wirkungskreises (§ 1 Abs. 3 KJHG-LSA).",
+   "folge": "Gehört nicht zum Bereich der Auftragskostenpauschale",
+   "null": [
+    " die Landeserstattung folgt eigener Regel."
+   ]
+  },
+  {
+   "produkt": "34511 Bildung und Teilhabe nach BKGG",
+   "im_plan": "„100 % Pflichtaufgabe im übertragenen Wirkungskreis“",
+   "seiten": "605",
+   "rechtslage": "„Pflichtaufgaben im eigenen Wirkungskreis“ (§ 1 Abs. 1 Grundsicherungsgesetz LSA).",
+   "folge": "Wie bei UMA."
+  },
+  {
+   "produkt": "31341 Arbeitsgelegenheiten nach § 5 AsylbLG",
+   "im_plan": "„100 % freiwillige Aufgabe im eigenen Wirkungskreis“",
+   "seiten": " im Vorbericht „freiwillige Aufgabe des Landkreises“",
+   "rechtslage": "587,64",
+   "folge": "Arbeitsgelegenheiten „sollen soweit wie möglich“ bereitgestellt werden (§ 5 Abs. 1 Satz 2 AsylbLG)",
+   "null": [
+    " Aufnahme und Leistungen sind übertragener Wirkungskreis (§ 1 AufnG).",
+    "Pflicht dem Grunde nach, Umfang offen",
+    " „freiwillig“ trägt nicht (110 TEUR)."
+   ]
+  },
+  {
+   "produkt": "41411 Gesundheitsförderung, 41431 Gesundheitshilfe",
+   "im_plan": "Teile als „freiwillige Aufgaben im eigenen Wirkungskreis gem. §§ 7, 8 u. tw. 10 GDG LSA“",
+   "seiten": "689,695",
+   "rechtslage": "Die Kreise „erfüllen“ diese Aufgaben im eigenen Wirkungskreis „nach ihrem finanziellen Leistungsvermögen“ (§ 19 Abs. 2 GDG LSA).",
+   "folge": "Pflicht mit gestaltbarem Umfang, nicht freiwillig."
+  },
+  {
+   "produkt": "34111 Unterhaltsvorschuss, 34611 Wohngeld",
+   "im_plan": "„100 % Pflichtaufgabe im übertragenen Wirkungskreis“",
+   "seiten": "625,608",
+   "rechtslage": "Die Gesetze enthalten keinen Satz zum Wirkungskreis (FamBeFöG, AllgZustVO-Kom).",
+   "folge": "Einstufung des Plans übernommen, nicht belegt."
+  }
+ ],
+ "verwaltung_2027": 878000.0
+}

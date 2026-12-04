@@ -93,3 +93,9 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
   Übersichtskarten auf 18 px; Tabelle 1a in der Checkliste. Beschriftung links kursiv grau mit Trennstrich.
 - Hilfe & Info (#hilfe, #hilfe-farben, #hilfe-begriffe, #hilfe-quellen, dazu Datenprüfung): Bedienung, Farben und Vorzeichen,
   15 Begriffe, Quellen, Stand, Grenzen.
+
+## Richtung und Wirkung in allen Veränderungsgrafiken und -listen (04.12.2026, 11:05)
+- Christians Regel: Die Richtung zeigt die Veränderung des genannten Betrags (steigt → rechts, sinkt → links), die Farbe zeigt die Wirkung (orange belastet, blau entlastet). Eine steigende Einnahme steht also rechts und ist blau, eine sinkende Einnahme steht links und ist orange.
+- `grafVeraenderung`: Balken gehen von einer Mittellinie aus, Kopfzeile „← sinkt | steigt →“, Reihenfolge nach Wirkung bleibt.
+- Tabellen sind nach Wirkung sortiert: Jahresvergleich (alle Produkte), Konten im Steckbrief der freiwilligen Leistungen, Kreisumlage-Zerlegung (Leuna), Jugendhilfe Menge/Preis, Stellenänderungen.
+- Checkliste 4.7 ist ergänzt. tests/atlas_konsistenz.js prüft die Richtung jetzt nach dem Vorzeichen der angezeigten Zahl. 202 Seiten sind geprüft; es bleiben nur die 2 bekannten Fehlmeldungen (t-05, a-06-1).

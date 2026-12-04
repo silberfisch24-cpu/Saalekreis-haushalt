@@ -35,8 +35,10 @@ for(const h of [...NS,...AU,...SO]){errs.length=0;
       if(ohne)f.push(ohne+' Grafik(en) mit Vorzeichen ohne genannte Größe');
       /* Reihenfolge nach Wirkung (Checkliste 4.7): von der größten Belastung (orange) zur größten Entlastung (blau) */
       document.querySelectorAll('figure.graf.rang').forEach(fg=>{
-        const w=[...fg.querySelectorAll('.hbz')].map(z=>{const i=z.querySelector('.hbb i'),v=parseFloat((z.querySelector('.hbb b')?.textContent||'0').replace(/[+−]/g,'').replace(/\./g,'').replace(',','.'));return /schlecht/.test(i?.getAttribute('style')||'')?-v:v;});
-        for(let n=1;n<w.length;n++)if(w[n]<w[n-1]-1e-9){f.push('Reihenfolge nicht nach Wirkung: '+(fg.querySelector('figcaption b')?.textContent||''));break;}});
+        const w=[...fg.querySelectorAll('.hbz:not(.dvkopf)')].map(z=>{const i=z.querySelector('.hbb i'),v=parseFloat((z.querySelector('.hbb b')?.textContent||'0').replace(/[+−]/g,'').replace(/\./g,'').replace(',','.'));return /schlecht/.test(i?.getAttribute('style')||'')?-v:v;});
+        for(let n=1;n<w.length;n++)if(w[n]<w[n-1]-1e-9){f.push('Reihenfolge nicht nach Wirkung: '+(fg.querySelector('figcaption b')?.textContent||''));break;}
+        /* Richtung = Vorzeichen der genannten Größe: + rechts der Mittellinie, − links; Farbe = Wirkung (Checkliste 4.7) */
+        fg.querySelectorAll('.hbz:not(.dvkopf) .hbb').forEach(hb=>{const i=hb.querySelector('i'),b=hb.querySelector('b');if(!i||!b)return;const r=!!i.closest('.dr'),plus=b.textContent.trim().startsWith('+');if(r!==plus)f.push('Balkenrichtung falsch: '+(hb.closest('.hbz').querySelector('.hbl')?.textContent||''));});});
       return f;})()}));
   rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':'S',...r,...nv,err:errs.join('|')});
 }

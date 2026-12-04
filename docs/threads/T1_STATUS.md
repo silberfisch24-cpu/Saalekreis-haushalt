@@ -1,6 +1,6 @@
 # T1 – Status
 
-**Stand:** 03.12.2026 · Session 2 (Cloud; Uploads durch Christian)
+**Stand:** 04.12.2026 · Session 2 (Cloud; Uploads durch Christian)
 
 ## Erledigt
 - Google Drive nach Haushaltsdokumenten durchsucht; alle Dateien ≤ 10 MB für HH 2024–2026 und NT 2025 übernommen (11 PDFs).
@@ -59,6 +59,27 @@
   Alle 27 gültige PDFs (Kopf/Ende, Seitenzahl pdfinfo = pdfplumber). Ohne Textebene: 2024 WP Teil 1 (48/105 S.), Teil 3 (44/95),
   2025 WP Teil 2 (31/35); übrige nur Leer-/Einzelseiten. HH 2025 Teil I (Neufassung) hat 778 S., der Entwurf (Text) 776 S.
   Keine Datenaufnahme (wartet auf Christians Freigabe, E-007).
+
+## Session 04.12.2026 – Vergleich Jugendhilfe Nachbarkommunen (Auftrag Christian, nicht bauen)
+- 72 PDF nach `raw/pdf/vergleich/` mit eigenem `MANIFEST.csv`; Übersicht in `docs/04_QUELLEN.md` („Vergleichskommunen Jugendhilfe“).
+- Alle Dateien: PDF-Kopf und `%%EOF` ok, Seitenzahl pdfinfo = Textseiten. Scans ohne Textebene u. a. LVwA-Verfügung Halle (S. 2–13),
+  HKK Halle 2026 (S. 8–41), Änderungsdienst Halle 2026 (S. 5–54, 191–209).
+- ABI HH-Plan 2027 (102,7 MB, 2778 S.) für GitHub seitengenau in 3 Teile geteilt; HH-Plan 2026 ABI (871 MB) nicht übernommen.
+- Nachprüfung der eingefügten Recherche (nur Fakten, Bewertung bei T3):
+  | Aussage | Ergebnis | Beleg |
+  |---|---|---|
+  | Halle: 3.118 Hilfen 2025, 58,4 % ambulant | ✅ bestätigt | ORBIT-Working-Paper S. 6 |
+  | Halle: ORBIT-Bedarfserhebung Aug. 2026 | ✅ Redaktionsschluss 31.08.2026, Auftrag 19.12.2025 | ORBIT S. 2, 4 |
+  | Halle: Inobhutnahme 76 Tage | ✅ 76,3 Tage (2024) | ORBIT S. 8 |
+  | Halle: ~130 Mio € HzE | ⚠️ nur Presse; HH-Plan nennt Transferaufwand HzE RE 2025 111,0 / Plan 2026 121,9 / Plan 2027 110,7 Mio € | Halle HH 2027 Anl 1, S. 75 |
+  | Halle: HH 2027 am 25.11.2026 beschlossen | ✅ Stadtrat, zugestimmt mit Änderungen (32/22/2) | Ratsinfo Beratungsfolge DV VIII/2026/03066 |
+  | MSH: Haushaltssperre 9,6 Mio € | ✅ mind. 9.586.900 € (allgemeine Sperre, nicht HzE-spezifisch) | LVwA-Verfügung MSH S. 2 |
+  | MSH: Sachverständiger für HzE vom LVwA gefordert | ❌ nicht gefunden (weder Verfügung noch Ratsinfo) | – |
+  | BLK: Produkte 36330/36331, Sperre 3,6 Mio € | ✅ Produkte (Entwurf HH 2026 S. 516–522); Sperre mind. 3,6 Mio € (allgemein) | BLK Entwurf HH 2026; LVwA-PM 08.05.2026 S. 1 |
+  | ABI: Sperre 3,0 Mio € | ✅ 3.050.100 € (2026, allgemein) | ABI HH-Vollzug 30.06.2026 S. 7 |
+  | StaLA PM 287/2026 | ❓ Nummer nicht gefunden; Landeswert 33.383 Hilfen 2025 nur über Presse | – |
+  | Saalekreis § 34: 268 Fälle / 91.418 € je Fall 2027 | ✅ 24,5 Mio € / 268 = 91.418 € (stationäre HzE) | HH2027_T1 S. 645 |
+  | Saalekreis: 120.112 € je Fall 2030 (+53 %) | ✅ 32,19 Mio € / 268; +53 % gilt gegenüber Ergebnis 2025 (78.297 €), gegenüber Plan 2027 +31 % | HH2027_T1 S. 645 |
 
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,

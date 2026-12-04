@@ -91,6 +91,21 @@ Ohne Textebene (Bild, OCR nötig): große Teile von 2024 WP Teil 1 (48/105 S.) u
 | Haushalt 2021/2022/2023 (Zahlen).xlsx – eigene Auswertungen | 10MYXx…, 1NGWev…, 1RAuN2… | ✅ `raw/xlsx_eigene/` (nur Hinweis, keine Primärquelle) |
 | Haushaltsanalyse Saalekreis 2024–2026 (NotebookLM) | 1SdN6VFS5sQpsW5pC3Ux8sp5vaZv4Tw0MudcsnPbrhLg | ⚠️ nicht als Quelle verwenden (siehe 05) |
 
+## Vergleichskommunen Jugendhilfe (T1, 04.12.2026)
+Auftrag Christian 04.12.2026 (Recherche, **nicht bauen**). Abgelegt in `raw/pdf/vergleich/` (72 PDF), Prüfsummen, Seiten,
+Seiten ohne Textebene und Herkunft (System + getfile-id) in `raw/pdf/vergleich/MANIFEST.csv`. Abruf je Vorlage gezielt über
+Suchbegriffe, kein ID-Scan; geladen über Christians Chrome (Ratsinfo-Systeme und Landesserver sind aus der Cloud gesperrt).
+Noch keine Datenaufnahme; Auswertung liegt bei T3.
+
+| Kommune | System | Übernommen | Lücke |
+|---|---|---|---|
+| Stadt Halle (Saale) | buergerinfo.halle.de (SessionNet) | ORBIT-Working-Paper HzE (IV VIII/2026/03163), HH 2027 (DV VIII/2026/03066: Entwurf, Änderungsdienst, Fragen/Antworten), HKK 2027, HH 2026 (Entwurf, Änderungsdienst, HKK 2026), LVwA-Verfügung 04.05.2026, Infovorlagen HzE 2026 | vollständiges ORBIT-Gutachten (laut Presse nur gekürzt dem Stadtrat vorgelegt); Teilplan HzE 2027 ohne Anlage |
+| Burgenlandkreis | ratsinfo-online.de/blk-bi (ALLRIS) | HH 2026 (Entwurf 21.01.2026 mit Produkten 36330/36331, Änderungslisten 18.03.2026), HKK 2026 | HH 2027 noch nicht im Ratsinfo (letzte Vorlage 10.09.2026) |
+| Mansfeld-Südharz | session.mansfeldsuedharz.de (SessionNet) | Entwurf HH 2027 Teil I/II (KT 184/2026, 1. Lesung 09.12.2026), HH 2026 Beschluss + Beitritt + LVwA-Genehmigungsverfügung, HH-Vollzug 30.06.2026, Landkreistag-Übersicht Haushaltsdaten aller Landkreise 2025/2026 | – |
+| Anhalt-Bitterfeld | ratsinfo.anhalt-bitterfeld.de (SessionNet) | HH 2027 (Plan in 3 Teilen, Veränderungslisten, freiwillige Leistungen, HKK 2027), HH 2026 (Vorlage, Veränderungslisten, Budgetvergleich), NT 2026, HH-Vollzug 30.06.2026, Jugendhilfebericht 2024–2025, LVwA-Bescheide 2025 | HH-Plan 2026 Gesamt (871 MB) nicht übernommen |
+| Statistisches Landesamt | statistik.sachsen-anhalt.de | Bericht 6K501 Erzieherische Hilfen 2024 (neueste Ausgabe) und 2023 (Korrektur), mit Kreistabellen | 6K501 für 2025 noch nicht erschienen; Bevölkerung unter 21 je Kreis nicht enthalten |
+| Landesverwaltungsamt | presse.sachsen-anhalt.de | Pressemitteilungen HH 2026 BLK, MSH (2), Saalekreis; HH 2025 ABI (Widerspruch) | PM HH 2026 ABI (Link 404) |
+
 ## Externe Kontextquellen
 - Pressemitteilungen Landesverwaltungsamt zur Genehmigung der Haushaltssatzungen (2023–2026)
 - Finanzausgleichsgesetz LSA (FAG) und Haushaltsbegleitgesetze

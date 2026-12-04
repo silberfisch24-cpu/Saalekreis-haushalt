@@ -88,7 +88,8 @@ KONTROLLE = {
 # Heimerziehung § 34 SGB VIII, Ansatz 2027 (BLK: Ansatz 2026). (Kreis, Betrag, Fundstelle, Text, der auf der Seite stehen muss)
 HEIM = [
     ("SK", 24500000, ROOT / "raw/pdf/2027_Vorlage_HH-Plan_Teil-I.pdf", 645, 0, "HH2027_T1",
-     "Grundzahlen „Aufwendungen - Stationäre Hilfen zur Erziehung“, Plan 2027", "-24.500.000"),
+     "Grundzahlen „Aufwendungen - Stationäre Hilfen zur Erziehung“, Plan 2027 (Kennzahlentabelle; Konto 533200 in 36331 "
+     "auf S. 647: 23,3 Mio. €, das wären 128 € je Einwohner)", "-24.500.000"),
     ("ABI", 20650000, VGL / "ABI_HH2027_HH-Plan_Teil-3-von-3_S1853-2778.pdf", 2297, 1852, "ABI_HH2027_Teil-3",
      "Konto 533217 „Unterbringungs- und Betreuungsaufwendungen in Einrichtungen gemäß § 34 SGB VIII“", "20.650.000"),
     ("BLK", 20600000, VGL / "BLK_HH2026_HH-Planentwurf-2026-01-21.pdf", 518, 0, "BLK_HH2026_Entwurf",
@@ -318,8 +319,8 @@ def main():
 
     aussage = (f"Je Einwohner plant der Saalekreis 2027 für Hilfen an junge Menschen {pk['SK']} Euro ein, so viel wie "
                f"Anhalt-Bitterfeld ({pk['ABI']} €) und weit weniger als Mansfeld-Südharz ({pk['MSH']} €). "
-               f"Der Ansatz steigt aber seit 2025 um {de(anstieg['SK'])} %, fast doppelt so stark wie in Anhalt-Bitterfeld "
-               f"({de(anstieg['ABI'])} %).")
+               f"Vom Ergebnis 2025 zum Ansatz 2027 steigt er um {de(anstieg['SK'])} %, stärker als in Anhalt-Bitterfeld "
+               f"(+{de(anstieg['ABI'])} %), schwächer als in Mansfeld-Südharz (+{de(anstieg['MSH'])} %).")
     einfuehrung = ("Wie steht der Saalekreis bei den Hilfen zur Erziehung, der Hilfe für junge Volljährige, der Inobhutnahme und der "
                    "Eingliederungshilfe für seelisch behinderte Kinder im Vergleich zu den Nachbarkreisen da? Grundlage sind die "
                    "öffentlichen Haushaltspläne der Kreise, gleich abgegrenzt und auf die Einwohnerzahl umgerechnet.")

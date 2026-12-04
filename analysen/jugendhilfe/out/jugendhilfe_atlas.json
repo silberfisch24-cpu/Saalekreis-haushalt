@@ -5704,7 +5704,7 @@
  "nachbarkreise": {
   "titel": "Vergleich Nachbarkreise",
   "einfuehrung": "Wie steht der Saalekreis bei den Hilfen zur Erziehung, der Hilfe für junge Volljährige, der Inobhutnahme und der Eingliederungshilfe für seelisch behinderte Kinder im Vergleich zu den Nachbarkreisen da? Grundlage sind die öffentlichen Haushaltspläne der Kreise, gleich abgegrenzt und auf die Einwohnerzahl umgerechnet.",
-  "aussage": "Je Einwohner plant der Saalekreis 2027 für Hilfen an junge Menschen 249 Euro ein, so viel wie Anhalt-Bitterfeld (252 €) und weit weniger als Mansfeld-Südharz (428 €). Der Ansatz steigt aber seit 2025 um 25 %, fast doppelt so stark wie in Anhalt-Bitterfeld (13 %).",
+  "aussage": "Je Einwohner plant der Saalekreis 2027 für Hilfen an junge Menschen 249 Euro ein, so viel wie Anhalt-Bitterfeld (252 €) und weit weniger als Mansfeld-Südharz (428 €). Vom Ergebnis 2025 zum Ansatz 2027 steigt er um 25 %, stärker als in Anhalt-Bitterfeld (+13 %), schwächer als in Mansfeld-Südharz (+31 %).",
   "abgrenzung": "Soziale Leistungen (Kontengruppe 533) in den Produkten „Hilfe zur Erziehung“ und „Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe (§ 35a)“; ohne Personal- und Sachaufwand, ohne Zuschüsse an Beratungsstellen, ohne Erstattungen an andere Jugendämter, ohne Hilfen für unbegleitete minderjährige Ausländer.",
   "je_einwohner_2027": [
    {
@@ -6133,7 +6133,7 @@
     "kuerzel": "SK",
     "betrag_eur": 24500000,
     "je_einwohner_eur": 134.28,
-    "posten": "Grundzahlen „Aufwendungen - Stationäre Hilfen zur Erziehung“, Plan 2027",
+    "posten": "Grundzahlen „Aufwendungen - Stationäre Hilfen zur Erziehung“, Plan 2027 (Kennzahlentabelle; Konto 533200 in 36331 auf S. 647: 23,3 Mio. €, das wären 128 € je Einwohner)",
     "beleg": "HH2027_T1 S. 645"
    },
    {

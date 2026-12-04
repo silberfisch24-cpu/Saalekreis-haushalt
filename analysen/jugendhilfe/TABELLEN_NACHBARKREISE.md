@@ -40,7 +40,7 @@ Einwohner (31.12.2024; MSH_FA-7-2026_Blitzumfrage-Landkreistag-2026.pdf S. 1): S
 
 | Kreis | Ansatz | je Einwohner [R] | Posten | Beleg |
 |---|---:|---:|---|---|
-| Saalekreis | 24.500.000 € | 134 € | Grundzahlen „Aufwendungen - Stationäre Hilfen zur Erziehung“, Plan 2027 | HH2027_T1 S. 645 |
+| Saalekreis | 24.500.000 € | 134 € | Grundzahlen „Aufwendungen - Stationäre Hilfen zur Erziehung“, Plan 2027 (Kennzahlentabelle; Konto 533200 in 36331 auf S. 647: 23,3 Mio. €, das wären 128 € je Einwohner) | HH2027_T1 S. 645 |
 | Anhalt-Bitterfeld | 20.650.000 € | 135 € | Konto 533217 „Unterbringungs- und Betreuungsaufwendungen in Einrichtungen gemäß § 34 SGB VIII“ | ABI_HH2027_Teil-3 S. 2297 |
 | Burgenlandkreis | 20.600.000 € | 119 € | Konto 533223 „Heimkinder“, Ansatz 2026 | BLK_HH2026_Entwurf S. 518 |
 | Mansfeld-Südharz | 24.333.000 € | 189 € | Erläuterung Konto 533200 „für Heimerziehung gem. § 34 SGB VIII“ | MSH_HH2027_Entwurf_Teil-I S. 659 |

@@ -45,8 +45,8 @@
 6. Von zwölf geprüften Aussagen der Verwaltung sind sieben bestätigt und fünf teilweise zutreffend (Abschnitt 8). Beim Abgleich mit dem Landesrecht widerspricht das Produktblatt der UMA dem eigenen Wirkungskreis nach
    § 1 Abs. 3 KJHG-LSA (S. 649).
 7. Im Vergleich der Nachbarkreise plant der Saalekreis 2027 für Hilfen an junge Menschen 249 EUR je Einwohner, so viel wie
-   Anhalt-Bitterfeld (252 EUR) und weit weniger als Mansfeld-Südharz (428 EUR); sein Ansatz steigt seit 2025 aber um 25 %,
-   in Anhalt-Bitterfeld um 13 % (Abschnitt 1.3) [R].
+   Anhalt-Bitterfeld (252 EUR) und weit weniger als Mansfeld-Südharz (428 EUR); vom Ergebnis 2025 zum Ansatz 2027 steigt er um
+   25 %, stärker als Anhalt-Bitterfeld (+13 %), schwächer als Mansfeld-Südharz (+31 %) (Abschnitt 1.3) [R].
 
 ## 1 Teilhaushalt 07 Jugend (gesamt)
 
@@ -213,7 +213,7 @@ sind aus der Cloud gesperrt. Mit einem Download über Christians Rechner lässt 
 <!-- NACHBARKREISE -->
 *Worum es geht:* Wie steht der Saalekreis bei den Hilfen zur Erziehung, der Hilfe für junge Volljährige, der Inobhutnahme und der Eingliederungshilfe für seelisch behinderte Kinder im Vergleich zu den Nachbarkreisen da? Grundlage sind die öffentlichen Haushaltspläne der Kreise, gleich abgegrenzt und auf die Einwohnerzahl umgerechnet.
 
-**Kernaussage:** Je Einwohner plant der Saalekreis 2027 für Hilfen an junge Menschen 249 Euro ein, so viel wie Anhalt-Bitterfeld (252 €) und weit weniger als Mansfeld-Südharz (428 €). Der Ansatz steigt aber seit 2025 um 25 %, fast doppelt so stark wie in Anhalt-Bitterfeld (13 %). [R]
+**Kernaussage:** Je Einwohner plant der Saalekreis 2027 für Hilfen an junge Menschen 249 Euro ein, so viel wie Anhalt-Bitterfeld (252 €) und weit weniger als Mansfeld-Südharz (428 €). Vom Ergebnis 2025 zum Ansatz 2027 steigt er um 25 %, stärker als in Anhalt-Bitterfeld (+13 %), schwächer als in Mansfeld-Südharz (+31 %). [R]
 
 ![Hilfen für junge Menschen je Einwohner, Ansatz 2027](out/grafiken/nachbarkreise_je_einwohner.svg)
 

@@ -23,7 +23,11 @@ for(const h of [...NS,...AU,...SO]){errs.length=0;
     return {h3,kernW:kt.split(/\s+/).filter(Boolean).length,kernS:(kt.replace(/\b(Mio|Mrd|S|Nr|bzw|z|B|u|a|lt|Abs|vgl|ca|i|d|v|H|Anl|Z|Tz|ggf|insb|Ziff)\./g,"$1").match(/[.!?](?=\s+[A-ZÄÖÜ„(]|\s*$)/g)||[]).length,graf:app.querySelectorAll('section.muster figure.graf').length,
       offTab:tabs.length,offZeilen:tabs.reduce((t,x)=>t+x.querySelectorAll('tr').length,0),worte:all.split(/\s+/).filter(Boolean).length,
       spez:/Spezialisten/.test(app.innerText),pfeil:/-->|→/.test(all),muster:/\[Muster\]/.test(all),bew:bewertungSichtbar,sumsOhne};});
-  rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':'S',...r,err:errs.join('|')});
+  if(['aenderungen',...AU].includes(h)) await p.waitForTimeout(150); // Sprungleiste wird nach musterAnwenden() gezeichnet
+  const nv=await p.evaluate(()=>({kopf:document.querySelector('header.top').offsetHeight,n2akt:!!document.querySelector('nav.n2 [aria-current]'),
+    n3:document.querySelectorAll('#nav3 .wrap > a, #nav3 .wrap > button, #nav3 .grp > a').length,n3akt:!!document.querySelector('#nav3 [aria-current]'),
+    jahre:[...document.querySelectorAll('figure.graf rect.plan')].filter(r=>r.closest('svg').querySelector('rect.j-ist,rect.j-27')).length}));
+  rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':'S',...r,...nv,err:errs.join('|')});
 }
 fs.writeFileSync('atlas_konsistenz.json',JSON.stringify(rows,null,1));
 const fehler=[];
@@ -38,6 +42,12 @@ for(const r of rows){const f=[];
   if(r.teil==='A'&&r.offTab>0)f.push(`${r.offTab} offene Tabellen`);
   if(r.spez)f.push('„Spezialisten“');if(r.pfeil)f.push('Pfeil');if(r.teil==='N'&&r.muster)f.push('[Muster] sichtbar');if(r.teil==='N'&&r.bew)f.push(`${r.bew} Wertungen sichtbar`);
   if(r.sumsOhne.length)f.push('Aufklapper ohne „Weitere Details“: '+r.sumsOhne.slice(0,3).join(' / '));
+  // Reiter in drei Stufen (Checkliste 1.9): Kopfzeile kompakt, aktiver Reiter markiert, Stufe 3 wo vorgesehen
+  if(r.kopf>130)f.push(`Kopfzeile ${r.kopf} px hoch`);
+  if(!['start','auswertungen','gesamt','orte','jahre','pruefung'].includes(r.h)&&!r.n2akt&&!r.h.startsWith('p-')&&!/^[tak]-/.test(r.h))f.push('kein aktiver Reiter in Stufe 2');
+  if(/^(t|a|p)-/.test(r.h)||['teilhaushalte','aemter','querbudgets'].includes(r.h)){if(!r.n3)f.push('ohne Stufe 3');else if(!r.n3akt&&!['teilhaushalte','aemter'].includes(r.h))f.push('Stufe 3 ohne markierten Eintrag');}
+  if(['aenderungen',...AU].includes(r.h)&&r.n3<3)f.push(`Sprungleiste mit ${r.n3} Einträgen`);
+  if(r.jahre)f.push('Jahresfarben und Plan-Schraffur gemischt');
   if(f.length)fehler.push(r.h+': '+f.join('; '));}
 const n=rows.filter(r=>r.teil==='N'), pr=n.filter(r=>r.h.startsWith('p-'));
 console.log('Seiten geprüft:',rows.length,'davon Produkte',pr.length);

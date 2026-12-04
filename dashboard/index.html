@@ -7,17 +7,17 @@
 /* Layout: Kopfzeile mit Suche, darunter eine Arbeitsfläche (Ergebnisliste oder Detailblatt); Zahlen tabellarisch rechtsbündig */
 :root{
   --bg:#f5f7f6; --surface:#ffffff; --sunken:#eaefed; --line:#d5dedb; --fg:#17211f; --muted:#5b6b67;
-  --accent:#0c6466; --accent-soft:#d9ecea; --neg:#a3362b; --pos:#2f6b3a; --warn:#8a5a00; --warn-soft:#fbefd5; --mark:#ffe58a; --gut:#0072b2; --schlecht:#c84f00;
+  --accent:#0c6466; --accent-soft:#d9ecea; --neg:#a3362b; --pos:#2f6b3a; --warn:#8a5a00; --warn-soft:#fbefd5; --mark:#ffe58a; --gut:#0072b2; --schlecht:#c84f00; --ist:#6e7b77;
   --f-head:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
   --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-num:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#111816; --surface:#18211f; --sunken:#0d1312; --line:#2c3a37; --fg:#e4ece9; --muted:#97a8a3;
-  --accent:#5fc2bf; --accent-soft:#173634; --neg:#ef8a7c; --pos:#86c995; --warn:#e6b65c; --warn-soft:#3a2e14; --mark:#6b5a12; --gut:#56b4e9; --schlecht:#f08a3c; color-scheme:dark}}
+  --accent:#5fc2bf; --accent-soft:#173634; --neg:#ef8a7c; --pos:#86c995; --warn:#e6b65c; --warn-soft:#3a2e14; --mark:#6b5a12; --gut:#56b4e9; --schlecht:#f08a3c; --ist:#8d9b97; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#111816; --surface:#18211f; --sunken:#0d1312; --line:#2c3a37; --fg:#e4ece9; --muted:#97a8a3;
-  --accent:#5fc2bf; --accent-soft:#173634; --neg:#ef8a7c; --pos:#86c995; --warn:#e6b65c; --warn-soft:#3a2e14; --mark:#6b5a12; --gut:#56b4e9; --schlecht:#f08a3c; color-scheme:dark}
+  --accent:#5fc2bf; --accent-soft:#173634; --neg:#ef8a7c; --pos:#86c995; --warn:#e6b65c; --warn-soft:#3a2e14; --mark:#6b5a12; --gut:#56b4e9; --schlecht:#f08a3c; --ist:#8d9b97; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.45}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
@@ -175,23 +175,49 @@ details.spez[open]>summary{margin-bottom:8px}
 nav.sprung{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
 section.block[id]{scroll-margin-top:150px}
 @media (max-width:560px){header.top{position:static}section.block[id]{scroll-margin-top:12px}figure.graf text{font-size:17px}figure.graf text.val{font-size:17px}nav.quick .navlbl{min-width:0;width:100%}}
-/* T11 Runde 2: Ämterzeile, Weitere Details, Querbudgets */
-nav.quick.amt{display:none;font-size:12.5px;gap:4px 12px;padding-block:0 6px}
-nav.quick.amt.offen{display:flex}
-nav.quick.amt .sep{width:1px;align-self:stretch;background:var(--line);margin:2px 2px}
-nav.quick.amt a.qbl{color:var(--muted)}
-select.amtwahl{display:none;font:inherit;padding:4px 6px;max-width:100%}
+/* T11 Runde 2: Weitere Details, Querbudgets */
 section.weitere>h2{font-size:15px;color:var(--muted);margin-bottom:2px}
 section.weitere details.spez{margin-top:4px}
 details.qb{border-top:1px solid var(--line);padding:8px 0}details.qb>summary{cursor:pointer;line-height:1.5}details.qb>summary .hint{display:inline}
 details.qb[open]>summary{margin-bottom:8px}
 .hbl a{color:inherit}
-@media (max-width:560px){nav.quick.amt.offen{justify-content:flex-start}nav.quick.amt.offen a,nav.quick.amt.offen .sep{display:none}nav.quick.amt.offen select.amtwahl{display:block}}
+/* T11 Runde 3: Reiter in drei Stufen. Stufe 1 und 2 in der festen Kopfzeile, Stufe 3 darunter (scrollt mit weg) */
+.navs{flex-direction:row;align-items:center;justify-content:flex-start;padding-bottom:8px}
+header.top .wrap{padding-block:10px}header.top .wrap.navs{padding-block:0 8px}
+.n1{display:flex;flex:none;border:1px solid var(--accent);border-radius:7px;overflow:hidden}
+.n1 a{padding:4px 12px;font-size:13.5px;font-weight:600;color:var(--accent);white-space:nowrap}
+.n1 a+a{border-left:1px solid var(--accent)}
+.n1 a[aria-current="page"]{background:var(--accent);color:var(--surface)}
+.n1 a:hover{text-decoration:none;background:var(--accent-soft)}.n1 a[aria-current="page"]:hover{background:var(--accent)}
+nav.n2{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;min-width:0}
+nav.n2 a{white-space:nowrap;color:var(--fg);padding-block:2px}
+nav.n2 a[aria-current="page"]{font-weight:600;color:var(--accent);border-bottom:2px solid var(--accent)}
+#nav3{background:var(--sunken);border-bottom:1px solid var(--line)}
+#nav3:empty{display:none}
+#nav3 .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 4px;padding-block:6px}
+#nav3 .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600;margin-right:6px}
+#nav3 a,#nav3 button{font:inherit;font-size:13px;line-height:1.4;padding:2px 9px;border-radius:999px;border:1px solid transparent;color:var(--fg);background:none;cursor:pointer;white-space:nowrap}
+#nav3 a:hover,#nav3 button:hover{border-color:var(--accent);text-decoration:none}
+#nav3 a[aria-current="page"]{background:var(--accent);color:var(--surface);font-weight:600}
+#nav3 button.th{color:var(--muted);font-family:var(--f-num);font-size:12.5px}
+#nav3 .grp{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1px 3px}
+#nav3 button.th.qb{font-family:var(--f-body);font-size:13px}
+#nav3 .grp button.th{color:var(--accent);font-family:var(--f-body);font-weight:600;font-size:13px}
+#nav3 select{display:none}
+@media (max-width:900px){.brand span{display:none}}
+@media (max-width:560px){.n1{width:100%;order:3}.n1 a{flex:1;text-align:center;padding:6px 8px}
+  nav.n2{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px;padding-bottom:4px;scrollbar-width:none}nav.n2::-webkit-scrollbar{display:none}
+  #nav3 .wrap>:not(select){display:none}#nav3 select{display:block;width:100%;font:inherit;font-size:16px;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg)}}
+/* Säulen je Jahr: Ist kräftig, Plan 2027 Akzentfarbe voll, übrige Planjahre hell schraffiert (Christian, 04.12.2026) */
+figure.graf rect.j-ist{fill:var(--ist)}figure.graf rect.j-27{fill:var(--accent)}figure.graf rect.j-plan{fill:url(#schraffur-hell);stroke:var(--accent);stroke-width:1;stroke-opacity:.6}
+figure.graf .legende i.j-ist{background:var(--ist)}figure.graf .legende i.j-27{background:var(--accent)}
+figure.graf .legende i.j-plan{background:repeating-linear-gradient(45deg,var(--surface) 0 2px,color-mix(in srgb,var(--accent) 45%,var(--surface)) 2px 4px);border:1px solid color-mix(in srgb,var(--accent) 60%,var(--surface))}
 </style>
 
 <header class="top">
   <div class="wrap">
     <div class="brand"><b>Haushaltsatlas Saalekreis 2027</b><span>Beschlussvorlage BV 062/2026 · Kreistag 09.12.2026</span></div>
+    <nav class="n1" id="nav1" aria-label="Teile des Atlas"><a href="#start">Haushalt 2027</a><a href="#auswertungen">Auswertungen</a></nav>
     <form class="searchbox" id="f" role="search">
       <input id="q" type="search" placeholder="Suche: Produkt, Konto, Amt, Maßnahme, Stichwort … z. B. Schülerbeförderung, 36331, 533100" autocomplete="off" aria-label="Suchbegriff">
     </form>
@@ -201,12 +227,9 @@ details.qb[open]>summary{margin-bottom:8px}
       <button type="button" data-u="1000000" aria-pressed="false">Mio. €</button>
     </div>
   </div>
-  <div class="wrap navs"><nav class="quick" aria-label="Haushalt 2027 nachschlagen"><span class="navlbl">Haushalt 2027</span>
-    <a href="#start">Übersicht</a><a href="#gesamt">Gesamtplan</a><a href="#teilhaushalte">Teilhaushalte</a><a href="#aemter">Ämter ▾</a><a href="#orte">Gemeinden</a><a href="#jahre">Jahresvergleich</a><a href="#aenderungen">Änderungen zum Entwurf</a>
-  </nav><nav class="quick amt" id="amtnav" aria-label="Ämter"></nav><nav class="quick aw" aria-label="Auswertungen"><span class="navlbl">Auswertungen</span>
-    <a href="#auswertungen">Alle Auswertungen</a><a href="#lage">Haushaltslage</a><a href="#schulden">Schulden &amp; Rücklagen</a><a href="#leuna">Kreisumlage &amp; Leuna</a><a href="#stellen">Personal</a><a href="#jugendhilfe">Jugendhilfe</a><a href="#aufgaben">Pflicht/freiwillig</a><a href="#freiwillig">Freiwillige Leistungen</a>
-  </nav></div>
+  <div class="wrap navs" id="navs"></div>
 </header>
+<nav id="nav3" aria-label="Unterpunkte"></nav>
 
 <main class="wrap" id="app"><p class="loading" id="load">Daten werden geladen …</p></main>
 
@@ -326,13 +349,16 @@ function grafik({titel,unter,jahre,serien,typ="balken",fv=v=>mio(v),einheit="Mio
   jahre.forEach((j,i)=>{g+=`<text class="ax" x="${X(i).toFixed(1)}" y="${H-10}" text-anchor="middle">${j}</text>`});
   const zeig=labels||((s,i)=>typ==="balken"?jahre.length<=8:(i===0||i===jahre.length-1||jahre[i]===2027));
   const n=serien.length;
+  /* Jahresfarben (Christian, 04.12.2026): bei Säulen mit einer Reihe Ist kräftig, Plan 2027 Akzentfarbe, übrige Planjahre hell schraffiert */
+  const jf=typ==="balken"&&n===1&&!serien[0].ref&&jahre.includes(2027);
   serien.forEach((s,si)=>{
     const plan=s.plan||(()=>false), farbe=s.ref?"var(--muted)":(s.farbe||"var(--gut)");
     if(typ==="balken"){
       const gw=bw*0.72,w=Math.max(4,gw/n-2);
       jahre.forEach((j,i)=>{const v=s.werte[j]; if(v==null||isNaN(v)) return;
         const x=X(i)-gw/2+si*(gw/n)+1,y0=Y(0),y=Y(v),hh=Math.max(1,Math.abs(y0-y)),yy=Math.min(y0,y),p=plan(j);
-        g+=`<rect x="${x.toFixed(1)}" y="${yy.toFixed(1)}" width="${w.toFixed(1)}" height="${hh.toFixed(1)}" rx="3" class="${p?"plan":""}" style="--c:${farbe}" ${s.ref&&!p?'opacity=".55"':""}><title>${esc(s.name)} ${j}${p?" (Plan)":""}: ${fv(v)} ${einheit}</title></rect>`;
+        const kl=jf?(!p?"j-ist":j===2027?"j-27":"j-plan"):(p?"plan":"");
+        g+=`<rect x="${x.toFixed(1)}" y="${yy.toFixed(1)}" width="${w.toFixed(1)}" height="${hh.toFixed(1)}" rx="3" class="${kl}" style="--c:${farbe}" ${s.ref&&!p?'opacity=".55"':""}><title>${esc(s.name)} ${j}${p?(j===2027?" (Plan 2027)":" (Plan)"):" (Ist)"}: ${fv(v)} ${einheit}</title></rect>`;
         if(zeig(s,i)&&(n===1||jahre.length<=8)) g+=`<text class="val" x="${(x+w/2).toFixed(1)}" y="${(v<0?y+13:y-4).toFixed(1)}" text-anchor="middle">${fv(v)}</text>`;
       });
     } else {
@@ -345,10 +371,12 @@ function grafik({titel,unter,jahre,serien,typ="balken",fv=v=>mio(v),einheit="Mio
     }
   });
   const hatPlan=serien.some(s=>jahre.some(j=>(s.plan||(()=>false))(j)));
-  const leg=(n>1?serien.map(s=>`<span><i style="--c:${s.ref?"var(--muted)":(s.farbe||"var(--gut)")}" class="${s.strich?"str":""}"></i>${esc(s.name)}</span>`).join(""):"")
-    +(hatPlan?`<span><i class="plan" style="--c:var(--muted)"></i>${typ==="balken"?"schraffiert":"hohle Punkte"}: Plan bzw. Finanzplanung</span>`:"");
+  const jIst=jf&&jahre.filter(j=>!(serien[0].plan||(()=>false))(j)), jSonst=jf&&jahre.filter(j=>j!==2027&&(serien[0].plan||(()=>false))(j));
+  const spanne=a=>a.length>1?`${a[0]} bis ${a[a.length-1]}`:String(a[0]);
+  const leg=jf?[jIst.length?`<span><i class="j-ist"></i>Ist ${spanne(jIst)}</span>`:"",`<span><i class="j-27"></i>Plan 2027</span>`,jSonst.length?`<span><i class="j-plan"></i>${jSonst.includes(2026)&&jSonst.some(j=>j>2027)?"Ansatz 2026, Finanzplanung "+spanne(jSonst.filter(j=>j>2027)):"übrige Planjahre "+jSonst.join(", ")}</span>`:""].join(""):((n>1?serien.map(s=>`<span><i style="--c:${s.ref?"var(--muted)":(s.farbe||"var(--gut)")}" class="${s.strich?"str":""}"></i>${esc(s.name)}</span>`).join(""):"")
+    +(hatPlan?`<span><i class="plan" style="--c:var(--muted)"></i>${typ==="balken"?"schraffiert":"hohle Punkte"}: Plan bzw. Finanzplanung</span>`:""));
   return `<figure class="graf"><figcaption><b>${titel}</b>${unter?`<span>${unter}</span>`:""}</figcaption>
-  <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(titel)}"><defs><pattern id="schraffur" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--surface)"/><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--muted)" stroke-width="1.6"/></pattern></defs>${g}</svg>
+  <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(titel)}"><defs><pattern id="schraffur" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--surface)"/><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--muted)" stroke-width="1.6"/></pattern><pattern id="schraffur-hell" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--surface)"/><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--accent);stroke-opacity:.5" stroke-width="2"/></pattern></defs>${g}</svg>
   ${leg?`<div class="legende">${leg}</div>`:""}${quelle?`<p class="hint">Quelle: ${quelle}</p>`:""}</figure>`;
 }
 /* Waagerechte Balken für einen Vergleich weniger Posten (ein Jahr) */
@@ -581,7 +609,7 @@ function vLage(){
       ${h.tabelle?`<div class="tbl"><table><tr><th>Jahr</th><th>verfügbar [R]</th><th>Ist</th><th>Quote [R]</th><th>Übertrag</th></tr>${h.tabelle.map(r=>`<tr><td>${esc(r.jahr)}</td>${num(r.verfuegbar_teur!=null?r.verfuegbar_teur*1000:null)}${num(r.ist_teur!=null?r.ist_teur*1000:null)}<td class="n">${r.quote_verfuegbar!=null?Math.round(r.quote_verfuegbar*100)+" %":""}</td>${num(r.uebertrag_folgejahr_teur!=null?r.uebertrag_folgejahr_teur*1000:null)}</tr>`).join("")}</table></div>`:""}
       ${h.datei?`<p class="hint"><a href="${esc(BER(h.datei))}">Ganze Analyse lesen</a></p>`:""}</div></details>`:""}</section>`}).join("");
   return kopf("lage",`<p>Grundlage sind die Hauptbefunde A1 bis A5 der Auswertung T9 aus der Datenbasis (Planstand ${esc(D.hauptbefunde?.meta?.planstand||"")}). „S. n“ führt zur Seite im Haushaltsplan Teil I. Die Jahresabschlüsse 2023 und 2024 und ältere Pläne sind mit eigener Fundstelle belegt.</p>`)
-  +`<nav class="sprung">${LAGE.map(x=>`<a href="#lage~${x.id}">${x.id} ${esc(x.frage)}</a>`).join("")}</nav>`+abschn;
+  +abschn;
 }
 /* Nach dem Rendern: Einführung je Teilabschnitt, Faktencheck-Zusammenfassung, Tabellen unter „Weitere Details“ einklappen */
 let AKT="";
@@ -699,16 +727,92 @@ function grafProdukteVeraenderung(prods,quelle){
   return grafVeraenderung({titel:"Was sich 2027 gegenüber 2026 ändert",unter:"größte Veränderungen je Produkt",quelle,
     items:prods.map(nr=>{const e=P[nr]?produktErgebnis(nr).erg:null;return e&&e.w[2027]!=null&&e.w[2026]!=null?{label:`${nr} ${esc(P[nr].bez)}`,d:e.w[2027]-e.w[2026]}:null}).filter(Boolean)});
 }
-/* 3. Navigationszeile: Ämter (Kurzbezeichnung), offen auf Ämter- und Querbudgetseiten */
-function amtNav(){const n=$("#amtnav"); if(!n||n.dataset.ok) return; n.dataset.ok="1";
-  let g="",h=`<span class="navlbl">Ämter</span>`;
-  Object.keys(AMTKURZ).sort().forEach(k=>{const t=k.split("-")[0]; if(g&&t!==g) h+=`<span class="sep" aria-hidden="true"></span>`; g=t;
-    h+=`<a href="#a-${k}" title="${esc(AMT[k]?.bez||"")}">${k} ${esc(AMTKURZ[k])}</a>`});
-  h+=`<span class="sep" aria-hidden="true"></span><a href="#querbudgets" class="qbl" title="Querbudgets 99-1 bis 99-9 (keine Ämter)">Querbudgets</a>`;
-  h+=`<select class="amtwahl" aria-label="Amt wählen"><option value="">Amt wählen …</option>${Object.keys(AMTKURZ).sort().map(k=>`<option value="a-${k}">${k} ${esc(AMTKURZ[k])}</option>`).join("")}<option value="querbudgets">Querbudgets</option></select>`;
-  n.innerHTML=h;
+/* ---------- T11 Runde 3: Reiter in drei Stufen (Christian, 04.12.2026) ----------
+   Stufe 1: die zwei Teile. Stufe 2: Reiter des aktiven Teils. Beide bleiben beim Scrollen in der Kopfzeile.
+   Stufe 3 steht unter der Kopfzeile und scrollt mit weg. Zwei Arten, gleich dargestellt:
+   A Unterseiten (Teilhaushalte, Ämter nach Teilhaushalt, Querbudgets), B Sprungleiste zu den Abschnitten langer Seiten.
+   Auf dem Handy wird Stufe 3 zur Auswahlliste. Einträge höchstens zwei Wörter, voller Titel im Tooltip. */
+const NAV2={hh:[["start","Übersicht"],["gesamt","Gesamtplan"],["teilhaushalte","Teilhaushalte"],["aemter","Ämter"],["orte","Gemeinden"],["jahre","Jahresvergleich"],["aenderungen","Änderungen zum Entwurf"]],
+  aw:[["auswertungen","Alle Auswertungen"],["lage","Haushaltslage"],["schulden","Schulden & Rücklagen"],["leuna","Kreisumlage & Leuna"],["stellen","Personal"],["jugendhilfe","Jugendhilfe"],["aufgaben","Pflicht/freiwillig"],["freiwillig","Freiwillige Leistungen"]]};
+const THKURZ={"01":"Steuerung","02":"Innere Verwaltung","03":"Sicherheit","04":"Schulen","05":"Kultur","06":"Soziales","07":"Jugend","08":"Gesundheit","09":"Bauen/Umwelt","10":"Finanzen"};
+const QBKURZ={"99-1":"Personal","99-2":"Abschreibungen","99-3":"ILV","99-4":"Hochbau","99-5":"IT-Invest","99-6":"Fachliteratur","99-7":"Tiefbau","99-8":"IT-Miete","99-9":"Qualifizierung"};
+/* Sprungleisten: [Eintrag, Ziel] – Ziel ist eine id ("#…") oder ein Muster für die Abschnittsüberschrift (h2) */
+const SPRUNG={
+  aenderungen:[["Ergebnisplan","#ae-0"],["Investitionen","#ae-1"],["Finanzierung","#ae-2"]],
+  lage:[["Ausgleich","#A1"],["Kasse","#A2"],["Vorsicht","#A3"],["Investitionen","#A4"],["Treffsicherheit","#A5"]],
+  schulden:[["Widerspruch",/Widerspruch/],["Kredite",/^Kreditschulden/],["Verbindlichkeiten",/^Übersicht der Verbindlichkeiten/],["Rücklagen",/^Ordentliche Rücklage/],["Kasse",/^Finanzmittelbestand/],["Sondervermögen",/Sondervermögen/],["Offene Fragen",/^Offene Fragen/],["Hintergrund",/^Hintergrund/]],
+  leuna:[["Zeitleiste",/^Zeitleiste/],["Langfristreihe",/^Langfristreihe/],["Anstieg 2027",/woher die Veränderung/],["Rechenbeispiel",/^Rechenbeispiel/],["Nachrechnung",/^Nachrechnung/]],
+  stellen:[["Faktencheck",/^Faktencheck/],["Stellen",/^Stellen insgesamt/],["je Amt",/je Amt/],["Budget",/^Personalbudget/],["Änderungen 2027",/^Stellenänderungen/]],
+  jugendhilfe:[["Faktencheck",/^Faktencheck/],["Hilfearten",/^Hilfearten/],["Fälle/Kosten",/^Fallzahl/],["je Einwohner",/je Einwohner/],["Plausibilität",/^Plausibilität/],["Menge/Preis",/^Menge oder Preis/],["Befunde",/^Befunde/]],
+  aufgaben:[["Überblick",/^Zusammenfassung/],["A Fachaufgaben",/^A Fach/],["B Interne Dienste",/^B Interne/],["C Pflicht",/^C Pflicht/],["D Deckungsmittel",/^D Deckung/]],
+  freiwillig:[["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt/]]};
+let GRUPPE="hh", N3={};
+function navOben(h,bereich){
+  const g=NAV2.aw.some(x=>x[0]===bereich)?"aw":NAV2.hh.some(x=>x[0]===bereich)?"hh":null; if(g) GRUPPE=g;
+  const n=$("#navs"); if(!n) return;
+  document.querySelectorAll("#nav1 a").forEach(a=>{if((a.getAttribute("href")==="#start")===(GRUPPE==="hh"))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  n.innerHTML=`<nav class="n2" aria-label="${GRUPPE==="hh"?"Haushalt 2027":"Auswertungen"}">${NAV2[GRUPPE].map(([k,l])=>`<a href="#${k}"${k===bereich?' aria-current="page"':""}>${esc(l)}</a>`).join("")}</nav>`;
+  const a=n.querySelector('nav.n2 [aria-current]'), n2=n.querySelector("nav.n2");
+  if(a&&n2.scrollWidth>n2.clientWidth) n2.scrollLeft=Math.max(0,a.offsetLeft-n2.offsetLeft-24);
 }
-document.addEventListener("change",e=>{const s=e.target.closest("select.amtwahl"); if(s&&s.value) location.hash=s.value;});
+/* Stufe 3. Ämter: Teilhaushalte als Gruppen, der aktive Teilhaushalt ist aufgeklappt; Querbudgets als eigene Gruppe. */
+function nav3(h,bereich){
+  const n=$("#nav3"); if(!n) return;
+  N3={h,bereich};
+  if(bereich==="aemter"){
+    const m=h.match(/^a-(.+)$/), pr=h.match(/^p-(.+)$/);
+    let akt=m?m[1]:pr?(PROD_AMT[pr[1]]||[]).find(k=>!/^99/.test(k)):null;
+    if(h==="querbudgets") akt="99";
+    const th=pr&&P[pr[1]]?.th; // Produkt ohne Amtszuordnung: Teilhaushalt aufklappen, bei nur einem Amt dieses markieren
+    if(!akt&&th){const l=Object.keys(AMTKURZ).filter(k=>k.split("-")[0]===th); if(l.length===1) akt=l[0];}
+    N3.akt=akt; N3.offen=akt?(/^99/.test(akt)?"99":akt.split("-")[0]):th||null;
+  }
+  nav3Zeichnen();
+  if(SPRUNG[bereich]) requestAnimationFrame(()=>requestAnimationFrame(nav3Zeichnen)); // nach musterAnwenden()
+}
+function sprungZiele(){
+  const L=SPRUNG[N3.bereich]||[], h2=[...document.querySelectorAll("#app h2")];
+  return L.map(([l,z],i)=>{
+    let el=typeof z==="string"?document.getElementById(z.slice(1)):null;
+    if(!el&&typeof z!=="string"){const x=h2.find(e=>!e.closest("details")&&z.test(e.textContent.trim())); if(x){const sec=x.closest("section.block"); el=sec&&sec.querySelector("h2")===x?sec:x;}}
+    if(!el) return null; if(!el.id) el.id="s3-"+i;
+    const t=(el.querySelector?.("h2")||el).textContent.trim().replace(/\s+/g," ");
+    return {l,id:el.id,t:el.tagName==="TR"?l:t,el};
+  }).filter(Boolean).sort((a,b)=>a.el.compareDocumentPosition(b.el)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1);
+}
+function nav3Zeichnen(){
+  const n=$("#nav3"); if(!n) return; const {h,bereich}=N3; let inner="",opt="",lbl="";
+  const a=(href,l,t,akt)=>`<a href="${href}" title="${esc(t||l)}"${akt?' aria-current="page"':""}>${esc(l)}</a>`;
+  if(bereich==="teilhaushalte"){
+    lbl="Teilhaushalt";
+    Object.keys(THKURZ).sort().forEach(k=>{inner+=a("#t-"+k,k+" "+THKURZ[k],TH[k]?.bez,h==="t-"+k); opt+=`<option value="#t-${k}"${h==="t-"+k?" selected":""}>${k} ${esc(THKURZ[k])}</option>`});
+  } else if(bereich==="aemter"){
+    lbl="Ämter";
+    const amts=Object.keys(AMTKURZ).sort(), gr=[...Object.keys(THKURZ).sort(),"99"];
+    gr.forEach(t=>{
+      const name=t==="99"?"Querbudgets":THKURZ[t], liste=t==="99"?Object.keys(QBKURZ):amts.filter(k=>k.split("-")[0]===t);
+      const kurz=k=>t==="99"?QBKURZ[k]:(k.includes("-")?k+" ":"")+AMTKURZ[k], ziel=k=>"#a-"+k;
+      const aktiv=k=>N3.akt===k;
+      if(t===N3.offen) inner+=`<span class="grp"><button type="button" class="th" data-th="${t}" aria-expanded="true" title="${esc(t==="99"?"Querbudgets 99-1 bis 99-9 (keine Ämter)":"Teilhaushalt "+t+" "+(TH[t]?.bez||""))}">${t==="99"?"Querbudgets":t+" "+esc(name)}</button>${t==="99"?a("#querbudgets","alle",`Alle Querbudgets`,h==="querbudgets"):""}${liste.map(k=>a(ziel(k),kurz(k),(AMT[k]?.bez||""),aktiv(k))).join("")}</span>`;
+      else inner+=`<button type="button" class="th${t==="99"?" qb":""}" data-th="${t}" aria-expanded="false" title="${esc(t==="99"?"Querbudgets":"Teilhaushalt "+t+" "+(TH[t]?.bez||""))}">${t==="99"?"Querbudgets":N3.offen?t:t+" "+esc(name)}</button>`;
+      opt+=`<optgroup label="${t==="99"?"Querbudgets":t+" "+esc(name)}">${t==="99"?`<option value="#querbudgets"${h==="querbudgets"?" selected":""}>Alle Querbudgets</option>`:""}${liste.map(k=>`<option value="${ziel(k)}"${N3.akt===k?" selected":""}>${esc(kurz(k))}</option>`).join("")}</optgroup>`;
+    });
+    if(!N3.akt&&h!=="querbudgets") opt=`<option value="" selected>Amt wählen …</option>`+opt;
+  } else if(SPRUNG[bereich]){
+    lbl="Abschnitte"; const z=sprungZiele();
+    z.forEach(x=>{inner+=`<a href="#${bereich}" data-s3="${x.id}" title="${esc(x.t)}">${esc(x.l)}</a>`; opt+=`<option value="@${x.id}">${esc(x.l)}</option>`});
+    if(z.length<2){inner="";} else opt=`<option value="" selected>Zu Abschnitt springen …</option>`+opt;
+  }
+  n.innerHTML=inner?`<div class="wrap"><span class="lbl">${lbl}</span>${inner}<select aria-label="${lbl}">${opt}</select></div>`:"";
+}
+function zuAbschnitt(id){const el=document.getElementById(id); if(!el) return; const k=document.querySelector("header.top");
+  el.style.scrollMarginTop=(getComputedStyle(k).position==="sticky"?k.offsetHeight+10:10)+"px"; el.scrollIntoView({block:"start"});}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("#nav3 button.th"); if(b){N3.offen=N3.offen===b.dataset.th?null:b.dataset.th; nav3Zeichnen(); const f=document.querySelector(`#nav3 button.th[data-th="${b.dataset.th}"]`); if(f) f.focus(); return;}
+  const s=e.target.closest("#nav3 a[data-s3]"); if(s){e.preventDefault(); zuAbschnitt(s.dataset.s3);}
+});
+document.addEventListener("change",e=>{const s=e.target.closest("#nav3 select"); if(!s||!s.value) return;
+  if(s.value[0]==="@"){zuAbschnitt(s.value.slice(1)); s.value="";} else location.hash=s.value;});
 function vQuerbudgets(offen){
   const Q=Object.values(AMT).filter(a=>a.art==="Querbudget");
   return `<div><p class="eyebrow">Haushalt 2027 · Ämter</p><h1>Querbudgets</h1>
@@ -1007,7 +1111,7 @@ function vAenderungen(){
   <div class="m-kern"><h3>Auf einen Blick</h3><p>Die Verwaltung hat ${d.length} Positionen gegenüber dem Entwurf geändert, ${nE} davon im Ergebnisplan. Dort ändern sich die Erträge um ${vz(dE)} Mio. EUR und die Aufwendungen um ${vz(dA)} Mio. EUR; das Jahresergebnis ändert sich damit um ${vz(dE-dA)} Mio. EUR ${KZ("R")}${(()=>{const z=det.find(x=>x.typ!=="Detail"&&x.txt==="Ergebnisplan");return z?`, von ${mio(z.alt)} Mio. EUR im Entwurf auf ${mio(z.neu)} Mio. EUR (${beleg("HH2027_ANL2",z.s)})`:""})()}. Im Investitionsplan ändern sich die Auszahlungen um ${vz(dI)} Mio. EUR und die Einzahlungen um ${vz(dIe)} Mio. EUR ${KZ("R")}.</p></div>
   ${graf?`<div class="m-graf">${graf}</div>`:""}</section>
   <section class="block"><h2>Alle Änderungen</h2><div class="tbl"><table><tr><th>Position</th><th>Entwurf</th><th>Plan neu</th><th>Differenz</th><th>Beleg</th></tr>
-  ${det.map(a=>`<tr class="${a.typ!=="Detail"?"sum":""}"><td>${a.typ==="Detail"?`<span class="k">${esc(a.pr||"")} ${esc(a.kto||"")}</span> `:""}${esc(a.txt||a.teil||a.ab)}${a.pr&&P[a.pr]?` · <a href="#p-${a.pr}">${esc(P[a.pr].bez)}</a>`:""}</td>${num(a.alt)}${num(a.neu)}${num(a.diff)}<td class="src">${beleg("HH2027_ANL2",a.s)}</td></tr>`).join("")}
+  ${det.map((a,i)=>`<tr${i===0||det[i-1].ab!==a.ab?` id="ae-${[...new Set(det.map(x=>x.ab))].indexOf(a.ab)}"`:""} class="${a.typ!=="Detail"?"sum":""}"><td>${a.typ==="Detail"?`<span class="k">${esc(a.pr||"")} ${esc(a.kto||"")}</span> `:""}${esc(a.txt||a.teil||a.ab)}${a.pr&&P[a.pr]?` · <a href="#p-${a.pr}">${esc(P[a.pr].bez)}</a>`:""}</td>${num(a.alt)}${num(a.neu)}${num(a.diff)}<td class="src">${beleg("HH2027_ANL2",a.s)}</td></tr>`).join("")}
   </table></div></section>`;
 }
 function vJahre(){
@@ -1775,10 +1879,9 @@ document.addEventListener("change",e=>{
 function route(){
   if(!D) return;
   const h=decodeURIComponent(location.hash.slice(1));
-  const bereich=h===""?"start":/^p-|^k-|^s-|^b-/.test(h)?"":/^a-|^querbudgets$/.test(h)?"aemter":/^t-/.test(h)?"teilhaushalte":/^lage~/.test(h)?"lage":h;
-  amtNav(); const an=$("#amtnav"), h2=/^a-99-/.test(h)?"querbudgets":h; if(an){an.classList.toggle("offen",bereich==="aemter"); const sel=an.querySelector("select"); if(sel) sel.value=[...sel.options].some(o=>o.value===h2)?h2:"";}
+  const bereich=h===""?"start":/^p-/.test(h)?"aemter":/^k-|^s-|^b-/.test(h)?"":/^a-|^querbudgets$/.test(h)?"aemter":/^t-/.test(h)?"teilhaushalte":/^lage~/.test(h)?"lage":h;
   AKT=/^(p|a|t|k|s|b)-/.test(h)?"":bereich;
-  document.querySelectorAll("nav.quick a").forEach(a=>{const r=a.getAttribute("href");if(r==="#"+bereich&&!a.closest("#amtnav")||a.closest("#amtnav")&&r==="#"+h2)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  navOben(h,bereich);
   let html;
   const m=h.match(/^(p|a|t|k)-(.+)$/), s=h.match(/^s-(\d+)-(\d+)$/), q=h.match(/^q-(.+)$/);
   const bb=h.match(/^b-([^~]+)(?:~(.+))?$/);
@@ -1804,6 +1907,7 @@ function route(){
   else if(lastQuery.trim()) html=vSuche(lastQuery);
   else html=vStart();
   $("#app").innerHTML=html+`<footer>Quelle: Haushaltsplan 2027 des Landkreises Saalekreis, Beschlussvorlage BV 062/2026 mit Anlagen (Ratsinfo). Werte wie gedruckt; „Beleg“ führt zur Seite. Datenversion ${DV}.${/class="spark/.test(html)?`<div class="legende" aria-label="Legende der Verlaufskurven"><b>Kurven:</b> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--gut)" stroke-width="1.6"/></svg>Trend 2027 bis 2030 günstig</span> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--schlecht)" stroke-width="1.6" stroke-dasharray="3 2"/></svg>Trend ungünstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--gut)"/></svg>Plan 2027 günstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--surface)" stroke="var(--schlecht)" stroke-width="1.8"/></svg>Plan 2027 ungünstig</span> <span>grau: neutral (unter 1 % Änderung; Kredite/Tilgung)</span> <span>„Günstig“ aus Sicht des Kreishaushalts: weniger Aufwand/Auszahlung, mehr Ertrag/Einzahlung. Plan 2027 wird mit Ansatz 2026 verglichen; bei Salden des Gesamtplans zählt das Vorzeichen (Fehlbetrag = ungünstig), bei Produkten und Ämtern die Veränderung des Zuschussbedarfs.</span></div>`:""}<p>Über die Daten: <a href="#pruefung">Prüfungen der Datenbasis</a></p></footer>`;
+  nav3(h,bereich);
 }
 document.addEventListener("click",e=>{
   const t=e.target.closest(".tog");

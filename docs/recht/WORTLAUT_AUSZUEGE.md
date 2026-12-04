@@ -531,3 +531,138 @@ Quelle: `gesetze-im-internet.de/gg/art_84.html`, `art_104a.html`.
   Arbeitsuchende wird das Gesetz im Auftrage des Bundes ausgeführt, wenn der Bund drei Viertel der Ausgaben oder mehr trägt.“
 - Art. 104a Abs. 5 Satz 1: „Der Bund und die Länder tragen die bei ihren Behörden entstehenden Verwaltungsausgaben und haften im
   Verhältnis zueinander für eine ordnungsmäßige Verwaltung.“
+
+
+---
+
+# Musikschulen (Nachtrag 04.12.2026, R-Q49 bis R-Q56, Anlass T14)
+Text in „…“ ist Wortlaut, sonst sinngemäße Zusammenfassung. Landesrecht und OVG über Christians Browser (landesrecht.sachsen-anhalt.de), BSG über bsg.bund.de.
+
+---
+
+## R-Q49 · SGB IV § 7 Abs. 1 und § 127
+Quelle: `gesetze-im-internet.de/sgb_4/__7.html`, `__127.html`, abgerufen 04.12.2026. § 127 i. d. F. Art. 3 des Dreizehnten Gesetzes zur
+Änderung des SGB II und anderer Gesetze v. 16.04.2026, BGBl. 2026 I Nr. 107, m. W. v. 23.04.2026 (Fundstelle laut buzer.de ◐).
+
+**§ 7 Abs. 1:** „Beschäftigung ist die nichtselbständige Arbeit, insbesondere in einem Arbeitsverhältnis. Anhaltspunkte für eine
+Beschäftigung sind eine Tätigkeit nach Weisungen und eine Eingliederung in die Arbeitsorganisation des Weisungsgebers.“
+
+**§ 127 Abs. 1:** „Stellt ein Versicherungsträger in einem Verfahren zur Feststellung des Erwerbsstatus nach § 7a oder im Rahmen der
+Feststellung der Versicherungspflicht und Beitragshöhe in der Kranken-, Pflege- und Rentenversicherung sowie nach dem Recht der
+Arbeitsförderung nach § 28h Absatz 2 oder § 28p Absatz 1 Satz 5 fest, dass bei einer Lehrtätigkeit eine Beschäftigung vorliegt, so tritt
+Versicherungspflicht aufgrund dieser Beschäftigung erst ab dem 1. Januar 2028 ein, wenn 1. die Vertragsparteien bei Vertragsschluss
+übereinstimmend von einer selbständigen Tätigkeit ausgegangen sind und 2. die Person, die die Lehrtätigkeit ausübt, zustimmt. Sofern keine
+solche Feststellung vorliegt und die Vertragsparteien bei Vertragsschluss übereinstimmend von einer selbständigen Tätigkeit ausgegangen
+sind und die Person, die die Lehrtätigkeit ausübt, gegenüber dem Vertragspartner zustimmt, tritt bis zum 31. Dezember 2027 keine
+Versicherungs- und Beitragspflicht aufgrund einer Beschäftigung ein.“
+
+**§ 127 Abs. 2 Satz 1:** „Sofern die Voraussetzungen des Absatzes 1 erfüllt sind, gelten ab dem 1. März 2025 bis zum 31. Dezember 2027
+die betroffenen Personen als Selbständige im Sinne der Regelungen zur Versicherungs- und Beitragspflicht für selbständig tätige Lehrer
+nach dem Sechsten Buch.“
+
+---
+
+## R-Q50 · BSG, Urt. v. 28.06.2022 – B 12 R 3/20 R
+Quelle: `bsg.bund.de/SharedDocs/Entscheidungen/DE/2022/2022_06_28_B_12_R_03_20_R.html`, abgerufen 04.12.2026 (aus der Cloud 403; über Browser).
+
+Leitsätze: „1. Die Versicherungspflicht von Lehrkräften einer Musikschule aufgrund abhängiger Beschäftigung ist nicht deshalb von vornherein
+ausgeschlossen, weil die Beteiligten erkennbar eine selbstständige Tätigkeit vereinbaren wollten. 2. Wird eine Dienstleistung von der
+Eingliederung in die Ordnung eines fremden Betriebs geprägt, sprechen Rahmenvorgaben, die Freiheiten zur zeitlichen, örtlichen und
+inhaltlichen Gestaltung einräumen, erst dann für eine selbstständige Tätigkeit, wenn bei der Dienstleistung eine Weisungsfreiheit
+vorhanden ist, die sie insgesamt als eine unternehmerische kennzeichnet.“
+
+Tenor (Beginn): Auf die Revision der Beigeladenen zu 1. wird das Urteil des LSG Baden-Württemberg vom 17.09.2019 aufgehoben, soweit das
+Nichtbestehen von Versicherungspflicht festgestellt wurde.
+
+---
+
+## R-Q51 · Verordnung zur Förderung der Musikschulen v. 19.03.2013 (GVBl. LSA 2013, 130)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000044E2`, abgerufen 04.12.2026. In Kraft mit Wirkung vom 01.01.2013 (§ 4).
+
+- § 2 Abs. 4: „An der Musikschule müssen mindestens 120 Wochenstunden zu je 45 Minuten erteilt werden. Der Träger soll dafür Sorge tragen, dass der überwiegende Anteil der Wochenstunden durch festangestellte Lehrkräfte geleistet wird.“
+
+---
+
+## R-Q52 · OVG LSA, Urt. v. 24.11.2022 – 1 L 124/19
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/NJRE001524057`, abgerufen 04.12.2026. Parallelverfahren 1 L 125/19, 1 L 126/19.
+
+Leitsätze: „1. § 5 Abs. 2 MSG (juris: MusSchulFöG ST) berechtigt den VOgeber nicht zu einer Regelung bzgl. der Festanstellung der
+Lehrkräfte; die Festanstellung ist kein Merkmal der Qualifizierung der Lehrkräfte.(Rn.45) 2. § 2 Abs. 4 S. 2 MusikschulVO (juris:
+MusSchulFöV ST 2013) findet auch in § 4 Abs. 5 MSG (juris: MusSchulFöG ST) keine geeignete Ermächtigungsgrundlage.(Rn.50) 3. Ein
+‚planmäßiger Unterricht' i. S. d. § 5 Abs. 1 MSG (juris: MusSchulFöG ST) setzt keine für die Notwendigkeit eines Beschäftigungsverhältnisses
+sprechende, eine unselbstständige Tätigkeit kennzeichnende Weisungsunterworfenheit (eines Teils) der Lehrkräfte der Musikschule unter ihr
+Direktionsrecht voraus.(Rn.53)“
+
+Verfahrensgang: vorgehend VG Halle (Saale), Urt. v. 01.08.2019 – 3 A 84/18 HAL. Tenor: Die Berufung des Beklagten (Land) wird zurückgewiesen.
+
+---
+
+## R-Q53 · Musikschulrichtlinie Sachsen-Anhalt, Erl. StK v. 01.02.2024 – StK-62-57001
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/VVST-VVST000013277`, abgerufen 04.12.2026. Dokumentkopf: Fundstelle MBl. LSA 2024, 192;
+gültig ab 19.03.2024, **gültig bis 30.06.2027**.
+
+- Nr. 4.1: Zuwendungen können Träger von Musikschulen im Sinne von § 1 MSG erhalten, die überdies im Sinne von § 52 AO als gemeinnützige
+  Einrichtungen anerkannt sind.
+- Nr. 5.1: „Die Zuwendung wird im Rahmen der Projektförderung als nicht rückzahlbarer Zuschuss gewährt. Das Land kann bis zu 50 v. H. des
+  gesamten Unterrichtsvolumens einer Musikschule fördern. Der Nachweis erfolgt über die Jahreswochenstunden. Die Jahreswochenstunden werden
+  mit 45 Minuten pro Woche festgesetzt.“
+- Nr. 5.2: „Die Zuwendung erfolgt im Wege der Festbetragsfinanzierung.“
+- Nr. 5.3.1: Begabtenförderung; studienvorbereitende Ausbildung zwei Jahreswochenstunden Einzelunterricht je Schüler „mit insgesamt bis zu
+  90 Euro“; leistungsorientierter Einzelunterricht eine Jahreswochenstunde je Schüler „bis zu 25 Euro“.
+
+---
+
+## R-Q54 · Richtlinie zur Förderung der Zusammenhangstätigkeiten von festangestellten Lehrkräften an Musikschulen, Erl. StK v. 26.09.2022 – StK-62-57300
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/VVST-VVST000012554`, abgerufen 04.12.2026. Dokumentkopf: Fundstelle MBl. LSA 2022, 525;
+gültig ab 15.10.2022, **gültig bis 31.05.2027**.
+
+- Nr. 4.2 (sinngemäß; Satzbeginn nicht erfasst): Zuwendungen können Musikschulen oder deren Träger erhalten, „bei denen mindestens 50 v. H.
+  der Gesamtjahreswochenstunden durch festangestellte Lehrkräfte unterrichtet werden“.
+- Nr. 4.3: „Musikschulen in öffentlicher Trägerschaft müssen die festangestellten Lehrkräfte nach dem Tarifvertrag für den öffentlichen
+  Dienst (TVöD) beschäftigen. Musikschulen in privater Trägerschaft müssen die festangestellten Lehrkräfte in Anlehnung an den Tarifvertrag
+  für den öffentlichen Dienst beschäftigen.“
+- Nr. 4.4: „Die Zuwendung dient nicht dem Ersatz des Trägerzuschusses. Die Höhe des Trägerzuschusses darf nicht niedriger als die jeweilige
+  Höhe des Finanzjahres 2021 sein.“
+- Nr. 5.4: „Die Bemessung erfolgt über die Zusammenhangstätigkeiten festangestellter Lehrkräfte in Zeitstunden je 60 Minuten. Die
+  Zusammenhangstätigkeiten leiten sich aus den Jahreswochenstunden festangestellter Lehrkräfte ab, deren Anteil über 50 v. H. der
+  Gesamtjahreswochenstunden einer Musikschule liegt. Der zeitliche Umfang der nach dieser Richtlinie förderfähigen Zusammenhangstätigkeiten
+  ist die Unterrichtszeit pro Woche multipliziert mit dem Faktor 0,733. Die Zuwendungshöhe für eine zu fördernde Zeitstunde je 60 Minuten
+  Zusammenhangstätigkeit beträgt bis zu 1 600 Euro pro Jahr.“
+
+Nachfolgeregelungen zu R-Q53 und R-Q54: im Portal am 04.12.2026 nicht gefunden (Suche „Richtlinie Musikschulen“).
+
+---
+
+## R-Q55 · Kulturfördergesetz LSA (KulturFöG LSA) v. 17.06.2026 (GVBl. LSA 2026, 304)
+Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000040E5`, abgerufen 04.12.2026. Gültig ab 01.07.2026.
+
+- § 1 Abs. 3: „Die Kommunen im Sinne des Artikels 87 Abs. 1 der Verfassung des Landes Sachsen-Anhalt nehmen die Aufgaben der Kulturförderung
+  im Rahmen ihrer Selbstverwaltung in eigener Verantwortung wahr. Bei der Wahrnehmung der Aufgabe der Kulturförderung ergänzen sich Land und
+  Kommunen im Sinne des Artikels 87 Abs. 1 der Verfassung des Landes Sachsen-Anhalt und beziehen hierbei die freien Träger der Kultur mit ein.“
+- § 1 Abs. 4 Satz 1–2: „Spezialgesetzliche Regelungen zur Förderung von Kunst und Kultur gehen diesem Gesetz vor. Das schließt eine
+  ergänzende Förderung auf Grundlage dieses Gesetzes nicht aus.“
+- § 14 Abs. 2 (Auszug): „Zur Erhaltung und Entwicklung der Musiklandschaft fördert das Land insbesondere Musikschaffende, musikalische
+  Bildungseinrichtungen, Projekte und Veranstaltungen, wie zum Beispiel: … 2. die strukturelle Verbesserung der Arbeitsbedingungen von
+  Musikschulen und musikalischen Bildungsprogrammen, …“
+- § 14 Abs. 3: „Die Förderung der Musikschulen richtet sich nach dem Gesetz zur Förderung und Anerkennung von Musikschulen im Land
+  Sachsen-Anhalt.“
+
+---
+
+## R-Q56 · TzBfG § 14 Abs. 1 und 2
+Quelle: `gesetze-im-internet.de/tzbfg/__14.html`, abgerufen 04.12.2026.
+
+**Abs. 1:** „Die Befristung eines Arbeitsvertrages ist zulässig, wenn sie durch einen sachlichen Grund gerechtfertigt ist. Ein sachlicher
+Grund liegt insbesondere vor, wenn 1. der betriebliche Bedarf an der Arbeitsleistung nur vorübergehend besteht, 2. die Befristung im
+Anschluss an eine Ausbildung oder ein Studium erfolgt, um den Übergang des Arbeitnehmers in eine Anschlussbeschäftigung zu erleichtern,
+3. der Arbeitnehmer zur Vertretung eines anderen Arbeitnehmers beschäftigt wird, 4. die Eigenart der Arbeitsleistung die Befristung
+rechtfertigt, 5. die Befristung zur Erprobung erfolgt, 6. in der Person des Arbeitnehmers liegende Gründe die Befristung rechtfertigen,
+7. der Arbeitnehmer aus Haushaltsmitteln vergütet wird, die haushaltsrechtlich für eine befristete Beschäftigung bestimmt sind, und er
+entsprechend beschäftigt wird oder 8. die Befristung auf einem gerichtlichen Vergleich beruht.“
+
+**Abs. 2:** „Die kalendermäßige Befristung eines Arbeitsvertrages ohne Vorliegen eines sachlichen Grundes ist bis zur Dauer von zwei Jahren
+zulässig; bis zu dieser Gesamtdauer von zwei Jahren ist auch die höchstens dreimalige Verlängerung eines kalendermäßig befristeten
+Arbeitsvertrages zulässig. Eine Befristung nach Satz 1 ist nicht zulässig, wenn mit demselben Arbeitgeber bereits zuvor ein befristetes
+oder unbefristetes Arbeitsverhältnis bestanden hat. Durch Tarifvertrag kann die Anzahl der Verlängerungen oder die Höchstdauer der
+Befristung abweichend von Satz 1 festgelegt werden. Im Geltungsbereich eines solchen Tarifvertrages können nicht tarifgebundene Arbeitgeber
+und Arbeitnehmer die Anwendung der tariflichen Regelungen vereinbaren.“

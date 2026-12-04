@@ -20,7 +20,7 @@ klarsten zeigt (Christian, 04.12.2026: „aussagekräftig und auf den entscheide
 | 1.6 | Auswertungen: **keine** offene Tabelle; Teilabschnitte mit eigener Einführung, Tabellen eingeklappt. | ✓M |
 | 1.7 | Eingeklapptes heißt immer **„Weitere Details“**: als Präfix im Aufklapper oder als Block „Weitere Details“ am Seitenende. | ✓M |
 | 1.8 | Viele Teilabschnitte mit nur einer Tabelle werden zu Gruppen zusammengefasst (`AW[..].gruppen`). | Sicht |
-| 1.9 | Reiter in drei Stufen: Stufe 1 die zwei Teile, Stufe 2 die Reiter des aktiven Teils (beide in der Kopfzeile, bleiben beim Scrollen). Stufe 3 unter der Kopfzeile, scrollt mit weg: Unterseiten (Teilhaushalte, Ämter, Querbudgets) oder Sprungleiste ab vier Abschnitten. Einträge höchstens zwei Wörter, voller Titel im Tooltip, aktiver Eintrag markiert, auf dem Handy Auswahlliste. Neue Seite: Eintrag in `NAV2`, bei langen Seiten Sprungziele in `SPRUNG`. Kopfzeile auf dem Tablet höchstens 130 px. | ✓M |
+| 1.9 | Reiter in drei Stufen: Stufe 1 die zwei Teile, Stufe 2 die Reiter des aktiven Teils (beide in der Kopfzeile; ab Tablet bleiben sie beim Scrollen stehen, auf dem Handy scrollt die Kopfzeile bewusst mit, damit mehr Platz für den Inhalt bleibt). Stufe 3 unter der Kopfzeile, scrollt mit weg: Unterseiten (Teilhaushalte, Ämter, Querbudgets) oder Sprungleiste ab vier Abschnitten. Einträge höchstens zwei Wörter, voller Titel im Tooltip, aktiver Eintrag markiert, auf dem Handy Auswahlliste. Neue Seite: Eintrag in `NAV2`, bei langen Seiten Sprungziele in `SPRUNG`. Kopfzeile auf dem Tablet höchstens 130 px. | ✓M |
 
 ## 2 Begriffe
 

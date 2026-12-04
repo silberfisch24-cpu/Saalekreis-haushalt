@@ -134,6 +134,10 @@ table.wrapth th{white-space:normal;vertical-align:bottom;min-width:70px}
 footer{font-size:12px;color:var(--muted)}
 @media (max-width:560px){h1{font-size:22px}.brand span{display:none}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.bt .mdh{font-family:var(--f-head);text-transform:none;letter-spacing:0;color:var(--fg);margin:22px 0 8px;scroll-margin-top:140px}
+.bt h2.mdh{font-size:20px}.bt h3.mdh{font-size:18px}.bt h4.mdh{font-size:15.5px}.bt h5.mdh,.bt h6.mdh{font-size:14.5px}
+.bt img{display:block;max-width:min(100%,820px)}.mdq{margin:8px 0;padding:6px 12px;border-left:3px solid var(--line);color:var(--muted)}
+.mdpre{background:var(--sunken);padding:8px 10px;border-radius:4px;overflow:auto;font-size:12.5px}
 </style>
 
 <header class="top">
@@ -160,7 +164,20 @@ footer{font-size:12px;color:var(--muted)}
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-03-2300"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-04-0600"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
+let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
+const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub
+function berPfad(p){ // vorhandener Bericht zu einem Pfad, sonst null; eindeutiger Dateiende-Treffer als Rückfall
+  const L=D?.berichte_pfade||[]; if(L.includes(p)) return p;
+  const k=L.filter(x=>x.endsWith("/"+p.replace(/^(\.\.\/)+/,"")));return k.length===1?k[0]:null;
+}
+function repoPfad(u,basis){ // Link → [Pfad im Repo, Anker] oder null (fremde Seite)
+  let m=u.match(/^https:\/\/github\.com\/silberfisch24-cpu\/Saalekreis-haushalt\/(?:blob|tree)\/main\/([^#?]+)(?:#(.*))?$/i);
+  if(m) return [decodeURIComponent(m[1]),m[2]||""];
+  if(/^[a-z]+:/i.test(u)||u.startsWith("#")) return null;
+  try{const x=new URL(u,"https://repo.invalid/"+basis);return [decodeURIComponent(x.pathname.slice(1)),decodeURIComponent(x.hash.slice(1))]}catch(e){return null}
+}
 let D=null, SEITEN=null, U=1000;  // Standard T€ (Vorgabe Christian 03.12.2026)
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -447,12 +464,12 @@ function zrLang(){ // T4 #111: Stellen und Personalbudget 2018–2027
   const AJ=[2019,2020,2021,2023,2024,2025,2026,2027];
   const am=L.amt.map(r=>`<tr><td><a href="#a-${esc(r.amt_kz)}">${esc(r.amt_kz)}</a> ${esc(r.amt)}</td>${AJ.map(j=>`<td class="n">${f(r["soll_"+j])}</td>`).join("")}${[2019,2020,2023,2024,2025,2026].map(j=>`<td class="n">${r["einst_quote_"+j+"_proz"]==null?"–":f(r["einst_quote_"+j+"_proz"])}</td>`).join("")}${[2023,2024,2025].map(j=>`<td class="n">${r["einst_ergebnis_je_besetzte_stelle_"+j]==null?"–":(+r["einst_ergebnis_je_besetzte_stelle_"+j]).toLocaleString("de-DE")+" €"}</td>`).join("")}${[2024,2025,2026,2027].map(j=>`<td class="n">${r["einst_ansatz_je_soll_stelle_"+j]==null?"–":(+r["einst_ansatz_je_soll_stelle_"+j]).toLocaleString("de-DE")+" €"}</td>`).join("")}</tr>`).join("");
   return `<section class="block"><h2>Stellen langfristig 2018–2027</h2><div class="tbl"><table class="wrapth"><tr><th>Haushaltsjahr</th>${sp.map(([,l])=>`<th>${l}</th>`).join("")}<th>Belege</th></tr>${g}</table></div>
-  <p class="hint">Stellenübersicht der Vorberichte, je Wert der jüngste Plan, der das Jahr ausweist (Beleg beim Überfahren). Ältere Jahre stammen aus Textfassungen früherer Pläne (Zeilenangabe „Z.“), weil die PDFs nicht im Projekt liegen. Auswertung T4, <a href="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md" target="_blank" rel="noopener">Bericht ↗</a>.</p></section>
+  <p class="hint">Stellenübersicht der Vorberichte, je Wert der jüngste Plan, der das Jahr ausweist (Beleg beim Überfahren). Ältere Jahre stammen aus Textfassungen früherer Pläne (Zeilenangabe „Z.“), weil die PDFs nicht im Projekt liegen. Auswertung T4, <a href="${BER("analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md")}">Bericht lesen</a>.</p></section>
   <section class="block"><h2>Personalbudget: Plan und Ergebnis 2019–2027</h2><div class="tbl"><table><tr><th style="text-align:left">Art</th>${BJ.map(j=>`<th>${j}</th>`).join("")}</tr>${bz}</table></div>
   <p class="hint">Budget 99-1 (Personalaufwand) bzw. Zeile 10 des Gesamtergebnisplans, wie in der Quelle bezeichnet. Ausschöpfung und Unterschreitung sind Rechnungen von T4.</p>
   <h3 style="font-size:14px;margin:12px 0 6px">Personalaufwand (Zeile 10) in der Finanzplanung der Pläne</h3><div class="tbl"><table><tr><th style="text-align:left">Plan</th>${FJ.map(j=>`<th>${j}</th>`).join("")}</tr>${fw}</table></div>
   <h3 style="font-size:14px;margin:12px 0 6px">Deckt der Ansatz das Soll? ${T}</h3><div class="tbl"><table class="wrapth"><tr><th>Jahr</th><th>Ansatz Zeile 10</th><th>Ergebnis Zeile 10</th><th>Soll-Stellen</th><th>besetzt 30.06.</th><th>Ansatz je Soll-Stelle</th><th>Ergebnis je besetzter Stelle</th><th>Deckung Soll</th></tr>${dk}</table></div>
-  <p class="hint">Basis: Gesamtergebnisplan Zeile 10 (mit Konto 502100) und Stellen aus HH2027_T1 S. 38. Abgleich mit den Tarifsteigerungen TVöD 2023/2025 im <a href="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md#61-personalaufwand-je-stelle-und-abgleich-mit-den-tarifsteigerungen" target="_blank" rel="noopener">Bericht T4, Abschnitt 6.1 ↗</a>.</p></section>
+  <p class="hint">Basis: Gesamtergebnisplan Zeile 10 (mit Konto 502100) und Stellen aus HH2027_T1 S. 38. Abgleich mit den Tarifsteigerungen TVöD 2023/2025 im <a href="${BER("analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md","61-personalaufwand-je-stelle-und-abgleich-mit-den-tarifsteigerungen")}">Bericht T4, Abschnitt 6.1</a>.</p></section>
   <section class="block"><details><summary>Soll-Stellen, Besetzungsquote und Personalaufwand je Stelle je Amt 2019–2027 ${T}</summary><div class="tbl"><table class="wrapth"><tr><th>Amt</th>${AJ.map(j=>`<th>Soll ${j}</th>`).join("")}${[2019,2020,2023,2024,2025,2026].map(j=>`<th>Quote ${j} %</th>`).join("")}${[2023,2024,2025].map(j=>`<th>Ergebnis je besetzter Stelle ${j}</th>`).join("")}${[2024,2025,2026,2027].map(j=>`<th>Ansatz je Soll-Stelle ${j}</th>`).join("")}</tr>${am}</table></div>
   <p class="hint">Soll aus den Teilstellenplänen, Quote = Besetzung ÷ Soll des Bezugsjahres; Aufwand je Stelle = Personalaufwand der Produkte des Amts ohne Konto 502100 ÷ besetzte bzw. Soll-Stellen (Rechnungen T4, Abschnitt 6.1). 2022 liegt nicht je Amt vor.</p></details></section>`;
 }
@@ -727,7 +744,7 @@ function jugendPlausi(){ // T3: Plausibilisierung Aufwand je Fall (Normierung), 
   const bad=e=>/^plausibel/.test(e)?`<span class="badge ok">${esc(e)}</span>`:`<span class="badge warn">${esc(e)}</span>`;
   return `<section class="block"><h2>Plausibilität: Aufwand je Fall 2016, 2020 und 2025 ${T3}</h2><div class="tbl"><table class="wrapth"><tr><th style="text-align:left">Hilfeart</th><th>Fälle 2016</th><th>Fälle 2020</th><th>Fälle 2025</th><th>je Fall 2016</th><th>je Fall 2020</th><th>je Fall 2025</th><th>je Fall und Jahr 2025</th><th>Ansatz je Fall 2027</th><th>Anstieg je Jahr 2016–2020 [R]</th><th>Anstieg je Jahr 2020–2025 [R]</th><th style="text-align:left">Einstufung</th><th>Belege</th></tr>
   ${P.map(r=>`<tr><td>${esc(r.hilfeart)}<div class="snip">je ${esc(r.einheit)}</div>${r.befunde?`<div class="snip" style="white-space:normal">${esc(r.befunde)}</div>`:""}</td><td class="n">${n1(r.faelle_2016)}</td><td class="n">${n1(r.faelle_2020)}</td><td class="n">${n1(r.faelle_2025)}</td><td class="n">${e0(r.je_fall_2016)}</td><td class="n">${e0(r.je_fall_2020)}</td><td class="n">${e0(r.je_fall_2025)}</td><td class="n">${e0(r.je_fall_jahr_2025)}</td><td class="n">${e0(r.ansatz_je_fall_2027)}</td><td class="n">${pz(r.cagr_2016_2020)}</td><td class="n">${pz(r.cagr_2020_2025)}</td><td>${bad(r.einstufung)}</td><td class="src">${[r.beleg_2016,r.beleg_2020,r.beleg_2025].filter(Boolean).map(belT).join("<br>")}</td></tr>`).join("")}</table></div>
-  <p class="hint">Aufwand je Fall = Aufwand ÷ Fälle (Rechnung T3); Anstieg je Jahr = durchschnittliche jährliche Veränderung des Aufwands je Fall. Einstufung durch T3 nach den Prüfregeln P1–P5: P1 Kleinzahl (im Mittel unter 20 Fälle im Jahr, Wert je Fall wird nicht bewertet), P2 gegenläufiger Sprung (je Fall über 15 % und Fälle über 10 % in die Gegenrichtung), P3 Rangfolge stationär vor Pflege und ambulant, P4 Stetigkeit (Anstieg 2020–2025 mehr als doppelt so hoch wie der Mittelwert aller zehn Hilfearten), P5 Planbezug (Ansatz 2027 je Fall mehr als 15 % je Jahr über Ist 2025). <a href="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/jugendhilfe/TABELLEN_NORMIERUNG.md" target="_blank" rel="noopener">Tabellen und Regeln T3 ↗</a></p></section>`;
+  <p class="hint">Aufwand je Fall = Aufwand ÷ Fälle (Rechnung T3); Anstieg je Jahr = durchschnittliche jährliche Veränderung des Aufwands je Fall. Einstufung durch T3 nach den Prüfregeln P1–P5: P1 Kleinzahl (im Mittel unter 20 Fälle im Jahr, Wert je Fall wird nicht bewertet), P2 gegenläufiger Sprung (je Fall über 15 % und Fälle über 10 % in die Gegenrichtung), P3 Rangfolge stationär vor Pflege und ambulant, P4 Stetigkeit (Anstieg 2020–2025 mehr als doppelt so hoch wie der Mittelwert aller zehn Hilfearten), P5 Planbezug (Ansatz 2027 je Fall mehr als 15 % je Jahr über Ist 2025). <a href="${BER("analysen/jugendhilfe/TABELLEN_NORMIERUNG.md")}">Tabellen und Regeln T3</a></p></section>`;
 }
 function jugendZeitreihen(){
   const Z=D.jugend?.zeitreihen; if(!Z||!Z.hilfearten?.length) return "";
@@ -795,7 +812,7 @@ function vLeuna(){
   const b13=L.belege[Z.summe_beleg[0]],b14=L.belege[Z.summe_beleg[1]];
   const pk=L.pruefung_kreisumlage;
   return `<div><p class="eyebrow">Wirkungsmodell · Leuna, Kreisumlage, Finanzausgleich</p><h1>Wie die Gewerbesteuer Leunas im Kreishaushalt ankommt</h1>
-  <p class="hint" style="max-width:80ch">Werte aus dem Haushaltsplan 2027 und Anl. 3 zur BV 062/2026 mit Anhängen, je Wert mit Beleg. Zerlegung und Rechenbeispiel sind ${T7}: Rechnungen aus diesen Zahlen, keine Angaben des Landkreises. Werte aus dem Schreiben der Stadt Leuna stehen im Dokument nur als Scan; sie sind gelesen und von der Prüfung P am Seitenbild bestätigt (${VORL}). <a href="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md" target="_blank" rel="noopener">Bericht T7 lesen ↗</a></p></div>
+  <p class="hint" style="max-width:80ch">Werte aus dem Haushaltsplan 2027 und Anl. 3 zur BV 062/2026 mit Anhängen, je Wert mit Beleg. Zerlegung und Rechenbeispiel sind ${T7}: Rechnungen aus diesen Zahlen, keine Angaben des Landkreises. Werte aus dem Schreiben der Stadt Leuna stehen im Dokument nur als Scan; sie sind gelesen und von der Prüfung P am Seitenbild bestätigt (${VORL}). <a href="${BER("analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md")}">Bericht T7 lesen</a></p></div>
   <section class="block"><h2>Zeitleiste 2023–2027</h2><div class="tbl"><table><tr><th>Reihe</th>${jahre.map(j=>`<th class="${j===2027?"y27":""}">${j}</th>`).join("")}<th>Verlauf</th></tr>${zr}</table></div>
   <p class="hint">Linie blau: Veränderung günstig für den Kreishaushalt; orange gestrichelt: ungünstig; grau: Zahlungen Leunas (neutral). Hohle Punkte: Werte lt. Stadt Leuna (Scan, geprüft); „vorläufig“ = von Leuna selbst als vorläufiges Ist bezeichnet. Die Kreisumlage 2023/2024 ist im HH 2027 nicht abgedruckt.</p></section>
   ${leunaLangfrist(L.langfrist)}
@@ -836,7 +853,7 @@ function leunaLangfrist(Z){ // Langfristreihe 2019–2027 (T7 #103); Belege als 
     <p class="hint">Kreisumlage ÷ Einwohner der Gemeinde zum Stichtag, den der jeweilige Plan verwendet (Rechnung T7; Einwohner mit Fundstelle beim Überfahren in der Gemeindetabelle). Die Summe der Einwohner der 20 Gemeinden ergibt in jedem Jahr die Einwohnerzahl des Kreises.</p>
     <details><summary>Auffälligkeiten je Gemeinde (${E.auffaellig.length}, Regel T7)</summary><div class="tbl"><table><tr><th>Jahr</th><th style="text-align:left">Gemeinde</th><th style="text-align:left">Regel</th><th>je Einwohner</th></tr>${E.auffaellig.map(a=>`<tr><td>${a.jahr}</td><td>${esc(a.gemeinde)}</td><td>${esc(a.regel)}</td><td class="n">${eur0(a.je_ew)}</td></tr>`).join("")}</table></div></details>`:"";
   return `<section class="block"><h2>Langfristreihe 2019–2027: Leuna und die übrigen 19 Gemeinden</h2>
-  <p class="hint" style="max-width:80ch">Festgesetzte Kreisumlage je Jahr (2027: Planung) in Mio. €, aus den Haushaltsplänen und Abwägungsanlagen der Jahre 2021–2027; Fundstelle je Zeile. „Übrige 19“ und „Anteil Leuna“ sind gerechnet [R]. Die Summe der 20 Gemeinden ergibt in jedem Jahr die gedruckte Summe. Fundstellen außerhalb der Haushaltspläne 2024–2027 stehen als Text. <a href="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md#4a-langfristreihe-20192027-leuna-gegen-die-übrigen-19-gemeinden-f" target="_blank" rel="noopener">Abschnitt 4a im Bericht T7 ↗</a></p>
+  <p class="hint" style="max-width:80ch">Festgesetzte Kreisumlage je Jahr (2027: Planung) in Mio. €, aus den Haushaltsplänen und Abwägungsanlagen der Jahre 2021–2027; Fundstelle je Zeile. „Übrige 19“ und „Anteil Leuna“ sind gerechnet [R]. Die Summe der 20 Gemeinden ergibt in jedem Jahr die gedruckte Summe. Fundstellen außerhalb der Haushaltspläne 2024–2027 stehen als Text. <a href="${BER("analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md","4a-langfristreihe-20192027-leuna-gegen-die-übrigen-19-gemeinden-f")}">Abschnitt 4a im Bericht T7</a></p>
   ${svg}<p class="hint">Grau: Kreisumlage gesamt; blau: übrige 19 Gemeinden; orange gestrichelt: Leuna.</p>
   <div class="tbl"><table><tr><th>Jahr</th><th>Kreisumlage gesamt</th><th>davon Leuna</th><th>übrige 19</th><th>Anteil Leuna</th><th>Fundstelle</th></tr>${rows}</table></div>
   ${ewt}
@@ -866,13 +883,13 @@ const T5B=`<span class="badge" title="Auswahl und Einstufung durch Thread T5 –
 let FWG="alle";
 const FW_GRP={"5":"getrennt ausgewiesen: Zuwendungen innerhalb von Pflichtaufgaben – nicht in „freiwillig“ eingerechnet","6":"getrennt ausgewiesen: Liegenschaften mit Mischnutzung (Pflicht im Ob) – nicht in „freiwillig“ eingerechnet"};
 const fwSlug=t=>String(t).toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu,"").replace(/\s/g,"-");
-const FW_MD="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/aufgabenart/freiwillig/STECKBRIEFE.md";
+const FW_MD=BER("analysen/aufgabenart/freiwillig/STECKBRIEFE.md");
 const fwW=r=>{const w={};J.forEach(j=>{const v=r["zb_"+j];if(v!==null&&v!==undefined&&v!=="")w[j]=v});return w};
 function vFreiwillig(){
   const F=D.freiwillig; if(!F) return `<div><p class="eyebrow">Einstufung</p><h1>Freiwillige Leistungen</h1><p class="hint">Die Detailauswertung T5 ist in diesem Datenstand nicht geladen.</p></div>`;
   const grp=[...new Set(F.map(r=>r.gruppe))];
   return `<div><p class="eyebrow">Detailauswertung · ${T5B} · Beträge aus dem Haushaltsplan</p><h1>Freiwillige Leistungen im Einzelnen</h1>
-  <p class="hint" style="max-width:80ch">Zuschussbedarf = Aufwand abzüglich Ertrag des Produkts (bei Einzelkonten: Betrag des Kontos, Erträge abgezogen). Welche Objekte als freiwillig gelten, ist eine Einstufung von T5 mit Begründung im <a href="${FW_MD}" target="_blank" rel="noopener">Steckbrief ↗</a>, keine Angabe des Landkreises. Zuschüsse, die schon in einem Produkt enthalten sind, werden gezeigt, aber nicht addiert. Gruppe 5 und 6 stehen getrennt und zählen nicht zu „freiwillig“.</p></div>
+  <p class="hint" style="max-width:80ch">Zuschussbedarf = Aufwand abzüglich Ertrag des Produkts (bei Einzelkonten: Betrag des Kontos, Erträge abgezogen). Welche Objekte als freiwillig gelten, ist eine Einstufung von T5 mit Begründung im <a href="${FW_MD}">Steckbrief</a>, keine Angabe des Landkreises. Zuschüsse, die schon in einem Produkt enthalten sind, werden gezeigt, aber nicht addiert. Gruppe 5 und 6 stehen getrennt und zählen nicht zu „freiwillig“.</p></div>
   <section class="block"><div class="chips fwg">${["alle",...grp].map(g=>`<button type="button" class="chip" data-fwg="${esc(g)}" aria-pressed="${g===FWG}">${esc(g==="alle"?"Alle Gruppen":g)}</button>`).join("")}</div></section>
   <div id="fw-body">${fwBody()}</div>`;
 }
@@ -1003,7 +1020,7 @@ function fwBody(){
     ${L.map(r=>{const w=fwW(r),pr=r.typ==="produkt"?r.schluessel:String(r.schluessel).split(".")[0];
       const meta0=[r.ertraege_2027!=null?`Ertrag 2027 ${fmt(r.ertraege_2027)}`:"",r.aufwendungen_2027!=null?`Aufwand 2027 ${fmt(r.aufwendungen_2027)}`:"",r.personal_2027!=null?`davon Personal ${fmt(r.personal_2027)}`:"",r.kostendeckung_2027_proz!=null?`Kostendeckung ${r.kostendeckung_2027_proz.toLocaleString("de-DE")} %`:"",r.vbe!=null?`${r.vbe.toLocaleString("de-DE")} VbE`:"",r.invest_saldo_2026_2030?`Investitionen 2026–2030 ${fmt(r.invest_saldo_2026_2030)}`:""].filter(Boolean).join(" · ");
       return `<tr class="hasx ${r.in_summe==="ja"?"":"sub"}"><td><span class="k">${r.nr}</span> ${esc(r.titel)} <span class="hint"><a href="#p-${pr}">${pr}</a>${r.typ==="konto"?" · "+String(r.schluessel).split(",").map((k,i)=>(k.startsWith("-")?"− ":i?"+ ":"")+"Konto "+esc(k.split(".")[1]||k)).join(" "):""}</span>${r.in_summe!=="ja"?` <span class="badge">Teil von <a href="#p-${esc(r.teil_von)}">${esc(r.teil_von)}</a>, nicht addiert</span>`:""}
-        <div>${xBtn(r.auffaelligkeiten?"Kennzahlen und Auffälligkeiten":"Kennzahlen")}${(D.freiwillig_zusatz?.faktencheck||[]).some(f=>f.schluessel===String(r.schluessel))?'<span class="badge fc ok" style="margin-right:6px">Faktencheck</span>':""}<a class="hint" href="${FW_MD}#${fwSlug(r.nr+". "+r.titel)}" target="_blank" rel="noopener">Steckbrief ↗</a></div></td>
+        <div>${xBtn(r.auffaelligkeiten?"Kennzahlen und Auffälligkeiten":"Kennzahlen")}${(D.freiwillig_zusatz?.faktencheck||[]).some(f=>f.schluessel===String(r.schluessel))?'<span class="badge fc ok" style="margin-right:6px">Faktencheck</span>':""}<a class="hint" href="${FW_MD}~${fwSlug(r.nr+". "+r.titel)}">Steckbrief</a></div></td>
         ${yearCells(w)}<td>${spark(w,RT.aufwand)}</td><td class="src">${beleg(r.dokument_id,r.seite)}</td></tr>${xRow(J.length+3,fwDetail(r))}`}).join("")}
     ${summe(L,"Summe "+esc(g.split(" ")[0])+(L.some(r=>r.in_summe!=="ja")?" (ohne enthaltene Zuschüsse)":""))}</table></div></section>`;
   }
@@ -1035,9 +1052,8 @@ function fcBox(inhalt,bew,seite,titel){
 }
 function fcBerichtSektion(key){
   const F=D.faktencheck?.[key]; if(!F) return "";
-  const GHR="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/";
   return `<section class="block bericht"><h2>Faktencheck: Abgleich mit der Begründung der Verwaltung <span class="badge">${esc(F.titel)}</span></h2>
-  <p class="hint" style="max-width:85ch">Aussagen des Vorberichts neben den Planzahlen. Die Bewertung vergleicht nur Aussage und Zahlen; ob eine genannte Ursache stimmt, lässt sich aus dem Plan nicht prüfen. <a href="${GHR}${esc(F.datei)}" target="_blank" rel="noopener">Ganzer Bericht ↗</a></p>
+  <p class="hint" style="max-width:85ch">Aussagen des Vorberichts neben den Planzahlen. Die Bewertung vergleicht nur Aussage und Zahlen; ob eine genannte Ursache stimmt, lässt sich aus dem Plan nicht prüfen. <a href="${esc(BER(F.datei))}">Ganzer Bericht</a></p>
   ${F.uebersicht?`<div class="bt">${fcBadges(md(F.uebersicht.split("\n").filter(l=>/^\s*\|/.test(l)).join("\n")).replace(/<td class="">(bestätigt|teilweise|widersprüchlich|nicht belegt|keine Aussage)<\/td>/g,(m,b)=>`<td>${fcBadge(b)}</td>`))}</div>`:""}
   ${F.bloecke.map(b=>`<details><summary>${esc(b.abschnitt)} ${(b.md.match(/<?\*\*(bestätigt|teilweise|widersprüchlich|nicht belegt|keine Aussage)\*\*/g)||[]).map(x=>fcBadge(x.replace(/\*/g,""))).join(" ")}</summary><div class="bt">${fcBadges(md(b.md))}</div></details>`).join("")}
   <p class="hint">${esc(FC_DEF)}</p></section>`;
@@ -1045,14 +1061,18 @@ function fcBerichtSektion(key){
 
 /* ---------- Textbausteine je Ebene (T8): Markdown mit Belegen und Kennzeichen ---------- */
 const BK={"KI":"Einschätzung der KI – keine Feststellung","R":"Rechnung aus Planwerten","E":"Einstufung T5","Muster":"regelbasierter Hinweis nach E-011","R, Produktseiten":"Rechnung aus den Produktseiten (T8)","Muster, R":"Hinweis nach E-011 mit Rechnung","These":"These Christian, wird geprüft – keine Feststellung"};
-const GH="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/analysen/gesamtbericht/";
 function mdInline(t){
   const dok=D.bericht?.meta?.dokument_id||"HH2027_T1";
   let h=esc(String(t??"").replace(/`(HH\d{4}_[A-Z0-9_]+)`/g,"$1"));  // Dokumentkennung in Code-Schrift: Beleg trotzdem verlinken
-  // Links: relative Pfade (Berichte im Repo) auf GitHub (main) umschreiben
-  h=h.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,txt,u)=>{let url=u.replace(/&amp;/g,"&");if(!/^https?:/.test(url)){try{url=new URL(url,GH).href}catch(e){return txt}}
-    return `<a href="${esc(url)}" target="_blank" rel="noopener">${txt.replace(/`/g,"")} ↗</a>`});
-  h=h.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g,"$1<i>$2</i>").replace(/`([^`]+)`/g,"<code>$1</code>");
+  // Links: Berichte (.md) im Repo öffnen im Atlas (#b-…); andere Repo-Dateien (CSV, Skripte) bleiben Text; fremde Seiten neues Fenster
+  h=h.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,txt,u)=>{const url=u.replace(/&amp;/g,"&"),t=txt.replace(/`/g,"");
+    if(url.startsWith("#")) return `<a href="${esc(url)}">${t}</a>`;
+    const r=repoPfad(url,MDB); if(r){const q=/\.md$/i.test(r[0])&&(berPfad(r[0])||berPfad(url.split("#")[0]));return q?`<a href="${esc(BER(q,r[1]))}">${t}</a>`:t;}
+    if(/^\/mnt\//.test(url)) return t;
+    return `<a href="${esc(url)}" target="_blank" rel="noopener">${t} ↗</a>`});
+  h=h.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g,"$1<i>$2</i>").replace(/`([^`]+)`/g,(m,c)=>{ // Dateiname eines Berichts in Code-Schrift: im Atlas öffnen
+    if(/^[\w./ -]+\.md$/.test(c)&&!c.startsWith("/")){const r=/^(analysen|docs)\//.test(c)?[c,""]:repoPfad(c,MDB),q=r&&(berPfad(r[0])||berPfad(c));if(q)return `<a href="${esc(BER(q,r[1]))}"><code>${c}</code></a>`}
+    return `<code>${c}</code>`});
   h=h.replace(/\[((?:R|E|KI|These|Muster)(?:, [^\]]+)?)\]/g,(m,k)=>`<span class="badge" title="${esc(BK[k.replace(/<[^>]+>/g,"")]||"Kennzeichen T8: "+k.replace(/<[^>]+>/g,""))}">${k}</span>`);
   const L=(d,s)=>beleg(d,+s).replace(/>[^<]*<\/a>$/,`>S. ${s}</a>`);
   h=h.replace(/\b(HH\d{4}_[A-Z0-9_]+)\s+S\.\s?(\d{1,3})\b/g,(m,d,s)=>D.dokumente[d]?d.replace("HH2027_","")+" "+L(d,s):m);
@@ -1063,6 +1083,13 @@ function md(t){
   const L=String(t||"").split("\n"); let out="",i=0;
   while(i<L.length){
     const l=L[i];
+    if(/^\s*```/.test(l)){ const c=[]; i++; while(i<L.length&&!/^\s*```/.test(L[i])){c.push(L[i]);i++;} i++; out+=`<pre class="mdpre">${esc(c.join("\n"))}</pre>`; continue; }
+    let hm=l.match(/^(#{1,6})\s+(.*?)\s*#*\s*$/);
+    if(hm){ const n=Math.min(hm[1].length+1,6); out+=`<h${n} id="${esc(fwSlug(hm[2].replace(/[`*]/g,"")))}" class="mdh">${mdInline(hm[2])}</h${n}>`; i++; continue; }
+    let im=l.match(/^\s*!\[([^\]]*)\]\(([^)\s]+)\)\s*$/);
+    if(im){ out+=/^(data:image|https:)/.test(im[2])?`<img src="${esc(im[2])}" alt="${esc(im[1])}" style="height:auto;margin:8px 0">`:`<p class="hint">[Grafik: ${esc(im[1])}]</p>`; i++; continue; }
+    if(/^\s*>/.test(l)){ const q=[]; while(i<L.length&&/^\s*>/.test(L[i])){q.push(L[i].replace(/^\s*>\s?/,""));i++;} out+=`<blockquote class="mdq">${md(q.join("\n"))}</blockquote>`; continue; }
+    if(/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(l)){ out+="<hr>"; i++; continue; }
     if(/^\s*\|/.test(l)){ const rows=[]; while(i<L.length&&/^\s*\|/.test(L[i])){rows.push(L[i]);i++;}
       const cells=r=>r.trim().replace(/^\||\|$/g,"").split("|").map(c=>c.trim());
       const head=cells(rows[0]), body=rows.slice(rows[1]&&/^[\s|:-]+$/.test(rows[1])?2:1);
@@ -1072,7 +1099,7 @@ function md(t){
       while(i<L.length&&(/^\s*(\d+\.|-)\s/.test(L[i])||(/^\s{2,}\S/.test(L[i])&&it.length))){ if(/^\s*(\d+\.|-)\s/.test(L[i])) it.push(L[i].replace(/^\s*(\d+\.|-)\s/,"")); else it[it.length-1]+=" "+L[i].trim(); i++; }
       out+=`<${ol?`ol start="${st}"`:"ul"} class="bt-list">${it.map(x=>`<li>${mdInline(x)}</li>`).join("")}</${ol?"ol":"ul"}>`; continue; }
     if(!l.trim()){i++;continue;}
-    const p=[]; while(i<L.length&&L[i].trim()&&!/^\s*(\||\d+\.\s|-\s)/.test(L[i])){p.push(L[i].trim());i++;}
+    const p=[]; while(i<L.length&&L[i].trim()&&!/^\s*(\||\d+\.\s|-\s|#{1,6}\s|>|!\[|```|-{3,}\s*$)/.test(L[i])){p.push(L[i].trim());i++;}
     out+=`<p>${mdInline(p.join(" "))}</p>`;
   }
   return out;
@@ -1104,23 +1131,21 @@ function vSchulden(){
 }
 function hauptbefundeBlock(){
   const H=D.hauptbefunde?.gesamt?.hauptbefunde; if(!H||!H.length) return "";
-  const GHR="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/";
   return `<section class="block bericht"><h2>Hauptbefunde <span class="badge" title="Analysen Thread T9 aus der Datenbasis, Planstand ${esc(D.hauptbefunde.meta?.planstand||"")}">Analyse T9</span></h2>
   <div class="grid3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
   ${H.map(h=>`<article style="border:1px solid var(--line,#ddd);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px">${esc(h.titel)}</h3><div class="bt">${md(h.kernaussage)}</div>
    ${h.grafik?`<img src="${esc(h.grafik)}" alt="Investitionen: verfügbare Mittel und tatsächlicher Abfluss je Jahr" style="width:100%;height:auto;border-radius:4px;margin-top:6px">`:""}
    ${(h.grafiken||[]).map(g=>`<img src="${esc(g.src)}" alt="${esc(g.alt)}" title="${esc(g.alt)}" style="width:100%;height:auto;border-radius:4px;margin-top:6px">`).join("")}
    ${h.tabelle?`<details><summary>Zahlen je Jahr</summary><div class="tbl"><table><tr><th>Jahr</th><th>verfügbar [R]</th><th>Ist</th><th>Quote [R]</th><th>Übertrag</th></tr>${h.tabelle.map(r=>`<tr><td>${esc(r.jahr)}</td>${num(r.verfuegbar_teur!=null?r.verfuegbar_teur*1000:null)}${num(r.ist_teur!=null?r.ist_teur*1000:null)}<td class="n">${r.quote_verfuegbar!=null?Math.round(r.quote_verfuegbar*100)+" %":""}</td>${num(r.uebertrag_folgejahr_teur!=null?r.uebertrag_folgejahr_teur*1000:null)}</tr>`).join("")}</table></div><p class="hint">Ansatz je Jahr laut Beschluss ohne Nachträge; 2026 nach 1. Nachtrag 73,5 Mio. EUR verfügbar. Werte 2019–2022 teils aus Textfassungen, nur Kontext. Belege je Jahr in der ganzen Analyse.</p></details>`:""}
-   ${h.datei?`<p class="hint"><a href="${GHR}${esc(h.datei)}" target="_blank" rel="noopener">Ganze Analyse lesen ↗</a></p>`:""}</article>`).join("")}</div>
+   ${h.datei?`<p class="hint"><a href="${esc(BER(h.datei))}">Ganze Analyse lesen</a></p>`:""}</article>`).join("")}</div>
   <p class="hint">Kennzeichen: Fakt ohne Zusatz · <span class="badge">R</span> Rechnung · <span class="badge">E</span> Einstufung T5 · <span class="badge">KI</span> Einschätzung der KI. „S. n“ führt zur Seite in Teil I.</p></section>`;
 }
 function schuldenBlock(){
   const S=D.schulden, H=S?.gesamt?.hauptbefunde; if(!H||!H.length) return "";
-  const GHR="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/blob/main/";
   return `<section class="block bericht"><h2>Schulden, Rücklagen und Sondervermögen <span class="badge" title="Analysen Thread T10 aus der Datenbasis, Planstand ${esc(S.meta?.planstand||"")}">Analyse T10</span></h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">
   ${H.map(h=>`<article style="border:1px solid var(--line,#ddd);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px">${esc(h.titel)}</h3><div class="bt">${md(h.kernaussage)}</div>
-   <p class="hint"><a href="#schulden">Ganze Analyse im Bereich Schulden &amp; Rücklagen</a>${h.datei?` · <a href="${GHR}${esc(h.datei)}" target="_blank" rel="noopener">Bericht auf GitHub ↗</a>`:""}</p></article>`).join("")}</div>
+   <p class="hint"><a href="#schulden">Ganze Analyse im Bereich Schulden &amp; Rücklagen</a>${h.datei?` · <a href="${esc(BER(h.datei))}">Ganzer Bericht</a>`:""}</p></article>`).join("")}</div>
   <p class="hint">Kennzeichen: Fakt ohne Zusatz · <span class="badge">R</span> Rechnung · <span class="badge">These</span> These Christian, keine Feststellung · <span class="badge">KI</span> Einschätzung der KI. „S. n“ führt zur Seite in Teil I.</p></section>`;
 }
 function berichtBlock(ebene,key){
@@ -1247,11 +1272,13 @@ document.addEventListener("change",e=>{
 function route(){
   if(!D) return;
   const h=decodeURIComponent(location.hash.slice(1));
-  const bereich=h===""?"start":/^p-|^k-|^s-/.test(h)?"":/^a-/.test(h)?"aemter":/^t-/.test(h)?"teilhaushalte":h;
+  const bereich=h===""?"start":/^p-|^k-|^s-|^b-/.test(h)?"":/^a-/.test(h)?"aemter":/^t-/.test(h)?"teilhaushalte":h;
   document.querySelectorAll("nav.quick a").forEach(a=>{if(a.getAttribute("href")==="#"+bereich)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   let html;
   const m=h.match(/^(p|a|t|k)-(.+)$/), s=h.match(/^s-(\d+)-(\d+)$/), q=h.match(/^q-(.+)$/);
-  if(m) html={p:vProdukt,a:vAmt,t:vTeilhaushalt,k:vKonto}[m[1]](m[2]);
+  const bb=h.match(/^b-([^~]+)(?:~(.+))?$/);
+  if(bb) html=vBericht(bb[1]);
+  else if(m) html={p:vProdukt,a:vAmt,t:vTeilhaushalt,k:vKonto}[m[1]](m[2]);
   else if(s) html=vSeite(+s[1],+s[2]);
   else if(h==="gesamt") html=vGesamt();
   else if(h==="aemter") html=vAemter();
@@ -1280,7 +1307,9 @@ document.addEventListener("click",e=>{
 let timer;
 $("#q").addEventListener("input",e=>{clearTimeout(timer);timer=setTimeout(()=>{lastQuery=e.target.value;if(location.hash&&location.hash!=="#start"&&lastQuery.trim()){history.replaceState(null,"",location.pathname+location.search);}route();},200)});
 $("#f").addEventListener("submit",e=>{e.preventDefault();lastQuery=$("#q").value;history.replaceState(null,"",location.pathname+location.search);route();});
-window.addEventListener("hashchange",()=>{if(location.hash==="#start"){lastQuery="";$("#q").value="";}route();window.scrollTo(0,0)});
+window.addEventListener("hashchange",()=>{if(location.hash==="#start"){lastQuery="";$("#q").value="";}route();window.scrollTo(0,0);berichtAnker()});
+function berichtAnker(){const a=decodeURIComponent(location.hash).match(/^#b-[^~]+~(.+)$/);if(a){const e=document.getElementById(a[1]);if(e)e.scrollIntoView()}}
+document.addEventListener("click",e=>{if(e.target.closest("[data-zurueck]")){e.preventDefault();history.back();}});
 document.querySelectorAll(".unit button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.u===U));
 
 async function holen(url,label){
@@ -1290,6 +1319,17 @@ async function holen(url,label){
   return JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
 }
 let seitenPromise=null;
+let BERICHTE=null,berPromise=null;
+function ladeBerichte(){return berPromise||(berPromise=holen("berichte.json?v="+DV).then(x=>{BERICHTE=x;if(/^#b-/.test(location.hash)){route();berichtAnker();}}).catch(()=>{BERICHTE={}}));}
+function vBericht(pfad){
+  if(!BERICHTE){ladeBerichte();return `<div><p class="eyebrow">Bericht</p><h1>Bericht wird geladen …</h1></div>`;}
+  const t=BERICHTE[pfad]; if(t==null) return `<div><p class="eyebrow">Bericht</p><h1>Nicht gefunden</h1><p class="hint">Der Bericht ${esc(pfad)} ist in diesem Datenstand nicht enthalten.</p></div>`;
+  const z=t.split("\n"), i=z.findIndex(x=>/^#\s/.test(x)), titel=i>=0?z[i].replace(/^#\s+/,""):pfad.split("/").pop();
+  const alt=MDB; MDB=pfad.replace(/[^/]*$/,""); const html=md(i>=0?z.slice(i+1).join("\n"):t); MDB=alt;
+  return `<div><p class="eyebrow">Bericht der Analyse · ${esc(pfad.replace(/^analysen\//,""))}</p><h1>${mdInline(titel)}</h1>
+  <p class="meta"><a href="#" data-zurueck="1">← zurück</a> · Text unverändert aus dem Bericht; „S. n“ führt zur Seite im Haushaltsplan, Verweise auf andere Berichte öffnen diese hier im Atlas.</p></div>
+  <section class="block bericht"><div class="bt">${html}</div></section>`;
+}
 function ladeSeiten(){return seitenPromise||(seitenPromise=holen("seiten.json?v="+DV).then(x=>{SEITEN=x;if(lastQuery.trim()||/^#s-/.test(location.hash))route();}).catch(()=>{}));}
 holen("daten.json?v="+DV,"Haushaltsdaten werden geladen").then(x=>{D=x;indexe();route();ladeSeiten();})
   .catch(err=>{$("#app").innerHTML=`<p class="loading">Die Daten konnten nicht geladen werden (${esc(err.message)}). Seite neu laden.</p>`});

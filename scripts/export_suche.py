@@ -153,7 +153,23 @@ def freiwillig_zusatz():
         titel, _, sichtbar = kopf.partition("\n")
         main_finding = dict(titel=titel.lstrip("# ").strip(), datei=str(mf.relative_to(ROOT)),
                             text=bilder(sichtbar.strip(), mf.parent), details=bilder(rest.strip(), mf.parent))
+    # Kapitel Musikschulen (T14): sichtbarer Teil = „Worum es geht“, „Kernaussage“ und Abschnitt „Zeitreihe“ (bis „## 1.“),
+    # Rest ab „## 1.“ eingeklappt; Zeitreihe je Schule 2021–2030 aus musikschulen_reihe.csv (erzeuge_musikschulen.py)
+    musikschulen = None
+    ms = d / "freiwillig" / "MUSIKSCHULEN.md"
+    if ms.exists():
+        t = ms.read_text(encoding="utf-8")
+        i, k = t.find("## Worum es geht"), t.find("\n## 1. ")
+        ab = lambda x: re.sub(r"^## (Worum es geht|Kernaussage)\s*\n+", r"**\1:** ", x.strip(), flags=re.M)
+        teile = re.split(r"\n(?=## )", t[i:k])
+        musikschulen = dict(titel="Musikschulen", datei=str(ms.relative_to(ROOT)),
+                            text="\n\n".join(ab(x) for x in teile if re.match(r"## (Worum es geht|Kernaussage)", x)),
+                            zeitreihe="\n\n".join(re.sub(r"^## [^\n]*\n+", "", x.strip()) for x in teile if x.startswith("## Zeitreihe")),
+                            details=t[k:].strip(),
+                            reihe=[{c: (v if c in ("schule", "wertart", "stellen_beleg", "dokument_id") else _zahl(v)) for c, v in r.items()}
+                                   for r in lies(d / "freiwillig" / "musikschulen_reihe.csv", ";")])
     return dict(faktencheck=fc, zusatz=lies(d / "freiwillig" / "analyse_zusatz.csv", "|"), kultur=kultur, je_nutzer=je_nutzer, main_finding=main_finding, datenlage_kultur=datenlage, burg_befund=burg,
+                musikschulen=musikschulen,
                 verteilung=dict(gemeinden=gem, nachweis=nachweis),
                 # Zeitreihe Leistungen an/für Gemeinden (T5): Summen nur über zeitreihe=ja und zaehlt_in_summe=ja
                 transfer=lang("gemeinde_transfer.csv"), gemeinde_jahr=lang("gemeinde_jahr.csv"),

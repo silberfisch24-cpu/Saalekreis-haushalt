@@ -94,6 +94,7 @@ Diese Liste ist aus dem Atlas erzeugt (Aussagen wie angezeigt). Die Hauptabschni
 
 | Teilauswertung | Aussage | Grafik |
 |---|---|---|
+| Musikschulen (T14), Zwischenüberschrift „Zeitreihe: Schüler und Kosten je Schüler“ | Die Schülerzahl liegt seit 2021 im Ist fast unverändert bei rund 2.100, die Kosten je Schüler sind bis 2025 um 29 % gestiegen [R]. Der Plan 2027 rechnet mit 2.285 Schülern, 9 % mehr als im Ist 2025; nur deshalb sinken die Kosten je Schüler im Plan leicht auf 1.806 EUR [R]. Text steht in MUSIKSCHULEN.md, nicht in TA. | Schüler je Musikschule; Kosten je Schüler (Linien 2021–2030) |
 | Übersicht Zuschussbedarf | Die freiwilligen Leistungen (Gruppen 1 bis 4) brauchen 2027 10,1 Mio. EUR Zuschuss, 0,2 Mio. EUR mehr als 2026 [R]. Bis 2030 steigen sie auf 11,6 Mio. EUR, vor allem weil 2030 die Sanierung der Burg Querfurt ansteht (1,2 Mio. EUR, T1 S. 98). | – |
 | Verteilung auf die Gemeinden | Am meisten freiwillige Leistungen kommen in Querfurt an: 2,9 Mio. EUR, 294 EUR je Einwohner, vor allem durch die Burg [E]. Merseburg folgt mit 2,2 Mio. EUR, das sind 63 EUR je Einwohner. | – |
 | Leistungen an und für die Gemeinden über mehrere Jahre | Rechnet man Hallen, Wohnheime und Investitionen am Standort hinzu, bleibt Querfurt vorn: Zu den 2,9 Mio. EUR freiwilliger Leistungen kommen 0,3 Mio. EUR für die Mehrzweckhalle und 0,7 Mio. EUR eigene Investitionen [E]. In Merseburg kommen vor allem Hallen hinzu (0,5 Mio. EUR). | – |

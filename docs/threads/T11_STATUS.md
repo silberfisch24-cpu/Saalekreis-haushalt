@@ -121,3 +121,8 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - Jede Teilauswertung der sieben Auswertungen hat oben „Auf einen Blick:“ in höchstens zwei Sätzen (63 Aussagen), sechs neue Grafiken: Personalbudget Plan/Ergebnis, Personalaufwand je Amt, Anstieg der Kreisumlage nach Umlagegrundlage, Tilgung und neue Kredite, Zinsaufwand und Zinserträge, VE je Satzung.
 - Texte in Konstante `TA` (index.html), angewendet durch `taAnwenden()` aus `musterAnwenden()`. Liste: dashboard/TEILAUSWERTUNGEN.md. Checkliste 1.10, Prüfskript meldet Teilauswertungen ohne Aussage.
 - V3 (T10, PR #162) in Schulden & Rücklagen eingebunden: Abschnitte Tilgung, Zinsen, Verpflichtungsermächtigungen und Faktencheck (`t10V3`, `grafSchuldendienst`), Sprungleiste „Schuldendienst“.
+
+## Vergleich Nachbarkreise in der Jugendhilfe (04.12.2026, Christian 13:10)
+- Neuer Abschnitt „Vergleich Nachbarkreise“ auf #jugendhilfe nach „Jugendhilfe je Einwohner“, Daten `D.jugend.nachbarkreise` (T3, PR #171), Sprungleiste „Nachbarkreise“.
+- Auf einen Blick = Aussage T3; Grafiken: Hilfen je Einwohner 2027 je Kreis und Steigerung zum Vorjahr 2025 bis 2027 je Kreis (Mittellinie, ohne gut/schlecht, Saalekreis hervorgehoben).
+- Unter „Weitere Details“: Werte je Kreis mit Belegen, Zeitverlauf je Einwohner, Steigerung zum Vorjahr, Heimerziehung und Fallzahlen, amtliche Statistik 2024, Hinweise zur Abgrenzung.

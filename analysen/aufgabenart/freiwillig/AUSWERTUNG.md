@@ -152,27 +152,49 @@ mit Seite in [`kennzahlen.csv`](kennzahlen.csv).
 ## 1a. Kosten je Nutzer 2023–2027
 
 **Worum es geht:** Was kostet ein Besucher, ein Musikschüler oder ein VHS-Teilnehmer den Landkreis netto? Dafür wird der
-Zuschussbedarf eines Objekts durch die Nutzerzahl geteilt, die der Plan selbst in der Zeile „Grundzahlen“ nennt [R].
-Das geht nur für 7 der 30 Objekte; welche Objekte keine Nutzerzahl haben, steht unter „Ohne Nutzerzahl im Plan“.
+Zuschussbedarf eines Objekts durch die Nutzerzahl geteilt, die der Plan selbst in der Zeile „Grundzahlen“ nennt [R]. Wie
+die Verwaltung zählt, sagt der Plan nicht. Das geht nur für 7 der 30 Objekte; welche Objekte keine Nutzerzahl haben,
+steht unter „Ohne Nutzerzahl im Plan“. Je Objekt zeigt eine Grafik links die Nutzer, rechts die Kosten je Nutzer.
 
-**Auf einen Blick:** Je Nutzer werden bis 2027 nur die Burg Querfurt (55 EUR auf 34 EUR je Besucher, −37 %) und laut
-Plan das Kreisbauernmuseum (−17 %) günstiger, am stärksten verteuert sich die Volkshochschule (50 EUR auf 102 EUR je Teilnehmer, +105 %) [R]. Für die
-Museen plant der Landkreis 2027 mit deutlich mehr Besuchern, als zuletzt kamen; mit den Besuchern des Ist 2025 läge der
-Wert dort nicht niedriger, sondern höher [R].
+**Auf einen Blick:** Je Nutzer werden bis 2027 nur die Burg Querfurt (55 EUR auf 34 EUR je Besucher; ohne
+Gebäudeunterhalt 51 EUR auf 34 EUR, −33 %) und laut Plan das Kreisbauernmuseum günstiger, am stärksten verteuert sich die
+Volkshochschule (50 EUR auf 102 EUR je Teilnehmer, +105 %) [R]. Für die Museen plant der Landkreis 2027 mit deutlich mehr
+Besuchern, als zuletzt kamen; mit den Besuchern des Ist 2025 läge der Wert dort nicht niedriger, sondern höher [R].
 
-![Veränderung des Zuschussbedarfs je Nutzer Ist 2023 → Plan 2027 je Objekt](grafiken/je_nutzer_veraenderung.svg)
+**Gebäudeunterhalt [R]:** Bis 2026 stehen Werterhaltung und Wartung der Gebäude (Konten 521100, 521101) in den
+Produkten von Burg, Museen und den Musikschulen Merseburg und Querfurt, ab 2027 gesammelt im Immobilienmanagement 11171,
+ohne Aufteilung je Gebäude (S. 97, 716; Abschnitt 2). Bei der Burg waren das 78 TEUR (2023), 126 TEUR (2024), 158 TEUR
+(2025) und 199 TEUR (Plan 2026; HH2025_T1 S. 518, HH2026_T1 S. 519, S. 503). Die gestrichelte Linie zeigt die Kosten je
+Nutzer ohne diese Konten; nur sie ist über alle Jahre vergleichbar.
 
-**Treiber [R]:** Bei der Burg steigen die Besucher schneller als der Zuschussbedarf (24.515 im Ist 2023, 47.830 im Ist
-2025, 50.000 im Plan 2027; HH2025_T1 S. 516, S. 501). Bei der Volkshochschule wächst der Zuschussbedarf von 337 TEUR auf
+<!-- JENUTZER-GRAFIKEN:START -->
+![Burg Querfurt: Besucher und Zuschussbedarf je Besucher 2023–2027](grafiken/je_nutzer_25212.svg)
+
+![Museum Schloss Merseburg: Besucher und Zuschussbedarf je Besucher 2023–2027](grafiken/je_nutzer_25211.svg)
+
+![Kreisbauernmuseum: Besucher und Zuschussbedarf je Besucher 2023–2027](grafiken/je_nutzer_25213.svg)
+
+![Musikschule Merseburg: Schüler und Zuschussbedarf je Schüler 2023–2027](grafiken/je_nutzer_26311.svg)
+
+![Musikschule Querfurt: Schüler und Zuschussbedarf je Schüler 2023–2027](grafiken/je_nutzer_26312.svg)
+
+![Musikschule Halle: Schüler und Zuschussbedarf je Schüler 2023–2027](grafiken/je_nutzer_26313.svg)
+
+![Volkshochschule: Teilnehmer und Zuschussbedarf je Teilnehmer 2023–2027](grafiken/je_nutzer_27111.svg)
+<!-- JENUTZER-GRAFIKEN:END -->
+
+**Treiber [R]:** Bei der Burg steigen die Besucher schneller als der Zuschussbedarf (24.515 im Ist 2023, 44.699 im Ist
+2024, 47.830 im Ist 2025, 50.000 im Plan 2027; HH2025_T1 S. 516, HH2026_T1 S. 517, S. 501). Den Sprung 2024 (+82 %)
+spiegeln die Eintrittsentgelte nur zu einem Teil wider (+20 %); wie gezählt wird, ist eine Frage an die Verwaltung
+(Abschnitt 2.8). Bei der Volkshochschule wächst der Zuschussbedarf von 337 TEUR auf
 539 TEUR, während der Plan 2027 weniger Teilnehmer (5.300 statt 6.794) und weniger Kursstunden (10.000 statt 13.443)
 ansetzt (HH2025_T1 S. 480, 483; S. 465, 468). Bei den Musikschulen steigt der Bedarf je Schüler um 6 bis 39 %, vor allem
 durch Personal (Einzelheiten Abschnitt 2.3 und Thema Musikschulen).
 
 **Auffälligkeit [R]:** Die Pläne setzen bei den Museen mehr Besucher an, als im Ist kamen. Das Kreisbauernmuseum plant
 2027 mit 3.000 Besuchern, im Ist 2025 waren es 1.529 (S. 505); mit dieser Zahl kostete ein Besucher 2027 nicht 132 EUR,
-sondern 259 EUR. Beim Museum Schloss Merseburg wären es 83 EUR statt 67 EUR (15.000 geplant, 12.110 im Ist 2025, S. 497).
-Der Strich (Ist 2025) liegt deshalb bei beiden Museen und den Musikschulen Halle und Querfurt deutlich rechts vom Balken
-des Plans 2027, bei der Burg knapp: Das letzte Ist war je Nutzer teurer als der Plan.
+sondern 259 EUR. Beim Museum Schloss Merseburg wären es 83 EUR statt 67 EUR (15.000 geplant, 12.110 im Ist 2025, S. 497). In den Grafiken zeigt sich das als
+Knick zwischen dem letzten Ist (2025) und dem Plan.
 
 **Ohne Nutzerzahl im Plan (23 Objekte):** Die Sporthallen (Rischmühlen-Halle, Mehrzweckhalle Querfurt, Turnhalle
 Dürerstraße, Wettin, Landsberg, Bad Dürrenberg) und die Schülerwohnheime Leuna und Burg Wettin nennen nur Fläche und
@@ -187,18 +209,24 @@ Wohnheime.
 
 ### Weitere Details
 
-Zuschussbedarf je Nutzer in EUR [R]; Ist aus dem jeweils folgenden Haushalt, Plan 2026/2027 aus HH 2027. Plausibilität
+Zuschussbedarf je Nutzer in EUR [R], darunter je Objekt ohne Gebäudeunterhalt (Konten 521100, 521101, Beträge 2023 bis
+2027 in der Spalte daneben); Ist aus dem jeweils folgenden Haushalt, Plan 2026/2027 aus HH 2027. Plausibilität
 und Plan-Ist der Nutzerzahlen in Abschnitt 2.8, alle Jahre bis 2030 in [`NORMIERUNG.md`](NORMIERUNG.md), Daten in
 [`je_nutzer.csv`](je_nutzer.csv).
 
 <!-- JENUTZER:START -->
-| Objekt | Einheit | Ist 2023 | Ist 2024 | Ist 2025 | Plan 2026 | Plan 2027 | Nutzer 2023 → 2025 → 2027 | Veränd. je Nutzer 2023→2027 | Belege (Nutzer/Zuschuss) |
+| Objekt | Einheit | Ist 2023 | Ist 2024 | Ist 2025 | Plan 2026 | Plan 2027 | Nutzer 2023 → 2025 → 2027 | Veränd. 2023→2027 | Belege (Nutzer/Zuschuss) |
 |---|---|---:|---:|---:|---:|---:|---|---:|---|
 | Burg Querfurt | je Besucher | 54,59 | 45,32 | 35,61 | 40,23 | 34,46 | 24.515 → 47.830 → 50.000 | −37 % | HH2025_T1 S. 516/519; HH2026_T1 S. 517/520; HH2027_T1 S. 501/504 |
+| ohne Gebäudeunterhalt | je Besucher | 51,40 | 42,50 | 32,29 | 36,26 | 34,46 | Gebäudeunterhalt: 78.035 / 126.090 / 158.462 / 198.600 / 0 EUR | −33 % | Konten 521100, 521101 im Teilergebnisplan |
 | Museum Schloss Merseburg | je Besucher | 61,37 | 65,46 | 84,64 | 72,21 | 66,74 | 13.587 → 12.110 → 15.000 | +9 % | HH2025_T1 S. 512/515; HH2026_T1 S. 514/516; HH2027_T1 S. 497/500 |
+| ohne Gebäudeunterhalt | je Besucher | 59,11 | 63,35 | 78,19 | 70,58 | 66,74 | Gebäudeunterhalt: 30.609 / 29.049 / 78.155 / 24.400 / 0 EUR | +13 % | Konten 521100, 521101 im Teilergebnisplan |
 | Kreisbauernmuseum | je Besucher | 158,29 | 107,39 | 243,26 | 130,80 | 131,97 | 1.541 → 1.529 → 3.000 | −17 % | HH2025_T1 S. 520/522; HH2026_T1 S. 521/523; HH2027_T1 S. 505/508 |
+| ohne Gebäudeunterhalt | je Besucher | 152,02 | 105,04 | 232,88 | 124,93 | 131,97 | Gebäudeunterhalt: 9.664 / 6.183 / 15.867 / 17.600 / 0 EUR | −13 % | Konten 521100, 521101 im Teilergebnisplan |
 | Musikschule Merseburg | je Schüler | 1.071,56 | 1.264,48 | 1.243,37 | 1.125,81 | 1.491,35 | 749 → 751 → 775 | +39 % | HH2025_T1 S. 470/472; HH2026_T1 S. 474/476; HH2027_T1 S. 509/511 |
+| ohne Gebäudeunterhalt | je Schüler | 1.062,77 | 1.261,17 | 1.242,72 | 1.118,55 | 1.491,35 | Gebäudeunterhalt: 6.585 / 2.505 / 493 / 5.400 / 0 EUR | +40 % | Konten 521100, 521101 im Teilergebnisplan |
 | Musikschule Querfurt | je Schüler | 1.115,83 | 1.316,61 | 1.301,35 | 895,45 | 1.185,00 | 567 → 597 → 660 | +6 % | HH2025_T1 S. 473/476; HH2026_T1 S. 477/479; HH2027_T1 S. 512/515 |
+| ohne Gebäudeunterhalt | je Schüler | 1.066,87 | 1.267,00 | 1.267,64 | 854,85 | 1.185,00 | Gebäudeunterhalt: 27.763 / 28.177 / 20.130 / 26.800 / 0 EUR | +11 % | Konten 521100, 521101 im Teilergebnisplan |
 | Musikschule Halle | je Schüler | 759,75 | 959,19 | 1.006,62 | 826,50 | 907,41 | 792 → 750 → 850 | +19 % | HH2025_T1 S. 477/479; HH2026_T1 S. 480/482; HH2027_T1 S. 516/518 |
 | Volkshochschule | je Teilnehmer | 49,53 | 46,03 | 63,76 | 89,85 | 101,75 | 6.794 → 5.584 → 5.300 | +105 % | HH2025_T1 S. 480/483; HH2026_T1 S. 483/486; HH2027_T1 S. 465/468 |
 | Volkshochschule | je Kursstunde | 25,03 | 26,32 | 33,55 | 36,50 | 53,93 | 13.443 → 10.612 → 10.000 | +116 % | HH2025_T1 S. 480/483; HH2026_T1 S. 483/486; HH2027_T1 S. 465/468 |

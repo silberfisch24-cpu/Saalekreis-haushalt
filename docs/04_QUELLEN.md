@@ -76,6 +76,22 @@ kein ID-Scan), als ZIP in Christians Download-Ordner gespeichert und per Ordnerz
 SHA-256, Seiten, Bytes und getfile-id in `raw/pdf/MANIFEST.csv`. Davon neu im Repo: 27 (WP 2025 Teil 3–4 waren bytegleich vorhanden).
 Ohne Textebene (Bild, OCR nötig): große Teile von 2024 WP Teil 1 (48/105 S.) und Teil 3 (44/95 S.), 2025 WP Teil 2 (31/35 S.).
 
+### Vorjahre 2019–2023 aus Ratsinfo übernommen am 04.12.2026 (T1, über Christians Chrome)
+Nur Ablage, **keine Datenaufnahme** (Koordinator/Christian 04.12.2026). 49 neue PDF in `raw/pdf/`, Einträge in `raw/pdf/MANIFEST.csv`.
+
+| Jahr | Ratsinfo kvonr | Inhalt |
+|---|---|---|
+| HH 2020 | 2995 | Vorlage, HH-Plan (696 S.), geänderte Satzung/Gesamtplan, Anl. 2–5, Teil 3 WP |
+| NT 2020 | 3117 | Vorlage (Plan bytegleich vorhanden: `2020_NT1_Haushaltsplan.pdf`) |
+| HH 2021 | 3179 | Vorlage, Teil I (304 S.), Teil II Beteiligungen, Anl. 2–3 |
+| HH 2022 | 3367 | Vorlage, HH-Plan (306 S.), Teil II JA 2020/WP (2 Dateien), Anl. 2–3 |
+| NT 2022 | 3528 | Vorlage, 1. NT Lesefassung |
+| HH 2023 | 3581 | Vorlage, HH-Plan (732 S.), WP Teil 2 (4 Dateien), Anl. 2–3 |
+| JA 2019, 2020/2021 | 3751 | Vorlage, JA 2019, JA 2020–2021, Prüfbericht RPA, Stellungnahme |
+| JA 2022 | 4919 | Vorlage, Jahresabschluss (Prüfbericht bytegleich mit `2023_JA_Pruefbericht.pdf`, gemeinsamer Bericht 2022–2023) |
+
+Nicht gefunden: Nachträge 2021 und 2023 (keine Vorlage im Ratsinfo). WP 2023 Teil 2 überwiegend Scans ohne Textebene.
+
 ## Google Drive (Bestand Christian)
 | Datei | Drive-ID | Status |
 |---|---|---|

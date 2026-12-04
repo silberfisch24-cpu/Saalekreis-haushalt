@@ -81,6 +81,11 @@
   | Saalekreis § 34: 268 Fälle / 91.418 € je Fall 2027 | ✅ 24,5 Mio € / 268 = 91.418 € (stationäre HzE) | HH2027_T1 S. 645 |
   | Saalekreis: 120.112 € je Fall 2030 (+53 %) | ✅ 32,19 Mio € / 268; +53 % gilt gegenüber Ergebnis 2025 (78.297 €), gegenüber Plan 2027 +31 % | HH2027_T1 S. 645 |
 
+## Session 04.12.2026 – Saalekreis Vorjahre 2019–2023 (nur Ablage)
+- 51 Dokumente aus Ratsinfo (kvonr 2995, 3117, 3179, 3367, 3528, 3581, 3751, 4919) geladen, 2 bytegleiche Dubletten verworfen, 49 neu in `raw/pdf/`.
+- Alle PDF: Kopf/EOF ok, pdfinfo = Textseiten. Übersicht in `docs/04_QUELLEN.md`.
+- Keine Datenaufnahme (Struktur zuerst, Vorgabe Koordinator 04.12.).
+
 ## Ergebnisse (Dateien)
 - `raw/pdf/`: 2025_NT1_HH-Plan_Lesefassung, 2025_NT1_Korrektur-Vorbericht-Ruecklagen, 2026_Beschluss_Vorlage,
   2026_Beschluss_HH-Plan_Teil-II-WP, 2026_Beschluss_Anl2/Anl3/Anl3-Anh1/Anl3-Anh2, 2025_Beschluss_HH-Plan_Teil-II-WP_Teil-3/-4,

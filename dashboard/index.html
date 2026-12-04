@@ -1001,7 +1001,7 @@ function vAenderungen(){
   const nE=d.filter(a=>a.ab==="Ergebnisplan Anlage 2").length;
   const vz=v=>(v>0?"+":v<0?"−":"")+mio(Math.abs(v),2);
   const graf=grafVeraenderung({titel:"Die größten Änderungen im Ergebnisplan",unter:"je Position",quelle:`Anlage 2 zur BV 062/2026 ${KZ("R")}`,
-    items:d.filter(a=>a.ab==="Ergebnisplan Anlage 2").map(a=>({label:`${esc(a.txt||a.kto||"")}${a.pr?` (${esc(a.pr)})`:""}`,d:a.teil==="Erträge"?a.diff:-a.diff}))});
+    items:d.filter(a=>a.ab==="Ergebnisplan Anlage 2").map(a=>({label:`${esc(a.txt||a.kto||"")}${a.pr?` (${esc(a.pr)})`:""}, ${a.teil==="Erträge"?"Ertrag":"Aufwand"}`,d:a.teil==="Erträge"?a.diff:-a.diff}))});
   return `<div><p class="eyebrow">Haushalt 2027 · Anlage 2 zur BV 062/2026</p><h1>Änderungen gegenüber dem Entwurf</h1></div>
   <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.aenderungen}</p></div>
   <div class="m-kern"><h3>Auf einen Blick</h3><p>Die Verwaltung hat ${d.length} Positionen gegenüber dem Entwurf geändert, ${nE} davon im Ergebnisplan. Dort ändern sich die Erträge um ${vz(dE)} Mio. EUR und die Aufwendungen um ${vz(dA)} Mio. EUR; das Jahresergebnis ändert sich damit um ${vz(dE-dA)} Mio. EUR ${KZ("R")}${(()=>{const z=det.find(x=>x.typ!=="Detail"&&x.txt==="Ergebnisplan");return z?`, von ${mio(z.alt)} Mio. EUR im Entwurf auf ${mio(z.neu)} Mio. EUR (${beleg("HH2027_ANL2",z.s)})`:""})()}. Im Investitionsplan ändern sich die Auszahlungen um ${vz(dI)} Mio. EUR und die Einzahlungen um ${vz(dIe)} Mio. EUR ${KZ("R")}.</p></div>

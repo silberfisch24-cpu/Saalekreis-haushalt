@@ -328,6 +328,24 @@ def langfrist():
     return dict(plan_ist=pi, fp=fp, ja=ja), doks, seiten
 
 
+def berichte_md():
+    """Berichte der Analyse-Threads als Markdown (analysen/**/*.md, docs/06_RECHTSGRUNDLAGEN.md), unverändert; eingebundene
+    SVG-Grafiken als data-URI. Der Atlas zeigt sie als eigene Seite (#b-<Pfad>) statt auf GitHub zu verweisen."""
+    import base64
+    out = {}
+    for f in sorted(list((ROOT / "analysen").rglob("*.md")) + [ROOT / "docs" / "06_RECHTSGRUNDLAGEN.md"]):
+        if not f.exists():
+            continue
+        t = f.read_text(encoding="utf-8")
+        def bild(m):
+            g = (f.parent / m.group(2)).resolve()
+            if g.suffix == ".svg" and g.exists() and ROOT in g.parents:
+                return f"![{m.group(1)}](data:image/svg+xml;base64,{base64.b64encode(g.read_bytes()).decode()})"
+            return m.group(0)
+        out[str(f.relative_to(ROOT))] = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", bild, t)
+    return out
+
+
 def main(outdir):
     out = pathlib.Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -436,6 +454,7 @@ def main(outdir):
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     seiten = q("""SELECT dokument_id, seite, text FROM seite WHERE verfahren='pdfplumber' AND length(trim(text)) > 0
                   ORDER BY dokument_id, seite""") + seiten26
+    (out / "berichte.json").write_text(json.dumps(berichte_md(), ensure_ascii=False, separators=(",", ":")))
     (out / "seiten.json").write_text(json.dumps(seiten, ensure_ascii=False, separators=(",", ":")))
     for f in ("daten.json", "seiten.json"):
         print(f, round((out / f).stat().st_size / 1e6, 2), "MB")

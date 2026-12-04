@@ -167,7 +167,7 @@ S. 649). Für den Kreishaushalt sind die UMA-Werte kaum relevant, weil das Land 
 Produkt schloss mit −313.965,27 EUR (S. 650, 651).
 
 <!-- NORMIERUNG -->
-| Jahr | Einwohner | Zehn Hilfearten je Einwohner | Zuschuss Teilbudget 07 je Einwohner |
+| Jahr | Einwohner | Zehn Hilfearten je Einwohner | Zuschuss Teilbudget 07 (ohne Querbudgets) je Einwohner |
 |---|---:|---:|---:|
 | 2016 | 185.951 | 70 € | – |
 | 2019 | 183.815 | 117 € | 179 € |

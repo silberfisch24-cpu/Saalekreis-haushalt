@@ -277,7 +277,7 @@ def main():
            "Vorjahreswert fortgeschrieben. Die Prognosen der Pläne lagen regelmäßig unter dem späteren Ist (z. B. Plan 2024 im HH 2025: "
            "178.748; Ist 2024: 182.451).", "",
            "## N2 Jugendhilfe je Einwohner [R]", "",
-           "| Jahr | Einwohner | Zehn Hilfearten, Aufwand | je Einwohner | Zuschuss Teilbudget 07 | je Einwohner |", "|---|---:|---:|---:|---:|---:|"]
+           "| Jahr | Einwohner | Zehn Hilfearten, Aufwand | je Einwohner | Zuschuss Teilbudget 07 (ohne Querbudgets) | je Einwohner |", "|---|---:|---:|---:|---:|---:|"]
     for x in je_ew:
         if not x["einwohner"]:
             continue
@@ -330,7 +330,7 @@ def main():
 
     # ---------------- Block im Bericht
     e = {x["jahr"]: x for x in je_ew}
-    bl = ["| Jahr | Einwohner | Zehn Hilfearten je Einwohner | Zuschuss Teilbudget 07 je Einwohner |", "|---|---:|---:|---:|"]
+    bl = ["| Jahr | Einwohner | Zehn Hilfearten je Einwohner | Zuschuss Teilbudget 07 (ohne Querbudgets) je Einwohner |", "|---|---:|---:|---:|"]
     for j in (2016, 2019, 2020, 2023, 2024, 2025, 2026, 2027):
         x = e[j]
         bl.append(f"| {j}{'' if j <= 2025 else ' Plan'} | {de(x['einwohner'])} | {de(x['hilfen_je_ew']) + ' €' if x['hilfen_je_ew'] else '–'} | "

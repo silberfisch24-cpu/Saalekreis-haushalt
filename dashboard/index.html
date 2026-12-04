@@ -205,6 +205,9 @@ nav.n2 a[aria-current="page"]{font-weight:600;color:var(--accent);border-bottom:
 #nav3 button.th[aria-current]{background:var(--accent);color:var(--surface)}
 #nav3 select{display:none}
 @media (max-width:900px){.brand span{display:none}}
+/* Tablet hochkant: Stufe 2 und 3 einzeilig, seitlich wischbar, damit die feste Kopfzeile niedrig bleibt (Hinweis P, 04.12.2026) */
+@media (min-width:561px) and (max-width:1100px){nav.n2,#nav3 .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav.n2::-webkit-scrollbar,#nav3 .wrap::-webkit-scrollbar{display:none}
+  #nav3 .grp{flex-wrap:nowrap}#nav3 .lbl{flex:none}}
 @media (max-width:560px){.n1{width:100%;order:3}.n1 a{flex:1;text-align:center;padding:6px 8px}
   nav.n2{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px;padding-bottom:4px;scrollbar-width:none}nav.n2::-webkit-scrollbar{display:none}
   #nav3 .wrap>:not(select){display:none}#nav3 select{display:block;width:100%;font:inherit;font-size:16px;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg)}}
@@ -821,6 +824,7 @@ function nav3Zeichnen(){
     if(z.length<2){inner="";} else opt=`<option value="" selected>Zu Abschnitt springen …</option>`+opt;
   }
   n.innerHTML=inner?`<div class="wrap"><span class="lbl">${lbl}</span>${inner}<select aria-label="${lbl}">${opt}</select></div>`:"";
+  const w=n.querySelector(".wrap"), ak=n.querySelector(".grp")||n.querySelector("[aria-current]"); if(w&&ak&&w.scrollWidth>w.clientWidth) w.scrollLeft=Math.max(0,ak.offsetLeft-w.offsetLeft-80);
   kopfHoehe(); sprungAktiv();
 }
 function kopfHoehe(){const k=document.querySelector("header.top"); const h=getComputedStyle(k).position==="sticky"?k.offsetHeight:0; document.documentElement.style.setProperty("--kopfh",h+"px"); return h;}

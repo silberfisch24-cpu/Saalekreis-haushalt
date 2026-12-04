@@ -782,7 +782,7 @@ const NAV2={hh:[["start","Übersicht"],["gesamt","Gesamtplan"],["teilhaushalte",
 const GGK=[["bund","Bund"],["land","Land"],["gem","Gemeinden"],["dritte","übrige Dritte"],["ohne","ohne Geldgeber (nicht zahlungswirksam)"],["allg","allgemeine Deckungsmittel"]];
 const GG_NICHT_FREMD=["allg","ohne"]; // zählen nicht als Mitfinanzierung durch andere (Prüfung T5, 04.12.2026)
 /* Durchgeleitete Landesmittel (Hinweis T5, Einstufung [E]): finanzieren keine eigene Aufgabe des Kreises mit */
-const GG_DURCH={"414107":{pr:"36111",b:39300000,t:"Kita-Zuweisung, an die Gemeinden weitergeleitet",s:630},"448104":{t:"Erstattung Geschwisterregelung, an die Gemeinden weitergeleitet",s:630},"414114":{pr:"54711",t:"ÖPNV-Zuweisung, an die HAVAG weitergeleitet",s:618}};
+const GG_DURCH={"414107":{pr:"36111",b:39252000,t:"Kita-Zuweisung, an die Gemeinden weitergeleitet",s:630},"448104":{t:"Erstattung Geschwisterregelung, an die Gemeinden weitergeleitet",s:630},"414114":{pr:"54711",t:"ÖPNV-Zuweisung, an die HAVAG weitergeleitet",s:618}};
 const GGN=Object.fromEntries(GGK);
 function geldgeber(kto,pr){ // Einstufung T11 nach Kontenbezeichnung (Kontenrahmen LSA), siehe analysen/gegenfinanzierung/GELDGEBER_KONTEN.md
   const k=String(kto||"");
@@ -835,7 +835,8 @@ function gfKern(S,wem,gesamt=false){
   else{t=`Von den Aufwendungen ${wem} 2027 (${b(a)}) bezahlen andere ${pzQ(S.quote[2027])}${lst?`: ${lst}`:""} ${KZ("R")}. `;
     t+=S.kreis[2027]>=0?`Selbst trägt der Kreis ${b(S.kreis[2027])}.`:`Die Erträge übersteigen den Aufwand um ${b(-S.kreis[2027])}.`;
   }
-  if(!gesamt&&(S.g.allg[2027]||0)>0){t+=` Dazu kommen allgemeine Deckungsmittel (Kreisumlage, Zuweisungen nach dem FAG) von ${b(S.g.allg[2027])}; sie sind nicht an eine Aufgabe gebunden und zählen hier nicht als Mitfinanzierung.`;}
+  if(!gesamt&&(S.g.allg[2027]||0)>0){const zi=S.kto.filter(z=>/^(461500|461700|469300)$/.test(z.kto)).reduce((x,z)=>x+(z.w[2027]||0),0),art=[S.g.allg[2027]-zi>0.5?"Kreisumlage, Zuweisungen nach dem FAG":"",zi>0.5?"Zins- und Finanzerträge":""].filter(Boolean).join("; ");
+    t+=` Dazu kommen allgemeine Deckungsmittel (${art}) von ${b(S.g.allg[2027])}; sie sind nicht an eine Aufgabe gebunden und zählen hier nicht als Mitfinanzierung.`;}
   if(!gesamt&&(S.g.ohne[2027]||0)>=0.01*a) t+=` Weitere ${b(S.g.ohne[2027])} sind Erträge ohne Geldgeber, vor allem die Auflösung von Sonderposten; sie fließen 2027 nicht als Geld zu.`;
   const du=gfDurch(S); if(du.sum>=0.02*a) t+=` Von den Landesmitteln leitet der Kreis ${b(du.sum)} weiter (${du.txt}) ${KZ("E")}.`;
   const q25=S.quote[2025],q30=S.quote[2030];

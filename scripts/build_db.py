@@ -101,7 +101,8 @@ def load_dokumente(con):
             seiten = re.match(r"\d+", r.get("seiten", "") or "")
             con.execute("""INSERT OR IGNORE INTO dokument (dokument_id,haushaltsjahr,stand,dokumentart,titel,vorlage_nr,datei,
                            sha256,seiten,textebene,vollstaendig,geladen,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,1,0,?)""",
-                        (did, int(r["haushaltsjahr"]), stand, "Textfassung" if sub == "text" else "PDF",
+                        (did, int(re.findall(r"\d{4}", r["haushaltsjahr"])[-1]), stand,  # Zeitraum „2019-2021“: letztes Jahr
+           "Textfassung" if sub == "text" else "PDF",
                          r.get("dokument") or r["datei"], r.get("vorlage") or None, datei, r["sha256"],
                          int(seiten.group()) if seiten else None, "text" if sub == "text" else None,
                          "nur registriert – Datenaufnahme Vorjahre noch nicht freigegeben"))

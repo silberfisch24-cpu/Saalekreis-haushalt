@@ -29,6 +29,23 @@ Mehrere Aussagen zu einer Einheit: je Aussage ein Faktencheck-Block (drei Zeilen
 (Aussage | Seite | Bewertung) darf zusätzlich am Ende stehen, ersetzt aber die Blöcke nicht. Grund: lange Zitate und
 Zahlensätze sind in Tabellenzellen (auch im Atlas) schlecht lesbar.
 
+## Muster für Auswertungen im Atlas (Christian, 04.12.2026)
+
+Der Atlas wird der ganzen Fraktion zur Verfügung gestellt; die meisten Leser sind nur oberflächlich eingearbeitet.
+Er hat deshalb zwei getrennte Teile: **Haushalt 2027** (Nachschlagewerk wie in der Satzung, ohne Wertung) und
+**Auswertungen** (gezielte Fragen). Jede Auswertung und jeder ihrer Teilabschnitte folgt drei Ebenen:
+
+1. **Einführung** – zwei, drei Sätze: worum es geht und warum es zählt, ohne Fachjargon.
+2. **Kernaussage mit ein bis zwei Grafiken** – die Grafik trägt die Aussage, der Text erklärt sie in ganzen Sätzen
+   (Zahlen mit Seite, Kennzeichen [R], [E], [KI] wie unten). Lieber ein Satz weniger als einer zu viel.
+3. **Für Spezialisten** – Tabellen, Zahlenreihen, Methodik und Belege, im Atlas standardmäßig eingeklappt.
+
+Regeln: Zahlen in Einführung, Kernaussage und Grafik stammen aus der geprüften Auswertung (keine neuen Rechnungen);
+Grafiken rechnen nur mit Werten der Datenbasis und nennen ihre Quelle. Jede neue Auswertung liefert für den Atlas
+Einführung, Kernaussage (höchstens vier Sätze), Frage als Überschrift und Kurzfassung (ein Satz) mit; T2 bzw. der
+Atlas-Thread trägt sie in `AW` in `dashboard/index.html` ein, Einführungen der Teilabschnitte in `AW[..].abschnitte`.
+„Weniger ist mehr.“
+
 ## Bewertungsstufen (fest)
 
 | Stufe | wann |

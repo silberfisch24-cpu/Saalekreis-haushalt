@@ -57,6 +57,17 @@ Museen und die Musikschulen Merseburg und Querfurt (Abschnitt 1a der Auswertung)
 gemeldetem Besucher kamen 9,59 EUR herein [R]. Entweder fehlen Besucher in der Zählung, oder das Konto enthält andere
 Erlöse. Gleichzeitig plant das Museum für jedes Jahr ab 2025 mit 3.000 Besuchern (HH2026_T1 S. 521, S. 505).
 
+**Investitionen der Burg [R].** Für 2026 bis 2030 sind die Bauinvestitionen vollständig mit Maßnahmennummer geplant
+(Anl. 3 und 4, S. 108–109, 114). Lücken: Ist-Auszahlungen je Maßnahme 2023 bis 2025 stehen in keinem Plan. Beim
+„Dicker Heinrich“ passen die im Text genannten Förderquoten (43/35/22 %) nicht zur Tranche 2026, die in beiden Plänen ohne
+Förderung steht (350 TEUR; HH2026_T1 S. 117, S. 109); ob die Tranche 2025 (1,0 Mio. EUR mit Förderung) und der Eselstall
+(300 TEUR 2025, HH2026_T1 S. 116) gebaut wurden, sagt kein Plan. Zuwegung/Parkplatz ist verschoben: 401 TEUR für 2027 im
+Haushalt 2026, im Haushalt 2027 0 EUR mit dem Vermerk „eventuell 2031“ (S. 109), ohne Begründung. Die
+Dachsanierung der Scheune des Bauernmuseums (425 TEUR 2027/2028) steht im Produkt der Burg (S. 108–109). Die Sanierung des
+Fürstenhauses (1,2 Mio. EUR 2030) ist Unterhaltung im Ergebnisplan, keine Investition (S. 98). Einzelheiten Abschnitt 2.1.
+
+![Gebäudeunterhalt der Kulturprodukte und des Immobilienmanagements 2023–2028](grafiken/gebaeudeunterhalt_verlagerung.svg)
+
 **Gegenprobe Museum Schloss Merseburg [R].** Hier passen Erlös und Zählung: 2025 7.822 bis 15.644 Zahlende bei 12.110
 gemeldeten Besuchern (S. 497–498). Das zeigt, dass der Gegencheck selbst trägt.
 
@@ -66,7 +77,7 @@ die Verlagerung des Gebäudeunterhalts günstiger als die Vorjahre.
 
 **Fragen an die Verwaltung:** Wie werden Besucher gezählt (Museum, Burghof, Veranstaltungen)? Auf welchem Konto stehen die
 Veranstaltungserlöse, und warum steht 446111 auf 0? Gibt es eine Entgeltordnung mit Preisen je Jahr? Wie viel des
-Gebäudeunterhalts in 11171 entfällt 2027 auf die Burg und die Museen? Was enthält 446102 beim Kreisbauernmuseum 2025?
+Gebäudeunterhalts in 11171 entfällt 2027 auf die Burg und die Museen? Wurden Eselstall und „Dicker Heinrich“ 2025 gebaut, und mit welcher Förderung? Was enthält 446102 beim Kreisbauernmuseum 2025?
 
 **Bewertung:** bleibt Christian vorbehalten.
 

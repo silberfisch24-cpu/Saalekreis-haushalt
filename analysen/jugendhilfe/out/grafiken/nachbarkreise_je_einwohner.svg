@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" width="640" height="190" role="img" aria-label="Hilfen für junge Menschen je Einwohner, Ansatz 2027">
+<title>Hilfen für junge Menschen je Einwohner, Ansatz 2027</title>
+<style>svg{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}.bg{fill:#fff}.t{font-size:13px;font-weight:600;fill:#17211f}.v{font-size:12px;fill:#17211f}.s{font-size:10.5px;fill:#5b6b67}.a{fill:#0072b2}.n{fill:#9aa7a4}@media (prefers-color-scheme: dark){.bg{fill:#18211f}.t,.v{fill:#e4ece9}.s{fill:#97a8a3}.a{fill:#56b4e9}.n{fill:#5f6e6a}}</style>
+<rect class="bg" width="640" height="190" rx="6"/>
+<text class="t" x="12" y="22">Hilfen für junge Menschen je Einwohner, Ansatz 2027</text>
+<text class="v" x="142" y="55" text-anchor="end">Mansfeld-Südharz</text>
+<rect class="n" x="150" y="43" width="365.2" height="18" rx="2"/>
+<text class="v" x="521.2" y="56">428 €</text>
+<text class="v" x="142" y="85" text-anchor="end">Anhalt-Bitterfeld</text>
+<rect class="n" x="150" y="73" width="215.1" height="18" rx="2"/>
+<text class="v" x="371.1" y="86">252 €</text>
+<text class="v" x="142" y="115" text-anchor="end">Saalekreis</text>
+<rect class="a" x="150" y="103" width="212.2" height="18" rx="2"/>
+<text class="v" x="368.2" y="116">249 €</text>
+<text class="v" x="142" y="145" text-anchor="end">Burgenlandkreis ¹</text>
+<rect class="n" x="150" y="133" width="200.4" height="18" rx="2"/>
+<text class="v" x="356.4" y="146">235 €</text>
+<text class="s" x="12" y="180">Quelle: Haushaltspläne der Kreise (Belege im Bericht); Einwohner 31.12.2024 laut Landkreistag.</text>
+</svg>

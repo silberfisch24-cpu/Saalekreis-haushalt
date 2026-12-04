@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="Steigerung zum Vorjahr in %">
+<title>Steigerung zum Vorjahr in %</title>
+<style>svg{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}.bg{fill:#fff}.t{font-size:13px;font-weight:600;fill:#17211f}.v{font-size:10px;fill:#17211f}.s{font-size:10.5px;fill:#5b6b67}.b{stroke:#b9c4c1}.a{fill:#0072b2}.n1{fill:#c9d1cf}.n2{fill:#9aa7a4}.n3{fill:#6b7a76}@media (prefers-color-scheme: dark){.bg{fill:#18211f}.t,.v{fill:#e4ece9}.s{fill:#97a8a3}.b{stroke:#3d4c48}.a{fill:#56b4e9}.n1{fill:#3a4845}.n2{fill:#5f6e6a}.n3{fill:#8a9a96}}</style>
+<rect class="bg" width="640" height="260" rx="6"/>
+<text class="t" x="12" y="22">Steigerung zum Vorjahr in %</text>
+<line class="b" x1="40" x2="628" y1="163.8" y2="163.8"/>
+<text class="s" x="138.0" y="222" text-anchor="middle">2025</text>
+<rect class="a" x="48.0" y="78.6" width="43.0" height="85.2"><title>Saalekreis 2025: +18 %</title></rect>
+<text class="v" x="69.5" y="75.6" text-anchor="middle">18</text>
+<rect class="n2" x="138.0" y="121.2" width="43.0" height="42.6"><title>Burgenlandkreis 2025: +9 %</title></rect>
+<text class="v" x="159.5" y="118.2" text-anchor="middle">9</text>
+<rect class="n3" x="183.0" y="153.2" width="43.0" height="10.7"><title>Mansfeld-Südharz 2025: +2 %</title></rect>
+<text class="v" x="204.5" y="150.2" text-anchor="middle">2</text>
+<text class="s" x="334.0" y="222" text-anchor="middle">2026</text>
+<rect class="a" x="244.0" y="97.5" width="43.0" height="66.3"><title>Saalekreis 2026: +14 %</title></rect>
+<text class="v" x="265.5" y="94.5" text-anchor="middle">14</text>
+<rect class="n1" x="289.0" y="163.8" width="43.0" height="36.8"><title>Anhalt-Bitterfeld 2026: −8 %</title></rect>
+<text class="v" x="310.5" y="211.6" text-anchor="middle">−8</text>
+<rect class="n2" x="334.0" y="108.6" width="43.0" height="55.2"><title>Burgenlandkreis 2026: +11 %</title></rect>
+<text class="v" x="355.5" y="105.6" text-anchor="middle">11</text>
+<rect class="n3" x="379.0" y="78.6" width="43.0" height="85.2"><title>Mansfeld-Südharz 2026: +18 %</title></rect>
+<text class="v" x="400.5" y="75.6" text-anchor="middle">18</text>
+<text class="s" x="530.0" y="222" text-anchor="middle">2027</text>
+<rect class="a" x="440.0" y="116.4" width="43.0" height="47.5"><title>Saalekreis 2027: +10 %</title></rect>
+<text class="v" x="461.5" y="113.4" text-anchor="middle">10</text>
+<rect class="n1" x="485.0" y="57.3" width="43.0" height="106.5"><title>Anhalt-Bitterfeld 2027: +22 %</title></rect>
+<text class="v" x="506.5" y="54.3" text-anchor="middle">22</text>
+<rect class="n2" x="530.0" y="163.8" width="43.0" height="1.0"><title>Burgenlandkreis 2027: ±0 %</title></rect>
+<text class="v" x="551.5" y="175.8" text-anchor="middle">0</text>
+<rect class="n3" x="575.0" y="107.7" width="43.0" height="56.2"><title>Mansfeld-Südharz 2027: +12 %</title></rect>
+<text class="v" x="596.5" y="104.7" text-anchor="middle">12</text>
+<rect class="a" x="12" y="236" width="10" height="10"/><text class="s" x="26" y="245">Saalekreis</text>
+<rect class="n1" x="112" y="236" width="10" height="10"/><text class="s" x="126" y="245">Anhalt-Bitterfeld</text>
+<rect class="n2" x="261" y="236" width="10" height="10"/><text class="s" x="275" y="245">Burgenlandkreis</text>
+<rect class="n3" x="396" y="236" width="10" height="10"/><text class="s" x="410" y="245">Mansfeld-Südharz</text>
+<text class="s" x="12" y="258">% zum Vorjahr; Ist bzw. Ansatz wie im jeweiligen Plan. Burgenlandkreis 2025 Ansatz, 2027 Finanzplanung; Anhalt-Bitterfeld 2025 fehlt (kein Ergebnis 2024 veröffentlicht).</text>
+</svg>

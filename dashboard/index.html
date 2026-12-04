@@ -139,7 +139,7 @@ footer{font-size:12px;color:var(--muted)}
 .bt h2.mdh{font-size:20px}.bt h3.mdh{font-size:18px}.bt h4.mdh{font-size:15.5px}.bt h5.mdh,.bt h6.mdh{font-size:14.5px}
 .bt img{display:block;max-width:min(100%,820px)}.mdq{margin:8px 0;padding:6px 12px;border-left:3px solid var(--line);color:var(--muted)}
 .mdpre{background:var(--sunken);padding:8px 10px;border-radius:4px;overflow:auto;font-size:12.5px}
-/* T11: zwei Teile, Muster Einführung → Kernaussage mit Grafik → Spezialisten */
+/* T11: zwei Teile, Muster Einführung → Kernaussage mit Grafik → Weitere Details */
 .navs{display:flex;flex-direction:column;gap:2px;padding-bottom:8px}
 nav.quick .navlbl{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);min-width:9.5em;font-weight:600}
 nav.quick.aw .navlbl{color:var(--accent)}
@@ -175,6 +175,18 @@ details.spez[open]>summary{margin-bottom:8px}
 nav.sprung{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
 section.block[id]{scroll-margin-top:150px}
 @media (max-width:560px){header.top{position:static}section.block[id]{scroll-margin-top:12px}figure.graf text{font-size:17px}figure.graf text.val{font-size:17px}nav.quick .navlbl{min-width:0;width:100%}}
+/* T11 Runde 2: Ämterzeile, Weitere Details, Querbudgets */
+nav.quick.amt{display:none;font-size:12.5px;gap:4px 12px;padding-block:0 6px}
+nav.quick.amt.offen{display:flex}
+nav.quick.amt .sep{width:1px;align-self:stretch;background:var(--line);margin:2px 2px}
+nav.quick.amt a.qbl{color:var(--muted)}
+select.amtwahl{display:none;font:inherit;padding:4px 6px;max-width:100%}
+section.weitere>h2{font-size:15px;color:var(--muted);margin-bottom:2px}
+section.weitere details.spez{margin-top:4px}
+details.qb{border-top:1px solid var(--line);padding:8px 0}details.qb>summary{cursor:pointer;line-height:1.5}details.qb>summary .hint{display:inline}
+details.qb[open]>summary{margin-bottom:8px}
+.hbl a{color:inherit}
+@media (max-width:560px){nav.quick.amt.offen{justify-content:flex-start}nav.quick.amt.offen a,nav.quick.amt.offen .sep{display:none}nav.quick.amt.offen select.amtwahl{display:block}}
 </style>
 
 <header class="top">
@@ -190,8 +202,8 @@ section.block[id]{scroll-margin-top:150px}
     </div>
   </div>
   <div class="wrap navs"><nav class="quick" aria-label="Haushalt 2027 nachschlagen"><span class="navlbl">Haushalt 2027</span>
-    <a href="#start">Übersicht</a><a href="#gesamt">Gesamtplan</a><a href="#teilhaushalte">Teilhaushalte</a><a href="#aemter">Ämter</a><a href="#orte">Gemeinden</a><a href="#jahre">Jahresvergleich</a><a href="#aenderungen">Änderungen zum Entwurf</a><a href="#pruefung">Datenprüfung</a>
-  </nav><nav class="quick aw" aria-label="Auswertungen"><span class="navlbl">Auswertungen</span>
+    <a href="#start">Übersicht</a><a href="#gesamt">Gesamtplan</a><a href="#teilhaushalte">Teilhaushalte</a><a href="#aemter">Ämter ▾</a><a href="#orte">Gemeinden</a><a href="#jahre">Jahresvergleich</a><a href="#aenderungen">Änderungen zum Entwurf</a>
+  </nav><nav class="quick amt" id="amtnav" aria-label="Ämter"></nav><nav class="quick aw" aria-label="Auswertungen"><span class="navlbl">Auswertungen</span>
     <a href="#auswertungen">Alle Auswertungen</a><a href="#lage">Haushaltslage</a><a href="#schulden">Schulden &amp; Rücklagen</a><a href="#leuna">Kreisumlage &amp; Leuna</a><a href="#stellen">Personal</a><a href="#jugendhilfe">Jugendhilfe</a><a href="#aufgaben">Pflicht/freiwillig</a><a href="#freiwillig">Freiwillige Leistungen</a>
   </nav></div>
 </header>
@@ -292,7 +304,7 @@ function sumW(list){const o={};list.forEach(w=>J.forEach(j=>{if(w&&w[j]!==undefi
 
 /* ---------- T11: Zwei Teile (Nachschlagewerk | Auswertungen) und Muster je Auswertung ----------
    Muster (Christian, 04.12.2026): Einführung (worum es geht, warum es zählt) → Kernaussage mit 1–2 Grafiken →
-   Tabellen, Zahlenreihen und Belege für Spezialisten, standardmäßig eingeklappt. Zahlen der Texte stammen aus den
+   Tabellen, Zahlenreihen und Belege unter „Weitere Details“, standardmäßig eingeklappt. Zahlen der Texte stammen aus den
    geprüften Auswertungen (Bericht und Seite je Satz), Grafiken rechnen nur mit Werten aus daten.json. */
 const S27=n=>beleg("HH2027_T1",n);
 const KZ=k=>`<span class="badge" title="${esc(BK[k]||"")}">${k}</span>`;
@@ -360,6 +372,7 @@ const AW={
     kern:()=>`Die Kreditschulden sinken bis Ende 2026 auf 38,9 Mio. EUR und steigen nach Plan bis 2030 auf 69,3 Mio. EUR; der Höchststand liegt 2029 bei 72,8 Mio. EUR ${KZ("R")} (${S27(36)}, ${S27(94)}). Beide Rücklagen sind Ende 2026 nahezu verbraucht (${S27(92)}). Für die ordentliche Rücklage nennt der Plan zwei verschiedene Stände zu Beginn 2027 (19,7 Mio. EUR auf ${S27(92)}, 24,6 Mio. EUR auf ${S27(769)}); die Differenz ist ungeklärt. Aus dem Sondervermögen erhält der Kreis 56,7 Mio. EUR; 12 der 13 Maßnahmen standen schon in früheren Plänen ${KZ("R")}.`,
     kurz:()=>`Die Kreditschulden steigen von 38,9 Mio. EUR Ende 2026 auf 69,3 Mio. EUR 2030. Beide Rücklagen sind Ende 2026 nahezu verbraucht.`,
     grafiken:()=>[grafKredite()],
+    gruppen:[{titel:"Hintergrund: Recht und Methode",einf:"Was Bundes- und Landesrecht zum Sondervermögen sagen und wie der Abgleich mit den Plänen 2024 bis 2026 gemacht wurde.",teile:["Rechtliche Einordnung","Vorjahresvergleich"]}],
     abschnitte:{"Kreditschulden":"Stand der Kredite für Investitionen am Jahresende, dazu Neuaufnahme und Tilgung. Bis 2025 Ist, ab 2026 Plan.",
       "Übersicht der Verbindlichkeiten":"Alle Verbindlichkeiten laut Übersicht im Haushaltsplan, nicht nur Kredite, jeweils zu Jahresbeginn.",
       "Ordentliche Rücklage":"Die ordentliche Rücklage gleicht Fehlbeträge im Ergebnishaushalt aus. Der Plan nennt für Beginn 2027 zwei verschiedene Stände; die Tabelle stellt beide Herleitungen nebeneinander.",
@@ -375,7 +388,7 @@ const AW={
     einf:()=>`Die 20 Gemeinden zahlen dem Kreis die Kreisumlage, einen festen Anteil ihrer Steuerkraft; 2027 plant der Kreis damit 123.654,7 TEUR (${beleg("HH2027_ANL3",3)}). Leuna hat wegen des Chemiestandorts sehr hohe, aber stark schwankende Gewerbesteuer. Diese Auswertung zeigt, wann und wie viel davon im Kreishaushalt ankommt und wie sich die Last auf die Gemeinden verteilt.`,
     kern:()=>`Gewerbesteuer in Leuna wirkt erst zwei Jahre später im Kreishaushalt, und netto bleibt wenig: Bei 10 Mio. EUR mehr Gewerbesteuer steigt die Kreisumlage um rund 4,05 Mio. EUR, nach den Gegenwirkungen im Finanzausgleich bleiben dem Kreis zwischen rund 0,7 Mio. EUR und 0 EUR ${KZ("M")}. Langfristig verschiebt sich die Last zu den übrigen 19 Gemeinden: Sie zahlten 2019 zusammen 70,0 Mio. EUR, 2026 96,5 Mio. EUR (+38 %) ${KZ("R")}.`,
     kurz:()=>`Mehr Gewerbesteuer in Leuna bringt dem Kreis netto wenig. Die Last der übrigen 19 Gemeinden stieg von 2019 bis 2026 um 38 %.`,
-    grafiken:()=>[grafKreisumlage()],
+    grafiken:()=>[grafLeunaWeg(),grafKreisumlage()],
     abschnitte:{"Zeitleiste":"Die wichtigsten Geldflüsse zwischen Leuna, Land und Kreis Jahr für Jahr. Die kleine Kurve zeigt den Verlauf.",
       "Langfristreihe":"Wie viel Kreisumlage Leuna und die übrigen 19 Gemeinden seit 2019 gezahlt haben und wie sich der Anteil Leunas verschoben hat.",
       "Kreisumlage: woher":"Die Kreisumlage steigt 2027 gegenüber 2026. Die Tabelle zerlegt den Anstieg in die Bestandteile der Umlagegrundlage.",
@@ -386,6 +399,8 @@ const AW={
     kern:()=>`2027 bleibt die Zahl der Dauerstellen mit 1.021,6 gleich (${S27(38)}); seit 2021 ist sie um 115,5 Stellen gestiegen ${KZ("R")}. Besetzt sind an jedem Stichtag seit 2018 zwischen 87 % und 91 % ${KZ("R")}. Der Personalaufwand steigt 2027 um 2,5 Mio. EUR auf 81,8 Mio. EUR (${S27(120)}). Das Personalbudget wurde von 2020 bis 2025 jedes Jahr unterschritten ${KZ("R")}.`,
     kurz:()=>`Die Dauerstellen bleiben 2027 bei 1.021,6. Besetzt sind rund 90 %, das Personalbudget wird jedes Jahr unterschritten.`,
     grafiken:()=>[grafStellen(),grafPersonalbudget()],
+    gruppen:[{titel:"Stellen insgesamt",einf:"Wie viele Stellen der Stellenplan vorsieht und wie viele besetzt sind, 2027 und über die Jahre seit 2018. Die einzelnen Tabellen sind aufklappbar.",teile:["Stellenübersicht","Stellenplan Kernverwaltung","Stellen über die Jahre","Stellen langfristig","Nachwuchs"]},
+      {titel:"Stellen und Personal je Amt",einf:"Für jedes Amt Soll, Besetzung und Personalaufwand. Die Kennzeichen P1 bis P9 markieren auffällige Muster (Einstufung T4).",teile:["Stellen und Personalaufwand je Amt","Personal je Amt"]}],
     abschnitte:{"Stellenübersicht":"Die Stellenübersicht des Vorberichts 2022 bis 2027, wie gedruckt.",
       "Stellenplan Kernverwaltung":"Die Summenzeilen des Stellenplans: Soll 2027, Soll 2026 und die Besetzung am 30.06.2026.",
       "Stellen über die Jahre":"Wie sich Soll und Besetzung seit 2021 entwickelt haben, wie im jeweiligen Vorbericht gedruckt.",
@@ -399,7 +414,7 @@ const AW={
     einf:()=>`Die Hilfen zur Erziehung und verwandte Leistungen nach dem SGB VIII sind Pflichtaufgaben des Kreises (Teilhaushalt 07). Für die Steuerung zählt, ob der Aufwand steigt, weil es mehr Fälle gibt, oder weil jeder Fall teurer wird.`,
     kern:()=>`Der Zuschussbedarf der Jugendhilfe steigt 2027 um 4,1 Mio. EUR auf 74,0 Mio. EUR und bis 2030 laut Finanzplanung auf 85,0 Mio. EUR (${S27(623)}). Seit 2016 hat sich der Aufwand der zehn Hilfearten fast verdreifacht; je Einwohner stieg er von 70 EUR (2016) auf 206 EUR (Ist 2025) ${KZ("R")}. Bis 2020 trugen mehr Fälle und höhere Kosten je Fall je etwa die Hälfte, seit 2020 allein die Kosten je Fall ${KZ("R")}. 2027 ist es umgekehrt: Bei den zehn Hilfearten gehen von 4,0 Mio. EUR Mehraufwand 2,4 Mio. EUR auf mehr Fälle zurück ${KZ("R")}.`,
     kurz:()=>`Der Zuschussbedarf steigt 2027 auf 74,0 Mio. EUR. Je Einwohner hat sich der Aufwand der Hilfen seit 2016 fast verdreifacht.`,
-    grafiken:()=>[grafJugend()],
+    grafiken:()=>[grafJugend(),grafJugendMenge()],
     abschnitte:{"Hilfearten":"Aufwand je Hilfeart von 2025 bis 2030. ▸ öffnet Fälle und Aufwand je Fall.",
       "Fallzahl und Aufwand je Fall":"Für jede Hilfeart zwei Kurven: wie viele Fälle es gibt und was ein Fall kostet.",
       "Jugendhilfe je Einwohner":"Aufwand und Zuschuss bezogen auf die Einwohnerzahl, damit die Jahre vergleichbar werden.",
@@ -411,8 +426,7 @@ const AW={
     kern:()=>`Gestaltbar sind 2027 rund 119,3 Mio. EUR Zuschussbedarf, davon nur 10,1 Mio. EUR in 15 freiwilligen Produkten ${KZ("E")}. Der größte gestaltbare Teil sind Pflichtaufgaben, deren Umfang der Kreis selbst bestimmt: 76,6 Mio. EUR in den Fachaufgaben, darunter die Schulträgerschaft mit 46,2 Mio. EUR, und 32,7 Mio. EUR in den internen Diensten ${KZ("E")}. Weitere 117,4 Mio. EUR sind Pflicht ohne Spielraum ${KZ("E")}.`,
     kurz:()=>`Von 119,3 Mio. EUR gestaltbarem Zuschussbedarf sind nur 10,1 Mio. EUR freiwillig, der Rest sind Pflichtaufgaben mit gestaltbarem Umfang.`,
     grafiken:()=>[grafAufgaben()],
-    abschnitte:{"Relevanzschwelle":"Ab welcher Änderung eine Zeile als relevant markiert wird (Entscheidung E-011). Die Werte lassen sich anpassen.",
-      "Zusammenfassung":"Zuschussbedarf je Block über alle Jahre.",
+    abschnitte:{"Zusammenfassung":"Zuschussbedarf je Block über alle Jahre.",
       "A Fachaufgaben":"Fachaufgaben mit Gestaltungsspielraum, darunter alle freiwilligen Produkte und die Schulträgerschaft.",
       "B Interne":"Interne Dienste wie IT, Personal, Gebäude und Steuerung. Pflicht im Ob, der Umfang ist gestaltbar.",
       "C Pflicht":"Pflichtaufgaben, deren Höhe durch Gesetz oder Vertrag weitgehend festliegt. Sie zählen nicht zur Summe „gestaltbar“.",
@@ -452,7 +466,7 @@ const LAGE=[
   {id:"A5",frage:"Wie treffsicher ist die Planung?",
    einf:`Hier steht das geplante Jahresergebnis laut Haushaltssatzung neben dem tatsächlichen Ergebnis, Jahr für Jahr seit 2019.`,
    kern:()=>`Der Kreis hat sein Jahresergebnis seit 2019 in jedem Jahr zu schlecht geplant, um 2,0 bis 16,2 Mio. EUR, im Mittel um 9,5 Mio. EUR ${KZ("R")}. Ein großer Teil dieser Verbesserung ist aber kein Sparen, sondern nicht ausgegebenes Geld, etwa durch unbesetzte Stellen und nicht abgeflossene Mittel ${KZ("KI")}.`,
-   graf:()=>bildT9("A5",0)}
+   graf:()=>grafA5()}
 ];
 
 /* ---------- Grafiken (nur Werte aus daten.json) ---------- */
@@ -496,6 +510,26 @@ function grafAufgaben(){if(!D.aufgaben?.length)return "";
   return hbalken({titel:"Zuschussbedarf 2027 nach Art der Aufgabe",unter:`Mio. EUR, Einstufung T5`,items:[
     {label:"freiwillige Leistungen (15 Produkte)",wert:s.fw,farbe:"var(--schlecht)"},{label:"Pflicht, Umfang gestaltbar: Fachaufgaben",wert:s.pg},{label:"Pflicht, Umfang gestaltbar: interne Dienste",wert:s.b},{label:"Pflicht ohne Spielraum (nicht gestaltbar)",wert:s.c,farbe:"var(--muted)"}],
     quelle:`Teilergebnispläne Zeile 25 je Produkt, Einstufung T5 ${KZ("E")}`});}
+function grafJugendMenge(){ // Zerlegung T3, Plan 2027 gegen Ansatz 2026, zehn Hilfearten (ohne UMA, UVG, Kita-EB) wie in der Kernaussage
+  const Z=(D.jugend?.zerlegung||[]).filter(z=>z.von===2026&&z.bis===2027&&!["UMA-hilfe","UMA-io","UVG","Kita-EB"].includes(z.kurz)); if(Z.length!==10) return "";
+  const s=k=>Z.reduce((t,z)=>t+(z[k]||0),0), fv=v=>mio(v);
+  return hbalken({titel:"Mehraufwand 2027: mehr Fälle oder teurere Fälle?",unter:`Mio. EUR; zehn Hilfearten, Plan 2027 gegenüber Ansatz 2026 ${KZ("R")}`,fv,items:[
+    {label:"Mehraufwand zusammen",wert:s("dA"),farbe:"var(--muted)"},{label:"davon durch mehr Fälle (Menge)",wert:s("menge"),farbe:"var(--schlecht)"},{label:"davon durch höhere Kosten je Fall (Preis)",wert:s("preis"),farbe:"var(--schlecht)"}],
+    quelle:`Auswertung T3, Abschnitt „Menge oder Preis“ (Belege je Hilfeart)`});}
+function grafLeunaWeg(){ // Rechenbeispiel T7, Variante A: Wirkung von 10 Mio. EUR mehr Gewerbesteuer im Jahr t auf den Kreis
+  const R=D.leuna?.rechenbeispiel, F=R?.faelle?.find(f=>f.delta_ist===1e7&&f.variante_fau_in_ukmz), B=R?.faelle?.find(f=>f.delta_ist===1e7&&!f.variante_fau_in_ukmz); if(!F) return "";
+  const fv=v=>(v>0?"+":v<0?"−":"")+mio(Math.abs(v),2);
+  return hbalken({titel:"Was von 10 Mio. EUR mehr Gewerbesteuer in Leuna beim Kreis ankommt",unter:`Mio. EUR; Rechenbeispiel ${KZ("M")}, t = Jahr der Gewerbesteuer`,fv,items:[
+    {label:"Jahr t+2: mehr Kreisumlage",wert:F["t+2"].Kreis_Kreisumlage,farbe:"var(--gut)"},
+    {label:"Jahr t+2: weniger Schlüsselzuweisung an den Kreis",wert:F["t+2"].Kreis_Schluesselzuweisung,farbe:"var(--schlecht)"},
+    {label:"Jahr t+3: weniger Kreisumlage",wert:F["t+3"].Kreis_Kreisumlage,farbe:"var(--schlecht)"},
+    {label:"<b>bleibt dem Kreis</b>",wert:F.netto_kreis,farbe:"var(--accent)"}],
+    quelle:`Auswertung T7, Abschnitt „Rechenbeispiel“, Variante A${B?`; in Variante B bleiben ${fv(B.netto_kreis)} Mio. EUR, also rund 0`:""}`});}
+function grafA5(){ // Auswertung T9 A5, Tabelle „Plan gegen Ist“ (Mio. EUR, Belege je Jahr in der Analyse)
+  const jahre=[2019,2020,2021,2022,2023,2024,2025], pl=[0,-5.1,-6.6,-5.6,-17.8,-2.1,17.2], ist=[2.0,9.0,5.3,5.1,-1.6,5.3,21.3], a={},b={};
+  jahre.forEach((j,i)=>{a[j]=pl[i]*1e6;b[j]=ist[i]*1e6});
+  return grafik({titel:"Jahresergebnis: Plan und Ist 2019 bis 2025",unter:"Mio. EUR; Plan = Haushaltssatzung, Ist = bereinigtes Jahresergebnis laut Vorbericht",jahre,
+    serien:[{name:"Plan (Satzung)",werte:a,ref:true},{name:"Ist",werte:b,farbe:"var(--gut)"}],quelle:`Auswertung T9 A5 ${KZ("R")}, <a href="${BER("analysen/hauptbefunde/A5_TREFFSICHERHEIT.md")}">Tabelle mit Belegen</a>`});}
 const fwJahre=[2023,2024,2025,2026,2027,2028,2029,2030];
 function grafFreiwillig(){const F=D.freiwillig;if(!F?.length)return "";
   const w={};fwJahre.forEach(j=>{w[j]=F.filter(r=>r.in_summe==="ja"&&/^[1-4]/.test(r.gruppe)).reduce((t,r)=>t+(+r["zb_"+j]||0),0)});
@@ -512,28 +546,29 @@ function kopf(key,methodik=""){const A=AW[key];
     <div class="m-einf"><h3>Worum es geht</h3><p>${A.einf()}</p></div>
     <div class="m-kern"><h3>Kernaussage</h3><p>${A.kern()}</p></div>
     <div class="m-graf">${A.grafiken().join("")}</div>
-    ${methodik?`<details class="spez"><summary>Für Spezialisten: Methodik, Kennzeichen und ausführliche Kernaussagen</summary><div class="spez-in">${methodik}</div></details>`:""}
-    <p class="hint">Die Abschnitte darunter vertiefen die Kernaussage, jeweils mit kurzer Einführung. Tabellen, Zahlenreihen und Belege sind eingeklappt. Kennzeichen: Fakt ohne Zusatz · ${KZ("R")} Rechnung · ${KZ("E")} Einstufung · ${KZ("KI")} Einschätzung der KI.</p>
+    ${methodik?`<details class="spez"><summary>${WD}: Methodik, Kennzeichen und ausführliche Kernaussagen</summary><div class="spez-in">${methodik}</div></details>`:""}
+    <p class="hint">Die Abschnitte darunter vertiefen die Kernaussage, jeweils mit kurzer Einführung. Tabellen, Zahlenreihen und Belege sind eingeklappt. Kennzeichen: Fakt ohne Zusatz · ${KZ("R")} Rechnung · ${KZ("E")} Einstufung · ${KZ("M")} Modellrechnung · ${KZ("KI")} Einschätzung der KI.</p>
   </section>`;
 }
 const SEITE={ // Einführungen der Nachschlage-Seiten
   gesamt:"Der Gesamtergebnisplan zeigt alle Erträge und Aufwendungen des Kreises, der Gesamtfinanzplan alle Ein- und Auszahlungen einschließlich Investitionen und Krediten. Werte wie im Haushaltsplan gedruckt; ▸ öffnet die Konten einer Zeile.",
   teilhaushalte:"Der Haushalt ist in zehn Teilhaushalte gegliedert. Ein Klick öffnet Teilergebnisplan, Produkte und Stellen des Teilhaushalts.",
-  aemter:"Die Ämter bewirtschaften ihre Produkte als Berechtigungsbudgets (Haushaltsplan S. 15). Querbudgets wie Personal und Gebäude gelten amtsübergreifend.",
+  aemter:"Jedes Amt bewirtschaftet bestimmte Produkte als Budget (Haushaltsplan S. 15). Die Grafik zeigt, wie viel Zuschuss die Produkte eines Amts 2027 brauchen. Die Zeile „Ämter“ oben führt direkt zu jedem Amt.",
   orte:"Investitions-, Erhaltungs- und Zuschussmaßnahmen der Anlagen 1 bis 4, geordnet nach der Gemeinde, in der sie liegen.",
-  jahre:"Der Plan 2027 im Vergleich mit dem Plan 2026 und dem 1. Nachtrag 2026, dazu lange Reihen aus früheren Plänen und Jahresabschlüssen.",
+  jahre:"Hier steht der Plan 2027 neben dem Plan 2026, wie er nach dem 1. Nachtrag gilt. So sieht man, was sich gegenüber dem laufenden Jahr ändert und bei welchen Produkten.",
   aenderungen:"Was die Verwaltung gegenüber dem Entwurf des Haushalts geändert hat (Anlage 2 zur Beschlussvorlage BV 062/2026).",
-  pruefung:"Wie die Zahlen des Atlas gegen die Original-PDFs geprüft wurden."
+  pruefung:"Wie die Zahlen des Atlas gegen die Original-PDFs geprüft wurden.",
+  querbudgets:""
 };
 function vAuswertungen(){
   const karten=["lage","schulden","leuna","stellen","jugendhilfe","aufgaben","freiwillig"].map(k=>{const A=AW[k];
     return `<article class="awk"><p class="eyebrow">${esc(A.titel)}</p><h2><a href="#${k}">${esc(A.frage)}</a></h2><p>${A.kurz()}</p>${A.grafiken()[0]||""}<p><a href="#${k}">Zur Auswertung</a></p></article>`}).join("");
   const lage=LAGE.map(x=>`<li><a href="#lage~${x.id}">${esc(x.frage)}</a></li>`).join("");
   return `<div><p class="eyebrow">Teil 2 des Atlas</p><h1>Auswertungen zu gezielten Fragen</h1>
-  <p class="einf">Hier beantwortet der Atlas Fragen zum Haushalt 2027, die man aus der Satzung allein nicht ablesen kann. Jede Auswertung beginnt mit einer kurzen Einführung und der Kernaussage mit Grafik. Tabellen, Zahlenreihen und Belege für Spezialisten sind eingeklappt.</p></div>
+  <p class="einf">Hier beantwortet der Atlas Fragen zum Haushalt 2027, die man aus der Satzung allein nicht ablesen kann. Jede Auswertung beginnt mit einer kurzen Einführung und der Kernaussage mit Grafik. Tabellen, Zahlenreihen und Belege stehen eingeklappt unter „Weitere Details“.</p></div>
   <section class="block"><h2>Haushaltslage auf einen Blick</h2><ul class="fragen">${lage}</ul></section>
   <div class="awgrid">${karten}</div>
-  ${D.bericht?.gesamt?`<section class="block"><details class="spez"><summary>Textbericht zum Gesamthaushalt mit Faktencheck und Einschätzung der KI (Auswertung T8)</summary><div class="spez-in">${berichtBlock("gesamt")}</div></details></section>`:""}
+  ${D.bericht?.gesamt?`<section class="block"><details class="spez"><summary>${WD}: Textbericht zum Gesamthaushalt mit Faktencheck und Einschätzung der KI (Auswertung T8)</summary><div class="spez-in">${berichtBlock("gesamt")}</div></details></section>`:""}
   <p class="hint">Kennzeichen in allen Auswertungen: Fakt ohne Zusatz · ${KZ("R")} Rechnung aus Planzahlen · ${KZ("E")} Einstufung (begründete Annahme) · ${KZ("KI")} Einschätzung der KI, keine Feststellung. Die politische Bewertung bleibt der Fraktion vorbehalten.</p>`;
 }
 function vLage(){
@@ -541,14 +576,14 @@ function vLage(){
   const abschn=LAGE.map(x=>{const h=H.find(y=>y.id===x.id);
     return `<section class="block" id="${x.id}"><h2>${esc(x.frage)}</h2><p class="abs-einf">${x.einf}</p>
     <div class="m-kern"><p>${x.kern()}</p></div>${x.graf()}
-    ${h?`<details class="spez"><summary>Für Spezialisten: ausführliche Kernaussage${h.tabelle?" und Zahlen je Jahr":""} (${esc(h.titel)})</summary><div class="spez-in bericht"><div class="bt">${md(h.kernaussage)}</div>
-      ${x.id==="A4"?bildT9("A4"):""}${x.id==="A5"?bildT9("A5",1):""}
+    ${h?`<details class="spez"><summary>${WD}: ausführliche Kernaussage${h.tabelle?" und Zahlen je Jahr":""} (${esc(h.titel)})</summary><div class="spez-in bericht"><div class="bt">${md(h.kernaussage)}</div>
+      ${x.id==="A4"?bildT9("A4"):""}${x.id==="A5"?bildT9("A5",1)+langfristTeile().planist+langfristTeile().fp:""}${x.id==="A2"?langfristTeile().bilanz:""}
       ${h.tabelle?`<div class="tbl"><table><tr><th>Jahr</th><th>verfügbar [R]</th><th>Ist</th><th>Quote [R]</th><th>Übertrag</th></tr>${h.tabelle.map(r=>`<tr><td>${esc(r.jahr)}</td>${num(r.verfuegbar_teur!=null?r.verfuegbar_teur*1000:null)}${num(r.ist_teur!=null?r.ist_teur*1000:null)}<td class="n">${r.quote_verfuegbar!=null?Math.round(r.quote_verfuegbar*100)+" %":""}</td>${num(r.uebertrag_folgejahr_teur!=null?r.uebertrag_folgejahr_teur*1000:null)}</tr>`).join("")}</table></div>`:""}
       ${h.datei?`<p class="hint"><a href="${esc(BER(h.datei))}">Ganze Analyse lesen</a></p>`:""}</div></details>`:""}</section>`}).join("");
   return kopf("lage",`<p>Grundlage sind die Hauptbefunde A1 bis A5 der Auswertung T9 aus der Datenbasis (Planstand ${esc(D.hauptbefunde?.meta?.planstand||"")}). „S. n“ führt zur Seite im Haushaltsplan Teil I. Die Jahresabschlüsse 2023 und 2024 und ältere Pläne sind mit eigener Fundstelle belegt.</p>`)
   +`<nav class="sprung">${LAGE.map(x=>`<a href="#lage~${x.id}">${x.id} ${esc(x.frage)}</a>`).join("")}</nav>`+abschn;
 }
-/* Nach dem Rendern: Einführung je Teilabschnitt, Faktencheck-Zusammenfassung, Tabellen für Spezialisten einklappen */
+/* Nach dem Rendern: Einführung je Teilabschnitt, Faktencheck-Zusammenfassung, Tabellen unter „Weitere Details“ einklappen */
 let AKT="";
 function musterAnwenden(){
   const app=$("#app"); if(!app) return;
@@ -564,18 +599,128 @@ function musterAnwenden(){
     // lange Fließtexte (Berichtsabschnitte): erster Absatz sichtbar, Rest zum Aufklappen
     if(sec.classList.contains("bericht")&&!/^Faktencheck|^Kernaussagen/.test(t)){const bt=sec.querySelector(":scope > .bt");
       if(bt&&bt.textContent.length>900){const kids=[...bt.children],i=kids.findIndex(x=>x.tagName==="P");
-        if(i>=0&&kids.length>i+1){const d=document.createElement("details");d.className="spez";d.innerHTML=`<summary>Für Spezialisten: ganzen Abschnitt mit Tabellen und Belegen lesen</summary>`;const inn=document.createElement("div");inn.className="spez-in";d.append(inn);kids.slice(i+1).forEach(x=>inn.append(x));bt.append(d);}}}
+        if(i>=0&&kids.length>i+1){const d=document.createElement("details");d.className="spez";d.innerHTML=`<summary>${WD}: ganzen Abschnitt mit Tabellen und Belegen lesen</summary>`;const inn=document.createElement("div");inn.className="spez-in";d.append(inn);kids.slice(i+1).forEach(x=>inn.append(x));bt.append(d);}}}
+  });
+  (A.gruppen||[]).forEach(g=>{
+    const secs=[...app.querySelectorAll(":scope > section.block")].filter(x=>{const h=x.querySelector(":scope > h2");return h&&!x.dataset.g&&g.teile.some(t=>h.textContent.trim().startsWith(t))});
+    if(!secs.length) return;
+    const box=document.createElement("section"); box.className="block"; box.dataset.m="1"; box.dataset.g="1";
+    box.innerHTML=`<h2>${g.titel}</h2><p class="abs-einf">${g.einf}</p>`; secs[0].before(box);
+    secs.forEach(x=>{const h=x.querySelector(":scope > h2"),d=document.createElement("details"),inn=document.createElement("div");
+      d.className="spez"; d.innerHTML=`<summary>${h.innerHTML}</summary>`; inn.className="spez-in"; d.append(inn); h.remove(); [...x.childNodes].forEach(n=>inn.append(n)); box.append(d); x.remove();});
   });
   app.querySelectorAll(".tbl, .jzgrid").forEach(t=>{
     if(t.closest("details")||t.closest(".muster")||t.closest(".xbox")) return;
     const n=t.querySelectorAll("tr").length-1, d=document.createElement("details"); d.className="spez";
-    d.innerHTML=`<summary>${t.classList.contains("jzgrid")?"Für Spezialisten: Kurven je Hilfeart anzeigen":`Für Spezialisten: Tabelle anzeigen${n>0?` (${n} Zeilen)`:""}`}</summary>`;
+    d.innerHTML=`<summary>${t.classList.contains("jzgrid")?`${WD}: Kurven je Hilfeart anzeigen`:`${WD}: Tabelle anzeigen${n>0?` (${n} Zeilen)`:""}`}</summary>`;
     const inn=document.createElement("div"); inn.className="spez-in"; d.append(inn);
     t.before(d); inn.append(t);
     let s=d.nextElementSibling; while(s&&s.matches("p.hint")){const x=s.nextElementSibling; inn.append(s); s=x;}
   });
 }
 new MutationObserver(()=>{if(!musterAnwenden.lauf){musterAnwenden.lauf=1;requestAnimationFrame(()=>{musterAnwenden.lauf=0;musterAnwenden()})}}).observe(document.getElementById("app"),{childList:true,subtree:true});
+
+/* ---------- T11 Runde 2: Nachschlage-Seiten nach demselben Muster, Ämterzeile, Querbudgets ----------
+   Aufbau jeder Seite (Konsistenz-Checkliste dashboard/KONSISTENZ_CHECKLISTE.md): Kopf → „Worum es geht“ →
+   „Auf einen Blick“ (Nachschlagewerk, nur Fakten) bzw. „Kernaussage“ (Auswertung) → 1–2 Grafiken → Kerntabelle →
+   „Weitere Details“ (eingeklappt: übrige Tabellen, Einordnung, Faktencheck, Einschätzung der KI). */
+const AMTKURZ={"01-1":"Landrat","01-2":"Personalrat/RPA","02-1":"Personal","02-2":"Recht/Ordnung","02-3":"Finanzen","02-4":"IT","02-5":"Organisation",
+  "03-1":"Brandschutz","03-2":"Straßenverkehr","04-1":"Bildung","04-2":"Schulbau","05-1":"Wirtschaft","05-2":"Kultur/Sport","06-1":"Soziales","06-2":"Ausländer",
+  "06-3":"ÖPNV/Soz. Steuerung","06-4":"SGB II","07":"Jugend","08-1":"Veterinär","08-2":"Gesundheit","09-1":"Bauordnung","09-2":"Bauamt","09-3":"Umwelt","10":"Finanzen zentral"};
+const QBTEXT={"99-1":"Personal- und Versorgungsaufwand aller Ämter mit den zugehörigen Erstattungen.",
+  "99-2":"Abschreibungen und Wertveränderungen des Anlagevermögens aller Ämter mit den zugehörigen Erträgen.",
+  "99-3":"Beträge, die sich die Ämter gegenseitig für interne Leistungen berechnen (interne Leistungsverrechnung).",
+  "99-4":"Werterhaltung und Investitionen an den Gebäuden von Verwaltung und Kultur in fünf Produkten.",
+  "99-5":"Investitionen in IT und Möbel der Verwaltung, in allen Produkten.",
+  "99-6":"Fachliteratur, in allen Produkten.",
+  "99-7":"Werterhaltung und Investitionen im Tiefbau.",
+  "99-8":"Miete und Wartung der IT, in allen Produkten der Kernverwaltung.",
+  "99-9":"Qualifizierung der Beschäftigten, in allen Produkten."};
+const WD="Weitere Details";
+/* „Weitere Details“: ein Block am Seitenende mit eingeklappten Teilen [titel, html] */
+function weitere(items){const x=items.filter(i=>i&&i[1]);
+  return x.length?`<section class="block weitere"><h2>${WD}</h2>${x.map(([t,h])=>`<details class="spez"><summary>${t}</summary><div class="spez-in">${h}</div></details>`).join("")}</section>`:"";}
+const ohneSection=h=>String(h||"").replace(/^\s*<section class="block[^"]*">\s*<h2>[\s\S]*?<\/h2>/,"").replace(/<\/section>\s*$/,"");
+/* T8-Text einer Einheit trennen: Kurzfassung (Kernaussage, Treiber, Gegenbewegung, Finanzplanung) | Einordnung (Vorjahre,
+   Treffsicherheit, Planverschiebung, Muster, Einstufung) | Tabellen. Die Reihenfolge legt erzeuge_bericht.py fest. */
+const EINORD=/ (?=(?:Über die Jahre|Treffsicherheit|Planverschiebung|Vergleichsbasis|Auffällig|Plausibilität|Einstufung T5)\b)/;
+function berichtTeile(ebene,key){
+  const e=D.bericht?.[ebene]?.[key]; if(!e||!e.text) return null;
+  const sp=fcSplit(e.text), abs=sp.rest.trim().split(/\n\s*\n/); let erst=abs[0]||"";
+  if(/^99-/.test(key)) erst=erst.replace(/^Das Querbudget .*?\(S\. \d+\)\.\s*/,"");
+  const m=erst.search(EINORD); let kurz=m>=0?erst.slice(0,m):erst, ein=m>=0?erst.slice(m+1):"";
+  // Rechensätze [R] zwischen Treiber und Finanzplanung gehören zur Einordnung, nicht in die Kurzfassung
+  const r=kurz.search(/ (?=(?:Netto verdeckt|Dahinter verschieben sich|Ein Teil der \S+ ist nur verlagert))/);
+  if(r>=0){const f=kurz.lastIndexOf(" Bis 20"), end=f>r?f:kurz.length; ein=(kurz.slice(r+1,end).trim()+" "+ein).trim(); kurz=kurz.slice(0,r)+kurz.slice(end);}
+  return {e,kurz:e.kurz||kurz,ein:e.einordnung||ein,rest:abs.slice(1).join("\n\n"),fc:sp.fc};
+}
+function einordnung(ebene,key,T){ // eingeklappte Einordnung (Auswertung) unter „Auf einen Blick“
+  if(!T) return ""; const e=T.e, B=D.bericht;
+  const badges=ebene==="produkt"?`${e.relevant?'<span class="badge warn" title="Veränderung von 2026 auf 2027 über der Relevanzschwelle E-011">relevant nach E-011</span> ':""}${(e.muster||[]).map(m=>`<span class="badge warn" title="regelbasierter Hinweis (Musterprüfung T8)">${esc(m)}</span>`).join(" ")}`:"";
+  const fc=e.faktencheck, ki=e.ki_einschaetzung||e.ki, alt=e.ki_db_sha256&&B.meta?.db_sha256&&e.ki_db_sha256!==B.meta.db_sha256;
+  const box=T.fc.length?fcBox(T.fc.map(f=>(f.kopf&&!/^\(Abgleich mit dem Vorbericht\)$/.test(f.kopf.trim())?`<p class="hint">${mdInline(f.kopf)}</p>`:"")+fcBadges(md(f.md))).join(""),fc?.bewertung,fc?.seite)
+    :fc?fcBox(fc.bewertung==="keine Aussage"?`<p class="hint">Der Vorbericht enthält zu ${ebene==="produkt"?"diesem Produkt":"dieser Einheit"} keine eigene Aussage.</p>`:"",fc.bewertung,fc.seite):"";
+  const teile=[T.ein&&"Vorjahre und Treffsicherheit",box&&"Faktencheck",ki&&"Einschätzung der KI"].filter(Boolean);
+  if(!T.ein&&!T.rest&&!box&&!ki&&!badges) return "";
+  return `<details class="spez"><summary>${WD}: Einordnung (Auswertung)${teile.length?" – "+teile.join(", "):""}</summary><div class="spez-in bericht">
+    ${badges?`<p>${badges}</p>`:""}${T.ein?`<div class="bt">${md(T.ein)}</div>`:""}${T.rest?`<div class="bt">${md(T.rest)}</div>`:""}${box}
+    ${ki?`<div class="ki"><p class="eyebrow">Einschätzung der KI · keine Feststellung, keine politische Bewertung</p>${alt?`<p><span class="badge warn">Hinweis</span> Diese Einschätzung wurde zu einem älteren Datenstand geschrieben; Zahlen bitte im Text oben prüfen.</p>`:""}${md(ki)}</div>`:""}
+    <p class="hint">Textbericht T8 aus der Datenbasis (Planstand ${esc(B.meta?.planstand||"")}). Kennzeichen: Fakt ohne Zusatz · ${KZ("R")} Rechnung · ${KZ("E")} Einstufung T5 · ${KZ("Muster")} Hinweis nach E-011. „S. n“ führt zur Seite in Teil I.</p></div></details>`;
+}
+/* Kopf einer Nachschlage-Seite: Worum es geht → Auf einen Blick (Fakten) → Grafiken → Einordnung eingeklappt */
+function nachKopf({eyebrow,titel,meta="",einf,ebene,key,grafiken=[]}){
+  const T=ebene?berichtTeile(ebene,key):null, g=grafiken.filter(Boolean);
+  return `<div><p class="eyebrow">${eyebrow}</p><h1>${titel}</h1>${meta}</div>
+  <section class="block muster nach">
+    <div class="m-einf"><h3>Worum es geht</h3><p>${einf}</p></div>
+    ${T&&T.kurz?`<div class="m-kern"><h3>Auf einen Blick</h3><div class="bt">${md(T.kurz)}</div></div>`:""}
+    ${g.length?`<div class="m-graf">${g.join("")}</div>`:""}
+    ${einordnung(ebene,key,T)}
+  </section>`;
+}
+/* Grafiken für Einheiten (Produkt, Amt, Teilhaushalt): Werte = Ergebnis nach ILV (Zeile 25), negativ = Zuschussbedarf */
+function einheitFv(werte){const mx=Math.max(...werte.map(v=>Math.abs(v||0)));
+  return mx<2e6?{fv:(v,d)=>Math.round(v/1000).toLocaleString("de-DE"),einheit:"TEUR"}:{fv:(v,d=1)=>mio(v,d),einheit:"Mio. EUR"};}
+function grafZuschuss(w,wem,quelle){
+  const jahre=J.filter(j=>w[j]!=null); if(jahre.length<2) return "";
+  const zb=jahre.filter(j=>w[j]<0).length>=jahre.length/2, v={}; jahre.forEach(j=>v[j]=zb?-w[j]:w[j]);
+  const {fv,einheit}=einheitFv(Object.values(v));
+  return grafik({titel:`${zb?"Zuschussbedarf":"Ergebnis"} ${wem} 2025 bis 2030`,unter:`${einheit}; 2025 Ergebnis, 2026 Ansatz, ab 2027 Plan und Finanzplanung${zb?"":"; positiv = Überschuss"}`,
+    jahre,fv,einheit,serien:[{name:zb?"Zuschussbedarf":"Ergebnis",werte:v,plan:plan25}],hoehe:210,quelle});
+}
+/* Veränderung des Zuschussbedarfs je Posten (waagerecht, mit Vorzeichen): orange = mehr Zuschussbedarf, blau = weniger */
+function grafVeraenderung({titel,unter,items,quelle,max=6}){ // items: {label, d} mit d = Veränderung des Ergebnisses (negativ = mehr Zuschussbedarf)
+  const x=items.filter(i=>Math.abs(i.d)>0).sort((a,b)=>Math.abs(b.d)-Math.abs(a.d)).slice(0,max); if(x.length<2) return "";
+  const {fv,einheit}=einheitFv(x.map(i=>i.d));
+  return hbalken({titel,unter:`${unter||""}${unter?"; ":""}${einheit}, Veränderung des Zuschussbedarfs; orange = mehr, blau = weniger`,fv:v=>(v>0?"+":v<0?"−":"")+fv(Math.abs(v)),einheit,
+    items:x.map(i=>({label:i.label,wert:-i.d,farbe:i.d<0?"var(--schlecht)":"var(--gut)"})),quelle});
+}
+function grafProdukteVeraenderung(prods,quelle){
+  return grafVeraenderung({titel:"Was sich 2027 gegenüber 2026 ändert",unter:"größte Veränderungen je Produkt",quelle,
+    items:prods.map(nr=>{const e=P[nr]?produktErgebnis(nr).erg:null;return e&&e.w[2027]!=null&&e.w[2026]!=null?{label:`${nr} ${esc(P[nr].bez)}`,d:e.w[2027]-e.w[2026]}:null}).filter(Boolean)});
+}
+/* 3. Navigationszeile: Ämter (Kurzbezeichnung), offen auf Ämter- und Querbudgetseiten */
+function amtNav(){const n=$("#amtnav"); if(!n||n.dataset.ok) return; n.dataset.ok="1";
+  let g="",h=`<span class="navlbl">Ämter</span>`;
+  Object.keys(AMTKURZ).sort().forEach(k=>{const t=k.split("-")[0]; if(g&&t!==g) h+=`<span class="sep" aria-hidden="true"></span>`; g=t;
+    h+=`<a href="#a-${k}" title="${esc(AMT[k]?.bez||"")}">${k} ${esc(AMTKURZ[k])}</a>`});
+  h+=`<span class="sep" aria-hidden="true"></span><a href="#querbudgets" class="qbl" title="Querbudgets 99-1 bis 99-9 (keine Ämter)">Querbudgets</a>`;
+  h+=`<select class="amtwahl" aria-label="Amt wählen"><option value="">Amt wählen …</option>${Object.keys(AMTKURZ).sort().map(k=>`<option value="a-${k}">${k} ${esc(AMTKURZ[k])}</option>`).join("")}<option value="querbudgets">Querbudgets</option></select>`;
+  n.innerHTML=h;
+}
+document.addEventListener("change",e=>{const s=e.target.closest("select.amtwahl"); if(s&&s.value) location.hash=s.value;});
+function vQuerbudgets(offen){
+  const Q=Object.values(AMT).filter(a=>a.art==="Querbudget");
+  return `<div><p class="eyebrow">Haushalt 2027 · Ämter</p><h1>Querbudgets</h1>
+  <p class="einf">Querbudgets sind keine Ämter. Sie fassen bestimmte Kosten über alle Ämter hinweg in einem Budget zusammen, zum Beispiel alle Personalkosten (${S27(15)}). Ein Klick öffnet das Querbudget.</p></div>
+  <section class="block">${Q.map(a=>{const T=berichtTeile("amt",a.kz);
+    const prods=(a.produkte||[]).filter(nr=>P[nr]).map(nr=>`<a href="#p-${nr}">${nr}</a> ${esc(P[nr].bez)}`);
+    return `<details class="qb" id="q-${a.kz}"${offen===a.kz?" open":""}><summary><b>${a.kz} ${esc(a.bez)}</b> <span class="hint">${esc(QBTEXT[a.kz]||"")}</span></summary><div class="spez-in">
+      ${T&&T.kurz?`<div class="m-kern"><h3>Auf einen Blick</h3><div class="bt">${md(T.kurz)}</div></div>`:""}
+      ${prods.length?`<p>Produkte: ${prods.join(", ")}</p>`:""}
+      <details class="spez"><summary>${WD}: Zuordnung laut Haushaltsplan</summary><div class="spez-in"><p>${esc(a.roh||"")} (${S27(a.seite||15)})</p><p class="hint">Zahlen sind Sachkonten (z. B. 50 = Personalaufwand), fünfstellige Zahlen Produkte.</p></div></details>
+      ${einordnung("amt",a.kz,T)}</div></details>`}).join("")}</section>`;
+}
 
 /* ---------- Ansichten ---------- */
 function vStart(){
@@ -592,7 +737,7 @@ function vStart(){
   <div class="grid2 einstieg">
     <section class="block"><p class="eyebrow">Teil 1</p><h2><a href="#gesamt">Haushalt 2027 nachschlagen</a></h2><p class="einf">Gesamtplan, Teilhaushalte, Ämter, Produkte und Konten wie gedruckt. Oben im Suchfeld finden Sie jedes Produkt, Konto oder Stichwort.</p>
       <ul><li><a href="#gesamt">Gesamtergebnis- und Gesamtfinanzplan</a></li><li><a href="#teilhaushalte">Teilhaushalte</a> und <a href="#aemter">Ämter</a></li><li><a href="#orte">Maßnahmen nach Gemeinden</a></li><li><a href="#jahre">Vergleich mit 2026 und Vorjahren</a></li></ul></section>
-    <section class="block"><p class="eyebrow">Teil 2</p><h2><a href="#auswertungen">Auswertungen zu gezielten Fragen</a></h2><p class="einf">Kurz erklärt, mit Kernaussage und Grafik; Tabellen für Spezialisten sind eingeklappt.</p>
+    <section class="block"><p class="eyebrow">Teil 2</p><h2><a href="#auswertungen">Auswertungen zu gezielten Fragen</a></h2><p class="einf">Kurz erklärt, mit Kernaussage und Grafik; Tabellen und Belege stehen unter „Weitere Details“.</p>
       <ul>${["lage","schulden","leuna","stellen","jugendhilfe","aufgaben","freiwillig"].map(k=>`<li><a href="#${k}">${esc(AW[k].frage)}</a></li>`).join("")}</ul></section>
   </div>
   ${(()=>{const e9=gz("Ergebnisplan","gesamt",9),e17=gz("Ergebnisplan","gesamt",17),e22=gz("Ergebnisplan","gesamt",22),i22=gz("Finanzplan","gesamt",22,"inv"),k25=gz("Finanzplan","gesamt",25,"fin");if(!e9||!e17||!e22)return "";
@@ -630,9 +775,13 @@ function planTabelle(rows,{konten=true}={}){
 
 function vGesamt(){
   const g=D.zeilen.filter(z=>z.ebene==="gesamt");
-  return `<div><p class="eyebrow">Gesamthaushalt</p><h1>Gesamtergebnisplan und Gesamtfinanzplan 2027</h1></div>
-  <section class="block"><h2>Gesamtergebnisplan</h2>${planTabelle(g.filter(z=>z.plan==="Ergebnisplan"))}</section>
-  <section class="block"><h2>Gesamtfinanzplan</h2>${planTabelle(g.filter(z=>z.plan==="Finanzplan"))}</section>`;
+  const e9=gz("Ergebnisplan","gesamt",9),e17=gz("Ergebnisplan","gesamt",17),e22=gz("Ergebnisplan","gesamt",22);
+  return `<div><p class="eyebrow">Haushalt 2027</p><h1>Gesamtergebnisplan und Gesamtfinanzplan 2027</h1></div>
+  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.gesamt}</p></div>
+  ${e9&&e17&&e22?`<div class="m-kern"><h3>Auf einen Blick</h3><p>Der Plan 2027 sieht ordentliche Erträge von ${mio(e9.w[2027])} Mio. EUR und ordentliche Aufwendungen von ${mio(e17.w[2027])} Mio. EUR vor; das Jahresergebnis beträgt ${mio(e22.w[2027])} Mio. EUR (${beleg(e22.dok,e22.s)}). Ob der Haushalt damit ausgeglichen ist und wie lange das Geld reicht, beantwortet die Auswertung <a href="#lage">Haushaltslage</a>.</p></div>`:""}
+  <div class="m-graf">${grafJahresergebnis()}</div></section>
+  <section class="block"><h2>Gesamtergebnisplan</h2>${planTabelle(g.filter(z=>z.plan==="Ergebnisplan"))}</section>`
+  +weitere([["Gesamtfinanzplan (Ein- und Auszahlungen, Investitionen, Kredite)",planTabelle(g.filter(z=>z.plan==="Finanzplan"))]]);
 }
 
 function stellenTabelle(list,{gruppiert=false}={}){
@@ -678,62 +827,69 @@ function anlagenTabelle(list){
 function vProdukt(nr){
   const p=P[nr]; if(!p) return `<p>Produkt ${esc(nr)} nicht gefunden.</p>`;
   const rows=D.zeilen.filter(z=>z.pr===nr);
-  const aemter=(PROD_AMT[nr]||[]).map(k=>`<a href="#a-${k}">${k} ${esc(AMT[k].bez)}</a>`).join(", ")||"keinem Amt zugeordnet (S. 15)";
   const info=p.info.filter(i=>!["Produktverantwortung","Personaleinsatz"].includes(i[0]));
   const st=D.stellen.filter(s=>s.ber==="Teilplan"&&s.pr===nr);
   const kz=D.kennzahlen.filter(k=>k.pr===nr);
   const anl=D.anlagen.filter(a=>a.pr===nr);
-  return `<div><p class="eyebrow">Produkt · Teilhaushalt <a href="#t-${p.th}">${p.th} ${esc(TH[p.th]?.bez||"")}</a></p>
-  <h1>${nr} ${esc(p.bez)}</h1>
-  <div class="meta" style="margin-top:8px"><span>Amt: <b>${aemter}</b></span><span>Verantwortung: <b>${esc(p.ver||"–")}</b></span>${p.ort?`<span>Standort: <b>${esc(p.ort)}</b></span>`:""}${(D.aufgaben||[]).filter(x=>x.eb==="produkt"&&x.key===nr).map(x=>`<span>Einstufung (T5): <a href="#aufgaben"><b>${esc(x.kz||x.kat)}</b></a></span>`).join("")}
+  const am=PROD_AMT[nr]||[];
+  const einf=`Das Produkt gehört zum Teilhaushalt <a href="#t-${p.th}">${p.th} ${esc(TH[p.th]?.bez||"")}</a>${am.length?` und wird ${am.length===1?"vom Amt":"von den Ämtern"} ${am.map(k=>`<a href="#a-${k}">${k} ${esc(AMTKURZ[k]||AMT[k].bez)}</a>`).join(" und ")} bewirtschaftet`:""}. Was es umfasst, steht im Produktblatt (${S27(p.s1)}) und unten unter „Weitere Details“. Die Grafik zeigt den Verlauf von 2025 bis 2030.`;
+  const e=produktErgebnis(nr).erg;
+  const meta=`<div class="meta" style="margin-top:8px"><span>Verantwortung: <b>${esc(p.ver||"–")}</b></span>${p.ort?`<span>Standort: <b>${esc(p.ort)}</b></span>`:""}
   <span>Personaleinsatz: <b>${p.vbe!=null?p.vbe.toLocaleString("de-DE")+" VbE":"–"}</b></span><span>Rechtsbindungsgrad lt. Plan: <b>${esc(p.rbg||"–")}</b></span>
-  <span>Produktblatt: ${beleg("HH2027_T1",p.s1)}${p.s2!==p.s1?"–"+p.s2:""}</span></div></div>
-  ${berichtBlock("produkt",nr)}
-  <section class="block"><h2>Teilergebnisplan</h2>${planTabelle(rows.filter(z=>z.plan==="Ergebnisplan"))}</section>
-  ${rows.some(z=>z.plan==="Finanzplan")?`<section class="block"><h2>Teilfinanzplan (Konten)</h2>${planTabelle(rows.filter(z=>z.plan==="Finanzplan").map(z=>Object.assign({},z,{kto:null,pos:(z.kto?z.kto+" ":"")+z.pos})),{konten:false})}</section>`:""}
-  <div class="grid2">
-    <section class="block"><h2>Stellen (Teilstellenplan)</h2>${stellenTabelle(st)}</section>
-    ${kz.length?`<section class="block"><h2>Grund- und Kennzahlen</h2>${kennzahlTabelle(kz)}</section>`:""}
-  </div>
-  ${personalProdukt(nr)}
-  ${zrProdukt(nr)}
-  ${D.jugend&&D.jugend.hilfearten.some(h=>h.produkt===nr)?`<p class="hint">Fälle, Aufwand je Fall und Befunde zu diesem Produkt: <a href="#jugendhilfe">Schwerpunkt Jugendhilfe</a></p>`:""}
-  ${anl.length?`<section class="block"><h2>In den Anlagen zum Vorbericht</h2>${anlagenTabelle(anl)}</section>`:""}
-  <section class="block"><h2>Produktinformationen</h2>${info.map(i=>`<details ${i[0]==="Produktbeschreibung"?"open":""}><summary>${esc(i[0])} <span class="hint">S. ${i[2]}</span></summary><p>${esc(i[1])}</p></details>`).join("")||'<p class="hint">Keine Produktinformationen.</p>'}</section>`;
+  <span>Produktblatt: ${beleg("HH2027_T1",p.s1)}${p.s2!==p.s1?"–"+p.s2:""}</span></div>`;
+  const einst=(D.aufgaben||[]).filter(x=>x.eb==="produkt"&&x.key===nr).map(x=>`<p>Einstufung ${KZ("E")}: <a href="#aufgaben"><b>${esc(x.kz||x.kat)}</b></a> (Auswertung T5, Pflicht/freiwillig).</p>`).join("");
+  return nachKopf({eyebrow:`Produkt · Teilhaushalt <a href="#t-${p.th}">${p.th} ${esc(TH[p.th]?.bez||"")}</a>`,titel:`${nr} ${esc(p.bez)}`,meta,einf,ebene:"produkt",key:nr,
+    grafiken:[e?grafZuschuss(e.w,"des Produkts",`Teilergebnisplan Zeile ${e.z}, ${beleg(e.dok,e.s)}`):""]})
+  +`<section class="block"><h2>Teilergebnisplan</h2>${planTabelle(rows.filter(z=>z.plan==="Ergebnisplan"))}</section>
+  ${D.jugend&&D.jugend.hilfearten.some(h=>h.produkt===nr)?`<p class="hint">Fälle, Aufwand je Fall und Befunde zu diesem Produkt: <a href="#jugendhilfe">Auswertung Jugendhilfe</a></p>`:""}`
+  +weitere([
+    ["Produktinformationen laut Produktblatt",info.map(i=>`<details ${i[0]==="Produktbeschreibung"?"open":""}><summary>${esc(i[0])} <span class="hint">S. ${i[2]}</span></summary><p>${esc(i[1])}</p></details>`).join("")],
+    [rows.some(z=>z.plan==="Finanzplan")&&"Teilfinanzplan (Konten)",rows.some(z=>z.plan==="Finanzplan")?planTabelle(rows.filter(z=>z.plan==="Finanzplan").map(z=>Object.assign({},z,{kto:null,pos:(z.kto?z.kto+" ":"")+z.pos})),{konten:false}):""],
+    ["Stellen (Teilstellenplan)",stellenTabelle(st)],
+    [kz.length&&"Grund- und Kennzahlen",kz.length?kennzahlTabelle(kz):""],
+    ["Personal (Auswertung T4)",ohneSection(personalProdukt(nr))+ohneSection(zrProdukt(nr))],
+    [anl.length&&"In den Anlagen zum Vorbericht",anl.length?anlagenTabelle(anl):""],
+    [einst&&"Einstufung Pflicht/freiwillig (Auswertung)",einst]]);
 }
 
 function vAmt(kz){
   const a=AMT[kz]; if(!a) return `<p>Amt ${esc(kz)} nicht gefunden.</p>`;
+  if(a.art==="Querbudget") return vQuerbudgets(kz);
   const prods=a.produkte||[];
   const lines=prods.map(nr=>({nr,p:P[nr],e:P[nr]?produktErgebnis(nr):{}}));
   const tot={ertr:sumW(lines.map(l=>l.e.ertr?.w)),aufw:sumW(lines.map(l=>l.e.aufw?.w)),erg:sumW(lines.map(l=>l.e.erg?.w))};
-  const quer=a.art==="Querbudget";
-  return `<div><p class="eyebrow">${quer?"Querbudget":"Amt / Stabsstelle (Berechtigungsbudget)"} · ${beleg("HH2027_T1",a.seite||15)}</p>
-  <h1>${kz} ${esc(a.bez)}</h1><p class="hint">Zuordnung lt. Druck: ${esc(a.roh||"")}</p></div>${berichtBlock("amt",kz)}
-  ${quer?"":`<section class="block"><h2>Summe der zugeordneten Produkte</h2>
-  <div class="tbl"><table>${yearHead("")}
+  const th=[...new Set(prods.map(nr=>P[nr]?.th).filter(Boolean))].sort();
+  const einf=`Zum Budget „${esc(a.bez)}“ gehören ${prods.length===1?"ein Produkt":prods.length+" Produkte"}${th.length?` aus ${th.length===1?"dem Teilhaushalt":"den Teilhaushalten"} ${th.map(t=>`<a href="#t-${t}">${t} ${esc(TH[t]?.bez||"")}</a>`).join(", ")}`:""} (${S27(a.seite||15)}). Die Grafik zeigt, was diese Produkte zusammen an Zuschuss brauchen, die Tabelle darunter jedes Produkt einzeln.${kz==="04-1"||kz==="04-2"?" Die Schulen sind 04-1 und 04-2 zugleich zugeordnet.":""}`;
+  const q=`Summe der Teilergebnispläne Zeile 25 der Produkte (${S27(a.seite||15)} Zuordnung)`;
+  return nachKopf({eyebrow:`Amt · Berechtigungsbudget · <a href="#aemter">alle Ämter</a>`,titel:`${kz} ${esc(a.bez)}`,einf,ebene:"amt",key:kz,
+    grafiken:[grafZuschuss(tot.erg,"des Amts",q),grafProdukteVeraenderung(prods,q)]})
+  +`<section class="block"><h2>Produkte</h2><p class="hint">Ergebnis nach interner Leistungsverrechnung (Zeile 25), negativ = Zuschussbedarf. Ein Klick öffnet das Produkt.</p><div class="tbl"><table>${yearHead("Produkt")}
+  ${lines.map(l=>l.p?`<tr class="click" data-go="p-${l.nr}"><td><a href="#p-${l.nr}">${l.nr}</a> ${esc(l.p.bez)}</td>${yearCells(l.e.erg?.w||{})}<td>${spark(l.e.erg?.w||{},RT.saldo)}</td><td class="src">${l.e.erg?beleg(l.e.erg.dok,l.e.erg.s):""}</td></tr>`:`<tr><td>${l.nr} <span class="badge warn">kein Produktblatt in Teil I</span></td>${J.map(()=>"<td></td>").join("")}<td></td><td></td></tr>`).join("")}
+  </table></div></section>`
+  +weitere([
+    ["Erträge, Aufwendungen und Ergebnis aller Produkte zusammen",`<div class="tbl"><table>${yearHead("")}
   <tr><td>Ordentliche Erträge</td>${yearCells(tot.ertr)}<td>${spark(tot.ertr,RT.ertrag)}</td><td></td></tr>
   <tr><td>Ordentliche Aufwendungen</td>${yearCells(tot.aufw)}<td>${spark(tot.aufw,RT.aufwand)}</td><td></td></tr>
   <tr class="sum"><td>Ergebnis nach interner Leistungsverrechnung</td>${yearCells(tot.erg)}<td>${spark(tot.erg,RT.saldo)}</td><td></td></tr></table></div>
-  <p class="hint">Summe der Produkt-Teilergebnispläne. Einige Produkte sind mehreren Ämtern zugeordnet (z. B. Schulen: 04-1 und 04-2), Amtssummen deshalb nicht addieren.</p></section>`}
-  <section class="block"><h2>Produkte · Ergebnis nach interner Leistungsverrechnung</h2><div class="tbl"><table>${yearHead("Produkt")}
-  ${lines.map(l=>l.p?`<tr class="click" data-go="p-${l.nr}"><td><a href="#p-${l.nr}">${l.nr}</a> ${esc(l.p.bez)}</td>${yearCells(l.e.erg?.w||{})}<td>${spark(l.e.erg?.w||{},RT.saldo)}</td><td class="src">${l.e.erg?beleg(l.e.erg.dok,l.e.erg.s):""}</td></tr>`:`<tr><td>${l.nr} <span class="badge warn">kein Produktblatt in Teil I</span></td>${J.map(()=>"<td></td>").join("")}<td></td><td></td></tr>`).join("")}
-  </table></div></section>
-  ${quer?"":`<section class="block"><h2>Stellen der zugeordneten Produkte</h2>${stellenKurz(stellenSumme(prods))}</section>`}
-  ${quer?"":personalAmt(kz)}`;
+  <p class="hint">Summe der Produkt-Teilergebnispläne. Einige Produkte sind mehreren Ämtern zugeordnet (z. B. Schulen: 04-1 und 04-2), Amtssummen deshalb nicht addieren. Zuordnung laut Druck: ${esc(a.roh||"")}.</p>`],
+    ["Stellen der zugeordneten Produkte",stellenKurz(stellenSumme(prods))],
+    ["Personal (Auswertung T4)",ohneSection(personalAmt(kz))]]);
 }
 
 function vTeilhaushalt(kz){
   const b=TH[kz]; if(!b) return `<p>Teilhaushalt ${esc(kz)} nicht gefunden.</p>`;
   const rows=D.zeilen.filter(z=>z.ebene==="budget"&&z.th===kz);
   const prods=D.produkte.filter(p=>p.th===kz);
-  return `<div><p class="eyebrow">Teilhaushalt (Fachbudget)</p><h1>${kz} ${esc(b.bez)}</h1></div>${berichtBlock("teilhaushalt",kz)}
-  <section class="block"><h2>Teilergebnisplan</h2>${planTabelle(rows.filter(z=>z.plan==="Ergebnisplan"))}</section>
-  <section class="block"><h2>Teilfinanzplan</h2>${planTabelle(rows.filter(z=>z.plan==="Finanzplan"))}</section>
-  <section class="block"><h2>Produkte · Ergebnis nach interner Leistungsverrechnung</h2><div class="tbl"><table>${yearHead("Produkt")}
+  const am=[...new Set(prods.flatMap(p=>PROD_AMT[p.nr]||[]))].sort();
+  const z25=rows.find(z=>z.plan==="Ergebnisplan"&&z.z===25)||rows.find(z=>z.plan==="Ergebnisplan"&&z.z===22);
+  const einf=`Der Teilhaushalt ${kz} ${esc(b.bez)} umfasst ${prods.length===1?"ein Produkt":prods.length+" Produkte"}${am.length?`. Bewirtschaftet werden sie von ${am.length===1?"dem Amt":"den Ämtern"} ${am.map(k=>`<a href="#a-${k}">${k} ${esc(AMTKURZ[k]||AMT[k]?.bez||"")}</a>`).join(", ")}`:""}. Die Grafik zeigt den Zuschussbedarf des Teilhaushalts, die Tabelle darunter jedes Produkt.`;
+  return nachKopf({eyebrow:`Teilhaushalt (Fachbudget) · <a href="#teilhaushalte">alle Teilhaushalte</a>`,titel:`${kz} ${esc(b.bez)}`,einf,ebene:"teilhaushalt",key:kz,
+    grafiken:[z25?grafZuschuss(z25.w,"des Teilhaushalts",`Teilergebnisplan Zeile ${z25.z}, ${beleg(z25.dok,z25.s)}`):"",grafProdukteVeraenderung(prods.map(p=>p.nr),`Teilergebnispläne Zeile 25 der Produkte`)]})
+  +`<section class="block"><h2>Produkte</h2><p class="hint">Ergebnis nach interner Leistungsverrechnung (Zeile 25), negativ = Zuschussbedarf. Ein Klick öffnet das Produkt.</p><div class="tbl"><table>${yearHead("Produkt")}
   ${prods.map(p=>{const e=produktErgebnis(p.nr).erg;return `<tr class="click" data-go="p-${p.nr}"><td><a href="#p-${p.nr}">${p.nr}</a> ${esc(p.bez)}</td>${yearCells(e?.w||{})}<td>${spark(e?.w||{},RT.saldo)}</td><td class="src">${e?beleg(e.dok,e.s):""}</td></tr>`}).join("")}
-  </table></div></section>
-  <section class="block"><h2>Stellen der Produkte</h2>${stellenKurz(stellenSumme(prods.map(p=>p.nr)))}</section>`;
+  </table></div></section>`
+  +weitere([["Teilergebnisplan",planTabelle(rows.filter(z=>z.plan==="Ergebnisplan"))],["Teilfinanzplan",planTabelle(rows.filter(z=>z.plan==="Finanzplan"))],
+    ["Stellen der Produkte",stellenKurz(stellenSumme(prods.map(p=>p.nr)))]]);
 }
 
 function vKonto(kto){
@@ -752,17 +908,30 @@ function vAemter(){
     const st=stellenSumme(a.produkte||[]); let s27=0; Object.values(st).forEach(o=>s27+=o["Soll 2027"]||0);
     return {a,t,s27};
   });
-  return `<div><p class="eyebrow">Organisation</p><h1>Ämter und Stabsstellen</h1><p class="hint">Berechtigungsbudgets lt. Haushaltsplan S. 15 mit der Summe ihrer Produkte (Ergebnis nach interner Leistungsverrechnung) und den Stellen Soll 2027 aus den Teilstellenplänen.</p></div>
-  <section class="block"><div class="tbl"><table>${yearHead("Amt",'<th>Stellen 2027</th>')}
+  const zb=rows.filter(r=>(r.t[2027]||0)<0).sort((x,y)=>x.t[2027]-y.t[2027]);
+  const ue=rows.filter(r=>(r.t[2027]||0)>=0);
+  const graf=hbalken({titel:"Zuschussbedarf 2027 je Amt",unter:"Mio. EUR; Summe der Produkte des Amts, Ergebnis nach interner Leistungsverrechnung",
+    items:zb.map(r=>({label:`<a href="#a-${r.a.kz}">${r.a.kz} ${esc(AMTKURZ[r.a.kz]||r.a.bez)}</a>`,wert:-r.t[2027]})),quelle:`Teilergebnispläne Zeile 25 der Produkte, Zuordnung ${S27(15)}`});
+  return `<div><p class="eyebrow">Haushalt 2027</p><h1>Ämter und Stabsstellen</h1></div>
+  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.aemter}</p></div>
+  <div class="m-kern"><h3>Auf einen Blick</h3><p>Den größten Zuschussbedarf 2027 haben ${zb.slice(0,3).map(r=>`${esc(AMTKURZ[r.a.kz])} (${r.a.kz}, ${mio(-r.t[2027])} Mio. EUR)`).join(", ")}.${ue.map(r=>` ${r.a.kz} ${esc(AMTKURZ[r.a.kz]||r.a.bez)} weist einen Überschuss von ${mio(r.t[2027])} Mio. EUR aus${r.a.kz==="10"?"; dort stehen die Kreisumlage und die allgemeinen Zuweisungen":""}.`).join("")} Die Schulen sind den Ämtern 04-1 und 04-2 zugleich zugeordnet; die Summen der Ämter darf man deshalb nicht addieren.</p></div>
+  <div class="m-graf">${graf}</div></section>
+  <section class="block"><h2>Alle Ämter</h2><p class="hint">Ergebnis nach interner Leistungsverrechnung (Zeile 25), negativ = Zuschussbedarf; Stellen Soll 2027 aus den Teilstellenplänen. Die Querbudgets (Personal, Gebäude, IT u. a.) stehen unter <a href="#querbudgets">Querbudgets</a>.</p><div class="tbl"><table>${yearHead("Amt",'<th>Stellen 2027</th>')}
   ${rows.map(({a,t,s27})=>`<tr class="click" data-go="a-${a.kz}"><td><a href="#a-${a.kz}">${a.kz}</a> ${esc(a.bez)}</td>${yearCells(t)}<td class="n">${s27.toLocaleString("de-DE",{maximumFractionDigits:3})}</td><td>${spark(t,RT.saldo)}</td><td class="src">${beleg("HH2027_T1",15)}</td></tr>`).join("")}
-  </table></div></section>
-  <section class="block"><h2>Querbudgets</h2><div class="tbl"><table><tr><th>Querbudget</th><th style="text-align:left">Zuordnung lt. Druck</th></tr>
-  ${Object.values(AMT).filter(a=>a.art==="Querbudget").map(a=>`<tr><td>${a.kz} ${esc(a.bez)}</td><td>${esc(a.roh)}</td></tr>`).join("")}</table></div></section>`;
+  </table></div></section>`;
 }
 function vTeilhaushalte(){
-  return `<div><p class="eyebrow">Gliederung</p><h1>Teilhaushalte 01–10</h1></div>
-  <section class="block"><div class="tbl"><table>${yearHead("Teilhaushalt · Ergebnis vor ILV (Zeile 22)")}
-  ${Object.values(TH).map(b=>{const e=D.zeilen.find(z=>z.plan==="Ergebnisplan"&&z.ebene==="budget"&&z.th===b.kz&&z.z===22);return `<tr class="click" data-go="t-${b.kz}"><td><a href="#t-${b.kz}">${b.kz}</a> ${esc(b.bez)}</td>${yearCells(e?.w||{})}<td>${spark(e?.w||{},RT.saldo)}</td><td class="src">${e?beleg(e.dok,e.s):""}</td></tr>`}).join("")}
+  const L=Object.values(TH).map(b=>({b,e:D.zeilen.find(z=>z.plan==="Ergebnisplan"&&z.ebene==="budget"&&z.th===b.kz&&z.z===25)}));
+  const zb=L.filter(x=>(x.e?.w[2027]||0)<0).sort((x,y)=>x.e.w[2027]-y.e.w[2027]), ue=L.filter(x=>(x.e?.w[2027]||0)>=0);
+  const sum=zb.reduce((s,x)=>s-x.e.w[2027],0);
+  const graf=hbalken({titel:"Zuschussbedarf 2027 je Teilhaushalt",unter:"Mio. EUR; Ergebnis nach interner Leistungsverrechnung (Zeile 25)",
+    items:zb.map(x=>({label:`<a href="#t-${x.b.kz}">${x.b.kz} ${esc(x.b.bez)}</a>`,wert:-x.e.w[2027]})),quelle:`Teilergebnispläne der Teilhaushalte, Zeile 25`});
+  return `<div><p class="eyebrow">Haushalt 2027</p><h1>Teilhaushalte 01–10</h1></div>
+  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.teilhaushalte}</p></div>
+  <div class="m-kern"><h3>Auf einen Blick</h3><p>Die Teilhaushalte 01 bis 09 brauchen 2027 zusammen ${mio(sum)} Mio. EUR Zuschuss ${KZ("R")}. Am meisten entfällt auf ${zb.slice(0,3).map(x=>`${esc(x.b.bez)} (${mio(-x.e.w[2027])} Mio. EUR, ${beleg(x.e.dok,x.e.s)})`).join(", ")}.${ue.map(x=>` Der Teilhaushalt ${x.b.kz} ${esc(x.b.bez)} weist einen Überschuss von ${mio(x.e.w[2027])} Mio. EUR aus (${beleg(x.e.dok,x.e.s)})${x.b.kz==="10"?"; dort stehen die Kreisumlage und die allgemeinen Zuweisungen":""}.`).join("")}</p></div>
+  <div class="m-graf">${graf}</div></section>
+  <section class="block"><h2>Alle Teilhaushalte</h2><p class="hint">Ergebnis nach interner Leistungsverrechnung (Zeile 25), negativ = Zuschussbedarf. Ein Klick öffnet den Teilhaushalt.</p><div class="tbl"><table>${yearHead("Teilhaushalt")}
+  ${L.map(({b,e})=>`<tr class="click" data-go="t-${b.kz}"><td><a href="#t-${b.kz}">${b.kz}</a> ${esc(b.bez)}</td>${yearCells(e?.w||{})}<td>${spark(e?.w||{},RT.saldo)}</td><td class="src">${e?beleg(e.dok,e.s):""}</td></tr>`).join("")}
   </table></div></section>`;
 }
 function zrGesamt(){
@@ -826,9 +995,18 @@ function vStellen(){
   ${personalUebersicht()}`;
 }
 function vAenderungen(){
-  const det=D.aenderungen;
-  return `<div><p class="eyebrow">Anlage 2 zur BV 062/2026</p><h1>Änderungen gegenüber dem Entwurf</h1></div>
-  <section class="block"><div class="tbl"><table><tr><th>Position</th><th>Entwurf</th><th>Plan neu</th><th>Differenz</th><th>Beleg</th></tr>
+  const det=D.aenderungen, d=det.filter(a=>a.typ==="Detail");
+  const s=(ab,teil)=>d.filter(a=>a.ab===ab&&a.teil===teil).reduce((t,a)=>t+(a.diff||0),0);
+  const dE=s("Ergebnisplan Anlage 2","Erträge"),dA=s("Ergebnisplan Anlage 2","Aufwendungen"),dI=s("Investitionsplan","Auszahlungen"),dIe=s("Investitionsplan","Einzahlungen");
+  const nE=d.filter(a=>a.ab==="Ergebnisplan Anlage 2").length;
+  const vz=v=>(v>0?"+":v<0?"−":"")+mio(Math.abs(v),2);
+  const graf=grafVeraenderung({titel:"Die größten Änderungen im Ergebnisplan",unter:"je Position",quelle:`Anlage 2 zur BV 062/2026 ${KZ("R")}`,
+    items:d.filter(a=>a.ab==="Ergebnisplan Anlage 2").map(a=>({label:`${esc(a.txt||a.kto||"")}${a.pr?` (${esc(a.pr)})`:""}`,d:a.teil==="Erträge"?a.diff:-a.diff}))});
+  return `<div><p class="eyebrow">Haushalt 2027 · Anlage 2 zur BV 062/2026</p><h1>Änderungen gegenüber dem Entwurf</h1></div>
+  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.aenderungen}</p></div>
+  <div class="m-kern"><h3>Auf einen Blick</h3><p>Die Verwaltung hat ${d.length} Positionen gegenüber dem Entwurf geändert, ${nE} davon im Ergebnisplan. Dort ändern sich die Erträge um ${vz(dE)} Mio. EUR und die Aufwendungen um ${vz(dA)} Mio. EUR; das Jahresergebnis ändert sich damit um ${vz(dE-dA)} Mio. EUR ${KZ("R")}${(()=>{const z=det.find(x=>x.typ!=="Detail"&&x.txt==="Ergebnisplan");return z?`, von ${mio(z.alt)} Mio. EUR im Entwurf auf ${mio(z.neu)} Mio. EUR (${beleg("HH2027_ANL2",z.s)})`:""})()}. Im Investitionsplan ändern sich die Auszahlungen um ${vz(dI)} Mio. EUR und die Einzahlungen um ${vz(dIe)} Mio. EUR ${KZ("R")}.</p></div>
+  ${graf?`<div class="m-graf">${graf}</div>`:""}</section>
+  <section class="block"><h2>Alle Änderungen</h2><div class="tbl"><table><tr><th>Position</th><th>Entwurf</th><th>Plan neu</th><th>Differenz</th><th>Beleg</th></tr>
   ${det.map(a=>`<tr class="${a.typ!=="Detail"?"sum":""}"><td>${a.typ==="Detail"?`<span class="k">${esc(a.pr||"")} ${esc(a.kto||"")}</span> `:""}${esc(a.txt||a.teil||a.ab)}${a.pr&&P[a.pr]?` · <a href="#p-${a.pr}">${esc(P[a.pr].bez)}</a>`:""}</td>${num(a.alt)}${num(a.neu)}${num(a.diff)}<td class="src">${beleg("HH2027_ANL2",a.s)}</td></tr>`).join("")}
   </table></div></section>`;
 }
@@ -839,20 +1017,27 @@ function vJahre(){
   const kopf=`<tr><th style="text-align:left">Position</th><th>Ergebnis 2024</th><th>Plan 2026 Beschluss</th><th>Nachtrag</th><th>Plan 2026 nach Nachtrag</th><th>Plan 2027 (Vorlage)</th><th>2027 ggü. 2026 n. N.</th><th>Beleg</th></tr>`;
   const zeile=(r,label)=>`<tr${r.key!=="gesamt"?` class="click" data-go="p-${r.key}"`:""}><td>${label}</td>${num(r.e24)}${num(r.b26)}${num(r.nt)}${num(r.n26)}${num(r.p27,"y27")}${num(d(r))}<td class="src">${beleg(r.b[0],r.b[1])} ${beleg(r.b27[0],r.b27[1])}</td></tr>`;
   const sortiert=[...P26].sort((a,b)=>Math.abs(d(b)??0)-Math.abs(d(a)??0));
-  const nt=V.nachtrag;
-  return `<div><p class="eyebrow">Jahresvergleich Ergebnisplan</p><h1>Plan 2026 und Plan 2027, langfristige Reihen</h1>
-  <p class="hint">Plan 2026 = Haushaltsbeschluss BV 871/2025 (HH2026_T1). Nachtrag = 1. Nachtragshaushalt 2026, BV 973/2026 (HH2026_NT1). Plan 2027 = Vorlage BV 062/2026. Ergebnis 2024 = Ist laut Plan 2026. Stellenplan und Anlagen 2026 sind noch nicht geprüft und deshalb hier nicht enthalten.</p></div>
+  const nt=V.nachtrag, G=k=>V.gesamt.find(r=>r.z===k);
+  const e9=G(9),e17=G(17),e22=G(22), vz=v=>(v>0?"+":v<0?"−":"")+mio(Math.abs(v));
+  const mehr=P26.filter(r=>(d(r)??0)<0).length, weniger=P26.filter(r=>(d(r)??0)>0).length;
+  const graf=grafVeraenderung({titel:"Größte Veränderungen 2027 gegenüber 2026 je Produkt",unter:"Plan 2027 gegenüber Plan 2026 nach Nachtrag",max:8,quelle:`Teilergebnispläne Zeile 25 im HH 2026 und HH 2027 ${KZ("R")}`,
+    items:P26.filter(r=>d(r)!=null).map(r=>({label:`<a href="#p-${r.key}">${esc(r.key)}</a> ${esc(P[r.key]?.bez||"")}`,d:d(r)}))});
+  return `<div><p class="eyebrow">Haushalt 2027</p><h1>Jahresvergleich: Plan 2026 und Plan 2027</h1></div>
+  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.jahre}</p></div>
+  ${e9&&e17&&e22?`<div class="m-kern"><h3>Auf einen Blick</h3><p>Gegenüber dem Plan 2026 nach dem 1. Nachtrag steigen 2027 die ordentlichen Erträge um ${vz(e9.p27-e9.n26)} Mio. EUR auf ${mio(e9.p27)} Mio. EUR und die ordentlichen Aufwendungen um ${vz(e17.p27-e17.n26)} Mio. EUR auf ${mio(e17.p27)} Mio. EUR ${KZ("R")}. Das Jahresergebnis ändert sich von ${mio(e22.n26)} Mio. EUR auf ${mio(e22.p27)} Mio. EUR (${beleg(e22.b27[0],e22.b27[1])}). Bei ${mehr} Produkten steigt der Zuschussbedarf oder sinkt der Überschuss, bei ${weniger} Produkten ist es umgekehrt ${KZ("R")}.</p></div>`:""}
+  ${graf?`<div class="m-graf">${graf}</div>`:""}</section>
   <section class="block"><h2>Gesamtergebnisplan</h2><div class="tbl"><table>${kopf}${V.gesamt.map(r=>zeile(r,esc(r.pos))).join("")}</table></div>
-  <p class="hint">Abgleich: Die Spalte „Ansatz 2026“ im Plan 2027 stimmt in allen vier Gesamtzeilen mit „Plan 2026 nach Nachtrag“ überein (${V.gesamt.every(r=>r.ok)?"bestätigt":"Abweichung"}). Der Plan 2027 vergleicht also mit dem Stand nach dem 1. Nachtrag.</p></section>
-  <section class="block"><h2>Produkte: Ergebnis (Zeile 25), sortiert nach Veränderung 2027</h2><div class="tbl"><table>${kopf}${sortiert.map(r=>zeile(r,`<a href="#p-${r.key}">${esc(r.key)}</a> ${esc(P[r.key]?.bez||"")}`)).join("")}</table></div>
-  <p class="hint">Ergebnis = Erträge − Aufwendungen; negativ heißt Zuschussbedarf. Bei ${ab.length} Produkten weicht „Ansatz 2026“ im Plan 2027 von „Plan 2026 nach Nachtrag“ ab, zusammen um ${fmt(ab.reduce((a,r)=>a+(r.v26-r.n26),0))} €. Das ist genau der Saldo der Nachtragszeilen zur Werterhaltung ohne Produktangabe (+1.425.700 − 205.000 − 931.400 € ${beleg("HH2026_NT1",21)}). Die pauschale Personalkürzung (−1.000.000 €, Produkt 11141) steht im Plan 2027 unter Produkt 61211. Abweichende Produkte: ${ab.map(r=>`<a href="#p-${r.key}">${r.key}</a> (${fmt(r.v26-r.n26)})`).join(", ")}.</p></section>
-  <section class="block"><h2>Änderungen durch den 1. Nachtrag 2026 (${nt.length} Positionen)</h2><div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Teil</th><th>Plan 2026</th><th>Plan neu</th><th>Änderung</th><th>Beleg</th></tr>
+  <p class="hint">Plan 2026 = Haushaltsbeschluss BV 871/2025 (HH2026_T1). Nachtrag = 1. Nachtragshaushalt 2026, BV 973/2026 (HH2026_NT1). Plan 2027 = Vorlage BV 062/2026. Ergebnis 2024 = Ist laut Plan 2026. Die Spalte „Ansatz 2026“ im Plan 2027 stimmt in allen vier Gesamtzeilen mit „Plan 2026 nach Nachtrag“ überein (${V.gesamt.every(r=>r.ok)?"bestätigt":"Abweichung"}).</p>
+  <p class="hint">Wie verlässlich frühere Pläne waren, wie sich die Finanzplanung von Plan zu Plan verschoben hat und was die Jahresabschlüsse zeigen, steht in der Auswertung <a href="#lage~A5">Haushaltslage, Abschnitt A5</a>.</p></section>`
+  +weitere([[`Alle Produkte: Ergebnis (Zeile 25), sortiert nach Veränderung 2027`,`<div class="tbl"><table>${kopf}${sortiert.map(r=>zeile(r,`<a href="#p-${r.key}">${esc(r.key)}</a> ${esc(P[r.key]?.bez||"")}`)).join("")}</table></div>
+  <p class="hint">Ergebnis = Erträge − Aufwendungen; negativ heißt Zuschussbedarf. Bei ${ab.length} Produkten weicht „Ansatz 2026“ im Plan 2027 von „Plan 2026 nach Nachtrag“ ab, zusammen um ${fmt(ab.reduce((a,r)=>a+(r.v26-r.n26),0))} €. Das ist genau der Saldo der Nachtragszeilen zur Werterhaltung ohne Produktangabe (+1.425.700 − 205.000 − 931.400 € ${beleg("HH2026_NT1",21)}). Die pauschale Personalkürzung (−1.000.000 €, Produkt 11141) steht im Plan 2027 unter Produkt 61211. Abweichende Produkte: ${ab.map(r=>`<a href="#p-${r.key}">${r.key}</a> (${fmt(r.v26-r.n26)})`).join(", ")}.</p>`],
+    [`Änderungen durch den 1. Nachtrag 2026 (${nt.length} Positionen)`,`<div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Teil</th><th>Plan 2026</th><th>Plan neu</th><th>Änderung</th><th>Beleg</th></tr>
   ${nt.map(a=>`<tr><td><span class="k">${esc([a.bkz,a.pr,a.kto,a.m].filter(Boolean).join(" "))}</span> ${esc(a.txt||"")}${a.pr&&P[a.pr]?` · <a href="#p-${a.pr}">${esc(P[a.pr].bez)}</a>`:""}</td><td>${esc(a.ab.replace("Finanzierungstätigkeit","Finanzierung"))}: ${esc(a.teil)}</td>${num(a.alt)}${num(a.neu)}${num(a.diff)}<td class="src">${beleg("HH2026_NT1",a.s)}</td></tr>`).join("")}
-  </table></div><p class="hint">Quelle zeigt bei 99-1 11141 501999 „Reduzierung Personalbudget“ Plan 0 und Plan neu 0, aber Änderung −1.000.000 € (Druckbild so). Bei 14.0025 (414114/531602) fehlt im Druck der Altwert; gelesen als 0, gedeckt durch die Summenzeile.</p></section>${langfristBlock()}`;
+  </table></div><p class="hint">Quelle zeigt bei 99-1 11141 501999 „Reduzierung Personalbudget“ Plan 0 und Plan neu 0, aber Änderung −1.000.000 € (Druckbild so). Bei 14.0025 (414114/531602) fehlt im Druck der Altwert; gelesen als 0, gedeckt durch die Summenzeile.</p>`]]);
 }
 function belT(t){const m=String(t||"").match(/^(\S+) S\. (\d+)$/);if(m&&D.dokumente[m[1]]) return beleg(m[1],+m[2]);const k=String(t||"").replace(/^REG_(\d{4})_JA_Jahresabschluss/,"JA $1");return `<span title="${esc(t||"")} – Dokument außerhalb der Haushaltspläne 2024–2027">${esc(k)}</span>`}
-function langfristBlock(){ // H4–H6 Nachtschicht: Plan-Ist, wandernde Finanzplanung, Jahresabschlüsse
-  const L=D.langfrist; if(!L) return "";
+function langfristTeile(){ // H4–H6 Nachtschicht: Plan-Ist, wandernde Finanzplanung, Jahresabschlüsse; seit T11 Runde 2 in der Haushaltslage (A2, A5)
+  const L=D.langfrist; if(!L) return {planist:"",fp:"",bilanz:""};
   const bl=b=>b?beleg(b[0],b[1]):"";
   const pi=L.plan_ist.map(r=>{const a=r.a1??r.a0;return `<tr><td>${esc(r.pos)}</td><td>${r.j}</td>${num(r.a0)}${num(r.a1)}${num(r.e)}${num(r.ja)}${num(r.e!=null&&a!=null?Math.round((r.e-a)*100)/100:null)}
     <td class="src">${[bl(r.b0),bl(r.b1),bl(r.be),r.bja?belT(r.bja):""].filter(Boolean).join(" ")}</td></tr>`}).join("");
@@ -866,13 +1051,13 @@ function langfristBlock(){ // H4–H6 Nachtschicht: Plan-Ist, wandernde Finanzpl
   const bv=(pos,y)=>{const ja=y<jj[0]?jj[0]:y;return J.find(r=>r.rw==="Bilanz"&&r.j===ja&&r.pos===pos&&r.sp===`31.12.${y}`)};
   const bz=bil.map(pos=>`<tr><td>${esc(pos.replace(/^Summe: /,"").replace(" und zu bilanzierende Investitionsförderungsmaßnahmen",""))}</td>${st.map(y=>{const r=bv(pos,y);return r?`<td class="n">${fmt(r.v)}<div class="snip">${belT(r.b)}</div></td>`:`<td class="n"><span class="hint">–</span></td>`}).join("")}</tr>`).join("");
   const fr=["Laufende Verwaltungstätigkeit","Investitionstätigkeit","Finanzierungstätigkeit"].map(ab=>`<tr><td>Saldo ${esc(ab)}</td>${jj.map(j=>["Plan","Ist"].map(sp=>{const r=J.find(x=>x.rw==="Finanzrechnung"&&x.j===j&&x.ab===ab&&x.pos==="Saldo"&&x.sp===`${sp} ${j}`);return r?`<td class="n">${fmt(r.v)}<div class="snip">${belT(r.b)}</div></td>`:"<td></td>"}).join("")).join("")}</tr>`).join("");
-  return `<section class="block"><h2>Langfristig: Ansatz, Ergebnis und Jahresabschluss 2023–2025</h2><div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Jahr</th><th>Ansatz lt. Plan des Jahres</th><th>Ansatz lt. Folgeplan</th><th>Ergebnis lt. Plan (2 Jahre später)</th><th>Ist lt. Jahresabschluss</th><th>Ergebnis − Ansatz [R]</th><th>Belege</th></tr>${pi}</table></div>
-  <p class="hint">Ansatz lt. Folgeplan = Vorjahresspalte des nächsten Plans (kann Nachträge enthalten); daran wird die Abweichung gemessen, sonst am Ansatz des Planjahres. Der Plan 2023 liegt nicht vor, daher fehlt für 2023 der Ansatz des Planjahres. Ergebnis lt. Plan = Spalte „Ergebnis“ im Plan zwei Jahre später; für 2023 und 2024 stimmt sie mit dem Jahresabschluss überein, für 2025 ist sie ein vorläufiges Ergebnis (Jahresabschluss 2025 liegt nicht vor). Jahresabschlüsse sind keine Dokumente des Atlas; ihre Fundstelle steht als Text.</p></section>
-  <section class="block"><h2>Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt</h2><div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Zieljahr</th>${PJ.map(j=>`<th>lt. HH ${j}</th>`).join("")}<th>letzter − erster Plan [R]</th></tr>${fp}</table></div>
-  <p class="hint">Je Zieljahr der Wert, den die Pläne nacheinander ausweisen: Finanzplanung, im Zieljahr selbst der Ansatz (hervorgehoben). HH 2024 nur als Kurzfassung (Teil I); die Gesamtzeilen sind vollständig.</p></section>
-  <section class="block"><h2>Bilanz laut Jahresabschluss (31.12.)</h2><div class="tbl"><table><tr><th style="text-align:left">Position</th>${st.map(y=>`<th>${y}</th>`).join("")}</tr>${bz}</table></div>
+  return {planist:`<h3 class="lf">Langfristig: Ansatz, Ergebnis und Jahresabschluss 2023–2025</h3><div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Jahr</th><th>Ansatz lt. Plan des Jahres</th><th>Ansatz lt. Folgeplan</th><th>Ergebnis lt. Plan (2 Jahre später)</th><th>Ist lt. Jahresabschluss</th><th>Ergebnis − Ansatz [R]</th><th>Belege</th></tr>${pi}</table></div>
+  <p class="hint">Ansatz lt. Folgeplan = Vorjahresspalte des nächsten Plans (kann Nachträge enthalten); daran wird die Abweichung gemessen, sonst am Ansatz des Planjahres. Der Plan 2023 liegt nicht vor, daher fehlt für 2023 der Ansatz des Planjahres. Ergebnis lt. Plan = Spalte „Ergebnis“ im Plan zwei Jahre später; für 2023 und 2024 stimmt sie mit dem Jahresabschluss überein, für 2025 ist sie ein vorläufiges Ergebnis (Jahresabschluss 2025 liegt nicht vor). Jahresabschlüsse sind keine Dokumente des Atlas; ihre Fundstelle steht als Text.</p>`,
+  fp:`<h3 class="lf">Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt</h3><div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Zieljahr</th>${PJ.map(j=>`<th>lt. HH ${j}</th>`).join("")}<th>letzter − erster Plan [R]</th></tr>${fp}</table></div>
+  <p class="hint">Je Zieljahr der Wert, den die Pläne nacheinander ausweisen: Finanzplanung, im Zieljahr selbst der Ansatz (hervorgehoben). HH 2024 nur als Kurzfassung (Teil I); die Gesamtzeilen sind vollständig.</p>`,
+  bilanz:`<h3 class="lf">Bilanz laut Jahresabschluss (31.12.)</h3><div class="tbl"><table><tr><th style="text-align:left">Position</th>${st.map(y=>`<th>${y}</th>`).join("")}</tr>${bz}</table></div>
   <p class="hint">Stand 31.12.${st[0]} aus der Vorjahresspalte des Jahresabschlusses ${jj[0]}. Summe Aktiva = Summe Passiva in allen Jahren; die Vorjahresspalte stimmt mit dem Vorjahresabschluss überein (Prüfungen in data/ja/ja_pruefungen.txt).</p>
-  <h3 style="font-size:14px;margin:12px 0 6px">Finanzrechnung: Salden Plan und Ist</h3><div class="tbl"><table><tr><th style="text-align:left">Saldo</th>${jj.map(j=>`<th>Plan ${j}</th><th>Ist ${j}</th>`).join("")}</tr>${fr}</table></div></section>`;
+  <h3 style="font-size:14px;margin:12px 0 6px">Finanzrechnung: Salden Plan und Ist</h3><div class="tbl"><table><tr><th style="text-align:left">Saldo</th>${jj.map(j=>`<th>Plan ${j}</th><th>Ist ${j}</th>`).join("")}</tr>${fr}</table></div>`};
 }
 function vPruefung(){
   const ok=D.pruefung.filter(p=>p.erg==="ok").length;
@@ -1101,7 +1286,7 @@ function jugendZerlegung(){
 }
 function jugendBefunde(){
   const by={}; D.jugend.befunde.forEach(b=>(by[b.art]=by[b.art]||[]).push(b));
-  return Object.keys(by).map(k=>`<details ${k==="Abgleich"?"open":""}><summary>${esc(k)} <span class="hint">${by[k].length}</span></summary><div class="tbl"><table><tr><th>Bezug</th><th style="text-align:left">Befund</th><th>Beleg</th></tr>
+  return Object.keys(by).map(k=>`<details><summary>${esc(k)} <span class="hint">${by[k].length}</span></summary><div class="tbl"><table><tr><th>Bezug</th><th style="text-align:left">Befund</th><th>Beleg</th></tr>
   ${by[k].map(b=>`<tr><td>${/^\d{5}$/.test(b.bezug)?`<a href="#p-${b.bezug}">${b.bezug}</a>`:esc(b.bezug)}</td><td class="txt">${esc(ohnePfeil(b.befund))}</td><td class="src">${beleg(b.dok,b.seite)}</td></tr>`).join("")}</table></div></details>`).join("");
 }
 document.addEventListener("change",e=>{
@@ -1461,11 +1646,11 @@ function berichtBlock(ebene,key){
   const badges=ebene==="produkt"?`${e.relevant?'<span class="badge warn" title="Veränderung von 2026 auf 2027 über der Relevanzschwelle E-011">relevant nach E-011</span> ':""}${(e.muster||[]).map(m=>`<span class="badge warn" title="regelbasierter Hinweis (Musterprüfung T8)">${esc(m)}</span>`).join(" ")}`:"";
   const ki=e.ki_einschaetzung||e.ki;
   const alt=e.ki_db_sha256&&B.meta?.db_sha256&&e.ki_db_sha256!==B.meta.db_sha256;
-  return `<section class="block bericht"><h2>Auf einen Blick <span class="badge" title="Textbericht Thread T8 aus der Datenbasis, Planstand ${esc(B.meta?.planstand||"")}">Textbericht T8</span> ${badges}</h2>
+  return `<section class="block bericht"><h2>Gesamtbericht <span class="badge" title="Textbericht Thread T8 aus der Datenbasis, Planstand ${esc(B.meta?.planstand||"")}">Textbericht T8</span> ${badges}</h2>
   ${(()=>{const sp=fcSplit(e.text),fc=e.faktencheck;
     const box=sp.fc.length?fcBox(sp.fc.map(f=>(f.kopf&&!/^\(Abgleich mit dem Vorbericht\)$/.test(f.kopf.trim())?`<p class="hint">${mdInline(f.kopf)}</p>`:"")+fcBadges(md(f.md))).join(""),fc?.bewertung,fc?.seite)
       :fc?fcBox(fc.bewertung==="keine Aussage"?`<p class="hint">Der Vorbericht enthält zu ${ebene==="produkt"?"diesem Produkt":"dieser Einheit"} keine eigene Aussage.</p>`:"",fc.bewertung,fc.seite):"";
-    return `<div class="bt">${md(sp.rest)}</div>${box||ki?`<details class="spez"><summary>Einordnung: ${box?"Faktencheck":""}${box&&ki?" und ":""}${ki?"Einschätzung der KI":""} (Auswertung)</summary><div class="spez-in">${box}`:""}`;})()}
+    return `<div class="bt">${md(sp.rest)}</div>${box||ki?`<details class="spez"><summary>${WD}: Einordnung: ${box?"Faktencheck":""}${box&&ki?" und ":""}${ki?"Einschätzung der KI":""} (Auswertung)</summary><div class="spez-in">${box}`:""}`;})()}
   ${ki?`<div class="ki"><p class="eyebrow">Einschätzung der KI · keine Feststellung, keine politische Bewertung</p>${alt?`<p><span class="badge warn">Hinweis</span> Diese Einschätzung wurde zu einem älteren Datenstand geschrieben (${esc(e.ki_db_sha256)} statt ${esc(B.meta.db_sha256)}); Zahlen bitte im Text oben prüfen.</p>`:""}${md(ki)}</div>`:""}${(()=>{const sp=fcSplit(e.text);return sp.fc.length||e.faktencheck||ki?"</div></details>":""})()}
   <p class="hint">Kennzeichen: Fakt ohne Zusatz · ${Object.entries({R:"Rechnung",E:"Einstufung T5",Muster:"Hinweis nach E-011"}).map(([k,v])=>`<span class="badge">${k}</span> ${v}`).join(" · ")}. „S. n“ führt zur Seite in Teil I.</p></section>`;
 }
@@ -1495,15 +1680,15 @@ function aufgabeZeile(x){
 function vAufgaben(){
   if(!D.aufgaben||!D.aufgaben.length) return `<div><p class="eyebrow">Einstufung</p><h1>Pflicht und freiwillig</h1><p class="hint">Die Einstufung (Thread T5) ist in diesem Datenstand noch nicht geladen.</p></div>`;
   return `${kopf("aufgaben",`<p>Zuschussbedarf je Produkt = negatives Ergebnis nach interner Leistungsverrechnung (Zeile 25 des Teilergebnisplans). Die Einstufung je Produkt stammt aus der Auswertung des Threads T5 mit Rechtsgrundlage und Begründung; sie ist eine Einschätzung, keine Angabe des Landkreises. Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1) stecken bereits im Produktbetrag und werden daneben gezeigt, nicht addiert. Ausführlich: <a href="${BER("analysen/aufgabenart/BERICHT.md")}">Bericht T5</a>.</p>`)}
-  <section class="block"><h2>Relevanzschwelle (E-011)</h2>
+  <div id="aa-body">${aufgabenBody()}</div>
+  <section class="block weitere"><h2>${WD}</h2><details class="spez"><summary>Relevanzschwelle einstellen (Entscheidung E-011)</summary><div class="spez-in"><p class="hint">Ab welcher Änderung eine Zeile als relevant markiert wird. Die Werte lassen sich anpassen.</p>
   <form class="schwelle" onsubmit="return false" style="display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;font-size:13.5px">
     <label>Änderung ab <input type="number" min="0" step="10" data-k="abs" value="${SCH.abs/1000}" style="width:6em"> T€</label>
     <label>und ab <input type="number" min="0" step="1" data-k="pct" value="${SCH.pct}" style="width:4.5em"> %</label>
     <label>oder ab <input type="number" min="0" step="50" data-k="hoch" value="${SCH.hoch/1000}" style="width:6em"> T€</label>
     <label><input type="checkbox" data-k="nur" ${SCH.nur?"checked":""}> nur relevante Änderungen zeigen</label>
     <button type="button" data-reset>Grundeinstellung</button>
-  </form><p class="hint">Verglichen wird Plan 2027 mit Ansatz 2026. Bei Ansatz 2026 = 0 genügt der Betrag.</p></section>
-  <div id="aa-body">${aufgabenBody()}</div>`;
+  </form><p class="hint">Verglichen wird Plan 2027 mit Ansatz 2026. Bei Ansatz 2026 = 0 genügt der Betrag.</p></div></details></section>`;
 }
 function aufgabenBody(){
   const rows=D.aufgaben.map(aufgabeZeile);
@@ -1540,14 +1725,27 @@ document.addEventListener("click",e=>{ if(e.target.closest("[data-reset]")){SCH=
 let OF={jahr:2027,richtung:"Aufwand/Auszahlung",anl:["Anl1_Zuschuesse","Anl2_Erhaltung","Anl3_Investitionen","Anl4_BeweglichesAV"]};
 const ANL_N={Anl1_Zuschuesse:"Anl. 1 Zuschüsse",Anl2_Erhaltung:"Anl. 2 Erhaltung",Anl3_Investitionen:"Anl. 3 Investitionen",Anl4_BeweglichesAV:"Anl. 4 bewegl. AV"};
 const richtung=a=>/^[246]/.test(a.kto||"")?"Ertrag/Einzahlung":"Aufwand/Auszahlung";
+const ORTE_METHODE=`Summiert werden nur Einzelzeilen der Anlagen 1–4 (Zuschüsse, Erhaltung, Investitionen, bewegliches Anlagevermögen) mit Ortsangabe – keine Summen- oder Rekapitulationszeilen und keine Planzeilen anderer Ebenen, damit nichts doppelt zählt. Zeilen mit mehreren Gemeinden (Straßenzüge) stehen unter der Kombination „A; B“ und werden nicht aufgeteilt. Der Ort stammt aus Kopf, Bezeichnung oder Bemerkung der Zeile; Ortsteile sind über ein Verzeichnis (Wikipedia, abgerufen 03.12.2026) ihrer Gemeinde zugeordnet.`;
 function vOrte(){
-  return `<div><p class="eyebrow">Ortsbezug der Maßnahmen (E-010)</p><h1>Maßnahmen nach Gemeinden</h1>
-  <p class="hint" style="max-width:80ch">Summiert werden nur Einzelzeilen der Anlagen 1–4 (Zuschüsse, Erhaltung, Investitionen, bewegliches Anlagevermögen) mit Ortsangabe – keine Summen- oder Rekapitulationszeilen und keine Planzeilen anderer Ebenen, damit nichts doppelt zählt. Zeilen mit mehreren Gemeinden (Straßenzüge) stehen unter der Kombination „A; B“ und werden nicht aufgeteilt. Der Ort stammt aus Kopf, Bezeichnung oder Bemerkung der Zeile; Ortsteile sind über ein Verzeichnis (Wikipedia, abgerufen 03.12.2026) ihrer Gemeinde zugeordnet.</p></div>
+  return `<div><p class="eyebrow">Haushalt 2027 · Ortsbezug der Maßnahmen (E-010)</p><h1>Maßnahmen nach Gemeinden</h1></div>
+  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.orte} Darunter lassen sich Jahr, Richtung und Anlagen wählen.</p></div><div id="orte-kern">${orteKern()}</div></section>
   <section class="block"><form class="ortfilter" onsubmit="return false" style="display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:13.5px">
     <label>Jahr <select data-o="jahr">${J.map(j=>`<option ${j===OF.jahr?"selected":""}>${j}</option>`).join("")}</select></label>
     <label>Richtung <select data-o="richtung">${["Aufwand/Auszahlung","Ertrag/Einzahlung"].map(r=>`<option ${r===OF.richtung?"selected":""}>${r}</option>`).join("")}</select></label>
     ${Object.entries(ANL_N).map(([k,n])=>`<label><input type="checkbox" data-o="anl" value="${k}" ${OF.anl.includes(k)?"checked":""}> ${n}</label>`).join("")}
   </form></section><div id="orte-body">${orteBody()}</div>`;
+}
+function orteGruppen(){
+  const rows=D.anlagen.filter(a=>a.ort&&a.typ==="Detail"&&OF.anl.includes(a.anl)&&richtung(a)===OF.richtung&&a.w[OF.jahr]!==undefined);
+  const by={}; rows.forEach(a=>{const g=a.ort.g==="offen"?"Ort offen":a.ort.g;(by[g]=by[g]||[]).push(a)});
+  const sum=g=>by[g].reduce((t,a)=>t+a.w[OF.jahr],0);
+  return {rows,by,sum,gs:Object.keys(by).sort((x,y)=>sum(y)-sum(x))};
+}
+function orteKern(){
+  const {rows,sum,gs}=orteGruppen(); if(!rows.length) return `<p class="hint">Keine Zeilen für diese Auswahl.</p>`;
+  const tot=gs.reduce((t,g)=>t+sum(g),0), top=gs.filter(g=>g!=="Ort offen"&&!g.includes(";")).slice(0,10);
+  return `<div class="m-kern"><h3>Auf einen Blick</h3><p>Für ${OF.jahr} enthalten die gewählten Anlagen ${rows.length} Einzelzeilen mit Ortsangabe über zusammen ${mio(tot)} Mio. EUR (${OF.richtung}) ${KZ("R")}. Am meisten entfällt auf ${top.slice(0,3).map(g=>`${esc(g)} (${mio(sum(g))} Mio. EUR)`).join(", ")} ${KZ("R")}.</p></div>
+  <div class="m-graf">${hbalken({titel:`Die zehn Gemeinden mit den größten Beträgen ${OF.jahr}`,unter:`Mio. EUR; ${esc(OF.richtung)}; ohne Maßnahmen, die mehrere Gemeinden betreffen`,items:top.map(g=>({label:esc(g),wert:sum(g)})),quelle:`Anlagen 1 bis 4 zum Vorbericht, Einzelzeilen ${KZ("R")}`})}</div>`;
 }
 function orteBody(){
   const rows=D.anlagen.filter(a=>a.ort&&a.typ==="Detail"&&OF.anl.includes(a.anl)&&richtung(a)===OF.richtung&&a.w[OF.jahr]!==undefined);
@@ -1562,8 +1760,8 @@ function orteBody(){
     by[g].map(a=>`<tr class="sub" data-p="og${i}" hidden><td>${a.pr?`<a href="#p-${a.pr}">${a.pr}</a> `:""}${esc(a.kon?a.kon+" · ":"")}${esc(a.bez)} <span class="hint">(${esc(a.ort.o||"")})</span></td>${anl.map(k=>k===a.anl?num(a.w[OF.jahr]):"<td></td>").join("")}<td></td><td class="src">${beleg(a.dok,a.s)}</td></tr>`).join("")}).join("")}
   <tr class="sum"><td>Zusammen (mit Ortsangabe)</td>${anl.map(()=>"<td></td>").join("")}${num(tot)}<td class="n">${rows.length}</td></tr></table></div></section>`;
   const st={};D.produkte.filter(p=>p.ort).forEach(p=>(st[p.ort]=st[p.ort]||[]).push(p));
-  html+=`<section class="block"><h2>Standorte von Produkten</h2><p class="hint">Schulen, Hallen, Museen u. a., deren Produkt genau einer Gemeinde zugeordnet ist. Ohne Betragssumme: Das Produktergebnis enthält auch Leistungen ohne Ortsbezug.</p>
-  <div class="tbl"><table><tr><th>Gemeinde</th><th style="text-align:left">Produkte</th></tr>${Object.keys(st).sort().map(g=>`<tr><td>${esc(g)}</td><td>${st[g].map(p=>`<a href="#p-${p.nr}">${p.nr}</a> ${esc(p.bez)}`).join("<br>")}</td></tr>`).join("")}</table></div></section>`;
+  html+=`<section class="block weitere"><h2>${WD}</h2><details class="spez"><summary>Wie die Zuordnung zu Gemeinden entsteht</summary><div class="spez-in"><p class="hint" style="max-width:80ch">${ORTE_METHODE}</p></div></details><details class="spez"><summary>Standorte von Produkten</summary><div class="spez-in"><p class="hint">Schulen, Hallen, Museen u. a., deren Produkt genau einer Gemeinde zugeordnet ist. Ohne Betragssumme: Das Produktergebnis enthält auch Leistungen ohne Ortsbezug.</p>
+  <div class="tbl"><table><tr><th>Gemeinde</th><th style="text-align:left">Produkte</th></tr>${Object.keys(st).sort().map(g=>`<tr><td>${esc(g)}</td><td>${st[g].map(p=>`<a href="#p-${p.nr}">${p.nr}</a> ${esc(p.bez)}`).join("<br>")}</td></tr>`).join("")}</table></div></div></details></section>`;
   return html;
 }
 document.addEventListener("change",e=>{
@@ -1571,15 +1769,16 @@ document.addEventListener("change",e=>{
   const k=i.dataset.o;
   if(k==="anl") OF.anl=[...document.querySelectorAll('.ortfilter [data-o="anl"]:checked')].map(x=>x.value);
   else OF[k]=k==="jahr"?+i.value:i.value;
-  const b=document.getElementById("orte-body"); if(b) b.innerHTML=orteBody();
+  const b=document.getElementById("orte-body"); if(b) b.innerHTML=orteBody(); const kk=document.getElementById("orte-kern"); if(kk) kk.innerHTML=orteKern();
 });
 
 function route(){
   if(!D) return;
   const h=decodeURIComponent(location.hash.slice(1));
-  const bereich=h===""?"start":/^p-|^k-|^s-|^b-/.test(h)?"":/^a-/.test(h)?"aemter":/^t-/.test(h)?"teilhaushalte":/^lage~/.test(h)?"lage":h;
+  const bereich=h===""?"start":/^p-|^k-|^s-|^b-/.test(h)?"":/^a-|^querbudgets$/.test(h)?"aemter":/^t-/.test(h)?"teilhaushalte":/^lage~/.test(h)?"lage":h;
+  amtNav(); const an=$("#amtnav"), h2=/^a-99-/.test(h)?"querbudgets":h; if(an){an.classList.toggle("offen",bereich==="aemter"); const sel=an.querySelector("select"); if(sel) sel.value=[...sel.options].some(o=>o.value===h2)?h2:"";}
   AKT=/^(p|a|t|k|s|b)-/.test(h)?"":bereich;
-  document.querySelectorAll("nav.quick a").forEach(a=>{if(a.getAttribute("href")==="#"+bereich)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  document.querySelectorAll("nav.quick a").forEach(a=>{const r=a.getAttribute("href");if(r==="#"+bereich&&!a.closest("#amtnav")||a.closest("#amtnav")&&r==="#"+h2)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   let html;
   const m=h.match(/^(p|a|t|k)-(.+)$/), s=h.match(/^s-(\d+)-(\d+)$/), q=h.match(/^q-(.+)$/);
   const bb=h.match(/^b-([^~]+)(?:~(.+))?$/);
@@ -1590,6 +1789,7 @@ function route(){
   else if(h==="auswertungen") html=vAuswertungen();
   else if(h==="lage"||/^lage~/.test(h)) html=vLage();
   else if(h==="aemter") html=vAemter();
+  else if(h==="querbudgets") html=vQuerbudgets();
   else if(h==="teilhaushalte") html=vTeilhaushalte();
   else if(h==="stellen") html=vStellen();
   else if(h==="aenderungen") html=vAenderungen();
@@ -1603,7 +1803,7 @@ function route(){
   else if(h==="pruefung") html=vPruefung();
   else if(lastQuery.trim()) html=vSuche(lastQuery);
   else html=vStart();
-  $("#app").innerHTML=html+`<footer>Quelle: Haushaltsplan 2027 des Landkreises Saalekreis, Beschlussvorlage BV 062/2026 mit Anlagen (Ratsinfo). Werte wie gedruckt; „Beleg“ führt zur Seite. Datenversion ${DV}.${/class="spark/.test(html)?`<div class="legende" aria-label="Legende der Verlaufskurven"><b>Kurven:</b> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--gut)" stroke-width="1.6"/></svg>Trend 2027 bis 2030 günstig</span> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--schlecht)" stroke-width="1.6" stroke-dasharray="3 2"/></svg>Trend ungünstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--gut)"/></svg>Plan 2027 günstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--surface)" stroke="var(--schlecht)" stroke-width="1.8"/></svg>Plan 2027 ungünstig</span> <span>grau: neutral (unter 1 % Änderung; Kredite/Tilgung)</span> <span>„Günstig“ aus Sicht des Kreishaushalts: weniger Aufwand/Auszahlung, mehr Ertrag/Einzahlung. Plan 2027 wird mit Ansatz 2026 verglichen; bei Salden des Gesamtplans zählt das Vorzeichen (Fehlbetrag = ungünstig), bei Produkten und Ämtern die Veränderung des Zuschussbedarfs.</span></div>`:""}</footer>`;
+  $("#app").innerHTML=html+`<footer>Quelle: Haushaltsplan 2027 des Landkreises Saalekreis, Beschlussvorlage BV 062/2026 mit Anlagen (Ratsinfo). Werte wie gedruckt; „Beleg“ führt zur Seite. Datenversion ${DV}.${/class="spark/.test(html)?`<div class="legende" aria-label="Legende der Verlaufskurven"><b>Kurven:</b> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--gut)" stroke-width="1.6"/></svg>Trend 2027 bis 2030 günstig</span> <span><svg width="26" height="10"><path d="M1 5H25" stroke="var(--schlecht)" stroke-width="1.6" stroke-dasharray="3 2"/></svg>Trend ungünstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--gut)"/></svg>Plan 2027 günstig</span> <span><svg width="10" height="10"><circle cx="5" cy="5" r="3" fill="var(--surface)" stroke="var(--schlecht)" stroke-width="1.8"/></svg>Plan 2027 ungünstig</span> <span>grau: neutral (unter 1 % Änderung; Kredite/Tilgung)</span> <span>„Günstig“ aus Sicht des Kreishaushalts: weniger Aufwand/Auszahlung, mehr Ertrag/Einzahlung. Plan 2027 wird mit Ansatz 2026 verglichen; bei Salden des Gesamtplans zählt das Vorzeichen (Fehlbetrag = ungünstig), bei Produkten und Ämtern die Veränderung des Zuschussbedarfs.</span></div>`:""}<p>Über die Daten: <a href="#pruefung">Prüfungen der Datenbasis</a></p></footer>`;
 }
 document.addEventListener("click",e=>{
   const t=e.target.closest(".tog");

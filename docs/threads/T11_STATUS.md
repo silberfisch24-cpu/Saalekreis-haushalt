@@ -39,3 +39,28 @@ Einzige feste Werte in Grafiken: T9 A3 (45/27 und 52/25 Produkte) und A1 (35,0 /
 
 ## Nächster Schritt
 PR → Prüfung P → Merge → Veröffentlichung durch T2 (DV erhöhen). Danach entscheidet Christian über die nächsten Schritte.
+
+## Runde 2 (04.12.2026, Freigabe Christian 08:24)
+Vorgaben: „Weitere Details“ statt „Für Spezialisten“; Kurznamen der Ämter passen; Querbudgets als eigener Reiter, jedes
+ein- und ausklappbar; Jahresvergleich teilen; Grafiktyp je Amt/Auswertung frei, Aufbau, Begriffe und Farblogik einheitlich.
+- `dashboard/index.html`:
+  - 3. Navigationszeile „Ämter“ (Kurzbezeichnungen, gruppiert nach Teilhaushalt, offen auf Ämter- und Querbudgetseiten,
+    auf dem Handy Auswahlliste) mit Reiter „Querbudgets“ (`#querbudgets`, 99-1 bis 99-9 je aufklappbar; `#a-99-x` öffnet dort).
+  - Ämter-, Teilhaushalts- und Produktseiten nach demselben Muster wie die Auswertungen (`nachKopf`): Worum es geht →
+    „Auf einen Blick“ (Kurzfassung des T8-Textes: Kernaussage, Treiber, Gegenbewegung, Finanzplanung) → Grafik
+    Zuschussbedarf 2025–2030 und Grafik „Was sich 2027 gegenüber 2026 ändert“ → Kerntabelle → „Weitere Details“.
+    Vorjahre, Treffsicherheit, Planverschiebung, Rechensätze, Muster, Faktencheck und KI eingeklappt als „Einordnung (Auswertung)“.
+  - Übersichten Teilhaushalte/Ämter mit Balken je Einheit; Teilhaushalte jetzt Zeile 25 (wie Texte und Grafiken).
+  - Gesamtplan, Änderungen zum Entwurf (Zusammenfassung aus Anlage 2, deckt sich mit den Summenzeilen), Gemeinden (Grafik
+    zehn größte, Methodik eingeklappt) nach Muster. Datenprüfung aus der Navigation in die Fußzeile.
+  - Jahresvergleich geteilt: Plan 2026/2027 bleibt; Plan-Ist und Planverschiebung jetzt in Haushaltslage A5, Bilanz und
+    Finanzrechnung in A2 (eingeklappt).
+  - Auswertungen: A5-Grafik nachgebaut (Werte T9 A5 Tabelle 1), Jugendhilfe Grafik Menge/Preis (Zerlegung T3, zehn
+    Hilfearten, 4,04/2,43/1,61 Mio. EUR), Leuna Schaubild „was ankommt“ (Rechenbeispiel T7 Variante A, B im Quellsatz),
+    Personal in Gruppen (Stellen insgesamt, je Amt), Schulden Recht/Methode gruppiert, Relevanzschwelle eingeklappt ans Ende.
+- `dashboard/KONSISTENZ_CHECKLISTE.md` (neu), `tests/atlas_konsistenz.js` (prüft alle 198 Seiten; Stand: keine Befunde
+  außer zwei Fehlzählungen des Satzzählers bei Abkürzungen „J. J.“ und „Kap.“ in t-05 und a-06-1).
+- `dashboard/FARBKONZEPT_VORSCHLAG.md` (nur Vorschlag, nicht umgesetzt).
+- Mustervorlage: Begriff „Weitere Details“, Aufbau Nachschlage-Seiten, Trennregel des T8-Textes.
+Nicht umgesetzt: zweite Grafik „Rücklagen 2022–2027“ bei Schulden, weil Bilanz (Rücklage aus Überschüssen) und Vorbericht
+(ordentliche Rücklage) verschiedene Größen ausweisen; eine gemeinsame Reihe wäre irreführend.

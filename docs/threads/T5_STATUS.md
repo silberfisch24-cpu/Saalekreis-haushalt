@@ -173,4 +173,4 @@
 - AUSWERTUNG: Abschnitt 1 „Datenlage Kultur [R]“ mit zwei Grafiken; 2.1 „Kernaussage Befund [R]“ mit Grafik und
   „Investitionen geprüft [R]“; Auf einen Blick Punkt 8 neu. MAIN_FINDING_KULTUR um Investitionen ergänzt.
 - Investitionen: Plan 2026–2030 vollständig (Anl. 3/4), Lücken: kein Ist je Maßnahme, Förderung Dicker Heinrich fehlt,
-  Eselstall/Zuwegung ohne Begründung auf 0, Scheune Bauernmuseum im Burg-Produkt, Fürstenhaus als Unterhaltung.
+  nur Zuwegung/Parkplatz verschoben (Eselstall/Dicker Heinrich 2025: Bau offen; Spaltenverschiebung Anl. 3 beachten), Scheune Bauernmuseum im Burg-Produkt, Fürstenhaus als Unterhaltung.

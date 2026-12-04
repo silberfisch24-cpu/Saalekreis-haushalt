@@ -59,8 +59,10 @@ Erlöse. Gleichzeitig plant das Museum für jedes Jahr ab 2025 mit 3.000 Besuche
 
 **Investitionen der Burg [R].** Für 2026 bis 2030 sind die Bauinvestitionen vollständig mit Maßnahmennummer geplant
 (Anl. 3 und 4, S. 108–109, 114). Lücken: Ist-Auszahlungen je Maßnahme 2023 bis 2025 stehen in keinem Plan. Beim
-„Dicker Heinrich“ fehlt die genannte Bundes- und Landesförderung in den Zahlen (S. 109). Eselstall (300 TEUR 2025) und
-Zuwegung/Parkplatz (401 TEUR 2027) aus dem Haushalt 2026 (HH2026_T1 S. 116–117) stehen 2027 ohne Begründung auf 0 EUR. Die
+„Dicker Heinrich“ passen die im Text genannten Förderquoten (43/35/22 %) nicht zur Tranche 2026, die in beiden Plänen ohne
+Förderung steht (350 TEUR; HH2026_T1 S. 117, S. 109); ob die Tranche 2025 (1,0 Mio. EUR mit Förderung) und der Eselstall
+(300 TEUR 2025, HH2026_T1 S. 116) gebaut wurden, sagt kein Plan. Zuwegung/Parkplatz ist verschoben: 401 TEUR für 2027 im
+Haushalt 2026, im Haushalt 2027 0 EUR mit dem Vermerk „eventuell 2031“ (S. 109), ohne Begründung. Die
 Dachsanierung der Scheune des Bauernmuseums (425 TEUR 2027/2028) steht im Produkt der Burg (S. 108–109). Die Sanierung des
 Fürstenhauses (1,2 Mio. EUR 2030) ist Unterhaltung im Ergebnisplan, keine Investition (S. 98). Einzelheiten Abschnitt 2.1.
 

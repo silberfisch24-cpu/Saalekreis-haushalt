@@ -301,11 +301,14 @@ Anl. 3 und 4 geplant (S. 108–109, 114) und stehen in der Tabelle unten. Sauber
 Punkten:
 - Ist-Auszahlungen je Maßnahme für 2023 bis 2025 stehen in keinem Plan; ob geplante Maßnahmen gebaut wurden, ist aus dem
   Haushalt nicht prüfbar.
-- „Dicker Heinrich“: Der Haushalt 2026 plante 1,0 Mio. EUR für 2025 und 350 TEUR für 2026 (HH2026_T1 S. 117), der
-  Haushalt 2027 nur noch die 350 TEUR für 2026, ohne die genannte Förderung von Bund und Land (S. 109).
-- Eselstall und Zuwegung/Parkplatz: Der Haushalt 2026 plante 300 TEUR für 2025 und 401 TEUR für 2027 (HH2026_T1
-  S. 116–117); der Haushalt 2027 setzt 0 EUR an, mit den Vermerken „−749,0 T€“ und „eventuell 2031“ (S. 108–109). Eine
-  Begründung fehlt.
+- „Dicker Heinrich“: Der Haushalt 2026 plante für 2025 1,0 Mio. EUR mit Förderung von Bund und Land und für 2026
+  350 TEUR ohne Förderung (HH2026_T1 S. 117). Der Haushalt 2027 übernimmt die 350 TEUR für 2026, ebenfalls ohne Förderung;
+  die im Text genannten Quoten 43/35/22 % passen nicht zu dieser Tranche (S. 109). Ob die Tranche 2025 gebaut und
+  gefördert wurde, sagt kein Plan.
+- Eselstall: Der Haushalt 2026 plante 300 TEUR für 2025, ab 2026 nichts mehr; der Vermerk „Sanierung Eselstall −749,0 T€“
+  steht schon dort (HH2026_T1 S. 116). Ob 2025 gebaut wurde, sagt kein Plan.
+- Zuwegung/Parkplatz: Der Haushalt 2026 plante 401 TEUR für 2027 (HH2026_T1 S. 117), der Haushalt 2027 setzt 0 EUR an mit
+  dem Vermerk „eventuell 2031“ (S. 109). Das ist die einzige echte Verschiebung; eine Begründung fehlt.
 - Die Maßnahme „Planung und Dachsanierung Scheune Bauernmuseum“ (45 TEUR 2027, 380 TEUR 2028) steht im Produkt der Burg,
   nicht beim Kreisbauernmuseum (S. 108–109; HH2026_T1 S. 117).
 - Die Sanierung des Fürstenhauses (1,2 Mio. EUR 2030) ist als Unterhaltung im Ergebnisplan geplant (Konto 521102, Anl. 2

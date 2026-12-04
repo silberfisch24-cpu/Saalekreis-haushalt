@@ -1,6 +1,6 @@
 # Konsistenz-Checkliste Haushaltsatlas
 
-Stand 04.12.2026 (T11, Vorgaben Christian vom 04.12.2026). Jede neue oder geänderte Seite wird gegen diese Liste
+Stand 04.12.2026 (T11, Vorgaben Christian vom 04.12.2026, Runde 3: Reiter in drei Stufen, Jahresfarben). Jede neue oder geänderte Seite wird gegen diese Liste
 geprüft, bevor sie gemergt wird. P prüft Zahlen **und** Checkliste. Die maschinell prüfbaren Punkte (✓M) prüft
 `tests/atlas_konsistenz.js` über alle Seiten (Aufruf siehe unten).
 
@@ -20,6 +20,7 @@ klarsten zeigt (Christian, 04.12.2026: „aussagekräftig und auf den entscheide
 | 1.6 | Auswertungen: **keine** offene Tabelle; Teilabschnitte mit eigener Einführung, Tabellen eingeklappt. | ✓M |
 | 1.7 | Eingeklapptes heißt immer **„Weitere Details“**: als Präfix im Aufklapper oder als Block „Weitere Details“ am Seitenende. | ✓M |
 | 1.8 | Viele Teilabschnitte mit nur einer Tabelle werden zu Gruppen zusammengefasst (`AW[..].gruppen`). | Sicht |
+| 1.9 | Reiter in drei Stufen: Stufe 1 die zwei Teile, Stufe 2 die Reiter des aktiven Teils (beide in der Kopfzeile, bleiben beim Scrollen). Stufe 3 unter der Kopfzeile, scrollt mit weg: Unterseiten (Teilhaushalte, Ämter, Querbudgets) oder Sprungleiste ab vier Abschnitten. Einträge höchstens zwei Wörter, voller Titel im Tooltip, aktiver Eintrag markiert, auf dem Handy Auswahlliste. Neue Seite: Eintrag in `NAV2`, bei langen Seiten Sprungziele in `SPRUNG`. Kopfzeile auf dem Tablet höchstens 130 px. | ✓M |
 
 ## 2 Begriffe
 
@@ -50,7 +51,7 @@ klarsten zeigt (Christian, 04.12.2026: „aussagekräftig und auf den entscheide
 |---|---|
 | 4.1 | Grafiktyp frei, passend zur Aussage: Säulen für Jahre, waagerechte Balken für Vergleiche und Veränderungen, Linien für lange Reihen, Balken mit Vorzeichen für „woher kommt die Veränderung“. |
 | 4.2 | Titel sagt, was gezeigt wird; Zeile darunter: Einheit und Abgrenzung; unten: Quelle mit Beleg. |
-| 4.3 | Ist voll, Plan und Finanzplanung schraffiert (Säulen) bzw. hohle Punkte und gestrichelt (Linien). |
+| 4.3 | Säulen je Jahr mit einer Reihe (Christian, 04.12.2026): Ist kräftig grau (`--ist`), Plan 2027 voll in der Akzentfarbe, übrige Planjahre (Ansatz 2026, Finanzplanung) hell schraffiert; die Legende nennt die drei Arten. Mehrere Reihen: Ist voll, Plan schraffiert. Linien: Plan hohle Punkte und gestrichelt. |
 | 4.4 | Farblogik wie in Abschnitt 5; Bezugsreihen (Soll, Plan) grau. |
 | 4.5 | Grafiken lesbar im hellen und dunklen Modus und auf dem Handy (keine Bilder mit festem weißem Hintergrund). |
 
@@ -61,7 +62,8 @@ klarsten zeigt (Christian, 04.12.2026: „aussagekräftig und auf den entscheide
 | Blau (`--gut`) | günstig für den Kreishaushalt bzw. Standardfarbe einer Reihe |
 | Orange (`--schlecht`) | ungünstig für den Kreishaushalt (mehr Zuschussbedarf, Fehlbetrag) |
 | Grau (`--muted`) | Bezugsreihe, neutral, nicht gestaltbar |
-| Petrol (`--accent`) | Ergebnis, Summe, Navigation |
+| Petrol (`--accent`) | Ergebnis, Summe, Navigation, Plan 2027 in Jahres-Säulen |
+| Grau kräftig (`--ist`) | Ist-Jahre in Jahres-Säulen |
 
 ## 6 Ablauf bei Änderungen
 

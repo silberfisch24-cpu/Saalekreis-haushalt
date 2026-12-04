@@ -64,3 +64,18 @@ ein- und ausklappbar; Jahresvergleich teilen; Grafiktyp je Amt/Auswertung frei, 
 - Mustervorlage: Begriff „Weitere Details“, Aufbau Nachschlage-Seiten, Trennregel des T8-Textes.
 Nicht umgesetzt: zweite Grafik „Rücklagen 2022–2027“ bei Schulden, weil Bilanz (Rücklage aus Überschüssen) und Vorbericht
 (ordentliche Rücklage) verschiedene Größen ausweisen; eine gemeinsame Reihe wäre irreführend.
+
+## Runde 3 (04.12.2026): Reiter in drei Stufen, Jahresfarben
+Freigabe Christian 04.12.2026 („Gern mit Kurznamen … visuell nutzbar … Umsetzung kann losgehen“), Grundlage
+`/mnt/project-files/t11/PRUEFUNG_Stufe3_Navigation_2026-12-04.md`.
+- Kopfzeile: Stufe 1 (Haushalt 2027 | Auswertungen) als Umschalter neben dem Titel, Stufe 2 nur die Reiter des aktiven
+  Teils. Höhe auf dem Tablet quer 113 px statt rund 200 px mit offener Ämterzeile. Stufe 3 unter der Kopfzeile, scrollt mit weg.
+- Stufe 3 Unterseiten: Teilhaushalte 01–10 mit Kurznamen; Ämter nach Teilhaushalt (aktiver Teilhaushalt aufgeklappt, übrige
+  als Nummer, Klick klappt auf); Querbudgets als eigene Gruppe mit neun Kurznamen; Produktseiten markieren ihr Amt.
+- Stufe 3 Sprungleisten: Änderungen zum Entwurf, Haushaltslage (ersetzt die Leiste im Seiteninhalt), Schulden & Rücklagen,
+  Kreisumlage & Leuna, Personal, Jugendhilfe, Pflicht/freiwillig, Freiwillige Leistungen. Ohne Stufe 3: Übersicht,
+  Gesamtplan, Gemeinden, Jahresvergleich, Alle Auswertungen. Handy: Stufe 3 als Auswahlliste, Stufe 2 waagerecht wischbar.
+- Säulen je Jahr mit einer Reihe: Ist kräftig grau, Plan 2027 Akzentfarbe voll, übrige Planjahre hell schraffiert, Legende
+  mit den drei Arten. Damit sind die bisher blauen bzw. orangen Einzelreihen (z. B. Zuschussbedarf freiwillige Leistungen)
+  jetzt nach Jahresart gefärbt; Veränderungsgrafiken bleiben blau/orange.
+- Prüfskript um Kopfzeilenhöhe, aktive Reiter, Stufe 3 und Jahresfarben ergänzt; Checkliste 1.9, 4.3, 5.

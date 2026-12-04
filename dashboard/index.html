@@ -608,6 +608,7 @@ const SEITE={ // Einführungen der Nachschlage-Seiten
   jahre:"Hier steht der Plan 2027 neben dem Plan 2026, wie er nach dem 1. Nachtrag gilt. So sieht man, was sich gegenüber dem laufenden Jahr ändert und bei welchen Produkten.",
   aenderungen:"Was die Verwaltung gegenüber dem Entwurf des Haushalts geändert hat (Anlage 2 zur Beschlussvorlage BV 062/2026).",
   pruefung:"Wie die Zahlen des Atlas gegen die Original-PDFs geprüft wurden.",
+  stellenplan:"Der Stellenplan gehört zum Haushaltsplan. Er legt fest, wie viele Stellen für Beamte und für Beschäftigte der Kreis 2027 vorhalten darf, und nennt daneben das Soll 2026 und die Besetzung am 30.06.2026 (Haushaltsplan S. 126 bis 137). Die Teilstellenpläne ordnen jede Stelle einem Produkt zu. Die Grafiken zeigen die Stellen je Teilhaushalt und wo sich gegenüber 2026 etwas ändert. Wie sich Stellen und Personalaufwand über die Jahre entwickeln, zeigt die Auswertung <a href=\"#stellen\">Personal</a>; die Stellen eines Amts stehen auf der <a href=\"#aemter\">Amtsseite</a> unter „Weitere Details“.",
   querbudgets:""
 };
 function vAuswertungen(){
@@ -747,12 +748,12 @@ function grafZuschuss(w,wem,quelle){
    art "zuschuss": Veränderung des Zuschussbedarfs (+ = mehr Zuschussbedarf), für Ämter und Teilhaushalte mit Zuschussbedarf;
    art "ergebnis": Veränderung des Ergebnisses (+ = besser), für Einheiten mit Überschuss und gemischte Listen;
    art "posten": Veränderung des Ertrags bzw. Aufwands selbst (+ = mehr), z. B. Änderungsliste Anlage 2. */
-const VZART={zuschuss:"Veränderung des Zuschussbedarfs: + = mehr Zuschussbedarf",ergebnis:"Veränderung des Ergebnisses: + = mehr Überschuss bzw. weniger Zuschussbedarf",posten:"Veränderung des Postens: + = mehr Ertrag bzw. mehr Aufwand"};
-function grafVeraenderung({titel,unter,items,quelle,max=6,art="zuschuss"}){ // items: {label, d, w}; d = Wirkung auf das Ergebnis (+ = günstiger), w = Betrag des Postens (nur art "posten")
+const VZART={zuschuss:"Veränderung des Zuschussbedarfs: + = mehr Zuschussbedarf",ergebnis:"Veränderung des Ergebnisses: + = mehr Überschuss bzw. weniger Zuschussbedarf",posten:"Veränderung des Postens: + = mehr Ertrag bzw. mehr Aufwand",stellen:"Veränderung des Stellen-Solls: + = mehr Stellen (mehr Stellen bedeuten mehr Personalaufwand)"};
+function grafVeraenderung({titel,unter,items,quelle,max=6,art="zuschuss",fmt=null}){ // fmt: {fv,einheit} für andere Einheiten als Euro (z. B. Stellen) // items: {label, d, w}; d = Wirkung auf das Ergebnis (+ = günstiger), w = Betrag des Postens (nur art "posten")
   /* Auswahl: die größten Veränderungen; Reihenfolge nach Wirkung (Christian, 04.12.2026): oben die größte Belastung,
      unten die größte Entlastung – bei Erträgen also Mindereinnahme oben, Mehreinnahme unten (Checkliste 4.7) */
   const x=items.filter(i=>Math.abs(i.d)>0).sort((a,b)=>Math.abs(b.d)-Math.abs(a.d)).slice(0,max).sort((a,b)=>a.d-b.d); if(x.length<2) return "";
-  const {fv,einheit}=einheitFv(x.map(i=>i.d)), wert=i=>art==="zuschuss"?-i.d:art==="posten"?i.w:i.d;
+  const {fv,einheit}=fmt||einheitFv(x.map(i=>i.d)), wert=i=>art==="zuschuss"?-i.d:art==="posten"||art==="stellen"?i.w:i.d;
   /* Balken mit Nulllinie in der Mitte; das Vorzeichen der Zahl folgt der genannten Größe (4.6) */
   const fz=v=>{const t=fv(Math.abs(v));return (v>0?"+":v<0?"−":"")+(t==="0,0"?mio(Math.abs(v),2):t)}, mx=Math.max(...x.map(i=>Math.abs(i.d)))||1;
   /* Richtung = Vorzeichen der genannten Größe (steigt rechts, sinkt links), Farbe = Wirkung (Christian, 04.12. 11:05) */
@@ -770,7 +771,7 @@ function grafProdukteVeraenderung(prods,quelle,zb=true){
    Stufe 3 steht in der Kopfzeile darunter und bleibt ab Tablet ebenfalls sichtbar (Christian, 04.12.2026). Zwei Arten, gleich dargestellt:
    A Unterseiten (Teilhaushalte, Ämter nach Teilhaushalt, Querbudgets), B Sprungleiste zu den Abschnitten langer Seiten.
    Auf dem Handy wird Stufe 3 zur Auswahlliste. Einträge höchstens zwei Wörter, voller Titel im Tooltip. */
-const NAV2={hh:[["start","Übersicht"],["gesamt","Gesamtplan"],["teilhaushalte","Teilhaushalte"],["aemter","Ämter"],["orte","Gemeinden"],["jahre","Jahresvergleich"],["aenderungen","Änderungen zum Entwurf"]],
+const NAV2={hh:[["start","Übersicht"],["gesamt","Gesamtplan"],["teilhaushalte","Teilhaushalte"],["aemter","Ämter"],["stellenplan","Stellenplan"],["orte","Gemeinden"],["jahre","Jahresvergleich"],["aenderungen","Änderungen zum Entwurf"]],
   aw:[["auswertungen","Alle Auswertungen"],["lage","Haushaltslage"],["schulden","Schulden & Rücklagen"],["leuna","Kreisumlage & Leuna"],["stellen","Personal"],["jugendhilfe","Jugendhilfe"],["aufgaben","Pflicht/freiwillig"],["freiwillig","Freiwillige Leistungen"]],
   hi:[["hilfe","So nutzt du den Atlas"],["hilfe-farben","Farben und Vorzeichen"],["hilfe-begriffe","Begriffe"],["hilfe-quellen","Quellen und Stand"],["pruefung","Datenprüfung"]]};
 /* ---------- T11: Baustein „Wer zahlt mit?“ (Gegenfinanzierung; Christian, 04.12.2026 11:08: „Baue die Gegenfinanzierung
@@ -1221,7 +1222,7 @@ function vStart(){
   <p class="einf">Der Atlas hat zwei Teile. <b>Haushalt 2027</b> zeigt den Haushalt so, wie er in der Beschlussvorlage für den Kreistag am 09.12.2026 steht, ohne Wertung und mit Seitenbeleg je Zahl. <b>Auswertungen</b> beantworten gezielte Fragen, etwa zum Defizit, zu den Schulden oder zur Jugendhilfe, jeweils mit Einführung, Kernaussage und Grafik.</p></div>
   <div class="grid2 einstieg">
     <section class="block"><p class="eyebrow">Teil 1</p><h2><a href="#gesamt">Haushalt 2027 nachschlagen</a></h2><p class="einf">Gesamtplan, Teilhaushalte, Ämter, Produkte und Konten wie gedruckt. Oben im Suchfeld finden Sie jedes Produkt, Konto oder Stichwort.</p>
-      <ul><li><a href="#gesamt">Gesamtergebnis- und Gesamtfinanzplan</a></li><li><a href="#teilhaushalte">Teilhaushalte</a> und <a href="#aemter">Ämter</a></li><li><a href="#orte">Maßnahmen nach Gemeinden</a></li><li><a href="#jahre">Vergleich mit 2026 und Vorjahren</a></li></ul></section>
+      <ul><li><a href="#gesamt">Gesamtergebnis- und Gesamtfinanzplan</a></li><li><a href="#teilhaushalte">Teilhaushalte</a> und <a href="#aemter">Ämter</a></li><li><a href="#stellenplan">Stellenplan</a></li><li><a href="#orte">Maßnahmen nach Gemeinden</a></li><li><a href="#jahre">Vergleich mit 2026 und Vorjahren</a></li></ul></section>
     <section class="block"><p class="eyebrow">Teil 2</p><h2><a href="#auswertungen">Auswertungen zu gezielten Fragen</a></h2><p class="einf">Kurz erklärt, mit Kernaussage und Grafik; Tabellen und Belege stehen unter „Weitere Details“.</p>
       <ul>${["lage","schulden","leuna","stellen","jugendhilfe","aufgaben","freiwillig"].map(k=>`<li><a href="#${k}">${esc(AW[k].frage)}</a></li>`).join("")}</ul></section>
   </div>
@@ -1291,7 +1292,7 @@ function stellenKurz(o){
   const f=v=>(v||0).toLocaleString("de-DE",{minimumFractionDigits:3,maximumFractionDigits:3});
   return `<div class="tbl"><table><tr><th>Stellenart</th><th>Soll 2027</th><th>Soll 2026</th><th>Ist 30.06.2026</th></tr>
   ${arts.map(a=>`<tr><td>${a}</td>${cols.map(c=>`<td class="n">${f(o[a][c])}</td>`).join("")}</tr>`).join("")}
-  <tr class="sum"><td>Zusammen</td>${cols.map(c=>`<td class="n">${f(tot[c])}</td>`).join("")}</tr></table></div>`;
+  <tr class="sum"><td>Zusammen</td>${cols.map(c=>`<td class="n">${f(tot[c])}</td>`).join("")}</tr></table></div><p class="hint">Den ganzen Stellenplan des Kreises zeigt die Seite <a href="#stellenplan">Stellenplan</a>.</p>`;
 }
 
 function kennzahlTabelle(list){
@@ -1470,15 +1471,69 @@ function zrProdukt(nr){
   <tr><td class="n">${f(r.soll_2025)}</td><td class="n">${f(r.soll_2026_hh2027)}</td><td class="n y27">${f(r.soll_2027)}</td><td class="n">${f(r.ist_30_06_2025)}</td><td class="n">${f(r.ist_30_06_2026)}</td>${num(r.pa_2024_ergebnis)}${num(r.pa_2025_ergebnis)}${num(r.pa_2026_ansatz_hh2027)}${num(r.pa_2027_ansatz,"y27")}<td class="src">Stellen: ${beleg(r.dokument_id_2026,r.seite_tsp_2026)} ${beleg(r.dokument_id_2027,r.seite_tsp_2027)}<br>Aufwand: ${beleg(r.dokument_id_2026,r.seite_tep_2026)} ${beleg(r.dokument_id_2027,r.seite_tep_2027)}</td></tr></table></div>
   <p class="hint">Stellen aus den Teilstellenplänen HH 2026 und HH 2027, Personalaufwand aus Zeile 10 der Teilergebnispläne (Auswertung T4).</p></section>`;
 }
+function vbStellen(){ // Stellenübersicht des Vorberichts 2022–2027 (S. 38–40)
+  const vb=D.kennzahlen.filter(k=>k.tab==="Vorbericht Stellenübersicht"), jahre=[2022,2023,2024,2025,2026,2027];
+  return `<div class="tbl"><table><tr><th>Stellenart</th>${jahre.map(j=>`<th class="${j===2027?"y27":""}">${j}</th>`).join("")}<th>Beleg</th></tr>
+  ${vb.map(k=>`<tr><td>${esc(k.k)}</td>${jahre.map(j=>`<td class="n ${j===2027?"y27":""}">${k.w[j]!==undefined?(k.ein==="%"?k.w[j].toLocaleString("de-DE",{minimumFractionDigits:2})+" %":k.w[j].toLocaleString("de-DE",{minimumFractionDigits:3})):""}</td>`).join("")}<td class="src">${beleg(k.dok,k.s)}</td></tr>`).join("")}
+  </table></div>`;
+}
+/* ---------- T11: Reiter „Stellenplan“ im Nachschlagewerk (Christian, 04.12.2026 11:30: „Ergänze den Stellenplan im Hauptreiter HH 2027“) ----------
+   Werte wie gedruckt: Stellenplan Teil A/B (S. 126–137), Teilstellenpläne je Produkt, Anlage Nachwuchskräfte (S. 278–280).
+   Summen je Teilhaushalt, Amt und Produkt sind Rechnungen [R] aus den Teilstellenplänen. Ohne Wertung; die Farbe der
+   Veränderungsgrafik folgt der Farbregel (mehr Stellen = mehr Personalaufwand = orange, Checkliste 4.7). */
+const fSt=v=>(v||0).toLocaleString("de-DE",{maximumFractionDigits:3});
+const ST_FMT={fv:v=>fSt(v),einheit:"Stellen"};
+function stellenJe(key){ // Teilstellenpläne summiert: {key:{s27,s26,ist}}
+  const o={}; D.stellen.filter(s=>s.ber==="Teilplan"&&s.typ==="Detail").forEach(s=>{const k=key(s); if(k==null) return;
+    const x=o[k]=o[k]||{s27:0,s26:0,ist:0}; x.s27+=s.w["Soll 2027"]||0; x.s26+=s.w["Soll 2026"]||0; x.ist+=s.w["Ist-Besetzung 2026"]||0;});
+  Object.values(o).forEach(x=>["s27","s26","ist"].forEach(c=>x[c]=Math.round(x[c]*1000)/1000)); return o;
+}
+function vStellenplan(){
+  const sz=(ber,art,re)=>D.stellen.find(s=>s.ber===ber&&s.art===art&&s.typ==="Summe"&&re.test(s.f));
+  const B=sz("Kernverwaltung","Beamte",/^insgesamt$/), A=sz("Kernverwaltung","Arbeitnehmer",/^insgesamt/), SV=sz("Sondervermögen","Beamte",/^insgesamt$/);
+  const w=(r,c)=>r?.w[c]||0, r3=v=>Math.round(v*1000)/1000;
+  const k27=r3(w(B,"Soll 2027")+w(A,"Soll 2027")), k26=r3(w(B,"Soll 2026")+w(A,"Soll 2026")), kIst=r3(w(B,"Ist-Besetzung 2026")+w(A,"Ist-Besetzung 2026"));
+  const dB=r3(w(B,"Soll 2027")-w(B,"Soll 2026")), dA=r3(w(A,"Soll 2027")-w(A,"Soll 2026"));
+  const nw={}; D.stellen.filter(s=>s.ber==="Nachwuchs"&&s.typ==="Detail").forEach(s=>nw[s.art]=r3((nw[s.art]||0)+(s.w["Soll 2027"]||0)));
+  D.stellen.filter(s=>s.ber==="Nachwuchs"&&s.typ==="Summe").forEach(s=>nw[s.art]=s.w["Soll 2027"]); // gedruckte Summe vor Rechnung
+  const nwS=Math.min(...D.stellen.filter(s=>s.ber==="Nachwuchs").map(s=>s.s)), nwE=Math.max(...D.stellen.filter(s=>s.ber==="Nachwuchs").map(s=>s.s));
+  const th=stellenJe(s=>P[s.pr]?.th), pr=stellenJe(s=>s.pr);
+  const thL=Object.keys(th).sort().map(k=>({k,...th[k]}));
+  const ch=Object.entries(pr).map(([nr,x])=>({nr,d:r3(x.s27-x.s26)})).filter(x=>x.d!==0).sort((a,b)=>b.d-a.d);
+  const auf=ch[0], ab=ch[ch.length-1];
+  const vg=(d,n)=>d===0?"":`die ${n} ${d>0?"steigen":"sinken"} um ${fSt(Math.abs(d))}`;
+  const kern=`Der Stellenplan 2027 sieht in der Kernverwaltung ${fSt(k27)} Stellen vor, ${fSt(w(B,"Soll 2027"))} für Beamte (${beleg(B.dok,B.s)}) und ${fSt(w(A,"Soll 2027"))} für Beschäftigte (${beleg(A.dok,A.s)}). `
+    +(k27===k26?`Das sind genauso viele wie 2026; ${[vg(dB,"Beamtenstellen"),vg(dA,"Stellen für Beschäftigte")].filter(Boolean).join(", ")} ${KZ("R")}. `:`2026 waren es ${fSt(k26)} Stellen ${KZ("R")}. `)
+    +`Dazu kommen ${fSt(w(SV,"Soll 2027"))} Beamtenstellen im Sondervermögen (${beleg(SV.dok,SV.s)}). Am 30.06.2026 waren ${fSt(kIst)} Stellen der Kernverwaltung besetzt ${KZ("R")}. `
+    +`Zusätzlich führt die Anlage zum Stellenplan ${fSt(nw["Nachwuchskräfte"])} Nachwuchskräfte, ${fSt(nw["Sonstige"])} sonstige Dienstkräfte, ${fSt(nw["Projektstellen"])} Projektstellen und ${fSt(nw["Befristete Stellen"])} befristete Stellen (${S27(nwS)} bis ${nwE}). `
+    +(auf&&ab&&auf.d>0&&ab.d<0?`Am stärksten verschieben sich die Stellen zwischen ${esc(P[auf.nr].bez)} (${auf.nr}, ${fSt(auf.d)} Stellen mehr) und ${esc(P[ab.nr].bez)} (${ab.nr}, ${fSt(-ab.d)} Stellen weniger) ${KZ("R")}.`:"");
+  const g1=hbalken({titel:"Stellen 2027 je Teilhaushalt",unter:"Soll 2027 laut Teilstellenplänen, Summe der Produkte",fv:fSt,einheit:"Stellen",
+    items:thL.map(x=>({label:`<a href="#t-${x.k}">${x.k} ${esc(THKURZ[x.k]||TH[x.k]?.bez||"")}</a>`,wert:x.s27,farbe:"var(--accent)"})),quelle:`Teilstellenpläne der Produkte (${S27(138)} ff.) ${KZ("R")}`});
+  const g2=grafVeraenderung({titel:"Wo sich die Stellen 2027 gegenüber 2026 ändern",unter:"größte Veränderungen je Produkt",art:"stellen",fmt:ST_FMT,
+    items:ch.map(x=>({label:`${x.nr} ${esc(P[x.nr]?.bez||"")}`,w:x.d,d:-x.d})),quelle:`Teilstellenpläne, Soll 2027 und Soll 2026 ${KZ("R")}`});
+  const amt=Object.keys(AMTKURZ).filter(k=>!/^99/.test(k)).sort().map(k=>{const t={s27:0,s26:0,ist:0};(AMT[k]?.produkte||[]).forEach(nr=>{const x=pr[nr];if(x)["s27","s26","ist"].forEach(c=>t[c]+=x[c])});return {k,...t};});
+  const zt=(L,link,name)=>`<div class="tbl"><table><tr><th>${name}</th><th class="y27">Soll 2027</th><th>Soll 2026</th><th>Veränderung</th><th>Ist 30.06.2026</th></tr>
+    ${L.map(x=>{const d=r3(x.s27-x.s26);return `<tr class="click" data-go="${link(x.k)}"><td><a href="#${link(x.k)}">${x.k}</a> ${esc(name==="Amt"?AMT[x.k]?.bez||"":TH[x.k]?.bez||"")}</td><td class="n y27">${fSt(x.s27)}</td><td class="n">${fSt(x.s26)}</td><td class="n">${d===0?"–":(d>0?"+":"−")+fSt(Math.abs(d))}</td><td class="n">${fSt(x.ist)}</td></tr>`}).join("")}</table></div>`;
+  const tot=thL.reduce((t,x)=>t+x.s27,0);
+  const nwL=D.stellen.filter(s=>s.ber==="Nachwuchs");
+  return `<div><p class="eyebrow">Haushalt 2027 · Stellenplan (${S27(126)} bis 137, Anlage ${S27(nwS)} bis ${nwE})</p><h1>Stellenplan 2027</h1></div>
+  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.stellenplan}</p></div>
+  <div class="m-kern"><h3>Auf einen Blick</h3><p>${kern}</p></div>
+  <div class="m-graf">${g1}${g2}</div></section>
+  ${weitere([
+    ["Stellen je Teilhaushalt",zt(thL,k=>"t-"+k,"Teilhaushalt")+`<p class="hint">Summe der Teilstellenpläne der Produkte ${KZ("R")}, zusammen ${fSt(r3(tot))} Stellen Soll 2027 einschließlich der ${fSt(w(SV,"Soll 2027"))} Beamtenstellen im Sondervermögen; der Vorbericht nennt ${fSt(D.kennzahlen.find(k=>k.k==="Dauerstellen gesamt")?.w[2027])} Dauerstellen (${S27(38)}). Kleine Abweichungen entstehen durch Rundung im Druck.</p>`],
+    ["Stellen je Amt",zt(amt,k=>"a-"+k,"Amt")+`<p class="hint">Summe der Teilstellenpläne der Produkte je Amt ${KZ("R")}, Zuordnung ${S27(15)}. Die Schulen sind den Ämtern 04-1 und 04-2 zugleich zugeordnet; die Summen der Ämter darf man deshalb nicht addieren.</p>`],
+    ["Stellenplan Teil A: Beamte (Kernverwaltung)",stellenTabelle(D.stellen.filter(s=>s.ber==="Kernverwaltung"&&s.art==="Beamte"))],
+    ["Stellenplan Teil B: Beschäftigte (Kernverwaltung)",stellenTabelle(D.stellen.filter(s=>s.ber==="Kernverwaltung"&&s.art==="Arbeitnehmer"))],
+    ["Stellenplan Sondervermögen",stellenTabelle(D.stellen.filter(s=>s.ber==="Sondervermögen"))],
+    ["Anlage: Nachwuchskräfte, sonstige Dienstkräfte, Projekt- und befristete Stellen",stellenTabelle(nwL)+`<p class="hint">Für diese Stellen druckt der Plan kein Soll 2026. Ob eine Projektstelle gefördert ist, zeigt die Auswertung <a href="#stellen">Personal</a> unter „Wer zahlt mit?“.</p>`],
+    ["Stellenübersicht aus dem Vorbericht 2022 bis 2027",vbStellen()]])}`;
+}
 function vStellen(){
-  const vb=D.kennzahlen.filter(k=>k.tab==="Vorbericht Stellenübersicht");
-  const jahre=[2022,2023,2024,2025,2026,2027];
   const sum=b=>{const o={};D.stellen.filter(s=>s.ber===b&&s.typ!=="Detail").forEach(s=>{o[s.art]=s})};
   return `${kopf("stellen",`<p>Stellen aus dem Vorbericht (Stellenplan je Haushaltsjahr) und den Teilstellenplänen; Einzelstellen stehen bei Produkten und Ämtern. Muster und Einstufungen sind ${T4}, keine Angabe des Landkreises. Ausführlich: <a href="${BER("analysen/personal/BERICHT.md")}">Bericht T4 zum Haushalt 2027</a> und <a href="${BER("analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md")}">Bericht T4 zur Zeitreihe</a>.</p>`)}
   ${fcBerichtSektion("personal")}
-  <section class="block"><h2>Stellenübersicht aus dem Vorbericht 2022–2027</h2><div class="tbl"><table><tr><th>Stellenart</th>${jahre.map(j=>`<th class="${j===2027?"y27":""}">${j}</th>`).join("")}<th>Beleg</th></tr>
-  ${vb.map(k=>`<tr><td>${esc(k.k)}</td>${jahre.map(j=>`<td class="n ${j===2027?"y27":""}">${k.w[j]!==undefined?(k.ein==="%"?k.w[j].toLocaleString("de-DE",{minimumFractionDigits:2})+" %":k.w[j].toLocaleString("de-DE",{minimumFractionDigits:3})):""}</td>`).join("")}<td class="src">${beleg(k.dok,k.s)}</td></tr>`).join("")}
-  </table></div></section>
+  <section class="block"><h2>Stellenübersicht aus dem Vorbericht 2022–2027</h2>${vbStellen()}</section>
   <section class="block"><h2>Stellenplan Kernverwaltung (Summenzeilen)</h2>${stellenTabelle(D.stellen.filter(s=>["Kernverwaltung","Sondervermögen","Nachwuchs"].includes(s.ber)&&s.typ!=="Detail"))}</section>
   ${zrGesamt()}
   ${zrLang()}
@@ -2303,6 +2358,7 @@ function route(){
   else if(h==="querbudgets") html=vQuerbudgets();
   else if(h==="teilhaushalte") html=vTeilhaushalte();
   else if(h==="stellen") html=vStellen();
+  else if(h==="stellenplan") html=vStellenplan();
   else if(h==="aenderungen") html=vAenderungen();
   else if(h==="jahre") html=vJahre();
   else if(h==="aufgaben") html=vAufgaben();

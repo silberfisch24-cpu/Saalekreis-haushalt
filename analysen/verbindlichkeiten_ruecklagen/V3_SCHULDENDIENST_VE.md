@@ -16,7 +16,7 @@ Tilgung ist die Rückzahlung der Kredite, mit denen der Kreis Schulen, Straßen 
 
 ### Auf einen Blick
 
-Bis 2025 sank die Tilgung von 3.795,0 TEUR (2021) auf 3.133,5 TEUR (S. 36); 2024 und 2025 nahm der Kreis mit je 2,0 Mio. EUR weniger neue Kredite auf, als er tilgte. Ab 2027 steigt sie wieder, auf 4.350,0 TEUR im Jahr 2029 (S. 37). Zugleich nimmt der Kreis 2027 bis 2029 jedes Jahr 11,7 bis 16,8 Mio. EUR neue Kredite auf (S. 124). Zusammen tilgt er 2027 bis 2030 15,5 Mio. EUR und leiht sich 46,0 Mio. EUR; die Schulden steigen dadurch um 30,4 Mio. EUR auf 69,3 Mio. EUR [R]. Nach 2026 tilgt der Kreis erst 2030 wieder mehr, als er aufnimmt.
+Bis 2025 sank die Tilgung von 3.795,0 TEUR (2021) auf 3.133,5 TEUR (S. 36); 2024 und 2025 nahm der Kreis je 2,0 Mio. EUR neue Kredite auf, weniger als er tilgte. Ab 2027 steigt sie wieder, auf 4.350,0 TEUR im Jahr 2029 (S. 37). Zugleich nimmt der Kreis 2027 bis 2029 jedes Jahr 11,7 bis 16,8 Mio. EUR neue Kredite auf (S. 124). Zusammen tilgt er 2027 bis 2030 15,5 Mio. EUR und leiht sich 46,0 Mio. EUR; die Schulden steigen dadurch um 30,4 Mio. EUR auf 69,3 Mio. EUR [R]. Nach 2026 tilgt der Kreis erst 2030 wieder mehr, als er aufnimmt.
 
 **Grafik (Atlas):** Säulen je Jahr 2021–2030, Tilgung und Kreditaufnahme nebeneinander; Linie Schuldenstand (Daten: `out/t10_atlas.json`, Schlüssel `schuldendienst.tilgung`).
 
@@ -54,14 +54,14 @@ Die Zinsen für Kommunalkredite steigen von 244,6 TEUR (2021) und 608,0 TEUR (Is
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Zinsaufwand Kredite | 244,6 | 230,8 | 347,3 | 460,9 | 608,0 | 670,0 | 850,0 | 1.630,0 | 2.340,0 | 2.300,0 |
 | Zinserträge von Banken (461700) |  |  |  |  | 1.417,2 | 1.300,0 | 1.300,0 | 0,0 | 0,0 | 0,0 |
-| Zinssaldo [R] |  |  |  |  | +805,9 | +630,0 | +450,0 | −1.630,0 | −2.340,0 | −2.300,0 |
+| Zinssaldo (Erträge − Aufwand der Zeile darüber) [R] |  |  |  |  | +809,2 | +630,0 | +450,0 | −1.630,0 | −2.340,0 | −2.300,0 |
 | Zinsen in % des mittleren Schuldenstands [R] |  |  |  |  |  | 1,7 | 2,0 | 3,0 | 3,5 | 3,2 |
 
 Belege: 2021–2025 Zeile „Zinsen (inkl. Negativzins)“ S. 36; 2026–2030 Konto 551701 „Zinsaufwendungen für Kommunalkredite“ und 461700 „Zinserträge von Kreditinstituten“, Produkt 61211, S. 767 (Ist 2025 dort 611,3 TEUR). S. 36 weist für 2026/2027 je rund 3 TEUR weniger aus (667,0 und 847,1 TEUR) als S. 767.
 
 - **Weitere Abgrenzungen:** Die gesamte Zeile 15 „Zinsen und sonstige Finanzaufwendungen“ des Produkts 61211 enthält zusätzlich sonstige Finanzaufwendungen und die Aufzinsung der Deponie-Rückstellung; sie beträgt 2027 bis 2030 7.370,4 TEUR (S. 767). Als Auszahlung (Finanzplan Zeile 14, S. 121) sind 2027 bis 2030 7.240,0 TEUR geplant.
 - **Zinssatz [R]:** Zinsaufwand geteilt durch den mittleren Schuldenstand steigt von 2,0 % (2027) auf 3,5 % (2029). Der Plan unterstellt damit für die neuen Kredite deutlich höhere Zinsen als für den Altbestand [KI].
-- **Kassenkredite [M]:** Der Finanzmittelbestand fällt auf −7,2 (2028), −40,4 (2029) und −85,1 Mio. EUR (2030) (S. 122). Ein Zinskonto für Liquiditätskredite gibt es im Plan nicht. Modell: mittlerer Fehlbestand je Jahr = Mittel aus Anfangs- und Endbestand, soweit negativ (3,6, 23,8 und 62,8 Mio. EUR); je Prozentpunkt Zins ergibt das zusammen 0,9 Mio. EUR für 2028–2030. Annahme: gleichmäßiger Abfluss über das Jahr; der tatsächliche Verlauf ist nicht bekannt.
+- **Kassenkredite [M]:** Der Finanzmittelbestand fällt auf −7,2 (2028), −40,4 (2029) und −85,1 Mio. EUR (2030) (S. 122). Ein Zinskonto für Liquiditätskredite gibt es im Plan nicht. Modell: mittlerer Fehlbestand je Jahr = Mittel aus Anfangs- und Endbestand, wobei ein positiver Bestand als null zählt (3,6, 23,8 und 62,8 Mio. EUR); je Prozentpunkt Zins ergibt das zusammen 0,9 Mio. EUR für 2028–2030. Annahme: gleichmäßiger Abfluss über das Jahr; der tatsächliche Verlauf ist nicht bekannt.
 - **Schuldendienst gesamt [R]:** Tilgung und Zinsen für Kommunalkredite zusammen 2027–2030: 22,7 Mio. EUR (15,5 Tilgung, 7,1 Zinsen).
 
 

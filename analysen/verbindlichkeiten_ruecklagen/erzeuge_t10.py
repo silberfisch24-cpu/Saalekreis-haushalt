@@ -1246,7 +1246,7 @@ def bericht_v3(d, sha, v1):
     pruefe("Zinsen Kommunalkredite 2027–2030 = 7.120,0 TEUR [R]", round(z_fp) == 7120000)
     z_fp_fin = sum(d.f(14, j) for j in FP)
     z_alt = sum(z36[j] for j in (2023, 2024, 2025)) + zk[2026]
-    netto_z = {j: ze[j] - zk[j] for j in range(2025, 2031)}
+    netto_z = {j: ze[j] - zins[j] for j in range(2025, 2031)}          # Aufwand wie Tabelle (2025: S. 36)
     satz = {j: zk[j] / ((stand[j - 1] + stand[j]) / 2) for j in range(2026, 2031)}
     # Kassenkredite: Modell [M] – mittlerer negativer Bestand je Jahr = Mittel aus Anfangs- und Endbestand, nur negative Teile
     fmb = {j: d.f(30, j) for j in range(2025, 2031)}
@@ -1334,8 +1334,8 @@ def bericht_v3(d, sha, v1):
              "Ob die Schulden sinken oder steigen, hängt davon ab, ob der Kreis mehr tilgt als er neu aufnimmt.\n")
     L.append("### Auf einen Blick\n")
     L.append(f"Bis 2025 sank die Tilgung von {teur(tilg[2021])} TEUR (2021) auf {teur(tilg[2025])} TEUR "
-             f"({q['s36_tilg']}); 2024 und 2025 nahm der Kreis mit je {mio(kred[2024])} Mio. EUR weniger neue Kredite auf, "
-             f"als er tilgte. Ab 2027 steigt sie wieder, auf {teur(tilg[2029])} TEUR im Jahr 2029 "
+             f"({q['s36_tilg']}); 2024 und 2025 nahm der Kreis je {mio(kred[2024])} Mio. EUR neue Kredite auf, "
+             f"weniger als er tilgte. Ab 2027 steigt sie wieder, auf {teur(tilg[2029])} TEUR im Jahr 2029 "
              f"({q['s37_tilg']}). Zugleich nimmt der Kreis 2027 bis 2029 jedes Jahr {mio(kred[2027])} bis "
              f"{mio(kred[2029])} Mio. EUR neue Kredite auf (S. 124). Zusammen tilgt er 2027 bis 2030 {mio(t_fp)} Mio. EUR "
              f"und leiht sich {mio(k_fp)} Mio. EUR; die Schulden steigen dadurch um {mio(k_fp - t_fp)} Mio. EUR auf "
@@ -1387,7 +1387,7 @@ def bericht_v3(d, sha, v1):
     L.append("|---|" + "---:|" * len(J))
     L.append("| Zinsaufwand Kredite | " + " | ".join(teur(zins[j]) for j in J) + " |")
     L.append("| Zinserträge von Banken (461700) | " + " | ".join(teur(ze[j]) if j in ze else "" for j in J) + " |")
-    L.append("| Zinssaldo [R] | " + " | ".join(teur(netto_z[j], True) if j in netto_z else "" for j in J) + " |")
+    L.append("| Zinssaldo (Erträge − Aufwand der Zeile darüber) [R] | " + " | ".join(teur(netto_z[j], True) if j in netto_z else "" for j in J) + " |")
     L.append("| Zinsen in % des mittleren Schuldenstands [R] | " +
              " | ".join(fz(100 * satz[j], 1) if j in satz else "" for j in J) + " |\n")
     L.append(f"Belege: 2021–2025 Zeile „Zinsen (inkl. Negativzins)“ S. 36; 2026–2030 Konto 551701 „Zinsaufwendungen für "
@@ -1403,7 +1403,8 @@ def bericht_v3(d, sha, v1):
              "neuen Kredite deutlich höhere Zinsen als für den Altbestand [KI].")
     L.append(f"- **Kassenkredite [M]:** Der Finanzmittelbestand fällt auf {mio(fmb[2028])} (2028), {mio(fmb[2029])} "
              f"(2029) und {mio(fmb[2030])} Mio. EUR (2030) (S. 122). Ein Zinskonto für Liquiditätskredite gibt es im Plan "
-             f"nicht. Modell: mittlerer Fehlbestand je Jahr = Mittel aus Anfangs- und Endbestand, soweit negativ "
+             f"nicht. Modell: mittlerer Fehlbestand je Jahr = Mittel aus Anfangs- und Endbestand, wobei ein positiver Bestand "
+             f"als null zählt "
              f"({mio(neg[2028])}, {mio(neg[2029])} und {mio(neg[2030])} Mio. EUR); je Prozentpunkt Zins ergibt das "
              f"zusammen {mio(je_pp)} Mio. EUR für 2028–2030. Annahme: gleichmäßiger Abfluss über das Jahr; der "
              "tatsächliche Verlauf ist nicht bekannt.")

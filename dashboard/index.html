@@ -373,7 +373,7 @@ const AW={
       "Vorjahresvergleich":"Wie der Abgleich mit den Plänen 2024 bis 2026 gemacht wurde."}},
   leuna:{titel:"Kreisumlage und Leuna",frage:"Wie wirkt die Gewerbesteuer Leunas auf den Kreishaushalt?",quelle:"T7",
     einf:()=>`Die 20 Gemeinden zahlen dem Kreis die Kreisumlage, einen festen Anteil ihrer Steuerkraft; 2027 plant der Kreis damit 123.654,7 TEUR (${beleg("HH2027_ANL3",3)}). Leuna hat wegen des Chemiestandorts sehr hohe, aber stark schwankende Gewerbesteuer. Diese Auswertung zeigt, wann und wie viel davon im Kreishaushalt ankommt und wie sich die Last auf die Gemeinden verteilt.`,
-    kern:()=>`Gewerbesteuer in Leuna wirkt erst zwei Jahre später im Kreishaushalt, und netto bleibt wenig: Bei 10 Mio. EUR mehr Gewerbesteuer steigt die Kreisumlage um rund 4,05 Mio. EUR, nach den Gegenwirkungen im Finanzausgleich bleiben dem Kreis zwischen rund 0,7 Mio. EUR und 0 EUR ${KZ("R")}. Langfristig verschiebt sich die Last zu den übrigen 19 Gemeinden: Sie zahlten 2019 zusammen 70,0 Mio. EUR, 2026 96,5 Mio. EUR (+38 %) ${KZ("R")}.`,
+    kern:()=>`Gewerbesteuer in Leuna wirkt erst zwei Jahre später im Kreishaushalt, und netto bleibt wenig: Bei 10 Mio. EUR mehr Gewerbesteuer steigt die Kreisumlage um rund 4,05 Mio. EUR, nach den Gegenwirkungen im Finanzausgleich bleiben dem Kreis zwischen rund 0,7 Mio. EUR und 0 EUR ${KZ("M")}. Langfristig verschiebt sich die Last zu den übrigen 19 Gemeinden: Sie zahlten 2019 zusammen 70,0 Mio. EUR, 2026 96,5 Mio. EUR (+38 %) ${KZ("R")}.`,
     kurz:()=>`Mehr Gewerbesteuer in Leuna bringt dem Kreis netto wenig. Die Last der übrigen 19 Gemeinden stieg von 2019 bis 2026 um 38 %.`,
     grafiken:()=>[grafKreisumlage()],
     abschnitte:{"Zeitleiste":"Die wichtigsten Geldflüsse zwischen Leuna, Land und Kreis Jahr für Jahr. Die kleine Kurve zeigt den Verlauf.",
@@ -1388,7 +1388,7 @@ function fcBerichtSektion(key){
 }
 
 /* ---------- Textbausteine je Ebene (T8): Markdown mit Belegen und Kennzeichen ---------- */
-const BK={"KI":"Einschätzung der KI – keine Feststellung","R":"Rechnung aus Planwerten","E":"Einstufung T5","Muster":"regelbasierter Hinweis nach E-011","R, Produktseiten":"Rechnung aus den Produktseiten (T8)","Muster, R":"Hinweis nach E-011 mit Rechnung","These":"These Christian, wird geprüft – keine Feststellung"};
+const BK={"KI":"Einschätzung der KI – keine Feststellung","R":"Rechnung aus Planwerten","E":"Einstufung T5","Muster":"regelbasierter Hinweis nach E-011","R, Produktseiten":"Rechnung aus den Produktseiten (T8)","Muster, R":"Hinweis nach E-011 mit Rechnung","These":"These Christian, wird geprüft – keine Feststellung","M":"Modellrechnung T7 – hängt von der Auslegung von § 15 FAG ab"};
 function mdInline(t){
   const dok=D.bericht?.meta?.dokument_id||"HH2027_T1";
   let h=esc(String(t??"").replace(/`(HH\d{4}_[A-Z0-9_]+)`/g,"$1"));  // Dokumentkennung in Code-Schrift: Beleg trotzdem verlinken

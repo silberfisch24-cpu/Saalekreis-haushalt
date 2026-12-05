@@ -6,9 +6,10 @@ await p.goto((process.env.ATLAS_URL||'http://127.0.0.1:8765/index.html'));await 
 const keys=await p.evaluate(()=>({a:Object.keys(AMT),t:Object.keys(TH),p:Object.keys(P)}));
 const NS=['gesamt','teilhaushalte','aemter','stellenplan','orte','jahre','aenderungen',...keys.t.map(k=>'t-'+k),...keys.a.filter(k=>!k.startsWith('99')).map(k=>'a-'+k),...keys.p.map(k=>'p-'+k)];
 const AU=['lage','schulden','leuna','stellen','jugendhilfe','aufgaben','freiwillig'];
+const KA=['kat-lage','kat-geld','kat-ausgaben','kat-spielraum','kat-risiken']; // Kategorien der Auswertungen (Checkliste 1.11)
 const SO=['start','auswertungen','querbudgets','pruefung','hilfe','hilfe-farben','hilfe-begriffe','hilfe-quellen'];
 const rows=[];
-for(const h of [...NS,...AU,...SO]){errs.length=0;
+for(const h of [...NS,...AU,...KA,...SO]){errs.length=0;
   await p.evaluate(x=>{location.hash=x},h);await p.waitForTimeout(h.startsWith('p-')?60:250);
   const r=await p.evaluate(()=>{const app=document.getElementById('app');
     const vis=el=>{for(let e=el.parentElement;e&&e!==app;e=e.parentElement){if(e.tagName==='DETAILS'&&!e.open&&!el.closest('summary'))return false}return true};
@@ -19,11 +20,16 @@ for(const h of [...NS,...AU,...SO]){errs.length=0;
     const sums=[...app.querySelectorAll('details.spez > summary')].map(s=>s.textContent.trim()).filter(t=>!/^Weitere Details/.test(t));
     const sumsOhne=[...app.querySelectorAll('details.spez > summary')].filter(s=>!/^Weitere Details/.test(s.textContent.trim())&&!s.closest('section.weitere')&&!s.closest('section[data-g]')).map(s=>s.textContent.trim().slice(0,50));
     const all=txt(app);
+    // Kategorien (Checkliste 1.11): höchstens 3 Sätze im Kopf und je Teilauswertung; Satzzählung mit saetze() aus index.html
+    const ns=el=>el?saetze(el.innerHTML.replace(/^\s*<b>Auf einen Blick:<\/b>\s*/,'')).length:0;
+    const kat=app.querySelector('section.kteil')?{kopfS:ns(m?.querySelector('.m-kern p')),kopfG:m?m.querySelectorAll('figure.graf').length:0,
+      teile:[...app.querySelectorAll('section.kteil')].map(s=>({t:s.querySelector('h2').textContent.trim(),n:ns(s.querySelector('.ta-kern p')),g:s.querySelectorAll('figure.graf').length}))}:null;
+    const top5=app.querySelectorAll('.awk.top5').length;
     const bw=[...app.querySelectorAll('.ki, .fcbox, .badge.warn')].filter(vis).filter(x=>!/kein Produktblatt/.test(x.textContent));const bewertungSichtbar=bw.length;window.__bw=bw.map(x=>x.outerHTML.slice(0,120));
     return {h3,kernW:kt.split(/\s+/).filter(Boolean).length,kernS:(kt.replace(/\b(Mio|Mrd|S|Nr|bzw|z|B|u|a|lt|Abs|vgl|ca|i|d|v|H|Anl|Z|Tz|ggf|insb|Ziff)\./g,"$1").match(/[.!?](?=\s+[A-ZÄÖÜ„(]|\s*$)/g)||[]).length,graf:app.querySelectorAll('section.muster figure.graf').length,
       offTab:tabs.length,offZeilen:tabs.reduce((t,x)=>t+x.querySelectorAll('tr').length,0),worte:all.split(/\s+/).filter(Boolean).length,
-      spez:/Spezialisten/.test(app.innerText),pfeil:/-->|→/.test(all),muster:/\[Muster\]/.test(all),bew:bewertungSichtbar,sumsOhne};});
-  if(['aenderungen',...AU].includes(h)) await p.waitForTimeout(150); // Sprungleiste wird nach musterAnwenden() gezeichnet
+      spez:/Spezialisten/.test(app.innerText),kat,top5,pfeil:/-->|→/.test(all),muster:/\[Muster\]/.test(all),bew:bewertungSichtbar,sumsOhne};});
+  if(['aenderungen',...AU,...KA].includes(h)) await p.waitForTimeout(150); // Sprungleiste wird nach musterAnwenden() gezeichnet
   const nv=await p.evaluate(()=>({kopf:document.querySelector('header.top').offsetHeight,n2akt:!!document.querySelector('nav.n2 [aria-current]'),
     n3:document.querySelectorAll('#nav3 .wrap > a, #nav3 .wrap > button, #nav3 .grp > a').length,n3akt:!!document.querySelector('#nav3 [aria-current]'),
     jahre:[...document.querySelectorAll('figure.graf rect.plan')].filter(r=>r.closest('svg').querySelector('rect.j-ist,rect.j-27')).length,
@@ -51,13 +57,17 @@ for(const h of [...NS,...AU,...SO]){errs.length=0;
           s.querySelectorAll('h3').forEach(x=>{if(x.closest('details,.muster,figure,.ta-kern'))return;const n=x.nextElementSibling;if(!n||!n.classList.contains('ta-kern'))f.push('Zwischenüberschrift ohne Aussage: '+x.textContent.trim().slice(0,60));});
           if(s.dataset.g)s.querySelectorAll(':scope > details').forEach(d=>{const p=d.previousElementSibling;if(!p||!p.classList.contains('ta-kern'))f.push('Aufklappblock ohne Aussage: '+d.querySelector('summary').textContent.trim().slice(0,60));});});}
       return f;})()}));
-  rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':'S',...r,...nv,err:errs.join('|')});
+  rows.push({h,teil:NS.includes(h)?'N':AU.includes(h)?'A':KA.includes(h)?'K':'S',...r,...nv,err:errs.join('|')});
 }
 fs.writeFileSync('atlas_konsistenz.json',JSON.stringify(rows,null,1));
 const fehler=[];
 for(const r of rows){const f=[];
   if(r.err)f.push('JS-Fehler '+r.err);
-  if(r.teil!=='S'){ if(!r.h3.includes('Worum es geht'))f.push('ohne „Worum es geht“');
+  if(r.teil==='K'){ if(!r.h3.includes('Worum es geht'))f.push('ohne „Worum es geht“'); if(!r.h3.includes('Auf einen Blick'))f.push('ohne „Auf einen Blick“');
+    if(!r.kat)f.push('ohne Teilauswertungen'); else { if(r.kat.kopfS>3)f.push(`Kopf ${r.kat.kopfS} Sätze`); r.kat.teile.filter(t=>t.n>3||t.n<1).forEach(t=>f.push(`${t.t}: ${t.n} Sätze`)); }
+    if(r.n3<3)f.push(`Sprungleiste mit ${r.n3} Einträgen`);}
+  if(r.h==='auswertungen'&&r.top5!==5)f.push(`${r.top5} statt 5 wichtigste Befunde`);
+  if(r.teil!=='S'&&r.teil!=='K'){ if(!r.h3.includes('Worum es geht'))f.push('ohne „Worum es geht“');
     const soll=r.teil==='N'?'Auf einen Blick':'Kernaussage'; if(!r.h3.includes(soll)&&!(r.h.startsWith('p-')))f.push('ohne „'+soll+'“');
     if(r.h3.includes(r.teil==='N'?'Kernaussage':'Auf einen Blick'))f.push('falscher Begriff');
     if(r.kernS>6)f.push(`Kurzfassung ${r.kernS} Sätze`);

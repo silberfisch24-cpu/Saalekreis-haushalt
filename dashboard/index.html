@@ -632,7 +632,8 @@ function grafFreiwilligGruppen(){const F=D.freiwillig;if(!F?.length)return "";
 
 /* ---------- Bausteine des Musters ---------- */
 function kopf(key,methodik=""){const A=AW[key];
-  return `<div><p class="eyebrow">Auswertung · <a href="#auswertungen">alle Auswertungen</a></p><h1>${esc(A.titel)}</h1></div>
+  const kk=KATK[KAT_VON[key]];
+  return `<div><p class="eyebrow">Auswertungen · ${kk?`<a href="#${kk.key}">Kategorie ${kk.nr} ${esc(kk.titel)}</a>`:`<a href="#auswertungen">Überblick</a>`}</p><h1>${esc(A.titel)}</h1></div>
   <section class="block muster">
     <div class="m-einf"><h3>Worum es geht</h3><p>${A.einf()}</p></div>
     <div class="m-kern"><h3>Kernaussage</h3><p>${A.kern()}</p></div>
@@ -652,15 +653,97 @@ const SEITE={ // Einführungen der Nachschlage-Seiten
   stellenplan:"Der Stellenplan gehört zum Haushaltsplan. Er legt fest, wie viele Stellen für Beamte und für Beschäftigte der Kreis 2027 vorhalten darf, und nennt daneben das Soll 2026 und die Besetzung am 30.06.2026 (Haushaltsplan S. 126 bis 137). Die Teilstellenpläne ordnen jede Stelle einem Produkt zu. Die Grafiken zeigen die Stellen je Teilhaushalt und wo sich gegenüber 2026 etwas ändert. Wie sich Stellen und Personalaufwand über die Jahre entwickeln, zeigt die Auswertung <a href=\"#stellen\">Personal</a>; die Stellen eines Amts stehen auf der <a href=\"#aemter\">Amtsseite</a> unter „Weitere Details“.",
   querbudgets:""
 };
+/* ---------- T11: Auswertungen in fünf Kategorien (Christian, 05.12.2026 07:40 und 09:29) ----------
+   Überblick mit den 5 wichtigsten Befunden, darunter fünf Kategorien. Jede Teilauswertung hat drei Ebenen:
+   Ebene 1 „Auf einen Blick“ (höchstens 3 Sätze) mit 1–2 Grafiken; Ebene 2 „Weitere Details“; Ebene 3 „Rohdaten und Rohanalysen“ nur wo nötig.
+   Gerüst (Schritt 1): Ebene 1 je Teilauswertung steht auf der Kategorieseite, Ebene 2 und 3 noch auf den bisherigen Seiten (Link „Mehr dazu“).
+   Texte und Zahlen stammen aus den Fach-Auswertungen (AW, LAGE, TA); Entwurf: /mnt/project-files/t11/GLIEDERUNG_Auswertungen_Entwurf.md */
+const LG=id=>LAGE.find(x=>x.id===id);
+const TX=(seite,quelle)=>{const e=(TA[seite]||[]).find(x=>x.z.source===quelle); try{return e?e.t():""}catch(err){return ""}};
+/* Sätze eines Textes (auch mit HTML): Satzende = . ! ? vor Leerraum und Großbuchstabe, Ziffer oder „, nicht nach Abkürzungen wie „Mio.“ oder „S.“ */
+const ABK=/(?:^|[\s(>])(?:Mio|Mrd|Tsd|S|Nr|bzw|z|B|u|a|Abs|vgl|ca|d|i|H|Anl|ggf|insb|Ziff|ff|Kap|Tz|lt|gem|rd|max|min)$/;
+function saetze(t){t=String(t||"").trim(); const out=[]; let a=0;
+  for(let i=0;i<t.length;i++){ if(!/[.!?]/.test(t[i])) continue; const rest=t.slice(i+1);
+    if(!/^\s+(?:<[^>]+>)*[A-ZÄÖÜ„(0-9−]/.test(rest)) continue; if(t[i]==="."&&ABK.test(t.slice(a,i))) continue;
+    out.push(t.slice(a,i+1).trim()); a=i+1; }
+  if(t.slice(a).trim()) out.push(t.slice(a).trim()); return out;}
+const satzN=(t,n)=>saetze(t).slice(0,n).join(" ");
+const satz1=t=>satzN(t,1); // erster Satz eines Textes
+const KAT=[
+ {key:"kat-lage",nr:1,kurz:"Haushaltslage",titel:"Haushaltslage",frage:"Ist der Haushalt ausgeglichen, und wie lange reicht das Geld?",
+  einf:"Der Haushalt muss in jedem Jahr ausgeglichen sein. Diese Kategorie zeigt das Defizit, das Geld in der Kasse, die Schulden und die Rücklagen.",
+  kern:()=>`Dem Fehlbetrag 2027 von 35,0 Mio. EUR steht eine Rücklage von voraussichtlich 19,7 Mio. EUR gegenüber (${S27(92)}). Ab 2028 ist die Kasse im Minus, bis 2030 sinkt der Finanzmittelbestand auf −85,1 Mio. EUR (${S27(122)}). Zugleich steigen die Kreditschulden von 38,9 Mio. EUR Ende 2026 auf 69,3 Mio. EUR 2030 ${KZ("R")}.`,
+  grafiken:()=>[grafJahresergebnis()],
+  teile:[
+   {id:"defizit",titel:"Defizit und Haushaltsausgleich",kern:()=>LG("A1").kern().replace(/^Nein\.\s*/,""),graf:()=>[LG("A1").graf()],mehr:[["#lage~A1","Haushaltslage, Abschnitt A1"],[BER("analysen/hauptbefunde/A1_DEFIZIT_HAUSHALTSAUSGLEICH.md","konsolidierungskonzept-was-die-kommunalaufsicht-erwartet"),"Konsolidierungskonzept (Auswertung T9)"]]},
+   {id:"liquiditaet",titel:"Liquidität und Kassenkredite",kern:()=>LG("A2").kern(),graf:()=>[LG("A2").graf()],mehr:[["#lage~A2","Haushaltslage, Abschnitt A2"]]},
+   {id:"schulden",titel:"Kreditschulden, Tilgung und Zinsen",kern:()=>`${TX("schulden","^Tilgung$")} ${satz1(TX("schulden","^Zinsen$"))}`,graf:()=>[grafKredite()],mehr:[["#schulden","Schulden & Rücklagen"]]},
+   {id:"ruecklagen",titel:"Rücklagen",kern:()=>`${TX("schulden","^Ordentliche Rücklage")} ${satz1(TX("schulden","^Sonderrücklage für Investitionen"))}`,graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"]]}]},
+ {key:"kat-geld",nr:2,kurz:"Wer zahlt?",titel:"Wer zahlt?",frage:"Woher kommt das Geld, und wie abhängig ist der Kreis davon?",
+  einf:"Der Kreis lebt von Geld anderer: von Erstattungen und Zuweisungen für bestimmte Aufgaben, von der Kreisumlage der Gemeinden und von den Zuweisungen des Landes. Diese Kategorie zeigt, wer wie viel trägt.",
+  kern:()=>`${satz1(LG("A6").kern())} ${AW.leuna.kurz()}`,
+  grafiken:()=>[AW.leuna.grafiken()[1]||""],
+  teile:[
+   {id:"geldgeber",titel:"Erträge nach Geldgebern",kern:()=>satzN(gfKern(gfSumme(D.produkte.map(p=>p.nr)),"des Kreises",true),2),graf:()=>[grafGeldgeber(gfSumme(D.produkte.map(p=>p.nr)),{titel:"Wer die Aufwendungen des Kreises bezahlt",quelle:`Teilergebnispläne HH 2027, Ertragskonten Zeilen 1–8 und Zeile 17 ${KZ("R")}`})],mehr:[["#lage~wzm","Haushaltslage, „Wer zahlt mit?“"]]},
+   {id:"kreisumlage",titel:"Kreisumlage und Leuna",kern:()=>`${TX("leuna","^Kreisumlage: woher die Veränderung")} ${satz1(AW.leuna.kurz())}`,graf:()=>AW.leuna.grafiken(),mehr:[["#leuna","Kreisumlage & Leuna"]]},
+   {id:"konnexitaet",titel:"Aufgaben von Bund und Land (Konnexität)",kern:()=>satzN(LG("A6").kern(),2),graf:()=>[grafKonnex()],mehr:[["#lage~A6","Haushaltslage, Abschnitt A6"]]}]},
+ {key:"kat-ausgaben",nr:3,kurz:"Ausgabenblöcke",titel:"Große Ausgabenblöcke",frage:"Wohin fließt das Geld, und was treibt den Anstieg?",
+  einf:"Drei Blöcke prägen die Ausgaben und ihre Entwicklung: die Jugendhilfe, das Personal und die Investitionen.",
+  kern:()=>`Am stärksten wächst die Jugendhilfe: ${AW.jugendhilfe.kurz()} Von den Investitionsmitteln wurden 2025 nur 14 % ausgezahlt ${KZ("R")}.`,
+  grafiken:()=>[AW.jugendhilfe.grafiken()[0]],
+  teile:[
+   {id:"jugendhilfe",titel:"Jugendhilfe",kern:()=>`${AW.jugendhilfe.kurz()} ${satz1(TX("jugendhilfe","^Menge oder Preis\\?"))}`,graf:()=>AW.jugendhilfe.grafiken(),mehr:[["#jugendhilfe","Jugendhilfe"]]},
+   {id:"personal",titel:"Personal und Stellen",kern:()=>`${AW.stellen.kurz()} ${satz1(TX("stellen","^Stellen langfristig"))}`,graf:()=>AW.stellen.grafiken(),mehr:[["#stellen","Personal"]]},
+   {id:"investitionen",titel:"Investitionen und Sondervermögen",kern:()=>`${satz1(LG("A4").kern())} 2025 flossen von 83,8 Mio. EUR verfügbaren Mitteln nur 11,8 Mio. EUR ab (${S27(20)}). ${satz1(TX("schulden","^Was der Plan zum Sondervermögen sagt"))}`,graf:()=>[LG("A4").graf()],mehr:[["#lage~A4","Haushaltslage, Abschnitt A4"],["#schulden","Sondervermögen und Verpflichtungsermächtigungen"]]}]},
+ {key:"kat-spielraum",nr:4,kurz:"Spielräume",titel:"Spielräume",frage:"Wo kann der Kreistag etwas bewegen?",
+  einf:"Nicht jeder Euro ist durch Gesetz gebunden. Diese Kategorie zeigt, welcher Teil des Zuschussbedarfs gestaltbar ist, was die freiwilligen Leistungen kosten und wie viel Reserve in den Ansätzen steckt.",
+  kern:()=>`${AW.aufgaben.kurz()} ${satz1(LG("A5").kern())}`,
+  grafiken:()=>[grafAufgaben()],
+  teile:[
+   {id:"pflicht",titel:"Pflicht und gestaltbar",kern:()=>TX("aufgaben","^Zusammenfassung"),graf:()=>[grafAufgaben()],mehr:[["#aufgaben","Pflicht/freiwillig"]]},
+   {id:"freiwillig",titel:"Freiwillige Leistungen",kern:()=>`${TX("freiwillig","^Übersicht Zuschussbedarf")} ${satz1(TX("freiwillig","^Verteilung auf die Gemeinden"))}`,graf:()=>[grafFreiwilligGruppen()],mehr:[["#freiwillig","Freiwillige Leistungen"]]},
+   {id:"reserven",titel:"Planungsreserven",kern:()=>`${satz1(LG("A3").kern())} ${LG("A5").kern()}`,graf:()=>[grafA5()],mehr:[["#lage~A3","Haushaltslage, Abschnitt A3"],["#lage~A5","Haushaltslage, Abschnitt A5"]]}]},
+ {key:"kat-risiken",nr:5,kurz:"Risiken",titel:"Risiken und offene Fragen",frage:"Was ist unsicher, widersprüchlich oder ungeklärt?",
+  einf:"Hier stehen Widersprüche im Plan, die Prüfung der Aussagen der Verwaltung, Fragen, die der Plan nicht beantwortet, und Annahmen, von denen viel abhängt.",
+  kern:()=>`${satz1(TX("schulden","^Ungeklärter Widerspruch"))} ${satz1(TX("lage","^Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt"))} ${satz1(TX("leuna","^Wirkung auf den Kreishaushalt"))}`,
+  grafiken:()=>[],
+  teile:[
+   {id:"widersprueche",titel:"Widersprüche im Plan",kern:()=>`${TX("schulden","^Ungeklärter Widerspruch")} ${satz1(TX("jugendhilfe","^Befunde"))}`,graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"],["#jugendhilfe","Jugendhilfe, Befunde"]]},
+   {id:"faktencheck",titel:"Aussagen der Verwaltung im Faktencheck",kern:()=>`Der Atlas prüft die Aussagen der Verwaltung im Vorbericht an den Planzahlen: zu Schulden und Rücklagen, zu Personal und Stellen und zur Jugendhilfe. Die Ergebnisse stehen jeweils bei der Teilauswertung.`,graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"],["#stellen","Personal"],["#jugendhilfe","Jugendhilfe"]]},
+   {id:"fragen",titel:"Offene Fragen an die Verwaltung",kern:()=>TX("schulden","^Offene Fragen an die Verwaltung"),graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"]]},
+   {id:"planungsrisiken",titel:"Planungsrisiken",kern:()=>`${TX("lage","^Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt")} ${satz1(TX("leuna","^Wirkung auf den Kreishaushalt"))}`,graf:()=>[grafLeunaWeg()],mehr:[["#lage","Haushaltslage"],["#leuna","Kreisumlage & Leuna"]]}]}];
+const KATK=Object.fromEntries(KAT.map(k=>[k.key,k]));
+/* bisherige Seiten gehören zu einer Kategorie (Navigation Stufe 2 markiert die Kategorie) */
+const KAT_VON={lage:"kat-lage",schulden:"kat-lage",leuna:"kat-geld",stellen:"kat-ausgaben",jugendhilfe:"kat-ausgaben",aufgaben:"kat-spielraum",freiwillig:"kat-spielraum"};
+
+function katTeil(k,t,i,kg=[]){const g=t.graf().filter(x=>x&&!kg.includes(x)).slice(0,2); // keine Grafik doppelt zum Kopf der Kategorie
+  return `<section class="block kteil" id="ta-${t.id}"><h2>${k.nr}.${i+1} ${esc(t.titel)}</h2>
+  <div class="ta-kern"><p><b>Auf einen Blick:</b> ${t.kern()}</p>${g.length?`<div class="m-graf">${g.join("")}</div>`:""}</div>
+  <p class="hint kmehr">Mehr dazu: ${t.mehr.map(([h,l])=>`<a href="${h}">${esc(l)}</a>`).join(" · ")}</p></section>`;}
+function vKategorie(key){const k=KATK[key], kg=k.grafiken().filter(Boolean).slice(0,2); SPRUNG[key]=k.teile.map(t=>[t.titel.split(/ und | \(/)[0],"#ta-"+t.id]);
+  return `<div><p class="eyebrow">Auswertungen · Kategorie ${k.nr} von ${KAT.length} · <a href="#auswertungen">Überblick</a></p><h1>${esc(k.titel)}</h1></div>
+  <section class="block muster">
+    <div class="m-einf"><h3>Worum es geht</h3><p>${esc(k.frage)} ${k.einf}</p></div>
+    <div class="m-kern"><h3>Auf einen Blick</h3><p>${k.kern()}</p></div>
+    ${kg.length?`<div class="m-graf">${kg.join("")}</div>`:""}
+    <p class="hint">Darunter folgen die Teilauswertungen, jeweils mit dem Wichtigsten auf einen Blick. Kennzeichen: Fakt ohne Zusatz · ${KZ("R")} Rechnung · ${KZ("E")} Einstufung · ${KZ("M")} Modellrechnung · ${KZ("KI")} Einschätzung der KI.</p>
+  </section>${k.teile.map((t,i)=>katTeil(k,t,i,kg)).join("")}`;}
+/* Die 5 wichtigsten Befunde (Vorschlag T11 aus den Kernaussagen T9/T3; Auswahl von T9 zu bestätigen) */
+const TOP5=[
+ {kat:"kat-lage",teil:"defizit",titel:"Der Haushalt 2027 ist nicht ausgeglichen",t:()=>`Dem Fehlbetrag von 35,0 Mio. EUR steht eine Rücklage von voraussichtlich 19,7 Mio. EUR gegenüber; es fehlen 15,4 Mio. EUR ${KZ("R")} (${S27(92)}).`,g:()=>LG("A1").graf()},
+ {kat:"kat-lage",teil:"liquiditaet",titel:"Ab 2028 ist die Kasse im Minus",t:()=>`Der Finanzmittelbestand sinkt von 109,2 Mio. EUR Ende 2025 auf −85,1 Mio. EUR 2030 (${S27(122)}), vor allem durch Defizite der laufenden Verwaltung ${KZ("R")}.`,g:()=>grafKasse()},
+ {kat:"kat-lage",teil:"defizit",titel:"Ein Konsolidierungskonzept fehlt",t:()=>`Die Kommunalaufsicht erwartet ein Haushaltskonsolidierungskonzept spätestens mit dem Beschluss über den Haushalt 2027. Die Vorlage enthält keines.`,
+  g:()=>`<div class="kpi"><div><small>Fehlbeträge 2028 bis 2030 ohne Deckung ${KZ("R")}</small><b>133,2 Mio. EUR</b></div></div><p class="hint"><a href="${BER("analysen/hauptbefunde/A1_DEFIZIT_HAUSHALTSAUSGLEICH.md","konsolidierungskonzept-was-die-kommunalaufsicht-erwartet")}">Was die Kommunalaufsicht erwartet (Auswertung T9)</a></p>`},
+ {kat:"kat-ausgaben",teil:"jugendhilfe",titel:"Die Jugendhilfe treibt die Kosten",t:()=>`${AW.jugendhilfe.kurz()}`,g:()=>AW.jugendhilfe.grafiken()[0]},
+ {kat:"kat-spielraum",teil:"reserven",titel:"Der Kreis plant zu vorsichtig",t:()=>`${satz1(LG("A5").kern())}`,g:()=>grafA5()}];
 function vAuswertungen(){
-  const karten=["lage","schulden","leuna","stellen","jugendhilfe","aufgaben","freiwillig"].map(k=>{const A=AW[k];
-    return `<article class="awk"><p class="eyebrow">${esc(A.titel)}</p><h2><a href="#${k}">${esc(A.frage)}</a></h2><p>${A.kurz()}</p>${A.grafiken()[0]||""}<p><a href="#${k}">Zur Auswertung</a></p></article>`}).join("");
-  const lage=LAGE.map(x=>`<li><a href="#lage~${x.id}">${esc(x.frage)}</a></li>`).join("");
-  return `<div><p class="eyebrow">Teil 2 des Atlas</p><h1>Auswertungen zu gezielten Fragen</h1>
-  <p class="einf">Hier beantwortet der Atlas Fragen zum Haushalt 2027, die man aus der Satzung allein nicht ablesen kann. Jede Auswertung beginnt mit einer kurzen Einführung und der Kernaussage mit Grafik. Tabellen, Zahlenreihen und Belege stehen eingeklappt unter „Weitere Details“.</p></div>
-  <section class="block"><h2>Haushaltslage auf einen Blick</h2><ul class="fragen">${lage}</ul></section>
-  <div class="awgrid">${karten}</div>
-  ${D.bericht?.gesamt?`<section class="block"><details class="spez"><summary>${WD}: Textbericht zum Gesamthaushalt mit Faktencheck und Einschätzung der KI (Auswertung T8)</summary><div class="spez-in">${berichtBlock("gesamt")}</div></details></section>`:""}
+  const top=TOP5.map((b,i)=>`<article class="awk top5"><p class="eyebrow">Befund ${i+1} · ${esc(KATK[b.kat].titel)}</p><h2><a href="#${b.kat}">${esc(b.titel)}</a></h2><p>${b.t()}</p>${b.g()||""}<p><a href="#${b.kat}">Zur Kategorie ${esc(KATK[b.kat].titel)}</a></p></article>`).join("");
+  const kat=KAT.map(k=>`<li><a href="#${k.key}"><b>${k.nr} ${esc(k.titel)}</b></a>: ${esc(k.frage)} <span class="hint">${k.teile.map(t=>esc(t.titel)).join(" · ")}</span></li>`).join("");
+  return `<div><p class="eyebrow">Teil 2 des Atlas</p><h1>Auswertungen: Die 5 wichtigsten Befunde</h1>
+  <p class="einf">Hier beantwortet der Atlas Fragen zum Haushalt 2027, die man aus der Satzung allein nicht ablesen kann. Oben stehen die fünf wichtigsten Befunde. Darunter folgen fünf Kategorien, jede mit dem Wichtigsten auf einen Blick und den Teilauswertungen.</p></div>
+  <div class="awgrid">${top}</div>
+  <section class="block"><h2>Die fünf Kategorien</h2><ul class="fragen katliste">${kat}</ul></section>
+  ${D.bericht?.gesamt?`<p class="hint">Ausführlich zum Gesamthaushalt: <a href="${BER("analysen/gesamtbericht/BERICHT_HH2027.md")}">Textbericht mit Faktencheck und Einschätzung der KI (Auswertung T8)</a>.</p>`:""}
   <p class="hint">Kennzeichen in allen Auswertungen: Fakt ohne Zusatz · ${KZ("R")} Rechnung aus Planzahlen · ${KZ("E")} Einstufung (begründete Annahme) · ${KZ("KI")} Einschätzung der KI, keine Feststellung. Die politische Bewertung bleibt der Fraktion vorbehalten.</p>`;
 }
 function vLage(){
@@ -934,7 +1017,7 @@ function grafProdukteVeraenderung(prods,quelle,zb=true){
    A Unterseiten (Teilhaushalte, Ämter nach Teilhaushalt, Querbudgets), B Sprungleiste zu den Abschnitten langer Seiten.
    Auf dem Handy wird Stufe 3 zur Auswahlliste. Einträge höchstens zwei Wörter, voller Titel im Tooltip. */
 const NAV2={hh:[["start","Übersicht"],["gesamt","Gesamtplan"],["teilhaushalte","Teilhaushalte"],["aemter","Ämter"],["stellenplan","Stellenplan"],["orte","Gemeinden"],["jahre","Jahresvergleich"],["aenderungen","Änderungen zum Entwurf"]],
-  aw:[["auswertungen","Alle Auswertungen"],["lage","Haushaltslage"],["schulden","Schulden & Rücklagen"],["leuna","Kreisumlage & Leuna"],["stellen","Personal"],["jugendhilfe","Jugendhilfe"],["aufgaben","Pflicht/freiwillig"],["freiwillig","Freiwillige Leistungen"]],
+  aw:[["auswertungen","Überblick"],["kat-lage","1 Haushaltslage"],["kat-geld","2 Wer zahlt?"],["kat-ausgaben","3 Ausgabenblöcke"],["kat-spielraum","4 Spielräume"],["kat-risiken","5 Risiken"]],
   hi:[["hilfe","So nutzt du den Atlas"],["hilfe-farben","Farben und Vorzeichen"],["hilfe-begriffe","Begriffe"],["hilfe-quellen","Quellen und Stand"],["pruefung","Datenprüfung"]]};
 /* ---------- T11: Baustein „Wer zahlt mit?“ (Gegenfinanzierung; Christian, 04.12.2026 11:08: „Baue die Gegenfinanzierung
    basierend auf dem Wissen aus HH 27 ein“) ----------
@@ -1161,6 +1244,7 @@ const SPRUNG={
   freiwillig:[["Befund Burg/Museen","#befund-kultur"],["Wer zahlt mit?",/^Wer zahlt mit/],["Je Nutzer","#jenutzer"],["Musikschulen","#musikschulen"],["Überblick",/^Übersicht Zuschuss/],["Gemeinden",/^Verteilung auf die Gemeinden/],["Kultur",/^1 Kultur/],["Musikschulen/VHS",/^2 Musik/],["Wirtschaft",/^3 Wirtschaft/],["Weitere",/^4 Weitere/],["Burg Querfurt",/^Burg Querfurt und Kultur/]]};
 let GRUPPE="hh", N3={};
 function navOben(h,bereich){
+  bereich=KAT_VON[bereich]||bereich; // bisherige Auswertungsseiten: Kategorie markieren
   const g=["aw","hh","hi"].find(k=>NAV2[k].some(x=>x[0]===bereich)); if(g) GRUPPE=g;
   const n=$("#navs"); if(!n) return;
   const ziel={hh:"#start",aw:"#auswertungen",hi:"#hilfe"}[GRUPPE];
@@ -2655,6 +2739,7 @@ function route(){
   else if(s) html=vSeite(+s[1],+s[2]);
   else if(h==="gesamt") html=vGesamt();
   else if(h==="auswertungen") html=vAuswertungen();
+  else if(KATK[h]) html=vKategorie(h);
   else if(h==="lage"||/^lage~/.test(h)) html=vLage();
   else if(h==="aemter") html=vAemter();
   else if(h==="querbudgets") html=vQuerbudgets();
@@ -2690,7 +2775,7 @@ let timer;
 $("#q").addEventListener("input",e=>{clearTimeout(timer);timer=setTimeout(()=>{lastQuery=e.target.value;if(location.hash&&location.hash!=="#start"&&lastQuery.trim()){history.replaceState(null,"",location.pathname+location.search);}route();},200)});
 $("#f").addEventListener("submit",e=>{e.preventDefault();lastQuery=$("#q").value;history.replaceState(null,"",location.pathname+location.search);route();});
 window.addEventListener("hashchange",()=>{if(location.hash==="#start"){lastQuery="";$("#q").value="";}route();window.scrollTo(0,0);berichtAnker();lageAnker()});
-function lageAnker(){const a=location.hash.match(/^#lage~(A\d)$/);if(a){const e=document.getElementById(a[1]);if(e)e.scrollIntoView()}}
+function lageAnker(){const a=location.hash.match(/^#lage~(A\d|wzm)$/);if(a){const e=document.getElementById(a[1]);if(e)e.scrollIntoView()}}
 function berichtAnker(){const a=decodeURIComponent(location.hash).match(/^#b-[^~]+~(.+)$/);if(a){const e=document.getElementById(a[1]);if(e)e.scrollIntoView()}}
 document.addEventListener("click",e=>{if(e.target.closest("[data-zurueck]")){e.preventDefault();history.back();}});
 document.querySelectorAll(".unit button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.u===U));

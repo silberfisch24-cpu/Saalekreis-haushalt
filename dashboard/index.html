@@ -83,6 +83,11 @@ details{border-top:1px solid var(--line);padding:8px 0}
 details summary{cursor:pointer;font-weight:500}
 details p,.pre{white-space:pre-wrap;margin:6px 0 0;font-size:14px;max-width:80ch}
 .badge{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:4px;background:var(--sunken);color:var(--muted);white-space:nowrap}
+/* Handy: lange Abzeichen, Code-Angaben, Links und Grafiken nicht über den Rand (Abschlussprüfung P Nr. 1) */
+@media (max-width:640px){.badge{white-space:normal;max-width:100%}}
+#app{overflow-wrap:break-word}
+#app code,#app .bt a{overflow-wrap:anywhere}
+#app img{max-width:100%;height:auto}
 .bericht .bt p{margin:0 0 8px;max-width:85ch;line-height:1.55}.bericht .bt-list{margin:0 0 10px 1.2em;padding:0;max-width:85ch;line-height:1.55}.bericht .bt-list li{margin:0 0 6px}
 .bericht .ki{margin:12px 0 6px;padding:10px 14px;border-left:4px solid var(--warn);background:var(--warn-soft);border-radius:4px}.bericht .ki p{max-width:85ch;line-height:1.55;margin:4px 0}
 .fcbox{margin:14px 0 6px;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:4px;background:var(--surface)}
@@ -258,13 +263,15 @@ i.kx-gk{background:repeating-linear-gradient(45deg,var(--schlecht) 0 3px,var(--s
   <nav id="nav3" aria-label="Unterpunkte"></nav>
 </header>
 
+<!-- Muster für Planbalken einmal je Seite (vorher in jeder Grafik, doppelte IDs) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><pattern id="schraffur" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--surface)"/><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--muted)" stroke-width="1.6"/></pattern><pattern id="schraffur-hell" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--surface)"/><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--accent);stroke-opacity:.5" stroke-width="2"/></pattern></defs></svg>
 <main class="wrap" id="app"><p class="loading" id="load">Daten werden geladen …</p></main>
 
 <script>
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-05-1120"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-05-1150"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
 let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
 const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub
@@ -403,7 +410,7 @@ function grafik({titel,unter,jahre,serien,typ="balken",fv=v=>mio(v),einheit="Mio
   const leg=jf?[jIst.length?`<span><i class="j-ist"></i>Ist ${spanne(jIst)}</span>`:"",`<span><i class="j-27"></i>Plan 2027</span>`,jSonst.length?`<span><i class="j-plan"></i>${jSonst.includes(2026)&&jSonst.some(j=>j>2027)?"Ansatz 2026, Finanzplanung "+spanne(jSonst.filter(j=>j>2027)):"übrige Planjahre "+jSonst.join(", ")}</span>`:""].join(""):((n>1?serien.map(s=>`<span><i style="--c:${s.ref?"var(--muted)":(s.farbe||"var(--gut)")}" class="${s.strich?"str":""}"></i>${esc(s.name)}</span>`).join(""):"")
     +(hatPlan?`<span><i class="plan" style="--c:var(--muted)"></i>${typ==="balken"?"schraffiert":"hohle Punkte"}: Plan bzw. Finanzplanung</span>`:""));
   return `<figure class="graf"><figcaption><b>${titel}</b>${unter?`<span>${unter}</span>`:""}</figcaption>
-  <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(titel)}"><defs><pattern id="schraffur" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--surface)"/><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--muted)" stroke-width="1.6"/></pattern><pattern id="schraffur-hell" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--surface)"/><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--accent);stroke-opacity:.5" stroke-width="2"/></pattern></defs>${g}</svg>
+  <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(titel)}">${g}</svg>
   ${leg?`<div class="legende">${leg}</div>`:""}${quelle?`<p class="hint">Quelle: ${quelle}</p>`:""}</figure>`;
 }
 /* Waagerechte Balken für einen Vergleich weniger Posten (ein Jahr) */
@@ -1954,13 +1961,15 @@ function vJahre(){
   const P26=V.produkte.filter(r=>r.n26!=null||r.p27!=null), ab=P26.filter(r=>r.ok===false);
   const d=r=>r.p27!=null&&r.n26!=null?r.p27-r.n26:null;
   const kopf=`<tr><th style="text-align:left">Position</th><th>Ergebnis 2024</th><th>Plan 2026 Beschluss</th><th>Nachtrag</th><th>Plan 2026 nach Nachtrag</th><th>Plan 2027 (Vorlage)</th><th>2027 ggü. 2026 n. N.</th><th>Beleg</th></tr>`;
-  const zeile=(r,label)=>`<tr${r.key!=="gesamt"?` class="click" data-go="p-${r.key}"`:""}><td>${label}</td>${num(r.e24)}${num(r.b26)}${num(r.nt)}${num(r.n26)}${num(r.p27,"y27")}${num(d(r))}<td class="src">${beleg(r.b[0],r.b[1])} ${beleg(r.b27[0],r.b27[1])}</td></tr>`;
+  /* Produkte nur im Plan 2026 (ohne Produktblatt 2027) nicht verlinken (Abschlussprüfung P Nr. 5) */
+  const pLabel=k=>P[k]?`<a href="#p-${k}">${esc(k)}</a> ${esc(P[k].bez||"")}`:`${esc(k)} <span class="hint">nur im Plan 2026, kein Produktblatt 2027</span>`;
+  const zeile=(r,label)=>`<tr${r.key!=="gesamt"&&P[r.key]?` class="click" data-go="p-${r.key}"`:""}><td>${label}</td>${num(r.e24)}${num(r.b26)}${num(r.nt)}${num(r.n26)}${num(r.p27,"y27")}${num(d(r))}<td class="src">${beleg(r.b[0],r.b[1])} ${beleg(r.b27[0],r.b27[1])}</td></tr>`;
   const sortiert=[...P26].sort((a,b)=>(d(a)??0)-(d(b)??0)); /* Wirkung: größte Belastung oben (Checkliste 4.7) */
   const nt=V.nachtrag, G=k=>V.gesamt.find(r=>r.z===k);
   const e9=G(9),e17=G(17),e22=G(22), vz=v=>(v>0?"+":v<0?"−":"")+mio(Math.abs(v));
   const mehr=P26.filter(r=>(d(r)??0)<0).length, weniger=P26.filter(r=>(d(r)??0)>0).length;
   const graf=grafVeraenderung({titel:"Größte Veränderungen 2027 gegenüber 2026 je Produkt",unter:"Plan 2027 gegenüber Plan 2026 nach Nachtrag",max:8,art:"ergebnis",quelle:`Teilergebnispläne Zeile 25 im HH 2026 und HH 2027 ${KZ("R")}`,
-    items:P26.filter(r=>d(r)!=null).map(r=>({label:`<a href="#p-${r.key}">${esc(r.key)}</a> ${esc(P[r.key]?.bez||"")}`,d:d(r)}))});
+    items:P26.filter(r=>d(r)!=null).map(r=>({label:pLabel(r.key),d:d(r)}))});
   return `<div><p class="eyebrow">Haushalt 2027</p><h1>Jahresvergleich: Plan 2026 und Plan 2027</h1></div>
   <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.jahre}</p></div>
   ${e9&&e17&&e22?`<div class="m-kern"><h3>Auf einen Blick</h3><p>Gegenüber dem Plan 2026 nach dem 1. Nachtrag steigen 2027 die ordentlichen Erträge um ${vz(e9.p27-e9.n26)} Mio. EUR auf ${mio(e9.p27)} Mio. EUR und die ordentlichen Aufwendungen um ${vz(e17.p27-e17.n26)} Mio. EUR auf ${mio(e17.p27)} Mio. EUR ${KZ("R")}. Das Jahresergebnis ändert sich von ${mio(e22.n26)} Mio. EUR auf ${mio(e22.p27)} Mio. EUR (${beleg(e22.b27[0],e22.b27[1])}). Bei ${mehr} Produkten steigt der Zuschussbedarf oder sinkt der Überschuss, bei ${weniger} Produkten ist es umgekehrt ${KZ("R")}.</p></div>`:""}
@@ -1968,7 +1977,7 @@ function vJahre(){
   <section class="block"><h2>Gesamtergebnisplan</h2><div class="tbl"><table>${kopf}${V.gesamt.map(r=>zeile(r,esc(r.pos))).join("")}</table></div>
   <p class="hint">Plan 2026 = Haushaltsbeschluss BV 871/2025 (HH2026_T1). Nachtrag = 1. Nachtragshaushalt 2026, BV 973/2026 (HH2026_NT1). Plan 2027 = Vorlage BV 062/2026. Ergebnis 2024 = Ist laut Plan 2026. Die Spalte „Ansatz 2026“ im Plan 2027 stimmt in allen vier Gesamtzeilen mit „Plan 2026 nach Nachtrag“ überein (${V.gesamt.every(r=>r.ok)?"bestätigt":"Abweichung"}).</p>
   <p class="hint">Wie verlässlich frühere Pläne waren, wie sich die Finanzplanung von Plan zu Plan verschoben hat und was die Jahresabschlüsse zeigen, steht in den Auswertungen <a href="#kat-spielraum~reserven">4.3 Planungsreserven</a> und <a href="#kat-risiken~planungsrisiken">5.4 Planungsrisiken</a>.</p></section>`
-  +weitere([[`Alle Produkte: Ergebnis (Zeile 25), sortiert nach Wirkung 2027 (oben die größte Belastung)`,`<div class="tbl"><table>${kopf}${sortiert.map(r=>zeile(r,`<a href="#p-${r.key}">${esc(r.key)}</a> ${esc(P[r.key]?.bez||"")}`)).join("")}</table></div>
+  +weitere([[`Alle Produkte: Ergebnis (Zeile 25), sortiert nach Wirkung 2027 (oben die größte Belastung)`,`<div class="tbl"><table>${kopf}${sortiert.map(r=>zeile(r,pLabel(r.key))).join("")}</table></div>
   <p class="hint">Ergebnis = Erträge − Aufwendungen; negativ heißt Zuschussbedarf. Bei ${ab.length} Produkten weicht „Ansatz 2026“ im Plan 2027 von „Plan 2026 nach Nachtrag“ ab, zusammen um ${fmt(ab.reduce((a,r)=>a+(r.v26-r.n26),0))} €. Das ist genau der Saldo der Nachtragszeilen zur Werterhaltung ohne Produktangabe (+1.425.700 − 205.000 − 931.400 € ${beleg("HH2026_NT1",21)}). Die pauschale Personalkürzung (−1.000.000 €, Produkt 11141) steht im Plan 2027 unter Produkt 61211. Abweichende Produkte: ${ab.map(r=>`<a href="#p-${r.key}">${r.key}</a> (${fmt(r.v26-r.n26)})`).join(", ")}.</p>`],
     [`Änderungen durch den 1. Nachtrag 2026 (${nt.length} Positionen)`,`<div class="tbl"><table><tr><th style="text-align:left">Position</th><th>Teil</th><th>Plan 2026</th><th>Plan neu</th><th>Änderung</th><th>Beleg</th></tr>
   ${nt.map(a=>`<tr><td><span class="k">${esc([a.bkz,a.pr,a.kto,a.m].filter(Boolean).join(" "))}</span> ${esc(a.txt||"")}${a.pr&&P[a.pr]?` · <a href="#p-${a.pr}">${esc(P[a.pr].bez)}</a>`:""}</td><td>${esc(a.ab.replace("Finanzierungstätigkeit","Finanzierung"))}: ${esc(a.teil)}</td>${num(a.alt)}${num(a.neu)}${num(a.diff)}<td class="src">${beleg("HH2026_NT1",a.s)}</td></tr>`).join("")}
@@ -2018,7 +2027,10 @@ function vSeite(di,s){
     <section class="block"><div class="pagetext">${t}</div></section>`;
   if(!SEITEN){ladeSeiten().then(route);return show("Seitentexte werden geladen …");}
   const e=SEITEN.find(x=>x[0]===dok&&x[1]===+s);
-  let t=esc(e?e[2]:"(keine Textebene auf dieser Seite)");
+  /* Seiten ohne Textebene (z. B. Scan des 1. Nachtrags 2026): kurzer Hinweis statt leerer Seite (Abschlussprüfung P Nr. 7) */
+  if(!e||!String(e[2]||"").trim()) return show(`Diese Seite hat im Original-PDF keine Textebene (eingescanntes Dokument), daher kann der Atlas hier keinen Text zeigen. Der Beleg gilt trotzdem: Bitte die Seite im PDF selbst ansehen.
+Nachschlagen: „${esc(D.dokumente[dok]?.titel||dok)}“, Seite ${esc(s)}${D.dokumente[dok]?.url?" (Link oben)":" (PDF liegt im Projekt-Repository unter raw/pdf)"}.`);
+  let t=esc(e[2]);
   const q=lastQuery.trim(); if(q) q.split(/\s+/).filter(w=>w.length>2).forEach(w=>{t=t.replace(new RegExp("("+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi"),"<mark>$1</mark>")});
   return show(t);
 }
@@ -2676,7 +2688,7 @@ function md(t){
       const isN=c=>/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c), txtCol=head.map((_,j)=>!j||!body.some(r=>isN(cells(r)[j]||"")));
       out+=`<div class="tbl"><table><tr>${head.map((c,j)=>`<th${txtCol[j]?' style="text-align:left"':""}>${mdInline(c)}</th>`).join("")}</tr>${body.map(r=>`<tr>${cells(r).map((c,j)=>`<td class="${j&&/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c)?"n":""}">${mdInline(c)}</td>`).join("")}</tr>`).join("")}</table></div>`; continue; }
     if(/^\s*(\d+\.|-)\s/.test(l)){ const ol=/^\s*\d+\./.test(l); const st=ol?parseInt(l):1; const it=[];
-      while(i<L.length&&(/^\s*(\d+\.|-)\s/.test(L[i])||(/^\s{2,}\S/.test(L[i])&&it.length))){ if(/^\s*(\d+\.|-)\s/.test(L[i])) it.push(L[i].replace(/^\s*(\d+\.|-)\s/,"")); else it[it.length-1]+=" "+L[i].trim(); i++; }
+      while(i<L.length&&(/^\s*(\d+\.|-)\s/.test(L[i])||(/^\s{2,}[^\s|]/.test(L[i])&&it.length))){ /* eingerückte Tabelle beendet die Liste und wird als Tabelle (mit Scrollrahmen) gezeigt */ if(/^\s*(\d+\.|-)\s/.test(L[i])) it.push(L[i].replace(/^\s*(\d+\.|-)\s/,"")); else it[it.length-1]+=" "+L[i].trim(); i++; }
       out+=`<${ol?`ol start="${st}"`:"ul"} class="bt-list">${it.map(x=>`<li>${mdInline(x)}</li>`).join("")}</${ol?"ol":"ul"}>`; continue; }
     if(!l.trim()){i++;continue;}
     const p=[]; while(i<L.length&&L[i].trim()&&!/^\s*(\||\d+\.\s|-\s|#{1,6}\s|>|!\[|```|-{3,}\s*$)/.test(L[i])){p.push(L[i].trim());i++;}

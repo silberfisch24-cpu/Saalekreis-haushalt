@@ -24,6 +24,7 @@ Anregungen und Hinweise:
 | Feststellung | Finanzplanung 2027–2029: Fehlbeträge lfd. Verwaltungstätigkeit zusammen 127,2 Mio. €; Verstoß gegen § 8 Abs. 3 KomHVO | 3 |
 | Feststellung | Geplante Neuverschuldung trotz sinkender Leistungsfähigkeit „besonders kritisch“ | 3 |
 | Feststellung | 2029 Überschreitung der Genehmigungsgrenze für Liquiditätskredite (§ 110 Abs. 3 KVG LSA) absehbar → Pflicht zum Konsolidierungskonzept bereits 2026 (§ 100 Abs. 5 KVG LSA) | 3–4 |
+| Feststellung | Pflicht zum Konsolidierungskonzept nach § 100 Abs. 3 KVG LSA spätestens im HH-Jahr 2028 absehbar | 3 |
 | Erwartung | Konsolidierungskonzept spätestens mit Beschluss HH-Satzung 2027 (Anordnung nach § 147 KVG LSA unterbleibt nur im Ermessen) | 4 |
 | Anregung | Personalbedarfsermittlung 2026 wird befürwortet; Prüfung einer Haushaltssperre durch den Landrat angeregt | 3 |
 | Feststellung | Finanzmittelreserven Anfang 2026: 38,4 Mio. €, Ende 2026 aufgebraucht; ab 2027 Liquiditätskredite nötig | 5 |

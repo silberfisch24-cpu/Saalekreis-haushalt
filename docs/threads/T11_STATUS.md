@@ -164,3 +164,9 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - 5.3 Offene Fragen: Ebene 2 Fragen T10 V1 Abschnitt 7, Verweise auf A4 und T14.
 - 5.4 Planungsrisiken: Grafik grafPlanWandern; Ebene 2 Annahmen und Tabelle wandernde Finanzplanung.
 - Neu: Sprung zu einer Teilauswertung per #kat-…~teil (z. B. #kat-lage~ruecklagen).
+
+## Auswertungen neu gliedern, Schritt 7: alte Seiten umgeleitet (05.12.2026)
+- `ALT_SEITEN` in route(): #lage (mit A1–A6, wzm), #schulden, #leuna, #stellen, #jugendhilfe, #aufgaben, #freiwillig führen zur Kategorie und Teilauswertung (replaceState, Sprung über lageAnker).
+- Abdeckung geprüft: jeder Abschnitt der alten Seiten steht in einer Kategorie (Ebene 1, 2 oder 3).
+- Verweise aus dem Nachschlagewerk zeigen direkt auf #kat-…~teil; Hilfe erklärt Kategorien und die dritte Stufe.
+- tests/atlas_konsistenz.js: alte Seiten nicht mehr als Seiten geprüft, stattdessen Umleitung und Sprungziel.

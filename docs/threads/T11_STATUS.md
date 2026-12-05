@@ -145,3 +145,9 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - 2.2 Ebene 2: Zeitleiste, Veränderung 2026/2027, Rechenbeispiel (aus vLeuna per abschnitteAus); Ebene 3: Langfristreihe je Gemeinde, Nachrechnung.
 - 2.3 Ebene 2: Auftragskostenpauschale mit Grafik, Kosten und Erstattungen je Aufgabe; Ebene 3: Benennung im Plan und Rechtslage.
 - Bausteine abschnitteAus(), aufklappAuf(), ebene3() für die weiteren Kategorien.
+
+## Auswertungen neu gliedern, Schritt 4: Kategorie 3 Große Ausgabenblöcke (05.12.2026)
+- 3.1 Jugendhilfe: Ebene 2 Menge oder Preis, Nachbarkreise, je Einwohner, Wer zahlt mit?, Faktencheck; Ebene 3 Hilfearten, Kurven je Hilfeart, Plausibilität, Befunde.
+- 3.2 Personal: Ebene 2 Stellenübersicht, Personalbudget, je Amt, Projektstellen, Faktencheck; Ebene 3 Stellenplan im Einzelnen, langfristig, Stellenänderungen.
+- 3.3 Investitionen: Ebene 2 A4 ausführlich, Sondervermögen (V2), VE (V3), Faktencheck V2; Ebene 3 Mittel je Jahr, Prüfung der These, Recht, Vorjahresvergleich.
+- ebeneKuerzen() verschiebt Tabellen über 30 Zeilen aus Ebene 2 in Ebene 3; das Prüfskript meldet solche Tabellen.

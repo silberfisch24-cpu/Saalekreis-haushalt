@@ -25,10 +25,11 @@ for(const h of [...NS,...AU,...KA,...SO]){errs.length=0;
     const kat=app.querySelector('section.kteil')?{kopfS:ns(m?.querySelector('.m-kern p')),kopfG:m?m.querySelectorAll('figure.graf').length:0,
       teile:[...app.querySelectorAll('section.kteil')].map(s=>({t:s.querySelector('h2').textContent.trim(),n:ns(s.querySelector('.ta-kern p')),g:s.querySelectorAll('figure.graf').length}))}:null;
     const top5=app.querySelectorAll('.awk.top5').length;
+    const lang2=[...app.querySelectorAll('details.ebene2 .tbl')].filter(t=>!t.closest('.ebene3')&&t.querySelectorAll('tr').length-1>30).length; // Ebene 2: keine Tabelle über 30 Zeilen
     const bw=[...app.querySelectorAll('.ki, .fcbox, .badge.warn')].filter(vis).filter(x=>!/kein Produktblatt/.test(x.textContent));const bewertungSichtbar=bw.length;window.__bw=bw.map(x=>x.outerHTML.slice(0,120));
     return {h3,kernW:kt.split(/\s+/).filter(Boolean).length,kernS:(kt.replace(/\b(Mio|Mrd|S|Nr|bzw|z|B|u|a|lt|Abs|vgl|ca|i|d|v|H|Anl|Z|Tz|ggf|insb|Ziff)\./g,"$1").match(/[.!?](?=\s+[A-ZÄÖÜ„(]|\s*$)/g)||[]).length,graf:app.querySelectorAll('section.muster figure.graf').length,
       offTab:tabs.length,offZeilen:tabs.reduce((t,x)=>t+x.querySelectorAll('tr').length,0),worte:all.split(/\s+/).filter(Boolean).length,
-      spez:/Spezialisten/.test(app.innerText),kat,top5,pfeil:/-->|→/.test(all),muster:/\[Muster\]/.test(all),bew:bewertungSichtbar,sumsOhne};});
+      spez:/Spezialisten/.test(app.innerText),kat,top5,lang2,pfeil:/-->|→/.test(all),muster:/\[Muster\]/.test(all),bew:bewertungSichtbar,sumsOhne};});
   if(['aenderungen',...AU,...KA].includes(h)) await p.waitForTimeout(150); // Sprungleiste wird nach musterAnwenden() gezeichnet
   const nv=await p.evaluate(()=>({kopf:document.querySelector('header.top').offsetHeight,n2akt:!!document.querySelector('nav.n2 [aria-current]'),
     n3:document.querySelectorAll('#nav3 .wrap > a, #nav3 .wrap > button, #nav3 .grp > a').length,n3akt:!!document.querySelector('#nav3 [aria-current]'),
@@ -65,7 +66,7 @@ for(const r of rows){const f=[];
   if(r.err)f.push('JS-Fehler '+r.err);
   if(r.teil==='K'){ if(!r.h3.includes('Worum es geht'))f.push('ohne „Worum es geht“'); if(!r.h3.includes('Auf einen Blick'))f.push('ohne „Auf einen Blick“');
     if(!r.kat)f.push('ohne Teilauswertungen'); else { if(r.kat.kopfS>3)f.push(`Kopf ${r.kat.kopfS} Sätze`); r.kat.teile.filter(t=>t.n>3||t.n<1).forEach(t=>f.push(`${t.t}: ${t.n} Sätze`)); }
-    if(r.n3<3)f.push(`Sprungleiste mit ${r.n3} Einträgen`);}
+    if(r.n3<3)f.push(`Sprungleiste mit ${r.n3} Einträgen`); if(r.lang2)f.push(`${r.lang2} Tabellen über 30 Zeilen in Ebene 2`);}
   if(r.h==='auswertungen'&&r.top5!==5)f.push(`${r.top5} statt 5 wichtigste Befunde`);
   if(r.teil!=='S'&&r.teil!=='K'){ if(!r.h3.includes('Worum es geht'))f.push('ohne „Worum es geht“');
     const soll=r.teil==='N'?'Auf einen Blick':'Kernaussage'; if(!r.h3.includes(soll)&&!(r.h.startsWith('p-')))f.push('ohne „'+soll+'“');

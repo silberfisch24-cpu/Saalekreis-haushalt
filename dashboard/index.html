@@ -705,9 +705,22 @@ const KAT=[
   kern:()=>`Am stärksten wächst die Jugendhilfe: ${AW.jugendhilfe.kurz()} Von den Investitionsmitteln wurden 2025 nur 14 % ausgezahlt ${KZ("R")}.`,
   grafiken:()=>[AW.jugendhilfe.grafiken()[0]],
   teile:[
-   {id:"jugendhilfe",titel:"Jugendhilfe",kern:()=>`${AW.jugendhilfe.kurz()} ${satz1(TX("jugendhilfe","^Menge oder Preis\\?"))}`,graf:()=>AW.jugendhilfe.grafiken(),mehr:[["#jugendhilfe","Jugendhilfe"]]},
-   {id:"personal",titel:"Personal und Stellen",kern:()=>`${AW.stellen.kurz()} ${satz1(TX("stellen","^Stellen langfristig"))}`,graf:()=>AW.stellen.grafiken(),mehr:[["#stellen","Personal"]]},
-   {id:"investitionen",titel:"Investitionen und Sondervermögen",kern:()=>`${satz1(LG("A4").kern())} 2025 flossen von 83,8 Mio. EUR verfügbaren Mitteln nur 11,8 Mio. EUR ab ${KZ("R")} (${S27(20)}; A4). ${satz1(TX("schulden","^Was der Plan zum Sondervermögen sagt"))}`,graf:()=>[LG("A4").graf()],mehr:[["#lage~A4","Haushaltslage, Abschnitt A4"],["#schulden","Sondervermögen und Verpflichtungsermächtigungen"]]}]},
+   {id:"jugendhilfe",titel:"Jugendhilfe",kern:()=>`${AW.jugendhilfe.kurz()} ${satz1(TX("jugendhilfe","^Menge oder Preis\\?"))}`,graf:()=>AW.jugendhilfe.grafiken(),
+    wd:"Menge oder Preis, Vergleich mit den Nachbarkreisen, je Einwohner, Wer zahlt mit?, Faktencheck",weiter:()=>{const h=vJugend();
+      return unterBlock(abschnitteAus(h,/^Menge oder Preis|^Vergleich Nachbarkreise|^Jugendhilfe je Einwohner|^Wer zahlt mit|^Faktencheck/))
+        +ebene3("Hilfearten, Fallzahlen und Kosten je Fall, Plausibilität, Befunde T3",unterBlock(abschnitteAus(h,/^Hilfearten|^Fallzahl und Aufwand|^Plausibilität|^Befunde/)))},
+    mehr:[[BER("analysen/jugendhilfe/BERICHT.md"),"Bericht T3 Jugendhilfe"]]},
+   {id:"personal",titel:"Personal und Stellen",kern:()=>`${AW.stellen.kurz()} ${satz1(TX("stellen","^Stellen langfristig"))}`,graf:()=>AW.stellen.grafiken(),
+    wd:"Stellenübersicht, Personalbudget, Stellen und Personal je Amt, Projektstellen, Faktencheck",weiter:()=>{const h=vStellen();
+      return unterBlock(abschnitteAus(h,/^Stellenübersicht|^Personalbudget|^Stellen und Personalaufwand je Amt|^Personal je Amt|^Wer zahlt mit|^Faktencheck/))
+        +ebene3("Stellenplan im Einzelnen, Stellen über die Jahre und alle Stellenänderungen 2027",unterBlock(abschnitteAus(h,/^Stellenplan Kernverwaltung|^Stellen über die Jahre|^Stellen langfristig|^Nachwuchs|^Stellenänderungen/)))},
+    mehr:[[BER("analysen/personal/BERICHT.md"),"Bericht T4 Personal"]]},
+   {id:"investitionen",titel:"Investitionen und Sondervermögen",kern:()=>`${satz1(LG("A4").kern())} 2025 flossen von 83,8 Mio. EUR verfügbaren Mitteln nur 11,8 Mio. EUR ab ${KZ("R")} (${S27(20)}; A4). ${satz1(TX("schulden","^Was der Plan zum Sondervermögen sagt"))}`,graf:()=>[LG("A4").graf()],
+    wd:"Mittelabfluss, Sondervermögen, Verpflichtungsermächtigungen, Faktencheck",weiter:()=>{const T=D.schulden?.berichte||{}, h=hbT9("A4");
+      const tab=h?.tabelle?`<div class="ebene2"><h3>Investitionsmittel je Jahr</h3><div class="tbl"><table><tr><th>Jahr</th><th>verfügbar [R]</th><th>Ist</th><th>Quote [R]</th><th>Übertrag</th></tr>${h.tabelle.map(r=>`<tr><td>${esc(r.jahr)}</td>${num(r.verfuegbar_teur!=null?r.verfuegbar_teur*1000:null)}${num(r.ist_teur!=null?r.ist_teur*1000:null)}<td class="n">${r.quote_verfuegbar!=null?Math.round(r.quote_verfuegbar*100)+" %":""}</td>${num(r.uebertrag_folgejahr_teur!=null?r.uebertrag_folgejahr_teur*1000:null)}</tr>`).join("")}</table></div></div>`:"";
+      return t9Ausf("A4")+unterBlock(t10Abschnitte(mdAbschn(T.v2,/^Was der Plan zum Sondervermögen|^Die Maßnahmen|^Faktencheck/)))+unterBlock(t10V3(mdAbschn(T.v3,/^Verpflichtungsermächtigungen/)))
+        +ebene3("Mittel je Jahr, Prüfung der These, Recht und Vorjahresvergleich",tab+unterBlock(t10Abschnitte(mdAbschn(T.v2,/^Prüfung der These|^Rechtliche Einordnung|^Vorjahresvergleich/))))},
+    mehr:[[BER("analysen/hauptbefunde/A4_MITTELABFLUSS.md"),"Analyse A4 Mittelabfluss"],[BER("analysen/verbindlichkeiten_ruecklagen/V2_SONDERVERMOEGEN.md"),"Bericht T10 Sondervermögen"]]}]},
  {key:"kat-spielraum",nr:4,kurz:"Spielräume",titel:"Spielräume",frage:"Wo kann der Kreistag etwas bewegen?",
   einf:"Nicht jeder Euro ist durch Gesetz gebunden. Diese Kategorie zeigt, welcher Teil des Zuschussbedarfs gestaltbar ist, was die freiwilligen Leistungen kosten und wie viel Reserve in den Ansätzen steckt.",
   kern:()=>`${AW.aufgaben.kurz()} ${satz1(LG("A5").kern())}`,
@@ -900,6 +913,8 @@ const TA={
 };
 function taAnwenden(){
   if(AKT==="kat-geld"&&!TA[AKT]) TA[AKT]=[...TA.leuna];
+  if(AKT==="kat-ausgaben"&&!TA[AKT]){const fc=TA.schulden.filter(e=>/Aussage der Verwaltung/.test(e.z.source));
+    TA[AKT]=[...TA.jugendhilfe,...TA.stellen,...TA.schulden.filter(e=>/Sondervermögen|Maßnahmen|Prüfung der These|Verpflichtungsermächtigungen/.test(e.z.source)),fc[1]].filter(Boolean);}
   if(AKT==="kat-lage"&&!TA[AKT]){const fc=TA.schulden.filter(e=>/Aussage der Verwaltung/.test(e.z.source)); TA[AKT]=[...TA.lage,...TA.schulden.filter(e=>e!==fc[1])];}
   const L=TA[AKT]; if(!L) return; const app=$("#app"); if(!app) return;
   const heads=[...app.querySelectorAll("h2,h3,summary")].filter(h=>!h.closest(".muster")&&!h.closest(".ta-kern"));
@@ -921,6 +936,11 @@ function ebeneKuerzen(){
     const rest=kids.slice(cut); if(!rest.length) return;
     const d=document.createElement("details"); d.className="spez ebene3"; d.innerHTML="<summary>Rohdaten und Rohanalysen: Erläuterungen, weitere Tabellen und Belege</summary>";
     const inn=document.createElement("div"); inn.className="spez-in"; d.append(inn); rest.forEach(x=>inn.append(x)); bt.append(d);});
+  /* lange Tabellen (über 30 Zeilen) gehören in Ebene 3 */
+  document.querySelectorAll("#app details.ebene2 .tbl").forEach(t=>{ if(t.closest(".ebene3")||t.dataset.k) return; t.dataset.k="1";
+    const n=t.querySelectorAll("tr").length-1; if(n<=30) return;
+    const d=document.createElement("details"); d.className="spez ebene3"; d.innerHTML=`<summary>Rohdaten und Rohanalysen: Tabelle mit ${n} Zeilen</summary>`;
+    const inn=document.createElement("div"); inn.className="spez-in"; t.before(d); d.append(inn); inn.append(t);});
 }
 function musterAnwenden(){
   const app=$("#app"); if(!app) return;

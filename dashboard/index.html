@@ -85,6 +85,7 @@ details p,.pre{white-space:pre-wrap;margin:6px 0 0;font-size:14px;max-width:80ch
 .badge{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:4px;background:var(--sunken);color:var(--muted);white-space:nowrap}
 /* Handy: lange Abzeichen, Code-Angaben, Links und Grafiken nicht über den Rand (Abschlussprüfung P Nr. 1) */
 @media (max-width:640px){.badge{white-space:normal;max-width:100%}}
+#app{overflow-wrap:break-word}
 #app code,#app .bt a{overflow-wrap:anywhere}
 #app img{max-width:100%;height:auto}
 .bericht .bt p{margin:0 0 8px;max-width:85ch;line-height:1.55}.bericht .bt-list{margin:0 0 10px 1.2em;padding:0;max-width:85ch;line-height:1.55}.bericht .bt-list li{margin:0 0 6px}
@@ -270,7 +271,7 @@ i.kx-gk{background:repeating-linear-gradient(45deg,var(--schlecht) 0 3px,var(--s
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-05-1145"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-05-1150"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
 let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
 const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub
@@ -2687,7 +2688,7 @@ function md(t){
       const isN=c=>/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c), txtCol=head.map((_,j)=>!j||!body.some(r=>isN(cells(r)[j]||"")));
       out+=`<div class="tbl"><table><tr>${head.map((c,j)=>`<th${txtCol[j]?' style="text-align:left"':""}>${mdInline(c)}</th>`).join("")}</tr>${body.map(r=>`<tr>${cells(r).map((c,j)=>`<td class="${j&&/^[−\-+]?[\d.,]+$|^\*\*[−\-+]?[\d.,]+\*\*$/.test(c)?"n":""}">${mdInline(c)}</td>`).join("")}</tr>`).join("")}</table></div>`; continue; }
     if(/^\s*(\d+\.|-)\s/.test(l)){ const ol=/^\s*\d+\./.test(l); const st=ol?parseInt(l):1; const it=[];
-      while(i<L.length&&(/^\s*(\d+\.|-)\s/.test(L[i])||(/^\s{2,}\S/.test(L[i])&&it.length))){ if(/^\s*(\d+\.|-)\s/.test(L[i])) it.push(L[i].replace(/^\s*(\d+\.|-)\s/,"")); else it[it.length-1]+=" "+L[i].trim(); i++; }
+      while(i<L.length&&(/^\s*(\d+\.|-)\s/.test(L[i])||(/^\s{2,}[^\s|]/.test(L[i])&&it.length))){ /* eingerückte Tabelle beendet die Liste und wird als Tabelle (mit Scrollrahmen) gezeigt */ if(/^\s*(\d+\.|-)\s/.test(L[i])) it.push(L[i].replace(/^\s*(\d+\.|-)\s/,"")); else it[it.length-1]+=" "+L[i].trim(); i++; }
       out+=`<${ol?`ol start="${st}"`:"ul"} class="bt-list">${it.map(x=>`<li>${mdInline(x)}</li>`).join("")}</${ol?"ol":"ul"}>`; continue; }
     if(!l.trim()){i++;continue;}
     const p=[]; while(i<L.length&&L[i].trim()&&!/^\s*(\||\d+\.\s|-\s|#{1,6}\s|>|!\[|```|-{3,}\s*$)/.test(L[i])){p.push(L[i].trim());i++;}

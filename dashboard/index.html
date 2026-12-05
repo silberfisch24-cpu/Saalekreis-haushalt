@@ -729,7 +729,7 @@ const KAT=[
    {id:"pflicht",titel:"Pflicht und gestaltbar",kern:()=>TX("aufgaben","^Zusammenfassung"),graf:()=>[grafAufgabenJahre()],
     wd:"Zusammenfassung, die Blöcke A bis D und Wer zahlt mit?",weiter:()=>unterBlock(abschnitteAus(vAufgaben(),/^Zusammenfassung|^[ABCD] |^Wer zahlt mit/)),
     rl:"Relevanzschwelle einstellen (E-011)",roh:()=>unterBlock(abschnitteAus(vAufgaben(),/^Weitere Details/)),mehr:[]},
-   {id:"freiwillig",titel:"Freiwillige Leistungen",kern:()=>`${TX("freiwillig","^Übersicht Zuschussbedarf")} ${satz1(TX("freiwillig","^Verteilung auf die Gemeinden"))}`,graf:()=>[grafFreiwilligGruppen()],
+   {id:"freiwillig",titel:"Freiwillige Leistungen",kern:()=>`${TX("freiwillig","^Übersicht Zuschussbedarf")} ${satz1(TX("freiwillig","^Verteilung auf die Gemeinden"))}`,graf:()=>[grafFreiwillig(),grafFreiwilligGruppen()],
     wd:"Übersicht, Gemeinden, Kosten je Nutzer, Burg Querfurt, Musikschulen, Wer zahlt mit?",weiter:()=>{const h=vFreiwillig();
       return unterBlock(abschnitteAus(h,/^Übersicht Zuschussbedarf|^Verteilung auf die Gemeinden|^Kosten je Nutzer|^Burg Querfurt und Museen|^Musikschulen|^Wer zahlt mit/))
         +ebene3("die sechs Gruppen im Einzelnen, Leistungen für die Gemeinden über mehrere Jahre, Fundstellen zur Burg Querfurt",unterBlock(abschnitteAus(h,/^[1-6] |^Leistungen an und für die Gemeinden|^Burg Querfurt und Kultur/)))},
@@ -832,7 +832,16 @@ function vKategorie(key){const k=KATK[key], kg=k.grafiken().filter(Boolean).slic
     <div class="m-kern"><h3>Auf einen Blick</h3><p>${k.kern()}</p></div>
     ${kg.length?`<div class="m-graf">${kg.join("")}</div>`:""}
     <p class="hint">Darunter folgen die Teilauswertungen, jeweils mit dem Wichtigsten auf einen Blick. Kennzeichen: Fakt ohne Zusatz · ${KZ("R")} Rechnung · ${KZ("E")} Einstufung · ${KZ("M")} Modellrechnung · ${KZ("KI")} Einschätzung der KI.</p>
-  </section>${k.teile.map((t,i)=>katTeil(k,t,i,kg)).join("")}`;}
+  </section>${k.teile.map((t,i)=>katTeil(k,t,i,kg)).join("")}${katMethodik(k)}`;}
+/* Methodik und Kennzeichen der bisherigen Auswertungsseiten, je Kategorie in Ebene 3 */
+const METH_QUELLE={lage:()=>vLage(),schulden:()=>vSchulden(),leuna:()=>vLeuna(),stellen:()=>vStellen(),jugendhilfe:()=>vJugend(),aufgaben:()=>vAufgaben(),freiwillig:()=>vFreiwillig()};
+const METH_KAT={"kat-risiken":["schulden","jugendhilfe","stellen","freiwillig"]};
+function methodikAus(html){const t=document.createElement("template"); t.innerHTML=html;
+  const d=[...t.content.querySelectorAll("section.muster details.spez")].find(x=>/Methodik/.test(x.querySelector("summary")?.textContent||""));
+  return d?d.querySelector(".spez-in")?.innerHTML||"":"";}
+function katMethodik(k){const keys=METH_KAT[k.key]||Object.keys(KAT_VON).filter(x=>KAT_VON[x]===k.key);
+  const teile=keys.map(x=>{const m=methodikAus(METH_QUELLE[x]()); return m?ebene3(`Methodik und Kennzeichen, ${AW[x]?.titel||x}`,m):""}).filter(Boolean);
+  return teile.length?`<section class="block kmeth"><h2>Methodik und Kennzeichen</h2><p class="hint">Woher die Zahlen kommen, wie gerechnet und eingestuft wurde und was die Kennzeichen bedeuten. „S.“ ohne Zusatz ist eine Seite im Haushaltsplan Teil I.</p>${teile.join("")}</section>`:"";}
 /* Die 5 wichtigsten Befunde (Vorschlag T11 aus den Kernaussagen T9/T3; Auswahl von T9 zu bestätigen) */
 const TOP5=[
  {kat:"kat-lage",teil:"defizit",titel:"Der Haushalt 2027 ist nicht ausgeglichen",t:()=>`Dem Fehlbetrag von 35,0 Mio. EUR steht eine Rücklage von voraussichtlich 19,7 Mio. EUR gegenüber; es fehlen 15,4 Mio. EUR ${KZ("R")} (${S27(92)}).`,g:()=>LG("A1").graf()},

@@ -170,3 +170,10 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - Abdeckung geprüft: jeder Abschnitt der alten Seiten steht in einer Kategorie (Ebene 1, 2 oder 3).
 - Verweise aus dem Nachschlagewerk zeigen direkt auf #kat-…~teil; Hilfe erklärt Kategorien und die dritte Stufe.
 - tests/atlas_konsistenz.js: alte Seiten nicht mehr als Seiten geprüft, stattdessen Umleitung und Sprungziel.
+
+## Abschlussprüfung P, Befunde T11 (05.12.2026)
+- B2 Startseite: 5 Befunde (Sprung zur Teilauswertung) und 5 Kategorien statt der 7 alten Fragen.
+- B3: Ämter ohne Amtsseite (ohne Amtszuordnung) in den Personaltabellen ohne Link.
+- C6: Faktencheck-Kurzfassung nennt auch die 2 Aussagen ohne Äußerung des Vorberichts.
+- C8: Zinsen 1.3 nennen Höchststand 2029 (2,34) und 2030 (2,30) mit S. 767, passend zu V3.
+- C9: Links auf #stellen und #freiwillig direkt auf #kat-…~teil.

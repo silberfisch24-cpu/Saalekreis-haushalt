@@ -92,6 +92,8 @@ Leitfrage: Was ist unsicher, widersprüchlich oder ungeklärt?
 | 5.3 Offene Fragen an die Verwaltung | Schulden „Offene Fragen“ und fragen/Kritische_Nachfragen_HH2027 |
 | 5.4 Planungsrisiken | wandernde Finanzplanung (T3), Leuna-Rechenbeispiel ±10 Mio. EUR (T7) |
 
+Umgesetzt (05.12.2026): Kopfgrafik „Wie die Aussagen der Verwaltung der Prüfung standhalten“ (Stufen T3, T4, T5; T10 bewertet im Text und wird gezählt). 5.2 Ebene 2 nur nicht belegte und widersprüchliche Aussagen, Ebene 3 alle mit Stufe. 5.3 Fragen T10 V1 und Verweise auf A4 und T14. 5.4 neue Grafik „Geplantes Ergebnis je Zieljahr in den Plänen 2024–2027“; Ebene 2 Annahmen (Kassenkreditzinsen, Jugendhilfe-Ansätze, Leuna) und die Tabelle der wandernden Finanzplanung (aus 4.3 hierher verschoben).
+
 ## 3 Drei Ebenen je Teilauswertung (gleiches Muster überall)
 
 - **Ebene 1 (sichtbar):** „Worum es geht“ in einem Satz, dann „Auf einen Blick“ in höchstens 3 Sätzen mit Ergebnis, dann 1–2 Grafiken.

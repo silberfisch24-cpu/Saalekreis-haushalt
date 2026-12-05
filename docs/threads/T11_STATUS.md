@@ -155,4 +155,12 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 ## Auswertungen neu gliedern, Schritt 5: Kategorie 4 Spielräume (05.12.2026)
 - 4.1 Pflicht und gestaltbar: neue Grafik grafAufgabenJahre (Blöcke A–C 2025–2030); Ebene 2 Zusammenfassung, Blöcke A–D (lange Tabellen automatisch Ebene 3), Wer zahlt mit?; Ebene 3 Relevanzschwelle.
 - 4.2 Freiwillige Leistungen: Ebene 2 Übersicht, Gemeinden, Kosten je Nutzer, Burg Querfurt, Musikschulen (T14), Wer zahlt mit?; Ebene 3 Gruppen 1–6, Leistungen für die Gemeinden mehrjährig, Fundstellen.
-- 4.3 Planungsreserven: Ebene 2 A3 mit Grafik, A3/A5 ausführlich; Ebene 3 Plan und Ist langfristig, wandernde Finanzplanung.
+- 4.3 Planungsreserven: Ebene 2 A3 mit Grafik, A3/A5 ausführlich; Ebene 3 Plan und Ist langfristig (wandernde Finanzplanung seit Schritt 6 unter 5.4).
+
+## Auswertungen neu gliedern, Schritt 6: Kategorie 5 Risiken und offene Fragen (05.12.2026)
+- Kopf: Grafik Faktencheck je Auswertung (bestätigt, teilweise, nicht belegt, widersprüchlich, keine Aussage) aus D.faktencheck (T3, T4) und freiwillig_zusatz (T5).
+- 5.1 Widersprüche: Ebene 2 Zusammenfassung T3-Befunde mit Verweisen auf 1.4 und 5.2; Ebene 3 alle Befunde T3.
+- 5.2 Faktencheck: Kernaussage aus der Zählung; Ebene 2 nicht belegte und widersprüchliche Aussagen; Ebene 3 alle 47 Aussagen mit Stufe.
+- 5.3 Offene Fragen: Ebene 2 Fragen T10 V1 Abschnitt 7, Verweise auf A4 und T14.
+- 5.4 Planungsrisiken: Grafik grafPlanWandern; Ebene 2 Annahmen und Tabelle wandernde Finanzplanung.
+- Neu: Sprung zu einer Teilauswertung per #kat-…~teil (z. B. #kat-lage~ruecklagen).

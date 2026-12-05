@@ -133,3 +133,9 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - Kategorieseiten #kat-lage, #kat-geld, #kat-ausgaben, #kat-spielraum, #kat-risiken (Konstante KAT, vKategorie): Kopf und Teilauswertungen mit Ebene 1. Ebene 2 und 3 liegen noch auf den bisherigen Seiten („Mehr dazu“); diese markieren in Stufe 2 ihre Kategorie (KAT_VON).
 - Prüfregel 1.11 im Test: höchstens 3 Sätze in Kopf und Teil, 5 Befunde, Sprungleiste.
 - Offen für die Kategorie-Schritte: Grafik für 1.4 Rücklagen, 4.1 Pflicht und gestaltbar, 5.1–5.3; Ebene 2/3 auf die Kategorieseiten holen, alte Adressen umleiten.
+
+## Auswertungen neu gliedern, Schritt 2: Kategorie 1 Haushaltslage (05.12.2026)
+- 1.1–1.4 mit Ebene 2 „Weitere Details“ auf der Kategorieseite: A1/A2 ausführlich (T9), T10 V1 Abschnitte Finanzmittelbestand, Kreditschulden, Verbindlichkeiten, Rücklagen, Faktencheck, V3 Tilgung/Zinsen/Faktencheck.
+- Ebene 3 „Rohdaten und Rohanalysen“: Bilanz und Finanzrechnung (Jahresabschlüsse) sowie per ebeneKuerzen() alle Erläuterungen nach der ersten Tabelle.
+- Neue Grafik grafRuecklagen (1.4), t10Widerspruch() als gemeinsamer Baustein; Aussagen „Auf einen Blick“ in Ebene 2 aus TA.lage und TA.schulden.
+- Prüfskript erlaubt Aufklapper „Rohdaten und Rohanalysen“. Alte Seiten #lage/#schulden bleiben bis zum Abschluss aller Kategorien.

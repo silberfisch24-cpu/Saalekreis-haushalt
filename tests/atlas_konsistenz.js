@@ -18,7 +18,7 @@ for(const h of [...NS,...AU,...KA,...SO]){errs.length=0;
     const kern=m?.querySelector('.m-kern');const kt=kern?kern.textContent.replace(/^(Auf einen Blick|Kernaussage)/,'').trim():"";
     const tabs=[...app.querySelectorAll('.tbl')].filter(vis);
     const sums=[...app.querySelectorAll('details.spez > summary')].map(s=>s.textContent.trim()).filter(t=>!/^Weitere Details/.test(t));
-    const sumsOhne=[...app.querySelectorAll('details.spez > summary')].filter(s=>!/^Weitere Details/.test(s.textContent.trim())&&!s.closest('section.weitere')&&!s.closest('section[data-g]')).map(s=>s.textContent.trim().slice(0,50));
+    const sumsOhne=[...app.querySelectorAll('details.spez > summary')].filter(s=>!/^(Weitere Details|Rohdaten und Rohanalysen)/.test(s.textContent.trim())&&!s.closest('section.weitere')&&!s.closest('section[data-g]')).map(s=>s.textContent.trim().slice(0,50));
     const all=txt(app);
     // Kategorien (Checkliste 1.11): höchstens 3 Sätze im Kopf und je Teilauswertung; Satzzählung mit saetze() aus index.html
     const ns=el=>el?saetze(el.innerHTML.replace(/^\s*<b>Auf einen Blick:<\/b>\s*/,'')).length:0;

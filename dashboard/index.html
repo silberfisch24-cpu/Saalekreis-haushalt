@@ -675,10 +675,17 @@ const KAT=[
   kern:()=>`Dem Fehlbetrag 2027 von 35,0 Mio. EUR steht eine Rücklage von voraussichtlich 19,7 Mio. EUR gegenüber (${S27(92)}). Ab 2028 ist die Kasse im Minus, bis 2030 sinkt der Finanzmittelbestand auf −85,1 Mio. EUR (${S27(122)}). Zugleich steigen die Kreditschulden von 38,9 Mio. EUR Ende 2026 auf 69,3 Mio. EUR 2030 ${KZ("R")}.`,
   grafiken:()=>[grafJahresergebnis()],
   teile:[
-   {id:"defizit",titel:"Defizit und Haushaltsausgleich",kern:()=>LG("A1").kern().replace(/^Nein\.\s*/,""),graf:()=>[LG("A1").graf()],mehr:[["#lage~A1","Haushaltslage, Abschnitt A1"],[BER("analysen/hauptbefunde/A1_DEFIZIT_HAUSHALTSAUSGLEICH.md","konsolidierungskonzept-was-die-kommunalaufsicht-erwartet"),"Konsolidierungskonzept (Auswertung T9)"]]},
-   {id:"liquiditaet",titel:"Liquidität und Kassenkredite",kern:()=>LG("A2").kern().replace(/^Ab 2028 nicht mehr\.\s*/,"Ab 2028 reicht das Geld in der Kasse nicht mehr. "),graf:()=>[LG("A2").graf()],mehr:[["#lage~A2","Haushaltslage, Abschnitt A2"]]},
-   {id:"schulden",titel:"Kreditschulden, Tilgung und Zinsen",kern:()=>`${TX("schulden","^Tilgung$")} ${satz1(TX("schulden","^Zinsen$"))}`,graf:()=>[grafKredite()],mehr:[["#schulden","Schulden & Rücklagen"]]},
-   {id:"ruecklagen",titel:"Rücklagen",kern:()=>`${TX("schulden","^Ordentliche Rücklage")} Die Sonderrücklage für Investitionen sinkt von 24,6 Mio. EUR Ende 2025 auf voraussichtlich 2,2 Mio. EUR Ende 2026.`,graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"]]}]},
+   {id:"defizit",titel:"Defizit und Haushaltsausgleich",kern:()=>LG("A1").kern().replace(/^Nein\.\s*/,""),graf:()=>[LG("A1").graf()],
+    wd:"ausführliche Kernaussage mit Konsolidierungskonzept",weiter:()=>t9Ausf("A1"),mehr:[[BER("analysen/hauptbefunde/A1_DEFIZIT_HAUSHALTSAUSGLEICH.md","konsolidierungskonzept-was-die-kommunalaufsicht-erwartet"),"Was die Kommunalaufsicht zum Konsolidierungskonzept erwartet (Auswertung T9)"]]},
+   {id:"liquiditaet",titel:"Liquidität und Kassenkredite",kern:()=>LG("A2").kern().replace(/^Ab 2028 nicht mehr\.\s*/,"Ab 2028 reicht das Geld in der Kasse nicht mehr. "),graf:()=>[LG("A2").graf()],
+    wd:"Finanzmittelbestand, Kassenkredite und ausführliche Kernaussage",weiter:()=>unterBlock(t10Abschnitte(mdAbschn(D.schulden?.berichte?.v1,/^Finanzmittelbestand/)))+t9Ausf("A2"),
+    rl:"Bilanz und Finanzrechnung laut Jahresabschluss",roh:()=>langfristTeile().bilanz,mehr:[]},
+   {id:"schulden",titel:"Kreditschulden, Tilgung und Zinsen",kern:()=>`${TX("schulden","^Tilgung$")} ${satz1(TX("schulden","^Zinsen$"))}`,graf:()=>[grafKredite()],
+    wd:"Kreditschulden, Verbindlichkeiten, Tilgung, Zinsen und Faktencheck",weiter:()=>{const T=D.schulden?.berichte||{};
+      return unterBlock(t10Abschnitte(mdAbschn(T.v1,/^Kreditschulden|^Übersicht der Verbindlichkeiten|^Faktencheck/)))+unterBlock(t10V3(mdAbschn(T.v3,/^Tilgung$|^Zinsen$|^Faktencheck/)))},
+    mehr:[[BER("analysen/verbindlichkeiten_ruecklagen/V1_VERBINDLICHKEITEN_RUECKLAGEN.md"),"Bericht T10 Verbindlichkeiten und Rücklagen"],[BER("analysen/verbindlichkeiten_ruecklagen/V3_SCHULDENDIENST_VE.md"),"Bericht T10 Schuldendienst"]]},
+   {id:"ruecklagen",titel:"Rücklagen",kern:()=>`${TX("schulden","^Ordentliche Rücklage")} Die Sonderrücklage für Investitionen sinkt von 24,6 Mio. EUR Ende 2025 auf voraussichtlich 2,2 Mio. EUR Ende 2026.`,graf:()=>[grafRuecklagen()],
+    wd:"zwei Stände der ordentlichen Rücklage, Herleitung und Sonderrücklage",weiter:()=>unterBlock(t10Widerspruch())+unterBlock(t10Abschnitte(mdAbschn(D.schulden?.berichte?.v1,/^Ordentliche Rücklage|^Sonderrücklage/))),mehr:[]}]},
  {key:"kat-geld",nr:2,kurz:"Wer zahlt?",titel:"Wer zahlt?",frage:"Woher kommt das Geld, und wie abhängig ist der Kreis davon?",
   einf:"Der Kreis lebt von Geld anderer: von Erstattungen und Zuweisungen für bestimmte Aufgaben, von der Kreisumlage der Gemeinden und von den Zuweisungen des Landes. Diese Kategorie zeigt, wer wie viel trägt.",
   kern:()=>`${satz1(LG("A6").kern())} ${AW.leuna.kurz()}`,
@@ -713,13 +720,26 @@ const KAT=[
    {id:"fragen",titel:"Offene Fragen an die Verwaltung",kern:()=>TX("schulden","^Offene Fragen an die Verwaltung"),graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"]]},
    {id:"planungsrisiken",titel:"Planungsrisiken",kern:()=>`${TX("lage","^Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt")} ${satz1(TX("leuna","^Wirkung auf den Kreishaushalt"))}`,graf:()=>[grafLeunaWeg()],mehr:[["#lage","Haushaltslage"],["#leuna","Kreisumlage & Leuna"]]}]}];
 const KATK=Object.fromEntries(KAT.map(k=>[k.key,k]));
+/* Ebene 2/3: Abschnitte eines Markdown-Berichts („## n Titel“) nach Titel auswählen; Abschnitte als Unterblock (h3 statt h2) */
+const mdAbschn=(text,re)=>String(text||"").split(/^## /m).slice(1).filter(t=>re.test(t.slice(0,t.indexOf("\n")).trim().replace(/^\d+(\.\d+)?\s+/,""))).map(t=>"## "+t).join("");
+const unterBlock=html=>String(html||"").replace(/<section class="block( bericht)?"([^>]*)>/g,'<div class="ebene2$1"$2>').replace(/<\/section>/g,"</div>").replace(/<h2([ >])/g,"<h3$1").replace(/<\/h2>/g,"</h3>");
+const hbT9=id=>(D.hauptbefunde?.gesamt?.hauptbefunde||[]).find(x=>x.id===id);
+function t9Ausf(id){const h=hbT9(id); return h?`<div class="ebene2 bericht"><h3>Ausführliche Kernaussage (Auswertung T9, ${esc(h.titel)})</h3><div class="bt">${md(h.kernaussage)}</div>${h.datei?`<p class="hint"><a href="${esc(BER(h.datei))}">Ganze Analyse ${esc(id)} lesen</a></p>`:""}</div>`:""}
+function grafRuecklagen(){ // T10 V1 Abschnitt 3.1 und 4: freier Teil der ordentlichen Rücklage und Sonderrücklage am Jahresende, TEUR
+  const jahre=[2022,2023,2024,2025,2026], o=[31619.6,32881.4,31231.0,36485.6,19666.1], so=[14352.3,16039.9,12158.9,24638.3,2168.2], a={},b={};
+  jahre.forEach((j,i)=>{a[j]=o[i]*1000;b[j]=so[i]*1000});
+  return grafik({titel:"Rücklagen am Jahresende 2022 bis 2026",unter:"Mio. EUR; 2026 voraussichtlich laut Vorbericht",jahre,
+    serien:[{name:"ordentliche Rücklage, frei für den Haushaltsausgleich",werte:a,farbe:"var(--accent)",plan:j=>j>2025},{name:"Sonderrücklage für Investitionen",werte:b,farbe:"var(--muted)",plan:j=>j>2025}],
+    quelle:`Jahresabschlüsse 2023 und 2024, ${S27(92)}; Auswertung T10 (V1, Abschnitte 3 und 4). Zu Beginn 2027 nennt ${S27(769)} für die ordentliche Rücklage 24,6 statt 19,7 Mio. EUR.`});}
 /* bisherige Seiten gehören zu einer Kategorie (Navigation Stufe 2 markiert die Kategorie) */
 const KAT_VON={lage:"kat-lage",schulden:"kat-lage",leuna:"kat-geld",stellen:"kat-ausgaben",jugendhilfe:"kat-ausgaben",aufgaben:"kat-spielraum",freiwillig:"kat-spielraum"};
 
 function katTeil(k,t,i,kg=[]){const g=t.graf().filter(x=>x&&!kg.includes(x)).slice(0,2); // keine Grafik doppelt zum Kopf der Kategorie
   return `<section class="block kteil" id="ta-${t.id}"><h2>${k.nr}.${i+1} ${esc(t.titel)}</h2>
   <div class="ta-kern"><p><b>Auf einen Blick:</b> ${t.kern()}</p>${g.length?`<div class="m-graf">${g.join("")}</div>`:""}</div>
-  <p class="hint kmehr">Mehr dazu: ${t.mehr.map(([h,l])=>`<a href="${h}">${esc(l)}</a>`).join(" · ")}</p></section>`;}
+  ${t.weiter?`<details class="spez ebene2"><summary>${WD}: ${esc(t.wd)}</summary><div class="spez-in">${t.weiter()}
+    ${t.roh?`<details class="spez ebene3"><summary>Rohdaten und Rohanalysen: ${esc(t.rl)}</summary><div class="spez-in">${t.roh()}</div></details>`:""}</div></details>`:""}
+  ${t.mehr.length?`<p class="hint kmehr">Mehr dazu: ${t.mehr.map(([h,l])=>`<a href="${h}">${esc(l)}</a>`).join(" · ")}</p>`:""}</section>`;}
 function vKategorie(key){const k=KATK[key], kg=k.grafiken().filter(Boolean).slice(0,2); SPRUNG[key]=k.teile.map(t=>[t.titel.split(/ und | \(/)[0],"#ta-"+t.id]);
   return `<div><p class="eyebrow">Auswertungen · Kategorie ${k.nr} von ${KAT.length} · <a href="#auswertungen">Überblick</a></p><h1>${esc(k.titel)}</h1></div>
   <section class="block muster">
@@ -868,6 +888,7 @@ const TA={
     {z:/^Burg Querfurt und Kultur: Fundstellen/,t:()=>`Die größten Beträge sind Investitionen in die Burg Querfurt: 4,4 Mio. EUR 2026 und 2027 aus dem Programm KulturInvest, die zu 50 % der Bund und zu 35 % das Land bezahlen (${S27(108)}). Außerhalb der Kulturprodukte stehen vor allem Erhaltungsmaßnahmen an Gebäuden in Querfurt (${S27(98)} bis 101).`}]
 };
 function taAnwenden(){
+  if(AKT==="kat-lage"&&!TA[AKT]){const fc=TA.schulden.filter(e=>/Aussage der Verwaltung/.test(e.z.source)); TA[AKT]=[...TA.lage,...TA.schulden.filter(e=>e!==fc[1])];}
   const L=TA[AKT]; if(!L) return; const app=$("#app"); if(!app) return;
   const heads=[...app.querySelectorAll("h2,h3,summary")].filter(h=>!h.closest(".muster")&&!h.closest(".ta-kern"));
   L.forEach(e=>{
@@ -880,8 +901,18 @@ function taAnwenden(){
     else h.insertAdjacentHTML("afterend",html);
   });
 }
+/* Kategorien: Ebene 2 bleibt prägnant (Aussage, erster Absatz bzw. erste Tabelle mit Belegen); Erläuterungen und weitere Tabellen wandern in Ebene 3 */
+function ebeneKuerzen(){
+  document.querySelectorAll("#app .ebene2 > .bt").forEach(bt=>{ if(bt.dataset.k) return; bt.dataset.k="1";
+    const kids=[...bt.children], i=kids.findIndex(x=>x.classList.contains("tbl")||x.tagName==="TABLE");
+    let cut=i>=0?i+1:1; if(kids[cut]&&/^Beleg/.test(kids[cut].textContent.trim())) cut++;
+    const rest=kids.slice(cut); if(!rest.length) return;
+    const d=document.createElement("details"); d.className="spez ebene3"; d.innerHTML="<summary>Rohdaten und Rohanalysen: Erläuterungen, weitere Tabellen und Belege</summary>";
+    const inn=document.createElement("div"); inn.className="spez-in"; d.append(inn); rest.forEach(x=>inn.append(x)); bt.append(d);});
+}
 function musterAnwenden(){
   const app=$("#app"); if(!app) return;
+  if(KATK[AKT]) ebeneKuerzen();
   if(SEITE[AKT]&&!app.querySelector(".m-einf")){const k=app.querySelector(":scope > div:first-child");if(k&&!k.querySelector(".einf"))k.insertAdjacentHTML("beforeend",`<p class="einf">${SEITE[AKT]}</p>`);}
   const A=AW[AKT]; if(!A||AKT==="lage") return taAnwenden();
   app.querySelectorAll("section.block").forEach(sec=>{
@@ -2551,14 +2582,17 @@ function t10Abschnitte(text){
     const fc=/Faktencheck/.test(titel);
     return `<section class="block bericht"><h2>${mdInline(titel.replace(/^\d+(\.\d+)?\s+/,""))}</h2>${fc?`<div class="fcbox" style="margin-top:0"><h3>Aussage der Verwaltung und Planzahlen</h3><div class="bt">${md(body)}</div></div>`:`<div class="bt">${md(body)}</div>`}</section>`}).join("");
 }
+function t10Widerspruch(h="h2"){ // ordentliche Rücklage Beginn 2027: S. 92 gegen S. 769 (T10 V1, Abschnitt 3)
+  const v1=D.schulden?.berichte?.v1||"";
+  const m=v1.match(/\*\*voraussichtlich 31\.12\.2026 \/ Beginn 2027\*\*\s*\|\s*\*\*([\d.,]+)\*\*\s*\|\s*\*\*([\d.,]+)\*\*/), dm=m?[0,"+"+(zahl(m[2])-zahl(m[1])).toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1})]:null;
+  const teur=x=>x+" T€";
+  return m?`<section class="block" style="border-left:4px solid var(--schlecht)"><${h}>Ungeklärter Widerspruch: ordentliche Rücklage zu Beginn 2027 <span class="badge bad">ungeklärt</span></${h}>
+    ${kpi([["Vorbericht "+beleg("HH2027_T1",92),teur(m[1])],["Rücklagenübersicht "+beleg("HH2027_T1",769),teur(m[2])],["Differenz <span class=\"badge\">R</span>",dm?teur(dm[1]):"–"]])}
+    <p style="max-width:95ch;line-height:1.6">Der Haushaltsplan nennt für dieselbe Rücklage und denselben Stichtag zwei verschiedene Stände. Der Vorbericht leitet ${teur(m[1])} her, die Rücklagenübersicht nennt ${teur(m[2])} ohne Herleitung. Die Beschlussvorlage spricht von 19,6 Mio. € „gemäß Jahresabschluss 2025“ (${beleg("HH2027_VORLAGE",1)}), das entspricht dem Wert des Vorberichts. Welcher Stand gilt, ist offen; der Atlas zeigt beide Werte und löst den Widerspruch nicht auf.</p></section>`:"";}
 function vSchulden(){
   const T=D.schulden; if(!T) return `<div><p class="eyebrow">Analyse</p><h1>Schulden, Rücklagen und Sondervermögen</h1><p class="hint">Die Auswertung T10 ist in diesem Datenstand nicht geladen.</p></div>`;
   const H=T.gesamt?.hauptbefunde||[], v1=T.berichte?.v1||"";
-  const m=v1.match(/\*\*voraussichtlich 31\.12\.2026 \/ Beginn 2027\*\*\s*\|\s*\*\*([\d.,]+)\*\*\s*\|\s*\*\*([\d.,]+)\*\*/), dm=m?[0,"+"+(zahl(m[2])-zahl(m[1])).toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1})]:null;
-  const teur=x=>x+" T€";
-  const widerspruch=m?`<section class="block" style="border-left:4px solid var(--schlecht)"><h2>Ungeklärter Widerspruch: ordentliche Rücklage zu Beginn 2027 <span class="badge bad">ungeklärt</span></h2>
-    ${kpi([["Vorbericht "+beleg("HH2027_T1",92),teur(m[1])],["Rücklagenübersicht "+beleg("HH2027_T1",769),teur(m[2])],["Differenz <span class=\"badge\">R</span>",dm?teur(dm[1]):"–"]])}
-    <p style="max-width:95ch;line-height:1.6">Der Haushaltsplan nennt für dieselbe Rücklage und denselben Stichtag zwei verschiedene Stände. Der Vorbericht leitet ${teur(m[1])} her, die Rücklagenübersicht nennt ${teur(m[2])} ohne Herleitung. Die Beschlussvorlage spricht von 19,6 Mio. € „gemäß Jahresabschluss 2025“ (${beleg("HH2027_VORLAGE",1)}), das entspricht dem Wert des Vorberichts. Welcher Stand gilt, ist offen; der Atlas zeigt beide Werte und löst den Widerspruch nicht auf.</p></section>`:"";
+  const widerspruch=t10Widerspruch();
   return `${kopf("schulden",`<p>Kreditschulden, Verbindlichkeiten, Rücklagen, Kassenlage und das Infrastruktur-Sondervermögen des Bundes im Haushalt 2027. „S.“ ohne Zusatz = Seite im Haushaltsplan Teil I. Kennzeichen: ohne Zusatz Fakt aus dem Plan, <span class="badge">R</span> Rechnung, <span class="badge">These</span> These, die geprüft wird, <span class="badge">KI</span> Einschätzung der KI. Tabellen in T€.</p><div class="bericht"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px">
   ${H.map(h=>`<article style="border:1px solid var(--line);border-radius:6px;padding:12px 14px"><h3 style="font-size:15px;margin:0 0 8px;text-transform:none;letter-spacing:0;color:var(--fg)">${esc(h.titel)}</h3><div class="bt"><p>${mdInline(h.kernaussage)}</p></div></article>`).join("")}</div></div>`)}
   ${widerspruch}

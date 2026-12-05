@@ -126,3 +126,10 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - Neuer Abschnitt „Vergleich Nachbarkreise“ auf #jugendhilfe nach „Jugendhilfe je Einwohner“, Daten `D.jugend.nachbarkreise` (T3, PR #171), Sprungleiste „Nachbarkreise“.
 - Auf einen Blick = Aussage T3; Grafiken: Hilfen je Einwohner 2027 je Kreis und Steigerung zum Vorjahr 2025 bis 2027 je Kreis (Mittellinie, ohne gut/schlecht, Saalekreis hervorgehoben).
 - Unter „Weitere Details“: Werte je Kreis mit Belegen, Zeitverlauf je Einwohner, Steigerung zum Vorjahr, Heimerziehung und Fallzahlen, amtliche Statistik 2024, Hinweise zur Abgrenzung.
+
+## Auswertungen neu gliedern, Schritt 1: Gerüst (05.12.2026, Christian 07:40/09:29)
+- Entwurf: dashboard/GLIEDERUNG_AUSWERTUNGEN.md (auch /mnt/project-files/t11/).
+- Überblick #auswertungen mit den 5 wichtigsten Befunden (Auswahl von T9 bestätigt, Wortlaut Konsolidierungskonzept von T9).
+- Kategorieseiten #kat-lage, #kat-geld, #kat-ausgaben, #kat-spielraum, #kat-risiken (Konstante KAT, vKategorie): Kopf und Teilauswertungen mit Ebene 1. Ebene 2 und 3 liegen noch auf den bisherigen Seiten („Mehr dazu“); diese markieren in Stufe 2 ihre Kategorie (KAT_VON).
+- Prüfregel 1.11 im Test: höchstens 3 Sätze in Kopf und Teil, 5 Befunde, Sprungleiste.
+- Offen für die Kategorie-Schritte: Grafik für 1.4 Rücklagen, 4.1 Pflicht und gestaltbar, 5.1–5.3; Ebene 2/3 auf die Kategorieseiten holen, alte Adressen umleiten.

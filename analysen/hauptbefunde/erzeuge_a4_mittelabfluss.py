@@ -395,8 +395,9 @@ def bericht(D, T, TH, S, B, E, Lf):
       f"Mitteln flossen {mio(z[2025]['ist'])} Mio. EUR ab, {mio(D[('he', 2025)])} Mio. EUR wurden nach 2026 übertragen "
       f"{qs('he2025')}. Der Übertrag hat sich damit gegenüber dem Vorjahr mehr als verdoppelt [R].\n")
     w(f"Die Planung bleibt deutlich über dem, was tatsächlich abfließt: Im Mittel 2019–2025 wurden {mio(mittel)} Mio. EUR im Jahr "
-      f"investiv ausgezahlt [R]. Für 2026 stehen nach dem Nachtrag {mio(verf26)} Mio. EUR zur Verfügung (Ansatz "
-      f"{mio(D[('nt', 2026)])} plus Übertrag {mio(D[('he', 2025)])}) [R], für 2027 sind weitere {mio(D[('ansatz', 2027)])} Mio. EUR "
+      f"investiv ausgezahlt [R]. Für 2026 stehen laut Satzung {mio(D[('ansatz', 2026)] + D[('he', 2025)])} Mio. EUR zur "
+      f"Verfügung (Ansatz {mio(D[('ansatz', 2026)])} plus Übertrag {mio(D[('he', 2025)])}) [R]; der 1. Nachtrag 2026 senkt den "
+      f"Ansatz auf {mio(D[('nt', 2026)])}, verfügbar sind danach {mio(verf26)} Mio. EUR {qs('nt2026')} [R]. Für 2027 sind weitere {mio(D[('ansatz', 2027)])} Mio. EUR "
       f"angesetzt {qs('an2027')}.\n")
     w("## 1. Zeitreihe Investitionen 2019–2027\n")
     w("![Investitionen: verfügbar und abgeflossen](out/a4_mittelabfluss.svg)\n")
@@ -405,8 +406,10 @@ def bericht(D, T, TH, S, B, E, Lf):
     for r in T:
         c = lambda v: mio(v) if v is not None else "–"
         p = lambda v: pz(v) if v is not None else "–"
-        w(f"| {r['jahr']} | {c(r['ansatz'])} | {c(r['he_vorjahr'])} | {c(r['verfuegbar'])} | {c(r['ist'])} | "
+        w(f"| {r['jahr']}{' (Satzung)' if r['jahr'] == 2026 else ''} | {c(r['ansatz'])} | {c(r['he_vorjahr'])} | {c(r['verfuegbar'])} | {c(r['ist'])} | "
           f"{p(r['quote_verfuegbar'])} | {p(r['quote_ansatz'])} | {c(r['he_folgejahr'])} | {c(r['rest'])} |")
+        if r["jahr"] == 2026:
+            w(f"| 2026 nach 1. Nachtrag | {c(D[('nt', 2026)])} | {c(D[('he', 2025)])} | {c(verf26)} | – | – | – | – | – |")
     w("")
     w("Belege: Ansätze aus der Haushaltssatzung des Jahres (Vorbericht des Folgeplans), Ist und Übertrag aus dem Rückblick "
       "des übernächsten Plans: " + "; ".join(
@@ -507,7 +510,7 @@ def bericht(D, T, TH, S, B, E, Lf):
       f"Ist 2023 {mio(D[('ist', 2023)])}, 2024 {mio(D[('ist', 2024)])}, 2025 {mio(D[('ist', 2025)])} Mio. EUR; Quote 2025 "
       f"{pz(z[2025]['quote_verfuegbar'])} | **nicht belegt.** Der Abfluss ist nicht gestiegen, 2025 ist er gefallen. |")
     w(f"| Hochbau im Nachtrag 2026 um {mio(E['hochbau_nt26'])} Mio. EUR gesenkt; damit werde den Hinweisen des RPA Rechnung getragen, „wonach die "
-      f"geplanten Mittel möglichst bis zum Jahresende abfließen sollen“ | {q('nt26_rpa')} | Verfügbar 2026 nach Nachtrag "
+      f"geplanten Mittel möglichst bis zum Jahresende abfließen sollen“ | {q('nt26_rpa')} | Verfügbar 2026 laut Satzung {mio(D[('ansatz', 2026)] + D[('he', 2025)])}, nach Nachtrag "
       f"{mio(verf26)} Mio. EUR gegen Ist im Mittel {mio(mittel)} Mio. EUR [R] | **Richtung stimmt, Umfang reicht nicht.** "
       f"Auch nach dem Nachtrag ist das Verfügbare rund {f1(verf26 / mittel)}-mal so hoch wie der übliche Abfluss [R]. |")
     w(f"| RPA: „Das Volumen der HE 2024 (24,1 Mio. EUR) und damit der Abarbeitungsstau ist zu hoch.“ | {q('rpa_he2024')} | "

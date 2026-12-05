@@ -1,4 +1,4 @@
-T9 Prüfungen – DB SHA-256 eb99cf37294d600e8b13194024fad0e836c88e5487655c6a431df64d7985662e
+T9 Prüfungen – DB SHA-256 b42599e7b3065590093c239b8dadeda92919d52f6d769e69a49849979db019a0
 OK   Textbeleg ruecklage_stand_2025 (HH2027_T1 S. 92)
 OK   Textbeleg ruecklage_zufuehrung_2025 (HH2027_T1 S. 92)
 OK   Textbeleg ruecklage_reste_2025 (HH2027_T1 S. 92)
@@ -95,5 +95,13 @@ OK   Vorjahresbeleg FMB Ende 2024 (REG_2024_JA_Jahresabschluss S. 92)
 OK   Vorjahresbeleg FMB-Prognose HH 2025 (HH2025_T1 S. 30)
 OK   Vorjahresbeleg FMB-Prognose HH 2026 (HH2026_T1 S. 31)
 OK   Vorjahresbeleg Einwohner 2021–2027 (Verschuldungstabelle) (HH2027_T1 S. 36)
+OK   Vorjahresbeleg LVwA: Fehlbeträge Ergebnisplanung 2027–2029 (LVwA_GEN_HH2026 S. 2)
+OK   Vorjahresbeleg LVwA: Pflicht § 100 Abs. 3 spätestens 2028 (LVwA_GEN_HH2026 S. 3)
+OK   Vorjahresbeleg LVwA: Personalbedarfsermittlung, Haushaltssperre (LVwA_GEN_HH2026 S. 3)
+OK   Vorjahresbeleg LVwA: Grenze § 110 Abs. 3 im Jahr 2029 (LVwA_GEN_HH2026 S. 3)
+OK   Vorjahresbeleg LVwA: Pflicht § 100 Abs. 5 schon 2026 (LVwA_GEN_HH2026 S. 4)
+OK   Vorjahresbeleg LVwA: Erwartung Konzept mit HH 2027 (LVwA_GEN_HH2026 S. 4)
+OK   Vorjahresbeleg LVwA: Absehen von Anordnung (§ 147) (LVwA_GEN_HH2026 S. 4)
+OK   Vorjahresbeleg LVwA: Ermessensgrund bessere Jahresabschlüsse (LVwA_GEN_HH2026 S. 3)
 
-Ergebnis: alle OK (96/96)
+Ergebnis: alle OK (104/104)

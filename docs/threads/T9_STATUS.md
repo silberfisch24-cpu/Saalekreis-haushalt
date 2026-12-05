@@ -47,6 +47,8 @@ Vorjahresdatenaufnahme (E-007).
     im Repo; Christians PC aus); Pläne 2020–2023 nur als Textfassung, Seitenzahlen dort ungeprüft
 
 ## Befunde (→ T0 / 05_OFFENE_PUNKTE)
+- BEF-T9-08 (A1, 05.12.2026): Genehmigungsverfügung HH 2026 (LVwA_GEN_HH2026 S. 3–4) – Pflicht zum Konsolidierungskonzept
+  schon 2026 (§ 100 Abs. 5), erwartet spätestens mit Beschluss HH 2027; Vorlage 2027 enthält keins. Frage 1.4 (Prio A) angepasst.
 - BEF-T9-06 (A5/A2): Finanzmittelbestand Ende 2023 laut HH2025_T1 S. 30 35.919,8 TEUR, laut REG_2023_JA_Jahresabschluss
   S. 86 40.849,6 TEUR; Abweichung 4,9 Mio. EUR nicht erläutert. Frage an Kämmerei.
 - BEF-T9-07 (A1): HH 2025 (S. 83) und HH 2026 (S. 88) erwarteten, dass die Rücklage 2026 aufgebraucht ist; HH 2027 erwartet

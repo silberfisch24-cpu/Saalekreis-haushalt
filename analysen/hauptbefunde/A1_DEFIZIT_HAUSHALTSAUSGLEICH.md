@@ -1,12 +1,12 @@
 # A1 – Defizit 2027 und Haushaltsausgleich
 
-> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vorjahre (E-007, Nachtschicht 03.12.2026): Vergleichsspalten aus HH 2025 (`HH2025_T1`, Beschluss) und HH 2026 (`HH2026_T1`, Beschluss), Jahresabschlüsse 2023/2024 (`REG_2023_JA_…`, `REG_2024_JA_…`).
+> **Thread T9** · erzeugt mit `python3 -I analysen/hauptbefunde/erzeuge_hauptbefunde.py` aus `db/haushalt.sqlite` (SHA-256 b42599e7b306…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vorjahre (E-007, Nachtschicht 03.12.2026): Vergleichsspalten aus HH 2025 (`HH2025_T1`, Beschluss) und HH 2026 (`HH2026_T1`, Beschluss), Jahresabschlüsse 2023/2024 (`REG_2023_JA_…`, `REG_2024_JA_…`).
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); andere Dokumente mit Kennung. **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[E]** = Einstufung T5 · **[KI]** = Einschätzung der KI, keine Feststellung und keine politische Bewertung. Rechtsnormen nach `docs/06_RECHTSGRUNDLAGEN.md` (Abschnitt in Klammern).
 
 ## Kernaussage
 
-Der Haushalt 2027 ist **nach Plan nicht ausgeglichen**. Dem Defizit von **35,0 Mio. EUR** steht eine Rücklage von voraussichtlich **19,7 Mio. EUR** gegenüber; es fehlen **15,4 Mio. EUR** [R], mit der von der Verwaltung erhofften Verbesserung 2026 noch rund 5,0 Mio. EUR [R] (S. 92). Ab 2028 gibt es keine Rücklage mehr: Die Fehlbeträge 2028–2030 von zusammen 133,2 Mio. EUR [R] sind ungedeckt und zehren das Eigenkapital nach einfacher Fortschreibung bis 2030 auf [R]. Ein Haushaltskonsolidierungskonzept enthält die Vorlage nicht.
+Der Haushalt 2027 ist **nach Plan nicht ausgeglichen**. Dem Defizit von **35,0 Mio. EUR** steht eine Rücklage von voraussichtlich **19,7 Mio. EUR** gegenüber; es fehlen **15,4 Mio. EUR** [R], mit der von der Verwaltung erhofften Verbesserung 2026 noch rund 5,0 Mio. EUR [R] (S. 92). Ab 2028 gibt es keine Rücklage mehr: Die Fehlbeträge 2028–2030 von zusammen 133,2 Mio. EUR [R] sind ungedeckt und zehren das Eigenkapital nach einfacher Fortschreibung bis 2030 auf [R]. Ein Haushaltskonsolidierungskonzept enthält die Vorlage nicht, obwohl die Kommunalaufsicht es spätestens mit dem Beschluss über diesen Haushalt erwartet (Genehmigung HH 2026, LVwA S. 4; Abschnitt 3).
 
 ## 1 Zahlen
 
@@ -85,6 +85,25 @@ Der Haushalt 2027 ist **nach Plan nicht ausgeglichen**. Dem Defizit von **35,0 M
 - **Unterlagen:** Der Begriff „Haushaltskonsolidierungskonzept“ kommt in keinem erfassten Dokument der BV 062/2026 vor (Volltextsuche `seite`). Die Vorlage nennt „Haushaltskonsolidierungsmaßnahmen“ als Ziel, ohne Beträge (HH2027_VORLAGE S. 1).
 - **Nachtragsgrenze:** Erst wenn sich der Fehlbetrag um mehr als 5,0 Mio. EUR erhöht, gilt das als erheblich und erfordert eine Nachtragssatzung (§ 6 Nr. 3 der Satzung, S. 10; § 103 Abs. 2 Nr. 1 KVG LSA, 06 A.6).
 
+### Konsolidierungskonzept: Was die Kommunalaufsicht erwartet
+
+**Worum es geht.** Das Landesverwaltungsamt (LVwA) hat den Haushalt 2026 genehmigt und dabei festgehalten, was es vom Kreis beim Haushalt 2027 erwartet. Belege: Genehmigungsverfügung HH 2026, Az. 206.4.1, Januar 2026 (`LVwA_GEN_HH2026`, Datei `raw/pdf/2026_Genehmigung_LVwA-Verfuegung.pdf`), PDF-Seite.
+
+**Kernaussage.** Das LVwA erwartet, dass der Kreis **spätestens mit dem Beschluss über den Haushalt 2027 ein Haushaltskonsolidierungskonzept beschließt** (LVwA S. 4). Die Pflicht dazu sieht es schon für 2026, weil der Kreis nach dem Finanzplan 2026 im Jahr 2029 die Genehmigungsgrenze für Liquiditätskredite überschreiten würde (§ 100 Abs. 5 KVG LSA, LVwA S. 3–4). Die Vorlage zum Haushalt 2027 enthält kein Konzept.
+
+**Fakten**
+- Die mittelfristige Ergebnisplanung 2027–2029 des Plans 2026 weist Fehlbeträge von rund 152,4 Mio. EUR aus, die die Rücklagen nicht mehr decken (LVwA S. 2).
+- Nach § 100 Abs. 3 KVG LSA (Ausgleich nicht erreicht) ist ein Konzept „spätestens im Haushaltsjahr 2028“ verpflichtend; nach § 100 Abs. 5 (Zahlungsfähigkeit nur über der Grenze des § 110 Abs. 3) besteht die Pflicht „bereits für das Haushaltsjahr 2026“ (LVwA S. 3–4).
+- Das LVwA hat auf eine Beanstandung (§ 146) und eine Anordnung (§ 147 KVG LSA) im Ermessen verzichtet. Gründe: Ausgleich 2026 über Rücklagen, noch erheblicher Bestand an liquiden Mitteln, und die Jahresabschlüsse fielen „bisher durchgehend“ besser aus als geplant (LVwA S. 3–4; vgl. [A5](A5_TREFFSICHERHEIT.md)).
+- Es befürwortet die geplante Personalbedarfsermittlung und regt an, eine Haushaltssperre durch den Landrat zu prüfen (LVwA S. 3).
+- Die Unterlagen zum Haushalt 2027 enthalten den Begriff „Haushaltskonsolidierungskonzept“ nicht (Volltextsuche); Vorlage und Vorbericht nennen Konsolidierungsmaßnahmen als Ziel, ohne Maßnahme und Betrag (HH2027_VORLAGE S. 1; S. 92). Nach Kenntnis der Fraktion (05.12.2026) gibt es kein Konzept.
+
+**Einordnung [R/E]**
+- Nach dem neuen Finanzplan 2027 bleibt der Bedarf an Liquiditätskrediten bis 2030 knapp unter der Grenze des § 110 Abs. 3 (2030 Abstand 9,6 Mio. EUR, [A2](A2_LIQUIDITAET.md)) [R]. Nach dem neuen Plan wäre der Auslöser des § 100 Abs. 5 also knapp nicht erreicht. Der Auslöser des § 100 Abs. 3 (Ausgleich nicht erreicht) besteht dagegen schon 2027, weil das Defizit die Rücklage übersteigt (Abschnitt 1) [E]. An der Erwartung des LVwA ändert das nichts.
+- Beschließt der Kreistag den Haushalt 2027 ohne Konzept, erfüllt er die ausdrücklich formulierte Erwartung der Kommunalaufsicht nicht. Das LVwA hat die Möglichkeit einer Anordnung nach § 147 KVG LSA selbst benannt (LVwA S. 4) [E].
+
+**Bewertung [KI]:** Ohne Konzept werden Auflagen oder eine Anordnung bei der Genehmigung 2027 wahrscheinlicher; die Gründe für die bisherige Nachsicht (hohe Liquidität, bessere Abschlüsse) tragen nur noch begrenzt, weil die Rücklage 2027 nicht reicht. Für den Kreistag ist die Frage, wann und mit welchem Inhalt das Konzept kommt, die wichtigste offene Frage zu diesem Haushalt.
+
 ## 4 Was fehlt – Größenordnungen
 
 Rechengrößen zur Einordnung, keine Empfehlung:
@@ -127,7 +146,7 @@ Aussagen der Verwaltung, wörtlich und gegen den Seitentext geprüft, neben den 
 
 1. **2027 ist knapp, ab 2028 strukturell.** Der Ausgleich 2027 hängt an einem besseren Abschluss 2026. Dass das möglich ist, zeigt 2025: Das Ist lag +17,2 Mio. EUR über dem Nachtragsplan (S. 19, A3). Danach ist die Rücklage aber verbraucht, und jedes Jahr fehlen 40 bis 48 Mio. EUR.
 2. **Die Lücke ist zu groß für Einzelmaßnahmen.** Selbst der vollständige Verzicht auf alle freiwilligen Leistungen deckte nicht einmal die Lücke 2027. Nennenswert wirken nur Kreisumlage, Finanzausgleich des Landes und die Standards in den großen Pflichtbereichen (Jugend, Soziales, Schule). Die Verwaltung selbst verweist auf eine „auskömmliche Finanzausstattung durch das Land“ (S. 92).
-3. **Ohne Konsolidierungskonzept fehlt der Weg zum Ausgleich.** Nach dem Wortlaut von § 100 Abs. 3 KVG LSA liegt ein Konzept nahe, wenn der Plan den Ausgleich nicht darstellt. Thread R stuft ein: Nach dem Wortlaut spricht viel für eine Pflicht schon 2027, spätestens ab 2028; abschließend urteilt die Kommunalaufsicht (Landesverwaltungsamt, § 144 Abs. 3 KVG LSA, 06 A.9).
+3. **Ohne Konsolidierungskonzept fehlt der Weg zum Ausgleich.** Die Kommunalaufsicht sieht die Pflicht schon für 2026 und erwartet das Konzept spätestens mit dem Beschluss 2027 (LVwA_GEN_HH2026 S. 3–4, Abschnitt 3). Das bestätigt die frühere Einstufung von Thread R (Pflicht 2027, spätestens 2028) und geht darüber hinaus.
 4. **Unklar in den Unterlagen:** die aktuelle Prognose für das Ergebnis 2026, Inhalt und Betrag der „Konsolidierungsmaßnahmen“ (S. 92) sowie die Rücklagenangabe der Vorlage („gemäß Jahresabschluss 2025 19,6 Mio. EUR“, HH2027_VORLAGE S. 1) gegenüber 36.485,6 TEUR zum 31.12.2025 und 19.666,1 TEUR voraussichtlich zum 31.12.2026 (S. 92).
 
 ## Verknüpfungen

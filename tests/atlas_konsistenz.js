@@ -5,7 +5,8 @@ const {chromium}=require('playwright');const fs=require('fs');
 await p.goto((process.env.ATLAS_URL||'http://127.0.0.1:8765/index.html'));await p.waitForSelector('footer',{timeout:30000});
 const keys=await p.evaluate(()=>({a:Object.keys(AMT),t:Object.keys(TH),p:Object.keys(P)}));
 const NS=['gesamt','teilhaushalte','aemter','stellenplan','orte','jahre','aenderungen',...keys.t.map(k=>'t-'+k),...keys.a.filter(k=>!k.startsWith('99')).map(k=>'a-'+k),...keys.p.map(k=>'p-'+k)];
-const AU=['lage','schulden','leuna','stellen','jugendhilfe','aufgaben','freiwillig'];
+const AU=[]; // bisherige Auswertungsseiten: seit 05.12.2026 Umleitung auf die Kategorien, Prüfung unten
+const ALT=['lage','lage~A1','lage~A2','lage~A3','lage~A4','lage~A5','lage~A6','lage~wzm','schulden','leuna','stellen','jugendhilfe','aufgaben','freiwillig'];
 const KA=['kat-lage','kat-geld','kat-ausgaben','kat-spielraum','kat-risiken']; // Kategorien der Auswertungen (Checkliste 1.11)
 const SO=['start','auswertungen','querbudgets','pruefung','hilfe','hilfe-farben','hilfe-begriffe','hilfe-quellen'];
 const rows=[];
@@ -85,6 +86,10 @@ for(const r of rows){const f=[];
   if(r.jahre)f.push('Jahresfarben und Plan-Schraffur gemischt');
   if(r.vz&&r.vz.length)f.push('Vorzeichen: '+r.vz.join(', '));
   if(f.length)fehler.push(r.h+': '+f.join('; '));}
+/* Umleitung der bisherigen Auswertungsseiten: Ziel ist eine Kategorie, die Teilauswertung existiert */
+for(const h of ALT){await p.evaluate(x=>{location.hash=x},h);await p.waitForTimeout(250);
+  const z=await p.evaluate(()=>{const m=decodeURIComponent(location.hash).match(/^#(kat-[a-z]+)(?:~([\w-]+))?$/);return m?{h:location.hash,ok:!m[2]||!!document.getElementById('ta-'+m[2])}:{h:location.hash,ok:false}});
+  if(!z.ok)fehler.push(h+': Umleitung fehlt oder Ziel fehlt ('+z.h+')');}
 const n=rows.filter(r=>r.teil==='N'), pr=n.filter(r=>r.h.startsWith('p-'));
 console.log('Seiten geprüft:',rows.length,'davon Produkte',pr.length);
 console.log('Produkte ohne „Auf einen Blick“:',pr.filter(r=>!r.h3.includes('Auf einen Blick')).length,' ohne Grafik:',pr.filter(r=>!r.graf).length);

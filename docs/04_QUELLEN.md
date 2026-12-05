@@ -27,9 +27,10 @@ Basis: `https://ratsinfo.saalekreis.de/bi/` · Vorlage: `vo0050.asp?__kvonr=<id>
 | BV 871/2025 | Haushalt 2026 | Dez. 2025 | `__kvonr=5041` · Teil I 72107; Anl 3 Anh 3 72123 | ✅ vollständig als PDF (Teil I 774 S. und Anl 3 Anh 3 seit 03.12.2026); Textfassung Teil I nur noch Hilfsfassung |
 | BV 724/2024/1 | Haushalt 2025 (Neufassung; Erstfassung BV 724/2024 `__kvonr=3885`) | 11.12.2024 | `__kvonr=3905` · Vorlage 61613; Teil I 61614; WP 61604–61607; Anl 2 61603; Anl 3 61609; Anh 1 61608; Anh 2 61610 | ✅ vollständig als PDF (Teil I 778 S.); WP Teil 3–4 im Repo bytegleich mit 61606/61607 |
 | BV 575/2023/1 | Haushalt 2024 (Neufassung; Erstfassung BV 575/2023 `__kvonr=3716`) | 06.12.2023 | `__kvonr=3728` · Vorlage 55789; Kurzfassung 55825; WP 55792–55794; Anl 2 55797; Anl 3 55823; Anh 1 55795; Anh 2 55796 | ✅ vollständig als PDF. **Ein vollständiger Teil I ist in Ratsinfo nicht veröffentlicht, nur die Kurzfassung (318 S.).** |
-| BV 767/2025 · BV 916/2026 | Jahresabschluss 2023 (`__kvonr=4920`) · Jahresabschluss 2024 (`__kvonr=5088`) | – | JA 2023: Vorlage 64534, JAB 64535, Prüfbericht 64536 · JA 2024: Vorlage 73467, JAB 73504, Prüfbericht RPA 73470, Stellungnahme 73647 | ✅ als PDF (`raw/pdf/2023_JA_*`, `raw/pdf/2024_JA_*`). JA 2025 noch nicht in Ratsinfo (Stand 03.12.2026); JA 2022: `__kvonr=4919` (nicht geladen) |
+| BV 767/2025 · BV 916/2026 | Jahresabschluss 2023 (`__kvonr=4920`) · Jahresabschluss 2024 (`__kvonr=5088`) | – | JA 2023: Vorlage 64534, JAB 64535, Prüfbericht 64536 · JA 2024: Vorlage 73467, JAB 73504, Prüfbericht RPA 73470, Stellungnahme 73647 | ✅ als PDF (`raw/pdf/2023_JA_*`, `raw/pdf/2024_JA_*`). JA 2025 noch nicht in Ratsinfo (Stand 05.12.2026); JA 2022: `__kvonr=4919` (nicht geladen) |
 | BV 014/2026 | Wirtschaftsplan 2027 EfA (Jobcenter) | 09.12.2026 | – | ⏳ optional |
-| BV 048/2026 | Beteiligungsbericht 2025 | 09.12.2026 | – | ⏳ optional |
+| BV 048/2026 | Beteiligungsbericht 2025 | 09.12.2026 | `__kvonr=5229` · Vorlage 80908; Bericht 80909 | ✅ seit 05.12.2026 (`raw/pdf/2025_Beteiligungsbericht*.pdf`) |
+| FinA-Niederschriften | Finanzausschuss 25.11.2025, 13.01., 03.03., 21.04., 16.06.2026 | – | 73634, 73599, 76625, 77555, 78577 | ✅ seit 05.12.2026 (`raw/pdf/FinA_*_Niederschrift.pdf`); 25.08./13.10./24.11.2026 noch nicht eingestellt |
 
 ### Ins Repo übernommen am 02.12.2026 (T1, aus Google Drive)
 Vollständige Liste mit SHA-256, Seitenzahl und Bytes: `raw/pdf/MANIFEST.csv`. Bytegröße jeweils gegen Drive-Metadaten geprüft.

@@ -151,3 +151,8 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - 3.2 Personal: Ebene 2 Stellenübersicht, Personalbudget, je Amt, Projektstellen, Faktencheck; Ebene 3 Stellenplan im Einzelnen, langfristig, Stellenänderungen.
 - 3.3 Investitionen: Ebene 2 A4 ausführlich, Sondervermögen (V2), VE (V3), Faktencheck V2; Ebene 3 Mittel je Jahr, Prüfung der These, Recht, Vorjahresvergleich.
 - ebeneKuerzen() verschiebt Tabellen über 30 Zeilen aus Ebene 2 in Ebene 3; das Prüfskript meldet solche Tabellen.
+
+## Auswertungen neu gliedern, Schritt 5: Kategorie 4 Spielräume (05.12.2026)
+- 4.1 Pflicht und gestaltbar: neue Grafik grafAufgabenJahre (Blöcke A–C 2025–2030); Ebene 2 Zusammenfassung, Blöcke A–D (lange Tabellen automatisch Ebene 3), Wer zahlt mit?; Ebene 3 Relevanzschwelle.
+- 4.2 Freiwillige Leistungen: Ebene 2 Übersicht, Gemeinden, Kosten je Nutzer, Burg Querfurt, Musikschulen (T14), Wer zahlt mit?; Ebene 3 Gruppen 1–6, Leistungen für die Gemeinden mehrjährig, Fundstellen.
+- 4.3 Planungsreserven: Ebene 2 A3 mit Grafik, A3/A5 ausführlich; Ebene 3 Plan und Ist langfristig, wandernde Finanzplanung.

@@ -676,9 +676,9 @@ const KAT=[
   grafiken:()=>[grafJahresergebnis()],
   teile:[
    {id:"defizit",titel:"Defizit und Haushaltsausgleich",kern:()=>LG("A1").kern().replace(/^Nein\.\s*/,""),graf:()=>[LG("A1").graf()],mehr:[["#lage~A1","Haushaltslage, Abschnitt A1"],[BER("analysen/hauptbefunde/A1_DEFIZIT_HAUSHALTSAUSGLEICH.md","konsolidierungskonzept-was-die-kommunalaufsicht-erwartet"),"Konsolidierungskonzept (Auswertung T9)"]]},
-   {id:"liquiditaet",titel:"Liquidität und Kassenkredite",kern:()=>LG("A2").kern(),graf:()=>[LG("A2").graf()],mehr:[["#lage~A2","Haushaltslage, Abschnitt A2"]]},
+   {id:"liquiditaet",titel:"Liquidität und Kassenkredite",kern:()=>LG("A2").kern().replace(/^Ab 2028 nicht mehr\.\s*/,"Ab 2028 reicht das Geld in der Kasse nicht mehr. "),graf:()=>[LG("A2").graf()],mehr:[["#lage~A2","Haushaltslage, Abschnitt A2"]]},
    {id:"schulden",titel:"Kreditschulden, Tilgung und Zinsen",kern:()=>`${TX("schulden","^Tilgung$")} ${satz1(TX("schulden","^Zinsen$"))}`,graf:()=>[grafKredite()],mehr:[["#schulden","Schulden & Rücklagen"]]},
-   {id:"ruecklagen",titel:"Rücklagen",kern:()=>`${TX("schulden","^Ordentliche Rücklage")} ${satz1(TX("schulden","^Sonderrücklage für Investitionen"))}`,graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"]]}]},
+   {id:"ruecklagen",titel:"Rücklagen",kern:()=>`${TX("schulden","^Ordentliche Rücklage")} Die Sonderrücklage für Investitionen sinkt von 24,6 Mio. EUR Ende 2025 auf voraussichtlich 2,2 Mio. EUR Ende 2026.`,graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"]]}]},
  {key:"kat-geld",nr:2,kurz:"Wer zahlt?",titel:"Wer zahlt?",frage:"Woher kommt das Geld, und wie abhängig ist der Kreis davon?",
   einf:"Der Kreis lebt von Geld anderer: von Erstattungen und Zuweisungen für bestimmte Aufgaben, von der Kreisumlage der Gemeinden und von den Zuweisungen des Landes. Diese Kategorie zeigt, wer wie viel trägt.",
   kern:()=>`${satz1(LG("A6").kern())} ${AW.leuna.kurz()}`,
@@ -694,7 +694,7 @@ const KAT=[
   teile:[
    {id:"jugendhilfe",titel:"Jugendhilfe",kern:()=>`${AW.jugendhilfe.kurz()} ${satz1(TX("jugendhilfe","^Menge oder Preis\\?"))}`,graf:()=>AW.jugendhilfe.grafiken(),mehr:[["#jugendhilfe","Jugendhilfe"]]},
    {id:"personal",titel:"Personal und Stellen",kern:()=>`${AW.stellen.kurz()} ${satz1(TX("stellen","^Stellen langfristig"))}`,graf:()=>AW.stellen.grafiken(),mehr:[["#stellen","Personal"]]},
-   {id:"investitionen",titel:"Investitionen und Sondervermögen",kern:()=>`${satz1(LG("A4").kern())} 2025 flossen von 83,8 Mio. EUR verfügbaren Mitteln nur 11,8 Mio. EUR ab (${S27(20)}). ${satz1(TX("schulden","^Was der Plan zum Sondervermögen sagt"))}`,graf:()=>[LG("A4").graf()],mehr:[["#lage~A4","Haushaltslage, Abschnitt A4"],["#schulden","Sondervermögen und Verpflichtungsermächtigungen"]]}]},
+   {id:"investitionen",titel:"Investitionen und Sondervermögen",kern:()=>`${satz1(LG("A4").kern())} 2025 flossen von 83,8 Mio. EUR verfügbaren Mitteln nur 11,8 Mio. EUR ab ${KZ("R")} (${S27(20)}; A4). ${satz1(TX("schulden","^Was der Plan zum Sondervermögen sagt"))}`,graf:()=>[LG("A4").graf()],mehr:[["#lage~A4","Haushaltslage, Abschnitt A4"],["#schulden","Sondervermögen und Verpflichtungsermächtigungen"]]}]},
  {key:"kat-spielraum",nr:4,kurz:"Spielräume",titel:"Spielräume",frage:"Wo kann der Kreistag etwas bewegen?",
   einf:"Nicht jeder Euro ist durch Gesetz gebunden. Diese Kategorie zeigt, welcher Teil des Zuschussbedarfs gestaltbar ist, was die freiwilligen Leistungen kosten und wie viel Reserve in den Ansätzen steckt.",
   kern:()=>`${AW.aufgaben.kurz()} ${satz1(LG("A5").kern())}`,

@@ -160,6 +160,7 @@ nav.quick{padding-block:0 4px}
 .ta-kern p{margin:0;max-width:90ch}
 .ta-kern figure.graf{margin-top:10px}
 .m-graf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.m-graf figure.jhlang{grid-column:1/-1}.jhlang .jzgrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
 figure.graf{margin:8px 0 4px;min-width:0}figure.graf figcaption{display:flex;flex-direction:column;margin-bottom:4px}
 figure.graf figcaption b{font-family:var(--f-head);font-weight:600;font-size:15px}figure.graf figcaption span{font-size:12.5px;color:var(--muted)}
 figure.graf svg{width:100%;height:auto;display:block;max-width:760px;overflow:visible}
@@ -712,10 +713,10 @@ const KAT=[
   kern:()=>`Am stärksten wächst die Jugendhilfe: ${AW.jugendhilfe.kurz()} Von den Investitionsmitteln wurden 2025 nur 14 % ausgezahlt ${KZ("R")}.`,
   grafiken:()=>[AW.jugendhilfe.grafiken()[0]],
   teile:[
-   {id:"jugendhilfe",titel:"Jugendhilfe",kern:()=>`${AW.jugendhilfe.kurz()} ${satz1(TX("jugendhilfe","^Menge oder Preis\\?"))}`,graf:()=>AW.jugendhilfe.grafiken(),
-    wd:"Menge oder Preis, Vergleich mit den Nachbarkreisen, je Einwohner, Wer zahlt mit?, Faktencheck",weiter:()=>{const h=vJugend();
-      return unterBlock(abschnitteAus(h,/^Menge oder Preis|^Vergleich Nachbarkreise|^Jugendhilfe je Einwohner|^Wer zahlt mit|^Faktencheck/))
-        +ebene3("Hilfearten, Fallzahlen und Kosten je Fall, Plausibilität, Befunde T3",unterBlock(abschnitteAus(h,/^Hilfearten|^Fallzahl und Aufwand|^Plausibilität|^Befunde/)))},
+   {id:"jugendhilfe",titel:"Jugendhilfe",kern:()=>`${AW.jugendhilfe.kurz()} ${satz1(TX("jugendhilfe","^Menge oder Preis\\?"))}`,graf:()=>[grafJugendLang(),...AW.jugendhilfe.grafiken()],
+    wd:"Fallzahl und Aufwand je Fall je Hilfeart, Menge oder Preis, Vergleich mit den Nachbarkreisen, je Einwohner, Wer zahlt mit?, Faktencheck",weiter:()=>{const h=vJugend();
+      return unterBlock(abschnitteAus(h,/^Fallzahl und Aufwand|^Menge oder Preis|^Vergleich Nachbarkreise|^Jugendhilfe je Einwohner|^Wer zahlt mit|^Faktencheck/))
+        +ebene3("Hilfearten-Tabelle, Plausibilität, Befunde T3",unterBlock(abschnitteAus(h,/^Hilfearten|^Plausibilität|^Befunde/)))},
     mehr:[[BER("analysen/jugendhilfe/BERICHT.md"),"Bericht T3 Jugendhilfe"]]},
    {id:"personal",titel:"Personal und Stellen",kern:()=>`${AW.stellen.kurz()} ${satz1(TX("stellen","^Stellen langfristig"))}`,graf:()=>AW.stellen.grafiken(),
     wd:"Stellenübersicht, Personalbudget, Stellen und Personal je Amt, Projektstellen, Faktencheck",weiter:()=>{const h=vStellen();
@@ -2189,6 +2190,22 @@ function vJugend(){
   <p class="hint">Mengeneffekt = Änderung der Fälle × Aufwand je Fall im Ausgangsjahr; Preiseffekt = Rest. Relevanz nach E-011: Jugendhilfe ${esc(G.schwellen.e011_jugendhilfe)}; Euro ${esc(G.schwellen.e011_eur)}.</p></section>
   <section class="block"><h2>Befunde ${T3}</h2>${jugendBefunde()}</section>`;
 }
+/* Langfristig 2016–2030: Fälle und Aufwand je Fall in den vier großen Hilfebereichen (Summe der Hilfearten aus der Reihe T3, Rechnung) */
+const JH_BEREICHE=[["Hilfen zur Erziehung","36331"],["Eingliederungshilfe (§ 35a)","36343"],["Junge Volljährige (§ 41)","36341"],["Inobhutnahmen (§ 42)","36342"]];
+function grafJugendLang(){const Z=D.jugend?.zeitreihen?.hilfearten; if(!Z) return "";
+  const e0=v=>Math.round(v).toLocaleString("de-DE"), f1=v=>v.toLocaleString("de-DE",{maximumFractionDigits:v<100?1:0});
+  const karten=JH_BEREICHE.map(([name,pr])=>{const H=Z.filter(h=>h.produkt===pr); if(!H.length) return "";
+    const mon=H[0].einheit_je_fall==="Monat", jahre=[...new Set(H.flatMap(h=>h.punkte.map(p=>p.jahr)))].sort();
+    const P=[]; jahre.forEach(j=>{const q=H.map(h=>h.punkte.find(p=>p.jahr===j)); if(q.some(x=>!x||x.f==null||x.a==null)) return;
+      const f=q.reduce((t,x)=>t+x.f,0), a=q.reduce((t,x)=>t+x.a,0), art=q.every(x=>x.art===q[0].art)?q[0].art:"Plan";
+      P.push({jahr:j,art,f,a,k:f?a/f/(mon?12:1):null,dok:""});});
+    const st=(c,v)=>c==null||v==null||!v?null:(c-v)/v*100, bw=x=>x==null||Math.abs(x)<1?"":x>0?"ungünstig":"günstig";
+    P.forEach((p,i)=>{const v=P[i-1]; if(!v) return; p.pf=st(p.f,v.f); p.pk=st(p.k,v.k); p.bew_f=bw(p.pf); p.bew_k=bw(p.pk);});
+    const ein=mon?"je Fall und Monat":"je Inobhutnahme";
+    return `<div class="jzcard"><h3>${esc(name)} <span class="hint"><a href="#p-${pr}">${pr}</a>, ${H.length} Hilfearten</span></h3>
+    <div class="jzcharts"><div><small>Fälle</small>${jzChart(P,"f","bew_f",f1)}</div><div><small>Aufwand ${ein} in €</small>${jzChart(P,"k","bew_k",e0)}</div></div></div>`;}).join("");
+  return `<figure class="graf jhlang"><figcaption><b>Fälle und Aufwand je Fall 2016 bis 2030</b><span>Die vier großen Hilfebereiche, Summe ihrer Hilfearten ${KZ("R")}. Gefüllte Punkte: Ist bzw. Ergebnis; hohle Punkte: Plan; grau hinterlegt: Finanzplanung. Blau: sinkt, orange: steigt zum Vorjahr (Wirkung auf den Kreishaushalt, keine Aussage über den Hilfebedarf).</span></figcaption>
+  <div class="jzgrid">${karten}</div><p class="hint">Quelle: Produktblätter der Haushaltspläne 2020 bis 2027, Reihe der Auswertung T3; Einzelwerte mit Beleg je Hilfeart unter „Weitere Details“.</p></figure>`;}
 function jzChart(P,key,bew,f){
   const W=300,H=130,l=44,r=8,t=10,b=22, pts=P.filter(p=>p[key]!=null);
   if(pts.length<2) return '<p class="hint">Keine Reihe.</p>';
@@ -2203,7 +2220,7 @@ function jzChart(P,key,bew,f){
     g+=`<line class="${k}" x1="${X(a.jahr)}" y1="${Y(a[key])}" x2="${X(c.jahr)}" y2="${Y(c[key])}"/>`}
   g+=pts.map(p=>{const c=p[bew]==="günstig"?"var(--gut)":p[bew]==="ungünstig"?"var(--schlecht)":"var(--muted)",ist=p.art==="Ist"||p.art==="Ergebnis";
     const ch=key==="f"?p.pf:p.pk;
-    return `<circle cx="${X(p.jahr)}" cy="${Y(p[key])}" r="3.6" fill="${ist?c:"var(--surface)"}" stroke="${c}"><title>${p.jahr} ${p.art}: ${f(p[key])}${ch!=null?` (${pzv(ch)} zum Vorjahr, ${p[bew]||"neutral"})`:""} · ${p.dok.replace("HH2027_","")} S. ${p.seite}</title></circle>`}).join("");
+    return `<circle cx="${X(p.jahr)}" cy="${Y(p[key])}" r="3.6" fill="${ist?c:"var(--surface)"}" stroke="${c}"><title>${p.jahr} ${p.art}: ${f(p[key])}${ch!=null?` (${pzv(ch)} zum Vorjahr, ${p[bew]||"neutral"})`:""}${p.dok?` · ${p.dok.replace("HH2027_","")} S. ${p.seite}`:""}</title></circle>`}).join("");
   return `<svg class="jzc" viewBox="0 0 ${W} ${H}" role="img" aria-label="Verlauf ${x0} bis ${x1}">${g}</svg>`;
 }
 function jugendJeEw(){ // T3 #117: Hilfen und Zuschuss Teilbudget 07 (ohne Querbudgets) je Einwohner 2016–2027

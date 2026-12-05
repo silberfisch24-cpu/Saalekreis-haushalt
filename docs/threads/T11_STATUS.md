@@ -177,3 +177,7 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - C6: Faktencheck-Kurzfassung nennt auch die 2 Aussagen ohne Äußerung des Vorberichts.
 - C8: Zinsen 1.3 nennen Höchststand 2029 (2,34) und 2030 (2,30) mit S. 767, passend zu V3.
 - C9: Links auf #stellen und #freiwillig direkt auf #kat-…~teil.
+
+## Jugendhilfe langfristig nach oben (Christian 05.12. 11:53)
+- 3.1 Ebene 1: neue Grafik grafJugendLang (Fälle und Aufwand je Fall 2016–2030, vier Hilfebereiche HzE, § 35a, § 41, § 42 als Summe der Hilfearten [R]).
+- Kurven je Hilfeart (14) von Ebene 3 nach Ebene 2.

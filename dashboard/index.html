@@ -691,9 +691,15 @@ const KAT=[
   kern:()=>`${satz1(LG("A6").kern())} ${AW.leuna.kurz()}`,
   grafiken:()=>[AW.leuna.grafiken()[1]||""],
   teile:[
-   {id:"geldgeber",titel:"Erträge nach Geldgebern",kern:()=>satzN(gfKern(gfSumme(D.produkte.map(p=>p.nr)),"des Kreises",true),2),graf:()=>[grafGeldgeber(gfSumme(D.produkte.map(p=>p.nr)),{titel:"Wer die Aufwendungen des Kreises bezahlt",quelle:`Teilergebnispläne HH 2027, Ertragskonten Zeilen 1–8 und Zeile 17 ${KZ("R")}`})],mehr:[["#lage~wzm","Haushaltslage, „Wer zahlt mit?“"]]},
-   {id:"kreisumlage",titel:"Kreisumlage und Leuna",kern:()=>`${TX("leuna","^Kreisumlage: woher die Veränderung")} ${satz1(AW.leuna.kurz())}`,graf:()=>AW.leuna.grafiken(),mehr:[["#leuna","Kreisumlage & Leuna"]]},
-   {id:"konnexitaet",titel:"Aufgaben von Bund und Land (Konnexität)",kern:()=>satzN(LG("A6").kern(),2),graf:()=>[grafKonnex()],mehr:[["#lage~A6","Haushaltslage, Abschnitt A6"]]}]},
+   {id:"geldgeber",titel:"Erträge nach Geldgebern",kern:()=>satzN(gfKern(gfSumme(D.produkte.map(p=>p.nr)),"des Kreises",true),2),graf:()=>[grafGeldgeber(gfSumme(D.produkte.map(p=>p.nr)),{titel:"Wer die Aufwendungen des Kreises bezahlt",quelle:`Teilergebnispläne HH 2027, Ertragskonten Zeilen 1–8 und Zeile 17 ${KZ("R")}`})],
+    wd:"Beträge je Geldgeber und größte Ertragskonten",weiter:()=>`<div class="ebene2"><p class="hint">Einstufung der Ertragskonten nach Geldgebern ${KZ("E")}: <a href="${BER("analysen/gegenfinanzierung/GELDGEBER_KONTEN.md")}">Liste aller Konten</a>.</p>${gfTabelle(gfSumme(D.produkte.map(p=>p.nr)))}</div>`,mehr:[]},
+   {id:"kreisumlage",titel:"Kreisumlage und Leuna",kern:()=>`${TX("leuna","^Kreisumlage: woher die Veränderung")} ${satz1(AW.leuna.kurz())}`,graf:()=>AW.leuna.grafiken(),
+    wd:"Zeitleiste, Veränderung 2026 auf 2027 und Rechenbeispiel",weiter:()=>{const h=vLeuna(); return unterBlock(abschnitteAus(h,/^Zeitleiste|^Kreisumlage: woher|^Rechenbeispiel/))
+      +ebene3("Kreisumlage je Gemeinde 2019 bis 2027 und Nachrechnung",unterBlock(abschnitteAus(h,/^Langfristreihe|^Nachrechnung/)))},
+    mehr:[[BER("analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md"),"Bericht T7 Wirkungsmodell Leuna, Kreisumlage und FAG"]]},
+   {id:"konnexitaet",titel:"Aufgaben von Bund und Land (Konnexität)",kern:()=>satzN(LG("A6").kern(),2),graf:()=>[grafKonnex()],
+    wd:"Auftragskostenpauschale, Kosten und Erstattungen je Aufgabe, Rechtslage",weiter:()=>`<div class="ebene2"><h3>Übertragene Aufgaben und Auftragskostenpauschale</h3><p>${saetze(LG("A6").kern()).slice(2).join(" ")}</p>${grafKonnexAKP()}</div>${(()=>{const kd=konnexDetails().split(/(?=<details class="spez">)/).filter(Boolean); return aufklappAuf(kd[0]||"")+ebene3("Benennung im Plan und Rechtslage",aufklappAuf(kd.slice(1).join("")))})()}`,
+    mehr:[[BER("analysen/konnexitaet/BERICHT.md"),"Bericht T12 Konnexität"],[BER("analysen/konnexitaet/RECHT.md"),"Rechtsgrundlagen"]]}]},
  {key:"kat-ausgaben",nr:3,kurz:"Ausgabenblöcke",titel:"Große Ausgabenblöcke",frage:"Wohin fließt das Geld, und was treibt den Anstieg?",
   einf:"Drei Blöcke prägen die Ausgaben und ihre Entwicklung: die Jugendhilfe, das Personal und die Investitionen.",
   kern:()=>`Am stärksten wächst die Jugendhilfe: ${AW.jugendhilfe.kurz()} Von den Investitionsmitteln wurden 2025 nur 14 % ausgezahlt ${KZ("R")}.`,
@@ -723,6 +729,11 @@ const KATK=Object.fromEntries(KAT.map(k=>[k.key,k]));
 /* Ebene 2/3: Abschnitte eines Markdown-Berichts („## n Titel“) nach Titel auswählen; Abschnitte als Unterblock (h3 statt h2) */
 const mdAbschn=(text,re)=>String(text||"").split(/^## /m).slice(1).filter(t=>re.test(t.slice(0,t.indexOf("\n")).trim().replace(/^\d+(\.\d+)?\s+/,""))).map(t=>"## "+t).join("");
 const unterBlock=html=>String(html||"").replace(/<section class="block( bericht)?"([^>]*)>/g,'<div class="ebene2$1"$2>').replace(/<\/section>/g,"</div>").replace(/<h2([ >])/g,"<h3$1").replace(/<\/h2>/g,"</h3>");
+/* Abschnitte einer bisherigen Seite (HTML) nach Überschrift übernehmen; „Weitere Details“-Aufklapper werden zu Zwischenüberschriften */
+function abschnitteAus(html,re){const t=document.createElement("template"); t.innerHTML=html;
+  return [...t.content.querySelectorAll("section.block")].filter(x=>{const h=x.querySelector(":scope > h2"); return h&&re.test(h.textContent.trim().replace(/\s+/g," "))}).map(x=>x.outerHTML).join("");}
+const aufklappAuf=html=>String(html||"").replace(/<details class="spez"><summary>Weitere Details: ([^<]*)<\/summary><div class="spez-in">/g,'<div class="ebene2"><h3>$1</h3>').replace(/<\/div><\/details>/g,"</div>");
+const ebene3=(titel,html)=>html?`<details class="spez ebene3"><summary>Rohdaten und Rohanalysen: ${esc(titel)}</summary><div class="spez-in">${html}</div></details>`:"";
 const hbT9=id=>(D.hauptbefunde?.gesamt?.hauptbefunde||[]).find(x=>x.id===id);
 function t9Ausf(id){const h=hbT9(id); return h?`<div class="ebene2 bericht"><h3>Ausführliche Kernaussage (Auswertung T9, ${esc(h.titel)})</h3><div class="bt">${md(h.kernaussage)}</div>${h.datei?`<p class="hint"><a href="${esc(BER(h.datei))}">Ganze Analyse ${esc(id)} lesen</a></p>`:""}</div>`:""}
 function grafRuecklagen(){ // T10 V1 Abschnitt 3.1 und 4: freier Teil der ordentlichen Rücklage und Sonderrücklage am Jahresende, TEUR
@@ -888,6 +899,7 @@ const TA={
     {z:/^Burg Querfurt und Kultur: Fundstellen/,t:()=>`Die größten Beträge sind Investitionen in die Burg Querfurt: 4,4 Mio. EUR 2026 und 2027 aus dem Programm KulturInvest, die zu 50 % der Bund und zu 35 % das Land bezahlen (${S27(108)}). Außerhalb der Kulturprodukte stehen vor allem Erhaltungsmaßnahmen an Gebäuden in Querfurt (${S27(98)} bis 101).`}]
 };
 function taAnwenden(){
+  if(AKT==="kat-geld"&&!TA[AKT]) TA[AKT]=[...TA.leuna];
   if(AKT==="kat-lage"&&!TA[AKT]){const fc=TA.schulden.filter(e=>/Aussage der Verwaltung/.test(e.z.source)); TA[AKT]=[...TA.lage,...TA.schulden.filter(e=>e!==fc[1])];}
   const L=TA[AKT]; if(!L) return; const app=$("#app"); if(!app) return;
   const heads=[...app.querySelectorAll("h2,h3,summary")].filter(h=>!h.closest(".muster")&&!h.closest(".ta-kern"));

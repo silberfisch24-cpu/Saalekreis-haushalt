@@ -6,7 +6,7 @@
 
 **Laufende Mittel fließen fast vollständig ab, Investitionsmittel nicht.** Bei den laufenden Auszahlungen lag das Ist 2023–2025 bei 95 % bis 100 % des Ansatzes [R] (REG_2023_JA_Jahresabschluss S. 87, REG_2024_JA_Jahresabschluss S. 93; HH2026_T1 S. 129, HH2027_T1 S. 121). Bei den Investitionen wurde seit 2019 höchstens rund die Hälfte der verfügbaren Mittel ausgezahlt, 2019–2024 im Mittel 44 % [R]. **2025 brach die Quote auf 14 % ein:** Von 83,8 Mio. EUR verfügbaren Mitteln flossen 11,8 Mio. EUR ab, 51,3 Mio. EUR wurden nach 2026 übertragen (HH2027_T1 S. 20). Der Übertrag hat sich damit gegenüber dem Vorjahr mehr als verdoppelt [R].
 
-Die Planung bleibt deutlich über dem, was tatsächlich abfließt: Im Mittel 2019–2025 wurden 17,1 Mio. EUR im Jahr investiv ausgezahlt [R]. Für 2026 stehen nach dem Nachtrag 73,5 Mio. EUR zur Verfügung (Ansatz 22,2 plus Übertrag 51,3) [R], für 2027 sind weitere 33,4 Mio. EUR angesetzt (HH2027_T1 S. 9).
+Die Planung bleibt deutlich über dem, was tatsächlich abfließt: Im Mittel 2019–2025 wurden 17,1 Mio. EUR im Jahr investiv ausgezahlt [R]. Für 2026 stehen laut Satzung 79,5 Mio. EUR zur Verfügung (Ansatz 28,2 plus Übertrag 51,3) [R]; der 1. Nachtrag 2026 senkt den Ansatz auf 22,2, verfügbar sind danach 73,5 Mio. EUR (HH2026_NT1 S. 52) [R]. Für 2027 sind weitere 33,4 Mio. EUR angesetzt (HH2027_T1 S. 9).
 
 ## 1. Zeitreihe Investitionen 2019–2027
 
@@ -21,7 +21,8 @@ Die Planung bleibt deutlich über dem, was tatsächlich abfließt: Im Mittel 201
 | 2023 | 15,0 | 28,8 | 43,7 | 20,7 | 47 % | 138 % | 22,6 | 0,5 |
 | 2024 | 23,7 | 22,6 | 46,3 | 20,6 | 45 % | 87 % | 24,1 | 1,6 |
 | 2025 | 59,7 | 24,1 | 83,8 | 11,8 | 14 % | 20 % | 51,3 | 20,8 |
-| 2026 | 28,2 | 51,3 | 79,5 | – | – | – | – | – |
+| 2026 (Satzung) | 28,2 | 51,3 | 79,5 | – | – | – | – | – |
+| 2026 nach 1. Nachtrag | 22,2 | 51,3 | 73,5 | – | – | – | – | – |
 | 2027 | 33,4 | – | – | – | – | – | – | – |
 
 Belege: Ansätze aus der Haushaltssatzung des Jahres (Vorbericht des Folgeplans), Ist und Übertrag aus dem Rückblick des übernächsten Plans: 2019: Ansatz REG_2020_HH_Plan_Textfassung S. 20, Ist REG_2021_Entwurf_HH_Plan_Textfassung S. 20, Übertrag REG_2021_Entwurf_HH_Plan_Textfassung S. 20; 2020: Ansatz REG_2021_Entwurf_HH_Plan_Textfassung S. 20, Ist raw/text/2022_plan.txt (Teilextrakt) S. 23, Übertrag raw/text/2022_plan.txt (Teilextrakt) S. 23; 2021: Ansatz raw/text/2022_plan.txt (Teilextrakt) S. 25, Ist raw/text/2023_plan.txt (Teilextrakt) S. 19, Übertrag raw/text/2023_plan.txt (Teilextrakt) S. 19; 2022: Ansatz raw/text/2023_plan.txt (Teilextrakt) S. 20, Ist REG_2024_Beschluss_HH_Plan_Kurzfassung S. 19, Übertrag REG_2024_Beschluss_HH_Plan_Kurzfassung S. 19; 2023: Ansatz REG_2024_Beschluss_HH_Plan_Kurzfassung S. 20, Ist REG_2025_Beschluss_HH_Plan_Teil_I S. 19, Übertrag REG_2025_Beschluss_HH_Plan_Teil_I S. 19; 2024: Ansatz REG_2025_Beschluss_HH_Plan_Teil_I S. 20, Ist HH2026_T1 S. 19, Übertrag HH2026_T1 S. 19; 2025: Ansatz HH2026_T1 S. 20, Ist HH2027_T1 S. 20, Übertrag HH2027_T1 S. 20; 2026: Ansatz HH2027_T1 S. 20; 2027: Ansatz HH2027_T1 S. 9; Übertrag 2018 REG_2020_HH_Plan_Textfassung S. 20.
@@ -83,7 +84,7 @@ Belege: Summe der Sachkonten 5211* und 5221* über alle Produkte; Ist 2024 und A
 | Aussage | Quelle | Zahlen | Bewertung |
 |---|---|---|---|
 | „Im Haushaltsjahr 2023 wurden … die Mitarbeiterzahl im Bauamt erhöht, so dass notwendige und seit Jahren geplante Baumaßnahmen zeitnah umgesetzt werden können.“ (Stellungnahme Bauamt, wiedergegeben vom RPA) | REG_2023_JA_Pruefbericht S. 14 | Ist 2023 20,7, 2024 20,6, 2025 11,8 Mio. EUR; Quote 2025 14 % | **nicht belegt.** Der Abfluss ist nicht gestiegen, 2025 ist er gefallen. |
-| Hochbau im Nachtrag 2026 um 11,9 Mio. EUR gesenkt; damit werde den Hinweisen des RPA Rechnung getragen, „wonach die geplanten Mittel möglichst bis zum Jahresende abfließen sollen“ | HH2026_NT1 S. 16 | Verfügbar 2026 nach Nachtrag 73,5 Mio. EUR gegen Ist im Mittel 17,1 Mio. EUR [R] | **Richtung stimmt, Umfang reicht nicht.** Auch nach dem Nachtrag ist das Verfügbare rund 4,3-mal so hoch wie der übliche Abfluss [R]. |
+| Hochbau im Nachtrag 2026 um 11,9 Mio. EUR gesenkt; damit werde den Hinweisen des RPA Rechnung getragen, „wonach die geplanten Mittel möglichst bis zum Jahresende abfließen sollen“ | HH2026_NT1 S. 16 | Verfügbar 2026 laut Satzung 79,5, nach Nachtrag 73,5 Mio. EUR gegen Ist im Mittel 17,1 Mio. EUR [R] | **Richtung stimmt, Umfang reicht nicht.** Auch nach dem Nachtrag ist das Verfügbare rund 4,3-mal so hoch wie der übliche Abfluss [R]. |
 | RPA: „Das Volumen der HE 2024 (24,1 Mio. EUR) und damit der Abarbeitungsstau ist zu hoch.“ | REG_2024_JA_Pruefbericht_RPA S. 12 | Übertrag Ende 2025: 51,3 Mio. EUR (HH2027_T1 S. 20) | **Stau hat sich verdoppelt.** Das RPA erwartet die Umsetzung erst ab der Planung 2026; Plan 2027 setzt mit 33,4 Mio. EUR erneut fast das Doppelte des üblichen Abflusses an [R]. |
 | „Des Weiteren verzögert sich der Mittelabfluss für geplante investive Maßnahmen.“ (Begründung höherer Zinserträge) | HH2026_NT1 S. 15 | – | **bestätigt.** Die Verwaltung nennt den geringen Abfluss selbst als Grund für Zinserträge. |
 

@@ -139,3 +139,9 @@ Rückmeldung Christian 10:26 (Schriften, Beschriftung, Stufe 3 beim Scrollen, Vo
 - Ebene 3 „Rohdaten und Rohanalysen“: Bilanz und Finanzrechnung (Jahresabschlüsse) sowie per ebeneKuerzen() alle Erläuterungen nach der ersten Tabelle.
 - Neue Grafik grafRuecklagen (1.4), t10Widerspruch() als gemeinsamer Baustein; Aussagen „Auf einen Blick“ in Ebene 2 aus TA.lage und TA.schulden.
 - Prüfskript erlaubt Aufklapper „Rohdaten und Rohanalysen“. Alte Seiten #lage/#schulden bleiben bis zum Abschluss aller Kategorien.
+
+## Auswertungen neu gliedern, Schritt 3: Kategorie 2 Wer zahlt? (05.12.2026)
+- 2.1 Ebene 2: Beträge je Geldgeber und größte Ertragskonten (gfTabelle), Link GELDGEBER_KONTEN.md.
+- 2.2 Ebene 2: Zeitleiste, Veränderung 2026/2027, Rechenbeispiel (aus vLeuna per abschnitteAus); Ebene 3: Langfristreihe je Gemeinde, Nachrechnung.
+- 2.3 Ebene 2: Auftragskostenpauschale mit Grafik, Kosten und Erstattungen je Aufgabe; Ebene 3: Benennung im Plan und Rechtslage.
+- Bausteine abschnitteAus(), aufklappAuf(), ebene3() für die weiteren Kategorien.

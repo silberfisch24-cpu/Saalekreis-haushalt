@@ -681,11 +681,11 @@ const KAT=[
     wd:"Finanzmittelbestand, Kassenkredite und ausführliche Kernaussage",weiter:()=>unterBlock(t10Abschnitte(mdAbschn(D.schulden?.berichte?.v1,/^Finanzmittelbestand/)))+t9Ausf("A2"),
     rl:"Bilanz und Finanzrechnung laut Jahresabschluss",roh:()=>langfristTeile().bilanz,mehr:[]},
    {id:"schulden",titel:"Kreditschulden, Tilgung und Zinsen",kern:()=>`${TX("schulden","^Tilgung$")} ${satz1(TX("schulden","^Zinsen$"))}`,graf:()=>[grafKredite()],
-    wd:"Kreditschulden, Verbindlichkeiten, Tilgung, Zinsen und Faktencheck",weiter:()=>{const T=D.schulden?.berichte||{};
-      return unterBlock(t10Abschnitte(mdAbschn(T.v1,/^Kreditschulden|^Übersicht der Verbindlichkeiten|^Faktencheck/)))+unterBlock(t10V3(mdAbschn(T.v3,/^Tilgung$|^Zinsen$|^Faktencheck/)))},
+    wd:"Kreditschulden, Verbindlichkeiten, Tilgung, Zinsen und Faktencheck Schuldendienst",weiter:()=>{const T=D.schulden?.berichte||{};
+      return unterBlock(t10Abschnitte(mdAbschn(T.v1,/^Kreditschulden|^Übersicht der Verbindlichkeiten/)))+unterBlock(t10V3(mdAbschn(T.v3,/^Tilgung$|^Zinsen$|^Faktencheck/)))},
     mehr:[[BER("analysen/verbindlichkeiten_ruecklagen/V1_VERBINDLICHKEITEN_RUECKLAGEN.md"),"Bericht T10 Verbindlichkeiten und Rücklagen"],[BER("analysen/verbindlichkeiten_ruecklagen/V3_SCHULDENDIENST_VE.md"),"Bericht T10 Schuldendienst"]]},
    {id:"ruecklagen",titel:"Rücklagen",kern:()=>`${TX("schulden","^Ordentliche Rücklage")} Die Sonderrücklage für Investitionen sinkt von 24,6 Mio. EUR Ende 2025 auf voraussichtlich 2,2 Mio. EUR Ende 2026.`,graf:()=>[grafRuecklagen()],
-    wd:"zwei Stände der ordentlichen Rücklage, Herleitung und Sonderrücklage",weiter:()=>unterBlock(t10Widerspruch())+unterBlock(t10Abschnitte(mdAbschn(D.schulden?.berichte?.v1,/^Ordentliche Rücklage|^Sonderrücklage/))),mehr:[]}]},
+    wd:"zwei Stände der ordentlichen Rücklage, Herleitung, Sonderrücklage und Faktencheck",weiter:()=>unterBlock(t10Widerspruch())+unterBlock(t10Abschnitte(mdAbschn(D.schulden?.berichte?.v1,/^Ordentliche Rücklage|^Sonderrücklage|^Faktencheck/))),mehr:[]}]},
  {key:"kat-geld",nr:2,kurz:"Wer zahlt?",titel:"Wer zahlt?",frage:"Woher kommt das Geld, und wie abhängig ist der Kreis davon?",
   einf:"Der Kreis lebt von Geld anderer: von Erstattungen und Zuweisungen für bestimmte Aufgaben, von der Kreisumlage der Gemeinden und von den Zuweisungen des Landes. Diese Kategorie zeigt, wer wie viel trägt.",
   kern:()=>`${satz1(LG("A6").kern())} ${AW.leuna.kurz()}`,
@@ -999,6 +999,11 @@ function ebeneKuerzen(){
     const rest=kids.slice(cut); if(!rest.length) return;
     const d=document.createElement("details"); d.className="spez ebene3"; d.innerHTML="<summary>Rohdaten und Rohanalysen: Erläuterungen, weitere Tabellen und Belege</summary>";
     const inn=document.createElement("div"); inn.className="spez-in"; d.append(inn); rest.forEach(x=>inn.append(x)); bt.append(d);});
+  /* Klappen „Weitere Details“ aus den bisherigen Seiten innerhalb von Ebene 2 werden zu Ebene 3 (keine Verschachtelung gleichen Namens) */
+  document.querySelectorAll("#app details.ebene2 details.spez:not(.ebene2):not(.ebene3)").forEach(d=>{ if(d.closest(".ebene3")) return;
+    const s=d.querySelector(":scope > summary"); if(!s) return; d.classList.add("ebene3");
+    s.innerHTML=s.innerHTML.replace(/^\s*Weitere Details:?\s*/,"Rohdaten und Rohanalysen: ");
+    if(!/^Rohdaten und Rohanalysen/.test(s.textContent.trim())) s.insertAdjacentText("afterbegin","Rohdaten und Rohanalysen: ");});
   /* lange Tabellen (über 30 Zeilen) gehören in Ebene 3 */
   document.querySelectorAll("#app details.ebene2 .tbl").forEach(t=>{ if(t.closest(".ebene3")||t.dataset.k) return; t.dataset.k="1";
     const n=t.querySelectorAll("tr").length-1; if(n<=30) return;

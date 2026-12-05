@@ -264,7 +264,7 @@ i.kx-gk{background:repeating-linear-gradient(45deg,var(--schlecht) 0 3px,var(--s
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-05-0130"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-05-0145"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
 let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
 const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub
@@ -1433,11 +1433,11 @@ function vGesamt(){
   +weitere([["Gesamtfinanzplan (Ein- und Auszahlungen, Investitionen, Kredite)",planTabelle(g.filter(z=>z.plan==="Finanzplan"))]]);
 }
 
-function stellenTabelle(list,{gruppiert=false}={}){
+function stellenTabelle(list,{gruppiert=false,mitBereich=false}={}){
   if(!list.length) return `<p class="hint">Keine Stellen im Teilstellenplan.</p>`;
   const cols=["Soll 2027","Soll 2026","Ist-Besetzung 2026"];
   return `<div class="tbl"><table><tr><th>Funktion</th><th>Bes./EG</th>${cols.map(c=>`<th>${c==="Ist-Besetzung 2026"?"Ist 30.06.2026":c}</th>`).join("")}<th>Beleg</th></tr>
-  ${list.map(s=>`<tr class="${s.typ!=="Detail"?"sum":""}${s.hw?" hasx":""}"><td>${esc(s.typ==="Summe"&&s.f==="Insgesamt"&&ARTN[s.art]?"Insgesamt "+ARTN[s.art]:s.f)}</td><td>${esc(s.eg||"")}</td>${cols.map(c=>`<td class="n">${s.w[c]!==undefined?s.w[c].toLocaleString("de-DE",{minimumFractionDigits:3}):""}</td>`).join("")}<td class="src">${beleg(s.dok,s.s)}</td></tr>${s.hw?nRow(6,esc(s.hw)):""}`).join("")}
+  ${list.map(s=>`<tr class="${s.typ!=="Detail"?"sum":""}${s.hw?" hasx":""}"><td>${mitBereich?`<span class="hint">${esc(s.ber)} · ${esc(ARTN[s.art]||s.art)}:</span> `:""}${esc(s.typ==="Summe"&&s.f==="Insgesamt"&&ARTN[s.art]?"Insgesamt "+ARTN[s.art]:s.f)}</td><td>${esc(s.eg||"")}</td>${cols.map(c=>`<td class="n">${s.w[c]!==undefined?s.w[c].toLocaleString("de-DE",{minimumFractionDigits:3}):""}</td>`).join("")}<td class="src">${beleg(s.dok,s.s)}</td></tr>${s.hw?nRow(6,esc(s.hw)):""}`).join("")}
   ${(()=>{ // gedruckt sind nur die Summen je Gruppe (A. Beamte, B. Arbeitnehmer); die Gesamtsumme ist gerechnet [R]
     const su=list.filter(x=>x.typ==="Summe"&&x.f==="Insgesamt"); if(new Set(su.map(x=>x.art)).size<2) return "";
     const w=c=>su.reduce((a,x)=>a+(x.w[c]||0),0);
@@ -1458,8 +1458,8 @@ function stellenKurz(o){
   const tot={}; arts.forEach(a=>cols.forEach(c=>tot[c]=(tot[c]||0)+(o[a][c]||0)));
   const f=v=>(v||0).toLocaleString("de-DE",{minimumFractionDigits:3,maximumFractionDigits:3});
   return `<div class="tbl"><table><tr><th>Stellenart</th><th>Soll 2027</th><th>Soll 2026</th><th>Ist 30.06.2026</th></tr>
-  ${arts.map(a=>`<tr><td>${a}</td>${cols.map(c=>`<td class="n">${f(o[a][c])}</td>`).join("")}</tr>`).join("")}
-  <tr class="sum"><td>Zusammen</td>${cols.map(c=>`<td class="n">${f(tot[c])}</td>`).join("")}</tr></table></div><p class="hint">Den ganzen Stellenplan des Kreises zeigt die Seite <a href="#stellenplan">Stellenplan</a>.</p>`;
+  ${arts.map(a=>`<tr><td>${esc(ARTN[a]||a)}</td>${cols.map(c=>`<td class="n">${f(o[a][c])}</td>`).join("")}</tr>`).join("")}
+  <tr class="sum"><td>Stellen zusammen</td>${cols.map(c=>`<td class="n">${f(tot[c])}</td>`).join("")}</tr></table></div><p class="hint">Den ganzen Stellenplan des Kreises zeigt die Seite <a href="#stellenplan">Stellenplan</a>.</p>`;
 }
 
 function kennzahlTabelle(list){
@@ -1701,7 +1701,7 @@ function vStellen(){
   return `${kopf("stellen",`<p>Stellen aus dem Vorbericht (Stellenplan je Haushaltsjahr) und den Teilstellenplänen; Einzelstellen stehen bei Produkten und Ämtern. Muster und Einstufungen sind ${T4}, keine Angabe des Landkreises. Ausführlich: <a href="${BER("analysen/personal/BERICHT.md")}">Bericht T4 zum Haushalt 2027</a> und <a href="${BER("analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md")}">Bericht T4 zur Zeitreihe</a>.</p>`)}
   ${fcBerichtSektion("personal")}
   <section class="block"><h2>Stellenübersicht aus dem Vorbericht 2022–2027</h2>${vbStellen()}</section>
-  <section class="block"><h2>Stellenplan Kernverwaltung (Summenzeilen)</h2>${stellenTabelle(D.stellen.filter(s=>["Kernverwaltung","Sondervermögen","Nachwuchs"].includes(s.ber)&&s.typ!=="Detail"))}</section>
+  <section class="block"><h2>Stellenplan Kernverwaltung (Summenzeilen)</h2>${stellenTabelle(D.stellen.filter(s=>["Kernverwaltung","Sondervermögen","Nachwuchs"].includes(s.ber)&&s.typ!=="Detail"),{mitBereich:true})}</section>
   ${zrGesamt()}
   ${zrLang()}
   ${wzmStellen()}

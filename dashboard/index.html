@@ -736,16 +736,30 @@ const KAT=[
     mehr:[[BER("analysen/aufgabenart/freiwillig/STECKBRIEFE.md"),"Steckbriefe T5"]]},
    {id:"reserven",titel:"Planungsreserven",kern:()=>`${satz1(LG("A3").kern())} ${LG("A5").kern()}`,graf:()=>[grafA5()],
     wd:"Ansätze gegen Ist, Treffsicherheit der Planung",weiter:()=>`<div class="ebene2"><h3>Ansätze 2027 gegenüber dem Ist 2025</h3><p>${LG("A3").kern()}</p>${LG("A3").graf()}</div>`+t9Ausf("A3")+t9Ausf("A5"),
-    rl:"Plan und Ist langfristig, wandernde Finanzplanung",roh:()=>{const L=langfristTeile(); return L.planist+L.fp},mehr:[]}]},
+    rl:"Plan und Ist langfristig",roh:()=>langfristTeile().planist,mehr:[]}]},
  {key:"kat-risiken",nr:5,kurz:"Risiken",titel:"Risiken und offene Fragen",frage:"Was ist unsicher, widersprüchlich oder ungeklärt?",
   einf:"Hier stehen Widersprüche im Plan, die Prüfung der Aussagen der Verwaltung, Fragen, die der Plan nicht beantwortet, und Annahmen, von denen viel abhängt.",
   kern:()=>`${satz1(TX("schulden","^Ungeklärter Widerspruch"))} ${satz1(TX("lage","^Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt"))} ${satz1(TX("leuna","^Wirkung auf den Kreishaushalt"))}`,
-  grafiken:()=>[],
+  grafiken:()=>[grafFaktencheck()],
   teile:[
-   {id:"widersprueche",titel:"Widersprüche im Plan",kern:()=>`${TX("schulden","^Ungeklärter Widerspruch")} ${satz1(TX("jugendhilfe","^Befunde"))}`,graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"],["#jugendhilfe","Jugendhilfe, Befunde"]]},
-   {id:"faktencheck",titel:"Aussagen der Verwaltung im Faktencheck",kern:()=>`Der Atlas prüft die Aussagen der Verwaltung im Vorbericht an den Planzahlen: zu Schulden und Rücklagen, zu Personal und Stellen und zur Jugendhilfe. Die Ergebnisse stehen jeweils bei der Teilauswertung.`,graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"],["#stellen","Personal"],["#jugendhilfe","Jugendhilfe"]]},
-   {id:"fragen",titel:"Offene Fragen an die Verwaltung",kern:()=>TX("schulden","^Offene Fragen an die Verwaltung"),graf:()=>[],mehr:[["#schulden","Schulden & Rücklagen"]]},
-   {id:"planungsrisiken",titel:"Planungsrisiken",kern:()=>`${TX("lage","^Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt")} ${satz1(TX("leuna","^Wirkung auf den Kreishaushalt"))}`,graf:()=>[grafLeunaWeg()],mehr:[["#lage","Haushaltslage"],["#leuna","Kreisumlage & Leuna"]]}]}];
+   {id:"widersprueche",titel:"Widersprüche im Plan",kern:()=>`${TX("schulden","^Ungeklärter Widerspruch")} ${satz1(TX("jugendhilfe","^Befunde"))}`,graf:()=>[],
+    wd:"Unstimmigkeiten in den Produktblättern der Jugendhilfe",weiter:()=>`<div class="ebene2"><h3>Unstimmigkeiten in den Produktblättern der Jugendhilfe</h3><p>${TX("jugendhilfe","^Befunde")}</p><p>Die Herleitung beider Werte der ordentlichen Rücklage steht unter <a href="#kat-lage~ruecklagen">1.4 Rücklagen</a>. Aussagen der Verwaltung, die den Planzahlen widersprechen, stehen unter <a href="#kat-risiken~faktencheck">5.2</a>.</p></div>`+ebene3("alle Befunde T3 mit Beleg",unterBlock(abschnitteAus(vJugend(),/^Befunde/))),
+    mehr:[[BER("analysen/jugendhilfe/BERICHT.md"),"Bericht T3 Jugendhilfe"]]},
+   {id:"faktencheck",titel:"Aussagen der Verwaltung im Faktencheck",kern:()=>fcKern(),graf:()=>[grafFaktencheck()],
+    wd:"Aussagen, die nicht belegt sind oder den Zahlen widersprechen",weiter:()=>fcKritisch(),
+    rl:"alle geprüften Aussagen mit Stufe",roh:()=>fcAlle(),mehr:[]},
+   {id:"fragen",titel:"Offene Fragen an die Verwaltung",kern:()=>TX("schulden","^Offene Fragen an die Verwaltung"),graf:()=>[],
+    wd:"Fragen zu Rücklagen und Krediten, weitere Fragen aus den Auswertungen",weiter:()=>unterBlock(t10Abschnitte(mdAbschn(D.schulden?.berichte?.v1,/^Offene Fragen an die Verwaltung/)))
+      +`<div class="ebene2"><h3>Weitere Fragen aus den Auswertungen</h3><ul>
+      <li><a href="${BER("analysen/hauptbefunde/A4_MITTELABFLUSS.md","7-offene-fragen-an-die-kämmerei")}">Mittelabfluss bei Investitionen</a>: 20,8 Mio. EUR aus 2025, die weder ausgezahlt noch übertragen wurden, und die Verteilung des Übertrags nach 2026 (Auswertung T9, A4).</li>
+      <li><a href="${BER("analysen/aufgabenart/freiwillig/MUSIKSCHULEN.md","fragen-an-die-verwaltung")}">Musikschulen</a>: Schülerzahlen, Landesförderung ab Mitte 2027 und die Zeit nach dem Auslaufen der Richtlinien (Auswertung T14).</li></ul></div>`,
+    mehr:[[BER("analysen/verbindlichkeiten_ruecklagen/V1_VERBINDLICHKEITEN_RUECKLAGEN.md"),"Bericht T10 Verbindlichkeiten und Rücklagen"]]},
+   {id:"planungsrisiken",titel:"Planungsrisiken",kern:()=>`${TX("lage","^Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt")} ${satz1(TX("leuna","^Wirkung auf den Kreishaushalt"))}`,graf:()=>[grafPlanWandern()],
+    wd:"Annahmen, von denen viel abhängt, und die Planwerte je Zieljahr",weiter:()=>`<div class="ebene2"><h3>Annahmen, von denen viel abhängt</h3><ul>
+      <li><b>Kassenkredite:</b> Ab 2028 ist das Geld auf den Konten negativ, Ende 2030 fehlen 85,1 Mio. EUR (${S27(122)}). Zinsen für die nötigen Kassenkredite sind im Plan nicht angesetzt ${KZ("R")} (Auswertung T10).</li>
+      <li><b>Jugendhilfe:</b> Für fünf Hilfeprodukte sind nach Aussage der Verwaltung keine soliden Planansätze möglich (${S27(79)}). Wie sich Fallzahlen und Kosten je Fall entwickelt haben, steht unter <a href="#kat-ausgaben~jugendhilfe">3.1</a>.</li>
+      <li><b>Gewerbesteuer in Leuna:</b> ${TX("leuna","^Wirkung auf den Kreishaushalt")} Das Rechenbeispiel steht unter <a href="#kat-geld~kreisumlage">2.2</a>.</li></ul></div>
+      <div class="ebene2">${langfristTeile().fp.replace('<h3 class="lf">','<h3>')}</div>`,mehr:[]}]}];
 const KATK=Object.fromEntries(KAT.map(k=>[k.key,k]));
 /* Ebene 2/3: Abschnitte eines Markdown-Berichts („## n Titel“) nach Titel auswählen; Abschnitte als Unterblock (h3 statt h2) */
 const mdAbschn=(text,re)=>String(text||"").split(/^## /m).slice(1).filter(t=>re.test(t.slice(0,t.indexOf("\n")).trim().replace(/^\d+(\.\d+)?\s+/,""))).map(t=>"## "+t).join("");
@@ -765,6 +779,37 @@ function grafAufgabenJahre(){ // Zuschussbedarf je Block 2025–2030, Einstufung
   return grafik({titel:"Zuschussbedarf nach Art der Aufgabe 2025 bis 2030",unter:"Mio. EUR; 2025 Ergebnis, ab 2026 Plan",jahre,
     serien:[{name:"A Fachaufgaben, Umfang gestaltbar",werte:s.a,farbe:"var(--accent)",plan:plan25},{name:"B interne Dienste, gestaltbar",werte:s.b,farbe:"var(--ist)",plan:plan25},{name:"C Pflicht ohne Spielraum",werte:s.c,farbe:"var(--muted)",plan:plan25}],
     quelle:`Teilergebnispläne Zeile 25 je Produkt, Einstufung T5 ${KZ("E")}`});}
+/* Faktencheck über alle Auswertungen mit Stufen (T4 Personal, T3 Jugendhilfe, T5 freiwillige Leistungen) */
+function fcZeilen(){const st=Object.keys(FCK), stufe=x=>st.find(k=>String(x||"").trim().startsWith(k));
+  const aus=key=>{const L=(D.faktencheck?.[key]?.uebersicht||"").split("\n"), i=L.findIndex(l=>/^\|\s*Aussage der Verwaltung/.test(l)); if(i<0) return [];
+    const e=L.findIndex((l,k)=>k>i&&!/^\|/.test(l)); return L.slice(i+2,e<0?L.length:e)
+    .map(l=>l.split("|").slice(1,-1).map(x=>x.trim())).map(c=>({aussage:c[0],seite:(c[1].match(/\d+/)||[""])[0],bew:stufe(c[2]),zusatz:c[2]}))};
+  const fw=(D.freiwillig_zusatz?.faktencheck||[]).map(f=>({aussage:f.aussage,seite:String(f.seite||""),bew:stufe(f.bewertung),zusatz:f.begruendung||""}));
+  return [{name:"Personal und Stellen",kurz:"Personal",t:"T4",z:aus("personal")},{name:"Jugendhilfe",kurz:"Jugendhilfe",t:"T3",z:aus("jugendhilfe")},{name:"Freiwillige Leistungen",kurz:"Freiwillige Leistungen",t:"T5",z:fw}].filter(b=>b.z.length);}
+function fcT10Anzahl(){const T=D.schulden?.berichte||{};
+  return ["v1","v2","v3"].reduce((n,k)=>n+(mdAbschn(T[k],/^Faktencheck/).match(/^\|(?!\s*(Aussage|-))/gm)||[]).length,0);}
+const FCF={"bestätigt":"var(--gut)","teilweise":"var(--ist)","nicht belegt":"var(--warn)","widersprüchlich":"var(--schlecht)","keine Aussage":"var(--gg-ohne)"};
+function fcKern(){const B=fcZeilen(), z=B.flatMap(b=>b.z), n=k=>z.filter(x=>x.bew===k).length;
+  return `Von ${z.length} geprüften Aussagen der Verwaltung zu Personal, Jugendhilfe und freiwilligen Leistungen bestätigen die Planzahlen ${n("bestätigt")}, ${n("teilweise")} treffen nur teilweise zu. ${n("nicht belegt")} Aussagen lassen sich aus den Planzahlen nicht nachvollziehen, ${n("widersprüchlich")} widersprechen ihnen. Zu Schulden, Rücklagen und Investitionen prüft Auswertung T10 weitere ${fcT10Anzahl()} Aussagen; sie bewertet im Text statt in Stufen.`;}
+function grafFaktencheck(){const B=fcZeilen(); if(!B.length) return ""; const st=Object.keys(FCK), mx=Math.max(...B.map(b=>b.z.length));
+  const zeile=b=>{const c=Object.fromEntries(st.map(k=>[k,b.z.filter(x=>x.bew===k).length]));
+    return `<div class="hbz" title="${esc(b.name)}: ${st.filter(k=>c[k]).map(k=>c[k]+" "+k).join(", ")}"><span class="hbl">${esc(b.kurz)} <span class="hint">(${b.t})</span></span><span class="hbb ggb"><span class="ggs">${st.map(k=>c[k]?`<i style="--c:${FCF[k]};width:${(c[k]/mx*100).toFixed(2)}%"></i>`:"").join("")}</span><b>${b.z.length}</b></span></div>`;};
+  return `<figure class="graf"><figcaption><b>Wie die Aussagen der Verwaltung der Prüfung standhalten</b><span>Anzahl geprüfter Aussagen im Vorbericht je Auswertung; Zahl: Aussagen insgesamt</span></figcaption>
+  <div class="hb">${B.map(zeile).join("")}</div><div class="legende">${st.map(k=>`<span><i style="--c:${FCF[k]}"></i>${k}</span>`).join("")}</div>
+  <p class="hint">Quelle: Faktencheck der Auswertungen T3, T4 und T5 (Vorbericht ${S27(37)} bis ${S27(81)} und Produktblätter) ${KZ("E")}</p></figure>`;}
+const fcZeile=(b,x)=>`<tr><td>${esc(b.kurz)}</td><td>${esc(x.aussage)}</td><td style="white-space:nowrap">${x.seite?S27(+x.seite):"–"}</td><td>${fcBadge(x.bew)}${x.zusatz&&x.zusatz!==x.bew?` <span class="hint">${esc(x.zusatz)}</span>`:""}</td></tr>`;
+const fcTab=(B,f)=>`<div class="tbl"><table><tr><th style="text-align:left">Bereich</th><th style="text-align:left">Aussage der Verwaltung</th><th>Beleg</th><th style="text-align:left">Bewertung</th></tr>${B.flatMap(b=>b.z.filter(f).map(x=>fcZeile(b,x))).join("")}</table></div>`;
+function fcKritisch(){const B=fcZeilen();
+  return `<div class="ebene2"><h3>Nicht belegt oder widersprüchlich</h3>${fcTab(B,x=>x.bew==="widersprüchlich"||x.bew==="nicht belegt")}
+  <p class="hint">${esc(FC_DEF)}</p>
+  <p>Die vollständigen Prüfungen stehen bei den Teilauswertungen: <a href="#kat-lage~schulden">1.3 Kreditschulden</a> und <a href="#kat-lage~ruecklagen">1.4 Rücklagen</a> (T10), <a href="#kat-ausgaben~jugendhilfe">3.1 Jugendhilfe</a>, <a href="#kat-ausgaben~personal">3.2 Personal</a>, <a href="#kat-ausgaben~investitionen">3.3 Investitionen</a> und <a href="#kat-spielraum~freiwillig">4.2 Freiwillige Leistungen</a>.</p></div>`;}
+function fcAlle(){return fcTab(fcZeilen(),()=>true);}
+function grafPlanWandern(){ // H5 Nachtschicht: ordentliches Ergebnis je Zieljahr in den Plänen 2024 bis 2027
+  const L=D.langfrist?.fp; if(!L) return ""; const R=L.filter(r=>r.pos==="Ordentliches Ergebnis"&&r.ziel>=2026&&r.ziel<=2028);
+  const jahre=[...new Set(R.flatMap(r=>r.w.map(x=>x[0])))].sort(), farbe={2026:"var(--muted)",2027:"var(--accent)",2028:"var(--schlecht)"};
+  return grafik({titel:"Geplantes Ergebnis für 2026, 2027 und 2028 in den Plänen 2024 bis 2027",unter:"Mio. EUR; waagerecht: Haushaltsplan, in dem der Wert steht; Zahlen am Ergebnis 2027",jahre,typ:"linie",labels:s=>s.name==="Ergebnis 2027",
+    serien:R.map(r=>({name:`Ergebnis ${r.ziel}`,werte:Object.fromEntries(r.w.map(x=>[x[0],x[1]])),farbe:farbe[r.ziel]})),
+    quelle:`Ergebnispläne HH 2024 bis 2027, Zeile ordentliches Ergebnis; Belege in der Tabelle unter „Weitere Details“`});}
 function grafRuecklagen(){ // T10 V1 Abschnitt 3.1 und 4: freier Teil der ordentlichen Rücklage und Sonderrücklage am Jahresende, TEUR
   const jahre=[2022,2023,2024,2025,2026], o=[31619.6,32881.4,31231.0,36485.6,19666.1], so=[14352.3,16039.9,12158.9,24638.3,2168.2], a={},b={};
   jahre.forEach((j,i)=>{a[j]=o[i]*1000;b[j]=so[i]*1000});
@@ -929,6 +974,7 @@ const TA={
 };
 function taAnwenden(){
   if(AKT==="kat-geld"&&!TA[AKT]) TA[AKT]=[...TA.leuna];
+  if(AKT==="kat-risiken"&&!TA[AKT]) TA[AKT]=[]; // Kernaussagen stehen bereits in Ebene 1
   if(AKT==="kat-spielraum"&&!TA[AKT]) TA[AKT]=[...TA.aufgaben,...TA.freiwillig,...TA.lage];
   if(AKT==="kat-ausgaben"&&!TA[AKT]){const fc=TA.schulden.filter(e=>/Aussage der Verwaltung/.test(e.z.source));
     TA[AKT]=[...TA.jugendhilfe,...TA.stellen,...TA.schulden.filter(e=>/Sondervermögen|Maßnahmen|Prüfung der These|Verpflichtungsermächtigungen/.test(e.z.source)),fc[1]].filter(Boolean);}
@@ -2811,7 +2857,7 @@ document.addEventListener("change",e=>{
 function route(){
   if(!D) return;
   const h=decodeURIComponent(location.hash.slice(1));
-  const bereich=h===""?"start":/^p-/.test(h)?"aemter":/^k-|^s-|^b-/.test(h)?"":/^a-|^querbudgets$/.test(h)?"aemter":/^t-/.test(h)?"teilhaushalte":/^lage~/.test(h)?"lage":h;
+  const bereich=h===""?"start":/^p-/.test(h)?"aemter":/^k-|^s-|^b-/.test(h)?"":/^a-|^querbudgets$/.test(h)?"aemter":/^t-/.test(h)?"teilhaushalte":/^lage~/.test(h)?"lage":/^kat-[a-z]+~/.test(h)?h.split("~")[0]:h;
   AKT=/^(p|a|t|k|s|b)-/.test(h)?"":bereich;
   navOben(h,bereich);
   let html;
@@ -2823,6 +2869,7 @@ function route(){
   else if(h==="gesamt") html=vGesamt();
   else if(h==="auswertungen") html=vAuswertungen();
   else if(KATK[h]) html=vKategorie(h);
+  else if(KATK[h.split("~")[0]]) html=vKategorie(h.split("~")[0]);
   else if(h==="lage"||/^lage~/.test(h)) html=vLage();
   else if(h==="aemter") html=vAemter();
   else if(h==="querbudgets") html=vQuerbudgets();
@@ -2858,7 +2905,7 @@ let timer;
 $("#q").addEventListener("input",e=>{clearTimeout(timer);timer=setTimeout(()=>{lastQuery=e.target.value;if(location.hash&&location.hash!=="#start"&&lastQuery.trim()){history.replaceState(null,"",location.pathname+location.search);}route();},200)});
 $("#f").addEventListener("submit",e=>{e.preventDefault();lastQuery=$("#q").value;history.replaceState(null,"",location.pathname+location.search);route();});
 window.addEventListener("hashchange",()=>{if(location.hash==="#start"){lastQuery="";$("#q").value="";}route();window.scrollTo(0,0);berichtAnker();lageAnker()});
-function lageAnker(){const a=location.hash.match(/^#lage~(A\d|wzm)$/);if(a){const e=document.getElementById(a[1]);if(e)e.scrollIntoView()}}
+function lageAnker(){const a=location.hash.match(/^#lage~(A\d|wzm)$/)||decodeURIComponent(location.hash).match(/^#kat-[a-z]+~([\w-]+)$/);if(a){const e=document.getElementById(a[0].startsWith("#kat")?"ta-"+a[1]:a[1]);if(e)e.scrollIntoView()}}
 function berichtAnker(){const a=decodeURIComponent(location.hash).match(/^#b-[^~]+~(.+)$/);if(a){const e=document.getElementById(a[1]);if(e)e.scrollIntoView()}}
 document.addEventListener("click",e=>{if(e.target.closest("[data-zurueck]")){e.preventDefault();history.back();}});
 document.querySelectorAll(".unit button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.u===U));

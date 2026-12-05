@@ -726,9 +726,17 @@ const KAT=[
   kern:()=>`${AW.aufgaben.kurz()} ${satz1(LG("A5").kern())}`,
   grafiken:()=>[grafAufgaben()],
   teile:[
-   {id:"pflicht",titel:"Pflicht und gestaltbar",kern:()=>TX("aufgaben","^Zusammenfassung"),graf:()=>[grafAufgaben()],mehr:[["#aufgaben","Pflicht/freiwillig"]]},
-   {id:"freiwillig",titel:"Freiwillige Leistungen",kern:()=>`${TX("freiwillig","^Übersicht Zuschussbedarf")} ${satz1(TX("freiwillig","^Verteilung auf die Gemeinden"))}`,graf:()=>[grafFreiwilligGruppen()],mehr:[["#freiwillig","Freiwillige Leistungen"]]},
-   {id:"reserven",titel:"Planungsreserven",kern:()=>`${satz1(LG("A3").kern())} ${LG("A5").kern()}`,graf:()=>[grafA5()],mehr:[["#lage~A3","Haushaltslage, Abschnitt A3"],["#lage~A5","Haushaltslage, Abschnitt A5"]]}]},
+   {id:"pflicht",titel:"Pflicht und gestaltbar",kern:()=>TX("aufgaben","^Zusammenfassung"),graf:()=>[grafAufgabenJahre()],
+    wd:"Zusammenfassung, die Blöcke A bis D und Wer zahlt mit?",weiter:()=>unterBlock(abschnitteAus(vAufgaben(),/^Zusammenfassung|^[ABCD] |^Wer zahlt mit/)),
+    rl:"Relevanzschwelle einstellen (E-011)",roh:()=>unterBlock(abschnitteAus(vAufgaben(),/^Weitere Details/)),mehr:[]},
+   {id:"freiwillig",titel:"Freiwillige Leistungen",kern:()=>`${TX("freiwillig","^Übersicht Zuschussbedarf")} ${satz1(TX("freiwillig","^Verteilung auf die Gemeinden"))}`,graf:()=>[grafFreiwilligGruppen()],
+    wd:"Übersicht, Gemeinden, Kosten je Nutzer, Burg Querfurt, Musikschulen, Wer zahlt mit?",weiter:()=>{const h=vFreiwillig();
+      return unterBlock(abschnitteAus(h,/^Übersicht Zuschussbedarf|^Verteilung auf die Gemeinden|^Kosten je Nutzer|^Burg Querfurt und Museen|^Musikschulen|^Wer zahlt mit/))
+        +ebene3("die sechs Gruppen im Einzelnen, Leistungen für die Gemeinden über mehrere Jahre, Fundstellen zur Burg Querfurt",unterBlock(abschnitteAus(h,/^[1-6] |^Leistungen an und für die Gemeinden|^Burg Querfurt und Kultur/)))},
+    mehr:[[BER("analysen/aufgabenart/freiwillig/STECKBRIEFE.md"),"Steckbriefe T5"]]},
+   {id:"reserven",titel:"Planungsreserven",kern:()=>`${satz1(LG("A3").kern())} ${LG("A5").kern()}`,graf:()=>[grafA5()],
+    wd:"Ansätze gegen Ist, Treffsicherheit der Planung",weiter:()=>`<div class="ebene2"><h3>Ansätze 2027 gegenüber dem Ist 2025</h3><p>${LG("A3").kern()}</p>${LG("A3").graf()}</div>`+t9Ausf("A3")+t9Ausf("A5"),
+    rl:"Plan und Ist langfristig, wandernde Finanzplanung",roh:()=>{const L=langfristTeile(); return L.planist+L.fp},mehr:[]}]},
  {key:"kat-risiken",nr:5,kurz:"Risiken",titel:"Risiken und offene Fragen",frage:"Was ist unsicher, widersprüchlich oder ungeklärt?",
   einf:"Hier stehen Widersprüche im Plan, die Prüfung der Aussagen der Verwaltung, Fragen, die der Plan nicht beantwortet, und Annahmen, von denen viel abhängt.",
   kern:()=>`${satz1(TX("schulden","^Ungeklärter Widerspruch"))} ${satz1(TX("lage","^Wie sich die Planung für ein Jahr von Plan zu Plan verschiebt"))} ${satz1(TX("leuna","^Wirkung auf den Kreishaushalt"))}`,
@@ -749,6 +757,14 @@ const aufklappAuf=html=>String(html||"").replace(/<details class="spez"><summary
 const ebene3=(titel,html)=>html?`<details class="spez ebene3"><summary>Rohdaten und Rohanalysen: ${esc(titel)}</summary><div class="spez-in">${html}</div></details>`:"";
 const hbT9=id=>(D.hauptbefunde?.gesamt?.hauptbefunde||[]).find(x=>x.id===id);
 function t9Ausf(id){const h=hbT9(id); return h?`<div class="ebene2 bericht"><h3>Ausführliche Kernaussage (Auswertung T9, ${esc(h.titel)})</h3><div class="bt">${md(h.kernaussage)}</div>${h.datei?`<p class="hint"><a href="${esc(BER(h.datei))}">Ganze Analyse ${esc(id)} lesen</a></p>`:""}</div>`:""}
+function grafAufgabenJahre(){ // Zuschussbedarf je Block 2025–2030, Einstufung T5 (Summen wie grafAufgaben)
+  if(!D.aufgaben?.length) return ""; const jahre=[2025,2026,2027,2028,2029,2030], s={a:{},b:{},c:{}};
+  D.aufgaben.filter(x=>x.eb==="produkt").forEach(x=>{const e=produktErgebnis(x.key).erg; if(!e) return;
+    const k=x.block.startsWith("A")?"a":x.block.startsWith("B")?"b":x.block.startsWith("C")?"c":null; if(!k) return;
+    jahre.forEach(j=>{const v=e.w[j]; if(v!=null) s[k][j]=(s[k][j]||0)-v;});});
+  return grafik({titel:"Zuschussbedarf nach Art der Aufgabe 2025 bis 2030",unter:"Mio. EUR; 2025 Ergebnis, ab 2026 Plan",jahre,
+    serien:[{name:"A Fachaufgaben, Umfang gestaltbar",werte:s.a,farbe:"var(--accent)",plan:plan25},{name:"B interne Dienste, gestaltbar",werte:s.b,farbe:"var(--ist)",plan:plan25},{name:"C Pflicht ohne Spielraum",werte:s.c,farbe:"var(--muted)",plan:plan25}],
+    quelle:`Teilergebnispläne Zeile 25 je Produkt, Einstufung T5 ${KZ("E")}`});}
 function grafRuecklagen(){ // T10 V1 Abschnitt 3.1 und 4: freier Teil der ordentlichen Rücklage und Sonderrücklage am Jahresende, TEUR
   const jahre=[2022,2023,2024,2025,2026], o=[31619.6,32881.4,31231.0,36485.6,19666.1], so=[14352.3,16039.9,12158.9,24638.3,2168.2], a={},b={};
   jahre.forEach((j,i)=>{a[j]=o[i]*1000;b[j]=so[i]*1000});
@@ -913,6 +929,7 @@ const TA={
 };
 function taAnwenden(){
   if(AKT==="kat-geld"&&!TA[AKT]) TA[AKT]=[...TA.leuna];
+  if(AKT==="kat-spielraum"&&!TA[AKT]) TA[AKT]=[...TA.aufgaben,...TA.freiwillig,...TA.lage];
   if(AKT==="kat-ausgaben"&&!TA[AKT]){const fc=TA.schulden.filter(e=>/Aussage der Verwaltung/.test(e.z.source));
     TA[AKT]=[...TA.jugendhilfe,...TA.stellen,...TA.schulden.filter(e=>/Sondervermögen|Maßnahmen|Prüfung der These|Verpflichtungsermächtigungen/.test(e.z.source)),fc[1]].filter(Boolean);}
   if(AKT==="kat-lage"&&!TA[AKT]){const fc=TA.schulden.filter(e=>/Aussage der Verwaltung/.test(e.z.source)); TA[AKT]=[...TA.lage,...TA.schulden.filter(e=>e!==fc[1])];}

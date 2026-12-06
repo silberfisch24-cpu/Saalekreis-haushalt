@@ -160,6 +160,13 @@ nav.quick{padding-block:0 4px}
 .ta-kern p{margin:0;max-width:90ch}
 .ta-kern figure.graf{margin-top:10px}
 .m-graf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.gem2{display:flex;flex-direction:column;gap:2px}.gemhb .hbb i{height:9px}.gemhb .hbz{font-size:13px}
+.inhalt{margin:0 0 14px;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}.inhalt>summary{font-weight:600;cursor:pointer}
+.inhalt ol{margin:8px 0 0;padding-left:0;list-style:none;columns:2 320px;column-gap:28px}.inhalt li.t{break-inside:avoid;margin:0 0 8px}.inhalt li.t>a{font-weight:600}
+.inhalt ul{margin:2px 0 0;padding-left:14px;font-size:13px;list-style:none}.inhalt ul li{margin:1px 0}.inhalt .e3{color:var(--muted)}.inhalt .e3 a{color:inherit;text-decoration:underline dotted}
+.inhalt .lv{font-size:10.5px;border:1px solid var(--line);border-radius:3px;padding:0 3px;margin-right:4px;color:var(--muted)}
+.reg-buchst{display:flex;flex-wrap:wrap;gap:4px 8px;margin:6px 0 12px}.reg h3{margin:14px 0 4px}.reg ul{list-style:none;padding:0;margin:0;columns:2 360px;column-gap:28px}.reg li{break-inside:avoid;margin:2px 0;font-size:13.5px}.reg li .hint{font-size:12px}
+.ziel-hl{outline:3px solid var(--mark);outline-offset:3px;border-radius:4px}
 .m-graf figure.jhlang{grid-column:1/-1}.jhlang .jzgrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
 figure.graf{margin:8px 0 4px;min-width:0}figure.graf figcaption{display:flex;flex-direction:column;margin-bottom:4px}
 figure.graf figcaption b{font-family:var(--f-head);font-weight:600;font-size:15px}figure.graf figcaption span{font-size:12.5px;color:var(--muted)}
@@ -707,7 +714,9 @@ const KAT=[
     mehr:[[BER("analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md"),"Bericht T7 Wirkungsmodell Leuna, Kreisumlage und FAG"]]},
    {id:"konnexitaet",titel:"Aufgaben von Bund und Land (Konnexität)",kern:()=>satzN(LG("A6").kern(),2),graf:()=>[grafKonnex()],
     wd:"Auftragskostenpauschale, Kosten und Erstattungen je Aufgabe, Rechtslage",weiter:()=>`<div class="ebene2"><h3>Übertragene Aufgaben und Auftragskostenpauschale</h3><p>${saetze(LG("A6").kern()).slice(2).join(" ")}</p>${grafKonnexAKP()}</div>${(()=>{const kd=konnexDetails().split(/(?=<details class="spez">)/).filter(Boolean); return aufklappAuf(kd[0]||"")+ebene3("Benennung im Plan und Rechtslage",aufklappAuf(kd.slice(1).join("")))})()}`,
-    mehr:[[BER("analysen/konnexitaet/BERICHT.md"),"Bericht T12 Konnexität"],[BER("analysen/konnexitaet/RECHT.md"),"Rechtsgrundlagen"]]}]},
+    mehr:[[BER("analysen/konnexitaet/BERICHT.md"),"Bericht T12 Konnexität"],[BER("analysen/konnexitaet/RECHT.md"),"Rechtsgrundlagen"]]},
+   {id:"gemeinden",titel:"Gemeinden im Überblick",kern:()=>gemKern(),graf:()=>[grafGemeinden()],
+    wd:"wo die Zahlen je Gemeinde ausführlich stehen",weiter:()=>gemWegweiser(),mehr:[]}]},
  {key:"kat-ausgaben",nr:3,kurz:"Ausgabenblöcke",titel:"Große Ausgabenblöcke",frage:"Wohin fließt das Geld, und was treibt den Anstieg?",
   einf:"Drei Blöcke prägen die Ausgaben und ihre Entwicklung: die Jugendhilfe, das Personal und die Investitionen.",
   kern:()=>`Am stärksten wächst die Jugendhilfe: ${AW.jugendhilfe.kurz()} Von den Investitionsmitteln wurden 2025 nur 14 % ausgezahlt ${KZ("R")}.`,
@@ -818,6 +827,26 @@ function grafPlanWandern(){ // H5 Nachtschicht: ordentliches Ergebnis je Zieljah
   return grafik({titel:"Geplantes Ergebnis für 2026, 2027 und 2028 in den Plänen 2024 bis 2027",unter:"Mio. EUR; waagerecht: Haushaltsplan, in dem der Wert steht; Zahlen am Ergebnis 2027",jahre,typ:"linie",labels:s=>s.name==="Ergebnis 2027",
     serien:R.map(r=>({name:`Ergebnis ${r.ziel}`,werte:Object.fromEntries(r.w.map(x=>[x[0],x[1]])),farbe:farbe[r.ziel]})),
     quelle:`Ergebnispläne HH 2024 bis 2027, Zeile ordentliches Ergebnis; Belege in der Tabelle unter „Weitere Details“`});}
+/* 2.4 Kreis und Gemeinden: Kreisumlage je Einwohner (T5-Verteilung, Anl. 3 S. 3) und Maßnahmen mit Ortsangabe (Anlagen 1–4) je Einwohner 2027 */
+function gemDaten(){const V=D.freiwillig_zusatz?.verteilung?.gemeinden||[]; const G=V.filter(v=>v.planjahr===2027);
+  const vorOrt={}; D.anlagen.filter(a=>a.ort&&a.typ==="Detail"&&richtung(a)==="Aufwand/Auszahlung"&&a.w[2027]!=null&&a.ort.g!=="offen"&&!a.ort.g.includes(";")).forEach(a=>vorOrt[a.ort.g]=(vorOrt[a.ort.g]||0)+a.w[2027]);
+  return G.map(g=>({g:g.gemeinde,ew:g.einwohner,ku:g.kreisumlage_eur,kuew:g.kreisumlage_eur/g.einwohner,ort:vorOrt[g.gemeinde]||0,ortew:(vorOrt[g.gemeinde]||0)/g.einwohner,fw:g.freiwillig_standort_eur})).sort((a,b)=>b.kuew-a.kuew);}
+function gemKern(){const G=gemDaten(); if(!G.length) return ""; const ku=G.reduce((t,g)=>t+g.ku,0), ort=G.reduce((t,g)=>t+g.ort,0), lo=G[G.length-1], hi=G[0];
+  const eur=v=>Math.round(v).toLocaleString("de-DE")+" EUR";
+  return `Die ${G.length} Gemeinden zahlen 2027 zusammen ${mio(ku)} Mio. EUR Kreisumlage, je Einwohner zwischen ${eur(lo.kuew)} in ${esc(lo.g)} und ${eur(hi.kuew)} in ${esc(hi.g)} ${KZ("R")}. Für Maßnahmen mit Ortsangabe in den Anlagen plant der Kreis 2027 in den Gemeinden ${mio(ort)} Mio. EUR ${KZ("R")}. Ausführlich stehen die Zahlen bei der Kreisumlage (2.2), den freiwilligen Leistungen (4.2) und im Nachschlagewerk unter „Gemeinden“.`;}
+function grafGemeinden(){const G=gemDaten(); if(!G.length) return ""; const mx=Math.max(...G.map(g=>Math.max(g.kuew,g.ortew)));
+  const e0=v=>Math.round(v).toLocaleString("de-DE"), bar=(v,c)=>`<i style="width:${(v/mx*100).toFixed(1)}%;--c:${c}"></i><b>${e0(v)}</b>`;
+  return `<figure class="graf"><figcaption><b>Kreisumlage und Maßnahmen vor Ort je Einwohner 2027</b><span>EUR je Einwohner; oben: Kreisumlage der Gemeinde, unten: Maßnahmen des Kreises mit Ortsangabe in der Gemeinde (Aufwand und Auszahlung, Anlagen 1–4). Sortiert nach Kreisumlage je Einwohner; ohne Wertung.</span></figcaption>
+  <div class="hb gemhb">${G.map(g=>`<div class="hbz" title="${esc(g.g)}: ${e0(g.ew)} Einwohner, Kreisumlage ${mio(g.ku)} Mio. EUR, Maßnahmen vor Ort ${mio(g.ort)} Mio. EUR"><span class="hbl"><a href="#orte">${esc(g.g)}</a></span><span class="gem2"><span class="hbb">${bar(g.kuew,"var(--muted)")}</span><span class="hbb">${bar(g.ortew,"var(--accent)")}</span></span></div>`).join("")}</div>
+  <div class="legende"><span><i style="--c:var(--muted)"></i>Kreisumlage je Einwohner</span><span><i style="--c:var(--accent)"></i>Maßnahmen vor Ort je Einwohner</span></div>
+  <p class="hint">Quelle: Kreisumlage je Gemeinde ${beleg("HH2027_ANL3",3)}, Einwohner ${S27(7)}; Maßnahmen: Einzelzeilen der Anlagen 1–4 mit Ortsangabe (E-010), ohne Maßnahmen für mehrere Gemeinden ${KZ("R")}</p></figure>`;}
+function gemWegweiser(){const L=(h,t,w)=>`<li><a href="${h}">${t}</a>: ${w}</li>`;
+  return `<div class="ebene2"><h3>Wo die Zahlen je Gemeinde ausführlich stehen</h3><p>Damit nichts doppelt steht, fasst 2.4 nur zusammen. Die Einzelheiten stehen an diesen Stellen:</p><ul>
+  ${L("#kat-geld~kreisumlage~langfristreihe-20192027-leuna-und-die-übrigen-19-gemeinden","Kreisumlage je Gemeinde 2019 bis 2027","Beträge, je Einwohner und Auffälligkeiten je Gemeinde (2.2, Rohdaten)")}
+  ${L("#kat-geld~kreisumlage~rechenbeispiel","Rechenbeispiel Gewerbesteuer Leuna","was mehr oder weniger Gewerbesteuer in Leuna für Kreis und Gemeinden bedeutet (2.2)")}
+  ${L("#kat-spielraum~freiwillig~verteilung-auf-die-gemeinden","Freiwillige Leistungen je Gemeinde","was am Standort ankommt, Mischnutzung und Anteile je Einwohner (4.2)")}
+  ${L("#kat-spielraum~freiwillig~leistungen-an-und-für-die-gemeinden-über-mehrere-jahre","Leistungen für die Gemeinden über mehrere Jahre","Zeitreihe je Gemeinde (4.2, Rohdaten)")}
+  ${L("#orte","Maßnahmen nach Gemeinden","jede Einzelzeile der Anlagen mit Ort, wählbar nach Jahr und Richtung (Nachschlagewerk)")}</ul></div>`;}
 function grafRuecklagen(){ // T10 V1 Abschnitt 3.1 und 4: freier Teil der ordentlichen Rücklage und Sonderrücklage am Jahresende, TEUR
   const jahre=[2022,2023,2024,2025,2026], o=[31619.6,32881.4,31231.0,36485.6,19666.1], so=[14352.3,16039.9,12158.9,24638.3,2168.2], a={},b={};
   jahre.forEach((j,i)=>{a[j]=o[i]*1000;b[j]=so[i]*1000});
@@ -841,6 +870,44 @@ function vKategorie(key){const k=KATK[key], kg=k.grafiken().filter(Boolean).slic
     ${kg.length?`<div class="m-graf">${kg.join("")}</div>`:""}
     <p class="hint">Darunter folgen die Teilauswertungen, jeweils mit dem Wichtigsten auf einen Blick. Kennzeichen: Fakt ohne Zusatz · ${KZ("R")} Rechnung · ${KZ("E")} Einstufung · ${KZ("M")} Modellrechnung · ${KZ("KI")} Einschätzung der KI.</p>
   </section>${k.teile.map((t,i)=>katTeil(k,t,i,kg)).join("")}${katMethodik(k)}`;}
+/* Stichworte einer Kategorie: Überschriften der Ebenen 2 und 3 und Grafiktitel, je Teilauswertung (Inhaltsverzeichnis und Register) */
+const zielSlug=t=>fwSlug(String(t).replace(/\s+/g," ").trim()).slice(0,70);
+const GENERISCH=/^Rohdaten und Rohanalysen: (Erläuterungen, weitere Tabellen und Belege|Tabelle mit \d+ Zeilen)$|^Weitere Details/;
+function stichText(el){const c=el.cloneNode(true); c.querySelectorAll(".badge,.hint,button,.fcbadge").forEach(x=>x.remove()); return c.textContent.replace(/\s+/g," ").trim();}
+function katStichworte(root,key){const out=[];
+  root.querySelectorAll("section.kteil").forEach(sec=>{const teil=sec.id.replace(/^ta-/,""), tt=sec.querySelector(":scope > h2")?.textContent.trim()||"";
+    sec.querySelectorAll("h3, details.ebene3 > summary, figure figcaption > b").forEach(h=>{let t=stichText(h); if(!t||GENERISCH.test(t)||/^(Auf einen Blick|Worum es geht)/.test(t)) return;
+      const ebene=h.closest("details.ebene3")?3:h.closest("details.ebene2")?2:1, art=h.tagName==="B"?"Grafik":h.tagName==="SUMMARY"?"Rohdaten":"Abschnitt";
+      const anzeige=t.replace(/^Rohdaten und Rohanalysen: /,"");
+      out.push({t:anzeige,ebene,art,teil,tt,href:`#${key}~${teil}~${zielSlug(t)}`});});});
+  return out;}
+function katInhalt(){const app=$("#app"), m=app?.querySelector("section.muster"); if(!m||app.querySelector(".inhalt")) return;
+  const S=katStichworte(app,AKT), k=KATK[AKT];
+  const li=k.teile.map((t,i)=>{const e=S.filter(x=>x.teil===t.id&&x.ebene>1&&x.art!=="Grafik").filter((x,j,a)=>a.findIndex(y=>y.t===x.t)===j);
+    return `<li class="t"><a href="#${AKT}~${t.id}">${k.nr}.${i+1} ${esc(t.titel)}</a>${e.length?`<ul>${e.map(x=>`<li class="${x.ebene===3?"e3":""}"><span class="lv">${x.ebene===3?"Rohdaten":"Details"}</span><a href="${x.href}">${esc(x.t)}</a></li>`).join("")}</ul>`:""}</li>`}).join("");
+  m.insertAdjacentHTML("afterend",`<details class="inhalt" open><summary>Inhalt dieser Kategorie, auch Eingeklapptes</summary><ol>${li}</ol><p class="hint">Ein Klick öffnet die Stelle, auch wenn sie unter „Weitere Details“ oder „Rohdaten“ eingeklappt ist. Alle Stichworte aller Kategorien: <a href="#register">Stichwortregister</a>.</p></details>`);}
+function zuZiel(teil,ziel){const sec=document.getElementById("ta-"+teil); if(!sec) return; let el=sec;
+  if(ziel){el=[...sec.querySelectorAll("h3, details > summary, figure figcaption > b")].find(h=>zielSlug(stichText(h)).startsWith(ziel))||sec;}
+  for(let d=el.closest("details");d;d=d.parentElement?.closest("details")) d.open=true;
+  if(el.tagName==="SUMMARY") el.parentElement.open=true;
+  const z=el.tagName==="B"?el.closest("figure"):el; z.style.scrollMarginTop=(kopfHoehe()+12)+"px"; z.scrollIntoView({block:"start"});
+  if(ziel){z.classList.add("ziel-hl"); setTimeout(()=>z.classList.remove("ziel-hl"),2500);}}
+/* Stichwortregister über alle Kategorien */
+let REG=null;
+function vRegister(){
+  if(!REG){const t=document.createElement("div"); REG=[]; KAT.forEach(k=>{t.innerHTML=vKategorie(k.key); REG.push(...katStichworte(t,k.key).map(x=>({...x,k})));});
+    [["Maßnahmen nach Gemeinden","#orte"],["Stellenplan","#stellenplan"],["Teilhaushalte","#teilhaushalte"],["Ämter","#aemter"],["Querbudgets","#querbudgets"],["Jahresvergleich 2026 und Vorjahre","#jahre"],["Änderungen zum Entwurf","#aenderungen"],["Gesamtergebnis- und Gesamtfinanzplan","#gesamt"]]
+      .forEach(([t,h])=>REG.push({t,href:h,nach:true}));
+    REG=REG.filter((x,i,a)=>a.findIndex(y=>y.t===x.t&&y.href===x.href)===i).sort((a,b)=>a.t.localeCompare(b.t,"de"));}
+  const bu=[...new Set(REG.map(x=>x.t[0].toUpperCase()))];
+  const ort=x=>x.nach?"Nachschlagewerk":`${x.k.nr}.${x.k.teile.findIndex(t=>t.id===x.teil)+1} ${esc(x.k.teile.find(t=>t.id===x.teil)?.titel||"")}${x.ebene>1?`, ${x.ebene===3?"Rohdaten":"Weitere Details"}`:""}${x.art==="Grafik"?", Grafik":""}`;
+  return `<div><p class="eyebrow">Auswertungen</p><h1>Stichwortregister</h1><p class="einf">Alle Abschnitte, Rohdaten und Grafiken der fünf Kategorien von A bis Z, auch was eingeklappt ist. Ein Klick öffnet die Stelle. Oben im Suchfeld lässt sich zusätzlich der ganze Haushalt durchsuchen.</p></div>
+  <section class="block reg"><label style="font-size:13.5px">Filtern <input type="search" data-reg placeholder="z. B. Gemeinde, Zinsen, Kita" style="margin-left:6px;padding:4px 8px;min-width:240px"></label>
+  <p class="reg-buchst">${bu.map(b=>`<a href="#register" onclick="zuAbschnitt('reg-${b}');return false">${b}</a>`).join("")}</p>
+  ${bu.map(b=>`<h3 id="reg-${b}">${b}</h3><ul>${REG.filter(x=>x.t[0].toUpperCase()===b).map(x=>`<li data-t="${esc(x.t.toLowerCase())}"><a href="${x.href}">${esc(x.t)}</a> <span class="hint">${ort(x)}</span></li>`).join("")}</ul>`).join("")}</section>`;}
+document.addEventListener("input",e=>{if(!e.target.matches("[data-reg]")) return; const q=e.target.value.toLowerCase().trim();
+  document.querySelectorAll(".reg li").forEach(li=>li.hidden=!!q&&!li.dataset.t.includes(q));
+  document.querySelectorAll(".reg h3").forEach(h=>{const ul=h.nextElementSibling; h.hidden=ul&&![...ul.children].some(li=>!li.hidden);});});
 /* Methodik und Kennzeichen der bisherigen Auswertungsseiten, je Kategorie in Ebene 3 */
 const METH_QUELLE={lage:()=>vLage(),schulden:()=>vSchulden(),leuna:()=>vLeuna(),stellen:()=>vStellen(),jugendhilfe:()=>vJugend(),aufgaben:()=>vAufgaben(),freiwillig:()=>vFreiwillig()};
 const METH_KAT={"kat-risiken":["schulden","jugendhilfe","stellen","freiwillig"]};
@@ -1029,7 +1096,7 @@ function ebeneKuerzen(){
 }
 function musterAnwenden(){
   const app=$("#app"); if(!app) return;
-  if(KATK[AKT]) ebeneKuerzen();
+  if(KATK[AKT]){ebeneKuerzen(); katInhalt();}
   if(SEITE[AKT]&&!app.querySelector(".m-einf")){const k=app.querySelector(":scope > div:first-child");if(k&&!k.querySelector(".einf"))k.insertAdjacentHTML("beforeend",`<p class="einf">${SEITE[AKT]}</p>`);}
   const A=AW[AKT]; if(!A||AKT==="lage") return taAnwenden();
   app.querySelectorAll("section.block").forEach(sec=>{
@@ -1165,7 +1232,7 @@ function grafProdukteVeraenderung(prods,quelle,zb=true){
    A Unterseiten (Teilhaushalte, Ämter nach Teilhaushalt, Querbudgets), B Sprungleiste zu den Abschnitten langer Seiten.
    Auf dem Handy wird Stufe 3 zur Auswahlliste. Einträge höchstens zwei Wörter, voller Titel im Tooltip. */
 const NAV2={hh:[["start","Übersicht"],["gesamt","Gesamtplan"],["teilhaushalte","Teilhaushalte"],["aemter","Ämter"],["stellenplan","Stellenplan"],["orte","Gemeinden"],["jahre","Jahresvergleich"],["aenderungen","Änderungen zum Entwurf"]],
-  aw:[["auswertungen","Überblick"],["kat-lage","1 Haushaltslage"],["kat-geld","2 Wer zahlt?"],["kat-ausgaben","3 Ausgabenblöcke"],["kat-spielraum","4 Spielräume"],["kat-risiken","5 Risiken"]],
+  aw:[["auswertungen","Überblick"],["kat-lage","1 Haushaltslage"],["kat-geld","2 Wer zahlt?"],["kat-ausgaben","3 Ausgabenblöcke"],["kat-spielraum","4 Spielräume"],["kat-risiken","5 Risiken"],["register","Register A–Z"]],
   hi:[["hilfe","So nutzt du den Atlas"],["hilfe-farben","Farben und Vorzeichen"],["hilfe-begriffe","Begriffe"],["hilfe-quellen","Quellen und Stand"],["pruefung","Datenprüfung"]]};
 /* ---------- T11: Baustein „Wer zahlt mit?“ (Gegenfinanzierung; Christian, 04.12.2026 11:08: „Baue die Gegenfinanzierung
    basierend auf dem Wissen aus HH 27 ein“) ----------
@@ -2918,6 +2985,7 @@ function route(){
   else if(s) html=vSeite(+s[1],+s[2]);
   else if(h==="gesamt") html=vGesamt();
   else if(h==="auswertungen") html=vAuswertungen();
+  else if(h==="register") html=vRegister();
   else if(KATK[h]) html=vKategorie(h);
   else if(KATK[h.split("~")[0]]) html=vKategorie(h.split("~")[0]);
   else if(h==="lage"||/^lage~/.test(h)) html=vLage();
@@ -2955,7 +3023,8 @@ let timer;
 $("#q").addEventListener("input",e=>{clearTimeout(timer);timer=setTimeout(()=>{lastQuery=e.target.value;if(location.hash&&location.hash!=="#start"&&lastQuery.trim()){history.replaceState(null,"",location.pathname+location.search);}route();},200)});
 $("#f").addEventListener("submit",e=>{e.preventDefault();lastQuery=$("#q").value;history.replaceState(null,"",location.pathname+location.search);route();});
 window.addEventListener("hashchange",()=>{if(location.hash==="#start"){lastQuery="";$("#q").value="";}route();window.scrollTo(0,0);berichtAnker();lageAnker()});
-function lageAnker(){const a=location.hash.match(/^#lage~(A\d|wzm)$/)||decodeURIComponent(location.hash).match(/^#kat-[a-z]+~([\w-]+)$/);if(a){const e=document.getElementById(a[0].startsWith("#kat")?"ta-"+a[1]:a[1]);if(e)e.scrollIntoView()}}
+function lageAnker(){const k=decodeURIComponent(location.hash).match(/^#kat-[a-z]+~([\w-]+)(?:~(.+))?$/); if(k) return setTimeout(()=>zuZiel(k[1],k[2]),60);
+  const a=location.hash.match(/^#lage~(A\d|wzm)$/);if(a){const e=document.getElementById(a[1]);if(e)e.scrollIntoView()}}
 function berichtAnker(){const a=decodeURIComponent(location.hash).match(/^#b-[^~]+~(.+)$/);if(a){const e=document.getElementById(a[1]);if(e)e.scrollIntoView()}}
 document.addEventListener("click",e=>{if(e.target.closest("[data-zurueck]")){e.preventDefault();history.back();}});
 document.querySelectorAll(".unit button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.u===U));

@@ -6,8 +6,8 @@ Stand 06.12.2026 · Quelle HH2027_T1 (Beschlussvorlage BV 062/2026) · Skript `s
 
 Die Gemeindeansicht zeigte bisher nur Zuschüsse und die Anlagen 2 bis 4. Was der Kreis selbst am Ort betreibt, fehlte,
 zum Beispiel die Burg Querfurt (Zuschussbedarf 2027 1,72 Mio. €, S. 504). Jetzt ist jedes der 147 Produkte genau einmal
-eingestuft: 35 haben einen Standort in einer Gemeinde, eines liegt außerhalb (Musikschule Halle), bei 3 Schulen nennt
-der Plan den Standort nicht, und 108 Produkte wirken kreisweit. Die Summe aller Produkte stimmt in jedem Jahr von 2025
+eingestuft: 38 haben einen Standort in einer Gemeinde, eines liegt außerhalb (Musikschule Halle), und 108 Produkte
+wirken kreisweit. Die Summe aller Produkte stimmt in jedem Jahr von 2025
 bis 2030 mit den Zeilen 9, 13, 16 und 17 des Gesamtergebnisplans überein, der Rest ist 0 (S. 120).
 
 ## Was als „laufender Betrieb“ zählt
@@ -25,9 +25,8 @@ Zuschussbedarf laut Plan (Z. 25).
 
 | Einstufung | Produkte | Betrieb 2027 |
 |---|---:|---:|
-| Gemeinde (Standort laut Plan) | 35 | 18,16 Mio. € |
+| Gemeinde (Standort laut Plan) | 38 | 19,09 Mio. € |
 | außerhalb (Musikschule „Carl Loewe“ Halle) | 1 | 1,07 Mio. € |
-| offen (Standort nicht im Plan) | 3 | 0,93 Mio. € |
 | kreisweit (ohne festen Standort) | 108 | 254,96 Mio. € |
 | zusammen | 147 | 275,13 Mio. € |
 
@@ -39,9 +38,10 @@ einen Betrieb von 1,55 Mio. €. Der Zuschussbedarf nach Erträgen und interner 
 - **Standort:** aus der Ortszuordnung der Datenbank (E-010, Produktstandort aus Produktname bzw. Anlagenzeilen).
   Ergänzt sind das Kreisbauernmuseum (Querfurt, Zuordnung T5, S. 505), die Musikschule Halle (außerhalb, S. 516) und
   die GB-Schule Merseburg/Mücheln (zwei Standorte laut Name, nicht aufgeteilt, S. 447).
-- **offen:** Für die Sekundarschulen „An der Doppelkapelle“ (S. 399) und „An der Weinstraße“ (S. 402) sowie die
-  Gemeinschaftsschule „J. G. Borlach“ (S. 425) nennt der Plan keinen Ort. Es gibt keine Schätzung. Kennt jemand den
-  Standort, genügt ein Eintrag in `einstufung.csv`.
+- **Drei Schulen ohne Ort im HH 2027:** Die Anlage 2 des HH 2026 nennt ihn. Die Sekundarschule „An der Doppelkapelle“
+  liegt in Landsberg (HH2026_T1 S. 100), die Sekundarschule „An der Weinstraße“ in Höhnstedt, Ortsteil von Salzatal
+  (S. 101), und die Gemeinschaftsschule „J. G. Borlach“ in Bad Dürrenberg (S. 103). HH 2025 (S. 95, 96, 98) und
+  HH 2020/2021 nennen dieselben Orte.
 - **kreisweit:** Verwaltung, Soziales, Jugendhilfe, Schülerbeförderung, Kreisstraßen-Betrieb u. a. Die
   Kreisstraßen-Maßnahmen mit Ort stehen einzeln in Anlage 2 und 3.
 

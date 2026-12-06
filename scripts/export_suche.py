@@ -118,6 +118,18 @@ def transfer_orte():
     return out
 
 
+def einrichtungen():
+    """Eigene Einrichtungen mit Standort (analysen/abgleich_standorte): laufender Betrieb, Erträge, Ergebnis je Produkt 2025–2030."""
+    f = ROOT / "analysen" / "abgleich_standorte" / "einrichtungen.csv"
+    if not f.exists():
+        return []
+    J = ("2025", "2026", "2027", "2028", "2029", "2030")
+    return [dict(pr=r["produkt"], bez=r["bezeichnung"], ber=r["bereich"], e=r["einstufung"], g=r["gemeinde"], grund=r["grund"],
+                 beleg=r["beleg"], q=r["quelle"], w={j: float(r[f"betrieb_{j}"]) for j in J},
+                 er={j: float(r[f"ertrag_{j}"]) for j in J}, zb={j: -float(r[f"ergebnis_{j}"]) for j in J})
+            for r in csv.DictReader(open(f, encoding="utf-8"), delimiter=";")]
+
+
 def freiwillig_zusatz():
     """Ergänzungen T5 (PR #43): Faktencheck und Analysesätze je Objekt, Kultur-Fundstellen, Verteilung auf Gemeinden."""
     d = ROOT / "analysen" / "aufgabenart"
@@ -515,7 +527,7 @@ def main(outdir):
     daten = dict(vorjahr=vj, langfrist=lf, stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
-                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), freiwillig_zusatz=freiwillig_zusatz(), bericht=bericht(), hauptbefunde=hauptbefunde(), schulden=schulden_sv(), konnex=konnexitaet(), transfer_orte=transfer_orte(),
+                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), freiwillig_zusatz=freiwillig_zusatz(), bericht=bericht(), hauptbefunde=hauptbefunde(), schulden=schulden_sv(), konnex=konnexitaet(), transfer_orte=transfer_orte(), einrichtungen=einrichtungen(),
                  faktencheck=dict(personal=faktencheck_bericht("analysen/personal/BERICHT.md", "Stellenplan und Personal (T4)"),
                                   jugendhilfe=faktencheck_bericht("analysen/jugendhilfe/BERICHT.md", "Jugendhilfe (T3)")))
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))

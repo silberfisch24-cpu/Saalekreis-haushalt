@@ -1,0 +1,51 @@
+# Eigene Einrichtungen mit Standort: laufender Betrieb je Gemeinde (Ist 2025 bis 2030)
+
+Stand 06.12.2026 · Quelle HH2027_T1 (Beschlussvorlage BV 062/2026) · Skript `standorte.py`, Ergänzungen `einstufung.csv`
+
+## Kernaussage
+
+Die Gemeindeansicht zeigte bisher nur Zuschüsse und die Anlagen 2 bis 4. Was der Kreis selbst am Ort betreibt, fehlte,
+zum Beispiel die Burg Querfurt (Zuschussbedarf 2027 1,72 Mio. €, S. 504). Jetzt ist jedes der 147 Produkte genau einmal
+eingestuft: 35 haben einen Standort in einer Gemeinde, eines liegt außerhalb (Musikschule Halle), bei 3 Schulen nennt
+der Plan den Standort nicht, und 108 Produkte wirken kreisweit. Die Summe aller Produkte stimmt in jedem Jahr von 2025
+bis 2030 mit den Zeilen 9, 13, 16 und 17 des Gesamtergebnisplans überein, der Rest ist 0 (S. 120).
+
+## Was als „laufender Betrieb“ zählt
+
+Ordentliche Aufwendungen des Produkts (Z. 17) ohne
+- bilanzielle Abschreibungen (Z. 16), sonst doppelt mit den Investitionen der Anlage 3,
+- Transferaufwendungen (Z. 13), die im Transferabgleich (`analysen/abgleich_transfers`) einzeln stehen,
+- Erhaltungsaufwand der Anlage 2 mit diesem Produkt, der in der Ansicht eine eigene Spalte hat.
+
+Interne Leistungsverrechnungen (Z. 23/24) bleiben außen vor. Für 2025 nennt Anlage 2 kein Ist. Der Betrieb 2025 enthält
+deshalb den Erhaltungsaufwand, ohne dass er doppelt zählt. Daneben stehen die ordentlichen Erträge (Z. 9) und der
+Zuschussbedarf laut Plan (Z. 25).
+
+## Ergebnis 2027
+
+| Einstufung | Produkte | Betrieb 2027 |
+|---|---:|---:|
+| Gemeinde (Standort laut Plan) | 35 | 18,16 Mio. € |
+| außerhalb (Musikschule „Carl Loewe“ Halle) | 1 | 1,07 Mio. € |
+| offen (Standort nicht im Plan) | 3 | 0,93 Mio. € |
+| kreisweit (ohne festen Standort) | 108 | 254,96 Mio. € |
+| zusammen | 147 | 275,13 Mio. € |
+
+Beispiel Burg Querfurt 2027: Aufwand 2,21 Mio. € abzüglich Abschreibungen 0,60 Mio. € und Anlage 2 0,05 Mio. € ergibt
+einen Betrieb von 1,55 Mio. €. Der Zuschussbedarf nach Erträgen und interner Verrechnung beträgt 1,72 Mio. € (S. 502–504).
+
+## Einstufung
+
+- **Standort:** aus der Ortszuordnung der Datenbank (E-010, Produktstandort aus Produktname bzw. Anlagenzeilen).
+  Ergänzt sind das Kreisbauernmuseum (Querfurt, Zuordnung T5, S. 505), die Musikschule Halle (außerhalb, S. 516) und
+  die GB-Schule Merseburg/Mücheln (zwei Standorte laut Name, nicht aufgeteilt, S. 447).
+- **offen:** Für die Sekundarschulen „An der Doppelkapelle“ (S. 399) und „An der Weinstraße“ (S. 402) sowie die
+  Gemeinschaftsschule „J. G. Borlach“ (S. 425) nennt der Plan keinen Ort. Es gibt keine Schätzung. Kennt jemand den
+  Standort, genügt ein Eintrag in `einstufung.csv`.
+- **kreisweit:** Verwaltung, Soziales, Jugendhilfe, Schülerbeförderung, Kreisstraßen-Betrieb u. a. Die
+  Kreisstraßen-Maßnahmen mit Ort stehen einzeln in Anlage 2 und 3.
+
+## Grenzen
+
+- Die Werte stammen aus der Datenbank (Ebene Produkt). P prüft sie vor dem Merge gegen die Druckseiten.
+- Die Mischnutzung von Hallen (Annahme 80 % Schule, 20 % Vereine) ist hier nicht aufgeteilt. Die ganze Halle zählt zum Ort.

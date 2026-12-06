@@ -1,0 +1,78 @@
+schluessel|einstufung|gemeinde|grund|beleg
+# Regeln (Prefix * gilt für alle Konten mit diesem Anfang, Einzelschlüssel gehen vor)
+*533|kreisweit||Individualleistung an Personen (Rechtsanspruch, Wohnort der Empfänger nicht im Plan)|Teilergebnisplan des Produkts
+*539|kreisweit||Individualleistung an Personen (Darlehen, Entschädigung)|Teilergebnisplan des Produkts
+# Gemeinde mit Beleg
+28121.531703|gemeinde|Bad Lauchstädt|Historische Kuranlagen und Goethe-Theater Bad Lauchstädt GmbH|HH2027_T1 S. 58, 95
+28121.531801|gemeinde|Petersberg|Förderverein Erholungsgebiet Petersberg e. V., Museum Petersberg|HH2027_T1 S. 58, 95
+55211.531703|gemeinde|Bad Dürrenberg|GESA mbH, Betreibung der Schleuse Bad Dürrenberg|HH2027_T1 S. 96
+57311.531506|gemeinde|Merseburg|Investitionszuschuss Carl-von-Basedow-Klinikum (Vorgabe Christian 06.12.2026: Merseburg)|HH2027_T1 S. 96
+24321.531200|gemeinde|Merseburg|Planetarium Merseburg|HH2027_T1 S. 95
+25211.531800|gemeinde|Merseburg|Produkt Kulturhistorisches Museum Schloss Merseburg (Standort)|HH2027_T1 S. 499
+25211.531809|gemeinde|Merseburg|Verein „Fünf Ungleiche e.V.“, Eigenanteil Ausstellung im Schloss Merseburg|HH2027_T1 S. 95, 499
+25212.531800|gemeinde|Querfurt|Produkt Burg Querfurt (Standort)|HH2027_T1 S. 503
+# außerhalb des Kreises
+27111.531207|außerhalb|Halle (Saale)|Eigenanteil Grundbildungszentrum, Zuschuss an VHS Stadt Halle|HH2027_T1 S. 95
+# offen: Geld fließt an mehrere Orte, Aufteilung wäre ortsbezogen, steht aber nicht im Plan (keine Schätzung)
+54711.531602|offen||Straßenbahn Linie 5 (HAVAG): Streckengemeinden Merseburg, Leuna, Bad Dürrenberg, Schkopau; Plan nennt nur „Gebiet des Saalekreises“; enthält durchgeleitete Landes-Investitionsmittel (414114)|HH2027_T1 S. 70–71, 618
+36111.531207|offen||Kita: laufende Zuweisungen an Gemeinden, Aufteilung je Gemeinde nicht im Plan|HH2027_T1 S. 630
+36111.531204|offen||Kita: Investitionszuweisungen an Gemeinden, Empfänger nicht im Plan|HH2027_T1 S. 630
+36111.531700|offen||Kita: Zuschüsse an private Träger, Einrichtungen nicht im Plan|HH2027_T1 S. 630
+36111.531809|offen||Kita: Zuschüsse an freie Träger, Einrichtungen nicht im Plan|HH2027_T1 S. 630
+36111.531824|offen||Kita: Investitionszuschüsse an übrige Träger, Empfänger nicht im Plan|HH2027_T1 S. 630
+36251.531207|offen||Jugendarbeit § 31 KJHG (ehem. Jugendpauschale): Zuweisungen an Gemeinden, Aufteilung nicht im Plan|HH2027_T1 S. 95, 636
+36251.531809|offen||Jugendarbeit: Zuschüsse an Träger an mehreren Orten, Aufteilung nicht im Plan|HH2027_T1 S. 637
+36311.531207|offen||Jugendsozialarbeit: Zuweisungen an Gemeinden, Empfänger nicht im Plan|HH2027_T1 S. 640
+36311.531809|offen||Schulsozialarbeit I/II und Projekte an Schulen, Schulen nicht genannt|HH2027_T1 S. 96, 640
+12621.531200|offen||Brandschutz: Zuweisungen an Gemeinden (Feuerwehren), Aufteilung nicht im Plan|HH2027_T1 S. 360
+12811.531200|offen||Katastrophenschutz: Zuweisungen an Gemeinden (nur Ist 2025), Aufteilung nicht im Plan|HH2027_T1 S. 365
+41441.531207|offen||Gesundheitsschutz: Zuweisungen an Gemeinden, Empfänger nicht im Plan|HH2027_T1 S. 703
+# kreisweit nach Vorgabe Christian (06.12.2026)
+54711.531210|kreisweit||Haltestellenförderung an Gemeinden; kreisweit, weil nähere Zahlen fehlen (Vorgabe Christian)|HH2027_T1 S. 69, 618
+57511.531200|kreisweit||Verbesserung der Radverkehrsführung; kreisweit, Umsetzung kann je Gemeinde unterschiedlich ausfallen (Vorgabe Christian)|HH2027_T1 S. 96, 530
+# kreisweit: Leistung wirkt im ganzen Kreis oder Empfänger ist kreisweit tätig
+54711.531207|kreisweit||Landesnetzlinie 700 Eisleben–Querfurt, durchgeleitete Landesmittel § 9 ÖPNVG an VGS Südharz|HH2027_T1 S. 71, 618
+54711.531500|kreisweit||PNVG, öDA Linienbündel Süd|HH2027_T1 S. 70, 618
+54711.531600|kreisweit||Gesellschafterzuschuss MDV|HH2027_T1 S. 71, 618
+54711.531700|kreisweit||OBS, Allgemeine Vorschrift Linienbündel Nord, und Landesnetzlinien|HH2027_T1 S. 70–71, 618
+31211.531506|kreisweit||Kosten der Unterkunft SGB II (Individualleistung über Jobcenter)|HH2027_T1 S. 562
+31211.531503|kreisweit||Projekt „WIR“ (ESF)|HH2027_T1 S. 96, 562
+31341.531800|kreisweit||Arbeitsangelegenheiten § 5 AsylbLG, Träger kreisweit|HH2027_T1 S. 96, 588
+33111.531810|kreisweit||Wohlfahrtsverbände, Behindertenfahrdienst|HH2027_T1 S. 96, 598
+33111.531820|kreisweit||Wohlfahrtsverbände, Verträge/langfristige Förderung|HH2027_T1 S. 96, 598
+33111.531830|kreisweit||Wohlfahrtsverbände, institutionelle Förderung|HH2027_T1 S. 96, 598
+33111.531840|kreisweit||Wohlfahrtsverbände, Projektförderung|HH2027_T1 S. 96, 598
+35172.531700|kreisweit||Stabsstelle Soziale Steuerung, Projekte|HH2027_T1 S. 615
+35172.531809|kreisweit||Stabsstelle Soziale Steuerung, Projekte (Praxis BO u. a.)|HH2027_T1 S. 96, 615
+36111.531118|kreisweit||Rückzahlung an das Land|HH2027_T1 S. 630
+36111.531807|kreisweit||Kita Gesundheitsprävention|HH2027_T1 S. 96, 630
+36231.531800|kreisweit||Projektförderung Jugend (Antragsförderung)|HH2027_T1 S. 96, 633
+36251.531000|kreisweit||Zuweisung an den Bund|HH2027_T1 S. 636
+36251.531001|kreisweit||Rückzahlung an den Bund|HH2027_T1 S. 636
+36251.531804|kreisweit||Bundesprogramm „Demokratie leben“|HH2027_T1 S. 96, 636
+36251.531805|kreisweit||Förderung Kinder aus einkommensschwachen Familien|HH2027_T1 S. 96, 636
+36311.531807|kreisweit||Gesundheitsprävention|HH2027_T1 S. 640
+36311.531808|kreisweit||Jugendsozialarbeit|HH2027_T1 S. 640
+36311.531851|kreisweit||familienunterstützende Maßnahmen § 16 SGB VIII|HH2027_T1 S. 96, 640
+41411.531700|kreisweit||Gesundheitsförderung|HH2027_T1 S. 692
+41411.531800|kreisweit||Gesundheitsförderung (Ernährung, Bewegung)|HH2027_T1 S. 96, 692
+41411.531809|kreisweit||Gesundheitsförderung, Strukturfonds Mikroprojekte|HH2027_T1 S. 96, 692
+41431.531100|kreisweit||Zuweisung an das Land|HH2027_T1 S. 698
+41431.531800|kreisweit||Gesundheitshilfe: Beratungsstellen (Sucht, Schwangere u. a.)|HH2027_T1 S. 96, 698
+41431.531801|kreisweit||Gesundheitshilfe: Zuschüsse|HH2027_T1 S. 698
+42111.531800|kreisweit||Sportförderung nach Richtlinie (Antragsförderung)|HH2027_T1 S. 58, 96
+51111.531300|kreisweit||Zweckverband (Regionale Planung)|HH2027_T1 S. 726
+52311.531800|kreisweit||Denkmalpflege (Antragsförderung)|HH2027_T1 S. 96, 733
+55411.531800|kreisweit||Naturparke Saale-Unstrut-Triasland und Unteres Saaletal (regional)|HH2027_T1 S. 96, 749
+57111.531200|kreisweit||Mitfinanzierung drei LEADER-AGs (regional)|HH2027_T1 S. 96, 527
+57111.531800|kreisweit||Gründungsberater Mitz GmbH|HH2027_T1 S. 96, 528
+57511.531703|kreisweit||Marketing „Himmelswege“|HH2027_T1 S. 96, 530
+11111.531800|kreisweit||Ring politischer Jugend|HH2027_T1 S. 95, 285
+11171.531703|kreisweit||Kantinenvertrag (Kreisverwaltung)|HH2027_T1 S. 95, 716
+11183.531700|kreisweit||Öffentlichkeitsarbeit (nur Ist 2025)|HH2027_T1 S. 298
+11183.531809|kreisweit||Öffentlichkeitsarbeit (nur Ist 2025)|HH2027_T1 S. 298
+12621.531800|kreisweit||Kreisfeuerwehrverband|HH2027_T1 S. 95, 360
+12811.531800|kreisweit||Hilfsorganisationen, Notfallseelsorge, DLRG|HH2027_T1 S. 95, 365
+24321.531800|kreisweit||Leseförderung|HH2027_T1 S. 95, 460
+28121.531200|kreisweit||Kultur und Heimatpflege: Förderung an Städte und Gemeinden nach Richtlinie (Antragsförderung)|HH2027_T1 S. 58, 95
+28121.531800|kreisweit||Kultur und Heimatpflege: Förderung an Vereine nach Richtlinie (Antragsförderung)|HH2027_T1 S. 58, 95

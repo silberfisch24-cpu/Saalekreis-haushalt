@@ -104,6 +104,20 @@ def freiwillig():
 FC_BEW = ("bestätigt", "teilweise", "widersprüchlich", "nicht belegt", "keine Aussage")
 
 
+def transfer_orte():
+    """Vollständigkeitsabgleich Transferkonten (PR #217): Einstufung je Konto (Gemeinde, kreisweit, außerhalb, offen), 2025–2030.
+    Grundlage der Spalte „Zuschüsse“ und der Sammelzeilen in der Gemeindeansicht."""
+    f = ROOT / "analysen" / "abgleich_transfers" / "transferkonten_einstufung.csv"
+    if not f.exists():
+        return []
+    out = []
+    for r in csv.DictReader(open(f, encoding="utf-8"), delimiter=";"):
+        out.append(dict(block=r["block"][:1], key=r["schluessel"], pr=r["produkt"], prb=r["produkt_bez"], kto=r["konto"],
+                        bez=r["bezeichnung"], e=r["einstufung"], g=r["gemeinde"], grund=r["grund"], beleg=r["beleg"], q=r["quelle"],
+                        w={j: float(r[j]) for j in ("2025", "2026", "2027", "2028", "2029", "2030") if r.get(j) not in (None, "")}))
+    return out
+
+
 def freiwillig_zusatz():
     """Ergänzungen T5 (PR #43): Faktencheck und Analysesätze je Objekt, Kultur-Fundstellen, Verteilung auf Gemeinden."""
     d = ROOT / "analysen" / "aufgabenart"
@@ -501,7 +515,7 @@ def main(outdir):
     daten = dict(vorjahr=vj, langfrist=lf, stand="Vorlage BV 062/2026 (Kreistag 09.12.2026)", jahre=JAHRE, dokumente=dokumente,
                  budgets=budgets, produkte=produkte, zeilen=zeilen, anlagen=anlagen, stellen=stellen,
                  kennzahlen=list(kennzahlen.values()), aenderungen=aenderungen, gemeinden=gemeinden, pruefung=pruefung,
-                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), freiwillig_zusatz=freiwillig_zusatz(), bericht=bericht(), hauptbefunde=hauptbefunde(), schulden=schulden_sv(), konnex=konnexitaet(),
+                 aufgaben=aufgaben, personal=personal(), jugend=jugendhilfe(), leuna=leuna(), freiwillig=freiwillig(), freiwillig_zusatz=freiwillig_zusatz(), bericht=bericht(), hauptbefunde=hauptbefunde(), schulden=schulden_sv(), konnex=konnexitaet(), transfer_orte=transfer_orte(),
                  faktencheck=dict(personal=faktencheck_bericht("analysen/personal/BERICHT.md", "Stellenplan und Personal (T4)"),
                                   jugendhilfe=faktencheck_bericht("analysen/jugendhilfe/BERICHT.md", "Jugendhilfe (T3)")))
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))

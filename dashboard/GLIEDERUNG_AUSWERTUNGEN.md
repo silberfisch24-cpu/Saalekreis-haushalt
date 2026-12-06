@@ -57,6 +57,7 @@ Leitfrage: Woher kommt das Geld, und wie abhängig ist der Kreis davon?
 | 2.1 Erträge nach Geldgebern | Lage „Wer zahlt mit?“ | Geldgeber |
 | 2.2 Kreisumlage und Leuna | Kreisumlage & Leuna (alle 5 Abschnitte) | Veränderung 2026 auf 2027 |
 | 2.3 Land und Bund: Konnexität | Lage „Bezahlen Bund und Land …“ (T12) | Kosten und Erstattungen |
+| 2.4 Gemeinden im Überblick | neu (Christian 06.12.2026), fasst nur zusammen und verweist auf 2.2, 4.2 und das Nachschlagewerk „Gemeinden“ | Kreisumlage und Maßnahmen vor Ort je Einwohner |
 
 Für den Finanzausgleich (FAG) gibt es keine eigene Auswertung. Er steckt in 2.1 (Produkt 61111) und im Wirkungsmodell T7. Ich schlage keine neue FAG-Auswertung vor.
 
@@ -130,3 +131,10 @@ Inhaltlich fällt nichts weg. Alle Zahlen und Belege bleiben, sie wandern nur in
 - Freiwillige Leistungen unter 4 Spielräume oder unter 3 Ausgabenblöcke (Empfehlung: 4).
 - Die Auswahl der 5 wichtigsten Befunde (Vorschlag oben, T9 bestätigt).
 - Soziales: nur ein Verweis aufs Nachschlagewerk oder eine eigene Auswertung als neuer Auftrag (Empfehlung: Verweis).
+
+
+## Finden (Christian 06.12.2026)
+
+- Jede Kategorie zeigt oben ein Inhaltsverzeichnis. Es nennt auch die Inhalte unter „Weitere Details“ und „Rohdaten“ (`katInhalt`).
+- Der Reiter „Register A–Z“ (`#register`) sammelt die Stichworte aller Kategorien und die Seiten des Nachschlagewerks.
+- Sprunglinks `#kat-x~teil~ziel` öffnen eingeklappte Ebenen und heben das Ziel kurz hervor (`zuZiel`).

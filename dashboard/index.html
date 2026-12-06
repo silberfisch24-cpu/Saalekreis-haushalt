@@ -279,7 +279,7 @@ i.kx-gk{background:repeating-linear-gradient(45deg,var(--schlecht) 0 3px,var(--s
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-05-1200"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-06-1100"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
 let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
 const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub
@@ -661,7 +661,7 @@ const SEITE={ // Einführungen der Nachschlage-Seiten
   gesamt:"Der Gesamtergebnisplan zeigt alle Erträge und Aufwendungen des Kreises, der Gesamtfinanzplan alle Ein- und Auszahlungen einschließlich Investitionen und Krediten. Werte wie im Haushaltsplan gedruckt; ▸ öffnet die Konten einer Zeile.",
   teilhaushalte:"Der Haushalt ist in zehn Teilhaushalte gegliedert. Ein Klick öffnet Teilergebnisplan, Produkte und Stellen des Teilhaushalts.",
   aemter:"Jedes Amt bewirtschaftet bestimmte Produkte als Budget (Haushaltsplan S. 15). Die Grafik zeigt, wie viel Zuschuss die Produkte eines Amts 2027 brauchen. Die Zeile „Ämter“ oben führt direkt zu jedem Amt.",
-  orte:"Investitions-, Erhaltungs- und Zuschussmaßnahmen der Anlagen 1 bis 4, geordnet nach der Gemeinde, in der sie liegen.",
+  orte:"Zuschüsse sowie Erhaltungs- und Investitionsmaßnahmen von 2025 bis 2030, geordnet nach der Gemeinde, in der sie liegen. Was der Plan keiner Gemeinde zuordnet, steht darunter in eigenen Zeilen.",
   jahre:"Hier steht der Plan 2027 neben dem Plan 2026, wie er nach dem 1. Nachtrag gilt. So sieht man, was sich gegenüber dem laufenden Jahr ändert und bei welchen Produkten.",
   aenderungen:"Was die Verwaltung gegenüber dem Entwurf des Haushalts geändert hat (Anlage 2 zur Beschlussvorlage BV 062/2026).",
   pruefung:"Wie die Zahlen des Atlas gegen die Original-PDFs geprüft wurden.",
@@ -829,24 +829,24 @@ function grafPlanWandern(){ // H5 Nachtschicht: ordentliches Ergebnis je Zieljah
     quelle:`Ergebnispläne HH 2024 bis 2027, Zeile ordentliches Ergebnis; Belege in der Tabelle unter „Weitere Details“`});}
 /* 2.4 Kreis und Gemeinden: Kreisumlage je Einwohner (T5-Verteilung, Anl. 3 S. 3) und Maßnahmen mit Ortsangabe (Anlagen 1–4) je Einwohner 2027 */
 function gemDaten(){const V=D.freiwillig_zusatz?.verteilung?.gemeinden||[]; const G=V.filter(v=>v.planjahr===2027);
-  const vorOrt={}; D.anlagen.filter(a=>a.ort&&a.typ==="Detail"&&richtung(a)==="Aufwand/Auszahlung"&&a.w[2027]!=null&&a.ort.g!=="offen"&&!a.ort.g.includes(";")).forEach(a=>vorOrt[a.ort.g]=(vorOrt[a.ort.g]||0)+a.w[2027]);
+  const vorOrt={}; orteZeilen({jahr:2027,richtung:"Aufwand/Auszahlung",anl:Object.keys(ANL_N),art:"alle"}).filter(r=>!ORTE_SN[r.g]&&!r.g.includes(";")).forEach(r=>vorOrt[r.g]=(vorOrt[r.g]||0)+r.w[2027]);
   return G.map(g=>({g:g.gemeinde,ew:g.einwohner,ku:g.kreisumlage_eur,kuew:g.kreisumlage_eur/g.einwohner,ort:vorOrt[g.gemeinde]||0,ortew:(vorOrt[g.gemeinde]||0)/g.einwohner,fw:g.freiwillig_standort_eur})).sort((a,b)=>b.kuew-a.kuew);}
 function gemKern(){const G=gemDaten(); if(!G.length) return ""; const ku=G.reduce((t,g)=>t+g.ku,0), ort=G.reduce((t,g)=>t+g.ort,0), lo=G[G.length-1], hi=G[0];
   const eur=v=>Math.round(v).toLocaleString("de-DE")+" EUR";
-  return `Die ${G.length} Gemeinden zahlen 2027 zusammen ${mio(ku)} Mio. EUR Kreisumlage, je Einwohner zwischen ${eur(lo.kuew)} in ${esc(lo.g)} und ${eur(hi.kuew)} in ${esc(hi.g)} ${KZ("R")}. Für Maßnahmen mit Ortsangabe in den Anlagen plant der Kreis 2027 in den Gemeinden ${mio(ort)} Mio. EUR ${KZ("R")}. Ausführlich stehen die Zahlen bei der Kreisumlage (2.2), den freiwilligen Leistungen (4.2) und im Nachschlagewerk unter „Gemeinden“.`;}
+  return `Die ${G.length} Gemeinden zahlen 2027 zusammen ${mio(ku)} Mio. EUR Kreisumlage, je Einwohner zwischen ${eur(lo.kuew)} in ${esc(lo.g)} und ${eur(hi.kuew)} in ${esc(hi.g)} ${KZ("R")}. Für Zuschüsse und Maßnahmen mit Ortsangabe plant der Kreis 2027 in den Gemeinden ${mio(ort)} Mio. EUR ${KZ("R")}. Ausführlich stehen die Zahlen bei der Kreisumlage (2.2), den freiwilligen Leistungen (4.2) und im Nachschlagewerk unter „Gemeinden“.`;}
 function grafGemeinden(){const G=gemDaten(); if(!G.length) return ""; const mx=Math.max(...G.map(g=>Math.max(g.kuew,g.ortew)));
   const e0=v=>Math.round(v).toLocaleString("de-DE"), bar=(v,c)=>`<i style="width:${(v/mx*100).toFixed(1)}%;--c:${c}"></i><b>${e0(v)}</b>`;
-  return `<figure class="graf"><figcaption><b>Kreisumlage und Maßnahmen vor Ort je Einwohner 2027</b><span>EUR je Einwohner; oben: Kreisumlage der Gemeinde, unten: Maßnahmen des Kreises mit Ortsangabe in der Gemeinde (Aufwand und Auszahlung, Anlagen 1–4). Sortiert nach Kreisumlage je Einwohner; ohne Wertung.</span></figcaption>
+  return `<figure class="graf"><figcaption><b>Kreisumlage und Maßnahmen vor Ort je Einwohner 2027</b><span>EUR je Einwohner; oben: Kreisumlage der Gemeinde, unten: Zuschüsse und Maßnahmen des Kreises mit Ortsangabe in der Gemeinde (Aufwand und Auszahlung, Transferkonten und Anlagen 2–4). Sortiert nach Kreisumlage je Einwohner; ohne Wertung.</span></figcaption>
   <div class="hb gemhb">${G.map(g=>`<div class="hbz" title="${esc(g.g)}: ${e0(g.ew)} Einwohner, Kreisumlage ${mio(g.ku)} Mio. EUR, Maßnahmen vor Ort ${mio(g.ort)} Mio. EUR"><span class="hbl"><a href="#orte">${esc(g.g)}</a></span><span class="gem2"><span class="hbb">${bar(g.kuew,"var(--muted)")}</span><span class="hbb">${bar(g.ortew,"var(--accent)")}</span></span></div>`).join("")}</div>
   <div class="legende"><span><i style="--c:var(--muted)"></i>Kreisumlage je Einwohner</span><span><i style="--c:var(--accent)"></i>Maßnahmen vor Ort je Einwohner</span></div>
-  <p class="hint">Quelle: Kreisumlage je Gemeinde ${beleg("HH2027_ANL3",3)}, Einwohner ${S27(7)}; Maßnahmen: Einzelzeilen der Anlagen 1–4 mit Ortsangabe (E-010), ohne Maßnahmen für mehrere Gemeinden ${KZ("R")}</p></figure>`;}
+  <p class="hint">Quelle: Kreisumlage je Gemeinde ${beleg("HH2027_ANL3",3)}, Einwohner ${S27(7)}; Zuschüsse und Maßnahmen: Zuordnung wie im Nachschlagewerk „Gemeinden“ (E-010), ohne Maßnahmen für mehrere Gemeinden ${KZ("R")}</p></figure>`;}
 function gemWegweiser(){const L=(h,t,w)=>`<li><a href="${h}">${t}</a>: ${w}</li>`;
   return `<div class="ebene2"><h3>Wo die Zahlen je Gemeinde ausführlich stehen</h3><p>Damit nichts doppelt steht, fasst 2.4 nur zusammen. Die Einzelheiten stehen an diesen Stellen:</p><ul>
   ${L("#kat-geld~kreisumlage~langfristreihe-20192027-leuna-und-die-übrigen-19-gemeinden","Kreisumlage je Gemeinde 2019 bis 2027","Beträge, je Einwohner und Auffälligkeiten je Gemeinde (2.2, Rohdaten)")}
   ${L("#kat-geld~kreisumlage~rechenbeispiel","Rechenbeispiel Gewerbesteuer Leuna","was mehr oder weniger Gewerbesteuer in Leuna für Kreis und Gemeinden bedeutet (2.2)")}
   ${L("#kat-spielraum~freiwillig~verteilung-auf-die-gemeinden","Freiwillige Leistungen je Gemeinde","was am Standort ankommt, Mischnutzung und Anteile je Einwohner (4.2)")}
   ${L("#kat-spielraum~freiwillig~leistungen-an-und-für-die-gemeinden-über-mehrere-jahre","Leistungen für die Gemeinden über mehrere Jahre","Zeitreihe je Gemeinde (4.2, Rohdaten)")}
-  ${L("#orte","Maßnahmen nach Gemeinden","jede Einzelzeile der Anlagen mit Ort, wählbar nach Jahr und Richtung (Nachschlagewerk)")}</ul></div>`;}
+  ${L("#orte","Maßnahmen nach Gemeinden","jede Einzelzeile mit Ort, wählbar nach Jahr, Richtung und Pflicht oder freiwillig (Nachschlagewerk)")}</ul></div>`;}
 function grafRuecklagen(){ // T10 V1 Abschnitt 3.1 und 4: freier Teil der ordentlichen Rücklage und Sonderrücklage am Jahresende, TEUR
   const jahre=[2022,2023,2024,2025,2026], o=[31619.6,32881.4,31231.0,36485.6,19666.1], so=[14352.3,16039.9,12158.9,24638.3,2168.2], a={},b={};
   jahre.forEach((j,i)=>{a[j]=o[i]*1000;b[j]=so[i]*1000});
@@ -2915,44 +2915,76 @@ document.addEventListener("input",e=>{
 });
 document.addEventListener("click",e=>{ if(e.target.closest("[data-reset]")){SCH={abs:50000,pct:5,hoch:250000,nur:false};try{localStorage.removeItem("hh27-schwelle")}catch(err){};route();} });
 
-/* ---------- Gemeinden (E-010): nur Einzelzeilen der Anlagen, Filter voreingestellt ---------- */
-let OF={jahr:2027,richtung:"Aufwand/Auszahlung",anl:["Anl1_Zuschuesse","Anl2_Erhaltung","Anl3_Investitionen","Anl4_BeweglichesAV"]};
-const ANL_N={Anl1_Zuschuesse:"Anl. 1 Zuschüsse",Anl2_Erhaltung:"Anl. 2 Erhaltung",Anl3_Investitionen:"Anl. 3 Investitionen",Anl4_BeweglichesAV:"Anl. 4 bewegl. AV"};
+/* ---------- Gemeinden (E-010, korrigiert 06.12.2026): Einzelzeilen der Anlagen 2–4 und Zuschüsse aus den Transferkonten (Abgleich PR #217) ---------- */
+let OF={jahr:2027,richtung:"Aufwand/Auszahlung",anl:["zus","Anl2_Erhaltung","Anl3_Investitionen","Anl4_BeweglichesAV"],art:"alle"};
+const ANL_N={zus:"Zuschüsse",Anl2_Erhaltung:"Anl. 2 Erhaltung",Anl3_Investitionen:"Anl. 3 Investitionen",Anl4_BeweglichesAV:"Anl. 4 bewegl. AV"};
 const richtung=a=>/^[246]/.test(a.kto||"")?"Ertrag/Einzahlung":"Aufwand/Auszahlung";
-const ORTE_METHODE=`Summiert werden nur Einzelzeilen der Anlagen 1–4 (Zuschüsse, Erhaltung, Investitionen, bewegliches Anlagevermögen) mit Ortsangabe – keine Summen- oder Rekapitulationszeilen und keine Planzeilen anderer Ebenen, damit nichts doppelt zählt. Zeilen mit mehreren Gemeinden (Straßenzüge) stehen unter der Kombination „A; B“ und werden nicht aufgeteilt. Der Ort stammt aus Kopf, Bezeichnung oder Bemerkung der Zeile; Ortsteile sind über ein Verzeichnis (Wikipedia, abgerufen 03.12.2026) ihrer Gemeinde zugeordnet.`;
+/* Sammelzeilen ohne einzelne Gemeinde, in dieser Reihenfolge unter den Gemeinden */
+const ORTE_SAMMEL=[["Ort offen","Maßnahmen mit Ortsangabe, die keiner Gemeinde zuzuordnen ist"],["#offen","An Gemeinden und Träger, Verteilung nicht im Plan"],["#erstattung","Erstattungen an Gemeinden, Empfänger nicht im Plan"],["#kreisweit","Kreisweit"],["#ausserhalb","Außerhalb des Kreises"]];
+const ORTE_SN=Object.fromEntries(ORTE_SAMMEL);
+/* Vorgabe Christian 06.12.2026: Messeposten zählen als kreisweit, auch wenn die Bemerkung Orte nennt */
+const ORTE_KREISWEIT=[a=>a.pr==="11141"&&/Veranstaltungen Personalentwicklung/.test(a.bez),a=>a.pr==="57111"&&a.kto==="527100"&&/Messen/.test(a.bez)];
+const ORTE_METHODE=`Gezeigt werden Einzelzeilen mit Ortsangabe aus drei Quellen. Erstens die Zuschüsse: alle Transferkonten der Teilergebnispläne von 2025 bis 2030, je Konto genau einmal einer Gemeinde zugeordnet oder als kreisweit, außerhalb oder offen eingestuft (Vollständigkeitsabgleich, Summe gleich Zeile 13 des Gesamtergebnisplans S. 120). Einer Gemeinde zugeordnet ist ein Konto nur, wenn der Plan Empfänger oder Standort nennt; dazu kommen Zeilen der Anlage 1 mit Ort, die keine Transferkonten sind. Zweitens und drittens die Einzelzeilen der Anlagen 2 bis 4 (Erhaltung, Investitionen, bewegliches Anlagevermögen), ohne Summen- und Rekapitulationszeilen. Investitionszuweisungen an Gemeinden stehen dort bereits in Anlage 3 und werden nicht ein zweites Mal gezählt. Zeilen für mehrere Gemeinden (Straßenzüge) stehen unter „A; B“ und werden nicht aufgeteilt. Der Ort stammt aus Kopf, Bezeichnung oder Bemerkung der Zeile; Ortsteile sind über ein Verzeichnis (Wikipedia, abgerufen 03.12.2026) ihrer Gemeinde zugeordnet. Was der Plan nicht nach Orten aufteilt, steht in eigenen Zeilen und wird nicht geschätzt. Vorgaben Christian (06.12.2026): Klinikum Merseburg, Goethe-Theater Bad Lauchstädt, Radverkehrsführung, Haltestellenförderung und die beiden Messeposten kreisweit. Die Einstufung Pflicht oder freiwillig stammt aus der Auswertung T5 je Produkt bzw. je Maßnahme.`;
+const ortKat=r=>{const k=r.kat||""; return k==="freiwillig"?"freiwillig":/^Pflicht/.test(k)?"pflicht":"ohne";};
+let ORTE_ALLE=null;
+function orteAlle(){ if(ORTE_ALLE) return ORTE_ALLE;
+  const K={}; (D.aufgaben||[]).forEach(x=>{if(x.eb==="produkt") K["p"+x.key]=x.kat; else if(x.zid!=null) K["z"+x.zid]=x.kat;});
+  const T=D.transfer_orte||[], out=[];
+  D.anlagen.filter(a=>a.typ==="Detail"&&/^Anl[1-4]_/.test(a.anl)).forEach(a=>{
+    let g=a.ort?(a.ort.g==="offen"?"Ort offen":a.ort.g):null, col=a.anl;
+    if(a.anl==="Anl1_Zuschuesse"){ col="zus";
+      if(T.length&&/^53/.test(a.kto||"")) return;               // steht als Transferkonto unten
+      if(ORTE_KREISWEIT.some(f=>f(a))) g="#kreisweit"; }
+    if(!g) return;
+    out.push({g,col,w:a.w,richt:richtung(a),txt:`${a.kon?a.kon+" · ":""}${a.bez}`,ort:g.startsWith("#")?"":a.ort?.o||"",pr:a.pr,dok:a.dok,s:a.s,kat:K["z"+a.id]||K["p"+a.pr]});});
+  T.forEach(t=>{ if(t.block==="B"&&t.e!=="offen") return;       // Investitionszuweisungen stehen in Anl. 3
+    const g=t.e==="gemeinde"?t.g:t.e==="kreisweit"?"#kreisweit":t.e==="außerhalb"?"#ausserhalb":t.block==="C"?"#erstattung":"#offen";
+    const m=/^(\S+) S\. (\d+)/.exec(t.q||t.beleg||"");
+    out.push({g,col:"zus",w:t.w,richt:"Aufwand/Auszahlung",txt:`${t.kto?"Konto "+t.kto+": ":t.pr?"":t.key+" "}${t.grund||t.bez}`,pr:t.pr,dok:m?m[1]:"HH2027_T1",s:m?+m[2]:null,kat:K["p"+t.pr],
+      indiv:t.e==="kreisweit"&&/^Individualleistung/.test(t.grund),l5:t.key==="54711.531602"});});
+  return ORTE_ALLE=out;}
+function orteZeilen(of=OF){return orteAlle().filter(r=>of.anl.includes(r.col)&&r.richt===of.richtung&&r.w[of.jahr]!=null&&(of.art==="alle"||ortKat(r)===of.art));}
+function orteGruppen(of=OF){
+  const rows=orteZeilen(of), by={}; rows.forEach(r=>(by[r.g]=by[r.g]||[]).push(r));
+  const sum=g=>(by[g]||[]).reduce((t,r)=>t+r.w[of.jahr],0);
+  const gem=Object.keys(by).filter(g=>!ORTE_SN[g]).sort((x,y)=>sum(y)-sum(x)), sam=ORTE_SAMMEL.map(x=>x[0]).filter(g=>by[g]);
+  return {rows,by,sum,gem,sam};}
 function vOrte(){
   return `<div><p class="eyebrow">Haushalt 2027 · Ortsbezug der Maßnahmen (E-010)</p><h1>Maßnahmen nach Gemeinden</h1></div>
-  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.orte} Darunter lassen sich Jahr, Richtung und Anlagen wählen.</p></div><div id="orte-kern">${orteKern()}</div></section>
+  <section class="block muster nach"><div class="m-einf"><h3>Worum es geht</h3><p>${SEITE.orte} Darunter lassen sich Jahr, Richtung, Art der Zeilen und Pflicht oder freiwillig wählen.</p></div><div id="orte-kern">${orteKern()}</div></section>
   <section class="block"><form class="ortfilter" onsubmit="return false" style="display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:13.5px">
     <label>Jahr <select data-o="jahr">${J.map(j=>`<option ${j===OF.jahr?"selected":""}>${j}</option>`).join("")}</select></label>
     <label>Richtung <select data-o="richtung">${["Aufwand/Auszahlung","Ertrag/Einzahlung"].map(r=>`<option ${r===OF.richtung?"selected":""}>${r}</option>`).join("")}</select></label>
+    <label>Aufgabe <select data-o="art">${[["alle","Pflicht und freiwillig"],["pflicht","nur Pflichtaufgaben"],["freiwillig","nur freiwillige Leistungen"]].map(([v,t])=>`<option value="${v}" ${v===OF.art?"selected":""}>${t}</option>`).join("")}</select></label>
     ${Object.entries(ANL_N).map(([k,n])=>`<label><input type="checkbox" data-o="anl" value="${k}" ${OF.anl.includes(k)?"checked":""}> ${n}</label>`).join("")}
   </form></section><div id="orte-body">${orteBody()}</div>`;
 }
-function orteGruppen(){
-  const rows=D.anlagen.filter(a=>a.ort&&a.typ==="Detail"&&OF.anl.includes(a.anl)&&richtung(a)===OF.richtung&&a.w[OF.jahr]!==undefined);
-  const by={}; rows.forEach(a=>{const g=a.ort.g==="offen"?"Ort offen":a.ort.g;(by[g]=by[g]||[]).push(a)});
-  const sum=g=>by[g].reduce((t,a)=>t+a.w[OF.jahr],0);
-  return {rows,by,sum,gs:Object.keys(by).sort((x,y)=>sum(y)-sum(x))};
-}
+const ARTTXT={alle:"",pflicht:", nur Pflichtaufgaben",freiwillig:", nur freiwillige Leistungen"};
 function orteKern(){
-  const {rows,sum,gs}=orteGruppen(); if(!rows.length) return `<p class="hint">Keine Zeilen für diese Auswahl.</p>`;
-  const tot=gs.reduce((t,g)=>t+sum(g),0), top=gs.filter(g=>g!=="Ort offen"&&!g.includes(";")).slice(0,10);
-  return `<div class="m-kern"><h3>Auf einen Blick</h3><p>Für ${OF.jahr} enthalten die gewählten Anlagen ${rows.length} Einzelzeilen mit Ortsangabe über zusammen ${mio(tot)} Mio. EUR (${OF.richtung}) ${KZ("R")}. Am meisten entfällt auf ${top.slice(0,3).map(g=>`${esc(g)} (${mio(sum(g))} Mio. EUR)`).join(", ")} ${KZ("R")}.</p></div>
-  <div class="m-graf">${hbalken({titel:`Die zehn Gemeinden mit den größten Beträgen ${OF.jahr}`,unter:`Mio. EUR; ${esc(OF.richtung)}; ohne Maßnahmen, die mehrere Gemeinden betreffen`,items:top.map(g=>({label:esc(g),wert:sum(g)})),quelle:`Anlagen 1 bis 4 zum Vorbericht, Einzelzeilen ${KZ("R")}`})}</div>`;
+  const {rows,by,sum,gem,sam}=orteGruppen(); if(!rows.length) return `<p class="hint">Keine Zeilen für diese Auswahl.</p>`;
+  const tg=gem.reduce((t,g)=>t+sum(g),0), ts=sam.reduce((t,g)=>t+sum(g),0), top=gem.filter(g=>!g.includes(";")).slice(0,10);
+  const nG=gem.reduce((t,g)=>t+by[g].length,0);
+  return `<div class="m-kern"><h3>Auf einen Blick</h3><p>Für ${OF.jahr} lassen sich ${nG} Zeilen über zusammen ${mio(tg)} Mio. EUR einer Gemeinde zuordnen (${OF.richtung}${ARTTXT[OF.art]}) ${KZ("R")}.${top.length?` Am meisten entfällt auf ${top.slice(0,3).map(g=>`${esc(g)} (${mio(sum(g))} Mio. EUR)`).join(", ")} ${KZ("R")}.`:""}${ts?` Weitere ${mio(ts)} Mio. EUR wirken kreisweit oder fließen an Gemeinden und Träger, ohne dass der Plan sie nach Orten aufteilt${by["#offen"]?`, davon ${mio(sum("#offen"))} Mio. EUR mit offener Verteilung`:""} ${KZ("R")}.`:""}</p></div>
+  ${top.length?`<div class="m-graf">${hbalken({titel:`Die zehn Gemeinden mit den größten Beträgen ${OF.jahr}`,unter:`Mio. EUR; ${esc(OF.richtung)}${ARTTXT[OF.art]}; ohne Maßnahmen, die mehrere Gemeinden betreffen`,items:top.map(g=>({label:esc(g),wert:sum(g)})),quelle:`Transferkonten der Teilergebnispläne und Anlagen 2 bis 4, Einzelzeilen ${KZ("R")}`})}</div>`:""}`;
 }
+function orteSub(r,i,anl){const kb=ortKat(r)==="freiwillig"?` <span class="badge">freiwillig</span>`:"";
+  const l5=r.l5?` <span class="hint">Eine gekennzeichnete Schätzung nach Haltestellen steht bei den <a href="#kat-spielraum~freiwillig~verteilung-auf-die-gemeinden">freiwilligen Leistungen je Gemeinde (4.2)</a>.</span>`:"";
+  return `<tr class="sub" data-p="og${i}" hidden><td>${r.pr?`<a href="#p-${r.pr}">${r.pr}</a> `:""}${esc(r.txt)}${r.ort?` <span class="hint">(${esc(r.ort)})</span>`:""}${kb}${l5}</td>${anl.map(k=>k===r.col?num(r.w[OF.jahr]):"<td></td>").join("")}<td></td><td class="src">${r.s?beleg(r.dok,r.s):""}</td></tr>`;}
 function orteBody(){
-  const rows=D.anlagen.filter(a=>a.ort&&a.typ==="Detail"&&OF.anl.includes(a.anl)&&richtung(a)===OF.richtung&&a.w[OF.jahr]!==undefined);
-  const by={};
-  rows.forEach(a=>{const g=a.ort.g==="offen"?"Ort offen":a.ort.g;(by[g]=by[g]||[]).push(a)});
-  const gs=Object.keys(by).sort((x,y)=>by[y].reduce((s,a)=>s+a.w[OF.jahr],0)-by[x].reduce((s,a)=>s+a.w[OF.jahr],0));
-  const anl=OF.anl;
-  const tot=gs.reduce((s,g)=>s+by[g].reduce((t,a)=>t+a.w[OF.jahr],0),0);
-  let html=`<section class="block"><div class="tbl"><table><tr><th>Gemeinde</th>${anl.map(k=>`<th>${ANL_N[k]}</th>`).join("")}<th>Summe ${OF.jahr}</th><th>Zeilen</th></tr>
-  ${gs.map((g,i)=>{const s=k=>by[g].filter(a=>a.anl===k).reduce((t,a)=>t+a.w[OF.jahr],0);const sum=by[g].reduce((t,a)=>t+a.w[OF.jahr],0);
-    return `<tr><td><button class="tog" data-t="og${i}">▸</button> ${esc(g)}</td>${anl.map(k=>num(s(k))).join("")}${num(sum)}<td class="n">${by[g].length}</td></tr>`+
-    by[g].map(a=>`<tr class="sub" data-p="og${i}" hidden><td>${a.pr?`<a href="#p-${a.pr}">${a.pr}</a> `:""}${esc(a.kon?a.kon+" · ":"")}${esc(a.bez)} <span class="hint">(${esc(a.ort.o||"")})</span></td>${anl.map(k=>k===a.anl?num(a.w[OF.jahr]):"<td></td>").join("")}<td></td><td class="src">${beleg(a.dok,a.s)}</td></tr>`).join("")}).join("")}
-  <tr class="sum"><td>Zusammen (mit Ortsangabe)</td>${anl.map(()=>"<td></td>").join("")}${num(tot)}<td class="n">${rows.length}</td></tr></table></div></section>`;
+  const {rows,by,sum,gem,sam}=orteGruppen(), anl=OF.anl, j=OF.jahr;
+  const zeile=(g,i,name)=>{const L=by[g], s=k=>L.filter(r=>r.col===k).reduce((t,r)=>t+r.w[j],0);
+    const ind=L.filter(r=>r.indiv), rest=L.filter(r=>!r.indiv);
+    const sub=[...rest.map(r=>orteSub(r,i,anl)), ind.length?`<tr class="sub" data-p="og${i}" hidden><td>Individualleistungen an Personen (${ind.length} Konten, Wohnort der Empfänger nicht im Plan)</td>${anl.map(k=>k==="zus"?num(ind.reduce((t,r)=>t+r.w[j],0)):"<td></td>").join("")}<td></td><td class="src">Teilergebnispläne</td></tr>`:""];
+    return `<tr><td><button class="tog" data-t="og${i}">▸</button> ${esc(name||g)}</td>${anl.map(k=>num(s(k))).join("")}${num(sum(g))}<td class="n">${L.length}</td></tr>`+sub.join("");};
+  const tg=gem.reduce((t,g)=>t+sum(g),0), ts=sam.reduce((t,g)=>t+sum(g),0), leer=anl.map(()=>"<td></td>").join("");
+  const nG=gem.reduce((t,g)=>t+by[g].length,0);
+  let html=`<section class="block"><div class="tbl"><table><tr><th>Gemeinde</th>${anl.map(k=>`<th>${ANL_N[k]}</th>`).join("")}<th>Summe ${j}</th><th>Zeilen</th></tr>
+  ${gem.map((g,i)=>zeile(g,i)).join("")}
+  <tr class="sum"><td>Zusammen in den Gemeinden</td>${leer}${num(tg)}<td class="n">${nG}</td></tr>
+  ${sam.length?`<tr><td colspan="${anl.length+3}" class="hint" style="padding-top:14px"><b>Nicht einer Gemeinde zugeordnet</b>: Der Plan nennt keinen Ort oder teilt nicht nach Orten auf. Es gibt keine Schätzung.</td></tr>
+  ${sam.map((g,k)=>zeile(g,gem.length+k,ORTE_SN[g])).join("")}
+  <tr class="sum"><td>Zusammen ohne Gemeinde</td>${leer}${num(ts)}<td class="n">${rows.length-nG}</td></tr>`:""}
+  </table></div><p class="hint">Zuschüsse: Transferkonten der Teilergebnispläne von 2025 bis 2030 ${beleg("HH2027_T1",120)} und Zeilen der Anlage 1 mit Ort; Anlagen 2 bis 4: Einzelzeilen mit Ortsangabe. Ein Klick auf ▸ zeigt die Zeilen mit Beleg.</p></section>`;
   const st={};D.produkte.filter(p=>p.ort).forEach(p=>(st[p.ort]=st[p.ort]||[]).push(p));
   html+=`<section class="block weitere"><h2>${WD}</h2><details class="spez"><summary>Wie die Zuordnung zu Gemeinden entsteht</summary><div class="spez-in"><p class="hint" style="max-width:80ch">${ORTE_METHODE}</p></div></details><details class="spez"><summary>Standorte von Produkten</summary><div class="spez-in"><p class="hint">Schulen, Hallen, Museen u. a., deren Produkt genau einer Gemeinde zugeordnet ist. Ohne Betragssumme: Das Produktergebnis enthält auch Leistungen ohne Ortsbezug.</p>
   <div class="tbl"><table><tr><th>Gemeinde</th><th style="text-align:left">Produkte</th></tr>${Object.keys(st).sort().map(g=>`<tr><td>${esc(g)}</td><td>${st[g].map(p=>`<a href="#p-${p.nr}">${p.nr}</a> ${esc(p.bez)}`).join("<br>")}</td></tr>`).join("")}</table></div></div></details></section>`;

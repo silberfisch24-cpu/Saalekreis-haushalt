@@ -7,7 +7,8 @@ Einrichtungen am Ort betreibt (Burg Querfurt, Schulen, Museen, Musikschulen, Hal
 Laufender Betrieb je Produkt und Jahr = ordentliche Aufwendungen (Z. 17)
   − bilanzielle Abschreibungen (Z. 16, sonst doppelt mit den Investitionen der Anl. 3)
   − Transferaufwendungen (Z. 13, stehen einzeln im Transferabgleich, analysen/abgleich_transfers)
-  − Erhaltungsaufwand der Anl. 2 mit diesem Produkt (steht einzeln in Spalte Anl. 2).
+  − Erhaltungsaufwand der Anl. 2 mit diesem Produkt (steht einzeln in Spalte Anl. 2)
+  − Erstattungen an Gemeinden (Konten 5452…, Z. 14; stehen als Block C im Transferabgleich).
 Interne Leistungsbeziehungen (Z. 23/24) bleiben außen vor. Daneben werden ordentliche Erträge (Z. 9) und das
 Ergebnis (Z. 25, Zuschussbedarf laut Plan) ausgegeben.
 
@@ -74,6 +75,10 @@ def main():
             JOIN anlage_zeile a ON a.zeile_id=v.anlage_zeile_id
             WHERE a.anlage='Anl2_Erhaltung' AND a.zeilentyp='Detail' AND a.dokument_id=? AND a.produkt_nr IS NOT NULL""", (DOK,)):
         anl2.setdefault(p, {})[j] = anl2.get(p, {}).get(j, 0) + b
+    erst = {}
+    for p, j, b in con.execute("""SELECT produkt_nr, jahr, betrag_eur FROM wert WHERE planjahr=2027 AND dokument_id=?
+            AND plan='Ergebnisplan' AND ebene='konto' AND zeile_nr=14 AND sachkonto LIKE '5452%'""", (DOK,)):
+        erst.setdefault(p, {})[j] = erst.get(p, {}).get(j, 0) + b
     zeilen = []
     for p in sorted(w):
         b, s1 = prod.get(p, ("", None))
@@ -88,10 +93,11 @@ def main():
                  quelle=f"{DOK} S. {x.get('s')}")
         for j in JAHRE:
             a17, a16, a13, e9, e25 = (x.get(z, {}).get(j, 0.0) for z in (17, 16, 13, 9, 25))
-            r[f"betrieb_{j}"] = round(a17 - a16 - a13 - anl2.get(p, {}).get(j, 0.0), 2)
+            r[f"betrieb_{j}"] = round(a17 - a16 - a13 - anl2.get(p, {}).get(j, 0.0) - erst.get(p, {}).get(j, 0.0), 2)
             r[f"ertrag_{j}"] = round(e9, 2)
             r[f"ergebnis_{j}"] = round(e25, 2)
             r[f"auf17_{j}"], r[f"abschr_{j}"], r[f"transfer_{j}"], r[f"anl2_{j}"] = a17, a16, a13, anl2.get(p, {}).get(j, 0.0)
+            r[f"erstattung_{j}"] = erst.get(p, {}).get(j, 0.0)
         zeilen.append(r)
     # Abgleich gegen den Gesamtergebnisplan
     ges = {(zn, j): b for zn, j, b in con.execute("""SELECT zeile_nr, jahr, betrag_eur FROM wert WHERE planjahr=2027
@@ -106,7 +112,7 @@ def main():
             if abs(rest) > 0.5:
                 fehler.append((zn, j, rest))
     felder = ["produkt", "bezeichnung", "bereich", "einstufung", "gemeinde", "grund", "beleg", "quelle"] + \
-             [f"{k}_{j}" for k in ("betrieb", "ertrag", "ergebnis", "auf17", "abschr", "transfer", "anl2") for j in JAHRE]
+             [f"{k}_{j}" for k in ("betrieb", "ertrag", "ergebnis", "auf17", "abschr", "transfer", "anl2", "erstattung") for j in JAHRE]
     with open(HIER / "einrichtungen.csv", "w", encoding="utf-8", newline="") as fh:
         wr = csv.DictWriter(fh, felder, delimiter=";")
         wr.writeheader()

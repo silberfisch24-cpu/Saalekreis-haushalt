@@ -15,7 +15,8 @@ bis 2030 mit den Zeilen 9, 13, 16 und 17 des Gesamtergebnisplans überein, der R
 Ordentliche Aufwendungen des Produkts (Z. 17) ohne
 - bilanzielle Abschreibungen (Z. 16), sonst doppelt mit den Investitionen der Anlage 3,
 - Transferaufwendungen (Z. 13), die im Transferabgleich (`analysen/abgleich_transfers`) einzeln stehen,
-- Erhaltungsaufwand der Anlage 2 mit diesem Produkt, der in der Ansicht eine eigene Spalte hat.
+- Erhaltungsaufwand der Anlage 2 mit diesem Produkt, der in der Ansicht eine eigene Spalte hat,
+- Erstattungen an Gemeinden (Konten 5452…, Z. 14), die im Transferabgleich als Block C stehen (2027 9,38 Mio. €).
 
 Interne Leistungsverrechnungen (Z. 23/24) bleiben außen vor. Für 2025 nennt Anlage 2 kein Ist. Der Betrieb 2025 enthält
 deshalb den Erhaltungsaufwand, ohne dass er doppelt zählt. Daneben stehen die ordentlichen Erträge (Z. 9) und der
@@ -25,10 +26,13 @@ Zuschussbedarf laut Plan (Z. 25).
 
 | Einstufung | Produkte | Betrieb 2027 |
 |---|---:|---:|
-| Gemeinde (Standort laut Plan) | 38 | 19,09 Mio. € |
+| Gemeinde (Standort laut Plan) | 38 | 18,77 Mio. € |
 | außerhalb (Musikschule „Carl Loewe“ Halle) | 1 | 1,07 Mio. € |
-| kreisweit (ohne festen Standort) | 108 | 254,96 Mio. € |
-| zusammen | 147 | 275,13 Mio. € |
+| kreisweit (ohne festen Standort) | 108 | 245,91 Mio. € |
+| zusammen | 147 | 265,75 Mio. € |
+
+Probe 2027: Betrieb 265,75 + Transfers Z. 13 202,15 + Erstattungen 9,38 + Abschreibungen 17,95 + Anlage 2 der Produkte
+ergibt die ordentlichen Aufwendungen Z. 17 von 515,28 Mio. € (S. 120).
 
 Beispiel Burg Querfurt 2027: Aufwand 2,21 Mio. € abzüglich Abschreibungen 0,60 Mio. € und Anlage 2 0,05 Mio. € ergibt
 einen Betrieb von 1,55 Mio. €. Der Zuschussbedarf nach Erträgen und interner Verrechnung beträgt 1,72 Mio. € (S. 502–504).

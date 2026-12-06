@@ -1,0 +1,8 @@
+produkt|einstufung|gemeinde|grund|beleg
+# Standort aus der Ortszuordnung der Datenbank (E-010, v_ort_objekt) gilt automatisch; hier nur Ergänzungen und Abweichungen.
+25213|gemeinde|Querfurt|Kreisbauernmuseum: „Kulturpflege … der Region Querfurt“, Maßnahme „Bauernmuseum“ mit der Stadt Querfurt (Zuordnung T5)|HH2027_T1 S. 505, 108–109
+26313|außerhalb|Halle (Saale)|Kreismusikschule „Carl Loewe“ Halle, Standort außerhalb des Landkreises (Zuordnung T5)|HH2027_T1 S. 516
+22118|gemeinde|Merseburg; Mücheln|GB-Schule an zwei Standorten laut Produktname, nicht aufgeteilt|HH2027_T1 S. 447
+21622|gemeinde|Landsberg|Sekundarschule „An der Doppelkapelle“ Landsberg laut Anlage 2 HH 2026 (HH 2027 nennt keinen Ort)|HH2026_T1 S. 100; HH2025_T1 S. 95
+21624|gemeinde|Salzatal|Sekundarschule „An der Weinstraße“ Höhnstedt laut Anlage 2 HH 2026; Höhnstedt ist Ortsteil von Salzatal (data/orte/ortsteile.csv)|HH2026_T1 S. 101; HH2025_T1 S. 96
+21911|gemeinde|Bad Dürrenberg|Gemeinschaftsschule „J. G. Borlach“ Bad Dürrenberg laut Anlage 2 HH 2026 (HH 2027 nennt keinen Ort)|HH2026_T1 S. 103; HH2025_T1 S. 98

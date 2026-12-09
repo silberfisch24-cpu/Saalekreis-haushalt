@@ -1,6 +1,6 @@
 # V3 – Tilgung, Zinsen und Verpflichtungsermächtigungen 2021–2030
 
-> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage**; Ist und Finanzplanung so, wie der HH 2027 sie ausweist. Frühere VE aus den Haushaltsplänen 2024–2026.
+> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 b42599e7b306…). HH 2027, Planstand **Vorlage**; Ist und Finanzplanung so, wie der HH 2027 sie ausweist. Frühere VE aus den Haushaltsplänen 2024–2026.
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1`; andere Dokumente mit Kennung (`HH2024_KF`, `HH2025_T1`, `HH2026_T1`, `HH2026_NT1` = 1. Nachtrag 2026, `HH2027_ANL3`, `HH2027_VORLAGE`). **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung · **[M]** = Modellrechnung mit Annahme · **[KI]** = Einschätzung der KI, keine Feststellung.
 

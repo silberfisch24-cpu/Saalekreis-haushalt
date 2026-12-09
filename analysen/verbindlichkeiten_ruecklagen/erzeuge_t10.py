@@ -5,6 +5,7 @@ Erzeugt aus db/haushalt.sqlite, db/haushalt_2026.sqlite und den PDFs HH 2024/202
   V1_VERBINDLICHKEITEN_RUECKLAGEN.md   – Schulden, Verbindlichkeiten, Rücklagen, Sonderrücklage 2025–2030
   V2_SONDERVERMOEGEN.md                – Sondervermögen Infrastruktur im Plan und Prüfung der These Christians
   V3_SCHULDENDIENST_VE.md              – Tilgung, Zinsen und Verpflichtungsermächtigungen 2021–2030
+  V4_EIGENKAPITAL.md                   – Eigenkapital 2021–2030 und Überschuldung
   README.md                            – Übersicht
   out/sv_massnahmen.csv                – alle Maßnahmen mit Mitteln aus dem Sondervermögen (Anlage 3)
   out/vorjahresvergleich_modell.csv    – Abgleich der SV-Maßnahmen mit den Plänen 2024–2026 und dem 1. Nachtrag 2026
@@ -159,6 +160,15 @@ TB = {
     "ve26_s21": (DOK, 21, "Die Verpflichtungsermächtigungen wurden auf 32.832,0 TEUR festgesetzt."),
     "ve26_s22": (DOK, 22, "Reduzierung VE 9.125,3 TEUR"),
     "ja25_rpa": (DOK, 22, "Der Jahresabschluss 2025 wurde vollständig erstellt und dem Rechnungsprüfungsamt übergeben."),
+    # V4 Eigenkapital
+    "ek_s22": (DOK, 22, "Eigenkapital 130.081.370,81 135.548.488,26 134.279.156,45 139.763.098,95 168.496.468,31"),
+    "rl_s22": (DOK, 22, "Rücklagen 26.562.807,85 31.619.552,04 32.881.367,80 31.230.976,97 36.485.580,76"),
+    "srl_s22": (DOK, 22, "Sonderrücklage 6.489.422,88 14.352.279,38 16.039.894,18 12.158.909,48 24.638.265,96"),
+    "jue_s22": (DOK, 22, "Jahresüberschuss 5.801.276,91 5.438.727,14 -1.232.562,31 5.481.490,00 28.697.083,35"),
+    "ek_s94": (DOK, 94, "Ab dem HHJ 2026 weist die mittelfristige Finanzplanung erhebliche Haushaltsfehlbeträge aus, so "
+                       "dass sich dadurch das Eigenkapital verringern wird."),
+    "ausgl_s94": (DOK, 94, "ab dem HHJ 2028 nicht mehr gegeben"),
+    "nt25_s19": (DOK, 19, "um 5.664,9 TEUR auf 11.501,8 TEUR reduziert"),
 }
 
 # Maßnahmen mit Sondervermögen: Schlüssel (produkt, massnahme) → Name, Beginn laut Plan, Gesamtkosten TEUR, Belegschlüssel
@@ -185,7 +195,8 @@ DB26 = ROOT / "db" / "haushalt_2026.sqlite"                  # HH2026_T1 (Satzun
 PDF = {"HH2024_KF": "raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf",
        "HH2025_T1": "raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf",
        "JA2023": "raw/pdf/2023_JA_Jahresabschluss.pdf",
-       "JA2024": "raw/pdf/2024_JA_Jahresabschluss.pdf"}
+       "JA2024": "raw/pdf/2024_JA_Jahresabschluss.pdf",
+       "JA2022": "raw/pdf/2022_JA_Jahresabschluss.pdf"}
 PLAN = {"HH2024_KF": (2024, "Beschluss (Kurzfassung, BV 575/2023/1)"), "HH2025_T1": (2025, "Beschluss (BV 724/2024/1)"),
         "HH2026_T1": (2026, "Beschluss (BV 871/2025)"), "HH2026_NT1": (2026, "1. Nachtrag (BV 973/2026)")}
 SPALTEN = {"HH2024_KF": [2023, 2024, 2025, 2026, 2027], "HH2025_T1": [2024, 2025, 2026, 2027, 2028],
@@ -321,6 +332,12 @@ TB_VJ = {
     "hh26_rz": ("HH2026_T1", 114, "11171-Q096100-01.0419 1.400,0 3.350,0 0,0 0,0 0,0"),
     "hh27_rz": (DOK, 106, "11171-Q096100-01.0419 0,0 2.100,0 0,0 0,0 0,0 2027 - Neubau Rechenzentrum"),
     "hh27_fs": (DOK, 108, "22118-Q096100-01.0263 100,0 550,0 4.000,0 4.000,0 0,0 Ersatzneubau Förderschule GE"),
+    "ja22_ek": ("JA2022", 10, "Summe: Eigenkapital 130.081.370,81 135.548.488,26"),
+    "ja22_eb": ("JA2022", 10, "1.1.1 Rücklage aus der Eröffnungsbilanz 48.097.447,91 48.125.838,22"),
+    "ja22_sopo": ("JA2022", 10, "Summe: Sonderposten 128.106.962,56 134.837.624,94"),
+    "ja24_ek": ("JA2024", 13, "Summe: Eigenkapital 134.279.156,45 139.763.098,95"),
+    "ja24_eb": ("JA2024", 13, "1.1.1 Rücklage aus der Eröffnungsbilanz 48.089.068,72 48.091.521,22"),
+    "ja24_sopo": ("JA2024", 13, "Summe: Sonderposten 137.593.241,54 171.932.707,19"),
     "hh27_her": (DOK, 36, "Ist 2021 Ist 2022 Ist 2023 Ist 2024 Ist 2025 Plan 2026 Plan + HER + HER + HER + HER 2027"),
     # V3: Verpflichtungsermächtigungen früherer Haushaltssatzungen (Beträge und Fälligkeiten)
     "ve22_kf": ("HH2024_KF", 19, "Die Verpflichtungsermächtigungen wurden auf 4.930,0 TEUR festgesetzt."),
@@ -624,7 +641,7 @@ def bericht_v1(d, sha):
     pruefe("Zuwachs Pos. 1.2.1 (S. 769) = 22.788,2 + 1.428,7 − 1.746,8 = 22.470,1",
            round(d_inv) == 22788200 + 1428700 - 1746800, teur(d_inv))
     diff_ord = rl["ord"][1] - ord92
-    pruefe("Ordentliche Rücklage S. 769 ≠ S. 92 (offener Widerspruch P-24, nur ausgewiesen)", round(diff_ord) == 4933900)
+    pruefe("Ordentliche Rücklage S. 769 − S. 92 = 4.933,9 TEUR (S. 769 laut Verwaltung fehlerhaft, P-24 geklärt)", round(diff_ord) == 4933900)
     sonst = {j: z25[j] - kred[j] for j in kred}
     # Jahresabschlüsse 2023/2024 (Bilanz Passiva; Spalten Vorjahr | Berichtsjahr)
     ja = {}
@@ -671,9 +688,9 @@ def bericht_v1(d, sha):
              f"gegenüber Ende 2025; der Höchststand liegt 2029 bei {mio(stand[2029])} Mio. EUR [R] (S. 36, S. 94). Zusätzlich rechnet der Plan ab 2028 mit Kassenkrediten, weil der "
              f"Finanzmittelbestand bis 2030 auf {mio(fmb[2030])} Mio. EUR fällt (S. 122). Beide Rücklagen sind Ende 2026 "
              "nahezu verbraucht: Die Sonderrücklage für Investitionen sinkt von 24,6 auf 2,2 Mio. EUR, weil sie die aus "
-             "2025 übertragenen Investitionen bezahlt (S. 92). Für die ordentliche Rücklage nennt der Plan zwei "
-             f"verschiedene Stände zum Jahresbeginn 2027, {teur(ord92)} TEUR (S. 92) und {teur(rl['ord'][1])} TEUR "
-             f"(S. 769); die Differenz von {teur(diff_ord)} TEUR ist ungeklärt. Die Jahresabschlüsse 2023 und 2024 "
+             "2025 übertragenen Investitionen bezahlt (S. 92). Für die ordentliche Rücklage zu Beginn 2027 gilt "
+             f"{teur(ord92)} TEUR (S. 92); der Wert {teur(rl['ord'][1])} TEUR auf S. 769 ist nach Auskunft der "
+             f"Verwaltung vom 07.12.2026 fehlerhaft und wird korrigiert. Die Jahresabschlüsse 2023 und 2024 "
              f"zeigen, woher der Kreis kommt: Die Investitionskredite lagen laut Bilanz Ende 2022 bis 2024 stabil bei "
              f"{mio(ja['kred'][2022])}, {mio(ja['kred'][2023])} und {mio(ja['kred'][2024])} Mio. EUR, die frei verfügbare "
              f"ordentliche Rücklage zwischen {mio(min(ja['frei'].values()))} und {mio(max(ja['frei'].values()))} Mio. EUR, Kassenkredite gab "
@@ -729,7 +746,7 @@ def bericht_v1(d, sha):
              "Investitionskredite entsprechen den Schuldenständen auf S. 36. Die Übersicht endet mit dem Stand zu "
              "Beginn 2027 und zeigt die Neuaufnahme 2027 noch nicht.\n")
 
-    L.append("## 3 Ordentliche Rücklage – zwei Stände für denselben Stichtag\n")
+    L.append("## 3 Ordentliche Rücklage zu Beginn 2027 – S. 92 gilt, S. 769 wird korrigiert\n")
     L.append("| TEUR | Vorbericht S. 92 | Rücklagenübersicht S. 769 |\n|---|---:|---:|")
     L.append(f"| Stand 31.12.2025 / Beginn 2026 | 36.485,6 | {teur(rl['ord'][0])} |")
     L.append("| + Zuführung Ergebnis 2025 | +26.950,2 | keine Herleitung |")
@@ -737,10 +754,14 @@ def bericht_v1(d, sha):
     L.append("| − Ausgleich Ergebnisplan 2026 | −38.112,3 | |")
     L.append(f"| **voraussichtlich 31.12.2026 / Beginn 2027** | **{teur(ord92)}** | **{teur(rl['ord'][1])}** |")
     L.append(f"| Differenz [R] | | {teur(diff_ord, True)} |\n")
-    L.append("Beide Werte gelten für denselben Stichtag und dieselbe Rücklage. S. 769 versieht den Wert mit der Fußnote "
-             "„stehen zum Haushaltsausgleich zur Verfügung“. Die Beschlussvorlage nennt 19,6 Mio. EUR „gemäß "
-             "Jahresabschluss 2025“ (`HH2027_VORLAGE` S. 1), das entspricht dem Wert von S. 92. Welcher Stand gilt, "
-             "entscheidet Christian (P-24); dieser Bericht löst den Widerspruch nicht auf.\n")
+    L.append("**Geklärt (P-24).** Das Amt für Finanzwesen hat am 07.12.2026 auf eine Rückfrage der Fraktion bestätigt: "
+             f"Planmäßig stehen zu Beginn 2027 {teur(ord92)} TEUR zur Verfügung (Herleitung S. 92). Der Wert "
+             f"{teur(rl['ord'][1])} TEUR auf S. 769 enthielt eine Ergebnisverbesserung 2026 von 5,0 Mio. EUR, mit der "
+             "im August 2026 gerechnet wurde; die Übersicht wurde nicht angepasst, eine Korrektur ist veranlasst. Nach der "
+             "aktuellen Hochrechnung erwartet die Verwaltung für 2026 eine Ergebnisverbesserung von rund 10,0 Mio. EUR; "
+             "dann wäre die Rücklage zu Beginn 2027 entsprechend höher (Mitteilung Amt für Finanzwesen vom 07.12.2026, "
+             "nicht im Repo). Die Beschlussvorlage nennt 19,6 Mio. EUR „gemäß Jahresabschluss 2025“ (`HH2027_VORLAGE` "
+             "S. 1); gemeint ist der Stand nach Ausgleich 2026.\n")
     L.append("### 3.1 Rücklagen in den Jahresabschlüssen 2022–2024\n")
     L.append("| TEUR | 31.12.2022 | 31.12.2023 | 31.12.2024 | 31.12.2025 |\n|---|---:|---:|---:|---:|")
     L.append("| Rücklage aus Überschüssen des ordentlichen Ergebnisses (Bilanz) | " +
@@ -808,8 +829,8 @@ def bericht_v1(d, sha):
     L.append("| Aussage der Verwaltung | Zahlen im Plan | Bewertung |\n|---|---|---|")
     L.append("| „Der Bestand der Rücklage beträgt gemäß Jahresabschluss 2025 19,6 Mio. EUR.“ (`HH2027_VORLAGE` S. 1) | "
              "Laut Jahresabschluss 2025 (S. 22, S. 92) 36,5 Mio. EUR zum 31.12.2025; 19,7 Mio. EUR ist der "
-             "voraussichtliche Stand Ende 2026 nach Ausgleich 2026 (S. 92); S. 769 nennt 24,6 Mio. EUR. | Ungenau "
-             "(Stichtag falsch bezeichnet); dritter Wert ungeklärt (P-19, P-24). |")
+             "voraussichtliche Stand Ende 2026 nach Ausgleich 2026 (S. 92); S. 769 nennt 24,6 Mio. EUR, laut Verwaltung "
+             "fehlerhaft (07.12.2026). | Ungenau (Stichtag falsch bezeichnet); S. 769 wird korrigiert (P-19, P-24). |")
     L.append("| „Mittel aus der Sonderrücklage für Investitionen stehen nicht mehr zur Verfügung.“ (`HH2027_ANL3` S. 14) "
              "| Bestand Ende 2026 2.168,2 TEUR, 2027 vollständig eingesetzt (S. 35, S. 92). | Stimmt ab 2028. Fußnote "
              "S. 769 („zum Haushaltsausgleich“) widerspricht dem Einsatz für Investitionen. |")
@@ -823,12 +844,10 @@ def bericht_v1(d, sha):
              "109.185,2 TEUR (S. 122), davon ca. 80 % gebunden (S. 35). | Stimmt für 2025. |")
     L.append("")
     L.append("## 7 Offene Fragen an die Verwaltung\n")
-    L.append(f"1. Welcher Stand der ordentlichen Rücklage gilt zu Beginn 2027: {teur(ord92)} TEUR (S. 92) oder "
-             f"{teur(rl['ord'][1])} TEUR (S. 769)? Woraus ergibt sich die Differenz von {teur(diff_ord)} TEUR?")
-    L.append("2. Steht die Sonderrücklage von 2.168,2 TEUR für den Haushaltsausgleich (S. 769) oder für Investitionen "
+    L.append("1. Steht die Sonderrücklage von 2.168,2 TEUR für den Haushaltsausgleich (S. 769) oder für Investitionen "
              "2027 (S. 35) zur Verfügung?")
-    L.append(f"3. Was enthält Zeile 25 des Finanzplans 2029 über die Kreditaufnahme hinaus ({teur(sonst[2029])} TEUR)?")
-    L.append("4. Wie wird 2026 „erwirtschaftete Abschreibung“ von 3.303,9 TEUR bei einem Fehlbetrag von 38,1 Mio. EUR "
+    L.append(f"2. Was enthält Zeile 25 des Finanzplans 2029 über die Kreditaufnahme hinaus ({teur(sonst[2029])} TEUR)?")
+    L.append("3. Wie wird 2026 „erwirtschaftete Abschreibung“ von 3.303,9 TEUR bei einem Fehlbetrag von 38,1 Mio. EUR "
              "begründet?\n")
     atlas = {"id": "V1", "titel": "V1 – Verbindlichkeiten, Rücklagen und Sonderrücklage",
              "datei": "analysen/verbindlichkeiten_ruecklagen/V1_VERBINDLICHKEITEN_RUECKLAGEN.md",
@@ -1537,6 +1556,158 @@ def bericht_v3(d, sha, v1):
     return "\n".join(L), atlas, sd
 
 
+# ------------------------------------------------------------------ Bericht V4 (Eigenkapital und Überschuldung)
+HOCHRECHNUNG_26 = 10000000.0   # Ergebnisverbesserung 2026 laut Mitteilung Amt für Finanzwesen vom 07.12.2026 (nicht im Repo)
+
+
+def bericht_v4(d, sha, q):
+    IST = list(range(2021, 2026))
+    PL = list(range(2026, 2031))
+    ek = dict(zip(IST, zahlen(TB["ek_s22"][2])[-5:]))
+    jue = dict(zip(IST, zahlen(TB["jue_s22"][2])[-5:]))
+    srl = dict(zip(IST, zahlen(TB["srl_s22"][2])[-5:]))
+    rl_frei = dict(zip(IST, zahlen(TB["rl_s22"][2])[-5:]))
+    pruefe("Eigenkapital 2021/2022 S. 22 = Bilanz JA 2022", [ek[2021], ek[2022]] == tbz("ja22_ek"))
+    pruefe("Eigenkapital 2023/2024 S. 22 = Bilanz JA 2024", [ek[2023], ek[2024]] == tbz("ja24_ek"))
+    for j in (2022, 2023, 2024, 2025):
+        pruefe(f"Eigenkapital {j} = Vorjahr + Jahresergebnis (S. 22), Abweichung < 0,1 Mio. EUR",
+               abs(ek[j - 1] + jue[j] - ek[j]) < 1e5, mio(ek[j] - ek[j - 1] - jue[j]))
+    eb = {2021: tbz("ja22_eb")[0], 2022: tbz("ja22_eb")[1], 2023: tbz("ja24_eb")[0], 2024: tbz("ja24_eb")[1]}
+    sopo = {2021: tbz("ja22_sopo")[0], 2022: tbz("ja22_sopo")[1], 2023: tbz("ja24_sopo")[0], 2024: tbz("ja24_sopo")[1]}
+    erg = {j: d.e(22, j) for j in [2025] + PL}
+    pruefe("Jahresergebnis 2025 Ergebnisplan (S. 120) = S. 22", abs(erg[2025] - jue[2025]) < 0.01)
+    reste = 5657400.0
+    pruefe("Haushaltsreste Ergebnishaushalt 2025 = 5.657,4 TEUR (S. 92)", "5.657,4" in TB["rl_92_reste"][2])
+    haupt, hoch, ohne = {}, {}, {}
+    a = ek[2025] - reste
+    for j in PL:
+        a += erg[j]
+        haupt[j] = a
+        hoch[j] = a + HOCHRECHNUNG_26
+        ohne[j] = a + reste
+    summe = sum(erg[j] for j in PL)
+    pruefe("Fehlbeträge 2026–2030 = 206,3 Mio. EUR [R]", mio(summe) == "−206,3")
+    pruefe("Eigenkapital Ende 2026 − ordentliche Rücklage S. 92 = übriges Eigenkapital ≈ 105 Mio. EUR (Plausibilität)",
+           100e6 < haupt[2026] - 19666100 < 110e6, mio(haupt[2026] - 19666100))
+    jahr = lambda r: min(j for j in PL if r[j] < 0)
+    j_u, j_h, j_o = jahr(haupt), jahr(hoch), jahr(ohne)
+    pruefe("Eigenkapital aufgebraucht 2030 in allen Varianten [R]", j_u == j_h == j_o == 2030)
+    fehl27 = -erg[2027] - 19666100
+    alle = {**ek, **haupt}
+
+    L = []
+    L.append("# V4 – Eigenkapital und Überschuldung 2021–2030\n")
+    L.append(f"> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus "
+             f"`db/haushalt.sqlite` (SHA-256 {sha[:12]}…). HH 2027, Planstand **Vorlage**; Ist 2021–2025 laut Vorbericht "
+             "und Jahresabschlüssen 2022 und 2024. Rechtsgrundlage: KVG LSA (R-Q01, Seitenzahlen der Broschüre), KomHVO "
+             "(R-Q15).\n>\n> **Belege:** „S.“ = PDF-Seite in `HH2027_T1`; `JA2022`/`JA2024` = Jahresabschluss, PDF-Seite. "
+             "**Kennzeichnung:** ohne Zusatz = Fakt · **[R]** = Rechnung · **[KI]** = Einschätzung der KI.\n")
+    L.append("## Kernaussage\n")
+    kern = (f"Nach dem Haushaltsentwurf ist das Eigenkapital des Landkreises **im Jahr 2030 aufgebraucht**; damit wäre der "
+            f"Kreis 2030 überschuldet im Sinne von § 98 Abs. 5 KVG LSA [R]. Die geplanten Fehlbeträge 2026 bis 2030 von "
+            f"zusammen {mio(-summe)} Mio. EUR (S. 120) zehren das Eigenkapital von {mio(ek[2025])} Mio. EUR Ende 2025 "
+            f"(S. 22) auf; Ende 2029 bleiben nur {mio(haupt[2029])} Mio. EUR, Ende 2030 fehlen {mio(-haupt[2030])} Mio. EUR "
+            f"[R]. Auch mit der von der Verwaltung erwarteten Verbesserung 2026 um 10 Mio. EUR tritt die Überschuldung "
+            f"2030 ein.")
+    L.append(kern + "\n")
+    L.append("## 1 Eigenkapital und Überschuldung\n")
+    L.append("### Worum es geht\n")
+    L.append("Das Eigenkapital ist in der Bilanz der Teil des Vermögens, der nicht durch Schulden und Fördermittel "
+             "finanziert ist. Jeder Fehlbetrag im Ergebnishaushalt verringert es. Ist es aufgebraucht, ist der Kreis "
+             "überschuldet: Das Gesetz verbietet das und verlangt dann ein Konsolidierungskonzept.\n")
+    L.append("### Auf einen Blick\n")
+    blick = (f"Bis 2025 wuchs das Eigenkapital von {mio(ek[2021])} auf {mio(ek[2025])} Mio. EUR (S. 22). Ab 2026 plant "
+             f"der Kreis jedes Jahr Fehlbeträge zwischen {mio(-max(erg[j] for j in PL))} und "
+             f"{mio(-min(erg[j] for j in PL))} Mio. EUR (S. 120); das Eigenkapital sinkt dadurch auf {mio(haupt[2027])} "
+             f"Mio. EUR Ende 2027 und {mio(haupt[2029])} Mio. EUR Ende 2029 und ist 2030 aufgebraucht [R]. Der "
+             "Vorbericht sagt dazu nur, das Eigenkapital werde sich „verringern“ (S. 94).")
+    L.append(blick + "\n")
+    L.append("**Grafik (Atlas):** Säulen Eigenkapital 31.12. 2021–2030, Ist und Plan unterschieden, Nulllinie markiert, "
+             "2030 unter null als Überschuldung (Daten: `out/t10_atlas.json`, Schlüssel `eigenkapital`).\n")
+    L.append("### Weitere Details\n")
+    L.append("**Entwicklung** (Mio. EUR, 31.12.)\n")
+    J = IST + PL
+    L.append("| | " + " | ".join(("Ist " if j <= 2025 else "") + str(j) for j in J) + " |")
+    L.append("|---|" + "---:|" * len(J))
+    L.append("| Jahresergebnis | " + " | ".join(mio(jue[j] if j <= 2025 else erg[j]) for j in J) + " |")
+    L.append("| **Eigenkapital** [R ab 2026] | " + " | ".join(f"**{mio(alle[j])}**" for j in J) + " |")
+    L.append("| Variante Hochrechnung 2026 [R] | " + " | ".join(mio(hoch[j]) if j in hoch else "" for j in J) + " |")
+    L.append("| darunter Rücklage aus der Eröffnungsbilanz | " + " | ".join(mio(eb[j]) if j in eb else "" for j in J) + " |")
+    L.append("| darunter freie ordentliche Rücklage | " + " | ".join(mio(rl_frei[j]) for j in IST) + " | 19,7 |"
+             + " |" * 4)
+    L.append("| darunter Sonderrücklage | " + " | ".join(mio(srl[j]) for j in IST) + " | 2,2 |" + " |" * 4)
+    L.append("| nachrichtlich: Sonderposten (kein Eigenkapital) | " + " | ".join(mio(sopo[j]) if j in sopo else ""
+                                                                             for j in J) + " |\n")
+    L.append("Belege: Eigenkapital, freie Rücklage, Sonderrücklage und Jahresergebnis 2021–2025 S. 22, für 2021–2024 gleich "
+             "der Bilanz (`JA2022` S. 10, `JA2024` S. 13); Rücklage aus der Eröffnungsbilanz und Sonderposten ebd.; "
+             "Jahresergebnis 2026–2030 Ergebnisplan Zeile 22, S. 120; Rücklagen Ende 2026 S. 92. Der Jahresabschluss 2025 "
+             "ist erstellt, aber noch nicht geprüft (S. 22).\n")
+    L.append(f"- **Rechnung [R]:** Eigenkapital Ende 2025 ({teur(ek[2025])} TEUR), vermindert um die Haushaltsreste 2025 "
+             f"({teur(reste)} TEUR, S. 92) und die geplanten Jahresergebnisse. Das ist dieselbe Rechnung, mit der die "
+             "Verwaltung die ordentliche Rücklage von 19,7 Mio. EUR zu Beginn 2027 herleitet (S. 92; bestätigt mit "
+             "Mitteilung vom 07.12.2026).")
+    L.append(f"- **Variante Hochrechnung 2026:** Die Verwaltung erwartet für 2026 „vorsichtig gerechnet“ eine "
+             f"Ergebnisverbesserung von rund 10,0 Mio. EUR (Mitteilung Amt für Finanzwesen vom 07.12.2026, nicht im Repo). "
+             f"Dann bleiben Ende 2029 {mio(hoch[2029])} Mio. EUR; 2030 ist das Eigenkapital trotzdem aufgebraucht "
+             f"({mio(hoch[2030])} Mio. EUR) [R]. Ohne Abzug der Haushaltsreste wären es Ende 2029 {mio(ohne[2029])} und "
+             f"Ende 2030 {mio(ohne[2030])} Mio. EUR [R].")
+    L.append(f"- **Was zuerst verbraucht wird:** Frei für den Haushaltsausgleich ist nur die ordentliche Rücklage von 19,7 "
+             f"Mio. EUR zu Beginn 2027 (S. 92). Sie reicht nicht für den Fehlbetrag 2027 von {mio(-erg[2027])} Mio. EUR; es "
+             f"fehlen {mio(fehl27)} Mio. EUR [R]. Danach werden die Fehlbeträge vorgetragen (§ 24 Abs. 1 KomHVO) und "
+             "zehren das übrige Eigenkapital auf: das Basis-Reinvermögen (Rücklage aus der Eröffnungsbilanz, 48,1 Mio. "
+             "EUR) und die Rücklage, die an finanziertes Anlagevermögen gebunden ist (S. 769). Diese Teile stehen nicht "
+             "für den Ausgleich zur Verfügung, zählen aber zum Eigenkapital; erst wenn auch sie aufgezehrt sind, ist der "
+             "Kreis überschuldet.")
+    L.append("- **Sonderposten** (2024: 171,9 Mio. EUR, `JA2024` S. 13) sind Fördermittel und Zuschüsse, die über die "
+             "Nutzungsdauer aufgelöst werden. Sie stehen in der Bilanz als eigener Posten neben dem Eigenkapital und "
+             "schützen nicht vor Überschuldung.")
+    L.append("- **Rechtslage.** § 98 Abs. 5 KVG LSA: „Die Kommune darf sich nicht überschulden. Sie ist überschuldet, wenn "
+             "nach der Haushaltsplanung das Eigenkapital im Haushaltsjahr aufgebraucht wird oder in der Vermögensrechnung "
+             "ein ‚Nicht durch Eigenkapital gedeckter Fehlbetrag‘ auszuweisen ist.“ (R-Q01, S. 59). Bei Überschuldung ist "
+             "ein Haushaltskonsolidierungskonzept aufzustellen, auch wenn der Haushaltsausgleich erreicht wird (§ 100 "
+             "Abs. 4, S. 61). Fehlt Eigenkapital, wird auf der Aktivseite der Posten „Nicht durch Eigenkapital gedeckter "
+             "Fehlbetrag“ ausgewiesen (§ 24 Abs. 2 KomHVO).")
+    L.append("- **Einordnung [KI]:** Formal greift § 98 Abs. 5 mit dem Haushaltsplan, der den Verzehr für sein "
+             "Haushaltsjahr ausweist, nach heutiger Planung also spätestens mit dem HH 2030; angelegt ist er schon in "
+             "der Finanzplanung 2027. Der Abstand Ende 2029 ist klein: Fehlbeträge, die um wenige Mio. EUR höher "
+             "ausfallen (z. B. durch die nicht veranschlagten Zinsen für Kassenkredite, V3), ziehen die Überschuldung auf "
+             "2029 vor. Umgekehrt fielen die Ist-Ergebnisse zuletzt besser aus als geplant: 2025 geplant 11,5 Mio. EUR "
+             "Überschuss nach dem Nachtrag (S. 19), Ist 28,7 Mio. EUR (S. 22).\n")
+    L.append("## 2 Faktencheck\n")
+    L.append("| Aussage der Verwaltung | Zahlen im Plan | Bewertung |\n|---|---|---|")
+    L.append(f"| „{TB['ek_s94'][2]}“ (S. 94) | Fehlbeträge 2026–2030 {mio(-summe)} Mio. EUR (S. 120) gegen Eigenkapital "
+             f"{mio(ek[2025])} Mio. EUR Ende 2025 (S. 22). | Stimmt, ist aber zu schwach: Nach der eigenen Planung ist "
+             "das Eigenkapital 2030 aufgebraucht [R]. |")
+    L.append(f"| Haushaltsausgleich mit Rücklage „ab dem HHJ 2028 nicht mehr gegeben“ (S. 94) | Ordentliche Rücklage "
+             f"19,7 Mio. EUR gegen Fehlbetrag 2027 {mio(-erg[2027])} Mio. EUR (S. 92, S. 120). | Zu spät angesetzt: "
+             "Rechnerisch reicht die Rücklage schon 2027 nicht [R]; die Verwaltung räumt ein, dass sich für 2027 „kein "
+             "Haushaltsausgleich darstellen“ lässt (Mitteilung 07.12.2026). |\n")
+    atlas = {"id": "V4", "titel": "V4 – Eigenkapital und Überschuldung",
+             "datei": "analysen/verbindlichkeiten_ruecklagen/V4_EIGENKAPITAL.md", "kernaussage": kern}
+
+    def art(j):
+        return "Ist" if j <= 2025 else ("Plan" if j <= 2027 else "Finanzplanung")
+    b_ek = lambda j: "HH2027_T1 S. 22" if j <= 2025 else "[R] HH2027_T1 S. 22, S. 92, S. 120"
+    ekd = {
+        "einfuehrung": L[L.index("### Worum es geht\n") + 1].strip(),
+        "kernaussage": blick,
+        "serien": [
+            {"name": "Eigenkapital 31.12.", "einheit": "Mio. EUR",
+             "werte": [{"jahr": j, "wert": round(alle[j] / 1e6, 1), "art": art(j), "beleg": b_ek(j)} for j in J]},
+            {"name": "Variante mit Hochrechnung 2026 (+10 Mio. EUR)", "einheit": "Mio. EUR",
+             "werte": [{"jahr": j, "wert": round(hoch[j] / 1e6, 1), "art": art(j),
+                        "beleg": "[R] Mitteilung Amt für Finanzwesen 07.12.2026"} for j in PL]},
+            {"name": "Jahresergebnis", "einheit": "Mio. EUR",
+             "werte": [{"jahr": j, "wert": round((jue[j] if j <= 2025 else erg[j]) / 1e6, 1), "art": art(j),
+                        "beleg": "HH2027_T1 S. 22" if j <= 2025 else "HH2027_T1 S. 120"} for j in J]}],
+        "ueberschuldung_ab": j_u, "eigenkapital_ende_2029": round(haupt[2029] / 1e6, 1),
+        "summe_fehlbetraege_2026_2030": round(-summe / 1e6, 1),
+        "rechtsgrundlage": "§ 98 Abs. 5 KVG LSA; § 100 Abs. 4 KVG LSA; § 24 Abs. 2 KomHVO",
+    }
+    return "\n".join(L), atlas, ekd
+
+
+
 def main():
     if not DB.exists():
         sys.exit("DB fehlt: " + str(DB))
@@ -1552,8 +1723,10 @@ def main():
     v1, a1, v1d = bericht_v1(d, sha)
     v2, a2 = bericht_v2(d, sha, sv, v1d, vj)
     v3, a3, sd = bericht_v3(d, sha, v1d)
+    v4, a4, ekd = bericht_v4(d, sha, q)
     (OUT_DIR / "V1_VERBINDLICHKEITEN_RUECKLAGEN.md").write_text(v1 + "\n", encoding="utf-8")
     (OUT_DIR / "V3_SCHULDENDIENST_VE.md").write_text(v3 + "\n", encoding="utf-8")
+    (OUT_DIR / "V4_EIGENKAPITAL.md").write_text(v4 + "\n", encoding="utf-8")
     (OUT_DIR / "V2_SONDERVERMOEGEN.md").write_text(v2 + "\n", encoding="utf-8")
     readme = ["# T10 – Verbindlichkeiten, Rücklagen und Sondervermögen (HH 2027)\n",
               "Erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` (liest `db/haushalt.sqlite` "
@@ -1561,11 +1734,12 @@ def main():
               "Jahresabschlüsse 2023/2024 (PDF). Planstand Vorlage.\n",
               "| Datei | Inhalt |\n|---|---|",
               "| `V1_VERBINDLICHKEITEN_RUECKLAGEN.md` | Kreditschulden 2021–2030, Verbindlichkeiten (S. 768), ordentliche "
-              "Rücklage (Widerspruch S. 92/S. 769), Sonderrücklage, Kassenlage, Faktencheck |",
+              "Rücklage (S. 92 gilt, S. 769 fehlerhaft), Sonderrücklage, Kassenlage, Faktencheck |",
               "| `V2_SONDERVERMOEGEN.md` | Sondervermögen Infrastruktur, Maßnahmen, Prüfung der These, Faktencheck, "
               "Vorjahresmodell |",
               "| `V3_SCHULDENDIENST_VE.md` | Tilgung, Zinsen 2021–2030 (Summe 2027–2030, Kassenkredite) und "
               "Verpflichtungsermächtigungen 2022–2027 |",
+              "| `V4_EIGENKAPITAL.md` | Eigenkapital 2021–2030 und Überschuldung nach § 98 Abs. 5 KVG LSA |",
               "| `out/sv_massnahmen.csv` | Maßnahmen mit Sondervermögen je Jahr (Anlage 3) |",
               "| `out/vorjahresvergleich_modell.csv` | Vorjahresabgleich der Maßnahmen mit den Plänen 2024–2026 und dem "
               "1. Nachtrag 2026 |",
@@ -1573,12 +1747,14 @@ def main():
               "| `out/t10_atlas.json` | Kernaussagen für den Haushaltsatlas |\n",
               "Verweise: T9 A1 (Defizit, Rücklage), T9 A2 (Liquidität), T7 (Kreisumlage), `docs/06_RECHTSGRUNDLAGEN.md`.\n",
               "## Kernaussagen\n", "**V1:** " + a1["kernaussage"] + "\n", "**V2:** " + a2["kernaussage"] + "\n",
-              "**V3:** " + a3["kernaussage"] + "\n"]
+              "**V3:** " + a3["kernaussage"] + "\n",
+              "**V4:** " + a4["kernaussage"] + "\n"]
     (OUT_DIR / "README.md").write_text("\n".join(readme) + "\n", encoding="utf-8")
     (OUT / "t10_atlas.json").write_text(json.dumps(
         {"meta": {"thread": "T10", "planjahr": PJ, "planstand": PS, "dokument_id": DOK, "db_sha256": sha,
                   "kennzeichnung": "[R] Rechnung · [M] Modellrechnung · [These] These Christian · [KI] Einschätzung der KI"},
-         "gesamt": {"hauptbefunde": [a1, a2, a3]}, "schuldendienst": sd}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+         "gesamt": {"hauptbefunde": [a1, a2, a3, a4]}, "schuldendienst": sd,
+         "eigenkapital": ekd}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     ok = all(p[1] for p in PRUEF)
     with open(OUT / "pruefungen.txt", "w", encoding="utf-8") as fh:
         fh.write(f"T10 Prüfungen – DB {sha[:12]} – {sum(p[1] for p in PRUEF)}/{len(PRUEF)} OK\n\n")

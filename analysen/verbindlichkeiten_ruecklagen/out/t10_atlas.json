@@ -31,7 +31,7 @@
     "id": "V4",
     "titel": "V4 – Eigenkapital und Überschuldung",
     "datei": "analysen/verbindlichkeiten_ruecklagen/V4_EIGENKAPITAL.md",
-    "kernaussage": "Nach dem Haushaltsentwurf ist das Eigenkapital des Landkreises **im Jahr 2030 aufgebraucht**; damit wäre der Kreis 2030 überschuldet im Sinne von § 98 Abs. 5 KVG LSA [R]. Die geplanten Fehlbeträge 2026 bis 2030 von zusammen 206,3 Mio. EUR (S. 120) zehren das Eigenkapital von 168,5 Mio. EUR Ende 2025 (S. 22) auf; Ende 2029 bleiben nur 4,5 Mio. EUR, Ende 2030 fehlen 43,5 Mio. EUR [R]. Auch mit der von der Verwaltung erwarteten Verbesserung 2026 um 10 Mio. EUR tritt die Überschuldung 2030 ein."
+    "kernaussage": "Nach dem Haushaltsentwurf ist das Eigenkapital des Landkreises **im Jahr 2030 aufgebraucht**; damit wäre der Kreis 2030 überschuldet im Sinne von § 98 Abs. 5 KVG LSA [R]. Die geplanten Fehlbeträge 2026 bis 2030 von zusammen 206,3 Mio. EUR (S. 120) zehren das Eigenkapital von 168,5 Mio. EUR Ende 2025 (S. 22) auf; Ende 2029 bleiben nur 4,5 Mio. EUR, Ende 2030 fehlen 43,5 Mio. EUR [R]. Auch mit der von der Verwaltung erwarteten Verbesserung 2026 um 10 Mio. EUR (S. 92) tritt die Überschuldung 2030 ein."
    }
   ]
  },
@@ -612,31 +612,31 @@
       "jahr": 2026,
       "wert": 134.7,
       "art": "Plan",
-      "beleg": "[R] Mitteilung Amt für Finanzwesen 07.12.2026"
+      "beleg": "[R] HH2027_T1 S. 92"
      },
      {
       "jahr": 2027,
       "wert": 99.7,
       "art": "Plan",
-      "beleg": "[R] Mitteilung Amt für Finanzwesen 07.12.2026"
+      "beleg": "[R] HH2027_T1 S. 92"
      },
      {
       "jahr": 2028,
       "wert": 59.2,
       "art": "Finanzplanung",
-      "beleg": "[R] Mitteilung Amt für Finanzwesen 07.12.2026"
+      "beleg": "[R] HH2027_T1 S. 92"
      },
      {
       "jahr": 2029,
       "wert": 14.5,
       "art": "Finanzplanung",
-      "beleg": "[R] Mitteilung Amt für Finanzwesen 07.12.2026"
+      "beleg": "[R] HH2027_T1 S. 92"
      },
      {
       "jahr": 2030,
       "wert": -33.5,
       "art": "Finanzplanung",
-      "beleg": "[R] Mitteilung Amt für Finanzwesen 07.12.2026"
+      "beleg": "[R] HH2027_T1 S. 92"
      }
     ]
    },

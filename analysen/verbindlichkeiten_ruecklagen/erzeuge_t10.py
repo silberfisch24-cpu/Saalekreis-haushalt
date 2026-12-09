@@ -168,6 +168,7 @@ TB = {
     "ek_s94": (DOK, 94, "Ab dem HHJ 2026 weist die mittelfristige Finanzplanung erhebliche Haushaltsfehlbeträge aus, so "
                        "dass sich dadurch das Eigenkapital verringern wird."),
     "ausgl_s94": (DOK, 94, "ab dem HHJ 2028 nicht mehr gegeben"),
+    "rl_92_10mio": (DOK, 92, "Ergebnisverbesserung von ca. 10,0 Mio. EUR tatsächlich ca. 30,0 Mio. EUR"),
     "nt25_s19": (DOK, 19, "um 5.664,9 TEUR auf 11.501,8 TEUR reduziert"),
 }
 
@@ -334,6 +335,9 @@ TB_VJ = {
     "hh27_fs": (DOK, 108, "22118-Q096100-01.0263 100,0 550,0 4.000,0 4.000,0 0,0 Ersatzneubau Förderschule GE"),
     "ja22_ek": ("JA2022", 10, "Summe: Eigenkapital 130.081.370,81 135.548.488,26"),
     "ja22_eb": ("JA2022", 10, "1.1.1 Rücklage aus der Eröffnungsbilanz 48.097.447,91 48.125.838,22"),
+    "ja22_ord": ("JA2022", 10, "1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses 68.977.062,65 66.615.650,04"),
+    "ja22_ao": ("JA2022", 10, "1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses 716.160,46 1.015.993,48"),
+    "ja24_ao": ("JA2024", 13, "1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses 1.015.993,48 1.015.993,48"),
     "ja22_sopo": ("JA2022", 10, "Summe: Sonderposten 128.106.962,56 134.837.624,94"),
     "ja24_ek": ("JA2024", 13, "Summe: Eigenkapital 134.279.156,45 139.763.098,95"),
     "ja24_eb": ("JA2024", 13, "1.1.1 Rücklage aus der Eröffnungsbilanz 48.089.068,72 48.091.521,22"),
@@ -1573,7 +1577,20 @@ def bericht_v4(d, sha, q):
         pruefe(f"Eigenkapital {j} = Vorjahr + Jahresergebnis (S. 22), Abweichung < 0,1 Mio. EUR",
                abs(ek[j - 1] + jue[j] - ek[j]) < 1e5, mio(ek[j] - ek[j - 1] - jue[j]))
     eb = {2021: tbz("ja22_eb")[0], 2022: tbz("ja22_eb")[1], 2023: tbz("ja24_eb")[0], 2024: tbz("ja24_eb")[1]}
+    ordr = {2021: tbz("ja22_ord")[0], 2022: tbz("ja22_ord")[1], 2023: tbz("ja24_ord")[0], 2024: tbz("ja24_ord")[1]}
+    ao = {2021: tbz("ja22_ao")[0], 2022: tbz("ja22_ao")[1], 2023: tbz("ja24_ao")[0], 2024: tbz("ja24_ao")[1]}
+    # Beginn 2026 = Stand 31.12.2025 vor Verwendung des Ergebnisses 2025 (S. 769)
+    r769 = {k: d.anl("Ruecklagen", m, 2026) for k, m in
+            [("eb", "1.1 Rücklage aus der Eröffnungsbilanz"), ("ord", "1.2 Rücklage aus Überschüssen des ordentlichen%"),
+             ("inv", "1.2.1 Finanzierung von Investitionen%"), ("ao", "1.3 Rücklage aus Überschüssen des außerordentl%")]}
+    ordr[2025], ao[2025] = r769["ord"] + r769["inv"], r769["ao"]
+    pruefe("Freie ordentliche Rücklage 2025 S. 769 = S. 22 (36.485,6 TEUR)", round(r769["ord"], -2) == round(rl_frei[2025], -2))
     sopo = {2021: tbz("ja22_sopo")[0], 2022: tbz("ja22_sopo")[1], 2023: tbz("ja24_sopo")[0], 2024: tbz("ja24_sopo")[1]}
+    eb[2025] = r769["eb"]
+    for j in IST:
+        pruefe(f"Eigenkapital {j} = Eröffnungsbilanz + ordentliche + außerordentliche Rücklage + Sonderrücklage + "
+               "Jahresergebnis, Abweichung < 0,1 Mio. EUR", abs(eb[j] + ordr[j] + ao[j] + srl[j] + jue[j] - ek[j]) < 1e5,
+               mio(eb[j] + ordr[j] + ao[j] + srl[j] + jue[j] - ek[j]))
     erg = {j: d.e(22, j) for j in [2025] + PL}
     pruefe("Jahresergebnis 2025 Ergebnisplan (S. 120) = S. 22", abs(erg[2025] - jue[2025]) < 0.01)
     reste = 5657400.0
@@ -1607,7 +1624,7 @@ def bericht_v4(d, sha, q):
             f"Kreis 2030 überschuldet im Sinne von § 98 Abs. 5 KVG LSA [R]. Die geplanten Fehlbeträge 2026 bis 2030 von "
             f"zusammen {mio(-summe)} Mio. EUR (S. 120) zehren das Eigenkapital von {mio(ek[2025])} Mio. EUR Ende 2025 "
             f"(S. 22) auf; Ende 2029 bleiben nur {mio(haupt[2029])} Mio. EUR, Ende 2030 fehlen {mio(-haupt[2030])} Mio. EUR "
-            f"[R]. Auch mit der von der Verwaltung erwarteten Verbesserung 2026 um 10 Mio. EUR tritt die Überschuldung "
+            f"[R]. Auch mit der von der Verwaltung erwarteten Verbesserung 2026 um 10 Mio. EUR (S. 92) tritt die Überschuldung "
             f"2030 ein.")
     L.append(kern + "\n")
     L.append("## 1 Eigenkapital und Überschuldung\n")
@@ -1633,21 +1650,30 @@ def bericht_v4(d, sha, q):
     L.append("| **Eigenkapital** [R ab 2026] | " + " | ".join(f"**{mio(alle[j])}**" for j in J) + " |")
     L.append("| Variante Hochrechnung 2026 [R] | " + " | ".join(mio(hoch[j]) if j in hoch else "" for j in J) + " |")
     L.append("| darunter Rücklage aus der Eröffnungsbilanz | " + " | ".join(mio(eb[j]) if j in eb else "" for j in J) + " |")
-    L.append("| darunter freie ordentliche Rücklage | " + " | ".join(mio(rl_frei[j]) for j in IST) + " | 19,7 |"
+    L.append("| darunter Rücklage aus Überschüssen des ordentlichen Ergebnisses | " +
+             " | ".join(mio(ordr[j]) for j in IST) + " |" * 6)
+    L.append("| davon frei für den Haushaltsausgleich | " + " | ".join(mio(rl_frei[j]) for j in IST) + " | 19,7 |"
              + " |" * 4)
+    L.append("| davon gebunden (finanziertes Anlagevermögen) [R] | " +
+             " | ".join(mio(ordr[j] - rl_frei[j]) for j in IST) + " |" * 6)
+    L.append("| darunter Rücklage aus außerordentlichen Überschüssen | " + " | ".join(mio(ao[j]) for j in IST) + " |" * 6)
     L.append("| darunter Sonderrücklage | " + " | ".join(mio(srl[j]) for j in IST) + " | 2,2 |" + " |" * 4)
     L.append("| nachrichtlich: Sonderposten (kein Eigenkapital) | " + " | ".join(mio(sopo[j]) if j in sopo else ""
                                                                              for j in J) + " |\n")
-    L.append("Belege: Eigenkapital, freie Rücklage, Sonderrücklage und Jahresergebnis 2021–2025 S. 22, für 2021–2024 gleich "
-             "der Bilanz (`JA2022` S. 10, `JA2024` S. 13); Rücklage aus der Eröffnungsbilanz und Sonderposten ebd.; "
+    L.append("Belege: Eigenkapital, Sonderrücklage und Jahresergebnis 2021–2025 S. 22, für 2021–2024 gleich der Bilanz "
+             "(`JA2022` S. 10, `JA2024` S. 13); Rücklagen aus der Eröffnungsbilanz, aus ordentlichen und außerordentlichen "
+             "Überschüssen sowie Sonderposten 2021–2024 aus der Bilanz (ebd.), 2025 aus S. 769 (Stand zu Beginn 2026); "
+             "der frei verfügbare Teil der ordentlichen Rücklage steht nur auf S. 22, der Rest ist an finanziertes "
+             "Anlagevermögen gebunden [R]. Die „darunter“-Zeilen und das Jahresergebnis ergeben zusammen das "
+             "Eigenkapital [R]; "
              "Jahresergebnis 2026–2030 Ergebnisplan Zeile 22, S. 120; Rücklagen Ende 2026 S. 92. Der Jahresabschluss 2025 "
              "ist erstellt, aber noch nicht geprüft (S. 22).\n")
     L.append(f"- **Rechnung [R]:** Eigenkapital Ende 2025 ({teur(ek[2025])} TEUR), vermindert um die Haushaltsreste 2025 "
              f"({teur(reste)} TEUR, S. 92) und die geplanten Jahresergebnisse. Das ist dieselbe Rechnung, mit der die "
              "Verwaltung die ordentliche Rücklage von 19,7 Mio. EUR zu Beginn 2027 herleitet (S. 92; bestätigt mit "
              "Mitteilung vom 07.12.2026).")
-    L.append(f"- **Variante Hochrechnung 2026:** Die Verwaltung erwartet für 2026 „vorsichtig gerechnet“ eine "
-             f"Ergebnisverbesserung von rund 10,0 Mio. EUR (Mitteilung Amt für Finanzwesen vom 07.12.2026, nicht im Repo). "
+    L.append(f"- **Variante Hochrechnung 2026:** Die Verwaltung erwartet für 2026 eine Ergebnisverbesserung von ca. "
+             f"10,0 Mio. EUR (S. 92; bekräftigt in der Mitteilung des Amts für Finanzwesen vom 07.12.2026). "
              f"Dann bleiben Ende 2029 {mio(hoch[2029])} Mio. EUR; 2030 ist das Eigenkapital trotzdem aufgebraucht "
              f"({mio(hoch[2030])} Mio. EUR) [R]. Ohne Abzug der Haushaltsreste wären es Ende 2029 {mio(ohne[2029])} und "
              f"Ende 2030 {mio(ohne[2030])} Mio. EUR [R].")
@@ -1696,7 +1722,7 @@ def bericht_v4(d, sha, q):
              "werte": [{"jahr": j, "wert": round(alle[j] / 1e6, 1), "art": art(j), "beleg": b_ek(j)} for j in J]},
             {"name": "Variante mit Hochrechnung 2026 (+10 Mio. EUR)", "einheit": "Mio. EUR",
              "werte": [{"jahr": j, "wert": round(hoch[j] / 1e6, 1), "art": art(j),
-                        "beleg": "[R] Mitteilung Amt für Finanzwesen 07.12.2026"} for j in PL]},
+                        "beleg": "[R] HH2027_T1 S. 92"} for j in PL]},
             {"name": "Jahresergebnis", "einheit": "Mio. EUR",
              "werte": [{"jahr": j, "wert": round((jue[j] if j <= 2025 else erg[j]) / 1e6, 1), "art": art(j),
                         "beleg": "HH2027_T1 S. 22" if j <= 2025 else "HH2027_T1 S. 120"} for j in J]}],

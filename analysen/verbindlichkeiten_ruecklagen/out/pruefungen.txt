@@ -1,4 +1,4 @@
-T10 Prüfungen – DB b42599e7b306 – 424/424 OK
+T10 Prüfungen – DB b42599e7b306 – 434/434 OK
 
 OK   Textbeleg rl_92_stand25 (HH2027_T1 S. 92) – Stand 31.12.2025: 36.485,6 TEUR
 OK   Textbeleg rl_92_zuf (HH2027_T1 S. 92) – Zuführung Ergebnis 2025: 26.950,2 TEUR
@@ -86,6 +86,7 @@ OK   Textbeleg srl_s22 (HH2027_T1 S. 22) – Sonderrücklage 6.489.422,88 14.352
 OK   Textbeleg jue_s22 (HH2027_T1 S. 22) – Jahresüberschuss 5.801.276,91 5.438.727,14 -1.232.562,31 5.481.490,00 
 OK   Textbeleg ek_s94 (HH2027_T1 S. 94) – Ab dem HHJ 2026 weist die mittelfristige Finanzplanung erhebliche Haus
 OK   Textbeleg ausgl_s94 (HH2027_T1 S. 94) – ab dem HHJ 2028 nicht mehr gegeben
+OK   Textbeleg rl_92_10mio (HH2027_T1 S. 92) – Ergebnisverbesserung von ca. 10,0 Mio. EUR tatsächlich ca. 30,0 Mio. E
 OK   Textbeleg nt25_s19 (HH2027_T1 S. 19) – um 5.664,9 TEUR auf 11.501,8 TEUR reduziert
 OK   Alle SV-Zeilen der Anlage 3 einer Maßnahme zugeordnet – 13 Zeilen
 OK   Textbeleg vj_leuna_fm (HH2025_T1 S. 108) – Rahmen eines Förderprogramms geplant
@@ -137,6 +138,9 @@ OK   Textbeleg hh27_rz (HH2027_T1 S. 106) – 11171-Q096100-01.0419 0,0 2.100,0 
 OK   Textbeleg hh27_fs (HH2027_T1 S. 108) – 22118-Q096100-01.0263 100,0 550,0 4.000,0 4.000,0 0,0 Ersatzneubau För
 OK   Textbeleg ja22_ek (JA2022 S. 10) – Summe: Eigenkapital 130.081.370,81 135.548.488,26
 OK   Textbeleg ja22_eb (JA2022 S. 10) – 1.1.1 Rücklage aus der Eröffnungsbilanz 48.097.447,91 48.125.838,22
+OK   Textbeleg ja22_ord (JA2022 S. 10) – 1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses 68.977.06
+OK   Textbeleg ja22_ao (JA2022 S. 10) – 1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses 716.160
+OK   Textbeleg ja24_ao (JA2024 S. 13) – 1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses 1.015.9
 OK   Textbeleg ja22_sopo (JA2022 S. 10) – Summe: Sonderposten 128.106.962,56 134.837.624,94
 OK   Textbeleg ja24_ek (JA2024 S. 13) – Summe: Eigenkapital 134.279.156,45 139.763.098,95
 OK   Textbeleg ja24_eb (JA2024 S. 13) – 1.1.1 Rücklage aus der Eröffnungsbilanz 48.089.068,72 48.091.521,22
@@ -419,6 +423,12 @@ OK   Eigenkapital 2022 = Vorjahr + Jahresergebnis (S. 22), Abweichung < 0,1 Mio.
 OK   Eigenkapital 2023 = Vorjahr + Jahresergebnis (S. 22), Abweichung < 0,1 Mio. EUR – 0,0
 OK   Eigenkapital 2024 = Vorjahr + Jahresergebnis (S. 22), Abweichung < 0,1 Mio. EUR – 0,0
 OK   Eigenkapital 2025 = Vorjahr + Jahresergebnis (S. 22), Abweichung < 0,1 Mio. EUR – 0,0
+OK   Freie ordentliche Rücklage 2025 S. 769 = S. 22 (36.485,6 TEUR)
+OK   Eigenkapital 2021 = Eröffnungsbilanz + ordentliche + außerordentliche Rücklage + Sonderrücklage + Jahresergebnis, Abweichung < 0,1 Mio. EUR – 0,0
+OK   Eigenkapital 2022 = Eröffnungsbilanz + ordentliche + außerordentliche Rücklage + Sonderrücklage + Jahresergebnis, Abweichung < 0,1 Mio. EUR – 0,0
+OK   Eigenkapital 2023 = Eröffnungsbilanz + ordentliche + außerordentliche Rücklage + Sonderrücklage + Jahresergebnis, Abweichung < 0,1 Mio. EUR – 0,0
+OK   Eigenkapital 2024 = Eröffnungsbilanz + ordentliche + außerordentliche Rücklage + Sonderrücklage + Jahresergebnis, Abweichung < 0,1 Mio. EUR – 0,0
+OK   Eigenkapital 2025 = Eröffnungsbilanz + ordentliche + außerordentliche Rücklage + Sonderrücklage + Jahresergebnis, Abweichung < 0,1 Mio. EUR – 0,0
 OK   Jahresergebnis 2025 Ergebnisplan (S. 120) = S. 22
 OK   Haushaltsreste Ergebnishaushalt 2025 = 5.657,4 TEUR (S. 92)
 OK   Fehlbeträge 2026–2030 = 206,3 Mio. EUR [R]

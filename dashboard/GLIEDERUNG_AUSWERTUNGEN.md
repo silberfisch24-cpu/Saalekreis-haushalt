@@ -48,6 +48,7 @@ Leitfrage: Ist der Haushalt ausgeglichen, und wie lange reicht das Geld?
 | 1.2 Liquidität und Kassenkredite | Lage A2, Schulden „Finanzmittelbestand“ | Finanzmittelbestand |
 | 1.3 Schulden (Kredite, Tilgung, Zinsen) | Schulden: Kreditschulden, Verbindlichkeiten, Tilgung, Zinsen | Kreditschulden |
 | 1.4 Rücklagen | Schulden: ordentliche Rücklage, Sonderrücklage | eine neue Grafik aus vorhandenen Werten: Rücklagen 2024–2027 |
+| 1.5 Eigenkapital (09.12.2026, T10 V4) | Eigenkapital 2021–2030, Überschuldung 2030 nach § 98 Abs. 5 KVG LSA, Variante Hochrechnung 2026, Faktencheck | Eigenkapital am Jahresende 2021–2030 (Nulllinie, Wert unter null orange) |
 
 ### 2 Wer zahlt?
 Leitfrage: Woher kommt das Geld, und wie abhängig ist der Kreis davon?

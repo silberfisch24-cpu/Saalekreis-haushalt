@@ -1,12 +1,12 @@
 # V1 – Verbindlichkeiten, Rücklagen und Sonderrücklage 2025–2030
 
-> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Ist-Werte 2022–2024 aus den Jahresabschlüssen 2023 und 2024.
+> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 b42599e7b306…). HH 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Ist-Werte 2022–2024 aus den Jahresabschlüssen 2023 und 2024.
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Teil I); andere Dokumente mit Kennung (`HH2027_ANL3` = Anlage 3 Abwägung Kreisumlage, `HH2027_VORLAGE` = Beschlussvorlage, `JA2023`/`JA2024` = Jahresabschluss 2023 bzw. 2024, BV 767/2025 und BV 916/2026, jeweils PDF-Seite). **Kennzeichnung:** ohne Zusatz = Fakt aus dem Plan · **[R]** = Rechnung aus Planzahlen · **[KI]** = Einschätzung der KI, keine Feststellung.
 
 ## Kernaussage
 
-Die Kreditschulden des Landkreises sinken bis Ende 2026 auf 38,9 Mio. EUR und steigen dann nach Plan bis 2030 auf 69,3 Mio. EUR, also um 27,2 Mio. EUR gegenüber Ende 2025; der Höchststand liegt 2029 bei 72,8 Mio. EUR [R] (S. 36, S. 94). Zusätzlich rechnet der Plan ab 2028 mit Kassenkrediten, weil der Finanzmittelbestand bis 2030 auf −85,1 Mio. EUR fällt (S. 122). Beide Rücklagen sind Ende 2026 nahezu verbraucht: Die Sonderrücklage für Investitionen sinkt von 24,6 auf 2,2 Mio. EUR, weil sie die aus 2025 übertragenen Investitionen bezahlt (S. 92). Für die ordentliche Rücklage nennt der Plan zwei verschiedene Stände zum Jahresbeginn 2027, 19.666,1 TEUR (S. 92) und 24.600,0 TEUR (S. 769); die Differenz von 4.933,9 TEUR ist ungeklärt. Die Jahresabschlüsse 2023 und 2024 zeigen, woher der Kreis kommt: Die Investitionskredite lagen laut Bilanz Ende 2022 bis 2024 stabil bei 44,0, 44,9 und 43,2 Mio. EUR, die frei verfügbare ordentliche Rücklage zwischen 31,2 und 32,9 Mio. EUR, Kassenkredite gab es nicht (`JA2023` S. 13, 24, `JA2024` S. 13, 26). Bis 2030 steigen die Schulden damit auf mehr als das Anderthalbfache des Standes von 2024, und die Rücklage, die 2022 bis 2025 bei rund 31 bis 36 Mio. EUR lag, ist 2026 weitgehend aufgebraucht [R].
+Die Kreditschulden des Landkreises sinken bis Ende 2026 auf 38,9 Mio. EUR und steigen dann nach Plan bis 2030 auf 69,3 Mio. EUR, also um 27,2 Mio. EUR gegenüber Ende 2025; der Höchststand liegt 2029 bei 72,8 Mio. EUR [R] (S. 36, S. 94). Zusätzlich rechnet der Plan ab 2028 mit Kassenkrediten, weil der Finanzmittelbestand bis 2030 auf −85,1 Mio. EUR fällt (S. 122). Beide Rücklagen sind Ende 2026 nahezu verbraucht: Die Sonderrücklage für Investitionen sinkt von 24,6 auf 2,2 Mio. EUR, weil sie die aus 2025 übertragenen Investitionen bezahlt (S. 92). Für die ordentliche Rücklage zu Beginn 2027 gilt 19.666,1 TEUR (S. 92); der Wert 24.600,0 TEUR auf S. 769 ist nach Auskunft der Verwaltung vom 07.12.2026 fehlerhaft und wird korrigiert. Die Jahresabschlüsse 2023 und 2024 zeigen, woher der Kreis kommt: Die Investitionskredite lagen laut Bilanz Ende 2022 bis 2024 stabil bei 44,0, 44,9 und 43,2 Mio. EUR, die frei verfügbare ordentliche Rücklage zwischen 31,2 und 32,9 Mio. EUR, Kassenkredite gab es nicht (`JA2023` S. 13, 24, `JA2024` S. 13, 26). Bis 2030 steigen die Schulden damit auf mehr als das Anderthalbfache des Standes von 2024, und die Rücklage, die 2022 bis 2025 bei rund 31 bis 36 Mio. EUR lag, ist 2026 weitgehend aufgebraucht [R].
 
 ## 1 Kreditschulden (Investitionskredite)
 
@@ -49,7 +49,7 @@ Je Einwohner steigt die Verschuldung von 216,24 EUR (Plan 2026) auf 265,06 EUR (
 
 Bürgschaften, Gewährverträge und sonstige Vorbelastungen sind mit 0 ausgewiesen (S. 768). Die Investitionskredite entsprechen den Schuldenständen auf S. 36. Die Übersicht endet mit dem Stand zu Beginn 2027 und zeigt die Neuaufnahme 2027 noch nicht.
 
-## 3 Ordentliche Rücklage – zwei Stände für denselben Stichtag
+## 3 Ordentliche Rücklage zu Beginn 2027 – S. 92 gilt, S. 769 wird korrigiert
 
 | TEUR | Vorbericht S. 92 | Rücklagenübersicht S. 769 |
 |---|---:|---:|
@@ -60,7 +60,7 @@ Bürgschaften, Gewährverträge und sonstige Vorbelastungen sind mit 0 ausgewies
 | **voraussichtlich 31.12.2026 / Beginn 2027** | **19.666,1** | **24.600,0** |
 | Differenz [R] | | +4.933,9 |
 
-Beide Werte gelten für denselben Stichtag und dieselbe Rücklage. S. 769 versieht den Wert mit der Fußnote „stehen zum Haushaltsausgleich zur Verfügung“. Die Beschlussvorlage nennt 19,6 Mio. EUR „gemäß Jahresabschluss 2025“ (`HH2027_VORLAGE` S. 1), das entspricht dem Wert von S. 92. Welcher Stand gilt, entscheidet Christian (P-24); dieser Bericht löst den Widerspruch nicht auf.
+**Geklärt (P-24).** Das Amt für Finanzwesen hat am 07.12.2026 auf eine Rückfrage der Fraktion bestätigt: Planmäßig stehen zu Beginn 2027 19.666,1 TEUR zur Verfügung (Herleitung S. 92). Der Wert 24.600,0 TEUR auf S. 769 enthielt eine Ergebnisverbesserung 2026 von 5,0 Mio. EUR, mit der im August 2026 gerechnet wurde; die Übersicht wurde nicht angepasst, eine Korrektur ist veranlasst. Nach der aktuellen Hochrechnung erwartet die Verwaltung für 2026 eine Ergebnisverbesserung von rund 10,0 Mio. EUR; dann wäre die Rücklage zu Beginn 2027 entsprechend höher (Mitteilung Amt für Finanzwesen vom 07.12.2026, nicht im Repo). Die Beschlussvorlage nennt 19,6 Mio. EUR „gemäß Jahresabschluss 2025“ (`HH2027_VORLAGE` S. 1); gemeint ist der Stand nach Ausgleich 2026.
 
 ### 3.1 Rücklagen in den Jahresabschlüssen 2022–2024
 
@@ -110,7 +110,7 @@ Zum Vergleich die Bilanz: Liquide Mittel Ende 2022 48.032,1, 2023 40.849,6 und 2
 
 | Aussage der Verwaltung | Zahlen im Plan | Bewertung |
 |---|---|---|
-| „Der Bestand der Rücklage beträgt gemäß Jahresabschluss 2025 19,6 Mio. EUR.“ (`HH2027_VORLAGE` S. 1) | Laut Jahresabschluss 2025 (S. 22, S. 92) 36,5 Mio. EUR zum 31.12.2025; 19,7 Mio. EUR ist der voraussichtliche Stand Ende 2026 nach Ausgleich 2026 (S. 92); S. 769 nennt 24,6 Mio. EUR. | Ungenau (Stichtag falsch bezeichnet); dritter Wert ungeklärt (P-19, P-24). |
+| „Der Bestand der Rücklage beträgt gemäß Jahresabschluss 2025 19,6 Mio. EUR.“ (`HH2027_VORLAGE` S. 1) | Laut Jahresabschluss 2025 (S. 22, S. 92) 36,5 Mio. EUR zum 31.12.2025; 19,7 Mio. EUR ist der voraussichtliche Stand Ende 2026 nach Ausgleich 2026 (S. 92); S. 769 nennt 24,6 Mio. EUR, laut Verwaltung fehlerhaft (07.12.2026). | Ungenau (Stichtag falsch bezeichnet); S. 769 wird korrigiert (P-19, P-24). |
 | „Mittel aus der Sonderrücklage für Investitionen stehen nicht mehr zur Verfügung.“ (`HH2027_ANL3` S. 14) | Bestand Ende 2026 2.168,2 TEUR, 2027 vollständig eingesetzt (S. 35, S. 92). | Stimmt ab 2028. Fußnote S. 769 („zum Haushaltsausgleich“) widerspricht dem Einsatz für Investitionen. |
 | „Neuverschuldung von 27.184,5 TEUR“ bis 2030 (S. 94) | Fortschreibung aus Kreditaufnahme (`HH2027_ANL3` S. 14) und Tilgung (S. 37) ergibt 27.184,5 TEUR [R]. | Stimmt. Kassenkredite kommen hinzu und sind darin nicht enthalten. |
 | „Verschuldung Ist 2023: 48.897,4 TEUR“ (S. 36, „Ist + HER“) | Bilanz 31.12.2023: 44.897,4 TEUR (`JA2023` S. 13). | Stimmt mit dem Zusatz „+ HER“ (ermächtigte, später aufgenommene Kredite); als Bilanzstand zu hoch. |
@@ -118,8 +118,7 @@ Zum Vergleich die Bilanz: Liquide Mittel Ende 2022 48.032,1, 2023 40.849,6 und 2
 
 ## 7 Offene Fragen an die Verwaltung
 
-1. Welcher Stand der ordentlichen Rücklage gilt zu Beginn 2027: 19.666,1 TEUR (S. 92) oder 24.600,0 TEUR (S. 769)? Woraus ergibt sich die Differenz von 4.933,9 TEUR?
-2. Steht die Sonderrücklage von 2.168,2 TEUR für den Haushaltsausgleich (S. 769) oder für Investitionen 2027 (S. 35) zur Verfügung?
-3. Was enthält Zeile 25 des Finanzplans 2029 über die Kreditaufnahme hinaus (10.230,0 TEUR)?
-4. Wie wird 2026 „erwirtschaftete Abschreibung“ von 3.303,9 TEUR bei einem Fehlbetrag von 38,1 Mio. EUR begründet?
+1. Steht die Sonderrücklage von 2.168,2 TEUR für den Haushaltsausgleich (S. 769) oder für Investitionen 2027 (S. 35) zur Verfügung?
+2. Was enthält Zeile 25 des Finanzplans 2029 über die Kreditaufnahme hinaus (10.230,0 TEUR)?
+3. Wie wird 2026 „erwirtschaftete Abschreibung“ von 3.303,9 TEUR bei einem Fehlbetrag von 38,1 Mio. EUR begründet?
 

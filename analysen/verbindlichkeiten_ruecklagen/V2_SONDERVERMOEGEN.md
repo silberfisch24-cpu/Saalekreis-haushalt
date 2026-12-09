@@ -1,6 +1,6 @@
 # V2 – Bundes-Sondervermögen Infrastruktur im Haushalt 2027
 
-> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). HH 2027, Planstand **Vorlage**. Vorjahresabgleich mit den Plänen 2024–2026 und dem 1. Nachtrag 2026 (Abschnitt 3.1 und 6, `out/vorjahresvergleich_modell.csv`).
+> **Thread T10** · erzeugt mit `python3 -I analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py` aus `db/haushalt.sqlite` (SHA-256 b42599e7b306…). HH 2027, Planstand **Vorlage**. Vorjahresabgleich mit den Plänen 2024–2026 und dem 1. Nachtrag 2026 (Abschnitt 3.1 und 6, `out/vorjahresvergleich_modell.csv`).
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1`; `HH2024_KF` = Haushalt 2024 Kurzfassung (BV 575/2023/1), `HH2025_T1` = Haushalt 2025 Teil I (BV 724/2024/1), `HH2026_T1` = Haushalt 2026 Teil I (BV 871/2025), `HH2026_NT1` = 1. Nachtrag 2026 (BV 973/2026), jeweils PDF-Seite.
 >

@@ -43,6 +43,14 @@ Vorjahresvergleich nur als Modell (E-007). Rechtsfragen mit R. Zahlen vor Merge 
 - Nicht lösbar: rechtlicher Maßnahmebeginn (Stichtag § 4 LuKIFG) und Abfluss der Ansätze 2023/2024 für Wettin und
   Wallwitz stehen in keinem Plan; JA 2025 liegt noch nicht vor (Bilanz 2025 nur über HH 2027 S. 22).
 
+## V4 Eigenkapital und Überschuldung (Auftrag Christian über Koordinator, Freigabe 09.12.2026)
+- `V4_EIGENKAPITAL.md`, Daten in `out/t10_atlas.json` unter `eigenkapital`, `export_suche.py` liefert `berichte.v4`.
+  Ziel im Atlas: Auswertungen > Haushaltslage, neuer Abschnitt 1.5 (Einbau T11, Veröffentlichung T2).
+- Kern: Eigenkapital Ende 2025 168,5 Mio. EUR, Fehlbeträge 2026–2030 206,3 Mio. EUR → 2030 aufgebraucht, Überschuldung
+  nach § 98 Abs. 5 KVG LSA; Ende 2029 4,5 Mio. EUR (Variante Hochrechnung 2026 +10 Mio.: 14,5).
+- P-24 geklärt: Verwaltung (Mitteilung Amt für Finanzwesen 07.12.2026) bestätigt 19,7 Mio. EUR (S. 92), S. 769 fehlerhaft;
+  V1 Abschnitt 3, Kernaussage, Faktencheck und Fragen angepasst.
+
 ## V3 Tilgung, Zinsen, Verpflichtungsermächtigungen (Auftrag Christian über Koordinator, 04.12.2026)
 - `V3_SCHULDENDIENST_VE.md` aus `erzeuge_t10.py`: je Teil Worum es geht, Auf einen Blick, Weitere Details; Faktencheck.
 - Grafikdaten in `out/t10_atlas.json` unter `schuldendienst` (Serien mit Jahr, Wert, Ist/Plan/Finanzplanung, Beleg);

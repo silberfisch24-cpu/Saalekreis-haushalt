@@ -50,11 +50,15 @@ links an die folgende, rechts an die nächstgelegene Betragszeile; Gliederungsze
 Folgeseiten ohne Kopf übernehmen den Kopf der Vorseite bei gleicher Spaltenzahl. Gegenprobe je Seite: jeder Betrag des Seitentexts steht
 genau einmal in der Tabelle; sonst bleibt der Spaltentext.
 
-**Als Codeblock (Spaltentext wie gedruckt) verbleiben 17 Tabellen**, bei denen die Gegenprobe scheitert (Beträge außerhalb der
+Kopfzeile: Jahreszeilen plus angrenzende Kopfwort-Zeilen (Plan/Nachtrag/Finanzplan/Sach-konto …). Fortsetzungsseiten ohne Kopf
+übernehmen den Kopf der Anlage (Zahlenspalten und Maßnahmen/Bemerkung), auch wenn die Zahl der Textspalten abweicht. Text unter der
+letzten Betragszeile (Legende, z. B. Plan S. 7 „EG Einheitsgemeinde … Fläche in qkm zum 31.12.2018“) steht in eigenen Zeilen.
+
+**Als Codeblock (Spaltentext wie gedruckt) verbleiben 7 Tabellen**, bei denen die Gegenprobe scheitert (Beträge außerhalb der
 Spaltenraster, mehrzeilige Kopf-/Gliederungsblöcke):
-- Plan: S. 81 (Anlage 1 Tiefbau), S. 86 und 88 (Anlage 2 Hochbau), S. 91 und 93 (Anlage 2 Tiefbau/Zuwendungen an Dritte)
+- Plan: S. 81 (Anlage 1 Tiefbau), S. 86 (Anlage 2 Hochbau), S. 91 (Anlage 2 Tiefbau)
 - Nachtrag Vorbericht: S. 17 (Teilbudget 4), S. 24 (09-2 Bauamt, Werterhaltung)
-- Nachtrag Anlagen: S. 30, 40, 41, 42, 45, 46 (Anlage 1 Hochbau), S. 48, 49 (Anlage 1 Tiefbau), S. 54 und 59 (Anlage 2)
+- Nachtrag Anlagen: S. 30 (Anlage 1 Hochbau), S. 48 (Anlage 1 Tiefbau)
 
 Prüfzählung: 0 Markdown-Zellen mit mehr als einem Betrag außerhalb von Fließtext. Zellen in Maßnahmen-/Bemerkungsspalten enthalten
 teils Beträge im Wortlaut (z. B. „Fettabscheider (15,0 T€) zzgl. Lüftung (20,0 T€)“); das ist gedruckter Text, keine Spaltenwerte.

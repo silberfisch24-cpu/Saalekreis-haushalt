@@ -12,7 +12,7 @@ Texte **wörtlich** aus dem PDF (pdfplumber, seitenweise), keine Zusammenfassung
 **`seite` = PDF-Seite** (1-basiert). In Teil I ist das gleich der gedruckten Seite. In Teil II gilt: gedruckte Seite = PDF-Seite − 98
 (Beispiel: Produkt 01-11111, PDF S. 253 = gedruckt S. 155).
 
-## Umfang (1.193 Zeilen: 998 Textabschnitte + 195 Tabellen/Abbildungen)
+## Umfang (1.192 Zeilen: 998 Textabschnitte + 194 Tabellen/Abbildungen)
 | dokument | ebene | Zeilen | Inhalt |
 |---|---|---|---|
 | Plan | Vorbericht | 91 | Überblick, Satzung, Budgetierungsrichtlinie, Abkürzungen (abschnitt `Sonstiges`), Vorbericht I–IV mit Teilbudgets 1–9 und darin genannten Produkten (`th`/`budget`/`produkt_nr` gesetzt) |
@@ -31,7 +31,7 @@ Mehrseitige Abschnitte: eine Zeile je Seite, Folgeseiten mit Zusatz „(Forts.)�
 | Fundort | Zeilen | Verfahren |
 |---|---|---|
 | Plan Teil I + Vorbericht (PDF S. 4–66) | 42 Tabellen | pdfplumber-Tabellenerkennung → Markdown (Kopf + alle Zeilen wörtlich); `ueberschrift` = Textzeile über der Tabelle; th/budget/produkt aus dem Textabschnitt der Seite |
-| Plan Anlagen 1–4 zum Vorbericht (S. 67–98, Querformat) | 32 Tabellen | `pdftotext -layout` je Seite als Codeblock (Spalten wie gedruckt), da gedrehte Seiten mit pdfplumber spiegelverkehrt gelesen werden |
+| Plan Anlagen 1–4 zum Vorbericht (S. 67–97, Querformat) | 31 Tabellen | Markdown über Spaltenpositionen (siehe unten); S. 98 enthält nur die Seitenzahl |
 | NT Vorbericht (S. 9–27) | 24 Tabellen | wie Vorbericht Plan |
 | NT Anlagen zum Vorbericht (S. 29–63, Querformat) | 35 Tabellen | wie Anlagen Plan |
 | Bildtabellen (Plan S. 61 UMA-Kennzahlen, NT S. 22 Kennzahlen HzE und Inobhutnahmen) | 3 Tabellen | Seitenrender gesichtet und abgeschrieben, Kennzeichnung „[aus Grafik abgelesen]“ |
@@ -40,9 +40,24 @@ Mehrseitige Abschnitte: eine Zeile je Seite, Folgeseiten mit Zusatz „(Forts.)�
 | Kennzahlen der Produktblätter (47 Seiten) | 48 Tabellen | `ebene` Produkt, `abschnitt` Tabelle. Spalten über die rechtsbündige x-Position der Werte, Kopf aus „Ergebnis/Plan“ + Jahr. Prüfung: alle Dezimalwerte jeder Seite identisch mit dem Seitentext. Die bisherigen Textzeilen `Kennzahlen` entfallen (keine Doppelerfassung). |
 
 **Ein Betrag je Zelle** (Vorgabe Koordinator): Mehrzeilige Zellen werden auf eigene Zeilen mit eigener Bezeichnung verteilt, verwaiste
-Einzelwerte (separat erkannte Spalte „Veränderung“) in ihre Zeilen einsortiert, versetzte Leerspalten zusammengelegt. Wo die Bezeichnungen
-nicht eindeutig zu den Beträgen passen, steht die Tabelle als Spaltentext wie gedruckt (`pdftotext -layout`, Ausschnitt der Tabelle) im
-Codeblock (9 Tabellen, u. a. Plan S. 7, 45, 53, 61, 62; NT S. 17, 19, 20, 24). Prüfzählung: 0 Markdown-Zellen mit mehr als einem Betrag.
+Einzelwerte (separat erkannte Spalte „Veränderung“) in ihre Zeilen einsortiert, versetzte Leerspalten zusammengelegt.
+
+**Anlagen und unklare Vorbericht-Tabellen über Spaltenpositionen** (Hinweis P zu #244): Querformatseiten werden mit pdfplumber
+spiegelverkehrt gelesen, daher Grundlage `pdftotext -layout`. Je Zeile werden die Beträge über ihre Zeichenposition den Zahlenspalten
+zugeordnet (Spaltenmitten aus den vollständig besetzten Zeilen, monotone Zuordnung mit minimalem Abstand; „VE“-Beträge behalten ihr
+Kennzeichen). Textspalten links (Objekt, Produkt, Sachkonto) und rechts (Maßnahmen/Bemerkung) über Startpositionen; umbrochene Texte gehen
+links an die folgende, rechts an die nächstgelegene Betragszeile; Gliederungszeilen (z. B. „VG Vorschloss - 02“) bleiben eigene Zeilen.
+Folgeseiten ohne Kopf übernehmen den Kopf der Vorseite bei gleicher Spaltenzahl. Gegenprobe je Seite: jeder Betrag des Seitentexts steht
+genau einmal in der Tabelle; sonst bleibt der Spaltentext.
+
+**Als Codeblock (Spaltentext wie gedruckt) verbleiben 17 Tabellen**, bei denen die Gegenprobe scheitert (Beträge außerhalb der
+Spaltenraster, mehrzeilige Kopf-/Gliederungsblöcke):
+- Plan: S. 81 (Anlage 1 Tiefbau), S. 86 und 88 (Anlage 2 Hochbau), S. 91 und 93 (Anlage 2 Tiefbau/Zuwendungen an Dritte)
+- Nachtrag Vorbericht: S. 17 (Teilbudget 4), S. 24 (09-2 Bauamt, Werterhaltung)
+- Nachtrag Anlagen: S. 30, 40, 41, 42, 45, 46 (Anlage 1 Hochbau), S. 48, 49 (Anlage 1 Tiefbau), S. 54 und 59 (Anlage 2)
+
+Prüfzählung: 0 Markdown-Zellen mit mehr als einem Betrag außerhalb von Fließtext. Zellen in Maßnahmen-/Bemerkungsspalten enthalten
+teils Beträge im Wortlaut (z. B. „Fettabscheider (15,0 T€) zzgl. Lüftung (20,0 T€)“); das ist gedruckter Text, keine Spaltenwerte.
 Ausgelassen: Ergebnis-/Finanzplan, Teilergebnis- und Teilfinanzpläne (stehen in der DB), Stellenplan Teil II.
 Seit P-Hinweis zu #225: `th` bei Querbudgets (99-x) ist `null`, `budget` bleibt `99-x`.
 

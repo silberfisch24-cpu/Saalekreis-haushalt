@@ -150,6 +150,179 @@ for p in nt[40:]:
 # Teil B: Tabellen und Abbildungen im Textteil (Folgeauftrag 16.12.2026)
 # ---------------------------------------------------------------------------
 import subprocess, collections
+import collections
+# Spaltentext (pdftotext -layout) -> Markdown-Tabelle über Zeichenpositionen
+AMT_L = re.compile(r'^(?:VE\s?)?(?:-?\s?\d{1,3}(?:\.\d{3})+(?:,\d+)?|-?\s?\d{1,3}(?:,\d+)?|-?\s?\d+,\d+)$|^-$')
+HEADKW = re.compile(r'\b(19|20)\d\d\b|Plan|Nachtrag|Ergebnis|Finanzplan|Maßnahme|Bemerkung|Produkt|Bezeichnung|Sach|konto|Objekt|Differenz|Erhöhung|Minderung|in T?EUR|Kennzahl|Projekt|Kostenträger|SK\b|Veränderung')
+def lay_cells(line):
+    line = re.sub(r'\bVE\s+(?=-?\d)', 'VE ', line)        # „VE   64,0“ -> ein Betrag mit Kennzeichen VE
+    cells = []
+    for m in re.finditer(r'\S+(?: \S+)*', line):
+        t, a, b = m.group(), m.start(), m.end()
+        m2 = re.match(r'^(.*\S) (-?\d{1,3}(?:\.\d{3})*,\d+)$', t)
+        m3 = re.match(r'^(-?\d{1,3}(?:\.\d{3})*(?:,\d+)?) (.*[A-Za-zÄÖÜäöü].*)$', t)
+        toks = t.split(' ')
+        j_ = 0; mt = []
+        while j_ < len(toks):
+            if toks[j_] == 'VE' and j_ + 1 < len(toks): mt.append('VE ' + toks[j_ + 1]); j_ += 2
+            else: mt.append(toks[j_]); j_ += 1
+        toks = mt
+        if len(toks) > 1 and all(AMT_L.match(x) for x in toks) and not any(x == '-' for x in toks):
+            pos = a
+            for x in toks:
+                cells.append((x, pos, pos + len(x))); pos += len(x) + 1
+            continue
+        if m3:
+            cells.append((m3.group(1), a, a + len(m3.group(1))))
+            cells.append((m3.group(2), b - len(m3.group(2)), b))
+        elif m2 and not AMT_L.match(t):
+            cells.append((m2.group(1), a, a + len(m2.group(1))))
+            cells.append((m2.group(2), b - len(m2.group(2)), b))
+        else: cells.append((t, a, b))
+    return cells
+def is_lamt(t): return bool(AMT_L.match(t)) and not re.match(r'^(19|20)\d\d$', t)
+
+LAST_HEAD = [None]
+def layout_md(txt, reuse=True):
+    """Gibt (ueberschrift, markdown) zurück oder None, wenn Beträge nicht eindeutig Spalten zuzuordnen sind."""
+    lines = [l.rstrip() for l in txt.replace('\f', '').split('\n')]
+    while lines and not lines[-1].strip(): lines.pop()
+    if lines and re.fullmatch(r'\s*\d{1,3}\s*', lines[-1]): lines.pop()      # Seitenzahl
+    while lines and not lines[0].strip(): lines.pop(0)
+    if not lines: return None
+    if not re.search(r'Anlage|in T?EUR|Haushaltsplan|Investition|Erhaltungsaufwand|Zuweisungen|Tabelle', lines[0]):   # Folgeseite ohne Titelzeile
+        title, body = '', lines
+    else:
+        title = re.sub(r'\s{2,}', ' – ', lines[0].strip()); body = lines[1:]
+    cl = [lay_cells(l) for l in body]
+    amt_lines = [i for i, c in enumerate(cl) if sum(is_lamt(t) and t != '-' for t, a, b in c) >= 1]
+    if not amt_lines: return None
+    amts = {i: [(t, a, b) for t, a, b in cl[i] if is_lamt(t)] for i in amt_lines}
+    cnt = collections.Counter(len(v) for v in amts.values())
+    nmax = max([n for n, k in cnt.items() if k >= 2] or [max(cnt)])
+    ref = [v for v in amts.values() if len(v) == nmax]
+    ncols = [sum((a + b) / 2 for t, a, b in [v[q] for v in ref]) / len(ref) for q in range(nmax)]
+    width = max([b - a for v in amts.values() for t, a, b in v] + [4])
+    def assign(v):
+        """monotone Zuordnung der Beträge einer Zeile zu den Zahlenspalten (minimaler Abstand)"""
+        n, m = len(v), len(ncols)
+        if n > m: return None
+        import functools
+        @functools.lru_cache(None)
+        def best(i, j):
+            if i == n: return (0, ())
+            if m - j < n - i: return (1e9, ())
+            c1, p1 = best(i + 1, j + 1); c1 += abs((v[i][1] + v[i][2]) / 2 - ncols[j])
+            c2, p2 = best(i, j + 1)
+            return (c1, (j,) + p1) if c1 <= c2 else (c2, p2)
+        c, p = best(0, 0)
+        if any(abs((v[i][1] + v[i][2]) / 2 - ncols[p[i]]) > width + 6 for i in range(n)): return None
+        return p
+    amap = {}
+    for i, v in amts.items():
+        p = assign(v)
+        if p is None: return None
+        amap[i] = {(a, b): j for (t, a, b), j in zip(v, p)}
+    nmin_start = min(a for v in amts.values() for t, a, b in v)
+    nmax_end = max(b for v in amts.values() for t, a, b in v)
+    first_amt = amt_lines[0]
+    head_idx = [i for i in range(0, first_amt) if HEADKW.search(body[i]) and i >= first_amt - 7]
+    if head_idx:   # Kopf = zusammenhängender Block von Kopfzeilen (Leerzeilen erlaubt)
+        blk = [head_idx[0]]
+        for i in range(head_idx[0] + 1, first_amt):
+            if not body[i].strip() or i in head_idx: blk.append(i)
+            else: break
+        head_idx = [i for i in blk if body[i].strip()]
+        head_end = blk[-1] + 1
+    hstart = head_idx[0] if head_idx else first_amt
+    # Textspalten: Startpositionen der Textzellen links und rechts des Zahlenblocks
+    tstarts = sorted(a for i in range(hstart, len(cl)) for t, a, b in cl[i] if not is_lamt(t) and (b <= nmin_start + 1 or a >= nmax_end - 1))
+    tcols = []
+    for s in tstarts:
+        if tcols and s - tcols[-1][-1] <= 2: tcols[-1].append(s)
+        else: tcols.append([s])
+    tcols = [min(c) for c in tcols if len(c) >= 2] or [0]
+    left_t = [s for s in tcols if s < nmin_start]
+    rs = [a for i in range(hstart, len(cl)) for t, a, b in cl[i] if not is_lamt(t) and (a >= nmax_end - 1 or (i in amts and a > ncols[-1]))]
+    right_t = [min(rs)] if rs else []
+    if not left_t: left_t = [0]
+    K = len(left_t) + len(ncols) + len(right_t[:1])
+    def col_of(t, a, b, head=False):
+        if not is_lamt(t) and not head and right_t and a > ncols[-1]: return K - 1
+        if is_lamt(t) or (a < nmax_end and b > nmin_start):
+            j = min(range(len(ncols)), key=lambda q: abs(ncols[q] - (a + b) / 2))
+            return len(left_t) + j
+        if a >= nmax_end - 1 and right_t: return K - 1
+        cand = [q for q, s in enumerate(left_t) if s <= a + 1]
+        return cand[-1] if cand else 0
+    # Kopf
+    if head_idx:
+        head = [''] * K
+        for i in head_idx:
+            for t, a, b in cl[i]:
+                if a < nmax_end and b > nmin_start:      # im Zahlenblock wortweise zuordnen
+                    for m in re.finditer(r'\S+', t):
+                        j = col_of(m.group(), a + m.start(), a + m.end(), head=True)
+                        head[j] = (head[j] + ' ' + m.group()).strip()
+                    continue
+                j = col_of(t, a, b, head=True)
+                head[j] = (head[j] + ' ' + t).strip()
+        LAST_HEAD[0] = (len(ncols), len(left_t), len(right_t[:1]), head)
+    elif reuse and LAST_HEAD[0] and LAST_HEAD[0][:3] == (len(ncols), len(left_t), len(right_t[:1])):
+        head = LAST_HEAD[0][3]
+    else:
+        head = ['Text %d' % (q + 1) for q in range(len(left_t))] + ['Spalte %d' % (q + 1) for q in range(len(ncols))] + (['Erläuterung'] if right_t else [])
+    rows = {}
+    for i in amt_lines:
+        r = [''] * K
+        for t, a, b in cl[i]:
+            j = len(left_t) + amap[i][(a, b)] if is_lamt(t) else col_of(t, a, b)
+            if is_lamt(t) and r[j]: return None           # zwei Beträge in einer Spalte -> nicht eindeutig
+            r[j] = (r[j] + ' ' + t).strip()
+        rows[i] = r
+    order = []   # (zeilenindex, row) inkl. eigener Gliederungszeilen
+    extra = {}
+    for i in range(first_amt + 0, len(cl)):
+        if i in rows or not cl[i]: continue
+        if i < hstart: continue
+        if i < first_amt: continue
+        nxt = next((k for k in amt_lines if k > i), None); prv = next((k for k in reversed(amt_lines) if k < i), None)
+        for t, a, b in cl[i]:
+            j = col_of(t, a, b)
+            if j is None: return None
+            if is_lamt(t): return None
+            if right_t and j == K - 1:
+                dn = (nxt - i) if nxt is not None else 99; dp = (i - prv) if prv is not None else 99
+                tgt = prv if dp <= dn else nxt
+                if tgt is None: tgt = nxt
+                pre = tgt > i
+            else:
+                if j == 0 and nxt is not None and rows[nxt][0] and (nxt - i) >= 1 and all(col_of(*c) == 0 for c in cl[i]):
+                    extra.setdefault(i, [''] * K); extra[i][j] = (extra[i][j] + ' ' + t).strip(); continue
+                tgt = nxt if nxt is not None else prv; pre = tgt > i
+            r = rows[tgt]
+            r[j] = (t + ' ' + r[j]).strip() if pre else (r[j] + ' ' + t).strip()
+    # Text vor dem ersten Betrag ohne Kopf: Gliederungszeilen
+    for i in range(head_end if head_idx else 0, first_amt):
+        if cl[i]:
+            e = [''] * K
+            for t, a, b in cl[i]:
+                j = col_of(t, a, b); 
+                if j is None or is_lamt(t): return None
+                e[j] = (e[j] + ' ' + t).strip()
+            extra[i] = e
+    allrows = sorted(list(rows.items()) + list(extra.items()))
+    fmt = lambda r: '| ' + ' | '.join(c.replace('|', '/') for c in r) + ' |'
+    md = [fmt(head), '|' + '---|' * K] + [fmt(r) for i, r in allrows]
+    return title, '\n'.join(md)
+
+AMT_CHK = re.compile(r'(?<![\d.-])-?\d{1,3}(?:\.\d{3})+(?:,\d+)?(?![\d.])|(?<![\d.])-?\d+,\d+')
+CODEBLOCK = []   # (dokument, seite, ueberschrift) – Tabellen, die als Spaltentext bleiben
+def layout_or_none(txt, reuse=True):
+    res = layout_md(txt, reuse)
+    if res is None: return None
+    if sorted(AMT_CHK.findall(txt)) != sorted(AMT_CHK.findall(res[1])): return None   # jeder Betrag genau einmal
+    return res
 AMT = re.compile(r'^-?\d{1,3}(?:\.\d{3})+(?:,\d+)?$|^-?\d+,\d+$|^-?\d+$')
 def is_amt(t): return bool(AMT.match(t)) and not re.match(r'^(19|20)\d\d$', t)
 
@@ -267,8 +440,12 @@ def tables_flat(path, dok, pdf, rng, ebene='Vorbericht'):
                     x0, y0, x1, y1 = t.bbox
                     txt = subprocess.run(['pdftotext', '-layout', '-r', '72', '-f', str(s_), '-l', str(s_), '-x', str(int(x0) - 2), '-y', str(int(y0) - 2),
                                           '-W', str(int(x1 - x0) + 4), '-H', str(int(y1 - y0) + 4), path, '-'], capture_output=True, text=True).stdout
-                    md = '```\n' + '\n'.join(l.rstrip() for l in txt.replace('\f', '').split('\n') if l.strip()) + '\n```'
-                    ntab['Rueckfall Spaltentext'] += 1
+                    lt_ = '\n'.join(l.rstrip() for l in txt.replace('\f', '').split('\n') if l.strip())
+                    res = layout_or_none('Tabelle\n' + lt_, reuse=False)
+                    if res: md = res[1]; ntab['Spaltenpositionen'] += 1
+                    else:
+                        md = '```\n' + lt_ + '\n```'; ntab['Rueckfall Spaltentext'] += 1
+                        CODEBLOCK.append((dok, s_, (above[-1] if above else first)[:80]))
                 first = next((re.sub(r'\s+', ' ', c).strip() for r in rows for c in r if c and c.strip()), '')
                 # Überschrift: Textzeile direkt über der Tabelle, sonst Kopfzeile
                 above = pg.crop((pg.bbox[0], max(pg.bbox[1], t.bbox[1] - 40), pg.bbox[2], max(pg.bbox[1] + 1, t.bbox[1]))).extract_text() or ''
@@ -278,13 +455,20 @@ def tables_flat(path, dok, pdf, rng, ebene='Vorbericht'):
                 add_tab(dok, pdf, s_, None if schwach else ueb, md, ebene=ebene, probe=first[:30], above=(above[-1] if above else None))
                 ntab[(dok, ebene)] += 1
 
+LAST_TITLE = ['Tabelle']
 def tables_rotated(path, dok, pdf, rng):
+    LAST_HEAD[0] = None
     for s_ in rng:
         txt = subprocess.run(['pdftotext', '-layout', '-f', str(s_), '-l', str(s_), path, '-'], capture_output=True, text=True).stdout
         txt = '\n'.join(l.rstrip() for l in txt.replace('\f', '').split('\n')).strip('\n')
-        if not txt.strip(): continue
+        if not txt.strip() or re.fullmatch(r'\s*\d{1,3}\s*', txt): continue   # leer bzw. nur Seitenzahl
         ueb = re.sub(r'\s{2,}', ' – ', next(l.strip() for l in txt.split('\n') if l.strip()))[:150]
-        rec(dok, pdf, s_, 'Vorbericht', 'Tabelle', ueb, '```\n' + txt + '\n```')
+        res = layout_or_none(txt)
+        if res:
+            rec(dok, pdf, s_, 'Vorbericht', 'Tabelle', (res[0] or LAST_TITLE[0] + ' (Forts.)')[:150], res[1])
+            if res[0]: LAST_TITLE[0] = res[0]
+        else:
+            rec(dok, pdf, s_, 'Vorbericht', 'Tabelle', ueb, '```\n' + txt + '\n```'); CODEBLOCK.append((dok, s_, ueb))
         ntab[(dok, 'Anlage')] += 1
 
 
@@ -420,6 +604,7 @@ for dok, pdf, s_, th_, ueb, txt in ABB:
     rec(dok, pdf, s_, 'Vorbericht', ab, ueb, txt, th=th_, pnr=pn_, pname=pna_)
     ntab[(dok, ab)] += 1
 print('Tabellen/Abbildungen', dict(ntab), file=sys.stderr)
+print('Codeblock', CODEBLOCK, file=sys.stderr)
 
 # Einheitliche Feldauslegung (SCHEMA_EINHEITLICH, Referenz PR #229)
 for r in out:

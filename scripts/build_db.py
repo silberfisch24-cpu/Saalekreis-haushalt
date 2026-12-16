@@ -26,7 +26,11 @@ from hhlib import page_texts, sha256  # noqa: E402
 JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
          2026: dict(db="haushalt_2026.sqlite", stand="Beschluss", t1="HH2026_T1"),
          2025: dict(db="haushalt_2025.sqlite", stand="Beschluss", t1="HH2025_T1"),
-         2024: dict(db="haushalt_2024.sqlite", stand="Beschluss", t1="HH2024_KF")}
+         2024: dict(db="haushalt_2024.sqlite", stand="Beschluss", t1="HH2024_KF"),
+         # Vorjahre 2020/2021 (Freigabe Christian 16.12.2026): Gesamt- und Budgetebene; 2020 zusätzlich Produkte/Konten,
+         # 1. Nachtrag 2020 als Änderungsebene (nachtrag_plaene.csv). Extraktion: scripts/extract_vorjahre.py
+         2021: dict(db="haushalt_2021.sqlite", stand="Beschluss", t1="HH2021_T1"),
+         2020: dict(db="haushalt_2020.sqlite", stand="Beschluss", t1="HH2020_HP")}
 # Freigabestand je Tabelle und Planjahr; ohne Angabe „nicht freigegeben“. Tabellen, deren Inhalt noch nicht geprüft ist (Hinweis P, 03.12.2026): als Prüfzeile
 # „nicht freigegeben“ in pruefung, damit kein Thread sie ungeprüft verwendet. Werte (wert, Ergebnis-/Finanzplan) sind geprüft.
 NICHT_FREI = {
@@ -185,6 +189,24 @@ def load_werte(con):
                      float(r["planentwurf"]), float(r["plan_neu"]), float(r["differenz"]), r["zeilentyp"]))
     # Nachtrag (2026: 1. Nachtrag BV 973/2026) als Änderungsebene über dem Beschluss; je Zeile getrennt nach
     # Ertrag/Einzahlung und Aufwand/Auszahlung. Plan nach Nachtrag je Konto: Sicht v_nachtrag_konto.
+    # Vorjahre (2020): Nachtrag auf Gesamt-/Budgetebene je Planzeile (scripts/extract_nachtrag_vorjahre.py)
+    for r in rows("nachtrag_plaene.csv"):
+        if r["betrag_alt"] in ("", None) and r["betrag_neu"] in ("", None):
+            continue
+        nr, pos = int(r["zeile_nr"]), r["position"]
+        if r["plan"] == "Ergebnisplan":
+            teil = "Erträge" if nr <= 9 else ("Aufwendungen" if nr <= 17 else "Saldo")
+        else:
+            teil = "Einzahlungen" if "Einzahlung" in pos else ("Auszahlungen" if "Auszahlung" in pos else "Saldo")
+        ea = lambda x: float(x) if x not in ("", None) else None
+        alt, neu = ea(r["betrag_alt"]), ea(r["betrag_neu"])
+        diff = (neu - alt) if alt is not None and neu is not None else None
+        hinw = f"{r['plan']} {r['ebene']}{(' ' + r['bereich']) if r['bereich'] else ''} Zeile {nr}: {pos}"
+        if r.get("beschluss"):
+            hinw += f" | Ansatz lt. Beschluss-Druck: {float(r['beschluss']):.2f}"
+        con.execute("""INSERT INTO planaenderung VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                    (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, "Nachtrag1", r["plan"], teil,
+                     n(r["budget_kz"]), None, None, None, hinw, alt, neu, diff, "Planzeile"))
     if (D / "nachtrag_aenderungen.csv").exists():
         f = lambda x: float(x) if x not in ("", None) else None
         for r in rows("nachtrag_aenderungen.csv"):

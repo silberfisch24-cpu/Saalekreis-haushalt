@@ -1,0 +1,44 @@
+Plausibilitätsprüfung Vorjahre – Planjahr 2021 (db/haushalt_2021.sqlite)
+
+OK [1] Ergebnisplan Zeilenidentitäten (Gesamt/Budget/Produkt): 390 Identitäten geprüft, 0 Abweichungen
+OK [1] Sachkonten → Produktzeile (Teilergebnispläne): 0 Produktzeilen mit Konten geprüft, 0 Abweichungen
+OK [1] Ergebnisplan: Σ produkt → budget: 0 Summen geprüft, 0 Abweichungen
+OK [1] Ergebnisplan: Σ budget → gesamt: 150 Summen geprüft, 0 Abweichungen
+OK [1] Finanzplan: Σ budget → gesamt: 114 Summen geprüft, 0 Abweichungen
+OK [1] Finanzplan Zeilenidentitäten (Teilfinanzpläne, Gesamtfinanzplan): 420 Identitäten geprüft, 0 Abweichungen
+OK [2] Satzung § 1 (S. 9) „Gesamtbetrag der Erträge“ = Ergebnisplan Z. 9 (HH2021_T1 S. 108): Satzung 371.731.700,00 / Plan 371.731.700,00
+OK [2] Satzung § 1 (S. 9) „Gesamtbetrag der Aufwendungen“ = Ergebnisplan Z. 17 (HH2021_T1 S. 108): Satzung 378.282.000,00 / Plan 378.282.000,00
+OK [2] Satzung § 1 (S. 9) „Einzahlungen aus laufender Verwaltungstätigkeit“ = Finanzplan Z. 8 (HH2021_T1 S. 109): Satzung 362.691.900,00 / Plan 362.691.900,00
+OK [2] Satzung § 1 (S. 9) „Auszahlungen aus laufender Verwaltungstätigkeit“ = Finanzplan Z. 15 (HH2021_T1 S. 109): Satzung 364.122.600,00 / Plan 364.122.600,00
+OK [2] Satzung § 1 (S. 9) „Einzahlungen aus der Investitionstätigkeit“ = Finanzplan Z. 19 (HH2021_T1 S. 109): Satzung 18.625.700,00 / Plan 18.625.700,00
+OK [2] Satzung § 1 (S. 9) „Auszahlungen aus der Investitionstätigkeit“ = Finanzplan Z. 22 (HH2021_T1 S. 109): Satzung 25.148.700,00 / Plan 25.148.700,00
+OK [2] Satzung § 1 (S. 9) „Einzahlungen aus der Finanzierungstätigkeit“ = Finanzplan Z. 25 (HH2021_T1 S. 109): Satzung 4.216.100,00 / Plan 4.216.100,00
+OK [2] Satzung § 1 (S. 9) „Auszahlungen aus der Finanzierungstätigkeit“ = Finanzplan Z. 26 (HH2021_T1 S. 109): Satzung 4.467.000,00 / Plan 4.467.000,00
+!! [3] Ist 2019 Ergebnisplan Z. 9 (HH2021_T1 S. 108) = JA 2019 Ordentliches Ergebnis/Erträge (REG_2019_JA_Jahresabschluss S. 53): Plan-Spalte Ergebnis 345.000.819,89 / JA 346.440.776,28 / Differenz -1.439.956,39
+!! [3] Ist 2019 Ergebnisplan Z. 17 (HH2021_T1 S. 108) = JA 2019 Ordentliches Ergebnis/Aufwendungen (REG_2019_JA_Jahresabschluss S. 53): Plan-Spalte Ergebnis 341.262.027,24 / JA 343.542.808,62 / Differenz -2.280.781,38
+!! [3] Ist 2019 Ergebnisplan Z. 18 (HH2021_T1 S. 108) = JA 2019 Ordentliches Ergebnis/Ergebnis (REG_2019_JA_Jahresabschluss S. 53): Plan-Spalte Ergebnis 3.738.792,65 / JA 2.897.967,66 / Differenz 840.824,99
+!! [3] Ist 2019 Ergebnisplan Z. 22 (HH2021_T1 S. 108) = JA 2019 Jahresergebnis/Jahresergebnis (REG_2019_JA_Jahresabschluss S. 53): Plan-Spalte Ergebnis 3.738.792,65 / JA 2.897.967,66 / Differenz 840.824,99
+!! [3] Ist 2019 Finanzplan Z. 8 (HH2021_T1 S. 109) = JA 2019 Laufende Verwaltungstätigkeit/Einzahlungen (REG_2019_JA_Jahresabschluss S. 71): Plan-Spalte Ergebnis 334.425.824,56 / JA 338.382.522,97 / Differenz -3.956.698,41
+!! [3] Ist 2019 Finanzplan Z. 15 (HH2021_T1 S. 109) = JA 2019 Laufende Verwaltungstätigkeit/Auszahlungen (REG_2019_JA_Jahresabschluss S. 71): Plan-Spalte Ergebnis 324.062.547,32 / JA 325.130.216,60 / Differenz -1.067.669,28
+!! [3] Ist 2019 Finanzplan Z. 16 (HH2021_T1 S. 109) = JA 2019 Laufende Verwaltungstätigkeit/Saldo (REG_2019_JA_Jahresabschluss S. 71): Plan-Spalte Ergebnis 10.363.277,24 / JA 13.252.306,37 / Differenz -2.889.029,13
+!! [3] Ist 2019 Finanzplan Z. 19 (HH2021_T1 S. 109) = JA 2019 Investitionstätigkeit/Einzahlungen (REG_2019_JA_Jahresabschluss S. 73): Plan-Spalte Ergebnis 8.268.705,39 / JA 8.198.112,49 / Differenz 70.592,90
+!! [3] Ist 2019 Finanzplan Z. 22 (HH2021_T1 S. 109) = JA 2019 Investitionstätigkeit/Auszahlungen (REG_2019_JA_Jahresabschluss S. 73): Plan-Spalte Ergebnis 15.184.592,90 / JA 15.160.842,61 / Differenz 23.750,29
+!! [3] Ist 2019 Finanzplan Z. 23 (HH2021_T1 S. 109) = JA 2019 Investitionstätigkeit/Saldo (REG_2019_JA_Jahresabschluss S. 73): Plan-Spalte Ergebnis -6.915.887,51 / JA -6.962.730,12 / Differenz 46.842,61
+!! [3] Ist 2019 Finanzplan Z. 25 (HH2021_T1 S. 109) = JA 2019 Finanzierungstätigkeit/Einzahlungen (REG_2019_JA_Jahresabschluss S. 77): Plan-Spalte Ergebnis 1.290.825,16 / JA 1.413.168,96 / Differenz -122.343,80
+OK [3] Ist 2019 Finanzplan Z. 26 (HH2021_T1 S. 109) = JA 2019 Finanzierungstätigkeit/Auszahlungen (REG_2019_JA_Jahresabschluss S. 77): Plan-Spalte Ergebnis 7.274.420,23 / JA 7.274.420,23
+!! [3] Ist 2019 Finanzplan Z. 27 (HH2021_T1 S. 109) = JA 2019 Finanzierungstätigkeit/Saldo (REG_2019_JA_Jahresabschluss S. 77): Plan-Spalte Ergebnis -5.983.595,07 / JA -5.861.251,27 / Differenz -122.343,80
+OK [4] Ansatz 2021 Ergebnisplan Z. 9 (HH2021_T1 S. 108) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 62): Plan 371.731.700,00 / JA 371.731.700,00
+OK [4] Ansatz 2021 Ergebnisplan Z. 17 (HH2021_T1 S. 108) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 62): Plan 378.282.000,00 / JA 378.282.000,00
+OK [4] Ansatz 2021 Ergebnisplan Z. 18 (HH2021_T1 S. 108) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 62): Plan -6.550.300,00 / JA -6.550.300,00
+OK [4] Ansatz 2021 Ergebnisplan Z. 22 (HH2021_T1 S. 108) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 62): Plan -6.550.300,00 / JA -6.550.300,00
+OK [4] Ansatz 2021 Finanzplan Z. 8 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 65): Plan 362.691.900,00 / JA 362.691.900,00
+OK [4] Ansatz 2021 Finanzplan Z. 15 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 65): Plan 364.122.600,00 / JA 364.122.600,00
+OK [4] Ansatz 2021 Finanzplan Z. 16 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 65): Plan -1.430.700,00 / JA -1.430.700,00
+OK [4] Ansatz 2021 Finanzplan Z. 19 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 66): Plan 18.625.700,00 / JA 18.625.700,00
+OK [4] Ansatz 2021 Finanzplan Z. 22 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 66): Plan 25.148.700,00 / JA 25.148.700,00
+OK [4] Ansatz 2021 Finanzplan Z. 23 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 66): Plan -6.523.000,00 / JA -6.523.000,00
+OK [4] Ansatz 2021 Finanzplan Z. 25 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 66): Plan 4.216.100,00 / JA 4.216.100,00
+OK [4] Ansatz 2021 Finanzplan Z. 26 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 66): Plan 4.467.000,00 / JA 4.467.000,00
+OK [4] Ansatz 2021 Finanzplan Z. 27 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 66): Plan -250.900,00 / JA -250.900,00
+
+40 Prüfungen, 28 ok, 12 Befunde

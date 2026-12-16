@@ -12,7 +12,7 @@ chronologisch Ausgabenlinien und Argumentationen ausgewertet werden können (gle
 Jetzt **1.433 Zeilen**. Neu:
 | abschnitt | Zeilen | Herkunft |
 |---|---|---|
-| Tabelle (Vorbericht) | 79 | alle Tabellen im Vorbericht S. 19–94, mit pdfplumber `find_tables` erkannt, wörtlich als Markdown (mehrzeilige Zellen mit `<br>`); davon 1 Bildtabelle (36332 Kennzahlen, S. 82) vom Seitenbild abgeschrieben |
+| Tabelle (Vorbericht) | 78 | alle Tabellen im Vorbericht S. 19–94, mit pdfplumber `find_tables` erkannt, wörtlich als Markdown (mehrzeilige Zellen mit `<br>`); davon 1 Bildtabelle (36332 Kennzahlen, S. 82) vom Seitenbild abgeschrieben |
 | Abbildung (Vorbericht) | 13 | alle Diagramme S. 24–91: Titel, Achsen, Legende, gedruckte Werte bzw. Verweis auf die Tabelle mit denselben Werten; zwei mit „[aus Grafik abgelesen]“ (S. 61 soziale Leistungen je Fall, S. 91 Abfallmengen 2014–2025) |
 | Tabelle (Produkt) | 140 | Grund- und Kennzahlentabellen der Produktblätter (99 Produkte; abschnitt `Tabelle` lt. Festlegung Koordinator 22:20) aus `data/hh2027/kennzahlen.csv`, Druckwerte (`roh`) |
 

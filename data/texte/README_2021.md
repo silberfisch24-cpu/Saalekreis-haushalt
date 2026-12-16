@@ -70,9 +70,13 @@ Tabellen im Vorbericht stehen also weiterhin auch als Fließtext im jeweiligen A
 
 Ausgelassen: reine Haushaltszahlentabellen (Gesamt-/Teilergebnis- und Finanzpläne, S. 107–112, 260 ff., Teilpläne im Entwurf), Stellenplan.
 
-Schwächen: Mehrzeilige Kopfzeilen sind nach Abständen getrennt und stehen nicht immer über der richtigen Spalte
-(Werte- und Datenzeilen sind spaltenrichtig). Wo der letzte Wert nur mit einem Leerzeichen vor der Bemerkung steht
-(Anlage 3), steht er mit in der Bemerkungszelle. Abbildung 1, 2 und 6 (S. 34, 36, 39) sind Vektortabellen und als `Tabelle` erfasst.
+Kopfzeilen (Nachbesserung 16.12.): Jede Tabelle hat genau **eine** Kopfzeile. Vorbericht: mehrzeilige Köpfe werden zu einer Zeile
+zusammengeführt, jedes Kopfwort kommt in die Datenspalte, über deren Mitte es steht; Spalten ohne Daten entfallen.
+Anlagen 1–4: fester Kopf je Anlage (aus dem gedruckten Kopf übernommen), Zeilen werden als Bezeichnung | Beträge | Text zerlegt
+(Anlage 3 zusätzlich Produkt und Sachkonto, Anlage 4 SK), Fortsetzungszeilen an die Textspalte angehängt.
+Restschwächen: In einzelnen Vorbericht-Tabellen mit sehr gedrängtem Kopf (z. B. S. 25 „Aufwendungen 2020/2021“) stehen
+Jahreszahlen noch in der Nachbarspalte. Mehrzeilige Bezeichnungen (Anlage 2, Tiefbau) stehen teils als eigene Zeile über
+der Zeile mit den Beträgen. Abbildung 1, 2 und 6 (S. 34, 36, 39) sind Vektortabellen und als `Tabelle` erfasst.
 Nicht angesehen: Kreisdiagramm Aufwendungen S. 26 (Werte stehen in der Tabelle „Aufwendungen“ S. 25).
 Stichprobe: Tabellen S. 24 (Eigenkapital), S. 25 (Aufwendungen), S. 75 (Anlage 1), S. 103 (Anlage 3) gegen Seitenbild geprüft, Werte stimmen.
 Das Skript braucht `pdftotext` (poppler-utils).

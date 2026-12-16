@@ -169,11 +169,17 @@ def cells(l): return re.split(r' {2,}',l.strip())
 def grid(lines):
     lines=[l.rstrip() for l in lines if l.strip()]
     if not lines: return []
-    dat=[k for k,l in enumerate(lines) if re.search(r'\d',l) and len(GAP.findall(l))>=2]
+    def istdaten(l):   # Datenzeile: mind. 2 Beträge/Zahlen, die keine Jahreszahlen sind
+        z=[t for t in re.findall(r'(?<![\w.,-])-?\d{1,3}(?:\.\d{3})*(?:,\d+)?%?(?![\w.,])|(?<![\w.,-])-?\d+,\d+',l)
+           if not re.fullmatch(r'(19|20)\d\d',t)]
+        return len(z)>=2 and len(GAP.findall(l))>=1
+    dat=[k for k,l in enumerate(lines) if istdaten(l)]
     if not dat: return [cells(l) for l in lines]
-    kopf=[cells(l) for l in lines[:dat[0]]]   # Kopfzeilen: nach Abständen getrennt
+    pos=[k for k,l in enumerate(lines) if re.match(r'\s*\d{1,2}\s{2,}[A-Za-zÄÖÜäöü]',l)]   # Zeilen mit Positionsnummer
+    if pos and pos[0]<dat[0]: dat=[pos[0]]+dat
+    kopfz=lines[:dat[0]]   # Kopfzeilen: werden unten nach Position den Datenspalten zugeordnet
     lines=lines[dat[0]:]
-    D=[l for l in lines if re.search(r'\d',l) and len(GAP.findall(l))>=2]
+    D=[l for l in lines if istdaten(l) and len(GAP.findall(l))>=2] or [l for l in lines if istdaten(l)]
     W=max(len(l) for l in lines); ind=min(len(l)-len(l.lstrip()) for l in lines)
     sp=[sum(1 for l in D if i>=len(l) or l[i]==' ')>=len(D)*0.9 for i in range(W)]
     cuts=[];i=ind
@@ -192,7 +198,28 @@ def grid(lines):
             t=x.split(' ')
             c+=t if len(t)>1 and all(re.fullmatch(r'-?[\d.]+(,\d+)?%?',y) for y in t) else [x]
         return c
-    return kopf+[zeile(l) for l in lines]
+    # Mehrzeiliger Kopf -> eine Kopfzeile: jedes Kopfwort (Trennung >= 2 Leerzeichen) kommt in die Datenspalte,
+    # in die seine Mitte fällt; Teile aus mehreren Kopfzeilen werden je Spalte von oben nach unten verbunden.
+    kopf=[]
+    if kopfz:
+        k=['']*(len(bounds)-1)
+        for l in kopfz:
+            for m in re.finditer(r'\S+(?: \S+)*',l):
+                mid=(m.start()+m.end())/2
+                c=max([x for x in range(len(bounds)-1) if bounds[x]<=mid] or [0])
+                k[c]=(k[c]+' '+m.group()).strip()
+        kopf=[k]
+    rows=[zeile(l) for l in lines]
+    n=len(bounds)-1
+    leer=[c for c in range(n) if all(c>=len(r) or not r[c] for r in rows)]
+    if kopf and leer:   # Spalte ohne Daten: Kopftext an die rechte Nachbarspalte geben
+        k=kopf[0]
+        for c in reversed(leer):
+            if c+1<n and k[c]: k[c+1]=(k[c]+' '+k[c+1]).strip()
+        keep=[c for c in range(n) if c not in leer]
+        kopf=[[k[c] for c in keep]]
+        rows=[[r[c] for c in keep if c<len(r)] if len(r)==n else r for r in rows]
+    return kopf+rows
 vb=[o for o in out if o['ebene']=='Vorbericht']
 def kontext(pno):
     k=[o for o in vb if o['seite']<=pno]
@@ -228,16 +255,44 @@ for pno in range(21,75):
 # --- Anlagen 1-4 zum Vorbericht (S. 75-106, quer) ---
 ANL={1:'Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau',2:'Anlage 2 – Investitionsprogramm 2020 bis 2024 – Hoch- und Tiefbau',
      3:'Anlage 3 – Investitionen bewegliches Anlagevermögen',4:'Anlage 4 – Zuweisungen und Zuschüsse an Vereine und Verbände'}
+KOPF_ANL={1:['Produkt / Sachkonto','2020','2021','2022','2023','2024','Maßnahmen'],
+          2:['Objekt / Produktsachkonto','2020','2021','2022','2023','2024','Maßnahmen'],
+          3:['Bezeichnung','Produkt','Sachkonto','Nachtrag 2020','Finanzplan 2021','Finanzplan 2022','Finanzplan 2023','Finanzplan 2024','Bemerkung'],
+          4:['SK','Sonstige Zuschüsse an','Ergebnis 2019','Plan/Nachtrag 2020','Plan 2021','Differenz 2021-2020']}
+BETRAG=re.compile(r'^-?\d{1,3}(\.\d{3})*(,\d+)?$|^-?\d+,\d+$')
+def anl_zeile(anl,l):
+    """Zeile einer Anlage in Spalten: Bezeichnung(en) | n Beträge | Text. None = Zeile ohne Beträge."""
+    tok=l.split(); N=4 if anl==4 else 5
+    for i in range(len(tok)):
+        if anl==3 and (re.fullmatch(r'\d{5,6}',tok[i])): continue
+        run=0
+        while i+run<len(tok) and run<N and (BETRAG.match(tok[i+run]) if anl in (3,4) else re.fullmatch(r'-?[\d.]+,\d+',tok[i+run])): run+=1
+        if run==N or (run>=2 and i+run==len(tok)):
+            links,werte,rest=tok[:i],tok[i:i+run]+['']*(N-run),' '.join(tok[i+run:])
+            if anl in (1,2): return [' '.join(links)]+werte+[rest]
+            if anl==3:
+                sk=links.pop() if links and re.fullmatch(r'\d{6}',links[-1]) else ''
+                pr=links.pop() if links and re.fullmatch(r'\d{5}',links[-1]) else ''
+                return [' '.join(links),pr,sk]+werte+[rest]
+            sk=links.pop(0) if links and re.match(r'^\d{5}\.',links[0]) else ''
+            return [sk,' '.join(links)]+werte+([rest] if rest else [])
+    return None
 for pno in range(75,107):
     ls=[l for l in layout(pno) if l.strip() and not re.fullmatch(r'\s*\d{1,3}\s*',l)]
     titel=ls[0].strip() if ls else ''
-    rows=[]
-    for c,l in zip(grid(ls[1:]),[x for x in ls[1:] if x.strip()]):
-        lead=len(l)-len(l.lstrip())
-        if rows and sum(1 for x in c if x)==1 and c[-1] and lead>len(l)*0.5:   # Fortsetzung der Bemerkungsspalte
-            rows[-1][-1]=(rows[-1][-1]+' '+c[-1]).strip(); continue
-        rows.append(c)
     anl=3 if pno in range(103,106) else 4 if pno==106 else 2 if pno>=95 else 1
+    K=KOPF_ANL[anl]; rows=[K]; kopf=True
+    for l in ls[1:]:
+        z=anl_zeile(anl,l)
+        if kopf and z is None and re.search(r'Sachkonto|Bezeichnung|konto|Nachtrag|Finanzplan|Maßnahmen|Bemerkung|^\s*20\d\d|Ergebnis|Zuschüsse an|Differenz|^\s*SK',l):
+            continue   # gedruckte Kopfzeilen (durch festen Kopf ersetzt)
+        kopf=False
+        if z: rows.append(z); continue
+        lead=len(l)-len(l.lstrip())
+        if len(rows)>1 and lead>len(l)*0.45:   # Fortsetzung der Text-/Bemerkungsspalte
+            rows[-1][-1]=(rows[-1][-1]+' '+l.strip()).strip()
+        else:
+            rows.append([l.strip()]+['']*(len(K)-1))   # Gruppen-/Objektzeile
     rec('Plan',PDF,pno,'Vorbericht','Tabelle',f'{ANL[anl]} ({titel})'[:200],md(rows))
 # --- Kennzahlen-/Grundzahlentabellen der Produkte (Textfassung Entwurf) ---
 NUMT=re.compile(r'^-?[\d.]+(,\d+)?%?$|^-$')

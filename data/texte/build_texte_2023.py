@@ -102,6 +102,7 @@ def set_ctx(ctx, t, sz):
 
 ctx = {"th": None, "budget": None, "nr": None, "name": None}
 cur = None  # [seite, ueberschrift, [zeilen], ctx, schriftgröße]
+KOEPFE = []  # [seite, y, ctx, überschrift] je Überschrift, für die Zuordnung von Tabellen
 
 
 def flush():
@@ -130,7 +131,9 @@ with pdfplumber.open(PDF) as pdf:
                     ctx_vor = ctx
                     ctx = set_ctx(ctx, t, sz)
                     cur = [pn, t, [], None, sz]
+                    KOEPFE.append([pn, ln["top"], None, None])
                 cur[3] = dict(ctx)
+                KOEPFE[-1][2:] = [dict(ctx), cur[1]]
                 prev_head = True
             else:
                 if cur is None:
@@ -253,6 +256,204 @@ for k, txt in enumerate(plain[: TH_BIS - TH_VON + 1]):
         rec(pn, "Produkt", "Kennzahlen", "Grund- und Kennzahlen", kz_text, th=thv,
             budget=budget, nr=nr, name=name)
     stat["produkt_textseiten"] += 1
+
+# ---------------------------------------------------------------- Tabellen und Abbildungen
+# (Folgeauftrag 16.12.: Metainformationen aus Tabellen/Grafiken im Textteil)
+
+
+def md_zelle(z):
+    return re.sub(r"\s+", " ", (z or "")).replace("|", "/").strip()
+
+
+def md_tabelle(zeilen):
+    """Zeilen (Listen von Zellen) als Markdown-Tabelle. pdfplumber liefert bei verbundenen
+    Zellen Hilfsspalten; benachbarte Spalten, die nie gleichzeitig belegt sind, werden
+    zusammengelegt, leere Spalten entfallen."""
+    roh = []
+    for r in zeilen:
+        # Mehrzeilige Zellen (z. B. Erträge/Aufwendungen/Zuschuss in einer Zelle) in Zeilen aufteilen:
+        # n = Zeilenzahl der Zahlenzellen; längere Textzellen tragen vorn eine Titelzeile.
+        teile = [(z or "").split("\n") if z else [] for z in r]
+        zahl = [len(t) for t in teile if t and all(re.fullmatch(r"-?[\d.]+(,\d+)?", x.strip()) for x in t)]
+        n = Counter(zahl).most_common(1)[0][0] if zahl else 1
+        if n < 2:
+            roh.append(r)
+            continue
+        titel = [""] * len(r)
+        neu = [[""] * len(r) for _ in range(n)]
+        for j, t in enumerate(teile):
+            if len(t) == n:
+                for i in range(n):
+                    neu[i][j] = t[i]
+            elif len(t) > n:
+                titel[j] = " ".join(t[: len(t) - n])
+                for i in range(n):
+                    neu[i][j] = t[len(t) - n + i]
+            elif t:
+                neu[0][j] = " ".join(t)
+        roh += ([titel] if any(titel) else []) + neu
+    zeilen = [[md_zelle(z) for z in r] for r in roh]
+    breite = max(len(r) for r in zeilen)
+    zeilen = [r + [""] * (breite - len(r)) for r in zeilen]
+    gruppen = []  # je Gruppe: Liste Spaltenwerte
+    for i in range(breite):
+        spalte = [r[i] for r in zeilen]
+        if not any(spalte):
+            continue
+        if gruppen and all(not (a and b) for a, b in zip(gruppen[-1], spalte)):
+            gruppen[-1] = [a or b for a, b in zip(gruppen[-1], spalte)]
+        else:
+            gruppen.append(spalte)
+    zeilen = [list(z) for z in zip(*gruppen)] if gruppen else []
+    zeilen = [r for r in zeilen if any(r)]
+    if len(gruppen) < 2 or len(zeilen) < 2:
+        return None
+    kopf, rest = zeilen[0], zeilen[1:]
+    out = ["| " + " | ".join(kopf) + " |", "|" + "---|" * len(kopf)]
+    out += ["| " + " | ".join(r) + " |" for r in rest]
+    return "\n".join(out)
+
+
+def layout_tabelle(zeilen):
+    """Layout-Text (pdftotext -layout) als Markdown: Spalten aus der Kopfzeile (Zeile mit den
+    meisten Zellen unter den ersten 6), jede Zelle zur Kopfspalte mit der nächsten Mitte."""
+    zellen = [[(m.start(), m.end(), m.group()) for m in re.finditer(r"\S+(?: \S+)*", z)] for z in zeilen]
+    k = max(range(min(6, len(zellen))), key=lambda i: len(zellen[i]))
+    mitten = [(a + b) / 2 for a, b, _ in zellen[k]]
+    out_rows = []
+    for zs in zellen:
+        row = [""] * len(mitten)
+        for a, b, t in zs:
+            j = min(range(len(mitten)), key=lambda i: abs(mitten[i] - (a + b) / 2))
+            row[j] = (row[j] + " " + t).strip()
+        out_rows.append([md_zelle(x) for x in row])
+    kopf = out_rows[k]
+    vor = [" ".join(x for x in r if x) for r in out_rows[:k]]
+    out = [f"Titel: {v}" for v in vor if v]
+    out += ["| " + " | ".join(kopf) + " |", "|" + "---|" * len(kopf)]
+    out += ["| " + " | ".join(r) + " |" for r in out_rows[k + 1:]]
+    return "\n".join(out)
+
+
+def kopf_vor(pn, y):
+    """Kontext der letzten Vorbericht-Überschrift vor Position (Seite, y)."""
+    best = None
+    for k in KOEPFE:
+        if (k[0], k[1]) <= (pn, y):
+            best = k
+    return best
+
+
+def titel_ueber(page, top):
+    """Kursive/kleine Tabellenüberschrift direkt über der Tabelle (max. 30 pt)."""
+    zeilen = [l for l in page.extract_text_lines()
+              if top - 30 < l["bottom"] <= top + 1 and l["text"].strip()]
+    return zeilen[-1]["text"].strip() if zeilen else None
+
+
+tab_stat = Counter()
+with pdfplumber.open(PDF) as pdf:
+    for pn in range(VB_VON, VB_BIS + 1):
+        page = pdf.pages[pn - 1]
+        for t in page.find_tables():
+            md = md_tabelle(t.extract())
+            if not md:
+                tab_stat["vb_verworfen_1spaltig"] += 1
+                continue
+            k = kopf_vor(pn, t.bbox[1])
+            c = k[2] if k else {"th": None, "budget": None, "nr": None, "name": None}
+            titel = titel_ueber(page, t.bbox[1])
+            ueb = (k[3] if k else "Vorbericht") + (f" – {titel}" if titel else "")
+            rec(pn, "Vorbericht", "Tabelle", ueb, md, th=c["th"], budget=c["budget"],
+                nr=c["nr"], name=c["name"])
+            tab_stat["vb_tabellen"] += 1
+
+# Anlagen 1-4 zum Vorbericht (S. 75-102): Querformat, daher Layout-Text, Zellen = Abstand >= 2 Leerzeichen
+ANLAGEN = [(75, 91, "Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau"),
+           (92, 98, "Anlage 2 – Investitionsprogramm 2022 bis 2026 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte"),
+           (99, 101, "Anlage 3 – Investitionen bewegliches Anlagevermögen"),
+           (102, 102, "Anlage 4 – Zuweisungen und Zuschüsse an Vereine und Verbände einschließlich Projektförderung")]
+for von, bis, name in ANLAGEN:
+    seiten = pdftotext(von, bis, layout=True)
+    for i, txt in enumerate(seiten[: bis - von + 1]):
+        pn = von + i
+        zeilen = [z.rstrip() for z in txt.split("\n") if z.strip() and z.strip() != str(pn)]
+        if not zeilen:
+            continue
+        abschnitt = "Tabelle"
+        md = layout_tabelle(zeilen)
+        rec(pn, "Vorbericht", abschnitt, f"{name} – Seite {pn - von + 1}/{bis - von + 1}", md)
+        tab_stat["anlagen_seiten"] += 1
+
+# Bildtabellen und Grafiken: von Hand aus dem Seitenbild gelesen (Seitenrender geprüft, 16.12.2026)
+ABBILDUNGEN = [
+    (21, None, "Abbildung", "Entwicklung Eigenkapitalquote I, Fremdkapitalquote, Verschuldungsgrad EöB–2021 [aus Grafik abgelesen]",
+     "Liniendiagramm, y-Achse „Prozent“ (0–80), x-Achse EöB, 2010–2021. Reihen: Eigenkapitalquote I (steigt von ca. 55 auf ca. 78), "
+     "Fremdkapitalquote (fällt von ca. 43 auf ca. 21), Verschuldungsgrad (fällt von ca. 78 auf ca. 26). Werte 2014–2021 exakt in der Tabelle „Bilanzkennzahlen“ derselben Seite."),
+    (22, None, "Abbildung", "Struktur der Erträge 2023 (Kreisdiagramm, ohne Werte)",
+     "Kreisdiagramm ohne Zahlenangaben. Segmente: Zuwendungen und allgemeine Umlagen (größter Anteil), Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen, "
+     "Öffentlich-rechtliche Leistungsentgelte, Sonstige Transfererträge, Sonstige ordentliche Erträge, Finanzerträge, Steuern und ähnliche Abgaben. Werte in der Tabelle derselben Seite."),
+    (23, None, "Abbildung", "Struktur der Aufwendungen 2023 (Kreisdiagramm, ohne Werte)",
+     "Kreisdiagramm ohne Zahlenangaben. Segmente: Transferaufwendungen (größter Anteil), Sonstige ordentliche Aufwendungen, Personalaufwendungen, Aufwendungen für Sach- und Dienstleistungen, "
+     "Bilanzielle Abschreibungen, Zinsen und sonstige Finanzaufwendungen. Werte in der Tabelle derselben Seite."),
+    (30, None, "Abbildung", "Verschuldung 2016–Plan 2023 (Flächendiagramm) [aus Grafik abgelesen]",
+     "Flächendiagramm „Verschuldung“ in TEUR, x-Achse 2016–2021, Plan 2022, Plan 2023: Rückgang von ca. 59.000 (2016) auf ca. 48.000 (2019), danach etwa gleichbleibend bei ca. 48.000–48.600. "
+     "Exakte Werte in der Tabelle „Entwicklung der Verschuldung“ derselben Seite."),
+    (30, None, "Abbildung", "Schuldendienst Tilgung und Zinsen 2016–Plan 2023 (Säulendiagramm)",
+     "Gestapelte Säulen Tilgung und Zinsen in TEUR, 2016–2021, Plan 2022, Plan 2023. Werte wie Tabelle „Entwicklung des Schuldendienstes (ordentliche Tilgung)“ derselben Seite."),
+    (33, None, "Tabelle", "Abbildung 2 – Planstellen und Stellen 2023 gesamt [Bildtabelle, abgeschrieben]",
+     "| Stellenart | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|---|---|\n"
+     "| Planstellen Beamte | 148,150 | 147,150 | 143,000 | 141,000 | 141,000 | 135,000 |\n"
+     "| Planstellen Beamte Sondervermögen | 9,850 | 8,850 | 9,000 | 8,000 | 8,000 | 6,000 |\n"
+     "| Stellen Beschäftigte | 770,616 | 754,766 | 754,591 | 757,141 | 783,191 | 798,146 |\n"
+     "| Stellen Beschäftigte Sondervermögen | 1,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |\n"
+     "| Dauerstellen gesamt | 929,616 | 910,766 | 906,591 | 906,141 | 932,191 | 939,146 |\n"
+     "| davon - Zeitausgleichsanteile (40h auf 39h) | x | x | x | x | x | 3,955 |\n"
+     "| davon - neue Dauerstellen | 29,500 | 0,000 | 0,000 | 0,000 | 26,050 | 4,000 |\n"
+     "| davon - Stellenpool (Auslernerstellen) | 6,700 | 5,500 | 5,000 | 10,000 | 10,000 | 10,000 |\n"
+     "| davon - BEM-Stellen | 0,000 | 0,000 | 6,000 | 6,000 | 6,000 | 7,000 |\n"
+     "| nachrichtlich: Ist-Besetzung der Soll-Stellen (jeweils zum 30.06. des Vorjahres) | 828,076 | 810,265 | 818,981 | 809,798 | 824,299 | 832,611 |\n"
+     "| anteilige Besetzung | 89,08% | 88,97% | 90,34% | 89,37% | 88,43% | 89,32% |"),
+    (36, None, "Tabelle", "Abbildung 3 - Entwicklung der befristeten Stellen und Projektstellen (Stand 07/2022) [Bildtabelle, abgeschrieben]",
+     "| Stellenart | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |\n|---|---|---|---|---|---|---|\n"
+     "| befristete Stellen – haushaltsfinanziert | 10,600 | 27,500 | 26,100 | 38,800 | 27,500 | 34,090 |\n"
+     "| Einarbeitungsstellen (inkl. ATZ) | 0,000 | 8,000 | 16,300 | 16,000 | 11,000 | 9,300 |\n"
+     "| befristete Stellen | 10,600 | 35,500 | 42,400 | 54,800 | 38,500 | 43,390 |\n"
+     "| (teil-)refinanzierte Projektstellen | 17,800 | 19,800 | 16,800 | 15,300 | 24,150 | 21,200 |"),
+    (37, None, "Abbildung", "Abbildung 4 - verfügbare Personalkapazitäten in Arbeitstagen",
+     "Kreisdiagramm „Personalkapazitäten in Arbeitstagen“ mit Datenbeschriftung: abzüglich unbesetzte Zeitanteile 25.578; abzüglich Krankentage (Wert 2021) 24.748; "
+     "abzüglich Urlaubstage (Jahresdurchschnitt) 28.818; Verfügbare Personalkapazitäten (Netto) 155.248 [Beschriftung bei geringer Auflösung gelesen]."),
+    (37, None, "Abbildung", "Abbildung 5 - altersbedingte Personalabgänge",
+     "Säulendiagramm „Personalabgang durch Erreichen der Regelaltersgrenze“, y-Achse Anzahl der ausscheidenden Mitarbeiter, mit Datentabelle und Trendlinie. "
+     "Ausscheidende Mitarbeiter: 2022: 6; 2023: 14; 2024: 15; 2025: 26; 2026: 18; 2027: 24; 2028: 21; 2029: 26; 2030: 36."),
+    (46, "06", "Abbildung", "soziale Leistungen je Fall (Säulendiagramm) [aus Grafik abgelesen]",
+     "Säulendiagramm, Ergebnis 2021, Plan 2022, Plan 2023. Reihen: Durchschnittl. Aufwendungen je Fall § 67 SGB XII (ca. 4.200 / 3.300 / 3.550), "
+     "Durchschnittl. Aufwendungen je Bestattungsfall (ca. 1.750 / 1.250 / 2.000). Exakte Werte in der Tabelle „Grund- und Kennzahlen“ derselben Seite."),
+    (47, "06", "Abbildung", "31161 – Jährliche soziale Leistungen (Säulendiagramm)",
+     "Gestapelte Säulen Erg. 2020, Erg. 2021, Plan 2022, Plan 2023: Jährl. Soziale Leistungen bei Erwerbsminderung und Jährl. Soziale Leistungen im Alter. "
+     "Werte wie Tabelle „Grund- und Kennzahlen“ derselben Seite (z. B. Plan 2023: 6.688.700 und 2.478.000 EUR)."),
+    (47, "06", "Abbildung", "31161 – soziale Leistungen je Bedarfsgemeinschaft (Liniendiagramm)",
+     "Linien Erg. 2020 – Plan 2023: Durchschnittl. soz. Leistungen je BG bei EM pro Monat (561,71 / 571,15 / 578,50 / 592,97) und je BG im Alter pro Monat "
+     "(403,28 / 416,85 / 385,92 / 413,00), Werte wie Tabelle derselben Seite."),
+    (49, "06", "Abbildung", "Transferaufwendungen Asyl (Säulendiagramm) [aus Grafik abgelesen]",
+     "Säulen in TEUR: Ist 2019 ca. 6.600, Ist 2020 ca. 7.400, Ist 2021 ca. 7.400, Plan 2022 ca. 8.500, Plan 2023 ca. 15.400. "
+     "Exakte Werte in der Tabelle „Entwicklung der Transferaufwendungen“ derselben Seite."),
+    (59, "07", "Abbildung", "Entwicklung der Höhe des Unterhaltsvorschusses",
+     "Liniendiagramm mit Datenbeschriftung (EUR je Monat), Stichtage ab Juli 2017, ab Jan. 2018, ab Jan. 2019, ab Juli 2019, ab Jan. 2020, ab Jan. 2021, ab Jan. 2022. "
+     "Kinder von 0 bis 5 Jahren: 150, 154, 160, 150, 165, 174, 177. Kinder von 6 bis 11 Jahren: 201, 205, 212, 202, 228, 232, 236. "
+     "Kinder von 12 bis 17 Jahren: 268, 273, 282, 272, 293, 309, 314."),
+    (70, "09", "Abbildung", "Abfallmengen 2014–2021 in t (Liniendiagramm) [aus Grafik abgelesen]",
+     "Liniendiagramm, y-Achse t, 2014–2021. Restabfall: 2016 ca. 24.300, 2017 ca. 21.400, 2018–2019 ca. 21.100, 2020 ca. 21.900, 2021 ca. 22.200. "
+     "Baum- und Strauchschnitt: 2015 ca. 17.000, 2016 ca. 15.600, 2017 ca. 14.800, 2018 ca. 13.300, 2019 ca. 14.300, 2020 ca. 15.500, 2021 ca. 18.100. "
+     "Sperrmüll: von ca. 8.700 (2014) auf ca. 11.400 (2020/2021). Papier, Pappe, Kartonagen: ca. 10.100–10.500. „gelbe Tonne“: ca. 9.000–9.800. "
+     "Bioabfall: ca. 2.700–3.800 (steigend). Flurberäumung (Siedlungsabfälle): ca. 300–400."),
+]
+for pn, th, abschnitt, ueb, text in ABBILDUNGEN:
+    k = kopf_vor(pn, 10_000)
+    c = k[2] if k else {"th": None, "budget": None, "nr": None, "name": None}
+    rec(pn, "Vorbericht", abschnitt, ueb, text, th=c["th"], budget=c["budget"], nr=c["nr"], name=c["name"])
+    tab_stat["abbildungen_bildtabellen"] += 1
+print(dict(tab_stat))
 
 # TH-Bezeichnung auf Seiten, deren Kopf sie nicht lesbar trennt, aus den übrigen Seiten ergänzen
 th_voll = {}

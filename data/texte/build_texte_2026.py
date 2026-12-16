@@ -196,11 +196,29 @@ def md(rows):
     out = ['| ' + ' | '.join(esc(x) for x in rows[0]) + ' |', '|' + '---|' * len(keep)]
     out += ['| ' + ' | '.join(esc(x) for x in r) + ' |' for r in rows[1:]]
     return '\n'.join(out)
-NUM = re.compile(r'^(.*?)((?:\s+[-+]?[\d.,]+\s?%?)+)$')
+ISNUM = re.compile(r'^[-+]?\d[\d.,]*\*?$')
 def zerlege(l):
-    mm = NUM.match(' ' + l.strip())
-    if not mm: return [l.strip()]
-    return [mm.group(1).strip()] + mm.group(2).split()
+    # Regel "ein Betrag je Zelle": Läufe von Zahlen (ab 2 Zahlen oder am Zeilenende) werden je Zahl eine Zelle
+    # (nachgestelltes €/% bleibt bei der Zahl); Text dazwischen bleibt zusammen. Inhalt wörtlich, nur anders getrennt.
+    t = l.split()
+    tok = []
+    for x in t:
+        if x in ('€', '%') and tok and tok[-1][1]:
+            tok[-1] = (tok[-1][0] + ' ' + x, True)
+        else:
+            tok.append((x, bool(ISNUM.match(x)) or bool(re.match(r'^[-+]?\d[\d.,]*[€%]$', x))))
+    cells, buf, i = [], [], 0
+    while i < len(tok):
+        if tok[i][1]:
+            j = i
+            while j < len(tok) and tok[j][1]: j += 1
+            if j - i >= 2 or j == len(tok):
+                if buf: cells.append(' '.join(buf)); buf = []
+                elif not cells: cells.append('')
+                cells += [x for x, _ in tok[i:j]]; i = j; continue
+        buf.append(tok[i][0]); i += 1
+    if buf: cells.append(' '.join(buf))
+    return cells
 def kontext(pdfname, s, probe):
     cand = [r for r in rows if r['quelle_pdf'] == pdfname and r['seite'] == s and r['abschnitt'] not in ('Tabelle', 'Abbildung')]
     hit = [r for r in cand if probe and probe in r['text']]

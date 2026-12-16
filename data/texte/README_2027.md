@@ -8,7 +8,21 @@ chronologisch Ausgabenlinien und Argumentationen ausgewertet werden können (gle
 - `dokument` = `Entwurf`: Beschlussvorlage, der Vorbericht heißt „zum Haushaltsplanentwurf“ (S. 19). Kein Nachtrag 2027.
 - Erzeugt mit `python3 -I data/texte/build_texte_2027.py` (reproduzierbar).
 
-## Inhalt (1.181 Zeilen, rund 466.000 Zeichen)
+## Nachtrag 16.12.2026: Tabellen und Abbildungen (Vorgabe Christian 22:14, Schema P)
+Jetzt **1.433 Zeilen**. Neu:
+| abschnitt | Zeilen | Herkunft |
+|---|---|---|
+| Tabelle (Vorbericht) | 79 | alle Tabellen im Vorbericht S. 19–94, mit pdfplumber `find_tables` erkannt, wörtlich als Markdown (mehrzeilige Zellen mit `<br>`); davon 1 Bildtabelle (36332 Kennzahlen, S. 82) vom Seitenbild abgeschrieben |
+| Abbildung (Vorbericht) | 13 | alle Diagramme S. 24–91: Titel, Achsen, Legende, gedruckte Werte bzw. Verweis auf die Tabelle mit denselben Werten; zwei mit „[aus Grafik abgelesen]“ (S. 61 soziale Leistungen je Fall, S. 91 Abfallmengen 2014–2025) |
+| Kennzahlen (Produkt) | 140 | Grund- und Kennzahlentabellen der Produktblätter (99 Produkte) aus `data/hh2027/kennzahlen.csv`, Druckwerte (`roh`) |
+
+- Tabellen stehen **nicht mehr zusätzlich** im Fließtext: der Vorbericht wird jetzt direkt mit pdfplumber gelesen, Tabellenbereiche werden ausgespart und an ihrer Stelle als eigene Zeile eingefügt (Reihenfolge und Gliederungspfad bleiben). Die Fließtext-Zeilen des Vorberichts ändern sich dadurch gegenüber #229 (Tabellenzahlen fehlen dort jetzt).
+- `ueberschrift` einer Tabelle = Gliederungspfad + Tabellentitel (Zeile direkt darüber oder „Abbildung …“-Unterschrift); ohne Titel nur der Pfad.
+- Bild-Inhalte (Diagramme, Bildtabelle) sind von Hand vom Seitenbild erfasst in `data/texte/abbildungen_2027.json` und werden vom Skript eingelesen.
+- Prüfung: Für alle Tabellen- und Kennzahlenzeilen steht jedes Wort/jede Zahl auf der Belegseite (Ausnahme: 2 Spaltenköpfe mit „*“ aus der DB). Sichtvergleich mit dem Seitenbild für S. 26, 27, 36, 37, 38, 40, 62, 63, 76, 82: übereinstimmend. Skript zweimal gelaufen, Ausgabe byte-gleich.
+- Grenzen: Kleine Tabellen ohne Rahmenlinien (z. B. Landkreis-/Landeszuweisung KiFöG S. 76, Formelzeilen der Bilanzkennzahlen S. 23–25) erkennt pdfplumber nicht als Tabelle; sie stehen weiter im Fließtext. Bei einigen Tabellen ist der „Titel“ eine Kopfzeile (z. B. „2023 2024 2025 2026“). Achsenbeschriftungen von Vektordiagrammen (z. B. S. 41) stehen zusätzlich im Fließtext.
+
+## Inhalt Erstfassung #229 (1.181 Zeilen, rund 466.000 Zeichen)
 | ebene | Zeilen | Herkunft |
 |---|---|---|
 | Vorbericht | 129 | Budgetierungsrichtlinie S. 11–14 (abschnitt `Sonstiges`) und Vorbericht S. 19–94, zerlegt nach Gliederung |

@@ -323,6 +323,24 @@ for s, nr, art, u, text in ABB:
     z = zuordnung_produkt(nr) if nr else ({k2: seg[k2] for k2 in ("th", "budget", "amt", "produkt_nr", "produkt_name")} if seg else {})
     tab.append(rec("Plan", PLAN, s, "Vorbericht", art, u, text, **z))
 out += tab
+# --- 8. Kennzahlentabellen der Produktblätter (Einheitlichkeit mit 2021/2026, Koordinator 16.12.2026 22:20) ----------
+# Quelle: data/hh2025/kennzahlen.csv (= Tabelle kennzahl in db/haushalt_2025.sqlite), Werte als gedruckter Rohwert ("roh").
+kz_gruppen = {}
+for r in csv.DictReader(open(ROOT / "data/hh2025/kennzahlen.csv", encoding="utf-8")):
+    kz_gruppen.setdefault((int(r["seite"]), r["produkt_nr"], r["tabelle"]), []).append(r)
+for (s, nr, tabname), rows in kz_gruppen.items():
+    spalten = sorted({(int(r["spalte"]), r["art"], r["jahr"]) for r in rows})
+    zeilen = []
+    for r in rows:
+        k = (r["kennzahl"], r["einheit"])
+        if k not in zeilen:
+            zeilen.append(k)
+    wert = {((r["kennzahl"], r["einheit"]), int(r["spalte"])): r["roh"] for r in rows}
+    kopf = "| Kennzahl | Einheit | " + " | ".join(f"{a} {j}" for _, a, j in spalten) + " |"
+    md = [kopf, "|" + "---|" * (2 + len(spalten))]
+    for k in zeilen:
+        md.append("| " + " | ".join([zelle(k[0]), zelle(k[1])] + [zelle(wert.get((k, sp), "")) for sp, _, _ in spalten]) + " |")
+    out.append(rec("Plan", PLAN, s, "Produkt", "Tabelle", f"Kennzahlen – {tabname}", "\n".join(md), **zuordnung_produkt(nr)))
 out = [d for d in out if len(d["text"].strip()) >= 3]  # leere Seitenreste (nur Seitenzahl) verwerfen
 with open(OUT, "w", encoding="utf-8") as f:
     for d in out:

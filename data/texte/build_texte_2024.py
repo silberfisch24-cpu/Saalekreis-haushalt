@@ -39,7 +39,9 @@ bypage={}
 for l in L: bypage.setdefault(l['s'],[]).append(l)
 def body(p):  # ohne Seitenzahl-Kopf
     ls=bypage.get(p,[])
-    return [l for l in ls if not (l['t'].strip()==str(p))]
+    return [l for l in ls if not (l['t'].strip()==str(p)) and not STEUER.match(l['t'].strip())]
+# Drucksteuerzeilen (gespiegelter Druckvermerk, z. B. S. 9/10: "9102.90.21", "mov", ")C1F0…(", "trm.gnuztaS…")
+STEUER=re.compile(r'^(\d{4}\.\d\d\.\d\d|mov|\)[0-9A-F]{8,}\(|trm\..*)$')
 # 1) Seiten 5-16: allgemeine Teile
 VB=[(5,8,'Allgemeine Angaben zum Landkreis Saalekreis','Beschreibung'),(9,10,'Haushaltssatzung des Landkreises Saalekreis für das Haushaltsjahr 2024','Rechtsbindung'),
     (11,14,'Budgetierungsrichtlinie','Auftragsgrundlage'),(15,16,'Berechtigungsbudgets','Auftragsgrundlage')]
@@ -136,7 +138,19 @@ for a,b in TH:
 # 4) Tabellen im Textteil (Vorbericht S. 19-83, Anlagen 1-4 zum Vorbericht S. 84-112) als Markdown
 def cell(c):
     return '' if c is None else re.sub(r'\s*\n\s*','<br>',str(c).strip()).replace('|','/')
+AMT=re.compile(r'^-?\d{1,3}(?:\.\d{3})*(?:,\d+)?$|^VE [\d.,]+$')
+def explode(r):
+    # Zelle mit mehreren Beträgen (Zeilenumbruch) -> je Betrag eine Zeile; Textzellen mit passender Zeilenzahl werden mit aufgeteilt
+    parts=[x.split('\n') if x else [''] for x in r]
+    k=max((len(pp) for pp in parts if len(pp)>1 and all(AMT.match(q.strip()) for q in pp if q.strip())),default=1)
+    if k==1: return [r]
+    rows=[]
+    for i in range(k):
+        rows.append([ (pp[i] if i<len(pp) else '') if (len(pp)==k or (len(pp)>1 and all(AMT.match(q.strip()) for q in pp if q.strip()))) else (('\n'.join(pp)) if i==0 else '') for pp in parts])
+    return rows
 def md(tb):
+    tb=[[('' if c is None else str(c).strip()) for c in r] for r in tb]
+    tb=[x for r in tb for x in explode(r)]
     rows=[[cell(c) for c in r] for r in tb]
     rows=[r for r in rows if any(x for x in r)]
     if not rows: return ''
@@ -154,15 +168,60 @@ def ctx_at(p,top):
         if (e[0],e[1])>(p,top): return e
     return CTXLOG[-1] if CTXLOG else None
 TABREC=[]
+ZA=r'-?\d{1,3}(?:\.\d{3})*'
+A3=re.compile(r'^(?P<bez>.*?)\s*(?P<prod>\b\d{5}\b)?\s*(?P<sk>\b\d{6}(?:-\d\d\.\d{4})?)\s+(?P<w>(?:'+ZA+r'\s+){4}'+ZA+r')(?:\s+(?P<bem>.*))?$')
+def anl3_md(p):
+    # Anlage 3 hat kein Linienraster: Spalten über Wortpositionen (x-Mitte der Jahresköpfe 2023–2027)
+    pg=PDFH.pages[p-1]
+    W=pg.extract_words(keep_blank_chars=False,use_text_flow=False)
+    kw=[w for w in W if w['text']=='konto'][0]          # Kopfzeile "konto 2023 2024 2025 2026 2027"
+    kopf=[w for w in W if w['text'] in ('2023','2024','2025','2026','2027') and abs(w['top']-kw['top'])<3]
+    cols=sorted(((w['x0']+w['x1'])/2,w['text']) for w in kopf)[:5]
+    ytop=max(w['bottom'] for w in kopf)+1
+    lines={}; key=None; t0=-99
+    for w in sorted(W,key=lambda w:(w['top'],w['x0'])):
+        if w['top']<=ytop or w['text']==str(p): continue
+        if w['top']-t0>2.5: key=w['top']; t0=w['top']
+        lines.setdefault(key,[]).append(w)
+    rows=[]
+    for key in sorted(lines):
+        ws=sorted(lines[key],key=lambda w:w['x0'])
+        vals=['']*5; links=[]; rechts=[]
+        x_first=cols[0][0]-30; x_last=cols[-1][0]+30
+        for w in ws:
+            xm=(w['x0']+w['x1'])/2
+            if re.fullmatch(ZA,w['text']) and x_first<=xm<=x_last:
+                j=min(range(5),key=lambda j:abs(cols[j][0]-xm)); vals[j]=w['text']
+            elif xm<x_first: links.append(w['text'])
+            else: rechts.append(w['text'])
+        lt=' '.join(links); m=re.match(r'^(.*?)\s*(\b\d{5}\b)?\s*(\b\d{6}(?:-\d\d\.\d{4})?)?$',lt)
+        bez,prod,sk=(m.group(1),m.group(2) or '',m.group(3) or '') if m else (lt,'','')
+        bem=' '.join(rechts)
+        if not any(vals) and not sk and rows and not prod:
+            # Fortsetzungszeile: Text links an Bezeichnung, rechts an Bemerkung
+            if bez: rows[-1][0]=(rows[-1][0]+' '+bez).strip()
+            if bem: rows[-1][-1]=(rows[-1][-1]+' '+bem).strip()
+            continue
+        if rows and prod and not sk and not rows[-1][1] and all(not (v and rows[-1][3+j]) for j,v in enumerate(vals)):
+            # Zeile mit vertikal zentrierten Werten (z. B. S. 109 Katastrophenschutz 12811/071100): zur Vorzeile zusammenführen
+            rows[-1][1]=prod; rows[-1][0]=(rows[-1][0]+' '+bez).strip()
+            for j,v in enumerate(vals):
+                if v: rows[-1][3+j]=v
+            if bem: rows[-1][-1]=(rows[-1][-1]+' '+bem).strip()
+            continue
+        rows.append([bez,prod,sk]+vals+[bem])
+    out=['| Bezeichnung | Produkt | Sachkonto | Plan 2023 | Plan 2024 | Finanzplan 2025 | Finanzplan 2026 | Finanzplan 2027 | Bemerkung |','|'+'---|'*9]
+    out+=['| '+' | '.join(r)+' |' for r in rows]
+    return '\n'.join(out)
 with pdfplumber.open(SRC) as pdf:
+    PDFH=pdf
     for p in range(19,113):
         pg=pdf.pages[p-1]
         tabs=pg.find_tables()
         anl=[a for a in ANL if a[0]<=p<=a[1]]
         if anl and all(max(len(r) for r in t.extract())<=1 for t in tabs): tabs=[]   # Raster nicht erkannt
         if not tabs and anl:   # Seite ohne Linienraster: Zeilen wörtlich
-            txt='\n'.join(l['t'] for l in body(p))
-            TABREC.append(dict(seite=p,ctx=None,ub=anl[0][2]+' (Tabelle, Zeilen ohne Raster)',text=txt,ab=anl[0][2]))
+            TABREC.append(dict(seite=p,ctx=None,ub=anl[0][2]+' (Tabelle)',text=anl3_md(p),ab=anl[0][2]))
             continue
         for tb in tabs:
             m=md(tb.extract())
@@ -238,15 +297,14 @@ BILDER=[
   'Liniendiagramm mit Datenbeschriftung (EUR je Monat), Zeitpunkte ab Jan. 2019, ab Juli 2019, ab Jan. 2020, ab Jan. 2021, ab Jan. 2022, ab Jan. 2023: '
   'Kinder von 0 bis 5 Jahren 160 / 150 / 165 / 174 / 177 / 187; Kinder von 6 bis 11 Jahren 212 / 202 / 220 / 232 / 236 / 252; '
   'Kinder von 12 bis 17 Jahren 282 / 272 / 293 / 309 / 314 / 338. (Bildauflösung gering; Werte 2019–2022 bei Unschärfe gegen UVG-Mindestbeträge prüfen.)'),
- (65,'Tabelle','Landkreis- und Landeszuweisung § 12 KiFöG [Bild-Tabelle, abgeschrieben]',
+ (65,'Tabelle','Landkreis- und Landeszuweisung § 12 KiFöG [Bild-Tabelle, abgeschrieben; bei 300 dpi gelesen, über Steigerungsraten gegengerechnet]',
   '|  | per 31.12. 2020 | per 31.12. 2021 | per 31.12. 2022 | per 15.04.2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |\n|---|---|---|---|---|---|---|---|---|\n'
   '| Landkreiszuweisung § 12 KiFöG | 11.670.793 € | 12.000.979 € | 11.996.904 € | 12.855.400 € | 13.302.000 € | 14.346.000 € | 14.919.000 € | 15.514.000 € |\n'
   '| prozentuale Steigerung | 5,18 | 2,83 | -0,03 | 7,16 | 3,47 | 7,85 | 3,99 | 3,99 |\n'
   '|  |  | Mittelwert | 2019 - 2023 | 4,66 |  |  |  |  |\n'
   '| Landeszuweisung § 12 KiFöG | 35.144.012 € | 35.434.355 € | 35.601.995 € | 37.749.500 € | 40.393.000 € | 43.221.000 € | 46.247.000 € | 49.485.000 € |\n'
   '| prozentuale Steigerung | 8,74 | 0,83 | 0,47 | 6,03 | 7,00 | 7,00 | 7,00 | 7,00 |\n'
-  '|  |  | Mittelwert | 2019 - 2023 | 5,98 |  |  |  |  |\n'
-  '(Ziffern bei 300 dpi gelesen und über die Steigerungsraten gegengerechnet: 12.855.400 × 1,0347 ≈ 13.302.000; 43.221.000 / 1,07 ≈ 40.393.000; 49.485.000 / 1,07 ≈ 46.247.000.)'),
+  '|  |  | Mittelwert | 2019 - 2023 | 5,98 |  |  |  |  |'),
  (65,'Tabelle','Beträge je Kind nach Altersgruppe 2020–2023 [Bild-Tabelle, abgeschrieben]',
   '|  | 2023 | 2022 | 2021 | 2020/2 | 2020 |\n|---|---|---|---|---|---|\n'
   '| für Kinder unter 3 Jahren | 144,13 € | 138,42 € | 137,28 € | 133,49 € | 129,17 € |\n'

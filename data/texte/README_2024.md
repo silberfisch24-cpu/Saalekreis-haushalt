@@ -58,10 +58,16 @@ Verteilung Textabschnitte: Vorbericht 135 (davon 44 mit Produktbezug) · Teilhau
 - `abschnitt`: Erlaeuterung (Standard), Personal (Querbudget 99-1, Personalaufwendungen), Investitionen (Investitionshaushalt,
   VE, Anlagevermögen, Sonderrücklage), Kennzahlen (Bilanzkennzahlen), Beschreibung (Allgemeine Angaben, TH-Deckblätter),
   Auftragsgrundlage (Budgetierungsrichtlinie, Berechtigungsbudgets), Rechtsbindung (Haushaltssatzung).
-- Text wörtlich; nur Silbentrennung am Zeilenende aufgelöst, Aufzählungszeichen vereinheitlicht (• ► →). Leere Werte = null.
+- Text wörtlich; Drucksteuerzeilen (gespiegelter Druckvermerk S. 9/10, z. B. „9102.90.21 mov )C1F0…( trm.…“) entfernt; Silbentrennung am Zeilenende aufgelöst, Aufzählungszeichen vereinheitlicht (• ► →). Leere Werte = null.
 
 ## Tabellen und Abbildungen (abschnitt „Tabelle“ / „Abbildung“)
-- Tabellen mit Linienraster (S. 19–112) per pdfplumber `find_tables` → Markdown (Kopf + alle Zeilen, Zellumbrüche als `<br>`).
+- Tabellen mit Linienraster (S. 19–112) per pdfplumber `find_tables` → Markdown (Kopf + alle Zeilen). **Ein Betrag je Zelle:**
+  Zellen mit mehreren untereinander stehenden Beträgen (v. a. Anlagen 1/2: mehrere Maßnahmen je Objekt) werden in eigene Zeilen
+  aufgelöst; Textzellen mit gleicher Zeilenzahl werden mit aufgeteilt, sonst bleiben sie in der ersten Zeile (Umbrüche als `<br>`).
+- Anlage 3 (S. 108–110, ohne Linienraster): Spalten über Wortpositionen (x-Mitte der Jahresköpfe 2023–2027), Spalten Bezeichnung |
+  Produkt | Sachkonto | Plan 2023 | Plan 2024 | Finanzplan 2025–2027 | Bemerkung; Summenzeilen („Gesamtausgaben …:“) als eigene Zeilen.
+- Verbleibende Zellen mit mehr als einer Zahl (13) sind Text in Bemerkungs-/Maßnahmenspalten, in denen die Verwaltung
+  Teilbeträge im Satz nennt (z. B. „Georedundanz Leitstelle (267,0 T€), …“, S. 61 „Beteiligung Bund … 100,0 v.H.“); bewusst nicht zerlegt.
   Zuordnung th/budget/amt/produkt nach Lage auf der Seite; steht der Unterbudget-Kopf (z. B. „01-2 …“) in der Tabelle selbst,
   gilt dieses Unterbudget. `ueberschrift` = Abschnittsüberschrift + „(Tabelle)“; Anlagen: Anlagentitel.
 - Bewusst aufgenommen sind auch die Budget-Kopftabellen (Erträge/Aufwendungen/Zuschuss je Unterbudget, Ergebnis 2022 / Plan 2023 /
@@ -79,6 +85,9 @@ Verteilung Textabschnitte: Vorbericht 135 (davon 44 mit Produktbezug) · Teilhau
   (S. 51, 52, 54) und eine Zeile am Seitenumbruch (S. 26 Kabelsketal, inzwischen von Hand ergänzt).
 
 ## Prüfung
+- Hinweis P (S. 66, u. a. „12.202“): kein fehlender Betrag. Im PDF-Textlayer sind die Spaltenköpfe von S. 66 als
+  gespiegelte Zeichenfolge gespeichert („per 2 0 3 2 1 2 .1 2. 2 …“ = „per 31.12.2022“); Bruchstücke wie „12.202“ stammen aus
+  diesen Datumsköpfen. Alle Werte der beiden Tabellen S. 66 sind erfasst (am Seitenbild geprüft).
 - Vollständigkeit gegen Inhaltsverzeichnis: Tabelle oben.
 - Fließtext-Abdeckung S. 19–83: 1.723 Zeilen in Fließtextschrift, davon 1.722 im Ergebnis (inkl. Tabellen); die fehlende Zeile ist
   eine Gemeindezeile am Seitenumbruch S. 26 (jetzt in der korrigierten Tabelle S. 26).

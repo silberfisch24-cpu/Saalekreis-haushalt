@@ -169,7 +169,7 @@ def zeilen_tabelle(pg,t,tol=8.0,block=False):
     # zusammengeklebte Wörter trennen (z. B. "0,02021-2023:" = Wert 0,0 + Maßnahmentext)
     neu=[]
     for w in words:
-        m=re.match(r'^(-?[\d.]*\d,\d)(\d{4}\S*|[^\d,.)\s]\S*)$',w['text'])
+        m=re.match(r'^(-?[\d.]*\d,\d)(\d{4}\S*|\d\.\S*|[^\d,.)\s]\S*)$',w['text'])
         if m:
             k=len(m[1])/len(w['text']); xm=w['x0']+(w['x1']-w['x0'])*k
             neu.append(dict(w,text=m[1],x1=xm)); neu.append(dict(w,text=m[2],x0=xm+0.5))
@@ -248,7 +248,7 @@ for name,dok,seiten in ((PLAN,'Plan',list(range(21,77))+list(range(77,108))),(NT
                 tabs.append((dok,name,p,None,ANLAGE[3]+' (Textlayout, zeilenweise)','\n'.join(L),''))
                 continue
             for j,t in enumerate(found):
-                txt=md_tabelle(zeilen_tabelle(pg,t,block=p in (95,96)) if dok=='Plan' and 77<=p<=102 else t.extract())
+                txt=md_tabelle(zeilen_tabelle(pg,t,block=p in (95,96)) if (dok=='Plan' and (21<=p<=102)) or dok=='Nachtrag' else t.extract())
                 if not txt: continue
                 if dok=='Plan' and p>=77: u=ANLAGE[anlage(p)]; ob=''
                 else:

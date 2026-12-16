@@ -102,7 +102,7 @@ def manuell(kz, jahr):
 
 
 ABSCHNITT_ORDNUNG = ["Beschreibung", "Auftragsgrundlage", "Rechtsbindung", "Ziele", "Kennzahlen", "Personal",
-                     "Erlaeuterung", "Investitionen", "Sonstiges"]
+                     "Erlaeuterung", "Investitionen", "Tabelle", "Abbildung", "Sonstiges"]
 TH_FALLBACK_AMT = {"07": "07", "10": "10", "04": "04-1"}   # Teilhaushalte mit genau einem (Haupt-)Amt
 
 
@@ -288,7 +288,19 @@ def block(r, mit_jahr=True):
     zeile = f"- {titel} _({r.get('quelle_pdf')}, {quelle(r)})_" if titel else f"- _({r.get('quelle_pdf')}, {quelle(r)})_"
     if r.get("zuordnung_hinweis"):
         zeile += f"  \n  _Zuordnung: {r['zuordnung_hinweis']}_"
-    text = "\n".join("  > " + z if z.strip() else "  >" for z in (r.get("text") or "").strip().splitlines())
+    zeilen = (r.get("text") or "").strip().splitlines()
+    if any(z.lstrip().startswith("|") for z in zeilen):
+        # Markdown-Tabelle (abschnitt Tabelle/Kennzahlen nach SCHEMA_EINHEITLICH): Tabellenzeilen unverändert ausgeben,
+        # damit sie als Tabelle dargestellt werden; Zeilen davor/danach als Zitat
+        teile, tab = [""], False
+        for z in zeilen:
+            ist_tab = z.lstrip().startswith("|")
+            if ist_tab != tab:
+                teile.append("")
+                tab = ist_tab
+            teile.append(z.strip() if ist_tab else ("> " + z if z.strip() else ">"))
+        return zeile + "\n" + "\n".join(teile) + "\n"
+    text = "\n".join("  > " + z if z.strip() else "  >" for z in zeilen)
     return zeile + "\n\n" + text + "\n"
 
 

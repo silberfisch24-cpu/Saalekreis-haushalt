@@ -1,0 +1,2 @@
+OK HH 2024, Spalte Ansatz 2023: 247 Werte verglichen, 0 Abweichungen, 28 ohne Gegenwert (['', '10'])
+-- HH 2022, Finanzplanung 2023: DB fehlt, nicht geprüft

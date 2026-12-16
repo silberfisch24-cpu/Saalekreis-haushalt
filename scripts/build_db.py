@@ -30,7 +30,9 @@ JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
          # Vorjahre 2020/2021 (Freigabe Christian 16.12.2026): Gesamt- und Budgetebene; 2020 zusätzlich Produkte/Konten,
          # 1. Nachtrag 2020 als Änderungsebene (nachtrag_plaene.csv). Extraktion: scripts/extract_vorjahre.py
          2021: dict(db="haushalt_2021.sqlite", stand="Beschluss", t1="HH2021_T1"),
-         2020: dict(db="haushalt_2020.sqlite", stand="Beschluss", t1="HH2020_HP")}
+         2020: dict(db="haushalt_2020.sqlite", stand="Beschluss", t1="HH2020_HP"),
+         # 2023: Gesamt-/Teilpläne nur als Bild gedruckt; Ergebnisplan Budget/Gesamt = Σ Produkte (hinweis), Finanzpläne Lücke
+         2023: dict(db="haushalt_2023.sqlite", stand="Beschluss", t1="HH2023_HP")}
 # Freigabestand je Tabelle und Planjahr; ohne Angabe „nicht freigegeben“. Tabellen, deren Inhalt noch nicht geprüft ist (Hinweis P, 03.12.2026): als Prüfzeile
 # „nicht freigegeben“ in pruefung, damit kein Thread sie ungeprüft verwendet. Werte (wert, Ergebnis-/Finanzplan) sind geprüft.
 NICHT_FREI = {
@@ -158,10 +160,10 @@ def load_werte(con):
         if e == "konto":
             konten.setdefault(r["sachkonto"], r["position"])
         con.execute("""INSERT INTO wert (dokument_id,seite,planjahr,planstand,ebene,schluessel,budget_kz,produkt_nr,sachkonto,
-                       plan,bereich,zeile_nr,position,jahr,art,betrag_eur) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                       plan,bereich,zeile_nr,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                     (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, e, schl, n(r["budget_kz"]), n(r["produkt_nr"]),
                      n(r["sachkonto"]), r["plan"], n(r["bereich"]), int(r["zeile_nr"]) if r["zeile_nr"] else None,
-                     r["position"], int(r["jahr"]), r["art"], float(r["betrag_eur"])))
+                     r["position"], int(r["jahr"]), r["art"], float(r["betrag_eur"]), n(r.get("hinweis"))))
     for k, b in konten.items():
         con.execute("INSERT INTO konto VALUES (?,?,?)", (k, PLANJAHR, b))
     # Anlagen

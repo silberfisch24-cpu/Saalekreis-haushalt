@@ -9,7 +9,10 @@ Vorgehen (keine OCR-Werte in der DB, Regel P: nichts raten):
   2. Teilergebnisplan je Teilhaushalt und Gesamtergebnisplan als Summe der Produkte BERECHNET (Spalte hinweis
      „berechnet: Σ Produkte …; gedruckt nur als Bild S. x“). Seite = Bildseite, auf der der Wert gedruckt steht.
   3. Gesamtfinanzplan, nur Spalte Ansatz 2023: „Quelle Folgeplan“ = Spalte „Ansatz Vorjahr“ des HH 2024 (Kurzfassung,
-     Textebene, db/haushalt_2024.sqlite), dokument_id HH2024_KF mit dessen Seite. Übrige Spalten und Teilfinanzpläne: Lücke.
+     Textebene, db/haushalt_2024.sqlite), dokument_id HH2024_KF mit dessen Seite.
+  4. Gesamtfinanzplan, übrige Spalten: Texterkennung nur mit Prüfung (scripts/ocr_gesamtfinanzplan_2023.py,
+     data/hh2023/ocr_gesamtfinanzplan.csv); hinweis „OCR …“ bzw. „Abschrift Bild …“. Ungeprüfte Zellen und
+     Teilfinanzpläne: Lücke.
 Prüfung der berechneten Werte gegen Satzung § 1, JA 2023 (Spalte Plan), HH 2024 (Spalte Ansatz 2023), HH 2022
 (Finanzplanung 2023), JA 2021 (Ergebnis): tests/plausi_vorjahre.py 2023 und tests/abgleich_2023.py.
 
@@ -51,8 +54,22 @@ if __name__ == "__main__":
                         sachkonto="", bereich=ber, zeile_nr=z, position=p, jahr=2023, art="Ansatz", betrag_eur=v,
                         hinweis=f"Quelle Folgeplan: HH 2024 Kurzfassung, Spalte Ansatz 2023 (Vorjahr), S. {seite}; "
                                 f"im HH 2023 nur als Bild S. 107–108"))
+    # Gesamtfinanzplan übrige Spalten: nur geprüfte Texterkennungswerte (scripts/ocr_gesamtfinanzplan_2023.py)
+    n_ocr = 0
+    pos_fp = {z: p for _, _, _, z, p, _ in fp}
+    ocr = ROOT / "data" / "hh2023" / "ocr_gesamtfinanzplan.csv"
+    for r in (csv.DictReader(open(ocr)) if ocr.exists() else []):
+        if r["status"] != "geprüft" or r["spalte"] == "3":  # Spalte 3 (Ansatz 2023) kommt aus dem Folgeplan (Textebene)
+            continue
+        z = int(r["zeile_nr"])
+        out.append(dict(dokument_id="HH2023_HP", seite=int(r["seite"]), plan="Finanzplan", ebene="gesamt", budget_kz="",
+                        produkt_nr="", sachkonto="", zeile_nr=z, position=pos_fp.get(z, ""), jahr=int(r["jahr"]), art=r["art"],
+                        bereich="lfd" if z <= 16 else "inv" if z <= 24 else "fin" if z <= 28 else "bestand",
+                        betrag_eur=float(r["betrag_eur"]),
+                        hinweis=f"{r['verfahren']} Bild S. {r['seite']}, geprüft: {r['pruefung']}"))
+        n_ocr += 1
     with open(D / "plaene.csv", "w", newline="") as fh:
         wr = csv.DictWriter(fh, fieldnames=FIELDS)
         wr.writeheader()
         wr.writerows(out)
-    print(f"{D / 'plaene.csv'}: {len(out)} Werte, davon berechnet {len(summe)}, Quelle Folgeplan {len(fp)}")
+    print(f"{D / 'plaene.csv'}: {len(out)} Werte, davon berechnet {len(summe)}, Quelle Folgeplan {len(fp)}, OCR/Abschrift geprüft {n_ocr}")

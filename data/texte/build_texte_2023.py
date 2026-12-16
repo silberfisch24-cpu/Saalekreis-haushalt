@@ -220,6 +220,12 @@ def kz_tabellen(pn):
         xs = sorted({round(c[0], 1) for c in t.cells} | {round(c[2], 1) for c in t.cells})
         if len(xs) < 5:
             continue
+        roh = t.extract()
+        if any(r[-1] for r in roh[1:]):  # letzte Spalte vorhanden: Tabelle wie erkannt
+            md = md_tabelle(roh)
+            if md:
+                teile.append(md)
+            continue
         xs.append(min(page.width - 1, xs[-1] + (xs[-1] - xs[-2])))
         bereich = page.crop((0, t.bbox[1] - 0.5, page.width, t.bbox[3] + 0.5))
         tab = bereich.extract_table({"vertical_strategy": "explicit", "explicit_vertical_lines": xs,
@@ -228,6 +234,98 @@ def kz_tabellen(pn):
         if md:
             teile.append(md)
     return "\n\n".join(teile)
+
+
+def kz_woerter(pn):
+    """Grund-/Kennzahlen ohne Tabellenrahmen: Spalten über Wortpositionen. Zahlenspalten =
+    Häufungen der rechten Kanten der Werte (rechtsbündig), Bezeichnung links von „Einheit“."""
+    page = _PDF.pages[pn - 1]
+    ws = page.extract_words()
+    starts = [w for w in ws if w["text"] in ("Grundzahlen", "Kennzahlen") and w["x0"] < 80]
+    if not starts:
+        return ""
+    teile = []
+    for b, kopfw in enumerate(starts):
+        unten = starts[b + 1]["top"] - 8 if b + 1 < len(starts) else page.height
+        bw = [w for w in ws if kopfw["top"] - 8 <= w["top"] < unten
+              and not any(m in w["text"] for m in ("rhein", "saskia", "aiksas", "trm."))]
+        einheit = [w for w in bw if w["text"] == "Einheit" and abs(w["top"] - kopfw["top"]) < 6]
+        if not einheit:
+            continue
+        ex = einheit[0]["x0"]
+        zahl = re.compile(r"-?[\d.]*\d(,\d+)?")
+        rk = sorted(w["x1"] for w in bw if zahl.fullmatch(w["text"]) and w["x0"] > ex + 20
+                    and w["top"] > kopfw["top"] + 10)  # Jahreszahlen im Kopf nicht mitzählen
+        cl = []
+        for x in rk:
+            if cl and x - cl[-1][-1] < 4:
+                cl[-1].append(x)
+            else:
+                cl.append([x])
+        spalten = [sum(c) / len(c) for c in cl if len(c) >= 2]
+        if len(spalten) < 3:  # einzeilige Tabelle: jede Kante ist eine Spalte
+            spalten = [sum(c) / len(c) for c in cl]
+        if len(spalten) < 3:
+            continue
+        breite = 2 + len(spalten)
+        zeilen = []
+        for w in sorted(bw, key=lambda w: (round(w["top"]), w["x0"])):
+            if zeilen and abs(zeilen[-1][0]["top"] - w["top"]) < 3:
+                zeilen[-1].append(w)
+            else:
+                zeilen.append([w])
+        rows = []
+        for z in zeilen:
+            row = [""] * breite
+            for w in sorted(z, key=lambda w: w["x0"]):
+                if w["x1"] < ex - 2:
+                    j = 0
+                elif w["x0"] < ex + 25 and not zahl.fullmatch(w["text"]):
+                    j = 1
+                else:
+                    mitte_w = w["x1"] if zahl.fullmatch(w["text"]) else w["x1"]
+                    j = 2 + min(range(len(spalten)), key=lambda i: abs(spalten[i] - mitte_w))
+                row[j] = (row[j] + " " + w["text"]).strip()
+            rows.append(row)
+        # Kopf (Ergebnis/2021 auf zwei Zeilen) zu einer Kopfzeile zusammenführen
+        kopf = [""] * breite
+        while rows and not any(zahl.fullmatch(x) for x in rows[0][2:]) and not rows[0][1].startswith(("€", "Anzahl")) \
+                and (rows[0][0] in ("", "Grundzahlen", "Kennzahlen") or "Einheit" in rows[0][1]):
+            kopf = [(a + " " + c).strip() for a, c in zip(kopf, rows.pop(0))]
+        jahre = re.findall(r"(Ergebnis|Plan|Ansatz|Ist) ?(20\d\d)", re.sub(r"\s+", " ", " ".join(kopf[2:])))
+        if len(jahre) != len(spalten):  # Jahresköpfe stehen gestaffelt: aus allen Kopfwörtern lesen
+            t = " ".join(x for x in kopf)
+            woerter = re.findall(r"Ergebnis|Plan|Ansatz|Ist", t)
+            zahlen = re.findall(r"20\d\d", t)
+            jahre = list(zip(woerter, zahlen)) if len(woerter) == len(zahlen) == len(spalten) else []
+        if jahre:
+            kopf = [kopf[0] or kopfw["text"], "Einheit"] + [f"{a} {b}" for a, b in jahre]
+        md = md_tabelle([kopf] + rows)
+        if md:
+            teile.append(md)
+    return "\n\n".join(teile)
+
+
+BETRAG = re.compile(r"\(?-?[\d.]*\d(,\d+)?\)?")
+
+
+def mehrfachbetraege(md):
+    """Zellen mit mehr als einem Betrag (Prüfregel „ein Betrag je Zelle“)."""
+    n = 0
+    for z in md.split("\n"):
+        if z.startswith("|"):
+            for c in z.strip("|").split("|"):
+                t = c.split()
+                k = sum(1 for w in t if BETRAG.fullmatch(w))
+                n += len(t) > 1 and k >= 2 and k >= len(t) - 1
+    return n
+
+
+def kz_beste(pn):
+    """Gerahmte Tabelle (pdfplumber) oder Wortpositionen – die Fassung mit weniger
+    Mehrfachbeträgen je Zelle; bei Gleichstand die gerahmte."""
+    kand = [m for m in (kz_tabellen(pn), kz_woerter(pn)) if m]
+    return min(kand, key=mehrfachbetraege) if kand else ""
 
 
 def kz_md(text):
@@ -366,7 +464,7 @@ for k, txt in enumerate(plain[: TH_BIS - TH_VON + 1]):
             buf.append(s)
     emit()
     if kz_text:
-        rec(pn, "Produkt", "Tabelle", "Grund- und Kennzahlen", kz_tabellen(pn) or kz_md(kz_text), th=thv,
+        rec(pn, "Produkt", "Tabelle", "Grund- und Kennzahlen", kz_beste(pn) or kz_md(kz_text), th=thv,
             budget=budget, nr=nr, name=name)
     stat["produkt_textseiten"] += 1
 
@@ -486,6 +584,32 @@ def anlage_tabelle(pn, anlage):
                        min(kopf_idx), titel_zeilen=zeilen[:min(kopf_idx)])
 
 
+def ve_zusammen(row, n_l, n_j):
+    """VE-Vermerke „(VE 550,0)“: der Betrag steht im PDF unter „(VE“ und landet sonst
+    in der Bemerkungsspalte; er wird der Spalte mit „(VE“ zugeordnet (ein Betrag je Zelle)."""
+    offen = [j for j in range(n_l, n_l + n_j) if row[j] == "(VE"]
+    if offen:
+        rest = row[-1].split()
+        k, amts, extra = 0, [], 0
+        while k < len(rest) and (rest[k] == "(VE" or re.fullmatch(r"[\d.]+,\d+\)", rest[k])):
+            if rest[k] == "(VE":
+                extra += 1
+            else:
+                amts.append(rest[k])
+            k += 1
+        leer = [j for j in range(max(offen) + 1, n_l + n_j) if not row[j]][:extra]
+        ziele = offen + leer
+        if len(amts) == len(ziele):
+            for j, a in zip(ziele, amts):
+                row[j] = "(VE " + a
+            row[-1] = " ".join(rest[k:])
+    for j in range(n_l):  # „071100 VE (204,6)“: VE-Vermerk gehört in die erste Zahlenspalte
+        m = re.fullmatch(r"(.*?)\s*(VE \([\d.]+,\d+\))", row[j])
+        if m and not row[n_l]:
+            row[j], row[n_l] = m.group(1), m.group(2)
+    return row
+
+
 def anlage_body(body_zeilen, g, kopf_zeilen, _n, titel_zeilen=()):
     mitte, halb, starts = g["mitte"], g["halb"], g["starts"]
     links, rechts = mitte[0] - halb, mitte[-1] + halb
@@ -544,7 +668,7 @@ def anlage_body(body_zeilen, g, kopf_zeilen, _n, titel_zeilen=()):
                 kopf[j] = (kopf[j] + " " + x).strip()
     else:
         kopf = ["(Spalten wie Vorseite)"] + [""] * (breite - 1)
-    body = [zeile_zellen(z) for z in body_zeilen]
+    body = [ve_zusammen(zeile_zellen(z), n_l, n_j) for z in body_zeilen]
     kollision = [x for r in body for x in r[n_l:n_l + n_j]
                  if len(x.split()) > 1 and all(ZAHL.match(t) for t in x.split())]
     if kollision:

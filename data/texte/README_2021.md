@@ -82,3 +82,17 @@ der Zeile mit den Beträgen. Abbildung 1, 2 und 6 (S. 34, 36, 39) sind Vektortab
 Nicht angesehen: Kreisdiagramm Aufwendungen S. 26 (Werte stehen in der Tabelle „Aufwendungen“ S. 25).
 Stichprobe: Tabellen S. 24 (Eigenkapital), S. 25 (Aufwendungen), S. 75 (Anlage 1), S. 103 (Anlage 3) gegen Seitenbild geprüft, Werte stimmen.
 Das Skript braucht `pdftotext` (poppler-utils).
+
+## Bekannte Quellfehler der Entwurfs-Textfassung (Kennzahlentabellen)
+
+Für den Entwurf 2021 liegt kein PDF im Repo, nur die Textfassung `2021_Entwurf_HH-Plan_Textfassung.txt`. Gegenprüfen am Original ist deshalb nicht möglich.
+Die folgenden Fehler stammen aus der Textfassung. Sie sind 1:1 übernommen, außer wo „bereinigt“ steht.
+
+| Seite | Produkt | Befund | Behandlung |
+|---|---|---|---|
+| 335 u. a. | div. | doppeltes Minus („--431.500,00“) | bereinigt zu „-431.500,00“ |
+| 319 | 21913 | Einheit und erster Wert verklebt („€0 0 -93.900,00 …“), dadurch alle Werte um eine Spalte verschoben | bereinigt: „€“, Ergebnis 2019 = 0, Plan 2020 = 0, Plan 2021–2024 = -93.900,00 (ebenso je Schüler / je qm) |
+| 267 | 21614 | Plan 2020 „-92.200,000000“ (auch „-362,990000“, „-19,190000“), Spalten Plan 2021–2024 leer. Vermutlich sind Plan 2020 und vier Nullwerte zusammengeklebt, das ist aber nicht sicher. | unverändert übernommen |
+| 313, 316, 322 | 21911, 21912, 22111 | Ergebnis 2019 der Bewirtschaftungskosten (und je qm, S. 313/316) **positiv**, alle übrigen Werte negativ. Vermutlich ein Vorzeichenfehler im Original. | unverändert übernommen |
+
+Bei Auswertungen der Bewirtschaftungskosten 2019 diese Zeilen ausschließen oder das Vorzeichen per Betrag (|x|) angleichen.

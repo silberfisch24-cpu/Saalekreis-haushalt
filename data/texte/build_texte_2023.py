@@ -8,7 +8,7 @@ Quelle:  raw/pdf/2023_Beschluss_HH-Plan.pdf (732 S., Beschluss Kreistag 01.03.20
   Teilergebnis-/Teilfinanzplantabelle), Text mit pdftotext (poppler), Grund-/Kennzahlen
   mit pdftotext -layout. Zuordnungen wie im Original 2023 (keine Überleitung).
 
-Aufruf: python3 -I data/texte/extract_texte_2023.py  (aus dem Repo-Root)
+Aufruf: python3 -I data/texte/build_texte_2023.py  (aus dem Repo-Root)
 """
 import json
 import re
@@ -262,6 +262,26 @@ for r in rows:
 for r in rows:
     if r["ebene"] == "Produkt" and r["th"] in th_voll:
         r["th"] = th_voll[r["th"]].most_common(1)[0][0]
+
+# Einheitliche Feldauslegung (/mnt/project-files/texte/SCHEMA_EINHEITLICH.md, Referenz PR #229):
+# ebene = Fundort, th = zweistellige Nummer, budget = Kennziffer
+for r in rows:
+    if r["ebene"] == "Budget":
+        r["ebene"] = "Teilhaushalt"
+    if r["th"]:
+        r["th"] = r["th"][:2]
+    b = r["budget"] or ""
+    m = re.search(r"Querbudget (\d\d-\d+)", b + " " + r["ueberschrift"])
+    if m:
+        r["budget"] = m.group(1)
+    elif r["th"]:
+        r["budget"] = r["th"]
+    else:
+        r["budget"] = None
+    if r["produkt_nr"] and r["ebene"] == "Vorbericht":
+        weitere = re.findall(r"\b(\d{5})\b", r["produkt_name"] or "")
+        if weitere:
+            r["produkt_nr"] = "; ".join([r["produkt_nr"]] + weitere)
 
 with open(OUT, "w", encoding="utf-8") as f:
     for r in rows:

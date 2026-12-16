@@ -1,0 +1,46 @@
+Plausibilitätsprüfung Vorjahre – Planjahr 2020 (db/haushalt_2020.sqlite)
+
+OK [1] Ergebnisplan Zeilenidentitäten (Gesamt/Budget/Produkt): 5178 Identitäten geprüft, 0 Abweichungen
+OK [1] Sachkonten → Produktzeile (Teilergebnispläne): 5178 Produktzeilen mit Konten geprüft, 0 Abweichungen
+OK [1] Ergebnisplan: Σ produkt → budget: 1500 Summen geprüft, 0 Abweichungen
+!! [1] Ergebnisplan: Σ budget → gesamt: 150 Summen geprüft, 4 Abweichungen; z. B. [(('gesamt', 13, None, 2018, 'Ergebnis'), 112826963.87, (112827005.87, 103)), (('gesamt', 17, None, 2018, 'Ergebnis'), 329314494.12, (329314536.12, 103)), (('gesamt', 18, None, 2018, 'Ergebnis'), 9563432.55, (9563390.55, 103))]
+OK [1] Finanzplan: Σ budget → gesamt: 114 Summen geprüft, 0 Abweichungen
+OK [1] Finanzplan Zeilenidentitäten (Teilfinanzpläne, Gesamtfinanzplan): 420 Identitäten geprüft, 0 Abweichungen
+OK [2] Satzung § 1 (S. 9) „Gesamtbetrag der Erträge“ = Ergebnisplan Z. 9 (HH2020_HP S. 103): Satzung 353.489.100,00 / Plan 353.489.100,00
+OK [2] Satzung § 1 (S. 9) „Gesamtbetrag der Aufwendungen“ = Ergebnisplan Z. 17 (HH2020_HP S. 103): Satzung 358.117.500,00 / Plan 358.117.500,00
+OK [2] Satzung § 1 (S. 9) „Einzahlungen aus laufender Verwaltungstätigkeit“ = Finanzplan Z. 8 (HH2020_HP S. 104): Satzung 331.786.100,00 / Plan 331.786.100,00
+OK [2] Satzung § 1 (S. 9) „Auszahlungen aus laufender Verwaltungstätigkeit“ = Finanzplan Z. 15 (HH2020_HP S. 104): Satzung 332.178.600,00 / Plan 332.178.600,00
+OK [2] Satzung § 1 (S. 9) „Einzahlungen aus der Investitionstätigkeit“ = Finanzplan Z. 19 (HH2020_HP S. 104): Satzung 13.204.200,00 / Plan 13.204.200,00
+OK [2] Satzung § 1 (S. 9) „Auszahlungen aus der Investitionstätigkeit“ = Finanzplan Z. 22 (HH2020_HP S. 104): Satzung 21.457.100,00 / Plan 21.457.100,00
+OK [2] Satzung § 1 (S. 9) „Einzahlungen aus der Finanzierungstätigkeit“ = Finanzplan Z. 25 (HH2020_HP S. 104): Satzung 5.008.100,00 / Plan 5.008.100,00
+OK [2] Satzung § 1 (S. 9) „Auszahlungen aus der Finanzierungstätigkeit“ = Finanzplan Z. 26 (HH2020_HP S. 104): Satzung 5.105.000,00 / Plan 5.105.000,00
+OK [4] Ansatz 2020 Ergebnisplan Z. 9 (Nachtrag S. 66) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 55): Plan 359.033.400,00 / JA 359.033.400,00
+OK [4] Ansatz 2020 Ergebnisplan Z. 17 (Nachtrag S. 66) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 55): Plan 362.636.200,00 / JA 362.636.200,00
+OK [4] Ansatz 2020 Ergebnisplan Z. 18 (Nachtrag S. 66) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 55): Plan -3.602.800,00 / JA -3.602.800,00
+OK [4] Ansatz 2020 Ergebnisplan Z. 22 (Nachtrag S. 66) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 55): Plan -3.602.800,00 / JA -3.602.800,00
+OK [4] Ansatz 2020 Finanzplan Z. 8 (Nachtrag S. 67) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 58): Plan 349.004.500,00 / JA 349.004.500,00
+OK [4] Ansatz 2020 Finanzplan Z. 15 (Nachtrag S. 67) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 58): Plan 348.750.700,00 / JA 348.750.700,00
+OK [4] Ansatz 2020 Finanzplan Z. 16 (Nachtrag S. 67) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 58): Plan 253.800,00 / JA 253.800,00
+OK [4] Ansatz 2020 Finanzplan Z. 19 (Nachtrag S. 67) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 59): Plan 12.537.400,00 / JA 12.537.400,00
+OK [4] Ansatz 2020 Finanzplan Z. 22 (Nachtrag S. 67) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 59): Plan 20.449.000,00 / JA 20.449.000,00
+OK [4] Ansatz 2020 Finanzplan Z. 23 (Nachtrag S. 67) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 59): Plan -7.911.600,00 / JA -7.911.600,00
+OK [4] Ansatz 2020 Finanzplan Z. 25 (Nachtrag S. 67) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 59): Plan 4.968.100,00 / JA 4.968.100,00
+OK [4] Ansatz 2020 Finanzplan Z. 26 (Nachtrag S. 67) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 59): Plan 5.157.400,00 / JA 5.157.400,00
+OK [4] Ansatz 2020 Finanzplan Z. 27 (Nachtrag S. 67) = JA-Spalte „Plan 2020“ (REG_2020_2021_JA_Jahresabschluss S. 59): Plan -189.300,00 / JA -189.300,00
+OK [5] Nachtrag: je Planzeile bisheriger Ansatz und neuer Ansatz erfasst: 622 Zeilen; ohne bisherigen Ansatz 10 (Saldozeilen Teilfinanzplan ohne gedruckte Änderung)
+!! [5] Nachtrag Ergebnisplan: Σ Teilhaushalte = Gesamt (bisheriger und neuer Ansatz, Zeilen 1–22): Z4 alt: Σ Budgets 17.096.300,00 ≠ Gesamt 17.096.900,00; Z4 neu: Σ Budgets 17.674.200,00 ≠ Gesamt 17.674.800,00; Z5 alt: Σ Budgets 49.974.200,00 ≠ Gesamt 49.978.900,00; Z5 neu: Σ Budgets 50.993.600,00 ≠ Gesamt 50.998.300,00; Z9 alt: Σ Budgets 353.483.800,00 ≠ Gesamt 353.489.100,00; Z9 neu: Σ Budgets 359.028.100,00 ≠ Gesamt 359.033.400,00
+OK [5] Nachtrag „bisheriger Ansatz“ Ordentliche Erträge (S. 66) = Plan-Druck (HH2020_HP S. 103): Nachtrag 353.489.100,00 / Plan-Druck 353.489.100,00
+!! [5] Nachtrag „bisheriger Ansatz“ Ordentliche Aufwendungen (S. 66) = Plan-Druck (HH2020_HP S. 103): Nachtrag 358.627.500,00 / Plan-Druck 358.117.500,00 / Differenz 510.000,00
+!! [5] Nachtrag „bisheriger Ansatz“ Jahresergebnis (S. 66) = Plan-Druck (HH2020_HP S. 103): Nachtrag -5.138.400,00 / Plan-Druck -4.628.400,00 / Differenz -510.000,00
+!! [5] Nachtrag „bisheriger Ansatz“ je Teilhaushalt (Z. 9/17) = Plan-Druck: 5 Abweichungen: TH 01 Z9: Nachtrag 437.000,00 / Plan 457.200,00; TH 01 Z17: Nachtrag 4.526.300,00 / Plan 4.271.100,00; TH 02 Z9: Nachtrag 445.000,00 / Plan 430.100,00; TH 02 Z17: Nachtrag 11.918.900,00 / Plan 12.300.200,00; TH 04 Z17: Nachtrag 47.243.400,00 / Plan 47.233.400,00
+OK [6] Ansatz 2020 Ergebnisplan Z. 9: Plan 2020 (Nachtrag S. 66) = Spalte „Ansatz Vorjahr“ Plan 2021 (HH2021_T1 S. 108): 359.033.400,00 / 359.033.400,00
+OK [6] Ansatz 2020 Ergebnisplan Z. 17: Plan 2020 (Nachtrag S. 66) = Spalte „Ansatz Vorjahr“ Plan 2021 (HH2021_T1 S. 108): 362.636.200,00 / 362.636.200,00
+OK [6] Ansatz 2020 Ergebnisplan Z. 22: Plan 2020 (Nachtrag S. 66) = Spalte „Ansatz Vorjahr“ Plan 2021 (HH2021_T1 S. 108): -3.602.800,00 / -3.602.800,00
+OK [6] Ansatz 2020 Finanzplan Z. 8: Plan 2020 (Nachtrag S. 67) = Spalte „Ansatz Vorjahr“ Plan 2021 (HH2021_T1 S. 109): 349.004.500,00 / 349.004.500,00
+OK [6] Ansatz 2020 Finanzplan Z. 15: Plan 2020 (Nachtrag S. 67) = Spalte „Ansatz Vorjahr“ Plan 2021 (HH2021_T1 S. 109): 348.750.700,00 / 348.750.700,00
+OK [6] Ansatz 2020 Finanzplan Z. 19: Plan 2020 (Nachtrag S. 67) = Spalte „Ansatz Vorjahr“ Plan 2021 (HH2021_T1 S. 109): 12.537.400,00 / 12.537.400,00
+OK [6] Ansatz 2020 Finanzplan Z. 22: Plan 2020 (Nachtrag S. 67) = Spalte „Ansatz Vorjahr“ Plan 2021 (HH2021_T1 S. 109): 20.449.000,00 / 20.449.000,00
+OK [6] Ansatz 2020 Finanzplan Z. 25: Plan 2020 (Nachtrag S. 67) = Spalte „Ansatz Vorjahr“ Plan 2021 (HH2021_T1 S. 109): 4.968.100,00 / 4.968.100,00
+OK [6] Ansatz 2020 Finanzplan Z. 26: Plan 2020 (Nachtrag S. 67) = Spalte „Ansatz Vorjahr“ Plan 2021 (HH2021_T1 S. 109): 5.157.400,00 / 5.157.400,00
+
+42 Prüfungen, 37 ok, 5 Befunde

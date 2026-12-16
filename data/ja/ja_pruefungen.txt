@@ -1,7 +1,56 @@
+OK 2019 Bilanz 31.12.2018: Summe AKTIVA = Summe PASSIVA: 298421436.06 / 298421436.06
+OK 2019 Bilanz 31.12.2019: Summe AKTIVA = Summe PASSIVA: 308807159.0 / 308807159.0
+OK 2019 Ergebnisrechnung Plan: Erträge − Aufwendungen = Ergebnis: 353504400.0 − 353504400.0 = 0.0
+OK 2019 Ergebnisrechnung Ergebnis: Erträge − Aufwendungen = Ergebnis: 346440776.28 − 343542808.62 = 2897967.66
+OK 2019 Jahresergebnis Ergebnisrechnung = Bilanz Passiva 1.4: 2897967.66 / 2897967.66
+OK 2019 Finanzrechnung Laufende Verwaltungstätigkeit Plan: Ein − Aus = Saldo: 344706500.0 − 340185500.0 = 4521000.0
+OK 2019 Finanzrechnung Laufende Verwaltungstätigkeit Ist: Ein − Aus = Saldo: 338382522.97 − 325130216.6 = 13252306.37
+OK 2019 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 6670000.0 − 15865400.0 = -9195400.0
+OK 2019 Finanzrechnung Investitionstätigkeit Ist: Ein − Aus = Saldo: 8198112.49 − 15160842.61 = -6962730.12
+OK 2019 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 3512000.0 − 6037000.0 = -2525000.0
+OK 2019 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 1413168.96 − 7274420.23 = -5861251.27
+OK 2020 Bilanz 31.12.2019: Summe AKTIVA = Summe PASSIVA: 308807159.0 / 308807159.0
+OK 2020 Bilanz 31.12.2020: Summe AKTIVA = Summe PASSIVA: 318708125.67 / 318708125.67
+OK 2020 Bilanz: Vorjahresspalte 31.12.2019 = Bilanz 2019: 60 Positionen, Abweichungen []
+OK 2020 Ergebnisrechnung Plan: Erträge − Aufwendungen = Ergebnis: 359033400.0 − 362636200.0 = -3602800.0
+OK 2020 Ergebnisrechnung Ergebnis: Erträge − Aufwendungen = Ergebnis: 359667261.64 − 349217846.52 = 10449415.12
+OK 2020 Jahresergebnis Ergebnisrechnung = Bilanz Passiva 1.4: 10449415.12 / 10449415.12
+OK 2020 Finanzrechnung Laufende Verwaltungstätigkeit Plan: Ein − Aus = Saldo: 349004500.0 − 348750700.0 = 253800.0
+OK 2020 Finanzrechnung Laufende Verwaltungstätigkeit Ist: Ein − Aus = Saldo: 350554432.15 − 335968027.84 = 14586404.31
+OK 2020 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 12537400.0 − 20449000.0 = -7911600.0
+OK 2020 Finanzrechnung Investitionstätigkeit Ist: Ein − Aus = Saldo: 8292215.74 − 12510131.86 = -4217916.12
+OK 2020 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 4968100.0 − 5157400.0 = -189300.0
+OK 2020 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 8297024.07 − 11097380.03 = -2800355.96
+OK 2021 Bilanz 31.12.2019: Summe AKTIVA = Summe PASSIVA: 308807159.0 / 308807159.0
+OK 2021 Bilanz 31.12.2021: Summe AKTIVA = Summe PASSIVA: 328484562.75 / 328484562.75
+OK 2021 Bilanz: Vorjahresspalte 31.12.2019 = Bilanz 2019: 60 Positionen, Abweichungen []
+OK 2021 Ergebnisrechnung Plan: Erträge − Aufwendungen = Ergebnis: 371731700.0 − 378282000.0 = -6550300.0
+OK 2021 Ergebnisrechnung Ergebnis: Erträge − Aufwendungen = Ergebnis: 369177913.57 − 363376636.66 = 5801276.91
+OK 2021 Jahresergebnis Ergebnisrechnung = Bilanz Passiva 1.4: 5801276.91 / 5801276.91
+OK 2021 Finanzrechnung Laufende Verwaltungstätigkeit Plan: Ein − Aus = Saldo: 362691900.0 − 364122600.0 = -1430700.0
+OK 2021 Finanzrechnung Laufende Verwaltungstätigkeit Ist: Ein − Aus = Saldo: 355072531.02 − 345365577.94 = 9706953.08
+OK 2021 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 18625700.0 − 25148700.0 = -6523000.0
+OK 2021 Finanzrechnung Investitionstätigkeit Ist: Ein − Aus = Saldo: 11224162.67 − 20077919.32 = -8853756.65
+OK 2021 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 4216100.0 − 4467000.0 = -250900.0
+OK 2021 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 7389266.37 − 15346936.29 = -7957669.92
+OK 2022 Bilanz 31.12.2021: Summe AKTIVA = Summe PASSIVA: 328484562.75 / 328484562.75
+OK 2022 Bilanz 31.12.2022: Summe AKTIVA = Summe PASSIVA: 343878392.03 / 343878392.03
+OK 2022 Bilanz: Vorjahresspalte 31.12.2021 = Bilanz 2021: 59 Positionen, Abweichungen []
+OK 2022 Ergebnisrechnung Plan: Erträge − Aufwendungen = Ergebnis: 368489400.0 − 374098400.0 = -5609000.0
+OK 2022 Ergebnisrechnung Ergebnis: Erträge − Aufwendungen = Ergebnis: 380127316.54 − 374688589.4 = 5438727.14
+OK 2022 Jahresergebnis Ergebnisrechnung = Bilanz Passiva 1.4: 5438727.14 / 5438727.14
+OK 2022 Finanzrechnung Laufende Verwaltungstätigkeit Plan: Ein − Aus = Saldo: 361389000.0 − 361464700.0 = -75700.0
+OK 2022 Finanzrechnung Laufende Verwaltungstätigkeit Ist: Ein − Aus = Saldo: 368779302.19 − 358848153.85 = 9931148.34
+OK 2022 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 14754500.0 − 21675800.0 = -6921300.0
+OK 2022 Finanzrechnung Investitionstätigkeit Ist: Ein − Aus = Saldo: 16823949.63 − 19294353.09 = -2470403.46
+OK 2022 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 33413800.0 − 32465000.0 = 948800.0
+OK 2022 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 13888781.15 − 11567281.04 = 2321500.11
 OK 2023 Bilanz 31.12.2022: Summe AKTIVA = Summe PASSIVA: 343878392.03 / 343878392.03
 OK 2023 Bilanz 31.12.2023: Summe AKTIVA = Summe PASSIVA: 348327340.06 / 348327340.06
+OK 2023 Bilanz: Vorjahresspalte 31.12.2022 = Bilanz 2022: 60 Positionen, Abweichungen []
 OK 2023 Ergebnisrechnung Plan: Erträge − Aufwendungen = Ergebnis: 399412600.0 − 417167800.0 = -17755200.0
 OK 2023 Ergebnisrechnung Ergebnis: Erträge − Aufwendungen = Ergebnis: 394501991.91 − 395734554.22 = -1232562.31
+OK 2023 Jahresergebnis Ergebnisrechnung = Bilanz Passiva 1.4: -1232562.31 / -1232562.31
 OK 2023 Finanzrechnung Laufende Verwaltungstätigkeit Plan: Ein − Aus = Saldo: 389109100.0 − 400607100.0 = -11498000.0
 OK 2023 Finanzrechnung Laufende Verwaltungstätigkeit Ist: Ein − Aus = Saldo: 382338359.1 − 381836890.39 = 501468.71
 OK 2023 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 7135200.0 − 14980500.0 = -7845300.0
@@ -10,13 +59,17 @@ OK 2023 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 424800
 OK 2023 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 4950584.51 − 3902438.2 = 1048146.31
 OK 2024 Bilanz 31.12.2023: Summe AKTIVA = Summe PASSIVA: 348327340.06 / 348327340.06
 OK 2024 Bilanz 31.12.2024: Summe AKTIVA = Summe PASSIVA: 390098624.55 / 390098624.55
-OK 2024 Bilanz: Vorjahresspalte = Bilanz 2023: 69 Positionen, Abweichungen []
+OK 2024 Bilanz: Vorjahresspalte 31.12.2023 = Bilanz 2023: 60 Positionen, Abweichungen []
 OK 2024 Ergebnisrechnung Plan: Erträge − Aufwendungen = Ergebnis: 427657200.0 − 429768400.0 = -2111200.0
 OK 2024 Ergebnisrechnung Ergebnis: Erträge − Aufwendungen = Ergebnis: 439396776.97 − 433915286.97 = 5481490.0
+OK 2024 Jahresergebnis Ergebnisrechnung = Bilanz Passiva 1.4: 5481490.0 / 5481490.0
 OK 2024 Finanzrechnung Laufende Verwaltungstätigkeit Plan: Ein − Aus = Saldo: 417510900.0 − 413768600.0 = 3742300.0
 OK 2024 Finanzrechnung Laufende Verwaltungstätigkeit Ist: Ein − Aus = Saldo: 425433614.46 − 413231438.7 = 12202175.76
 OK 2024 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 13512100.0 − 23743500.0 = -10231400.0
 OK 2024 Finanzrechnung Investitionstätigkeit Ist: Ein − Aus = Saldo: 12726823.25 − 20636225.43 = -7909402.18
 OK 2024 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 2320000.0 − 4095000.0 = -1775000.0
 OK 2024 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 5255396.12 − 4715924.07 = 539472.05
+OK 2020 Bilanz beginn (Abschrift): Teilsummen stimmen: Abweichungen []
+OK 2020 Bilanz ende (Abschrift): Teilsummen stimmen: Abweichungen []
+HINWEIS Druckbild: REG_2020_2021_JA_Jahresabschluss S. 13: „3.4 Rückstellungen für unterlassene Instandhaltungen“ nur ein Betrag gedruckt (4.113.919,73, Spalte 31.12.2019); Spalte 31.12.2021 leer, Wert nicht erfasst
 HINWEIS Druckbild: REG_2023_JA_Jahresabschluss S. 12: „2.3.2 sonstige privatrechtliche Forderungen“ 31.12.2022 gedruckt als „3.249.331.11“ (Punkt statt Komma vor den Cent), gelesen als 3.249.331,11 EUR

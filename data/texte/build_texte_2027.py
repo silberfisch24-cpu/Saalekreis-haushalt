@@ -8,11 +8,11 @@ Quellen (alle HH2027_T1 = raw/pdf/2027_Vorlage_HH-Plan_Teil-I.pdf, Seitentext au
     ergänzt um 'Erläuterung(en)'-Blöcke auf Produktseiten, die dort fehlen.
 Schema identisch für alle Jahre (siehe data/texte/README_2027.md). Text wörtlich (nur Seitenzahl-Kopfzeile entfernt).
 
-Aufruf: python3 -I scripts/texte_2027.py   (aus dem Repo-Root)
+Aufruf: python3 -I data/texte/build_texte_2027.py   (aus dem Repo-Root)
 """
 import csv, json, pathlib, re, sqlite3
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(__file__).resolve().parents[2]
 JAHR = 2027
 DOK = "HH2027_T1"
 PDF = "2027_Vorlage_HH-Plan_Teil-I.pdf"

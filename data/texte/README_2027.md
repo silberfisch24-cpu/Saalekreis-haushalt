@@ -6,7 +6,7 @@ chronologisch Ausgabenlinien und Argumentationen ausgewertet werden können (gle
 ## Quelle
 - `raw/pdf/2027_Vorlage_HH-Plan_Teil-I.pdf` (dokument_id `HH2027_T1`, BV 062/2026, 770 S.), Seitentext aus `db/haushalt.sqlite` (Tabelle `seite`, pdfplumber).
 - `dokument` = `Entwurf`: Beschlussvorlage, der Vorbericht heißt „zum Haushaltsplanentwurf“ (S. 19). Kein Nachtrag 2027.
-- Erzeugt mit `python3 -I scripts/texte_2027.py` (reproduzierbar).
+- Erzeugt mit `python3 -I data/texte/build_texte_2027.py` (reproduzierbar).
 
 ## Inhalt (1.181 Zeilen, rund 466.000 Zeichen)
 | ebene | Zeilen | Herkunft |

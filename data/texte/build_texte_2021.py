@@ -340,7 +340,7 @@ for o in [x for x in out if x['ebene']=='Produkt' and x['abschnitt']=='Kennzahle
     KOPF={'Grundzahlen','Kennzahlen','Einheit','Ergebnis','Plan','Ist'}
     for l in ls:
         if all(w in KOPF or re.fullmatch(r'\d{4}',w) for w in l.split()): continue
-        toks=l.split(' ')
+        toks=re.sub(r'(?<= )(€|%)(?=-?\d)',r'\1 ',' '+l).strip().split(' ')   # „€0“: Einheit und erster Wert in der Textfassung verklebt (S. 319)
         k=len(toks)
         while k>0 and NUMT.match(toks[k-1]): k-=1
         vals=toks[k:]; text=toks[:k]

@@ -150,17 +150,85 @@ for p in nt[40:]:
 # Teil B: Tabellen und Abbildungen im Textteil (Folgeauftrag 16.12.2026)
 # ---------------------------------------------------------------------------
 import subprocess, collections
+AMT = re.compile(r'^-?\d{1,3}(?:\.\d{3})+(?:,\d+)?$|^-?\d+,\d+$|^-?\d+$')
+def is_amt(t): return bool(AMT.match(t)) and not re.match(r'^(19|20)\d\d$', t)
+
+UNSICHER = [False]
+def explode_row(r):
+    """Zellen mit mehreren untereinander gedruckten Beträgen auf eigene Zeilen verteilen (ein Betrag je Zelle)."""
+    cells = []
+    for c in r:
+        ls = []
+        for l in (c or '').split('\n'):
+            l = l.strip()
+            if not l: continue
+            if ls and ls[-1].endswith('-') and not is_amt(l) and not is_amt(ls[-1]): ls[-1] = ls[-1] + ' ' + l   # umbrochene Bezeichnung
+            else: ls.append(l)
+        cells.append(ls)
+    # Beträge in einer Zeile mit Leerzeichen getrennt -> einzeln
+    split = []
+    for c in cells:
+        out_c = []
+        for l in c:
+            toks = l.split()
+            if len(toks) > 1 and all(is_amt(t) for t in toks): out_c += toks
+            else: out_c.append(l)
+        split.append(out_c)
+    k = max([sum(is_amt(l) for l in c) for c in split] + [1])
+    if k < 2: return [[re.sub(r'\s+', ' ', ' '.join(c)) for c in cells]]
+    rows_ = [[''] * len(split) for _ in range(k)]
+    for j, c in enumerate(split):
+        if c and not all(is_amt(l) for l in c) and len(c) not in (1, k, k + 1) and any(is_amt(l) for q in split for l in q):
+            UNSICHER[0] = True
+        if len(c) >= k:          # von unten zuordnen, überzählige obere Zeilen in die erste Zeile
+            head_, tail = c[:len(c) - k + 1], c[len(c) - k + 1:]
+            vals = [' '.join(head_)] + tail
+        else:
+            vals = c + [''] * (k - len(c)) if all(is_amt(l) for l in c) else [' '.join(c)] + [''] * (k - 1)
+        for i in range(k): rows_[i][j] = vals[i]
+    return rows_
+
+def md_check(md):
+    # Ziel P: höchstens ein Betrag je Zelle, keine verwaisten Einzelwerte
+    for l in md.split('\n')[2:]:
+        cs = [c.strip() for c in l.strip('|').split('|')]
+        if any(len(re.findall(r'-?\d{1,3}(?:\.\d{3})+(?:,\d+)?|-?\d+,\d+', c)) > 1 for c in cs): return False
+        f = [c for c in cs if c]
+        if len(f) == 1 and is_amt(f[0]) and len(cs) > 2: return False
+    return True
+
 def md_table(rows):
-    rows = [[re.sub(r'\s+', ' ', (c or '')).strip().replace('|', '/') for c in r] for r in rows]
+    # Rahmenzelle, die den ganzen Tabellentext noch einmal enthält (Plan S. 7), weglassen
+    rows = [r for r in rows if not (sum(1 for c in r if c) == 1 and len(next(c for c in r if c)) > 300)]
+    rows = [x for r in rows for x in explode_row(r)]
+    rows = [[re.sub(r'\s+', ' ', c).strip().replace('|', '/') for c in r] for r in rows]
     rows = [r for r in rows if any(r)]
     if len(rows) < 2: return None
     n = max(len(r) for r in rows)
     rows = [r + [''] * (n - len(r)) for r in rows]
-    # leere Spalten entfernen
+    # leere Spalten entfernen, versetzte Spalten zusammenlegen (nie zwei Werte in einer Zeile)
     keep = [j for j in range(n) if any(r[j] for r in rows)]
     rows = [[r[j] for j in keep] for r in rows]
-    if len(keep) < 2: return None
-    out_ = ['| ' + ' | '.join(rows[0]) + ' |', '|' + '---|' * len(keep)]
+    # Waisenzeilen (nur eine Zelle gefüllt, z. B. Spalte „Veränderung“ separat erkannt) in die Zeilen darüber einsortieren
+    i = 1
+    while i < len(rows):
+        filled = [j for j, c in enumerate(rows[i]) if c]
+        if len(filled) == 1 and is_amt(rows[i][filled[0]]):
+            j = filled[0]; m = 1
+            while i + m < len(rows) and [q for q, c in enumerate(rows[i + m]) if c] == [j]: m += 1
+            tgt = list(range(i - m, i))
+            if tgt and tgt[0] >= 1 and all(not rows[t][j] and any(rows[t]) for t in tgt):
+                for t, src in zip(tgt, range(i, i + m)): rows[t][j] = rows[src][j]
+                del rows[i:i + m]; continue
+            i += m; continue
+        i += 1
+    j = 0
+    while j < len(rows[0]) - 1:
+        if all(not (r[j] and r[j + 1]) for r in rows):
+            rows = [r[:j] + [r[j] or r[j + 1]] + r[j + 2:] for r in rows]
+        else: j += 1
+    if len(rows[0]) < 2: return None
+    out_ = ['| ' + ' | '.join(rows[0]) + ' |', '|' + '---|' * len(rows[0])]
     out_ += ['| ' + ' | '.join(r) + ' |' for r in rows[1:]]
     return '\n'.join(out_)
 
@@ -181,6 +249,7 @@ def add_tab(dok, pdf, seite, ueb, text, ab='Tabelle', ebene='Vorbericht', probe=
     if c and (c['ebene'] == ebene or (ebene == 'Vorbericht' and c['ebene'] in ('Budget', 'Amt'))):
         f = dict(th=c['th'], budget=c['budget'], pnr=c['produkt_nr'], pname=c['produkt_name'])
     f.update(kw)
+    if ueb is None: ueb = c['ueberschrift'] if c else 'Tabelle'
     rec(dok, pdf, seite, ebene, ab, ueb, text, th=f['th'], budget=f['budget'], amt=(c['amt'] if c else None), pnr=f['pnr'], pname=f['pname'])
 
 ntab = collections.Counter()
@@ -190,14 +259,23 @@ def tables_flat(path, dok, pdf, rng, ebene='Vorbericht'):
             pg = doc.pages[s_ - 1]
             for t in pg.find_tables():
                 rows = t.extract()
+                UNSICHER[0] = False
                 md = md_table(rows)
                 if not md: continue
+                if UNSICHER[0] or not md_check(md):
+                    # Rückfall: Tabellenbereich als Spaltentext wie gedruckt (pdftotext -layout, Ausschnitt in Punkten)
+                    x0, y0, x1, y1 = t.bbox
+                    txt = subprocess.run(['pdftotext', '-layout', '-r', '72', '-f', str(s_), '-l', str(s_), '-x', str(int(x0) - 2), '-y', str(int(y0) - 2),
+                                          '-W', str(int(x1 - x0) + 4), '-H', str(int(y1 - y0) + 4), path, '-'], capture_output=True, text=True).stdout
+                    md = '```\n' + '\n'.join(l.rstrip() for l in txt.replace('\f', '').split('\n') if l.strip()) + '\n```'
+                    ntab['Rueckfall Spaltentext'] += 1
                 first = next((re.sub(r'\s+', ' ', c).strip() for r in rows for c in r if c and c.strip()), '')
                 # Überschrift: Textzeile direkt über der Tabelle, sonst Kopfzeile
                 above = pg.crop((pg.bbox[0], max(pg.bbox[1], t.bbox[1] - 40), pg.bbox[2], max(pg.bbox[1] + 1, t.bbox[1]))).extract_text() or ''
                 above = [l.strip() for l in above.split('\n') if l.strip()]
                 ueb = (above[-1] if above else first)[:150]
-                add_tab(dok, pdf, s_, ueb, md, ebene=ebene, probe=first[:30], above=(above[-1] if above else None))
+                schwach = re.match(r'^[a-zäöü0-9(]', ueb) or len(ueb) < 8   # Satzende/Seitenzahl statt Überschrift
+                add_tab(dok, pdf, s_, None if schwach else ueb, md, ebene=ebene, probe=first[:30], above=(above[-1] if above else None))
                 ntab[(dok, ebene)] += 1
 
 def tables_rotated(path, dok, pdf, rng):
@@ -215,8 +293,82 @@ tables_flat(P1, 'Plan', PDF, range(4, 67))          # Teil I und Vorbericht
 tables_rotated(P1, 'Plan', PDF, range(67, 99))       # Anlagen 1-4 zum Vorbericht (Querformat)
 tables_flat(P2, 'Nachtrag', PDF2, range(9, 28))      # Vorbericht 1. NT
 tables_rotated(P2, 'Nachtrag', PDF2, range(29, 64))  # Anlagen zum Vorbericht 1. NT (Querformat)
-# Kennzahlen der Produktblätter: bereits wörtlich als abschnitt 'Kennzahlen' erfasst. Die Tabellenerkennung verschiebt dort
-# Spalten (z. B. 21611, PDF S. 351: 6 Werte, Tabelle nur 5), deshalb bewusst keine zweite Fassung als 'Tabelle'.
+# Kennzahlen der Produktblätter als Tabelle, Spalten über die x-Position der Werte (rechtsbündig) zugeordnet
+NUM = re.compile(r'^-?[\d.]+(,\d+)?\s?%?$|^-$|^x$|^k\.A\.$')
+STOP = {'Erläuterungen', 'Erläuterung', 'Ziele', 'Produktbeschreibung', 'Auftragsgrundlage', 'Zielgruppe', 'Rechtsbindungsgrad'}
+def kz_tables(pg):
+    ws = pg.extract_words()
+    hk = [w for w in ws if w['text'] == 'Kennzahlen' and any(v['text'] == 'Einheit' and abs(v['top'] - w['top']) < 12 for v in ws)]
+    res = []
+    for k, h in enumerate(hk):
+        nxt = hk[k + 1]['top'] - 8 if k + 1 < len(hk) else 1e9
+        t = kz_table(ws, h, nxt)
+        if t: res.append(t)
+    return res
+def kz_table(ws, h, nxt):
+    ein = min((v for v in ws if v['text'] == 'Einheit' and abs(v['top'] - h['top']) < 12), key=lambda v: abs(v['top'] - h['top']))
+    thr = ein['x1'] + 20
+    below = [w for w in ws if w['top'] > h['top'] - 12 and w['top'] < nxt]
+    stop_top = min([w['top'] for w in below if w['text'] in STOP and w['x0'] < 70 and w['top'] > h['top'] + 5] + [1e9])
+    region = [w for w in below if w['top'] < stop_top - 2 and w['x0'] >= 50 and '\\' not in w['text']]
+    isnum = lambda w: NUM.match(w['text']) and (w['x0'] >= thr or (w['x0'] > ein['x0'] + 5 and w['x1'] > thr + 10))
+    nums = [w for w in region if isnum(w) and w['top'] > h['top'] + 6]
+    if not nums: return None
+    vtops = sorted({round(w['top']) for w in nums})
+    lines = []
+    for t in vtops:
+        if lines and t - lines[-1] <= 2: continue
+        lines.append(t)
+    first_v = lines[0]
+    # Spalten: rechte Kanten der Werte clustern
+    edges = sorted(w['x1'] for w in nums)
+    cols = []
+    for e in edges:
+        if cols and e - cols[-1][-1] < 12: cols[-1].append(e)
+        else: cols.append([e])
+    cols = [sum(c) / len(c) for c in cols]
+    near = lambda x: min(range(len(cols)), key=lambda j: abs(cols[j] - x))
+    htok = sorted([w for w in region if h['top'] - 12 < w['top'] < first_v - 4 and w['x0'] >= thr - 15 and w['text'] not in ('Kennzahlen', 'Einheit')], key=lambda w: (w['x0'] + w['x1']) / 2)
+    yrs = [w['text'] for w in htok if re.match(r'^\(?\d{4}\)?$', w['text'])]
+    pre = [w['text'] for w in htok if not re.match(r'^\(?\d{4}\)?$', w['text'])]
+    labels = [p + ' ' + y for p, y in zip(pre, yrs)] if len(pre) == len(yrs) else []
+    if len(labels) == len(cols): head = labels
+    else:
+        head = [''] * len(cols)
+        for w in htok:
+            j = near(w['x1']); head[j] = (head[j] + ' ' + w['text']).strip()
+    rows = {t: {'label': [], 'unit': [], 'vals': [''] * len(cols)} for t in lines}
+    nearline = lambda t: min(lines, key=lambda l: abs(l - t))
+    for w in region:
+        if w['top'] <= first_v - 4 and w['top'] < h['top'] + 8: continue
+        if w['top'] < first_v - 14: continue
+        l = nearline(w['top'])
+        if abs(l - w['top']) > 12: continue
+        if w['x1'] < ein['x0'] - 2: rows[l]['label'].append(w)
+        elif not isnum(w) and w['x0'] < thr: rows[l]['unit'].append(w['text'])
+        else:
+            j = near(w['x1']); rows[l]['vals'][j] = (rows[l]['vals'][j] + ' ' + w['text']).strip()
+    md = ['| Kennzahlen | Einheit | ' + ' | '.join(head) + ' |', '|' + '---|' * (len(cols) + 2)]
+    for t in lines:
+        r = rows[t]
+        lab = ' '.join(w['text'] for w in sorted(r['label'], key=lambda w: (round(w['top']), w['x0'])))
+        md.append('| ' + ' | '.join([lab, ' '.join(r['unit'])] + r['vals']).replace('\n', ' ') + ' |')
+    return '\n'.join(md)
+
+kz_recs = collections.defaultdict(list); kz_done = set()
+for r in out:
+    if r['dokument'] == 'Plan' and r['abschnitt'] == 'Kennzahlen': kz_recs[r['seite']].append(r)
+with pdfplumber.open(P1) as doc:
+    for s_ in sorted(kz_recs):
+        recs = kz_recs[s_]
+        for i, md in enumerate(kz_tables(doc.pages[s_ - 1])):
+            c = recs[min(i, len(recs) - 1)]
+            rec('Plan', PDF, s_, 'Produkt', 'Tabelle', 'Kennzahlen', md, th=c['th'], budget=c['budget'], pnr=c['produkt_nr'], pname=c['produkt_name'])
+            kz_done.add(s_)
+            ntab[('Plan', 'Produkt')] += 1
+
+# Kennzahlen-Textzeilen, deren Tabelle erfasst ist, entfallen (keine Doppelerfassung, SCHEMA_EINHEITLICH)
+out[:] = [r for r in out if not (r['abschnitt'] == 'Kennzahlen' and r['dokument'] == 'Plan' and r['seite'] in kz_done)]
 
 # Abbildungen (Seitenrender gesichtet; Werte aus Beschriftung/Datentabelle bzw. abgelesen)
 ABB = [

@@ -12,12 +12,12 @@ Texte **wörtlich** aus dem PDF (pdfplumber, seitenweise), keine Zusammenfassung
 **`seite` = PDF-Seite** (1-basiert). In Teil I ist das gleich der gedruckten Seite. In Teil II gilt: gedruckte Seite = PDF-Seite − 98
 (Beispiel: Produkt 01-11111, PDF S. 253 = gedruckt S. 155).
 
-## Umfang (1.194 Zeilen: 1.046 Textabschnitte + 148 Tabellen/Abbildungen)
+## Umfang (1.193 Zeilen: 998 Textabschnitte + 195 Tabellen/Abbildungen)
 | dokument | ebene | Zeilen | Inhalt |
 |---|---|---|---|
 | Plan | Vorbericht | 91 | Überblick, Satzung, Budgetierungsrichtlinie, Abkürzungen (abschnitt `Sonstiges`), Vorbericht I–IV mit Teilbudgets 1–9 und darin genannten Produkten (`th`/`budget`/`produkt_nr` gesetzt) |
 | Plan | Teilhaushalt | 17 | Budget-Einleitungsseiten 1–10 (Produktgruppen und Produkte je Budget, Budgeteinheiten) |
-| Plan | Produkt | 878 | 133 Produkte: Produktverantwortung/Personaleinsatz (`Personal`), Produktbeschreibung, Auftragsgrundlage, Rechtsbindungsgrad, Zielgruppe (`Sonstiges`), Ziele, Erläuterungen, Kennzahlen-Tabellen |
+| Plan | Produkt | 878 | 133 Produkte: Produktverantwortung/Personaleinsatz (`Personal`), Produktbeschreibung, Auftragsgrundlage, Rechtsbindungsgrad, Zielgruppe (`Sonstiges`), Ziele, Erläuterungen; Kennzahlen als 48 Tabellen (siehe unten) |
 | Nachtrag | Vorbericht | 43 | Vorbericht zum 1. NT mit Teilbudgets 1–10 und Unterbudgets (z. B. „02-1 Personalamt“ → `budget` `02-1`, `amt` `Personalamt`) |
 | Nachtrag | Teilhaushalt | 17 | Budget-Einleitungsseiten 1–10 |
 
@@ -30,16 +30,19 @@ Mehrseitige Abschnitte: eine Zeile je Seite, Folgeseiten mit Zusatz „(Forts.)�
 ## Tabellen und Abbildungen (Folgeauftrag 16.12.2026, abschnitt `Tabelle` / `Abbildung`)
 | Fundort | Zeilen | Verfahren |
 |---|---|---|
-| Plan Teil I + Vorbericht (PDF S. 4–66) | 43 Tabellen | pdfplumber-Tabellenerkennung → Markdown (Kopf + alle Zeilen wörtlich); `ueberschrift` = Textzeile über der Tabelle; th/budget/produkt aus dem Textabschnitt der Seite |
+| Plan Teil I + Vorbericht (PDF S. 4–66) | 42 Tabellen | pdfplumber-Tabellenerkennung → Markdown (Kopf + alle Zeilen wörtlich); `ueberschrift` = Textzeile über der Tabelle; th/budget/produkt aus dem Textabschnitt der Seite |
 | Plan Anlagen 1–4 zum Vorbericht (S. 67–98, Querformat) | 32 Tabellen | `pdftotext -layout` je Seite als Codeblock (Spalten wie gedruckt), da gedrehte Seiten mit pdfplumber spiegelverkehrt gelesen werden |
 | NT Vorbericht (S. 9–27) | 24 Tabellen | wie Vorbericht Plan |
 | NT Anlagen zum Vorbericht (S. 29–63, Querformat) | 35 Tabellen | wie Anlagen Plan |
 | Bildtabellen (Plan S. 61 UMA-Kennzahlen, NT S. 22 Kennzahlen HzE und Inobhutnahmen) | 3 Tabellen | Seitenrender gesichtet und abgeschrieben, Kennzeichnung „[aus Grafik abgelesen]“ |
 | Grafiken (Plan S. 6, 22, 23, 30, 41, 57–60, 64) | 11 Abbildungen | Seitenrender gesichtet: Titel, Beschriftung, Werte. S. 30 Werte aus der Datentabelle der Grafik (exakt); S. 22 und S. 64 Werte abgelesen (Näherung, gekennzeichnet); übrige Diagramme stellen eine Tabelle derselben Seite dar (Verweis) |
 
-Hinweise zur Nutzung: Bei Tabellen mit unregelmäßigen Rahmen fasst pdfplumber mehrzeilige Zellen zusammen (z. B. NT S. 15: Erträge/Aufwendungen/Zuschuss
-in einer Zelle). Die Werte sind wörtlich, die Spaltenzuordnung ist bei solchen Zellen am Seitentext zu prüfen. Kennzahlen der Produktblätter stehen
-nur als abschnitt `Kennzahlen` (Text): die Tabellenerkennung verschob dort Spalten (21611, S. 351), daher keine zweite Fassung.
+| Kennzahlen der Produktblätter (47 Seiten) | 48 Tabellen | `ebene` Produkt, `abschnitt` Tabelle. Spalten über die rechtsbündige x-Position der Werte, Kopf aus „Ergebnis/Plan“ + Jahr. Prüfung: alle Dezimalwerte jeder Seite identisch mit dem Seitentext. Die bisherigen Textzeilen `Kennzahlen` entfallen (keine Doppelerfassung). |
+
+**Ein Betrag je Zelle** (Vorgabe Koordinator): Mehrzeilige Zellen werden auf eigene Zeilen mit eigener Bezeichnung verteilt, verwaiste
+Einzelwerte (separat erkannte Spalte „Veränderung“) in ihre Zeilen einsortiert, versetzte Leerspalten zusammengelegt. Wo die Bezeichnungen
+nicht eindeutig zu den Beträgen passen, steht die Tabelle als Spaltentext wie gedruckt (`pdftotext -layout`, Ausschnitt der Tabelle) im
+Codeblock (9 Tabellen, u. a. Plan S. 7, 45, 53, 61, 62; NT S. 17, 19, 20, 24). Prüfzählung: 0 Markdown-Zellen mit mehr als einem Betrag.
 Ausgelassen: Ergebnis-/Finanzplan, Teilergebnis- und Teilfinanzpläne (stehen in der DB), Stellenplan Teil II.
 Seit P-Hinweis zu #225: `th` bei Querbudgets (99-x) ist `null`, `budget` bleibt `99-x`.
 

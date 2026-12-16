@@ -29,6 +29,9 @@ JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
          2024: dict(db="haushalt_2024.sqlite", stand="Beschluss", t1="HH2024_KF"),
          # Vorjahre 2020/2021 (Freigabe Christian 16.12.2026): Gesamt- und Budgetebene; 2020 zusätzlich Produkte/Konten,
          # 1. Nachtrag 2020 als Änderungsebene (nachtrag_plaene.csv). Extraktion: scripts/extract_vorjahre.py
+         # Vorjahr 2022 (Freigabe Christian 16.12.2026): Gesamt- und Budgetebene (Teil I enthält keine Produktpläne);
+         # 1. Nachtrag 2022 ändert nur die VE (§ 3) → nachtrag_plaene.csv. Extraktion: scripts/extract_vorjahre.py
+         2022: dict(db="haushalt_2022.sqlite", stand="Beschluss", t1="HH2022_HP"),
          2021: dict(db="haushalt_2021.sqlite", stand="Beschluss", t1="HH2021_T1"),
          2020: dict(db="haushalt_2020.sqlite", stand="Beschluss", t1="HH2020_HP")}
 # Freigabestand je Tabelle und Planjahr; ohne Angabe „nicht freigegeben“. Tabellen, deren Inhalt noch nicht geprüft ist (Hinweis P, 03.12.2026): als Prüfzeile

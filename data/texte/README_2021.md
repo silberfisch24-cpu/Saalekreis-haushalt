@@ -70,11 +70,13 @@ Tabellen im Vorbericht stehen also weiterhin auch als Fließtext im jeweiligen A
 
 Ausgelassen: reine Haushaltszahlentabellen (Gesamt-/Teilergebnis- und Finanzpläne, S. 107–112, 260 ff., Teilpläne im Entwurf), Stellenplan.
 
-Kopfzeilen (Nachbesserung 16.12.): Jede Tabelle hat genau **eine** Kopfzeile. Vorbericht: mehrzeilige Köpfe werden zu einer Zeile
-zusammengeführt, jedes Kopfwort kommt in die Datenspalte, über deren Mitte es steht; Spalten ohne Daten entfallen.
+Kopfzeilen und Spalten (Nachbesserung 16.12.): Jede Tabelle hat genau **eine** Kopfzeile, jede Zelle höchstens **einen** Betrag.
+Vorbericht: Spalten über Wortpositionen. Betragsspalten = rechte Enden der Zeile mit den meisten Beträgen, Beträge werden der Reihe nach
+zugeordnet (auch bei Einzelleerzeichen getrennt; „10,95 %“ und „+ 0,50“ bleiben ein Betrag). Textspalten = Häufungen der Textanfänge.
+Mehrzeilige Köpfe werden zu einer Zeile zusammengeführt. Spalten ohne Daten entfallen, nie gemeinsam belegte Nachbarspalten werden zusammengelegt.
 Anlagen 1–4: fester Kopf je Anlage (aus dem gedruckten Kopf übernommen), Zeilen werden als Bezeichnung | Beträge | Text zerlegt
 (Anlage 3 zusätzlich Produkt und Sachkonto, Anlage 4 SK), Fortsetzungszeilen an die Textspalte angehängt.
-Restschwächen: In einzelnen Vorbericht-Tabellen mit sehr gedrängtem Kopf (z. B. S. 25 „Aufwendungen 2020/2021“) stehen
+Restschwächen: S. 24 Eigenkapital und Bilanzkennzahlen stehen in einem Block mit zwei Rastern (leere Zwischenspalten). In einzelnen Vorbericht-Tabellen mit sehr gedrängtem Kopf (z. B. S. 25 „Aufwendungen 2020/2021“) stehen
 Jahreszahlen noch in der Nachbarspalte. Mehrzeilige Bezeichnungen (Anlage 2, Tiefbau) stehen teils als eigene Zeile über
 der Zeile mit den Beträgen. Abbildung 1, 2 und 6 (S. 34, 36, 39) sind Vektortabellen und als `Tabelle` erfasst.
 Nicht angesehen: Kreisdiagramm Aufwendungen S. 26 (Werte stehen in der Tabelle „Aufwendungen“ S. 25).

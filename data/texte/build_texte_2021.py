@@ -166,59 +166,89 @@ def md(rows):
     return '\n'.join(out)
 GAP=re.compile(r'\S {2,}\S')
 def cells(l): return re.split(r' {2,}',l.strip())
+AMT_T=re.compile(r'-?\d{1,3}(?:\.\d{3})*(?:,\d+)?%?|-?\d+,\d+%?|-')
+def tokens(l):
+    """Wortgruppen mit Position. Trennung an >= 2 Leerzeichen; Gruppen aus lauter Beträgen werden
+    zusätzlich an Einzelleerzeichen getrennt (ein Betrag je Zelle)."""
+    out=[]
+    for m in re.finditer(r'\S+(?: \S+)*',l):
+        parts=[]
+        for x in re.finditer(r'\S+',m.group()):   # „10,95 %“ und „+ 0,50“ bleiben ein Betrag
+            st,t=x.start()+m.start(),x.group()
+            if parts and (t=='%' and re.search(r'\d$',parts[-1][1]) or parts[-1][1] in ('+','-') and re.match(r'\d',t)):
+                parts[-1]=(parts[-1][0],parts[-1][1]+' '+t); continue
+            parts.append((st,t))
+        if all(AMT_T.fullmatch(t.replace('+ ','').replace('- ','-').replace(' %','%')) for _,t in parts) and any(re.search(r'\d',t) for _,t in parts):
+            out+=[(st,st+len(t),t,True) for st,t in parts]
+        else:
+            out.append((m.start(),m.end(),m.group(),False))
+    return out
 def grid(lines):
+    """Spalten über Wortpositionen: Betragsspalten = Häufungen der rechten Zahlenenden,
+    Textspalten = Häufungen der linken Textanfänge; Kopfzeilen werden zu einer Zeile zusammengeführt."""
     lines=[l.rstrip() for l in lines if l.strip()]
     if not lines: return []
-    def istdaten(l):   # Datenzeile: mind. 2 Beträge/Zahlen, die keine Jahreszahlen sind
-        z=[t for t in re.findall(r'(?<![\w.,-])-?\d{1,3}(?:\.\d{3})*(?:,\d+)?%?(?![\w.,])|(?<![\w.,-])-?\d+,\d+',l)
-           if not re.fullmatch(r'(19|20)\d\d',t)]
-        return len(z)>=2 and len(GAP.findall(l))>=1
-    dat=[k for k,l in enumerate(lines) if istdaten(l)]
-    if not dat: return [cells(l) for l in lines]
-    pos=[k for k,l in enumerate(lines) if re.match(r'\s*\d{1,2}\s{2,}[A-Za-zÄÖÜäöü]',l)]   # Zeilen mit Positionsnummer
-    if pos and pos[0]<dat[0]: dat=[pos[0]]+dat
-    kopfz=lines[:dat[0]]   # Kopfzeilen: werden unten nach Position den Datenspalten zugeordnet
-    lines=lines[dat[0]:]
-    D=[l for l in lines if istdaten(l) and len(GAP.findall(l))>=2] or [l for l in lines if istdaten(l)]
-    W=max(len(l) for l in lines); ind=min(len(l)-len(l.lstrip()) for l in lines)
-    sp=[sum(1 for l in D if i>=len(l) or l[i]==' ')>=len(D)*0.9 for i in range(W)]
-    cuts=[];i=ind
-    while i<W:
-        if sp[i]:
-            j=i
-            while j<W and sp[j]: j+=1
-            if j-i>=2 and j<W: cuts.append(j)
-            i=j
-        else: i+=1
-    bounds=[ind]+cuts+[W+1]
-    def zeile(l):
-        if l in D: return [l[a:b].strip() for a,b in zip(bounds,bounds[1:])]
-        c=[]
-        for x in cells(l):   # Zeile ohne klare Spalten: Zahlenfolgen mit Einzelabstand trennen
-            t=x.split(' ')
-            c+=t if len(t)>1 and all(re.fullmatch(r'-?[\d.]+(,\d+)?%?',y) for y in t) else [x]
-        return c
-    # Mehrzeiliger Kopf -> eine Kopfzeile: jedes Kopfwort (Trennung >= 2 Leerzeichen) kommt in die Datenspalte,
-    # in die seine Mitte fällt; Teile aus mehreren Kopfzeilen werden je Spalte von oben nach unten verbunden.
+    T=[tokens(l) for l in lines]
+    isdat=[sum(1 for t in tk if t[3] and not re.fullmatch(r'(19|20)\d\d',t[2]))>=2 or
+           (sum(1 for t in tk if t[3])>=1 and len(tk)>=2 and any(not t[3] for t in tk)) for tk in T]
+    if not any(isdat): return [cells(l) for l in lines]
+    d0=isdat.index(True)
+    pos=[k for k,l in enumerate(lines) if re.match(r'\s*\d{1,2}\s{2,}[A-Za-zÄÖÜäöü]',l)]
+    if pos and pos[0]<d0: d0=pos[0]
+    def cluster(xs,tol):
+        xs=sorted(xs); cl=[]
+        for x in xs:
+            if cl and x-cl[-1][-1]<=tol: cl[-1].append(x)
+            else: cl.append([x])
+        return [sum(c)/len(c) for c in cl if len(c)>=1]
+    data=[T[k] for k in range(d0,len(T))]
+    # Betragsspalten: rechte Enden der Zeile mit den meisten Beträgen (Vorlagezeile)
+    vorl=max(data,key=lambda tk:sum(1 for t in tk if t[3]))
+    num=[t[1] for t in vorl if t[3]]
+    txt=cluster([t[0] for tk in data for t in tk if not t[3]],8)
+    cols=sorted([('n',x) for x in num]+[('t',x) for x in txt],key=lambda c:c[1])
+    def col_of(t):
+        if t[3]: cand=[(abs(t[1]-x),i) for i,(k,x) in enumerate(cols) if k=='n']
+        else: cand=[(abs(t[0]-x),i) for i,(k,x) in enumerate(cols) if k=='t']
+        return min(cand)[1] if cand else 0
+    n=len(cols); rows=[]
+    ncol=[i for i,(k,x) in enumerate(cols) if k=='n']
+    for tk in data:
+        r=['']*n; last=-1
+        amts=[t for t in tk if t[3]]
+        for j,t in enumerate(tk):
+            if t[3]:   # Beträge der Reihe nach: nächste freie Betragsspalte rechts der vorigen, Platz für die übrigen lassen
+                rest=len([u for u in amts if u[0]>t[0]])
+                cand=[i for i in ncol if i>last][:max(1,len([i for i in ncol if i>last])-rest)]
+                c=min(cand,key=lambda i:abs(t[1]-cols[i][1])) if cand else col_of(t)
+                last=c
+            else: c=col_of(t)
+            r[c]=(r[c]+' '+t[2]).strip()
+        rows.append(r)
     kopf=[]
-    if kopfz:
-        k=['']*(len(bounds)-1)
-        for l in kopfz:
-            for m in re.finditer(r'\S+(?: \S+)*',l):
-                mid=(m.start()+m.end())/2
-                c=max([x for x in range(len(bounds)-1) if bounds[x]<=mid] or [0])
-                k[c]=(k[c]+' '+m.group()).strip()
+    if d0>0:
+        k=['']*n
+        for tk in T[:d0]:
+            for t in tk:   # Kopfwort in die Spalte, deren Position seiner Mitte bzw. seinem Ende am nächsten liegt
+                mid=(t[0]+t[1])/2
+                c=min(range(n),key=lambda i:abs((t[1] if cols[i][0]=='n' else t[0])-cols[i][1]) if cols[i][0]=='n' or t[0]<=cols[i][1]+4 else abs(mid-cols[i][1]))
+                k[c]=(k[c]+' '+t[2]).strip()
         kopf=[k]
-    rows=[zeile(l) for l in lines]
-    n=len(bounds)-1
-    leer=[c for c in range(n) if all(c>=len(r) or not r[c] for r in rows)]
-    if kopf and leer:   # Spalte ohne Daten: Kopftext an die rechte Nachbarspalte geben
-        k=kopf[0]
-        for c in reversed(leer):
-            if c+1<n and k[c]: k[c+1]=(k[c]+' '+k[c+1]).strip()
+    # benachbarte Spalten gleicher Art, die nie in derselben Zeile belegt sind, zusammenlegen (verschobene Spalten)
+    c=0
+    while c+1<n:
+        if cols[c][0]==cols[c+1][0] and not any(r[c] and r[c+1] for r in rows):
+            for r in rows: r[c]=r[c] or r[c+1]; del r[c+1]
+            if kopf: kopf[0][c]=(kopf[0][c]+' '+kopf[0][c+1]).strip(); del kopf[0][c+1]
+            del cols[c+1]; n-=1
+        else: c+=1
+    leer=[c for c in range(n) if all(not r[c] for r in rows)]
+    if leer:
+        if kopf:
+            for c in reversed(leer):
+                if c+1<n and kopf[0][c]: kopf[0][c+1]=(kopf[0][c]+' '+kopf[0][c+1]).strip()
         keep=[c for c in range(n) if c not in leer]
-        kopf=[[k[c] for c in keep]]
-        rows=[[r[c] for c in keep if c<len(r)] if len(r)==n else r for r in rows]
+        kopf=[[k[c] for c in keep] for k in kopf]; rows=[[r[c] for c in keep] for r in rows]
     return kopf+rows
 vb=[o for o in out if o['ebene']=='Vorbericht']
 def kontext(pno):

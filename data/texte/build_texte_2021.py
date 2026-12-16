@@ -271,7 +271,11 @@ for pno in range(21,75):
             while h-1>=0 and i-h<6:
                 b=h-1
                 while b>=0 and not ls[b].strip() and b>h-3: b-=1
-                if b>=0 and ls[b].strip() and (GAP.search(ls[b]) or len(ls[b].strip())<45) and not re.fullmatch(r'\s*\d{1,3}\s*',ls[b]): h=b
+                zahl=lambda x: re.fullmatch(r'\s*\d{1,3}(\.\d{3})+\s*|\s*\d\s*',x)
+                ueber=next((ls[x] for x in range(b-1,max(b-4,-1),-1) if ls[x].strip()),'')
+                achse=zahl(ls[b]) or (re.fullmatch(r'\s*((Ist |Plan )?(19|20)\d\d\s*)+',ls[b]) and zahl(ueber))   # Achsenbeschriftung einer Grafik
+                if achse: break   # Achsenbeschriftung einer Grafik darüber: Kopf endet hier
+                if b>=0 and ls[b].strip() and not achse and (GAP.search(ls[b]) or len(ls[b].strip())<45) and not re.fullmatch(r'\s*\d{1,3}\s*',ls[b]): h=b
                 else: break
             cap=None
             for b in range(h-1,-1,-1):
@@ -325,7 +329,7 @@ for pno in range(75,107):
             rows.append([l.strip()]+['']*(len(K)-1))   # Gruppen-/Objektzeile
     rec('Plan',PDF,pno,'Vorbericht','Tabelle',f'{ANL[anl]} ({titel})'[:200],md(rows))
 # --- Kennzahlen-/Grundzahlentabellen der Produkte (Textfassung Entwurf) ---
-NUMT=re.compile(r'^-?[\d.]+(,\d+)?%?$|^-$')
+NUMT=re.compile(r'^-{1,2}[\d.]+(,\d+)?%?$|^[\d.]+(,\d+)?%?$|^-$')
 for o in [x for x in out if x['ebene']=='Produkt' and x['abschnitt']=='Kennzahlen']:
     t=o['text']; ls=[l.strip() for l in t.split('\n') if l.strip()]
     kopf=' '.join(ls)
@@ -344,7 +348,7 @@ for o in [x for x in out if x['ebene']=='Produkt' and x['abschnitt']=='Kennzahle
             lab+=text; continue
         lt=lab+text; lab=[]
         einheit=lt[-1] if lt else ''
-        rows.append([' '.join(lt[:-1]),einheit]+vals)
+        rows.append([' '.join(lt[:-1]),einheit]+[re.sub(r'^--(?=\d)','-',v) for v in vals])   # „--“ = Extraktionsfehler der Textfassung
     if len(rows)>1:
         rec(o['dokument'],TXT,o['seite'],'Produkt','Tabelle',o['ueberschrift'],md(rows),th=o['th'],budget=o['budget'],pnr=o['produkt_nr'],pname=o['produkt_name'])
 # --- Bild-Tabellen und Grafiken, vom Seitenrender abgelesen ---

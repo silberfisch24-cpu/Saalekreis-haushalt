@@ -155,6 +155,81 @@ def titel_ueber(pg,top):
     return u
 def oben_text(pg,top):
     return pg.crop((0,max(0,top-60),pg.width,top)).extract_text() or ''
+# Anlage 1/2: zeilengenaue Tabellen aus Wortpositionen
+NUM=re.compile(r'^\(?-?[\d.]+,\d+\)?$')
+def zeilen_tabelle(pg,t,tol=8.0,block=False):
+    """Tabelle zeilengenau aus Wortpositionen: Spalten aus den Zellgrenzen von find_tables,
+    jede Druckzeile mit Zahlenwerten = eine Tabellenzeile; reine Textzeilen (umbrochene
+    Bezeichnungen) werden der nächstgelegenen Zahlenzeile (Abstand < tol pt) zugeschlagen."""
+    rows=[r for r in t.rows]
+    best=max(rows,key=lambda r:sum(1 for c in r.cells if c))
+    xs=sorted({round(c[0],1) for c in best.cells if c}|{round(c[2],1) for c in best.cells if c})
+    x0,top,x1,bot=t.bbox
+    words=[w for w in pg.extract_words(keep_blank_chars=False,use_text_flow=False) if w['x0']>=x0-1 and w['x1']<=x1+1 and w['top']>=top-1 and w['bottom']<=bot+1]
+    # zusammengeklebte Wörter trennen (z. B. "0,02021-2023:" = Wert 0,0 + Maßnahmentext)
+    neu=[]
+    for w in words:
+        m=re.match(r'^(-?[\d.]*\d,\d)(\d{4}\S*|\d\.\S*|[^\d,.)\s]\S*)$',w['text'])
+        if m:
+            k=len(m[1])/len(w['text']); xm=w['x0']+(w['x1']-w['x0'])*k
+            neu.append(dict(w,text=m[1],x1=xm)); neu.append(dict(w,text=m[2],x0=xm+0.5))
+        else: neu.append(w)
+    words=neu
+    def col(w):
+        xc=(w['x0']+w['x1'])/2
+        for i in range(len(xs)-1):
+            if xs[i]<=xc<xs[i+1]: return i
+        return len(xs)-2
+    words.sort(key=lambda w:(round(w['top']),w['x0']))
+    lines=[]
+    for w in words:
+        yc=(w['top']+w['bottom'])/2
+        if lines and abs(lines[-1]['y']-yc)<=2.5: lines[-1]['w'].append(w)
+        else: lines.append({'y':yc,'w':[w]})
+    ncol=len(xs)-1
+    def zellen(ws):
+        c=[[] for _ in range(ncol)]
+        for w in sorted(ws,key=lambda w:w['x0']): c[col(w)].append(w['text'])
+        return c
+    zahl=[0]*ncol; alle=[0]*ncol
+    for w in words:
+        alle[col(w)]+=1; zahl[col(w)]+=bool(NUM.match(w['text']) or w['text'] in ('VE',))
+    wert={i for i in range(ncol) if alle[i] and zahl[i]/alle[i]>0.5}
+    for l in lines:
+        l['c']=zellen(l['w']); l['anker']=any(NUM.match(w['text']) for w in l['w'] if col(w) in wert)
+    if block:
+        # Tiefbau-Erhaltung (S. 95-96): ein Projekt = Block ab Projektnummer in Spalte 1,
+        # Werte stehen unten im Block -> ganzer Block = eine Tabellenzeile
+        L=sorted(lines,key=lambda l:l['y'])
+        starts=[l['y'] for l in L if l['c'][0] or any('Summe' in x for c in l['c'] for x in c)]
+        if not starts or starts[0]>L[0]['y']+5.5: starts=[L[0]['y']]+starts
+        bl=[[] for _ in starts]
+        k_prev=0
+        for l in L:
+            k=max(i for i,y in enumerate(starts) if y<=l['y']+5.5)
+            erster=next((' '.join(c) for c in l['c'] if c),'')
+            if not l['c'][0] and erster[:1].islower(): k=k_prev   # Zeilenumbruch-Fortsetzung
+            bl[k].append(l); k_prev=k
+        bl=[g for g in bl if g]
+        return [[' '.join(' '.join(l['c'][i]) for l in g if l['c'][i]).strip() for i in range(ncol)] for g in bl]
+    anker=[l for l in lines if l['anker']]
+    gruppen={id(a):[a] for a in anker}; frei=[]
+    for l in lines:
+        if l['anker']: continue
+        a=min(anker,key=lambda a:abs(a['y']-l['y'])) if anker else None
+        unten=[x for x in anker if 0<x['y']-l['y']<14]
+        if any(' '.join(c).endswith('-') for c in l['c']) and unten: gruppen[id(unten[0])].append(l)
+        elif a is not None and abs(a['y']-l['y'])<tol: gruppen[id(a)].append(l)
+        else: frei.append(l)
+    out=[]
+    for a in anker:
+        g=sorted(gruppen[id(a)],key=lambda l:l['y'])
+        cells=[' '.join(' '.join(l['c'][i]) for l in g if l['c'][i]).strip() for i in range(ncol)]
+        out.append((a['y'],cells))
+    for l in frei: out.append((l['y'],[' '.join(x) for x in l['c']]))
+    out.sort(key=lambda r:r[0])
+    return [r for _,r in out]
+
 ABB_TITEL={(35,1):'Abbildung 1 – Planstellen und Stellen 2022 gesamt',
            (38,0):'Abbildung 4 - altersbedingte Personalabgänge (Datentabelle der Grafik)',
            (37,0):'Abbildung 2 – Veränderung der befristeten Stellen und Projektstellen (Stand 27.07.2021)'}
@@ -173,7 +248,7 @@ for name,dok,seiten in ((PLAN,'Plan',list(range(21,77))+list(range(77,108))),(NT
                 tabs.append((dok,name,p,None,ANLAGE[3]+' (Textlayout, zeilenweise)','\n'.join(L),''))
                 continue
             for j,t in enumerate(found):
-                txt=md_tabelle(t.extract())
+                txt=md_tabelle(zeilen_tabelle(pg,t,block=p in (95,96)) if (dok=='Plan' and (21<=p<=102)) or dok=='Nachtrag' else t.extract())
                 if not txt: continue
                 if dok=='Plan' and p>=77: u=ANLAGE[anlage(p)]; ob=''
                 else:

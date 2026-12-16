@@ -1,0 +1,181 @@
+seite,zeile_nr,spalte,jahr,art,verfahren,ocr_text,betrag_eur,status,pruefung,vergleich
+107,1,1,2021,Ergebnis,OCR,"6.751.461,60",6751461.6,Lücke (ungeprüft),,
+107,1,2,2022,Ansatz,OCR,6.730.000,6730000.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",6730000.0
+107,1,3,2023,Ansatz,OCR,4.682.000,4682000.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",4682000.0
+107,1,4,2024,Finanzplanung,OCR,4.682.000,4682000.0,geprüft,Zeilenidentität,
+107,1,5,2025,Finanzplanung,OCR,4.682.000,4682000.0,geprüft,Zeilenidentität,
+107,1,6,2026,Finanzplanung,OCR,4.682.000,4682000.0,geprüft,Zeilenidentität,
+107,2,1,2021,Ergebnis,OCR,"268.891.693,18",268891693.18,Lücke (ungeprüft),,
+107,2,2,2022,Ansatz,OCR,279.153.900,279153900.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",279153900.0
+107,2,3,2023,Ansatz,OCR,296.057.700,296057700.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",296057700.0
+107,2,4,2024,Finanzplanung,OCR,303.287.700,303287700.0,geprüft,Zeilenidentität,
+107,2,5,2025,Finanzplanung,OCR,300.449.400,300449400.0,geprüft,Zeilenidentität,
+107,2,6,2026,Finanzplanung,OCR,304.776.500,304776500.0,geprüft,Zeilenidentität,
+107,3,1,2021,Ergebnis,OCR,"2.553.812,68",2553812.68,Lücke (ungeprüft),,
+107,3,2,2022,Ansatz,OCR,2.568.300,2568300.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",2568300.0
+107,3,3,2023,Ansatz,OCR,4.998.100,4998100.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",4998100.0
+107,3,4,2024,Finanzplanung,OCR,4.998.100,4998100.0,geprüft,Zeilenidentität,
+107,3,5,2025,Finanzplanung,OCR,4.998.100,4998100.0,geprüft,Zeilenidentität,
+107,3,6,2026,Finanzplanung,OCR,4.998.100,4998100.0,geprüft,Zeilenidentität,
+107,4,1,2021,Ergebnis,OCR,"19.962.833,18",19962833.18,Lücke (ungeprüft),,
+107,4,2,2022,Ansatz,OCR,20.023.600,20023600.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",20023600.0
+107,4,3,2023,Ansatz,OCR,20.289.600,20289600.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",20289600.0
+107,4,4,2024,Finanzplanung,OCR,20.313.600,20313600.0,geprüft,Zeilenidentität,
+107,4,5,2025,Finanzplanung,OCR,21.315.900,21315900.0,geprüft,Zeilenidentität,
+107,4,6,2026,Finanzplanung,OCR,21.329.100,21329100.0,geprüft,Zeilenidentität,
+107,5,1,2021,Ergebnis,OCR,"54.595.186,90",54595186.9,Lücke (ungeprüft),,
+107,5,2,2022,Ansatz,OCR,52.463.300,52463300.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",52463300.0
+107,5,3,2023,Ansatz,OCR,62.407.000,62407000.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",62407000.0
+107,5,4,2024,Finanzplanung,OCR,62.692.100,62692100.0,geprüft,Zeilenidentität,
+107,5,5,2025,Finanzplanung,OCR,62.827.900,62827900.0,geprüft,Zeilenidentität,
+107,5,6,2026,Finanzplanung,OCR,62.621.700,62621700.0,geprüft,Zeilenidentität,
+107,6,1,2021,Ergebnis,OCR,,,Lücke (nicht erkannt),,
+107,6,2,2022,Ansatz,OCR,320.000,320000.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",320000.0
+107,6,3,2023,Ansatz,OCR,323.100,323100.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",323100.0
+107,6,4,2024,Finanzplanung,OCR,323.000,323000.0,geprüft,Zeilenidentität,
+107,6,5,2025,Finanzplanung,OCR,322.600,322600.0,geprüft,Zeilenidentität,
+107,6,6,2026,Finanzplanung,OCR,322.600,322600.0,geprüft,Zeilenidentität,
+107,7,1,2021,Ergebnis,OCR,"441.228,49",441228.49,Lücke (ungeprüft),,
+107,7,2,2022,Ansatz,OCR,129.900,129900.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",129900.0
+107,7,3,2023,Ansatz,OCR,351.600,351600.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",351600.0
+107,7,4,2024,Finanzplanung,OCR,173.800,173800.0,geprüft,Zeilenidentität,
+107,7,5,2025,Finanzplanung,OCR,129.200,129200.0,geprüft,Zeilenidentität,
+107,7,6,2026,Finanzplanung,OCR,129.000,129000.0,geprüft,Zeilenidentität,
+107,8,1,2021,Ergebnis,OCR,"353.519.754,00",353519754.0,geprüft,Zeilenidentität,
+107,8,2,2022,Ansatz,OCR,361.389.000,361389000.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",361389000.0
+107,8,3,2023,Ansatz,OCR,389.109.100,389109100.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",389109100.0
+107,8,4,2024,Finanzplanung,OCR,396.470.300,396470300.0,geprüft,Zeilenidentität,
+107,8,5,2025,Finanzplanung,OCR,394.725.100,394725100.0,geprüft,Zeilenidentität,
+107,8,6,2026,Finanzplanung,OCR,398.859.000,398859000.0,geprüft,Zeilenidentität,
+107,9,1,2021,Ergebnis,OCR,"57.556.434,73",57556434.73,geprüft,Zeilenidentität,
+107,9,2,2022,Ansatz,OCR,64.068.000,64068000.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",64068000.0
+107,9,3,2023,Ansatz,OCR,66.672.300,66672300.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",66672300.0
+107,9,4,2024,Finanzplanung,OCR,67.810.700,67810700.0,geprüft,Zeilenidentität,
+107,9,5,2025,Finanzplanung,OCR,69.146.100,69146100.0,Lücke (ungeprüft),,
+107,9,6,2026,Finanzplanung,OCR,70.460.700,70460700.0,geprüft,Zeilenidentität,
+107,10,1,2021,Ergebnis,Abschrift Bild,"0,00",0.0,geprüft,Zeilenidentität,
+107,10,2,2022,Ansatz,Abschrift Bild,0,0.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",0.0
+107,10,3,2023,Ansatz,Abschrift Bild,0,0.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",0.0
+107,10,4,2024,Finanzplanung,Abschrift Bild,0,0.0,geprüft,Zeilenidentität,
+107,10,5,2025,Finanzplanung,Abschrift Bild,0,0.0,Lücke (ungeprüft),,
+107,10,6,2026,Finanzplanung,Abschrift Bild,0,0.0,geprüft,Zeilenidentität,
+107,11,1,2021,Ergebnis,OCR,"34.510.281,36",34510281.36,geprüft,Zeilenidentität,
+107,11,2,2022,Ansatz,OCR,35.252.400,35252400.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",35252400.0
+107,11,3,2023,Ansatz,OCR,42.463.100,42463100.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",42463100.0
+107,11,4,2024,Finanzplanung,OCR,43.759.800,43759800.0,geprüft,Zeilenidentität,
+107,11,5,2025,Finanzplanung,OCR,43.378.600,43378600.0,Lücke (ungeprüft),,
+107,11,6,2026,Finanzplanung,OCR,42.667.600,42667600.0,geprüft,Zeilenidentität,
+107,12,1,2021,Ergebnis,OCR,"137.884.947,26",137884947.26,geprüft,Zeilenidentität,
+107,12,2,2022,Ansatz,OCR,145.039.100,145039100.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",145039100.0
+107,12,3,2023,Ansatz,OCR,159.696.700,159696700.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",159696700.0
+107,12,4,2024,Finanzplanung,OCR,159.959.800,159959800.0,geprüft,Zeilenidentität,
+107,12,5,2025,Finanzplanung,OCR,162.482.100,162482100.0,Lücke (ungeprüft),,
+107,12,6,2026,Finanzplanung,OCR,165.831.500,165831500.0,geprüft,Zeilenidentität,
+107,13,1,2021,Ergebnis,OCR,"114.923.400,58",114923400.58,geprüft,Zeilenidentität,
+107,13,2,2022,Ansatz,OCR,116.625.200,116625200.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",116625200.0
+107,13,3,2023,Ansatz,OCR,131.205.000,131205000.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",131205000.0
+107,13,4,2024,Finanzplanung,OCR,130.128.200,130128200.0,geprüft,Zeilenidentität,
+107,13,5,2025,Finanzplanung,OCR,129.187.900,129187900.0,Lücke (ungeprüft),,
+107,13,6,2026,Finanzplanung,OCR,128.546.300,128546300.0,geprüft,Zeilenidentität,
+107,14,1,2021,Ergebnis,OCR,"490.514,01",490514.01,geprüft,Zeilenidentität,
+107,14,2,2022,Ansatz,OCR,480.000,480000.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",480000.0
+107,14,3,2023,Ansatz,OCR,570.000,570000.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",570000.0
+107,14,4,2024,Finanzplanung,OCR,620.000,620000.0,geprüft,Zeilenidentität,
+107,14,5,2025,Finanzplanung,OCR,200.000,200000.0,Lücke (ungeprüft),,
+107,14,6,2026,Finanzplanung,OCR,1.260.000,1260000.0,geprüft,Zeilenidentität,
+107,15,1,2021,Ergebnis,OCR,"345.365.577,94",345365577.94,geprüft,Zeilenidentität,
+107,15,2,2022,Ansatz,OCR,361.464.700,361464700.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",361464700.0
+107,15,3,2023,Ansatz,OCR,400.607.100,400607100.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",400607100.0
+107,15,4,2024,Finanzplanung,OCR,402.278.500,402278500.0,geprüft,Zeilenidentität,
+107,15,5,2025,Finanzplanung,OCR,405.094.700,405094700.0,geprüft,Zeilenidentität,
+107,15,6,2026,Finanzplanung,OCR,408.766.100,408766100.0,geprüft,Zeilenidentität,
+107,16,1,2021,Ergebnis,OCR,"8.154.176,06",8154176.06,geprüft,Zeilenidentität,
+107,16,2,2022,Ansatz,OCR,-75.700,-75700.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",-75700.0
+107,16,3,2023,Ansatz,OCR,-11.498.000,-11498000.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",-11498000.0
+107,16,4,2024,Finanzplanung,OCR,-5.808.200,-5808200.0,geprüft,Zeilenidentität,
+107,16,5,2025,Finanzplanung,OCR,-10.369.600,-10369600.0,geprüft,Zeilenidentität,
+107,16,6,2026,Finanzplanung,OCR,-9.907.100,-9907100.0,geprüft,Zeilenidentität,
+107,17,1,2021,Ergebnis,OCR,"10.358.246,58",10358246.58,geprüft,Zeilenidentität,
+107,17,2,2022,Ansatz,OCR,14.754.500,14754500.0,geprüft,"HH 2022, Spalte Ansatz 2022",14754500.0
+107,17,3,2023,Ansatz,OCR,7.135.200,7135200.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023",7135200.0
+107,17,4,2024,Finanzplanung,OCR,13.162.500,13162500.0,Lücke (ungeprüft),,
+107,17,5,2025,Finanzplanung,OCR,9.851.700,9851700.0,Lücke (ungeprüft),,
+107,17,6,2026,Finanzplanung,OCR,9.009.800,9009800.0,Lücke (ungeprüft),,
+107,18,1,2021,Ergebnis,OCR,865.916.09,865916.09,geprüft,Zeilenidentität,
+107,18,2,2022,Ansatz,OCR,,,Lücke (nicht erkannt),,0.0
+107,18,3,2023,Ansatz,OCR,,,Lücke (nicht erkannt),,0.0
+107,18,4,2024,Finanzplanung,OCR,,,Lücke (nicht erkannt),,
+107,18,5,2025,Finanzplanung,OCR,,,Lücke (nicht erkannt),,
+107,18,6,2026,Finanzplanung,OCR,,,Lücke (nicht erkannt),,
+107,19,1,2021,Ergebnis,OCR,"11.224.162,67",11224162.67,geprüft,Zeilenidentität,
+107,19,2,2022,Ansatz,OCR,14.754.500,14754500.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",14754500.0
+107,19,3,2023,Ansatz,OCR,7.135.200,7135200.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023",7135200.0
+107,19,4,2024,Finanzplanung,OCR,,,Lücke (nicht erkannt),,
+107,19,5,2025,Finanzplanung,OCR,9.851.700,9851700.0,geprüft,Zeilenidentität,
+107,19,6,2026,Finanzplanung,OCR,9.009.800,9009800.0,geprüft,Zeilenidentität,
+107,20,1,2021,Ergebnis,OCR,"19.941.254,90",19941254.9,geprüft,Zeilenidentität,
+107,20,2,2022,Ansatz,OCR,21.517.700,21517700.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",21517700.0
+107,20,3,2023,Ansatz,OCR,14.810.300,14810300.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",14810300.0
+107,20,4,2024,Finanzplanung,OCR,22.735.900,22735900.0,geprüft,Zeilenidentität,
+107,20,5,2025,Finanzplanung,OCR,16.715.400,16715400.0,geprüft,Zeilenidentität,
+107,20,6,2026,Finanzplanung,OCR,14.882.100,14882100.0,geprüft,Zeilenidentität,
+107,21,1,2021,Ergebnis,OCR,"136.664,42",136664.42,geprüft,Zeilenidentität,
+107,21,2,2022,Ansatz,OCR,158.100,158100.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",158100.0
+107,21,3,2023,Ansatz,OCR,170.200,170200.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",170200.0
+107,21,4,2024,Finanzplanung,OCR,397.100,397100.0,geprüft,Zeilenidentität,
+107,21,5,2025,Finanzplanung,OCR,130.600,130600.0,geprüft,Zeilenidentität,
+107,21,6,2026,Finanzplanung,OCR,84.000,84000.0,geprüft,Zeilenidentität,
+107,22,1,2021,Ergebnis,OCR,"20.077.919,32",20077919.32,geprüft,Zeilenidentität,
+107,22,2,2022,Ansatz,OCR,21.675.800,21675800.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",21675800.0
+107,22,3,2023,Ansatz,OCR,14.980.500,14980500.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",14980500.0
+107,22,4,2024,Finanzplanung,OCR,23.133.000,23133000.0,geprüft,Zeilenidentität,
+107,22,5,2025,Finanzplanung,OCR,16.846.000,16846000.0,geprüft,Zeilenidentität,
+107,22,6,2026,Finanzplanung,OCR,14.966.100,14966100.0,geprüft,Zeilenidentität,
+107,23,1,2021,Ergebnis,OCR,"-8.853.756,65",-8853756.65,geprüft,Zeilenidentität,
+107,23,2,2022,Ansatz,OCR,-6.921.300,-6921300.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",-6921300.0
+107,23,3,2023,Ansatz,OCR,7.845.300,7845300.0,Lücke (ungeprüft),,-7845300.0
+107,23,4,2024,Finanzplanung,OCR,-9.970.500,-9970500.0,geprüft,Zeilenidentität,
+107,23,5,2025,Finanzplanung,OCR,-6.994.300,-6994300.0,geprüft,Zeilenidentität,
+107,23,6,2026,Finanzplanung,OCR,-5.956.300,-5956300.0,geprüft,Zeilenidentität,
+107,24,1,2021,Ergebnis,OCR,"-699.580,59",-699580.59,geprüft,Zeilenidentität,
+107,24,2,2022,Ansatz,OCR,-6.997.000,-6997000.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",-6997000.0
+107,24,3,2023,Ansatz,OCR,.19.343.300,19343300.0,Lücke (ungeprüft),,-19343300.0
+107,24,4,2024,Finanzplanung,OCR,-15.778.700,-15778700.0,geprüft,Zeilenidentität,
+107,24,5,2025,Finanzplanung,OCR,-17.363.900,-17363900.0,geprüft,Zeilenidentität,
+107,24,6,2026,Finanzplanung,OCR,-15.863.400,-15863400.0,geprüft,Zeilenidentität,
+107,25,1,2021,Ergebnis,OCR,"7.389.266,37",7389266.37,geprüft,Zeilenidentität,
+107,25,2,2022,Ansatz,OCR,33.413.800,33413800.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",33413800.0
+107,25,3,2023,Ansatz,OCR,4.248.000,4248000.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",4248000.0
+107,25,4,2024,Finanzplanung,OCR,13.412.700,13412700.0,geprüft,Zeilenidentität,
+107,25,5,2025,Finanzplanung,OCR,7.249.300,7249300.0,geprüft,Zeilenidentität,
+107,25,6,2026,Finanzplanung,OCR,6.236.300,6236300.0,geprüft,Zeilenidentität,
+107,26,1,2021,Ergebnis,OCR,"15.346.936,29",15346936.29,geprüft,Zeilenidentität,
+107,26,2,2022,Ansatz,OCR,32.465.000,32465000.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",32465000.0
+107,26,3,2023,Ansatz,OCR,4.492.800,4492800.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",4492800.0
+107,26,4,2024,Finanzplanung,OCR,4.109.000,4109000.0,geprüft,Zeilenidentität,
+107,26,5,2025,Finanzplanung,OCR,3.810.000,3810000.0,geprüft,Zeilenidentität,
+107,26,6,2026,Finanzplanung,OCR,4.550.000,4550000.0,geprüft,Zeilenidentität,
+107,27,1,2021,Ergebnis,OCR,"-7.957.669,92",-7957669.92,geprüft,Zeilenidentität,
+107,27,2,2022,Ansatz,OCR,948.800,948800.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",948800.0
+107,27,3,2023,Ansatz,OCR,-244.800,-244800.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",-244800.0
+107,27,4,2024,Finanzplanung,OCR,9.303.700,9303700.0,geprüft,Zeilenidentität,
+107,27,5,2025,Finanzplanung,OCR,3.439.300,3439300.0,geprüft,Zeilenidentität,
+107,27,6,2026,Finanzplanung,OCR,1.686.300,1686300.0,geprüft,Zeilenidentität,
+107,28,1,2021,Ergebnis,OCR,"-8.657.250,51",-8657250.51,geprüft,Zeilenidentität,
+107,28,2,2022,Ansatz,OCR,-6.048.200,-6048200.0,geprüft,"HH 2022, Spalte Ansatz 2022; Zeilenidentität",-6048200.0
+107,28,3,2023,Ansatz,OCR,-19.588.100,-19588100.0,geprüft,"HH 2024 Kurzfassung, Spalte Ansatz 2023; Zeilenidentität",-19588100.0
+107,28,4,2024,Finanzplanung,OCR,-6.475.000,-6475000.0,geprüft,Zeilenidentität,
+107,28,5,2025,Finanzplanung,OCR,-13.924.600,-13924600.0,geprüft,Zeilenidentität,
+107,28,6,2026,Finanzplanung,OCR,14.177.100,14177100.0,Lücke (ungeprüft),,
+107,29,1,2021,Ergebnis,OCR,"45.007.736,94",45007736.94,geprüft,Zeilenidentität,
+107,29,2,2022,Ansatz,OCR,36.350.486,36350486.0,geprüft,Zeilenidentität,36634398.0
+107,29,3,2023,Ansatz,OCR,30.302.286,30302286.0,geprüft,Zeilenidentität,48036903.0
+107,29,4,2024,Finanzplanung,OCR,10.714.186,10714186.0,geprüft,Zeilenidentität,
+107,29,5,2025,Finanzplanung,OCR,4.239.186,4239186.0,geprüft,Zeilenidentität,
+107,29,6,2026,Finanzplanung,OCR,-9.685.414,-9685414.0,Lücke (ungeprüft),,
+108,30,1,2021,Ergebnis,OCR,"36.350.486,43",36350486.43,geprüft,Zeilenidentität,
+108,30,2,2022,Ansatz,OCR,30.302.286,30302286.0,geprüft,Zeilenidentität,30586198.0
+108,30,3,2023,Ansatz,OCR,10.714.186,10714186.0,geprüft,Zeilenidentität,28448803.0
+108,30,4,2024,Finanzplanung,OCR,4.239.186,4239186.0,geprüft,Zeilenidentität,
+108,30,5,2025,Finanzplanung,OCR,-9.685.414,-9685414.0,geprüft,Zeilenidentität,
+108,30,6,2026,Finanzplanung,OCR,-23.862.514,-23862514.0,Lücke (ungeprüft),,

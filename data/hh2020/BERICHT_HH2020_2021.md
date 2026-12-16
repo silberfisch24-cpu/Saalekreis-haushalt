@@ -42,7 +42,7 @@ Der Nachtrag liegt in Tabelle `planaenderung` (`stand_neu = 'Nachtrag1'`, `zeile
 ## Einschränkungen
 - Gesamtfinanzplan 2021 Zeile 25/26: zwei Druckzeilen (Kredite + sonstige) zu einer Zeile addiert (= Satzung § 1 e/f).
 - Gesamtfinanzplan 2021 S. 109, Zeile 27, Spalte 2024: Druck beschädigt („272.6“); Wert 272.600 € = Zeile 25 − Zeile 26 (gerechnet).
-- Abgleich mit JA 2019–2021 setzt `data/ja/ja_eckwerte.csv` aus PR #224 voraus (bis zum Merge: Pfad als 2. Argument).
+- Abgleich mit JA 2019–2021 läuft gegen `data/ja/ja_eckwerte.csv` (PR #224, gemergt); Nachlauf 16.12. auf `main`: Ergebnis unverändert.
 - Stellenplan, Anlagen und Produktinfos 2020/2021 nicht erfasst (nicht beauftragt). Atlas unverändert.
 
 ## Reproduktion

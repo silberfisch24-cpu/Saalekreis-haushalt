@@ -1,0 +1,24 @@
+OK HH 2024, Spalte Ansatz 2023: 247 Werte verglichen, 0 Abweichungen, 28 ohne Gegenwert (['', '10'])
+   davon Gesamtebene: 0 Abweichungen
+!! HH 2022, Finanzplanung 2023: 272 Werte verglichen, 161 Abweichungen, 3 ohne Gegenwert ([''])
+   davon Gesamtebene: 17 Abweichungen
+   ('gesamt', '', 1): 2023 berechnet 4,682,000.00 / HH 2022, Finanzplanung 2023 6,730,000.00
+   ('gesamt', '', 2): 2023 berechnet 296,057,700.00 / HH 2022, Finanzplanung 2023 272,684,300.00
+   ('gesamt', '', 3): 2023 berechnet 4,998,100.00 / HH 2022, Finanzplanung 2023 2,972,600.00
+   ('gesamt', '', 4): 2023 berechnet 20,289,600.00 / HH 2022, Finanzplanung 2023 19,749,400.00
+   ('gesamt', '', 5): 2023 berechnet 62,407,000.00 / HH 2022, Finanzplanung 2023 52,524,100.00
+   ('gesamt', '', 6): 2023 berechnet 10,626,600.00 / HH 2022, Finanzplanung 2023 9,215,500.00
+   ('gesamt', '', 7): 2023 berechnet 351,600.00 / HH 2022, Finanzplanung 2023 129,700.00
+   ('gesamt', '', 9): 2023 berechnet 399,412,600.00 / HH 2022, Finanzplanung 2023 364,005,600.00
+   ('gesamt', '', 10): 2023 berechnet 66,290,100.00 / HH 2022, Finanzplanung 2023 66,004,100.00
+   ('gesamt', '', 12): 2023 berechnet 42,429,100.00 / HH 2022, Finanzplanung 2023 33,717,000.00
+   ('gesamt', '', 13): 2023 berechnet 159,696,700.00 / HH 2022, Finanzplanung 2023 150,084,000.00
+   ('gesamt', '', 14): 2023 berechnet 133,487,600.00 / HH 2022, Finanzplanung 2023 116,414,600.00
+   ('gesamt', '', 15): 2023 berechnet 576,200.00 / HH 2022, Finanzplanung 2023 652,500.00
+   ('gesamt', '', 16): 2023 berechnet 14,688,100.00 / HH 2022, Finanzplanung 2023 14,849,500.00
+   ('gesamt', '', 17): 2023 berechnet 417,167,800.00 / HH 2022, Finanzplanung 2023 381,721,700.00
+   ('gesamt', '', 18): 2023 berechnet -17,755,200.00 / HH 2022, Finanzplanung 2023 -17,716,100.00
+   ('gesamt', '', 22): 2023 berechnet -17,755,200.00 / HH 2022, Finanzplanung 2023 -17,716,100.00
+   ('budget', '01', 2): 2023 berechnet 80,000.00 / HH 2022, Finanzplanung 2023 82,700.00
+   ('budget', '01', 5): 2023 berechnet 210,000.00 / HH 2022, Finanzplanung 2023 218,300.00
+   ('budget', '01', 6): 2023 berechnet 1,200.00 / HH 2022, Finanzplanung 2023 2,431,900.00

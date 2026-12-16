@@ -1,0 +1,50 @@
+# Verwaltungstexte Haushaltsplan 2025 – `texte_2025.jsonl`
+
+Stand 16.12.2026. Wörtliche Erfassung aller beschreibenden Texte der Verwaltung im HH-Plan 2025
+(Beschluss, BV 724/2024/1) und im 1. Nachtrag 2025 (BV 833/2025). Ziel: spätere Auswertung je Amt/Budget
+über die Jahre (Ausgabenlinien, Argumentationen). **Keine Zusammenfassung, keine Bewertung, keine Überleitung** –
+Zuordnungen (TH, Budget, Amt, Produkt) so wie im Plan 2025.
+
+## Schema (identisch für alle Jahre 2020–2027)
+Eine JSON-Zeile je Textabschnitt:
+`jahr, dokument (Plan|Nachtrag|Entwurf|Kurzfassung), quelle_pdf, seite, ebene (Vorbericht|Teilhaushalt|Budget|Amt|Produkt),
+th, budget, amt, produkt_nr, produkt_name, abschnitt (Beschreibung|Ziele|Auftragsgrundlage|Rechtsbindung|Personal|Kennzahlen|Erlaeuterung|Investitionen|Sonstiges), ueberschrift, text`
+
+- `seite` = PDF-Seite = gedruckte Seitenzahl (2025 deckungsgleich, Plan und Nachtrag). Jeder Abschnitt liegt auf genau einer Seite;
+  läuft ein Abschnitt über mehrere Seiten, folgt je Seite ein eigener Datensatz mit `ueberschrift` „… (Forts.)“.
+- `th` = Teilhaushalt („01“–„10“), `budget` = Berechtigungs-/Querbudget lt. S. 15 f. („06-1“, „99-4“), `amt` = Bezeichnung dieses Budgets lt. S. 15 f.
+
+## Umfang und Quellen (1.211 Abschnitte, rd. 484.000 Zeichen)
+
+| dokument | ebene | abschnitt | Anzahl | Quelle |
+|---|---|---|---|---|
+| Plan | Vorbericht | Sonstiges | 16 | Allgemeine Angaben S. 5–8, Budgetierungsrichtlinie S. 11–14 (neu aus PDF) |
+| Plan | Budget | Beschreibung | 1 | Berechtigungsbudgets S. 15 (neu aus PDF) |
+| Plan | Vorbericht | Erlaeuterung | 114 | Vorbericht S. 19–85 (neu aus PDF, gegliedert nach Überschriften) |
+| Plan | Teilhaushalt | Beschreibung | 16 | Einleitungsseiten Budget 1–10 (Produktgliederung, Budgeteinheiten) |
+| Plan | Produkt | Beschreibung/Ziele/Auftragsgrundlage/Rechtsbindung/Personal/Erlaeuterung | 1.043 | Bestand `db/haushalt_2025.sqlite` (= `data/hh2025/produktinfo.jsonl`, 1.042) + 1 ergänzte Erläuterung (S. 690) |
+| Nachtrag | Vorbericht | Erlaeuterung | 21 | Vorbericht 1. Nachtrag S. 7–17 + Korrekturblatt S. 17 (`2025_NT1_Korrektur-Vorbericht-Ruecklagen.pdf`) |
+
+Abschnitt-Zuordnung Produktinfo: Produktbeschreibung und Zielgruppe → Beschreibung; Produktverantwortung und Personaleinsatz → Personal;
+Rechtsbindungsgrad → Rechtsbindung; die Originalbezeichnung steht in `ueberschrift`.
+Vorbericht: `produkt_nr`/`budget` werden nur gesetzt, wenn die Überschrift sie nennt (z. B. „Produkt 24111 – Schülerbeförderung“, „Teilbudget 06 – Soziales“).
+
+**Nicht erfasst (bewusst):** Haushaltssatzung S. 9–10 (Rechtstext, Werte in DB), Abkürzungsverzeichnis S. 17–18, Anlagen 1–4 zum Vorbericht
+S. 86–118 und Produktübersicht/Gesamthaushalt/Stellenplan (Tabellen), Teilergebnis-/Teilfinanzpläne (Zahlen), Kennzahlentabellen der Produkte,
+Teil II (Wirtschaftspläne der Beteiligungen), Nachtrag S. 18–61 (Änderungslisten und Pläne). Der vorhandene Datensatz `data/vorbericht_abschnitte.jsonl`
+(Quelle `2025_plan`, 39 Abschnitte, ohne Seitenangabe) wurde **nicht** übernommen, sondern durch die seitengenaue Neuerfassung ersetzt.
+
+## Prüfung
+- **Vollständigkeit gegen Inhaltsverzeichnis (S. 3–4):** Vorbericht S. 19–85 lückenlos (jede Seite ≥ 1 Datensatz); Nachtrag-Vorbericht S. 7–17 lückenlos;
+  alle 16 Nicht-Tabellenseiten der Teilhaushalte S. 283–775 erfasst; 148 von 150 Produkten mit Produktbeschreibung. Ohne Beschreibung:
+  21623 (Sekundarschule „Würdetal“, ab 2024 in anderem Produkt) und 41442 (Impfzentrum) – im Druck ohne Beschreibungsblock.
+  31552 und 41442 haben keine Budgetzuordnung auf S. 15 f. (`budget`/`amt` leer).
+- **Erläuterungen:** PDF-Seiten mit „Erläuterung(en)“ im Produktteil: 43; erfasst 39 Datensätze. Die übrigen Texte (S. 299, 593, 595, 693) sind im Bestand
+  innerhalb anderer Abschnitte enthalten (Volltextsuche geprüft für S. 299 und 593).
+- **Stichprobe Seitenbelege:** 25 zufällige Datensätze (Seed 2025), je 12 Prüfwörter aus dem Text auf der angegebenen PDF-Seite gesucht: 25/25 vollständig gefunden.
+- **Bekannte Grenzen:** Text aus `pdftotext` (Lesereihenfolge); in Vorberichtsseiten mit eingebetteten Tabellen stehen Tabellenzeilen als Fließtext.
+  Die Gliederung des Vorberichts nutzt erkannte Überschriften; sehr kurze Abschnitte (< 150 Zeichen) bleiben im vorherigen Abschnitt.
+  Im Nachtrag S. 10 lautet eine Überschrift im Original „Teilbudget 05-1 – Räumliche Planung, Bauen, Umwelt“ (Zuordnung wie gedruckt übernommen).
+
+## Erzeugung
+`python3 -I data/texte/build_texte_2025.py` (aus dem Repo-Root; benötigt `pdftotext`). Ergebnis ist deterministisch.

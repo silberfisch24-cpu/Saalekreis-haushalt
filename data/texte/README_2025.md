@@ -44,6 +44,11 @@ Teil II (Wirtschaftspläne der Beteiligungen), Nachtrag S. 18–61 (Änderungsli
 - Abbildungen: Titel, Beschriftung, Werte. Stehen die Werte in einer Tabelle derselben Seite (S. 31) oder in der Grafik (S. 36, 66), sind sie übernommen;
   nur aus der Kurve geschätzte Werte (S. 82 Abfallmengen, auf ca. 100 t) tragen in `ueberschrift` den Zusatz „[aus Grafik abgelesen]“.
   Kreisdiagramme S. 22/23 haben keine Zahlen (Werte in der Tabelle S. 22). Karte S. 6 ohne Zahlen.
+- **Ein Betrag je Zelle** (SCHEMA_EINHEITLICH, Nacharbeit 16.12. 22:36): Druckblöcke mit mehreren Beträgen untereinander (Erträge/Aufwendungen/Zuschuss,
+  Stellenarten S. 35, SGB-II-Tabelle S. 63) sind in getrennte Zeilen mit eigener Bezeichnung „Vorsatz – Bezeichnung“ aufgeteilt (z. B. „99-8 IT Miete & Wartung – Erträge“).
+  Verbundene Zelle S. 7 (VerbGem Weida-Land) auf ihren eigenen Text gekürzt, Zeile „Verband“ als eigene Zeile. Einzelwerte, die pdfplumber als eigene Zeilen liest
+  (Spalte „Veränderung“ im Nachtrag), und um eine Spalte versetzte Spaltenköpfe sind zusammengeführt. Kontrolle: 0 Zellen mit mehr als einem Betrag;
+  Stichprobe 15 Tabellen (Seed 11) zahlengleich mit dem PDF-Seitentext (15/15).
 - **Kennzahlentabellen der Produktblätter** (Einheitlichkeit mit 2021/2026, Koordinator 22:20): je Seite/Produkt/Tabelle ein Datensatz, Spalten wie gedruckt (Ergebnis/Plan je Jahr).
   20 Werte, die der Bestandsparser wegen Druckfehlern verworfen hat (`data/hh2025/kennzahlen_verworfen.csv`, z. B. „-230,500,00“), fehlen in diesen Tabellen.
   Stichprobe 12 Kennzahlentabellen (Seed 3): alle Werte auf der PDF-Seite gefunden (12/12).

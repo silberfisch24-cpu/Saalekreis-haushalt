@@ -198,13 +198,123 @@ def zelle(c):
     return re.sub(r"\s+", " ", (c or "").replace("­", "-")).strip().replace("|", "/")
 
 
+BETRAG = re.compile(r"^[-–]?\s?\d{1,3}(?:\.\d{3})*(?:,\d+)?\s?(?:%|€|EUR|TEUR)?$|^[-–]?\d+(?:,\d+)?$")
+
+
+def betraege(c):
+    """Liste der Beträge, wenn die Zelle nur aus Beträgen besteht (zeilen- oder leerzeichengetrennt), sonst None."""
+    tok = (c or "").replace("\u00ad", "-").split()
+    tok2 = []
+    for t in tok:  # '- 1.000,0' -> '-1.000,0'
+        if tok2 and tok2[-1] in ("-", "–"):
+            tok2[-1] = "-" + t
+        else:
+            tok2.append(t)
+    if tok2 and all(BETRAG.match(t) for t in tok2):
+        return tok2
+    return None
+
+
+def zeilen_teilen(row):
+    """Ein Betrag je Zelle: Druckblöcke mit mehreren Beträgen untereinander (Erträge/Aufwendungen/Zuschuss u. ä.)
+    in getrennte Zeilen aufteilen. Textzellen: die letzten k Zeilen sind die Bezeichnungen, davor stehende Zeilen
+    bilden den gemeinsamen Vorsatz (z. B. Budgetname)."""
+    num = [betraege(c) for c in row]
+    k = max((len(b) for b in num if b), default=0)
+    if k < 2:
+        return [[zelle(c) for c in row]]
+    out_rows = [[""] * len(row) for _ in range(k)]
+    for j, c in enumerate(row):
+        b = num[j]
+        if b:
+            for i, v in enumerate(b):
+                out_rows[i][j] = v
+            continue
+        L = []
+        for z in (c or "").split("\n"):
+            z = zelle(z)
+            if not z:
+                continue
+            if L and (z[0].islower() or z.startswith("v.H.")):  # umbrochene Bezeichnung (z. B. "100,0 / v.H.")
+                L[-1] += " " + z
+            else:
+                L.append(z)
+        if not L:
+            continue
+        if len(L) >= k:
+            vors = " ".join(L[:-k])
+            for i, z in enumerate(L[-k:]):
+                out_rows[i][j] = (vors + " – " + z) if vors else z
+        else:
+            out_rows[0][j] = " ".join(L)
+            for i in range(1, k):
+                out_rows[i][j] = "″" if j == 0 else ""
+    return out_rows
+
+
+def spannzellen(rows):
+    """pdfplumber legt bei verbundenen Zellen (S. 7 VerbGem Weida-Land) den Text aller überspannten Zeilen in die erste
+    Zelle. Die Zelle wird auf ihren eigenen Text gekürzt; Zeilen, die sonst nirgends stehen (z. B. 'Verband'), werden
+    als eigene Tabellenzeile angehängt (Bezeichnung + Beträge)."""
+    rows = [list(r) for r in rows]
+    alle = " ".join(zelle(c) for r in rows for c in r[1:] if c)
+    for i, r in enumerate(rows):
+        c = r[0] or ""
+        andere = [zelle(x) for x in r[1:] if x and zelle(x)]
+        if "\n" in c and andere and andere[0] in c and zelle(c) != andere[0]:
+            pos = c.index(andere[0])
+            zeilen = c[pos:].split("\n")
+            r[0] = c[:pos].strip()
+            extra = []
+            for z in zeilen[1:]:
+                teile = z.split()
+                name = " ".join(t for t in teile if not BETRAG.match(t))
+                if name and name not in alle:
+                    werte = [t for t in teile if BETRAG.match(t)]
+                    extra.append([name] + [""] * (len(r) - 1 - len(werte)) + werte)
+            if extra:
+                # nach dem letzten Folge-Eintrag des Blocks einfügen
+                j = i + 1
+                while j < len(rows) and not (rows[j][0] or "").strip():
+                    j += 1
+                rows[j:j] = extra
+    return rows
+
+
 def markdown(rows):
-    rows = [[zelle(c) for c in r] for r in rows]
-    rows = [r for r in rows if any(r)]
+    rows = spannzellen(rows)
+    rows = [r for r in rows if any(zelle(c) for c in r)]
     if len(rows) < 2:
         return ""
+    kopf0 = [zelle(c) for c in rows[0]]
+    bloecke = []
+    for r in rows[1:]:
+        b = zeilen_teilen(r)
+        v = bloecke[-1] if bloecke else None
+        # Spalte, die pdfplumber als eigene Tabellenzeile liest (z. B. "Veränderung" im Nachtrag S. 8): in den Block davor einfügen
+        if v and len(v) == len(b) and len(b) > 1 and not b[0][0] and all(len(x) == len(v[0]) for x in b) and all(
+                not v[i][j] for j in range(len(b[0])) for i in range(len(b)) if any(bb[j] for bb in b)):
+            for i in range(len(b)):
+                for j in range(len(b[0])):
+                    if b[i][j]:
+                        v[i][j] = b[i][j]
+            continue
+        # Einzelwert-Zeilen (Spalte "Veränderung" je Betrag als eigene pdfplumber-Zeile): der Reihe nach in den Block davor
+        nz = [j for j in range(len(b[0])) if b[0][j]] if len(b) == 1 else []
+        if v and len(nz) == 1 and nz[0] > 0 and len(v) > 1:
+            j = nz[0]
+            frei = [i for i in range(len(v)) if j < len(v[i]) and not v[i][j]]
+            if frei and all(not v[i][j] for i in frei) and frei == list(range(len(v) - len(frei), len(v))):
+                v[frei[0]][j] = b[0][j]
+                continue
+        bloecke.append(b)
+    rows = [kopf0] + [z for b in bloecke for z in b]
     n = max(len(r) for r in rows)
     rows = [r + [""] * (n - len(r)) for r in rows]
+    # Spaltenkopf eine Spalte rechts neben seinen Werten (verbundene Kopfzellen): Kopf nach links ziehen
+    for j in range(1, n):
+        if rows[0][j] and not any(r[j] for r in rows[1:]) and not rows[0][j - 1] and any(r[j - 1] for r in rows[1:]):
+            rows[0][j - 1], rows[0][j] = rows[0][j], ""
     leer = [j for j in range(n) if not any(r[j] for r in rows)]
     rows = [[c for j, c in enumerate(r) if j not in leer] for r in rows]
     kopf = "| " + " | ".join(rows[0]) + " |"

@@ -15,7 +15,7 @@ th, budget, amt, produkt_nr, produkt_name, abschnitt (Beschreibung|Ziele|Auftrag
   läuft ein Abschnitt über mehrere Seiten, folgt je Seite ein eigener Datensatz mit `ueberschrift` „… (Forts.)“.
 - `th` = Teilhaushalt („01“–„10“), `budget` = Berechtigungs-/Querbudget lt. S. 15 f. („06-1“, „99-4“), `amt` = Bezeichnung dieses Budgets lt. S. 15 f.
 
-## Umfang und Quellen (1.211 Abschnitte, rd. 484.000 Zeichen)
+## Umfang und Quellen (1.308 Abschnitte: 1.211 Text + 97 Tabellen/Abbildungen)
 
 | dokument | ebene | abschnitt | Anzahl | Quelle |
 |---|---|---|---|---|
@@ -24,6 +24,9 @@ th, budget, amt, produkt_nr, produkt_name, abschnitt (Beschreibung|Ziele|Auftrag
 | Plan | Teilhaushalt | Beschreibung | 16 | Einleitungsseiten Budget 1–10 (Produktgliederung, Budgeteinheiten) |
 | Plan | Produkt | Beschreibung/Ziele/Auftragsgrundlage/Rechtsbindung/Personal/Erlaeuterung | 1.043 | Bestand `db/haushalt_2025.sqlite` (= `data/hh2025/produktinfo.jsonl`, 1.042) + 1 ergänzte Erläuterung (S. 690) |
 | Nachtrag | Vorbericht | Erlaeuterung | 21 | Vorbericht 1. Nachtrag S. 7–17 + Korrekturblatt S. 17 (`2025_NT1_Korrektur-Vorbericht-Ruecklagen.pdf`) |
+| Plan | Vorbericht | Tabelle | 79 | Tabellen S. 7 und S. 19–85 als Markdown (pdfplumber, Kopf + alle Zeilen wörtlich), dazu 2 Tabellen nur als Bild (S. 71, 74, abgeschrieben) |
+| Plan | Vorbericht | Abbildung | 7 | Grafiken S. 6, 22, 23, 31, 36, 66, 82 (Seiten gerendert und gelesen) |
+| Nachtrag | Vorbericht | Tabelle | 11 | Tabellen im Nachtrag-Vorbericht S. 8–16 |
 
 Abschnitt-Zuordnung Produktinfo: Produktbeschreibung und Zielgruppe → Beschreibung; Produktverantwortung und Personaleinsatz → Personal;
 Rechtsbindungsgrad → Rechtsbindung; die Originalbezeichnung steht in `ueberschrift`.
@@ -33,6 +36,18 @@ Vorbericht: `produkt_nr`/`budget` werden nur gesetzt, wenn die Überschrift sie 
 S. 86–118 und Produktübersicht/Gesamthaushalt/Stellenplan (Tabellen), Teilergebnis-/Teilfinanzpläne (Zahlen), Kennzahlentabellen der Produkte,
 Teil II (Wirtschaftspläne der Beteiligungen), Nachtrag S. 18–61 (Änderungslisten und Pläne). Der vorhandene Datensatz `data/vorbericht_abschnitte.jsonl`
 (Quelle `2025_plan`, 39 Abschnitte, ohne Seitenangabe) wurde **nicht** übernommen, sondern durch die seitengenaue Neuerfassung ersetzt.
+
+## Tabellen und Abbildungen (Nachtrag 16.12.2026, Auftrag Christian 22:14)
+- `abschnitt` = `Tabelle` bzw. `Abbildung`, `ebene` = Fundort (`Vorbericht`). `ueberschrift` = „Tabelle S. n Nr. k – Vorberichtsabschnitt – Titelzeile über der Tabelle“.
+  Zuordnung (TH/Budget/Produkt) vom umgebenden Vorberichtsabschnitt; nennt die Titelzeile eine Produktnummer in Klammern (S. 72), gilt diese.
+- Abbildungen: Titel, Beschriftung, Werte. Stehen die Werte in einer Tabelle derselben Seite (S. 31) oder in der Grafik (S. 36, 66), sind sie übernommen;
+  nur aus der Kurve geschätzte Werte (S. 82 Abfallmengen, auf ca. 100 t) tragen in `ueberschrift` den Zusatz „[aus Grafik abgelesen]“.
+  Kreisdiagramme S. 22/23 haben keine Zahlen (Werte in der Tabelle S. 22). Karte S. 6 ohne Zahlen.
+- **Ausgelassen, weil schon in der DB:** Anlagen 1–4 zum Vorbericht S. 86–118 (`anlage_zeile`), Kennzahlentabellen der Produktblätter (`kennzahl`),
+  Änderungslisten Nachtrag S. 18–19 (`planaenderung`), Gesamt-/Teilpläne (`wert`), Berechtigungsbudgets S. 15 (`budget`). Einzeilige Rahmen/Textkästen ohne Tabellenstruktur
+  sind nicht als Tabelle erfasst (Text steht schon im Abschnitt).
+- **Prüfung Tabellen:** 12 zufällige Tabellen (Seed 7), alle Zahlen im Markdown gegen den PDF-Seitentext: 12/12 ohne Abweichung. Abgeschnittene Randwerte
+  (rechter Tabellenrand, S. 72) werden durch erweiterten Zellausschnitt vollständig gelesen. Mehrzeilige Zeilenbeschriftungen stehen teils als eigene Zeile (wie im Druck umbrochen).
 
 ## Prüfung
 - **Vollständigkeit gegen Inhaltsverzeichnis (S. 3–4):** Vorbericht S. 19–85 lückenlos (jede Seite ≥ 1 Datensatz); Nachtrag-Vorbericht S. 7–17 lückenlos;

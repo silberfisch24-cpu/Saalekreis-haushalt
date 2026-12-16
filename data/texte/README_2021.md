@@ -54,3 +54,31 @@ Für 2021 gibt es keinen Nachtrag (lt. Vorbericht). Vorbericht 2021 war in `data
 - Textfassung Entwurf: Spalten teils zusammengezogen (Kennzahlen-Tabellen als Fließtext).
 
 Skript: `data/texte/build_texte_2021.py` – `python3 -I data/texte/build_texte_2021.py` aus dem Repo-Root erzeugt die jsonl byte-gleich neu.
+
+## Tabellen und Abbildungen (Folgeauftrag 16.12.2026)
+
+Zusätzlich 260 Zeilen mit `abschnitt` = `Tabelle` (254) bzw. `Abbildung` (6). Die bisherigen Textzeilen bleiben unverändert,
+Tabellen im Vorbericht stehen also weiterhin auch als Fließtext im jeweiligen Abschnitt. Gesamt jetzt 1.320 Zeilen.
+
+| Bereich | Zeilen | Verfahren |
+|---|---|---|
+| Vorbericht S. 21–74, Tabellen auf Textebene | 78 | `pdftotext -layout`, Tabellenblöcke = Zeilen mit ≥ 2 Spaltenabständen und Zahlen; Spalten aus gemeinsamen Leerspalten der Datenzeilen; `ueberschrift` = Zeile über der Tabelle; budget/amt/produkt vom umgebenden Vorbericht-Abschnitt |
+| Anlagen 1–4 zum Vorbericht S. 75–106 (Erhaltungsaufwand, Investitionsprogramm, bewegliches Anlagevermögen, Zuschüsse an Vereine) | 32 | je Seite eine Tabelle, Fortsetzungszeilen der Bemerkungsspalte angehängt |
+| Kennzahlen-/Grundzahlentabellen der Produkte (Entwurf) | 144 | aus den `Kennzahlen`-Zeilen: Bezeichnung, Einheit, Werte je Jahr |
+| Bild-Tabellen (S. 64 Bevölkerung 0–21 J., S. 65 Erziehungsberatung, S. 67 UMA-Kennzahlen) | 3 | vom Seitenrender (200 dpi) abgeschrieben |
+| Grafiken (S. 25 Kreisdiagramm Erträge, S. 37 Abb. 3 und 4, S. 38 Abb. 5, S. 61 Rückgriff UVG, S. 72 Abfallmengen) | 6 | Titel, Legende, im Diagramm beschriftete Werte; S. 72 hat keine Datenbeschriftung → Werte geschätzt, `ueberschrift` mit „[aus Grafik abgelesen]“ |
+
+Ausgelassen: reine Haushaltszahlentabellen (Gesamt-/Teilergebnis- und Finanzpläne, S. 107–112, 260 ff., Teilpläne im Entwurf), Stellenplan.
+
+Kopfzeilen und Spalten (Nachbesserung 16.12.): Jede Tabelle hat genau **eine** Kopfzeile, jede Zelle höchstens **einen** Betrag.
+Vorbericht: Spalten über Wortpositionen. Betragsspalten = rechte Enden der Zeile mit den meisten Beträgen, Beträge werden der Reihe nach
+zugeordnet (auch bei Einzelleerzeichen getrennt; „10,95 %“ und „+ 0,50“ bleiben ein Betrag). Textspalten = Häufungen der Textanfänge.
+Mehrzeilige Köpfe werden zu einer Zeile zusammengeführt. Spalten ohne Daten entfallen, nie gemeinsam belegte Nachbarspalten werden zusammengelegt.
+Anlagen 1–4: fester Kopf je Anlage (aus dem gedruckten Kopf übernommen), Zeilen werden als Bezeichnung | Beträge | Text zerlegt
+(Anlage 3 zusätzlich Produkt und Sachkonto, Anlage 4 SK), Fortsetzungszeilen an die Textspalte angehängt.
+Restschwächen: S. 24 Eigenkapital und Bilanzkennzahlen stehen in einem Block mit zwei Rastern (leere Zwischenspalten). In einzelnen Vorbericht-Tabellen mit sehr gedrängtem Kopf (z. B. S. 25 „Aufwendungen 2020/2021“) stehen
+Jahreszahlen noch in der Nachbarspalte. Mehrzeilige Bezeichnungen (Anlage 2, Tiefbau) stehen teils als eigene Zeile über
+der Zeile mit den Beträgen. Abbildung 1, 2 und 6 (S. 34, 36, 39) sind Vektortabellen und als `Tabelle` erfasst.
+Nicht angesehen: Kreisdiagramm Aufwendungen S. 26 (Werte stehen in der Tabelle „Aufwendungen“ S. 25).
+Stichprobe: Tabellen S. 24 (Eigenkapital), S. 25 (Aufwendungen), S. 75 (Anlage 1), S. 103 (Anlage 3) gegen Seitenbild geprüft, Werte stimmen.
+Das Skript braucht `pdftotext` (poppler-utils).

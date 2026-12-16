@@ -1,30 +1,121 @@
 [
- {"seite": 24, "abschnitt": "Abbildung", "ueberschrift": "Vorbericht > II. Haushaltsjahr 2026 > Bilanzkennzahlen (Liniendiagramm ohne Titel)",
-  "text": "Liniendiagramm, Achse x: 2021, 2022, 2023, 2024, 2025; Achse y: Prozent (0 bis 80).\nLegende: Eigenkapitalquote I; Fremdkapitalquote; Verschuldungsgrad.\nWerte: keine im Diagramm gedruckt; dieselben Kennzahlen stehen gedruckt in der Tabelle „Bilanzkennzahlen“ S. 22 (z. B. 2025: Eigenkapitalquote I 76,39; Fremdkapitalquote 18,83; Verschuldungsgrad 24,65)."},
- {"seite": 26, "abschnitt": "Abbildung", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Ergebnisplan > Erträge (Kreisdiagramm ohne Titel)",
-  "text": "Kreisdiagramm der ordentlichen Erträge 2027 nach Positionen.\nBeschriftung: Zuwendungen und allgemeine Umlagen; Steuern und ähnliche Abgaben; Finanzerträge; sonstige ordentliche Erträge; Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen; Öffentlich-rechtliche Leistungsentgelte; Sonstige.\nWerte: im Diagramm nicht gedruckt; Grundlage ist die Tabelle „Erträge“ auf derselben Seite (Erträge 2027, z. B. Zuwendungen und allgemeine Umlagen 354.323.900 EUR von 480.261.800 EUR)."},
- {"seite": 27, "abschnitt": "Abbildung", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Ergebnisplan > Aufwendungen (Kreisdiagramm ohne Titel)",
-  "text": "Kreisdiagramm der ordentlichen Aufwendungen 2027 nach Positionen.\nBeschriftung: Personalaufwendungen; Aufwendungen für Sach- und Dienstleistungen; Transferaufwendungen; sonstige ordentliche Aufwendungen; Zinsen und sonstige Finanzaufwendungen; Bilanzielle Abschreibungen.\nWerte: im Diagramm nicht gedruckt; Grundlage ist die Tabelle „Aufwendungen“ auf derselben Seite (Aufwendungen 2027, z. B. Transferaufwendungen 202.146.400 EUR von 515.281.700 EUR)."},
- {"seite": 36, "abschnitt": "Abbildung", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Verschuldung des Landkreises > Verschuldung (Flächendiagramm)",
-  "text": "Titel: Verschuldung\nAchse x: 2021, 2022, 2023, 2024, 2025, Plan 2026, Plan 2027; Achse y: 38.000 bis 50.000 (TEUR).\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Entwicklung der Verschuldung“ auf derselben Seite (47.771,2 / 48.624,7 / 48.897,4 / 45.241,6 / 42.108,1 / 38.878,1 / 47.323,6 TEUR)."},
- {"seite": 36, "abschnitt": "Abbildung", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Verschuldung des Landkreises > Tilgung und Zinsen (gestapeltes Säulendiagramm)",
-  "text": "Legende: Tilgung; Zinsen\nAchse x: 2021, Ist 2022, Ist 2023, Ist 2024, Ist 2025, Plan 2026, Plan 2027; Achse y: 0 bis 7.000 (TEUR).\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Entwicklung des Schuldendienstes (ordentliche Tilgung)“ auf derselben Seite (Plan 2027: Tilgung 3.300,0; Zinsen 847,1 TEUR)."},
- {"seite": 41, "abschnitt": "Abbildung", "budget": "99-1", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 4 - verfügbare Personalkapazitäten in Arbeitstagen",
-  "text": "Titel: Personalkapazitäten in Arbeitstagen (Kreisdiagramm)\nGedruckte Werte (Arbeitstage) je Legendeneintrag:\n- abzüglich unbesetzte Zeitanteile: 25.550\n- abzüglich Kranktage (Wert 2025): 25.562\n- abzüglich Urlaubstage (Jahres-Durchschnitt): 32.417\n- Verfügbare Personalkapazitäten (Netto): 174.784\nZuordnung Wert zu Legende über die Segmentfarben."},
- {"seite": 41, "abschnitt": "Abbildung", "budget": "99-1", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 5 - altersbedingte Personalabgänge",
-  "text": "Titel: Personalabgang durch Erreichen der Regelaltersgrenze (Säulendiagramm mit linearer Trendlinie)\nAchse y: 0 bis 40 (Personen)\n| Jahr | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Ergebnis | 4 | 3 | 12 | 26 | 29 | 27 | 29 | 34 | 26 | 29 | 31 |"},
- {"seite": 61, "abschnitt": "Abbildung", "budget": "06-1", "th": "06", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > SGB XII > soziale Leistungen je Fall [aus Grafik abgelesen]",
-  "text": "Titel: soziale Leistungen je Fall (Liniendiagramm)\nAchse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,00 bis 6.000,00 (EUR)\nLegende: Durchschnittl. Aufwendungen je Fall § 67 SGB XII; Durchschnittl. Aufwendungen je Bestattungsfall\nAbgelesen (gerundet): je Fall § 67 SGB XII ca. 4.300 / 4.150 / 4.450 / 4.900; je Bestattungsfall ca. 2.250 / 2.600 / 2.800 / 2.500.\nGedruckte Werte § 67 SGB XII: Tabelle S. 60 (4.314,68 / 4.136,25 / 4.464,29 / 4.910,71)."},
- {"seite": 61, "abschnitt": "Abbildung", "budget": "06-1", "th": "06", "produkt_nr": "31161", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > 31161 Grundsicherung > Transferaufwendungen",
-  "text": "Titel: Transferaufwendungen (gestapeltes Säulendiagramm), Untertitel im Text: jährliche soziale Leistungen\nAchse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,00 bis 18.000.000,00 (EUR)\nLegende: Jährl. Soziale Leistungen bei Erwerbsminderung; Jährl. Soziale Leistungen im Alter\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Grund- und Kennzahlen“ auf derselben Seite (Erwerbsminderung 7.560.622,80 / 8.076.027,74 / 10.479.200 / 8.725.000; Alter 4.486.290,72 / 5.088.654,92 / 4.759.100 / 5.338.400)."},
- {"seite": 62, "abschnitt": "Abbildung", "budget": "06-1", "th": "06", "produkt_nr": "31161", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > 31161 Grundsicherung > soziale Leistungen je Bedarfsgemeinschaft",
-  "text": "Titel: soziale Leistungen je Bedarfsgemeinschaft (Liniendiagramm)\nAchse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,00 bis 1000,00 (EUR)\nLegende: Durchschnittl. soz. Leistungen je BG bei EM pro Monat; Durchschnittl. soz. Leistungen je BG im Alter pro Monat\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Grund- und Kennzahlen“ S. 61 (bei EM 675,30 / 681,87 / 873,27 / 727,08; im Alter 495,18 / 512,76 / 466,58 / 505,53)."},
- {"seite": 63, "abschnitt": "Abbildung", "budget": "06-1", "th": "06", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > Leistungen für Bildung und Teilhabe (Liniendiagramm)",
-  "text": "Liniendiagramm ohne Titel. Achse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,0 bis 3.000,0 (TEUR)\nLegende: Summe Aufwendungen Bildung und Teilhabe; Summe Erträge Bildung und Teilhabe; Belastung LK\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der zweiten Tabelle S. 62 (Aufwendungen 2.340,0 / 2.483,7 / 2.738,5 / 2.918,0; Erträge 2.186,5 / 2.326,6 / 2.487,5 / 2.585,4; Belastung LK 153,5 / 157,1 / 251,0 / 332,6)."},
- {"seite": 63, "abschnitt": "Abbildung", "budget": "06-2", "th": "06", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt > Hilfen für Asylbewerber > Transferaufwendungen Asyl in TEUR",
-  "text": "Titel: Transferaufwendungen Asyl in TEUR (Säulendiagramm)\nAchse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,0 bis 20.000,0\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Entwicklung der sozialen Leistungen“ auf derselben Seite (15.674,9 / 15.979,8 / 18.008,9 / 19.148,7)."},
- {"seite": 82, "abschnitt": "Tabelle", "budget": "07", "th": "07", "produkt_nr": "36332", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36332 Unbegleitete minderjährige Ausländer (UMA) > 36332 Kennzahlen [Bildtabelle, vom Seitenbild abgeschrieben]",
-  "text": "| 36332 Kennzahlen | per 31.12. 2023 | per 31.12. 2024 | per 31.12. 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2029 |\n|---|---|---|---|---|---|---|---|---|\n| Inobhutnahmen §42 i.V.m. §34 kumuliert | 68,00 | 52,00 | 10,00 | 65,00 | 65,00 | 65,00 | 65,00 | 65,00 |\n| Inobhutnahmen §42a kumuliert | 11,00 | 11,00 | 2,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n| Heimunterbringung - minderjährige | 19,00 | 24,00 | 24,00 | 20,00 | 20,00 | 20,00 | 20,00 | 20,00 |\n| Betreutes Wohnen - minderjährige | 18,83 | 22,00 | 9,00 | 20,00 | 20,00 | 20,00 | 20,00 | 20,00 |\n| Heimunterbringung - volljährige | 0,50 | 1,00 | 1,00 | 3,00 | 3,00 | 3,00 | 3,00 | 3,00 |\n| Betreutes Wohnen - volljährige | 4,17 | 16,00 | 25,00 | 10,00 | 10,00 | 10,00 | 10,00 | 10,00 |\n| Inobhutnahme §42 i.V.m. §33 kumuliert | 13,00 | 7,00 | 6,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n| Erziehungbeistand §§ 27/30 | 2,08 | 6,00 | 2,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n| Nachbetreuung junge Volljährige | 2,75 | 4,00 | 6,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n| Intensive sozialpädagogische Einzelbetreuung - minderjährige | 1,25 | 1,00 | 0,00 | 3,00 | 3,00 | 3,00 | 3,00 | 3,00 |\n\nHinweis: letzte Spalte im Original mit „Plan 2029“ beschriftet (vermutlich 2030)."},
- {"seite": 91, "abschnitt": "Abbildung", "budget": "09-3", "th": "09", "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-3 Umweltamt > Abfallmengen 2014-2025 [aus Grafik abgelesen]",
-  "text": "Liniendiagramm ohne Titel (Bild). Achse x: 2014 bis 2025; Achse y: t (0 bis 25.000)\nLegende: Restabfall; Sperrmüll; \"gelbe Tonne\"; Bioabfall; Flurberäumung (Siedlungsabfälle); Baum- und Strauchschnitt; Papier, Pappe, Kartonagen\nAbgelesene Werte (gerundet auf 50 t, Unsicherheit ca. ±200 t):\n| t | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Restabfall | verdeckt | verdeckt | verdeckt | 21.400 | 21.200 | 21.150 | 22.000 | 22.200 | 21.200 | 21.300 | 21.800 | 21.700 |\n| Sperrmüll | 8.800 | 8.700 | 8.900 | 9.300 | 10.000 | 10.300 | 11.500 | 11.400 | 10.000 | 10.400 | 10.650 | 11.000 |\n| \"gelbe Tonne\" | 9.400 | 9.600 | 9.800 | 9.400 | 9.100 | 9.050 | 9.450 | 9.350 | 8.800 | 8.900 | 9.000 | 8.800 |\n| Bioabfall | 2.900 | 2.800 | 2.800 | 3.200 | 3.250 | 3.300 | 3.450 | 3.750 | 3.400 | 3.500 | 3.500 | 3.100 |\n| Flurberäumung | 450 | 450 | 500 | 500 | 500 | 500 | 500 | 500 | 450 | 500 | 450 | 500 |\n| Baum- und Strauchschnitt | verdeckt | 17.000 | 15.700 | 14.800 | 13.350 | 14.400 | 17.200 | 20.000 | 16.000 | 18.200 | 19.500 | 19.250 |\n| Papier, Pappe, Kartonagen | 10.200 | 10.150 | 10.350 | 10.150 | 10.050 | 10.100 | 10.400 | 10.550 | 9.800 | 9.150 | 9.150 | 8.900 |"}
+ {
+  "seite": 24,
+  "abschnitt": "Abbildung",
+  "ueberschrift": "Vorbericht > II. Haushaltsjahr 2026 > Bilanzkennzahlen (Liniendiagramm ohne Titel)",
+  "text": "Liniendiagramm, Achse x: 2021, 2022, 2023, 2024, 2025; Achse y: Prozent (0 bis 80).\nLegende: Eigenkapitalquote I; Fremdkapitalquote; Verschuldungsgrad.\nWerte: keine im Diagramm gedruckt; dieselben Kennzahlen stehen gedruckt in der Tabelle „Bilanzkennzahlen“ S. 22 (z. B. 2025: Eigenkapitalquote I 76,39; Fremdkapitalquote 18,83; Verschuldungsgrad 24,65)."
+ },
+ {
+  "seite": 26,
+  "abschnitt": "Abbildung",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Ergebnisplan > Erträge (Kreisdiagramm ohne Titel)",
+  "text": "Kreisdiagramm der ordentlichen Erträge 2027 nach Positionen.\nBeschriftung: Zuwendungen und allgemeine Umlagen; Steuern und ähnliche Abgaben; Finanzerträge; sonstige ordentliche Erträge; Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen; Öffentlich-rechtliche Leistungsentgelte; Sonstige.\nWerte: im Diagramm nicht gedruckt; Grundlage ist die Tabelle „Erträge“ auf derselben Seite (Erträge 2027, z. B. Zuwendungen und allgemeine Umlagen 354.323.900 EUR von 480.261.800 EUR)."
+ },
+ {
+  "seite": 27,
+  "abschnitt": "Abbildung",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Ergebnisplan > Aufwendungen (Kreisdiagramm ohne Titel)",
+  "text": "Kreisdiagramm der ordentlichen Aufwendungen 2027 nach Positionen.\nBeschriftung: Personalaufwendungen; Aufwendungen für Sach- und Dienstleistungen; Transferaufwendungen; sonstige ordentliche Aufwendungen; Zinsen und sonstige Finanzaufwendungen; Bilanzielle Abschreibungen.\nWerte: im Diagramm nicht gedruckt; Grundlage ist die Tabelle „Aufwendungen“ auf derselben Seite (Aufwendungen 2027, z. B. Transferaufwendungen 202.146.400 EUR von 515.281.700 EUR)."
+ },
+ {
+  "seite": 36,
+  "abschnitt": "Abbildung",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Verschuldung des Landkreises > Verschuldung (Flächendiagramm)",
+  "text": "Titel: Verschuldung\nAchse x: 2021, 2022, 2023, 2024, 2025, Plan 2026, Plan 2027; Achse y: 38.000 bis 50.000 (TEUR).\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Entwicklung der Verschuldung“ auf derselben Seite (47.771,2 / 48.624,7 / 48.897,4 / 45.241,6 / 42.108,1 / 38.878,1 / 47.323,6 TEUR)."
+ },
+ {
+  "seite": 36,
+  "abschnitt": "Abbildung",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Verschuldung des Landkreises > Tilgung und Zinsen (gestapeltes Säulendiagramm)",
+  "text": "Legende: Tilgung; Zinsen\nAchse x: 2021, Ist 2022, Ist 2023, Ist 2024, Ist 2025, Plan 2026, Plan 2027; Achse y: 0 bis 7.000 (TEUR).\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Entwicklung des Schuldendienstes (ordentliche Tilgung)“ auf derselben Seite (Plan 2027: Tilgung 3.300,0; Zinsen 847,1 TEUR)."
+ },
+ {
+  "seite": 41,
+  "abschnitt": "Abbildung",
+  "budget": "99-1",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 4 - verfügbare Personalkapazitäten in Arbeitstagen",
+  "text": "Titel: Personalkapazitäten in Arbeitstagen (Kreisdiagramm)\nGedruckte Werte (Arbeitstage) je Legendeneintrag:\n- abzüglich unbesetzte Zeitanteile: 25.550\n- abzüglich Kranktage (Wert 2025): 25.562\n- abzüglich Urlaubstage (Jahres-Durchschnitt): 32.417\n- Verfügbare Personalkapazitäten (Netto): 174.784\nZuordnung Wert zu Legende über die Segmentfarben."
+ },
+ {
+  "seite": 41,
+  "abschnitt": "Abbildung",
+  "budget": "99-1",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 5 - altersbedingte Personalabgänge",
+  "text": "Titel: Personalabgang durch Erreichen der Regelaltersgrenze (Säulendiagramm mit linearer Trendlinie)\nAchse y: 0 bis 40 (Personen)\n| Jahr | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Ergebnis | 4 | 3 | 12 | 26 | 29 | 27 | 29 | 34 | 26 | 29 | 31 |"
+ },
+ {
+  "seite": 61,
+  "abschnitt": "Abbildung",
+  "budget": "06-1",
+  "th": "06",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > SGB XII > soziale Leistungen je Fall [aus Grafik abgelesen]",
+  "text": "Titel: soziale Leistungen je Fall (Liniendiagramm)\nAchse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,00 bis 6.000,00 (EUR)\nLegende: Durchschnittl. Aufwendungen je Fall § 67 SGB XII; Durchschnittl. Aufwendungen je Bestattungsfall\nAbgelesen (gerundet): je Fall § 67 SGB XII ca. 4.300 / 4.150 / 4.450 / 4.900; je Bestattungsfall ca. 2.250 / 2.600 / 2.800 / 2.500.\nGedruckte Werte § 67 SGB XII: Tabelle S. 60 (4.314,68 / 4.136,25 / 4.464,29 / 4.910,71)."
+ },
+ {
+  "seite": 61,
+  "abschnitt": "Abbildung",
+  "budget": "06-1",
+  "th": "06",
+  "produkt_nr": "31161",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > 31161 Grundsicherung > Transferaufwendungen",
+  "text": "Titel: Transferaufwendungen (gestapeltes Säulendiagramm), Untertitel im Text: jährliche soziale Leistungen\nAchse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,00 bis 18.000.000,00 (EUR)\nLegende: Jährl. Soziale Leistungen bei Erwerbsminderung; Jährl. Soziale Leistungen im Alter\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Grund- und Kennzahlen“ auf derselben Seite (Erwerbsminderung 7.560.622,80 / 8.076.027,74 / 10.479.200 / 8.725.000; Alter 4.486.290,72 / 5.088.654,92 / 4.759.100 / 5.338.400)."
+ },
+ {
+  "seite": 62,
+  "abschnitt": "Abbildung",
+  "budget": "06-1",
+  "th": "06",
+  "produkt_nr": "31161",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > 31161 Grundsicherung > soziale Leistungen je Bedarfsgemeinschaft",
+  "text": "Titel: soziale Leistungen je Bedarfsgemeinschaft (Liniendiagramm)\nAchse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,00 bis 1000,00 (EUR)\nLegende: Durchschnittl. soz. Leistungen je BG bei EM pro Monat; Durchschnittl. soz. Leistungen je BG im Alter pro Monat\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Grund- und Kennzahlen“ S. 61 (bei EM 675,30 / 681,87 / 873,27 / 727,08; im Alter 495,18 / 512,76 / 466,58 / 505,53)."
+ },
+ {
+  "seite": 63,
+  "abschnitt": "Abbildung",
+  "budget": "06-1",
+  "th": "06",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > Leistungen für Bildung und Teilhabe (Liniendiagramm)",
+  "text": "Liniendiagramm ohne Titel. Achse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,0 bis 3.000,0 (TEUR)\nLegende: Summe Aufwendungen Bildung und Teilhabe; Summe Erträge Bildung und Teilhabe; Belastung LK\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der zweiten Tabelle S. 62 (Aufwendungen 2.340,0 / 2.483,7 / 2.738,5 / 2.918,0; Erträge 2.186,5 / 2.326,6 / 2.487,5 / 2.585,4; Belastung LK 153,5 / 157,1 / 251,0 / 332,6)."
+ },
+ {
+  "seite": 63,
+  "abschnitt": "Abbildung",
+  "budget": "06-2",
+  "th": "06",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt > Hilfen für Asylbewerber > Transferaufwendungen Asyl in TEUR",
+  "text": "Titel: Transferaufwendungen Asyl in TEUR (Säulendiagramm)\nAchse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,0 bis 20.000,0\nWerte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Entwicklung der sozialen Leistungen“ auf derselben Seite (15.674,9 / 15.979,8 / 18.008,9 / 19.148,7)."
+ },
+ {
+  "seite": 82,
+  "abschnitt": "Tabelle",
+  "budget": "07",
+  "th": "07",
+  "produkt_nr": "36332",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36332 Unbegleitete minderjährige Ausländer (UMA) > 36332 Kennzahlen [Bildtabelle, vom Seitenbild abgeschrieben]",
+  "text": "| 36332 Kennzahlen | per 31.12. 2023 | per 31.12. 2024 | per 31.12. 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2029 |\n|---|---|---|---|---|---|---|---|---|\n| Inobhutnahmen §42 i.V.m. §34 kumuliert | 68,00 | 52,00 | 10,00 | 65,00 | 65,00 | 65,00 | 65,00 | 65,00 |\n| Inobhutnahmen §42a kumuliert | 11,00 | 11,00 | 2,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n| Heimunterbringung - minderjährige | 19,00 | 24,00 | 24,00 | 20,00 | 20,00 | 20,00 | 20,00 | 20,00 |\n| Betreutes Wohnen - minderjährige | 18,83 | 22,00 | 9,00 | 20,00 | 20,00 | 20,00 | 20,00 | 20,00 |\n| Heimunterbringung - volljährige | 0,50 | 1,00 | 1,00 | 3,00 | 3,00 | 3,00 | 3,00 | 3,00 |\n| Betreutes Wohnen - volljährige | 4,17 | 16,00 | 25,00 | 10,00 | 10,00 | 10,00 | 10,00 | 10,00 |\n| Inobhutnahme §42 i.V.m. §33 kumuliert | 13,00 | 7,00 | 6,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n| Erziehungbeistand §§ 27/30 | 2,08 | 6,00 | 2,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n| Nachbetreuung junge Volljährige | 2,75 | 4,00 | 6,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n| Intensive sozialpädagogische Einzelbetreuung - minderjährige | 1,25 | 1,00 | 0,00 | 3,00 | 3,00 | 3,00 | 3,00 | 3,00 |\n\nHinweis: letzte Spalte im Original mit „Plan 2029“ beschriftet (vermutlich 2030)."
+ },
+ {
+  "seite": 91,
+  "abschnitt": "Abbildung",
+  "budget": "09-3",
+  "th": "09",
+  "ueberschrift": "Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-3 Umweltamt > Abfallmengen 2014-2025 [aus Grafik abgelesen]",
+  "text": "Liniendiagramm ohne Titel (Bild). Achse x: 2014 bis 2025; Achse y: t (0 bis 25.000)\nLegende: Restabfall; Sperrmüll; \"gelbe Tonne\"; Bioabfall; Flurberäumung (Siedlungsabfälle); Baum- und Strauchschnitt; Papier, Pappe, Kartonagen\nAbgelesene Werte (gerundet auf 50 t, Unsicherheit ca. ±200 t):\n| t | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Restabfall | verdeckt | verdeckt | verdeckt | 21.400 | 21.200 | 21.150 | 22.000 | 22.200 | 21.200 | 21.300 | 21.800 | 21.700 |\n| Sperrmüll | 8.800 | 8.700 | 8.900 | 9.300 | 10.000 | 10.300 | 11.500 | 11.400 | 10.000 | 10.400 | 10.650 | 11.000 |\n| \"gelbe Tonne\" | 9.400 | 9.600 | 9.800 | 9.400 | 9.100 | 9.050 | 9.450 | 9.350 | 8.800 | 8.900 | 9.000 | 8.800 |\n| Bioabfall | 2.900 | 2.800 | 2.800 | 3.200 | 3.250 | 3.300 | 3.450 | 3.750 | 3.400 | 3.500 | 3.500 | 3.100 |\n| Flurberäumung | 450 | 450 | 500 | 500 | 500 | 500 | 500 | 500 | 450 | 500 | 450 | 500 |\n| Baum- und Strauchschnitt | verdeckt | 17.000 | 15.700 | 14.800 | 13.350 | 14.400 | 17.200 | 20.000 | 16.000 | 18.200 | 19.500 | 19.250 |\n| Papier, Pappe, Kartonagen | 10.200 | 10.150 | 10.350 | 10.150 | 10.050 | 10.100 | 10.400 | 10.550 | 9.800 | 9.150 | 9.150 | 8.900 |"
+ },
+ {
+  "seite": 79,
+  "abschnitt": "Tabelle",
+  "ersetzt_tabelle": "Kennzahlen - Schulsozialarbeit",
+  "titel": "Kennzahlen - Schulsozialarbeit [vom Seitenbild abgeschrieben, automatische Spaltenzuordnung fehlerhaft]",
+  "ueberschrift": "",
+  "text": "| Kennzahlen - Schulsozialarbeit | per 31.12. 2023 | per 31.12. 2024 | per 31.12. 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |\n|---|---|---|---|---|---|---|---|---|\n| Schulsozialarbeit an Grundschulen, Gymnasien, Berufsbildenden Schulen 51.0061 - Schulsozialarbeit I |  |  |  |  |  |  |  |  |\n| 100 %ige Förderung - Anzahl Stellen | 3 | 3,5 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 0,0 |\n| 100 %ige Förderung - in EUR | 132.484,24 | 206.729,31 | 33.134,55 | 45.000,00 | 45.000,00 | 30.000,00 | 0,00 | 0,00 |\n| 40 %ige Förderung - Anzahl | 0,0 | 0,0 | 3,0 | 3,0 | 3,0 | 3,0 | 0,0 | 0,0 |\n| 40 %ige Förderung - in EUR | 0,00 | 0,00 | 94.421,40 | 120.000,00 | 130.000,00 | 90.000,00 | 0,00 | 0,00 |\n| Schulsozialarbeit an Grundschulen, Gymnasien, Berufsbildenden Schulen 51.0062 - Schulsozialarbeit II |  |  |  |  |  |  |  |  |\n| 10 %ige Förderung - Anzahl |  | 28,5 | 28,5 | 28,5 | 28,5 | 28,5 | 0,0 | 0,0 |\n| 10 %ige Förderung - in EUR |  | 85.833,74 | 211.317,17 | 260.000,00 | 263.000,00 | 151.600,00 | 0,00 | 0,00 |\n| Kennzahlen - Kooperationsprojekte Jugendhilfe und Schule | per 31.12. 2023 | per 31.12. 2024 | per 31.12. 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |\n| Anzahl der Projekte |  |  | 9 | 12 | 12 | 8 | 0 | 0 |\n| Mittel aus 531809/51.0063 in EUR |  |  | 52.896,00 | 63.700,00 | 65.600,00 | 39.400,00 | 0,00 | 0,00 |"
+ },
+ {
+  "seite": 37,
+  "abschnitt": "Tabelle",
+  "ersetzt_tabelle": "Nettoabschreibungen",
+  "titel": "Abschreibungen, Sonderposten und Tilgung [Spaltenzuordnung vom Seitenbild geprüft]",
+  "ueberschrift": "",
+  "text": "| in TEUR | Plan 2026 | Plan 2027 | Finanzplan 2028 | Finanzplan 2029 | Finanzplan 2030 |\n|---|---|---|---|---|---|\n| Abschreibungen | 16.744,6 | 17.950,3 | 20.841,8 | 22.259,0 | 23.922,3 |\n| Wertveränderungen | 183,5 | 165,0 | 0,0 | 0,0 | 0,0 |\n| Erträge aus Auflösung SoPo | 10.394,2 | 11.139,7 | 13.577,0 | 14.713,3 | 16.015,7 |\n| davon |  |  |  |  |  |\n| Auflösung von Sonderposten | 7.616,1 | 8.199,3 | 10.471,3 | 11.445,7 | 12.617,5 |\n| Auflösung von Sonderposten aus der Investpauschale | 2.338,0 | 2.505,0 | 2.671,6 | 2.838,2 | 3.004,8 |\n| Auflösung von sonst. Sonderposten | 440,1 | 435,4 | 434,1 | 429,4 | 393,4 |\n| Nettoabschreibungen inkl. Wertveränderungen | 6.533,9 | 6.975,6 | 7.264,8 | 7.545,7 | 7.906,6 |\n| Tilgung | 3.230,0 | 3.300,0 | 3.750,0 | 4.350,0 | 4.140,0 |"
+ }
 ]

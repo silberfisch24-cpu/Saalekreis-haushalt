@@ -1,0 +1,47 @@
+Plausibilitätsprüfung Vorjahre – Planjahr 2022 (db/haushalt_2022.sqlite)
+
+OK [1] Ergebnisplan Zeilenidentitäten (Gesamt/Budget/Produkt): 390 Identitäten geprüft, 0 Abweichungen
+OK [1] Sachkonten → Produktzeile (Teilergebnispläne): 0 Produktzeilen mit Konten geprüft, 0 Abweichungen
+OK [1] Ergebnisplan: Σ produkt → budget: 0 Summen geprüft, 0 Abweichungen
+OK [1] Ergebnisplan: Σ budget → gesamt: 150 Summen geprüft, 0 Abweichungen
+OK [1] Finanzplan: Σ budget → gesamt: 114 Summen geprüft, 0 Abweichungen
+OK [1] Finanzplan Zeilenidentitäten (Teilfinanzpläne, Gesamtfinanzplan): 420 Identitäten geprüft, 0 Abweichungen
+OK [2] Satzung § 1 (S. 9) „Gesamtbetrag der Erträge“ = Ergebnisplan Z. 9 (HH2022_HP S. 112): Satzung 368.489.400,00 / Plan 368.489.400,00
+OK [2] Satzung § 1 (S. 9) „Gesamtbetrag der Aufwendungen“ = Ergebnisplan Z. 17 (HH2022_HP S. 112): Satzung 374.098.400,00 / Plan 374.098.400,00
+OK [2] Satzung § 1 (S. 9) „Einzahlungen aus laufender Verwaltungstätigkeit“ = Finanzplan Z. 8 (HH2022_HP S. 113): Satzung 361.389.000,00 / Plan 361.389.000,00
+OK [2] Satzung § 1 (S. 9) „Auszahlungen aus laufender Verwaltungstätigkeit“ = Finanzplan Z. 15 (HH2022_HP S. 113): Satzung 361.464.700,00 / Plan 361.464.700,00
+OK [2] Satzung § 1 (S. 9) „Einzahlungen aus der Investitionstätigkeit“ = Finanzplan Z. 19 (HH2022_HP S. 113): Satzung 14.754.500,00 / Plan 14.754.500,00
+OK [2] Satzung § 1 (S. 9) „Auszahlungen aus der Investitionstätigkeit“ = Finanzplan Z. 22 (HH2022_HP S. 113): Satzung 21.675.800,00 / Plan 21.675.800,00
+OK [2] Satzung § 1 (S. 9) „Einzahlungen aus der Finanzierungstätigkeit“ = Finanzplan Z. 25 (HH2022_HP S. 113): Satzung 33.413.800,00 / Plan 33.413.800,00
+OK [2] Satzung § 1 (S. 9) „Auszahlungen aus der Finanzierungstätigkeit“ = Finanzplan Z. 26 (HH2022_HP S. 113): Satzung 32.465.000,00 / Plan 32.465.000,00
+!! [3] Ist 2020 Ergebnisplan Z. 9 (HH2022_HP S. 112) = JA 2020 Ordentliches Ergebnis/Erträge (REG_2020_2021_JA_Jahresabschluss S. 55): Plan-Spalte Ergebnis 358.547.378,76 / JA 359.667.261,64 / Differenz -1.119.882,88
+!! [3] Ist 2020 Ergebnisplan Z. 17 (HH2022_HP S. 112) = JA 2020 Ordentliches Ergebnis/Aufwendungen (REG_2020_2021_JA_Jahresabschluss S. 55): Plan-Spalte Ergebnis 347.814.115,67 / JA 349.217.846,52 / Differenz -1.403.730,85
+!! [3] Ist 2020 Ergebnisplan Z. 18 (HH2022_HP S. 112) = JA 2020 Ordentliches Ergebnis/Ergebnis (REG_2020_2021_JA_Jahresabschluss S. 55): Plan-Spalte Ergebnis 10.733.263,09 / JA 10.449.415,12 / Differenz 283.847,97
+!! [3] Ist 2020 Ergebnisplan Z. 22 (HH2022_HP S. 112) = JA 2020 Jahresergebnis/Jahresergebnis (REG_2020_2021_JA_Jahresabschluss S. 55): Plan-Spalte Ergebnis 10.733.263,09 / JA 10.449.415,12 / Differenz 283.847,97
+!! [3] Ist 2020 Finanzplan Z. 8 (HH2022_HP S. 113) = JA 2020 Laufende Verwaltungstätigkeit/Einzahlungen (REG_2020_2021_JA_Jahresabschluss S. 58): Plan-Spalte Ergebnis 350.417.510,38 / JA 350.554.432,15 / Differenz -136.921,77
+!! [3] Ist 2020 Finanzplan Z. 15 (HH2022_HP S. 113) = JA 2020 Laufende Verwaltungstätigkeit/Auszahlungen (REG_2020_2021_JA_Jahresabschluss S. 58): Plan-Spalte Ergebnis 336.100.357,87 / JA 335.968.027,84 / Differenz 132.330,03
+!! [3] Ist 2020 Finanzplan Z. 16 (HH2022_HP S. 113) = JA 2020 Laufende Verwaltungstätigkeit/Saldo (REG_2020_2021_JA_Jahresabschluss S. 58): Plan-Spalte Ergebnis 14.317.152,51 / JA 14.586.404,31 / Differenz -269.251,80
+!! [3] Ist 2020 Finanzplan Z. 19 (HH2022_HP S. 113) = JA 2020 Investitionstätigkeit/Einzahlungen (REG_2020_2021_JA_Jahresabschluss S. 59): Plan-Spalte Ergebnis 7.002.407,01 / JA 8.292.215,74 / Differenz -1.289.808,73
+!! [3] Ist 2020 Finanzplan Z. 22 (HH2022_HP S. 113) = JA 2020 Investitionstätigkeit/Auszahlungen (REG_2020_2021_JA_Jahresabschluss S. 59): Plan-Spalte Ergebnis 12.531.467,13 / JA 12.510.131,86 / Differenz 21.335,27
+!! [3] Ist 2020 Finanzplan Z. 23 (HH2022_HP S. 113) = JA 2020 Investitionstätigkeit/Saldo (REG_2020_2021_JA_Jahresabschluss S. 59): Plan-Spalte Ergebnis -5.529.060,12 / JA -4.217.916,12 / Differenz -1.311.144,00
+OK [3] Ist 2020 Finanzplan Z. 25 (HH2022_HP S. 113) = JA 2020 Finanzierungstätigkeit/Einzahlungen (REG_2020_2021_JA_Jahresabschluss S. 59): Plan-Spalte Ergebnis 8.297.024,07 / JA 8.297.024,07
+OK [3] Ist 2020 Finanzplan Z. 26 (HH2022_HP S. 113) = JA 2020 Finanzierungstätigkeit/Auszahlungen (REG_2020_2021_JA_Jahresabschluss S. 59): Plan-Spalte Ergebnis 11.097.380,03 / JA 11.097.380,03
+OK [3] Ist 2020 Finanzplan Z. 27 (HH2022_HP S. 113) = JA 2020 Finanzierungstätigkeit/Saldo (REG_2020_2021_JA_Jahresabschluss S. 59): Plan-Spalte Ergebnis -2.800.355,96 / JA -2.800.355,96
+OK [4] Ansatz 2022 Ergebnisplan Z. 9 (HH2022_HP S. 112) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 46): Plan 368.489.400,00 / JA 368.489.400,00
+OK [4] Ansatz 2022 Ergebnisplan Z. 17 (HH2022_HP S. 112) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 46): Plan 374.098.400,00 / JA 374.098.400,00
+OK [4] Ansatz 2022 Ergebnisplan Z. 18 (HH2022_HP S. 112) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 46): Plan -5.609.000,00 / JA -5.609.000,00
+OK [4] Ansatz 2022 Ergebnisplan Z. 22 (HH2022_HP S. 112) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 47): Plan -5.609.000,00 / JA -5.609.000,00
+OK [4] Ansatz 2022 Finanzplan Z. 8 (HH2022_HP S. 113) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 77): Plan 361.389.000,00 / JA 361.389.000,00
+OK [4] Ansatz 2022 Finanzplan Z. 15 (HH2022_HP S. 113) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 77): Plan 361.464.700,00 / JA 361.464.700,00
+OK [4] Ansatz 2022 Finanzplan Z. 16 (HH2022_HP S. 113) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 77): Plan -75.700,00 / JA -75.700,00
+OK [4] Ansatz 2022 Finanzplan Z. 19 (HH2022_HP S. 113) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 78): Plan 14.754.500,00 / JA 14.754.500,00
+OK [4] Ansatz 2022 Finanzplan Z. 22 (HH2022_HP S. 113) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 78): Plan 21.675.800,00 / JA 21.675.800,00
+OK [4] Ansatz 2022 Finanzplan Z. 23 (HH2022_HP S. 113) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 78): Plan -6.921.300,00 / JA -6.921.300,00
+OK [4] Ansatz 2022 Finanzplan Z. 25 (HH2022_HP S. 113) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 79): Plan 33.413.800,00 / JA 33.413.800,00
+OK [4] Ansatz 2022 Finanzplan Z. 26 (HH2022_HP S. 113) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 79): Plan 32.465.000,00 / JA 32.465.000,00
+OK [4] Ansatz 2022 Finanzplan Z. 27 (HH2022_HP S. 113) = JA-Spalte „Plan 2022“ (REG_2022_JA_Jahresabschluss S. 79): Plan 948.800,00 / JA 948.800,00
+OK [5] Nachtrag: je Planzeile bisheriger Ansatz und neuer Ansatz erfasst: 4 Zeilen; ohne bisherigen Ansatz 0 (Saldozeilen Teilfinanzplan ohne gedruckte Änderung)
+OK [5] Nachtrag Ergebnisplan: Σ Teilhaushalte = Gesamt (bisheriger und neuer Ansatz, Zeilen 1–22): alle Zeilen stimmen
+OK [5] Nachtrag „bisheriger Ansatz“ je Teilhaushalt (Z. 9/17) = Plan-Druck: alle stimmen
+
+43 Prüfungen, 33 ok, 10 Befunde

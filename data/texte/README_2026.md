@@ -44,6 +44,23 @@ Eine Zeile je Textabschnitt:
 3. **Seitenbelege:** Für alle 1.345 Zeilen steht die erste Textzeile wörtlich (Leerraum ignoriert) auf der belegten Seite (Produkte: Seite bis Seite+3). Stichprobe von Hand: Teil I S. 72 (36111 Elternbeiträge), S. 505 (42415 Ziele), S. 339 (11164 Beschreibung), NT S. 17 (Mehrzweckhalle Landsberg) – stimmen.
 4. **Bekannte Grenze:** Bei 54 Produktabschnitten (v. a. Produktverantwortung, zweispaltiges Layout mit Personaleinsatz) hat der Parser aus T2 die Spalte „Personaleinsatz“ abgetrennt; der Text ist wörtlich, aber nicht in Seitenreihenfolge zusammenhängend. Die Überschriftenerkennung im Vorbericht ist heuristisch: Tabellenzeilen werden teilweise als Zwischenüberschrift erkannt (z. B. „Eigenkapitalquote I“); Text und Seite bleiben davon unberührt.
 
+## Ergänzung Tabellen, Kennzahlen und Abbildungen (16.12.2026, Folgeauftrag)
+Zusätzliche 385 Zeilen (gesamt 1.730), gleiche Datei und Felder. `abschnitt` hat dafür zwei weitere Werte: `Tabelle` und `Abbildung` (Vorgabe Koordinator).
+
+| Teil | Zeilen | Verfahren |
+|---|---|---|
+| Tabellen im Vorbericht S. 19–90, Anlage 3 und NT S. 7–24 | 77 | pdfplumber-Tabellenerkennung, Zeilen wörtlich aus dem Textbereich der Tabelle; Text in Spalte 1, nachgestellte Zahlen je eine Spalte, Kopfzeile ungeteilt. `ueberschrift` = „Tabelle zu: <Abschnitt>“ |
+| Tabellen als Bild (Jugendamt S. 70, 72, 73, 75, 78, 79) | 8 | aus dem Seitenrender von Hand abgeschrieben, `ueberschrift` mit „[aus Bild abgeschrieben]“ |
+| Kennzahlen der Produktblätter | 141 | je Produkt und Kennzahlentabelle eine Markdown-Tabelle aus `data/hh2026/kennzahlen.csv` (Spalte `roh`, 2.951 Werte), `abschnitt` = `Tabelle`, `ueberschrift` = „Kennzahlen – <Tabelle>“ (Festlegung Koordinator, SCHEMA_EINHEITLICH) |
+| Produktverantwortung und Personaleinsatz | 148 | Kopfblock der Produktseite vollständig in Originalzeilen (schließt die bisher abgetrennte Spalte „Personaleinsatz“ ein) |
+| Abbildungen | 10 | Titel, Diagrammart, Legende; Werte aus Datenbeschriftung oder Verweis auf die Tabelle mit denselben Werten. Abfallmengen S. 86 „[aus Grafik abgelesen]“ (± 250 t, Teile von der Legende verdeckt) |
+
+**Ausgelassen:** Budgettabellen im Plan-Vorbericht (Erträge/Aufwendungen/Zuschuss je Budget) – Zahlen stehen bereits in `data/budgets_vorbericht.csv`; Teilergebnis- und Teilfinanzpläne (DB). Im Nachtrag sind die Budgettabellen enthalten (Plan/Plan neu/Nachtrag).
+
+**Prüfung:** Alle 2.647 Zahlen der erkannten Tabellen stehen auf der belegten Seite (Seitentext, Leerraum ignoriert). Bild-Tabellen und abgelesene Werte haben keine Textebene: von Hand gegen den Render (150 dpi) abgeschrieben, Stichprobe zweimal gelesen; P sollte sie gegen das PDF prüfen.
+
+**Zuordnung:** Tabellen erben `th/budget/amt/produkt` vom Textabschnitt der Seite, der die Tabelle enthält; nennt die Tabelle genau ein Berechtigungsbudget (z. B. NT „03-2 Straßenverkehrsamt“), gilt dieses. Bild-Tabellen tragen das Produkt aus ihrem Tabellenkopf (36341, 36342, 36343) bzw. Abschnitt (36111 Gastkinder, 36311 Schulsozialarbeit). Mehrbudget-Tabellen (NT S. 20–24) und allgemeine Vorberichtstabellen haben `budget`/`amt` `null`.
+
 ## Erzeugung
 `python3 -I data/texte/build_texte_2026.py` aus dem Repo-Root erzeugt die jsonl byte-gleich neu (zweimal geprüft, SHA-256 identisch).
 Liest nur `db/haushalt_2026.sqlite`, `data/dokumente_2026.csv`, `data/hh2026/produkte.csv`, `data/hh2026/amt_produkt.csv`.

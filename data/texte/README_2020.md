@@ -12,7 +12,7 @@ Texte **wörtlich** aus dem PDF (pdfplumber, seitenweise), keine Zusammenfassung
 **`seite` = PDF-Seite** (1-basiert). In Teil I ist das gleich der gedruckten Seite. In Teil II gilt: gedruckte Seite = PDF-Seite − 98
 (Beispiel: Produkt 01-11111, PDF S. 253 = gedruckt S. 155).
 
-## Umfang (1.046 Zeilen, rund 468.000 Zeichen)
+## Umfang (1.194 Zeilen: 1.046 Textabschnitte + 148 Tabellen/Abbildungen)
 | dokument | ebene | Zeilen | Inhalt |
 |---|---|---|---|
 | Plan | Vorbericht | 91 | Überblick, Satzung, Budgetierungsrichtlinie, Abkürzungen (abschnitt `Sonstiges`), Vorbericht I–IV mit Teilbudgets 1–9 und darin genannten Produkten (`th`/`budget`/`produkt_nr` gesetzt) |
@@ -27,6 +27,22 @@ nur der Nachtrags-Vorbericht nennt Unterbudgets mit Bezeichnung. Drei dort umbro
 („Stabstelle Soziale Steuerung“, „Grundsicherung für Arbeitsuchende“, „IT Miete & Wartung“). `ueberschrift` = gedruckte Abschnittsüberschrift.
 Mehrseitige Abschnitte: eine Zeile je Seite, Folgeseiten mit Zusatz „(Forts.)“.
 
+## Tabellen und Abbildungen (Folgeauftrag 16.12.2026, abschnitt `Tabelle` / `Abbildung`)
+| Fundort | Zeilen | Verfahren |
+|---|---|---|
+| Plan Teil I + Vorbericht (PDF S. 4–66) | 43 Tabellen | pdfplumber-Tabellenerkennung → Markdown (Kopf + alle Zeilen wörtlich); `ueberschrift` = Textzeile über der Tabelle; th/budget/produkt aus dem Textabschnitt der Seite |
+| Plan Anlagen 1–4 zum Vorbericht (S. 67–98, Querformat) | 32 Tabellen | `pdftotext -layout` je Seite als Codeblock (Spalten wie gedruckt), da gedrehte Seiten mit pdfplumber spiegelverkehrt gelesen werden |
+| NT Vorbericht (S. 9–27) | 24 Tabellen | wie Vorbericht Plan |
+| NT Anlagen zum Vorbericht (S. 29–63, Querformat) | 35 Tabellen | wie Anlagen Plan |
+| Bildtabellen (Plan S. 61 UMA-Kennzahlen, NT S. 22 Kennzahlen HzE und Inobhutnahmen) | 3 Tabellen | Seitenrender gesichtet und abgeschrieben, Kennzeichnung „[aus Grafik abgelesen]“ |
+| Grafiken (Plan S. 6, 22, 23, 30, 41, 57–60, 64) | 11 Abbildungen | Seitenrender gesichtet: Titel, Beschriftung, Werte. S. 30 Werte aus der Datentabelle der Grafik (exakt); S. 22 und S. 64 Werte abgelesen (Näherung, gekennzeichnet); übrige Diagramme stellen eine Tabelle derselben Seite dar (Verweis) |
+
+Hinweise zur Nutzung: Bei Tabellen mit unregelmäßigen Rahmen fasst pdfplumber mehrzeilige Zellen zusammen (z. B. NT S. 15: Erträge/Aufwendungen/Zuschuss
+in einer Zelle). Die Werte sind wörtlich, die Spaltenzuordnung ist bei solchen Zellen am Seitentext zu prüfen. Kennzahlen der Produktblätter stehen
+nur als abschnitt `Kennzahlen` (Text): die Tabellenerkennung verschob dort Spalten (21611, S. 351), daher keine zweite Fassung.
+Ausgelassen: Ergebnis-/Finanzplan, Teilergebnis- und Teilfinanzpläne (stehen in der DB), Stellenplan Teil II.
+Seit P-Hinweis zu #225: `th` bei Querbudgets (99-x) ist `null`, `budget` bleibt `99-x`.
+
 ## Prüfung
 - **Vollständigkeit Produkte:** Budgetseiten nennen 133 Produktnummern, Produkttexte liegen für alle 133 vor (keine Lücke, kein Überhang).
   132 Produkte haben eine Produktbeschreibung. 31131 (Eingliederungshilfe, ab 2020 im Produkt 31411) hat nur die Kopfseite.
@@ -36,7 +52,7 @@ Mehrseitige Abschnitte: eine Zeile je Seite, Folgeseiten mit Zusatz „(Forts.)�
   Händisch geprüft: Produkt 01-11111 auf PDF S. 253, Vorbericht „Teilbudget 7 – Jugend“ ab PDF S. 53.
 
 ## Lücken (bewusst nicht erfasst)
-- Zahlenseiten (Teilergebnis-/Teilfinanzpläne, 263 Seiten) und Anlagen zum Vorbericht (S. 67–98, Tabellen).
+- Zahlenseiten (Teilergebnis-/Teilfinanzpläne, 263 Seiten).
 - Erläuterungen im Stellenplan (Teil II S. 10–151) – keine Budgettexte.
 - Teil III (Wirtschaftspläne, `2020_Beschluss_HH-Plan_Teil-3-WP.pdf`), Beschlussvorlage und Anlagen 1–5 zum Beschluss (u. a. Abwägung Kreisumlage).
 - Bekannte Unschärfen: Produkttexte setzen bei Spiegelstrichen kein Leerzeichen („-Leitung“ statt „- Leitung“) wie pdfplumber es liest;
@@ -44,7 +60,7 @@ Mehrseitige Abschnitte: eine Zeile je Seite, Folgeseiten mit Zusatz „(Forts.)�
   ist „99-8 IT Miete & Wartung keine Ergebnisse,“ als Unterbudget-Überschrift erkannt.
 
 ## Verfahren
-`python3 -I data/texte/build_texte_2020.py` (aus dem Repo-Root, ca. 2 Minuten) erzeugt `texte_2020.jsonl` byte-gleich neu (zweimal geprüft).
+`python3 -I data/texte/build_texte_2020.py` (aus dem Repo-Root, ca. 2 Minuten) erzeugt `texte_2020.jsonl` byte-gleich neu (zweimal geprüft). Benötigt pdfplumber und `pdftotext` (poppler-utils).
 Seitenweise Extraktion mit pdfplumber; Abschnittsgrenzen an den gedruckten Überschriften (Produktseiten: feste Feldüberschriften;
 Vorbericht: römische Gliederung, „Teilbudget N –“, „Produkt NNNNN –“; Nachtrag zusätzlich „TT-n Name“). Kopfzeilen (Druckvorlagenpfad,
 „Teilergebnisplan“, Seitenzahl) entfernt.

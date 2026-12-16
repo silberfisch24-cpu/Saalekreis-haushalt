@@ -185,6 +185,8 @@ def abgleich_anl2(con):
     # Ergebnisplan neu = Teil I
     r = con.execute("SELECT betrag_neu FROM planaenderung WHERE erlaeuterung='Ergebnisplan'").fetchone()
     t1 = con.execute("SELECT betrag_eur, seite FROM wert WHERE plan='Ergebnisplan' AND ebene='gesamt' AND zeile_nr=22 AND jahr=2027").fetchone()
+    if t1 is None:  # Vorjahres-DBs (2020–2023) reichen nicht bis 2027 und haben keine Anl.-2-Liste
+        return out
     out.append(_r("Abgleich", "Anl. 2 Ergebnisplan „Plan neu“ = Jahresergebnis 2027 Teil I", r and abs(r[0] - t1[0]) <= TOL,
                   f"Anl. 2: {r and r[0]} / Teil I S. {t1[1]}: {t1[0]}", dokument_id="HH2027_T1", seite=t1[1]))
     # Einzelpositionen ohne Maßnahme: „Plan neu“ = Kontowert 2027 in Teil I

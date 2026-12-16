@@ -310,7 +310,7 @@ for (nr, seite, tab), zs in KZ.items():
           "|" + "---|" * (len(spalten) + 2)]
     for k, e in namen:
         md.append(f"| {k} | {e} | " + " | ".join(wert.get((k, e, sp), "") for sp, _, _ in spalten) + " |")
-    row(seite, "Produkt", "Kennzahlen", tab, "\n".join(md), **prodfelder(nr))
+    row(seite, "Produkt", "Tabelle", tab, "\n".join(md), **prodfelder(nr))
 
 # ---------- 6. Abbildungen und Bildtabellen (vom Seitenbild erfasst, data/texte/abbildungen_2027.json) ----------
 for a in json.load(open(ROOT / "data/texte/abbildungen_2027.json", encoding="utf-8")):

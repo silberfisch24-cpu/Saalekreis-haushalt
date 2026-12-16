@@ -24,9 +24,9 @@ th, budget, amt, produkt_nr, produkt_name, abschnitt (Beschreibung|Ziele|Auftrag
 | Plan | Teilhaushalt | Beschreibung | 16 | Einleitungsseiten Budget 1–10 (Produktgliederung, Budgeteinheiten) |
 | Plan | Produkt | Beschreibung/Ziele/Auftragsgrundlage/Rechtsbindung/Personal/Erlaeuterung | 1.043 | Bestand `db/haushalt_2025.sqlite` (= `data/hh2025/produktinfo.jsonl`, 1.042) + 1 ergänzte Erläuterung (S. 690) |
 | Nachtrag | Vorbericht | Erlaeuterung | 21 | Vorbericht 1. Nachtrag S. 7–17 + Korrekturblatt S. 17 (`2025_NT1_Korrektur-Vorbericht-Ruecklagen.pdf`) |
-| Plan | Vorbericht | Tabelle | 79 | Tabellen S. 7 und S. 19–85 als Markdown (pdfplumber, Kopf + alle Zeilen wörtlich), dazu 2 Tabellen nur als Bild (S. 71, 74, abgeschrieben) |
+| Plan | Vorbericht | Tabelle | 77 | Tabellen S. 7 und S. 19–85 als Markdown (pdfplumber, Kopf + alle Zeilen wörtlich), darin 2 Tabellen nur als Bild (S. 71, 74, abgeschrieben) |
 | Plan | Vorbericht | Abbildung | 7 | Grafiken S. 6, 22, 23, 31, 36, 66, 82 (Seiten gerendert und gelesen) |
-| Nachtrag | Vorbericht | Tabelle | 11 | Tabellen im Nachtrag-Vorbericht S. 8–16 |
+| Nachtrag | Vorbericht | Tabelle | 13 | Tabellen im Nachtrag-Vorbericht S. 8–16 |
 
 Abschnitt-Zuordnung Produktinfo: Produktbeschreibung und Zielgruppe → Beschreibung; Produktverantwortung und Personaleinsatz → Personal;
 Rechtsbindungsgrad → Rechtsbindung; die Originalbezeichnung steht in `ueberschrift`.

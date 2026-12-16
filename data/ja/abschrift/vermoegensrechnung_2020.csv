@@ -1,0 +1,69 @@
+seite;abschnitt;nr;position;beginn;ende
+50;Aktiva;1;Anlagevermögen;230.569.980,74;231.892.423,90
+50;Aktiva;1.1;Immaterielles Vermögen;5.384.550,62;6.353.256,95
+50;Aktiva;1.2;Sachanlagevermögen;203.980.035,38;204.344.886,35
+50;Aktiva;1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;332.195,55;349.492,35
+50;Aktiva;1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;111.994.524,23;109.608.789,71
+50;Aktiva;1.2.3;Infrastrukturvermögen;67.644.295,52;66.186.275,44
+50;Aktiva;1.2.4;Bauten auf fremden Grund und Boden;20.857,67;17.878,91
+50;Aktiva;1.2.5;Kunstgegenstände, Kulturdenkmäler;3.739.351,71;3.743.694,71
+50;Aktiva;1.2.6;Maschinen und technische Anlagen, Fahrzeuge;1.501.084,89;1.473.006,81
+50;Aktiva;1.2.7;Betriebsvorrichtungen, Betriebs- und Geschäftsausstattung, Nutzpflanzungen und Nutztiere;8.275.969,29;8.308.272,40
+50;Aktiva;1.2.8;geleistete Anzahlungen, Anlagen im Bau;10.471.756,52;14.657.476,02
+50;Aktiva;1.3;Finanzanlagevermögen;21.205.394,74;21.194.280,60
+50;Aktiva;1.3.1;Anteile an verbundenen Unternehmen;19.639.867,88;19.639.867,88
+50;Aktiva;1.3.2;Beteiligungen;465.944,50;465.944,50
+50;Aktiva;1.3.3;Sondervermögen;1,00;1,00
+50;Aktiva;1.3.4;Ausleihungen;1.099.581,36;1.088.467,22
+50;Aktiva;1.3.5;Wertpapiere;0,00;0,00
+50;Aktiva;2;Umlaufvermögen;70.928.280,82;79.497.005,26
+50;Aktiva;2.1;Vorräte;0,00;0,00
+50;Aktiva;2.2;öffentlich-rechtliche Forderungen;29.228.370,52;30.017.534,82
+50;Aktiva;2.2.1;öffentlich-rechtliche Forderungen aus Dienstleistungen;817.471,48;1.386.051,16
+50;Aktiva;2.2.2;sonstige öffentlich-rechtliche Forderungen;28.410.899,04;28.631.483,66
+50;Aktiva;2.3;privatrechtliche Forderungen, sonstige Vermögensgegenstände;2.848.648,87;4.471.733,50
+50;Aktiva;2.3.1;privatrechtliche Forderungen aus Lieferungen und Leistungen;438.559,70;411.677,17
+50;Aktiva;2.3.2;sonstige privatrechtliche Forderungen;2.410.089,17;4.060.056,33
+50;Aktiva;2.3.3;sonstige Vermögensgegenstände;0,00;0,00
+50;Aktiva;2.4;liquide Mittel;38.851.261,43;45.007.736,94
+50;Aktiva;2.4.1;Sichteinlagen bei Banken und Kreditinstituten;33.545.691,17;44.760.158,32
+50;Aktiva;2.4.2;sonstige Einlagen;5.000.000,00;0,00
+50;Aktiva;2.4.3;Bargeld;305.570,26;247.578,62
+50;Aktiva;3;Aktive Rechnungsabgrenzungsposten;7.308.897,44;7.318.696,51
+50;Aktiva;Summe;Bilanzsumme Aktiva;308.807.159,00;318.708.125,67
+51;Passiva;4;Nicht durch Eigenkapital gedeckter Fehlbetrag;0,00;0,00
+51;Passiva;1;Eigenkapital;113.878.566,35;124.407.871,47
+51;Passiva;1.1;Rücklagen;106.807.232,79;108.872.740,03
+51;Passiva;1.1.1;Rücklage aus der Eröffnungsbilanz;48.145.335,48;48.225.225,48
+51;Passiva;1.1.2;Rücklagen aus Überschüssen des ordentlichen Ergebnisses;57.945.736,85;59.931.354,09
+51;Passiva;1.1.3;Rücklagen aus Überschüssen des außerordentlichen Ergebnisses;716.160,46;716.160,46
+51;Passiva;1.2;Sonderrücklagen;4.173.365,90;5.085.716,32
+51;Passiva;1.3;Fehlbetragsvortrag;0,00;0,00
+51;Passiva;1.4;Jahresergebnis (Jahresüberschuss/Jahresfehlbetrag);2.897.967,66;10.449.415,12
+51;Passiva;2;Sonderposten;119.437.770,25;123.345.887,01
+51;Passiva;2.1;Sonderposten aus Zuwendungen;85.269.525,96;87.276.283,03
+51;Passiva;2.2;Sonderposten aus Beiträgen;0,00;0,00
+51;Passiva;2.3;Sonderposten für den Gebührenausgleich;274.611,70;1.026.792,85
+51;Passiva;2.4;Sonderposten aus Anzahlungen;19.536.860,70;21.213.369,09
+51;Passiva;2.5;sonstige Sonderposten;14.356.771,89;13.829.442,04
+51;Passiva;3;Rückstellungen;10.432.114,89;6.792.271,41
+51;Passiva;3.1;Rückstellungen für Pensionen und Beihilfen;598.163,00;607.025,00
+51;Passiva;3.2;Rückstellungen für die Rekultivierung und Nachsorge von Abfalldeponien;1.566.901,04;1.537.466,19
+51;Passiva;3.3;Rückstellungen für die Sanierung von Altlasten;0,00;0,00
+51;Passiva;3.4;Rückstellungen für unterlassene Instandhaltungen;4.113.919,73;1.700.557,95
+51;Passiva;3.5;sonstige Rückstellungen;4.153.131,12;2.947.222,27
+51;Passiva;3.5.1;Verdienstzahlungen in der Freistellungsphase im Rahmen der ATZ, abzugeltender Urlaubsanspruch u. ähnl.;1.092.156,51;1.229.680,35
+51;Passiva;3.5.2;ungewisse Verbindlichkeiten im Rahmen des Finanzausgleichs und aus Steuer- und Sonderabgabeschuldverhältnissen;0,00;0,00
+51;Passiva;3.5.3;drohende Verpflichtungen aus anhängigen Gerichtsverfahren;102.100,22;140.017,90
+51;Passiva;3.5.4;drohende Verluste aus schwebenden Geschäften und laufenden Verfahren;0,00;0,00
+51;Passiva;3.5.5;sonstige Verpflichtungen gegenüber Dritten oder aufgrund von Rechtsvorschriften;2.958.874,39;1.577.524,02
+51;Passiva;4;Verbindlichkeiten;58.381.977,02;55.768.500,66
+51;Passiva;4.1;Anleihen;0,00;0,00
+51;Passiva;4.2;Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsfördermaßnahmen;43.102.551,71;40.201.197,65
+51;Passiva;4.3;Verbindlichkeiten aus Liquiditätskrediten;0,00;0,00
+51;Passiva;4.4;Verbindlichkeiten aus Vorgängen, die Kreditaufnahmen wirtschaftlich gleichkommen;73.642,50;69.093,00
+51;Passiva;4.5;Verbindlichkeiten aus Lieferungen und Leistungen;4.228.550,07;4.441.756,58
+51;Passiva;4.6;Verbindlichkeiten aus Transferleistungen;6.452.988,95;7.793.633,46
+52;Passiva;4.7;sonstige Verbindlichkeiten;4.524.243,79;3.262.819,97
+52;Passiva;5;Passive Rechnungsabgrenzungsposten;6.676.730,49;8.393.595,12
+52;Passiva;Summe;Bilanzsumme Passiva;308.807.159,00;318.708.125,67

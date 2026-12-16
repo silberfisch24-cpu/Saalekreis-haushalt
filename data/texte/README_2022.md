@@ -1,6 +1,6 @@
 # Verwaltungstexte Haushaltsplan 2022 – `texte_2022.jsonl`
 
-Stand 16.12.2026 · 124 Textabschnitte · Schema identisch zu den übrigen Jahren (siehe Auftrag Koordinator).
+Stand 16.12.2026 · 239 Zeilen: 124 Textabschnitte, 102 Tabellen, 13 Abbildungen · Schema identisch zu den übrigen Jahren (siehe Auftrag Koordinator).
 
 ## Quellen
 | dokument | quelle_pdf | erfasste Seiten (PDF-Seite = gedruckte Seite) |
@@ -26,5 +26,16 @@ Text mit `pdfplumber` (0.11) seitenweise gelesen, wörtlich übernommen (inkl. T
 - **Vollständigkeit Struktur:** alle 10 Teilhaushalte (Vorbericht + Einleitungsseite), alle 19 Amtsbudgets/Querbudgets mit Überschrift im Vorbericht, alle 16 Produktüberschriften des Vorberichts erfasst. Die Produktübersicht (S. 109–110) nennt 135 Produkte; nur diese 16 haben 2022 eigene Vorberichtstexte – Einzelproduktbeschreibungen (Ziele, Kennzahlen je Produkt) enthält der Plan 2022 **nicht** (Teilhaushalte S. 261–303 = Produktliste + Teilergebnis-/Teilfinanzplan).
 - **Seitenbelege:** automatisch – Anfang (40 Zeichen) jedes Abschnitts liegt auf der angegebenen Seite: 124/124. Stichprobe manuell (S. 25, 59, 63, 74, 273) gegen Seitentext: korrekt.
 
+
+## Tabellen und Abbildungen (Ergänzung 16.12.2026, Folgeauftrag Koordinator)
+- `abschnitt="Tabelle"` (102): alle linierten Tabellen (`pdfplumber.find_tables`, ≥ 2 Zeilen × 2 Spalten) im Vorbericht S. 24–73 (71), in den Anlagen zum Vorbericht S. 77–107 (31: Anlage 1 Erhaltungsaufwand 20, Anlage 2 Investitionsprogramm 6, Anlage 3 bewegliches Anlagevermögen 4, Anlage 4 Zuweisungen/Zuschüsse 1) und im Nachtrags-Vorbericht S. 6 (2). `text` = Markdown, erste Zeile = Kopf, alle Zellen wörtlich (Zeilenumbrüche in Zellen → Leerzeichen).
+  - `ueberschrift`: „Abbildung n …“ bei Tabellen, die der Plan selbst als Abbildung beschriftet (S. 35, 37, 38); „Budgettabelle NN-N …“ bei den Ergebnis-Tabellen je Budget/Produkt; sonst die Zeile über der Tabelle (z. B. „Entwicklung der Verschuldung“), ersatzweise „Tabelle S. n“. Anlagen: Name der Anlage.
+  - Zuordnung `th/budget/amt/produkt_*`: Budget- bzw. Produktkennung aus den ersten Tabellenzeilen, sonst der Textabschnitt, der den Text direkt über der Tabelle enthält. Anlagen: ohne Zuordnung (`null`), Produkt-/Sachkonto steht in der Tabelle.
+  - Anlage 1/2: mehrzeilige Zellen fasst `pdfplumber` teils zu einer Zelle zusammen (mehrere Maßnahmen/Werte in einer Zelle). Inhalt vollständig, Zeilenzuordnung Wert↔Maßnahme dort nur über die Reihenfolge. Anlage 3 (S. 103–106) hat keine Linien → Seitentext zeilenweise.
+  - Die Budget-Ergebnistabellen (Erträge/Aufwendungen/Zuschuss) stehen 2022 nicht in der DB und wurden deshalb aufgenommen. Teilergebnis-/Teilfinanzpläne S. 262–303 und Gesamtpläne S. 111–116 bleiben ausgelassen.
+- `abschnitt="Abbildung"` (13): alle Grafiken des Vorberichts per Seitenrender gesichtet (S. 25, 26, 27, 34 ×2, 38 ×2, 46, 51 ×2, 61 ×2, 72). `text` = Titel, Achsen/Legende, Werte. Werte aus Datenbeschriftung übernommen (S. 38, 61) bzw. Verweis auf die gleichwertige Tabelle derselben Seite; geschätzte Werte nur S. 25 (Punkt EöB), S. 51 (BuT-Linien) und S. 72 (Abfallmengen 2014–2020), dort `ueberschrift` mit „[aus Grafik abgelesen]“.
+- Die Tabellenzeilen stehen weiterhin auch im Fließtext der `Erlaeuterung`-Abschnitte (wörtlicher Seitentext); Auswertungen sollten Tabellen über `abschnitt="Tabelle"` lesen.
+- Laufzeit Skript ca. 35 s; Ausgabe byte-gleich reproduzierbar (zweimal erzeugt, gleicher md5).
+
 ## Lücken (bewusst nicht erfasst)
-- Stellenplan S. 117–260 (nur Tabellen, keine Erläuterungstexte), Anlagen 1–4 zum Vorbericht S. 77–107 (Tabellen mit Stichwort-Erläuterungen je Maßnahme), Haushaltssatzung S. 9–10 und NT S. 3–4, Teil II (Wirtschaftspläne/JA 2020 Eigenbetriebe), Beschlussvorlagen und Abwägung Kreisumlage (`2022_Beschluss_Anl3*`).
+- Stellenplan S. 117–260 (Stellentabellen je Produkt, keine Erläuterungstexte; Stellenplan gehört zu T4), Haushaltssatzung S. 9–10 und NT S. 3–4, Teil II (Wirtschaftspläne/JA 2020 Eigenbetriebe), Beschlussvorlagen und Abwägung Kreisumlage (`2022_Beschluss_Anl3*`).

@@ -27,7 +27,7 @@ Vorjahresdatenaufnahme (E-007).
     Investitionen 2019–2027 (Ansatz, Übertrag, Ist, Quote), Teilhaushalte 2024/2025, Breitband und RPA-Beispiele,
     Bauunterhaltung 5211/5221, Faktencheck; `out/a4_pruefungen.txt`, `out/a4_mittelabfluss.csv`, `out/a4_mittelabfluss.svg`
   - Keine DB-Aufnahme: Vorjahreswerte als Textbelege aus Vorberichten, JA 2023/2024 und RPA-Prüfberichten
-- **Nachtschicht 03./04.12.2026** (Vorgabe Christian, Checkliste `docs/NACHTSCHICHT_CHECKLISTE.md` B3–B7, C5; Überwachung Ü):
+- **Nachtschicht 03./04.12.2026** (Vorgabe Christian, Checkliste `docs/archiv/NACHTSCHICHT_CHECKLISTE.md` B3–B7, C5; Überwachung Ü):
   - B6/C5 `A5_TREFFSICHERHEIT.md` (neu, Generator `erzeuge_a5_treffsicherheit.py`): Jahresergebnis Plan (Satzung, Nachtrag)
     gegen Ist 2019–2025, Finanzmittelbestand-Prognosen der Pläne 2022–2027 gegen Ist 2021–2025, wandernde Finanzplanung
     2025–2028 aus HH 2024–2027, Faktencheck; `out/a5_pruefungen.txt` (40/40)

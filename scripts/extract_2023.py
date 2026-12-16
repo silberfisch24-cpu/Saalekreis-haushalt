@@ -8,13 +8,14 @@ Vorgehen (keine OCR-Werte in der DB, Regel P: nichts raten):
   1. Produkt- und Kontowerte aus der Textebene (data/hh2023/plaene_text.csv).
   2. Teilergebnisplan je Teilhaushalt und Gesamtergebnisplan als Summe der Produkte BERECHNET (Spalte hinweis
      „berechnet: Σ Produkte …; gedruckt nur als Bild S. x“). Seite = Bildseite, auf der der Wert gedruckt steht.
-  3. Teilfinanzpläne und Gesamtfinanzplan: Lücke (nur Bild, keine Produktebene zum Nachrechnen).
+  3. Gesamtfinanzplan, nur Spalte Ansatz 2023: „Quelle Folgeplan“ = Spalte „Ansatz Vorjahr“ des HH 2024 (Kurzfassung,
+     Textebene, db/haushalt_2024.sqlite), dokument_id HH2024_KF mit dessen Seite. Übrige Spalten und Teilfinanzpläne: Lücke.
 Prüfung der berechneten Werte gegen Satzung § 1, JA 2023 (Spalte Plan), HH 2024 (Spalte Ansatz 2023), HH 2022
 (Finanzplanung 2023), JA 2021 (Ergebnis): tests/plausi_vorjahre.py 2023 und tests/abgleich_2023.py.
 
 Aufruf: python3 -I scripts/extract_2023.py   (nach extract_vorjahre.py … plaene_text.csv 2023)
 """
-import collections, csv, pathlib
+import collections, csv, pathlib, sqlite3
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = ROOT / "data" / "hh2023"
@@ -42,8 +43,16 @@ if __name__ == "__main__":
                         budget_kz=kz, produkt_nr="", sachkonto="", bereich="", zeile_nr=z, position=pos[z], jahr=jahr,
                         art=art, betrag_eur=round(v, 2),
                         hinweis=f"berechnet: {quelle} (Textebene); gedruckt nur als Bild S. {seite}"))
+    fp = sqlite3.connect(ROOT / "db" / "haushalt_2024.sqlite").execute(
+        """SELECT dokument_id, seite, bereich, zeile_nr, position, betrag_eur FROM wert WHERE plan='Finanzplan'
+           AND ebene='gesamt' AND jahr=2023 AND art='Ansatz' ORDER BY zeile_nr""").fetchall()
+    for dok, seite, ber, z, p, v in fp:
+        out.append(dict(dokument_id=dok, seite=seite, plan="Finanzplan", ebene="gesamt", budget_kz="", produkt_nr="",
+                        sachkonto="", bereich=ber, zeile_nr=z, position=p, jahr=2023, art="Ansatz", betrag_eur=v,
+                        hinweis=f"Quelle Folgeplan: HH 2024 Kurzfassung, Spalte Ansatz 2023 (Vorjahr), S. {seite}; "
+                                f"im HH 2023 nur als Bild S. 107–108"))
     with open(D / "plaene.csv", "w", newline="") as fh:
         wr = csv.DictWriter(fh, fieldnames=FIELDS)
         wr.writeheader()
         wr.writerows(out)
-    print(f"{D / 'plaene.csv'}: {len(out)} Werte, davon berechnet {len(summe)}")
+    print(f"{D / 'plaene.csv'}: {len(out)} Werte, davon berechnet {len(summe)}, Quelle Folgeplan {len(fp)}")

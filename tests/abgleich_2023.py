@@ -22,5 +22,7 @@ for db, art, name in (("haushalt_2024.sqlite", "Ansatz", "HH 2024, Spalte Ansatz
     fehlt = sorted(set(a) - set(b))
     print(f"{'OK ' if not abw else '!! '}{name}: {len(gem)} Werte verglichen, {len(abw)} Abweichungen, "
           f"{len(fehlt)} ohne Gegenwert ({sorted({k[1] for k in fehlt})})")
-    for k, x, y in abw[:20]:
+    g = [x for x in abw if x[0][0] == "gesamt"]
+    print(f"   davon Gesamtebene: {len(g)} Abweichungen")
+    for k, x, y in (g + [x for x in abw if x[0][0] != "gesamt"])[:20]:
         print(f"   {k}: 2023 berechnet {x:,.2f} / {name} {y:,.2f}")

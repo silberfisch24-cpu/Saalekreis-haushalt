@@ -22,6 +22,12 @@ Jetzt **1.433 Zeilen**. Neu:
 - Prüfung: Für alle Tabellenzeilen steht jedes Wort/jede Zahl auf der Belegseite (Ausnahme: 2 Spaltenköpfe mit „*“ aus der DB). Sichtvergleich mit dem Seitenbild für S. 26, 27, 36, 37, 38, 40, 62, 63, 76, 82: übereinstimmend. Skript zweimal gelaufen, Ausgabe byte-gleich.
 - Grenzen: Kleine Tabellen ohne Rahmenlinien (z. B. Landkreis-/Landeszuweisung KiFöG S. 76, Formelzeilen der Bilanzkennzahlen S. 23–25) erkennt pdfplumber nicht als Tabelle; sie stehen weiter im Fließtext. Bei einigen Tabellen ist der „Titel“ eine Kopfzeile (z. B. „2023 2024 2025 2026“). Achsenbeschriftungen von Vektordiagrammen (z. B. S. 41) stehen zusätzlich im Fließtext.
 
+### Nacharbeit „ein Betrag je Zelle“ (16.12.2026, Vorgabe Koordinator/P)
+- Blöcke mit untereinander gedruckten Beträgen (Erträge/Aufwendungen/Zuschuss, „darunter“-Zeilen, Fallzahlen) sind in Einzelzeilen mit eigener Bezeichnung aufgeteilt; umbrochene Bezeichnungen werden wieder zusammengesetzt, eine überzählige erste Zeile (z. B. „99-1 Personalbudget“, „SGB XII“) steht als Zwischenzeile ohne Beträge davor.
+- Leere Zwischenspalten aus verbundenen Zellen sind entfernt; Wertzeilen ohne Bezeichnung, die zum Bezeichnungsblock der Vorzeile gehören, sind angehängt (z. B. S. 59 SGB XII).
+- Zwei Tabellen liest pdfplumber mit verschobenen Spalten; sie sind vom Seitenbild erfasst und ersetzen die automatische Fassung (`ersetzt_tabelle` in `abbildungen_2027.json`): S. 37 Abschreibungen/Sonderposten/Tilgung, S. 79 Kennzahlen Schulsozialarbeit.
+- Ergebnis: 0 Zellen mit mehr als einem Betrag. Einzige Zelle mit zwei Zahlengruppen ist eine Bezeichnung mit Kontonummern (S. 77, „531207/51.1003 + 531809/51.1003*“), kein Betrag.
+
 ## Inhalt Erstfassung #229 (1.181 Zeilen, rund 466.000 Zeichen)
 | ebene | Zeilen | Herkunft |
 |---|---|---|

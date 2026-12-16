@@ -86,20 +86,99 @@ def spalten_zahl(daten):
     return sum(1 for j in range(max(len(r) for r in daten)) if any(j < len(r) and (r[j] or "").strip() for r in daten))
 
 
+BETRAG = re.compile(r"^[-+]?\d{1,3}(?:\.\d{3})*(?:,\d+)?\s*(?:%|€)?$|^[-+]?\d+(?:,\d+)?\s*(?:%|€)?$")
+FORTS_ENDE = ("-", ",", "&", " und", " bei", " im", " in", " zur", " zum", " für", " von", " der", " des", " nach")
+
+
+def label_zeilen(teile):
+    """Umbrochene Bezeichnungen wieder zusammenfügen (Zeile endet mit Bindewort/Trennstrich oder Folgezeile klein/Klammer)."""
+    out = []
+    for t in teile:
+        klein = t[:1].islower() and t.split()[0] not in ("sonstige", "sonstiges", "davon", "darunter", "nachrichtlich")
+        offen = bool(out) and out[-1].split()[-1][:1].islower() and not out[-1].endswith(":") \
+            and out[-1].strip() not in ("davon", "darunter")
+        if out and (out[-1].endswith(FORTS_ENDE) or klein or offen or t.startswith("(")):
+            out[-1] = (out[-1][:-1] if out[-1].endswith("-") and t[:1].islower() else out[-1] + " ") + t
+        else:
+            out.append(t)
+    return out
+
+
+def zeile_aufteilen(r):
+    """Ein Betrag je Zelle: Block mit untereinander gedruckten Beträgen in Einzelzeilen mit eigener Bezeichnung."""
+    r = list(r)
+    # mehrere Beträge mit Leerzeichen in einer Zelle, rechts daneben leere Zellen: auf die Nachbarzellen verteilen
+    for j in range(1, len(r)):
+        tok = r[j].split()
+        if len(tok) > 1 and "\n" not in r[j] and all(BETRAG.match(t) for t in tok) \
+                and j + len(tok) <= len(r) and not any(r[j + 1:j + len(tok)]):
+            r[j:j + len(tok)] = tok
+    teile = []
+    for c in r:
+        ts = []
+        for x in (y.strip() for y in c.split("\n")):
+            if not x:
+                continue
+            if ts and BETRAG.match(ts[-1].split()[0]) and not BETRAG.match(x) and x[:1].islower():
+                ts[-1] += " " + x          # z. B. "16,00" + "kumuliert"
+            else:
+                ts.append(x)
+        teile.append(ts or [""])
+    wert_sp = [j for j in range(1, len(r)) if len(teile[j]) >= 2 and all(BETRAG.match(x.split()[0]) for x in teile[j] if x)]
+    if not wert_sp:
+        return [[c.replace("\n", "<br>") for c in r]]
+    k = max(len(teile[j]) for j in wert_sp)
+    lab = label_zeilen([x for x in teile[0] if x.strip()]) if r[0] else []
+    if len(lab) > k:   # überzählige führende Zeilen = Zwischenüberschrift des Blocks
+        kopf = [" ".join(lab[:len(lab) - k])] + [""] * (len(r) - 1)
+        lab = lab[len(lab) - k:]
+    else:
+        kopf = None
+    lab = lab + [""] * (k - len(lab))
+    zeilen = [kopf] if kopf else []
+    for i in range(k):
+        z = [lab[i]]
+        for j in range(1, len(r)):
+            if j in wert_sp:
+                z.append(teile[j][i] if i < len(teile[j]) else "")
+            else:
+                z.append(r[j].replace("\n", "<br>") if i == 0 else "")
+        zeilen.append(z)
+    return zeilen
+
+
+def spalten_verdichten(zeilen_):
+    """Leere Zwischenspalten aus verbundenen Zellen: benachbarte Spalten zusammenlegen, die nie gleichzeitig belegt sind."""
+    j = 0
+    while zeilen_ and j < len(zeilen_[0]) - 1:
+        if not any(r[j] and r[j + 1] for r in zeilen_):
+            zeilen_ = [r[:j] + [r[j] or r[j + 1]] + r[j + 2:] for r in zeilen_]
+        else:
+            j += 1
+    return zeilen_
+
+
 def md_tabelle(daten):
-    """pdfplumber-Zellen -> Markdown, wörtlich; Zeilenumbrüche in Zellen als <br>."""
-    zeilen_ = [[norm(c or "").strip().replace("\n", "<br>") for c in r] for r in daten]
-    # verbundene Zellen: wenn nach Entfernen leerer Zellen alle Zeilen gleich lang sind, so ausgeben
-    dicht = [[c for c in r if c] for r in zeilen_]
-    if len({len(r) for r in dicht}) == 1:
-        zeilen_ = dicht
-    breite = max(len(r) for r in zeilen_)
-    zeilen_ = [r + [""] * (breite - len(r)) for r in zeilen_]
-    spalten = [j for j in range(breite) if any(r[j] for r in zeilen_)]
-    zeilen_ = [[r[j].replace("|", "/") for j in spalten] for r in zeilen_ if any(r[j] for j in spalten)]
-    if not zeilen_:
+    """pdfplumber-Zellen -> Markdown, wörtlich; ein Betrag je Zelle; sonstige Zeilenumbrüche in Zellen als <br>."""
+    roh = [[norm(c or "").strip() for c in r] for r in daten]
+    breite = max(len(r) for r in roh)
+    roh = [r + [""] * (breite - len(r)) for r in roh]
+    spalten = [j for j in range(breite) if any(r[j] for r in roh)]
+    roh = spalten_verdichten([[r[j] for j in spalten] for r in roh if any(r[j] for j in spalten)])
+    if not roh:
         return ""
-    out = ["| " + " | ".join(zeilen_[0]) + " |", "|" + "---|" * len(spalten)]
+    # Zeilen ohne Bezeichnung, deren Beträge zu einem Bezeichnungsblock der Vorzeile gehören, anhängen
+    zus = []
+    for r in roh:
+        if zus and not r[0] and any(r[1:]) and zus[-1][0] and \
+                len(label_zeilen([x for x in zus[-1][0].split("\n") if x.strip()])) > \
+                max(len([x for x in c.split("\n") if x.strip()]) for c in zus[-1][1:]):
+            zus[-1] = [zus[-1][0]] + [("\n".join(x for x in (a, b) if x)) for a, b in zip(zus[-1][1:], r[1:])]
+        else:
+            zus.append(list(r))
+    zeilen_ = [z for r in zus for z in zeile_aufteilen(r)]
+    zeilen_ = [[c.replace("|", "/") for c in r] for r in zeilen_ if any(r)]
+    out = ["| " + " | ".join(zeilen_[0]) + " |", "|" + "---|" * len(zeilen_[0])]
     out += ["| " + " | ".join(r) + " |" for r in zeilen_[1:]]
     return "\n".join(out)
 
@@ -136,6 +215,10 @@ def seitenstrom(s):
         out = out[1:]
     return out
 
+
+BILDER = json.load(open(ROOT / "data/texte/abbildungen_2027.json", encoding="utf-8"))
+# Tabellen, die pdfplumber verschoben liest: vom Seitenbild erfasste Fassung ersetzt die automatische
+ERSATZ = {(a["seite"], a["ersetzt_tabelle"]): a for a in BILDER if a.get("ersetzt_tabelle")}
 
 # ---------- 2. Vorbericht S. 19-94 ----------
 ROEM = re.compile(r"^(?:I|II|III|IV|V|VI|VII)\.\s+[A-ZÄÖÜ]")
@@ -186,6 +269,9 @@ for s in range(19, 95):
         if l.startswith(TABMARK):
             flush()
             titel, md = TABELLEN[(s, int(l[len(TABMARK):]))]
+            ers = next((a for (es, key), a in ERSATZ.items() if es == s and key in md), None)
+            if ers:
+                titel, md = ers["titel"], ers["text"]
             # Budgettabelle (Erträge/Aufwendungen/Zuschuss): Kennziffer aus erster Spalte -> neuer Budgetabschnitt
             kz = None
             for zeile in md.split("\n")[2:]:
@@ -313,7 +399,9 @@ for (nr, seite, tab), zs in KZ.items():
     row(seite, "Produkt", "Tabelle", tab, "\n".join(md), **prodfelder(nr))
 
 # ---------- 6. Abbildungen und Bildtabellen (vom Seitenbild erfasst, data/texte/abbildungen_2027.json) ----------
-for a in json.load(open(ROOT / "data/texte/abbildungen_2027.json", encoding="utf-8")):
+for a in BILDER:
+    if a.get("ersetzt_tabelle"):
+        continue
     felder = prodfelder(a["produkt_nr"]) if a.get("produkt_nr") else {}
     for k in ("th", "budget", "amt"):
         if a.get(k) is not None:

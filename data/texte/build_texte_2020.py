@@ -153,7 +153,8 @@ import subprocess, collections
 import collections
 # Spaltentext (pdftotext -layout) -> Markdown-Tabelle über Zeichenpositionen
 AMT_L = re.compile(r'^(?:VE\s?)?(?:-?\s?\d{1,3}(?:\.\d{3})+(?:,\d+)?|-?\s?\d{1,3}(?:,\d+)?|-?\s?\d+,\d+)$|^-$')
-HEADKW = re.compile(r'\b(19|20)\d\d\b|Plan|Nachtrag|Ergebnis|Finanzplan|Maßnahme|Bemerkung|Produkt|Bezeichnung|Sach|konto|Objekt|Differenz|Erhöhung|Minderung|in T?EUR|Kennzahl|Projekt|Kostenträger|SK\b|Veränderung')
+HEADKW = re.compile(r'(?<![\d.,/:-])(19|20)\d\d(?![\d.,/:-])')
+HEADKW2 = re.compile(r'Plan|Nachtrag|Finanzplan|Ergebnis|Ansatz|Sach-|konto|Differenz|Erhöhung|Minderung|Veränderung|Bezeichnung|Produkt|Objekt|Projekt|Kostenträger|Maßnahmen|Bemerkung|Erläuterung|SK\b|NT\b|in T?EUR')
 def lay_cells(line):
     line = re.sub(r'\bVE\s+(?=-?\d)', 'VE ', line)        # „VE   64,0“ -> ein Betrag mit Kennzeichen VE
     cells = []
@@ -226,14 +227,26 @@ def layout_md(txt, reuse=True):
     nmin_start = min(a for v in amts.values() for t, a, b in v)
     nmax_end = max(b for v in amts.values() for t, a, b in v)
     first_amt = amt_lines[0]
-    head_idx = [i for i in range(0, first_amt) if HEADKW.search(body[i]) and i >= first_amt - 7]
-    if head_idx:   # Kopf = zusammenhängender Block von Kopfzeilen (Leerzeilen erlaubt)
-        blk = [head_idx[0]]
-        for i in range(head_idx[0] + 1, first_amt):
-            if not body[i].strip() or i in head_idx: blk.append(i)
+    noamt = lambda i: not any(is_lamt(t) and t != '-' for t, a, b in cl[i])
+    head_idx = [i for i in range(0, first_amt) if HEADKW.search(body[i]) and i >= first_amt - 7 and noamt(i)]
+    if head_idx:   # Kopf = Jahreszeilen plus angrenzende Kopfwort-Zeilen davor/danach (Leerzeilen erlaubt)
+        st = head_idx[0]
+        k = st - 1
+        while k >= 0 and st - k <= 3:
+            if body[k].strip():
+                if HEADKW2.search(body[k]) and noamt(k): st = k
+                else: break
+            k -= 1
+        blk = [st]
+        for i in range(st + 1, first_amt):
+            if not body[i].strip() or i in head_idx or (HEADKW2.search(body[i]) and noamt(i) and i < head_idx[-1] + 2): blk.append(i)
             else: break
         head_idx = [i for i in blk if body[i].strip()]
         head_end = blk[-1] + 1
+    if not head_idx and not reuse:   # Vorbericht-Tabelle ohne Jahreszeile: nächste Zeile mit >= 3 Textzellen über dem ersten Betrag
+        k = first_amt - 1
+        while k >= 0 and not body[k].strip(): k -= 1
+        if k >= 0 and noamt(k) and len(cl[k]) >= 3: head_idx = [k]; head_end = k + 1
     hstart = head_idx[0] if head_idx else first_amt
     # Textspalten: Startpositionen der Textzellen links und rechts des Zahlenblocks
     tstarts = sorted(a for i in range(hstart, len(cl)) for t, a, b in cl[i] if not is_lamt(t) and (b <= nmin_start + 1 or a >= nmax_end - 1))
@@ -270,23 +283,39 @@ def layout_md(txt, reuse=True):
         LAST_HEAD[0] = (len(ncols), len(left_t), len(right_t[:1]), head)
     elif reuse and LAST_HEAD[0] and LAST_HEAD[0][:3] == (len(ncols), len(left_t), len(right_t[:1])):
         head = LAST_HEAD[0][3]
+    elif reuse and LAST_HEAD[0] and LAST_HEAD[0][0] == len(ncols):
+        # Fortsetzungsseite mit anderer Zahl an Textspalten: Zahlen- und Erläuterungskopf der Anlage übernehmen
+        n0, l0, r0, h0 = LAST_HEAD[0]
+        lh = h0[:l0]; nh = h0[l0:l0 + n0]; rh = h0[l0 + n0:]
+        lh = (lh + [''] * len(left_t))[:len(left_t)] if len(left_t) >= len(lh) else [' / '.join(x for x in lh if x)] + [''] * (len(left_t) - 1)
+        head = lh + nh + ((rh or ['Maßnahmen'])[:1] if right_t else [])
     else:
         head = ['Text %d' % (q + 1) for q in range(len(left_t))] + ['Spalte %d' % (q + 1) for q in range(len(ncols))] + (['Erläuterung'] if right_t else [])
     rows = {}
+    extra = {}
     for i in amt_lines:
         r = [''] * K
+        side = [''] * K
         for t, a, b in cl[i]:
             j = len(left_t) + amap[i][(a, b)] if is_lamt(t) else col_of(t, a, b)
             if is_lamt(t) and r[j]: return None           # zwei Beträge in einer Spalte -> nicht eindeutig
+            if not is_lamt(t) and len(left_t) <= j < len(left_t) + len(ncols):
+                side[j] = (side[j] + ' ' + t).strip(); continue   # Text im Zahlenbereich (z. B. Legende Plan S. 7): eigene Zeile darunter
             r[j] = (r[j] + ' ' + t).strip()
         rows[i] = r
+        if any(side): extra[i + 0.5] = side
     order = []   # (zeilenindex, row) inkl. eigener Gliederungszeilen
-    extra = {}
     for i in range(first_amt + 0, len(cl)):
         if i in rows or not cl[i]: continue
         if i < hstart: continue
         if i < first_amt: continue
         nxt = next((k for k in amt_lines if k > i), None); prv = next((k for k in reversed(amt_lines) if k < i), None)
+        if nxt is None and prv is not None and not any(is_lamt(t) for t, a, b in cl[i]) and (i - prv > 1 or not (right_t and any(col_of(*c) == K - 1 for c in cl[i]))):   # Text unter der Tabelle (Legende, Fußnote): eigene Zeile
+            e = [''] * K
+            for t, a, b in cl[i]:
+                j = col_of(t, a, b)
+                e[j] = (e[j] + ' ' + t).strip()
+            extra[i] = e; continue
         for t, a, b in cl[i]:
             j = col_of(t, a, b)
             if j is None: return None
@@ -375,7 +404,16 @@ def md_table(rows):
     rows = [r for r in rows if not (sum(1 for c in r if c) == 1 and len(next(c for c in r if c)) > 300)]
     rows = [x for r in rows for x in explode_row(r)]
     rows = [[re.sub(r'\s+', ' ', c).strip().replace('|', '/') for c in r] for r in rows]
-    rows = [r for r in rows if any(r)]
+    # Betrag + Beschriftung in einer Zelle (Plan S. 7: Legende neben der Summenzeile): Beschriftung in eine eigene Zeile darunter
+    out_rows = []
+    for r in rows:
+        side = [''] * len(r)
+        for j, c in enumerate(r):
+            m = re.match(r'^(-?\d{1,3}(?:\.\d{3})*(?:,\d+)?) ([A-Za-zÄÖÜäöü].*)$', c)
+            if m: r[j] = m.group(1); side[j] = m.group(2)
+        out_rows.append(r)
+        if any(side): out_rows.append(side)
+    rows = [r for r in out_rows if any(r)]
     if len(rows) < 2: return None
     n = max(len(r) for r in rows)
     rows = [r + [''] * (n - len(r)) for r in rows]
@@ -438,8 +476,9 @@ def tables_flat(path, dok, pdf, rng, ebene='Vorbericht'):
                 if UNSICHER[0] or not md_check(md):
                     # Rückfall: Tabellenbereich als Spaltentext wie gedruckt (pdftotext -layout, Ausschnitt in Punkten)
                     x0, y0, x1, y1 = t.bbox
+                    # Ausschnitt rechts großzügig, damit rechtsbündige Werte nicht abgeschnitten werden (Plan S. 7: 633,93)
                     txt = subprocess.run(['pdftotext', '-layout', '-r', '72', '-f', str(s_), '-l', str(s_), '-x', str(int(x0) - 2), '-y', str(int(y0) - 2),
-                                          '-W', str(int(x1 - x0) + 4), '-H', str(int(y1 - y0) + 4), path, '-'], capture_output=True, text=True).stdout
+                                          '-W', str(int(min(pg.width, x1 + 40) - x0) + 4), '-H', str(int(y1 - y0) + 4), path, '-'], capture_output=True, text=True).stdout
                     lt_ = '\n'.join(l.rstrip() for l in txt.replace('\f', '').split('\n') if l.strip())
                     res = layout_or_none('Tabelle\n' + lt_, reuse=False)
                     if res: md = res[1]; ntab['Spaltenpositionen'] += 1

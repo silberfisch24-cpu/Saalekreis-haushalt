@@ -16,12 +16,15 @@ Texte **wörtlich** aus dem PDF (pdfplumber, seitenweise), keine Zusammenfassung
 | dokument | ebene | Zeilen | Inhalt |
 |---|---|---|---|
 | Plan | Vorbericht | 91 | Überblick, Satzung, Budgetierungsrichtlinie, Abkürzungen (abschnitt `Sonstiges`), Vorbericht I–IV mit Teilbudgets 1–9 und darin genannten Produkten (`th`/`budget`/`produkt_nr` gesetzt) |
-| Plan | Budget | 17 | Budgetseiten 1–10 (Produktgruppen und Produkte je Budget, Budgeteinheiten) |
+| Plan | Teilhaushalt | 17 | Budget-Einleitungsseiten 1–10 (Produktgruppen und Produkte je Budget, Budgeteinheiten) |
 | Plan | Produkt | 878 | 133 Produkte: Produktverantwortung/Personaleinsatz (`Personal`), Produktbeschreibung, Auftragsgrundlage, Rechtsbindungsgrad, Zielgruppe (`Sonstiges`), Ziele, Erläuterungen, Kennzahlen-Tabellen |
-| Nachtrag | Vorbericht/Budget/Amt | 60 | Vorbericht zum 1. NT mit Teilbudgets 1–10 und Unterbudgets (z. B. „02-1 Personalamt“ → `ebene` Amt, `amt` wie gedruckt), Budgetseiten |
+| Nachtrag | Vorbericht | 43 | Vorbericht zum 1. NT mit Teilbudgets 1–10 und Unterbudgets (z. B. „02-1 Personalamt“ → `budget` `02-1`, `amt` `Personalamt`) |
+| Nachtrag | Teilhaushalt | 17 | Budget-Einleitungsseiten 1–10 |
 
-Zuordnung: `th` = zweistellige Teilhaushalts-/Budgetnummer, `budget` = Budgetbezeichnung wie gedruckt („Budget 1 Verwaltungssteuerung“
-bzw. im Vorbericht „Teilbudget 1 – …“), `amt` 2020 nur im Nachtrag (Unterbudgets „TT-n Name“), `ueberschrift` = gedruckte Abschnittsüberschrift.
+Feldauslegung nach `SCHEMA_EINHEITLICH` (Referenz PR #229): `ebene` = Fundort, `th` und `budget` nur Kennziffer (`04`, im NT `06-4`, `99-1`),
+`amt` nur Bezeichnung. `amt` ist im Plan 2020 immer `null`, weil der Plan 2020 keine Ämter ausweist (Produkte hängen direkt am Budget);
+nur der Nachtrags-Vorbericht nennt Unterbudgets mit Bezeichnung. Drei dort umbrochene Bezeichnungen sind im Skript vervollständigt
+(„Stabstelle Soziale Steuerung“, „Grundsicherung für Arbeitsuchende“, „IT Miete & Wartung“). `ueberschrift` = gedruckte Abschnittsüberschrift.
 Mehrseitige Abschnitte: eine Zeile je Seite, Folgeseiten mit Zusatz „(Forts.)“.
 
 ## Prüfung
@@ -41,6 +44,7 @@ Mehrseitige Abschnitte: eine Zeile je Seite, Folgeseiten mit Zusatz „(Forts.)�
   ist „99-8 IT Miete & Wartung keine Ergebnisse,“ als Unterbudget-Überschrift erkannt.
 
 ## Verfahren
+`python3 -I data/texte/build_texte_2020.py` (aus dem Repo-Root, ca. 2 Minuten) erzeugt `texte_2020.jsonl` byte-gleich neu (zweimal geprüft).
 Seitenweise Extraktion mit pdfplumber; Abschnittsgrenzen an den gedruckten Überschriften (Produktseiten: feste Feldüberschriften;
 Vorbericht: römische Gliederung, „Teilbudget N –“, „Produkt NNNNN –“; Nachtrag zusätzlich „TT-n Name“). Kopfzeilen (Druckvorlagenpfad,
-„Teilergebnisplan“, Seitenzahl) entfernt. Das Hilfsskript ist nach Auftrag nicht Teil dieses PRs (nur diese zwei Dateien); Kopie: Projektordner `texte/parse_texte_2020.py`.
+„Teilergebnisplan“, Seitenzahl) entfernt.

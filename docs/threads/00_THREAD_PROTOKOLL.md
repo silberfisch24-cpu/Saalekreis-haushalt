@@ -13,17 +13,19 @@
 ## Kennungen
 | Kennung | Thema | Pfade |
 |---|---|---|
+| T0 | Führungsdokumente (abgeschlossen 11.12.) | `docs/00–05` |
 | T1 | Quellen | `raw/`, `docs/04_QUELLEN.md` |
 | T2 | Parser, DB, Atlas (veröffentlicht als einziger) | `scripts/ db/ data/ tests/ dashboard/` |
-| T3 / T4 / T5 | Jugendhilfe / Stellenplan / Pflicht-freiwillig | `analysen/…` |
-| T7 / T8 / T9 / T10 | Leuna-Kreisumlage / Textbericht / Hauptbefunde / Verbindlichkeiten | `analysen/…` |
-| T11 / T12 / T13 / T14 | Atlas-Struktur / Konnexität / Plananpassung / Musikschulen | `dashboard/`, `analysen/…` |
+| T3 / T4 / T5 | Jugendhilfe / Stellenplan / Pflicht-freiwillig | `analysen/jugendhilfe/`, `personal/`, `aufgabenart/` + `data/aufgabenart.csv` |
+| T7 / T8 / T9 / T10 | Leuna-Kreisumlage / Textbericht / Hauptbefunde / Verbindlichkeiten | `analysen/leuna_kreisumlage/`, `gesamtbericht/`, `hauptbefunde/`, `verbindlichkeiten_ruecklagen/` |
+| T11 / T12 / T13 / T14 | Atlas-Struktur / Konnexität / Plananpassung / Musikschulen | `dashboard/`, `analysen/konnexitaet/` u. a. |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |
 | K | Konzept & Entscheidungen | keine eigenen Pfade |
+| Ü | Überwachung Nachtschicht (abgeschlossen) | – |
 
-Status je Thread: `docs/threads/<Kennung>_STATUS.md`. Neue Kennungen nur durch den Koordinator.
+Im Zweifel gilt die Pfadtabelle der Langfassung im Archiv. Status je Thread: `docs/threads/<Kennung>_STATUS.md`. Neue Kennungen nur durch den Koordinator.
 
 ## Spielregeln
 1. **Start:** `CLAUDE.md`, `00_PROJEKTAUFTRAG.md`, `01_PHASENPLAN.md`, dieses Dokument, eigener Auftrag.

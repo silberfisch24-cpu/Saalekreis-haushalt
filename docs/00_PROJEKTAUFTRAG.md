@@ -11,7 +11,7 @@ Leitgedanke: **Tiefes Verständnis statt Oberflächenkennzahlen.** Jede Zahl ist
 ## Schwerpunkte (Priorität)
 1. **Stellenplan / Personal** – Stellenarten, Besetzung, Personalaufwand, Mehrungen und Begründungen.
 2. **Jugendhilfe (Budget 07, PB 36)** – HzE, Eingliederungshilfe, Inobhutnahmen, UMA, Fälle, Kosten je Fall, Erstattungen.
-3. **Nicht-pflichtige Positionen** – freiwillige Leistungen, Zuschüsse, Standards über Pflichtniveau; eigene begründete
+3. **Nicht-pflichtige Positionen** – freiwillige Leistungen, Zuschüsse, Standards über Pflichtniveau, Sperrvermerke; eigene begründete
    Einstufung je Position (Tabelle `aufgabenart`).
 4. Gesamtentwicklung: Ergebnis-/Finanzplan, Kreisumlage, FAG, Investitionen, VE, Kredite, Rücklagen.
 
@@ -19,6 +19,13 @@ Leitgedanke: **Tiefes Verständnis statt Oberflächenkennzahlen.** Jede Zahl ist
 - **Stufe 1:** HH 2024–2027 (Plan, Nachträge, Ist aus Jahresabschlüssen). Datenaufnahme freigegeben (E-007:
   2026 am 03.12.2026 19:24, 2024/2025 am 03.12.2026 22:27). Stand je Jahr: `01_PHASENPLAN.md`.
 - **Stufe 2:** rückwirkend ab 2020, sobald Stufe 1 trägt – braucht eigene Freigabe Christians.
+
+## Leitfragen
+- Wie entwickeln sich Aufwand, Ertrag und Zuschussbedarf je Budget/Produkt – Plan vs. Ist?
+- Wie treffsicher plant die Verwaltung (Planstände im Zeitverlauf)?
+- Welche Positionen sind gestaltbar, wie groß ist der Spielraum in EUR?
+- Was treibt die Jugendhilfe: Fallzahl, Kosten je Fall, Hilfeart, Erstattungen?
+- Wie entwickeln sich Stellen und Personalaufwand, wie werden Mehrungen begründet?
 
 ## Qualitätsgrundsätze
 1. **Belegpflicht:** kein Wert ohne `dokument_id` und Seite.

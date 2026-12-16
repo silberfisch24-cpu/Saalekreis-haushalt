@@ -2,13 +2,13 @@
 
 Verwaltungstexte 2020–2027 wörtlich, zugeordnet nach Stand HH 2027 (Überleitung: `data/texte/ueberleitung_produkt_amt_budget.csv`). Keine Auswertung.
 
-Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 2025: 128 · 2026: 131 · 2027: 127
+Texte je Jahr: 2020: 115 · 2021: 127 · 2022: 15 · 2023: 134 · 2024: 15 · 2025: 147 · 2026: 164 · 2027: 145
 
 ## Teilhaushalt insgesamt
 
 ### 2020
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 109, Budget)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 109, Teilhaushalt)_
 
   > Budget 9 Räumliche Planung, Bauen, Umwelt
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -31,7 +31,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > Produkt:
   > 53710 Abfallwirtschaft
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 110, Budget)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 110, Teilhaushalt)_
 
   > Produktgruppe 542: Kreisstraßen
   > Produkt:
@@ -51,7 +51,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > 56151 Altlastbedingte Gefahren, Bodenschutz und Abfall
   > Die Produkte 55211, 55411, 55511, 56141 und 56151 bilden eine Budgeteinheit.
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 642, Budget)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 642, Teilhaushalt)_
 
   > Budget 9 Räumliche Planung, Bauen, Umwelt
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -74,7 +74,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > Produkt:
   > 53710 Abfallwirtschaft
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 643, Budget)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 643, Teilhaushalt)_
 
   > Produktgruppe 542: Kreisstraßen
   > Produkt:
@@ -94,7 +94,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > 56151 Altlastbedingte Gefahren, Bodenschutz und Abfall
   > Die Produkte 55211, 55411, 55511, 56141 und 56151 bilden eine Budgeteinheit.
 
-- Teilbudget 9 – Räumliche Planung, Bauen, Umwelt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 23, Budget)_
+- Teilbudget 9 – Räumliche Planung, Bauen, Umwelt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 23, Vorbericht)_
 
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
@@ -149,9 +149,40 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > zu rechnen, dementgegen stehen jedoch auch Mehraufwendungen für Sachver-
   > ständigenkosten in gleicher Höhe.
 
+- Teilbudget 9 – Räumliche Planung, Bauen, Umwelt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 23, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+|  |  |  |  | Veränderung |
+| 09-1 Bauordnungsamt Erträge | 2.945.854,71 | 2.246.700 | 2.861.700 | 615.000 |
+| Aufwendungen | 1.814.363,49 | 1.162.000 | 1.266.300 | 104.300 |
+| Budget - Zuschuss/Überschuss | 1.131.491,22 | 1.084.700 | 1.595.400 | 510.700 |
+
+- Teilbudget 9 – Räumliche Planung, Bauen, Umwelt _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 62, Vorbericht)_
+
+
+|  | EUR | Ergebnis 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|
+|  | Teilabschluss | -13.019.350,97 | -17.403.700 | -15.761.500 |
+|  | darunter: 111 Verwaltungssteuerung u. |  |  |  |
+|  | -service Hochbaumanagement | -3.859.413,86 | -5.197.900 | -4.962.200 |
+|  | 511 Räumliche Planungs- und |  |  |  |
+|  | Entwicklungsmaßnahmen | -401.980,20 | -413.400 | -432.200 |
+|  | 521 Bau- und Grundstücksordnung | -15.772,26 | -337.300 | -325.700 |
+|  | 522 Wohnbauförderung | -66.899,50 | -67.800 | -68.500 |
+|  | 523 Denkmalschutz und -pflege | -205.167,45 | -231.300 | -204.800 |
+|  | 537 Abfallwirtschaft | -9.685,06 | 0 | 0 |
+|  | 542 Kreisstraßen | -6.233.187,13 | -8.673.500 | -7.316.800 |
+|  | 552 Öffentliche |  |  |  |
+|  | Gewässer/Wasserbauliche Anlagen | -875.808,99 | -939.900 | -868.500 |
+|  | Naturschutz und 554 Landschaftspflege | -537.130,33 | -578.000 | -596.400 |
+|  | 555 Land- und Forstwirtschaft | -58.330,85 | -57.200 | -63.000 |
+|  | 561 Umweltschutzmaßnahmen | -755.975,34 | -907.400 | -923.400 |
+
 ### 2021
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 295, Budget)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 295, Teilhaushalt)_
 
   > Budget 9 Räumliche Planung, Bauen, Umwelt
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -174,7 +205,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > Produkt:
   > 53710 Abfallwirtschaft
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 296, Budget)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 296, Teilhaushalt)_
 
   > Produktgruppe 542: Kreisstraßen
   > Produkt:
@@ -194,14 +225,14 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > 56151 Altlastbedingte Gefahren, Bodenschutz und Abfall
   > Die Produkte 55211, 55411, 55511, 56141 und 56151 bilden eine Budgeteinheit.
 
-- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 69, Vorbericht)_
+- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 69, Vorbericht)_
 
   > in EUR
   > Ergebnis 2019 Nachtrag 2020 Plan 2021
 
 ### 2022
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 297, Teilhaushalt)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 297, Teilhaushalt)_
 
   > Budget 9 Räumliche Planung, Bauen, Umwelt
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -224,7 +255,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > Produkt:
   > 53710 Abfallwirtschaft
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 298, Teilhaushalt)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 298, Teilhaushalt)_
 
   > Produktgruppe 542: Kreisstraßen
   > Produkt:
@@ -244,14 +275,14 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > 56151 Altlastbedingte Gefahren, Bodenschutz und Abfall
   > Die Produkte 55211, 55411, 55511, 56141 und 56151 bilden eine Budgeteinheit.
 
-- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 70, Teilhaushalt)_
+- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 70, Teilhaushalt)_
 
   > Teilbudget 09 – Räumliche Planung, Bauen, Umwelt
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
 
 ### 2023
 
-- Budget 9 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 677, Budget)_
+- Budget 9 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 677, Teilhaushalt)_
 
   > Budget 9               Räumliche Planung, Bauen, Umwelt
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -275,7 +306,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > 53710   Abfallwirtschaft
   > 53711   BgA duale Systeme
 
-- Budget 9 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 678, Budget)_
+- Budget 9 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 678, Teilhaushalt)_
 
   > 678
   > Produktgruppe 542: Kreisstraßen
@@ -298,11 +329,6 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
 
 - Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 68, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 09-1 Bauordnungsamt
-  > Erträge 3.679.908,26 3.411.300 3.483.900
-  > Aufwendungen 2.148.793,58 1.767.600 1.897.400
-  > Budget - Zuschuss/Überschuss 1.531.114,68 1.643.700 1.586.500
   > Der Überschuss im Budget 09-1 verringert sich zum Vorjahr um 57,2 TEUR.
   > Dies ist begründet durch Mehraufwendungen im Produkt Räumliche Planung in Höhe von
   > 10,0 TEUR für die Zahlung der Verbandsumlage an die Regionale Planungsgemeinschaft.
@@ -313,11 +339,6 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > Die Zuschüsse für Denkmalpflege im Produkt 52311 Denkmalschutz werden mit 50,0 TEUR
   > geplant, was zu einem Mehraufwand von 25,0 TEUR führt. Bereits im Jahr 2022 wurden
   > die ursprünglich geplanten 25,0 TEUR per üpl./apl. wieder auf 50,0 TEUR erhöht.
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 09-2 Bauamt
-  > Erträge 340.416,43 254.800 328.000
-  > Aufwendungen 2.643.572,21 2.728.800 3.654.500
-  > Budget - Zuschuss/Überschuss -2.303.155,78 -2.474.000 -3.326.500
   > Der Zuschuss im Budget 09-2 erhöht sich zum Vorjahr um 852,5 TEUR.
   > Im Produkt Immobilienmanagement steigen die Bewirtschaftungskosten im Vergleich zum
   > Vorjahr um 595,1 TEUR, hauptsächlich bei Beheizung/Warmwasser (386,9 TEUR), Reini-
@@ -350,11 +371,6 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > für Sachverständigenkosten in Höhe von 20,0 TEUR, für Brückenprüfungen 14,7 TEUR, für
   > öffentlich-rechtliche Vermessungen in Höhe 15,0 TEUR und für Erstattungen an Gemeinden
   > in Höhe von 26,0 TEUR.
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 09-3 Umweltamt
-  > Erträge 17.560.558,65 15.198.200 17.474.500
-  > Aufwendungen 16.111.814,65 13.904.200 16.477.700
-  > Budget - Zuschuss/Überschuss 1.448.744,00 1.294.000 996.800
   > Der Überschuss im Budget 09-3 hat sich zum Vorjahr um 297,2 TEUR verringert.
   > Im Wesentlichen ist dies darauf zurückzuführen, dass mit Mindererträgen bei den Verwal-
   > tungsgebühren des Budgets in Höhe von 329,7 TEUR gerechnet wird, hier insbesondere im
@@ -373,19 +389,49 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > mit dem Zuschuss an die Stadt Bad Dürrenberg für die LAGA. Dieser wurde in den HHJ
   > 2021/2022 gezahlt.
 
+- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt – Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 68, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 09-1 Bauordnungsamt |  |  |  |
+| Erträge | 3.679.908,26 | 3.411.300 | 3.483.900 |
+| Aufwendungen | 2.148.793,58 | 1.767.600 | 1.897.400 |
+| Budget - Zuschuss/Überschuss | 1.531.114,68 | 1.643.700 | 1.586.500 |
+
+- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt – die ursprünglich geplanten 25,0 TEUR per üpl./apl. wieder auf 50,0 TEUR erhöht. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 68, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 09-2 Bauamt |  |  |  |
+| Erträge | 340.416,43 | 254.800 | 328.000 |
+| Aufwendungen | 2.643.572,21 | 2.728.800 | 3.654.500 |
+| Budget - Zuschuss/Überschuss | -2.303.155,78 | -2.474.000 | -3.326.500 |
+
+- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt – in Höhe von 26,0 TEUR. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 69, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 09-3 Umweltamt |  |  |  |
+| Erträge | 17.560.558,65 | 15.198.200 | 17.474.500 |
+| Aufwendungen | 16.111.814,65 | 13.904.200 | 16.477.700 |
+| Budget - Zuschuss/Überschuss | 1.448.744,00 | 1.294.000 | 996.800 |
+
 ### 2024
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 309, Teilhaushalt)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 309, Teilhaushalt)_
 
   > Budget 9 Räumliche Planung, Bauen, Umwelt Produktgruppe 111: Verwaltungssteuerung und Service Produkte: 11171 Immobilienmanagement 11172 Hochbaumanagement Produktgruppe 126: Brandschutz Produkt: 12622 Brandsicherheitsschauen/-schutzprüfung Produktgruppe 511: Räumliche Planungs- und Entwicklungsmaßnahmen Produkt: 51111 Räumliche Planung Produktgruppe 521: Bau- und Grundstücksordnung Produkt: 52111 Aufgaben der Bauordnung und Bauaufsicht Produktgruppe 522: Wohnbauförderung Produkt: 52211 Wohnungsbauförderung Produktgruppe 523: Denkmalschutz und Denkmalpflege Produkt: 52311 Denkmalschutz und Denkmalpflege
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 310, Teilhaushalt)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 310, Teilhaushalt)_
 
   > Produktgruppe 537: Abfallwirtschaft Produkt: 53710 Abfallwirtschaft 53711 BgA duale Systeme Produktgruppe 542: Kreisstraßen Produkt: 54211 Bau und Unterhaltung der Kreisstraßen Produktgruppe 552: Öffentliche Gewässer/Wasserbauliche Anlagen Produkt: 55211 Öffentliche Gewässer/ Wasserbauliche Anlagen Produktgruppe 554: Naturschutz und Landschaftspflege Produkt: 55411 Naturschutz und Landschaftspflege Produktgruppe 555: Land- und Forstwirtschaft Produkt: 55511 Land- und Forstwirtschaft Produktgruppe 561: Umweltschutzmaßnahmen Produkte: 56141 Immissionsschutz 56151 Altlastbedingte Gefahren, Bodenschutz und Abfall Die Produkte 55211, 55411, 55511, 56141 und 56151 bilden eine Budgeteinheit.
 
 ### 2025
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 715, Teilhaushalt)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 715, Teilhaushalt)_
 
   > Budget 9
   >
@@ -439,7 +485,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   >
   > Denkmalschutz und Denkmalpflege
 
-- Budget 9 Räumliche Planung, Bauen, Umwelt – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 716, Teilhaushalt)_
+- Budget 9 Räumliche Planung, Bauen, Umwelt – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 716, Teilhaushalt)_
 
   > Produktgruppe 537: Abfallwirtschaft
   > Produkt:
@@ -487,7 +533,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   >
   > Die Produkte 55211, 55411, 55511, 56141 und 56151 bilden eine Budgeteinheit.
 
-- Teilbudget 9 – Räumliche Planung, Bauen, Umwelt _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 15, Vorbericht)_
+- Teilbudget 9 – Räumliche Planung, Bauen, Umwelt _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 15, Vorbericht)_
 
   > Teilbudget 9 – Räumliche Planung, Bauen, Umwelt
   > in EUR
@@ -533,7 +579,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > TEUR in den Nachtragshaushalt eingestellt. Sowohl die Federführung als auch die Kostenbeteiligung der Unterhaltungs- oder Investitionsmaßnahmen sind durch weitere Abstimmungen zu klären. Eine Fördermittelinanspruchnahme soll dabei ebenfalls im Vorfeld
   > geprüft werden.
 
-- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 78, Vorbericht)_
+- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 78, Vorbericht)_
 
   > Teilbudget 09 – Räumliche Planung, Bauen, Umwelt
   > in EUR
@@ -609,7 +655,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   >
   > -17.443.600
 
-- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 79, Vorbericht)_
+- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 79, Vorbericht)_
 
   > Der Zuschuss im Budget 09-2 erhöht sich zum Vorjahr um 7.776,6 TEUR.
   > Im Produkt Immobilienmanagement sinken die Bewirtschaftungskosten im Vergleich zum
@@ -680,7 +726,7 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > Dürrenberg in Abstimmung mit dem Land und unter Inanspruchnahme der touristischen
   > Förderung des Landes.
 
-- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 80, Vorbericht)_
+- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 80, Vorbericht)_
 
   > Zur Deckung des Finanzbedarfes zum Betrieb der Schleusen ist eine Bezuschussung
   > notwendig, die beide Landkreise leisten sollen. Vor dem Hintergrund der in den nächsten
@@ -734,11 +780,48 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
   > Es wird jährlich wiederkehrend ab Frühsommer eine extreme Fliegenbelastung in der
   > Ortschaft Krumpa und der Ortslage Neumark gemeldet.
 
-- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 81, Vorbericht)_
+- Teilbudget 09 – Räumliche Planung, Bauen, Umwelt (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 81, Vorbericht)_
 
   > Aus diesem Grund soll eine Begutachtung dieses Phänomens durch einen externen
   > Sachverständigen, der nicht nur mögliche Ursachen benennt, sondern auch Gegenmaßnahmen vorschlägt, erfolgen. Die Rechtsgrundlage dafür findet sich im § 7 und §
   > 47 KrWG.
+
+- Tabelle S. 15 Nr. 2 – Teilbudget 9 – Räumliche Planung, Bauen, Umwelt – Teilbudget 9 – Räumliche Planung, Bauen, Umwelt _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 15, Vorbericht)_
+
+
+| in EUR | Plan 2025 |  | Nachtrag 2025 | Veränderung |  |
+|---|---|---|---|---|---|
+|  |  | Plan 2025 |  |  |  |
+| 09-2 - Bauamt – Erträge | 496.300 |  | 496.300 |  | 0 |
+| 09-2 - Bauamt – Aufwendungen | 17.939.900 |  | 18.189.900 |  | 250.000 |
+| 09-2 - Bauamt – Budget - Zuschuss/Überschuss | -17.443.600 |  | -17.693.600 |  | -250.000 |
+
+- Tabelle S. 78 Nr. 1 – Teilbudget 09 – Räumliche Planung, Bauen, Umwelt – Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 78, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 09-1 Bauordnungsamt – Erträge | 4.188.632,19 | 3.032.000 | 3.065.800 |
+| 09-1 Bauordnungsamt – Aufwendungen | 2.131.841,32 | 1.414.100 | 1.407.700 |
+| 09-1 Bauordnungsamt – Budget - Zuschuss/Überschuss | 2.056.790,87 | 1.617.900 | 1.658.100 |
+
+- Tabelle S. 78 Nr. 2 – Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 78, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 09-2 Bauamt – Erträge | 506.262,31 | 355.100 | 496.300 |
+| 09-2 Bauamt – Aufwendungen | 6.598.642,18 | 10.022.100 | 17.939.900 |
+| 09-2 Bauamt – Budget - Zuschuss/Überschuss | -6.092.379,87 | -9.667.000 | -17.443.600 |
+
+- Tabelle S. 79 Nr. 1 – Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 79, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 09-3 Umweltamt – Erträge | 16.132.213,05 | 18.044.600 | 19.890.600 |
+| 09-3 Umweltamt – Aufwendungen | 15.201.348,11 | 17.029.000 | 18.712.100 |
+| 09-3 Umweltamt – Budget - Zuschuss/Überschuss | 930.864,94 | 1.015.600 | 1.178.500 |
 
 ### 2026
 
@@ -842,11 +925,11 @@ Texte je Jahr: 2020: 108 · 2021: 110 · 2022: 10 · 2023: 129 · 2024: 10 · 20
 
 ## 09-1 Amt für Bauordnung und Denkmalschutz
 
-Texte je Jahr: 2020: 28 · 2021: 29 · 2022: 1 · 2023: 31 · 2024: 1 · 2025: 36 · 2026: 38 · 2027: 37
+Texte je Jahr: 2020: 28 · 2021: 32 · 2022: 2 · 2023: 31 · 2024: 2 · 2025: 40 · 2026: 47 · 2027: 41
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 09-1 Bauordnungsamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 23, Amt)_
+- **2020** – 09-1 Bauordnungsamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 23, Vorbericht)_
 
   > Erträge 2.945.854,71 2.246.700 2.861.700 615.000
   > Aufwendungen 1.814.363,49 1.162.000 1.266.300 104.300
@@ -856,11 +939,11 @@ Texte je Jahr: 2020: 28 · 2021: 29 · 2022: 1 · 2023: 31 · 2024: 1 · 2025: 3
   > TEUR gerechnet. Damit sind ausgabeseitig Mehraufwendungen in Höhe von 100,0 TEUR
   > für Sachverständigenleistungen verbunden.
 
-- **2020** – 09-1 Bauordnungsamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 24, Amt)_
+- **2020** – 09-1 Bauordnungsamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 24, Vorbericht)_
 
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
-- **2021** – 09-1 Bauordnungsamt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 69, Vorbericht)_
+- **2021** – 09-1 Bauordnungsamt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 69, Vorbericht)_
 
   > Erträge 2.945.854,71 2.861.700 3.577.100
   > Aufwendungen 1.814.363,49 1.266.300 1.960.200
@@ -883,7 +966,7 @@ Texte je Jahr: 2020: 28 · 2021: 29 · 2022: 1 · 2023: 31 · 2024: 1 · 2025: 3
   > in EUR
   > Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2022** – 09-1 Bauordnungsamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 70, Budget)_
+- **2022** – 09-1 Bauordnungsamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 70, Vorbericht)_
 
   > 09-1 Bauordnungsamt
   > Erträge 4.099.598,10 3.577.100 3.411.300
@@ -907,11 +990,40 @@ Texte je Jahr: 2020: 28 · 2021: 29 · 2022: 1 · 2023: 31 · 2024: 1 · 2025: 3
   > von 51,0 TEUR.
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
 
-- **2024** – 09-1 Bauordnungsamt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 76, Amt)_
+- **2022** – Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 70, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|
+|  | 09-1 Bauordnungsamt |  |  |  |
+|  | Erträge | 4.099.598,10 | 3.577.100 | 3.411.300 |
+|  | Aufwendungen | 2.042.638,96 | 1.960.200 | 1.767.600 |
+|  | Budget - Zuschuss/Überschuss | 2.056.959,14 | 1.616.900 | 1.643.700 |
+
+- **2024** – 09-1 Bauordnungsamt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 76, Vorbericht)_
 
   > Der Überschuss im Budget 09-1 erhöht sich zum Vorjahr um 24,4 TEUR. Die Erhöhung steht im Zusammenhang mit der Organisationsänderung der Neuzuordnung von 4 Brandschutzprüfern vom B 03-1 zum B 09-1 und der daraus resultierenden Mehrerträge. Zuschüsse und Projektförderung Im Budget werden Fördermittel für den Denkmalschutz in Höhe von 50,0 TEUR geplant.
 
-- **2026** – Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 83, Amt)_
+- **2024** – 09-1 Bauordnungsamt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 76, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 09-1 Bauordnungsamt<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 4.244.719,52 | 3.483.900 | 3.032.000 |
+|  |  | 2.393.160,66 | 1.897.400 | 1.421.100 |
+|  |  | 1.851.558,86 | 1.586.500 | 1.610.900 |
+
+- **2026** – Tabelle zu: Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 14, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 09-1 - Bauordnungsamt |  |  |  |
+| Erträge | 3.635.200 | 4.135.200 | 500.000 |
+| Aufwendungen | 1.389.100 | 1.539.100 | 150.000 |
+| Budget - Zuschuss/Überschuss | 2.246.100 | 2.596.100 | 350.000 |
+
+- **2026** – Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 83, Vorbericht)_
 
   > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -920,7 +1032,7 @@ Texte je Jahr: 2020: 28 · 2021: 29 · 2022: 1 · 2023: 31 · 2024: 1 · 2025: 3
   > Aufwendungen 1.727.862,24 1.403.600 1.389.100
   > Budget - Zuschuss/Überschuss 2.416.884,89 1.662.200 2.246.100
 
-- **2026** – Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 84, Amt)_
+- **2026** – Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 84, Vorbericht)_
 
   > Der Überschuss im Budget 09-1 erhöht sich zum Vorjahr um 583,9 TEUR.
   > Im Wesentlichen beruht die Erhöhung des Überschusses auf 530,0 TEUR Mehrerträgen aus
@@ -929,11 +1041,6 @@ Texte je Jahr: 2020: 28 · 2021: 29 · 2022: 1 · 2023: 31 · 2024: 1 · 2025: 3
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-1 Amt für Bauordnung und Denkmalschutz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 88, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 09-1 Bauordnungsamt
-  > Erträge 4.463.999,37 4.135.200 4.185.100
-  > Aufwendungen 2.148.590,50 1.539.100 1.372.400
-  > Budget - Zuschuss/Überschuss 2.315.408,87 2.596.100 2.812.700
   > Der Überschuss im Budget 09-1 erhöht sich zum Vorjahr um 216,6 TEUR.
   > Im Budget entstehen Minderaufwendungen für Ersatzvornahmen in Höhe von 150,0 TEUR und
   > 55,0 TEUR Mehrerträge aus der Auflösung zweifelhafter Forderungen.
@@ -941,20 +1048,30 @@ Texte je Jahr: 2020: 28 · 2021: 29 · 2022: 1 · 2023: 31 · 2024: 1 · 2025: 3
   > Im Budget werden Fördermittel für den Denkmalschutz gemäß § 20 Denkmalschutzgesetz LSA
   > in Höhe von 50,0 TEUR geplant.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-1 Amt für Bauordnung und Denkmalschutz > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 88, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 09-1 Bauordnungsamt |  |  |  |
+| Erträge | 4.463.999,37 | 4.135.200 | 4.185.100 |
+| Aufwendungen | 2.148.590,50 | 1.539.100 | 1.372.400 |
+| Budget - Zuschuss/Überschuss | 2.315.408,87 | 2.596.100 | 2.812.700 |
+
 ### Produkt 12622 Brandsicherheitsschauen/-schutzprüfung
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
 
   > - Vorbeugender Brandschutz
   > - Durchführung von Brandsicherheitsschauen
   > - Stellungnahme zu Bau-,BImSchG-Anträgen
   > - Teilnahme an Bau-Brandschutzberatungen, Bauendabnahmen
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
 
   > Städte, Gemeinde, Freiwillige Feuerwehren, Betriebe, öffentliche Einrichtungen, Unternehmen, Institutionen, Bürger
 
@@ -978,7 +1095,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
 
   > - Bauordnung LSA, Brandschutz-u.Hilfeleistungsgesetz, Bauverwaltungsvorschriften LSA, Sonderbau VO, VO
   > Brandsicherheitsschau
@@ -995,7 +1112,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
 
   > - Brandsicherheitsschau Pflichtaufgabe im übertragenem Wirkungskreis
 
@@ -1009,7 +1126,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Ziele
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
 
   > - Überprüfung bestehender Einrichtungen bzgl. Brandschutz
   > - Umsetzung öffentlich-rechtlicher Brandschutzvorschriften
@@ -1035,11 +1152,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
 
   > Amtsleiterin Frau Zutz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
 
   > 5,000 VbE
 
@@ -1051,6 +1168,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
   > 5,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 728, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Zutz 5,000 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 722, Produkt)_
 
   > Amtsleiterin Frau Zutz
@@ -1058,6 +1180,35 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 722, Produkt)_
 
   > 4,000 VbE
+
+#### Tabelle
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 732, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Brandsicherheitsschauen | Anzahl | 144 | 200 | 200 | 200 | 200 | 200 |
+| Stellungnahmen | Anzahl | 230 | 200 | 200 | 200 | 200 | 200 |
+| Beratungen/Begehungen | Anzahl | 229 | 300 | 300 | 300 | 300 | 300 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 728, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Brandsicherheitsschauen | Anzahl | 44 | 50 | 50 | 50 | 50 | 50 |
+| Stellungnahmen | Anzahl | 173 | 180 | 180 | 180 | 180 | 180 |
+| Beratungen/Begehungen | Anzahl | 202 | 250 | 250 | 250 | 250 | 250 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 722, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Brandsicherheitsschauen | Anzahl | 50 | 50 | 50 | 50 | 50 | 50 |
+| Stellungnahmen | Anzahl | 184 | 180 | 180 | 180 | 180 | 180 |
+| Beratungen/Begehungen | Anzahl | 227 | 230 | 230 | 230 | 230 | 230 |
 
 #### Sonstiges
 
@@ -1067,7 +1218,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 51111 Räumliche Planung
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -1091,7 +1242,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bauleitplanungen, zu Maßnahmen des Städtebaus und der Dorferneuerung
   > -Federführung für die Stellungnahmen des Landkreises in den o.g. Verfahren (Bündelungsstelle)
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
 
   > -Mitwirkung an der Regionalplanung
   > -Raumordnerische Beratung und Abgabe von Stellungnahmen zu Landesentwicklungs-, Regional- und
@@ -1136,7 +1287,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > kreisangehörige Städte und Gemeinden, Landesbehörden und -betriebe, Regionale Planungsgemeinschaft Halle, Antragsteller
   > (Investoren), Planungsbüros
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
 
   > -Mitwirkung an der Regionalplanung
   > -Raumordnerische Beratung und Abgabe von Stellungnahmen zu Landesentwicklungs-, Regional- und
@@ -1156,7 +1307,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bauleitplanungen, zu Maßnahmen des Städtebaus und der Dorferneuerung
   > -Federführung für die Stellungnahmen des Landkreises in den o.g. Verfahren (Bündelungsstelle)
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
 
   > kreisangehörige Städte und Gemeinden, Landesbehörden und -betriebe, Regionale Planungsgemeinschaft Halle, Antragsteller
   > (Investoren), Planungsbüros
@@ -1213,7 +1364,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > (PlanzV), Baunebenrecht (z.B. Bergrecht, Straßenrecht, Eisenbahnrecht), Verwaltungsverfahrensgesetz (VwVfG),
   > Verwaltungsgerichtsordnung
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
 
   > Raumordnungsgesetz (ROG), Landesplanungsgesetz des Landes Sachsen-Anhalt (LPIG LSA), Landesentwicklungsplan des
   > Landes Sachsen-Anhalt (LEP LSA), Baugesetzbuch (BauGB), Baunutzungsverordnung (BauNVO), Planzeichenverordnung
@@ -1227,7 +1378,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > (PlanzV), Baunebenrecht (z.B. Bergrecht, Straßenrecht, Eisenbahnrecht), Verwaltungsverfahrensgesetz (VwVfG),
   > Verwaltungsgerichtsordnung
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
 
   > Raumordnungsgesetz (ROG), Landesentwicklungsgesetz des Landes Sachsen-Anhalt (LPIG LSA), Landesentwicklungsplan des
   > Landes Sachsen-Anhalt (LEP LSA), Baugesetzbuch (BauGB), Baunutzungsverordnung (BauNVO), Planzeichenverordnung
@@ -1254,7 +1405,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1262,7 +1413,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1281,7 +1432,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > geordnete und nachhaltige Entwicklung in den Kommunen, im Landkreis und in der Region Halle
   > Anpassung der Bauleitpläne und Vorhaben an die Erfordernisse der Raumordnung
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
 
   > geordnete und nachhaltige Entwicklung in den Kommunen, im Landkreis und in der Region Halle
   > Anpassung der Bauleitpläne und Vorhaben an die Erfordernisse der Raumordnung
@@ -1291,7 +1442,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > geordnete und nachhaltige Entwicklung in den Kommunen, im Landkreis und in der Region Halle
   > Anpassung der Bauleitpläne und Vorhaben an die Erfordernisse der Raumordnung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
 
   > geordnete und nachhaltige Entwicklung in den Kommunen, im Landkreis und in der Region Halle
   > Anpassung der Bauleitpläne und Vorhaben an die Erfordernisse der Raumordnung
@@ -1312,7 +1463,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Kleinert 2,50 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
 
   > Amtsleiterin Frau Kleinert 2,500 VbE
 
@@ -1320,11 +1471,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 2,700 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
 
   > Amtsleiterin Frau Zutz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 734, Produkt)_
 
   > 2,950 VbE
 
@@ -1335,6 +1486,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 730, Produkt)_
 
   > 2,950 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 730, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Zutz 2,950 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 725, Produkt)_
 
@@ -1351,7 +1507,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > kreisangehörige Städte und Gemeinden, Landesbehörden und -betriebe, Regionale Planungsgemeinschaft Halle, Antragsteller
   > (Investoren), Planungsbüros
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 566, Produkt)_
 
   > kreisangehörige Städte und Gemeinden, Landesbehörden und -betriebe, Regionale Planungsgemeinschaft Halle, Antragsteller
   > (Investoren), Planungsbüros
@@ -1367,7 +1523,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 52111 Aufgaben der Bauordnung und Bauaufsicht
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -1388,7 +1544,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Abhilfebescheide, Vorlageberichte an die zuständige Widerspruchsbehörde, Klageerwiderungen, Vertretung vor Gericht
   > -Abnahme fliegender Bauten
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
 
   > - schriftliche Bescheide zur Errichtung, Änderung, Abbruch von baulichen Anlagen einschließlich Bauvorbescheiden
   > - schriftliche Bescheide zu Ablehnungen, Zurückweisungen, Rücknahmen und Verlängerungen
@@ -1427,7 +1583,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Antragsteller (Bauherren), Entwurfsverfasser, Nachbarn, Beschwerdeführer, Unternehmen, Notare, interne und externe
   > Fachdienststellen und Behörden
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
 
   > - schriftliche Bescheide zur Errichtung, Änderung, Abbruch von baulichen Anlagen einschließlich Bauvorbescheiden
   > - schriftliche Bescheide zu Ablehnungen, Zurückweisungen, Rücknahmen und Verlängerungen
@@ -1444,7 +1600,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Abhilfebescheide, Vorlageberichte an die zuständige Widerspruchsbehörde, Klageerwiderungen, Vertretung vor Gericht
   > - Abnahme fliegender Bauten
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
 
   > Antragsteller (Bauherren), Entwurfsverfasser, Nachbarn, Beschwerdeführer, Unternehmen, Notare, interne und externe
   > Fachdienststellen und Behörden
@@ -1496,7 +1652,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > z.Bsp: (Immissionsschutz, Nachbarrecht,Wasserrecht); Verwaltungsverfahrensgesetz (VwVfG); Verwaltungsgerichtsordnung
   > (VwGO); SOG; Rechtsverordnungen; Bundes-Immissionsschutzgesetz (BlmSchG)
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
 
   > Bauordnung Land Sachsen-Anhalt (BauO LSA); Baugesetzbuch (BauGB); Baunutzungsverordnung (BauNVO); Baunebenrecht
   > z.Bsp: (Immissionsschutz, Nachbarrecht,Wasserrecht); Verwaltungsverfahrensgesetz (VwVfG); Verwaltungsgerichtsordnung
@@ -1508,7 +1664,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > z.Bsp: (Immissionsschutz, Nachbarrecht,Wasserrecht); Verwaltungsverfahrensgesetz (VwVfG); Verwaltungsgerichtsordnung
   > (VwGO); SOG; Rechtsverordnungen; Bundes-Immissionsschutzgesetz (BlmSchG)
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
 
   > Bauordnung Land Sachsen-Anhalt (BauO LSA); Baugesetzbuch (BauGB); Baunutzungsverordnung (BauNVO); Baunebenrecht
   > z.Bsp: (Immissionsschutz, Nachbarrecht,Wasserrecht); Verwaltungsverfahrensgesetz (VwVfG); Verwaltungsgerichtsordnung
@@ -1532,7 +1688,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1540,7 +1696,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1563,7 +1719,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Konsequente Bekämpfung und Verfolgung von Schwarzbauten und ungenehmigten Nutzungen
   > -Bauaufsichtliches Verfahren möglichst reibungslos, zügig und für den Bürger verständlich durchführen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
 
   > -Sicherung einer geordneten städtebaulichen Entwicklung
   > -Sicherstellung, dass Bauvorhaben dem geltenden Baurecht entsprechend geplant und ausgeführt werden - Rechtssicherheit für
@@ -1581,7 +1737,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Konsequente Bekämpfung und Verfolgung von Schwarzbauten und ungenehmigten Nutzungen
   > -Bauaufsichtliches Verfahren möglichst reibungslos, zügig und für den Bürger verständlich durchführen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
 
   > -Sicherung einer geordneten städtebaulichen Entwicklung
   > -Sicherstellung, dass Bauvorhaben dem geltenden Baurecht entsprechend geplant und ausgeführt werden - Rechtssicherheit für
@@ -1610,7 +1766,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019
@@ -1627,30 +1783,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Voranfragen Anzahl 280 99 280 280 280 280
   > Ordungsbehörd. Maßnahmen Anzahl 169 37 170 170 170 170
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 690, Produkt)_
-
-  > Grundzahlen                 Einheit
-  >                                         2021
-  >                                                   Plan 2022       Plan 2023    Plan 2024    Plan 2025     Plan 2026
-  > Abgeschlossenheits-
-  >                             Anzahl           21              10           10           10            10           10
-  > bescheinigungen
-  > BImSch-Anträge              Anzahl           24              20           20           20            20           20
-  > Bauanträge                  Anzahl          910          800             900          900           900          900
-  > Baulastauskünfte            Anzahl         1592         1200            1500         1500          1500         1500
-  > Baulasteintragungsanträge   Anzahl          321          300             300          300           300          300
-  > Voranfragen                 Anzahl          274          280             280          280           280          280
-  > Ordungsbehörd.
-  >                             Anzahl          186          170             170          170           170          170
-  > Maßnahmen
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 655, Produkt)_
 
   > Amtsleiterin Frau Kleinert 23,100 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
 
   > Amtsleiterin Frau Kleinert 22,900 VbE
 
@@ -1658,11 +1797,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 23,400 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
 
   > Amtsleiterin Frau Zutz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
 
   > 22,100 VbE
 
@@ -1673,6 +1812,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 732, Produkt)_
 
   > 23,100 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 732, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Zutz 23,100 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 727, Produkt)_
 
@@ -1704,7 +1848,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Anzahl 226 57 170 170 170 170
   > Maßnahmen
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
 
   > Die Grundzahlen für die Folgejahre sind schwer ermittelbar
   > .
@@ -1715,7 +1859,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Ergebnis
   > 2021
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
 
   > Die Grundzahlen für die Folgejahre sind schwer ermittelbar.
 
@@ -1761,6 +1905,48 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Anzahl 168 160 160 160 160 160
   > Maßnahmen
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+|  | bis | 30.4.2020 |  |  |  |  |  |
+| Abgeschlossenheitsbescheinigungen | Anzahl | 82 | 10 | 10 | 10 | 10 |  |
+| BImSch-Anträge | Anzahl | 185 | 20 | 20 | 20 | 20 |  |
+| Bauanträge | Anzahl | 755 | 252 | 800 | 800 | 800 | 800 |
+| Baulastauskünfte | Anzahl | 1391 | 429 | 1200 | 1200 | 1200 | 1200 |
+| Baulasteintragungsanträge | Anzahl | 284 | 75 | 300 | 300 | 300 | 300 |
+| Voranfragen | Anzahl | 280 | 99 | 280 | 280 | 280 | 280 |
+| Ordungsbehörd. Maßnahmen | Anzahl | 169 | 37 | 170 | 170 | 170 | 170 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 690, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Abgeschlossenheits- bescheinigungen | Anzahl | 21 | 10 | 10 | 10 | 10 | 10 |
+| BImSch-Anträge | Anzahl | 24 | 20 | 20 | 20 | 20 | 20 |
+| Bauanträge | Anzahl | 910 | 800 | 900 | 900 | 900 | 900 |
+| Baulastauskünfte | Anzahl | 1592 | 1200 | 1500 | 1500 | 1500 | 1500 |
+| Baulasteintragungsanträge | Anzahl | 321 | 300 | 300 | 300 | 300 | 300 |
+| Voranfragen | Anzahl | 274 | 280 | 280 | 280 | 280 | 280 |
+| Ordungsbehörd. Maßnahmen | Anzahl | 186 | 170 | 170 | 170 | 170 | 170 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 736, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Abgeschlossenheits- bescheinigungen | Anzahl | 2 | 20 | 10 | 10 | 10 | 10 |
+| BImSch-Anträge | Anzahl | 40 | 20 | 20 | 20 | 20 | 20 |
+| Bauanträge | Anzahl | 601 | 800 | 700 | 700 | 700 | 700 |
+| Baulastauskünfte | Anzahl | 1101 | 1200 | 1200 | 1200 | 1200 | 1200 |
+| Baulasteintragungsanträge | Anzahl | 237 | 250 | 250 | 250 | 250 | 250 |
+| Voranfragen | Anzahl | 157 | 250 | 200 | 200 | 200 | 200 |
+| Ordungsbehörd. Maßnahmen | Anzahl | 185 | 170 | 170 | 170 | 170 | 170 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 655, Produkt)_
@@ -1768,7 +1954,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Antragsteller (Bauherren), Entwurfsverfasser, Nachbarn, Beschwerdeführer, Unternehmen, Notare, interne und externe
   > Fachdienststellen und Behörden
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 568, Produkt)_
 
   > Antragsteller (Bauherren), Entwurfsverfasser, Nachbarn, Beschwerdeführer, Unternehmen, Notare, interne und externe
   > Fachdienststellen und Behörden
@@ -1784,7 +1970,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 52211 Wohnungsbauförderung
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -1801,7 +1987,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Kontrolle Einhaltung Zweckbestimmungen
   > -Freistellungsbescheide
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
 
   > - Antragsbearbeitung und Ausstellung von Wohnberechtigungsscheinen für belegungsgebundene Wohnungen
   > - Beratung, Entgegennahme und Weiterleitung von Anträgen zur Förderung des Baus, Erwerb und Modernisierung von
@@ -1832,7 +2018,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Antragsteller, Wohnungssuchende, Empfänger von Wohnungsbaufördermitteln, Bauinteressenten, Eigentümer und Mieter
   > geförderter und steuerlich begünstigter Wohnungen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
 
   > - Antragsbearbeitung und Ausstellung von Wohnberechtigungsscheinen für belegungsgebundene Wohnungen
   > - Beratung, Entgegennahme und Weiterleitung von Anträgen zur Förderung des Baus, Erwerb und Modernisierung von
@@ -1845,7 +2031,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Kontrolle Einhaltung Zweckbestimmungen
   > - Freistellungsbescheide
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
 
   > Antragsteller, Wohnungssuchende, Empfänger von Wohnungsbaufördermitteln, Bauinteressenten, Eigentümer und Mieter
   > geförderter und steuerlich begünstigter Wohnungen
@@ -1871,7 +2057,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Wohnraumfördergesetz, Wohnungsbauförderbestimmungen, II. Wohnungsbaugesetz, Verwaltungsverfahrensgesetz, Mietrecht des
   > BGB
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
 
   > Wohnraumfördergesetz, Wohnungsbauförderbestimmungen, II. Wohnungsbaugesetz, Verwaltungsverfahrensgesetz, Mietrecht des
   > BGB
@@ -1881,7 +2067,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Wohnraumfördergesetz, Wohnungsbauförderbestimmungen, II. Wohnungsbaugesetz, Verwaltungsverfahrensgesetz, Mietrecht des
   > BGB
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
 
   > Wohnraumfördergesetz, Wohnungsbauförderbestimmungen, II. Wohnungsbaugesetz, Verwaltungsverfahrensgesetz, Mietrecht des
   > BGB
@@ -1902,7 +2088,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1910,7 +2096,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1931,7 +2117,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > umfassende Zweckbindungskontrollen
   > Nachhaltige Verbesserung der Wohnraumversorgung für einkommensschwächere, am Wohnungsmarkt benachteiligte Personen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
 
   > Zeitnahe Bearbeitung der Wohnberechtigungsscheine
   > Sicherung/Ausweitung des geförderten Wohnungsangebotes
@@ -1945,7 +2131,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > umfassende Zweckbindungskontrollen
   > Nachhaltige Verbesserung der Wohnraumversorgung für einkommensschwächere, am Wohnungsmarkt benachteiligte Personen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
 
   > Zeitnahe Bearbeitung der Wohnberechtigungsscheine
   > Sicherung/Ausweitung des geförderten Wohnungsangebotes
@@ -1966,7 +2152,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Kleinert 1,150 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
 
   > Amtsleiterin Frau Kleinert 1,150 VbE
 
@@ -1974,11 +2160,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 0,150 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
 
   > Amtsleiterin Frau Zutz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 739, Produkt)_
 
   > 0,200 VbE
 
@@ -1989,6 +2175,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 735, Produkt)_
 
   > 0,200 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 735, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Zutz 0,200 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 730, Produkt)_
 
@@ -2005,7 +2196,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Antragsteller, Wohnungssuchende, Empfänger von Wohnungsbaufördermitteln, Bauinteressenten, Eigentümer und Mieter
   > geförderter und steuerlich begünstigter Wohnungen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 571, Produkt)_
 
   > Antragsteller, Wohnungssuchende, Empfänger von Wohnungsbaufördermitteln, Bauinteressenten, Eigentümer und Mieter
   > geförderter und steuerlich begünstigter Wohnungen
@@ -2020,7 +2211,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 52311 Denkmalschutz und Denkmalpflege
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -2039,7 +2230,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Erteilung Steuerbescheinigungen
   > -Öffentlichkeitsarbeit
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
 
   > - Beratung von Eigentümern, Planern und Gemeinden bezüglich denkmalpflegerischer Belange
   > - eigenständige Erteilung denkmalrechtlicher Bescheide gem. DSchG LSA
@@ -2073,7 +2264,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Denkmaleigentümer, wirtschaftliche und soziale Institutionen (Verbände, Vereine, Einrichtungen)
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
 
   > - Beratung von Eigentümern, Planern und Gemeinden bezüglich denkmalpflegerischer Belange
   > - eigenständige Erteilung denkmalrechtlicher Bescheide gem. DSchG LSA
@@ -2088,7 +2279,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Erteilung Steuerbescheinigungen
   > - Öffentlichkeitsarbeit
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
 
   > Denkmaleigentümer, wirtschaftliche und soziale Institutionen (Verbände, Vereine, Einrichtungen)
 
@@ -2132,7 +2323,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Denkmalschutzgesetz LSA, Verwaltungsverfahrensgesetz, Einkommenssteuergesetz, Richtlinien des Landkreises Saalekreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
 
   > Denkmalschutzgesetz LSA, Verwaltungsverfahrensgesetz, Einkommenssteuergesetz, Richtlinien des Landkreises Saalekreis
 
@@ -2140,7 +2331,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Denkmalschutzgesetz LSA, Verwaltungsverfahrensgesetz, Einkommenssteuergesetz, Richtlinien des Landkreises Saalekreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
 
   > Denkmalschutzgesetz LSA, Verwaltungsverfahrensgesetz, Einkommenssteuergesetz, Richtlinien des Landkreises Saalekreis
 
@@ -2158,7 +2349,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -2166,7 +2357,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -2203,7 +2394,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > ausgereichte Fördermittel € -52.462,19 61.095 -75.000 -75.000 -75.000 -75.000
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
 
   > Bestmögliche Erhaltung der Kulturdenkmäler
   > Verbesserte Vermittlung der Grundanliegen und Grundsätze des Denkmalschutzes
@@ -2225,7 +2416,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Ergebnis
   > 2021
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
 
   > Bestmögliche Erhaltung der Kulturdenkmäler
   > Verbesserte Vermittlung der Grundanliegen und Grundsätze des Denkmalschutzes
@@ -2257,12 +2448,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 2018 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 660, Produkt)_
-
-  > Durchschnittl. bewilligte Zu- € -2098,49 -2.500 -2.500 -2.500 2.500 -2.500
-  > wendungen je Antrag
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -2272,30 +2458,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Fördermittel Anzahl 23 15 25 30 30 30
   > ausgereichte Fördermittel € -74.995,00 -50.000 -50.000 -50.000 -50.000 -50.000
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Durchschnittl. bewilligte Zuwendungen je Antrag
   > € -3.260,65 -3.333,33 -2.000 -1.666,67 -1.666,67 -1.666,67
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 695, Produkt)_
-
-  > Grundzahlen                   Einheit
-  >                                               2021
-  >                                                           Plan 2022     Plan 2023      Plan 2024       Plan 2025     Plan 2026
-  > Denkmalrechtl.
-  >                              Anzahl                882           850            850            850            850            850
-  > Genehmigungen
-  > Bewilligte Anträge auf
-  >                              Anzahl                 17             15            15             15             15             15
-  > Fördermittel
-  > ausgereichte Fördermittel    €                 -50.000        -50.000       -50.000        -50.000         -50.000       -50.000
-  >                                             Ergebnis
-  > Kennzahlen                        Einheit                 Plan 2022     Plan 2023      Plan 2024       Plan 2025     Plan 2026
-  >                                               2021
-  > Durchschnittl. bewilligte     €               -2.941.18     -3.333.33      -3.333.33      --3.333.33     -3.333.33      -3.333.33
-  > Zuwendungen je Antrag
 
 #### Personal
 
@@ -2303,7 +2471,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Kleinert 3,050 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
 
   > Amtsleiterin Frau Kleinert 3,050 VbE
 
@@ -2311,11 +2479,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,550 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
 
   > Amtsleiterin Frau Zutz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
 
   > 3,750 VbE
 
@@ -2327,6 +2495,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 3,750 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 737, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Zutz 3,750 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 732, Produkt)_
 
   > Amtsleiterin Frau Zutz
@@ -2335,13 +2508,101 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 3,750 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 660, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| € Durchschnittl. bewilligte Zu- wendungen je Antrag |  | -2098,49 | -2.500 | -2.500 | -2.500 | 2.500 | -2.500 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Denkmalrechtl. Genehmigungen | Anzahl | 930 | 900 | 850 | 850 | 850 | 850 |
+| Bewilligte Anträge auf Fördermittel | Anzahl | 23 | 15 | 25 | 30 | 30 | 30 |
+| ausgereichte Fördermittel | € | -74.995,00 | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. bewilligte Zuwendungen je Antrag | € | -3.260,65 | -3.333,33 | -2.000 | -1.666,67 | -1.666,67 | -1.666,67 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 695, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Denkmalrechtl. Genehmigungen | Anzahl | 882 | 850 | 850 | 850 | 850 | 850 |
+| Bewilligte Anträge auf Fördermittel | Anzahl | 17 | 15 | 15 | 15 | 15 | 15 |
+| ausgereichte Fördermittel | € | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. bewilligte Zuwendungen je Antrag | € | -2.941.18 | -3.333.33 | -3.333.33 | --3.333.33 | -3.333.33 | -3.333.33 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Denkmalrechtl. Genehmigungen | Anzahl | 797 | 1000 | 800 | 800 | 800 | 800 |
+| Bewilligte Anträge auf Fördermittel | Anzahl | 14 | 20 | 11 | 11 | 11 | 11 |
+| ausgereichte Fördermittel | € | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 741, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| € Durchschnittl. bewilligte Zuwendungen je Antrag |  | -3.571,43 | -2.500,00 | -4.545,45 | -4.545,45 | -4.545,45 | -4.545,45 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 737, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Denkmalrechtl. Genehmigungen | Anzahl | 794 | 800 | 800 | 800 | 800 | 800 |
+| Bewilligte Anträge auf Fördermittel | Anzahl | 13 | 13 | 13 | 13 | 13 | 13 |
+| ausgereichte Fördermittel | € | -52.000 | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 737, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| € Durchschnittl. bewilligte Zuwendungen je Antrag |  | -4.000 | -3846,15 | -3846,15 | -3846,15 | -3846,15 | -3846,15 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 732, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Denkmalrechtl. Genehmigungen | Anzahl | 942 | 850 | 850 | 850 | 850 | 850 |
+| Bewilligte Anträge auf Fördermittel | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| ausgereichte Fördermittel | € | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 732, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| € Durchschnittl. bewilligte Zuwendungen je Antrag |  | -4.166,66 | -4.166,66 | -4.166,66 | -4.166,66 | -4.166,66 | -4.166,66 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 660, Produkt)_
 
   > Denkmaleigentümer, wirtschaftliche und soziale Institutionen (Verbände, Vereine, Einrichtungen)
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 573, Produkt)_
 
   > Denkmaleigentümer, wirtschaftliche und soziale Institutionen (Verbände, Vereine, Einrichtungen)
 
@@ -2355,11 +2616,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ## 09-2 Bauamt
 
-Texte je Jahr: 2020: 33 · 2021: 35 · 2022: 2 · 2023: 37 · 2024: 2 · 2025: 34 · 2026: 37 · 2027: 36
+Texte je Jahr: 2020: 36 · 2021: 41 · 2022: 3 · 2023: 37 · 2024: 3 · 2025: 37 · 2026: 46 · 2027: 40
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 09-2 Bauamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 24, Amt)_
+- **2020** – 09-2 Bauamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 24, Vorbericht)_
 
   > Erträge 482.345,51 275.400 256.800 -18.600
   > Aufwendungen 2.107.038,25 2.822.500 2.688.500 -134.000
@@ -2394,7 +2655,41 @@ Texte je Jahr: 2020: 33 · 2021: 35 · 2022: 2 · 2023: 37 · 2024: 2 · 2025: 3
   > Diese Maßnahmen wurden auf einen späteren Zeitpunkt verschoben.
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
-- **2021** – 09-2 Bauamt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 69, Vorbericht)_
+- **2020** – 09-2 Bauamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 24, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 |
+|---|---|---|---|
+|  | Ergebnis 2019 |  | Veränderung |
+| 09-2 Bauamt Erträge | 482.345,51 | 275.400 | 256.800 |
+| Aufwendungen | 2.107.038,25 | 2.822.500 | 2.688.500 |
+| Budget - Zuschuss/Überschuss | -1.624.692,74 | -2.547.100 | -2.431.700 |
+
+- **2020** – 09-2 Bauamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 24, Vorbericht)_
+
+  > ```
+  >                 in EUR    Ergebnis 2019         Plan 2020    Nachtrag 2020     Veränderung
+  >         Werterhaltung
+  >  Werterhaltung Hochbau     2.819.048,19     4.072.000,00          3.872.000       - 200.000
+  > Rückstellungen aus 2019     1.842.574,63      2.158.304,47      1.685.304,47      - 473.000
+  >   Werterhaltung Tiefbau    4.598.578,43     4.242.700,00          3.556.200       - 686.500
+  > Rückstellungen aus 2019     1.234.737,17      1.955.615,26      1.955.615,26             0
+  > Zuschuss/Überschuss                   -
+  >                                            -12.428.619,73    -11.069.119,73      1.359.500
+  >       Werterhaltung       10.494.938,42
+  > ```
+
+- **2020** – Diese Maßnahmen wurden auf einen späteren Zeitpunkt verschoben. _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 24, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+|  |  |  | Nachtrag 2020 | Veränderung |
+| 09-3 Umweltamt Erträge | 14.279.772,89 | 13.843.100 | 13.870.600 | 27.500 |
+| Aufwendungen | 12.974.852,29 | 12.481.400 | 12.485.900 | 4.500 |
+| Budget - Zuschuss/Überschuss | 1.304.920,60 | 1.361.700 | 1.384.700 | 23.000 |
+
+- **2021** – 09-2 Bauamt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 69, Vorbericht)_
 
   > Erträge 482.345,51 560.800 244.400
   > Aufwendungen 2.107.038,25 2.688.500 2.764.800
@@ -2420,7 +2715,25 @@ Texte je Jahr: 2020: 33 · 2021: 35 · 2022: 2 · 2023: 37 · 2024: 2 · 2025: 3
   > Gemeinden eingeplant. Daraus ergibt sich ein Minderaufwand in Höhe von 100,0 TEUR.
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2022** – 09-2 Bauamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 70, Budget)_
+- **2021** – Teilbudget 09 – Räumliche Planung, Bauen, Umwelt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 69, Vorbericht)_
+
+
+| in EUR 09-1 Bauordnungsamt | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 2.945.854,71 | 2.861.700 | 3.577.100 |
+| Aufwendungen | 1.814.363,49 | 1.266.300 | 1.960.200 |
+| Budget - Zuschuss/Überschuss | 1.131.491,22 | 1.595.400 | 1.616.900 |
+
+- **2021** – gebühren in Höhe von 7,0 TEUR und bei den Zwangsgeldern in Höhe von 7,5 TEUR _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 69, Vorbericht)_
+
+
+| gerechnet. in EUR 09-2 Bauamt | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 482.345,51 | 560.800 | 244.400 |
+| Aufwendungen | 2.107.038,25 | 2.688.500 | 2.764.800 |
+| Budget - Zuschuss/Überschuss | -1.624.692,74 | -2.127.700 | -2.520.400 |
+
+- **2022** – 09-2 Bauamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 70, Vorbericht)_
 
   > 09-2 Bauamt
   > Erträge 1.187.394,13 244.400 258.300
@@ -2436,7 +2749,17 @@ Texte je Jahr: 2020: 33 · 2021: 35 · 2022: 2 · 2023: 37 · 2024: 2 · 2025: 3
   > stehen. Für die Unterhaltung des sonstigen beweglichen Vermögens werden im Vergleich
   > zum Vorjahr Mehraufwendungen in Höhe von 35,0 TEUR geplant.
 
-- **2022** – 09-2 Bauamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 71, Budget)_
+- **2022** – Tabelle S. 70 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 70, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|
+|  | 09-2 Bauamt |  |  |  |
+|  | Erträge | 1.187.394,13 | 244.400 | 258.300 |
+|  | Aufwendungen | 2.634.501,91 | 2.764.800 | 2.728.800 |
+|  | Budget - Zuschuss/Überschuss | -1.447.107,78 | -2.520.400 | -2.470.500 |
+
+- **2022** – 09-2 Bauamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 71, Vorbericht)_
 
   > Dies ist hauptsächlich auf die Prüfung der ortsveränderlichen Geräte zurückzuführen,
   > welche nur im 2-Jahres-Rhythmus stattfindet. Da die Aufwendungen für Büromaterial ab
@@ -2453,15 +2776,24 @@ Texte je Jahr: 2020: 33 · 2021: 35 · 2022: 2 · 2023: 37 · 2024: 2 · 2025: 3
   > Straßeninformationsbank in Höhe von 6,0 TEUR.
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
 
-- **2024** – 09-2 Bauamt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 76, Amt)_
+- **2024** – 09-2 Bauamt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 76, Vorbericht)_
 
   > Der Zuschuss im Budget 09-2 erhöht sich zum Vorjahr um 998,7 TEUR. Im Produkt Immobilienmanagement steigen die Bewirtschaftungskosten im Vergleich zum Vorjahr um 132,6 TEUR, hauptsächlich bei Elektroenergie/Beleuchtung und für Gebäude-/Inventarversicherungen. Die Aufwendungen für Mieten und Pachten steigen um 51,3 TEUR, was sich insbesondere aus der Neuanmietung von Büros im Eigenbetrieb für Arbeit für die Bereiche IT, Sozialamt und Soziale Steuerung sowie aufgrund höherer Leasingraten für ausgetauschte Fahrzeuge und einem neuen Fahrzeug ergibt. Der Versicherungsaufwand erhöht sich um 33,2 TEUR. Hier entstehen insbesondere Mehraufwendungen für die Cyberversicherung. Die Aufwendungen für die Haltung der Fahrzeuge erhöhen sich um 20,7 TEUR, da die Kraftstoffpreise und Versicherungskosten gestiegen sind und allgemein mehr Fahrzeuge im Fahrzeugpool sind.
 
-- **2024** – 09-2 Bauamt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 77, Amt)_
+- **2024** – 09-2 Bauamt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 76, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 09-2 Bauamt<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 472.874,80 | 328.000 | 354.700 |
+|  |  | 6.743.352,18 | 8.613.400 | 9.638.800 |
+|  |  | -6.270.477,38 | -8.285.400 | -9.284.100 |
+
+- **2024** – 09-2 Bauamt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 77, Vorbericht)_
 
   > Für die Unterhaltung des sonstigen beweglichen Vermögens werden im Vergleich zum Vorjahr Mehraufwendungen in Höhe von 36,0 TEUR geplant. Dies ist auf die Nachprüfung der ortsveränderlichen elektrischen Betriebsmittel zurückzuführen, welche nur im 2-Jahres-Rhythmus stattfindet. Im Produkt 54211 Bau und Unterhaltung der Kreisstraßen entstehen Minderaufwendungen für Sachverständigenkosten in Höhe von 20,0 TEUR, für Brückenprüfungen 22,4 TEUR und für Erstattungen an Gemeinden in Höhe von 22,0 TEUR. Mehraufwendungen werden für öffentlich-rechtliche Vermessungen in Höhe von 10,0 TEUR geplant. Für die Unterhaltung des Infrastrukturvermögens steigen die Aufwendungen um 136,4 TEUR und für die Unterhaltung für Grundstücke und bauliche Anlagen um 655,4 TEUR.
 
-- **2026** – Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 14, Amt)_
+- **2026** – Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 14, Vorbericht)_
 
   > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt
   > in EUR Plan 2026 Plan neu 2026 Nachtrag
@@ -2489,7 +2821,17 @@ Texte je Jahr: 2020: 33 · 2021: 35 · 2022: 2 · 2023: 37 · 2024: 2 · 2025: 3
   > gleich zu den vergangenen fünf Jahren deutlich erhöhten Aufwendungen im Bereich
   > Winterdienst wird eine Nachzahlung in Höhe von 170,0 TEUR erwartet.
 
-- **2026** – Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 15, Amt)_
+- **2026** – Tabelle zu: Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 14, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 09-2 - Bauamt |  |  |  |
+| Erträge | 591.900 | 386.900 | 205.000 |
+| Aufwendungen | 12.613.800 | 12.181.800 | 432.000 |
+| Budget - Zuschuss/Überschuss | -12.021.900 | -11.794.900 | -227.000 |
+
+- **2026** – Teilbudget 09 - Räumliche Planung, Bauen, Umwelt _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 15, Vorbericht)_
 
   > Insbesondere die anhaltenden Schneefälle, die häufigeren Räumintervalle und der
   > erhöhte Personal- und Maschineneinsatz haben zu den erheblichen Mehrkosten geführt.
@@ -2505,11 +2847,6 @@ Texte je Jahr: 2020: 33 · 2021: 35 · 2022: 2 · 2023: 37 · 2024: 2 · 2025: 3
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-2 Bauamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 88, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 09-2 Bauamt
-  > Erträge 449.653,44 354.600 345.500
-  > Aufwendungen 3.458.376,07 4.277.300 4.032.000
-  > Budget - Zuschuss/Überschuss -3.008.722,63 -3.922.700 -3.686.500
   > Der Zuschuss im Budget 09-2 verringert sich zum Vorjahr um 236,2 TEUR.
   > Im Produkt Immobilienmanagement entstehen Minderaufwendungen in Höhe von 51,5 TEUR
   > bei den Aufwendungen zur Unterhaltung des sonstigen beweglichen Vermögens, da die
@@ -2525,9 +2862,19 @@ Texte je Jahr: 2020: 33 · 2021: 35 · 2022: 2 · 2023: 37 · 2024: 2 · 2025: 3
   > Im Produkt 11131 Zentrale Dienste wird folgende Veranstaltung geplant:
   > - 2,5 TEUR Kinderweihnachtsfeier
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-2 Bauamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 88, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 09-2 Bauamt |  |  |  |
+| Erträge | 449.653,44 | 354.600 | 345.500 |
+| Aufwendungen | 3.458.376,07 | 4.277.300 | 4.032.000 |
+| Budget - Zuschuss/Überschuss | -3.008.722,63 | -3.922.700 | -3.686.500 |
+
 ### Produkt 11131 Zentrale Dienste
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -2545,7 +2892,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Archivierung der Aktenbestände und sonstigen Archivgutes , Sicherung und Nutzbarmachung von Informationsträgern, digitale
   > Archivierung
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
 
   > Zentrale Beschaffung
   > - für Büromaterial, Druckerzeugnissen etc.
@@ -2578,7 +2925,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kreistag, Verwaltungsleitung, Fachämter und Einrichtungen des Landkreises, wirtschaftliche Unternehmungen des Landkreises,
   > kreisangehörige Kommunen und Einwohner des Landkreises,
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
 
   > Zentrale Beschaffung
   > - für Büromaterial, Druckerzeugnissen etc.
@@ -2592,7 +2939,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Archivierung der Aktenbestände und sonstigen Archivgutes, Sicherung und Nutzbarmachung von Informationsträgern, digitale
   > Archivierung
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
 
   > Kreistag, Verwaltungsleitung, Fachämter und Einrichtungen des Landkreises, wirtschaftliche Unternehmungen des Landkreises,
   > kreisangehörige Kommunen und Einwohner des Landkreises,
@@ -2646,7 +2993,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Bestandserhaltung, Zwischenarchiv
   > Antragsgrundlage: Archivgesetz LSA
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
 
   > - Aufträge durch die Verwaltungsführung
   > - Interne Dienstanweisungen
@@ -2674,7 +3021,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Bestandserhaltung, Zwischenarchiv
   > Antragsgrundlage: Archivgesetz LSA
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
 
   > - Aufträge durch die Verwaltungsführung
   > - Interne Dienstanweisungen
@@ -2722,7 +3069,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Querschnittsaufgaben
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
 
   > Querschnittsaufgaben
 
@@ -2730,7 +3077,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Querschnittsaufgaben
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
 
   > Querschnittsaufgaben
 
@@ -2750,7 +3097,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Schriftgutablage für die gesamte Verwaltung
   > -Verarbeitung des internen und externen Postaufkommens
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
 
   > - Druckdienstleistungen für die gesamte Verwaltung
   > - Schriftgutablage für die gesamte Verwaltung
@@ -2762,7 +3109,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Schriftgutablage für die gesamte Verwaltung
   > - Verarbeitung des internen und externen Postaufkommens
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
 
   > - Druckdienstleistungen für die gesamte Verwaltung
   > - Schriftgutablage für die gesamte Verwaltung
@@ -2787,7 +3134,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Amtsleiter Herr Scheiner 8,550 VbE
   > davon: 1,000 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
 
   > Amtsleiter Herr Scheiner 7,550 VbE
 
@@ -2795,11 +3142,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 8,725 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 719, Produkt)_
 
   > 8,725 VbE
 
@@ -2810,6 +3157,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 717, Produkt)_
 
   > 7,725 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 717, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Mahler 7,725 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 711, Produkt)_
 
@@ -2826,7 +3178,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kreistag, Verwaltungsleitung, Fachämter und Einrichtungen des Landkreises, wirtschaftliche Unternehmungen des Landkreises,
   > kreisangehörige Kommunen und Einwohner des Landkreises,
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 195, Produkt)_
 
   > Kreistag, Verwaltungsleitung, Fachämter und Einrichtungen des Landkreises, wirtschaftliche Unternehmungen des Landkreises,
   > kreisangehörige Kommunen und Einwohner des Landkreises,
@@ -2842,7 +3194,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 11171 Immobilienmanagement
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -2871,7 +3223,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 7. Beschaffung Büromaterial
   > 8. Betreuung der Merseburger Raben
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
 
   > 1. Infrastrukturelles Immobilienmanagement: Planung, Durchführung, Vergabe von Gebäudereinigung; Verantwortung für Wach-,
   >  Kontroll- und Schließdienste; Organisation der Hausverwaltung und Winterdienste, Hausmeisterdienste, Umzugsdienste,
@@ -2925,7 +3277,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > - Kreistag, Behördenleitung, Fachämter, Einrichtungen und Mitarbeiter der Kreisverwaltung, Bürger des Landkreises
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
 
   > 1. Infrastrukturelles Immobilienmanagement: Planung, Durchführung, Vergabe von Gebäudereinigung; Verantwortung für Wach-,
   > Kontroll- und Schließdienste; Organisation der Hausverwaltung und Winterdienste, Hausmeisterdienste, Umzugsdienste,
@@ -2950,7 +3302,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 7. Beschaffung Büromaterial
   > 8. Betreuung der Merseburger Raben
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
 
   > - Kreistag, Behördenleitung, Fachämter, Einrichtungen und Mitarbeiter der Kreisverwaltung, Bürger des Landkreises
 
@@ -3014,7 +3366,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Kreistagsbeschlüsse, Dienstanweisungen, Unfallverhütungsvorschriften
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
 
   > Kreistagsbeschlüsse, Dienstanweisungen, Unfallverhütungsvorschriften
 
@@ -3022,7 +3374,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Kreistagsbeschlüsse, Dienstanweisungen, Unfallverhütungsvorschriften
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
 
   > Kreistagsbeschlüsse, Dienstanweisungen, Unfallverhütungsvorschriften
 
@@ -3040,7 +3392,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > interne Querschnittsfunktion
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
 
   > interne Querschnittsfunktion
 
@@ -3048,7 +3400,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > interne Querschnittsfunktion
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
 
   > interne Querschnittsfunktion
 
@@ -3082,7 +3434,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > insgesamt
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
 
   > - Effektives Immobilienmanagement in der Kreisverwaltung Saalekreis; Flächenanalyse; Komplexe softwaregestützte
   >  Objektdatenerfassung zur Generierung von Reports/Auswertungen; Einführung digitales Störungs- und Auftragsmanagement
@@ -3092,7 +3444,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Effektives Immobilienmanagement in der Kreisverwaltung Saalekreis; Flächenanalyse; Komplexe softwaregestützte
   > Objektdatenerfassung zur Generierung von Reports/Auswertungen; Einführung digitales Störungs- und Auftragsmanagement
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
 
   > - Effektives Immobilienmanagement in der Kreisverwaltung Saalekreis; Flächenanalyse; Komplexe softwaregestützte
   > Objektdatenerfassung zur Generierung von Reports/Auswertungen; Einführung digitales Störungs- und Auftragsmanagement
@@ -3109,17 +3461,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2018 Plan 2019 Plan 2020 Plan 2021 Plan 2022 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 646, Produkt)_
-
-  > 2017
-  > Bewirtschaftungskosten je qm€ -29,18 -31,23 -31,07 -32,12 -33,25 -34,44
-  > € -6,48 -6,67 -7,40 -7,47 -7,55 -7,62
-  > Reinigungskosten je qm
-  > Stromverbrauchskosten je qm€ -7,06 -7,76 -6,95 -7,30 -7,66 -8,04
-  > Wärmeverbrauchskosten je € -5,35 -6,15 -5,29 -5,71 -6,17 -6,66
-  > qm
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3135,7 +3477,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > insgesamt
   > € 250.534,46 268.600,00 252.200,00 252.200,00 252.200,00 252.200,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3148,38 +3490,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Wärmeverbrauchskosten je qm
   > € 5,63 6,04 5,67 5,67 5,67 5,67
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 681, Produkt)_
-
-  > Grundzahlen                   Einheit                  Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                           2021
-  > Bewirtschaftungskosten       €          1.622.845,83   1.522.900,00   2.118.000,00   2.174.000,00   2.184.000,00   2.194.000,00
-  > Bruttogrundfläche            qm           44.485,43      44.485,43      44.485,43      44.485,43      44.485,43      44.485,43
-  > Reinigungskosten
-  >                              €           642.949,20     555.000,00     637.300,00     653.700,00     653.700,00     653.700,00
-  > insgesamt
-  > Stromverbrauchskosten
-  >                              €           264.811,15     244.500,00     290.000,00     320.000,00     330.000,00     340.000,00
-  > insgesamt
-  > Wärmeverbrauchkosten
-  >                              €           242.592,31     211.000,00     597.900,00     600.000,00     600.000,00     600.000,00
-  > insgesamt
-  >                                         Ergebnis
-  > Kennzahlen                    Einheit                  Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                           2021
-  > Bewirtschaftungskosten je
-  >                              €                36,48          34,23          47,61          48,87          49,10          49,32
-  > qm
-  > Reinigungskosten je qm       €                14,45          12,48          14,33          14,69          14,69          14,69
-  > Stromverbrauch je qm         €                  5,95          5,50           6,52           7,19           7,42           7,64
-  > Wärmeverbrauch je qm         €                  5,45          4,74          13,44          13,49          13,49          13,49
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 646, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler 16,580 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler 16,580 VbE
 
@@ -3187,11 +3504,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 16,400 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
 
   > 16,054 VbE
 
@@ -3203,6 +3520,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 17,004 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 720, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Mahler 17,004 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 714, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler
@@ -3211,13 +3533,113 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 19,004 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 646, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2017 | Plan 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|---|---|---|
+| qm€ Bewirtschaftungskosten je |  | -29,18 | -31,23 | -31,07 | -32,12 | -33,25 | -34,44 |
+| € Reinigungskosten je qm |  | -6,48 | -6,67 | -7,40 | -7,47 | -7,55 | -7,62 |
+| qm€ Stromverbrauchskosten je |  | -7,06 | -7,76 | -6,95 | -7,30 | -7,66 | -8,04 |
+| Wärmeverbrauchskosten je € qm |  | -5,35 | -6,15 | -5,29 | -5,71 | -6,17 | -6,66 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 1.274.831,38 | 1.515.500,00 | 1.527.600,00 | 1.527.600,00 | 1.527.600,00 | 1.527.600,00 |
+| Bruttogrundfläche | qm | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 |
+| Reinigungskosten insgesamt | € | 301.532,26 | 506.300,00 | 521.000,00 | 521.000,00 | 521.000,00 | 521.000,00 |
+| Stromverbrauchskosten insgesamt | € | 264.448,20 | 270.400,00 | 268.000,00 | 268.000,00 | 268.000,00 | 268.000,00 |
+| Wärmeverbrauchkosten insgesamt | € | 250.534,46 | 268.600,00 | 252.200,00 | 252.200,00 | 252.200,00 | 252.200,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | 28,66 | 34,07 | 34,34 | 34,34 | 34,34 | 34,34 |
+| Reinigungskosten je qm | € | 6,78 | 11,37 | 11,71 | 11,71 | 11,71 | 11,71 |
+| Stromverbrauchskosten je qm | € | 5,94 | 6,08 | 6,02 | 6,02 | 6,02 | 6,02 |
+| Wärmeverbrauchskosten je qm | € | 5,63 | 6,04 | 5,67 | 5,67 | 5,67 | 5,67 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 681, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 1.622.845,83 | 1.522.900,00 | 2.118.000,00 | 2.174.000,00 | 2.184.000,00 | 2.194.000,00 |
+| Bruttogrundfläche | qm | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 |
+| Reinigungskosten insgesamt | € | 642.949,20 | 555.000,00 | 637.300,00 | 653.700,00 | 653.700,00 | 653.700,00 |
+| Stromverbrauchskosten insgesamt | € | 264.811,15 | 244.500,00 | 290.000,00 | 320.000,00 | 330.000,00 | 340.000,00 |
+| Wärmeverbrauchkosten insgesamt | € | 242.592,31 | 211.000,00 | 597.900,00 | 600.000,00 | 600.000,00 | 600.000,00 |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je qm | € | 36,48 | 34,23 | 47,61 | 48,87 | 49,10 | 49,32 |
+| Reinigungskosten je qm | € | 14,45 | 12,48 | 14,33 | 14,69 | 14,69 | 14,69 |
+| Stromverbrauch je qm | € | 5,95 | 5,50 | 6,52 | 7,19 | 7,42 | 7,64 |
+| Wärmeverbrauch je qm | € | 5,45 | 4,74 | 13,44 | 13,49 | 13,49 | 13,49 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 1.665.891,00 |  | 2.125.800,000 | 2.190.500,00 | 2.251.000,00 | 2.317.500,00 |
+| Bruttogrundfläche | qm | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 |
+| Reinigungskosten insgesamt | € | 629.987,00 | 640.500,00 | 690.000,00 | 690.000,00 | 690.000,00 | 690.000,00 |
+| Stromverbrauchskosten insgesamt | € | 190.194,00 | 426600,00 | 260.000,00 | 270.000,00 | 270.000,00 | 270.000,00 |
+| Wärmeverbrauchkosten insgesamt | € | 306.137,00 | 507500,00 | 430.000,000 | 430.000,00 | 430.000,00 | 430.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 722, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | 37,45 | 50,59 | 47,79 | 49,24 | 50,60 | 52,10 |
+| Reinigungskosten je qm | € | 14,16 | 14,40 | 15,51 | 15,51 | 15,51 | 15,51 |
+| Stromverbrauch je qm | € | 4,27 | 9,59 | 5,84 | 6,10 | 6,10 | 6,10 |
+| Wärmeverbrauch je qm | € | 6,88 | 11,41 | 9,67 | 9,67 | 9,67 | 9,67 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 720, Produkt)_
+
+
+| Kennzahl | Einheit | Plan 2029 | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 2.382.000,00 |  |  |  |  |  |
+| Bruttogrundfläche | qm | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 |
+| Reinigungskosten insgesamt | € | 730.000,00 | 640.665,00 | 690.000,00 | 640.000,00 | 670.000,00 | 700.000,00 |
+| Stromverbrauchskosten insgesamt | € | 350.000,00 | 329.773,00 | 260.000,00 | 312.000,00 | 350.000,00 | 350.000,00 |
+| Wärmeverbrauchkosten insgesamt | € | 400.000,00 | 373.919,00 | 430.000,00 | 375.000,000 | 400.000,00 | 400.000,00 |
+| Bewirtschaftungskosten je qm | € | 53,55 | 46,19 | 47,78 | 46,17 | 49,39 | 51,41 |
+| Reinigungskosten je qm | € | 16,41 | 14,40 | 15,51 | 14,39 | 15,06 | 15,74 |
+| Stromverbrauch je qm | € | 7,87 | 7,41 | 5,84 | 7,01 | 7,87 | 7,87 |
+| Wärmeverbrauch je qm | € | 8,99 | 8,41 | 9,67 | 8,43 | 8,99 | 8,99 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 714, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 1.836.674,00 | 2.053.800,00 | 2.074.500,00 | 2.170.500,00 | 2.217.275,00 | 2.265.388,00 |
+| Bruttogrundfläche | qm | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 | 44.485,43 |
+| Reinigungskosten insgesamt | € | 485.483,00 | 640.000,00 | 610.000,00 | 620.000,00 | 640.000,00 | 660.000,00 |
+| Stromverbrauchskosten insgesamt | € | 285.178,00 | 312.000,00 | 300.000,00 | 350.000,00 | 350.000,00 | 350.000,00 |
+| Wärmeverbrauchkosten insgesamt | € | 406.683,00 | 375.000,00 | 440.000,00 | 450.000,00 | 450.000,00 | 450.000,00 |
+| Bewirtschaftungskosten je qm | € | 41,29 | 46,17 | 46,63 | 48,79 | 49,84 | 50,92 |
+| Reinigungskosten je qm | € | 10,91 | 14,39 | 13,71 | 13,93 | 14,39 | 14,89 |
+| Stromverbrauch je qm | € | 6,41 | 7,01 | 6,74 | 7,87 | 7,87 | 7,87 |
+| Wärmeverbrauch je qm | € | 9,14 | 8,43 | 9,89 | 10,12 | 10,12 | 10,12 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 646, Produkt)_
 
   > -Kreistag, Behördenleitung, Fachämter, Einrichtungen und Mitarbeiter der Kreisverwaltung, Bürger des Landkreises
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 559, Produkt)_
 
   > - Kreistag, Behördenleitung, Fachämter, Einrichtungen und Mitarbeiter der Kreisverwaltung, Bürger des Landkreises
 
@@ -3231,7 +3653,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 11172 Hochbaumanagement
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -3268,7 +3690,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > -Begehung von Baustellen
   > -Überprüfung der Einhaltung von Vorgaben und Vorschriften
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
 
   > -Wahrnehmung der Bauherrenaufgaben
   > -Ausarbeitung zur Investitionsplanung
@@ -3338,7 +3760,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > - Kreistag, Behördenleitung, Fachämter, Einrichtungen und Mitarbeiter der Kreisverwaltung, Bürger des Landkreises
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
 
   > -Wahrnehmung der Bauherrenaufgaben
   > -Ausarbeitung zur Investitionsplanung
@@ -3371,7 +3793,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > -Begehung von Baustellen
   > -Überprüfung der Einhaltung von Vorgaben und Vorschriften
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
 
   > - Kreistag, Behördenleitung, Fachämter, Einrichtungen und Mitarbeiter der Kreisverwaltung, Bürger des Landkreises
 
@@ -3453,7 +3875,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > Gesetz zur Umsetzung von Zukunftsinvestitionen der Kommunen und Länder-ZuInvG
   > Verwaltungsvorschriften, Kreistagsbeschlüsse, Dienstanweisungen
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
 
   > VOB / VOL, HOAI, BGB, DIN 276 HU-Bau, Baugesetzbuch, Schulbaurichtlinien
   > Gesetz zur Umsetzung von Zukunftsinvestitionen der Kommunen und Länder- ZuInvG
@@ -3465,7 +3887,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > Gesetz zur Umsetzung von Zukunftsinvestitionen der Kommunen und Länder- ZuInvG
   > Verwaltungsvorschriften, Kreistagsbeschlüsse, Dienstanweisungen
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
 
   > VOB / VOL, HOAI, BGB, DIN 276 HU-Bau, Baugesetzbuch, Schulbaurichtlinien
   > Gesetz zur Umsetzung von Zukunftsinvestitionen der Kommunen und Länder- ZuInvG
@@ -3489,7 +3911,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > interne Querschnittsfunktion
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
 
   > interne Querschnittsfunktion
 
@@ -3497,7 +3919,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > interne Querschnittsfunktion
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
 
   > interne Querschnittsfunktion
 
@@ -3516,7 +3938,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > -Aufrechterhaltung der Nutzbarkeit der Immobilien des Landkreises
   > -Komplexe softwaregestütze Objektdatenerfassung
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
 
   > -Aufrechterhaltung der Nutzbarkeit der Immobilien des Landkreises
   > -Komplexe softwaregestütze Objektdatenerfassung
@@ -3526,7 +3948,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > -Aufrechterhaltung der Nutzbarkeit der Immobilien des Landkreises
   > -Komplexe softwaregestütze Objektdatenerfassung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
 
   > -Aufrechterhaltung der Nutzbarkeit der Immobilien des Landkreises
   > -Komplexe softwaregestütze Objektdatenerfassung
@@ -3547,7 +3969,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > Amtsleiter Herr Dr. Mahler 14,800 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler 14,800 VbE
 
@@ -3555,7 +3977,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > 15,200 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 726, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler
 
@@ -3566,6 +3988,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 724, Produkt)_
 
   > 17,305 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 724, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Mahler 17,305 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 718, Produkt)_
 
@@ -3581,7 +4008,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > -Kreistag, Behördenleitung, Fachämter, Einrichtungen und Mitarbeiter der Kreisverwaltung, Bürger des Landkreises
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 563, Produkt)_
 
   > - Kreistag, Behördenleitung, Fachämter, Einrichtungen und Mitarbeiter der Kreisverwaltung, Bürger des Landkreises
 
@@ -3595,7 +4022,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
 ### Produkt 11182 Bürgerinformationsdienste
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -3607,7 +4034,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Querfurt, Kirchplan 1
   > -Halle, Hansering 19
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
 
   > - Bürgerberatung und Bürgerinformation über alle Zugangskanäle
   > - Bürgerinformationen befinden sich aktuell in
@@ -3628,7 +4055,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bürger/Einwohner, Wirtschaft und Handwerk des Landkreises, Vereine, Verbände, Selbsthilfegruppen des Landkreises, Mitarbeiter
   > der Kreisverwaltung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
 
   > - Bürgerberatung und Bürgerinformation über alle Zugangskanäle
   > - Bürgerinformationen befinden sich aktuell in
@@ -3636,7 +4063,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Querfurt, Kirchplan 1
   > - Halle, Hansering 19
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
 
   > Bürger/Einwohner, Wirtschaft und Handwerk des Landkreises, Vereine, Verbände, Selbsthilfegruppen des Landkreises, Mitarbeiter
   > der Kreisverwaltung
@@ -3669,7 +4096,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bundes-, Landes-u. Kommunalrecht, interne Dienstanweisungen von Kreistag, Behördenleitung bzw. Behörde, Verwaltungs-
   > verfahrensgesetz, EG-DLR
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
 
   > Bundes-, Landes- u. Kommunalrecht, interne Dienstanweisungen von Kreistag, Behördenleitung bzw. Behörde, Verwaltungsverfahrensgesetz, EG-DLR
 
@@ -3677,7 +4104,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Bundes-, Landes- u. Kommunalrecht, interne Dienstanweisungen von Kreistag, Behördenleitung bzw. Behörde, Verwaltungsverfahrensgesetz, EG-DLR
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
 
   > Bundes-, Landes- u. Kommunalrecht, interne Dienstanweisungen von Kreistag, Behördenleitung bzw. Behörde, Verwaltungs-
   > verfahrensgesetz, EG-DLR
@@ -3698,7 +4125,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
 
   > Pflichtaufgabe
 
@@ -3706,7 +4133,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
 
   > Pflichtaufgabe
 
@@ -3724,7 +4151,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Dienstleistungen der Verwaltung kundenorientiert bereitstellen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
 
   > Dienstleistungen der Verwaltung kundenorientiert bereitstellen
 
@@ -3732,7 +4159,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Dienstleistungen der Verwaltung kundenorientiert bereitstellen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
 
   > Dienstleistungen der Verwaltung kundenorientiert bereitstellen
 
@@ -3750,7 +4177,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiter Herr Scheiner 5,10 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
 
   > Amtsleiter Herr Scheiner 5,10 VbE
 
@@ -3758,11 +4185,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 5,20 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 729, Produkt)_
 
   > 5,200 VbE
 
@@ -3773,6 +4200,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 726, Produkt)_
 
   > 7,200 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 726, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Mahler 7,200 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 720, Produkt)_
 
@@ -3789,7 +4221,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bürger/Einwohner, Wirtschaft und Handwerk des Landkreises, Vereine, Verbände, Selbsthilfegruppen des Landkreises, Mitarbeiter
   > der Kreisverwaltung
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 215, Produkt)_
 
   > Bürger/Einwohner, Wirtschaft und Handwerk des Landkreises, Vereine, Verbände, Selbsthilfegruppen des Landkreises, Mitarbeiter
   > der Kreisverwaltung
@@ -3805,7 +4237,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 54211 Bau und Unterhaltung der Kreisstraßen
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -3824,7 +4256,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Verwaltung und Prüfung der Fördermittel des Landes an Landkreis und rechtlich selbstständige Baulastträger (Gemeinden und
   > Städte des Landkreises)
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
 
   > - Aufgaben der Unteren Straßenaufsichtsbehörde über rechtlich selbstständige Baulastträger (Gemeinden und Städte
   >  des Landkreises)
@@ -3861,7 +4293,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Unternehmen, Betriebe, Investoren
   > Verwaltungsgemeinschaften, Kommunen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
 
   > - Aufgaben der unteren Straßenaufsichtsbehörde über rechtlich selbstständige Baulastträger (Gemeinden und Städte
   > des Landkreises)
@@ -3881,7 +4313,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Verwaltung und Prüfung der Haushaltsmittel und von Fördermitteln an den Landkreis, bei Weiterreichung von
   > Fördermitteln auch von weiteren rechtlich selbständigen Bauastträgern (Gemeinden und Städte des Landkreises)
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
 
   > Einwohner
   > Verkehrsteilnehmer
@@ -3946,7 +4378,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Telekommunikationsgesetz, Eisenbahnkreuzungsgesetz, Baugesetzbuch, Verwaltungsverfahrensgesetz
   > Vermögenszuordnungsgesetz, Verkehrsflächenbereinigungsgesetz
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
 
   > Straßengesetz für das Land Sachsen-Anhalt
   > Straßenverkehrsordnung, div. Richtlinien im Straßenbau
@@ -3964,7 +4396,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Telekommunikationsgesetz, Eisenbahnkreuzungsgesetz, Baugesetzbuch, Verwaltungsverfahrensgesetz
   > Vermögenszuordnungsgesetz, Verkehrsflächenbereinigungsgesetz
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
 
   > Straßengesetz für das Land Sachsen-Anhalt
   > Straßenverkehrsordnung, div. Richtlinien im Straßenbau
@@ -3997,7 +4429,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
 
   > Pflichtaufgabe
 
@@ -4005,7 +4437,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
 
   > Pflichtaufgabe
 
@@ -4034,7 +4466,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Landkreis gesamt km 348,81 348,81 348,81 348,81 348,81 348,81
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
 
   > - Aufrechterhaltung der Verkehrssicherheit
   > - Einbeziehung von Bürgern bei der Planung innerhalb der Ortsdurchfahrten im Rahmen von Bürgerversammlungen
@@ -4046,7 +4478,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Einbeziehung von Bürgern bei der Planung innerhalb der Ortsdurchfahrten im Rahmen von Bürgerversammlungen
   > (Transparenz der Planung)
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
 
   > Aufrechterhaltung der Verkehrssicherheit
   > Umsetzung der Erweiterungs- und Verbesserungsverpflichtung von Straßen und Wegen in der Zuständigkeit des
@@ -4072,14 +4504,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 667, Produkt)_
-
-  > 2018
-  > Durchschnittl. Auf-
-  > wendungen f. Unter haltung € -11.751,54 -17.156,04 -13.596,80 -15.231,21 -12.493,05 -14.021,10
-  > pro Straßenkilometer
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4089,7 +4514,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > km- Länge Kreisstraßen
   > Landkreis gesamt km 348,81 348,81 348,81 348,81 348,81 348,81
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4097,29 +4522,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > pro Straßenkilometer
   > € -16.724,04 -10.195,24 -10.608,07 -10.258,02 -10.946,07 -9.727,65
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 705, Produkt)_
-
-  > Grundzahlen                   Einheit                     Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                              2021
-  > Unterhaltung des sonst.
-  >                            €              -4.175.026,21    -3.421.800    -4.113.400    -4.098.100    -4.148.800     -4.129.200
-  > unbewegl. Vermögens
-  > km- Länge Kreisstraßen
-  > Landkreis gesamt           km                   348,81        348,81        348,81        348,81        348,81         348,81
-  >                                             Ergebnis
-  > Kennzahlen                                                Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                 Einheit       2021
-  > Durchschnittl. Aufwendungen
-  > für Unterhaltung pro            €            -11.969,34     -9.809,93    -11.735,33    -11.751,67    -11.894,15     -11.837,96
-  > Straßenkilometer
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 667, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler 10,600 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler 10,600 VbE
 
@@ -4127,11 +4536,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 10,900 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
 
   > 12,054 VbE
 
@@ -4143,6 +4552,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 13,004 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 747, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Mahler 13,004 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 742, Produkt)_
 
   > Amtsleiter Herr Dr. Mahler
@@ -4150,6 +4564,79 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 742, Produkt)_
 
   > 13,004 VbE
+
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 667, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Auf- wendungen f. Unter haltung pro Straßenkilometer | € | -11.751,54 | -17.156,04 | -13.596,80 | -15.231,21 | -12.493,05 | -14.021,10 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Unterhaltung des sonst. unbewegl. Vermögens | € | -5.833.315,60 | -3.556.200 | -3.700.200 | -3.578.100 | -3.818.100 | -3.393.100 |
+| km- Länge Kreisstraßen Landkreis gesamt | km | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Aufwendungen f. Unter haltung pro Straßenkilometer | € | -16.724,04 | -10.195,24 | -10.608,07 | -10.258,02 | -10.946,07 | -9.727,65 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 705, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Unterhaltung des sonst. unbewegl. Vermögens | € | -4.175.026,21 | -3.421.800 | -4.113.400 | -4.098.100 | -4.148.800 | -4.129.200 |
+| km-Länge Kreisstraßen Landkreis gesamt | km | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Durchschnittl. Aufwendungen für Unterhaltung pro Straßenkilometer | € | -11.969,34 | -9.809,93 | -11.735,33 | -11.751,67 | -11.894,15 | -11.837,96 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 751, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Unterhaltung des sonst. unbewegl. Vermögens | € | -5.312.101,61 | -6.968.900 | -14.925.600 | -7.677.800 | -7.159.100 | -6.439.200 |
+| km- Länge Kreisstraßen Landkreis gesamt | km | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 |
+| Durchschnittl. Aufwendungen für Unterhaltung pro Straßenkilometer | € | -15.229,21 | -19.979,07 | -42.790,06 | -22.011,41 | -20.524,35 | -18.460,48 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 747, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Unterhaltung des sonst. unbewegl. Vermögens | € | -5.117.168,55 | -12.023.300 | -5.926.700 | -5.006.400 | -5.630.100 | -4.939.900 |
+| km- Länge Kreisstraßen Landkreis gesamt | km | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 747, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Aufwendungen für Unterhaltung pro Straßenkilometer | € | -14.670,36 | -34.469,48 | -16.991,20 | -14.352,80 | -16.140,88 | -14.162,15 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 742, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Unterhaltung des sonst. unbewegl. Vermögens | € | -10.577.613,81 | -6.166.700 | -4.613.000 | -5.284.700 | -5.591.500 | -6.378.500 |
+| km- Länge Kreisstraßen Landkreis gesamt | km | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 | 348,81 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 742, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Aufwendungen für Unterhaltung pro Straßenkilometer | € | -30.324,86 | -17.679,25 | -163.224,96 | -15.150,66 | -16.030,22 | -18.286,46 |
 
 #### Sonstiges
 
@@ -4160,7 +4647,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Unternehmen, Betriebe, Investoren
   > Verwaltungsgemeinschaften, Kommunen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 580, Produkt)_
 
   > Einwohner
   > Verkehrsteilnehmer
@@ -4180,18 +4667,18 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ## 09-3 Umweltamt
 
-Texte je Jahr: 2020: 40 · 2021: 43 · 2022: 4 · 2023: 57 · 2024: 5 · 2025: 51 · 2026: 54 · 2027: 52
+Texte je Jahr: 2020: 42 · 2021: 51 · 2022: 7 · 2023: 59 · 2024: 8 · 2025: 59 · 2026: 69 · 2027: 62
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 09-3 Umweltamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 24, Amt)_
+- **2020** – 09-3 Umweltamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 24, Vorbericht)_
 
   > Erträge 14.279.772,89 13.843.100 13.870.600 27.500
   > Aufwendungen 12.974.852,29 12.481.400 12.485.900 4.500
   > Budget - Zuschuss/Überschuss 1.304.920,60 1.361.700 1.384.700 23.000
   > Das Budget 09-3 verbessert sich um 23,0 TEUR.
 
-- **2020** – 09-3 Umweltamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 25, Amt)_
+- **2020** – 09-3 Umweltamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 25, Vorbericht)_
 
   > Dies resultiert einerseits aus einer Erhöhung der Verwaltungsgebühren um 15,0 TEUR im
   > Produkt Naturschutz und Landschaftspflege sowie 1,0 TEUR im Produkt Altlastbedingte
@@ -4201,7 +4688,7 @@ Texte je Jahr: 2020: 40 · 2021: 43 · 2022: 4 · 2023: 57 · 2024: 5 · 2025: 5
   > 31,5 TEUR eingestellt, welche jedoch durch Einsparungen in verschiedenen anderen Auf-
   > wandskonten kompensiert werden.
 
-- **2021** – 09-3 Umweltamt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 70, Vorbericht)_
+- **2021** – 09-3 Umweltamt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 70, Vorbericht)_
 
   > Erträge 14.567.297,88 13.870.600 13.965.000
   > Aufwendungen 12.974.935,98 12.485.900 12.633.000
@@ -4273,7 +4760,29 @@ Texte je Jahr: 2020: 40 · 2021: 43 · 2022: 4 · 2023: 57 · 2024: 5 · 2025: 5
   > jahr 2020 bzw. gegenüber der Kalkulation der Abfallentsorgungsgebühren 2019/2020
   > keine grundlegenden Änderungen.
 
-- **2022** – 09-3 Umweltamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 71, Budget)_
+- **2021** – Gemeinden eingeplant. Daraus ergibt sich ein Minderaufwand in Höhe von 100,0 TEUR. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 70, Vorbericht)_
+
+
+| in EUR 09-3 Umweltamt | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 14.567.297,88 | 13.870.600 | 13.965.000 |
+| Aufwendungen | 12.974.935,98 | 12.485.900 | 12.633.000 |
+| Budget - Zuschuss/Überschuss | 1.592.361,90 | 1.384.700 | 1.332.000 |
+
+- **2021** – Abfallmengen 2011–2019 nach Fraktionen (Liniendiagramm) [aus Grafik abgelesen] _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 72, Vorbericht)_
+
+> Liniendiagramm ohne Achsentitel und ohne Datenbeschriftung (Einheit vermutlich Tonnen, im Original nicht angegeben). Werte auf ca. ±300 geschätzt:
+
+| Fraktion | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
+|---|---|---|---|---|---|---|---|---|---|
+| Restabfall | 28.500 | 27.000 | 24.700 | 24.600 | 24.400 | 24.300 | 21.400 | 21.200 | 21.100 |
+| Baum- und Strauchschnitt | 10.300 | 13.500 | 13.600 | 15.600 | 15.200 | 15.300 | 14.800 | 13.300 | 14.300 |
+| Altpapier / Pappe | 11.600 | 10.500 | 10.400 | 10.200 | 10.200 | 10.400 | 10.200 | 10.100 | 10.200 |
+| "gelbe Tonne" | 9.000 | 9.000 | 9.100 | 9.200 | 9.200 | 9.300 | 9.400 | 9.300 | 9.300 |
+| Sperrmüll | 8.800 | 8.600 | 8.600 | 8.800 | 8.700 | 8.900 | 8.300 | 9.200 | 8.500 |
+| Bioabfall | 3.100 | 2.900 | 2.800 | 2.900 | 2.800 | 2.800 | 3.200 | 3.300 | 3.300 |
+
+- **2022** – 09-3 Umweltamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 71, Vorbericht)_
 
   > 09-3 Umweltamt
   > Erträge 16.012.067,94 13.965.000 15.200.600
@@ -4290,23 +4799,42 @@ Texte je Jahr: 2020: 40 · 2021: 43 · 2022: 4 · 2023: 57 · 2024: 5 · 2025: 5
   > zum Vorjahr in den Produkten 55211 Öffentliche Gewässer/Wasserbauliche Anlagen
   > (55,0 TEUR) und 55411 Naturschutz und Landschaftspflege (25,0 TEUR) erwartet.
 
-- **2024** – 09-3 Umweltamt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 77, Amt)_
+- **2022** – Tabelle S. 71 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 71, Vorbericht)_
+
+
+|  | in EUR |  |  | Ergebnis 2020 |  |  | Plan 2021 |  |  | Plan 2022 |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | 09-3 Umweltamt |  |  |  |  |  |  |  |  |  |  |
+|  | Erträge |  |  | 16.012.067,94 |  |  | 13.965.000 |  |  | 15.200.600 |  |
+|  | Aufwendungen |  |  | 14.120.615,93 |  |  | 12.633.000 |  |  | 13.904.200 |  |
+|  | Budget - Zuschuss/Überschuss |  |  | 1.891.452,01 |  |  | 1.332.000 |  |  | 1.296.400 |  |
+
+- **2024** – 09-3 Umweltamt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 77, Vorbericht)_
 
   > Der Überschuss im Budget 09-3 erhöht sich zum Vorjahr um 10,7 TEUR. Die durch die ASG Mücheln betreuten Beschäftigungsmaßnahmen nach dem Bundesprogramm Teilhabechancengesetz § 16 i können nicht weiter durchgeführt werden, da die ASG ihren Betrieb Ende 2023 einstellt. Dies führt zu Minderaufwendungen in Höhe von 88,0 TEUR. Um dies teilweise zu kompensieren, werden Leistungen zur Landschaftspflege an Dritte vergeben, was hingegen zu Mehraufwendungen in Höhe von 40,0 TEUR führt.
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 77, Amt)_
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 77, Vorbericht)_
 
   > - Der Landkreis hat für 2024 geplant, sich an der Durchführung der LAGA durch die Landesgartenschau Bad Dürrenberg gGmbH im eigenen Kreisgebiet in Höhe von 100,0 TEUR zu beteiligen. Bisher hat der Landkreis bereits 200,0 TEUR für die Landesgartenschau bereitgestellt. Die 5. Landesgartenschau (LAGA) in Sachsen-Anhalt wird vom 19.04.2024 bis 13.10.2024 in der Solestadt Bad Dürrenberg unter dem Motto „Salzkristall & Blütenzauber“ durchgeführt. Der historische Kurpark an der Saale liegt am längsten, zusammenhängenden sich noch in Funktion befindlichen Gradierwerk Europas. Millionen von großen und kleinen Blüten in allen erdenklichen Farben werden den Kurpark erblühen lassen. Zahlreiche bauliche Veränderungen, Pflanzungen, Veranstaltungen und kulturelle Angebote während der Gartenschau werden sich positiv auf die gesamte Region auswirken.
   > - 8,0 TEUR Zuschuss an die GESA mbH zur Betreibung der Schleuse in Bad Dürrenberg Die GESA mbH betreibt seit 2020 insgesamt 10 Schleusen an Saale und Unstrut. Diese Schleusen befinden sich im Eigentum des Landesbetriebes für Hochwasserschutz und Wasserwirtschaft Sachsen-Anhalt (LHW). Neun der zehn Schleusen befinden sich auf dem Territorium des Burgenlandkreises und eine Schleuse (Schleuse Bad Dürrenberg) auf dem Territorium des Saalekreises. Die GESA mbH betreibt die Schleuse Bad Dürrenberg in Abstimmung mit dem Land und unter Inanspruchnahme der touristischen Förderung des Landes.
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 78, Amt)_
+- **2024** – 09-3 Umweltamt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 77, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2022 |  | Plan 2023 |  | Plan 2024 |
+|---|---|---|---|---|---|---|
+| 09-3 Umweltamt<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 17.516.401,34 | 17.474.500 |  | 18.044.600 |  |
+|  |  | 16.065.072,34 | 16.477.700 |  | 17.037.100 |  |
+|  |  | 1.451.329,00 | 996.800 |  | 1.007.500 |  |
+
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 78, Vorbericht)_
 
   > Zur Deckung des Finanzbedarfes zum Betrieb der Schleusen ist eine Bezuschussung notwendig, die beide Landkreise leisten sollen. Vor dem Hintergrund der in den nächsten Jahren avisierten Etablierung der touristischen Nutzung der Saale in der Region als Wirtschaftsfaktor und auch im Rahmen der bevorstehenden LAGA ist das Engagement des Landkreises unerlässlich für das Fortbestehen sowie die erfolgreiche Weiterentwicklung des Schleusenbetriebs in Bad Dürrenberg erforderlich.
   > - 16,0 TEUR Zuschüsse an 2 Naturparke (Saale-Unstrut-Triasland und Unteres Saaletal) Die beiden Naturparke führen Maßnahmen zum Schutz, zur Pflege und Entwicklung von Natur und Landschaft durch, die somit nicht mehr von der Naturschutzbehörde geplant und durchgeführt werden müssen. Hier gibt es eine Erhöhung zum Vorjahr von 5,0 TEUR, da der Naturpark Saale-Unstrut-Triasland ein Naturschutz-Großprojekt plant und die Mittel für die Akquise weiterer Fördermittel benötigt.
   > - Neu aufgenommen in den Plan wird eine Machbarkeitsstudie zum Projekt „Wiederherstellung des Grabhügel Bornhöck bei Raßnitz“ mit Aufwendungen in Höhe von 20,0 TEUR. Bevor er im 19. Jahrhundert dem Erdboden gleichgemacht wurde, war der Großgrabhügel „Bornhöck“ eine weithin sichtbare Landmarke, die auch in alten Landkarten als Orientierungspunkt diente. Aus alten Aufzeichnungen war bekannt, dass die Grabkammer bereits im Mittelalter von Grabräubern geplündert worden war. Die noch vorhandenen Spuren der Grabkammer lassen außergewöhnliche Details zur Konstruktionsweise erkennen, aus denen sich auch ihre ehemalige Größe rekonstruieren lässt. Es handelt sich dabei um das größte bisher bekannte Herrschergrab der Frühbronzezeit in Mittel- und Nordeuropa.
   > - Außerdem neu geplant wird das Projekt Fortschreibung der Landschaftsrahmenpläne (Hauptstudie). Gemäß § 5 Abs. 2 Naturschutzgesetz Land Sachsen-Anhalt haben die unteren Naturschutzbehörden für ihr Gebiet einen Landschaftsrahmenplan aufzustellen und fortzuschreiben. Für den Saalekreis liegen drei Landschaftsrahmenpläne der Alt-Kreise Merseburg, Querfurt und Saalkreis aus den 1990er Jahren vor. Diese müssen aufgrund der veralteten Inhalte fortgeschrieben werden. Das Ministerium für Wissenschaft, Energie, Klimaschutz und Umwelt hat in 2023 Fördermittel für die Erstellung sog. Vorstudien zur Fortschreibung der Landschaftsrahmenplanung zur Verfügung gestellt. Der Saalekreis hat mit diesen Fördermitteln und einem Eigenanteil von 10 % eine Vorstudie in Auftrag gegeben, die Ende 2023 abgeschlossen sein wird. Für die Jahre 2024 bis 2026 hat das Ministerium für Wissenschaft, Energie, Klimaschutz und Umwelt weitere Mittel im Haushalt eingestellt, die für die Förderung der Fortschreibung der Landschaftsrahmenpläne (Hauptstudie) vorgesehen sind. Die Naturschutzbehörde des Saalekreises wird entsprechend einen weiteren Antrag auf Förderung beim Ministerium stellen, um die vorliegenden Altpläne zusammenführen bzw. den Landschaftsrahmenplan fortschreiben zu können. Aufgrund der Größe des Landkreises und der Komplexität der Aufgabe muss mit Gesamtkosten in Höhe von 500,0 TEUR gerechnet werden, verteilt auf die Haushaltsjahre 2024-2026. Da von einer Förderquote in Höhe von 90 % ausgegangen wird, betragen die Eigenmittel insgesamt 50,0 TEUR.
 
-- **2026** – Zuschüsse und Projektförderung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 84, Amt)_
+- **2026** – Zuschüsse und Projektförderung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 84, Vorbericht)_
 
   > Zuschüsse und Projektförderung
   > Im Budget werden Fördermittel für den Denkmalschutz gemäß § 20 Denkmalschutzgesetz LSA
@@ -4339,7 +4867,7 @@ Texte je Jahr: 2020: 40 · 2021: 43 · 2022: 4 · 2023: 57 · 2024: 5 · 2025: 5
   > Der Überschuss im Budget 09-3 erhöht sich zum Vorjahr um 99,6 TEUR.
   > Es entstehen Mehrerträge aus Verwaltungsgebühren in Höhe von 34,5 TEUR.
 
-- **2026** – Zuschüsse und Projektförderung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 85, Amt)_
+- **2026** – Zuschüsse und Projektförderung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 85, Vorbericht)_
 
   > Zuschüsse und Projektförderung:
   > - 8,0 TEUR Zuschuss an die Gesellschaft für ökologische Sanierungs- und naturnahe
@@ -4365,11 +4893,6 @@ Texte je Jahr: 2020: 40 · 2021: 43 · 2022: 4 · 2023: 57 · 2024: 5 · 2025: 5
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-3 Umweltamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 89, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 09-3 Umweltamt
-  > Erträge 21.654.265,00 20.489.300 21.108.900
-  > Aufwendungen 19.896.313,69 19.206.200 19.716.600
-  > Budget - Zuschuss/Überschuss 1.757.951,31 1.283.100 1.392.300
   > Der Überschuss im Budget 09-3 erhöht sich zum Vorjahr um 109,2 TEUR.
   > Es wird mit Mehrerträgen aus Verwaltungsgebühren in Höhe von 167,5 TEUR gerechnet.
   > Der Überschuss im BgA Duale Systeme verringert sich zum Vorjahr um 73,5 TEUR.
@@ -4404,6 +4927,16 @@ Texte je Jahr: 2020: 40 · 2021: 43 · 2022: 4 · 2023: 57 · 2024: 5 · 2025: 5
   > Zusammenhang mit Leistungen auf der Grundlage des Verpackungsgesetzes bzw. mit den
   > dualen Systemen separat und nachvollziehbarer darzustellen.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-3 Umweltamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 89, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 09-3 Umweltamt |  |  |  |
+| Erträge | 21.654.265,00 | 20.489.300 | 21.108.900 |
+| Aufwendungen | 19.896.313,69 | 19.206.200 | 19.716.600 |
+| Budget - Zuschuss/Überschuss | 1.757.951,31 | 1.283.100 | 1.392.300 |
+
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-3 Umweltamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 90, Vorbericht)_
 
   > Für das Jahr 2027 ergeben sich auf Grundlage der Abfallentsorgungsgebührensatzung, dem
@@ -4421,11 +4954,9 @@ Texte je Jahr: 2020: 40 · 2021: 43 · 2022: 4 · 2023: 57 · 2024: 5 · 2025: 5
   > den Vorjahren.
   > Über Trendanalysen anhand der Entwicklung der letzten Jahre wurden unter Berücksichtigung
   > des Gebührensystems die Mengen für die einzelnen Abfallarten für 2027 prognostiziert.
-  > Papier / Pappe /
-  > Sperrmüll Baum- und Kartonage (inkl.
-  > Restabfall Bioabfall (inkl. Holz) Strauchschnitt Verpackungsanteil)
-  > Jahr (t/a) (t/a) (t/a) (t/a) (t/a)
-  > 2027 21.550 3.290 11.800 18.900 8.800
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-3 Umweltamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 90, Vorbericht)_
+
   > Die letzten relevanten Veränderungen der Entsorgungsleistungen wurden mit der Abfall-
   > entsorgungssatzung 2017 in Kraft gesetzt. 2017 wurden flächendeckend die Biotonne, die
   > gewichtsabhängigen Gebühren für Rest- und Bioabfall sowie die Behälterleerungsgebühr ein-
@@ -4443,15 +4974,38 @@ Texte je Jahr: 2020: 40 · 2021: 43 · 2022: 4 · 2023: 57 · 2024: 5 · 2025: 5
   > entsorgt wurde, geprägt. Derzeit scheinen sich die jährlichen Sammelmengen auf knapp
   > 20.000 t zu stabilisieren.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-3 Umweltamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 90, Vorbericht)_
+
+
+| Jahr | Restabfall<br>(t/a) | Bioabfall<br>(t/a) | Sperrmüll<br>(inkl. Holz)<br>(t/a) | Baum- und<br>Strauchschnitt<br>(t/a) | Papier / Pappe /<br>Kartonage (inkl.<br>Verpackungsanteil)<br>(t/a) |
+|---|---|---|---|---|---|
+| 2027 | 21.550 | 3.290 | 11.800 | 18.900 | 8.800 |
+
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-3 Umweltamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 91, Vorbericht)_
 
   > Haushaltsrelevant ist auch der Betrieb von 4 Wertstoffhöfen und von einer Abfallannahmestelle.
   > Das Bringsystem der Abfallentsorgung z.B. für Baum- und Strauchschnitt und Bauschutt wird
   > sehr gut angenommen.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 09 - Räumliche Planung, Bauen, Umwelt > Budget 09-3 Umweltamt > Abfallmengen 2014-2025 [aus Grafik abgelesen] _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 91, Vorbericht)_
+
+> Liniendiagramm ohne Titel (Bild). Achse x: 2014 bis 2025; Achse y: t (0 bis 25.000)
+> Legende: Restabfall; Sperrmüll; "gelbe Tonne"; Bioabfall; Flurberäumung (Siedlungsabfälle); Baum- und Strauchschnitt; Papier, Pappe, Kartonagen
+> Abgelesene Werte (gerundet auf 50 t, Unsicherheit ca. ±200 t):
+
+| t | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Restabfall | verdeckt | verdeckt | verdeckt | 21.400 | 21.200 | 21.150 | 22.000 | 22.200 | 21.200 | 21.300 | 21.800 | 21.700 |
+| Sperrmüll | 8.800 | 8.700 | 8.900 | 9.300 | 10.000 | 10.300 | 11.500 | 11.400 | 10.000 | 10.400 | 10.650 | 11.000 |
+| "gelbe Tonne" | 9.400 | 9.600 | 9.800 | 9.400 | 9.100 | 9.050 | 9.450 | 9.350 | 8.800 | 8.900 | 9.000 | 8.800 |
+| Bioabfall | 2.900 | 2.800 | 2.800 | 3.200 | 3.250 | 3.300 | 3.450 | 3.750 | 3.400 | 3.500 | 3.500 | 3.100 |
+| Flurberäumung | 450 | 450 | 500 | 500 | 500 | 500 | 500 | 500 | 450 | 500 | 450 | 500 |
+| Baum- und Strauchschnitt | verdeckt | 17.000 | 15.700 | 14.800 | 13.350 | 14.400 | 17.200 | 20.000 | 16.000 | 18.200 | 19.500 | 19.250 |
+| Papier, Pappe, Kartonagen | 10.200 | 10.150 | 10.350 | 10.150 | 10.050 | 10.100 | 10.400 | 10.550 | 9.800 | 9.150 | 9.150 | 8.900 |
+
 ### Produkt 53710 Abfallwirtschaft
 
-Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 · 2026: 10 · 2027: 7
+Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 5 · 2023: 8 · 2024: 4 · 2025: 12 · 2026: 14 · 2027: 8
 
 #### Beschreibung
 
@@ -4469,7 +5023,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > -Abfallberatung und Nachsorge der Deponie Nemsdorf (Rekultivierung)
   > -Erstellung Abfallwirtschaftskonzept und jährliche Abfallbilanz
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
 
   > -Organisation und Durchführung der öffentlichen Abfallentsorgung
   > - Kalkulation der Abfallentsorgungsgebühren
@@ -4503,7 +5057,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
 
   > Haushalte und Gewerbe im Landkreis, Abfallerzeuger und -besitzer, Entsorgungsunternehmen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
 
   > -Organisation und Durchführung der öffentlichen Abfallentsorgung
   > - Kalkulation der Abfallentsorgungsgebühren
@@ -4519,7 +5073,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > - Erstellung Abfallwirtschaftskonzept und jährliche Abfallbilanz
   > - Vertragsmanagement mit Auftragnehmern
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
 
   > Haushalte und Gewerbe im Landkreis, Abfallerzeuger und -besitzer, Entsorgungsunternehmen
 
@@ -4566,7 +5120,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > Kreislaufwirtschaftsgesetz, Abfallgesetz des Landes Sachsen-Anhalt, Abfallentsorgungssatzung und Abfallgebührensatzung
   > Landkreis Saalekreis, Verpackungsverordnung, Elektrogerätegesetz, Kommunalabgabengesetz Land Sachsen-Anhalt
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
 
   > Kreislaufwirtschaftsgesetz, Abfallgesetz des Landes Sachsen-Anhalt, Abfallentsorgungssatzung und Abfallgebührensatzung
   > Landkreis Saalekreis, Verpackungsverordnung, Elektrogerätegesetz, Kommunalabgabengesetz Land Sachsen-Anhalt
@@ -4576,7 +5130,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > Kreislaufwirtschaftsgesetz, Abfallgesetz des Landes Sachsen-Anhalt, Abfallentsorgungssatzung und Abfallgebührensatzung des
   > Landkreises Saalekreis, Elektro- und Elektronikgerätegesetz, Kommunalabgabengesetz
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
 
   > Kreislaufwirtschaftsgesetz, Abfallgesetz des Landes Sachsen-Anhalt, Abfallentsorgungssatzung und Abfallgebührensatzung des
   > Landkreises Saalekreis, Elektro- und Elektronikgerätegesetz, Kommunalabgabengesetz
@@ -4597,7 +5151,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
 
   > Pflichtaufgabe -eigener Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
 
   > Pflichtaufgabe - eigener Wirkungskreis
 
@@ -4605,7 +5159,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
 
   > Pflichtaufgabe - eigener Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
 
   > Pflichtaufgabe - eigener Wirkungskreis
 
@@ -4644,7 +5198,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > Veranlagte Haushalte Anzahl 54013 54.000 54.000 54.000 54.000 54.000
   > (Objekte) Landkreis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
 
   > - Gewährleistung einer den Erfordernissen des Umweltschutzes und der öffentlichen Ordnung und Sicherheit entsprechenden
   >  Abfallentsorgung
@@ -4662,7 +5216,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > - Öffentlichkeitsarbeit zur Reduzierung widerrechtlicher Müllablagerungen
   > - Abschluss der Nachsorgephase der Deponie Nemsdorf
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
 
   > - Gewährleistung einer den Erfordernissen des Umweltschutzes und der öffentlichen Ordnung und Sicherheit entsprechenden
   > Abfallentsorgung
@@ -4691,7 +5245,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4707,26 +5261,6 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > Veranlagte Haushalte
   > (Objekte) Landkreis Anzahl 54.460 54.000 54.000 54.000 54.000 54.000
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 698, Produkt)_
-
-  > Grundzahlen                     Einheit
-  >                                             2021
-  >                                                        Plan 2022     Plan 2023    Plan 2024    Plan 2025      Plan 2026
-  > Abfallmengen Biomüll        t                  3.779         3.300        3.300        3.300          3.300         3.300
-  > Abfallmengen Grünschnitt    t                 18.157        13.300       13.300       13.300       13.300          13.300
-  > Abfallmengen Papier/Pappe t                   10.579        10.000       10.000       10.000       10.000          10.000
-  > Abfallmengen Restmüll       t                 24.250        23.000       23.000       23.000       23.000          23.000
-  > Abfallmengen Sperrmüll      t                 11.361        11.000       11.000       11.000       11.000          11.000
-  > Rest- u. Biomüllbehälter im
-  >                             Anzahl            80.006        79.000       79.000       79.000       79.000          79.000
-  > Einsatz
-  > Veranlagte Gewerbe im
-  >                             Anzahl             4.461         4.300        4.300        4.300          4.300         4.300
-  > Landkreis
-  > Veranlagte Haushalte
-  >                             Anzahl            55.182        54.000       54.000       54.000       54.000          54.000
-  > (Objekte) Landkreis
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 663, Produkt)_
@@ -4734,7 +5268,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > Amtsleiterin Frau Faulstich 11,250 VbE
   > davon: 1,000 VbE ATZ-Ruhephase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
 
   > Amtsleiterin Frau Faulstich 10,250 VbE
 
@@ -4742,11 +5276,11 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
 
   > 8,875 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
 
   > 8,042 VbE
 
@@ -4757,6 +5291,11 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 740, Produkt)_
 
   > 8,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 740, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Koch 8,000 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 735, Produkt)_
 
@@ -4812,7 +5351,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > jahr 2019 bzw. gegenüber der Kalkulation der Abfallentsorgungsgebühren 2017/2018
   > keine grundlegenden Änderungen.
 
-- **2022** – Produkt 53710 – Abfallwirtschaft _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 71, Produkt)_
+- **2022** – Produkt 53710 – Abfallwirtschaft _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 71, Vorbericht)_
 
   >  Produkt 53710 - Abfallwirtschaft
   > Der Haushaltsplan für das Produkt 53710 wurde auf Grundlage der aktuellen Kalkulation
@@ -4830,7 +5369,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > 2022 prognostiziert. Die letzten relevanten Veränderungen der Entsorgungsleistungen
   > wurden mit der Abfallentsorgungssatzung ab 2017 in Kraft gesetzt.
 
-- **2022** – Produkt 53710 – Abfallwirtschaft _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 72, Produkt)_
+- **2022** – Produkt 53710 – Abfallwirtschaft _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 72, Vorbericht)_
 
   > 2017 wurden flächendeckend die Biotonne, die gewichtsabhängigen Gebühren für Rest-
   > und Bioabfall sowie die Behälterleerungsgebühr eingeführt. Es stieg damit der Anreiz zur
@@ -4860,7 +5399,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > Infolge der Etatplanung für einen 4. Wertstoffhof waren die Kosten in dieser Position mit
   > der Kalkulation für 2021/2022 angestiegen.
 
-- **2022** – Produkt 53710 – Abfallwirtschaft _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 73, Produkt)_
+- **2022** – Produkt 53710 – Abfallwirtschaft _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 73, Vorbericht)_
 
   > Das Bringsystem der Abfallentsorgung z. B. für Baum- und Strauchschnitt und Bauschutt
   > wird sehr gut und im steigenden Umfang angenommen.
@@ -4875,54 +5414,15 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > bzw. gegenüber der Kalkulation der Abfallentsorgungsgebühren 2019/2020 keine grund-
   > legenden Änderungen.
 
-- **2023** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 69, Vorbericht)_
-
-  > Für die Jahre 2023 und 2024 erfolgt eine neue Kalkulation der Abfallgebühren. Der
-  > Beschluss der notwendigen Änderungssatzung erfolgte am 19.10.2022.
-  > Auf der Grundlage der Kalkulation wurden die Planzahlen zum Haushaltsplan ermittelt.
-  > 2023 soll das Produkt 53711 eingeführt werden. Die darin enthaltenen Aufwendungen und
-  > Erträge werden aus dem Produkt 53710 ausgegliedert, um steuerrechtlich relevante
-  > Sachverhalte im Zusammenhang mit Leistungen auf der Grundlage des Verpackungs-
-  > gesetzes bzw. mit den dualen Systemen separat und nachvollziehbarer darzustellen.
-
-- **2023** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 70, Vorbericht)_
-
-  > Für das Jahr 2023 ergeben sich auf Grundlage der Abfallentsorgungsgebührensatzung,
-  > dem erwarteten Abfallaufkommen und den prognostizierten Erlösen ordentliche Erträge in
-  > Höhe von 14.694.200 EUR im Produkt 53710 und 1.296.700 EUR im Produkt 53711 sowie
-  > Gesamtaufwendungen inkl. der internen Leistungsverrechnung im Produkt 53710 in Höhe
-  > von 15.632.600 EUR und 1.424.800 EUR im Produkt 53711. Im Produkt 53710 kann und
-  > muss die Differenz aus Erträgen und Aufwendungen in Höhe von 938.400 EUR über
-  > vorhandene Rücklagen gedeckt werden.
-  > Derzeit sind knapp 90.000 Haushalte und 7.500 Gewerbe an die öffentlich-rechtliche
-  > Abfallentsorgung angeschlossen. Diese Zahlen zeigen keine markante Abweichung im
-  > Vergleich zu den Vorjahren.
-  > Baum- und Papier / Pappe / Kartonage
-  > Restabfall Bioabfall Sperrmüll Strauchschnitt (inkl. Verpackungsanteil)
-  > Jahr (t/a) (t/a) (t/a) (t/a) (t/a)
-  > 2023 21.400 3.890 8.000 16.050 10.550
-  > Wie die folgende Graphik zeigt, sind 2020 und 2021 die Restabfall- und Sperrmüllmengen
-  > leicht angestiegen. Ursächlich sind hier vornehmlich Auswirkungen der pandemischen Lage
-  > zu vermuten.
-  > Die Mengen an Baum- und Strauchschnitt steigen nun schon das dritte Jahr in Folge an.
-  > Hierbei spielt zum einen die Inbetriebnahme des Wertstoffhofes in Teutschenthal/Bahnhof
-  > eine Rolle. Zum anderen muss der erhöhte Anfall nach wie vor auf trockenheitsbedingte
-  > Vegetationsschäden, die seit 2018 landkreisweit zu beobachten sind, zurückgeführt
-  > werden. Der stetige, leichte Anstieg der Bioabfallmengen ist im Zusammenhang mit der
-  > parallel anhaltenden Nachfrage nach Biotonnen zu sehen.
-  > Haushaltsrelevant ist der Betrieb von 4 Wertstoffhöfen und von einer Abfallannahmestelle.
-  > Das Bringsystem der Abfallentsorgung z.B. für Baum- und Strauchschnitt und Bauschutt
-  > wird sehr gut und im steigenden Umfang angenommen.
-
-- **2024** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 79, Produkt)_
+- **2024** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 79, Vorbericht)_
 
   > Für die Jahre 2023 und 2024 erfolgte eine Kalkulation der Abfallgebühren. Der Beschluss der notwendigen Änderung der Abfallgebührensatzung wurde vom Kreistag am 19.10.2022 gefasst. Auf der Grundlage der Kalkulation wurde der Haushaltsplan für 2024 erstellt. 2023 wurde das Produkt 53711 eingeführt. Die darin enthaltenen Aufwendungen und Erträge werden aus dem Produkt 53710 ausgegliedert, um steuerrechtlich relevante Sachverhalte im Zusammenhang mit Leistungen auf der Grundlage des Verpackungsgesetzes bzw. mit den dualen Systemen separat und nachvollziehbarer darzustellen. Für das Jahr 2024 ergeben sich auf Grundlage der Abfallentsorgungsgebührensatzung, dem erwarteten Abfallaufkommen und den prognostizierten Erlösen ordentliche Erträge in Höhe von 14.723,8 TEUR im Produkt 53710 und 1.411,7 TEUR im Produkt 53711 sowie Gesamtaufwendungen inkl. der internen Leistungsverrechnung im Produkt 53710 in Höhe von 16.052,9 EUR und 1.561,5 TEUR im Produkt 53711. Die geringeren Erträge im Vergleich zu den Aufwendungen im Produkt 53710 können durch Rücklagen ausgeglichen werden. Derzeit sind knapp 90.000 Haushalte und 7.500 Gewerbe an die öffentlich-rechtliche Abfallentsorgung angeschlossen. Diese Zahlen zeigen keine markante Abweichung im Vergleich zu den Vorjahren. Über Trendanalysen anhand der Entwicklung der letzten Jahre wurden unter Berücksichtigung des Gebührensystems die Mengen für die einzelnen Abfallarten für 2023 und 2024 prognostiziert. Die letzten relevanten Veränderungen der Entsorgungsleistungen wurden mit der Abfallentsorgungssatzung 2017 in Kraft gesetzt. 2017 wurden flächendeckend die Biotonne, die gewichtsabhängigen Gebühren für Rest- und Bioabfall sowie die Behälterleerungsgebühr eingeführt. Es stieg damit der Anreiz zur Restabfallvermeidung bzw. zur konsequenteren Abfalltrennung. Der erwartete Rückgang der Restabfallmengen ist bereits 2017 sehr deutlich geworden und hat sich im weiteren Verlauf bestätigt. In der Zwischenzeit hat sich das Entsorgungsverhalten der Anschlusspflichtigen angepasst. Leichte Änderungen der jährlichen Abfallsammelmengen in den letzten Jahren beruhen auf anderen, äußeren Einflussfaktoren. Papier / Pappe / Baum- und Kartonage (inkl. Restabfall Bioabfall Sperrmüll Strauchschnitt Verpackungsanteil) Jahr (t/a) (t/a) (t/a) (t/a) (t/a) Wie die folgende Graphik zeigt, sind 2020 und 2021 die Restabfall- und Sperrmüllmengen leicht angestiegen. 2022 kehrte sich dieser Trend wieder um. Ursächlich sind hier vornehmlich Auswirkungen der pandemischen Lage zu vermuten. Die Sammelmengen an Baum- und Strauchschnitt sind 2022 nach dem vorherigen Anstieg ebenfalls wieder gefallen. Scheinbar hat die Entsorgung von trockenheitsbedingt in den Jahren 2018/2019 geschädigter Vegetation ihren Höhepunkt überwunden.
 
-- **2024** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 80, Produkt)_
+- **2024** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 80, Vorbericht)_
 
   > Haushaltsrelevant ist auch der Betrieb von 4 Wertstoffhöfen und von einer Abfallannahmestelle. Das Bringsystem der Abfallentsorgung z.B. für Baum- und Strauchschnitt und Bauschutt wird sehr gut angenommen.
 
-- **2025** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 81, Vorbericht)_
+- **2025** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 81, Vorbericht)_
 
   > Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme
   > Für die Jahre 2025 und 2026 ist eine neue Kalkulation der Abfallgebühren erforderlich. Sie soll
@@ -4984,7 +5484,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > Entsorgungsverhalten der Anschlusspflichtigen angepasst. Leichte Änderungen der jährlichen
   > Abfallsammelmengen in den letzten Jahren beruhen auf anderen, äußeren Einflussfaktoren.
 
-- **2025** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 82, Vorbericht)_
+- **2025** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 82, Vorbericht)_
 
   > Wie die folgende Graphik zeigt, sind 2020 und 2021 die Restabfall- und Sperrmüllmengen leicht
   > angestiegen. 2022 kehrte sich dieser Trend wieder um. Ursächlich sind hier vornehmlich
@@ -4998,7 +5498,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > Das Bringsystem der Abfallentsorgung z.B. für Baum- und Strauchschnitt und Bauschutt wird
   > sehr gut angenommen.
 
-- **2026** – Produkt 53710 - Abfallwirtschaft und 53711 BgA duale Systeme _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 85, Produkt)_
+- **2026** – Produkt 53710 - Abfallwirtschaft und 53711 BgA duale Systeme _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 85, Vorbericht)_
 
   > Produkt 53710 - Abfallwirtschaft und 53711 BgA duale Systeme
   > Für die Jahre 2025 und 2026 ist eine neue Kalkulation der Abfallgebühren erforderlich gewesen.
@@ -5020,12 +5520,12 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > des Gebührensystems die Mengen für die einzelnen Abfallarten für 2025 und 2026 prognos-
   > tiziert.
 
-- **2026** – Sperrmüll Baum- und Papier / Pappe / Kartonage _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 86, Produkt)_
+- **2026** – Sperrmüll Baum- und Papier / Pappe / Kartonage _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 86, Vorbericht)_
 
   > Sperrmüll Baum- und Papier / Pappe / Kartonage
   > Restabfall Bioabfall (inkl. Holz) Strauchschnitt (inkl. Verpackungsanteil)
 
-- **2026** – Jahr (t/a) (t/a) (t/a) (t/a) (t/a) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 86, Produkt)_
+- **2026** – Jahr (t/a) (t/a) (t/a) (t/a) (t/a) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 86, Vorbericht)_
 
   > Jahr (t/a) (t/a) (t/a) (t/a) (t/a)
   > 2026 21.500 3.700 10.700 16.400 9.300
@@ -5048,13 +5548,184 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
   > Das Bringsystem der Abfallentsorgung z.B. für Baum- und Strauchschnitt und Bauschutt wird
   > sehr gut angenommen.
 
+#### Tabelle
+
+- **2020** – Produkt 53710 - Abfallwirtschaft _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 63, Vorbericht)_
+
+
+| Jahr | Restabfall (t) | Bioabfall (t) | Sperrmüll (t) | Baum- und | Papier / Pappe / |
+|---|---|---|---|---|---|
+|  |  |  |  | Strauchschnitt | Kartonage |
+| Jahr |  |  |  | (t) | (t) |
+| 2019 | 22.500 | 3.300 | 9.200 | 14.300 | 8.850 |
+| 2020 | 22.500 | 3.400 | 9.200 | 14.300 | 8.850 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Abfallmengen Biomüll | t | 3.256 | 3.300 | 3.300 | 3.300 | 3.300 | 3.300 |
+| Abfallmengen Grünschnitt | t | 14.362 | 13.300 | 13.300 | 13.300 | 13.300 | 13.300 |
+| Abfallmengen Papier/Pappe | t | 10.122 | 9.000 | 9.000 | 9.000 | 9.000 | 9.000 |
+| Abfallmengen Restmüll | t | 23.273 | 23.000 | 23.000 | 23.000 | 23.000 | 23.000 |
+| Abfallmengen Sperrmüll | t | 8.521 | 6.500 | 6.500 | 6.500 | 6.500 | 6.500 |
+| Rest- u. Biomüllbehälter im Einsatz | Anzahl | 78.301 | 77.600 | 77.600 | 77.600 | 77.600 | 77.600 |
+| Veranlagte Gewerbe im Landkreis | Anzahl | 4.475 | 4.300 | 4.300 | 4.300 | 4.300 | 4.300 |
+| Veranlagte Haushalte (Objekte) Landkreis | Anzahl | 54.460 | 54.000 | 54.000 | 54.000 | 54.000 | 54.000 |
+
+- **2022** – Tabelle S. 72 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 72, Vorbericht)_
+
+
+|  |  |  |  |  | Papier / Pappe / |
+|---|---|---|---|---|---|
+|  |  |  |  | Baum- und | Kartonage (inkl. |
+|  | Restabfall | Bioabfall | Sperrmüll | Strauchschnitt | Verpackungsanteil) |
+| Jahr | (t/a) | (t/a) | (t/a) | (t/a) | (t/a) |
+| 2021/2022 | 23.100 | 3.395 | 8.500 | 14.500 | 10.300 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 698, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Abfallmengen Biomüll | t | 3.779 | 3.300 | 3.300 | 3.300 | 3.300 | 3.300 |
+| Abfallmengen Grünschnitt | t | 18.157 | 13.300 | 13.300 | 13.300 | 13.300 | 13.300 |
+| Abfallmengen Papier/Pappe | t | 10.579 | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 |
+| Abfallmengen Restmüll | t | 24.250 | 23.000 | 23.000 | 23.000 | 23.000 | 23.000 |
+| Abfallmengen Sperrmüll | t | 11.361 | 11.000 | 11.000 | 11.000 | 11.000 | 11.000 |
+| Rest-u. Biomüllbehälter im Einsatz | Anzahl | 80.006 | 79.000 | 79.000 | 79.000 | 79.000 | 79.000 |
+| Veranlagte Gewerbe im Landkreis | Anzahl | 4.461 | 4.300 | 4.300 | 4.300 | 4.300 | 4.300 |
+| Veranlagte Haushalte (Objekte) Landkreis | Anzahl | 55.182 | 54.000 | 54.000 | 54.000 | 54.000 | 54.000 |
+
+- **2024** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 79, Vorbericht)_
+
+
+| Jahr | Restabfall<br>(t/a) | Bioabfall<br>(t/a) | Sperrmüll<br>(t/a) | Baum- und<br>Strauchschnitt<br>(t/a) | Papier / Pappe /<br>Kartonage (inkl.<br>Verpackungsanteil)<br>(t/a) |
+|---|---|---|---|---|---|
+| 2024 | 21.400 | 4.000 | 8.000 | 16.050 | 10.550 |
+
+- **2025** – Tabelle S. 81 Nr. 1 – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 81, Vorbericht)_
+
+
+| Jahr | Restabfall (t/a) | Bioabfall (t/a) | Sperrmüll (t/a) | Baum- und Strauchschnitt (t/a) | Papier / Pappe / Kartonage (inkl. Verpackungsanteil) (t/a) |
+|---|---|---|---|---|---|
+| 2025 | 21.500 | 3.600 | 7.500 | 16.400 | 9.300 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 744, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Abfallmengen Biomüll | t | 3.504 | 3.300 | 3.300 | 3.300 | 3.300 | 3.300 |
+| Abfallmengen Grünschnitt | t | 16.579 | 13.300 | 13.300 | 13.300 | 13.300 | 13.300 |
+| Abfallmengen Papier/Pappe | t | 9.164 | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 |
+| Abfallmengen Restmüll | t | 23.278 | 23.000 | 23.000 | 23.000 | 23.000 | 23.000 |
+| Abfallmengen Sperrmüll | t | 10.431 | 11.000 | 11.000 | 11.000 | 11.000 | 11.000 |
+| Rest- u. Biomüllbehälter im Einsatz | Anzahl | 81.137 | 79.000 | 80.000 | 80.000 | 80.000 | 80.000 |
+| Veranlagte Gewerbe im Landkreis | Anzahl | 4.471 | 4.300 | 4.300 | 4.300 | 4.300 | 4.300 |
+| Veranlagte Haushalte (Objekte) Landkreis | Anzahl | 55.731 | 54.000 | 54.000 | 54.000 | 54.000 | 54.000 |
+
+- **2026** – Tabelle zu: Sperrmüll Baum- und Papier / Pappe / Kartonage _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 86, Vorbericht)_
+
+
+| Sperrmüll Baum- und Papier / Pappe / Kartonage |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Restabfall Bioabfall (inkl. Holz) Strauchschnitt (inkl. Verpackungsanteil) |  |  |  |  |  |  |
+| Jahr (t/a) (t/a) (t/a) (t/a) (t/a) |  |  |  |  |  |  |
+|  | 2026 | 21.500 | 3.700 | 10.700 | 16.400 | 9.300 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 740, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Abfallmengen Biomüll | t | 3.541 | 3.500 | 3.500 | 3.500 | 3.500 | 3.500 |
+| Abfallmengen Grünschnitt | t | 19.503 | 19.500 | 19.500 | 19.500 | 19.500 | 19.500 |
+| Abfallmengen Papier/Pappe | t | 9.160 | 9.100 | 9.100 | 9.100 | 9.100 | 9.100 |
+| Abfallmengen Restmüll | t | 23.988 | 23.900 | 23.900 | 23.900 | 23.900 | 23.900 |
+| Abfallmengen Sperrmüll | t | 10.644 | 10.600 | 10.600 | 10.600 | 10.600 | 10.600 |
+| Rest- u. Biomüllbehälter im Einsatz | Anzahl | 81.455 | 81.400 | 81.400 | 81.400 | 81.400 | 81.400 |
+| Veranlagte Gewerbe im Landkreis | Anzahl | 4.453 | 4.450 | 4.450 | 4.450 | 4.450 | 4.450 |
+| Veranlagte Haushalte (Objekte) Landkreis | Anzahl | 55.785 | 55.780 | 55.780 | 55.780 | 55.780 | 55.780 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 735, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Abfallmengen Biomüll | t | 3.098,90 | 3.500 | 3.500 | 3.500 | 3.500 | 3.500 |
+| Abfallmengen Grünschnitt | t | 19.226,29 | 19.000 | 19.000 | 19.000 | 19.000 | 19.000 |
+| Abfallmengen Papier/Pappe | t | 8.881,91 | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 |
+| Abfallmengen Restmüll | t | 23.750,35 | 24.000 | 24.000 | 24.000 | 24.000 | 24.000 |
+| Abfallmengen Sperrmüll | t | 11.005,00 | 11.000 | 11.000 | 11.000 | 11.000 | 11.000 |
+| Rest- u. Biomüllbehälter im Einsatz | Anzahl | 81.593 | 81.000 | 81.000 | 81.000 | 81.000 | 81.000 |
+| Veranlagte Gewerbe im Landkreis | Anzahl | 4.048 | 4.400 | 4.400 | 4.400 | 4.400 | 4.400 |
+| Veranlagte Haushalte (Objekte) Landkreis | Anzahl | 54.966 | 55.000 | 55.000 | 55.000 | 55.000 | 55.000 |
+
+#### Abbildung
+
+- **2020** – Liniendiagramm Abfallmengen 2011–2018 (Tonnen) [aus Grafik abgelesen] _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 64, Vorbericht)_
+
+  > Reihen (Werte 2011 · 2012 · 2013 · 2014 · 2015 · 2016 · 2017 · 2018, abgelesen ± 300 t):
+  > Restabfall: 28.500 · 27.000 · 24.800 · 24.600 · 24.500 · 24.400 · 21.400 · 21.200
+  > Baum- und Strauchschnitt: 10.300 · 13.500 · 13.700 · 15.600 · 15.200 · 15.400 · 14.800 · 13.400
+  > Altpapier / Pappe: 11.600 · 10.500 · 10.400 · 10.200 · 10.200 · 10.400 · 10.200 · 10.100
+  > „gelbe Tonne“: 9.000 · 9.000 · 9.200 · 9.400 · 9.700 · 9.800 · 9.300 · 9.000
+  > Sperrmüll: 8.800 · 8.600 · 8.600 · 8.800 · 8.700 · 8.900 · 8.300 · 9.100
+  > Bioabfall: 3.100 · 2.900 · 2.800 · 2.900 · 2.800 · 2.800 · 3.200 · 3.300
+
+- **2022** – Liniendiagramm Abfallmengen 2014–2020 in t [aus Grafik abgelesen] _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 72, Vorbericht)_
+
+> Liniendiagramm ohne Titel und ohne Datenbeschriftung, Mengen in t, 2014–2020 (Bezug im Text: "vgl. Diagramm"). Abgelesen, gerundet auf 100 t:
+
+| Reihe | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+|---|---|---|---|---|---|---|---|
+| Restabfall | 24.700 | 24.500 | 24.400 | 21.400 | 21.200 | 21.200 | 21.600 |
+| Sperrmüll | 8.800 | 8.700 | 8.900 | 8.300 | 9.100 | 10.300 | 11.400 |
+| "gelbe Tonne" | 9.400 | 9.600 | 9.800 | 9.400 | 9.100 | 9.100 | – |
+| Bioabfall | 2.900 | 2.800 | 2.800 | 3.200 | 3.300 | 3.300 | 3.500 |
+| Flurberäumung (Siedlungsabfälle) | 400 | 400 | 500 | 500 | 500 | 500 | 500 |
+
+- **2024** – Abfallmengen 2014–2022 in Tonnen (Liniendiagramm) [aus Grafik abgelesen] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 80, Vorbericht)_
+
+  > Liniendiagramm, y-Achse t (0–25.000), x-Achse 2014–2022. Abgelesen (gerundet): Restabfall 2016 rund 24.000, 2017–2022 rund 21.400 / 21.200 / 21.100 / 22.000 / 22.200 / 21.200 (2014/2015 oberhalb der Legende, nicht ablesbar); Baum- und Strauchschnitt 2015–2022 rund 17.000 / 15.700 / 14.800 / 13.300 / 14.400 / 15.600 / 18.100 / 14.600; Sperrmüll 2014–2022 rund 8.700 / 8.600 / 8.900 / 9.300 / 10.100 / 10.300 / 11.400 / 11.400 / 10.000; Papier, Pappe, Kartonagen rund 10.200 / 10.100 / 10.300 / 10.100 / 10.000 / 10.100 / 10.400 / 10.600 / 9.800; „gelbe Tonne“ rund 9.300 / 9.600 / 9.800 / 9.400 / 9.100 / 9.000 / 9.400 / 9.300 / 8.700; Bioabfall rund 2.800 / 2.700 / 2.800 / 3.200 / 3.200 / 3.300 / 3.500 / 3.800 / 3.400; Flurberäumung (Siedlungsabfälle) durchgehend rund 400.
+
+- **2025** – Liniendiagramm Abfallsammelmengen 2014–2023 in t [aus Grafik abgelesen] _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 82, Vorbericht)_
+
+> Liniendiagramm, Mengen in t (Achse 0–25.000), Werte auf ca. 100 t abgelesen:
+
+| Fraktion | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Restabfall | >23.000 (über Achse/Legende) | >23.000 | >23.000 | 21.400 | 21.200 | 21.200 | 22.000 | 22.200 | 21.200 | 21.400 |
+| Sperrmüll | 8.800 | 8.700 | 8.900 | 9.300 | 10.000 | 10.400 | 11.500 | 11.400 | 10.100 | 10.500 |
+| gelbe Tonne | 9.400 | 9.600 | 9.800 | 9.400 | 9.100 | 9.100 | 9.500 | 9.400 | 8.800 | 8.900 |
+| Bioabfall | 2.900 | 2.800 | 2.800 | 3.200 | 3.200 | 3.300 | 3.500 | 3.800 | 3.400 | 3.500 |
+| Flurbereinigung (Siedlungsabfälle) | 400 | 400 | 400 | 400 | 400 | 400 | 400 | 400 | 400 | 400 |
+| Baum- und Strauchschnitt | (verdeckt) | 17.000 | 15.700 | 14.800 | 13.400 | 14.400 | 17.200 | 20.000 | 16.000 | 18.200 |
+| Papier, Pappe, Kartonagen | 10.200 | 10.200 | 10.400 | 10.200 | 10.100 | 10.100 | 10.400 | 10.600 | 9.200 | 9.200 |
+
+- **2026** – Abbildung Entwicklung Abfallmengen 2014–2024 in t (Liniendiagramm) [aus Grafik abgelesen] _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 86, Vorbericht)_
+
+> Liniendiagramm Abfallmengen in t, 2014–2024. Werte aus der Grafik abgelesen, Genauigkeit etwa ± 250 t; Restabfall und Baum-/Strauchschnitt 2014–2016 von der Legende verdeckt.
+
+| t | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Restabfall | verdeckt | verdeckt | verdeckt | 21.400 | 21.200 | 21.150 | 21.950 | 22.200 | 21.200 | 21.350 | 21.800 |
+| Sperrmüll | 8.750 | 8.650 | 8.900 | 9.300 | 10.050 | 10.350 | 11.450 | 11.350 | 10.000 | 10.450 | 10.650 |
+| "gelbe Tonne" | 9.350 | 9.600 | 9.800 | 9.350 | 9.050 | 9.050 | 9.400 | 9.300 | 8.750 | 8.850 | 9.000 |
+| Bioabfall | 2.850 | 2.750 | 2.750 | 3.200 | 3.200 | 3.250 | 3.450 | 3.750 | 3.400 | 3.500 | 3.550 |
+| Flurberäumung (Siedlungsabfälle) | 400 | 400 | 400 | 400 | 450 | 450 | 450 | 450 | 400 | 400 | 400 |
+| Baum- und Strauchschnitt | verdeckt | 17.000 | 15.650 | 14.800 | 13.350 | 14.350 | 17.100 | 19.950 | 15.950 | 18.150 | 19.500 |
+| Papier, Pappe, Kartonagen | 10.150 | 10.150 | 10.300 | 10.150 | 10.050 | 10.100 | 10.400 | 10.550 | 9.100 | 9.150 | 9.150 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 663, Produkt)_
 
   > Haushalte und Gewerbe im Landkreis, Abfallerzeuger und -besitzer, Entsorgungsunternehmen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 576, Produkt)_
 
   > Haushalte und Gewerbe im Landkreis, Abfallerzeuger und -besitzer, Entsorgungsunternehmen
 
@@ -5066,9 +5737,65 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 3 · 2023: 10 · 2024: 2 · 2025: 9 �
 
   > Haushalte und Gewerbe im Landkreis, Abfallerzeuger und -besitzer, Entsorgungsunternehmen
 
+### Produkt 53710; 53711 Abfallwirtschaft und 53711 BgA duale Systeme
+
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 4 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
+
+#### Erlaeuterung
+
+- **2023** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 69, Vorbericht)_
+
+  > Für die Jahre 2023 und 2024 erfolgt eine neue Kalkulation der Abfallgebühren. Der
+  > Beschluss der notwendigen Änderungssatzung erfolgte am 19.10.2022.
+  > Auf der Grundlage der Kalkulation wurden die Planzahlen zum Haushaltsplan ermittelt.
+  > 2023 soll das Produkt 53711 eingeführt werden. Die darin enthaltenen Aufwendungen und
+  > Erträge werden aus dem Produkt 53710 ausgegliedert, um steuerrechtlich relevante
+  > Sachverhalte im Zusammenhang mit Leistungen auf der Grundlage des Verpackungs-
+  > gesetzes bzw. mit den dualen Systemen separat und nachvollziehbarer darzustellen.
+
+- **2023** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 70, Vorbericht)_
+
+  > Für das Jahr 2023 ergeben sich auf Grundlage der Abfallentsorgungsgebührensatzung,
+  > dem erwarteten Abfallaufkommen und den prognostizierten Erlösen ordentliche Erträge in
+  > Höhe von 14.694.200 EUR im Produkt 53710 und 1.296.700 EUR im Produkt 53711 sowie
+  > Gesamtaufwendungen inkl. der internen Leistungsverrechnung im Produkt 53710 in Höhe
+  > von 15.632.600 EUR und 1.424.800 EUR im Produkt 53711. Im Produkt 53710 kann und
+  > muss die Differenz aus Erträgen und Aufwendungen in Höhe von 938.400 EUR über
+  > vorhandene Rücklagen gedeckt werden.
+  > Derzeit sind knapp 90.000 Haushalte und 7.500 Gewerbe an die öffentlich-rechtliche
+  > Abfallentsorgung angeschlossen. Diese Zahlen zeigen keine markante Abweichung im
+  > Vergleich zu den Vorjahren.
+  > Wie die folgende Graphik zeigt, sind 2020 und 2021 die Restabfall- und Sperrmüllmengen
+  > leicht angestiegen. Ursächlich sind hier vornehmlich Auswirkungen der pandemischen Lage
+  > zu vermuten.
+  > Die Mengen an Baum- und Strauchschnitt steigen nun schon das dritte Jahr in Folge an.
+  > Hierbei spielt zum einen die Inbetriebnahme des Wertstoffhofes in Teutschenthal/Bahnhof
+  > eine Rolle. Zum anderen muss der erhöhte Anfall nach wie vor auf trockenheitsbedingte
+  > Vegetationsschäden, die seit 2018 landkreisweit zu beobachten sind, zurückgeführt
+  > werden. Der stetige, leichte Anstieg der Bioabfallmengen ist im Zusammenhang mit der
+  > parallel anhaltenden Nachfrage nach Biotonnen zu sehen.
+  > Haushaltsrelevant ist der Betrieb von 4 Wertstoffhöfen und von einer Abfallannahmestelle.
+  > Das Bringsystem der Abfallentsorgung z.B. für Baum- und Strauchschnitt und Bauschutt
+  > wird sehr gut und im steigenden Umfang angenommen.
+
+#### Tabelle
+
+- **2023** – Produkt 53710 – Abfallwirtschaft und 53711 BgA duale Systeme – Vergleich zu den Vorjahren. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 70, Vorbericht)_
+
+
+| Jahr | Restabfall (t/a) | Bioabfall (t/a) | Sperrmüll (t/a) | Baum- und Strauchschnitt (t/a) | Papier / Pappe / Kartonage (inkl. Verpackungsanteil) (t/a) |
+|---|---|---|---|---|---|
+| 2023 | 21.400 | 3.890 | 8.000 | 16.050 | 10.550 |
+
+#### Abbildung
+
+- **2023** – Abfallmengen 2014–2021 in t (Liniendiagramm) [aus Grafik abgelesen] _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 70, Vorbericht)_
+
+  > Liniendiagramm, y-Achse t, 2014–2021. Restabfall: 2016 ca. 24.300, 2017 ca. 21.400, 2018–2019 ca. 21.100, 2020 ca. 21.900, 2021 ca. 22.200. Baum- und Strauchschnitt: 2015 ca. 17.000, 2016 ca. 15.600, 2017 ca. 14.800, 2018 ca. 13.300, 2019 ca. 14.300, 2020 ca. 15.500, 2021 ca. 18.100. Sperrmüll: von ca. 8.700 (2014) auf ca. 11.400 (2020/2021). Papier, Pappe, Kartonagen: ca. 10.100–10.500. „gelbe Tonne“: ca. 9.000–9.800. Bioabfall: ca. 2.700–3.800 (steigend). Flurberäumung (Siedlungsabfälle): ca. 300–400.
+
 ### Produkt 53711 BgA duale Systeme
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -5086,7 +5813,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Haushalte und Gewerbe im Landkreis, Abfallerzeuger und -besitzer, Entsorgungsunternehmen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
 
   > -Abstimmung der Sammelsysteme für gebrauchte Verkaufsverpackungen auf die Sammelsysteme des Saalekreis mit den dualen
   > Systemen
@@ -5096,7 +5823,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Unterhaltung von Standplätzen für Sammelgroßbehältnisse
   > - Entsorgung von widerrechtlich abgelagerten Verpackungsabfällen
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
 
   > Haushalte und Gewerbe im Landkreis, Abfallerzeuger und -besitzer, Entsorgungsunternehmen
 
@@ -5131,7 +5858,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Verpackungsgesetz, Kreislaufwirtschaftsgesetz, Abfallgesetz des Landes Sachsen-Anhalt, Abfallentsorgungssatzung und
   > Abfallgebührensatzung des Landkreises Saalekreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
 
   > - Verpackungsgesetz, Kreislaufwirtschaftsgesetz, Abfallgesetz des Landes Sachsen-Anhalt, Abfallentsorgungssatzung und
   > Abfallgebührensatzung des Landkreises Saalekreis
@@ -5152,7 +5879,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe - eigener Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
 
   > Pflichtaufgabe - eigener Wirkungskreis
 
@@ -5174,7 +5901,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Stetige Optimierung der Abfalltrennung
   > - Öffentlichkeitsarbeit zur Reduzierung widerrechtlicher Müllablagerungen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
 
   > - Gewährleistung einer den Erfordernissen des Umweltschutzes und der öffentlichen Ordnung und Sicherheit entsprechenden
   > Abfallentsorgung
@@ -5204,11 +5931,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 1,775 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 748, Produkt)_
 
   > 1,609 VbE
 
@@ -5219,6 +5946,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 744, Produkt)_
 
   > 1,600 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 744, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Koch 1,600 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 739, Produkt)_
 
@@ -5240,7 +5972,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 55211 Öffentliche Gewässer / Wasserbauliche Anlagen
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -5259,7 +5991,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -weitere Verfahren, die nach dem WHG/WG LSA zum Schutz von Oberflächen-und Grundwasser erforderlich sind
   > -Aufgaben aufgrund außerordentlicher Ereignisse (Vernässungen im LSA, Hochwasser)
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
 
   > - Führen von Verfahren zur Benutzung von Gewässern
   > - Führen von Verfahren zur Regelung des Gewässerabflusses sowie zur Inanspruchnahme von Gewässern und Gewässerschon-
@@ -5294,7 +6026,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Eigentümer/Nutzer von Anlagen in und an Gewässern und in Überschwemmungsgebieten, Betreiber von Abwasseranlagen,
   > sonstige natürliche und juristische Personen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
 
   > - Führen von Verfahren zur Benutzung von Gewässern
   > - Führen von Verfahren zur Regelung des Gewässerabflusses sowie zur Inanspruchnahme von Gewässern und Gewässerschon-
@@ -5309,7 +6041,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - weitere Verfahren, die nach dem WHG/WG LSA zum Schutz von Oberflächen- und Grundwasser erforderlich sind
   > - Aufgaben aufgrund außerordentlicher Ereignisse (Vernässungen im LSA, Hochwasser)
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
 
   > Gewässerbenutzer (z.B. Wasserversorgungsunternehmen, Mineralwasserbetriebe, Brunnenbetreiber, Betreiber von Wärmepumpen,
   > kommunale, industrielle und private Abwassereinleiter), Gewässerunterhaltungspflichtige, -eigentümer und -anlieger,
@@ -5364,7 +6096,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Umgang mit wassergefährdenden Stoffen, Indirekteinleiterverordnung, Kleinkläranlagenüberwachungsverordnung,
   > Überschwemmungsgebietsverordnungen
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
 
   > EU-Wasserrahmenrichtlinie, Wasserhaushaltsgesetz, Wassergesetz für das Land Sachsen-Anhalt, Wasserverbandsgesetz, Gesetz
   > über die Umweltverträglichkeitsprüfung,Abwasserverordnung, Eigenüberwachungsverordnung, Verordnung über Anlagen zum
@@ -5378,7 +6110,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Umgang mit wassergefährdenden Stoffen, Indirekteinleiterverordnung, Kleinkläranlagenüberwachungsverordnung,
   > Überschwemmungsgebietsverordnungen
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
 
   > EU-Wasserrahmenrichtlinie, Wasserhaushaltsgesetz, Wassergesetz für das Land Sachsen-Anhalt, Wasserverbandsgesetz, Gesetz
   > über die Umweltverträglichkeitsprüfung,Abwasserverordnung, Selbstüberwachungsverordnung, Verordnung über Anlagen zum
@@ -5405,7 +6137,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -5413,7 +6145,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -5463,7 +6195,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Anzahl 5 5 5 5 5 5
   > Konzepten
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
 
   > Erhalt eines guten ökologischen und chemischen Zustandes der oberirdischen Gewässer
   > Sicherung eines guten ökologischen Potentials und guten chemischen Zustandes bei künstlichen und erheblich veränderten
@@ -5479,7 +6211,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Gewährleistung eines Gleichgewichtes zwischen Grundwasserentnahme und - neubildung sowie guter mengenmäßiger und
   > chemischer Zustand des Grundwassers
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
 
   > Erhalt eines guten ökologischen und chemischen Zustandes der oberirdischen Gewässer
   > Sicherung eines guten ökologischen Potentials und guten chemischen Zustandes bei künstlichen und erheblich veränderten
@@ -5505,7 +6237,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
 
   > Grundzahlen Einheit Ergebnis 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > wasserrechtliche Erlaubnisse (Indirekteinleiter, Abwasser, Grundwasser usw.) Anzahl 225 225 225 225 225 225
@@ -5531,44 +6263,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Konzepten Anzahl
   > 666666
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 708, Produkt)_
-
-  > Grundzahlen                               Einheit Ergebnis 2021 Plan 2022 Plan 2023 Plan 2024 Plan 2025 Plan 2026
-  > wasserrechtliche Erlaubnisse (Indirekt-
-  > einleiter, Abwasser, Grundwasser          Anzahl           211        211        211       211       211         211
-  > usw.)
-  > wasserrechtliche Genehmigungen (Ü-
-  > Gebiet, bauliche Anlagen,                 Anzahl           152        152        152       152       152         152
-  > Schonstreifen)
-  > wasserrechtliche Befreiungen TWSG)        Anzahl            30        30         30         30        30          30
-  > Anzeigebestätigungen (erlaubnisfreie
-  > Benutzungen, wassergefährdende            Anzahl           247        247        247       247       247         247
-  > Stoffe, Abscheider)
-  > Verordnungen (TWSG)                       Anzahl             0         1           1         1         1           1
-  > Planfeststellungs- u. Plan-
-  >                                           Anzahl             8         2           2         2         2           2
-  > genehmigungsverfahren
-  > Stellungnahmen                            Anzahl          1967       1967       1967      1967      1967        1967
-  > Kontrollen (Kläranlagenkontrollen,
-  >                                           Anzahl           762        762        762       762       762         762
-  > Gewässer- u. Deichschauen, sonstige)
-  > festgestellte Ordnungswidrigkeiten        Anzahl            55         55         55        55        55          55
-  > sonstige Verwaltungsverfahren
-  > (Grundwasserschäden,
-  >                                           Anzahl          4202       4202       4202      4202      4202        4202
-  > Gefahrenabwehr,
-  > Allgemeinverfügungen usw.)
-  > Genehmigung und Bestätigung von
-  >                                           Anzahl             1         2           2         2         2           2
-  > Konzepten
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 670, Produkt)_
 
   > Amtsleiterin Frau Faulstich 16,800 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
 
   > Amtsleiterin Frau Faulstich 17,200 VbE
 
@@ -5576,11 +6277,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 15,900 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
 
   > 17,100 VbE
   > davon: 1,000 VbE ATZ Ruhephase
@@ -5594,6 +6295,12 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 17,500 VbE
   > davon: 1,000 VbE ATZ Ruhephase
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 750, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Koch 17,500 VbE
+  > davon: 1,000 VbE ATZ Ruhephase
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 745, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
@@ -5602,6 +6309,109 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 17,500 VbE
   > davon: 1,000 VbE ATZ Ruhephase
+
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| wasserrechtliche Erlaubnisse (Indirekteinleiter, Abwasser, Grundwasser usw.) | Anzahl | 225 | 225 | 225 | 225 | 225 | 225 |
+| wasserrechtliche Genehmigungen (ÜGebiet, bauliche Anlagen, Schonstreifen) | Anzahl | 121 | 121 | 121 | 121 | 121 | 121 |
+| wasserrechtliche Befreiungen TWSG) | Anzahl | 24 | 24 | 24 | 24 | 24 | 24 |
+| Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider) | Anzahl | 229 | 229 | 229 | 229 | 229 | 229 |
+| Verordnungen (TWSG) Anzahl111111 Planfeststellungs- u. Plangenehmigungsverfahren | Anzahl | 333333 |  |  |  |  |  |
+| Stellungnahmen | Anzahl | 1509 | 1509 | 1509 | 1509 | 1509 | 1509 |
+| Kontrollen (Kläranlagenkontrollen, Gewässer- u. Deichschauen, sonstige) | Anzahl | 759 | 759 | 759 | 759 | 759 | 759 |
+| festgestellte Ordnungswidrigkeiten | Anzahl | 24 | 24 | 24 | 24 | 24 | 24 |
+| sonstige Verwaltungsverfahren (Grundwasserschäden, Gefahrenabwehr, Allgemeinverfügungen usw.) | Anzahl | 2183 | 2183 | 2183 | 2183 | 2183 | 2183 |
+| Genehmigung und Bestätigung von Konzepten | Anzahl | 666666 |  |  |  |  |  |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 708, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 Plan | 2022 Plan | 2023 Plan | 2024 Plan | 2025 Plan | 2026 |
+|---|---|---|---|---|---|---|---|
+| wasserrechtliche Erlaubnisse (Indirekt- |  |  |  |  |  |  |  |
+| mov einleiter, Abwasser, Grundwasser | Anzahl | 211 | 211 | 211 | 211 | 211 | 211 |
+| usw.) |  |  |  |  |  |  |  |
+| )5D6714327CDE067467( |  |  |  |  |  |  |  |
+| wasserrechtliche Genehmigungen (Ü- |  |  |  |  |  |  |  |
+| Gebiet, bauliche Anlagen, | Anzahl | 152 | 152 | 152 | 152 | 152 | 152 |
+| Schonstreifen) |  |  |  |  |  |  |  |
+| wasserrechtliche Befreiungen TWSG) | Anzahl | 30 | 30 | 30 | 30 | 30 | 30 |
+| Anzeigebestätigungen (erlaubnisfreie |  |  |  |  |  |  |  |
+| Benutzungen, wassergefährdende | Anzahl | 247 | 247 | 247 | 247 | 247 | 247 |
+| Stoffe, Abscheider) |  |  |  |  |  |  |  |
+| Verordnungen (TWSG) | Anzahl | 0 | 1 | 1 | 1 | 1 | 1 |
+| Planfeststellungs-u. Plan- |  |  |  |  |  |  |  |
+|  | Anzahl | 8 | 2 | 2 | 2 | 2 | 2 |
+| genehmigungsverfahren |  |  |  |  |  |  |  |
+| Stellungnahmen | Anzahl | 1967 | 1967 | 1967 | 1967 | 1967 | 1967 |
+| Kontrollen (Kläranlagenkontrollen, |  |  |  |  |  |  |  |
+|  | Anzahl | 762 | 762 | 762 | 762 | 762 | 762 |
+| Gewässer-u. Deichschauen, sonstige) |  |  |  |  |  |  |  |
+| festgestellte Ordnungswidrigkeiten | Anzahl | 55 | 55 | 55 | 55 | 55 | 55 |
+| sonstige Verwaltungsverfahren |  |  |  |  |  |  |  |
+| (Grundwasserschäden, |  |  |  |  |  |  |  |
+|  | Anzahl | 4202 | 4202 | 4202 | 4202 | 4202 | 4202 |
+| Gefahrenabwehr, |  |  |  |  |  |  |  |
+| Allgemeinverfügungen usw.) |  |  |  |  |  |  |  |
+| Genehmigung und Bestätigung von |  |  |  |  |  |  |  |
+|  | Anzahl | 1 | 2 | 2 | 2 | 2 | 2 |
+| Konzepten |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 754, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| wasserrechtliche Erlaubnisse (Indirekt- einleiter, Abwasser, Grundwasser usw.) | Anzahl | 291 | 291 | 291 | 291 | 291 | 291 |
+| wasserrechtliche Genehmigungen (Ü- Gebiet, bauliche Anlagen, Schonstreifen) | Anzahl | 87 | 87 | 87 | 87 | 87 | 87 |
+| wasserrechtliche Befreiungen TWSG) | Anzahl | 28 | 28 | 28 | 28 | 28 | 28 |
+| Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider) | Anzahl | 194 | 194 | 194 | 194 | 194 | 194 |
+| Verordnungen (TWSG) | Anzahl | 0 | 1 | 1 | 1 | 1 | 1 |
+| Planfeststellungs- u. Plan- genehmigungsverfahren | Anzahl | 0 | 1 | 1 | 1 | 1 | 1 |
+| Stellungnahmen | Anzahl | 1567 | 1567 | 1567 | 1567 | 1567 | 1567 |
+| Kontrollen (Kläranlagenkontrollen, Gewässer- u. Deichschauen, sonstige) | Anzahl | 315 | 315 | 315 | 315 | 315 | 315 |
+| festgestellte Ordnungswidrigkeiten | Anzahl | 44 | 44 | 44 | 44 | 44 | 44 |
+| sonstige Verwaltungsverfahren (Grundwasserschäden, Gefahrenabwehr, Allgemeinverfügungen usw.) | Anzahl | 5259 | 5259 | 5259 | 5259 | 5259 | 5259 |
+| Genehmigung und Bestätigung von Konzepten | Anzahl | 2 | 2 | 2 | 2 | 2 | 2 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 750, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| wasserrechtliche Erlaubnisse (Indirekt-einleiter, Abwasser, Grundwasser usw.) | Anzahl | 403 | 400 | 400 | 400 | 400 | 400 |
+| wasserrechtliche Genehmigungen (Ü-Gebiet, bauliche Anlagen, Schonstreifen) | Anzahl | 84 | 84 | 84 | 84 | 84 | 84 |
+| wasserrechtliche Befreiungen TWSG) | Anzahl | 44 | 44 | 44 | 44 | 44 | 44 |
+| Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider) | Anzahl | 164 | 164 | 164 | 164 | 164 | 164 |
+| Verordnungen (TWSG) | Anzahl | 1 | 1 | 1 | 1 | 1 | 1 |
+| Planfeststellungs- u. Plan- genehmigungsverfahren | Anzahl | 0 | 1 | 1 | 1 | 1 | 1 |
+| Stellungnahmen | Anzahl | 1360 | 1360 | 1360 | 1360 | 1360 | 1360 |
+| Kontrollen (Kläranlagenkontrollen, Gewässer- u. Deichschauen, sonstige) | Anzahl | 341 | 341 | 341 | 341 | 341 | 341 |
+| festgestellte Ordnungswidrigkeiten | Anzahl | 19 | 19 | 19 | 19 | 19 | 19 |
+| sonstige Verwaltungsverfahren (Grundwasserschäden, Gefahrenabwehr, Allgemeinverfügungen usw.) | Anzahl | 6203 | 6203 | 6203 | 6203 | 6203 | 6203 |
+| Genehmigung und Bestätigung von Konzepten | Anzahl | 1 | 1 | 1 | 1 | 1 | 1 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 745, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| wasserrechtliche Erlaubnisse (Indirekt-einleiter, Abwasser, Grundwasser usw.) | Anzahl | 323 | 400 | 400 | 400 | 400 | 400 |
+| wasserrechtliche Genehmigungen (Ü-Gebiet, bauliche Anlagen, Schonstreifen) | Anzahl | 110 | 84 | 100 | 100 | 100 | 100 |
+| wasserrechtliche Befreiungen TWSG) | Anzahl | 0 | 44 | 20 | 20 | 20 | 20 |
+| Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider) | Anzahl | 184 | 164 | 150 | 150 | 150 | 150 |
+| Verordnungen (TWSG) | Anzahl | 0 | 1 | 1 | 1 | 1 | 1 |
+| Planfeststellungs- u. Plan- genehmigungsverfahren | Anzahl | 3 | 1 | 1 | 1 | 1 | 1 |
+| Stellungnahmen | Anzahl | 1345 | 1360 | 1360 | 1360 | 1360 | 1360 |
+| Kontrollen (Kläranlagenkontrollen, Gewässer- u. Deichschauen, sonstige) | Anzahl | 357 | 341 | 341 | 341 | 341 | 341 |
+| festgestellte Ordnungswidrigkeiten | Anzahl | 19 | 19 | 19 | 19 | 19 | 19 |
+| sonstige Verwaltungsverfahren (Grundwasserschäden, Gefahrenabwehr, Allgemeinverfügungen usw.) | Anzahl | 4554 | 6203 | 5000 | 5000 | 5000 | 5000 |
+| Genehmigung und Bestätigung von Konzepten | Anzahl | 6 | 1 | 3 | 3 | 3 | 3 |
 
 #### Sonstiges
 
@@ -5612,7 +6422,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Eigentümer/Nutzer von Anlagen in und an Gewässern und in Überschwemmungsgebieten, Betreiber von Abwasseranlagen,
   > sonstige natürliche und juristische Personen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 583, Produkt)_
 
   > Gewässerbenutzer (z.B. Wasserversorgungsunternehmen, Mineralwasserbetriebe, Brunnenbetreiber, Betreiber von Wärmepumpen,
   > kommunale, industrielle und private Abwassereinleiter), Gewässerunterhaltungspflichtige, -eigentümer und -anlieger,
@@ -5632,7 +6442,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 55411 Naturschutz und Landschaftspflege
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -5648,7 +6458,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Aufbau und Führung eines Naturschutzverzeichnisses und -registers
   > -Aufbau und Führung eines Geoinformationssystems
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
 
   > - Schutz, Pflege und Entwicklung bestimmter Teile von Natur und Landschaft sowie wild lebender und geschützter Tier- und
   >  Pflanzenarten
@@ -5677,7 +6487,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > private und juristische Personen, Behörden, Planungsträger, Vorhabenträger, Planungsbüros
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
 
   > - Schutz, Pflege und Entwicklung bestimmter Teile von Natur und Landschaft sowie wild lebender und geschützter Tier- und
   > Pflanzenarten
@@ -5689,7 +6499,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Aufbau und Führung eines Naturschutzverzeichnisses und -registers
   > - Aufbau und Führung eines Geoinformationssystems
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
 
   > private und juristische Personen, Behörden, Planungsträger, Vorhabenträger, Planungsbüros
 
@@ -5730,7 +6540,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > die öffentliche Sicherheit und Ordnung LSA, Landeswaldgesetz Sachsen-Anhalt, Gebührenordnung des Landkreises sowie
   > Allgemeine Gebührenordnung des Landes Sachsen-Anhalt
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
 
   > Bundesnaturschutzgesetz, Naturschutzgesetz LSA und den sich aus diesen Vorschriften ergebenen Verordnungen, Erlasse,
   > Richtlinien und Anordnungen, Verwaltungsverfahrensgesetz, Verwaltungsgerichtsordnung, Verwaltungskostengesetz, Gesetz über
@@ -5744,7 +6554,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > die öffentliche Sicherheit und Ordnung LSA, Landeswaldgesetz Sachsen-Anhalt, Gebührenordnung des Landkreises sowie
   > Allgemeine Gebührenordnung des Landes Sachsen-Anhalt
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
 
   > Bundesnaturschutzgesetz, Naturschutzgesetz LSA und den sich aus diesen Vorschriften ergebenen Verordnungen, Erlasse,
   > Richtlinien und Anordnungen, Verwaltungsverfahrensgesetz, Verwaltungsgerichtsordnung, Verwaltungskostengesetz, Gesetz über
@@ -5772,7 +6582,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 95 % Pflichtaufgabe im übertragenen Wirkungskreis
   > 5 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
 
   > 95 % Pflichtaufgabe im übertragenen Wirkungskreis
   > 5 % freiwillige Aufgabe im eigenen Wirkungskreis
@@ -5782,7 +6592,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 95 % Pflichtaufgabe im übertragenen Wirkungskreis
   > 5 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
 
   > 95 % Pflichtaufgabe im übertragenen Wirkungskreis
   > 5 % freiwillige Aufgabe im eigenen Wirkungskreis
@@ -5843,7 +6653,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Anzahl 1.479 - 1.500 1.500 1.500 1.500
   > Verwaltungsverfahren
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
 
   > Wiederherstellung von Natur und Landschaft als Lebensgrundlage des Menschen auch in Verantwortung für künftige Generationen,
   > durch dauerhafte Sicherung
@@ -5861,7 +6671,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - der Tier- und Pflanzenwelt einschl. ihrer Lebensstätte und -räume
   > - der Vielfalt, Eigenart, Schönheit und des Erholungswertes
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
 
   > Wiederherstellung von Natur und Landschaft als Lebensgrundlage des Menschen auch in Verantwortung für künftige Generationen,
   > durch dauerhafte Sicherung
@@ -5890,7 +6700,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -5927,50 +6737,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > sonstige
   > Verwaltungsverfahren Anzahl 1.422 1.422 1.422 1.422 1.422 1.422
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 711, Produkt)_
-
-  > Grundzahlen              Einheit                  Plan 2022       Plan 2023       Plan 2024       Plan 2025       Plan 2026
-  >                                      2021
-  > naturschutzrechtliche
-  > Genehmigungen/Erlaubni Anzahl             219           150             150             150             150              150
-  > sse/sonstige Bescheide
-  > naturschutzrechtliche
-  >                           Anzahl            74            50              50              50              50              50
-  > Befreiungen/Ausnahmen
-  > naturschutzfachliche/fach
-  > -technische               Anzahl         2266          2000            2000            2000            2000             2000
-  > Stellungnahmen
-  > CC-Verfahren             Anzahl               0               1               1               1               1               1
-  > Negativzeugnisse
-  > Vorkaufsrecht nach    Anzahl              806           800             700             600             600              600
-  > Naturschutzrecht
-  > ordnungsbehördliche
-  >                       Anzahl                11            10              10              10              10              10
-  > Maßnahmen
-  > Biotopkartierungen/
-  > Benachrichtigungen
-  >                       Anzahl              130           500             600             600             600              600
-  > gesetzlich geschützte
-  > Biotope
-  > praktische
-  >                       Anzahl                  5           20              30              30              30              30
-  > Naturschutzmaßnahmen
-  > Verordnungen (GLB,
-  >                          Anzahl             13                1               0               1               0               1
-  > LSG usw.)
-  > Kontrollen               Anzahl           220           240             250             250             250              250
-  > Ordnungswidrigkeiten     Anzahl           441           150             100             100             100              100
-  > sonstige
-  >                          Anzahl          1981          1400            1400            1400            1400             1400
-  > Verwaltungsverfahren
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 673, Produkt)_
 
   > Amtsleiterin Frau Faulstich 10,200 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
 
   > Amtsleiterin Frau Faulstich 9,950 VbE
 
@@ -5978,11 +6751,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 9,375 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
 
   > 10,725 VbE
 
@@ -5994,6 +6767,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 11,425 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 753, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Koch 11,425 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 748, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
@@ -6002,13 +6780,104 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 11,425 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| naturschutzrechtliche Genehmigungen/Erlaubn isse/sonstige Bescheide | Anzahl | 101 | 101 | 101 | 101 | 101 | 101 |
+| naturschutzrechtliche Befreiungen/Ausnahmen | Anzahl | 74 | 74 | 74 | 74 | 74 | 74 |
+| naturschutzfachliche/fach -technische Stellungnahmen | Anzahl | 1.796 | 1.796 | 1.796 | 1.796 | 1.796 | 1.796 |
+| CC-Verfahren Anzahl333333 Negativzeugnisse Vorkaufsrecht nach Naturschutzrecht | Anzahl | 840 | 840 | 840 | 840 | 840 | 840 |
+| ordnungsbehördliche Maßnahmen | Anzahl | 999999 |  |  |  |  |  |
+| Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope | Anzahl | 634 | 634 | 634 | 634 | 634 | 634 |
+| praktische Naturschutzmaßnahmen | Anzahl | 74 | 74 | 74 | 74 | 74 | 74 |
+| Verordnungen (GLB, LSG usw.) | Anzahl | 000000 |  |  |  |  |  |
+| Kontrollen | Anzahl | 227 | 227 | 227 | 227 | 227 | 227 |
+| Ordnungswidrigkeiten | Anzahl | 33 | 33 | 33 | 33 | 33 | 33 |
+| sonstige Verwaltungsverfahren | Anzahl | 1.422 | 1.422 | 1.422 | 1.422 | 1.422 | 1.422 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 711, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| naturschutzrechtliche Genehmigungen/Erlaubni sse/sonstige Bescheide | Anzahl | 219 | 150 | 150 | 150 | 150 | 150 |
+| naturschutzrechtliche Befreiungen/Ausnahmen | Anzahl | 74 | 50 | 50 | 50 | 50 | 50 |
+| naturschutzfachliche/fach -technische Stellungnahmen | Anzahl | 2266 | 2000 | 2000 | 2000 | 2000 | 2000 |
+| CC-Verfahren | Anzahl | 0 | 1 | 1 | 1 | 1 | 1 |
+| Negativzeugnisse Vorkaufsrecht nach Naturschutzrecht | Anzahl | 806 | 800 | 700 | 600 | 600 | 600 |
+| ordnungsbehördliche Maßnahmen | Anzahl | 11 | 10 | 10 | 10 | 10 | 10 |
+| Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope | Anzahl | 130 | 500 | 600 | 600 | 600 | 600 |
+| praktische Naturschutzmaßnahmen | Anzahl | 5 | 20 | 30 | 30 | 30 | 30 |
+| Verordnungen (GLB, LSG usw.) | Anzahl | 13 | 1 | 0 | 1 | 0 | 1 |
+| Kontrollen | Anzahl | 220 | 240 | 250 | 250 | 250 | 250 |
+| Ordnungswidrigkeiten | Anzahl | 441 | 150 | 100 | 100 | 100 | 100 |
+| sonstige Verwaltungsverfahren | Anzahl | 1981 | 1400 | 1400 | 1400 | 1400 | 1400 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 757, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| naturschutzrechtliche sse/sonstige Bescheide |  | 169 | 150 | 150 | 150 | 150 | 150 |
+| naturschutzrechtliche Befreiungen/Ausnahmen | Anzahl | 83 | 70 | 70 | 70 | 70 | 70 |
+| naturschutzfachliche/fach -technische Stellungnahmen | Anzahl | 1929 | 2000 | 2000 | 2000 | 2000 | 2000 |
+| CC-Verfahren | Anzahl | 2 | 1 | 1 | 1 | 1 | 1 |
+| Negativzeugnisse Vorkaufsrecht nach Naturschutzrecht | Anzahl | 709 | 700 | 600 | 600 | 600 | 600 |
+| ordnungsbehördliche Maßnahmen | Anzahl | 17 | 10 | 10 | 10 | 10 | 10 |
+| Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope | Anzahl | 450 | 500 | 500 | 500 | 500 | 500 |
+| praktische Naturschutzmaßnahmen | Anzahl | 8 | 10 | 10 | 10 | 10 | 10 |
+| Verordnungen (GLB, LSG usw.) | Anzahl | 1 | 1 | 0 | 1 | 0 | 1 |
+| Kontrollen | Anzahl | 237 | 240 | 250 | 250 | 250 | 250 |
+| Ordnungswidrigkeiten | Anzahl | 131 | 100 | 100 | 100 | 100 | 100 |
+| sonstige Verwaltungsverfahren | Anzahl | 802 | 1000 | 1000 | 1000 | 1000 | 1000 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 753, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| naturschutzrechtliche Genehmigungen/Erlau bnisse/sonstige Bescheide | Anzahl | 175 | 150 | 150 | 150 | 150 | 150 |
+| naturschutzrechtliche Befreiungen/Ausnahm en | Anzahl | 51 | 60 | 60 | 60 | 60 | 60 |
+| naturschutzfachliche/fa ch-technische Stellungnahmen | Anzahl | 1736 | 1900 | 1900 | 1900 | 1900 | 1900 |
+| CC-Verfahren | Anzahl | 1 | 1 | 1 | 1 | 1 | 1 |
+| Negativzeugnisse Vorkaufsrecht nach Naturschutzrecht | Anzahl | 692 | 700 | 600 | 600 | 600 | 600 |
+| ordnungsbehördliche Maßnahmen | Anzahl | 10 | 10 | 10 | 10 | 10 | 10 |
+| Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope | Anzahl | 70 | 400 | 400 | 400 | 400 | 400 |
+| praktische Naturschutzmaßnahme n | Anzahl | 34 | 20 | 20 | 20 | 20 | 20 |
+| Verordnungen (GLB, LSG usw.) | Anzahl | 0 | 1 | 0 | 1 | 0 | 1 |
+| Kontrollen | Anzahl | 154 | 240 | 250 | 250 | 250 | 250 |
+| Ordnungswidrigkeiten | Anzahl | 50 | 100 | 100 | 100 | 100 | 100 |
+| sonstige Verwaltungsverfahren | Anzahl | 739 | 1000 | 1000 | 1000 | 1000 | 1000 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 748, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| naturschutzrechtliche Genehmigungen/Erlau bnisse/sonstige Bescheide | Anzahl | 125 | 150 | 150 | 150 | 150 | 150 |
+| naturschutzrechtliche Befreiungen/Ausnahm en | Anzahl | 57 | 60 | 60 | 60 | 60 | 60 |
+| naturschutzfachliche/fa ch-technische Stellungnahmen | Anzahl | 1869 | 1900 | 1900 | 1900 | 1900 | 1900 |
+| CC-Verfahren | Anzahl | 2 | 1 | 1 | 1 | 1 | 1 |
+| Negativzeugnisse Vorkaufsrecht nach Naturschutzrecht | Anzahl | 758 | 700 | 600 | 600 | 600 | 600 |
+| ordnungsbehördliche Maßnahmen | Anzahl | 6 | 10 | 10 | 10 | 10 | 10 |
+| Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope | Anzahl | 204 | 400 | 400 | 400 | 400 | 400 |
+| praktische Naturschutzmaßnahme n | Anzahl | 68 | 30 | 30 | 30 | 30 | 30 |
+| Verordnungen (GLB, LSG usw.) | Anzahl | 1 | 1 | 0 | 1 | 0 | 1 |
+| Kontrollen | Anzahl | 156 | 200 | 250 | 250 | 250 | 250 |
+| Ordnungswidrigkeiten | Anzahl | 46 | 100 | 100 | 100 | 100 | 100 |
+| sonstige Verwaltungsverfahren | Anzahl | 548 | 1000 | 1000 | 1000 | 1000 | 1000 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 673, Produkt)_
 
   > private und juristische Personen, Behörden, Planungsträger, Vorhabenträger, Planungsbüros
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 586, Produkt)_
 
   > private und juristische Personen, Behörden, Planungsträger, Vorhabenträger, Planungsbüros
 
@@ -6022,7 +6891,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 55511 Land- und Forstwirtschaft
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -6039,7 +6908,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Erteilung/Versagung von Genehmigungen nach dem Waldgesetz/Feld-und Forstordnungsgesetz
   > -Beratung von Waldbesitzern
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
 
   > - Umsetzung des Forstschutzes
   > - Ausübung der Forstaufsicht
@@ -6069,7 +6938,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > private und juristische Personen, Behörden, Vorhabens- und Planungsträger, Planungsbüros
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
 
   > - Umsetzung des Forstschutzes
   > - Ausübung der Forstaufsicht
@@ -6082,7 +6951,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Erteilung/Versagung von Genehmigungen nach dem Landeswaldgesetz
   > - Beratung von Waldbesitzern
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
 
   > private und juristische Personen, Behörden, Vorhabens- und Planungsträger, Planungsbüros
 
@@ -6126,7 +6995,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Verordnungen, Erlasse, Richtlinien und Anordnungen, Gesetz über die öffentliche Sicherheit und Ordnung LSA, Gebührenordnung
   > des Landkreises sowie Allgemeine Gebührenordnung des Landes Sachsen-Anhalt
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
 
   > Landes- und Bundeswaldgesetz, Privatwaldverordnung, Waldverzeichnisverordnung, Waldbrandschutzverordnung und -erlass,
   > Forstvermehrungsgutgesetz, Merkblätter Forst i.V.m. Leitlinie Wald, Umweltverträglichkeitsprüfungsgesetz LSA, Fauna-FloraHabitat-Richtlinie, Nachbarschaftsrechtsgesetz, Landes- und Bundesnaturschutzgesetz und sich aus diesen Vorschriften ergebene
@@ -6140,7 +7009,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Verordnungen, Erlasse, Richtlinien und Anordnungen, Gesetz über die öffentliche Sicherheit und Ordnung LSA, Gebührenordnung
   > des Landkreises sowie Allgemeine Gebührenordnung des Landes Sachsen-Anhalt
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
 
   > Landes- und Bundeswaldgesetz, Privatwaldverordnung, Waldverzeichnisverordnung, Waldbrandschutzverordnung und -erlass,
   > Forstvermehrungsgutgesetz, Merkblätter Forst i.V.m. Leitlinie Wald, Umweltverträglichkeitsprüfungsgesetz LSA, Fauna-Flora-
@@ -6170,7 +7039,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgaben im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
 
   > 100 % Pflichtaufgaben im übertragenen Wirkungskreis
 
@@ -6178,7 +7047,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgaben im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
 
   > 100 % Pflichtaufgaben im übertragenen Wirkungskreis
 
@@ -6212,7 +7081,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > sonstige
   > Anzahl 62 - 70 70 70 70 Verwaltungsverfahren
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
 
   > - Erhaltung, Mehrung und Sicherung der nachhaltigen ordnungsgemäßen Bewirtschaftung des Waldes
   > - Förderung der Forstwirtschaft
@@ -6226,7 +7095,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Ausgleich zwischen den Interessen der Allgemeinheit und den Belangen der Waldbesitzer
   > - Maßnahmen der Vorbeugung, Früherkennung, Bekämpfung und Minderung von Schäden am Wald
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
 
   > - Erhaltung, Mehrung und Sicherung der nachhaltigen ordnungsgemäßen Bewirtschaftung des Waldes
   > - Förderung der Forstwirtschaft
@@ -6249,7 +7118,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6264,29 +7133,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > sonstige
   > Verwaltungsverfahren Anzahl 71 71 71 71 71 71
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 714, Produkt)_
-
-  > Grundzahlen              Einheit                 Plan 2022    Plan 2023     Plan 2024    Plan 2025    Plan 2026
-  >                                      2021
-  > Bescheide nach
-  > Landeswaldgesetz         Anzahl             10           10            10           10           10            10
-  > Sachsen-Anhalt
-  > Ordnungswidrigkeiten     Anzahl             20           25            25           25           25            25
-  > fachtechnische
-  >                          Anzahl             38           35            35           35           35            35
-  > Stellungnahmen
-  > Kontrollen               Anzahl             40           35            35           35           35            35
-  > sonstige
-  >                          Anzahl             36           50            50           50           50            50
-  > Verwaltungsverfahren
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 676, Produkt)_
 
   > Amtsleiterin Frau Faulstich 0,900 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
 
   > Amtsleiterin Frau Faulstich 0,900 VbE
 
@@ -6294,11 +7147,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 0,900 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
 
   > 0,900 VbE
 
@@ -6310,6 +7163,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 0,900 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 756, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Koch 0,900 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 751, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
@@ -6318,13 +7176,70 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 0,900 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bescheide nach Landeswaldgesetz Sachsen-Anhalt | Anzahl | 14 | 14 | 14 | 14 | 14 | 14 |
+| Ordnungswidrigkeiten | Anzahl | 16 | 16 | 16 | 16 | 16 | 16 |
+| fachtechnische Stellungnahmen | Anzahl | 38 | 38 | 38 | 38 | 38 | 38 |
+| Kontrollen | Anzahl | 44 | 44 | 44 | 44 | 44 | 44 |
+| sonstige Verwaltungsverfahren | Anzahl | 71 | 71 | 71 | 71 | 71 | 71 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 714, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bescheide nach Landeswaldgesetz Sachsen-Anhalt | Anzahl | 10 | 10 | 10 | 10 | 10 | 10 |
+| Ordnungswidrigkeiten | Anzahl | 20 | 25 | 25 | 25 | 25 | 25 |
+| fachtechnische Stellungnahmen | Anzahl | 38 | 35 | 35 | 35 | 35 | 35 |
+| Kontrollen | Anzahl | 40 | 35 | 35 | 35 | 35 | 35 |
+| sonstige Verwaltungsverfahren | Anzahl | 36 | 50 | 50 | 50 | 50 | 50 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 760, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bescheide nach Landeswaldgesetz Sachsen-Anhalt | Anzahl | 5 | 8 | 8 | 8 | 8 | 8 |
+| Ordnungswidrigkeiten | Anzahl | 3 | 10 | 10 | 10 | 10 | 10 |
+| fachtechnische Stellungnahmen | Anzahl | 67 | 60 | 60 | 60 | 60 | 60 |
+| Kontrollen | Anzahl | 25 | 30 | 30 | 30 | 30 | 30 |
+| sonstige Verwaltungsverfahren | Anzahl | 21 | 35 | 35 | 35 | 35 | 35 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 756, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bescheide nach Landeswaldgesetz Sachsen-Anhalt | Anzahl | 0 | 5 | 5 | 5 | 5 | 5 |
+| Ordnungswidrigkeiten | Anzahl | 20 | 15 | 15 | 15 | 15 | 15 |
+| fachtechnische Stellungnahmen | Anzahl | 47 | 60 | 60 | 60 | 60 | 60 |
+| Kontrollen | Anzahl | 22 | 30 | 30 | 30 | 30 | 30 |
+| sonstige Verwaltungsverfahren | Anzahl | 23 | 35 | 35 | 35 | 35 | 35 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 751, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bescheide nach Landeswaldgesetz Sachsen-Anhalt | Anzahl | 4 | 5 | 5 | 5 | 5 | 5 |
+| Ordnungswidrigkeiten | Anzahl | 25 | 15 | 15 | 15 | 15 | 15 |
+| fachtechnische Stellungnahmen | Anzahl | 50 | 60 | 60 | 60 | 60 | 60 |
+| Kontrollen | Anzahl | 24 | 30 | 30 | 30 | 30 | 30 |
+| sonstige Verwaltungsverfahren | Anzahl | 49 | 35 | 35 | 35 | 35 | 35 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 676, Produkt)_
 
   > private und juristische Personen, Behörden, Vorhabens-und Planungsträger, Planungsbüros
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 589, Produkt)_
 
   > private und juristische Personen, Behörden, Vorhabens- und Planungsträger, Planungsbüros
 
@@ -6338,7 +7253,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 56141 Immissionsschutz
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -6349,7 +7264,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Bearbeitung von Fördermittelanträgen von Bürgern und Unternehmen (Mittel der Gemeinschaftsaufgabe)
   > -Erteilung von Bescheinigungen für Biogasanlagen nach Energieeinsparungsgesetz (EEG)
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
 
   > - Immissionsschutzrechtliche Genehmigungen, Stellungnahmen, Prüfungen, Kontrollen und Überwachungen
   > - Beschwerdebearbeitung zu Luft, Lärm und Gerüchen
@@ -6368,14 +7283,14 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Anlagenbetreiber und sonstige natürliche oder juristische Personen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
 
   > - Immissionsschutzrechtliche Genehmigungen, Stellungnahmen, Prüfungen, Kontrollen und Überwachungen
   > - Beschwerdebearbeitung zu Luft, Lärm und Gerüchen
   > - Bearbeitung von Fördermittelanträgen von Bürgern und Unternehmen (Mittel der Gemeinschaftsaufgabe)
   > - Erteilung von Bescheinigungen für Biogasanlagen nach Energieeinsparungsgesetz (EEG)
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
 
   > Anlagenbetreiber und sonstige natürliche oder juristische Personen
 
@@ -6405,7 +7320,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > verordnung, Gaststättengesetz, Gewerbeordnung, Technische Anleitung zum Schutz vor Lärm und zur Reinhaltung der Luft,
   > Energieeinsparungsgesetz
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
 
   > Bundes-Immissionsschutzgesetz und seine Verordnungen, Chemikaliengesetz, Gesetz über die Umweltverträglichkeit, Gefahrstoffverordnung, Gaststättengesetz, Gewerbeordnung, Technische Anleitung zum Schutz vor Lärm und zur Reinhaltung der Luft,
   > Energieeinsparungsgesetz
@@ -6415,7 +7330,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Bundes-Immissionsschutzgesetz und seine Verordnungen, Chemikaliengesetz, Gesetz über die Umweltverträglichkeit, Gefahrstoffverordnung, Gaststättengesetz, Gewerbeordnung, Technische Anleitung zum Schutz vor Lärm und zur Reinhaltung der Luft,
   > Energieeinsparungsgesetz
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
 
   > Bundes-Immissionsschutzgesetz und seine Verordnungen, Chemikaliengesetz, Gesetz über die Umweltverträglichkeit,
   > Gefahrstoffverordnung, Gaststättengesetz, Gewerbeordnung, Technische Anleitung zum Schutz vor Lärm und zur Reinhaltung der
@@ -6439,7 +7354,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6447,7 +7362,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6492,7 +7407,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > OWI Anzahl 5 5 5 5 5 5
   > Sonstige StellungnahmenAnzahl 73 73 73 73 73 73
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
 
   > Einhaltung der Immissionsrichtwerte
   > Herstellung eines gesetzeskonformen Zustandes von Anlagen bei Verstößen
@@ -6568,7 +7483,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   >
   > 2
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
 
   > Einhaltung der Immissionsrichtwerte
   > Herstellung eines gesetzeskonformen Zustandes von Anlagen bei Verstößen
@@ -6585,7 +7500,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6615,44 +7530,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Sonstige
   > Stellungnahmen Anzahl 141 141 141 141 141 141
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 717, Produkt)_
-
-  > Grundzahlen              Einheit                Plan 2022     Plan 2023   Plan 2024   Plan 2025   Plan 2026
-  >                                       2021
-  > Genehmigungsbedürftige
-  >                        Anzahl         416           416             416     425         425          425
-  > Anlagen
-  > Genehmigungen nach
-  > BlmSchG                Anzahl           6            6               6       8           8            8
-  > Anzeigen nach § 15
-  > BImschG                  Anzahl        20           20              20       20          20           20
-  > Wesentliche Änderungen
-  >                        Anzahl           0            0               0       2           2            2
-  > nach § 16 BImSchG
-  > Anordnungen nach         Anzahl         1            1               1       2           2            2
-  > BImSchG
-  > Anlagenüberwachung
-  >                          Anzahl        65           65              65      128         128          128
-  > nach § 52 BImSchG
-  > Vorgänge nach VO zum
-  > BImSchG,                 Anzahl        19           19              19       48          48           48
-  > Chemikalienrecht
-  > Fachtechnische
-  >                          Anzahl       1581         1581         1581        1560        1560        1560
-  > Stellungnahmen
-  > Kontrollen               Anzahl        22           22              22       10          10           10
-  > OWI                      Anzahl         0            0               0       5           5            5
-  > Sonstige
-  >                          Anzahl       177           177             177     302         302          302
-  > Stellungnahmen
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 679, Produkt)_
 
   > Amtsleiterin Frau Faulstich 9,600 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
 
   > Amtsleiterin Frau Faulstich 9,600 VbE
 
@@ -6660,11 +7544,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 9,650 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
 
   > 10,700 VbE
 
@@ -6676,6 +7560,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 10,950 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 759, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Koch 10,950 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 754, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
@@ -6684,13 +7573,111 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 10,950 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Genehmigungsbedürftige Anlagen | Anzahl | 416 | 416 | 416 | 416 | 416 | 416 |
+| Genehmigungen nach BlmSchG | Anzahl | 0 |  |  |  |  |  |
+|  |  | 00000 |  |  |  |  |  |
+| Anzeigen nach | § | 15 |  |  |  |  |  |
+| BImschG | Anzahl | 20 | 20 | 20 | 20 | 20 | 20 |
+| Wesentliche Änderungen nach § 16 BImSchG | Anzahl | 2 |  |  |  |  |  |
+|  |  | 22222 |  |  |  |  |  |
+| Anordnungen nach BImSchG | Anzahl | 18 | 18 | 18 | 18 | 18 | 18 |
+| Anlagenüberwachung nach § 52 BImSchG | Anzahl | 128 | 128 | 128 | 128 | 128 | 128 |
+| Vorgänge nach VO zum BImSchG, Chemikalienrecht | Anzahl | 19 | 19 | 19 | 19 | 19 | 19 |
+| Fachtechnische Stellungnahmen | Anzahl | 1341 | 1341 | 1341 | 1341 | 1341 | 1341 |
+| Kontrollen | Anzahl | 60 | 60 | 60 | 60 | 60 | 60 |
+| OWI | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| Sonstige Stellungnahmen | Anzahl | 141 | 141 | 141 | 141 | 141 | 141 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 717, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+|  |  | 2021 |  |  |  |  |  |
+| Genehmigungsbedürftige |  |  |  |  |  |  |  |
+|  | Anzahl | 416 | 416 | 416 | 425 | 425 | 425 |
+| Anlagen |  |  |  |  |  |  |  |
+| Genehmigungen nach |  |  |  |  |  |  |  |
+| BlmSchG | Anzahl | 6 | 6 | 6 | 8 | 8 | 8 |
+| Anzeigen nach § 15 |  |  |  |  |  |  |  |
+| BImschG | Anzahl | 20 | 20 | 20 | 20 | 20 | 20 |
+| Wesentliche Änderungen |  |  |  |  |  |  |  |
+|  | Anzahl | 0 | 0 | 0 | 2 | 2 | 2 |
+| 1202.80.52 nach § 16 BImSchG |  |  |  |  |  |  |  |
+| Anordnungen nach | Anzahl | 1 | 1 | 1 | 2 | 2 | 2 |
+| mov BImSchG |  |  |  |  |  |  |  |
+| Anlagenüberwachung |  |  |  |  |  |  |  |
+| )5D6714327CDE067467( | Anzahl | 65 | 65 | 65 | 128 | 128 | 128 |
+| nach § 52 BImSchG |  |  |  |  |  |  |  |
+| Vorgänge nach VO zum |  |  |  |  |  |  |  |
+| BImSchG, | Anzahl | 19 | 19 | 19 | 48 | 48 | 48 |
+| Chemikalienrecht |  |  |  |  |  |  |  |
+| Fachtechnische |  |  |  |  |  |  |  |
+|  | Anzahl | 1581 | 1581 | 1581 | 1560 | 1560 | 1560 |
+| Stellungnahmen |  |  |  |  |  |  |  |
+| Kontrollen | Anzahl | 22 | 22 | 22 | 10 | 10 | 10 |
+| OWI | Anzahl | 0 | 0 | 0 | 5 | 5 | 5 |
+| Sonstige |  |  |  |  |  |  |  |
+|  | Anzahl | 177 | 177 | 177 | 302 | 302 | 302 |
+| Stellungnahmen |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 763, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Genehmigungsbedürftige Anlagen | Anzahl | 462 | 462 | 467 | 467 | 467 | 467 |
+| Genehmigungen nach BlmSchG | Anzahl | 6 | 6 | 6 | 6 | 6 | 6 |
+| Anzeigen nach § 15 BImschG | Anzahl | 26 | 20 | 20 | 20 | 20 | 20 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 759, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Genehmigungsbedürftige Anlagen | Anzahl | 464 | 467 | 467 | 467 | 467 | 467 |
+| Genehmigungen nach BlmSchG | Anzahl | 6 | 6 | 6 | 6 | 6 | 6 |
+| Anzeigen nach § 15 BImschG | Anzahl | 39 | 20 | 20 | 20 | 20 | 20 |
+| Wesentliche Änderungen nach § 16 BImSchG | Anzahl | 2 | 2 | 2 | 2 | 2 | 2 |
+| Anordnungen nach BImSchG | Anzahl | 9 | 2 | 2 | 2 | 2 | 2 |
+| Anlagenüberwachung nach § 52 BImSchG | Anzahl | 81 | 81 | 81 | 81 | 81 | 81 |
+| Vorgänge nach VO zum BImSchG, Chemikalienrecht | Anzahl | 93 | 93 | 45 | 93 | 93 | 93 |
+| Fachtechnische Stellungnahmen | Anzahl | 1027 | 1027 | 1027 | 1027 | 1027 | 1027 |
+| Kontrollen | Anzahl | 49 | 49 | 49 | 49 | 49 | 49 |
+| OWI | Anzahl | 4 | 4 | 4 | 4 | 4 | 4 |
+| Sonstige Stellungnahmen | Anzahl | 339 | 339 | 339 | 339 | 339 | 339 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 754, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Genehmigungsbedürftige Anlagen | Anzahl | 458 | 458 | 458 | 458 | 458 | 458 |
+| Genehmigungen nach BlmSchG | Anzahl | 7 | 7 | 7 | 7 | 7 | 7 |
+| Anzeigen nach § 15 BImschG | Anzahl | 19 | 19 | 19 | 19 | 19 | 19 |
+| Wesentliche Änderungen nach § 16 BImSchG | Anzahl | 1 | 1 | 1 | 1 | 1 | 1 |
+| Anordnungen nach BImSchG | Anzahl | 3 | 3 | 3 | 3 | 3 | 3 |
+| Anlagenüberwachung nach § 52 BImSchG | Anzahl | 65 | 65 | 65 | 65 | 65 | 65 |
+| Vorgänge nach VO zum BImSchG, Chemikalienrecht | Anzahl | 44 | 44 | 44 | 44 | 44 | 44 |
+| Fachtechnische Stellungnahmen | Anzahl | 1119 | 1119 | 1119 | 1119 | 1119 | 1119 |
+| Kontrollen | Anzahl | 61 | 61 | 61 | 61 | 61 | 61 |
+| OWI | Anzahl | 3 | 3 | 3 | 3 | 3 | 3 |
+| Sonstige Stellungnahmen | Anzahl | 181 | 181 | 181 | 181 | 181 | 181 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 679, Produkt)_
 
   > Anlagenbetreiber und sonstige natürliche oder juristische Personen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 592, Produkt)_
 
   > Anlagenbetreiber und sonstige natürliche oder juristische Personen
 
@@ -6704,7 +7691,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 56151 Altlastbedingte Gefahren, Bodenschutz und Abfall
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -6720,7 +7707,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Überwachung von Umweltstandards in landwirtschaftlichen Betrieben (Cross Compliance)
   > -Katasterführung über Sekundärrohstoffdüngerausbringung und Prüfung von Düngebilanzen (inkl. Klärschlamm)
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
 
   > - Führen von Verfahren zu Genehmigungsanträgen nach Abfallrecht sowie Erstellung von abfall- und bodenschutzrechtlichen
   >  Stellungnahmen und Vorgängen anderer verfahrensführender Behörden
@@ -6747,7 +7734,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Einwohner, Gewerbe, Handel, Industrie, Abfallerzeuger, Abfallbesitzer, Anlagenbetreiber, Grundstückseigentümer
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
 
   > - Führen von Verfahren zu Genehmigungsanträgen nach Abfallrecht sowie Erstellung von abfall- und bodenschutzrechtlichen
   > Stellungnahmen und Vorgängen anderer verfahrensführender Behörden
@@ -6759,7 +7746,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Überwachung von Umweltstandards in landwirtschaftlichen Betrieben
   > - Katasterführung über Sekundärrohstoffdüngerausbringung und Prüfung von Düngebilanzen (inkl. Klärschlamm)
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
 
   > Einwohner, Gewerbe, Handel, Industrie, Abfallerzeuger, Abfallbesitzer, Anlagenbetreiber, Grundstückseigentümer
 
@@ -6799,7 +7786,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Bodenschutz-Ausführungsgesetz des Landes Sachsen-Anhalt, Abfallgesetz des Landes Sachsen-Anhalt, Sicherheits-und
   > Ordnungsgesetz des Landes Sachsen-Anhalt, Düngegesetz und darauf aufbauende Verordnungen
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
 
   > Kreislaufwirtschaftsgesetz (KrWG) und deren Verordnungen, Bundes-Bodenschutzgesetz (BBodSchG) und deren Verordnungen,
   > Bodenschutz-Ausführungsgesetz des Landes Sachsen-Anhalt, Abfallgesetz des Landes Sachsen-Anhalt, Sicherheits- und
@@ -6811,7 +7798,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Bodenschutz-Ausführungsgesetz des Landes Sachsen-Anhalt, Abfallgesetz des Landes Sachsen-Anhalt, Sicherheits- und
   > Ordnungsgesetz des Landes Sachsen-Anhalt, Düngegesetz und darauf aufbauende Verordnungen
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
 
   > Kreislaufwirtschaftsgesetz (KrWG) und deren Verordnungen, Bundes-Bodenschutzgesetz (BBodSchG) und deren Verordnungen,
   > Bodenschutz-Ausführungsgesetz des Landes Sachsen-Anhalt, Abfallgesetz des Landes Sachsen-Anhalt, Sicherheits- und
@@ -6835,7 +7822,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6843,7 +7830,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6898,7 +7885,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Zusammenhang mit Anzahl 649 600 600 600 600 600
   > Abfallablagerungen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
 
   > - Vermeidung und Verringerung von Abfällen zur Förderung der Kreislaufwirtschaft
   > - Aufrechterhaltung bzw. Wiederherstellung der natürlichen Bodenfunktionen
@@ -6912,7 +7899,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Abwendung von Gefahren für Mensch, Boden, Wasser und Luft durch Sicherung/ Sanierung von Altlastflächen
   > - Sicherung der ordnungsgemäßen landwirtschaftlichen Bodennutzung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
 
   > - Vermeidung und Verringerung von Abfällen zur Förderung der Kreislaufwirtschaft
   > - Aufrechterhaltung bzw. Wiederherstellung der natürlichen Bodenfunktionen
@@ -6935,7 +7922,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6967,44 +7954,6 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Abfallablagerungen
   > Anzahl 647 600 600 600 600 600
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 720, Produkt)_
-
-  > Grundzahlen                     Einheit              Plan 2022   Plan 2023   Plan 2024   Plan 2025   Plan 2026
-  >                                             2021
-  > Überwachung von
-  > Anlagen/Genehmigungen
-  > n.
-  >                                 Anzahl      409        400         400         400         400         400
-  > Kreislaufwirtschafts-/Abfallg
-  > esetz/Bundesbodenschutzg
-  > esetz
-  > Erteilung von Erlaubnissen
-  >                                 Anzahl      23          30          30          30          30          30
-  > und Anzeigen
-  > Auskünfte aus der Datei
-  > schädlicher
-  >                                 Anzahl      306        300         300         300         300         300
-  > Bodenveränderungen und
-  > Altlasten (DSBA)
-  > Bearbeitung von
-  > schädlichen
-  >                                 Anzahl      83         100         100         100         100         100
-  > Bodenveränderungen nach
-  > dem BBodSchG
-  > Stellungnahmen an das
-  > Bauordnungsamt,
-  >                                 Anzahl     1388        1300        1300        1300        1300        1300
-  > Schreiben an Dritte nach
-  > Antragstellung
-  > Anzeigen nach der
-  > Klärschlammverordnung,
-  >                                 Anzahl      76          70          70          70          70          70
-  > Düngeverordnung, Cross
-  > Compliance
-  > Anordnungen im
-  > Zusammenhang mit                Anzahl      537        600         600         600         600         600
-  > Abfallablagerungen
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 682, Produkt)_
@@ -7012,7 +7961,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Faulstich 11,250 VbE
   > davon: 1,000 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
 
   > Amtsleiterin Frau Faulstich 11,650 VbE
   > davon: 1,000 VbE ATZ-Arbeitsphase
@@ -7021,11 +7970,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 12,025 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
 
   > 11,375 VbE
 
@@ -7037,6 +7986,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 12,125 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 762, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Dr. Koch 12,125 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 757, Produkt)_
 
   > Amtsleiter Herr Dr. Koch
@@ -7045,13 +7999,80 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 12,125 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Überwachung von Anlagen/Genehmigungen n. | Kreislaufwirtschafts-/Abfallgesetz/BundesbodenschutzgesetzAnzahl | 509 | 500 | 500 | 500 | 500 | 500 |
+| Erteilung von Erlaubnissen und Anzeigen | Anzahl | 34 | 40 | 40 | 40 | 40 | 40 |
+| Auskünfte aus der Datei schädlicher Bodenveränderungen und Altlasten (DSBA) | Anzahl | 259 | 260 | 260 | 260 | 260 | 260 |
+| Bearbeitung von schädlichen Bodenveränderungen nach dem BBodSchG | Anzahl | 196 | 160 | 160 | 160 | 160 | 160 |
+| Stellungnahmen an das Bauordnungsamt, Schreiben an Dritte nach Antragstellung | Anzal | 1.252 | 1.200 | 1.200 | 1.200 | 1.200 | 1.200 |
+| Anzeigen nach der Klärschlammverordnung, Düngeverordnung, Cross Compliance | Anzahl | 62 | 70 | 70 | 70 | 70 | 70 |
+| Anordnungen im Zusammenhang mit Abfallablagerungen | Anzahl | 647 | 600 | 600 | 600 | 600 | 600 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 720, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Überwachung von Anlagen/Genehmigungen n. Kreislaufwirtschafts-/Abfallg esetz/Bundesbodenschutzg esetz | Anzahl | 409 | 400 | 400 | 400 | 400 | 400 |
+| Erteilung von Erlaubnissen und Anzeigen | Anzahl | 23 | 30 | 30 | 30 | 30 | 30 |
+| Auskünfte aus der Datei schädlicher Bodenveränderungen und Altlasten (DSBA) | Anzahl | 306 | 300 | 300 | 300 | 300 | 300 |
+| Bearbeitung von schädlichen Bodenveränderungen nach dem BBodSchG | Anzahl | 83 | 100 | 100 | 100 | 100 | 100 |
+| Stellungnahmen an das Bauordnungsamt, Schreiben an Dritte nach Antragstellung | Anzahl | 1388 | 1300 | 1300 | 1300 | 1300 | 1300 |
+| Anzeigen nach der Klärschlammverordnung, Düngeverordnung, Cross Compliance | Anzahl | 76 | 70 | 70 | 70 | 70 | 70 |
+| Anordnungen im Zusammenhang mit Abfallablagerungen | Anzahl | 537 | 600 | 600 | 600 | 600 | 600 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 766, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Überwachung von Anlagen/Genehmigungen n. Kreislaufwirtschafts-/Abfallg esetz/Bundesbodenschutzg esetz | Anzahl | 372 | 400 | 400 | 400 | 400 | 400 |
+| Erteilung von Erlaubnissen und Anzeigen | Anzahl | 17 | 20 | 20 | 20 | 20 | 20 |
+| Auskünfte aus der Datei schädlicher Bodenveränderungen und Altlasten (DSBA) | Anzahl | 281 | 300 | 300 | 300 | 300 | 300 |
+| Bearbeitung von schädlichen Bodenveränderungen nach dem BBodSchG | Anzahl | 93 | 100 | 100 | 100 | 100 | 100 |
+| Stellungnahmen an das Bauordnungsamt, Schreiben an Dritte nach Antragstellung | Anzahl | 1078 | 1100 | 1100 | 1100 | 1100 | 1100 |
+| Anzeigen nach der Klärschlammverordnung, Düngeverordnung, Cross Compliance | Anzahl | 161 | 160 | 160 | 160 | 160 | 160 |
+| Anordnungen im Zusammenhang mit Abfallablagerungen | Anzahl | 899 | 900 | 900 | 900 | 900 | 900 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 762, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Überwachung von Anlagen/Genehmigunge n n. Kreislaufwirtschafts-/Abf allgesetz/Bundesbodens chutzgesetz | Anzahl | 343 | 350 | 350 | 350 | 350 | 350 |
+| Erteilung von Erlaubnissen und Anzeigen | Anzahl | 53 | 40 | 40 | 40 | 40 | 40 |
+| Auskünfte aus der Datei schädlicher Bodenveränderungen und Altlasten (DSBA) | Anzahl | 276 | 280 | 280 | 280 | 280 | 280 |
+| Bearbeitung von schädlichen Bodenveränderungen nach dem BBodSchG | Anzahl | 82 | 100 | 100 | 100 | 100 | 100 |
+| Stellungnahmen an das Bauordnungsamt, Schreiben an Dritte nach Antragstellung | Anzahl | 925 | 1000 | 1000 | 1000 | 1000 | 1000 |
+| Anzeigen nach der Klärschlammverordnung , Düngeverordnung, Cross Compliance | Anzahl | 276 | 270 | 270 | 270 | 270 | 270 |
+| Anordnungen im Zusammenhang mit Abfallablagerungen | Anzahl | 720 | 700 | 700 | 700 | 700 | 700 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 757, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Überwachung von Anlagen/Genehmigunge n n. Kreislaufwirtschafts-/Abf allgesetz/Bundesbodens chutzgesetz | Anzahl | 342 | 350 | 350 | 350 | 350 | 350 |
+| Erteilung von Erlaubnissen und Anzeigen | Anzahl | 66 | 40 | 50 | 50 | 50 | 50 |
+| Auskünfte aus der Datei schädlicher Bodenveränderungen und Altlasten (DSBA) | Anzahl | 332 | 280 | 300 | 300 | 300 | 300 |
+| Bearbeitung von schädlichen Bodenveränderungen nach dem BBodSchG | Anzahl | 44 | 100 | 60 | 60 | 60 | 60 |
+| Stellungnahmen an das Bauordnungsamt, Schreiben an Dritte nach Antragstellung | Anzahl | 1209 | 1000 | 1200 | 1200 | 1200 | 1200 |
+| Anzeigen nach der Klärschlammverordnung , Düngeverordnung, Cross Compliance | Anzahl | 243 | 270 | 250 | 250 | 250 | 250 |
+| Anordnungen im Zusammenhang mit Abfallablagerungen | Anzahl | 884 | 700 | 800 | 800 | 800 | 800 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 682, Produkt)_
 
   > Einwohner, Gewerbe, Handel, Industrie, Abfallerzeuger, Abfallbesitzer, Anlagenbetreiber, Grundstückseigentümer
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 595, Produkt)_
 
   > Einwohner, Gewerbe, Handel, Industrie, Abfallerzeuger, Abfallbesitzer, Anlagenbetreiber, Grundstückseigentümer
 

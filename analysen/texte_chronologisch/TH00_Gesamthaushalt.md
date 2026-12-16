@@ -2,7 +2,7 @@
 
 Verwaltungstexte 2020–2027 wörtlich, zugeordnet nach Stand HH 2027 (Überleitung: `data/texte/ueberleitung_produkt_amt_budget.csv`). Keine Auswertung.
 
-Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025: 64 · 2026: 152 · 2027: 38
+Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025: 87 · 2026: 193 · 2027: 55
 
 ## Vorbericht und Gesamtebene
 
@@ -886,6 +886,2614 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > hängt allerdings entscheidend davon ab, ob der Landkreis in der Lage ist, seinen
   > Haushalt auszugleichen.
 
+- Gemeinden / Verbandsgemeinden Gebietsstand: 01.01.2014 im Landkreis Saalekreis _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 7, Vorbericht)_
+
+
+|  | Gemeinden / Verbandsgemeinden |  | Gebietsstand: | 01.01.2014 |  |
+|---|---|---|---|---|---|
+|  | im Landkreis Saalekreis |  |  |  |  |
+| Körperschaft |  | Mitgliedsgemeinden | Einwohner | Fläche | Dich |
+| EG | Stadt | Bad Dürrenberg | 11.643 | 36,15 | 322,0 |
+| EG | Goethestadt | Bad Lauchstädt | 8.783 | 85,37 | 102,8 |
+| EG | Stadt | Braunsbedra | 10.678 | 74,32 | 143,6 |
+| EG | Gemeinde | Kabelsketal | 8.828 | 51,00 | 173,1 |
+| EG | Stadt | Landsberg | 15.054 | 125,38 | 120,0 |
+| EG | Stadt | Leuna | 13.969 | 87,71 | 159,2 |
+| EG | Stadt | Merseburg | 34.080 | 53,76 | 633,9 |
+| EG | Stadt | Mücheln (Geiseltal) | 8.681 | 98,58 | 88,0 |
+| EG | Gemeinde | Petersberg | 9.504 | 102,68 | 92,5 |
+| EG | Stadt | Querfurt | 10.593 | 155,60 | 68,0 |
+| EG | Gemeinde | Salzatal | 11.425 | 109,38 | 104,4 |
+| EG | Gemeinde | Schkopau | 10.870 | 99,74 | 108,9 |
+| EG | Gemeinde | Teutschenthal | 12.850 | 90,63 | 141,7 |
+| EG | Stadt | Wettin-Löbejün | 9.828 | 127,11 | 77,3 |
+| VerbGem Weida-Land |  | Barnstädt | 995 | 18,22 | 54,6 |
+|  |  | Farnstädt | 1.504 | 27,13 | 55,4 |
+|  |  | Nemsdorf-Göhrendorf | 834 | 17,11 | 48,7 |
+|  |  | Obhausen | 2.240 | 37,34 | 59,9 |
+|  |  | Schraplau, Stadt | 1.073 | 7,06 | 151,9 |
+|  |  | Steigra | 1.150 | 29,65 | 38,7 |
+|  |  | Verband | 7.796 | 136,51 | 57,1 |
+| EG VerbGem Verbandsgemeinde | Einheitsgemeinde | Saalekreis | 184.582 Einwohner zum | 1.433,92 Fläche in qkm zum 31.12.2018 31.12.2018 | 128,7 |
+
+- Querbudget 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 10, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+| 99-1 Personal Erträge | 1.113.405,80 | 752.400 | 839.700 | 87.300 |
+| Aufwendungen | 53.426.468,82 | 54.162.000 | 55.505.400 | 1.343.400 |
+| Budget - Zuschuss/Überschuss | -52.313.063,02 | -53.409.600 | -54.665.700 | -1.256.100 |
+
+- Entwicklung des Eigenkapitals _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 21, Vorbericht)_
+
+
+|  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
+|---|---|---|---|---|---|---|
+| Eigenkapital | 71.785.283,59 | 80.653.923,59 | 78.214.615,08 | 83.441.349,86 | 86.332.505,34 | 93.213.345,23 |
+| Rücklage | 0 | 0 | 5.809.800,00 | 5.809.800,00 | 5.809.800,00 | 5.809.800,00 |
+| Sonderrücklage | 8.177.868,40 | 1.487.216,57 | 1.599.428,49 | 1.078.490,77 | 7.906.435,42 | 8.634.454,13 |
+| Jahresüberschuss | 7.583.559,23 | 9.150.617,37 | 6.253.622,39 | 5.226.734,78 | 2.891.154,48 | 6.888.376,30 |
+
+- II. Haushaltsjahr 2019 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 21, Vorbericht)_
+
+
+| Bilanzkennzahlen | Bilanz | Bilanz 2011 | Bilanz | Bilanz | Bilanz | Bilanz | Bilanz | Entwicklung |
+|---|---|---|---|---|---|---|---|---|
+|  | 2010 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2015/2016 |
+| Anlagenintensität | 81,97 | 79,42 | 81,72 | 82,93 | 82,28 | 80,22 | 80,72 | + 0,50 |
+| Eigenkapitalquote I | 57,16 | 58,14 | 62,42 | 63,99 | 66,07 | 67,24 | 68,77 | + 1,53 |
+| Eigenkapitalquote II | 27,62 | 27,86 | 29,88 | 29,73 | 31,40 | 31,41 | 33,23 | + 1,82 |
+| Fremdkapitalquote | 41,28 | 38,73 | 34,99 | 34,19 | 31,99 | 31,02 | 29,56 | - 1,46 |
+| Verschuldungsgrad | 72,22 | 66,62 | 56,05 | 53,43 | 48,05 | 45,75 | 42,99 | - 2,76 |
+| Deckungsgrad A | 69,74 | 73,21 | 76,39 | 77,16 | 80,91 | 84,52 | 85,20 | + 0,68 |
+| Liquidität 1. Grades | 63,49 | 88,80 | 78,43 | 64,43 | 70,39 | 92,65 | 98,83 | + 6,18 |
+| Liquidität 2. Grades | 103,16 | 109,38 | 105,23 | 90,62 | 112,93 | 139,78 | 159,26 | + 19,48 |
+| Liquidität 3. Grades | 114,06 | 120,08 | 114,34 | 99,62 | 123,45 | 150,72 | 161,06 | + 10,34 |
+
+- III. Haushaltsjahr 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 22, Vorbericht)_
+
+
+| Pos. | Inhalt | Erträge 2019 | Erträge 2020 | Differenz |
+|---|---|---|---|---|
+| 1 | Steuern und ähnliche Abgaben (Sonder- bedarfs-/Bundesergänzungszuweisungen, Umsetzung SGB II) | 9.400.000 | 6.800.000 | -2.600.000 |
+| 2 | Zuwendungen und allgemeine Umlagen | 266.734.600 | 267.644.200 | 909.600 |
+| 3 | Sonstige Transfererträge | 4.881.900 | 4.904.100 | 22.200 |
+| 4 | Öffentlich-rechtliche Leistungsentgelte | 16.628.600 | 17.096.900 | 468.300 |
+| 5 | Privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen | 49.382.100 | 49.978.900 | 596.800 |
+| 6 | Sonstige ordentliche Erträge | 6.200.600 | 6.913.400 | 712.800 |
+| 7 | Finanzerträge | 276.600 | 151.600 | -125.000 |
+| 8 | aktivierte Eigenleistungen, Bestandsverände- rungen | 0 | 0 | 0 |
+| 9 | Ordentliche Erträge | 353.504.400 | 353.489.100 | -15.300 |
+
+- III. Haushaltsjahr 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 23, Vorbericht)_
+
+
+| Pos. | Inhalt | Aufwendungen | Aufwendungen | Differenz |
+|---|---|---|---|---|
+|  |  | 2019 | 2020 |  |
+| 10 | Personalaufwendungen | 52.992.200 | 54.749.700 | 1.757.500 |
+| 11 | Versorgungsaufwendungen | 0 | 0 | 0 |
+| 12 | Aufwendungen für Sach- und Dienstleistungen | 36.894.200 | 34.501.100 | -2.393.100 |
+| 13 | Transferaufwendungen | 122.109.300 | 130.080.900 | 7.971.600 |
+| 14 | Sonstige ordentliche Aufwendungen | 130.350.900 | 127.322.200 | -3.028.700 |
+| 15 | Zinsen und sonstige Finanzaufwendungen | 536.700 | 470.000 | -66.700 |
+| 16 | Bilanzielle Abschreibungen | 10.621.100 | 10.993.600 | 372.500 |
+| 17 | Ordentliche Aufwendungen | 353.504.400 | 358.117.500 | 4.613.100 |
+
+- Mehrerträge von 4.733,5 TEUR zu erwarten. _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 24, Vorbericht)_
+
+
+| -EUR- | Festsetzung | Plan | Festsetzung | Plan |
+|---|---|---|---|---|
+|  | 2018 | 2019 | 2019 | 2020 |
+| Auftragskostenpauschale | 17.034.185 | 17.034.400 | 17.138.276 | 17.200.700 |
+| 1. FRG | 398.672 | 398.600 | 399.928 | 400.600 |
+| 2. FRG | 401.356 | 401.200 | 402.621 | 403.300 |
+| 2. FRG | 25.466 | 25.500 | 25.611 | 25.700 |
+| BEZ SGB II | 7.248.656 | 7.248.600 | 7.594.462 | 7.594.400 |
+| BEZ Hilfe zur Erziehung | 5.994.118 | 5.994.100 | 6.089.404 | 6.126.500 |
+| BEZ Schülerbeförderung | 1.981.604 | 2.005.400 | 2.005.360 | 2.015.200 |
+| BEZ Kreisstraßen | 2.615.513 | 2.621.300 | 2.621.341 | 2.621.300 |
+| Schlüsselzuweisungen | 6.740.422 | 3.224.900 | 3.020.127 | 7.299.800 |
+|  | 42.439.992 | 38.954.000 | 39.297.130 | 43.687.500 |
+| Investitionspauschale | 2.571.404 | 2.529.200 | 2.953.803 | 2.953.800 |
+
+- III. Haushaltsjahr 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 24, Vorbericht)_
+
+
+| Umlagegrundlagen | SKZ | SKZ | vorl. SKZ | Abweichung 2019 / 2020 |
+|---|---|---|---|---|
+|  | 2018 | 2019 | 2020 |  |
+| SKZ Grundsteuer A | 2.519.212 | 2.582.561 | 2.534.896 | -47.665 |
+| SKZ Grundsteuer B | 19.615.029 | 19.910.105 | 20.016.696 | 106.591 |
+| SKZ Gewerbesteuer | 108.326.598 | 119.654.289 | 109.089.117 | -10.565.172 |
+| Anteile der Einkommenssteuer | 51.781.288 | 55.279.204 | 58.563.663 | 3.284.459 |
+| Anteile an der Umsatzsteuer | 8.842.726 | 11.370.245 | 13.148.724 | 1.778.479 |
+| Schlüsselzuweisungen | 24.684.076 | 23.772.945 | 22.585.931 | -1.187.014 |
+|  | 215.768.929 | 232.569.349 | 225.939.027 | -6.630.322 |
+
+- III. Haushaltsjahr 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 25, Vorbericht)_
+
+
+| Städte und Gemeinden | Festsetzung KUL 2019 | 1. Orientierung KUL 2020 | Differenz |
+|---|---|---|---|
+| Bad Dürrenberg, Stadt | 3.886.433 | 3.710.959 | -175.474 |
+| Bad Lauchstädt, Goethestadt | 3.109.420 | 3.261.732 | 152.312 |
+| Barnstädt | 310.820 | 339.369 | 28.549 |
+| Braunsbedra, Stadt | 3.189.145 | 4.071.265 | 882.120 |
+| Farnstädt | 660.187 | 688.098 | 27.911 |
+| Kabelsketal | 5.041.741 | 4.999.580 | -42.161 |
+| Landsberg, Stadt | 8.652.522 | 8.318.857 | -333.665 |
+| Leuna, Stadt | 29.660.901 | 25.664.058 | -3.996.843 |
+| Wettin-Löbejün, Stadt | 3.405.732 | 3.549.500 | 143.768 |
+| Merseburg, Stadt | 14.241.369 | 15.052.824 | 811.455 |
+| Mücheln (Geiseltal), Stadt | 3.011.447 | 3.000.183 | -11.264 |
+| Nemsdorf-Göhrendorf | 278.100 | 319.905 | 41.805 |
+| Obhausen | 704.755 | 758.949 | 54.194 |
+| Petersberg | 3.554.193 | 3.006.153 | -548.040 |
+| Querfurt, Stadt | 3.466.351 | 3.756.015 | 289.664 |
+| Salzatal | 3.835.078 | 4.001.005 | 165.927 |
+| Schkopau | 7.554.434 | 6.397.775 | -1.156.659 |
+| Schraplau, Stadt | 415.100 | 412.259 | -2.841 |
+| Steigra | 341.831 | 529.494 | 187.663 |
+| Teutschenthal | 4.344.577 | 4.708.866 | 364.289 |
+| Festsetzung | 99.664.136 | 96.546.846 | -3.117.290 |
+
+- III. Haushaltsjahr 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 29, Vorbericht)_
+
+
+| Stellenart | 2020 | 2019 | 2018 | 2017 | Differenz |
+|---|---|---|---|---|---|
+|  |  |  |  |  | 2019 - 2020 |
+| Planstellen Beamte | 143,000 | 147,150 | 148,150 | 151,150 | -4,150 |
+| Planstellen Beamte Sondervermögen | 9,000 | 8,850 | 9,850 | 9,850 | 0,150 |
+| Planstellen Beschäftigte | 754,591 | 754,766 | 770,616 | 775,867 | -0,175 |
+| Planstellen Beschäftigte Sondervermögen | 0,000 | 0,000 | 1,000 | 1,000 | 0,000 |
+| Dauerstellen gesamt | 906,591 | 910,766 | 929,616 | 937,867 | -4,175 |
+| davon neue Stellen | 0,000 | 0,000 | 29,500 |  |  |
+| davon Stellenpool (Springerstellen) | 5,000 | 5,500 | 6,700 |  |  |
+| davon BEM-Stellen | 6,000 | 0,000 | 0,000 |  |  |
+| nachrichtlich: Abgänge Dauerstellen | -4,175 | -18,850 | -8,251 |  |  |
+| Ist-Besetzung der Soll-Stellen (30.06.) | 818,981 | 810,265 | 828,076 | 846,359 |  |
+| anteilige Besetzung | 90,34% | 88,97% | 89,08% | 90,24% |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 29, Vorbericht)_
+
+
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| VG Schloss Merseburg - 01 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. Werterhaltung |
+|  |  |  | 40,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | restaurat. Voruntersuchung, Bedarfsermittlung Sandsteinsanierung |
+|  |  |  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung öffentliches WC |
+|  |  |  | 0,0 | 0,0 | 0,0 | 16,0 | 0,0 | 0,0 | Reparatur Schlossanleuchtung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Erneuerung, Sanierung Zugangstüren |
+|  |  |  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | 43,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  |  |  | 0,0 | 2,0 | 2,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 11171-521100 gesamt | 145,0 | 52,0 | 52,0 | 76,0 | 50,0 | 93,0 |  |
+| 11171-521101 |  |  | 23,2 | 23,2 | 23,2 | 23,2 | 23,2 | 23,2 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102 | 11171-521102-01.0201 |  | 100,0 | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Fenster lt. Gutachten/Sanierung+Restaurierung Sandsteingewände |
+|  | 11171-521102-01.0301 |  | 200,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung innerer Schlosshof inkl. Entwässerung einschl. archäologische Untersuchungen-verschoben auf 2025/2026 |
+|  |  | 11171-521102 gesamt | 300,0 | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| VG Vorschloss - 02 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 21,0 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  |  |  | 6,0 | 0,0 | 0,0 | 9,5 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+|  |  | 11171-521100 gesamt | 27,0 | 15,0 | 15,0 | 24,5 | 15,3 | 15,0 |  |
+| 11171-521101 |  |  | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | Wartung baulicher Anlagen zzgl. Wartung Fettabscheider |
+| VG Amtsvorschloss - 03 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 5,0 | 5,0 | 5,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  |  |  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung und Umbau 1. OG Kommunalaufsicht Sanierung Sekundärsystem Heizung/Sanierung |
+|  |  |  | 13,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanitärräume/Wasser-Leitungsnetz - 380, T€ |
+|  |  |  | 0,0 | 30,0 | 0,0 | 30,0 | 0,0 | 0,0 | Sanierung Flächen unter Akaden |
+|  |  |  | 2,5 | 0,0 | 0,0 | 0,0 | 0,0 | 5,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  |  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 11171-521100 gesamt | 45,5 | 35,5 | 5,5 | 35,0 | 5,0 | 10,0 |  |
+
+- Stellenart _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 30, Vorbericht)_
+
+
+| Stellenart | 2020 | 2019 | 2018 | 2017 |
+|---|---|---|---|---|
+| befristete Stellen – haushaltsfinanziert | 26,100 | 27,500 | 10,600 | In den Haushaltsjahren vor 2018 wurden befristete Stellen und Dauerstellen im Haushaltsplan zusammengefasst. |
+| Projektstellen - (teil-)refinanziert | 16,800 | 19,800 | 17,800 |  |
+| nachrichtlich: Einarbeitungsstellen (inkl. ATZ) | 16,300 | 8,000 | 0,000 |  |
+| befristete Stellen / Projektstellen (ohne Einarbeitung) | 42,900 | 47,300 | 28,400 |  |
+
+- 11171-521101 – 2,1 – 2,1 – 2,1 – 2,1 – 2,1 – 2,1 – Wartung baulicher Anlagen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 30, Vorbericht)_
+
+  > ```
+  > 11171-521101                                2,1    2,1     2,1     2,1     2,1     2,1   Wartung baulicher Anlagen
+  > VG Domplatz 2 - 04
+  > 11171-521100                               24,5   24,5    24,5    24,5    24,5    24,5   Allg. WE
+  >                                             9,5    0,0     0,0     0,0     0,0    25,0   Planung/Prüfung der ortsfesten elektr. Anlage
+  >                                             0,0    0,0     0,0     0,0     0,5     0,0   Blitzschutzprüfung
+  >                     11171-521100 gesamt   34,0    24,5    24,5    24,5    25,0    49,5
+  > 11171-521101                                8,4     8,4     8,4     8,4     8,4     8,4 Wartung baulicher Anlagen
+  > 11171-521102
+  >         11171-521102-01.0204              200,0    0,0     0,0     0,0     0,0     0,0   Umbau Büroräume 2. OG
+  > VG Domstraße 4 - 05
+  > 11171-521100                                2,0    2,0     2,0    12,0    12,0    12,0   Allg. WE
+  >                                             0,0    0,0     0,0     0,0     0,0     0,0   Parkett Treppenhaus
+  >                                             0,0    8,0     8,0     0,0     0,0     0,0   Neuanstrich Fenster
+  >                                             0,0    5,5     5,5     0,0     0,0     0,0   Planung/Prüfung der ortsfesten elektr. Anlage
+  >                                             0,0    0,3     0,3     0,0     0,0     0,0   Blitzschutzprüfung
+  >                     11171-521100 gesamt    2,0    15,8    15,8    12,0    12,0    12,0
+  > 11171-521101                                3,8     3,8     3,8     7,0     7,0     7,0 Wartung baulicher Anlagen (Dachwartung)
+  >
+  > 11171-521102
+  >         11171-521102-01.0105              321,0    0,0     0,0     0,0     0,0     0,0   Umsetzung Brandschutzkonzept/Raumkonzept OA
+  > VG Oberaltenburg - 07
+  > 11171-521100                               20,0   20,0    20,0    10,0    10,0    10,0   Allg. WE
+  >                                             0,0   12,0    12,0     0,0     0,0     0,0   Austausch Rauchmelder
+  >                                             5,0    0,0     0,0     0,0     0,0    15,0   Planung/Prüfung der ortsfesten elektr. Anlage
+  >                                             0,0    0,3     0,3     0,0     0,0     0,0   Blitzschutzprüfung
+  >                     11171-521100 gesamt   25,0    32,3    32,3    10,0    10,0    25,0
+  > 11171-521101                               19,3   19,3    19,3    19,3    19,3    19,3 Wartung baulicher Anlagen (Dachwartung)
+  > 11171-521102                               10,0    0,0     0,0     0,0     0,0     0,0   Farbanstrich Fenster
+  > VG Kloster 4 - 08                          20,0   20,0    20,0    15,0    15,0    15,0   Allg. WE
+  > 11171-521100                                8,0    0,0     0,0     0,0     0,0     0,0   Durchbrüche Türen R.015a und R.016a
+  >                                            10,0    0,0     0,0     0,0    10,0     0,0   Erneuerung Fußbodenbeläge 5 Räume
+  >                                             0,0    7,3     7,3     0,0     0,0     0,0   Planung/Prüfung der ortsfesten elektr. Anlage
+  >                                             0,0    0,2     0,2     0,0     0,0     0,0   Blitzschutzprüfung
+  >                     11171-521100 gesamt   38,0    27,5    27,5    15,0    25,0    15,0
+  > 11171-521101                                9,8     9,8     9,8     9,8     9,8     9,8 Wartung baulicher Anlagen (Dachwartung)
+  >                                                                                                                                          30
+  > ```
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 31, Vorbericht)_
+
+
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| 11171-521102 |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | Sanierung Heizung u. Sanitär - nur möglich bei Leerstand (400,0T€) |
+|  | 11171-521102-01.0108 |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | eventuell hydraulischer Abgleich Heizung 2019 ausreichend - 20,0T€) |
+|  | 11171-521102-01.0208 |  | 20,0 | 80,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erweiterung Sanitäranlage für Damen 2. OG - verschoben auf 2024 |
+|  | 11171-521102-01.0308 |  | 0,0 | 0,0 | 0,0 | 0,0 | 150,0 | 0,0 | Außenanlagen |
+|  |  | 11171-521102 gesamt | 40,0 | 80,0 | 0,0 | 0,0 | 150,0 | 0,0 |  |
+| VG Amtshäuser StVA - 09 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  |  | 4,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 11171-521100 gesamt | 14,0 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 |  |
+| VG Blösien - 12 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  |  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | notwendige Arbeiten im Zuge der E-Revision |
+|  |  |  | 4,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Blitzschutzprüfung an verschiedenen Gebäuden in unterschiedlichen |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,7 | 2,5 | 0,0 | Zeiträumen |
+|  |  | 11171-521100 gesamt | 14,0 | 10,0 | 10,0 | 20,7 | 12,5 | 10,0 |  |
+| 11171-521101 |  |  | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | Wartung baulicher Anlagen |
+| VG Kirchplan Querfurt - 13 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 10,0 | 10,0 | 10,0 | 10,0 | 5,0 | 5,0 | Allg. WE |
+|  |  |  | 0,0 | 180,0 | 180,0 | 0,0 | 0,0 | 0,0 | Erweiterung Datentechnik inkl. baulicher Instandsetzung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 150,0 | 0,0 | 0,0 | Sanierung Sanitärinstallationen aufgrund akuter Wasserschäden |
+|  |  |  | 0,0 | 0,4 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 11171-521100 gesamt | 10,0 | 190,4 | 190,4 | 160,0 | 5,0 | 5,0 |  |
+| 11171-521101 |  |  | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Wartung baulicher Anlagen |
+| 11171-521102 | 11171-521102-01.0113 |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Schaffung von Büroräumen für Jugendamt, Neuanstrich Fenster |
+| VG Roßplatz Querfurt - 14 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Allg. WE |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 11171-521100 gesamt | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | 3,0 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 32, Vorbericht)_
+
+
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| Deponie Nemsdorf - 15 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 | 0,7 | Allg. WE / Blitzschutzprüfung |
+| Leerstehende Gebäude - 17 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 8,0 | 8,0 | 8,0 | 8,0 | 8,0 | 8,0 | Allg. WE |
+| sonst. Grundstücke - 18 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 10,0 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+| Hansering Halle - 19 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 | Allg. WE |
+| Museum Petersberg - 20 |  |  |  |  |  |  |  |  |  |
+| 11171-521101 |  |  | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | Wartung baulicher Anlagen |
+| Fritz-Haber-Str. 7a - 27 |  |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 15,0 | 15,0 | 15,0 | 15,8 | 15,0 | 15,0 | Allg. WE / Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 4,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 11171-521100 gesamt |  | 15,0 | 15,0 | 15,0 | 19,8 | 15,0 | 15,0 |  |
+| 11171-521101 |  |  | 11,3 | 11,3 | 11,3 | 13,0 | 13,0 | 13,0 | Wartung baulicher Anlagen (inkl. Dachwartung/Lüftung) |
+|  |  | Summe 521100 | 389,5 | 450,0 | 420,0 | 429,5 | 206,8 | 283,7 | Allgemeine Werterhaltung |
+|  |  | Summe 521101 | 90,1 | 88,5 | 88,5 | 93,4 | 93,4 | 93,4 | Wartung baulicher Anlagen |
+|  |  | Summe 521102 | 891,0 | 130,0 | 0,0 | 0,0 | 150,0 | 0,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+|  | Verwaltung gesamt |  | 1.370,6 | 668,5 | 508,5 | 522,9 | 450,2 | 377,1 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 33, Vorbericht)_
+
+
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| Museum Merseburg |  |  |  |  |  |  |  |  |  |
+| 25211-521100 |  |  | 19,0 | 19,0 | 19,0 | 19,0 | 19,0 | 19,0 | Allg. WE |
+|  |  |  | 6,0 | 0,0 | 0,0 | 0,0 | 0,0 | 13,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 25211-521100 gesamt | 25,0 | 19,0 | 19,0 | 19,5 | 19,0 | 32,0 |  |
+| 25211-521101 |  |  | 5,8 | 5,8 | 5,8 | 5,8 | 5,8 | 5,8 | Wartung baulicher Anlagen |
+| 25211-521102 | 25211-521102-01.0122 |  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | 50,0 | Sanierung Keller-Nordwand |
+|  | 25211-521102-01.0222 |  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | Fortführung Kellersanierung / Innenausbau Altan |
+|  | 25211-521102-01.0322 |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Lichtsteuerung, Dicker Heinrich Ausbau |
+|  | 25211-521102-01.0422 |  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ausbau Museumsräume nach restauratorischer Befunderfassung |
+|  | 25211-521102-01.0522 |  | 0,0 | 0,0 | 0,0 | 0,0 | 90,0 | 0,0 | Erneuerung EMA |
+|  |  | 25211-521102 gesamt | 70,0 | 30,0 | 0,0 | 0,0 | 90,0 | 50,0 |  |
+| Burganlage Querfurt |  |  |  |  |  |  |  |  |  |
+| 25212-521100 |  |  | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE (Umbau neues Büro Amtshaus DG, Kasse) |
+|  |  |  | 0,0 | 0,5 | 0,5 | 0,3 | 0,0 | 7,2 | Prüfung der ortsfesten elektrischen Anlagen |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 1,9 | 0,6 | Blitzschutzprüfung an verschiedenen Gebäuden |
+|  |  | 25212-521100 gesamt | 30,0 | 30,5 | 30,5 | 30,3 | 31,9 | 37,8 |  |
+| 25212-521101 |  |  | 20,0 | 13,8 | 13,8 | 13,8 | 14,0 | 14,0 | Wartung baulicher Anlagen |
+| 25212-521102 | 25212-521102-01.0223 |  | 20,0 | 32,5 | 32,5 | 40,0 | 0,0 | 60,0 | Restaurierung Tumba Burgkirche Sanierung Mauer am Dicken Heinrich /Notsicherung Nördliche |
+|  | 25212-521102-01.0323 |  | 0,0 | 0,0 | 0,0 | 196,0 | 0,0 | 0,0 | Zwinger wand (Teilbereich)/Sanierung Stützmauerpfeiler Westtor im Burggraben |
+|  | 25212-521102-01.0523 |  | 0,0 | 0,0 | 0,0 | 100,0 | 450,0 | 250,0 | Planung und Sanierung/Sicherung Burgmauer vom Südtor bis zur Westtoranlage - 1.050,0 T€ |
+|  | 25212-521102-01.0623 |  | 0,0 | 50,0 | 100,0 | 0,0 | 0,0 | 0 | Planung + Ausführung Notsicherungsmaßnahmen Südostrondell; Sanierung Südostrondell - 670,0 T€ - späterer Zeitpunkt |
+|  | 25212-521102-01.0723 |  | 0,0 | 45,0 | 45,0 | 0,0 | 0,0 | 0,0 | Planung/Ausführung Notsicherungsmaßn. Nordostrondell, Sanierung Nordostrondell - 810,0 T€ -späterer Zeitpunkt |
+|  | 25212-521102.01.0823 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 35,0 | Planung/Fassaden-/Dachsanierung Pariser Turm - 385,0 T€ Fußboden + ELT-Installation Museum Ausstellung für |
+|  | 25212-521102.01.0923 |  | 0,0 | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Frühgeschichte |
+|  | 25212-521102.01.1023 |  | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 | Schaffung 2. Burgtor am Südtor |
+|  |  | 25212-521102 gesamt | 20,0 | 127,5 | 177,5 | 426,0 | 450,0 | 345,0 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 34, Vorbericht)_
+
+
+| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Spalte 6 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|
+| Bauernmuseum |  |  |  |  |  |  |  |  |
+| 25213-521100 |  | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
+|  |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung weiteres Schleppdach für große Landmaschinen |
+|  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Fenster und Hoftor |
+|  |  | 0,0 | 6,0 | 6,0 | 6,0 | 0,0 | 0,0 | Erneuerung restliche Fenster Scheune |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,9 | Prüfung der ortsfesten elektrischen Anlage |
+| 25213-521100 gesamt |  | 37,0 | 13,0 | 13,0 | 13,0 | 7,0 | 7,9 |  |
+| 25213-521101 |  | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | Wartung baulicher Anlagen |
+|  | Summe 521100 | 92,0 | 62,5 | 62,5 | 62,8 | 57,9 | 77,7 | Allgemeine Werterhaltung |
+|  | Summe 521101 | 26,1 | 19,9 | 19,9 | 19,9 | 20,1 | 20,1 | Wartung baulicher Anlagen |
+|  | Summe 521102 | 90,0 | 157,5 | 177,5 | 426,0 | 540,0 | 395,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Kultureinrichtungen gesamt |  | 208,1 | 239,9 | 259,9 | 508,7 | 618,0 | 492,8 |  |
+
+- Entwicklung der Verschuldung _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 35, Vorbericht)_
+
+
+| -TEUR- | Ist 2013 +HER | Ist 2014 + HER | Ist 2015 + HER | Ist 2016 + HER | Ist 2017 | Ist 2018 + HER | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|---|---|---|---|
+| Verschuldung | 62.063,9 | 60.299,2 | 59.355,9 | 59.292,0 | 54.187,5 | 51.150,2 | 48.565,2 | 48.515,2 |
+| Einwohner | 187.690 | 186.510 | 186.431 | 185.951 | 185.494 | 184.582 | 182.458 | 180.970 |
+| EUR/EW | 330,6 | 323,3 | 318,4 | 318,8 | 292,1 | 277,11 | 266,17 | 268,08 |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 35, Vorbericht)_
+
+
+| SK "Quer-Bunt" Querfurt |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 21611-521100 |  |  | 25,0 | 13,3 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
+|  |  |  | 0,0 | 0,0 | 0,0 | 6,0 | 0,0 | 0,0 | Bodenbelagsarbeiten R109, Sekretariat |
+|  |  |  | 0,0 | 1,0 | 1,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 11,8 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21611-521100 gesamt | 25,0 | 14,3 | 14,3 | 19,3 | 25,1 | 13,3 |  |
+| 21611-521101 |  |  | 0,0 | 7,3 | 7,3 | 7,3 | 7,3 | 7,3 | Wartung baulicher Anlagen + EMA (600 €) |
+| 21611-521102.01.0228 |  |  | 10,0 | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Einbringen von Akustikdecken in den 2 neugeschaffenen Räumen |
+| SK "A. Holst" Mücheln |  |  |  |  |  |  |  |  |  |
+| 21612-521100 |  |  | 20,7 | 16,4 | 16,4 | 16,4 | 16,4 | 16,4 | Allg. WE |
+|  |  |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Haupteingangstür Ostseite erneuern |
+|  |  |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Renovierung R 218 |
+|  |  |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Verbesserung der Akustik div. Räume |
+|  |  |  | 0,0 | 8,0 | 8,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+|  |  | 21612-521100 gesamt | 35,7 | 24,4 | 24,4 | 16,4 | 16,7 | 16,4 |  |
+| 21612-521101 |  |  | 0,0 | 5,3 | 5,3 | 5,3 | 5,3 | 5,3 | Wartung baulicher Anlagen + EMA (200 €) |
+| SK "Saale-Elster-Auen" Schkopau |  |  |  |  |  |  |  |  |  |
+| 21613-521100 |  |  | 22,5 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE / Sicherheitsbeleuchtung, Lüftertausch |
+| 21613-521101 |  |  | 0,0 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| SK "Bertolt Brecht" Zöschen |  |  |  |  |  |  |  |  |  |
+| 21614-521100 |  |  | 10,8 | 10,0 | 10,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | 16,0 | Prüfung ortsfeste E.Anlage |
+|  |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Sportboden |
+|  |  |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Regenwassergrundleitung (aufgrund Kamerabefahrung) |
+|  |  |  | 5,0 | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 | Rep.Fassade (Spechtlöcher), Malerarbeiten |
+|  |  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage (TH) |
+|  |  | 21614-521100 gesamt | 55,8 | 10,5 | 10,5 | 20,0 | 15,0 | 31,0 |  |
+| 21614-521101 |  |  | 0,0 | 4,1 | 4,1 | 5,0 | 5,0 | 5,0 | Wartung baulicher Anlagen + EMA (100 €) |
+| 21614-521102 | 21614-521102-01.0431 |  | 500,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sporthalle - Sanierung Sozialtrakt |
+|  | 21614-521102-01.0531 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 350,0 | Erneuerung Heizung Schulgebäude - 350,0 T€ |
+|  |  | 21614-521102 gesamt | 500,0 | 0,0 | 0,0 | 0,0 | 0,0 | 350,0 |  |
+
+- Entwicklung des Schuldendienstes _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 36, Vorbericht)_
+
+
+| -TEUR- | Ist 2013 |  | Ist 2014 |  | Ist 2015 |  | Ist 2016 | Ist 2017 |  | Ist 2018 |  |  | Plan |  | Plan |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  |  |  |  |  | 2019 |  | 2020 |
+| Schuldendienst |  | 6.223,4 |  | 5.895,2 |  | 5.899,5 | 5.667,8 |  | 5.671,4 |  | 5.851,5 |  | 6.025,7 |  | 4.960,0 |
+| dav. Zinsen |  | 1.414,2 |  | 1.132,0 |  | 956,2 | 723,9 |  | 566,8 |  | 516,9 |  | 375,7 |  | 360,0 |
+| Tilgung ohne Entschuldung | 4.809,2 | 4.809,2 | 4.763,2 | 4.763,2 | 4.943,3 | 4.943,3 | 4.943,9 | 5.104,6 | 5.104,6 | 5.334,6 | 5.334,6 | 5.650,0 | 5.650,0 | 4.600,0 | 4.600,0 |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 36, Vorbericht)_
+
+
+| SK "August Bebel" Leuna |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| 21615-521100 |  | 18,0 | 15,4 | 15,4 | 15,4 | 15,4 | 15,4 | Allg. WE |
+|  |  | 4,0 | 0,0 | 0,0 | 0,0 | 0,0 | 15,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 25,0 | 0,0 | 0,0 | Brandschutzertüchtigung E-Anlage, Verteilungen Flure |
+|  |  | 0,0 | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 | Ertüchtigung Geräteraumtore |
+|  |  | 0,0 | 15,0 | 15,0 | 0,0 | 0,0 | 0,0 | Erweiterung Datennetz |
+|  | 21615-521100 gesamt | 22,0 | 30,9 | 30,9 | 45,4 | 15,4 | 30,4 |  |
+| 21615-521101 |  | 0,0 | 3,1 | 3,1 | 3,1 | 3,1 | 3,1 | Wartung baulicher Anlagen + EMA (500 €) |
+| SK Unteres Geiseltal Braunsbedra |  |  |  |  |  |  |  |  |
+| 21616-521100 |  | 22,5 | 20,1 | 20,1 | 20,1 | 20,1 | 20,1 | Allg. WE |
+|  |  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Physikkabinett |
+|  |  | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ergänzung + Änderung Zaun vor Haupteingang |
+|  |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Vernetzung antl. Elektro (Anschluss 3 interaktive Tafeln) |
+|  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Malerarbeiten Fassade |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 15,0 | Austausch Türen zum Innenhof |
+|  |  | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 21616-521100 gesamt | 60,5 | 20,6 | 20,6 | 95,1 | 20,1 | 35,1 |  |
+| 21616-521101 |  | 0,0 | 5,2 | 5,2 | 5,2 | 5,2 | 5,2 | Wartung baulicher Anlagen |
+| SK "J. W. Goethe" Merseburg |  |  |  |  |  |  |  |  |
+| 21619-521100 |  | 20,0 | 8,0 | 8,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  | 0,0 | 12,0 | 0,0 | 15,0 | 0,0 | 0,0 | Malerarbeiten Zeitvertrag in Fluren 1. und 4. OG und EG |
+|  |  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 13,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | Brauhaussporthalle | 8,6 | 6,5 | 6,5 | 6,5 | 6,5 | 6,5 | Allg. WE |
+|  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1,6 | Prüfung der ortsfesten elektrischen Anlage TH |
+| Unteraltenburg 12 |  | 0,0 | 5,0 | 5,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
+|  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 21619-521100 gesamt | 28,6 | 32,5 | 20,5 | 52,0 | 23,5 | 25,1 |  |
+| 21619-521101 |  | 0,0 | 12,8 | 12,8 | 12,8 | 12,8 | 12,8 | Wartung bauliche Anlagen |
+|  |  | 0,0 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | Wartung baulicher Anlagen - Brauhausturnhalle |
+|  |  | 0,0 | 2,5 | 2,5 | 5,0 | 11,5 | 11,5 | Wartung baulicher Anlagen - Unteraltenburg |
+|  | 21619-521101 gesamt | 0,0 | 17,4 | 17,4 | 19,9 | 26,4 | 26,4 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 37, Vorbericht)_
+
+
+| SK "Albrecht Dürer" Merseburg |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| 21620-521100 |  | 14,4 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  |  | 2,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Rauchmelder |
+|  |  | 0,0 | 1,5 | 1,5 | 0,0 | 0,0 | 0,0 | Sicherung Fenster |
+|  |  | 0,0 | 30,0 | 25,0 | 0,0 | 0,0 | 0,0 | Sonnenschutzfolien Westseite |
+|  | 21620-521100 gesamt | 17,1 | 43,5 | 38,5 | 12,0 | 12,0 | 12,0 |  |
+| 21620-521101 |  | 0,0 | 2,5 | 2,5 | 2,5 | 2,5 | 2,5 | Wartung baulicher Anlagen |
+| SK "Prof. Otto Schmeil" Gröbers |  |  |  |  |  |  |  |  |
+| 21621-521100 |  | 40,0 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  |  | 0,0 | 0,0 | 0,0 | 9,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,8 | Blitzschutzprüfung |
+|  | 21621-521100 gesamt | 40,0 | 15,0 | 15,0 | 24,0 | 15,0 | 15,8 |  |
+| 21621-521101 |  | 0,0 | 19,3 | 19,3 | 19,3 | 19,3 | 19,3 | Wartung baulicher Anlagen + EMA (300 €) |
+| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |  |  |
+| 21622-521100 |  | 30,0 | 12,9 | 12,9 | 12,9 | 12,9 | 12,9 | Allg. WE |
+|  |  | 6,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  |  | 0,0 | 22,0 | 22,0 | 0,0 | 0,0 | 0,0 | Beratungsraum; PC-Raum; FB-Belag und Estrich erneuern |
+|  |  | 0,0 | 0,3 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 9,5 | 9,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 21622-521100 gesamt | 36,0 | 44,7 | 44,7 | 12,9 | 12,9 | 12,9 |  |
+| 21622-521101 |  |  | 17,9 | 17,9 | 17,9 | 17,9 | 17,9 | Wartung baulicher Anlagen + EMA (800 €) |
+| SK "Würdetal" Teutschenthal |  |  |  |  |  |  |  |  |
+| 21623-521100 |  | 40,0 | 17,3 | 17,3 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 10,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | Blitzschutzprüfung |
+|  | 21623-521100 gesamt | 40,0 | 17,3 | 17,3 | 20,0 | 30,5 | 20,4 |  |
+| 21623-521101 |  | 0,0 | 23,9 | 23,9 | 23,9 | 23,9 | 23,9 | Wartung baulicher Anlagen + EMA (1.100 €) Erneuerung Parkfläche (Schotterfläche) oberh. Schulgebäude (30 |
+| 21623-521102.01.0138 |  | 0,0 | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 | T€/100 T€) |
+| SK "An der Weinstraße" Höhnstedt |  |  |  |  |  |  |  |  |
+| 21624-521100 |  | 40,0 | 28,4 | 28,4 | 28,4 | 28,4 | 25,0 | Allg. WE |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 50,0 | Anbau zusätzlicher Außenraffstoreanlagen |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 6,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | Sporthalle | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 38, Vorbericht)_
+
+
+| SK "Albrecht Dürer" Merseburg |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+|  | 21624-521100 gesamt | 55,0 | 43,4 | 43,4 | 43,4 | 43,4 | 96,4 | Wartung baulicher Anlagen + Erhöhung Wartung Dach |
+| 21624-521101 |  | 0,0 | 15,5 | 15,5 | 17,5 | 17,5 | 17,5 | inkl. Sporthalle (2,0 / ab 2021 4,0 T€) |
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |  |  |
+| 21625-521100 |  | 30,0 | 20,6 | 20,6 | 20,6 | 20,6 | 20,6 | Allg. WE inklusive Turnhalle (5,0 T€) |
+|  |  | 7,0 | 0,0 | 0,0 | 0,0 | 0,0 | 20,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 12,0 | 12,0 | 0,0 | 0,0 | 0,0 | Erneuerung DOT-Melder der BMA |
+|  |  | 0,0 | 30,0 | 30,0 | 0,0 | 0,0 | 0,0 | Erneuerung Brandmeldezentrale und DOT-Melder der BMA |
+|  |  | 0,0 | 0,0 | 0,0 | 6,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,5 | 0,5 | Blitzschutzprüfung |
+|  | 21625-521100 gesamt | 37,0 | 62,6 | 62,6 | 26,6 | 21,1 | 41,1 |  |
+| 21625-521101 |  | 0,0 | 14,4 | 14,4 | 16,5 | 16,5 | 16,5 | Wartung baulicher Anlagen + EMA (1.200 €) |
+| Gymnasium "J.G. Herder" Merseburg |  |  |  |  |  |  |  |  |
+| 21711-521100 |  | 32,4 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  |  | 0,0 | 50,0 | 50,0 | 0,0 | 0,0 | 0,0 | Erneuerung ELA-Anlage inkl. Planung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | Erneuerung Leuchten Klassenräume |
+|  |  | 0,0 | 0,0 | 0,0 | 14,5 | 0,0 | 0,0 | KVHS - Bodenbelags- und Malerarbeiten |
+|  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 22,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 21711-521100 gesamt | 32,4 | 74,7 | 74,7 | 38,7 | 54,2 | 46,2 |  |
+| 21711-521101 |  | 0,0 | 8,4 | 8,4 | 8,4 | 8,4 | 8,4 | Wartung baulicher Anlagen + EMA (200 €) |
+| Domgymnasium Merseburg |  |  |  |  |  |  |  |  |
+| 21712-521100 |  | 28,3 | 22,4 | 22,4 | 22,4 | 22,4 | 22,4 | Allg. WE |
+|  |  | 0,0 | 20,0 | 20,0 | 0,0 | 0,0 | 0,0 | außerplanm. Notreparaturen gem. Objektbegehung |
+|  |  | 0,0 | 30,0 | 30,0 | 60,0 | 60,0 | 0,0 | H1 - Malerarbeiten nach Brandschutzmaßnahme |
+|  |  | 0,0 | 20,0 | 20,0 | 40,0 | 40,0 | 0,0 | H2 - Malerarbeiten nach Brandschutzmaßnahme |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 1,0 | 0,0 | Blitzschutzprüfung Haus 1 + 2 |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 12,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Haus 1 + 2 |
+|  | 21712-521100 gesamt | 28,3 | 92,4 | 92,4 | 122,4 | 135,4 | 22,4 |  |
+| 21712-521101 |  | 0,0 | 2,7 | 2,7 | 4,7 | 4,7 | 4,7 | Wartung baulicher Anlagen Haus 1 + EMA (200 €) |
+|  |  | 0,0 | 3,5 | 3,5 | 5,5 | 5,5 | 5,5 | Wartung baulicher Anlagen Haus 2 + EMA (100 €) |
+|  | 21712-521101 gesamt | 0,0 | 6,2 | 6,2 | 10,2 | 10,2 | 10,2 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 39, Vorbericht)_
+
+
+|  |  |  |  |  |  |  |  |  | Fettabscheider (15,0 T€) zzgl. Lüftung (20,0 T€) zzgl. Planung (10 |
+|---|---|---|---|---|---|---|---|---|---|
+|  | 21712-521102-01.0142 |  | 45,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | T€) |
+|  | 21712-521102-01.0242 |  | 275,0 | 245,0 | 245,0 | 0,0 | 0,0 | 0,0 | H1 - Brandschutz Restleistungen / |
+|  |  |  | 135,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | H2 - Brandschutz Restleistungen |
+|  | 21712-521102-01.0342 |  | 0,0 | 0,0 | 0,0 | 70,0 | 0,0 | 0,0 | Treppenanlage Nordseite |
+| 21712-521102 - Haus 2 | 21712-521102-01.0442 |  | 35,0 | 0,0 | 0,0 | 0,0 | 0,0 | 180,0 | Rekonstruktion bestehender Toilettentrakt im KG |
+|  | 21712-521102-01.0542 |  | 20,0 | 160,0 | 160,0 | 0,0 | 0,0 | 0,0 | Schaffung Mehrzweckräume |
+|  | 21712-521102-01.0742 |  | 0,0 | 0,0 | 0,0 | 30,0 | 120,0 | 0,0 | Erneuerung Fenster und Tür straßenseitig |
+|  |  | 21712-521102 gesamt | 510,0 | 405,0 | 405,0 | 100,0 | 120,0 | 180,0 |  |
+| Gymnasium Querfurt |  |  |  |  |  |  |  |  |  |
+| 21713-521100 |  |  | 31,5 | 27,9 | 27,9 | 27,9 | 27,9 | 27,9 | Allg. WE |
+|  |  |  | 0,0 | 1,9 | 1,9 | 0,0 | 0,0 | 0,0 | H1+2 - Blitzschutzprüfung |
+|  |  |  | 0,0 | 7,0 | 7,0 | 0,0 | 0,0 | 0,0 | H2 - Wasserleitung legen ins Sekretariat -> Abwasser |
+|  |  |  | 0,0 | 2,0 | 2,0 | 0,0 | 0,0 | 0,0 | H1 + 2 - Aktualisierung Spartakuspläne |
+|  |  |  | 0,0 | 10,0 | 10,0 | 0,0 | 0,0 | 0,0 | Erneuerung Heizungskellerpumpen |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | H2 - Malerarbeiten Treppenhäuser |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 6,1 | H1 + 2 - Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21713-521100 gesamt | 31,5 | 48,8 | 48,8 | 27,9 | 27,9 | 64,0 |  |
+| 21713-521101 |  |  | 0,0 | 3,8 | 3,8 | 3,8 | 3,8 | 3,8 | Wartung baulicher Anlagen + EMA (200 €) Gestaltung und Erneuerung Schulhof H. 1, Gebäudezugänge, |
+| 21713.521102 | 21713-521102-01.0443 |  | 0,0 | 0,0 | 0,0 | 0,0 | 260,0 | 360,0 | Grundleitungen inkl. Abriss Flachbau |
+|  | 21713-521102-01.0543 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | H2 - Toilettenanlagen Haus 2 und Erneuerung alte Wasserleitungen - |
+|  |  | 21713-521102 gesamt | 0,0 | 0,0 | 0,0 | 0,0 | 260,0 | 360,0 |  |
+| Burg-Gymnasium Wettin |  |  |  |  |  |  |  |  |  |
+| 21714-521100 |  |  | 75,0 | 51,0 | 51,0 | 51,0 | 51,0 | 51,0 | Allg. WE |
+|  |  |  | 0,0 | 0,0 | 0,0 | 14,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage MB / OB |
+|  |  |  | 0,0 | 0,0 | 0,0 | 2,4 | 0,3 | 0,0 | Blitzschutzprüfung OB,MB,UB (2021) / Haus 5 (2022) |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 5,5 | Prüfung der ortsfesten elektrischen Anlage Haus 5 |
+|  |  | 21714-521100 gesamt | 75,0 | 51,0 | 51,0 | 67,4 | 51,3 | 56,5 |  |
+| 21714-521101 |  |  | 0,0 | 31,0 | 31,0 | 31,0 | 31,0 | 31,0 | Wartung baulicher Anlagen + Wartung Lüftung |
+
+- 21714-521102 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 40, Vorbericht)_
+
+  > ```
+  > 21714-521102
+  >        21714-521102-01.0244             60,0     0,0     0,0     0,0    0,0    0,0   Entwässerungskanäle Haus V
+  >                                                                                     Umsetzung Brandschutzmaßnahmen; FUR Physik, Chemie +
+  >        21714-521102-01.0344            100,0   850,0   850,0     0,0    0,0    0,0
+  >                                                                                    Sanitäranlage Haus V
+  >        21714-521102-01.0544             50,0    50,0     0,0   103,5    0,0    0,0 Bauabschnitt 2.0 - Inspektorwohnhaus Oberburg
+  >        21714-521102-01.0744              0,0     0,0     0,0    50,0    0,0    0,0 Schaden an der Terasse am Burg-Cafe
+  >                  21714-521102 gesamt   210,0   900,0   850,0   153,5    0,0    0,0
+  > Gymnasium Landsberg
+  > 21715-521100                            40,0    30,0    30,0    30,0   30,0   30,0   Allg. WE
+  >                                                                                     baubegleitend Ausbau Datennetz: Abtrennung Serverraum,
+  >                                          0,0    25,0    25,0     0,0    0,0    0,0
+  >                                                                                    Kabeltrassen in Fluren
+  >                                                                                     Orientierungssystem für Raumtüren, Flure, Treppenräume und
+  >                                          0,0     0,0     0,0    10,0    0,0    0,0
+  >                                                                                    Eingänge
+  >                                          0,0     0,0     0,0     0,0   17,0    0,0   Erneuerung FB-Belag und Estrich im Chemieraum 010
+  >                                          0,0     0,0     0,0     2,5    0,0    0,0   Tausch Akku Si.-Beleuchtung
+  >                                          0,0     0,0     0,0     0,0    0,7    0,0   Blitzschutzprüfung
+  >                                          0,0     0,0     0,0     0,0    8,0    0,0   Prüfung der ortsfesten elektrischen Anlage
+  >                 21715-521100 gesamt     40,0    55,0    55,0    42,5   55,7   30,0
+  > 21715-521101                             0,0    10,7    10,7    10,7   10,7   11,0   Wartung baulicher Anlagen + EMA (700 €)
+  > 21715-521102
+  >        21715-521102-01.0145            120,0     0,0     0,0     0,0    0,0    0,0   Ertüchtigung Abluftanlage Mensaküche ab 2019 investiv
+  >        21715-521102-01.0245              0,0    50,0    50,0   215,0    0,0    0,0   Schallschutzgutachten/Planung/Ausführung Schallschutz
+  >        21715-521102-01.0345              0,0    70,0    70,0     0,0    0,0    0,0   Sonnenschutzfolie in Fluren DG, Foyer EG und 1. OG
+  >
+  >                 21715-521102 gesamt    120,0   120,0   120,0   215,0    0,0    0,0
+  > Gemeinschaftsschule
+  > "J.G. Borlach" Bad Dürrenberg           30,0    10,6    10,6    10,6   10,6   10,6   Allg. WE
+  > 21911-521100                            10,0     0,0     0,0    10,0    0,0    0,0   Rauchmelder
+  >                                          0,0     0,0     0,0     0,0    0,0    0,8   Blitzschutzprüfung
+  >                                          0,0     0,0     0,0     0,0    0,0   13,5   Prüfung der ortsfesten elektrischen Anlage
+  >                 21911-521100 gesamt     40,0    10,6    10,6    20,6   10,6   24,9
+  > 21911-521101                             0,0    19,6    19,6    19,6   19,6   19,6   Wartung baulicher Anlagen + EMA (200 €)
+  > 21911-521102                                                                         Planung und Herrichtung für Containerstellung zur
+  >        21911.521102-01.0246            215,0     0,0     0,0     0,0    0,0    0,0   Absicherung des Unterrichts ab 2019 investiv
+  >                                                                                                                                                  40
+  > ```
+
+- Gemeinschaftsschule _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 41, Vorbericht)_
+
+  > ```
+  > Gemeinschaftsschule
+  > "Goethe-Schule Bad Lauchstädt"       27,9   20,8   20,8   20,8   20,8   20,8   Allg. WE
+  > 21912-521100                         10,0    0,0    0,0    0,0    0,0    0,0   H2 - 2. baul. Rettungsweg
+  >                                      40,0   40,0   40,0    0,0    0,0    0,0   H1 - Sanierung Kellerbereich wegen Brandschutz
+  >                                       0,0    0,0    0,0   15,0    0,0    0,0   H1 - Parkett aufarbeiten 4 Kl. Räume
+  >                                       0,0    0,0    0,0    0,4    0,3    0,0   Blitzschutzprüfung (Haus 1 + 2 + TH)
+  >                                       0,0    0,0    0,0    0,0   21,0    0,0   H1 - Malerarbeiten 8 Klassenräume
+  >                                       0,0    0,0    0,0    0,0   28,0    0,0   H1 - Bodenbelagsarbeiten 5 Klassenräume
+  >                                       0,0    0,0    0,0    0,0   12,0    0,0   Prüfung der ortsfesten elektrischen Anlage
+  >                21912-521100 gesamt   77,9   60,8   60,8   36,2   82,1   20,8
+  > 21912-521101                          0,0    7,5    7,5    7,5    7,5    7,5 Wartung baulicher Anlagen + EMA (400 €)
+  > 21912-521102
+  >        21912-521102.01.0547           0,0    0,0    0,0    0,0   80,0    0,0   Haus 2 - Abdichtung Keller Cafeteria
+  >                21912-521102 gesamt    0,0    0,0    0,0    0,0   80,0    0,0
+  > Schule am Südpark FS (L) Merseburg
+  > 22111-521100                         18,0   13,7   13,7   13,7   13,7   13,7   Allg. WE
+  >                                       0,0    0,0    0,0   10,0    0,0    0,0   Außenjalousie Fachkabinette (Chemie, Technik, Kunst)
+  >                                       0,0    6,5    6,5    0,0    0,0    0,0   Prüfung der ortsfesten elektrischen Anlage / Bliltzschutzprüfung
+  >                                       0,0    0,0    0,0    0,0   30,0    0,0   Technikraum erweitern
+  >                22111-521100 gesamt   18,0   20,2   20,2   23,7   43,7   13,7
+  > 22111-521101                          0,0    4,5    4,5    4,5    4,5    4,5 Wartung baulicher Anlagen + EMA (200 €)
+  >
+  > 22111-521102
+  >                                                                                Sanierung Sporthalle - 800,0 T€
+  >        22111-521102.01.0248           0,0    0,0    0,0    0,0    0,0    0,0   2025 = 260,0 T€ / 2026 = 250,0 T€ / 2027 = 250,0T€)
+  > Anne-Frank-Schule Gutenberg
+  > 22114-521100                         20,0   10,0   10,0   20,0   20,0    0,0   Allg. WE, Schule voraussichtlich geschlossen ab Mitte 2020
+  >                                      50,0    0,0   49,4   10,0    0,0    0,0   Brandschutzertüchtigung
+  >                                       0,0    0,0    0,0   60,0    0,0    0,0   Einbau Si-Beleuchtung inkl. Mängelbeseitigung E-Verteilungen
+  >                                       0,0    0,5    0,5    0,0    0,0    0,0   Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung
+  >                22114-521100 gesamt   70,0   10,5   59,9   90,0   20,0    0,0
+  > 22114-521101                          0,0    0,9    0,9    0,0    0,0    0,0 Wartung baulicher Anlagen + EMA (300 €)
+  >                                                                                                                                               41
+  > ```
+
+- FS "Heinrich Kielhorn" Großkayna _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 42, Vorbericht)_
+
+  > ```
+  > FS "Heinrich Kielhorn" Großkayna
+  > 22116-521100                           18,0   12,6   12,6   12,6   12,6   12,6   Allg. WE
+  >                                         0,0   15,0   15,0    0,0    0,0    0,0   Ballfangzaun
+  >                                         0,0    0,0    0,0    0,0    0,3    4,0   Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung
+  >                                         0,0    0,0    0,0    0,0    0,0   30,0   Malerbeiten Flure / Treppenhaus
+  > Merseburg                              18,0   12,6   12,6   12,6   12,6   12,6   Allg. WE (Umbau Standort L-Mücheln)
+  > 22116-521100                            0,0    0,0    0,0    0,0    4,0    0,8   Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung
+  > Mücheln                                 0,0   10,0   10,0   15,0   15,0   15,0   Allg. WE
+  > 22116-521100                            0,0    3,0    3,0    3,5    3,5    4,0   Prüfung der ortsfesten elektrischen Anlage (jrl.)
+  >                                         0,0    0,4    0,4    0,0    0,0    0,0   Blitzschutzprüfung
+  >                 22116-521100 gesamt    36,0   53,6   53,6   43,7   48,0   79,0
+  > 22116-521101                            0,0    7,7    7,7    7,7    7,7    7,7   Wartung baulicher Anlagen - G-Großkayna
+  >                                         0,0    7,6    7,6    7,6    7,6    7,6   Wartung baul. Anl. - G-MER + Wartung Rasenfläche
+  >                                         0,0    3,2    3,2    3,2    3,2    3,2   Wartung baulicher Anlagen - Mücheln
+  >                       22116-521101      0,0   18,5   18,5   18,5   18,5   18,5
+  > 22116-521102 - G-Großkayna
+  >         22116-521102-01.0250            0,0   40,0   40,0    0,0    0,0    0,0   Sanierung Garagen
+  >         22116-521102-01.0350          215,0    0,0    0,0    0,0    0,0    0,0   Herrichten Erschließen Container 2019-2021
+  >                 22116-521102 gesamt   215,0   40,0   40,0    0,0    0,0    0,0
+  > Regenbogenschule Landsberg
+  > 22117-521100                           22,5   16,7   16,7   16,7   16,7   16,7   Allg. WE inklusive Therapiebad (5,0 T€)
+  >                                         0,0    0,0    0,0    3,5    0,0    0,0   Wechsel Aktivkohle Ozonfilter
+  >                                         0,0    0,0    0,0    2,5    0,0    0,0   Akkutausch Si.-Beleuchtung
+  >                                                                                 Orientierungssystem für Raumtüren, Flure, Treppenräume und
+  >                                         0,0    0,0    0,0    5,0    0,0    0,0
+  >                                                                                Eingänge
+  >                                         0,0    0,0    0,0    0,0    0,5    0,0 Blitzschutzprüfung
+  >                                         0,0    0,0    0,0    0,0    5,5    0,0   Prüfung der ortsfesten elektrischen Anlage
+  >                 22117-521100 gesamt    22,5   16,7   16,7   27,7   22,7   16,7
+  > 22117-521101                            0,0   11,5   11,5   11,5   11,5   11,5   Wartung baulicher Anlagen + EMA (700 €)
+  > 22117-521102
+  >         22117-521102-01.0151          130,0   35,0    2,6    0,0    0,0    0,0  Erneuerung Fußgängerrampe (Haupteingang)
+  >         22117-521102-01.0251            0,0   10,0   10,0   70,0    0,0    0,0  Schallschutzgutachten/Planung + Ausführung Schallschutz
+  >         22117-521102-01.0351            0,0    0,0    0,0    0,0   25,0    0,0  Fußgängerrampe am Therapiebadnotausgang
+  >                                                                                 Fliesenerneuerung Becken und 1m umlaufend mit Planungsvorlauf 1
+  >         22117-521102-01.0451            0,0    0,0    0,0    0,0    0,0   20,0
+  >                                                                                Jahr
+  >                 22117-521102 gesamt   130,0   45,0   12,6   70,0   25,0   20,0
+  >                                                                                                                                              42
+  > ```
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 43, Vorbericht)_
+
+
+| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Spalte 6 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|
+| BBS II Landkreis Saalekreis Leuna |  |  |  |  |  |  |  |  |
+| 23111-521100 |  | 63,9 | 46,6 | 46,6 | 46,6 | 46,6 | 46,6 | Allg. WE, Fenster |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung aller Raumtüren Kellerbereich Hauptgebäude |
+|  |  | 0,0 | 15,0 | 15,0 | 0,0 | 0,0 | 0,0 | Neubeschichtung Außentreppe Rechenzentrum (17 Stufen) |
+|  |  | 0,0 | 10,0 | 10,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Rechenzentrum |
+|  |  | 0,0 | 1,0 | 1,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung Altbau + Neubau |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 28,0 | Prüfung der ortsfesten elektrischen Anlage |
+| BBS "Carl Wentzel" Halle |  | 25,0 | 12,3 | 12,3 | 12,3 | 12,3 | 12,3 | Allg. WE |
+| 23111-521100 |  | 4,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Batterietausch Sicherheitsbeleuchtung |
+|  |  | 0,0 | 14,0 | 14,0 | 0,0 | 0,0 | 0,0 | Austausch BMA und EMA 2020 |
+|  |  | 0,0 | 9,5 | 9,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 0,0 | 0,0 | 1,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Malerarbeiten Klassenräume / Flure |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | Beleuchtung Flur |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 5,0 | 0,0 | Rückbau Chemietische R1-01-N |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Erneuerung Fußboden Klassenräume |
+|  | 23111-521100 gesamt | 93,4 | 108,4 | 108,4 | 59,9 | 73,9 | 166,9 |  |
+| 23111-521101 |  | 0,0 | 19,5 | 19,5 | 19,5 | 19,5 | 19,5 | Wartung baulicher Anlagen BBS Leuna |
+|  |  | 0,0 | 12,7 | 12,7 | 16,5 | 16,5 | 16,5 | Wartung baulicher Anlagen BBS Halle |
+|  | 23111-521101 gesamt | 0,0 | 34,8 | 34,8 | 38,6 | 38,6 | 38,6 |  |
+| 23111-521102 BBS Leuna |  |  |  |  |  |  |  |  |
+| 23111-521102-01.0352 |  | 0,0 | 0,0 | 0,0 | 90,0 | 370,0 | 0,0 | Sanierung Klassenräume (460,0 T€) |
+|  | 23111-521102 gesamt | 0,0 | 0,0 | 0,0 | 90,0 | 370,0 | 0,0 |  |
+| Zentrale schulbezogene Leistungen |  |  |  |  |  |  |  |  |
+| 24321-521100 |  | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. WE Amt für Bildung, Kultur und Tourismus, Budget 4 |
+| Musikschule Merseburg |  |  |  |  |  |  |  |  |
+| 26311-521100 |  | 4,0 | 4,0 | 4,0 | 4,0 | 4,0 | 4,0 | Allg. WE |
+|  |  | 2,5 | 0,0 | 0,0 | 0,0 | 0,0 | 4,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 26311-521100 gesamt | 6,5 | 4,5 | 4,5 | 4,0 | 4,0 | 8,5 |  |
+| 26311-521101 |  | 0,4 | 0,8 | 0,8 | 0,8 | 0,8 | 0,8 | Wartung baulicher Anlagen + EMA (400 €) |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 44, Vorbericht)_
+
+
+| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Spalte 6 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|
+| Musikschule Querfurt |  |  |  |  |  |  |  |  |
+| 26312-521100 |  | 10,1 | 10,5 | 10,5 | 10,5 | 10,5 | 10,5 | Allg. WE |
+|  |  | 9,5 | 5,0 | 5,0 | 0,0 | 0,0 | 0,0 | Reparatur Aufzug inkl. Austausch der Tragseile |
+|  |  | 0,0 | 0,0 | 0,0 | 8,0 | 0,0 | 0,0 | Umbau Tür Behinderteneingang Südseite |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 8,0 | 0,0 | Erneuerung Schallschutztüren kleiner Saal + Tonstudio |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 6,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 26312-521100 gesamt | 19,6 | 15,5 | 15,5 | 18,5 | 19,2 | 16,5 |  |
+| 26312-521101 |  | 12,4 | 19,2 | 19,2 | 19,1 | 19,2 | 19,1 | Wartung baulicher Anlagen + Aufzugsprüfung |
+| Schülerwohnheim Leuna |  |  |  |  |  |  |  |  |
+| 36711-521100 |  | 9,0 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Ehemaliges Büro Frau Findling - Umbau zum Freizeitraum |
+|  |  | 0,0 | 0,0 | 0,0 | 10,0 | 10,0 | 0,0 | Bodenbelags-, Maler- Fliesenarbeiten in 3 WE |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 3,5 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  | 36711-521100 gesamt | 9,0 | 10,0 | 10,0 | 30,0 | 23,5 | 10,0 |  |
+| 37611-521101 |  | 0,0 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| 36711-521102 |  |  |  |  |  |  |  |  |
+| 36711-521102-01.0554 |  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Duschen |
+|  | 36711-521102 gesamt | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Merseburger Rischmühlenhalle |  |  |  |  |  |  |  |  |
+| 42411-521100 |  | 15,5 | 10,0 | 10,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  |  | 2,2 | 2,2 | 2,2 | 0,0 | 0,0 | 0,0 | Gurttausch Trennvorhang |
+|  |  | 0,0 | 5,9 | 5,9 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  | 42411-521100 gesamt | 17,7 | 18,1 | 18,1 | 15,0 | 15,0 | 15,0 |  |
+| 42411-521101 |  | 0,0 | 12,5 | 12,5 | 12,5 | 12,5 | 12,5 | Wartung baulicher Anlagen + EMA (500 €) |
+| Mehrzweckhalle Querfurt |  |  |  |  |  |  |  |  |
+| 42412-521100 |  | 18,0 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 10,0 | 10,0 | 0,0 | 0,0 | 0,0 | Erneuerung Doppelstegplatten über Spitzdach/Vorbau |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 3,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 42412-521100 gesamt | 18,0 | 22,5 | 22,5 | 12,0 | 12,0 | 15,0 |  |
+| 42412-521101 |  | 0,0 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+
+- Turnhalle Dürerstraße Merseburg _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 45, Vorbericht)_
+
+  > ```
+  > Turnhalle Dürerstraße Merseburg
+  >
+  > 42413-521100                         11,7   10,0   10,0    10,0   10,0    10,0   Allg. WE
+  >                                       0,0   52,0   52,0     0,0    0,0     0,0   außerplanmäßige Notreparaturen gem. Objektbegehung
+  >                                       0,0    0,0    0,0     0,0    0,5     0,0   Blitzschutzprüfung
+  >                                       0,0    0,0    0,0     0,0    0,0     4,0   Prüfung der ortsfesten elektrischen Anlage
+  >                42413-521100 gesamt   11,7   62,0   62,0    10,0   10,5    14,0
+  > 42413-521101                          0,0    3,9    3,9     3,9    3,9     3,9   Wartung baulicher Anlagen + EMA (200 €)
+  >
+  > Mehrzweckhalle Wettin
+  >
+  > 42414-521100                         30,0   24,2   24,2    24,2   24,2    24,2   Allg. WE
+  >                                      20,0    0,0    0,0     0,0    0,0     0,0  Austausch Duscharmaturen
+  >                                                                                 Prüfung Brandschutzkonzept zur Nutzung und eventuelle Umbauten
+  >                                       0,0   30,0   30,0    50,0    0,0     0,0 in 2020 - eventuell kann man da auch die Nutzungsverbesserung
+  >                                                                                prüfen
+  >                                       0,0    0,0    0,0     0,5    0,0     0,0 Blitzschutzprüfung
+  >                                       0,0    0,0    0,0     0,0    0,0     2,0   Prüfung der ortsfesten elektrischen Anlage
+  >                42414-521100 gesamt   50,0   54,2   54,2    74,7   24,2    26,2
+  > 42414-521101                          0,0    5,8    5,8     5,8    5,8     5,8   Wartung baulicher Anlagen
+  > 42414-521102
+  >        42414-521102-01.0262           0,0    0,0    0,0     0,0    0,0    60,0   Erneuerung Kegelbahnanlagen
+  > Mehrzweckhalle Landsberg
+  > 42415-521100                         22,5   14,5   14,5    22,5   20,0    20,0   Allg. WE
+  >                                       0,0    0,0    0,0    60,0    0,0     0,0   Schallschutzgutachten/Planung/Ausführung Schallschutz
+  >                                                                                   Orientierungssystem für Raumtüren, Flure, Treppenräume und
+  >                                       0,0    0,0    0,0     3,5    0,0     0,0
+  >                                                                                  Eingänge
+  >                                       0,0    0,0    0,0    45,0    0,0     0,0    Kunststoffabdichtung des Fußpunktes an 5 Scheddächern
+  >                                       0,0    0,0    0,0     0,0    0,5     0,0    Blitzschutzprüfung
+  >                                       0,0    0,0    0,0     0,0    3,0     0,0    Prüfung der ortsfesten elektrischen Anlage
+  >                42415-521100 gesamt   22,5   14,5   14,5   131,0   23,5    20,0
+  > 42415-521101                          0,0    1,5    1,5     1,5    1,5     1,5 Wartung baulicher Anlagen + EMA (700 €)
+  > 42415-521102
+  >        42415-521102-01.0260           0,0    0,0    0,0     0,0   30,0    80,0   Erneuerung Hallenbeleuchtung
+  >        42415-521102-01.0360           0,0    0,0    0,0     0,0    0,0    40,0   Erneuerung Sporthallenboden
+  >                42415-521102 gesamt    0,0    0,0    0,0     0,0   30,0   120,0
+  >                                                                                                                                                45
+  > ```
+
+- Zweifeldsporthalle Bad Dürrenberg – 25,0 – 18,0 – 18,0 – 19,0 – 18,0 – 18,0 – Allg. WE _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 46, Vorbericht)_
+
+  > ```
+  > Zweifeldsporthalle Bad Dürrenberg         25,0      18,0      18,0      19,0      18,0      18,0   Allg. WE
+  > 42416-521100                               0,0       5,0       5,0       0,0       5,0       0,0   Rauchmelder
+  >                                            0,0       0,4       0,4       0,0       0,0       0,0   Blitzschutzprüfung
+  >                                            0,0       3,0       3,0       0,0       0,0       0,0   Prüfung der ortsfesten elektrischen Anlage
+  >                  42416-521100 gesamt      25,0      23,0      23,0      19,0      23,0      18,0
+  > 42416-521101                               0,0       6,5       6,5       6,5       6,5       6,5 Wartung baulicher Anlagen + EMA (600 €)
+  >                       Summe 521100     1.270,2   1.251,7   1.284,1   1.367,0   1.096,1   1.099,2   Allgemeine Werterhaltung
+  >                       Summe 521101       25,6     354,0     354,0     368,3     374,9     375,1    Wartung baulicher Anlagen + EMA (19,9 T€)
+  >                       Summe 521102     1.925,0   1.510,0   1.427,6    643,5     885,0    1.090,0   Erhöhter Erhaltungsaufwand nicht investiver Art
+  >                   Ausgaben Schulen     3.220,8   3.115,7   3.065,7   2.378,8   2.356,0   2.564,3
+  >
+  > FTZ Blösien
+  >
+  > 12621-521100                              20,0      13,3      13,3      13,3      13,3      13,3   Allg. WE
+  >                                            0,0       1,5       1,5       0,0       0,0       0,0   Prüfung der ortsfesten elektr. Anlage
+  >                                            0,0       0,0       0,0       1,6       0,0       0,0   Blitzschutzprüfung Geb. 9+12
+  >                  12621-521100 gesamt      20,0      14,8      14,8      14,9      13,3      13,3
+  > 12621-521101                               0,0       6,7       6,7       6,7       6,7       6,7   Wartung baulicher Anlagen
+  > 12621.521102
+  >        12621-521102-01.0519                0,0      10,0       0,0       0,0       0,0       0,0   Abriss Schlauchturm - Standort Halle
+  > Rettungsdienst
+  > 12711-521100                               0,0       0,0       0,0       1,0       1,0       1,0
+  > Straßenangelegenheiten
+  > 12251-521101                               2,9       2,9       2,9       2,9       2,9       2,9   Wartung Einbruchmelde- und Brandmeldeanlagen
+  > Kfz-Angelegenheiten
+  > 12261-521101                              13,5      13,5      13,5      13,5      13,5      13,5   Wartung Einbruchmelde- und Brandmeldeanlagen
+  >                       Summe 521100     1.771,7   1.779,0   1.781,4   1.875,2   1.375,1   1.474,9   Allgemeine Werterhaltung
+  >                       Summe 521101      158,2     485,5     485,5     504,7     511,5     511,7    Wartung baulicher Anlagen + EMA (19,9 T€)
+  >                       Summe 521102     2.906,0   1.807,5   1.605,1   1.069,5   1.575,0   1.485,0   Erhöhter Erhaltungsaufwand nicht investiver Art
+  >
+  >                Werterhaltung gesamt    4.835,9   4.072,0   3.872,0   3.449,4   3.461,6   3.471,6
+  >                                                                                                                                                      46
+  > ```
+
+- E r h a l t u n g s a u f w a n d 2019-2023 - Tiefbau (in TEUR) – Anlage 1 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 47, Vorbericht)_
+
+
+| Projekt | Objekt | Erläuterungen / Begründung | Haushaltsplan 2019 | Haushaltsplan 2020 | Nachtrag 2020 | Haushaltsplan 2021 | Haushaltsplan 2022 | Haushaltsplan 2023 |
+|---|---|---|---|---|---|---|---|---|
+|  |  | Markierung, Instandsetzungsarbeiten, |  |  |  |  |  |  |
+| 02. | Kreisstraßen | Verkehrsunfälle, Ölwehr u.ä | 165.000,00 | 220.500,00 | 144.000,00 | 125.000,00 | 125.000,00 | 125.000,00 |
+| 02.0000 | Unterhaltung unbewegl. Vermögen | Leistungsvertrag EGS V/17/2017 vom 27.04.2017 und deren Preisanpassungen | 2.300.000,00 | 2.400.000,00 | 2.350.000,00 | 2.450.000,00 | 2.500.000,00 | 2.500.000,00 |
+| 02.0001 K 2061 |  | beauftragt. Gesamtumfang in Höhe von 750,0 T€ HH-Vermerk: Baumaßnahme wird in 2020 im Überbau Betondeckschicht mit Asphalt Bitterfeld bis zur Anbindung an die L 144 - Deckensanierung von Grenze LK Anhalt- | 35.000,00 | 850.000,00 | 470.000,00 | 280.000,00 | 0,00 | 0,00 |
+| 02.0010 K 2113 |  | 2019 Planung schicht i. V. mit Invest Ersatz Betondeckschicht durch Asphaltdeck- 2020 Bauausführung i.V.m. Investmaßn. | 230.000,00 | 70.000,00 | 70.000,00 | 0,00 | 0,00 | 0,00 |
+| 02.0013 K 2116 |  | Bauausführung 2022 Ersatz Deckschicht, Asphalt, 2021 Untersuchung Baugrund, Planung an die L 157 und OE Johannishall Deckenerneuerung zwischen der Anbindung | 0,00 | 0,00 | 0,00 | 15.000,00 | 100.000,00 | 0,00 |
+| 02.0016 K 2119 |  | Wartung Pumpwerk | 0,00 | 600,00 | 600,00 | 600,00 | 600,00 | 600,00 |
+| 02.0017 K 2120 |  | 2025 Bauausführung 2023 Untersuchung Baugrund, Planung Dünnschichtbelag, Asphalt Rothenburg Oberflächensan., Erneuerung Deckschicht, FS + OD | 0,00 | 40.000,00 | 0,00 | 0,00 | 0,00 | 40.000,00 |
+| 02.0019 K 2122 |  | Deckensanierung K 2122 von Anbindung an die L 156 bis zum OE Dobis (verschoben) | 0,00 | 70.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0021 K 2124 |  | 2023 Baugrund, Planung FS Besenstedt - Schwittersdorf 2024 Bauausführung | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 25.000,00 |
+| 02.0022 K 2125 |  | 2018: Plg. Decke Nauendorf-L50+Neutz 2019: Decke Nauendorf-L50+Neutz | 520.000,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0023 K 2126 |  | RW-Kanal bis 07/2078 Unterhaltungskosten aus Vertrag V/28/2016 | 0,00 | 700,00 | 700,00 | 700,00 | 700,00 | 700,00 |
+
+- Schochwitz von Amselweg bis Anbindung an L _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 48, Vorbericht)_
+
+  > ```
+  >                                  Schochwitz von Amselweg bis Anbindung an L
+  >                                  156 im Anschluss an Invest Deckensanierung
+  >                                  2020 Untersuchung Baugrund, Planung
+  >                                  2022 Oberflächensan. Asphalt,
+  > 02.0027 K 2128                   Bauausführung                                       0,00    20.000,00    20.000,00         0,00   120.000,00         0,00
+  > 02.0031 K 2132                   2019: Ostrau-Drehlitz Asphalt                 410.000,00         0,00         0,00         0,00         0,00         0,00
+  > 02.0032 K 2133                   2019: Ostrau-Drobitz Asphalt                  425.000,00         0,00    40.000,00         0,00         0,00         0,00
+  >                                  2020: Deckensanierung Reststrecke OD
+  > 02.0033   K 2134                 Gutenberg                                           0,00    45.000,00    45.000,00         0,00        0,00         0,00
+  > 02.0034   K 2135                 2019: OD Schwerz - OD Niemberg Decke          750.000,00         0,00         0,00         0,00        0,00         0,00
+  > 02.0035   K 2136                 2019: Deckensanierung Brachstedt               35.000,00         0,00         0,00         0,00        0,00         0,00
+  > 02.0050   K 2151                 Wartung FGÜ Hohenweiden                           200,00       300,00       300,00     4.000,00      300,00       300,00
+  >                                  2020: 1. TA FS zwischen L 163 u. K 2157
+  >                                  2023: 2. TA FS Höhe BW BAB 38 u. K 2157 -
+  > 02.0051   K 2156                 Deckschicht, Hocheinbau                        30.000,00   150.000,00   150.000,00        0,00         0,00    650.000,00
+  > 02.0053   K 2158                 2019-2021: OD Milzau Asphalteinbau             90.000,00         0,00         0,00        0,00         0,00          0,00
+  > 02.0055   K 2160                 2017-2019: Wünsch-Langeneichstädt Decke        30.000,00         0,00         0,00        0,00         0,00          0,00
+  > 02.0057   K 2163                 2020: OD Mücheln Rissesanierung, DSK                0,00    50.000,00    50.000,00        0,00         0,00          0,00
+  > 02.0060   K 2167                 Wartung FGÜ Roßbach                                 0,00     4.000,00     4.000,00      300,00       300,00        300,00
+  >                                  2020-21: FS zwischen L 182 und L 181
+  >                                  Planung
+  >                                  2022: 1. BA Bauausführung B 91 bis L 181
+  > 02.0064 K 2174                   2024: 2. BA Bauausführung L 182 bis B 91       38.500,00     5.500,00     5.500,00    12.000,00   375.500,00     5.500,00
+  > 02.0066 K 2176                   Wartung FGÜs Leuna                                500,00    18.000,00    18.000,00     1.700,00     1.700,00     1.700,00
+  >                                  2019/2020 Asphaltsanierung OD Rampitz, OD
+  >                                  Kötzschau, Instandsetzung
+  > 02.0069 K 2179                                                                  35.000,00    70.000,00    70.000,00         0,00         0,00         0,00
+  >                                  OD Goddula - Oebles-Schlechtewitz
+  >                                  Deckschicht aus Asphalt, tw. Binderschicht,
+  >                                  Hocheinbau Asphalt
+  >                                  2020 Baugrund, Planung
+  > 02.0072 K 2182                   2021 Bauausführung                            320.000,00    50.000,00    50.000,00   610.000,00         0,00         0,00
+  > 02.0074 K 2189                   2019: Asphaltdecke Zöllschen bis LK-Grenze    145.000,00         0,00         0,00         0,00         0,00         0,00
+  >                                  2021: L 172 - OE Obhausen iVm Radweg
+  >                                  2023: OA Nemsdorf-Göhrendorf - L 172
+  > 02.0076   K 2266                 2025: Obhausen - L 176                         25.000,00    80.000,00    10.000,00   130.000,00         0,00   465.000,00
+  > 02.0077   K 2267                 Wartung FGÜ Obhausen                                0,00     2.400,00     2.400,00    10.000,00     2.400,00     2.400,00
+  > 02.0081   K 2271                 Unterhaltung RW-Kanal Gatterstädt                   0,00         0,00         0,00       900,00       900,00       900,00
+  > 02.0088   K 2680                 Wartung FGÜ                                         0,00       700,00       700,00     7.000,00       700,00       700,00
+  > 03.       Brücken                                                                                              0,00    10.000,00    10.000,00         0,00
+  >           K 2128 BW 020 über den
+  >           Zufluss zur Laweke OD
+  > 03.0020   Schochwitz             2018/2019: Sanierung                           50.000,00         0,00         0,00         0,00         0,00         0,00
+  >                                                                                                                                                              48
+  > ```
+
+- K 2174 BW 005 über _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 49, Vorbericht)_
+
+  > ```
+  >           K 2174 BW 005 über
+  >           Schienenweg OD
+  > 03.0021   Frankleben              2019-2022: Sanierung                          50.000,00      15.000,00      15.000,00      13.000,00     340.000,00           0,00
+  >           K 2177 BW 010 Brücke
+  >           über die Luppe bei
+  > 03.0030   Luppenau / Tragarth     Planung und Sanierung verschoben              15.000,00      40.000,00           0,00           0,00           0,00           0,00
+  >           K 2151 BW 010 - Brücke
+  >           über den Mühlgraben bei 2019: Sanierung
+  > 03.0043   Hohenweiden             2020/2021:Fertigstellung Sanierungskonzept   240.000,00      20.000,00      20.000,00      30.000,00           0,00           0,00
+  >           K 2130 BW 010 - Brücke
+  >           über die Salza OD
+  > 03.0059   Zappendorf              Sanierung verschoben - ab 2024                20.000,00           0,00           0,00           0,00           0,00           0,00
+  > 05.     Radwege
+  >           K 2680 Radweg OD
+  > 05.0004 Beuna                     2019/2020 Ersatz Asphaltdeckschicht           25.000,00      20.000,00      20.000,00           0,00           0,00           0,00
+  >                                                            522100 Summe 5.984.200,00        4.242.700,00   3.556.200,00   3.700.200,00   3.578.100,00   3.818.100,00
+  >
+  >                                                                   Nachtrag                                  -686.500,00
+  >                                                                                                                                                                        49
+  > ```
+
+- Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 50, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2019 | 2020 | NT 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|
+|  | Erwerb Grund und Boden/Gebäude und Aufbauten |  |  |  |  |  |  |
+| 11171-Q031100-01.0000 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | 0,0 | Erwerb verschiedener Grundstücke |
+| 11171-Q031100-01.0001 - VWG Schloss | 0,0 | 72,9 | 72,9 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 11171-Q031100-01.0004 - Domplatz 2 | 0,0 | 5,5 | 5,5 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 11171-Q031100-01.0005 - Domstraße 4 | 0,0 | 11,0 | 11,0 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 11171-Q031100-01.0007 - | 0,0 | 16,8 | 16,8 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| Oberaltenburg 7 11171-Q031100-01.0008 - Kloster 5 | 0,0 | 11,0 | 11,0 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 21619-Q031100-01.0034 - Goethe-SekS | 0,0 | 54,4 | 54,4 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 21619-Q031100-01.0006 - Goethe-SekS | 0,0 | 7,1 | 7,1 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 21712-Q031100-01.0008 - | 0,0 | 23,6 | 23,6 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. Errichtung 2 Klassenzimmer und |
+| SK "Quer-Bunt" Domgymnasium 21611-Q032100-01.0128 | 684,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanitäranlage in Massivbauweise |
+| SK "An der Doppelkapelle"Landsberg | 0,0 | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Abriss Garage |
+| 21622-Q032100-01.0137 | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | Errichtung Fertigteilgarage |
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |  |
+| 21625-Q032100-01.0140 | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | Errichtung Fertigteilgarage |
+| Sporthalle Landsberg |  |  |  |  |  |  |  |
+| 42415-Q032100-01.0160 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Errichtung Fertigteilgarage Erwerb Immobilie Streichwehr, |
+| Burganlage Querfurt 25212.Q032100.01.0023 | 0,0 | 197,0 | 165,0 | 0,0 | 0,0 | 0,0 | Reduzierung Rückkaufkosten lt. Verkehrswertgutachten |
+
+- Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 51, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2019 | 2020 | NT 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|
+| 031100/032100 gesamt | 694,0 | 409,3 | 377,3 | 100,0 | 10,0 | 0,0 |  |
+| Hochbaumaßnahmen |  |  |  |  |  |  |  |
+| Schloss |  |  |  |  |  |  |  |
+| 11171-Q096100-01.0101 | 150,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Planung und Realisierung Aufzug |
+| VG Vorschloss |  |  |  |  |  |  |  |
+| 11171-Q096100-01.0102 | 58,0 | 37,0 | 37,0 | 0,0 | 0,0 | 0,0 | Außenanlagen - Schaffung barierrefreier Zugang |
+| 11171-Q096100-01.0202 | 65,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Bauwerksabdichtung (Außenwände) |
+| VG Domplatz 2 |  |  |  |  |  |  |  |
+| 11171-Q096100-01.0104 | 500,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Georedundanz Rechenzentrum Umbau Nutzflächen |
+| Erweiterung der Maßnahme | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Katastrophenschutzstab |
+| Georedundanz Rechenzentrum VG Blösien |  | VE 300,0 | VE 0,0 |  |  |  |  |
+| (neu) 11171-Q096100-01.0419 | 0,0 | 0,0 | 0,0 | 0,0 | 300,0 | 1.200,0 | Neubau Rechenzentrum Modernisierung und Anpassung FTZ 2. BA Sanierung Gebäude 9, Atem- |
+| FTZ Blösien 11171-Q096100-01.0119 | 900,0 | 590,0 | 590,0 | 0,0 | 0,0 | 0,0 | schutzwerkstatt / Erweiterung durch Ausbau Dachgeschoss für Lager Veterinäramt (110,0 T€) |
+|  | 0,0 | 70,0 | 36,0 | 0,0 | 0,0 | 0,0 | Intermislösung Atemschutzwerkstatt in Waschgarage; zus. Mietcontainer als Übergangslösung Lager Veterinäramt |
+| 11171-Q096100-01.0219 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 3. BA Neubau Halle B |
+| 11171-Q096100-01.0319 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 4. BA Frei- und Verkehrsflächen |
+| VG Fritz-Haber-Straße 7a |  |  |  |  |  |  |  |
+| 11171-Q096100-01.0327 | 66,0 | 66,0 | 66,0 | 0,0 | 0,0 | 0,0 | Sanierung Kelleraußenwände Sanierung Kellergeschoss, Mehrkosten |
+| 11171-Q096100-01.0427 | 189,0 | 0,0 | 0,0 | 140,0 | 0,0 | 0,0 | infolge Bausubstanz |
+| 11171-Q096100-01.0527 | 300,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Herstellung Außenanlage |
+| SK "A. Holst" Mücheln |  |  |  |  |  |  |  |
+| 21612-Q096100-01.0129 | 150,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1. BA Außenanlage, Schulhof mit Abriss Baracke, Kleinspielfeld |
+
+- Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 52, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2019 | 2020 | NT 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  | 2. BA Schulhof, Trockenlegung KG, |
+| 21612-Q096100-01.0229 | 800,0 | 0,0 | 62,9 | 0,0 | 0,0 | 0,0 | Überdachung Haupteingang |
+|  | 0,0 | 0,0 | 0,0 | 40,0 | 0,0 | 0,0 | Kostensteigerung, Überdachung Haupteingang 25 T€, Garage 15 T€ |
+| SK "Bertolt Brecht" Zöschen |  |  |  |  |  |  |  |
+| 21614-Q096100-01.0631 | 0,0 | 0,0 | 0,0 | 300,0 | 0,0 | 0,0 | 1. BA - Schulbushaltestelle; |
+| 21614-Q234100-01.0631 | 0,0 | 0,0 | 0,0 | 300,0 | 0,0 | 0,0 | 100 %ige Förderung ÖPNV |
+| Zuschuss | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 21614-Q096100-01.0331 | 0,0 | 0,0 | 0,0 | 0,0 | 612,5 | 0,0 | 2. BA - Außensportanlage |
+| 21614-Q096100-01.0131 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 45,0 | 3. BA - Trockenlegung Kellergeschoss, Maßnahme verschoben in 2023/24 |
+| 21614-Q096100-01.0231 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 4. BA - Freianlagen / Parkplätze, Maßnahme verschoben in 2025 |
+| SK "J.W. Goethe" Merseburg" |  |  |  |  |  |  |  |
+| 21619-Q096100-01.0134 | 1.775,0 | 240,0 | 240,0 | 0,0 | 0,0 | 0,0 | 2019-Ausbau Gebäude Unteralten-burg |
+|  |  |  |  |  |  | 12 | zur Nutzung als Außenstelle |
+| SK "Prof. Otto Schmeil" Gröbers |  |  |  |  |  |  |  |
+| 21621-Q096100-01.0036 | 0,0 | 0,0 | 0,0 | 0,0 | 1,2 | 0,0 | Restleistungen LPH 9 - Honorar HLS |
+| 21621-Q096100-01.0136 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Außenanlagen, verschoben in 2026/2027 |
+| SK "An der Weinstraße" Höhnstedt |  | VE 1.793,5 | VE 2.983,5 |  |  |  | Energetische Komplexsanierung Schulgebäude, Außenanlage, FUR - |
+| 21624-Q096100-01.0139 (2018: 250 T€) | 0,0 | 1.335,0 | 1.535,0 | 2.483,5 | 1.223,5 | 0,0 | Gesamtkosten 5.592,0T€ |
+|  |  |  |  |  |  | 8 | Container zur Absicherung des |
+|  | 100,0 | 400,0 | 0,0 | 0,0 | 0,0 |  | Unterrichts vor Ort - entfällt |
+| 21624-Q234100-01.0139 | 0,0 | 1.426,5 | 1.575,1 | 2.075,3 | 1.022,4 | 0,0 | FM nach RL Schulinfrastruktur (4.672,8 T€) |
+| Zuschuss | 100,0 | 308,5 | -40,1 | 408,2 | 201,1 | 0,0 | Sanierung Turnhalle (einschl. Mittel aus |
+| Turnhalle 21624.Q096100-01.0162 | 180,0 | 150,0 | 150,0 | 90,0 | 0,0 | 0,0 | 2017 - insges. 1,100,0 T€), Mehrkosten infolge Vergabe und Abarbeitung Restleistung Honorar LPH 9 Erneuerung |
+| SK "Am Petersberg" Wallwitz 21625-Q096100-01.0040 | 0,0 | 0,0 | 0,0 | 2,7 | 0,0 | 0,0 | Außenanlagen |
+
+- Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 53, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2019 | 2020 | NT 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|
+| Gymnasium Querfurt |  | VE 340,0 | VE 1.295,0 |  |  |  | Energetische Komplettsanierung |
+| 21713-Q096100-01.0143 | 335,0 | 115,0 | 0,0 | 1.295,0 | 0,0 | 0,0 | Fenster/Verschattung/Fassade- Wärmeverbundsystem Haus 1 |
+| 21713-Q096100-01.0243 (entfällt) | 80,0 | 320,0 | 0,0 | 0,0 | 0,0 | 0,0 | Maßnahmen zusammengefasst zur Komplettsanierung |
+| 21713-Q096100 | 415,0 | 435,0 | 0,0 | 1.295,0 | 0,0 | 0,0 |  |
+| 21713.Q234100.01.0143 | 0,0 | 747,0 | 0,0 | 1.071,0 | 0,0 | 0,0 | FM nach RL Schulinfrastruktur (1.071,0 T€) |
+| Zuschuss | 415,0 | -312,0 | 0,0 | 224,0 | 0,0 | 0,0 |  |
+| 21713-Q096100-01.0243 |  | VE 0,0 | VE 50,0 |  |  |  |  |
+|  | 0,0 | 0,0 | 30,0 | 396,0 | 0,0 | 0,0 | San. Sekundärsystem Heizung Haus 1 |
+| Burg-Gymnasium Wettin | VE 3.000,0 | VE 2.600,0 | VE 3.200,0 |  |  |  | 2015 - 2022 Ausbau Burg-Gymnasium Wettin 1. BA |
+| 21714-Q096100-01.0144 | 0,0 | 4.190,0 | 4.190,0 | 2.640,0 | 2.579,0 | 0,0 | Mittelburg - Erhöhung 2021/2022 aufgrund Kostenerhöhung |
+|  | 0,0 | 10,0 | 10,0 | 10,0 | 10,0 | 31,0 | Fortführung Bauantrag Unter- /Mittelburg |
+|  | 0,0 | 110,0 | 110,0 | 0,0 | 0,0 | 0,0 | Herstellung Parkplatzgrundstück |
+| Gymnasium Landsberg |  |  |  |  |  |  |  |
+| 21715-Q096100-01.0145 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Abfluftanlage Mensaküche |
+|  | 0,0 | 70,0 | 70,0 | 0,0 | 0,0 | 0,0 | einschl. Fettabscheider und Grundleitung |
+| SekS "Borlach" Bad Dürrenberg |  | VE 0,0 | VE 700,0 |  |  |  | Neubau / Errichtung 8 Klassenzimmer und |
+| 21911.Q096100-01.0246 | 0,0 | 1.300,0 | 1.300,0 | 1.160,0 | 0,0 | 326,0 | Sanitäranlage in Massivbauweise |
+| 21911-Q096100-01.0146 | 0,0 | 6,4 | 6,4 | 0,0 | 0,0 | 0,0 | Neubau Sporthalle (Lph 9) Ausbau Hausmeisterwohnung 2019 / |
+| Schule am Südpark FS (L) Merseburg 22111-Q096100-01.0248 | 0,0 | 0,0 | 119,0 | 0,0 | 0,0 | 0,0 | 2020; zusätzliche Kosten durch schadhafte Bausubstanz; |
+| FS "Heinrich Kielhorn" Großkayna |  | VE 1.440 | VE 0,0 |  |  |  |  |
+| AST Merseburg | 200,0 | 0,0 | 0,0 | 564,0 | 1.070,0 | 1.800,0 | Ersatzneubau |
+| 22116-Q096100-01.0150 |  |  |  |  |  |  |  |
+| Zentrale schulbezogene Leistungen 24321-096100.06.0048 | 100,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umsetzung bauliche Maßnahmen i. R. IKT- Förderung an verschiedenen Schulen |
+
+- Burg Querfurt – VE 790,4 – VE 1.040,4 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 54, Vorbericht)_
+
+  > ```
+  > Burg Querfurt                                       VE 790,4     VE 1.040,4
+  > Städtebaulicher Denkmalschutz                                                                                Sanierung Wege und Plätze 2. BA incl.
+  > 25212-Q096104-01.0123                     1.138,0        580,4          580,4      661,8     378,6       0,0 Ver-/Entsorgungsleitungen
+  > Zuweisungen an Stadt Querfurt                                                                                20 % Eigenanteil Städtebaulicher
+  >                                               0,0         90,0           90,0      112,0      65,0       0,0
+  > 25212-Q231201-01.0123                                                                                        Denkmalschutz
+  > Zuweisungen von Stadt Querfurt
+  >                                             967,3        450,0          450,0      562,0     321,8       0,0 85% der förderfähigen Gesamtausgaben
+  > 25212-Q234200-01.0123
+  > Zuschuss                                    170,7        220,4          220,4      211,8     121,8       0,0
+  > Schülerwohnheim Leuna
+  >                                                                                                                Fassade / Gerüst- und Dacherneuerung
+  > 36711-Q096100-01.0154                        30,0         40,0           40,0      455,0       0,0       0,0
+  >                                                                                                                (200,0T€)
+  > 36711-Q096100-01.0254                        20,0        176,0          176,0        0,0       0,0       0,0 Trockenlegung Kellergeschoss
+  > 36711-Q096100-01.0354                        40,0          0,0            0,0        0,0     200,0       0,0 Heizung
+  > 36711-Q096100-01.0454                         0,0          0,0            0,0        0,0       0,0     150,0 Bodenbelag
+  > Merseburger Rischmühlenhalle
+  > 42411-Q096100-01.0156                       295,0          0,0            0,0        0,0       0,0       0,0 Ersatzinvestition Sportboden
+  > 42411-Q096100-01.0256                         0,0        295,0          295,0        0,0       0,0       0,0 Tribüne
+  > 42411-Q234100-01.0156/256                   147,5        147,5          147,5        0,0       0,0       0,0 Anteil Sportstättenförderung 50%
+  > Zuschuss                                    147,5        147,5          147,5        0,0       0,0       0,0
+  >
+  > Zusammenfassung für:                                                                                         Prioritätenliste gemäß RL über die
+  >  24321-234100 - Zuschuss gemäß RL                                                                            ausgewählten Schulbaumaßnahmen
+  >                                               0,0     2.173,5        1.575,1     3.446,3   1.022,4       0,0 durch KT zu beschließen
+  > Schulinfrastruktur, nachrichtlich
+  >                 Gesamtausgaben Hochbau    7.471,0    10.190,8        9.733,7    10.350,0   6.439,8   3.552,0
+  >              Gesamteinnahmen Hochbau      1.114,8     2.771,0        2.172,6     4.008,3   1.344,2       0,0
+  >                        Zuschuss Hochbau   6.356,2     7.419,8        7.561,1     6.341,7   5.095,6   3.552,0
+  >                                     VE                7.263,9        9.268,9
+  >                                                                                                                                                       54
+  > ```
+
+- I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 55, Vorbericht)_
+
+
+| Produkt/SK | Projekt |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| 54211.041100 | Grund und Boden des Infrastrukturvermögens |  | 35,0 | 110,0 | 110,0 | 39,0 | 36,0 | 37,0 | Grunderwerb |
+| 54211.096200 |  |  |  |  |  |  |  |  |  |
+| 02.0005 | K 2108 - L 159 Salzmünde FS - Gödewitz |  | 20,0 | 35,0 | 35,0 | 0,0 | 0,0 | 0,0 | 2019-2020: Ersatzneubau Durchlass bei Gödewitz Wurper Straße in Brachstedt i. V. mit Deckensanierung |
+| 54211.096200 02.0010 | K 2113 - L 144 Brachstedt - Wurp |  | 0,0 | 360,0 | 360,0 | 0,0 | 0,0 | 0,0 | Erhaltungsaufwand |
+|  | Zuwendungen vom Land |  | 0,0 | 288,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 72,0 | 360,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200 |  |  |  |  |  |  |  |  |  |
+| 02.0015 | K 2118 - K 2125 Neutz FS - Deutleben |  | 37,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2017-2019: DL Neutz (aus 522100 - Neubau notwendig) |
+| 54211.096200 | K 2121 - L 144 - Löbejün - L 135 |  |  | VE 158,1 | VE 0,00 |  |  |  |  |
+| 02.0018 |  |  | 0,0 | 42,4 | 0,0 | 42,4 | 93,1 | 874,5 | 2021-2023: 3. BA FS ab OD in Richtung A 14 |
+|  | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2022-2025: 4. BA FS ab OD in Richtung A 14 |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 42,4 | 0,0 | 42,4 | 93,1 | 874,5 |  |
+| 54211.096200 | K 2126 - L 145 - Kaltenmark - Krosigk - L 147 |  |  | VE 225,0 | VE 158,1 |  |  |  | 2018-2021: 3. BA FS Krosigk-N. H. |
+| 02.0023 | Merbitz |  | 1.120,0 | 1.049,0 | 1.183,0 | 170,0 | 85,0 | 75,0 | vNK 4337027 nNK 4337028 / 1.630 - 2.440 |
+| 014100 02.0023 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2022-2025: 4. BA OD Kaltenmark vNK 4337027 nNK 4337028 / 0.000 - 0.400 |
+|  | Zuwendungen vom Land |  | 637,1 | 822,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2022-2025: 5. BA FS N.H. - Zuf. Komp.-Anl. vNK 4337027 nNK 4337028 / 2.700 - 3.798 |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss |  | 482,9 | 227,0 | 1.183,0 | 170,0 | 85,0 | 75,0 |  |
+| 54211.096200 | K 2128 - L 156 Schochwitz OT Krimpe FS - |  | VE 1.687,0 | VE 1.605,0 |  |  |  |  |  |
+| 02.0027 | L159 |  | 69,0 | 721,0 | 722,1 | 1.787,0 | 0,0 | 0,0 | 2020-2021: 2. BA BW 020 bis L 159 km 1,422 bis 2,582 |
+| 014100 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 0,0 | 0,0 | 0,0 | 474,0 | 0,0 | RW-Kanal WAZV Saalkreis i. V. mit 2. BA |
+| 02.0027 | Zuwendungen vom Land |  | 0,0 | 577,2 | 410,1 | 820,1 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 29,0 | 0,0 | 379,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 69,0 | 114,8 | 312,0 | 587,9 | 474,0 | 0,0 |  |
+| 54211.014100 | K 2133 -Immaterielles Vermögen |  | VE 200,00 | VE 0,00 |  |  |  |  |  |
+| 02.0032 |  |  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | 200,0 | RW-Kanal Drobitz, BM des WAZV Saalkreis |
+| 54211.096200 | K 2134 - K 2135 Oppin - über BAB 14 - |  | VE 300,00 | VE 0,00 |  |  |  |  |  |
+| 02.0033 | Gutenberg - Sennewitz - L 145 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 200,0 | 2023-2026: 1. BA OD Oppin + FS ab L141 bis OD Gutenberg |
+| 014100 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 12,5 | 0,0 | 0,0 | 100,0 | 0,0 | RW-Kanal Gutenberg, BM des WAZV Saalkreis |
+| 02.0033 | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 12,5 | 0,0 | 0,0 | 100,0 | 200,0 |  |
+
+- I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 56, Vorbericht)_
+
+
+| Produkt/SK | Projekt |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| 54211.096200 | K 2137 -L 143 Landsberg - Gütz - B 100 - |  |  | VE 350,0 | VE 0,0 |  |  |  |  |
+| 02.0036 | Wölls - Petersdorf - Spickendorf |  | 765,6 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | K 2137 Landsberg/ Gütz MW-Kanalausbau des WAZV |
+| 014100 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | 350,0 | Saalkreis |
+| 02.0036 | Zuwendungen vom Land |  | 621,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 41,5 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 102,8 | 25,0 | 0,0 | 0,0 | 0,0 | 350,0 |  |
+|  | K 2139 - L 167 Dieskau OT Zwintschöna - |  |  | VE 100,0 | VE 0,0 |  |  |  |  |
+| 54211.096200 02.0038 | Kleinkugel-Naundorf über BAB 14-L165- Klepzig-L168 |  | 0,0 | 0,0 | 0,0 | 50,0 | 0,0 | 0,0 | Ersatzneubau DL zw.Reußen+Klepzig |
+| 014100 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 12,5 | 0,0 | 0,0 | 0,0 | 0,0 | K 2139 Reinsdorf MW-Kanalausbau des WAZV Saalkreis |
+| 02.0038 |  | Zuschuss | 0,0 | 12,5 | 0,0 | 50,0 | 0,0 | 0,0 |  |
+| 54211.014100 | K 2140 -Immaterielles Vermögen |  | VE 180,0 | VE 0,0 |  |  |  |  |  |
+| 02.0039 |  |  | 0,0 | 17,0 | 0,0 | 0,0 | 0,0 | 180,0 | RW-Kanal Gollma, BM des WAZV Saalkreis |
+| 54211.096200 02.0040 | K 2141 - LK-Grenze z. Land Sachsen - Sietzsch - Emsdorf - Reußen |  | 41,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2017-2019: DL Sietzsch |
+| 54211.096200 02.0041 | K 2142 - K 2140 Sietzsch OT Lohnsdorf - Ems- dorf - Bageritz - L165 - LK-Grenze Sachsen |  | 0,0 | 0,0 | 0,0 | 8,0 | 0,0 | 55,0 | 2021-2023 Ersatzneubau DL bei Bageritz |
+| 54211.096200 | K 2144 - L 168 Gröbers OT Osmünde - |  |  | VE 855,0 | VE 0,0 |  |  |  |  |
+| 02.0043 | Naundorf - Dölbau - LK-Grenze Stadt Halle |  | 0,0 | 18,0 | 0,0 | 0,0 | 30,0 | 855,0 | 2022-2023: 2. BA OD Naundorf - Umplanung und Bau RW-Kanal Gem. Kabelsketal i. V. mit Ausbau 1. BA OD |
+| 014100 | Immaterielles Vermögen RW-Einleitung |  | 56,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Naundorf |
+| 02.0043 | Zuwendungen vom Land |  | 1,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 119,0 |  |
+|  |  | Zuschuss | 54,9 | 18,0 | 0,0 | 0,0 | 30,0 | 736,0 |  |
+| 54211.014100 | Immaterielles Vermögen RW-Einleitung |  | 90,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | RW-Kanalausbau Stadtwerke Leuna |
+| 02.0066 |  |  |  |  |  |  |  |  |  |
+| 54211.014100 02.0077 | K 2267 - Immaterielles Vermögen |  | 160,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | K 2267 Dornstedt / Asendorf - noch keine Vereinbarung RW-Kanalausbau WAZV |
+| 54211.096200 | K 2268 - LK-Grenze MSH - L176 Schraplau |  | VE 73,0 | VE 0,0 |  |  |  |  |  |
+| 02.0078 |  |  | 0,0 | 78,0 | 78,0 | 304,0 | 562,0 | 0,0 | 2020-2022: Planung und Bau OD Schraplau |
+|  | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 0,0 | 0,0 | 0,0 | 80,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 78,0 | 78,0 | 304,0 | 482,0 | 0,0 |  |
+| 54211.096200 | K 2269 - B180 (OD Farnstädt)-Alberstedt-LK- |  | VE 247,0 | VE 0,0 |  |  |  |  |  |
+| 02.0079 | Grenze MSH (Richtung Röblingen am See) |  | 87,0 | 93,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1. BA Bau OD Alberstedt - verschoben |
+|  | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 87,0 | 93,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200 02.0081 | K 2271 - OD Gatterstedt |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+
+- I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 57, Vorbericht)_
+
+
+| Produkt/SK | Projekt |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| 014100. |  |  |  |  |  |  |  |  |  |
+|  | Immaterielles Vermögen RW-Einleitung |  | 216,0 | 35,7 | 0,0 | 0,0 | 160,0 | 0,0 | Gatterstädt RW-Kanalausbau Abwasserbetrieb Querfurt |
+| 02.0081 |  | Zuschuss | 216,0 | 35,7 | 0,0 | 0,0 | 160,0 | 0,0 |  |
+| 54211.014100 | K 2272 - Immaterielles Vermögen |  | VE 64,0 | VE 64,0 |  |  |  |  | Gatterstädt RW-Kanalausbau Abwasserbetrieb |
+| 02.0082 |  |  | 43,0 | 0,0 | 0,0 | 64,0 | 0,0 | 0,0 | Querfurt |
+| 54211.096200 | K 2268 050 - Stützmauer Schraplau |  | VE 310,0 | VE 0,0 |  |  |  |  |  |
+| 03.0025 |  |  | 0,0 | 0,0 | 0,0 | 410,0 | 0,0 | 0,0 | Bau einer Stützmauer OD Schraplau (einschl. Mittel aus |
+|  | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2014+2016 = 400,0 T€) |
+|  |  | Zuschuss | 0,0 | 0,0 | 0,0 | 410,0 | 0,0 | 0,0 |  |
+| 54211.096200 03.0030 | K 2177 BW 010 - Brücke über die Luppe bei Luppenau/Tragarth |  | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | 67,0 | 2025: Ersatzneubau Gehwegbrücke |
+|  | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | 67,0 |  |
+| 54211.096200 | K 2178 BW 010 - Brücke über den Auegraben |  |  | VE 155,0 | VE 155,0 |  |  |  | VE für 2021:5T€; für 2022: 55T€; für 95T€ |
+| 03.0031 | Dölk |  | 35,0 | 55,0 | 55,0 | 5,0 | 55,0 | 685,0 | 2023: Ersatzneubau |
+|  | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 35,0 | 55,0 | 55,0 | 5,0 | 55,0 | 685,0 | 2017: Planung |
+| 54211.096200 03.0055 | K 2271 BW 060 Klaustalgraben Gatterstädt |  | 23,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2018-2019: Ersatzneubau |
+| 54211.096200 03.0057 | K 2127 020 - Abwassergraben Zaschwitz |  | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | 15,0 | 2024: Ersatzneubau |
+| 54211.096200 03.0059 | K 2130 010 - Salzke Zappendorf |  | 0,0 | 0,0 | 0,0 | 60,0 | 55,0 | 65,0 | 2024: Ersatzneubau |
+|  | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 0,0 | 0,0 | 60,0 | 55,0 | 65,0 | Kostenerhöhung im Rahmen der Ausführung |
+| 03.0060 54211.096200 | K 2130 BW 020 Brücke über Laweke Zappendorf |  | 0,0 | 45,0 | 45,0 | 0,0 | 0,0 | 0,0 | BW 020 über Laweke Zappendorf ab 2022 Planung |
+| 54211.096200 03.0065 | K 2139 010 - Bach bei Kleinkugel |  | 0,0 | 0,0 | 0,0 | 0,0 | 65,0 | 30,0 | 2025: Ersatzneubau 2017-2019: Planung |
+| 03.0073 54211.096200 | hlit Köt K 2172 010 - Brücke über den Augraben bei Kötschlitz |  | 0,0 | 616,0 | 60,0 | 0,0 | 636,0 | 0,0 | 2022 Ersatzneubau |
+|  | Zuwendungen vom Land |  | 0,0 | 492,8 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 123,2 | 60,0 | 0,0 | 636,0 | 0,0 |  |
+| 54211.096200 03.0075 | K 2178 015 - Gehwegbrücke bei Zweimen |  | 0,0 | 25,0 | 25,0 | 0,0 | 0,0 | 0,0 | Planung und Neubau der Gehwegbrücke |
+
+- I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 58, Vorbericht)_
+
+
+| Text 1 | Text 2 | Text 3 | Text 4 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Spalte 6 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 54211.096200 | Neubau Radwege im Landkreis |  |  |  |  |  |  |  |  | straßenbegleitende Radwege in Baulastträgerschaft des |
+|  |  |  |  | 0,0 | 50,0 | 0,0 | 300,0 | 0,0 | 400,0 | Landkreises Saalekreis |
+| 05.0000 | Zuwendungen vom Land |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  | Zuschuss | 0,0 | 50,0 | 0,0 | 300,0 | 0,0 | 400,0 | 2018/2019: Planung |
+| 54211.096200 05.0002 | K 2266 Radweg Obhausen - Nemsdorf-Göhrendorf |  |  | 40,0 | 0,0 | 0,0 | 160,0 | 0,0 | 0,0 | 2021 Bau |
+|  |  | Anlagen im Bau - Tiefbaumaßnahmen |  | 2.237,6 | 3.187,4 | 2.563,1 | 3.296,4 | 1.681,1 | 3.321,5 |  |
+|  |  |  | Immaterielles Vermögen | 565,0 | 127,7 | 0,0 | 64,0 | 734,0 | 730,0 |  |
+|  |  |  | Zuwendungen vom Land | 1.259,5 | 2.180,0 | 410,1 | 820,1 | 0,0 | 0,0 |  |
+|  |  | Anteil Gemeinden/Gemeindeverbänden |  | 41,5 | 29,0 | 0,0 | 379,0 | 80,0 | 119,0 |  |
+|  |  | Zuschuss Baumaßnahmen gesamt |  | 1.501,6 | 1.106,1 | 2.153,0 | 2.161,3 | 2.335,1 | 3.932,5 |  |
+
+- Zuwendungen an Dritte für investive Maßnahmen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 59, Vorbericht)_
+
+  > ```
+  > Zuwendungen an Dritte für investive Maßnahmen
+  > 54211.096203   Kreuzungsausbau L 181 / K 2174                      8,0       0,0       0,0       0,0       0,0       0,0 Baumaßnahmen LSBB LSA
+  > 04.0017        Zuwendungen vom Land                                0,0       0,0       0,0       0,0       0,0       0,0
+  >                                                     Zuschuss       8,0       0,0       0,0       0,0       0,0       0,0
+  > 54211.096203   Kreuzungsausbau K 2135 BÜ Niemberg                  0,0    180,0     180,0        0,0       0,0       0,0 Ausbau Bahnübergang Niemberg durch DB AG
+  > 04.0020        Zuwendungen vom Land                                0,0      0,0       0,0        0,0       0,0       0,0
+  >                                                   Zuschuss         0,0    180,0     180,0        0,0       0,0       0,0
+  > 54211.096203   Kreuzungsausbau K 2135 BÜ Braschwitz               0,0      130,0       0,0       0,0       0,0       0,0 Ausbau Bahnübergang Braschwitz durch DB AG
+  > 04.0021        Zuwendungen vom Land                               0,0      104,0       0,0       0,0       0,0       0,0
+  >                                                     Zuschuss      0,0       26,0       0,0       0,0       0,0       0,0
+  > 54211.096203   Kreuzungsausbau K 2136 BÜ Niemberg               330,0        0,0       0,0       0,0       0,0       0,0 Ausbau Bahnübergang Niemberg durch DB AG
+  > 04.0022        Zuwendungen vom Land                               0,0        0,0       0,0       0,0       0,0       0,0
+  >                                                   Zuschuss      330,0        0,0       0,0       0,0       0,0       0,0
+  >                Gesamtausgaben Investitionen Dritter gesamt      338,0      310,0     180,0       0,0       0,0       0,0
+  >                                  Zuwendungen vom Land             0,0      104,0       0,0       0,0       0,0       0,0
+  >                      Zuschuss Investitionen Dritter gesamt      338,0      206,0     180,0       0,0       0,0       0,0
+  >                                    Gesamtausgaben Tiefbau      3.175,6   3.735,1   2.853,1   3.399,4   2.451,1   4.088,5
+  >                              Zuwendungen vom Land gesamt       1.259,5   2.284,0     410,1     820,1       0,0       0,0
+  >                       Anteil Gemeinden/Gemeindeverbänden          41,5      29,0       0,0     379,0      80,0     119,0
+  >                                   Zuschuss Tiefbau gesamt      1.874,6   1.422,1   2.443,0   2.200,3   2.371,1   3.969,5
+  >                                                        VE                4.904,1   1.982,1
+  >                                                                                                                                                                       59
+  > ```
+
+- Haushaltsplan 2020 - Investitionen bewegliches Anlagevermögen – Anlage 3 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 60, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sach- konto | Plan 2019 | Plan 2020 | Nachtrag 2020 | Finanzplan 2021 | Finanzplan 2022 | Finanzplan 2023 | Finanzplan 2024 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Verwaltungssteuerung, Kreistag | 11111 | 082200 | 500 | 600 | 600 | 3.000 | 0 | 0 | 0 | 2020:Diktiergerät ; 2021: Transportkisten für Abstimmsystem – Kreistagmitglieder |
+| Finanzmanagement | 11121 | 012100 | 0 | 0 | 100.000 | 0 | 0 | 0 | 0 | Dokumentenmanagementsystem |
+| Personalmanagement | 11141 | 082200 | 1.900 | 0 | 0 | 0 | 0 | 0 |  |  |
+| Informationsverarbeitung | 11161 | 012100 | 200.000 | 100.000 | 100.000 | 241.000 | 100.000 | 100.000 | 150.000 | IT-Arbeitsplatzausstattung Software/Lizenzen (mehr als 150 € netto) |
+|  |  | 082107 | 1.200.000 | 580.000 | 580.000 | 4.500 | 542.500 | 574.200 | 900.000 | IT-Arbeitsplatzausstattung Hardware (mehr als 1.000 € netto) 2024: Georedundanz Domplatz 2 |
+|  |  | 082207 | 300.000 | 100.000 | 100.000 | 193.100 | 100.000 | 100.000 | 150.000 | IT-Arbeitsplatzausstattung Hardware (mehr als 150 bis 1.000 € netto) |
+|  |  | 082110 | 0 | 0 | 0 | 561.400 | 0 | 0 | 0 | Rechenzentrum - Aufrechterhaltung der zentralen Betriebsinfrastruktur |
+| Immobilienmanagement | 11171 | 071100 | 0 | 11.300 | 11.300 | 0 | 0 | 0 | 0 | Kippanhänger für Burg Querfurt und Fahrzeug für Umweltamt |
+|  |  | 073100 | 2.500 | 30.000 | 30.000 | 10.000 | 5.000 | 10.000 | 10.000 | Erweiterung Schließanlage in verschiedenen Objekten |
+|  |  | 082100 | 60.000 | 25.000 | 25.000 | 20.000 | 0 | 0 | 0 | Wegeleitsystem |
+|  |  | 082108 | 8.000 | 1.500 | 1.500 | 2.500 | 1.500 | 1.500 | 1.500 | Möbel über 1.000 € netto für die gesamte Verwaltung |
+|  |  | 082200 | 3.300 | 1.400 | 1.400 | 1.400 | 1.400 | 1.400 | 1.400 | Freischneider, Rasentrimmer |
+|  |  | 082208 | 65.900 | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 | Möbel unter 1.000 € netto für die gesamte Verwaltung |
+| Öffentlichkeitsarbeit | 11183 | 082100 | 1.200 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+|  |  | 082200 | 300 | 1.000 | 1.000 | 0 | 0 | 0 | 0 | Messewand |
+| Lebensmittelüberwachung | 12231 | 082200 | 500 | 1.000 | 1.000 | 400 | 0 | 400 | 400 | Eichfähige Thermometer |
+| Schlachttier- und Fleischuntersuchung | 12232 | 082100 | 0 | 1.400 | 1.400 | 0 | 0 | 0 |  | Gesetzeskonforme Mikroskope |
+| Tierseuchenbekämpfung/ Tierschutz | 12241 | 082200 | 1.000 | 400 | 400 | 0 | 0 | 0 |  | Eichfähiges Thermometer |
+| Angelegenheiten des Straßenverkehrs | 12251 | 073100 | 0 | 3.500 | 3.500 | 0 | 0 | 0 | 0 | Klimaanlage Technikraum |
+| Fahrerlaubnisse, KfZ-Angelegenheiten | 12261 | 073100 | 0 | 3.500 | 3.500 | 0 | 0 | 0 | 0 | Klimaanlage Technikraum |
+| Brandschutz | 12621 | 071100 | 0 | 0 | 0 | 70.000 | 0 | 0 | 0 | 2021: Ersatzbeschaffung Fahrzeug Fernmeldegruppe/FTZ |
+|  |  | 073100 | 2.400 | 0 | 0 | 0 | 125.000 | 192.500 | 0 | 2022: BOS Netzmodernisierung 2023: Austausch digitaler Alarmumsetzer |
+|  |  | 073100-01.0019 | 200.000 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+|  |  | 082100 | 70.000 | 160.100 | 160.100 | 67.700 | 32.900 | 22.000 | 37.000 | 2020: 4 Digitalfunkgeräte EX (9,2 T€), 20 Pressluftatmer (30,0 T€), 1 Rollwagen für Tragkraftspritzen (3,2 T€), Modernisierung Atemschutzanlage (98,0 T€), 1 Leckdichtkissen (1,2 T€), Basis-Satz Universal-Gully-Dichtkissen (1,6 T€), Prüfsatz Akku-Geräte FTZ (10,3 T€), Stromerzeuger FuTrKw Nord (4,0 T€), Schnelleinsatzzelt für Gefahrguteinheit (2,6 T€) 2021: 15 Pressluftatmer (22,5 T€), Chemikalienschutzanzüge (4,8 T€), 8 Digitalfunkgeräte EX (18,4 T€), |
+|  |  |  |  |  |  |  |  |  | 10 | Messtruppkoffer für Gefahrgut (7,5 T€), 2 Rollwagen Gefahrguteinheit (3,4 T€) 2023: T€)2022: 10 Pressluftatmer (15,0T€), Chemikalienschutzanzüge (7,0 T€), Partikelfilter für LKW FTZ (2,8T€), Planerkosten Redundanz Leitstelle (10,0 Einbindesystem Schläuche FTZ (6,5 T€), Messgerät für Stromerzeuger (2,7 T€), Pressluftatmer (15,0 T€), Chemikalienschutzanzüge (7,0 T€) 2024: 20 Pressluftatmer (30 0 T€) Chemikalienschutzanzüge (7 0 T€) |
+|  |  | 082200 | 25.400 | 66.900 | 66.900 | 18.200 | 33.000 | 43.000 | 33.000 | 2020: 30 Sepura Funkgeräte (30,0 T€), 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€), Ersatz- und Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€), 3 Rohrdichtkissen (1,7 T€), 2 Leckbandagen (1,6 T€), 2 Erkundungstafeln (0,6 T€)6 2021: 10 Lungenautomaten (4,0T€) 10 Atemschutzmasken (2,5T€) Ersatz- und Ausbildungsmaterial für Kreisausbildung (5,0T€) technische Ausstattung der Einheiten für besondere Einsätze (5,1T€), 4 Adalit Lampen (1,6 T€) 2022: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ersatz- und |
+|  |  | 234100 | 0 | -15.600 | -15.600 | 0 | 0 | 0 | 0 | Einheiten für besondere Einsätze (10 0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der 2024: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ersatz- und (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€) Atemschutzmasken (5,0T€) Ersatz- und Ausbildungsmaterial für Kreisausbildung Einheiten für besondere Einsätze (10,0T€) 2023: 20 Lungenautomaten (8,0T€) 20 Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Förderprogramm Brandschutz für Sepura Funkgeräte |
+
+- Haushaltsplan 2020 - Investitionen bewegliches Anlagevermögen – Anlage 3 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 61, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sach- konto | Plan 2019 | Plan 2020 | Nachtrag 2020 | Finanzplan 2021 | Finanzplan 2022 | Finanzplan 2023 | Finanzplan 2024 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Rettungsdienst | 12711 | 073100 | 2.400 | 0 | 0 | 0 | 125.000 | 192.500 | 0 | 2022: BOS Netzmodernisierung 2023: Austausch digitaler Alarmumsetzer |
+|  |  | 012100 |  | 0 | 0 | 4.500 | 0 | 0 | 0 | 2021: App KatRetter |
+|  |  | 082100 | 0 | 0 | 0 | 12.400 | 10.000 | 10.000 | 10.000 | 2021: Planerkosten Redundanz Leitstelle (10,0 T€)Geräte für Behandlungsplatz (2,4 T€) 2022: Geräte für Behandlungsplatz 2023: Geräte für Behandlungsplatz |
+|  |  | 082200 | 0 | 0 | 0 | 2.800 | 2.500 | 2.500 | 2.500 | 2021: Ausstattung Behandlungsplatz 50 (0,6 T€), 3 Aufsteller Pax für med. Verbrauchsmaterial (1,2 T€), 1 Laptop Administration Leitstelle (1,0 T€) 2022: |
+| Katastrophenschutz | 12811 | 073100 | 10.000 | 0 | 0 | 30.000 | 15.000 | 0 | 0 | Ausstattung Behandlungsplatz 50 2023: Ausstattung Behandlungsplatz 50 2021: Ertüchtigung Tankstelle zur Notstromeinspeisung; 2022: Einsatzausstattung Katschutzeinheiten |
+|  |  | 082100 | 3.800 | 15.000 | 0 | 0 | 0 | 0 | 8.500 | 2020: 4 Rollwagen für GW Dekon P 2024: 2 mobile Tankanlagen (8,5 T€), |
+|  |  | 082200 | 10.700 | 8.500 | 8.500 | 1.000 | 2.100 | 4.200 | 14.000 | 2020: 2 Adalit Handlampen/ BRN Erkunder (1,3T€), 10 Sepura Funkgeräte inkl. Ladeschalen und Einbau (7,2 T€) 2021: 2 Erkundungstafeln CBRN (1,0 T€), 2022: Tischgarnituren (2,1 T€) 2023: 14 Navigationsgeräte für Einsatzfahrzeuge KatS (4,2 |
+|  |  | 234100 | 0 | -4.000 | -4.000 | 0 | 0 | 0 | 0 | T€), 2024: Digitale Funkgeräte (10,0 T€), Zubehör mobile Tankanlagen (4,0 T€) Förderprogramm Brandschutz für Sepura Funkgeräte |
+| Museum Schloss Merseburg | 25211 | 061100 | 500 | 500 | 500 | 500 | 500 | 500 | 500 | Ankäufe für Sammlungen laut Sammlungskonzeption (Medaillen, Gemälde,…) |
+|  |  | 082100 | 3.000 | 3.000 | 3.000 | 3.000 | 3.000 | 3.000 | 3.000 | Strahlersystem für Raum 25 |
+|  |  | 082200 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Burg Querfurt | 25212 | 082100 | 0 | 5.000 | 5.000 | 1.000 | 15.000 | 1.000 | 1.000 | 1.000 Anschaffung Musealien |
+|  |  | 082200 | 3.000 | 0 | 0 | 500 | 0 | 0 | 0 | 2 passende Leitern zum Regalsystem HORGES |
+| Kreisbauernmuseum | 25213 | 082100 | 6.500 | 5.000 | 5.000 | 2.000 | 0 | 0 | 0 | Beschrifungstafeln vorhandener Muesalien |
+|  |  | 082200 | 1.500 | 1.000 | 1.000 | 7.000 | 0 | 0 | 500 | 1.000 Regal Depot, 6.000 Grundeinrichtung neue Werkstatt |
+| Kreismusikschule "J. J. Quantz" Merseburg | 26311 | 082200 | 4.000 | 4.000 | 4.000 | 4.000 | 4.000 | 4.000 | 4.000 | Musikzubehör |
+| Kreismusikschule "J. J. Quantz" AS Querfurt | 26312 | 082200 | 4.000 | 4.000 | 0 | 6.000 | 6.000 | 6.000 | 4.000 | Musikinstrumente; Tontechnik |
+| Kreismusikschule "Carl Loewe" Halle | 26313 | 082100 | 2.000 | 2.000 | 1.500 | 1.600 | 2.000 | 2.000 | 2.000 | Musikinstrumente |
+|  |  | 082200 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | Musikzubehör |
+| Gesundheitshilfe | 41431 | 082100 | 1.800 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+|  |  | 082200 | 1.000 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Gesundheitsschutz | 41441 | 082200 | 0 | 0 | 20.200 | 0 | 0 | 0 | 0 | Notbetten für Einrichtung eines Notfallkrankenhauses |
+| Abfallwirtschaft | 53710 | 082100 | 1.800 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| ÖPNV | 54711 | 014100-06.0010 | 200.000 | 200.000 | 200.000 | 200.000 | 200.000 | 200.000 | 200.000 | Busförderung an PNVG |
+|  |  | 234100-06.0010 | -200.000 | -200.000 | -200.000 | -200.000 | -200.000 | -200.000 | -200.000 |  |
+|  |  | 014100-06.0011 | 300.000 | 200.000 | 200.000 | 0 | 0 | 0 | 0 | Busförderung an OBS |
+|  |  | 234100-06.0011 | -300.000 | -200.000 | -200.000 | 0 | 0 | 0 | 0 |  |
+| Öffentliche Gewässer/wasserbauliche Anlagen | 55211 | 081100 | 511.000 | 0 | 0 | 615.000 | 0 | 0 | 0 | 2021: Bojenkette "Geiseltalsee Nord" |
+|  |  | 234100 | -511.000 | 0 | 0 | -615.000 | 0 | 0 | 0 | 2021: Bojenkette "Geiseltalsee Nord" |
+| Naturschutz- und Landschaftspflege | 55411 | 082100 | 0 | 5.000 | 5.000 | 0 | 0 | 0 | 0 | Mobiler Weidezaun |
+|  |  | 082200 | 900 | 2.300 | 2.300 | 0 | 0 | 0 | 0 | 2020: Einhand-Kettensäge (0,5), Notstromaggregat (0,3), Reptilienschutzzaun 300 m (1,5); 2021: Freischneider (1,0); Reptilienschutzzaun 100m (0,5); 2022 und 2023 : |
+| Altlastbedingtte Gefahren, Bodenschutz, Abfall 56151 082200 |  |  | 0 | 500 | 500 | 0 | 0 | 0 | 0 | Reptilienschutzzaun 100m - (je 0,5) Minox Wildkamera |
+| Gesamtausgaben Verwaltung: |  |  | 3.212.800 | 1.595.400 | 1.696.100 | 2.136.500 | 1.378.400 | 1.522.700 | 1.585.300 |  |
+|  |  | Zuwendungen: | 1.011.000 | 419.600 | 419.600 | 815.000 | 200.000 | 200.000 | 200.000 |  |
+|  |  | Zuschuss: | 2.201.800 | 1.175.800 | 1.276.500 | 1.321.500 | 1.178.400 | 1.322.700 | 1.385.300 |  |
+
+- Haushaltsplan 2020 - Investitionen bewegliches Anlagevermögen – Anlage 3 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 62, Vorbericht)_
+
+
+| Bezeichnung | Produkt |  | Sach- konto | Plan 2019 | Plan 2020 | Nachtrag 2020 | Finanzplan 2021 | Finanzplan 2022 | Finanzplan 2023 | Finanzplan 2024 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Sekundarschule "Adolf Holst" | 21612 082100 |  |  | 0 | 0 | 0 | 0 | 0 | 40.000 | 0 | 2023: Ausstattung FUR Chemie |
+| Sekundarschule Braunsbedra | 21616 082100 |  |  | 30.000 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| Sekundarschule "J. W. v. Goethe" | 21619 082200 |  |  | 0 | 10.000 | 10.000 | 0 | 0 | 0 | 0 | 2020: Ausstattung Möbel, Küche - Unteraltenburg |
+|  |  |  | 082100 | 0 | 30.000 | 30.000 | 0 | 0 | 0 | 0 | 2020: Ausstattung FUR Physik - Unteraltenburg |
+|  |  |  | 082109 | 0 | 76.000 | 76.000 | 0 | 0 | 0 | 0 | 2020: Ausstattung IT Technik - Unteraltenburg |
+| Sekundarschule Höhnstedt | 21624 082100 |  |  | 0 | 0 | VE 90.000 |  | 0 | 0 | 0 2021: FUR Physik (45,0), FUR Biologie (45,0) |  |
+|  |  |  | 082109 | 0 | 0 | VE 60.000 |  | 0 | 0 | 0 2021: IT Infrastruktur/ Technikraum (60,0) |  |
+|  |  |  | 082100 | 0 | 0 | 0 | 20.000 | 40.000 | 0 | 0 | 2021-2022: Allg. Ausstattung (40,0), Unterrichtsmaterial (20,0) |
+|  |  |  | 082200 | 0 | 0 | 0 | 15.000 | 25.000 | 25.000 | 0 | 2021-2023: Präsentationstechnik |
+| Burggymnasium Wettin | 21714 082200 |  |  | 0 | 0 | 0 |  | VE 173.000 | 0 | 0 2022: Ausstattung Möbel / FUR/ Tafeln - Neubau Mittelburg |  |
+|  |  |  | 082109 | 0 | 0 | 0 |  | VE 160.000 | 0 | 0 2022: Ausstattung IT Technik - Neubau Mittelburg |  |
+| Berufsbildende Schulen | 23111 082200 |  |  | 0 | 40.000 | 40.000 | 0 | 0 | 0 | 0 | 2020: Ausstattung Kabinett Elektrotechnik |
+| Zentrale schulbezogene Leistungen | 24321 082100-06.0048 |  |  | 952.000 | 0 | 843.100 | 0 | 0 | 0 | 0 | 2020: IKT-Richtlinie |
+|  |  |  | 234100-06.0048 | -714.000 | 0 | -632.400 | 0 | 0 | 0 | 0 | 2020: IKT-Förderung |
+|  |  |  | 082100-06.0049 | 0 | 800.000 | 800.000 | 1.490.000 | 1.490.000 | 1.490.000 | 1.501.800 | Digitalpakt Gesamtauszahlung = 6.771.841 (2020-2024) |
+|  |  |  | 234100-06.0049 | 0 | -720.000 | -720.000 | -1.341.000 | -1.341.000 | -1.341.000 | -1.351.700 | Digitalpakt 90% Förderung = 6.094.657 (2020-2024) |
+|  |  |  | 082200-06.0050 | 0 | 0 | 782.000 | 0 | 0 | 0 | 0 | 2020: Sofortprogramm Bund - Digitalpakt |
+|  |  |  | 234000-06.0050 | 0 | 0 | -782.000 | 0 | 0 | 0 | 0 | 2020: Sofortprogramm Bund - Digitalpakt - 100% Förderung |
+|  |  |  | 012109 | 35.000 | 5.000 | 5.000 | 40.000 | 20.000 | 5.000 | 25.000 | Investitionen für gesamte Schulen (Software) |
+|  |  |  | 082109 | 65.000 | 10.000 | 10.000 | 46.000 | 43.000 | 43.000 | 62.000 | Investitionen IT über 1.000 EUR netto |
+|  |  |  | 082209 | 100.000 | 52.500 | 42.500 | 98.000 | 68.500 | 141.000 | 107.000 | Investitionen IT von 150 EUR netto bis 1.000 EUR netto |
+|  |  |  | 082200 | 110.000 | 120.000 | 120.000 | 60.000 | 60.000 | 60.000 | 60.000 | Ausstattung aller schulischen Einrichtungen |
+| Kreisvolkshochschule | 27111 012109 |  |  | 0 | 0 | 0 | 5.000 | 0 | 0 | 5.000 | 2021 und 2024: Lizenz Zertifizierung AZAV |
+|  |  |  | 082100 | 20.000 | 10.000 | 10.000 | 5.000 | 5.000 | 5.000 | 5.000 | Ausstattung Mobiliar / mobiles PC Kabinett |
+| Merseburger Rischmühlen-Halle | 42411 082200 |  |  | 0 | 0 | 0 | 20.000 | 0 | 0 | 0 | 2021: Turnmatten, Bühnenvorhang |
+|  | Gesamtausgaben Schulen: |  |  | 1.312.000 | 1.153.500 | 2.768.600 | 1.949.000 | 2.084.500 | 1.809.000 | 1.765.800 |  |
+|  | Zuwendungen Schulen: |  |  | 714.000 | 720.000 | 2.134.400 | 1.341.000 | 1.341.000 | 1.341.000 | 1.351.700 |  |
+|  |  | Zuschuss Schulen: |  | 598.000 | 433.500 | 634.200 | 608.000 | 743.500 | 468.000 | 414.100 |  |
+| Breitband - EFRE | 53611 |  | 014100-13.0061 |  | 4.301.200 | 1.754.400 | 2.597.200 | 0 | 0 | 0 | Gesamtausz. i.H.v. 4.620.485,10 € ; 90 % Förderung |
+|  |  |  | 234000-13.0061 |  | -1.774.900 | -674.000 | -1.062.900 | 0 | 0 | 0 | Fördermittelbescheide Bund und Land liegen vor ; Planungsleistungen werden nur vom Land gefördert |
+|  |  |  | 234100-13.0061 |  | -2.218.500 | -1.147.900 | -1.274.600 | 0 | 0 | 0 |  |
+| Breitband - ELER |  |  | 014100-13.0062 |  | 71.800 | 1.265.800 | 4.125.300 | 6.899.000 | 190.900 | 0 | Gesamtausz. i.H.v. 12.766.142,00 € ; 90 % Förderung |
+|  |  |  | 234000-13.0062 |  | 0 | -673.100 | -1.791.100 | -2.995.400 | -82.900 | 0 | Fördermittelbescheide Bund und Land liegen vor ; Planungsleistungen werden nur vom Land gefördert ; |
+|  |  |  | 234100-13.0062 |  | -33.400 | -722.100 | -1.921.700 | -3.213.700 | -88.900 | 0 | 2020 enthält auch Fördermittel für Ausz. der Vorjahre |
+|  | Gesamtausgaben Breitband: |  |  |  | 4.373.000 | 3.020.200 | 6.722.500 | 6.899.000 | 190.900 | 0 |  |
+|  | Zuwendungen Breitband: |  |  |  | 4.026.800 | 3.217.100 | 6.050.300 | 6.209.100 | 171.800 | 0 |  |
+|  |  | Zuschuss Breitband: |  |  | 346.200 | -196.900 | 672.200 | 689.900 | 19.100 | 0 |  |
+|  |  |  | Gesamtausgaben: | 4.524.800 | 7.121.900 | 7.484.900 | 10.808.000 | 10.361.900 | 3.522.600 | 3.351.100 |  |
+|  |  |  | Zuwendungen: | 1.725.000 | 5.166.400 | 5.771.100 | 8.206.300 | 7.750.100 | 1.712.800 | 1.551.700 |  |
+|  |  |  | Zuschuss gesamt: | 2.799.800 | 1.955.500 | 1.713.800 | 2.601.700 | 2.611.800 | 1.809.800 | 1.799.400 |  |
+
+- Freiwillige Zuweisungen und Zuschüsse des Landkreises Saalekreis einschließlich Projektförderung in EURO – Anlage 4 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 63, Vorbericht)_
+
+
+| SK | Sonstige Zuschüsse an | Plan 2020 | Erhöhung | Minderung Nachtrag | 2020 |
+|---|---|---|---|---|---|
+| 11111.531800 | politische Verbände | 3.000 | 0 | 0 | 3.000 |
+| 11114.527113-13.0046 | Förderprogramm "Demografie - Wandel gestalten" *1 | 20.000 | 0 | 0 | 20.000 |
+| 11131.527100 (alt: 11114) | Familienbeauftragte - Projekt "Audit Beruf und Familie" |  |  |  | 0 |
+| 12241.527119 | Abschussprämie | 0 | 15.000 | 0 | 15.000 |
+| 12621.531800 | Kreisfeuerwehrverband | 5.000 | 0 | 0 | 5.000 |
+| 12811.531800 | Katastrophenschutz | 30.000 | 0 | 0 | 30.000 |
+| 24321.531800 | Leseförderung und Planetarium | 3.500 | 0 | 0 | 3.500 |
+| Schulen/527118 | Innovationszuschuss | 10.000 |  |  | 10.000 |
+| 28121.531700/531703 | Kultur- und Heimatpflege (Goethe Theater) | 410.000 | 0 | 0 | 410.000 |
+| 28121.531800 | Kultur- und Heimatpflege | 30.000 | 0 | 5.000 | 25.000 |
+| 28121.531801 | Museum Petersberg | 164.000 | 0 | 0 | 164.000 |
+| 28121.531805 | Kulturförderung - Förderung Regionalentwicklung | 0 | 0 | 0 | 0 |
+| 33111.531810 | Wohlfahrtsverbände - Behindertenfahrdienst | 55.000 | 0 | 15.000 | 40.000 |
+| 33111.531820 | Wohlfahrtsverbände - Verträge bzw. langfristige Förderung | 49.100 | 0 | 2.300 | 46.800 |
+| 33111.531830 | Wohlfahrtsverbände - Institutionelle Förderung | 57.400 | 0 | 6.800 | 50.600 |
+| 33111.531840 | Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen | 19.200 | 0 | 2.600 | 16.600 |
+| 35172 | Stabstelle Soziale Steuerung (neu ab 2019) *1 | 352.600 | 0 | 17.700 | 334.900 |
+| 35181.5315... | Programme zur Schaffung sozialversicherungspflichtiger Arbeitsplätze | 0 | 0 | 0 | 0 |
+| 36111.531807 | Förderung von Kindern in Tageseinrichtungen | 70.000 | 0 | 0 | 70.000 |
+| 36251.531804 | Bundesprogramm "Demokratie leben"*1 | 5.000 | 0 | 0 | 5.000 |
+| 36251.531805 | Förderung von Kindern und Familien von einkommensschwachen Familien | 50.000 | 0 | 0 | 50.000 |
+| 36311.527100 | Jugendsozialarbeit - Team Prävention | 80.000 | 0 | 0 | 80.000 |
+| 41411.531800 | Zuschüsse Gesundheitsförderung | 20.000 | 0 | 1.000 | 19.000 |
+| 41431.531505 | Soziale Teilhabe am Arbeitsmarkt | 0 |  |  | 0 |
+| 41431.531701/531801 | Gesundheitshilfe - freiwillige Leistungen | 58.800 | 3.200 | 0 | 62.000 |
+| darunter: | Schwangerenberatung durch AWO Regionalverband | 1.500 | 0 | 0 | 1.500 |
+|  | Gesundheits- und Ernährungsberatung sowie Bewegungsförderung 41431.531801 | 10.000 | 3.200 | 0 | 13.200 |
+|  | Suchtpräventionskraft 41431.531701 | 42.300 | 0 | 0 | 42.300 |
+|  | Hilfen Familienplanung 41431.527100 | 5.000 | 0 | 0 | 5.000 |
+| 42111.531800 | Sportverbände | 100.000 | 0 | 25.000 | 75.000 |
+| 52311.531800 | Denkmalpflege | 50.000 | 0 | 0 | 50.000 |
+| 55211.531506 | Zuschuss an ASG nach Teilhabechancengesetz | 0 | 19.500 | 0 | 19.500 |
+| 55411.531506 | Zuschuss an ASG nach Teilhabechancengesetz | 10.000 | 0 | 0 | 10.000 |
+| 55411.531800 | Zuschuss für naturschutzrechtliche Maßnahmen | 5.000 | 0 | 3.000 | 2.000 |
+| 56151.531506 | Zuschuss an ASG nach Teilhabechancengesetz | 0 | 12.000 | 0 | 12.000 |
+| 57111.527100 | Regionalbudget I - V *1 |  |  |  | 0 |
+| 57111.543113-13.0079 | Radverkehrskonzept *1 | 0 | 20.000 | 0 | 20.000 |
+| 57111.527113-13.0049 | Gründerpreis *1 | 0 | 0 | 0 | 0 |
+| 57111.527113/543113-13.0083 | Projektmanagement Strukturwandel - Leuchtturmprojekte | 0 | 50.000 | 0 | 50.000 |
+| 57111.527120 | Strukturwandel Braunkohle GRW | 53.600 | 0 | 0 | 53.600 |
+| 57111.527130 | "Unternehmen Revier" *1 | 0 | 4.200 | 0 | 4.200 |
+| 57111.531800 | Zuschuss für Gründungsberater Mitz GmbH | 4.200 | 0 | 1.000 | 3.200 |
+| 57111.531800 | Zuschuss an Geo-Naturpark "Saale-Unstrut-Triasland" für "Kreisübergreifende Radwegestruktur" (in Kooperartion mit dem BLK) *1 | 5.000 | 0 | 0 | 5.000 |
+| 57311.531506 | Investitionszuschuss an die Carl-von-Basedow-Klinikum Saalekreis gGmbH | 500.000 | 0 | 0 | 500.000 |
+| 57511.531506 (alt: 28121.527101) Ausbau der Beschilderung bedeutsamer Rad- und Wanderwege im Saalekreis - ASG M |  | 10.000 |  |  | 10.000 |
+| 57511.531811 (alt: 28121) | Förderprojekt "Touristische Wegweisung Geiseltal" *1 | 31.900 | 127.500 |  | 159.400 |
+|  | *1 Eigenanteil des Landkreises | 2.262.300 | 251.400 | 79.400 | 2.434.300 |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 67, Vorbericht)_
+
+
+| Produkt / Projekt / Kostenträger |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|
+| VG Schloss Merseburg - 01 |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. Werterhaltung |
+|  |  |  | 40,0 | 0,0 | 0,0 | 0,0 | 0,0 | restaurat. Voruntersuchung, Bedarfsermittlung Sandsteinsanierung |
+|  |  |  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung öffentliches WC |
+|  |  |  | 30,0 | 0,0 | 0,0 | 0,0 | 42,0 | Planung und Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 2,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 11171-521100 gesamt | 145,0 | 52,0 | 50,0 | 50,0 | 92,0 |  |
+| 11171-521101 |  |  | 23,2 | 23,2 | 23,2 | 23,2 | 23,2 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102 | 11171-521102-01.0201 |  | 100,0 | 50,0 | 100,0 | 500,0 | 0,0 | Sanierung Fenster: Sanierungsarbeiten lt. Gutachten / Sanierung Sandsteingewände / Restaurierung Sandsteinelemente |
+|  | 11171-521102-01.0301 |  | 200,0 | 0,0 | 200,0 | 0,0 | 0,0 | Sanierung innerer Schlosshof inkl. Entwässerung einschl. archäologische Untersuchungen |
+|  |  | 11171-521102 gesamt | 300,0 | 50,0 | 300,0 | 500,0 | 0,0 |  |
+| VG Vorschloss - 02 |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 21,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  |  |  | 6,0 | 0,0 | 9,5 | 0,0 | 0,0 | Planung und Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+|  |  | 11171-521100 gesamt | 27,0 | 15,0 | 24,5 | 15,3 | 15,0 |  |
+| 11171-521101 |  |  | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | Wartung baulicher Anlagen zzgl. Wartung Fettabscheider |
+| VG Amtsvorschloss - 03 |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 5,0 | 5,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  |  |  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung und Umbau 1. OG Kommunalaufsicht Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- |
+|  |  |  | 13,0 | 0,0 | 0,0 | 0,0 | 0,0 | Leitungsnetz - 380, T€ |
+|  |  |  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Sanierung Flächen unter Akaden |
+|  |  |  | 2,5 | 0,0 | 0,0 | 0,0 | 5,0 | Planung und Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 11171-521100 gesamt | 45,5 | 35,5 | 5,0 | 5,0 | 10,0 |  |
+| 11171-521101 |  |  | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | Wartung baulicher Anlagen |
+| VG Domplatz 2 - 04 |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 24,5 | 24,5 | 24,5 | 24,5 | 24,5 | Allg. WE |
+|  |  |  | 9,5 | 0,0 | 0,0 | 0,0 | 19,0 | Planung und Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  |  | 11171-521100 gesamt | 34,0 | 24,5 | 24,5 | 25,0 | 43,5 |  |
+| 11171-521101 |  |  | 8,4 | 8,4 | 8,4 | 8,4 | 8,4 | Wartung baulicher Anlagen |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 68, Vorbericht)_
+
+
+| Produkt / Projekt / Kostenträger |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|
+| 11171-521102 |  |  |  |  |  |  |  |  |
+|  | 11171-521102-01.0204 |  | 200,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umbau Büroräume 2. OG |
+| VG Domstraße 4 - 05 |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 2,0 | 2,0 | 2,0 | 2,0 | 2,0 | Allg. WE |
+|  |  |  | 0,0 | 8,0 | 0,0 | 0,0 | 0,0 | Neuanstrich Fenster |
+|  |  |  | 0,0 | 5,5 | 0,0 | 0,0 | 0,0 | Planung und Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 11171-521100 gesamt | 2,0 | 15,8 | 2,0 | 2,0 | 2,0 |  |
+| 11171-521101 |  |  | 3,8 | 3,8 | 3,8 | 3,8 | 3,8 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102 | 11171-521102-01.0105 |  | 321,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umsetzung Brandschutzkonzept / Raumkonzept Ordnungsamt |
+| VG Oberaltenburg - 07 |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  |  |  | 0,0 | 12,0 | 0,0 | 0,0 | 0,0 | Austausch Rauchmelder |
+|  |  |  | 5,0 | 0,0 | 0,0 | 0,0 | 15,0 | Planung und Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 11171-521100 gesamt | 25,0 | 32,3 | 20,0 | 20,0 | 35,0 |  |
+| 11171-521101 |  |  | 19,3 | 19,3 | 19,3 | 19,3 | 19,3 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102 |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Farbanstrich Fenster |
+| VG Kloster 4 - 08 |  |  | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+| 11171-521100 |  |  | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 | Durchbrüche Türen R.015a und R.016a |
+|  |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Fußbodenbeläge 5 Räume |
+|  |  |  | 0,0 | 7,3 | 0,0 | 0,0 | 0,0 | Planung und Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Bedarfsmeldung Frau Springer |
+|  |  | 11171-521100 gesamt | 38,0 | 27,5 | 20,0 | 20,0 | 20,0 |  |
+| 11171-521101 |  |  | 9,8 | 9,8 | 9,8 | 9,8 | 9,8 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102 | 11171-521102-01.0108 |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Heizung u. Sanitär (nur möglich bei Leerstand (400,0T€) eventuell hydraulischer Abgleich Heizung 2019 ausreichend - 20,0T€) |
+|  | 11171-521102-01.0208 |  | 20,0 | 80,0 | 0,0 | 0,0 | 0,0 | Erweiterung Sanitäranlage für Damen 2. OG |
+|  | 11171-521102-01.0308 |  | 0,0 | 0,0 | 0,0 | 100,0 | 0,0 | Außenanlagen |
+|  | 11171-521102-01.0408 |  | 0,0 | 0,0 | 0,0 | 50,0 | 0,0 | Bodenbelagsarbeiten Flur Erdgeschoss |
+|  |  | 11171-521102 gesamt | 40,0 | 80,0 | 0,0 | 150,0 | 0,0 |  |
+| VG Amtshäuser StVA - 09 |  |  |  |  |  |  |  |  |
+| 11171-521100 |  |  | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  |  | 4,0 | 0,0 | 0,0 | 0,0 | 4,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 11171-521100 gesamt | 14,0 | 10,0 | 10,0 | 10,0 | 14,0 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 69, Vorbericht)_
+
+
+| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+|---|---|---|---|---|---|---|---|
+| VG Blösien - 12 |  |  |  |  |  |  |  |
+| 11171-521100 |  | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  | 4,0 | 0,0 | 0,0 | 0,0 | 4,0 | Prüfung der ortsfesten elektrischen Anlage Blitzschutzprüfung an verschiedenen Gebäuden in unterschiedlichen |
+|  |  | 0,0 | 0,0 | 0,7 | 2,5 | 0,0 | Zeiträumen |
+|  | 11171-521100 gesamt | 14,0 | 10,0 | 10,7 | 12,5 | 14,0 |  |
+| 11171-521101 |  | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | Wartung baulicher Anlagen |
+| VG Kirchplan Querfurt - 13 |  |  |  |  |  |  |  |
+| 11171-521100 |  | 10,0 | 10,0 | 10,0 | 5,0 | 5,0 | Allg. WE |
+|  |  | 0,0 | 180,0 | 0,0 | 0,0 | 0,0 | Erweiterung Datentechnik inkl. baulicher Instandsetzung |
+|  |  | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 3,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 11171-521100 gesamt | 10,0 | 190,4 | 10,0 | 5,0 | 8,0 |  |
+| 11171-521101 |  | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Wartung baulicher Anlagen |
+| 11171-521102 |  |  |  |  |  |  |  |
+| 11171-521102-01.0113 |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | Schaffung von Büroräumen für Jugendamt, Neuanstrich Fenster |
+| VG Roßplatz Querfurt - 14 |  |  |  |  |  |  |  |
+| 11171-521100 |  | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Allg. WE |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 2,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 11171-521100 gesamt | 1,0 | 1,0 | 1,0 | 1,0 | 3,0 |  |
+| Deponie Nemsdorf - 15 |  |  |  |  |  |  |  |
+| 11171-521100 |  | 0,5 | 0,5 | 0,5 | 0,5 | 0,7 | Allg. WE / Blitzschutzprüfung |
+| Leerstehende Gebäude - 17 |  |  |  |  |  |  |  |
+| 11171-521100 |  | 8,0 | 8,0 | 8,0 | 8,0 | 8,0 | Allg. WE |
+| sonst. Grundstücke - 18 |  |  |  |  |  |  |  |
+| 11171-521100 |  | 10,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+| Hansering Halle - 19 |  |  |  |  |  |  |  |
+| 11171-521100 |  | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 | Allg. WE |
+| Museum Petersberg - 20 |  |  |  |  |  |  |  |
+| 11171-521101 |  | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | Wartung baulicher Anlagen |
+| Fritz-Haber-Str. 7a - 27 |  |  |  |  |  |  |  |
+| 11171-521100 |  | 15,0 | 15,0 | 15,8 | 15,0 | 15,0 | Allg. WE / Blitzschutzprüfung |
+| 11171-521101 |  | 11,3 | 11,3 | 11,3 | 11,3 | 11,3 | Wartung baulicher Anlagen (Dachwartung) |
+|  | Summe 521100 | 389,5 | 450,0 | 214,5 | 201,8 | 292,7 | Allgemeine Werterhaltung |
+|  | Summe 521101 | 90,1 | 88,5 | 88,5 | 88,5 | 88,5 | Wartung baulicher Anlagen |
+|  | Summe 521102 | 891,0 | 130,0 | 300,0 | 650,0 | 0,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+|  | Verwaltung gesamt | 1.370,6 | 668,5 | 603,0 | 940,3 | 381,2 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 70, Vorbericht)_
+
+
+| Text 1 | Text 2 | Text 3 | Text 4 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|---|
+| Museum Merseburg |  |  |  |  |  |  |  |  |  |
+| 25211-521100 |  |  |  | 19,0 | 19,0 | 19,0 | 19,0 | 19,0 | Allg. WE |
+|  |  |  |  | 6,0 | 0,0 | 0,0 | 0,0 | 13,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  |  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 25211-521100 gesamt |  | 25,0 | 19,0 | 19,5 | 19,0 | 32,0 |  |
+| 25211-521101 |  |  |  | 5,8 | 5,8 | 5,8 | 5,8 | 5,8 | Wartung baulicher Anlagen |
+| 25211-521102 | 25211-521102-01.0122 |  |  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Keller-Nordwand |
+|  | 25211-521102-01.0222 |  |  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Fortführung Kellersanierung / Innenausbau Altan |
+|  | 25211-521102-01.0322 |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Lichtsteuerung, Dicker Heinrich Ausbau |
+|  | 25211-521102-01.0422 |  |  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ausbau Museumsräume nach restauratorischer Befunderfassung |
+|  |  | 25211-521102 gesamt |  | 70,0 | 30,0 | 0,0 | 0,0 | 0,0 |  |
+| Burganlage Querfurt |  |  |  |  |  |  |  |  |  |
+| 25212-521100 |  |  |  | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE (Umbau neues Büro Amtshaus DG, Umbau Kasse) |
+|  |  |  |  | 0,0 | 0,5 | 0,3 | 0,0 | 7,2 | Prüfung der ortsfesten elektrischen Anlagen in verschiedenen Gebäuden |
+|  |  |  |  | 0,0 | 0,0 | 0,0 | 1,9 | 0,6 | Blitzschutzprüfung an verschiedenen Gebäuden |
+|  |  | 25212-521100 gesamt |  | 30,0 | 30,5 | 30,3 | 31,9 | 37,8 |  |
+| 25212-521101 |  |  |  | 20,0 | 13,8 | 13,8 | 14,0 | 14,0 | Wartung baulicher Anlagen |
+| 25212-521102 | 25212-521102-01.0223 |  |  | 20,0 | 32,5 | 40,0 | 0,0 | 60,0 | Restaurierung Tumba Burgkirche Sanierung Mauer am Dicken Heinrich /Notsicherung Nördliche Zwinger- |
+|  | 25212-521102-01.0323 |  |  | 0,0 | 0,0 | 196,0 | 0,0 | 0,0 | wand (Teilbereich) / Sanierung Stützmauerpfeiler Westtor im Burggraben |
+|  | 25212-521102-01.0423 |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Toiletten Fürstenkeller Planung und Sanierung / Sicherung Burgmauer vom Südtor bis zur |
+|  | 25212-521102-01.0523 |  |  | 0,0 | 0,0 | 50,0 | 450,0 | 250,0 | Westtoranlage - 1.050,0 T€ |
+|  | 25212-521102-01.0623 |  |  | 0,0 | 50,0 | 0,0 | 0,0 | 0 | Planung + Ausführung Notsicherungsmaßnahmen Südostrondell; Sanierung Südostrondell - 670,0 T€ - späterer Zeitpunkt |
+|  | 25212-521102-01.0723 |  |  | 0,0 | 45,0 | 0,0 | 0,0 | 0,0 | Planung + Ausführung Notsicherungsmaßnahmen Nordostrondell, Sanierung Nordostrondell - 810,0 T€ -späterer Zeitpunkt |
+|  | 25212-521102.01.0823 |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 35,0 | Planung und Fassaden- und Dachsanierung Pariser Turm - 385,0 T€ |
+|  |  | 25212-521102 gesamt |  | 20,0 | 127,5 | 286,0 | 450,0 | 345,0 |  |
+| Bauernmuseum |  |  |  |  |  |  |  |  |  |
+| 25213-521100 |  |  |  | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
+|  |  |  |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung weiteres Schleppdach für große Landmaschinen |
+|  |  |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Fenster und Hoftor |
+|  |  |  |  | 0,0 | 6,0 | 0,0 | 0,0 | 0,0 | Erneuerung restliche Fenster Scheune |
+|  |  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,9 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 25213-521100 gesamt |  | 37,0 | 13,0 | 7,0 | 7,0 | 7,9 |  |
+| 25213-521101 |  |  |  | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | Wartung baulicher Anlagen |
+|  |  |  | Summe 521100 | 92,0 | 62,5 | 56,8 | 57,9 | 77,7 | Allgemeine Werterhaltung |
+|  |  |  | Summe 521101 | 26,1 | 19,9 | 19,9 | 20,1 | 20,1 | Wartung baulicher Anlagen |
+|  |  |  | Summe 521102 | 90,0 | 157,5 | 286,0 | 450,0 | 345,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Kultureinrichtungen gesamt |  |  |  | 208,1 | 239,9 | 362,7 | 528,0 | 442,8 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 71, Vorbericht)_
+
+
+| SK "Quer-Bunt" Querfurt |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| 21611-521100 |  |  | 25,0 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
+|  |  |  | 0,0 | 1,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 11,8 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21611-521100 gesamt | 25,0 | 14,3 | 13,3 | 25,1 | 13,3 |  |
+| 21611-521101 |  |  | 0,0 | 7,3 | 7,3 | 7,3 | 7,3 | Wartung baulicher Anlagen + EMA (600 €) |
+| 21611-521102 |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Einbringen von Akustikdecken in den 2 neugeschaffenen Räumen |
+| SK "A. Holst" Mücheln |  |  |  |  |  |  |  |  |
+| 21612-521100 |  |  | 20,7 | 16,4 | 16,4 | 16,4 | 16,4 | Allg. WE |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Elektroinstallation 3. OG |
+|  |  |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Haupteingangstür Ostseite erneuern |
+|  |  |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Renovierung R 218 |
+|  |  |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Verbesserung der Akustik div. Räume |
+|  |  |  | 0,0 | 8,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+|  |  | 21612-521100 gesamt | 35,7 | 24,4 | 16,4 | 16,7 | 16,4 |  |
+| 21612-521101 |  |  | 0,0 | 5,3 | 5,3 | 5,3 | 5,3 | Wartung baulicher Anlagen + EMA (200 €) |
+| SK "Saale-Elster-Auen" Schkopau |  |  |  |  |  |  |  |  |
+| 21613-521100 |  |  | 22,5 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE / Sicherheitsbeleuchtung, Lüftertausch |
+| 21613-521101 |  |  | 0,0 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| SK "Bertolt Brecht" Zöschen |  |  |  |  |  |  |  |  |
+| 21614-521100 |  |  | 10,8 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste E.Anlage |
+|  |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Sportboden |
+|  |  |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Regenwassergrundleitung (aufgrund Kamerabefahrung) |
+|  |  |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Rep.Fassade (Spechtlöcher), Malerarbeiten |
+|  |  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 16,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21614-521100 gesamt | 55,8 | 10,5 | 10,0 | 10,0 | 26,0 |  |
+| 21614-521101 |  |  | 0,0 | 4,1 | 4,1 | 4,1 | 4,1 | Wartung baulicher Anlagen + EMA (100 €) |
+| 21614-521102 | 21614-521102-01.0431 |  | 500,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sporthalle - Sanierung Sozialtrakt |
+|  | 21614-521102-01.0531 |  | 0,0 | 0,0 | 0,0 | 0,0 | 50,0 | Erneuerung Heizung Schulgebäude - 350,0 T€ |
+|  |  | 21614-521102 gesamt | 500,0 | 0,0 | 0,0 | 0,0 | 50,0 |  |
+| SK "August Bebel" Leuna |  |  |  |  |  |  |  |  |
+| 21615-521100 |  |  | 18,0 | 15,4 | 15,4 | 15,4 | 15,4 | Allg. WE |
+|  |  |  | 4,0 | 0,0 | 0,0 | 0,0 | 15,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Erweiterung Datennetz |
+|  |  | 21615-521100 gesamt | 22,0 | 30,9 | 15,4 | 15,4 | 30,4 |  |
+| 21615-521101 |  |  | 0,0 | 3,1 | 3,1 | 3,1 | 3,1 | Wartung baulicher Anlagen + EMA (500 €) |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 72, Vorbericht)_
+
+
+| SK Unteres Geiseltal Braunsbedra |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| 21616-521100 |  | 22,5 | 20,1 | 20,1 | 20,1 | 20,1 | Allg. WE |
+|  |  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Physikkabinett |
+|  |  | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ergänzung + Änderung Zaun vor Haupteingang |
+|  |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Vernetzung antl. Elektro (Anschluss 3 interaktive Tafeln) |
+|  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Malerarbeiten Fassade |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 15,0 | Austausch Türen zum Innenhof |
+|  | 21616-521100 gesamt | 60,5 | 20,6 | 80,1 | 20,1 | 35,1 |  |
+| 21616-521101 |  | 0,0 | 5,2 | 5,2 | 5,2 | 5,2 | Wartung baulicher Anlagen + Erhöhung Wartung Dach + EMA (200 €) |
+| 21616-521102 |  |  |  |  |  |  |  |
+| 21616-521102.01.0133 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Dachsanierung ca. 25 Jahre alt (Planung 2024/Ausführung 2025) - 140,0 T€ |
+| SK "J. W. Goethe" Merseburg |  |  |  |  |  |  |  |
+| 21619-521100 |  | 20,0 | 8,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  | 0,0 | 12,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten Zeitvertrag in Fluren 1. und 4. OG und EG |
+|  |  | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | Brauhaussporthalle | 8,6 | 6,5 | 6,5 | 6,5 | 6,5 | Allg. WE |
+|  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,8 | Prüfung der ortsfesten elektrischen Anlage TH |
+| Unteraltenburg 12 |  | 0,0 | 5,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
+|  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 21619-521100 gesamt | 28,6 | 32,5 | 23,9 | 23,5 | 24,3 |  |
+| 21619-521101 |  | 0,0 | 12,8 | 12,8 | 12,8 | 12,8 | Wartung baul. Anlagen - Hauptgebäude (inkl. TH) + Wartung EMA (500 €) |
+|  |  | 0,0 | 2,1 | 2,1 | 2,1 | 2,1 | Wartung baulicher Anlagen - Brauhausturnhalle |
+|  |  | 0,0 | 2,5 | 5,0 | 5,0 | 5,0 | Wartung baulicher Anlagen - Unteraltenburg |
+|  | 21619-521101 gesamt | 0,0 | 17,4 | 19,9 | 19,9 | 19,9 |  |
+| SK "Albrecht Dürer" Merseburg |  |  |  |  |  |  |  |
+| 21620-521100 |  | 14,4 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  |  | 2,7 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Rauchmelder |
+|  |  | 0,0 | 1,5 | 0,0 | 0,0 | 0,0 | Sicherung Fenster |
+|  |  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Sonnenschutzfolien Westseite |
+|  | 21620-521100 gesamt | 17,1 | 43,5 | 12,0 | 12,0 | 12,0 |  |
+| 21620-521101 |  | 0,0 | 2,5 | 2,5 | 2,5 | 2,5 | Wartung baulicher Anlagen |
+| SK "Prof. Otto Schmeil" Gröbers |  |  |  |  |  |  |  |
+| 21621-521100 |  | 40,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  |  | 0,0 | 0,0 | 9,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,8 | Blitzschutzprüfung |
+|  | 21621-521100 gesamt | 40,0 | 15,0 | 24,0 | 15,0 | 15,8 |  |
+| 21621-521101 |  | 0,0 | 19,3 | 19,3 | 19,3 | 19,3 | Wartung baulicher Anlagen + EMA (300 €) |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 73, Vorbericht)_
+
+
+| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| 21622-521100 |  | 30,0 | 12,9 | 12,9 | 12,9 | 12,9 | Allg. WE |
+|  |  | 6,0 | 0,0 | 0,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  |  | 0,0 | 22,0 | 0,0 | 0,0 | 0,0 | Beratungsraum; PC-Raum; FB-Belag und Estrich erneuern (Geruch) |
+|  |  | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 9,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 21622-521100 gesamt | 36,0 | 44,7 | 12,9 | 12,9 | 12,9 |  |
+| 21622-521101 |  |  | 17,9 | 17,9 | 17,9 | 17,9 | Wartung baulicher Anlagen + EMA (800 €) |
+| SK "Würdetal" Teutschenthal |  |  |  |  |  |  |  |
+| 21623-521100 |  | 40,0 | 17,3 | 17,3 | 17,3 | 17,3 | Allg. WE |
+|  |  | 0,0 | 0,0 | 0,0 | 10,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | Blitzschutzprüfung |
+|  | 21623-521100 gesamt | 40,0 | 17,3 | 17,3 | 27,8 | 17,7 |  |
+| 21623-521101 |  | 0,0 | 23,9 | 23,9 | 23,9 | 23,9 | Wartung baulicher Anlagen + EMA (1.100 €) |
+| 21623-521102 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Parkfläche (Schotterfläche) oberhalb Schulgebäude |
+| SK "An der Weinstraße" Höhnstedt |  |  |  |  |  |  |  |
+| 21624-521100 |  | 40,0 | 28,4 | 28,4 | 28,4 | 28,4 | Allg. WE |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 5,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | Sporthalle | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 21624-521100 gesamt | 55,0 | 43,4 | 43,4 | 43,4 | 48,8 | Wartung baulicher Anlagen + Erhöhung Wartung Dach |
+| 21624-521101 |  | 0,0 | 15,5 | 17,5 | 17,5 | 17,5 | inkl. Sporthalle (2,0 / ab 2021 4,0 T€) |
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |  |
+| 21625-521100 |  | 30,0 | 20,6 | 20,6 | 20,6 | 20,6 | Allg. WE inklusive Turnhalle (5,0 T€) |
+|  |  | 7,0 | 0,0 | 0,0 | 0,0 | 14,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 12,0 | 0,0 | 0,0 | 0,0 | Erneuerung DOT-Melder der BMA |
+|  |  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Erneuerung Brandmeldezentrale und DOT-Melder der BMA |
+|  |  | 0,0 | 0,0 | 6,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  | 21625-521100 gesamt | 37,0 | 62,6 | 26,6 | 21,1 | 34,6 |  |
+| 21625-521101 |  | 0,0 | 14,4 | 14,4 | 14,4 | 14,4 | Wartung baulicher Anlagen + EMA (1.200 €) |
+| Gymnasium "J.G. Herder" Merseburg |  |  |  |  |  |  |  |
+| 21711-521100 |  | 32,4 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  |  | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 | Erneuerung ELA-Anlage inkl. Planung |
+|  |  | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | Erneuerung Leuchten Klassenräume |
+|  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 22,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 21711-521100 gesamt | 32,4 | 74,7 | 24,2 | 54,2 | 46,2 |  |
+| 21711-521101 |  | 0,0 | 8,4 | 8,4 | 8,4 | 8,4 | Wartung baulicher Anlagen + EMA (200 €) |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 74, Vorbericht)_
+
+
+| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|
+| Domgymnasium Merseburg |  |  |  |  |  |  |  |  |
+| 21712-521100 |  |  | 28,3 | 22,4 | 22,4 | 22,4 | 22,4 | Allg. WE |
+|  |  |  | 0,0 | 20,0 | 0,0 | 0,0 | 0,0 | außerplanm. Notreparaturen gem. Objektbegehung/Auflistung Hausmeister |
+|  |  |  | 0,0 | 30,0 | 60,0 | 60,0 | 0,0 | H1 - Malerarbeiten nach Brandschutzmaßnahme |
+|  |  |  | 0,0 | 20,0 | 40,0 | 40,0 | 0,0 | H2 - Malerarbeiten nach Brandschutzmaßnahme |
+|  |  |  | 0,0 | 0,0 | 0,0 | 1,0 | 0,0 | Blitzschutzprüfung Haus 1 + 2 |
+|  |  |  | 0,0 | 0,0 | 0,0 | 12,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Haus 1 + 2 |
+|  |  | 21712-521100 gesamt | 28,3 | 92,4 | 122,4 | 135,4 | 22,4 |  |
+| 21712-521101 |  |  | 0,0 | 2,7 | 2,7 | 2,7 | 2,7 | Wartung baulicher Anlagen Haus 1 + EMA (200 €) |
+|  |  |  | 0,0 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen Haus 2 + EMA (100 €) |
+|  |  | 21712-521101 gesamt | 0,0 | 6,2 | 6,2 | 6,2 | 6,2 |  |
+| 21712-521102 - Haus 1 | 21712-521102-01.0142 |  | 45,0 | 0,0 | 0,0 | 0,0 | 0,0 | Fettabscheider (15,0 T€) zzgl. Lüftung (20,0 T€) zzgl. Planung (10 T€) |
+|  | 21712-521102-01.0242 |  | 275,0 | 245,0 | 0,0 | 0,0 | 0,0 | H1 - Brandschutz Restleistungen / |
+|  |  |  | 135,0 | 0,0 | 0,0 | 0,0 | 0,0 | H2 - Brandschutz Restleistungen |
+|  | 21712-521102-01.0342 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Treppenanlage Nordseite |
+| 21712-521102 - Haus 2 | 21712-521102-01.0442 |  | 35,0 | 0,0 | 145,0 | 155,0 | 0,0 | Rekonstruktion bestehender Toilettentrakt (90er Jahre) im Kellergeschoss |
+|  | 21712-521102-01.0542 |  | 20,0 | 160,0 | 0,0 | 0,0 | 0,0 | Schaffung Mehrzweckräume |
+|  | 21712-521102-01.0742 |  | 0,0 | 0,0 | 30,0 | 120,0 | 0,0 | Erneuerung Fenster und Tür straßenseitig |
+|  |  | 21712-521102 gesamt | 510,0 | 405,0 | 175,0 | 275,0 | 0,0 |  |
+| Gymnasium Querfurt |  |  |  |  |  |  |  |  |
+| 21713-521100 |  |  | 31,5 | 27,9 | 27,9 | 27,9 | 27,9 | Allg. WE |
+|  |  |  | 0,0 | 1,9 | 0,0 | 0,0 | 0,0 | H1+2 - Blitzschutzprüfung |
+|  |  |  | 0,0 | 7,0 | 0,0 | 0,0 | 0,0 | H2 - Wasserleitung legen ins Sekretariat -> Abwasser |
+|  |  |  | 0,0 | 2,0 | 0,0 | 0,0 | 0,0 | H1 + 2 - Aktualisierung Spartakuspläne |
+|  |  |  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Erneuerung Heizungskellerpumpen |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | H2 - Malerarbeiten Treppenhäuser |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 6,1 | H1 + 2 - Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21713-521100 gesamt | 31,5 | 48,8 | 27,9 | 27,9 | 64,0 |  |
+| 21713-521101 |  |  | 0,0 | 3,8 | 3,8 | 3,8 | 3,8 | Wartung baulicher Anlagen + EMA (200 €) Gestaltung und Erneuerung Schulhof H. 1, Gebäudezugänge, |
+| 21713.521102 21713-521102-01.0443 |  |  | 0,0 | 0,0 | 0,0 | 300,0 | 350,0 | Grundleitungen inkl. Abriss Flachbau |
+|  |  | 21713-521102 gesamt | 0,0 | 0,0 | 0,0 | 300,0 | 350,0 |  |
+| Burg-Gymnasium Wettin |  |  |  |  |  |  |  |  |
+| 21714-521100 |  |  | 75,0 | 51,0 | 51,0 | 51,0 | 51,0 | Allg. WE |
+|  |  |  | 0,0 | 0,0 | 14,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage MB / OB |
+|  |  |  | 0,0 | 0,0 | 2,4 | 0,3 | 0,0 | Blitzschutzprüfung OB,MB,UB (2021) / Haus 5 (2022) |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 5,5 | Prüfung der ortsfesten elektrischen Anlage Haus 5 |
+|  |  | 21714-521100 gesamt | 75,0 | 51,0 | 65,0 | 51,0 | 51,0 |  |
+| 21714-521101 |  |  | 0,0 | 31,0 | 31,0 | 31,0 | 31,0 | Wartung baulicher Anlagen + Wartung Lüftung |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 75, Vorbericht)_
+
+
+| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|
+| 21714-521102 |  |  |  |  |  |  |  |  |
+|  | 21714-521102-01.0244 |  | 60,0 | 0,0 | 0,0 | 0,0 | 0,0 | Entwässerungskanäle Haus V |
+|  | 21714-521102-01.0344 |  | 100,0 | 850,0 | 0,0 | 0,0 | 0,0 | Umsetzung Brandschutzmaßnahmen; FUR Physik, Chemie + Sanitäranlage Haus V |
+|  | 21714-521102-01.0544 |  | 50,0 | 50,0 | 0,0 | 0,0 | 0,0 | Bauabschnitt 2.0 - Inspektorwohnhaus Oberburg |
+|  | 21714-521102-01.0744 |  | 0,0 | 0,0 | 50,0 | 0,0 | 0,0 | Schaden an der Terasse am Burg-Cafe |
+|  |  | 21714-521102 gesamt | 210,0 | 900,0 | 50,0 | 0,0 | 0,0 |  |
+| Gymnasium Landsberg |  |  |  |  |  |  |  |  |
+| 21715-521100 |  |  | 40,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE |
+|  |  |  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | baubegleitend Ausbau Datennetz: Abtrennung Serverraum, Kabeltrassen in Fluren |
+|  |  |  | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Orientierungssystem für Raumtüren, Flure, Treppenräume und Eingänge |
+|  |  |  | 0,0 | 0,0 | 0,0 | 17,0 | 0,0 | Erneuerung FB-Belag und Estrich im Chemieraum 010 |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 8,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21715-521100 gesamt | 40,0 | 55,0 | 40,0 | 55,7 | 30,0 |  |
+| 21715-521101 |  |  | 0,0 | 10,7 | 10,7 | 10,7 | 10,7 | Wartung baulicher Anlagen + EMA (700 €) |
+| 21715-521102 | 21715-521102-01.0145 |  | 120,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ertüchtigung der Abluftanlage Mensaküche - ab 2019 INVESTIV |
+|  | 21715-521102-01.0245 |  | 0,0 | 50,0 | 215,0 | 0,0 | 0,0 | Schallschutzgutachten / Planung und Ausführung Schallschutz |
+|  | 21715-521102-01.0345 |  | 0,0 | 70,0 | 0,0 | 0,0 | 0,0 | Sonnenschutzfolie in Fluren DG, Foyer EG und 1. OG inkl. Planung, |
+|  |  | 21715-521102 gesamt | 120,0 | 120,0 | 215,0 | 0,0 | 0,0 |  |
+| Gemeinschaftsschule |  |  |  |  |  |  |  |  |
+| "J.G. Borlach" Bad Dürrenberg |  |  | 30,0 | 10,6 | 10,6 | 10,6 | 10,6 | Allg. WE |
+| 21911-521100 |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Rauchmelder |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,8 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 13,5 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21911-521100 gesamt | 40,0 | 10,6 | 10,6 | 10,6 | 24,9 |  |
+| 21911-521101 |  |  | 0,0 | 19,6 | 19,6 | 19,6 | 19,6 | Wartung baulicher Anlagen + EMA (200 €) Planung und Herrichtung für Containerstellung zur Absicherung des |
+| 21911-521102 | 21911.521102-01.0246 |  | 215,0 | 0,0 | 0,0 | 0,0 | 0,0 | Unterrichts verschoben in Investitionshaushalt |
+| Gemeinschaftsschule |  |  |  |  |  |  |  |  |
+| "Goethe-Schule Bad Lauchstädt" |  |  | 27,9 | 20,8 | 20,8 | 20,8 | 20,8 | Allg. WE |
+| 21912-521100 |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | H2 - 2. baul. Rettungsweg |
+|  |  |  | 40,0 | 40,0 | 0,0 | 0,0 | 0,0 | H1 - Sanierung Kellerbereich wegen Brandschutz |
+|  |  |  | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | H1 - Parkett aufarbeiten 4 Kl. Räume |
+|  |  |  | 0,0 | 0,0 | 0,4 | 0,3 | 0,0 | Blitzschutzprüfung (Haus 1 + 2 + TH) |
+|  |  |  | 0,0 | 0,0 | 0,0 | 21,0 | 0,0 | H1 - Malerarbeiten 8 Klassenräume |
+|  |  |  | 0,0 | 0,0 | 0,0 | 28,0 | 0,0 | H1 - Bodenbelagsarbeiten 5 Klassenräume |
+|  |  |  | 0,0 | 0,0 | 0,0 | 12,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21912-521100 gesamt | 77,9 | 60,8 | 36,2 | 82,1 | 20,8 |  |
+| 21912-521101 |  |  | 0,0 | 7,5 | 7,5 | 7,5 | 7,5 | Wartung baulicher Anlagen + EMA (400 €) |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 76, Vorbericht)_
+
+
+| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|
+| 21912-521102 |  |  |  |  |  |  |  |  |
+|  | 21912-521102.01.0147 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umbau Hausmeister-Werkstatt und Garage, 2 Fertigteilgaragen |
+|  | 21912-521102.01.0247 |  | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 | Außenanlagen Haus 2 - Erweiterung befestigte Hofflächen und Ausstattung |
+|  | 21912-521102.01.0347 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Fassadensanierung Haus 1 |
+|  | 21912-521102.01.0447 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Planung und Sanierung Toiletten Schlossteil - 130, T€ |
+|  | 21912-521102.01.0547 |  | 0,0 | 0,0 | 0,0 | 80,0 | 0,0 | Haus 2 - Abdichtung Keller Cafeteria |
+|  |  | 21912-521102 gesamt | 0,0 | 0,0 | 30,0 | 80,0 | 0,0 |  |
+| Schule am Südpark FS (L) Merseburg |  |  |  |  |  |  |  |  |
+| 22111-521100 |  |  | 18,0 | 13,7 | 13,7 | 13,7 | 13,7 | Allg. WE |
+|  |  |  | 0,0 | 6,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage / Bliltzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 50,0 | 0,0 | 0,0 | Erweiterung Toiletten (Jungen) |
+|  |  |  | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | Technikraum erweitern |
+|  |  | 22111-521100 gesamt | 18,0 | 20,2 | 63,7 | 43,7 | 13,7 |  |
+| 22111-521101 |  |  | 0,0 | 4,5 | 4,5 | 4,5 | 4,5 | Wartung baulicher Anlagen + EMA (200 €) Sanierung Sporthalle - 800,0 T€ |
+| 22111-521102 | 22111-521102.01.0248 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2025 = 260,0 T€ / 2026 = 250,0 T€ / 2027 = 250,0T€) |
+| Anne-Frank-Schule Gutenberg |  |  |  |  |  |  |  |  |
+| 22114-521100 |  |  | 20,0 | 10,0 | 0,0 | 0,0 | 0,0 | Allg. WE, Schule voraussichtlich geschlossen ab Mitte 2020 |
+|  |  |  | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | Brandschutzertüchtigung |
+|  |  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 22114-521100 gesamt | 70,0 | 10,5 | 0,0 | 0,0 | 0,0 |  |
+| 22114-521101 |  |  | 0,0 | 0,9 | 0,0 | 0,0 | 0,0 | Wartung baulicher Anlagen + EMA (300 €) |
+| FS "Heinrich Kielhorn" Großkayna |  |  |  |  |  |  |  |  |
+| 22116-521100 |  |  | 18,0 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE |
+|  |  |  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Ballfangzaun |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 4,5 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Malarbeiten Flure / Treppenhaus |
+| Merseburg |  |  | 18,0 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE (Umbau Standort L-Mücheln) |
+| 22116-521100 |  |  | 0,0 | 0,0 | 0,0 | 4,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,8 | Blitzschutzprüfung |
+| Mücheln |  |  | 0,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+| 22116-521100 |  |  | 0,0 | 3,0 | 3,5 | 3,5 | 4,0 | Prüfung der ortsfesten elektrischen Anlage (jrl.) |
+|  |  |  | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 22116-521100 gesamt | 36,0 | 53,6 | 38,7 | 43,0 | 74,5 |  |
+| 22116-521101 |  |  | 0,0 | 7,7 | 7,7 | 7,7 | 7,7 | Wartung baulicher Anlagen - G-Großkayna + Wartung EMA (300) |
+|  |  |  | 0,0 | 7,6 | 7,6 | 7,6 | 7,6 | Wartung baulicher Anlagen - G-MER + Wartung Rasenfläche ab 2020 (4,1 T€) |
+|  |  |  | 0,0 | 3,2 | 3,2 | 3,2 | 3,2 | Wartung baulicher Anlagen - Mücheln + Erhöhung Wartung Dach |
+|  |  | 22116-521101 | 0,0 | 18,5 | 18,5 | 18,5 | 18,5 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 77, Vorbericht)_
+
+
+| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|
+| 22116-521102 - G-Großkayna |  |  |  |  |  |  |  |  |
+|  | 22116-521102-01.0250 |  | 0,0 | 40,0 | 0,0 | 0,0 | 0,0 | Sanierung Garagen |
+|  | 22116-521102-01.0350 |  | 215,0 | 0,0 | 0,0 | 0,0 | 0,0 | Herrichten Erschließen Container 2019-2021 |
+|  |  | 22116-521102 gesamt | 215,0 | 40,0 | 0,0 | 0,0 | 0,0 |  |
+| Regenbogenschule Landsberg |  |  |  |  |  |  |  |  |
+| 22117-521100 |  |  | 22,5 | 16,7 | 16,7 | 16,7 | 16,7 | Allg. WE inklusive Therapiebad (5,0 T€) |
+|  |  |  | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 | Orientierungssystem für Raumtüren, Flure, Treppenräume und Eingänge |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 5,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 22117-521100 gesamt | 22,5 | 16,7 | 21,7 | 22,7 | 16,7 |  |
+| 22117-521101 |  |  | 0,0 | 11,5 | 11,5 | 11,5 | 11,5 | Wartung baulicher Anlagen + EMA (700 €) |
+| 22117-521102 | 22117-521102-01.0151 |  | 130,0 | 35,0 | 0,0 | 0,0 | 0,0 | Planung und Umsetzung Erneuerung Fußgängerrampe (Haupteingang) |
+|  | 22117-521102-01.0251 |  | 0,0 | 10,0 | 70,0 | 0,0 | 0,0 | Schallschutzgutachten / Planung und Ausführung Schallschutz |
+|  | 22117-521102-01.0351 |  | 0,0 | 0,0 | 0,0 | 25,0 | 0,0 | Fußgängerrampe am Therapiebadnotausgang |
+|  | 22117-521102-01.0451 |  | 0,0 | 0,0 | 0,0 | 0,0 | 20,0 | Fliesenerneuerung Becken und 1m umlaufend mit Planungsvorlauf 1 Jahr |
+|  |  | 22117-521102 gesamt | 130,0 | 45,0 | 70,0 | 25,0 | 20,0 |  |
+| BBS II Landkreis Saalekreis Leuna |  |  |  |  |  |  |  |  |
+| 23111-521100 |  |  | 63,9 | 46,6 | 46,6 | 46,6 | 46,6 | Allg. WE, Fenster |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung aller Raumtüren Kellerbereich Hauptgebäude |
+|  |  |  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Neubeschichtung Außentreppe Rechenzentrum (17 Stufen) |
+|  |  |  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Rechenzentrum |
+|  |  |  | 0,0 | 1,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung Altbau + Neubau |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 27,5 | Prüfung der ortsfesten elektrischen Anlage Altbau + Neubau |
+| BBS "Carl Wentzel" Halle |  |  | 25,0 | 12,3 | 12,3 | 12,3 | 12,3 | Allg. WE |
+| 23111-521100 |  |  | 4,5 | 0,0 | 0,0 | 0,0 | 0,0 | Batterietausch Sicherheitsbeleuchtung |
+|  |  |  | 0,0 | 14,0 | 0,0 | 0,0 | 0,0 | Austausch BMA und EMA 2020 |
+|  |  |  | 0,0 | 9,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  |  | 0,0 | 0,0 | 1,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Malerarbeiten Klassenräume / Flure |
+|  |  |  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | Beleuchtung Flur |
+|  |  |  | 0,0 | 0,0 | 0,0 | 5,0 | 0,0 | Rückbau Chemietische R1-01-N |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Erneuerung Fußboden Klassenräume |
+|  |  | 23111-521100 gesamt | 93,4 | 108,4 | 59,9 | 73,9 | 166,4 |  |
+| 23111-521101 |  |  | 0,0 | 19,5 | 19,5 | 19,5 | 19,5 | Wartung baulicher Anlagen BBS Leuna + Erhöhung Wartung Dach RZ |
+|  |  |  | 0,0 | 12,7 | 12,7 | 12,7 | 12,7 | Wartung baulicher Anlagen BBS Halle |
+|  |  | 23111-521101 gesamt |  | 34,8 | 34,8 | 34,8 | 34,8 | Wartung EMA (2.600 €) |
+| 23111-521102 BBS Leuna | 23111-521102-01.0152 |  | 0,0 | 0,0 | 425,0 | 400,0 | 0,0 | Sanierung Altbau ( Fenster und Raffstore Innenhofseite ) - 825,0 T€ |
+|  | 23111-521102-01.0352 |  | 0,0 | 0,0 | 90,0 | 370,0 | 0,0 | Sanierung Klassenräume (460,0 T€) |
+|  |  | 23111-521102 gesamt | 0,0 | 0,0 | 515,0 | 770,0 | 0,0 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 78, Vorbericht)_
+
+
+| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Zentrale schulbezogene Leistungen |  |  |  |  |  |  |  |
+| 24321-521100 |  | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. WE Amt für Bildung, Kultur und Tourismus, Budget 4 |
+| Musikschule Merseburg |  |  |  |  |  |  |  |
+| 26311-521100 |  | 4,0 | 4,0 | 4,0 | 4,0 | 4,0 | Allg. WE |
+|  |  | 2,5 | 0,0 | 0,0 | 0,0 | 3,5 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 26311-521100 gesamt | 6,5 | 4,5 | 4,0 | 4,0 | 8,0 |  |
+| 26311-521101 |  | 0,4 | 0,8 | 0,8 | 0,8 | 0,8 | Wartung baulicher Anlagen + EMA (400 €) |
+| Musikschule Querfurt |  |  |  |  |  |  |  |
+| 26312-521100 |  | 10,1 | 10,5 | 10,5 | 10,5 | 10,5 | Allg. WE |
+|  |  | 9,5 | 5,0 | 0,0 | 0,0 | 0,0 | Reparatur / Instandsetzung Aufzug inkl. Austausch der Tragseile |
+|  |  | 0,0 | 0,0 | 8,0 | 0,0 | 0,0 | Umbau Tür Behinderteneingang Südseite |
+|  |  | 0,0 | 0,0 | 0,0 | 8,0 | 0,0 | Erneuerung Schallschutztüren kleiner Saal + Tonstudio |
+|  |  | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 6,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 26312-521100 gesamt | 19,6 | 15,5 | 18,5 | 19,2 | 16,5 |  |
+| 26312-521101 |  | 12,4 | 19,2 | 19,1 | 19,2 | 19,1 | Wartung baulicher Anlagen + Aufzugsprüfung (alle 2 Jahre) +EMA (6.700 €) |
+| Schülerwohnheim Leuna |  |  |  |  |  |  |  |
+| 36711-521100 |  | 9,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+|  | 36711-521100 gesamt | 9,0 | 10,0 | 10,0 | 10,3 | 10,0 |  |
+| 37611-521101 |  | 0,0 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen + Erhöhung Wartung Dach + EMA (200 €) |
+| 36711-521102 |  |  |  |  |  |  |  |
+| 36711-521102-01.0554 |  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Duschen |
+|  | 36711-521102 gesamt | 15,0 | 0,0 | 0,0 | 0,0 |  |  |
+| Merseburger Rischmühlenhalle |  |  |  |  |  |  |  |
+| 42411-521100 |  | 15,5 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 50% Abwasserhebeanlage/ incl. Tiefbauarbeiten |
+|  |  | 2,2 | 2,2 | 0,0 | 0,0 | 0,0 | Gurttausch Trennvorhang (Verschiebung auf 2020) |
+|  |  | 0,0 | 5,9 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage/Blitzschutzprüfung |
+|  | 42411-521100 gesamt | 17,7 | 18,1 | 10,0 | 10,0 | 10,0 |  |
+| 42411-521101 |  | 0,0 | 12,5 | 12,5 | 12,5 | 12,5 | Wartung baulicher Anlagen + EMA (500 €) |
+| Mehrzweckhalle Querfurt |  |  |  |  |  |  |  |
+| 42412-521100 |  | 18,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  |  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Erneuerung Doppelstegplatten über Spitzdach/Vorbau 4 Stück |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | 3,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 42412-521100 gesamt | 18,0 | 22,5 | 12,0 | 12,0 | 15,0 |  |
+| 42412-521101 |  | 0,0 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| 42412-521102-01.0159 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Flachdach schadhafte Bitumenbahn (670 m²) * |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 79, Vorbericht)_
+
+
+| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+|---|---|---|---|---|---|---|---|---|
+| Turnhalle Dürerstraße Merseburg |  |  |  |  |  |  |  |  |
+| 42413-521100 |  |  | 11,7 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  |  | 0,0 | 52,0 | 0,0 | 0,0 | 0,0 | außerplanmäßige Notreparaturen gem. Objektbegehung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 3,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 42413-521100 gesamt | 11,7 | 62,0 | 10,0 | 10,5 | 13,0 |  |
+| 42413-521101 |  |  | 0,0 | 3,9 | 3,9 | 3,9 | 3,9 | Wartung baulicher Anlagen + EMA (200 €) |
+| Mehrzweckhalle Wettin |  |  |  |  |  |  |  |  |
+| 42414-521100 |  |  | 30,0 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  |  |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | Austausch Duscharmaturen Prüfung Brandschutzkonzept zur Nutzung und eventuelle Umbauten in |
+|  |  |  | 0,0 | 30,0 | 50,0 | 0,0 | 0,0 | 2020 - eventuell kann man da auch die Nutzungsverbesserung prüfen |
+|  |  |  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 2,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 42414-521100 gesamt | 50,0 | 54,2 | 74,7 | 24,2 | 26,2 |  |
+| 42414-521101 |  |  | 0,0 | 5,8 | 5,8 | 5,8 | 5,8 | Wartung baulicher Anlagen |
+| 42414-521102 | 42414-521102-01.0159 |  | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | Erneuerung Kegelbahnanlagen |
+| Mehrzweckhalle Landsberg |  |  |  |  |  |  |  |  |
+| 42415-521100 |  |  | 22,5 | 14,5 | 14,5 | 14,5 | 14,5 | Allg. WE |
+|  |  |  | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Schallschutzgutachten / Planung und Ausführung Schallschutz - 60 T€ |
+|  |  |  | 0,0 | 0,0 | 3,5 | 0,0 | 0,0 | Orientierungssystem für Raumtüren, Flure, Treppenräume und Eingänge |
+|  |  |  | 0,0 | 0,0 | 45,0 | 0,0 | 0,0 | Kunststoffabdichtung des Fußpunktes an 5 Scheddächern |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 3,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 42415-521100 gesamt | 22,5 | 14,5 | 123,0 | 18,0 | 14,5 |  |
+| 42415-521101 |  |  | 0,0 | 1,5 | 1,5 | 1,5 | 1,5 | Wartung baulicher Anlagen + EMA (700 €) |
+| 42415-521102 | 42415-521102-01.0260 |  | 0,0 | 0,0 | 0,0 | 30,0 | 80,0 | Erneuerung Hallenbeleuchtung (Planung ein Jahr Vorlauf vor Bauleistung) |
+|  | 42415-521102-01.0360 |  | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Erneuerung Sporthallenboden (Planung ein Jahr Vorlauf vor Bauleistung) |
+|  |  | 42415-521102 gesamt | 0,0 | 0,0 | 0,0 | 30,0 | 120,0 |  |
+| Zweifeldsporthalle Bad Dürrenberg |  |  | 25,0 | 18,0 | 19,0 | 18,0 | 18,0 | Allg. WE |
+| 42416-521100 |  |  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Rauchmelder |
+|  |  |  | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 3,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 42416-521100 gesamt | 25,0 | 23,0 | 19,0 | 18,0 | 18,0 |  |
+| 42416-521101 |  |  | 0,0 | 6,5 | 6,5 | 6,5 | 6,5 | Wartung baulicher Anlagen + EMA (600 €) |
+|  |  | Summe 521100 | 1.270,2 | 1.251,7 | 1.151,8 | 1.034,4 | 1.014,1 | Allgemeine Werterhaltung |
+|  |  | Summe 521101 | 25,6 | 354,0 | 357,5 | 357,6 | 357,5 | Wartung baulicher Anlagen + EMA (19,9 T€) |
+|  |  | Summe 521102 | 1.925,0 | 1.510,0 | 1.055,0 | 1.480,0 | 600,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+|  | Ausgaben Schulen |  | 3.220,8 | 3.115,7 | 2.564,3 | 2.872,0 | 1.971,6 |  |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 80, Vorbericht)_
+
+
+| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Rettungsdienst |  |  |  |  |  |  |  |
+| 12711-521100 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umsetzung DAU (Digitaler Alarmumsetzer) Querfurt (50% Anteil) |
+| FTZ Blösien |  |  |  |  |  |  |  |
+| 12621-521100 |  | 20,0 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
+|  |  | 0,0 | 1,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektr. Anlage 2020 nur Geb. 12/2024 Geb. 9+12 |
+|  |  | 0,0 | 0,0 | 1,6 | 0,0 | 0,0 | Blitzschutzprüfung Geb. 9+12 |
+|  | 12621-521100 gesamt | 20,0 | 14,8 | 14,9 | 13,3 | 13,3 |  |
+| 12621-521101 |  | 0,0 | 6,7 | 6,7 | 6,7 | 6,7 | Wartung baulicher Anlagen |
+| 12621.521102 |  |  |  |  |  |  |  |
+| 12621-521102-01.0519 |  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Abriss Schlauchturm - Standort Halle |
+| Straßenangelegenheiten |  |  |  |  |  |  |  |
+| 12251-521101 |  | 2,9 | 2,9 | 2,9 | 2,9 | 2,9 | Wartung Einbruchmelde- und Brandmeldeanlagen |
+| Kfz-Angelegenheiten |  |  |  |  |  |  |  |
+| 12261-521101 |  | 13,5 | 13,5 | 13,5 | 13,5 | 13,5 | Wartung Einbruchmelde- und Brandmeldeanlagen |
+|  | Summe 521100 | 1.771,7 | 1.779,0 | 1.438,0 | 1.307,4 | 1.397,8 | Allgemeine Werterhaltung |
+|  | Summe 521101 | 158,2 | 485,5 | 489,0 | 489,3 | 489,2 | Wartung baulicher Anlagen + EMA (19,9 T€) |
+|  | Summe 521102 | 2.906,0 | 1.807,5 | 1.641,0 | 2.580,0 | 945,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Werterhaltung gesamt |  | 4.835,9 | 4.072,0 | 3.568,0 | 4.376,7 | 2.832,0 |  |
+
+- E r h a l t u n g s a u f w a n d 2019-2023 - Tiefbau (in TEUR) – Anlage 1 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 81, Vorbericht)_
+
+  > ```
+  > E r h a l t u n g s a u f w a n d 2019-2023 - Tiefbau (in TEUR)                                                                                                     Anlage 1
+  >
+  >                                                                                               Haushaltsplan    Haushaltsplan    Haushaltsplan    Haushaltsplan    Haushaltsplan
+  > Projekt   Objekt                          Erläuterungen / Begründung                             2019             2020             2021             2022             2023
+  >
+  >                                           Markierung, Instandsetzungsarbeiten,
+  > 02.       Kreisstraßen                    Verkehrsunfälle, Ölwehr u.ä                           165.000,00       220.500,00       220.500,00       220.500,00       220.500,00
+  >                                           Leistungsvertrag EGS V/17/2017 vom 27.04.2017
+  > 02.0000 Unterhaltung unbewegl. Vermögen   und deren Preisanpassungen                          2.300.000,00     2.400.000,00     2.500.000,00     2.600.000,00     2.700.000,00
+  >                                           Deckensanierung von Grenze LK Anhalt-Bitterfeld
+  >                                           bis zur Anbindung an die L 144 - Überbau
+  > 02.0001 K 2061                            Betondeckschicht mit Asphalt                           35.000,00       850.000,00               0,00             0,00             0,00
+  >                                           Ersatz Betondeckschicht durch Asphaltdeck-schicht
+  >                                           i. V. mit Invest
+  >                                           2019 Planung
+  > 02.0010 K 2113                            2020 Bauausführung i.V.m. Investmaßnahme              230.000,00        70.000,00               0,00             0,00             0,00
+  >                                           Deckenerneuerung zwischen der Anbindung an die
+  >                                           L 157 und OE Johannishall
+  >                                           2021 Untersuchung Baugrund, Planung
+  >                                           2022 Ersatz Deckschicht, Asphalt, Bauausführung
+  > 02.0013 K 2116                                                                                          0,00             0,00      15.000,00       100.000,00               0,00
+  > 02.0016 K 2119                            Wartung Pumpwerk                                              0,00          600,00           600,00           600,00           600,00
+  >                                           Erneuerung Deckschicht, FS + OD Rothenburg
+  >                                           Oberflächensan., Dünnschichtbelag, Asphalt
+  >                                           2020 Untersuchung Baugrund, Planung
+  > 02.0017 K 2120                            2021 Bauausführung                                            0,00      40.000,00       320.000,00               0,00             0,00
+  >                                           Deckensanierung K 2122 von Anbindung an die L
+  > 02.0019 K 2122                            156 bis zum OE Dobis                                          0,00      70.000,00               0,00             0,00             0,00
+  >                                           FS Besenstedt - Schwittersdorf
+  >                                           2023 Baugrund, Planung
+  > 02.0021 K 2124                            2024 Bauausführung                                            0,00             0,00             0,00             0,00      25.000,00
+  >                                           2018: Plg. Decke Nauendorf-L50+Neutz
+  > 02.0022 K 2125                            2019: Decke Nauendorf-L50+Neutz                       520.000,00               0,00             0,00             0,00             0,00
+  >                                           Unterhaltungskosten aus Vertrag V/28/2016
+  >                                           RW-Kanal bis 07/2078
+  > 02.0023 K 2126                            2023/2024 Deckensan. Kaltenmark - Krosigk                     0,00          700,00           700,00           700,00       13.700,00
+  >                                           Schochwitz von Amselweg bis Anbindung an L 156
+  >                                           im Anschluss an Invest Deckensanierung
+  >                                           2020 Untersuchung Baugrund, Planung
+  > 02.0027 K 2128                            2021 Oberflächensan. Asphalt, Bauausführung                   0,00      20.000,00       200.000,00               0,00             0,00
+  >                                           Deckensanierung Zappendorf
+  >                                           Ersatz Deckschicht Asphalt
+  >                                           2021 Baugrunduntersuchung, Planung
+  > 02.0029 K 2130                            2022 Bauausführung im 2. Quartal 2022                         0,00             0,00      25.000,00       230.000,00               0,00
+  >                                                                                                                                                                                    81
+  > ```
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 82, Vorbericht)_
+
+
+| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 |
+|---|---|---|---|---|---|---|
+| 02.0031 K 2132 | 2019: Ostrau-Drehlitz Asphalt | 410.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0032 K 2133 | 2019: Ostrau-Drobitz Asphalt | 425.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0033 K 2134 | 2020 Baugrunduntersuchung, Planung Asphalt OE Oppin Ersatz Deckschicht, tw. Binderschicht, Deckensanierung FS vom Abzweig K 2135 bis zum 2021 Bauausführung 2./3. Quartal | 0,00 | 45.000,00 | 0,00 | 500.000,00 | 0,00 |
+| 02.0034 K 2135 | 2019: OD Schwerz - OD Niemberg Decke | 750.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0035 K 2136 | 2019: Deckensanierung Brachstedt | 35.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0038 K 2139 | Hocheinbau Asphalt 2024 Sanierung FS Klepzig - Reußen Klepzig, Ersatz Deckschicht, tw. Binderschicht, 2022/2023 Deckensanierung FS L 165 - OE Asphalt Landsberg Ersatz Deckschicht, tw. Bindersch. 2021/2022 Deckensanierung FS Reinsdorf - | 0,00 | 0,00 | 25.000,00 | 0,00 | 535.000,00 |
+| 02.0039 K 2140 | 2021 Baugrunduntersuchung, Planung tw. Binderschicht, Asphalt Deckensanierung OD Gollma Ersatz Deckschicht, 2022 Bauausführung | 0,00 | 0,00 | 25.000,00 | 200.000,00 | 0,00 |
+| 02.0043 K 2144 | OD Osmünde DSK | 0,00 | 0,00 | 0,00 | 0,00 | 70.000,00 |
+| 02.0044 K 2145 | 2022 Bauausführung 2./3. Quartal 2021 Baugrund, Planung auf vorhandene Pflasterbefestigung Halle und der Anbindung an die L 167 Hocheinbau K 2145, Oberflächensanierung zw. Grenze zur Stadt | 0,00 | 0,00 | 25.000,00 | 150.000,00 | 0,00 |
+| 02.0045 K 2146 | FS Röglitz - Großkugel DSK | 0,00 | 0,00 | 0,00 | 0,00 | 225.000,00 |
+| 02.0047 K 2149 | 2023 BW 020 bis Abzweig Höhnstedt | 0,00 | 0,00 | 0,00 | 0,00 | 180.000,00 |
+| 02.0050 K 2151 | Wartung FGÜ Hohenweiden | 200,00 | 300,00 | 4.000,00 | 300,00 | 300,00 |
+| 02.0051 K 2156 | Anbindung an die L 163 Hocheinbauauf vorhandene Oberflächensanierung zwischen BW A 38 und der Asphaltbefestigung | 30.000,00 | 150.000,00 | 500.000,00 | 0,00 | 0,00 |
+| 02.0053 K 2158 | 2019-2021: OD Milzau Asphalteinbau | 90.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0055 K 2160 | 2017-2019: Wünsch-Langeneichstädt Decke | 30.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0057 K 2163 | Deckensanierung zwischen OE Albersroda und 2020 OD Mücheln Rissesanierung, DSK Anbindung an die B 180 Ersatz Deckschicht, tw. | 0,00 | 50.000,00 | 0,00 | 0,00 | 30.000,00 |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 83, Vorbericht)_
+
+
+| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 |
+|---|---|---|---|---|---|---|
+| 02.0060 K 2167 | Wartung FGÜ Roßbach | 0,00 | 4.000,00 | 300,00 | 300,00 | 300,00 |
+| 02.0064 K 2174 | 2023 1. BA Bauausführung B 91 bis L 181 2022 FS zwischen L 182 und L 181 Planung 2024 2. BA Bauausführung L 182 bis B 91 | 38.500,00 | 5.500,00 | 12.000,00 | 55.500,00 | 325.500,00 |
+| 02.0066 K 2176 | Wartung FGÜs Leuna | 500,00 | 18.000,00 | 1.700,00 | 1.700,00 | 1.700,00 |
+| 02.0067 K 2177 | 2023/2024 Sanierung zwischen B 181 bis L 183 | 0,00 | 0,00 | 0,00 | 0,00 | 40.000,00 |
+| 02.0068 K 2178 | 2023/2024 OD Horburg-Maßlau + FS | 0,00 | 0,00 | 0,00 | 0,00 | 30.000,00 |
+| 02.0069 K 2179 | 2019/2020 Asphaltsanierung OD Rampitz, OD Kötzschau, Instandsetzung | 35.000,00 | 70.000,00 | 0,00 | 0,00 | 0,00 |
+| 02.0070 K 2180 | Asphalt Dünnschicht OD Tollwitz, DSK | 0,00 | 0,00 | 0,00 | 0,00 | 200.000,00 |
+| 02.0072 K 2182 | Hocheinbau Asphalt Deckschicht aus Asphalt, tw. Binderschicht, 2020 Baugrund, Planung | 320.000,00 | 50.000,00 | 505.000,00 | 0,00 | 0,00 |
+| 02.0074 K 2189 | 2019: Asphaltdecke Zöllschen bis LK-Grenze | 145.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0076 K 2266 | 2020 Planung/2021 Bauausführung Asphalt, tw. Binderschicht aus Asphalt, Anbindung an die L 176 Ersatz Deckschicht aus 2020 BauausführungOE Obhausen bis zur aus Asphalt Ersatz Deckschicht aus Asphalt, tw. Binderschicht OE Nemsdorf- Göhrendorf bis zum OE Obhausen | 25.000,00 | 80.000,00 | 250.000,00 | 300.000,00 | 0,00 |
+| 02.0077 K 2267 | Wartung FGÜ Obhausen | 0,00 | 2.400,00 | 10.000,00 | 2.400,00 | 2.400,00 |
+| 02.0079 K 2269 | 2022 Baugrund + Planung Asphalt Deckschicht aus Asphalt, tw. Binderschicht aus FS zwischen Farnstädt und Alberstedt Ersatz 2023 Bauausführung | 0,00 | 0,00 | 0,00 | 35.000,00 | 300.000,00 |
+| 02.0088 K 2680 | Wartung FGÜ | 0,00 | 700,00 | 7.000,00 | 700,00 | 700,00 |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 84, Vorbericht)_
+
+
+| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 |
+|---|---|---|---|---|---|---|---|
+| 03. | Brücken |  |  |  |  |  |  |
+|  | K 2128 BW 020 über den Zufluss zur |  |  |  |  |  |  |
+| 03.0020 | Laweke OD Schochwitz | 2018/2019: Sanierung | 50.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 03.0021 | K 2174 BW 005 über Schienenweg OD Frankleben | 2019-2021: Sanierung | 50.000,00 | 15.000,00 | 306.000,00 | 0,00 | 0,00 |
+| 03.0030 Luppe bei Luppenau / Tragarth | K 2177 BW 010 Brücke über die | 2019/2020: Planung 2021: Sanierung | 15.000,00 | 40.000,00 | 360.000,00 | 0,00 | 0,00 |
+| 03.0043 | K 2151 BW 010 - Brücke über den Mühlgraben bei Hohenweiden | 2019: Sanierung 2020:Fertigstellung Sanierungskonzept | 240.000,00 | 20.000,00 | 0,00 | 0,00 | 0,00 |
+| 03.0059 | K 2130 BW 010 - Brücke über die Salza OD Zappendorf | Sanierung verschoben - ab 2024 | 20.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 05. 05.0004 K 2680 Radweg OD Beuna | Radwege | 2019/2020 Ersatz Asphaltdeckschicht | 25.000,00 | 20.000,00 | 0,00 | 0,00 | 0,00 |
+|  |  | 522100 Summe | 5.984.200,00 | 4.242.700,00 | 5.312.800,00 | 4.397.700,00 | 4.900.700,00 |
+
+- Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 85, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|
+|  | Erwerb Grund und Boden/Gebäude und Aufbauten |  |  |  |  |  |
+| 11171-Q031100-01.0000 | 10,0 | 10,0 | 10,0 | 10,0 | 0,0 | Erwerb verschiedener Grundstücke |
+| 11171-Q031100-01.0001 - VWG Schloss | 0,0 | 72,9 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 11171-Q031100-01.0004 - Domplatz 2 | 0,0 | 5,5 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 11171-Q031100-01.0005 - Domstraße 4 | 0,0 | 11,0 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 11171-Q031100-01.0007 - Oberaltenburg 7 | 0,0 | 16,8 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 11171-Q031100-01.0008 - Kloster 5 | 0,0 | 11,0 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 21619-Q031100-01.0034 - Goethe-SekS | 0,0 | 54,4 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 21619-Q031100-01.0006 - Goethe-SekS | 0,0 | 7,1 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| 21712-Q031100-01.0008 - Domgymnasium | 0,0 | 23,6 | 0,0 | 0,0 | 0,0 | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet Mbg. |
+| SK "Quer-Bunt" |  |  |  |  |  |  |
+| 21611-Q032100-01.0128 | 684,0 | 0,0 | 0,0 | 0,0 | 0,0 | Errichtung 2 Klassenzimmer und Sanitäranlage in Massivbauweise |
+| SK "An der Doppelkapelle"Landsberg | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Abriss Garage |
+| 21622-Q032100-01.0137 | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | Errichtung Fertigteilgarage |
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |
+| 21625-Q032100-01.0140 | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | Errichtung Fertigteilgarage |
+| Burganlage Querfurt |  |  |  |  |  |  |
+| 25212.Q032100.01.0023 | 0,0 | 197,0 | 0,0 | 0,0 | 0,0 | Erwerb Immobilie Streichwehr |
+| Sporthalle Landsberg |  |  |  |  |  |  |
+| 42415-Q032100-01.0160 | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | Errichtung Fertigteilgarage |
+| 031100/032100 gesamt | 694,0 | 409,3 | 85,0 | 40,0 | 0,0 |  |
+
+- Hochbaumaßnahmen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 86, Vorbericht)_
+
+  > ```
+  >  Hochbaumaßnahmen
+  > Schloss
+  > 11171-Q096100-01.0101               150,0                 0,0       0,0       0,0     0,0   Planung und Realisierung Aufzug
+  > VG Vorschloss
+  > 11171-Q096100-01.0102                58,0               37,0        0,0       0,0     0,0   Außenanlagen - Schaffung barierrefreier Zugang
+  > 11171-Q096100-01.0202                65,0                 0,0       0,0       0,0     0,0   Bauwerksabdichtung (Außenwände)
+  > VG Domplatz 2
+  > 11171-Q096100-01.0104               500,0                 0,0       0,0       0,0     0,0   Georedundanz Rechenzentrum
+  > VG Blösien                                   VE 300,0
+  > 11171-Q096100-01.0419                  0,0                0,0    300,0    1.600,0   800,0   Neubau Rechenzentrum
+  > FTZ Blösien                                                                                 Modernisierung und Anpassung FTZ
+  >                                                                                             2. BA Sanierung Geb. 9, Atemschutzwerkstatt /
+  >                                     900,0           590,0           0,0       0,0     0,0
+  >                                                                                             Erweiterung durch Ausbau DG für Lager Veterinäramt
+  > 11171-Q096100-01.0119
+  >                                                                                             Mietcontainer Interimslösung Atemschutzwerkstatt/
+  >                                        0,0              70,0        0,0       0,0     0,0
+  >                                                                                             zus. Mietcontainer Übergangslösung Lager Veterinäramt
+  > 11171-Q096100-01.0219                  0,0                0,0       0,0       0,0   357,0   3. BA Neubau Halle B - Planung
+  > VG Fritz-Haber-Straße 7a
+  > 11171-Q096100-01.0327                66,0               66,0        0,0       0,0     0,0   Sanierung Kelleraußenwände
+  > 11171-Q096100-01.0427               189,0                 0,0       0,0       0,0     0,0   Sanierung Kellergeschoss
+  > 11171-Q096100-01.0527               300,0                 0,0       0,0       0,0     0,0   Herstellung Außenanlage; 480,0 T€ verschoben auf 2025
+  > SK "A. Holst" Mücheln
+  > 21612-Q096100-01.0129               150,0                 0,0       0,0       0,0     0,0   1. BA Außenanl., Schulhof mit Abriss Baracke, Kleinspielfeld
+  > 21612-Q096100-01.0229               800,0                 0,0       0,0       0,0     0,0   2. BA Schulhof, Trockenlegung KG, Überdachung Haupteing.
+  > SK "J.W. Goethe" Merseburg"
+  >                                                                                             2019-Ausbau Gebäude Unteraltenburg 12 zur Nutzung
+  > 21619-Q096100-01.0134              1.775,0          240,0           0,0       0,0     0,0
+  >                                                                                             als Außenstelle
+  > SK "Prof. Otto Schmeil" Gröbers
+  > 21621-Q096100-01.0036                  0,0                0,0       0,0       1,2     0,0   Restleistungen LPH 9 - Honorar HLS
+  > SK "An der Weinstraße" Höhnstedt             VE 1.793,5
+  > 21624-Q096100-01.0139                  0,0        1.335,0       1.793,5   1.813,5     0,0   Komplexsanierung Schulgebäude, Außenanlage, FUR
+  > 21624-Q096100-01.0239               100,0           400,0        210,0     210,0      0,0   8 Container zur Absicherung des Unterrichts vor Ort
+  > 21624-Q234100-01.0139                  0,0        1.426,5       1.614,2   1.632,2     0,0   FM nach RL Schulinfrastruktur
+  > Zuschuss                            100,0           308,5        389,4     391,4     0,0
+  > Turnhalle
+  >                                     180,0           150,0           0,0       0,0     0,0   Sanierung Turnhalle (einschl. Mittel 2017 = 680,0 T€)
+  > 21624.Q096100-01.0162
+  >                                                                                                                                                            86
+  > ```
+
+- Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 87, Vorbericht)_
+
+
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 21625-Q096100-01.0040 | 0,0 | 0,0 | 2,7 | 0,0 | 0,0 | Restleistung Honorar LPH 9 Erneuerung Außenanlage |
+| Gymnasium Querfurt |  | VE 340,0 |  |  |  | Energetische Komplexsanierung Haus I |
+| 21713-Q096100-01.0143 | 335,0 | 115,0 | 0,0 | 0,0 | 0,0 | Sanierung Fenster/Verschattung/Gerüst |
+|  | 60,0 | 320,0 | 0,0 | 0,0 | 0,0 | Fassade Wärmedämmverbundsystem |
+|  | 20,0 | 0,0 | 340,0 | 0,0 | 0,0 | Sanierung Sekundärsystem Heizung |
+| 21713.Q234100.01.0143 | 0,0 | 747,0 | 324,0 |  |  | FM nach RL Schulinfrastruktur |
+| Zuschuss | 415,0 | -312,0 | 16,0 | 0,0 | 0,0 |  |
+| Burg-Gymnasium Wettin |  | VE 2.600,0 | VE 2.400 | VE 200 |  | 2015 - 2022 |
+|  | 0,0 | 4.190,0 | 2.440,0 | 1.429,0 | 0,0 | Ausbau Burg-Gymnasium Wettin 1. BA Mittelburg |
+| 21714-Q096100-01.0144 | 0,0 | 10,0 | 10,0 | 10,0 | 31,0 | Fortführung Bauantrag Unter- /Mittelburg |
+| 21714-Q096100-01.0644 | 0,0 | 110,0 | 0,0 | 0,0 | 0,0 | Herstellung Parkplatzgrundstück Abfluftanlage Mensaküche |
+| Gymnasium Landsberg 21715-Q096100-01.0145 | 0,0 | 70,0 | 0,0 | 0,0 | 0,0 | einschl. Fettabscheider und Grundleitung Variantenuntersuchung Modul/ Massivbauweise Planung und Herrichtung von Klassenräumen zur |
+| SekS "Borlach" Bad Dürrenberg 21911.Q096100-01.0246 | 0,0 | 1.300,0 | 0,0 | 650,0 | 0,0 | Absicherung des Unterrichts - Planung 215,0 T€ (50,0 T€ aus Werterhaltung in 2019); Baukosten |
+|  |  |  |  |  | 535,0 | T€/Errichtung von zusätzlichen Klassenräumen in Massivbauweise 1,25 Mio€ |
+| Schule am Südpark FS (L) Merseburg |  |  |  |  |  |  |
+| 22111-Q096100-01.0348 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2. BA - Schulhofbereich III (7.-9. Klasse) |
+| FS "Heinrich Kielhorn" Großkayna |  | VE 1.440,0 | VE 520 | VE 820 | VE 100 |  |
+| AST Merseburg | 200,0 | 0,0 | 564,0 | 1.070,0 | 3.019,0 | Ersatzneubau |
+| 22116-Q096100-01.0150 |  |  |  |  |  |  |
+| Zentrale schulbezogene Leistungen |  |  |  |  |  |  |
+| 24321-096100.06.0048 | 100,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umsetzung bauliche Maßnahmen i. R. IKT-Förderung |
+| Burg Querfurt |  | VE 790,4 |  |  |  | Sanierung Wege und Plätze 1. BA/2. BA incl. Ver-/ |
+| Städtebaulicher Denkmalschutz 25212-Q096104-01.0123 | 1.138,0 | 580,4 | 790,4 | 0,0 | 0,0 | Entsorgungsleitungen |
+| Zuweisungen an Stadt Querfurt |  |  |  |  | 20 | % Eigenanteil Städtebaulicher Denkmalschutz |
+|  | 0,0 | 90,0 | 130,0 | 0,0 | 0,0 | (gem. KTB 14.05.2018) |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |
+| 25212-Q231201-01.0123 | 967,3 | 450,0 | 650,0 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.0123 |  |  |  |  |  |  |
+| Zuschuss | 170,7 | 220,4 | 270,4 | 0,0 | 0,0 |  |
+
+- Schülerwohnheim Leuna _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 88, Vorbericht)_
+
+  > ```
+  > Schülerwohnheim Leuna
+  > 36711-Q096100-01.0154                     30,0        40,0      455,0          0        0,0   Fassade / Gerüst- und Dacherneuerung
+  > 36711-Q096100-01.0254                     20,0       176,0        0,0        0,0        0,0   Trockenlegung Kellergeschoss
+  > 36711-Q096100-01.0354                     40,0         0,0        0,0      200,0        0,0   Heizung
+  > 36711-Q096100-01.0454                      0,0         0,0        0,0        0,0      150,0   Bodenbelag
+  > Merseburger Rischmühlenhalle
+  > 42411-Q096100-01.0156                    295,0         0,0        0,0        0,0        0,0   Ersatzinvestition Sportboden
+  >               01.0256                      0,0       295,0        0,0        0,0        0,0   Ersatzinvestition Tribüne
+  > 42411-Q234100-01.0156                   147,5         0,0        0,0        0,0        0,0    Anteil Sportstättenförderung 50%
+  >               01.0256                     0,0       147,5        0,0        0,0        0,0    Anteil Sportstättenförderung 50%
+  > Zuschuss                                147,5       147,5        0,0        0,0        0,0
+  > Zweifeldsporthalle Bad Dürrenberg
+  > 42416-Q096100-01.0062                      0,0         6,4        0,0        0,0        0,0   Neubau Sporthalle (Lph 9, ABW Elektroplan)
+  >             Gesamtausgaben Hochbau    7.471,0    10.190,8    7.035,6    6.983,7    4.357,0
+  >            Gesamteinnahmen Hochbau    1.114,8     2.771,0    2.588,2    1.632,2        0,0
+  >                    Zuschuss Hochbau   6.356,2     7.419,8    4.447,5    5.351,6    4.357,0
+  >                                 VE                           7.263,9
+  >                                                                                                                                            88
+  > ```
+
+- I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 89, Vorbericht)_
+
+
+| Produkt/SK | Projekt |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|
+| 54211.041100 | Grund und Boden des Infrastrukturvermögens |  | 35,0 | 110,0 | 39,0 | 36,0 | 37,0 | Grunderwerb |
+| 54211.096200 |  |  |  |  |  |  |  |  |
+| 02.0005 | K 2108 - L 159 Salzmünde FS - Gödewitz |  | 20,0 | 35,0 | 0,0 | 0,0 | 0,0 | 2019-2020: Ersatzneubau Durchlass bei Gödewitz Wurper Straße in Brachstedt i. V. mit Deckensanierung |
+| 54211.096200 | K 2113 - L 144 Brachstedt - Wurp |  | 0,0 | 360,0 | 0,0 | 0,0 | 0,0 | Erhaltungsaufwand |
+| 02.0010 | Zuwendungen vom Land |  | 0,0 | 288,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 72,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200 |  |  |  |  |  |  |  |  |
+| 02.0015 | K 2118 - K 2125 Neutz FS - Deutleben |  | 37,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2017-2019: DL Neutz (aus 522100 - Neubau notwendig) |
+| 54211.096200 | K 2121 - L 144 - Löbejün - L 135 |  |  | VE 158,1 | VE 93,1 | VE 65,0 |  |  |
+| 02.0018 |  |  | 0,0 | 42,4 | 93,1 | 874,5 | 534,4 | 2020-2022: 3. BA FS ab OD in Richtung A 14 |
+|  | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 714,0 | 472,0 | 2021-2024: 4. BA FS ab OD in Richtung A 14 |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 42,4 | 93,1 | 160,5 | 62,4 |  |
+| 54211.096200 | K 2126 - L 145 - Kaltenmark - Krosigk - L 147 |  |  | VE 225,0 | VE 75,0 | VE 150,0 |  | 2018-2020: 3. BA FS Krosigk-N. H. |
+| 02.0023 | Merbitz |  | 1.120,0 | 1.049,0 | 75,0 | 1.024,5 | 1.039,5 | vNK 4337027 nNK 4337028 / 1.630 - 2.440 |
+| 014100 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2020-2023: 4. BA OD Kaltenmark vNK 4337027 nNK 4337028 / 0.000 - 0.400 |
+| 02.0023 | Zuwendungen vom Land |  | 637,1 | 822,0 | 0,0 | 888,0 | 805,0 | 2020-2023: 5. BA FS N.H. - Zuf. Komp.-Anl. vNK 4337027 nNK 4337028 / 2.700 - 3.798 |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 0,0 | 0,0 | 0,0 | 124,0 |  |
+|  |  | Zuschuss | 482,9 | 227,0 | 75,0 | 136,5 | 110,5 |  |
+| 54211.096200 | K 2128 - L 156 Schochwitz OT Krimpe FS - |  |  | VE 1.687,0 |  |  |  |  |
+| 02.0027 | L159 |  | 69,0 | 721,0 | 1.687,0 | 0,0 | 0,0 |  |
+| 014100 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2020-2021: 2. BA BW 020 bis L 159 km 1,422 bis 2,582 |
+| 02.0027 | Zuwendungen vom Land |  | 0,0 | 577,2 | 1.211,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 29,0 | 317,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 69,0 | 114,8 | 159,0 | 0,0 | 0,0 |  |
+| 54211.014100 | K 2133 -Immaterielles Vermögen |  |  | VE 200,0 |  |  |  |  |
+| 02.0032 |  |  | 0,0 | 25,0 | 200,0 | 0,0 | 0,0 | RW-Kanal Drobitz, BM des WAZV Saalkreis |
+
+- I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 90, Vorbericht)_
+
+
+| Produkt/SK | Projekt |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|
+| 54211.096200 | K 2134 - K 2135 Oppin - über BAB 14 - |  |  | VE 300,0 | VE 150 | VE 150 |  |  |
+| 02.0033 | Gutenberg - Sennewitz - L 145 |  | 0,0 | 0,0 | 50,0 | 1.200,0 | 1.700,0 |  |
+| 014100 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 12,5 | 100,0 | 0,0 | 0,0 | BM des WAZV Saalkreis |
+| 02.0033 | Zuwendungen vom Land |  | 0,0 | 0,0 | 0,0 | 1.000,0 | 0,0 |  |
+|  |  | Zuschuss | 0,0 | 12,5 | 150,0 | 200,0 | 1.700,0 |  |
+| 54211.096200 | K 2137 -L 143 Landsberg - Gütz - B 100 - |  |  | VE 350,0 |  |  |  |  |
+| 02.0036 | Wölls - Petersdorf - Spickendorf |  | 765,6 | 0,0 | 0,0 | 0,0 | 0,0 | K 2137 Landsberg/ Gütz MW-Kanalausbau des WAZV |
+| 014100 02.0036 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 25,0 | 350,0 | 0,0 | 0,0 | Saalkreis |
+|  | Zuwendungen vom Land |  | 621,3 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 41,5 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 102,8 | 25,0 | 350,0 | 0,0 | 0,0 |  |
+| 54211.096200 | K 2139 - L 167 Dieskau OT Zwintschöna - Klein- |  |  | VE 100,0 |  |  |  | Ersatzneubau DL zw.Reußen+Klepzig, Kostenanpassung |
+| 02.0038 | kugel-Naundorf-über BAB 14-L165-Klepzig-L168 |  | 0,0 | 0,0 | 40,0 | 0,0 | 0,0 | aufgrund Planung, Forderungen UNB UWB |
+| 014100 02.0038 | Immaterielles Vermögen RW-Einleitung |  | 0,0 | 12,5 | 100,0 | 0,0 | 0,0 | K 2139 Reinsdorf MW-Kanalausbau des WAZV Saalkreis |
+|  |  | Zuschuss | 0,0 | 12,5 | 140,0 | 0,0 | 0,0 |  |
+| 54211.014100 | K 2140 -Immaterielles Vermögen |  |  | VE 180,0 |  |  |  |  |
+| 02.0039 |  |  | 0,0 | 17,0 | 180,0 | 0,0 | 0,0 | RW-Kanal Gollma, BM des WAZV Saalkreis |
+| 54211.096200 02.0040 | K 2141 - LK-Grenze z. Land Sachsen - Sietzsch - Emsdorf - Reußen |  | 41,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2017-2019: DL Sietzsch (aus 522100 - Neubau notwendig) |
+| 54211.096200 | K 2144 - L 168 Gröbers OT Osmünde - |  |  | VE 855,0 |  |  |  |  |
+| 02.0043 | Naundorf - Dölbau - LK-Grenze Stadt Halle |  | 0,0 | 18,0 | 855,0 | 0,0 | 0,0 | 2020-2021: 2. BA OD Naundorf |
+| 014100 02.0043 | Immaterielles Vermögen RW-Einleitung |  | 56,0 | 0,0 | 0,0 | 0,0 | 0,0 | unter Vorbehalt Klärung der Umleitung für Fa. Kleusberg |
+|  | Zuwendungen vom Land |  | 1,1 | 0,0 | 615,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden |  | 0,0 | 0,0 | 119,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss | 54,9 | 18,0 | 121,0 | 0,0 | 0,0 |  |
+
+- 54211.096200 K 2176 - L 187 - Kröllwitz - Daspig - L182 Leuna _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 91, Vorbericht)_
+
+  > ```
+  > 54211.096200 K 2176 - L 187 - Kröllwitz - Daspig - L182 Leuna
+  > 02.0066                                                             0,0             0,0       0,0        0,0       0,0
+  > 014100 02.0066                                                                                                           K 2176 Leuna
+  >                Immaterielles Vermögen RW-Einleitung                90,0             0,0       0,0        0,0       0,0
+  >                                                                                                                          RW-Kanalausbau Stadtwerke Leuna
+  >                 Zuwendungen vom Land                                0,0             0,0       0,0        0,0       0,0
+  >                 Anteil Gemeinden/Gemeindeverbänden                  0,0             0,0       0,0        0,0       0,0
+  >                                                        Zuschuss    90,0             0,0      0,0        0,0       0,0
+  > 54211.014100    K 2267 - Immaterielles Vermögen                                                                          K 2267 Dornstedt / Asendorf - noch keine Vereinbarung
+  > 02.0077                                                                                                                  RW-Kanalausbau WAZV
+  >                                                                   160,0             0,0       0,0        0,0       0,0
+  > 54211.096200    K 2268 - LK-Grenze MSH - L176 Schraplau                   VE 73,0
+  > 02.0078                                                             0,0         78,0       304,0      563,0        0,0 2020-2022: Planung und Bau OD Schraplau
+  >                 Zuwendungen vom Land                                0,0             0,0    243,2      422,0        0,0 i.V.m. der Stützmauer
+  >                 Anteil Gemeinden/Gemeindeverbänden                  0,0             0,0       0,0     127,8        0,0
+  >                                                        Zuschuss     0,0         78,0        60,8       13,2       0,0
+  > 54211.096200    K 2269 - B180 (OD Farnstädt) - Alberstedt - LK-           VE 247,0        VE 87,0   VE 160,0
+  > 02.0079         Grenze MSH (Richtung Röblingen am See)             87,0         93,0        87,0      678,8     693,8 2022-2023: 1. BA Bau OD Alberstedt
+  >                 Zuwendungen vom Land                                0,0             0,0       0,0     584,0     473,0 2024: 2. BA Bau OD Alberstedt
+  >                 Anteil Gemeinden/Gemeindeverbänden                  0,0             0,0       0,0       57,0    147,0
+  >                                                        Zuschuss    87,0         93,0        87,0       37,8      73,8
+  > 54211.096200    K 2271 - OD Gatterstedt
+  > 02.0081                                                             0,0             0,0       0,0        0,0       0,0
+  > 014100.
+  >                 Immaterielles Vermögen RW-Einleitung              216,0         35,7          0,0     538,0        0,0 Gatterstädt RW-Kanalausbau Abwasserbetrieb Querfurt
+  > 02.0081
+  >                                                        Zuschuss   216,0         35,7         0,0      538,0       0,0
+  > 54211.014100    K 2272 - Immaterielles Vermögen                           VE 64,0
+  > 02.0082                                                            43,0             0,0     64,0         0,0       0,0 Gatterstädt RW-Kanalausbau Abwasserbetrieb Querfurt
+  > 54211.096200    K 2268 050 - Stützmauer Schraplau                         VE 310,0
+  > 03.0025                                                                                                                  Bau einer Stützwand (einschl. Mittel aus 2014+2016 = 400,0
+  >                                                                     0,0             0,0    310,0         0,0       0,0
+  >                                                                                                                          T€)
+  >                 Zuwendungen vom Land                                0,0             0,0    554,0         0,0       0,0
+  >                                                     Zuschuss        0,0             0,0   -244,0        0,0       0,0
+  > 54211.096200    K 2178 BW 010 - Brücke über den Auegraben                 VE 155,0        VE 40,0    VE 55,0   VE 60,0
+  > 03.0031                                                            35,0         55,0        40,0        55,0    625,0
+  >                 Zuwendungen vom Land                                0,0             0,0       0,0        0,0    620,0
+  >                                                        Zuschuss    35,0         55,0        40,0       55,0       5,0
+  >                                                                                                                                                                                       91
+  > ```
+
+- I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 92, Vorbericht)_
+
+
+| 54211.096200 | K 2271 BW 060 Klaustalgraben Gatterstädt |  |  |  |  |  |  |  | 2017: Planung |
+|---|---|---|---|---|---|---|---|---|---|
+| 03.0055 |  |  |  | 23,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2018-2019: Ersatzneubau |
+| 54211.096200 03.0057 | K 2127 020 - Abwassergraben Zaschwitz |  |  | 0,0 | 0,0 | 40,0 | 20,0 | 15,0 | 2024: Bau BW 020 über Abwassergraben in Zaschwitz |
+| 54211.096200 03.0059 | K 2130 010 - Salzke Zappendorf |  |  | 0,0 | 0,0 | 85,0 | 80,0 | 1.092,0 | 2023: Bau BW 010 über Salza Zappendorf |
+|  | Zuwendungen vom Land |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 1.005,6 |  |
+|  |  |  | Zuschuss | 0,0 | 0,0 | 85,0 | 80,0 | 86,4 | Kostenerhöhung im Rahmen der Ausführung |
+| 54211.096200 03.0060 | K 2130 BW 020 Brücke über Laweke Zappendorf |  |  | 0,0 | 45,0 | 0,0 | 0,0 | 0,0 | BW 020 über Laweke Zappendorf 2023-2025 Planung |
+| 54211.096200 03.0063 | K 2135 030 - Bach Schwerz |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | 2026: Ersatzneubau 2023/2025: Planung |
+| 54211.096200 03.0064 | K 2135 040 - Flutgraben Schwerz |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | 2026: Ersatzneubau ab 2022 Planung |
+| 54211.096200 03.0065 | K 2139 010 - Bach bei Kleinkugel |  |  | 0,0 | 0,0 | 0,0 | 65,0 | 30,0 | 2025: Ersatzneubau 2017-2019: Planung |
+| 54211.096200 03.0073 | K 2172 010 - Brücke über den Augraben bei Kötschlitz |  |  | 0,0 | 616,0 | 0,0 | 0,0 | 0,0 | 2020 Ersatzneubau |
+|  | Zuwendungen vom Land |  |  | 0,0 | 492,8 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  | Zuschuss | 0,0 | 123,2 | 0,0 | 0,0 | 0,0 | Planung und Neubau der Gehwegbrücke |
+| 54211.096200 03.0075 | K 2178 015 - Gehwegbrücke bei Zweimen |  |  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | Kostenerhöhung infolge Forderungen UNB, UWB |
+| 54211.096200 | Radwege im Landkreis entsprechend Fortführung |  |  | 0,0 | 50,0 | 484,0 | 484,0 | 484,0 |  |
+| 05.0000 | KStBFinG Zuwendungen vom Land |  |  | 0,0 | 0,0 | 400,4 | 400,4 | 400,4 |  |
+|  |  |  | Zuschuss | 0,0 | 50,0 | 83,6 | 83,6 | 83,6 | 2018/2019: Planung |
+| 54211.096200 05.0002 | K 2266 Radweg Obhausen - Nemsdorf-Göhrendorf |  |  | 40,0 | 0,0 | 160,0 | 0,0 | 0,0 | 2021 Bau |
+|  |  | Anlagen im Bau - Tiefbaumaßnahmen |  | 2.237,6 | 3.187,4 | 4.310,1 | 5.044,8 | 6.333,7 |  |
+|  |  | Immaterielles Vermögen |  | 565,0 | 127,7 | 994,0 | 538,0 | 0,0 |  |
+|  |  | Zuwendungen vom Land |  | 1.259,5 | 2.180,0 | 3.023,6 | 4.008,4 | 3.776,0 |  |
+|  |  | Anteil Gemeinden/Gemeindeverbänden |  | 41,5 | 29,0 | 436,0 | 184,8 | 271,0 |  |
+|  |  | Zuschuss Baumaßnahmen gesamt |  | 1.501,6 | 1.106,1 | 1.844,5 | 1.389,6 | 2.286,7 |  |
+
+- Zuwendungen an Dritte für investive Maßnahmen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 93, Vorbericht)_
+
+  > ```
+  > Zuwendungen an Dritte für investive Maßnahmen
+  > 54211.096201
+  >                Kreuzungsausbau L 181 / K 2174                        8,0       0,0       0,0       0,0       0,0 Baumaßnahmen LSBB LSA
+  > 04.0017
+  >                Zuwendungen vom Land                                  0,0       0,0       0,0       0,0       0,0
+  >                                                       Zuschuss       8,0       0,0       0,0       0,0       0,0
+  > 54211.096203   Kreuzungsausbau K 2135 BÜ Niemberg
+  > 04.0020                                                              0,0     180,0       0,0       0,0       0,0 Ausbau Bahnübergang Niemberg durch DB AG
+  >                Zuwendungen vom Land                                  0,0       0,0       0,0       0,0       0,0
+  >                                                       Zuschuss       0,0    180,0        0,0       0,0       0,0
+  > 54211.096203   Kreuzungsausbau K 2135 BÜ Braschwitz
+  > 04.0021                                                              0,0     130,0       0,0       0,0       0,0 Ausbau Bahnübergang Braschwitz durch DB AG
+  >                Zuwendungen vom Land                                  0,0     104,0       0,0       0,0       0,0
+  >                                                       Zuschuss       0,0     26,0        0,0       0,0       0,0
+  > 54211.096203
+  >                Kreuzungsausbau K 2136 BÜ Niemberg                  330,0       0,0       0,0       0,0       0,0 Ausbau Bahnübergang Niemberg durch DB AG
+  > 04.0022
+  >                Zuwendungen vom Land                                  0,0       0,0       0,0       0,0       0,0
+  >                                                       Zuschuss    330,0        0,0       0,0       0,0       0,0
+  > 54211.096201
+  >                Kreuzungsausbau K 2165/B176                           0,0       0,0      35,0      40,0     100,0 Baumaßnahmen LSBB LSA
+  > 04.0024
+  >                Zuwendungen vom Land                                  0,0       0,0       0,0       0,0       0,0
+  >                                                       Zuschuss       0,0       0,0     35,0      40,0     100,0
+  >                 Gesamtausgaben Investitionen Dritter gesamt        338,0     310,0      35,0      40,0     100,0
+  >                                      Zuwendungen vom Land            0,0     104,0       0,0       0,0       0,0
+  >                        Zuschuss Investitionen Dritter gesamt       338,0     206,0      35,0      40,0     100,0
+  >
+  >                                    Gesamtausgaben Tiefbau        3.175,6   3.735,1   5.378,1   5.658,8   6.470,7
+  >                              Zuwendungen vom Land gesamt         1.259,5   2.284,0   3.023,6   4.008,4   3.776,0
+  >                       Anteil Gemeinden/Gemeindeverbänden           41,5      29,0     436,0     184,8     271,0
+  >                                    Zuschuss Tiefbau gesamt       1.874,6   1.422,1   1.918,5   1.465,6   2.423,7
+  >                                                            VE              4.904,1
+  >                                                                                                                                                               93
+  > ```
+
+- Haushaltsplan 2020 - Investitionen bewegliches Anlagevermögen – Anlage 3 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 94, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sach- konto | Plan 2019 | Plan 2020 | Finanzplan 2021 | Finanzplan 2022 | Finanzplan 2023 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Verwaltungssteuerung, Kreistag | 11111 | 082200 | 500 | 600 | 0 | 0 | 0 | Diktiergerät |
+| Zentrale Dienste | 11131 | 071100 | 0 |  |  |  |  |  |
+| Personalmanagement | 11141 | 082200 | 1.900 | 0 | 0 | 0 | 0 |  |
+| Informationsverarbeitung | 11161 | 012100 | 200.000 | 100.000 | 100.000 | 100.000 | 100.000 | Lizenzen |
+|  |  | 082107 | 1.200.000 | 580.000 | 459.800 | 542.500 | 574.200 | Ausstattung der gesamten Verwaltung mit IT-Technik |
+|  |  | 082207 | 300.000 | 100.000 | 100.000 | 100.000 | 100.000 | Ausstattung der gesamten Verwaltung mit IT-Technik |
+|  |  | 082107-06.0419 |  |  |  |  | 1.000.000 | IT-Ausstattung Rechenzentrum |
+| Immobilienmanagement | 11171 | 071100 | 0 | 11.300 | 0 | 0 | 0 | Kippanhänger für Burg Querfurt und Fahrzeug für Umweltamt |
+|  |  | 073100 | 2.500 | 30.000 | 0 | 0 | 25.000 | Erweiterung des digitalen Schließsystems auf die Objekte Oberaltenburg und Domplatz 2 |
+|  |  | 082100 | 60.000 | 25.000 | 20.000 | 0 | 0 | Wegeleitsystem |
+|  |  | 082108 | 8.000 | 1.500 | 1.500 | 1.500 | 1.500 | Möbel über 1.000 € netto für die gesamte Verwaltung |
+|  |  | 082200 | 3.300 | 1.400 | 1.400 | 1.400 | 1.400 | Laubbläser, Motorsäge mit Ersatzkette |
+|  |  | 082208 | 65.900 | 50.000 | 50.000 | 50.000 | 50.000 | Möbel unter 1.000 € netto für die gesamte Verwaltung |
+| Öffentlichkeitsarbeit | 11183 | 082100 | 1.200 | 0 | 0 | 0 | 0 |  |
+|  |  | 082200 | 300 | 1.000 | 0 | 0 | 0 | Messewand |
+| Lebensmittelüberwachung | 12231 | 082200 | 500 | 1.000 | 500 | 500 | 500 | Eichfähige Thermometer |
+| Schlachttier- und Fleischuntersuchung | 12232 | 082100 | 0 | 1.400 | 1.400 | 0 | 0 | Gesetzeskonforme Mikroskope |
+| Tierseuchenbekämpfung/ Tierschutz | 12241 | 082200 | 1.000 | 400 | 0 | 0 | 0 | Eichfähiges Thermometer |
+| Angelegenheiten des Straßenverkehrs | 12251 | 073100 | 0 | 3.500 | 0 | 0 | 0 | Klimaanlage Technikraum |
+| Fahrerlaubnisse, KfZ-Angelegenheiten | 12261 | 073100 | 0 | 3.500 | 0 | 0 | 0 | Klimaanlage Technikraum |
+| Brandschutz | 12621 | 071100 | 0 | 0 | 70.000 | 0 | 0 | Ersatzbeschaffung Fahrzeug Fernmeldegruppe/FTZ |
+|  |  | 073100 | 2.400 | 0 | 0 | 0 | 0 |  |
+|  |  | 073100-01.0019 | 200.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 082100 | 70.000 | 160.100 | 62.900 | 22.000 | 22.000 | 2020: 4 Digitalfunkgeräte EX (9,2 T€), 20 Pressluftatmer (30,0 T€), 1 Rollwagen für Tragkraftspritzen (3,2 T€), Modernisierung Atemschutzanlage (98,0 T€), 1 Leckdichtkissen (1,2 T€), Basis-Satz Universal- Gully-Dichtkissen (1,6 T€), Prüfsatz Akku-Geräte FTZ (10,3 T€), Stromerzeuger FuTrKw Nord (4,0 T€), Schnelleinsatzzelt für Gefahrguteinheit (2,6 T€) 2021: Messtruppkoffer für Gefahrguteinheit (7,5 T€), 20 Pressluftatmer (30,0 T€), Chemikalienschutzanzüge (7,0 T€), 8 Digitalfunkgeräte EX (18,4 T€) 2022: 10 |
+|  |  | 082200 | 25.400 | 66.900 | 22.100 | 33.000 | 33.000 | Chemikalienschutzanzüge (7,0 T€) Pressluftatmer (15,0T€), Chemikalienschutzanzüge (7,0 T€) 2023: 10 Pressluftatmer (15,0 T€), 2020: 30 Sepura Funkgeräte (30,0 T€), 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€), Ersatz- und Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€), 3 Rohrdichtkissen (1,7 T€), 2 Leckbandagen (1,6 T€), 2 Erkundungstafeln (0,6 T€)6 2021: 10 Lungenautomaten (4,0T€) 10 Atemschutzmasken (2,5T€) Ersatz- und Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (5,6T€) 2022: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ersatz- und |
+|  |  | 234100 | 0 | -15.600 | 0 | 0 | 0 | Einsätze (10,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€) 2023: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ersatz- und Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Förderprogramm Brandschutz für Sepura Funkgeräte |
+
+- Haushaltsplan 2020 - Investitionen bewegliches Anlagevermögen – Anlage 3 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 95, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sach- konto | Plan 2019 | Plan 2020 | Finanzplan 2021 | Finanzplan 2022 | Finanzplan 2023 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Rettungsdienst | 12711 | 073100 | 2.400 | 0 | 0 | 0 | 0 |  |
+|  |  | 082100 | 0 | 0 | 10.000 | 10.000 | 10.000 | 2021: Geräte für Behandlungsplatz 2022: Geräte für Behandlungsplatz 2023: Geräte für Behandlungsplatz |
+|  |  | 082200 | 0 | 0 | 3.500 | 2.500 | 2.500 | 2021: 1 PC, Bildschirm (1,0 T€) Ausstattung Behandlungsplatz 50 (2,5 T€) 2022: Ausstattung Behandlungsplatz 50 2023: Ausstattung Behandlungsplatz 50 |
+| Katastrophenschutz | 12811 | 073100 | 10.000 | 0 | 0 | 15.000 | 0 | Einsatzausstattung Katschutzeinheiten |
+|  |  | 082100 | 3.800 | 15.000 | 0 | 0 | 0 | 2020: 4 Rollwagen für GW Dekon P |
+|  |  | 082200 | 10.700 | 8.500 | 15.000 | 0 | 9.200 | 2020: 2 Adalit Handlampen/ BRN Erkunder (1,3T€), 10 Sepura Funkgeräte inkl. Ladeschalen und Einbau (7,2 T€) 2021: Feldbetten Betreuung/Evakuierung (14,5 T€), Erkundungstafeln CBRN (0,5 T€) 2023: 14 Navigationsgeräte für Einsatzfahrzeuge KatS (4,2 T€), Feldbetten Betreuung/Evakuierung (5,0T€) |
+|  |  | 234100 | 0 | -4.000 | 0 | 0 | 0 | Förderprogramm Brandschutz für Sepura Funkgeräte |
+| Museum Schloss Merseburg | 25211 | 061100 | 500 | 500 | 500 | 500 | 500 | Ankäufe für Sammlungen laut Sammlungskonzeption (Medaillen, Gemälde,…) |
+|  |  | 082100 | 3.000 | 3.000 | 3.000 | 3.000 | 3.000 | Regalsysteme für Aussenlagerr (Herder-Gymnasium, Blösien) |
+|  |  | 082200 | 0 | 0 | 0 | 0 | 0 |  |
+| Burg Querfurt | 25212 | 082100 | 0 | 5.000 | 0 | 0 | 0 | Regale zur Erweiterung der vorhandenen Regalausstattung im Magazin für die Archivierung der Musealien |
+|  |  | 082200 | 3.000 | 0 | 0 | 0 | 0 |  |
+| Kreisbauernmuseum | 25213 | 061100 | 0 | 0 | 0 | 0 | 0 |  |
+|  |  | 082100 | 6.500 | 5.000 | 2.000 | 0 | 0 | 3.000 EUR - Mediatechnik Schmiedeausstellung; 2.000 EUR - Beschriftungstafeln vorhandener Musealien |
+|  |  | 082200 | 1.500 | 1.000 | 1.000 | 0 | 0 | Regale für das Depot |
+| Kreismusikschule "J. J. Quantz" Merseburg | 26311 | 082200 | 4.000 | 4.000 | 4.000 | 4.000 | 4.000 | Musikzubehör |
+| Kreismusikschule "J. J. Quantz" AS Querfurt | 26312 | 082200 | 4.000 | 4.000 | 4.000 | 4.000 | 4.000 | Musikinstrumente; Tontechnik |
+| Kreismusikschule "Carl Loewe" Halle | 26313 | 082100 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | Musikinstrumente |
+|  |  | 082200 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | Musikzubehör |
+| Gesundheitshilfe | 41431 | 082100 | 1.800 | 0 | 0 | 0 | 0 |  |
+|  |  | 082200 | 1.000 | 0 | 0 | 0 | 0 |  |
+| Breitband - EFRE | 53611 | 014100-13.0061 |  | 4.301.200 | 40.300 | 0 | 0 | Gesamtausz. i.H.v. 4.620.485,10 € , davon werden vorauss. 279.039,83 € bis Ende 2019 realisiert sein |
+|  |  | 234000-13.0061 |  | -1.774.900 | 0 | 0 | 0 | Fördermittel Bund und Land liegen vor( 4.158.436,81 €) ; Planungsleistungen werden nur vom Land gefördert |
+|  |  | 234100-13.0061 |  | -2.218.500 | -20.700 | 0 | 0 |  |
+| Breitband - ELER |  | 014100-13.0062 |  | 71.800 | 8.618.800 | 3.791.100 | 0 | Gesamtausz. i.H.v. 12.766.141,99 € , davon werden vorauss. 284.641,99 € bis Ende 2019 realisiert sein |
+|  |  | 234000-13.0062 |  | 0 | -3.611.900 | -1.571.700 | 0 | Fördermittel Land liegt vor i.H.v. 5.946.748 € , Bund wird noch 2019 erwartet ; Planungsleistungen werden nur vom Land gefördert |
+|  |  | 234100-13.0062 |  | -33.400 | -4.014.600 | -1.765.800 | 0 |  |
+| Abfallwirtschaft | 53710 | 082100 | 1.800 | 0 | 0 | 0 | 0 |  |
+| ÖPNV | 54711 | 014100-14.0010 | 200.000 | 200.000 | 200.000 | 200.000 | 200.000 | Busförderung an PNVG |
+|  |  | 234100-14.0010 | -200.000 | -200.000 | -200.000 | -200.000 | -200.000 |  |
+|  |  | 014100-14.0011 | 300.000 | 200.000 | 200.000 | 200.000 | 200.000 | Busförderung an OBS |
+|  |  | 234100-14.0011 | -300.000 | -200.000 | -200.000 | -200.000 | -200.000 |  |
+| Öffentliche Gewässer/wasserbauliche Anlagen | 55211 | 081100 | 511.000 | 0 | 615.000 | 0 | 0 | 2021: Bojenkette "Geiseltalsee Nord" |
+|  |  | 234100 | -511.000 | 0 | -615.000 | 0 | 0 | 2021: Bojenkette "Geiseltalsee Nord" |
+| Naturschutz- und Landschaftspflege | 55411 | 082100 | 0 | 5.000 | 0 | 0 | 0 | Mobiler Weidezaun |
+|  |  | 082200 | 900 | 2.300 | 1.500 | 500 | 500 | 2020: Einhand-Kettensäge (0,5), Notstromaggregat (0,3), Reptilienschutzzaun 300 m (1,5); 2021: Freischneider (1,0); Reptilienschutzzaun 100m (0,5); |
+| Altlastbedingtte Gefahren, Bodenschutz, Abfall | 56151 | 082200 | 0 | 500 | 0 | 0 | 0 | 2022 und 2023 : Reptilienschutzzaun 100m - (je 0,5) Minox Wildkamera |
+|  |  | Gesamtausgaben: | 3.212.800 | 5.968.400 | 10.612.200 | 5.085.500 | 2.345.300 |  |
+|  |  | Zuwendungen: | 1.011.000 | 4.446.400 | 8.662.200 | 3.737.500 | 400.000 |  |
+|  |  | Zuschuss: | 2.201.800 | 1.522.000 | 1.950.000 | 1.348.000 | 1.945.300 |  |
+
+- Haushaltsplan 2020 - Investitionen bewegliches Anlagevermögen – Anlage 3 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 96, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sach- konto | Plan 2019 | Plan 2020 | Finanzplan 2021 | Finanzplan 2022 | Finanzplan 2023 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Sekundarschule "Adolf Holst" | 21612 | 082100 | 0 | 0 | 0 |  | 40.000 | 2022: Ausstattung FUR Chemie |
+| Sekundarschule Braunsbedra | 21616 | 082100 | 30.000 | 0 | 0 | 0 | 0 |  |
+| Sekundarschule "J. W. v. Goethe" | 21619 | 082200 | 0 | 10.000 | 0 | 0 | 0 | 2020: Ausstattung Möbel, Küche - Unteraltenburg |
+|  |  | 082100 | 0 | 30.000 | 0 | 0 | 0 | 2020: Ausstattung FUR Physik - Unteraltenburg |
+|  |  | 082107 | 0 | 76.000 | 0 | 0 | 0 | 2020: Ausstattung IT Technik - Unteraltenburg 2022: FUR Physik (40,0), FUR Biologie (40,0), Allg. Ausstattung nach Sanierung (30,0), |
+| Sekundarschule Höhnstedt | 21624 | 082100 | 0 | 0 | 0 | 120.000 | 0 | Unterrichtsmaterial (10,0) |
+| Burggymnasium Wettin | 21714 | 082200 | 0 | 0 | 183.000 | 0 | 0 | 2021: Ausstattung Möbel / FUR/ Tafeln - Neubau Mittelburg |
+|  |  | 082107 | 0 | 0 | 160.000 | 0 | 0 | 2021: Ausstattung IT Technik - Neubau Mittelburg |
+| Berufsbildende Schulen | 23111 | 082200 | 0 | 40.000 | 0 | 0 | 0 | 2020: Ausstattung Kabinett Elektrotechnik |
+| Zentrale schulbezogene Leistungen | 24321 | 082100-13.0048 | 952.000 |  |  |  |  | IKT-Richtlinie |
+|  |  | 234100-13.0048 | -714.000 |  |  |  |  | Förderung IKT |
+|  |  | 082100-06.0049 |  | 800.000 | 1.490.000 | 1.490.000 | 1.490.000 | Digitalpakt Gesamtauszahlung = 6.771.841 (2020-2024) |
+|  |  | 234100-06.0049 |  | -720.000 | -1.341.000 | -1.341.000 | -1.341.000 | Digitalpakt 90% Förderung = 6.094.657 (2020-2024) |
+|  |  | 012109 | 35.000 | 5.000 | 5.000 | 5.000 | 5.000 | Investitionen für gesamte Schulen (Software) |
+|  |  | 082109 | 65.000 | 10.000 | 10.000 | 10.000 | 10.000 | Investitionen IT über 1.000 EUR netto |
+|  |  | 082209 | 100.000 | 52.500 | 30.000 | 30.000 | 30.000 | Investitionen IT von 150 EUR netto bis 1.000 EUR netto |
+|  |  | 082200 | 110.000 | 120.000 | 100.000 | 100.000 | 140.000 | Ausstattung aller schulischen Einrichtungen |
+| Kreisvolkshochschule | 27111 | 082100 | 20.000 | 10.000 | 10.000 | 10.000 | 10.000 | Ausstattung Technik |
+|  | Gesamtausgaben Schulen: |  | 1.312.000 | 1.153.500 | 1.988.000 | 1.765.000 | 1.725.000 |  |
+|  | Zuwendungen Schulen: |  | 714.000 | 720.000 | 1.341.000 | 1.341.000 | 1.341.000 |  |
+|  | Zuschuss Schulen: |  | 598.000 | 433.500 | 647.000 | 424.000 | 384.000 |  |
+|  |  | Gesamtausgaben: | 4.524.800 | 7.121.900 | 12.600.200 | 6.850.500 | 4.070.300 |  |
+|  |  | Zuwendungen: | 1.725.000 | 5.166.400 | 10.003.200 | 5.078.500 | 1.741.000 |  |
+|  |  | Zuschuss gesamt: | 2.799.800 | 1.955.500 | 2.597.000 | 1.772.000 | 2.329.300 |  |
+
+- Zuweisungen und Zuschüsse des Landkreises Saalekreis einschließlich Projektförderung in EURO _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 97, Vorbericht)_
+
+
+| SK | Sonstige Zuschüsse an | Ergebnis 2018 | Plan 2019 | Plan 2020 | Differenz 2020-2019 |
+|---|---|---|---|---|---|
+| 11111.531800 | politische Verbände | 1.000,00 | 3.000 | 3.000 | 0 |
+| 11114.527113-13.0046 | Förderprogramm "Demografie - Wandel gestalten" *1 | 19.567,41 | 17.800 | 20.000 | 2.200 |
+| 11131.527100 (alt: 11114) | Familienbeauftragte - Projekt "Audit Beruf und Familie" | 6.981,29 | 15.000 | 0 | -15.000 |
+| 12621.531800 | Kreisfeuerwehrverband | 5.000,00 | 5.000 | 5.000 | 0 |
+| 12811.531800 | Katastrophenschutz | 40.220,00 | 48.000 | 30.000 | -18.000 |
+| 24321.531800 | Leseförderung und Planetarium | 6.500,00 | 6.500 | 3.500 | -3.000 |
+| Schulen/527101 | Innovationszuschuss | 52.453,58 | 70.600 | 0 | -70.600 |
+| 28121.531700/531703 | Kultur- und Heimatpflege (Goethe Theater) | 410.000,00 | 410.000 | 410.000 | 0 |
+| 28121.531800 | Kultur- und Heimatpflege | 24.001,53 | 30.000 | 30.000 | 0 |
+| 28121.531801 | Museum Petersberg | 164.000,00 | 164.000 | 164.000 | 0 |
+| 28121.531805 | Kulturförderung - Förderung Regionalentwicklung | 3.581,92 | 30.000 | 0 | -30.000 |
+| 28121.531811 | Förderprojekt "Touristische Wegweisung Geiseltal" *1 | 0,00 | 0 | 31.900 | 31.900 |
+| 33111.531810 | Wohlfahrtsverbände - Behindertenfahrdienst | 25.232,90 | 70.000 | 55.000 | -15.000 |
+| 33111.531820 | Wohlfahrtsverbände - Verträge bzw. langfristige Förderung | 46.780,24 | 50.000 | 49.100 | -900 |
+| 33111.531830 | Wohlfahrtsverbände - Institutionelle Förderung | 52.210,00 | 49.700 | 57.400 | 7.700 |
+| 33111.531840 | Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen | 28.616,90 | 25.900 | 19.200 | -6.700 |
+| 35172 | Stabstelle Soziale Steuerung (neu ab 2019) *1 | 12.710,53 | 300.600 | 352.600 | 52.000 |
+| 35181.5315... | Programme zur Schaffung sozialversicherungspflichtiger Arbeitsplätze | 52.195,00 | 0 | 0 | 0 |
+| 36111.531807 | Förderung von Kindern in Tageseinrichtungen | 78.104,79 | 85.000 | 70.000 | -15.000 |
+| 36231.531800 | Internationale Jugendarbeit | 22.321,91 | 40.000 | 40.000 | 0 |
+| 36251.531200/531800+02 | sonstige Jugendarbeit - § 31 KJHG LSA *1 | 400.504,33 | 439.800 | 422.000 | -17.800 |
+| 36251.531804 | Bundesprogramm "Demokratie leben"*1 | 9.176,44 | 10.000 | 5.000 | -5.000 |
+| 36251.531805 | Förderung von Kindern und Familien von einkommensschwachen Familien | 35.009,06 | 50.000 | 50.000 | 0 |
+| 36311.527100 | Jugendsozialarbeit - Team Prävention | 84.235,69 | 80.000 | 80.000 | 0 |
+| 36311.531801 | Netzwerk Kinderschutz; Mobing Help *1 (Konto bis 2018: 527101) | 53.645,90 | 60.000 | 60.000 | 0 |
+| 36311.531808 | Jugendsozialarbeit - Jugendberufshilfen | 43.236,28 | 60.000 | 60.000 | 0 |
+| 36311.531851 | Zuschüsse für familienunterstützende Maßnahmen | 0,00 | 0 | 15.000 | 15.000 |
+| 36751.531800 | Erziehungs- Jugend- & Familienberatungsstellen *1 | 505.518,71 | 522.000 | 511.800 | -10.200 |
+| 41411.531800 | Fachstelle Gesundheitsförderung / Gesundheitsberatung | 0,00 | 20.000 | 20.000 | 0 |
+| 41431.531505 | Soziale Teilhabe am Arbeitsmarkt | 499,80 | 300 | 0 | -300 |
+| 41431.531701/531801 | Gesundheitshilfe - freiwillige Leistungen | 45.871,81 | 61.300 | 58.800 | -2.500 |
+| darunter: | Schwangerenberatung durch AWO Regionalverband | 1.412,00 | 1.500 | 1.500 | 0 |
+|  | Gesundheits- und Ernährungsberatung sowie Bewegungsförderung 41431.531801 | 6.000,00 | 10.000 | 10.000 | 0 |
+|  | Suchtpräventionskraft 41431.531701 | 38.459,81 | 42.300 | 42.300 | 0 |
+|  | Hilfen Familienplanung 41431.527100 | 0,00 | 7.500 | 5.000 | -2.500 |
+| 42111.531800 | Sportverbände | 69.828,50 | 100.000 | 100.000 | 0 |
+| 52311.531800 | Denkmalpflege | 52.462,19 | 75.000 | 50.000 | -25.000 |
+| 55411.531800 | Zuschuss an Naturparke für naturschutzrechtliche Maßnahmen | 0,00 | 0 | 5.000 | 5.000 |
+| 57111.527100 | Regionalbudget I - V *1 | 0,00 | 0 | 0 | 0 |
+| 57111.527120 | Strukturwandel Braunkohle GRW | 6.819,77 | 39.400 | 53.600 | 14.200 |
+| 57111.527130 | "Unternehmen Revier" *1 | 6.787,95 | 18.000 | 0 | -18.000 |
+| 57111.531800 | Zuschuss an Geo-Naturpark "Saale-Unstrut-Triasland" für "Kreisübergreifende Radwegestruktur" | 0,00 | 0 | 5.000 | 5.000 |
+| 57111.531800 | Zuschuss für Gründungsberater Mitz GmbH | 0,00 | 0 | 4.200 | 4.200 |
+| 57311.531506 | Investitionszuschuss an die Carl-von-Basedow-Klinikum Saalekreis gGmbH | 0,00 | 1.000.000 | 0 | -1.000.000 |
+|  | *1 Eigenanteil des Landkreises | 2.365.074 | 3.956.900 | 2.841.100 | -1.115.800 |
+
+- Karte: Städte und Gemeinden/Verbandsgemeinde des Landkreises Saalekreis _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 6, Vorbericht)_
+
+  > Karte der Gemeindegrenzen mit Beschriftung: Wettin-Löbejün, Petersberg, Salzatal, Landsberg, Teutschenthal, Kabelsketal, Goethestadt Bad Lauchstädt, Schkopau, Querfurt, Weida-Land (farbig hervorgehoben), Mücheln (Geiseltal), Merseburg, Braunsbedra, Leuna, Bad Dürrenberg. Keine Zahlenwerte.
+
+- Liniendiagramm Eigenkapitalquote I, Fremdkapitalquote, Verschuldungsgrad (Prozent) [aus Grafik abgelesen] _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 22, Vorbericht)_
+
+  > Achse x: Eröffnungsbilanz, 2010, 2011, 2012, 2013, 2014, 2015, 2016; Achse y: Prozent 0–80.
+  > Eigenkapitalquote I (steigend): ca. 55 · 57 · 58 · 61 · 63 · 65 · 66 · 68
+  > Fremdkapitalquote (fallend): ca. 43 · 41 · 39 · 35 · 34 · 32 · 31 · 30
+  > Verschuldungsgrad (fallend): ca. 78 · 72 · 66 · 56 · 53 · 48 · 45 · 43
+  > Abgelesene Näherungswerte (± 2 Prozentpunkte), keine Datentabelle im Plan.
+
+- Kreisdiagramm Erträge 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 23, Vorbericht)_
+
+  > Segmente: Zuwendungen und allgemeine Umlagen (größter Anteil), Steuern und ähnliche Abgaben, Sonstige Transfererträge, Öffentlich-rechtliche Leistungsentgelte, Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen, Sonstige ordentliche Erträge, Finanzerträge. Werte: siehe Tabelle „Erträge“ S. 22 (Spalte Erträge 2020).
+
+- Kreisdiagramm Aufwendungen 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 23, Vorbericht)_
+
+  > Segmente: Transferaufwendungen (größter Anteil), Sonstige ordentliche Aufwendungen, Personalaufwendungen, Aufwendungen für Sach- und Dienstleistungen, Bilanzielle Abschreibungen, Zinsen und sonstige Finanzaufwendungen. Werte: siehe Tabelle „Aufwendungen“ S. 23 (Spalte Aufwendungen 2020).
+
+- Abbildung 3 – altersbedingte Personalabgänge (Personalabgang durch Erreichen der Regelaltersgrenze) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 30, Vorbericht)_
+
+> Säulendiagramm mit Trendlinie, Anzahl der ausscheidenden Mitarbeiter, Werte laut Datentabelle der Grafik:
+
+| Jahr | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| altersbedingte Personalabgänge | 20 | 19 | 6 | 19 | 35 | 43 | 21 | 27 | 20 | 27 | 21 | 27 | 37 |
+
 - Stellenplan Seiten 10 - 151 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 4, Vorbericht)_
 
   > Stellenplan Seiten 10 - 151
@@ -1365,12 +3973,12 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
 
 ### 2021
 
-- Vorbericht _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 21, Vorbericht)_
+- Vorbericht _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 21, Vorbericht)_
 
   > zum Haushaltsplan des Landkreises Saalekreis für das
   > Haushaltsjahr 2021
 
-- I. Rückblick auf das Haushaltsjahr 2019 _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 21, Vorbericht)_
+- I. Rückblick auf das Haushaltsjahr 2019 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 21, Vorbericht)_
 
   > Die Haushaltssatzung für das Haushaltsjahr 2019 wurde in der Sitzung des Kreistages am
   > 05.12.2018 beschlossen.
@@ -1419,7 +4027,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Die Liquidität war über das gesamte Haushaltsjahr gesichert, Kassenverstärkungskredite
   > wurden nicht benötigt.
 
-- II. Haushaltsjahr 2020 _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 22, Vorbericht)_
+- II. Haushaltsjahr 2020 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 22, Vorbericht)_
 
   > Die Haushaltssatzung für das Haushaltsjahr 2020 wurde am 11.12.2019 mit einem
   > Defizit im Ergebnishaushalt in Höhe von 5.138,4 TEUR vom Kreistag beschlossen.
@@ -1479,7 +4087,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Die Liquidität ist über das gesamte Haushaltsjahr gesichert. Kassenverstärkungskredite
   > werden nicht benötigt.
 
-- Entwicklung des Vermögens _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 23, Vorbericht)_
+- Entwicklung des Vermögens _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 23, Vorbericht)_
 
   > Der Landkreis hat mit dem Haushaltsjahr 2010 seine Haushaltsführung auf die Doppik
   > umgestellt.
@@ -1488,7 +4096,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Jahresabschlüsse 2017 und 2018 werden zurzeit vom Rechnungsprüfungsamt geprüft.
   > Beide Haushaltsjahre weisen positive Jahresergebnisse aus.
 
-- Seit Erstellung der Eröffnungsbilanz hat sich das Eigenkapital positiv entwickelt. _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 23, Vorbericht)_
+- Seit Erstellung der Eröffnungsbilanz hat sich das Eigenkapital positiv entwickelt. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 23, Vorbericht)_
 
   > Entwicklung des Eigenkapitals
   > EUR 2011 2012 2013 2014 2015 2016
@@ -1530,13 +4138,13 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Verschuldungsgrad
   > 0
 
-- III. Haushaltsjahr 2021 Ergebnishaushalt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 25, Vorbericht)_
+- III. Haushaltsjahr 2021 Ergebnishaushalt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 25, Vorbericht)_
 
   > Der Ergebnishaushalt beinhaltet Erträge in Höhe von 371.731,7 TEUR und Aufwendungen
   > in Höhe von 378.282,0 TEUR. Damit beläuft sich das strukturelle Haushaltsdefizit auf
   > 6.550,3 TEUR.
 
-- Die Deckung erfolgt über Mittel der Rücklage des ordentlichen Ergebnisses. Erträge _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 25, Vorbericht)_
+- Die Deckung erfolgt über Mittel der Rücklage des ordentlichen Ergebnisses. Erträge _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 25, Vorbericht)_
 
   > -EUR-
   > Pos. Inhalt Erträge 2020 Erträge 2021 Differenz
@@ -1565,7 +4173,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Steuern und ähnliche
   > Abgaben Finanzerträge Erträge
 
-- Aufwendungen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 25, Vorbericht)_
+- Aufwendungen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 25, Vorbericht)_
 
   > -EUR-
   > Pos. Inhalt Aufwendungen Aufwendungen Differenz
@@ -1627,7 +4235,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Zum Vorjahr haben sich die Umlagegrundlagen um 5.276,0 TEUR verringert.
   > -EUR-
 
-- SKZ SKZ vorl. SKZ Abweichung Umlagegrundlagen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 27, Vorbericht)_
+- SKZ SKZ vorl. SKZ Abweichung Umlagegrundlagen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 27, Vorbericht)_
 
   > 2020 / 2021
   > 2019 2020 2021
@@ -1656,7 +4264,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > oder Mehraufwendungen für die Gemeinden ergeben.
   > -EUR-
 
-- Festsetzung KU Festsetzung KU 1. Orientierung Differenz _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 27, Vorbericht)_
+- Festsetzung KU Festsetzung KU 1. Orientierung Differenz _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 27, Vorbericht)_
 
   > 2019 2020 KU 2021
   > Bad Dürrenberg, Stadt 3.886.433,00 3.710.973,00 4.216.280 505.307
@@ -1720,7 +4328,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > werden, wenn das Land die Finanzausgleichsmasse bedarfsgerecht aufstockt.
   > Wesentliche Änderungen im Vergleich zum Haushaltsplan 2020
 
-- Mehrbedarf/Belastung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 29, Vorbericht)_
+- Mehrbedarf/Belastung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 29, Vorbericht)_
 
   > • Rückgang der Erträge aus der Kreisumlage von 96,5 Mio. EUR auf 94,0 Mio. EUR
   >  um 2,5 Mio. EUR
@@ -1745,7 +4353,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 
   > 0,3 Mio. EUR
 
-- Ausgleich der Belastungen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 29, Vorbericht)_
+- Ausgleich der Belastungen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 29, Vorbericht)_
 
   > • Entlastung im Bereich der Leistungen nach dem SGB II von 19,7 Mio. EUR auf
   > 15,8 Mio. EUR
@@ -1757,7 +4365,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 0,5 Mio. EUR auf 0 EUR
   >  0,5 Mio. EUR
 
-- Finanzhaushalt/Verschuldung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 32, Vorbericht)_
+- Finanzhaushalt/Verschuldung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 32, Vorbericht)_
 
   >  Liquidität
   > Im Finanzhaushalt werden die Ein- und Auszahlungen eines Haushaltsjahres dargestellt.
@@ -1788,7 +4396,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Einwohner 186.510 186.431 185.951 185.494 184.582 182.458 180.970 179.372
   > EUR/EW 323,30 318,38 318,86 292,13 277,11 263,99 265,60 267,69
 
-- Verschuldung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 33, Vorbericht)_
+- Verschuldung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 33, Vorbericht)_
 
   > 61.000
   > 56.000
@@ -1825,7 +4433,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Nettoabschreibungen inkl. Wertveränderung 5.810,0
   > Tilgung 3.800,0
 
-- IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2024 _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 73, Vorbericht)_
+- IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2024 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 73, Vorbericht)_
 
   > Die mittelfristige Finanzplanung bis zum Haushaltsjahr 2023 ist in Erträgen und
   > Aufwendungen nicht ausgeglichen. In 2024 soll der Haushaltsausgleich wieder hergestellt
@@ -1904,7 +4512,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > entscheidend davon ab, ob der Landkreis in der Lage ist, in Zukunft seinen Haushalt
   > auszugleichen.
 
-- Investitionshaushalt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 30, Vorbericht)_
+- Investitionshaushalt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 30, Vorbericht)_
 
   > Folgende Bauinvestitionen sind für 2021 geplant:
   >  Hochbau (Anlage 2)
@@ -2004,7 +4612,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > geförderte Maßnahme gemäß Naturschutz-Richtlinie 615,0 TEUR
   > • übrige Bereiche 62,4 TEUR
 
-- Finanzierung der Investitionen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 32, Vorbericht)_
+- Finanzierung der Investitionen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 32, Vorbericht)_
 
   > Unter Berücksichtigung der Fördermittel und der Zahlung Dritter bleibt insgesamt ein
   > Finanzierungsbedarf im Investitionshaushalt in Höhe von 11.445,5 TEUR bestehen.
@@ -2019,9 +4627,1332 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > •
   > Verkaufserlöse 733,0 TEUR
 
+- Tabelle _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 24, Vorbericht)_
+
+
+| Entwicklung des Eigenkapitals EUR | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
+|---|---|---|---|---|---|---|
+| Eigenkapital | 71.785.283,59 | 80.653.923,59 | 78.214.615,08 | 83.441.349,86 | 86.332.505,34 | 93.213.345,23 |
+| Rücklage | 0 | 0 | 5.809.800,00 | 5.809.800,00 | 5.809.800,00 | 5.809.800,00 |
+| Sonderrücklage | 8.177.868,40 | 1.487.216,57 | 1.599.428,49 | 1.078.490,77 | 7.906.435,42 | 8.634.454,13 |
+| Jahresüberschuss | 7.583.559,23 | 9.150.617,37 | 6.253.622,39 | 5.226.734,78 | 2.891.154,48 | 6.888.376,30 |
+
+- Sonderrücklage         8.177.868,40   1.487.216,57   1.599.428,49    1.078.490,77    7.906.435,42   8.634.454,13 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 24, Vorbericht)_
+
+
+| Jahresüberschuss |  | 7.583.559,23 |  | 9.150.617,37 |  |  |  | 6.253.622,39 |  | 5.226.734,78 |  |  |  | 2.891.154,48 |  | 6.888.376,30 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Bilanzkennzahlen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | in % |  |
+| Bilanzkennzahlen | Bilanz |  | Bilanz |  | Bilanz |  | Bilanz |  | Bilanz |  | Bilanz |  | Bilanz |  | Entwicklung |  |
+|  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2016 |  | 2015/2016 |  |
+| Anlagenintensität |  | 81,97 |  | 79,42 |  | 81,72 |  | 82,93 |  | 82,28 |  | 80,22 |  | 80,72 |  | + 0,50 |
+| Eigenkapitalquote I |  | 57,16 |  | 58,14 |  | 62,42 |  | 63,99 |  | 66,07 |  | 67,24 |  | 68,77 |  | + 1,53 |
+| Eigenkapitalquote II |  | 27,62 |  | 27,86 |  | 29,88 |  | 29,73 |  | 31,40 |  | 31,41 |  | 33,23 |  | + 1,82 |
+| Fremdkapitalquote |  | 41,28 |  | 38,73 |  | 34,99 |  | 34,19 |  | 31,99 |  | 31,02 |  | 29,56 |  | - 1,46 |
+| Verschuldungsgrad |  | 72,22 |  | 66,62 |  | 56,05 |  | 53,43 |  | 48,05 |  | 45,75 |  | 42,99 |  | - 2,76 |
+| Deckungsgrad A |  | 69,74 |  | 73,21 |  | 76,39 |  | 77,16 |  | 80,91 |  | 84,52 |  | 85,20 |  | + 0,68 |
+| Liquidität 1. Grades |  | 63,49 |  | 88,80 |  | 78,43 |  | 64,43 |  | 70,39 |  | 92,65 |  | 98,83 |  | + 6,18 |
+| Liquidität 2. Grades |  | 103,16 |  | 109,38 |  | 105,23 |  | 90,62 |  | 112,93 |  | 139,78 |  | 159,26 |  | + 19,48 |
+| Liquidität 3. Grades |  | 114,06 |  | 120,08 |  | 114,34 |  | 99,62 |  | 123,45 |  | 150,72 |  | 161,06 |  | + 10,34 |
+
+- Die Deckung erfolgt über Mittel der Rücklage des ordentlichen Ergebnisses. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 25, Vorbericht)_
+
+
+| Erträge -EUR- Pos. | Inhalt | Erträge 2020 | Erträge 2021 | Differenz |
+|---|---|---|---|---|
+| 1 | Steuern und ähnliche Abgaben (Sonder- |  |  |  |
+|  | bedarfs-/Bundesergänzungszuweisungen, |  |  |  |
+|  | Umsetzung SGB II) | 9.100.300 | 9.100.000 | -300 |
+| 2 | Zuwendungen und allgemeine Umlagen | 268.528.000 | 280.191.400 | 11.663.400 |
+| 3 | sonstige Transfererträge | 5.138.100 | 4.589.100 | -549.000 |
+| 4 | öffentlich-rechtliche Leistungsentgelte | 17.674.800 | 19.260.800 | 1.586.000 |
+| 5 | privatrechtliche Leistungsentgelte, |  |  |  |
+|  | Kostenerstattungen und Kostenumlagen | 50.998.300 | 51.402.900 | 404.600 |
+| 6 | sonstige ordentliche Erträge | 7.432.300 | 7.052.300 | -380.000 |
+| 7 | Finanzerträge | 161.600 | 135.200 | -26.400 |
+| 8 | aktivierte Eigenleistungen, Bestandsverände- |  |  |  |
+|  | rungen | 0 | 0 | 0 |
+| 9 | ordentliche Erträge | 359.033.400 | 371.731.700 | 12.698.300 |
+
+- Abgaben                           Finanzerträge                   Erträge _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 25, Vorbericht)_
+
+
+| -EUR- Pos. | Aufwendungen Inhalt | Aufwendungen 2020 2021 | Aufwendungen | Differenz |
+|---|---|---|---|---|
+| 10 | Personalaufwendungen | 55.840.300 | 59.555.700 | 3.715.400 |
+| 11 | Versorgungsaufwendungen | 0 | 0 | 0 |
+| 12 | Aufwendungen für Sach- und |  |  |  |
+|  | Dienstleistungen | 33.959.600 | 34.324.900 | 365.300 |
+| 13 | Transferaufwendungen | 134.144.600 | 138.561.000 | 4.416.400 |
+| 14 | sonstige ordentliche Aufwendungen | 127.151.100 | 133.211.600 | 6.060.500 |
+| 15 | Zinsen und sonstige Finanzaufwendungen | 547.000 | 484.100 | -62.900 |
+| 16 | bilanzielle Abschreibungen | 10.993.600 | 12.144.700 | 1.151.100 |
+| 17 | ordentliche Aufwendungen | 362.636.200 | 378.282.000 | 15.645.800 |
+
+- Erhöhung der Schlüsselzuweisungen erhält der Landkreis 2,4 Mio. Euro mehr als im Vor- _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 26, Vorbericht)_
+
+
+| jahr. -EUR- | 2019 | Festsetzung Festsetzung 2020 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|
+| Auftragskostenpauschale | 17.138.276 | 17.200.746 | 17.200.700 | 17.242.000 |
+| 1. FRG | 399.928 | 400.566 | 400.600 | 401.300 |
+| 2. FRG | 402.621 | 403.263 | 403.300 | 404.000 |
+| 2. FRG | 25.611 | 25.698 | 25.700 | 25.800 |
+| BEZ SGB II | 7.594.462 | 6.445.036 | 6.445.000 | 6.445.000 |
+| BEZ Hilfe zur Erziehung | 6.089.404 | 6.126.513 | 6.126.500 | 6.152.500 |
+| BEZ Schülerbeförderung | 2.005.360 | 2.015.174 | 2.015.200 | 2.017.600 |
+| BEZ Kreisstraßen | 2.621.341 | 2.616.285 | 2.616.300 | 2.616.300 |
+| Schlüsselzuweisungen | 3.020.127 | 7.291.539 | 7.291.500 | 9.676.900 |
+
+- BEZ SGB II                               7.594.462   6.445.036    6.445.000        6.445.000 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 26, Vorbericht)_
+
+
+| BEZ Hilfe zur Erziehung | 6.089.404 | 6.126.513 | 6.126.500 | 6.152.500 |
+|---|---|---|---|---|
+| BEZ Schülerbeförderung | 2.005.360 | 2.015.174 | 2.015.200 | 2.017.600 |
+| BEZ Kreisstraßen | 2.621.341 | 2.616.285 | 2.616.300 | 2.616.300 |
+| Schlüsselzuweisungen | 3.020.127 | 7.291.539 | 7.291.500 | 9.676.900 |
+|  | 39.297.130 | 42.524.820 | 42.524.800 | 44.981.400 |
+| Kommunalpauschale | 0 | 1.631.729 | 1.631.700 | 1.634.900 |
+| Investitionspauschale | 2.953.803 | 2.551.871 | 2.551.900 | 2.554.600 |
+
+- Zum Vorjahr haben sich die Umlagegrundlagen um 5.276,0 TEUR verringert. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 27, Vorbericht)_
+
+
+| -EUR- Umlagegrundlagen | SKZ 2019 | SKZ 2020 | vorl. SKZ 2021 | Abweichung 2020 / 2021 |
+|---|---|---|---|---|
+| SKZ Grundsteuer A | 2.582.561 | 2.534.896 | 2.485.634 | -49.262 |
+| SKZ Grundsteuer B | 19.910.105 | 20.024.682 | 20.269.748 | 245.066 |
+| SKZ Gewerbesteuer | 119.654.289 | 109.086.796 | 99.405.604 | -9.681.192 |
+
+- SKZ Gewerbesteuer              119.654.289          109.086.796            99.405.604           -9.681.192 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 27, Vorbericht)_
+
+
+| Anteile der |  |  |  |  |
+|---|---|---|---|---|
+|  | 55.279.204 | 58.563.663 | 61.276.533 | 2.712.870 |
+| Einkommenssteuer |  |  |  |  |
+| Anteile an der |  |  |  |  |
+|  | 11.370.245 | 13.148.724 | 14.625.366 | 1.476.642 |
+| Umsatzsteuer |  |  |  |  |
+| Schlüsselzuweisungen | 23.772.945 | 22.585.931 | 22.605.801 | 19.870 |
+|  | 232.569.349 | 225.944.692 | 220.668.686 | -5.276.006 |
+
+- oder Mehraufwendungen für die Gemeinden ergeben. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 27, Vorbericht)_
+
+
+| -EUR- |  |  |  |
+|---|---|---|---|
+| Festsetzung KU | Festsetzung KU | 1. Orientierung | Differenz |
+| 2019 | 2020 | KU 2021 |  |
+
+- oder Mehraufwendungen für die Gemeinden ergeben. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 27, Vorbericht)_
+
+
+| -EUR- | Festsetzung KU 2019 | Festsetzung KU 2020 | 1. Orientierung KU 2021 | Differenz |
+|---|---|---|---|---|
+| Bad Dürrenberg, Stadt | 3.886.433,00 | 3.710.973,00 | 4.216.280 | 505.307 |
+| Bad Lauchstädt, Goethestadt | 3.109.420,00 | 3.262.500,00 | 2.867.956 | -394.544 |
+| Barnstädt | 310.820,00 | 339.368,00 | 368.276 | 28.908 |
+| Braunsbedra, Stadt | 3.189.145,00 | 4.071.732,00 | 3.892.773 | -178.959 |
+| Farnstädt | 660.187,00 | 688.098,00 | 608.991 | -79.107 |
+| Kabelsketal | 5.041.741,00 | 4.999.555,00 | 4.602.255 | -397.300 |
+| Landsberg, Stadt | 8.652.522,00 | 8.318.856,00 | 8.571.102 | 252.246 |
+| Leuna, Stadt | 29.660.901,00 | 25.664.057,00 | 21.535.545 | -4.128.512 |
+| Wettin-Löbejün, Stadt | 3.405.732,00 | 3.549.552,00 | 3.699.149 | 149.597 |
+| Merseburg, Stadt | 14.241.369,00 | 15.052.148,00 | 15.057.931 | 5.783 |
+| Mücheln (Geiseltal), Stadt | 3.011.447,00 | 3.000.318,00 | 3.085.358 | 85.040 |
+| Nemsdorf-Göhrendorf | 278.100,00 | 319.905,00 | 329.344 | 9.439 |
+| Obhausen | 704.755,00 | 758.948,00 | 851.705 | 92.757 |
+| Petersberg | 3.554.193,00 | 3.007.962,00 | 3.709.033 | 701.071 |
+| Querfurt, Stadt | 3.466.351,00 | 3.756.015,00 | 3.917.302 | 161.287 |
+| Salzatal | 3.835.078,00 | 4.001.005,00 | 4.220.299 | 219.294 |
+| Schkopau | 7.554.434,00 | 6.397.810,00 | 6.715.287 | 317.477 |
+| Schraplau, Stadt | 415.100,00 | 412.259,00 | 336.349 | -75.910 |
+
+- Tabelle _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 28, Vorbericht)_
+
+
+| Steigra | 341.831,00 | 529.494,00 | 340.041 | -189.453 |
+|---|---|---|---|---|
+| Teutschenthal | 4.344.577,00 | 4.708.512,00 | 5.073.294 | 364.782 |
+
+- veranschlagt (s. Anlage 4). Dies betrifft folgende Bereiche: _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 31, Vorbericht)_
+
+
+| • | Bewegliches Vermögen | 333,0 TEUR |
+|---|---|---|
+| • | Hochbau | 5.165,6 TEUR |
+| • | Tiefbau | 1.894,1 TEUR |
+
+- (90 %), welche ab 2020 auf 5 Jahre aufgeteilt wird. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 31, Vorbericht)_
+
+
+| • | Möbel gesamte Verwaltung | 52,5 TEUR |
+|---|---|---|
+| • | Brand- und Katastrophenschutz, Rettungsdienst | 206,6 TEUR |
+| • | Breitband EFRE | 2.597,2 TEUR |
+
+- Mio. EUR aus dem Entschuldungsprogramm des Landes STARK II. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 33, Vorbericht)_
+
+
+| Entwicklung der Verschuldung -TEUR- | Ist 2014 +HER | Ist 2015 + HER | Ist 2016 + HER | Ist 2017 | Ist 2018 + HER | Ist 2019 + HER | Plan 2020 | Plan 2021 |
+|---|---|---|---|---|---|---|---|---|
+| Verschuldung | 60.299,2 | 59.355,9 | 59.292,0 | 54.187,5 | 51.150,2 | 48.167,6 | 48.065,2 | 48.015,2 |
+| Einwohner | 186.510 | 186.431 | 185.951 | 185.494 | 184.582 | 182.458 | 180.970 | 179.372 |
+| EUR/EW | 323,30 | 318,38 | 318,86 | 292,13 | 277,11 | 263,99 | 265,60 | 267,69 |
+
+- 2014             2015            2016            2017               2018               2019          Plan 2020       Plan 2021 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 33, Vorbericht)_
+
+
+| Entwicklung des Schuldendienstes -TEUR- | Ist 2014 | Ist 2015 | Ist 2016 | Ist 2017 | Ist 2018 | Ist 2019 | Plan 2020 | Plan 2021 |
+|---|---|---|---|---|---|---|---|---|
+| Schuldendienst | 5.895,2 | 5.899,5 | 5.667,8 | 5.671,4 | 5.693,9 | 6.279,9 | 4.962,4 | 4.080,0 |
+| dav. Zinsen | 1.132,0 | 956,2 | 723,9 | 566,8 | 506,7 | 382,2 | 310,0 | 280,0 |
+| Tilgung | 4.763,2 | 4.943,3 | 4.943,9 | 5.104,6 | 5.187,2 | 5.897,7 | 4.652,4 | 3.800,0 |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (Erhaltungsaufwand 2020-2024 - Hochbau (in TEUR) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 75, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| VG Schloss Merseburg - 01 |  |  |  |  |  |  |
+| 11171-521100 | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. Werterhaltung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | restaurat. Voruntersuchung, Bedarfsermittlung Sandsteinsanierung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung öffentliches WC |
+|  | 0,0 | 16,0 | 0,0 | 0,0 | 0,0 | Reparatur Schlossanleuchtung |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Erneuerung, Sanierung Zugangstüren |
+|  | 0,0 | 0,0 | 0,0 | 43,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 2,0 | 0,0 | 0,0 | 0,0 | 2,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 52,0 | 76,0 | 50,0 | 93,0 | 52,0 |  |
+| 11171-521101 | 23,2 | 23,2 | 23,2 | 23,2 | 23,2 | Wartung baulicher Anlagen (Dachwartung) |
+| VG Vorschloss - 02 |  |  |  |  |  |  |
+| 11171-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Verbesserung der Akustik Kantine |
+|  | 0,0 | 9,5 | 0,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 15,0 | 24,5 | 15,3 | 15,0 | 45,0 |  |
+| 11171-521101 | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | Wartung baulicher Anlagen zzgl. Wartung Fettabscheider |
+| VG Amtsvorschloss - 03 |  |  |  |  |  |  |
+| 11171-521100 | 5,0 | 5,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung und Umbau 1. OG Kommunalaufsicht |
+|  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Sanierung Flächen unter Akaden |
+|  | 0,0 | 0,0 | 0,0 | 5,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 5,5 | 35,0 | 5,0 | 10,0 | 5,5 |  |
+| 11171-521101 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | Wartung baulicher Anlagen |
+| VG Domplatz 2 - 04 |  |  |  |  |  |  |
+| 11171-521100 | 24,5 | 24,5 | 24,5 | 24,5 | 24,5 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 25,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 24,5 | 24,5 | 25,0 | 49,5 | 24,5 |  |
+| 11171-521101 | 8,4 | 8,4 | 8,4 | 8,4 | 8,4 | Wartung baulicher Anlagen |
+| 11171-521102 |  |  |  |  |  |  |
+| 11171-521102-01.0204 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umbau Büroräume 2. OG |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (VG Domstraße 4 - 05) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 76, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 11171-521100 | 2,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 20,0 | Parkett Treppenhaus |
+|  | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 | Neuanstrich Fenster |
+|  | 5,5 | 0,0 | 0,0 | 0,0 | 8,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,3 | 0,0 | 0,0 | 0,0 | 0,3 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 15,8 | 12,0 | 12,0 | 12,0 | 40,3 |  |
+| 11171-521101 | 3,8 | 7,0 | 7,0 | 7,0 | 7,0 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102 |  |  |  |  |  |  |
+| 11171-521102-01.0105 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umsetzung Brandschutzkonzept/Raumkonzept OA |
+| VG Oberaltenburg - 07 |  |  |  |  |  |  |
+| 11171-521100 | 20,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 12,0 | 0,0 | 0,0 | 0,0 | 0,0 | Austausch Rauchmelder |
+|  | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,3 | 0,0 | 0,0 | 0,0 | 0,3 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 32,3 | 10,0 | 10,0 | 25,0 | 10,3 |  |
+| 11171-521101 | 19,3 | 19,3 | 19,3 | 19,3 | 19,3 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Farbanstrich Fenster |
+| VG Kloster 4 - 08 | 20,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 11171-521100 | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Erneuerung Fußbodenbeläge 5 Räume |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Bedarfsmeldung zum ausbau Räume Dachboden |
+|  | 7,3 | 0,0 | 0,0 | 0,0 | 7,3 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,2 | 0,0 | 0,0 | 0,0 | 0,3 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 27,5 | 15,0 | 25,0 | 15,0 | 22,6 |  |
+| 11171-521101 | 9,8 | 9,8 | 9,8 | 9,8 | 9,8 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102-01.0308 | 0,0 | 0,0 | 150,0 | 0,0 | 0,0 | Außenanlagen |
+| 11171-521102 gesamt | 0,0 | 0,0 | 150,0 | 0,0 | 0,0 |  |
+| VG Amtshäuser StVA - 09 |  |  |  |  |  |  |
+| 11171-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 5,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 11171-521100 gesamt | 10,0 | 10,0 | 10,0 | 10,0 | 15,0 |  |
+| VG Blösien - 12 |  |  |  |  |  |  |
+| 11171-521100 | 10,0 | 23,3 | 23,3 | 23,3 | 23,3 | Allg. WE |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | notwendige Arbeiten im Zuge der E-Revision |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 11,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 2,3 | 2,5 | 0,0 | 0,0 | Blitzschutzprüfung an verschiedenen Gebäuden |
+| 11171-521100 gesamt | 10,0 | 35,6 | 25,8 | 23,3 | 34,3 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (11171-521101                             0,3      7,0      7,0      7,0      7,0   Wartung baulicher Anlagen) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 77, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| VG Kirchplan Querfurt - 13 |  |  |  |  |  |  |
+| 11171-521100 | 10,0 | 10,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  | 180,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erweiterung Datentechnik inkl. baulicher Instandsetzung |
+|  | 0,0 | 150,0 | 0,0 | 0,0 | 0,0 | San. Sanitärinstallationen aufgr. akuter Wasserschäden |
+|  | 0,4 | 0,0 | 0,0 | 0,0 | 5,4 | Prüfung ortsfeste elektrische Anlage/Blitzschutzprüfung |
+| 11171-521100 gesamt | 190,4 | 160,0 | 5,0 | 5,0 | 10,4 |  |
+| 11171-521101 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Wartung baulicher Anlagen |
+| VG Roßplatz Querfurt - 14 |  |  |  |  |  |  |
+| 11171-521100 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 2,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 11171-521100 gesamt | 1,0 | 1,0 | 1,0 | 3,0 | 1,0 |  |
+| Deponie Nemsdorf - 15 |  |  |  |  |  |  |
+| 11171-521100 | 0,5 | 0,5 | 0,5 | 0,7 | 0,5 | Allg. WE / Blitzschutzprüfung |
+| Leerstehende Gebäude - 17 |  |  |  |  |  |  |
+| 11171-521100 | 8,0 | 8,0 | 8,0 | 8,0 | 8,0 | Allg. WE |
+| sonst. Grundstücke - 18 |  |  |  |  |  |  |
+| 11171-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 10,0 | Allg. WE |
+| Hansering Halle - 19 |  |  |  |  |  |  |
+| 11171-521100 | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 | Allg. WE |
+| Museum Petersberg - 20 |  |  |  |  |  |  |
+| 11171-521101 | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | Wartung baulicher Anlagen |
+| Fritz-Haber-Str. 7a - 27 |  |  |  |  |  |  |
+| 11171-521100 | 15,0 | 15,8 | 15,0 | 15,0 | 15,0 | Allg. WE / Blitzschutzprüfung |
+|  | 0,0 | 4,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 11171-521100 gesamt | 15,0 | 19,8 | 15,0 | 15,0 | 15,0 |  |
+| 11171-521101 | 11,3 | 13,0 | 13,0 | 13,0 | 13,0 | Wartung baulicher Anlagen (inkl. Dachwartung/Lüftung) |
+| Summe 521100 | 420,0 | 444,4 | 220,1 | 297,0 | 294,9 | Allgemeine Werterhaltung |
+| Summe 521101 | 88,5 | 100,1 | 100,1 | 100,1 | 100,1 | Wartung baulicher Anlagen |
+| Summe 521102 | 0,0 | 0,0 | 150,0 | 0,0 | 0,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Verwaltung gesamt | 508,5 | 544,5 | 470,2 | 397,1 | 395,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (Museum Merseburg) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 78, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 25211-521100 | 19,0 | 19,0 | 19,0 | 19,0 | 19,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 13,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 25211-521100 gesamt | 19,0 | 19,5 | 19,0 | 32,0 | 19,0 |  |
+| 25211-521101 | 5,8 | 5,8 | 5,8 | 5,8 | 5,8 | Wartung baulicher Anlagen |
+| 25211-521102 |  |  |  |  |  |  |
+| 25211-521102-01.0122 | 0,0 | 0,0 | 0,0 | 50,0 | 0,0 | Sanierung Keller-Nordwand |
+| 25211-521102-01.0222 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Fortführung Kellersanierung / Innenausbau Altan |
+| 25211-521102-01.0522 | 0,0 | 0,0 | 90,0 | 0,0 | 0,0 | Erneuerung EMA |
+| 25211-521102 gesamt | 0,0 | 0,0 | 90,0 | 50,0 | 30,0 |  |
+| Burganlage Querfurt |  |  |  |  |  |  |
+| 25212-521100 | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE (Umbau neues Büro Amtshaus DG, Kasse) |
+|  | 0,5 | 0,3 | 0,0 | 7,2 | 0,5 | Prüfung der ortsfesten elektrischen Anlagen |
+|  | 0,0 | 0,0 | 1,9 | 0,6 | 0,0 | Blitzschutzprüfung an verschiedenen Gebäuden |
+| 25212-521100 gesamt | 30,5 | 30,3 | 31,9 | 37,8 | 30,5 |  |
+| 25212-521101 | 13,8 | 13,8 | 14,0 | 14,0 | 14,0 | Wartung baulicher Anlagen |
+| 25212-521102 |  |  |  |  |  |  |
+| 25212-521102-01.0223 | 32,5 | 40,0 | 0,0 | 60,0 | 0,0 | Restaurierung Tumba Burgkirche Sanierung Mauer am Dicken Heinrich /Notsicherung Nördliche Zwinger |
+| 25212-521102-01.0323 | 0,0 | 196,0 | 0,0 | 0,0 | 0,0 | wand (Teilbereich)/Sanierung Stützmauerpfeiler Westtor im Burggraben |
+| 25212-521102-01.0423 | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Sanierung Toiletten Fürstenkeller Planung und Sanierung/Sicherung Burgmauer vom Südtor bis zur |
+| 25212-521102-01.0523 | 0,0 | 100,0 | 450,0 | 250,0 | 250,0 | Westtoranlage - 1.050,0 T€ Planung + Ausführung Notsicherungsmaßnahmen Südostrondell; |
+| 25212-521102-01.0623           100,0     0,0     0,0       0        0 |  |  |  |  |  | Sanierung Südostrondell - 670,0 T€ - späterer Zeitpunkt Planung/Ausführung Notsicherungsmaßn. Nordostrondell, Sanierung |
+| 25212-521102-01.0723 | 45,0 | 0,0 | 0,0 | 0,0 | 0,0 | Nordostrondell - 810,0 T€ -späterer Zeitpunkt |
+| 25212-521102.01.0823 | 0,0 | 0,0 | 0,0 | 35,0 | 0,0 | Planung/Fassaden-/Dachsanierung Pariser Turm - 385,0 T€ |
+| 25212-521102.01.0923 | 0,0 | 60,0 | 0,0 | 0,0 | 0,0 | Fußboden + ELT-Installation Museum Ausstellung für Frühgeschichte |
+| 25212-521102.01.1023 | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Schaffung 2. Burgtor am Südtor |
+| 25212-521102.01.1123 | 0,0 | 0,0 | 0,0 | 0,0 | 45,0 | Planung und Sanierung Brücke zur Westtoranlage |
+| 25212-521102.01.1223 | 0,0 | 0,0 | 0,0 | 0,0 | 35,0 | Planung und Herrichtung Bereich um Dicken Heinrich |
+| 25212-521102 gesamt | 177,5 | 426,0 | 450,0 | 345,0 | 370,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (Bauernmuseum) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 79, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 25213-521100 | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
+|  | 6,0 | 6,0 | 0,0 | 0,0 | 0,0 | Erneuerung restliche Fenster Scheune |
+|  | 0,0 | 0,0 | 0,0 | 0,9 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 25213-521100 gesamt | 13,0 | 13,0 | 7,0 | 7,9 | 7,0 |  |
+| 25213-521101 | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | Wartung baulicher Anlagen |
+| 25213-521102 |  |  |  |  |  |  |
+| 25213-521102.01.0124 | 0,0 | 0,0 | 0,0 | 0,0 | 35,0 | Planung und Sanierung Brücke zur Westtoranlage |
+| 25213-521102.01.0224 | 0,0 | 0,0 | 0,0 | 0,0 | 20,0 | Planung und HerrichtungBereich um Dicken Heinrich |
+| 25213-521102 gesamt | 0,0 | 0,0 | 0,0 | 0,0 | 55,0 |  |
+| Summe 521100 | 62,5 | 62,8 | 57,9 | 77,7 | 56,5 | Allgemeine Werterhaltung |
+| Summe 521101 | 19,9 | 19,9 | 20,1 | 20,1 | 20,1 | Wartung baulicher Anlagen |
+| Summe 521102 | 177,5 | 426,0 | 540,0 | 395,0 | 455,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Kultureinrichtungen gesamt | 259,9 | 508,7 | 618,0 | 492,8 | 531,6 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (SK "Quer-Bunt" Querfurt) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 80, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 21611-521100 | 13,3 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
+|  | 0,0 | 6,0 | 0,0 | 0,0 | 0,0 | Bodenbelagsarbeiten R109, Sekretariat |
+|  | 1,0 | 0,0 | 0,0 | 0,0 | 1,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 11,8 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21611-521100 gesamt | 14,3 | 19,3 | 25,1 | 13,3 | 14,3 |  |
+| 21611-521101 | 7,3 | 7,3 | 7,3 | 7,3 | 7,3 | Wartung baulicher Anlagen + EMA (600 €) |
+| 21611-521102.01.0228 | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Einbringen von Akustikdecken in den 2 neugeschaffenen Räumen |
+| SK "A. Holst" Mücheln |  |  |  |  |  |  |
+| 21612-521100 | 16,4 | 16,4 | 16,4 | 16,4 | 16,4 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | Erneuerung Außentüren |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Malerarbeiten Flure und Treppenhäuser |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | Akustikdecken Klassenräume |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 50,0 | Malerarbeiten Klassenräume |
+|  | 8,0 | 0,0 | 0,0 | 0,0 | 8,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21612-521100 gesamt | 24,4 | 16,4 | 16,7 | 16,4 | 234,4 |  |
+| 21612-521101 | 5,3 | 5,3 | 5,3 | 5,3 | 5,3 | Wartung baulicher Anlagen + EMA (200 €) |
+| SK "Saale-Elster-Auen" Schkopau |  |  |  |  |  |  |
+| 21613-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE / Sicherheitsbeleuchtung, Lüftertausch |
+| 21613-521101 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| SK "August Bebel" Leuna |  |  |  |  |  |  |
+| 21615-521100 | 15,4 | 15,4 | 15,4 | 15,4 | 15,4 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | Brandschutzertüchtigung E-Anlage, Verteilungen Flure |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Ertüchtigung Geräteraumtore |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erweiterung Datennetz |
+| 21615-521100 gesamt | 30,9 | 45,4 | 15,4 | 30,4 | 15,9 |  |
+| 21615-521101 | 3,1 | 3,1 | 3,1 | 3,1 | 3,1 | Wartung baulicher Anlagen + EMA (500 €) |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (SK Unteres Geiseltal Braunsbedra) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 81, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 21616-521100 | 20,1 | 20,1 | 20,1 | 20,1 | 20,1 | Allg. WE |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,6 | Blitzschutzprüfung |
+|  | 0,0 | 60,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten Fassade |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Austausch Außentüren |
+|  | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | Austausch Türen zum Innenhof |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21616-521100 gesamt | 20,6 | 95,1 | 20,1 | 35,1 | 60,7 |  |
+| 21616-521101 | 5,2 | 5,2 | 5,2 | 5,2 | 5,2 | Wartung baulicher Anlagen |
+| 21616-521102 |  |  |  |  |  | Dachsanierung ca. 25 Jahre alt (Planung 2024/Ausführung 2025) - |
+| 21616-521102.01.0133 | 0,0 | 0,0 | 0,0 | 0,0 | 20,0 | 140,0 T€ |
+| SK "J. W. Goethe" Merseburg |  |  |  |  |  |  |
+| 21619-521100 | 8,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten Zeitvertrag in Fluren 1. und 4. OG und EG |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 13,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| Brauhaussporthalle | 6,5 | 6,5 | 6,5 | 6,5 | 6,5 | Allg. WE |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Dachsanierung / Aufbauten / Eindichtungen |
+|  | 0,0 | 0,0 | 0,0 | 1,6 | 0,0 | Prüfung der ortsfesten elektrischen Anlage TH |
+| Unteraltenburg 12 | 5,0 | 7,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+| 21619-521100 gesamt | 20,5 | 52,0 | 23,5 | 25,1 | 54,5 | Wartung baul. Anlagen - Hauptgebäude (inkl. TH) + Wartung EMA |
+| 21619-521101 | 12,8 | 12,8 | 12,8 | 12,8 | 12,8 | (500 €) |
+|  | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | Wartung baulicher Anlagen - Brauhausturnhalle |
+|  | 2,5 | 5,0 | 11,5 | 11,5 | 11,5 | Wartung baulicher Anlagen - Unteraltenburg |
+| 21619-521101 gesamt | 17,4 | 19,9 | 26,4 | 26,4 | 26,4 |  |
+| SK "Albrecht Dürer" Merseburg |  |  |  |  |  |  |
+| 21620-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Rauchmelder |
+|  | 1,5 | 0,0 | 0,0 | 0,0 | 0,0 | Sicherung Fenster |
+|  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sonnenschutzfolien Westseite |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Fußbodenerneuerung Flure und Klassenräume |
+| 21620-521100 gesamt | 38,5 | 12,0 | 12,0 | 12,0 | 52,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (21620-521101                             2,5    2,5    2,5    2,5    2,5   Wartung baulicher Anlagen) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 82, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 21621-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 4,0 | Tausch Akku Si.-Beleuchtung |
+|  | 0,0 | 9,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,8 | 0,0 | Blitzschutzprüfung |
+| 21621-521100 gesamt | 15,0 | 24,0 | 15,0 | 15,8 | 19,0 |  |
+| 21621-521101 | 19,3 | 19,3 | 19,3 | 19,3 | 19,3 | Wartung baulicher Anlagen + EMA (300 €) |
+| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |
+| 21622-521100 | 12,9 | 12,9 | 12,9 | 12,9 | 12,9 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 6,0 | Akkutausch Sicherheitsbeleuchtung |
+|  | 22,0 | 0,0 | 0,0 | 0,0 | 0,0 | Beratungsraum; PC-Raum; FB-Belag und Estrich erneuern |
+|  | 0,3 | 0,0 | 0,0 | 0,0 | 0,3 | Blitzschutzprüfung |
+|  | 9,5 | 0,0 | 0,0 | 0,0 | 5,5 | Prüfung der ortsfesten elektrischen Anlage |
+| 21622-521100 gesamt | 44,7 | 12,9 | 12,9 | 12,9 | 24,7 |  |
+| 21622-521101 | 17,9 | 17,9 | 17,9 | 17,9 | 17,9 | Wartung baulicher Anlagen + EMA (800 €) |
+| SK "Würdetal" Teutschenthal |  |  |  |  |  |  |
+| 21623-521100 | 17,3 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  | 0,0 | 0,0 | 10,5 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,4 | 0,0 | Blitzschutzprüfung |
+| 21623-521100 gesamt | 17,3 | 20,0 | 30,5 | 20,4 | 20,0 |  |
+| 21623-521101 | 23,9 | 23,9 | 23,9 | 23,9 | 23,9 | Wartung baulicher Anlagen + EMA (1.100 €) Erneuerung Parkfläche (Schotterfläche) oberh. Schulgebäude (30 |
+| 21623-521102.01.0138 | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | T€/100 T€) |
+| SK "An der Weinstraße" Höhnstedt |  |  |  |  |  |  |
+| 21624-521100 | 28,4 | 28,4 | 28,4 | 25,0 | 25,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,4 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 50,0 | 0,0 | Anbau zusätzlicher Außenraffstoreanlagen |
+|  | 0,0 | 0,0 | 0,0 | 6,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| Sporthalle | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 21624-521100 gesamt | 43,4 | 43,4 | 43,4 | 96,4 | 40,0 | Wartung baulicher Anlagen + Erhöhung Wartung Dach |
+| 21624-521101 | 15,5 | 17,5 | 17,5 | 17,5 | 22,5 | inkl. Sporthalle (2,0 / ab 2021 4,0 T€) |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (SK "Am Petersberg" Wallwitz) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 83, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 21625-521100 | 20,6 | 20,6 | 20,6 | 20,6 | 20,6 | Allg. WE inklusive Turnhalle (5,0 T€) |
+|  | 0,0 | 0,0 | 0,0 | 20,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 12,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung DOT-Melder der BMA |
+|  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Brandmeldezentrale und DOT-Melder der BMA |
+|  | 0,0 | 6,0 | 0,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  | 0,0 | 0,0 | 0,5 | 0,5 | 0,0 | Blitzschutzprüfung |
+| 21625-521100 gesamt | 62,6 | 26,6 | 21,1 | 41,1 | 20,6 |  |
+| 21625-521101 | 14,4 | 16,5 | 16,5 | 16,5 | 16,5 | Wartung baulicher Anlagen + EMA (1.200 €) |
+| Gymnasium "J.G. Herder" Merseburg |  |  |  |  |  |  |
+| 21711-521100 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung ELA-Anlage inkl. Planung |
+|  | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 | Erneuerung Leuchten Klassenräume |
+|  | 0,0 | 14,5 | 0,0 | 0,0 | 0,0 | KVHS - Bodenbelags- und Malerarbeiten |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 22,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21711-521100 gesamt | 74,7 | 38,7 | 54,2 | 46,2 | 24,7 |  |
+| 21711-521101 | 8,4 | 8,4 | 8,4 | 8,4 | 8,4 | Wartung baulicher Anlagen + EMA (200 €) |
+| Domgymnasium Merseburg |  |  |  |  |  |  |
+| 21712-521100 | 22,4 | 22,4 | 22,4 | 22,4 | 22,4 | Allg. WE |
+|  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | außerplanm. Notreparaturen gem. Objektbegehung |
+|  | 30,0 | 60,0 | 60,0 | 0,0 | 0,0 | H1 - Malerarbeiten nach Brandschutzmaßnahme |
+|  | 20,0 | 40,0 | 40,0 | 0,0 | 0,0 | H2 - Malerarbeiten nach Brandschutzmaßnahme |
+|  | 0,0 | 0,0 | 1,0 | 0,0 | 0,0 | Blitzschutzprüfung Haus 1 + 2 |
+|  | 0,0 | 0,0 | 12,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Haus 1 + 2 |
+| 21712-521100 gesamt | 92,4 | 122,4 | 135,4 | 22,4 | 22,4 |  |
+| 21712-521101 | 2,7 | 4,7 | 4,7 | 4,7 | 4,7 | Wartung baulicher Anlagen Haus 1 + EMA (200 €) |
+|  | 3,5 | 5,5 | 5,5 | 5,5 | 5,5 | Wartung baulicher Anlagen Haus 2 + EMA (100 €) |
+| 21712-521101 gesamt | 6,2 | 10,2 | 10,2 | 10,2 | 10,2 |  |
+| 21712-521102 - Haus 1 |  |  |  |  |  |  |
+| 21712-521102-01.0242 | 245,0 | 0,0 | 0,0 | 0,0 | 0,0 | H1 - Brandschutz Restleistungen / |
+| 21712-521102-01.0342 | 0,0 | 70,0 | 0,0 | 0,0 | 0,0 | Treppenanlage Nordseite |
+| 21712-521102 - Haus 2 |  |  |  |  |  |  |
+| 21712-521102-01.0442 | 0,0 | 0,0 | 0,0 | 180,0 | 155,0 | Rekonstruktion bestehender Toilettentrakt im KG |
+| 21712-521102-01.0542 | 160,0 | 0,0 | 0,0 | 0,0 | 0,0 | Schaffung Mehrzweckräume |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (21712-521102-01.0742             0,0    30,0   120,0     0,0     0,0   Erneuerung Fenster und Tür straßenseitig) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 84, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 21712-521102 gesamt | 405,0 | 100,0 | 120,0 | 180,0 | 155,0 |  |
+| Gymnasium Querfurt |  |  |  |  |  |  |
+| 21713-521100 | 27,9 | 27,9 | 27,9 | 27,9 | 27,9 | Allg. WE |
+|  | 1,9 | 0,0 | 0,0 | 0,0 | 1,9 | H1+2 - Blitzschutzprüfung |
+|  | 7,0 | 0,0 | 0,0 | 0,0 | 0,0 | H2 - Wasserleitung legen ins Sekretariat -> Abwasser |
+|  | 2,0 | 0,0 | 0,0 | 0,0 | 0,0 | H1 + 2 - Aktualisierung Spartakuspläne |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Heizungskellerpumpen |
+|  | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | H2 - Malerarbeiten Treppenhäuser |
+|  | 0,0 | 0,0 | 0,0 | 6,1 | 0,0 | H1 + 2 - Prüfung der ortsfesten elektrischen Anlage |
+| 21713-521100 gesamt | 48,8 | 27,9 | 27,9 | 64,0 | 29,8 |  |
+| 21713-521101 | 3,8 | 3,8 | 3,8 | 3,8 | 3,8 | Wartung baulicher Anlagen + EMA (200 €) |
+| 21713.521102                                                                  Gestaltung und Erneuerung Schulhof H. 1, Gebäudezugänge, |  |  |  |  |  |  |
+| 21713-521102-01.0443 | 0,0 | 0,0 | 260,0 | 360,0 | 0,0 | Grundleitungen inkl. Abriss Flachbau |
+| 21713-521102-01.0543 | 0,0 | 0,0 | 0,0 | 0,0 | 50,0 | H2 - Toilettenanlagen Haus 2 und Erneuerung alte Wasserleitungen - 300,0 T€ |
+| 21713-521102 gesamt | 0,0 | 0,0 | 260,0 | 360,0 | 50,0 |  |
+| Burg-Gymnasium Wettin |  |  |  |  |  |  |
+| 21714-521100 | 51,0 | 51,0 | 51,0 | 51,0 | 51,0 | Allg. WE |
+|  | 0,0 | 14,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage MB / OB |
+|  | 0,0 | 2,4 | 0,3 | 0,0 | 0,0 | Blitzschutzprüfung OB,MB,UB (2021) / Haus 5 (2022) |
+|  | 0,0 | 0,0 | 0,0 | 5,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Haus 5 |
+| 21714-521100 gesamt | 51,0 | 67,4 | 51,3 | 56,5 | 51,0 |  |
+| 21714-521101 | 31,0 | 31,0 | 31,0 | 31,0 | 31,0 | Wartung baulicher Anlagen + Wartung Lüftung |
+| 21714-521102 |  |  |  |  |  | Umsetzung Brandschutzmaßnahmen; FUR Physik, Chemie + |
+| 21714-521102-01.0344 | 850,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanitäranlage Haus V |
+| 21714-521102-01.0544 | 0,0 | 103,5 | 0,0 | 0,0 | 0,0 | Bauabschnitt 2.0 - Inspektorwohnhaus Oberburg |
+| 21714-521102-01.0744 | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 | Schaden an der Terasse am Burg-Cafe |
+| 21714-521102 gesamt | 850,0 | 153,5 | 0,0 | 0,0 | 0,0 |  |
+| Gymnasium Landsberg |  |  |  |  |  |  |
+| 21715-521100 | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE baubegleitend Ausbau Datennetz: Abtrennung Serverraum, |
+|  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Kabeltrassen in Fluren Orientierungssystem für Raumtüren, Flure, Treppenräume und |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Eingänge |
+|  | 0,0 | 0,0 | 17,0 | 0,0 | 0,0 | Erneuerung FB-Belag und Estrich im Chemieraum 010 |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (0,0     2,5    0,0    0,0    0,0   Tausch Akku Si.-Beleuchtung) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 85, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+|  | 0,0 | 0,0 | 0,7 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 8,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21715-521100 gesamt | 55,0 | 42,5 | 55,7 | 30,0 | 30,0 |  |
+| 21715-521101 | 10,7 | 10,7 | 10,7 | 11,0 | 11,0 | Wartung baulicher Anlagen + EMA (700 €) |
+| 21715-521102 |  |  |  |  |  |  |
+| 21715-521102-01.0245 | 50,0 | 215,0 | 0,0 | 0,0 | 0,0 | Schallschutzgutachten/Planung/Ausführung Schallschutz |
+| 21715-521102-01.0345 | 70,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sonnenschutzfolie in Fluren DG, Foyer EG und 1. OG |
+| 21715-521102 gesamt | 120,0 | 215,0 | 0,0 | 0,0 | 0,0 |  |
+| Gemeinschaftsschule |  |  |  |  |  |  |
+| "J.G. Borlach" Bad Dürrenberg | 10,6 | 10,6 | 10,6 | 10,6 | 10,6 | Allg. WE |
+| 21911-521100 | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Rauchmelder |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 10,0 | Erneuerung Schriftzug am Schulgebäude |
+|  | 0,0 | 0,0 | 0,0 | 0,8 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 13,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21911-521100 gesamt | 10,6 | 20,6 | 10,6 | 24,9 | 20,6 |  |
+| 21911-521101 | 19,6 | 19,6 | 19,6 | 19,6 | 19,6 | Wartung baulicher Anlagen + EMA (200 €) |
+| 21911-521102                                                               Planung und Herrichtung für Containerstellung zur |  |  |  |  |  |  |
+| 21911.521102-01.0246 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Absicherung des Unterrichts ab 2019 investiv |
+| Gemeinschaftsschule |  |  |  |  |  |  |
+| "Goethe-Schule Bad Lauchstädt" | 20,8 | 20,8 | 20,8 | 20,8 | 20,8 | Allg. WE |
+| 21912-521100 | 40,0 | 0,0 | 0,0 | 0,0 | 0,0 | H1 - Sanierung Kellerbereich wegen Brandschutz |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | H1 - Parkett aufarbeiten 4 Kl. Räume |
+|  | 0,0 | 0,4 | 0,3 | 0,0 | 0,0 | Blitzschutzprüfung (Haus 1 + 2 + TH) |
+|  | 0,0 | 0,0 | 21,0 | 0,0 | 0,0 | H1 - Malerarbeiten 8 Klassenräume |
+|  | 0,0 | 0,0 | 28,0 | 0,0 | 0,0 | H1 - Bodenbelagsarbeiten 5 Klassenräume |
+|  | 0,0 | 0,0 | 12,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21912-521100 gesamt | 60,8 | 36,2 | 82,1 | 20,8 | 20,8 |  |
+| 21912-521101 | 7,5 | 7,5 | 7,5 | 7,5 | 7,5 | Wartung baulicher Anlagen + EMA (400 €) |
+| 21912-521102 |  |  |  |  |  |  |
+| 21912-521102.01.0447 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Planung und Sanierung Toiletten Schlossteil - 130, T€ |
+| 21912-521102.01.0547 | 0,0 | 0,0 | 80,0 | 0,0 | 0,0 | Haus 2 - Abdichtung Keller Cafeteria |
+| 21912-521102 gesamt | 0,0 | 0,0 | 80,0 | 0,0 | 30,0 |  |
+| Gemeinschaftsschule |  |  |  |  |  |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau ("Bertolt Brecht" Zöschen              10,0   15,0   15,0    15,0   15,0   Allg. WE) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 86, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 21913-521100 | 0,0 | 0,0 | 0,0 | 16,0 | 0,0 | Prüfung ortsfeste E.Anlage |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Rep.Fassade (Spechtlöcher), Malerarbeiten |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 4,0 | Prüfung der ortsfesten elektrischen Anlage (TH) |
+| 21913-521100 gesamt | 10,5 | 20,0 | 15,0 | 31,0 | 19,5 |  |
+| 21913-521101 | 4,1 | 5,0 | 5,0 | 5,0 | 5,0 | Wartung baulicher Anlagen + EMA (100 €) |
+| 21913-521102 |  |  |  |  |  |  |
+| 21913-521102-01.0531 | 0,0 | 0,0 | 0,0 | 350,0 | 0,0 | Erneuerung Heizung Schulgebäude - 350,0 T€ |
+| 21913-521102 gesamt | 0,0 | 0,0 | 0,0 | 350,0 | 0,0 |  |
+| Schule am Südpark FS (L) Merseburg |  |  |  |  |  |  |
+| 22111-521100 | 13,7 | 13,7 | 13,7 | 13,7 | 13,7 | Allg. WE |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Außenjalousie Fachkabinette (Chemie, Technik, Kunst) |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 20,0 | Malerarbeiten und Fußbodenerneuerung Klassenräume Akustikdecken Klassenräume (Planung 2024 / Ausführung 2025) - |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 25,0 | 100,0 T€ |
+|  | 6,5 | 0,0 | 0,0 | 0,0 | 8,5 | Prüfung der ortsfesten elektrischen Anlage / Bliltzschutzprüfung |
+|  | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 | Technikraum erweitern |
+| 22111-521100 gesamt | 20,2 | 23,7 | 43,7 | 13,7 | 67,2 |  |
+| 22111-521101 | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 | Wartung baulicher Anlagen + EMA (200 €) |
+| 22111-521102 |  |  |  |  |  | Sanierung Sporthalle - 800,0 T€ |
+| 22111-521102.01.0248 | 0,0 | 0,0 | 0,0 | 0,0 | 80,0 | 2025 = 260,0 T€ / 2026 = 250,0 T€ / 2027 = 250,0T€) |
+| Anne-Frank-Schule Gutenberg |  |  |  |  |  |  |
+| 22114-521100 | 10,0 | 20,0 | 20,0 | 0,0 | 0,0 | Allg. WE, Schule voraussichtlich geschlossen ab Mitte 2020 |
+|  | 49,4 | 10,0 | 0,0 | 0,0 | 0,0 | Brandschutzertüchtigung |
+|  | 0,0 | 60,0 | 0,0 | 0,0 | 0,0 | Einbau Si-Beleuchtung inkl. Mängelbeseitigung E-Verteiler |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 10,5 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 22114-521100 gesamt | 59,9 | 90,0 | 20,0 | 0,0 | 10,5 |  |
+| 22114-521101 | 0,9 | 0,0 | 0,0 | 0,0 | 0,0 | Wartung baulicher Anlagen + EMA (300 €) |
+| FS "Heinrich Kielhorn" Großkayna |  |  |  |  |  |  |
+| 22116-521100 | 12,6 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ballfangzaun |
+|  | 0,0 | 0,0 | 0,3 | 4,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 20,0 | Malerarbeiten Dachgaube und Fluchttreppe |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Malerarbeiten Klassenräume |
+|  | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | Malerbeiten Flure / Treppenhaus |
+| Merseburg | 12,6 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE (Umbau Standort L-Mücheln) |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (22116-521100                           0,0    0,0    4,0    0,8     0,0   Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 87, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Mücheln | 10,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 22116-521100 | 3,0 | 3,5 | 3,5 | 4,0 | 4,0 | Prüfung der ortsfesten elektrischen Anlage (jrl.) |
+|  | 0,4 | 0,0 | 0,0 | 0,0 | 0,4 | Blitzschutzprüfung |
+| 22116-521100 gesamt | 53,6 | 43,7 | 48,0 | 79,0 | 94,6 |  |
+| 22116-521101 | 7,7 | 7,7 | 7,7 | 7,7 | 7,7 | Wartung baulicher Anlagen - G-Großkayna |
+|  | 7,6 | 7,6 | 7,6 | 7,6 | 7,6 | Wartung baul. Anl. - G-MER + Wartung Rasenfläche |
+|  | 3,2 | 3,2 | 3,2 | 3,2 | 3,2 | Wartung baulicher Anlagen - Mücheln |
+| 22116-521101 | 18,5 | 18,5 | 18,5 | 18,5 | 18,5 |  |
+| 22116-521102 - G-Großkayna |  |  |  |  |  |  |
+| 22116-521102-01.0250 | 40,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Garagen |
+| 22116-521102 gesamt | 40,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Regenbogenschule Landsberg |  |  |  |  |  |  |
+| 22117-521100 | 16,7 | 16,7 | 16,7 | 16,7 | 16,7 | Allg. WE inklusive Therapiebad (5,0 T€) |
+|  | 0,0 | 3,5 | 0,0 | 0,0 | 0,0 | Wechsel Aktivkohle Ozonfilter |
+|  | 0,0 | 2,5 | 0,0 | 0,0 | 0,0 | Akkutausch Si.-Beleuchtung Orientierungssystem für Raumtüren, Flure, Treppenräume und |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Eingänge |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 5,5 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 22117-521100 gesamt | 16,7 | 27,7 | 22,7 | 16,7 | 16,7 |  |
+| 22117-521101 | 11,5 | 11,5 | 11,5 | 11,5 | 11,5 | Wartung baulicher Anlagen + EMA (700 €) |
+| 22117-521102 |  |  |  |  |  |  |
+| 22117-521102-01.0151 | 2,6 | 0,0 | 0,0 | 0,0 | 180,0 | Erneuerung Fußgängerrampe (Haupteingang) |
+| 22117-521102-01.0251 | 10,0 | 70,0 | 0,0 | 0,0 | 0,0 | Schallschutzgutachten/Planung/Ausführung Schallschutz |
+| 22117-521102-01.0351 | 0,0 | 0,0 | 25,0 | 0,0 | 0,0 | Fußgängerrampe am Therapiebadnotausgang |
+| 22117-521102-01.0451 | 0,0 | 0,0 | 0,0 | 20,0 | 100,0 | Fliesenerneuerung Becken |
+| 22117-521102 gesamt | 12,6 | 70,0 | 25,0 | 20,0 | 280,0 |  |
+| BBS II Landkreis Saalekreis Leuna |  |  |  |  |  |  |
+| 23111-521100 | 46,6 | 46,6 | 46,6 | 46,6 | 46,6 | Allg. WE, Fenster |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Neubeschichtung Außentreppe Rechenzentrum (17 Stufen) |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Rechenzentrum |
+|  | 1,0 | 0,0 | 0,0 | 0,0 | 1,0 | Blitzschutzprüfung Altbau + Neubau |
+|  | 0,0 | 0,0 | 0,0 | 28,0 | 10,0 | Prüfung der ortsfesten elektrischen Anlage |
+| BBS "Carl Wentzel" Halle | 12,3 | 12,3 | 12,3 | 12,3 | 12,3 | Allg. WE |
+| 23111-521100 | 14,0 | 0,0 | 0,0 | 0,0 | 0,0 | Austausch BMA und EMA 2020 |
+|  | 9,5 | 0,0 | 0,0 | 0,0 | 14,5 | Prüfung der ortsfesten elektrischen Anlage |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (0,0    1,0     0,0     0,0     0,0   Blitzschutzprüfung) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 88, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+|  | 0,0 | 0,0 | 0,0 | 40,0 | 0,0 | Malerarbeiten Klassenräume / Flure |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Erneuerung Blindfenster |
+|  | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Beleuchtung Flur |
+|  | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 | Rückbau Chemietische R1-01-N |
+|  | 0,0 | 0,0 | 0,0 | 40,0 | 0,0 | Erneuerung Fußboden Klassenräume |
+| 23111-521100 gesamt | 108,4 | 59,9 | 73,9 | 166,9 | 114,4 |  |
+| 23111-521101 | 19,5 | 19,5 | 19,5 | 19,5 | 19,5 | Wartung baulicher Anlagen BBS Leuna |
+|  | 12,7 | 16,5 | 16,5 | 16,5 | 16,5 | Wartung baulicher Anlagen BBS Halle |
+| 23111-521101 gesamt | 34,8 | 38,6 | 38,6 | 38,6 | 38,6 |  |
+| 23111-521102 BBS Leuna |  |  |  |  |  |  |
+| 23111-521102-01.0352 | 0,0 | 90,0 | 370,0 | 0,0 | 0,0 | Sanierung Klassenräume 460,0 T€ |
+| 23111-521102 gesamt | 0,0 | 90,0 | 370,0 | 0,0 | 0,0 |  |
+| Zentrale schulbezogene Leistungen |  |  |  |  |  |  |
+| 24321-521100 | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. WE Amt für Bildung, Kultur und Tourismus, Budget 4 |
+| Musikschule Merseburg |  |  |  |  |  |  |
+| 26311-521100 | 4,0 | 4,0 | 4,0 | 4,0 | 4,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 4,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,5 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+| 26311-521100 gesamt | 4,5 | 4,0 | 4,0 | 8,5 | 4,0 |  |
+| 26311-521101 | 0,8 | 0,8 | 0,8 | 0,8 | 0,8 | Wartung baulicher Anlagen + EMA (400 €) |
+| Musikschule Querfurt |  |  |  |  |  |  |
+| 26312-521100 | 10,5 | 10,5 | 10,5 | 10,5 | 10,5 | Allg. WE |
+|  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Reparatur Aufzug inkl. Austausch der Tragseile |
+|  | 0,0 | 8,0 | 0,0 | 0,0 | 0,0 | Umbau Tür Behinderteneingang Südseite |
+|  | 0,0 | 0,0 | 8,0 | 0,0 | 0,0 | Erneuerung Schallschutztüren kleiner Saal + Tonstudio |
+|  | 0,0 | 0,0 | 0,7 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 6,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 26312-521100 gesamt | 15,5 | 18,5 | 19,2 | 16,5 | 10,5 |  |
+| 26312-521101 | 19,2 | 19,1 | 19,2 | 19,1 | 19,1 | Wartung baulicher Anlagen + Aufzugsprüfung |
+| Schülerwohnheim Leuna |  |  |  |  |  |  |
+| 36711-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Ehemaliges Büro Frau Findling - Umbau zum Freizeitraum |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Bodenbelags-, Maler- Fliesenarbeiten in 3 WE |
+|  | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Bodenbelags-, Maler- Fliesenarbeiten in 3 WE |
+|  | 0,0 | 0,0 | 3,5 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (36711-521100 gesamt   10,0   30,0   23,5   10,0   10,0) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 89, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 37611-521101 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| Merseburger Rischmühlenhalle |  |  |  |  |  |  |
+| 42411-521100 | 10,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 2,2 | 0,0 | 0,0 | 0,0 | 0,0 | Gurttausch Trennvorhang |
+|  | 5,9 | 0,0 | 0,0 | 0,0 | 6,4 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42411-521100 gesamt | 18,1 | 15,0 | 15,0 | 15,0 | 21,4 |  |
+| 42411-521101 | 12,5 | 12,5 | 12,5 | 12,5 | 12,5 | Wartung baulicher Anlagen + EMA (500 €) |
+| Mehrzweckhalle Querfurt |  |  |  |  |  |  |
+| 42412-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Doppelstegplatten über Spitzdach/Vorbau |
+|  | 0,5 | 0,0 | 0,0 | 3,0 | 0,5 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42412-521100 gesamt | 22,5 | 12,0 | 12,0 | 15,0 | 12,5 |  |
+| 42412-521101 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| 42412-521102-01.0159 | 0,0 | 0,0 | 0,0 | 0,0 | 100,0 | Erneuerung Flachdach schadhafte Bitumenbahn (670 m²) * |
+| Turnhalle Dürerstraße Merseburg |  |  |  |  |  |  |
+| 42413-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 52,0 | 0,0 | 0,0 | 0,0 | 0,0 | außerplanmäßige Notreparaturen gem. Objektbegehung |
+|  | 0,0 | 0,0 | 0,5 | 4,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42413-521100 gesamt | 62,0 | 10,0 | 10,5 | 14,0 | 10,0 |  |
+| 42413-521101 | 3,9 | 3,9 | 3,9 | 3,9 | 3,9 | Wartung baulicher Anlagen + EMA (200 €) |
+| Mehrzweckhalle Wettin |  |  |  |  |  |  |
+| 42414-521100 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE Prüfung Brandschutzkonzept zur Nutzung und eventuelle Umbauten in |
+|  | 30,0 | 50,0 | 0,0 | 0,0 | 0,0 | 2020 - eventuell kann man da auch die Nutzungsverbesserung prüfen |
+|  | 0,0 | 0,5 | 0,0 | 2,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42414-521100 gesamt | 54,2 | 74,7 | 24,2 | 26,2 | 24,2 |  |
+| 42414-521101 | 5,8 | 5,8 | 5,8 | 5,8 | 5,8 | Wartung baulicher Anlagen |
+| 42414-521102 |  |  |  |  |  |  |
+| 42414-521102-01.0262 | 0,0 | 0,0 | 0,0 | 60,0 | 0,0 | Erneuerung Kegelbahnanlagen |
+| Mehrzweckhalle Landsberg |  |  |  |  |  |  |
+| 42415-521100 | 14,5 | 22,5 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  | 0,0 | 60,0 | 0,0 | 0,0 | 0,0 | Schallschutzgutachten/Planung/Ausführung Schallschutz Orientierungssystem für Raumtüren, Flure, Treppenräume und |
+|  | 0,0 | 3,5 | 0,0 | 0,0 | 0,0 | Eingänge |
+|  | 0,0 | 45,0 | 0,0 | 0,0 | 0,0 | Kunststoffabdichtung des Fußpunktes an 5 Scheddächern |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (0,0     0,0    3,0     0,0     0,0   Prüfung der ortsfesten elektrischen Anlage) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 90, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 42415-521100 gesamt | 14,5 | 131,0 | 23,5 | 20,0 | 20,0 |  |
+| 42415-521101 | 1,5 | 1,5 | 1,5 | 1,5 | 1,5 | Wartung baulicher Anlagen + EMA (700 €) |
+| 42415-521102 |  |  |  |  |  |  |
+| 42415-521102-01.0260 | 0,0 | 0,0 | 30,0 | 80,0 | 0,0 | Erneuerung Hallenbeleuchtung |
+| 42415-521102-01.0360 | 0,0 | 0,0 | 0,0 | 40,0 | 160,0 | Erneuerung Sporthallenboden |
+| 42415-521102 gesamt | 0,0 | 0,0 | 30,0 | 120,0 | 160,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (Zweifeldsporthalle Bad Dürrenberg) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 91, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 42416-521100 | 18,0 | 19,0 | 18,0 | 18,0 | 18,0 | Allg. WE |
+|  | 5,0 | 0,0 | 5,0 | 0,0 | 0,0 | Rauchmelder |
+|  | 0,4 | 0,0 | 0,0 | 0,0 | 0,4 | Blitzschutzprüfung |
+|  | 3,0 | 0,0 | 0,0 | 0,0 | 4,2 | Prüfung der ortsfesten elektrischen Anlage |
+| 42416-521100 gesamt | 23,0 | 19,0 | 23,0 | 18,0 | 22,6 |  |
+| 42416-521101 | 6,5 | 6,5 | 6,5 | 6,5 | 6,5 | Wartung baulicher Anlagen + EMA (600 €) |
+| Summe 521100 | 1.284,1 | 1.367,0 | 1.096,1 | 1.099,2 | 1.278,5 | Allgemeine Werterhaltung |
+| Summe 521101 | 354,0 | 368,3 | 374,9 | 375,1 | 380,1 | Wartung baulicher Anlagen + EMA (19,9 T€) |
+| Summe 521102 | 1.427,6 | 643,5 | 885,0 | 1.090,0 | 875,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Ausgaben Schulen | 3.065,7 | 2.378,8 | 2.356,0 | 2.564,3 | 2.533,6 |  |
+| FTZ Blösien |  |  |  |  |  |  |
+| 12621-521100 | 13,3 | 0,0 | 0,0 | 0,0 | 0,0 | Allg. WE - ab 2021 Umsetzung in 11171 Prüfung der ortsfesten elektr. Anlage 2020 nur Geb. 12/2024 Geb. |
+|  | 1,5 | 0,0 | 0,0 | 0,0 | 0,0 | 9+12 |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung Geb. 9+12 |
+| 12621-521100 gesamt | 14,8 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 12621-521101 | 6,7 | 0,0 | 0,0 | 0,0 | 0,0 | Wartung baulicher Anlagen |
+| 12621.521102 |  |  |  |  |  |  |
+| 12621-521102-01.0519 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Abriss Schlauchturm - Standort Halle |
+| Straßenangelegenheiten |  |  |  |  |  |  |
+| 12251-521101 | 2,9 | 2,9 | 2,9 | 2,9 | 2,9 | Wartung Einbruchmelde- und Brandmeldeanlagen |
+| Kfz-Angelegenheiten |  |  |  |  |  |  |
+| 12261-521101 | 13,5 | 13,5 | 13,5 | 13,5 | 13,5 | Wartung Einbruchmelde- und Brandmeldeanlagen |
+| Summe 521100 | 1.781,4 | 1.874,2 | 1.374,1 | 1.473,9 | 1.629,9 | Allgemeine Werterhaltung |
+| Summe 521101 | 485,5 | 504,7 | 511,5 | 511,7 | 516,7 | Wartung baulicher Anlagen + EMA (19,9 T€) |
+| Summe 521102 | 1.605,1 | 1.069,5 | 1.575,0 | 1.485,0 | 1.330,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Werterhaltung gesamt | 3.872,0 | 3.448,4 | 3.460,6 | 3.470,6 | 3.476,6 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (E r h a l t u n g s a u f w a n d 2020-2024 - Tiefbau (in TEUR) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 92, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Projekt   Objekt                     Erläuterungen / Begründung                           2020           2021           2022           2023           2024 |  |  |  |  |  | Markierung, Instandsetzungsarbeiten, |
+| 02. Kreisstraßen Verkehrsunfälle, Ölwehr u.ä | 144.000,00 | 125.000,00 | 125.000,00 | 125.000,00 | 125.000,00 |  |
+| Unterhaltung unbewegl.     Leistungsvertrag EGS V/17/2017 vom |  |  |  |  |  |  |
+| 02.0000 Vermögen 27.04.2017 und deren Preisanpassungen | 2.350.000,00 | 2.450.000,00 | 2.500.000,00 | 2.500.000,00 | 2.500.000,00 |  |
+| 02.0001   K 2061                     Deckensanierung von Grenze LK Anhalt- |  |  |  |  |  | Bitterfeld bis zur Anbindung an die L 144 - |
+| Überbau Betondeckschicht mit Asphalt | 470.000,00 | 280.000,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0010   K 2113                     Ersatz Betondeckschicht durch Asphaltdeck-schicht |  |  |  |  |  | i. V. mit Invest 2019 Planung |
+| 2020 Bauausführung i.V.m. Investmaßnahme | 70.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0013   K 2116                     Deckenerneuerung zwischen L 157 und OE |  |  |  |  |  | Johannashall 2021 Untersuchung Baugrund, Planung |
+| 2022 Ersatz Deckschicht, Asphalt, Bauausführung |  |  |  |  |  |  |
+|  | 0,00 | 15.000,00 | 100.000,00 | 0,00 | 0,00 |  |
+| 02.0016 K 2119 Wartung Pumpwerk | 600,00 | 600,00 | 600,00 | 600,00 | 600,00 |  |
+| 02.0017   K 2120                     Erneuerung Deckschicht, FS + OD Rothenburg |  |  |  |  |  | Oberflächensan., Dünnschichtbelag, Asphalt 2020 Untersuchung Baugrund, Planung |
+| 2021 Bauausführung | 0,00 | 0,00 | 0,00 | 40.000,00 | 0,00 |  |
+| 02.0019   K 2122                     Deckensanierung K 2122 von Anbindung an |  |  |  |  |  |  |
+| die L 156 bis zum OE Dobis | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0021   K 2124                     FS Besenstedt - Schwittersdorf |  |  |  |  |  | 2023 Baugrund, Planung |
+| 2024 Bauausführung | 0,00 | 0,00 | 0,00 | 25.000,00 | 250.000,00 |  |
+| 02.0022   K 2125                     2018: Plg. Decke Nauendorf-L50+Neutz |  |  |  |  |  |  |
+| 2019: Decke Nauendorf-L50+Neutz | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0023   K 2126                     Unterhaltungskosten aus Vertrag V/28/2016 |  |  |  |  |  | RW-Kanal bis 07/2078 |
+| 2023/2024 Deckensan. Kaltenmark - Krosigk | 700,00 | 700,00 | 700,00 | 700,00 | 700,00 |  |
+| 02.0027   K 2128                     Schochwitz von Amselweg bis Anbindung an L 156 |  |  |  |  |  | im Anschluss an Invest Deckensanierung 2020 Untersuchung Baugrund, Planung |
+| 2021 Oberflächensan. Asphalt, Bauausführung | 20.000,00 | 0,00 | 120.000,00 | 0,00 | 0,00 |  |
+| 02.0031 K 2132 2019: Ostrau-Drehlitz Asphalt | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (02.0032   K 2133   2019: Ostrau-Drobitz Asphalt                         40.000,00   580.000,00         0,00         0,00         0,00) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 93, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 02.0033 K 2134 2020: Deckensanierung Reststrecke OD Gutenberg | 45.000,00 | 0,00 | 0,00 | 0,00 | 45.000,00 |  |
+| 02.0050 K 2151 Wartung FGÜ Hohenweiden | 300,00 | 4.000,00 | 300,00 | 300,00 | 300,00 |  |
+| 02.0051   K 2156   2020: 1. TA FS zwischen L 163 u. K 2157 |  |  |  |  |  |  |
+| 2023: 2. TA FS Höhe BW BAB 38 u. K 2157 - |  |  |  |  |  |  |
+| Deckschicht, Hocheinbau | 150.000,00 | 0,00 | 0,00 | 650.000,00 | 0,00 |  |
+| 02.0053 K 2158 2019-2021: OD Milzau Asphalteinbau | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0055 K 2160 2017-2019: Wünsch-Langeneichstädt Decke | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0057 K 2163 2020: OD Mücheln Rissesanierung, DSK | 50.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0060 K 2167 Wartung FGÜ Roßbach | 4.000,00 | 300,00 | 300,00 | 300,00 | 300,00 |  |
+| 02.0064   K 2174   2022 FS zwischen L 182 und L 181 Planung |  |  |  |  |  |  |
+| 2023 1. BA Bauausführung B 91 bis L 181 |  |  |  |  |  |  |
+| 2024 2. BA Bauausführung L 182 bis B 91 | 5.500,00 | 12.000,00 | 375.500,00 | 5.500,00 | 465.500,00 |  |
+| 02.0066 K 2176 Wartung FGÜs Leuna | 18.000,00 | 1.700,00 | 1.700,00 | 1.700,00 | 1.700,00 |  |
+| 02.0067 K 2177 2023/2024 Sanierung zwischen B 181 bis L 183 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0068 K 2178 2023/2024 OD Horburg-Maßlau + FS | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 2019/2020 Asphaltsanierung OD Rampitz, OD |  |  |  |  |  |  |
+| 02.0069 K 2179 Kötzschau, Instandsetzung | 70.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0072   K 2182   OD Goddula - Oebles-Schlechtewitz |  |  |  |  |  |  |
+| Deckschicht aus Asphalt, tw. Binderschicht, |  |  |  |  |  | Hocheinbau Asphalt 2020 Baugrund, Planung |
+| 2021 Bauausführung | 50.000,00 | 610.000,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0074 K 2189 2019: Asphaltdecke Zöllschen bis LK-Grenze | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0076   K 2266 |  |  |  |  |  |  |
+| OE Nemsdorf- Göhrendorf bis zum OE Obhausen |  |  |  |  |  |  |
+| Ersatz Deckschicht aus Asphalt, tw. Binderschicht |  |  |  |  |  | aus Asphalt |
+| 2020 BauausführungOE Obhausen bis zur |  |  |  |  |  |  |
+| Anbindung an die L 176 Ersatz Deckschicht aus |  |  |  |  |  |  |
+| Asphalt, tw. Binderschicht aus Asphalt, |  |  |  |  |  |  |
+| 2020 Planung/2021 Bauausführung | 10.000,00 | 130.000,00 | 0,00 | 465.000,00 | 0,00 |  |
+| 02.0077 K 2267 Wartung FGÜ Obhausen | 2.400,00 | 10.000,00 | 2.400,00 | 2.400,00 | 2.400,00 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2020 bis 2024 – Hoch- und Tiefbau (02.0079   K 2269                    FS zwischen Farnstädt und Alberstedt Ersatz) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 94, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Deckschicht aus Asphalt, tw. Binderschicht aus |  |  |  |  |  | Asphalt 2022 Baugrund + Planung |
+| 2023 Bauausführung | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0081 K 2271 Unterhaltung RW-Kanal Gatterstädt | 0,00 | 900,00 | 900,00 | 900,00 | 900,00 |  |
+| 02.0088 K 2680 Wartung FGÜ | 700,00 | 7.000,00 | 700,00 | 700,00 | 700,00 |  |
+| 03. Brücken | 0,00 | 10.000,00 | 10.000,00 | 0,00 | 0,00 |  |
+| Zufluss zur Laweke OD |  |  |  |  |  |  |
+| 03.0020 Schochwitz 2018/2019: Sanierung | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| Schienenweg OD |  |  |  |  |  |  |
+| 03.0021 Frankleben 2019-2021: Sanierung | 15.000,00 | 13.000,00 | 340.000,00 | 0,00 | 0,00 |  |
+| über die Luppe bei        2019/2020: Planung |  |  |  |  |  |  |
+| 03.0030 Luppenau / Tragarth 2021: Sanierung | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| über den Mühlgraben bei   2019: Sanierung |  |  |  |  |  |  |
+| 03.0043 Hohenweiden 2020:Fertigstellung Sanierungskonzept | 20.000,00 | 30.000,00 | 0,00 | 0,00 | 0,00 |  |
+| K 2130 BW 010 - Brücke |  |  |  |  |  |  |
+| über die Salza OD |  |  |  |  |  |  |
+| 03.0059 Zappendorf Sanierung verschoben - ab 2024 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 05.       Radwege |  |  |  |  |  |  |
+| 05.0004 K 2680 Radweg OD Beuna 2019/2020 Ersatz Asphaltdeckschicht | 20.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 522100 Summe | 3.556.200,00 | 4.280.200,00 | 3.578.100,00 | 3.818.100,00 | 3.393.100,00 |  |
+
+- Anlage 2 – Investitionsprogramm 2020 bis 2024 – Hoch- und Tiefbau (Investitionsprogramm 2020 - 2024 Hochbau (in TEUR)                                                                           Anlage 2 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 95, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Erwerb Grund und Boden/Gebäude und Aufbauten |  |  |  |  |  |  |
+| 11171-Q031100-01.0000 | 10,0 | 10,0 | 10,0 | 0,0 | 0,0 | Erwerb verschiedener Grundstücke Ausgleichsbetr. für Grundstücke im Sanierungsgebiet |
+| 11171-Q031100-01.0001 - VWG Schloss | 72,9 | 0,0 | 0,0 | 0,0 | 0,0 | Mbg. Ausgleichsbetr. für Grundstücke im Sanierungsgebiet |
+| 11171-Q031100-01.0004 - Domplatz 2 | 5,5 | 0,0 | 0,0 | 0,0 | 0,0 | Mbg. Ausgleichsbetr. für Grundstücke im Sanierungsgebiet |
+| 11171-Q031100-01.0005 - Domstraße 4 | 11,0 | 0,0 | 0,0 | 0,0 | 0,0 | Mbg. |
+| 11171-Q031100-01.0007 -                                                               Ausgleichsbetr. für Grundstücke im Sanierungsgebiet |  |  |  |  |  |  |
+|  | 16,8 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Oberaltenburg 7                                                                       Mbg. |  |  |  |  |  | Ausgleichsbetr. für Grundstücke im Sanierungsgebiet |
+| 11171-Q031100-01.0008 - Kloster 5 | 11,0 | 0,0 | 0,0 | 0,0 | 0,0 | Mbg. Ausgleichsbetr. für Grundstücke im Sanierungsgebiet |
+| 21619-Q031100-01.0034 - Goethe-SekS | 54,4 | 0,0 | 0,0 | 0,0 | 0,0 | Mbg. Ausgleichsbetr. für Grundstücke im Sanierungsgebiet |
+| 21619-Q031100-01.0006 - Goethe-SekS | 7,1 | 0,0 | 0,0 | 0,0 | 0,0 | Mbg. |
+| 21712-Q031100-01.0008 -                                                               Ausgleichsbetr. für Grundstücke im Sanierungsgebiet |  |  |  |  |  |  |
+|  | 23,6 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Domgymnasium                                                                          Mbg. |  |  |  |  |  |  |
+| SK "An der Doppelkapelle"Landsberg |  |  |  |  |  |  |
+| 21622-Q032100-01.0137 | 0,0 | 60,0 | 0,0 | 0,0 | 0,0 | Abriss Garage |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Errichtung Fertigteilgarage |
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |
+| 21625-Q032100-01.0140 | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Errichtung Fertigteilgarage |
+| Burganlage Querfurt |  |  |  |  |  | Erwerb Immobilie Streichwehr, Reduzierung |
+| 25212.Q032100.01.0023 | 165,0 | 0,0 | 0,0 | 0,0 | 0,0 | Rückkaufkosten lt. Verkehrswertgutachten |
+| 031100/032100 gesamt | 377,3 | 100,0 | 10,0 | 0,0 | 0,0 |  |
+
+- Anlage 2 – Investitionsprogramm 2020 bis 2024 – Hoch- und Tiefbau (Hochbaumaßnahmen) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 96, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| VG Vorschloss |  |  |  |  |  |  |
+| 11171-Q096100-01.0102 | 37,0 | 0,0 | 0,0 | 0,0 | 0,0 | Außenanlagen - Schaffung barierrefreier Zugang |
+| VG Blösien                                       VE 300,0 |  |  |  |  |  |  |
+| 11171-Q096100-01.0419 | 0,0 | 0,0 | 300,0 | 1.200,0 | 1.200,0 | Neubau Rechenzentrum |
+| FTZ Blösien                                                                                    Modernisierung und Anpassung FTZ |  |  |  |  |  | 2. BA Sanierung Gebäude 9, |
+| 11171-Q096100-01.0119 | 590,0 | 0,0 | 0,0 | 0,0 | 0,0 | Atemschutzwerkstatt/Erweiterung durch Ausbau DG für Lager Veterinäramt Interimslösung Atemschutzwerkstatt in Waschgarage; |
+|  | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | zus. Mietcontainer als Übergangslösung Lager Veterinäramt |
+| 11171-Q096100-01.0219 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 3. BA Neubau Halle B - verschoben ab 2025 |
+| VG Fritz-Haber-Straße 7a |  |  |  |  |  |  |
+| 11171-Q096100-01.0327 | 66,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Kelleraußenwände Sanierung Kellergeschoss, Mehrkosten infolge |
+| 11171-Q096100-01.0427 | 0,0 | 140,0 | 0,0 | 0,0 | 0,0 | Bausubstanz |
+| 11171-Q096100-01.0527 | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | Herstellung Außenanlage |
+| SK "A. Holst" Mücheln |  |  |  |  |  | 2. BA Schulhof, Trockenlegung KG, Überdachung |
+| 21612-Q096100-01.0229 | 62,9 | 0,0 | 0,0 | 0,0 | 0,0 | Haupteingang |
+|  | 0,0 | 40,0 | 0,0 | 0,0 | 0,0 | Überdachung Haupteingang 25 T€, Garage 15 T€ |
+| SK "J.W. Goethe" Merseburg"                                                                    Ausbau Gebäude Unteraltenburg 12 zur |  |  |  |  |  |  |
+| 21619-Q096100-01.0134 | 240,0 | 0,0 | 0,0 | 0,0 | 0,0 | Nutzung als Außenstelle |
+| SK "Prof. Otto Schmeil" Gröbers |  |  |  |  |  |  |
+| 21621-Q096100-01.0036 | 0,0 | 0,0 | 1,2 | 0,0 | 0,0 | Restleistungen LPH 9 - Honorar HLS |
+| SK "An der Weinstraße" Höhnstedt                 VE 723,5                                      Komplexsanierung Schulgebäude, Außenanlage, |  |  |  |  |  |  |
+| 21624-Q096100-01.0139 (2018: 250 T€) | 1.535,0 | 2.483,5 | 1.223,5 | 0,0 | 0,0 | FUR - Gesamtkosten 5.592,0T€ |
+| 21624-Q234100-01.0139 | 1.575,1 | 2.075,3 | 1.022,4 | 0,0 | 0,0 | FM nach RL Schulinfrastruktur (4.672,8 T€) |
+| Zuschuss | -40,1 | 408,2 | 201,1 | 0,0 | 0,0 |  |
+
+- Anlage 2 – Investitionsprogramm 2020 bis 2024 – Hoch- und Tiefbau (Turnhalle Höhnstedt                                                                       Sanierung Turnhalle (einschl. Mittel aus 20 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 97, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| insges. 1,100,0 T€), Mehrkosten infolge Vergabe und |  |  |  |  |  |  |
+| 21624.Q096100-01.0162 | 150,0 | 90,0 | 0,0 | 0,0 | 0,0 | Abarbeitung |
+| SK "Am Petersberg" Wallwitz                                                                 Restleistung Honorar LPH 9 Erneuerung |  |  |  |  |  |  |
+| 21625-Q096100-01.0040 | 0,0 | 2,7 | 0,0 | 0,0 | 0,0 | Außenanlagen |
+| Gymnasium Querfurt |  |  |  |  |  | Komplettsanierung Fenster/Verschattung/ |
+| 21713-Q096100-01.0143 (2019: 415 T€) | 0,0 | 1.295,0 | 0,0 | 0,0 | 0,0 | Fassade-Wärmeverbundsystem Haus 1 |
+| 21713.Q234100.01.0143 | 0,0 | 1.071,0 | 0,0 | 0,0 | 0,0 | FM nach RL Schulinfrastruktur (1.071,0 T€) |
+| Zuschuss | 0,0 | 224,0 | 0,0 | 0,0 | 0,0 |  |
+| 21713-Q096100-01.0243 |  |  |  |  |  |  |
+|  | 30,0 | 396,0 | 0,0 | 0,0 | 0,0 | Sanierung Sekundärsystem Heizung Haus 1 |
+| Burg-Gymnasium Wettin                            VE 2.000,0                               2015 - 2022 |  |  |  |  |  |  |
+| 21714-Q096100-01.0144 | 4.190,0 | 2.640,0 | 2.579,0 | 0,0 | 0,0 | Ausbau Burg-Gymnasium Wettin 1. BA Mittelburg |
+|  | 10,0 | 10,0 | 10,0 | 31,0 | 0,0 | Fortführung Bauantrag Unter- /Mittelburg |
+|  | 110,0 | 0,0 | 0,0 | 0,0 | 0,0 | Herstellung Parkplatzgrundstück |
+| Gymnasium Landsberg |  |  |  |  |  | Abfluftanlage Mensaküche |
+| 21715-Q096100-01.0145 | 70,0 | 0,0 | 0,0 | 0,0 | 0,0 | einschl. Fettabscheider und Grundleitung |
+| SekS "Borlach" Bad Dürrenberg |  |  |  |  |  | Neubau / Errichtung 8 Klassenzimmer und |
+| 21911.Q096100-01.0246 | 1.300,0 | 1.160,0 | 0,0 | 326,0 | 0,0 | Sanitäranlage in Massivbauweise |
+| 21911-Q096100-01.0146 | 6,4 | 0,0 | 0,0 | 0,0 | 0,0 | Neubau Sporthalle (Lph 9) |
+| SK "Bertolt Brecht" Zöschen |  |  |  |  |  |  |
+| 21913-Q096100-01.0631 | 0,0 | 300,0 | 0,0 | 0,0 | 0,0 | 1. BA - Schulbushaltestelle; |
+| 21913-Q234100-01.0631 | 0,0 | 300,0 | 0,0 | 0,0 | 0,0 | 100 %ige Förderung ÖPNV |
+| Zuschuss | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| VE | 612,5 | 0,0 |  |  |  |  |
+| 21913-Q096100-01.0331 | 0,0 | 0,0 | 612,5 | 0,0 | 0,0 | 2. BA - Außensportanlage 3. BA - Trockenlegung Kellergeschoss, Maßnahme |
+| 21913-Q096100-01.0131 | 0,0 | 0,0 | 0,0 | 45,0 | 668,5 | verschoben in 2023/24 4. BA - Freianlagen / Parkplätze, Maßnahme |
+| 21913-Q096100-01.0231 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | verschoben in 2025 |
+
+- Anlage 2 – Investitionsprogramm 2020 bis 2024 – Hoch- und Tiefbau (Schule am Südpark FS (L) Merseburg                                                                   Ausbau Hausmeisterwohnung 2019 / _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 98, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 22111-Q096100-01.0248 | 119,0 | 0,0 | 0,0 | 0,0 | 0,0 | zusätzliche Kosten durch schadhafte Bausubstanz; |
+| FS "Heinrich Kielhorn" Großkayna                   VE 876,0           (519,0)     (186,0)     (171,0) |  |  |  |  |  |  |
+| AST Merseburg |  |  |  |  |  |  |
+|  | 0,0 | 564,0 | 1.070,0 | 1.800,0 | 3.200,0 | Planung/Ersatzneubau |
+| 22116-Q096100-01.0150 |  |  |  |  |  |  |
+| Burg Querfurt                                      VE 653,6 |  |  |  |  |  |  |
+| Städtebaulicher Denkmalschutz                                                                           Sanierung Wege und Plätze 2. BA incl. |  |  |  |  |  |  |
+| 25212-Q096104-01.0123 | 580,4 | 1.001,8 | 653,6 | 0,0 | 0,0 | Ver-/Entsorgungsleitungen |
+| Zuweisungen an Stadt Querfurt |  |  |  |  |  |  |
+|  | 90,0 | 170,3 | 111,1 | 0,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz S |
+| 25212-Q231201-01.0123 |  |  |  |  |  |  |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |
+|  | 450,0 | 851,5 | 555,6 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.0123 |  |  |  |  |  |  |
+| Zuschuss | 220,4 | 320,6 | 209,1 | 0,0 | 0,0 |  |
+| Schülerwohnheim Leuna |  |  |  |  |  |  |
+| 36711-Q096100-01.0154 | 40,0 | 455,0 | 0,0 | 0,0 | 0,0 | Fassade / Gerüst- und Dacherneuerung |
+| 36711-Q096100-01.0254 | 176,0 | 0,0 | 0,0 | 0,0 | 0,0 | Trockenlegung Kellergeschoss |
+| 36711-Q096100-01.0354 | 0,0 | 0,0 | 200,0 | 0,0 | 0,0 | Heizung |
+| 36711-Q096100-01.0454 | 0,0 | 0,0 | 0,0 | 150,0 | 0,0 | Bodenbelag |
+| Merseburger Rischmühlenhalle |  |  |  |  |  |  |
+| 42411-Q096100-01.0156 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ersatzinvestition Sportboden |
+| 42411-Q096100-01.0256 | 295,0 | 0,0 | 0,0 | 0,0 | 0,0 | Tribüne |
+| 42411-Q234100-01.0156/256 | 147,5 | 0,0 | 0,0 | 0,0 | 0,0 | Anteil Sportstättenförderung 50% |
+| Zuschuss | 147,5 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Gesamtausgaben Hochbau | 9.733,7 | 10.748,3 | 6.760,9 | 3.552,0 | 5.128,5 |  |
+| Gesamteinnahmen Hochbau | 2.172,6 | 4.297,8 | 1.578,0 | 0,0 | 0,0 |  |
+| Zuschuss Hochbau | 7.561,1 | 6.450,5 | 5.182,9 | 3.552,0 | 5.128,5 | VE                5.165,6 |
+
+- Anlage 2 – Investitionsprogramm 2020 bis 2024 – Hoch- und Tiefbau (I n v e s t i t i o n s p r o g r a m m 2020 - 2024 Tiefbau (in TEUR) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 99, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 54211.041100 Grund und Boden des Infrastrukturvermögens | 110,0 | 39,0 | 36,0 | 37,0 | 35,0 | Grunderwerb |
+| 54211.096200 |  |  |  |  |  |  |
+| 02.0005 K 2108 - L 159 Salzmünde FS - Gödewitz | 35,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2019-2020: Ersatzneubau Durchlass bei Gödewitz |
+| 54211.096200     K 2113 - L 144 Brachstedt - Wurp                                                                          2019-2020: Wurper Straße in Brachstedt i. V. mit |  |  |  |  |  |  |
+| 02.0010 | 360,0 | 0,0 | 0,0 | 0,0 | 0,0 | Deckensanierung Erhaltungsaufwand |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 360,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200     K 2121 - L 144 - Löbejün - L 135                                 VE 158,1     (93,1)   (65,0) |  |  |  |  |  |  |
+| 02.0018 | 0,0 | 42,4 | 93,1 | 874,5 | 543,4 | 2021-2023: 3. BA FS ab OD in Richtung A 14 |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2022-2025: 4. BA FS ab OD in Richtung A 14 |
+| Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 0,0 | 42,4 | 93,1 | 874,5 | 543,4 |  |
+| 54211.096200     K 2126 - L 145 - Kaltenmark - Krosigk - L 147 |  |  |  |  |  |  |
+| 02.0023          Merbitz                                                                                                   2018-2021: 3. BA FS Krosigk-N. H. |  |  |  |  |  |  |
+|  | 1.183,0 | 170,0 | 85,0 | 75,0 | 1.025,0 | vNK 4337027 nNK 4337028 / 1.630 - 2.440 |
+| 014100                                                                                                                   2022-2025: 4. BA OD Kaltenmark |  |  |  |  |  |  |
+| 02.0023 Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | vNK 4337027 nNK 4337028 / 0.000 - 0.400 2022-2025: 5. BA FS Neue Häuser - Zuf. Komp.-Anl. |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | vNK 4337027 nNK 4337028 / 2.700 - 3.798 |
+| Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 1.183,0 | 170,0 | 85,0 | 75,0 | 1.025,0 |  |
+| 54211.096200     K 2128 - L 156 Schochwitz OT Krimpe FS - |  |  |  |  |  |  |
+| 02.0027 L159 | 722,1 | 1.787,0 | 0,0 | 0,0 | 0,0 | 2020-2021: 2. BA BW 020 bis L 159 km 1,422 bis 2,582 |
+| 014100 Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 474,0 | 0,0 | 0,0 | 2022:RW-Kanal WAZVSaalkreis i. V. m. 2. BA |
+| 02.0027 Zuwendungen vom Land | 410,1 | 820,1 | 0,0 | 0,0 | 0,0 | Schochwitz |
+| Anteil Gemeinden/Gemeindeverbänden | 0,0 | 379,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 312,0 | 587,9 | 474,0 | 0,0 | 0,0 |  |
+| 54211.014100     K 2133 -Immaterielles Vermögen |  |  |  |  |  |  |
+| 02.0032 | 0,0 | 0,0 | 0,0 | 200,0 | 0,0 | 2023: RW-Kanal Drobitz, BM des WAZV Saalkreis |
+| 54211.096200     K 2134 - K 2135 Oppin - über BAB 14 -                                                                   2023-2026: 1. BA OD Oppin+ FS ab L141 bis OD |  |  |  |  |  |  |
+| 02.0033 Gutenberg - Sennewitz - L 145 | 0,0 | 0,0 | 0,0 | 200,0 | 300,0 | Gutenberg km 0,004 bis 4,004 |
+| 014100 Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 100,0 | 0,0 | 0,0 | 2022: RW-Kanal Gutenberg, BM des WAZV Saalkreis |
+| 02.0033 Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 0,0 | 0,0 | 100,0 | 200,0 | 300,0 |  |
+| 54211.096200     K 2137 -L 143 Landsberg - Gütz - B 100 - |  |  |  |  |  |  |
+| 02.0036 Wölls - Petersdorf - Spickendorf | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 014100 Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 350,0 | 0,0 | 2023: MW-Kanalausbau Gütz, BM des WAZV Saalkreis |
+| 02.0036 Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 0,0 | 0,0 | 0,0 | 350,0 | 0,0 |  |
+| 54211.096200     K 2139 - L167 Dieskau OT Zwintschöna -Klein- |  |  |  |  |  |  |
+
+- Anlage 2 – Investitionsprogramm 2020 bis 2024 – Hoch- und Tiefbau (02.0038        kugel-Naundorf-BAB14-L165-Klepzig-L168              0,0         50,0         0,0      0,0      0,0 2021: Ersatzneubau _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 100, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 014100 |  |  |  |  |  |  |
+| Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 0,0 | 100,0 | 2024: MW-Kanalausbau Reinsdorf, BM des WAZV Saalkreis |
+| 02.0038 |  |  |  |  |  |  |
+| Zuschuss | 0,0 | 50,0 | 0,0 | 0,0 | 100,0 |  |
+| 54211.014100   K 2140 -Immaterielles Vermögen |  |  |  |  |  |  |
+| 02.0039 | 0,0 | 0,0 | 0,0 | 180,0 | 0,0 | 2023: RW-Kanal Gollma, BM des WAZV Saalkreis |
+| 54211.096200   K 2142 - K 2142 - K 2140 Sietzsch OT Lohnsdorf - |  |  |  |  |  |  |
+| 02.0041        Emsdorf - Bageritz - L165 - LK-Grenze Land |  |  |  |  |  |  |
+| Sachsen | 0,0 | 8,0 | 0,0 | 55,0 | 0,0 | 2021-2023 Ersatzneubau DL bei Bageritz |
+| 54211.096200   K 2144 - L 168 Gröbers OT Osmünde - |  |  |  |  |  |  |
+| 02.0043 Naundorf - Dölbau - LK-Grenze Stadt Halle | 0,0 | 0,0 | 30,0 | 855,0 | 0,0 | 2022-2023: 2. BA OD Naundorf vNK 4538017 nNK |
+| 014100 Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 4538026/0,293-0,750 |
+| 02.0043 Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 119,0 | 0,0 |  |
+| Zuschuss | 0,0 | 0,0 | 30,0 | 736,0 | 0,0 |  |
+| 54211.096200   K 2268 - LK-Grenze MSH - L176 Schraplau                   VE 553,0 |  |  |  |  |  |  |
+| 02.0078 | 78,0 | 304,0 | 562,0 | 0,0 | 0,0 | 2020-2022: Planung/Bau OD Schraplau vNK 4536028 |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | nNK 4535008/0,418-0,710 i.V.m. der Stützmauer |
+| Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 80,0 | 0,0 | 0,0 |  |
+| Zuschuss | 78,0 | 304,0 | 482,0 | 0,0 | 0,0 |  |
+| 54211.096200   K 2269 - B180(OD Farnstädt)- Alberstedt - LK-             VE 193,0        (67,0)   (59,0)   (67,0) |  |  |  |  |  |  |
+| 02.0079 Grenze MSH (Richtung Röblingen am See) | 0,0 | 93,0 | 87,0 | 721,0 | 702,5 | 2021-2022: Planung 1. + 2. BA OD Alberstedt |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2023-2024: Ausbau OD Alberstedt - 1. BA |
+| Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 424,0 | 2025: Ausbau OD Alberstedt - 2. BA |
+| Zuschuss | 0,0 | 93,0 | 87,0 | 721,0 | 278,5 |  |
+| 54211.014100   K 2271 - Immaterielles Vermögen                                                                   2022: RW-Kanalausbau Gatterstädt, BM Abwasserbetrieb |  |  |  |  |  |  |
+| 02.0081 | 0,0 | 0,0 | 160,0 | 0,0 | 0,0 | Querfurt |
+| 54211.014100   K 2272 - Immaterielles Vermögen                                                                   2021: RW-Kanalausbau Gatterstädt, BM Abwasserbetrieb |  |  |  |  |  |  |
+| 02.0082 | 0,0 | 64,0 | 0,0 | 0,0 | 0,0 | Querfurt |
+| 54211.096200   K 2268 050 - Stützmauer Schraplau |  |  |  |  |  |  |
+| 03.0025 | 0,0 | 410,0 | 0,0 | 0,0 | 0,0 | 2020-2021: Bau einer Stützmauer |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | (einschl. Mittel aus 2014+2016 = 400,0 T€) |
+| Zuschuss | 0,0 | 410,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200   K 2177 BW 010 - Brücke über die Luppe bei |  |  |  |  |  |  |
+| 03.0030 Luppenau/Tragarth | 0,0 | 0,0 | 40,0 | 67,0 | 30,0 | 2022-2025: Planung/Ersatzneubau Gehwegbrücke |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 0,0 | 0,0 | 40,0 | 67,0 | 30,0 |  |
+| 54211.096200   K 2178 BW 010 - Brücke über den Auegraben                 VE 85,0         (55,0)   (30,0) |  |  |  |  |  |  |
+| 03.0031 Dölkau | 55,0 | 5,0 | 55,0 | 685,0 | 0,0 | 2021-2023: Planung/Ersatzneubau BW 010 |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 55,0 | 5,0 | 55,0 | 685,0 | 0,0 |  |
+
+- Anlage 2 – Investitionsprogramm 2020 bis 2024 – Hoch- und Tiefbau (54211.096200   K 2127 020 - Abwassergraben Zaschwitz                        VE 115,0      (60,0)    (15,0)    (40,0)) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 101, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 03.0057                                                                                                                2022-2024: Planung/Ersatzneubau BW 020 über |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 60,0 | 15,0 | 402,0 | Abwassergraben in Zaschwitz |
+| 54211.096200   K 2130 010 - Salzke Zappendorf                               VE 190,0      (55,0)    (60,0)    (70,0) |  |  |  |  |  |  |
+| 03.0059                                                                                                                2021-2024: Planung/Ersatzeubau BW 010 über Salza |  |  |  |  |  |  |
+|  | 0,0 | 60,0 | 55,0 | 65,0 | 1.226,0 | Zappendorf |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 0,0 | 60,0 | 55,0 | 65,0 | 1.226,0 |  |
+| 54211.096200   K 2130 BW 020 Brücke über Laweke Zappendorf                                                             Kostenerhöhung im Rahmen der Ausführung |  |  |  |  |  |  |
+| 03.0060                                                                                                                BW 020 über Laweke Zappendorf |  |  |  |  |  |  |
+|  | 45,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200   K 2135 030 - Bach Schwerz                                                                               2024-2026 Planung |  |  |  |  |  |  |
+| 03.0063 | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | 2027: Ersatzneubau |
+| 54211.096200   K 2135 040 - Flutgraben Schwerz                                                                         2024-2026 Planung |  |  |  |  |  |  |
+| 03.0064 | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | 2027: Ersatzneubau |
+| 54211.096200   K 2139 010 - Bach bei Kleinkugel                                                                        2022-2024: Planung |  |  |  |  |  |  |
+| 03.0065 | 0,0 | 0,0 | 65,0 | 30,0 | 30,0 | 2025: Ersatzneubau |
+| 54211.096200   K 2172 010 - Brücke über den Augraben bei                    VE 600,0                                   2018-2020: Planung |  |  |  |  |  |  |
+| 03.0073 Kötschlitz | 60,0 | 0,0 | 636,0 | 0,0 | 0,0 | 2022: Ersatzneubau |
+| 54211.096200   K 2178 015 - Gehwegbrücke bei Zweimen                                                                   Planung und Neubau der Gehwegbrücke |  |  |  |  |  |  |
+| 03.0075 | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Kostenerhöhung infolge Forderungen UNB, UWB |
+| 54211.096200   Neubau Radwege im Landkreis                                                                           Straßenbegleitende Radwege in Baulastträgerschaft des |  |  |  |  |  |  |
+|  | 0,0 | 300,0 | 0,0 | 400,0 | 0,0 | Landkreies |
+| 54211.096200   K 2266 Radweg Obhausen -                                                                              2018-2020: Planung |  |  |  |  |  |  |
+| 05.0002 Nemsdorf-Göhrendorf | 0,0 | 160,0 | 0,0 | 0,0 | 0,0 | 2021: Bau |
+| Anlagen im Bau - Tiefbaumaßnahmen | 2.563,1 | 3.389,4 | 1.768,1 | 4.042,5 | 4.378,9 |  |
+| Immaterielles Vermögen | 0,0 | 64,0 | 734,0 | 730,0 | 100,0 |  |
+| Zuwendungen vom Land | 410,1 | 820,1 | 0,0 | 0,0 | 0,0 |  |
+| Anteil Gemeinden/Gemeindeverbänden | 0,0 | 379,0 | 80,0 | 119,0 | 424,0 |  |
+| Zuschuss Baumaßnahmen gesamt | 2.153,0 | 2.254,3 | 2.422,1 | 4.653,5 | 4.054,9 |  |
+
+- Anlage 2 – Investitionsprogramm 2020 bis 2024 – Hoch- und Tiefbau (Zuwendungen an Dritte für investive Maßnahmen) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 102, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2020 | 2021 | 2022 | 2023 | 2024 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 54211.096203   Kreuzungsausbau K 2135 BÜ Niemberg |  |  |  |  |  |  |
+| 04.0020 | 180,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ausbau Bahnübergang Niemberg durch DB AG |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss | 180,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Gesamtausgaben Investitionen Dritter gesamt | 180,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Zuschuss Investitionen Dritter gesamt | 180,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Gesamtausgaben Tiefbau | 2.853,1 | 3.492,4 | 2.538,1 | 4.809,5 | 4.513,9 |  |
+| Zuwendungen vom Land gesamt | 410,1 | 820,1 | 0,0 | 0,0 | 0,0 |  |
+| Anteil Gemeinden/Gemeindeverbänden | 0,0 | 379,0 | 80,0 | 119,0 | 424,0 |  |
+| Zuschuss Tiefbau gesamt | 2.443,0 | 2.293,3 | 2.458,1 | 4.690,5 | 4.089,9 | VE               1.894,1 |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Haushaltsplan 2021 - Investitionen bewegliches Anlagevermögen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 103, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sachkonto | Nachtrag 2020 | Finanzplan 2021 | Finanzplan 2022 | Finanzplan 2023 | Finanzplan 2024 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Verwaltungssteuerung, Kreistag | 11111 | 082200 | 600 | 3.000 | 0 | 0 | 0 | 2021: Transportkisten für Abstimmsystem – Kreistagmitglieder |
+| Finanzmanagement | 11121 | 012100 | 100.000 | 0 | 0 | 0 | 0 | Dokumentenmanagementsystem |
+| Informationsverarbeitung | 11161 | 012100 | 100.000 | 241.000 | 100.000 | 100.000 | 150.000 | IT-Arbeitsplatzausstattung Software/Lizenzen (mehr als 150 € netto) |
+|  |  | 082107 | 580.000 | 4.500 | 542.500 | 574.200 | 900.000 | IT-Arbeitsplatzausstattung Hardware (mehr als 1.000 € netto) 2024: Georedundanz Domplatz 2 |
+|  |  | 082207 | 100.000 | 193.100 | 100.000 | 100.000 | 150.000 | IT-Arbeitsplatzausstattung Hardware (mehr als 150 bis 1.000 € netto) |
+|  |  | 082110 | 0 | 561.400 | 0 | 0 | 0 | Rechenzentrum - Aufrechterhaltung der zentralen Betriebsinfrastruktur |
+| Immobilienmanagement | 11171 | 071100 | 11.300 | 0 | 0 | 0 | 0 | Kippanhänger für Burg Querfurt und Fahrzeug für Umweltamt |
+|  |  | 073100 | 30.000 | 10.000 | 5.000 | 10.000 | 10.000 | Erweiterung Schließanlage in verschiedenen Objekten |
+|  |  | 082100 | 25.000 | 20.000 | 0 | 0 | 0 | Wegeleitsystem |
+|  |  | 082108 | 1.500 | 2.500 | 1.500 | 1.500 | 1.500 | Möbel über 1.000 € netto für die gesamte Verwaltung |
+|  |  | 082200 | 1.400 | 1.400 | 1.400 | 1.400 | 1.400 | Freischneider, Rasentrimmer |
+|  |  | 082208 | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 | Möbel unter 1.000 € netto für die gesamte Verwaltung |
+| Öffentlichkeitsarbeit | 11183 | 082200 | 1.000 | 0 | 0 | 0 | 0 | Messewand |
+| Lebensmittelüberwachung | 12231 | 082200 | 1.000 | 400 | 0 | 400 | 400 | Eichfähige Thermometer |
+| Schlachttier- und Fleischuntersuchung   12232     082100         1.400            0            0            0              Gesetzeskonforme Mikroskope |  |  |  |  |  |  |  |  |
+| Tierseuchenbekämpfung/ Tierschutz       12241     082200         400              0           0             0              Eichfähiges Thermometer |  |  |  |  |  |  |  |  |
+| Angelegenheiten des Straßenverkehrs | 12251 | 073100 | 3.500 | 0 | 0 | 0 | 0 | Klimaanlage Technikraum |
+| Fahrerlaubnisse, KfZ-Angelegenheiten | 12261 | 073100 | 3.500 | 0 | 0 | 0 | 0 | Klimaanlage Technikraum |
+| Brandschutz | 12621 | 071100 | 0 | 70.000 | 0 | 0 | 0 | 2021: Ersatzbeschaffung Fahrzeug Fernmeldegruppe/FTZ |
+|  |  | 073100 | 0 | 0 | 125.000 | 192.500 | 0 | 2022: BOS Netzmodernisierung 2023: Austausch digitaler Alarmumsetzer |
+|  |  | 082100 | 160.100 | 67.700 | 32.900 | 22.000 | 37.000 | 2021: 15 Pressluftatmer (22,5 T€), Chemikalienschutzanzüge (4,8 T€), 8 Digitalfunkgeräte EX (18,4 T€), Einbindesystem Schläuche FTZ (6,5 T€), Messgerät für Stromerzeuger (2,7 T€), Partikelfilter für LKW FTZ (2,8T€), Planerkosten Redundanz Leitstelle (10,0 T€)2022: 10 Pressluftatmer (15,0T€), Chemikalienschutzanzüge (7,0 T€), Messtruppkoffer für Gefahrgut (7,5 T€), 2 Rollwagen Gefahrguteinheit (3,4 T€) 2023: 10 Pressluftatmer (15,0 T€), Chemikalienschutzanzüge (7,0 T€) 2024: 20 Pressluftatmer (30,0 T€), Chemikalienschutzanzüge (7,0 T€) |
+|  |  | 082200 | 66.900 | 18.200 | 33.000 | 43.000 | 33.000 | 2021: 10 Lungenautomaten (4,0T€) 10 Atemschutzmasken (2,5T€) Ersatz- und Ausbildungsmaterial für Kreisausbildung (5,0T€) technische Ausstattung der Einheiten für besondere Einsätze (5,1T€), 4 Adalit Lampen (1,6 T€) 2022: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ersatz- und Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€) 2023: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ersatz- und Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€) 2024: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ersatz- und Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€) |
+|  |  | 234100 | -15.600 | 0 | 0 | 0 | 0 | Förderprogramm Brandschutz für Sepura Funkgeräte |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Sach-            Nachtrag       Finanzplan   Finanzplan   Finanzplan   Finanzplan) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 104, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sachkonto | Nachtrag 2020 | Finanzplan 2021 | Finanzplan 2022 | Finanzplan 2023 | Finanzplan 2024 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Rettungsdienst | 12711 | 073100 | 0 | 0 | 125.000 | 192.500 | 0 | 2022: BOS Netzmodernisierung 2023: Austausch digitaler Alarmumsetzer |
+|  |  | 012100 | 0 | 4.500 | 0 | 0 | 0 | 2021: App KatRetter |
+|  |  | 082100 | 0 | 12.400 | 10.000 | 10.000 | 10.000 | 2021: Planerkosten Redundanz Leitstelle (10,0 T€)Geräte für Behandlungsplatz (2,4 T€) 2022: Geräte für Behandlungsplatz 2023: Geräte für Behandlungsplatz |
+|  |  | 082200 | 0 | 2.800 | 2.500 | 2.500 | 2.500 | 2021: Ausstattung Behandlungsplatz 50 (0,6 T€), 3 Aufsteller Pax für med. Verbrauchsmaterial (1,2 T€), 1 Laptop Administration Leitstelle (1,0 T€) 2022: Ausstattung Behandlungsplatz 50 2023: Ausstattung Behandlungsplatz 50 |
+| Katastrophenschutz | 12811 | 073100 | 0 | 30.000 | 15.000 | 0 | 0 | 2021: Ertüchtigung Tankstelle zur Notstromeinspeisung; 2022: Einsatzausstattung Katschutzeinheiten |
+|  |  | 082100 | 0 | 0 | 0 | 0 | 8.500 | 2024: 2 mobile Tankanlagen (8,5 T€), |
+|  |  | 082200 | 8.500 | 1.000 | 2.100 | 4.200 | 14.000 | 2021: 2 Erkundungstafeln CBRN (1,0 T€), 2022: Tischgarnituren (2,1 T€) 2023: 14 Navigationsgeräte für Einsatzfahrzeuge KatS (4,2 T€), 2024: Digitale Funkgeräte (10,0 T€), Zubehör mobile Tankanlagen (4,0 T€) |
+|  |  | 234100 | -4.000 | 0 | 0 | 0 | 0 | Förderprogramm Brandschutz für Sepura Funkgeräte |
+| Museum Schloss Merseburg | 25211 | 061100 | 500 | 500 | 500 | 500 | 500 | Ankäufe für Sammlungen laut Sammlungskonzeption (Medaillen, Gemälde,…) |
+|  |  | 082100 | 3.000 | 3.000 | 3.000 | 3.000 | 3.000 | Strahlersystem für Raum 25 |
+|  |  | 082200 | 0 | 0 | 0 | 0 | 0 |  |
+| Burg Querfurt | 25212 | 082100 | 5.000 | 1.000 | 15.000 | 1.000 | 1.000 | 1.000 Anschaffung Musealien |
+|  |  | 082200 | 0 | 500 | 0 | 0 | 0 | 2 passende Leitern zum Regalsystem HORGES |
+| Kreisbauernmuseum | 25213 | 082100 | 5.000 | 2.000 | 0 | 0 | 0 | Beschrifungstafeln vorhandener Muesalien |
+|  |  | 082200 | 1.000 | 7.000 | 0 | 0 | 500 | 1.000 Regal Depot, 6.000 Grundeinrichtung neue Werkstatt |
+| Kreismusikschule "J. J. Quantz" Merseburg | 26311 | 082200 | 4.000 | 4.000 | 4.000 | 4.000 | 4.000 | Musikzubehör |
+| Kreismusikschule "J. J. Quantz" AS Querfurt | 26312 | 082200 | 0 | 6.000 | 6.000 | 6.000 | 4.000 | Musikinstrumente; Tontechnik |
+| Kreismusikschule "Carl Loewe" Halle | 26313 | 082100 | 1.500 | 1.600 | 2.000 | 2.000 | 2.000 | Musikinstrumente |
+|  |  | 082200 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | Musikzubehör |
+| Gesundheitsschutz | 41441 | 082200 | 20.200 | 0 | 0 | 0 | 0 | Notbetten für Einrichtung eines Notfallkrankenhauses |
+| ÖPNV 54711 014100-06.0010 |  |  | 200.000 | 200.000 | 200.000 | 200.000 | 200.000 | Busförderung an PNVG |
+| 234100-06.0010 |  |  | -200.000 | -200.000 | -200.000 | -200.000 | -200.000 |  |
+| 014100-06.0011 |  |  | 200.000 | 0 | 0 | 0 | 0 | Busförderung an OBS |
+| 234100-06.0011 |  |  | -200.000 | 0 | 0 | 0 | 0 |  |
+| Öffentliche Gewässer/wasserbauliche Anlagen | 55211 | 081100 | 0 | 615.000 | 0 | 0 | 0 | 2021: Bojenkette "Geiseltalsee Nord" |
+|  |  | 234100 | 0 | -615.000 | 0 | 0 | 0 | 2021: Bojenkette "Geiseltalsee Nord" |
+| Naturschutz- und Landschaftspflege | 55411 | 082100 | 5.000 | 0 | 0 | 0 | 0 | Mobiler Weidezaun |
+|  |  | 082200 | 2.300 | 0 | 0 | 0 | 0 | 2021: Freischneider (1,0); Reptilienschutzzaun 100m (0,5); 2022 und 2023 : Reptilienschutzzaun 100m - (je 0,5) |
+| Altlastbedingtte Gefahren, Bodenschutz, Abfall | 56151 | 082200 | 500 | 0 | 0 | 0 | 0 | Minox Wildkamera |
+| Gesamtausgaben Verwaltung: |  |  | 1.696.100 | 2.136.500 | 1.378.400 | 1.522.700 | 1.585.300 |  |
+| Zuwendungen: |  |  | 419.600 | 815.000 | 200.000 | 200.000 | 200.000 |  |
+| Zuschuss: |  |  | 1.276.500 | 1.321.500 | 1.178.400 | 1.322.700 | 1.385.300 |  |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Sach-               Nachtrag       Finanzplan       Finanzplan   Finanzplan       Finanzplan) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 105, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sachkonto | Nachtrag 2020 | Finanzplan 2021 | Finanzplan 2022 | Finanzplan 2023 | Finanzplan 2024 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Sekundarschule "Adolf Holst" | 21612 | 082100 | 0 | 0 | 0 | 40.000 | 0 | 2023: Ausstattung FUR Chemie |
+| Sekundarschule "J. W. v. Goethe" | 21619 | 082200 | 10.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 082100 | 30.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 082109 | 76.000 | 0 | 0 | 0 | 0 |  |
+| Sekundarschule Höhnstedt              21624   082100                     VE          90.000               0             0                0 2021: FUR Physik (45,0), FUR Biologie (45,0) |  |  |  |  |  |  |  |  |
+| 082109                     VE          60.000               0             0                0 2021: IT Infrastruktur/ Technikraum (60,0) |  |  |  |  |  |  |  |  |
+|  |  | 082100 | 0 | 20.000 | 40.000 | 0 | 0 | 2021-2022: Allg. Ausstattung (40,0), Unterrichtsmaterial (20,0) |
+|  |  | 082200 | 0 | 15.000 | 25.000 | 25.000 | 0 | 2021-2023: Präsentationstechnik |
+| Burggymnasium Wettin                  21714   082200                      0              VE         173.000             0                0 2022: Ausstattung Möbel / FUR/ Tafeln - Neubau Mittelburg |  |  |  |  |  |  |  |  |
+| 082109                      0              VE         160.000             0                0 2022: Ausstattung IT Technik - Neubau Mittelburg |  |  |  |  |  |  |  |  |
+| Berufsbildende Schulen | 23111 | 082200 | 40.000 | 0 | 0 | 0 | 0 |  |
+| Zentrale schulbezogene Leistungen 24321 082100-06.0048 |  |  | 843.100 | 0 | 0 | 0 | 0 |  |
+| 234100-06.0048 |  |  | -632.400 | 0 | 0 | 0 | 0 |  |
+| 082100-06.0049 |  |  | 800.000 | 1.490.000 | 1.490.000 | 1.490.000 | 1.501.800 | Digitalpakt Gesamtauszahlung = 6.771.841 (2020-2024) |
+| 234100-06.0049 |  |  | -720.000 | -1.341.000 | -1.341.000 | -1.341.000 | -1.351.700 | Digitalpakt 90% Förderung = 6.094.657 (2020-2024) |
+| 082200-06.0050 |  |  | 782.000 | 0 | 0 | 0 | 0 |  |
+| 234000-06.0050 |  |  | -782.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 012109 | 5.000 | 40.000 | 20.000 | 5.000 | 25.000 | Investitionen für gesamte Schulen (Software) |
+|  |  | 082109 | 10.000 | 46.000 | 43.000 | 43.000 | 62.000 | Investitionen IT über 1.000 EUR netto |
+|  |  | 082209 | 42.500 | 98.000 | 68.500 | 141.000 | 107.000 | Investitionen IT von 150 EUR netto bis 1.000 EUR netto |
+|  |  | 082200 | 120.000 | 60.000 | 60.000 | 60.000 | 60.000 | Ausstattung aller schulischen Einrichtungen |
+| Kreisvolkshochschule | 27111 | 012109 | 0 | 5.000 | 0 | 0 | 5.000 | 2021 und 2024: Lizenz Zertifizierung AZAV |
+|  |  | 082100 | 10.000 | 5.000 | 5.000 | 5.000 | 5.000 | Ausstattung Mobiliar / mobiles PC Kabinett |
+| Merseburger Rischmühlen-Halle | 42411 | 082200 | 0 | 20.000 | 0 | 0 | 0 | 2021: Turnmatten, Bühnenvorhang |
+| Gesamtausgaben Schulen: |  |  | 2.768.600 | 1.949.000 | 2.084.500 | 1.809.000 | 1.765.800 |  |
+| Zuwendungen Schulen: |  |  | 2.134.400 | 1.341.000 | 1.341.000 | 1.341.000 | 1.351.700 |  |
+| Zuschuss Schulen: |  |  | 634.200 | 608.000 | 743.500 | 468.000 | 414.100 |  |
+| Breitband - EFRE 53611 014100-13.0061 |  |  | 1.754.400 | 2.597.200 | 0 | 0 | 0 | Gesamtausz. i.H.v. 4.620.485,10 € ; 90 % Förderung |
+| 234000-13.0061 |  |  | -674.000 | -1.062.900 | 0 | 0 | 0 | Fördermittelbescheide Bund und Land liegen vor ; Planungsleistungen werden nur vom Land gefördert |
+| 234100-13.0061 |  |  | -1.147.900 | -1.274.600 | 0 | 0 | 0 |  |
+| Breitband - ELER 014100-13.0062 |  |  | 1.265.800 | 4.125.300 | 6.899.000 | 190.900 | 0 | Gesamtausz. i.H.v. 12.766.142,00 € ; 90 % Förderung |
+| 234000-13.0062 |  |  | -673.100 | -1.791.100 | -2.995.400 | -82.900 | 0 | Fördermittelbescheide Bund und Land liegen vor ; Planungsleistungen werden nur vom Land gefördert ; |
+| 234100-13.0062 |  |  | -722.100 | -1.921.700 | -3.213.700 | -88.900 | 0 | 2020 enthält auch Fördermittel für Ausz. der Vorjahre |
+| Gesamtausgaben Breitband: |  |  | 3.020.200 | 6.722.500 | 6.899.000 | 190.900 | 0 |  |
+| Zuwendungen Breitband: |  |  | 3.217.100 | 6.050.300 | 6.209.100 | 171.800 | 0 |  |
+| Zuschuss Breitband: |  |  | -196.900 | 672.200 | 689.900 | 19.100 | 0 |  |
+| Gesamtausgaben: |  |  | 7.484.900 | 10.808.000 | 10.361.900 | 3.522.600 | 3.351.100 |  |
+| Zuwendungen: |  |  | 5.771.100 | 8.206.300 | 7.750.100 | 1.712.800 | 1.551.700 |  |
+| Zuschuss gesamt: |  |  | 1.713.800 | 2.601.700 | 2.611.800 | 1.809.800 | 1.799.400 |  |
+
+- Anlage 4 – Zuweisungen und Zuschüsse an Vereine und Verbände (Freiwillige Zuweisungen und Zuschüsse des Landkreises Saalekreis einschließlich Projektförderung in EURO _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 106, Vorbericht)_
+
+
+| SK | Sonstige Zuschüsse an | Ergebnis 2019 | Plan/Nachtrag 2020 | Plan 2021 | Differenz 2021-2020 |
+|---|---|---|---|---|---|
+| 11111.531800 | politische Verbände | 1.000,00 | 3.000 | 3.000 | 0 |
+| 11114.527113-13.0046 | Förderprogramm "Demografie - Wandel gestalten" *1 | 13.389,49 | 20.000 | 20.000 | 0 |
+| 12241.527119 | Abschussprämie | 0,00 | 15.000 | 22.000 | 7.000 |
+| 12621.531800 | Kreisfeuerwehrverband | 0,00 | 5.000 | 5.000 | 0 |
+| 12811.531800 | Katastrophenschutz | 65.264,00 | 30.000 | 30.000 | 0 |
+| 24321.531800 | Leseförderung und Planetarium | 6.500,00 | 3.500 | 3.500 | 0 |
+|  | Schulen/527101 (24321.527118 in 2020) Innovationszuschuss | 52.488,23 | 10.000 | 10.000 | 0 |
+| 28121.531703 | Kultur- und Heimatpflege (Goethe Theater) | 410.000,00 | 410.000 | 410.000 | 0 |
+| 28121.531800 | Kultur- und Heimatpflege | 26.455,10 | 25.000 | 25.000 | 0 |
+| 28121.531801 | Museum Petersberg | 164.000,00 | 164.000 | 164.000 | 0 |
+| 28121.531805 | Kulturförderung - Förderung Regionalentwicklung | 528,80 | 0 | 0 | 0 |
+| 33111.531810 | Wohlfahrtsverbände - Behindertenfahrdienst | 35.260,59 | 40.000 | 40.000 | 0 |
+| 33111.531820 | Wohlfahrtsverbände - Verträge bzw. langfristige Förderung | 50.000,00 | 46.800 | 49.100 | 2.300 |
+| 33111.531830 | Wohlfahrtsverbände - Institutionelle Förderung | 49.550,00 | 50.600 | 58.200 | 7.600 |
+| 33111.531840 | Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen | 25.649,05 | 16.600 | 10.800 | -5.800 |
+|  | 35172 Stabstelle Soziale Steuerung (neu ab 2019) *1 | 190.282,95 | 334.900 | 494.600 | 159.700 |
+| 35181.5315... | Programme zur Schaffung sozialversicherungspflichtiger Arbeitsplätze | 105,00 | 0 | 0 | 0 |
+| 36111.531807 | Förderung von Kindern in Tageseinrichtungen | 67.737,82 | 70.000 | 45.000 | -25.000 |
+| 36251.531804 | Bundesprogramm "Demokratie leben"*1 | 5.898,00 | 5.000 | 5.000 | 0 |
+| 36251.531805 | Förderung von Kindern und Familien von einkommensschwachen Familien | 34.506,52 | 50.000 | 50.000 | 0 |
+| 36251.527113/51 | (bis 2020 36311.527100) Jugendarbeit - Team Prävention | 0,00 | 0 | 60.000 | 60.000 |
+| 36311.527100 | Jugendsozialarbeit - Team Prävention | 79.859,60 | 80.000 | 40.000 | -40.000 |
+| 41411.531800 | Zuschüsse Gesundheitsförderung | 14.460,05 | 19.000 | 20.000 | 1.000 |
+| 41431.531505 | Soziale Teilhabe am Arbeitsmarkt | 208,25 | 0 | 0 | 0 |
+| 41431.531701/531801 | Gesundheitshilfe - freiwillige Leistungen | 51.811,61 | 62.000 | 68.400 | 6.400 |
+|  | darunter: Schwangerenberatung durch AWO Regionalverband | 1.312,00 | 1.500 | 1.600 | 100 |
+|  | Gesundheits- und Ernährungsberatung sowie Bewegungsförderung 41431.531801 | 7.864,46 | 13.200 | 10.000 | -3.200 |
+|  | Suchtpräventionskraft 41431.531701 | 42.272,91 | 42.300 | 49.300 | 7.000 |
+|  | Hilfen Familienplanung 41431.527100 | 362,24 | 5.000 | 7.500 | 2.500 |
+| 42111.531800 | Sportverbände | 98.605,50 | 85.000 | 75.000 | -10.000 |
+| 52311.531800 | Denkmalpflege | 74.995,00 | 50.000 | 50.000 | 0 |
+| 55211.531506 | Zuschuss an ASG nach Teilhabechancengesetz | 0,00 | 19.500 | 23.400 | 3.900 |
+| 55411.531506 | Zuschuss an ASG nach Teilhabechancengesetz | 0,00 | 10.000 | 40.000 | 30.000 |
+| 55411.531500 | (55411.531506 bis 2020) Zuschuss für naturschutzrechtliche Maßnahmen | 6.748,60 | 0 | 5.000 | 5.000 |
+| 55411.531800 | Zuschuss für naturschutzrechtliche Maßnahmen | 0,00 | 2.000 | 11.000 | 9.000 |
+| 56151.531200 | Laufender Zuschuss für die Durchführung der LAGA | 0,00 | 0 | 100.000 | 100.000 |
+| 56151.531506 | Zuschuss an ASG nach Teilhabechancengesetz | 0,00 | 12.000 | 18.000 | 6.000 |
+| 57111.543113-13.0079 | Radverkehrskonzept *1 | 0,00 | 20.000 | 0 | -20.000 |
+| 57111.527113-13.0081 | Umsetzung Radverkehrskonzept *1 - Geiseltalrundweg | 0,00 | 0 | 10.000 | 10.000 |
+| 57111.527113-13.0049/527100 | Gründerpreis *1 / Wirtschaftskonferenz/ Reg. Projekte | 11.869,68 | 0 | 8.000 | 8.000 |
+| 57111.527113-13.0082 | Rückkehrermesse *1 | 0,00 | 0 | 9.000 | 9.000 |
+| 57111.527113-13.0083 | Projektmanagement Strukturwandel - Leuchtturmprojekte | 0,00 | 0 | 50.000 | 50.000 |
+| 57111.527120 | Strukturwandel Braunkohle GRW | 14.069,88 | 53.600 | 40.800 | -12.800 |
+| 57111.527130 | "Unternehmen Revier" *1 | 6.942,99 | 4.200 | 4.200 | 0 |
+| 57111.531800 | Zuschuss für Gründungsberater Mitz GmbH | 0,00 | 3.200 | 3.500 | 300 |
+| 57111.531809-13.0080                      Zuschuss an Geo-Naturpark "Saale-Unstrut-Triasland" für "Kreisübergreifende Radwegestruktur" |  |  |  |  |  |
+|  | (57111.531800 in 2020) (in Kooperartion mit dem BLK) *1 | 0,00 | 5.000 | 5.000 | 0 |
+| 57311.531506 | Investitionszuschuss an die Carl-von-Basedow-Klinikum Saalekreis gGmbH | 1.000.000,00 | 500.000 | 0 | -500.000 |
+| 57511.543117-13.0084 | Tourismusstrategie *1 | 0,00 | 0 | 20.000 | 20.000 |
+| 57511.531506 | Ausbau der Beschilderung bedeutsamer Rad- und Wanderwege im Saalekreis - ASG Mücheln | 6.543,26 | 10.000 | 10.000 | 0 |
+| 57511.531811 | Förderprojekt "Touristische Wegweisung Geiseltal" *1 | 0,00 | 159.400 | -42.500 | -201.900 |
+|  |  | 2.564.730 | 2.394.300 | 2.074.000 | -320.300 *1 Eigenanteil des Landkreises |
+
+- Kreisdiagramm Erträge 2021 [aus Grafik abgelesen] _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 25, Vorbericht)_
+
+  > Kreisdiagramm ohne Zahlenangaben. Beschriftete Segmente: Zuwendungen und allgemeine Umlagen (größtes Segment), Steuern und ähnliche Abgaben, Sonstige Transfererträge, Öffentlich-rechtliche Leistungsentgelte, Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen, Finanzerträge, Sonstige ordentliche Erträge. Werte siehe Tabelle „Erträge“ S. 25.
+
 ### 2022
 
-- Vorbericht zum 1. Nachtragshaushaltsplan des Landkreises Saalekreis für das Haushaltsjahr 2022 _(raw/pdf/2022_NT1_HH-Plan_Lesefassung.pdf, 2022, Nachtrag, S. 5, Vorbericht)_
+- Vorbericht zum 1. Nachtragshaushaltsplan des Landkreises Saalekreis für das Haushaltsjahr 2022 _(2022_NT1_HH-Plan_Lesefassung.pdf, 2022, Nachtrag, S. 5, Vorbericht)_
 
   > Vorbericht
   > zum 1. Nachtragshaushaltsplan des Landkreises
@@ -2065,7 +5996,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > TEUR (ursprünglicher Eigenanteil der HHJ 2023/2024 in Höhe von 294,8 TEUR,
   > nichtgeförderte Mehrkosten in Höhe von 2.570,0 TEUR).
 
-- Vorbericht zum 1. Nachtragshaushaltsplan des Landkreises Saalekreis für das Haushaltsjahr 2022 _(raw/pdf/2022_NT1_HH-Plan_Lesefassung.pdf, 2022, Nachtrag, S. 6, Vorbericht)_
+- Vorbericht zum 1. Nachtragshaushaltsplan des Landkreises Saalekreis für das Haushaltsjahr 2022 _(2022_NT1_HH-Plan_Lesefassung.pdf, 2022, Nachtrag, S. 6, Vorbericht)_
 
   > „Digitalpakt Schulen“
   > EUR
@@ -2111,7 +6042,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Verpflichtungsermächti-
   > gung neu 7.392.700 10.447.100 4.252.000 396.000 229.000
 
-- Vorbericht zum 1. Nachtragshaushaltsplan des Landkreises Saalekreis für das Haushaltsjahr 2022 _(raw/pdf/2022_NT1_HH-Plan_Lesefassung.pdf, 2022, Nachtrag, S. 7, Vorbericht)_
+- Vorbericht zum 1. Nachtragshaushaltsplan des Landkreises Saalekreis für das Haushaltsjahr 2022 _(2022_NT1_HH-Plan_Lesefassung.pdf, 2022, Nachtrag, S. 7, Vorbericht)_
 
   > Änderung § 6 Nr. 3 der Haushaltssatzung
   > Für eine bessere Flexibilität in der Haushaltsdurchführung wird mit der Nachtrags-
@@ -2120,13 +6051,13 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Davon unberührt bleibt die Genehmigung durch den Kreistag bei über- und außerplan-
   > mäßigen Aufwendungen/Auszahlungen ab einem Wert von 250 TEUR.
 
-- Vorbericht zum Haushaltsplan des Landkreises Saalekreis für das Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 21, Vorbericht)_
+- Vorbericht zum Haushaltsplan des Landkreises Saalekreis für das Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 21, Vorbericht)_
 
   > Vorbericht
   > zum Haushaltsplan des Landkreises Saalekreis für das
   > Haushaltsjahr 2022
 
-- I. Rückblick auf das Haushaltsjahr 2020 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 21, Vorbericht)_
+- I. Rückblick auf das Haushaltsjahr 2020 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 21, Vorbericht)_
 
   > I. Rückblick auf das Haushaltsjahr 2020
   > Die Haushaltssatzung für das HHJ 2020 wurde in der Sitzung des Kreistages am
@@ -2158,7 +6089,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Anlage 4 zur Beschlussvorlage Planansätze für Investitionen im Tiefbau in Höhe von
   > 1.088,0 TEUR sowie Verpflichtungsermächtigungen in Höhe von 2.922,0 TEUR gesperrt.
 
-- I. Rückblick auf das Haushaltsjahr 2020 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 22, Vorbericht)_
+- I. Rückblick auf das Haushaltsjahr 2020 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 22, Vorbericht)_
 
   > Nachtragshaushaltssatzung
   > Bereits zu Beginn des II. Quartals 2020 zeichnete sich ein weiterer Mehrbedarf, insbe-
@@ -2200,7 +6131,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > - Budget 07 - Jugend
   >  1,3 Mio. EUR
 
-- I. Rückblick auf das Haushaltsjahr 2020 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 23, Vorbericht)_
+- I. Rückblick auf das Haushaltsjahr 2020 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 23, Vorbericht)_
 
   > - Budget 09-1 - Bauordnung
   >  0,5 Mio. EUR
@@ -2227,7 +6158,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Die Liquidität war über das gesamte Haushaltsjahr gesichert, Kassenverstärkungskredite
   > wurden nicht benötigt.
 
-- II. Haushaltsjahr 2021 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 23, Vorbericht)_
+- II. Haushaltsjahr 2021 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 23, Vorbericht)_
 
   > II. Haushaltsjahr 2021
   > Die Haushaltssatzung für das HHJ 2021 wurde am 09.12.2020 mit einem Defizit im
@@ -2244,7 +6175,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >  Mehrbedarf für ÖPNV
   >  zunehmende Aufwendungen für IT, Digitalisierung
 
-- II. Haushaltsjahr 2021 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 24, Vorbericht)_
+- II. Haushaltsjahr 2021 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 24, Vorbericht)_
 
   > Wesentliche Entlastungen im Vergleich zum Vorjahr:
   >  Mehrerträge aus dem FAG
@@ -2273,7 +6204,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Das Ziel besteht darin, dass am Jahresende im Haushalt des Landkreises kein Defizit
   > entsteht.
 
-- Entwicklung des Vermögens _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 24, Vorbericht)_
+- Entwicklung des Vermögens _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 24, Vorbericht)_
 
   > Entwicklung des Vermögens
   > Der Landkreis hat mit dem HHJ 2010 seine Haushaltsführung auf die Doppik umgestellt.
@@ -2289,7 +6220,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Sonderrücklage 1.487.216,57 1.599.428,49 1.078.490,77 7.906.435,42 8.634.454,13 13.425.104,12
   > Jahresüberschuss 9.150.617,37 6.253.622,39 5.226.734,78 2.891.154,48 6.888.376,30 7.155.711,54
 
-- Entwicklung des Vermögens _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 25, Vorbericht)_
+- Entwicklung des Vermögens _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 25, Vorbericht)_
 
   > Bilanzkennzahlen
   > in %
@@ -2317,7 +6248,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 20
   > 0
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 25, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 25, Vorbericht)_
 
   > III. Haushaltsjahr 2022
   > Ergebnishaushalt
@@ -2332,7 +6263,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Fremdkapitalquote
   > Verschuldungsgrad
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 26, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 26, Vorbericht)_
 
   > Der durch die Fachbereiche angemeldete und begründete Bedarf für das Haushaltsjahr
   > 2022 lag jedoch weit über den Vorgaben im zweistelligen Bereich, konnte jedoch auf-
@@ -2376,7 +6307,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Steuern und ähnliche Sonstige ordentliche
   > Abgaben Finanzerträge Erträge
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 27, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 27, Vorbericht)_
 
   > Aufwendungen
   > -EUR-
@@ -2420,7 +6351,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Landkreistag wird dies in seiner Stellungnahme zum Gesetzentwurf nach Abstimmung
   > mit allen Landkreisen zum Ausdruck bringen.
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 28, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 28, Vorbericht)_
 
   > Festsetzung Festsetzung Plan 2021 Plan 2022
   > -EUR- 2020 2021
@@ -2468,7 +6399,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 225.944.692 220.798.180 236.828.177 16.029.997
   > (vorläufige Berechnung der Steuerkraftmesszahlen vom 30.06.2021)
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 29, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 29, Vorbericht)_
 
   > Vorbehaltlich der Festsetzung der Steuerkraftzahlen für das HHJ 2022 ergibt sich bei
   > gleichbleibenden Hebesätzen eine Erhöhung der Kreisumlage zur Festsetzung im HHJ
@@ -2513,7 +6444,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 39,3 Mio. EUR auf 41,6 Mio. EUR
   >  um 2,1 Mio. EUR (ohne Änderungen FAG zum Funktionalreformgesetz)
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 30, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 30, Vorbericht)_
 
   >  Zuschuss ÖPNV (ohne Personal) von 5,7 Mio. EUR auf 6,5 Mio. EUR
   >  um 0,8 Mio. EUR
@@ -2551,7 +6482,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Bauantrag Unterburg, Herstellung 1.989,0 TEUR (gesamt 2013-2022 – 16.051,6 TEUR)
   > Parkplatz
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 31, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 31, Vorbericht)_
 
   >  GS Bad Dürrenberg
   > Errichtung von zusätzlichen Klassenräumen
@@ -2590,7 +6521,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >  K 2130 – Planung Ersatzneubau Brücke über die Salzke Zappendorf
   >  K 2139 – Planung Ersatzneubau Brücke über den Bach Kleinkugel
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 32, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 32, Vorbericht)_
 
   >  Verpflichtungsermächtigungen
   > Im Haushaltsplan 2022 sind Verpflichtungsermächtigungen in Höhe von 4.930,0 TEUR
@@ -2625,7 +6556,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Unter Berücksichtigung der Fördermittel und der Zahlung Dritter bleibt insgesamt ein
   > Finanzierungsbedarf im Investitionshaushalt in Höhe von 9.998,0 TEUR bestehen.
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 33, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 33, Vorbericht)_
 
   > Dieser wird wie folgt ausgeglichen:
   >  Aufnahme von Kommunalkrediten in Höhe von 4.617,8 TEUR
@@ -2662,7 +6593,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Auszahlungen für die Tilgung von Krediten sind in Höhe von 3.780,0 TEUR geplant.
   > Der planmäßige Schuldenstand zum 31.12.2022 beträgt 48.604,0 TEUR.
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 34, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 34, Vorbericht)_
 
   > Der Landkreis wird sich zwar in Höhe von 837,8 TEUR neu verschulden, jedoch liegt er
   > damit noch weit unter der Verschuldung, welche in der Eröffnungsbilanz mit einem
@@ -2703,7 +6634,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Auszahlungen für die Tilgung der Kommunalkredite im HHJ 2022 über die Nettoab-
   > schreibungen erwirtschaftet.
 
-- III. Haushaltsjahr 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 35, Vorbericht)_
+- III. Haushaltsjahr 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 35, Vorbericht)_
 
   > -TEUR- Plan 2022
   > Erträge aus der Auflösung aus Sonderposten 6.266,4
@@ -2712,7 +6643,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Nettoabschreibungen inkl. Wertveränderung 6.083,5
   > Tilgung 3.780,0
 
-- Unterhaltung der Grundstücke und baulichen Anlagen sowie Kreisstraßen _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 41, Budget)_
+- Unterhaltung der Grundstücke und baulichen Anlagen sowie Kreisstraßen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 41, Vorbericht)_
 
   > Unterhaltung der Grundstücke und baulichen Anlagen sowie Kreis-
   > straßen
@@ -2725,7 +6656,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 449,6 TEUR.
   > Die Einzelmaßnahmen sind in der Anlage 1 zum Vorbericht dargestellt.
 
-- IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2025 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 73, Vorbericht)_
+- IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2025 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 73, Vorbericht)_
 
   > IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2025
   > Die mittelfristige Finanzplanung bis zum Haushaltsjahr 2025 ist in Erträgen und Aufwen-
@@ -2737,7 +6668,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 2023 zum großen Teil aus dem erwarteten erheblichen Gewerbesteuerrückgang in der
   > Stadt Leuna im HHJ 2021.
 
-- IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2025 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 74, Vorbericht)_
+- IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2025 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 74, Vorbericht)_
 
   > Auch wenn davon auszugehen ist, dass die Steuererträge wieder auf das durch-
   > schnittliche Niveau der Vorjahre ansteigen werden, müssen jährlich zunehmend Mittel für
@@ -2778,7 +6709,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > In den HHJ 2024/2025 wird wieder mit einem sukzessiven Ansteigen des Steuerauf-
   > kommens gerechnet.
 
-- IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2025 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 75, Vorbericht)_
+- IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2025 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 75, Vorbericht)_
 
   > Personalaufwendungen
   > In den Personalaufwendungen ist jährlich tariflich bedingt eine Erhöhung von 2,0 -2,3
@@ -2788,7 +6719,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Aufgaben auf die Landkreise und der Erfüllung von Aufgaben im übertragenen Wirkungs-
   > kreis muss hier ein auskömmlicher Finanzausgleich durch das Land erfolgen.
 
-- Soziale Leistungen _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 75, Vorbericht)_
+- Soziale Leistungen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 75, Vorbericht)_
 
   > Soziale Leistungen
   > Vor allem im Bereich Jugend wird auch mit Blick auf die Reform des SGB VIII von
@@ -2822,14 +6753,14 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Abschreibungen über die Rücklage finanziert werden und somit abzüglich der Tilgung
   > Liquidität zur Finanzierung der Investitionen zur Verfügung steht.
 
-- Entwicklung der Verschuldung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 75, Vorbericht)_
+- Entwicklung der Verschuldung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 75, Vorbericht)_
 
   > Entwicklung der Verschuldung
   > Unter Zugrundelegung der bis 2025 geplanten Investitionen und der Kreditaufnahmen
   > abzüglich der Tilgung wird die Verschuldung sich planmäßig im Haushaltsjahr 2025 bei
   > 53,8 Mio. EUR bewegen. Das bedeutet eine Neuverschuldung um 6,0 Mio. EUR.
 
-- Entwicklung der Verschuldung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 76, Vorbericht)_
+- Entwicklung der Verschuldung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 76, Vorbericht)_
 
   > Damit liegt der Landkreis zwar noch unter der Verschuldung, die in der Eröffnungsbilanz
   > zum 01.01.2010 ausgewiesen ist, jedoch hängt eine Genehmigung von Kommunal-
@@ -2846,7 +6777,1360 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > in der Lage sein, seinen Haushalt auszugleichen. In Folge wird sich das Eigenkapital ent-
   > sprechend negativ entwickeln.
 
-- Der Landkreis Saalekreis im Überblick _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 5, Vorbericht)_
+- Tabelle S. 6 _(2022_NT1_HH-Plan_Lesefassung.pdf, 2022, Nachtrag, S. 6, Vorbericht)_
+
+
+| Objekt / Produktsachkonto |  | 2020 |  | 2021 | 2022 | 2023 |  |  | 2024 |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Zentrale |  |  |  |  |  |  |  |  |  |  |
+| schulbezogene Leistungen |  |  |  |  |  |  |  |  |  |  |
+| Investitionskosten gesamt |  |  |  |  |  |  |  |  |  |  |
+|  |  | 800.000 |  | 1.490.000 | 1.490.000 | 1.490.000 |  |  | 1.457.100 |  |
+| Fördermittel laut Zuweisung |  |  |  |  |  |  |  |  |  |  |
+|  |  | 720.000 |  | 1.341.000 | 1.341.000 | 1.341.000 |  |  | 1.311.300 |  |
+| Eigenmittel entsprechend |  |  |  |  |  |  |  |  |  |  |
+| Fördermittelzuweisung (10%) |  | 80.000 |  | 149.000 | 149.000 | 149.000 |  |  | 145.800 |  |
+| Eigenmittel Erhöhung |  |  |  |  |  |  |  |  |  |  |
+| entsprechend der |  |  |  |  |  |  |  |  |  |  |
+|  |  | - |  | - | - | 870.000 |  |  | 1.700.000 |  |
+| Kostenermittlung |  |  |  |  |  |  |  |  |  |  |
+| Nachtrag VE 2022 |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | 5.517.100 |  |  |  |  |  |
+
+- Investitionshaushalt _(2022_NT1_HH-Plan_Lesefassung.pdf, 2022, Nachtrag, S. 6, Vorbericht)_
+
+
+| EUR |  | 2021 | 2022 |  | 2023 | 2024 |  | 2025 |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Zuschuss Investitionen alt |  | 11.445.500 | 9.998.000 |  | 10.092.500 | 10.538.100 |  | 7.583.300 |  |
+| Nachtrag |  | 0 | 0 |  | 870.000 | 1.700.000 |  | 0 |  |
+| Zuschuss Investitionen |  |  |  |  |  |  |  |  |  |
+| neu |  | 11.445.500 | 9.998.000 |  | 10.962.500 | 12.238.100 |  | 7.583.300 |  |
+| abzügl. Investitionspauschale, |  |  |  |  |  |  |  |  |  |
+| Kommunalpauschale und |  |  |  |  |  |  |  |  |  |
+| Verkaufserlöse |  |  |  |  |  |  |  |  |  |
+| Saldo Investitionstätigkeit alt |  | -6.523.000 | -6.921.300 |  | -7.015.800 | -7.461.400 |  | -4.506.600 |  |
+| Nachtrag |  | 0 | 0 |  | -870.000 | -1.700.000 |  | 0 |  |
+| Saldo Investitionstätigkeit |  |  |  |  |  |  |  |  |  |
+| neu |  | -6.523.000 | -6.921.300 |  | -7.885.800 | -9.161.400 |  | -4.506.600 |  |
+| Finanzierung |  |  |  |  |  |  |  |  |  |
+| erwirtschaftete |  |  |  |  |  |  |  |  |  |
+| Abschreibung über die |  |  |  |  |  |  |  |  |  |
+| Tilgung hinaus |  | 2.010.000 | 2.303.500 |  | 2.613.400 | 0 |  | 0 |  |
+| Kreditaufnahme alt |  | 3.750.000 | 4.617.800 |  | 4.402.400 | 7.461.400 |  | 4.506.600 |  |
+| Nachtrag |  | 0 | 0 |  | 870.000 | 1.700.000 |  | 0 |  |
+| Kreditaufnahme neu |  | 3.750.000 | 4.617.800 |  | 5.272.400 | 9.161.400 |  | 4.506.600 |  |
+| Entnahme Sonderrücklage |  | 763.000 | 0 |  | 0 | 0 |  | 0 |  |
+| Verpflichtungsermächtigung |  |  |  |  |  |  |  |  |  |
+| alt |  | 7.392.700 | 4.930.000 |  | 4.252.000 | 396.000 |  | 229.000 |  |
+| Nachtrag |  | 0 | 5.517.100 |  | 0 | 0 |  | 0 |  |
+| Verpflichtungsermächti- |  |  |  |  |  |  |  |  |  |
+| gung neu |  | 7.392.700 | 10.447.100 |  | 4.252.000 | 396.000 |  | 229.000 |  |
+
+- Entwicklung des Eigenkapitals _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 24, Vorbericht)_
+
+
+|  |  |  |  |  |  | 2017 |
+|---|---|---|---|---|---|---|
+| EUR | 2012 | 2013 | 2014 | 2015 | 2016 |  |
+|  |  |  |  |  |  | 101.748.388,77 |
+| Eigenkapital | 80.653.923,59 | 78.214.615,08 | 83.441.349,86 | 86.332.505,34 | 93.213.345,23 |  |
+|  |  |  |  |  |  | 5.809.800,00 |
+| Rücklage | 0 | 5.809.800,00 | 5.809.800,00 | 5.809.800,00 | 5.809.800,00 |  |
+|  |  |  |  |  |  | 13.425.104,12 |
+| Sonderrücklage | 1.487.216,57 | 1.599.428,49 | 1.078.490,77 | 7.906.435,42 | 8.634.454,13 |  |
+|  |  |  |  |  |  | 7.155.711,54 |
+| Jahresüberschuss | 9.150.617,37 | 6.253.622,39 | 5.226.734,78 | 2.891.154,48 | 6.888.376,30 |  |
+
+- Bilanzkennzahlen (in %) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 25, Vorbericht)_
+
+
+| Bilanzkennzahlen | Bilanz | Bilanz | Bilanz | Bilanz | Bilanz | Bilanz | Bilanz | Bilanz | Entwicklung |
+|---|---|---|---|---|---|---|---|---|---|
+|  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2016/2017 |
+| Anlagenintensität | 81,97 | 79,42 | 81,72 | 82,93 | 82,28 | 80,22 | 80,72 | 78,49 | -2,23 |
+| Eigenkapitalquote I | 57,16 | 58,14 | 62,42 | 63,99 | 66,07 | 67,24 | 68,77 | 69,68 | +0,91 |
+| Eigenkapitalquote II | 27,62 | 27,86 | 29,88 | 29,73 | 31,40 | 31,41 | 33,23 | 34,92 | +1,69 |
+| Fremdkapitalquote | 41,28 | 38,73 | 34,99 | 34,19 | 31,99 | 31,02 | 29,56 | 28,74 | -0,82 |
+| Verschuldungsgrad | 72,22 | 66,62 | 56,05 | 53,43 | 48,05 | 45,75 | 42,99 | 41,25 | -1,74 |
+| Deckungsgrad A | 69,74 | 73,21 | 76,39 | 77,16 | 80,91 | 84,52 | 85,20 | 88,78 | +3,58 |
+| Liquidität 1. Grades | 63,49 | 88,80 | 78,43 | 64,43 | 70,39 | 92,65 | 98,83 | 110,00 | +11,17 |
+| Liquidität 2. Grades | 103,16 | 109,38 | 105,23 | 90,62 | 112,93 | 139,78 | 159,26 | 182,88 | +23,62 |
+| Liquidität 3. Grades | 114,06 | 120,08 | 114,34 | 99,62 | 123,45 | 150,72 | 161,06 | 184,71 | +23,65 |
+
+- Erträge (EUR) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 26, Vorbericht)_
+
+
+| Pos. | Inhalt | Erträge 2021 | Erträge 2022 | Differenz |
+|---|---|---|---|---|
+| 1 | Steuern und ähnliche Abgaben (Sonder- |  |  |  |
+|  | bedarfs-/Bundesergänzungszuweisungen, |  |  |  |
+|  | Umsetzung SGB II) | 9.100.000 | 6.730.000 | -2.370.000 |
+| 2 | Zuwendungen und allgemeine Umlagen | 280.191.400 | 279.153.900 | -1.037.500 |
+| 3 | sonstige Transfererträge | 4.589.100 | 2.982.600 | -1.606.500 |
+| 4 | öffentlich-rechtliche Leistungsentgelte | 19.260.800 | 20.023.600 | 762.800 |
+| 5 | privatrechtliche Leistungsentgelte, |  |  |  |
+|  | Kostenerstattungen und Kostenumlagen | 51.402.900 | 52.463.300 | 1.060.400 |
+| 6 | sonstige ordentliche Erträge | 7.052.300 | 7.006.100 | -46.200 |
+| 7 | Finanzerträge | 135.200 | 129.900 | -5.300 |
+| 8 | aktivierte Eigenleistungen, Bestandsverände- |  |  |  |
+|  | rungen | 0 | 0 | 0 |
+| 9 | ordentliche Erträge | 371.731.700 | 368.489.400 | -3.242.300 |
+
+- Aufwendungen (EUR) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 27, Vorbericht)_
+
+
+| Pos. | Inhalt |  | Aufwendungen |  |  | Aufwendungen |  | Differenz |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  | 2021 |  |  | 2022 |  |  |
+| 10 | Personalaufwendungen |  | 59.555.700 |  |  | 63.602.000 |  | 4.046.300 |
+| 11 | Versorgungsaufwendungen |  | 0 |  |  | 0 |  | 0 |
+| 12 | Aufwendungen für Sach- und |  |  |  |  |  |  |  |
+|  | Dienstleistungen |  | 34.324.900 |  |  | 35.218.400 |  | 893.500 |
+| 13 | Transferaufwendungen |  | 138.561.000 |  |  | 145.039.100 |  | 6.478.100 |
+| 14 | sonstige ordentliche Aufwendungen |  | 133.211.600 |  |  | 117.130.300 |  | -16.081.300 |
+| 15 | Zinsen und sonstige Finanzaufwendungen |  | 484.100 |  |  | 758.700 |  | 274.600 |
+| 16 | bilanzielle Abschreibungen |  | 12.144.700 |  |  | 12.349.900 |  | 205.200 |
+| 17 | ordentliche Aufwendungen |  | 378.282.000 |  |  | 374.098.400 |  | -4.183.6000 |
+
+- Tabelle S. 28 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 28, Vorbericht)_
+
+
+|  |  | Festsetzung |  |  | Festsetzung | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|---|---|---|
+| -EUR- |  | 2020 |  |  | 2021 |  |  |
+| Auftragskostenpauschale |  | 17.200.746 |  |  | 17.241.957 | 17.242.000 | 22.415.500 |
+| 1. FRG |  | 400.566 |  |  | 401.293 | 401.300 | 0 |
+| 2. FRG |  | 403.263 |  |  | 403.995 | 404.000 | 0 |
+| 2. FRG |  | 25.698 |  |  | 25.756 | 25.800 | 0 |
+| BEZ SGB II |  | 6.445.036 |  |  | 6.519.898 | 6.445.000 | 4.736.700 |
+| BEZ Hilfe zur Erziehung |  | 6.126.513 |  |  | 6.152.542 | 6.152.500 | 7.919.600 |
+| BEZ Schülerbeförderung |  | 2.015.174 |  |  | 2.017.598 | 2.017.600 | 2.041.100 |
+| BEZ Kreisstraßen |  | 2.616.285 |  |  | 2.616.285 | 2.616.300 | 2.611.900 |
+| Schlüsselzuweisungen |  | 7.291.539 |  |  | 9.680.771 | 9.676.900 | 5.528.700 |
+|  |  | 42.524.820 |  |  | 45.060.095 | 44.981.400 | 45.253.500 |
+| Kommunalpauschale |  | 1.631.729 |  |  | 1.634.935 | 1.634.900 | 0 |
+| Investitionspauschale |  | 2.551.871 |  |  | 2.554.777 | 2.554.600 | 3.076.700 |
+
+- Tabelle S. 28 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 28, Vorbericht)_
+
+
+|  |  |  | SKZ |  |  | SKZ |  | vorl. SKZ | Abweichung |
+|---|---|---|---|---|---|---|---|---|---|
+| Umlagegrundlagen |  |  |  |  |  |  |  |  |  |
+|  |  |  | 2020 |  |  | 2021 |  | 2022 | 2021 / 2022 |
+| SKZ Grundsteuer A |  |  | 2.534.896 |  |  | 2.485.439 |  | 2.480.463 | -4.976 |
+| SKZ Grundsteuer B |  |  | 20.024.682 |  |  | 20.296.468 |  | 21.159.505 | 863.037 |
+| SKZ Gewerbesteuer |  |  | 109.086.796 |  |  | 99.508.573 |  | 113.934.720 | 14.426.147 |
+| Anteile der |  |  |  |  |  |  |  |  |  |
+|  |  |  | 58.563.663 |  |  | 61.276.533 |  | 60.461.178 | -815.355 |
+| Einkommenssteuer |  |  |  |  |  |  |  |  |  |
+| Anteile an der |  |  |  |  |  |  |  |  |  |
+|  |  |  | 13.148.724 |  |  | 14.625.366 |  | 16.333.367 | 1.708.001 |
+| Umsatzsteuer |  |  |  |  |  |  |  |  |  |
+| Schlüsselzuweisungen |  |  | 22.585.931 |  |  | 22.605.801 |  | 22.458.944 | -146.857 |
+|  |  |  | 225.944.692 |  |  | 220.798.180 |  | 236.828.177 | 16.029.997 |
+
+- Tabelle S. 29 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 29, Vorbericht)_
+
+
+|  | Festsetzung | Festsetzung | Planung 2022 | Differenz |
+|---|---|---|---|---|
+| EUR |  |  |  |  |
+|  | 2020 | 2021 |  |  |
+| Bad Dürrenberg, Stadt | 3.710.973 | 4.252.684 | 3.917.694 | -334.990 |
+| Bad Lauchstädt, Goethestadt | 3.262.500 | 2.867.956 | 3.282.813 | 414.857 |
+| Barnstädt | 339.368 | 368.275 | 312.648 | -55.627 |
+| Braunsbedra, Stadt | 4.071.732 | 3.892.777 | 3.699.616 | -193.161 |
+| Farnstädt | 688.098 | 608.990 | 670.582 | 61.592 |
+| Kabelsketal | 4.999.555 | 4.602.054 | 6.157.125 | 1.555.071 |
+| Landsberg, Stadt | 8.318.856 | 8.571.102 | 8.624.271 | 53.169 |
+| Leuna, Stadt | 25.664.057 | 21.535.544 | 26.829.939 | 5.294.395 |
+| Wettin-Löbejün, Stadt | 3.549.552 | 3.698.934 | 3.523.011 | -175.923 |
+| Merseburg, Stadt | 15.052.148 | 15.078.681 | 15.882.123 | 803.442 |
+| Mücheln (Geiseltal), Stadt | 3.000.318 | 3.085.335 | 3.164.939 | 79.604 |
+| Nemsdorf-Göhrendorf | 319.905 | 329.343 | 305.864 | -23.479 |
+| Obhausen | 758.948 | 852.163 | 705.324 | -146.839 |
+| Petersberg | 3.007.962 | 3.709.033 | 3.982.932 | 273.899 |
+| Querfurt, Stadt | 3.756.015 | 3.917.301 | 3.618.142 | -299.159 |
+| Salzatal | 4.001.005 | 4.220.297 | 4.189.291 | -31.006 |
+| Schkopau | 6.397.810 | 6.715.293 | 6.745.378 | 30.085 |
+| Schraplau, Stadt | 412.259 | 336.348 | 408.814 | 72.466 |
+| Steigra | 529.494 | 340.041 | 580.196 | 240.155 |
+| Teutschenthal | 4.708.512 | 5.073.318 | 4.607.060 | -466.258 |
+|  | 96.549.067 | 94.055.469 | 101.207.762 | 7.152.293 |
+
+- Tabelle S. 33 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 33, Vorbericht)_
+
+
+| TEUR | HHJ 2021 | HHJ 2022 | HHJ 2023 | HH 2024 | HHJ 2025 |
+|---|---|---|---|---|---|
+| Finanzmittelbestand | 36.634,4 | 30.586,2 | 12.389,7 | -1.389,5 | -15.758,5 |
+
+- Entwicklung der Verschuldung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 34, Vorbericht)_
+
+
+| -TEUR- | Ist 2015 | Ist 2016 | Ist 2017 | Ist 2018 | Ist 2019 | Ist 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|---|---|---|---|
+|  | + HER | + HER |  | + HER | + HER | + HER |  |  |
+| Verschuldung | 59.355,9 | 59.292,0 | 54.187,5 | 51.150,2 | 48.167,6 | 47.816,2 | 47.766,2 | 48.604,0 |
+| Einwohner | 186.431 | 185.951 | 185.494 | 184.582 | 183.815 | 183.434 | 182.014 | 180.990 |
+| EUR/EW | 318,38 | 318,86 | 292,13 | 277,11 | 262,04 | 260,67 | 262,43 | 268,55 |
+
+- Entwicklung des Schuldendienstes (ordentliche Tilgung) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 34, Vorbericht)_
+
+
+| -TEUR- |  | 2015 |  |  | 2016 |  | 2017 |  |  | 2018 |  |  | 2019 |  |  | Ist 2020 |  |  | Plan |  |  | Plan |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2021 |  |  | 2022 |  |
+| Schuldendienst |  | 5.899,5 |  |  | 5.667,8 |  | 5.671,4 |  |  | 5.693,9 |  |  | 6.279,9 |  |  | 5.208,7 |  |  | 4.080,0 |  |  | 4.030,0 |  |
+| dav. Zinsen |  | 956,2 |  |  | 723,9 |  | 566,8 |  |  | 506,7 |  |  | 382,2 |  |  | 307,3 |  |  | 280,0 |  |  | 250,0 |  |
+| Tilgung |  | 4.943,3 |  |  | 4.943,9 |  | 5.104,6 |  |  | 5.187,2 |  |  | 5.897,7 |  |  | 4.901,4 |  |  | 3.800,0 |  |  | 3.780,0 |  |
+
+- Tabelle S. 41 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 41, Vorbericht)_
+
+
+| in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|
+| Werterhaltung |  |  |  |
+| Werterhaltung Hochbau | 3.096.775,12 | 3.448.400 | 4.756.400 |
+| Werterhaltung Tiefbau | 3.529.099,84 | 4.280.200 | 3.421.800 |
+| Zuschuss/Überschuss Werterhaltung | -6.625.874,96 | -7.728.600 | -8.178.200 |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 77, Vorbericht)_
+
+
+| Erhaltungsaufwand 2021-2025 - Hochbau | (in TEUR) |  |  |  |  | Anlage 1 |
+|---|---|---|---|---|---|---|
+| Produkt / Sachkonto | 2021 | 2022 | 2023 | 2024 | 2025 | Maßnahmen |
+| VG Schloss Merseburg - 01 |  |  |  |  |  |  |
+| 11171-521100 | 50,0 | 40,0 | 50,0 | 50,0 | 50,0 | Allg. Werterhaltung |
+|  | 16,0 | 0,0 | 0,0 | 0,0 | 0,0 | Reparatur Schlossanleuchtung |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung, Sanierung Zugangstüren |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 322a |
+|  | 0,0 | 0,0 | 43,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,0 | 2,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 76,0 | 50,0 | 93,0 | 52,0 | 50,0 |  |
+| 11171-521101 | 23,2 | 25,4 | 25,4 | 25,4 | 25,4 | Wartung baulicher Anlagen |
+| 11171-521102 |  |  |  |  |  |  |
+|  |  |  |  |  |  | Sanierung Fenster: Sanierungsarbeiten lt. Gutachten / |
+| 11171-521102-01.0201 | 0,0 | 0,0 | 0,0 | 0,0 | 750,0 | Sanierung Sandsteingewände / Restaurierung |
+|  |  |  |  |  |  | Sandsteinelemente |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 350,0 | Kosten für Sanierung der Büroeinheiten i. Z. mit 1. BA "Fenstersanierung" |
+| 11171-521102-01.0301 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung innerer Schlosshof inkl. Entwässerung einschl. archäologische Untersuchungen - 800 T€ |
+| 11171-521102-01.0401 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umbau Heizung EG Ostflügel |
+| 11171-521102 gesamt | 0,0 | 0,0 | 0,0 | 0,0 | 1.100,0 |  |
+| VG Vorschloss - 02 |  |  |  |  |  |  |
+| 11171-521100 | 15,0 | 5,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 9,5 | 0,0 | 0,0 | 0,0 | 9,5 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 003 |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Verbesserung der Akustik Kantine |
+| 11171-521100 gesamt | 24,5 | 15,3 | 15,0 | 15,0 | 24,5 |  |
+| 11171-521101 | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | Wartung baulicher Anlagen zzgl. Wartung Fettabscheider |
+| VG Amtsvorschloss - 03 |  |  |  |  |  |  |
+| 11171-521100 | 5,0 | 5,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Flächen unter Akaden |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum |
+|  | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 35,0 | 10,0 | 10,0 | 5,5 | 5,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 78, Vorbericht)_
+
+
+| 11171-521101 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | Wartung baulicher Anlagen |
+|---|---|---|---|---|---|---|
+| 11171-521102 |  |  |  |  |  |  |
+| 11171-521102-01.0302 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- Leitungsnetz - 380 T€ |
+| 11171-521102 gesamt | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| VG Domplatz 2 - 04 |  |  |  |  |  |  |
+| 11171-521100 | 24,5 | 14,5 | 24,5 | 24,5 | 24,5 | Allg. WE |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 103 |
+|  | 0,0 | 0,0 | 25,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+| 11171-521100 gesamt | 24,5 | 25,0 | 49,5 | 24,5 | 24,5 |  |
+| 11171-521101 | 8,4 | 9,4 | 9,4 | 9,4 | 9,4 | Wartung baulicher Anlagen |
+| 11171-521102 |  |  |  |  |  |  |
+| 11171-521102-01.0104 | 0,0 | 160,0 | 625,0 | 0,0 |  | Umbau Nutzflächen Katastrophenschutzstab |
+| 11171-521102 gesamt | 0,0 | 160,0 | 625,0 | 0,0 | 0,0 |  |
+| VG Domstraße 4 - 05 |  |  |  |  |  |  |
+| 11171-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 0,0 | 20,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 208, 311 |
+|  | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Instandsetzung Fluchttreppe außen |
+|  | 0,0 | 0,0 | 20,0 | 0,0 | 0,0 | Parkett Treppenhaus |
+|  | 0,0 | 0,0 | 0,0 | 8,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 12,0 | 32,0 | 42,0 | 20,3 | 12,0 |  |
+| 11171-521101 | 7,0 | 8,3 | 8,3 | 8,3 | 8,3 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102 |  |  |  |  |  |  |
+| 11171-521102-01.0105 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umsetzung Brandschutzkonzept/Raumkonzept OA |
+| VG Oberaltenburg - 07 |  |  |  |  |  |  |
+| 11171-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 10,0 | 10,0 | 25,0 | 10,3 | 10,0 |  |
+| 11171-521101 | 19,3 | 19,3 | 19,3 | 19,3 | 19,3 | Wartung baulicher Anlagen (Dachwartung) |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 79, Vorbericht)_
+
+
+| VG Kloster 4 - 08 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|---|---|---|---|---|---|---|
+| 11171-521100 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Fußbodenbeläge 10 Räume (Frau Springer) |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Bedarfsmeldung zum Ausbau Räume Dachboden |
+|  | 0,0 | 0,0 | 0,0 | 7,3 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 15,0 | 15,0 | 15,0 | 22,6 | 15,0 |  |
+| 11171-521101 | 9,8 | 9,8 | 9,8 | 9,8 | 9,8 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102 |  |  |  |  |  |  |
+| 11171-521102-01.0308 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Außenanlagen 150 T€ |
+| 11171-521102 gesamt | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| VG Amtshäuser StVA - 09 |  |  |  |  |  |  |
+| 11171-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 5,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 90,0 | 0,0 | 0,0 | 0,0 | Bauleistungen im Zusammenhang mit angedachten Umzug |
+| 11171-521100 gesamt | 10,0 | 100,0 | 10,0 | 15,0 | 10,0 |  |
+| 11171-521101 | 0,0 | 16,4 | 16,4 | 16,4 | 16,4 | Wartung baulicher Anlagen |
+| VG Blösien - 12 |  |  |  |  |  |  |
+| 11171-521100 | 23,3 | 23,3 | 23,3 | 23,3 | 23,3 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | notwendige Arbeiten im Zuge der E-Revision |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Geb. 12 Malerarbeiten |
+|  | 0,0 | 0,0 | 0,0 | 6,5 | 6,0 | Prüfung der ortsfesten elektr. Anlage |
+|  | 2,3 | 2,5 | 0,0 | 0,6 | 2,3 | Blitzschutzprüfung an verschiedenen Gebäuden |
+| 11171-521100 gesamt | 35,6 | 25,8 | 23,3 | 30,4 | 31,6 |  |
+| 11171-521101 | 7,0 | 8,1 | 8,1 | 8,1 | 8,1 | Wartung baulicher Anlagen |
+| VG Kirchplan Querfurt - 13 |  |  |  |  |  |  |
+| 11171-521100 | 10,0 | 5,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  | 150,0 | 0,0 | 0,0 | 0,0 | 0,0 | San. Sanitärinstallationen aufgr. akuter Wasserschäden |
+|  | 0,0 | 0,0 | 0,0 | 0,4 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 0,4 | 5,0 | Prüfung ortsfeste elektrische Anlage/Blitzschutzprüfung |
+| 11171-521100 gesamt | 160,0 | 5,0 | 5,0 | 5,8 | 10,0 |  |
+| 11171-521101 | 1,0 | 1,7 | 1,7 | 1,7 | 1,7 | Wartung baulicher Anlagen |
+| VG Roßplatz Querfurt - 14 |  |  |  |  |  |  |
+| 11171-521100 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Allg. WE |
+|  | 0,0 | 0,0 | 2,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 11171-521100 gesamt | 1,0 | 1,0 | 3,0 | 1,0 | 1,0 |  |
+| Deponie Nemsdorf - 15 |  |  |  |  |  |  |
+| 11171-521100 | 0,5 | 0,5 | 0,7 | 0,5 | 0,5 | Allg. WE / Blitzschutzprüfung |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 80, Vorbericht)_
+
+
+| Leerstehende Gebäude - 17 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 11171-521100 | 8,0 | 8,0 | 8,0 | 8,0 | 8,0 | Allg. WE |
+| sonst. Grundstücke - 18 |  |  |  |  |  |  |
+| 11171-521100 | 12,0 | 12,0 | 12,0 | 10,0 | 10,0 | Allg. WE |
+| Hansering Halle - 19 |  |  |  |  |  |  |
+| 11171-521100 | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 | Allg. WE |
+| Museum Petersberg - 20 |  |  |  |  |  |  |
+| 11171-521101 | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 | Wartung baulicher Anlagen |
+| Fritz-Haber-Str. 7a - 27 |  |  |  |  |  |  |
+| 11171-521100 | 15,8 | 15,0 | 15,0 | 15,8 | 15,0 | Allg. WE / Blitzschutzprüfung |
+|  | 4,0 | 0,0 | 0,0 | 0,0 | 4,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 11171-521100 gesamt | 19,8 | 15,0 | 15,0 | 15,8 | 19,0 |  |
+| 11171-521101 | 13,0 | 13,0 | 13,0 | 13,0 | 13,0 | Wartung baulicher Anlagen (inkl. Dachwartung/Lüftung) |
+| Zentrale Leistungen VWG |  |  |  |  |  |  |
+| 11171-521102-01.0100 | 0,0 | 50,0 | 50,0 | 50,0 | 50,0 | allgemeine Havarieleistungen |
+| Summe 521100 | 444,4 | 375,1 | 377,0 | 287,2 | 281,6 | Allgemeine Werterhaltung |
+| Summe 521101 | 100,1 | 122,8 | 122,8 | 122,8 | 122,8 | Wartung baulicher Anlagen |
+| Summe 521102 | 0,0 | 160,0 | 625,0 | 0,0 | 1.100,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Verwaltung gesamt | 544,5 | 657,9 | 1.124,8 | 410,0 | 1.504,4 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 81, Vorbericht)_
+
+
+| Museum Merseburg |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 25211-521100 | 19,0 | 19,0 | 19,0 | 19,0 | 19,0 | Allg. WE |
+|  | 0,0 | 0,0 | 13,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,5 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+| 25211-521100 gesamt | 19,5 | 19,0 | 32,0 | 19,5 | 19,0 |  |
+| 25211-521101 | 5,8 | 6,6 | 6,6 | 6,6 | 6,6 | Wartung baulicher Anlagen |
+| 25211-521102 |  |  |  |  |  |  |
+| 25211-521102-01.0122 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Keller-Nordwand |
+| 25211-521102-01.0222 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Fortführung Kellersanierung / Innenausbau Altan |
+| 25211-521102-01.0522 | 0,0 | 90,0 | 0,0 | 0,0 | 0,0 | Erneuerung EMA |
+| 25211-521102-01.0622 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erweiterung Wasser-/Abwasserinstallation; Einbau Schlammfangbecken |
+| 25211-521102 gesamt | 0,0 | 90,0 | 0,0 | 0,0 | 0,0 |  |
+| Burganlage Querfurt |  |  |  |  |  |  |
+| 25212-521100 | 30,0 | 40,0 | 40,0 | 40,0 | 40,0 | Allg. WE (Umbau neues Büro Amtshaus DG, Kasse) |
+|  | 0,3 | 0,0 | 7,2 | 0,5 | 0,3 | Prüfung der ortsfesten elektrischen Anlagen |
+|  | 0,0 | 27,0 | 6,0 | 0,0 | 0,0 | Mängelbeseitigung nach Prüfung ortsfester elektrischer Anlagen |
+|  | 0,0 | 1,9 | 0,6 | 0,0 | 0,0 | Blitzschutzprüfung an verschiedenen Gebäuden |
+| 25212-521100 gesamt | 30,3 | 68,9 | 53,8 | 40,5 | 40,3 |  |
+| 25212-521101 | 13,8 | 17,7 | 17,7 | 17,7 | 17,7 | Wartung baulicher Anlagen |
+| Fortführung Burganlage Querfurt |  |  |  |  |  |  |
+| 25212-521102 |  |  |  |  |  |  |
+| 25212-521102-01.0223 | 40,0 | 0,0 | 0,0 | 0,0 | 0,0 | Restaurierung Tumba Burgkirche |
+|  |  |  |  |  |  | Sanierung historische Burggartenmauern - Notsicherung |
+| 25212-521102-01.0323 | 196,0 | 252,0 | 0,0 | 0,0 | 0,0 | Nördliche Zwingerwand (Teilbereich)/Sanierung |
+|  |  |  |  |  |  | Stützmauerpfeiler Westtor im Burggraben |
+| 25212-521102-01.0423 | 0,0 | 0,0 | 0,0 | 40,0 | 0,0 | Sanierung Toiletten Fürstenkeller |
+| 25212-521102-01.0523 | 100,0 | 0,0 | 100,0 | 700,0 | 250,0 | Planung und Sanierung/Sicherung Burgmauer vom Südtor bis zur Westtoranlage - 1.050,0 T€ |
+| 25212-521102-01.0623 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Planung + Ausführung Notsicherungsmaßnahmen Südost- rondell; Sanierung Südostrondell - 670,0 T€ |
+| 25212-521102-01.0723 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Planung/Ausführung Notsicherungsmaßn. Nordostrondell, Sanierung Nordostrondell - 810,0 T€ |
+| 25212-521102.01.0823 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Planung/Fassaden-/Dachsanierung Pariser Turm - 420,0 T€ |
+| 25212-521102.01.0923 | 60,0 | 0,0 | 60,0 | 0,0 | 0,0 | Fußboden + ELT-Installation Museum Ausstellung für Frühgeschichte |
+| 25212-521102.01.1023 | 30,0 | 42,0 | 0,0 | 0,0 | 0,0 | Schaffung 2. Burgtor am Südtor |
+| 25212-521102.01.1123 | 0,0 | 0,0 | 0,0 | 0,0 | 45,0 | Planung und Sanierung Brücke zur Westtoranlage - 445,0 T€ |
+| 25212-521102.01.1223 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Planung u. Herrichtung Bereich um Dicken Heinrich - 335,0 T€ |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 82, Vorbericht)_
+
+
+| 25212-521102.01.1323 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | westliche Burggartenmauer / Tonnengewölbe vor dem "Käsehäuschen" |
+|---|---|---|---|---|---|---|
+| 25212-521102.01.1423 | 0,0 | 15,0 | 141,0 | 0,0 | 0,0 | Kaffee Eselstall - Planung 15 T€ / Ausführung 141 T€ |
+| 25212-521102 gesamt | 426,0 | 309,0 | 301,0 | 740,0 | 295,0 |  |
+| Bauernmuseum |  |  |  |  |  |  |
+| 25213-521100 | 7,0 | 9,0 | 9,0 | 9,0 | 9,0 | Allg. WE |
+|  | 6,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung restliche Fenster Scheune |
+|  |  | 20,0 | 0,0 | 0,0 | 0,0 | statisch-konstruktives Aufmaß/Bauzustandsanalyse Scheune |
+|  | 0,0 | 0,0 | 0,9 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 25213-521100 gesamt | 13,0 | 29,0 | 9,9 | 9,0 | 9,0 |  |
+| 25213-521101 | 0,3 | 0,6 | 0,6 | 0,6 | 0,6 | Wartung baulicher Anlagen (Zusatz Wartung Tor ELT) |
+| Summe 521100 | 62,8 | 116,9 | 95,7 | 69,0 | 68,3 | Allgemeine Werterhaltung |
+| Summe 521101 | 19,9 | 24,9 | 24,9 | 24,9 | 24,9 | Wartung baulicher Anlagen |
+| Summe 521102 | 426,0 | 399,0 | 301,0 | 740,0 | 295,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Kultureinrichtungen gesamt | 508,7 | 540,8 | 421,6 | 833,9 | 388,2 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 83, Vorbericht)_
+
+
+| SK "Quer-Bunt" Querfurt |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 21611-521100 | 13,3 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
+|  | 6,0 | 0,0 | 0,0 | 0,0 | 0,0 | Bodenbelagsarbeiten R109, Sekretariat |
+|  | 0,0 | 0,0 | 0,0 | 1,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 11,8 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21611-521100 gesamt | 19,3 | 25,1 | 13,3 | 14,3 | 13,3 |  |
+| 21611-521101 | 7,3 | 12,5 | 12,5 | 12,5 | 12,5 | Wartung baulicher Anlagen |
+| 21611-521102.01.0228 | 10,0 | 20,0 | 0,0 | 0,0 | 0,0 | Einbringen von Akustikdecken in den 2 neugeschaffenen Räumen |
+| SK "A. Holst" Mücheln |  |  |  |  |  |  |
+| 21612-521100 | 16,4 | 16,4 | 16,4 | 16,4 | 16,4 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 60,0 | 0,0 | Erneuerung Außentüren |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten Flure und Treppenhäuser |
+|  | 0,0 | 0,0 | 0,0 | 110,0 | 0,0 | Akustikdecken Klassenräume + Malerarbeiten |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 10,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21612-521100 gesamt | 16,4 | 16,7 | 16,4 | 186,4 | 26,4 |  |
+| 21612-521101 | 5,3 | 7,4 | 7,4 | 7,4 | 7,4 | Wartung baulicher Anlagen (Preisanpassungen) |
+| SK "Saale-Elster-Auen" Schkopau |  |  |  |  |  |  |
+| 21613-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE / Sicherheitsbeleuchtung, Lüftertausch |
+| 21613-521101 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| SK "August Bebel" Leuna |  |  |  |  |  |  |
+| 21615-521100 | 15,4 | 15,4 | 15,4 | 15,4 | 15,4 | Allg. WE |
+|  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Brandschutzertüchtigung E-Anlage, Verteilungen Flure |
+|  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ertüchtigung Geräteraumtore |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | WC Trennwände , Beschichtung Flure,Treppen |
+|  | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+| 21615-521100 gesamt | 45,4 | 25,4 | 30,4 | 15,9 | 15,4 |  |
+| 21615-521101 | 3,1 | 5,1 | 5,1 | 5,1 | 5,1 | Wartung baulicher Anlagen (Preisanpassungen) |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 84, Vorbericht)_
+
+
+| SK Unteres Geiseltal Braunsbedra |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 21616-521100 | 20,1 | 20,1 | 20,1 | 20,1 | 20,1 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,6 | 0,0 | Blitzschutzprüfung |
+|  |  |  |  |  |  | Malerarbeiten Fassade: |
+|  | 60,0 | 35,0 | 0,0 | 0,0 | 0,0 | 2021 Ost- u. Nordfassade / 2022 Westfassade / |
+|  |  |  |  |  |  | 2026 - 4 Innenhöfe und Südfassade |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Haupteingangstreppe instandsetzen - Betonsanierung |
+|  | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | Austausch Türen zum Innenhof |
+|  | 0,0 | 0,0 | 0,0 | 40,0 | 0,0 | Austausch Außentüren |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | Linierung Sportplatz und Tartanbahn, ca. 5 Jahre später Erneuerung des Kunstoffbelags (ca. 60,0 T€) |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 15,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21616-521100 gesamt | 95,1 | 70,1 | 35,1 | 60,7 | 95,1 |  |
+| 21616-521101 | 5,2 | 4,1 | 4,1 | 4,1 | 4,1 | Wartung baulicher Anlagen |
+| 21616-521102 |  |  |  |  |  |  |
+| 21616-521102.01.0133 | 0,0 | 0,0 | 0,0 | 70,0 | 730,0 | Dachsanierung ca. 25 Jahre alt (Planung 2024 / Ausführung 2025) - 800,0 T€ |
+| SK "J. W. Goethe" Merseburg |  |  |  |  |  |  |
+| 21619-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE (Glasvordach) |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten Zeitvertrag in Fluren 1. und 4. OG und EG |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 13,0 | 0,0 | 0,0 | 0,0 | 13,0 | Prüfung der ortsfesten elektrischen Anlage |
+| Brauhaussporthalle | 6,5 | 6,5 | 6,5 | 6,5 | 6,5 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | Dachsanierung / Aufbauten / Eindichtungen |
+|  | 0,0 | 0,0 | 1,6 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage TH |
+| Unteraltenburg 12 | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutz |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 5,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21619-521100 gesamt | 52,0 | 23,5 | 25,1 | 54,0 | 42,5 |  |
+| 21619-521101 | 12,8 | 12,8 | 12,8 | 12,8 | 12,8 | Wartung baul. Anlagen - Hauptgebäude (inkl. TH) |
+|  | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | Wartung baulicher Anlagen - Brauhausturnhalle |
+|  | 5,0 | 7,5 | 7,5 | 7,5 | 7,5 | Wartung baulicher Anlagen - Unteraltenburg |
+| 21619-521101 gesamt | 19,9 | 22,4 | 22,4 | 22,4 | 22,4 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 85, Vorbericht)_
+
+
+| 21619-521102 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 21619-521102-01.0234 | 0,0 | 70,0 | 0,0 | 0,0 | 0,0 | Erweiterung Sanierungsmaßnahme UAB 12 Flachdachsanierung 60,0 T€ / Fenstertausch 10,0 T€ |
+|  | 0,0 | 0,0 | 0,0 | 50,0 | 0,0 | Erweiterung Sanierungsmaßnahme UAB 12 Sonnenschutz Südseite 50,0 T€ |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | Erweiterung Sanierungsmaßnahme UAB 12 Fassade Nord- und Westseite |
+| 21619-521102 gesamt | 0,0 | 70,0 | 0,0 | 50,0 | 60,0 |  |
+| SK "Albrecht Dürer" Merseburg |  |  |  |  |  |  |
+| 21620-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 40,0 | 0,0 | Fußbodenerneuerung Flure und Klassenräume |
+| 21620-521100 gesamt | 12,0 | 12,0 | 12,0 | 52,0 | 12,0 |  |
+| 21620-521101 | 2,5 | 3,8 | 3,8 | 3,8 | 3,8 | Wartung baulicher Anlagen (Preisanpassungen) |
+| SK "Prof. Otto Schmeil" Gröbers |  |  |  |  |  |  |
+| 21621-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 4,0 | 0,0 | Tausch Akku Si.-Beleuchtung |
+|  | 9,0 | 0,0 | 0,0 | 0,0 | 9,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,8 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21621-521100 gesamt | 24,0 | 15,0 | 15,8 | 19,0 | 24,0 |  |
+| 21621-521101 | 19,3 | 20,7 | 20,7 | 20,7 | 20,7 | Wartung baulicher Anlagen (Preisanpassungen) |
+| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |
+| 21622-521100 | 12,9 | 12,9 | 12,9 | 12,9 | 12,9 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 6,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 5,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21622-521100 gesamt | 12,9 | 12,9 | 12,9 | 24,7 | 12,9 |  |
+| 21622-521101 | 17,9 | 20,0 | 20,0 | 20,0 | 20,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21622-521102.01.0337 | 0,0 | 150,0 | 0,0 | 0,0 | 0,0 | Umbau Klassenräume |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 86, Vorbericht)_
+
+
+| SK "Würdetal" Teutschenthal |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 21623-521100 | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  | 0,0 | 10,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21623-521100 gesamt | 20,0 | 30,5 | 20,4 | 20,0 | 20,0 |  |
+| 21623-521101 | 23,9 | 25,0 | 25,0 | 25,0 | 25,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21623-521102.01.0138 | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Parkfläche (Schotterfläche) oberhalb Schulgebäude (30 T€/100 T€) |
+| SK "An der Weinstraße" Höhnstedt |  |  |  |  |  |  |
+| 21624-521100 | 28,4 | 28,4 | 25,0 | 25,0 | 25,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 50,0 | 0,0 | 0,0 | Anbau zusätzlicher Außenraffstoreanlagen |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 8,0 | Prüfung der ortsfesten elektrischen Anlage |
+| Sporthalle | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 21624-521100 gesamt | 43,4 | 43,4 | 90,4 | 40,0 | 48,0 |  |
+| 21624-521101 | 17,5 | 17,5 | 22,5 | 22,5 | 22,5 | Wartung baulicher Anlagen inkl. TH + Erhöhung Wartung ab 2023 durch Sanierungen |
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |
+| 21625-521100 | 20,6 | 20,6 | 20,6 | 20,6 | 20,6 | Allg. WE inklusive Turnhalle (5,0 T€) |
+|  | 0,0 | 0,0 | 20,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 6,0 | 0,0 | 0,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Beamerinstallationen |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21625-521100 gesamt | 26,6 | 21,1 | 40,6 | 20,6 | 20,6 |  |
+| 21625-521101 | 16,5 | 16,5 | 16,5 | 16,5 | 16,5 | Wartung baulicher Anlagen |
+| 21625-521102 |  |  |  |  |  |  |
+| 21625-521102.01.0240 |  | 25,0 | 0,0 | 0,0 | 0,0 | Trennwand Raum 302/303 |
+| 21625-521102.01.0340 |  | 30,0 | 0,0 | 0,0 | 0,0 | Umzug Lernwerkstatt |
+| 21625-521102 gesamt | 0,0 | 55,0 | 0,0 | 0,0 | 0,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 87, Vorbericht)_
+
+
+| Gymnasium "J.G. Herder" Merseburg |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 21711-521100 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Erneuerung Leuchten 8 Klassenräume |
+|  | 14,5 | 0,0 | 0,0 | 0,0 | 0,0 | KVHS EG - Bodenbelags- und Malerarbeiten |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 22,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21711-521100 gesamt | 38,7 | 54,2 | 46,2 | 24,7 | 24,2 |  |
+| 21711-521101 | 8,4 | 11,0 | 11,0 | 11,0 | 11,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Domgymnasium Merseburg |  |  |  |  |  |  |
+| 21712-521100 | 22,4 | 22,4 | 22,4 | 22,4 | 22,4 | Allg. WE |
+|  | 60,0 | 60,0 | 0,0 | 0,0 | 0,0 | H1 - Malerarbeiten nach Brandschutzmaßnahme |
+|  | 40,0 | 40,0 | 0,0 | 0,0 | 0,0 | H2 - Malerarbeiten nach Brandschutzmaßnahme |
+|  | 0,0 | 1,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung Haus 1 + 2 |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Haus 1 + 2 |
+| 21712-521100 gesamt | 122,4 | 138,4 | 22,4 | 22,4 | 22,4 |  |
+| 21712-521101 | 4,7 | 7,5 | 7,5 | 7,5 | 7,5 | Wartung baulicher Anlagen Haus 1 |
+|  | 5,5 | 8,3 | 8,3 | 8,3 | 8,3 | Wartung baulicher Anlagen Haus 2 |
+| 21712-521101 gesamt | 10,2 | 15,8 | 15,8 | 15,8 | 15,8 |  |
+| 21712-521102 - Haus 1 |  |  |  |  |  |  |
+| 21712-521102-01.0242 | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 | H1 - Brandschutz Restleistungen / |
+| 21712-521102-01.0342 | 70,0 | 0,0 | 0,0 | 0,0 | 0,0 | Treppenanlage Nordseite |
+| 21712-521102 - Haus 2 |  |  |  |  |  |  |
+| 21712-521102-01.0442 | 0,0 | 0,0 | 180,0 | 155,0 | 0,0 | Rekonstruktion bestehender Toilettentrakt im KG |
+| 21712-521102-01.0742 | 30,0 | 120,0 | 0,0 | 0,0 | 0,0 | Erneuerung Fenster und Tür straßenseitig |
+| 21712-521102 gesamt | 100,0 | 170,0 | 180,0 | 155,0 | 0,0 |  |
+| Gymnasium Querfurt |  |  |  |  |  |  |
+| 21713-521100 | 27,9 | 27,9 | 27,9 | 27,9 | 27,7 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 1,9 | 0,0 | H1+2 - Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 | H2 - Malerarbeiten Treppenhäuser |
+|  | 0,0 | 0,0 | 6,1 | 0,0 | 0,0 | H1 + 2 - Prüfung der ortsfesten elektrischen Anlage |
+| 21713-521100 gesamt | 27,9 | 27,9 | 64,0 | 29,8 | 27,7 |  |
+| 21713-521101 | 3,8 | 6,3 | 6,3 | 6,3 | 6,3 | Wartung baulicher Anlagen H1 + H2 (Preisanpassungen) |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 88, Vorbericht)_
+
+
+| 21713.521102 |  |  |  |  |  | Gestaltung und Erneuerung Schulhof H. 1, Gebäudezugänge, |
+|---|---|---|---|---|---|---|
+| 21713-521102-01.0443 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Grundleitungen inkl. Abriss Flachbau |
+| 21713-521102-01.0543 | 0,0 | 0,0 | 0,0 | 50,0 | 250,0 | Toilettenanlagen Haus 2 und Erneuerung alte |
+|  |  |  |  |  |  | Wasserleitungen - 300,0 T€ |
+| 21713-521102 gesamt | 0,0 | 0,0 | 0,0 | 50,0 | 250,0 |  |
+| Burg-Gymnasium Wettin |  |  |  |  |  |  |
+| 21714-521100 | 51,0 | 51,0 | 51,0 | 51,0 | 51,0 | Allg. WE |
+|  | 14,0 | 0,0 | 0,0 | 0,0 | 7,0 | Prüfung der ortsfesten elektrischen Anlage OB |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 5,0 | Prüfung der ortsfesten elektrischen Anlage MB |
+|  | 0,0 | 0,0 | 6,5 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage UB |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 5,5 | Prüfung der ortsfesten elektrischen Anlage Haus 5 |
+|  | 2,4 | 1,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung OB |
+|  | 0,0 | 80,0 | 0,0 | 0,0 | 0,0 | Maler- und weitere Instandhaltungsarbeiten alle Gebäude |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung MB |
+|  | 0,0 | 0,0 | 0,7 | 0,0 | 0,0 | Blitzschutzprüfung UB |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,4 | Blitzschutzprüfung Baracke |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung H5 |
+| 21714-521100 gesamt | 67,4 | 132,0 | 58,7 | 51,0 | 69,4 |  |
+| 21714-521101 | 31,0 | 31,0 | 31,0 | 31,0 | 31,0 | Wartung baulicher Anlagen + Wartung Lüftung |
+| 21714-521102 |  |  |  |  |  |  |
+| 21714-521102-01.0544 | 103,5 | 103,5 | 0,0 | 0,0 | 0,0 | Bauabschnitt 2.0 - Inspektorwohnhaus Oberburg |
+| 21714-521102-01.0744 | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | Schaden an der Terasse am Burg-Cafe |
+| 21714-521102-01.0844 | 0,0 | 0,0 | 0,0 | 100,0 | 480,0 | Dach Oberburg inkl. 6 Gauben Planung 2024 / Ausführung 2025 |
+| 21714-521102 gesamt | 153,5 | 103,5 | 0,0 | 100,0 | 480,0 |  |
+| Gymnasium Landsberg |  |  |  |  |  |  |
+| 21715-521100 | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Orientierungssystem für Raumtüren, Flure, Treppenräume und Eingänge |
+|  | 2,5 | 0,0 | 0,0 | 0,0 | 0,0 | Tausch Akku Si.-Beleuchtung |
+|  | 0,0 | 17,0 | 0,0 | 0,0 | 0,0 | Erneuerung FB-Belag und Estrich im Chemieraum 010 |
+|  | 0,0 | 0,7 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 12,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Reparatur Fenster |
+| 21715-521100 gesamt | 42,5 | 69,7 | 30,0 | 30,0 | 30,0 |  |
+| 21715-521101 | 10,7 | 19,2 | 19,2 | 19,2 | 19,2 | Wartung baulicher Anlagen (zus. Wartungen Mensa Küche + Preisanpassungen) |
+| 21715-521102 |  |  |  |  |  |  |
+| 21715-521102-01.0245 | 215,0 | 0,0 | 0,0 | 0,0 | 0,0 | Schallschutzgutachten/Plang. 50T€ /Ausf. 215T€ Schallschutz |
+| 21715-521102 gesamt | 215,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 89, Vorbericht)_
+
+
+| Gemeinschaftsschule |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| "J.G. Borlach" Bad Dürrenberg | 10,6 | 10,6 | 10,6 | 10,6 | 10,6 | Allg. WE |
+| 21911-521100 | 10,0 | 0,0 | 10,0 | 0,0 | 0,0 | Rauchmelder |
+|  | 0,0 | 2,4 | 0,0 | 0,0 | 2,4 | Inspektion RLT u. Tischtennisplatte |
+|  | 0,0 | 0,0 | 0,8 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 13,5 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21911-521100 gesamt | 20,6 | 13,0 | 34,9 | 10,6 | 13,0 |  |
+| 21911-521101 | 19,6 | 16,3 | 16,3 | 16,3 | 16,3 | Wartung baulicher Anlagen |
+| Gemeinschaftsschule |  |  |  |  |  |  |
+| "Goethe-Schule Bad Lauchstädt" | 20,8 | 20,8 | 20,8 | 20,8 | 20,8 | Allg. WE |
+| 21912-521100 | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | H1 - Parkett aufarbeiten 4 Kl. Räume |
+|  | 0,4 | 0,3 | 0,0 | 0,0 | 0,4 | Blitzschutzprüfung (Haus 1 + 2 + TH) |
+|  | 0,0 | 0,0 | 21,0 | 0,0 | 0,0 | H1 - Malerarbeiten 8 Klassenräume |
+|  | 0,0 | 28,0 | 0,0 | 0,0 | 0,0 | H1 - Bodenbelagsarbeiten 5 Klassenräume |
+|  | 0,0 | 12,0 | 0,0 | 0,0 | 0,0 | Brandschutztechn. Ertüchtigung Hauptverteilung |
+|  | 0,0 | 0,0 | 0,0 | 12,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21912-521100 gesamt | 36,2 | 61,1 | 41,8 | 32,8 | 21,2 |  |
+| 21912-521101 | 7,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| 21912-521102 |  |  |  |  |  |  |
+| 21912-521102.01.0447 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Planung und Sanierung Toiletten Schlossteil - 130, T€ |
+| 21912-521102.01.0547 | 0,0 | 80,0 | 0,0 | 0,0 | 0,0 | Haus 2 - Abdichtung Keller Cafeteria |
+| 21912-521102 gesamt | 0,0 | 80,0 | 0,0 | 0,0 | 30,0 |  |
+| Gemeinschaftsschule |  |  |  |  |  |  |
+| "Bertolt Brecht" Zöschen | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 21913-521100 | 0,0 | 0,0 | 16,0 | 0,0 | 0,0 | Prüfung ortsfeste E.Anlage |
+|  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Rep.Fassade (Spechtlöcher), Malerarbeiten |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 4,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage (TH) |
+| 21913-521100 gesamt | 20,0 | 15,0 | 31,0 | 19,5 | 15,0 |  |
+| 21913-521101 | 5,0 | 9,2 | 9,2 | 9,2 | 9,2 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21913-521102 |  |  |  |  |  |  |
+| 21913-521102-01.0531 | 0,0 | 0,0 | 0,0 | 0,0 | 350,0 | Erneuerung Heizung Schulgebäude - 350,0 T€ |
+| 21913-521102 gesamt | 0,0 | 0,0 | 0,0 | 0,0 | 350,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 90, Vorbericht)_
+
+
+| Schule am Südpark FS (L) Merseburg |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 22111-521100 | 13,7 | 13,7 | 13,7 | 13,7 | 13,7 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Außenjalousie Fachkabinette (Chemie, Technik, Kunst) |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | stat. Begutachtung Kellerdeckenbereiche |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Parkett Sporthalle |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten und Fußbodenerneuerung Klassenräume |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 25,0 | Akustikdecken Klassenräume (Planung 2025 / Ausführung 2026) - 100,0 T€ |
+|  | 0,0 | 0,0 | 0,0 | 8,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage / Bliltzschutzprüfung |
+|  | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 | Technikraum erweitern |
+| 22111-521100 gesamt | 23,7 | 38,7 | 43,7 | 22,2 | 38,7 |  |
+| 22111-521101 | 4,5 | 10,1 | 10,1 | 10,1 | 10,1 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 22111-521102 |  |  |  |  |  |  |
+|  |  |  |  |  |  | Sanierung Sporthalle - 800,0 T€ |
+| 22111-521102.01.0348 | 0,0 | 0,0 | 0,0 | 0,0 | 80,0 | 2026 = 260,0 T€ / 2027 = 250,0 T€ / 2028 = 250,0 T€) |
+| Anne-Frank-Schule Gutenberg |  |  |  |  |  |  |
+| 22114-521100 | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 10,0 | Brandschutzertüchtigung |
+|  | 60,0 | 0,0 | 0,0 | 0,0 | 0,0 | Einbau Si-Beleuchtung inkl. Mängelbeseitigung E-Verteiler |
+|  | 0,0 | 0,0 | 0,0 | 10,5 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 22114-521100 gesamt | 90,0 | 20,0 | 20,0 | 30,5 | 30,0 |  |
+| 22114-521101 | 0,0 | 3,1 | 3,1 | 3,1 | 3,1 | Wartung baulicher Anlagen (Preisanpassungen) |
+| FS "Heinrich Kielhorn" Großkayna |  |  |  |  |  |  |
+| 22116-521100 | 12,6 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE |
+|  | 0,0 | 0,3 | 0,0 | 4,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  | 0,0 | 0,0 | 0,6 | 0,0 | 0,6 | TüV Personenaufzug (alle 2 Jahre) |
+|  | 0,0 | 0,0 | 0,0 | 20,0 | 0,0 | Beschichtung Dachgaube und Fluchttreppe |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten Klassenräume |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Malerbeiten Flure / Treppenhaus |
+| Merseburg | 12,6 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE (Umbau Standort L-Mücheln) |
+| 22116-521100 | 0,0 | 4,0 | 0,8 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| Mücheln | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 22116-521100 | 3,5 | 7,0 | 7,0 | 7,0 | 7,0 | Prüfung der ortsfesten elektrischen Anlage (jrl.) |
+|  | 0,0 | 0,0 | 0,0 | 0,4 | 0,0 | Blitzschutzprüfung |
+| 22116-521100 gesamt | 43,7 | 51,5 | 48,6 | 71,6 | 47,8 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 91, Vorbericht)_
+
+
+| 22116-521101 | 7,7 | 8,2 | 8,2 | 8,2 | 8,2 | Wartung baulicher Anlagen - G-Großkayna |
+|---|---|---|---|---|---|---|
+|  | 7,6 | 8,1 | 8,1 | 8,1 | 8,1 | Wartung baul. Anl. - G-MER + Wartung Rasenfläche |
+|  | 3,2 | 2,5 | 2,5 | 2,5 | 2,5 | Wartung baulicher Anlagen - Mücheln |
+| 22116-521101 | 18,5 | 18,8 | 18,8 | 18,8 | 18,8 |  |
+| 22116-521102 - AST Mücheln |  |  |  |  |  |  |
+| 22116-521102-01.0350 | 0,0 | 854,0 | 0,0 | 0,0 | 0,0 | Herrichten u. Erschließen Container (6 Container inkl. Pflege) |
+| 22116-521102 gesamt | 0,0 | 854,0 | 0,0 | 0,0 | 0,0 |  |
+| Regenbogenschule Landsberg |  |  |  |  |  |  |
+| 22117-521100 | 16,7 | 16,7 | 16,7 | 16,7 | 16,7 | Allg. WE inklusive Therapiebad (5,0 T€) |
+|  | 3,5 | 0,0 | 0,0 | 0,0 | 0,0 | Wechsel Aktivkohle Ozonfilter |
+|  | 2,5 | 0,0 | 0,0 | 0,0 | 0,0 | Akkutausch Si.-Beleuchtung |
+|  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Orientierungssystem für Raumtüren, Flure, Treppenräume und Eingänge |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 5,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 22117-521100 gesamt | 27,7 | 22,7 | 16,7 | 16,7 | 16,7 |  |
+| 22117-521101 | 11,5 | 14,8 | 14,8 | 14,8 | 14,8 | Wartung baulicher Anlagen (zus. Wartungen Mensa Küche + Preisanpassungen) |
+| 22117-521102 |  |  |  |  |  |  |
+| 22117-521102-01.0151 | 0,0 | 0,0 | 0,0 | 180,0 | 0,0 | Erneuerung Fußgängerrampe (Haupteingang) |
+| 22117-521102-01.0251 | 70,0 | 0,0 | 0,0 | 0,0 | 0,0 | Schallschutzgutachten- |
+| 22117-521102-01.0351 | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | Fußgängerrampe am Therapiebadnotausgang |
+| 22117-521102-01.0651 | 0,0 | 0,0 | 20,0 | 100,0 | 0,0 | Fliesenerneuerung Becken |
+| 22117-521102-01.0751 |  | 0,0 | 0,0 | 0,0 | 200,0 | Austausch/Sanierung Filteranlage Therapiebad |
+| 22117-521102 gesamt | 70,0 | 25,0 | 20,0 | 280,0 | 200,0 |  |
+| BBS II Landkreis Saalekreis Leuna |  |  |  |  |  |  |
+| 23111-521100 | 46,6 | 46,6 | 46,6 | 46,6 | 46,6 | Allg. WE, Fenster |
+|  | 0,0 | 0,0 | 0,5 | 0,5 | 0,0 | Blitzschutzprüfung Altbau + Neubau |
+|  | 0,0 | 0,0 | 28,0 | 10,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 92, Vorbericht)_
+
+
+| BBS "Carl Wentzel" Halle | 12,3 | 12,3 | 12,3 | 12,3 | 12,3 | Allg. WE |
+|---|---|---|---|---|---|---|
+| 23111-521100 | 0,0 | 0,0 | 0,0 | 14,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 1,0 | 0,0 | 0,0 | 0,0 | 1,2 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten Klassenräume / Flure |
+|  | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | Erneuerung Blindfenster |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Beleuchtung Flur |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Rückbau Chemietische R1-01-N |
+|  | 0,0 | 0,0 | 40,0 | 0,0 | 0,0 | Erneuerung Fußboden Klassenräume |
+| 23111-521100 gesamt | 59,9 | 73,9 | 127,4 | 113,9 | 60,1 |  |
+| BBS Wartungen | 19,5 | 18,6 | 18,6 | 18,6 | 18,6 | Wartung baulicher Anlagen BBS Leuna |
+| 23111-521101 | 16,5 | 15,5 | 15,5 | 15,5 | 15,5 | Wartung baulicher Anlagen BBS Halle |
+| 23111-521101 gesamt | 38,6 | 34,1 | 34,1 | 34,1 | 34,1 |  |
+| 23111-521102 BBS Leuna |  |  |  |  |  |  |
+| 23111-521102-01.0152 | 0,0 | 0,0 | 0,0 | 0,0 | 425,0 | Sanierung Altbau ( Fenster und Raffstore Innenhofseite ) - 825,0 T€ |
+| 23111-521102-01.0252 | 0,0 | 0,0 | 0,0 | 0,0 | 90,0 | Fassadensanierung - 450,0 T€ |
+| 23111-521102-01.0352 | 90,0 | 370,0 | 0,0 | 0,0 | 0,0 | Sanierung Klassenräume inkl. Fenster - 460,0 T€ |
+| 23111-521102 gesamt | 90,0 | 370,0 | 0,0 | 0,0 | 515,0 |  |
+| Zentrale schulbezogene Leistungen |  |  |  |  |  |  |
+| 24321-521100 | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. WE Amt für Bildung, Kultur und Sport, Budget 4 |
+| Musikschule Merseburg |  |  |  |  |  |  |
+| 26311-521100 | 4,0 | 4,0 | 4,0 | 4,0 | 4,0 | Allg. WE |
+|  | 0,0 | 0,0 | 4,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 26311-521100 gesamt | 4,0 | 4,0 | 8,5 | 4,0 | 4,0 |  |
+| 26311-521101 | 0,8 | 0,8 | 0,8 | 0,8 | 0,8 | Wartung baulicher Anlagen |
+| Musikschule Querfurt |  |  |  |  |  |  |
+| 26312-521100 | 10,5 | 10,5 | 10,5 | 10,5 | 10,5 | Allg. WE |
+|  | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umbau Tür Behinderteneingang Südseite |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Schallschutztüren kleiner Saal + Tonstudio |
+|  | 0,0 | 0,7 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 6,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 26312-521100 gesamt | 18,5 | 11,2 | 16,5 | 10,5 | 10,5 |  |
+| 26312-521101 | 19,1 | 9,5 | 9,5 | 9,5 | 9,5 | Wartung baulicher Anlagen + Aufzugsprüfung |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 93, Vorbericht)_
+
+
+| Schülerwohnheim Leuna |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 36711-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ehemaliges Büro Frau Findling - Umbau zum Freizeitraum |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Bodenbelags-, Maler- Fliesenarbeiten in 3 WE |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Bodenbelags-, Maler- Fliesenarbeiten in 3 WE |
+|  | 0,0 | 3,5 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 36711-521100 gesamt | 30,0 | 23,5 | 10,0 | 10,0 | 10,0 |  |
+| 37611-521101 | 3,5 | 4,7 | 4,7 | 4,7 | 4,7 | Wartung baulicher Anlagen (neues Dach + Preisanpassungen) |
+| Merseburger Rischmühlenhalle |  |  |  |  |  |  |
+| 42411-521100 | 15,0 | 18,0 | 18,0 | 18,0 | 18,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 6,4 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42411-521100 gesamt | 15,0 | 18,0 | 18,0 | 24,4 | 18,0 |  |
+| 42411-521101 | 12,5 | 16,3 | 16,3 | 16,3 | 16,3 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Mehrzweckhalle Querfurt |  |  |  |  |  |  |
+| 42412-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 3,5 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42412-521100 gesamt | 12,0 | 12,0 | 12,0 | 15,5 | 12,0 |  |
+| 42412-521101 | 3,5 | 4,5 | 4,5 | 4,5 | 4,5 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 42412-521102-01.0257 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Flachdach schadhafte Bitumenbahn (670 m²) |
+| Turnhalle Dürerstraße Merseburg |  |  |  |  |  |  |
+| 42413-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,0 | 0,5 | 4,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42413-521100 gesamt | 10,0 | 10,5 | 14,0 | 10,0 | 10,0 |  |
+| 42413-521101 | 3,9 | 4,3 | 4,3 | 4,3 | 4,3 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Mehrzweckhalle Wettin |  |  |  |  |  |  |
+| 42414-521100 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  |  |  |  |  |  | Prüfung Brandschutzkonzept zur Nutzung und eventuelle |
+| 2020: 30 T€ | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umbauten in 2020 - eventuell kann man da auch die |
+|  |  |  |  |  |  | Nutzungsverbesserung prüfen |
+|  | 0,5 | 0,0 | 2,0 | 0,0 | 0,5 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42414-521100 gesamt | 74,7 | 24,2 | 26,2 | 24,2 | 24,7 |  |
+| 42414-521101 | 5,8 | 8,1 | 8,1 | 8,1 | 8,1 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 42414-521102 |  |  |  |  |  |  |
+| 42414-521102-01.0159 | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Belagsarbeiten |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 94, Vorbericht)_
+
+
+| Mehrzweckhalle Landsberg |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 42415-521100 | 22,5 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  | 60,0 | 0,0 | 0,0 | 0,0 | 0,0 | Schallschutzgutachten/Planung/Ausführung Schallschutz |
+|  | 3,5 | 0,0 | 0,0 | 0,0 | 0,0 | Orientierungssystem für Raumtüren, Flure, Treppenräume und Eingänge |
+|  | 45,0 | 0,0 | 0,0 | 0,0 | 0,0 | Kunststoffabdichtung des Fußpunktes an 5 Scheddächern |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 3,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 42415-521100 gesamt | 131,0 | 23,5 | 20,0 | 20,0 | 20,0 |  |
+| 42415-521101 | 1,5 | 12,6 | 12,6 | 12,6 | 12,6 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Zweifeldsporthalle Bad Dürrenberg |  |  |  |  |  |  |
+| 42416-521100 | 19,0 | 18,0 | 18,0 | 18,0 | 18,0 | Allg. WE |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Rauchmelder |
+|  | 0,0 | 0,0 | 0,0 | 0,4 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 3,0 | 0,0 | 0,0 | 3,0 | Inspektion RWA, RLT u. BMA (alle 3 Jahre) |
+|  | 0,0 | 0,0 | 0,0 | 4,2 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 42416-521100 gesamt | 19,0 | 26,0 | 18,0 | 22,6 | 21,0 |  |
+| 42416-521101 | 6,5 | 16,0 | 16,0 | 16,0 | 16,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Summe 521100 | 1.367,0 | 1.231,7 | 1.106,0 | 1.189,5 | 941,6 | Allgemeine Werterhaltung |
+| Summe 521101 | 368,3 | 428,5 | 433,5 | 433,5 | 433,5 | Wartung baulicher Anlagen + EMA (19,9 T€) |
+| Summe 521102 | 643,5 | 1.897,5 | 260,0 | 705,0 | 2.695,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Ausgaben Schulen | 2.378,8 | 3.557,7 | 1.799,5 | 2.328,0 | 4.070,1 |  |
+| Straßenangelegenheiten |  |  |  |  |  | ab 2022 Umsetzung in 11171 -09 |
+| 12251-521101 | 2,9 | 0,0 | 0,0 | 0,0 | 0,0 | Wartung Einbruchmelde- und Brandmeldeanlagen |
+| Kfz-Angelegenheiten |  |  |  |  |  | ab 2022 Umsetzung in 11171 -09 |
+| 12261-521101 | 13,5 | 0,0 | 0,0 | 0,0 | 0,0 | Wartung Einbruchmelde- und Brandmeldeanlagen |
+| Summe 521100 | 1.874,2 | 1.723,7 | 1.578,7 | 1.545,7 | 1.291,5 | Allgemeine Werterhaltung |
+| Summe 521101 | 504,7 | 576,2 | 581,2 | 581,2 | 581,2 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Summe 521102 | 1.069,5 | 2.456,5 | 1.186,0 | 1.445,0 | 4.090,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Werterhaltung gesamt | 3.448,4 | 4.756,4 | 3.345,9 | 3.571,9 | 5.962,7 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 95, Vorbericht)_
+
+
+| E r h a l | t u n g s a u f w a n d | 2021-2025 - Tiefbau (in TEUR) |  |  |  |  | Anlage 1 |
+|---|---|---|---|---|---|---|---|
+| Projekt | Objekt | Erläuterungen / Begründung | 2021 | 2022 | 2023 | 2024 | 2025 |
+| 02. | Kreisstraßen | Markierung, VU, Ölschäden, Havarien Wartung Stationierung Zustandserfassg (4-jährl) ab 2023 50.0 Zustandsauswertg alle 4 Jahre ab 2024 50.0 | 125.000,00 | 140.000,00 | 155.000,00 | 180.000,00 | 175.000,00 |
+| 02. | Kreisstraßen | Entwicklungs- und Unterhaltspflege Straßenbegleitgrün | 0,00 | 39.200,00 | 42.000,00 | 33.800,00 | 14.000,00 |
+| 02.0000 | Unterhaltung unbewegl. Vermögen | Leistungsvertrag Straßenmeisterei | 2.450.000,00 | 2.450.000,00 | 2.450.000,00 | 2.450.000,00 | 2.450.000,00 |
+| 02.0001 | K 2061 | 2020/21: Ostrau L 144 bis LK-Grenze Asphalteinbau | 280.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 02.0013 | K 2116 | 2024/2025: L 157-Johannashall FS Erneuerung Fahrbahndecke | 15.000,00 | 0,00 | 0,00 | 0,00 | 250.000,00 |
+| 02.0016 | K 2119 | Wartung Pumpwerk | 600,00 | 600,00 | 600,00 | 600,00 | 600,00 |
+| 02.0017 | K 2120 | 2025-2026: FS + Rothenburg DSK | 0,00 | 0,00 | 0,00 | 0,00 | 40.000,00 |
+| 02.0019 | K 2122 | 2025-2026: Dobis | 0,00 | 0,00 | 0,00 | 0,00 | 120.000,00 |
+| 02.0021 | K 2124 | 2023/24: FS Besenstedt - Schwittersdorf Asphalthocheinbau | 0,00 | 0,00 | 25.000,00 | 250.000,00 | 0,00 |
+| 02.0023 | K 2126 | Unterhaltung RW-Kanal Krosigk (RAP 2018) 2024/25 Kaltenmark-Krosigk Decke als 6. BA | 700,00 | 700,00 | 700,00 | 700,00 | 700,00 |
+| 02.0027 | K 2128 | Unterhaltung RW-Kanal Schochwitz 1. BA (RAP 2020) 2023 Unterhaltungsanteil RW-Kanal 2. BA nur Ergebnisbedarf, Finanzbedarf höher | 0,00 | 0,00 | 20.000,00 | 2.000,00 | 2.000,00 |
+| 02.0032 | K 2133 | 2021/22 Drobitz-Kütten Asphalt | 580.000,00 | 5.000,00 | 0,00 | 0,00 | 0,00 |
+| 02.0033 | K 2134 | 2023/24: K 2135-Oppin Decke, tlw. BS | 0,00 | 0,00 | 45.000,00 | 600.000,00 | 0,00 |
+| 02.0038 | K 2139 | 2025-2026: FS Reinsdorf-Landsberg Decke | 0,00 | 0,00 | 0,00 | 0,00 | 50.000,00 |
+| 02.0050 | K 2151 | Wartung FGÜ Hohenweiden | 4.000,00 | 300,00 | 300,00 | 300,00 | 300,00 |
+| 02.0051 | K 2156 | 2020: 1. TA FS zwischen L 163 u. K 2157 2022: 2. TA FS Höhe BW BAB 38 u. K 2157 - Deckschicht, Hocheinbau | 0,00 | 650.000,00 | 0,00 | 0,00 | 0,00 |
+| 02.0057 | K 2163 | 2025/2026: Albersroda - B 180 Decke | 0,00 | 0,00 | 0,00 | 0,00 | 30.000,00 |
+| 02.0060 | K 2167 | Wartung FGÜ Roßbach | 300,00 | 300,00 | 300,00 | 300,00 | 300,00 |
+
+- Anlage 1 – Erhaltungsaufwand 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 96, Vorbericht)_
+
+
+| 02.0064 | K 2174 | 2023 FS L 182 - B 91 Decke 2024 FS B 91 - L 181 DSK | 12.000,00 | 0,00 | 595.500,00 | 106.900,00 | 5.500,00 |
+|---|---|---|---|---|---|---|---|
+| 02.0066 | K 2176 | Wartung FGÜs Leuna | 1.700,00 | 1.700,00 | 1.700,00 | 1.700,00 | 1.700,00 |
+| 02.0072 | K 2182 | 2021/22 OD Goddula-Oebles-Schl. Decke | 610.000,00 | 5.000,00 | 0,00 | 0,00 | 0,00 |
+| 02.0076 | K 2266 | 2021: L 172 - OE Obhausen iVm Radweg 2022: Planung 2024: OA Nemsdorf-Göhrendorf - L 172 2025: Obhausen - L 176 | 130.000,00 | 15.000,00 | 0,00 | 465.000,00 | 410.000,00 |
+| 02.0077 | K 2267 | Wartung FGÜ Obhausen | 10.000,00 | 2.400,00 | 2.400,00 | 2.400,00 | 2.400,00 |
+| 02.0079 | K 2269 | 2022/23: FS Farnstädt - Alberstedt Decke Ausschreibung Bauausführung in 2022 HH-Vermerk: Ausschreibung Bauausführung in 2022 im Gesamtumfang in Höhe von 330,0 T€ 2025/2026: FS Alberstedt - LK MSH Ausschreibung iV mit Invest | 0,00 | 30.000,00 | 300.000,00 | 0,00 | 30.000,00 |
+| 02.0081 | K 2271 | Unterhaltung RW-Kanal Gatterstädt (RAP 2019) | 900,00 | 900,00 | 900,00 | 900,00 | 900,00 |
+| 02.0088 | K 2680 | Wartung FGÜ | 7.000,00 | 700,00 | 700,00 | 700,00 | 700,00 |
+| 03. | Brücken |  | 10.000,00 | 10.000,00 | 5.000,00 | 0,00 | 0,00 |
+| 03.0021 | K 2174 BW 005 über Schienenweg OD Frankleben | 2022/23 Sanierung 2. BA | 13.000,00 | 20.000,00 | 340.000,00 | 0,00 | 0,00 |
+| 03.0028 | K 2134 BW 010 über die Reide OD Oppin | Rep. 2022 | 0,00 | 50.000,00 | 0,00 | 0,00 | 0,00 |
+| 03.0043 | über den Mühlgraben bei Hohenweiden | 2019: Sanierung 2021: Fertigstellung Sanierungskonzept | 30.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+|  |  | 522100 Summe | 4.280.200,00 | 3.421.800,00 | 3.985.100,00 | 4.095.300,00 | 3.584.100,00 |
+
+- Anlage 2 – Investitionsprogramm 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 97, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2021 | 2022 | 2023 | 2024 | 2025 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Erwerb Grund und Boden/Gebäude und | Aufbauten |  |  |  |  |  |
+| Immobilienbewirtschaftung |  |  |  |  |  |  |
+| 11171-Q031100-01.0000 | 10,0 | 10,0 | 0,0 | 0,0 | 0,0 | Erwerb verschiedener Grundstücke |
+| SK "An der Doppelkapelle"Landsberg | 60,0 | 0,0 | 0,0 | 0,0 | 0,0 | Abriss Garage |
+| 21622-Q032100-01.0137 | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Errichtung Fertigteilgarage |
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |
+| 21625-Q032100-01.0140 | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Errichtung Fertigteilgarage |
+| Burganlage Querfurt |  |  |  |  |  |  |
+|  |  |  |  |  |  | Erwerb Immobilie Streichwehr, Reduzierung |
+| 25212.Q032100.01.0023 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Rückkaufkosten lt. Verkehrswertgutachten |
+| 031100/032100 gesamt | 100,0 | 10,0 | 0,0 | 0,0 | 0,0 |  |
+| Hochbaumaßnahmen |  |  |  |  |  |  |
+| FTZ Blösien |  |  |  |  |  | Modernisierung und Anpassung FTZ |
+| 11171-Q096100-01.0219 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 3. BA Neubau Halle B |
+| VG Fritz-Haber-Straße 7a |  |  |  |  |  |  |
+| 11171-Q096100-01.0227 | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 | Restleistung Akustik |
+| 11171-Q096100-01.0327 | 0,0 | 200,0 | 0,0 | 0,0 | 0,0 | Sanierung Kelleraußenwände / Archivräume |
+| 11171-Q096100-01.0427 | 140,0 | 60,0 | 0,0 | 0,0 | 0,0 | Sanierung Kellergeschoss, Mehrkosten infolge Bausubstanz |
+| 11171-Q096100-01.0527 | 0,0 | 25,0 | 0,0 | 70,0 | 465,0 | Herstellung Außenanlage |
+| SK "A. Holst" Mücheln |  |  |  |  |  |  |
+| 21612-Q096100-01.0229 | 40,0 | 0,0 | 0,0 | 0,0 | 0,0 | Überdachung Haupteingang 25 T€, Garage 15 T€ |
+| SK "Prof. Otto Schmeil" Gröbers |  |  |  |  |  |  |
+| 21621-Q096100-01.0036 | 0,0 | 1,2 | 0,0 | 0,0 | 0,0 | Restleistungen LPH 9 - Honorar HLS |
+| SK "An der Weinstraße" Höhnstedt |  | VE 600,0 |  |  |  |  |
+| 21624-Q096100-01.0139 | 2.483,5 | 683,0 | 600,0 | 0,0 | 0,0 | Komplexsanierung Schulgebäude, Außenanlage, |
+| 21624-Q234100-01.0139 | 2.075,3 | 570,7 | 451,8 | 0,0 | 0,0 | FM nach RL Schulinfrastruktur (4.672,8 T€) |
+| Zuschuss | 408,2 | 112,3 | 148,2 | 0,0 | 0,0 |  |
+
+- Anlage 2 – Investitionsprogramm 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 98, Vorbericht)_
+
+
+| Turnhalle Höhnstedt |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | Sanierung Turnhalle (einschl. Mittel aus 2017 - insges. |
+| 21624-Q096100-01.0162 | 90,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1.100,0 T€), Mehrkosten infolge Vergabe und |
+|  |  |  |  |  |  | Abarbeitung |
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  | Restleistung Honorar LPH 9 Erneuerung |
+| 21625-Q096100-01.0040 | 2,7 | 0,0 | 0,0 | 0,0 | 0,0 | Außenanlagen |
+| 21625-Q096100-01.0540 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Neubau Sporthalle |
+| Domgymnasium Merseburg |  |  |  |  |  |  |
+| 21712.Q096100.01.0542 | 0,0 | 20,0 | 0,0 | 0,0 | 0,0 | H2 - Schaffung Mehrzweckräume |
+| Gymnasium Querfurt |  |  |  |  |  |  |
+|  |  |  |  |  |  | Komplettsanierung Fenster/Verschattung/ |
+| 21713-Q096100-01.0143 | 1.295,0 | 0,0 | 0,0 | 0,0 | 0,0 | Fassade-Wärmeverbundsystem Haus 1 |
+| 21713.Q234100.01.0143 | 1.071,0 | 0,0 | 0,0 | 0,0 | 0,0 | FM nach RL Schulinfrastruktur (1.071,0 T€) |
+| Zuschuss | 224,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 21713-Q096100-01.0243 |  |  |  |  |  |  |
+|  | 396,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Sekundärsystem Heizung Haus 1 |
+| Burg-Gymnasium Wettin |  | VE 850,0 |  |  |  | 2015 - 2022 |
+|  | 2.640,0 | 1.979,0 | 1.100,0 | 0,0 | 0,0 | Ausbau Burg-Gymnasium Wettin 1. BA Mittelburg |
+| 21714-Q096100-01.0144 | 10,0 | 10,0 | 10,0 | 31,0 | 0,0 | Fortführung Bauantrag Unter- /Mittelburg |
+| 21714-Q096100-01.0944 | 0,0 | 0,0 | 50,0 | 550,0 | 600,0 | Kunsttrakt Planung 2023 / Ausführung 2024-2025 |
+| 21714-Q096100-01.0644 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Herstellung Parkplatzgrundstück |
+| SekS "Borlach" Bad Dürrenberg |  |  |  |  |  |  |
+| 21911.Q096100-01.0246 | 1.160,0 | 336,5 | 0,0 | 0,0 | 0,0 | Neubau / Errichtung 8 Klassenzimmer und Sanitäranlage in Massivbauweise |
+| 21911.Q096100-01.0046 | 0,0 | 3,0 | 3,8 | 0,0 | 0,0 | LPH 9 - Umbau/Sanierung Gemeinschaftsschule |
+| SK "Bertolt Brecht" Zöschen |  |  |  |  |  |  |
+| 21913-Q096100-01.0631 | 300,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1. BA - Schulbushaltestelle; |
+| 21913-Q234100-01.0631 | 300,0 | 0,0 | 0,0 | 0,0 | 0,0 | 100 %ige Förderung ÖPNV |
+| Zuschuss | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 21913-Q096100-01.0331 | 0,0 | 682,5 | 0,0 | 0,0 | 0,0 | 2. BA - Außensportanlage |
+| 21913-Q096100-01.0131 | 0,0 | 0,0 | 45,0 | 668,5 | 0,0 | 3. BA - Trockenlegung Kellergeschoss, Maßnahme verschoben in 2023/24 |
+| 21913-Q096100-01.0231 | 0,0 | 0,0 | 0,0 | 0,0 | 87,5 | 4. BA - Freianlagen / Parkplätze, Maßnahme verschoben in 2025 |
+
+- Anlage 2 – Investitionsprogramm 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 99, Vorbericht)_
+
+
+| FS "Heinrich Kielhorn" Großkayna |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 22116-Q096100-01.0450 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Planung und Realisierung Personenaufzug |
+| AST Merseburg |  | VE 876,0 | (519,0) | (186,0) | (171,0) |  |
+| 22116-Q096100-01.0150 | 564,0 | 0,0 | 564,0 | 1.070,0 | 1.800,0 | Planung/Ersatzneubau AST Merseburg |
+| Zentrale schulbezogene Leistungen |  |  |  |  |  |  |
+| 24321-Q096100.06.0049 | 0,0 | 1.490,0 | 1.490,0 | 1.457,1 | 0,0 | Digitalpakt Schulen |
+| Zuweisungen des Landes 24321-Q234100-06.0049 | 0,0 | 1.341,0 | 1.341,0 | 1.311,3 | 0,0 | 90% der förderfähigen Gesamtausgaben |
+| Zuschuss | 0,0 | 149,0 | 149,0 | 145,8 | 0,0 |  |
+| Burg Querfurt |  |  |  |  |  |  |
+| Städtebaulicher Denkmalschutz |  |  |  |  |  |  |
+| 25212-Q096104-01.0123 | 1.001,8 | 930,6 | 0,0 | 0,0 | 0,0 | Sanierung Wege und Plätze 2. BA incl. Ver-/Entsorgungsleitungen |
+| Zuweisungen an Stadt Querfurt 25212-Q231201-01.0123 | 170,3 | 158,1 | 0,0 | 0,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| Zuweisungen von Stadt Querfurt 25212-Q234200-01.0123 | 851,5 | 788,6 | 0,0 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| Zuschuss | 320,6 | 300,1 | 0,0 | 0,0 | 0,0 |  |
+| Schülerwohnheim Leuna |  |  |  |  |  |  |
+| 36711-Q096100-01.0154 | 455,0 | 0,0 | 0,0 | 0,0 | 0,0 | Fassade / Gerüst- und Dacherneuerung |
+| 36711-Q096100-01.0354 | 0,0 | 240,0 | 0,0 | 0,0 | 0,0 | Heizung |
+| 36711-Q096100-01.0454 | 0,0 | 0,0 | 150,0 | 0,0 | 0,0 | Bodenbelag |
+| Mehrzweckhalle Landsberg |  |  |  |  |  |  |
+| 42415-Q096100-01.0260 | 0,0 | 0,0 | 30,0 | 80,0 | 0,0 | Erneuerung Hallenbeleuchtung |
+| 42415-Q096100-01.0360 | 0,0 | 0,0 | 40,0 | 160,0 | 0,0 | Erneuerung Sporthallenboden |
+| Zuweisungen vom Land 42415-Q234100-01.0260/360 | 0,0 | 0,0 | 35,0 | 120,0 | 0,0 | Anteil Sportstättenförderung 50% |
+| Zuschuss | 0,0 | 0,0 | 35,0 | 120,0 | 0,0 |  |
+| Gesamtausgaben Hochbau | 10.748,3 | 6.710,8 | 4.082,8 | 4.086,6 | 2.952,5 |  |
+| Gesamteinnahmen Hochbau | 4.297,8 | 2.542,2 | 1.827,8 | 1.431,3 | 0,0 |  |
+| Zuschuss Hochbau | 6.450,5 | 4.168,6 | 2.255,0 | 2.655,3 | 2.952,5 |  |
+| VE |  | 2.326,0 |  |  |  |  |
+
+- Anlage 2 – Investitionsprogramm 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 100, Vorbericht)_
+
+
+| I n v e s t i t i o | n s p r o g r a m m 2021 - 2025 Tiefbau (in TEUR) |  |  |  |  |  | Anlage 2 |
+|---|---|---|---|---|---|---|---|
+| Produkt/SK | Projekt | 2021 | 2022 | 2023 | 2024 | 2025 | Maßnahmen |
+| 54211.041100 | Grund und Boden des Infrastrukturvermögens | 39,0 | 36,0 | 32,0 | 40,0 | 45,0 | Grunderwerb |
+| 54211.096200 | K 2121 - L 144 - Löbejün - L 135 |  | VE 161,0 |  |  |  |  |
+| 02.0018 |  | 42,4 | 93,1 | 974,5 | 1.210,0 | 0,0 | 2021-2023: 3. BA FS ab OD in Richtung A 14 |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2022-2025: 4. BA FS ab OD in Richtung A 14 |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 42,4 | 93,1 | 974,5 | 1.210,0 | 0,0 |  |
+| 54211.014100 | K 2124 -Immaterielles Vermögen |  |  |  |  |  |  |
+| 02.0021 |  | 0,0 | 0,0 | 0,0 | 0,0 | 250,0 | 2025: Abr. RW-Kanal Beesenstedt, BM des WAZV Saalkreis |
+| 54211.096200 | K 2126 - L 145 - Kaltenmark - Krosigk - L 147 |  | VE 200,0 | (85,0) | (115,0) |  |  |
+| 02.0023 | Merbitz | 170,0 | 309,0 | 85,0 | 898,0 | 0,0 | 2018-2022: 3. BA FS Krosigk-N. H. vNK 4337027 nNK 4337/028/ 1.630 - 2.440 |
+| 014100 02.0023 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2023-2026: 4. BA OD Kaltenmark vNK 4337027 nNK 4337/028/ 0.000 - 0.400 |
+| 54211.096200 02.0027 | K 2128 - L 156 Schochwitz OT Krimpe FS - L159 | 1.787,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2021-2022: 2. BA BW 020 bis L 159 km 1,422 bis 2,582 |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 574,0 | 0,0 | 120,0 | 2023: RW-Kanal i.V.m. 2. BA Schochwitz (BM |
+| 02.0027 | Zuwendungen vom Land | 820,1 | 0,0 | 0,0 | 0,0 | 0,0 | des WAZV Saalkreis ) |
+|  | Anteil Gemeinden/Gemeindeverbänden | 379,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 587,9 | 0,0 | 574,0 | 0,0 | 120,0 |  |
+| 54211.014100 | K 2133 -Immaterielles Vermögen |  |  |  |  |  |  |
+| 02.0032 |  | 0,0 | 200,0 | 0,0 | 0,0 | 0,0 | 2022: Abr. RW-Kanal Drobitz, BM des WAZV Saalkreis |
+| 54211.096200 02.0033 | K 2134 - K 2135 Oppin - über BAB 14 - Gutenberg - Sennewitz - L 145 | 0,0 | 0,0 | 0,0 | 200,0 | 300,0 | 2023-2026: 1. BA OD Oppin+ FS ab L141 bis OD Gutenberg km 0,004 bis 4,004 |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 100,0 | 0,0 | 2024: Abr. RW-Kanal Gutenberg, BM des WAZV Saalkreis |
+| 54211.096200 02.0036 | K 2137 -L 143 Landsberg - Gütz - B 100 - Wölls - Petersdorf - Spickendorf | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 350,0 | 0,0 | 0,0 | 2023: Abr. MW-Kanalausbau Gütz, BM des WAZV Saalkreis |
+| 54211.096200 02.0038 | K 2139 - L167 Dieskau OT Zwintschöna -Klein- kugel-Naundorf-BAB14-L165-Klepzig-L168 | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2021: Ersatzneubau DL zw.Reußen+Klepzig |
+| 014100 02.0038 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 100,0 | 0,0 | 2024: Abr. MW-Kanalausbau Reinsdorf, BM des WAZV Saalkreis |
+|  | Zuschuss | 50,0 | 0,0 | 0,0 | 100,0 | 0,0 |  |
+| 54211.014100 | K 2140 -Immaterielles Vermögen |  |  |  |  |  |  |
+| 02.0039 |  | 0,0 | 0,0 | 0,0 | 180,0 | 0,0 | 2024: Abr. RW-Kanal Gollma, BM des WAZV Saalkreis |
+
+- Anlage 2 – Investitionsprogramm 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 101, Vorbericht)_
+
+
+| 54211.096200 | K 2142 - K 2142 - K 2140 Sietzsch OT Lohnsdorf - |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| 02.0041 | Emsdorf - Bageritz - L165 - LK-Grenze Land |  |  |  |  |  |  |
+|  | Sachsen | 8,0 | 0,0 | 55,0 | 0,0 | 0,0 | 2021-2023 Ersatzneubau DL bei Bageritz |
+|  |  |  | VE 1.100,0 |  |  |  |  |
+| 54211.096200 02.0043 | K 2144 - L 168 Gröbers OT Osmünde - Naundorf - Dölbau - LK-Grenze Stadt Halle | 0,0 | 41,0 | 1.103,0 | 0,0 | 0,0 | 2022-2023: 2. BA OD Naundorf vNK 4538017 nNK 4538/026/0,293-0,750 |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 146,0 | 0,0 | 2024: Abr. RW-Kanal Kabelsketal i. V. m. Ausbau |
+| 02.0043 | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 146,5 | 0,0 | 0,0 | 2. BA Naundorf |
+|  | Zuschuss | 0,0 | 41,0 | 956,5 | 146,0 | 0,0 |  |
+| 54211.096200 | K 2165 - B 176 Almsdorf - Gröst - Branderoda |  |  |  |  |  |  |
+| 02.0059 | - L163 Mücheln | 0,0 | 0,0 | 0,0 | 0,0 | 100,0 | 2025: Planung Ausbau OD Mücheln |
+| 54211.096200 | K 2268 - LK-Grenze MSH - L176 Schraplau |  |  |  |  |  |  |
+| 02.0078 |  | 304,0 | 562,0 | 0,0 | 0,0 | 0,0 | 2020-2022: Planung und Ausbau OD Schraplau |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | nNK 4535/008/0,418-0,710 i.V.m. der Stützmauer |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 80,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 304,0 | 482,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200 02.0079 | K 2269 - B180(OD Farnstädt)- Alberstedt - LK- Grenze MSH (Richtung Röblingen am See) | 93,0 | 105,0 | 721,5 | 755,0 | 944,0 | 2021-2022: Planung 1. + 2. BA OD Alberstedt |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2023-2024: Ausbau OD Alberstedt - 1. BA |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 230,0 | 246,0 | 306,0 | 2025: Ausbau OD Alberstedt - 2. BA |
+|  | Zuschuss | 93,0 | 105,0 | 491,5 | 509,0 | 638,0 |  |
+| 54211.014100 | K 2271 - Immaterielles Vermögen |  |  |  |  |  | 2024: Abr. RW-Kanalausbau Gatterstädt, BM |
+| 02.0081 |  | 0,0 | 0,0 | 0,0 | 210,0 | 0,0 | Abwasserbetrieb Querfurt |
+| 54211.014100 | K 2272 - Immaterielles Vermögen |  |  |  |  |  | 2021: RW-Kanalausbau Gatterstädt, BM Abwasserbetrieb |
+| 02.0082 |  | 64,0 | 0,0 | 0,0 | 0,0 | 0,0 | Querfurt |
+| 54211.096200 | K 2268 050 - Stützmauer Schraplau |  |  |  |  |  |  |
+| 03.0025 |  | 410,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2020-2021: Bau einer Stützmauer |
+| 54211.096200 | K 2177 BW 010 - Brücke über die Luppe bei |  | VE 125,0 | (67,0) | (30,0) | (28,0) |  |
+| 03.0030 | Luppenau/Tragarth | 0,0 | 40,0 | 67,0 | 30,0 | 778,0 | 2022-2025: Planung/Ersatzneubau Gehwegbrücke |
+| 54211.096200 | K 2178 BW 010 - Brücke über den Auegraben |  | VE 645,0 |  |  |  |  |
+| 03.0031 | Dölkau | 5,0 | 55,0 | 685,0 | 0,0 | 0,0 | 2021-2023: Planung/Ersatzneubau BW 010 |
+| 54211.096200 | K 2160 010 - Brücke Schwarzeiche Oberwünsch |  |  |  |  |  |  |
+| 03.0047 |  | 0,0 | 0,0 | 80,0 | 15,0 | 65,0 | 2023-2026: Planung/Ersatzneubau BW 010 über die Schwarzeiche Wünsch |
+| 54211.096200 | K 2127 020 - Abwassergraben Zaschwitz |  |  |  |  |  |  |
+| 03.0057 |  | 0,0 | 60,0 | 15,0 | 402,0 | 0,0 | 2022-2024: Planung/Ersatzneubau BW 020 über Abwassergraben in Zaschwitz |
+| 54211.096200 | K 2130 010 - Salzke Zappendorf |  | VE 130,0 | (65,0) | (65,0) |  |  |
+| 03.0059 |  | 60,0 | 55,0 | 65,0 | 1.226,0 | 0,0 | 2021-2024: Planung/Ersatzeubau BW 010 über Salza Zappendorf |
+| 54211.096200 | K 2135 030 - Bach Schwerz |  |  |  |  |  | 2 0 2 4 - 2 0 2 6 P la n u n g |
+| 03.0063 |  | 0,0 | 0,0 | 0,0 | 60,0 | 30,0 | 2027: Ersatzneubau |
+
+- Anlage 2 – Investitionsprogramm 2021 bis 2025 – Hoch- und Tiefbau _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 102, Vorbericht)_
+
+
+| 54211.096200 | K 2135 040 - Flutgraben Schwerz |  |  |  |  |  | 2024-2026 Planung |
+|---|---|---|---|---|---|---|---|
+| 03.0064 |  | 0,0 | 0,0 | 0,0 | 60,0 | 30,0 | 2027: Ersatzneubau |
+| 54211.096200 | K 2139 010 - Bach bei Kleinkugel |  | VE 113,0 | (30,0) |  | (30,0) | 2022-2024: Planung |
+| 03.0065 |  | 0,0 | 65,0 | 30,0 | 0,0 | 30,0 | 2026: Ersatzneubau |
+| 54211.096200 | K 2172 010 - Brücke über den Augraben bei |  |  |  |  |  | 2018-2020: Planung |
+| 03.0073 | Kötschlitz | 0,0 | 636,0 | 0,0 | 0,0 | 0,0 | 2022: Ersatzneubau |
+| 54211.096200 | K 2178 015 - Gehwegbrücke bei Zweimen |  |  |  |  |  | Planung und Neubau der Gehwegbrücke |
+| 03.0075 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Kostenerhöhung infolge Forderungen UNB, UWB |
+| 54211.096200 | Neubau Radwege im Landkreis | 300,0 | 0,0 | 0,0 | 0,0 | 400,0 | Straßenbegleitende Radwege in Baulastträgerschaft des Landkreies |
+| 54211.096200 |  |  |  |  |  |  | 2018-2020: Planung |
+| 05.0002 | K 2266 Radweg Obhausen - Nemsdorf-Göhrendorf | 160,0 | 5,0 | 0,0 | 0,0 | 0,0 | 2021: Bau |
+|  | Grund und Boden des Infrastrukturvermögens | 39,0 | 36,0 | 32,0 | 40,0 | 45,0 |  |
+|  | Anlagen im Bau - Tiefbaumaßnahmen | 3.389,4 | 2.026,1 | 3.881,0 | 4.856,0 | 2.677,0 |  |
+|  | Immaterielles Vermögen | 64,0 | 200,0 | 924,0 | 736,0 | 370,0 |  |
+|  | Zuwendungen vom Land | 820,1 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden | 379,0 | 80,0 | 376,5 | 246,0 | 306,0 |  |
+|  | Zuschuss Tiefbau gesamt | 2.293,3 | 2.182,1 | 4.460,5 | 5.386,0 | 2.786,0 |  |
+|  | VE |  | 2.474,0 |  |  |  |  |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Textlayout, zeilenweise) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 103, Vorbericht)_
+
+  > Haushaltsplan 2022 - Investitionen bewegliches Anlagevermögen Anlage 3
+  > Sach- Plan Plan Finanzplan Finanzplan Finanzplan
+  > Bezeichnung Produkt Bemerkung
+  > konto 2021 2022 2023 2024 2025
+  > Verwaltungssteuerung, Kreistag 11111 082200 3.000 1.000 0 0 0 2022: Leinwand (0,7) und Stativ (0,3) für Abstimmsystem – Kreistagmitglieder
+  > Finanzmanagement 11121 012100 0 0 0 0 0 Dokumentenmanagementsystem
+  > Informationsverarbeitung 11161 012100 241.000 100.000 100.000 150.000 100.000 IT-Arbeitsplatzausstattung Software/Lizenzen (mehr als 150 € netto)
+  > 082107 4.500 20.000 20.000 20.000 20.000 IT-Arbeitsplatzausstattung Hardware (mehr als 1.000 € netto)
+  > 082207 193.100 100.000 100.000 150.000 100.000 IT-Arbeitsplatzausstattung Hardware (mehr als 150 bis 1.000 € netto)
+  > 082110-13.0102 561.400 522.500 1.554.200 880.000 540.000 Rechenzentrum - Aufrechterhaltung der zentralen Betriebsinfrastruktur 2023:
+  > Ausstattung neues Rechenzentrum 2024: Georedundanz Domplatz 2
+  > Immobilienmanagement 11171 071100 0 0 0 0 0
+  > 073100 10.000 1.500 1.500 1.500 1.500 Erweiterung Schließanlage in verschiedenen Objekten
+  > 082100 20.000 0 20.000 0 0 2023: Wegeleitsystem
+  > 082108 2.500 5.000 5.000 5.000 5.000 Möbel über 1.000 € netto für die gesamte Verwaltung
+  > 082200 1.400 0 1.400 1.400 1.400 Ausstattung Hausmeister
+  > 082208 50.000 170.000 50.000 50.000 50.000 Möbel unter 1.000 € netto für die gesamte Verwaltung, 2022: zusätzlich
+  > Erstausstattung eines neuen Objektes Straßenverkehrsamt (120,0)
+  > Öffentlichkeitsarbeit 11183 082200 0 0 0 0 0 Messewand
+  > Lebensmittelüberwachung 12231 082200 400 400 400 400 400 Eichfähige Thermometer
+  > Schlachttier- und Fleischuntersuchung 12232 082200 0 900 0 0 0 4 Mikroskope
+  > Tierseuchenbekämpfung/ Tierschutz 12241 082200 0 0 0 0 0
+  > Angelegenheiten des Straßenverkehrs 12251 073100 0 0 0 0 Klimaanlage Technikraum
+  > Fahrerlaubnisse, KfZ-Angelegenheiten 12261 073100 0 90.000 0 0 0 Klimaanlage Technikraum, Einbruchmeldeanlage mit Schließanlage, Rohrpostanlage ;
+  > neues Mietobjekt
+  > Brandschutz 12621 071100 70.000 VE (130,0) 153.800 300.000 0 2023: Gerätewagen Transport (130,0T€) , Ersatzbeschaffung Geländestapler (23,8
+  > T€) 2024: Gerätewagen Transport mit Ladekran (300,0 T€) 2026: Neubeschaffung
+  > Gerätewagen Atemschutz/Strahlenschutz+Bereitschaft FTZ 2027: Ersatzbeschaffung
+  > AB Aufenthalt; hierzu ist eine Fahrzeugkonzeption in Bearbeitung, auch Leasing-
+  > Variante sowie Fördermittel werden geprüft
+  > 073100 0 489.000 192.500 0 0 2022: BOS Netzmodernisierung (125,0 T€), Austausch Notrufabfragesystem / Tetra
+  > Anschaltung 50% (355,0 T€)(Möglichkeit einer Mietvariante wird derzeit geprüft) -
+  > Pflichtaufgabe, Abgasabsauganlage Fahrzeughalle FTZ für 5 Stellplätze (9,0 T€) -
+  > gesetzliche Arbeitsschutzrichtline 2023: Austausch digitaler Alarmumsetzer
+  > 082100 67.700 40.400 22.200 37.000 96.500 2022: 8 Pressluftatmer (12,0T€), Chemikalienschutzanzüge (5,0 T€), Messtruppkoffer
+  > für Gefahrgut (7,8 T€), 2 Rollwagen Gefahrguteinheit (2,5 T€), Gestellwagen MFC
+  > Kabine (9,2 €), Prüfwiderstand Stromerzeuger (2,3 T€), luftbereifter Transportwagen
+  > Saugschläuche (1,6 T€) 2023: 8 Pressluftatmer (12,0 T€), Chemikalienschutzanzüge
+  > (7,0 T€), Magnetplatte Stoll System (3,2 T€) 2024: 20 Pressluftatmer (30,0 T€),
+  > Chemikalienschutzanzüge (7,0 T€) 2025: HazMat ID Messgerät (52,0 T€),
+  > Wärmebildkamera für AB-G (7,5 T€), 20 Pressluftatmer (30,0 T€),
+  > Chemikalienschutzanzüge (7,0 T€)
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Textlayout, zeilenweise) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 104, Vorbericht)_
+
+  > Sach- Plan Plan Finanzplan Finanzplan Finanzplan
+  > Bezeichnung Produkt Bemerkung
+  > konto 2021 2022 2023 2024 2025
+  > 082200 18.200 26.200 44.500 33.000 33.000 2022: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ersatz- und
+  > Ausbildungsmaterial für Kreisausbildung (5,0T€) technische Ausstattung der Einheiten
+  > für besondere Einsätze (5,0T€) Anlage Sky DSL inkl. Antenne, Modem und
+  > Sendeeinheit (0,5 T€), Headsets Leitstelle (1,1 T€), Stempelset Schlauchwäsche (1,2
+  > T€), Schärfgerät Kettensäge (0,4 T€) 2023: 18 Lungenautomaten (7,2T€) 18
+  > Atemschutzmasken (4,5T€) Ersatz- und Ausbildungsmaterial für Kreisausbildung
+  > (5,0,0T€) technische Ausstattung der Einheiten für besondere Einsätze (5,0T€), 13
+  > Kommunikationseinheiten (10,0 T€), Akkuschrauber (0,3 T€), 15 CFK Flaschen 6,8 l
+  > (10,5 T€), 15 Flaschehülle Nomex für Flaschen (2,0 T€) 2024: 20 Lungenautomaten
+  > (8,0T€) 20 Atemschutzmasken (5,0T€) Ersatz- und Ausbildungsmaterial für
+  > Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere
+  > Einsätze (10,0T€) 2025: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€)
+  > Ersatz- und Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung
+  > der Einheiten für besondere Einsätze (10,0T€)
+  > 234100 0 0 0 0 0 Förderprogramm Brandschutz für Sepura Funkgeräte
+  > Rettungsdienst 12711 073100 0 480.000 192.500 0 0 2022: BOS Netzmodernisierung (125,0 T€), Austausch Notrufabfragesystem / Tetra
+  > Anschaltung 50% (355,0 T€)(Möglichkeit einer Mietvariante wird derzeit geprüft) -
+  > Pflichtaufgabe 2023: Austausch digitaler Alarmumsetzer
+  > 012100 4.500 0 0 0 0
+  > 082100 12.400 10.000 10.000 10.000 10.000 2022: Geräte für Behandlungsplatz 2023: Geräte für Behandlungsplatz 2024: Geräte
+  > für Behandlungsplatz 2025: Geräte für Behandlungsplatz
+  > 082200 2.800 4.600 2.500 2.500 2.500 2022: Ausstattung Behandlungsplatz 50 (2,5 T€), 2 Laptop Leitstelle (1,0 T€),
+  > Headsets (1,1 T€) 2023: Ausstattung Behandlungsplatz 50, 2024: Ausstattung
+  > Behandlungsplatz 50 2025: Ausstattung Behandlungsplatz 50
+  > Katastrophenschutz 12811 073100 30.000 0 5.000 5.000 24.000 2023: Einsatzausstattung Katschutzeinheiten 2024: Einsatzausstattung
+  > Katschutzeinheiten 2025: Ertüchtigung Tankstelle PNVG Merseburg zur
+  > Notstromeinspeisung
+  > 082100 0 5.900 0 8.500 23.500 2022: Nahdistanzbeamer FD (1,7 T€), Modulwagen Hygiene FD san I (4,2 T€) 2024: 2
+  > mobile Tankanlagen (8,5 T€) 2025: 2 mobile Tankanlagen (8,5 T€), Ausstattung
+  > neues KatS-Lager und Garagen (15,0 T€)
+  > 082200 1.000 7.000 4.200 10.000 4.000 2022: Tischgarnituren (2,1 T€), 2 Projektionstafeln FD FüU (1,4 T€), Spanngurte
+  > Spineboards (0,2 T€), 4 Funkgeräte FD Betreuung (3,3 T€) 2023: 14
+  > Navigationsgeräte für Einsatzfahrzeuge KatS (4,2 T€), 2024: Digitale Funkgeräte
+  > (10,0 T€), Zubehör mobile Tankanlagen (4,0 T€) 2025: Zubehör mobile Tankanlagen
+  > (4,0 T€)
+  > 234100 0 0 0 0 0 Förderprogramm Brandschutz für Sepura Funkgeräte
+  > Museum Schloss Merseburg 25211 061100 500 500 500 500 500 Ankäufe für Sammlungen laut Sammlungskonzeption (Medaillen, Gemälde,…)
+  > 082100 3.000 3.000 3.000 3.000 3.000 Be- und Entfeuchter; Regale; Strahlersystem
+  > 082200 0 0 0 0 0
+  > 2.200 € Herstellung Schrank für PC, An der Davidspforte;2.200€ Medienstation 1.
+  > Überarbeitung Dauerausstellung 082100-13.0073 0 22.900 0 0 0
+  > OG; 18.500€ Ersatzbeschaffung 2 Vitrinen
+  > 1.000€ PC und Monitor für Ausstellungsbereich "Glasperlen"; 200€ Trocknerofen für
+  > 082200-13.0073 0 14.800 0 0 0 Prosorb; 1.300€ Datenlogger (4Stck); 3.000€ Strahler für Raum 25; 7.800€ 11Sockel;
+  > 1.500€ 3Textilhauben
+  > 25211 231100-13.0073 0 -18.800 0 0 0 SoPo aus Zuwendungen vom Land zur Maßnahme 13.0073
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Textlayout, zeilenweise) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 105, Vorbericht)_
+
+  > Sach- Plan Plan Finanzplan Finanzplan Finanzplan
+  > Bezeichnung Produkt Bemerkung
+  > konto 2021 2022 2023 2024 2025
+  > Burg Querfurt 25212 082100 1.000 6.800 1.000 1.000 1.000 3.000€ 2 Benzinrasenmäher Steel MB 650 mit Antrieb (a 1.500€); 3.800€ AS 50
+  > WeedHex (Fugenreinigungsmaschine für die Außenanlage)
+  > 082200 500 0 0 0 0
+  > Kreisbauernmuseum 25213 082100 2.000 2.000 2.000 0 0 Vitrine Außenbereich (Dreschmaschinen Modell)
+  > 082200 7.000 2.000 2.000 1.500 0 Schwerlastregale Werkstatt
+  > 061100 0 2.000 0 0 0 Kauf Traktor RS 09
+  > Kreismusikschule "J. J. Quantz" Merseburg 26311 082200 4.000 1.000 4.000 4.000 4.000 Musikzubehör
+  > Kreismusikschule "J. J. Quantz" AS Querfurt 26312 082200 6.000 1.000 4.000 4.000 4.000 Musikinstrumente; Tontechnik
+  > Kreismusikschule "Carl Loewe" Halle 26313 082100 1.600 0 2.000 2.000 2.000 Musikinstrumente
+  > 082200 2.000 1.000 2.000 2.000 2.000 Musikzubehör
+  > Gesundheitsschutz 41441 082200 0 0 0 0 0
+  > ÖPNV 54711 014100-06.0010 200.000 200.000 200.000 200.000 200.000 Busförderung an PNVG
+  > 234100-06.0010 -200.000 -200.000 -200.000 -200.000 -200.000
+  > 014100-06.0011 0 0 0 0 0 Busförderung an OBS
+  > 234100-06.0011 0 0 0 0 0
+  > Öffentliche Gewässer/wasserbauliche Anlagen 55211 081100 615.000 0 0 0 0 2021: Bojenkette "Geiseltalsee Nord"
+  > 234100 -615.000 0 0 0 0 2021: Bojenkette "Geiseltalsee Nord"
+  > Naturschutz- und Landschaftspflege 55411 082100 0 6.000 2.800 0 02022: Einachsschlepper für Pflegemaßnahmen (4,5); Amphibienschutzzaun (1,5);
+  > 2023: Amphibienschutzzaun (1,5); Freischneider (1,3)
+  > 082200 0 0 500 0 02023: Kettensäge
+  > Altlastbedingtte Gefahren, Bodenschutz, Abfall 56151 082200 0 0 0 0 0
+  > Tourismus 57511 231200 0 -38.000 -38.000 0 0 Anteil Gemeinden Touristische Wegweisung Geiseltal
+  > Gesamtausgaben Verwaltung: 2.136.500 2.337.400 2.703.500 1.882.300 1.228.300
+  > Zuwendungen: 815.000 256.800 238.000 200.000 200.000
+  > Zuschuss: 1.321.500 2.080.600 2.465.500 1.682.300 1.028.300
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Textlayout, zeilenweise) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 106, Vorbericht)_
+
+  > Sach- Plan Plan Finanzplan Finanzplan Finanzplan
+  > Bezeichnung Produkt Bemerkung
+  > konto 2021 2022 2023 2024 2025
+  > Sekundarschule "Adolf Holst" 21612 082100 0 0 40.000 0 02023: Ausstattung FUR Chemie
+  > Sekundarschule Höhnstedt 21624 082100 90.000 0 0 0 0
+  > 082109 60.000 0 0 0 0
+  > 082100 20.000 10.000 15.000 0 0 2022-2023: Allg. Ausstattung
+  > 082200 15.000 25.000 25.000 0 0 2022-2023: Präsentationstechnik
+  > Burggymnasium Wettin 21714 082200 VE 173.000 0 0 0 2022: Ausstattung Möbel / FUR/ Tafeln - Neubau Mittelburg
+  > 082109 VE 145.000 0 0 0 2022: Ausstattung IT Technik - Neubau Mittelburg
+  > Gemeinschaftsschule "J. G. Borlach" 21911 082209 0 20.000 20.000 0 0
+  > Zentrale schulbezogene Leistungen 24321 082100-06.0049 1.490.000 0 0 0 0 Digitalpakt Gesamtauszahlung (einschl. Bau) = 6.727.100 (2020-2024)
+  > 234100-06.0049 -1.341.000 0 0 0 0 Digitalpakt 90% Förderung = 6.054.300 (2020-2024)
+  > IT Schulen/ Medienzentrum 24322 012109 40.000 14.000 5.000 0 0 Investitionen für gesamte Schulen (Software)
+  > 082109 46.000 34.000 43.000 62.000 63.000 Investitionen IT über 1.000 EUR netto
+  > 082209 98.000 119.500 126.500 112.500 113.500 Investitionen IT von 150 EUR netto bis 1.000 EUR netto
+  > 082200 60.000 56.000 120.000 120.000 120.000 Ausstattung aller schulischen Einrichtungen
+  > Kreisvolkshochschule 27111 012109 5.000 5.000 2024: Lizenz Zertifizierung AZAV
+  > 082100 5.000 0 5.000 5.000 10.000 Ausstattung Mobiliar / mobiles PC Kabinett
+  > Merseburger Rischmühlen-Halle 42411 082200 20.000 0 0 0 0
+  > Gesamtausgaben Schulen: 1.949.000 596.500 399.500 304.500 306.500
+  > Zuwendungen Schulen: 1.341.000 0 0 0 0
+  > Zuschuss Schulen: 608.000 596.500 399.500 304.500 306.500
+  > Breitband - EFRE 53611 014100-13.0061 2.597.200 50.000 0 0 0 Gesamtausz. i.H.v. 4.265.489,10 € ; 90 % Förderung
+  > 234000-13.0061 -1.062.900 0 0 0 0
+  > Fördermittelbescheide Bund und Land liegen vor. Für die Nachtragsangebote liegt der
+  > Bundesbescheid vor, der Landesbescheid ist noch in Bearbeitung
+  > 234100-13.0061 -1.274.600 -45.000 0 0 0 Planungsleistungen werden nur vom Land gefördert.
+  > Breitband - ELER 014100-13.0062 4.125.300 9.450.900 19.400 0 0 Gesamtausz. i.H.v. 14.640.212,01 € ; 90 % Förderung
+  > 234000-13.0062 -1.791.100 -3.698.100 0 0 0Fördermittelbescheide Bund und Land liegen vor. Für die Nachtragsangebote ist der
+  > Landesbescheid noch in Bearbeitung
+  > 234100-13.0062 -1.921.700 -4.807.600 -17.400 0 0 Planungsleistungen werden nur vom Land gefördert
+  > Breitband - "Graue Flecken" 014100-13.0096 0 100.000 5.100.000 5.100.000 5.100.000 Gesamtausz. i.H.v. 15.400.000 € (Schätzwert) ; 90 % Förderung
+  > 234000-13.0096 -90.000 -2.790.000 -2.790.000 -2.790.000 Schätzwerte, die nach Abstimmung Bund/Land festgelegt werden
+  > 234100-13.0096 0 0 -1.800.000 -1.800.000 -1.800.000 Schätzwerte, die nach Abstimmung Bund/Land festgelegt werden
+  > Gesamtausgaben Breitband: 6.722.500 9.600.900 5.119.400 5.100.000 5.100.000
+  > Zuwendungen Breitband: 6.050.300 8.640.700 4.607.400 4.590.000 4.590.000
+  > Zuschuss Breitband: 672.200 960.200 512.000 510.000 510.000
+  > Gesamtausgaben: 10.808.000 12.534.800 8.222.400 7.286.800 6.634.800
+  > Zuwendungen: 8.206.300 8.897.500 4.845.400 4.790.000 4.790.000
+  > Zuschuss gesamt: 2.601.700 3.637.300 3.377.000 2.496.800 1.844.800
+
+- Anlage 4 – Zuweisungen und Zuschüsse des Landkreises Saalekreis einschließlich Projektförderung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 107, Vorbericht)_
+
+
+| SK | Sonstige Zuschüsse an | Ergebnis 2020 | Plan 2021 | Planentwurf 2022 | Bemerkungen |
+|---|---|---|---|---|---|
+| 11111.531800 | politische Verbände | 1.000,00 | 3.000 | 3.000 |  |
+| 11114.527113-13.0046 | Förderprogramm "Demografie - Wandel gestalten" *1 | 10.066,98 | 20.000 | 20.000 | jedes Jahr neues/anderes Fördermittelprojekt mit 80% Förderung |
+| 12241.527119 | Abschussprämie | 31.040,00 | 22.000 | 0 | Prämienzahlung erfolgt ab 2021 durch das Land |
+| 12621.531800 | Kreisfeuerwehrverband | 5.000,00 | 5.000 | 5.000 | Zuschuss Kreisfeuerwehrverband |
+| 12811.531800 | Katastrophenschutz | 31.473,20 | 30.000 | 30.000 | Anträge Hilfsorganisationen; Notfallseelsorge (Vertrag) |
+| 24321.531800 | Leseförderung und Planetarium | 3.500,00 | 3.500 | 3.500 |  |
+| Schulen/527101 (24321.527118 in 2020) | Innovationszuschuss | 17.067,25 | 10.000 | 5.000 |  |
+| 28121.531703 | Kultur- und Heimatpflege (Goethe Theater) | 410.000,00 | 410.000 | 410.000 | KT-Beschluss 3.11.2021, Aufstockung auf 410 TEUR |
+| 28121.531800 | Kultur- und Heimatpflege | 14.500,00 | 25.000 | 25.000 |  |
+| 28121.531801 | Museum Petersberg | 164.000,00 | 164.000 | 164.000 | 2001 Übernahme Vertrag in Trägerschaft des LK, auch im Fusionsvertrag LK Rechtsnachfolger vom Museum |
+| 28121.531811 | Förderprojekt "Touristische Wegweisung Geiseltal" *1 |  |  |  | neu im Produkt 57511 |
+| 33111.531810 | Wohlfahrtsverbände - Behindertenfahrdienst | 24.181,50 | 40.000 | 35.000 | Verschiebung der Planansätze & Kürzung durch das Fachamt |
+| 33111.531820 | Wohlfahrtsverbände - Verträge bzw. langfristige Förderung | 46.780,24 | 49.100 | 47.000 |  |
+| 33111.531830 | Wohlfahrtsverbände - Institutionelle Förderung | 50.503,20 | 58.200 | 55.000 |  |
+| 33111.531840 | Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen | 16.542,50 | 10.800 | 16.000 |  |
+| 35172 - 13.0047 | Stabstelle Soziale Steuerung - örtliches Teilhabemanagement | -13.290,94 | 300 | 100 | Kürzung durch das Fachamt |
+| 35172 - 13.0055 | Stabstelle Soziale Steuerung - Koordination für Zugewanderte & Flüchtlinge | 4.877,76 | 200 | 3.400 |  |
+| 35172 - 13.0056 | Stabstelle Soziale Steuerung - Regionale Koordination (REK) | 4.208,32 | 2.100 | 5.100 |  |
+| 35172 - 13.0057 | Stabstelle Soziale Steuerung - Regionales Übergangsmanagement (RÜMSA) | 75.233,63 | 48.800 | 20.300 | Projekt endet am 30.04.2022 |
+| 35172 - 13.0063 | Stabstelle Soziale Steuerung - Jugendberufshilfe (RÜMSA) | 68.364,70 | 74.000 | 56.000 | Projekt endet am 30.06.2022 |
+| 35172 - 13.0058 | Stabstelle Soziale Steuerung - Landesprogramm "Stabilisierung & Teilhabe am Arbeitsleben" | 2.000,00 | 179.500 | 18.100 | 2021 musste Eigenanteil erhöht werden, weil bei Projektbeginn nicht verbrauchte Fördermittel nicht übertragen wurden |
+| 35172 - 13.0091 | Stabstelle Soziale Steuerung - gesonderte Beratung und Betreuung | 0,00 | 0 | 0 | kostendeckend |
+| 35172 - 31.1010 | Stabstelle Soziale Steuerung - Bildungskoordinator | 411,75 | 300 | 0 | Projekt endet am 31.12.2021 |
+| 35172 - 31.1011 | Stabstelle Soziale Steuerung - Integrationslotsen | 5.314,33 | 0 | 0 | kostendeckend |
+| 36111.531807 | Förderung von Kindern in Tageseinrichtungen | 31.870,61 | 45.000 | 27.500 | Kürzung durch das Fachamt |
+| 36251.531804 | Bundesprogramm "Demokratie leben"*1 | -1.209,00 | 5.000 | 5.000 | Förderperiode bis 2024 + Austockung Stellenplan um eine halbe Stelle 24,9 TEUR (nicht gefördert) |
+| 36251.531805 | Förderung von Kindern und Familien von einkommensschwachen Familien | 14.282,63 | 50.000 | 40.000 |  |
+| 36251.527113/51 (bis 2020 36311.527100) | Jugendarbeit - Team Prävention | 0,00 | 60.000 | 56.500 | Jugenhilfeausschuss |
+| 36311.527100 | Jugendsozialarbeit - Team Prävention | 61.935,93 | 40.000 | 50.000 | Jugenhilfeausschuss |
+| 36311 - 13.0100 | Jugendsozialarbeit - Jugendhilfeberater | 0,00 | 0 | 2.600 | neues Projekt ab 01.07.2022 |
+| 41411.531800 | Zuschüsse Gesundheitsförderung | 18.979,16 | 20.000 | 20.000 |  |
+| 41431.531701/531801 | Gesundheitshilfe - freiwillige Leistungen | 48.799,77 | 68.400 | 67.600 |  |
+| darunter: | Schwangerenberatung durch AWO Regionalverband | 1.458,40 | 1.600 | 1.600 |  |
+|  | Gesundheits- und Ernährungsberatung sowie Bewegungsförderung 41431.531801 | 6.902,74 | 10.000 | 10.000 |  |
+|  | Suchtpräventionskraft 41431.531701 | 39.995,86 | 49.300 | 51.000 |  |
+|  | Hilfen Familienplanung 41431.527100 | 442,77 | 7.500 | 5.000 |  |
+| 42111.531800 | Sportverbände | 82.559,50 | 85.000 | 85.000 |  |
+| 52311.531800 | Denkmalpflege | 50.000,00 | 50.000 | 25.000 |  |
+| 55211.531506 | Zuschuss an ASG nach Teilhabechancengesetz - Rangertätigkeiten Geiseltalsee ,Wallendorfer und Rassnitzer See | 19.176,76 | 23.400 | 23.400 | Vertrag - Rangertätigkeiten im Gebiet Geiseltaler- , Wallendorfer- und Raßnitzer See bis 2025 |
+| 55411.531506 | Zuschuss an ASG nach Teilhabechancengesetz - Maßnahme zur Bekämpfung von Neophyten | 19.528,98 | 40.000 | 40.000 | Vertrag - Bekämpfung von Neophyten bis 2025 |
+| 55411.531500-13.0085 (55411.531506 bis | 2Z0u2s0c)huss für naturschutzrechtliche Maßnahmen | 0,00 | 5.000 | 0 | läuft lt. Fachamt bis 2025 über Teilhabechancengesetz, daher kein Mittelbedarf |
+| 55411.531800 | Zuschuss für naturschutzrechtliche Maßnahmen - Naturparke Saale-Unstrut-Triasland und Unteres Saaletal | 5.000,00 | 11.000 | 11.000 | 2021: Zuschuss an 2 Naturparke |
+| 56151.531200 | Laufender Zuschuss für die Durchführung der LAGA | 0,00 | 100.000 | 100.000 |  |
+| 56151.531506 | Zuschuss an ASG nach Teilhabechancengesetz - Flurberäumung | 11.717,42 | 18.000 | 18.000 | Vertrag - Flurberäumung bis 2025 |
+| 57111.543113-13.0079 | Radverkehrskonzept *1 | 3.597,14 | 0 | 0 |  |
+| 57111.527113-13.0081 | Umsetzung Radverkehrskonzept *1 - Geiseltalrundweg | 0,00 | 10.000 | 0 | Projekt läuft aus |
+| 57111.527113-13.0049/527100 | Gründerpreis *1 / Wirtschaftskonferenz/ Reg. Projekte | 0,00 | 8.000 | 15.000 | alle 2 Jahre |
+| 57111.527113-13.0082 | Rückkehrermesse *1 | 0,00 | 9.000 | 0 |  |
+| 57111.527113-13.0083 | Projektmanagement Strukturwandel - Leuchtturmprojekte | 0,00 | 50.000 | 0 | Projekte laufen über Kreisentwicklungsgesellschaft |
+| 57111.527120 | Strukturwandel Braunkohle GRW | 12.737,94 | 40.800 | 6.000 | lt. Fachamt und BLK kein höherer Mittelbedarf |
+| 57111.527130 | "Unternehmen Revier" *1 | 3.334,58 | 4.200 | 15.400 |  |
+| 57111.531800 | Zuschuss für Gründungsberater Mitz GmbH | 3.500,00 | 3.500 | 4.200 | Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich |
+| 57111.531809-13.0080 (57111.531800 in 2020) | Zuschuss an Geo-Naturpark "Saale-Unstrut-Triasland" für "Kreisübergreifende Radwegestruktur" (in Kooperartion mit dem BLK) *1 | 0,00 | 5.000 | 0 | Projekt läuft aus; LEADER - Kooperationsprojekt mit Förderung |
+| 57311.531506 | Nicht rückzahlbarer Zuschuss: Carl-von-Basedow-Klinikum | 500.000,00 | 0 | 0 |  |
+| 57511.543117-13.0084 | Tourismusstrategie *1 | 0,00 | 20.000 | 0 | Projekt läuft aus |
+| 57511.531506 | Ausbau der Beschilderung bedeutsamer Rad- und Wanderwege im Saalekreis - ASG Mücheln | 2.855,63 | 10.000 | 10.000 |  |
+| 57511.531811 | Förderprojekt "Touristische Wegweisung Geiseltal" *1 | 0,00 | -42.500 | 0 | Fördermittelprojekt ; Anteil Gemeinden (127.500 €) in 2021-2023 geplant |
+|  |  | 1.861.441 | 1.894.600 | 1.543.700 |  |
+
+- Liniendiagramm Eigenkapitalquote I, Fremdkapitalquote, Verschuldungsgrad [aus Grafik abgelesen] _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 25, Vorbericht)_
+
+  > Liniendiagramm ohne Titel, Achse "Prozent", Zeitpunkte EöB, 2010–2017; Reihen Eigenkapitalquote I, Fremdkapitalquote, Verschuldungsgrad.
+  > Werte 2010–2017 = Tabelle "Bilanzkennzahlen" S. 25. Zusätzlicher Punkt Eröffnungsbilanz (abgelesen): Eigenkapitalquote I ca. 55 %, Fremdkapitalquote ca. 43 %, Verschuldungsgrad ca. 78 %.
+
+- Kreisdiagramm ordentliche Erträge 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 26, Vorbericht)_
+
+  > Kreisdiagramm (3D) ohne Titel und ohne Werte; Segmente: Zuwendungen und allgemeine Umlagen, Sonstige Transfererträge, Öffentlich-rechtliche Leistungsentgelte, Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen, Sonstige ordentliche Erträge, Finanzerträge, Steuern und ähnliche Abgaben.
+  > Werte = Tabelle "Erträge" S. 26, Spalte Erträge 2022.
+
+- Kreisdiagramm ordentliche Aufwendungen 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 27, Vorbericht)_
+
+  > Kreisdiagramm (3D) ohne Titel und ohne Werte; Segmente: Personalaufwendungen, Aufwendungen für Sach- und Dienstleistungen, Transferaufwendungen, Sonstige ordentliche Aufwendungen, Zinsen und sonstige Finanzaufwendungen, Bilanzielle Abschreibungen.
+  > Werte = Tabelle "Aufwendungen" S. 27, Spalte Aufwendungen 2022.
+
+- Flächendiagramm "Verschuldung" 2015–Plan 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 34, Vorbericht)_
+
+  > Flächendiagramm "Verschuldung" in TEUR, 2015 bis Plan 2022, Achse 44.000–60.000. Werte = Tabelle "Entwicklung der Verschuldung" S. 34.
+
+- Säulendiagramm Schuldendienst (Tilgung, Zinsen) 2015–Plan 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 34, Vorbericht)_
+
+  > Gestapeltes Säulendiagramm ohne Titel, Reihen Tilgung und Zinsen, 2015 bis Plan 2022, Achse 0–7.000 (TEUR). Werte = Tabelle "Entwicklung des Schuldendienstes (ordentliche Tilgung)" S. 34.
+
+- Der Landkreis Saalekreis im Überblick _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 5, Vorbericht)_
 
   > Der Landkreis Saalekreis im Überblick
   > Einwohner: 183.434 (Stand 31.12.2020)
@@ -2890,7 +8174,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Bedeutende Standorte des großflächigen . Nova Eventis – Einkaufspark mit ca. 76.000 m² Verkaufsfläche
   > Einzelhandels: . Einkaufszentrum Halle-Peißen mit ca. 53.000 m²
 
-- Budgetierungsrichtlinie des Landkreises Saalekreis _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 11, Vorbericht)_
+- Budgetierungsrichtlinie des Landkreises Saalekreis _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 11, Vorbericht)_
 
   > Budgetierungsrichtlinie des Landkreises Saalekreis
   > Der Landkreis Saalekreis stellte mit Wirkung vom 01.01.2010 sein Haushalts- und
@@ -2935,7 +8219,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Bei den Produkten bleibt das Weisungs- und Letztentscheidungsrecht des Budgetverant-
   > wortlichen durch die Budgetierung unberührt.
 
-- Budgetierungsrichtlinie des Landkreises Saalekreis _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 12, Vorbericht)_
+- Budgetierungsrichtlinie des Landkreises Saalekreis _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 12, Vorbericht)_
 
   > Die Budgetverantwortlichen tragen die Verantwortung für das Aufstellen und Erreichen der
   > Budgetziele. Sie sind im Rahmen des festgelegten Budgets für die Planung, Durchführung
@@ -2982,7 +8266,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > tigungsbudget. Eine Sollveränderung ist dem Amt für Finanzwesen anzuzeigen.
   > Gebildete Projekte bzw. Maßnahmen sind wie die Haushaltsstellen zu behandeln.
 
-- Budgetierungsrichtlinie des Landkreises Saalekreis _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 13, Vorbericht)_
+- Budgetierungsrichtlinie des Landkreises Saalekreis _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 13, Vorbericht)_
 
   > 5.2 Zweckbindung
   > Alle Erträge eines Berechtigungs- bzw. Querbudgets werden zweckgebunden zugunsten der
@@ -3024,7 +8308,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > bis 250.000 EUR durch den Landrat
   > darüber hinaus durch den Kreistag
 
-- Budgetierungsrichtlinie des Landkreises Saalekreis _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 14, Vorbericht)_
+- Budgetierungsrichtlinie des Landkreises Saalekreis _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 14, Vorbericht)_
 
   > 5.5 Übertragbarkeit
   > Die Ansätze für Auszahlungen von Investitionen bleiben gem. § 19 (2) KomHVO kraft
@@ -3070,7 +8354,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > haushaltswirtschaftliche Sperre, Einzelfallentscheidungen, Entscheidungsvorbehalte, vorläu-
   > figer Entzug der Budgetverantwortung, Kündigung der Zielvereinbarung.
 
-- Budgetierungsrichtlinie des Landkreises Saalekreis _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 15, Vorbericht)_
+- Budgetierungsrichtlinie des Landkreises Saalekreis _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 15, Vorbericht)_
 
   > 6. Berichtswesen
   > Die Verantwortlichen überwachen monatlich ihr Budget.
@@ -3089,7 +8373,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Hartmut Handschak
   > Landrat
 
-- Budgetübersicht 2022 _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 17, Vorbericht)_
+- Budgetübersicht 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 17, Vorbericht)_
 
   > Budgetübersicht 2022
   > Amt zugehörige Produkte
@@ -3136,52 +8420,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 99-8 IT Miete & Wartung alle Produkte der Kernverwaltung
 
 ### 2023
-
-- Erläuterungen zu den Budgets – Ergebnishaushalt Querbudget 99-1 Personal _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 31, Vorbericht)_
-
-  > 99-1 Personalbudget (in EUR) Ergebnis 2021 Plan 2022 Plan 2023
-  > Erträge 2.370.652,07 1.195.800 2.481.300
-  > Aufwendungen -57.363.652,94 -62.689.200 -65.385.900
-  > Budget – Zuschuss/Überschuss -54.993.000,87 -61.493.400 -62.904.600
-  > Abbildung 1 - Entwicklung des Personalbudgets
-  > Das Personalbudget erhöht sich gegenüber den geplanten Aufwendungen des Vorjahres
-  > um ca. 2,7 Mio. EUR. Diese Erhöhung ergibt sich maßgeblich aus den geplanten Auf-
-  > wüchsen für die zu erwartenden Tarifsteigerungen im Bereich der Beschäftigten.
-  > Es wird mit einer Tarifsteigerung in Höhe von 8 % gerechnet, die im Laufe des HHJ 2023
-  > umzusetzen ist. Die Tarifverhandlungen beginnen im Januar 2023. Die Gewerkschaft Verdi
-  > fordert 10,5 % mehr Lohn für alle Beschäftigten, mindestens jedoch 500 EUR mehr Gehalt
-  > pro Monat. Vorjahreswerte können aufgrund der Sondersituation nicht herangezogen
-  > werden. Die Gewerkschaften wollen die gegenwärtig hohe Inflation und die Energiepreis-
-  > steigerungen über Tarifsteigerungen ausgleichen. Mit Blick auf das Tarifergebnis der IG
-  > Metall (8,5 % und 3.000 EUR Einmalzahlung) ist die einkalkulierte Tarifsteigerung in Höhe
-  > von 8 % gerechtfertigt. Die Höhe dieser Annahme ist mit allen Landkreisen in Sachsen-
-  > Anhalt abgestimmt.
-  > Eine Tarifsteigerung in dieser Höhe würde (betrachtet über das gesamte HHJ 2023) über
-  > 5 Mio. EUR höhere Aufwendungen zur Folge haben.
-
-- Erläuterungen zu den Budgets – Ergebnishaushalt Querbudget 99-1 Personal (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 32, Vorbericht)_
-
-  > Um dieser zusätzlichen Mehrbelastung entgegenzuwirken, unterstellt der Landkreis bei der
-  > Personalbudgetplanung, dass es in 2023 eine ähnlich hohe Mitarbeiterfluktuation bei
-  > gleichbleibend schwieriger Arbeitsmarktlage geben wird. Diese hatte in den vergangenen
-  > Jahren regelmäßig zur Folge, dass das eingeplante Personalbudget in der unterjährigen
-  > Bewirtschaftung nicht vollständig aufgebraucht wurde. Jährlich können geplante Gelder
-  > nicht verausgabt werden, bspw. durch ungeplante Personalfluktuation, langfristige
-  > Krankheitsausfälle oder verzögerte oder nicht erfolgte Besetzung freier Stellen aufgrund
-  > einer schwierigen Bewerberlage. Für 2022 werden voraussichtlich über 2 Mio. EUR nicht
-  > verwendet werden.
-  > Der Landkreis rechnet mit ähnlichen Schwankungen in den kommenden Jahren und
-  > rechnet diese Budgetschwankungen den kalkulierten Tarifsteigerungen vollständig
-  > entgegen.
-  > Gleichzeitig ergeben sich – überwiegend durch die Förderungen im Bereich des öffentlichen
-  > Gesundheitsdienstes (Pakt ÖGD) – deutlich gesteigerte Erträge im Personalbudget. Damit
-  > kann der Anstieg des Planbudgets im Saldo auf 1,4 Mio. EUR begrenzt werden.
-  > Sollten der Tarifabschluss höher als erwartet ausfallen oder die Annahmen zur Haushalts-
-  > bewirtschaftung nicht eintreten, muss ggf. ein Nachtragshaushalt zum Personalbudget
-  > veranlasst werden.
-  > Ein geringer Anteil der Ansatzerhöhung geht auch auf die zu erwartenden Erhöhungen
-  > durch Stufenaufstiege und die anteiligen Mehrbelastungen durch die Arbeitszeitredu-
-  > zierungen für Teilzeitbeschäftigte (im weiteren Verlauf wird dies näher ausgeführt) zurück.
 
 - Stellenplan 2023 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 32, Vorbericht)_
 
@@ -3383,9 +8621,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 15
   > 10
   > 5
-  > 0
-  > 2022 2023 2024 2025 2026 2027 2028 2029 2030
-  > Ausscheidende Mitarbeiter 6 14 15 26 18 24 21 26 36
   > Abbildung 5 - altersbedingte Personalabgänge
   > Die Wiederbesetzung freiwerdender Stellen wird stets im Einzelfall geprüft. Dabei stehen
   > die Sicherung der Pflichtaufgaben und eine effiziente Aufgabenerledigung den Konsolidie-
@@ -3490,23 +8725,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
 
   > Seit Erstellung der Eröffnungsbilanz hat sich das Eigenkapital positiv entwickelt.
   > Entwicklung des Eigenkapitals
-  > EUR 2017 2018 2019 2020 2021
-  > Eigenkapital 101.748.388,77 111.621.591,83 113.878.566,35 124.407.871,47 130.081.370,81
-  > Rücklagen 5.809.800,00 12.712.420,72 21.872.558,38 21.872.558,38 26.562.807,85
-  > Sonderrücklage 13.425.104,12 10.753.753,17 4.173.365,90 5.085.716,32 6.489.422,88
-  > Jahresüberschuss 7.155.711,54 9.837.323,06 2.897.967,66 10.449.415,12 5.801.276,91
   > Bilanzkennzahlen
-  > Bilanz Bilanz Bilanz Bilanz Bilanz Bilanz Bilanz Bilanz Entwicklung
-  > Bilanzkennzahlen in %
-  > 2014 2015 2016 2017 2018 2019 2020 2021 2020/2021
-  > Anlagenintensität 82,28 80,22 80,72 78,49 76,14 74,66 72,76 75,74 2,98
-  > Eigenkapitalquote I 66,07 67,24 67,88 69,68 72,7 75,47 77,41 77,91 0,50
-  > Eigenkapitalquote II 31,4 31,41 33,23 34,92 37,4 36,88 39,04 39,60 0,56
-  > Fremdkapitalquote 31,99 31,02 29,56 28,74 25,91 22,37 19,95 20,62 0,67
-  > Verschuldungsgrad 48,05 45,75 42,99 41,25 35,64 29,65 25,77 26,46 0,69
-  > Deckungsgrad A 80,91 84,52 85,2 88,78 95,48 101,07 106,40 102,86 -3,54
-  > Liquidität 1. Grades 70,39 92,65 98,83 110 150,42 149,93 193,02 135,71 -57,31
-  > Liquidität 2. Grades 112,93 139,78 159,26 182,88 224 273,72 340,94 257,38 -83,56
   > Eigenkapitalquote/Fremdkapitalquote/Verschuldungsgrad
   > Die Erhöhung des Eigenkapitals und damit verbunden die positive Entwicklung der Eigen-
   > kapitalquote resultiert aus den Jahresüberschüssen.
@@ -3546,20 +8765,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
 - Erträge _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 22, Vorbericht)_
 
   > -EUR-
-  > Pos. Inhalt Erträge 2022 Erträge 2023 Differenz
-  > 1 Steuern und ähnliche Abgaben (Sonder-
-  > bedarfs-/Bundesergänzungszuweisungen,
-  > Umsetzung SGB II) 6.730.000 4.682.000 -2.048.000
-  > 2 Zuwendungen und allgemeine Umlagen 279.153.900 296.057.700 16.903.800
-  > 3 sonstige Transfererträge 2.982.600 4.998.100 2.015.500
-  > 4 öffentlich-rechtliche Leistungsentgelte 20.023.600 20.289.600 266.000
-  > 5 privatrechtliche Leistungsentgelte,
-  > Kostenerstattungen und Kostenumlagen 52.463.300 62.407.000 9.943.700
-  > 6 sonstige ordentliche Erträge 7.006.100 10.626.600 3.620.500
-  > 7 Finanzerträge 129.900 351.600 221.700
-  > 8 aktivierte Eigenleistungen, Bestandsverände-
-  > rungen 0 0 0
-  > 9 ordentliche Erträge 368.489.400 399.412.600 30.923.200
   > Sonstige Öffentlich-rechtliche
   > Zuwendungen und Transfererträge Leistungsentgelte
   > allgemeine Umlagen
@@ -3573,17 +8778,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
 - Aufwendungen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 23, Vorbericht)_
 
   > -EUR-
-  > Pos. Inhalt Aufwendungen Aufwendungen Differenz
-  > 2022 2023
-  > 10 Personalaufwendungen 63.602.000 66.290.100 2.688.100
-  > 11 Versorgungsaufwendungen 0 0 0
-  > 12 Aufwendungen für Sach- und
-  > Dienstleistungen 35.218.400 42.429.100 7.210.700
-  > 13 Transferaufwendungen 145.039.100 159.696.700 14.657.600
-  > 14 sonstige ordentliche Aufwendungen 117.130.300 133.487.600 16.357.300
-  > 15 Zinsen und sonstige Finanzaufwendungen 758.700 576.200 -182.500
-  > 16 bilanzielle Abschreibungen 12.349.900 14.688.100 2.338.200
-  > 17 ordentliche Aufwendungen 374.098.400 417.167.800 43.069.400
   > Bilanzielle Personalauf-
   > Abschreibungen wendungen
   > Zinsen und sonstige
@@ -3617,23 +8811,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Über die Fortführung der Bereitstellung einer Kommunalpauschale ist zum Zeitpunkt der
   > Aufstellung des HH-Planes nichts bekannt, so dass keine Mittel eingeplant wurden.
 
-- Leistungen aus dem Finanzausgleich (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 24, Vorbericht)_
-
-  > Festsetzung Festsetzung Festsetzung Plan 2023
-  > -EUR- 2020 2021 2022
-  > Auftragskostenpauschale 17.200.746 17.241.957 23.461.191 24.564.300
-  > 1. FRG 400.566 401.293 0 0
-  > 2. FRG 403.263 403.995 0 0
-  > 2. FRG 25.698 25.756 0 0
-  > BEZ SGB II 6.445.036 6.519.898 4.281.157 5.640.400
-  > BEZ Hilfe zur Erziehung 6.126.513 6.152.542 7.691.194 7.864.000
-  > BEZ Schülerbeförderung 2.015.174 2.017.598 1.982.226 2.019.200
-  > BEZ Kreisstraßen 2.616.285 2.616.285 2.611.889 2.608.600
-  > Schlüsselzuweisungen 7.291.539 9.681.849 5.650.678 15.569.700
-  > 42.524.820 45.061.173 45.678.335 58.266.200
-  > Kommunalpauschale 1.631.729 1.634.935 923.014 0
-  > Investitionspauschale 2.551.871 2.554.777 3.076.821 3.076.800
-
 - Kreisumlage _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 24, Vorbericht)_
 
   > Die Kreisumlage ist ein Mittel des Finanzausgleiches. Da die Landkreise über kein eigenes
@@ -3651,23 +8828,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > kreisangehörigen Gemeinden.
   > Zum Vorjahr haben sich die Umlagegrundlagen um 17.912,8 TEUR reduziert.
   > -EUR-
-  > SKZ SKZ vorl. SKZ Abweichung
-  > Umlagegrundlagen
-  > 2021 2022 2023 2022 / 2023
-  > SKZ Grundsteuer A 2.485.439 2.480.798 2.492.712 11.914
-  > SKZ Grundsteuer B 20.296.468 21.169.542 21.052.710 -116.832
-  > SKZ Gewerbesteuer 99.508.573 113.934.606 89.201.368 -24.733.238
-  > Anteile der
-  > 61.276.533 60.461.178 62.073.717 1.612.539
-  > Einkommenssteuer
-  > Anteile an der
-  > 14.625.366 16.333.367 16.027.415 -305.952
-  > Umsatzsteuer
-  > Zuweisung zum Ausgleich
-  > 0 0 3.089.829 3.089.829
-  > weiterer Steuerausfälle
-  > Schlüsselzuweisungen 22.605.801 22.532.798 25.061.694 2.528.896
-  > 220.798.180 236.912.289 218.999.445 -17.912.844
   > (vorläufige Berechnung der Steuerkraftmesszahlen vom 22.07.2022)
 
 - Kreisumlage (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 25, Vorbericht)_
@@ -3681,30 +8841,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > im Vergleich zum Vorjahr eine höhere Kreisumlage an den Landkreis zu zahlen haben.
   > Aus der folgenden Tabelle ist die vorläufige Berechnung der Kreisumlage für die kreisan-
   > gehörigen Städte und Gemeinden zu entnehmen.
-  > Festsetzung Festsetzung Planung
-  > EUR Differenz
-  > 2021 2022 2023
-  > Bad Dürrenberg, Stadt 4.252.684 3.946.484 4.518.524 572.040
-  > Bad Lauchstädt, Goethestadt 2.867.956 3.287.168 3.509.612 222.444
-  > Barnstädt 368.276 312.647 437.122 124.475
-  > Braunsbedra, Stadt 3.892.778 3.699.615 4.149.411 449.796
-  > Farnstädt 608.991 670.581 613.525 -57.056
-  > Kabelsketal 4.602.055 6.157.124 5.263.796 -893.328
-  > Landsberg, Stadt 8.571.102 8.624.290 10.386.149 1.761.859
-  > Leuna, Stadt 21.535.545 26.829.862 10.109.717 -16.720.145
-  > Wettin-Löbejün, Stadt 3.698.935 3.523.174 4.182.709 659.535
-  > Merseburg, Stadt 15.078.682 15.881.750 16.705.591 823.841
-  > Mücheln (Geiseltal), Stadt 3.085.336 3.164.983 3.314.549 149.566
-  > Nemsdorf-Göhrendorf 329.344 305.863 466.747 160.884
-  > Obhausen 852.164 705.324 846.701 141.377
-  > Petersberg 3.709.033 3.982.929 4.128.963 146.034
-  > Querfurt, Stadt 3.917.302 3.618.142 4.389.172 771.030
-  > Salzatal 4.220.298 4.189.253 4.718.715 529.462
-  > Schkopau 6.715.293 6.745.376 8.977.335 2.231.959
-  > Schraplau, Stadt 336.349 408.813 460.412 51.599
-  > Steigra 340.041 580.195 403.475 -176.720
-  > Teutschenthal 5.073.318 4.607.183 5.274.369 667.186
-  > 94.055.482 101.240.756 92.856.594 -8.384.162
 
 - Wesentliche Änderungen im Vergleich zum Haushaltsplan 2022 Mehrbedarf/Belastung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 25, Vorbericht)_
 
@@ -3762,9 +8898,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > bestand durch die Fehlbeträge im Ergebnishaushalt auf minus 23.562,5 TEUR.
   > In Abhängigkeit des Mittelabflusses ist davon auszugehen, dass der Landkreis ab dem HHJ
   > 2025 Liquiditätskredite in Anspruch nehmen muss.
-  > TEUR HHJ HHJ HHJ HH 2024 HHJ 2025 HHJ 2026
-  > 2021 2022 2023
-  > Finanzmittelbestand 36.350,5 30.302,3 10.714,2 4.239,2 -9.685,4 -23.862,5
 
 - Verschuldung des Landkreises _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 30, Vorbericht)_
 
@@ -3773,33 +8906,8 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Auszahlungen für die Tilgung von Krediten sind in Höhe von 4.000,0 TEUR geplant.
   > Der planmäßige Schuldenstand zum 31.12.2023 beträgt 48.609,0 TEUR.
   > Entwicklung der Verschuldung
-  > -TEUR- Ist 2016 Ist 2017 Ist 2018 Ist 2019 Ist 2020 Ist 2021 Plan 2022 Plan 2023
-  > + HER + HER + HER + HER + HER
-  > Verschuldung 59.292,0 54.187,5 51.150,2 48.167,6 47.816,2 47.771,2 48.609,0 48.609,0
-  > Einwohner 185.951 185.494 184.582 183.815 183.434 182.814 180.990 179.900
-  > EUR/EW 318,86 292,13 277,11 262,04 260,67 261,31 268,57 270,20
   > Verschuldung
-  > 60.000
-  > 56.000
-  > 52.000
-  > 48.000
-  > 44.000
-  > 2016 2017 2018 2019 2020 2021 Plan 2022 Plan 2023
   > Entwicklung des Schuldendienstes (ordentliche Tilgung)
-  > -TEUR- 2016 2017 2018 2019 Ist 2020 Ist 2021 Plan Plan
-  > 2022 2023
-  > Schuldendienst 5.667,8 5.671,4 5.693,9 6.279,9 5.208,7 4.039,6 4.026,1 4.546,3
-  > Zinsen (inkl. Guthaben) 723,9 566,8 506,7 382,2 307,3 244,6 246,1 546,3
-  > Tilgung 4.943,9 5.104,6 5.187,2 5.897,7 4.901,4 3.795,0 3.780,0 4.000,0
-  > Tilgung Zinsen
-  > 7.000
-  > 6.000
-  > 5.000
-  > 4.000
-  > 3.000
-  > 2.000
-  > 1.000
-  > 0
   > 2016 2017 2018 2019 2020 2021 Plan 2022 Plan 2023
 
 - Abschreibungen inkl. Wertveränderung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 31, Vorbericht)_
@@ -3808,28 +8916,9 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Nettoabschreibungen inkl. Wertveränderung betragen 6.113,1 TEUR. Damit werden die
   > Auszahlungen für die Tilgung der Kommunalkredite im HHJ 2023 über die Nettoab-
   > schreibungen erwirtschaftet.
-  > Finanzplan Finanzplan Finanzplan
-  > in TEUR Plan 2022 Plan 2023 2024 2025 2026
-  > Abschreibungen 12.349,9 14.688,1 15.171,6 15.974,6 15.786,7
-  > Wertveränderungen 0,0 50,0 0,0 0,0 0,0
-  > Erträge aus Auflösung SoPo 6.266,4 8.625,0 8.840,8 9.531,9 9.309,4
-  > davon
-  > Auflösung von Sonderposten 3.985,0 6.281,0 6.416,5 7.015,2 6.686,1
-  > Auflösung von Sonderposten
-  > aus der Investpauschale 1.811,5 1.901,6 1.981,9 2.076,2 2.190,5
-  > Auflösung von sonst. Sonder-
-  > posten 469,9 442,4 442,4 440,5 432,8
-  > Nettoabschreibungen
-  > inkl. Wertveränderungen 6.083,5 6.113,1 6.330,8 6.442,7 6.477,3
-  > Tilgung 3.780,0 4.000,0 3.850,0 3.560,0 4.300,0
 
 - Unterhaltung der Grundstücke und baulichen Anlagen sowie Kreisstraßen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 38, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > Werterhaltung
-  > Werterhaltung Hochbau 3.151.275,45 4.756.400 4.786.900
-  > Werterhaltung Tiefbau 4.175.026,21 3.421.800 4.113.400
-  > Zuschuss/Überschuss Werterhaltung -7.326.301,66 -8.178.200 -8.900.300
   > Der Zuschuss für die Werterhaltung im Hoch- und Tiefbau erhöht sich zum Vorjahr um
   > 722,1 TEUR. Die Einzelmaßnahmen sind in der Anlage 1 zum Vorbericht dargestellt.
   > Hinweis: In den Teilbudgets sind die Personalkosten, die Werterhaltung und die
@@ -4077,70 +9166,1566 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >  Abschreibungen 2.113,1 TEUR
   >  Entnahme Sonderrücklage 1.732,2 TEUR
 
+- Entwicklung des Vermögens – Entwicklung des Eigenkapitals _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 21, Vorbericht)_
+
+
+| EUR | 2017 | 2018 | 2019 | 2020 | 2021 |
+|---|---|---|---|---|---|
+| Eigenkapital | 101.748.388,77 | 111.621.591,83 | 113.878.566,35 | 124.407.871,47 | 130.081.370,81 |
+| Rücklagen | 5.809.800,00 | 12.712.420,72 | 21.872.558,38 | 21.872.558,38 | 26.562.807,85 |
+| Sonderrücklage | 13.425.104,12 | 10.753.753,17 | 4.173.365,90 | 5.085.716,32 | 6.489.422,88 |
+| Jahresüberschuss | 7.155.711,54 | 9.837.323,06 | 2.897.967,66 | 10.449.415,12 | 5.801.276,91 |
+
+- Entwicklung des Vermögens – Bilanzkennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 21, Vorbericht)_
+
+
+| Bilanzkennzahlen in % | Bilanz 2014 | Bilanz 2015 | Bilanz 2016 | Bilanz 2017 | Bilanz 2018 | Bilanz 2019 | Bilanz 2020 | Bilanz 2021 | Entwicklung 2020/2021 |
+|---|---|---|---|---|---|---|---|---|---|
+| Anlagenintensität | 82,28 | 80,22 | 80,72 | 78,49 | 76,14 | 74,66 | 72,76 | 75,74 | 2,98 |
+| Eigenkapitalquote I | 66,07 | 67,24 | 67,88 | 69,68 | 72,7 | 75,47 | 77,41 | 77,91 | 0,50 |
+| Eigenkapitalquote II | 31,4 | 31,41 | 33,23 | 34,92 | 37,4 | 36,88 | 39,04 | 39,60 | 0,56 |
+| Fremdkapitalquote | 31,99 | 31,02 | 29,56 | 28,74 | 25,91 | 22,37 | 19,95 | 20,62 | 0,67 |
+| Verschuldungsgrad | 48,05 | 45,75 | 42,99 | 41,25 | 35,64 | 29,65 | 25,77 | 26,46 | 0,69 |
+| Deckungsgrad A | 80,91 | 84,52 | 85,2 | 88,78 | 95,48 | 101,07 | 106,40 | 102,86 | -3,54 |
+| Liquidität 1. Grades | 70,39 | 92,65 | 98,83 | 110 | 150,42 | 149,93 | 193,02 | 135,71 | -57,31 |
+| Liquidität 2. Grades | 112,93 | 139,78 | 159,26 | 182,88 | 224 | 273,72 | 340,94 | 257,38 | -83,56 |
+
+- Erträge – -EUR- _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 22, Vorbericht)_
+
+
+| Pos. | Inhalt | Erträge 2022 | Erträge 2023 | Differenz |
+|---|---|---|---|---|
+| 1 | Steuern und ähnliche Abgaben (Sonder- bedarfs-/Bundesergänzungszuweisungen, Umsetzung SGB II) | 6.730.000 | 4.682.000 | -2.048.000 |
+| 2 | Zuwendungen und allgemeine Umlagen | 279.153.900 | 296.057.700 | 16.903.800 |
+| 3 | sonstige Transfererträge | 2.982.600 | 4.998.100 | 2.015.500 |
+| 4 | öffentlich-rechtliche Leistungsentgelte | 20.023.600 | 20.289.600 | 266.000 |
+| 5 | privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen | 52.463.300 | 62.407.000 | 9.943.700 |
+| 6 | sonstige ordentliche Erträge | 7.006.100 | 10.626.600 | 3.620.500 |
+| 7 | Finanzerträge | 129.900 | 351.600 | 221.700 |
+| 8 | aktivierte Eigenleistungen, Bestandsverände- rungen | 0 | 0 | 0 |
+| 9 | ordentliche Erträge | 368.489.400 | 399.412.600 | 30.923.200 |
+
+- Aufwendungen – -EUR- _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 23, Vorbericht)_
+
+
+| Pos. | Inhalt | Aufwendungen | Aufwendungen | Differenz |
+|---|---|---|---|---|
+|  |  | 2022 | 2023 |  |
+| 10 | Personalaufwendungen | 63.602.000 | 66.290.100 | 2.688.100 |
+| 11 | Versorgungsaufwendungen | 0 | 0 | 0 |
+| 12 | Aufwendungen für Sach- und Dienstleistungen | 35.218.400 | 42.429.100 | 7.210.700 |
+| 13 | Transferaufwendungen | 145.039.100 | 159.696.700 | 14.657.600 |
+| 14 | sonstige ordentliche Aufwendungen | 117.130.300 | 133.487.600 | 16.357.300 |
+| 15 | Zinsen und sonstige Finanzaufwendungen | 758.700 | 576.200 | -182.500 |
+| 16 | bilanzielle Abschreibungen | 12.349.900 | 14.688.100 | 2.338.200 |
+| 17 | ordentliche Aufwendungen | 374.098.400 | 417.167.800 | 43.069.400 |
+
+- Leistungen aus dem Finanzausgleich _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 24, Vorbericht)_
+
+
+| -EUR- | Festsetzung | Festsetzung | Festsetzung 2022 | Plan 2023 |
+|---|---|---|---|---|
+|  | 2020 | 2021 |  |  |
+| Auftragskostenpauschale | 17.200.746 | 17.241.957 | 23.461.191 | 24.564.300 |
+| 1. FRG | 400.566 | 401.293 | 0 | 0 |
+| 2. FRG | 403.263 | 403.995 | 0 | 0 |
+| 2. FRG | 25.698 | 25.756 | 0 | 0 |
+| BEZ SGB II | 6.445.036 | 6.519.898 | 4.281.157 | 5.640.400 |
+| BEZ Hilfe zur Erziehung | 6.126.513 | 6.152.542 | 7.691.194 | 7.864.000 |
+| BEZ Schülerbeförderung | 2.015.174 | 2.017.598 | 1.982.226 | 2.019.200 |
+| BEZ Kreisstraßen | 2.616.285 | 2.616.285 | 2.611.889 | 2.608.600 |
+| Schlüsselzuweisungen | 7.291.539 | 9.681.849 | 5.650.678 | 15.569.700 |
+|  | 42.524.820 | 45.061.173 | 45.678.335 | 58.266.200 |
+| Kommunalpauschale | 1.631.729 | 1.634.935 | 923.014 | 0 |
+| Investitionspauschale | 2.551.871 | 2.554.777 | 3.076.821 | 3.076.800 |
+
+- Kreisumlage – -EUR- _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 24, Vorbericht)_
+
+
+| Umlagegrundlagen | SKZ | SKZ | vorl. SKZ | Abweichung 2022 / 2023 |
+|---|---|---|---|---|
+|  | 2021 | 2022 | 2023 |  |
+| SKZ Grundsteuer A | 2.485.439 | 2.480.798 | 2.492.712 | 11.914 |
+| SKZ Grundsteuer B | 20.296.468 | 21.169.542 | 21.052.710 | -116.832 |
+| SKZ Gewerbesteuer | 99.508.573 | 113.934.606 | 89.201.368 | -24.733.238 |
+| Anteile der Einkommenssteuer | 61.276.533 | 60.461.178 | 62.073.717 | 1.612.539 |
+| Anteile an der Umsatzsteuer | 14.625.366 | 16.333.367 | 16.027.415 | -305.952 |
+| Zuweisung zum Ausgleich weiterer Steuerausfälle | 0 | 0 | 3.089.829 | 3.089.829 |
+| Schlüsselzuweisungen | 22.605.801 | 22.532.798 | 25.061.694 | 2.528.896 |
+|  | 220.798.180 | 236.912.289 | 218.999.445 | -17.912.844 |
+
+- Kreisumlage – gehörigen Städte und Gemeinden zu entnehmen. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 25, Vorbericht)_
+
+
+| EUR | Festsetzung 2021 | Festsetzung 2022 | Planung 2023 | Differenz |
+|---|---|---|---|---|
+| Bad Dürrenberg, Stadt | 4.252.684 | 3.946.484 | 4.518.524 | 572.040 |
+| Bad Lauchstädt, Goethestadt | 2.867.956 | 3.287.168 | 3.509.612 | 222.444 |
+| Barnstädt | 368.276 | 312.647 | 437.122 | 124.475 |
+| Braunsbedra, Stadt | 3.892.778 | 3.699.615 | 4.149.411 | 449.796 |
+| Farnstädt | 608.991 | 670.581 | 613.525 | -57.056 |
+| Kabelsketal | 4.602.055 | 6.157.124 | 5.263.796 | -893.328 |
+| Landsberg, Stadt | 8.571.102 | 8.624.290 | 10.386.149 | 1.761.859 |
+| Leuna, Stadt | 21.535.545 | 26.829.862 | 10.109.717 | -16.720.145 |
+| Wettin-Löbejün, Stadt | 3.698.935 | 3.523.174 | 4.182.709 | 659.535 |
+| Merseburg, Stadt | 15.078.682 | 15.881.750 | 16.705.591 | 823.841 |
+| Mücheln (Geiseltal), Stadt | 3.085.336 | 3.164.983 | 3.314.549 | 149.566 |
+| Nemsdorf-Göhrendorf | 329.344 | 305.863 | 466.747 | 160.884 |
+| Obhausen | 852.164 | 705.324 | 846.701 | 141.377 |
+| Petersberg | 3.709.033 | 3.982.929 | 4.128.963 | 146.034 |
+| Querfurt, Stadt | 3.917.302 | 3.618.142 | 4.389.172 | 771.030 |
+| Salzatal | 4.220.298 | 4.189.253 | 4.718.715 | 529.462 |
+| Schkopau | 6.715.293 | 6.745.376 | 8.977.335 | 2.231.959 |
+| Schraplau, Stadt | 336.349 | 408.813 | 460.412 | 51.599 |
+| Steigra | 340.041 | 580.195 | 403.475 | -176.720 |
+| Teutschenthal | 5.073.318 | 4.607.183 | 5.274.369 | 667.186 |
+|  | 94.055.482 | 101.240.756 | 92.856.594 | -8.384.162 |
+
+- Finanzhaushalt/Verschuldung Liquidität – 2025 Liquiditätskredite in Anspruch nehmen muss. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 29, Vorbericht)_
+
+
+| TEUR | HHJ | HHJ | HHJ | HH 2024 | HHJ 2025 | HHJ 2026 |
+|---|---|---|---|---|---|---|
+|  | 2021 | 2022 | 2023 |  |  |  |
+| Finanzmittelbestand | 36.350,5 | 30.302,3 | 10.714,2 | 4.239,2 | -9.685,4 | -23.862,5 |
+
+- Verschuldung des Landkreises – Entwicklung der Verschuldung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 30, Vorbericht)_
+
+
+| -TEUR- | Ist 2016 + HER | Ist 2017 |  | Ist 2018 + HER | Ist 2019 + HER |  | Ist 2020 + HER | Ist 2021 + HER |  | Plan 2022 |  | Plan 2023 |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Verschuldung | 59.292,0 | 54.187,5 |  | 51.150,2 | 48.167,6 |  | 47.816,2 | 47.771,2 |  | 48.609,0 |  | 48.609,0 |  |
+| Einwohner | 185.951 |  | 185.494 | 184.582 |  | 183.815 | 183.434 |  | 182.814 |  | 180.990 |  | 179.900 |
+| EUR/EW | 318,86 | 292,13 | 292,13 | 277,11 | 262,04 | 262,04 | 260,67 | 261,31 | 261,31 | 268,57 | 268,57 | 270,20 | 270,20 |
+
+- Verschuldung des Landkreises – Verschuldung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 30, Vorbericht)_
+
+
+|  | 16 2017 2018 2019 2020 2021 Plan 2022 Plan |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | ng des Schuldendienstes (ordentliche Tilgung) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| -TEUR- | -TEUR- | 2016 |  | 2017 |  | 2018 |  | 2019 |  | Ist 2020 |  | Ist 2021 |  |  | Plan |  | Plan |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2022 |  | 2023 |
+| Schuld | endienst |  | 5.667,8 |  | 5.671,4 |  | 5.693,9 |  | 6.279,9 |  | 5.208,7 |  | 4.039,6 |  | 4.026,1 |  | 4.546,3 |
+| Zinsen ( | inkl. Guthaben) |  | 723,9 |  | 566,8 |  | 506,7 |  | 382,2 |  | 307,3 |  | 244,6 |  | 246,1 |  | 546,3 |
+| Tilgung |  | 4.943,9 | 4.943,9 | 5.104,6 | 5.104,6 | 5.187,2 | 5.187,2 | 5.897,7 | 5.897,7 | 4.901,4 | 4.901,4 | 3.795,0 | 3.795,0 | 3.780,0 | 3.780,0 | 4.000,0 | 4.000,0 |
+|  | Tilgung Zinsen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+- Abschreibungen inkl. Wertveränderung – schreibungen erwirtschaftet. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 31, Vorbericht)_
+
+
+| in TEUR | Plan 2022 | Plan 2023 | Finanzplan 2024 | Finanzplan 2025 | Finanzplan 2026 |
+|---|---|---|---|---|---|
+| in TEUR |  |  |  |  |  |
+| Abschreibungen | 12.349,9 | 14.688,1 | 15.171,6 | 15.974,6 | 15.786,7 |
+| Wertveränderungen | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 |
+| Erträge aus Auflösung SoPo | 6.266,4 | 8.625,0 | 8.840,8 | 9.531,9 | 9.309,4 |
+| davon |  |  |  |  |  |
+| Auflösung von Sonderposten | 3.985,0 | 6.281,0 | 6.416,5 | 7.015,2 | 6.686,1 |
+| Auflösung von Sonderposten aus der Investpauschale | 1.811,5 | 1.901,6 | 1.981,9 | 2.076,2 | 2.190,5 |
+| Auflösung von sonst. Sonder- posten | 469,9 | 442,4 | 442,4 | 440,5 | 432,8 |
+| Nettoabschreibungen | 6.083,5 | 6.113,1 | 6.330,8 | 6.442,7 | 6.477,3 |
+| inkl. Wertveränderungen |  |  |  |  |  |
+| Tilgung | 3.780,0 | 4.000,0 | 3.850,0 | 3.560,0 | 4.300,0 |
+| Tilgung |  |  |  |  |  |
+
+- Abbildung 2 – Planstellen und Stellen 2023 gesamt [Bildtabelle, abgeschrieben] _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 33, Vorbericht)_
+
+
+| Stellenart | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+|---|---|---|---|---|---|---|
+| Planstellen Beamte | 148,150 | 147,150 | 143,000 | 141,000 | 141,000 | 135,000 |
+| Planstellen Beamte Sondervermögen | 9,850 | 8,850 | 9,000 | 8,000 | 8,000 | 6,000 |
+| Stellen Beschäftigte | 770,616 | 754,766 | 754,591 | 757,141 | 783,191 | 798,146 |
+| Stellen Beschäftigte Sondervermögen | 1,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |
+| Dauerstellen gesamt | 929,616 | 910,766 | 906,591 | 906,141 | 932,191 | 939,146 |
+| davon - Zeitausgleichsanteile (40h auf 39h) | x | x | x | x | x | 3,955 |
+| davon - neue Dauerstellen | 29,500 | 0,000 | 0,000 | 0,000 | 26,050 | 4,000 |
+| davon - Stellenpool (Auslernerstellen) | 6,700 | 5,500 | 5,000 | 10,000 | 10,000 | 10,000 |
+| davon - BEM-Stellen | 0,000 | 0,000 | 6,000 | 6,000 | 6,000 | 7,000 |
+| nachrichtlich: Ist-Besetzung der Soll-Stellen (jeweils zum 30.06. des Vorjahres) | 828,076 | 810,265 | 818,981 | 809,798 | 824,299 | 832,611 |
+| anteilige Besetzung | 89,08% | 88,97% | 90,34% | 89,37% | 88,43% | 89,32% |
+
+- Abbildung 3 - Entwicklung der befristeten Stellen und Projektstellen (Stand 07/2022) [Bildtabelle, abgeschrieben] _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 36, Vorbericht)_
+
+
+| Stellenart | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+|---|---|---|---|---|---|---|
+| befristete Stellen – haushaltsfinanziert | 10,600 | 27,500 | 26,100 | 38,800 | 27,500 | 34,090 |
+| Einarbeitungsstellen (inkl. ATZ) | 0,000 | 8,000 | 16,300 | 16,000 | 11,000 | 9,300 |
+| befristete Stellen | 10,600 | 35,500 | 42,400 | 54,800 | 38,500 | 43,390 |
+| (teil-)refinanzierte Projektstellen | 17,800 | 19,800 | 16,800 | 15,300 | 24,150 | 21,200 |
+
+- Durchschnittliche Stellenbesetzung – nednediehcssua _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 37, Vorbericht)_
+
+
+|  | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---|---|---|---|---|---|---|---|---|
+| Ausscheidende Mitarbeiter | 6 | 14 | 15 | 26 | 18 | 24 | 21 | 26 | 36 |
+
+- Unterhaltung der Grundstücke und baulichen Anlagen sowie Kreisstraßen – Unterhaltung der Grundstücke und baulichen Anlagen sowie Kreisstraßen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 38, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+|  | Ergebnis 2021 | Plan 2022 |  |
+| Werterhaltung |  |  |  |
+| Werterhaltung Hochbau | 3.151.275,45 | 4.756.400 | 4.786.900 |
+| Werterhaltung Tiefbau | 4.175.026,21 | 3.421.800 | 4.113.400 |
+| Zuschuss/Überschuss Werterhaltung | -7.326.301,66 | -8.178.200 | -8.900.300 |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 1/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 75, Vorbericht)_
+
+> Titel: Erhaltungsaufwand 2022-2026 - Hochbau (in TEUR) Anlage 1
+
+| Produkt / Sachkonto | 2022 | 2023 | 2024 | 2025 | 2026 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| VG Schloss Merseburg - 01 |  |  |  |  |  |  |
+| 11171-521100 | 40,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. Werterhaltung |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Erneuerung GLT/DDC Ostflügel |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Erneuerung, Sanierung Zugangstüren |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 322a |
+|  |  |  |  |  |  | HH-Vermerk: Ausschreibung Ausführung als Gesamt- |
+|  |  |  |  |  | 0,0 |  |
+|  |  |  |  |  |  | maßnahme in 2023 in Höhe von insgesamt 43,0 T€ |
+|  | 0,0 | 23,0 | 20,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 2,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 50,0 | 98,0 | 72,0 | 50,0 | 50,0 |  |
+| 11171-521101 | 25,4 | 24,8 | 24,8 | 24,8 | 24,8 | Wartung baulicher Anlagen |
+|  |  |  |  |  |  | HH-Vermerk: Ausschreibung Ausführung als Gesamt- |
+| 11171-521102-01.0201 |  |  |  |  |  |  |
+|  |  |  |  |  |  | maßnahme in 2023 in Höhe von insgesamt 1.100,0 T€ |
+|  |  |  |  |  |  | Sanierung Fenster (1. BA - Westflügel, westliche Fassade): |
+|  |  |  |  |  |  | Sanierungsarbeiten lt. Gutachten/Sanierung Sandstein- |
+|  |  | 100,0 | 650,0 | 350,0 | 0,0 |  |
+|  |  |  |  |  |  | gewände/Restaurierung Sandsteinelemente einschl. Kosten |
+|  |  |  |  |  |  | für Sanierung der Büroeinheiten |
+|  |  |  |  |  |  | Sanierung innerer Schlosshof inkl. Entwässerung |
+| 11171-521102-01.0301 | 0,0 | 0,0 | 0,0 | 0,0 | 400,0 |  |
+|  |  |  |  |  |  | einschl. archäologische Untersuchungen - 800 T€ |
+| 11171-521102-01.0401 | 0,0 | 80,0 | 0,0 | 0,0 | 0,0 | Umbau Heizung EG Ostflügel |
+| 11171-521102 gesamt | 0,0 | 180,0 | 650,0 | 350,0 | 400,0 |  |
+| VG Vorschloss - 02 |  |  |  |  |  |  |
+| 11171-521100 | 5,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 9,5 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,3 | 0,0 | 0,0 | 0,0 | 0,3 | Blitzschutzprüfung |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 003 |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Verbesserung der Akustik Kantine |
+| 11171-521100 gesamt | 15,3 | 15,0 | 15,0 | 24,5 | 45,3 |  |
+| 11171-521101 | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | Wartung baulicher Anlagen zzgl. Wartung Fettabscheider |
+| VG Amtsvorschloss - 03 |  |  |  |  |  |  |
+| 11171-521100 | 5,0 | 5,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Flächen unter Akaden |
+|  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Erneuerung GLT/DDC AVS |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 10,0 | 25,0 | 5,5 | 5,0 | 5,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 2/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 76, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 11171-521101 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | Wartung baulicher Anlagen |
+| 11171-521102 |  |  |  |  |  |  |
+|  |  |  |  |  |  | Sanierung Sekundärsystem Heizung / Sanierung |
+| 11171-521102-01.0302 | 0,0 | 0,0 | 0,0 | 0,0 | 167,0 |  |
+|  |  |  |  |  |  | Sanitärräume / Wasser- Leitungsnetz - 380 T€ |
+| 11171-521102 gesamt | 0,0 | 0,0 | 0,0 | 0,0 | 167,0 |  |
+| VG Domplatz 2 - 04 |  |  |  |  |  |  |
+| 11171-521100 | 14,5 | 24,5 | 24,5 | 24,5 | 24,5 | Allg. WE |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 103 |
+|  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+| 11171-521100 gesamt | 25,0 | 49,5 | 24,5 | 24,5 | 25,0 |  |
+| 11171-521101 | 9,4 | 9,4 | 9,4 | 9,4 | 9,4 | Wartung baulicher Anlagen |
+| 11171-521102 |  |  |  |  |  |  |
+| 11171-521102-01.0104 | 160,0 | 0,0 | 625,0 | 0,0 | 0,0 | Umbau Nutzflächen Katastrophenschutzstab |
+| 11171-521102 gesamt | 160,0 | 0,0 | 625,0 | 0,0 | 0,0 |  |
+| VG Domstraße 4 - 05 |  |  |  |  |  |  |
+| 11171-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 208, 311 |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Instandsetzung Fluchttreppe außen |
+|  | 0,0 | 20,0 | 0,0 | 0,0 | 0,0 | Parkett Treppenhaus |
+|  | 0,0 | 0,0 | 8,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 32,0 | 42,0 | 20,3 | 12,0 | 12,0 |  |
+| 11171-521101 | 8,3 | 5,0 | 5,0 | 5,0 | 5,0 | Wartung baulicher Anlagen (Dachwartung) |
+| VG Oberaltenburg - 07 |  |  |  |  |  |  |
+| 11171-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Umstellung Heizung von Öl auf Fernwärne |
+| 11171-521100 gesamt | 10,0 | 40,0 | 10,3 | 10,0 | 10,0 |  |
+| 11171-521101 | 19,3 | 18,0 | 18,0 | 18,0 | 18,0 | Wartung baulicher Anlagen (Dachwartung) |
+| VG Kloster 4 - 08 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 11171-521100 | 0,0 | 0,0 | 0,0 | 0,0 | 10,0 | Erneuerung Fußbodenbeläge 10 Räume (Frau Springer) |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Umstellung Heizung von Gas auf Fernwärne |
+|  | 0,0 | 0,0 | 7,3 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 15,0 | 30,0 | 22,6 | 15,0 | 25,0 |  |
+| 11171-521101 | 9,8 | 9,0 | 9,0 | 9,0 | 9,0 | Wartung baulicher Anlagen (Dachwartung) |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 3/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 77, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | HH-Vermerk: Ausschreibung Ausführung als Gesamt- |
+| 11171-521102-01.0308 |  |  |  |  |  |  |
+|  |  |  |  |  |  | maßnahme in 2023 in Höhe von insgesamt 335,0,0 T€ |
+|  |  |  |  |  |  | San. Regenwasser/Abdichtung Kelleraußenwände/ barrierefreier |
+|  | 0,0 | 70,0 | 265,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | Zugang (Planung 2023, Realisierung 2024) |
+| 11171-521102 gesamt | 0,0 | 70,0 | 265,0 | 0,0 | 0,0 |  |
+| VG Amtshäuser StVA - 09 |  |  |  |  |  |  |
+| 11171-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 90,0 | 0,0 | 0,0 | 0,0 | 0,0 | Bauleistungen im Zusammenhang mit angedachten Umzug |
+| 11171-521100 gesamt | 100,0 | 10,0 | 15,0 | 10,0 | 10,0 |  |
+| 11171-521101 | 16,4 | 16,4 | 16,4 | 16,4 | 16,4 | Wartung baulicher Anlagen |
+| VG Blösien - 12 |  |  |  |  |  |  |
+| 11171-521100 | 23,3 | 23,3 | 23,3 | 23,3 | 23,3 | Allg. WE |
+|  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | Geb. 12 Pflasterarbeiten |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 10,0 | Geb. 12 Malerarbeiten |
+|  | 0,0 | 0,0 | 6,5 | 6,0 | 0,0 | Prüfung der ortsfesten elektr. Anlage |
+|  | 2,5 | 0,0 | 0,6 | 2,3 | 0,0 | Blitzschutzprüfung an verschiedenen Gebäuden |
+| 11171-521100 gesamt | 25,8 | 48,3 | 30,4 | 31,6 | 33,3 |  |
+| 11171-521101 | 8,1 | 8,1 | 8,1 | 8,1 | 8,1 | Wartung baulicher Anlagen |
+| VG Kirchplan Querfurt - 13 |  |  |  |  |  |  |
+| 11171-521100 | 5,0 | 5,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | San. Sanitärinstallationen aufgr. akuter Wasserschäden |
+|  | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,4 | 5,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Blitzschutzprüfung |
+| 11171-521100 gesamt | 5,0 | 5,0 | 5,8 | 10,0 | 5,0 |  |
+| 11171-521101 | 1,7 | 1,7 | 1,7 | 1,7 | 1,7 | Wartung baulicher Anlagen |
+| VG Roßplatz Querfurt - 14 |  |  |  |  |  |  |
+| 11171-521100 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Allg. WE |
+|  | 0,0 | 2,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 11171-521100 gesamt | 1,0 | 3,0 | 1,0 | 1,0 | 1,0 |  |
+| Deponie Nemsdorf - 15 |  |  |  |  |  |  |
+| 11171-521100 | 0,5 | 0,7 | 0,5 | 0,5 | 0,5 | Allg. WE / Blitzschutzprüfung |
+| Leerstehende Gebäude - 17 |  |  |  |  |  |  |
+| 11171-521100 | 8,0 | 8,0 | 8,0 | 8,0 | 8,0 | Allg. WE |
+| sonst. Grundstücke - 18 |  |  |  |  |  |  |
+| 11171-521100 | 12,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+| Hansering Halle - 19 |  |  |  |  |  |  |
+| 11171-521100 | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 | Allg. WE |
+|  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten durch Auszug aus Mietobjekt + Einzug Jugendamt |
+| 11171-521100 gesamt | 0,5 | 25,5 | 0,5 | 0,5 | 0,5 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 4/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 78, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Museum Petersberg - 20 |  |  |  |  |  |  |
+| 11171-521101 | 0,3 | 0,0 | 0,0 | 0,0 | 0,0 | Wartung baulicher Anlagen |
+| Fritz-Haber-Str. 7a - 27 |  |  |  |  |  |  |
+| 11171-521100 | 15,0 | 15,0 | 15,8 | 15,0 | 15,0 | Allg. WE / Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 4,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 11171-521100 gesamt | 15,0 | 15,0 | 15,8 | 19,0 | 15,0 |  |
+| 11171-521101 | 13,0 | 17,0 | 17,0 | 17,0 | 17,0 | Wartung baulicher Anlagen (inkl. Dachwartung/Lüftung) |
+| Zentrale Leistungen VWG |  |  |  |  |  |  |
+| 11171-521102-01.0100 | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | allgemeine Havarieleistungen |
+| Summe 521100 | 375,1 | 475,0 | 307,2 | 281,6 | 305,6 | Allgemeine Werterhaltung |
+| Summe 521101 | 122,8 | 120,5 | 120,5 | 120,5 | 120,5 | Wartung baulicher Anlagen |
+| Summe 521102 | 160,0 | 250,0 | 1.540,0 | 350,0 | 567,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Verwaltung gesamt | 657,9 | 845,5 | 1.967,7 | 752,1 | 993,1 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 5/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 79, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Museum Merseburg |  |  |  |  |  |  |
+| 25211-521100 | 19,0 | 19,0 | 19,0 | 19,0 | 19,0 | Allg. WE |
+|  | 0,0 | 13,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 25211-521100 gesamt | 19,0 | 32,0 | 19,5 | 19,0 | 19,0 |  |
+| 25211-521101 | 6,6 | 6,8 | 6,8 | 6,8 | 6,8 | Wartung baulicher Anlagen |
+| 25211-521102 |  |  |  |  |  |  |
+| 25211-521102-01.0122 | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 | Sanierung Keller-Nordwand |
+| 25211-521102-01.0222 | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 | Fortführung Kellersanierung / Innenausbau Altan |
+| 25211-521102-01.0522 | 90,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung EMA |
+|  |  |  |  |  |  | Erweiterung Wasser-/Abwasserinstallation; Einbau |
+| 25211-521102-01.0622 | 0,0 | 20,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | Schlammfangbecken |
+| 25211-521102-01.0722 | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Handläufe Zugänge Davidspforte, Hofstube |
+| 25211-521102 gesamt | 90,0 | 80,0 | 30,0 | 0,0 | 0,0 |  |
+| Burganlage Querfurt |  |  |  |  |  |  |
+| 25212-521100 | 40,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE (Umbau neues Büro Amtshaus DG, Kasse) |
+|  | 0,0 | 7,2 | 0,5 | 0,3 | 0,0 | Prüfung der ortsfesten elektrischen Anlagen |
+|  | 27,0 | 6,0 | 0,0 | 0,0 | 0,0 | Mängelbeseitigung nach Prüfung ortsfester elektrischer Anlagen |
+|  | 1,9 | 0,6 | 0,0 | 0,0 | 1,9 | Blitzschutzprüfung an verschiedenen Gebäuden |
+| 25212-521100 gesamt | 68,9 | 43,8 | 30,5 | 30,3 | 31,9 |  |
+| 25212-521101 | 17,7 | 30,7 | 30,7 | 30,7 | 30,7 | Wartung baulicher Anlagen + Wartung Dächer |
+| Fortführung Burganlage Querfurt |  |  |  |  |  |  |
+| 25212-521102 |  |  |  |  |  |  |
+| 25212-521102-01.0323 | 252,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung historische westliche Burggartenmauern |
+| 25212-521102-01.0423 | 0,0 | 0,0 | 40,0 | 0,0 | 0,0 | Sanierung Toiletten Fürstenkeller |
+| 25212-521102.01.0923 | 0,0 | 60,0 | 0,0 | 0,0 | 0,0 | Baul. Anpassungen und Sicherungsmaßnahmen im Museum |
+|  |  |  |  |  |  | Schaffung 2. Burgtor am Südtor und Umsetzung des |
+| 25212-521102.01.1023 | 42,0 | 42,0 | 45,0 | 45,0 | 0,0 |  |
+|  |  |  |  |  |  | Konzepts zu Toren und Pforten |
+| 25212-521102.01.1423 | 15,0 | 0,0 | 156,0 | 0,0 | 0,0 | Kaffee Eselstall - Planung 15 T€ / Ausführung 141 T€ |
+| 25212-521102.01.1523 | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Heizungserw. akt. Burgcafé und Rittersaal in Korn-/Rüsthaus |
+| 25212-521102.01.1923 | 0,0 | 400,0 | 0,0 | 0,0 | 0,0 | Sicherung der eingestürzten Mauer im Bereich Brunnen |
+| 25212-521102 gesamt | 309,0 | 532,0 | 241,0 | 45,0 | 0,0 |  |
+| Bauernmuseum |  |  |  |  |  |  |
+| 25213-521100 | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | Allg. WE |
+|  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | statisch-konstruktives Aufmaß/Bauzustandsanalyse Scheune |
+|  | 0,0 | 0,9 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 25213-521100 gesamt | 29,0 | 9,9 | 9,0 | 9,0 | 9,0 |  |
+| 25213-521101 | 0,6 | 0,6 | 0,6 | 0,6 | 0,6 | Wartung baulicher Anlagen (Zusatz Wartung Tor ELT) |
+| Summe 521100 | 116,9 | 85,7 | 59,0 | 58,3 | 59,9 | Allgemeine Werterhaltung |
+| Summe 521101 | 24,9 | 38,1 | 38,1 | 38,1 | 38,1 | Wartung baulicher Anlagen |
+| Summe 521102 | 399,0 | 612,0 | 271,0 | 45,0 | 0,0 | Erhöhter Erhaltungsaufwand nicht investiver Art 79 |
+| Kultureinrichtungen gesamt | 540,8 | 735,8 | 368,1 | 141,4 | 98,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 6/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 80, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| SK "Quer-Bunt" Querfurt |  |  |  |  |  |  |
+| 21611-521100 | 13,3 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
+|  | 0,0 | 0,0 | 1,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 11,8 | 0,0 | 0,0 | 0,0 | 11,8 | Prüfung der ortsfesten elektrischen Anlage |
+| 21611-521100 gesamt | 25,1 | 13,3 | 14,3 | 13,3 | 25,1 |  |
+| 21611-521101 | 12,5 | 8,0 | 8,0 | 8,0 | 8,0 | Wartung baulicher Anlagen |
+|  |  |  |  |  |  | Einbringen von Akustikdecken in den 2 neugeschaffenen |
+| 21611-521102.01.0228 | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | Räumen |
+| SK "A. Holst" Mücheln |  |  |  |  |  |  |
+| 21612-521100 | 16,4 | 16,4 | 16,4 | 16,4 | 16,4 | Allg. WE |
+|  | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Erneuerung Außentüren |
+|  | 0,0 | 0,0 | 0,0 | 50,0 | 0,0 | Malerarbeiten Flure und Treppenhäuser |
+|  | 0,0 | 0,0 | 110,0 | 0,0 | 0,0 | Akustikdecken Klassenräume + Malerarbeiten |
+|  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 | Erneuerung Chemiekabinett (Bauleistungen) |
+|  | 0,3 | 0,0 | 0,0 | 0,0 | 0,3 | Blitzschutzprüfung |
+| 21612-521100 gesamt | 16,7 | 41,4 | 186,4 | 76,4 | 16,7 |  |
+| 21612-521101 | 7,4 | 7,6 | 7,6 | 7,6 | 7,6 | Wartung baulicher Anlagen (Preisanpassungen) |
+| SK "Saale-Elster-Auen" Schkopau |  |  |  |  |  |  |
+| 21613-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE / Sicherheitsbeleuchtung, Lüftertausch |
+| 21613-521101 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| SK "August Bebel" Leuna |  |  |  |  |  |  |
+| 21615-521100 | 15,4 | 15,4 | 15,4 | 15,4 | 15,4 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | WC Trennwände , Beschichtung Flure,Treppen |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | Malerarbeiten |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Erneuerung Außentür ist nicht mehr Reparabel |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Erneuerung Heizungsmischer |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21615-521100 gesamt | 25,4 | 45,4 | 15,9 | 25,4 | 15,4 |  |
+| 21615-521101 | 5,1 | 5,1 | 5,1 | 5,1 | 5,1 | Wartung baulicher Anlagen (Preisanpassungen) |
+| SK Unteres Geiseltal Braunsbedra |  |  |  |  |  |  |
+| 21616-521100 | 20,1 | 20,1 | 20,1 | 20,1 | 20,1 | Allg. WE |
+|  | 0,0 | 0,0 | 0,6 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  |  |  |  | Malerarbeiten Fassade: |
+|  | 35,0 | 0,0 | 0,0 | 0,0 | 100,0 | 2021 Ost- u. Nordfassade / 2022 Westfassade / |
+|  |  |  |  |  |  | 2026 - 4 Innenhöfe und Südfassade |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Haupteingangstreppe instandsetzen - Betonsanierung |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Austausch Türen zum Innenhof |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 7/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 81, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|  | 0,0 | 0,0 | 40,0 | 0,0 | 0,0 | Austausch Außentüren |
+|  |  |  |  |  |  | Linierung Sportplatz und Tartanbahn, ca. 5 Jahre später |
+|  | 0,0 | 0,0 | 0,0 | 60,0 | 0,0 |  |
+|  |  |  |  |  |  | Erneuerung des Kunstoffbelags (ca. 60,0 T€) |
+|  | 0,0 | 12,0 | 0,0 | 0,0 | 0,0 | Sanierung 2.Teil der Grundleitungen |
+|  | 0,0 | 3,5 | 0,0 | 0,0 | 0,0 | Sanierung 2.Teil der Sanitärinstallation |
+|  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Sanierung Terrasse vor Aula (Geländer + Plattenbelag) |
+|  | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21616-521100 gesamt | 70,1 | 80,6 | 60,7 | 95,1 | 120,1 |  |
+| 21616-521101 | 4,1 | 4,7 | 4,7 | 4,7 | 4,7 | Wartung baulicher Anlagen |
+| 21616-521102 |  |  |  |  |  |  |
+| 21616-521102.01.0133 | 0,0 | 0,0 | 70,0 | 730,0 | 0,0 | Dachsanierung ca. 25 Jahre alt (Planung 2024/Ausführung 2025) |
+| SK "J. W. Goethe" Merseburg |  |  |  |  |  |  |
+| 21619-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE (Glasvordach) |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 10,0 | Malerarbeiten Zeitvertrag in Fluren 1. und 4. OG und EG |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 13,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| Brauhaussporthalle | 6,5 | 6,5 | 6,5 | 6,5 | 6,5 | Allg. WE |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 | Dachsanierung / Aufbauten / Eindichtungen |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Reparatur Heizung |
+|  | 0,0 | 1,6 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage TH |
+| Unteraltenburg 12 | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutz |
+|  | 0,0 | 0,0 | 0,0 | 5,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21619-521100 gesamt | 23,5 | 40,1 | 54,0 | 42,5 | 33,5 |  |
+| 21619-521101 | 12,8 | 13,0 | 13,0 | 13,0 | 13,0 | Wartung baul. Anlagen - Hauptgebäude (inkl. TH) |
+|  | 2,1 | 3,9 | 3,9 | 3,9 | 3,9 | Wartung baulicher Anlagen - Brauhausturnhalle |
+|  | 7,5 | 6,5 | 6,5 | 6,5 | 6,5 | Wartung baulicher Anlagen - Unteraltenburg |
+| 21619-521101 gesamt | 22,4 | 23,4 | 23,4 | 23,4 | 23,4 |  |
+| 21619-521102 |  |  |  |  |  | Erweiterung Sanierungsmaßnahme UAB 12 |
+| 21619-521102-01.0234 | 70,0 | 35,0 | 220,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 | Sonnenschutz Südseite 50,0T€ |
+|  | 0,0 | 0,0 | 165,0 | 0,0 | 0,0 | Fassade Nord- und Westseite |
+| 21619-521102 gesamt | 70,0 | 85,0 | 385,0 | 0,0 | 0,0 |  |
+| SK "Albrecht Dürer" Merseburg |  |  |  |  |  |  |
+| 21620-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 0,0 | 70,0 | 0,0 | 0,0 | 0,0 | Erneuerung Leuchten in 16 Klassenräumen |
+|  | 0,0 | 40,0 | 0,0 | 0,0 | 0,0 | Außentüren (Sicherheit des Fluchtweges) |
+|  | 0,0 | 0,0 | 40,0 | 0,0 | 0,0 | Fußbodenerneuerung Flure und Klassenräume |
+| 21620-521100 gesamt | 12,0 | 122,0 | 52,0 | 12,0 | 12,0 |  |
+| 21620-521101 | 3,8 | 3,8 | 3,8 | 3,8 | 3,8 | Wartung baulicher Anlagen (Preisanpassungen) |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 8/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 82, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| SK "Prof. Otto Schmeil" Gröbers |  |  |  |  |  |  |
+| 21621-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 0,0 | 0,0 | 4,0 | 0,0 | 0,0 | Tausch Akku Si.-Beleuchtung |
+|  | 0,0 | 0,0 | 0,0 | 9,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,8 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21621-521100 gesamt | 15,0 | 15,8 | 19,0 | 24,0 | 15,0 |  |
+| 21621-521101 | 20,7 | 20,0 | 20,0 | 20,0 | 20,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |
+| 21622-521100 | 12,9 | 12,9 | 12,9 | 12,9 | 12,9 | Allg. WE |
+|  | 0,0 | 0,0 | 6,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 5,5 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21622-521100 gesamt | 12,9 | 12,9 | 24,7 | 12,9 | 12,9 |  |
+| 21622-521101 | 20,0 | 20,5 | 20,5 | 20,5 | 20,5 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21622-521102.01.0337 | 150,0 | 30,0 | 0,0 | 0,0 | 0,0 | Umbau Klassenräume |
+| SK "Würdetal" Teutschenthal |  |  |  |  |  |  |
+| 21623-521100 | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  | 10,5 | 0,0 | 0,0 | 0,0 | 10,5 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21623-521100 gesamt | 30,5 | 20,4 | 20,0 | 20,0 | 30,5 |  |
+| 21623-521101 | 25,0 | 26,0 | 26,0 | 26,0 | 26,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21623-521102.01.0138 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Erneuerung Parkfläche (Schotterfläche) |
+| SK "An der Weinstraße" Höhnstedt |  |  |  |  |  |  |
+| 21624-521100 | 28,4 | 25,0 | 25,0 | 25,0 | 25,0 | Allg. WE |
+|  | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 | Anbau zusätzlicher Außenraffstoreanlagen |
+|  | 0,0 | 0,0 | 0,0 | 8,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| Sporthalle | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 21624-521100 gesamt | 43,4 | 90,4 | 40,0 | 48,0 | 40,0 |  |
+|  |  |  |  |  |  | Wartung baulicher Anlagen inkl. TH + Erhöhung Wartung |
+| 21624-521101 | 17,5 | 22,5 | 22,5 | 22,5 | 22,5 |  |
+|  |  |  |  |  |  | ab 2023 durch Sanierungen |
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |
+| 21625-521100 | 20,6 | 20,6 | 20,6 | 20,6 | 20,6 | Allg. WE inklusive Turnhalle (5,0 T€) |
+|  | 0,0 | 20,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 6,0 | 0,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+| 21625-521100 gesamt | 21,1 | 46,6 | 20,6 | 20,6 | 21,1 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 9/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 83, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 21625-521101 | 16,5 | 17,6 | 17,6 | 17,6 | 17,6 | Wartung baulicher Anlagen + Wartung Trennwandsystem |
+| 21625-521102 |  |  |  |  |  |  |
+| 21625-521102.01.0240 | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Trennwand Raum 302/303 |
+| 21625-521102.01.0340 | 30,0 | 50,0 | 0,0 | 0,0 | 0,0 | Umzug Lernwerkstatt |
+| 21625-521102 gesamt | 55,0 | 50,0 | 0,0 | 0,0 | 0,0 |  |
+| Gymnasium "J.G. Herder" Merseburg |  |  |  |  |  |  |
+| 21711-521100 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  | 30,0 | 35,0 | 0,0 | 0,0 | 0,0 | Erneuerung Leuchten 8 Klassenräume |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Entfernung Fensterfolien Fachtrakt |
+|  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | Malerarbeiten |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 22,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21711-521100 gesamt | 54,2 | 91,2 | 24,7 | 34,2 | 24,2 |  |
+| 21711-521101 | 11,0 | 11,2 | 11,2 | 11,2 | 11,2 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Domgymnasium Merseburg |  |  |  |  |  |  |
+| 21712-521100 | 22,4 | 22,4 | 22,4 | 22,4 | 22,4 | Allg. WE |
+|  | 60,0 | 0,0 | 60,0 | 60,0 | 30,0 | H1 - Malerarbeiten nach Brandschutzmaßnahme |
+|  | 40,0 | 0,0 | 40,0 | 40,0 | 20,0 | H2 - Malerarbeiten nach Brandschutzmaßnahme |
+|  | 0,0 | 130,0 | 0,0 | 0,0 | 0,0 | Sicherung, Instandsetzung Fassade (Nord, West) Haus 2 |
+|  | 1,0 | 0,0 | 0,0 | 0,0 | 1,0 | Blitzschutzprüfung Haus 1 + 2 |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 15,0 | Prüfung der ortsfesten elektrischen Anlage Haus 1 + 2 |
+| 21712-521100 gesamt | 138,4 | 152,4 | 122,4 | 122,4 | 88,4 |  |
+| 21712-521101 | 7,5 | 6,5 | 6,5 | 6,5 | 6,5 | Wartung baulicher Anlagen Haus 1 |
+|  | 8,3 | 3,0 | 3,0 | 3,0 | 3,0 | Wartung baulicher Anlagen Haus 2 |
+| 21712-521101 gesamt | 15,8 | 9,5 | 9,5 | 9,5 | 9,5 |  |
+| 21712-521102 - Haus 1 |  |  |  |  |  |  |
+| 21712-521102-01.0242 | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | H1 - Brandschutz Restleistungen / |
+| 21712-521102-01.0342 | 0,0 | 70,0 | 0,0 | 0,0 | 0,0 | Treppenanlage Nordseite |
+| 21712-521102 - Haus 2 |  |  |  |  |  |  |
+| 21712-521102-01.0442 | 0,0 | 0,0 | 0,0 | 180,0 | 155,0 | Rekonstruktion bestehender Toilettentrakt im KG |
+| 21712-521102-01.0742 | 120,0 | 0,0 | 0,0 | 30,0 | 150,0 | Erneuerung Fenster und Tür straßenseitig |
+| 21712-521102 gesamt | 170,0 | 70,0 | 0,0 | 210,0 | 305,0 |  |
+| Gymnasium Querfurt |  |  |  |  |  |  |
+| 21713-521100 | 27,9 | 27,9 | 27,9 | 27,9 | 27,9 | Allg. WE |
+|  | 0,0 | 0,0 | 1,9 | 0,0 | 0,0 | H1/H2 - Blitzschutzprüfung |
+|  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | H1/H2 - Malerarbeiten Treppenhäuser |
+|  | 0,0 | 16,0 | 0,0 | 0,0 | 0,0 | H1/H2 - Prüfung der ortsfesten elektrischen Anlage |
+| 21713-521100 gesamt | 27,9 | 73,9 | 29,8 | 27,9 | 27,9 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 10/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 84, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 21713-521101 | 6,3 | 6,8 | 6,8 | 6,8 | 6,8 | Wartung baulicher Anlagen H1 + H2 (Preisanpassungen) |
+| 21713.521102 |  |  |  |  |  |  |
+| 21713-521102-01.0443 | 0,0 | 0,0 | 0,0 | 0,0 | 260,0 | Gestaltung und Erneuerung Schulhof H. 1, Gebäudezugänge, |
+|  |  |  |  |  |  | Grundleitungen inkl. Abriss Flachbau |
+| 21713-521102-01.0543 | 0,0 | 0,0 | 50,0 | 250,0 | 0,0 | Toilettenanlagen Haus 2 und Erneuerung alte |
+|  |  |  |  |  |  | Wasserleitungen - 300,0 T€ |
+| 21713-521102 gesamt | 0,0 | 0,0 | 50,0 | 250,0 | 260,0 |  |
+| Burg-Gymnasium Wettin |  |  |  |  |  |  |
+| 21714-521100 | 51,0 | 51,0 | 51,0 | 51,0 | 51,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 7,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage OB |
+|  | 0,0 | 0,0 | 0,0 | 5,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage MB |
+|  | 0,0 | 6,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage UB |
+|  | 0,0 | 0,0 | 0,0 | 5,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage Haus 5 |
+|  | 1,0 | 0,0 | 0,0 | 0,0 | 1,0 | Blitzschutzprüfung OB |
+|  | 80,0 | 0,0 | 0,0 | 0,0 | 0,0 | Maler- und weitere Instandhaltungsarbeiten alle Gebäude |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung MB |
+|  | 0,0 | 0,7 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung UB |
+|  | 0,0 | 0,0 | 0,0 | 0,4 | 0,0 | Blitzschutzprüfung Baracke |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung H5 |
+| 21714-521100 gesamt | 132,0 | 58,7 | 51,0 | 69,4 | 52,0 |  |
+| 21714-521101 | 31,0 | 31,0 | 31,0 | 31,0 | 31,0 | Wartung baulicher Anlagen + Wartung Lüftung |
+| 21714-521102 |  |  |  |  |  |  |
+|  |  |  |  |  |  | LPH 9 - Umsetzung Brandschutzmaßnahmen; |
+| 21714-521102-01.0344 | 0,0 | 0,0 | 3,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | FUR Physik, Chemie + Sanitäranlage Haus V |
+| 21714-521102-01.0544 | 103,5 | 0,0 | 0,0 | 0,0 | 103,5 | Bauabschnitt 2.0 - Inspektorwohnhaus Oberburg |
+| 21714-521102-01.0844 | 0,0 | 0,0 | 100,0 | 480,0 | 0,0 | Dach Oberburg inkl. 6 Gauben - Planung 2024 / Ausführung 2025 |
+| 21714-521102 gesamt | 103,5 | 0,0 | 103,0 | 480,0 | 103,5 |  |
+| Gymnasium Landsberg |  |  |  |  |  |  |
+| 21715-521100 | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE |
+|  | 0,0 | 4,5 | 0,0 | 0,0 | 0,0 | Tausch Akku Si.-Beleuchtung |
+|  | 17,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung FB-Belag und Estrich im Chemieraum 010 |
+|  | 0,7 | 0,0 | 0,0 | 0,0 | 0,7 | Blitzschutzprüfung |
+|  | 12,0 | 0,0 | 0,0 | 0,0 | 12,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Reparatur Fenster |
+| 21715-521100 gesamt | 69,7 | 34,5 | 30,0 | 30,0 | 42,7 |  |
+|  |  |  |  |  |  | Wartung baulicher Anlagen (zus. Wartungen Mensa Küche + |
+| 21715-521101 | 19,2 | 16,0 | 16,0 | 16,0 | 16,0 |  |
+|  |  |  |  |  |  | Preisanpassungen) |
+|  |  |  |  |  |  | Planung/Ausführung Schallschutz |
+| 21715-521102-01.0245 | 0,0 | 0,0 | 130,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | (akust. Ertüchtigung Flure im 2. OG) |
+|  | 0,0 | 75,0 | 0,0 | 0,0 | 0,0 | Überpr. Leitungsnetz Wasser/Heizung Schulkomplex Landsberg |
+| 21715-521102 gesamt | 0,0 | 75,0 | 130,0 | 0,0 | 0,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 11/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 85, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Gemeinschaftsschule |  |  |  |  |  |  |
+| "J.G. Borlach" Bad Dürrenberg | 10,6 | 10,6 | 10,6 | 10,6 | 10,6 | Allg. WE |
+| 21911-521100 | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Rauchmelder |
+|  | 2,4 | 0,0 | 0,0 | 2,4 | 0,0 | Inspektion RLT u. Tischtennisplatte |
+|  | 0,0 | 0,8 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 13,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21911-521100 gesamt | 13,0 | 34,9 | 10,6 | 13,0 | 10,6 |  |
+| 21911-521101 | 16,3 | 26,3 | 26,3 | 26,3 | 26,3 | Wartung baul. Anlagen (Erhöhung durch Neubau 2. Gebäude) |
+| Gemeinschaftsschule |  |  |  |  |  |  |
+| "Goethe-Schule Bad Lauchstädt" | 20,8 | 20,8 | 20,8 | 20,8 | 20,8 | Allg. WE |
+| 21912-521100 | 0,3 | 0,0 | 0,0 | 0,4 | 0,0 | Blitzschutzprüfung (Haus 1 + 2 + TH) |
+|  | 0,0 | 0,0 | 0,0 | 21,0 | 0,0 | H1 - Malerarbeiten 8 Klassenräume |
+|  | 28,0 | 0,0 | 0,0 | 0,0 | 0,0 | H1 - Bodenbelagsarbeiten 5 Klassenräume |
+|  | 12,0 | 0,0 | 0,0 | 0,0 | 0,0 | Brandschutztechn. Ertüchtigung Hauptverteilung |
+|  | 0,0 | 0,0 | 12,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21912-521100 gesamt | 61,1 | 20,8 | 32,8 | 42,2 | 20,8 |  |
+| 21912-521101 | 3,5 | 8,5 | 8,5 | 8,5 | 8,5 | Wartung baulicher Anlagen |
+| 21912-521102 |  |  |  |  |  |  |
+| 21912-521102.01.0447 | 0,0 | 0,0 | 0,0 | 30,0 | 100,0 | Planung und Sanierung Toiletten Schlossteil - 130, T€ |
+| 21912-521102.01.0547 | 80,0 | 0,0 | 0,0 | 0,0 | 0,0 | Haus 2 - Abdichtung Keller Cafeteria |
+| 21912-521102 gesamt | 80,0 | 0,0 | 0,0 | 30,0 | 100,0 |  |
+| Gemeinschaftsschule |  |  |  |  |  |  |
+| "Bertolt Brecht" Zöschen | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 21913-521100 | 0,0 | 16,0 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste E.Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sonnenschutz Aula/Musikraum - 50,0 T€ - verschoben |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 4,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage (TH) |
+| 21913-521100 gesamt | 15,0 | 31,0 | 19,5 | 15,0 | 15,0 |  |
+| 21913-521101 | 9,2 | 9,2 | 9,2 | 9,2 | 9,2 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21913-521102 |  |  |  |  |  |  |
+| 21913-521102-01.0531 | 0,0 | 0,0 | 0,0 | 350,0 | 0,0 | Erneuerung Heizung Schulgebäude - 350,0 T€ |
+| 21913-521102 gesamt | 0,0 | 0,0 | 0,0 | 350,0 | 0,0 |  |
+| Schule am Südpark FS (L) Merseburg |  |  |  |  |  |  |
+| 22111-521100 | 13,7 | 13,7 | 13,7 | 13,7 | 13,7 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | stat. Begutachtung Kellerdeckenbereiche |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Parkett Sporthalle |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 20,0 | Malerarbeiten und Fußbodenerneuerung Klassenräume |
+|  | 0,0 | 0,0 | 0,0 | 25,0 | 100,0 | Akustikdecken Klassenräume-Planung 2025/Ausführung 2026 |
+|  | 0,0 | 0,0 | 8,5 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anl./Bliltzschutzprüfung |
+| 22111-521100 gesamt | 38,7 | 13,7 | 22,2 | 38,7 | 133,7 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 12/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 86, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 22111-521101 | 10,1 | 9,5 | 9,5 | 9,5 | 9,5 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 22111-521102 |  |  |  |  |  |  |
+|  |  |  |  |  |  | Sanierung Sporthalle - 800,0 T€ |
+| 22111-521102.01.0348 | 0,0 | 0,0 | 0,0 | 80,0 | 260,0 |  |
+|  |  |  |  |  |  | 2026 = 260,0 T€ / 2027 = 250,0 T€ / 2028 = 250,0T€) |
+| Anne-Frank-Schule Gutenberg |  |  |  |  |  |  |
+| 22114-521100 | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | Allg. WE - Schulschließung 31.07.2022! |
+| 22114-521100 gesamt | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 22114-521101 | 3,1 | 0,0 | 0,0 | 0,0 | 0,0 | Wartung baulicher Anlagen |
+| FS "Heinrich Kielhorn" Großkayna |  |  |  |  |  |  |
+| 22116-521100 | 12,6 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE |
+|  | 0,3 | 0,0 | 4,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  | 0,0 | 0,6 | 0,0 | 0,6 | 0,0 | TüV Personenaufzug (alle 2 Jahre) |
+|  | 0,0 | 0,0 | 20,0 | 0,0 | 0,0 | Beschichtung Dachgaube und Fluchttreppe |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Malerarbeiten Klassenräume |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Malerbeiten Flure / Treppenhaus |
+| 22116-521100 gesamt | 12,9 | 13,2 | 36,6 | 13,2 | 72,6 |  |
+| 22116-521101 | 8,2 | 9,2 | 9,2 | 9,2 | 9,2 | Wartung baulicher Anlagen - G-Großkayna |
+| Förderschule GB Merseburg/Mücheln |  |  |  |  |  |  |
+| Merseburg (bisher 22116) | 12,6 | 70,0 | 12,6 | 12,6 | 12,6 | Allg. WE |
+| 22118-521100 | 4,0 | 0,8 | 0,0 | 0,0 | 4,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 10,0 | Erneuerung 80m Zaun an Spielplatz |
+| Mücheln | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 22118-521100 | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | Prüfung der ortsfesten elektrischen Anlage (jrl.) |
+|  | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 22118-521100 gesamt | 38,6 | 92,8 | 35,0 | 34,6 | 48,6 |  |
+| 22118-521101 | 8,1 | 8,2 | 8,2 | 8,2 | 8,2 | Wartung baul. Anl. - G-MER (Preisanp.) |
+|  |  |  |  |  |  | Wartung baul. Anlagen - Mücheln (Preisanpassung) + |
+|  | 2,5 | 17,5 | 17,5 | 17,5 | 11,0 |  |
+|  |  |  |  |  |  | Wartung Containeranlagen |
+| 22118-521101 gesamt | 10,6 | 25,7 | 25,7 | 25,7 | 19,2 |  |
+| 22118-521102 Mücheln |  |  |  |  |  |  |
+| 22116-521102-01.0350 | 854,0 | 0,0 | 0,0 | 0,0 | 0,0 | Herrichten u. Erschließen Container (6 Container inkl. Pflege) |
+| 22118-521102-01.0163 | 0,0 | 0,0 | 0,0 | 18,0 | 0,0 | Rückbau Containeranlage 1 |
+| 22118-521102 gesamt | 854,0 | 0,0 | 0,0 | 18,0 | 0,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 13/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 87, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Regenbogenschule Landsberg |  |  |  |  |  |  |
+| 22117-521100 | 16,7 | 16,7 | 16,7 | 16,7 | 16,7 | Allg. WE inklusive Therapiebad (5,0 T€) |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Wechsel Aktivkohle Ozonfilter |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 15,0 | Akkutausch Si.-Beleuchtung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 50,0 | Orientierungssystem Raumtüren, Flure, Treppenräume + Eingänge |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 5,5 | 0,0 | 0,0 | 0,0 | 5,5 | Prüfung der ortsfesten elektrischen Anlage |
+| 22117-521100 gesamt | 22,7 | 31,7 | 16,7 | 16,7 | 87,7 |  |
+|  |  |  |  |  |  | Wartung baulicher Anlagen (zus. Wartungen Mensa Küche + |
+| 22117-521101 | 14,8 | 15,0 | 15,0 | 15,0 | 15,0 |  |
+|  |  |  |  |  |  | Preisanpassungen) |
+| 22117-521102 |  |  |  |  |  |  |
+| 22117-521102-01.0151 | 0,0 | 0,0 | 180,0 | 0,0 | 0,0 | Erneuerung Fußgängerrampe (Haupteingang) |
+|  |  |  |  |  |  | Planung/Ausführung Schallschutz [akust. Ertüchtigung Räume |
+| 22117-521102-01.0251 | 0,0 | 170,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | (85,0) und Flure (85,0) im OG] |
+| 22117-521102-01.0351 | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Fußgängerrampe am Therapiebadnotausgang |
+| 22117-521102-01.0651 | 0,0 | 20,0 | 100,0 | 0,0 | 0,0 | Fliesenerneuerung Becken |
+| 22117-521102-01.0751 | 0,0 | 0,0 | 0,0 | 200,0 | 0,0 | Austausch/Sanierung Filteranlage Therapiebad |
+| 22117-521102 gesamt | 25,0 | 190,0 | 280,0 | 200,0 | 0,0 |  |
+| BBS II Landkreis Saalekreis Leuna |  |  |  |  |  |  |
+| 23111-521100 | 46,6 | 46,6 | 46,6 | 46,6 | 46,6 | Allg. WE, Fenster |
+|  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung Altbau + Neubau |
+|  | 0,0 | 35,0 | 0,0 | 0,0 | 0,0 | Erneuerung Leuchten in Klassenräumen |
+|  | 0,0 | 28,0 | 10,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| BBS "Carl Wentzel" Halle | 12,3 | 12,3 | 12,3 | 12,3 | 12,3 | Allg. WE |
+| 23111-521100 | 0,0 | 0,0 | 14,5 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,0 | 1,2 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Malerarbeiten Klassenräume / Flure |
+|  | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 | Erneuerung Blindfenster |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Beleuchtung Flur |
+|  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Rückbau Chemietische R1-01-N |
+|  | 0,0 | 0,0 | 0,0 | 40,0 | 0,0 | Erneuerung Fußboden Klassenräume |
+| 23111-521100 gesamt | 73,9 | 122,4 | 113,9 | 100,1 | 98,9 |  |
+| BBS Wartungen | 18,6 | 19,5 | 19,5 | 19,5 | 19,5 | Wartung baulicher Anlagen BBS Leuna (Preisanpassung) |
+| 23111-521101 | 15,5 | 16,1 | 16,1 | 16,1 | 16,1 | Wartung baulicher Anlagen BBS Halle (Preisanpassung) |
+| 23111-521101 gesamt | 34,1 | 35,6 | 35,6 | 35,6 | 35,6 |  |
+| 23111-521102 BBS Leuna |  |  |  |  |  |  |
+| 23111-521102-01.0152 | 0,0 | 0,0 | 0,0 | 425,0 | 400,0 | Sanierung Altbau |
+| 23111-521102-01.0252 | 0,0 | 0,0 | 0,0 | 90,0 | 360,0 | Fassadensanierung |
+| 23111-521102-01.0352 | 370,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Klassenräume inkl. Fenster |
+| 23111-521102 gesamt | 370,0 | 0,0 | 0,0 | 515,0 | 760,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 14/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 88, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Zentrale schulbezogene Leistungen |  |  |  |  |  |  |
+| 24321-521100 | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. WE Amt für Bildung, Kultur und Sport, Budget 4 |
+| 24321-521102-01.0000 | 0,0 | 400,0 | 0,0 | 0,0 | 0,0 | Errichtung Containeranlage für 6 Klassenräume |
+| 24321-521102 gesamt | 0,0 | 400,0 | 0,0 | 0,0 | 0,0 |  |
+| Musikschule Merseburg |  |  |  |  |  |  |
+| 26311-521100 | 4,0 | 4,0 | 4,0 | 4,0 | 4,0 | Allg. WE |
+|  | 0,0 | 4,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 26311-521100 gesamt | 4,0 | 8,5 | 4,0 | 4,0 | 4,0 |  |
+| 26311-521101 | 0,8 | 0,5 | 0,5 | 0,5 | 0,5 | Wartung baulicher Anlagen |
+| Musikschule Querfurt |  |  |  |  |  |  |
+| 26312-521100 | 10,5 | 10,5 | 10,5 | 10,5 | 10,5 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 8,0 | Erneuerung Schallschutztüren kleiner Saal + Tonstudio |
+|  | 0,7 | 0,0 | 0,0 | 0,0 | 0,7 | Blitzschutzprüfung |
+|  | 0,0 | 6,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 26312-521100 gesamt | 11,2 | 16,5 | 10,5 | 10,5 | 19,2 |  |
+| 26312-521101 | 9,5 | 9,5 | 9,5 | 9,5 | 9,5 | Wartung baulicher Anlagen + Aufzugsprüfung |
+| Schülerwohnheim Leuna |  |  |  |  |  |  |
+| 36711-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Bodenbelags-, Maler- Fliesenarbeiten in 3 WE |
+|  | 3,5 | 0,0 | 0,0 | 0,0 | 3,5 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 36711-521100 gesamt | 23,5 | 10,0 | 10,0 | 10,0 | 13,5 |  |
+| 37611-521101 | 4,7 | 3,7 | 3,7 | 3,7 | 3,7 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Merseburger Rischmühlenhalle |  |  |  |  |  |  |
+| 42411-521100 | 18,0 | 18,0 | 18,0 | 18,0 | 18,0 | Allg. WE |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Nachrüstung Schiebeverriegelung der Tribüne |
+|  | 0,0 | 0,0 | 6,4 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42411-521100 gesamt | 18,0 | 28,0 | 24,4 | 18,0 | 18,0 |  |
+| 42411-521101 | 16,3 | 16,3 | 16,3 | 16,3 | 16,3 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Mehrzweckhalle Querfurt |  |  |  |  |  |  |
+| 42412-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 0,0 | 0,0 | 3,5 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42412-521100 gesamt | 12,0 | 12,0 | 15,5 | 12,0 | 12,0 |  |
+| 42412-521101 | 4,5 | 4,7 | 4,7 | 4,7 | 4,7 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 42412-521102-01.0257 | 0,0 | 100,0 | 0,0 | 0,0 | 0,0 | Erneuerung Flachdach schadhafte Bitumenbahn (670 m²) |
+| 42412-521102-01.0357 | 0,0 | 150,0 | 0,0 | 0,0 | 0,0 | Erneuerung Oberlichter Flachdach |
+| 42412-521102 gesamt | 0,0 | 250,0 | 0,0 | 0,0 | 0,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 15/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 89, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Turnhalle Dürerstraße Merseburg |  |  |  |  |  |  |
+| 42413-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,5 | 4,0 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42413-521100 gesamt | 10,5 | 14,0 | 10,0 | 10,0 | 10,0 |  |
+| 42413-521101 | 4,3 | 4,0 | 4,0 | 4,0 | 4,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Mehrzweckhalle Wettin |  |  |  |  |  |  |
+| 42414-521100 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  |  |  |  |  |  | voraussichtliche Ertüchtigung eines 2. Rettungsweges, |
+|  | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 | resultierend aus möglichen Ergebnissen des BS-Gutachtens, |
+|  |  |  |  |  |  | welches im III. Quartal 2022 vorgelegt wird. |
+|  | 0,0 | 4,0 | 0,0 | 0,5 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42414-521100 gesamt | 24,2 | 78,2 | 24,2 | 24,7 | 24,2 |  |
+| 42414-521101 | 8,1 | 8,7 | 8,7 | 8,7 | 8,7 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 42414-521102 |  |  |  |  |  |  |
+| 42414-521102-01.0159 | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | Belagsarbeiten |
+| Mehrzweckhalle Landsberg |  |  |  |  |  |  |
+| 42415-521100 | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  | 0,0 | 20,0 | 0,0 | 0,0 | 0,0 | Schallschutzgutachten/Planung/Ausführung Schallschutz |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+|  | 3,0 | 0,0 | 0,0 | 0,0 | 3,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 42415-521100 gesamt | 23,5 | 40,0 | 20,0 | 20,0 | 23,5 |  |
+| 42415-521101 | 12,6 | 15,7 | 15,7 | 15,7 | 15,7 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Zweifeldsporthalle Bad Dürrenberg |  |  |  |  |  |  |
+| 42416-521100 | 18,0 | 18,0 | 18,0 | 18,0 | 18,0 | Allg. WE |
+|  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Rauchmelder |
+|  | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 3,0 | 0,0 | 0,0 | 3,0 | 0,0 | Inspektion RWA, RLT u. BMA (alle 3 Jahre) |
+|  | 0,0 | 0,0 | 4,2 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Hangbefestigung Sporthalle |
+| 42416-521100 gesamt | 26,0 | 28,0 | 22,6 | 21,0 | 18,0 |  |
+| 42416-521101 | 16,0 | 16,0 | 16,0 | 16,0 | 16,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Summe 521100 | 1.231,7 | 1.600,3 | 1.259,0 | 1.142,8 | 1.272,8 | Allgemeine Werterhaltung |
+| Summe 521101 | 428,5 | 455,3 | 455,3 | 455,3 | 448,8 | Wartung baulicher Anlagen + EMA (19,9 T€) |
+| Summe 521102 | 1.897,5 | 1.150,0 | 1.018,0 | 2.863,0 | 1.878,5 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Ausgaben Schulen | 3.557,7 | 3.205,6 | 2.732,3 | 4.461,1 | 3.600,1 |  |
+| Summe 521100 | 1.723,7 | 2.161,0 | 1.625,2 | 1.482,7 | 1.638,3 | Allgemeine Werterhaltung |
+| Summe 521101 | 576,2 | 613,9 | 613,9 | 613,9 | 607,4 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Summe 521102 | 2.456,5 | 2.012,0 | 2.829,0 | 3.258,0 | 2.445,5 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Werterhaltung gesamt | 4.756,4 | 4.786,9 | 5.068,1 | 5.354,6 | 4.691,2 | 89 |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 16/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 90, Vorbericht)_
+
+> Titel: Anlage 1
+> Titel: E r h a l t u n g s a u f w a n d 2022-2026 - Tiefbau (in TEUR)
+
+| Projekt | Objekt | Erläuterungen / Begründung | 2022 | 2023 | 2024 | 2025 | 2026 |  |
+|---|---|---|---|---|---|---|---|---|
+| 02. | Kreisstraßen | Markierung, VU, Ölschäden, Havarien, |  |  |  |  |  |  |
+|  |  | Wartung Stationierung |  |  |  |  |  |  |
+|  |  | Beseitigung von Winterschäden, Bankettarbeiten usw. | 140.000,00 | 234.000,00 | 135.000,00 | 190.000,00 | 120.000,00 |  |
+| 02. | Kreisstraßen | Entwicklungs- und Unterhaltspflege |  |  |  |  |  |  |
+|  |  | Straßenbegleitgrün |  |  |  |  |  |  |
+|  |  |  | 39.200,00 | 62.000,00 | 33.000,00 | 69.000,00 | 35.000,00 |  |
+| 02.0000 | Unterhaltung unbewegl. | Leistungsvertrag Straßenmeisterei |  |  |  |  |  |  |
+|  | Vermögen |  | 2.450.000,00 | 2.586.000,00 | 2.586.000,00 | 2.600.000,00 | 2.600.000,00 |  |
+| 02.0016 | K 2119 | Wartung Pumpwerk |  |  |  |  |  |  |
+|  |  |  | 600,00 | 600,00 | 600,00 | 600,00 | 600,00 |  |
+| 02.0017 | K 2120 | 2026-2027: Deckensanierung - Dünnschichtbelag |  |  |  |  |  |  |
+|  |  | Asphalt | 0,00 | 0,00 | 0,00 | 0,00 | 40.000,00 |  |
+| 02.0021 | K 2124 | 2025-2026: Deckensanierung nach Kanaleinbau durch |  |  |  |  |  |  |
+|  |  | WAZV/Asphalthocheinbau FS OE Besenstedt - OE |  |  |  |  |  |  |
+|  |  | Schwittersdorf | 0,00 | 0,00 | 0,00 | 65.000,00 | 752.300,00 |  |
+| 02.0023 | K 2126 | Unterhaltung RW-Kanal Krosigk (RAP 2018) |  |  |  |  |  |  |
+|  |  | 2024/25 Kaltenmark-Krosigk Decke | 700,00 | 700,00 | 700,00 | 700,00 | 700,00 |  |
+|  |  | als 6. BA |  |  |  |  |  |  |
+| 02.0027 | K 2128 | Unterhaltung RW-Kanal Schochwitz 1. BA (RAP 2021) |  |  |  |  |  |  |
+|  |  |  | 0,00 | 2.000,00 | 2.000,00 | 2.000,00 | 2.000,00 |  |
+| 02.0032 | K 2133 | 2021-2022: Drobitz-Kütten Asphalt |  |  |  |  |  |  |
+|  |  |  | 5.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0050 | K 2151 | Wartung FGÜ Hohenweiden |  |  |  |  |  |  |
+|  |  |  | 300,00 | 500,00 | 500,00 | 500,00 | 500,00 |  |
+| 02.0051 | K 2156 | 2020: 1. TA FS zwischen L 163 u. K 2157 |  |  |  |  |  |  |
+|  |  | 2022: 2. TA FS Höhe BW BAB 38 u. K 2157 - |  |  |  |  |  |  |
+|  |  | Deckschicht, Hocheinbau | 650.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0060 | K 2167 | Wartung FGÜ Roßbach |  |  |  |  |  |  |
+|  |  |  | 300,00 | 500,00 | 500,00 | 500,00 | 500,00 |  |
+| 02.0064 | K 2174 | jährl. Wartung FGÜ Frankleben + Pumpwerk Spergau/ |  |  |  |  |  |  |
+|  |  | 2024: Deckensanierung FS BU Werksbahn- B 91 |  |  |  |  |  |  |
+|  |  | HH-Vermerk: Ausschreibung für die Bauausführung im |  |  |  |  |  |  |
+|  |  | Jahr 2024 soll in 2023 im Gesamtumfang in Höhe von |  |  |  |  |  |  |
+|  |  | 859.000,00 € erfolgen. | 0,00 | 18.000,00 | 859.000,00 | 5.500,00 | 5.500,00 |  |
+| 02.0066 | K 2176 | Wartung FGÜs Leuna |  |  |  |  |  |  |
+|  |  |  | 1.700,00 | 1.700,00 | 1.700,00 | 1.700,00 | 1.700,00 |  |
+| 02.0072 | K 2182 | 2021-2022 - Deckensanierung OD Goddula-Oebles- |  |  |  |  |  |  |
+|  |  | Schlechtewitz | 5.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 02.0076 | K 2266 | 2022: Planung - OA Nemsdorf-Göhrendorf - L 172/ |  |  |  |  |  |  |
+|  |  | Obhausen - L 176 ----> BM verschoben nach 2027 | 15.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2022 bis 2026 - Hoch- und Tiefbau – Seite 17/17 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 91, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| 02.0077 | K 2267 | Wartung FGÜ Obhausen |  |  |  |  |  |  |
+|  |  |  | 2.400,00 | 2.400,00 | 2.400,00 | 2.400,00 | 2.400,00 |  |
+| 02.0079 | K 2269 |  |  |  |  |  |  |  |
+|  |  | 2022-2023: Deckensanierung FS Farnstädt - Alberstedt |  |  |  |  |  |  |
+|  |  | 2024-2026: Deckensanierung FS Alberstedt - LK MSH |  |  |  |  |  |  |
+|  |  | Ausschreibung iV mit Invest | 30.000,00 | 1.163.000,00 | 22.000,00 | 1.209.200,00 | 566.300,00 |  |
+| 02.0081 | K 2271 | Unterhaltung RW-Kanal Gatterstädt |  |  |  |  |  |  |
+|  |  | (RAP 2019) | 900,00 | 1.300,00 | 1.000,00 | 1.000,00 | 1.000,00 |  |
+| 02.0088 | K 2680 | Wartung FGÜ Beuna |  |  |  |  |  |  |
+|  |  |  | 700,00 | 700,00 | 700,00 | 700,00 | 700,00 |  |
+| 03. | Brücken |  |  |  |  |  |  |  |
+|  |  |  | 10.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+| 03.0021 | K 2174 BW 005 über | 2022-20234 - Sanierung BW - 2. BA |  |  |  |  |  |  |
+|  | Schienenweg OD |  |  |  |  |  |  |  |
+|  | Frankleben |  | 20.000,00 | 20.000,00 | 454.000,00 | 0,00 | 0,00 |  |
+| 03.0028 | K 2134 BW 010 über die |  |  |  |  |  |  |  |
+|  | Reide OD Oppin | 2022 - Reparatur BW | 50.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |  |
+|  |  | 5221 Summe | 3.421.800,00 | 4.093.400,00 | 4.099.100,00 | 4.148.800,00 | 4.129.200,00 |  |
+
+- Anlage 2 – Investitionsprogramm 2022 bis 2026 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte – Seite 1/7 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 92, Vorbericht)_
+
+> Titel: Investitionsprogramm 2022 - 2026 Hochbau (in TEUR) Anlage 2
+
+| Objekt / Produktsachkonto | 2022 | 2023 | 2024 | 2025 | 2026 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Erwerb Grund und Boden/Gebäude und Aufbauten |  |  |  |  |  |  |
+| Immobilienbewirtschaftung |  |  |  |  |  |  |
+| 11171-Q031100-01.0000 | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erwerb verschiedener Grundstücke |
+| 031100/032100 gesamt | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Hochbaumaßnahmen |  |  |  |  |  |  |
+| FTZ Blösien |  |  |  |  |  | Modernisierung und Anpassung FTZ |
+|  |  |  |  |  |  | 2026 - Planung - 250,0 T€ |
+| 11171-Q096100-01.0219 | 0,0 | 0,0 | 0,0 | 0,0 | 250,0 |  |
+|  |  |  |  |  |  | 2027 -3. BA Neubau Halle B - 1.350,0 T€ |
+| VG Fritz-Haber-Straße 7a |  |  |  |  |  |  |
+| 11171-Q096100-01.0227 | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | Restleistung Akustik |
+| 11171-Q096100-01.0327 | 200,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Kelleraußenwände / Archivräume |
+|  |  |  |  |  |  | Sanierung Kellergeschoss, Mehrkosten infolge |
+| 11171-Q096100-01.0427 | 60,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | Bausubstanz |
+| 11171-Q096100-01.0527 | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Herstellung Außenanlage ab 2027 |
+| SK "Unteres Geiseltal" Braunsbedra |  |  |  |  |  |  |
+| 21616-Q096100-01.0233 | 0,0 | 0,0 | 0,0 | 0,0 | 225,0 | neue RLT Aula |
+| 21616-Q096100-01.0333 | 0,0 | 0,0 | 0,0 | 0,0 | 248,8 | neue RLT Turnhalle |
+| 21616-Q234100-01.0333 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Prüfung FM Corona-gerechte Lüftungsanlagen |
+| Zuschuss | 0,0 | 0,0 | 0,0 | 0,0 | 473,8 |  |
+| SK "Prof. Otto Schmeil" Gröbers |  |  |  |  |  |  |
+| 21621-Q096100-01.0036 | 1,2 | 0,0 | 0,0 | 0,0 | 0,0 | Restleistungen LPH 9 - Honorar HLS |
+| 21621-Q096100-01.0136 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Gestaltung Außenanlagen ab 2027 |
+| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |
+| 21622.Q096100.01.0237 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Gestaltung Außenanlagen ab 2027 |
+| SK "Würdetal" Teutschenthal |  |  |  |  |  |  |
+| 21623.Q096100.01.0238 | 0,0 | 0,0 | 0,0 | 130,0 | 0,0 | Erweiterung Lehrküche - Abluft |
+| SK "An der Weinstraße" Höhnstedt |  |  |  |  |  |  |
+| 21624-Q096100-01.0139 | 683,0 | 1.135,0 | 0,0 | 0,0 | 0,0 | Komplexsanierung Schulgebäude, Außenanlage, |
+| 21624-Q234100-01.0139 | 570,7 | 451,8 | 0,0 | 0,0 | 0,0 | FM nach RL Schulinfrastruktur (4.672,8 T€) |
+| Zuschuss | 112,3 | 683,2 | 0,0 | 0,0 | 0,0 |  |
+| Domgymnasium Merseburg |  |  |  |  |  |  |
+| 21712.Q096100.01.0542 | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | H2 - Schaffung Mehrzweckräume |
+
+- Anlage 2 – Investitionsprogramm 2022 bis 2026 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte – Seite 2/7 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 93, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 21712.Q096100.01.0642 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Kapazitätserweiterung Klassenräume |
+| Burg-Gymnasium Wettin | VE | 1.150,0 | (VE 550,0) | (VE 600,0) |  | 2015 - 2023 |
+|  | 1.979,0 | 2.000,0 | 0,0 | 0,0 | 0,0 | Ausbau Burg-Gymnasium Wettin 1. BA Mittelburg |
+| 21714-Q096100-01.0144 | 10,0 | 10,0 | 31,0 | 0,0 | 0,0 | Fortführung Bauantrag Unter- /Mittelburg |
+| 21714-Q096100-01.0944 | 0,0 | 50,0 | 550,0 | 600,0 | 0,0 | Umbaumaßnahmen Kunsttrakt |
+| 21714-Q096100-01.1044 | 0,0 | 500,0 | 0,0 | 0,0 | 0,0 | Unterburg 1. BA Umbau 5 Klassenräume |
+| GmS "Borlach" Bad Dürrenberg |  |  |  |  |  |  |
+|  |  |  |  |  |  | Neubau / Errichtung 8 Klassenzimmer und Sanitäranlage |
+| 21911.Q096100-01.0246 | 336,5 | 150,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | in Massivbauweise |
+| 21911.Q096100-01.0046 | 3,0 | 3,8 | 0,0 | 0,0 | 0,0 | LPH 9 - Umbau/Sanierung Gemeinschaftsschule |
+| GmS "Bertolt Brecht" Zöschen |  |  |  |  |  |  |
+|  |  |  |  |  |  | 1. BA - Schulbushaltestelle; Kostenerhöhung - HHPlan |
+| 21913-Q096100-01.0631 | 0,0 | 240,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | 2021 = 300,0 T€ |
+| 21913-Q234100-01.0631 | 0,0 | 132,0 | 0,0 | 0,0 | 0,0 | 80 %ige Förderung ÖPNV gesamt 432,0 T€ |
+| Zuschuss | 0,0 | 108,0 | 0,0 | 0,0 | 0,0 |  |
+| 21913-Q096100-01.0331 | 682,5 | 284,5 | 0,0 | 0,0 | 0,0 | 2. BA - Außensportanlage - 967,0 T€ |
+|  |  |  |  |  |  | 3. BA - Trockenlegung Kellergeschoss, Maßnahme |
+| 21913-Q096100-01.0131 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | verschoben in 2027/2028 - 713,5 T€ |
+|  |  |  |  |  |  | 4. BA - Freianlagen / Parkplätze, Maßnahme verschoben |
+| 21913-Q096100-01.0231 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | in 2027/2028 - 558,0 T€ |
+| Schule am Südpark FS (L) Merseburg | VE | 1.200,0 |  | (VE 500,0) | (VE 700,0) |  |
+| 22111-Q096100-01.0248 | 0,0 | 0,0 | 0,0 | 0,0 | 1,0 | Honorar LPH 9 - Ausbau Hausmeisterwohnung |
+| 22111-Q096100-01.0448 | 0,0 | 0,0 | 0,0 | 500,0 | 1.000,0 | Erweiterungsbau gem. Nutzeranforderung 4.500,0 T€ |
+| FS "Heinrich Kielhorn" Großkayna |  |  |  |  |  |  |
+| 22116-Q096100-01.0450 | 0,0 | 0,0 | 0,0 | 0,0 | 50,0 | Planung und Realisierung Personenaufzug |
+| Regenbogenschule Landsberg |  |  |  |  |  |  |
+| 22117-Q096100-01.0851 | 0,0 | 0,0 | 600,0 | 1.500,0 | 900,0 | Erweiterungsbau |
+| 22117-Q096100-01.0951 | 0,0 | 0,0 | 0,0 | 0,0 | 271,8 | RLT Therapiebad |
+| 22117-Q096100-01.1051 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Neubau 1-Feld-Sporthalle |
+| FS GB Merseburg | VE | 2.400,0 | (VE 1.200,0) | (VE 1.200,0) |  |  |
+|  |  |  |  |  |  | Planung/Ersatzneubau einschl. Abriss AST Merseburg + |
+| 22118-Q096100-01.0263 | 0,0 | 0,0 | 1.400,0 | 1.500,0 | 2.000,0 |  |
+|  |  |  |  |  |  | Übergangslösung Container |
+| Zentrale schulbezogene Leistungen | VE | 3.157,1 |  |  |  |  |
+| 24321-Q096100.06.0049 | 1.490,0 | 2.360,0 | 3.157,1 | 0,0 | 0,0 | Digitalpakt Schulen |
+| Zuweisungen des Landes |  |  |  |  |  |  |
+|  | 1.341,0 | 1.341,0 | 1.311,3 | 0,0 | 0,0 | 90% der förderfähigen Gesamtausgaben |
+| 24321-Q234100-06.0049 |  |  |  |  |  |  |
+| Zuschuss | 149,0 | 1.019,0 | 1.845,8 | 0,0 | 0,0 |  |
+
+- Anlage 2 – Investitionsprogramm 2022 bis 2026 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte – Seite 3/7 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 94, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Burg Querfurt |  |  |  |  |  |  |
+| Städtebaulicher Denkmalschutz |  |  |  |  |  | Sanierung Wege und Plätze 2. BA |
+| 25212-Q096104-01.0123 | 930,6 | 167,1 | 0,0 | 0,0 | 0,0 | incl. Ver-/Entsorgungsleitungen |
+| Zuweisungen an Stadt Querfurt |  |  |  |  |  |  |
+|  | 158,1 | 28,4 | 0,0 | 0,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| 25212-Q231201-01.0123 |  |  |  |  |  |  |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |
+|  | 788,6 | 142,0 | 0,0 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.0123 |  |  |  |  |  |  |
+| Zuschuss | 300,1 | 53,5 | 0,0 | 0,0 | 0,0 |  |
+| Städtebaulicher Denkmalschutz | VE | 156,0 |  |  |  | Planung und Sanierung Brücke Westtoranlage und |
+| 25212-Q096104-01.1123 | 0,0 | 678,2 | 156,0 | 0,0 | 0,0 | Stützpfeiler |
+| Zuweisungen an Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 115,3 | 26,5 | 0,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| 25212-Q231201-01.1123 |  |  |  |  |  |  |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 576,5 | 132,6 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.1123 |  |  |  |  |  |  |
+| Zuschuss | 0,0 | 217,0 | 49,9 | 0,0 | 0,0 |  |
+| Städtebaulicher Denkmalschutz |  |  |  |  |  | Instandsetzung und Sanierung von Teilbereichen |
+| 25212-Q096104-01.1623 | 0,0 | 156,0 | 0,0 | 0,0 | 0,0 | der nördlichen Zwingermauer |
+| Zuweisungen an Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 26,5 | 0,0 | 0,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| 25212-Q231201-01.1623 |  |  |  |  |  |  |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 132,6 | 0,0 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.1623 |  |  |  |  |  |  |
+| Zuschuss | 0,0 | 49,9 | 0,0 | 0,0 | 0,0 |  |
+| Städtebaulicher Denkmalschutz |  |  |  |  |  |  |
+| 25212-Q096104-01.1723 | 0,0 | 0,0 | 415,1 | 415,1 | 0,0 | Sicherung Westtoranlage Gebäudehülle |
+| Zuweisungen an Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 70,6 | 70,6 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| 25212-Q231201-01.1723 |  |  |  |  |  |  |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 352,8 | 352,8 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.1723 |  |  |  |  |  |  |
+| Zuschuss | 0,0 | 0,0 | 132,9 | 132,9 | 0,0 |  |
+| Städtebaulicher Denkmalschutz |  |  |  |  |  | Planung und Sanierung/Sicherung Burgmauer vom |
+| 25212-Q096104-01.0523 | 0,0 | 0,0 | 1.764,7 | 0,0 | 0,0 | Südtor bis zur Westtoranlage |
+| Zuweisungen an Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 300,0 | 0,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| 25212-Q231201-01.0523 |  |  |  |  |  |  |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 1.500,0 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.0523 |  |  |  |  |  |  |
+| Zuschuss | 0,0 | 0,0 | 564,7 | 0,0 | 0,0 |  |
+
+- Anlage 2 – Investitionsprogramm 2022 bis 2026 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte – Seite 4/7 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 95, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Städtebaulicher Denkmalschutz |  |  |  |  |  | Planung und Dachsanierung Scheune |
+| 25212-Q096104-01.1823 | 0,0 | 0,0 | 0,0 | 352,9 | 0,0 | Bauernmuseum |
+| Zuweisungen an Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 0,0 | 60,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| 25212-Q231201-01.1823 |  |  |  |  |  |  |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 0,0 | 300,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.1823 |  |  |  |  |  |  |
+| Zuschuss | 0,0 | 0,0 | 0,0 | 112,9 | 0,0 |  |
+| Städtebaulicher Denkmalschutz |  |  |  |  |  | Planung und Sanierung Fassade und Dach Pariser |
+| 25212-Q096104-01.0823 | 0,0 | 0,0 | 0,0 | 0,0 | 494,1 | Turm |
+| Zuweisungen an Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 84,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| 25212-Q231201-01.0823 |  |  |  |  |  |  |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 420,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.0823 |  |  |  |  |  |  |
+| Zuschuss | 0,0 | 0,0 | 0,0 | 0,0 | 158,1 |  |
+| Schülerwohnheim Leuna |  |  |  |  |  |  |
+| 36711-Q096100-01.0354 | 240,0 | 0,0 | 0,0 | 0,0 | 0,0 | Heizung |
+| 36711-Q096100-01.0454 | 0,0 | 150,0 | 0,0 | 0,0 | 0,0 | Bodenbelag |
+| Merseburger Rischmühlenhalle |  |  |  |  |  |  |
+| 42411-Q096100-01.0356 | 0,0 | 60,0 | 740,0 | 0,0 | 0,0 | Erneuerung Trinkwassernetz |
+| Zuweisungen vom Land |  |  |  |  |  |  |
+|  | 0,0 | 30,0 | 370,0 | 0,0 | 0,0 | Anteil Sportstättenförderung 50% |
+| 42411-Q234100-01.0356 |  |  |  |  |  |  |
+| Zuschuss | 0,0 | 30,0 | 370,0 | 0,0 | 0,0 |  |
+| Mehrzweckhalle Landsberg |  |  |  |  |  |  |
+| 42415-Q096100-01.0260 | 0,0 | 30,0 | 80,0 | 0,0 | 0,0 | Erneuerung Hallenbeleuchtung |
+| 42415-Q096100-01.0360 | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Erneuerung Sporthallenboden |
+| 42415-Q096100-01.0460 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Lüftung Sporthalle, Anpassung RLT ab 2027 |
+| Zuweisungen vom Land |  |  |  |  |  |  |
+|  | 0,0 | 15,0 | 40,0 | 0,0 | 20,0 | Anteil Sportstättenförderung 50% |
+| 42415-Q234100-01.0260/360/460 |  |  |  |  |  |  |
+| Zuschuss | 0,0 | 15,0 | 40,0 | 0,0 | 20,0 |  |
+| Gesamtausgaben Hochbau | 6.868,9 | 8.144,8 | 9.291,0 | 5.128,6 | 5.564,7 |  |
+| Gesamteinnahmen Hochbau | 2.700,3 | 2.820,9 | 3.706,7 | 652,8 | 440,0 |  |
+| Zuschuss Hochbau | 4.168,6 | 5.323,9 | 5.584,3 | 4.475,8 | 5.124,7 |  |
+| VE |  | 8.063,1 |  |  |  |  |
+
+- Anlage 2 – Investitionsprogramm 2022 bis 2026 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte – Seite 5/7 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 96, Vorbericht)_
+
+> Titel: I n v e s t i t i o n s p r o g r a m m 2022 - 2026 Tiefbau (in TEUR)
+
+| Produkt/SK | Projekt | 2022 | 2023 | 2024 | 2025 | 2026 | Maßnahmen |
+|---|---|---|---|---|---|---|---|
+| 54211.041100 | Grund und Boden des Infrastrukturvermögens | 36,0 | 25,0 | 32,0 | 32,0 | 17,0 | Grunderwerb |
+| 54211.096200 | K 2121 - L 144 - Löbejün - L 135 |  |  |  |  |  |  |
+| 02.0018 |  | 93,1 | 950,0 | 0,0 | 0,0 | 0,0 | FS ab OD in Richtung A 14 |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 93,1 | 950,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.014100 | K 2124 -Immaterielles Vermögen |  |  |  |  |  | RW-Kanal Beesenstedt, BM des WAZV Saalkreis |
+| 02.0021 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | verschoben auf 2027 |
+| 54211.096200 | K 2126 - L 145 - Kaltenmark - Krosigk - L 147 Merbitz | VE: | 1.980,0 |  |  |  | 2022-2025: 5. BA Neue Häuser - Zufahrt Kompostieranl. |
+|  |  |  |  |  |  |  | ab 2026 Planung 4. BA |
+| 02.0023 |  | 309,0 | 85,0 | 990,0 | 990,0 | 42,0 |  |
+| 54211.096200 | K 2128 - L 156 Schochwitz OT Krimpe FS - L159 |  |  |  |  |  |  |
+| 02.0027 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2. BA BW 020 bis L 159 km 1,422 bis 2,582 |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | RW-Kanal i.V.m. 2. BA Schochwitz -verschoben auf |
+| 02.0027 | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2027 |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.014100 | K 2133 -Immaterielles Vermögen |  |  |  |  |  |  |
+| 02.0032 |  | 200,0 | 0,0 | 0,0 | 0,0 | 0,0 | RW-Kanal Drobitz, BM des WAZV Saalkreis |
+| 54211.096200 | K 2134 - K 2135 Oppin - über BAB 14 - Gutenberg - |  |  |  |  |  |  |
+|  | Sennewitz - L 145 |  |  |  |  |  |  |
+| 02.0033 |  | 0,0 | 0,0 | 0,0 | 200,0 | 300,0 | 2025-2028 OD Oppin+ FS ab L141 bis OD Gutenberg |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 100,0 | 0,0 | RW-Kanal Gutenberg, BM des WAZV Saalkreis |
+| 54211.096200 | K 2137 -L 143 Landsberg - Gütz - B 100 - Wölls - |  |  |  |  |  |  |
+|  | Petersdorf - Spickendorf |  |  |  |  |  |  |
+| 02.0036 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 350,0 | 0,0 | 0,0 | 0,0 | MW-Kanal Gütz, BM des WAZV Saalkreis |
+| 54211.014100 | K 2139 - Immaterielles Vermögen |  |  |  |  |  |  |
+| 02.0038 |  | 0,0 | 0,0 | 100,0 | 0,0 | 0,0 | MW-Kanal Reinsdorf, BM des WAZV Saalkreis |
+|  | Zuschuss | 0,0 | 0,0 | 100,0 | 0,0 | 0,0 |  |
+| 54211.014100 | K 2140 -Immaterielles Vermögen |  |  |  |  |  |  |
+| 02.0039 |  | 0,0 | 0,0 | 180,0 | 0,0 | 0,0 | RW-Kanal Gollma, BM des WAZV Saalkreis |
+| 54211.096200 | K 2142 - K 2142 - K 2140 Sietzsch OT Lohnsdorf - | 0,0 | 55,0 | 0,0 | 0,0 | 0,0 | 2021-2023 Ersatzneubau DL bei Bageritz |
+| 02.0041 | Emsdorf - Bageritz - L165 - LK-Grenze Land Sachsen |  |  |  |  |  |  |
+
+- Anlage 2 – Investitionsprogramm 2022 bis 2026 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte – Seite 6/7 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 97, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| 54211.096200 | K 2144 - L 168 Gröbers OT Osmünde - Naundorf - |  | VE: |  |  |  | 900,0 |
+| 02.0043 | Dölbau - LK-Grenze Stadt Halle | 41,0 | 650,0 | 900,0 | 0,0 | 0,0 | 2022-2024: 2. BA OD Naundorf |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 164,0 | 0,0 | 0,0 | RW-Kanal Kabelsketal i. V. m. Ausbau |
+| 02.0043 | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 41,0 | 650,0 | 1.064,0 | 0,0 | 0,0 |  |
+| 54211.096200 | K 2165 - B 176 Almsdorf - Gröst - Branderoda - L163 |  |  |  |  |  |  |
+|  | Mücheln |  |  |  |  |  |  |
+| 02.0059 |  | 0,0 | 0,0 | 0,0 | 0,0 | 100,0 | 2026: Planung Ausbau OD Mücheln |
+| 54211.096200 | K 2268 - LK-Grenze MSH - L176 Schraplau |  |  |  |  |  | 2020-2022: Planung und Ausbau OD Schraplau nNK |
+|  |  |  |  |  |  |  | 4535/008/0,418-0,710 i.V.m. der Stützmauer |
+| 02.0078 |  | 562,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 300,0 | 0,0 | 0,0 | RW-Kanal i.V.m. Ausbau OD Schraplau (TAWL) |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden | 80,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 482,0 | 0,0 | 300,0 | 0,0 | 0,0 |  |
+| 54211.096200 | K 2269 - B180(OD Farnstädt)- Alberstedt - LK-Grenze | VE: | 2.674,0 |  |  |  |  |
+|  | MSH (Richtung Röblingen am See) |  |  |  |  |  |  |
+| 02.0079 |  | 105,0 | 84,0 | 1.381,0 | 1.293,0 | 0,0 | 2022-2023: Planung OD Alberstedt |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 0,0 | 892,0 | RW-Kanal i.V.m. Ausbau ODAlberstedt |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2024-2025: Ausbau OD Alberstedt |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 436,0 | 414,0 | 0,0 |  |
+|  | Zuschuss | 105,0 | 84,0 | 945,0 | 879,0 | 892,0 |  |
+| 54211.014100 | K 2271 - Immaterielles Vermögen | 0,0 | 0,0 | 210,0 | 0,0 | 0,0 | RW-Kanal Gatterstädt, BM Abwasserbetrieb Querfurt |
+| 02.0081 |  |  |  |  |  |  |  |
+| 54211.096200 | K 2268 050 - Stützmauer Schraplau |  |  |  |  |  |  |
+| 03.0025 |  | 0,0 | 70,0 | 0,0 | 0,0 | 0,0 | 2020-2021: Bau einer Stützmauer |
+| 54211.096200 | K 2177 BW 010 - Brücke über die Luppe bei |  |  |  |  |  |  |
+|  | Luppenau/Tragarth |  |  |  |  |  |  |
+| 03.0030 |  | 40,0 | 67,0 | 30,0 | 810,0 | 0,0 | 2022-2025: Planung/ Ersatzneubau (Beseitigung Engstelle) |
+| 54211.096200 | K 2178 BW 010 - Brücke über den Auegraben Dölkau |  |  |  |  |  |  |
+| 03.0031 |  | 55,0 | 740,0 | 0,0 | 0,0 | 0,0 | 2021-2023: Planung/ Ersatzneubau |
+| 54211.096200 | K 2160 010 - Brücke Schwarzeiche Oberwünsch |  |  |  |  |  |  |
+| 03.0047 |  | 0,0 | 95,0 | 25,0 | 70,0 | 971,0 | 2023-2026: Planung/ Ersatzneubau |
+| 54211.096200 | K 2127 020 - Abwassergraben Zaschwitz |  |  |  |  |  |  |
+| 03.0057 |  | 60,0 | 45,0 | 375,0 | 0,0 | 0,0 | 2022-2024: Planung/ Ersatzneubau |
+| 54211.096200 | K 2130 010 - Salzke Zappendorf | VE: | 1.355,0 |  |  |  |  |
+| 03.0059 |  | 55,0 | 65,0 | 1.355,0 | 0,0 | 0,0 | 2021-2024: Planung/ Ersatzeubau |
+| 54211.096200 | K 2135 030 - Bach Schwerz |  |  |  |  |  |  |
+| 03.0063 |  | 0,0 | 0,0 | 60,0 | 30,0 | 30,0 | 2024-2027: Planung/ Ersatzneubau |
+| 54211.096200 | K 2135 040 - Flutgraben Schwerz |  |  |  |  |  |  |
+| 03.0064 |  | 0,0 | 0,0 | 60,0 | 30,0 | 30,0 | 2024-2027: Planung/ Ersatzneubau |
+
+- Anlage 2 – Investitionsprogramm 2022 bis 2026 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte – Seite 7/7 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 98, Vorbericht)_
+
+
+| (Spalten wie Vorseite) |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| 54211.096200 | K 2139 010 - Bach bei Kleinkugel |  |  |  |  |  |  |
+| 03.0065 |  | 65,0 | 30,0 | 30,0 | 717,0 | 0,0 | 2022-2025: Planung/ Ersatzneubau |
+| 54211.096200 | K 2172 010 - Brücke über den Augraben bei Kötschlitz |  |  |  |  |  |  |
+| 03.0073 |  | 636,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2022: Ersatzneubau |
+| 54211.096200 | Neubau Radwege im Landkreis |  |  |  |  |  | Straßenbegleitende Radwege in Baulastträgerschaft des |
+|  |  |  |  |  |  |  | Landkreies |
+| 05.0000 |  | 0,0 | 0,0 | 0,0 | 400,0 | 0,0 |  |
+| 54211.096200 | K 2266 Radweg Obhausen - Nemsdorf-Göhrendorf |  |  |  |  |  |  |
+| 05.0002 |  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Fertigstellung |
+|  | Grund und Boden des Infrastrukturvermögens | 36,0 | 25,0 | 32,0 | 32,0 | 17,0 |  |
+|  | Anlagen im Bau - Tiefbaumaßnahmen | 2.026,1 | 2.936,0 | 5.206,0 | 4.540,0 | 1.473,0 |  |
+|  | Immaterielles Vermögen | 200,0 | 350,0 | 954,0 | 100,0 | 892,0 |  |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden | 80,0 | 0,0 | 436,0 | 414,0 | 0,0 |  |
+|  | Zuschuss Tiefbau gesamt | 2.182,1 | 3.311,0 | 5.756,0 | 4.258,0 | 2.382,0 |  |
+|  | VE |  | 6.909,0 |  |  |  |  |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen – Seite 1/3 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 99, Vorbericht)_
+
+> Titel: Haushaltsplan 2023 - Investitionen bewegliches Anlagevermögen Anlage 3
+
+| Bezeichnung | Produkt | Sach- konto | Plan 2022 | Plan 2023 | Finanzplan 2024 | Finanzplan 2025 | Finanzplan 2026 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Verwaltungssteuerung, Kreistag | 11111 | 082200 | 1.000 | 0 | 0 | 0 | 0 |  |
+| Informationsverarbeitung | 11161 | 012100 | 100.000 | 100.000 | 100.000 | 100.000 | 100.000 | IT-Arbeitsplatzausstattung Software/Lizenzen (mehr als 150 € netto) |
+|  |  | 082107 | 20.000 | 20.000 | 20.000 | 20.000 | 20.000 | IT-Arbeitsplatzausstattung Hardware (mehr als 1.000 € netto) |
+|  |  | 082207 | 100.000 | 100.000 | 100.000 | 100.000 | 100.000 | IT-Arbeitsplatzausstattung Hardware (mehr als 150 bis 1.000 € netto) |
+|  |  | 082110-13.0102 | 522.500 | 380.000 | 380.000 | 380.000 | 380.000 | Rechenzentrum - Aufrechterhaltung der zentralen Betriebsinfrastruktur |
+| Organisation/Controlling | 11162 | 111400 | 0 | 5.000 | 0 | 0 | 0 | Kauf von Anteilsrechten KIDU |
+| Immobilienmanagement | 11171 | 073100 | 1.500 | 1.500 | 1.500 | 1.500 | 1.500 | Schließsystem |
+|  |  | 082100 | 0 | 5.000 | 25.000 | 20.000 | 10.000 | 2023: Treppensteiger, 2024-2026: Wegeleitsystem |
+|  |  | 082108 | 5.000 | 19.000 | 5.000 | 5.000 | 5.000 | Möbel über 1.000 € netto für gesamte Verwaltung; 2023: zusätzlich Waffenschrank (3,0), |
+|  |  |  |  |  |  |  | 4 | Leitstellenstühle (6,0), Mehrbedarf Erstausstattung neues Objekt Straßenverkehrsamt |
+|  |  |  |  |  |  |  |  | (5,0) |
+|  |  | 082200 | 0 | 1.600 | 1.400 | 1.400 | 1.400 | Ausstattung Hausmeister - 2023: Rasenmäher; 2024-2026: Techn. Geräte |
+|  |  | 082208 | 170.000 | 70.000 | 50.000 | 50.000 | 50.000 | Möbel unter 1.000 € netto für gesamte Verwaltung, 2023: zusätzlich Mehrbedarf |
+|  |  |  |  |  |  |  |  | Erstausstattung neues Objekt Straßenverkehrsamt (10,0) |
+| Lebensmittelüberwachung | 12231 | 082200 | 400 | 400 | 400 | 400 | 400 | Eichfähiges Thermometer |
+| Schlachttier- und Fleischuntersuchung | 12232 | 082200 | 900 | 0 | 0 | 0 | 0 |  |
+| Tierseuchenbekämpfung/ Tierschutz | 12241 | 082100 | 0 | 7.000 | 0 | 0 | 0 | Rettungsplattform (als erforderliche Ergänzung zur Fahrzeug-Desinfektions-schleuse) & |
+|  |  |  |  |  |  |  |  | Einsatzstellenbeleuchtung für Tierseuchenausbruch |
+|  | 12241 | 082200 | 0 | 500 | 0 | 0 | 0 | Dreibeinstativ f. Einsatzstellenbeleuchtung für Tierseuchenausbruch |
+| Fahrerlaubnisse, KfZ-Angelegenheiten | 12261 | 073100 | 90.000 | 0 | 0 | 0 | 0 |  |
+| Brandschutz | 12621 | 234100 | 0 | 0 | 0 | -300.000 | 0 | 2025: Fördermittel für GW Gefahrgut |
+|  |  | 071100 | VE (204,6) | 228.400 | 0 | 700.000 | 0 | 2023: Gerätewagen Transport (204,6T€) , Ersatzbeschaffung Geländestapler (23,8 T€) |
+|  |  |  |  |  |  |  |  | 2025: Ersatzbeschaffung Gerätewagen Gefahrgut |
+|  |  | 073100 | 489.000 | 192.500 | 0 | 0 | 0 | 2023: Austausch digitaler Alarmumsetzer |
+|  |  | 082100 | 40.400 | 147.200 | 62.300 | 72.500 | 98.600 | 2023: Georedundanz Leitstelle (125,0 T€) 8 Pressluftatmer (12,0 T€), Magnetplatte Stoll |
+|  |  |  |  |  |  |  |  | System (3,2 T€), Gerätesatz Absturzsicherung (1,2 T€), Rettungspacksystem (1,6T€), |
+|  |  |  |  |  |  |  |  | Steckleiter (1,2T€), 2 Wärmebildkameras (3,0 T€) 2024: 13 Pressluftatmer (20,0 T€), |
+|  |  |  |  |  |  |  |  | Technikumbau FuTrKw Süd von analog nach digital (42,3 T€) 2025: Wärmebildkamera |
+|  |  |  |  |  |  |  |  | für AB-G (7,5 T€), 20 Pressluftatmer (30,0 T€), Chemikalienschutzanzüge (24,0 T€), |
+|  |  |  |  |  |  |  |  | AISCO Firetrainer E100 (5,8 T€), Rollcontainer Rettungsgerät (5,2 T€) 2026: HazMat ID |
+|  |  |  |  |  |  |  |  | Messgerät (52,0 T€), Chemikalienschutzanzüge (24,6 T€), 13 Pressluftatmer (22,0 T€) |
+|  |  | 082200 | 26.200 | 44.500 | 33.000 | 33.000 | 33.000 | 2023: 18 Lungenautomaten (7,2T€) 18 Atemschutzmasken (4,5T€) Ausbildungsmaterial |
+|  |  |  |  |  |  |  |  | für Kreisausbildung (5,0,0T€) technische Ausstattung (5,0T€), 13 |
+|  |  |  |  |  |  |  |  | Kommunikationseinheiten (10,0 T€), Akkuschrauber (0,3 T€), 15 CFK Flaschen 6,8 l |
+|  |  |  |  |  |  |  |  | (10,5 T€), Atemschutzüberwachungstafel (0,3T€), Schweißplatz PSA (1,1 T€), |
+|  |  |  |  |  |  |  |  | Schweißhelm (0,6T€) 2024: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) |
+|  |  |  |  |  |  |  |  | Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten |
+|  |  |  |  |  |  |  |  | für besondere Einsätze(10,0T€) 2025: 20 Lungenautomaten (8,0T€) 20 |
+|  |  |  |  |  |  |  |  | Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) |
+|  |  |  |  |  |  |  |  | technische Ausstattung der Einheiten für besondere Einsätze (10,0T€) 2026: 20 |
+|  |  |  |  |  |  |  |  | Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für |
+|  |  |  |  |  |  |  |  | Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze |
+|  |  |  |  |  |  |  |  | (10,0T€) |
+| Rettungsdienst | 12711 | 073100 | 480.000 | 192.500 | 0 | 0 | 0 | 2023: Austausch digitaler Alarmumsetzer |
+|  |  | 082100 | 10.000 | 151.500 | 24.500 | 10.000 | 10.000 | 2023: Georedundanz Leitstelle (125,0 T€), Modulwagen Hygiene (2,0T€), Life Pack inkl. |
+|  |  |  |  |  |  |  |  | Zubehör (24,5T€) 2024: Life Pack inkl. Zubehör (24,5T€) 2025: Geräte für |
+|  |  |  |  |  |  |  |  | Behandlungsplatz 2026: Geräte für Behandlungsplatz |
+|  |  | 082200 | 4.600 | 2.500 | 2.500 | 2.500 | 2.500 | 2023 - 2026: Ausstattung Behandlungsplatz 50 99 |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen – Seite 2/3 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 100, Vorbericht)_
+
+> Titel: Sach- Plan Plan Finanzplan Finanzplan Finanzplan
+
+| Bezeichnung | Produkt | konto | 2022 | 2023 | 2024 | 2025 | 2026 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Katastrophenschutz | 12811 | 082100 | 5.900 | 10.200 | 4.000 | 11.000 | 5.000 | 2023: 4 Rollwagen GW Dekon 2024: Stromerzeuger 4 KvA TEL (4,0T€) 2025: Ersatz |
+|  |  |  |  |  |  |  |  | Sprungpolster HLF 20/16 2026: Erwerb Geräte KatS |
+|  |  | 082200 | 7.000 | 6.000 | 22.400 | 10.000 | 10.000 | 2023: 4 Handsprechfunkgeräte (3,6T€), Koffer Handsprechfunkgeräte TEL (2,4T€) |
+|  |  |  |  |  |  |  |  | 2024: 20 Digitale Funkgeräte (15,0 T€), Koffer Handsprechfunkgeräte TEL (2,4T€), |
+|  |  |  |  |  |  |  |  | Einsatzausstattung KatS (5,0T€) 2025: Erwerb Geräte und Einsatzausstattung KatS |
+|  |  |  |  |  |  |  |  | 2026: Erwerb Geräte und Einsatzausstattung KatS |
+| Museum Schloss Merseburg | 25211 | 061100 | 500 | 500 | 500 | 500 | 500 | Ankäufe für die Sammlungen |
+|  |  | 082100 | 3.000 | 3.000 | 3.000 | 1.000 | 1.000 | 2023: Regale für Außenlager Blösien; 2024: Be- und Entfeuchter; Regale, Strahler; |
+|  |  |  |  |  |  |  |  | 2025-2026: Be- und Entfeuchter, Strahler |
+| Burg Querfurt | 25212 | 082100 | 6.800 | 19.000 | 1.000 | 1.000 | 1.000 | 2023: 9.000 € zwei Autobahnschilder (A38), 10.000 € techn. Geräte für Sicherung & |
+|  |  |  |  |  |  |  |  | Instandhaltung (u.a. Stein Flex groß, Aufzug, Kärcher Warmwasser, Drucklufthammer m. |
+|  |  |  |  |  |  |  |  | Kompressor) |
+|  |  | 082200 | 0 | 3.600 | 0 | 0 | 0 | 2023: 600 € Gabelhubwagen, 3.000€ techn. Geräte für Sicherung&Instandhaltung (u.a. |
+|  |  |  |  |  |  |  |  | Akku Schrauber, Bohrmaschine, Kabeltrommel,…) |
+| Kreisbauernmuseum | 25213 | 082100 | 2.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 082200 | 2.000 | 1.000 | 1.000 | 1.000 | 0 | Beschriftungstafeln Musealien; Arbeitsgeräte |
+|  |  | 061100 | 2.000 | 0 | 0 | 0 | 0 |  |
+| Kreismusikschule "J. J. Quantz" Merseburg | 26311 | 082200 | 1.000 | 2.000 | 2.000 | 2.000 | 2.000 | Musikinstrumente |
+| Kreismusikschule "J. J. Quantz" AS Querfurt | 26312 | 082200 | 1.000 | 2.000 | 2.000 | 2.000 | 2.000 | Musikinstrumente |
+| Kreismusikschule "Carl Loewe" Halle | 26313 | 082100 | 0 | 1.000 | 1.000 | 1.000 | 1.000 | Musikinstrumente |
+|  |  | 082200 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | Musikzubehör |
+| Gesundheitsförderung | 41411 | 082108 | 0 | 0 | 416.600 | 0 | 150.000 | Umsetzung ÖGD-Pakt - Bedarf an Arbeitsplatz-Ausstattung |
+|  |  | 234100 | 0 | 0 | -416.600 | 0 | -150.000 | Umsetzung ÖGD-Pakt |
+| Gesundheitshilfe | 41431 | 082108 | 0 | 0 | 0 | 598.200 | 135.000 | Umsetzung ÖGD-Pakt - Bedarf an Arbeitsplatz-Ausstattung |
+|  |  | 234100 | 0 | 0 | 0 | -598.200 | -135.000 | Umsetzung ÖGD-Pakt |
+|  |  | 082208 | 0 | 11.300 | 18.000 | 19.900 | 268.000 | Umsetzung ÖGD-Pakt - Bedarf an Arbeitsplatz-Ausstattung |
+|  |  | 234100 | 0 | -11.300 | -18.000 | -19.900 | -268.000 | Umsetzung ÖGD-Pakt |
+| Gesundheitsschutz | 41441 | 071100 | 0 | 80.000 | 0 | 0 | 0 | Umsetzung ÖGD-Pakt - 2 Fahrzeuge |
+|  |  | 231100 | 0 | -80.000 | 0 | 0 | 0 | Umsetzung ÖGD-Pakt - 2 Fahrzeuge |
+|  |  | 082108 | 0 | 186.400 | 0 | 0 | 150.000 | Umsetzung ÖGD-Pakt - 2023: höhenverstellbare Schreibtische, Austausch Einbauküche |
+|  |  |  |  |  |  |  |  | im Aufenthaltsraum, Ersatz Stühle, weiterer Bedarf an Arbeitsplatz-Ausstattung |
+|  |  | 234100 | 0 | -186.400 | 0 | 0 | -150.000 | Umsetzung ÖGD-Pakt |
+| ÖPNV | 54711 | 014100-06.0010 | 200.000 | 200.000 | 200.000 | 200.000 | 200.000 | Busförderung an PNVG |
+|  |  | 234100-06.0010 | -200.000 | -200.000 | -200.000 | -200.000 | -200.000 |  |
+| Öffentliche Gewässer/wasserbauliche Anlagen | 55211 | 081100 | 0 | 0 | 719.000 | 0 | 0 | 2024: Fortführung Bojenkette "Geiseltalsee Nord" |
+|  |  | 234100 | 0 | 0 | -719.000 | 0 | 0 | 2024: Fortführung Bojenkette "Geiseltalsee Nord" |
+| Naturschutz- und Landschaftspflege | 55411 | 082100 | 6.000 | 1.500 | 1.500 | 1.500 | 1.500 | 2023: Amphibienschutzzaun 2024: Freischneider; 2025: Amphibienschutzzaun; 2026: |
+|  |  |  |  |  |  |  |  | Freischneider |
+|  |  | 072100 | 0 | 4.500 | 0 | 0 | 0 | 2023: Einachsschlepper |
+|  |  | 082200 | 0 | 500 | 0 | 500 | 0 | 2023: Kettensäge; 2025: Kettensäge |
+| Tourismus | 57511 | 231200 | -38.000 | 0 | 0 | 0 | 0 | Anteil Gemeinden Touristische Wegweisung Geiseltal |
+| Gesamtausgaben |  | Verwaltung: | 2.337.400 | 2.202.600 | 2.198.600 | 2.346.900 | 1.740.400 |  |
+|  |  | Zuwendungen: | 256.800 | 477.700 | 1.353.600 | 1.118.100 | 903.000 |  |
+|  |  | Zuschuss: | 2.080.600 | 1.724.900 | 845.000 | 1.228.800 | 837.400 |  |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen – Seite 3/3 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 101, Vorbericht)_
+
+> Titel: Sach- Plan Plan Finanzplan Finanzplan Finanzplan
+
+| Bezeichnung | Produkt | konto | 2022 | 2023 | 2024 | 2025 | 2026 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Sekundarschule "Adolf Holst" | 21612 | 082100 | 0 | 40.000 | 0 | 0 | 0 | 2023: Ausstattung FUR Chemie |
+| Sekundarschule Braunsbedra | 21616 | 082100 | 0 | 10.000 | 0 | 0 | 0 | 2023: Ausstattung Chemie, Mobiliar |
+| Sekundarschule Höhnstedt | 21624 | 082209 | 25.000 | 25.000 | 0 | 0 | 0 | 2023: Präsentationstechnik nach Sanierung |
+|  |  | 082100 | 10.000 | 15.000 | 0 | 0 | 0 | 2023: Allg. Ausstattung nach Sanierung, Unterrichtsmaterial |
+| Burggymnasium Wettin | 21714 | 082200 | 173.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 082109 | 145.000 | 0 | 0 | 0 | 0 |  |
+| Gemeinschaftsschule "J. G. Borlach" | 21911 | 082209 | 20.000 | 20.000 | 0 | 0 | 0 | 2023: Ausstattung IT/ Präsentationstechnik/ Tafel für Neubau |
+| Zentrale schulbezogene Leistungen | 24321 | 082200 | 56.000 | 120.000 | 120.000 | 120.000 | 120.000 | Ausstattung aller schulischen Einrichtungen |
+|  |  | 082100-06.0048 | 0 | 845.100 |  |  |  | IKT-Förderung 2023 |
+|  |  | 234100-06.0048 | 0 | 633.800 |  |  |  | IKT-Förderung 2023 |
+| IT Schulen/ Medienzentrum | 24322 | 012109 | 14.000 | 19.000 | 14.000 | 5.000 | 5.000 | Investitionen für gesamte Schulen (Software) |
+|  |  | 082109 | 34.000 | 45.000 | 50.000 | 51.000 | 59.000 | Investitionen IT Schulen über 1.000 EUR netto |
+|  |  | 082209 | 119.500 | 136.000 | 136.000 | 142.500 | 136.000 | Investitionen IT Schulen von 150 EUR netto bis 1.000 EUR netto |
+| Kreisvolkshochschule | 27111 | 012109 | 0 | 2.000 | 2.000 | 2.000 | 2.000 | 2024: Lizenz Zertifizierung AZAV |
+|  |  | 082100 | 0 | 0 | 10.000 | 10.000 | 1.000 | Ausstattung Mobiliar / mobiles PC Kabinett |
+|  |  | 082100-06.0052 | 0 | 140.000 | 0 | 0 | 0 | Förderprogramm Erwachsenenbildung Digital 90% Förderung |
+|  |  | 234100-06.0052 | 0 | 126.000 | 0 | 0 | 0 | Förderprogramm Erwachsenenbildung Digital 90% Förderung |
+|  | Gesamtausgaben | Schulen: | 596.500 | 1.417.100 | 332.000 | 330.500 | 323.000 |  |
+|  | Zuwendungen | Schulen: | 0 | 759.800 | 0 | 0 | 0 |  |
+|  | Zuschuss | Schulen: | 596.500 | 657.300 | 332.000 | 330.500 | 323.000 |  |
+| Breitband - EFRE | 53611 | 014100-13.0061 | 50.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 234100-13.0061 | -45.000 | 0 | 0 | 0 | 0 |  |
+| Breitband - ELER |  | 014100-13.0062 | 9.450.900 | 0 | 0 | 0 | 0 |  |
+|  |  | 234000-13.0062 | -3.698.100 | 0 | 0 | 0 | 0 |  |
+|  |  | 234100-13.0062 | -4.807.600 | 0 | 0 | 0 | 0 |  |
+| Breitband - "Graue Flecken" |  | 014100-13.0096 | 100.000 | 0 | 5.100.000 | 5.100.000 | 5.100.000 | Gesamtausz. i.H.v. 15.400.000 € (Schätzwert) ; 90 % Förderung |
+|  |  | 234000-13.0096 | -90.000 | 0 | -90.000 | -90.000 | -90.000 | Schätzwerte, die nach Abstimmung Bund/Land festgelegt werden |
+|  |  | 234100-13.0096 | 0 | 0 | -4.500.000 | -4.500.000 | -4.500.000 | Schätzwerte, die nach Abstimmung Bund/Land festgelegt werden |
+| Gesamtausgaben |  | Breitband: | 9.600.900 | 0 | 5.100.000 | 5.100.000 | 5.100.000 |  |
+|  | Zuwendungen | Breitband: | 8.640.700 | 0 | 4.590.000 | 4.590.000 | 4.590.000 |  |
+|  | Zuschuss | Breitband: | 960.200 | 0 | 510.000 | 510.000 | 510.000 |  |
+|  | Gesamtausgaben: |  | 12.534.800 | 3.619.700 | 7.630.600 | 7.777.400 | 7.163.400 |  |
+|  |  | Zuwendungen: | 8.897.500 | 1.237.500 | 5.943.600 | 5.708.100 | 5.493.000 |  |
+|  | Zuschuss | gesamt: | 3.637.300 | 2.382.200 | 1.687.000 | 2.069.300 | 1.670.400 |  |
+
+- Anlage 4 – Zuweisungen und Zuschüsse an Vereine und Verbände einschließlich Projektförderung – Seite 1/1 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 102, Vorbericht)_
+
+> Titel: Zuweisungen und Zuschüsse des Landkreises Saalekreis einschließlich Projektförderung in EURO (Zuschussbedarf) Anlage 4
+
+| SK | Sonstige Zuschüsse an | Ergebnis 2021 | Plan 2022 | Plan 2023 | Bemerkungen |
+|---|---|---|---|---|---|
+| 11111.531800 | politische Verbände | 1.000,00 | 3.000 | 3.000 |  |
+| 11114.527113-13.0046 | Förderprogramm "Demografie - Wandel gestalten" *1 | 11.816,44 | 20.000 | 20.000 | jedes Jahr neues/anderes Fördermittelprojekt mit 80% Förderung |
+| 12241.527119 | Abschussprämie | 15.780,00 | 0 | 0 | in 2021 und 2022 wurde Erlegungsprämie durch das Land gezahlt |
+| 12621.531800 | Kreisfeuerwehrverband | 5.000,00 | 5.000 | 5.000 | Zuschuss Kreisfeuerwehrverband |
+| 12811.531800 | Katastrophenschutz | 29.885,60 | 30.000 | 30.000 | Anträge Hilfsorganisationen; Notfallseelsorge (Vertrag) |
+| 24321.531800 | Leseförderung und Planetarium | 3.500,00 | 3.500 | 3.500 |  |
+| Schulen/527101 | Innovationszuschuss | 14.614,27 | 10.000 | 10.000 |  |
+| 27111.531207-13.0114 | Errichtung Grundbildungszentrum | 0,00 | 0 | 10.400 | Zuschuss an VHS Stadt Halle |
+| 28121.531703 | Kultur- und Heimatpflege (Goethe Theater) | 410.000,00 | 410.000 | 410.000 |  |
+| 28121.531800 | Kultur- und Heimatpflege | 25.890,00 | 25.000 | 25.000 |  |
+| 28121.531801 | Museum Petersberg | 164.000,00 | 164.000 | 164.000 | 2001 Übernahme Vertrag in Trägerschaft des LK, auch im Fusionsvertrag LK Rechtsnachfolger vom Museum |
+| 28121.531811 | Förderprojekt "Touristische Wegweisung Geiseltal" *1 |  |  |  | neu im Produkt 57511 |
+| 33111.531810 | Wohlfahrtsverbände - Behindertenfahrdienst | 19.226,20 | 35.000 | 35.000 |  |
+| 33111.531820 | Wohlfahrtsverbände - Verträge bzw. langfristige Förderung | 46.780,24 | 47.000 | 47.000 |  |
+| 33111.531830 | Wohlfahrtsverbände - Institutionelle Förderung | 57.960,43 | 55.000 | 55.000 |  |
+| 33111.531840 | Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen | 11.738,25 | 16.000 | 15.000 |  |
+| 35172 - 13.0047 | Stabstelle Soziale Steuerung - örtliches Teilhabemanagement | 0,00 | 100 | 5.500 | neue Förderperiode 2023 bis 2027 mit 5% Eigenanteil |
+| 35172 - 13.0055 | Stabstelle Soziale Steuerung - Koordination für Zugewanderte & Flüchtlinge | -338,58 | 3.400 | 7.900 |  |
+| 35172 - 13.0056 | Stabstelle Soziale Steuerung - Regionale Koordination (REK) | 106,54 | 5.100 | 14.200 | Fortsetzung bis 2028 beantragt |
+| 35172 - 13.0057 | Stabstelle Soziale Steuerung - Regionales Übergangsmanagement (RÜMSA) | 15.745,03 | 20.300 | 0 | Projekt endet am 30.04.2022 |
+| 35172.531809 - 13.0063 | Stabstelle Soziale Steuerung - RÜMSA (Comeback) | 83.100,72 | 56.000 | 57.300 | Projekt verlängert bis 30.09.2023 |
+| 35172 - 13.0058 | Stabstelle Soziale Steuerung - Landesprogramm "Stabilisierung & Teilhabe am Arbeitsleben" | 87.031,27 | 18.100 | 0 | Projekt endet am 30.09.2022 |
+| 35172 - 13.0072 | Stabstelle Soziale Steuerung - Bildungsmanager | 0,00 | 15.600 | 0 | Projekt im Jahr 2022 nicht fortgesetzt |
+| 35172 - 13.0091 | Stabstelle Soziale Steuerung - gesonderte Beratung und Betreuung | 0,00 | 0 | 0 | kostendeckend |
+| 35172 - 31.1010 | Stabstelle Soziale Steuerung - Bildungskoordinator | 0,00 | 0 | 0 | Projekt endet am 31.12.2021 |
+| 35172 - 31.1011 | Stabstelle Soziale Steuerung - Integrationslotsen | 0,00 | 0 | 0 | kostendeckend |
+| 35172.531809 -13.0014 | Stabstelle Soziale Steuerung - Kompetenzagentur | 0,00 | 0 | 87.500 | neues Projekt ab 01.07.2023 |
+| 35172.531809 -13.0034 | Stabstelle Soziale Steuerung - Praxis BO (begleitete betriebliche Praktika) | 0,00 | 0 | 15.000 | neues Projekt ab 01.10.2023 |
+| 36111.531807 | Förderung von Kindern in Tageseinrichtungen | 21.183,00 | 27.500 | 5.000 | Kürzung durch das Fachamt |
+| 36251.531804 | Bundesprogramm "Demokratie leben"*1 | 1.662,99 | 5.000 | 5.000 | Förderperiode bis 2024 + Aufstockung Stellenplan um eine halbe Stelle (nicht gefördert) |
+| 36251.531805 | Förderung von Kindern und Familien von einkommensschwachen Familien | 6.333,28 | 40.000 | 40.000 |  |
+| 36251.527113/51 (bis 2020 36311.527100) | Jugendarbeit - Team Prävention | 66.693,92 | 56.500 | 60.000 | Jugendhilfeausschuss |
+| 36311.527100 | Jugendsozialarbeit - Team Prävention | 8.731,00 | 50.000 | 50.000 | Jugendhilfeausschuss |
+| 36311 - 13.0100 | Jugendsozialarbeit - Jugendhilfeberater | 0,00 | 2.600 | 5.100 | neues Projekt ab 01.07.2022 |
+| 36311.531800 | Jugendsozialarbeit - Schulerfolg sichern | 0,00 | 0 | 150.000 | neues Projekt , auf Antrag der Fraktionen zus. Mittel Schulsozialarbeit |
+| 41411.531800 | Zuschüsse Gesundheitsförderung | 19.250,66 | 20.000 | 20.000 |  |
+| 41431.531701/531801 | Gesundheitshilfe - freiwillige Leistungen | 55.293,60 | 67.600 | 71.800 |  |
+| darunter: | Schwangerenberatung durch AWO Regionalverband | 1.458,40 | 1.600 | 1.600 |  |
+|  | Gesundheits- und Ernährungsberatung sowie Bewegungsförderung 41431.531801 | 6.000,00 | 10.000 | 10.000 |  |
+|  | Suchtpräventionskraft 41431.531701 | 47.549,49 | 51.000 | 55.200 |  |
+|  | Hilfen Familienplanung 41431.527100 | 285,71 | 5.000 | 5.000 |  |
+| 42111.531800 | Sportverbände | 84.593,00 | 85.000 | 85.000 |  |
+| 52311.531800 | Denkmalpflege | 50.000,00 | 25.000 | 50.000 | Plan 2022 25,0 TEUR ; Antrag Kreistag -Erhöhung auf 50,0 TEUR (per Üpl./Apl.) |
+| 55211.531506 | Zuschuss an ASG nach Teilhabechancengesetz - Rangertätigkeiten Geiseltalsee ,Wallendorfer und Rassnitzer See | 23.365,56 | 23.400 | 28.000 | Vertrag - Rangertätigkeiten im Gebiet Geiseltaler-, Wallendorfer- und Raßnitzer See bis 2025 ; Mindestlohnerhöhung |
+| 55211.531703 | Zuschuss an GESA mbH für Kosten der Betreibung der Schleuse Bad Dürrenberg durch die GESA mbH | 0,00 | 0 | 8.000 | Vertragliche Vereinbarung zwischen Landkreis und GESA mbH |
+| 55411.531506 | Zuschuss an ASG nach Teilhabechancengesetz - Maßnahme zur Bekämpfung von Neophyten | 29.858,04 | 40.000 | 40.000 | Vertrag - Bekämpfung von Neophyten bis 2025 |
+| 55411.531500-13.0085 (55411.531506 bis | 2020) Zuschuss für naturschutzrechtliche Maßnahmen | 0,00 | 0 | 0 | läuft lt. Fachamt bis 2025 über Teilhabechancengesetz, daher kein Mittelbedarf |
+| 55411.531800 | Zuschuss für naturschutzrechtliche Maßnahmen - Naturparke Saale-Unstrut-Triasland und Unteres Saaletal | 9.380,00 | 11.000 | 11.000 | Naturschutzgroßprojekt Naturpark Saale-Unstrut-Triasland Zuschuss Eigenanteil; |
+|  |  |  |  |  | Zuschuss für den Naturpark Unteres Saaletal |
+| 56141.543117-13.0108 | Erstellung eines Klimaschutzkonzeptes (inkl. Personalkosten) *1 | 0,00 | 0 | 26.200 | Eigenmittel für Konzept 10,0 TEUR nur 2023, ab 2024 nur noch Eigenmittel Personalkosten |
+| 56151.531200 | Laufender Zuschuss für die Durchführung der LAGA | 100.000,00 | 100.000 | 0 |  |
+| 56151.531506 | Zuschuss an ASG nach Teilhabechancengesetz - Flurberäumung | 17.914,84 | 18.000 | 20.000 | Vertrag - Flurberäumung bis 2025 ; Mindestlohnerhöhung |
+| 56151.543117-13.0098 | Machbarkeitsstudie Addinol *1 | 0,00 | 0 | 0 |  |
+| 57111.543113-13.0079 | Radverkehrskonzept *1 | 8.393,30 | 0 | 0 |  |
+| 57111.527113-13.0081 | Umsetzung Radverkehrskonzept *1 - Geiseltalrundweg | 0,00 | 0 | 0 | Projekt läuft aus |
+| 57111.527113-13.0049/527100 | Gründerpreis *1 / Wirtschaftskonferenz/ Reg. Projekte | 3.850,50 | 15.000 | 7.000 | Gründerpreis alle 2 Jahre |
+| 57111.527113-13.0082 | Rückkehrermesse *1 | 0,00 | 0 | 0 |  |
+| 57111.527113-13.0083 | Projektmanagement Strukturwandel - Leuchtturmprojekte | 0,00 | 0 | 0 | Projekte laufen über Kreisentwicklungsgesellschaft |
+| 57111.527120 | Strukturwandel Braunkohle GRW | 48.790,47 | 6.000 | 0 | lt. Fachamt und BLK Projektabschluss in 2022 |
+| 57111.527130 | "Unternehmen Revier" *1 | 3.332,00 | 15.400 | 16.000 | Personalkostensteigerung berücksichtigt |
+| 57111.531800 | Zuschuss für Gründungsberater Mitz GmbH | 3.500,00 | 4.200 | 3.500 | Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich |
+| 57111.531809-13.0080 | Zuschuss an Geo-Naturpark "Saale-Unstrut-Triasland" für "Kreisübergreifende Radwegestruktur" | 0,00 | 0 | 4.900 | LEADER - Kooperationsprojekt mit Förderung |
+| (57111.531800 in 2020) | (in Kooperartion mit dem BLK) *1 |  |  |  |  |
+| 57311.531506 | Nicht rückzahlbarer Zuschuss: Carl-von-Basedow-Klinikum | 0,00 | 0 | 0 |  |
+| 57511.527113-13.0081 | Umsetzung Radverkehrskonzept *1 | 0,00 | 0 | 15.000 | Erneuerung (Planung und Umsetzung) der Wegweisung der touristischen Routen sowie die Anwendung des |
+|  |  |  |  |  | Knotenpunktsystems, Herausgabe einer neuen Rad- und Wanderkarte, Machbarkeitsstudien für Radschnellverbindungen |
+| 57511.527113-13.0107 | Umsetzung Tourismusstrategie | 0,00 | 0 | 15.000 |  |
+| 57511.543117-13.0084 | Tourismusstrategie *1 | 6.128,50 | 0 | 0 | Projekt läuft aus |
+| 57511.531506 | Ausbau der Beschilderung bedeutsamer Rad- und Wanderwege im Saalekreis - ASG Mücheln | 5.671,49 | 10.000 | 10.000 |  |
+|  |  | 1.576.763 | 1.564.300 | 1.766.800 | 102 |
+|  | *1 Eigenanteil des Landkreises |  |  |  |  |
+|  | grün gekennzeichnet: Projekte, die auslaufen; keine wiederkehrenden Zuschüsse |  |  |  |  |
+
+- Entwicklung Eigenkapitalquote I, Fremdkapitalquote, Verschuldungsgrad EöB–2021 [aus Grafik abgelesen] _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 21, Vorbericht)_
+
+  > Liniendiagramm, y-Achse „Prozent“ (0–80), x-Achse EöB, 2010–2021. Reihen: Eigenkapitalquote I (steigt von ca. 55 auf ca. 78), Fremdkapitalquote (fällt von ca. 43 auf ca. 21), Verschuldungsgrad (fällt von ca. 78 auf ca. 26). Werte 2014–2021 exakt in der Tabelle „Bilanzkennzahlen“ derselben Seite.
+
+- Struktur der Erträge 2023 (Kreisdiagramm, ohne Werte) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 22, Vorbericht)_
+
+  > Kreisdiagramm ohne Zahlenangaben. Segmente: Zuwendungen und allgemeine Umlagen (größter Anteil), Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen, Öffentlich-rechtliche Leistungsentgelte, Sonstige Transfererträge, Sonstige ordentliche Erträge, Finanzerträge, Steuern und ähnliche Abgaben. Werte in der Tabelle derselben Seite.
+
+- Struktur der Aufwendungen 2023 (Kreisdiagramm, ohne Werte) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 23, Vorbericht)_
+
+  > Kreisdiagramm ohne Zahlenangaben. Segmente: Transferaufwendungen (größter Anteil), Sonstige ordentliche Aufwendungen, Personalaufwendungen, Aufwendungen für Sach- und Dienstleistungen, Bilanzielle Abschreibungen, Zinsen und sonstige Finanzaufwendungen. Werte in der Tabelle derselben Seite.
+
+- Verschuldung 2016–Plan 2023 (Flächendiagramm) [aus Grafik abgelesen] _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 30, Vorbericht)_
+
+  > Flächendiagramm „Verschuldung“ in TEUR, x-Achse 2016–2021, Plan 2022, Plan 2023: Rückgang von ca. 59.000 (2016) auf ca. 48.000 (2019), danach etwa gleichbleibend bei ca. 48.000–48.600. Exakte Werte in der Tabelle „Entwicklung der Verschuldung“ derselben Seite.
+
+- Schuldendienst Tilgung und Zinsen 2016–Plan 2023 (Säulendiagramm) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 30, Vorbericht)_
+
+  > Gestapelte Säulen Tilgung und Zinsen in TEUR, 2016–2021, Plan 2022, Plan 2023. Werte wie Tabelle „Entwicklung des Schuldendienstes (ordentliche Tilgung)“ derselben Seite.
+
+- Abbildung 4 - verfügbare Personalkapazitäten in Arbeitstagen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 37, Vorbericht)_
+
+  > Kreisdiagramm „Personalkapazitäten in Arbeitstagen“ mit Datenbeschriftung: abzüglich unbesetzte Zeitanteile 25.578; abzüglich Krankentage (Wert 2021) 24.748; abzüglich Urlaubstage (Jahresdurchschnitt) 28.818; Verfügbare Personalkapazitäten (Netto) 155.248 [Beschriftung bei geringer Auflösung gelesen].
+
+- Abbildung 5 - altersbedingte Personalabgänge _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 37, Vorbericht)_
+
+  > Säulendiagramm „Personalabgang durch Erreichen der Regelaltersgrenze“, y-Achse Anzahl der ausscheidenden Mitarbeiter, mit Datentabelle und Trendlinie. Ausscheidende Mitarbeiter: 2022: 6; 2023: 14; 2024: 15; 2025: 26; 2026: 18; 2027: 24; 2028: 21; 2029: 26; 2030: 36.
+
 ### 2024
 
-- Allgemeine Angaben zum Landkreis Saalekreis _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 5, Vorbericht)_
+- Allgemeine Angaben zum Landkreis Saalekreis _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 5, Vorbericht)_
 
   > Der Landkreis Saalekreis im Überblick Einwohner: 183.974 (Stand 31.12.2022) Fläche: 1.434,44 km² (Stand 31.12.2022) Bevölkerungsdichte: 128 EW/km² Kreisstadt: Merseburg - 34.335 Einwohner (Stand 31.12.2022) Lage: Der Landkreis Saalekreis liegt im Süden Sachsen-Anhalts und umschließt die kreisfreie Stadt Halle (Saale) vollständig. Im Süden grenzt er an den Burgenlandkreis, im Nordwesten an den Landkreis Mansfeld-Südharz, im Norden an den Salzlandkreis und im Nordosten an den Landkreis Anhalt-Bitterfeld. Außerdem grenzt er im Westen an Thüringen (Kyffhäuserkreis) und im Osten an Sachsen (Landkreis Leipzig und Landkreis Nordsachsen). Verkehrsanbindung: Autobahn: A 9 (Berlin-München), BAB A 14 (Magdeburg-Dresden), BAB A 38 (Halle-Göttingen) und die BAB A 143 (Anschluss A 38/A 14) Bundesstraßen: B 6 (Cuxhaven-Görlitz), B 100 (Halle-Wittenberg), B 91 (Halle- Merseburg-Weißenfels-Zeitz), B 176 (Weißenfels-Sömmerda), B 180 (Aschersleben, Eisleben-Querfurt-Naumburg), B 181 (Merseburg-Leipzig) und B 250 (Querfurt-Eckartsberga) Flughäfen: Flughafen Leipzig-Halle Verkehrslandeplatz Halle/Oppin Eisenbahnverbindungen: Berlin - Halle - Merseburg - Naumburg - Erfurt – Frankfurt Überregional bedeutsame Bildungs- und . Hochschule Merseburg Forschungseinrichtungen: . Merseburger Innovations- und Technologiezentren I und II (mitz) . Pilotanlagezentrum für Polymersynthese und -verarbeitung der Fraunhofer Gesellschaft (IAP Institut für angewandte Polymersynthese) . Fraunhofer Zentrum für chemisch – biotechnologische Prozesse (CBP) . CSP Modultechnologiezentrum Schkopau . Carl-von-Basedow-Klinikum Saalekreis GmbH, Akademisches Lehrkrankenhaus Anzahl Gewerbe- und Industriestandorte: 48
   > - durchschnittliche Auslastung: 80 % Bedeutende Gewerbe- und Industriegebiete: Schkopau, Leuna, Spergau, Braunsbedra, Merseburg, Landsberg, Queis, Kabelsketal Bedeutende Standorte des großflächigen . Nova Eventis – Einkaufspark mit ca. 76.000 m² Verkaufsfläche Einzelhandels: . Einkaufszentrum Halle-Peißen mit ca. 53.000 m²
 
-- Allgemeine Angaben zum Landkreis Saalekreis _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 6, Vorbericht)_
+- Allgemeine Angaben zum Landkreis Saalekreis _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 6, Vorbericht)_
 
   > Städte und Gemeinden/Verbandsgemeinde des Landkreises Saalekreis
 
-- Allgemeine Angaben zum Landkreis Saalekreis _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 7, Vorbericht)_
+- Allgemeine Angaben zum Landkreis Saalekreis _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 7, Vorbericht)_
 
   > Gemeinden / Verbandsgemeinden im Landkreis Saalekreis Körperschaft Mitgliedsgemeinden Einwohner Fläche Dichte EG Stadt Bad Dürrenberg 11.752 36,15 325,09 EG Goethestadt Bad Lauchstädt 8.939 85,40 104,67 EG Stadt Braunsbedra 10.401 74,40 139,80 EG Gemeinde Kabelsketal 8.981 51,02 176,03 EG Stadt Landsberg 15.015 125,44 119,70 EG Stadt Leuna 14.011 87,85 159,49 EG Stadt Merseburg 34.335 53,75 638,79 EG Stadt Mücheln (Geiseltal) 8.542 98,66 86,58 EG Gemeinde Petersberg 9.366 102,69 91,21 EG Stadt Querfurt 10.256 155,62 65,90 EG Gemeinde Salzatal 11.242 109,39 102,77 EG Gemeinde Schkopau 10.989 99,72 110,20 EG Gemeinde Teutschenthal 12.743 90,67 140,54 EG Stadt Wettin-Löbejün 9.747 127,14 76,66 VerbGem Weida-Land Barnstädt 966 18,22 53,02 Farnstädt 1.480 27,12 54,57 Nemsdorf-Göhrendorf 825 17,11 48,22 Obhausen 2.211 37,38 59,15 Schraplau, Stadt 1.073 7,06 151,98 Steigra 1.100 29,65 37,10 Verband 7.655 136,54 56,06 Saalekreis 183.974 1.434,44 128,25 EG Einheitsgemeinde Fläche in qkm zum 31.12.2022 VerbGem Verbandsgemeinde Einwohner zum 31.12.2022
 
-- Budgetierungsrichtlinie _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 11, Vorbericht)_
+- Budgetierungsrichtlinie _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 11, Vorbericht)_
 
   > Budgetierungsrichtlinie des Landkreises Saalekreis Der Landkreis Saalekreis stellte mit Wirkung vom 01.01.2010 sein Haushalts- und Rechnungswesen vom bisherigen kameralen System auf die doppelte Buchführung (Doppik) um. In diesem Zuge erfolgte auch die Budgetierung des gesamten Haushaltes. 1. Vorbemerkung Durch die Budgetierung und die damit verbundene dezentrale Ressourcenverantwortung soll eine höhere Flexibilität und ein effizienter Ressourceneinsatz erreicht werden. Ressourcen- und Fachkompetenz bilden eine Einheit. Durch die Erhöhung der Eigenverantwortlichkeit soll wirtschaftliches Denken und Handeln gefördert werden. Im Ergebnis dessen wird eine Verbesserung der Qualität der Verwaltungstätigkeiten unter Beachtung einer sparsamen Bewirtschaftung der Mittel angestrebt. Das Budget wird grundsätzlich für die Erfüllung der Fachaufgaben des jeweiligen Verantwortungsbereiches eingesetzt. Der Budgetverantwortliche erhält Kompetenzen, um die vorhandenen Mittel effektiv und wirtschaftlich einzusetzen. Den Budgetverantwortlichen werden die notwendigen Ressourcen übertragen. Die Handlungsspielräume bezüglich des Mitteleinsatzes werden in dieser Richtlinie verbindlich geregelt. 2. Definitionen Der gesamte Haushalt ist in 10 Teilhaushalte gegliedert. Ein Teilhaushalt ersteckt sich je nach Organinsation oder Verantwortung über ein oder mehrere Produkte. Die Produkte sind mit der Vereinbarung von Sach- und Ergebniszielen verbunden, welche sich vom Leitbild der Verwaltung ableiten. Eine Übersicht über die Zuordnung ist dem Haushaltsplan beigefügt (Produktübersicht). Die Planung und Bewirtschaftung der Haushaltsmittel erfolgt über Berechtigungs- bzw. Querbudgets. Jedes Berechtigungs- bzw. Querbudgets hat einen Budgetverantwortlichen. Dieser erhält einen Finanzrahmen, den er in eigener Verantwortung bewirtschaften und nicht überschreiten darf (dezentrale Ressourcenverantwortung). Es ist festzulegen, welche Leistungen zu erbringen sind. Deckungskreise können zur Vereinfachung der Bewirtschaftung eingerichtet werden. Eine Übersicht der Berechtigungs- bzw. Querbudgets ist dem Haushaltsplan beigefügt (Budgetübersicht). 3. Budgetverantwortung Verantwortlich sind:
   > • für die Berechtigungs- bzw. Querbudgets - der jeweilige Amtsleiter / Stabsstellenleiter (Ausnahme Berechtigungsbudget 01-2)
   > • für das Produkt - die jeweiligen Produktverantwortlichen Das Weisungs- und Letztentscheidungsrecht des Landrates für den Gesamthaushalt bzw. der Dezernenten für die Teilhaushalte bleiben durch die Budgetierung unberührt. Weiterhin ist die Organisationsbefugnis des Landrates durch die Budgetierung nicht beeinträchtigt. Die Budgetverantwortlichen tragen die Verantwortung für das Aufstellen und Erreichen der Budgetziele. Sie sind im Rahmen des festgelegten Budgets für die Planung, Durchführung und Überwachung der Mittel verantwortlich.
 
-- Budgetierungsrichtlinie _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 12, Vorbericht)_
+- Budgetierungsrichtlinie _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 12, Vorbericht)_
 
   > Die Budgetverantwortung umfasst auch die Verantwortung dafür, Entwicklungen, die zu einer möglichen Überschreitung des Budgets führen können, rechtzeitig zu analysieren und Gegenmaßnahmen einzuleiten. Hat der Budgetverantwortliche die Budgetüberschreitung zu verantworten, das heißt, sie wäre durch eine rechtzeitige Analyse und Einleitung von Gegenmaßnahmen vermeidbar gewesen, ist diese im Finanzplanungszeitraum auszugleichen. Der Budgetverantwortliche hat zur Erbringung bestimmter Leistungen die Serviceämter/bereiche (Personalamt, Amt für Finanzwesen, Bauamt, Amt für IT, Kommunikation und Digitalisierung) in Anspruch zu nehmen. Dienstanweisungen und andere Festlegungen der Kreisverwaltung, insbesondere über die Vergabe von Aufträgen sind dabei zu beachten. Die Verantwortung für die Einhaltung der Budgets bleibt beim Budgetverantwortlichen. Den Serviceämtern/-bereichen obliegt die Bewirtschaftungs- und Buchungsberechtigung. Die Bewirtschaftungs- und Eingriffsrechte des Amtes für Finanzwesen, vor allem zur Sicherung des Ergebnisausgleichs, bleiben bestehen. 4. Haushaltsplanung Mit der Haushaltsplanung wird das Budget ermittelt. Dabei werden die gewährten Zuschüsse des Vorjahres, die voraussichtliche Entwicklung der Erträge und Aufwendungen des laufenden Haushaltsjahres unter Beachtung der angemeldeten Änderungen sowie eine zukunftsorientierte Betrachtung im Finanzplanungszeitraum in die Verhandlung einbezogen. Für den Fall einer unvorhergesehenen Inanspruchnahme von Haushaltsmitteln und zur Absicherung von Haushaltsrisiken wird eine zentrale Budgetreserve gebildet. Die Ausreichung der Mittel erfolgt auf Antrag durch das Amt für Finanzwesen. Während des laufenden Haushaltsjahres können Veränderungen an den Budgets durch einen Nachtragshaushalt vorgenommen werden. Änderungen an der mittelfristigen Finanzplanung sind dann nicht zwingend erforderlich. Mit der Beschlussfassung über den produktorientierten Haushaltsplan durch den Kreistag erfolgt die Festlegung der jeweiligen Budgets. Der Haushaltsplan ist damit Gesamtbudget für die Verwaltung. 5. Haushaltsdurchführung 5.1 Bewirtschaftung der Budgets Über die Berechtigungs- bzw. Querbudgets kann vom Budgetverantwortlichen frei, das heißt im Rahmen der Deckungsfähigkeit sowie der Zweckbindung ohne starre Bindung an die einzelnen Haushaltsansätze verfügt werden. Die Finanzmittel stehen zunächst im Rahmen des Deckungskreises zur Verfügung. Sind diese dort nicht ausreichend, so erfolgt die weitere Deckung über das Quer- bzw. Berechtigungsbudget. Eine Sollveränderung ist dem Amt für Finanzwesen anzuzeigen. Gebildete Projekte bzw. Maßnahmen sind wie die Buchungsstellen zu behandeln. 5.2 Zweckbindung Alle Erträge eines Berechtigungs- bzw. Querbudgets werden zweckgebunden zugunsten der Aufwendungen des Berechtigungs- bzw. Querbudgets erklärt. Mehrerträge berechtigen zur Deckung von Mehraufwendungen.
 
-- Budgetierungsrichtlinie _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 13, Vorbericht)_
+- Budgetierungsrichtlinie _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 13, Vorbericht)_
 
   > Eine Ausnahme bilden die auf Grund rechtlicher Verpflichtung an einen Einzelzweck gebundenen Erträge, diese sind ausschließlich entsprechend ihrem Zweck einzusetzen. Nicht benötigte zweckgebundene Zuwendungen deren Zweck entfällt und für die eine Rückzahlung entbehrlich ist, fließen in den allgemeinen Haushalt zurück. Einzahlungen für Investitionen werden ebenfalls als zweckgebunden zugunsten investiver Auszahlungen innerhalb eines Quer- bzw. Berechtigungsbudgets erklärt. 5.3 Deckungsfähigkeit (Sollveränderung) Aufwendungen sowie Auszahlungen für Investitionen sind innerhalb eines Berechtigungsbzw. Querbudgets gegenseitig deckungsfähig. Die Inanspruchnahme darf nicht zu einer Verschlechterung des Saldos des Produktes bzw. des Berechtigungs- bzw. Querbudgets führen. Weitere Voraussetzung ist, dass alle rechtlichen Verpflichtungen und Sicherheitsauflagen erfüllt werden. Gemäß § 18 Abs. 4 KomHVO werden zahlungswirksame Aufwendungen eines Teilhaushaltes in einer Verantwortung für einseitig deckungsfähig zugunsten von Auszahlungen für eigene Investitionen des Teilhaushaltes erklärt. Einschränkungen in der Deckungsfähigeit:
   > • Mittel der Werterhaltung können ausschließlich für Werterhaltungsmaßnahmen oder zur einseitigen Deckung von Auszahlungen für bauliche Investitionen eingesetzt werden
   > • Planansätze für Transferaufwendungen dürfen nicht zur Deckung sächlicher Verwaltungskosten verwendet werden.
   > • Mittel für Investitionen im IT-Bereich der Kernverwaltung können ausschließlich für IT-Technik ausgegeben werden 5.4 Über- und außerplanmäßige Aufwendungen und Auszahlungen Aufwandsüberschreitungen bzw. Mindererträge bei Haushaltsansätzen sind grundsätzlich durch die Deckungsfähigkeit bzw. Zweckbindung auszugleichen, es darf zu keiner Verschlechterung des Saldos des ordentlichen Ergebnisses führen. Ist dies nicht möglich, ist beim Amt für Finanzwesen ein Antrag auf über- bzw. außerplanmäßige Aufwendungen und Auszahlungen zu stellen. Ein Genehmigungsverfahren ist durchzuführen. Die Genehmigung erfolgt bis 100.000 EUR durch den Leiter des Amtes für Finanzwesen bis 250.000 EUR durch den Landrat darüber hinaus durch den Kreistag 5.5 Übertragbarkeit Die Ansätze für Auszahlungen von Investitionen bleiben gem. § 19 (2) KomHVO kraft Gesetzes bis zur Fälligkeit der letzten Zahlung für ihren Zweck verfügbar, bei Baumaßnahmen und Beschaffungen längstens jedoch zwei Jahre nach Schluss des Haushaltsjahres, in dem der Gegenstand oder der Bau in seinen wesentlichen Teilen in Benutzung genommen werden kann. Entsprechend § 19 (1) KomHVO werden Ermächtigungen für Aufwendungen und Auszahlungen für übertragbar erklärt. Grundsätzlich erfolgt eine Übertragung nur, wenn ein
 
-- Budgetierungsrichtlinie _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 14, Vorbericht)_
+- Budgetierungsrichtlinie _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 14, Vorbericht)_
 
   > Auftrag vorliegt. Die Mittel bleiben dann längstens bis zum Ende des folgenden Haushaltsjahres verfügbar. In begründeten Ausnahmefällen können auch darüber hinaus Anträge auf Übertragung gestellt werden, wenn die geplanten Mittel erst im Folgejahr verausgabt werden können. Insgesamt darf es gegenüber dem geplanten Budgetzuschuss bzw. -überschuss zu keiner Verschlechterung kommen. Eine Übertragung der Mittel erfolgt grundsätzlich nur dann, wenn der Haushaltsausgleich gesichert ist. 5.6. Eingriffsmöglichkeiten Grundsätzlich sollen unterjährige Eingriffe, da sie dem Prinzip der Budgetierung entgegenstehen, die absolute Ausnahme darstellen. Ein Eingriffsgrund kann durch außergewöhnliche äußere Einflüsse, wie z. B. einen starken Wegbruch in den Finanzierungsmitteln gegeben sein. Ein Grund zum Eingriff ist auch dann gegeben, wenn der Budgetverantwortliche die Zielvereinbarung nachhaltig verletzt, Zielvorgaben nicht einhält oder finanzielle Entscheidungen trifft, die die dauernde wirtschaftliche Leistungsfähigkeit beeinträchtigen. Als Maßnahmen kommen in Betracht: haushaltswirtschaftliche Sperre, Einzelfallentscheidungen, Entscheidungsvorbehalte, vorläufiger Entzug der Budgetverantwortung, Kündigung der Zielvereinbarung. 6. Berichtswesen Die Verantwortlichen überwachen monatlich ihr Budget. Es erfolgt per 30.04., 30.06. sowie 30.09. des laufenden Jahres eine Berichterstattung an den Bereich Controlling und das Amt für Finanzwesen. Die Berichte enthalten Angaben über die Einhaltung der vereinbarten Sach- und Ergebnisziele. Hierzu werden folgende Komponenten einbezogen:
   > • Soll/Ist-Vergleich
   > • Prognose zum Ende des Budgetzeitraumes
   > • Erläuterungen bei Abweichungen vom Plan, den vereinbarten Zielen bzw. den Kennzahlen In-Kraft-Treten Die Budgetierungsrichtlinie tritt mit Wirkung vom 01.01.2024 in Kraft. Gleichzeitig tritt die Budgetierungsrichtlinie vom 01.01.2023 außer Kraft. Merseburg, den Hartmut Handschak Landrat
 
-- Berechtigungsbudgets _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 15, Vorbericht)_
+- Berechtigungsbudgets _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 15, Vorbericht)_
 
   > Berechtigungsbudgets 2024 Amt zugehörige Produkte 01-1 Stabsstelle Landrat 11111, 11114, 11183 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA und Beteiligungen 11112, 11122, 57311 02-1 Personalamt 11141 02-2 Rechtsamt 11132,11142,11151,51151 02-3 Amt für Finanzwesen 11121 02-4 Amt für IT, Kommunikation und Digitalisierung 11131, 11161, 11182 02-5 Stabsstelle Organisation und Controlling 11162, 12121 03-1 Brand- und Katastophenschutzamt 12621, 12711, 12811 03-2 Straßenverkehrsamt 12251,12261 03-3 Öffentliche Ordnung 12211, 12212, 12271 216, 217, 219, 221, 231, 24111, 24211, 04 Amt für Bildung und Ausbildungsförderung 24321, 24322, 263, 27111, 367, 424 05-1 Stabsstelle Wirtschaftsförderung, Kultur, Tourismus und Sport, Museum Merseburg 25211, 28121, 42111, 53611, 57111, 57511 05-2 Burg Querfurt und Bauernmuseum 25212, 25213 31111, 31121, 31141, 31151, 31161, 31411, 06-1 Sozialamt 33111, 34311, 34411, 34511, 34611, 35171 12272, 12281, 31311, 31321, 31322, 31331, 06-2 Ausländeramt 31332, 31351, 31352, 31551-31557 06-3 Stabsstelle Soziale Steuerung 35172, 54711 06-4 SGB II 31211,31221,31231,31241,31251,31261 34111, 36111, 36231, 36251, 36311, 36321, 07 Jugendamt 36331, 36332, 36341, 36342, 36343, 36351, 36352, 36353, 36354, 36371 08-1 Veterinär-u.Lebensmittelüberwachungsamt 12231, 12232, 12241 08-2 Gesundheitsamt 41411, 41431, 41441 09-1 Amt für Bauordnung und Denkmalschutz 12622, 51111, 52111, 52211, 52311 09-2 Bauamt 11171, 11172, 54211 53710, 53711, 55211, 55411, 55511, 56141, Umweltamt 09-3 56151 10 zentrale Finanzleistungen 61111,61211 Bei den Berechtigungsbudgets werden die beweglichen Investitionen, welche durch das Fachamt selbst beschafft werden, dem gleichen Berechtigungsbudget zugeordnet, sollten sich Probleme mit der Deckungsfähigkeit ergeben ist dies durch Prioritäten zu lösen Querbudgets Amt zaulleg ePhröordiguek tPer odukte 99-1 Personal 50+51+501903+541105+545501+545502+ 414005+414101+414105+448101+448111+ 448201+448401+448501+448804 ohne 501900,501901,501902,501904,501907, 501908,503902,503903,503904 99-2 Abschreibungen + Wertveränderung SK 4531+4534+5711+4571+4581+5471 99-3 interne Leistungsverrechnung SK 481100+581100+581102 99-4 Bauinvestionen Hoch- Tiefbau alle Produkte 99-5 Investitionen IT + Möbel Verwaltung alle Produkte 99-8 IT Miete & Wartung alle Produkte der Kernverwaltung
 
-- Haushaltssatzung des Landkreises Saalekreis für das Haushaltsjahr 2024 _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 9, Vorbericht)_
+- Haushaltssatzung des Landkreises Saalekreis für das Haushaltsjahr 2024 _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 9, Vorbericht)_
 
-  > 9102.90.21 mov )C1F086BC146E825712( trm.gnuztaS_18006_RF\510\etalpmeT\revresaiksas\rfi-aiksas\niehr\\ Haushaltssatzung Landkreis Saalekreis für das Haushaltsjahr 2024 Gemäß §100 des Kommunalverfassungsgesetzes vom 17. Juni 2014 (GVBl. LSA S. 288) in der derzeit gültigen Fassung hat der Kreistag in seiner Sitzung am 06.12.2023 folgende Haushaltssatzung beschlossen: §1 Der Haushaltsplan für das Haushaltsjahr 2024, der die für die Erfüllung der Aufgaben des Landkreises voraussichtlich anfallenden Erträge und entstehenden Aufwendungen sowie eingehenden Einzahlungen und zu leistenden Auszahlungen enthält, wird 1. im Ergebnisplan mit dem a)Gesamtbetrag der Erträge auf 427.657.200,00 EUR b)Gesamtbetrag der Aufwendungen auf 429.768.400,00 EUR 2. im Finanzplan mit dem a)Gesamtbetrag der Einzahlungen aus laufender Verwaltungstätigkeit auf 417.510.900,00 EUR b)Gesamtbetrag der Auszahlungen aus laufender Verwaltungstätigkeit auf 413.768.600,00 EUR c) Gesamtbetrag der Einzahlungen aus der Investitionstätigkeit auf 13.512.100,00 EUR d)Gesamtbetrag der Auszahlungen aus der Investitionstätigkeit auf 23.743.500,00 EUR e)Gesamtbetrag der Einzahlungen aus der Finanzierungstätigkeit auf 2.320.000,00 EUR f) Gesamtbetrag der Auszahlungen aus der Finanzierungstätigkeit auf 4.095.000,00 EUR festgesetzt. §2 Der Gesamtbetrag der vorgesehenen Kreditaufnahmen für Investitionen und 0,00 EUR Investitionsfördermaßnahmen (Kreditermächtigung) wird festgesetzt auf §3 Der Gesamtbetrag der vorgesehenen Ermächtigungen zum Eingehen von Verpflichtungen, 47.382.000,00 EUR die künftige Haushaltsjahre mit Auszahlungen für Investitionen und Investitionsfördermaßnahmen belasten, (Verpflichtungsermächtigung), wird festgesetzt auf §4 Der Höchstbetrag der Liquiditätskredite wird festgesetzt auf 20.000.000,00 EUR §5 Die Hebesätze für die Kreisumlage werden wie folgt festgesetzt: 39 v.H. der Schlüsselzuweisungen 41 v.H. der Steuerkraftzahl Grundsteuer A 41 v.H. der Steuerkraftzahl Grundsteuer B 41 v.H. der Steuerkraftzahl Gemeindeanteil an der Einkommensteuer 41 v.H. der Steuerkraftzahl Gemeindeanteil an der Umsatzsteuer 45 v.H. der Steuerkraftzahl Gewerbesteuer
+  > Haushaltssatzung Landkreis Saalekreis für das Haushaltsjahr 2024 Gemäß §100 des Kommunalverfassungsgesetzes vom 17. Juni 2014 (GVBl. LSA S. 288) in der derzeit gültigen Fassung hat der Kreistag in seiner Sitzung am 06.12.2023 folgende Haushaltssatzung beschlossen: §1 Der Haushaltsplan für das Haushaltsjahr 2024, der die für die Erfüllung der Aufgaben des Landkreises voraussichtlich anfallenden Erträge und entstehenden Aufwendungen sowie eingehenden Einzahlungen und zu leistenden Auszahlungen enthält, wird 1. im Ergebnisplan mit dem a)Gesamtbetrag der Erträge auf 427.657.200,00 EUR b)Gesamtbetrag der Aufwendungen auf 429.768.400,00 EUR 2. im Finanzplan mit dem a)Gesamtbetrag der Einzahlungen aus laufender Verwaltungstätigkeit auf 417.510.900,00 EUR b)Gesamtbetrag der Auszahlungen aus laufender Verwaltungstätigkeit auf 413.768.600,00 EUR c) Gesamtbetrag der Einzahlungen aus der Investitionstätigkeit auf 13.512.100,00 EUR d)Gesamtbetrag der Auszahlungen aus der Investitionstätigkeit auf 23.743.500,00 EUR e)Gesamtbetrag der Einzahlungen aus der Finanzierungstätigkeit auf 2.320.000,00 EUR f) Gesamtbetrag der Auszahlungen aus der Finanzierungstätigkeit auf 4.095.000,00 EUR festgesetzt. §2 Der Gesamtbetrag der vorgesehenen Kreditaufnahmen für Investitionen und 0,00 EUR Investitionsfördermaßnahmen (Kreditermächtigung) wird festgesetzt auf §3 Der Gesamtbetrag der vorgesehenen Ermächtigungen zum Eingehen von Verpflichtungen, 47.382.000,00 EUR die künftige Haushaltsjahre mit Auszahlungen für Investitionen und Investitionsfördermaßnahmen belasten, (Verpflichtungsermächtigung), wird festgesetzt auf §4 Der Höchstbetrag der Liquiditätskredite wird festgesetzt auf 20.000.000,00 EUR §5 Die Hebesätze für die Kreisumlage werden wie folgt festgesetzt: 39 v.H. der Schlüsselzuweisungen 41 v.H. der Steuerkraftzahl Grundsteuer A 41 v.H. der Steuerkraftzahl Grundsteuer B 41 v.H. der Steuerkraftzahl Gemeindeanteil an der Einkommensteuer 41 v.H. der Steuerkraftzahl Gemeindeanteil an der Umsatzsteuer 45 v.H. der Steuerkraftzahl Gewerbesteuer
 
-- Haushaltssatzung des Landkreises Saalekreis für das Haushaltsjahr 2024 _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 10, Vorbericht)_
+- Haushaltssatzung des Landkreises Saalekreis für das Haushaltsjahr 2024 _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 10, Vorbericht)_
 
-  > 9102.90.21 mov )C1F086BC146E825712( trm.gnuztaS_18006_RF\510\etalpmeT\revresaiksas\rfi-aiksas\niehr\\ Haushaltssatzung Landkreis Saalekreis für das Haushaltsjahr 2024 Die Kreisumlage ist in monatlichen Teilbeträgen von 1/12 des Jahresbetrages jeweils zum 20. eines Monats fällig. §6 Es gelten die Festlegungen der Budgetierungsrichtlinie. Ergänzend dazu gelten die folgenden Festlegungen: 1. Die Genehmigung für über-/ außerplanmäßige Aufwendungen und Auszahlungen erfolgt bis 100.000,00 EUR durch den Leiter des Amtes für Finanzwesen bis 250.000,00 EUR durch den Landrat gemäß Hauptsatzung darüber hinaus durch den Kreistag gemäß Hauptsatzung 2. Fördermittel dürfen nicht zweckentfremdet verwendet werden. Bis zur Vorlage des Bewilligungsbescheides bzw. vorzeitigen Maßnahmenbeginn bleiben die Fördermittel einschließlich des Eigenanteils grundsätzlich gesperrt. Zwecks Aufhebung der Mittelsperre ist eine Kopie des Bewilligungsbescheides dem Amt für Finanzwesen zuzuleiten. 3. Erheblichkeitsgrenze für Aufwendungen oder Auszahlungen nach § 103 (2) Nr. 1 KVG LSA Bis zu einem Fehlbetrag von 5.000.000,00 EUR gilt der Fehlbetrag als nicht erheblich und es bedarf keines Erlasses einer Nachtragshaushaltssatzung. 4. Erheblichkeitsgrenze für Aufwendungen oder Auszahlungen nach § 103 (2) Nr. 2 KVG LSA Für nicht veranschlagte oder zusätzliche Aufwendungen und Auszahlungen wird eine Erheblichkeitsgrenze von 10.000.000,00 EUR festgelegt. Unter dieser Grenze gelten die Beträge als nicht erheblich und es bedarf keines Erlasses einer Nachtragshaushaltssatzung. 5. Erheblichkeitsgrenze für Investitionen nach § 103 (3) Nr. 1 KVG LSA Für Investitionen und Investitionsfördermaßnahmen wird eine Erheblichkeitsgrenze von 1.000.000,00 EUR festgelegt. Unter dieser Grenze gelten Investitionen als geringfügig und es bedarf keines Erlasses einer Nachtragshaushaltssatzung. Merseburg, den .................................. ..................................... Andrej Haufe Hartmut Handschak Vorsitzender Landrat des Kreistages
+  > Haushaltssatzung Landkreis Saalekreis für das Haushaltsjahr 2024 Die Kreisumlage ist in monatlichen Teilbeträgen von 1/12 des Jahresbetrages jeweils zum 20. eines Monats fällig. §6 Es gelten die Festlegungen der Budgetierungsrichtlinie. Ergänzend dazu gelten die folgenden Festlegungen: 1. Die Genehmigung für über-/ außerplanmäßige Aufwendungen und Auszahlungen erfolgt bis 100.000,00 EUR durch den Leiter des Amtes für Finanzwesen bis 250.000,00 EUR durch den Landrat gemäß Hauptsatzung darüber hinaus durch den Kreistag gemäß Hauptsatzung 2. Fördermittel dürfen nicht zweckentfremdet verwendet werden. Bis zur Vorlage des Bewilligungsbescheides bzw. vorzeitigen Maßnahmenbeginn bleiben die Fördermittel einschließlich des Eigenanteils grundsätzlich gesperrt. Zwecks Aufhebung der Mittelsperre ist eine Kopie des Bewilligungsbescheides dem Amt für Finanzwesen zuzuleiten. 3. Erheblichkeitsgrenze für Aufwendungen oder Auszahlungen nach § 103 (2) Nr. 1 KVG LSA Bis zu einem Fehlbetrag von 5.000.000,00 EUR gilt der Fehlbetrag als nicht erheblich und es bedarf keines Erlasses einer Nachtragshaushaltssatzung. 4. Erheblichkeitsgrenze für Aufwendungen oder Auszahlungen nach § 103 (2) Nr. 2 KVG LSA Für nicht veranschlagte oder zusätzliche Aufwendungen und Auszahlungen wird eine Erheblichkeitsgrenze von 10.000.000,00 EUR festgelegt. Unter dieser Grenze gelten die Beträge als nicht erheblich und es bedarf keines Erlasses einer Nachtragshaushaltssatzung. 5. Erheblichkeitsgrenze für Investitionen nach § 103 (3) Nr. 1 KVG LSA Für Investitionen und Investitionsfördermaßnahmen wird eine Erheblichkeitsgrenze von 1.000.000,00 EUR festgelegt. Unter dieser Grenze gelten Investitionen als geringfügig und es bedarf keines Erlasses einer Nachtragshaushaltssatzung. Merseburg, den .................................. ..................................... Andrej Haufe Hartmut Handschak Vorsitzender Landrat des Kreistages
 
-- Bilanzkennzahlen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 21, Vorbericht)_
+- Bilanzkennzahlen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 21, Vorbericht)_
 
   > Bilanzkennzahlen in % 2014 2015 2016 2017 2018 2019 2020 2021 2022 2021/2022 Eigenkapitalquote/Fremdkapitalquote/Verschuldungsgrad Die Erhöhung des Eigenkapitals resultiert aus den Jahresüberschüssen, wobei die Eigenkapitalquote leicht sinkt. Das ist darauf zurückzuführen, dass der Anteil des Fremdkapitals am Gesamtkapital im HHJ 2022 insbesondere durch Erhöhung der Ist-Verschuldung im Vergleich zum Vorjahr steigt. Damit verbunden zeigt sich im HHJ 2022 ein leichter Anstieg der Fremdkapitalquote und des Verschuldungsgrades.
 
-- Personalaufwendungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 82, Vorbericht)_
+- Personalaufwendungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 82, Vorbericht)_
 
   > In den Personalaufwendungen ist jährlich eine Erhöhung von 2 v.H. für Tarifanpassungen eingeplant. In Anbetracht der Forderungen der Gewerkschaften wird diese Erhöhung kaum ausreichend sein. Erfahrungsgemäß ist jedoch davon auszugehen, dass durch die Nichtbesetzung von Stellen, Elternzeiten und Abgängen aus anderen Gründen erforderliche Mittel kompensiert werden können. Ein Stellenabbau würde zu erheblichen Leistungsausfällen im Rahmen der Erfüllung der Pflichtaufgaben führen. Insbesondere vor dem Hintergrund der Übertragung neuer Aufgaben auf die Landkreise und der Erfüllung von Aufgaben im übertragenen Wirkungskreis ist ein auskömmlicher Finanzausgleich durch das Land herzustellen.
 
-- Vorbericht _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 19, Vorbericht)_
+- Vorbericht _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 19, Vorbericht)_
 
   > zum Haushaltsplan des Landkreises Saalekreis für das
 
-- I. Rückblick auf das Haushaltsjahr 2022 _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 19, Vorbericht)_
+- I. Rückblick auf das Haushaltsjahr 2022 _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 19, Vorbericht)_
 
   > Die Haushaltssatzung für das HHJ 2022 wurde in der Sitzung des Kreistages am 15.12.2021 beschlossen. Der Ergebnishaushalt beinhaltete ein Haushaltsdefizit von 5.609,0 TEUR mit Erträgen in Höhe von 368.489,4 TEUR und Aufwendungen in Höhe von 374.098,4 TEUR. Eine Kreditaufnahme zur Finanzierung von Investitionen und Investitionsförderungsmaßnahmen wurde in Höhe von 4.617,8 TEUR veranschlagt. Die Verpflichtungsermächtigungen wurden auf 4.930,0 TEUR festgesetzt. Die Hebesätze für die Kreisumlage blieben gegenüber dem Vorjahr unverändert. Mit Schreiben vom 27.01.2022 genehmigte das Landesverwaltungsamt die Haushaltssatzung. Der Haushaltsvollzug verlief in den meisten Bereichen planmäßig. Die vorläufige Jahresrechnung weist für das Haushaltsjahr 2022 ein positives Ergebnis aus. Das bereinigte Jahresergebnis (abzüglich gebundener Mittel) beträgt voraussichtlich 5,1 Mio. EUR. Wesentliche Ergebnisverbesserungen konnten in folgenden Bereichen verzeichnet werden:
   > • Budget 99-1 Personal  4,5 Mio. EUR
@@ -4148,7 +10733,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > • Budget 04 Amt f. Bildung Kultur und Sport  2,0 Mio. EUR
   > • Budget 06-4 SGB II  1,4 Mio. EUR Die Auszahlungen für Investitionen belaufen sich auf 19.294,3 TEUR, die Einzahlungen auf 16.823,9 TEUR, so dass der Saldo aus Investitionstätigkeit 2.470,4 TEUR beträgt. Ausgabeermächtigungen für investive Maßnahmen wurden in Höhe von 28.769,0 TEUR nach 2023 übertragen. Im HHJ 2022 erfolgte die Aufnahme eines Kommunalkredites in Höhe von 8.300,0 TEUR. Zur Finanzierung der Ausgabeermächtigungen wurden noch nicht in Anspruch genommene Kreditermächtigungen aus dem HHJ 2022 in Höhe von 4.617,8 TEUR in das Folgejahr übertragen. Die Liquidität war über das gesamte Haushaltsjahr gesichert, Kassenverstärkungskredite wurden nicht benötigt.
 
-- Haushaltsjahr 2023 _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 20, Vorbericht)_
+- Haushaltsjahr 2023 _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 20, Vorbericht)_
 
   > Die Haushaltssatzung für das HHJ 2023 wurde am 01.03.2023 mit einem Defizit im Ergebnishaushalt in Höhe von 17.755,2 TEUR vom Kreistag beschlossen. Der Haushaltsausgleich erfolgt aus der Rücklage des ordentlichen Ergebnisses. Wesentliche Mehrbelastungen im Vergleich zum Vorjahr:
   > • Mindererträge aus der Kreisumlage
@@ -4165,27 +10750,27 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > • einer Kreditaufnahme in Höhe von 4.000,0 TEUR sowie
   > • einer Entnahme der Sonderrücklage. Die Verpflichtungsermächtigungen wurden auf 15.691,1 TEUR festgesetzt. Mit Schreiben vom 28.03.2023 genehmigte das Landesverwaltungsamt die Haushaltssatzung. Der Haushaltsvollzug verläuft grundsätzlich planmäßig. Aufgrund des Controllings und vorbehaltlich des Ergebnisses des Jahresabschlusses ist davon auszugehen, dass das geplante Haushaltsdefizit in Höhe von 17,8 Mio. EUR reduziert werden kann.
 
-- Entwicklung des Vermögens _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 20, Vorbericht)_
+- Entwicklung des Vermögens _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 20, Vorbericht)_
 
   > Der Landkreis hat mit dem HHJ 2010 seine Haushaltsführung auf die Doppik umgestellt. Die geprüfte und bestätigte Eröffnungsbilanz zum 01.01.2010 sowie die geprüften und bestätigten Jahresabschlüsse der Jahre 2010-2018 liegen vor. Die Jahresabschlüsse 2019-2021 wurden vollständig erstellt und bereits vom Rechnungsprüfungsamt geprüft. Die Erstellung der Jahresabschlüsse 2020 und 2021 erfolgte verkürzt gemäß Runderlass des Ministeriums für Inneres und Sport LSA vom 15. Oktober 2020 und der Ergänzung vom 22.04.2022 sowie des Kreistagsbeschlusses vom 06.07.2022. Der Jahresabschluss für das HHJ 2022 wird demnächst dem Rechnungsprüfungsamt zur Prüfung übergeben.
 
-- Entwicklung des Vermögens _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 21, Vorbericht)_
+- Entwicklung des Vermögens _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 21, Vorbericht)_
 
   > Seit Erstellung der Eröffnungsbilanz hat sich das Eigenkapital positiv entwickelt.
 
-- Ergebnisplan _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 22, Vorbericht)_
+- Ergebnisplan _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 22, Vorbericht)_
 
   > Gemäß Haushaltsaufstellungsschreiben wurden die Budgetverantwortlichen mit Blick auf eine defizitäre Haushaltsentwicklung aufgefordert, sich bei der Planung der Budgets am Ergebnis 2022 und an der Budgetentwicklung im HHJ 2023 zu orientieren. Durch eine sparsame, zielorientierte Planung sowie gestiegenen Erträgen bei den FAG- Leistungen und der Kreisumlage konnte das Defizit im Ergebnishaushalt im Vergleich zur Planung des HHJ 2023 wesentlich verringert werden. Der Ergebnisplan beinhaltet Erträge in Höhe von 427.657,2 TEUR und Aufwendungen von 429.768,4 TEUR, somit ergibt sich ein Defizit von 2.111,2 TEUR.
 
-- Erträge _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 22, Vorbericht)_
+- Erträge _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 22, Vorbericht)_
 
   > Pos. Inhalt Erträge 2023 Erträge 2024 Differenz 1 Steuern und ähnliche Abgaben (Sonderbedarfs-/Bundesergänzungszuweisungen, 5 privatrechtliche Leistungsentgelte, 8 aktivierte Eigenleistungen, Bestandsverände-
 
-- Aufwendungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 22, Vorbericht)_
+- Aufwendungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 22, Vorbericht)_
 
   > Pos. Inhalt Aufwendungen Aufwendungen Differenz 12 Aufwendungen für Sach- und
 
-- Aufwendungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 23, Vorbericht)_
+- Aufwendungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 23, Vorbericht)_
 
   > ► Leistungen aus dem Finanzausgleich Die Landesregierung hat am 29.08.2023 den Gesetzentwurf zur Änderung des Finanzausgleichsgesetzes für die Jahre 2024 bis 2026 beschlossen, mit dem die Empfehlungen des Gutachtens zur Überprüfung des horizontalen Finanzausgleichs umgesetzt und die Finanzausgleichsmasse neu ermittelt wurde. Die 1. Orientierungszahlen zum Finanzausgleich wurden durch das Statistische Landesamt Sachsen-Anhalt am 20.10.2023 bekanntgegeben und mit Ergänzungserlass des Ministeriums der Finanzen des Landes Sachsen-Anhalt vom 22.11.2023 auf der Grundlage der Modellrechnung nach Umsetzung der vorläufigen Beschlussempfehlung des Finanzausschusses des Landtages vom 17.11.2023 nochmals geändert. Im Ergebnis sieht der Gesetzentwurf eine Finanzausgleichsmasse für 2024 in Höhe von 2.095,5 Mio. EUR vor. Dies entspricht insgesamt einer Erhöhung von 249,7 Mio. EUR, davon 126,6 Mio. EUR für die Landkreise in Sachsen-Anhalt. In der Finanzausgleichsmasse enthalten sind auch 30,0 Mio. EUR für Investitionen an Kreisstraßen. Diese Mittel wurden in den letzten zwei Jahren außerhalb des Finanzausgleiches zur Verfügung gestellt. Die Verstetigung der Zuweisungen für den kommunalen Straßenbau ist zwar zu begrüßen, jedoch gemessen an den Abschreibungen der Kreisstraßen sind die Mittel noch zu gering. Im HHJ 2024 erhalten die Landkreise zusätzlich 35 Mio. EUR aus dem Ausgleichsstock. Hintergrund sind die vom Landkreistag im Rahmen des Anhörungsverfahrens geltend gemachten Bedenken zur Höhe der den Landkreisen für 2024 gegengerechneten Kreisumlageerträge in Höhe von 802 Mio. EUR. Diese sind aufgrund noch nicht beschlossener Haushaltssatzungen und nicht abgeschlossener Abwägungsverfahren völlig ungewiss. Ausgehend vom feststehenden Gesamtbetrag des Vorjahres, erhöht um eine Preissteigerungsrate von 2,2 v. H., dürften nur 744 Mio. EUR bedarfsmindernd angerechnet werden. Die Ermittlung der Finanzausgleichsmasse basiert auf den Ergebnissen der Jahresrechnungen 2020-2021 und der Kassenstatistik 2022 sowie der Fortschreibung der Werte auf das Jahr 2024 anhand der in der Frühjahrsprojektion 2023 der Bundesregierung prognostizierten Preisentwicklung. Des Weiteren erfolgten Hinzurechnungen für folgende Mehrbelastungen:
   > - Tarifzuschlag in Höhe von 172,5 Mio. EUR
@@ -4193,15 +10778,15 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > - Absenkung der SGB II SoBEZ in Höhe von 29,2 Mio. EUR
   > - Wahrnehmung der durch das Gebäudeenergiegesetz übertragenen Aufgaben in Höhe von 206,3 EUR Für die Jahre 2025 und 2026 ist eine Revision der Finanzausgleichsmasse vorgesehen.
 
-- Aufwendungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 24, Vorbericht)_
+- Aufwendungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 24, Vorbericht)_
 
   > Die vorläufigen FAG-Zuweisungen ergeben wesentliche Mehrerträge bei der Auftragskostenpauschale für Aufgaben des übertragenen Wirkungskreises, bei den Besonderen Ergänzungszuweisungen SGB VIII - Kinder- und Jugendhilfe sowie bei den Schlüsselzuweisungen. Gemäß der Ermittlung des Finanzbedarfes für Aufgaben des übertragenen Wirkungskreises kann zumindest für das HHJ 2024 davon ausgegangen werden, dass mit der Erhöhung der Teilmasse für die Auftragskostenpauschale die Aufgaben im Landkreis Saalekreis auskömmlich finanziert sind. Die Schlüsselzuweisungen der Landkreise steigen um 99,7 Mio. EUR auf 304,3 Mio. EUR einschließlich der Aufstockung um die 35 Mio. EUR aus dem Ausgleichsstock. Dabei ist zu beachten, dass mit der Einführung des Soziallastenansatzes die Besonderen Ergänzungszuweisungen SGB II (bisher § 7 FAG LSA) in die Masse der Schlüsselzuweisungen überführt werden (2023 - 53,3 Mio. EUR für alle Landkreise). Die Verteilung erfolgt somit nicht mehr auf der Basis der Nettoausgaben, sondern in Abhängigkeit der Umlagekraft. Die ursprünglich geplante Absenkung der Investitionspauschale der Landkreise um 10,0 Mio. EUR und Überführung in die Schlüsselzuweisungen wurden mit Ergänzungserlass wieder zurückgenommen. Im Vergleich zur Entwurfsplanung erhält der Landkreis Saalekreis gemäß der vorläufigen Zuweisungen aus dem Finanzausgleich vom 22.11.2023 12,4 Mio. EUR mehr Schlüsselzuweisungen. Zum Zeitpunkt der Erstellung des Planentwurfes lagen die Orientierungszahlen noch nicht vor. Aufgrund der gestiegenen Steuerkraft im Landkreis Saalekreis um 34,6 Mio. EUR wurde zunächst angenommen, dass der Landkreis im Rahmen der Binnenverteilung der Schlüsselzuweisungen wie in vergangenen Jahren entsprechend weniger an Leistungen erhält. Die Höhe der Schlüsselzuweisungen bemisst sich jedoch nicht nur an der Steuerkraft im eigenen Landkreis, sondern ist auch von der Entwicklung der Steuerkraft der anderen Landkreise abhängig, welche zum Zeitpunkt der Entwurfsplanung nicht bekannt war. Die vom Statistischen Landesamt mitgeteilten vorläufigen Steuerkraftmesszahlen für das HHJ 2024 (Basis Steueraufkommen 2022) zeigen jedoch, dass sich die Steuerkraft aller Landkreise in Sachsen-Anhalt insgesamt um 161,4 Mio. EUR erhöht hat. Das Steueraufkommen ist in allen Landkreisen gestiegen, zum Teil wie im Landkreis Saalekreis erheblich. Daraus resultierend hat sich eine andere Verteilung der Schlüsselzuweisungen ergeben als dies der Fall wäre, wenn sich die Steuerkraft in den einzelnen Landkreisen unterschiedlich entwickeln bzw. nur vereinzelt steigen würde.
 
-- Vorläufige Leistungen FAG 2024 für den Landkreis Saalekreis _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 25, Vorbericht)_
+- Vorläufige Leistungen FAG 2024 für den Landkreis Saalekreis _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 25, Vorbericht)_
 
   > ► Kreisumlage Die Kreisumlage ist ein Mittel des Finanzausgleiches. Da die Landkreise über kein eigenes Steueraufkommen verfügen, dürfen sie gemäß KVG des Landes Sachsen-Anhalt zur Deckung ihres Bedarfes Kreisumlage erheben. Die Festsetzung der Hebesätze der Kreisumlage ergibt sich aus der Ermittlung des Finanzbedarfs des Landkreises mit Blick auf die Finanzkraft der kreisangehörigen Kommunen. In einem Abwägungsprozess der Finanzbedarfe sind die Interessen beider kommunaler Ebenen zu berücksichtigen. Im Ergebnis der Abwägung und vorbehaltlich der Beschlussfassung durch den Kreistag wurden die Hebesätze der Kreisumlage unverändert zum Vorjahr zum Ansatz gebracht. Anteile der Einkommenssteuer Anteile an der Umsatzsteuer Zuweisung zum Ausgleich weiterer Steuerausfälle Umlagegrundlagen für die Berechnung der Kreisumlage sind die vorläufigen Steuerkraftzahlen (Basis Steueraufkommen des vorvergangenen Haushaltsjahres) sowie die Schlüsselzuweisungen des vergangenen Jahres der kreisangehörigen Gemeinden. Durch gestiegene Steuererträge, hauptsächlich in der Stadt Leuna, erhöhen sich die Erträge aus der Kreisumlage zum Vorjahr um 14,9 Mio. EUR. In Abhängigkeit der Steuerkraft im HHJ 2022 zahlen fünf kreisangehörige Gemeinden mehr und 15 kreisangehörige Gemeinden weniger Kreisumlage an den Landkreis als im Vorjahr. Insgesamt sind 107,8 Mio. EUR bei unveränderten Hebesätzen veranschlagt.
 
-- Mehrbedarf/Belastung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 26, Vorbericht)_
+- Mehrbedarf/Belastung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 26, Vorbericht)_
 
   > • Minderertrag Sonderbedarfs-Bundesergänzungszuweisungen und Landesmittel SGB II von 4,7 Mio. EUR auf 4,2 Mio. EUR
   > → um 0,5 Mio. EUR
@@ -4218,7 +10803,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > • Mehrbedarf IT, Kommunikation und Digitalisierung von 3,0 auf 3,7 Mio. EUR
   > → um 0,7 Mio. EUR
 
-- Entlastung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 27, Vorbericht)_
+- Entlastung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 27, Vorbericht)_
 
   > • Mehrerträge FAG von 58,3 Mio. EUR auf 68,7 Mio. EUR
   > → um 10,4 Mio. EUR
@@ -4229,41 +10814,41 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > • Finanzierung Eigenanteil Schulsozialarbeit aus Rückstellungen (ehemals für Bildung und Teilhabe)
   > → 0,4 Mio. EUR
 
-- Finanzplan/Verschuldung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 30, Vorbericht)_
+- Finanzplan/Verschuldung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 30, Vorbericht)_
 
   > ► Liquidität Im Finanzplan werden die Ein- und Auszahlungen eines Haushaltsjahres dargestellt. Der Zahlungsmittelbestand am 31.12.2022 beträgt 48.036,9 TEUR. Gemäß Finanzplanung wird der Landkreis mittelfristig noch über liquide Mittel verfügen. Aufgrund seines positiven Liquiditätsbestandes stellt der Landkreis weiterhin einen Rahmenkredit für die Carl-von-Basedow Klinikum Saalekreis gGmbH zur finanziellen Sicherstellung der Krankenhausversorgung zur Verfügung. Der Rahmenkredit wird von bisher 10,0 Mio. EUR um 2,0 Mio. EUR auf 8,0 Mio. EUR reduziert. Die Rückzahlung des Kredites erfolgt gemäß Rahmenkreditvereinbarung im HHJ 2026. Im Finanzplanungszeitraum bis zum Haushaltsjahr 2027 reduziert sich der Finanzmittelbestand durch die Fehlbeträge in Jahren 2024, 2026 und 2027 auf 2.421,0 TEUR.
   > ► Verschuldung des Landkreises Für das HHJ 2024 ist keine Kreditaufnahme geplant. Auszahlungen für die Tilgung von Krediten sind in Höhe von 3.700,0 TEUR geplant. Der planmäßige Schuldenstand zum 31.12.2024 beträgt 44.924,7 TEUR. Entwicklung der Verschuldung
 
-- Verschuldung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 31, Vorbericht)_
+- Verschuldung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 31, Vorbericht)_
 
   > Entwicklung des Schuldendienstes (ordentliche Tilgung)
   > ► Abschreibungen inkl. Wertveränderung Die geplanten Nettoabschreibungen haben sich zum Vorjahr nicht wesentlich geändert, sie betragen inkl. Wertveränderung 6.134,5 TEUR. Damit werden die Auszahlungen für die Tilgung der Kommunalkredite im HHJ 2024 über die Nettoabschreibungen erwirtschaftet. davon Auflösung von Sonderposten Auflösung von sonst. Sonder- Nettoabschreibungen
 
-- III. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2027 _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 81, Vorbericht)_
+- III. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2027 _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 81, Vorbericht)_
 
   > Die mittelfristige Finanzplanung ist ab dem Haushaltsjahr 2026 in Erträgen und Aufwendungen nicht ausgeglichen. Das Haushaltsdefizit im HHJ 2026 kann noch über die ordentliche Rücklage ausgeglichen werden. Im HHJ 2025 wird trotz noch unbekannter Größen von einem Haushaltsausgleich ausgegangen. Hintergrund sind erhebliche Gewerbesteuernachzahlungen der Stadt Leuna im HHJ 2023, welche im Ergebnis zu einem erheblichen Ansteigen der Erträge aus der Kreisumlage im HHJ 2025 bei gleichbleibenden Hebesätzen führen. Allerdings ist dies ein Einmaleffekt. Ob die Stadt Leuna in den Folgejahren zumindest das Steuerniveau, welches dem HHJ 2024 zugrunde liegt, halten kann, ist ungewiss. In der mittelfristigen Planung wird das durchschnittliche Steuerniveau der letzten Jahre sowie eine Binnenverteilung der Teilmasse der Schlüsselzuweisungen analog dem HHJ 2024 angenommen. Davon ausgehend wird sich der Kreishaushalt ab dem HHJ 2026 defizitär entwickeln, da Aufwendungen u. a. für Personal, soziale Leistungen, ÖPNV, Schülerbeförderung weiter steigen werden und durch Eigenmittel bzw. Rücklagen nicht mehr zu kompensieren sind. Durch die Haushaltsdefizite ab 2026 wird die Liquidität rückläufig sein.
 
-- Voraussichtlicher Stand der ordentlichen Rücklage des Landkreises _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 81, Vorbericht)_
+- Voraussichtlicher Stand der ordentlichen Rücklage des Landkreises _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 81, Vorbericht)_
 
   > vorläufiger Stand 31.12.2022: 31.619,5 TEUR Haushaltsreste Ergebnishaushalt: - 819,4 TEUR Fehlbetrag Ergebnishausplan 2023: - 17.755,2 TEUR Fehlbetrag Ergebnisplan 2024: - 2.111,2 TEUR Zuführung vorläufiges Jahresergebnis 2022: 1.261,8 TEUR voraussichtlicher Stand 31.12.2024: 12.195,5 TEUR Die Rücklagemittel werden gemäß der vorliegenden Planung für den Ausgleich des HHJ 2026 eingesetzt. Weiterhin ist durch das Controlling 2023 absehbar, dass die fehlenden 2.591,2 TEUR durch ein verbessertes Ergebnis 2023 ausgeglichen werden können.
 
-- Kreisumlage _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 82, Vorbericht)_
+- Kreisumlage _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 82, Vorbericht)_
 
   > Die Planung der Kreisumlage ist abhängig von der Entwicklung des Steuerkraft der kreisangehörigen Gemeinden. Maßgeblich ist hier das Gewerbesteueraufkommen. Die Entwicklung des Gewerbesteueraufkommens lässt sich allerdings auf die einzelne Kommune bezogen nur schwer einschätzen. Insbesondere hohe Steuerschwankungen bei den finanzstarken Kommunen wie bei der Stadt Leuna wirken sich zwei Jahre später auf die Erträge der Kreisumlage aus. Die Stadt Leuna hat im HHJ 2023 aufgrund einer erheblichen Gewerbesteuernachzahlung ein hohes Steueraufkommen zu verzeichnen, so dass der Landkreis für das HHJ 2025 mit einem Anstieg der Kreisumlage rechnen kann, wodurch die Möglichkeit des Haushaltsausgleiches gegeben ist. Für die Folgejahre ist nicht davon auszugehen, dass sich dieser sogenannte Einmaleffekt wiederholt. Daher erfolgt die Planung der Kreisumlage der HHJ 2026/2027 wieder auf der Grundlage des durchschnittlichen Steuerniveaus der letzten Jahre.
 
-- Soziale Leistungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 82, Vorbericht)_
+- Soziale Leistungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 82, Vorbericht)_
 
   > Im Bereich Jugend wird auch mit Blick auf die Reform des SGB VIII von jährlichen Erhöhungen der sozialen Leistungen ausgegangen. Mit einer Zunahme der Fallzahlen aufgrund schwieriger sozialer Lebenslagen sowie mit tariflich und gesetzlich bedingten Kostensteigerungen muss gerechnet werden. Jährliche Kostenerhöhungen sind auch im Bereich der Leistungen KiFöG zu erwarten. Die Erhöhung der Mittelbereitstellung für soziale Leistungen, insbesondere für Hilfen zum Lebensunterhalt, Hilfen zur Gesundheit sowie für die Kosten der Unterkunft u. a. durch die Einführung des Bürgergeldes, die Auswirkungen des Ukrainekonfliktes sowie der Energiekrise lassen sich schwer einschätzen. Es wird damit gerechnet, dass der Bedarf steigen wird.
 
-- Entwicklung der Verschuldung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 83, Vorbericht)_
+- Entwicklung der Verschuldung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 83, Vorbericht)_
 
   > Unter Zugrundelegung der bis 2027 geplanten Investitionen und der Kreditaufnahmen abzüglich der Tilgung wird sich die Verschuldung planmäßig im Haushaltsjahr 2027 bei 55,1 Mio. EUR bewegen. Das bedeutet mittelfristig eine Neuverschuldung um 6,4 Mio. EUR. Damit liegt der Landkreis zwar noch unter der Verschuldung, die in der Eröffnungsbilanz zum 01.01.2010 ausgewiesen ist, jedoch hängt eine Genehmigung von Kommunalkrediten durch die Kommunalaufsichtsbehörde im Wesentlichen davon ab, ob aus der laufenden Verwaltung die Tilgungsauszahlungen erwirtschaftet werden. Die Voraussetzung dafür ist nur dann gegeben, wenn der Ergebnishaushalt nicht defizitär ist bzw. noch über Rücklagen ausgeglichen werden kann. Gemäß vorliegender mittelfristiger Finanzplanung ist der Haushaltsausgleich (mit Inanspruchnahme Rücklage) ab dem HHJ 2027 nicht mehr gegeben. Das bedeutet, dass die Tilgungsauszahlungen nicht mehr erwirtschaftet werden und zukünftig ggf. über Kassenkredite finanziert werden müssen.
 
-- Entwicklung des Vermögens _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 83, Vorbericht)_
+- Entwicklung des Vermögens _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 83, Vorbericht)_
 
   > Unter Berücksichtigung der vorläufigen Jahresergebnisse 2019-2022, die einen Jahres-überschuss ausweisen, ist zunächst noch von einer positiven Entwicklung des Eigenkapitals auszugehen. Sollte das Land die Landkreise und Kommunen in den nächsten Jahren finanziell nicht auskömmlich finanzieren, ist der Landkreis nicht mehr in der Lage, seinen Haushalt auszugleichen. Das bedeutet eine zunehmende Verschuldung des Landkreises sowie eine Verschlechterung seiner Vermögenslage.
 
-- Investitionshaushalt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 27, Vorbericht)_
+- Investitionshaushalt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 27, Vorbericht)_
 
   > Folgende Bauinvestitionen sind für 2024 geplant:
   > ► Hochbau (Anlage 2) Für bauliche Investitionen im Hochbau sind 2024 insgesamt 8.346,9 TEUR veranschlagt, davon fließen 7.259,1 TEUR in den Schulbereich. Für geförderte Maßnahmen erhält der Landkreis Mittel in Höhe von 1.950,7 TEUR. darunter:
@@ -4274,7 +10859,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > • GM „Bertolt Brecht” Zöschen Errichtung Außensportanlage 290,0 TEUR (gesamt 2022-2024 – 1.256,5 TEUR)
   > • FS (L) am Südpark Merseburg Erweitungensbau einschl. Abriss 400,0 TEUR (gesamt 2024-2027 – 7.200,0 TEUR)
 
-- Investitionshaushalt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 28, Vorbericht)_
+- Investitionshaushalt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 28, Vorbericht)_
 
   > • zentrale schulbezogene Leistungen Digitalpakt Schule 3.242,1 TEUR (gesamt 2020-2024 – 9.382,1 TEUR) Zur Umsetzung dieses Projektes werden Fördermittel für die Digitalisierung der Unterrichtsgestaltung in Höhe von insgesamt 6.054,3 TEUR zur Verfügung gestellt.
   > • Burg Querfurt Ausbau Café „Eselstall“ 449,0 TEUR (bis 2024 – 481,0 TEUR) Sanierung Wege und Plätze einschl. Ver-/Entsorgungsleitungen 460,5 TEUR (bis 2024 – 5.837,7 TEUR) Dieses Bauvorhaben wird im Rahmen der Förderung von Maßnahmen des städtebaulichen Denkmalschutzes zur Sicherung und Erhaltung historischer Stadtkerne mit insgesamt 3.806,2 TEUR gefördert:
@@ -4293,7 +10878,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > • K 2160 – Planung Ersatzneubau Brücke Schwarzeiche Oberwünsch
   > • K 2269 – Ausbau 1. und 2. BA - OD Alberstedt
 
-- Verpflichtungsermächtigungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 29, Vorbericht)_
+- Verpflichtungsermächtigungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 29, Vorbericht)_
 
   > Im Haushaltsplan 2024 sind Verpflichtungsermächtigungen in Höhe von 47.382,0 TEUR veranschlagt. Dies betrifft folgende Bereiche:
   > • Breitband 27.000,0 TEUR
@@ -4301,7 +10886,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > • Tiefbau 3.588,0 TEUR
   > • Brand- und Katastrophenschutzamt 570,0 TEUR
 
-- Bewegliches Anlagevermögen (Anlage 3) _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 29, Vorbericht)_
+- Bewegliches Anlagevermögen (Anlage 3) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 29, Vorbericht)_
 
   > Für bewegliches Anlagevermögen sind insgesamt 7.133,6 TEUR Auszahlungen geplant. Durch Fördermittel erhält der Landkreis Zuwendungen in Höhe von 4.417,3 TEUR, so dass Eigenmittel von 2.716,3 TEUR aufzubringen sind (Anlage 3).
   > • Brand- und Katastrophenschutz, Rettungsdienst 1.226,9 TEUR davon geförderte Maßnahmen 150,0 TEUR
@@ -4315,157 +10900,1294 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > • Wassertouristik "Steganlagen" 2.000,0 TEUR davon Förderprogramm 1.950,0 TEUR
   > • übrige Bereiche 326,4 TEUR davon Förderprogramm Konzepterstellung Knotenpunktwegweisung 80,0 TEUR
 
-- Finanzierung der Investitionen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 30, Vorbericht)_
+- Finanzierung der Investitionen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 30, Vorbericht)_
 
   > Unter Berücksichtigung der Fördermittel und der Zahlung Dritter bleibt insgesamt ein Finanzierungsbedarf für Investitionen in Höhe von 14.348,1 TEUR bestehen. Dieser wird wie folgt ausgeglichen:
   > • Investitionspauschale in Höhe von 4.116,7 TEUR
   > • Abschreibungen 2.434,5 TEUR
   > • Entnahme Sonderrücklage 7.796,9 TEUR
 
-- Voraussichtlicher Bestand der Sonderrücklage für Investitionen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 81, Vorbericht)_
+- Voraussichtlicher Bestand der Sonderrücklage für Investitionen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 81, Vorbericht)_
 
   > Vorläufiger Stand 31.12.2022: 14.352,3 TEUR Finanzierung Haushaltsermächtigungen netto aus 2022: - 9.578,4 TEUR Finanzierung Investitionen 2023 - 1.732,2 TEUR Finanzierung Investitionen 2024 - 7.796,9 TEUR Fördermittel Straßenbau (zusätzliche Mittel 2023) 2.411,6 TEUR Investitionspauschale (zusätzliche Mittel 2023) 1.037,8 TEUR Zuführung vorläufiges Jahresergebnis 2022: 3.872,1 TEUR voraussichtlicher Stand 31.12.2024 2.566,3 TEUR
 
-- Entwicklung der Investitionstätigkeit – Erhöhung des Anlagevermögens _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 82, Vorbericht)_
+- Entwicklung der Investitionstätigkeit – Erhöhung des Anlagevermögens _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 82, Vorbericht)_
 
   > Das durchschnittliche Investitionsvolumen im mittelfristigen Finanzplanungszeitraum beträgt 23,2 Mio. EUR. Zur Finanzierung stehen Einzahlungen, vorrangig aus Fördermitteln sowie die Investitionspauschale aus dem Finanzausgleich, zur Verfügung. Darüber hinaus müssen Kommunalkredite aufgenommen werden, die ab dem HHJ 2026 zu einer Neuverschuldung des Landkreises führen und die Schuldenspirale nach oben treiben. Aus diesem Grund ist es außerordentlich wichtig, dass die Landkreise insbesondere für den Schulbau Fördermittel erhalten, da hier der Handlungs- und Finanzierungsbedarf sehr hoch ist. Zu begrüßen ist, dass das Land seit dem HHJ 2022 Fördermittel zur Finanzierung des kommunalen Straßenbaus zur Verfügung stellt, ab dem HHJ 2024 über das FAG.
 
+- Entwicklung des Eigenkapitals (Tabelle) [Spalten am Seitenbild korrigiert] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 21, Vorbericht)_
+
+
+| EUR | 2018 | 2019 | 2020 | 2021 | 2022 |
+|---|---|---|---|---|---|
+| Eigenkapital | 111.621.591,83 | 113.878.566,35 | 124.407.871,47 | 130.081.370,81 | 135.548.488,26 |
+| Rücklagen | 12.712.420,72 | 21.872.558,38 | 21.872.558,38 | 26.562.807,85 | 31.619.552,04 |
+| Sonderrücklage | 10.753.753,17 | 4.173.365,90 | 5.085.716,32 | 6.489.422,88 | 14.352.279,38 |
+| Jahresüberschuss | 9.837.323,06 | 2.897.967,66 | 10.449.415,12 | 5.801.276,91 | 5.438.727,14 |
+
+- Bilanzkennzahlen (Tabelle) [Spalten am Seitenbild korrigiert] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 21, Vorbericht)_
+
+
+| Bilanzkennzahlen in % | Bilanz 2014 | Bilanz 2015 | Bilanz 2016 | Bilanz 2017 | Bilanz 2018 | Bilanz 2019 | Bilanz 2020 | Bilanz 2021 | Bilanz 2022 | Entwicklung 2021/2022 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Anlagenintensität | 82,28 | 80,22 | 80,72 | 78,49 | 76,14 | 74,66 | 72,76 | 75,74 | 75,06 | -0,68 |
+| Eigenkapitalquote I | 66,07 | 67,24 | 67,88 | 69,68 | 72,7 | 75,47 | 77,41 | 77,91 | 77,54 | -0,36 |
+| Eigenkapitalquote II | 31,4 | 31,41 | 33,23 | 34,92 | 37,4 | 36,88 | 39,04 | 39,60 | 39,42 | -0,18 |
+| Fremdkapitalquote | 31,99 | 31,02 | 29,56 | 28,74 | 25,91 | 22,37 | 19,95 | 20,62 | 20,64 | 0,02 |
+| Verschuldungsgrad | 48,05 | 45,75 | 42,99 | 41,25 | 35,64 | 29,65 | 25,77 | 26,46 | 26,62 | 0,16 |
+| Deckungsgrad A | 80,91 | 84,52 | 85,2 | 88,78 | 95,48 | 101,07 | 106,40 | 102,86 | 103,31 | 0,45 |
+| Liquidität 1. Grades | 70,39 | 92,65 | 98,83 | 110 | 150,42 | 149,93 | 193,02 | 135,71 | 178,45 | 42,74 |
+| Liquidität 2. Grades | 112,93 | 139,78 | 159,26 | 182,88 | 224 | 273,72 | 340,94 | 257,38 | 288,02 | 30,64 |
+
+- Erträge (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 22, Vorbericht)_
+
+
+| Pos. | Inhalt | Erträge 2023 | Erträge 2024 | Differenz |
+|---|---|---|---|---|
+| 1 | Steuern und ähnliche Abgaben (Sonder-<br>bedarfs-/Bundesergänzungszuweisungen,<br>Umsetzung SGB II) | 4.682.000 | 4.182.000 | -500.000 |
+| 2 | Zuwendungen und allgemeine Umlagen | 296.057.700 | 323.454.700 | 27.397.000 |
+| 3 | sonstige Transfererträge | 4.998.100 | 5.129.700 | 131.600 |
+| 4 | öffentlich-rechtliche Leistungsentgelte | 20.289.600 | 19.660.500 | -629.100 |
+| 5 | privatrechtliche Leistungsentgelte,<br>Kostenerstattungen und Kostenumlagen | 62.407.000 | 63.658.500 | 1.251.500 |
+| 6 | sonstige ordentliche Erträge | 10.626.600 | 10.424.500 | -202.100 |
+| 7 | Finanzerträge | 351.600 | 1.147.300 | 795.700 |
+| 8 | aktivierte Eigenleistungen, Bestandsverände-<br>rungen | 0 | 0 | 0 |
+| 9 | ordentliche Erträge | 399.412.600 | 427.657.200 | 28.244.600 |
+
+- Aufwendungen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 22, Vorbericht)_
+
+
+| Pos. | Inhalt |  | Aufwendungen |  | Aufwendungen | Differenz |
+|---|---|---|---|---|---|---|
+|  |  |  | 2023 |  | 2024 |  |
+| 10 | Personalaufwendungen | 66.290.100 |  | 70.619.900 |  | 4.329.800 |
+| 11 | Versorgungsaufwendungen | 0 |  | 0 |  | 0 |
+| 12 | Aufwendungen für Sach- und<br>Dienstleistungen | 42.429.100 |  | 47.285.000 |  | 4.855.900 |
+| 13 | Transferaufwendungen | 159.696.700 |  | 158.525.800 |  | -1.170.900 |
+| 14 | sonstige ordentliche Aufwendungen | 133.487.600 |  | 138.867.700 |  | 5.380.100 |
+| 15 | Zinsen und sonstige Finanzaufwendungen | 576.200 |  | 621.100 |  | 44.900 |
+| 16 | bilanzielle Abschreibungen | 14.688.100 |  | 13.848.900 |  | -839.200 |
+| 17 | ordentliche Aufwendungen | 417.167.800 |  | 429.768.400 |  | 12.600.600 |
+
+- Vorläufige Leistungen FAG 2024 für den Landkreis Saalekreis (Tabelle) [Spalten am Seitenbild korrigiert] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 24, Vorbericht)_
+
+
+| -EUR- | Festsetzung 2021 | Festsetzung 2022 | Festsetzung 2023 | Plan 2024 |
+|---|---|---|---|---|
+| Auftragskostenpauschale | 17.241.957 | 23.461.191 | 24.564.264 | 31.743.100 |
+| 1. FRG | 401.293 | 0 | 0 | 0 |
+| 2. FRG | 403.995 | 0 | 0 | 0 |
+| 2. FRG | 25.756 | 0 | 0 | 0 |
+| BEZ SGB II | 6.519.898 | 4.281.157 | 4.714.761 | 0 |
+| BEZ Hilfe zur Erziehung | 6.152.542 | 7.691.194 | 7.864.028 | 10.287.800 |
+| BEZ Schülerbeförderung | 2.017.598 | 1.982.226 | 2.019.183 | 2.156.600 |
+| BEZ Kreisstraßen | 2.616.285 | 2.611.889 | 2.608.642 | 2.613.700 |
+| Schlüsselzuweisungen | 9.681.849 | 5.650.678 | 15.570.213 | 21.876.700 |
+| (Summe) | 45.061.173 | 45.678.335 | 57.341.091 | 68.677.900 |
+| Kommunalpauschale | 1.634.935 | 923.014 | 0 | 0 |
+
+- Vorläufige Leistungen FAG 2024 für den Landkreis Saalekreis (Tabelle) [Spalten am Seitenbild korrigiert] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 25, Vorbericht)_
+
+
+| -EUR- (Fortsetzung von S. 24) | Festsetzung 2021 | Festsetzung 2022 | Festsetzung 2023 | Plan 2024 |
+|---|---|---|---|---|
+| Investitionspauschale | 2.554.777 | 3.076.821 | 4.114.609 | 4.116.700 |
+| Kommunaler Tiefbau |  |  | 2.411.631 | 2.409.400 |
+| (Summe) | 49.250.885 | 49.678.170 | 63.867.331 | 75.204.000 |
+
+- Vorläufige Leistungen FAG 2024 für den Landkreis Saalekreis (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 25, Vorbericht)_
+
+
+| Umlagegrundlagen | SKZ 2022 | SKZ 2023 | vorl. SKZ 2024 | Abweichung<br>2023 / 2024 |
+|---|---|---|---|---|
+| SKZ Grundsteuer A | 2.480.798 | 2.492.997 | 2.541.836 | 48.839 |
+| SKZ Grundsteuer B | 21.169.542 | 21.052.918 | 21.222.581 | 169.663 |
+| SKZ Gewerbesteuer | 113.934.606 | 89.232.413 | 127.202.667 | 37.970.254 |
+| Anteile der<br>Einkommenssteuer | 60.461.178 | 62.073.717 | 62.902.714 | 828.997 |
+| Anteile an der<br>Umsatzsteuer | 16.333.367 | 16.027.415 | 14.744.002 | -1.283.413 |
+| Zuweisung zum Ausgleich<br>weiterer Steuerausfälle | 0 | 3.089.829 | 0 | -3.089.829 |
+| Schlüsselzuweisungen | 22.532.798 | 25.061.694 | 23.141.910 | -1.919.784 |
+|  | 236.912.289 | 219.030.983 | 251.755.710 | 32.724.727 |
+
+- Vorläufige Leistungen FAG 2024 für den Landkreis Saalekreis (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 25, Vorbericht)_
+
+
+| EUR | Festsetzung<br>KUL 2023 | vorläufige KUL<br>2024 | Differenz |
+|---|---|---|---|
+| Bad Dürrenberg, Stadt | 4.531.455,00 | 4.376.575,81 | -154.879,19 |
+| Bad Lauchstädt, Goethestadt | 3.509.598,00 | 3.532.728,70 | 23.130,70 |
+| Barnstädt | 437.121,00 | 332.392,76 | -104.728,24 |
+| Braunsbedra, Stadt | 4.149.410,00 | 4.345.291,48 | 195.881,48 |
+| Farnstädt | 613.524,00 | 603.834,95 | -9.689,05 |
+
+- EUR Differenz (Tabelle) [Spalten am Seitenbild korrigiert] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 26, Vorbericht)_
+
+
+| EUR (Fortsetzung von S. 25) | Festsetzung KUL 2023 | vorläufige KUL 2024 | Differenz |
+|---|---|---|---|
+| Kabelsketal | 5.263.820,00 | 6.659.628,46 | 1.395.808,46 |
+
+- Finanzplan/Verschuldung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 30, Vorbericht)_
+
+
+| TEUR | HHJ |  | HHJ |  | HHJ | HH 2025 | HHJ 2026 | HHJ 2027 |
+|---|---|---|---|---|---|---|---|---|
+|  | 2022 |  | 2023 |  | 2024 |  |  |  |
+| Finanzmittelbestand | 48.036,9 | 28.448,8 |  | 20.184,7 |  | 22.273,9 | 17.732,3 | 6.537,8 |
+
+- Finanzplan/Verschuldung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 30, Vorbericht)_
+
+
+| -TEUR- | Ist 2017 | Ist 2017 | Ist 2018<br>+ HER |  | Ist 2019<br>+ HER |  | Ist 2020<br>+ HER |  | Ist 2021<br>+ HER |  | Ist 2022<br>+ HER |  | Plan 2023 |  | Plan 2024 |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Verschuldung |  | 54.187,5 |  | 51.150,2 |  | 48.167,6 |  | 47.816,2 |  | 47.771,2 |  | 48.624,7 |  | 48.624,7 |  | 44.924,7 |
+| Einwohner |  | 185.494 |  | 184.582 |  | 183.815 |  | 183.434 |  | 182.814 |  | 183.974 |  | 179.900 |  | 178.748 |
+| EUR/EW |  | 292,13 |  | 277,11 |  | 262,04 |  | 260,67 |  | 261,31 |  | 264,30 |  | 270,28 |  | 251,33 |
+
+- Finanzplan/Verschuldung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 31, Vorbericht)_
+
+
+|  | Verschuldung |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | 17 2018 2019 2020 2021 2022 Plan 2023 Plan |  |  |  |  |  |  |  |  |  |  |  |
+|  | ng des Schuldendienstes (ordentliche Tilgung) |  |  |  |  |  |  |  |  |  |  |  |
+| -TEUR- |  | 2017 |  | 2018 |  | 2019 | Ist 2020 | Ist 2021 |  | Ist 2022 | Plan<br>2023 | Plan |
+|  |  |  |  |  |  |  |  |  |  |  |  | 2024 |
+|  | endienst |  | 5.671,4 |  | 5.693,9 | 6.279,9 | 5.208,7 |  | 4.039,6 | 3.995,1 | 4.546,3 | 4.226,5 |
+|  | nkl. Negativzins) |  | 566,8 |  | 506,7 | 382,2 | 307,3 |  | 244,6 | 230,8 | 546,3 | 526,5 |
+|  |  | 5.104,6 |  | 5.187,2 | 5.187,2 | 5.897,7 | 4.901,4 | 3.795,0 |  | 3.764,3 | 4.000,0 | 3.700,0 |
+|  | Tilgung Zinsen |  |  |  |  |  |  |  |  |  |  |  |
+|  | 2017 2018 2019 2020 2021 Ist 2022 Plan 2023 Plan 202 |  |  |  |  |  |  |  |  |  |  |  |
+
+- Verschuldung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 31, Vorbericht)_
+
+
+| in TEUR | Plan 2023 | Plan 2024 | Finanzplan<br>2025 | Finanzplan<br>2026 | Finanzplan |
+|---|---|---|---|---|---|
+|  |  |  |  |  | 2027 |
+| Abschreibungen | 14.688,1 | 13.848,9 | 17.624,2 | 16.853,1 | 16.900,5 |
+| Wertveränderungen | 50,0 | 50,0 | 0,0 | 0,0 | 0,0 |
+| Erträge aus Auflösung SoPo | 8.625,0 | 7.764,4 | 10.594,8 | 10.208,9 | 10.255,2 |
+| davon |  |  |  |  |  |
+| Auflösung von Sonderposten | 6.281,0 | 5.282,4 | 7.978,8 | 7.444,8 | 7.332,6 |
+| Auflösung von Sonderposten<br>aus der Investpauschale | 1.901,6 | 2.044,1 | 2.180,0 | 2.335,8 | 2.500,4 |
+| Auflösung von sonst. Sonder-<br>posten | 442,4 | 437,9 | 436,0 | 428,3 | 422,2 |
+| Nettoabschreibungen<br>inkl. Wertveränderungen | 6.113,1 | 6.134,5 | 7.029,4 | 6.644,2 |  |
+|  |  |  |  |  | 6.645,3 |
+| Tilgung | 4.000,0 | 3.700,0 | 3.180,0 | 3.200,0 |  |
+|  |  |  |  |  | 3.200,0 |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 84, Vorbericht)_
+
+
+| Erhaltungsaufwand 2023-2027 - Hochbau (i |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+| VG Schloss Merseburg - 01<br>11171-521100 | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. Werterhaltung |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung GLT/DDC Ostflügel |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung, Sanierung Zugangstüren |
+|  | 23,0 | 67,0 | 0,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage/LED Umstellung |
+|  | 0,0 | 2,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 98,0 | 119,0 | 50,0 | 50,0 | 50,0 |  |
+| 11171-521101 | 24,8 | 25,0 | 25,0 | 25,0 | 25,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 11171-521102-01.0201<br>11171-521102-01.0301<br>11171-521102-01.0401<br>11171-521102 gesamt | 100,0 |  | 650,0 | 0,0 | 0,0 | HH-Vermerk: Ausschreibung Ausführung als Gesamt-<br>maßnahme in 2024 in Höhe von insgesamt 1.000,0 T€ |
+|  | 0,0 |  | 0,0 | 400,0 | 400,0 |  |
+|  | 80,0 |  | 0,0 | 0,0 | 0,0 |  |
+|  |  | 350,0 |  |  |  | Sanierung Fenster (1. BA - Westflügel, westliche Fassade):<br>Sanierungsarbeiten lt. Gutachten/Sanierung Sandstein-<br>gewände/Restaurierung Sandsteinelemente einschl. Kosten<br>für Sanierung der Büroeinheiten |
+|  |  | 0,0 |  |  |  | Sanierung innerer Schlosshof inkl. Entwässerung<br>einschl. archäologische Untersuchungen - 800 T€<br>Umbau Heizung EG Ostflügel |
+|  |  | 0,0 |  |  |  |  |
+|  | 180,0 | 350,0 | 650,0 | 400,0 | 400,0 |  |
+| VG Vorschloss - 02<br>11171-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 0,0 | 0,0 | 9,5 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Verbesserung der Akustik Kantine |
+| 11171-521100 gesamt | 15,0 | 15,0 | 24,5 | 15,3 | 15,0 |  |
+| 11171-521101 | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | Wartung baulicher Anlagen zzgl. Wartung Fettabscheider |
+| VG Amtsvorschloss - 03<br>11171-521100 | 5,0 | 5,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  | 15,0 | 25,0 | 0,0 | 0,0 | 0,0 | Erneuerung GLT/DDC AVS / Sanierungsleistungen 2024 |
+|  | 5,0 | 0,0 | 0,0 | 0,0 | 5,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 25,0 | 30,5 | 5,0 | 5,0 | 10,0 |  |
+| 11171-521101 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | Wartung baulicher Anlagen |
+| 11171-521102.01.0103 | 0,0 |  | 213,0 | 0,0 | 0,0 | HH-Vermerk: Ausschreibung Ausführung als Gesamt-<br>maßnahme in 2024 von insgesamt 380,0 T€ |
+| 11171-521102 gesamt |  | 167,0 |  |  |  | Sanierung Sekundärsystem Heizung / Sanierung<br>Sanitärräume / Wasser- Leitungsnetz - 380 T€ |
+|  | 0,0 | 167,0 | 213,0 | 0,0 | 0,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 85, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| VG Domplatz 2 - 04<br>11171-521100 | 24,5 | 24,5 | 24,5 | 24,5 | 24,5 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 103 |
+|  | 25,0 | 0,0 | 0,0 | 0,0 | 25,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+| 11171-521100 gesamt | 49,5 | 24,5 | 24,5 | 25,0 | 49,5 |  |
+| 11171-521101 | 9,4 | 11,5 | 11,5 | 11,5 | 11,5 | Wartung baulicher Anlagen (Preisanpassungen) |
+| VG Domstraße 4 - 05<br>11171-521100 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Installation aktive Kühlung Technikraum 208, 311 |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Instandsetzung Fluchttreppe außen |
+|  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | Parkett Treppenhaus |
+|  | 0,0 | 8,0 | 0,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 11171-521100 gesamt | 42,0 | 20,3 | 12,0 | 12,0 | 12,0 |  |
+| 11171-521101 | 5,0 | 6,0 | 6,0 | 6,0 | 6,0 | Wartung baulicher Anlagen (Dachwartung) |
+| VG Oberaltenburg - 07<br>11171-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 15,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Erneuerung Lüftungsantriebe Zu- und Abluftanlage |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umstellung Heizung von Öl auf Fernwärme |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Erneuerung GLT/DDC |
+| 11171-521100 gesamt | 40,0 | 35,3 | 10,0 | 10,0 | 25,0 |  |
+| 11171-521101 | 18,0 | 18,0 | 18,0 | 18,0 | 18,0 | Wartung baulicher Anlagen (Dachwartung) |
+| VG Kloster 4 - 08<br>11171-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | Erneuerung Fußbodenbeläge 10 Räume (Frau Springer) |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umstellung Heizung von Gas auf Fernwärne |
+|  | 0,0 | 7,3 | 0,0 | 0,0 | 0,0 | Planung/Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 25,0 | 0,0 | 0,0 | 0,0 | Neubau GLT/DDC |
+| 11171-521100 gesamt | 30,0 | 47,6 | 15,0 | 25,0 | 15,0 |  |
+| 11171-521101 | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | Wartung baulicher Anlagen (Dachwartung) |
+| 11171-521102-01.0308 | 70,0 | 265,0 | 0,0 | 0,0 | 0,0 | San. Regenwasser/Abdichtung Kelleraußenwände/ barrierefreier<br>Zugang (Planung 2023, Realisierung 2024) |
+| 11171-521102 gesamt | 70,0 | 265,0 | 0,0 | 0,0 | 0,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 86, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| VG StVA - 09<br>11171-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+| 11171-521100 gesamt | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 |  |
+| 11171-521101 | 16,4 | 16,4 | 16,4 | 16,4 | 16,4 | Wartung baulicher Anlagen |
+| VG Blösien - 12<br>11171-521100 | 23,3 | 23,3 | 23,3 | 23,3 | 23,3 | Allg. WE |
+|  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Geb. 12 Pflasterarbeiten |
+|  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | Geb. 12 Malerarbeiten |
+|  | 0,0 | 50,0 | 50,0 | 0,0 | 0,0 | Abbruch Geb. 9.1 in 2024/Abbruch Geb. 5 u. Garagen - 2025 |
+|  | 0,0 | 6,5 | 6,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektr. Anlage |
+|  | 0,0 | 0,6 | 2,3 | 0,0 | 0,0 | Blitzschutzprüfung an verschiedenen Gebäuden |
+| 11171-521100 gesamt | 48,3 | 80,4 | 81,6 | 33,3 | 23,3 |  |
+| 11171-521101 | 8,1 | 11,0 | 11,0 | 11,0 | 11,0 | Wartung baulicher Anlagen (Preisanpassung) |
+| VG Kirchplan Querfurt - 13<br>11171-521100 | 5,0 | 5,0 | 5,0 | 5,0 | 5,0 | Allg. WE |
+|  | 0,0 | 27,0 | 0,0 | 0,0 | 0,0 | Heizkörperwechsel |
+|  | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,4 | 5,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Blitzschutzprüfung |
+| 11171-521100 gesamt | 5,0 | 32,8 | 10,0 | 5,0 | 5,0 |  |
+| 11171-521101 | 1,7 | 1,7 | 1,7 | 1,7 | 1,7 | Wartung baulicher Anlagen |
+| VG Roßplatz Querfurt - 14 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Allg. WE |
+| 11171-521100 | 2,0 | 0,0 | 0,0 | 0,0 | 2,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 11171-521100 gesamt | 3,0 | 1,0 | 1,0 | 1,0 | 3,0 |  |
+| Deponie Nemsdorf - 15<br>11171-521100 | 0,7 | 0,5 | 0,5 | 0,5 | 0,5 | Allg. WE / Blitzschutzprüfung |
+| Leerstehende Gebäude - 17<br>11171-521100 | 8,0 | 8,0 | 8,0 | 8,0 | 8,0 | Allg. WE |
+| sonst. Grundstücke - 18 |  |  |  |  |  |  |
+| 11171-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+| 11171-521101 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Wartung baulicher Anlagen |
+| Hansering Halle - 19 | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 | Allg. WE<br>Malerarbeiten durch Auszug aus Mietobjekt + Einzug<br>Jugendamt |
+| 11171-521100 | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| 11171-521100 gesamt | 25,5 | 0,5 | 0,5 | 0,5 | 0,5 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 87, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Fritz-Haber-Str. 7a - 27 | 15,0 | 15,8 | 15,0 | 15,0 | 15,0 | Allg. WE / Blitzschutzprüfung |
+| 11171-521100 | 0,0 | 0,0 | 4,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 11171-521100 gesamt | 15,0 | 15,8 | 19,0 | 15,0 | 15,0 |  |
+| 11171-521101 | 17,0 | 18,0 | 18,0 | 18,0 | 18,0 | Wartung baulicher Anlagen (inkl. Dachwartung/Lüftung) |
+| 11171-521102-01.0627 | 0,0 | 60,0 | 0,0 | 0,0 | 0,0 | Ertüchtigung von 4 Schaltertrennwänden/Barrieren in den<br>Räumen 116, 117, 119 und 123 |
+| Zentrale Leistungen VWG<br>11171-521100<br>11171-521100 gesamt | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | allgemeine Havarieleistungen/Umrüstung auf LED<br>Reparaturen in VwG nach Sachverständigen Prüfung<br>technischer Anlagen (nach Bauordnungsrecht (BauO LSA))<br>Sachverständigen Prüfung technischer Anlagen (nach<br>Bauordnungsrecht (BauO LSA))<br>Malerarbeiten i.Z. mit Auszug Tivoli |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 50,0 | 80,0 | 50,0 | 50,0 | 50,0 |  |
+| Summe 521100 | 475,0 | 531,2 | 331,6 | 275,6 | 301,8 | Allgemeine Werterhaltung |
+| Summe 521101 | 120,5 | 127,7 | 127,7 | 127,7 | 127,7 | Wartung baulicher Anlagen |
+| Summe 521102 | 250,0 | 842,0 | 863,0 | 400,0 | 400,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Verwaltung gesamt | 845,5 | 1.500,9 | 1.322,3 | 803,3 | 829,5 |  |
+| Museum Merseburg<br>25211-521100 | 19,0 | 19,0 | 19,0 | 19,0 | 19,0 | Allg. WE |
+|  | 13,0 | 0,0 | 0,0 | 0,0 | 13,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 25211-521100 gesamt | 32,0 | 19,5 | 19,0 | 19,0 | 32,0 |  |
+| 25211-521101 | 6,8 | 7,3 | 7,3 | 7,3 | 7,3 | Wartung baulicher Anlagen (Preisanpassung) |
+| 25211-521102<br>25211-521102-01.0122<br>25211-521102-01.0222<br>25211-521102-01.0522 | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Keller-Nordwand<br>Fortführung Kellersanierung / Innenausbau Altan<br>Erneuerung EMA<br>Erweiterung Wasser-/Abwasserinstallation; Einbau<br>Schlammfangbecken<br>Handläufe Zugänge Davidspforte, Hofstube |
+|  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 20,0 |  | 0,0 | 0,0 | 0,0 |  |
+|  | 10,0 |  | 0,0 | 0,0 | 0,0 |  |
+| 25211-521102-01.0622<br>25211-521102-01.0722 |  | 0,0 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+| 25211-521102 gesamt | 80,0 | 30,0 | 0,0 | 0,0 | 0,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 88, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Burganlage Querfurt<br>25212-521100 | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE (Umbau neues Büro Amtshaus DG, Kasse u.a.<br>Baumaterial für Bautrupp, Dachreparatur, sonst. Reparaturen)<br>Prüfung der ortsfesten elektrischen Anlagen<br>Reparaturen nach Sachverständigen Prüfung technischer<br>Anlagen (nach Bauordnungsrecht (BauO LSA))<br>Sachverständigen Prüfung technischer Anlagen (nach<br>Bauordnungsrecht (BauO LSA))<br>Mängelbeseitigung nach Prüfung ortsfester elektr. Anlagen<br>Blitzschutzprüfung an verschiedenen Gebäuden<br>Wechsel Rauchmelder |
+|  | 7,2 | 0,5 | 0,3 | 0,0 | 7,2 |  |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 3,5 | 0,0 | 0,0 | 0,0 |  |
+|  | 6,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,6 | 0,0 | 0,0 | 1,9 | 0,0 |  |
+|  | 0,0 | 25,0 | 0,0 | 0,0 | 0,0 |  |
+| 25212-521100 gesamt | 43,8 | 69,0 | 30,3 | 31,9 | 37,2 |  |
+| 25212-521101 | 30,7 | 30,7 | 30,7 | 30,7 | 30,7 | Wartung baulicher Anlagen + Wartung Dächer |
+| Burganlage Querfurt<br>25212-521102<br>25212-521102-01.0323<br>25212-521102-01.0823<br>25212-521102.01.0923<br>25212-521102.01.1023<br>25212-521102.01.1423<br>25212-521102.01.1523<br>25212-521102.01.1623<br>25212-521102.01.1923<br>25212-521102.01.2023 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung historische westliche Burggartenmauern |
+|  | 0,0 | 0,0 | 100,0 | 395,0 | 0,0 | Planung und Sanierung Innenbereich und Dach Pariser Turm |
+|  | 60,0 | 0,0 | 0,0 | 0,0 | 0,0 | Baul. Anpassungen und Sicherungsmaßnahmen im Museum |
+|  | 42,0 | 45,0 | 45,0 | 0,0 | 0,0 | Schaffung 2. Burgtor am Südtor und Umsetzung des |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Konzepts zu Toren und Pforten |
+|  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | Kaffee Eselstall - Umsetzung in Investitionshaushalt |
+|  | 0,0 | 156,0 | 0,0 | 0,0 | 0,0 | Heizungserw. akt. Burgcafé und Rittersaal in Korn-/Rüsthaus |
+|  | 400,0 | 0,0 | 0,0 | 0,0 | 0,0 | Instandsetzung und Sanierung von Teilbereichen der |
+|  | 0,0 | 50,0 | 150,0 | 0,0 | 0,0 | nördlichen Zwingermauer |
+|  | 0,0 |  | 0,0 | 0,0 | 0,0 | Sicherung der eingestürzten Mauer im Bereich Brunnen |
+|  |  |  |  |  |  | HH-Vermerk: Ausschreibung Ausführung als Gesamt-<br>maßnahme in 2024 in Höhe von insgesamt 200,0 T€<br>Brandschutzkonzept Korn- und Rüsthaus mit anschl. baul.<br>Umsetzung |
+| 25212-521102.01.2323 |  | 55,4 |  |  |  | Sanierung Ausgabeküche Fürstenhaus |
+| 25212-521102 gesamt | 532,0 | 306,4 | 295,0 | 395,0 | 0,0 |  |
+| Bauernmuseum<br>25213-521100 | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | statisch-konstruktives Aufmaß/Bauzustandsanalyse Scheune |
+|  | 0,9 | 0,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 25213-521100 gesamt | 9,9 | 9,0 | 9,0 | 9,0 | 9,0 |  |
+| 25213-521101 | 0,6 | 0,6 | 0,6 | 0,6 | 0,6 | Wartung baulicher Anlagen (Zusatz Wartung Tor ELT) |
+| Summe 521100 | 85,7 | 97,5 | 58,3 | 59,9 | 78,2 | Allgemeine Werterhaltung |
+| Summe 521101 | 38,1 | 38,6 | 38,6 | 38,6 | 38,6 | Wartung baulicher Anlagen |
+| Summe 521102 | 612,0 | 336,4 | 295,0 | 395,0 | 0,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Kultureinrichtungen gesamt | 735,8 | 472,5 | 391,9 | 493,5 | 116,8 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 89, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| SK "Quer-Bunt" Querfurt<br>21611-521100 | 13,3 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
+|  | 0,0 | 1,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 11,8 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21611-521100 gesamt | 13,3 | 14,3 | 13,3 | 25,1 | 13,3 |  |
+| 21611-521101 | 8,0 | 10,5 | 10,5 | 10,5 | 10,5 | Wartung baulicher Anlagen (Preisanpassung) |
+| SK "A. Holst" Mücheln<br>21612-521100 | 16,4 | 16,4 | 16,4 | 16,4 | 16,4 | Allg. WE |
+|  | 0,0 | 21,0 | 21,0 | 0,0 | 0,0 | Erneuerung Badenbeläge Raum 301, 303, 304, 115 |
+|  | 0,0 | 60,0 | 0,0 | 0,0 | 0,0 | Erneuerung Außentüren |
+|  | 0,0 | 50,0 | 110,0 | 0,0 | 0,0 | Erstellung/Umsetzung Brandschutzkonzept |
+|  | 0,0 | 0,0 | 0,0 | 50,0 | 0,0 | Malerarbeiten Flure und Treppenhäuser |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Akustikdecken Klassenräume + Malerarbeiten |
+|  | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Chemiekabinett (Bauleistungen) |
+|  | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | Blitzschutzprüfung |
+| 21612-521100 gesamt | 41,4 | 147,4 | 157,4 | 66,7 | 16,4 |  |
+| 21612-521101 | 7,6 | 8,0 | 8,0 | 8,0 | 8,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21612-521102.0329 | 0,0 | 35,0 | 0,0 | 0,0 | 0,0 | Umbau Erste-Hilfe Raum |
+| SK "Saale-Elster-Aue"<br>Schkopau<br>21613-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE / Sicherheitsbeleuchtung, Lüftertausch |
+|  | 0,0 | 21,0 | 0,0 | 0,0 | 0,0 | Rauchmeldertausch |
+| 21613-521100 gesamt | 15,0 | 36,0 | 15,0 | 15,0 | 15,0 |  |
+| 21613-521101 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
+| SK "August Bebel" Leuna<br>21615-521100 | 15,4 | 15,4 | 15,4 | 15,4 | 15,4 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | WC Trennwände , Beschichtung Flure,Treppen |
+|  | 15,0 | 15,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Hebeanlage Essenausgabe-Fettabschneider |
+|  | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Malerarbeiten |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Außentür |
+|  | 5,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Heizungsmischer |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21615-521100 gesamt | 45,4 | 40,9 | 25,4 | 15,4 | 15,4 |  |
+| 21615-521101 | 5,1 | 5,8 | 5,8 | 5,8 | 5,8 | Wartung baulicher Anlagen (Preisanpassungen) |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 90, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| SK Unteres Geiseltal Braunsbedra<br>21616-521100 | 20,1 | 20,1 | 20,1 | 20,1 | 20,1 | Allg. WE<br>Blitzschutzprüfung<br>Malerarbeiten Fassade: 2021 Ost- u. Nordfassade /<br>2022 Westfassade / 2026 - 4 Innenhöfe und Südfassade<br>Austausch Türen zum Innenhof<br>Haupteingangstreppe Nord instandsetzen - Belag<br>Bodenbelag Biologie-Raum<br>Erstellung Brandschutzkonzept<br>Bodenbelag Sporthalle<br>Linierung Sportplatz und Tartanbahn, ca. 5 Jahre später<br>Erneuerung des Kunstoffbelags (ca. 60,0 T€)<br>Sanierung 2.Teil der Grundleitungen<br>Sanierung 2.Teil der Sanitärinstallation<br>Herstellung 2. Rettungsweg Aula<br>Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,6 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 100,0 | 130,0 |  |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 40,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 7,5 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 30,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 |  |
+|  | 12,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 3,5 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 |  |
+| 21616-521100 gesamt | 80,6 | 118,2 | 125,1 | 120,1 | 150,1 |  |
+| 21616-521101 | 4,7 | 7,9 | 7,9 | 7,9 | 7,9 | Wartung baulicher Anlagen |
+| 21616-521102.01.0133 | 0,0 | 70,0 | 730,0 | 0,0 | 0,0 | Dachsanierung ca. 25 Jahre alt - 800,0 T€ |
+| 21616-521102.01.0233 | 0,0 | 0,0 | 0,0 | 225,0 | 0,0 | neue RLT Aula |
+| 21616-521102.01.0333 | 0,0 | 0,0 | 0,0 | 248,8 | 0,0 | neue RLT Turnhalle |
+| 21616-521102.01.0433 | 0,0 | 160,0 | 0,0 | 0,0 | 0,0 | Herstellung 2. Rettungsweg Aula |
+| 21616-521102.01.0533 | 0,0 | 0,0 | 0,0 | 40,0 | 500,0 | Trinkwassersanierung (Planung 2026/Ausführung 2027) |
+| 21616-521102 gesamt | 0,0 | 230,0 | 730,0 | 513,8 | 500,0 |  |
+| SK "J. W. Goethe" Merseburg<br>21619-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE (Glasvordach) |
+|  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | Malerarbeiten Zeitvertrag in Fluren 1. und 4. OG und EG |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 13,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| Brauhaussporthalle | 6,5 | 6,5 | 6,5 | 6,5 | 6,5 | Allg. WE |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Dachsanierung / Aufbauten / Eindichtungen |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 | Reparatur Heizung |
+|  | 1,6 | 0,0 | 0,0 | 0,0 | 1,6 | Prüfung der ortsfesten elektrischen Anlage TH |
+| Unteraltenburg 12 | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutz |
+|  | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21619-521100 gesamt | 40,1 | 54,0 | 42,5 | 33,5 | 25,1 |  |
+| 21619-521101 | 13,0 | 15,0 | 15,0 | 15,0 | 15,0 | Wartung baul. Anlagen - Hauptgebäude (inkl. TH) |
+|  | 3,9 | 4,0 | 4,0 | 4,0 | 4,0 | Wartung baulicher Anlagen - Brauhausturnhalle |
+|  | 6,5 | 7,0 | 7,0 | 7,0 | 7,0 | Wartung baulicher Anlagen - Unteraltenburg |
+| 21619-521101 gesamt | 23,4 | 26,0 | 26,0 | 26,0 | 26,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 91, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+|  | 35,0 |  | 0,0 | 0,0 | 0,0 | Erweiterung Sanierungsmaßnahme UAB 12<br>Flachdachsanierung 220 T€ / Fentseraustausch 35T€<br>Sonnenschutz Südseite 50,0T€<br>Fassade Nord- und Westseite |
+|  | 50,0 |  | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 |  | 0,0 | 165,0 | 0,0 |  |
+| 21619-521102-01.0234 |  | 220,0 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+| 21619-521102 gesamt | 85,0 | 220,0 | 0,0 | 165,0 | 0,0 |  |
+| SK "Albrecht Dürer" Merseburg<br>21620-521100<br>(Mietobjekt) | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+|  | 70,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Leuchten in 16 Klassenräumen |
+|  | 40,0 | 0,0 | 0,0 | 0,0 | 0,0 | Außentüren (Sicherheit des Fluchtweges) |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Fußbodenerneuerung Flure und Klassenräume - verschoben |
+|  | 0,0 | 8,0 | 0,0 | 0,0 | 0,0 | Videosprechanlage Haupteingang |
+| 21620-521100 gesamt | 122,0 | 20,0 | 12,0 | 12,0 | 12,0 |  |
+| 21620-521101 | 3,8 | 3,8 | 3,8 | 3,8 | 3,8 | Wartung baulicher Anlagen (Preisanpassungen) |
+| SK "Prof. Otto Schmeil" Gröbers<br>21621-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 0,0 | 4,0 | 0,0 | 0,0 | 0,0 | Tausch Akku Si.-Beleuchtung |
+|  | 0,0 | 0,0 | 9,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,8 | 0,0 | 0,0 | 0,0 | 0,8 | Blitzschutzprüfung |
+| 21621-521100 gesamt | 15,8 | 19,0 | 24,0 | 15,0 | 15,8 |  |
+| 21621-521101 | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| SK "An der Doppelkapelle" Landsberg<br>21622-521100 | 12,9 | 12,9 | 12,9 | 12,9 | 12,9 | Allg. WE |
+|  | 0,0 | 6,0 | 0,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 5,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21622-521100 gesamt | 12,9 | 24,7 | 12,9 | 12,9 | 12,9 |  |
+| 21622-521101 | 20,5 | 20,5 | 20,5 | 20,5 | 20,5 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21622-521102.01.0337 | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umbau Klassenräume |
+| SK "An der Weinstraße" Höhnstedt<br>21624-521100<br>Sporthalle | 25,0 | 25,0 | 25,0 | 25,0 | 25,0 | Allg. WE |
+|  | 0,4 | 0,0 | 0,0 | 0,0 | 0,4 | Blitzschutzprüfung |
+|  | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 | Anbau zusätzlicher Außenraffstoreanlagen |
+|  | 0,0 | 0,0 | 8,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 21624-521100 gesamt | 90,4 | 40,0 | 48,0 | 40,0 | 40,4 |  |
+| 21624-521101 | 22,5 | 22,5 | 22,5 | 22,5 | 22,5 | Wartung baulicher Anlagen inkl. TH + Erhöhung Wartung<br>ab 2023 durch Sanierungen |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 92, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| SK "Am Petersberg" Wallwitz<br>21625-521100 | 20,6 | 20,6 | 20,6 | 20,6 | 20,6 | Allg. WE inklusive Turnhalle (5,0 T€) |
+|  | 20,0 | 20,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 6,0 | 0,0 | 0,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+| 21625-521100 gesamt | 46,6 | 40,6 | 20,6 | 21,1 | 20,6 |  |
+| 21625-521101 | 17,6 | 20,7 | 20,7 | 20,7 | 20,7 | Wartung baulicher Anlagen+Trennwandsystem, TH Gutenberg) |
+| 21625-521102.01.0240 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Trennwand Raum 302/303 |
+| 21625-521102.01.0340 | 50,0 |  | 0,0 | 0,0 | 0,0 | Umzug Lernwerkstatt |
+|  |  | 0,0 |  |  |  |  |
+| 21625-521102 gesamt | 50,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Gymnasium "J.G. Herder" Merseburg<br>21711-521100 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  | 35,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Leuchten 8 Klassenräume |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Entfernung Fensterfolien Fachtrakt |
+|  | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | Malerarbeiten / Fußboden |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 22,0 | 0,0 | 22,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21711-521100 gesamt | 91,2 | 24,7 | 61,2 | 24,2 | 24,2 |  |
+| 21711-521101 | 11,2 | 11,2 | 11,2 | 11,2 | 11,2 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Domgymnasium Merseburg<br>21712-521100 | 22,4 | 22,4 | 22,4 | 22,4 | 22,4 | Allg. WE<br>H1 - Malerarbeiten nach Brandschutzmaßnahme<br>H2 - Malerarbeiten nach Brandschutzmaßnahme |
+|  | 0,0 | 60,0 | 60,0 | 30,0 | 0,0 |  |
+|  | 0,0 | 40,0 | 40,0 | 20,0 | 0,0 |  |
+|  | 130,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 |  | 0,0 | 1,0 | 0,0 |  |
+|  | 0,0 |  | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 |  | 90,0 | 15,0 | 0,0 |  |
+|  |  |  |  |  |  | H2 - Sicherung, Instandsetzung Fassade (Nord, West) |
+|  |  | 0,0 |  |  |  | H1+2 - Blitzschutzprüfung |
+|  |  | 0,0 |  |  |  | H1+2 - Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 |  |  |  | H1 - Erneuerung Verdunklungsanlagen |
+| 21712-521100 gesamt | 152,4 | 122,4 | 212,4 | 88,4 | 22,4 |  |
+| 21712-521101 | 6,5 | 8,0 | 8,0 | 8,0 | 8,0 | H1 - Wartung baulicher Anlagen |
+|  | 3,0 | 3,5 | 3,5 | 3,5 | 3,5 | H2 - Wartung baulicher Anlagen |
+| 21712-521101 gesamt | 9,5 | 11,5 | 11,5 | 11,5 | 11,5 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21712-521102-01.0342 | 70,0 | 0,0 | 0,0 | 0,0 | 0,0 | H1 - Treppenanlage Nordseite |
+|  | 0,0 |  | 0,0 | 0,0 | 180,0 |  |
+|  | 0,0 |  | 250,0 | 0,0 | 0,0 |  |
+|  | 0,0 |  | 30,0 | 150,0 | 0,0 |  |
+| 21712-521102-01.0442 |  | 0,0 |  |  |  | H2 - Rekonstruktion bestehender Toilettentrakt im KG |
+| 21712-521102-01.0642 |  | 250,0 |  |  |  |  |
+|  |  |  |  |  |  | HH-Vermerk: Ausschreibung Ausführung als Gesamt-<br>maßnahme in 2024 in Höhe von insgesamt 500,0 T€<br>H2 - Sicherung, Instandsetzung Fassade (Nord, West) |
+| 21712-521102-01.0742 |  | 0,0 |  |  |  | H2 - Erneuerung Fenster und Tür straßenseitig |
+| 21712-521102 gesamt | 70,0 | 250,0 | 280,0 | 150,0 | 180,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 93, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Gymnasium Querfurt<br>21713-521100 | 27,9 | 27,9 | 27,9 | 27,9 | 27,9 |  |
+|  | 0,0 | 1,9 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 18,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 30,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 16,0 | 16,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | Allg. WE<br>H1+2 - Blitzschutzprüfung<br>H2 - Lüftung Kunst-/Werkraum Keller<br>H1+2 - Malerarbeiten Treppenhäuser<br>H1+2 - Prüfung der ortsfesten elektrischen Anlage |
+| 21713-521100 gesamt | 73,9 | 63,8 | 27,9 | 27,9 | 27,9 |  |
+| 21713-521101 | 6,8 | 8,0 | 8,0 | 8,0 | 8,0 | H1+2 - Wartung baulicher Anlagen (Preisanpassungen) |
+| 21713-521102-01.0443<br>21713-521102-01.0543 | 0,0 | 0,0 | 0,0 | 0,0 | 260,0 | H1 - Gestaltung und Erneuerung Schulhof, Gebäudezugänge,<br>Grundleitungen inkl. Abriss Flachbau<br>H2 - Toilettenanlagen Haus 2 und Erneuerung alte<br>Wasserleitungen - 300,0 T€<br>H2 - Erneuerung Flachdach (Bitumen) - 100,0 T€ |
+|  | 0,0 | 50,0 | 250,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 100,0 | 0,0 | 0,0 |  |
+| 21713-521102 gesamt | 0,0 | 50,0 | 350,0 | 0,0 | 260,0 |  |
+| Burg-Gymnasium Wettin<br>21714-521100 | 51,0 | 51,0 | 51,0 | 51,0 | 51,0 | Allg. WE<br>Prüfung der ortsfesten elektrischen Anlage OB<br>Prüfung der ortsfesten elektrischen Anlage MB<br>Prüfung der ortsfesten elektrischen Anlage UB<br>Prüfung der ortsfesten elektrischen Anlage Haus 5<br>Blitzschutzprüfung OB<br>Maler- und weitere Instandhaltungsarbeiten H5 nach Umbau<br>und Digitalpakt<br>Blitzschutzprüfung MB<br>Blitzschutzprüfung UB<br>Blitzschutzprüfung Baracke<br>Blitzschutzprüfung H5 |
+|  | 0,0 | 0,0 | 7,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 |  |
+|  | 6,5 | 0,0 | 0,0 | 0,0 | 6,5 |  |
+|  | 0,0 | 0,0 | 5,5 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 1,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 100,0 | 0,0 | 0,0 |  |
+|  | 0,5 | 0,0 | 0,0 | 0,0 | 0,5 |  |
+|  | 0,7 | 0,0 | 0,0 | 0,0 | 0,7 |  |
+|  | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 |  |
+| 21714-521100 gesamt | 58,7 | 51,0 | 169,4 | 52,0 | 58,7 |  |
+| 21714-521101 | 31,0 | 31,0 | 31,0 | 31,0 | 31,0 | Wartung baulicher Anlagen + Wartung Lüftung |
+| 21714-521102-01.0344 | 0,0 | 3,0 | 0,0 | 0,0 | 0,0 | LPH 9 - Umsetzung Brandschutzmaßnahmen;<br>FUR Physik, Chemie + Sanitäranlage Haus V<br>Bauabschnitt 2.0 - Inspektorwohnhaus Oberburg<br>Dach Oberburg inkl. 6 Gauben<br>H5 - Sanierung der Dachflächen |
+| 21714-521102-01.0544 | 0,0 | 0,0 | 0,0 | 103,5 | 0,0 |  |
+| 21714-521102-01.0844<br>21714-521102-01.1244 | 0,0 | 100,0 | 480,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 165,0 |  |
+| 21714-521102 gesamt | 0,0 | 103,0 | 480,0 | 103,5 | 165,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 94, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Gymnasium Landsberg<br>21715-521100 | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE |
+|  | 4,5 | 0,0 | 0,0 | 0,0 | 0,0 | Tausch Akku Si.-Beleuchtung |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung FB-Belag und Estrich im Chemieraum 010 |
+|  | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 12,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Reparatur Fenster |
+| 21715-521100 gesamt | 34,5 | 30,0 | 30,0 | 42,7 | 30,0 |  |
+| 21715-521101 | 16,0 | 16,0 | 16,0 | 16,0 | 16,0 | Wartung baulicher Anlagen (zus. Wartungen Mensa Küche |
+| 21715-521102-01.0245<br>21715-521102-01.0445 | 0,0 | 130,0 | 0,0 | 0,0 | 0,0 | Planung/Ausführung Schallschutz<br>(akust. Ertüchtigung Flure im 2. OG) |
+|  | 75,0 | 300,0 | 300,0 | 0,0 | 0,0 |  |
+|  |  |  | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  | HH-Vermerk: Ausschreibung Ausführung als Gesamt-<br>maßnahme in 2024 in Höhe von insgesamt 600,0 T€<br>Überpr. Leitungsnetz Wasser/Heizung |
+| 21715-521102-01.0545 |  | 300,0 |  |  |  | Errichtung Containeranlage für 6 Klassenräume |
+| 21715-521102 gesamt | 75,0 | 730,0 | 300,0 | 0,0 | 0,0 |  |
+| Gemeinschaftsschule<br>"J.G. Borlach" Bad Dürrenberg<br>21911-521100 | 10,6 | 10,6 | 10,6 | 10,6 | 10,6 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Wechsel Rauchmelder |
+|  | 0,0 | 0,0 | 2,4 | 0,0 | 0,0 | Inspektion RLT u. Tischtennisplatte |
+|  | 0,8 | 0,0 | 0,0 | 0,0 | 0,8 | Blitzschutzprüfung |
+|  | 13,5 | 13,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21911-521100 gesamt | 34,9 | 24,1 | 13,0 | 10,6 | 11,4 |  |
+| 21911-521101 | 26,3 | 26,3 | 26,3 | 26,3 | 26,3 | Wartung baul. Anlagen (Erhöhung durch Neubau 2. Gebäude) |
+| Gemeinschaftsschule<br>"Goethe-Schule Bad Lauchstädt"<br>21912-521100 | 20,8 | 20,8 | 20,8 | 20,8 | 20,8 | Allg. WE |
+|  | 0,0 | 0,0 | 0,4 | 0,0 | 0,0 | Blitzschutzprüfung (Haus 1 + 2 + TH) |
+|  | 0,0 | 0,0 | 21,0 | 0,0 | 0,0 | H1 - Malerarbeiten 8 Klassenräume |
+|  | 0,0 | 12,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 21912-521100 gesamt | 20,8 | 32,8 | 42,2 | 20,8 | 20,8 |  |
+| 21912-521101 | 8,5 | 8,5 | 8,5 | 8,5 | 8,5 | Wartung baulicher Anlagen |
+| 21912-521102.01.0447 | 0,0 | 0,0 | 60,0 | 250,0 | 0,0 | H1 - Planung und Sanierung Toiletten Schlossteil - 310, T€ |
+| Gemeinschaftsschule<br>"Bertolt Brecht" Zöschen<br>21913-521100 | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 16,0 | 16,0 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste E.Anlage |
+|  | 0,0 | 4,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage (TH) |
+|  | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | Malerarbeiten / Fußboden |
+|  | 0,0 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 0,0 | 0,0 | 0,0 | 50,0 | Sonnenschutz Aula/Musikraum - 50,0 T€ - verschoben |
+| 21913-521100 gesamt | 31,0 | 35,5 | 30,0 | 15,0 | 65,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 95, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 21913-521101 | 9,2 | 11,0 | 11,0 | 11,0 | 11,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21913-521102-01.0531 | 0,0 | 70,0 | 280,0 | 0,0 | 0,0 | HH-Vermerk: Ausschreibung Ausführung als Gesamt-<br>maßnahme in 2024 in Höhe von insgesamt 350,0 T€<br>Erneuerung Heizung Schulgebäude - 350,0 T€ |
+| Gemeinschaftsschule<br>"Würdetal" Teutschenthal<br>21914-521100 | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  | 0,0 | 9,0 | 0,0 | 0,0 | 0,0 | Melderaustausch Brandmeldeanlage (BMA) |
+|  | 0,4 | 0,0 | 0,0 | 10,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+| 21623-521100 gesamt | 20,4 | 29,0 | 20,0 | 30,5 | 20,0 |  |
+| 21914-521101 | 26,0 | 27,0 | 27,0 | 27,0 | 27,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 21914-521102.01.0338 | 0,0 | 0,0 | 25,0 | 0,0 | 0,0 | Erneuerung Basketballplatz |
+| 21914-521102.01.0438 | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Erneuerung alte Fenster in 8 Kl.-Räume |
+| 21623-521102 gesamt | 0,0 | 0,0 | 85,0 | 0,0 | 0,0 |  |
+| Schule am Südpark FS (L) Merseburg |  |  |  |  |  |  |
+| 22111-521100 | 13,7 | 13,7 | 13,7 | 13,7 | 13,7 | Allg. WE |
+|  | 0,0 | 0,0 | 0,0 | 20,0 | 0,0 | Malerarbeiten und Fußbodenerneuerung Klassenräume |
+|  | 0,0 | 3,0 | 0,0 | 0,0 | 0,0 | Aufarbeiten Handläufe |
+|  | 0,0 | 20,0 | 0,0 | 0,0 | 0,0 | Ertüchtigung Kellerdeckenbereiche |
+|  | 0,0 | 6,0 | 0,0 | 0,0 | 0,0 | auto. Spüleinrichtung gg. Legionellen |
+|  | 0,0 | 0,0 | 25,0 | 100,0 | 0,0 | Akustikdecken Klassenräume-Planung 2025/Ausführung 2026 |
+|  | 0,0 | 8,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anl./Bliltzschutzprüfung |
+| 22111-521100 gesamt | 13,7 | 51,2 | 38,7 | 133,7 | 13,7 |  |
+| 22111-521101 | 9,5 | 10,5 | 10,5 | 10,5 | 10,5 | Wartung baulicher Anlagen (Preisanpassungen) |
+| FS "Heinrich Kielhorn" Großkayna<br>22116-521100 | 12,6 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE |
+|  | 0,0 | 4,0 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  | 0,6 | 0,0 | 0,6 | 0,0 | 0,0 | TüV Personenaufzug (alle 2 Jahre) |
+|  | 0,0 | 20,0 | 0,0 | 0,0 | 0,0 | Beschichtung Fluchttreppe |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Reparatur Sonnenschutz |
+|  | 0,0 | 14,0 | 0,0 | 0,0 | 0,0 | Austausch Türen zur Fluchttreppe |
+|  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | Dachgrate sichern |
+|  | 0,0 | 50,0 | 0,0 | 0,0 | 0,0 | Erstellung Brandschutzkonzept |
+|  | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | Malerarbeiten Klassenräume |
+|  | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | Malerbeiten Flure / Treppenhaus |
+| 22116-521100 gesamt | 13,2 | 115,6 | 13,2 | 72,6 | 12,6 |  |
+| 22116-521101 | 9,2 | 9,2 | 9,2 | 9,2 | 9,2 | Wartung baulicher Anlagen |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 96, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Förderschule GB Merseburg/Mücheln<br>Merseburg (bisher 22116)<br>22118-521100<br>Mücheln<br>22118-521100<br>22118-521100 gesamt | 70,0 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE |
+|  | 0,8 | 0,0 | 0,0 | 4,0 | 0,8 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  | 0,0 | 12,0 | 0,0 | 0,0 | 0,0 | Malerarbeiten / Schimmelbeseitigung |
+|  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | Erneuerung 80m Zaun an Spielplatz |
+|  | 15,0 | 15,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+|  | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | Prüfung der ortsfesten elektrischen Anlage (jrl.) |
+|  | 0,0 | 5,0 | 0,0 | 0,0 | 0,0 | Dachreparaturen |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Fassadeninstandsetzung |
+|  | 0,0 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 92,8 | 67,0 | 34,6 | 48,6 | 35,4 |  |
+| 22118-521101 | 8,2 | 8,5 | 8,5 | 8,5 | 8,5 | Wartung baul. Anl. - G-MER (Preisanp.)<br>Wartung baul. Anlagen - Mücheln (Preisanpassung) +<br>Wartung Containeranlagen |
+|  | 17,5 |  | 19,0 | 19,0 | 19,0 |  |
+|  |  | 19,0 |  |  |  |  |
+| 22118-521101 gesamt | 25,7 | 27,5 | 27,5 | 27,5 | 27,5 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Mücheln | 0,0 |  | 0,0 | 0,0 | 18,0 | Rückbau Containeranlage 1 |
+| 22118-521102-01.0163 | 0,0 |  | 0,0 | 0,0 | 8,0 | Rückbau Containeranlage 2 |
+| 22118-521102-01.0363 | 0,0 |  | 0,0 | 0,0 | 0,0 | Errichtung Containeranlage 3 für 6 Klassenräume |
+|  |  | 0,0 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+|  |  | 300,0 |  |  |  |  |
+| 22118-521102 gesamt | 0,0 | 300,0 | 0,0 | 0,0 | 26,0 |  |
+| Regenbogenschule Landsberg<br>22117-521100 | 16,7 | 16,7 | 16,7 | 16,7 | 16,7 | Allg. WE inklusive Therapiebad (5,0 T€)<br>Wechsel Aktivkohle Ozonfilter<br>Akkutausch Si.-Beleuchtung<br>Orientierungssystem Raumtüren, Flure, Treppenräume +<br>Eingänge<br>Blitzschutzprüfung<br>Prüfung der ortsfesten elektrischen Anlage |
+|  | 15,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 50,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 5,5 | 0,0 |  |
+| 22117-521100 gesamt | 31,7 | 16,7 | 16,7 | 87,7 | 16,7 |  |
+| 22117-521101 | 15,0 | 18,2 | 18,2 | 18,2 | 18,2 | Wartung baulicher Anlagen (zus. Wartungen Mensa Küche +<br>Preisanpassungen) |
+| 22117-521102-01.0151<br>22117-521102-01.0251<br>22117-521102-01.0651<br>22117-521102-01.0751<br>22117-521102-01.0951 | 0,0 | 0,0 | 180,0 | 0,0 | 0,0 | Erneuerung Fußgängerrampe (Haupteingang)<br>Planung/Ausführung Schallschutz [akust. Ertüchtigung Räume<br>(85,0) und Flure (85,0) im OG]<br>Fliesenerneuerung Becken<br>Austausch/Sanierung Filteranlage Therapiebad<br>RTL Therapiebad |
+|  | 170,0 | 0,0 | 170,0 | 0,0 | 0,0 |  |
+|  | 20,0 | 20,0 | 100,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 200,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 271,8 | 0,0 |  |
+| 22117-521102 gesamt | 190,0 | 20,0 | 650,0 | 271,8 | 0,0 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 97, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| BBS II Landkreis Saalekreis Leuna<br>23111-521100 | 46,6 | 46,6 | 46,6 | 46,6 | 46,6 | Allg. WE, Fenster |
+|  | 0,5 | 0,5 | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung Altbau + Neubau |
+|  | 35,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Leuchten in Klassenräumen |
+|  | 28,0 | 0,0 | 38,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 40,0 | 0,0 | 0,0 | 0,0 | Erneuerung Alarmierungsanlage zur Absicherung Amokfall |
+| BBS "Carl Wentzel" Halle<br>23111-521100 | 12,3 | 12,3 | 12,3 | 12,3 | 12,3 | Allg. WE |
+|  | 0,0 | 14,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,0 | 0,0 | 1,2 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 40,0 | 0,0 | 0,0 | Malerarbeiten Klassenräume / Flure |
+|  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 | Erneuerung Blindfenster |
+|  | 0,0 | 0,0 | 40,0 | 0,0 | 0,0 | Erneuerung Fußboden Klassenräume |
+| 23111-521100 gesamt | 122,4 | 143,9 | 178,1 | 58,9 | 59,4 |  |
+| BBS Wartungen | 19,5 | 21,5 | 21,5 | 21,5 | 21,5 | Wartung baulicher Anlagen BBS Leuna (Preisanpassung) |
+|  | 16,1 |  | 16,5 | 16,5 | 16,5 | Wartung baulicher Anlagen BBS Halle (Preisanpassung) |
+| 23111-521101 |  | 16,5 |  |  |  |  |
+| 23111-521101 gesamt | 35,6 | 38,0 | 38,0 | 38,0 | 38,0 |  |
+| BBS Leuna | 0,0 |  | 0,0 | 425,0 | 400,0 | Sanierung Klassenräume Altbau inkl. Fenster |
+|  | 0,0 |  | 22,0 | 0,0 | 0,0 | RZ Bauteil 4 - Erneuerung Wandanschluss Dach |
+|  | 0,0 |  | 0,0 | 0,0 | 90,0 | Fassadensanierung - 390,0 T€ (2027/2028) |
+| 23111-521102-01.0152<br>23111-521102-01.0452<br>23111-521102-01.0252 |  | 0,0 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+| 23111-521102 gesamt | 0,0 | 0,0 | 22,0 | 425,0 | 490,0 |  |
+| Zentrale schulbezogene Leistungen<br>24321-521100 | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. WE Amt für Bildung und Ausbildungsförderung Budget 4<br>Reparaturen in Schulen nach Sachverständigen Prüfung<br>technischer Anlagen (nach Bauordnungsrecht (BauO LSA))<br>LED-Umstellung Schulen<br>Ausbau passive Netzwerkstruktur<br>Erweiterung GLT in Schulen<br>Sachverständigenprüfung technischer Anlagen<br>(nach Bauordnungsrecht (BauO LSA))<br>Erneuerung Einbruchmeldeanlagen in Schulen |
+|  | 0,0 | 30,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 50,0 | 50,0 | 50,0 | 50,0 |  |
+|  | 0,0 | 0,0 | 200,0 | 100,0 | 100,0 |  |
+|  | 0,0 | 0,0 | 60,0 | 30,0 | 30,0 |  |
+|  | 0,0 | 107,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 150,0 | 0,0 | 0,0 | 0,0 |  |
+| 24321-521100 gesamt | 50,0 | 387,0 | 360,0 | 230,0 | 230,0 |  |
+| 24321-521102-01.0000 | 400,0 | 0,0 | 0,0 | 0,0 | 0,0 | Errichtung Containeranlage für 6 Klassenräume |
+| Musikschule Merseburg | 4,0 |  | 4,0 | 4,0 | 4,0 | Allg. WE |
+|  | 4,0 |  | 0,0 | 0,0 | 4,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 0,5 |  | 0,0 | 0,0 | 0,5 | Blitzschutzprüfung |
+| 26311-521100 |  | 4,0 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+| 26311-521100 gesamt | 8,5 | 4,0 | 4,0 | 4,0 | 8,5 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 98, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| 26311-521101 | 0,5 | 1,5 | 1,5 | 1,5 | 1,5 | Wartung baulicher Anlagen (Preisnapassung) |
+| Musikschule Querfurt |  |  |  |  |  | Allg. WE<br>Rauchmelder<br>Erneuerung Schallschutztüren kleiner Saal + Tonstudio<br>Blitzschutzprüfung<br>Prüfung der ortsfesten elektrischen Anlage |
+| 26312-521100 | 10,5 | 10,5 | 10,5 | 10,5 | 10,5 |  |
+|  |  | 10,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 8,0 | 0,0 |  |
+|  | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 |  |
+|  | 6,0 | 0,0 | 0,0 | 0,0 | 6,0 |  |
+| 26312-521100 gesamt | 16,5 | 20,5 | 10,5 | 19,2 | 16,5 |  |
+| 26312-521101 | 9,5 | 10,0 | 10,0 | 10,0 | 10,0 | Wartung baulicher Anlagen + Aufzugsprüfung |
+| Schülerwohnheim Leuna<br>36711-521100 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  | 0,0 | 0,0 | 28,0 | 0,0 | 0,0 | Erneuerung von 17 Kellertüren |
+|  | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | Mauer zum Nachbargrundstück (Fa. RTR) putzen |
+|  | 0,0 | 0,0 | 0,0 | 3,5 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 36711-521100 gesamt | 10,0 | 10,0 | 38,0 | 28,5 | 10,0 |  |
+| 37611-521101 | 3,7 | 3,7 | 3,7 | 3,7 | 3,7 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Merseburger Rischmühlenhalle<br>42411-521100 | 18,0 | 18,0 | 18,0 | 18,0 | 18,0 | Allg. WE |
+|  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Nachrüstung Schiebeverriegelung der Tribüne |
+|  | 0,0 | 6,4 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42411-521100 gesamt | 28,0 | 24,4 | 18,0 | 18,0 | 18,0 |  |
+| 42411-521101 | 16,3 | 16,5 | 16,5 | 16,5 | 16,5 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 42411-521102-01.0456 | 0,0 | 100,0 | 0,0 | 0,0 | 0,0 | Erneuerung Steuerung Lüftungsanlage |
+| Mehrzweckhalle Querfurt | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
+| 42412-521100 | 0,0 | 3,5 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42412-521100 gesamt | 12,0 | 15,5 | 12,0 | 12,0 | 12,0 |  |
+| 42412-521101 | 4,7 | 4,7 | 4,7 | 4,7 | 4,7 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 42412-521102-01.0257 | 100,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Flachdach schadhafte Bitumenbahn (670 m²) |
+|  | 150,0 |  | 0,0 | 0,0 | 0,0 | Erneuerung Oberlichter Flachdach |
+| 42412-521102-01.0357 |  | 0,0 |  |  |  |  |
+| 42412-521102 gesamt | 250,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Turnhalle Dürerstraße Merseburg | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+| 42413-521100 | 4,0 | 0,0 | 0,0 | 0,0 | 4,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| 42413-521100 gesamt | 14,0 | 10,0 | 10,0 | 10,0 | 14,0 |  |
+| 42413-521101 | 4,0 | 4,0 | 4,0 | 4,0 | 4,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 99, Vorbericht)_
+
+
+| Produkt / Sachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Mehrzweckhalle Wettin<br>42414-521100 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE<br>voraussichtliche Ertüchtigung eines 2. Rettungsweges,<br>resultierend aus möglichen Ergebnissen des BS-Gutachtens,<br>welches im III. Quartal 2022 vorgelegt wird.<br>Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  | 50,0 | 240,0 | 0,0 | 0,0 | 0,0 |  |
+|  | 4,0 | 0,0 | 0,5 | 0,0 | 4,0 |  |
+| 42414-521100 gesamt | 78,2 | 264,2 | 24,7 | 24,2 | 28,2 |  |
+| 42414-521101 | 8,7 | 8,7 | 8,7 | 8,7 | 8,7 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 42414-521102-01.0159 | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Belagsarbeiten Kegelbahn |
+| Mehrzweckhalle Landsberg<br>42415-521100 | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 | Allg. WE |
+|  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | Schallschutzgutachten/Planung/Ausführung Schallschutz |
+|  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 | 0,0 | 0,0 | 3,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+| 42415-521100 gesamt | 40,0 | 20,0 | 20,0 | 23,5 | 20,0 |  |
+| 42415-521101 | 15,7 | 15,7 | 15,7 | 15,7 | 15,7 | Wartung baulicher Anlagen (Preisanpassungen) |
+| 42415-521102-01.560 | 0,0 | 0,0 | 0,0 | 0,0 | 25,0 | Instandsetzung Hartplatz |
+| Zweifeldsporthalle Bad Dürrenberg<br>42416-521100 | 18,0 | 18,0 | 18,0 | 18,0 | 18,0 | Allg. WE |
+|  | 0,0 |  | 0,0 | 0,0 | 0,0 | Wechsel Rauchmelder |
+|  | 0,0 |  | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  | 0,0 |  | 3,0 | 0,0 | 0,0 | Inspektion RWA, RLT u. BMA (alle 3 Jahre) |
+|  | 0,0 |  | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 10,0 |  | 0,0 | 0,0 | 0,0 | Hangbefestigung Sporthalle |
+|  |  | 0,0 |  |  |  |  |
+|  |  | 0,4 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+|  |  | 4,2 |  |  |  |  |
+|  |  | 0,0 |  |  |  |  |
+| 42416-521100 gesamt | 28,0 | 22,6 | 21,0 | 18,0 | 18,0 |  |
+| 42416-521101 | 16,0 | 16,0 | 16,0 | 16,0 | 16,0 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Summe 521100 | 1.600,3 | 2.141,0 | 1.901,8 | 1.477,8 | 1.130,4 | Allgemeine Werterhaltung |
+| Summe 521101 | 455,3 | 483,9 | 483,9 | 483,9 | 483,9 | Wartung baulicher Anlagen |
+| Summe 521102 | 1.150,0 | 2.108,0 | 3.297,0 | 1.879,1 | 1.646,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Ausgaben Schulen | 3.205,6 | 4.732,9 | 5.682,7 | 3.840,8 | 3.260,3 |  |
+| Summe 521100 | 2.161,0 | 2.769,7 | 2.291,7 | 1.813,3 | 1.510,4 | Allgemeine Werterhaltung |
+| Summe 521101 | 613,9 | 650,2 | 650,2 | 650,2 | 650,2 | Wartung baulicher Anlagen (Preisanpassungen) |
+| Summe 521102 | 2.012,0 | 3.286,4 | 4.455,0 | 2.674,1 | 2.046,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+| Werterhaltung gesamt | 4.786,9 | 6.706,3 | 7.396,9 | 5.137,6 | 4.206,6 |  |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 100, Vorbericht)_
+
+
+|  |  | 3-2027 - Tiefbau (in TEUR) |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Projekt<br>Konto | Objekt | Erläuterungen / Begründung | 2023 | 2024 | 2025 | 2026 | 2027 |
+| 02.<br>522100 | Kreisstraßen | Arbeiten im Rahmen der Verkehrssicherungspflicht<br>HH-Vermerk: Ausschreibung für Markierung und<br>Asphaltarbeiten erfolgt jahresübergreifend als<br>Rahmenvertrag im Gesamtumfang von 200,0 T€ | 234,0 | 230,0 | 200,0 | 200,0 | 190,0 |
+| 02.<br>522110 | Kreisstraßen | Straßenbegleitgrün zur Erhöhung der Verkehrssicherheit | 62,0 | 2,0 | 2,0 | 2,0 | 57,0 |
+| 02.0000<br>522100 | Unterhaltung unbewegl.<br>Vermögen | Leistungsvertrag Straßenmeisterei | 2.586,0 | 2.663,6 | 2.743,5 | 2.825,8 | 2.910,6 |
+| 02.0016<br>522100 | K 2119 | Wartung Pumpwerk | 0,6 | 0,7 | 0,7 | 0,7 | 0,7 |
+| 02.0018<br>522110 | K 2121 | Straßenbegleitgrün - Erhaltungspflege 2. BA Straßenbau | 0,0 | 5,0 | 5,5 | 0,0 | 0,0 |
+| 02.0023<br>522100 | K 2126 | Unterhaltung RW-Kanal Krosigk (RAP aus 2018) | 0,7 | 0,7 | 0,7 | 0,7 | 0,7 |
+| 02.0023<br>522110 | K 2126 | als 6. BA<br>Straßenbegleitgrün - Erhaltungspflege 2. BA Straßenbau | 0,0 | 1,5 | 1,5 | 0,0 | 0,0 |
+| 02.0027<br>522100 | K 2128 | Unterhaltung RW-Kanal Schochwitz 1. BA (RAP 2021) | 2,0 | 2,0 | 2,0 | 2,0 | 2,0 |
+| 02.0032<br>522110 | K 2133 | Straßenbegleitgrün<br>Entwicklungspflege Alleepflanzung 2022 | 0,0 | 2,5 | 3,5 | 0,0 | 0,0 |
+| 02.0036<br>522110 | K 2137 | Straßenbegleitgrün - Erhaltungspflege 2. BA Straßenbau | 0,0 | 3,0 | 3,5 | 0,0 | 0,0 |
+| 02.0045<br>522100 | K 2146 | Deckensanierung<br>2024 FS Röglitz-Großkugel,<br>2025 OL Beuditz | 0,0 | 600,0 | 700,0 | 0,0 | 0,0 |
+| 02.0047<br>522100 | K 2149 | Deckensanierung<br>2027: BW 020 bis Abzweig nach Höhnstedt | 0,0 | 0,0 | 0,0 | 0,0 | 240,0 |
+| 02.0050<br>522100 | K 2151 | Wartung FGÜ Hohenweiden | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 |
+| 02.0050<br>522110 | K 2151 | Bekämpfung Eichenprozessionsspinner | 0,0 | 2,0 | 2,0 | 2,0 | 2,0 |
+| 02.0060<br>522100 | K 2167 | Wartung FGÜ Roßbach | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 |
+
+- Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 101, Vorbericht)_
+
+
+| Projekt<br>Konto | Objekt | Erläuterungen / Begründung | 2023 | 2024 | 2025 | 2026 | 2027 |
+|---|---|---|---|---|---|---|---|
+| 02.0064<br>522100 | K 2174 | jährl. Wartung FGÜ Frankleben + Pumpwerk Spergau/<br>Deckensanierung<br>2025: Planung<br>2026: FS BU Werksbahn- B 91<br>zur Zeit ist die Umleitungsführung in der Klärungsphase | 18,0 | 5,5 | 45,5 | 1.505,0 | 5,5 |
+| 02.0066<br>522100 | K 2176 | Wartung FGÜs Leuna | 1,7 | 1,7 | 1,7 | 1,7 | 1,7 |
+| 02.0067<br>522100 | K 2177 | Hocheinbau<br>2027 Planung<br>2028 B 181 bis L 183 Hocheinbau | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 |
+| 02.0072<br>522110 | K 2182 | Entwicklungsspflege Goddula Straßenbau | 0,0 | 8,5 | 8,5 | 10,0 | 0,0 |
+| 02.0076<br>522100 | K 2266 | Deckensanierung<br>2027: OA Nemsdorf-Göhrendorf - L 172 | 0,0 | 0,0 | 0,0 | 0,0 | 750,0 |
+| 02.0077<br>522100 | K 2267 | Wartung FGÜ Obhausen | 2,4 | 2,4 | 2,4 | 2,4 | 2,4 |
+| 02.0079<br>522100 | K 2269 | Deckensanierung<br>2023 FS zwischen Farnstädt und Alberstedt sowie FS<br>Alberstedt - LK MSH<br>2024 Fertigstellung/ Restleistungen FS Alberstedt - LK MSH | 1.163,0 | 150,0 | 0,0 | 0,0 | 0,0 |
+| 02.0081<br>522100 | K 2271 | Unterhaltung RW-Kanal Gatterstädt<br>(RAP 2019) | 1,3 | 1,0 | 1,0 | 1,0 | 1,0 |
+| 02.0088<br>522100 | K 2680 | Wartung FGÜ Beuna | 0,7 | 0,7 | 0,7 | 0,7 | 0,7 |
+| 03.0021<br>522100 | K 2174 BW 005 über<br>Schienenweg OD<br>Frankleben | 2023-2024 - Sanierung BW - 2. BA | 20,0 | 540,0 | 0,0 | 0,0 | 0,0 |
+| 05.0002<br>522110 | K 2266 | Entwicklungspflege nach Radwegbau | 0,0 | 6,0 | 0,0 | 0,0 | 0,0 |
+| 13.0095<br>522100 | Touristische Wegweisung<br>Geiseltalsee | Jährl. Wartung Hinweisschilder | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 |
+|  |  | 5221 Summe | 4.113,4 | 4.249,8 | 3.745,7 | 4.575,0 | 4.225,3 |
+
+- Anlage 2 – Investitionsprogramm 2023 bis 2027 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte für investive Maßnahmen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 102, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Hochbaumaßnahmen |  |  |  |  |  |  |
+| VG Schloss<br>11171-Q096100-01.0501 | 0,0 |  | 0,0 | 0,0 | 0,0 | Umgestaltung Ostseite Freiflächen, Zuwegung und<br>Fahrradgarage inkl. E-Bike Anschluss |
+|  |  | 85,0 |  |  |  |  |
+| FTZ Blösien<br>11171-Q096100-01.0219 | 0,0 |  | 0,0 | 250,0 | 1.350,0 | Modernisierung und Anpassung FTZ<br>2026 - Planung - 250,0 T€<br>2027 -3. BA Neubau Halle B - 1.350,0 T€ |
+|  |  | 0,0 |  |  |  |  |
+| VG Fritz-Haber-Straße 7a<br>11171-Q096100-01.0227 | 0,0 |  | 0,0 | 0,0 | 70,0 | Herstellung Außenanlage<br>2024 - Errichtung abschließbarer Fahrradunterstand<br>2027 - Planung - 70,0 T€<br>2028 - Errichtung - 490,0 T€ |
+|  |  | 15,0 |  |  |  |  |
+| 11171-Q096100-01.0527 | 0,0 | 0,0 | 0,0 | 0,0 | 4,0 | Restleistung Akustik |
+| SK "August Bebel" Leuna<br>21615-Q096100-01.0132 | 0,0 |  | 0,0 | 0,0 | 0,0 | Etablierung einer Gemeinschaftsschule zur Entlastung<br>der ausgelasteten Schulen in Merseburg; Finanzierung im<br>Rahmen eines Förderprogramms geplant; Ausbau<br>Nebengebäude bei Umwandlung in Gemeinschaftsschule |
+|  |  | 0,0 |  |  |  |  |
+| SK "J. W. Goethe" Merseburg<br>21619-Q096100-01.0134 | 0,0 |  | 5,8 | 0,0 | 0,0 | Restleistungen LPH 9<br>- Ausbau Gebäude Unteraltenburg 12 |
+|  |  | 0,0 |  |  |  |  |
+| SK "Prof. Otto Schmeil" Gröbers<br>21621-Q096100-01.0136 | 0,0 |  | 0,0 | 0,0 | 0,0 | Gestaltung Außenanlagen ab 2028 - 600,0 T€ |
+|  |  | 0,0 |  |  |  |  |
+| SK "An der Weinstraße" Höhnstedt<br>21624-Q096100-01.0162 - TH |  |  |  |  |  | Restleistungen LPH 9 - Sanierung TH |
+|  | 0,0 | 0,0 | 3,0 | 0,0 | 0,0 |  |
+| 21624-Q096100-01.0139 | 1.135,0 | 150,0 | 0,0 | 0,0 | 0,0 | Komplexsan. Schulgebäude, Außenanlage und FUR |
+| 21624-Q234100-01.0139 | 451,8 | 0,0 | 0,0 | 0,0 | 0,0 | FM nach RL Schulinfrastruktur (4.672,8 T€) |
+| Zuschuss | 683,2 | 150,0 | 0,0 | 0,0 | 0,0 |  |
+| SK "Am Petersberg" Wallwitz<br>21625-Q096100-01.0540 | 0,0 | VE 1.800,0 |  | 0,0 |  | Neubau 1-Feld Sporthalle |
+|  |  | 400,0 | 1.800,0 |  | 0,0 |  |
+| Burg-Gymnasium Wettin | 2.000,0 | VE 600,0 | 0,0 | 0,0 |  | 2015 - 2024<br>Ausbau Burg-Gymnasium Wettin 1. BA Mittelburg<br>Fortführung Bauantrag Unter- /Mittelburg |
+| 21714-Q096100-01.0144 | 10,0 |  | 0,0 | 0,0 |  |  |
+|  |  | 900,0 |  |  | 0,0 |  |
+|  |  | 31,0 |  |  | 0,0 |  |
+| 21714-Q096100-01.0944 | 50,0 | 550,0 | 600,0 | 0,0 | 0,0 | technische Ertüchtigung und Brandschutzmaßnahmen<br>Kunsttrakt |
+| 21714-Q096100-01.1044 | 500,0 | 0,0 | 0,0 | 0,0 | 0,0 | Unterburg 1. BA Umbau 5 Klassenräume |
+
+- Anlage 2 – Investitionsprogramm 2023 bis 2027 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte für investive Maßnahmen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 103, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Gymnasium Landsberg<br>21715-Q096100-01.0645 | 0,0 | VE 10.000,0 |  | 5.000,0 |  | Kapazitätserweiterung Klassenräume (massivbauweise) |
+|  |  | 500,0 | 5.000,0 |  | 0,0 |  |
+| GmS "Borlach" Bad Dürrenberg<br>21911.Q096100-01.0246 | 150,0 | 0,0 | 0,0 | 0,0 |  | Neubau / Errichtung 8 Klassenzimmer und<br>Sanitäranlage in Massivbauweise |
+|  |  |  |  |  | 0,0 |  |
+| 21911.Q096100-01.0046 | 3,8 | 0,0 | 0,0 | 0,0 | 0,0 | LPH 9 - Umbau/Sanierung Gemeinschaftsschule |
+| GmS "Bertolt Brecht" Zöschen | 0,0 |  | 0,0 | 0,0 |  | 3. BA - Trockenlegung Kellergeschoss,<br>Maßnahme verschoben in 2027/2028 - 713,5 T€ |
+| 21913-Q096100-01.0131 |  | 0,0 |  |  | 45,0 |  |
+| 21913-Q096100-01.0231 | 0,0 | 0,0 | 0,0 | 0,0 | 470,5 | 4. BA - Freianlagen / Parkplätze, Maßnahme verschoben in<br>2027/2028 - 558,0 T€ |
+| 21913-Q096100-01.0331 | 284,5 | 290,0 | 0,0 | 0,0 | 0,0 | 2. BA - Außensportanlage - 1.077,0 T€ |
+| 21913-Q096100-01.0631 | 240,0 | 0,0 | 0,0 | 0,0 | 0,0 | 1. BA - Schulbushaltestelle - 540,0 T€ |
+| 21913-Q234100-01.0631 | 132,0 | 0,0 | 0,0 | 0,0 | 0,0 | 80 %ige Förderung ÖPNV gesamt 432,0 T€ |
+| Zuschuss | 108,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| GmS "Würdetal" Teutschenthal<br>21914.Q096100.01.0238 | 0,0 |  | 130,0 | 0,0 |  | Erweiterung Lehrküche - Abluft |
+|  |  | 0,0 |  |  | 0,0 |  |
+| Schule am Südpark FS (L) Merseburg<br>22111-Q096100-01.0248 |  | VE 800,0 |  |  |  |  |
+|  | 0,0 | 0,0 | 0,0 | 1,0 | 0,0 | Honorar LPH 9 - Ausbau Hausmeisterwohnung |
+| 22111-Q096100-01.0448 | 0,0 | 400,0 | 800,0 | 3.500,0 | 2.500,0 | Erweiterungsbau gem. Nutzeranforderung + Abriss /<br>Übergangslösung Container |
+| FS "Heinrich Kielhorn" Großkayna<br>22116-Q096100-01.0450 |  |  |  |  |  |  |
+|  |  | 0,0 | 0,0 | 50,0 | 150,0 | Planung und Realisierung Personenaufzug |
+| FS GB Merseburg<br>22118-Q096100-01.0263 |  | VE 2.400,0 | (VE 1.200,0) | (VE 1.200,0) |  | Planung/Ersatzneubau einschl. Abriss AST Merseburg |
+|  | 0,0 | 0,0 | 1.400,0 | 1.500,0 | 2.000,0 | + Übergangslösung Container |
+| 22118-Q096100-01.0463 | 0,0 | 0,0 | 0,0 | 0,0 | 400,0 | Neubau 1-Feld Sporthalle |
+| Zentrale schulbezogene Leistungen<br>24321-Q096100.06.0049 |  |  |  |  |  |  |
+|  | 0,0 | 70,0 | 0,0 | 0,0 | 0,0 | Klimatisierung Technikräume in Schulen, Folgemaßnahme<br>DigitalPakt |
+|  | 0,0 | 15,0 | 0,0 | 0,0 | 0,0 | Folierung von Fenstern der Serverräume in Schulen,<br>Folgemaßnahmen infolge Digitalpakt, Sichtschutz der<br>Serverräume in den Erdgeschossen |
+|  | 2.360,0 | 3.157,1 | 0,0 | 0,0 | 0,0 | Umsetzung Digitalpakt Schulen |
+| Zuweisungen des Landes<br>24321-Q234100-06.0049 | 1.341,0 | 1.311,3 | 0,0 | 0,0 | 0,0 | 90% der förderfähigen Gesamtausgaben |
+| Zuschuss | 1.019,0 | 1.845,8 | 0,0 | 0,0 | 0,0 |  |
+| Burg Querfurt<br>25212-Q096100-01.1423 |  |  |  |  |  |  |
+|  | 0,0 | 449,0 | 0,0 | 0,0 | 0,0 | Kaffee Eselstall - Planung 2022/Ausführung 2024 |
+| Burg Querfurt<br>25212-Q096100-01.2623 |  |  |  |  |  | Sanierung Gebäude inkl. Heizungserneuerung |
+|  | 0,0 | 0,0 | 120,0 | 1.080,0 | 0,0 | Fürstenhaus |
+
+- Anlage 2 – Investitionsprogramm 2023 bis 2027 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte für investive Maßnahmen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 104, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Städtebaulicher Denkmalschutz<br>25212-Q096104-01.0123 |  |  |  |  |  | Sanierung Wege und Plätze 2. BA |
+|  | 167,1 | 460,5 | 0,0 | 0,0 | 0,0 | incl. Ver-/Entsorgungsleitungen |
+| Zuweisungen an Stadt Querfurt<br>25212-Q231201-01.0123 | 28,4 | 78,3 | 0,0 | 0,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| Zuweisungen von Stadt Querfurt<br>25212-Q234200-01.0123 | 142,0 | 391,4 | 0,0 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| Zuschuss | 53,5 | 147,4 | 0,0 | 0,0 | 0,0 |  |
+| Städtebaulicher Denkmalschutz<br>25212-Q096104-01.1123 | VE 156,0 |  |  |  |  |  |
+|  | 678,2 | 0,0 | 0,0 | 556,0 | 0,0 | Planung und Sanierung Brücke Westtoranlage |
+| Zuweisungen an Stadt Querfurt<br>25212-Q231201-01.1123 | 115,3 | 0,0 | 0,0 | 94,5 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| Zuweisungen von Stadt Querfurt<br>25212-Q234200-01.1123 | 576,5 | 0,0 | 0,0 | 472,6 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| Zuschuss | 217,0 | 0,0 | 0,0 | 177,9 | 0,0 |  |
+| Städtebaulicher Denkmalschutz<br>25212-Q096104-01.1623 |  |  |  |  |  | Instandsetzung und Sanierung von Teilbereichen |
+|  | 156,0 | 0,0 | 0,0 | 0,0 | 0,0 | der nördlichen Zwingermauer |
+| Zuweisungen an Stadt Querfurt<br>25212-Q231201-01.1623 | 26,5 | 0,0 | 0,0 | 0,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| Zuweisungen von Stadt Querfurt<br>25212-Q234200-01.1623 | 132,6 | 0,0 | 0,0 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| Zuschuss | 49,9 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Städtebaulicher Denkmalschutz<br>25212-Q096104-01.1723 |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 0,0 | 415,1 | 415,1 | Sicherung Westtoranlage Gebäudehülle |
+| Zuweisungen an Stadt Querfurt<br>25212-Q231201-01.1723 | 0,0 | 0,0 | 0,0 | 70,6 | 70,6 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| Zuweisungen von Stadt Querfurt<br>25212-Q234200-01.1723 | 0,0 | 0,0 | 0,0 | 352,8 | 352,8 | 85% der förderfähigen Gesamtausgaben |
+| Zuschuss | 0,0 | 0,0 | 0,0 | 132,9 | 132,9 |  |
+| Städtebaulicher Denkmalschutz<br>25212-Q096104-01.1823 |  |  |  |  |  | Planung und Dachsanierung Scheune |
+|  | 0,0 | 0,0 | 45,0 | 308,0 | 0,0 | Bauernmuseum |
+| Zuweisungen an Stadt Querfurt<br>25212-Q231201-01.1823 | 0,0 | 0,0 | 7,7 | 52,4 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| Zuweisungen von Stadt Querfurt<br>25212-Q234200-01.1823 | 0,0 | 0,0 | 38,3 | 261,8 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| Zuschuss | 0,0 | 0,0 | 14,4 | 98,6 | 0,0 |  |
+| Städtebaulicher Denkmalschutz<br>25212-Q096104-01.2523 |  |  |  |  |  |  |
+|  | 0,0 | 0,0 | 280,0 | 0,0 | 0,0 | Sanierung Eckpfeiler Westtoranlage |
+| Zuweisungen an Stadt Querfurt<br>25212-Q231201-01.2523 | 0,0 | 0,0 | 47,6 | 0,0 | 0,0 | 20 % Eigenanteil Städtebaulicher Denkmalschutz |
+| Zuweisungen von Stadt Querfurt<br>25212-Q234200-01.2523 | 0,0 | 0,0 | 238,0 | 0,0 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+
+- Anlage 2 – Investitionsprogramm 2023 bis 2027 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte für investive Maßnahmen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 105, Vorbericht)_
+
+
+| Objekt / Produktsachkonto | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|
+| Zuschuss | 0,0 | 0,0 | 89,6 | 0,0 | 0,0 |  |
+| Schülerwohnheim Leuna |  |  |  |  |  |  |
+| 36711-Q096100-01.0454 | 150,0 | 0,0 | 0,0 | 0,0 | 0,0 | Bodenbelag |
+| 36711-Q096100-01.0654 | 0,0 | 300,0 | 0,0 | 0,0 | 0,0 | Strangsanierung Bäder Rohre aus Friatherm |
+| Merseburger Rischmühlenhalle<br>42411-Q096100-01.0356 | 60,0 | VE 624,0 |  | 0,0 | 0,0 | Erneuerung Trinkwassernetz |
+|  |  | 416,0 | 624,0 |  |  |  |
+| Zuweisungen vom Land<br>42411-Q234100-01.0356 | 30,0 | 208,0 | 312,0 | 0,0 | 0,0 | Anteil Sportstättenförderung 50% |
+| Zuschuss | 30,0 | 208,0 | 312,0 | 0,0 | 0,0 |  |
+| Mehrzweckhalle Wettin<br>42414-Q096100-01.0359 | 0,0 |  | 0,0 | 0,0 | 831,0 | Neue RLT und Aufbesserung RLT Sozialtrakt<br>ab 2027 |
+|  |  | 0,0 |  |  |  |  |
+| Zuweisungen vom Land<br>42414-Q234100-01.0359 | 0,0 | 0,0 | 0,0 | 0,0 | 415,5 | Anteil Sportstättenförderung 50% |
+| Zuschuss | 0,0 | 0,0 | 0,0 | 0,0 | 415,5 |  |
+| Mehrzweckhalle Landsberg<br>42415-Q096100-01.0260 | 30,0 |  | 0,0 | 0,0 | 0,0 | Erneuerung Hallenbeleuchtung |
+|  |  | 80,0 |  |  |  |  |
+| 42415-Q096100-01.0360 | 0,0 | 0,0 | 0,0 | 40,0 | 160,0 | Erneuerung Sporthallenboden |
+| 42415-Q096100-01.0460 | 0,0 | 0,0 | 0,0 | 0,0 | 359,5 | Lüftung Sporthalle, Anpassung RLT ab 2027 |
+| Zuweisungen vom Land<br>42415-Q234100-01.0260/360/460 | 15,0 | 40,0 | 0,0 | 20,0 | 259,8 | Anteil Sportstättenförderung 50% |
+| Zuschuss | 15,0 | 40,0 | 0,0 | 20,0 | 259,7 |  |
+| Gesamtausgaben Hochbau | 8.144,8 | 8.346,9 | 10.863,1 | 12.917,6 | 8.825,7 |  |
+| Gesamteinnahmen Hochbau | 2.820,9 | 1.950,7 | 588,3 | 1.107,2 | 1.028,1 |  |
+| Zuschuss Hochbau | 5.323,9 | 6.396,2 | 10.274,8 | 11.810,4 | 7.797,6 |  |
+|  | VE 16.224,0 |  |  |  |  |  |
+
+- Anlage 2 – Investitionsprogramm 2023 bis 2027 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte für investive Maßnahmen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 106, Vorbericht)_
+
+
+| Produkt/SK | Projekt | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|---|
+| 54211.041100 | Grund und Boden des Infrastrukturvermögens | 25,0 | 32,0 | 32,0 | 17,0 | 41,0 | Grunderwerb |
+| 54211.096200 | K 2121 - L 144 - Löbejün - L 135 |  |  |  |  |  |  |
+| 02.0018 |  | 950,0 | 750,0 | 0,0 | 0,0 | 0,0 | FS ab OD in Richtung A 14 inkl. Radweg |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 950,0 | 750,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200 | K 2126 - L 145 - Kaltenmark - Krosigk - L 147<br>Merbitz |  |  |  |  | 0,0 | 5. BA - FS Neue Häuser - Zufahrt Kompostieranlage |
+| 02.0023 |  | 85,0 | 2.100,0 | 0,0 | 0,0 |  |  |
+| 54211.096200<br>02.0036 | K 2137 -L 143 Landsberg - Gütz - B 100 - Wölls -<br>Petersdorf - Spickendorf |  |  |  | 0,0 | 0,0 |  |
+|  |  | 0,0 | 0,0 | 0,0 |  |  |  |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 350,0 | 0,0 | 0,0 | 0,0 | 0,0 | MW-Kanal Gütz, BM des WAZV Saalkreis |
+| 54211.096200<br>02.0041 | K 2142 - K 2142 - K 2140 Sietzsch OT Lohnsdorf -<br>Emsdorf - Bageritz - L165 - LK-Grenze Land<br>Sachsen | 55,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2021-2023 Ersatzneubau DL bei Bageritz |
+| 54211.096200<br>02.0043 | K 2144 - L 168 Gröbers OT Osmünde - Naundorf -<br>Dölbau - LK-Grenze Stadt Halle |  |  |  |  | 0,0 | 2022-2024: 2. BA OD Naundorf |
+|  |  | 650,0 | 900,0 | 0,0 | 0,0 |  |  |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 225,0 | 0,0 | 0,0 | RW-Kanal Kabelsketal i. V. m. Ausbau |
+| 02.0043 | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 650,0 | 900,0 | 225,0 | 0,0 | 0,0 |  |
+| 54211.014100 | K 2163 - Immaterielles Vermögen |  | VE: 700,0 |  |  |  | RW-Kanal Stadt Mücheln R.-Breitscheid-Str. |
+| 02.0057 |  | 0,0 | 0,0 | 700,0 | 0,0 | 0,0 | von Freyburger Str. bis Echo (Bau 2024) |
+| 54211.096200 | K 2174 - L 182 Spergau - B91 - über BAB38 - L181<br>+ L178 Frankleben - Blösien - Geusa |  |  |  |  |  | Errichtung einer FGÜ lt. Verkehrsrechtlicher Anordnung<br>von 2021 |
+| 02.0064 |  | 0,0 | 100,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200 | K 2268 - LK-Grenze MSH - L176 Schraplau |  |  |  |  | 0,0 | Planung und Ausbau OD Schraplau nNK |
+| 02.0078 |  |  |  |  |  | 0,0 |  |
+|  |  | 0,0 | 0,0 | 0,0 | 0,0 |  | 4535/008/0,418-0,710 i.V.m. der Stützmauer |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 300,0 | 0,0 | 0,0 |  | RW-Kanal i.V.m. Ausbau OD Schraplau (TAWL) |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 0,0 | 300,0 | 0,0 | 0,0 | 0,0 |  |
+| 54211.096200<br>02.0079 | K 2269 - B180(OD Farnstädt)- Alberstedt - LK-<br>Grenze MSH (Richtung Röblingen am See) |  | VE: 1.893,0 |  |  |  |  |
+|  |  | 84,0 | 1.881,0 | 1.893,0 | 0,0 | 0,0 | OD Alberstedt |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 0,0 | 892,0 | 0,0 | RW-Kanal i.V.m. Ausbau OD Alberstedt |
+|  | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 618,0 | 591,0 | 0,0 | 0,0 |  |
+|  | Zuschuss | 84,0 | 1.263,0 | 1.302,0 | 892,0 | 0,0 |  |
+
+- Anlage 2 – Investitionsprogramm 2023 bis 2027 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte für investive Maßnahmen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 107, Vorbericht)_
+
+
+| Produkt/SK | Projekt | 2023 | 2024 | 2025 | 2026 | 2027 | Maßnahmen |
+|---|---|---|---|---|---|---|---|
+| 54211.096200<br>02.0081 | K 2271 - OD Schmon - Leimbach - Lodersleben -<br>Gatterstädt - B180 | 0,0 | 0,0 | 0 | 1.000,0 | 0 | Grundhafter Ausbau der K 2271 |
+| 014100 | Immaterielles Vermögen RW-Einleitung | 0,0 | 0,0 | 210,0 | 0,0 |  | RW-Kanal Gatterstädt, BM Abwasserbetrieb QFT<br>Bau verschoben auf 2024, Zahlung in 2025 |
+| 54211.096200<br>03.0025 | K 2268 050 - Stützmauer Schraplau |  |  |  | 0,0 | 0,0 | 2020-2023: Bau einer Stützmauer |
+|  |  | 70,0 | 0,0 | 0,0 |  |  |  |
+| 54211.096200<br>03.0030 | K 2177 BW 010 - Brücke über die Luppe bei<br>Luppenau/Tragarth |  | VE: 865,0 |  | 0,0 | 0,0 |  |
+|  |  | 67,0 | 30,0 | 865,0 |  |  | Planung/ Ersatzneubau (Beseitigung Engstelle) |
+| 54211.096200<br>03.0031 | K 2178 BW 010 - Brücke über den Auegraben<br>Dölkau |  |  |  | 0,0 | 0,0 |  |
+|  |  | 740,0 | 40,0 | 0,0 |  |  | Planung/ Ersatzneubau |
+| 54211.096200<br>03.0047 | K 2160 010 - Brücke Schwarzeiche Oberwünsch |  | VE: 130,0 | (VE: 25,0) | (VE: 70,0) | (VE: 35,0) |  |
+|  |  | 0,0 | 95,0 | 25,0 | 70,0 | 971,0 | Planung/ Ersatzneubau |
+| 54211.096200<br>03.0057 | K 2127 020 - Abwassergraben Zaschwitz |  |  |  | 0,0 | 0,0 |  |
+|  |  | 45,0 | 405,0 | 0,0 |  |  | Planung/ Ersatzneubau |
+| 54211.096200<br>03.0059 | K 2130 010 - Salzke Zappendorf |  |  |  | 0,0 | 0,0 |  |
+|  |  | 65,0 | 1.480,0 | 0,0 |  |  | Planung/ Ersatzeubau |
+| 54211.096200<br>03.0063 | K 2135 030 - Bach Schwerz | 0,0 | 0,0 | 40,0 | 30,0 | 50,0 |  |
+|  |  |  |  |  |  |  | Planung/ Ersatzneubau |
+| 54211.096200<br>03.0064 | K 2135 040 - Flutgraben Schwerz | 0,0 | 0,0 | 40,0 | 30,0 | 50,0 |  |
+|  |  |  |  |  |  |  | Planung/ Ersatzneubau |
+| 54211.096200<br>03.0065 | K 2139 010 - Bach bei Kleinkugel |  |  |  | 745,0 | 0,0 |  |
+|  |  | 30,0 | 20,0 | 30,0 |  |  | Planung/ Ersatzneubau |
+| 54211.096200<br>05.0006 | K 2151 Radweg Hohenweiden - Röpzig | 0,0 | 0,0 | 400,0 | 0,0 | 0,0 |  |
+|  |  |  |  |  |  |  | Planung/ Ersatzneubau |
+| 54211.096201<br>04.0025 | Kreuzungsvereinbarung LSBB |  |  |  | 0,0 | 0,0 | V/75/2021 |
+|  |  | 0,0 | 130,0 | 0,0 |  |  | L 176 / K 2268 Havarie bei Schafsee |
+|  | Grund und Boden des Infrastrukturvermögens | 25,0 | 32,0 | 32,0 | 17,0 | 41,0 |  |
+|  | Anlagen im Bau - Tiefbaumaßnahmen | 2.841,0 | 7.931,0 | 3.293,0 | 1.875,0 | 1.071,0 |  |
+|  | Immaterielles Vermögen | 350,0 | 300,0 | 1.135,0 | 892,0 | 0,0 |  |
+|  | Zuwendungen vom Land | 0,0 | 2.409,4 | 2.409,4 | 2.409,4 | 0,0 |  |
+|  | Anteil Gemeinden/Gemeindeverbänden | 0,0 | 618,0 | 591,0 | 0,0 | 0,0 |  |
+|  | Zuschuss Tiefbau gesamt | 3.216,0 | 5.235,6 | 1.459,6 | 374,6 | 1.112,0 |  |
+|  | VE |  | 3.588,0 |  |  |  |  |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 108, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sachkonto | Plan 2023 | Plan 2024 | Finanzplan 2025 | Finanzplan 2026 | Finanzplan 2027 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Verwaltungssteuerung, Kreistag | 11111 | 082100 | 0 | 44.700 | 0 | 0 | 0 | iPads für Kreistagsmitglieder |
+| Informationsverarbeitung | 11161 | 012100 | 100.000 | 100.000 | 100.000 | 100.000 | 100.000 | IT-Arbeitsplatzausstattung Software/Lizenzen (mehr als 150 € netto) |
+|  |  | 082107 | 20.000 | 20.000 | 20.000 | 20.000 | 20.000 | IT-Arbeitsplatzausstattung Hardware (mehr als 1.000 € netto) |
+|  |  | 082207 | 100.000 | 100.000 | 100.000 | 100.000 | 100.000 | IT-Arbeitsplatzausstattung Hardware (mehr als 150 bis 1.000 € netto) |
+|  |  | 082110-13.0102 | 380.000 | 580.000 | 780.000 | 780.000 | 380.000 | Rechenzentrum - Aufrechterhaltung der zentralen Betriebsinfrastruktur 2024: Grafikkarten zur Stabilisierung der VM, LAN Ausstattung, Erweiterung Netzwerksicherheit, Monitoringsysteme, WLAN- und Messtechnik |
+| Organisation/Controlling | 11162 | 111400 | 5.000 | 0 | 0 | 0 | 0 | Kauf von Anteilsrechten KIDU |
+| Immobilienmanagement | 11171 | 071100 | 0 | 50.000 | 0 | 0 | 0 | 2024: Kauf 2 Fahrzeuge Jugendamt |
+|  |  | 073100 | 1.500 | 0 | 56.200 | 0 | 0 | 2025: Digitales Schließsystem Kloster 4 |
+|  |  | 082100 | 5.000 | 2.000 | 1.000 | 0 | 1.000 | 2024: Akku-Motorsäge für FTZ Blösien, Rasenmäher für Schlossbereich |
+|  |  | 082108 | 19.000 | 12.000 | 2.500 | 2.500 | 2.500 | 2024: Erneuerung Teeküche Geusaer Straße (2,5); Spüler und Edelstahltische Fürstenhaus (9,5) |
+|  |  | 082200 | 1.600 | 0 | 0 | 1.000 | 0 | Ausstattung Hausmeister |
+|  |  | 082208 | 70.000 | 97.000 | 97.000 | 97.000 | 97.000 | Möbel unter 1.000 € netto für gesamte Verwaltung |
+| Lebensmittelüberwachung | 12231 | 082200 | 400 | 1.200 | 600 | 600 | 600 | Eichfähiges Thermometer , in 2024 2 Stück für Azubis LMK |
+| Schlachttier- und Fleischuntersuchung | 12232 | 082200 | 0 | 700 | 0 | 0 | 0 | Beschaffung von Mikroskopen |
+| Tierseuchenbekämpfung/ Tierschutz | 12241 | 082100 | 7.000 | 0 | 0 | 0 | 0 | Rettungsplattform (als erforderliche Ergänzung zur Fahrzeug-Desinfektions-schleuse) & Einsatzstellenbeleuchtung für Tierseuchenausbruch |
+|  |  | 082200 | 500 | 0 | 0 | 0 | 0 | Dreibeinstativ f. Einsatzstellenbeleuchtung für Tierseuchenausbruch |
+| Aufenthalt von Ausländern | 12281 | 082200 | 0 | 2.000 | 2.000 | 800 | 12 | Übersetzungsgeräte (2x allg. Bereich, 10x Asyl) Kosten je Stück 400 EUR |
+| Brandschutz | 12621 | 234100 | 0 | -150.000 | -150.000 | 0 | 0 | 2024 und 2025: Fördermittel für GW Gefahrgut |
+|  |  | 071100 | 228.400 | 408.900 | 400.000 | 450.000 | 0 | 2024: Anzahlung GWG lt. Vertrag (400,0 T€), Rollcontainer und Ausstattung GW Transport (8,9 T€),VE für 2026 (450,0T€) 2025: Ersatzbeschaffung Gerätewagen Gefahrgut 2026: Beschaffung Gerätewagen Atemschutz/Strahlenschutz |
+|  |  | 073100 | 192.500 | 0 | 0 | 80.000 | 0 | 2026: Schlauchpflegeanlage |
+|  |  | 082100 | 147.200 | 402.500 | 93.800 | 99.000 | 106.400 | 2024: Georedundanz Leitstelle (267,0 T€), 7 ex-geschützte Handsprechfunkgeräte, 1 Fahrzeugfunkgerät im Rahmen Beschaffung Gerätewagen Gefahrgut (23,5 T€), 12 Kommunikationseinheiten (21,3 T€), 1 Prüfkoffer (2,6 T€), 13 Pressluftatmer (20,0 T€), Technikumbau FuTrKw Süd von analog nach digital (42,3 T€), 4 Gitterrollwagen BBK Tunnel (11,0 T€), 4 Rollwagen FTZ (12,0 T€), Prüfstand Hebekissen (2,8 T€) 2025: Wärmebildkamera für AB-G (7,5 T€), 20 Pressluftatmer (30,0 T€), 5 Chemikalienschutzanzüge (24,0 T€), AISCO Firetrainer E100 (5,8 T€), Rollcontainer Rettungsgerät (5,2 T€), 3 Wärmebildkameras (4,5 T€), 2 Gitterrollwagen BBk Tunnel(4,8 T€), 4 Rollwagen FTZ (12,0 T€) 2026: HazMat ID Messgerät (52,0 T€), 5 Chemikalienschutzanzüge (25,0 T€), 13 Pressluftatmer (22,0 T€) 2027: Technikumbau FuTrKw Nord (42,3 T€), 5 Chemikalienschutzanzüge (25,0 T€), 13 Pressluftatmer (22,0 T€), Fire&Sound Box (12,3 T€), Rettungspuppe mit beweglichen Gelenken für Kreisausbildung (2,5 T€), Nebelmaschine für Kreisausbildung (2,3 T€) |
+|  |  | 082200 | 44.500 | 70.500 | 36.100 | 36.100 | 36.100 | 2024: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) techn. Ausstattung der Einheiten für besondere Einsätze(10,0T€) 2 Gelbatterien für AB-G (1,5T€), 25 Funkgeräte (18,6T€), 12 Schleifkorbtragen (7,8T€), 14 Fahrgestell Schleifkorbtragen (6,3T€), Digitalkamera (0,3T€), Euro Blitz LED (0,5T€), Dekon Planensatz (0,6T€), Moderationskoffer (0,7T€), Power Flare Sets für Kreisausbildung (0,5T€) 3 Brandfluchthauben (0,7T€) 2025: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€), 2 Schleifkorbtragen (1,3T€), 4 Fahrgestell Schleifkorbtrage (1,8T€) 2026: 20 Lungenautomaten (8,0T€) |
+|  |  |  |  |  |  |  | 20 | Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) techn. Ausstattung der Einheiten für besondere Einsätze (10,0T€), 2 Schleifkorbtragen (1,3T€), 4 Fahrgestell Schleifkorbtrage (1,8T€) 2027: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€), 2 Schleifkorbtragen (1,3T€), 4 Fahrgestell Schleifkorbtrage (1,8T€) |
+| Rettungsdienst | 12711 | 073100 | 192.500 | 0 | 0 | 0 | 0 |  |
+|  |  | 082100 | 151.500 | 291.500 | 10.000 | 10.000 | 10.000 | 2024: Georedundanz Leitstelle (267,0T€), Life Pack inkl. Zubehör (24,5T€) 2025-2027: Geräte für Behandlungsplatz |
+|  |  | 082200 | 2.500 | 5.500 | 2.500 | 2.500 | 2.500 | 2024: Ausstattung Behandlungsplatz 50 (2,5T€), 3 Laptop (3,0T€) 2025-2027: Ausstattung Behandlungsplatz 50 |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 109, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sachkonto | Plan 2023 | Plan 2024 | Finanzplan 2025 | Finanzplan 2026 | Finanzplan 2027 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Katastrophenschutz | 12811 | 071100 | 0 | 0 | 0 | 120.000 | 300.000 | 2024: VE für 2026 (120,0T€) 2026: Arzttruppkraftwagen 2027: Dekon P II (220,0 T€); Mehrzweckboot (80,0 T€) |
+|  |  | 082100 | 10.200 | 22.100 | 34.500 | 5.000 | 5.000 | 2024: 2 Sattelefone (7,2 T€), Stromerzeuger 4 KvA TEL (4,0T€), 2 mobile Tankanlagen (8,5 T€) 1 Koffer HandsprechFuG (2,4T€) 2025: Ersatz Sprungpolster HLF 20/16 (11,0T€), Ausstattung KatSchutz-Lager und Garagen (15,0T€), 2 mobile Tankanlagen (8,5T€) 2026 und 2027: Erwerb Geräte KatS |
+|  |  | 082200 | 6.000 | 25.900 | 14.000 | 14.000 | 10.000 | 2024: 25 Funkgeräte (18,6 T€), Erwerb Geräte KatS (5,0T€), Leitungsroller (0,7T€), Vollgummi- Sicherheitsverteiler (0,7T€), Spezial-Leitung Industrieflex (0,2T€), 2 Alu-Transportboxen (0,7T€) 2025: Erwerb Geräte und Einsatzausstattung KatS (10,0T€), Zubehör für 2 mobile Tankanlagen (4,0T€) 2026: Erwerb Geräte-/Einsatzausstattung KatS (10,0T€), Zubehör für 2 mobile Tankanlagen (4,0T€) 2027: Erwerb Geräte und Einsatzausstattung KatS |
+| Museum Schloss Merseburg | 25211 | 061100 | 500 | 500 | 500 | 500 | 500 | Ankäufe für die Sammlungen |
+|  |  | 082100 | 3.000 | 28.000 | 1.000 | 1.000 | 1.000 | 2024: Mobiliar Davidspforte 20,0T€ (Maßanfertigungen nach Architektenzeichnungen); Rollo Davidspforte (1,0T€); Regale für Außenlager Blösien (3,5T€) ; 2 Schaukästen (3,5T€) |
+| Burg Querfurt | 25212 | 082100 | 19.000 | 9.200 | 1.000 | 1.000 | 1.000 | 2024: 4,0T€ (Bereich Bau) Aufzug für Lasten, Stemmhammer, Putzmschine, Rollgerüst; 5,0T€ Bohnermaschine und Industriestaubsauger |
+|  |  | 082200 | 3.600 | 11.000 | 0 | 0 | 0 | 2024: 3,0T€ Akku Schrauber, Kabeltrommel, Kernbohrgerät; 8,0T€ 6 Podeste; Vorhängeschlösser incl. Halbzylinder; Waschmaschine; Wäschetrockner; 2 Pagodenzelte |
+| Kreisbauernmuseum | 25213 | 082100 | 0 | 5.000 | 1.000 | 1.000 | 1.000 | 2024: 3,0T€ Zaunerneuerung Tiergehege; 1,5T€ Heizung Bauernhaus |
+|  |  | 082200 | 1.000 | 1.000 | 0 | 0 | 4 | Bierzeltgarnituren |
+| Kreismusikschule "J. J. Quantz" Merseburg | 26311 | 082200 | 2.000 | 4.000 | 4.000 | 4.000 | 4.000 | Musikinstrumente, Zubehör |
+| Kreismusikschule "J. J. Quantz" AS Querfurt | 26312 | 082200 | 2.000 | 4.000 | 4.000 | 4.000 | 4.000 | Musikinstrumente, Tontechnik |
+| Kreismusikschule "Carl Loewe" Halle | 26313 | 082100 | 1.000 | 1.000 | 2.000 | 2.000 | 2.000 | Musikinstrumente |
+|  |  | 082200 | 1.000 | 1.000 | 2.000 | 2.000 | 2.000 | Musikzubehör |
+| Leist. in besond. Fällen nach § 2 AsylbLG | 31311 | 082200 | 0 | 1.200 | 0 | 0 | 3 | Übersetzungsgeräte (je 1x pro Büro), Kosten pro Stück 400 EUR |
+| Gesundheitsförderung | 41411 | 082108 | 0 | 510.300 | 0 | 249.300 | 0 | Umsetzung ÖGD-Pakt : Mobiliar und med. Mobiliar |
+|  |  | 234100 | 0 | -510.300 | 0 | -249.300 | 0 | Fördermittel ÖGD-Pakt |
+| Gesundheitshilfe | 41431 | 082208 | 11.300 | 18.000 | 714.700 | 367.300 | 0 | Umsetzung ÖGD-Pakt : Mobiliar und med. Mobiliar |
+|  |  | 234100 | -11.300 | -18.000 | -714.700 | -367.300 | 0 | Fördermittel ÖGD-Pakt |
+| Gesundheitsschutz | 41441 | 071100 | 80.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 231100 | -80.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 082108 | 186.400 | 0 | 0 | 249.200 | 0 | Umsetzung ÖGD-Pakt : Mobiliar und med. Mobiliar |
+|  |  | 234100 | -186.400 | 0 | 0 | -249.200 | 0 | Fördermittel ÖGD-Pakt |
+| ÖPNV | 54711 | 014100-06.0010 | 200.000 | 200.000 | 200.000 | 200.000 | 200.000 | Busförderung an PNVG |
+|  |  | 234100-06.0010 | -200.000 | -200.000 | -200.000 | -200.000 | -200.000 |  |
+| Öffentliche Gewässer/wasserbauliche Anlagen | 55211 | 081100 | 0 | 877.000 | 0 | 0 | 0 | 2024: Fortführung Bojenkette "Geiseltalsee Nord" Kernzone und Halden |
+|  |  | 234100 | 0 | -877.000 | 0 | 0 | 0 | 2024: Fortführung Bojenkette "Geiseltalsee Nord" Kernzone und Halden |
+| Naturschutz- und Landschaftspflege | 55411 | 072100 | 4.500 | 6.500 | 0 | 0 | 0 | 2024: Einachs-Mäher |
+|  |  | 082100 | 1.500 | 2.700 | 2.700 | 2.700 | 2.700 | 2024: Freischneider (1,6 T€), Amphibienschutzzaun (1,1 T€); 2025-2027: Freischneider, Amphibienschutzzaun (200m) |
+|  |  | 082200 | 500 | 700 | 0 | 700 | 0 | 2024 und 2026: Einhand-Kettensäge |
+| Tourismus | 57511 | 019100-13.0121 | 0 | 2.000.000 | 0 | 0 | 0 | Wassertouristik "Steganlagen" |
+|  |  | 234100-13.0121 | 0 | -1.900.000 | 0 | 0 | 0 | Fördermittel Land Wassertouristik "Steganlagen" |
+|  |  | 234200-13.0121 | 0 | -50.000 | 0 | 0 | 0 | Anteil Gemeinden Wassertouristik "Steganlagen" |
+|  |  | 081100-13.0122 | 0 | 200.000 | 300.000 | 0 | 0 | Knotenpunktwegweisung 2024: Konzepterstellung; 2025: Umsetzung |
+|  |  | 234100-13.0122 | 0 | -80.000 | -240.000 | 0 | 0 | Fördermittel Land Knotenpunktwegweisung |
+| Gesamtausgaben Verwaltung: |  |  | 2.202.600 | 6.117.600 | 2.983.100 | 3.003.200 | 1.389.300 |  |
+| Zuwendungen: |  |  | 477.700 | 3.785.300 | 1.304.700 | 1.065.800 | 200.000 |  |
+| Zuschuss: |  |  | 1.724.900 | 2.332.300 | 1.678.400 | 1.937.400 | 1.189.300 |  |
+
+- Anlage 3 – Investitionen bewegliches Anlagevermögen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 110, Vorbericht)_
+
+
+| Bezeichnung | Produkt | Sachkonto | Plan 2023 | Plan 2024 | Finanzplan 2025 | Finanzplan 2026 | Finanzplan 2027 | Bemerkung |
+|---|---|---|---|---|---|---|---|---|
+| Sekundarschule "Adolf Holst" | 21612 | 082100 | 40.000 | 0 | 0 | 0 | 0 |  |
+| Sekundarschule "August Bebel" | 21615 | 082200 | 0 | 16.000 | 0 | 0 | 0 | 2024: Ausstattung Lehrerzimmer |
+| Sekundarschule Braunsbedra | 21616 | 082100 | 10.000 | 0 | 0 | 0 | 0 |  |
+| Sekundarschule "Albrecht Dürer" | 21620 | 082200 | 0 | 16.000 | 0 | 0 | 0 | 2024: Ausstattung Lehrerzimmer |
+| Sekundarschule Höhnstedt | 21624 | 082209 | 25.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 082100 | 15.000 | 0 | 0 | 0 | 0 |  |
+| Sekundarschule "Am Petersberg" | 21625 | 082200 | 0 | 25.000 | 0 | 0 | 0 | 2024: Ausstattung Möbel, Lehrerzimmer, Klassenräume |
+| Burgstadt Gymnasium Querfurt | 21713 | 082200 | 0 | 0 | 50.000 | 50.000 | 0 | 2025: Ausstattung FUR Chemie Haus 1; 2026: Ausstattung FUR Chemie Haus 2 |
+| Gemeinschaftsschule "J. G. Borlach" | 21911 | 082209 | 20.000 | 0 | 0 | 0 | 0 |  |
+| Förderschule Merseburg/Mücheln | 22118 | 082200 | 0 | 0 | 0 | 0 | 600.000 | 2027: Ausstattung Neubau |
+| Zentrale schulbezogene Leistungen | 24321 | 082200 | 120.000 | 120.000 | 120.000 | 120.000 | 120.000 | Ausstattung aller schulischen Einrichtungen |
+|  |  | 082100-06.0048 | 845.100 | 0 | 0 | 0 | 0 |  |
+|  |  | 234100-06.0048 | -633.800 | 0 | 0 | 0 | 0 |  |
+| IT Schulen/ Medienzentrum | 24322 | 012109 | 19.000 | 18.500 | 5.000 | 5.000 | 5.000 | Investitionen IT aller schulischen Einrichtungen |
+|  |  | 082109 | 45.000 | 93.000 | 71.000 | 83.000 | 83.000 | Investitionen IT aller schulischen Einrichtungen über 1.000 EUR netto |
+|  |  | 082209 | 136.000 | 88.500 | 142.500 | 137.000 | 137.000 | Investitionen IT aller schulischen Einrichtungen von 150 EUR bis 1.000 EUR netto |
+| Kreisvolkshochschule | 27111 | 012109 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | Lizenz Zertifizierung AZAV |
+|  |  | 082100 | 0 | 5.000 | 5.000 | 5.000 | 5.000 | Ausstattung Mobiliar / mobiles PC Kabinett |
+|  |  | 082100-06.0052 | 140.000 | 0 | 0 | 0 | 0 |  |
+|  |  | 234100-06.0052 | -126.000 | 0 | 0 | 0 | 0 |  |
+| Gesamtausgaben Schulen: |  |  | 1.417.100 | 384.000 | 395.500 | 402.000 | 952.000 |  |
+| Zuwendungen Schulen: |  |  | 759.800 | 0 | 0 | 0 | 0 |  |
+| Zuschuss Schulen: |  |  | 657.300 | 384.000 | 395.500 | 402.000 | 952.000 |  |
+| Breitband - "Graue Flecken" | 53611 | 014100-13.0096 | 0 | 632.000 | 27.000.000 | 0 | 0 | 2024: VE für 2025 (27.000,0 T€) Breitband Ausbau "Graue Flecken" inkl. Beratungsleistung von Ausschreibung bis Projektende |
+|  |  | 234000-13.0096 | 0 | -416.000 | -13.500.000 | 0 | 0 | Fördermittel Bund Breitband Ausbau "Graue Flecken" inkl. Beratungsleistungen |
+|  |  | 234100-13.0096 | 0 | -216.000 | -13.500.000 | 0 | 0 | Fördermittel Land Breitband Ausbau "Graue Flecken" |
+| Gesamtausgaben Breitband: |  |  | 0 | 632.000 | 27.000.000 | 0 | 0 |  |
+| Zuwendungen Breitband: |  |  | 0 | 632.000 | 27.000.000 | 0 | 0 |  |
+| Zuschuss Breitband: |  |  | 0 | 0 | 0 | 0 | 0 |  |
+| Gesamtausgaben: |  |  | 3.619.700 | 7.133.600 | 30.378.600 | 3.405.200 | 2.341.300 |  |
+| Zuwendungen: |  |  | 1.237.500 | 4.417.300 | 28.304.700 | 1.065.800 | 200.000 |  |
+| Zuschuss gesamt: |  |  | 2.382.200 | 2.716.300 | 2.073.900 | 2.339.400 | 2.141.300 |  |
+
+- Anlage 4 – Zuweisungen und Zuschüsse an Vereine und Verbände einschließlich Projektförderung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 111, Vorbericht)_
+
+
+| SK | Sonstige Zuschüsse | Ergebnis 2022 | Plan 2023 | Plan 2024 | Bemerkungen |
+|---|---|---|---|---|---|
+| 11111.531800 | politische Verbände | 1.000,00 | 3.000 | 3.000 | Ring politischer Jugend |
+| 11183.527100 | Bürgerbeteiligung | 0,00 | 10.000 | 12.500 | Bürgerinnen/Bürger des Saalekreises sollen bei politischen Willensbildungs- und Entscheidungsprozessen auf Landkreisebene beteiligt<br>werden |
+| 11183.527100 | Engagementförderung | 0,00 | 9.500 | 11.000 | Angebote und Strukturen , die dazu dienen, ehrenamtlich Engagierte im Saalekreis zu unterstützen, die Arbeit in Vereinen zu erleichtern<br>und Wissens- und Erfahrungsaustausch zwischen Ehrenamtlichen zu ermöglichen (u.a. Vereinsforum, Freiwilligentag, Kursangebote<br>Ehrenamtliche) |
+| 11114.527100 | Lokales Bündnis für Familie bzw. Bündnismitglieder | 16.539,74 | 19.000 | 24.000 | Sommercamp, Kreisfamilientag, Bündniskonferenz, Tag des Ehrenamtes |
+| 11114.527113-13.0046 | Förderprogramm "Demografie - Wandel gestalten" *1 | 0,00 | 20.000 | 20.000 | jedes Jahr neues/anderes Fördermittelprojekt mit 80% Förderung (Projektkosten 100,0 TEUR) |
+| 12621.531800 | Kreisfeuerwehrverband | 5.000,00 | 5.000 | 5.000 | Zuschuss Kreisfeuerwehrverband |
+| 12811.531800 | Katastrophenschutz | 29.191,21 | 30.000 | 30.000 | Anträge Hilfsorganisationen; Notfallseelsorge (Vertrag) |
+| 24321.531800 | Leseförderung und Planetarium | 2.000,00 | 3.500 | 3.500 | Leseförderung (2,0 TEUR); Planetarium (1,5 TEUR) |
+| 25211.531800 | Verein "Fünf Ungleiche e.V." | 0,00 | 5.000 | 2.200 | Anteil zur Residenzforschung |
+| 25212.531800 | Verein "Fünf Ungleiche e.V." | 0,00 | 0 | 2.200 | Anteil zur Residenzforschung |
+| Schulen/527101 | Innovationszuschuss | 11.680,29 | 10.000 | 10.000 |  |
+| 27111.531207-13.0114 | Errichtung Grundbildungszentrum | 0,00 | 10.400 | 18.800 | Zuschuss an VHS Stadt Halle |
+| 27111 - 13.0026 | KVHS - talentCAMPus | -300,00 | 0 | 0 | 100 % Förderung (Projektkosten 3,0 TEUR); (Überschuss Erg. 2022) |
+| 27111 - 13.0027 | KVHS - Sprachförderung der Sekundarschüler *1 | -29.659,00 | 0 | -1.000 | (Projektkosten 4,8 TEUR); (Überschuss) |
+| 27111 - 13.0028 | KVHS - Alphabetisierung | 3.646,96 | 0 | 0 | 100 % Förderung (Projektkosten 8,5 TEUR); (Zuschuss Erg. 2022) |
+| 27111 - 13.0031 | KVHS - Integrationskurse *1 | -113.568,72 | -7.800 | -103.000 | (Projektkosten 161,0 TEUR); (Überschuss) |
+| 27111 - 13.0099 | KVHS - Nachhilfeoffensive *1 | -378,88 | 0 | -1.800 | (Projektkosten 7,1 TEUR); (Überschuss) |
+| 27111 - 13.0113 | KVHS - Ukraine Schülerinnen und Schüler *1 | -1.113,78 | -200 | -2.000 | (Projektkosten 7,4 TEUR); (Überschuss) |
+| 28121.531200 | Kultur- und Heimatpflege | 3.000,00 | 2.000 | 2.500 | Fördermittel an Städte u. Gemeinden für hochwertige Veranstaltungen im Landkreis |
+| 28121.531703 | Kultur- und Heimatpflege (Goethe Theater) | 410.000,00 | 410.000 | 410.000 |  |
+| 28121.531800 | Kultur- und Heimatpflege | 22.875,00 | 25.000 | 25.000 | Fördermittel an Vereine und Sonstige |
+| 28121.531801 | Museum Petersberg | 164.000,00 | 164.000 | 164.000 | 2001 Übernahme Vertrag in Trägerschaft des LK, auch im Fusionsvertrag LK Rechtsnachfolger vom Museum |
+| 31211.531503 | Projekt „WIR – Netzwerke integrieren Geflüchtete in den<br>regionalen Arbeitsmarkt“ *1 | 3.160,90 | 28.300 | 29.700 | Projekt gefördert vom EFA und finanziert aus Mitteln des Europäische Sozialfonds; Eigenanteil Landkreis (EFA) |
+| 33111.531810 | Wohlfahrtsverbände - Behindertenfahrdienst | 23.581,50 | 35.000 | 35.000 |  |
+| 33111.531820 | Wohlfahrtsverbände - Verträge bzw. langfristige Förderung | 46.780,24 | 47.000 | 47.000 |  |
+| 33111.531830 | Wohlfahrtsverbände - Institutionelle Förderung | 57.539,41 | 55.000 | 55.000 |  |
+| 33111.531840 | Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen | 13.054,69 | 15.000 | 15.000 |  |
+| 35172 - 13.0047 | Stabstelle Soziale Steuerung - örtliches Teilhabemanagement (bis 31.03.2023 | ) 554,79 | 5.500 | 0 | neue Förderperiode 2023 bis 2027 mit 5% Eigenanteil, ACHTUNG neues Projekt! Neue Nummer ab 2023 wird angelegt 13.0151 |
+| 35172 - 13.0055 | Stabstelle Soziale Steuerung - Koordination für Zugewanderte & Flüchtlinge | 2.273,14 | 7.900 | 8.900 | (Projektkosten 88,2 TEUR) |
+| 35172 - 13.0056 | Stabstelle Soziale Steuerung - Regionale Koordination (REK) | 324,15 | 14.200 | 14.500 | (Projektkosten 114.4 TEUR) Fortsetzung bis 2028 beantragt, 15% Pauschale für Sachausgaben und somit Eigenmittel |
+| 35172 - 13.0057 | Stabstelle Soziale Steuerung - Regionales Übergangsmanagement (RÜMSA) | -5.347,21 | 0 | 0 | Projekt endet am 30.04.2022 |
+| 35172.531809 - 13.0063 | Stabstelle Soziale Steuerung - RÜMSA (Comeback) | 61.462,45 | 57.300 | 0 | Projekt verlängert bis 30.09.2023 |
+| 35172 - 13.0058 | Stabstelle Soziale Steuerung - Landesprogramm "Stabilisierung & Teilhabe a | m Arb1e1it2s.l3e3b5en,8"0 | 0 | 0 | Projekt endet am 30.09.2022 |
+| 35172 - 13.0091 | Stabstelle Soziale Steuerung - gesonderte Beratung und Betreuung | -1.215,95 | 0 | 0 | (Projektkosten 242,0 TEUR) kostendeckend |
+| 35172 - 31.1010 | Stabstelle Soziale Steuerung - Bildungskoordinator | -261,27 | 0 | 0 |  |
+| 35172 - 31.1011 | Stabstelle Soziale Steuerung - Integrationslotsen | 240,00 | 0 | 0 | (Projektkosten 45,0 TEUR) kostendeckend |
+| 35172.531809 -13.0014 | Stabstelle Soziale Steuerung - Kompetenzagentur | 0,00 | 87.500 | 0 |  |
+| 35172.531809 -13.0034 | Stabstelle Soziale Steuerung - Praxis BO (begleitete betriebliche Praktika) | 0,00 | 15.000 | 99.200 | (Projektkosten 497,3 TEUR) Ausgaben sind Kofinanzierung des LK (20 %), Träger erh. Fördermittel direkt vom Zuwendungsgeber |
+| 35172 - 13.0150 | Stabstelle Soziale Steuerung - Interkulturelle Woche | 0,00 | 0 | 2.000 | (Projektkosten 3,0 TEUR) wurde ab 2024 als eigenständiges Projekt dargestellt |
+| 35172 - 13.0151 | Stabstelle Soziale Steuerung - örtliches Teilhabemanagement (ab 01.04.2023 | ) 0,00 | 0 | 5.200 | (Projektkosten 76,2 TEUR) altes Projekt wurde in 2023 beendet (13.0047), Eigenanteil LK 5% |
+| 36111 - 51.0029 | Fachberatung Kita | -727,09 | 0 | 0 | kostendeckend, (100% Förderung ) |
+| 36111.531807 | Förderung von Kindern in Tageseinrichtungen | 13.023,73 | 5.000 | 7.000 | keine Förderung, Eigenanteil |
+| 36231.531800 | Zuschüsse Projektförderung im Landkreis (Jugendförderung) | 27.084,00 | 30.000 | 30.000 | keine Förderung , Eigenanteil |
+| 36251.531804 | Bundesprogramm "Demokratie leben"*1 | -3.492,12 | 5.000 | 5.000 | Eigenanteil LK (Rest Mittel von Bund und Land) |
+
+- Anlage 4 – Zuweisungen und Zuschüsse an Vereine und Verbände einschließlich Projektförderung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 112, Vorbericht)_
+
+
+| SK | Sonstige Zuschüsse | Ergebnis 2022 | Plan 2023 | Plan 2024 | Bemerkungen |
+|---|---|---|---|---|---|
+| 36251.531805 | Förderung von Kindern und Familien von einkommensschwachen Familien | 7.469,97 | 40.000 | 40.000 | keine Förderung, Eigenanteil |
+| 36251.527113/51<br>(bis 2020 36311.527100) | Jugendarbeit - Team Prävention | 47.966,93 | 60.000 | 70.000 | Jugendhilfeausschuss |
+| 36311 - 13.0100 | Jugendsozialarbeit - Jugendhilfeberater | 0,00 | 5.100 | 16.100 | neues Projekt ab 01.07.2022, 15% von den PK müssen Sachkosten geplant werden (100 % Förderung der Personalkosten) |
+| 36311-51.0054 | Familienintegrationscoach III | 11.856,02 | 8.600 | 9.100 | Förderung |
+| 36311 - 51.10014 | Jugendsozialarbeit - Schulerfolg sichern | 8.265,00 | 58.800 | 90.200 | Netzwerkstelle Schulerfolg im Saalekreis; 60% Förderung |
+| 36311 - 51.0061 | Jugendsozialarbeit - Schulsozialarbeit I | 0,00 | 150.000 | 175.000 | 5 Schulen von der Prioritätenliste, keine Förderung durch ESF (KT-Beschluss für die Förderung) |
+| 36311 - 51.0062 | Jugendsozialarbeit - Schulsozialarbeit II | 0,00 | 0 | 250.000 | 20% anteilige Finanzierung der 35 Stellen für 08/24-12/24 |
+| 41411.531701/531800 | Zuschüsse Gesundheitsförderung | 21.283,68 | 20.000 | 20.000 | Maßnahmen zur Ernährungsberatung/ Bewegungsförderung/ Förderung sozialer Kompetenzen - Kinder und Jugendliche betreffend |
+| 41431.531701/531801 | Gesundheitshilfe - freiwillige Leistungen | 59.693,10 | 71.800 | 91.200 |  |
+| darunter: | Schwangerenberatung durch AWO Regionalverband | 1.600,00 | 1.600 | 1.900 | Sachkostenzuschuss für Außenstelle der Schwangerenberatungsstelle |
+|  | Gesundheits- und Ernährungsberatung sowie Bewegungsförderung | 6.000,00 | 10.000 | 10.000 | Einzelprojekte der Ernährungsberatung und Bewegungsförderung sowie Kompetenzförderung |
+|  | Projekt Aidshilfe | 0,00 | 0 | 4.600 | Präventionsveranstaltungen an Schulen und Einrichtungen im Landkreis |
+|  | Suchtpräventionskraft | 51.075,99 | 55.200 | 69.700 | Erbringung von Suchtprävention |
+|  | Hilfen Familienplanung 41431.527100 | 1.017,11 | 5.000 | 5.000 | Leistungen von Gynäkologen nach der VV Finanzierung längerfristiger Verhütungsmaßnahmen |
+| 41431.verschiedene SK-13.0101 | Patientenfürsprecher *1 | 0,00 | 0 | 0 | 100 % Förderung (Projektkosten 2024: 10,7 TEUR) |
+| 41431.verschiedene SK-13.0106 | Fachstelle Psychiatriekoordinatorin *1 | 0,00 | 0 | 0 | 100 % Förderung (Projektkosten 2024: 107,0 TEUR) |
+| 42111.531800 | Sportverbände | 84.950,00 | 85.000 | 100.000 |  |
+| 52311.531800 | Denkmalpflege | 52.000,00 | 50.000 | 50.000 |  |
+| 55211.531506 | Zuschuss an ASG nach Teilhabechancengesetz | 27.375,32 | 28.000 | 0 | Vertrag - Rangertätigkeiten im Gebiet Geiseltaler-, Wallendorfer- und Raßnitzer See bis 2025 ; ASG stellt Ende 2023 ihren Betrieb ein |
+| 55211.531703 | Zuschuss an GESA mbH | 8.000,00 | 8.000 | 8.000 | Betreibung der Schleuse Bad Dürrenberg |
+| 55411.527113-13.0124 | Machbarkeitsstudie Wiederherstellung des Grabhügel Bornhöck, Raßnitz | 0,00 | 0 | 20.000 | neu in 2024 |
+| 55411.531506 | Zuschuss an ASG nach Teilhabechancengesetz | 34.561,16 | 40.000 | 0 | Vertrag - Bekämpfung von Neophyten bis 2025; ASG stellt Ende 2023 ihren Betrieb ein |
+| 55411.531800 | Zuschuss für naturschutzrechtliche Maßnahmen - Naturparke | 9.500,00 | 11.000 | 16.000 | Naturschutzgroßprojekt Naturpark Saale-Unstrut-Triasland Zuschuss Eigenanteil;<br>Zuschuss für den Naturpark Unteres Saaletal; Mehrbedarf in 2024 durch Akquise weiterer Fördermittel für Naturschutz-Großprojekt |
+| 56141 - 13.0108 | Erstellung eines Klimaschutzkonzeptes (inkl. Personalkosten) *1 | 0,00 | 26.700 | 0 |  |
+| 56151.531200 | Laufender Zuschuss für die Durchführung der LAGA | 100.000,00 | 0 | 100.000 |  |
+| 56151.531506 | Zuschuss an ASG nach Teilhabechancengesetz | 20.736,72 | 20.000 | 0 | Vertrag - Flurberäumung bis 2025; ASG stellt Ende 2023 ihren Betrieb ein |
+| 56151 - 13.0098 | Machbarkeitsstudie Addinol *1 | 5.000,00 | 0 | 0 |  |
+| 57111.543113-13.0079 | Radverkehrskonzept *1 | 180,00 | 0 | 0 |  |
+| 57111.527113-13.0049/527100 | Gründerpreis *1 / Wirtschaftskonferenz/ Reg. Projekte | 12.682,68 | 7.000 | 23.300 | Gründerpreis alle 2 Jahre (16,3) |
+| 57111.529125-13.0120 | LEADER-Management - "Saale-Elster-Geiseltalsee" *1 | 0,00 | 0 | 22.500 | neu ab 2024, Betreiben der Lokalen Aktionsgruppe (LAG) in der Rechtsform einer juristischen Person, das LAG-Management und die<br>Sensibilisierung der Bevölkerung (Projektkosten 225,0 TEUR) |
+| 57111.527130 | "Unternehmen Revier" | 13.613,60 | 16.000 | 16.500 | Personalkostensteigerung berücksichtigt |
+| 57111.531800 | Zuschuss für Gründungsberater Mitz GmbH | 3.500,00 | 3.500 | 3.500 | Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich |
+| 57111 - 13.0080<br>(57111.531800 in 2020) | Zuschuss an Geo-Naturpark "Saale-Unstrut-Triasland" *1 | 0,00 | 4.900 | 0 | für "Kreisübergreifende Radwegestruktur"<br>(in Kooperartion mit dem BLK) ; LEADER - Kooperationsprojekt mit Förderung; lt. Fachamt Projektabschluss in 2023 |
+| 57511.527113-13.0081 | Umsetzung Radverkehrskonzept | 0,00 | 15.000 | 17.500 | Netzwerktreffen, Tag des Fahrrades/Weltfahrradtag, Infrastrukturentwicklung |
+| 57511.527113-13.0107 | Umsetzung Tourismusstrategie | 0,00 | 15.000 | 15.000 | Tourismustag, Netzwerktreffen, Infrastrukturentwicklung, zukunftsfitte Betriebe, Ansiedlungsmanagement aktiv fördern |
+| 57511.531700 | Zuschuss für Marketingmaßnahmen zur Bewerbung der Markensäule<br>"Himmelswege“ in Sachsen-Anhalt | 555,55 | 600 | 600 | lt. Kooperationsvereinbarung; Zahlung erfolgt jährlich; Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich |
+| 57511 - 13.0084 | Tourismusstrategie *1 | 6.128,50 | 0 | 0 | Projekt ausgelaufen |
+| 57511.531506 | Ausbau der Beschilderung bedeutsamer Rad- und Wanderwege im Saalekreis | - ASG M5.ü9c8h9e,l3n7 | 10.000 | 0 | Die ASG stellt Ende 2023 ihren Betrieb ein |
+|  | Gesamtzuschuss für freiwillige Aufgaben | 1.415.592 | 1.881.100 | 2.143.900 |  |
+
+- Eigenkapitalquote/Fremdkapitalquote/Verschuldungsgrad (Liniendiagramm) [Werte wie Tabelle] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 21, Vorbericht)_
+
+  > Liniendiagramm, y-Achse Prozent 0–80, x-Achse EöB, 2010–2022. Reihen: Eigenkapitalquote I, Fremdkapitalquote, Verschuldungsgrad. Werte 2014–2022 siehe Tabelle „Bilanzkennzahlen“ derselben Seite. Verlauf abgelesen: Eigenkapitalquote I steigt von rund 55 (EöB) auf rund 78 (2022); Fremdkapitalquote sinkt von rund 43 auf rund 21; Verschuldungsgrad sinkt von rund 78 auf rund 27.
+
+- Erträge 2024 nach Ertragsarten (Kreisdiagramm) [Werte wie Tabelle] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 22, Vorbericht)_
+
+  > Kreisdiagramm ohne Zahlenangaben; Segmente: Zuwendungen und allgemeine Umlagen (größter Anteil), Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen, Öffentlich-rechtliche Leistungsentgelte, Sonstige Transfererträge, Sonstige ordentliche Erträge, Finanzerträge, Steuern und ähnliche Abgaben. Werte siehe Tabelle „Erträge“ S. 22.
+
+- Aufwendungen 2024 nach Aufwandsarten (Kreisdiagramm) [Werte wie Tabelle] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 23, Vorbericht)_
+
+  > Kreisdiagramm ohne Zahlenangaben; Segmente: Transferaufwendungen (größter Anteil), Sonstige ordentliche Aufwendungen, Personalaufwendungen, Aufwendungen für Sach- und Dienstleistungen, bilanzielle Abschreibungen, Zinsen und sonstige Finanzaufwendungen. Werte siehe Tabelle „Aufwendungen“ S. 22.
+
+- Verschuldung 2017 bis Plan 2024 (Flächendiagramm) [aus Grafik abgelesen] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 31, Vorbericht)_
+
+  > Flächendiagramm „Verschuldung“, y-Achse 44.000–56.000 (TEUR), x-Achse 2017, 2018, 2019, 2020, 2021, 2022, Plan 2023, Plan 2024. Abgelesen: 2017 rund 54.000; 2018 rund 51.000; 2019 rund 48.300; 2020 rund 47.900; 2021 rund 47.900; 2022 rund 48.700; Plan 2023 rund 48.700; Plan 2024 rund 45.000.
+
+- Schuldendienst Tilgung und Zinsen 2017 bis Plan 2024 (Säulendiagramm) [Werte wie Tabelle] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 31, Vorbericht)_
+
+  > Gestapeltes Säulendiagramm Tilgung/Zinsen, y-Achse 0–7.000 (TEUR), x-Achse 2017–2021, Ist 2022, Plan 2023, Plan 2024. Werte siehe Tabelle „Entwicklung des Schuldendienstes“ derselben Seite.
+
 ### 2025
 
-- Berechtigungsbudgets _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 15, Budget)_
-
-  > 15
-  >
-  > Berechtigungsbudgets 2025
-  > Amt
-  > 01-1 Stabsstelle Landrat / Beteiligungen
-  >
-  > zugehörige Produkte
-  > 11111, 11114, 11183, 57311
-  >
-  > 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA
-  >
-  > 11112, 11122
-  >
-  > Stabsstelle für Informationssicherheit und Informationsfreiheit (Open
-  > 01-3
-  > Government), Datenschutz
-  >
-  > 11163 ,11164
-  >
-  > 02-1 Personalamt
-  > 02-2 Rechtsamt
-  > 02-3 Amt für Finanzwesen
-  > 02-4 Amt für IT und Kommunikation
-  > 02-5 Stabsstelle Organisation und Controlling
-  >
-  > 11141
-  > 11132, 11142 ,11151, 51151
-  > 11121
-  > 11161
-  > 11162, 12121
-  >
-  > 03-1 Amt für Brand- und Katastrophenschutz
-  > 03-2 Straßenverkehrsamt
-  > 03-3 Öffentliche Ordnung
-  >
-  > 12621, 12711, 12811
-  > 12251, 12261
-  > 12211, 12212, 12271
-  >
-  > 04
-  >
-  > 216, 217, 219, 221, 231, 24111, 24211, 24321,
-  > 24322, 263, 27111, 367, 424
-  >
-  > Amt für Bildung und Ausbildungsförderung
-  >
-  > 05-1 Stabsstelle Wirtschaftsförderung, Kultur, Tourismus und Sport, Museum Merseburg
-  > 05-2 Burg Querfurt und Bauernmuseum
-  >
-  > 25211, 28121, 42111, 53611, 57111, 57511
-  > 25212, 25213
-  >
-  > 06-2 Ausländeramt
-  >
-  > 31111, 31121, 31141, 31151, 31161, 31411,
-  > 33111, 34311, 34411, 34511, 34611, 35171
-  > 12272, 12281, 31311, 31321, 31322, 31331,
-  > 31332, 31341, 31342, 31351, 31352, 31551
-  >
-  > 06-3 Stabsstelle Soziale Steuerung, ÖPNV
-  > 06-4 SGB II
-  >
-  > 35172, 54711
-  > 31211,31221,31231,31241,31251,31261
-  >
-  > 07
-  >
-  > 34111, 36111, 36231, 36251, 36311, 36321,
-  > 36331, 36332, 36341, 36342, 36343, 36351,
-  > 36352, 36353, 36354, 36371
-  >
-  > 06-1 Sozialamt
-  >
-  > Jugendamt
-  >
-  > 08-1 Veterinär-u.Lebensmittelüberwachungsamt
-  > 08-2 Gesundheitsamt
-  >
-  > 12231, 12232, 12241
-  > 41411, 41431, 41441
-  >
-  > 09-1 Amt für Bauordnung und Denkmalschutz
-  > 09-2 Bauamt
-  >
-  > 12622, 51111, 52111, 52211, 52311
-  > 11131, 11171, 11172, 11182, 54211
-  > 53710, 53711, 55211, 55411, 55511, 56141,
-  > 56151
-  >
-  > 09-3 Umweltamt
-  > 10
-  >
-  > zentrale Finanzleistungen
-  >
-  > 61111,61211
-  >
-  > Bei den Berechtigungsbudgets werden die beweglichen Investitionen, welche durch das Fachamt selbst beschafft werden, dem gleichen
-  > Berechtigungsbudget zugeordnet, sollten sich Probleme mit der Deckungsfähigkeit ergeben ist dies durch Prioritäten zu lösen
-  >
-  > Querbudgets
-  > Amt
-  > 99-1 Personal
-  >
-  > 99-2 Abschreibungen + Wertveränderung
-  > 99-3 interne Leistungsverrechnung
-  >
-  > zugehörige Produkte
-  > 50+51+501903+541105+545501+545502+
-  > 414005+414101+414105+448101+448111+
-  > 448201+448401+448501+448804
-  > ohne 501900,501901,501902,501904,501907,
-  > 501908,503902,503903,503904
-  > SK 4531+4534+5711+4571+4581+5471
-  > SK 481100+581100+581102
-  >
-  > 99-4 Bauinvestionen Hoch- Tiefbau
-  >
-  > alle Produkte
-  >
-  > 99-5 Investitionen IT + Möbel Verwaltung
-  >
-  > alle Produkte
-  >
-  > 99-8 IT Miete & Wartung
-  >
-  > alle Produkte der Kernverwaltung
-  >
-  > 99-9 Qualifizierung
-  >
-  > alle Produkte
-
-- Korrektur zum Vorbericht 1. Nachtrag 2025, Seite 17 (Forts.) _(raw/pdf/2025_NT1_Korrektur-Vorbericht-Ruecklagen.pdf, 2025, Nachtrag, S. 1, Vorbericht)_
+- Korrektur zum Vorbericht 1. Nachtrag 2025, Seite 17 (Forts.) _(2025_NT1_Korrektur-Vorbericht-Ruecklagen.pdf, 2025, Nachtrag, S. 1, Vorbericht)_
 
   > Korrektur zum Vorbericht, 1. Nachtragshaushalt 2025, Seite 17 –
   > Anpassung voraussichtlicher Stand der Rücklagen gemäß Jahresrechnung
@@ -4482,7 +12204,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > TEUR gestiegen sind. Da die Lieferung schon 2025 erfolgt, werden die erforderlichen Mittel
   > bereits in den Nachtragshaushalt eingestellt.
 
-- Erläuterung der Planänderungen im Finanzplan/Finanzierungstätigkeit _(raw/pdf/2025_NT1_Korrektur-Vorbericht-Ruecklagen.pdf, 2025, Nachtrag, S. 1, Vorbericht)_
+- Erläuterung der Planänderungen im Finanzplan/Finanzierungstätigkeit _(2025_NT1_Korrektur-Vorbericht-Ruecklagen.pdf, 2025, Nachtrag, S. 1, Vorbericht)_
 
   > Erläuterung der Planänderungen im Finanzplan/Finanzierungstätigkeit
   > Gemäß Kreistagsbeschluss BV 816/2025 erhöhen sich die Auszahlungen aus der Finanzierungstätigkeit um 2.000,0 TEUR aufgrund der Erhöhung des Kreditrahmens als Schutzschirm zur finanziellen Sicherstellung des ärztlichen, pflegerischen, technischen und
@@ -4522,7 +12244,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > -14.838,4 TEUR
   > 2.412,1 TEUR
 
-- Vorbericht zum 1. Nachtragshaushaltsplan 2025 (Forts.) _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 7, Vorbericht)_
+- Vorbericht zum 1. Nachtragshaushaltsplan 2025 (Forts.) _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 7, Vorbericht)_
 
   > Vorbericht
   > zum 1. Nachtragshaushaltsplan des Landkreises
@@ -4596,7 +12318,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Mit dem Nachtragshaushalt reduziert sich der Haushaltsüberschuss im
   > Ergebnisplan um 5.664,9 TEUR auf 11.501,8 TEUR.
 
-- Vorbericht zum 1. Nachtragshaushaltsplan 2025 (Forts.) _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 8, Vorbericht)_
+- Vorbericht zum 1. Nachtragshaushaltsplan 2025 (Forts.) _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 8, Vorbericht)_
 
   > Die Erträge vermindern sich um 978,6 TEUR auf 493.781,3 TEUR.
   > Die Aufwendungen erhöhen sich um 4.686,3 TEUR auf 482.279,5 TEUR.
@@ -4627,7 +12349,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > Erläuterung der Planänderungen in den Budgets – Ergebnisplan
 
-- Erläuterung der Planänderungen im Finanzplan/Investitionstätigkeit _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 16, Vorbericht)_
+- Erläuterung der Planänderungen im Finanzplan/Investitionstätigkeit _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 16, Vorbericht)_
 
   > Erläuterung der Planänderungen im Finanzplan/Investitionstätigkeit
   > Sekundarschule „Unteres Geiseltal“ Braunsbedra
@@ -4655,7 +12377,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Gleisanlagen müssen beplant und errichtet werden. Die ermittelten Kosten in Höhe von
   > 112,5 TEUR werden in den Nachtragshaushalt eingestellt.
 
-- Erläuterung der Planänderungen im Finanzplan/Investitionstätigkeit (Forts.) _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 17, Vorbericht)_
+- Erläuterung der Planänderungen im Finanzplan/Investitionstätigkeit (Forts.) _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 17, Vorbericht)_
 
   > Katastrophenschutz
   > 12811 Q071100 06 – Auszahlung
@@ -4668,7 +12390,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > TEUR gestiegen sind. Da die Lieferung schon 2025 erfolgt, werden die erforderlichen Mittel
   > bereits in den Nachtragshaushalt eingestellt.
 
-- Erläuterung der Planänderungen im Finanzplan/Finanzierungstätigkeit _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 17, Vorbericht)_
+- Erläuterung der Planänderungen im Finanzplan/Finanzierungstätigkeit _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 17, Vorbericht)_
 
   > Erläuterung der Planänderungen im Finanzplan/Finanzierungstätigkeit
   > Gemäß Kreistagsbeschluss BV 816/2025 erhöhen sich die Auszahlungen aus der Finanzierungstätigkeit um 2.000,0 TEUR aufgrund der Erhöhung des Kreditrahmens als Schutzschirm zur finanziellen Sicherstellung des ärztlichen, pflegerischen, technischen und
@@ -4709,13 +12431,13 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Mit Blick auf die bereits laufende Haushaltsplanung 2026 werden die Rücklagen vollständig
   > aufgebraucht.
 
-- Vorbericht zum Haushaltsplan 2025 (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 19, Vorbericht)_
+- Vorbericht zum Haushaltsplan 2025 (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 19, Vorbericht)_
 
   > Vorbericht
   > zum Haushaltsplan des Landkreises Saalekreis für das
   > Haushaltsjahr 2025
 
-- I. Rückblick auf das Haushaltsjahr 2023 _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 19, Vorbericht)_
+- I. Rückblick auf das Haushaltsjahr 2023 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 19, Vorbericht)_
 
   > I. Rückblick auf das Haushaltsjahr 2023
   >
@@ -4765,7 +12487,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Die Liquidität war über das gesamte Haushaltsjahr gesichert, Kassenverstärkungskredite
   > wurden nicht benötigt.
 
-- Haushaltsjahr 2024 _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 20, Vorbericht)_
+- Haushaltsjahr 2024 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 20, Vorbericht)_
 
   > Haushaltsjahr 2024
   > Die Haushaltssatzung für das HHJ 2024 wurde am 06.12.2023 mit einem Defizit im Ergebnishaushalt in Höhe von 2.111,2 TEUR vom Kreistag beschlossen.
@@ -4808,7 +12530,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > sich der Fehlbetrag nicht erhöht und zusätzlich Mittel der Rücklage entnommen werden
   > müssen.
 
-- Entwicklung des Vermögens _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 20, Vorbericht)_
+- Entwicklung des Vermögens _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 20, Vorbericht)_
 
   > Entwicklung des Vermögens
   > Der Landkreis hat mit dem HHJ 2010 seine Haushaltsführung auf die Doppik umgestellt.
@@ -4816,12 +12538,12 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > bestätigten Jahresabschlüsse der Jahre 2010-2021 liegen vor. Die Jahresabschlüsse 2022 und
   > 2023 wurden vollständig erstellt und bereits dem Rechnungsprüfungsamt zur Prüfung übergeben.
 
-- Entwicklung des Vermögens (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 21, Vorbericht)_
+- Entwicklung des Vermögens (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 21, Vorbericht)_
 
   > Seit Erstellung der Eröffnungsbilanz hat sich das Eigenkapital bis zum HHJ 2022 erhöht.
   > Aufgrund des Jahresfehlbetrages im HHJ 2023 ist es jedoch leicht rückläufig.
 
-- Entwicklung des Eigenkapitals _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 21, Vorbericht)_
+- Entwicklung des Eigenkapitals _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 21, Vorbericht)_
 
   > Entwicklung des Eigenkapitals
   > EUR
@@ -5094,11 +12816,11 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > 2023
 
-- Entwicklung des Eigenkapitals (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 22, Vorbericht)_
+- Entwicklung des Eigenkapitals (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 22, Vorbericht)_
 
   > II. Haushaltsjahr 2025
 
-- Ergebnishaushalt _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 22, Vorbericht)_
+- Ergebnishaushalt _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 22, Vorbericht)_
 
   > Ergebnishaushalt
   > Der Ergebnishaushalt beinhaltet Erträge in Höhe von 494.759,9 TEUR und Aufwendungen in
@@ -5251,7 +12973,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 2.745.100
   > 47.824.800
 
-- Ergebnishaushalt (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 23, Vorbericht)_
+- Ergebnishaushalt (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 23, Vorbericht)_
 
   > Bilanzielle
   > Abschreibungen
@@ -5271,7 +12993,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > 
 
-- Leistungen aus dem Finanzausgleich _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 23, Vorbericht)_
+- Leistungen aus dem Finanzausgleich _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 23, Vorbericht)_
 
   > Leistungen aus dem Finanzausgleich
   >
@@ -5304,7 +13026,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Entscheidend für die Berechnung der Höhe der Schlüsselzuweisungen im HHJ 2025 ist das
   > Steueraufkommen 2023 im Landkreis.
 
-- Leistungen aus dem Finanzausgleich (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 24, Vorbericht)_
+- Leistungen aus dem Finanzausgleich (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 24, Vorbericht)_
 
   > Aufgrund erheblicher Mehrerträge bei der Gewerbesteuer, hauptsächlich in der Stadt Leuna, ist
   > die Steuerkraft im Landkreis Saalekreis insgesamt um 150,6 Mio. EUR im Vergleich zum Vorjahr
@@ -5385,7 +13107,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > 2.410.500
 
-- Kreisumlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 24, Vorbericht)_
+- Kreisumlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 24, Vorbericht)_
 
   > Kreisumlage
   >
@@ -5412,7 +13134,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 2025 eine Finanzausgleichsumlage in Höhe von 46,4 Mio. EUR. Nur allein daraus ergibt sich
   > eine Minderung der Erträge aus der Kreisumlage im HHJ 2026 um 18,1 Mio. EUR.
 
-- Kreisumlage (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 25, Vorbericht)_
+- Kreisumlage (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 25, Vorbericht)_
 
   > Umlagegrundlagen
   >
@@ -5526,7 +13248,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Steigra
   > Teutschenthal
 
-- Kreisumlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 25, Vorbericht)_
+- Kreisumlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 25, Vorbericht)_
 
   > Kreisumlage
   >
@@ -5617,7 +13339,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > SGB II von 4,2 Mio. EUR auf 3,7 Mio. EUR
   >  um 0,5 Mio. EUR
 
-- Kreisumlage (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 26, Vorbericht)_
+- Kreisumlage (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 26, Vorbericht)_
 
   > 
   >
@@ -5685,13 +13407,13 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Minderbedarf Honorare Musikschullehrer aufgrund Festeinstellung
   >  0,6 Mio. EUR
 
-- Kreisumlage (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 27, Vorbericht)_
+- Kreisumlage (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 27, Vorbericht)_
 
   > Investitionshaushalt
   > Folgende Bauinvestitionen sind für 2025 geplant:
   > 
 
-- Hochbau (Anlage 2) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 27, Vorbericht)_
+- Hochbau (Anlage 2) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 27, Vorbericht)_
 
   > Hochbau (Anlage 2)
   >
@@ -5776,7 +13498,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > FS G Merseburg
   > 1,000 TEUR (gesamt 2025-2029 – 60.000,0 TEUR)
 
-- Hochbau (Anlage 2) (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 28, Vorbericht)_
+- Hochbau (Anlage 2) (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 28, Vorbericht)_
 
   > 
   >
@@ -5822,7 +13544,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > 
 
-- Tiefbau (Anlage 2) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 28, Vorbericht)_
+- Tiefbau (Anlage 2) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 28, Vorbericht)_
 
   > Tiefbau (Anlage 2)
   >
@@ -5855,7 +13577,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > 
 
-- Verpflichtungsermächtigungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 28, Vorbericht)_
+- Verpflichtungsermächtigungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 28, Vorbericht)_
 
   > Verpflichtungsermächtigungen
   >
@@ -5876,7 +13598,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 460,0 TEUR
   > 200,0 TEUR
 
-- Bewegliches Anlagevermögen (Anlage 4) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 29, Vorbericht)_
+- Bewegliches Anlagevermögen (Anlage 4) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 29, Vorbericht)_
 
   > Bewegliches Anlagevermögen (Anlage 4)
   >
@@ -5980,7 +13702,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > 10,0 TEUR
 
-- Finanzierung der Investitionen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 29, Vorbericht)_
+- Finanzierung der Investitionen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 29, Vorbericht)_
 
   > Finanzierung der Investitionen
   > Unter Berücksichtigung der Fördermittel und der Zahlung Dritter bleibt insgesamt ein Finanzierungsbedarf im Investitionshaushalt in Höhe von 24.526,9 TEUR bestehen.
@@ -5997,12 +13719,12 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Mittel für kommunalen Straßenbau 2.410,5 TEUR
   > erwirtschaftete Abschreibungen über die Tilgung hinaus 3.475,1 TEUR
 
-- Finanzierung der Investitionen (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 30, Vorbericht)_
+- Finanzierung der Investitionen (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 30, Vorbericht)_
 
   > Finanzhaushalt/Verschuldung
   > 
 
-- Liquidität _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 30, Vorbericht)_
+- Liquidität _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 30, Vorbericht)_
 
   > Liquidität
   >
@@ -6044,7 +13766,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > -18.896,3
 
-- Verschuldung des Landkreises _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 30, Vorbericht)_
+- Verschuldung des Landkreises _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 30, Vorbericht)_
 
   > Verschuldung des Landkreises
   >
@@ -6154,7 +13876,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > Plan 2025
 
-- Verschuldung des Landkreises (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 31, Vorbericht)_
+- Verschuldung des Landkreises (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 31, Vorbericht)_
 
   > Entwicklung des Schuldendienstes (ordentliche Tilgung)
   > -TEUR-
@@ -6260,7 +13982,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > Plan 2025
 
-- Abschreibungen inkl. Wertveränderung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 31, Vorbericht)_
+- Abschreibungen inkl. Wertveränderung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 31, Vorbericht)_
 
   > Abschreibungen inkl. Wertveränderung
   >
@@ -6381,7 +14103,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Erträge aus Auflösung SoPo
   > davon
 
-- Abschreibungen inkl. Wertveränderung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 32, Vorbericht)_
+- Abschreibungen inkl. Wertveränderung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 32, Vorbericht)_
 
   > Erläuterungen zu den Budgets – Ergebnishaushalt
   > Querbudget 99-1 Personal
@@ -6448,7 +14170,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Stellen für befristete Beschäftigte werden gem. § 5 I S.4 KomHVO nachrichtlich aufgeführt und
   > vollständig in die Finanzplanung einbezogen.
 
-- Abschreibungen inkl. Wertveränderung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 33, Vorbericht)_
+- Abschreibungen inkl. Wertveränderung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 33, Vorbericht)_
 
   > Der Stellenplan der Kreisverwaltung Saalekreis für das Jahr 2025 umfasst insgesamt folgende
   > Stellen:
@@ -6608,7 +14330,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > Abbildung 2 – Planstellen und Stellen 2025 gesamt
 
-- Stellenentwicklung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 33, Vorbericht)_
+- Stellenentwicklung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 33, Vorbericht)_
 
   > Stellenentwicklung
   > Im Stellenplan 2025 ergeben sich Veränderungen gegenüber dem Haushaltsjahr 2024.
@@ -6630,7 +14352,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Bedarfe, die nach gegenwärtigem Kenntnisstand nicht dauerhaft entstehen oder deren weitere
   > Entwicklung nicht abschließend eingeschätzt werden kann, werden durch Ausbringung befristeter Stellen – abgebildet im informatorischen Teil – gedeckt.
 
-- Stellenentwicklung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 34, Vorbericht)_
+- Stellenentwicklung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 34, Vorbericht)_
 
   > Der Landkreis unterscheidet dabei fünf Kategorien von befristeten Bedarfen:
   > 
@@ -6681,7 +14403,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Sofern sich ein dauerhafter Bedarf aus den bestehenden Befristungen entwickelt, wird versucht, diesen durch freiwerdende Stellen und entsprechende Priorisierung der Bedarfe in den
   > künftigen Jahren zu decken.
 
-- Stellenentwicklung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 35, Vorbericht)_
+- Stellenentwicklung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 35, Vorbericht)_
 
   > Für 2025 stellt sich die Entwicklung der Stellen im informatorischen Teil wie folgt dar:
   >
@@ -6771,7 +14493,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > Abbildung 3 - Entwicklung der befristeten Stellen und Projektstellen (Stand 08/2024)
 
-- Durchschnittliche Stellenbesetzung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 35, Vorbericht)_
+- Durchschnittliche Stellenbesetzung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 35, Vorbericht)_
 
   > Durchschnittliche Stellenbesetzung
   > Die durchschnittliche Stellenbesetzung liegt bei rund 89 v. H. Dies ist auf die hohe Anzahl von
@@ -6795,7 +14517,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Verfügung, somit rund 670 VBE. Die nachfolgende Abbildung verdeutlicht dies anhand der
   > Sollarbeitstage.
 
-- Durchschnittliche Stellenbesetzung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 36, Vorbericht)_
+- Durchschnittliche Stellenbesetzung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 36, Vorbericht)_
 
   > Personalkapazitäten in Arbeitstagen
   > 27.779
@@ -6886,7 +14608,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Hinweis: In den Teilbudgets sind die Personalkosten und die Abschreibungen nicht
   > enthalten!
 
-- Durchschnittliche Stellenbesetzung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 37, Vorbericht)_
+- Durchschnittliche Stellenbesetzung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 37, Vorbericht)_
 
   > Querbudget 99-8 IT Miete und Wartung
   > in EUR
@@ -6971,7 +14693,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Landkreis 2023 erhalten hat, sollen in den Jahren 2024 bis 2026 Mittel für Mediation, Supervision und fachspezifische Fortbildung für das Ausländeramt jährlich 12,5 TEUR aufgewendet
   > werden.
 
-- III. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2028 _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 83, Vorbericht)_
+- III. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2028 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 83, Vorbericht)_
 
   > III. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2028
   > Die mittelfristige Finanzplanung bis zum Haushaltsjahr 2028 ist in den Erträgen und Aufwendungen nicht ausgeglichen.
@@ -7008,7 +14730,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > Die Rücklagemittel werden gemäß der vorliegenden Planung im HHJ 2026 vollständig aufgebraucht.
 
-- III. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2028 (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 84, Vorbericht)_
+- III. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2028 (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 84, Vorbericht)_
 
   > Bestand der Sonderrücklage für Investitionen
   > Stand 31.12.2023:
@@ -7025,7 +14747,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > -14.510,9 TEUR
   > 2.566,3 TEUR
 
-- Kreisumlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 84, Vorbericht)_
+- Kreisumlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 84, Vorbericht)_
 
   > Kreisumlage
   > Die Planung der Kreisumlage ist abhängig von der Entwicklung des Steuerkraft der kreisangehörigen Gemeinden. Maßgeblich ist hier das Gewerbesteueraufkommen.
@@ -7058,7 +14780,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Übertragung neuer Aufgaben auf die Landkreise und der Erfüllung von Aufgaben im
   > übertragenen Wirkungskreis ist ein auskömmlicher Finanzausgleich durch das Land herzustellen.
 
-- Soziale Leistungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 85, Vorbericht)_
+- Soziale Leistungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 85, Vorbericht)_
 
   > Soziale Leistungen
   > Im Bereich Jugend wird auch mit Blick auf die Reform des SGB VIII von jährlich erheblichen
@@ -7090,7 +14812,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Schuldendienst nicht mehr aus eigenen Mitteln erbracht werden kann und zukünftig über
   > Kassenkredite finanziert werden muss.
 
-- Entwicklung des Vermögens _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 85, Vorbericht)_
+- Entwicklung des Vermögens _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 85, Vorbericht)_
 
   > Entwicklung des Vermögens
   > Unter Berücksichtigung der bisherigen Jahresergebnisse sowie der Haushaltsplanung 2025 ist
@@ -7101,7 +14823,295 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > in der Lage sein, seinen Haushalt auszugleichen. Das bedeutet eine zunehmende Verschuldung
   > des Landkreises sowie eine Verschlechterung seiner Vermögenslage.
 
-- Allgemeine Angaben zum Landkreis Saalekreis _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 5, Vorbericht)_
+- Tabelle S. 7 Nr. 1 – Allgemeine Angaben zum Landkreis Saalekreis _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 7, Vorbericht)_
+
+
+| Gemeinden / Verbandsgemeinden im Landkreis Saalekreis |  |  |  |  |  |
+|---|---|---|---|---|---|
+| Körperschaft Mitgliedsgemeinden Einwohner Fläche Dichte |  |  |  |  |  |
+| EG | Stadt | Bad Dürrenberg | 11.771 | 36,15 | 325,62 |
+| EG | Goethestadt | Bad Lauchstädt | 8.991 | 85,40 | 105,28 |
+| EG | Stadt | Braunsbedra | 10.415 | 74,40 | 139,99 |
+| EG | Gemeinde | Kabelsketal | 8.993 | 51,02 | 176,26 |
+| EG | Stadt | Landsberg | 14.984 | 125,44 | 119,45 |
+| EG | Stadt | Leuna | 14.145 | 87,85 | 161,01 |
+| EG | Stadt | Merseburg | 34.414 | 53,75 | 640,26 |
+| EG | Stadt | Mücheln (Geiseltal) | 8.432 | 98,66 | 85,47 |
+| EG | Gemeinde | Petersberg | 9.328 | 102,69 | 90,84 |
+| EG | Stadt | Querfurt | 10.265 | 155,62 | 65,96 |
+| EG | Gemeinde | Salzatal | 11.220 | 109,39 | 102,57 |
+| EG | Gemeinde | Schkopau | 10.979 | 99,72 | 110,10 |
+| EG | Gemeinde | Teutschenthal | 12.712 | 90,67 | 140,20 |
+| EG | Stadt | Wettin-Löbejün | 9.709 | 127,14 | 76,36 |
+| VerbGem Weida-Land |  | Barnstädt | 962 | 18,22 | 52,80 |
+|  |  | Farnstädt | 1.479 | 27,12 | 54,54 |
+|  |  | Nemsdorf-Göhrendorf | 832 | 17,11 | 48,63 |
+|  |  | Obhausen | 2.187 | 37,38 | 58,51 |
+|  |  | Schraplau, Stadt | 1.068 | 7,06 | 151,27 |
+|  |  | Steigra | 1.090 | 29,65 | 36,76 |
+| Verband |  |  | 7.618 | 136,54 | 55,79 |
+| Saalekreis |  |  | 183.976 | 1.434,44 | 128,26 |
+| EG Einheitsgemeinde Fläche in qkm zum 31.12.2022 VerbGem Verbandsgemeinde Einwohner zum 30.06.2023 |  |  |  |  |  |
+
+- Tabelle S. 21 Nr. 1 – Entwicklung des Eigenkapitals – Entwicklung des Eigenkapitals _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 21, Vorbericht)_
+
+
+| EUR |  | 2019 | 2020 | 2021 |  |  | 2022 |  |
+|---|---|---|---|---|---|---|---|---|
+| Eigenkapital |  | 113.878.566,35 | 124.407.871,47 | 130.081.370,8 | 1 |  | 135.548.488,26 | 134.279.146,45 |
+| Rücklagen | 21.872.558,38 |  | 21.872.558,38 | 26.562.807,85 |  | 31.619.552,04 |  |  |
+| Sonderrücklage | 4.173.365,90 |  | 5.085.716,32 | 6.489.422,88 |  | 14.352.279,38 |  |  |
+| Jahresüberschuss | 2.897.967,66 |  | 10.449.415,12 | 5.801.276,91 |  | 5.438.727,14 |  |  |
+
+- Tabelle S. 21 Nr. 2 – Entwicklung des Eigenkapitals – Bilanzkennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 21, Vorbericht)_
+
+
+| Bilanzkennzahlen in v. H. | Bilanz 2015 | Bilanz 2016 | Bilanz 2017 | Bilanz 2018 | Bilanz 2019 | Bilanz 2020 | Bilanz 2021 | Bilanz 2022 | Bilanz 2023 | Entwicklung 2022/2023 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Anlagenintensität | 80,22 | 80,72 | 78,49 | 76,14 | 74,66 | 72,76 | 75,74 | 75,06 | 76,78 | 1,72 |
+| Eigenkapitalquote I | 67,24 | 67,88 | 69,68 | 72,7 | 75,47 | 77,41 | 77,91 | 77,54 | 76,98 | -0,56 |
+| Eigenkapitalquote II | 31,41 | 33,23 | 34,92 | 37,4 | 36,88 | 39,04 | 39,60 | 39,42 | 38,55 | -0,87 |
+| Fremdkapitalquote | 31,02 | 29,56 | 28,74 | 25,91 | 22,37 | 19,95 | 20,62 | 20,64 | 20,40 | -0,24 |
+| Verschuldungsgrad | 45,75 | 42,99 | 41,25 | 35,64 | 29,65 | 25,77 | 26,46 | 26,62 | 26,50 | -0,12 |
+| Deckungsgrad A | 84,52 | 85,2 | 88,78 | 95,48 | 101,07 | 106,40 | 102,86 | 103,31 | 100,26 | -3,05 |
+| Liquidität 1. Grades | 92,65 | 98,83 | 110 | 150,42 | 149,93 | 193,02 | 135,71 | 178,45 | 156,42 | -22,03 |
+| Liquidität 2. Grades | 139,78 | 159,26 | 182,88 | 224 | 273,72 | 340,94 | 257,38 | 288,02 | 274,51 | -13,51 |
+
+- Tabelle S. 22 Nr. 1 – Ergebnishaushalt _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 22, Vorbericht)_
+
+
+| Pos. | Inhalt | Erträge 2024 | Erträge 2025 | Differenz |
+|---|---|---|---|---|
+| 1 | Steuern und ähnliche Abgaben (Sonder- bedarfs-/Bundesergänzungszuweisungen, Umsetzung SGB II) | 4.182.000 | 3.692.000 | -490.000 |
+| 2 | Zuwendungen und allgemeine Umlagen | 323.454.700 | 375.519.300 | 52.064.600 |
+| 3 | sonstige Transfererträge | 5.129.700 | 5.494.300 | 364.600 |
+| 4 | öffentlich-rechtliche Leistungsentgelte | 19.660.500 | 21.725.500 | 2.065.000 |
+| 5 | privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen | 63.658.500 | 74.759.000 | 11.100.500 |
+| 6 | sonstige ordentliche Erträge | 10.424.500 | 12.369.800 | 1.945.300 |
+| 7 | Finanzerträge | 1.147.300 | 1.200.000 | 52.700 |
+| 8 | aktivierte Eigenleistungen, Bestandsverände- rungen | 0 | 0 | 0 |
+| 9 | ordentliche Erträge | 427.657.200 | 494.759.900 | 67.102.700 |
+
+- Tabelle S. 22 Nr. 2 – Ergebnishaushalt _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 22, Vorbericht)_
+
+
+| Pos. | Inhalt |  | Aufwendungen |  | Aufwendungen | Differenz |
+|---|---|---|---|---|---|---|
+|  |  |  | 2024 |  | 2025 |  |
+| 10 | Personalaufwendungen | 70.619.900 |  | 74.839.700 |  | 4.219.800 |
+| 11 | Versorgungsaufwendungen | 0 |  | 0 |  | 0 |
+| 12 | Aufwendungen für Sach- und Dienstleistungen | 47.285.000 |  | 61.660.100 |  | 14.375.100 |
+| 13 | Transferaufwendungen | 158.525.800 |  | 179.540.200 |  | 21.014.400 |
+| 14 | sonstige ordentliche Aufwendungen | 138.867.700 |  | 144.191.800 |  | 5.324.100 |
+| 15 | Zinsen und sonstige Finanzaufwendungen | 621.100 |  | 767.400 |  | 146.300 |
+| 16 | bilanzielle Abschreibungen | 13.848.900 |  | 16.594.000 |  | 2.745.100 |
+| 17 | ordentliche Aufwendungen | 429.768.400 |  | 477.593.200 |  | 47.824.800 |
+
+- Tabelle S. 24 Nr. 1 – Leistungen aus dem Finanzausgleich _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 24, Vorbericht)_
+
+
+| -EUR- |  | Festsetzung |  | Festsetzung |  | Festsetzung | Planung 2025 |
+|---|---|---|---|---|---|---|---|
+|  |  | 2022 |  | 2023 |  | 2024 |  |
+| Auftragskostenpauschale | 23.461.191 |  | 24.564.264 |  | 31.743.129 |  | 32.702.400 |
+| BEZ SGB II | 4.281.157 |  | 4.714.761 |  | 0 |  | 0 |
+| BEZ Hilfe zur Erziehung | 7.691.194 |  | 7.864.028 |  | 10.287.775 |  | 10.239.500 |
+| BEZ Schülerbeförderung | 1.982.226 |  | 2.019.183 |  | 2.156.602 |  | 2.123.800 |
+| BEZ Kreisstraßen | 2.611.889 |  | 2.608.642 |  | 2.613.724 |  | 2.614.900 |
+| Schlüsselzuweisungen | 5.650.678 |  | 15.570.213 |  | 21.877.009 |  | 0 |
+|  | 45.678.335 |  | 57.341.091 |  | 68.678.239 |  | 47.680.600 |
+| Kommunalpauschale | 923.014 |  | 0 |  | 0 |  | 0 |
+| Investitionspauschale | 3.076.821 |  | 4.114.609 |  | 4.116.651 |  | 4.130.400 |
+| Kommunaler Straßenbau | 0 |  | 2.411.631 |  | 2.409.430 |  | 2.410.500 |
+
+- Tabelle S. 25 Nr. 1 – Kreisumlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 25, Vorbericht)_
+
+
+| Umlagegrundlagen | SKZ 2023 | SKZ 2024 | Vorl. 2025 |  | Abweichung 2024 / 2025 |
+|---|---|---|---|---|---|
+| SKZ Grundsteuer A | 2.492.997 | 2.541.937 | 2.524.014 | -17.923 |  |
+| SKZ Grundsteuer B | 21.052.918 | 21.248.440 | 21.237.057 | -11.383 |  |
+| SKZ Gewerbesteuer | 89.232.413 | 127.192.678 | 270.263.061 | 143.070.383 |  |
+| Anteile der Einkommenssteuer | 62.073.717 | 62.902.714 | 70.403.714 | 7.501.000 |  |
+| Anteile an der Umsatzsteuer | 16.027.415 | 14.744.002 | 14.831.790 | 87.788 |  |
+| Zuweisung zum Ausgleich weiterer Steuerausfälle | 3.089.829 | 0 | 0 | 0 |  |
+| Schlüsselzuweisungen | 25.061.694 | 23.141.910 | 27.553426 | 4.411.516 |  |
+|  | 219.030.983 | 251.771.681 | 406.813.062 |  | 155.041.381 |
+
+- Tabelle S. 25 Nr. 2 – Kreisumlage – 219.030.983 251.771.681 406.813.062 155.041.381 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 25, Vorbericht)_
+
+
+|  |  | Festsetzung |  | vorläufige KUL | Differenz |
+|---|---|---|---|---|---|
+|  |  | 2024 |  | 2025 |  |
+| Bad Dürrenberg, Stadt | 4.376.132,00 |  | 4.948.682,86 |  | 572.550,86 |
+| Bad Lauchstädt, Goethestadt | 3.525.398,00 |  | 3.898.519,22 |  | 373.121,22 |
+| Barnstädt | 332.392,00 |  | 359.372,00 |  | 26.980,00 |
+| Braunsbedra, Stadt | 4.345.125,00 |  | 4.147.544,95 |  | -197.580,05 |
+| Farnstädt | 603.834,00 |  | 803.100,17 |  | 199.266,17 |
+| Kabelsketal | 6.659.628,00 |  | 5.315.869,99 |  | -1.343.758,01 |
+| Landsberg, Stadt | 9.789.759,00 |  | 11.913.688,57 |  | 2.123.929,57 |
+| Leuna, Stadt | 28.522.917,00 |  | 85.911.386,96 |  | 57.388.469,96 |
+| Wettin-Löbejün, Stadt | 3.719.020,00 |  | 4.263.519,20 |  | 544.499,20 |
+| Merseburg, Stadt | 16.565.208,00 |  | 17.917.664,80 |  | 1.352.456,80 |
+| Mücheln (Geiseltal), Stadt | 3.278.186,00 |  | 3.793.841,82 |  | 515.655,82 |
+| Nemsdorf-Göhrendorf | 280.652,00 |  | 313.877,21 |  | 33.225,21 |
+| Obhausen | 803.870,00 |  | 896.214,00 |  | 92.344,00 |
+| Petersberg | 3.400.923,00 |  | 4.375.361,25 |  | 974.438,25 |
+| Querfurt, Stadt | 3.894.770,00 |  | 4.560.779,00 |  | 666.009,00 |
+| Salzatal | 4.376.002,00 |  | 4.972.414,35 |  | 596.412,35 |
+| Schkopau | 7.935.051,00 |  | 11.219.988,66 |  | 3.284.937,66 |
+| Schraplau, Stadt | 307.131,00 |  | 433.305,08 |  | 126.174,08 |
+| Steigra | 482.059,00 |  | 504.575,66 |  | 22.516,66 |
+| Teutschenthal | 4.653.189,00 |  | 6.503.103,59 |  | 1.849.914,59 |
+| Kreisumlage | 107.851.246,00 |  | 177.052.809,34 |  | 69.201.563,34 |
+
+- Tabelle S. 30 Nr. 1 – Liquidität _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 30, Vorbericht)_
+
+
+| TEUR | HHJ |  | HHJ | HH 2025 | HHJ 2026 | HHJ 2027 | HHJ 2028 |
+|---|---|---|---|---|---|---|---|
+|  | 2023 |  | 2024 |  |  |  |  |
+| Finanzmittelbestand | 35.919,8 | 27.655,7 |  | 30.202,0 | 10.388,5 | 231,6 | -18.896,3 |
+
+- Tabelle S. 30 Nr. 2 – Verschuldung des Landkreises – Entwicklung der Verschuldung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 30, Vorbericht)_
+
+
+| -TEUR- | Ist 2018 + HER | Ist 2018 | Ist 2019 + HER | Ist 2020 + HER | Ist 2021 + HER | Ist 2022 + HER | Ist 2023 + HER | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|---|---|---|---|---|
+|  |  | + HER |  |  |  |  |  |  |  |
+| Verschuldung | 51.150,2 | 51.150,2 | 48.167,6 | 47.816,2 | 47.771,2 | 48.624,7 | 48.897,4 | 45.197,4 | 41.997,4 |
+| Einwohner | 184.582 | 184.582 | 183.815 | 183.434 | 182.814 | 183.974 | 183.974 | 178.748 | 177.541 |
+| EUR/EW | 277,11 | 277,11 | 262,04 | 260,67 | 261,31 | 264,30 | 265,78 | 252,85 | 236,55 |
+
+- Tabelle S. 31 Nr. 1 – Verschuldung des Landkreises – Entwicklung des Schuldendienstes (ordentliche Tilgung) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 31, Vorbericht)_
+
+
+| -TEUR- | 2018 |  | 2019 |  | Ist 2020 | Ist 2021 | Ist 2022 |  | Ist 2023 |  | Plan 2024 |  | Plan |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  |  |  |  |  | 2025 |
+| Schuldendienst |  | 5.693,9 |  | 6.279,9 | 5.208,7 | 4.039,6 |  | 3.995,1 |  | 4.074,6 | 4.226,5 |  | 3.856,7 |
+| Zinsen (inkl. Negativzins) |  | 506,7 |  | 382,2 | 307,3 | 244,6 |  | 230,8 |  | 347,3 | 526,5 |  | 656,7 |
+| Tilgung | 5.187,2 | 5.187,2 | 5.897,7 | 5.897,7 | 4.901,4 | 3.795,0 | 3.764,3 |  | 3.727,3 | 3.727,3 | 3.700,0 | 3.200,0 | 3.200,0 |
+
+- Tabelle S. 31 Nr. 3 – Abschreibungen inkl. Wertveränderung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 31, Vorbericht)_
+
+
+| in TEUR |  | Plan 2024 | Plan 2025 | Finanzplan 2026 |  | Finanzplan 2027 |  | Finanzplan 2028 |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  | Finanzplan |  | Finanzplan |  |
+|  |  |  |  |  | 2026 |  | 2027 |  |
+| Abschreibungen |  | 13.848,9 | 16.594,0 | 17.061,6 |  | 17.388,1 |  | 19.883,8 |
+| Wertveränderungen |  | 50,0 | 194,1 | 0,0 |  | 22,9 |  | 0,0 |
+| Erträge aus Auflösung SoPo |  | 7.764,4 | 10.113,0 | 10.243,0 |  | 10.536,0 |  | 12.787,7 |
+| davon |  |  |  |  |  |  |  |  |
+| Auflösung von Sonderposten |  | 5.282,4 | 7.475,8 | 7.478,7 |  | 7.613,1 |  | 9.700,1 |
+| Auflösung von Sonderposten aus der Investpauschale |  | 2.044,1 | 2.180,1 | 2.336,0 |  | 2.500,7 |  | 2.665,4 |
+| Auflösung von sonst. Sonder- posten |  | 437,9 | 457,1 | 428,3 |  | 422,2 |  | 422,2 |
+|  | Nettoabschreibungen | 6.134,5 | 6.675,1 | 6.818,6 |  | 6.875,0 |  | 7.096,1 |
+|  | inkl. Wertveränderungen |  |  |  | 6.818,6 |  | 6.875,0 |  |
+| Tilgung |  | 3.700,0 | 3.200,0 | 3.250,0 |  | 3.400,0 |  | 5.350,0 |
+|  |  |  |  |  | 3.250,0 |  | 3.400,0 |  |
+
+- Tabelle S. 32 Nr. 1 – Abschreibungen inkl. Wertveränderung – Querbudget 99-1 Personal _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 32, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 99-1 Personalbudget – Erträge | 2.264.542,99 | 2.125.800 | 2.306.200 |
+| 99-1 Personalbudget – Aufwendungen | 62.754.068,90 | 69.619.900 | 74.322.900 |
+| 99-1 Personalbudget – Budget - Zuschuss/Überschuss | -60.489.525,91 | -67.494.100 | -72.016.700 |
+
+- Tabelle S. 33 Nr. 1 – Abschreibungen inkl. Wertveränderung – Stellen: _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 33, Vorbericht)_
+
+
+| Stellenart | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|---|
+| Planstellen Beamte | 143,000 | 141,000 | 141,000 | 135,000 | 135,000 | 133,000 |
+| Planstellen Beamte Sondervermögen | 9,000 | 8,000 | 8,000 | 6,000 | 6,000 | 6,000 |
+| Stellen Beschäftigte | 754,591 | 757,141 | 783,191 | 798,146 | 823,996 | 863,497 |
+| Stellen Beschäftigte Sondervermögen | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |
+| Dauerstellen gesamt | 906,591 | 906,141 | 932,191 | 939,146 | 964,996 | 1002,497 |
+| davon |  |  |  |  |  |  |
+| - neue Dauerstellen | 0,000 | 0,000 | 26,050 | 4,000 | 25,850 | 37,501 |
+| - Stellenpool (Auslernerstellen) | 5,000 | 10,000 | 10,000 | 10,000 | 10,000 | 10,000 |
+| - BEM-Stellen | 6,000 | 6,000 | 6,000 | 7,000 | 10,000 | 10,000 |
+| nachrichtlich |  |  |  |  |  |  |
+| Ist-Besetzung der Soll-Stellen (jeweils zum 30.06. des Vorjahres) | 818,981 | 809,798 | 824,299 | 832,611 | 847,365 | 858,831 |
+| anteilige Besetzung in v.H. | 90,34 | 89,37 | 88,43 | 89,32 | 90,23 | 89,00 |
+
+- Tabelle S. 35 Nr. 1 – Stellenentwicklung – Für 2025 stellt sich die Entwicklung der Stellen im informatorischen Teil wie folgt dar: _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 35, Vorbericht)_
+
+
+| Stellenart | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|---|
+| befristete Stellen – haushaltsfinanziert | 26,100 | 38,800 | 27,500 | 35,090 | 32,590 | 56,801 |
+| Einarbeitungsstellen (inkl. ATZ) | 16,300 | 16,000 | 11,000 | 9,300 | 3,500 | 7,000 |
+| befristete Stellen | 42,400 | 54,800 | 38,500 | 44,390 | 36,090 | 63,801 |
+| Stellenart | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| (teil-)refinanzierte Projektstellen | 16,800 | 15,300 | 24,150 | 21,200 | 17,600 | 19,800 |
+
+- Tabelle S. 36 Nr. 1 – Durchschnittliche Stellenbesetzung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 36, Vorbericht)_
+
+
+|  | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ergebnis | 37 | 8 | 21 | 30 | 34 | 48 | 42 | 42 | 38 | 47 | 44 |
+
+- Tabelle S. 37 Nr. 1 – Durchschnittliche Stellenbesetzung – Querbudget 99-8 IT Miete und Wartung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 37, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 99-8 IT Miete & Wartung – Erträge | 7.199,50 | 16.500 | 16.500 |
+| 99-8 IT Miete & Wartung – Aufwendungen | 844.451,62 | 1.238.300 | 1.217.000 |
+| 99-8 IT Miete & Wartung – Budget - Zuschuss/Überschuss | -837.252,12 | -1.221.800,00 | -1.200.500,00 |
+
+- Tabelle S. 37 Nr. 2 – Durchschnittliche Stellenbesetzung – Querbudget 99-9 Qualifizierung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 37, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 |
+|---|---|---|
+| 99-9 Qualifizierung – Erträge | 0,00 | 0 |
+| 99-9 Qualifizierung – Aufwendungen | 296.482,49 | 444.900 |
+| 99-9 Qualifizierung – Budget - Zuschuss/Überschuss | -296.482,49 | -444.900,00 |
+
+- Karte Landkreis Saalekreis mit Städten und Gemeinden _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 6, Vorbericht)_
+
+  > Karte des Landkreises mit Gemeindegrenzen (Allgemeine Angaben). Beschriftet: Wettin-Löbejün, Petersberg, Salzatal, Landsberg, Teutschenthal, Kabelsketal, Goethestadt Bad Lauchstädt, Schkopau sowie weitere Gemeinden; eine Verbandsgemeinde farbig hervorgehoben. Keine Zahlenwerte.
+
+- Kreisdiagramm ordentliche Erträge 2025 nach Ertragsarten _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 22, Vorbericht)_
+
+  > Kreisdiagramm ohne Zahlenbeschriftung. Segmente: Zuwendungen und allgemeine Umlagen (größter Anteil), Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen, Sonstige Transfererträge, Öffentlich-rechtliche Leistungsentgelte, Steuern und ähnliche Abgaben, Finanzerträge, Sonstige ordentliche Erträge. Werte siehe Tabelle Erträge auf derselben Seite.
+
+- Kreisdiagramm ordentliche Aufwendungen 2025 nach Aufwandsarten _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 23, Vorbericht)_
+
+  > Kreisdiagramm ohne Zahlenbeschriftung. Segmente: Transferaufwendungen (größter Anteil), Sonstige ordentliche Aufwendungen, Personalaufwendungen, Aufwendungen für Sach- und Dienstleistungen, Bilanzielle Abschreibungen, Zinsen und sonstige Finanzaufwendungen. Werte siehe Tabelle Aufwendungen S. 22.
+
+- Säulendiagramm Tilgung und Zinsen 2018 bis Plan 2025 (TEUR) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 31, Vorbericht)_
+
+> Gestapelte Säulen Tilgung/Zinsen in TEUR, Achse 0–7.000. Werte lt. Tabelle über der Grafik (S. 31):
+
+| Jahr | Tilgung | Zinsen (inkl. Negativzins) |
+|---|---|---|
+| 2018 | 5.187,2 | 506,7 |
+| 2019 | 5.897,7 | 382,2 |
+| 2020 | 4.901,4 | 307,3 |
+| 2021 | 3.795,0 | 244,6 |
+| Ist 2022 | 3.764,3 | 230,8 |
+| Ist 2023 | 3.727,3 | 347,3 |
+| Plan 2024 | 3.700,0 | 526,5 |
+| Plan 2025 | 3.200,0 | 656,7 |
+
+- Abbildung 5 – altersbedingte Personalabgänge (Personalabgang durch Erreichen der Regelaltersgrenze) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 36, Vorbericht)_
+
+> Säulendiagramm mit Trendlinie, Datentabelle in der Grafik (Ergebnis):
+
+| 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 37 | 8 | 21 | 30 | 34 | 48 | 42 | 42 | 38 | 47 | 44 |
+
+- Allgemeine Angaben zum Landkreis Saalekreis _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 5, Vorbericht)_
 
   > 5
   >
@@ -7190,13 +15200,13 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > . Einkaufszentrum Halle-Peißen mit ca. 53.000 m²
   > Einzelhandels:
 
-- Allgemeine Angaben zum Landkreis Saalekreis _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 6, Vorbericht)_
+- Allgemeine Angaben zum Landkreis Saalekreis _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 6, Vorbericht)_
 
   > 6
   >
   > Städte und Gemeinden/Verbandsgemeinde des Landkreises Saalekreis
 
-- Allgemeine Angaben zum Landkreis Saalekreis _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 7, Vorbericht)_
+- Allgemeine Angaben zum Landkreis Saalekreis _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 7, Vorbericht)_
 
   > 7
   >
@@ -7430,14 +15440,14 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Einwohner zum
   > 30.06.2023
 
-- Budgetierungsrichtlinie – Budgetierungsrichtlinie des Landkreises Saalekreis (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 11, Vorbericht)_
+- Budgetierungsrichtlinie – Budgetierungsrichtlinie des Landkreises Saalekreis (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 11, Vorbericht)_
 
   > Budgetierungsrichtlinie des Landkreises Saalekreis
   > Der Landkreis Saalekreis stellte mit Wirkung vom 01.01.2010 sein Haushalts- und
   > Rechnungswesen vom bisherigen kameralen System auf die doppelte Buchführung (Doppik)
   > um. In diesem Zuge erfolgte auch die Budgetierung des gesamten Haushaltes.
 
-- Budgetierungsrichtlinie – 1. Vorbemerkung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 11, Vorbericht)_
+- Budgetierungsrichtlinie – 1. Vorbemerkung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 11, Vorbericht)_
 
   > 1. Vorbemerkung
   > Durch die Budgetierung und die damit verbundene dezentrale Ressourcenverantwortung
@@ -7450,7 +15460,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > werden die notwendigen Ressourcen übertragen.
   > Die Handlungsspielräume bezüglich des Mitteleinsatzes werden in dieser Richtlinie verbindlich geregelt.
 
-- Budgetierungsrichtlinie – 2. Definitionen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 11, Vorbericht)_
+- Budgetierungsrichtlinie – 2. Definitionen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 11, Vorbericht)_
 
   > 2. Definitionen
   > Der gesamte Haushalt ist in 10 Teilhaushalte gegliedert. Ein Teilhaushalt erstreckt sich je
@@ -7481,7 +15491,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Eine Übersicht der Berechtigungs- bzw. Querbudgets ist dem Haushaltsplan beigefügt
   > (Budgetübersicht).
 
-- Budgetierungsrichtlinie – 3. Budgetverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 11, Vorbericht)_
+- Budgetierungsrichtlinie – 3. Budgetverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 11, Vorbericht)_
 
   > 3. Budgetverantwortung
   > Verantwortlich sind für die Berechtigungs- bzw. Querbudgets:
@@ -7491,7 +15501,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > durch die Budgetierung unberührt. Weiterhin ist die Organisationsbefugnis des Landrates
   > durch die Budgetierung nicht beeinträchtigt.
 
-- Budgetierungsrichtlinie – 3. Budgetverantwortung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 12, Vorbericht)_
+- Budgetierungsrichtlinie – 3. Budgetverantwortung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 12, Vorbericht)_
 
   > Die Budgetverantwortlichen tragen die Verantwortung für das Aufstellen und Erreichen der
   > Budgetziele. Sie sind im Rahmen des festgelegten Budgets für die Planung, Durchführung
@@ -7508,7 +15518,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Die Bewirtschaftungs- und Eingriffsrechte des Amtes für Finanzwesen, vor allem zur
   > Sicherung des Ergebnisausgleichs, bleiben bestehen.
 
-- Budgetierungsrichtlinie – 4. Bewirtschaftung der Budgets _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 12, Vorbericht)_
+- Budgetierungsrichtlinie – 4. Bewirtschaftung der Budgets _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 12, Vorbericht)_
 
   > 4. Bewirtschaftung der Budgets
   > Über die Berechtigungs- bzw. Querbudgets kann vom Budgetverantwortlichen frei, das
@@ -7519,7 +15529,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Deckung über das Quer- bzw. Berechtigungsbudget. Eine Sollveränderung ist dem Amt für
   > Finanzwesen anzuzeigen.
 
-- Budgetierungsrichtlinie – 4.1 Zweckbindung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 12, Vorbericht)_
+- Budgetierungsrichtlinie – 4.1 Zweckbindung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 12, Vorbericht)_
 
   > 4.1 Zweckbindung
   > Alle Erträge eines Berechtigungs- bzw. Querbudgets werden zweckgebunden zugunsten der
@@ -7531,7 +15541,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Einzahlungen für Investitionen werden ebenfalls als zweckgebunden zugunsten investiver
   > Auszahlungen innerhalb eines Quer- bzw. Berechtigungsbudgets erklärt.
 
-- Budgetierungsrichtlinie – 4.2. Deckungsfähigkeit (Sollveränderung) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 12, Vorbericht)_
+- Budgetierungsrichtlinie – 4.2. Deckungsfähigkeit (Sollveränderung) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 12, Vorbericht)_
 
   > 4.2. Deckungsfähigkeit (Sollveränderung)
   > Aufwendungen sowie Auszahlungen für Investitionen sind innerhalb eines Berechtigungsbzw. innerhalb eines Querbudgets gegenseitig deckungsfähig. Die Inanspruchnahme darf
@@ -7541,7 +15551,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Innerhalb eines Berechtigungsbudget werden zahlungswirksame Aufwendungen für
   > einseitig deckungsfähig zugunsten von Auszahlungen für eigene Investitionen des
 
-- Budgetierungsrichtlinie – 4.2. Deckungsfähigkeit (Sollveränderung) (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 13, Vorbericht)_
+- Budgetierungsrichtlinie – 4.2. Deckungsfähigkeit (Sollveränderung) (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 13, Vorbericht)_
 
   > Berechtigungsbudget
   > anzuzeigen.
@@ -7579,7 +15589,7 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > durchzuführen.
   > Die Genehmigung erfolgt gemäß Haushaltssatzung.
 
-- Budgetierungsrichtlinie – 4.4 Übertragbarkeit _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 13, Vorbericht)_
+- Budgetierungsrichtlinie – 4.4 Übertragbarkeit _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 13, Vorbericht)_
 
   > 4.4 Übertragbarkeit
   > Die Ansätze für Auszahlungen von Investitionen bleiben gem. § 19 (2) KomHVO kraft
@@ -7598,19 +15608,19 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > und baulichen Anlagen ohne wesentliche Wertsteigerung in Höhe der verfügbaren
   > Mittel, wenn die Maßnahme im abgelaufenen Haushaltsjahr bereits begonnen wurde.
 
-- Budgetierungsrichtlinie – 5. Eingriffsmöglichkeiten _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 13, Vorbericht)_
+- Budgetierungsrichtlinie – 5. Eingriffsmöglichkeiten _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 13, Vorbericht)_
 
   > 5. Eingriffsmöglichkeiten
   > Grundsätzlich sollen unterjährige Eingriffe, da sie dem Prinzip der Budgetierung entgegenstehen, die absolute Ausnahme darstellen. Ein Eingriffsgrund kann durch außergewöhnliche
   > äußere Einflüsse, wie z. B. einen starken Wegbruch in den Finanzierungsmitteln gegeben
   > sein.
 
-- Budgetierungsrichtlinie – 5. Eingriffsmöglichkeiten (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 14, Vorbericht)_
+- Budgetierungsrichtlinie – 5. Eingriffsmöglichkeiten (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 14, Vorbericht)_
 
   > Als Maßnahmen kommen in Betracht:
   > haushaltswirtschaftliche Sperre, Einzelfallentscheidungen, Entscheidungsvorbehalte, vorläufiger Entzug der Budgetverantwortung.
 
-- Budgetierungsrichtlinie – 6. Berichtswesen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 14, Vorbericht)_
+- Budgetierungsrichtlinie – 6. Berichtswesen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 14, Vorbericht)_
 
   > 6. Berichtswesen
   > Die Verantwortlichen überwachen monatlich ihr Budget.
@@ -7631,6 +15641,139 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >
   > Hartmut Handschak
   > Landrat
+
+- Berechtigungsbudgets _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 15, Vorbericht)_
+
+  > 15
+  >
+  > Berechtigungsbudgets 2025
+  > Amt
+  > 01-1 Stabsstelle Landrat / Beteiligungen
+  >
+  > zugehörige Produkte
+  > 11111, 11114, 11183, 57311
+  >
+  > 01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA
+  >
+  > 11112, 11122
+  >
+  > Stabsstelle für Informationssicherheit und Informationsfreiheit (Open
+  > 01-3
+  > Government), Datenschutz
+  >
+  > 11163 ,11164
+  >
+  > 02-1 Personalamt
+  > 02-2 Rechtsamt
+  > 02-3 Amt für Finanzwesen
+  > 02-4 Amt für IT und Kommunikation
+  > 02-5 Stabsstelle Organisation und Controlling
+  >
+  > 11141
+  > 11132, 11142 ,11151, 51151
+  > 11121
+  > 11161
+  > 11162, 12121
+  >
+  > 03-1 Amt für Brand- und Katastrophenschutz
+  > 03-2 Straßenverkehrsamt
+  > 03-3 Öffentliche Ordnung
+  >
+  > 12621, 12711, 12811
+  > 12251, 12261
+  > 12211, 12212, 12271
+  >
+  > 04
+  >
+  > 216, 217, 219, 221, 231, 24111, 24211, 24321,
+  > 24322, 263, 27111, 367, 424
+  >
+  > Amt für Bildung und Ausbildungsförderung
+  >
+  > 05-1 Stabsstelle Wirtschaftsförderung, Kultur, Tourismus und Sport, Museum Merseburg
+  > 05-2 Burg Querfurt und Bauernmuseum
+  >
+  > 25211, 28121, 42111, 53611, 57111, 57511
+  > 25212, 25213
+  >
+  > 06-2 Ausländeramt
+  >
+  > 31111, 31121, 31141, 31151, 31161, 31411,
+  > 33111, 34311, 34411, 34511, 34611, 35171
+  > 12272, 12281, 31311, 31321, 31322, 31331,
+  > 31332, 31341, 31342, 31351, 31352, 31551
+  >
+  > 06-3 Stabsstelle Soziale Steuerung, ÖPNV
+  > 06-4 SGB II
+  >
+  > 35172, 54711
+  > 31211,31221,31231,31241,31251,31261
+  >
+  > 07
+  >
+  > 34111, 36111, 36231, 36251, 36311, 36321,
+  > 36331, 36332, 36341, 36342, 36343, 36351,
+  > 36352, 36353, 36354, 36371
+  >
+  > 06-1 Sozialamt
+  >
+  > Jugendamt
+  >
+  > 08-1 Veterinär-u.Lebensmittelüberwachungsamt
+  > 08-2 Gesundheitsamt
+  >
+  > 12231, 12232, 12241
+  > 41411, 41431, 41441
+  >
+  > 09-1 Amt für Bauordnung und Denkmalschutz
+  > 09-2 Bauamt
+  >
+  > 12622, 51111, 52111, 52211, 52311
+  > 11131, 11171, 11172, 11182, 54211
+  > 53710, 53711, 55211, 55411, 55511, 56141,
+  > 56151
+  >
+  > 09-3 Umweltamt
+  > 10
+  >
+  > zentrale Finanzleistungen
+  >
+  > 61111,61211
+  >
+  > Bei den Berechtigungsbudgets werden die beweglichen Investitionen, welche durch das Fachamt selbst beschafft werden, dem gleichen
+  > Berechtigungsbudget zugeordnet, sollten sich Probleme mit der Deckungsfähigkeit ergeben ist dies durch Prioritäten zu lösen
+  >
+  > Querbudgets
+  > Amt
+  > 99-1 Personal
+  >
+  > 99-2 Abschreibungen + Wertveränderung
+  > 99-3 interne Leistungsverrechnung
+  >
+  > zugehörige Produkte
+  > 50+51+501903+541105+545501+545502+
+  > 414005+414101+414105+448101+448111+
+  > 448201+448401+448501+448804
+  > ohne 501900,501901,501902,501904,501907,
+  > 501908,503902,503903,503904
+  > SK 4531+4534+5711+4571+4581+5471
+  > SK 481100+581100+581102
+  >
+  > 99-4 Bauinvestionen Hoch- Tiefbau
+  >
+  > alle Produkte
+  >
+  > 99-5 Investitionen IT + Möbel Verwaltung
+  >
+  > alle Produkte
+  >
+  > 99-8 IT Miete & Wartung
+  >
+  > alle Produkte der Kernverwaltung
+  >
+  > 99-9 Qualifizierung
+  >
+  > alle Produkte
 
 ### 2026
 
@@ -9800,6 +17943,589 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > in der Lage sein, seinen Haushalt auszugleichen. Das bedeutet eine zunehmende Verschuldung
   > des Landkreises sowie eine Verschlechterung seiner Vermögenslage.
 
+- Tabelle zu: Abwägungsprozess zur Festsetzung der Hebesätze der _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 3, Vorbericht)_
+
+
+| Abweichung |  |  |  |  |
+|---|---|---|---|---|
+| Umlagegrundlagen SKZ 2024 SKZ 2025 vorl. SKZ | 2026 |  |  |  |
+| 2025 / | 2026 |  |  |  |
+| SKZ Grundsteuer A | 2.541.937 | 2.524.009 | 2.451.751 | -72.258 |
+| SKZ Grundsteuer B | 21.248.440 | 21.235.398 | 21.688.867 | 453.469 |
+| SKZ Gewerbesteuer | 127.192.678 | 270.303.528 | 145.818.765 | -124.484.763 |
+| Anteile der |  |  |  |  |
+|  | 62.902.714 | 70.403.714 | 72.678.692 | 2.274.978 |
+| Einkommenssteuer |  |  |  |  |
+| Anteile an der |  |  |  |  |
+|  | 14.744.002 | 14.831.790 | 14.619.354 | -212.436 |
+| Umsatzsteuer |  |  |  |  |
+| Schlüsselzuweisungen | 23.141.910 | 27.553.426 | -3.643.109 | -31.196.535 |
+|  | 251.771.681 | 406.851.865 | 253.614.320 | -153.237.545 |
+
+- Tabelle zu: Entwicklung der Kreisumlage im Vergleich zum Vorjahr bei _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 3, Vorbericht)_
+
+
+| Planung 2026 Festsetzung 2025 Differenz |  |  |  |
+|---|---|---|---|
+| Bad Dürrenberg, Stadt | 5.472.398 | 4.948.688,00 | 523.709,97 |
+| Bad Lauchstädt, |  |  |  |
+| Goethestadt | 4.277.297 | 3.895.187,00 | 382.109,82 |
+| Barnstädt | 441.591 | 359.372,00 | 82.219,02 |
+| Braunsbedra, Stadt | 5.131.316 | 4.147.569,00 | 983.747,20 |
+| Farnstädt | 1.340.991 | 803.100,00 | 537.890,62 |
+| Kabelsketal | 6.400.047 | 5.315.869,00 | 1.084.177,79 |
+| Landsberg, Stadt | 12.546.358 | 11.913.706,00 | 632.651,71 |
+| Leuna, Stadt | 13.678.844 | 85.911.386,00 | -72.232.541,99 |
+| Wettin-Löbejün, Stadt | 4.673.059 | 4.263.545,00 | 409.513,71 |
+| Merseburg, Stadt | 18.659.943 | 17.922.924,00 | 737.018,51 |
+| Mücheln (Geiseltal), |  |  |  |
+| Stadt | 3.823.205 | 3.807.927,00 | 15.277,61 |
+| Nemsdorf-Göhrendorf | 506.340 | 313.877,00 | 192.462,56 |
+| Obhausen | 1.234.594 | 896.214,00 | 338.380,49 |
+| Petersberg | 3.597.259 | 4.375.387,00 | -778.128,03 |
+| Querfurt, Stadt | 4.838.336 | 4.560.779,00 | 277.557,25 |
+| Salzatal | 5.776.652 | 4.972.414,00 | 804.238,46 |
+| Schkopau | 10.050.271 | 11.219.988,00 | -1.169.717,25 |
+| Schraplau, Stadt | 472.271 | 433.305,00 | 38.966,41 |
+| Steigra | 518.877 | 504.575,00 | 14.301,75 |
+| Teutschenthal | 6.447.836 | 6.504.517,00 | -56.680,63 |
+|  | 0,00 |  |  |
+| gesamt | 109.887.484 | 177.070.329,00 | -67.182.845,02 |
+
+- Tabelle zu: Entwicklung der Kreisumlage im Vergleich zum Vorjahr bei _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 4, Vorbericht)_
+
+
+| TEUR 2018 2019 2020 2021 2022 2023 2024 |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Jahresergebnis | 9.160,1 | 2.071,5 | 9.515,6 | 5.356,5 | 5.133,9 | -1.650,4 | 5.254,6 |
+| um |  |  |  |  |  |  |  |
+| Sollveränderung |  |  |  |  |  |  |  |
+| bereinigt |  |  |  |  |  |  |  |
+| Anteil in Prozent | 2,58 | 0,59 | 2,62 | 1,40 | 1,36 | 0,42 | 1,21 |
+| am |  |  |  |  |  |  |  |
+| Haushaltsvolumen |  |  |  |  |  |  |  |
+
+- Tabelle zu: Ergebnishaushalt _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 7, Vorbericht)_
+
+
+| Ergebnis 2024 Plan 2025 Plan 2026 Plan 2027 Plan 2028 Plan 2029 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|  | 5.481,5 | 11.501,8 | -35.456,1 | -39.688,6 | -48.645,8 | -64.066,8 |
+
+- Tabelle zu: Budgetveränderung positiv (+) _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 8, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 04 – Amt für Bildung und Ausbildungs- |  |  |  |
+| förderung |  |  |  |
+| Erträge | 2.932.200 | 4.357.900 | 1.425.700 |
+| Aufwendungen | 32.080.100 | 33.496.000 | 1.415.900 |
+| Budget - Zuschuss/Überschuss | -29.147.900 | -29.138.100 | 9.800 |
+
+- Tabelle zu: Finanzierung der Investitionen _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 12, Vorbericht)_
+
+
+| NT 2025 2026 2027 2028 2029 |  |  |  |  |  |
+|---|---|---|---|---|---|
+| bewegl. AV Gesamtausgaben: | 36.705.600 | 8.496.600 | 12.027.900 | 3.194.100 |  |
+| Tiefbau | 4.729.000 | 3.211.000 | 6.605.000 | 8.807.000 | 7.498.500 |
+| Hochbau | 16.413.800 | 15.105.900 | 26.794.200 | 24.510.700 | 36.513.900 |
+| Zuschuss Investitionen | 21.142.800 | 55.022.500 | 41.895.800 | 45.345.600 | 47.206.500 |
+| Mittel Tiefbau | 2.410.500 | 2.421.300 | 2.421.300 | 2.421.300 | 2.421.300 |
+| Investpauschale | 4.130.400 | 4.165.700 | 4.165.700 | 4.165.700 | 4.165.700 |
+| Saldo Investitionstätigkeit | 14.601.900 | 48.435.500 | 35.308.800 | 38.758.600 | 40.619.500 |
+| Abschreibung über Tilgung hinaus | 3.475.100 | 0 |  |  |  |
+| Kreditaufnahme | 0 | 9.622.000 | 35.308.800 | 38.758.600 | 40.619.500 |
+| Entnahme Sonderrücklage | 14.838.400 | 2.412.000 |  |  |  |
+| nicht gedeckt | -3.711.600 | 36.401.500 | 0 | 0 | 0 |
+
+- Tabelle zu: Entwicklung der Verschuldung _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 12, Vorbericht)_
+
+
+| TEUR HHJ 2024 HHJ 2025 HHJ 2026 HHJ 2027 HHJ 2028 HHJ 2029 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Verschuldung | 45.241,6 | 42.041,6 | 48.433,6 | 75.472,7 | 100.247,7 | 135.131,7 |
+| EUR/EW | 247,97 | 232,33 | 269,39 | 422,74 | 565,65 | 768,21 |
+
+- Tabelle zu: Entwicklung Finanzmittelbestand _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 12, Vorbericht)_
+
+
+| TEUR HHJ HHJ HHJ HHJ HHJ HHJ |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|  | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 |
+| Finanzmittelbestand | 45.681,8 | 38.435,7 | -479,6 | -35.347,8 | -80.377,5 | -131.778,3 |
+
+- Tabelle zu: Finanzierung der Investitionen _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 12, Vorbericht)_
+
+
+| HHJ |  |
+|---|---|
+|  | 2029 |
+
+- Tabelle zu: Städte/ HHJ HHJ HHJ HHJ HHJ HHJ HHJ _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 13, Vorbericht)_
+
+
+| Städte/ HHJ HHJ HHJ HHJ HHJ HHJ HHJ |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Gemeinden | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+| ohne | 18 | 12 | 14 | 17 | 15 | 5 | 13 |
+| Fehlbetrag |  |  |  |  |  |  |  |
+| Fehlbetrag | 2 | 8 | 6 | 3 | 5 | 15 | 7 |
+| dav. 2 dav. 7 dav. 5 dav. 3 dav. 3 dav. 12 dav. | 5 |  |  |  |  |  |  |
+| Ausgleich Ausgleich Ausgleich Ausgleich Ausgleich Ausgleich Ausgleich |  |  |  |  |  |  |  |
+| mit mit mit mit mit mit mit |  |  |  |  |  |  |  |
+| Rücklage Rücklage Rücklage Rücklage Rücklage Rücklage Rücklage |  |  |  |  |  |  |  |
+| Haushalts- 100 v. H. 95 v. H. 95 v. H. 100 v. H. 90 v. H. 85 v. H. 90 v. H. |  |  |  |  |  |  |  |
+| ausgleich |  |  |  |  |  |  |  |
+
+- Tabelle zu: KVG LSA _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 13, Vorbericht)_
+
+
+| HHJ |  |
+|---|---|
+|  | 2018 |
+
+- Tabelle zu: Städte/ HHJ HHJ HHJ HHJ HHJ HHJ HHJ _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 13, Vorbericht)_
+
+
+| HHJ |  |
+|---|---|
+|  | 2019 |
+
+- Tabelle zu: Städte/ HHJ HHJ HHJ HHJ HHJ HHJ HHJ _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 13, Vorbericht)_
+
+
+| HHJ |  |
+|---|---|
+|  | 2020 |
+
+- Tabelle zu: Städte/ HHJ HHJ HHJ HHJ HHJ HHJ HHJ _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 13, Vorbericht)_
+
+
+| HHJ |  |
+|---|---|
+|  | 2022 |
+
+- Tabelle zu: KVG LSA _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 13, Vorbericht)_
+
+
+| HHJ |  |
+|---|---|
+|  | 2023 |
+
+- Tabelle zu: KVG LSA _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 13, Vorbericht)_
+
+
+| HHJ |  |
+|---|---|
+|  | 2024 |
+
+- Tabelle zu: Ausgleich Ausgleich Ausgleich Ausgleich Ausgleich Ausgleich Ausgleich _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 14, Vorbericht)_
+
+
+| durchschnittlicher Anteil von |  |  |  |
+|---|---|---|---|
+| Jahresüberschuss den |  |  |  |
+| in TEUR Aufwendungen |  |  |  |
+| Summe der | 2024 |  |  |
+| Gemeinden Jahresergebnisse in Prozent |  |  |  |
+| 2018-2024 in TEUR |  |  |  |
+| Bad Dürrenberg, Stadt | 1.848,6 | 264,1 | 1,15 |
+| Bad Lauchstädt, |  |  |  |
+| Goethestadt | -960,7 |  |  |
+| Barnstädt | 60,8 | 8,7 | 0,64 |
+| Braunsbedra, Stadt | -119,7 |  |  |
+| Farnstädt | -374,1 |  |  |
+| Kabelsketal | 7.782,3 | 1.111,7 | 4,38 |
+| Landsberg, Stadt | 35.835,1 | 5.119,3 | 11,82 |
+| Leuna, Stadt | 202.521,3 | 28.931,6 | 31,62 |
+| Wettin-Löbejün, Stadt | 7.360,1 | 1.051,4 | 5,11 |
+| Merseburg, Stadt | 20.800,0 | 2.971,4 | 4,55 |
+| Mücheln (Geiseltal), Stadt | 724,4 | 103,5 | 0,65 |
+| Nemsdorf-Göhrendorf | 566,6 | 80,9 | 7,01 |
+|  | 92,3 | 2,44 |  |
+| Obhausen | 646,3 |  |  |
+| Petersberg | -896,8 |  |  |
+| Querfurt, Stadt | 5.537,2 | 791,0 | 4,29 |
+| Salzatal | 7.122,7 | 1.017,5 | 4,76 |
+| Schkopau | 31.111,9 | 4.444,5 | 13,59 |
+| Schraplau, Stadt | -359,5 |  |  |
+| Steigra | 380,9 | 54,4 | 2,67 |
+| Teutschenthal | 4.300,6 | 614,4 | 2,39 |
+
+- Tabelle zu: Stand ordentliche _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 15, Vorbericht)_
+
+
+| Stand ordentliche |  |
+|---|---|
+| Gemeinden Rücklage zum |  |
+| 31.12.2024 in TEUR |  |
+| Bad Dürrenberg, Stadt | 3.726,8 |
+| Bad Lauchstädt, Goethestadt | 0 |
+| Barnstädt | 0 |
+| Braunsbedra, Stadt | 6.934,3 |
+| Farnstädt | 484,6 |
+| Kabelsketal | 16.713,1 |
+| Landsberg, Stadt | 23.925 |
+| Leuna, Stadt | 117.568 |
+| Wettin-Löbejün, Stadt | 21.991,1 |
+| Merseburg, Stadt | 31.000,0 |
+
+- Tabelle zu: Barnstädt 0 _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 16, Vorbericht)_
+
+
+| Nemsdorf-Göhrendorf 1.273,9 |  |
+|---|---|
+| Obhausen | 1.744,9 |
+| Petersberg | 3.283,7 |
+| Querfurt, Stadt | 7.406,6 |
+| Salzatal | 9.632,6 |
+| Schkopau | 39.675,1 |
+| Schraplau, Stadt | 0 |
+| Steigra | 668,5 |
+| Teutschenthal | 7.989,8 |
+
+- Tabelle zu: Übersicht Änderungen zum Plan 2026 – 1. Nachtrag (Tabelle mit Erläuterungsspalte) _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 20, Vorbericht)_
+
+
+| Plan neu |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Plan neu Änderung zum Änderung zum |  |  |  |  |  |  |  |  |  |  |
+| Budget Produkt SK Maß-nahme Plan 2026 Aufwendungen Erläuterung |  |  |  |  |  |  |  |  |  |  |
+| Erträge 2026 Plan 2026 Plan | 2026 |  |  |  |  |  |  |  |  |  |
+|  | 2026 |  |  |  |  |  |  |  |  |  |
+| 03-2 | 12261 | 545200 | 85.000 | 0 | 0 | 120.000 | 35.000 | Mehrbedarf Erstattungen an den Bund |  |  |
+|  | 04 | 24322 | 543104 | 197.500 | 0 | 0 | 100.000 | -97.500 | Minderausgaben durch Vertragsanpassung der Telekommunikationsverträge |  |
+| 05-1 | 57511 | 531200 | 0 | 0 | 0 | 350.000 | 350.000 | Zuschüsse an Gemeinden i.R. der Investitionsinitiative Radwege |  |  |
+| 05-2 | 25213 | 527113 | 13.0162 | 50.000 | 0 | 0 | 0 | -50.000 | Dauerausstellung Imkerei -> Umsetzung in Investition |  |
+| 05-2 | 25213 | 414107 | 13.0162 | 25.000 | 0 | -25.000 | 0 | 0 | Dauerausstellung Imkerei -> Umsetzung in Investition |  |
+| 06-1 | 33111 | 531830 | 99.000 | 0 | 0 | 106.500 | 7.500 | Zuschuss Frauenschutzhaus (Erhöhung gemäß KT-Beschluss vom 10.12.2025) |  |  |
+| 06-1 | 34511 | 448003 | 13.0003 | 860.100 | 834.300 | -25.800 | 0 | 0 | Minderung Bundesbeteiligung BuT |  |
+| 06-3 | 35172 | 448106 | 13.0170 | 0 | 26.900 | 26.900 | 0 | 0 | Förderung von Investitionen im Frauenschutzhaus Merseburg |  |
+| 06-3 | 35172 | 531809 | 13.0170 | 0 | 0 | 0 | 26.900 | 26.900 | Förderung von Investitionen im Frauenschutzhaus Merseburg |  |
+| 06-3 | 54711 | 414107 | 14.0001 | 3.500.000 | 4.499.500 | 999.500 | 0 | 0 | Zuweisung § 8 ÖPNV |  |
+| 06-3 | 54711 | 414107 | 14.0008 | 510.000 | 499.000 | -11.000 | 0 | 0 | Zuweisungen ÖPNV-Landesnetz L | 728 |
+| 06-3 | 54711 | 414107 | 14.0016 | 510.000 | 548.000 | 38.000 | 0 | 0 | Zuweisungen ÖPNV-Landesnetz L | 350 |
+| 06-3 | 54711 | 414107 | 14.0022 | 501.000 | 517.000 | 16.000 | 0 | 0 | Zuweisungen ÖPNV-Landesnetz L | 330 |
+| 06-3 | 54711 | 414107 | 14.0026 | 0 | 128.000 | 128.000 | 0 | 0 | Zuweisungen ÖPNV-Landesnetz Neuaufnahme der Linie L | 312 |
+| 06-3 | 54711 | 414114 | 14.0025 | 1.333.400 | 1.333.400 | 0 | 0 | Zuweisung ÖPNV - Investitionen HAVAG |  |  |
+| 06-3 | 54711 | 531500 | 14.0003 | 8.064.000 | 0 | 0 | 9.164.000 | 1.100.000 | Kostenerhöhung - Durchführung des ÖPNV (PNVG) |  |
+| 06-3 | 54711 | 531602 | 14.0024 | 3.092.800 | 0 | 0 | 3.344.300 | 251.500 | Zuweisung ÖPNV - Investitionen HAVAG |  |
+| 06-3 | 54711 | 531602 | 14.0025 | 0 | 0 | 1.333.400 | 1.333.400 | Zuweisung ÖPNV - Investitionen HAVAG |  |  |
+| 06-3 | 54711 | 531700 | 14.0005 | 8.000.000 | 0 | 0 | 9.000.000 | 1.000.000 | Kostenerhöhung - Durchführung des ÖPNV (OBS) |  |
+| 06-3 | 54711 | 531500 | 14.0008 | 510.000 | 0 | 0 | 499.000 | -11.000 | Zuweisungen ÖPNV-Landesnetz L | 728 |
+| 06-3 | 54711 | 531700 | 14.0016 | 510.000 | 0 | 0 | 548.000 | 38.000 | Zuweisungen ÖPNV-Landesnetz L | 350 |
+| 06-3 | 54711 | 531700 | 14.0022 | 501.000 | 0 | 0 | 517.000 | 16.000 | Zuweisungen ÖPNV-Landesnetz L | 330 |
+| 06-3 | 54711 | 531700 | 14.0026 | 0 | 0 | 0 | 128.000 | 128.000 | Zuweisungen ÖPNV-Landesnetz Neuaufnahme der Linie L | 312 |
+| 06-4 | 31211 | 419100 | 19.882.400 | 19.285.800 | -596.600 | 0 | 0 | Minderung Bundesbeteiligung KdU |  |  |
+| 06-4 | 31261 | 448003 | 13.0003 | 1.704.300 | 1.653.200 | -51.100 | 0 | 0 | Minderung Bundesbeteiligung BuT |  |
+| 06-4 | 31211 | 546100 | 31.660.000 | 0 | 0 | 30.710.000 | -950.000 | Einsparung KdU |  |  |
+|  | 07 | 36321 | 533200 | 51 | 1.000.000 | 0 | 0 | 1.200.000 | 200.000 | Mehrbedarf Kinder-, Jugend-/Familienhilfe |
+|  | 07 | 36331 | 533200 | 51 | 16.000.000 | 0 | 0 | 17.930.000 | 1.930.000 | Mehrbedarf Hilfen zur Erziehung |
+|  | 07 | 36341 | 533200 | 51 | 350.000 | 0 | 0 | 700.000 | 350.000 | Mehrbedarf Hilfen für junge Volljährige |
+|  | 07 | 36343 | 533100 | 51.0031 | 2.800.000 | 0 | 0 | 3.530.000 | 730.000 | Mehrbedarf Eingliederungshilfe |
+| 09-1 | 52111 | 431101 | 2.000.000 | 2.500.000 | 500.000 | 0 | 0 | Mehrerträge durch große Bauvorhaben |  |  |
+| 09-1 | 52111 | 529117 | 100.000 | 0 | 0 | 250.000 | 150.000 | Mehrbedarf Ersatzvornahmen i.R. Gefahrenabwehr |  |  |
+
+- Tabelle zu: Übersicht Änderungen zum Plan 2026 – 1. Nachtrag (Tabelle mit Erläuterungsspalte) _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 21, Vorbericht)_
+
+
+| Plan neu |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Plan neu Änderung zum Änderung zum |  |  |  |  |  |  |  |  |  |
+| Budget Produkt SK Maß-nahme Plan 2026 Aufwendungen Erläuterung |  |  |  |  |  |  |  |  |  |
+| Erträge 2026 Plan 2026 Plan | 2026 |  |  |  |  |  |  |  |  |
+|  | 2026 |  |  |  |  |  |  |  |  |
+| 09-2 | 54211 | 522100 | 02.0000 | 2.860.000 | 0 | 0 | 3.100.000 | 240.000 | Mehrbedarf Straßenmeisterei, Schneezäune |
+|  | 10 | 61211 | 461700 | 800.000 | 1.300.000 | 500.000 | 0 | 0 | Mehrerträge Zinsen |
+| 99-1 | 11141 | 501999 | 0 | 0 | 0 | 0 | -1.000.000 | Reduzierung Personalbudget |  |
+| WE | 458200 | 0 | 1.425.700 | 1.425.700 | 0 | 0 | Auflösung Rückstellung Werterhaltung |  |  |
+| WE | 414107 | 13.00104 | 232.300 | 27.300 | -205.000 | 0 | 0 | Fördermittel ÖGD-Pakt Werterhaltung |  |
+| WE | 5211* | 9.698.600 | 0 | 0 | 10.630.000 | 931.400 | Mehrbedarf Werterhaltung |  |  |
+| Veränderung durch Nachtrag | 4.053.000 | 6.709.200 |  |  |  |  |  |  |  |
+| Veränderung Jahresergebnis Nachtrag | -2.656.200 |  |  |  |  |  |  |  |  |
+| Jahresergebnis Nachtrag | -35.456.100 | -38.112.300 |  |  |  |  |  |  |  |
+
+- Tabelle zu: Entwicklung des Eigenkapitals _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 22, Vorbericht)_
+
+
+| EUR 2020 2021 2022 2023 2024 |  |  |  |  |  |
+|---|---|---|---|---|---|
+| Eigenkapital | 124.407.871,47 | 130.081.370,81 | 135.548.488,26 | 134.279.146,45 | 139.763.098,95 |
+| Rücklagen | 21.872.558,38 | 26.562.807,85 | 31.619.552,04 | 32.881.367,80 | 31.230.976,97 |
+| Sonderrücklage | 5.085.716,32 | 6.489.422,88 | 14.352.279,38 | 16.039.894,18 | 12.158.909,48 |
+| Jahresüberschuss | 10.449.415,12 | 5.801.276,91 | 5.438.727,14 | -1.232.562,31 | 5.481.490,00 |
+
+- Tabelle zu: Bilanzkennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 22, Vorbericht)_
+
+
+| Bilanzkennzahlen in Bilanz Bilanz Bilanz Bilanz Bilanz Bilanz Bilanz Bilanz Bilanz Entwicklung |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| v. H. | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2023/2024 |
+| Anlagenintensität | 80,72 | 78,49 | 76,14 | 74,66 | 72,76 | 75,74 | 75,06 | 76,78 | 70,14 | -6,64 |
+| Eigenkapitalquote I | 67,88 | 69,68 | 72,7 | 75,47 | 77,41 | 77,91 | 77,54 | 76,98 | 79,18 | 2,19 |
+| Eigenkapitalquote II | 33,23 | 34,92 | 37,4 | 36,88 | 39,04 | 39,60 | 39,42 | 38,55 | 35,83 | -2,72 |
+| Fremdkapitalquote | 29,56 | 28,74 | 25,91 | 22,37 | 19,95 | 20,62 | 20,64 | 20,40 | 18,67 | -1,74 |
+| Verschuldungsgrad | 42,99 | 41,25 | 35,64 | 29,65 | 25,77 | 26,46 | 26,62 | 26,50 | 23,58 | -2,93 |
+| Deckungsgrad A | 85,2 | 88,78 | 95,48 | 101,07 | 106,40 | 102,86 | 103,31 | 100,26 | 112,88 | 12,62 |
+| Liquidität 1. Grades | 98,83 | 110 | 150,42 | 149,93 | 193,02 | 135,71 | 178,45 | 156,42 | 154,85 | -1,57 |
+| Liquidität 2. Grades | 159,26 | 182,88 | 224 | 273,72 | 340,94 | 257,38 | 288,02 | 274,51 | 360,21 | 85,69 |
+
+- Tabelle zu: Übersicht Änderungen zum Plan 2026 – 1. Nachtrag (Tabelle mit Erläuterungsspalte) _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 22, Vorbericht)_
+
+
+| Plan neu Plan neu |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Änderung zum Änderung zum |  |  |  |  |  |  |  |  |  |  |
+| Budget Produkt SK Maß-nahme Plan 2026 Einzahlungen Auszahlungen Erläuterung |  |  |  |  |  |  |  |  |  |  |
+| Plan 2026 Plan | 2026 |  |  |  |  |  |  |  |  |  |
+|  | 2026 | 2026 |  |  |  |  |  |  |  |  |
+| 01-1 53611 Q234000 | 13.0135 | 200.000 | 0 | -200.000 | 0 | 0 | Breitband FÖMI Beratungsleistungen "Graue Flecken 26" |  |  |  |
+| 01-1 53611 Q014100 | 13.0135 | 200.000 | 0 | 0 | 25.000 | -175.000 | Breitband Beratungsleistungen "Graue Flecken 26" |  |  |  |
+| 05-2 25213 Q082100 | 13.0162 | 0 | 0 | 0 | 50.000 | 50.000 | Dauerausstellung Imkerei -> Umsetzung aus Ergebnishaushalt |  |  |  |
+| 05-2 25213 Q234100 | 13.0162 | 0 | 25.000 | 25.000 | 0 | 0 | Dauerausstellung Imkerei -> Umsetzung aus Ergebnishaushalt |  |  |  |
+|  | 04 | 24321 | Q073100 | 06 | 0 | 0 | 0 | 180.000 | 180.000 | Schließanlagen verschiedene Einrichtungen |
+|  | 04 | 22116 | Q082200 | 06 | 0 | 0 | 0 | 70.000 | 70.000 | Garderobenschränke - Brandschutz |
+| 99-4 11171 Q096100 | 01.0219 | 1.450.000 | 0 | 0 | 150.000 | -1.300.000 | Neubau Fahrzeughalle FTZ |  |  |  |
+| 99-4 11171 Q234600 | 01.0219 | 0 | 150.000 | 150.000 | 0 | 0 | Sondervermögen Infrastruktur |  |  |  |
+| 99-4 11171 Q096100 | 01.0419 | 3.350.000 | 0 | 0 | 0 | -3.350.000 | FTZ Blösien, Neubau Rechenzentrum einschl. Außenanlagen |  |  |  |
+| 99-4 11171 Q096100 | 13.00104 | 0 | 0 | 0 | 205.000 | 205.000 | Errichtung Norstromaggregat Oberaltenburg (aus Werterhaltung) |  |  |  |
+| 99-4 11171 Q234100 | 13.00104 | 0 | 205.000 | 205.000 | 0 | 0 | FöMi ÖGD-Pakt |  |  |  |
+| 99-4 21615 Q096100 | 01.0132 | 5.000.000 | 0 | 0 | 0 | -5.000.000 | SekS Leuna, Sanierung ungenutzter schulischer Gebäudeteil |  |  |  |
+| 99-4 21615 Q234600 | 01.0132 | 0 | 150.000 | 150.000 | 0 | 0 | Sondervermögen Infrastruktur |  |  |  |
+| 99-4 21616 Q096100 | 01.0733 | 360.000 | 0 | 0 | 0 | -360.000 | SekS Braunsbedra, Erneuerung Kunststoffbelag (Umsetzung in Werterhaltung) |  |  |  |
+| 99-4 21616 Q234100 | 01.0733 | 305.000 | 0 | -305.000 | 0 | 0 | FöMi abgelehnt |  |  |  |
+| 99-4 21625 Q096100 | 01.0540 | 0 | 0 | 0 | 200.000 | 200.000 | SekS Wallwitz, Neubau 1-Feld-Sporthalle |  |  |  |
+| 99-4 21714 Q096100 | 01.0144 | 0 | 0 | 0 | 36.100 | 36.100 | Burggym. Wettin, Ausbau 1. BA Mittelburg |  |  |  |
+| 99-4 21714 Q234600 | 01.0944 | 0 | 1.200.000 | 1.200.000 | 0 | 0 | Sondervermögen Infrastruktur |  |  |  |
+| 99-4 21715 Q096100 | 01.0645 | 500.000 | 0 | 0 | 0 | -500.000 | Landsberg - Neubau Kapazitätaserweiterung Klassenräume |  |  |  |
+| 99-4 22117 Q096100 | 01.0851 | 0 | 0 | 0 | 500.000 | 500.000 | Landsberg - Neubau Kapazitätaserweiterung Klassenräume |  |  |  |
+| 99-4 22118 Q096100 | 01.0263 | 2.400.000 | 0 | 0 | 100.000 | -2.300.000 | Ersatzneubau Förderschule GE |  |  |  |
+| 99-4 42415 Q096100 | 01.0360 | 40.000 | 0 | 0 | 0 | -40.000 | Mehrzweckhalle Landsberg, Erneuerung Hallenboden, Verschiebung auf 27/28 |  |  |  |
+| 99-4 42415 Q096100 | 01.0360 | 20.000 | 0 | -20.000 | 0 | 0 | FöMi-Antrag abgelehnt |  |  |  |
+| 99-4 54211 Q096200 | 02.0002 | 0 | 0 | 0 | 865.000 | 865.000 | K 2064 Kütten |  |  |  |
+| 99-4 54211 Q234600 | 02.0002 | 0 | 500.000 | 500.000 | 0 | 0 | Sondervermögen Infrastruktur |  |  |  |
+| 99-4 54211 Q096200 | 02.0003 | 0 | 0 | 0 | 1.082.000 | 1.082.000 | K 2065 Möhstinsdorf |  |  |  |
+| 99-4 54211 Q234600 | 02.0003 | 0 | 525.700 | 525.700 | 0 | 0 | Sondervermögen Infrastruktur |  |  |  |
+| 99-4 54211 Q096200 | 02.0007 | 0 | 0 | 0 | 1.000.000 | 1.000.000 | K 2110 FS Domnitz |  |  |  |
+| 99-4 54211 Q234600 | 02.0007 | 0 | 550.000 | 550.000 | 0 | 0 | Sondervermögen Infrastruktur |  |  |  |
+| 99-4 54211 Q096200 | 02.0047 | 0 | 0 | 0 | 800.000 | 800.000 | K 2149 Etzdorf |  |  |  |
+| 99-4 54211 Q234600 | 02.0047 | 0 | 470.000 | 470.000 | 0 | 0 | Sondervermögen Infrastruktur |  |  |  |
+
+- Tabelle zu: Erträge _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 23, Vorbericht)_
+
+
+| Pos. Inhalt Erträge 2025 Erträge 2026 Differenz |  |  |  |
+|---|---|---|---|
+| 1 Steuern und ähnliche Abgaben (Sonder- |  |  |  |
+| bedarfs-/Bundesergänzungszuweisungen, |  |  |  |
+| Umsetzung SGB II) | 4.592.000 | 4.320.200 | -271.800 |
+| 2 Zuwendungen und allgemeine Umlagen | 376.240.700 | 338.865.200 | -37.375.500 |
+| 3 sonstige Transfererträge | 2.894.300 | 4.472.000 | 1.577.700 |
+| 4 öffentlich-rechtliche Leistungsentgelte | 21.725.500 | 22.536.700 | 811.200 |
+| 5 privatrechtliche Leistungsentgelte, |  |  |  |
+| Kostenerstattungen und Kostenumlagen | 74.759.000 | 77.097.200 | 2.338.200 |
+| 6 sonstige ordentliche Erträge | 12.369.800 | 13.332.900 | 963.100 |
+| 7 Finanzerträge | 1.200.000 | 962.200 | -237.800 |
+| 8 aktivierte Eigenleistungen, Bestandsverände- |  |  |  |
+| rungen | 0 | 0 | 0 |
+| 9 ordentliche Erträge | 493.781.300 | 461.586.400 | -32.194.900 |
+
+- Tabelle zu: Eigenkapitalquote I _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 24, Vorbericht)_
+
+
+| Pos. Inhalt Aufwendungen Aufwendungen Differenz |  |  |  |
+|---|---|---|---|
+|  | 2025 | 2026 |  |
+| 10 Personalaufwendungen | 74.839.700 | 80.315.300 | 5.475.600 |
+| 11 Versorgungsaufwendungen | 0 | 0 | 0 |
+| 12 Aufwendungen für Sach- und |  |  |  |
+| Dienstleistungen | 63.335.800 | 56.596.000 | -6.739.800 |
+| 13 Transferaufwendungen | 183.350.800 | 190.653.300 | 7.302.500 |
+| 14 sonstige ordentliche Aufwendungen | 143.391.800 | 152.001.100 | 8.609.300 |
+| 15 Zinsen und sonstige Finanzaufwendungen | 767.400 | 732.200 | -35.200 |
+| 16 bilanzielle Abschreibungen | 16.594.000 | 16.744.600 | 150.600 |
+| 17 ordentliche Aufwendungen | 482.279.500 | 497.042.500 | 14.763.000 |
+
+- Tabelle zu: Übersicht Änderungen zum Plan 2026 – 1. Nachtrag (Tabelle mit Erläuterungsspalte) _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 24, Vorbericht)_
+
+
+| Plan neu Plan neu |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Änderung zum Änderung zum |  |  |  |  |  |  |  |
+| Budget Produkt SK Maß-nahme Plan 2026 Einzahlungen Auszahlungen Erläuterung |  |  |  |  |  |  |  |
+| Plan 2026 Plan | 2026 |  |  |  |  |  |  |
+|  | 2026 | 2026 |  |  |  |  |  |
+|  | 10 | 61211 | 692730 | 9.622.000 | 0 | -9.622.000 | Reduzierung Kreditaufnahme |
+| Veränderung durch Nachtrag | 9.622.000 | 0 | -9.622.000 | 0 | 0 |  |  |
+| Saldo aus Finanzierungstätigkeit Nachtrag | 9.622.000 | 0 | -9.622.000 | 0 | 0 |  |  |
+
+- Tabelle zu: Eigenkapitalquote I _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 25, Vorbericht)_
+
+
+| Festsetzung Festsetzung Festsetzung Planung 20 26 |  |  |  |  |
+|---|---|---|---|---|
+| -EUR- | 2023 | 2024 | 2025 |  |
+| Auftragskostenpauschale | 24.564.264 | 31.743.129 | 32.890.129 | 33.903.500 |
+| BEZ SGB II | 4.714.761 | 0 | 0 | 0 |
+| BEZ Hilfe zur Erziehung | 7.864.028 | 10.287.775 | 10.299.591 | 10.434.700 |
+| BEZ Schülerbeförderung | 2.019.183 | 2.156.602 | 2.123.725 | 2.114.300 |
+| BEZ Kreisstraßen | 2.608.642 | 2.613.724 | 2.614.935 | 2.626.600 |
+| Schlüsselzuweisungen | 15.570.213 | 21.877.009 | 0 | 20.798.200 |
+| Einmalzahlung Schlüsselzuweisung | 0 | 0 | 473.708,76 | 0 |
+|  | 57.341.091 | 68.678.239 | 48.402.089 | 69.877.300 |
+| Investitionspauschale | 4.114.609 | 4.116.651 | 4.149.910 | 4.165.700 |
+| Kommunaler Straßenbau | 2.411.631 | 2.409.430 | 2.410.546 | 2.421.300 |
+|  | 63.867.331 | 75.204.320 | 54.962.545 | 76.464.300 |
+
+- Tabelle zu: Abweichung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 26, Vorbericht)_
+
+
+| Abweichung |  |  |  |  |
+|---|---|---|---|---|
+| Umlagegrundlagen SKZ 2024 SKZ 2025 vorl. SKZ | 2026 |  |  |  |
+| 2025 / | 2026 |  |  |  |
+| SKZ Grundsteuer A | 2.541.937 | 2.524.009 | 2.451.751 | -72.258 |
+| SKZ Grundsteuer B | 21.248.440 | 21.235.398 | 21.688.867 | 453.469 |
+| SKZ Gewerbesteuer | 127.192.678 | 270.303.528 | 145.818.765 | -124.484.763 |
+| Anteile der |  |  |  |  |
+|  | 62.902.714 | 70.403.714 | 72.678.692 | 2.274.978 |
+| Einkommenssteuer |  |  |  |  |
+| Anteile an der |  |  |  |  |
+|  | 14.744.002 | 14.831.790 | 14.619.354 | -212.436 |
+| Umsatzsteuer |  |  |  |  |
+| Schlüsselzuweisungen | 23.141.910 | 27.553.426 | -3.643.109 | -31.196.535 |
+|  | 251.771.681 | 406.851.865 | 253.614.320 | -153.237.545 |
+
+- Tabelle zu: Umsatzsteuer _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 26, Vorbericht)_
+
+
+| Festsetzung Festsetzung Planung 2026 |  |  |  |
+|---|---|---|---|
+| HHJ 2024 HHJ 2025 (vorl. SKZ) |  |  |  |
+| Kreisumlage in TEUR | 107.851,2 | 177.070,3 | 109.887,4 |
+
+- Tabelle zu: Umsatzsteuer _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 26, Vorbericht)_
+
+
+| Vergleich KUL Planung 2026 Festsetzung 2025 Differenz KUL |  |  |  |
+|---|---|---|---|
+| Bad Dürrenberg, Stadt | 5.472.398 | 4.948.688,00 | 523.709,97 |
+| Bad Lauchstädt, Goethestadt | 4.277.297 | 3.895.187,00 | 382.109,82 |
+| Barnstädt | 441.591 | 359.372,00 | 82.219,02 |
+| Braunsbedra, Stadt | 5.131.316 | 4.147.569,00 | 983.747,20 |
+| Farnstädt | 1.340.991 | 803.100,00 | 537.890,62 |
+| Kabelsketal | 6.400.047 | 5.315.869,00 | 1.084.177,79 |
+| Landsberg, Stadt | 12.546.358 | 11.913.706,00 | 632.651,71 |
+| Leuna, Stadt | 13.678.844 | 85.911.386,00 | -72.232.541,99 |
+| Wettin-Löbejün, Stadt | 4.673.059 | 4.263.545,00 | 409.513,71 |
+| Merseburg, Stadt | 18.659.943 | 17.922.924,00 | 737.018,51 |
+| Mücheln (Geiseltal), Stadt | 3.823.205 | 3.807.927,00 | 15.277,61 |
+| Nemsdorf-Göhrendorf | 506.340 | 313.877,00 | 192.462,56 |
+| Obhausen | 1.234.594 | 896.214,00 | 338.380,49 |
+| Petersberg | 3.597.259 | 4.375.387,00 | -778.128,03 |
+| Querfurt, Stadt | 4.838.336 | 4.560.779,00 | 277.557,25 |
+| Salzatal | 5.776.652 | 4.972.414,00 | 804.238,46 |
+| Schkopau | 10.050.271 | 11.219.988,00 | -1.169.717,25 |
+| Schraplau, Stadt | 472.271 | 433.305,00 | 38.966,41 |
+| Steigra | 518.877 | 504.575,00 | 14.301,75 |
+| Teutschenthal | 6.447.836 | 6.504.517,00 | -56.680,63 |
+|  | 109.887.484 | 177.070.329,00 | -67.182.845,02 |
+
+- Tabelle zu: Verpflichtungsermächtigungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 31, Vorbericht)_
+
+
+| TEUR HHJ 2024 HHJ 2025 HHJ HHJ 2027 HHJ 2028 HHJ 2029 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+|  | 2026 |  |  |  |  |  |
+| Finanzmittelbestand | 45.681,8 | 38.435,7 | -479,5 | -35.347,8 | -80.377,5 | -131.778,3 |
+
+- Tabelle zu: Entwicklung der Verschuldung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 32, Vorbericht)_
+
+
+| -TEUR- Ist 2019 Ist 2020 Ist 2021 Ist 2022 Ist 2023 Ist 2024 Plan Plan |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| + HER + HER + HER + HER + HER + HER | 2025 | 2026 |  |  |  |  |  |  |
+| Verschuldung | 48.167,6 | 47.816,2 | 47.771,2 | 48.624,7 | 48.897,4 | 45.241,6 | 42.041,6 | 48.433,6 |
+| Einwohner | 183.815 | 183.434 | 182.814 | 183.974 | 183.974 | 182.451 | 180.954 | 179.789 |
+| EUR/EW | 262,04 | 260,67 | 261,31 | 264,30 | 265,78 | 247,97 | 232,33 | 269,39 |
+
+- Tabelle zu: Entwicklung der Verschuldung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 32, Vorbericht)_
+
+
+| Plan |  |
+|---|---|
+|  | 2025 |
+
+- Tabelle zu: Entwicklung der Verschuldung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 32, Vorbericht)_
+
+
+| Plan |  |
+|---|---|
+|  | 2026 |
+
+- Tabelle zu: Entwicklung der Verschuldung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 32, Vorbericht)_
+
+
+| 52.000 |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| Verschuldung |  |  |  |  |  |  |  |  |
+|  | 48.000 |  |  |  |  |  |  |  |
+|  | 44.000 |  |  |  |  |  |  |  |
+|  | 40.000 |  |  |  |  |  |  |  |
+|  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Plan 2025 Plan | 2026 |
+| Entwicklung des Schuldendienstes (ordentliche Tilgung) |  |  |  |  |  |  |  |  |
+| -TEUR- 2019 Ist 2020 Ist 2021 Ist 2022 Ist 2023 Ist 2024 Plan Plan |  |  |  |  |  |  |  |  |
+|  | 2025 | 2026 |  |  |  |  |  |  |
+| Schuldendienst | 6.279,9 | 5.208,7 | 4.039,6 | 3.995,1 | 4.074,6 | 4.116,7 | 3.856,7 | 3.897,0 |
+| Zinsen (inkl. Negativzins) | 382,2 | 307,3 | 244,6 | 230,8 | 347,3 | 460,9 | 656,7 | 667,0 |
+| Tilgung | 5.897,7 | 4.901,4 | 3.795,0 | 3.764,3 | 3.727,3 | 3.655,8 | 3.200,0 | 3.230,0 |
+| Tilgung Zinsen |  |  |  |  |  |  |  |  |
+|  | 7.000 |  |  |  |  |  |  |  |
+|  | 6.000 |  |  |  |  |  |  |  |
+|  | 5.000 |  |  |  |  |  |  |  |
+|  | 4.000 |  |  |  |  |  |  |  |
+|  | 3.000 |  |  |  |  |  |  |  |
+|  | 2.000 |  |  |  |  |  |  |  |
+|  | 1.000 |  |  |  |  |  |  |  |
+|  | 0 |  |  |  |  |  |  |  |
+
+- Tabelle zu: Finanzplan Finanzplan Finanzplan _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 33, Vorbericht)_
+
+
+| Finanzplan Finanzplan Finanzplan |  |  |  |  |  |
+|---|---|---|---|---|---|
+| in TEUR Plan 2025 Plan | 2026 | 2027 | 2028 | 2029 |  |
+| Abschreibungen | 16.594,0 | 16.744,6 | 17.591,6 | 22.479,8 | 22.640,3 |
+| Wertveränderungen | 194,1 | 183,5 | 0,0 | 0,0 | 0,0 |
+| Erträge aus Auflösung SoPo | 10.113,0 | 10.394,2 | 10.886,5 | 15.570,9 | 15.735,1 |
+| davon |  |  |  |  |  |
+| Auflösung von Sonderposten | 7.475,8 | 7.616,1 | 7.949,4 | 12.469,0 | 12.468,2 |
+| Auflösung von Sonderposten |  |  |  |  |  |
+| aus der Investpauschale | 2.180,1 | 2.338,0 | 2.504,0 | 2.670,0 | 2.836,0 |
+| Auflösung von sonst. Sonder- |  |  |  |  |  |
+| posten | 457,1 | 440,1 | 433,1 | 431,9 | 430,9 |
+| Nettoabschreibungen |  |  |  |  |  |
+| inkl. Wertveränderungen | 6.675,1 | 6.533,9 | 6.705,1 | 6.908,9 | 6.905,2 |
+| Tilgung | 3.200,0 | 3.230,0 | 3.330,0 | 4.950,0 | 5.800,0 |
+
+- Abbildung Zuordnung der Aufgaben (Kreisdiagramm) _(2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf, 2026, Plan, S. 5, Vorbericht)_
+
+  > Kreisdiagramm „Zuordnung der Aufgaben“, Segmente: Pflichtaufgaben übertragener Wirkungskreis, Pflichtaufgaben eigener Wirkungskreis, freiwillige Aufgaben. Werte laut Text S. 5/6: Gesamtnettofinanzbedarf Ergebnisplan 2026 221.879,0 TEUR; Pflichtaufgaben übertragener Wirkungskreis 35.149,4 TEUR (15,84 v. H.), eigener Wirkungskreis 176.872,6 TEUR (79,72 v. H.), freiwillige Aufgaben 9.857,0 TEUR (4,44 v. H.).
+
+- Abbildung Eigenkapitalquote I, Fremdkapitalquote, Verschuldungsgrad 2015–2024 (Liniendiagramm) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 23, Vorbericht)_
+
+  > Liniendiagramm in Prozent, Jahre 2015–2024, Reihen: Eigenkapitalquote I, Fremdkapitalquote, Verschuldungsgrad. Werte: Tabelle Bilanzkennzahlen S. 22 (Bilanz 2016–2024).
+
+- Abbildungen Erträge und Aufwendungen 2026 nach Arten (zwei Kreisdiagramme) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 24, Vorbericht)_
+
+  > Kreisdiagramm Erträge 2026 (Segmente u. a. Zuwendungen und allgemeine Umlagen, Steuern und ähnliche Abgaben, öffentlich-rechtliche und privatrechtliche Leistungsentgelte, sonstige ordentliche Erträge, Finanzerträge) und Kreisdiagramm Aufwendungen 2026 (Personalaufwendungen, Aufwendungen für Sach- und Dienstleistungen, Transferaufwendungen, sonstige ordentliche Aufwendungen, Zinsen, Bilanzielle Abschreibungen). Keine Datenbeschriftung; Werte: Tabellen Erträge S. 23 und Aufwendungen S. 24.
+
+- Abbildungen Verschuldung und Schuldendienst 2019–Plan 2026 (Flächen- und Säulendiagramm) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 32, Vorbericht)_
+
+  > Flächendiagramm „Verschuldung“ 2019 bis Plan 2026 (TEUR, Achse 40.000–52.000) und gestapeltes Säulendiagramm Tilgung/Zinsen 2019 bis Plan 2026 (Achse 0–7.000 TEUR). Werte: Tabellen „Entwicklung der Verschuldung“ und „Entwicklung des Schuldendienstes“ S. 32.
+
 - Beschlussvorlage BV 871/2025 Haushaltssatzung 2026 _(2026_Beschluss_Vorlage.pdf, 2026, Plan, S. 1, Vorbericht)_
 
   > Datum
@@ -10468,23 +19194,10 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > vollständig erstellt und dem Rechnungsprüfungsamt übergeben.
   > Seit Erstellung der Eröffnungsbilanz hat sich das Eigenkapital bis zum HHJ 2025 erhöht.
   > Entwicklung des Eigenkapitals
-  > EUR 2021 2022 2023 2024 2025
-  > Eigenkapital 130.081.370,81 135.548.488,26 134.279.156,45 139.763.098,95 168.496.468,31
-  > Rücklagen 26.562.807,85 31.619.552,04 32.881.367,80 31.230.976,97 36.485.580,76
-  > Sonderrücklage 6.489.422,88 14.352.279,38 16.039.894,18 12.158.909,48 24.638.265,96
-  > Jahresüberschuss 5.801.276,91 5.438.727,14 -1.232.562,31 5.481.490,00 28.697.083,35
+
+- Vorbericht > II. Haushaltsjahr 2026 > 1. Nachtragshaushaltssatzung 2026 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 22, Vorbericht)_
+
   > Bilanzkennzahlen
-  > Entwicklung
-  > Bilanzkennzahlen in % Bilanz 2021 Bilanz 2022 Bilanz 2023 Bilanz 2024 Bilanz 2025
-  > 2024/2025
-  > Anlagenintensität 75,74 75,06 76,78 70,14 60,97 -9,17
-  > Eigenkapitalquote I 77,91 77,54 76,98 79,18 76,39 -2,79
-  > Eigenkapitalquote II 39,60 39,42 38,55 35,83 38,27 2,45
-  > Fremdkapitalquote 20,62 20,64 20,40 18,67 18,83 0,17
-  > Verschuldungsgrad 26,46 26,62 26,50 23,58 24,65 1,08
-  > Deckungsgrad A 102,86 103,31 100,26 112,88 125,30 12,42
-  > Liquidität 1. Grades 135,71 178,45 156,42 154,85 268,58 113,73
-  > Liquidität 2. Grades 257,38 288,02 274,51 360,21 392,42 32,21
 
 - Vorbericht > II. Haushaltsjahr 2026 > 1. Nachtragshaushaltssatzung 2026 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 23, Vorbericht)_
 
@@ -10602,20 +19315,9 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > unter Einsatz der Rücklage ausgeglichen ist.
   > Erträge
   > -EUR-
-  > Pos. Inhalt Erträge 2026 Erträge 2027 Differenz
-  > 1 Steuern und ähnliche Abgaben (Sonder-
-  > bedarfs-/Bundesergänzungszuweisungen,
-  > Umsetzung SGB II) 4.320.200 4.383.700 63.500
-  > 2 Zuwendungen und allgemeine Umlagen 340.542.500 354.323.900 13.781.400
-  > 3 sonstige Transfererträge 4.472.000 4.387.500 -84.500
-  > 4 öffentlich-rechtliche Leistungsentgelte 23.036.700 24.254.100 1.217.400
-  > 5 privatrechtliche Leistungsentgelte,
-  > Kostenerstattungen und Kostenumlagen 77.047.200 77.833.200 786.000
-  > 6 sonstige ordentliche Erträge 14.758.600 13.704.900 -1.053.700
-  > 7 Finanzerträge 1.462.200 1.374.500 -87.700
-  > 8 aktivierte Eigenleistungen, Bestandsverände-
-  > rungen 0 0 0
-  > 9 ordentliche Erträge 465.639.400 480.261.800 14.622.400
+
+- Vorbericht > III. Haushaltsjahr 2027 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 26, Vorbericht)_
+
   > Sonstige…
   > Zuwendungen und
   > allgemeine Umlagen Öffentlich-rechtliche
@@ -10631,17 +19333,9 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
 
   > Aufwendungen
   > -EUR-
-  > Pos. Inhalt Aufwendungen Aufwendungen Differenz
-  > 2026 2027
-  > 10 Personalaufwendungen 79.315.300 81.837.200 2.521.900
-  > 11 Versorgungsaufwendungen 0 0 0
-  > 12 Aufwendungen für Sach- und
-  > Dienstleistungen 57.867.400 59.417.000 1.549.600
-  > 13 Transferaufwendungen 198.103.600 202.146.400 4.042.800
-  > 14 sonstige ordentliche Aufwendungen 150.988.600 152.982.500 1.993.900
-  > 15 Zinsen und sonstige Finanzaufwendungen 732.200 948.300 216.100
-  > 16 bilanzielle Abschreibungen 16.744.600 17.950.300 1.205.700
-  > 17 ordentliche Aufwendungen 503.751.700 515.281.700 11.530.000
+
+- Vorbericht > III. Haushaltsjahr 2027 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 27, Vorbericht)_
+
   > Bilanzielle Personalauf-
   > Abschreibungen wendungen
   > Zinsen und sonstige
@@ -10664,22 +19358,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Haushaltsjahr 2027 bestimmt werden, liegt noch nicht vor. Erste vorläufige Zahlen zu den FAG-
   > Leistungen 2027 stellte das Statistische Landesamt am 28.09.2026 auf der Basis der Finanz-
   > ausgleichsmasse 2026 zur Verfügung.
-
-- Vorbericht > III. Haushaltsjahr 2027 > Leistungen aus dem Finanzausgleich _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 28, Vorbericht)_
-
-  > Festsetzung Festsetzung Festsetzung Planung 2027
-  > 2024 2025 2026
-  > -EUR-
-  > Auftragskostenpauschale 31.743.129 32.890.129 33.903.506 34.006.300
-  > BEZ Hilfe zur Erziehung 10.287.775 10.299.591 10.434.720 10.459.600
-  > BEZ Schülerbeförderung 2.156.602 2.123.725 2.114.329 2.116.600
-  > BEZ Kreisstraßen 2.613.724 2.614.935 2.626.640 2.626.300
-  > Schlüsselzuweisungen 21.877.009 0 20.657.665 21.038.700
-  > Einmalzahlung Schlüsselzuweisung 0 473.708,76 0 0
-  > 68.678.239 48.402.089 69.736.860 70.247.500
-  > Investitionspauschale 4.116.651 4.149.910 4.165.664 4.176.100
-  > Kommunaler Straßenbau 2.409.430 2.410.546 2.421.336 2.421.100
-  > 75.204.320 54.962.545 76.323.860 76.844.700
 
 - Vorbericht > III. Haushaltsjahr 2027 > Kreisumlage _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 28, Vorbericht)_
 
@@ -10704,30 +19382,9 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
 - Vorbericht > III. Haushaltsjahr 2027 > Kreisumlage _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 29, Vorbericht)_
 
   > Entwicklung der Kreisumlage im Vergleich zum Vorjahr bei
-  > Planung 2027 Festsetzung 2026 Differenz
-  > Bad Dürrenberg, Stadt 5.127.608 5.471.334 -343.726
-  > Bad Lauchstädt,
-  > Goethestadt 4.334.001 4.276.270 57.731
-  > Barnstädt 506.119 441.591 64.528
-  > Braunsbedra, Stadt 4.236.702 5.131.321 -894.619
-  > Farnstädt 1.683.031 1.340.990 342.041
-  > Kabelsketal 6.893.919 6.399.871 494.048
-  > Landsberg, Stadt 9.944.829 12.816.704 -2.871.875
-  > Leuna, Stadt 30.565.047 13.678.844 16.886.203
-  > Wettin-Löbejün, Stadt 5.038.273 4.673.085 365.188
-  > Merseburg, Stadt 20.057.248 18.659.986 1.397.262
-  > Mücheln (Geiseltal),
-  > Stadt 3.394.295 3.823.043 -428.748
-  > Nemsdorf-Göhrendorf 283.775 506.339 -222.564
-  > Obhausen 1.004.603 1.234.594 -229.991
-  > Petersberg 4.731.131 3.597.269 1.133.862
-  > Querfurt, Stadt 4.392.218 4.838.180 -445.962
-  > Salzatal 4.972.253 5.776.655 -804.402
-  > Schkopau 8.624.545 10.050.270 -1.425.725
-  > Schraplau, Stadt 473.416 472.271 1.145
-  > Steigra 579.552 518.876 60.676
-  > Teutschenthal 6.812.165 6.447.836 364.329
-  > gesamt 123.654.730 110.155.329 13.499.401
+
+- Vorbericht > III. Haushaltsjahr 2027 > Kreisumlage _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 29, Vorbericht)_
+
   > Wie der Übersicht zu entnehmen ist, erhöhen sich die Erträge aus der Kreisumlage im HHJ
   > 2027 im Vergleich zum Vorjahr ausgehend von der Festsetzung der Steuerkraftzahlen und der
   > FAG-Leistungen 2026 um 13,5 Mio. EUR bei gleichbleibenden Hebesätzen, obwohl ein Teil der
@@ -10790,8 +19447,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > 2028/2029 Liquiditätskredite in Anspruch nehmen muss.
   > Im Finanzplanungszeitraum bis zum HHJ 2030 reduziert sich der Finanzmittelbestand durch die
   > Fehlbeträge im Ergebnishaushalt auf minus 85.098,6 TEUR.
-  > TEUR HHJ 2025 HHJ 2026 HHJ 2027 HHJ 2028 HHJ 2029 HHJ 2030
-  > Finanzmittelbestand 109.185,2 67.171,3 31.676,7 -7.170,9 -40.417,2 -85.128,6
 
 - Vorbericht > III. Haushaltsjahr 2027 > Verschuldung des Landkreises _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 36, Vorbericht)_
 
@@ -10800,11 +19455,9 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   > Auszahlungen für die Tilgung von Krediten sind in Höhe von 3.300,0 TEUR geplant.
   > Der planmäßige Schuldenstand zum 31.12.2027 beträgt 47.323,6 TEUR.
   > Entwicklung der Verschuldung
-  > -TEUR- Ist 2021 Ist 2022 Ist 2023 Ist 2024 Ist 2025 Plan 2026 Plan
-  > + HER + HER + HER + HER 2027
-  > Verschuldung 47.771,2 48.624,7 48.897,4 45.241,6 42.108,1 38.878,1 47.323,6
-  > Einwohner 182.814 183.974 183.974 182.451 181.327 179.789 178.534
-  > EUR/EW 261,31 264,30 265,78 247,97 232,22 216,24 265,06
+
+- Vorbericht > III. Haushaltsjahr 2027 > Verschuldung des Landkreises _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 36, Vorbericht)_
+
   > 50.000
   > Verschuldung
   > 46.000
@@ -10832,23 +19485,6 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
 
   > Die geplanten Nettoabschreibungen haben sich zum Vorjahr um 441,7 TEUR erhöht, sie
   > betragen inkl. Wertveränderung 6.975,6 TEUR.
-
-- Vorbericht > III. Haushaltsjahr 2027 > Abschreibungen inkl. Wertveränderung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 37, Vorbericht)_
-
-  > Finanzplan Finanzplan Finanzplan
-  > in TEUR Plan 2026 Plan 2027 2028 2029 2030
-  > Abschreibungen 16.744,6 17.950,3 20.841,8 22.259,0 23.922,3
-  > Wertveränderungen 183,5 165,0 0,0 0,0 0,0
-  > Erträge aus Auflösung SoPo 10.394,2 11.139,7 13.577,0 14.713,3 16.015,7
-  > davon
-  > Auflösung von Sonderposten 7.616,1 8.199,3 10.471,3 11.445,7 12.617,5
-  > Auflösung von Sonderposten
-  > aus der Investpauschale 2.338,0 2.505,0 2.671,6 2.838,2 3.004,8
-  > Auflösung von sonst. Sonder-
-  > posten 440,1 435,4 434,1 429,4 393,4
-  > Nettoabschreibungen
-  > inkl. Wertveränderungen 6.533,9 6.975,6 7.264,8 7.545,7 7.906,6
-  > Tilgung 3.230,0 3.300,0 3.750,0 4.350,0 4.140,0
 
 - Vorbericht > IV. Mittelfristige Finanzplanung bis zum Haushaltsjahr 2030 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 92, Vorbericht)_
 
@@ -11135,6 +19771,165 @@ Texte je Jahr: 2020: 39 · 2021: 17 · 2022: 36 · 2023: 42 · 2024: 40 · 2025:
   >  Mittel für kommunalen Straßenbau 2.421,1 TEUR
   >  Aufnahme Kommunalkredit 11.745,5 TEUR
   > Finanzhaushalt/Verschuldung
+
+- Vorbericht > II. Haushaltsjahr 2026 > 1. Nachtragshaushaltssatzung 2026 > Entwicklung des Eigenkapitals _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 22, Vorbericht)_
+
+
+| EUR | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|
+| Eigenkapital | 130.081.370,81 | 135.548.488,26 | 134.279.156,45 | 139.763.098,95 | 168.496.468,31 |
+| Rücklagen | 26.562.807,85 | 31.619.552,04 | 32.881.367,80 | 31.230.976,97 | 36.485.580,76 |
+| Sonderrücklage | 6.489.422,88 | 14.352.279,38 | 16.039.894,18 | 12.158.909,48 | 24.638.265,96 |
+| Jahresüberschuss | 5.801.276,91 | 5.438.727,14 | -1.232.562,31 | 5.481.490,00 | 28.697.083,35 |
+
+- Vorbericht > II. Haushaltsjahr 2026 > 1. Nachtragshaushaltssatzung 2026 > Bilanzkennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 22, Vorbericht)_
+
+
+| Bilanzkennzahlen in % | Bilanz 2021 | Bilanz 2022 | Bilanz 2023 | Bilanz 2024 | Bilanz 2025 | Entwicklung<br>2024/2025 |
+|---|---|---|---|---|---|---|
+| Anlagenintensität | 75,74 | 75,06 | 76,78 | 70,14 | 60,97 | -9,17 |
+| Eigenkapitalquote I | 77,91 | 77,54 | 76,98 | 79,18 | 76,39 | -2,79 |
+| Eigenkapitalquote II | 39,60 | 39,42 | 38,55 | 35,83 | 38,27 | 2,45 |
+| Fremdkapitalquote | 20,62 | 20,64 | 20,40 | 18,67 | 18,83 | 0,17 |
+| Verschuldungsgrad | 26,46 | 26,62 | 26,50 | 23,58 | 24,65 | 1,08 |
+| Deckungsgrad A | 102,86 | 103,31 | 100,26 | 112,88 | 125,30 | 12,42 |
+| Liquidität 1. Grades | 135,71 | 178,45 | 156,42 | 154,85 | 268,58 | 113,73 |
+| Liquidität 2. Grades | 257,38 | 288,02 | 274,51 | 360,21 | 392,42 | 32,21 |
+
+- Vorbericht > III. Haushaltsjahr 2027 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 26, Vorbericht)_
+
+
+| Pos. | Inhalt | Erträge 2026 | Erträge 2027 | Differenz |
+|---|---|---|---|---|
+| 1 | Steuern und ähnliche Abgaben (Sonder-<br>bedarfs-/Bundesergänzungszuweisungen,<br>Umsetzung SGB II) | 4.320.200 | 4.383.700 | 63.500 |
+| 2 | Zuwendungen und allgemeine Umlagen | 340.542.500 | 354.323.900 | 13.781.400 |
+| 3 | sonstige Transfererträge | 4.472.000 | 4.387.500 | -84.500 |
+| 4 | öffentlich-rechtliche Leistungsentgelte | 23.036.700 | 24.254.100 | 1.217.400 |
+| 5 | privatrechtliche Leistungsentgelte,<br>Kostenerstattungen und Kostenumlagen | 77.047.200 | 77.833.200 | 786.000 |
+| 6 | sonstige ordentliche Erträge | 14.758.600 | 13.704.900 | -1.053.700 |
+| 7 | Finanzerträge | 1.462.200 | 1.374.500 | -87.700 |
+| 8 | aktivierte Eigenleistungen, Bestandsverände-<br>rungen | 0 | 0 | 0 |
+| 9 | ordentliche Erträge | 465.639.400 | 480.261.800 | 14.622.400 |
+
+- Vorbericht > III. Haushaltsjahr 2027 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 27, Vorbericht)_
+
+
+| Pos. | Inhalt | Aufwendungen | Aufwendungen | Differenz |
+|---|---|---|---|---|
+|  |  | 2026 | 2027 |  |
+| 10 | Personalaufwendungen | 79.315.300 | 81.837.200 | 2.521.900 |
+| 11 | Versorgungsaufwendungen | 0 | 0 | 0 |
+| 12 | Aufwendungen für Sach- und<br>Dienstleistungen | 57.867.400 | 59.417.000 | 1.549.600 |
+| 13 | Transferaufwendungen | 198.103.600 | 202.146.400 | 4.042.800 |
+| 14 | sonstige ordentliche Aufwendungen | 150.988.600 | 152.982.500 | 1.993.900 |
+| 15 | Zinsen und sonstige Finanzaufwendungen | 732.200 | 948.300 | 216.100 |
+| 16 | bilanzielle Abschreibungen | 16.744.600 | 17.950.300 | 1.205.700 |
+| 17 | ordentliche Aufwendungen | 503.751.700 | 515.281.700 | 11.530.000 |
+
+- Vorbericht > III. Haushaltsjahr 2027 > Leistungen aus dem Finanzausgleich _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 28, Vorbericht)_
+
+
+| -EUR- | Festsetzung<br>2024 | Festsetzung<br>2025 | Festsetzung<br>2026 | Planung 2027 |
+|---|---|---|---|---|
+| Auftragskostenpauschale | 31.743.129 | 32.890.129 | 33.903.506 | 34.006.300 |
+| BEZ Hilfe zur Erziehung | 10.287.775 | 10.299.591 | 10.434.720 | 10.459.600 |
+| BEZ Schülerbeförderung | 2.156.602 | 2.123.725 | 2.114.329 | 2.116.600 |
+| BEZ Kreisstraßen | 2.613.724 | 2.614.935 | 2.626.640 | 2.626.300 |
+| Schlüsselzuweisungen | 21.877.009 | 0 | 20.657.665 | 21.038.700 |
+| Einmalzahlung Schlüsselzuweisung | 0 | 473.708,76 | 0 | 0 |
+|  | 68.678.239 | 48.402.089 | 69.736.860 | 70.247.500 |
+| Investitionspauschale | 4.116.651 | 4.149.910 | 4.165.664 | 4.176.100 |
+| Kommunaler Straßenbau | 2.409.430 | 2.410.546 | 2.421.336 | 2.421.100 |
+|  | 75.204.320 | 54.962.545 | 76.323.860 | 76.844.700 |
+
+- Vorbericht > III. Haushaltsjahr 2027 > Kreisumlage > Entwicklung der Kreisumlage im Vergleich zum Vorjahr bei _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 29, Vorbericht)_
+
+
+|  | Planung 2027 | Festsetzung 2026 | Differenz |
+|---|---|---|---|
+| Bad Dürrenberg, Stadt | 5.127.608 | 5.471.334 | -343.726 |
+| Bad Lauchstädt,<br>Goethestadt | 4.334.001 | 4.276.270 | 57.731 |
+| Barnstädt | 506.119 | 441.591 | 64.528 |
+| Braunsbedra, Stadt | 4.236.702 | 5.131.321 | -894.619 |
+| Farnstädt | 1.683.031 | 1.340.990 | 342.041 |
+| Kabelsketal | 6.893.919 | 6.399.871 | 494.048 |
+| Landsberg, Stadt | 9.944.829 | 12.816.704 | -2.871.875 |
+| Leuna, Stadt | 30.565.047 | 13.678.844 | 16.886.203 |
+| Wettin-Löbejün, Stadt | 5.038.273 | 4.673.085 | 365.188 |
+| Merseburg, Stadt | 20.057.248 | 18.659.986 | 1.397.262 |
+| Mücheln (Geiseltal), | 3.394.295 | 3.823.043 | -428.748 |
+| Stadt | 3.394.295 | 3.823.043 | -428.748 |
+| Nemsdorf-Göhrendorf | 283.775 | 506.339 | -222.564 |
+| Obhausen | 1.004.603 | 1.234.594 | -229.991 |
+| Petersberg | 4.731.131 | 3.597.269 | 1.133.862 |
+| Querfurt, Stadt | 4.392.218 | 4.838.180 | -445.962 |
+| Salzatal | 4.972.253 | 5.776.655 | -804.402 |
+| Schkopau | 8.624.545 | 10.050.270 | -1.425.725 |
+| Schraplau, Stadt | 473.416 | 472.271 | 1.145 |
+| Steigra | 579.552 | 518.876 | 60.676 |
+| Teutschenthal | 6.812.165 | 6.447.836 | 364.329 |
+| gesamt | 123.654.730 | 110.155.329 | 13.499.401 |
+
+- Vorbericht > III. Haushaltsjahr 2027 > Liquidität _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 35, Vorbericht)_
+
+
+| TEUR | HHJ 2025 | HHJ 2026 | HHJ 2027 | HHJ 2028 | HHJ 2029 | HHJ 2030 |
+|---|---|---|---|---|---|---|
+| Finanzmittelbestand | 109.185,2 | 67.171,3 | 31.676,7 | -7.170,9 | -40.417,2 | -85.128,6 |
+
+- Vorbericht > III. Haushaltsjahr 2027 > Verschuldung des Landkreises > Entwicklung der Verschuldung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 36, Vorbericht)_
+
+
+| -TEUR- | Ist 2021<br>+ HER | Ist 2022<br>+ HER | Ist 2023<br>+ HER | Ist 2024<br>+ HER | Ist 2025 | Plan 2026 | Plan<br>2027 |
+|---|---|---|---|---|---|---|---|
+| Verschuldung | 47.771,2 | 48.624,7 | 48.897,4 | 45.241,6 | 42.108,1 | 38.878,1 | 47.323,6 |
+| Einwohner | 182.814 | 183.974 | 183.974 | 182.451 | 181.327 | 179.789 | 178.534 |
+| EUR/EW | 261,31 | 264,30 | 265,78 | 247,97 | 232,22 | 216,24 | 265,06 |
+
+- Vorbericht > III. Haushaltsjahr 2027 > Abschreibungen inkl. Wertveränderung > Abschreibungen, Sonderposten und Tilgung [Spaltenzuordnung vom Seitenbild geprüft] _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 37, Vorbericht)_
+
+
+| in TEUR | Plan 2026 | Plan 2027 | Finanzplan 2028 | Finanzplan 2029 | Finanzplan 2030 |
+|---|---|---|---|---|---|
+| Abschreibungen | 16.744,6 | 17.950,3 | 20.841,8 | 22.259,0 | 23.922,3 |
+| Wertveränderungen | 183,5 | 165,0 | 0,0 | 0,0 | 0,0 |
+| Erträge aus Auflösung SoPo | 10.394,2 | 11.139,7 | 13.577,0 | 14.713,3 | 16.015,7 |
+| davon |  |  |  |  |  |
+| Auflösung von Sonderposten | 7.616,1 | 8.199,3 | 10.471,3 | 11.445,7 | 12.617,5 |
+| Auflösung von Sonderposten aus der Investpauschale | 2.338,0 | 2.505,0 | 2.671,6 | 2.838,2 | 3.004,8 |
+| Auflösung von sonst. Sonderposten | 440,1 | 435,4 | 434,1 | 429,4 | 393,4 |
+| Nettoabschreibungen inkl. Wertveränderungen | 6.533,9 | 6.975,6 | 7.264,8 | 7.545,7 | 7.906,6 |
+| Tilgung | 3.230,0 | 3.300,0 | 3.750,0 | 4.350,0 | 4.140,0 |
+
+- Vorbericht > II. Haushaltsjahr 2026 > Bilanzkennzahlen (Liniendiagramm ohne Titel) _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 24, Vorbericht)_
+
+  > Liniendiagramm, Achse x: 2021, 2022, 2023, 2024, 2025; Achse y: Prozent (0 bis 80).
+  > Legende: Eigenkapitalquote I; Fremdkapitalquote; Verschuldungsgrad.
+  > Werte: keine im Diagramm gedruckt; dieselben Kennzahlen stehen gedruckt in der Tabelle „Bilanzkennzahlen“ S. 22 (z. B. 2025: Eigenkapitalquote I 76,39; Fremdkapitalquote 18,83; Verschuldungsgrad 24,65).
+
+- Vorbericht > III. Haushaltsjahr 2027 > Ergebnisplan > Erträge (Kreisdiagramm ohne Titel) _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 26, Vorbericht)_
+
+  > Kreisdiagramm der ordentlichen Erträge 2027 nach Positionen.
+  > Beschriftung: Zuwendungen und allgemeine Umlagen; Steuern und ähnliche Abgaben; Finanzerträge; sonstige ordentliche Erträge; Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen; Öffentlich-rechtliche Leistungsentgelte; Sonstige.
+  > Werte: im Diagramm nicht gedruckt; Grundlage ist die Tabelle „Erträge“ auf derselben Seite (Erträge 2027, z. B. Zuwendungen und allgemeine Umlagen 354.323.900 EUR von 480.261.800 EUR).
+
+- Vorbericht > III. Haushaltsjahr 2027 > Ergebnisplan > Aufwendungen (Kreisdiagramm ohne Titel) _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 27, Vorbericht)_
+
+  > Kreisdiagramm der ordentlichen Aufwendungen 2027 nach Positionen.
+  > Beschriftung: Personalaufwendungen; Aufwendungen für Sach- und Dienstleistungen; Transferaufwendungen; sonstige ordentliche Aufwendungen; Zinsen und sonstige Finanzaufwendungen; Bilanzielle Abschreibungen.
+  > Werte: im Diagramm nicht gedruckt; Grundlage ist die Tabelle „Aufwendungen“ auf derselben Seite (Aufwendungen 2027, z. B. Transferaufwendungen 202.146.400 EUR von 515.281.700 EUR).
+
+- Vorbericht > III. Haushaltsjahr 2027 > Verschuldung des Landkreises > Verschuldung (Flächendiagramm) _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 36, Vorbericht)_
+
+  > Titel: Verschuldung
+  > Achse x: 2021, 2022, 2023, 2024, 2025, Plan 2026, Plan 2027; Achse y: 38.000 bis 50.000 (TEUR).
+  > Werte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Entwicklung der Verschuldung“ auf derselben Seite (47.771,2 / 48.624,7 / 48.897,4 / 45.241,6 / 42.108,1 / 38.878,1 / 47.323,6 TEUR).
+
+- Vorbericht > III. Haushaltsjahr 2027 > Verschuldung des Landkreises > Tilgung und Zinsen (gestapeltes Säulendiagramm) _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 36, Vorbericht)_
+
+  > Legende: Tilgung; Zinsen
+  > Achse x: 2021, Ist 2022, Ist 2023, Ist 2024, Ist 2025, Plan 2026, Plan 2027; Achse y: 0 bis 7.000 (TEUR).
+  > Werte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Entwicklung des Schuldendienstes (ordentliche Tilgung)“ auf derselben Seite (Plan 2027: Tilgung 3.300,0; Zinsen 847,1 TEUR).
 
 - Budgetierungsrichtlinie _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 11, Vorbericht)_
 

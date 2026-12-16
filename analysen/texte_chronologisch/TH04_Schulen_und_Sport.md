@@ -2,15 +2,15 @@
 
 Verwaltungstexte 2020–2027 wörtlich, zugeordnet nach Stand HH 2027 (Überleitung: `data/texte/ueberleitung_produkt_amt_budget.csv`). Keine Auswertung.
 
-Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025: 275 · 2026: 280 · 2027: 277
+Texte je Jahr: 2020: 288 · 2021: 387 · 2022: 10 · 2023: 322 · 2024: 10 · 2025: 347 · 2026: 383 · 2027: 345
 
 ## 04-1 Amt für Bildung und Ausbildungsförderung
 
-Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025: 275 · 2026: 280 · 2027: 276
+Texte je Jahr: 2020: 288 · 2021: 387 · 2022: 10 · 2023: 322 · 2024: 10 · 2025: 347 · 2026: 383 · 2027: 343
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – Teilbudget 4 – Schulen und Sport _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 17, Budget)_  
+- **2020** – Teilbudget 4 – Schulen und Sport _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 17, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
@@ -42,6 +42,18 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > derten Inanspruchnahme der Mittel werden die Zuschüsse um 25,0 TEUR auf 75,0
   > TEUR reduziert.
 
+- **2020** – Teilbudget 4 – Schulen und Sport _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 17, Vorbericht)_  
+  _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
+
+  > ```
+  > in EUR                               Ergebnis 2019    Plan 2020      Nachtrag 2020    Veränderung
+  > 04 – Amt für Bildung, Kultur und
+  > Sport
+  >                            Erträge    11.087.909,95     10.184.600        9.949.800       -234.800
+  >                     Aufwendungen      29.874.986,93     31.544.200       30.874.800       -669.400
+  >    Budget - Zuschuss/Überschuss      -18.787.076,98   -21.359.600      -20.925.000        434.600
+  > ```
+
 - **2020** – Teilbudget 4 – Schulen und Sport _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 39, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
@@ -67,6 +79,28 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > Wesentliche Änderungen sind:
   > • 475,5 TEUR Erhöhung Personalaufwendungen
 
+- **2020** – Teilbudget 4 – Schulen und Sport _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 39, Vorbericht)_  
+  _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
+
+
+| EUR | Ergebnis 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|
+| Teilabschluss | -30.724.639,08 | -33.943.300 | -35.820.900 |
+| darunter: 216 Sekundarschulen | -4.014.612,57 | -4.730.500 | -4.469.700 |
+| 217 Gymnasien | -3.716.078,64 | -3.779.500 | -4.551.800 |
+| 219 Gemeinschaftsschulen | -787.212,01 | -1.077.000 | -858.200 |
+| 221 Förderschulen | -1.514.354,35 | -1.879.200 | -1.727.700 |
+| 231 Berufliche Schulen | -1.211.562,88 | -1.311.400 | -1.395.300 |
+| 241 Schülerbeförderung | -8.414.484,06 | -8.644.700 | -9.436.300 |
+| 242 Ausbildungsförderung | -141.464,53 | -135.800 | -167.200 |
+| 243 sonstige schulische Aufgaben | -2.356.171,84 | -3.011.900 | -3.090.300 |
+| 263 Kreismusikschulen | -1.591.828,24 | -1.969.200 | -2.078.400 |
+| 271 Volkshochschule | -365.206,92 | -641.300 | -581.700 |
+| 367 Schülerwohnheime | -410.174,80 | -625.900 | -596.700 |
+| 421 Förderung des Sports | -69.828,50 | -100.000 | -100.000 |
+| 424 Sportstätten | -1.324.093,59 | -1.229.900 | -1.280.500 |
+| 547 ÖPNV | -4.807.566,15 | -4.807.000 | -5.487.100 |
+
 - **2020** – Teilbudget 4 – Schulen und Sport _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 40, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
@@ -75,7 +109,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > • 180,6 TEUR Erhöhung Zuschuss an private Unternehmen (ÖPNV)
   > • 68,5 TEUR weniger Bewirtschaftungskosten
 
-- **2020** – Budget 4 Schulen und Sport _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 81, Budget)_  
+- **2020** – Budget 4 Schulen und Sport _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 81, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Budget 4 Schulen und Sport
@@ -102,7 +136,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 21714 Burg-Gymnasium Wettin
   > 21715 Gymnasium Landsberg – teilweise gebundene Ganztagsschule
 
-- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 82, Budget)_  
+- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 82, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 219: Gesamtschulen
@@ -131,7 +165,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 24322 Medienzentrum
   > Die Produkte 24111, 24211, 24321 und 24322 bilden eine Budgeteinheit.
 
-- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 83, Budget)_  
+- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 83, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 263: Musikschulen
@@ -160,14 +194,14 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 42416 Zweifeldsporthalle Bad Dürrenberg
   > Die Produkte 42411 bis 42416 bilden eine Budgeteinheit.
 
-- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 84, Budget)_  
+- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 84, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 547: ÖPNV
   > Produkt:
   > 54711 ÖPNV
 
-- **2020** – Budget 4 Schulen und Sport _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 344, Budget)_  
+- **2020** – Budget 4 Schulen und Sport _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 344, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Budget 4 Schulen und Sport
@@ -194,7 +228,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 21714 Burg-Gymnasium Wettin
   > 21715 Gymnasium Landsberg – teilweise gebundene Ganztagsschule
 
-- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 345, Budget)_  
+- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 345, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 219: Gesamtschulen
@@ -223,7 +257,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 24322 Medienzentrum
   > Die Produkte 24111, 24211, 24321 und 24322 bilden eine Budgeteinheit.
 
-- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 346, Budget)_  
+- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 346, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 263: Musikschulen
@@ -252,18 +286,21 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 42416 Zweifeldsporthalle Bad Dürrenberg
   > Die Produkte 42411 bis 42416 bilden eine Budgeteinheit.
 
-- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 347, Budget)_  
+- **2020** – Budget 4 Schulen und Sport (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 347, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 547: ÖPNV
   > Produkt:
   > 54711 ÖPNV
 
-- **2021** – Teilbudget 04 – Schulen und Sport _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 46, Vorbericht)_  
+- **2021** – Teilbudget 04 – Schulen und Sport _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 46, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
-  > 04 – Amt für Bildung, Kultur und Sport
+
+- **2021** – 04 – Amt für Bildung, Kultur und Sport _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 46, Vorbericht)_  
+  _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
+
   > Erträge 11.093.491,39 10.121.900 10.629.400
   > Aufwendungen 29.872.214,78 30.884.800 32.666.500
   > Budget - Zuschuss/Überschuss -18.778.723,39 -20.762.900 -22.037.100
@@ -288,7 +325,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > zu erbringen, wodurch eine Mehrbelastung in Höhe von ca. 400,0 TEUR entsteht.
   > 
 
-- **2021** – Budget 4 Schulen und Sport _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 271, Budget)_  
+- **2021** – Budget 4 Schulen und Sport _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 271, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Budget 4 Schulen und Sport
@@ -315,7 +352,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 21714 Burg-Gymnasium Wettin
   > 21715 Gymnasium Landsberg – teilweise gebundene Ganztagsschule
 
-- **2021** – Budget 4 Schulen und Sport _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 272, Budget)_  
+- **2021** – Budget 4 Schulen und Sport _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 272, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 219: Gesamtschulen
@@ -345,7 +382,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 24322 Medienzentrum
   > Die Produkte 24111, 24211, 24321 und 24322 bilden eine Budgeteinheit.
 
-- **2021** – Budget 4 Schulen und Sport _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 273, Budget)_  
+- **2021** – Budget 4 Schulen und Sport _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 273, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 263: Musikschulen
@@ -374,14 +411,14 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 42416 Zweifeldsporthalle Bad Dürrenberg
   > Die Produkte 42411 bis 42416 bilden eine Budgeteinheit.
 
-- **2021** – Budget 4 Schulen und Sport _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 274, Budget)_  
+- **2021** – Budget 4 Schulen und Sport _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 274, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 547: ÖPNV
   > Produkt:
   > 54711 ÖPNV
 
-- **2022** – Teilbudget 04 – Schulen und Sport _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 45, Teilhaushalt)_  
+- **2022** – Teilbudget 04 – Schulen und Sport _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 45, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Teilbudget 04 – Schulen und Sport
@@ -398,7 +435,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > Der Bereichs ÖPNV sowie das Projekt Bildungsmanager wurden aus dem Amt für Bildung,
   > Kultur und Sport in den Bereich Stabsstelle für soziale Steuerung umgesetzt.
 
-- **2022** – Budget 4 Schulen und Sport _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 273, Teilhaushalt)_  
+- **2022** – Budget 4 Schulen und Sport _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 273, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Budget 4 Schulen und Sport
@@ -425,7 +462,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 21714 Burg-Gymnasium Wettin
   > 21715 Gymnasium Landsberg – teilweise gebundene Ganztagsschule
 
-- **2022** – Budget 4 Schulen und Sport _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 274, Teilhaushalt)_  
+- **2022** – Budget 4 Schulen und Sport _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 274, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 219: Gesamtschulen
@@ -455,7 +492,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 24322 IT Schulen/Medienzentrum
   > Die Produkte 24111, 24211, 24321 und 24322 bilden eine Budgeteinheit.
 
-- **2022** – Budget 4 Schulen und Sport _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 275, Teilhaushalt)_  
+- **2022** – Budget 4 Schulen und Sport _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 275, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 263: Musikschulen
@@ -487,11 +524,6 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
 - **2023** – Teilbudget 04 – Schulen und Sport _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 43, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 04 – Amt für Bildung, Kultur und Sport
-  > Erträge 2.317.681,50 2.197.600 2.507.200
-  > Aufwendungen 17.132.395,97 18.363.600 20.685.800
-  > Budget - Zuschuss/Überschuss -14.814.714,47 -16.166.000 -18.178.600
   > Im Budget 04 hat sich der Zuschuss um 2.012,6 TEUR erhöht.
   > Die erhebliche Erhöhung des Zuschussbedarfes resultiert aus der Entwicklung der Energie-
   > preise. Der Mehrbedarf liegt bei 1.825,0 TEUR.
@@ -525,6 +557,17 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > Die Mittel für den Mitgliedsbeitrag zur gesetzlichen Unfallversicherung an die Unfallkasse
   > Sachsen-Anhalt werden, aufgrund des Jahresbescheides 2022, um 112,0 TEUR erhöht.
 
+- **2023** – Teilbudget 04 – Schulen und Sport – Teilbudget 04 – Schulen und Sport _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 43, Vorbericht)_  
+  _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 04 – Amt für Bildung, Kultur und Sport |  |  |  |
+| Erträge | 2.317.681,50 | 2.197.600 | 2.507.200 |
+| Aufwendungen | 17.132.395,97 | 18.363.600 | 20.685.800 |
+| Budget - Zuschuss/Überschuss | -14.814.714,47 | -16.166.000 | -18.178.600 |
+
 - **2023** – Teilbudget 04 – Schulen und Sport (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 44, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
@@ -532,7 +575,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > gerechnet, da die Förderschule in Gutenberg geschlossen wurde und für ca. 50 Schüler
   > Gastschulbeiträge an die Stadt Halle zu zahlen sind.
 
-- **2023** – Budget 4 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 347, Budget)_  
+- **2023** – Budget 4 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 347, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Budget 4             Bildung und Ausbildungsförderung
@@ -558,7 +601,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > 21714    Burg-Gymnasium Wettin
   > 21715    Gymnasium Landsberg – teilweise gebundene Ganztagsschule
 
-- **2023** – Budget 4 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 348, Budget)_  
+- **2023** – Budget 4 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 348, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > 348
@@ -590,7 +633,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   >      24322   IT Schulen/Medienzentrum
   > Die Produkte 24111, 24211, 24321 und 24322 bilden eine Budgeteinheit.
 
-- **2023** – Budget 4 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 349, Budget)_  
+- **2023** – Budget 4 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 349, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > 349
@@ -617,28 +660,38 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   >      42416    Zweifeldsporthalle Bad Dürrenberg
   > Die Produkte 42411 bis 42416 bilden eine Budgeteinheit.
 
-- **2024** – 04 Amt für Bildung und _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 44, Amt)_  
+- **2024** – 04 Amt für Bildung und Ausbildungsförderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 44, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Der Zuschuss im Budget 04 erhöht sich zum Vorjahr um 3.593,9 TEUR. Die Erhöhung resultiert zu einem großen Teil aus den geplanten Baumaßnahmen (siehe Anlage 1). Im Vergleich zum Vorjahr steigen die Aufwendungen für die Unterhaltung der Grundstücke und baulichen Anlagen um 1.527,3 TEUR. Im Zusammenhang mit der Sanierung und dem Bau von Schulen werden zusätzliche Containeranlagen benötigt. In Folge entstehen dadurch im Bereich Mieten und Pachten Kosten in Höhe von 155,4 TEUR. Die Bewirtschaftungskosten werden mit einer Erhöhung von 358,6 TEUR geplant und belaufen sich im HHJ 2024 auf 6.330,7 TEUR. Die Verträge für die Stromversorgung müssen neu ausgeschrieben werden. Die Energieversorger haben signalisiert, dass die Kosten aufgrund der wirtschaftlichen Situation im Vergleich zum Vorjahr steigen werden. Die Mittel für den Mitgliedsbeitrag zur gesetzlichen Unfallversicherung an die Unfallkasse Sachsen-Anhalt werden in Anlehnung an den Jahresbescheid 2023 um 168,0 TEUR erhöht. Für die Leistungen in der Schülerbeförderung werden Mehraufwendungen in Höhe von 1.500,0 TEUR erwartet.
 
-- **2024** – Budget 4 Bildung und Ausbildungsförderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 285, Teilhaushalt)_  
+- **2024** – Teilbudget 04 – Schulen und Sport (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 44, Vorbericht)_  
+  _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
+
+
+|  | in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 04 Amt für Bildung und<br>Ausbildungsförderung<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 3.115.475,82 | 2.507.200 | 2.684.000 |
+|  |  | 20.826.968,83 | 23.891.400 | 27.662.100 |
+|  |  | -17.711.493,01 | -21.384.200 | -24.978.100 |
+
+- **2024** – Budget 4 Bildung und Ausbildungsförderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 285, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Budget 4 Bildung und Ausbildungsförderung Produktgruppe 216: Sekundarschulen Produkte: 21611 Sekundarschule „Quer-Bunt“ - teilweise gebundene Ganztagsschule 21612 Sekundarschule „Adolf Holst“ - offene Ganztagsschule 21613 Sekundarschule „Saale-Elster-Auen“ Schkopau 21615 Sekundarschule „August Bebel“ 21616 Sekundarschule Unteres Geiseltal 21619 Sekundarschule „Johann Wolfgang von Goethe“ - offene Ganztagsschule 21620 Sekundarschule „Albrecht Dürer“ - offene Ganztagsschule 21621 Sekundarschule „Prof. Otto Schmeil“ - offene Ganztagsschule 21622 Sekundarschule „An der Doppelkapelle“ - teilgebundene Ganztagsschule 21623 Sekundarschule „Würdetal“ Teutschenthal (ab 2024 im Produkt 21914) 21624 Sekundarschule „An der Weinstraße“ - teilweise gebundene Ganztagsschule 21625 Sekundarschule „Am Petersberg“ - vollständig gebundene Ganztagsschule Produktgruppe 217: Gymnasien Produkte: 21711 Gymnasium „J. G. Herder“ 21712 Domgymnasium - offene Ganztagsschule 21713 Burgstadt Gymnasium Querfurt 21714 Burg-Gymnasium Wettin 21715 Gymnasium Landsberg – teilweise gebundene Ganztagsschule
 
-- **2024** – Budget 4 Bildung und Ausbildungsförderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 286, Teilhaushalt)_  
+- **2024** – Budget 4 Bildung und Ausbildungsförderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 286, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 219: Gemeinschaftsschulen Produkte: 21911 Gemeinschaftsschule „J. G. Borlach“ – offene Ganztagsschule 21912 Gemeinschaftsschule „Goethe-Schule Bad Lauchstädt“
   > - teilweise gebundene Ganztagsschule 21913 Gemeinschaftsschule „Bertolt Brecht“ – Ganztagsschule 21914 Gemeinschaftsschule „Würdetal“ Teutschenthal Produktgruppe 221: Förderschulen Produkte: 22111 Schule am Südpark Förderschule (L) 22114 Anne-Frank-Schule (Schließung 08/2022) 22116 Förderschule „Heinrich Kielhorn“ Großkayna 22117 Regenbogenschule Landsberg 22118 GB Schule Merseburg/ Mücheln Produktgruppe 231: Berufsbildende Schulen Produkt: 23111 Berufsbildende Schulen des Landkreises Saalekreis Produktgruppe 241: Schülerbeförderung Produkt: 24111 Schülerbeförderung Produktgruppe 242: Fördermaßnahmen für Schüler Produkt: 24211 Ausbildungsförderung Produktgruppe 243: sonstige schulische Aufgaben Produkte: 24321 Zentrale schulbezogene Leistungen 24322 IT Schulen/Medienzentrum
 
-- **2024** – Budget 4 Bildung und Ausbildungsförderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 287, Teilhaushalt)_  
+- **2024** – Budget 4 Bildung und Ausbildungsförderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 287, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Die Produkte 24111, 24211, 24321 und 24322 bilden eine Budgeteinheit. Produktgruppe 263: Musikschulen Produkte: 26311 Kreismusikschule „Johann Joachim Quantz“ Merseburg 26312 Kreismusikschule „Johann Joachim Quantz“, Außenstelle Querfurt 26313 Kreismusikschule „Carl Loewe“ Halle Produktgruppe 271: Volkshochschulen Produkt: 27111 Kreisvolkshochschule Saalekreis Produktgruppe 367: Sonstige Einrichtungen der Kinder-, Jugend- und Familienhilfe Produkte: 36711 Schülerwohnheim Leuna 36712 Schülerwohnheim Burg Wettin Produktgruppe 424: Sportstätten Produkte: 42411 Merseburger Rischmühlen-Halle 42412 Mehrzweckhalle Querfurt 42413 Turnhalle Dürerstraße Merseburg 42414 Sporthalle Wettin 42415 Sporthalle Landsberg 42416 Zweifeldsporthalle Bad Dürrenberg Die Produkte 42411 bis 42416 bilden eine Budgeteinheit.
 
-- **2025** – Teilbudget 4 – Schulen und Sport _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 10, Vorbericht)_  
+- **2025** – Teilbudget 4 – Schulen und Sport _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 10, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Teilbudget 4 – Schulen und Sport
@@ -682,7 +735,17 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > Braunsbedra, geplant 100,0 TEUR - in den Investitionshaushalt steigt der Aufwand
   > insgesamt im Budget um 235,0 TEUR.
 
-- **2025** – Teilbudget 04 – Schulen und Sport _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 44, Vorbericht)_  
+- **2025** – Tabelle S. 10 Nr. 1 – Teilbudget 4 – Schulen und Sport – Teilbudget 4 – Schulen und Sport _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 10, Vorbericht)_  
+  _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
+
+
+| in EUR | Plan 2025 | Nachtrag 2025 | Veränderung |
+|---|---|---|---|
+| 04 – Amt für Bildung und Ausbildungs- förderung – Erträge | 2.696.000 | 2.696.000 | 0 |
+| 04 – Amt für Bildung und Ausbildungs- förderung – Aufwendungen | 30.150.400 | 30.385.400 | 235.000 |
+| 04 – Amt für Bildung und Ausbildungs- förderung – Budget - Zuschuss/Überschuss | -27.454.400 | -27.689.400 | -235.000 |
+
+- **2025** – Teilbudget 04 – Schulen und Sport _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 44, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Teilbudget 04 – Schulen und Sport
@@ -732,7 +795,17 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > Die Mittel für den Mitgliedsbeitrag zur gesetzlichen Unfallversicherung an die Unfallkasse
   > Sachsen-Anhalt werden in Anlehnung an den Jahresbescheid 2024 um 130,0 TEUR minimiert.
 
-- **2025** – Teilbudget 04 – Schulen und Sport (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 45, Vorbericht)_  
+- **2025** – Tabelle S. 44 Nr. 2 – Teilbudget 04 – Schulen und Sport – Teilbudget 04 – Schulen und Sport _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 44, Vorbericht)_  
+  _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2024 |
+|---|---|---|---|
+| 04 Amt für Bildung und Ausbildungsförderung – Erträge | 2.748.371,45 | 2.684.000 | 2.696.000 |
+| 04 Amt für Bildung und Ausbildungsförderung – Aufwendungen | 21.039.883,14 | 27.645.300 | 30.150.400 |
+| 04 Amt für Bildung und Ausbildungsförderung – Budget - Zuschuss/Überschuss | -18.291.511,69 | -24.961.300 | -27.454.400 |
+
+- **2025** – Teilbudget 04 – Schulen und Sport (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 45, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Im Bereich Musikschulen erfolgen Einsparungen bei den Honorarkosten in Höhe von 624,5
@@ -740,7 +813,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > Weitere Einsparungen sind im Bereich der Schülerbeförderung in Höhe von 700,0 TEUR geplant.
   > 
 
-- **2025** – Budget 4 Bildung und Ausbildungsförderung – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 367, Teilhaushalt)_  
+- **2025** – Budget 4 Bildung und Ausbildungsförderung – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 367, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Budget 4
@@ -819,7 +892,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   >
   > Gymnasium Landsberg – teilweise gebundene Ganztagsschule
 
-- **2025** – Budget 4 Bildung und Ausbildungsförderung – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 368, Teilhaushalt)_  
+- **2025** – Budget 4 Bildung und Ausbildungsförderung – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 368, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 219: Gemeinschaftsschulen
@@ -889,7 +962,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   >
   > Die Produkte 24111, 24211, 24321 und 24322 bilden eine Budgeteinheit.
 
-- **2025** – Budget 4 Bildung und Ausbildungsförderung – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 369, Teilhaushalt)_  
+- **2025** – Budget 4 Bildung und Ausbildungsförderung – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 369, Teilhaushalt)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Produktgruppe 263: Musikschulen
@@ -951,7 +1024,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   >
   > Die Produkte 42411 bis 42416 bilden eine Budgeteinheit.
 
-- **2026** – Teilbudget 04 - Schulen und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 8, Budget)_  
+- **2026** – Teilbudget 04 - Schulen und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 8, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Teilbudget 04 - Schulen und Sport
@@ -963,7 +1036,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > Budget - Zuschuss/Überschuss -29.147.900 -29.138.100 9.800
   > Der Zuschuss im Budget 04 vermindert sich um 9,8 TEUR.
 
-- **2026** – Teilbudget 04 - Schulen und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 9, Budget)_  
+- **2026** – Teilbudget 04 - Schulen und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 9, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Aufgrund von Vertragsanpassungen können für die Telekommunikationsverträge Ein-
@@ -972,7 +1045,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > satz im Nachtragshaushalt um 1.513,4 TEUR (siehe Anlage 2). Dem gegenüber stehen
   > Erträge aus der Auflösung von Rückstellungen in Höhe von 1.425,7 TEUR.
 
-- **2026** – Teilbudget 04 - Schulen und Sport _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 46, Budget)_  
+- **2026** – Teilbudget 04 - Schulen und Sport _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 46, Vorbericht)_  
   _Zuordnung: bis 2026 ein Amt; 2027 04-1 und 04-2 (Bau); 3 Sportprodukte zu 05-2_
 
   > Teilbudget 04 - Schulen und Sport
@@ -1082,12 +1155,6 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 04 - Schulen und Sport > Budget 04-1 Amt für Bildung und Ausbildungsförderung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 50, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 04-1 Amt für Bildung und
-  > Ausbildungsförderung
-  > Erträge 1.660.427,49 1.625.700 1.563.700
-  > Aufwendungen 20.693.217,82 24.527.500 26.406.100
-  > Budget - Zuschuss/Überschuss -19.032.790,33 -22.901.800 -24.842.400
   > Der Zuschuss im Budget 04 erhöht sich zum Vorjahr um 1.940,6 TEUR.
   > Als Folge einer organisatorischen Umstrukturierung wurden die Musikschulen dem Amt für
   > Kultur und Sport (05-2) zugeordnet. Außerdem wurde die Werterhaltung der Schulen ausge-
@@ -1103,6 +1170,16 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
   > in der Sekundarschule Adolf Holst, da aufgrund von Baumaßnahmen ab März 2027 eine
   > Containeranlage gestellt wird und andererseits aufgrund fehlender Raumkapazitäten in der
   > Förderschule Merseburg/Mücheln eine 4. Containeranlage benötigt wird.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 04 - Schulen und Sport > Budget 04-1 Amt für Bildung und Ausbildungsförderung > Teilbudget 04 - Schulen und Sport _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 50, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 04-1 Amt für Bildung und Ausbildungsförderung |  |  |  |
+| Erträge | 1.660.427,49 | 1.625.700 | 1.563.700 |
+| Aufwendungen | 20.693.217,82 | 24.527.500 | 26.406.100 |
+| Budget - Zuschuss/Überschuss | -19.032.790,33 | -22.901.800 | -24.842.400 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 04 - Schulen und Sport > Budget 04-1 Amt für Bildung und Ausbildungsförderung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 51, Vorbericht)_
 
@@ -1189,7 +1266,7 @@ Texte je Jahr: 2020: 284 · 2021: 312 · 2022: 7 · 2023: 321 · 2024: 8 · 2025
 
 ### Produkt 21611 Sekundarschule "Quer-Bunt" - teilweise gebundene
 
-Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 8 · 2021: 10 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -1228,7 +1305,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Matheolympiade, Unter die Lupe genommen, Grüner Daumen, Gesund und Fit mit der Natur, Mathe als Grundlage anderer Fächer,
   > Anfertigen von Unterrichtsmaterialien, Dinos, Traditionelle Küche, Kochen und Backen
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -1302,7 +1379,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -1339,7 +1416,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Schulsportassistenten, Seniorenbetreuung Volkssolidarität, Snoezelen, Speed Stacks, Tanzen, Theater, Tischtennis, Töpfern,
   > Volleyball, Yoga, Zumba
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -1429,7 +1506,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -1437,7 +1514,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -1455,7 +1532,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -1463,7 +1540,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -1493,7 +1570,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Ganztagsschule
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -1503,7 +1580,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -1526,21 +1603,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 351, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -215,41 -304,23 -315,20 -315,20 -315,20 -315,20
-  > Schüler
-  > Bewirtschaftungskosten je
-  > € -21,37 -30,55 -31,84 -31,84 -31,84 -31,84
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 22,32 20,71 20,00 20,00 20,00 20,00
-  > Kosten Unterrichtsmittel je
-  > € -5,45 -15,69 -12,20 -12,20 -12,20 -12,20
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -1548,7 +1611,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 24 24 24 24 24 24
   > Schülerzahl Anzahl 497 490 551 551 551 551
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 258, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 258, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -1561,32 +1624,6 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -10,65 -12,45 -12,16 -12,16 -12,16 -12,16
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 352, Produkt)_
-
-  > Grundzahlen                Einheit                   Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                         2021
-  > Bewirtschaftungskosten     €           -139.582,38    -153.400,00    -169.800,00    -169.800,00    -169.800,00    -169.800,00
-  > Klassenzahl                Anzahl              22             23             22             22             22             22
-  > Schülerzahl                Anzahl             504            510            500            500            500            500
-  > Bruttogrundfläche          qm             5.211,15      5.211,15       5.211,15        5.211,15      5.211,15        5.211,15
-  > Kosten f. UM               €             -7.725,00      -4.000,00      -4.600,00      -4.600,00      -4.600,00      -4.600,00
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 353, Produkt)_
-
-  > Kennzahlen                      Einheit
-  >                                             2021
-  >                                                         Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Bewirtschaftungskosten je
-  >                                 €             -276,95       -300,78       -339,60       -339,60       -339,60       -339,60
-  > Schüler
-  > Bewirtschaftungskosten je
-  >                                 €              -26,79        -29,44        -32,58        -32,58        -32,58        -32,58
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl            22,91          22,17         22,73         22,73         22,73         22,73
-  > Kosten Unterrichtsmittel je
-  >                                 €              -15,33         -7,84         -9,20         -9,20         -9,20         -9,20
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 350, Produkt)_
@@ -1594,7 +1631,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 2,500 VbE
   > Schulleiter Herr Morgenstern
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
 
   > Amtsleiterin Frau Hellwig 3,000 VbE
   > Schulleiter Herr Morgenstern
@@ -1604,12 +1641,12 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > 3,000 VbE
   > davon: 0,500 VbE ATZ-Arbeitsphase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Morgenstern davon: 0,500 VbE ATZ-Arbeitsphase
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
 
   > 2,500 VbE
 
@@ -1622,6 +1659,12 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 2,500 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 380, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,500 VbE
+  > Schulleiter Herr Morgenstern davon: 0,500 VbE ATZ-Ruhephase
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 372, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -1631,13 +1674,128 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 2,500 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 351, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -215,41 | -304,23 | -315,20 | -315,20 | -315,20 | -315,20 |
+| Bewirtschaftungskosten je qm | € | -21,37 | -30,55 | -31,84 | -31,84 | -31,84 | -31,84 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,32 | 20,71 | 20,00 | 20,00 | 20,00 | 20,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -5,45 | -15,69 | -12,20 | -12,20 | -12,20 | -12,20 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -136.780,94 | -157.600,00 | -150.300,00 | -150.300,00 | -150.300,00 | -150.300,00 |
+| Klassenzahl | Anzahl | 24 | 24 | 24 | 24 | 24 | 24 |
+| Schülerzahl | Anzahl | 497 | 490 | 551 | 551 | 551 | 551 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 258, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -275,21 | -321,63 | -272,78 | -272,78 | -272,78 | -272,78 |
+| Bewirtschaftungskosten je qm | € | -27,63 | -31,84 | -28,89 | -28,89 | -28,89 | -28,89 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,71 | 20,42 | 22,96 | 22,96 | 22,96 | 22,96 |
+| Kosten Unterrichtsmittel je Schüler | € | -10,65 | -12,45 | -12,16 | -12,16 | -12,16 | -12,16 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 352, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -139.582,38 | -153.400,00 | -169.800,00 | -169.800,00 | -169.800,00 | -169.800,00 |
+| Klassenzahl | Anzahl | 22 | 23 | 22 | 22 | 22 | 22 |
+| Schülerzahl | Anzahl | 504 | 510 | 500 | 500 | 500 | 500 |
+| Bruttogrundfläche | qm | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 |
+| Kosten f. UM | € | -7.725,00 | -4.000,00 | -4.600,00 | -4.600,00 | -4.600,00 | -4.600,00 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 353, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -276,95 | -300,78 | -339,60 | -339,60 | -339,60 | -339,60 |
+| Bewirtschaftungskosten je qm | € | -26,79 | -29,44 | -32,58 | -32,58 | -32,58 | -32,58 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,91 | 22,17 | 22,73 | 22,73 | 22,73 | 22,73 |
+| Kosten Unterrichtsmittel je Schüler | € | -15,33 | -7,84 | -9,20 | -9,20 | -9,20 | -9,20 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 372, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -147.908,32 | -180.800,00 | -187.900,00 | -187.900,00 | -187.900,00 | -187.900,00 |
+| Klassenzahl | Anzahl | 23 | 22 | 23 | 23 | 23 | 23 |
+| Schülerzahl | Anzahl | 509 | 500 | 500 | 500 | 500 | 500 |
+| Bruttogrundfläche | qm | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 |
+| Kosten f. UM | € | -5.271,18 | -6.000,00 | -7.500,00 | -7.500,00 | -7.500,00 | -7.500,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 373, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -306,41 | -351,07 | -375,80 | -375,80 | -375,80 | -375,80 |
+| Bewirtschaftungskosten je qm | € | -29,93 | -34,69 | -36,06 | -36,06 | -36,06 | -36,06 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,13 | 22,39 | 21,74 | 21,74 | 21,74 | 21,74 |
+| Kosten Unterrichtsmittel je Schüler | € | -8,92 | -11,65 | -15,00 | -15,00 | -15,00 | -15,00 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 381, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -172.423,04 | -187.900,00 | -208.900,00 | -208.900,00 | -208.900,00 | -208.900,00 |
+| Klassenzahl | Anzahl | 22 | 23 | 20 | 20 | 20 | 20 |
+| Schülerzahl | Anzahl | 500 | 500 | 480 | 480 | 480 | 480 |
+| Bruttogrundfläche | qm | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 |
+| Kosten f. UM | € | -2.496,59 | -7500,00 | -6.000,00 | -6.000,00 | -6.000,00 | -6.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 381, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -351,07 | -375,80 | -435,21 | -435,21 | -435,21 | -435,21 |
+| Bewirtschaftungskosten je qm | € | -34,69 | -36,06 | -40,09 | -40,09 | -40,09 | -40,09 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,39 | 21,74 | 24,00 | 24,00 | 24,00 | 24,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,65 | -15,00 | -14,17 | -14,17 | -14,17 | -14,17 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 373, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -189.190,44 | -208.900,00 | -211.700,00 | -211.700,00 | -211.700,00 | -211.700,00 |
+| Klassenzahl | Anzahl | 22 | 20 | 23 | 23 | 23 | 23 |
+| Schülerzahl | Anzahl | 480 | 500 | 500 | 500 | 500 | 500 |
+| Bruttogrundfläche | qm | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 | 5.211,15 |
+| Kosten f. UM | € | -4.396,80 | -6.000,00 | -7.000,00 | -7.000,00 | -7.000,00 | -7.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 373, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -351,07 | -435,21 | -423,40 | -423,40 | -423,40 | -423,40 |
+| Bewirtschaftungskosten je qm | € | -36,06 | -40,09 | -40,62 | -40,62 | -40,62 | -40,62 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,74 | 24,00 | 21,74 | 21,74 | 21,74 | 21,74 |
+| Kosten Unterrichtsmittel je Schüler | € | -15,00 | -14,17 | -14,00 | -14,00 | -14,00 | -14,00 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 350, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 257, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -1652,7 +1810,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21612 Sekundarschule "Adolf Holst" - offene Ganztagsschule
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -1681,7 +1839,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Trägerwerk Soziale Dienste S.-A. (TWSD), Lego
   > Technic
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -1736,7 +1894,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler*innen der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -1761,7 +1919,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Fortbildungsakademie MRS und dem Trägerwerk Soziale Dienste S.-A. (TWSD), Lego, Technik, Gitarre, Schlagzeug,
   > Selbstverteidigung
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
 
   > Schüler*innen der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -1825,7 +1983,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -1833,7 +1991,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -1851,7 +2009,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -1859,7 +2017,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -1885,7 +2043,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 278 269 275 275 275 275
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Schulverwaltung als Dienstleister für den die Schulen betreffenden sachlichen Bereich.
@@ -1897,7 +2055,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Ergebnis
   > 2021
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Schulverwaltung als Dienstleister für den die Schulen betreffenden sachlichen Bereich.
@@ -1914,19 +2072,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 354, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je € -225,16 -304,09 -303,64 -303,64 -303,64 -303,64
-  > Schüler
-  > Bewirtschaftungskostene je
-  > € -19,08 -21,27 -21,72 -21,72 -21,72 -21,72
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 19,86 19,21 19,64 19,64 19,64 19,64
-  > Kosten Unterrichtsmittel je € -11,86 -15,99 -15,27 -15,27 15,27 -15,27
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -1934,7 +2080,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 14 15 15 15 15 15
   > Schülerzahl Anzahl 269 266 262 262 262 262
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -1947,27 +2093,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -19,17 -15,79 -17,18 -17,18 17,18 -17,18
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 356, Produkt)_
-
-  > Grundzahlen                     Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025       Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten          €          -82.649,99     -81.900,00     -98.000,00     -98.000,00      -98.000,00     -98.000,00
-  > Klassenzahl                     Anzahl            15             12             13             13              13             13
-  > Schülerzahl                     Anzahl           245            220            254            254             254            254
-  > Bruttogrundfläche               qm           3.845,22      3.845,22       3.845,22        3.845,22       3.845,22        3.845,22
-  > Kosten f. UM                    €           -6.420,82      -3.600,00      -4.500,00      -4.500,00       -4.500,00      -4.500,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025       Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €            -337,35        -372,27         -385,83        -385,83         -385,83        -385,83
-  > Schüler
-  > Bewirtschaftungskostene je
-  >                                 €             -21,49         -21,30          -25,49         -25,49          -25,49         -25,49
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl            16,33          18,33          19,54          19,54           19,54          19,54
-  > Kosten Unterrichtsmittel je     €             -26,21         -16,36          -17,72         -17,72          17,72          -17,72
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 354, Produkt)_
@@ -1975,7 +2100,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,750 VbE
   > Schulleiterin Frau Birkenhagen
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,850 VbE
   > Schulleiterin Frau Birkenhagen
@@ -1984,12 +2109,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,872 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Birkenhagen
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
 
   > 1,872 VbE
 
@@ -2002,6 +2127,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,872 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 384, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,872 VbE
+  > Schulleiterin Frau Birkenhagen
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 376, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -2011,13 +2142,127 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,872 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 354, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -225,16 | -304,09 | -303,64 | -303,64 | -303,64 | -303,64 |
+| Bewirtschaftungskostene je qm | € | -19,08 | -21,27 | -21,72 | -21,72 | -21,72 | -21,72 |
+| Durchschnittl. Klassenstärke | Anzahl | 19,86 | 19,21 | 19,64 | 19,64 | 19,64 | 19,64 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,86 | -15,99 | -15,27 | -15,27 | 15,27 | -15,27 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -76.734,08 | -83.500,00 | -81.600,00 | -81.600,00 | -81.600,00 | -81.600,00 |
+| Klassenzahl | Anzahl | 14 | 15 | 15 | 15 | 15 | 15 |
+| Schülerzahl | Anzahl | 269 | 266 | 262 | 262 | 262 | 262 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -285,26 | -313,91 | -311,45 | -311,45 | -311,45 | -311,45 |
+| Bewirtschaftungskostene je qm | € | -20,64 | -21,72 | -21,22 | -21,22 | -21,22 | -21,22 |
+| Durchschnittl. Klassenstärke | Anzahl | 19,21 | 17,73 | 17,47 | 17,47 | 17,47 | 17,47 |
+| Kosten Unterrichtsmittel je Schüler | € | -19,17 | -15,79 | -17,18 | -17,18 | 17,18 | -17,18 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 356, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -82.649,99 | -81.900,00 | -98.000,00 | -98.000,00 | -98.000,00 | -98.000,00 |
+| Klassenzahl | Anzahl | 15 | 12 | 13 | 13 | 13 | 13 |
+| Schülerzahl | Anzahl | 245 | 220 | 254 | 254 | 254 | 254 |
+| Bruttogrundfläche | qm | 3.845,22 | 3.845,22 | 3.845,22 | 3.845,22 | 3.845,22 | 3.845,22 |
+| Kosten f. UM | € | -6.420,82 | -3.600,00 | -4.500,00 | -4.500,00 | -4.500,00 | -4.500,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -337,35 | -372,27 | -385,83 | -385,83 | -385,83 | -385,83 |
+| Bewirtschaftungskostene je qm | € | -21,49 | -21,30 | -25,49 | -25,49 | -25,49 | -25,49 |
+| Durchschnittl. Klassenstärke | Anzahl | 16,33 | 18,33 | 19,54 | 19,54 | 19,54 | 19,54 |
+| Kosten Unterrichtsmittel je Schüler | € | -26,21 | -16,36 | -17,72 | -17,72 | 17,72 | -17,72 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -90.817,59 | -106.600,00 | -137.300,00 | -137.300,00 | -137.300,00 | -137.300,00 |
+| Klassenzahl | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 377 | 249 | 261 | 261 | 261 | 261 |
+| Bruttogrundfläche | qm | 3.845,22 | 3.845,22 | 3.845,22 | 3.845,22 | 3.845,22 | 3.845,22 |
+| Kosten f. UM | € | -4.042,55 | -4.800,00 | -4.000,00 | -4.000,00 | -4.000,00 | -4.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 376, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -226,94 | -428,11 | -526,05 | -526,05 | -526,05 | -526,05 |
+| Bewirtschaftungskostene je qm | € | -22,25 | -27,72 | -35,71 | -35,71 | -35,71 | -35,71 |
+| Durchschnittl. Klassenstärke | Anzahl | 31,42 | 20,75 | 21,75 | 21,75 | 21,75 | 21,75 |
+| Kosten Unterrichtsmittel je Schüler | € | -10,86 | -19,28 | -15,33 | -15,33 | -15,33 | -15,33 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 384, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -132.683,20 | -137.300,00 | -142.100,00 | -142.100,00 | -142.100,00 | 142.100,00 |
+| Klassenzahl | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 249 | 261 | 260 | 260 | 260 | 260 |
+| Bruttogrundfläche | qm | 3.845,22 | 3.845,22 | 3.845,22 | 3.845,22 | 3.845,22 | 3.845,22 |
+| Kosten f. UM | € | -4.032,86 | -4.000,00 | -4.000,00 | -4.000,00 | -4.000,00 | -4.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 384, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -428,11 | -526,05 | -546,54 | -546,54 | -546,54 | -546,54 |
+| Bewirtschaftungskostene je qm | € | -34,69 | -35,71 | -36,95 | -36,95 | 36,95 | -36,95 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,39 | 21,74 | 21,67 | 21,67 | 21,67 | 21,67 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,65 | -15,00 | -15,38 | -15,38 | -15,38 | -15,38 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 376, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -134.002,21 | -142.100,00 | -144.000,00 | -144.000,00 | -144.000,00 | -144.000,00 |
+| Klassenzahl | Anzahl | 12 | 12 | 13 | 13 | 13 | 13 |
+| Schülerzahl | Anzahl | 261 | 260 | 285 | 285 | 285 | 285 |
+| Bruttogrundfläche | qm | 3.845,22 | 3.845,22 | 4.281,13 | 4.281,13 | 4.281,13 | 4.281,13 |
+| Kosten f. UM | € | -2.876,88 | -4.000,00 | -5.000,00 | -5.000,00 | -5.000,00 | -5.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 376, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -526,05 | -546,54 | -505,26 | -505,26 | -505,26 | -505,26 |
+| Bewirtschaftungskostene je qm | € | -35,71 | -36,95 | -41,08 | -41,08 | -41,08 | -41,08 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,74 | 21,67 | 21,92 | 21,92 | 21,92 | 21,92 |
+| Kosten Unterrichtsmittel je Schüler | € | -15,00 | -15,38 | -17,54 | -17,54 | -17,54 | -17,54 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 354, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 261, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -2032,7 +2277,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21613 Sekundarschule "Saale-Elster-Auen" Schkopau
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -2058,7 +2303,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > Chor, Umweltgruppe, Film AG, sowie versch. Sport AG´s
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -2107,7 +2352,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -2130,7 +2375,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > Chor, Theater AG, Schulhund AG, sowie versch. Sport AG´s
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -2192,7 +2437,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -2200,7 +2445,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -2218,7 +2463,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2226,7 +2471,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2251,7 +2496,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 338 328 335 335 335 335
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
@@ -2267,7 +2512,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   >
   > -51.500,00
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
@@ -2281,18 +2526,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 357, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je € -133,39 -170,43 -162,39 -162,39 -162,39 -162,39
-  > Schüler
-  > Bewirtschaftungskosten je € -18,85 -23,38 -22,75 -22,75 -22,75 -22,75
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 21,13 21,87 22,33 22,33 22,33 22,33
-  > Kosten Unterrichtsmittel je € -17,62 -19,51 -14,03 -14,03 -14,03 -14,03
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -2300,7 +2534,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 15 15 13 13 13 13
   > Schülerzahl Anzahl 328 322 322 322 322 322
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -2314,25 +2548,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -23,05 -14,60 -14,60 -14,60 -14,60 -14,60
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 359, Produkt)_
-
-  > Grundzahlen                     Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten          €          -51.428,34    -51.500,00     -83.100,00     -83.100,00    -83.100,00     -83.100,00
-  > Klassenzahl                     Anzahl            14            16             16             16            16             16
-  > Schülerzahl                     Anzahl           321           335            329            329           329            329
-  > Bruttogrundfläche               qm          2.391,40       2.391,40      2.391,40        2.391,40      2.391,40      2.391,40
-  > Kosten f. UM                    €           -4.424,64     -2.700,00      -4.500,00      -4.500,00     -4.500,00      -4.500,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €            -160,21        -153,73       -252,58         -252,58       -252,58       -252,58
-  > Schüler
-  > Bewirtschaftungskosten je qm €                 -21,51        -21,54         -34,75         -34,75        -34,75         -34,75
-  > Durchschnittl. Klassenstärke    Anzahl         22,93         20,94          20,56          20,56         20,56          20,56
-  > Kosten Unterrichtsmittel je     €              -13,78         -8,06         -13,68         -13,68        -13,68         -13,68
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 357, Produkt)_
@@ -2340,7 +2555,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,950 VbE
   > Schulleiterin Frau Schimpf
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,950 VbE
   > Schulleiterin Frau Schimpf
@@ -2349,12 +2564,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,974 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Schimpf
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
 
   > 1,974 VbE
 
@@ -2367,6 +2582,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,974 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 387, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,974 VbE
+  > Schulleiterin Frau Schimpf
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 379, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -2376,13 +2597,123 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,974 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 357, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -133,39 | -170,43 | -162,39 | -162,39 | -162,39 | -162,39 |
+| Bewirtschaftungskosten je qm | € | -18,85 | -23,38 | -22,75 | -22,75 | -22,75 | -22,75 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,13 | 21,87 | 22,33 | 22,33 | 22,33 | 22,33 |
+| Kosten Unterrichtsmittel je Schüler | € | -17,62 | -19,51 | -14,03 | -14,03 | -14,03 | -14,03 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -49.776,57 | -54.400,00 | -54.700,00 | -54.700,00 | -54.700,00 | -54.700,00 |
+| Klassenzahl | Anzahl | 15 | 15 | 13 | 13 | 13 | 13 |
+| Schülerzahl | Anzahl | 328 | 322 | 322 | 322 | 322 | 322 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -151,76 | -168,94 | -169,88 | -169,88 | -169,88 | -169,88 |
+| Bewirtschaftungskosten je qm | € | -20,81 | -22,75 | -22,87 | -22,87 | -22,87 | -22,87 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,87 | 21,47 | 24,77 | 24,77 | 24,77 | 24,77 |
+| Kosten Unterrichtsmittel je Schüler | € | -23,05 | -14,60 | -14,60 | -14,60 | -14,60 | -14,60 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 359, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -51.428,34 | -51.500,00 | -83.100,00 | -83.100,00 | -83.100,00 |  |
+| Klassenzahl | Anzahl | 14 | 16 | 16 | 16 | 16 |  |
+| Schülerzahl | Anzahl | 321 | 335 | 329 | 329 | 329 |  |
+| Bruttogrundfläche | qm | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 |  |
+| Kosten f. UM | € | -4.424,64 | -2.700,00 | -4.500,00 | -4.500,00 | -4.500,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je Schüler | € | -160,21 | -153,73 | -252,58 | -252,58 | -252,58 |  |
+| Bewirtschaftungskosten je qm | € | -21,51 | -21,54 | -34,75 | -34,75 | -34,75 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 22,93 | 20,94 | 20,56 | 20,56 | 20,56 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -13,78 | -8,06 | -13,68 | -13,68 | -13,68 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -60.014,38 | -83.500,00 | -78.600,00 | -78.600,00 | -78.600,00 | -78.600,00 |
+| Klassenzahl | Anzahl | 15 | 15 | 15 | 15 | 15 | 15 |
+| Schülerzahl | Anzahl | 323 | 323 | 307 | 307 | 307 | 307 |
+| Bruttogrundfläche | qm | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 |
+| Kosten f. UM | € | -5.078,82 | -4.600,00 | -6.000,00 | -6.000,00 | -6.000,00 | -6.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 379, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -183,57 | -258,51 | -256,03 | -256,03 | -256,03 | -256,03 |
+| Bewirtschaftungskosten je | € | -24,79 | -34,92 | -32,87 | -32,87 | -32,87 | -32,87 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,53 | 20,75 | 20,47 | 20,47 | 20,47 | 20,47 |
+| Kosten Unterrichtsmittel je Schüler | € | -22,48 | -14,24 | -19,54 | -19,54 | -19,54 | -19,54 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 387, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -69.919,74 | -78.600,00 | -82.400,00 | -82.400,00 | -82.400,00 | -82.400,00 |
+| Klassenzahl | Anzahl | 15 | 15 | 15 | 15 | 15 | 15 |
+| Schülerzahl | Anzahl | 323 | 323 | 307 | 307 | 307 | 307 |
+| Bruttogrundfläche | qm | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 |
+| Kosten f. UM | € | -6.606,02 | -6.000,00 | -7.000,00 | -7.000,00 | -7.000,00 | -7.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 387, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -258,51 | -256,03 | -235,43 | -235,43 | -235,43 | -235,43 |
+| Bewirtschaftungskosten je | € | -34,92 | -32,87 | -34,46 | -34,46 | -34,46 | -34,46 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,53 | 20,47 | 23,33 | 23,33 | 23,33 | 23,33 |
+| Kosten Unterrichtsmittel je Schüler | € | -14,24 | -19,54 | -20,00 | -20,00 | -20,00 | -20,00 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 379, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -71.889,91 | -82.400,00 | -82.000,00 | -82.000,00 | -82.000,00 | -82.000,00 |
+| Klassenzahl | Anzahl | 15 | 15 | 16 | 16 | 16 | 16 |
+| Schülerzahl | Anzahl | 323 | 307 | 376 | 376 | 376 | 376 |
+| Bruttogrundfläche | qm | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 | 2.391,40 |
+| Kosten f. UM | € | -5596,85 | -7.000,00 | -8.000,00 | -8.000,00 | -8.000,00 | -8.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 379, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -256,03 | -235,43 | -218,09 | -218,09 | -218,09 | -218,09 |
+| Bewirtschaftungskosten je qm | € | -32,87 | -34,46 | -34,29 | -34,29 | -34,29 | -34,29 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,47 | 23,33 | 23,50 | 23,50 | 23,50 | 23,50 |
+| Kosten Unterrichtsmittel je Schüler | € | -19,54 | -20,00 | -21,28 | -21,28 | -21,28 | -21,28 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 357, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 264, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -2397,7 +2728,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21614 Sekundarschule "Bertolt Brecht"
 
-Texte je Jahr: 2020: 7 · 2021: 4 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
+Texte je Jahr: 2020: 7 · 2021: 6 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
 
 #### Beschreibung
 
@@ -2424,7 +2755,7 @@ Texte je Jahr: 2020: 7 · 2021: 4 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > Theatergruppe, Tanzgruppe, Chor, Schülerzeitung, AG Aquarianer, versch. Sport AG´s, Computer
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
 
   > Die Sekundarschule "Bertolt Brecht" ist seit dem Schuljahr 2020/2021 eine Gemeinschaftsschule (Neu im Produkt 21913).
 
@@ -2455,18 +2786,7 @@ Texte je Jahr: 2020: 7 · 2021: 4 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 360, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je € -366,86 -438,74 -380,99 -380,99 -380,99 -380,99
-  > Schüler
-  > Bewirtschaftungskosten je € -17,33 -20,27 -19,19 -19,19 -19,19 -19,19
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 18,92 18,50 18,62 18,62 18,62 18,62
-  > Kosten Unterrichtsmittel je € -11,48 -13,96 -11,57 -11,57 -11,57 -11,57
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -2474,7 +2794,7 @@ Texte je Jahr: 2020: 7 · 2021: 4 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > Klassenzahl Anzahl 12 130000
   > Schülerzahl Anzahl 222 2540000
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -2496,9 +2816,40 @@ Texte je Jahr: 2020: 7 · 2021: 4 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > Amtsleiterin Frau Hellwig 2,875 VbE
   > Schulleiter Herr Amende
 
-- **2021** – Produktverantwortung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
+- **2021** – Produktverantwortung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
 
   > Amtsleiterin Frau Hellwig
+
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 360, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -366,86 | -438,74 | -380,99 | -380,99 | -380,99 | -380,99 |
+| Bewirtschaftungskosten je qm | € | -17,33 | -20,27 | -19,19 | -19,19 | -19,19 | -19,19 |
+| Durchschnittl. Klassenstärke | Anzahl | 18,92 | 18,50 | 18,62 | 18,62 | 18,62 | 18,62 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,48 | -13,96 | -11,57 | -11,57 | -11,57 | -11,57 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -74.429,84 | -92.200,000000 |  |  |  |  |
+| Klassenzahl | Anzahl | 12 | 130000 |  |  |  |  |
+| Schülerzahl | Anzahl | 222 | 2540000 |  |  |  |  |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 267, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -335,27 | -362,990000 |  |  |  |  |
+| Bewirtschaftungskosten je qm | € | -15,49 | -19,190000 |  |  |  |  |
+| Durchschnittl. Klassenstärke | Anzahl | 18,50 | 19,54 |  |  |  |  |
+| Kosten Unterrichtsmittel je Schüler | € | -11,97 | -11,020000 |  |  |  |  |
 
 #### Sonstiges
 
@@ -2508,7 +2859,7 @@ Texte je Jahr: 2020: 7 · 2021: 4 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
 ### Produkt 21615 Sekundarschule "August Bebel"
 
-Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 8 · 2021: 11 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -2541,7 +2892,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Halle/Weißenfels, Jugendclub Leuna. Einführung eines Berufswahlpasses für die Klasse 8 ab dem Schuljahr 2008/2009. Ausbau
   > der Sozialarbeit, Betreuung ausländischer Schüler
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -2621,7 +2972,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > - Schaffung der Voraussetzungen für den Schulbetrieb als Gemeinschaftsschule und damit die Sicherung der Unterrichtsversorgung
   > durch langfristige und bedarfsgerechte Planung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -2661,7 +3012,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Die Infra Leuna, die Bibliothek Leuna, Agentur für Arbeit Halle/Weißenfels. Ausbau der Sozialarbeit, Betreuung ausländischer
   > Schülerinnen und Schüler Karl Mödersheim haus - AWO Seniorenzentrum Leuna, Bazuka Gym Halle (SJ 2024/25)
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Schülerinnen und Schüler mit speziellen Bedürfnissen
 
@@ -2751,7 +3102,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -2759,7 +3110,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -2777,7 +3128,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2785,7 +3136,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2820,7 +3171,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
 
   > - Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > - Absicherung des "gemeinsamen Unterrichts", Ausbau der Förderangebote, Nutzung der Volkshochschule
@@ -2846,7 +3197,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > - Projektfahrt (1 Woche) der 6. Klassen nach Jena und Projektfahrt (1 Woche) der 8. Klassen in ein Waldlager
   > - Zusammenarbeit mit außerschulischen Partnern und lernen an außerschulischen Lernorten
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
 
   > - Sicherstellung und Weiterentwicklung eines modernen und zukunftsorientierten Bildungs- und Erziehungsangebotes
   > - Auf und Ausbau von Angeboten des Ganztages (ab Sj 24/25 Schule mit außerunterrichtlichem Ganztagsangebot)
@@ -2906,25 +3257,14 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 364, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je € -365,76 -474,69 -467,33 -467,33 -467,33 -467,33
-  > Schüler
-  > Bewirtschaftungskosten je € -13,90 -16,79 -17,22 -17,22 -17,22 -17,22
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 19,92 18,54 19,31 19,31 19,31 19,31
-  > Kosten Unterrichtsmittel je € -7,13 -13,28 -9,96 -9,96 -9,96 -9,96
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -103.207,33 -117.300,00 -105.300,00 -105.300,00 -105.300,00 -105.300,00
   > Klassenzahl Anzahl 13 13 13 13 13 13
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 271, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 271, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -2938,26 +3278,6 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -13,79 -10,08 -12,10 -12,10 -12,10 -12,10
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 363, Produkt)_
-
-  > Grundzahlen                    Einheit                  Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €          -120.636,22    -102.300,00    -174.800,00    -174.800,00    -174.800,00    -174.800,00
-  > Klassenzahl                    Anzahl             12             13             13             13             13             13
-  > Schülerzahl                    Anzahl            246            261            278            278            278            278
-  > Bruttogrundfläche              qm           6.812,91       6.812,91       6.812,91       6.812,91       6.812,91        6.812,91
-  > Kosten f. UM                   €            -1.296,20      -4.100,00      -4.600,00      -4.600,00      -4.600,00      -4.600,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €             -490,39       -391,95        -628,78         -628,78       -628,78        -628,78
-  > Schüler
-  > Bewirtschaftungskosten je       €              -17,71        -15,02         -25,66          -25,66        -25,66         -25,66
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl             20,50         20,08          21,38           21,38         21,38          21,38
-  > Kosten Unterrichtsmittel je     €               -5,27        -15,71          -16,55         -16,55        -16,55         -16,55
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 363, Produkt)_
@@ -2965,7 +3285,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,780 VbE
   > Schulleiter Herr Herrmann
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,780 VbE
   > Schulleiter
@@ -2974,12 +3294,12 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 1,775 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin SJ 24/25 kommissarisch Frau Hendrich
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 382, Produkt)_
 
   > 1,775 VbE
 
@@ -2992,6 +3312,12 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 1,775 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 390, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,775 VbE
+  > Schulleiterin SJ 24/25 kommissarisch Frau Hendrich
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 382, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -3001,17 +3327,130 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 1,775 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 364, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -365,76 | -474,69 | -467,33 | -467,33 | -467,33 | -467,33 |
+| Bewirtschaftungskosten je qm | € | -13,90 | -16,79 | -17,22 | -17,22 | -17,22 | -17,22 |
+| Durchschnittl. Klassenstärke | Anzahl | 19,92 | 18,54 | 19,31 | 19,31 | 19,31 | 19,31 |
+| Kosten Unterrichtsmittel je Schüler | € | -7,13 | -13,28 | -9,96 | -9,96 | -9,96 | -9,96 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -103.207,33 | -117.300,00 | -105.300,00 | -105.300,00 | -105.300,00 | -105.300,00 |
+| Klassenzahl | Anzahl | 13 | 13 | 13 | 13 | 13 | 13 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 271, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -428,25 | -472,98 | -424,60 | -424,60 | -424,60 | -424,60 |
+| Bewirtschaftungskosten je qm | € | -15,15 | -17,22 | -15,46 | -15,46 | -15,46 | -15,46 |
+| Durchschnittl. Klassenstärke | Anzahl | 18,54 | 19,08 | 19,08 | 19,08 | 19,08 | 19,08 |
+| Kosten Unterrichtsmittel je Schüler | € | -13,79 | -10,08 | -12,10 | -12,10 | -12,10 | -12,10 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 363, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -120.636,22 | -102.300,00 | -174.800,00 | -174.800,00 | -174.800,00 | -174.800,00 |
+| Klassenzahl | Anzahl | 12 | 13 | 13 | 13 | 13 | 13 |
+| Schülerzahl | Anzahl | 246 | 261 | 278 | 278 | 278 | 278 |
+| Bruttogrundfläche | qm | 6.812,91 | 6.812,91 | 6.812,91 | 6.812,91 | 6.812,91 | 6.812,91 |
+| Kosten f. UM | € | -1.296,20 | -4.100,00 | -4.600,00 | -4.600,00 | -4.600,00 | -4.600,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -490,39 | -391,95 | -628,78 | -628,78 | -628,78 | -628,78 |
+| Bewirtschaftungskosten je qm | € | -17,71 | -15,02 | -25,66 | -25,66 | -25,66 | -25,66 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,50 | 20,08 | 21,38 | 21,38 | 21,38 | 21,38 |
+| Kosten Unterrichtsmittel je Schüler | € | -5,27 | -15,71 | -16,55 | -16,55 | -16,55 | -16,55 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 383, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -127.886,98 | -194.200,00 | -176.100,00 | -176.100,00 | -176.100,00 | -176.100,00 |
+| Klassenzahl | Anzahl | 15 | 14 | 17 | 17 | 17 | 17 |
+| Schülerzahl | Anzahl | 303 | 306 | 365 | 365 | 365 | 365 |
+| Bruttogrundfläche | qm | 6.812,91 | 6.812,91 | 6.812,91 | 6.812,91 | 6.812,91 | 6.812,91 |
+| Kosten f. UM | € | -5.839,86 | -5.700,00 | -6.700,00 | -6.700,00 | -6.700,00 | -6.700,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 383, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -793,28 | -634,64 | -482,47 | -482,47 | -482,47 | -482,47 |
+| Bewirtschaftungskosten je qm | € | -35,28 | -28,50 | -24,29 | -24,29 | -24,29 | -24,29 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,20 | 21,86 | 21,47 | 21,47 | 21,47 | 21,47 |
+| Kosten Unterrichtsmittel je Schüler | € | -14,68 | -18,63 | -18,36 | -18,36 | -18,36 | -18,36 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 391, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -149.173,07 | -176.100,00 | -184.700,00 | -184.700,00 | -184.700,00 | -184.700,00 |
+| Klassenzahl | Anzahl | 14 | 17 | 17 | 17 | 17 | 17 |
+| Schülerzahl | Anzahl | 306 | 365 | 365 | 365 | 365 | 365 |
+| Bruttogrundfläche | qm | 6.812,91 | 6.812,91 | 6.812,91 | 6.812,91 | 6.812,91 | 6.812,91 |
+| Kosten f. UM | € | -4.658,17 | -6.700,00 | -6.100,00 | -6.100,00 | -6.100,00 | -6.100,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 391, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -634,64 | -482,47 | -500,21 | -500,21 | -500,21 | -500,21 |
+| Bewirtschaftungskosten je qm | € | -28,50 | -24,29 | -28,28 | -28,28 | -28,28 | -28,28 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,86 | 21,47 | 23,85 | 23,85 | 23,85 | 23,85 |
+| Kosten Unterrichtsmittel je Schüler | € | -18,63 | -18,36 | -17,82 | -17,82 | -17,82 | -17,82 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 383, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -159.255,47 |  | -188.800,00 | -188.800,00 | -188.800,00 | -188.800,00 |
+| Klassenzahl | Anzahl | 17 | 17 | 17 | 17 | 17 | 17 |
+| Schülerzahl | Anzahl | 365 | 365 | 371 | 371 | 371 | 371 |
+| Bruttogrundfläche | qm | 6.812,91 | 7.248,82 | 7.248,82 | 7.248,82 | 7.248,82 | 7.248,82 |
+| Kosten f. UM | € | -6.061,58 | -6.500,00 | -6.500,00 | -6.500,00 | -6.000,00 | -6.500,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 383, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -482,47 | -500,21 |  | -508,89 | -508,89 | -508,89 |
+| Bewirtschaftungskosten je qm | € | -24,29 | -28,28 | -26,05 | -26,05 | -26,05 | -26,05 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,47 | 23,85 | 21,82 | 21,82 | 21,82 | 21,82 |
+| Kosten Unterrichtsmittel je Schüler | € | -18,36 | -17,82 | -17,52 | -17,52 | -17,52 | -17,52 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 363, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte, Schüler/Eltern mit Migrationshintergrund
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 270, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte, Schüler/Eltern mit Migrationshintergrund
 
-- **2021** – Fortsetzung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 271, Produkt)_
+- **2021** – Fortsetzung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 271, Produkt)_
 
   > Schülerzahl Anzahl 241 248 248 248 248 248
 
@@ -3026,7 +3465,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21616 Sekundarschule Unteres Geiseltal
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -3061,7 +3500,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Agentur für Arbeit und Durchführung von praxisnahen Unterrichtstagen zur Arbeitsfelderkennung und BRAFO ab Klasse 7 neben
   > dem Schülerpraktika für 8. und 9. Klasse
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges im "gemeinsamen Unterricht" mit dem
   > Ziel, die Schüler zu einem Sekundarschulabschluss zu führen. Sie vermittelt eine allgemeine und berufsorientierte Bildung. Die
@@ -3141,7 +3580,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
 
   > Die Schülerinnen und Schüler nehmen an unserer Sekundarschule am hauptschul- und realschulabschlussbezogenen Unterricht
   > teil, mit dem Ziel einen Abschluss zu erlangen (Hauptschulabschluss, qualifizierter Hauptschulabschluss, Realschulabschluss,
@@ -3176,7 +3615,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Teilnahme an Wettbewerben in Mathematik, Deutsch, Englisch, die Berufswahlvorbereitung sowie Arbeitsgemeinschaften wie
   > Kochen, PC-Technik und in Schul/ Sport/ Vereinen.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -3266,7 +3705,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -3274,7 +3713,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -3292,7 +3731,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -3300,7 +3739,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -3325,7 +3764,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 293 284 279 279 279 279
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
@@ -3333,7 +3772,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
@@ -3347,19 +3786,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 367, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je € -295,41 -342,61 -358,06 -358,06 -358,06 -358,06
-  > Schüler
-  > Bewirtschaftungskosten je € -18,55 -20,85 -21,41 -21,41 -21,41 -21,41
-  > qm
-  > Durchschnittl. Anzahl 20,93 20,29 19,93 19,93 19,93 19,93
-  > Klassenstärke
-  > Kosten Unterrichtsmittel je € -12,03 -17,96 -11,11 -11,11 -11,11 -11,11
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3367,7 +3794,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 14 13 14 14 14 14
   > Schülerzahl Anzahl 284 273 273 273 273 273
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3382,28 +3809,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -11,01 -11,36 -13,55 -13,55 -13,55 -13,55
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 367, Produkt)_
-
-  > Grundzahlen                Einheit
-  >                                         2021
-  >                                                     Plan 2022 Plan 2023         Plan 2024      Plan 2025      Plan 2026
-  > Bewirtschaftungskosten €              -101.291,86    -90.400,00   -108.300,00    -108.300,00    -108.300,00    -108.300,00
-  > Klassenzahl                Anzahl             13            13            13             13             13                13
-  > Schülerzahl                Anzahl            251           267           270            270            270            270
-  > Bruttogrundfläche          qm            4.666,71     4.666,71       4.666,71      4.666,71       4.666,71       4.666,71
-  > Kosten f. UM               €            -1.456,17   -2.200,00       -3.600,00      -3.600,00      -3.600,00      -3.600,00
-  >                                       Ergebnis
-  > Kennzahlen                 Einheit                Plan 2022       Plan 2023     Plan 2024      Plan 2025      Plan 2026
-  >                                         2021
-  > Bewirtschaftungskosten     €              -403,55     -338,58         -401,11       -401,11        -401,11        -401,11
-  > je Schüler
-  > Bewirtschaftungskosten     €               -21,71       -19,37         -23,21        -23,21         -23,21         -23,21
-  > je qm
-  > Durchschnittl.             Anzahl          19,31         20,54          20,77         20,77          20,77          20,77
-  > Klassenstärke
-  > Kosten Unterrichtsmittel   €                -5,80         -8,24        -13,33        -13,33         -13,33         -13,33
-  > je Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 367, Produkt)_
@@ -3411,7 +3816,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,850 VbE
   > Schulleiterin Frau Krumbholz
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,850 VbE
   > Schulleiterin Frau Krumbholz
@@ -3420,12 +3825,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,872 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Krumbholz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
 
   > 1,872 VbE
 
@@ -3438,6 +3843,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,872 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 394, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,872 VbE
+  > Schulleiterin Frau Krumbholz
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 386, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -3447,13 +3858,123 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,872 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 367, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -295,41 | -342,61 | -358,06 | -358,06 | -358,06 | -358,06 |
+| Bewirtschaftungskosten je qm | € | -18,55 | -20,85 | -21,41 | -21,41 | -21,41 | -21,41 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,93 | 20,29 | 19,93 | 19,93 | 19,93 | 19,93 |
+| Kosten Unterrichtsmittel je Schüler | € | -12,03 | -17,96 | -11,11 | -11,11 | -11,11 | -11,11 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -98.363,61 | -99.900,00 | -98.700,00 | -98.700,00 | -98.700,00 | -98.700,00 |
+| Klassenzahl | Anzahl | 14 | 13 | 14 | 14 | 14 | 14 |
+| Schülerzahl | Anzahl | 284 | 273 | 273 | 273 | 273 | 273 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -346,35 | -365,93 | -361,54 | -361,54 | -361,54 | -361,54 |
+| Bewirtschaftungskosten je qm | € | -21,08 | -21,41 | -21,15 | -21,15 | -21,15 | -21,15 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,29 | 21,00 | 19,50 | 19,50 | 19,50 | 19,50 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,01 | -11,36 | -13,55 | -13,55 | -13,55 | -13,55 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 367, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -101.291,86 | -90.400,00 | -108.300,00 | -108.300,00 | -108.300,00 |  |
+| Klassenzahl | Anzahl | 13 | 13 | 13 | 13 | 13 |  |
+| Schülerzahl | Anzahl | 251 | 267 | 270 | 270 | 270 |  |
+| Bruttogrundfläche | qm | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 |  |
+| Kosten f. UM | € | -1.456,17 | -2.200,00 | -3.600,00 | -3.600,00 | -3.600,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je Schüler | € | -403,55 | -338,58 | -401,11 | -401,11 | -401,11 |  |
+| Bewirtschaftungskosten je qm | € | -21,71 | -19,37 | -23,21 | -23,21 | -23,21 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 19,31 | 20,54 | 20,77 | 20,77 | 20,77 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -5,80 | -8,24 | -13,33 | -13,33 | -13,33 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 386, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -101.580,80 | -120.400,00 | -132.600,00 | -132.600,00 | -132.600,00 | -132.600,00 |
+| Klassenzahl | Anzahl | 13 | 13 | 13 | 13 | 13 | 13 |
+| Schülerzahl | Anzahl | 280 | 282 | 279 | 279 | 279 | 279 |
+| Bruttogrundfläche | qm | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 |
+| Kosten f. UM | € | -4.486,51 | -5.100,00 | -4.500,00 | -4.500,00 | -4.500,00 | -4.500,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 387, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -350,29 | -426,95 | -475,27 | -475,27 | -475,27 | -475,27 |
+| Bewirtschaftungskosten je qm | € | -21,02 | -25,80 | -28,41 | -28,41 | -28,41 | -28,41 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,54 | 21,69 | 21,46 | 21,46 | 21,46 | 21,46 |
+| Kosten Unterrichtsmittel je Schüler | € | -9,12 | -18,09 | -16,13 | -16,13 | -16,13 | -16,13 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 394, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -131.863,39 | -132.600,00 | -147.700,00 | -147.700,00 | -147.700,00 | -147.700,00 |
+| Klassenzahl | Anzahl | 13 | 13 | 14 | 14 | 14 | 14 |
+| Schülerzahl | Anzahl | 282 | 279 | 307 | 307 | 307 | 307 |
+| Bruttogrundfläche | qm | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 |
+| Kosten f. UM | € | -3.191,23 | -4.500,00 | -5.000,00 | -5.000,00 | -5.000,00 | -5.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 395, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -426,95 | -475,27 | -481,11 | -481,11 | -481,11 | -481,11 |
+| Bewirtschaftungskosten je qm | € | -25,80 | -28,41 | -31,65 | -31,65 | -31,65 | -31,65 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,69 | 21,46 | 23,85 | 23,85 | 23,85 | 23,85 |
+| Kosten Unterrichtsmittel je Schüler | € | -18,09 | -16,13 | -17,82 | -17,82 | -17,82 | -17,82 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 386, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -131.292,01 | -147.700,00 | -149.300,00 | -149.300,00 | -149.300,00 | -149.300,00 |
+| Klassenzahl | Anzahl | 13 | 14 | 15 | 15 | 15 | 15 |
+| Schülerzahl | Anzahl | 279 | 307 | 340 | 340 | 340 | 340 |
+| Bruttogrundfläche | qm | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 | 4.666,71 |
+| Kosten f. UM | € | -2.688,09 | -5.000,00 | -5.500,00 | -5.500,00 | -5.500,00 | -5.500,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 387, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -475,27 | -481,11 | -439,12 | -439,12 | -439,12 | -439,12 |
+| Bewirtschaftungskosten je qm | € | -28,41 | -31,65 | -31,99 | -31,99 | -31,99 | -31,99 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,46 | 23,85 | 22,67 | 22,67 | 22,67 | 22,67 |
+| Kosten Unterrichtsmittel je Schüler | € | -16,13 | -17,82 | -16,18 | -16,18 | -16,18 | -16,18 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 367, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 274, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -3468,7 +3989,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21619 Sekundarschule "Johann Wolfgang von Goethe" - offene
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -3500,7 +4021,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Fußball), versch. AG´s wie Streitschlichter, Chemie und Musik, Kochen und Backen, weiterhin gibt es die Theatergruppe und die
   > Töpferwerkstatt, Fotografie, Geocaching
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -3564,7 +4085,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -3591,7 +4112,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinausgehende Schulangebote können genutzt werden:
   > Ordnungsgruppe, versch. AG´s wie Streitschlichter, AG Fußball
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -3657,7 +4178,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -3665,7 +4186,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -3683,7 +4204,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -3691,7 +4212,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -3716,7 +4237,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 371 409 421 421 421 421
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes
 
@@ -3724,7 +4245,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes
   > Ganztagsschule
@@ -3741,19 +4262,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 370, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je € -289,19 -367,24 -413,78 -413,78 -413,78 -413,78
-  > Schüler
-  > Bewirtschaftungskosten je € -17,55 -24,57 -28,50 -28,50 -28,50 -28,50
-  > qm
-  > Durchschnittl. Anzahl 20,61 21,53 21,05 21,05 21,05 21,05
-  > Klassenstärke
-  > Kosten Unterrichtsmittel je € -20,24 -16,63 -17,10 -17,10 -17,10 -17,10
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3761,7 +4270,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 19 20 22 22 22 22
   > Schülerzahl Anzahl 409 422 421 421 421 421
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3776,26 +4285,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -25,84 -17,06 -16,63 -16,63 -16,63 -16,63
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 370, Produkt)_
-
-  > Grundzahlen                    Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                            2021
-  > Bewirtschaftungskosten         €         -148.805,68 -180.500,00      -210.700,00    -210.700,00    -210.700,00    -210.700,00
-  > Klassenzahl                    Anzahl            20            20             25             25             25             25
-  > Schülerzahl                    Anzahl           420           436            422            422            422            422
-  > Bruttogrundfläche              qm          8.446,07       8.436,07      8.436,07       8.436,07       8.436,07       8.436,07
-  > Kosten f. UM                   €          -13.461,07      5.900,00      -7.000,00      -7.000,00     --7.000,00      -7.000,00
-  >                                          Ergebnis
-  > Kennzahlen                     Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                            2021
-  > Bewirtschaftungskosten je      €             -354,30      --413,99       -499,29         -499,29       -499,29        -499,29
-  > Schüler
-  > Bewirtschaftungskosten je      €              -17,62       -21,40         -24,98          -24,98        -24,98         -24,98
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl           21,00         21,80          16,88          16,88          16,88          16,88
-  > Kosten Unterrichtsmittel je    €              -32,05       -13,53         -16,59          -16,59        -16,59         -16,59
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 370, Produkt)_
@@ -3803,7 +4292,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,975 VbE
   > Schulleiter Herr Fäller
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,975 VbE
   > Schulleiter Herr Fäller
@@ -3812,12 +4301,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,513 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Schaaf
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
 
   > 2,769 VbE
 
@@ -3830,6 +4319,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,769 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 398, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,769 VbE
+  > Schulleiterin Frau Deckert
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 390, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -3839,13 +4334,123 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,769 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 370, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -289,19 | -367,24 | -413,78 | -413,78 | -413,78 | -413,78 |
+| Bewirtschaftungskosten je qm | € | -17,55 | -24,57 | -28,50 | -28,50 | -28,50 | -28,50 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,61 | 21,53 | 21,05 | 21,05 | 21,05 | 21,05 |
+| Kosten Unterrichtsmittel je Schüler | € | -20,24 | -16,63 | -17,10 | -17,10 | -17,10 | -17,10 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -110.785,52 | -174.200,00 | -183.600,00 | -183.600,00 | -183.600,00 | -183.600,00 |
+| Klassenzahl | Anzahl | 19 | 20 | 22 | 22 | 22 | 22 |
+| Schülerzahl | Anzahl | 409 | 422 | 421 | 421 | 421 | 421 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -270,87 | -412,80 | -436,10 | -436,10 | -436,10 | -436,10 |
+| Bewirtschaftungskosten je qm | € | -18,12 | -28,50 | -24,35 | -24,35 | -24,35 | -24,35 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,53 | 21,10 | 19,14 | 19,14 | 19,14 | 19,14 |
+| Kosten Unterrichtsmittel je Schüler | € | -25,84 | -17,06 | -16,63 | -16,63 | -16,63 | -16,63 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 370, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -148.805,68 | -180.500,00 | -210.700,00 | -210.700,00 | -210.700,00 |  |
+| Klassenzahl | Anzahl | 20 | 20 | 25 | 25 | 25 |  |
+| Schülerzahl | Anzahl | 420 | 436 | 422 | 422 | 422 |  |
+| Bruttogrundfläche | qm | 8.446,07 | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 |  |
+| Kosten f. UM | € | -13.461,07 | 5.900,00 | -7.000,00 | -7.000,00 | --7.000,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je Schüler | € | -354,30 | --413,99 | -499,29 | -499,29 | -499,29 |  |
+| Bewirtschaftungskosten je qm | € | -17,62 | -21,40 | -24,98 | -24,98 | -24,98 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 21,00 | 21,80 | 16,88 | 16,88 | 16,88 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -32,05 | -13,53 | -16,59 | -16,59 | -16,59 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -181.262,57 | -241.500,00 | -224.100,00 | -224.100,00 | -224.100,00 | -224.100,00 |
+| Klassenzahl | Anzahl | 20 | 22 | 21 | 21 | 21 | 21 |
+| Schülerzahl | Anzahl | 428 | 447 | 540 | 540 | 540 | 540 |
+| Bruttogrundfläche | qm | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 |
+| Kosten f. UM | € | -6.837,72 | -9.000,00 | -11.300,00 | -11.300,00 | -11.300,00 | 11.300,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 390, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -395,26 | -540,27 | -415,00 | -415,00 | -415,00 | -415,00 |
+| Bewirtschaftungskosten je qm | € | -20,05 | -28,63 | -26,56 | -26,56 | -26,56 | -26,56 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,40 | 20,32 | 25,71 | 25,71 | 25,71 | 25,71 |
+| Kosten Unterrichtsmittel je Schüler | € | -17,23 | -20,13 | -20,93 | -20,93 | -20,93 | -20,93 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 398, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -211.516,08 | -224.100,00 | -238.600,00 | -238.600,00 | -238.600,00 | -238.600,00 |
+| Klassenzahl | Anzahl | 22 | 21 | 20 | 20 | 20 | 20 |
+| Schülerzahl | Anzahl | 447 | 540 | 477 | 477 | 477 | 477 |
+| Bruttogrundfläche | qm | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 |
+| Kosten f. UM | € | -6136,43 | -11.300,00 | -8.500,00 | -8.500,00 | -8.500,00 | -8.500,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 398, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -540,27 | -415,00 | -500,21 | -500,21 | -500,21 | -500,21 |
+| Bewirtschaftungskosten je qm | € | -28,63 | -26,56 | -28,28 | -28,28 | -28,28 | -28,28 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,32 | 25,71 | 23,85 | 23,85 | 23,85 | 23,85 |
+| Kosten Unterrichtsmittel je Schüler | € | -20,13 | -20,93 | -17,82 | -17,82 | -17,82 | -17,82 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 390, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -215.236,55 | -238.600,00 | -243.000,00 | -243.000,00 | -243.000,00 | -243.000,00 |
+| Klassenzahl | Anzahl | 21 | 20 | 21 | 21 | 21 | 21 |
+| Schülerzahl | Anzahl | 540 | 477 | 292 | 292 | 292 | 292 |
+| Bruttogrundfläche | qm | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 | 8.436,07 |
+| Kosten f. UM | € | -9.548,60 | -8.500,00 | -5.000,00 | -5.000,00 | -5.000,00 | -5.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 390, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -415,00 | -500,21 | -832,19 | -832,19 | -832,19 | -832,19 |
+| Bewirtschaftungskosten je qm | € | -26,56 | -28,28 | -28,80 | -28,80 | -28,80 | -28,80 |
+| Durchschnittl. Klassenstärke | Anzahl | 25,71 | 23,85 | 13,90 | 13,90 | 13,90 | 13,90 |
+| Kosten Unterrichtsmittel je Schüler | € | -20,93 | -17,82 | -17,12 | -17,12 | -17,12 | -17,12 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 370, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 277, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -3860,7 +4465,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21620 Sekundarschule "Albrecht Dürer" - offene Ganztagsschule
 
-Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 8 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -3893,7 +4498,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Chemie zum Anfassen an der Fachhochschule, Berufsorientierung, Crossfit, Schulband, Fußball, Badminton, Kampfsport,
   > AG Feuerwehr, Fotografie, Migrantenunterricht
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -3953,7 +4558,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -3980,7 +4585,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > Chemie zum Anfassen an der Fachhochschule, Berufsorientierung, wir bieten ein vielseitiges AG-Angebot
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -4048,7 +4653,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -4056,7 +4661,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -4074,7 +4679,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4082,7 +4687,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4101,7 +4706,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
@@ -4111,7 +4716,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Ergebnis
   > 2021
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
@@ -4125,27 +4730,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 373, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten € -38.792,87 -44,900,00 -45.600,00 -45.600,00 -45.600,00 -45.600,00
-  > Klassenzahl Anzahl 14 15 15 15 15 15
-  > Schülerzahl Anzahl 300 309 351 351 351 351
-  > Ergebnis
-
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 373, Produkt)_
-
-  > 2018
-  > € -129,31 -145,31 -129,91 -129,91 -129,91 -129,91
-  > Bewirtschaftungskosten je
-  > Schüler
-  > Bewirtschaftungskosten je € -11,83 -13,69 -13,91 -13,91 -13,91 -13,91
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 21,43 20,60 23,40 23,40 23,40 23,40
-  > Kosten Unterrichtsmittel je € -15,31 -14,89 -9,97 -9,97 -9,97 -9,97
-  > Schüler
-
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4153,7 +4738,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 15 16 16 16 16 16
   > Schülerzahl Anzahl 309 333 327 327 327 327
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4167,26 +4752,6 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -24,26 -10,51 -13,76 -13,76 -13,76 -13,76
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 373, Produkt)_
-
-  > Grundzahlen                    Einheit                  Plan 2022      Plan 2023        Plan 2024        Plan 2025        Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €           -42.023,84     -41.700,00     -76.300,00       -76.300,00       -76.300,00        -76.300,00
-  > Klassenzahl                    Anzahl             15             15                17               17               17               17
-  > Schülerzahl                    Anzahl            341            353            368              368              368               368
-  > Bruttogrundfläche              qm            3.279,23       3.279,23       3.279,23         3.279,23         3.279,23         3.279,23
-  > Kosten f. UM                   €            -1.230,94      -4.800,00      -5.800,00        -5.800,00        -5.800,00         -5.800,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022      Plan 2023        Plan 2024        Plan 2025        Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €             -123,24       -118,13         -207,34          -207,34         -207,34           -207,34
-  > Schüler
-  > Bewirtschaftungskosten je       €              -12,82        -12,72          -23,27           -23,27          -23,27            -23,27
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl             22,73        23,53           21,65             21,65           21,65             21,65
-  > Kosten Unterrichtsmittel je     €               -3,61        -13,60          -15,76           -15,76          -15,76            -15,76
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 373, Produkt)_
@@ -4194,7 +4759,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 3,000 VbE
   > Schulleiter Herr Fröhlich
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
 
   > Amtsleiterin Frau Hellwig 2,000 VbE
   > Schulleiter Herr Fröhlich
@@ -4203,12 +4768,12 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Paul
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
 
   > 1,400 VbE
 
@@ -4221,6 +4786,12 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,400 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 401, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,400 VbE
+  > Schulleiter Herr Paul
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 393, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -4230,13 +4801,136 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,400 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 373, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -38.792,87 | -44,900,00 | -45.600,00 | -45.600,00 | -45.600,00 | -45.600,00 |
+| Klassenzahl | Anzahl | 14 | 15 | 15 | 15 | 15 | 15 |
+| Schülerzahl | Anzahl | 300 | 309 | 351 | 351 | 351 | 351 |
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 373, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -129,31 | -145,31 | -129,91 | -129,91 | -129,91 | -129,91 |
+| Bewirtschaftungskosten je qm | € | -11,83 | -13,69 | -13,91 | -13,91 | -13,91 | -13,91 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,43 | 20,60 | 23,40 | 23,40 | 23,40 | 23,40 |
+| Kosten Unterrichtsmittel je Schüler | € | -15,31 | -14,89 | -9,97 | -9,97 | -9,97 | -9,97 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -40.360,93 | -45.600,00 | -45.800,00 | -45.800,00 | -45.800,00 | -45.800,00 |
+| Klassenzahl | Anzahl | 15 | 16 | 16 | 16 | 16 | 16 |
+| Schülerzahl | Anzahl | 309 | 333 | 327 | 327 | 327 | 327 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -130,62 | -136,94 | -140,06 | -140,06 | -140,06 | -140,06 |
+| Bewirtschaftungskosten je qm | € | -12,31 | -13,91 | -13,97 | -13,97 | -13,97 | -13,97 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,60 | 20,81 | 20,44 | 20,44 | 20,44 | 20,44 |
+| Kosten Unterrichtsmittel je Schüler | € | -24,26 | -10,51 | -13,76 | -13,76 | -13,76 | -13,76 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 373, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 |  | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -42.023,84 | -41.700,00 | -76.300,00 | -76.300,0 | 0 | -76.300,00 | -76.300,0 |
+| Klassenzahl | Anzahl | 15 | 15 | 17 | 1 | 7 | 17 | 1 |
+| Schülerzahl | Anzahl | 341 | 353 | 368 | 36 | 8 | 368 | 36 |
+| Bruttogrundfläche | qm | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,2 | 3 | 3.279,23 | 3.279,2 |
+| Kosten f. UM | € | -1.230,94 | -4.800,00 | -5.800,00 | -5.800,0 | 0 | -5.800,00 | -5.800,0 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -123,24 | -118,13 | -207,34 | -207,34 | -207,34 | -207,34 |
+| Bewirtschaftungskosten je qm | € | -12,82 | -12,72 | -23,27 | -23,27 | -23,27 | -23,27 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,73 | 23,53 | 21,65 | 21,65 | 21,65 | 21,65 |
+| Kosten Unterrichtsmittel je Schüler | € | -3,61 | -13,60 | -15,76 | -15,76 | -15,76 | -15,76 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -67.892,52 | -83.300,00 | -81.800,00 | -81.800,00 | -81.800,00 | -81.800,00 |
+| Klassenzahl | Anzahl | 16 | 16 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 365 | 365 | 370 | 370 | 370 | 370 |
+| Bruttogrundfläche | qm | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,23 |
+| Kosten f. UM | € | -3.726,14 | -6.000,00 | -4.800,00 | -4.800,00 | -4.800,00 | -4.800,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 393, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -134,80 | -228,22 | -221,08 | -221,08 | -221,08 | -221,08 |
+| Bewirtschaftungskosten je qm | € | -15,00 | -25,40 | -24,94 | -24,94 | -24,94 | -24,94 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,81 | 22,81 | 20,56 | 20,56 | 20,56 | 20,56 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,58 | -16,44 | -12,97 | -12,97 | -12,97 | -12,97 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 401, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -79.213,33 | -81.800,00 | -86.700,00 | -86.700,00 | -86.700,00 | -86.700,00 |
+| Klassenzahl | Anzahl | 16 | 18 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 365 | 370 | 389 | 389 | 389 | 389 |
+| Bruttogrundfläche | qm | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,23 |
+| Kosten f. UM | € | -3.580,81 | -4.800,00 | -6.100,00 | -6.100,00 | -6.100,00 | -6.100,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 401, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -228,22 | -221,08 | -222,88 | -222,88 | -222,88 | -222,88 |
+| Bewirtschaftungskosten je qm | € | -25,40 | -24,94 | -26,44 | -26,44 | -26,44 | -26,44 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,81 | 20,56 | 21,61 | 21,61 | 21,61 | 21,61 |
+| Kosten Unterrichtsmittel je Schüler | € | -16,40 | -16,40 | -15,68 | -15,68 | -15,68 | -15,68 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 393, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -80.165,65 | -86.700,00 | -87.200,00 | -87.200,00 | -87.200,00 | -87.200,00 |
+| Klassenzahl | Anzahl | 18 | 18 | 16 | 16 | 16 | 16 |
+| Schülerzahl | Anzahl | 370 | 389 | 385 | 385 | 385 | 385 |
+| Bruttogrundfläche | qm | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,23 | 3.279,23 |
+| Kosten f. UM | € | -3.971,76 | -6.100,00 | -16.200,00 | -16.200,00 | -16.200,00 | -16.200,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 393, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -221,08 | -222,88 | -226,49 | -226,49 | -226,49 | -226,49 |
+| Bewirtschaftungskosten je qm | € | -24,94 | -26,44 | -26,59 | -26,59 | -26,59 | -26,59 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,56 | 21,61 | 24,06 | 24,06 | 24,06 | 24,06 |
+| Kosten Unterrichtsmittel je Schüler | € | -16,40 | -16,40 | -42,08 | -42,08 | -42,08 | -42,08 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 373, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 280, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -4251,7 +4945,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21621 Sekundarschule "Prof. Otto Schmeil" - offene Ganztagsschule
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -4281,7 +4975,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > trainiert für Olympia, BRAFO-Projekt,
   > Berufspraktikum, Computer
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -4338,7 +5032,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -4363,7 +5057,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Tischtennis, Volleyball, Würfelmonster, Wassersportlager, Bundesjugendspiele, Prävention Sucht und Gewalt, Rollstuhlsport,
   > Berufspraktika, BRAFO-Projekt
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Sorgeberechtigte/Erziehungsbeauftragte
 
@@ -4427,7 +5121,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -4435,7 +5129,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -4453,7 +5147,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4461,7 +5155,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4487,7 +5181,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 242 242 240 240 240 240
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -4499,7 +5193,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Ergebnis
   > 2021
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -4516,19 +5210,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 376, Produkt)_
-
-  > 2018
-  > € -391,52 -440,50 -409,17 -409,17 -409,17 -409,17
-  > Bewirtschaftungskosten je
-  > Schüler
-  > Bewirtschaftungskosten je € -24,65 -27,74 -25,55 -25,55 -25,55 -25,55
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 20,17 20,17 20,00 20,00 20,00 20,00
-  > Kosten Unterrichtsmittel je € -12,82 -17,36 -17,08 -17,08 -17,08 -17,08
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4536,7 +5218,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 12 12 12 12 12 12
   > Schülerzahl Anzahl 242 241 247 247 247 247
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4550,26 +5232,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -15,02 -17,01 -14,17 -14,17 -14,17 -14,17
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 376, Produkt)_
-
-  > Grundzahlen                    Einheit                  Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €           -94.121,97     -98.000,00    -132.900,00    -132.900,00    -132.900,00    -132.900,00
-  > Klassenzahl                    Anzahl             12             13             13             13             13                13
-  > Schülerzahl                    Anzahl            243            247            261            261            261            261
-  > Bruttogrundfläche              qm           3.843,28       3.843,28       3.843,28       3.843,28       3.843,28        3.843,28
-  > Kosten f. UM                   €            -4.383,50      -3.100,00      -4.300,00      -4.300,00      -4.300,00      -4.300,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €             -387,33       -396.76        -509,20        -509,20        -509,20        -509,20
-  > Schüler
-  > Bewirtschaftungskosten je       €              -24,49        -25,50          -34,58         -34,58        -34,58         -34,58
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl             20,25        19,00           20,08          20,08          20,08          20,08
-  > Kosten Unterrichtsmittel je     €              -18,04        -12,55          -16,48         -16,48        -16,48         -16,48
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 376, Produkt)_
@@ -4577,7 +5239,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,775 VbE
   > Schulleiterin Frau Krötzsch davon: 1,000 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,775 VbE
   > Schulleiterin Frau Krötzsch davon: 1,000 VbE ATZ-Ruhephase
@@ -4586,12 +5248,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,795 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Schulze
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
 
   > 1,821 VbE
 
@@ -4604,6 +5266,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,821 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 404, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,821 VbE
+  > Schulleiterin Frau Schulze
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 396, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -4613,13 +5281,127 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,821 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 376, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je | € | -391,52 | -440,50 | -409,17 | -409,17 | -409,17 | -409,17 |
+| Bewirtschaftungskosten je qm | € | -24,65 | -27,74 | -25,55 | -25,55 | -25,55 | -25,55 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,17 | 20,17 | 20,00 | 20,00 | 20,00 | 20,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -12,82 | -17,36 | -17,08 | -17,08 | -17,08 | -17,08 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -91.154,44 | -98.200,00 | -98.600,00 | -98.600,00 | -98.600,00 | -98.600,00 |
+| Klassenzahl | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 242 | 241 | 247 | 247 | 247 | 247 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -376,67 | -407,47 | -399,19 | -399,19 | -399,19 | -399,19 |
+| Bewirtschaftungskosten je qm | € | -23,72 | -25,55 | -25,66 | -25,66 | -25,66 | -25,66 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,17 | 20,08 | 20,58 | 20,58 | 20,58 | 20,58 |
+| Kosten Unterrichtsmittel je Schüler | € | -15,02 | -17,01 | -14,17 | -14,17 | -14,17 | -14,17 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 376, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -94.121,97 | -98.000,00 | -132.900,00 | -132.900,00 | -132.900,00 | -132.900,00 |
+| Klassenzahl | Anzahl | 12 | 13 | 13 | 13 | 13 | 13 |
+| Schülerzahl | Anzahl | 243 | 247 | 261 | 261 | 261 | 261 |
+| Bruttogrundfläche | qm | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 |
+| Kosten f. UM | € | -4.383,50 | -3.100,00 | -4.300,00 | -4.300,00 | -4.300,00 | -4.300,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -387,33 | -396.76 | -509,20 | -509,20 | -509,20 | -509,20 |
+| Bewirtschaftungskosten je qm | € | -24,49 | -25,50 | -34,58 | -34,58 | -34,58 | -34,58 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,25 | 19,00 | 20,08 | 20,08 | 20,08 | 20,08 |
+| Kosten Unterrichtsmittel je Schüler | € | -18,04 | -12,55 | -16,48 | -16,48 | -16,48 | -16,48 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -102.542,83 | -136.400,00 | -139.000,00 | -139.000,00 | -139.000,00 | -139.000,00 |
+| Klassenzahl | Anzahl | 13 | 14 | 14 | 14 | 14 | 14 |
+| Schülerzahl | Anzahl | 260 | 258 | 286 | 286 | 286 | 286 |
+| Bruttogrundfläche | qm | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 |
+| Kosten f. UM | € | -4.309,34 | -5.000,00 | -5.600,00 | -5.600,00 | -5.600,00 | -5.600,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 396, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -407,83 | -528,68 | -486,01 | -486,01 | -486,01 | -486,01 |
+| Bewirtschaftungskosten je qm | € | -27,59 | -35,49 | -36,17 | -36,17 | -36,17 | -36,17 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,00 | 18,43 | 20,43 | 20,43 | 20,43 | 20,43 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,21 | -19,38 | -19,58 | -19,58 | -19,58 | -19,58 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 404, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -114.685,47 | -139.000,00 | -138.900,00 | -138.900,00 | -138.900,00 | -138.900,00 |
+| Klassenzahl | Anzahl | 14 | 14 | 14 | 14 | 14 | 14 |
+| Schülerzahl | Anzahl | 258 | 286 | 294 | 294 | 294 | 294 |
+| Bruttogrundfläche | qm | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 |
+| Kosten f. UM | € | -5.695,15 | -5.600,00 | -6.000,00 | -6.000,00 | -6.000,00 | -6.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 404, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -528,68 | -486,01 | -472,45 | -472,45 | -472,45 | -472,45 |
+| Bewirtschaftungskosten je qm | € | -35,49 | -36,17 | -36,14 | -36,14 | -36,14 | -36,14 |
+| Durchschnittl. Klassenstärke | Anzahl | 18,43 | 20,43 | 21,00 | 21,00 | 21,00 | 21,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -19,38 | -19,58 | -20,41 | -20,41 | -20,41 | -20,41 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 396, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -123.107,67 | -138.900,00 | -139.600,00 | -139.600,00 | -139.600,00 | -139.600,00 |
+| Klassenzahl | Anzahl | 14 | 14 | 14 | 14 | 14 | 14 |
+| Schülerzahl | Anzahl | 286 | 294 | 323 | 323 | 323 | 323 |
+| Bruttogrundfläche | qm | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 | 3.843,28 |
+| Kosten f. UM | € | -5.882,54 | -6.000,00 | -7.300,00 | -7.300,00 | -7.300,00 | -7.300,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 396, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -486,01 | -472,45 | -432,20 | -432,20 | -432,20 | -432,20 |
+| Bewirtschaftungskosten je qm | € | -36,17 | -36,14 | -36,32 | -36,32 | -36,32 | -36,32 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,43 | 21,00 | 23,07 | 23,07 | 23,07 | 23,07 |
+| Kosten Unterrichtsmittel je Schüler | € | -19,58 | -20,41 | -22,60 | -22,60 | -22,60 | -22,60 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 376, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 283, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -4634,7 +5416,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21622 Sekundarschule "An der Doppelkapelle" - teilgebundene
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -4666,7 +5448,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinausgehende Schulangebote können genutzt werden:
   > 5 Sportarbeitsgemeinschaften, Kunstprojekte, Schwarzlichttheater, Europäische Sprachzertifikate, Sozialpädagogische Betreuung
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung. Schüler mit sonderpädagogischem Förderbedarf werden im gemeinsamen Unterricht
@@ -4726,7 +5508,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung. Schüler mit sonderpädagogischem Förderbedarf werden im gemeinsamen Unterricht
@@ -4754,7 +5536,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinausgehende Schulangebote können genutzt werden:
   > 5 Sportarbeitsgemeinschaften, Kunstprojekte, Schwarzlichttheater, Europäische Sprachzertifikate, Sozialpädagogische Betreuung
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -4828,7 +5610,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -4836,7 +5618,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -4854,7 +5636,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4862,7 +5644,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4887,7 +5669,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 392 397 401 401 401 401
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
@@ -4898,7 +5680,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Ergebnis
   > 2021
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes/ Gemeinschaftsschulangebotes in
   > Kooperation mit dem Gymnasium Landsberg.
@@ -4916,19 +5698,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 379, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -222,35 -242,82 -244,39 -244,39 -244,39 -244,39
-  > Schüler
-  > Bewirtschaftungskosten je € -20,92 -23,14 -23,53 -23,53 -23,53 -23,53
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 21,78 22,06 22,28 22,28 22,28 22,28
-  > Kosten Unterrichtsmittel je € -7,12 -16,88 -14,46 -14,46 -14,46 -14,46
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4936,7 +5706,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 18 19 18 18 18 18
   > Schülerzahl Anzahl 397 394 410 410 410 410
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4950,26 +5720,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -13,18 -14,72 -11,46 -11,46 -11,46 -11,46
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 379, Produkt)_
-
-  > Grundzahlen                    Einheit                  Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €           -90.403,05     -92.700,00    -125.500,00    -125.500,00   --125.500,00    -125.500,00
-  > Klassenzahl                    Anzahl             18             18             18             18             18             18
-  > Schülerzahl                    Anzahl            409            399            424            424            424            424
-  > Bruttogrundfläche              qm           4.165,71       4.165,71       4.167,71       4.167,71       4.167,71        4.167,71
-  > Kosten f. UM                   €            -2.885,44      -2.800,00      -2.800,00      -2.800,00      -2.800,00      -2.800,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €             -221,03       -232,33        -295,99        --295,99       -295,99        -295,99
-  > Schüler
-  > Bewirtschaftungskosten je       €              -21,70        -22,25          -30,13         -30,13        -30,13         -30,13
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl             22,72        22,17           23,56           23,56         23,56          23,56
-  > Kosten Unterrichtsmittel je     €               -7,05         -7,02           -6,60          -6,60         -6,60          -6,60
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 379, Produkt)_
@@ -4977,7 +5727,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,850 VbE
   > Schulleiterin Frau Hambach
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
 
   > Amtsleiterin Frau Hellwig 2,150 VbE
   > Schulleiterin Frau Hambach
@@ -4986,12 +5736,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,615 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Hambach
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
 
   > 2,321 VbE
 
@@ -5004,6 +5754,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,321 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 407, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,321 VbE
+  > Schulleiterin Frau Hambach
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 399, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -5013,13 +5769,127 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,321 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 379, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -222,35 | -242,82 | -244,39 | -244,39 | -244,39 | -244,39 |
+| Bewirtschaftungskosten je qm | € | -20,92 | -23,14 | -23,53 | -23,53 | -23,53 | -23,53 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,78 | 22,06 | 22,28 | 22,28 | 22,28 | 22,28 |
+| Kosten Unterrichtsmittel je Schüler | € | -7,12 | -16,88 | -14,46 | -14,46 | -14,46 | -14,46 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -86.468,80 | -98.000,00 | -94.800,00 | -94.800,00 | -94.800,00 | -94.800,00 |
+| Klassenzahl | Anzahl | 18 | 19 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 397 | 394 | 410 | 410 | 410 | 410 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -217,81 | -248,73 | -231,22 | -231,22 | -231,22 | -231,22 |
+| Bewirtschaftungskosten je qm | € | -20,76 | -23,53 | -22,76 | -22,76 | -22,76 | -22,76 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,06 | 20,74 | 22,78 | 22,78 | 22,78 | 22,78 |
+| Kosten Unterrichtsmittel je Schüler | € | -13,18 | -14,72 | -11,46 | -11,46 | -11,46 | -11,46 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 379, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -90.403,05 | -92.700,00 | -125.500,00 | -125.500,00 | --125.500,00 | -125.500,00 |
+| Klassenzahl | Anzahl | 18 | 18 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 409 | 399 | 424 | 424 | 424 | 424 |
+| Bruttogrundfläche | qm | 4.165,71 | 4.165,71 | 4.167,71 | 4.167,71 | 4.167,71 | 4.167,71 |
+| Kosten f. UM | € | -2.885,44 | -2.800,00 | -2.800,00 | -2.800,00 | -2.800,00 | -2.800,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -221,03 | -232,33 | -295,99 | --295,99 | -295,99 | -295,99 |
+| Bewirtschaftungskosten je qm | € | -21,70 | -22,25 | -30,13 | -30,13 | -30,13 | -30,13 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,72 | 22,17 | 23,56 | 23,56 | 23,56 | 23,56 |
+| Kosten Unterrichtsmittel je Schüler | € | -7,05 | -7,02 | -6,60 | -6,60 | -6,60 | -6,60 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -109.249,68 | -135.400,00 | -144.800,00 | -144.800,00 | -144.800,00 | -144.800,00 |
+| Klassenzahl | Anzahl | 18 | 18 | 20 | 20 | 20 | 20 |
+| Schülerzahl | Anzahl | 434 | 436 | 455 | 455 | 455 | 455 |
+| Bruttogrundfläche | qm | 4.165,71 | 4.165,71 | 4.165,71 | 4.165,71 | 4.165,71 | 4.165,71 |
+| Kosten f. UM | € | -4.621,11 | -6.000,00 | -7.200,00 | -7.200,00 | -7.200,00 | -7.200,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 399, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -232,29 | -310,55 | -318,24 | -318,24 | -318,24 | -318,24 |
+| Bewirtschaftungskosten je qm | € | -24,20 | -32,50 | -34,76 | -34,76 | -34,76 | -34,76 |
+| Durchschnittl. Klassenstärke | Anzahl | 24,11 | 24,22 | 22,75 | 22,75 | 22,75 | 22,75 |
+| Kosten Unterrichtsmittel je Schüler | € | -14,87 | -13,76 | -15,82 | -15,82 | -15,82 | -15,82 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 407, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -123.461,30 | -144.800,00 | -151.400,00 | -151.400,00 | -151.400,00 | -151.400,00 |
+| Klassenzahl | Anzahl | 18 | 20 | 19 | 19 | 19 | 19 |
+| Schülerzahl | Anzahl | 436 | 455 | 457 | 457 | 457 | 457 |
+| Bruttogrundfläche | qm | 4.165,71 | 4.165,71 | 4.165,71 | 4.165,71 | 4.165,71 | 4.165,71 |
+| Kosten f. UM | € | -4.994,71 | -7.200,00 | -7.900,00 | -7.900,00 | -7.900,00 | -7.900,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 407, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -310,55 | -318,24 | -331,29 | -331,29 | -331,29 | -331,29 |
+| Bewirtschaftungskosten je qm | € | -32,50 | -34,76 | -36,34 | -36,34 | -36,34 | -36,34 |
+| Durchschnittl. Klassenstärke | Anzahl | 24,22 | 22,75 | 36,34 | 36,34 | 36,34 | 36,34 |
+| Kosten Unterrichtsmittel je Schüler | € | -13,76 | -15,82 | -17,29 | -17,29 | -17,29 | -17,29 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 399, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -137.065,81 | -151.400,00 | -146.800,00 | -146.800,00 | -146.800,00 | -146.800,00 |
+| Klassenzahl | Anzahl | 20 | 19 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 455 | 457 | 470 | 470 | 470 | 470 |
+| Bruttogrundfläche | qm | 4.165,71 | 4.165,71 | 4.165,71 | 4.165,71 | 4.165,71 | 4.165,71 |
+| Kosten f. UM | € | -4.751,25 | -7.900,00 | -8.500,00 | -8.500,00 | -8.500,00 | -8.500,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 399, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -318,24 | -331,29 | -312,34 | -312,34 | -312,34 | -312,34 |
+| Bewirtschaftungskosten je qm | € | -34,76 | -36,34 | -35,24 | -35,24 | -35,24 | -35,24 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,75 | 36,34 | 26,11 | 26,11 | 26,11 | 26,11 |
+| Kosten Unterrichtsmittel je Schüler | € | -15,82 | -17,29 | -18,09 | -18,09 | -18,09 | -18,09 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 379, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 286, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -5034,7 +5904,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21623 Sekundarschule "Würdetal" Teutschenthal
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 2 · 2026: 0 · 2027: 0
 
 #### Beschreibung
 
@@ -5065,7 +5935,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
   > AG "Sport in Schule und Verein" Gymnastik, Fußball, Leichtathletik, Floorball, Karate, Kraftsport, Literaturwoche, AG
   > Kunsterziehung, AG Moderne Medienwelt
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -5138,7 +6008,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -5152,7 +6022,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -5173,7 +6043,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
   > Schülerzahl Anzahl 208 228 245 245 245 245
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
@@ -5186,19 +6056,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 382, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -359,92 -346,93 -313,88 -313,88 -313,88 -313,88
-  > Schüler
-  > Bewirtschaftungskosten je € -19,48 -20,58 -20,01 -20,01 -20,01 -20,01
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 17,33 19,00 20,42 20,42 20,42 20,42
-  > Kosten Unterrichtsmittel je € -8,30 -10,53 -9,80 -9,80 -9,80 -9,80
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -5206,7 +6064,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
   > Klassenzahl Anzahl 12 12 12 12 12 12
   > Schülerzahl Anzahl 228 253 260 260 260 260
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -5220,26 +6078,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
   > Schüler
   > € -10,69 -9,49 -13,08 -13,08 -13,08 -13,08
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 382, Produkt)_
-
-  > Grundzahlen                    Einheit                  Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €           -77.341,40     -74.900,00    -104.900,00    -104.900,00    -104.900,00    -104.900,00
-  > Klassenzahl                    Anzahl             12             12             12             12             12             12
-  > Schülerzahl                    Anzahl            260            242            260            260            260            260
-  > Bruttogrundfläche              qm           3.843,00       3.843,00       3.843,00       3.843,00       3.843,00        3.843,00
-  > Kosten f. UM                   €            -2.682,77      -2.000,00     -3.800,000      -3.800,00      -3.800,00      -3.800,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €             -297,47       -309,50        -403,46         -403,46       -403,46        -403,46
-  > Schüler
-  > Bewirtschaftungskosten je       €              -20,13        -19,49          -27,30         -27,30        -27,30         -27,30
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl             21,67        20,17           21,67           21,67         21,67          21,67
-  > Kosten Unterrichtsmittel je     €              -10,32         -8,26          -14,62         -14,62        -14,62         -14,62
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 382, Produkt)_
@@ -5247,7 +6085,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
   > Amtsleiterin Frau Hellwig 1,800 VbE
   > Schulleiterin Frau Adam
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,800 VbE
   > Schulleiterin Frau Adam
@@ -5256,13 +6094,85 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
 
   > 1,821 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 382, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -359,92 | -346,93 | -313,88 | -313,88 | -313,88 | -313,88 |
+| Bewirtschaftungskosten je qm | € | -19,48 | -20,58 | -20,01 | -20,01 | -20,01 | -20,01 |
+| Durchschnittl. Klassenstärke | Anzahl | 17,33 | 19,00 | 20,42 | 20,42 | 20,42 | 20,42 |
+| Kosten Unterrichtsmittel je Schüler | € | -8,30 | -10,53 | -9,80 | -9,80 | -9,80 | -9,80 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -69.957,43 | -76.900,00 | -77.500,00 | -77.500,00 | -77.500,00 | -77.500,00 |
+| Klassenzahl | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 228 | 253 | 260 | 260 | 260 | 260 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -306,83 | -303,95 | -298,08 | -298,08 | -298,08 | -298,08 |
+| Bewirtschaftungskosten je qm | € | -18,20 | -20,01 | -20,17 | -20,17 | -20,17 | -20,17 |
+| Durchschnittl. Klassenstärke | Anzahl | 19,00 | 21,08 | 21,67 | 21,67 | 21,67 | 21,67 |
+| Kosten Unterrichtsmittel je Schüler | € | -10,69 | -9,49 | -13,08 | -13,08 | -13,08 | -13,08 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 382, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -77.341,40 | -74.900,00 | -104.900,00 | -104.900,00 | -104.900,00 | -104.900,00 |
+| Klassenzahl | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 260 | 242 | 260 | 260 | 260 | 260 |
+| Bruttogrundfläche | qm | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 |
+| Kosten f. UM | € | -2.682,77 | -2.000,00 | -3.800,000 | -3.800,00 | -3.800,00 | -3.800,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -297,47 | -309,50 | -403,46 | -403,46 | -403,46 | -403,46 |
+| Bewirtschaftungskosten je qm | € | -20,13 | -19,49 | -27,30 | -27,30 | -27,30 | -27,30 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,67 | 20,17 | 21,67 | 21,67 | 21,67 | 21,67 |
+| Kosten Unterrichtsmittel je Schüler | € | -10,32 | -8,26 | -14,62 | -14,62 | -14,62 | -14,62 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 402, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -83.813,33 | 0 | 0 | 0 | 0 | 0 |
+| Klassenzahl | Anzahl | 12 | 0 | 0 | 0 | 0 | 0 |
+| Schülerzahl | Anzahl | 251 | 0 | 0 | 0 | 0 | 0 |
+| Bruttogrundfläche | qm | 3.843,00 | 0 | 0 | 0 | 0 | 0 |
+| Kosten f. UM | € | -1.550,70 | 0 | 0 | 0 | 0 | 0 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 402, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -333,92 | 0 | 0 | 0 | 0 | 0 |
+| Bewirtschaftungskosten je qm | € | -21,81 | 0 | 0 | 0 | 0 | 0 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,92 | 0 | 0 | 0 | 0 | 0 |
+| Kosten Unterrichtsmittel je Schüler | € | -6,18 | 0 | 0 | 0 | 0 | 0 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 382, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 289, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -5273,7 +6183,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 0 ·
 
 ### Produkt 21624 Sekundarschule "An der Weinstraße" - teilweise gebundene
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -5311,7 +6221,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > außerschul. Lernorte z.B. Planetarium
   > Vorlesewettbewerb, Frankesche Stiftungen, Landesmuseum, Sprachreise nach England, Kloster Memleben
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -5389,7 +6299,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -5426,7 +6336,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > außerschul. Lernorte z.B. Planetarium Vorlesewettbewerb, Frankesche Stiftungen, Landesmuseum, Sprachreise nach England,
   > Kloster Memleben
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -5514,7 +6424,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -5522,7 +6432,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -5540,7 +6450,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -5548,7 +6458,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -5573,7 +6483,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 266 283 296 296 296 296
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes
 
@@ -5583,7 +6493,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Ergebnis
   > 2021
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes
   > Ganztagsschule
@@ -5603,19 +6513,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 385, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je -245,99
-  > € -329,33 -328,04 -328,04 -328,04 -328,04
-  > Schüler
-  > Bewirtschaftungskosten je € -17,41 -24,80 -25,84 -25,84 -25,84 -25,84
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 19,00 20,21 18,50 18,50 18,50 18,50
-  > Kosten Unterrichtsmittel je € -9,23 -10,60 -9,46 -9,46 -9,46 -9,46
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -5623,7 +6521,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 14 15 16 16 16 16
   > Schülerzahl Anzahl 283 299 316 316 316 316
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -5639,28 +6537,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -10,49 -9,36 -14,56 -14,56 -14,56 -14,56
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 385, Produkt)_
-
-  > Grundzahlen                Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                        2021
-  > Bewirtschaftungskosten     €          -74.576,17    -96.600,00    -159.100,00    -159.100,00    -159.100,00    -159.100,00
-  > Klassenzahl                Anzahl            16             16            16             16             16             16
-  > Schülerzahl                Anzahl           308           309            322            322            322            322
-  > Bruttogrundfläche          qm          3.757,99       3.757,99      3.757,99       3.757,99       3.757,99       3.757,99
-  > Kosten f. UM               €           -6.987,58     -3.400,00      -4.900,00      -4.900,00      -4.900,00      -4.900,00
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 386, Produkt)_
-
-  > Kennzahlen                      Einheit                Plan 2022    Plan 2023     Plan 2024     Plan 2025    Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €            -242,13      -312,62       -494,10       -494,10      -494,10       -494,10
-  > Schüler
-  > Bewirtschaftungskosten je       €             -19,84       -25,71        -42,34        -42,34       -42,34        -42,34
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl           19,25         19,31         20,13         20,13        20,13         20,13
-  > Kosten Unterrichtsmittel je     €             -22,69       -11,00        -15,22        -15,22       -15,22        -15,22
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 385, Produkt)_
@@ -5668,7 +6544,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,850 VbE
   > Schulleiterin Frau Walther
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,850 VbE
   > Schulleiterin Frau Walther
@@ -5677,12 +6553,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 1,872 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Tölle
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
 
   > 1,872 VbE
 
@@ -5695,6 +6571,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 1,872 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 410, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,872 VbE
+  > Schulleiterin Frau Tölle
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 402, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -5704,13 +6586,130 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 1,872 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 385, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je |  | -245,99 |  |  |  |  |  |
+| Schüler | € |  | -329,33 | -328,04 | -328,04 | -328,04 | -328,04 |
+| Bewirtschaftungskosten je qm | € | -17,41 | -24,80 | -25,84 | -25,84 | -25,84 | -25,84 |
+| Durchschnittl. Klassenstärke | Anzahl | 19,00 | 20,21 | 18,50 | 18,50 | 18,50 | 18,50 |
+| Kosten Unterrichtsmittel je Schüler | € | -9,23 | -10,60 | -9,46 | -9,46 | -9,46 | -9,46 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -91.199,40 | -97.100,00 | -98.500,00 | -98.500,00 | -98.500,00 | -98.500,00 |
+| Klassenzahl | Anzahl | 14 | 15 | 16 | 16 | 16 | 16 |
+| Schülerzahl | Anzahl | 283 | 299 | 316 | 316 | 316 | 316 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -322,26 |  |  |  |  |  |
+|  |  | -324,75 | -311,71 | -311,71 | -311,71 | -311,71 |  |
+| Bewirtschaftungskosten je qm | € | -24,27 | -25,84 | -26,21 | -26,21 | -26,21 | -26,21 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,21 | 19,93 | 19,75 | 19,75 | 19,75 | 19,75 |
+| Kosten Unterrichtsmittel je Schüler | € | -10,49 | -9,36 | -14,56 | -14,56 | -14,56 | -14,56 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 385, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -74.576,17 | -96.600,00 | -159.100,00 | -159.100,00 | -159.100,00 | -159.100,00 |
+| Klassenzahl | Anzahl | 16 | 16 | 16 | 16 | 16 | 16 |
+| Schülerzahl | Anzahl | 308 | 309 | 322 | 322 | 322 | 322 |
+| Bruttogrundfläche | qm | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 |
+| Kosten f. UM | € | -6.987,58 | -3.400,00 | -4.900,00 | -4.900,00 | -4.900,00 | -4.900,00 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 386, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -242,13 | -312,62 | -494,10 | -494,10 | -494,10 | -494,10 |
+| Bewirtschaftungskosten je qm | € | -19,84 | -25,71 | -42,34 | -42,34 | -42,34 | -42,34 |
+| Durchschnittl. Klassenstärke | Anzahl | 19,25 | 19,31 | 20,13 | 20,13 | 20,13 | 20,13 |
+| Kosten Unterrichtsmittel je Schüler | € | -22,69 | -11,00 | -15,22 | -15,22 | -15,22 | -15,22 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 405, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskost en | € | -102.706,41 | -158.000,00 | -157.400,00 | -157.400,00 | -157.400,00 | -157.400,00 |
+| Klassenzahl | Anzahl | 16 | 16 | 17 | 17 | 17 | 17 |
+| Schülerzahl | Anzahl | 307 | 306 | 310 | 310 | 310 | 310 |
+| Bruttogrundfläche | qm | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 |
+| Kosten f. UM | € | -3461,67 | -4.000,00 | -4.000,00 | -4.000,00 | -4.000,00 | -4.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 406, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskost en je Schüler | € | -399,45 | -516,34 | -507,74 | -507,74 | -507,74 | -507,74 |
+| Bewirtschaftungskost en je qm | € | -32,63 | -42,04 | -41,88 | -41,88 | -41,88 | -41,88 |
+| Durchschnittliche Klassenstärke | Anzahl | 19,19 | 19,13 | 18,24 | 18,24 | 18,24 | 18,24 |
+| Kosten Unterrichtsmittel je Schüler | € | -39,01 | -13,07 | -12,90 | -12,90 | -12,90 | -12,90 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 410, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -102.706,41 | -158.000,00 | -158.500,00 | -158.500,00 | -158.500,00 | -158.500,00 |
+| Klassenzahl | Anzahl | 16 | 16 | 16 | 16 | 16 | 16 |
+| Schülerzahl | Anzahl | 307 | 306 | 310 | 310 | 310 | 310 |
+| Bruttogrundfläche | qm | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 |
+| Kosten f. UM | € | -2564,42 | -4.000,00 | -4.700,00 | -4.700,00 | -4.700,00 | -4.700,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 411, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -399,45 | -516,34 | -511,29 | -511,29 | -511,29 | -511,29 |
+| Bewirtschaftungskosten je qm | € | -32,63 | -42,04 | -42,18 | -42,18 | -42,18 | -42,18 |
+| Durchschnittliche Klassenstärke | Anzahl | 19,19 | 19,13 | 18,24 | 18,24 | 18,24 | 18,24 |
+| Kosten Unterrichtsmittel je Schüler | € | -39,01 | -13,07 | -19,38 | -19,38 | -19,38 | -19,38 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 402, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -102.706,41 | -158.000,00 | -162.400,00 | -162.400,00 | -162.400,00 | -162.400,00 |
+| Klassenzahl | Anzahl | 16 | 16 | 16 | 16 | 16 | 16 |
+| Schülerzahl | Anzahl | 307 | 306 | 310 | 310 | 310 | 310 |
+| Bruttogrundfläche | qm | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 | 3.757,99 |
+| Kosten f. UM | € | -2.564,42 | -4.000,00 | -4.700,00 | -4.700,00 | -4.700,00 | -4.700,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 403, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -399,45 | -516,34 | -512,30 | -512,30 | -512,30 | -512,30 |
+| Bewirtschaftungskosten je qm | € | -32,63 | -42,04 | -43,21 | -43,21 | -43,21 | -43,21 |
+| Durchschnittliche Klassenstärke | Anzahl | 19,19 | 19,13 | 18,24 | 18,24 | 18,24 | 18,24 |
+| Kosten Unterrichtsmittel je Schüler | € | -39,01 | -13,07 | -19,38 | -19,38 | -19,38 | -19,38 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 385, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 292, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -5725,7 +6724,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21625 Sekundarschule "Am Petersberg" - vollständig gebundene
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -5755,7 +6754,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > vielfältige AG´s auf künstlerischem, naturwissenschaftlichem und sportlichen Gebiet, Olympiaden, Wettstreite, Leistungsvergleiche,
   > versch. Projekte, ESA-Std., Streitschlichter
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -5812,7 +6811,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -5839,7 +6838,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > vielfältige AG´s auf künstlerischem, naturwissenschaftlichem und sportlichen Gebiet, Olympiaden, Wettstreite, Leistungsvergleiche,
   > versch. Projekte, Berufsorientierung, Schwimmlager, Sportabzeichen
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -5907,7 +6906,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -5915,7 +6914,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -5933,7 +6932,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -5941,7 +6940,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -5967,7 +6966,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 436 547 472 472 472 472
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -5977,7 +6976,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -5997,19 +6996,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 388, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -234,31 -200,55 -229,66 -229,66 -229,66 -229,66
-  > Schüler
-  > Bewirtschaftungskosten je € -24,11 -25,01 -24,71 -24,71 -24,71 -24,71
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 21,80 27,35 21,45 21,45 21,45 21,45
-  > Kosten Unterrichtsmittel je € -12,83 -15,72 -13,98 -13,98 -13,98 -13,98
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6017,7 +7004,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 20 20 22 22 22 22
   > Schülerzahl Anzahl 457 457 490 490 490 490
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6031,25 +7018,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -18,88 -14,44 -12,24 -12,24 -12,24 -12,24
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 389, Produkt)_
-
-  > Grundzahlen                       Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                               2021
-  > Bewirtschaftungskosten            €         -107.909,84    -108.200,00    -160.000,00    -160.000,00    -160.000,00    -160.000,00
-  > Klassenzahl                       Anzahl            22             23             23             23             23                23
-  > Schülerzahl                       Anzahl           504            504            514            514            514            514
-  > Bruttogrundfläche                 qm          4.386,84       4.386,84       4.386,84       4.386,84       4.386,84        4.386,84
-  > Kosten f. UM                      €           -6.262,61      -6.700,00     -10.200,00     -10.200,00     -10.200,00     -10.200,00
-  >                                             Ergebnis
-  > Kennzahlen                        Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                               2021
-  > Bewirtschaftungskosten je         €             -214,11       -215,97        -311,28         -311,28       -311,28        -311,28
-  > Schüler
-  > Bewirtschaftungskosten je qm      €              -24,60        -24,66         -36,47          -36,47        -36,47         -36,47
-  > Durchschnittl. Klassenstärke      Anzahl          22,91         21,78          22,35           22,35         22,35          22,35
-  > Kosten Unterrichtsmittel je       €              -12,43        -13,37         -19,84          -19,84        -19,84         -19,84
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 388, Produkt)_
@@ -6057,7 +7025,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 2,000 VbE
   > Schulleiter Herr Mohr davon 1,000 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
 
   > Amtsleiterin Frau Hellwig 3,400 VbE
   > Schulleiter Herr Kayser davon 1,000 VbE ATZ-Ruhephase
@@ -6066,12 +7034,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Steigenberger
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
 
   > 2,000 VbE
 
@@ -6084,6 +7052,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 414, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,000 VbE
+  > Schulleiterin Frau Steigenberger
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 406, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -6093,13 +7067,123 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 388, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -234,31 | -200,55 | -229,66 | -229,66 | -229,66 | -229,66 |
+| Bewirtschaftungskosten je qm | € | -24,11 | -25,01 | -24,71 | -24,71 | -24,71 | -24,71 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,80 | 27,35 | 21,45 | 21,45 | 21,45 | 21,45 |
+| Kosten Unterrichtsmittel je Schüler | € | -12,83 | -15,72 | -13,98 | -13,98 | -13,98 | -13,98 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -99.054,61 | -108.400,00 | -108.300,00 | -108.300,00 | -108.300,00 | -108.300,00 |
+| Klassenzahl | Anzahl | 20 | 20 | 22 | 22 | 22 | 22 |
+| Schülerzahl | Anzahl | 457 | 457 | 490 | 490 | 490 | 490 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -216,75 | -237,20 | -221,02 | -221,02 | -221,02 | -221,02 |
+| Bewirtschaftungskosten je qm | € | -22,58 | -24,71 | -24,69 | -24,69 | -24,69 | -24,69 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,85 | 22,85 | 22,27 | 22,27 | 22,27 | 22,27 |
+| Kosten Unterrichtsmittel je Schüler | € | -18,88 | -14,44 | -12,24 | -12,24 | -12,24 | -12,24 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 389, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -107.909,84 | -108.200,00 | -160.000,00 | -160.000,00 | -160.000,00 |  |
+| Klassenzahl | Anzahl | 22 | 23 | 23 | 23 | 23 |  |
+| Schülerzahl | Anzahl | 504 | 504 | 514 | 514 | 514 |  |
+| Bruttogrundfläche | qm | 4.386,84 | 4.386,84 | 4.386,84 | 4.386,84 | 4.386,84 |  |
+| Kosten f. UM | € | -6.262,61 | -6.700,00 | -10.200,00 | -10.200,00 | -10.200,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je Schüler | € | -214,11 | -215,97 | -311,28 | -311,28 | -311,28 |  |
+| Bewirtschaftungskosten je qm | € | -24,60 | -24,66 | -36,47 | -36,47 | -36,47 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 22,91 | 21,78 | 22,35 | 22,35 | 22,35 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -12,43 | -13,37 | -19,84 | -19,84 | -19,84 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -150.337,70 | -204.600,00 | -194.500,00 | -194.500,00 | -194.500,00 | -194.500,00 |
+| Klassenzahl | Anzahl | 19 | 21 | 20 | 20 | 20 | 20 |
+| Schülerzahl | Anzahl | 435 | 504 | 440 | 440 | 440 | 440 |
+| Bruttogrundfläche | qm | 4.386,84 | 4.386,84 | 4.953,64 | 4.953,64 | 4.953,64 | 4.953,64 |
+| Kosten f. UM | € | -5.429,52 | -10.000,00 | -10.000,00 | -10.000,00 | -10.000,00 | -10.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 409, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -341,92 | -405,95 | -442,05 | -442,05 | -442,05 | -442,05 |
+| Bewirtschaftungskosten je qm | € | 33,90 | -41,30 | -39,26 | -39,26 | -39,26 | -39,26 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,89 | 24,00 | 22,00 | 22,00 | 22,00 | 22,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -18,69 | -19,84 | -22,73 | -22,73 | -22,73 | -22,73 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 414, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -150.337,70 | -204.600,00 | -191.500,00 | -191.500,00 | -191.500,00 | -191.500,00 |
+| Klassenzahl | Anzahl | 19 | 21 | 21 | 21 | 21 | 21 |
+| Schülerzahl | Anzahl | 435 | 504 | 451 | 451 | 451 | 451 |
+| Bruttogrundfläche | qm | 4.386,84 | 4.386,84 | 4.953,64 | 4.953,64 | 4.953,64 | 4.953,64 |
+| Kosten f. UM | € | -6.055,45 | -10.000,00 | -7.000,00 | -7.000,00 | -7.000,00 | -7.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 414, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -341,92 | -405,95 | -424,61 | -424,61 | -424,61 | -424,61 |
+| Bewirtschaftungskosten je qm | € | 33,90 | -41,30 | -38,66 | -38,66 | -38,66 | -38,66 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,89 | 24,00 | 21,48 | 21,48 | 21,48 | 21,48 |
+| Kosten Unterrichtsmittel je Schüler | € | -18,69 | -19,84 | -15,52 | -15,52 | -15,52 | -15,52 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 406, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -151.707,11 | -191.500,00 | -201.800,00 | -201.800,00 | -201.800,00 | -201.800,00 |
+| Klassenzahl | Anzahl | 21 | 21 | 20 | 20 | 20 | 20 |
+| Schülerzahl | Anzahl | 504 | 451 | 445 | 445 | 445 | 445 |
+| Bruttogrundfläche | qm | 4.386,84 | 4.953,64 | 4.953,64 | 4.953,64 | 4.953,64 | 4.953,64 |
+| Kosten f. UM | € | -6.542,77 | -7.000,00 | -9.000,00 | -9.000,00 | -9.000,00 | -9.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 406, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -405,95 | -424,61 | -453,48 | -453,48 | -453,48 | -453,68 |
+| Bewirtschaftungskosten je qm | € | -41,30 | -38,66 | -40,74 | -40,74 | -40,74 | -40,74 |
+| Durchschnittl. Klassenstärke | Anzahl | 24,00 | 21,48 | 22,25 | 22,25 | 22,25 | 22,25 |
+| Kosten Unterrichtsmittel je Schüler | € | -19,84 | -15,52 | -20,22 | -20,22 | -20,22 | -20,22 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 388, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 295, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -6114,7 +7198,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21711 Gymnasium "J. G. Herder"
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -6146,7 +7230,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Zertifikatsabschlusses, Rechtskunde, Informatik, Kinder-und
   > Kammerchor, Schülerzeitung, Theater, Junior-Ingenieur-Akademie
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschule oder Universität fortzusetzen.
@@ -6206,7 +7290,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschule oder Universität fortzusetzen.
@@ -6237,7 +7321,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Einziges Gymnasium im Nachhaltigkeitsnetzwerk Sachsen-Anhalt
   > - Schule ohne Rassismus
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -6313,7 +7397,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -6321,7 +7405,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -6339,7 +7423,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -6347,7 +7431,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -6372,7 +7456,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 889 889 920 920 920 920
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes
 
@@ -6380,7 +7464,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes
 
@@ -6394,19 +7478,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 391, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -169,40 -196,51 -181,63 -181,63 -181,63 -181,63
-  > Schüler
-  > Bewirtschaftungskosten je € -20,35 -23,60 -22,58 -22,58 -22,58 -22,58
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 22,23 22,79 23,59 23,59 23,59 23,59
-  > Kosten Unterrichtsmittel je € -8,09 -18,22 -21,30 -21,30 -21,30 -21,30
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6414,7 +7486,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 39 38 38 38 38 38
   > Schülerzahl Anzahl 889 900 920 920 920 920
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6428,26 +7500,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -16,69 -21,78 -20,98 -20,98 -20,98 -20,98
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 392, Produkt)_
-
-  > Grundzahlen                     Einheit                 Plan 2022    Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €          -161.887,20 -162.300,00    -194.000,00   -194.000,00   -194.000,00    -194.000,00
-  > Klassenzahl                    Anzahl             38           40            40            40            40             40
-  > Schülerzahl                    Anzahl            873          855           950           950           950            950
-  > Bruttogrundfläche              qm           7.401,95      7.401,95     7.401,95      7.401,95       7.401,95      7.401,95
-  > Kosten f. UM                   €           -13.451,50   -11.400,00    -11.600,00    -11.600,00    -11.600,00     -11.600,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022    Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €            -186,58       -183,39       -204,21      -204,21        -204,21       -204,21
-  > Schüler
-  > Bewirtschaftungskosten je       €              -22,01       -21,93        -26,21        -26,21        -26,21        -26,21
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl            22,97        22,13          23,75        23,75         23,75          23,75
-  > Kosten Unterrichtsmittel je     €              -15,41       -12,88        -12,21        -12,21        -12,21        -12,21
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 391, Produkt)_
@@ -6455,7 +7507,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 4,875 VbE
   > Schulleiter Herr Dr. Werner-Bentke
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
 
   > Amtsleiterin Frau Hellwig 3,875 VbE
   > Schulleiter Herr Dr. Werner-Bentke
@@ -6464,12 +7516,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 4,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Dr. Werner-Bentke
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
 
   > 4,000 VbE
 
@@ -6482,6 +7534,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 4,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 417, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 4,000 VbE
+  > Schulleiter Herr Dr. Werner-Bentke
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 409, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -6491,13 +7549,117 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 4,000 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 391, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -169,40 | -196,51 | -181,63 | -181,63 | -181,63 | -181,63 |
+| Bewirtschaftungskosten je qm | € | -20,35 | -23,60 | -22,58 | -22,58 | -22,58 | -22,58 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,23 | 22,79 | 23,59 | 23,59 | 23,59 | 23,59 |
+| Kosten Unterrichtsmittel je Schüler | € | -8,09 | -18,22 | -21,30 | -21,30 | -21,30 | -21,30 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -152.540,84 | -167.100,00 | -166.200,00 | -166.200,00 | -166.200,00 | -166.200,00 |
+| Klassenzahl | Anzahl | 39 | 38 | 38 | 38 | 38 | 38 |
+| Schülerzahl | Anzahl | 889 | 900 | 920 | 920 | 920 | 920 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -171,59 | -185,67 | -180,65 | -180,65 | -180,65 | -180,65 |
+| Bewirtschaftungskosten je qm | € | -20,61 | -22,58 | -22,45 | -22,45 | -22,45 | -22,45 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,79 | 23,68 | 24,21 | 24,21 | 24,21 | 24,21 |
+| Kosten Unterrichtsmittel je Schüler | € | -16,69 | -21,78 | -20,98 | -20,98 | -20,98 | -20,98 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 392, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -186,58 | -183,39 | -204,21 | -204,21 | -204,21 | -204,21 |
+| Bewirtschaftungskosten je qm | € | -22,01 | -21,93 | -26,21 | -26,21 | -26,21 | -26,21 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,97 | 22,13 | 23,75 | 23,75 | 23,75 | 23,75 |
+| Kosten Unterrichtsmittel je Schüler | € | -15,41 | -12,88 | -12,21 | -12,21 | -12,21 | -12,21 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -192.500,64 | -237.000,00 | -219.500,00 | -219.500,00 | -219.500,00 | -219.500,00 |
+| Klassenzahl | Anzahl | 42 | 42 | 41 | 41 | 41 | 41 |
+| Schülerzahl | Anzahl | 923 | 931 | 995 | 995 | 995 | 995 |
+| Bruttogrundfläche | qm | 7.401,95 | 7.401,95 | 7.401,95 | 7.401,95 | 7.401,95 | 7.401,95 |
+| Kosten f. UM | € | -16.221,99 | -11.000,00 | -18.500,00 | -18.500,00 | -18.500,00 | -18.500,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 412, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -188,15 | -254,56 | -220,60 | -220,60 | -220,60 | -220,60 |
+| Bewirtschaftungskosten je qm | € | -23,46 | -32,02 | -29,65 | -29,65 | -29,65 | -29,65 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,98 | 22,17 | 24,27 | 24,27 | 24,27 | 24,27 |
+| Kosten Unterrichtsmittel je Schüler | € | -8,36 | -11,82 | -18,59 | -18,59 | -18,59 | -18,59 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 417, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -192.500,64 | -237.000,00 | -230.600,00 | -230.600,00 | -230.600,00 | -230.600,00 |
+| Klassenzahl | Anzahl | 42 | 42 | 42 | 42 | 42 | 42 |
+| Schülerzahl | Anzahl | 923 | 931 | 1046 | 1046 | 1046 | 1046 |
+| Bruttogrundfläche | qm | 7.401,95 | 7.401,95 | 7.401,95 | 7.401,95 | 7.401,95 | 7.401,95 |
+| Kosten f. UM | € | -11.462,65 | -18.500,00 | -18.500,00 | -18.500,00 | -18.500,00 | -18.500,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 417, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -188,15 | -254,56 | -220,60 | -220,60 | -220,60 | -220,60 |
+| Bewirtschaftungskosten je qm | € | -23,46 | -32,02 | -31,15 | -31,15 | -31,15 | -31,15 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,98 | 22,17 | 24,90 | 24,90 | 24,90 | 24,90 |
+| Kosten Unterrichtsmittel je Schüler | € | -8,36 | -11,82 | -17,69 | -17,69 | -17,69 | -17,69 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 409, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -212.003,70 | -230.600,00 | -242.200,00 | -242.200,00 | -242.200,00 | -242.200,00 |
+| Klassenzahl | Anzahl | 42 | 42 | 45 | 45 | 45 | 45 |
+| Schülerzahl | Anzahl | 931 | 1046 | 1086 | 1086 | 1086 | 1086 |
+| Bruttogrundfläche | qm | 7.401,95 | 7.401,95 | 7.401,95 | 7.401,95 | 7.401,95 | 7.401,95 |
+| Kosten f. UM | € | -18.500,00 | -18.500,00 | -21.300,00 | -21.300,00 | -21.300,00 | -21.300,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 409, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -254,56 | -220,60 | -223,02 | -223,02 | -223,02 | -223,02 |
+| Bewirtschaftungskosten je qm | € | -32,02 | -31,15 | -32,72 | -32,72 | -32,72 | -32,72 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,17 | 24,90 | 24,13 | 24,13 | 24,13 | 24,13 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,82 | -17,69 | -19,61 | -19,61 | -19,61 | -19,61 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 391, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 298, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -6512,7 +7674,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21712 Domgymnasium - offene Ganztagsschule
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -6552,7 +7714,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > für Anfänger, versch. Sportangebote
   > (Basketball, Tischtennis, Badminton, Rudern u.a.), medizinische Biochemie, Lernen durch Engagement, Töpfern u. a.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschule fortzusetzen.
@@ -6631,7 +7793,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschule fortzusetzen.
@@ -6664,7 +7826,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Anfänger, versch. Sportangebote (Basketball, Tischtennis, Badminton, Rudern, Fitness, Reiten), medizinische Biochemie, Lernen
   > durch Engagement, Wirtschaft, Töpfern u. a.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -6744,7 +7906,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -6752,7 +7914,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -6770,7 +7932,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -6778,7 +7940,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -6804,7 +7966,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 831 776 795 795 795 795
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -6814,7 +7976,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -6831,20 +7993,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 394, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -198,85 -250,52 -244,65 -244,65 -244,65 -244,65
-  > Schüler
-  > Bewirtschaftungskosten je € -18,17 -21,37 -21,38 -21,38 -21,38 -21,38
-  > qm
-  > Anzahl 24,44 23,52 23,38 23,38 23,38 23,38
-  > Durchschnittl. Klassenstärke
-  > Kosten Unterrichtsmittel je € -7,77 -17,78 -14,47 -14,47 -14,47 -14,47
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6852,7 +8001,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 33 35 36 36 36 36
   > Schülerzahl Anzahl 776 770 773 773 773 773
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6866,31 +8015,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -18,70 -17,78 -19,28 -19,28 -19,28 -19,28
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 395, Produkt)_
-
-  > Grundzahlen                     Einheit                 Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €          -179.984,96   -189.500,00   -246.600,00   -246.600,00   -246.600,00    -246.600,00
-  > Klassenzahl                    Anzahl             37            36            35            35            35             35
-  > Schülerzahl                    Anzahl            765           737           737           737           737            737
-  > Bruttogrundfläche              qm           9.095,65       9.095,65      9.095,65     9.095,65       9.095,65      9.095,65
-  > Kosten f. UM                   €           -10.054,11     -9.800,00    -14.000,00    -14.000,00    -14.000,00     -14.000,00
-  >                                           Ergebnis
-  > Grundzahlen                     Einheit                 Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je
-  >                                €              -235,27       -257,12       -334,60       -334,60       -334,60        -334,60
-  > Schüler
-  > Bewirtschaftungskosten je
-  >                                €               -19,79        -20,83        -27,11        -27,11        -27,11         -27,11
-  > qm
-  > Durchschnittliche
-  >                                Anzahl          20,68         20,47         21,06         21,06         21,06          21,06
-  > Klassenstärke
-  > Kosten Unterrichtsmittel je
-  >                                €               -13,14        -13,30        -19,00        -19,00        -19,00         -19,00
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 394, Produkt)_
@@ -6898,7 +8022,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 4,00 VbE
   > Schulleiter Herr Rahaus
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
 
   > Amtsleiterin Frau Hellwig 4,00 VbE
   > Schulleiter Herr Rahaus
@@ -6907,12 +8031,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 4,600 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Rahaus
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
 
   > 4,600 VbE
 
@@ -6925,6 +8049,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 4,600 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 420, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 4,600 VbE
+  > Schulleiter Herr Rahaus
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 412, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -6934,13 +8064,121 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 4,600 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 394, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -198,85 | -250,52 | -244,65 | -244,65 | -244,65 | -244,65 |
+| Bewirtschaftungskosten je | € | -18,17 | -21,37 | -21,38 | -21,38 | -21,38 | -21,38 |
+| qm Durchschnittl. Klassenstärke | Anzahl | 24,44 | 23,52 | 23,38 | 23,38 | 23,38 | 23,38 |
+| Kosten Unterrichtsmittel je Schüler | € | -7,77 | -17,78 | -14,47 | -14,47 | -14,47 | -14,47 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -180.135,07 | -194.500,00 | -194.500,00 | -194.500,00 | -194.500,00 | -194.500,00 |
+| Klassenzahl | Anzahl | 33 | 35 | 36 | 36 | 36 | 36 |
+| Schülerzahl | Anzahl | 776 | 770 | 773 | 773 | 773 | 773 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -232,13 | -252,60 | -251,62 | -251,62 | -251,62 | -251,62 |
+| Bewirtschaftungskosten je qm | € | -19,80 | -21,38 | -21,38 | -21,38 | -21,38 | -21,38 |
+| Durchschnittl. Klassenstärke | Anzahl | 23,52 | 23,52 | 21,47 | 21,47 | 21,47 | 21,47 |
+| Kosten Unterrichtsmittel je Schüler | € | -18,70 | -17,78 | -19,28 | -19,28 | -19,28 | -19,28 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 395, Produkt)_
+
+
+|  |  | Ergebnis |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Grundzahlen | Einheit |  | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 Plan | 2026 |
+|  |  | 2021 |  |  |  |  |  |
+| Bewirtschaftungskosten | € | -179.984,96 | -189.500,00 | -246.600,00 | -246.600,00 | -246.600,00 | -246.600,00 |
+| Klassenzahl | Anzahl | 37 | 36 | 35 | 35 | 35 | 35 |
+| Schülerzahl | Anzahl | 765 | 737 | 737 | 737 | 737 | 737 |
+| Bruttogrundfläche | qm | 9.095,65 | 9.095,65 | 9.095,65 | 9.095,65 | 9.095,65 | 9.095,65 |
+| Kosten f. UM | € | -10.054,11 | -9.800,00 | -14.000,00 | -14.000,00 | -14.000,00 | -14.000,00 |
+
+>
+
+|  |  | Ergebnis |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Grundzahlen | Einheit |  | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 Plan | 2026 |
+|  |  | 2021 |  |  |  |  |  |
+| Bewirtschaftungskosten je |  |  |  |  |  |  |  |
+|  | € | -235,27 | -257,12 | -334,60 | -334,60 | -334,60 | -334,60 |
+| Schüler |  |  |  |  |  |  |  |
+| Bewirtschaftungskosten je |  |  |  |  |  |  |  |
+|  | € | -19,79 | -20,83 | -27,11 | -27,11 | -27,11 | -27,11 |
+| qm |  |  |  |  |  |  |  |
+| Durchschnittliche |  |  |  |  |  |  |  |
+|  | Anzahl | 20,68 | 20,47 | 21,06 | 21,06 | 21,06 | 21,06 |
+| Klassenstärke |  |  |  |  |  |  |  |
+| Kosten Unterrichtsmittel je |  |  |  |  |  |  |  |
+|  | € | -13,14 | -13,30 | -19,00 | -19,00 | -19,00 | -19,00 |
+| Schüler |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 415, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -240.408,28 | -300.900,00 | -293.500,00 | -293.500,00 | -293.500,00 | -293.500,00 |
+| Klassenzahl | Anzahl | 34 | 37 | 38 | 38 | 38 | 38 |
+| Schülerzahl | Anzahl | 742 | 741 | 770 | 770 | 770 | 770 |
+| Bruttogrundfläche | qm | 9.095,65 | 9.095,65 | 9.095,55 | 9.095,55 | 9.095,55 | 9.095,55 |
+| Kosten f. UM | € | -18.477,86 | -14.000,00 | -20.000,00 | -20.000,00 | -20.000,00 | -20.000,00 |
+| Bewirtschaftungskosten je Schüler | € | -265,73 | -406,07 | -381,17 | -381,17 | -381,17 | -381,17 |
+| Bewirtschaftungskosten je qm | € | -21,68 | -33,08 | -32,27 | -32,27 | -32,27 | -32,27 |
+| Durchschnittliche Klassenstärke | Anzahl | 21,82 | 20,03 | 20,26 | 20,26 | 20,26 | 20,26 |
+| Kosten Unterrichtsmittel je Schüler | € | -13,69 | -18,89 | -25,97 | -25,97 | -25,97 | -25,97 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 420, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -240.408,28 | -300.900,00 | -298.100,00 | -298.100,00 | -298.100,00 | -298.100,00 |
+| Klassenzahl | Anzahl | 34 | 37 | 39 | 39 | 39 | 39 |
+| Schülerzahl | Anzahl | 742 | 741 | 783 | 783 | 783 | 783 |
+| Bruttogrundfläche | qm | 9.095,65 | 9.095,65 | 9.095,55 | 9.095,55 | 9.095,55 | 9.095,55 |
+| Kosten f. UM | € | -16.084,90 | -20.000,00 | -22.300,00 | -22.300,00 | -22.300,00 | -22.300,00 |
+| Bewirtschaftungskosten je Schüler | € | -265,73 | -406,07 | -380,72 | -380,72 | -380,72 | -380,72 |
+| Bewirtschaftungskosten je qm | € | -21,68 | -33,08 | -32,77 | -32,77 | -32,77 | -32,77 |
+| Durchschnittliche Klassenstärke | Anzahl | 21,82 | 20,03 | 20,08 | 20,08 | 20,08 | 20,08 |
+| Kosten Unterrichtsmittel je Schüler | € | -13,69 | -18,89 | -28,48 | -28,48 | -28,48 | -28,48 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 412, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -282.585,58 | -298.100,00 | -242.200,00 | -242.200,00 | -242.200,00 | -242.200,00 |
+| Klassenzahl | Anzahl | 37 | 39 | 34 | 34 | 34 | 34 |
+| Schülerzahl | Anzahl | 741 | 783 | 793 | 793 | 793 | 793 |
+| Bruttogrundfläche | qm | 9.095,65 | 9.095,65 | 9.095,55 | 9.095,55 | 9.095,55 | 9.095,55 |
+| Kosten f. UM | € | -15.068,04 | -23.100,00 | -24.000,00 | -24.000,00 | -24.000,00 | -24.000,00 |
+| Bewirtschaftungskosten je Schüler | € | -406,07 | -380,72 | -305,42 | -305,42 | -305,42 | -305,42 |
+| Bewirtschaftungskosten je qm | € | -33,08 | -32,77 | -26,63 | -26,63 | -26,63 | -26,63 |
+| Durchschnittliche Klassenstärke | Anzahl | 20,03 | 20,08 | 23,32 | 23,32 | 23,32 | 23,32 |
+| Kosten Unterrichtsmittel je Schüler | € | -28,48 | -28,48 | -30,26 | -30,26 | -30,26 | -30,26 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 394, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 301, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -6955,7 +8193,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21713 Burgstadt Gymnasium Querfurt
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -6985,7 +8223,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Töpfern, Sport, Chor, Theater, Kunst, AG Klimaforscher (Wetterstation), Fotografie, Literaturkaffee, Schulband, Technik und
   > Filmbearbeitung
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschule fortzusetzen.
@@ -7043,7 +8281,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschule fortzusetzen.
@@ -7071,7 +8309,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Töpfern, Sport, Chor, Theater, Kunst, Wetterstation, Fotografie, Literaturkaffee, Schulband, Technik und Filmbearbeitung
   > Schule ohne Rassismus- Schule mit Courage; Europaschule, Erasmuspartner, Ganztagsangebote durch externe Anbieter
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -7141,7 +8379,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -7149,7 +8387,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -7167,7 +8405,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -7175,7 +8413,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -7200,7 +8438,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 696 686 700 700 700 700
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
 
@@ -7208,7 +8446,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
 
@@ -7274,20 +8512,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 397, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -226,55 -253,64 -250,14 -250,14 -250,14 -250,14
-  > Schüler
-  > Bewirtschaftungskosten je € -27,29 -30,11 -30,30 -30,30 -30,30 -30,30
-  > qm
-  > Anzahl 23,20 22,87 23,33 23,33 23,33 23,33
-  > Durchschnittl. Klassenstärke
-  > Kosten Unterrichtsmittel je € -11,21 -16,62 -15,14 -15,14 -15,14 -15,14
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -7295,7 +8520,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 30 30 31 31 31 31
   > Schülerzahl Anzahl 686 698 720 720 720 720
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -7309,31 +8534,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -20,20 -15,19 -15,69 -15,69 -15,69 -15,69
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 398, Produkt)_
-
-  > Grundzahlen                     Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten          €         -173.171,53 -177.600,00      -221.600,00    -221.600,00 -221.600,00     -221.600,00
-  > Klassenzahl                     Anzahl             37          32               33             33          33              33
-  >                                 Anzahl           705           713            756            756           756           756
-  > Schülerzahl
-  >                                 qm          5.778,80       5.778,80      5.778,80       5.778,80       5.778,80      5.778,80
-  > Bruttogrundfläche
-  >                                 €          -11.716,56     -6.700,00      -9.700,00      -9.700,00     -9.700,00     -9.700,00
-  > Kosten f. UM
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je
-  >                                 €            -245,63        -249,09        -293,12       -293,12        -293,12       -293,12
-  > Schüler
-  > Bewirtschaftungskosten je       €              -29,97        -30,73         -38,35        -38,35         -38,35        -38,35
-  > qm
-  >                                 Anzahl         19,05         22,28          22,91          22,91         22,91         22,91
-  > Durchschnittl. Klassenstärke
-  > Kosten Unterrichtsmittel je     €              -16,62         -9,40         -12,83        -12,83         -12,83        -12,83
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 397, Produkt)_
@@ -7341,7 +8541,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 3,675VbE
   > Schulleiter Herr Walzebok
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
 
   > Amtsleiterin Frau Hellwig 3,675VbE
   > Schulleiter Herr Walzebok
@@ -7350,12 +8550,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 3,718 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Walzebok
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
 
   > 3,718 VbE
 
@@ -7368,6 +8568,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 3,718 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 423, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 3,718 VbE
+  > Schulleiter Herr Walzebok
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 415, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -7377,13 +8583,98 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 3,718 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 397, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -226,55 | -253,64 | -250,14 | -250,14 | -250,14 | -250,14 |
+| Bewirtschaftungskosten je qm | € | -27,29 | -30,11 | -30,30 | -30,30 | -30,30 | -30,30 |
+| Durchschnittl. Klassenstärke | Anzahl | 23,20 | 22,87 | 23,33 | 23,33 | 23,33 | 23,33 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,21 | -16,62 | -15,14 | -15,14 | -15,14 | -15,14 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -161.364,28 | -175.100,00 | -179.600,00 | -179.600,00 | -179.600,00 | -179.600,00 |
+| Klassenzahl | Anzahl | 30 | 30 | 31 | 31 | 31 | 31 |
+| Schülerzahl | Anzahl | 686 | 698 | 720 | 720 | 720 | 720 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -235,22 | -250,86 | -249,44 | -249,44 | -249,44 | -249,44 |
+| Bewirtschaftungskosten je qm | € | -27,92 | -30,30 | -31,08 | -31,08 | -31,08 | -31,08 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,87 | 23,27 | 23,23 | 23,23 | 23,23 | 23,23 |
+| Kosten Unterrichtsmittel je Schüler | € | -20,20 | -15,19 | -15,69 | -15,69 | -15,69 | -15,69 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 398, Produkt)_
+
+
+|  |  | Ergebnis |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Grundzahlen | Einheit | Plan | 2022 Plan | 2023 Plan | 2024 Plan | 2025 | Plan 2026 |
+|  |  | 2021 |  |  |  |  |  |
+| Bewirtschaftungskosten | € | -173.171,53 | -177.600,00 | -221.600,00 | -221.600,00 | -221.600,00 | -221.600,00 |
+|  | Anzahl | 37 | 32 | 33 | 33 | 33 | 33 |
+| Klassenzahl |  |  |  |  |  |  |  |
+|  | Anzahl | 705 | 713 | 756 | 756 | 756 | 756 |
+| Schülerzahl |  |  |  |  |  |  |  |
+|  | qm | 5.778,80 | 5.778,80 | 5.778,80 | 5.778,80 | 5.778,80 | 5.778,80 |
+| Bruttogrundfläche |  |  |  |  |  |  |  |
+|  | € | -11.716,56 | -6.700,00 | -9.700,00 | -9.700,00 | -9.700,00 | -9.700,00 |
+| Kosten f. UM |  |  |  |  |  |  |  |
+
+>
+
+|  |  | Ergebnis |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Kennzahlen | Einheit | Plan | 2022 Plan | 2023 Plan | 2024 Plan | 2025 | Plan 2026 |
+|  |  | 2021 |  |  |  |  |  |
+| Bewirtschaftungskosten je |  |  |  |  |  |  |  |
+|  | € | -245,63 | -249,09 | -293,12 | -293,12 | -293,12 | -293,12 |
+| Schüler |  |  |  |  |  |  |  |
+| Bewirtschaftungskosten je | € | -29,97 | -30,73 | -38,35 | -38,35 | -38,35 | -38,35 |
+| qm |  |  |  |  |  |  |  |
+|  | Anzahl | 19,05 | 22,28 | 22,91 | 22,91 | 22,91 | 22,91 |
+| Durchschnittl. Klassenstärke |  |  |  |  |  |  |  |
+| Kosten Unterrichtsmittel je | € | -16,62 | -9,40 | -12,83 | -12,83 | -12,83 | -12,83 |
+| Schüler |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -176.657,15 | -238.000,00 | -237.200,00 | -237.200,00 | -237.200,00 | -237.200,00 |
+| Klassenzahl | Anzahl | 33 | 34 | 35 | 35 | 35 | 35 |
+| Schülerzahl | Anzahl | 723 | 721 | 800 | 800 | 800 | 800 |
+| Bruttogrundfläche | qm | 5.778,80 | 5.778,80 | 5.778,80 | 5.778,80 | 5.778,80 | 5.778,80 |
+| Kosten f. UM | € | -6.737,06 | -11.500,00 | -13.700,00 | -13.700,00 | -13.700,00 | -13.700,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 418, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -250,50 | -330,10 | -296,50 | -296,50 | -296,50 | -296,50 |
+| Bewirtschaftungskosten je | € | -31,34 | -41,19 | -41,05 | -41,05 | -41,05 | -41,05 |
+| qm Durchschnittl. Klassenstärke | Anzahl | 21,91 | 21,21 | 22,86 | 22,86 | 22,86 | 22,86 |
+| Kosten Unterrichtsmittel je Schüler | € | -7,64 | -15,95 | -17,13 | -17,13 | -17,13 | -17,13 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 397, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 304, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -7398,7 +8689,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21714 Burg-Gymnasium Wettin
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -7429,7 +8720,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > und Naturkunde, Projekt Schulpartnerschaft "Ernst Glück" mit Partnerschule aus Alüksne (Lettland) sowie Kunstausstellungen,
   > Studienfahrten, Volleyball, Tischtennis, Erste-Hilfe-Kurs und Chor
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschule fortzusetzen.
@@ -7488,7 +8779,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Schüler und Schülerinnen der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschule fortzusetzen.
@@ -7524,7 +8815,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > und Chor, Angebote im Bereich PRIME der MLU Halle-Wittenberg, Band, Sportspiele, fächerübergreifender Unterricht gemäß
   > medienpädagogischem Konzept
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
 
   > Schüler und Schülerinnen der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -7612,7 +8903,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -7620,7 +8911,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -7638,7 +8929,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -7646,7 +8937,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -7671,7 +8962,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 777 781 795 795 795 795
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
 
@@ -7679,7 +8970,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
   > Im Januar 2024 ist der Antrag auf außerunterrichtlichen Ganztag für das Burg-Gymnasium Wettin beim Land Sachsen-Anhalt
@@ -7699,20 +8990,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 400, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -338,26 -333,29 -311,57 -311,57 -311,57 -311,57
-  > Schüler
-  > Bewirtschaftungskosten je € -27,72 -27,45 -26,12 -26,12 -26,12 -26,12
-  > qm
-  > Anzahl 21,58 23,67 24,09 24,09 24,09 24,09
-  > Durchschnittl. Klassenstärke
-  > Kosten Unterrichtsmittel je € -22,74 -25,22 -31,45 -31,45 -31,45 -31,45
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -7720,7 +8998,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 33 33 34 34 34 34
   > Schülerzahl Anzahl 781 767 766 766 766 766
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -7734,31 +9012,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -32,63 -32,59 -35,25 -35,25 -35,25 -35,25
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 401, Produkt)_
-
-  > Grundzahlen                     Einheit                 Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €          -223.794,60   -238.300,00   -522.700,00   -522.700,00   -522.700,00    -522.700,00
-  > Klassenzahl                    Anzahl             34            35            36            36            36             36
-  > Schülerzahl                    Anzahl            753           734           781           781           781            781
-  > Bruttogrundfläche              qm           9.481,51       9.481,51     9.481,51      9.481,51       9.481,51      9.481,51
-  > Kosten f. UM                   €           -16.250,84    -16.500,00    -15.900,00    -15.900,00    -15.900,00     -15.900,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je
-  >                                €              -297,20       -324,66       -669,27       -669,27       -669,27        -669,27
-  > Schüler
-  > Bewirtschaftungskosten je
-  >                                €               -23,60        -25,13        -55,13        -55,13        -55,13         -55,13
-  > qm
-  > Durchschnittliche
-  >                                Anzahl          22,15         20,97         21,69         21,69         21,69          21,69
-  > Klassenstärke
-  > Kosten Unterrichtsmittel je
-  >                                €               -21,58        -22,48        -20,36        -20,36        -20,36         -20,36
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 400, Produkt)_
@@ -7766,7 +9019,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 4,300 VbE
   > Schulleiterin Frau Dr. Roenneke
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
 
   > Amtsleiterin Frau Hellwig 4,300 VbE
   > Schulleiterin Frau Dr. Roenneke
@@ -7777,12 +9030,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > 4,800 VbE
   > Schulleiterin Frau Dr. Roenneke
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Dr. Roenneke
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
 
   > 4,953 VbE
 
@@ -7795,6 +9048,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 4,953 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 426, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 4,953 VbE
+  > Schulleiterin Frau Dr. Roenneke
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 418, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -7804,13 +9063,139 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 4,953 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 400, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -338,26 | -333,29 | -311,57 | -311,57 | -311,57 | -311,57 |
+| Bewirtschaftungskosten je qm | € | -27,72 | -27,45 | -26,12 | -26,12 | -26,12 | -26,12 |
+| Durchschnittl. Klassenstärke | Anzahl | 21,58 | 23,67 | 24,09 | 24,09 | 24,09 | 24,09 |
+| Kosten Unterrichtsmittel je Schüler | € | -22,74 | -25,22 | -31,45 | -31,45 | -31,45 | -31,45 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -179.497,58 | -247.700,00 | -214.100,00 | -214.100,00 | -214.100,00 | -214.100,00 |
+| Klassenzahl | Anzahl | 33 | 33 | 34 | 34 | 34 | 34 |
+| Schülerzahl | Anzahl | 781 | 767 | 766 | 766 | 766 | 766 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -229,83 | -322,95 | -279,50 | -279,50 | -279,50 | -279,50 |
+| Bewirtschaftungskosten je qm | € | -18,93 | -26,12 | -22,58 | -22,58 | -22,58 | -22,58 |
+| Durchschnittl. Klassenstärke | Anzahl | 23,67 | 23,24 | 22,53 | 22,53 | 22,53 | 22,53 |
+| Kosten Unterrichtsmittel je Schüler | € | -32,63 | -32,59 | -35,25 | -35,25 | -35,25 | -35,25 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 401, Produkt)_
+
+
+|  |  | Ergebnis |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Grundzahlen | Einheit |  | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 Plan | 2026 |
+|  |  | 2021 |  |  |  |  |  |
+| Bewirtschaftungskosten | € | -223.794,60 | -238.300,00 | -522.700,00 | -522.700,00 | -522.700,00 | -522.700,00 |
+| Klassenzahl | Anzahl | 34 | 35 | 36 | 36 | 36 | 36 |
+| Schülerzahl | Anzahl | 753 | 734 | 781 | 781 | 781 | 781 |
+| Bruttogrundfläche | qm | 9.481,51 | 9.481,51 | 9.481,51 | 9.481,51 | 9.481,51 | 9.481,51 |
+| Kosten f. UM | € | -16.250,84 | -16.500,00 | -15.900,00 | -15.900,00 | -15.900,00 | -15.900,00 |
+
+>
+
+|  |  | Ergebnis |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Kennzahlen | Einheit |  | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 Plan | 2026 |
+|  |  | 2021 |  |  |  |  |  |
+| Bewirtschaftungskosten je |  |  |  |  |  |  |  |
+|  | € | -297,20 | -324,66 | -669,27 | -669,27 | -669,27 | -669,27 |
+| Schüler |  |  |  |  |  |  |  |
+| Bewirtschaftungskosten je |  |  |  |  |  |  |  |
+|  | € | -23,60 | -25,13 | -55,13 | -55,13 | -55,13 | -55,13 |
+| qm |  |  |  |  |  |  |  |
+| Durchschnittliche |  |  |  |  |  |  |  |
+|  | Anzahl | 22,15 | 20,97 | 21,69 | 21,69 | 21,69 | 21,69 |
+| Klassenstärke |  |  |  |  |  |  |  |
+| Kosten Unterrichtsmittel je |  |  |  |  |  |  |  |
+|  | € | -21,58 | -22,48 | -20,36 | -20,36 | -20,36 | -20,36 |
+| Schüler |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 421, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -317.141,41 | -429.900,00 | -436.900,00 | -436.900,00 | -436.900,00 | -436.900,00 |
+| Klassenzahl | Anzahl | 35 | 35 | 34 | 34 | 34 | 34 |
+| Schülerzahl | Anzahl | 760 | 757 | 795 | 795 | 795 | 795 |
+| Bruttogrundfläche | qm | 9.481,51 | 9.481,51 | 9.481,51 | 9.481,51 | 9.481,51 | 9.481,51 |
+| Kosten f. UM | € | -19.831,95 | -16.300,00 | -20.000,00 | -20.000,00 | -20.000,00 | -20.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 422, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -323,13 | -567,90 | -549,56 | -549,56 | -549,56 | -549,56 |
+| Bewirtschaftungskosten je qm | € | -25,90 | -45,34 | -37,65 | -37,65 | -37,65 | -37,65 |
+| Durchschnittliche Klassenstärke | Anzahl | 21,71 | 21,63 | 23,38 | 23,38 | 23,38 | 23,38 |
+| Kosten Unterrichtsmittel je Schüler | € | -25,77 | -21,53 | -25,16 | -25,16 | -25,16 | -25,16 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 426, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -352.327,53 | -436.900,00 | -452.700,00 | -452.700,00 | -452.700,00 | -452.700,00 |
+| Klassenzahl | Anzahl | 35 | 35 | 36 | 36 | 36 | 36 |
+| Schülerzahl | Anzahl | 760 | 757 | 806 | 806 | 806 | 806 |
+| Bruttogrundfläche | qm | 9.481,51 | 9.481,51 | 9.481,51 | 9.481,51 | 9.481,51 | 9.481,51 |
+| Kosten f. UM | € | -23.284,52 | -20.000,00 | -22.800,00 | -22.800,00 | -22.800,00 | -22.800,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 427, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -323,13 | -567,90 | -561,66 | -561,66 |  |  |
+| Bewirtschaftungskosten je qm | € | -25,90 | -45,34 | -39,01 | -39,01 | -39,01 | -39,01 |
+| Durchschnittliche Klassenstärke | Anzahl | 21,71 | 21,63 | 22,39 | 22,39 | 22,39 | 22,39 |
+| Kosten Unterrichtsmittel je Schüler | € | -25,77 | -21,53 | -28,29 | -28,29 | -28,29 | -28,29 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 418, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -370.044,23 | -452.700,00 | -474.000,00 | -474.000,00 | -474.000,00 | -474.000,00 |
+| Klassenzahl | Anzahl | 35 | 36 | 35 | 35 | 35 | 35 |
+| Schülerzahl | Anzahl | 757 | 806 | 820 | 820 | 820 | 820 |
+| Bruttogrundfläche | qm | 9.481,51 | 11.604,90 | 11.604,90 | 11.604,90 | 11.604,90 | 11.604,90 |
+| Kosten f. UM | € | -26.026,78 | -22.800,00 | -25.300,00 | -25.300,00 | -25.300,00 | -25.300,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 419, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -567,90 | -561,66 | -578,05 | -578,05 | -578,05 | -578,05 |
+| Bewirtschaftungskosten je qm | € | -45,34 | -39,01 | -40,84 | -40,84 | -40,84 | -40,84 |
+| Durchschnittliche Klassenstärke | Anzahl | 21,63 | 22,39 | 23,43 | 23,43 | 23,43 | 23,43 |
+| Kosten Unterrichtsmittel je Schüler | € | -21,53 | -28,29 | -30,85 | -30,85 | -30,85 | -30,85 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 400, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 307, Produkt)_
 
   > Schüler und Schülerinnen der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -7820,7 +9205,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21715 Gymnasium Landsberg - teilweise gebundene Ganztagsschule
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -7860,7 +9245,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klasse 9 -Berufsorientierung, Gesundheitserziehung
   > Klasse 10 -Berufsorientierung, enge Zusammenarbeit mit regionalen Kooperationspartnern
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschule fortzusetzen.
@@ -7937,7 +9322,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
 
   > Im Gymnasium werden Schülerinnen und Schüler des 5. bis 12. Schuljahrganges unterrichtet. Das Gymnasium vermittelt eine
   > umfassende vertiefte allgemeine Bildung, die befähigt den Bildungsweg an einer Hochschuleoder Universität fortzusetzen. Das
@@ -7973,7 +9358,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klasse 9 - Berufsorientierung, Gesundheitserziehung
   > Klasse 10 - Berufsorientierung, enge Zusammenarbeit mit regionalen Kooperationspartnern
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -8059,7 +9444,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -8067,7 +9452,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -8085,7 +9470,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8093,7 +9478,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8118,7 +9503,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 677 664 693 693 693 693
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
 
@@ -8126,7 +9511,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gymnasialangebotes.
 
@@ -8140,20 +9525,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 403, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -221,01 -252,41 -237,81 -237,81 -237,81 -237,81
-  > Schüler
-  > Bewirtschaftungskosten je
-  > € -19,03 -21,32 -20,96 -20,96 -20,96 -20,96
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 24,18 22,90 23,10 23,10 23,10 23,10
-  > Kosten Unterrichtsmittel je € -18,08 -25,60 -27,42 -27,42 -27,42 -27,42
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -8161,7 +9533,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 29 30 31 31 31 31
   > Schülerzahl Anzahl 664 676 702 702 702 702
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -8174,31 +9546,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -25,09 -28,11 -27,35 -27,35 -27,35 -27,35
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 404, Produkt)_
-
-  > Grundzahlen                     Einheit                 Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €          -159.860,18      -156.100   -244.200,00   -244.200,00   -244.200,00    -244.200,00
-  > Klassenzahl                    Anzahl             29            32            32            32            32             32
-  > Schülerzahl                    Anzahl            681           723           767           767           767            767
-  > Bruttogrundfläche              qm           7.863,00       7.863,00     7.863,00      7.863,00       7.863,00      7.863,00
-  > Kosten f. UM                   €            -9.645,93    -14.600,00    -13.000,00    -13.000,00    -13.000,00     -13.000,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je
-  >                                €              -234,74       -215,91       -318,38       -318,38       -318,38        -318,38
-  > Schüler
-  > Bewirtschaftungskosten je
-  >                                €               -20,33        -19,85        -31,06        -31,06        -31,06         -31,06
-  > qm
-  > Durchschnittliche
-  >                                Anzahl          23,48         22,59         23,97         23,97         23,97          23,97
-  > Klassenstärke
-  > Kosten Unterrichtsmittel je
-  >                                €               -14,16        -20,19        -16,95        -16,95        -16,95         -16,95
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 403, Produkt)_
@@ -8206,7 +9553,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,900 VbE
   > Schulleiter Herr Feudel davon: 0,500 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
 
   > Amtsleiterin Frau Hellwig 2,200 VbE
   > Schulleiter Herr Feudel davon: 0,500 VbE ATZ-Arbeitsphase
@@ -8216,12 +9563,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 1,900 VbE
   > davon: 0,500 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Baier
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
 
   > 2,349 VbE
 
@@ -8234,6 +9581,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,349 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 430, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,349 VbE
+  > Schulleiter Herr Baier
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 422, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -8243,13 +9596,139 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,349 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 403, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -221,01 | -252,41 | -237,81 | -237,81 | -237,81 | -237,81 |
+| Bewirtschaftungskosten je qm | € | -19,03 | -21,32 | -20,96 | -20,96 | -20,96 | -20,96 |
+| Durchschnittl. Klassenstärke | Anzahl | 24,18 | 22,90 | 23,10 | 23,10 | 23,10 | 23,10 |
+| Kosten Unterrichtsmittel je Schüler | € | -18,08 | -25,60 | -27,42 | -27,42 | -27,42 | -27,42 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -153.669,50 | -164.800,00 | -154.800,00 | -154.800,00 | -154.800,00 | -154.800,00 |
+| Klassenzahl | Anzahl | 29 | 30 | 31 | 31 | 31 | 31 |
+| Schülerzahl | Anzahl | 664 | 676 | 702 | 702 | 702 | 702 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -231,43 | -243,79 | -220,51 | -220,51 | -220,51 | -220,51 |
+| Bewirtschaftungskosten je qm | € | -19,54 | -20,96 | -19,69 | -19,69 | -19,69 | -19,69 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,90 | 22,53 | 22,65 | 22,65 | 22,65 | 22,65 |
+| Kosten Unterrichtsmittel je Schüler | € | -25,09 | -28,11 | -27,35 | -27,35 | -27,35 | -27,35 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 404, Produkt)_
+
+
+|  |  | Ergebnis |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Grundzahlen | Einheit |  | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 Plan | 2026 |
+|  |  | 2021 |  |  |  |  |  |
+| Bewirtschaftungskosten | € | -159.860,18 | -156.100 | -244.200,00 | -244.200,00 | -244.200,00 | -244.200,00 |
+| Klassenzahl | Anzahl | 29 | 32 | 32 | 32 | 32 | 32 |
+| Schülerzahl | Anzahl | 681 | 723 | 767 | 767 | 767 | 767 |
+| Bruttogrundfläche | qm | 7.863,00 | 7.863,00 | 7.863,00 | 7.863,00 | 7.863,00 | 7.863,00 |
+| Kosten f. UM | € | -9.645,93 | -14.600,00 | -13.000,00 | -13.000,00 | -13.000,00 | -13.000,00 |
+
+>
+
+|  |  | Ergebnis |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Kennzahlen | Einheit |  | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 Plan | 2026 |
+|  |  | 2021 |  |  |  |  |  |
+| Bewirtschaftungskosten je |  |  |  |  |  |  |  |
+|  | € | -234,74 | -215,91 | -318,38 | -318,38 | -318,38 | -318,38 |
+| Schüler |  |  |  |  |  |  |  |
+| Bewirtschaftungskosten je |  |  |  |  |  |  |  |
+|  | € | -20,33 | -19,85 | -31,06 | -31,06 | -31,06 | -31,06 |
+| qm |  |  |  |  |  |  |  |
+| Durchschnittliche |  |  |  |  |  |  |  |
+|  | Anzahl | 23,48 | 22,59 | 23,97 | 23,97 | 23,97 | 23,97 |
+| Klassenstärke |  |  |  |  |  |  |  |
+| Kosten Unterrichtsmittel je |  |  |  |  |  |  |  |
+|  | € | -14,16 | -20,19 | -16,95 | -16,95 | -16,95 | -16,95 |
+| Schüler |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -161.666,43 | -232.600,00 | -230.500,00 |  | -230.500,00 | -230.500,00 |
+| Klassenzahl | Anzahl | 33 | 32 | 35 | 35 | 35 | 35 |
+| Schülerzahl | Anzahl | 754 | 754 | 786 | 786 | 786 | 786 |
+| Bruttogrundfläche | qm | 7.863,00 | 7.863,00 | 7.863,00 | 7.863,00 | 7.863,00 | 7.863,00 |
+| Kosten f. UM | € | -14.536,98 | -12.000,00 | -17.700,00 | -17.700,00 | -17.700,00 | -17.700,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 425, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -187,53 | -308,49 | -293,26 | -293,26 | -293,26 | -293,26 |
+| Bewirtschaftungskosten je qm | € | -17,98 | -29,58 | -27,77 | -27,77 | -27,77 | -27,77 |
+| Durchschnittliche Klassenstärke | Anzahl | 22,85 | 23,56 | 22,46 | 22,46 | 22,46 | 22,46 |
+| Kosten Unterrichtsmittel je Schüler | € | -13,70 | -15,92 | -22,52 | -22,52 | -22,52 | -22,52 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 430, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -185.805,68 | -230.500,00 | -284.600,00 | -284.600,00 | -284.600,00 | -284.600,00 |
+| Klassenzahl | Anzahl | 33 | 32 | 33 | 33 | 33 | 33 |
+| Schülerzahl | Anzahl | 754 | 754 | 787 | 787 | 787 | 787 |
+| Bruttogrundfläche | qm | 7.863,00 | 7.863,00 | 7.863,00 | 7.863,00 | 7.863,00 | 7.863,00 |
+| Kosten f. UM | € | -11.817,32 | -17.700,00 | -18.000,00 | -18.000,00 | -18.000,00 | -18.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 430, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -187,53 | -308,49 | -361,63 | -361,63 | -361,63 | -361,63 |
+| Bewirtschaftungskosten je qm | € | -17,98 | -29,58 | -34,29 | -34,29 | -34,29 | -34,29 |
+| Durchschnittliche Klassenstärke | Anzahl | 22,85 | 23,56 | 23,85 | 23,85 | 23,85 | 23,85 |
+| Kosten Unterrichtsmittel je Schüler | € | -13,70 | -15,92 | -22,87 | -22,87 | -22,87 | -22,87 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 422, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -243.907,93 | -286.200,00 | -325.000,00 | -325.000,00 | -325.000,00 | -325.500,00 |
+| Klassenzahl | Anzahl | 32 | 33 | 35 | 35 | 35 | 35 |
+| Schülerzahl | Anzahl | 754 | 787 | 774 | 774 | 774 | 774 |
+| Bruttogrundfläche | qm | 7.863,00 | 8.298,91 | 8.298,91 | 8.298,91 | 8.298,91 | 8.298,91 |
+| Kosten f. UM | € | -12.335,89 | -18.000,00 | -20.000,00 | -20.000,00 | -20.000,00 | -20.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 422, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -308,49 | -361,63 | -419,90 | -419,90 | -419,90 | -419,90 |
+| Bewirtschaftungskosten je qm | € | -29,58 | -34,29 | -39,16 | -39,16 | -39,16 | -39,16 |
+| Durchschnittliche Klassenstärke | Anzahl | 23,56 | 23,85 | 22,11 | 22,11 | 22,11 | 22,11 |
+| Kosten Unterrichtsmittel je Schüler | € | -15,92 | -22,87 | -25,84 | -25,84 | -25,84 | -25,84 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 403, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 310, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 12, Erziehungsberechtigte
 
@@ -8264,7 +9743,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21911 Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -8296,7 +9775,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > Schulchor, Tanz-und Theatergruppe, Zusammenarbeit mit Künstlern der Burg Giebichenstein, Nutzung der Bibliothek
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
 
   > In der Gemeinschaftsschule werden Schülerinnen und Schüler des 5. bis 13. Schuljahrganges unterrichtet. Die Sekundarschule
   > vermittelt eine allgemeine und berufsorientierte Bildung. Abschlüsse: Hauptschulabschluss, qualifizierter Hauptschulabschluss,
@@ -8359,7 +9838,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 13, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
 
   > In der Gemeinschaftsschule werden Schülerinnen und Schüler des 5. bis 13. Schuljahrganges unterrichtet. Die Sekundarschule
   > vermittelt eine allgemeine und berufsorientierte Bildung. Abschlüsse: Hauptschulabschluss, qualifizierter Hauptschulabschluss,
@@ -8387,7 +9866,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > Schulchor, Schulband, Zusammenarbeit mit Künstlern der Burg Giebichenstein
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 13, Erziehungsberechtigte
 
@@ -8457,7 +9936,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -8465,7 +9944,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -8483,7 +9962,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8491,7 +9970,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8517,7 +9996,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 317 374 451 451 451 451
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gemeinschaftsschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -8527,7 +10006,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gemeinschaftsschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gemeinschaftsschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -8544,21 +10023,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 406, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -296,87 -312,83 -295,34 -295,34 -295,34 -295,34
-  > Schüler
-  > Bewirtschaftungskosten je
-  > € 15,72 -19,54 -22,25 -22,25 -22,25 -22,25
-  > qm
-  > Anzahl 19,81 19,68 21,48 21,48 21,48 21,48
-  > Durchschnittl. Klassenstärke
-  > Kosten Unterrichtsmittel je € 8,21 -15,78 -11,75 -11,75 -11,75 -11,75
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -8566,7 +10031,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 19 18 22 22 22 22
   > Schülerzahl Anzahl 374 379 504 504 504 504
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -8579,26 +10044,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € 9,75 -13,98 -11,71 -11,71 -11,71 -11,71
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 407, Produkt)_
-
-  > Grundzahlen                     Einheit                 Plan 2022      Plan 2023      Plan 2024     Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €          -109.742,23    -119.600,00    -182.000,00   -182.000,00    -182.000,00    -182.000,00
-  > Klassenzahl                    Anzahl             22             22             22            22             22                22
-  > Schülerzahl                    Anzahl            502            527            572           572            572            572
-  > Bruttogrundfläche              qm           5.987,00       6.287,00       6.287,00       6.287,00      6.287,00        6.287,00
-  > Kosten f. UM                   €            -5.955,53      -7.300,00      -7.300,00     -7.300,00      -7.300,00      -7.300,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022      Plan 2023      Plan 2024     Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €             -218,61       -226,94        -318,18        -318,18       -318,18        -318,18
-  > Schüler
-  > Bewirtschaftungskosten je       €              -18,33        -19,02         -28,95         -28,95        -28,95         -28,95
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl             22,82         23,95          26,00          26,00         26,00          26,00
-  > Kosten Unterrichtsmittel je     €              -11,86        -13,85         -12,76         -12,76        -12,76         -12,76
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 406, Produkt)_
@@ -8606,7 +10051,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,950 VbE
   > Schulleiter Herr Ohlemann
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,950 VbE
   > Schulleiter Herr Ohlemann
@@ -8615,12 +10060,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Ohlemann
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
 
   > 2,500 VbE
 
@@ -8633,6 +10078,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 2,500 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 433, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,500 VbE
+  > Schulleiter Herr Ohlemann
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 425, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -8642,13 +10093,127 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 406, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -296,87 | -312,83 | -295,34 | -295,34 | -295,34 | -295,34 |
+| Bewirtschaftungskosten je qm | € | 15,72 | -19,54 | -22,25 | -22,25 | -22,25 | -22,25 |
+| Durchschnittl. Klassenstärke | Anzahl | 19,81 | 19,68 | 21,48 | 21,48 | 21,48 | 21,48 |
+| Kosten Unterrichtsmittel je Schüler | € | 8,21 | -15,78 | -11,75 | -11,75 | -11,75 | -11,75 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 92.891,54 | -133.200,00 | -116.700,00 | -116.700,00 | -116.700,00 | -116.700,00 |
+| Klassenzahl | Anzahl | 19 | 18 | 22 | 22 | 22 | 22 |
+| Schülerzahl | Anzahl | 374 | 379 | 504 | 504 | 504 | 504 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -248,37 | -351,45 | -231,55 | -231,55 | -231,55 | -231,55 |
+| Bewirtschaftungskosten je qm | € | 15,52 | -22,25 | -17,29 | -17,29 | -17,29 | -17,29 |
+| Durchschnittl. Klassenstärke | Anzahl | 19,68 | 21,06 | 22,91 | 22,91 | 22,91 | 22,91 |
+| Kosten Unterrichtsmittel je Schüler | € | 9,75 | -13,98 | -11,71 | -11,71 | -11,71 | -11,71 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 407, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -109.742,23 | -119.600,00 | -182.000,00 | -182.000,00 | -182.000,00 | -182.000,00 |
+| Klassenzahl | Anzahl | 22 | 22 | 22 | 22 | 22 | 22 |
+| Schülerzahl | Anzahl | 502 | 527 | 572 | 572 | 572 | 572 |
+| Bruttogrundfläche | qm | 5.987,00 | 6.287,00 | 6.287,00 | 6.287,00 | 6.287,00 | 6.287,00 |
+| Kosten f. UM | € | -5.955,53 | -7.300,00 | -7.300,00 | -7.300,00 | -7.300,00 | -7.300,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -218,61 | -226,94 | -318,18 | -318,18 | -318,18 | -318,18 |
+| Bewirtschaftungskosten je qm | € | -18,33 | -19,02 | -28,95 | -28,95 | -28,95 | -28,95 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,82 | 23,95 | 26,00 | 26,00 | 26,00 | 26,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,86 | -13,85 | -12,76 | -12,76 | -12,76 | -12,76 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -129.620,75 | -205.600,00 | -206.800,00 | -206.800,00 | -206.800,00 | -206.800,00 |
+| Klassenzahl | Anzahl | 24 | 24 | 24 | 24 | 24 | 24 |
+| Schülerzahl | Anzahl | 583 | 577 | 569 | 569 | 569 | 569 |
+| Bruttogrundfläche | qm | 5.987,00 | 6.287,00 | 6.748,41 | 6.748,41 | 6.748,41 | 6.748,41 |
+| Kosten f. UM | € | -12.494,74 | -8.500,00 | -10.000,00 | -10.000,00 | -10.000,00 | -10.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 428, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -210,68 | -356,33 | -363,44 | -363,44 | -363,44 | -363,44 |
+| Bewirtschaftungskosten je qm | € | -20,52 | -30,47 | -30,64 | -30,64 | -30,64 | -30,64 |
+| Durchschnittl. Klassenstärke | Anzahl | 24,29 | 24,04 | 23,71 | 23,71 | 23,71 | 23,71 |
+| Kosten Unterrichtsmittel je Schüler | € | -13,82 | -14,73 | -17,57 | -17,57 | -17,57 | -17,57 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 433, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -160.465,25 | -206.800,00 | -196.800,00 | -196.800,00 | -196.800,00 | -196.800,00 |
+| Klassenzahl | Anzahl | 24 | 24 | 24 | 24 | 24 | 24 |
+| Schülerzahl | Anzahl | 577 | 569 | 532 | 532 | 532 | 532 |
+| Bruttogrundfläche | qm | 5.987,00 | 6.287,00 | 6.748,41 | 6.748,41 | 6.748,41 | 6.748,41 |
+| Kosten f. UM | € | -11.216,26 | -10.000,00 | -10.500,00 | -10.500,00 | -10.500,00 | -10.500,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 433, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -356,33 | -363,44 | -369,92 | -369,92 | -369,92 | -396,92 |
+| Bewirtschaftungskosten je qm | € | -30,47 | -30,64 | -29,16 | -29,16 | -29,16 | -29,16 |
+| Durchschnittl. Klassenstärke | Anzahl | 24,04 | 23,71 | 22,17 | 22,17 | 22,17 | 22,17 |
+| Kosten Unterrichtsmittel je Schüler | € | -14,73 | -17,57 | -19,74 | -19,74 | -19,74 | -19,74 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 425, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -173.204,57 | -196.800,00 | -196.500,00 | -196.500,00 | -196.500,00 | -196.500,00 |
+| Klassenzahl | Anzahl | 24 | 24 | 23 | 23 | 23 | 23 |
+| Schülerzahl | Anzahl | 569 | 532 | 523 | 523 | 523 | 523 |
+| Bruttogrundfläche | qm | 6.287,00 | 6.748,41 | 6.748,41 | 6.748,41 | 6.748,41 | 6.748,41 |
+| Kosten f. UM | € | -14.898,12 | -10.500,00 | -12.000,00 | -12.000,00 | -12.000,00 | -12.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 425, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -363,44 | -369,92 | -375,72 | -375,72 | -375,72 | -375,72 |
+| Bewirtschaftungskosten je qm | € | -30,64 | -29,16 | -29,12 | -29,12 | -29,12 | -29,12 |
+| Durchschnittl. Klassenstärke | Anzahl | 23,71 | 22,17 | 22,74 | 22,74 | 22,74 | 22,74 |
+| Kosten Unterrichtsmittel je Schüler | € | -17,57 | -19,74 | -22,94 | -22,94 | -22,94 | -22,94 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 406, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 13, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 313, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 13, Erziehungsberechtigte
 
@@ -8663,7 +10228,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21912 Gemeinschaftsschule "Goethe-Schule Bad Lauchstädt" -
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -8696,7 +10261,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > -umfangreiches Freizeitangebot in Form von Arbeitsgemeinschaften und Projekten, Schulsozialarbeit
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
 
   > In der Gemeinschaftsschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die
   > Gemeinschaftsschule vermittelt eine allgemeine und berufsorientierte Bildung. Ab Schuljahr 2017/2018 erfolgte die Umwandlung in
@@ -8766,7 +10331,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
 
   > In der Gemeinschaftsschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die
   > Gemeinschaftsschule vermittelt eine allgemeine und berufsorientierte Bildung. Ab Schuljahr 2017/2018 erfolgte die Umwandlung in
@@ -8795,7 +10360,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > - umfangreiches Freizeitangebot in Form von Arbeitsgemeinschaften und Projekten, Schulsozialarbeit
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -8867,7 +10432,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -8875,7 +10440,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -8893,7 +10458,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8901,7 +10466,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8927,7 +10492,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 302 359 385 385 385 385
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -8937,7 +10502,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Ganztagsbetreuung.
@@ -8957,21 +10522,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 409, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -433,78 -461,28 -378,18 -378,18 -378,18 -378,18
-  > Schüler
-  > Bewirtschaftungskosten
-  > € 19,60 -24,78 -21,79 -21,79 -21,79 -21,79
-  > je qm
-  > Anzahl 17,76 19,94 21,39 21,39 21,39 21,39
-  > Durchschnittl. Klassenstärke
-  > Kosten Unterrichtsmittel je € 10,95 -15,60 -15,58 -15,58 -15,58 -15,58
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -8979,7 +10530,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 18 21 19 19 19 19
   > Schülerzahl Anzahl 359 463 420 420 420 420
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -8994,26 +10545,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € 14,11 -12,96 -11,90 -11,90 -11,90 -11,90
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 410, Produkt)_
-
-  > Grundzahlen                    Einheit                  Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €          -141.172,67    -142.700,00    -216.600,00    -216.600,00    -216.600,00    -216.600,00
-  > Klassenzahl                    Anzahl             18             18             18             18             18             18
-  > Schülerzahl                    Anzahl            409            447            450            450            450            450
-  > Bruttogrundfläche              qm           6.682,00       6.682,00       6.682,00       6.682,00       6.682,00        6.682,00
-  > Kosten f. UM                   €            -4.980,46      -5.800,00      -6.000,00      -6.000,00      -6.000,00      -6.000,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €             -345,17       -319,24        -481,33         -481,33       -481,33        -481,33
-  > Schüler
-  > Bewirtschaftungskosten je       €              -21,13        -21,36         -32,42          -32,42        -32,42         -32,42
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl             22,72         24,83          25,00           25,00         25,00          25,00
-  > Kosten Unterrichtsmittel je     €              -12,18        -12,98         -13,33          -13,33        -13,33         -13,33
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 409, Produkt)_
@@ -9021,7 +10552,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 3,000 VbE
   > Schulleiterin Frau Felsberg
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
 
   > Amtsleiterin Frau Hellwig 3,000 VbE
   > Schulleiterin Frau Felsberg
@@ -9030,12 +10561,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 3,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Fünfziger
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
 
   > 3,000 VbE
 
@@ -9048,6 +10579,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 3,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 436, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 3,000 VbE
+  > Schulleiterin Frau Fünfziger
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 428, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -9057,13 +10594,127 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 3,000 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 409, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -433,78 | -461,28 | -378,18 | -378,18 | -378,18 | -378,18 |
+| Bewirtschaftungskosten je qm | € | 19,60 | -24,78 | -21,79 | -21,79 | -21,79 | -21,79 |
+| Durchschnittl. Klassenstärke | Anzahl | 17,76 | 19,94 | 21,39 | 21,39 | 21,39 | 21,39 |
+| Kosten Unterrichtsmittel je Schüler | € | 10,95 | -15,60 | -15,58 | -15,58 | -15,58 | -15,58 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 129.337,16 | -145.600,00 | -143.100,00 | -143.100,00 | -143.100,00 | -143.100,00 |
+| Klassenzahl | Anzahl | 18 | 21 | 19 | 19 | 19 | 19 |
+| Schülerzahl | Anzahl | 359 | 463 | 420 | 420 | 420 | 420 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -360,27 | -314,47 | -340,71 | -340,71 | -340,71 | -340,71 |
+| Bewirtschaftungskosten je qm | € | 19,36 | -21,79 | -21,42 | -21,42 | -21,42 | -21,42 |
+| Durchschnittl. Klassenstärke | Anzahl | 19,94 | 22,05 | 22,11 | 22,11 | 22,11 | 22,11 |
+| Kosten Unterrichtsmittel je Schüler | € | 14,11 | -12,96 | -11,90 | -11,90 | -11,90 | -11,90 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 410, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -141.172,67 | -142.700,00 | -216.600,00 | -216.600,00 | -216.600,00 | -216.600,00 |
+| Klassenzahl | Anzahl | 18 | 18 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 409 | 447 | 450 | 450 | 450 | 450 |
+| Bruttogrundfläche | qm | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 |
+| Kosten f. UM | € | -4.980,46 | -5.800,00 | -6.000,00 | -6.000,00 | -6.000,00 | -6.000,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -345,17 | -319,24 | -481,33 | -481,33 | -481,33 | -481,33 |
+| Bewirtschaftungskosten je qm | € | -21,13 | -21,36 | -32,42 | -32,42 | -32,42 | -32,42 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,72 | 24,83 | 25,00 | 25,00 | 25,00 | 25,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -12,18 | -12,98 | -13,33 | -13,33 | -13,33 | -13,33 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -170.789,32 | -218.600,00 | -215.300,00 | -215.300,00 | -215.300,00 | -215.300,00 |
+| Klassenzahl | Anzahl | 18 | 18 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 438 | 593 | 450 | 450 | 450 | 450 |
+| Bruttogrundfläche | qm | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 |
+| Kosten f. UM | € | -10.619,80 | -15.500,00 | -11.000,00 | -11.000,00 | -11.000,00 | -11.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 431, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -370,23 | -368,63 | -478,44 | -478,44 | -478,44 | -478,44 |
+| Bewirtschaftungskosten je qm | € | -24,27 | -32,71 | -32,22 | -32,22 | 32,22 | -32,22 |
+| Durchschnittl. Klassenstärke | Anzahl | 24,33 | 32,94 | 25,00 | 25,00 | 25,00 | 25,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -11,78 | -26,14 | -24,44 | -24,44 | -24,44 | -24,44 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 436, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -206.383,78 | -215.300,00 | -217.100,00 | -217.100,00 | -217.100,00 | -217.100,00 |
+| Klassenzahl | Anzahl | 18 | 18 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 593 | 450 | 475 | 475 | 475 | 475 |
+| Bruttogrundfläche | qm | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 |
+| Kosten f. UM | € | -6.793,07 | -11.000,00 | -8.000,00 | -8.000,00 | -8.000,00 | -8.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 436, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -368,63 | -478,44 | -457,05 | -457,05 | -457,05 | -457,05 |
+| Bewirtschaftungskosten je qm | € | -32,71 | -32,22 | -32,49 | -32,49 | -32,49 | -32,49 |
+| Durchschnittl. Klassenstärke | Anzahl | 32,94 | 25,00 | 26,39 | 26,39 | 26,39 | 26,39 |
+| Kosten Unterrichtsmittel je Schüler | € | -26,14 | -24,44 | -16,84 | -16,84 | -16,84 | -16,84 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 428, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -205.204,61 | -217.100,00 | -225.500,00 | -225.500,00 | -225.500,00 | -225.500,00 |
+| Klassenzahl | Anzahl | 18 | 18 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 450 | 475 | 494 | 494 | 494 | 494 |
+| Bruttogrundfläche | qm | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 | 6.682,00 |
+| Kosten f. UM | € | -7.181,29 | -8.000,00 | -10.800,00 | -10.800,00 | -10.800,00 | -10.800,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 428, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -478,44 | -457,05 | -456,48 | -456,48 | -456,48 | -456,48 |
+| Bewirtschaftungskosten je qm | € | -32,22 | -32,49 | -33,75 | -33,75 | -33,75 | -33,75 |
+| Durchschnittl. Klassenstärke | Anzahl | 25,00 | 26,39 | 27,44 | 27,44 | 27,44 | 27,44 |
+| Kosten Unterrichtsmittel je Schüler | € | -24,44 | -16,84 | -21,86 | -21,86 | -21,86 | -21,86 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 409, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 13, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 316, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -9078,11 +10729,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21913 Gemeinschaftsschule "Bertolt Brecht" - Ganztagsschule
 
-Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
 
   > In der Sekundarschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die Sekundarschule vermittelt
   > eine allgemeine und berufsorientierte Bildung.
@@ -9143,7 +10794,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Schuljahrgänge 5 bis 13, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
 
   > In der Gemeinschaftsschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die
   > Gemeinschaftsschule vermittelt eine allgemeine, berufsorientierte und höhere Bildung.
@@ -9172,7 +10823,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Darunter befinden sich z.B.: Gitarre,Keyboard,Theatergruppe, Tanzgruppe, Computer, Planen und Bauen, Nähen, Töpfern,
   > Aquarianer, Sport, kreatives Gestalten
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 13, Erziehungsberechtigte
 
@@ -9240,7 +10891,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Auftragsgrundlage
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung, Beschlüsse politischer Gremien
 
@@ -9248,7 +10899,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung, Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung, Beschlüsse politischer Gremien
 
@@ -9262,7 +10913,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Rechtsbindung
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -9270,7 +10921,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -9284,7 +10935,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Ziele
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
@@ -9292,7 +10943,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Sekundarschulangebotes.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gemeinschaftsschulangebots
   > Kosten Unterrichtsmittel je
@@ -9309,7 +10960,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -9317,7 +10968,7 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl00 15 15 15 15
   > Schülerzahl Anzahl00 350 350 350 350
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -9332,28 +10983,9 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > €0 0 -14,86 -14,86 -14,86 -14,86
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 413, Produkt)_
-
-  > Grundzahlen                       Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                               2021
-  > Bewirtschaftungskosten            €         -107.352,19    -90.100,00    -139.200,00    -139.200,00    -139.200,00   -139.200,00
-  > Klassenzahl                       Anzahl            14            17             17             17             17            17
-  > Schülerzahl                       Anzahl           304           344            370            370            370           370
-  > Bruttogrundfläche                 qm           4.804,30      4.804,30      4.804,30       4.804,30       4.804,30       4.804,30
-  > Kosten f. UM                      €           -5.425,95     -3.200,00      -8.200,00      -8.200,00      -8.200,00     -8.200,00
-  >                                             Ergebnis
-  > Kennzahlen                        Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025 Plan 2026
-  >                                               2021
-  > Bewirtschaftungskosten je         €             -353,13       -261,92       -376,22         -376,22      -376,22        -376,22
-  > Schüler
-  > Bewirtschaftungskosten je qm      €              -22,35        -18,75        -28,97          -28,97       -28,97         -28,97
-  > Durchschnittl. Klassenstärke      Anzahl          21,71        20,24          21,76           21,76        21,76         21,76
-  > Kosten Unterrichtsmittel je       €              -17,85         -9,30        -22,16          -22,16       -22,16         -22,16
-  > Schüler
-
 #### Personal
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,875 VbE
   > Schulleiter Herr Amende
@@ -9362,12 +10994,12 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,875 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Amende
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
 
   > 1,875 VbE
 
@@ -9380,6 +11012,12 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,875 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 439, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,875 VbE
+  > Schulleiter Herr Amende
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 431, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -9389,9 +11027,90 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 0 | 0 | -93.900,00 | -93.900,00 | -93.900,00 | -93.900,00 |
+| Klassenzahl | Anzahl00 | 15 | 15 | 15 | 15 |  |  |
+| Schülerzahl | Anzahl00 | 350 | 350 | 350 | 350 |  |  |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | 0 | 0 | -268,29 | -268,29 | -268,29 | -268,29 |
+| Bewirtschaftungskosten je qm | € | 0 | 0 | -19,54 | -19,54 | -19,54 | -19,54 |
+| Durchschnittl. Klassenstärke | Anzahl | 0 | 0 | 23,33 | 23,33 | 23,33 | 23,33 |
+| Kosten Unterrichtsmittel je Schüler | € | 0 | 0 | -14,86 | -14,86 | -14,86 | -14,86 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 413, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 |  | Plan 2026 |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -107.352,19 | -90.100,00 | -139.200,00 | -139.200,00 | -139.200,0 | 0 | -139.200,0 | 0 |
+| Klassenzahl | Anzahl | 14 | 17 | 17 | 17 | 1 | 7 | 1 | 7 |
+| Schülerzahl | Anzahl | 304 | 344 | 370 | 370 | 37 | 0 | 37 | 0 |
+| Bruttogrundfläche | qm | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,3 | 0 | 4.804,3 | 0 |
+| Kosten f. UM | € | -5.425,95 | -3.200,00 | -8.200,00 | -8.200,00 | -8.200,0 | 0 | -8.200,0 | 0 |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 |  | Plan 2026 |  |
+| Bewirtschaftungskosten je Schüler | € | -353,13 | -261,92 | -376,22 | -376,22 | -376,22 |  | -376,22 |  |
+| Bewirtschaftungskosten je qm | € | -22,35 | -18,75 | -28,97 | -28,97 | -28,97 |  | -28,97 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 21,71 | 20,24 | 21,76 | 21,76 | 21,76 |  | 21,76 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -17,85 | -9,30 | -22,16 | -22,16 | -22,16 |  | -22,16 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 434, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -127.880,17 | -170.900,00 | -172.600,00 | -172.600,00 | -172.600,00 | -172.600,00 |
+| Klassenzahl | Anzahl | 17 | 18 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 355 | 358 | 390 | 390 | 390 | 390 |
+| Bruttogrundfläche | qm | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 |
+| Kosten f. UM | € | -8.029,91 | -9.400,00 | -15.000,00 | -15.000,00 | -15.000,00 | -15.000,00 |
+| Bewirtschaftungskosten je Schüler | € | -324,47 | -477,37 | -442,56 | -442,56 | -442,56 | -442,56 |
+| Bewirtschaftungskosten je qm | € | -23,98 | -35,57 | -35,93 | -35,93 | -35,93 | -35,93 |
+| Durchschnittliche KlassenstärkeSchülerzahl | Anzahl | 20,88 | 19,89 | 21,67 | 21,67 | 21,67 | 21,67 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 439, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -131.897,11 | -172.600,00 | -171.500,00 | -171.500,00 | -171.500,00 | -171.500,00 |
+| Klassenzahl | Anzahl | 18 | 18 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 358 | 390 | 390 | 390 | 390 | 390 |
+| Bruttogrundfläche | qm | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 |
+| Kosten f. UM | € | -6.924,56 | -15.000,00 | -10.900,00 | -10.900,00 | -10.900,00 | -10.900,00 |
+| Bewirtschaftungskosten je Schüler | € | -477,37 | -442,56 | -439,74 | -439,74 | -439,74 | -439,74 |
+| Bewirtschaftungskosten je qm | € | -35,57 | -35,93 | -35,70 | -35,70 | -35,70 | -35,70 |
+| Durchschnittliche KlassenstärkeSchülerzahl | Anzahl | 19,89 | 21,67 | 21,67 | 21,67 | 21,67 | 21,67 |
+| Kosten Unterrichtsmittel je Schüler | € |  | -38,46 | -27,95 | -27,95 | -27,95 | -27,95 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 431, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -132.925,35 | -171.500,00 | -181.900,00 | -181.900,00 | -181.900,00 | -181.900,00 |
+| Klassenzahl | Anzahl | 18 | 18 | 18 | 18 | 18 | 18 |
+| Schülerzahl | Anzahl | 390 | 390 | 390 | 390 | 390 | 390 |
+| Bruttogrundfläche | qm | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 | 4.804,30 |
+| Kosten f. UM | € | -9.725,117 | -10.900,00 | -15.000,00 | -15.000,00 | -15.000,00 | -15.000,00 |
+| Bewirtschaftungskosten je Schüler | € | -442,56 | -439,74 | -466,41 | -466,41 | -466,41 | -466,41 |
+| Bewirtschaftungskosten je qm | € | -35,93 | -35,70 | -37,86 | -37,86 | -37,86 | -37,86 |
+| Durchschnittliche KlassenstärkeSchülerzahl | Anzahl | 21,67 | 21,67 | 21,67 | 21,67 | 21,67 | 21,67 |
+| Kosten Unterrichtsmittel je Schüler | € | -38,46 | -27,95 | -21,67 | -21,67 | -21,67 | -21,67 |
+
 #### Sonstiges
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 319, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -9406,11 +11125,11 @@ Texte je Jahr: 2020: 0 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 21914 Gemeinschaftsschule "Würdetal" Teutschenthal
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
 
   > In der Gemeinschaftsschule werden Schülerinnen und Schüler des 5. bis 10. Schuljahrganges unterrichtet. Die
   > Gemeinschaftsschule vermittelt eine allgemeine und berufsorientierte Bildung.
@@ -9441,7 +11160,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
   > Medienwelt, Theater AG, Bundesfreiwilligendienst Einsatzstelle, Beschäftigung von Praktikanten im Rahmen der
   > Fachoberschulausbildung, Partner der MLU in Bereich der Lehrerausbildung; Wettbewerbe: Känguru
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
 
   > Schüler der Schuljahrgänge 5 bis 10, Erziehungsberechtigte
 
@@ -9515,7 +11234,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -9529,7 +11248,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -9543,7 +11262,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Ziele
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Gemeinschaftsschul-Angebot.
   > - ab Schuljahr 2023/24 Gemeinschaftsschule mit außerschulischem Ganztagsangebot
@@ -9560,12 +11279,12 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Adam
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
 
   > 1,821 VbE
 
@@ -9578,6 +11297,12 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
   > 1,821 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 442, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,821 VbE
+  > Schulleiterin Frau Adam
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 434, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -9587,6 +11312,71 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
   > 1,821 VbE
 
+#### Tabelle
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 0 | -114.500,00 | -110.800,00 | -110.800,00 | -110.800,00 | -110.800,00 |
+| Klassenzahl | Anzahl | 0 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 0 | 251 | 270 | 270 | 270 | 270 |
+| Bruttogrundfläche | qm | 0 | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 |
+| Kosten f. UM | € | 0 | -3.800,00 | -7.400,00 | -7.400,00 | -7.400,00 | 7.400,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 438, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | 0 | -456,18 | -410,37 | -410,37 | -410,37 | -410,37 |
+| Bewirtschaftungskosten je qm | € | 0 | -29,79 | -28,83 | -28,83 | -28,83 | -28,83 |
+| Durchschnittl. Klassenstärke | Anzahl | 0 | 20,92 | 22,50 | 22,50 | 22,50 | 22,50 |
+| Kosten Unterrichtsmittel je Schüler | € | 0 | -15,14 | -27,41 | -27,41 | -27,41 | -27,41 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 442, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -99.476,92 | -110.800,00 | -113.600,00 | -113.600,00 | -113.600,00 | -113.600,00 |
+| Klassenzahl | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 251 | 270 | 260 | 260 | 260 | 260 |
+| Bruttogrundfläche | qm | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 |
+| Kosten f. UM | € |  | -7.400,00 | -7.900,00 | -7.900,00 | 7.900,00 | -7.900,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 442, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -456,18 | -410,37 | -436,92 | -436,92 | -436,92 | -436,92 |
+| Bewirtschaftungskosten je qm | € | -29,79 | -28,83 | -29,56 | -29,56 | -29,56 | -29,56 |
+| Durchschnittl. Klassenstärke | Anzahl | 20,92 | 22,50 | 21,67 | 21,67 | 21,67 | 21,67 |
+| Kosten Unterrichtsmittel je Schüler | € | -15,14 | -27,41 | -30,38 | -30,38 | -30,38 | -30,38 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 434, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -101.509,27 | -113.600,00 | -111.500,00 | -111.500,00 | -111.500,00 | -111.500,00 |
+| Klassenzahl | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 270 | 260 | 260 | 260 | 260 | 260 |
+| Bruttogrundfläche | qm | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 | 3.843,00 |
+| Kosten f. UM | € | -1.772,85 | -8.300,00 | -8.000,00 | -8.000,00 | -8.000,00 | -8.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 434, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -410,37 | -436,92 | -428,85 | -428,85 | -428,85 | -428,85 |
+| Bewirtschaftungskosten je qm | € | -28,83 | -29,56 | -29,01 | -29,01 | -29,01 | -29,01 |
+| Durchschnittl. Klassenstärke | Anzahl | 22,50 | 21,67 | 21,67 | 21,67 | 21,67 | 21,67 |
+| Kosten Unterrichtsmittel je Schüler | € | -27,41 | -30,38 | -30,77 | -30,77 | -30,77 | -30,77 |
+
 #### Sonstiges
 
 - **2026** – Zielgruppe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 442, Produkt)_
@@ -9595,7 +11385,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 22111 Schule am Südpark Förderschule (L)
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -9625,7 +11415,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > verschiedene Arbeitsgruppen und Förderangebote
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
 
   > In der Förderschule werden Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf aller Schuljahrgänge unterrichtet.
   > Es ist das Ziel, auf der Grundlage einer rehabilitationspädagogischen Einflussnahme eine individuelle, entwicklungswirksame,
@@ -9685,7 +11475,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler der Schuljahrgänge 3 bis 9, mit Förderschwerpunkt Lernen
   > Schüler der Schuljahrgänge 1 bis 7, mit Förderschwerpunkt sozial emotionale Entwicklung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
 
   > In der Förderschule werden Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf aller Schuljahrgänge unterrichtet.
   > Es ist das Ziel, auf der Grundlage einer rehabilitationspädagogischen Einflussnahme eine individuelle, entwicklungswirksame,
@@ -9714,7 +11504,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Folgende über den Pflichtunterricht hinaus gehende Schulangebote können genutzt werden:
   > verschiedene Arbeitsgruppen und Förderangebote: z.B.: Schach, Töpfern, Schülercafe, Trommeln, Umwelt AG
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
 
   > Schüler der Schuljahrgänge 3 bis 9, mit Förderschwerpunkt Lernen
   > Schüler der Schuljahrgänge 1 bis 9, mit Förderschwerpunkt sozial emotionale Entwicklung
@@ -9790,7 +11580,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -9798,7 +11588,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -9816,7 +11606,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -9824,7 +11614,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -9850,7 +11640,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 70 213 208 208 208
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
 
@@ -9858,7 +11648,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
 
@@ -9872,19 +11662,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 412, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -1.719,73 -786,85 -934,13 -934,13 -934,13 -934,13
-  > Schüler
-  > Bewirtschaftungskosten je qm€ -21,79 -25,85 -29,67 -29,67 -29,67 -29,67
-  > Durchschnittl. Klassenstärke Anzahl 7,00 10,65 9,90 9,90 9,90 9,90
-  > Kosten Unterrichtsmittel je
-  > € -216,65 -88,26 -92,31 -92,31 -92,31 -92,31
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -9893,7 +11671,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 213 218 241 241 241
   > 241
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -9906,26 +11684,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -69,67 -88,07 -93,78 -93,78 -93,78 -93,78
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 417, Produkt)_
-
-  > Grundzahlen                    Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                            2021
-  > Bewirtschaftungskosten         €         -210.870,18   -207.600,00    -274.600,00    -274.600,00    -274.600,00    -274.600,00
-  > Klassenzahl                    Anzahl            22            24             24             24             24             24
-  > Schülerzahl                    Anzahl           248           270            270            270            270            270
-  > Bruttogrundfläche              qm          7.574,65       7.574,65      7.574,65       7.474,65       7.574,65       7.574,65
-  > Kosten f. UM                   €          -11.031,74    -21.000,00     -21.200,00     -21.200,00     -21.200,00     -21.200,00
-  >                                          Ergebnis
-  > Kennzahlen                     Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                            2021
-  > Bewirtschaftungskosten je      €             -850,28      -768,89       -1.017,04      -1.017,04      -1.017,04      -1.017,04
-  > Schüler
-  > Bewirtschaftungskosten je      €              -27,84       -27,41         -36,25          -36,25        -36,25         -36,25
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl            11,27        11,25          11,25          11,25          11,25          11,25
-  > Kosten Unterrichtsmittel je    €              -44,48       -77,78         -78,52          -78,52        -78,52         -78,52
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 412, Produkt)_
@@ -9933,7 +11691,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 2,325 VbE
   > stellvertretende Schulleiterin Frau Schüßler
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
 
   > Amtsleiterin Frau Hellwig 2,325 VbE
   > stellvertretende Schulleiterin Frau Schüßler
@@ -9942,12 +11700,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,946 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiterin Frau Schüßler
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
 
   > 1,846 VbE
 
@@ -9960,6 +11718,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,846 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 445, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,846 VbE
+  > Schulleiterin Frau Schüßler
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 437, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -9969,6 +11733,117 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,846 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 412, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.719,73 | -786,85 | -934,13 | -934,13 | -934,13 | -934,13 |
+| Bewirtschaftungskosten je | qm€ | -21,79 | -25,85 | -29,67 | -29,67 | -29,67 | -29,67 |
+| Durchschnittl. Klassenstärke | Anzahl | 7,00 | 10,65 | 9,90 | 9,90 | 9,90 | 9,90 |
+| Kosten Unterrichtsmittel je Schüler | € | -216,65 | -88,26 | -92,31 | -92,31 | -92,31 | -92,31 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | 136.831,10 | -194.300,00 | -206.800,00 | -206.800,00 | -206.800,00 | -206.800,00 |
+| Klassenzahl | Anzahl | 20 | 20 | 22 | 22 | 22 | 22 |
+| Schülerzahl | Anzahl | 213 | 218 | 241 | 241 | 241 |  |
+|  |  | 241 |  |  |  |  |  |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -642,40 | -891,28 | -858,09 | -858,09 | -858,09 | -858,09 |
+| Bewirtschaftungskosten je qm | € | -24,77 | -29,67 | -27,30 | -27,30 | -27,30 | -27,30 |
+| Durchschnittl. Klassenstärke | Anzahl | 10,65 | 10,90 | 10,95 | 10,95 | 10,95 | 10,95 |
+| Kosten Unterrichtsmittel je Schüler | € | -69,67 | -88,07 | -93,78 | -93,78 | -93,78 | -93,78 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 417, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -210.870,18 | -207.600,00 | -274.600,00 | -274.600,00 | -274.600,00 |  |
+| Klassenzahl | Anzahl | 22 | 24 | 24 | 24 | 24 |  |
+| Schülerzahl | Anzahl | 248 | 270 | 270 | 270 | 270 |  |
+| Bruttogrundfläche | qm | 7.574,65 | 7.574,65 | 7.574,65 | 7.474,65 | 7.574,65 |  |
+| Kosten f. UM | € | -11.031,74 | -21.000,00 | -21.200,00 | -21.200,00 | -21.200,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je Schüler | € | -850,28 | -768,89 | -1.017,04 | -1.017,04 | -1.017,04 |  |
+| Bewirtschaftungskosten je qm | € | -27,84 | -27,41 | -36,25 | -36,25 | -36,25 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 11,27 | 11,25 | 11,25 | 11,25 | 11,25 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -44,48 | -77,78 | -78,52 | -78,52 | -78,52 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -237.707,37 | -324.300,00 | -296.300,00 | -296.300,00 | -296.300,00 | -296.300,00 |
+| Klassenzahl | Anzahl | 25 | 28 | 25 | 25 | 25 | 25 |
+| Schülerzahl | Anzahl | 271 | 269 | 248 | 248 | 248 | 248 |
+| Bruttogrundfläche | qm | 7.574,65 | 7.574,65 | 7.574,65 | 7.474,65 | 7.574,65 | 7.574,65 |
+| Kosten f. UM | € | -16.626,58 | -21.000,00 | -21.000,00 | -21.000,00 | -21.000,00 | -21.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 441, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -834,11 | -1.205,58 | -1.194,76 | -1.194,76 | -1.194,76 | -1.194,76 |
+| Bewirtschaftungskosten je qm | € | -29,84 | -42,81 | -39,12 | -39,12 | -39,12 | -39,12 |
+| Durchschnittl. Klassenstärke | Anzahl | 10,84 | 9,61 | 9,92 | 9,92 | 9,92 | 9,92 |
+| Kosten Unterrichtsmittel je Schüler | € | -54,66 | -78,07 | -84,68 | -84,68 | -84,68 | -84,68 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 445, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -281.665,32 | -296.300,00 | -311.200,00 | -311.200,00 | -311.200,00 | -311.200,00 |
+| Klassenzahl | Anzahl | 25 | 28 | 25 | 25 | 25 | 25 |
+| Schülerzahl | Anzahl | 269 | 248 | 237 | 237 | 237 | 237 |
+| Bruttogrundfläche | qm | 7.574,65 | 7.574,65 | 7.574,65 | 7.474,65 | 7.574,65 | 7.574,65 |
+| Kosten f. UM | € | -17.133,54 | -21.000,00 | -21.000,00 | -21.000,00 | -21.000,00 | -21.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 445, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -834,11 | -1.205,58 | -1.397,24 | -1.397,24 | -1.397,24 | -1.397,24 |
+| Bewirtschaftungskosten je qm | € | -29,84 | -42,81 | -41,08 | -41,08 | -41,08 | -41,08 |
+| Durchschnittl. Klassenstärke | Anzahl | 10,84 | 9,61 | 9,48 | 9,48 | 9,48 | 9,48 |
+| Kosten Unterrichtsmittel je Schüler | € | -54,66 | -78,07 | -88,61 | -88,61 | -88,61 | -88,61 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 437, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -298.469,41 | -311.200,00 | -322.400,00 | -322.400,00 | -322.400,00 | -322.400,00 |
+| Klassenzahl | Anzahl | 25 | 25 | 25 | 25 | 25 | 25 |
+| Schülerzahl | Anzahl | 248 | 237 | 251 | 251 | 251 | 251 |
+| Bruttogrundfläche | qm | 7.574,65 | 7.574,65 | 7.574,65 | 7.474,65 | 7.574,65 | 7.574,65 |
+| Kosten f. UM | € | -18.079,58 | -21.000,00 | -23.000,00 | -23.000,00 | -23.000,00 | -23.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 437, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.205,58 | -1.397,24 | -1.284,46 | -1.284,46 | -1.284,46 | -1.284,46 |
+| Bewirtschaftungskosten je qm | € | -42,81 | -41,08 | -42,56 | -42,56 | -42,56 | -42,56 |
+| Durchschnittl. Klassenstärke | Anzahl | 9,61 | 9,48 | 10,04 | 10,04 | 10,04 | 10,04 |
+| Kosten Unterrichtsmittel je Schüler | € | -78,07 | -88,61 | -91,63 | -91,63 | -91,63 | -91,63 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 412, Produkt)_
@@ -9976,7 +11851,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler der Schuljahrgänge 3 bis 9, mit Förderschwerpunkt Lernen
   > Schüler der Schuljahrgänge 1 bis 4, mit Förderschwerpunkt sozial emotionale Entwicklung
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 322, Produkt)_
 
   > Schüler der Schuljahrgänge 3 bis 9, mit Förderschwerpunkt Lernen
   > Schüler der Schuljahrgänge 1 bis 6, mit Förderschwerpunkt sozial emotionale Entwicklung
@@ -9993,7 +11868,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 22114 Anne-Frank-Schule - geschlossen 08/2022
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
 
 #### Beschreibung
 
@@ -10022,7 +11897,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 ·
   > -frühe Berufsorientierung
   > -versch. AG und Projekte
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
 
   > In der Förderschule werden Schülerinnen und Schüler mit unterschiedlichen sonderpädagogischen Förderbedarfen aller
   > Schuljahrgänge unterrichtet. Es ist das Ziel, auf der Grundlage einer rehabilitationspädagogischen Einflussnahme eine individuelle,
@@ -10068,7 +11943,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -10082,7 +11957,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -10102,26 +11977,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 ·
   > Schülerzahl Anzahl 51 53 50 50 50 50
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 415, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -1.871,04 -2.043,40 -1.824,00 -1.824,00 -1.824,00 -1.824,00
-  > Schüler
-  > Bewirtschaftungskosten je
-  > € -22,52 -25,56 -21,53 -21,53 -21,53 -21,53
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl 8,50 8,83 8,33 8,33 8,33 8,33
-  > Kosten Unterrichtsmittel je € -89,22 -200,00 -84,00 -84,00 -84,00 -84,00
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -10129,7 +11991,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 ·
   > Klassenzahl Anzahl666666
   > Schülerzahl Anzahl 53 57 53 53 53 53
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -10142,25 +12004,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 ·
   > Schüler
   > € -166,07 -73,68 -83,02 -83,02 -83,02 -83,02
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 420, Produkt)_
-
-  > Grundzahlen                       Einheit                  Plan 2022       Plan 2023       Plan 2024       Plan 2025       Plan 2026
-  >                                               2021
-  > Bewirtschaftungskosten            €          -80.513,36      -83.800,00     -34.800,00       -34.800,00      -34.800,00      -34.800,00
-  > Klassenzahl                       Anzahl               6               6               0               0               0               0
-  > Schülerzahl                       Anzahl            57              63                 0               0               0               0
-  > Bruttogrundfläche                 qm          4.236,52        4.236,52         566,80           566,80          566,80          566,80
-  > Kosten f. UM                      €           -6.180,20       -8.100,00          -0,00            -0,00           -0,00           -0,00
-  >                                             Ergebnis
-  > Kennzahlen                        Einheit                  Plan 2022       Plan 2023       Plan 2024       Plan 2025       Plan 2026
-  >                                               2021
-  > Bewirtschaftungskosten je         €           -1.412,52       -1.330,16          -0,00            -0,00           -0,00           -0,00
-  > Schüler
-  > Bewirtschaftungskosten je qm      €              -19,00         -19,78         -61,40            -61,40         -61,40          -61,40
-  > Durchschnittl. Klassenstärke      Anzahl           9,50          10,50           0,00              0,00           0,00            0,00
-  > Kosten Unterrichtsmittel je       €             -108,42        -128,57           -0,00            -0,00           -0,00           -0,00
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 415, Produkt)_
@@ -10168,7 +12011,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 ·
   > Amtsleiterin Frau Hellwig 1,725 VbE
   > Schulleiter Herr Neidel
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,725 VbE
   > Schulleiter Herr Neidel
@@ -10177,13 +12020,59 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 ·
 
   > 0,400 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 415, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.871,04 | -2.043,40 | -1.824,00 | -1.824,00 | -1.824,00 | -1.824,00 |
+| Bewirtschaftungskosten je qm | € | -22,52 | -25,56 | -21,53 | -21,53 | -21,53 | -21,53 |
+| Durchschnittl. Klassenstärke | Anzahl | 8,50 | 8,83 | 8,33 | 8,33 | 8,33 | 8,33 |
+| Kosten Unterrichtsmittel je Schüler | € | -89,22 | -200,00 | -84,00 | -84,00 | -84,00 | -84,00 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -81.215,51 | -91.200,00 | -85.600,00 | -85.600,00 | -85.600,00 | -85.600,00 |
+| Klassenzahl Anzahl666666 Schülerzahl | Anzahl | 53 | 57 | 53 | 53 | 53 | 53 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.532,37 | -1.600,00 | -1.615,09 | -1.615,09 | -1.615,09 | -1.615,09 |
+| Bewirtschaftungskosten je qm | € | -19,17 | -21,53 | -20,21 | -20,21 | -20,21 | -20,21 |
+| Durchschnittl. Klassenstärke | Anzahl | 8,83 | 9,50 | 8,83 | 8,83 | 8,83 | 8,83 |
+| Kosten Unterrichtsmittel je Schüler | € | -166,07 | -73,68 | -83,02 | -83,02 | -83,02 | -83,02 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 420, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -80.513,36 | -83.800,00 | -34.800,00 | -34.800,00 | -34.800,00 |  |
+| Klassenzahl | Anzahl | 6 | 6 | 0 | 0 | 0 |  |
+| Schülerzahl | Anzahl | 57 | 63 | 0 | 0 | 0 |  |
+| Bruttogrundfläche | qm | 4.236,52 | 4.236,52 | 566,80 | 566,80 | 566,80 |  |
+| Kosten f. UM | € | -6.180,20 | -8.100,00 | -0,00 | -0,00 | -0,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je Schüler | € | -1.412,52 | -1.330,16 | -0,00 | -0,00 | -0,00 |  |
+| Bewirtschaftungskosten je qm | € | -19,00 | -19,78 | -61,40 | -61,40 | -61,40 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 9,50 | 10,50 | 0,00 | 0,00 | 0,00 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -108,42 | -128,57 | -0,00 | -0,00 | -0,00 |  |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 415, Produkt)_
 
   > Schüler der Schuljahrgänge 3 bis 9 im Bereich LB, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 325, Produkt)_
 
   > Schüler der Schuljahrgänge 3 bis 9 im Bereich LB, Erziehungsberechtigte
 
@@ -10193,7 +12082,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 0 ·
 
 ### Produkt 22116 Förderschule "Heinrich Kielhorn" Großkayna
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -10226,7 +12115,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Für eine Komplettsanierung des Schulgebäudes in Merseburg erfolgt eine zeitlich begrenzte Nutzung der ehemaligen Förderschule
   > in Mücheln.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
 
   > In der Förderschule werden Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf der Schuljahrgänge 1-12
   > unterrichtet. Es ist das Ziel, auf der Grundlage einer rehabilitationspädagogischen Einflussnahme eine individuelle,
@@ -10286,7 +12175,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Unter-, Mittel-, Ober-, und Berufsschulstufe, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
 
   > In der Förderschule werden Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf der Schuljahrgänge 1-12
   > unterrichtet. Es ist das Ziel, auf der Grundlage einer rehabilitationspädagogischen Einflussnahme eine individuelle,
@@ -10312,7 +12201,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Innerhalb des Pflichtunterrichtes werden folgende Angebote bereitgestellt:
   > Tanzgruppe, Chor, Kochen, Fußball, Tonarbeiten, Schwimmen, Computerkurse, Kurssystem Deutsch und Mathematik
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
 
   > Schüler der Unter-, Mittel-, und Berufsschulstufe, Erziehungsberechtigte
 
@@ -10378,7 +12267,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -10386,7 +12275,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -10404,7 +12293,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -10412,7 +12301,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -10438,7 +12327,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 98 167 191 191 191 191
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Betreuung.
@@ -10498,7 +12387,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   >
   > 100
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Betreuung.
@@ -10515,21 +12404,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 418, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -1.773,06 -1.342,51 -918,85 -918,85 -918,85 -918,85
-  > Schüler
-  > Bewirtschaftungskosten je
-  > € -35,40 -50,64 -39,64 -39,64 -39,64 -39,64
-  > qm
-  > Durchschnittl. Klassenstärke
-  > Anzahl 7,00 6,68 6,37 6,37 6,37 6,37
-  > Kosten Unterrichtsmittel je
-  > Schüler € -194,58 -200,39 -181,68 -181,68 -181,68 -181,68
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -10537,7 +12412,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 25 25 28 28 28 28
   > Schülerzahl Anzahl 167 178 195 195 195 195
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -10550,27 +12425,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -178,92 -194,94 -191,79 -191,79 -191,79 -191,79
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 423, Produkt)_
-
-  > Grundzahlen                    Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025     Plan 2026
-  >                                            2021
-  > Bewirtschaftungskosten         €         -160.671,25 -169.200,00       -74.700,00     -74.700,00    -74.700,00     -74.700,00
-  > Klassenzahl                    Anzahl            29            29             14             14            14             14
-  > Schülerzahl                    Anzahl           196           205            100            100           100            100
-  > Bruttogrundfläche              qm          4.863,49       4.863,49      2.858,00       2.858,00       2.858,00      2.858,00
-  > Kosten f. UM                   €          -10.858,36    -28.700,00     -20.700,00     -20.700,00    -20.700,00     -20.700,00
-  >                                          Ergebnis
-  > Kennzahlen                     Einheit                 Plan 2022     Plan 2023      Plan 2024      Plan 2025     Plan 2026
-  >                                            2021
-  > Bewirtschaftungskosten je      €             -819,75      -825,37        -747,00         -747,00       -747,00       -747,00
-  > Schüler
-  > Bewirtschaftungskosten je      €              -33,04       -34,79         -26,14          -26,14        -26,14        -26,14
-  > qm
-  > Durchschnittl.                 Anzahl           6,76         7,07           7,14            7,14         7,14           7,14
-  > Klassenstärke
-  > Kosten Unterrichtsmittel je    €              -55,40      -140,00        -207,00         -207,00       -207,00       -207,00
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 418, Produkt)_
@@ -10578,7 +12432,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 2,250 VbE
   > Schulleiter Herr Schirmer davon: 0,750 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
 
   > Amtsleiterin Frau Hellwig 2,250 VbE
   > Schulleiter Herr Schirmer davon: 2,000 VbE ATZ-Arbeitsphase
@@ -10588,12 +12442,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 1,769 VbE
   > davon: 1,000 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Schirmer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
 
   > 2,872 VbE
 
@@ -10606,6 +12460,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,872 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 448, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,872 VbE
+  > Schulleiter Herr Schirmer
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 440, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -10615,13 +12475,123 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,072 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 418, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.773,06 | -1.342,51 | -918,85 | -918,85 | -918,85 | -918,85 |
+| Bewirtschaftungskosten je qm | € | -35,40 | -50,64 | -39,64 | -39,64 | -39,64 | -39,64 |
+| Durchschnittl. Klassenstärke | Anzahl | 7,00 | 6,68 | 6,37 | 6,37 | 6,37 | 6,37 |
+| Kosten Unterrichtsmittel je Schüler | € | -194,58 | -200,39 | -181,68 | -181,68 | -181,68 | -181,68 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -199.264,91 | -175.500,00 | -167.200,00 | -167.200,00 | -167.200,00 | -167.200,00 |
+| Klassenzahl | Anzahl | 25 | 25 | 28 | 28 | 28 | 28 |
+| Schülerzahl | Anzahl | 167 | 178 | 195 | 195 | 195 | 195 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.193,20 | -985,96 | -857,44 | -857,44 | -857,44 | -857,44 |
+| Bewirtschaftungskosten je qm | € | -47,04 | -39,64 | -34,38 | -34,38 | -34,38 | -34,38 |
+| Durchschnittl. Klassenstärke | Anzahl | 6,68 | 7,12 | 6,96 | 6,96 | 6,96 | 6,96 |
+| Kosten Unterrichtsmittel je Schüler | € | -178,92 | -194,94 | -191,79 | -191,79 | -191,79 | -191,79 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 423, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -160.671,25 | -169.200,00 | -74.700,00 | -74.700,00 | -74.700,00 |  |
+| Klassenzahl | Anzahl | 29 | 29 | 14 | 14 | 14 |  |
+| Schülerzahl | Anzahl | 196 | 205 | 100 | 100 | 100 |  |
+| Bruttogrundfläche | qm | 4.863,49 | 4.863,49 | 2.858,00 | 2.858,00 | 2.858,00 |  |
+| Kosten f. UM | € | -10.858,36 | -28.700,00 | -20.700,00 | -20.700,00 | -20.700,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je Schüler | € | -819,75 | -825,37 | -747,00 | -747,00 | -747,00 |  |
+| Bewirtschaftungskosten je qm | € | -33,04 | -34,79 | -26,14 | -26,14 | -26,14 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 6,76 | 7,07 | 7,14 | 7,14 | 7,14 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -55,40 | -140,00 | -207,00 | -207,00 | -207,00 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -64.388,69 | -86.600,00 | -85.100,00 | -85.100,00 | -85.100,00 | -85.100,00 |
+| Klassenzahl | Anzahl | 21 | 14 | 13 | 13 | 13 | 13 |
+| Schülerzahl | Anzahl | 196 | 91 | 93 | 93 | 93 | 93 |
+| Bruttogrundfläche | qm | 5.299,41 | 2.858,00 | 2.858,00 | 2.858,00 | 2.858,00 | 2.858,00 |
+| Kosten f. UM | € | -14.251,07 | -21.400,00 | -15.900,00 | -15.900,00 | -15.900,00 | -15.900,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 444, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -927,60 | -951,65 | -915,05 | -915,05 | -915,05 | -915,05 |
+| Bewirtschaftungskosten je qm | € | -35,97 | -30,30 | -29,78 | -29,78 | -29,78 | -29,78 |
+| Durchschnittl. Klassenstärke | Anzahl | 9,33 | 6,50 | 7,15 | 7,15 | 7,15 | 7,15 |
+| Kosten Unterrichtsmittel je Schüler | € | -119,15 | -235,16 | -170,97 | -170,97 | -170,97 | -107,97 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 448, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -74.965,31 | -85.100,00 | -87.300,00 | -87.300,00 | -87.300,00 | -87.300,00 |
+| Klassenzahl | Anzahl | 21 | 13 | 13 | 13 | 13 | 13 |
+| Schülerzahl | Anzahl | 91 | 93 | 105 | 105 | 105 | 105 |
+| Bruttogrundfläche | qm | 5.299,41 | 2.858,00 | 2.858,00 | 2.858,00 | 2.858,00 | 2.858,00 |
+| Kosten f. UM | € | -16.657,74 | -15.900,00 | -20.000,00 | -20.000,00 | -20.000,00 | -20.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 448, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2029 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -951,65 | -915,05 | -831,43 | -831,43 | -831,43 |  |
+| Bewirtschaftungskosten je qm | € | -30,30 | -29,78 | -30,55 | -30,55 | -30,55 | -30,55 |
+| Durchschnittl. Klassenstärke | Anzahl | 6,50 | 7,15 | 8,08 | 8,08 | 8,08 | 8,08 |
+| Kosten Unterrichtsmittel je Schüler | € | -235,16 | -170,97 | -190,48 | -190,48 | -190,48 | -190,48 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 440, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -82.139,94 | -87.300,00 | -89.900,00 | -89.900,00 | -89.900,00 | -89.900,00 |
+| Klassenzahl | Anzahl | 13 | 13 | 15 | 15 | 15 | 15 |
+| Schülerzahl | Anzahl | 93 | 105 | 105 | 105 | 105 | 105 |
+| Bruttogrundfläche | qm | 2.858,00 | 2.858,00 | 2.858,00 | 2.858,00 | 2.858,00 | 2.858,00 |
+| Kosten f. UM | € | -15.683,40 | -20.000,00 | -22.000,00 | -22.000,00 | -22.000,00 | -22.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 440, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -915,05 | -831,43 | -856,19 | -856,19 | -856,19 | -856,19 |
+| Bewirtschaftungskosten je qm | € | -29,78 | -30,55 | -31,46 | -31,46 | -31,46 | -31,46 |
+| Durchschnittl. Klassenstärke | Anzahl | 7,15 | 8,08 | 7,00 | 7,00 | 7,00 | 7,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -170,97 | -190,48 | -209,52 | -209,52 | -209,52 | -209,52 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 418, Produkt)_
 
   > Schüler der Unter-, Mittel-, Ober-, und Berufsschulstufe, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 328, Produkt)_
 
   > Schüler der Unter-, Mittel-, Ober-, und Berufsschulstufe, Erziehungsberechtigte
 
@@ -10636,7 +12606,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 22117 Regenbogenschule Landsberg
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -10700,7 +12670,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Zukunftstag, Fußballturnier, Orientierungslauf (in Zusammenarbeit mit GS bzw. SekS), Abschlussball, Winterolympiade (je nach
   > Wetterlage); Besuch der "Chance 2019" (Berufsbildungsmesse), Brandschutzerziehungstag
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 331, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 331, Produkt)_
 
   > In der Förderschule werden Schüler mit dem Förderschwerpunkt Geistige Entwicklung vom 1. bis 12. Schulbesuchsjahr
   > unterrichtet. In der FÖS GB werden keine Schulabschlüsse, die eine Berufsausbildung ermöglichen, erworben.
@@ -10823,7 +12793,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Unter-, Mittel-, Ober-, und Berufsschulstufe, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
 
   > In der Förderschule werden Schüler mit dem Förderschwerpunkt Geistige Entwicklung vom 1. bis 12. Schulbesuchsjahr unterrichtet.
   > In der FÖS GB werden keine Schulabschlüsse, die eine Berufsausbildung ermöglichen, erworben.
@@ -10881,7 +12851,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Orientierungslauf (in Zusammenarbeit mit GS bzw. SekS und/ oder Gymnasium), Abschlussball, Winterolympiade (je nach
   > Wetterlage); Besuch der "Chance " (Berufsbildungsmesse), Brandschutzerziehungstag
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 448, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 448, Produkt)_
 
   > Schüler der Unter-, Mittel-, und Berufsschulstufe, Erziehungsberechtigte
 
@@ -11011,7 +12981,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 331, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 331, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -11019,7 +12989,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien;
   > Unterrichtsorganisationserlass
@@ -11040,7 +13010,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 331, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 331, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -11048,7 +13018,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -11074,7 +13044,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 60 56 61 61 61 61
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Betreuung.
@@ -11084,7 +13054,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Betreuung.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 448, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 448, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Betreuung.
@@ -11101,21 +13071,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 422, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten
-  > € -1.899,83 -2.176,79 -2.078,69 -2.078,69 -2.078,69 -2.078,69
-  > je Schüler
-  > Bewirtschaftungskosten
-  > € -43,19 -46,19 -48,05 -48,05 -48,05 -48,05
-  > je qm
-  > Anzahl 7,50 4,67 7,63 7,63 7,63 7,63
-  > Durchschnittl. Klassenstärke
-  > Kosten Unterrichtsmittel € -91,70 -71,43 -103,28 -103,28 -103,28 -103,28
-  > je Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -11123,7 +13079,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 129 10 10 10 10
   > Schülerzahl Anzahl 56 62 74 74 74 74
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -11138,26 +13094,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > je Schüler
   > € -108,96 -101,61 -90,54 -90,54 -90,54 -90,54
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 427, Produkt)_
-
-  > Grundzahlen                    Einheit                  Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten         €           -108004,91    -107.100,00    -190.200,00    -190.200,00    -190.200,00    -190.200,00
-  > Klassenzahl                    Anzahl             10             10             11             11             11              11
-  > Schülerzahl                    Anzahl             67             71             77             77             77              77
-  > Bruttogrundfläche              qm            2.639,00      2.639,00       2.639,00       2.639,00       2.639,00        2.639,00
-  > Kosten f. UM                   €            -4.380,81      -2.700,00      -5.300,00      -5.300,00      -5.300,00      -5.300,00
-  >                                           Ergebnis
-  > Kennzahlen                      Einheit                 Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Bewirtschaftungskosten je       €           -1.612,01     -1.508,45       -2.470,13      -2.470,13     -2.470,13       -2.470,13
-  > Schüler
-  > Bewirtschaftungskosten je       €              -40,93        -40,58          -72,07         -72,07        -72,07         -72,07
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl              6,70          7,10           7,00            7,00          7,00           7,00
-  > Kosten Unterrichtsmittel je     €              -63,39        -38,03          -68,83         -68,83        -68,83         -68,83
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 421, Produkt)_
@@ -11165,7 +13101,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,100 VbE
   > stellv. SL K. Kayser davon: 0,500 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 331, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 331, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,100 VbE
   > stellv. SL Frau K. Kayser davon: 0,500 VbE ATZ-Arbeitsphase
@@ -11175,12 +13111,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 1,100 VbE
   > davon: 0,500 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Koch
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 447, Produkt)_
 
   > 1,100 VbE
 
@@ -11193,6 +13129,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,100 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 451, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,100 VbE
+  > Schulleiter Herr Koch
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 443, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -11202,13 +13144,127 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,100 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 422, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.899,83 | -2.176,79 | -2.078,69 | -2.078,69 | -2.078,69 | -2.078,69 |
+| Bewirtschaftungskosten je qm | € | -43,19 | -46,19 | -48,05 | -48,05 | -48,05 | -48,05 |
+| Durchschnittl. Klassenstärke | Anzahl | 7,50 | 4,67 | 7,63 | 7,63 | 7,63 | 7,63 |
+| Kosten Unterrichtsmittel je Schüler | € | -91,70 | -71,43 | -103,28 | -103,28 | -103,28 | -103,28 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -115.551,59 | -126.800,00 | -108.900,00 | -108.900,00 | -108.900,00 | -108.900,00 |
+| Klassenzahl | Anzahl | 129 | 10 | 10 | 10 | 10 |  |
+| Schülerzahl | Anzahl | 56 | 62 | 74 | 74 | 74 | 74 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -2.063,42 | -2..045,16 | -1.471,62 | -1.471,62 | -1.471,62 | -1.471,62 |
+| Bewirtschaftungskosten je qm | € | -42,91 | -48,05 | -41,27 | -41,27 | -41,27 | -41,27 |
+| Durchschnittl. Klassenstärke | Anzahl | 4,67 | 6,89 | 7,40 | 7,40 | 7,40 | 7,40 |
+| Kosten Unterrichtsmittel je Schüler | € | -108,96 | -101,61 | -90,54 | -90,54 | -90,54 | -90,54 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 427, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -108004,91 | -107.100,00 | -190.200,00 | -190.200,00 | -190.200,00 | -190.200,00 |
+| Klassenzahl | Anzahl | 10 | 10 | 11 | 11 | 11 | 11 |
+| Schülerzahl | Anzahl | 67 | 71 | 77 | 77 | 77 | 77 |
+| Bruttogrundfläche | qm | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 |
+| Kosten f. UM | € | -4.380,81 | -2.700,00 | -5.300,00 | -5.300,00 | -5.300,00 | -5.300,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.612,01 | -1.508,45 | -2.470,13 | -2.470,13 | -2.470,13 | -2.470,13 |
+| Bewirtschaftungskosten je qm | € | -40,93 | -40,58 | -72,07 | -72,07 | -72,07 | -72,07 |
+| Durchschnittl. Klassenstärke | Anzahl | 6,70 | 7,10 | 7,00 | 7,00 | 7,00 | 7,00 |
+| Kosten Unterrichtsmittel je Schüler | € | -63,39 | -38,03 | -68,83 | -68,83 | -68,83 | -68,83 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 448, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -121.399,78 | -189.500,00 | -176.200,00 | -176.200,00 | -176.200,00 | -176.200,00 |
+| Klassenzahl | Anzahl | 10 | 11 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 77 | 78 | 85 | 85 | 85 | 85 |
+| Bruttogrundfläche | qm | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 |
+| Kosten f. UM | € | -4.255,88 | -6.500,00 | -9.600,00 | -9.600,00 | -9.600,00 | -9.600,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 448, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.465,92 | -2.429,49 | -2.072,94 | -2.072,94 | -2.072,94 | -2.072,94 |
+| Bewirtschaftungskosten je qm | € | -42,77 | -71,81 | -66,77 | -66,77 | -66,77 | -66,77 |
+| Durchschnittl. Klassenstärke | Anzahl | 7,70 | 7,09 | 7,08 | 7,08 | 7,08 | 7,08 |
+| Kosten Unterrichtsmittel je Schüler | € | -58,97 | -83,33 | -112,94 | -112,94 | -112,94 | -112,94 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 452, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -144.027,65 | -176.200,00 | -171.500,00 | -171.500,00 | -171.500,00 | -171.500,00 |
+| Klassenzahl | Anzahl | 11 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 78 | 85 | 78 | 78 | 78 | 78 |
+| Bruttogrundfläche | qm | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 |
+| Kosten f. UM | € | -4951,74 | -9.600,00 | -9.000,00 | -9.000,00 | -9.000,00 |  |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 452, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -2.429,49 | -2.072,94 | -2.198,72 | -2.198,72 | -2.198,72 | -2.198,72 |
+| Bewirtschaftungskosten je qm | € | -71,81 | -66,77 | -64,99 | -64,99 | -64,99 | -64,99 |
+| Durchschnittl. Klassenstärke | Anzahl | 7,09 | 7,08 | 6,50 | 6,50 | 6,50 | 6,50 |
+| Kosten Unterrichtsmittel je Schüler | € | -83,33 | -112,94 | -115,38 | -115,38 | -115,38 | -115,38 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 444, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -152.040,38 | -171.500,00 | -151.700,00 | -151.700,00 | -151.700,00 | -151.700,00 |
+| Klassenzahl | Anzahl | 12 | 12 | 12 | 12 | 12 | 12 |
+| Schülerzahl | Anzahl | 85 | 80 | 80 | 80 | 80 | 80 |
+| Bruttogrundfläche | qm | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 | 2.639,00 |
+| Kosten f. UM | € | -3.682,45 | -9.000,00 | -9.000,00 | -9.000,00 | -9.000,00 |  |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 444, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -2.072,94 | -2.198,72 | -1.896,25 | -1.896,25 | -1.896,25 | -1.896,25 |
+| Bewirtschaftungskosten je qm | € | -66,77 | -64,99 | -57,48 | -57,48 | -57,48 | -57,48 |
+| Durchschnittl. Klassenstärke | Anzahl | 7,08 | 6,50 | 6,67 | 6,67 | 6,67 | 6,67 |
+| Kosten Unterrichtsmittel je Schüler | € | -112,94 | -115,38 | -112,50 | -112,50 | -112,50 | -112,50 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 421, Produkt)_
 
   > Schüler der Unter-, Mittel-, Ober-, und Berufsschulstufe, Erziehungsberechtigte
 
-- **2021** – Fortsetzung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
+- **2021** – Fortsetzung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 332, Produkt)_
 
   > Schüler der Unter-, Mittel-, Ober-, und Berufsschulstufe, Erziehungsberechtigte
 
@@ -11223,7 +13279,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 22118 GB Schule Merseburg/ Mücheln
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -11256,7 +13312,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schüler der Unter-, Mittel-, Ober-, und Berufsschulstufe, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
 
   > In der Förderschule werden Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf der Schuljahrgänge 1-12
   > unterrichtet. Es ist das Ziel, auf der Grundlage einer rehabilitationspädagogischen Einflussnahme eine individuelle,
@@ -11276,7 +13332,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Für eine Komplettsanierung des Schulgebäudes in Merseburg erfolgt eine zeitlich begrezte Nutzung der ehemaligen Förderschule
   > in Mücheln und in 2x Containeranlagen
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
 
   > Schüler*innen der Unrer-, Mittel-, und Berufsschulstufe, Erziehungsberechtigte
 
@@ -11330,7 +13386,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -11348,7 +13404,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -11367,7 +13423,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Betreuung.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Betreuung.
@@ -11382,37 +13438,18 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Förderschulangebotes.
   > Sicherstellung und Weiterentwicklung einer bedarfsgerechten Betreuung.
 
-#### Kennzahlen
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 430, Produkt)_
-
-  > Grundzahlen                    Einheit   Ergebnis 2021 Plan 2022       Plan 2023     Plan 2024      Plan 2025      Plan 2026
-  > Bewirtschaftungskosten         €                   -0,0        -0,00    -157.70,00    -157.700,00    -157.700,00     -157.700,00
-  > Klassenzahl                    Anzahl                0            0            15             15             15                15
-  > Schülerzahl                    Anzahl                0            0           105            105            105             105
-  > Bruttogrundfläche              qm                 0,00          0,00      2.441,41      2.441,41       2.441,41        2.441,41
-  > Kosten f. UM                   €                  -0,00        -0,00    -17.800,00     -17.800,00     -17.800,00      -17.800,00
-  > Kennzahlen                     Einheit   Ergebnis 2021 Plan 2022 Plan 2023           Plan 2024      Plan 2025      Plan 2026
-  > Bewirtschaftungskosten je      €                   -0,00       -0,00     -1.501,90      -1.501,90      -1.501,90       -1.501,90
-  > Schüler
-  > Bewirtschaftungskosten je      €                   -0,00       -0,00        -64,59         -64,59        -64,59          -64,59
-  > qm
-  > Durchschnittl. Klassenstärke Anzahl                 0,00       0,00          7,00            7,00          7,00            7,00
-  > Kosten Unterrichtsmittel je    €                   -0,00       -0,00      -169,52         -169,52       -169,52         -169,52
-  > Schüler
-
 #### Personal
 
 - **2023** – Personaleinsatz _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 430, Produkt)_
 
   > 0,850 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Torbohm
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
 
   > 0,769 VbE
 
@@ -11425,6 +13462,12 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 0,769 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 455, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 0,769 VbE
+  > Schulleiter Herr Torbohm
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 447, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -11433,6 +13476,87 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 447, Produkt)_
 
   > 0,769 VbE
+
+#### Tabelle
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 430, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -0,0 | -0,00 | -157.70,00 | -157.700,00 | -157.700,00 |  |
+| Klassenzahl | Anzahl | 0 | 0 | 15 | 15 | 15 |  |
+| Schülerzahl | Anzahl | 0 | 0 | 105 | 105 | 105 |  |
+| Bruttogrundfläche | qm | 0,00 | 0,00 | 2.441,41 | 2.441,41 | 2.441,41 |  |
+| Kosten f. UM | € | -0,00 | -0,00 | -17.800,00 | -17.800,00 | -17.800,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je Schüler | € | -0,00 | -0,00 | -1.501,90 | -1.501,90 | -1.501,90 |  |
+| Bewirtschaftungskosten je qm | € | -0,00 | -0,00 | -64,59 | -64,59 | -64,59 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 0,00 | 0,00 | 7,00 | 7,00 | 7,00 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -0,00 | -0,00 | -169,52 | -169,52 | -169,52 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -136.984,47 | -176.600,00 | -189.200,00 | -189.200,00 | -189.200,00 | -189.200,00 |
+| Klassenzahl | Anzahl | 15 | 18 | 19 | 19 | 19 | 19 |
+| Schülerzahl | Anzahl | 105 | 108 | 135 | 135 | 135 | 135 |
+| Bruttogrundfläche | qm | 2.441,41 | 2.877,32 | 2.877,32 | 2.877,32 | 2.877,32 | 2.877,32 |
+| Kosten f. UM | € | -17.069,78 | -18.400,00 | -26.000,00 | -26.000,00 | -26.000,00 | -26.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 451, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.304,61 | -1.635,19 | -1.401,48 | -1.401,48 | -1.401,48 | -1.401,48 |
+| Bewirtschaftungskosten je qm | € | -56,11 | -61,38 | -65,76 | -65,76 | -65,76 | -65,76 |
+| Durchschnittl. Klassenstärke | Anzahl | 7,00 | 6,00 | 7,11 | 7,11 | 7,11 | 7,11 |
+| Kosten Unterrichtsmittel je Schüler | € | -162,57 | -170,37 | -192,59 | -192,59 | -192,59 | -192,59 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 455, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -169.143,70 | -189.200,00 | -202.600,00 | -202.600,0 | -202.600,00 | -202.600,00 |
+| Klassenzahl | Anzahl | 18 | 19 | 19 | 19 | 19 | 19 |
+| Schülerzahl | Anzahl | 108 | 135 | 145 | 145 | 145 | 145 |
+| Bruttogrundfläche | qm | 2.441,41 | 2.877,32 | 2.877,32 | 2.877,32 | 2.877,32 | 2.877,32 |
+| Kosten f. UM | € | -24.960,24 | -26.000,00 | -27.000,00 | -27.000,00 | -27.000,00 | -27.000,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 455, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.635,19 | -1.401,48 | -1.397,24 | -1.397,24 | -1.397,24 | -1.397,24 |
+| Bewirtschaftungskosten je qm | € | -61,38 | -65,76 | -70,41 |  | -70,41 | -70,41 |
+| Durchschnittl. Klassenstärke | Anzahl | 6,00 | 7,11 | 7,63 | 7,63 | 7,63 | 7,63 |
+| Kosten Unterrichtsmittel je Schüler | € | -170,37 | -192,59 | -186,21 | -186,21 | -186,21 | -186,21 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 447, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -194.832,86 | -202.600,00 | -220.100,00 | -220.100,00 | -220.100,00 | -220.100,00 |
+| Klassenzahl | Anzahl | 19 | 19 | 22 | 22 | 22 | 22 |
+| Schülerzahl | Anzahl | 135 | 145 | 175 | 175 | 175 | 175 |
+| Bruttogrundfläche | qm | 2.877,32 | 2.877,32 | 3.313,23 | 3.313,23 | 3.313,23 | 3.313,23 |
+| Kosten f. UM | € | -14.386,14 | -27.000,00 | -29.000,00 | -29.000,00 | -29.000,00 | -29.000,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 447, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -1.401,48 | -1.397,24 | -1.257,71 | 1.257,71 | 1.257,71 | 1.257,71 |
+| Bewirtschaftungskosten je qm | € |  | -70,41 | -66,43 | -66,43 | -66,43 | -66,43 |
+| Durchschnittl. Klassenstärke | Anzahl | 7,11 | 7,63 | 7,95 | 7,95 | 7,95 | 7,95 |
+| Kosten Unterrichtsmittel je Schüler | € | -192,59 | -186,21 | -165,71 | -165,71 | -165,71 | -165,71 |
 
 #### Sonstiges
 
@@ -11447,7 +13571,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 23111 Berufsbildende Schulen des Landkreises Saalekreis
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -11475,7 +13599,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Exkursionen, Projekt zu gesundheitl.-sozialpol.
   > Fragen, stärkste Lehrlinge, Projektarbeit im Vollzeitbereich
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
 
   > Die berufsbildenden Schulen vermitteln berufliche Bildungsinhalte und erweitern die erworbene allgemeine Bildung. Die
   > berufsbildenden Schulen beteiligen sich an Aufgaben der beruflichen Fort- und Weiterbildung.
@@ -11527,7 +13651,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Auszubildende, Umschüler, Personensorgeberechtigte, Ausbildungsbetriebe
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
 
   > Die berufsbildenden Schulen vermitteln berufliche Bildungsinhalte und erweitern die erworbene allgemeine Bildung. Die
   > berufsbildenden Schulen beteiligen sich an Aufgaben der beruflichen Fort- und Weiterbildung.
@@ -11551,7 +13675,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schulische Veranstaltungen: Exkursionen, Projekt zu gesundheitl.-sozialpol.Fragen, Projektarbeit im Vollzeitbereich,
   > Verkehrssicherheitstag
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
 
   > Auszubildende, Umschüler, Personensorgeberechtigte, Ausbildungsbetriebe
 
@@ -11613,7 +13737,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -11621,7 +13745,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt; Verordnung zur Schulentwicklungsplanung; Beschlüsse politischer Gremien
 
@@ -11639,7 +13763,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -11647,7 +13771,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -11672,7 +13796,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schülerzahl Anzahl 1.360 1.329 1.347 1.347 1.347 1.347
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Berufsschulangebotes.
 
@@ -11680,7 +13804,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Berufsschulangebotes.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Berufsschulangebotes.
 
@@ -11694,23 +13818,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 425, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten je
-  > € -285,25 -339,13 -344,47 -344,47 -344,47 -344,47
-  > Schüler
-  > Bewirtschaftungskosten je
-  > € -17,11 -19,88 -20,47 -20,47 -20,47 -20,47
-  > qm
-  > Durchschnittl.
-  > Anzahl 8,50 8,69 8,80 8,80 8,80 8,80
-  > Klassenstärke
-  > Kosten Unterrichtsmittel je
-  > € -19,27 -23,02 -23,46 -23,46 -23,46 -23,46
-  > Schüler
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -11718,7 +13826,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Klassenzahl Anzahl 153 155 157 157 157 157
   > Schülerzahl Anzahl 1.329 1.340 1.340 1.340 1.340 1.340
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -11734,31 +13842,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schüler
   > € -23,92 -23,58 -22,76 -22,76 -22,76 -22,76
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 433, Produkt)_
-
-  > Grundzahlen                Einheit                   Plan 2022     Plan 2023          Plan 2024      Plan 2025      Plan 2026
-  >                                        2021
-  > Bewirtschaftungskosten     €          -445.838,82    -416.100,00     -635.500,00       -635.500,00    -635.500,00    -635.500,00
-  > Klassenzahl                Anzahl            157            155                160            160            160            160
-  > Schülerzahl                Anzahl          1.323          1.329           1.310             1.310          1.310          1.310
-  > Bruttogrundfläche          qm           22.730,70      22.730,70       22.730,70         22.730,70      22.730,70      22.730,70
-  > Kosten f. UM               €           -20.753,51     -10.000,00      -13.600,00        -13.600,00     -13.600,00     -13.600,00
-  >                                      Ergebnis
-  > Kennzahlen                 Einheit                  Plan 2022      Plan 2023         Plan 2024       Plan 2025      Plan 2026
-  >                                        2021
-  > Bewirtschaftungskosten je
-  >                             €           -336,99         -313,09          -485,11          -485,11         -485,11        -485,11
-  > Schüler
-  > Bewirtschaftungskosten je
-  >                             €            -19,61          -18,31           -27,96            -27,96         -27,96         -27,96
-  > qm
-  > Durchschnittl.
-  >                             Anzahl         8,43            8,57             8,19             8,19            8,19           8.19
-  > Klassenstärke
-  > Kosten Unterrichtsmittel je
-  >                             €            -15,69           -7,52           -10,38            -10,38         -10,38         -10,38
-  > Schüler
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 425, Produkt)_
@@ -11766,7 +13849,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 7,920 VbE
   > Schulleiter Herr Coppi
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
 
   > Amtsleiterin Frau Hellwig 8,920 VbE
   > Schulleiter Herr Coppi
@@ -11776,12 +13859,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 7,925 VbE
   > davon: 1,000 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Schulleiter Herr Coppi
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
 
   > 7,225 VbE
 
@@ -11794,6 +13877,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 7,225 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 458, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 7,225 VbE
+  > Schulleiter Herr Coppi
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 450, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -11803,13 +13892,123 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 7,225 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 425, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -285,25 | -339,13 | -344,47 | -344,47 | -344,47 | -344,47 |
+| Bewirtschaftungskosten je qm | € | -17,11 | -19,88 | -20,47 | -20,47 | -20,47 | -20,47 |
+| Durchschnittl. Klassenstärke | Anzahl | 8,50 | 8,69 | 8,80 | 8,80 | 8,80 | 8,80 |
+| Kosten Unterrichtsmittel je Schüler | € | -19,27 | -23,02 | -23,46 | -23,46 | -23,46 | -23,46 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -414.465,74 | -464.000,00 | -431.500,00 | -431.500,00 | -431.500,00 | -431.500,00 |
+| Klassenzahl | Anzahl | 153 | 155 | 157 | 157 | 157 | 157 |
+| Schülerzahl | Anzahl | 1.329 | 1.340 | 1.340 | 1.340 | 1.340 | 1.340 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -311,86 | -346,27 | -322,01 | -327,99 | -327,99 | -327,99 |
+| Bewirtschaftungskosten je qm | € | -18,28 | -20,47 | -18,98 | -19,34 | -19,34 | -19,34 |
+| Durchschnittl. Klassenstärke | Anzahl | 8,69 | 8,65 | 8,54 | 8,54 | 8,54 | 8,54 |
+| Kosten Unterrichtsmittel je Schüler | € | -23,92 | -23,58 | -22,76 | -22,76 | -22,76 | -22,76 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 433, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -445.838,82 | -416.100,00 | -635.500,00 | -635.500,00 | -635.500,00 |  |
+| Klassenzahl | Anzahl | 157 | 155 | 160 | 160 | 160 |  |
+| Schülerzahl | Anzahl | 1.323 | 1.329 | 1.310 | 1.310 | 1.310 |  |
+| Bruttogrundfläche | qm | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 |  |
+| Kosten f. UM | € | -20.753,51 | -10.000,00 | -13.600,00 | -13.600,00 | -13.600,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Bewirtschaftungskosten je Schüler | € | -336,99 | -313,09 | -485,11 | -485,11 | -485,11 |  |
+| Bewirtschaftungskosten je qm | € | -19,61 | -18,31 | -27,96 | -27,96 | -27,96 |  |
+| Durchschnittl. Klassenstärke | Anzahl | 8,43 | 8,57 | 8,19 | 8,19 | 8,19 |  |
+| Kosten Unterrichtsmittel je Schüler | € | -15,69 | -7,52 | -10,38 | -10,38 | -10,38 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -465.887,28 | -694.700,00 | -613.100,00 | -613.100,00 | -613.100,00 | -613.100,00 |
+| Klassenzahl | Anzahl | 150 | 155 | 157 | 157 | 157 | 157 |
+| Schülerzahl | Anzahl | 1.285 | 1.280 | 1.334 | 1334 | 1334 | 1334 |
+| Bruttogrundfläche | qm | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 |
+| Kosten f. UM | € | -20.915,72 | -17.600,00 | -22.000,00 | -22.000,00 | -22.000,00 | -22.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 454, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -483,47 | -542,73 | -459,60 | -459,60 | -459,60 | -459,60 |
+| Bewirtschaftungskosten je qm | € | -27,33 | -30,56 | -26,97 | -26,97 | -26,97 | -26,97 |
+| Durchschnittl. Klassenstärke | Anzahl | 8,57 | 8,26 | 8,50 | 8,50 | 8,50 | 8,50 |
+| Kosten Unterrichtsmittel je Schüler | € | -21,29 | -13,75 | -16,49 | -16,49 | -16,49 | -16,49 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 458, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -546.870,56 | -613.100,00 | -608.800,00 | -608.800,00 | -608.800,00 | -608.800,00 |
+| Klassenzahl | Anzahl | 155 | 157 | 157 | 157 | 157 | 157 |
+| Schülerzahl | Anzahl | 1.280 | 1.334 | 1314 | 1314 | 1314 | 1314 |
+| Bruttogrundfläche | qm | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 |
+| Kosten f. UM | € | -19.514,18 | -22.000,00 | -24.200,00 | -24.200,00 | -24.200,00 | -24.200,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 458, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -542,73 | -459,60 | -463,32 | -463,32 | -463,32 | -463,32 |
+| Bewirtschaftungskosten je qm | € | -30,56 | -26,97 | -26,78 | -26,78 | -26,78 | -26,78 |
+| Durchschnittl. Klassenstärke | Anzahl | 8,26 | 8,50 | 8,37 | 8,37 | 8,37 | 8,37 |
+| Kosten Unterrichtsmittel je Schüler | € | -16,49 | -16,49 | -18,42 | -18,42 | -18,42 | -18,42 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 450, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis* 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -552.739,89 | -608.200,00 | -640.800,00 | -640.800,00 | -640.800,00 | -640.800,00 |
+| Klassenzahl | Anzahl | 157 | 157 | 155 | 155 | 155 | 155 |
+| Schülerzahl | Anzahl | 1.334 | 1.314 | 1.970 | 1.970 | 1.970 | 1.970 |
+| Bruttogrundfläche | qm | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 | 22.730,70 |
+| Kosten f. UM | € | -33.331,05 | -22.000,00 | -28.500,00 | -28.500,00 | -28.500,00 | -28.500,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 450, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je Schüler | € | -459,60 | -463,32 | -325,28 | -325,28 | -325,28 | -325,28 |
+| Bewirtschaftungskosten je qm | € | -26,97 | -26,78 | -28,19 | -28,19 | -28,19 | -28,19 |
+| Durchschnittl. | Anzahl | 8,50 | 8,37 | 12,71 | 12,71 | 12,71 | 12,71 |
+| Kosten Unterrichtsmittel je Schüler | € | -16,49 | -18,42 | -14,47 | -14,47 | -14,47 | -14,47 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 425, Produkt)_
 
   > Auszubildende, Umschüler, Erziehungsberechtigte, Ausbildungsbetriebe
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 335, Produkt)_
 
   > Auszubildende, Umschüler, Erziehungsberechtigte, Ausbildungsbetriebe
 
@@ -11824,7 +14023,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 24111 Schülerbeförderung
 
-Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 · 2026: 9 · 2027: 9
+Texte je Jahr: 2020: 12 · 2021: 10 · 2022: 4 · 2023: 8 · 2024: 5 · 2025: 12 · 2026: 11 · 2027: 11
 
 #### Beschreibung
 
@@ -11846,7 +14045,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > § 71 SchulG LSA begünstigten Auszubildenden der Berufsfachschulen, Fachschulen, Fachoberschulen und Fachgymnasien
   > abzüglich einer Eigenbeteiligung von 100 Euro je Schuljahr.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
 
   > Der Landkreis Saalekreis ist Träger der Schülerbeförderung lt. § 71 des Schulgesetzes des Landes Sachsen-Anhalt.
   > Er hat insbesondere die in seinem Gebiet wohnenden Schülerinnen und Schüler
@@ -11891,7 +14090,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
 
   > Schüler und Auszubildende aus dem Landkreis; Erziehungsberechtigte; allgemein und berufsbildende Schulen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
 
   > Der Landkreis Saalekreis ist Träger der Schülerbeförderung lt. § 71 des Schulgesetzes des Landes Sachsen-Anhalt.
   > Er hat insbesondere die in seinem Gebiet wohnenden Schülerinnen und Schüler
@@ -11909,7 +14108,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > § 71 SchulG LSA begünstigten Auszubildenden der Berufsfachschulen, Fachschulen, Fachoberschulen und Fachgymnasien
   > abzüglich einer Eigenbeteiligung von 100 Euro je Schuljahr.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
 
   > Schüler und Auszubildende aus dem Landkreis; Erziehungsberechtigte; allgemein und berufsbildende Schulen
 
@@ -11960,7 +14159,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > Schulgesetz des Landes Sachsen-Anhalt, Verordnung zur Schulentwicklungsplanung, Satzung für die Schülerbeförderung im LK
   > Saalekreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Verordnung zur Schulentwicklungsplanung, Satzung für die Schülerbeförderung im LK
   > Saalekreis
@@ -11970,7 +14169,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > Schulgesetz des Landes Sachsen- Anhalt, Verordnung zur Schulentwicklungsplanung, Satzung für die Schülerbeförderung im LK
   > Saalekreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Verordnung zur Schulentwicklungsplanung, Satzung für die Schülerbeförderung im LK
   > Saalekreis
@@ -11991,7 +14190,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -11999,7 +14198,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -12023,7 +14222,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > Schüleranzahl -Insgesamt Anzahl 15.511 16.000 16.300 16.300 16.300 16.300
   > davon Fahrschüler -Insges. Anzahl 9.258 9.400 9.700 9.700 9.700 9.700
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
 
   > - Sicherung der Beförderungs- und Erstattungspflicht unter zumutbaren Bedingungen für alle Anspruchsberechtigten
   > - kontinuierliche Optimierung der Schülerbeförderung
@@ -12073,7 +14272,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   >
   > 9.800
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
 
   > - Sicherung der Beförderungs- und Erstattungspflicht unter zumutbaren Bedingungen für alle Anspruchsberechtigten
   > - kontinuierliche Optimierung der Schülerbeförderung
@@ -12090,19 +14289,12 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Schüleranzahl - Insgesamt Anzahl 15.929 16.300 16.300 16.300 16.300 16.300
   > davon Fahrschüler - Insges. Anzahl 9.400 9.700 9.700 9.700 9.700 9.700
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 436, Produkt)_
-
-  > Grundzahlen                   Einheit               Plan 2022    Plan 2023    Plan 2024   Plan 2025       Plan 2026
-  >                                           2021
-  > Schüleranzahl - Insgesamt     Anzahl       16.515       16.300       16.600      16.600       16.600          16.600
-  > davon Fahrschüler - Insges. Anzahl          9.600        9.700        9.800       9.800           9.800        9.800
 
 #### Personal
 
@@ -12114,11 +14306,11 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
 
   > 4,500 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
 
   > Amtsleiter Herr Bareither
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
 
   > 4,500 VbE
   > davon: 0,800 VbE ATZ-Arbeitsphase
@@ -12300,7 +14492,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > öffentlichen Personennahverkehrs. Der Saalekreis wird im Jahr 2020 98,9 TEUR Gesell-
   > schafterzuschuss leisten.
 
-- **2021** – Produkt 24111 - Schülerbeförderung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 46, Vorbericht)_
+- **2021** – Produkt 24111 - Schülerbeförderung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 46, Vorbericht)_
 
   > Der Landkreis hat die in seinem Gebiet wohnenden anspruchsberechtigten Schüler im
   > Sinne des § 71 SchulG LSA unter zumutbaren Bedingungen zur nächstgelegenen Schule
@@ -12391,7 +14583,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   >  Produkt 54711 - ÖPNV
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2022** – Produkt 24111 – Schülerbeförderung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 45, Produkt)_
+- **2022** – Produkt 24111 – Schülerbeförderung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 45, Vorbericht)_
 
   >  Produkt 24111 - Schülerbeförderung
   > Die Aufwendungen für die Schülerbeförderung belaufen sich wie im Vorjahr auf 9.700,0
@@ -12408,7 +14600,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > baren Bedingungen möglich ist. Daneben erfolgt eine Sonderbeförderung durch den vom
   > Saalekreis organisierten und beauftragten freigestellten Schülerverkehr.
 
-- **2022** – Produkt 24111 – Schülerbeförderung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 46, Produkt)_
+- **2022** – Produkt 24111 – Schülerbeförderung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 46, Vorbericht)_
 
   > Diese Art der Schülerbeförderung wird nahezu ausschließlich für Kinder mit speziellem
   > Förderbedarf organisiert.
@@ -12445,20 +14637,20 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > -
   > IST 2018 IST 2019 IST 2020 PLAN 2021 PLAN 2022
 
-- **2024** – Produkt 24111 - Schülerbeförderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 44, Produkt)_
+- **2024** – Produkt 24111 - Schülerbeförderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 44, Vorbericht)_
 
   > Die Aufwendungen für die Schülerbeförderung belaufen sich auf 11.200,0 TEUR. Die Aufwendungen für die Schülerbeförderung splitten sich in Ausgabe von Schülerfahrausweisen sowie den freigestellten Schülerverkehr (vorrangig für Kinder mit speziellem Förderbedarf). Darüber hinaus besteht die Möglichkeit der Fahrtkostenrückerstattung bei Nutzung des ÖPNV (z.B. für Schüler ab der 11. Klasse bei Eigenbeteiligung von 100 EUR/ Schuljahr). Der Landkreis hat die in seinem Gebiet wohnenden anspruchsberechtigten Schüler im Sinne des § 71 SchulG LSA i.V.m. der ab 01.08.2023 neu geltenden Schülerbeförderungssatzung unter zumutbaren Bedingungen zur nächstgelegenen Schule der von ihnen gewählten Schulform vom Wohnort zum Schulstandort und zurück zu befördern oder den Erziehungsberechtigten die notwendigen Aufwendungen für den Schulweg zu erstatten. Im Vergleich zum Haushaltsjahr 2022 unter Pandemiebedingungen sowie Lockdowns findet ab dem Haushaltsjahr 2023 die Beschulung wieder regelmäßig statt, so dass keine Ausfälle der Beförderung entstehen und Kosten dementsprechend in voller Höhe aufzuwenden sind.
 
-- **2024** – Produkt 24111 - Schülerbeförderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 45, Produkt)_
+- **2024** – Produkt 24111 - Schülerbeförderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 45, Vorbericht)_
 
   > Insgesamt sind die Schülerzahlen im Vergleich zum Jahr 2022 angestiegen. Es ist zudem eine starke Zunahme der Beförderung im freigestellten Schülerverkehr im Bereich der Förderschulen zu verzeichnen. Beim freigestellten Schülerverkehr handelt es sich um eine individuelle Beförderung, wodurch deutlich höhere Kosten verursacht werden. Auf die Feststellung der Notwendigkeit der Inanspruchnahme des freigestellten Schülerverkehrs hat der Schulträger keinen Einfluss, da diese durch einen Mediziner erfolgt. Auch die explosiv gestiegenen Kraftstoffpreise werden auf die Beförderungskosten umgelegt und führen zu Mehrausgaben. Teilweise führt ausgelagerter Sportunterricht aufgrund der geringen Verfügbarkeit von Turnhallenkapazitäten im Landkreis dazu, dass zusätzliche Beförderungsmittel während der Schulzeit regelmäßig eingesetzt werden müssen. Trotz der Einführung des Deutschlandtickets ab 01.08.2023 ist die Fortführung der Schülerfahrkarte als solches ab 01.01.2024 aufgrund von ungeklärten Grundsatzfragen noch offen. Darüber hinaus setzt eine solche Entscheidung einen Kreistagsbeschluss voraus, der nicht vor Dezember 2023 erwartet wird. Deshalb kann von einer entsprechenden Kosteneinsparung für 2024 eher nicht ausgegangen werden. In der Haushaltsplanung für 2024 wurde zudem die zu erwartende Tariferhöhung der MDV- Tarife zum 01.08.2024 berücksichtigt. Die neue Schülerbeförderungssatzung ab 01.08.2023 enthält Regelungen zur Fahrtkostenrückerstattung, die erst zum Ende des Haushaltsjahres 2024 ihre Auswirkungen zeigen werden, so dass zum jetzigen Zeitpunkt noch nicht abgeschätzt werden kann, mit welchen Kosten zu rechnen ist.
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 45, Produkt)_
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 45, Vorbericht)_
 
   > - 2,0 TEUR Zuschüsse an Friedrich-Bödecker-Kreis e.V. Leseförderung - hierbei werden Autorenbegegnungen, Lesungen und Workshops für offene Kinder- und Jugendgruppen sowie Schulklassen gefördert und organisiert.
   > - 1,5 TEUR Zuschuss zum Planetarium Vorführungen des Planetariums für interessierte Bürger und Schüler des Landkreises, Projekte speziell für den Schulunterricht 10,0 TEUR Innovationszuschuss Mittel zur Durchführung von Projekten und AG‘s in den Schulen des Landkreises
 
-- **2024** – Projekte KVHS: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 46, Produkt)_
+- **2024** – Projekte KVHS: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 46, Vorbericht)_
 
   > - 3,0 TEUR Projektkosten KVHS – TalentCampus 100 % gefördert durch Deutschen Volkshochschulverband e. V., Angebot für Schulkinder/Jugendliche als Ferienprojekt
   > - 4,8 TEUR Projektkosten KVHS - Sprachförderung 100 % gefördert zzgl. Aufwandspauschale - Bildung und Teilhabe in Kooperation mit Jobcenter/Ausländerbehörde, Beschulung nach Bedarf des Schülers in verschiedene Fächern zur Unterstützung des Lernprozesses
@@ -12468,7 +14660,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > - 7,4 TEUR Projektkosten KVHS - Ukraine SuS - Deutsch für Schüler /-innen aus der Ukraine 100 % gefördert zzgl. Aufwandspauschale durch das Landesschulamt Halle, Beschulung nach Bedarf des Schülers im Fach Deutsch zur Unterstützung des Lernprozesses (Kooperation mit Schulen)
   > - 18,8 TEUR Projektkosten KVHS - Errichtung Grundbildungszentrum (GBZ) Kooperation mit der Stadt Halle (Antragsteller), . Förderprogramm Alphabetisierung und Grundbildung, gefördert vom Europäischen Sozialfonds, . Bildungsveranstaltungen zur Alphabetisierung und Grundbildung von Menschen mit geringer Lese- und Schreibkompetenz, . Einrichtung eines regionalen Grundbildungszentrums, . Sensibilisierung der Gesellschaft zum Schwerpunkt Alphabetisierung/Grundbildung, . Modellprojekt für innovative Lehr- und Lernerfahrungen
 
-- **2025** – Produkt 24111 - Schülerbeförderung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 45, Vorbericht)_
+- **2025** – Produkt 24111 - Schülerbeförderung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 45, Vorbericht)_
 
   > Produkt 24111 - Schülerbeförderung
   >
@@ -12534,7 +14726,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > 800,0
   > 10.500,0
 
-- **2025** – Produkt 24111 - Schülerbeförderung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 46, Vorbericht)_
+- **2025** – Produkt 24111 - Schülerbeförderung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 46, Vorbericht)_
 
   > Dem Budget 04 sind folgende Einrichtungen zugeordnet:
   > Zuschuss (-) / Überschuss (+) Zuschuss (-) / Überschuss (+)
@@ -12604,7 +14796,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > Teilnahme am Deutschunterricht mit Berechtigungsschein (BAMF/Jobcenter),
   > Teilnahme am Deutschunterricht als Selbstzahler
 
-- **2025** – Produkt 24111 - Schülerbeförderung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 47, Vorbericht)_
+- **2025** – Produkt 24111 - Schülerbeförderung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 47, Vorbericht)_
 
   > 7,1 TEUR Projektkosten KVHS - Nachhilfeoffensive
   > 100 v. H. gefördert zzgl. Aufwandspauschale durch den Landesverband der Volkshochschulen Sachsen-Anhalt e.V.,
@@ -12622,7 +14814,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > . Sensibilisierung der Gesellschaft zum Schwerpunkt Alphabetisierung/Grundbildung,
   > . Modellprojekt für innovative Lehr- und Lernerfahrungen
 
-- **2026** – Produkt 24111 - Schülerbeförderung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 46, Produkt)_
+- **2026** – Produkt 24111 - Schülerbeförderung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 46, Vorbericht)_
 
   >  Produkt 24111 - Schülerbeförderung
   > Die Aufwendungen für die Schülerbeförderung splitten sich in Ausgabe von Schülerfahr-
@@ -12636,7 +14828,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > zurückzubefördern oder den Erziehungsberechtigten die notwendigen Aufwendungen für den
   > Schulweg zu erstatten.
 
-- **2026** – Produkt 24111 - Schülerbeförderung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 47, Produkt)_
+- **2026** – Produkt 24111 - Schülerbeförderung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 47, Vorbericht)_
 
   > Insgesamt erhöhen sich die Schülerzahlen im Vergleich zum Jahr 2025. Es ist zudem eine
   > starke Zunahme der Beförderung im freigestellten Schülerverkehr im Bereich der Förderschulen
@@ -12710,10 +14902,6 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 04 - Schulen und Sport > Budget 04-1 Amt für Bildung und Ausbildungsförderung > Produkt 24111 - Schülerbeförderung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 52, Vorbericht)_
 
-  > TEUR IST 2021 IST 2022 IST 2023 IST 2024 IST 2025 Plan 2026 Plan 2027
-  > Beförderungskosten 8.488,9 8.104,9 9.152,8 8.692,0 9.702,7 12.130,0 12.830,0
-  > private Fahrtkosten 750,3 772,4 778,4 681,1 679,3 800,0 1.100,0
-  > Gesamt 9.239,2 8.877,3 9.931,2 9.373,1 10.382,0 12.930,0 13.930,0
   > Dem Budget 04-1 sind folgende Einrichtungen zugeordnet:
   > Zuschuss (-) / Überschuss Zuschuss (-) / Überschuss
   > (+) (+)
@@ -12728,18 +14916,138 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
   > Schülerwohnheime -89,8 TEUR -926,9 TEUR
   > Sportstätten -546,1 TEUR -1.873,0 TEUR
 
+#### Tabelle
+
+- **2020** – Schülerbeförderung _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 41, Vorbericht)_
+
+
+| -TEUR- | Ist 2016 | Ist 2017 | Ist 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|---|
+| Beförderungskosten | 6.878,6 | 7.164,4 | 7.384,3 | 7.500,0 | 8.300,0 |
+| private Fahrtkosten | 801,6 | 1.003,4 | 874,4 | 1.000,0 | 1.000,0 |
+| Gesamt | 7.680,2 | 8.167,8 | 8.258,7 | 8.500,0 | 9.300,0 |
+
+- **2021** – Tabelle _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 46, Vorbericht)_
+
+
+| Teilbudget 04 – Schulen und Sport in EUR 04 – Amt für Bildung, Kultur und Sport | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 11.093.491,39 | 10.121.900 | 10.629.400 |
+| Aufwendungen | 29.872.214,78 | 30.884.800 | 32.666.500 |
+| Budget - Zuschuss/Überschuss | -18.778.723,39 | -20.762.900 | -22.037.100 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Schüleranzahl - Insgesamt | Anzahl | 15.929 | 16.300 | 16.300 | 16.300 | 16.300 | 16.300 |
+| davon Fahrschüler - Insges. | Anzahl | 9.400 | 9.700 | 9.700 | 9.700 | 9.700 | 9.700 |
+
+- **2022** – Schülerbeförderung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 46, Vorbericht)_
+
+
+| TEUR |  |  | IST 2018 |  |  | IST 2019 |  |  | IST 2020 |  | Plan 2021 |  |  | Plan 2022 |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Beförderungskosten |  |  | 7.384,3 |  |  | 7.885,1 |  |  | 7.880,0 |  | 8.700,0 |  |  | 8.700,0 |  |
+| private Fahrtkosten |  |  | 874,4 |  |  | 947,1 |  |  | 868,0 |  | 1.000,0 |  |  | 1.000,0 |  |
+| Gesamt |  |  | 8.258,7 |  |  | 8.832,2 |  |  | 8.748,0 |  | 9.700,0 |  |  | 9.700,0 |  |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 436, Produkt)_
+
+
+|  |  | Ergebnis |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Grundzahlen | Einheit | Plan | 2022 | Plan 2023 | Plan 2024 | Plan 2025 Plan | 2026 |
+|  |  | 2021 |  |  |  |  |  |
+| Schüleranzahl -Insgesamt | Anzahl | 16.515 | 16.300 | 16.600 | 16.600 | 16.600 | 16.600 |
+| 1202.80.52 |  |  |  |  |  |  |  |
+| davon Fahrschüler -Insges. | Anzahl | 9.600 | 9.700 | 9.800 | 9.800 | 9.800 | 9.800 |
+| mov |  |  |  |  |  |  |  |
+| )5D6714327CDE067467( |  |  |  |  |  |  |  |
+
+- **2024** – Produkt 24111 - Schülerbeförderung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 45, Vorbericht)_
+
+
+| TEUR | IST 2020 | IST 2021 | IST 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|
+| Beförderungskosten | 7.880,0 | 8.488,9 | 8.104,9 | 8.700,0 | 10.200,0 |
+| private Fahrtkosten | 868,0 | 750,3 | 772,4 | 1.000,0 | 1.000,0 |
+| Gesamt | 8.748,0 | 9.239,2 | 8.877,3 | 9.700,0 | 11.200,0 |
+
+- **2025** – Tabelle S. 45 Nr. 1 – Produkt 24111 - Schülerbeförderung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 45, Vorbericht)_
+
+
+| TEUR | IST 2020 | IST 2021 | IST 2022 | IST 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|---|---|
+| Beförderungskosten | 7.880,0 | 8.488,9 | 8.104,9 | 9.152,8 | 10.200,0 | 9.700,0 |
+| private Fahrtkosten | 868,0 | 750,3 | 772,4 | 778,4 | 1.000,0 | 800,0 |
+| Gesamt | 8.748,0 | 9.239,2 | 8.877,3 | 9.931,2 | 11.200,0 | 10.500,0 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 457, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Schüleranzahl - Insgesamt | Anzahl | 16.711 | 17.100 | 17.200 | 17.200 | 17.200 | 17.200 |
+| davon Fahrschüler - Insges. | Anzahl | 9.789 | 9.800 | 9.800 | 9.800 | 9.800 | 9.800 |
+
+- **2026** – Tabelle zu: Produkt 24111 - Schülerbeförderung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 47, Vorbericht)_
+
+
+| TEUR IST 2020 IST 2021 IST 2022 IST 2023 IST 2024 Plan 2025 Plan 2026 |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Beförderungskosten | 7.880,0 | 8.488,9 | 8.104,9 | 9.152,8 | 8.692,0 | 9.700,0 | 12.130,0 |
+| private Fahrtkosten | 868,0 | 750,3 | 772,4 | 778,4 | 681,1 | 800,0 | 800,0 |
+| Gesamt | 8.748,0 | 9.239,2 | 8.877,3 | 9.931,2 | 9.373,1 | 10.500,0 | 12.930,0 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 461, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Schüleranzahl - Insgesamt | Anzahl | 16.711 | 17.053 | 17.053 | 17.053 | 17.053 | 17.053 |
+| davon Fahrschüler - Insges. | Anzahl | 9.789 | 10.461 | 10.461 | 10.461 | 10.461 | 10.461 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 04 - Schulen und Sport > Budget 04-1 Amt für Bildung und Ausbildungsförderung > Produkt 24111 - Schülerbeförderung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 52, Vorbericht)_
+
+
+| TEUR | IST 2021 | IST 2022 | IST 2023 | IST 2024 | IST 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|---|---|---|
+| Beförderungskosten | 8.488,9 | 8.104,9 | 9.152,8 | 8.692,0 | 9.702,7 | 12.130,0 | 12.830,0 |
+| private Fahrtkosten | 750,3 | 772,4 | 778,4 | 681,1 | 679,3 | 800,0 | 1.100,0 |
+| Gesamt | 9.239,2 | 8.877,3 | 9.931,2 | 9.373,1 | 10.382,0 | 12.930,0 | 13.930,0 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 453, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Schüleranzahl - Insgesamt | Anzahl | 17.053 | 17.053 | 17.053 | 17.053 | 17.053 | 17.053 |
+| davon Fahrschüler - Insges. | Anzahl | 10.461 | 10.461 | 10.500 | 10.500 | 10.500 | 10.500 |
+
+#### Abbildung
+
+- **2020** – Liniendiagramm Schülerbeförderung: Beförderungskosten, private Fahrtkosten, Gesamt (Ist 2016 – Plan 2020) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 41, Vorbericht)_
+
+  > Stellt die Tabelle „Schülerbeförderung“ (TEUR) auf derselben Seite dar; Achse in EUR 0–10.000.000. Werte siehe Tabelle.
+
+- **2022** – Liniendiagramm Schülerbeförderung IST 2018–Plan 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 46, Vorbericht)_
+
+  > Liniendiagramm ohne Titel, Reihen Beförderungskosten, private Fahrtkosten, Gesamt (TEUR), IST 2018 bis PLAN 2022. Werte = Tabelle "Schülerbeförderung" S. 46.
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 428, Produkt)_
 
   > Schüler und Auszubildende aus dem Landkreis; Erziehungsberechtigte; allgemein und berufsbildende Schulen
 
-- **2021** – Fortsetzung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
+- **2021** – Fortsetzung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
 
   > Produktverantwortliche Personaleinsatz
   > Amtsleiterin Frau Hellwig 3,800 VbE
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 338, Produkt)_
 
   > Schüler und Auszubildende aus dem Landkreis; Erziehungsberechtigte; allgemein und berufsbildende Schulen
 
@@ -12749,7 +15057,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 2 · 2023: 8 · 2024: 4 · 2025: 10 
 
 ### Produkt 24211 Ausbildungsförderung
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -12769,7 +15077,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > einkommensabhängig einen Beitrag zum Lebensunterhalt. Die Förderung erfolgt teils als Zuschuss und teils als Darlehen. Gefördert
   > werden Handwerker und andere Fachkräfte sowie Bachelorabsolventen, die zusätzlich eine Aufstiegsquaifizierung anstreben.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
 
   > Das Amt für Ausbildungsförderung ist zuständig für die Bearbeitung von
   > a) Anträgen auf Ausbildungsförderung nach dem Bundesausbildungsförderungsgesetz (BAföG) für schulische Vollzeitausbildung
@@ -12809,7 +15117,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > - Erstausbildung
   > - 1 höherwertiger Abschluss wird angestrebt
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
 
   > Das Amt für Ausbildungsförderung ist zuständig für die Bearbeitung von
   > a) Anträgen auf Ausbildungsförderung nach dem Bundesausbildungsförderungsgesetz (BAföG) für schulische Vollzeitausbildung
@@ -12826,7 +15134,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Zuschuss ab August 2020. Gefördert werden Handwerker und andere Fachkräfte sowie Bachelorabsolventen, die zusätzlich eine
   > Aufstiegsquaifizierung anstreben.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
 
   > - Ausbildung wird angestrebt
   > - Erstausbildung
@@ -12879,7 +15187,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Bundesausbildungsförderungs-, Aufstiegsfortbildungsförderungsgesetz, SGB I & X, Berufsbildungsgesetz, Handwerksordnung,
   > Einkommensteuergesetz
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
 
   > Bundesausbildungsförderungs-, Aufstiegsfortbildungsförderungsgesetz, SGB I & X, Berufsbildungsgesetz, Handwerksordnung,
   > Einkommensteuergesetz
@@ -12889,7 +15197,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Bundesausbildungsförderungs-, Aufstiegsfortbildungsförderungsgesetz, SGB I & X, Berufsbildungsgesetz, Handwerksordnung,
   > Einkommensteuergesetz
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
 
   > Bundesausbildungsförderungs-, Aufstiegsfortbildungsförderungsgesetz, SGB I & X, Berufsbildungsgesetz, Handwerksordnung,
   > Einkommensteuergesetz
@@ -12910,7 +15218,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -12918,7 +15226,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -12938,7 +15246,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > -Unterstützung bei der beruflicher Aufstiegsfortbildung
   > -Auszubildende in Erstausbildung sowie Fort-u. Weiterbildung
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
 
   > - Sicherung der Leistung des Lebensunterhaltes bis zur Beendigung des gewählten Bildungsganges/ Ausbildung
   > - Unterstützung bei der beruflicher Aufstiegsfortbildung
@@ -12950,7 +15258,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > - Unterstützung bei der beruflicher Aufstiegsfortbildung
   > - Auszubildende in Erstausbildung sowie Fort- u. Weiterbildung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
 
   > - Sicherung der Leistung des Lebensunterhaltes bis zur Beendigung des gewählten Bildungsganges/ Ausbildung
   > - Unterstützung bei der beruflicher Aufstiegsfortbildung
@@ -12974,7 +15282,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > Amtsleiterin Frau Hellwig 2,7000 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
 
   > Amtsleiterin Frau Hellwig 2,700 VbE
 
@@ -12982,11 +15290,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 2,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
 
   > Amtsleiter Herr Bareither
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
 
   > 2,000 VbE
 
@@ -12997,6 +15305,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 464, Produkt)_
 
   > 2,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 464, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,000 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 456, Produkt)_
 
@@ -13012,7 +15325,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > Der Produkthaushalt beinhaltet nur die Verwaltungskosten. Die Leistungen nach dem BAföG erfolgen direkt aus Bundesmitteln.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
 
   > Der Produkthaushalt beinhaltet nur die Verwaltungskosten. Die Leistungen nach dem BAföG erfolgen direkt aus Bundesmitteln.
 
@@ -13020,7 +15333,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > Der Produkthaushalt beinhaltet nur die Verwaltungskosten. Die Leistungen nach dem BAföG erfolgen direkt aus Bundesmitteln.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 460, Produkt)_
 
   > Der Produkthaushalt beinhaltet nur die Verwaltungskosten. Die Leistungen nach dem BAföG erfolgen direkt aus Bundesmitteln.
 
@@ -13040,7 +15353,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > -Erstausbildung
   > -1 höherwertiger Abschluss wird angestrebt
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 341, Produkt)_
 
   > - Ausbildung wird angestrebt
   > - Erstausbildung
@@ -13058,7 +15371,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 24321 Zentrale schulbezogene Leistungen
 
-Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 8 · 2021: 10 · 2022: 2 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -13084,7 +15397,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Planung und Überwachung der Dienstreisen
   > -Aufgaben der Weiterbildung, der Medienpädagogik und der musikalischen Bildung
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
 
   > Die Schulträger haben das Schulangebot und die Schulanlagen im erforderlichen Umfang vorzuhalten, mit der notwendigen
   > Einrichtung auszustatten und ordnungsgemäß zu unterhalten sowie unter Berücksichtigung der Ziele der Schulentwicklungsplanung
@@ -13134,7 +15447,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Schulen, Schülerwohnheime, Kreisvolkshochschule, Sporthallen, Medienzentrum, Musikschulen
   > - Hausmeister, Sekretärinen, Hallenwarte, Erzieher, Mitarbeiter KVHS, - Medienzentrum, - Musikschulen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
 
   > Die Schulträger haben das Schulangebot und die Schulanlagen im erforderlichen Umfang vorzuhalten, mit der notwendigen
   > Einrichtung auszustatten und ordnungsgemäß zu unterhalten sowie unter Berücksichtigung der Ziele der Schulentwicklungsplanung
@@ -13156,7 +15469,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Planung und Überwachung der Dienstreisen
   > - Aufgaben der Weiterbildung, der Medienpädagogik und der musikalischen Bildung
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
 
   > - Schüler, Auszubildende,Erziehungsberechtigte, Kursteilnehmer, Sportler
   > - Schulen, Schülerwohnheime, Kreisvolkshochschule, Sporthallen, Medienzentrum, Musikschulen
@@ -13221,7 +15534,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schulgesetz des Landes Sachsen-Anhalt, Verordnung zur Schulentwicklungsplanung, Verordnung über pauschalierte
   > Gastschulbeiträge
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt, Verordnung zur Schulentwicklungsplanung, Verordnung über pauschalierte
   > Gastschulbeiträge
@@ -13231,7 +15544,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Schulgesetz des Landes Sachsen-Anhalt, Verordnung zur Schulentwicklungsplanung, Verordnung über pauschalierte
   > Gastschulbeiträge
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
 
   > Schulgesetz des Landes Sachsen-Anhalt, Verordnung zur Schulentwicklungsplanung, Verordnung über pauschalierte
   > Gastschulbeiträge
@@ -13252,7 +15565,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -13260,7 +15573,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -13284,7 +15597,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 2018
   > Einrichtungen des SVA Anzahl 37 36 36 35 35 35
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
 
   > - Schaffung eines ausgewogenen Bildungsangebotes im Landkreis
   > - Sicherstellung des Bildungsanspruchs von Kindern und Jugendlichen durch Gewährleistung eines ordnungsgemäßen Unterrichts
@@ -13296,7 +15609,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Sicherstellung des Bildungsanspruchs von Kindern und Jugendlichen durch Gewährleistung eines ordnungsgemäßen Unterrichts
   > bei sachgerechter Ausstattung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
 
   > - Schaffung eines ausgewogenen Bildungsangebotes im Landkreis
   > - Sicherstellung des Bildungsanspruchs von Kindern und Jugendlichen durch Gewährleistung eines ordnungsgemäßen Unterrichts
@@ -13316,18 +15629,11 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Einrichtungen des SVA Anzahl 37 37 37 37 37 37
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 442, Produkt)_
-
-  > Grundzahlen                Einheit
-  >                                        2021
-  >                                                 Plan 2022     Plan 2023    Plan 2024    Plan 2025      Plan 2026
-  > Einrichtungen des SVA      Anzahl          37            37           37           37           37            37
 
 #### Personal
 
@@ -13335,7 +15641,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Hellwig 12,200 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
 
   > Amtsleiterin Frau Hellwig 12,700 VbE
 
@@ -13343,11 +15649,11 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 13,100 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
 
   > Amtsleiter Herr Bareither
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
 
   > 13,600 VbE
   > davon: 0,200 VbE ATZ-Arbeitsphase
@@ -13359,6 +15665,12 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 467, Produkt)_
 
   > 13,400 VbE
+  > davon: 0,200 VbE ATZ-Ruhephase
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 467, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 13,400 VbE
   > davon: 0,200 VbE ATZ-Ruhephase
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 458, Produkt)_
@@ -13404,7 +15716,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > gymnasium in Wettin bzw. dem Schülerwohnheim für überregionale Bildungsgänge der
   > BbS in Leuna.
 
-- **2021** – 24321 - Gastschulbeiträge _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 50, Vorbericht)_
+- **2021** – 24321 - Gastschulbeiträge _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 50, Vorbericht)_
 
   > Erträge 334.074,83 273.500 340.000
   > Aufwendungen 765.981,40 765.000 820.000
@@ -13436,7 +15748,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > nasium in Wettin bzw. dem Schülerwohnheim für überregionale Bildungsgänge der BbS
   > in Leuna.
 
-- **2022** – Produkt 24321 – Gastschulbeiträge _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 47, Produkt)_
+- **2022** – Produkt 24321 – Gastschulbeiträge _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 47, Vorbericht)_
 
   >  Produkt 24321 – Gastschulbeiträge
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
@@ -13465,6 +15777,62 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > richtet, wie z. B. für das Schülerwohnheim der Kunstklassen am Burg-Gymnasium in
   > Wettin bzw. dem Schülerwohnheim für überregionale Bildungsgänge der BbS in Leuna.
 
+#### Tabelle
+
+- **2021** –  Produkt 24321 – Gastschulbeiträge _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 50, Vorbericht)_
+
+
+| in EUR 24321 - Gastschulbeiträge | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 334.074,83 | 273.500 | 340.000 |
+| Aufwendungen | 765.981,40 | 765.000 | 820.000 |
+| Budget - Zuschuss/Überschuss | -431.906,57 | -491.500 | -480.000 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Einrichtungen des SVA | Anzahl | 37 | 37 | 37 | 37 | 37 | 37 |
+
+- **2022** – Produkt 24321 – Gastschulbeiträge _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 47, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2020 |  | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|---|
+|  | 24321 - Gastschulbeiträge |  |  |  |  |
+|  | Erträge | 336.120,05 |  | 340.000 | 340.000 |
+|  | Aufwendungen | 806.958,93 |  | 820.000 | 820.000 |
+|  | Budget - Zuschuss/Überschuss | -470.838,88 |  | -480.000 | -480.000 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 442, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Einrichtungen des SVA | Anzahl | 37 | 37 | 37 | 37 | 37 | 37 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 463, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Einrichtungen des SVA | Anzahl | 37 | 37 | 37 | 37 | 37 | 37 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 467, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Einrichtungen des SVA | Anzahl | 37 | 37 | 37 | 37 | 37 | 37 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 458, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Einrichtungen des SVA | Anzahl | 37 | 37 | 37 | 37 | 37 | 37 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 433, Produkt)_
@@ -13473,7 +15841,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Schulen, Schülerwohnheime, Kreisvolkshochschule, Sporthallen, Medienzentrum, Musikschulen
   > -Hausmeister, Sekretärinen, Hallenwarte, Erzieher, Mitarbeiter KVHS, -Medienzentrum, -Musikschulen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 344, Produkt)_
 
   > - Schüler, Auszubildende,Erziehungsberechtigte, Kursteilnehmer, Sportler
   > - Schulen, Schülerwohnheime, Kreisvolkshochschule, Sporthallen, Medienzentrum, Musikschulen
@@ -13491,7 +15859,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 1 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 24322 Medienzentrum
 
-Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 · 2026: 5 · 2027: 5
+Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 · 2026: 6 · 2027: 5
 
 #### Beschreibung
 
@@ -13507,7 +15875,7 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
   > -Entwicklung und Bereitstellung von Online Medien
   > -Unterstützung der Schulen im Landkreis bei der Gestaltung von Printmedien
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
 
   > Das Medienzentrum nimmt insbesondere folgende Aufgaben wahr:
   > - Planung und Sicherung der Medienversorgung der Einrichtungen des Landkreises (Medienverleih)
@@ -13544,7 +15912,7 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
 
   > Schulen und weitere Bildungs- und Betreuungseinrichtungen im Landkreis
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
 
   > Das Produkt IT Schulen/ Medienzentrum nimmt insbesondere folgende Aufgaben wahr:
   > - Planung, Aufbau und Pflege der IT-Infrastruktur an den Bildungseinrichtungen des Landkreises
@@ -13565,7 +15933,7 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
   > - Planung, Organisation und Durchführung von medienpädagogischen Projekten in Kooperation mit Bildungseinrichtungen
   > - Erstellung von Informationsmaterialien
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
 
   > Schulen und weitere Bildungs- und Betreuungseinrichtungen im Landkreis
 
@@ -13611,7 +15979,7 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -13619,7 +15987,7 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -13639,7 +16007,7 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
   > Intensive Zusammenarbeit mit dem LISA zur Weiterentwicklung des Medienzenzentrums
   > Vernetzung mit Regionalen Institutionen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
 
   > Bereitstellung von Medien und technischen Ausrüstungen, Medienberatung
   > Intensive Zusammenarbeit mit dem LISA zur Weiterentwicklung des Medienzenzentrums
@@ -13651,7 +16019,7 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
 
   > Amtsleiterin Frau Hellwig 1,500 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,000 VbE
   > Produktverantwortlicher Herr Bareither
@@ -13660,11 +16028,11 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
 
   > 16,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
 
   > Amtsleiter Herr Bareither
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 467, Produkt)_
 
   > 17,900 VbE
 
@@ -13675,6 +16043,11 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 471, Produkt)_
 
   > 17,900 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 471, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 17,900 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 462, Produkt)_
 
@@ -13690,7 +16063,7 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
 
   > Schulen und weitere Bildungs-und Betreuungseinrichtungen im Landkreis
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 348, Produkt)_
 
   > Schulen und weitere Bildungs- und Betreuungseinrichtungen im Landkreis
 
@@ -13704,7 +16077,7 @@ Texte je Jahr: 2020: 5 · 2021: 5 · 2022: 0 · 2023: 5 · 2024: 0 · 2025: 5 ·
 
 ### Produkt 27111 Kreisvolkshochschule Saalekreis
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 13 · 2027: 10
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 15 · 2027: 12
 
 #### Beschreibung
 
@@ -13718,7 +16091,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Angegliedert an die Kreisvolkshochschule ist das Medienzentrum, das Pädagogen im täglichen Umgang mit Medien auch in
   > Lernplattformen und Schulnetzwerken unterstützt.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
 
   > Die Kreisvolkshochschule dient der Erwachsenenbildung. Sie bietet ein umfassendes Weiterbildungsangebot an, das sich an den
   > individuellen Bedürfnissen und am gesellschaftlichen Bedarf orientiert und allen Bevölkerungsgruppen einen Zugang zur
@@ -13740,7 +16113,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > alle Weiterbildungsinteressierten ab 16 Jahren im Lande Sachsen-Anhalt und aus der Region
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
 
   > Die Kreisvolkshochschule dient der Erwachsenenbildung. Sie bietet ein umfassendes Weiterbildungsangebot an, das sich an den
   > individuellen Bedürfnissen und am gesellschaftlichen Bedarf orientiert und allen Bevölkerungsgruppen einen Zugang zur
@@ -13748,7 +16121,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > In den Fachbereichen Gesellschaft, Beruf, Sprachen, Gesundheit, Kultur und Spezial werden Bildungsveranstaltungen und Projekte
   > angeboten, die mit medienpädagogischen und digitalen Lernformaten erweitert werden.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
 
   > alle Weiterbildungsinteressierten ab 16 Jahren im Lande Sachsen-Anhalt und aus der Region
 
@@ -13798,7 +16171,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Verordnung zum Gesetz über die Förderung der Erwachsenenbildung im Lande Sachsen-Anhalt
   > Satzung der KVHS, Geschäftsordnung der KVHS, Entgeltordnung der KVHS, Honorarordnung der KVHS
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
 
   > Gesetz über die Förderung der Erwachsenenbildung im Lande Sachsen-Anhalt (EBG)
   > Verordnung zum Gesetz über die Förderung der Erwachsenenbildung im Lande Sachsen-Anhalt
@@ -13810,7 +16183,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Verordnung zum Gesetz über die Förderung der Erwachsenenbildung im Lande Sachsen-Anhalt
   > Satzung der KVHS, Geschäftsordnung der KVHS, Entgeltordnung der KVHS, Honorarordnung der KVHS
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
 
   > Gesetz über die Förderung der Erwachsenenbildung im Lande Sachsen-Anhalt (EBG)
   > Verordnung zum Gesetz über die Förderung der Erwachsenenbildung im Lande Sachsen-Anhalt
@@ -13836,7 +16209,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -13844,7 +16217,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -13875,7 +16248,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Zuschüsse von Land € 91.762,08 90.600,00 87.000,00 87.000,00 87.000,00 87.000,00
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Kursangebotes
   > Erfüllung des Bildungsauftrages gemäß EBG-LSA
@@ -13885,7 +16258,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Kursangebotes
   > Erfüllung des Bildungsauftrages gemäß EBG-LSA
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
 
   > Sicherstellung und Weiterentwicklung eines bedarfsgerechten Kursangebotes
   > Erfüllung des Bildungsauftrages gemäß EBG-LSA
@@ -13904,29 +16277,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 448, Produkt)_
-
-  > 2018
-  > Bewirtungschaftungs-
-  > € -39,54 -53,41 -45,57 -45,57 -45,57 -45,57
-  > kosten je qm
-  > Durchschnittl. Kosten
-  > € -1.260,91 -918,71 -1.012,10 -1.012,10 -1.012,10 -1.012,10
-  > je Kurs
-  > Durchschnittl. Kosten je
-  > € -46,82 -35,60 -39,22 -39,22 -39,22 -39,22
-  > Kursstunde
-  > Durchschnittl. Kurs-
-  > Anzahl 11 10 10 10 10 10
-  > stärke
-  > Durchschnittl. Entgelt
-  > € 15,67 18,13 16,25 16,25 16,25 16,25
-  > je Kursstunde
-  > Zuschüsse vom Land je
-  > € 5,13 5,66 5,44 5,44 5,44 5,44
-  > Kursstunde
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -13939,7 +16290,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Leistungsentgelte KVHS € 290.000,00 406.928,26 266.000,00 304.500,00 304.500,00 304.500,00
   > Zuschüsse von Land € 491.188,47 116.700,00 229.100,00 192.400,00 236.600,00 236.600,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -13959,13 +16310,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Kursstunde
   > € 27,01 7,29 14,32 12,03 14,79 14,79
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 459, Produkt)_
-
-  > Grundzahlen                  Einheit   Ergebnis 2021 Plan 2022   Plan 2023   Plan 2024   Plan 2025    Plan 2026
-  > Anzahl der Kurse             Anzahl           461         620         620          620        620          620
-  > Anzahl der Kursteilnehmer    Anzahl         3.530       6.500        6.500       6.500       6.500       6.500
-  > Gesamtkursstunden            Anzahl         7.393      16.000       16.000      16.000      16.000      16.000
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 448, Produkt)_
@@ -13973,7 +16317,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 10,025 VbE
   > Standortleiterin Frau Peter
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
 
   > Amtsleiterin Frau Hellwig 10,500 VbE
   > Standortleiterin Frau Peter
@@ -13983,12 +16327,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 8,000 VbE
   > davon 1,000 VbE ATZ-Arbeitsphase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Leiter der KVHS Herr Schmidt davon 1,000 VbE ATZ-Arbeitsphase
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
 
   > 8,000 VbE
 
@@ -14001,6 +16345,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 8,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 483, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 8,000 VbE
+  > Leiterin der KVHS Annett Hellwig (m.d.W.d.A.b.) davon 1,000 VbE ATZ-Ruhephase
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 465, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -14012,7 +16362,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Erlaeuterung
 
-- **2026** – Produkt 27111 - Kreisvolkshochschule _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 47, Produkt)_
+- **2026** – Produkt 27111 - Kreisvolkshochschule _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 47, Vorbericht)_
 
   >  Produkt 27111 - Kreisvolkshochschule
   > Besondere Bildungsveranstaltungen der Kreisvolkshochschule Saalekreis z.T. drittmittel-
@@ -14022,7 +16372,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > wirklichen. Ziel ist dabei die Bildungsbeteiligung im Landkreis, insbesondere von benachteilig-
   > ten Personen zu erhöhen.
 
-- **2026** – Produkt 27111 - Kreisvolkshochschule _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 48, Produkt)_
+- **2026** – Produkt 27111 - Kreisvolkshochschule _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 48, Vorbericht)_
 
   > Dafür nutzt die Kreisvolkshochschule Förderprogramme auf Landes- und Bundesebene. Im
   > besonderen Fokus der Bildungsleistungen stehen Kinder und Jugendliche, Menschen mit
@@ -14050,7 +16400,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Rahmenvereinbarung vom September 2022.
   > Das Projekt wird zu 100 v. H. in Höhe von 21,6 TEUR gefördert.
 
-- **2026** – Sprachförderung für Schülerinnen und Schüler mit Migrationshintergrund _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 48, Produkt)_
+- **2026** – Sprachförderung für Schülerinnen und Schüler mit Migrationshintergrund _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 48, Vorbericht)_
 
   > Sprachförderung für Schülerinnen und Schüler mit Migrationshintergrund
   > Maßnahme 13.0113
@@ -14070,7 +16420,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > vertraut gemacht werden. Zudem lernen sie Grundlegendes über den Alltag, z. B. Wohnen,
   > Arbeit, Gesundheit.
 
-- **2026** – Sprachförderung für Schülerinnen und Schüler mit Migrationshintergrund _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 49, Produkt)_
+- **2026** – Sprachförderung für Schülerinnen und Schüler mit Migrationshintergrund _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 49, Vorbericht)_
 
   > Das Projekt wird zu 100 v. H. zzgl. Aufwandspauschale durch den Landesverband der Volks-
   > hochschulen Sachsen-Anhalt e. V. in Höhe von 19,8 TEUR gefördert.
@@ -14097,14 +16447,14 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - 2,0 TEUR Zuschüsse an Friedrich-Bödecker-Kreis e. V. (Vereinbarung vom
   > 17.02.2020)
 
-- **2026** – Leseförderung - hierbei werden Autorenbegegnungen, Lesungen und _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 49, Produkt)_
+- **2026** – Leseförderung - hierbei werden Autorenbegegnungen, Lesungen und _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 49, Vorbericht)_
 
   > Leseförderung - hierbei werden Autorenbegegnungen, Lesungen und
   > Workshops für offene Kinder- und Jugendgruppen sowie Schulklassen
   > gefördert und organisiert.
   > - 1,5 TEUR Zuschuss zum Planetarium (Vereinbarung vom 20.01.2014)
 
-- **2026** – Vorführungen des Planetariums für interessierte Bürger und Schüler des _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 49, Produkt)_
+- **2026** – Vorführungen des Planetariums für interessierte Bürger und Schüler des _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 49, Vorbericht)_
 
   > Vorführungen des Planetariums für interessierte Bürger und Schüler des
   > Landkreises, Projekte speziell für den Schulunterricht
@@ -14115,11 +16465,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 04 - Schulen und Sport > Budget 04-1 Amt für Bildung und Ausbildungsförderung > Produkt 27111 - Kreisvolkshochschule _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 52, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 27111 - Kreisvolkshochschule
-  > Erträge 738.765,87 862.400 748.300
-  > Aufwendungen 555.497,26 698.600 725.600
-  > Budget - Zuschuss/Überschuss 183.268,61 163.800 22.700
   > Besondere Bildungsveranstaltungen der Kreisvolkshochschule Saalekreis z.T. drittmittelfinan-
   > ziert:
   > Die Kreisvolkshochschule Saalekreis hat gemäß ihrer Satzung die Aufgabe, ein thematisch
@@ -14217,13 +16562,102 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Landkreises
   > davon 10,0 TEUR Kunstschulförderung Burg-Gymnasium Wettin
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 448, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungs- kosten je qm | € | -39,54 | -53,41 | -45,57 | -45,57 | -45,57 | -45,57 |
+| Durchschnittl. Kosten je Kurs | € | -1.260,91 | -918,71 | -1.012,10 | -1.012,10 | -1.012,10 | -1.012,10 |
+| Durchschnittl. Kosten je Kursstunde | € | -46,82 | -35,60 | -39,22 | -39,22 | -39,22 | -39,22 |
+| Durchschnittl. Kurs- stärke | Anzahl | 11 | 10 | 10 | 10 | 10 | 10 |
+| Durchschnittl. Entgelt je Kursstunde | € | 15,67 | 18,13 | 16,25 | 16,25 | 16,25 | 16,25 |
+| Zuschüsse vom Land je Kursstunde | € | 5,13 | 5,66 | 5,44 | 5,44 | 5,44 | 5,44 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Kurse | Anzahl | 712 | 620 | 620 | 620 | 620 | 620 |
+| Anzahl der Kursteilnehmer | Anzahl | 7.643 | 6.500 | 6.500 | 6.500 | 6.500 | 6.500 |
+| Aufwendungen KVHS | € | -745.850,49 | -627.500,00 | -568.400,00 | -560.300,00 | -564.800,00 | -564.800,00 |
+| Bewirtschaftungskosten | € | -43.852,76 | -49.400,00 | -48.500,00 | -48.500,00 | -48.500,00 | -48.500,00 |
+| Bruttogrundfläche | qm | 1.084,05 | 1.084,05 | 1.084,05 | 1.084,05 | 1.084,05 | 1.084,05 |
+| Gesamtkursstunden | Anzahl | 18.183 | 16.000 | 16.000 | 16.000 | 16.000 | 16.000 |
+| Leistungsentgelte KVHS | € | 290.000,00 | 406.928,26 | 266.000,00 | 304.500,00 | 304.500,00 | 304.500,00 |
+| Zuschüsse von Land | € | 491.188,47 | 116.700,00 | 229.100,00 | 192.400,00 | 236.600,00 | 236.600,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -40,45 | -45,57 | -44,74 | -44,74 | -44,74 | -44,74 |
+| Durchschnittl. Kosten je Kurs | € | -1.047,54 | -1.012,10 | -916,77 | -903,71 | -910,97 | -910,97 |
+| Durchschnittl. Kosten je Kursstunde | € | -41,02 | -39,22 | -35,53 | -35,02 | -35,30 | -35,30 |
+| Durchschnittl. Kursstärke | Anzahl | 11 | 10 | 10 | 10 | 10 | 10 |
+| Durchschnittl. Entgelt je Kursstunde | € | 22,38 | 16,63 | 19,03 | 19,03 | 19,03 | 19,03 |
+| Zuschüsse vom Land je Kursstunde | € | 27,01 | 7,29 | 14,32 | 12,03 | 14,79 | 14,79 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 459, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Kurse | Anzahl | 461 | 620 | 620 | 620 | 620 | 620 |
+| Anzahl der Kursteilnehmer | Anzahl | 3.530 | 6.500 | 6.500 | 6.500 | 6.500 | 6.500 |
+| Gesamtkursstunden | Anzahl | 7.393 | 16.000 | 16.000 | 16.000 | 16.000 | 16.000 |
+| 1202.80.52 |  |  |  |  |  |  |  |
+| mov |  |  |  |  |  |  |  |
+| )5D6714327CDE067467( |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 480, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Kurse | Anzahl | 707 | 620 | 620 | 620 | 620 | 620 |
+| Anzahl der Kursteilnehmer | Anzahl | 6.794 | 6.500 | 6.500 | 6.500 | 6.500 | 6.500 |
+| Gesamtkursstunden | Anzahl | 13.443 | 16.000 | 16.000 | 16.000 | 16.000 | 16.000 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 483, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Kurse | Anzahl | 553 | 620 | 620 | 620 | 620 | 620 |
+| Anzahl der Kursteilnehmer | Anzahl | 6.226 | 6.500 | 6.500 | 6.500 | 6.500 | 6.500 |
+| Gesamtkursstunden | Anzahl | 10.889 | 16.000 | 16.000 | 16.000 | 16.000 | 16.000 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 04 - Schulen und Sport > Budget 04-1 Amt für Bildung und Ausbildungsförderung > Produkt 27111 - Kreisvolkshochschule >  Produkt 27111 - Kreisvolkshochschule _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 52, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 27111 - Kreisvolkshochschule |  |  |  |
+| Erträge | 738.765,87 | 862.400 | 748.300 |
+| Aufwendungen | 555.497,26 | 698.600 | 725.600 |
+| Budget - Zuschuss/Überschuss | 183.268,61 | 163.800 | 22.700 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 465, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Kurse | Anzahl | 486 | 620 | 450 | 500 | 550 | 570 |
+| Anzahl der Kursteilnehmer | Anzahl | 5.584 | 6.500 | 5.300 | 5.800 | 6.300 | 6.500 |
+| Gesamtkursstunden | Anzahl | 10.612 | 16.000 | 10.000 | 11.000 | 12.000 | 12.500 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 448, Produkt)_
 
   > alle Weiterbildungsinteressierten ab 16 Jahren im Lande Sachsen-Anhalt und aus der Region
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 360, Produkt)_
 
   > alle Weiterbildungsinteressierten ab 16 Jahren im Lande Sachsen-Anhalt und aus der Region
 
@@ -14238,7 +16672,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 36711 Schülerwohnheim Leuna
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -14251,7 +16685,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Entgelte für einen Wohnheimplatz sind in der
   > Entgeltordnung des Saalekreises geregelt.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
 
   > Das Schülerwohnheim beherbergt Schüler, die einen Bildungsgang an den Berufsbildenden Schulen des Saalekreises am
   > Hauptstandort Leuna besuchen und deren Hauptwohnsitz jedoch keine tägliche Hin- und Rückfahrt ermöglicht. Die Begleitung der
@@ -14273,7 +16707,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler, Auszubildende, Erziehungsberechtigte, Ausbildungsbetriebe
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
 
   > Das Schülerwohnheim beherbergt Schüler, die einen Bildungsgang an den Berufsbildenden Schulen des Saalekreises am
   > Hauptstandort Leuna besuchen und deren Hauptwohnsitz jedoch keine tägliche Hin- und Rückfahrt ermöglicht. Die Begleitung der
@@ -14282,7 +16716,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Entgelte für einen Wohnheimplatz sind in der
   > Entgeltordnung des Saalekreises geregelt.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
 
   > Schüler, Auszubildende, Erziehungsberechtigte, Ausbildungsbetriebe
 
@@ -14314,7 +16748,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > SGB VIII
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
 
   > SGB VIII
 
@@ -14322,7 +16756,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > SGB VIII
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
 
   > SGB VIII
 
@@ -14343,7 +16777,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Firmen und Ausbildungsstätten)
   > Festgehalten im SEPL und Erlasslage LSA.
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
 
   > Insofern Pflichtaufgabe zur Vorhaltung von Unterbringungsmöglichkeiten der Schüler für die regional- bzw. länderübergreifenden
   > Fachklassen, soweit diese Bildungsgänge im Rahmen einer freiwilligen Aufgabe vorgehalten werden (für im territorium befindliche
@@ -14357,7 +16791,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Firmen und Ausbildungsstätten)
   > Festgehalten im SEPL und Erlasslage LSA.
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
 
   > Insofern Pflichtaufgabe zur Vorhaltung von Unterbringungsmöglichkeiten der Schüler für die regional- bzw. länderübergreifenden
   > Fachklassen, soweit diese Bildungsgänge im Rahmen einer freiwilligen Aufgabe vorgehalten werden (für im territorium befindliche
@@ -14392,7 +16826,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Bruttogrundfläche qm 2.111,50 2.111,50 2.111,50 2.111,50 2.111,50 2.111,50
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
 
   > Unterstützung des schulischen Bildungs- und Erziehungsauftrages.
   > Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in
@@ -14404,7 +16838,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in
   > Schule und Beruf.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
 
   > Unterstützung des schulischen Bildungs- und Erziehungsauftrages.
   > Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in
@@ -14424,40 +16858,19 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 451, Produkt)_
-
-  > 2018
-  > Bewirtungschaftungs-
-  > € -19,98 -21,64 -23,30 -23,30 -23,30 -23,30
-  > kosten je qm
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -39.928,37 -49.200,00 -43.700,00 -43.700,00 -43.700,00 -43.700,00
   > Bruttogrundfläche qm 2.111,50 2.111,50 2.111,50 2.111,50 2.111,50 2.111,50
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtungschaftungskosten je qm
   > € -18,91 -23,30 -20,70 -20,70 -20,70 -20,70
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 463, Produkt)_
-
-  > Grundzahlen                Einheit                 Plan 2022     Plan 2023     Plan 2024    Plan 2025     Plan 2026
-  >                                        2021
-  > Bewirtschaftungskosten     €          -34.724,08    -40.500,00    -69.200,00   -69.200,00    -69.200,00    -69.200,00
-  > Bruttogrundfläche          qm          2.111,50       2.111,50     2.111,50      2.111,50     2.111,50       2.111,50
-  >                                       Ergebnis
-  > Kennzahlen                 Einheit
-  >                                         2021
-  >                                                    Plan 2022     Plan 2023     Plan 2024    Plan 2025     Plan 2026
-  > Bewirtungschaftungskosten
-  >                           €               -16,45        -19,18        -32,77       -32,77        -32,77        -32,77
-  > je qm
 
 #### Personal
 
@@ -14466,7 +16879,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 5,00 VbE
   > Leiterin Frau Findling
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
 
   > Amtsleiterin Frau Hellwig 5,00 VbE
   > Leiterin Frau Findling
@@ -14475,12 +16888,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 6,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Leiterin Frau Firme
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
 
   > 6,000 VbE
 
@@ -14493,6 +16906,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 6,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 487, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 6,000 VbE
+  > Leiterin Frau Firme
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 469, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -14502,13 +16921,96 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 5,500 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 451, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungs- kosten je qm | € | -19,98 | -21,64 | -23,30 | -23,30 | -23,30 | -23,30 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -39.928,37 | -49.200,00 | -43.700,00 | -43.700,00 | -43.700,00 | -43.700,00 |
+| Bruttogrundfläche | qm | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -18,91 | -23,30 | -20,70 | -20,70 | -20,70 | -20,70 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 463, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -34.724,08 | -40.500,00 | -69.200,00 | -69.200,00 | -69.200,00 | -69.200,00 |
+| Bruttogrundfläche | qm | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -16,45 | -19,18 | -32,77 | -32,77 | -32,77 | -32,77 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -40.330,04 | -83.200,00 | -89.200,00 | -89.200,00 | -89.200,00 | -89.200,00 |
+| Bruttogrundfläche | qm | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 484, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -32,32 | -39,40 | -42,24 | -42,24 | -42,24 | -42,24 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 487, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -45.136,40 | -89.200,00 | -74.500,00 | -74.500,00 | -74.500,00 | -74.500,00 |
+| Bruttogrundfläche | qm | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 487, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -39,40 | -42,24 | -35,28 | -35,28 | -35,28 | -35,28 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 469, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -42.090,52 | -74.500,00 | -67.100,00 | -67.100,00 | -67.100,00 | -67.100,00 |
+| Bruttogrundfläche | qm | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 | 2.111,50 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 469, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -42,24 | -35,28 | -31,78 | -31,78 | -31,78 | -31,78 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 451, Produkt)_
 
   > Schüler, Auszubildende, Erziehungsberechtigte, Ausbildungsbetriebe
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 363, Produkt)_
 
   > Schüler, Auszubildende, Erziehungsberechtigte, Ausbildungsbetriebe
 
@@ -14523,7 +17025,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 36712 Schülerwohnheim Burg Wettin
 
-Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 8 · 2021: 11 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 8
 
 #### Beschreibung
 
@@ -14544,7 +17046,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Im Schülerwohnheim Wettin stehen 40 Wohnheimplätze in 18 Zimmern zur Verfügung. Die privatrechtlich zu entrichtenden Entgelte
   > für einen Wohnheimplatz sind in der Entgeltordnung des Saalekreises geregelt.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
 
   > Das Schülerwohnheim beherbergt Schüler, die das Gymnasium in Wettin und nahezu ausschließlich die Kunstklassen an diesem
   > Gymnasium besuchen und überwiegend nicht aus dem Saalekreis stammen, somit eine Hin- und Rückfahrt nach Hause nicht
@@ -14582,7 +17084,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schüler, Auszubildende, Erziehungsberechtigte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
 
   > Das Schülerwohnheim beherbergt Schüler, die das Gymnasium in Wettin und nahezu ausschließlich die Kunstklassen an diesem
   > Gymnasium besuchen und überwiegend nicht aus dem Saalekreis stammen, somit eine Hin- und Rückfahrt nach Hause nicht
@@ -14599,7 +17101,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Im Schülerwohnheim Wettin stehen 38 Wohnheimplätze in 18 Zimmern zur Verfügung. Die privatrechtlich zu entrichtenden Entgelte
   > für einen Wohnheimplatz sind in der Entgeltordnung des Saalekreises geregelt.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
 
   > Schüler, Auszubildende, Erziehungsberechtigte
 
@@ -14647,7 +17149,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > SGB VIII
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
 
   > SGB VIII
 
@@ -14655,7 +17157,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > SGB VIII
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
 
   > SGB VIII
 
@@ -14675,7 +17177,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Aufgabe. Festgehalten im SEPL und Erlasslage
   > LSA.
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
 
   > Insofern Pflichtaufgabe zur Vorhaltung von Unterbringungsmöglichkeiten der Schüler für die Kunstklassen, ansonsten freiwillige
   > Aufgabe. Festgehalten im SEPL und Erlasslage
@@ -14687,7 +17189,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Aufgabe. Festgehalten im SEPL und Erlasslage
   > LSA.
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
 
   > Insofern Pflichtaufgabe zur Vorhaltung von Unterbringungsmöglichkeiten der Schüler für die Kunstklassen, ansonsten freiwillige
   > Aufgabe. Festgehalten im SEPL und Erlasslage
@@ -14713,7 +17215,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in
   > Schule und Beruf.
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
 
   > Unterstützung des schulischen Bildungs- und Erziehungsauftrages.
   > Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in
@@ -14725,7 +17227,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in
   > Schule und Beruf.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
 
   > Unterstützung des schulischen Bildungs- und Erziehungsauftrages.
   > Betreutes Wohnen und Schaffung möglichst bester Voraussetzungen für das Erreichen des angestrebten Ausbildungszieles in
@@ -14750,41 +17252,19 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 454, Produkt)_
-
-  > 2018
-  > Bewirtungschaftungs-
-  > € -1,31 -41,04 -29,10 -29,10 -29,10 -29,10
-  > kosten je qm
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -49.159,79 -69.500,00 -64.700,00 -64.700,00 -64.700,00 -64.700,00
   > Bruttogrundfläche qm 2.388,00 2.388,00 2.388,00 2.388,00 2.388,00 2.388,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtungschaftungskosten je qm
   > € -20,59 -29.10 -27,09 -27,09 -27,09 -27,09
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 466, Produkt)_
-
-  > Grundzahlen                 Einheit
-  >                                         2021
-  >                                                    Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Bewirtschaftungskosten      €         -59.924,68    -62.400,00   -116.100,00   -116.100,00   -116.100,00   -116.100,00
-  > Bruttogrundfläche           qm          2.388,00      2.388,00     2.388,00      2.388,00      2.388,00       2.388,00
-  >                                        Ergebnis
-  > Kennzahlen                  Einheit
-  >                                          2021
-  >                                                    Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Bewirtungschaftungskosten
-  >                           €               -25,09        -26,13        -48,62        -48,62        -48,62        -48,62
-  > je qm
 
 #### Personal
 
@@ -14793,7 +17273,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 4,475 VbE
   > Leiterin Frau Baufeld
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
 
   > Amtsleiterin Frau Hellwig 4,000 VbE
   > Leiterin Frau Firme
@@ -14803,12 +17283,12 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > 4,000 VbE
   > davon: 1,000 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Leiterin Frau Baufeld
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
 
   > 4,000 VbE
 
@@ -14820,6 +17300,12 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 490, Produkt)_
 
   > 4,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 490, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 4,000 VbE
+  > Leiterin
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 472, Produkt)_
 
@@ -14842,7 +17328,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Bruttogrundfläche qm 2.388,00 2.388,00 2.388,00 2.388,00 2.388,00 2.388,00
   > Ergebnis
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
 
   > Für 2017 und 2018 wurden die Bewirtschaftungskosten und die Werterhaltung im Burg Gymnasium Wettin berücksichtigt
 
@@ -14850,13 +17336,88 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Für 2017 und 2018 wurden die Bewirtschaftungskosten und die Werterhaltung im Burg Gymnasium Wettin berücksichtigt
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 454, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungs- kosten je qm | € | -1,31 | -41,04 | -29,10 | -29,10 | -29,10 | -29,10 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -49.159,79 | -69.500,00 | -64.700,00 | -64.700,00 | -64.700,00 | -64.700,00 |
+| Bruttogrundfläche | qm | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -20,59 | -29.10 | -27,09 | -27,09 | -27,09 | -27,09 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 466, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -59.924,68 | -62.400,00 | -116.100,00 | -116.100,00 | -116.100,00 | -116.100,00 |
+| Bruttogrundfläche | qm | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -25,09 | -26,13 | -48,62 | -48,62 | -48,62 | -48,62 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -78.947,04 | -104.000,00 | -106.000,00 |  | -106.000,00 | -106.000,00 |
+| Bruttogrundfläche | qm | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 487, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -28,98 | -43,55 | -44,39 | -44,39 | -44,39 | -44,39 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 490, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -81.973,89 | -106.000,00 | -99.700,00 | -99.700,00 | -99.700,00 | -99.700,00 |
+| Bruttogrundfläche | qm | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 | 2.388,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 490, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskosten je qm | € | -43,55 | -44,39 | -41,75 | -41,75 | -41,75 | -41,75 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 472, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtungschaftungskoste n je qm | € | -44,39 | -41,75 | -44,14 | -44,14 | -44,14 | -44,14 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 454, Produkt)_
 
   > Schüler, Auszubildende, Erziehungsberechtigte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 366, Produkt)_
 
   > Schüler, Auszubildende, Erziehungsberechtigte
 
@@ -14871,7 +17432,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 42411 Merseburger Rischmühlen-Halle
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -14889,7 +17450,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > -Bühne: 7x14 m, 760 Stühle, 190 Tische,
   > -besondere Räume: Vereinsraum, Fitnessraum, Gewichtheberraum, Boxraum
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
 
   > Die Mehrzweckhalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und
@@ -14925,7 +17486,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
 
   > Die Mehrzweckhalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und
@@ -14939,7 +17500,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > - Bühne: 7x14 m, 760 Stühle, 190 Tische,
   > - besondere Räume: Vereinsraum, Fitnessraum, Gewichtheberraum, Boxraum
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -14981,7 +17542,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -14989,7 +17550,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -15008,7 +17569,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -15018,7 +17579,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -15046,7 +17607,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Bruttogrundfläche qm 2.610,00 2.610,00 2.610,00 2.610,00 2.610,00 2.610,00
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -15121,7 +17682,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   >
   > -65,67
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -15138,38 +17699,18 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 459, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten € -43,97 -53,26 -50,46 -50,46 -50,46 -50,46
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -99.350,58 -131.700,00 -122.600,00 -122.600,00 -122.600,00 -122.600,00
   > Bruttogrundfläche qm 2.610,00 2.610,00 2.610,00 2.610,00 2.610,00 2.610,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2018 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -38,07 -50,46 -46,97 -46,97 -46,97 -46,97
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 469, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                          2021
-  >                                                      Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Bewirtschaftungskosten       €          -48.799,68   -122.100,00   -171.400,00   -171.400,00   -171.400,00   -171.400,00
-  > Bruttogrundfläche            qm          2.610,00       2.610,00     2.610,00      2.610,00      2.610,00       2.610,00
-  >                                        Ergebnis
-  > Kennzahlen                   Einheit
-  >                                          2021
-  >                                                      Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Bewirtschaftungskosten je
-  >                              €              -18,70        -46,78        -65,67        -65,67        -65,67        -65,67
-  > qm
 
 #### Personal
 
@@ -15179,7 +17720,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Objektwart Herr Häcker
   > Objektwart Herr Pasewaldt
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
 
   > Amtsleiterin Frau Hellwig 2,000 VbE
   > Objektwart Herr Häcker
@@ -15189,13 +17730,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Objektwart Herr Häcker
   > Objektwart Herr Pasewaldt
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
 
   > 2,000 VbE
 
@@ -15209,6 +17750,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 493, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,000 VbE
+  > Objektwart Herr Häcker
+  > Objektwart Herr Pasewaldt
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 475, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -15219,13 +17767,96 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 459, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -43,97 | -53,26 | -50,46 | -50,46 | -50,46 | -50,46 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -99.350,58 | -131.700,00 | -122.600,00 | -122.600,00 | -122.600,00 | -122.600,00 |
+| Bruttogrundfläche | qm | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -38,07 | -50,46 | -46,97 | -46,97 | -46,97 | -46,97 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 469, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -48.799,68 | -122.100,00 | -171.400,00 | -171.400,00 | -171.400,00 | -171.400,00 |
+| Bruttogrundfläche | qm | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -18,70 | -46,78 | -65,67 | -65,67 | -65,67 | -65,67 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -108.546,45 | -171.500,00 | -168.000,00 | -168.000,00 | -168.000,00 | -168.000,00 |
+| Bruttogrundfläche | qm | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 490, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -44,02 | -65,71 | -64,37 | -64,37 | -64,37 | -64,37 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 493, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -144.093,33 | -168.000,000 | -161.500,00 | -161.500,00 | -161.500,00 | -161.500,00 |
+| Bruttogrundfläche | qm | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 493, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -65,71 | -64,37 | -61,88 | -61,88 | -61,88 | -61,88 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 475, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -127.191,96 | -161.500,00 | -167.000,00 | -167.000,00 | -167.000,00 | -167.000,00 |
+| Bruttogrundfläche | qm | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 | 2.610,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 475, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -64,37 | -61,88 | -63,98 | -63,98 | -63,98 | -63,98 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 459, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 371, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -15241,7 +17872,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 42412 Mehrzweckhalle Querfurt
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -15257,7 +17888,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Tribüne: vorhanden
   > -besondere Räume: Vereinsraum, Fitnessraum
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
 
   > Die Mehrzweckhalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen bereitgestellt.
@@ -15285,7 +17916,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
 
   > Die Mehrzweckhalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen bereitgestellt.
@@ -15297,7 +17928,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Tribüne: vorhanden
   > - besondere Räume: Vereinsraum, Fitnessraum
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -15335,7 +17966,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -15343,7 +17974,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -15362,7 +17993,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -15372,7 +18003,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -15400,7 +18031,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Bruttogrundfläche qm 2.300,00 2.300,00 2.300,00 2.300,00 2.300,00 2.300,00
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -15410,7 +18041,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -15427,38 +18058,18 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 462, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten € -33,34 -38,39 -30,83 -30,83 -30,83 -30,83
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -67.340,12 -70.900,00 -69.700,00 -69.700,00 -69.700,00 -69.700,00
   > Bruttogrundfläche qm 2.300,00 2.300,00 2.300,00 2.300,00 2.300,00 2.300,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -29,28 -30,38 -30,30 -30,30 -30,30 -30,30
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 472, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                          2021
-  >                                                     Plan 2022     Plan 2023     Plan 2024    Plan 2025     Plan 2026
-  > Bewirtschaftungskosten       €         -64.805,52    -67.800,00    -83.000,00   -83.000,00    -83.000,00    -83.000,00
-  > Bruttogrundfläche            qm          2.300,00     2.300,00      2.300,00      2.300,00     2.300,00       2.300,00
-  >                                        Ergebnis
-  > Kennzahlen                   Einheit
-  >                                          2021
-  >                                                     Plan 2022     Plan 2023     Plan 2024    Plan 2025     Plan 2026
-  > Bewirtschaftungskosten je
-  >                              €             -28,18        -29,48        -36,09       -36,09        -36,09        -36,09
-  > qm
 
 #### Personal
 
@@ -15468,7 +18079,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Objektwart Herr Roeser
   > Objektwart Herr Schubert
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
 
   > Amtsleiterin Frau Hellwig 2,00 VbE
   > Objektwart Herr Roeser
@@ -15478,13 +18089,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,00 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Objektwart Herr Roeser
   > Objektwart Herr Schubert
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
 
   > 2,000 VbE
 
@@ -15498,6 +18109,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 496, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,000 VbE
+  > Objektwart Herr Roeser
+  > Objektwart Herr Schubert
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 478, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -15508,13 +18126,96 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,000 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 462, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -33,34 | -38,39 | -30,83 | -30,83 | -30,83 | -30,83 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -67.340,12 | -70.900,00 | -69.700,00 | -69.700,00 | -69.700,00 | -69.700,00 |
+| Bruttogrundfläche | qm | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -29,28 | -30,38 | -30,30 | -30,30 | -30,30 | -30,30 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 472, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -64.805,52 | -67.800,00 | -83.000,00 | -83.000,00 | -83.000,00 | -83.000,00 |
+| Bruttogrundfläche | qm | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -28,18 | -29,48 | -36,09 | -36,09 | -36,09 | -36,09 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -65.747,12 | -83.300,00 | -90.200,00 | -90.200,00 | -90.200,00 | -90.200,00 |
+| Bruttogrundfläche | qm | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 493, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -25,47 | -36,22 | -39,22 | -39,22 | -39,22 | -39,22 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 496, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -80.421,15 | -90.200,00 | -98.800,00 | -98.800,00 | -98.800,00 | -98.800,00 |
+| Bruttogrundfläche | qm | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 496, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -336,22 | -39,22 | -42,96 | -42,96 | -42,96 | -42,96 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 478, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -90.124,01 | -98.800,00 | -103.400,00 | -103.400,00 | -103.400,00 | -103.400,00 |
+| Bruttogrundfläche | qm | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 | 2.300,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 478, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -39,22 | -42,96 | -44,96 | -44,96 | -44,96 | -44,96 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 462, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 374, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -15530,7 +18231,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 42413 Turnhalle Dürerstraße Merseburg
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -15545,7 +18246,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Parkplatz: vorhanden
   > -besondere Räume: Vereinsraum, Fitness-Gymnastikraum
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
 
   > Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen bereitgestellt.
@@ -15571,7 +18272,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
 
   > Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen bereitgestellt.
@@ -15582,7 +18283,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Parkplatz: vorhanden
   > - besondere Räume: Vereinsraum, Fitness- Gymnastikraum
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -15618,7 +18319,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -15626,7 +18327,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -15645,7 +18346,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -15655,7 +18356,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -15683,7 +18384,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Bruttogrundfläche qm 2.320.30 2.320,30 2.320.30 2.320.30 2.320.30 2.320.30
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -15693,7 +18394,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -15710,38 +18411,18 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 465, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten € -19,59 -22,54 -25,6 -25,6 -25,6 -25,6
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -47.015,80 -59.400,00 -53.600,00 -53.600,00 -53.600,00 -53.600,00
   > Bruttogrundfläche qm 2.320.30 2.320,30 2.320.30 2.320.30 2.320.30 2.320.30
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -20,26 -25,60 -23,10 -23,10 -23,10 -23,10
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 475, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                          2021
-  >                                                     Plan 2022     Plan 2023     Plan 2024    Plan 2025     Plan 2026
-  > Bewirtschaftungskosten       €         -39.961,28    -48.000,00    -71.600,00   -71.600,00    -71.600,00    -71.600,00
-  > Bruttogrundfläche            qm          2.320.00     2.320,00      2.320.00      2.320.00     2.320.00       2.320.00
-  >                                        Ergebnis
-  > Kennzahlen                   Einheit
-  >                                          2021
-  >                                                     Plan 2022     Plan 2023     Plan 2024    Plan 2025     Plan 2026
-  > Bewirtschaftungskosten je
-  >                              €             -17,22        -20,69        -30,86       -30,86        -30,86       -30,86
-  > qm
 
 #### Personal
 
@@ -15750,7 +18431,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 1,000 VbE
   > Objektwart Herr Zimmermann
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,000 VbE
   > Objektwart Herr Zimmermann
@@ -15759,12 +18440,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Objektwart Herr Zimmermann
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
 
   > 1,000 VbE
 
@@ -15777,6 +18458,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 499, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,000 VbE
+  > Objektwart Herr Zimmermann
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 481, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -15786,13 +18473,96 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,000 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 465, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -19,59 | -22,54 | -25,6 | -25,6 | -25,6 | -25,6 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -47.015,80 | -59.400,00 | -53.600,00 | -53.600,00 | -53.600,00 | -53.600,00 |
+| Bruttogrundfläche | qm | 2.320.30 | 2.320,30 | 2.320.30 | 2.320.30 | 2.320.30 | 2.320.30 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -20,26 | -25,60 | -23,10 | -23,10 | -23,10 | -23,10 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 475, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -39.961,28 | -48.000,00 | -71.600,00 | -71.600,00 | -71.600,00 | -71.600,00 |
+| Bruttogrundfläche | qm | 2.320.00 | 2.320,00 | 2.320.00 | 2.320.00 | 2.320.00 | 2.320.00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -17,22 | -20,69 | -30,86 | -30,86 | -30,86 | -30,86 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -55.139,51 | -78.500,00 | -74.600,00 | -74.600,00 | -74.600,00 | -74.600,00 |
+| Bruttogrundfläche | qm |  | 2.320,00 |  |  |  |  |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 496, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -20,12 | -33,84 | -32,16 | -32,16 | -32,16 | -32,16 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 499, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -67.037,37 | -74.600,00 | -73.400,00 | -73.400,00 | -73.400,00 | -73.400,00 |
+| Bruttogrundfläche | qm |  | 2.320,00 |  |  |  |  |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 499, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2029 |
+|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -33,84 | -32,16 | -31,64 | -31,64 | -31,64 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 481, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -61.904,45 | -73.400,00 | -78.800,00 | -78.800,00 | -78.800,00 | -78.800,00 |
+| Bruttogrundfläche | qm |  | 2.320,00 |  |  |  |  |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 481, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -32,16 | -31,64 | -33,97 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 465, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 377, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -15807,7 +18577,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 42414 Sporthalle Wettin
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -15824,7 +18594,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Tribüne: vorhanden
   > -besondere Räume: Vereinsraum, Fitnessraum, Kegelbahn
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
 
   > Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen
@@ -15854,7 +18624,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
 
   > Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen
@@ -15867,7 +18637,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Tribüne: vorhanden
   > - besondere Räume: Vereinsraum, Fitnessraum, Kegelbahn
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -15907,7 +18677,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -15915,7 +18685,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -15934,7 +18704,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -15944,7 +18714,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -15972,7 +18742,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Bruttogrundfläche qm 2.582,00 2.582,00 2.582,00 2.582,00 2.582,00 2.582,00
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -15982,7 +18752,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -15999,38 +18769,18 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 468, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten € -24,84 -26,99 -28,35 -28,35 -28,35 -28,35
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -62.914,73 -73.200,00 -72.000,00 -72.000,00 -72.000,00 -72.000,00
   > Bruttogrundfläche qm 2.582,00 2.582,00 2.582,00 2.582,00 2.582,00 2.582,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -24,37 -28,35 -27.89 -27.89 -27.89 -27.89
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 478, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                          2021
-  >                                                     Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Bewirtschaftungskosten       €         -52.237,35    -63.700,00   -113.700,00   -113.700,00   -113.700,00   -113.700,00
-  > Bruttogrundfläche            qm          2.582,00     2.582,00      2.582,00      2.582,00      2.582,00       2.582,00
-  >                                        Ergebnis
-  > Kennzahlen                   Einheit
-  >                                          2021
-  >                                                     Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Bewirtschaftungskosten je
-  >                              €            -20,23         -24,67        -44,04        -44,04        -44,04       -44,04
-  > qm
 
 #### Personal
 
@@ -16044,12 +18794,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,513 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Objektwart Herr Schwertfeger, Herr Veit
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
 
   > 1,600 VbE
 
@@ -16062,6 +18812,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,600 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 502, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,600 VbE
+  > Objektwart Herr Schwertfeger, Herr Veit
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 484, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -16071,19 +18827,102 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,600 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 468, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -24,84 | -26,99 | -28,35 | -28,35 | -28,35 | -28,35 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -62.914,73 | -73.200,00 | -72.000,00 | -72.000,00 | -72.000,00 | -72.000,00 |
+| Bruttogrundfläche | qm | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -24,37 | -28,35 | -27.89 | -27.89 | -27.89 | -27.89 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 478, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -52.237,35 | -63.700,00 | -113.700,00 | -113.700,00 | -113.700,00 | -113.700,00 |
+| Bruttogrundfläche | qm | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -20,23 | -24,67 | -44,04 | -44,04 | -44,04 | -44,04 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -78.457,66 | -103.700,00 | -102.800,00 | -102.800,00 | -102.800,00 | -102.800,00 |
+| Bruttogrundfläche | qm | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 499, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -27,41 | -40,16 | -39,81 | -39,81 | -39,81 | -39,81 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 502, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -79.321,47 | -102.800,00 | -99.200,00 | -99.200,00 | -99.200,00 | -99.200,00 |
+| Bruttogrundfläche | qm | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 502, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -40,16 | -39,81 | -38,42 | -38,42 | -38,42 | -38,42 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 484, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -81.159,75 | -99.200,00 | -105.300,00 | -105.300,00 | -105.300,00 | -105.300,00 |
+| Bruttogrundfläche | qm | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 | 2.582,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 484, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -39,81 | -38,42 | -40,78 | -40,78 | -40,78 | -40,78 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 468, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2021** – Fortsetzung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+- **2021** – Fortsetzung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
 
   > Produktverantwortung Personaleinsatz Personaleinsatz
   > Amtsleiterin Frau Hellwig 1,500 VbE
   > Objektwart Herr Muhrenholz
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 380, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -16098,7 +18937,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 42415 Sporthalle Landsberg
 
-Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 8 · 2021: 11 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 10 · 2026: 11 · 2027: 10
 
 #### Beschreibung
 
@@ -16114,7 +18953,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Parkplatz: vorhanden
   > -Tribüne: vorhanden
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
 
   > Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen
@@ -16142,7 +18981,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
 
   > Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen
@@ -16154,7 +18993,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Parkplatz: vorhanden
   > - Tribüne: vorhanden
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -16192,7 +19031,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -16200,7 +19039,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -16219,7 +19058,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -16229,7 +19068,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -16251,7 +19090,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Absicherung des Schulsports
   > -Förderung des Freizeit-und Wettkampfsportes
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsportes
@@ -16261,7 +19100,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsportes
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsportes
@@ -16278,38 +19117,18 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 471, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten € -31,25 -34,97 -34,13 -34,13 -34,13 -34,13
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -88.518,84 -88.900,00 -85.700,00 -85.700,00 -85.700,00 -85.700,00
   > Bruttogrundfläche qm 2.605,00 2.605,00 2.605,00 2.605,00 2.605,00 2.605,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -33,98 -34,13 -32,90 -32,90 -32,90 -32,90
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 481, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                          2021
-  >                                                     Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Bewirtschaftungskosten       €         -68.394,08    -78.500,00   -122.300,00   -122.300,00   -122.300,00   -122.300,00
-  > Bruttogrundfläche            qm          2.605,00     2.605,00      2.605,00      2.605,00      2.605,00       2.605,00
-  >                                        Ergebnis
-  > Kennzahlen                   Einheit
-  >                                          2021
-  >                                                     Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Bewirtschaftungskosten je
-  >                              €            -26.25         -30,13        -46,95        -46,95        -46,95       -46,95
-  > qm
 
 #### Personal
 
@@ -16319,7 +19138,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Objektwart Herr Blanco
   > Objektwärtin Frau Walter
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,500 VbE
   > Objektwart Herr Blanco
@@ -16329,12 +19148,12 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 1,513 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Objektwart Herr Blanco, Herr Thümig
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
 
   > 1,513 VbE
 
@@ -16346,6 +19165,12 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 505, Produkt)_
 
   > 1,513 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 505, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 1,513 VbE
+  > Objektwart Herr Blanco, Herr Thümig
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 487, Produkt)_
 
@@ -16369,7 +19194,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Bruttogrundfläche qm 2.605,00 2.605,00 2.605,00 2.605,00 2.605,00 2.605,00
   > Ergebnis
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
 
   > geplante Baumaßnahmen
   > 2020 Planung und Ausführung Schallschutz
@@ -16379,7 +19204,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > geplante Baumaßnahmen
   > 2020 Planung und Ausführung Schallschutz
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
 
   > geplante Baumaßnahmen
   > 2020 Planung und Ausführung Schallschutz
@@ -16394,13 +19219,96 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > geplante Baumaßnahmen
   > 2020 Planung und Ausführung Schallschutz
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 471, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -31,25 | -34,97 | -34,13 | -34,13 | -34,13 | -34,13 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -88.518,84 | -88.900,00 | -85.700,00 | -85.700,00 | -85.700,00 | -85.700,00 |
+| Bruttogrundfläche | qm | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -33,98 | -34,13 | -32,90 | -32,90 | -32,90 | -32,90 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 481, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -68.394,08 | -78.500,00 | -122.300,00 | -122.300,00 | -122.300,00 | -122.300,00 |
+| Bruttogrundfläche | qm | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -26.25 | -30,13 | -46,95 | -46,95 | -46,95 | -46,95 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -75.519,86 | -120.600,00 | -109.800,00 | -109.800,00 | -109.800,00 | -109.800,00 |
+| Bruttogrundfläche | qm | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 502, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -27,83 | -46,30 | -42,15 | -42,15 | -42,15 | -42,15 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 505, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -114.483,25 | -109.800,00 | -121.200,00 | -121.200,00 | -121.200,00 | -121.200,00 |
+| Bruttogrundfläche | qm | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 505, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -46,30 | -42,15 | -46,53 | -46,53 | -46,53 | -46,53 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 487, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -114.200,22 | -121.200,00 | -119.800,00 | -119.800,00 | -119.800,00 | -119.800,00 |
+| Bruttogrundfläche | qm | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 | 2.605,00 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 487, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -42,15 | -46,53 | -45,99 | -45,99 | -45,99 | -45,99 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 471, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 383, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -16415,7 +19323,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 42416 Zweifeldsporthalle Bad Dürrenberg
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -16429,7 +19337,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Art der Halle: Zwei-Feldsporthalle (trennbar)
   > -Parkplatz: vorhanden
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
 
   > Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen
@@ -16453,7 +19361,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
 
   > Die Sporthalle wird durch den Landkreis zur Absicherung des Schulsports, zur Unterstützung des Vereinssports sowie zur
   > Durchführung von Sport- und Kulturveranstaltungen
@@ -16463,7 +19371,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Art der Halle: Zwei-Feldsporthalle (trennbar)
   > - Parkplatz: vorhanden
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -16497,7 +19405,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen-Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -16505,7 +19413,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
 
   > Schulgesetz des Landes Sachsen- Anhalt, Sporthallenordnung, Entgeltordnung des Landkreises
 
@@ -16524,7 +19432,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -16534,7 +19442,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
 
   > Pflichtaufgabe für Schulsport
   > freiwillige Aufgabe für Vereinssport
@@ -16562,7 +19470,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Bruttogrundfläche qm 1.797,33 1.797,33 1.797,33 1.797,33 1.797,33 1.797,33
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -16572,7 +19480,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
 
   > - Absicherung des Schulsports
   > - Förderung des Freizeit- und Wettkampfsports
@@ -16589,38 +19497,18 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 474, Produkt)_
-
-  > 2018
-  > Bewirtschaftungskosten € -16,89 -32,10 -32,88 -32,88 -32,88 -32,88
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -52.500,77 -59.000,00 -58.900,00 -58.900,00 -58.900,00 -58.900,00
   > Bruttogrundfläche qm 1.797,33 1.797,33 1.797,33 1.797,33 1.797,33 1.797,33
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bewirtschaftungskosten € -29,21 -32,83 -25,38 -25,38 -25,38 -25,38
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 484, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                          2021
-  >                                                     Plan 2022     Plan 2023     Plan 2024    Plan 2025     Plan 2026
-  > Bewirtschaftungskosten       €         -46.865,03    -55.700,00    -63.500,00   -63.500,00    -63.500,00    -63.500,00
-  > Bruttogrundfläche            qm          2.320,30      2.320,30     2.320,30      2.320,30     2.320,30       2.320,30
-  >                                        Ergebnis
-  > Kennzahlen                   Einheit
-  >                                          2021
-  >                                                     Plan 2021     Plan 2023     Plan 2024    Plan 2025     Plan 2026
-  > Bewirtschaftungskosten je
-  >                              €            -20,20         -24,01        -27,37       -27,37        -27,37       -27,37
-  > qm
 
 #### Personal
 
@@ -16630,7 +19518,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Objektwart Herr Aue
   > Objektwart Herr Pilz
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
 
   > Amtsleiterin Frau Hellwig 1,500 VbE
   > Objektwart Herr Aue
@@ -16640,12 +19528,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 1,513 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Objektwart Herr Pilz, Herr Aue
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
 
   > 2,026 VbE
 
@@ -16658,6 +19546,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,026 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 508, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 2,026 VbE
+  > Objektwart Herr Pilz, Herr Aue
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 490, Produkt)_
 
   > Amtsleiter Herr Bareither
@@ -16667,13 +19561,96 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,401 VbE
 
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 474, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -16,89 | -32,10 | -32,88 | -32,88 | -32,88 | -32,88 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -52.500,77 | -59.000,00 | -58.900,00 | -58.900,00 | -58.900,00 | -58.900,00 |
+| Bruttogrundfläche | qm | 1.797,33 | 1.797,33 | 1.797,33 | 1.797,33 | 1.797,33 | 1.797,33 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -29,21 | -32,83 | -25,38 | -25,38 | -25,38 | -25,38 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 484, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -46.865,03 | -55.700,00 | -63.500,00 | -63.500,00 | -63.500,00 | -63.500,00 |
+| Bruttogrundfläche | qm | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2021 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -20,20 | -24,01 | -27,37 | -27,37 | -27,37 | -27,37 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -48.716,55 |  | -72.000,00 | -72.000,00 | -72.000,00 | -72.000,00 |
+| Bruttogrundfläche | qm | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 505, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -31,03 | -31,03 | -33,75 | -33,75 | -33,75 | -33,75 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 508, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -71.725,72 | -78.300,00 | -78.300,00 | -78.300,00 | -78.300,00 | -78.300,00 |
+| Bruttogrundfläche | qm | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 508, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -31,03 | -33,75 | -33,75 | -33,75 | -33,75 | -33,75 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 490, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten | € | -70.052,42 | -78.300,00 | -80.800,00 | -80.800,00 | -80.800,00 | -80.000,00 |
+| Bruttogrundfläche | qm | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 | 2.320,30 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 490, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bewirtschaftungskosten je qm | € | -33,75 | -33,75 | -34,82 | -34,82 | -34,82 | -34,82 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 474, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 386, Produkt)_
 
   > Schüler, Kinder und Jugendliche; freie Träger, Verbände und Vereine
 
@@ -16688,21 +19665,25 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ## 04-2 Amt für Bildung und Ausbildungsförderung - Bau
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 1
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 2
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 04 - Schulen und Sport > Budget 04-2 Amt für Bildung und Ausbildungsförderung - Bau _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 55, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 04-2 Amt für Bildung und
-  > Ausbildungsförderung - Bau
-  > Erträge 690.255,06 1.425.700 0
-  > Aufwendungen 8.263.356,11 8.619.400 10.393.800
-  > Budget - Zuschuss/Überschuss -7.573.101,05 -7.193.700 -10.393.800
   > Für die Unterhaltung von Gebäuden und baulichen Anlagen im Bereich Schulen und Sport sind
   > im HHJ 2027 3.200,1 TEUR mehr Haushaltsmittel veranschlagt.
   > Dies resultiert im Wesentlichen daraus, dass im HHJ 2027 keine Erträge aus der Auflösung von
   > Rückstellungen geplant sind, aus dem Rückbau der Containeranlage 1 und Ersatz durch eine
   > 2-etagige Containeranlage in der GB-Schule Merseburg/Mücheln sowie aus erforderlichen
   > Brandschutzmaßnahmen an Schulobjekten.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 04 - Schulen und Sport > Budget 04-2 Amt für Bildung und Ausbildungsförderung - Bau _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 55, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 04-2 Amt für Bildung und Ausbildungsförderung - Bau |  |  |  |
+| Erträge | 690.255,06 | 1.425.700 | 0 |
+| Aufwendungen | 8.263.356,11 | 8.619.400 | 10.393.800 |
+| Budget - Zuschuss/Überschuss | -7.573.101,05 | -7.193.700 | -10.393.800 |

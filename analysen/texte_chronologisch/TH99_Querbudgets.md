@@ -2,15 +2,15 @@
 
 Verwaltungstexte 2020–2027 wörtlich, zugeordnet nach Stand HH 2027 (Überleitung: `data/texte/ueberleitung_produkt_amt_budget.csv`). Keine Auswertung.
 
-Texte je Jahr: 2020: 5 · 2021: 19 · 2022: 9 · 2023: 1 · 2024: 7 · 2025: 0 · 2026: 14 · 2027: 12
+Texte je Jahr: 2020: 7 · 2021: 28 · 2022: 18 · 2023: 5 · 2024: 13 · 2025: 0 · 2026: 21 · 2027: 27
 
 ## 99-1 Personal
 
-Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 · 2026: 11 · 2027: 6
+Texte je Jahr: 2020: 6 · 2021: 24 · 2022: 16 · 2023: 3 · 2024: 11 · 2025: 0 · 2026: 17 · 2027: 16
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 10, Amt)_
+- **2020** – 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 10, Vorbericht)_
 
   > Erträge 1.113.405,80 752.400 839.700 87.300
   > Aufwendungen 53.426.468,82 54.162.000 55.505.400 1.343.400
@@ -40,7 +40,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > zierung der Stellenanzahl kann den Anstieg der Tarifsteigerungen und der Stufensteige-
   > rungen innerhalb der tariflichen Eingruppierung nicht ausgleichen.
 
-- **2020** – 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 11, Amt)_
+- **2020** – 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 11, Vorbericht)_
 
   > Hintergründe für die Kostensteigerungen in den zurückliegenden Jahren sind vor allem
   > - die stetigen Tarifsteigerungen und Stufenanstiege
@@ -92,7 +92,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > langer Dauer, jedoch aktuell zu nutzen.
   > 1 Quelle: http://oeffentlicher-dienst.info/tvoed/vka/a/2020/a/erhoehungswerte.html
 
-- **2020** – 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 12, Amt)_
+- **2020** – 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 12, Vorbericht)_
 
   > Die Annahmen der Fluktuation sind durch die Pandemie verändert und waren so nicht
   > vorhersehbar. Zukünftige Planungen müssen neu eingeschätzt werden. Es entsteht daher
@@ -139,7 +139,33 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > 2
   > Quelle: http://oeffentlicher-dienst.info/tvoed/tr/2018/
 
-- **2020** – 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 13, Amt)_
+- **2020** – 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 12, Vorbericht)_
+
+
+| Prozentuale Tarifsteigerung TVöD VKA 2017 nach 2020 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| (ohne Stufenveränderungen) |  |  |  |  |  |  |
+| EG | 1 | 2 | 3 | 4 | 5 | 6 |
+| E 15 | 10,95 % | 6,80 % | 10,33 % | 6,80 % | 6,80 % | 6,80 % |
+| E 14 | 10,93 % | 6,80 % | 9,34 % | 9,64 % | 6,80 % | 6,91 % |
+| E 13 | 10,92 % | 8,09 % | 11,34 % | 9,99 % | 6,80 % | 6,80 % |
+| E 12 | 10,86 % | 10,38 % | 7,43 % | 7,65 % | 6,80 % | 6,80 % |
+| E 11 | 10,73 % | 9,92 % | 11,14 % | 9,41 % | 6,80 % | 6,80 % |
+| E 10 | 10,60 % | 8,12 % | 9,04 % | 10,51 % | 6,80 % | 6,80 % |
+| E 9c | 10,61 % | 9,54 % | 7,59 % | 8,65 % | 7,05 % | 8,50 % |
+| E 9b | 13,41 % | 10,37 % | 9,76 % | 9,24 % | 6,70 % | 7,13 % |
+| E 9a | 9,36 % | 6,70 % | 6,79 % | 6,70 % | 6,70 % | 6,72 % |
+| E 8 | 10,42 % | 6,80 % | 6,80 % | 7,23 % | 7,51 % | 7,02 % |
+| E 7 | 10,37 % | 8,35 % | 6,80 % | 6,80 % | 7,65 % | 6,80 % |
+| E 6 | 10,36 % | 7,00 % | 6,80 % | 6,80 % | 8,09 % | 7,28 % |
+| E 5 | 10,30 % | 7,08 % | 6.80 % | 6,80 % | 7,66 % | 7,44 % |
+| E 4 | 10,29 % | 7,52 % | 7,10 % | 7,10 % | 7,10 % | 7,10 % |
+| E 3 | 10,27 % | 8,22 % | 7,36 % | 7,36 % | 7,36 % | 7,36 % |
+| E 2 | 10,21 % | 8.,9 % | 8,06 % | 8,06 % | 8,06 % | 8,06 % |
+| E 1 | - | 10,20 % | 10,20 % | 10,20 % | 10,20 % | 10,20 % |
+| Durchschnittliche Erhöhung: 7,5 % |  |  |  |  |  |  |
+
+- **2020** – 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 13, Vorbericht)_
 
   > Mit den gewonnenen Ärzten besteht zugleich die Möglichkeit, den kommenden Wechsel in
   > der Leitung des Gesundheitsamtes sicherzustellen und die entsprechenden Fortbildungs-
@@ -161,12 +187,21 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Querbudget 99-8 IT Miete & Wartung
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
-- **2021** – Querbudget 99-1 Personal _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
+- **2020** – Querbudget 99-8 IT Miete & Wartung _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 13, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+| 99-8 IT Miete & Wartung Erträge | keine Ergebnisse, da Querbudget | 0 | 0 | 0 |
+| Aufwendungen | erst ab 2020 | 750.000 | 878.700 | 128.700 |
+| Budget - Zuschuss/Überschuss | existiert | -750.000 | -878.700 | -128.700 |
+
+- **2021** – Querbudget 99-1 Personal _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
 
   > in EUR
   > Ergebnis 2019 Plan 2020 Plan 2021
 
-- **2021** – 99-1 Personal _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
+- **2021** – 99-1 Personal _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
 
   > 1.048.889,13 839.700 688.500
   > Erträge
@@ -177,13 +212,13 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Der Stellenplan der Kreisverwaltung Saalekreis für das Jahr 2021 umfasst insgesamt
   > folgende Stellen:
 
-- **2021** – Stellen (30.06.) _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
+- **2021** – Stellen (30.06.) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
 
   > anteilige Besetzung
   > 89,37% 90,34% 88,97% 89,08% 90,24%
   > (30.06.)
 
-- **2021** – Differenz _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
+- **2021** – Differenz _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
 
   > Stellenart 2021 2020 2019 2018 2017
   > 2020 -
@@ -206,11 +241,34 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > -0,450 -4,175 -18,850 -8,251
   > Dauerstellen
 
-- **2021** – Ist-Besetzung der Soll- _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
+- **2021** – Ist-Besetzung der Soll- _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
 
   > 809,798 818,981 810,265 828,076 846,359
 
-- **2021** – Systematik des Stellenplans _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 35, Vorbericht)_
+- **2021** – Erläuterungen zu den Budgets – Ergebnishaushalt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
+
+
+| Querbudget 99-1 Personal in EUR 99-1 Personal | Ergebnis 2019 | Plan 2020 | Plan 2021 |
+|---|---|---|---|
+|  | 1.048.889,13 | 839.700 | 688.500 |
+| Erträge |  |  |  |
+| Aufwendungen | 53.426.550,16 | 55.505.400 | 59.041.300 |
+| Budget - Zuschuss/Überschuss | -52.377.661,03 | -54.665.700 | -58.352.800 |
+
+- **2021** – Planstellen Beamte _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 34, Vorbericht)_
+
+
+|  | 8,000 | 9,000 | 8,850 | 9,850 | 9,850 | -1,000 |
+|---|---|---|---|---|---|---|
+| Sondervermögen |  |  |  |  |  |  |
+| Stellen Beschäftigte | 757,141 | 754,591 | 754,766 | 770,616 | 775,867 | 2,550 |
+| Stellen Beschäftigte |  |  |  |  |  |  |
+|  | 0,000 | 0,000 | 0,000 | 1,000 | 1,000 | 0,000 |
+| Sondervermögen |  |  |  |  |  |  |
+| Dauerstellen gesamt | 906,141 | 906,591 | 910,766 | 929,616 | 937,867 | -0,450 |
+| davon neue Stellen | 0,000 | 0,000 | 0,000 | 29,500 |  |  |
+
+- **2021** – Systematik des Stellenplans _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 35, Vorbericht)_
 
   > Der Stellenplan 2020 wird unter Beachtung der Grundsätze des § 5 KomHVO LSA und §
   > 76 KVG LSA aufgestellt. Er umfasst sämtliche Planstellen (Beamtenstellen) und Stellen
@@ -221,7 +279,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Nachtragshaushaltsplans bei erheblichen Änderungen (§ 7 I S. 1 KomHVO) bleibt davon
   > unberührt.
 
-- **2021** – Stellenentwicklung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 35, Vorbericht)_
+- **2021** – Stellenentwicklung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 35, Vorbericht)_
 
   > Der Landkreis Saalekreis baut seit 2018 kontinuierlich dauerhaft ausgebrachte Stellen
   > und Planstellen ab. Mit einer Reduzierung von insgesamt 0,45 Dauerstellenanteilen fällt
@@ -276,7 +334,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > dauerhaften Tätigkeit weg. Der Bedarf an Einarbeitungsstellen ist weiterhin groß. Dies ist
   > überwiegend der gestiegenen Anfrage nach Altersteilzeit-Modellen geschuldet.
 
-- **2021** – Durchschnittliche Stellenbesetzung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 36, Vorbericht)_
+- **2021** – Durchschnittliche Stellenbesetzung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 36, Vorbericht)_
 
   > Mit Stand 30.06.2020 waren von den ausgebrachten (Soll-)Stellen insgesamt rund 810
   > Stellen besetzt. Damit liegt die durchschnittliche Stellenbesetzung bei unter 90 %. Dies
@@ -303,7 +361,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > kraft zur Verfügung.
   > Die nachfolgende Abbildung verdeutlicht dies anhand der Sollarbeitstage.
 
-- **2021** – Abbildung 3 - verfügbare Personalkapazitäten in Arbeitstagen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 37, Vorbericht)_
+- **2021** – Abbildung 3 - verfügbare Personalkapazitäten in Arbeitstagen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 37, Vorbericht)_
 
   > Mit Blick auf die Personalentwicklung der Kreisverwaltung in den kommenden Jahren
   > behält das Thema Einarbeitung von Beschäftigten weiterhin große Bedeutung. Rund 260
@@ -311,7 +369,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > dabei noch nicht berücksichtigt, jedoch der Regelfall. Damit können sich die in 2022 und
   > 2023 erwarteten Abgänge bereits auf das Haushaltsjahr 2021 verschieben.
 
-- **2021** – Personalabgang durch Erreichen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 37, Vorbericht)_
+- **2021** – Personalabgang durch Erreichen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 37, Vorbericht)_
 
   > der Regelaltersgrenze Stand 30.06.2020
   > 45
@@ -349,7 +407,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030
   > Ausscheidende Mitarbeiter 12 11 23 41 17 24 20 25 20 27 38
 
-- **2021** – Abbildung 4 - altersbedingte Personalabgänge _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 37, Vorbericht)_
+- **2021** – Abbildung 4 - altersbedingte Personalabgänge _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 37, Vorbericht)_
 
   > Die Wiederbesetzung freiwerdender Stellen wird stets im Einzelfall geprüft. Dabei stehen
   > die Sicherung der Pflichtaufgaben und eine effiziente Aufgabenerledigung im Fokus.
@@ -377,7 +435,33 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > zierung der Stellenanzahl konnte den Anstieg der Tarifsteigerungen und der
   > Stufensteigerungen innerhalb der tariflichen Eingruppierung bislang nicht ausgleichen.
 
-- **2021** – Abbildung 5 - Personalkostenentwicklung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 38, Vorbericht)_
+- **2021** – 12     11 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 37, Vorbericht)_
+
+
+|  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ausscheidende Mitarbeiter | 12 | 11 | 23 | 41 | 17 | 24 | 20 | 25 | 20 | 27 | 38 |
+
+- **2021** – Abbildung 3 - verfügbare Personalkapazitäten in Arbeitstagen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 37, Vorbericht)_
+
+> Kreisdiagramm „Personalkapazitäten in Arbeitstagen“ (Werte im Diagramm beschriftet):
+
+| Segment | Arbeitstage |
+|---|---|
+| abzüglich Teilzeiten | 25.549 |
+| abzüglich Krankentage (Wert 2019) | 22.544 |
+| abzüglich Urlaubstage (Jahres-Durchschnitt) | 30.488 |
+| Verfügbare Personalkapazitäten (Netto) | 161.768 |
+
+- **2021** – Abbildung 4 - altersbedingte Personalabgänge _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 37, Vorbericht)_
+
+> Säulendiagramm „Personalabgang durch Erreichen der Regelaltersgrenze Stand 30.06.2020“, Achse: Anzahl der ausscheidenden Mitarbeiter (Werte im Diagramm beschriftet):
+
+| Jahr | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ausscheidende Mitarbeiter | 12 | 11 | 23 | 41 | 17 | 24 | 20 | 25 | 20 | 27 | 38 |
+
+- **2021** – Abbildung 5 - Personalkostenentwicklung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 38, Vorbericht)_
 
   > Hintergründe für die Kostensteigerungen in den zurückliegenden Jahren sind vor allem
   >  die stetigen Tarifsteigerungen und Stufenanstiege,
@@ -421,15 +505,30 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > E 10
   > 10,60 % 8,12 % 9,04 % 10,51 % 6,80 % 6,80 %
 
-- **2021** – E 9c _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 39, Vorbericht)_
+- **2021** – Abbildung 5 - Personalkostenentwicklung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 38, Vorbericht)_
+
+> Gestapeltes Balkendiagramm „PK-Entwicklung 2016 - 2021“ (EUR). Legende: Dienstaufwendungen für Beamte; Beiträge zu Versorgungskassen für Beamte; Beihilfe u. Unterstützungsleistungen für Beamte; Dienstaufwendungen für tariflich Beschäftigte; Leistungsentgelt § 18 TVöD - Beschäftigte; Aufwand ATZ - Rückstellung; Beiträge zu Versorgungskassen für tariflich Beschäftigte -ZVK-; Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte. Im Diagramm beschriftete Werte:
+
+| Jahr | Dienstaufwendungen Beamte | Dienstaufwendungen tariflich Beschäftigte | Beiträge gesetzl. Sozialversicherung tariflich Beschäftigte |
+|---|---|---|---|
+| 2021 Planansatz | 5.778.600,00 | 38.304.800,00 | 7.638.800,00 |
+| 2020 Planansatz incl. Nachtrag | 5.206.856,00 | 35.755.546,00 | 7.137.618,00 |
+| 2019 gebucht | 5.324.148,78 | 34.305.170,47 | 6.874.991,79 |
+| 2018 gebucht | 5.093.799,17 | 32.279.694,94 | 6.391.010,54 |
+| 2017 gebucht | 5.292.337,50 | 31.052.858,38 | 6.214.177,43 |
+| 2016 gebucht | 5.186.973,99 | 30.082.637,73 | 6.003.354,26 |
+
+> Übrige Segmente ohne Zahlenbeschriftung.
+
+- **2021** – E 9c _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 39, Vorbericht)_
 
   > 10,61 % 9,54 % 7,59 % 8,65 % 7,05 % 8,50 %
 
-- **2021** – E 9b _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 39, Vorbericht)_
+- **2021** – E 9b _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 39, Vorbericht)_
 
   > 13,41 % 10,37 % 9,76 % 9,24 % 6,70 % 7,13 %
 
-- **2021** – E 9a _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 39, Vorbericht)_
+- **2021** – E 9a _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 39, Vorbericht)_
 
   > 9,36 % 6,70 % 6,79 % 6,70 % 6,70 % 6,72 %
   > E 8
@@ -513,12 +612,36 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Aufwendungen sind in Höhe von 849,9 TEUR veranschlagt und Erträge in Höhe von
   > 683,9 TEUR.
 
-- **2021** – Unterhaltung der Grundstücke und baulichen Anlagen sowie Kreis- _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
+- **2021** – Prozentuale Tarifsteigerung TVöD VKA 2017 nach 2020 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 39, Vorbericht)_
+
+
+|  |  |  |  | (ohne Stufenveränderungen) |  |  |  |
+|---|---|---|---|---|---|---|---|
+| EG |  | 1 | 2 | 3 | 4 | 5 | 6 |
+| E 15 |  | 10,95 % | 680 % | 10,33 % | 6,80 % | 6,80 % | 6,80 % |
+| E 14 |  | 10,93 % | 6,80 % | 9,34 % | 9,64 % | 6,80 % | 6,91 % |
+| E 13 |  | 10,92 % | 8,09 % | 11,34 % | 9,99 % | 6,80 % | 6,80 % |
+| E 12 |  | 10,86 % | 10,38 % | 7,43 % | 7,65 % | 6,80 % | 6,80 % |
+| E 11 |  | 10,73 % | 9,92 % | 11,14 % | 9,41 % | 6,80 % | 6,80 % |
+| E 10 |  | 10,60 % | 8,12 % | 9,04 % | 10,51 % | 6,80 % | 6,80 % |
+| E 9c |  | 10,61 % | 9,54 % | 7,59 % | 8,65 % | 7,05 % | 8,50 % |
+| E 9b |  | 13,41 % | 10,37 % | 9,76 % | 9,24 % | 6,70 % | 7,13 % |
+| E 9a |  | 9,36 % | 6,70 % | 6,79 % | 6,70 % | 6,70 % | 6,72 % |
+| E8 |  | 10,42 % | 6,80 % | 6,80 % | 7,23 % | 7,51 % | 7,02 % |
+| E7 |  | 10,37 % | 8,35 % | 6,80 % | 6,80 % | 7,65 % | 6,80 % |
+| E6 |  | 10,36 % | 7,00 % | 6,80 % | 6,80 % | 8,09 % | 7,28 % |
+| E5 |  | 10,30 % | 7,08 % | 6,80 % | 6,80 % | 7,66 % | 7,44 % |
+| E4 |  | 10,29 % | 7,52 % | 7,10 % | 7,10 % | 7,10 % | 7,10 % |
+| E3 |  | 10,27 % | 8,22 % | 7,36 % | 7,36 % | 7,36 % | 7,36 % |
+| E2 |  | 10,21 % | 8,99 % | 8,06 % | 8,06 % | 8,06 % | 8,06 % |
+| E1 | - |  | 10,20 % | 10,20 % | 10,20 % | 10,20 % | 10,20 % |
+
+- **2021** – Unterhaltung der Grundstücke und baulichen Anlagen sowie Kreis- _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
 
   > straßen
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2021** – Werterhaltung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
+- **2021** – Werterhaltung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
 
   > Werterhaltung Hochbau 4.661.622,82 3.872.000 3.448.400
   > Werterhaltung Tiefbau 5.833.315,60 3.556.200 4.280.200
@@ -527,7 +650,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > 300,4 TEUR.
   > Die Einzelmaßnahmen sind in der Anlage 1 zum Vorbericht dargestellt.
 
-- **2022** – Querbudget 99-1 Personal _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 35, Budget)_
+- **2022** – Querbudget 99-1 Personal _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 35, Vorbericht)_
 
   > Querbudget 99-1 Personal
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
@@ -564,14 +687,49 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > der nicht nur vorübergehend beschäftigten Arbeitnehmerinnen und Arbeitnehmer der
   > Kreisverwaltung Saalekreis.
 
-- **2022** – Querbudget 99-1 Personal _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 36, Budget)_
+- **2022** – Tabelle S. 35 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 35, Vorbericht)_
+
+
+| -TEUR- Erträge aus der Auflösung aus Sonderposten |  | Plan 2022 6.266,4 |  |
+|---|---|---|---|
+| Aufwendungen aus Abschreibungen |  | 12.349,9 |  |
+| Wertveränderungen |  | 0,0 |  |
+| Nettoabschreibungen inkl. Wertveränderung |  | 6.083,5 |  |
+| Tilgung |  | 3.780,0 |  |
+
+- **2022** – Abbildung 1 – Planstellen und Stellen 2022 gesamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 35, Vorbericht)_
+
+
+| in EUR |  |  | Ergebnis 2020 |  |  | Plan 2021 |  |  | Plan 2022 |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 99-1 Personal Erträge |  |  | 906.788,34 |  |  | 688.500 |  |  | 1.105.800 |  |
+| Aufwendungen |  |  | 55.368.089,53 |  |  | 59.041.300 |  |  | 62.689.200 |  |
+| Budget - Zuschuss/Überschuss |  |  | -54.461.301,19 |  |  | -58.352.800 |  |  | -61.583.400 |  |
+
+- **2022** – Tabelle S. 35 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 35, Vorbericht)_
+
+
+| Stellenart | 2022 | 2021 | 2020 | 2019 | 2018 |
+|---|---|---|---|---|---|
+| Planstellen Beamte | 141,000 | 141,000 | 143,000 | 147,150 | 148,150 |
+| Planstellen Beamte Sondervermögen | 8,000 | 8,000 | 9,000 | 8,850 | 9,850 |
+| Stellen Beschäftigte | 783,191 | 757,141 | 754,591 | 754,766 | 770,616 |
+| Stellen Beschäftigte Sondervermögen | 0,000 | 0,000 | 0,000 | 0,000 | 1,000 |
+| Dauerstellen gesamt | 932,191 | 906,141 | 906,591 | 910,766 | 929,616 |
+| davon neue Stellen | 26,050 | 0,000 | 0,000 | 0,000 | 29,500 |
+| davon Stellenpool (Springerstellen) | 10,000 | 10,000 | 5,000 | 5,500 | 6,700 |
+| davon BEM-Stellen | 6,000 | 6,000 | 6,000 | 0,000 | 0,000 |
+| Ist-Besetzung der Soll-Stellen (30.06.) | 824,299 | 809,798 | 818,981 | 810,265 | 828,076 |
+| anteilige Besetzung (30.06.) | 88,43 % | 89,37 % | 90,34 % | 88,97 % | 89,08 % |
+
+- **2022** – Querbudget 99-1 Personal _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 36, Vorbericht)_
 
   > Stellen für befristete Beschäftigte werden gem. § 5 I S. 4 KomHVO nachrichtlich aufge-
   > führt und vollständig in die Finanzplanung einbezogen. Die Pflicht zur Aufstellung eines
   > Nachtragshaushaltsplans bei erheblichen Änderungen (§ 7 I S. 1 KomHVO) bleibt davon
   > unberührt.
 
-- **2022** – Stellenentwicklung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 36, Budget)_
+- **2022** – Stellenentwicklung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 36, Vorbericht)_
 
   > Stellenentwicklung
   > Der Landkreis Saalekreis hat für das Haushaltsjahr 2022 einen absoluten Stellenzuwachs
@@ -612,7 +770,18 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > ATZ)
   > befristete Stellen 38,500 54,800 42,400 35,500 10,600
 
-- **2022** – Stellenentwicklung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 37, Budget)_
+- **2022** – Tabelle S. 36 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 36, Vorbericht)_
+
+
+| Stellenart | 2022 | 2021 | 2020 | 2019 | 2018 |
+|---|---|---|---|---|---|
+| befristete Stellen – haushaltsfinanziert | 27,500 | 38,800 | 26,100 | 27,500 | 10,600 |
+| Einarbeitungsstellen und ATZ |  |  |  |  |  |
+| (davon 10 Stellen Kompensation | 11,000 | 16,000 | 16,300 | 8,000 | 0,000 |
+| ATZ) |  |  |  |  |  |
+| befristete Stellen | 38,500 | 54,800 | 42,400 | 35,500 | 10,600 |
+
+- **2022** – Stellenentwicklung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 37, Vorbericht)_
 
   > Stellenart 2022 2021 2020 2019 2018
   > Projektstellen - (teil-)refinanziert 24,150 15,300 16,800 19,800 17,800
@@ -658,7 +827,14 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > von Krankheitstagen, Urlauben und Teilzeiten lediglich rund 2/3 tatsächlich als Arbeits-
   > kraft zur Verfügung, somit rund 607 VBE.
 
-- **2022** – Stellenentwicklung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 38, Budget)_
+- **2022** – Abbildung 2 – Veränderung der befristeten Stellen und Projektstellen (Stand 27.07.2021) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 37, Vorbericht)_
+
+
+| Stellenart | 2022 | 2021 | 2020 | 2019 | 2018 |
+|---|---|---|---|---|---|
+| Projektstellen - (teil-)refinanziert | 24,150 | 15,300 | 16,800 | 19,800 | 17,800 |
+
+- **2022** – Stellenentwicklung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 38, Vorbericht)_
 
   > Die nachfolgende Abbildung verdeutlicht dies anhand der Sollarbeitstage.
   > Personalkapazitäten in Arbeitstagen
@@ -707,7 +883,33 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Personalabgang durch Erreichen
   > der Regelaltersgrenze Stand 30.06.2021
 
-- **2022** – Stellenentwicklung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 39, Budget)_
+- **2022** – Abbildung 4 - altersbedingte Personalabgänge (Datentabelle der Grafik) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 38, Vorbericht)_
+
+
+|  | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ausscheidende Mitarbeiter | 11 | 23 | 41 | 17 | 24 | 20 | 25 | 20 | 27 | 38 |
+
+- **2022** – Abbildung 3 - verfügbare Personalkapazitäten in Arbeitstagen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 38, Vorbericht)_
+
+> Kreisdiagramm "Personalkapazitäten in Arbeitstagen" (Datenbeschriftung):
+
+| Segment | Arbeitstage |
+|---|---|
+| abzüglich unbesetzte Zeitanteile | 26.258 |
+| abzüglich Kranktage (Wert 2020) | 25.236 |
+| abzüglich Urlaubstage (Jahres-Durchschnitt) | 29.502 |
+| Verfügbare Personalkapazitäten (Netto) | 151.581 |
+
+- **2022** – Abbildung 4 - altersbedingte Personalabgänge _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 38, Vorbericht)_
+
+> Säulendiagramm "Personalabgang durch Erreichen der Regelaltersgrenze Stand 30.06.2021", Achse "Anzahl der ausscheidenden Mitarbeiter", mit linearer Trendlinie (steigend). Datentabelle der Grafik:
+
+| Jahr | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ausscheidende Mitarbeiter | 11 | 23 | 41 | 17 | 24 | 20 | 25 | 20 | 27 | 38 |
+
+- **2022** – Stellenentwicklung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 39, Vorbericht)_
 
   > Im Ausbildungsjahr 2022/2023 sollen fünf Verwaltungsfachangestellte, zwei Fachinfor-
   > matiker Fachrichtung Systemintegration, ein Student des Studiengangs Verwaltungs-
@@ -743,7 +945,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > gestellten Veränderungen im Stellenplan. Berücksichtigt sind dabei auch die Erstat-
   > tungsleistungen Dritter, bspw. für Projektstellen.
 
-- **2022** – Hebesatz zur Beamtenversorgung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 39, Budget)_
+- **2022** – Hebesatz zur Beamtenversorgung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 39, Vorbericht)_
 
   > Hebesatz zur Beamtenversorgung
   > Für die Aufbringung der Mittel im Versorgungsbereich der Beamten erhebt der Kommu-
@@ -751,7 +953,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Umlage von seinen Mitgliedern. Diese wird auf Basis eines versicherungsmathematischen
   > Gutachtens durch die Verbandsversammlung festgelegt.
 
-- **2022** – Hebesatz zur Beamtenversorgung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 40, Budget)_
+- **2022** – Hebesatz zur Beamtenversorgung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 40, Vorbericht)_
 
   > In der Verbandsversammlung am 04.12.2019 wurde eine schrittweise Erhöhung der
   > Umlage bis 2030 auf 60 % festgelegt. Für das Jahr 2022 und 2023 liegt die Umlage bei
@@ -794,15 +996,93 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > mehr Transparenz über die tatsächlichen Personalkosten geschaffen. Aufwendungen
   > sind in Höhe von 357,1 TEUR veranschlagt und Erträge in Höhe von 642,4 TEUR.
 
-- **2024** – Querbudget 99-1 Personal _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 32, Budget)_
+- **2023** – Erläuterungen zu den Budgets – Ergebnishaushalt Querbudget 99-1 Personal _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 31, Vorbericht)_
+
+  > Abbildung 1 - Entwicklung des Personalbudgets
+  > Das Personalbudget erhöht sich gegenüber den geplanten Aufwendungen des Vorjahres
+  > um ca. 2,7 Mio. EUR. Diese Erhöhung ergibt sich maßgeblich aus den geplanten Auf-
+  > wüchsen für die zu erwartenden Tarifsteigerungen im Bereich der Beschäftigten.
+  > Es wird mit einer Tarifsteigerung in Höhe von 8 % gerechnet, die im Laufe des HHJ 2023
+  > umzusetzen ist. Die Tarifverhandlungen beginnen im Januar 2023. Die Gewerkschaft Verdi
+  > fordert 10,5 % mehr Lohn für alle Beschäftigten, mindestens jedoch 500 EUR mehr Gehalt
+  > pro Monat. Vorjahreswerte können aufgrund der Sondersituation nicht herangezogen
+  > werden. Die Gewerkschaften wollen die gegenwärtig hohe Inflation und die Energiepreis-
+  > steigerungen über Tarifsteigerungen ausgleichen. Mit Blick auf das Tarifergebnis der IG
+  > Metall (8,5 % und 3.000 EUR Einmalzahlung) ist die einkalkulierte Tarifsteigerung in Höhe
+  > von 8 % gerechtfertigt. Die Höhe dieser Annahme ist mit allen Landkreisen in Sachsen-
+  > Anhalt abgestimmt.
+  > Eine Tarifsteigerung in dieser Höhe würde (betrachtet über das gesamte HHJ 2023) über
+  > 5 Mio. EUR höhere Aufwendungen zur Folge haben.
+
+- **2023** – Erläuterungen zu den Budgets – Ergebnishaushalt Querbudget 99-1 Personal – Querbudget 99-1 Personal _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 31, Vorbericht)_
+
+
+| 99-1 Personalbudget (in EUR) | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| Erträge | 2.370.652,07 | 1.195.800 | 2.481.300 |
+| Aufwendungen | -57.363.652,94 | -62.689.200 | -65.385.900 |
+| Budget – Zuschuss/Überschuss | -54.993.000,87 | -61.493.400 | -62.904.600 |
+
+- **2023** – Erläuterungen zu den Budgets – Ergebnishaushalt Querbudget 99-1 Personal (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 32, Vorbericht)_
+
+  > Um dieser zusätzlichen Mehrbelastung entgegenzuwirken, unterstellt der Landkreis bei der
+  > Personalbudgetplanung, dass es in 2023 eine ähnlich hohe Mitarbeiterfluktuation bei
+  > gleichbleibend schwieriger Arbeitsmarktlage geben wird. Diese hatte in den vergangenen
+  > Jahren regelmäßig zur Folge, dass das eingeplante Personalbudget in der unterjährigen
+  > Bewirtschaftung nicht vollständig aufgebraucht wurde. Jährlich können geplante Gelder
+  > nicht verausgabt werden, bspw. durch ungeplante Personalfluktuation, langfristige
+  > Krankheitsausfälle oder verzögerte oder nicht erfolgte Besetzung freier Stellen aufgrund
+  > einer schwierigen Bewerberlage. Für 2022 werden voraussichtlich über 2 Mio. EUR nicht
+  > verwendet werden.
+  > Der Landkreis rechnet mit ähnlichen Schwankungen in den kommenden Jahren und
+  > rechnet diese Budgetschwankungen den kalkulierten Tarifsteigerungen vollständig
+  > entgegen.
+  > Gleichzeitig ergeben sich – überwiegend durch die Förderungen im Bereich des öffentlichen
+  > Gesundheitsdienstes (Pakt ÖGD) – deutlich gesteigerte Erträge im Personalbudget. Damit
+  > kann der Anstieg des Planbudgets im Saldo auf 1,4 Mio. EUR begrenzt werden.
+  > Sollten der Tarifabschluss höher als erwartet ausfallen oder die Annahmen zur Haushalts-
+  > bewirtschaftung nicht eintreten, muss ggf. ein Nachtragshaushalt zum Personalbudget
+  > veranlasst werden.
+  > Ein geringer Anteil der Ansatzerhöhung geht auch auf die zu erwartenden Erhöhungen
+  > durch Stufenaufstiege und die anteiligen Mehrbelastungen durch die Arbeitszeitredu-
+  > zierungen für Teilzeitbeschäftigte (im weiteren Verlauf wird dies näher ausgeführt) zurück.
+
+- **2024** – Querbudget 99-1 Personal _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 32, Vorbericht)_
 
   > Das Personalbudget erhöht sich gegenüber dem Vorjahr um 4,6 Mio. EUR, betrachtet man nur die reinen Aufwendungen sind es 4,2 Mio. EUR. Diese Erhöhung ergibt sich maßgeblich aus den am 22.04.2023 beschlossenen Tarifsteigerungen im Bereich der Beschäftigten sowie aus den zusätzlich eingebrachten Stellen. Aufgrund der Beschäftigtenstruktur ergibt sich eine durchschnittliche Tariferhöhung um rund 11,5 % für die Beschäftigtenstellen. Das entspricht einer finanziellen Mehrbelastung in 2024 von mehr als 5 Mio. EUR. Um dieser zusätzlichen Mehrbelastung entgegenzuwirken, unterstellt der Landkreis bei der Personalbudgetplanung, dass es in 2024 eine ähnlich hohe Mitarbeiterfluktuation bei gleichbleibend schwieriger Arbeitsmarktlage geben wird. Diese hatte in den vergangenen Jahren regelmäßig zur Folge, dass das eingeplante Personalbudget in der unterjährigen Bewirtschaftung nicht vollständig aufgebraucht wurde. Geplante Gelder werden beispielsweise durch ungeplante Personalfluktuation, langfristige Krankheitsausfälle oder verzögerte oder nicht erfolgte Besetzung freier Stellen aufgrund einer schwierigen Bewerberlage zum Teil nicht verausgabt. Der Landkreis geht von ähnlichen Schwankungen in den kommenden Jahren aus und rechnet daher 1,5 Mio. EUR als negative Personalreserve dagegen. Gleichzeitig wirken sich Erträge – überwiegend durch die Förderungen im Bereich des öffentlichen Gesundheitsdienstes (Pakt ÖGD) – vermindernd auf das Personalbudget aus. Die neu ausgebrachten Stellen wirken sich mit rund einer Mio. EUR auf den Planansatz aus. Hier ist berücksichtigt, dass erfahrungsgemäß nicht alle Stellen für die Dauer des Jahres und in vollem Umfang besetzt werden können. Stellenplan 2024 Der Stellenplan 2024 wird unter Beachtung der Grundsätze des §5 KomHVO LSA und §76 KVG LSA aufgestellt. Er umfasst sämtliche Planstellen (Beamtenstellen) und Stellen der nicht nur vorübergehend beschäftigten Arbeitnehmerinnen und Arbeitnehmer der Kreisverwaltung Saalekreis. Stellen für befristete Beschäftigte werden gem. §5 I S.4 KomHVO nachrichtlich aufgeführt und vollständig in die Finanzplanung einbezogen. Der Stellenplan der Kreisverwaltung Saalekreis für das Jahr 2024 umfasst insgesamt folgende Stellen:
 
-- **2024** – Querbudget 99-1 Personal _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 33, Budget)_
+- **2024** – Querbudget 99-1 Personal (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 32, Vorbericht)_
+
+
+| 99-1 Personalbudget (in EUR) |  | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| Erträge | 3.347.556,19 |  | 2.481.300 | 2.125.800 |
+| Aufwendungen | 60.374.949,73 |  | 65.385.900 | 69.619.900 |
+| Budget – Zuschuss/Überschuss | -57.027.393,54 |  | -62.904.600 | -67.494.100 |
+
+- **2024** – Querbudget 99-1 Personal _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 33, Vorbericht)_
 
   > Stellenentwicklung Im Stellenplan 2024 ergeben sich Veränderungen gegenüber dem Haushaltsjahr 2023. Der Landkreis Saalekreis hat für das Haushaltsjahr 2024 einen absoluten Zuwachs von 25,85 Dauerstellen. Neu ausgebracht werden 25,85 Stellen für Tarifbeschäftigte. Dabei entfallen 12,00 Stellen auf die Entfristung vorhandenen Personals. Die Entfristung ist damit grundsätzlich kostenneutral und sichert langfristig die Erfüllung von Aufgaben, die sich nach befristeter Erprobung als dauerhaft herausgestellt haben bzw. zur Absicherung unterjährig entstandenen Mehrbedarfs im Zusammenhang mit beispielsweise der Wohngeldreform oder des Ukrainekonflikts. Zusätzlich müssen 13,85 Stellen für den Stellenplan 2024 neu eingeplant werden. Hiervon sind 5,00 Stellen ebenfalls kostenneutral, da es sich um Bereinigungen innerhalb des Stellenplans handelt. Hierbei sollen durch Personal dauerhaft belegte Auslernerstellen wieder freigezogen und ihrem ursprünglichen Zweck zugeführt werden. Diese sollten im Zuge der Stellenbewirtschaftung zur Absicherung befristeter Einzelfälle verwendet werden. In den fünf betroffenen Fällen wurden die als vorübergehend angedachten Lösungen verstetigt. Dies wurde beispielsweise bei der Unterbringung von Auslernern oder im Rahmen des betrieblichen Eingliederungsmanagements (BEM-Stellen) notwendig. Im Übrigen werden durch den Aufwuchs Aufgaben im Rahmen der Digitalisierung (IT/Bauamt) und Asyl- bzw. Ausländerangelegenheiten (Ukrainekonflikt, Fachkräfteeinwanderungsgesetz) abgesichert. Die Anzahl der BEM-Stellen wird ab 2024 von 7 auf 10 Stellen erhöht. Es zeigt sich im Laufe der Bewirtschaftung, dass der Bedarf an BEM-Stellen weiterhin sehr hoch ist. Es kann im Laufe eines Haushaltsjahres zu Ereignissen kommen, für die im Stellenplan Vorsorge getroffen werden muss.
 
-- **2024** – Querbudget 99-1 Personal _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 34, Budget)_
+- **2024** – Abbildung 2 – Planstellen und Stellen 2024 gesamt [Bild-Tabelle, abgeschrieben] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 33, Vorbericht)_
+
+
+| Stellenart | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|---|---|
+| Planstellen Beamte | 147,150 | 143,000 | 141,000 | 141,000 | 135,000 | 135,000 |
+| Planstellen Beamte Sondervermögen | 8,850 | 9,000 | 8,000 | 8,000 | 6,000 | 6,000 |
+| Stellen Beschäftigte | 754,766 | 754,591 | 757,141 | 783,191 | 798,146 | 823,996 |
+| Stellen Beschäftigte Sondervermögen | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |
+| Dauerstellen gesamt | 910,766 | 906,591 | 906,141 | 932,191 | 939,146 | 964,996 |
+| davon |  |  |  |  |  |  |
+| - neue Dauerstellen | 0,000 | 0,000 | 0,000 | 26,050 | 4,000 | 25,850 |
+| - Stellenpool (Auslernerstellen) | 5,500 | 5,000 | 10,000 | 10,000 | 10,000 | 10,000 |
+| - BEM-Stellen | 0,000 | 6,000 | 6,000 | 6,000 | 7,000 | 10,000 |
+| nachrichtlich |  |  |  |  |  |  |
+| Ist-Besetzung der Soll-Stellen (jeweils zum 30.06. des Vorjahres) | 810,265 | 818,981 | 809,798 | 824,299 | 832,611 | 847,365 |
+| anteilige Besetzung | 88,97% | 90,34% | 89,37% | 88,43% | 89,32% | 90,23% |
+
+- **2024** – Querbudget 99-1 Personal _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 34, Vorbericht)_
 
   > Das Konstrukt der BEM-Stellen sichert dabei einerseits die Aufgabenerledigung und andererseits die Absicherung von Beschäftigten, die unerwartet in das betriebliche Eingliederungsmanagement fallen. Der Stellenaufwuchs resultiert auch aus der Arbeitszeitreduzierung von 40 auf 39 Wochenarbeitsstunden aus den Jahren 2021 und 2022. Hierzu gab es bislang keinen Ausgleich. Die Kreisverwaltung hat versucht, dieses Defizit ohne zusätzliches Personal aufzufangen. Die dadurch insgesamt fehlenden 16 Vollzeitäquivalente konnten insbesondere im Sozialamt und Ausländeramt nicht aufgefangen werden. Befristete Stellen Bedarfe, die nach gegenwärtigem Kenntnisstand nicht dauerhaft entstehen oder deren weitere Entwicklung nicht abschließend eingeschätzt werden kann, werden durch Ausbringung befristeter Stellen – abgebildet im informatorischen Teil – gedeckt. Der Landkreis unterscheidet dabei fünf Kategorien von befristeten Bedarfen:
   > ▪ Projektstellen,
@@ -811,7 +1091,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > ▪ Ausbildungsstellen und
   > ▪ sonstige befristete Bedarfe (zumeist Stellenanteile für Fleischuntersuchung und geringfügig Beschäftigte). Projektstellen werden für befristete Aufgaben ausgebracht und sind in der Regel zu einem erheblichen Teil refinanziert. Die entsprechenden Erträge sind in Abbildung 1 enthalten. Einarbeitungsstellen werden als Ersatzstellen für Altersteilzeiten (für die Dauer der Altersteilzeit) und für besondere Bedarfe (kurzzeitig) genutzt. Einarbeitungsstellen für besondere Bedarfe werden nur für wenige Monate besetzt, um den Einarbeitungsprozess durch Überschneidung der Stelleninhaber zu unterstützen. Dafür sind max. 2 bis 3 Monate vorgesehen. Oftmals kommen diese in der Praxis nicht zur Entfaltung. Der Besetzungsprozess ist häufig schwierig und langwierig. Echte Überschneidungen von neuen und scheidenden Mitarbeitenden kommen dadurch kaum zustande. Die finanzielle Größenordnung bleibt damit gering. Ersatzstellen für Altersteilzeiten werden für die jeweilige Laufzeit ausgebracht, sofern eine Wiederbesetzung der Stelle notwendig ist. Nach § 4 Abs. 2 TV FlexAZ besteht bei einer Altersteilzeit-Quote von unter 2,5 % ein Rechtsanspruch auf Altersteilzeit. Maßgeblich für die Berechnung der Quote ist die Anzahl der Beschäftigten zum Stichtag 31. Mai des Vorjahres. Der Landkreis Saalekreis hat eine Quote von unter 2,00 %. Mit Stichtag 01.01.2024 nutzen noch 9 Mitarbeitende die Möglichkeit zur Altersteilzeit. In der letzten Tarifrunde 2023 konnte der TV Flex AZ nicht mehr verlängert werden, so dass nach jetzigem Stand keine neuen Anträge auf Altersteilzeiten erwartet werden. Mithin werden Ersatzstellen für Altersteilzeiten spätestens zum Ablauf der letzten Vereinbarung (2027) obsolet. Schwerpunkt des informatorischen Teils bilden die haushaltsfinanzierten Befristungen. Diese kommen in Betracht, wenn die übertragene Aufgabe hinsichtlich ihrer Laufzeit noch nicht abschließend bestimmt werden kann. Wenngleich diese durch eigene finanzielle Mittel finanziert werden, bleibt dieser Bereich aufgrund der problematischen Bewerberlage zumeist weit unter den Planungen zurück. Die in 2023 zusätzlich ausgebrachten Befristungen werden weitgehend in 2024 fortgeschrieben.
 
-- **2024** – Querbudget 99-1 Personal _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 35, Budget)_
+- **2024** – Querbudget 99-1 Personal _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 35, Vorbericht)_
 
   > Hauptsächlich dienen diese befristeten Stellen
   > ▪ dem Ausgleich von Teilzeiten in kritischen Bereichen,
@@ -819,15 +1099,33 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > ▪ der Unterstützung von Digitalisierungsmaßnahmen (wie digitale Archivierung, Umsetzung Onlinezugangsgesetz) im Bereich IT und im Bürgerservice. Die avisierte Aufgabenkritik – festgelegt im Eckpunktepapier zur Konsolidierung 2022 – soll insgesamt zu einer Verbesserung der Informationslage zu den befristeten Aufgaben beitragen und durch veränderte Prioritätensetzung zum sukzessiven Abbau befristeter Stellen führen – insbesondere im haushaltsfinanzierten Bereich. Sofern sich ein dauerhafter Bedarf aus den bestehenden Befristungen entwickelt, wird versucht, diesen durch freiwerdende Stellen und entsprechende Priorisierung der Bedarfe in den künftigen Jahren zu decken. Für 2024 stellt sich die Entwicklung der Stellen im informatorischen Teil wie folgt dar: Die Reduzierung der befristeten Stellen geht auf die oben beschriebenen Entfristungen zurück. Durchschnittliche Stellenbesetzung Die durchschnittliche Stellenbesetzung liegt bei rund 90 %. Dies ist auf die hohe Anzahl von Teilzeitbeschäftigten zurückzuführen. Mit Stand 07/2023 nutzen rund 30 % der Beschäftigten
   > - in Zahlen 261 Mitarbeitende - die Teilzeitmöglichkeiten der Kreisverwaltung. Diese Größenordnung schreibt sich seit Jahren fort. Auch in den kommenden Jahren ist mit einer gleichbleibenden anteiligen Stellenbesetzung zu rechnen. Der Wunsch nach Teilzeitbeschäftigung, insbesondere bei Neueinstellungen, ist eine der primären Fragen von Bewerberinnen und Bewerbern im Einstellungsprozess. Mit dem Gesetz über Teilzeitarbeit und befristete Arbeitsverträge (Teilzeit- und Befristungsgesetz - TzBfG) werden den Beschäftigten weitreichende Möglichkeiten eingeräumt. Die Flexibilisierung der Arbeitszeit stellt damit ein wesentliches Kriterium für die Mitarbeitenden der Kreisverwaltung dar und wird auf ähnlichem Niveau bleiben oder noch weiter zunehmen. Für die Aufgabenerledigung stehen dadurch effektiv über 9,8 % der Stellenanteile nicht als Personalkapazität zur Verfügung. Das sind in Summe rund 100 Vollbeschäftigteneinheiten (VBE).
 
-- **2024** – Querbudget 99-1 Personal _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 36, Budget)_
+- **2024** – Abbildung 3 - Entwicklung der befristeten Stellen und Projektstellen (Stand 07/2023) [Bild-Tabelle, abgeschrieben] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 35, Vorbericht)_
+
+
+| Stellenart | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|---|---|
+| befristete Stellen – haushaltsfinanziert | 27,500 | 26,100 | 38,800 | 27,500 | 35,090 | 32,590 |
+| Einarbeitungsstellen (inkl. ATZ) | 8,000 | 16,300 | 16,000 | 11,000 | 9,300 | 3,500 |
+| befristete Stellen | 35,500 | 42,400 | 54,800 | 38,500 | 44,390 | 36,090 |
+| (teil-)refinanzierte Projektstellen | 19,800 | 16,800 | 15,300 | 24,150 | 21,200 | 17,600 |
+
+- **2024** – Querbudget 99-1 Personal _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 36, Vorbericht)_
 
   > Nur in relevanten Bereichen wird versucht, die sich daraus ergebenden Bedarfe durch befristete Besetzungen auszugleichen, wobei dies bei der unterschiedlichen Verteilung der Teilzeit in Bezug zu den Arbeitsaufgaben schwierig ist. Hinzu kommt häufig eine problematische Bewerberlage. Neben der Wahrnehmung von Teilzeitmöglichkeiten wirken sich auch Ausfallzeiten (bspw. durch Krankheit) auf die tatsächlich zur Verfügung stehenden Personalkapazitäten aus. Diese vermindern die verfügbaren Personalkapazitäten um weitere 12,5 % - das entspricht rund 30.293 Arbeitstagen pro Jahr. Von den tatsächlich ausgebrachten Dauerstellen stehen der Kreisverwaltung nach Abzug von Krankheitstagen, Urlauben und Teilzeiten lediglich rund 2/3 tatsächlich als Arbeitskraft zur Verfügung, somit rund 625 VBE. Die nachfolgende Abbildung verdeutlicht dies anhand der Sollarbeitstage. Mit Blick auf die Altersstruktur der Kreisverwaltung in den kommenden Jahren behalten die Themen Personalgewinnung und Wissensmanagement weiterhin eine große Bedeutung. Mindestens 223 Beschäftigte werden bis 2033 in den Ruhestand eintreten. Verfrühte Rentenbeginne sind dabei noch nicht berücksichtigt, sind jedoch der Regelfall. Auch Altersteilzeit wird eine Einflussgröße darstellen. Damit können sich die erwarteten Abgänge bereits auf vorherige Haushaltsjahre verschieben.
 
-- **2024** – Querbudget 99-1 Personal _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 37, Budget)_
+- **2024** – Abbildung 4 - verfügbare Personalkapazitäten in Arbeitstagen (Kreisdiagramm) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 36, Vorbericht)_
+
+  > Kreisdiagramm mit Datenbeschriftung (Arbeitstage): abzüglich unbesetzte Zeitanteile 23.758; abzüglich Kranktage (Wert 2022) 30.293; abzüglich Urlaubstage (Jahres-Durchschnitt) 30.629; Verfügbare Personalkapazitäten (Netto) 158.423.
+
+- **2024** – Querbudget 99-1 Personal _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 37, Vorbericht)_
 
   > Die Wiederbesetzung freiwerdender Stellen wird stets im Einzelfall geprüft. Dabei stehen die Sicherung der Pflichtaufgaben und eine effiziente Aufgabenerledigung den Konsolidierungsverpflichtungen gegenüber. Die Entwicklung des Arbeitsmarktes ist gegenwärtig nicht absehbar. Bislang konnten wichtige Stellen in besonderen Bereichen wie Bauwesen, Gesundheitswesen und IT nur zögerlich oder gar nicht besetzt werden. Der Landkreis konkurriert in spezialisierten Bereichen häufig mit Wirtschaftsunternehmen, die hinsichtlich ihrer Vergütungsstruktur andere Möglichkeiten aufweisen. Hinweis: In den Teilbudgets sind die Personalkosten und die Abschreibungen nicht enthalten!
 
-- **2026** – Querbudget 99-1 - Personal _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 8, Amt)_
+- **2024** – Abbildung 5 - altersbedingte Personalabgänge (Säulendiagramm mit Trendlinie) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 37, Vorbericht)_
+
+  > Säulendiagramm mit Datenbeschriftung (Anzahl Abgänge): 2023: 2; 2024: 5; 2025: 17; 2026: 11; 2027: 22; 2028: 21; 2029: 26; 2030: 36; 2031: 28; 2032: 27; 2033: 28. Dazu lineare Trendlinie (steigend).
+
+- **2026** – Querbudget 99-1 - Personal _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 8, Vorbericht)_
 
   > Querbudget 99-1 - Personal
   > in EUR Plan 2026 Plan neu 2026 Nachtrag
@@ -845,7 +1143,17 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > unbesetzt bleiben werden. Auch die nicht unerhebliche Anzahl von Ausfallzeiten ohne
   > Entgeltzahlungsanspruch führen dazu, dass die o.g. Mittel nicht benötigt werden.
 
-- **2026** – Querbudget 99-1 Personal _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 33, Amt)_
+- **2026** – Tabelle zu: Querbudget 99-1 - Personal _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 8, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 99-1 Personal |  |  |  |
+| Erträge | 2.627.100 | 2.627.100 | 0 |
+| Aufwendungen | 79.752.500 | 78.752.500 | -1.000.000 |
+| Budget - Zuschuss/Überschuss | -77.125.400 | -76.125.400 | 1.000.000 |
+
+- **2026** – Querbudget 99-1 Personal _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 33, Vorbericht)_
 
   > Querbudget 99-1 Personal
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -873,7 +1181,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Gleichzeitig wirken sich Erträge - überwiegend durch die Förderungen im Bereich des öffent-
   > lichen Gesundheitsdienstes (Pakt ÖGD) - vermindernd auf das Personalbudget aus.
 
-- **2026** – Querbudget 99-1 Personal _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 34, Amt)_
+- **2026** – Querbudget 99-1 Personal _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 34, Vorbericht)_
 
   > Die neu ausgebrachten Stellen wirken sich mit rund einer Mio. EUR auf den Planansatz aus.
   > Hier ist berücksichtigt, dass erfahrungsgemäß nicht alle Stellen für die Dauer des Jahres und
@@ -917,7 +1225,27 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Durch einen stetigen Zuwachs von Fallzahlen und dem damit gestiegenen Antragsaufkommen
   > ergibt sich der überwiegende Mehrbedarf im Sozialamt (6 Stellen).
 
-- **2026** – Querbudget 99-1 Personal _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 35, Amt)_
+- **2026** – Tabelle zu: Querbudget 99-1 Personal _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 34, Vorbericht)_
+
+
+| Stellenart 2021 2022 2023 2024 2025 2026 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Planstellen Beamte | 141,000 | 141,000 | 135,000 | 135,000 | 133,000 | 132,000 |
+| Planstellen Beamte Sondervermögen | 8,000 | 8,000 | 6,000 | 6,000 | 6,000 | 6,000 |
+| Stellen Beschäftigte | 757,141 | 783,191 | 798,146 | 823,996 | 863,497 | 883,599 |
+| Stellen Beschäftigte Sondervermögen | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |
+| Dauerstellen gesamt | 906,141 | 932,191 | 939,146 | 964,996 | 1002,497 | 1021,599 |
+| davon |  |  |  |  |  |  |
+| - neue Dauerstellen | 0,000 | 26,050 | 4,000 | 25,850 | 37,501 | 19,102 |
+| - Stellenpool (Auslernerstellen) | 10,000 | 10,000 | 10,000 | 10,000 | 10,000 | 10,000 |
+| - BEM-Stellen | 6,000 | 6,000 | 7,000 | 10,000 | 10,000 | 12,000 |
+| nachrichtlich |  |  |  |  |  |  |
+| Ist-Besetzung der Soll-Stellen |  |  |  |  |  |  |
+|  | 809,798 | 824,299 | 832,611 | 847,365 | 858,831 | 879,862 |
+| (jeweils zum 30.06. des Vorjahres) |  |  |  |  |  |  |
+| anteilige Besetzung | 89,32% | 90,97% | 89,32% | 90,23% | 89,00% | 87,77% |
+
+- **2026** – Querbudget 99-1 Personal _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 35, Vorbericht)_
 
   > Die übrigen Stellenbedarfe wurden bei der Stabsstelle Soziale Steuerung, Amt für IT und
   > Kommunikation, Rechtsamt, Ausländeramt, Jugendamt, Gesundheitsamt und im Umweltamt
@@ -933,7 +1261,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Beamtenstelle im Jahr 2025 gegenüber. Der absolute Zuwachs zum Vorjahr beträgt damit
   > 19,10 Dauerstellen.
 
-- **2026** – Befristete Stellen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 35, Amt)_
+- **2026** – Befristete Stellen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 35, Vorbericht)_
 
   >  Befristete Stellen
   > Bedarfe, die nach gegenwärtigem Kenntnisstand nicht dauerhaft entstehen oder deren weitere
@@ -968,7 +1296,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   >  der Unterstützung von Digitalisierungsmaßnahmen (wie digitale Archivierung,
   > Umsetzung Onlinezugangsgesetz) im Bereich IT und im Bürgerservice.
 
-- **2026** – Befristete Stellen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 36, Amt)_
+- **2026** – Befristete Stellen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 36, Vorbericht)_
 
   > Die für 2026 geplante Organisationsuntersuchung soll neben einer Aufgabenkritik der Bereiche
   > auch eine aktuelle Personalbemessung zum Ziel haben. Es sollen Maßnahmen erarbeitet
@@ -989,7 +1317,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > (teil-)refinanzierte Projektstellen 15,300 24,150 21,200 17,600 19,800 21,800
   > Abbildung 2 - Entwicklung der befristeten Stellen und Projektstellen (Stand 09/2025)
 
-- **2026** – Durchschnittliche Stellenbesetzung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 36, Amt)_
+- **2026** – Durchschnittliche Stellenbesetzung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 36, Vorbericht)_
 
   >  Durchschnittliche Stellenbesetzung
   > Die durchschnittliche Stellenbesetzung liegt bei rund 88 v. H. Dies ist auf die hohe Anzahl von
@@ -1014,14 +1342,25 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > vermindern die verfügbaren Personalkapazitäten um weitere 10,3 v. H. - das entspricht rund
   > 26.242 Arbeitstagen pro Jahr.
 
-- **2026** – Durchschnittliche Stellenbesetzung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 37, Amt)_
+- **2026** – Tabelle zu: Befristete Stellen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 36, Vorbericht)_
+
+
+| Stellenart 2021 2022 2023 2024 2025 2026 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| befristete Stellen – haushaltsfinanziert | 38,800 | 27,500 | 35,090 | 32,590 | 56,801 | 52,487 |
+| Einarbeitungsstellen (inkl. ATZ) | 16,000 | 11,000 | 9,300 | 3,500 | 7,000 | 4,000 |
+| befristete Stellen | 54,800 | 38,500 | 44,390 | 36,090 | 63,801 | 56,487 |
+| Stellenart | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| (teil-)refinanzierte Projektstellen | 15,300 | 24,150 | 21,200 | 17,600 | 19,800 | 21,800 |
+
+- **2026** – Durchschnittliche Stellenbesetzung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 37, Vorbericht)_
 
   > Von den tatsächlich ausgebrachten Dauerstellen stehen der Kreisverwaltung nach Abzug von
   > Krankheitstagen, Urlauben und Teilzeiten lediglich rund 2/3 tatsächlich als Arbeitskraft zur
   > Verfügung, somit rund 661 VBE. Die nachfolgende Abbildung verdeutlicht dies anhand der
   > Sollarbeitstage.
 
-- **2026** – Abbildung 3 - verfügbare Personalkapazitäten in Arbeitstagen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 37, Amt)_
+- **2026** – Abbildung 3 - verfügbare Personalkapazitäten in Arbeitstagen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 37, Vorbericht)_
 
   > Abbildung 3 - verfügbare Personalkapazitäten in Arbeitstagen
   > Mit Blick auf die Altersstruktur der Kreisverwaltung in den kommenden Jahren behalten die
@@ -1033,7 +1372,7 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Vorschläge erarbeitet werden, welche zukünftig nachbesetzt, welche neu strukturiert oder
   > welche nicht mehr besetzt werden sollen.
 
-- **2026** – Personalabgang durch Erreichen der _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 37, Amt)_
+- **2026** – Personalabgang durch Erreichen der _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 37, Vorbericht)_
 
   > Personalabgang durch Erreichen der
   > Regelaltersgrenze
@@ -1051,7 +1390,33 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Abbildung 4 -
   > altersbedingte Personalabgänge
 
-- **2026** – Personalabgang durch Erreichen der _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 38, Amt)_
+- **2026** – Tabelle zu: Personalabgang durch Erreichen der _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 37, Vorbericht)_
+
+
+| 0 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ergebnis | 3 | 8 | 14 | 16 | 33 | 30 | 26 | 29 | 32 | 25 | 28 |
+
+- **2026** – Abbildung 3 – Personalkapazitäten in Arbeitstagen (Kreisdiagramm, Werte als Datenbeschriftung) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 37, Vorbericht)_
+
+> Personalkapazitäten in Arbeitstagen
+
+| Anteil | Arbeitstage |
+|---|---|
+| abzüglich unbesetzte Zeitanteile | 31.225 |
+| abzüglich Kranktage (Wert 2024) | 26.242 |
+| abzüglich Urlaubstage (Jahres-Durchschnitt) | 32.417 |
+| Verfügbare Personalkapazitäten (Netto) | 165.367 |
+
+- **2026** – Abbildung 4 – altersbedingte Personalabgänge (Säulendiagramm mit Trendlinie) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 37, Vorbericht)_
+
+> Personalabgang durch Erreichen der Regelaltersgrenze (Datenzeile im Diagramm)
+
+| Jahr | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ergebnis | 3 | 8 | 14 | 16 | 33 | 30 | 26 | 29 | 32 | 25 | 28 |
+
+- **2026** – Personalabgang durch Erreichen der _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 38, Vorbericht)_
 
   > Die Wiederbesetzung freiwerdender Stellen wird stets im Einzelfall geprüft. Dabei stehen die
   > Sicherung der Pflichtaufgaben und eine effiziente Aufgabenerledigung den Konsolidierungsver-
@@ -1067,12 +1432,6 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 37, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 99-1 Personalbudget
-  > Erträge 2.711.423,33 2.627.100 1.795.200
-  > Aufwendungen 73.869.425,63 78.752.500 81.280.000
-  > Budget - Zuschuss/Überschuss -71.158.002,30 -76.125.400 -79.484.800
-  > Abbildung 1 - Entwicklung des Personalbudgets
   > Der Zuschuss im Personalbudget erhöht sich zum Vorjahr um 3.359,4 TEUR.
   > Diese Erhöhung ergibt sich aus anstehenden tariflichen Steigerungen der Individualentgelte
   > der Mitarbeitenden (Stufenaufstiege, Höhergruppierungen nach Überprüfungen von Eingrup-
@@ -1092,6 +1451,16 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Durch den Wegfall der Förderungen im Bereich des öffentlichen Gesundheitsdienstes (Pakt
   > ÖGD) können im Jahr 2027 geringere Erträge als in den vergangenen Jahren geplant werden.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 1 - Entwicklung des Personalbudgets _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 37, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 99-1 Personalbudget |  |  |  |
+| Erträge | 2.711.423,33 | 2.627.100 | 1.795.200 |
+| Aufwendungen | 73.869.425,63 | 78.752.500 | 81.280.000 |
+| Budget - Zuschuss/Überschuss | -71.158.002,30 | -76.125.400 | -79.484.800 |
+
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 38, Vorbericht)_
 
   > Stellenplan 2027
@@ -1103,22 +1472,9 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > vollständig in die Finanzplanung einbezogen.
   > Der Stellenplan der Kreisverwaltung Saalekreis für das Jahr 2027 umfasst insgesamt folgende
   > Stellen:
-  > Stellenart 2022 2023 2024 2025 2026 2027
-  > Planstellen Beamte 141,000 135,000 135,000 133,000 132,000 128,000
-  > Planstellen Beamte Sondervermögen 8,000 6,000 6,000 6,000 6,000 6,000
-  > Stellen Beschäftigte 783,191 798,146 823,996 863,497 883,599 887,599
-  > Stellen Beschäftigte Sondervermögen 0,000 0,000 0,000 0,000 0,000 0,000
-  > Dauerstellen gesamt 932,191 939,146 964,996 1002,497 1021,599 1021,599
-  > Davon
-  > - neue Dauerstellen 26,050 6,955 25,850 37,501 19,102 0,000
-  > - Stellenpool (Auslernerstellen) 10,000 10,000 10,000 10,000 10,000 10,000
-  > - BEM-Stellen 6,000 7,000 10,000 10,000 12,000 12,000
-  > Nachrichtlich
-  > Ist-Besetzung der Soll-Stellen
-  > 824,299 832,611 847,365 858,831 879,862 920,552
-  > (jeweils zum 30.06. des Vorjahres)
-  > anteilige Besetzung 90,97% 89,32% 90,23% 89,00% 87,77% 90,11%
-  > Abbildung 2 - Planstellen und Stellen 2027 gesamt
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 38, Vorbericht)_
+
   > Stellenentwicklung
   > Im Stellenplan 2027 ergeben sich keine signifikanten Veränderungen gegenüber dem Haus-
   > haltsjahr 2026.
@@ -1131,6 +1487,24 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > Bedarfe, die nach gegenwärtigem Kenntnisstand nicht dauerhaft entstehen oder deren weitere
   > Entwicklung nicht abschließend eingeschätzt werden kann, werden durch Ausbringung befriste-
   > ter Stellen - abgebildet im informatorischen Teil - gedeckt.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 2 - Planstellen und Stellen 2027 gesamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 38, Vorbericht)_
+
+
+| Stellenart | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
+|---|---|---|---|---|---|---|
+| Planstellen Beamte | 141,000 | 135,000 | 135,000 | 133,000 | 132,000 | 128,000 |
+| Planstellen Beamte Sondervermögen | 8,000 | 6,000 | 6,000 | 6,000 | 6,000 | 6,000 |
+| Stellen Beschäftigte | 783,191 | 798,146 | 823,996 | 863,497 | 883,599 | 887,599 |
+| Stellen Beschäftigte Sondervermögen | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |
+| Dauerstellen gesamt | 932,191 | 939,146 | 964,996 | 1002,497 | 1021,599 | 1021,599 |
+| Davon |  |  |  |  |  |  |
+| - neue Dauerstellen | 26,050 | 6,955 | 25,850 | 37,501 | 19,102 | 0,000 |
+| - Stellenpool (Auslernerstellen) | 10,000 | 10,000 | 10,000 | 10,000 | 10,000 | 10,000 |
+| - BEM-Stellen | 6,000 | 7,000 | 10,000 | 10,000 | 12,000 | 12,000 |
+| Nachrichtlich |  |  |  |  |  |  |
+| Ist-Besetzung der Soll-Stellen<br>(jeweils zum 30.06. des Vorjahres) | 824,299 | 832,611 | 847,365 | 858,831 | 879,862 | 920,552 |
+| anteilige Besetzung | 90,97% | 89,32% | 90,23% | 89,00% | 87,77% | 90,11% |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 39, Vorbericht)_
 
@@ -1169,13 +1543,9 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 40, Vorbericht)_
 
   > Für 2027 stellt sich die Entwicklung der Stellen im informatorischen Teil wie folgt dar:
-  > Stellenart 2022 2023 2024 2025 2026 2027
-  > befristete Stellen - haushaltsfinanziert 27,500 35,090 32,590 56,801 52,487 53,039
-  > Einarbeitungsstellen (inkl. ATZ) 11,000 9,300 3,500 7,000 4,000 2,000
-  > befristete Stellen 38,500 44,390 36,090 63,801 56,487 55,039
-  > Stellenart 2022 2023 2024 2025 2026 2027
-  > (teil-)refinanzierte Projektstellen 24,150 21,200 17,600 19,800 21,800 15,800
-  > Abbildung 3 - Entwicklung der befristeten Stellen und Projektstellen (Stand 10/2026)
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 40, Vorbericht)_
+
   > Durchschnittliche Stellenbesetzung
   > Gemessen an den Dauerstellen liegt die durchschnittliche Stellenbesetzung bei rund 90 %. Dies
   > ist neben unbesetzten Stellen erneut auf die hohe Anzahl von Teilzeitbeschäftigten zurück-
@@ -1199,6 +1569,22 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > durch Krankheit) auf die tatsächlich zur Verfügung stehenden Personalkapazitäten aus. Diese
   > vermindern die verfügbaren Personalkapazitäten um weitere 9,9 % - das entspricht rund
   > 25.562 Arbeitstagen pro Jahr.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 40, Vorbericht)_
+
+
+| Stellenart | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
+|---|---|---|---|---|---|---|
+| befristete Stellen - haushaltsfinanziert Einarbeitungsstellen (inkl. ATZ) | 27,500 | 35,090 | 32,590 | 56,801 | 52,487 | 53,039 |
+|  | 11,000 | 9,300 | 3,500 | 7,000 | 4,000 | 2,000 |
+| befristete Stellen | 38,500 | 44,390 | 36,090 | 63,801 | 56,487 | 55,039 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 3 - Entwicklung der befristeten Stellen und Projektstellen (Stand 10/2026) _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 40, Vorbericht)_
+
+
+| Stellenart | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
+|---|---|---|---|---|---|---|
+| (teil-)refinanzierte Projektstellen | 24,150 | 21,200 | 17,600 | 19,800 | 21,800 | 15,800 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 41, Vorbericht)_
 
@@ -1235,10 +1621,36 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
   > 10
   > 5
   > 0
-  > 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037
-  > Ergebnis 4 3 12 26 29 27 29 34 26 29 31
-  > Abbildung 5 -
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 41, Vorbericht)_
+
   > altersbedingte Personalabgänge
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 5 - _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 41, Vorbericht)_
+
+
+|  | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ergebnis | 4 | 3 | 12 | 26 | 29 | 27 | 29 | 34 | 26 | 29 | 31 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 4 - verfügbare Personalkapazitäten in Arbeitstagen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 41, Vorbericht)_
+
+  > Titel: Personalkapazitäten in Arbeitstagen (Kreisdiagramm)
+  > Gedruckte Werte (Arbeitstage) je Legendeneintrag:
+  > - abzüglich unbesetzte Zeitanteile: 25.550
+  > - abzüglich Kranktage (Wert 2025): 25.562
+  > - abzüglich Urlaubstage (Jahres-Durchschnitt): 32.417
+  > - Verfügbare Personalkapazitäten (Netto): 174.784
+  > Zuordnung Wert zu Legende über die Segmentfarben.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal > Abbildung 5 - altersbedingte Personalabgänge _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 41, Vorbericht)_
+
+> Titel: Personalabgang durch Erreichen der Regelaltersgrenze (Säulendiagramm mit linearer Trendlinie)
+> Achse y: 0 bis 40 (Personen)
+
+| Jahr | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ergebnis | 4 | 3 | 12 | 26 | 29 | 27 | 29 | 34 | 26 | 29 | 31 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-1 Personal _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 42, Vorbericht)_
 
@@ -1254,27 +1666,51 @@ Texte je Jahr: 2020: 4 · 2021: 17 · 2022: 8 · 2023: 0 · 2024: 6 · 2025: 0 �
 
 ## 99-4 Hochbau Werterhaltung & Investitionen (VWG & Kultur)
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 1
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 1 · 2027: 2
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
+
+- **2026** – Tabelle zu: Übersicht Änderungen zum Plan 2026 – 1. Nachtrag (Tabelle mit Erläuterungsspalte) _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 23, Vorbericht)_
+
+
+| Plan neu Plan neu |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Änderung zum Änderung zum |  |  |  |  |  |  |  |
+| Budget Produkt SK Maß-nahme Plan 2026 Einzahlungen Auszahlungen Erläuterung |  |  |  |  |  |  |  |
+| Plan 2026 Plan | 2026 |  |  |  |  |  |  |
+|  | 2026 | 2026 |  |  |  |  |  |
+| 99-4 54211 Q096200 | 02.0048 | 0 | 0 | 0 | 1.645.300 | 1.645.300 | K 2150 Holleben |
+| 99-4 54211 Q234600 | 02.0048 | 0 | 857.000 | 857.000 | 0 | 0 | Sondervermögen Infrastruktur |
+| 99-4 54211 Q096200 | 02.0082 | 553.000 | 0 | 0 | 1.000.000 | 447.000 | K 2272 B180 - Gatterstädt - LK Grenze MSH |
+| 99-4 54211 Q234600 | 02.0082 | 0 | 553.000 | 553.000 | 0 | 0 | Sondervermögen Infrastruktur |
+| Veränderung durch Nachtrag | 4.660.700 | -5.944.600 |  |  |  |  |  |
+| Veränderung Investitionstätigkeit Nachtrag | 10.605.300 |  |  |  |  |  |  |
+| Saldo aus Investitionstätigkeit Nachtrag | -15.337.900 | 10.605.300 | -4.732.600 |  |  |  |  |
+| Nachtrag Entnahme Sonderrücklage | 2.412.000 | -983.300 | 1.428.700 |  |  |  |  |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-4 Hochbau Werterhaltung - Verwaltungsgebäude und Kultur _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 42, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 99-4 Hochbau Werterhaltung
-  > Erträge 685.075,13 32.300 5.000
-  > Aufwendungen 2.108.290,73 2.010.600 1.899.500
-  > Budget - Zuschuss/Überschuss -1.423.215,60 -1.978.300 -1.894.500
   > Für die Unterhaltung von Gebäuden und baulichen Anlagen sind im HHJ 2027 insgesamt 83,8
   > TEUR weniger Haushaltsmittel veranschlagt.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-4 Hochbau Werterhaltung - Verwaltungsgebäude und Kultur > Querbudget 99-4 Hochbau Werterhaltung - Verwaltungsgebäude und Kultur _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 42, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+|  |  | Plan 2026 |  |
+| 99-4 Hochbau Werterhaltung |  |  |  |
+| Erträge | 685.075,13 | 32.300 | 5.000 |
+| Aufwendungen | 2.108.290,73 | 2.010.600 | 1.899.500 |
+| Budget - Zuschuss/Überschuss | -1.423.215,60 | -1.978.300 | -1.894.500 |
+
 ## 99-6 Fachliteratur
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 1 · 2027: 1
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 1 · 2027: 2
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2026** – Querbudget 99-6 Fachliteratur _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 38, Amt)_
+- **2026** – Querbudget 99-6 Fachliteratur _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 38, Vorbericht)_
 
   > Querbudget 99-6 Fachliteratur
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -1290,37 +1726,49 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-6 Fachliteratur _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 42, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 99-6 Fachliteratur
-  > Erträge 0 0 0
-  > Aufwendungen 117.753,60 165.300 135.000
-  > Budget - Zuschuss/Überschuss -117.753,60 -165.300 -135.000
   > Der Zuschuss im Querbudget Fachliteratur verringert sich zum Vorjahr um 30,3 TEUR, begrün-
   > det durch Umstellungen und Lizenzzusammenführungen.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-6 Fachliteratur > Querbudget 99-6 Fachliteratur _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 42, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+|  | Ergebnis 2025 |  |  |
+| 99-6 Fachliteratur |  |  |  |
+| Erträge | 0 | 0 | 0 |
+| Aufwendungen | 117.753,60 | 165.300 | 135.000 |
+| Budget - Zuschuss/Überschuss | -117.753,60 | -165.300 | -135.000 |
+
 ## 99-7 Tiefbau Werterhaltung & Invest
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 1
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 2
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-7 Tiefbau Werterhaltung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 42, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 99-7 Tiefbau Werterhaltung
-  > Erträge 54.567,71 0 0
-  > Aufwendungen 10.577.613,81 6.166.700 4.613.000
-  > Budget - Zuschuss/Überschuss -10.523.046,10 -6.166.700 -4.613.000
   > Für die Unterhaltung des Infrastrukturvermögens sind im Vergleich zum Vorjahr 1.553,7 TEUR
   > weniger Haushaltsmittel veranschlagt.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-7 Tiefbau Werterhaltung > Querbudget 99-7 Tiefbau Werterhaltung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 42, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+|  |  | Plan 2026 |  |
+| 99-7 Tiefbau Werterhaltung |  |  |  |
+| Erträge | 54.567,71 | 0 | 0 |
+| Aufwendungen | 10.577.613,81 | 6.166.700 | 4.613.000 |
+| Budget - Zuschuss/Überschuss | -10.523.046,10 | -6.166.700 | -4.613.000 |
+
 ## 99-8 IT Miete & Wartung
 
-Texte je Jahr: 2020: 1 · 2021: 2 · 2022: 1 · 2023: 1 · 2024: 1 · 2025: 0 · 2026: 1 · 2027: 1
+Texte je Jahr: 2020: 1 · 2021: 4 · 2022: 2 · 2023: 2 · 2024: 2 · 2025: 0 · 2026: 1 · 2027: 2
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 99-8 IT Miete & Wartung keine Ergebnisse, _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 13, Amt)_
+- **2020** – 99-8 IT Miete & Wartung keine Ergebnisse, _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 13, Vorbericht)_
 
   > Erträge da Querbudget 0 0 0
   > Aufwendungen erst ab 2020 750.000 878.700 128.700
@@ -1335,11 +1783,11 @@ Texte je Jahr: 2020: 1 · 2021: 2 · 2022: 1 · 2023: 1 · 2024: 1 · 2025: 0 ·
   > müssen Altverträge auf Grundlage von aktuellen EVB-IT Vertragsmustern an den
   > aktuellen Bedarf bzw. aktuelle gesetzliche Gegebenheiten angepasst werden.
 
-- **2021** – Querbudget 99-8 IT Miete und Wartung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
+- **2021** – Querbudget 99-8 IT Miete und Wartung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
 
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2021** – 99-8 IT Miete & Wartung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
+- **2021** – 99-8 IT Miete & Wartung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
 
   > Erträge 0 0
   > Aufwendungen 878.700 1.005.900
@@ -1351,7 +1799,25 @@ Texte je Jahr: 2020: 1 · 2021: 2 · 2022: 1 · 2023: 1 · 2024: 1 · 2025: 0 ·
   > den aktuellen Bedarf bzw. aktuelle gesetzliche Gegebenheiten sowie den Abschluss von
   > erforderlichen Neuverträgen (z. B. im Ausländeramt, Straßenverkehrsamt).
 
-- **2022** – Querbudget 99-8 IT Miete und Wartung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 41, Budget)_
+- **2021** – Unterhaltung der Grundstücke und baulichen Anlagen sowie Kreis- _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
+
+
+| straßen in EUR Werterhaltung | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Werterhaltung Hochbau | 4.661.622,82 | 3.872.000 | 3.448.400 |
+| Werterhaltung Tiefbau | 5.833.315,60 | 3.556.200 | 4.280.200 |
+| Zuschuss/Überschuss Werterhaltung | -10.494.938,42 | -7.428.200 | -7.728.600 |
+
+- **2021** – Querbudget 99-8 IT Miete und Wartung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 41, Vorbericht)_
+
+
+| in EUR 99-8 IT Miete & Wartung Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|
+| Erträge | 0 | 0 |
+| Aufwendungen | 878.700 | 1.005.900 |
+| Budget - Zuschuss/Überschuss | -878.700 | -1.005.900 |
+
+- **2022** – Querbudget 99-8 IT Miete und Wartung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 41, Vorbericht)_
 
   > Querbudget 99-8 IT Miete und Wartung
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
@@ -1367,24 +1833,48 @@ Texte je Jahr: 2020: 1 · 2021: 2 · 2022: 1 · 2023: 1 · 2024: 1 · 2025: 0 ·
   > HHJ 2022 vorgesehen. Dadurch verringern sich die Aufwendungen im Querbudget IT
   > Miete und Wartung, spiegeln sich jedoch im Teilbudget Schulen und Sport wider.
 
+- **2022** – Querbudget 99-8 IT Miete und Wartung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 41, Vorbericht)_
+
+
+| in EUR | Ergebnis 2020 |  | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|
+| 99-8 IT Miete & Wartung |  |  |  |  |
+| Erträge | 10.706,39 |  | 0 | 0 |
+| Aufwendungen | 696.269,20 |  | 1.005.900 | 901.400 |
+| Budget - Zuschuss/Überschuss | -685.562,81 |  | -1.005.900 | -901.400 |
+
 - **2023** – Querbudget 99-8 IT Miete und Wartung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 38, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 99-8 IT Miete & Wartung
-  > Erträge 8.498,95 0 0
-  > Aufwendungen 864.153,43 901.400 876.500
-  > Budget - Zuschuss/Überschuss -855.654,48 -901.400 -876.500
   > Der Zuschuss im Querbudget IT Miete und Wartung verringert sich zum Vorjahr um 24,9
   > TEUR.
   > Alle Softwarewartungs-, Pflege- und Hostingverträge liegen seit 2020 in der Verantwor-
   > tung des SG IT. Durch die Analyse und Optimierung der Verträge konnte der Planansatz
   > reduziert werden.
 
-- **2024** – Querbudget 99-8 IT Miete und Wartung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 37, Budget)_
+- **2023** – Querbudget 99-8 IT Miete und Wartung – Querbudget 99-8 IT Miete und Wartung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 38, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 99-8 IT Miete & Wartung |  |  |  |
+| Erträge | 8.498,95 | 0 | 0 |
+| Aufwendungen | 864.153,43 | 901.400 | 876.500 |
+| Budget - Zuschuss/Überschuss | -855.654,48 | -901.400 | -876.500 |
+
+- **2024** – Querbudget 99-8 IT Miete und Wartung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 37, Vorbericht)_
 
   > Der Zuschuss im Querbudget IT Miete und Wartung erhöht sich zum Vorjahr um 345,3 TEUR. Alle Softwarewartungs-, Pflege- und Hostingverträge liegen seit 2020 in der Verantwortung des SG IT. Die Erhöhung zum Vorjahr resultiert zum einen aus dem Upgrade der Anwendung Loga auf die Anwendung Loga HR (160,0 TEUR). Dieses Upgrade ist nach Aussage des Herstellers unumgänglich, da ein reiner OnPremise-Betrieb zukünftig nicht mehr möglich sein wird. Des Weiteren hat das Bundesamt für Migration und Flüchtlinge mitgeteilt, dass ab 2025 die PIK- Station (Dokumentenprüfung) in der Ausländerbehörde ersetzt werden muss. Diese Station muss ab 01.07.2024 aufgebaut und getestet werden. Der Landkreis muss die Kosten dafür tragen (60,0 TEUR). Bisher wurden diese zum Teil aus Bundesmitteln finanziert. Mehraufwendungen entstehen ebenso durch die Anpassung der Wartungsverträge aufgrund von Erhöhungen der Dienstleister, die die stark gestiegenen Betriebskosten an uns als Auftraggeber weitergeben.
 
-- **2026** – Querbudget 99-8 IT Miete und Wartung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 38, Amt)_
+- **2024** – Querbudget 99-8 IT Miete und Wartung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 37, Vorbericht)_
+
+
+| in EUR | Ergebnis 2022 | Plan 2023 |  | Plan 2024 |
+|---|---|---|---|---|
+| 99-8 IT Miete & Wartung<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 0,00 | 0 | 16.500 |  |
+|  | 865.915,40 | 876.500 | 1.238.300 |  |
+|  | -865.915,40 | -876.500 | -1.221.800 |  |
+
+- **2026** – Querbudget 99-8 IT Miete und Wartung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 38, Vorbericht)_
 
   > Querbudget 99-8 IT Miete und Wartung
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -1407,11 +1897,6 @@ Texte je Jahr: 2020: 1 · 2021: 2 · 2022: 1 · 2023: 1 · 2024: 1 · 2025: 0 ·
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-8 IT Miete und Wartung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 43, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 99-8 IT Miete & Wartung
-  > Erträge 103.698,01 15.000 15.000
-  > Aufwendungen 1.084.285,71 1.250.300 1.433.300
-  > Budget - Zuschuss/Überschuss -980.587,70 -1.235.300 -1.418.300
   > Der Zuschuss im Querbudget IT Miete und Wartung erhöht sich zum Vorjahr um 183,0 TEUR.
   > Zur Begrenzung der Kostenentwicklung werden seit dem Jahr 2020 konsequent Konsolidie-
   > rungsmaßnahmen umgesetzt. Dazu gehören insbesondere die Bündelung von Einzelverträgen
@@ -1427,13 +1912,24 @@ Texte je Jahr: 2020: 1 · 2021: 2 · 2022: 1 · 2023: 1 · 2024: 1 · 2025: 0 ·
   > Mittelverwendung weiterhin unter strikter Beachtung der Grundsätze von Wirtschaftlichkeit und
   > Sparsamkeit.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-8 IT Miete und Wartung > Querbudget 99-8 IT Miete und Wartung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 43, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+|  | Ergebnis 2025 |  |  |
+| 99-8 IT Miete & Wartung |  |  |  |
+| Erträge | 103.698,01 | 15.000 | 15.000 |
+| Aufwendungen | 1.084.285,71 | 1.250.300 | 1.433.300 |
+| Budget - Zuschuss/Überschuss | -980.587,70 | -1.235.300 | -1.418.300 |
+
 ## 99-9 Qualifizierung
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 1 · 2027: 2
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 1 · 2027: 3
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2026** – Querbudget 99-9 Qualifizierung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 39, Amt)_
+- **2026** – Querbudget 99-9 Qualifizierung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 39, Vorbericht)_
 
   > Querbudget 99-9 Qualifizierung
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -1462,11 +1958,6 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-9 Qualifizierung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 43, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 99-9 Qualifizierung
-  > Erträge 14.914,23 12.500 500
-  > Aufwendungen 440.574,91 449.800 626.100
-  > Budget - Zuschuss/Überschuss -425.660,68 -437.300 -625.600
   > Im Haushaltsjahr 2025 wurde erstmals das zentrale Querbudget 99-9 zur Finanzierung von
   > Qualifizierungsmaßnahmen eingerichtet. Ziel ist die zentrale Steuerung und bedarfsgerechte
   > Bewirtschaftung der Fortbildungsaufwendungen des Landkreises Saalekreis.
@@ -1480,6 +1971,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > Kennzahlenrechnung aus dem Rechnungsergebnis 2025. Der hierbei ermittelte durchschnitt-
   > liche Fortbildungsaufwand wurde unter Berücksichtigung der allgemeinen Preisentwicklung
   > fortgeschrieben.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-9 Qualifizierung > Querbudget 99-9 Qualifizierung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 43, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+|  |  | Plan 2026 |  |
+| 99-9 Qualifizierung |  |  |  |
+| Erträge | 14.914,23 | 12.500 | 500 |
+| Aufwendungen | 440.574,91 | 449.800 | 626.100 |
+| Budget - Zuschuss/Überschuss | -425.660,68 | -437.300 | -625.600 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Querbudget 99-9 Qualifizierung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 44, Vorbericht)_
 

@@ -2,13 +2,13 @@
 
 Verwaltungstexte 2020–2027 wörtlich, zugeordnet nach Stand HH 2027 (Überleitung: `data/texte/ueberleitung_produkt_amt_budget.csv`). Keine Auswertung.
 
-Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 84 · 2026: 87 · 2027: 85
+Texte je Jahr: 2020: 69 · 2021: 83 · 2022: 3 · 2023: 91 · 2024: 11 · 2025: 92 · 2026: 106 · 2027: 93
 
 ## Teilhaushalt insgesamt
 
 ### 2020
 
-- Budget 5 Kultur _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 89, Budget)_
+- Budget 5 Kultur _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 89, Teilhaushalt)_
 
   > Budget 5 Kultur
   > Produktgruppe 252: Wissenschaft und Forschung
@@ -20,7 +20,7 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > Produkt:
   > 28121 Kulturförderung
 
-- Budget 5 Kultur _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 480, Budget)_
+- Budget 5 Kultur _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 480, Teilhaushalt)_
 
   > Budget 5 Kultur
   > Produktgruppe 252: Wissenschaft und Forschung
@@ -32,7 +32,7 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > Produkt:
   > 28121 Kulturförderung
 
-- Teilbudget 5 – Kultur _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 18, Budget)_
+- Teilbudget 5 – Kultur _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 18, Vorbericht)_
 
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
   > 05 – Museen / Kulturförderung
@@ -68,9 +68,30 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > ist die Erhöhung in den Personalaufwendungen, insbesondere in den Honoraren
   > wiederzufinden, hierzu sind auch Fördermittelanträge gestellt.
 
+- Teilbudget 5 – Kultur _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 18, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+|  |  |  |  | Veränderung |
+| 05 – Museen / Kulturförderung Erträge | 218.087,24 | 500.400 | 136.600 | -363.800 |
+| Aufwendungen | 1.531.311,44 | 2.018.500 | 1.497.600 | -520.900 |
+| Budget - Zuschuss/Überschuss | -1.313.224,40 | -1.518.100 | -1.361.000 | 157.100 |
+
+- Teilbudget 5 – Kultur _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 44, Vorbericht)_
+
+
+| EUR | Ergebnis 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|
+| Teilabschluss | -2.984.379,51 | -3.156.300 | -3.185.200 |
+| darunter: Kulturhistorisches Museum Schloss Merseburg | -741.807,87 | -817.400 | -876.700 |
+| Burg Querfurt | -956.138,05 | -1.001.000 | -1.032.700 |
+| Kreisbauernmuseum | -294.390,99 | -282.300 | -245.300 |
+| Kulturförderung | -992.042,60 | -1.055.600 | -1.030.500 |
+
 ### 2021
 
-- Budget 5 Kultur _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 277, Budget)_
+- Budget 5 Kultur _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 277, Teilhaushalt)_
 
   > Budget 5 Kultur
   > Produktgruppe 252: Wissenschaft und Forschung
@@ -82,7 +103,7 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > Produkt:
   > 28121 Kulturförderung
 
-- Teilbudget 5 – Kultur _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 51, Vorbericht)_
+- Teilbudget 5 – Kultur _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 51, Vorbericht)_
 
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
   > Erträge 218.087,24 136.600 221.200
@@ -108,7 +129,7 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
 
 ### 2022
 
-- Budget 5 Kultur _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 279, Teilhaushalt)_
+- Budget 5 Kultur _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 279, Teilhaushalt)_
 
   > Budget 5 Kultur
   > Produktgruppe 252: Wissenschaft und Forschung
@@ -120,7 +141,7 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > Produkt:
   > 28121 Kulturförderung
 
-- Teilbudget 5 – Kultur _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 47, Teilhaushalt)_
+- Teilbudget 5 – Kultur _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 47, Teilhaushalt)_
 
   > Teilbudget 5 – Kultur
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
@@ -132,9 +153,18 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > werden. Gleichzeitig rechnet man mit höheren Erträgen bei den Eintrittsgeldern nach
   > Fertigstellung der Baumaßnahme Wege und Plätze auf der Burg Querfurt.
 
+- Teilbudget 5 – Kultur _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 47, Vorbericht)_
+
+
+| in EUR | Ergebnis 2020 |  | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|
+| Erträge | 187.817,67 |  | 221.200 | 243.100 |
+| Aufwendungen | 1.253.746,61 |  | 1.599.300 | 1.521.800 |
+| Budget - Zuschuss/Überschuss | -1.065.928,94 |  | -1.378.100 | -1.278.700 |
+
 ### 2023
 
-- Budget 5 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 487, Budget)_
+- Budget 5 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 487, Teilhaushalt)_
 
   > Budget 5 Wirtschaftsförderung, Kultur und Tourismus
   > Produktgruppe 252: Wissenschaft und Forschung
@@ -161,12 +191,6 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
 
 - Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 44, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 05-1 Stabstelle Wirtschaftsförderung,
-  > Kultur und Tourismus
-  > Erträge 58.891,96 10.700 2.700
-  > Aufwendungen 1.150.524,70 1.093.500 1.096.600
-  > Budget - Zuschuss/Überschuss -1.091.632,74 -1.082.800 -1.093.900
   > Der Zuschuss im Budget 05-1 erhöht sich zum Vorjahr um 11,1 TEUR.
   > Mehraufwendungen im Budget:
   > - 21,4 TEUR für die einzelnen LEADER-Aktionsgruppen aufgrund der Neuzuordnung
@@ -181,19 +205,9 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > - 7,0 TEUR Gründerpreis des Landkreises Saalekreis wird in einem zweijährigen
   > Turnus vergeben, erst wieder 2024
   > -
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 05-2 Museen
-  > Erträge 154.601,75 235.700 314.500
-  > Aufwendungen 709.039,94 795.100 1.160.900
-  > Budget - Zuschuss/Überschuss -554.438,19 -559.400 -846.400
   > Der Zuschuss im Budget 05-2 erhöht sich zum Vorjahr um 287,0 TEUR.
   > Aufgrund der geplanten Anpassung der Entgeltordnung werden die Eintrittsgelder in den
   > Museen wie folgt erhöht:
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023 Differenz
-  > Museum Merseburg 22.958,40 24.000 28.000 4.000
-  > Burgmuseum Querfurt 20.779,00 85.000 100.000 15.000
-  > Kreisbauernmuseum 9.934,70 9.500 13.000 3.500
-  > Gesamt 53.672,10 103.500 121.000 17.500
 
 - Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 45, Vorbericht)_
 
@@ -202,15 +216,45 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > geplant.
   > Für das Projekt Ritterorden-Ordensritter entsteht ein Mehrbedarf in Höhe von 30,0 TEUR.
 
+- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus – Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 44, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 05-1 Stabstelle Wirtschaftsförderung, Kultur und Tourismus |  |  |  |
+| Erträge | 58.891,96 | 10.700 | 2.700 |
+| Aufwendungen | 1.150.524,70 | 1.093.500 | 1.096.600 |
+| Budget - Zuschuss/Überschuss | -1.091.632,74 | -1.082.800 | -1.093.900 |
+
+- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus – - _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 44, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 05-2 Museen |  |  |  |
+| Erträge | 154.601,75 | 235.700 | 314.500 |
+| Aufwendungen | 709.039,94 | 795.100 | 1.160.900 |
+| Budget - Zuschuss/Überschuss | -554.438,19 | -559.400 | -846.400 |
+
+- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus – Museen wie folgt erhöht: _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 44, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 | Differenz |
+|---|---|---|---|---|
+| Museum Merseburg | 22.958,40 | 24.000 | 28.000 | 4.000 |
+| Burgmuseum Querfurt | 20.779,00 | 85.000 | 100.000 | 15.000 |
+| Kreisbauernmuseum | 9.934,70 | 9.500 | 13.000 | 3.500 |
+| Gesamt | 53.672,10 | 103.500 | 121.000 | 17.500 |
+
 ### 2024
 
-- Budget 5 Wirtschaftsförderung, Kultur, Tourismus und Sport _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 291, Teilhaushalt)_
+- Budget 5 Wirtschaftsförderung, Kultur, Tourismus und Sport _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 291, Teilhaushalt)_
 
   > Budget 5 Wirtschaftsförderung, Kultur, Tourismus und Sport Produktgruppe 252: Nichtwissenschaftliche Museen, Sammlungen Produkte: 25211 Kulturhistorisches Museum Schloss Merseburg 25212 Burg Querfurt 25213 Kreisbauernmuseum Produktgruppe 281: Heimat- und sonstige Kulturpflege Produkt: 28121 Kulturförderung Produktgruppe 421: Förderung des Sports Produkt: 42111 Förderung des Sports Produktgruppe 536: Versorgung mit technischer Informations- und Telekommunikationsinfrastruktur Produkt: 53611 Breitband Produktgruppe 571: Wirtschaftsförderung Produkt: 57111 Wirtschaftsförderung Produktgruppe: 575 Tourismus Produkt: 57511 Tourismus
 
 ### 2025
 
-- Budget 5 Wirtschaftsförderung, Kultur, Tourismus und Sport – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 509, Teilhaushalt)_
+- Budget 5 Wirtschaftsförderung, Kultur, Tourismus und Sport – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 509, Teilhaushalt)_
 
   > Budget 5 Wirtschaftsförderung, Kultur, Tourismus und Sport
   >
@@ -255,7 +299,7 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   >
   > Tourismus
 
-- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 47, Vorbericht)_
+- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 47, Vorbericht)_
 
   > Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus
   > in EUR
@@ -310,7 +354,7 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > 1,0 TEUR Blickpunkt Wirtschaft (Eigenanteil)
   > 5,0 TEUR Teilnahme an touristischen Messen (davon 2,3 TEUR Eigenanteil)
 
-- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 48, Vorbericht)_
+- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 48, Vorbericht)_
 
   > Im Museum Merseburg sind Aufwendungen von 244,0 TEUR für die Werterhaltung geplant. Hier
   > sollen im Haushaltsjahr 2025 Umbauarbeiten in der Davidspforte und die Erneuerung der
@@ -376,7 +420,7 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > der Infrastruktur aufführt, als künftige Arbeitsgrundlage für die Radverkehrsplanung des
   > Kreises beschlossen.
 
-- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 49, Vorbericht)_
+- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 49, Vorbericht)_
 
   > Für 2025 werden hier Netzwerktreffen und der Tag des Fahrrades/Weltfahrradtag geplant.
   > -
@@ -457,13 +501,31 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
   > Burg erwacht, Fete la Music, Sommerkino, Nachts auf der Burg,
   > Weihnachtszauber
 
-- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 50, Vorbericht)_
+- Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 50, Vorbericht)_
 
   > -
   >
   > Kreisbauernmuseum
   > Veranstaltungen:
   > Hoffest
+
+- Tabelle S. 47 Nr. 1 – Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus – Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 47, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 05-1 Stabstelle Wirtschaftsförderung, Kultur, Tourismus und Sport, Museum Merseburg – Erträge | 204.524,88 | 292.100 | 270.000 |
+| 05-1 Stabstelle Wirtschaftsförderung, Kultur, Tourismus und Sport, Museum Merseburg – Aufwendungen | 1.287.390,90 | 1.600.100 | 1.833.300 |
+| 05-1 Stabstelle Wirtschaftsförderung, Kultur, Tourismus und Sport, Museum Merseburg – Budget - Zuschuss/Überschuss | -1.082.866,02 | -1.308.000 | -1.563.300 |
+
+- Tabelle S. 49 Nr. 1 – Teilbudget 5 – Wirtschaftsförderung, Kultur und Tourismus – anteilige Finanzierung lt. Kooperationsvereinbarung vom 08.06.2018 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 49, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 05-2 Burg Querfurt und Bauernmuseum – Erträge | 162.357,09 | 320.200 | 168.400 |
+| 05-2 Burg Querfurt und Bauernmuseum – Aufwendungen | 917.843,58 | 1.313.400 | 1.480.800 |
+| 05-2 Burg Querfurt und Bauernmuseum – Budget - Zuschuss/Überschuss | -755.486,49 | -993.200 | -1.312.400 |
 
 ### 2026
 
@@ -529,16 +591,16 @@ Texte je Jahr: 2020: 67 · 2021: 77 · 2022: 2 · 2023: 88 · 2024: 9 · 2025: 8
 
 ## 05-1 Stabsstelle Wirtschaftsförderung und Tourismus
 
-Texte je Jahr: 2020: 12 · 2021: 18 · 2022: 0 · 2023: 20 · 2024: 5 · 2025: 21 · 2026: 22 · 2027: 22
+Texte je Jahr: 2020: 12 · 2021: 18 · 2022: 0 · 2023: 20 · 2024: 6 · 2025: 22 · 2026: 26 · 2027: 23
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2024** – 05-1 Stabstelle Wirtschaftsförderung, _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 47, Amt)_  
+- **2024** – 05-1 Stabstelle Wirtschaftsförderung, Kultur und Tourismus, Museum Merseburg _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 47, Vorbericht)_  
   _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
 
   > Der Zuschuss im Budget 05-1 verringert sich zum Vorjahr um 71,2 TEUR. Das Auslaufen des Kommunalen Investitionsprogramms führt zu Minderaufwendungen in Höhe von 57,6 TEUR, da alle Darlehen vollständig getilgt sind. Minderaufwendungen in Höhe von 10,0 TEUR für den Ausbau und die Beschilderung bedeutsamer Rad- und Wanderwege ergeben sich im Zusammenhang mit der Einstellung des Betriebes der ASG. Für die Durchführung der Gründerpreisverleihung sind 16,3 TEUR geplant. Da die Veranstaltung in einem zweijährigen Turnus stattfindet, ist gegenüber dem HHJ 2023 ein Mehraufwand zu verzeichnen.
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 47, Amt)_  
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 47, Vorbericht)_  
   _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
 
   > - 2,5 TEUR Fördermittel im Bereich Kultur u. Heimatpflege an Städte u. Gemeinden für hochwertige Veranstaltungen im Landkreis
@@ -548,7 +610,17 @@ Texte je Jahr: 2020: 12 · 2021: 18 · 2022: 0 · 2023: 20 · 2024: 5 · 2025: 2
   > - 16,3 TEUR Gründerpreisverleihung Der Gründerpreis ist eine bedeutende Auszeichnung für herausragende und erfolgreiche Existenzgründungen. Er wird für vorbildliche Leistungen beim Aufbau neuer Unternehmen sowie für innovative und tragfähige Geschäftsideen verliehen. Die Verleihung erfolgt in einem zweijährigen Turnus.
   > - 16,5 TEUR „Unternehmen Revier“ lt. Zweckvereinbarung zur Gestaltung eines zukunftsorientierten Strukturwandels im Mitteldeutschen Braunkohlerevier aus dem Jahr 2018 – Anteil an der Finanzierung eines externen Dienstleisters zur finanztechnischen Unterstützung und Controlling bei der Bewirtschaftung der Fördermittel sowie an den Personal- und Sachkosten
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 48, Amt)_  
+- **2024** – 05-1 Stabstelle Wirtschaftsförderung, Kultur und Tourismus, Museum Merseburg (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 47, Vorbericht)_  
+  _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
+
+
+| in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| 05-1 Stabstelle Wirtschaftsförderung,<br>Kultur und Tourismus, Museum<br>Merseburg<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 215.203,73 | 88.600 | 292.100 |
+|  | 1.464.692,43 | 1.469.100 | 1.601.400 |
+|  | -1.249.488,70 | -1.380.500 | -1.309.300 |
+
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 48, Vorbericht)_  
   _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
 
   > - 3,5 TEUR mitz GmbH Gründungsberatung gemäß Vereinbarung Der Gründungsberater ist ein freier Mitarbeiter der mitz GmbH Merseburg, der vom Landkreis bezuschusst wird. Der Zuschuss begründet sich in Aufgaben, die der Landkreis selbst nicht ausführen darf, da er in den Markt eingreifen würde. Er berät Existenzgründende hauptsächlich bei der Erstellung des Businessplanes.
@@ -557,18 +629,18 @@ Texte je Jahr: 2020: 12 · 2021: 18 · 2022: 0 · 2023: 20 · 2024: 5 · 2025: 2
   > - 15,0 TEUR Umsetzung Tourismusstrategie: Grundlage hierfür bildet der Kreistagsbeschluss Nr. 272-22/23 vom 01.03.2023, welcher das erarbeitete Tourismuskonzept für den Landkreis Saalekreis als Arbeitsgrundlage und die Bereitstellung der notwendigen Ressourcen für die Umsetzung unter den gegebenen Möglichkeiten des Landkreises und nach Prüfung etwaiger Inanspruchnahme von Förderungen beinhaltet. Die im Tourismuskonzept enthaltenen kurz-, mittel- und langfristigen Maßnahmen sollen umgesetzt werden. Ziel dieser Maßnahmen ist es, das Tourismusbewusstsein und die Tourismusentwicklung im Landkreis zu stärken. In 2024 sind die geplanten Mittel vorgesehen für Tourismustag, Netzwerktreffen, Infrastrukturentwicklung und die aktive Förderung von zukunftsfitten Betrieben und Ansiedlungsmanagement.
   > - 22,5 TEUR LEADER-Management - "Saale-Elster-Geiseltalsee" Gegenstand des Projektes sind Maßnahmen zur Unterstützung der Umsetzung der Lokalen Entwicklungsstrategie (LES) der Lokalen Aktionsgruppe „Saale-Elster- Geiseltals“ e.V. Dazu gehören das Betreiben der Lokalen Aktionsgruppe (LAG) in der Rechtsform einer juristischen Person, das LAG-Management und die Sensibilisierung der Bevölkerung (Projektkosten 225,0 TEUR, 90% Förderung).
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 49, Amt)_  
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 49, Vorbericht)_  
   _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
 
   > - 0,6 TEUR für Marketingmaßnahmen zur Bewerbung der Markensäule „Himmelswege“ in Sachsen-Anhalt Es wird eine Zahlung an die Arche Nebra Naturpark Saale-Unstrut-Triasland Betriebsgesellschaft mbH lt. bestehender Kooperationsvereinbarung geplant.
   > ► Kulturhistorisches Museum Merseburg Der Zuschussbedarf im Produkt verringert sich zum Vorjahr um 43,8 TEUR. Mit der Änderung der Entgeltordnung werden Mehrerträge bei den privatrechtlichen Leistungsentgelten in Höhe von 12,0 TEUR erwartet. Minderaufwendungen sind zum Vorjahr in der Werterhaltung zu verzeichnen. Im HHJ 2024 sind folgende kulturelle Veranstaltungen und Ausstellungen geplant: Ausstellungen: Merseburger Rabe, Rainer Zille Veranstaltungen: Museumsnacht, Kunsthandwerkermarkt in der Hofstube
 
-- **2024** – Zuschüsse und Projektförderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 49, Amt)_  
+- **2024** – Zuschüsse und Projektförderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 49, Vorbericht)_  
   _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
 
   > - 2,2 TEUR für den Verein „Die Fünf Ungleichen e. V. Dieser Zuschuss ist für das vom Land Sachsen-Anhalt 2023-2025 geförderte Forschungsprojekt zur barocken Residenzkultur bestimmt. Dazu wurden vom Land Sachsen-Anhalt für 2023-2025 118.860 EUR bewilligt. Im HHJ 2024 besteht bei den Drittmitteln noch eine Finanzierungslücke von 12.670 EUR, für die Fördermittel beantragt wurden, aber noch nicht bewilligt sind. Damit das Projekt in 2024 nicht an fehlenden Drittmitteln scheitert, hat jedes der sechs beteiligten Museen und die Burg Querfurt für 2024 jeweils 2,2 TEUR eingeplant.
 
-- **2025** – Teilbudget 05-1 – Räumliche Planung, Bauen, Umwelt _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 10, Vorbericht)_  
+- **2025** – Teilbudget 05-1 – Räumliche Planung, Bauen, Umwelt _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 10, Vorbericht)_  
   _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
 
   > Teilbudget 05-1 – Räumliche Planung, Bauen, Umwelt
@@ -613,7 +685,31 @@ Texte je Jahr: 2020: 12 · 2021: 18 · 2022: 0 · 2023: 20 · 2024: 5 · 2025: 2
   > Maßnahmen und Umstufungsverfahren in den Nachtragshaushalt eingestellt. Es werden
   > gemeindliche Anteile für die Weiterführung des Radverkehrs im Zusammenhang mit Kreisstraßenertüchtigungsmaßnahmen finanziert.
 
-- **2026** – Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 50, Amt)_  
+- **2025** – Tabelle S. 10 Nr. 2 – Teilbudget 05-1 – Räumliche Planung, Bauen, Umwelt – Teilbudget 05-1 – Räumliche Planung, Bauen, Umwelt _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 10, Vorbericht)_  
+  _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
+
+
+| in EUR | Plan 2025 | Nachtrag 2025 |  |
+|---|---|---|---|
+|  |  |  | Veränderung |
+| 05-1 Stabsstelle Wirtschaftsförderung, Kultur, Tourismus und Sport, Museum Merseburg – Erträge | 270.000 | 270.000 | 0 |
+| 05-1 Stabsstelle Wirtschaftsförderung, Kultur, Tourismus und Sport, Museum Merseburg – Aufwendungen | 1.833.300 | 2.083.300 | 250.000 |
+| 05-1 Stabsstelle Wirtschaftsförderung, Kultur, Tourismus und Sport, Museum Merseburg – Budget - Zuschuss/Überschuss | -1.563.300 | -1.813.300 | -250.000 |
+
+- **2026** – Tabelle zu: Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 9, Vorbericht)_  
+  _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 05-1 Stabstelle Wirtschaftsförderung, |  |  |  |
+| Kultur, Tourismus und Sport, Museum |  |  |  |
+| Merseburg |  |  |  |
+| Erträge | 307.500 | 307.500 | 0 |
+| Aufwendungen | 1.592.900 | 1.942.900 | 350.000 |
+| Budget - Zuschuss/Überschuss | -1.285.400 | -1.635.400 | -350.000 |
+
+- **2026** – Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 50, Vorbericht)_  
   _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
 
   > Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus
@@ -658,7 +754,7 @@ Texte je Jahr: 2020: 12 · 2021: 18 · 2022: 0 · 2023: 20 · 2024: 5 · 2025: 2
   > - Kunsthandwerkermarkt
   > - Advent im Schloss
 
-- **2026** – Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 51, Amt)_  
+- **2026** – Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 51, Vorbericht)_  
   _Zuordnung: bis 2026 Wirtschaftsförderung, Kultur, Tourismus und Sport; 2027 Kultur/Sport im Amt für Kultur und Sport 05-2. Hauptnachfolger 05-1_
 
   > Zuschüsse und Projektförderung:
@@ -701,12 +797,6 @@ Texte je Jahr: 2020: 12 · 2021: 18 · 2022: 0 · 2023: 20 · 2024: 5 · 2025: 2
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus > Budget 05-1 Stabsstelle Wirtschaftsförderung und Tourismus _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 55, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 05-1 Wirtschaftsförderung und
-  > Tourismus
-  > Erträge 170.426,83 207.000 214.000
-  > Aufwendungen 348.647,97 799.400 724.200
-  > Budget - Zuschuss/Überschuss -178.221,14 -592.400 -510.200
   > Der Zuschuss im Budget 05-1 verringert sich zum Vorjahr um 82,2 TEUR.
   > Minderaufwendungen zum Vorjahr in Höhe von 100,0 TEUR entstehen im Rahmen der
   > Investitionsinitiative Radwege zur Verbesserung der Radverkehrsführung.
@@ -727,6 +817,16 @@ Texte je Jahr: 2020: 12 · 2021: 18 · 2022: 0 · 2023: 20 · 2024: 5 · 2025: 2
   > - 3,5 TEUR mitz GmbH Gründungsberatung gemäß Vereinbarung vom 12.12.2019
   > Der Gründungsberater ist ein freier Mitarbeiter der mitz GmbH Merseburg, der vom
   > Landkreis bezuschusst wird.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus > Budget 05-1 Stabsstelle Wirtschaftsförderung und Tourismus > Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 55, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 05-1 Wirtschaftsförderung und Tourismus |  |  |  |
+| Erträge | 170.426,83 | 207.000 | 214.000 |
+| Aufwendungen | 348.647,97 | 799.400 | 724.200 |
+| Budget - Zuschuss/Überschuss | -178.221,14 | -592.400 | -510.200 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus > Budget 05-1 Stabsstelle Wirtschaftsförderung und Tourismus _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 56, Vorbericht)_
 
@@ -772,7 +872,7 @@ Texte je Jahr: 2020: 12 · 2021: 18 · 2022: 0 · 2023: 20 · 2024: 5 · 2025: 2
 
 ### Produkt 53611 Breitband
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 · 2026: 6 · 2027: 6
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 · 2026: 7 · 2027: 6
 
 #### Beschreibung
 
@@ -791,7 +891,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > -Förderung und Beratung von Unternehmen bezüglich Digitalisierungsthemen, Datenschutz, Informationssicherheit
   > -Durchführung von Veranstaltungen zum Thema Digitalisierung und Breitbandausbau
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
 
   > - Koordination des Breitbandausbaus im Saalekreis zwischen Netzbetreibern und Kommunen
   > - Erstellung von Analysen und Statistiken zum Breitbandausbau
@@ -825,7 +925,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > Kreistag, Landrat und Dezernenten, Netzbetreiber, Wirtschaftsförderungs- und Bildungseinrichtungen, Bundes,- Landes- und EUDienststellen, kreisangehörige Städte und Gemeinden, Akteure der regionalen Wirtschaft
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
 
   > - Koordination des Breitbandausbaus im Saalekreis zwischen Netzbetreibern und Kommunen
   > - Erstellung von Analysen und Statistiken zum Breitbandausbau
@@ -840,7 +940,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > - Förderung und Beratung von Unternehmen bezüglich Digitalisierungsthemen, Datenschutz, Informationssicherheit
   > - Durchführung von Veranstaltungen zum Thema Digitalisierung und Breitbandausbau
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
 
   > Kreistag, Landrat und Dezernenten, Netzbetreiber, Wirtschaftsförderungs- und Bildungseinrichtungen, Bundes,- Landes- und EU-
   > Dienststellen, kreisangehörige Städte und Gemeinden, Akteure der regionalen Wirtschaft
@@ -887,7 +987,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > diverse EU,-Bundes-und Landesgesetze, NGA-Richtlinien des Bundes und des Landes, Fördermittelrichtlinien, BGB, allgemeine
   > Gesetze und Verordnungen bezüglich der Aufgabenstellung
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
 
   > diverse EU,- Bundes- und Landesgesetze, NGA-Richtlinien des Bundes und des Landes, Fördermittelrichtlinien, BGB, allgemeine
   > Gesetze und Verordnungen bezüglich der Aufgabenstellung
@@ -897,7 +997,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > diverse EU,- Bundes- und Landesgesetze, NGA-Richtlinien des Bundes und des Landes, Fördermittelrichtlinien, BGB, allgemeine
   > Gesetze und Verordnungen bezüglich der Aufgabenstellung
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
 
   > diverse EU,- Bundes- und Landesgesetze, NGA-Richtlinien des Bundes und des Landes, Fördermittelrichtlinien, BGB, allgemeine
   > Gesetze und Verordnungen bezüglich der Aufgabenstellung
@@ -918,7 +1018,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -926,7 +1026,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -947,7 +1047,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > Umsetzung der Gigabitstrategie des Landes, Förderung der Digitalisierung und Erschließung von Wertschöpfungspotential in der
   > Region
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
 
   > Zielgerichteter geförderter Ausbau der „weißen Flecken“ im Kreisgebiet, umfassende Übersicht über den vorhandenen und
   > geplanten Breitbandausbau in der Region, Auskunftsfähigkeit gegenüber Bürgern, Unternehmen und Kommunen, zügige
@@ -961,7 +1061,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > Umsetzung der Gigabitstrategie des Landes, Förderung der Digitalisierung und Erschließung von Wertschöpfungspotential in der
   > Region; Entwicklung und Verbesserung der Standortfaktoren, Akquise von Investoren
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
 
   > Zielgerichteter geförderter Ausbau der „weißen Flecken“ im Kreisgebiet, umfassende Übersicht über den vorhandenen und
   > geplanten Breitbandausbau in der Region, Auskunftsfähigkeit gegenüber Bürgern, Unternehmen und Kommunen, zügige
@@ -988,16 +1088,21 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > Herr Dr. Schultewolter
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
 
   > Herr Dr. Schultewolter 2,00 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 528, Produkt)_
 
   > Dezernentin: Frau Faulstich 1,000
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 529, Produkt)_
 
+  > Dezernentin: Frau Faulstich
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 529, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
   > Dezernentin: Frau Faulstich
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 524, Produkt)_
@@ -1011,7 +1116,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > Kreistag, Landrat und Dezernenten, Netzbetreiber, Wirtschaftsförderungs-und Bildungseinrichtungen, Bundes,-Landes-und EU-
   > Dienststellen, kreisangehörige Städte und Gemeinden, Akteure der regionalen Wirtschaft
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 177, Produkt)_
 
   > Kreistag, Landrat und Dezernenten, Netzbetreiber, Wirtschaftsförderungs- und Bildungseinrichtungen, Bundes,- Landes- und EUDienststellen, kreisangehörige Städte und Gemeinden, Akteure der regionalen Wirtschaft
 
@@ -1026,7 +1131,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
 ### Produkt 57111 Wirtschaftsförderung
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -1048,7 +1153,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Aktive Mitarbeit in zahlreichen Netzwerken
   > -Nominierung von Unternehmen für regionale Landes-und Bundeswettbewerbe
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
 
   > - Entwicklung konzeptioneller Vorstellungen zur Wirtschaftsförderung und zur Standortpolitik (z. Bsp. "Innovativen Technologie und
   >  Anwenderzentrums" auf dem Campus der Hochschule Merseburg)
@@ -1105,7 +1210,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Wirtschaftsförderungs- und Bildungseinrichtungen, Bundes,- Landes- und EU-Dienststellen, kreisangehörige Städte und
   > Gemeinden, Akteure der regionalen Wirtschaft
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
 
   > - Entwicklung und Umsetzung von Konzepten zur Weiterentwicklung der Wirtschaftsförderung und des Standortmarketings
   > - Initiierung, Koordination und Begleitung von Projekten im Rahmen des Strukturwandels
@@ -1127,7 +1232,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Arbeitsgruppen und politischen Gremien
   > - Nominierung von Unternehmen für Regional-, Landes- und Bundeswettbewerbe
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
 
   > Kreistag, Landrat und Dezernenten, Aufsichtsbehörden, Eigenbetriebe, Unternehmen mit kreislicher Beteiligung,
   > Wirtschaftsförderungs- und Bildungseinrichtungen, Bundes,- Landes- und EU-Dienststellen, kreisangehörige Städte und
@@ -1180,7 +1285,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > diverse EU,-Bundes-und Landesgesetze, Gemeinde-/ Landkreisordnung LSA, GmbH-Gesetz, Handelsgesetzbuch, Gesetz über
   > das kommunale Unternehmensrecht, allgemeine Gesetze und Verordnungen bezüglich der Aufgabenstellung
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
 
   > diverse EU,- Bundes- und Landesgesetze, Gemeinde-/ Landkreisordnung LSA, GmbH-Gesetz, Handelsgesetzbuch, Gesetz über
   > das kommunale Unternehmensrecht, allgemeine Gesetze und Verordnungen bezüglich der Aufgabenstellung
@@ -1190,7 +1295,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > diverse EU,- Bundes- und Landesgesetze, Gemeinde-/ Landkreisordnung LSA, GmbH-Gesetz, Handelsgesetzbuch, Gesetz über
   > das kommunale Unternehmensrecht, allgemeine Gesetze und Verordnungen bezüglich der Aufgabenstellung
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
 
   > diverse EU,- Bundes- und Landesgesetze, Gemeinde-/ Landkreisordnung LSA, GmbH-Gesetz, Handelsgesetzbuch, Gesetz über
   > das kommunale Unternehmensrecht, allgemeine Gesetze und Verordnungen bezüglich der Aufgabenstellung
@@ -1211,7 +1316,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -1219,7 +1324,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -1241,7 +1346,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > aktuelle Öffentlichkeitsarbeit, qualifizierte Standortberatung, schnelle und aktuelle Informationspolitik, Mitarbeit in regionalen und
   > überregionalen Netzwerken sowie Arbeits-und Steuerungskreisen (alle Beträge in EUR)
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
 
   > Weiterentwicklung und Verbesserung der Standortfaktoren, Akquise von Investoren, Erweiterung des Beratungsangebotes gemäß
   > den regionalen Erfordernissen, Absicherung der Messeteilnahmen, Aktualisierung von Standortfaktoren, Ermittlung von
@@ -1259,7 +1364,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > qualifizierte Standortberatung, schnelle und aktuelle Informationspolitik, Mitarbeit in regionalen und überregionalen Netzwerken
   > sowie Arbeits- und Steuerungskreisen (alle Beträge in EUR)
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
 
   > Weiterentwicklung und Verbesserung der Standortfaktoren, Akquise von Investoren, Erweiterung des Beratungsangebotes gemäß
   > den regionalen Erfordernissen, Absicherung der Messeteilnahmen, Aktualisierung von Standortfaktoren, Ermittlung von
@@ -1292,7 +1397,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Herr Dr. Schultewolter 4,80 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
 
   > Herr Dr. Schultewolter 5,000 VbE
 
@@ -1300,11 +1405,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 5,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
 
   > Dezernentin: Frau Faulstich
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 530, Produkt)_
 
   > 6,000 VbE
 
@@ -1315,6 +1420,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 531, Produkt)_
 
   > 6,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 531, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin: Frau Faulstich 6,000 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 526, Produkt)_
 
@@ -1332,7 +1442,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > förderungs-und Bildungseinrichtungen, Bundes,-Landes-und EU-Dienststellen, kreisangehörige Städte und Gemeinden, Akteure
   > der regionalen Wirtschaft
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 179, Produkt)_
 
   > Kreistag, Landrat und Dezernenten, Aufsichtsbehörden, Eigenbetriebe, Unternehmen mit kreislicher Beteiligung,
   > Wirtschaftsförderungs- und Bildungseinrichtungen, Bundes,- Landes- und EU-Dienststellen, kreisangehörige Städte und
@@ -1350,11 +1460,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 57511 Tourismus
 
-Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
 
   > - Entwicklung mittel- und langfristiger Konzepte zur Tourismusstrategoe für den Landkreis Saalekreis
   > - Koordination und Teilnahme regionaler und überregionaler Messen & Veranstaltungen
@@ -1385,7 +1495,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Einwohner des Landkreises, In- und ausländische Touristen, Vereine und Verbände, Touristische Akteure
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
 
   > - Entwicklung mittel- und langfristiger Konzepte zur Tourismusstrategie für den Landkreis Saalekreis
   > - Koordination und Teilnahme regionaler und überregionaler Messen & Veranstaltungen
@@ -1403,7 +1513,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > haltung des Netzes, öffentlichkeitswirksame Unterstützung des Radverkehrs, Abstimmung mit Kommunen und weiteren
   > Interessenvertretern, Akquise von Fördermitteln
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
 
   > Einwohner des Landkreises, In- und ausländische Touristen, Vereine und Verbände, Touristische Akteure
 
@@ -1449,7 +1559,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 #### Auftragsgrundlage
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
 
   > diverse EU,- Bundes- und Landesgesetze, Gemeinde-/Landkreisverordnung LSA, Beschlüsse des Kreistages, interne
   > Dienstanweisungen
@@ -1459,7 +1569,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > diverse EU,- Bundes- und Landesgesetze, Gemeinde-/Landkreisverordnung LSA, Beschlüsse des Kreistages, interne
   > Dienstanweisungen
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
 
   > diverse EU,- Bundes- und Landesgesetze, Gemeinde-/Landkreisverordnung LSA, Beschlüsse des Kreistages, interne
   > Dienstanweisungen
@@ -1476,7 +1586,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 #### Rechtsbindung
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -1484,7 +1594,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -1498,7 +1608,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 #### Ziele
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
 
   > Steigerung der Attraktivität für Einwohner, in- und ausländische Touristen, Verbesserung des regionalen und überragionalen
   > Bekanntheitsgrades des Landkreis Saalekreises, Nutzung der Fördermaßnahmen des Landes Sachsen-Anhalt, der Bundesrepublik
@@ -1510,7 +1620,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bekanntheitsgrades des Landkreis Saalekreises, Nutzung der Fördermaßnahmen des Landes Sachsen-Anhalt, der Bundesrepublik
   > und der Europäischen Union, Mitwirkung bei Messen und Veranstaltungen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
 
   > Steigerung der Attraktivität für Einwohner, in- und ausländische Touristen, Verbesserung des regionalen und überragionalen
   > Bekanntheitsgrades des Landkreis Saalekreises, Nutzung der Fördermaßnahmen des Landes Sachsen-Anhalt, der Bundesrepublik
@@ -1530,7 +1640,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 #### Personal
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
 
   > Herr Dr. Schultewolter 1,000 VbE
 
@@ -1538,11 +1648,11 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 3,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
 
   > Dezernentin: Frau Faulstich
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 533, Produkt)_
 
   > 3,000 VbE
 
@@ -1554,6 +1664,11 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 3,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 534, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin: Frau Faulstich 3,000 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 529, Produkt)_
 
   > Dezernentin: Frau Faulstich
@@ -1564,7 +1679,7 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 #### Sonstiges
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 185, Produkt)_
 
   > Einwohner des Landkreises, In- und ausländische Touristen, Vereine und Verbände, Touristische Akteure
 
@@ -1578,27 +1693,37 @@ Texte je Jahr: 2020: 0 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ## 05-2 Amt für Kultur und Sport
 
-Texte je Jahr: 2020: 51 · 2021: 57 · 2022: 0 · 2023: 65 · 2024: 3 · 2025: 58 · 2026: 64 · 2027: 61
+Texte je Jahr: 2020: 51 · 2021: 63 · 2022: 0 · 2023: 65 · 2024: 4 · 2025: 63 · 2026: 79 · 2027: 68
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2024** – 05-2 Burg Querfurt und Bauernmuseum _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 49, Amt)_  
+- **2024** – 05-2 Burg Querfurt und Bauernmuseum _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 49, Vorbericht)_  
   _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
 
   > Der Zuschuss im Budget 05-2 verringert sich zum Vorjahr um 304,4 TEUR. Die Erhöhung der Entgeltordnung spiegelt sich in den Erträgen wider. Es wird mit einem Mehrertrag bei den privatrechtlichen Leistungsentgelten auch im Zusammenhang mit der touristischen Belebung der Burg in Höhe von 120,0 TEUR gerechnet. In den Aufwendungen für Sach- und Dienstleistungen ist ein Rückgang zu verzeichnen (234,4 TEUR). Dies resultiert zum großen Teil aus der Werterhaltung. Im HHJ 2024 sind in den Einrichtungen u. a. folgende kulturelle Veranstaltungen und Ausstellungen geplant:
   > - Burg Querfurt Ausstellungen: Ritterorden-Ordensritter Veranstaltungen: Burg erwacht, Burgfest, Sommerkino, Sounds of Hollywood, Weihnachtszauber
 
-- **2024** – 05-2 Burg Querfurt und Bauernmuseum _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Amt)_  
+- **2024** – 05-2 Burg Querfurt und Bauernmuseum (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 49, Vorbericht)_  
+  _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
+
+
+|  | in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 05-2 Burg Querfurt und Bauernmuseum<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 136.406,95 | 272.200 | 320.200 |
+|  |  | 1.093.193,18 | 1.572.700 | 1.316.500 |
+|  |  | -956.786,23 | -1.300.500 | -996.300 |
+
+- **2024** – 05-2 Burg Querfurt und Bauernmuseum _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Vorbericht)_  
   _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
 
   > - Kreisbauernmuseum Veranstaltungen: Hoffest
 
-- **2024** – Zuschüsse und Projektförderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Amt)_  
+- **2024** – Zuschüsse und Projektförderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Vorbericht)_  
   _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
 
   > - 2,2 TEUR für den Verein „Die Fünf Ungleichen e. V. Zuschuss für das vom Land Sachsen-Anhalt 2023-2025 geförderte Forschungsprojekt zur barocken Residenzkultur
 
-- **2026** – Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 9, Amt)_  
+- **2026** – Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 9, Vorbericht)_  
   _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
 
   > Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport
@@ -1634,7 +1759,18 @@ Texte je Jahr: 2020: 51 · 2021: 57 · 2022: 0 · 2023: 65 · 2024: 3 · 2025: 5
   > Bewertungsrichtlinien im Investitionshaushalt zu planen. Im Zuge der Nachtragshaus-
   > haltsplanung wurde dies korrigiert.
 
-- **2026** – Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 10, Amt)_  
+- **2026** – Tabelle zu: Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 9, Vorbericht)_  
+  _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 05-2 Burg Querfurt und Bauernmuseum |  |  |  |
+| Erträge | 235.100 | 210.100 | -25.000 |
+| Aufwendungen | 1.314.400 | 1.354.400 | 40.000 |
+| Budget - Zuschuss/Überschuss | -1.079.300 | -1.144.300 | -65.000 |
+
+- **2026** – Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 10, Vorbericht)_  
   _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
 
   > Für die Erneuerung des Geländers am Südtor, die Sanierung der Treppenstufen der
@@ -1642,7 +1778,7 @@ Texte je Jahr: 2020: 51 · 2021: 57 · 2022: 0 · 2023: 65 · 2024: 3 · 2025: 5
   > Ertüchtigung der südlichen Burgzufahrt wurde mit dem Nachtragshaushalt der
   > Planansatz um 90,0 TEUR erhöht.
 
-- **2026** – Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 52, Amt)_  
+- **2026** – Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 52, Vorbericht)_  
   _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
 
   > - 2,0 TEUR Umsetzung Tourismusstrategie
@@ -1686,12 +1822,12 @@ Texte je Jahr: 2020: 51 · 2021: 57 · 2022: 0 · 2023: 65 · 2024: 3 · 2025: 5
   > verkauf bereits am 01.09.2025 gestartet ist, wird mit den größten Erträgen aus Eintrittsgeldern
   > bereits im Jahr 2025 gerechnet.
 
-- **2026** – Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Amt)_  
+- **2026** – Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Vorbericht)_  
   _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
 
   > Im HHJ 2026 sind folgende kulturelle Veranstaltungen und Ausstellungen geplant:
 
-- **2026** – Burg Querfurt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Amt)_  
+- **2026** – Burg Querfurt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Vorbericht)_  
   _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
 
   > Burg Querfurt
@@ -1700,7 +1836,7 @@ Texte je Jahr: 2020: 51 · 2021: 57 · 2022: 0 · 2023: 65 · 2024: 3 · 2025: 5
   > Weihnachtszauber, Burgfest, Lebensart, verschieden Konzerte und
   > Lesungen (Projekt Pitchfork & Friends, Forced to Mode)
 
-- **2026** – Bauernmuseum _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Amt)_  
+- **2026** – Bauernmuseum _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Vorbericht)_  
   _Zuordnung: Burg Querfurt und Bauernmuseum 2027 im Amt für Kultur und Sport_
 
   > Bauernmuseum
@@ -1709,11 +1845,6 @@ Texte je Jahr: 2020: 51 · 2021: 57 · 2022: 0 · 2023: 65 · 2024: 3 · 2025: 5
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus > Budget 05-2 Amt für Kultur und Sport _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 57, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 05-2 Kultur und Sport
-  > Erträge 1.707.684,06 1.617.100 1.708.000
-  > Aufwendungen 2.160.763,22 2.574.200 2.441.800
-  > Budget - Zuschuss/Überschuss -453.079,16 -957.100 -733.800
   > Der Zuschuss im Budget 05-2 verringert sich zum Vorjahr um 223,3 TEUR.
   > Als Folge einer organisatorischen Umstrukturierung wurden dem Budget 05-2 die Produkte
   > Museum Schloss Merseburg, Kulturförderung und Förderung des Sports (bisher Budget 05-1)
@@ -1750,6 +1881,16 @@ Texte je Jahr: 2020: 51 · 2021: 57 · 2022: 0 · 2023: 65 · 2024: 3 · 2025: 5
   > - Burgfest
   > - Sommerkino
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus > Budget 05-2 Amt für Kultur und Sport _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 57, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 05-2 Kultur und Sport |  |  |  |
+| Erträge | 1.707.684,06 | 1.617.100 | 1.708.000 |
+| Aufwendungen | 2.160.763,22 | 2.574.200 | 2.441.800 |
+| Budget - Zuschuss/Überschuss | -453.079,16 | -957.100 | -733.800 |
+
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 5 - Wirtschaftsförderung, Kultur und Tourismus > Budget 05-2 Amt für Kultur und Sport _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 58, Vorbericht)_
 
   > - Nachts auf der Burg
@@ -1783,7 +1924,7 @@ Texte je Jahr: 2020: 51 · 2021: 57 · 2022: 0 · 2023: 65 · 2024: 3 · 2025: 5
 
 ### Produkt 25211 Kulturhistorisches Museum Schloss Merseburg
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -1798,7 +1939,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Publikationen und Öffentlichkeitsarbeit
   > -Verkauf von Souvenirs und Literatur
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
 
   > - Verwaltung, Erforschung und Erweiterung von Sammlungen, Fortschreibung des Sammlungskonzepts
   > - Aufbewahrung und Pflege der Sammlungen
@@ -1825,7 +1966,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Einwohner des Landkreises, in- und ausländische Touristen aller Altersklassen und sozialen Schichten,
   > Bildungseinrichtungen der Region, wirtschaftliche und soziale Institutionen (Vereine, Verbände, Einrichtungen)
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
 
   > - Verwaltung, Erforschung und Erweiterung von Sammlungen, Fortschreibung des Sammlungskonzepts
   > - Aufbewahrung und Pflege der Sammlungen
@@ -1836,7 +1977,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Publikationen und Öffentlichkeitsarbeit
   > - Verkauf von Souvenirs und Literatur
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
 
   > - Einwohner des Landkreises, in- und ausländische Touristen aller Altersklassen und sozialen Schichten,
   > Bildungseinrichtungen der Region, wirtschaftliche und soziale Institutionen (Vereine, Verbände, Einrichtungen)
@@ -1875,7 +2016,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Beschlüsse des Kreistages, Interne Dienstanweisungen, ICOM (International Council of Museums), Code of Professional Ethics,
   > 1990
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
 
   > - Beschlüsse des Kreistages, Interne Dienstanweisungen, ICOM (International Council of Museums), Code of Professional Ethics,
   >  1990
@@ -1885,7 +2026,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Beschlüsse des Kreistages, Interne Dienstanweisungen, ICOM (International Council of Museums), Code of Professional Ethics,
   > 1990
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
 
   > - Beschlüsse des Kreistages, Interne Dienstanweisungen, ICOM (International Council of Museums), Code of Professional Ethics,
   > 1990
@@ -1906,7 +2047,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -1914,7 +2055,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -1938,7 +2079,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Vorbereitung von vier Sonderausstellungen zur Beibehaltung der Besucherzahlen unter Beibehaltung des Kostendeckungsgrades
   > -Vorbereitung, Redaktion und Druck der Publikation ,,Merseburger Kreiskalender"
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
 
   > - Intensivierung der Kulturpflege in der Region Merseburg
   > - Verbesserung der kulturhistorischen Bildung von Erwachsenen und Kindern
@@ -1958,7 +2099,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Vorbereitung von vier Sonderausstellungen zur Beibehaltung der Besucherzahlen unter Beibehaltung des Kostendeckungsgrades
   > - Vorbereitung, Redaktion und Druck der Publikation ,,Merseburger Kreiskalender"
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
 
   > - Intensivierung der Kulturpflege in der Region Merseburg
   > - Verbesserung der kulturhistorischen Bildung von Erwachsenen und Kindern
@@ -1990,17 +2131,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Besucherzahlen Anzahl 14.981 10.000 20.000 20.000 20.000 20.000
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 490, Produkt)_
-
-  > Grundzahlen              Einheit                 Plan 2022     Plan 2023     Plan 2024     Plan 2025    Plan 2026
-  >                                         2021
-  > Besucherzahlen           Anzahl          8.348         9.000       15.000         15.000       15.000         15.000
 
 #### Personal
 
@@ -2009,7 +2144,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Amtsleiterin: Frau Hellwig 9,650 VbE
   > Einrichtungsleiterin: Frau Dr. Heise
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
 
   > Amtsleiterin: Frau Hellwig 9,650 VbE
   > Einrichtungsleiterin: Frau Dr. Heise
@@ -2018,12 +2153,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 9,231 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
 
   > Dezernentin Frau Faulstich
   > Einrichtungsleiterin: Frau Dr. Heise
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
 
   > 10,308 VbE
 
@@ -2035,6 +2170,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 514, Produkt)_
 
   > 10,308 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 514, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin Frau Faulstich 10,308 VbE
+  > Einrichtungsleiterin: Frau Dr. Heise
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 497, Produkt)_
 
@@ -2063,7 +2204,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > 2018
   > Besucherzahlen Anzahl 12.848 20.000 20.000 20.000 20.000 20.000
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
 
   > Ausstellungen 2021
   > 28.11.2020 - 14.02.2021 Weihnachten im alten Erzgebirge. Historisches Spielzeug und Weihnachtsfiguren aus Privatbesitz
@@ -2097,7 +2238,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   >
   > Internationaler Museumstag
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
 
   > Ausstellungen 2025
   > seit 01.03.2023 Digitale Anwendungen zum Merseburger Spiegelkabinett
@@ -2137,6 +2278,43 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Führungen zum Internationaler Museumstag
   > Kunsthandwerkermarkt in der Hofstube
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 14.981 | 10.000 | 20.000 | 20.000 | 20.000 | 20.000 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 490, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 8.348 | 9.000 | 15.000 | 15.000 | 15.000 | 15.000 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 512, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 13.587 | 15.000 | 15.000 | 15.000 | 15.000 | 15.000 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 514, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 13.759 | 15.000 | 15.000 | 15.000 | 15.000 | 15.000 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 497, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 12110 | 15.000 | 15.000 | 15.000 | 15.000 | 15.000 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 483, Produkt)_
@@ -2144,7 +2322,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Einwohner des Landkreises, in-und ausländische Touristen aller Altersklassen und sozialen Schichten,
   > Bildungseinrichtungen der Region, wirtschaftliche und soziale Institutionen (Vereine, Verbände, Einrichtungen)
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 396, Produkt)_
 
   > - Einwohner des Landkreises, in- und ausländische Touristen aller Altersklassen und sozialen Schichten,
   >  Bildungseinrichtungen der Region, wirtschaftliche und soziale Institutionen (Vereine, Verbände, Einrichtungen)
@@ -2161,7 +2339,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 25212 Burg Querfurt
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -2178,7 +2356,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Publikationen und Öffentlichkeitsarbeit
   > -Souvenir-und Literaturverkauf
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
 
   > - Verwaltung, Erforschung und Erweiterung von Sammlungen, Fortschreibung des Sammlungskonzepts
   > - Aufbewahrung und Pflege der Sammlungen
@@ -2212,7 +2390,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Bildungseinrichtungen der Region
   > - wirtschaftliche und soziale Institutionen (Vereine, Verbände, Einrichtungen)
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
 
   > - Verwaltung, Erforschung und Erweiterung von Sammlungen, Fortschreibung des Sammlungskonzepts
   > - Aufbewahrung und Pflege der Sammlungen
@@ -2226,7 +2404,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Durchführung von Großveranstaltungen
   > - Souvenir- und Literaturverkauf
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
 
   > - Einwohner des Landkreises Saalekreis und Stadt Halle
   > - in- und ausländische Touristen
@@ -2277,7 +2455,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -ICOM (International Council of Museums)
   > -Code of Professional Ethics, 1990
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
 
   > - Beschlüsse des Kreistages
   > - Interne Dienstanweisungen
@@ -2291,7 +2469,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - ICOM (International Council of Museums)
   > - Code of Professional Ethics, 1990
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
 
   > - Beschlüsse des Kreistages
   > - Interne Dienstanweisungen
@@ -2318,7 +2496,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -2326,7 +2504,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -2357,7 +2535,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 2018
   > Besucherzahlen Anzahl 29.000 30.000 20.000 20.000 40.000 40.000
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
 
   > - Positionierung als FilmBurg
   > - Dauerinstallation FilmBurg, im Museum und dezentral auf dem Burggelände
@@ -2383,7 +2561,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Burgfest, Sommerkino, Herbstklänge, Ritterkämpfe, Weihnachtszauber
   > - Überarbeitung/ Neuausrichtung des museumspädagogischen Angebotes
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
 
   > - Vermarktung als eine der größten mittelalterlichen Burgen Deutschlands
   > - Bewerbung der neuen Dauerausstellung "Ritterorden-Ordensritter"
@@ -2421,18 +2599,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Besucherzahlen Anzahl 28.000 20.000 20.000 40.000 40.000 40.000
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 494, Produkt)_
-
-  > Grundzahlen               Einheit
-  >                                         2021
-  >                                                    Plan2022      Plan 2023      Plan 2024    Plan 2025    Plan 2026
-  > Besucherzahlen           Anzahl            5.847        30.000       40.000         40.000       40.000        40.000
 
 #### Personal
 
@@ -2441,7 +2612,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin: Frau Hellwig 6,500 VbE
   > Burgmanager: Herr Linke
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
 
   > Amtsleiterin: Frau Hellwig 7,500 VbE
   > Burgmanager: Herr Linke
@@ -2450,11 +2621,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 7,800 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
 
   > Stabsstellenleiterin: Frau Weidner
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
 
   > 9,300 VbE
 
@@ -2466,6 +2637,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 9,800 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 517, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Stabsstellenleiterin: Frau Weidner 9,800 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 501, Produkt)_
 
   > Amtsleiterin: Frau Weidner
@@ -2473,6 +2649,44 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 501, Produkt)_
 
   > 9,750 VbE
+
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| 2019 Plan2020 Plan 2021 Plan 2022 Plan 2023 | Plan | 2024 |  |  |  |  |  |
+| Besucherzahlen | Anzahl | 28.000 | 20.000 | 20.000 | 40.000 | 40.000 | 40.000 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 494, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 5.847 | 30.000 | 40.000 | 40.000 | 40.000 | 40.000 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 516, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 24.515 | 30.000 | 30.000 | 40.000 | 40.000 | 40.000 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 517, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 44.699 | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 501, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 47.830 | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 |
 
 #### Sonstiges
 
@@ -2483,7 +2697,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Bildungseinrichtungen der Region
   > -wirtschaftliche und soziale Institutionen (Vereine, Verbände, Einrichtungen)
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 400, Produkt)_
 
   > - Einwohner des Landkreises Saalekreis und Stadt Halle
   > - in- und ausländische Touristen
@@ -2504,7 +2718,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 25213 Kreisbauernmuseum
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -2523,7 +2737,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Publikationen und Öffentlichkeitsarbeit
   > -Souvenir-und Literaturverkauf
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
 
   > - Verwaltung, Erforschung und Erweiterung der Sammlung
   > - Fortschreibung des Sammlungskonzepts, Aufbewahrung und Pflege der Sammlung
@@ -2560,7 +2774,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Bildungseinrichtungen der Region
   > - wirtschaftliche und soziale Institutionen (Vereine, Verbände, Einrichtungen)
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
 
   > - Verwaltung, Erforschung und Erweiterung der Sammlung
   > - Fortschreibung des Sammlungskonzepts, Aufbewahrung und Pflege der Sammlung
@@ -2575,7 +2789,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Publikationen und Öffentlichkeitsarbeit
   > - Souvenir- und Literaturverkauf
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
 
   > - Einwohner des Landkreises Saalekreis
   > - in- und ausländische Touristen
@@ -2628,7 +2842,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -ICOM (International Council of Museums)
   > -Code of Professional Ethics, 1990
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
 
   > - Beschlüsse des Kreistages
   > - Interne Dienstanweisungen
@@ -2642,7 +2856,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - ICOM (International Council of Museums)
   > - Code of Professional Ethics, 1990
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
 
   > - Beschlüsse des Kreistages
   > - Interne Dienstanweisungen
@@ -2669,7 +2883,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -2677,7 +2891,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -2703,7 +2917,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 2018
   > Besucherzahlen Anzahl 7.500 5.000 5.000 5.000 5.000 5.000
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
 
   > - Intensivierung der Kulturpflege des Landkreises und der Region Querfurt
   > - Verbesserung der kulturhistorischen Bildung von Erwachsenen und Kindern
@@ -2719,7 +2933,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Steigerung der Attraktivität der Region für die Bevölkerung und Touristen, insbesondere durch Publikationen über
   > die Heimatgeschichte sowie über die Durchführung von Ausstellungen und Veranstaltungen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
 
   > - Intensivierung der Kulturpflege des Landkreises und der Region Querfurt
   > - Verbesserung der kulturhistorischen Bildung von Erwachsenen und Kindern
@@ -2746,18 +2960,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Besucherzahlen Anzahl 6.700 5.000 5.000 5.000 5.000 5.000
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 498, Produkt)_
-
-  > Grundzahlen                 Einheit
-  >                                           2021
-  >                                                      Plan 2022     Plan2023      Plan 2024    Plan 2025    Plan 2026
-  > Besucherzahlen              Anzahl           3.731         5.000         5.000        5.000        5.000         5.000
 
 #### Personal
 
@@ -2766,7 +2973,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin: Frau Hellwig 3,500 VbE
   > Einrichtungsleiterin: Frau Pufky
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
 
   > Amtsleiterin: Frau Hellwig 3,000 VbE
   > Einrichtungsleiterin: Frau Pufky
@@ -2775,11 +2982,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 2,5000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
 
   > Stabsstellenleiterin: Frau Weidner
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
 
   > 3,000 VbE
 
@@ -2791,6 +2998,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 3,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 521, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Stabsstellenleiterin: Frau Weidner 3,000 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 505, Produkt)_
 
   > Amtsleiterin: Frau Weidner
@@ -2798,6 +3010,43 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 505, Produkt)_
 
   > 3,250 VbE
+
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 6.700 | 5.000 | 5.000 | 5.000 | 5.000 | 5.000 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 498, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 3.731 | 5.000 | 5.000 | 5.000 | 5.000 | 5.000 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 520, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 1.541 | 2.000 | 3.000 | 3.000 | 3.000 | 3.000 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 521, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen | Anzahl | 2.635 | 3.000 | 3.000 | 3.000 | 3.000 | 3.000 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 505, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Besucherzahlen |  | 1.529 | 3.000 | 3.000 | 3.000 | 3.000 | 3.000 |
 
 #### Sonstiges
 
@@ -2808,7 +3057,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Bildungseinrichtungen der Region
   > -wirtschaftliche und soziale Institutionen (Vereine, Verbände, Einrichtungen)
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 404, Produkt)_
 
   > - Einwohner des Landkreises Saalekreis
   > - in- und ausländische Touristen
@@ -2830,7 +3079,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 26311 Kreismusikschule "J. J. Quantz" Merseburg
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -2849,7 +3098,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Planung und Organisation des Unterrichtes
   > -Schülerwerbung und Öffentlichkeitsarbeit
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
 
   > - Instrumental- u. Vokalunterricht im Einzel- und Gruppenunterricht (30 bzw.45 Min/Woche)
   > - Musiktheoretische Ausbildung in Kursen
@@ -2881,7 +3130,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Kinder, Jugendliche und Erwachsene des Landkreises
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
 
   > - Instrumental- u. Vokalunterricht im Einzel- und Gruppenunterricht (30 bzw.45 Min/Woche)
   > - Musiktheoretische Ausbildung in Kursen
@@ -2895,7 +3144,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Planung und Organisation des Unterrichtes
   > - Schülerwerbung und Öffentlichkeitsarbeit
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
 
   > Kinder, Jugendliche und Erwachsene des Landkreises
 
@@ -2939,7 +3188,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Musikschulgesetz Sachsen-Anhalt, Interne
   > Dienstanweisungen, Schulinterne Anweisungen, KGST-Gutachten, Satzung der Kreismusikschulen des Landkreises Saalekreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
 
   > Beschlüsse des Kreistages, Verordnungen des Landes Sachsen-Anhalt, Richtlinien des Verbandes Deutsche Musikschulen,
   > Musikschulgesetz Sachsen-Anhalt, Interne
@@ -2951,7 +3200,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Musikschulgesetz Sachsen-Anhalt, Interne
   > Dienstanweisungen, Schulinterne Anweisungen, KGST-Gutachten, Satzung der Kreismusikschulen des Landkreises Saalekreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
 
   > Beschlüsse des Kreistages, Verordnungen des Landes Sachsen-Anhalt, Richtlinien des Verbandes Deutsche Musikschulen,
   > Musikschulgesetz Sachsen-Anhalt, Interne
@@ -2976,7 +3225,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -2984,7 +3233,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -3017,7 +3266,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 2018
   > Schüler Anzahl 832 819 819 810 810 810
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
 
   > - Solide Instrumental- oder Vokalausbildung in Verbindung mit musiktheoretischer Ausbildung
   > - Begabtenförderung, Prüfungen, Studienvorbereitende Ausbildung
@@ -3047,7 +3296,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Durchführung von Konzerten und Ausstellungen
   > - öffentliche Präsenz bei Veranstaltungen in der Region
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
 
   > - Solide Instrumental- oder Vokalausbildung in Verbindung mit musiktheoretischer Ausbildung
   > - Begabtenförderung, Prüfungen, Studienvorbereitende Ausbildung
@@ -3096,18 +3345,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Schüler Anzahl 817 819 820 820 820 820
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 449, Produkt)_
-
-  > Grundzahlen              Einheit
-  >                                      2021
-  >                                                 Plan 2022     Plan 2023   Plan 2024    Plan 2025    Plan 2026
-  > Schüler                 Anzahl            749           750         775          775          775          775
 
 #### Personal
 
@@ -3116,7 +3358,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 13,041 VbE
   > Einrichtungsleiterin Frau Voß
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
 
   > Amtsleiterin Frau Hellwig 13,728 VbE
   > Einrichtungsleiterin Frau Voß
@@ -3125,12 +3367,12 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 13,829 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Einrichtungsleiterin Frau Voß
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
 
   > 13,854 VbE
 
@@ -3143,6 +3385,12 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 13,688 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 474, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 13,688 VbE
+  > Einrichtungsleiterin Frau Voß
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 509, Produkt)_
 
   > Amtsleiterin Frau Weidner
@@ -3152,13 +3400,50 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 13,738 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 817 | 819 | 820 | 820 | 820 | 820 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 449, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 749 | 750 | 775 | 775 | 775 | 775 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 470, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 749 | 750 | 775 | 775 | 775 | 775 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 474, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 758 | 755 | 775 | 775 | 775 | 775 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 509, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 751 | 744 | 775 | 775 | 775 | 775 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 439, Produkt)_
 
   > Kinder, Jugendliche und Erwachsene des Landkreises
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 351, Produkt)_
 
   > Kinder, Jugendliche und Erwachsene des Landkreises
 
@@ -3173,7 +3458,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 26312 Kreismusikschule "J. J. Quantz" Außenstelle Querfurt
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -3191,7 +3476,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > -Erwerb, Wartung, Vermietung von Musikinstrumenten
   > -Kompetenznachweis, Prüfungen, Zeugnisvergaben, Abschlüsse u. Wettbewerbe
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
 
   > - Instrumental- und Vokalunterricht im Einzel- u. Gruppenunterricht (30 bzw.45 Min/Woche)
   > - Musiktheoretische Ausbildung in Kursen (Gruppenbasis)
@@ -3227,7 +3512,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
   > Kinder, Jugendliche und Erwachsene des Landkreises
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
 
   > - Instrumental- und Vokalunterricht im Einzel- u. Gruppenunterricht (30 bzw.45 Min/Woche)
   > - Musiktheoretische Ausbildung in Kursen (Gruppenbasis)
@@ -3241,7 +3526,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > - Erwerb, Wartung, Vermietung von Musikinstrumenten
   > - Kompetenznachweis, Prüfungen, Zeugnisvergaben, Abschlüsse u. Wettbewerbe
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
 
   > Kinder, Jugendliche und Erwachsene des Landkreises
 
@@ -3287,7 +3572,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > Musikschulen sowie Verordnung zur Förderung von Musikschulen im Land Sachsen-Anhalt, Interne Dienstanweisungen,
   > Schulinterne Anweisungen
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
 
   > Beschlüsse des Kreistages, Verordnungen des Landes Sachsen-Anhalt, Richtlinien des Verbandes Deutsche Musikschulen, Gesetz
   > zur Förderung u. Anerkennung von
@@ -3301,7 +3586,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > Musikschulen sowie Verordnung zur Förderung von Musikschulen im Land Sachsen-Anhalt, Interne Dienstanweisungen,
   > Schulinterne Anweisungen
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
 
   > Beschlüsse des Kreistages, Verordnungen des Landes Sachsen-Anhalt, Richtlinien des Verbandes Deutsche Musikschulen, Gesetz
   > zur Förderung u. Anerkennung von
@@ -3328,7 +3613,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -3336,7 +3621,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -3364,7 +3649,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > -Studienvorbereitende Ausbildung für mindestens 3-5 Schüler
   > -Führung von 10% der Schüler zur Prüfung im Unter-und Mittelstufenbereich
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
 
   > - Sicherung der Anerkennung "Staatliche Musikschule"
   > - Stabilisierung und Halten des Schülerstandes (660) durch:
@@ -3392,7 +3677,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > - Studienvorbereitende Ausbildung für mindestens 3-5 Schüler
   > - Führung von 10% der Schüler zur Prüfung im Unter- und Mittelstufenbereich
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
 
   > - Sicherung der Anerkennung "Staatliche Musikschule"
   > - Erhöhung der Schülerzahl auf 660 (historisch gewachsen) durch:
@@ -3436,18 +3721,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Schüler Anzahl 660 660 660 660 660 660
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 452, Produkt)_
-
-  > Grundzahlen              Einheit
-  >                                           2021
-  >                                                    Plan 2022   Plan 2023    Plan 2024    Plan 2025     Plan 2026
-  > Schüler                 Anzahl               575         660          660          660           660          660
 
 #### Personal
 
@@ -3456,7 +3734,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > Amtsleiterin Frau Hellwig 8,950 VbE
   > Leiter der Nebenstelle Herr Simeth
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
 
   > Amtsleiterin Frau Hellwig 8,763 VbE
   > Leiter der Nebenstelle Herr Simeth
@@ -3466,12 +3744,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > 8,923 VbE
   > davon: 0,500 VbE ATZ-Arbeitsphase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
 
   > Amtsleiter Herr Bareither
   > Leiter der Nebenstelle Herr Freisleben davon 0,500 ATZ-Ruhephase
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
 
   > 8,923 VbE
 
@@ -3483,6 +3761,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 477, Produkt)_
 
   > 9,090 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 477, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bareither 9,090 VbE
+  > Leiter der Nebenstelle Herr Freisleben davon 0,500 ATZ-Ruhephase
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 512, Produkt)_
 
@@ -3503,7 +3787,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > 2018
   > Schüler Anzahl 660 660 660 660 660 660
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
 
   > Die Musikschule ist im September 2011 in das Pächterwohnhaus auf dem Gelände der Burg Querfurt umgezogen.
 
@@ -3511,7 +3795,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
   > Die Musikschule ist im September 2011 in das Pächterwohnhaus auf dem Gelände der Burg Querfurt umgezogen.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
 
   > Die Musikschule ist im September 2011 in das Pächterwohnhaus auf dem Gelände der Burg Querfurt umgezogen.
   > Querfurt
@@ -3524,13 +3808,50 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
   > Die Musikschule ist im September 2011 in das Pächterwohnhaus auf dem Gelände der Burg Querfurt umgezogen.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 660 | 660 | 660 | 660 | 660 | 660 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 452, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 575 | 660 | 660 | 660 | 660 | 660 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 473, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 567 | 660 | 660 | 660 | 660 | 660 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 477, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 568 | 660 | 660 | 660 | 660 | 660 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 512, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 597 | 660 | 660 | 660 | 660 | 660 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 442, Produkt)_
 
   > Kinder, Jugendliche und Erwachsene des Landkreises
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 354, Produkt)_
 
   > Kinder, Jugendliche und Erwachsene des Landkreises
 
@@ -3545,7 +3866,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
 ### Produkt 26313 Kreismusikschule "Carl Loewe" Halle
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -3566,7 +3887,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Durchführung und Mitwirkung an Veranstaltungen, Konzerten und Projekten
   > -Werbung durch Infomaterial und Veröffentlichungen
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
 
   > - musikalische Grundversorgung in Form verschiedener Unterrichtsfächer, -formen, und -stufen für Menschen jeden Alters
   > - Begabtenförderung insbesondere bei Kindern und Jugendlichen
@@ -3607,7 +3928,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Kinder, Jugendliche und Erwachsene
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
 
   > siehe Produktplan Musikschule (Organigramm des LVdM)
   > Die Musikischule leistet eine musikalische Grundversorgung in Form verschiedener Unterrichtsfächer,- formen, und Stufen für
@@ -3627,7 +3948,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Service - Beratung, Ausleihe von Noten und Instrumenten, Weiterbildung
   > Verwaltung - Unterichtsplanung und Organisation, Qualitätsmanagement, Kooperationen
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
 
   > Kinder, Jugendliche und Erwachsene
 
@@ -3686,7 +4007,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Prüfungsordnung, Entgeltordnung),
   > KGST-Gutachten
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
 
   > Beschlüsse des Kreistages, Gesetz zur Förderung und Anerkennung von Musikschulen im Land Sachsen-Anhalt, Verordnung zur
   > Förderung der Musikschulen, Richtlinie über die Gewährung von Zuwendungen zur Förderung von Musikschulen im Land SachsenAnhalt,
@@ -3702,7 +4023,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Anweisungen (Satzung, Schulordnung, Prüfungsordnung, Entgeltordnung),
   > KGST-Gutachten
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
 
   > Beschlüsse des Kreistages, Gesetz zur Förderung und Anerkennung von Musikschulen im Land Sachsen-Anhalt, Verordnung zur
   > Förderung der Musikschulen, Richtlinie über die Gewährung von Zuwendungen zur Förderung von Musikschulen im Land Sachsen-
@@ -3735,7 +4056,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -3743,7 +4064,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -3773,7 +4094,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 2018
   > Schüler Anzahl 787 800 800 800 800 800
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
 
   > - Die Musikschule sichert die musikalische Grundversorgung im regionalen Bereich des nördlichen Saalekreises für
   >  ca. 800 Schüler
@@ -3797,7 +4118,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Durchführung der Leistungsüberprüfungen, Erweiterung des Angebotes an Theorie- u. Ergänzungsunterricht (2h)
   > - Teilnahme an öffentlichen Veranstaltungen u. Konzerten
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
 
   > - Die Musikschule sichert die musikalische Grundversorgung im regionalen Bereich des nördlichen Saalekreises für
   > ca. 800 Schüler
@@ -3841,17 +4162,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Schüler Anzahl 787 800 800 800 800 800
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 456, Produkt)_
-
-  > Grundzahlen               Einheit               Plan 2022     Plan 2023    Plan 2024    Plan 2025    Plan 2026
-  >                                       2021
-  > Schüler                  Anzahl           740           750         850           850          850          850
 
 #### Personal
 
@@ -3860,7 +4175,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Hellwig 9,700 VbE
   > Einrichtungsleiterin Frau Webel
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
 
   > Amtsleiterin Frau Hellwig 9,700 VbE
   > Einrichtungsleiterin Frau Webel
@@ -3869,12 +4184,12 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 9,769 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
 
   > Amtsleiter, Herr Bareither
   > Einrichtungsleiterin: Frau Grießer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 477, Produkt)_
 
   > 9,756 VbE
 
@@ -3887,6 +4202,12 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 9,756 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 480, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter, Herr Bareither 9,756 VbE
+  > Einrichtungsleiterin: Frau Grießer
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 516, Produkt)_
 
   > Amtsleiterin: Frau Weidner
@@ -3896,13 +4217,43 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 9,806 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 787 | 800 | 800 | 800 | 800 | 800 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 456, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 740 | 750 | 850 | 850 | 850 | 850 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 480, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 750 | 800 | 850 | 850 | 850 | 900 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 516, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Schüler | Anzahl | 750 | 800 | 850 | 850 | 850 | 900 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 445, Produkt)_
 
   > Kinder, Jugendliche und Erwachsene
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 357, Produkt)_
 
   > Kinder, Jugendliche und Erwachsene
 
@@ -3917,7 +4268,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 28121 Kulturförderung
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -3935,7 +4286,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > -Abwicklung des Teilhaushaltes Kultur
   > -Ausbau und Beschilderung bedeutsamer Rad-und Wanderwege im Saalekreis
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
 
   > - Entwicklung mittel- und langfrister Konzepte zur Gestaltung des kulturellen Lebens im Landkreis
   > - Koordinierung, Initierung und Unterstützung kultureller Aktivitäten mit Hilfe der kulturellen Einrichtungen und der Vereine des
@@ -3968,7 +4319,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Einwohner des Landkreises, Kommunen des Landkreises, Bildungs- und Kultureinrichtungen der Region, soziale und
   > wirtschaftliche Institutionen (Vereine, Verbände, Einrichtungen)
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
 
   > - Entwicklung mittel- und langfrister Konzepte zur Gestaltung des kulturellen Lebens im Landkreis
   > - Koordinierung, Initiierung und Unterstützung kultureller Aktivitäten mit Hilfe der kulturellen Einrichtungen und der Vereine des
@@ -3982,7 +4333,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > - Koordination und Teilnahme regionaler und überregionaler Veranstaltungen
   > - Abwicklung des Teilhaushaltes Kultur
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
 
   > Einwohner des Landkreises, Kommunen des Landkreises, Bildungs- und Kultureinrichtungen der Region, soziale und
   > wirtschaftliche Institutionen (Vereine, Verbände, Einrichtungen)
@@ -4026,7 +4377,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > Beschlüsse des Kreistages, interne Dienstanweisungen, Förderrichtlinien für die Heimat-und Kulturpflege des Landkreises
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
 
   > Diverse EU-, Bundes- und Landesgesetze, Gemeinde- und Landkreisverordnung LSA, Förderrichtlinie Kulturförderung SachsenAnhalt und Förderrichtlinie Kultur und Heimatpflege des Landkreises, Beschlüsse des Kreistages, interne Dienstanweisungen
 
@@ -4034,7 +4385,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > Diverse EU-, Bundes- und Landesgesetze, Gemeinde- und Landkreisverordnung LSA, Förderrichtlinie Kulturförderung SachsenAnhalt und Förderrichtlinie Kultur und Heimatpflege des Landkreises, Beschlüsse des Kreistages, interne Dienstanweisungen
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
 
   > Diverse EU-, Bundes- und Landesgesetze, Gemeinde- und Landkreisverordnung LSA, Förderrichtlinie Kulturförderung Sachsen-
   > Anhalt und Förderrichtlinie Kultur und Heimatpflege des Landkreises, Beschlüsse des Kreistages, interne Dienstanweisungen
@@ -4055,7 +4406,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -4063,7 +4414,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -4086,7 +4437,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > -Ausnutzung aller Fördermaßnahmen des Landes Sachsen-Anhalt bzw. des Bundes für die Kultur-u. Heimatpflege
   > -Verbesserung der Beschaffung von finanziellen Mitteln durch nachhaltige Bindung von Sponsoren
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
 
   > - Intensivierung der Heimat- und Kulturpflege des Landkreises insbesondere im Rahmen der kulturellen ländlichen Entwicklung
   > - Steigerung der Attraktivität und Verbesserung des überregionalen Bekanntheitsgrades des Landkreises
@@ -4100,7 +4451,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > - Förderung des Interesses der Einwohner für kulturelle Veranstaltungen, Kultur- und Heimatpflege
   > - Ausnutzung aller Fördermaßnahmen des Landes Sachsen-Anhalt bzw. des Bundes für die Kultur- u. Heimatpflege
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
 
   > - Intensivierung der Heimat- und Kulturpflege des Landkreises insbesondere im Rahmen der kulturellen ländlichen Entwicklung
   > - Steigerung der Attraktivität und Verbesserung des überregionalen Bekanntheitsgrades des Landkreises
@@ -4127,7 +4478,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > Amtsleiterin: Frau Hellwig 3,700 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
 
   > Amtsleiterin: Frau Hellwig 2,500 VbE
 
@@ -4135,11 +4486,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 2,700 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
 
   > Dezernentin: Frau Faustich
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
 
   > 2,700 VbE
 
@@ -4150,6 +4501,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 524, Produkt)_
 
   > 2,700 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 524, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin: Frau Faustich 2,700 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 519, Produkt)_
 
@@ -4172,7 +4528,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Kulturhistorische Kuranlagen Bad-Lauchstädt
   > "Touristische Wegweisung Geiseltal"
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
 
   > Mitgliedsbeiträge an:
   > "Sachzeugen der chemischen Industrie" e. V.
@@ -4188,7 +4544,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Institutionelle Förderung an Förderverein "Erholungsgebiet Petersberg" e. V.
   > Historische Kuranlagen Bad Lauchstädt GmbH
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 523, Produkt)_
 
   > Mitgliedsbeiträge an:
   > "Sachzeugen der chemischen Industrie" e. V.
@@ -4219,7 +4575,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Einwohner des Landkreise, Bildungseinrichtungen der Region, wirtschaftliche und soziale Institutionen (Vereine,
   > Verbände, Einrichtungen), in-und ausländische Touristen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 407, Produkt)_
 
   > Einwohner des Landkreises, Kommunen des Landkreises, Bildungseinrichtungen der Region, soziale und wirtschaftliche
   > Institutionen (Vereine, Verbände, Einrichtungen)
@@ -4235,7 +4591,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 42111 Förderung des Sports
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 · 2026: 6 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 · 2026: 7 · 2027: 7
 
 #### Beschreibung
 
@@ -4251,7 +4607,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > Weiterhin werden verschiedene Projekte der Vereine, wie z. Bsp. Veranstaltungen, Wettkämpfe, Meisterschaften, Jubiläen und
   > Ehrungen gefördert.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
 
   > 255 Sportvereine mit 26.382 Mitgliedern und 39 verschiedenen Sportarten gibt es im Landkreis Saalekreis.
   > - Förderung der Sportvereine und -verbände zur Unterstützung der Vereinsarbeit
@@ -4279,7 +4635,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > Freie Träger, Verbände und Vereine, Kinder und Jugendliche, Schüler, Einwohner, Kommunen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
 
   > 256 Sportvereine mit 26.751 Mitgliedern und 43 verschiedenen Sportarten gibt es im Landkreis Saalekreis.
   > - Förderung der Sportvereine und -verbände zur Unterstützung der Vereinsarbeit
@@ -4291,7 +4647,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > Weiterhin werden verschiedene Projekte der Vereine, z. B. Veranstaltungen, Wettkämpfe, Meisterschaften, Jubiläen und Ehrungen,
   > gefördert.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
 
   > Freie Träger, Verbände und Vereine, Kinder und Jugendliche, Schüler, Einwohner, Kommunen
 
@@ -4329,7 +4685,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > Sportförderrichtlinie des Landkreises, Entgeltordnung des Landkreises
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
 
   > Sportförderrichtlinie des Landkreises, Entgeltordnung des Landkreises
 
@@ -4337,7 +4693,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > Sportförderrichtlinie des Landkreises
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
 
   > Sportförderrichtlinie des Landkreises
 
@@ -4355,7 +4711,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > freiwillige Aufgabe für Vereinssport
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
 
   > freiwillige Aufgabe für Vereinssport
 
@@ -4363,7 +4719,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -4382,7 +4738,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > Förderung der Sportvereine um ein steigendes Gesundheitsbewusstsein der Bevölkerung und den gesellschaftlichen Stellenwert
   > des Sports zu erhöhen sowie um Anreize zur intensiven sportlichen Betätigung für die Jugend zu schaffen.
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
 
   > Förderung der Sportvereine um ein steigendes Gesundheitsbewusstsein der Bevölkerung und den gesellschaftlichen Stellenwert
   > des Sports zu erhöhen sowie um Anreize zur intensiven sportlichen Betätigung für die Jugend zu schaffen.
@@ -4392,7 +4748,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
   > Förderung der Sportvereine, um ein steigendes Gesundheitsbewusstsein der Bevölkerung und den gesellschaftlichen Stellenwert
   > des Sports zu erhöhen sowie um Anreize zur intensiven sportlichen Betätigung für die Jugend zu schaffen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
 
   > Förderung der Sportvereine, um ein steigendes Gesundheitsbewusstsein der Bevölkerung und den gesellschaftlichen Stellenwert
   > des Sports zu erhöhen sowie um Anreize zur intensiven sportlichen Betätigung für die Jugend zu schaffen
@@ -4413,16 +4769,21 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > Amtsleiterin Frau Hellwig
 
-- **2021** – Produktverantwortung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
+- **2021** – Produktverantwortung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
 
   > Amtsleiterin Frau Hellwig
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 526, Produkt)_
 
   > Dezernentin: Frau Faulstich
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 527, Produkt)_
 
+  > Dezernentin: Frau Faulstich
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 527, Produkt)_
+
+  > Produktverantwortung
   > Dezernentin: Frau Faulstich
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 522, Produkt)_
@@ -4439,7 +4800,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 6 · 2024: 0 · 2025: 6 ·
 
   > freie Träger, Verbände und Vereine, Kinder und Jugendliche, Schüler, Einwohner, Kommunen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 369, Produkt)_
 
   > freie Träger, Verbände und Vereine, Kinder und Jugendliche, Schüler, Einwohner, Kommunen
 

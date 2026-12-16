@@ -2,15 +2,15 @@
 
 Verwaltungstexte 2020–2027 wörtlich, zugeordnet nach Stand HH 2027 (Überleitung: `data/texte/ueberleitung_produkt_amt_budget.csv`). Keine Auswertung.
 
-Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 17 · 2026: 16 · 2027: 16
+Texte je Jahr: 2020: 19 · 2021: 20 · 2022: 3 · 2023: 20 · 2024: 4 · 2025: 21 · 2026: 20 · 2027: 18
 
 ## 10 zentrale Finanzleistungen
 
-Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 17 · 2026: 16 · 2027: 16
+Texte je Jahr: 2020: 19 · 2021: 20 · 2022: 3 · 2023: 20 · 2024: 4 · 2025: 21 · 2026: 20 · 2027: 18
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – Teilbudget 10 – Zentrale Finanzleistungen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 25, Budget)_
+- **2020** – Teilbudget 10 – Zentrale Finanzleistungen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 25, Vorbericht)_
 
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
   > 10 zentrale Finanzleistungen
@@ -43,7 +43,17 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Bereits mit Beschluss über die Haushaltssatzung 2020 wurden aus diesem Grund
   > Haushaltssperren festgelegt.
 
-- **2020** – Teilbudget 10 – Zentrale Finanzleistungen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 26, Budget)_
+- **2020** – Teilbudget 10 – Zentrale Finanzleistungen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 25, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+|  |  |  |  | Veränderung |
+| 10 zentrale Finanzleistungen Erträge | 147.537.997,16 | 146.230.200 | 147.380.000 | 1.149.800 |
+| Aufwendungen | 441.503,48 | 660.000 | 705.000 | 45.000 |
+| Budget - Zuschuss/Überschuss | 147.096.493,68 | 145.570.200 | 146.675.000 | 1.104.800 |
+
+- **2020** – Teilbudget 10 – Zentrale Finanzleistungen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 26, Vorbericht)_
 
   > Für allgemeinbildende und berufsbildende Schulen erhält der Landkreis gemäß IKT-
   > Richtlinie Zuwendungen für die Schaffung des Zuganges zu Informations- und Kommuni-
@@ -80,7 +90,7 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Ausgleich Ergebnishaushalt 2020: - 3.602,8 TEUR
   > voraussichtlicher Stand 31.12.2020 12.105,0 TEUR
 
-- **2020** – Teilbudget 10 – Zentrale Finanzleistungen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 27, Budget)_
+- **2020** – Teilbudget 10 – Zentrale Finanzleistungen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 27, Vorbericht)_
 
   > Mit Blick auf die bereits laufende Haushaltsplanung 2021 wird sich der voraussichtliche
   > Bestand an Rücklagen in den nächsten Jahren (aus heutiger Sicht max. bis 2022) voll-
@@ -102,7 +112,7 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Kommunen angepasst werden und bei der Übertragung von Aufgaben auf die kommunale
   > Ebene ist das Konnexitätsprinzip einzuhalten.
 
-- **2020** – Budget 10 Zentrale Finanzleistungen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 115, Budget)_
+- **2020** – Budget 10 Zentrale Finanzleistungen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 115, Teilhaushalt)_
 
   > Budget 10 Zentrale Finanzleistungen
   > Produktgruppe 611: Steuern, Schlüsselzuweisungen, Besondere
@@ -113,7 +123,7 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Produkt:
   > 61211 Sonstige allgemeine Finanzwirtschaft
 
-- **2020** – Budget 10 Zentrale Finanzleistungen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 686, Budget)_
+- **2020** – Budget 10 Zentrale Finanzleistungen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 686, Teilhaushalt)_
 
   > Budget 10 Zentrale Finanzleistungen
   > Produktgruppe 611: Steuern, Schlüsselzuweisungen, Besondere
@@ -124,7 +134,7 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Produkt:
   > 61211 Sonstige allgemeine Finanzwirtschaft
 
-- **2021** – Teilbudget 10 – Zentrale Finanzleistungen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 72, Vorbericht)_
+- **2021** – Teilbudget 10 – Zentrale Finanzleistungen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 72, Vorbericht)_
 
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
   > 10 zentrale Finanzleistungen
@@ -138,7 +148,16 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Höhe von 2,5 Mio. EUR eingeplant. Dies kann durch höhere Schlüsselzuweisungen in
   > Höhe von 2,4 Mio. EUR gemäß Orientierungszahlen zum FAG 2021 kompensiert werden.
 
-- **2021** – Budget 10 Zentrale Finanzleistungen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 299, Budget)_
+- **2021** – keine grundlegenden Änderungen. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 72, Vorbericht)_
+
+
+| Teilbudget 10 – Zentrale Finanzleistungen 10 zentrale Finanzleistungen in EUR | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 147.541.404,85 | 147.380.000 | 147.257.800 |
+| Aufwendungen | 441.503,48 | 705.000 | 675.000 |
+| Budget - Zuschuss/Überschuss | 147.099.901,37 | 146.675.000 | 146.582.800 |
+
+- **2021** – Budget 10 Zentrale Finanzleistungen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 299, Teilhaushalt)_
 
   > Budget 10 Zentrale Finanzleistungen
   > Produktgruppe 611: Steuern, Schlüsselzuweisungen, Besondere
@@ -149,7 +168,7 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Produkt:
   > 61211 Sonstige allgemeine Finanzwirtschaft
 
-- **2022** – Teilbudget 10 – Zentrale Finanzleistungen _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 73, Teilhaushalt)_
+- **2022** – Teilbudget 10 – Zentrale Finanzleistungen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 73, Teilhaushalt)_
 
   > Teilbudget 10 – Zentrale Finanzleistungen
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
@@ -168,7 +187,17 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Weiterhin entfällt im HHJ 2022 der Corona-bedingte Mehrbelastungsausgleich durch das
   > Land, so dass es hier zu Mindererträgen in Höhe von 2,5 Mio. EUR kommt.
 
-- **2022** – Budget 10 Zentrale Finanzleistungen _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 301, Teilhaushalt)_
+- **2022** – Teilbudget 10 – Zentrale Finanzleistungen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 73, Vorbericht)_
+
+
+| in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|
+| 10 zentrale Finanzleistungen |  |  |  |
+| Erträge | 147.460.492,46 | 147.257.800 | 153.195.200 |
+| Aufwendungen | 497.892,37 | 675.000 | 680.000 |
+| Budget - Zuschuss/Überschuss | 146.962.600,09 | 146.582.800 | 152.515.200 |
+
+- **2022** – Budget 10 Zentrale Finanzleistungen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 301, Teilhaushalt)_
 
   > Budget 10 Zentrale Finanzleistungen
   > Produktgruppe 611: Steuern, Schlüsselzuweisungen, Besondere
@@ -181,11 +210,6 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
 
 - **2023** – Teilbudget 10 – Zentrale Finanzleistungen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 71, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 10 zentrale Finanzleistungen
-  > Erträge 147.510.992,58 153.195.200 156.030.300
-  > Aufwendungen 490.112,93 680.000 670.000
-  > Budget - Zuschuss/Überschuss 147.020.879,65 152.515.200 155.360.300
   > Das Budget 10 erhöht sich zum Vorjahr um 2.845,1 TEUR.
   > Im HHJ 2023 verringern sich die Erträge aus der Kreisumlage aufgrund des gesunkenen
   > Steueraufkommens der Stadt Leuna im Jahr 2021 um 8,3 Mio. EUR.
@@ -201,7 +225,17 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > gegenüber der Haushaltsplanung 2022 um 13,0 Mio. EUR.
   > .
 
-- **2023** – Budget 10 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 723, Budget)_
+- **2023** – Teilbudget 10 – Zentrale Finanzleistungen – Teilbudget 10 – Zentrale Finanzleistungen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 71, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 10 zentrale Finanzleistungen |  |  |  |
+| Erträge | 147.510.992,58 | 153.195.200 | 156.030.300 |
+| Aufwendungen | 490.112,93 | 680.000 | 670.000 |
+| Budget - Zuschuss/Überschuss | 147.020.879,65 | 152.515.200 | 155.360.300 |
+
+- **2023** – Budget 10 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 723, Teilhaushalt)_
 
   > Budget 10              Zentrale Finanzleistungen
   > Produktgruppe 611: Steuern, Schlüsselzuweisungen, Besondere
@@ -212,19 +246,28 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Produkt:
   > 61211   Sonstige allgemeine Finanzwirtschaft
 
-- **2024** – Teilbudget 10 – Zentrale Finanzleistungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 80, Budget)_
+- **2024** – Teilbudget 10 – Zentrale Finanzleistungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 80, Vorbericht)_
 
   > 10 zentrale Finanzleistungen Das Budget 10 erhöht sich zum Vorjahr um 25.777,6 TEUR. Im HHJ 2024 erhöhen sich die Erträge aus der Kreisumlage aufgrund der gestiegenen Umlagegrundlagen insbesondere bei der Gewerbesteuer um 14,9 Mio. EUR. Die Planung für den Finanzausgleich erfolgte auf Grundlage der Orientierungszahlen des Statistischen Landesamtes vom 20.10.2023 gemäß Entwurf des Fünften Gesetzes zur Änderung des Finanzausgleichsgesetzes für die Jahre 2024-2026, welchen die Landesregierung am 29.08.2023 beschlossen hat sowie dem Ergänzungserlass des Ministeriums der Finanzen des Landes Sachsen-Anhalt vom 22.11.2023. Der Gesetzentwurf sieht eine Erhöhung der Finanzausgleichsmasse für die Jahre 2024 bis 2026 um 249,7 Mio. EUR auf 2.095,5 Mio. EUR vor. Von dem Erhöhungsbetrag entfallen 126,6 Mio. EUR auf die Landkreise. Für den LK Saalekreis ergeben sich im Vergleich zur Planung 2023 10,4 Mio. EUR höhere FAG- Leistungen (gegenüber der Festsetzung FAG 2023 steigen die Leistungen um 11,3 Mio. EUR).
 
-- **2024** – Teilbudget 10 – Zentrale Finanzleistungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 81, Budget)_
+- **2024** – Teilbudget 10 – Zentrale Finanzleistungen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 80, Vorbericht)_
+
+
+| in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| 10 zentrale Finanzleistungen<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 153.486.248,92 | 156.030.300 | 181.852.200 |
+|  | 385.806,55 | 670.000 | 714.300 |
+|  | 153.100.442,37 | 155.360.300 | 181.137.900 |
+
+- **2024** – Teilbudget 10 – Zentrale Finanzleistungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 81, Vorbericht)_
 
   > Die Reduzierung der Sonderbedarfs-Bundesergänzungszuweisung (SoBez) und Landesmittel SGB II um 0,5 Mio. EUR wirken sich belastend auf den Haushalt aus. Durch den gestiegenen Leitzins erhöhen sich die Erträge aus Guthabenzinsen um 0,8 Mio. EUR. Bei den Zinsenaufwendungen für die Kommunalkredite spiegelt sich die Entwicklung auf dem Kapitalmarkt erst in den Folgejahren wider, da durch ein breit aufgestelltes Zinsportfolio noch von den günstigen Zinsen der Vergangenheit gezehrt werden kann.
 
-- **2024** – Budget 10 Zentrale Finanzleistungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 313, Teilhaushalt)_
+- **2024** – Budget 10 Zentrale Finanzleistungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 313, Teilhaushalt)_
 
   > Budget 10 Zentrale Finanzleistungen Produktgruppe 611: Steuern, Schlüsselzuweisungen, Besondere Ergänzungszuweisungen, allgemeine Umlagen Produkt: 61111 Steuern, allgemeine Zuweisungen, allgemeine Umlagen Produktgruppe 612: Sonstige allgemeine Finanzwirtschaft Produkt: 61211 Sonstige allgemeine Finanzwirtschaft
 
-- **2025** – Teilbudget 10 – Zentrale Finanzleistungen _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 16, Vorbericht)_
+- **2025** – Teilbudget 10 – Zentrale Finanzleistungen _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 16, Vorbericht)_
 
   > Teilbudget 10 – Zentrale Finanzleistungen
   > in EUR
@@ -270,7 +313,16 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > und pro betroffener Teilzuweisungsmasse des FAG in seiner aktuellen Fassung.
   > Des Weiteren erhält der Landkreis 900,0 TEUR Sonderbedarfs-Bundesergänzungszuweisungen, welche noch nicht im Haushalt veranschlagt waren.
 
-- **2025** – Teilbudget 10 – Zentrale Finanzleistungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 82, Vorbericht)_
+- **2025** – Tabelle S. 16 Nr. 1 – Teilbudget 10 – Zentrale Finanzleistungen – Teilbudget 10 – Zentrale Finanzleistungen _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 16, Vorbericht)_
+
+
+| in EUR | Plan 2025 | Nachtrag 2025 | Veränderung |
+|---|---|---|---|
+| 10 zentrale Finanzleistungen – Erträge | 229.625.400 | 231.246.800 | 1.621.400 |
+| 10 zentrale Finanzleistungen – Aufwendungen | 857.700 | 857.700 | 0 |
+| 10 zentrale Finanzleistungen – Budget - Zuschuss/Überschuss | 228.767.700 | 230.389.100 | 1.621.400 |
+
+- **2025** – Teilbudget 10 – Zentrale Finanzleistungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 82, Vorbericht)_
 
   > Teilbudget 10 – Zentrale Finanzleistungen
   >
@@ -313,7 +365,16 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Umlagegrundlagen für die Berechnung der Kreisumlage sind die vorläufigen Steuerkraftzahlen
   > (Basis Steueraufkommen des vorvergangenen Haushaltsjahres) sowie die Schlüsselzuweisungen des vergangenen Jahres der kreisangehörigen Gemeinden. Die vorläufigen Steuerkraftzahlen vom Statistischen Landesamt Sachsen-Anhalt liegen vor.
 
-- **2025** – Teilbudget 10 – Zentrale Finanzleistungen (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 83, Vorbericht)_
+- **2025** – Tabelle S. 82 Nr. 1 – Teilbudget 10 – Zentrale Finanzleistungen – Teilbudget 10 – Zentrale Finanzleistungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 82, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 10 zentrale Finanzleistungen – Erträge | 155.597.284,43 | 181.852.200 | 229.625.400 |
+| 10 zentrale Finanzleistungen – Aufwendungen | 391.597,98 | 714.300 | 857.700 |
+| 10 zentrale Finanzleistungen – Budget - Zuschuss/Überschuss | 155.205.686,45 | 181.137.900 | 228.767.700 |
+
+- **2025** – Teilbudget 10 – Zentrale Finanzleistungen (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 83, Vorbericht)_
 
   > Auf dieser Basis sowie der festgesetzten Schlüsselzuweisungen 2024 erfolgte die Berechnung
   > der vorläufigen Kreisumlage.
@@ -325,7 +386,7 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > dazu, dass die Leistungen aus dem Finanzausgleich mit 20,9 Mio. EUR geringer geplant wurden
   > als im Vorjahr.
 
-- **2025** – Budget 10 Zentrale Finanzleistungen – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 769, Teilhaushalt)_
+- **2025** – Budget 10 Zentrale Finanzleistungen – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 769, Teilhaushalt)_
 
   > Budget 10
   >
@@ -344,7 +405,7 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   >
   > Sonstige allgemeine Finanzwirtschaft
 
-- **2026** – Teilbudget 10 - Zentrale Finanzleistungen _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 15, Budget)_
+- **2026** – Teilbudget 10 - Zentrale Finanzleistungen _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 15, Vorbericht)_
 
   > Teilbudget 10 - Zentrale Finanzleistungen
   > in EUR Plan 2026 Plan neu 2026 Nachtrag
@@ -357,7 +418,17 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Anlagen sind nicht in dem erwarteten Maße zurückgegangen. Des Weiteren verzögert
   > sich der Mittelabfluss für geplante investive Maßnahmen.
 
-- **2026** – Teilbudget 10 - Zentrale Finanzleistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 87, Budget)_
+- **2026** – Tabelle zu: Teilbudget 10 - Zentrale Finanzleistungen _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 15, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 10 zentrale Finanzleistungen |  |  |  |
+| Erträge | 185.047.100 | 185.547.100 | 500.000 |
+| Aufwendungen | 820.000 | 820.000 | 0 |
+| Budget - Zuschuss/Überschuss | 184.227.100 | 184.727.100 | 500.000 |
+
+- **2026** – Teilbudget 10 - Zentrale Finanzleistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 87, Vorbericht)_
 
   > Teilbudget 10 - Zentrale Finanzleistungen
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -394,11 +465,6 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 10 - Zentrale Finanzleistungen > Budget 10 zentrale Finanzleistungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 91, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 10 zentrale Finanzleistungen
-  > Erträge 231.885.437,01 185.547.100 199.660.400
-  > Aufwendungen 686.669,12 820.000 912.600
-  > Budget - Zuschuss/Überschuss 231.198.767,89 184.727.100 198.747.800
   > Der Überschuss im Budget 10 erhöht sich zum Vorjahr um 14.020,7 TEUR.
   > Im HHJ 2027 erhöhen sich die Erträge aus der Kreisumlage gemäß der vorläufigen Steuer-
   > kraftzahlen vom Statistischen Landesamt, veröffentlicht am 28.09.2026, sowie der Schlüssel-
@@ -413,6 +479,16 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
   > Gemäß den vorläufigen Berechnungen vom Statistischen Landesamt erhält der Landkreis im
   > HHJ 2027 ausgehend von der Festsetzung 2026 Mehrerträge bei den FAG-Leistungen in Höhe
   > von 510,6 TEUR, im Vergleich zur Haushaltsplanung 2026 sind es 370,2 TEUR.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 10 - Zentrale Finanzleistungen > Budget 10 zentrale Finanzleistungen > Teilbudget 10 - Zentrale Finanzleistungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 91, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 10 zentrale Finanzleistungen |  |  |  |
+| Erträge | 231.885.437,01 | 185.547.100 | 199.660.400 |
+| Aufwendungen | 686.669,12 | 820.000 | 912.600 |
+| Budget - Zuschuss/Überschuss | 231.198.767,89 | 184.727.100 | 198.747.800 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 10 - Zentrale Finanzleistungen > Budget 10 zentrale Finanzleistungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 92, Vorbericht)_
 
@@ -434,7 +510,7 @@ Texte je Jahr: 2020: 18 · 2021: 17 · 2022: 2 · 2023: 19 · 2024: 3 · 2025: 1
 
 ### Produkt 61111 Steuern, allgemeine Zuweisungen, allgemeine Umlagen
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -450,7 +526,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > -Bescheiderstellung und Überwachung der Kreisumlage
   > -Bearbeitung von Stundungsanträgen der Städte und Gemeinden
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
 
   > Finanzausgleich
   > - Verwaltung der Leistungen nach dem Finanzausgleichsgesetz
@@ -478,7 +554,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Landrat, Dezernenten, Amtsleiter und Mitarbeiter der Kreisverwaltung, Kreistag, Städte und Gemeinden, Kommunalaufsichtsbehörde
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
 
   > Finanzausgleich
   > - Verwaltung der Leistungen nach dem Finanzausgleichsgesetz
@@ -490,7 +566,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > - Bescheiderstellung und Überwachung der Kreisumlage
   > - Bearbeitung von Stundungsanträgen der Städte und Gemeinden
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
 
   > Landrat, Dezernenten, Amtsleiter und Mitarbeiter der Kreisverwaltung, Kreistag, Städte und Gemeinden, Kommunalauf-
   > sichtsbehörde
@@ -530,7 +606,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Finanzausgleichsgesetz des Landes Sachsen-Anhalt, Haushaltsbegleitgesetz
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
 
   > Finanzausgleichsgesetz des Landes Sachsen-Anhalt, Haushaltsbegleitgesetz
 
@@ -538,7 +614,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Finanzausgleichsgesetz des Landes Sachsen-Anhalt, Haushaltsbegleitgesetz
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
 
   > Finanzausgleichsgesetz des Landes Sachsen-Anhalt, Haushaltsbegleitgesetz
 
@@ -556,7 +632,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
 
   > Pflichtaufgabe
 
@@ -564,7 +640,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
 
   > Pflichtaufgabe
 
@@ -582,7 +658,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > -aufgabenbezogene Finanzausstattung durch das Land Sachsen-Anhalt
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
 
   > - aufgabenbezogene Finanzausstattung durch das Land Sachsen-Anhalt
 
@@ -590,7 +666,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > - aufgabenbezogene Finanzausstattung durch das Land Sachsen-Anhalt
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
 
   > - aufgabenbezogene Finanzausstattung durch das Land Sachsen-Anhalt
 
@@ -604,16 +680,10 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
 
   > Grundzahlen Einheit 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Einwohnerzahl Anzahl 182.458 180.970 179.372 177.724 175.992 174.177
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 726, Produkt)_
-
-  > Grundzahlen     Einheit                Plan 2022       Plan 2023    Plan 2024      Plan 2025      Plan 2026
-  >                              2021
-  > Einwohnerzahl   Anzahl      182.814      180.990        179.900      178.748         177.541        176.270
 
 #### Personal
 
@@ -621,7 +691,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
 
   > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
 
@@ -629,12 +699,17 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > berücksichtigt im Produkt 11121
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
 
   > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 768, Produkt)_
 
+  > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 768, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
   > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 764, Produkt)_
@@ -660,7 +735,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > 2018
   > Einwohnerzahl Anzahl 184.582 182.458 180.970 179.372 177.724 175.992
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
 
   > Hebesätze Kreisumlage ab 2011
   > - Steuerkraftzahl Gewerbesteuer: 45 v. H.
@@ -687,7 +762,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   >
   > Basis Einwohnerzahl: Regionalisierte Bevölkerungsprognose des Statistischen Landesamtes Sachsen Anhalt
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
 
   > Hebesätze Kreisumlage ab 2011
   > - Steuerkraftzahl Gewerbesteuer: 45 v. H.
@@ -711,6 +786,47 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > - allgemeinen Finanzzuweisungen: 39 v. H.
   > Basis Einwohnerzahl: Regionalisierte Bevölkerungsprognose des Statistischen Landesamtes Sachsen Anhalt
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
+
+
+| Grundzahlen | Einheit | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |  |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 182.458 | 180.970 | 179.372 | 177.724 | 175.992 | 174.177 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 726, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+|  |  | 2021 |  |  |  |  |  |
+| 1202.80.52 |  |  |  |  |  |  |  |
+| Einwohnerzahl | Anzahl | 182.814 | 180.990 | 179.900 | 178.748 | 177.541 | 176.270 |
+| mov |  |  |  |  |  |  |  |
+| )5D6714327CDE067467( |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 772, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 183.974 | 178.748 | 177.541 | 176.270 | 174.951 | 173.590 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 768, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 182.451 | 180.954 | 179.789 | 178.534 | 177.225 | 175.905 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 764, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 181.327 | 179.789 | 178.534 | 177.226 | 175.905 | 174.525 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 689, Produkt)_
@@ -718,7 +834,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Landrat, Dezernenten, Amtsleiter und Mitarbeiter der Kreisverwaltung, Kreistag, Städte und Gemeinden, Kommunalauf-
   > sichtsbehörde
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 602, Produkt)_
 
   > Landrat, Dezernenten, Amtsleiter und Mitarbeiter der Kreisverwaltung, Kreistag, Städte und Gemeinden, Kommunalaufsichtsbehörde
 
@@ -733,7 +849,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 61211 Sonstige allgemeine Finanzwirtschaft
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 · 2026: 6 · 2027: 6
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 6
 
 #### Beschreibung
 
@@ -752,7 +868,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
   > -Bewirtschaftung von Liquiditätskrediten
   > -Geldanlage nicht benötigter Kassenmittel
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
 
   > Kreditmanagement für Investitionskredite
   > -Analyse der Markt- und Kapitallage
@@ -786,7 +902,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
 
   > Landrat, Dezernenten, Amtsleiter und Mitarbeiter in der Kreisverwaltung, Kreistag, Banken, Kommunalaufsichtsbehörde
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
 
   > Kreditmanagement für Investitionskredite
   > -Analyse der Markt- und Kapitallage
@@ -801,7 +917,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
   > -Bewirtschaftung von Liquiditätskrediten
   > -Geldanlage nicht benötigter Kassenmittel
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
 
   > Landrat, Dezernenten, Amtsleiter und Mitarbeiter in der Kreisverwaltung, Kreistag, Banken, Kommunalaufsichtsbehörde
 
@@ -844,7 +960,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
   > Kommunalverfassungsgesetz LSA, Kommunalhaushaltsverordnung LSA, Gemeindekassenverordnung Doppik LSA, Hauptsatzung,
   > Dienstanweisungen und Richtlinien des LK Saalekreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
 
   > Kommunalverfassungsgesetz LSA, Kommunalhaushaltsverordnung LSA, Gemeindekassenverordnung Doppik LSA, Hauptsatzung,
   > Dienstanweisungen und Richtlinien des LK Saalekreis
@@ -854,7 +970,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
   > Kommunalverfassungsgesetz LSA, Kommunalhaushaltsverordnung LSA, Gemeindekassenverordnung Doppik LSA, Hauptsatzung,
   > Dienstanweisungen und Richtlinien des LK Saalekreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
 
   > Kommunalverfassungsgesetz LSA, Kommunalhaushaltsverordnung LSA, Gemeindekassenverordnung Doppik LSA, Hauptsatzung,
   > Dienstanweisungen und Richtlinien des LK Saalekreis
@@ -875,7 +991,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
 
   > Pflichtaufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
 
   > Pflichtaufgabe
 
@@ -883,7 +999,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
 
   > Pflichtaufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
 
   > Pflichtaufgabe
 
@@ -910,7 +1026,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
   > € 5.334.656 5.650.000 4.600.000 3.700.000 3.450.000 2.850.000 -Tilgung
   > Verschuldung € 49.000.250 51.150.250 48.565.250 48.515.250 48.415.250 48.415.250
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
 
   > -keine Neuverschuldung des Landkreises, Senkung der Verschuldung
   > -Zinsoptimierung
@@ -925,7 +1041,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
   > -sichere und wirtschaftliche Anlage nicht benötigter Kassenmittel bei bedarfsgerechter Verfügbarkeit
   > Basis Einwohnerzahl: Regionalisierte Bevölkerungsprognose des Statistischen Landesamtes Sachsen Anhalt
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
 
   > -Zinsoptimierung
   > -Sicherung der Kassenliquidität
@@ -970,7 +1086,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
 
   > Grundzahlen Einheit Ergebnis 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Einwohnerzahl Anzahl 182.458 180.970 179.372 177.724 175.992 174.177
@@ -979,23 +1095,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
   > € 5.897.698 4.652.000 3.800.000 3.700.000 3.300.000 3.250.000
   > Verschuldung € 43.102.552 43.515.198 44.265.198 48.015.198 49.862.898 49.862.898
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 728, Produkt)_
-
-  > Grundzahlen      Einheit                   Plan 2022      Plan 2023      Plan 2024        Plan 2025    Plan 2026
-  >                         einschl. HHR
-  > Einwohnerzahl    Anzahl       182.814        180.990        179.900         178.748         177.541       176.270
-  > Schuldendienst
-  >                    €         3.794.999      3.780.000     4.000.000       3.850.000        3.560.000    4.300.000
-  >  - Tilgung
-  > Verschuldung       €        47.771.199    48.608.999     48.608.999     50.396.699       53.830.999    55.487.299
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 691, Produkt)_
 
   > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
 
   > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
 
@@ -1003,7 +1109,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
 
   > berücksichtigt im Produkt 11121
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
 
   > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
 
@@ -1011,9 +1117,47 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
 
   > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 770, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 766, Produkt)_
 
   > Amtsleiterin Frau Liebe berücksichtigt im Produkt 11121
+
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 182.458 | 180.970 | 179.372 | 177.724 | 175.992 | 174.177 |
+| Schuldendienst - Tilgung | € | 5.897.698 | 4.652.000 | 3.800.000 | 3.700.000 | 3.300.000 | 3.250.000 |
+| Verschuldung | € | 43.102.552 | 43.515.198 | 44.265.198 | 48.015.198 | 49.862.898 | 49.862.898 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 728, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 182.814 | 180.990 | 179.900 | 178.748 | 177.541 | 176.270 |
+| 1202.80.52 |  |  |  |  |  |  |  |
+| Schuldendienst |  |  |  |  |  |  |  |
+|  | € | 3.794.999 | 3.780.000 | 4.000.000 | 3.850.000 | 3.560.000 | 4.300.000 |
+| -Tilgung |  |  |  |  |  |  |  |
+| mov Verschuldung | € | 47.771.199 | 48.608.999 | 48.608.999 | 50.396.699 | 53.830.999 | 55.487.299 |
+| )5D6714327CDE067467( |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 774, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 183.974 | 178.748 | 177.541 | 176.270 | 174.951 | 173.590 |
+| Schuldendienst - Tilgung | € | 3.727.295 | 3.700.000 | 3.200.000 | 3.250.000 | 3.400.000 | 5.350.000 |
+| Verschuldung | € | 48.897.395 | 45.197.395 | 41.997.395 | 61.521.295 | 88.870.095 | 110.637.295 |
 
 #### Sonstiges
 
@@ -1022,7 +1166,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 6 ·
   > Landrat, Dezernenten, Amtsleiter und Mitarbeiter in der Kreisverwaltung, Kreistag, Banken Saalesparkasse, Kommunalaufsichts-
   > behörde
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 604, Produkt)_
 
   > Landrat, Dezernenten, Amtsleiter und Mitarbeiter in der Kreisverwaltung, Kreistag, Banken Saalesparkasse, Kommunalaufsichtsbehörde
 

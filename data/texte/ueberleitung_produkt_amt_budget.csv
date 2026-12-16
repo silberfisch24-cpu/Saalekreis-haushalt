@@ -144,6 +144,7 @@ Amt,2026,10,"zentrale Finanzleistungen Bei den Berechtigungsbudgets werden die b
 Amt,2020,99-1,,99-1,99-1,Personal,99,unverändert,texte_2020.jsonl (Amtsabschnitt); HH2027_T1 S. 15 (Budgetübersicht),
 Amt,2021,99-1,,99-1,99-1,Personal,99,unverändert,texte_2021.jsonl (Amtsabschnitt); HH2027_T1 S. 15 (Budgetübersicht),
 Amt,2022,99-1,,99-1,99-1,Personal,99,unverändert,texte_2022.jsonl (Amtsabschnitt); HH2027_T1 S. 15 (Budgetübersicht),
+Amt,2023,99-1,,99-1,99-1,Personal,99,unverändert,texte_2023.jsonl (Amtsabschnitt); HH2027_T1 S. 15 (Budgetübersicht),
 Amt,2024,99-1,Amt Personal,99-1,99-1,Personal,99,umbenannt,HH2024_KF S. 15 (Budgetübersicht); HH2027_T1 S. 15 (Budgetübersicht),2027: Personal
 Amt,2025,99-1,Personal,99-1,99-1,Personal,99,unverändert,HH2025_T1 S. 15 (Budgetübersicht); HH2027_T1 S. 15 (Budgetübersicht),
 Amt,2026,99-1,Personal,99-1,99-1,Personal,99,unverändert,HH2026_T1 S. 15 (Budgetübersicht); HH2027_T1 S. 15 (Budgetübersicht),
@@ -885,7 +886,7 @@ Produkt,2020,36332,Hilfen für unbegleitete minderjährige Flüchtlinge (UMA),,0
 Produkt,2021,36332,Hilfen für unbegleitete minderjährige Flüchtlinge,,07,Jugendamt,07,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
 Produkt,2022,36332,Hilfen für unbegleitete minderjährige Flüchtlinge (UMA),,07,Jugendamt,07,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
 Produkt,2023,36332,Hilfen für unbegleitete minderjährige Flüchtlinge (UMA),,07,Jugendamt,07,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
-Produkt,2024,36332,Hilfen für unbegleitete minderjährige Flüchtlinge (UMA),07,07,Jugendamt,07,unverändert,HH2027_T1 S. 15 (Budgetübersicht); 2024: HH2024_KF S. 15 (Budgetübersicht),
+Produkt,2024,36332,Hilfen für unbegleitete minderjährige Flüchtlinge,07,07,Jugendamt,07,unverändert,HH2027_T1 S. 15 (Budgetübersicht); 2024: HH2024_KF S. 15 (Budgetübersicht),
 Produkt,2025,36332,Hilfen für unbegleitete minderjährige Flüchtlinge,07,07,Jugendamt,07,unverändert,HH2027_T1 S. 15 (Budgetübersicht); 2025: HH2025_T1 S. 15 (Budgetübersicht),
 Produkt,2026,36332,Hilfen für unbegleitete minderjährige Flüchtlinge,07,07,Jugendamt,07,unverändert,HH2027_T1 S. 15 (Budgetübersicht); 2026: HH2026_T1 S. 15 (Budgetübersicht),
 Produkt,2027,36332,Hilfen für unbegleitete minderjährige Flüchtlinge,07,07,Jugendamt,07,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
@@ -1068,12 +1069,12 @@ Produkt,2027,53611,Breitband,05-1,05-1,Stabsstelle Wirtschaftsförderung und Tou
 Produkt,2020,53710,Abfallwirtschaft,,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
 Produkt,2021,53710,Abfallwirtschaft,,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
 Produkt,2022,53710,Abfallwirtschaft,,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
-Produkt,2023,53710,Abfallwirtschaft und 53711 BgA duale Systeme,,09-3,Umweltamt,09,umbenannt,HH2027_T1 S. 15 (Budgetübersicht),2027: Abfallwirtschaft
+Produkt,2023,53710,,,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
 Produkt,2024,53710,Abfallwirtschaft und 53711 BgA duale Systeme,09-3,09-3,Umweltamt,09,umbenannt,HH2027_T1 S. 15 (Budgetübersicht); 2024: HH2024_KF S. 15 (Budgetübersicht),2027: Abfallwirtschaft
 Produkt,2025,53710,Abfallwirtschaft,09-3,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht); 2025: HH2025_T1 S. 15 (Budgetübersicht),
 Produkt,2026,53710,Abfallwirtschaft,09-3,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht); 2026: HH2026_T1 S. 15 (Budgetübersicht),
 Produkt,2027,53710,Abfallwirtschaft,09-3,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
-Produkt,2023,53711,BgA duale Systeme,,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
+Produkt,2023,53711,,,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht),
 Produkt,2024,53711,,09-3,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht); 2024: HH2024_KF S. 15 (Budgetübersicht),
 Produkt,2025,53711,BgA duale Systeme,09-3,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht); 2025: HH2025_T1 S. 15 (Budgetübersicht),
 Produkt,2026,53711,BgA duale Systeme,09-3,09-3,Umweltamt,09,unverändert,HH2027_T1 S. 15 (Budgetübersicht); 2026: HH2026_T1 S. 15 (Budgetübersicht),

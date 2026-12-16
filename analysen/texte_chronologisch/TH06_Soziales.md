@@ -2,13 +2,13 @@
 
 Verwaltungstexte 2020–2027 wörtlich, zugeordnet nach Stand HH 2027 (Überleitung: `data/texte/ueberleitung_produkt_amt_budget.csv`). Keine Auswertung.
 
-Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 2025: 263 · 2026: 260 · 2027: 237
+Texte je Jahr: 2020: 202 · 2021: 224 · 2022: 38 · 2023: 264 · 2024: 54 · 2025: 302 · 2026: 327 · 2027: 287
 
 ## Teilhaushalt insgesamt
 
 ### 2020
 
-- Budget 6 Soziales _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 93, Budget)_
+- Budget 6 Soziales _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 93, Teilhaushalt)_
 
   > Budget 6 Soziales
   > Produktgruppe 122: Ordnungsangelegenheiten
@@ -33,7 +33,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 31251 Eingliederungsleistungen/ Optionsgemeinden
   > 31261 Leistungen für Bildung und Teilhabe nach § 28 SGB II
 
-- Budget 6 Soziales (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 94, Budget)_
+- Budget 6 Soziales (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 94, Teilhaushalt)_
 
   > Produktgruppe 313: Hilfen für Leistungsberechtigte nach dem
   > Asylbewerberleistungsgesetz (AsylbLG)
@@ -59,7 +59,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > Produkt:
   > 34611 Wohngeld
 
-- Budget 6 Soziales (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 95, Budget)_
+- Budget 6 Soziales (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 95, Teilhaushalt)_
 
   > Produktgruppe 351: Sonstige soziale Hilfen und Leistungen
   > Produkte:
@@ -72,7 +72,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 34511, 34611 und 35171 bilden eine Budgeteinheit.
   > Die Produkte 31211, 31221, 31231, 31241; 31251 und 31261 bilden eine Budgeteinheit.
 
-- Budget 6 Soziales _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 498, Budget)_
+- Budget 6 Soziales _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 498, Teilhaushalt)_
 
   > Budget 6 Soziales
   > Produktgruppe 122: Ordnungsangelegenheiten
@@ -97,7 +97,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 31251 Eingliederungsleistungen/ Optionsgemeinden
   > 31261 Leistungen für Bildung und Teilhabe nach § 28 SGB II
 
-- Budget 6 Soziales (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 499, Budget)_
+- Budget 6 Soziales (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 499, Teilhaushalt)_
 
   > Produktgruppe 313: Hilfen für Leistungsberechtigte nach dem
   > Asylbewerberleistungsgesetz (AsylbLG)
@@ -123,7 +123,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > Produkt:
   > 34611 Wohngeld
 
-- Budget 6 Soziales (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 500, Budget)_
+- Budget 6 Soziales (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 500, Teilhaushalt)_
 
   > Produktgruppe 351: Sonstige soziale Hilfen und Leistungen
   > Produkte:
@@ -136,7 +136,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 34511, 34611 und 35171 bilden eine Budgeteinheit.
   > Die Produkte 31211, 31221, 31231, 31241; 31251 und 31261 bilden eine Budgeteinheit.
 
-- Teilbudget 6 – Soziales _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 18, Budget)_
+- Teilbudget 6 – Soziales _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 18, Vorbericht)_
 
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
@@ -184,9 +184,48 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > minimal um 22,9 TEUR.
   >  SGB XII
 
+- Teilbudget 6 – Soziales _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 18, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+| 06-1 – Sozialamt Erträge | 6.874.661,26 | 7.045.300 | 7.088.800 | 43.500 |
+| Aufwendungen | 8.411.990,21 | 8.675.000 | 8.691.200 | 16.200 |
+| Budget - Zuschuss/Überschuss | -1.537.328,95 | -1.629.700 | -1.602.400 | 27.300 |
+
+- Teilbudget 6 – Soziales _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 45, Vorbericht)_
+
+
+| EUR |  | Ergebnis 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|
+| Teilabschluss |  | -29.759.818,08 | -30.621.100 | -30.598.200 |
+| Grundsicherungsleistungen für |  |  |  |  |
+| darunter: |  | -21.583.657,89 | -21.987.800 | -21.831.000 |
+| Programm zur Schaffung |  |  |  |  |
+| Arbeitsuchende |  | -52.195,00 | 0 | 0 |
+| SGB XII |  |  |  |  |
+| sozialversicherungspflichtiger Arbeitsplätze | HLU | -1.321.790,56 | -1.324.600 | -1.328.800 |
+|  | Hilfe zur Pflege | -439.520,69 | -470.300 | -482.600 |
+|  | Eingliederungshilfe f. behinderte | -1.269.014,41 | -1.336.000 | 0 |
+|  | Menschen Hilfe zur Gesundheit | -359.238,11 | -305.000 | -287.500 |
+|  | Hilfe zur Überwindung besonderer | -310.268,35 | -349.600 | -353.600 |
+|  | Grundsicherung im Alter und bei sozialer Schwierigkeiten | -2.162.733,55 | -718.600 | -796.300 |
+|  | Erwerbsminderung sonstige soziale Angelegenheiten - | -309.633,33 | -287.900 | -283.300 |
+| AsylbLG | Versicherungsangelegenheiten Schuldnerberatung & | 524.139,08 | -880.300 | -729.200 |
+| Ordnungsangelegenheiten |  | -1.240.118,18 | -1.238.700 | -1.346.400 |
+| Eingliederungshilfe nach SGB IX |  | 0 | 0 | -1.373.000 |
+| Förderung von Trägern der |  | -171.445,51 | -224.300 | -225.400 |
+| Wohlfahrtspflege |  |  |  |  |
+| Betreuungsleistungen |  | -522.673,96 | -603.600 | -560.800 |
+| Hilfen für politische Häftlinge |  | -19.485,12 | -19.600 | -19.500 |
+| Leistungen für Bildung u. Teilhabe nach |  | -92.980,13 | -105.900 | -207.400 |
+| BKKG |  |  |  |  |
+| Wohngeld |  | -416.491,84 | -468.300 | -420.800 |
+| Stabstelle Soziale Steuerung |  | -12.710,53 | -300.600 | -352.600 |
+
 ### 2021
 
-- Budget 6 Soziales _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 281, Budget)_
+- Budget 6 Soziales _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 281, Teilhaushalt)_
 
   > Budget 6 Soziales
   > Produktgruppe 122: Ordnungsangelegenheiten
@@ -211,7 +250,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 31251 Eingliederungsleistungen/Optionsgemeinden
   > 31261 Leistungen für Bildung und Teilhabe nach § 28 SGB II
 
-- Budget 6 Soziales _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 282, Budget)_
+- Budget 6 Soziales _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 282, Teilhaushalt)_
 
   > Produktgruppe 313: Hilfen für Leistungsberechtigte nach dem
   > Asylbewerberleistungsgesetz (AsylbLG)
@@ -237,7 +276,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > Produkt:
   > 34611 Wohngeld
 
-- Budget 6 Soziales _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 283, Budget)_
+- Budget 6 Soziales _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 283, Teilhaushalt)_
 
   > Produktgruppe 351: Sonstige soziale Hilfen und Leistungen
   > Produkte:
@@ -250,13 +289,13 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 34511, 34611 und 35171 bilden eine Budgeteinheit.
   > Die Produkte 31211, 31221, 31231, 31241; 31251 und 31261 bilden eine Budgeteinheit.
 
-- Teilbudget 6 – Soziales _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 51, Vorbericht)_
+- Teilbudget 6 – Soziales _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 51, Vorbericht)_
 
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
 ### 2022
 
-- Budget 6 Soziales _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 283, Teilhaushalt)_
+- Budget 6 Soziales _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 283, Teilhaushalt)_
 
   > Budget 6 Soziales
   > Produktgruppe 122: Ordnungsangelegenheiten
@@ -280,7 +319,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 31251 Eingliederungsleistungen/Optionsgemeinden
   > 31261 Leistungen für Bildung und Teilhabe nach § 28 SGB II
 
-- Budget 6 Soziales _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 284, Teilhaushalt)_
+- Budget 6 Soziales _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 284, Teilhaushalt)_
 
   > Produktgruppe 313: Hilfen für Leistungsberechtigte nach dem
   > Asylbewerberleistungsgesetz (AsylbLG)
@@ -308,7 +347,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > Produkt:
   > 34611 Wohngeld
 
-- Budget 6 Soziales _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 285, Teilhaushalt)_
+- Budget 6 Soziales _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 285, Teilhaushalt)_
 
   > Produktgruppe 351: Sonstige soziale Hilfen und Leistungen
   > Produkte:
@@ -322,14 +361,14 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 34611 und 35171 bilden eine Budgeteinheit.
   > Die Produkte 31211, 31221, 31231, 31241, 31251 und 31261 bilden eine Budgeteinheit.
 
-- Teilbudget 6 – Soziales _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 48, Teilhaushalt)_
+- Teilbudget 6 – Soziales _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 48, Teilhaushalt)_
 
   > Teilbudget 6 – Soziales
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
 
 ### 2023
 
-- Budget 6 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 515, Budget)_
+- Budget 6 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 515, Teilhaushalt)_
 
   > Budget 6                Soziales
   > Produktgruppe 122: Ordnungsangelegenheiten
@@ -353,7 +392,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 31251   Eingliederungsleistungen/Optionsgemeinden
   > 31261   Leistungen für Bildung und Teilhabe nach § 28 SGB II
 
-- Budget 6 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 516, Budget)_
+- Budget 6 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 516, Teilhaushalt)_
 
   > 516
   > Produktgruppe 313: Hilfen für Leistungsberechtigte nach dem
@@ -382,7 +421,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   >     Produkt:
   >     34511   Leistungen für Bildung und Teilhabe nach BKGG
 
-- Budget 6 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 517, Budget)_
+- Budget 6 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 517, Teilhaushalt)_
 
   > 517
   > Produktgruppe 346: Wohngeld
@@ -403,34 +442,8 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
 
 - Teilbudget 06 – Soziales _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 45, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 06-1 – Sozialamt
-  > Erträge 8.655.971,93 8.593.200 9.848.700
-  > Aufwendungen 9.907.773,84 10.276.400 12.780.300
-  > Budget - Zuschuss/Überschuss -1.251.801,91 -1.683.200 -2.931.600
   > Im Budget des Sozialamtes erhöht sich der Zuschussbedarf gegenüber dem Haushaltsjahr
   > 2022 um 1.248,4 TEUR.
-  > EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > Teilabschluss -1.251.801,91 -1.683.200 -2.931.600
-  > SGB XII
-  > Hilfe zum Lebensunterhalt -1.010.502,95 -1.145.700 -2.337.500
-  > Hilfe zur Pflege -334,54 -31.500 -1.400
-  > Hilfe zur Gesundheit -110.963,11 -238.300 -202.900
-  > Hilfe zur Überwindung besonderer
-  > -241.875,24 -235.800 -280.800
-  > sozialer Schwierigkeiten
-  > Grundsicherung im Alter und bei
-  > -40.721,80 -6.300 -4.300
-  > Erwerbminderung
-  > sonstige soziale Angelegenheiten -
-  > Schuldnerberatung & 211.520,75 162.700 162.500
-  > Versicherungsangelegenheiten
-  > Eingliederungshilfe nach SGB IX 69.306,45 66.600 64.100
-  > Förderung von Trägern der Wohlfahrtspflege -135.840,37 -153.600 -152.600
-  > Betreuungsleistungen -1.398,15 -8.200 -8.700
-  > Hilfen für politische Häftlinge -3,75 -100 -100
-  > Leistungen für Bildung und Teilhabe 11.358,57 -91.300 -167.500
-  > Wohngeld -2.347,77 -1.700 -2.400
 
 - SGB XII _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 46, Vorbericht)_
 
@@ -453,14 +466,6 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > Bei den Bestattungskosten gemäß § 74 SGB XII wird bei gleichbleibenden Fallzahlen, mit einer
   > Preissteigerung kalkuliert.
   > -EUR-
-  > Grund- und Kennzahlen Ergebnis 2021 Plan 2022 Plan 2023
-  > § 67 SGB XII - Fälle 46 56 56
-  > § 67 SGB XII - soziale Leistungen 192.612,74 185.000,00 200.000,00
-  > Durchschnittl. Aufwendungen je Fall § 67 SGB XII 4.187,23 3.303,57 3.571,43
-  > Bestattungskosten - bewilligte Fälle 29 40 40
-  > Bestattungskosten - soziale Leistungen 51.064,00 50.000,00 80.000,00
-  > Durchschnittl. Aufwendungen je Bestattungsfall 1.760,83 1.250,00 2.000,00
-  > Blindenhilfe - Fälle 25 25 25
   > soziale Leistungen je Fall
   > 5.000,00
   > 4.000,00
@@ -484,13 +489,6 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > dungen gegenüber dem Vorjahr um 1.204,8 TEUR. Ursächlich dafür sind ebenfalls die steigen-
   > den Kosten der Unterkunft.
   > -EUR-
-  > Grund- und Kennzahlen Erg. 2020 Erg. 2021 Plan 2022 Plan 2023
-  > Anzahl BG bei Erwerbsminderung 825 866 880 940
-  > Jährl. Soziale Leistungen bei Erwerbsminderung 5.560.930,72 5.935.366,06 6.109.000 6.688.700
-  > Durchschnittl. soz. Leistungen je BG bei EM pro Monat 561,71 571,15 578,50 592,97
-  > Anzahl BG im Alter 342 387 400 500
-  > Jährl. Soziale Leistungen im Alter 1.655.051,19 1.935.856,57 1.852.400 2.478.000
-  > Durchschnittl. soz. Leistungen je BG im Alter pro Monat 403,28 416,85 385,92 413,00
   > Jährliche soziale Leistungen
   > 10.000.000,00
   > Jährl. Soziale Leistungen bei
@@ -515,16 +513,6 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
 - Leistungen für Bildung und Teilhabe _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 48, Vorbericht)_
 
   > -TEUR-
-  > Produkt/Bezeichnung Ergebnis 2020 Ergebnis 2021 Plan 2022 Plan 2023
-  > 31111 - Hilfe zum Lebensunterhalt 14,1 9,7 25,5 25,5
-  > 31161 - Grundsicherung im Alter & bei
-  > Erwerbsminderung 0,2 1,2 1,4 0,9
-  > 31311 - Hilfen für Asylbewerber 28,1 26,4 43,3 61,3
-  > 31261 - Leistungen für Bildung und
-  > Teilhabe nach § 28 SGB II 1.155,0 1.006,4 1.580,0 1.750,0
-  > 34511 - Bildung und Teilhabe 309,2 353,3 334,1 510,1
-  > 36311 - Jugendsozialarbeit 32,6 0,0 0,0 0,0
-  > Summe Aufwendungen 1.539,2 1.397,0 1.984,3 2.347,8
   > Die Leistungen für Bildung und Teilhabe erhöhen sich vom Plan 2022 zum Plan 2023 um
   > 363,5 TEUR.
   > In den Produkten Grundsicherung im Alter und bei Erwerbsminderung sowie Hilfen für
@@ -536,42 +524,16 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > Für den Landkreis ermittelt sich eine Beteiligung des Bundes in Höhe von 1.496,0 TEUR.
   > Demnach entsteht für den Bereich SGB II und BKGG eine Unterdeckung von 764,1 TEUR.
   > -TEUR-
-  > Produkt/Bezeichnung Ergebnis 2020 Ergebnis 2021 Plan 2022 Plan 2023
-  > 31261 - Leistungen für Bildung und
-  > Teilhabe nach § 28 SGB II 1.155,0 1.006,4 1.580,0 1.750,0
-  > 34511 - Bildung und Teilhabe 309,2 353,3 334,1 510,1
-  > Summe Aufwendungen BuT 1.464,2 1.359,7 1.914,1 2.260,1
-  > Bundesbeteiligung Bildung und Teilhabe 1.366,7 1.394,7 1.323,0 1.496,0
-  > Belastung LK 97,5 -35,0 591,1 764,1
   > Die Finanzierung der Schulsozialarbeit über die KdU-Bundesbeteiligung war zum
   > 31.12.2013 ausgelaufen. Die nicht verbrauchten Mittel wurden der Rückstellung zuge-
   > führt. Ab dem Jahr 2021 sind keine Mittel mehr zur Finanzierung der Schulsozialarbeit
   > verfügbar.
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 06-2 – Ausländeramt
-  > Erträge 7.960.794,79 8.860.700 15.695.400
-  > Aufwendungen 7.753.945,64 8.929.200 15.821.700
-  > Budget - Zuschuss/Überschuss 206.849,15 -68.500 -126.300
   > Der Zuschuss zum Budget 06-2 erhöht sich um 57,8 TEUR.
 
 - Hilfen für Asylbewerber _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 49, Vorbericht)_
 
   > Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge
-  > Plan Plan
-  > Anzahl Ist 2019 Ist 2020 Ist 2021 Ist 2022
-  > 2022 2023
-  > 742
-  > lfd. BGs 326 380 521 380 650
-  > + 993 UKR
-  > 1.162
-  > Personen 645 591 826 600 1.000
-  > +1.906 UKR
-  > 530
-  > Zugänge 252 309 282 250 530
-  > ohne UKR
   > Entwicklung der Transferaufwendungen
-  > TEUR Ist 2019 Ist 2020 Ist 2021 Plan 2022 Plan 2023
-  > Transferaufwendungen 6.709,7 7.463,2 7.460,2 8.602,9 15.487,0
   > Transferaufwendungen Asyl
   > 20.000,0
   > 15.000,0
@@ -611,30 +573,167 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > Geburt und Hilfe zur Pflege erstattet, soweit sie einen Betrag von 10.000 EUR je Person
   > und Kalenderjahr übersteigen. Dies kann bis zu vier Jahre dauern. Ebenso werden die
   > Kosten der ukrainischen Flüchtlinge gesondert erfasst und abgerechnet.
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 06-3 – Stabstelle Soziale Steuerung
-  > Erträge 13.931.431,66 10.112.700 10.795.400
-  > Aufwendungen 18.969.402,59 16.320.500 19.381.800
-  > Budget - Zuschuss/Überschuss -5.037.970,93 -6.207.800 -8.586.400
   > Der Zuschuss erhöht sich im Haushaltsjahr 2023 um 2.378,6 TEUR.
+
+- Teilbudget 06 – Soziales – Teilbudget 06 – Soziales _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 45, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 06-1 – Sozialamt |  |  |  |
+| Erträge | 8.655.971,93 | 8.593.200 | 9.848.700 |
+| Aufwendungen | 9.907.773,84 | 10.276.400 | 12.780.300 |
+| Budget - Zuschuss/Überschuss | -1.251.801,91 | -1.683.200 | -2.931.600 |
+
+- Teilbudget 06 – Soziales – 2022 um 1.248,4 TEUR. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 45, Vorbericht)_
+
+
+| EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| Teilabschluss | -1.251.801,91 | -1.683.200 | -2.931.600 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit Hilfe zur Überwindung besonderer |  |  |  |
+| sozialer Schwierigkeiten | -1.010.502,95 | -1.145.700 | -2.337.500 |
+| Grundsicherung im Alter und bei | -334,54 | -31.500 | -1.400 |
+| Erwerbminderung | -110.963,11 | -238.300 | -202.900 |
+| sonstige soziale Angelegenheiten - | -241.875,24 | -235.800 | -280.800 |
+| Schuldnerberatung & | -40.721,80 | -6.300 | -4.300 |
+| Versicherungsangelegenheiten | 211.520,75 | 162.700 | 162.500 |
+| Eingliederungshilfe nach SGB IX | 69.306,45 | 66.600 | 64.100 |
+| Förderung von Trägern der Wohlfahrtspflege | -135.840,37 | -153.600 | -152.600 |
+| Betreuungsleistungen | -1.398,15 | -8.200 | -8.700 |
+| Hilfen für politische Häftlinge | -3,75 | -100 | -100 |
+| Leistungen für Bildung und Teilhabe | 11.358,57 | -91.300 | -167.500 |
+| Wohngeld | -2.347,77 | -1.700 | -2.400 |
+
+- SGB XII – -EUR- _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 46, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| § 67 SGB XII - Fälle | 46 | 56 | 56 |
+| § 67 SGB XII - soziale Leistungen | 192.612,74 | 185.000,00 | 200.000,00 |
+| Durchschnittl. Aufwendungen je Fall § 67 SGB XII | 4.187,23 | 3.303,57 | 3.571,43 |
+| Bestattungskosten - bewilligte Fälle | 29 | 40 | 40 |
+| Bestattungskosten - soziale Leistungen | 51.064,00 | 50.000,00 | 80.000,00 |
+| Durchschnittl. Aufwendungen je Bestattungsfall | 1.760,83 | 1.250,00 | 2.000,00 |
+| Blindenhilfe - Fälle | 25 | 25 | 25 |
+
+- SGB XII – -EUR- _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 47, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Erg. 2020 | Erg. 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|
+| Anzahl BG bei Erwerbsminderung | 825 | 866 | 880 | 940 |
+| Jährl. Soziale Leistungen bei Erwerbsminderung | 5.560.930,72 | 5.935.366,06 | 6.109.000 | 6.688.700 |
+| Durchschnittl. soz. Leistungen je BG bei EM pro Monat | 561,71 | 571,15 | 578,50 | 592,97 |
+| Anzahl BG im Alter | 342 | 387 | 400 | 500 |
+| Jährl. Soziale Leistungen im Alter | 1.655.051,19 | 1.935.856,57 | 1.852.400 | 2.478.000 |
+| Durchschnittl. soz. Leistungen je BG im Alter pro Monat | 403,28 | 416,85 | 385,92 | 413,00 |
+
+- Leistungen für Bildung und Teilhabe – -TEUR- _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 48, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Ergebnis 2020 | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|
+| 31111 - Hilfe zum Lebensunterhalt | 14,1 | 9,7 | 25,5 | 25,5 |
+| 31161 - Grundsicherung im Alter & bei Erwerbsminderung | 0,2 | 1,2 | 1,4 | 0,9 |
+| 31311 - Hilfen für Asylbewerber | 28,1 | 26,4 | 43,3 | 61,3 |
+| 31261 - Leistungen für Bildung und Teilhabe nach § 28 SGB II | 1.155,0 | 1.006,4 | 1.580,0 | 1.750,0 |
+| 34511 - Bildung und Teilhabe | 309,2 | 353,3 | 334,1 | 510,1 |
+| 36311 - Jugendsozialarbeit | 32,6 | 0,0 | 0,0 | 0,0 |
+| Summe Aufwendungen | 1.539,2 | 1.397,0 | 1.984,3 | 2.347,8 |
+
+- Leistungen für Bildung und Teilhabe – -TEUR- _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 48, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Ergebnis 2020 | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|
+| 31261 - Leistungen für Bildung und Teilhabe nach § 28 SGB II | 1.155,0 | 1.006,4 | 1.580,0 | 1.750,0 |
+| 34511 - Bildung und Teilhabe | 309,2 | 353,3 | 334,1 | 510,1 |
+| Summe Aufwendungen BuT | 1.464,2 | 1.359,7 | 1.914,1 | 2.260,1 |
+| Bundesbeteiligung Bildung und Teilhabe | 1.366,7 | 1.394,7 | 1.323,0 | 1.496,0 |
+| Belastung LK | 97,5 | -35,0 | 591,1 | 764,1 |
+
+- Leistungen für Bildung und Teilhabe _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 48, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+|  |  | Plan 2022 |  |
+| 06-2 – Ausländeramt |  |  |  |
+| Erträge | 7.960.794,79 | 8.860.700 | 15.695.400 |
+| Aufwendungen | 7.753.945,64 | 8.929.200 | 15.821.700 |
+| Budget - Zuschuss/Überschuss | 206.849,15 | -68.500 | -126.300 |
+
+- Hilfen für Asylbewerber – Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 49, Vorbericht)_
+
+
+| Anzahl | Ist 2019 | Ist 2020 | Ist 2021 | Plan 2022 | Ist 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|
+| lfd. BGs | 326 | 380 | 521 | 380 | 742 + 993 UKR | 650 |
+| Personen | 645 | 591 | 826 | 600 | 1.162 +1.906 UKR | 1.000 |
+| Zugänge | 252 | 309 | 282 | 250 | 530 ohne UKR | 530 |
+
+- Hilfen für Asylbewerber – Entwicklung der Transferaufwendungen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 49, Vorbericht)_
+
+
+| TEUR | Ist 2019 | Ist 2020 | Ist 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|
+| Transferaufwendungen | 6.709,7 | 7.463,2 | 7.460,2 | 8.602,9 | 15.487,0 |
+
+- Hilfen für Asylbewerber – Kosten der ukrainischen Flüchtlinge gesondert erfasst und abgerechnet. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 50, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| in EUR | Ergebnis 2021 |  |  |
+| 06-3 – Stabstelle Soziale Steuerung |  |  |  |
+| Erträge | 13.931.431,66 | 10.112.700 | 10.795.400 |
+| Aufwendungen | 18.969.402,59 | 16.320.500 | 19.381.800 |
+| Budget - Zuschuss/Überschuss | -5.037.970,93 | -6.207.800 | -8.586.400 |
+
+- soziale Leistungen je Fall (Säulendiagramm) [aus Grafik abgelesen] _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 46, Vorbericht)_
+
+  > Säulendiagramm, Ergebnis 2021, Plan 2022, Plan 2023. Reihen: Durchschnittl. Aufwendungen je Fall § 67 SGB XII (ca. 4.200 / 3.300 / 3.550), Durchschnittl. Aufwendungen je Bestattungsfall (ca. 1.750 / 1.250 / 2.000). Exakte Werte in der Tabelle „Grund- und Kennzahlen“ derselben Seite.
+
+- 31161 – Jährliche soziale Leistungen (Säulendiagramm) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 47, Vorbericht)_
+
+  > Gestapelte Säulen Erg. 2020, Erg. 2021, Plan 2022, Plan 2023: Jährl. Soziale Leistungen bei Erwerbsminderung und Jährl. Soziale Leistungen im Alter. Werte wie Tabelle „Grund- und Kennzahlen“ derselben Seite (z. B. Plan 2023: 6.688.700 und 2.478.000 EUR).
+
+- 31161 – soziale Leistungen je Bedarfsgemeinschaft (Liniendiagramm) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 47, Vorbericht)_
+
+  > Linien Erg. 2020 – Plan 2023: Durchschnittl. soz. Leistungen je BG bei EM pro Monat (561,71 / 571,15 / 578,50 / 592,97) und je BG im Alter pro Monat (403,28 / 416,85 / 385,92 / 413,00), Werte wie Tabelle derselben Seite.
+
+- Transferaufwendungen Asyl (Säulendiagramm) [aus Grafik abgelesen] _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 49, Vorbericht)_
+
+  > Säulen in TEUR: Ist 2019 ca. 6.600, Ist 2020 ca. 7.400, Ist 2021 ca. 7.400, Plan 2022 ca. 8.500, Plan 2023 ca. 15.400. Exakte Werte in der Tabelle „Entwicklung der Transferaufwendungen“ derselben Seite.
 
 ### 2024
 
-- Budget 6 Soziales _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 295, Teilhaushalt)_
+- Budget 6 Soziales _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 295, Teilhaushalt)_
 
   > Budget 6 Soziales Produktgruppe 122: Ordnungsangelegenheiten Produkte: 12272 Staatsangehörigkeitsangelegenheiten 12281 Aufenthalt von Ausländern Produktgruppe 311: Grundversorgung und Hilfen Produkte: 31111 Hilfe zum Lebensunterhalt (3. Kap. SGB XII) 31121 Hilfe zur Pflege (7. Kap. SGB XII) 31141 Hilfen zur Gesundheit (5. Kap. SGB XII) 31151 Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfe in anderen Lebenslagen (8. und 9. Kap. SGB XII) 31161 Grundsicherung im Alter und bei Erwerbsminderung (4. Kap. SGB XII) Produktgruppe 312: Bürgergeld, Grundsicherungsleistungen für Arbeitsuchende Produkte: 31211 Leistungen für Unterkunft und Heizung 31221 Eingliederungsleistungen 31231 Einmalige Leistungen 31241 Arbeitslosengeld II (ohne KdU)/Optionsgemeinden 31251 Eingliederungsleistungen/Optionsgemeinden 31261 Leistungen für Bildung und Teilhabe nach § 28 SGB II
 
-- Budget 6 Soziales _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 296, Teilhaushalt)_
+- Budget 6 Soziales _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 296, Teilhaushalt)_
 
   > Produktgruppe 313: Hilfen für Leistungsberechtigte nach dem Asylbewerberleistungsgesetz (AsylbLG) Produkt: 31311 Leistungen in besonderen Fällen nach § 2 AsylbLG 31321 Grundleistungen nach § 3 AsylbLG 31322 ZAST Grundleistungen nach § 3 AsylbLG – notwendiger persönlicher Bedarf 31331 Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 AsylbLG 31332 ZAST Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 AsylbLG 31351 sonstige Leistungen nach § 6 AsylbLG 31352 ZAST Sonstige Leistungen nach § 6 AsylbLG Produktgruppe 314: Eingliederungshilfe nach SGB IX Produkt: 31411 Eingliederungshilfe nach SGB IX Produktgruppe 315: Soziale Einrichtungen Produkt: 31551 Unterbringung Kriegsflüchtlinge Ukraine – Merseburger Rischmühlen-Halle 31552 Unterbringung Kriegsflüchtlinge Ukraine – Gebäudewirtschaft Merseburg 31553 Unterbringung Kriegsflüchtlinge Ukraine – Motel B180 31554 Unterbringung Kriegsflüchtlinge Ukraine – Heinrich-Heine-Schule Bad Dürrenberg 31555 Unterbringung Kriegsflüchtlinge Ukraine – Spendenzentrum Brühl 31556 Unterbringung Kriegsflüchtlinge Ukraine – Landhotel Bad Dürrenberg 31557 Unterbringung Kriegsflüchtlinge Ukraine – Mietvertrag Herr Brendler Produktgruppe 331: Förderung von Trägern der Wohlfahrtspflege Produkt: 33111 Förderung von Trägern der Wohlfahrtspflege: laufende Zuwendungen
 
-- Budget 6 Soziales _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 297, Teilhaushalt)_
+- Budget 6 Soziales _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 297, Teilhaushalt)_
 
   > Produktgruppe 343: Betreuungsleistungen Produkt: 34311 Betreuungsleistungen Produktgruppe 344: Hilfen für politische Häftlinge Produkt: 34411 Hilfen für politische Häftlinge Produktgruppe 345: Bundeskindergeld Produkt: 34511 Leistungen für Bildung und Teilhabe nach BKGG Produktgruppe 346: Wohngeld Produkt: 34611 Wohngeld Produktgruppe 351: Sonstige soziale Hilfen und Leistungen Produkte: 35171 Sonstige soziale Angelegenheiten – Schuldnerberatung 35172 Sonstige soziale Angelegenheiten – Stabstelle Soziale Steuerung Produktgruppe 547: ÖPNV Produkt: 54711 ÖPNV Die Produkte 12272, 12281 und 31311, 31321, 31322, 31331, 31332, 31351, 31352 sowie 31551 bis 31557 bilden eine Budgeteinheit. Die Produkte 31111, 31121, 31141, 31151, 31161, 31411, 33111, 34311, 34411, 34511, 34611 und 35171 bilden eine Budgeteinheit. Die Produkte 31211, 31221, 31231, 31241, 31251 und 31261 bilden eine Budgeteinheit.
 
+- Teilbudget 06 – Soziales (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Vorbericht)_
+
+
+| in EUR | Ergebnis 2022 | Plan 2023 |  | Plan 2024 |
+|---|---|---|---|---|
+| 06-1 - Sozialamt<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 9.363.368,28 | 9.848.700 | 11.935.000 |  |
+|  | 11.009.828,12 | 12.780.300 | 14.923.800 |  |
+|  | -1.646.459,84 | -2.931.600 | -2.988.800 |  |
+
 ### 2025
 
-- Budget 6 Soziales – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 537, Teilhaushalt)_
+- Budget 6 Soziales – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 537, Teilhaushalt)_
 
   > Budget 6
   >
@@ -700,7 +799,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   >
   > Leistungen für Bildung und Teilhabe nach § 28 SGB II
 
-- Budget 6 Soziales – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 538, Teilhaushalt)_
+- Budget 6 Soziales – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 538, Teilhaushalt)_
 
   > Produktgruppe 313: Hilfen für Leistungsberechtigte nach dem
   > Asylbewerberleistungsgesetz (AsylbLG)
@@ -770,7 +869,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   >
   > Betreuungsleistungen
 
-- Budget 6 Soziales – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 539, Teilhaushalt)_
+- Budget 6 Soziales – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 539, Teilhaushalt)_
 
   > Produktgruppe 344: Hilfen für politische Häftlinge
   > Produkt:
@@ -812,7 +911,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 34611 und 35171 bilden eine Budgeteinheit.
   > Die Produkte 31211, 31221, 31231, 31241, 31251 und 31261 bilden eine Budgeteinheit.
 
-- Teilbudget 6 – Soziales _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 10, Vorbericht)_
+- Teilbudget 6 – Soziales _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 10, Vorbericht)_
 
   > Teilbudget 6 – Soziales
   > in EUR
@@ -848,7 +947,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   >
   > -1.000.000
 
-- Teilbudget 6 – Soziales (Forts.) _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 11, Vorbericht)_
+- Teilbudget 6 – Soziales (Forts.) _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 11, Vorbericht)_
 
   > Der Zuschuss Budget 06-1 erhöht sich um 1,0 Mio. EUR.
   > Für das Haushaltsjahr 2025 ist ein erhöhter Mittelbedarf im Bereich der Krankenhilfe
@@ -913,7 +1012,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > ÖPNV-Nutzung und Mobilität junger Menschen im Landkreis,
   > Erarbeitung einer neuen Richtlinie zur Förderung der offenen Kinder- und Jugendarbeit, begrenzte finanzielle Mittel in der Kinder- und Jugendhilfe
 
-- Teilbudget 6 – Soziales (Forts.) _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 12, Vorbericht)_
+- Teilbudget 6 – Soziales (Forts.) _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 12, Vorbericht)_
 
   > reagieren zu können, ist eine zügige Umsetzung der Studie unerlässlich. Die Gesamtkosten
   > der Studie betragen 47,2 TEUR.
@@ -968,7 +1067,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > durch Entnahmen aus der ÖPNV-Rückstellung ausgeglichen werden kann, so dass der
   > Zuschussbedarf um 230,6 TEUR steigt.
 
-- Teilbudget 06 – Soziales _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 50, Vorbericht)_
+- Teilbudget 06 – Soziales _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 50, Vorbericht)_
 
   > Teilbudget 06 – Soziales
   > in EUR
@@ -1134,7 +1233,7 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > Die Vertragspartner sind Leistungserbringer, die elementare sozialgesellschaftliche
   > Versorgungsaufgaben übernehmen.
 
-- Teilbudget 06 – Soziales (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 51, Vorbericht)_
+- Teilbudget 06 – Soziales (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 51, Vorbericht)_
 
   > - 97,0 TEUR - Institutionelle Förderung
   > Die Adressaten sind Leistungserbringer (Einrichtungsträger), die die Erfüllung und
@@ -1147,6 +1246,75 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
   > 
   >
   > SGB XII
+
+- Tabelle S. 10 Nr. 3 – Teilbudget 6 – Soziales – Teilbudget 6 – Soziales _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 10, Vorbericht)_
+
+
+| in EUR | Plan 2025 | Nachtrag 2025 | Veränderung |
+|---|---|---|---|
+| 06-1 – Sozialamt – Erträge | 13.387.600 | 13.387.600 | 0 |
+| 06-1 – Sozialamt – Aufwendungen | 17.554.600 | 18.554.600 | 1.000.000 |
+| 06-1 – Sozialamt – Budget - Zuschuss/Überschuss | -4.167.000 | -5.167.000 | -1.000.000 |
+
+- Tabelle S. 11 Nr. 1 – Teilbudget 6 – Soziales _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 11, Vorbericht)_
+
+
+| in EUR | Plan 2025 | Nachtrag 2025 | Veränderung |  |
+|---|---|---|---|---|
+|  |  |  |  | Veränderung |
+| 06-3 – Stabsstelle soziale Steuerung (35172) – Erträge | 453.600 | 453.600 |  | 0 |
+| 06-3 – Stabsstelle soziale Steuerung (35172) – Aufwendungen | 633.500 | 680.700 |  | 47.200 |
+| 06-3 – Stabsstelle soziale Steuerung (35172) – Budget - Zuschuss/Überschuss | -179.900 | -227.100 |  | -47.200 |
+
+- Tabelle S. 12 Nr. 1 – Teilbudget 6 – Soziales _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 12, Vorbericht)_
+
+
+| in EUR | Plan 2025 | Nachtrag 2025 | Veränderung |
+|---|---|---|---|
+| 06-3 – ÖPNV (54711) – Erträge | 9.532.000 | 9.532.000 | 0 |
+| 06-3 – ÖPNV (54711) – Aufwendungen | 21.600.000 | 21.930.600 | 330.600 |
+| 06-3 – ÖPNV (54711) – Budget - Zuschuss/Überschuss | -12.068.000 | -12.398.600 | -330.600 |
+
+- Tabelle S. 50 Nr. 1 – Teilbudget 06 – Soziales – Teilbudget 06 – Soziales _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 50, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 06-1 - Sozialamt – Erträge | 11.267.896,43 | 11.935.000 | 13.387.600 |
+| 06-1 - Sozialamt – Aufwendungen | 13.812.170,14 | 14.905.300 | 17.554.600 |
+| 06-1 - Sozialamt – Budget - Zuschuss/Überschuss | -2.544.273,71 | -2.970.300 | -4.167.000 |
+
+- Tabelle S. 50 Nr. 2 – Teilbudget 06 – Soziales _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 50, Vorbericht)_
+
+
+| EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| Teilabschluss | -2.544.273,71 | -2.970.300 | -4.167.000 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Hilfe zur Überwindung besonderer sozialer | -1.791.804,99 | -2.207.900 | -2.166.100 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Schwierigkeiten | 54,74 | -900 | -900 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Grundsicherung im Alter und bei Erwerbminderung sonstige soziale | -604.188,03 | -503.100 | -1.712.200 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Angelegenheiten - | -251.366,44 | -300.600 | -250.600 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Schuldnerberatung und | -17.242,92 | -3.400 | -3.600 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Versicherungsangelegenheiten | 129.353,08 | 165.000 | 135.000 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Eingliederungshilfe nach SGB IX | 74.481,73 | 70.900 | 70.900 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Förderung von Trägern der Wohlfahrtspflege | -151.025,46 | -152.200 | -212.000 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Betreuungsleistungen | 65.264,00 | -6.600 | 87.200 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Hilfen für politische Häftlinge | -280,71 | -100 | -100 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Leistungen für Bildung und Teilhabe | 1.202,65 | -30.000 | -113.400 |
+| SGB XII Hilfe zum Lebensunterhalt Hilfe zur Pflege Hilfe zur Gesundheit – Wohngeld | 1.278,64 | -1.400 | -1.200 |
+
+- Tabelle S. 51 Nr. 1 – Teilbudget 06 – Soziales _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 51, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Ergebnis 2022 | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|
+| § 67 SGB XII - Fälle | 51 | 53 | 56 | 56 |
+| § 67 SGB XII - soziale Leistungen | 197.422,61 | 216.793,19 | 250.000,00 | 200.000,00 |
+| Durchschnittl. Aufwendungen je Fall § 67 SGB XII | 3.871,03 | 4.090,44 | 4.464,29 | 3.571,43 |
+| Bestattungskosten - bewilligte Fälle | 15 | 13 | 20 | 20 |
+| Bestattungskosten - soziale Leistungen | 29.651,90 | 34.338,69 | 50.000,00 | 50.000,00 |
+| Durchschnittl. Aufwendungen je Bestattungsfall | 1.976,79 | 2.641,44 | 2.500,00 | 2.500,00 |
+| Blindenhilfe - Fälle | 41 | 38 | 40 | 40 |
 
 ### 2026
 
@@ -1289,11 +1457,11 @@ Texte je Jahr: 2020: 190 · 2021: 187 · 2022: 21 · 2023: 241 · 2024: 32 · 20
 
 ## 06-1 Sozialamt
 
-Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 100 · 2026: 104 · 2027: 97
+Texte je Jahr: 2020: 95 · 2021: 110 · 2022: 11 · 2023: 100 · 2024: 16 · 2025: 117 · 2026: 134 · 2027: 118
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 06-1 – Sozialamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 18, Amt)_
+- **2020** – 06-1 – Sozialamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 18, Vorbericht)_
 
   > Erträge 6.874.661,26 7.045.300 7.088.800 43.500
   > Aufwendungen 8.411.990,21 8.675.000 8.691.200 16.200
@@ -1309,14 +1477,23 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > kompensiert, da aufgrund von Corona Schulen Kindereinrichtungen u. ä. zeitweise
   > geschlossen waren.
 
-- **2020** – 06-1 – Sozialamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 19, Amt)_
+- **2020** – 06-1 – Sozialamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 19, Vorbericht)_
 
   > Ebenso sinkt der Zuschuss zur Förderung von Trägern der Wohlfahrtpflege um 26,7
   > TEUR.
   > Die Planansätze für Sach- und Verwaltungsaufwendungen wurden um 5,1 TEUR gekürzt.
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
-- **2021** – 06-1 – Sozialamt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 51, Vorbericht)_
+- **2020** – Die Planansätze für Sach- und Verwaltungsaufwendungen wurden um 5,1 TEUR gekürzt. _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 19, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+| 06-2 – Ausländeramt Erträge | 6.984.327,57 | 8.183.300 | 8.416.600 | 233.300 |
+| Aufwendungen | 6.993.869,82 | 8.260.600 | 8.576.100 | 315.500 |
+| Budget - Zuschuss/Überschuss | -9.542,25 | -77.300 | -159.500 | -82.200 |
+
+- **2021** – 06-1 – Sozialamt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 51, Vorbericht)_
 
   > Erträge 6.874.661,26 7.088.800 7.958.500
   > Aufwendungen 8.411.990,21 8.691.200 9.529.200
@@ -1471,7 +1648,130 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > bar.
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2022** – 06-1 Sozialamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 48, Budget)_
+- **2021** – in Leuna. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 51, Vorbericht)_
+
+
+| Teilbudget 5 – Kultur in EUR | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 218.087,24 | 136.600 | 221.200 |
+| Aufwendungen | 1.518.752,22 | 1.497.600 | 1.599.300 |
+| Budget - Zuschuss/Überschuss | -1.300.664,98 | -1.361.000 | -1.378.100 |
+
+- **2021** – jahr 2020 reduziert, da mehrere kreiseigene Veranstaltungen nicht stattfinden können. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 51, Vorbericht)_
+
+
+| Teilbudget 6 – Soziales in EUR 06-1 – Sozialamt | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 6.874.661,26 | 7.088.800 | 7.958.500 |
+| Aufwendungen | 8.411.990,21 | 8.691.200 | 9.529.200 |
+| Budget - Zuschuss/Überschuss | -1.537.328,95 | -1.602.400 | -1.570.700 |
+
+- **2021** – Tabelle _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 52, Vorbericht)_
+
+
+| EUR | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Teilabschluss | -1.537.328,95 | -1.602.400 | -1.570.700 |
+| SGB XII |  |  |  |
+| Hilfe zum Lebensunterhalt | -1.055.937,95 | -1.073.700 | -1.102.000 |
+| Hilfe zur Pflege | -1.068,50 | -3.200 | -2.500 |
+
+- **2021** – 12.952,40             -8.500        -6.200 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 52, Vorbericht)_
+
+
+| Erwerbminderung sonstige soziale Angelegenheiten - |  |  |  |
+|---|---|---|---|
+| Schuldnerberatung und | 163.603,61 | 163.500 | 162.000 |
+| Versicherungsangelegenheiten |  |  |  |
+| Eingliederungshilfe nach SGB IX | 0,00 | 68.000 | 67.900 |
+| Förderung von Trägern der Wohlfahrtspflege | -161.522,94 | -154.600 | -158.600 |
+| Betreuungsleistungen | -16.734,81 | -7.300 | -7.200 |
+| Hilfen für politische Häftlinge | 115,36 | -100 | -100 |
+| Leistungen für Bildung und Teilhabe | -60.010,95 | -22.000 | -43.700 |
+| Wohngeld | -3.548,83 | -3.300 | -3.100 |
+
+- **2021** – ergebnisse 2018 und 2019 um 12,0 TEUR reduziert. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 53, Vorbericht)_
+
+
+| -EUR- Grund- und Kennzahlen | Erg. 2018 | Erg. 2019 | NT 2020 | Plan 2021 |
+|---|---|---|---|---|
+| § 67 SGB XII - Fälle | 41 | 42 | 45 | 45 |
+| § 67 SGB XII - soziale Leistungen | 148.888,58 | 141.900,08 | 180.000 | 180.000 |
+
+- **2021** – ergebnisse 2018 und 2019 um 12,0 TEUR reduziert. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 53, Vorbericht)_
+
+
+| -EUR- Grund- und Kennzahlen | Erg. 2018 | Erg. 2019 | NT 2020 | Plan 2021 |
+|---|---|---|---|---|
+| § 67 SGB XII - Fälle | 41 | 42 | 45 | 45 |
+| § 67 SGB XII - soziale Leistungen | 148.888,58 | 141.900,08 | 180.000 | 180.000 |
+| Durchschnittl. Aufwendungen je Fall § 67 |  |  |  |  |
+| SGB XII | 3.631,43 | 3.378,57 | 4.000 | 4.000 |
+| Bestattungskosten - bewilligte Fälle | 40 | 44 | 40 | 40 |
+| Bestattungskosten - soziale Leistungen | 52.239,85 | 33.056,43 | 60.000 | 48.000 |
+
+- **2021** – § 67 SGB XII - Fälle                                         41               42              45             45 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 53, Vorbericht)_
+
+
+| § 67 SGB XII - soziale Leistungen | 148.888,58 | 141.900,08 | 180.000 | 180.000 |
+|---|---|---|---|---|
+| Durchschnittl. Aufwendungen je Fall § 67 |  |  |  |  |
+| SGB XII | 3.631,43 | 3.378,57 | 4.000 | 4.000 |
+| Bestattungskosten - bewilligte Fälle | 40 | 44 | 40 | 40 |
+| Bestattungskosten - soziale Leistungen | 52.239,85 | 33.056,43 | 60.000 | 48.000 |
+| Durchschnittl. Aufwendungen je |  |  |  |  |
+| Bestattungsfall | 1.306,00 | 751,28 | 1.500 | 1.200 |
+| Blindenhilfe - Fälle | 25 | 25 | 25 | 25 |
+
+- **2021** – Erhöhung der Planansätze der sozialen Leistungen um 871,7 TEUR gegenüber dem _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 53, Vorbericht)_
+
+
+| Vorjahr. -EUR- Grund- und Kennzahlen | Erg. 2018 | Erg. 2019 | NT 2020 | Plan 2021 |
+|---|---|---|---|---|
+| Anzahl BG bei Erwerbsminderung | 842 | 765 | 860 | 880 |
+| Jährl. Soziale Leistungen bei Erwerbsminderung | 4.717.628,98 | 4.844.837,64 | 5.110.800 | 5.665.900 |
+
+- **2021** – Durchschnittl. soz. Leistungen je BG bei EM pro _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 53, Vorbericht)_
+
+
+| Monat | 466,91 | 527,76 | 495,23 | 536,54 |
+|---|---|---|---|---|
+| Anzahl BG im Alter | 366 | 315 | 380 | 400 |
+| Jährl. Soziale Leistungen im Alter | 1.396.250,02 | 1.478.368,55 | 1.436.100 | 1.753.000 |
+
+- **2021** – Ergebnis 2018 Ergebnis 2019   NT 2020       Plan 2021 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 54, Vorbericht)_
+
+
+|  Leistungen für Bildung und Teilhabe -TEUR- Produkt/Bezeichnung | Ergebnis 2018 | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|
+| 31111 - Hilfe zum Lebensunterhalt | 18,1 | 22,1 | 26,8 | 23,7 |
+
+- **2021** –  Leistungen für Bildung und Teilhabe _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 54, Vorbericht)_
+
+
+| -TEUR- Produkt/Bezeichnung | Ergebnis 2018 | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|
+| 31111 - Hilfe zum Lebensunterhalt | 18,1 | 22,1 | 26,8 | 23,7 |
+| 31161 - Grundsicherung im Alter & bei |  |  |  |  |
+| Erwerbsminderung | 0,2 | 0,5 | 1,7 | 1,4 |
+| 31311 - Hilfen für Asylbewerber | 23,4 | 26,5 | 50,1 | 43,3 |
+
+- **2021** – Produkt/Bezeichnung                                                                               Plan 2021 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 54, Vorbericht)_
+
+
+|  | 2018 | 2019 | 2020 |  |
+|---|---|---|---|---|
+| 31111 - Hilfe zum Lebensunterhalt | 18,1 | 22,1 | 26,8 | 23,7 |
+| 31161 - Grundsicherung im Alter & bei |  |  |  |  |
+| Erwerbsminderung | 0,2 | 0,5 | 1,7 | 1,4 |
+| 31311 - Hilfen für Asylbewerber | 23,4 | 26,5 | 50,1 | 43,3 |
+| 31261 - Leistungen für Bildung und |  |  |  |  |
+| Teilhabe nach § 28 SGB II | 1.001,8 | 1.180,8 | 1.360,0 | 1.550,0 |
+| 34511 - Bildung und Teilhabe | 212,4 | 244,4 | 226,3 | 248,1 |
+| 36311 - Jugendsozialarbeit | 82,7 | 58,3 | 100,0 | 0,0 |
+| Summe Aufwendungen | 1.338,6 | 1.532,6 | 1.764,9 | 1.866,5 |
+
+- **2022** – 06-1 Sozialamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 48, Vorbericht)_
 
   > 06-1 – Sozialamt
   > Erträge 7.526.349,37 7.958.500 8.593.200
@@ -1515,7 +1815,41 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Leistungsberechtigten nicht planbar. Bereits eine schwere Erkrankung kann hohe Kosten
   > verursachen.
 
-- **2022** – 06-1 Sozialamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 49, Budget)_
+- **2022** – Teilbudget 6 – Soziales _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 48, Vorbericht)_
+
+
+| in EUR |  |  | Ergebnis 2020 |  |  | Plan 2021 |  |  | Plan 2022 |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 06-1 – Sozialamt |  |  |  |  |  |  |  |  |  |  |
+| Erträge |  |  | 7.526.349,37 |  |  | 7.958.500 |  |  | 8.593.200 |  |
+| Aufwendungen |  |  | 9.352.343,64 |  |  | 9.529.200 |  |  | 10.276.400 |  |
+| Budget - Zuschuss/Überschuss |  |  | -1.825.994,27 |  |  | -1.570.700 |  |  | -1.683.200 |  |
+
+- **2022** – Tabelle S. 48 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 48, Vorbericht)_
+
+
+| EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|
+| Teilabschluss | -1.825.994,27 | -1.570.700 | -1.683.200 |
+| SGB XII |  |  |  |
+| Hilfe zum Lebensunterhalt | -922.596,95 | -1.102.000 | -1.145.700 |
+| Hilfe zur Pflege | -442,53 | -2.500 | -31.500 |
+| Hilfe zur Gesundheit | -323.543,40 | -248.200 | -238.300 |
+| Hilfe zur Überwindung |  |  |  |
+| besonderer sozialer | -214.805,28 | -229.000 | -235.800 |
+| Schwierigkeiten |  |  |  |
+| Grundsicherung im Alter und bei Erwerbminderung | -484.156,39 | -6.200 | -6.300 |
+| sonstige soziale |  |  |  |
+| Angelegenheiten - Schuldnerberatung & | 201.418,16 | 162.000 | 162.700 |
+| Versicherungsangelegenheiten |  |  |  |
+| Eingliederungshilfe nach SGB IX | 72.887,36 | 67.900 | 66.600 |
+| Förderung von Trägern der Wohlfahrtspflege | -138.296,35 | -158.600 | -153.600 |
+| Betreuungsleistungen | -5.360,49 | -7.200 | -8.200 |
+| Hilfen für politische Häftlinge | 1.544,30 | -100 | -100 |
+| Leistungen für Bildung und Teilhabe | -9.672,76 | -43.700 | -91.300 |
+| Wohngeld | -2.969,94 | -3.100 | -1.700 |
+
+- **2022** – 06-1 Sozialamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 49, Vorbericht)_
 
   > 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen
   > Lebenslagen (8. u. 9. Kap. SGB XII)
@@ -1561,7 +1895,34 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Durchschnittl. soz. Leistungen je BG im Alter pro
   > Monat 391,10 403,28 365,21 385,92
 
-- **2022** – 06-1 Sozialamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 50, Budget)_
+- **2022** – Tabelle S. 49 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 49, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|
+| § 67 SGB XII - Fälle | 52 | 45 | 56 |
+| § 67 SGB XII - soziale Leistungen | 171.973,74 | 180.000,00 | 185.000,00 |
+| Durchschnittl. Aufwendungen je Fall § 67 SGB XII | 3.307,19 | 4.000,00 | 3.303,57 |
+| Bestattungskosten - bewilligte Fälle | 44 | 40 | 40 |
+| Bestattungskosten - soziale Leistungen | 42.512,49 | 48.000,00 | 50.000,00 |
+| Durchschnittl. Aufwendungen je Bestattungsfall | 966,19 | 1.200,00 | 1.250,00 |
+| Blindenhilfe - Fälle | 25 | 25 | 25 |
+
+- **2022** – Tabelle S. 49 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 49, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Erg. 2019 | Erg. 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|
+| Anzahl BG bei Erwerbsminderung | 765 | 825 | 880 | 880 |
+| Jährl. Soziale Leistungen bei Erwerbsminderung | 4.844.837,64 | 5.560.930,72 | 5.665.900 | 6.109.000 |
+| Durchschnittl. soz. Leistungen je BG bei EM pro |  |  |  |  |
+| Monat | 527,76 | 561,71 | 536,54 | 578,50 |
+| Anzahl BG im Alter | 315 | 342 | 400 | 400 |
+| Jährl. Soziale Leistungen im Alter | 1.478.368,55 | 1.655.051,19 | 1.753.000 | 1.852.400 |
+| Durchschnittl. soz. Leistungen je BG im Alter pro |  |  |  |  |
+| Monat | 391,10 | 403,28 | 365,21 | 385,92 |
+
+- **2022** – 06-1 Sozialamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 50, Vorbericht)_
 
   > Grundsicherung im Alter und bei Erwerbsminderung
   > 9.000.000,00
@@ -1606,7 +1967,34 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Bundesbeteiligung Bildung und Teilhabe 1.133,2 1.366,7 1.469,8 1.323,0
   > Belastung LK 292,0 97,5 328,3 591,1
 
-- **2022** – 06-1 Sozialamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 51, Budget)_
+- **2022** – Leistungen für Bildung und Teilhabe (TEUR) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 50, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Ergebnis 2019 | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|
+| 31111 - Hilfe zum Lebensunterhalt | 22,1 | 14,1 | 23,7 | 25,5 |
+| 31161 - Grundsicherung im Alter & bei |  |  |  |  |
+| Erwerbsminderung | 0,5 | 0,2 | 1,4 | 1,4 |
+| 31311 - Hilfen für Asylbewerber | 26,5 | 28,1 | 43,3 | 43,3 |
+| 31261 - Leistungen für Bildung und |  |  |  |  |
+| Teilhabe nach § 28 SGB II | 1.180,8 | 1.155,0 | 1.550,0 | 1.580,0 |
+| 34511 - Bildung und Teilhabe | 244,4 | 309,2 | 248,1 | 334,1 |
+| 36311 - Jugendsozialarbeit | 58,3 | 32,6 | 0,0 | 0,0 |
+| Summe Aufwendungen | 1.532,6 | 1.539,2 | 1.866,5 | 1.984,3 |
+
+- **2022** – Tabelle S. 50 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 50, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Ergebnis 2019 | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|
+| 31261 - Leistungen für Bildung und |  |  |  |  |
+| Teilhabe nach § 28 SGB II | 1.180,8 | 1.155,0 | 1.550,0 | 1.580,0 |
+| 34511 - Bildung und Teilhabe | 244,4 | 309,2 | 248,1 | 334,1 |
+| Summe Aufwendungen BuT | 1.425,2 | 1.464,2 | 1.798,1 | 1.914,1 |
+| Bundesbeteiligung Bildung und Teilhabe | 1.133,2 | 1.366,7 | 1.469,8 | 1.323,0 |
+| Belastung LK | 292,0 | 97,5 | 328,3 | 591,1 |
+
+- **2022** – 06-1 Sozialamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 51, Vorbericht)_
 
   > 2.500,0
   > 2.000,0
@@ -1624,22 +2012,56 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > verfügbar.
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
 
-- **2024** – 06-1 Sozialamt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Amt)_
+- **2022** – Liniendiagramm Bildung und Teilhabe Ergebnis 2019–Plan 2022 [aus Grafik abgelesen] _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 51, Vorbericht)_
+
+  > Liniendiagramm ohne Titel (TEUR), Reihen Summe Aufwendungen BuT, Bundesbeteiligung Bildung und Teilhabe, Belastung LK; Ergebnis 2019, Ergebnis 2020, Plan 2021, Plan 2022. Zugehörige Tabelle S. 50–51.
+  > Abgelesen (ca.): Summe Aufwendungen BuT 1.420 / 1.460 / 1.800 / 1.920; Bundesbeteiligung 1.130 / 1.360 / 1.470 / 1.320; Belastung LK 280 / 100 / 320 / 590.
+
+- **2024** – 06-1 Sozialamt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Vorbericht)_
 
   > Der Zuschuss im Budget 06-1 erhöht sich zum Vorjahr um 57,2 TEUR. SGB XII Hilfe zur Überwindung Schwierigkeiten Grundsicherung im Alter und bei Erwerbminderung sonstige soziale Angelegenheiten - Schuldnerberatung & Versicherungsangelegenheiten
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Amt)_
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Vorbericht)_
 
   > - 35,0 TEUR Wohlfahrtsverbände – Behindertenfahrdienst
   > - 47,0 TEUR Wohlfahrtsverbände – Verträge bzw. langfristige Förderung
   > - 55,0 TEUR Wohlfahrtsverbände – Institutionelle Förderung
   > - 15,0 TEUR Wohlfahrtsverbände – Projektförderung Einzelmaßnahmen
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Amt)_
+- **2024** – 06-1 Sozialamt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 50, Vorbericht)_
+
+
+| EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| Teilabschluss | -1.646.459,84 | -2.931.600 | -2.988.800 |
+| SGB XII<br>Hilfe zum Lebensunterhalt<br>Hilfe zur Pflege<br>Hilfe zur Gesundheit<br>Hilfe zur Überwindung<br>besonderer sozialer<br>Schwierigkeiten<br>Grundsicherung im Alter und<br>bei Erwerbminderung<br>sonstige soziale<br>Angelegenheiten -<br>Schuldnerberatung &<br>Versicherungsangelegenheiten<br>Eingliederungshilfe nach SGB IX<br>Förderung von Trägern der Wohlfahrtspflege<br>Betreuungsleistungen<br>Hilfen für politische Häftlinge<br>Leistungen für Bildung und Teilhabe<br>Wohngeld | -1.287.293,38 | -2.337.500 | -2.209.400 |
+|  | 378,22 | -1.400 | -1.400 |
+|  | -92.863,39 | -202.900 | -503.500 |
+|  | -227.154,29 | -280.800 | -301.100 |
+|  | 11.002,89 | -4.300 | -5.200 |
+|  | 148.971,67 | 162.500 | 162.000 |
+|  | 74.105,45 | 64.100 | 64.900 |
+|  | -140.988,65 | -152.600 | -152.200 |
+|  | -3.217,32 | -8.700 | -9.100 |
+|  | -2,65 | -100 | -100 |
+|  | -131.414,13 | -167.500 | -30.500 |
+|  | 2.015,74 | -2.400 | -3.200 |
+
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Vorbericht)_
 
   > ► SGB XII
 
-- **2026** – Teilbudget 06 - Soziales _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Amt)_
+- **2026** – Tabelle zu: Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 10, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 06-1 – Sozialamt |  |  |  |
+| Erträge | 16.440.500 | 16.414.700 | -25.800 |
+| Aufwendungen | 21.788.000 | 21.795.500 | 7.500 |
+| Budget - Zuschuss/Überschuss | -5.347.500 | -5.380.800 | -33.300 |
+
+- **2026** – Teilbudget 06 - Soziales _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Vorbericht)_
 
   > Teilbudget 06 - Soziales
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -1651,19 +2073,19 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > EUR Ergebnis 2024 Plan 2025 Plan 2026
   > Teilabschluss -2.999.095,39 -5.160.500 -5.347.500
 
-- **2026** – SGB XII _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Amt)_
+- **2026** – SGB XII _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Vorbericht)_
 
   > SGB XII
   > Hilfe zum Lebensunterhalt -1.702.941,77 -2.164.600 -2.538.000
   > Hilfe zur Pflege 427,21 -700 -600
   > Hilfe zur Gesundheit -1.149.047,62 -2.711.200 -2.415.200
 
-- **2026** – Hilfe zur Überwindung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Amt)_
+- **2026** – Hilfe zur Überwindung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Vorbericht)_
 
   > Hilfe zur Überwindung
   > besonderer sozialer -294.589,36 -250.400 -319.800
 
-- **2026** – Schwierigkeiten _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Amt)_
+- **2026** – Schwierigkeiten _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Vorbericht)_
 
   > Schwierigkeiten
   > Grundsicherung im Alter und
@@ -1673,7 +2095,7 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Angelegenheiten -
   > 163.244,21 135.500 138.500
 
-- **2026** – Schuldnerberatung & _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Amt)_
+- **2026** – Schuldnerberatung & _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Vorbericht)_
 
   > Schuldnerberatung &
   > Versicherungsangelegenheiten
@@ -1684,7 +2106,35 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Leistungen für Bildung und Teilhabe -34.634,73 -113.400 -58.600
   > Wohngeld -289,49 -600 -600
 
-- **2026** – Schuldnerberatung & _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 54, Amt)_
+- **2026** – Tabelle zu: Teilbudget 06 - Soziales _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 53, Vorbericht)_
+
+
+| EUR Ergebnis 2024 Plan 2025 Plan 2026 |  |  |  |
+|---|---|---|---|
+| Teilabschluss | -2.999.095,39 | -5.160.500 | -5.347.500 |
+| SGB XII |  |  |  |
+| Hilfe zum Lebensunterhalt | -1.702.941,77 | -2.164.600 | -2.538.000 |
+| Hilfe zur Pflege | 427,21 | -700 | -600 |
+| Hilfe zur Gesundheit | -1.149.047,62 | -2.711.200 | -2.415.200 |
+| Hilfe zur Überwindung |  |  |  |
+| besonderer sozialer | -294.589,36 | -250.400 | -319.800 |
+| Schwierigkeiten |  |  |  |
+| Grundsicherung im Alter und |  |  |  |
+|  | -2.353,06 | -2.500 | -4.000 |
+| bei Erwerbminderung |  |  |  |
+| sonstige soziale |  |  |  |
+| Angelegenheiten - |  |  |  |
+|  | 163.244,21 | 135.500 | 138.500 |
+| Schuldnerberatung & |  |  |  |
+| Versicherungsangelegenheiten |  |  |  |
+| Eingliederungshilfe nach SGB IX | 70.887,35 | 71.900 | 74.900 |
+| Förderung von Trägern der Wohlfahrtspflege | -142.545,63 | -212.000 | -218.000 |
+| Betreuungsleistungen | 93.193,79 | 87.600 | -6.000 |
+| Hilfen für politische Häftlinge | -446,29 | -100 | -100 |
+| Leistungen für Bildung und Teilhabe | -34.634,73 | -113.400 | -58.600 |
+| Wohngeld | -289,49 | -600 | -600 |
+
+- **2026** – Schuldnerberatung & _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 54, Vorbericht)_
 
   > Zuschüsse und Projektförderung:
   > - 35,0 TEUR Zuschuss an Wohlfahrtsverbände - Behindertenfahrdienst
@@ -1708,7 +2158,7 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > auf personengruppenspezifische Partizipationsmöglichkeiten ausgerichtet sind (SGB II und
   > SGB XII).
 
-- **2026** – SGB XII _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 54, Amt)_
+- **2026** – SGB XII _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 54, Vorbericht)_
 
   >  SGB XII
   > 31111- Hilfe zum Lebensunterhalt (3. Kap. SGB XII)
@@ -1726,7 +2176,7 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Basierend auf dem Rechnungsergebnis 2024 erhöhen sich die Transferaufwendungen gemäß § 67
   > SGB XII vom Plan 2025 zum Plan 2026 um 50,0 TEUR bei stagnierenden Fallzahlen.
 
-- **2026** – SGB XII _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 55, Amt)_
+- **2026** – SGB XII _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 55, Vorbericht)_
 
   > Die Transferaufwendungen nach § 74 SGB XII erhöhen sich für das HHJ 2026 um 20,0 TEUR
   > gegenüber dem Ansatz 2025. Grundlage hierfür sind gestiegene Kosten sowie steigende Fall-
@@ -1745,7 +2195,7 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Durchschnittl.
   > 4.000,00
 
-- **2026** – Aufwendungen je _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 55, Amt)_
+- **2026** – Aufwendungen je _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 55, Vorbericht)_
 
   > Aufwendungen je
   > Fall § 67 SGB XII
@@ -1774,7 +2224,36 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Jährl. Soziale Leistungen im Alter 3.528.183,99 4.486.290,72 3.660.100 4.759.100
   > Durchschnittl. soz. Leistungen je BG im Alter pro Monat 468,18 495,18 435,73 466,58
 
-- **2026** – Aufwendungen je _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Amt)_
+- **2026** – Tabelle zu: SGB XII _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 55, Vorbericht)_
+
+
+| Grund- und Kennzahlen Ergebnis 2023 Ergebnis 2024 Plan 2025 Plan 2026 |  |  |  |  |
+|---|---|---|---|---|
+| § 67 SGB XII - Fälle | 53 | 54 | 56 | 56 |
+| § 67 SGB XII - soziale Leistungen | 216.793,19 | 232.992,46 | 200.000,00 | 250.000,00 |
+| Durchschnittl. Aufwendungen je Fall § 67 SGB XII | 4.090,44 | 4.314,68 | 3.571,43 | 4.464,29 |
+| Bestattungskosten - bewilligte Fälle | 13 | 28 | 20 | 25 |
+| Bestattungskosten - soziale Leistungen | 34.338,69 | 61.931,55 | 50.000,00 | 70.000,00 |
+| Durchschnittl. Aufwendungen je Bestattungsfall | 2.641,44 | 2.211,84 | 2.500,00 | 2.800,00 |
+| Blindenhilfe - Fälle | 38 | 38 | 40 | 40 |
+
+- **2026** – Tabelle zu: Aufwendungen je _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 55, Vorbericht)_
+
+
+| Grund- und Kennzahlen Erg. 2023 Erg. 2024 Plan 2025 Plan 2026 |  |  |  |  |
+|---|---|---|---|---|
+| Anzahl BG bei Erwerbsminderung | 923 | 933 | 950 | 1.000 |
+| Jährl. Soziale Leistungen bei Erwerbsminderung | 6.658.586,03 | 7.560.622,80 | 8.423.800 | 10.479.200 |
+| Durchschnittl. soz. Leistungen je BG bei EM pro Monat | 601,17 | 675,30 | 738,93 | 873,27 |
+| Anzahl BG im Alter | 628 | 755 | 700 | 850 |
+| Jährl. Soziale Leistungen im Alter | 3.528.183,99 | 4.486.290,72 | 3.660.100 | 4.759.100 |
+| Durchschnittl. soz. Leistungen je BG im Alter pro Monat | 468,18 | 495,18 | 435,73 | 466,58 |
+
+- **2026** – Abbildung soziale Leistungen je Fall (Liniendiagramm) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 55, Vorbericht)_
+
+  > Liniendiagramm Erg. 2023 bis Plan 2026, Reihen: Durchschnittl. Aufwendungen je Fall § 67 SGB XII; Durchschnittl. Aufwendungen je Bestattungsfall. Werte: Tabelle Grund- und Kennzahlen S. 55.
+
+- **2026** – Aufwendungen je _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Vorbericht)_
 
   > jährliche soziale Leistungen
   > 18.000.000,00
@@ -1786,7 +2265,7 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > 8.000.000,00
   > 6.000.000,00
 
-- **2026** – Jährl. Soziale Leistungen im _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Amt)_
+- **2026** – Jährl. Soziale Leistungen im _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Vorbericht)_
 
   > Jährl. Soziale Leistungen im
   > 4.000.000,00 Alter
@@ -1797,7 +2276,7 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > 1000,00
   > 800,00 Durchschnittl. soz.
 
-- **2026** – Leistungen je BG bei _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Amt)_
+- **2026** – Leistungen je BG bei _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Vorbericht)_
 
   > Leistungen je BG bei
   > 600,00 EM pro Monat
@@ -1808,7 +2287,7 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > 0,00
   > Erg. 2023 Erg. 2024 Plan 2025 Plan 2026
 
-- **2026** – Leistungen für Bildung und Teilhabe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Amt)_
+- **2026** – Leistungen für Bildung und Teilhabe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Vorbericht)_
 
   >  Leistungen für Bildung und Teilhabe
   > -TEUR-
@@ -1832,7 +2311,25 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > festgelegt. Somit steigt der Betrag von 2.316,7 TEUR (Plan 2025) um 247,7 TEUR auf 2.564,4
   > TEUR (Plan 2026).
 
-- **2026** – Leistungen für Bildung und Teilhabe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Amt)_
+- **2026** – Tabelle zu: Leistungen für Bildung und Teilhabe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Vorbericht)_
+
+
+| Produkt/Bezeichnung Ergebnis 2023 Ergebnis 2024 Plan 2025 Plan 2026 |  |  |  |  |
+|---|---|---|---|---|
+| 31111 - Hilfe zum Lebensunterhalt | 18,1 | 13,6 | 19,5 | 18,9 |
+| 31161 - Grundsicherung im Alter & bei |  |  |  |  |
+| Erwerbsminderung | 0,2 | 0,1 | 1,3 | 0,4 |
+| 313 - Hilfen für Asylbewerber | 48,1 | 57,0 | 122,8 | 102,5 |
+| 31261 - Leistungen für Bildung und |  |  |  |  |
+| Teilhabe nach § 28 SGB II | 1.532,4 | 1.594,3 | 1.750,0 | 1.820,0 |
+| 34511 - Bildung und Teilhabe | 649,9 | 745,7 | 900,0 | 918,5 |
+| Summe Aufwendungen | 2.248,7 | 2.410,7 | 2.793,6 | 2.860,3 |
+
+- **2026** – Abbildungen jährliche soziale Leistungen und soziale Leistungen je Bedarfsgemeinschaft (Säulen- und Liniendiagramm) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 56, Vorbericht)_
+
+  > Gestapeltes Säulendiagramm Erg. 2023 bis Plan 2026: jährl. soziale Leistungen bei Erwerbsminderung und im Alter (Achse 0–18.000.000 EUR). Liniendiagramm: Durchschnittl. soz. Leistungen je BG bei EM pro Monat und im Alter pro Monat (Achse 0–1.000). Werte: Tabellen Grund- und Kennzahlen S. 55 (Grundsicherung im Alter und bei Erwerbsminderung).
+
+- **2026** – Leistungen für Bildung und Teilhabe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Vorbericht)_
 
   > -TEUR-
   > Produkt/Bezeichnung Ergebnis 2023 Ergebnis 2024 Plan 2025 Plan 2026
@@ -1840,40 +2337,41 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Teilhabe nach § 28 SGB II 1.532,4 1.594,3 1.750,0 1.820,0
   > 34511 - Bildung und Teilhabe 649,9 745,7 900,0 918,5
 
+- **2026** – Tabelle zu: Leistungen für Bildung und Teilhabe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Vorbericht)_
+
+
+| Produkt/Bezeichnung Ergebnis 2023 Ergebnis 2024 Plan 2025 Plan 2026 |  |  |  |  |
+|---|---|---|---|---|
+| 31261 - Leistungen für Bildung und |  |  |  |  |
+| Teilhabe nach § 28 SGB II | 1.532,4 | 1.594,3 | 1.750,0 | 1.820,0 |
+| 34511 - Bildung und Teilhabe | 649,9 | 745,7 | 900,0 | 918,5 |
+| Summe Aufwendungen Bildung und |  |  |  |  |
+| Teilhabe | 2.182,3 | 2.340,0 | 2.650,0 | 2.738,5 |
+| Bundesbeteiligung Bildung und Teilhabe | 2.169,0 | 2.171,2 | 2.316,7 | 2.564,4 |
+| Erstattung BuT außerhalb Bundesbeteiligung | 0,0 | 15,3 | 0,0 | 0,0 |
+| Summe Erträge Bildung und Teilhabe | 2.169,0 | 2.186,5 | 2.316,7 | 2.564,4 |
+| Belastung LK | 13,3 | 153,5 | 333,3 | 174,1 |
+
+- **2026** – Abbildung Bildung und Teilhabe: Aufwendungen, Bundesbeteiligung, Belastung LK (Liniendiagramm) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Vorbericht)_
+
+  > Liniendiagramm Ergebnis 2023 bis Plan 2026 (TEUR), Reihen: Summe Aufwendungen Bildung und Teilhabe, Bundesbeteiligung Bildung und Teilhabe, Belastung LK. Werte: Tabelle Produkt/Bezeichnung S. 57 (Summe Aufwendungen 2.149,0 / 2.186,9 / 2.316,7 / 2.564,4; Belastung LK 13,3 / 153,9 / 333,3 / 174,1).
+
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 58, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 06-1 - Sozialamt
-  > Erträge 14.484.703,12 16.414.700 15.437.500
-  > Aufwendungen 18.117.073,95 21.795.500 20.125.600
-  > Budget - Zuschuss/Überschuss -3.632.370,83 -5.380.800 -4.688.100
   > Der Zuschuss im Budget 06-1 verringert sich zum Vorjahr um 692,7 TEUR.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > Teilbudget 06 - Soziales _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 58, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 06-1 - Sozialamt |  |  |  |
+| Erträge | 14.484.703,12 | 16.414.700 | 15.437.500 |
+| Aufwendungen | 18.117.073,95 | 21.795.500 | 20.125.600 |
+| Budget - Zuschuss/Überschuss | -3.632.370,83 | -5.380.800 | -4.688.100 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 59, Vorbericht)_
 
-  > EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > Teilabschluss -3.632.370,83 -5.380.800 -4.688.100
-  > SGB XII
-  > Hilfe zum Lebensunterhalt -1.990.832,25 -2.538.000 -2.537.800
-  > Hilfe zur Pflege 395,19 -600 -600
-  > Hilfe zur Gesundheit -1.391.410,60 -2.415.200 -1.816.700
-  > Hilfe zur Überwindung
-  > besonderer sozialer -259.745,65 -319.800 -324.700
-  > Schwierigkeiten
-  > Grundsicherung im Alter und
-  > 9.451,78 -4.000 -4.000
-  > bei Erwerbminderung
-  > sonstige soziale
-  > Angelegenheiten -
-  > 206.126,51 138.500 206.900
-  > Schuldnerberatung &
-  > Versicherungsangelegenheiten
-  > Eingliederungshilfe nach SGB IX 72.270,21 74.900 71.300
-  > Förderung von Trägern der Wohlfahrtspflege -206.481,81 -225.500 -225.000
-  > Betreuungsleistungen -31.923,94 -6.000 48.200
-  > Hilfen für politische Häftlinge -6,15 -100 -100
-  > Leistungen für Bildung und Teilhabe -39.678,54 -84.400 -104.900
-  > Wohngeld -535,58 -600 -700
   > Zuschüsse und Projektförderung:
   > - 35,0 TEUR Zuschuss an Wohlfahrtsverbände - Behindertenfahrdienst
   > Auf der Grundlage der Richtlinie für den Fahrdienst für Menschen mit Behinderung soll
@@ -1895,6 +2393,26 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Gefördert werden Maßnahmen, die im Kontext sozialgesellschaftlicher Aufgaben-
   > stellungen auf personengruppenspezifische Partizipationsmöglichkeiten ausgerichtet
   > sind (SGB II und SGB XII).
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 59, Vorbericht)_
+
+
+| EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| Teilabschluss | -3.632.370,83 | -5.380.800 | -4.688.100 |
+| SGB XII |  |  |  |
+| Hilfe zum Lebensunterhalt | -1.990.832,25 | -2.538.000 | -2.537.800 |
+| Hilfe zur Pflege | 395,19 | -600 | -600 |
+| Hilfe zur Gesundheit | -1.391.410,60 | -2.415.200 | -1.816.700 |
+| Hilfe zur Überwindung besonderer sozialer Schwierigkeiten | -259.745,65 | -319.800 | -324.700 |
+| Grundsicherung im Alter und bei Erwerbminderung | 9.451,78 | -4.000 | -4.000 |
+| sonstige soziale Angelegenheiten - Schuldnerberatung & Versicherungsangelegenheiten | 206.126,51 | 138.500 | 206.900 |
+| Eingliederungshilfe nach SGB IX | 72.270,21 | 74.900 | 71.300 |
+| Förderung von Trägern der Wohlfahrtspflege | -206.481,81 | -225.500 | -225.000 |
+| Betreuungsleistungen | -31.923,94 | -6.000 | 48.200 |
+| Hilfen für politische Häftlinge | -6,15 | -100 | -100 |
+| Leistungen für Bildung und Teilhabe | -39.678,54 | -84.400 | -104.900 |
+| Wohngeld | -535,58 | -600 | -700 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > SGB XII _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 60, Vorbericht)_
 
@@ -1923,14 +2441,19 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > TEUR gegenüber dem Ansatz 2026 bei leicht rückläufigen Fallzahlen. Die Leistungen sind nur
   > eingeschränkt planbar, da sowohl Fallzahlen als auch Kosten je Einzelfall schwanken können.
   > -EUR-
-  > Grund- und Kennzahlen Erg. 2024 Erg. 2025 Plan 2026 Plan 2027
-  > § 67 SGB XII - Fälle 54 55 56 56
-  > § 67 SGB XII - soziale Leistungen 232.992,46 227.493,58 250.000,00 275.000,00
-  > Durchschnittl. Aufwendungen je Fall § 67 SGB XII 4.314,68 4.136,25 4.464,29 4.910,71
-  > Bestattungskosten - bewilligte Fälle 28 13 25 20
-  > Bestattungskosten - soziale Leistungen 61.931,55 34.002,67 70.000,00 50.000,00
-  > Durchschnittl. Aufwendungen je Bestattungsfall 2.211,84 2.615,59 2.800,00 2.500,00
-  > Blindenhilfe - Fälle 38 40 40 40
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > SGB XII _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 60, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Erg. 2024 | Erg. 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|
+| § 67 SGB XII - Fälle | 54 | 55 | 56 | 56 |
+| § 67 SGB XII - soziale Leistungen | 232.992,46 | 227.493,58 | 250.000,00 | 275.000,00 |
+| Durchschnittl. Aufwendungen je Fall § 67 SGB XII | 4.314,68 | 4.136,25 | 4.464,29 | 4.910,71 |
+| Bestattungskosten - bewilligte Fälle | 28 | 13 | 25 | 20 |
+| Bestattungskosten - soziale Leistungen | 61.931,55 | 34.002,67 | 70.000,00 | 50.000,00 |
+| Durchschnittl. Aufwendungen je Bestattungsfall | 2.211,84 | 2.615,59 | 2.800,00 | 2.500,00 |
+| Blindenhilfe - Fälle | 38 | 40 | 40 | 40 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > SGB XII _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 61, Vorbericht)_
 
@@ -1955,13 +2478,9 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > Transferaufwendungen von insgesamt 15.238,7 TEUR (Plan 2026) um 1.174,1 TEUR auf
   > 14.064,6 TEUR (Plan 2027).
   > -EUR-
-  > Grund- und Kennzahlen Erg. 2024 Erg. 2025 Plan 2026 Plan 2027
-  > Anzahl BG bei Erwerbsminderung 933 987 1.000 1.000
-  > jährl. Soziale Leistungen bei Erwerbsminderung 7.560.622,80 8.076.027,74 10.479.200 8.725.000
-  > Durchschnittl. soz. Leistungen je BG bei EM pro Monat 675,30 681,87 873,27 727,08
-  > Anzahl BG im Alter 755 827 850 880
-  > jährl. Soziale Leistungen im Alter 4.486.290,72 5.088.654,92 4.759.100 5.338.400
-  > Durchschnittl. soz. Leistungen je BG im Alter pro Monat 495,18 512,76 466,58 505,53
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > SGB XII _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 61, Vorbericht)_
+
   > jährliche soziale Leistungen
   > Transferaufwendungen
   > 18.000.000,00
@@ -1976,6 +2495,26 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > 2.000.000,00
   > 0,00
   > Erg. 2024 Erg. 2025 Plan 2026 Plan 2027
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > SGB XII _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 61, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Erg. 2024 | Erg. 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|
+| Anzahl BG bei Erwerbsminderung | 933 | 987 | 1.000 | 1.000 |
+| jährl. Soziale Leistungen bei Erwerbsminderung | 7.560.622,80 | 8.076.027,74 | 10.479.200 | 8.725.000 |
+| Durchschnittl. soz. Leistungen je BG bei EM pro Monat | 675,30 | 681,87 | 873,27 | 727,08 |
+| Anzahl BG im Alter | 755 | 827 | 850 | 880 |
+| jährl. Soziale Leistungen im Alter | 4.486.290,72 | 5.088.654,92 | 4.759.100 | 5.338.400 |
+| Durchschnittl. soz. Leistungen je BG im Alter pro Monat | 495,18 | 512,76 | 466,58 | 505,53 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > SGB XII > soziale Leistungen je Fall [aus Grafik abgelesen] _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 61, Vorbericht)_
+
+  > Titel: soziale Leistungen je Fall (Liniendiagramm)
+  > Achse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,00 bis 6.000,00 (EUR)
+  > Legende: Durchschnittl. Aufwendungen je Fall § 67 SGB XII; Durchschnittl. Aufwendungen je Bestattungsfall
+  > Abgelesen (gerundet): je Fall § 67 SGB XII ca. 4.300 / 4.150 / 4.450 / 4.900; je Bestattungsfall ca. 2.250 / 2.600 / 2.800 / 2.500.
+  > Gedruckte Werte § 67 SGB XII: Tabelle S. 60 (4.314,68 / 4.136,25 / 4.464,29 / 4.910,71).
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > SGB XII _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 62, Vorbericht)_
 
@@ -1996,18 +2535,9 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > Leistungen für Bildung und Teilhabe _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 62, Vorbericht)_
 
   > -TEUR-
-  > Produkt/Bezeichnung Erg. 2024 Erg. 2025 Plan 2026 Plan 2027
-  > 31111 - Hilfe zum Lebensunterhalt 13,6 24,7 18,9 26,1
-  > 31161 - Grundsicherung im Alter & bei
-  > 0,1 0,7 0,4 1,2
-  > Erwerbsminderung
-  > 313 - Hilfen für Asylbewerber 57,0 79,7 102,5 100,3
-  > 31261 - Leistungen für Bildung und
-  > 1.594,3 1.672,7 1.820,0 2.000,0
-  > Teilhabe nach § 28 SGB II
-  > 34511 - Bildung und Teilhabe 745,7 811,0 918,5 918,0
-  > 36311 - Jugendsozialarbeit 0,0 0,0 0,0 0,0
-  > Summe Aufwendungen 2.410,7 2.588,8 2.860,3 3.045,6
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > Leistungen für Bildung und Teilhabe _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 62, Vorbericht)_
+
   > Die Aufwendungen für Leistungen für Bildung und Teilhabe erhöhen sich zum Vorjahr um
   > 185,3 TEUR.
   > In den Produkten Grundsicherung im Alter und bei Erwerbsminderung sowie Hilfen für Asyl-
@@ -2019,18 +2549,32 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > festgelegt. Somit steigt der Betrag von 2.487,5 TEUR (NT 2026) um 97,9 TEUR auf 2.585,4
   > TEUR (Plan 2027).
   > -TEUR-
-  > Produkt/Bezeichnung Erg. 2024 Erg. 2025 Plan 2026 Plan 2027
-  > 31261 - Leistungen für Bildung und
-  > 1.594,3 1.672,7 1.820,0 2.000,0
-  > Teilhabe nach § 28 SGB II
-  > 34511 - Bildung und Teilhabe 745,7 811,0 918,5 918,0
-  > Summe Aufwendungen Bildung und
-  > 2.340,0 2.483,7 2.738,5 2.918,0
-  > Teilhabe
-  > Bundesbeteiligung Bildung und Teilhabe 2.171,2 2.305,8 2.487,5 2.585,4
-  > Erstattung BuT außerhalb Bundesbeteiligung 15,3 20,8 0,0 0,0
-  > Summe Erträge Bildung und Teilhabe 2.186,5 2.326,6 2.487,5 2.585,4
-  > Belastung LK 153,5 157,1 251,0 332,6
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > Leistungen für Bildung und Teilhabe _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 62, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Erg. 2024 | Erg. 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|
+| 31111 - Hilfe zum Lebensunterhalt | 13,6 | 24,7 | 18,9 | 26,1 |
+| 31161 - Grundsicherung im Alter & bei<br>Erwerbsminderung | 0,1 | 0,7 | 0,4 | 1,2 |
+| 313 - Hilfen für Asylbewerber | 57,0 | 79,7 | 102,5 | 100,3 |
+| 31261 - Leistungen für Bildung und<br>Teilhabe nach § 28 SGB II | 1.594,3 | 1.672,7 | 1.820,0 | 2.000,0 |
+| 34511 - Bildung und Teilhabe | 745,7 | 811,0 | 918,5 | 918,0 |
+| 36311 - Jugendsozialarbeit | 0,0 | 0,0 | 0,0 | 0,0 |
+| Summe Aufwendungen | 2.410,7 | 2.588,8 | 2.860,3 | 3.045,6 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > Leistungen für Bildung und Teilhabe _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 62, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Erg. 2024 | Erg. 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|
+| 31261 - Leistungen für Bildung und<br>Teilhabe nach § 28 SGB II | 1.594,3 | 1.672,7 | 1.820,0 | 2.000,0 |
+| 34511 - Bildung und Teilhabe | 745,7 | 811,0 | 918,5 | 918,0 |
+| Summe Aufwendungen Bildung und<br>Teilhabe | 2.340,0 | 2.483,7 | 2.738,5 | 2.918,0 |
+| Bundesbeteiligung Bildung und Teilhabe | 2.171,2 | 2.305,8 | 2.487,5 | 2.585,4 |
+| Erstattung BuT außerhalb Bundesbeteiligung | 15,3 | 20,8 | 0,0 | 0,0 |
+| Summe Erträge Bildung und Teilhabe | 2.186,5 | 2.326,6 | 2.487,5 | 2.585,4 |
+| Belastung LK | 153,5 | 157,1 | 251,0 | 332,6 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > Leistungen für Bildung und Teilhabe _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
 
@@ -2047,9 +2591,15 @@ Texte je Jahr: 2020: 89 · 2021: 89 · 2022: 4 · 2023: 100 · 2024: 8 · 2025: 
   > 0,0
   > Erg. 2024 Erg. 2025 Plan 2026 Plan 2027
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > Leistungen für Bildung und Teilhabe (Liniendiagramm) _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
+
+  > Liniendiagramm ohne Titel. Achse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,0 bis 3.000,0 (TEUR)
+  > Legende: Summe Aufwendungen Bildung und Teilhabe; Summe Erträge Bildung und Teilhabe; Belastung LK
+  > Werte: im Diagramm nicht gedruckt; dieselben Werte stehen in der zweiten Tabelle S. 62 (Aufwendungen 2.340,0 / 2.483,7 / 2.738,5 / 2.918,0; Erträge 2.186,5 / 2.326,6 / 2.487,5 / 2.585,4; Belastung LK 153,5 / 157,1 / 251,0 / 332,6).
+
 ### Produkt 31111 Hilfe zum Lebensunterhalt (3. Kap. SGB XII)
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 9 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -2059,7 +2609,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > Die Leistungen umfassen insbesondere die Regelsätze, Kosten der Unterkunft und Heizung, Mehrbedarfe, Kranken-und
   > Pflegeversicherung, einmalige Bedarfe sowie Bedarf für Bildung und Teilhabe.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
 
   > Die Hilfen nach Kapitel III SGB XII werden zur Sicherung des notwendigen Lebensunterhaltes außerhalb von Einrichtungen
   > gewährt.
@@ -2079,13 +2629,13 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > geringem Einkommen und Vermögen.
   > Kinder, die Leistungen nach dem 3. Kapital SGB XII erhalten, haben einen Anspruch auf das Bildungs- und Teilhabepaket.
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
 
   > Die Hilfen nach Kapitel III SGB XII werden zur Sicherung des notwendigen Lebensunterhaltes außerhalb von Einrichtungen gewährt.
   > Die Leistungen umfassen insbesondere die Regelsätze, Kosten der Unterkunft und Heizung, Mehrbedarfe, Kranken- und
   > Pflegeversicherung, einmalige Bedarfe sowie Bedarf für Bildung und Teilhabe.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
 
   > Personen, die vorübergehend nicht erwerbsfähig sind (d.h. weniger als 3 Stunden täglich), Altersrentner vor Eintritt in die
   > Regelaltersrente und Kinder bis 15 Jahre (die nicht im Haushalt der Eltern leben und kein Pflegegeld vom Jugendamt erhalten) mit
@@ -2117,7 +2667,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > SGB I, X und XII
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
 
   > SGB I, X und XII
 
@@ -2125,7 +2675,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > SGB I, X und XII
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
 
   > SGB I, X und XII
 
@@ -2143,7 +2693,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2151,7 +2701,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2177,7 +2727,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > Anzahl 337 300 300 300 300 300
   > (BG) a.v.E.
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
 
   > Das menschenwürdige Existenzminimum der Leistungsberechtigten einschließlich der Haushaltsangehörigen soll abgesichert
   > werden. Der besondere Bedarf von Kindern und Jugendlichen sowie von Schülern und Schülerinnen wird im Bereich der
@@ -2189,7 +2739,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > werden. Der besondere Bedarf von Kindern und Jugendlichen sowie von Schülern und Schülerinnen wird im Bereich der
   > gesellschaftlichen Teilhabe und Bildung sichergestellt.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
 
   > Das menschenwürdige Existenzminimum der Leistungsberechtigten einschließlich der Haushaltsangehörigen soll abgesichert
   > werden. Der besondere Bedarf von Kindern und Jugendlichen sowie von Schülern und Schülerinnen wird im Bereich der
@@ -2209,20 +2759,12 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bedarfsgemeinschaften
   > (BG) a.v.E. Anzahl 280 300 300 300 300 300
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 526, Produkt)_
-
-  > Grundzahlen                        Einheit                Plan 2022    Plan 2023    Plan 2024     Plan 2025    Plan 2026
-  >                                                2021
-  > Bedarfsgemeinschaften
-  >                                    Anzahl           225          230          320           300          280           250
-  > (BG) a.v.E.
 
 #### Personal
 
@@ -2230,7 +2772,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > Amtsleiter Herr Bageritz 3,490 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
 
   > Amtsleiter Herr Bageritz 4,720 VbE
 
@@ -2238,11 +2780,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > 5,294 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
 
   > 6,264 VbE
 
@@ -2253,6 +2795,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 548, Produkt)_
 
   > 6,884 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 548, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 6,884 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 544, Produkt)_
 
@@ -2270,15 +2817,52 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > Ursächlich dafür sind eine geringere Anzahl zu erwartender Anträge auf einmalige
   > Beihilfen und auszureichender Darlehen.
 
-- **2024** – 31111- Hilfe zum Lebensunterhalt (3. Kap. SGB XII) _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Produkt)_
+- **2024** – 31111- Hilfe zum Lebensunterhalt (3. Kap. SGB XII) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Vorbericht)_
 
   > Obwohl die Fallzahlen vom Plan 2023 (320 BGs) zum Plan 2024 (350 BGs) leicht steigen, verringern sich die Transferaufwendungen geringfügig um 152,9 TEUR.
 
-- **2025** – 31111- Hilfe zum Lebensunterhalt (3. Kap. SGB XII) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 51, Vorbericht)_
+- **2025** – 31111- Hilfe zum Lebensunterhalt (3. Kap. SGB XII) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 51, Vorbericht)_
 
   > 31111- Hilfe zum Lebensunterhalt (3. Kap. SGB XII)
   > Gleichzeitig zu den leicht sinkenden Fallzahlen vom Plan 2024 (350 BG‘s) zum Plan 2025 (330
   > BG‘s) verringern sich die Transferaufwendungen geringfügig um 38,5 TEUR auf 2.166,0 TEUR.
+
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften (BG) a.v.E. | Anzahl | 280 | 300 | 300 | 300 | 300 | 300 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 526, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften (BG) a.v.E. | Anzahl | 225 | 230 | 320 | 300 | 280 | 250 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 548, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften (BG) a.v.E. | Anzahl | 318 | 350 | 330 | 330 | 330 | 330 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 548, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften (BG) a.v.E. | Anzahl | 332 | 330 | 350 | 350 | 350 | 350 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 544, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften (BG) a.v.E. | Anzahl | 371 | 350 | 390 | 395 | 400 | 400 |
 
 #### Sonstiges
 
@@ -2289,7 +2873,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > geringem Einkommen und Vermögen.
   > Kinder, die Leistungen nach dem 3. Kapital SGB XII erhalten, haben einen Anspruch auf das Bildungs-und Teilhabepaket.
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 422, Produkt)_
 
   > Personen, die vorübergehend nicht erwerbsfähig sind (d.h. weniger als 3 Stunden täglich), Altersrentner vor Eintritt in die
   > Regelaltersrente und Kinder bis 15 Jahre (die nicht im Haushalt der Eltern leben und kein Pflegegeld vom Jugendamt erhalten) mit
@@ -2309,7 +2893,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
 ### Produkt 31121 Hilfe zur Pflege (7. Kap. SGB XII)
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -2317,7 +2901,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Dieses Produkt enthält die Hilfe zur Pflege nach dem 7. Kapitel des SGB XII. Dies ist eine Aufgabe des überörtlichen Trägers.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
 
   > Dieses Produkt enthält die Hilfe zur Pflege nach dem 7. Kapitel des SGB XII. Dies ist eine Aufgabe des überörtlichen Trägers.
 
@@ -2329,11 +2913,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Pflegebedürftige Menschen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
 
   > Dieses Produkt enthält die Hilfe zur Pflege nach dem 7. Kapitel des SGB XII. Dies ist eine Aufgabe des überörtlichen Trägers.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
 
   > Pflegebedürftige Menschen
 
@@ -2355,7 +2939,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > SGB I, X und XII
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
 
   > SGB I, X und XII
 
@@ -2363,7 +2947,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > SGB I, X und XII
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
 
   > SGB I, X und XII
 
@@ -2381,7 +2965,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -2389,7 +2973,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -2407,7 +2991,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Kostensenkung im Bereich der stationären Pflege durch Ausschöpfung der ambulanten und teilstationären Leistungsangebote.
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
 
   > Kostensenkung im Bereich der stationären Pflege durch Ausschöpfung der ambulanten und teilstationären Leistungsangebote.
 
@@ -2415,7 +2999,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Kostensenkung im Bereich der stationären Pflege durch Ausschöpfung der ambulanten und teilstationären Leistungsangebote.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
 
   > Kostensenkung im Bereich der stationären Pflege durch Ausschöpfung der ambulanten und teilstationären Leistungsangebote.
 
@@ -2429,17 +3013,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Anzahl der Personen Anzahl 600 700 750 750 750 750
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 530, Produkt)_
-
-  > Grundzahlen               Einheit                 Plan 2022    Plan 2023     Plan 2024    Plan 2025     Plan 2026
-  >                                       2021
-  > Anzahl der Personen       Anzahl            692          750           750          750           750           750
 
 #### Personal
 
@@ -2447,7 +3025,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Amtsleiter Herr Bageritz 7,040 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
 
   > Amtsleiter Herr Bageritz 7,160 VbE
 
@@ -2455,11 +3033,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 7,160 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
 
   > 10,060 VbE
 
@@ -2470,6 +3048,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 551, Produkt)_
 
   > 8,060 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 551, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 8,060 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 547, Produkt)_
 
@@ -2489,7 +3072,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > 2018
   > Anzahl der Personen Anzahl 595 650 700 700 750 750
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
 
   > Die Finanzierung dieser Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit nur die Verwaltungskosten.
 
@@ -2497,7 +3080,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Die Finanzierung dieser Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit nur die Verwaltungskosten.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
 
   > Die Finanzierung dieser Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit nur die Verwaltungskosten.
 
@@ -2509,13 +3092,50 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Die Finanzierung dieser Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit nur die Verwaltungskosten.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Personen | Anzahl | 600 | 700 | 750 | 750 | 750 | 750 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 530, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Personen | Anzahl | 692 | 750 | 750 | 750 | 750 | 750 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 552, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Personen | Anzahl | 851 | 850 | 930 | 930 | 930 | 930 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 551, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Fälle | Anzahl | 980 | 930 | 1030 | 1030 | 1030 | 1030 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 547, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Fälle | Anzahl | 1.010 | 1.030 | 1.050 | 1.050 | 1.060 | 1.060 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 513, Produkt)_
 
   > Pflegebedürftige Menschen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 426, Produkt)_
 
   > Pflegebedürftige Menschen
 
@@ -2538,13 +3158,13 @@ Texte je Jahr: 2020: 1 · 2021: 1 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > Produkt 31411)
   > ab 01.01.2020 im Produkt 31411 "Eingliederungshilfe nach SGB IX" enthalten
 
-- **2021** – Fortsetzung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 429, Produkt)_
+- **2021** – Fortsetzung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 429, Produkt)_
 
   > ab 01.01.2020 im Produkt 31411 "Eingliederungshilfe nach SGB IX" enthalten
 
 ### Produkt 31141 Hilfe zur Gesundheit (5. Kap. SGB XII)
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 9 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -2559,7 +3179,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > Für nicht krankenversicherte Personen werden bei Bedürftigkeit die Kosten für notwendige Behandlungen übernommen.
   > Für nach § 264 SGB V erbrachte Leistungen werden die Kosten erstattet.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
 
   > Die Hilfen zur Gesundheit (V. Kapitel SGB XII) umfassen folgende Hilfen:
   > - Vorbeugende Gesundheitshilfe
@@ -2585,7 +3205,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > Nicht krankenversicherte Leistungsberechtigte nach SGB XII
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
 
   > Die Hilfen zur Gesundheit (V. Kapitel SGB XII) umfassen folgende Hilfen:
   > - Vorbeugende Gesundheitshilfe
@@ -2596,7 +3216,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > Für nicht krankenversicherte Personen werden bei Bedürftigkeit die Kosten für notwendige Behandlungen übernommen.
   > Für nach § 264 SGB V erbrachte Leistungen werden die Kosten erstattet.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
 
   > Nicht krankenversicherte Leistungsberechtigte nach SGB XII
 
@@ -2632,7 +3252,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > SGB I, V, X und XII
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
 
   > SGB I, V, X und XII
 
@@ -2640,7 +3260,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > SGB I, V, X und XII
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
 
   > SGB I, V, X und XII
 
@@ -2658,7 +3278,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2666,7 +3286,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2690,7 +3310,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > 2018
   > Fälle Anzahl 30 35 30 30 30 30
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
 
   > Ausschöpfung aller Möglichkeiten für einen Abschluss einer Krankenversicherung.
   > Sicherung der zeitnahen Anmeldung von Erstattungsansprüchen innerhalb von 4 Wochen ab Kenntnisnahme.
@@ -2700,7 +3320,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > Ausschöpfung aller Möglichkeiten für einen Abschluss einer Krankenversicherung.
   > Sicherung der zeitnahen Anmeldung von Erstattungsansprüchen innerhalb von 4 Wochen ab Kenntnisnahme.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
 
   > Ausschöpfung aller Möglichkeiten für einen Abschluss einer Krankenversicherung.
   > Sicherung der zeitnahen Anmeldung von Erstattungsansprüchen innerhalb von 4 Wochen ab Kenntnisnahme.
@@ -2717,18 +3337,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Fälle Anzahl 30 30 30 30 30 30
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 533, Produkt)_
-
-  > Grundzahlen               Einheit
-  >                                       2021
-  >                                                 Plan 2022    Plan 2023   Plan 2024    Plan 2025    Plan 2026
-  > Fälle                     Anzahl           25           30         130          120          110          100
 
 #### Personal
 
@@ -2736,7 +3349,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > Amtsleiter Herr Bageritz 0,625 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
 
   > Amtsleiter Herr Bageritz 0,676 VbE
 
@@ -2744,11 +3357,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
   > 0,666 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
 
   > 0,696 VbE
 
@@ -2759,6 +3372,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 554, Produkt)_
 
   > 0,751 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 554, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 0,751 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 550, Produkt)_
 
@@ -2777,11 +3395,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > TEUR nicht geändert, da die einzelnen Kosten je Leistungsberechtigten jedoch nicht planbar
   > sind, da bereits eine schwere Erkrankung hohe Kosten verursachen kann.
 
-- **2024** – 31141- Hilfe zur Gesundheit (5.Kap. SGB XII) _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Produkt)_
+- **2024** – 31141- Hilfe zur Gesundheit (5.Kap. SGB XII) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Vorbericht)_
 
   > Bei den Hilfen zur Gesundheit wird aufgrund der Aufnahme ukrainischer Kriegsflüchtlinge mit einem Fallanstieg von 30 Fällen im Vergleich zum Vorjahr gerechnet. Anhand der bisher in 2023 vorliegenden Abrechnungen ist von einer deutlichen Übererfüllung des Planansatzes 2023 auszugehen. Der Planansatz 2024 wurde daher um 300,0 TEUR auf 500,0 TEUR erhöht.
 
-- **2025** – 31141- Hilfe zur Gesundheit (5.Kap. SGB XII) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 51, Vorbericht)_
+- **2025** – 31141- Hilfe zur Gesundheit (5.Kap. SGB XII) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 51, Vorbericht)_
 
   > 31141- Hilfe zur Gesundheit (5.Kap. SGB XII)
   > Seit der Aufnahme ukrainischer Flüchtlinge verbleibt die Anzahl der Fälle im Bereich der
@@ -2789,13 +3407,50 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
   > anhand der bisherigen Abrechnungen in 2024 von einer deutlichen Übererfüllung des Planansatzes 2024 (500,0 TEUR) auszugehen ist, wurde der Planansatz für 2025 um 1.200,0 TEUR
   > auf 1.700,0 TEUR angehoben.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Fälle | Anzahl | 30 | 30 | 30 | 30 | 30 | 30 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 533, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Fälle | Anzahl | 25 | 30 | 130 | 120 | 110 | 100 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 555, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Fälle (Jahresdurchschnitt) | Anzahl | 204 | 160 | 200 | 200 | 200 | 200 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 554, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Fälle (Jahresdurchschnitt) | Anzahl | 200 | 200 | 230 | 230 | 230 | 230 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 550, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Fälle (Jahresdurchschnitt) | Anzahl | 236 | 230 | 250 | 250 | 255 | 255 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 519, Produkt)_
 
   > Nicht krankenversicherte Leistungsberechtigte nach SGB XII
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 432, Produkt)_
 
   > Nicht krankenversicherte Leistungsberechtigte nach SGB XII
 
@@ -2809,7 +3464,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 8 ·
 
 ### Produkt 31151 Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und
 
-Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 0 · 2023: 10 · 2024: 3 · 2025: 11 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -2826,7 +3481,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > Die Leistungen werden als Dienst-, Geld-oder Sachleistung erbracht. Zur Dienstleistung gehören insbesondere die Beratung und
   > Unterstützung.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
 
   > Die Hilfen nach Kapitel 8 und 9 SGB XII umfassen insbesondere folgende Hilfen:
   > - ambulante Hilfen zur Überwindung besonderer sozialer Schwierigkeiten (§ 67 SGB XII)
@@ -2862,7 +3517,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > überwinden.
   > Blinde Menschen mit geringem Einkommen und Vermögen.
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
 
   > Die Hilfen nach Kapitel 8 und 9 SGB XII umfassen insbesondere folgende Hilfen:
   > - ambulante Hilfen zur Überwindung besonderer sozialer Schwierigkeiten (§ 67 SGB XII)
@@ -2875,7 +3530,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > Die Leistungen werden als Dienst-, Geld- oder Sachleistung erbracht. Zur Dienstleistung gehören insbesondere die Beratung und
   > Unterstützung.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
 
   > Personen, die aus eigener Kraft nicht in der Lage sind, ihre besonderen Lebensverhältnisse und sozialen Schwierigkeiten zu
   > überwinden.
@@ -2919,7 +3574,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
 
   > SGB I, X und XII
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
 
   > SGB I, X und XII
 
@@ -2927,7 +3582,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
 
   > SGB I, X und XII
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
 
   > SGB I, X und XII
 
@@ -2946,7 +3601,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > Blindenhilfe: Pflichtaufgabe im übertragenen Wirkungskreis (24% der Personal-und Sachkosten)
   > im übrigen: Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
 
   > Blindenhilfe: Pflichtaufgabe im übertragenen Wirkungskreis (24% der Personal- und Sachkosten)
   > im übrigen: Pflichtaufgabe im eigenen Wirkungskreis
@@ -2956,7 +3611,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > Blindenhilfe: Pflichtaufgabe im übertragenen Wirkungskreis (24% der Personal- und Sachkosten)
   > im übrigen: Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
 
   > Blindenhilfe: Pflichtaufgabe im übertragenen Wirkungskreis (24% der Personal- und Sachkosten)
   > im übrigen: Pflichtaufgabe im eigenen Wirkungskreis
@@ -2980,7 +3635,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > Kostensenkung durch Kooperation mit dem Eigenbetrieb für Arbeit und Reduzierung der Folgekosten durch Erreichung einer
   > Unabhängigkeit von sozialen Transferleistungen bei 5% der Fälle in Bezug auf die Gesamtfallzahl.
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
 
   > Alle notwendigen Hilfen sollen gemäß der Besonderheit des Einzelfalls unter Ausschöpfung vorrangiger Leistungsansprüche
   > sichergestellt werden.
@@ -2994,7 +3649,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > Kostensenkung durch Kooperation mit dem Eigenbetrieb für Arbeit und Reduzierung der Folgekosten durch Erreichung einer
   > Unabhängigkeit von sozialen Transferleistungen bei 5% der Fälle in Bezug auf die Gesamtfallzahl.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
 
   > Alle notwendigen Hilfen sollen gemäß der Besonderheit des Einzelfalls unter Ausschöpfung vorrangiger Leistungsansprüche
   > sichergestellt werden.
@@ -3017,7 +3672,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3026,22 +3681,13 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > 25 25 25 25 25 25
   > § 67 SGB XII - Fälle Anzahl 42 45 45 45 45 45
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 536, Produkt)_
-
-  > Grundzahlen                            Einheit                Plan 2022    Plan 2023    Plan 2024    Plan 2025   Plan 2026
-  >                                                    2021
-  > Bestattungskosten - bewilligte Fälle   Anzahl           29            40           40           40          40               40
-  > Blindenhilfe - Fälle                   Anzahl
-  >                                                         25            25           25           25          25               25
-  > § 67 SGB XII - Fälle                   Anzahl           46            56           56           56          56               56
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 522, Produkt)_
 
   > Amtsleiter Herr Bageritz 1,640 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
 
   > Amtsleiter Herr Bageritz 1,971 VbE
 
@@ -3049,11 +3695,11 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
 
   > 2,002 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
 
   > 2,202 VbE
 
@@ -3064,6 +3710,11 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 557, Produkt)_
 
   > 2,670 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 557, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 2,670 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 553, Produkt)_
 
@@ -3106,7 +3757,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > 25 25 25 25 25 25
   > § 67 SGB XII -Fälle Anzahl 41 40 45 45 45 45
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
 
   > Die Finanzierung der Blindenhilfe-Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit, bezogen auf die
   > Blindenhilfe, nur die Verwaltungskosten.
@@ -3116,11 +3767,11 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > Die Finanzierung der Blindenhilfe-Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit, bezogen auf die
   > Blindenhilfe, nur die Verwaltungskosten.
 
-- **2024** – 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen Lebenslagen (8. u. 9. Kap. SGB XII) _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Produkt)_
+- **2024** – 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen Lebenslagen (8. u. 9. Kap. SGB XII) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Vorbericht)_
 
   > Durch Erhöhung der Lohnkosten und der Energiepreise wird bei den Hilfen zur Überwindung besonderer sozialer Schwierigkeiten gemäß § 67 SGB XII im Vergleich zum Vorjahr mit einer Kostensteigerung in Höhe von 50,0 TEUR bei stagnierenden Fallzahlen gerechnet. Bei den Bestattungskosten gemäß § 74 SGB XII wird bei sinkenden Fallzahlen mit einer Minderung des Planansatzes von 2023 (80,0 TEUR) zu 2024 (50,0 TEUR) kalkuliert. soziale Leistungen je Fall
 
-- **2025** – 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 51, Vorbericht)_
+- **2025** – 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 51, Vorbericht)_
 
   > 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen
   > Lebenslagen (8. u. 9. Kap. SGB XII)
@@ -3206,7 +3857,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   >
   > Blindenhilfe - Fälle
 
-- **2025** – 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 52, Vorbericht)_
+- **2025** – 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 52, Vorbericht)_
 
   > soziale Leistungen je Fall
   >
@@ -3233,7 +3884,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   >
   > Plan 2025
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
 
   > Die Finanzierung der Blindenhilfe-Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit, bezogen auf die
   > Blindenhilfe, nur die Verwaltungskosten.
@@ -3251,6 +3902,97 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > Blindenhilfe, nur die Verwaltungskosten.
   > Hilfe in anderen Lebenslagen
 
+#### Tabelle
+
+- **2020** – 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 46, Vorbericht)_
+
+
+| Grund- und Kennzahlen -EUR- | Ist 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|
+| § 67 SGB XII - Fälle | 41 | 40 | 45 |
+| § 67 SGB XII - soziale Leistungen | 148.888,58 | 180.000 | 180.000 |
+| Durchschnittl. Aufwendungen je Fall § 67 SGB XII | 3.631,43 | 4.500 | 4.000 |
+| Bestattungskosten - bewilligte Fälle | 40 | 40 | 40 |
+| Bestattungskosten - soziale Leistungen | 52.239,85 | 60.000 | 60.000 |
+| Durchschnittl. Aufwendungen je Fall Bestattungskosten | 1.306,00 | 1.500 | 1.500 |
+| Blindenhilfe - Fälle | 25 | 25 | 25 |
+
+- **2020** – 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 46, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Ist 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|
+| Anzahl BG bei Erwerbsminderung | 842 | 880 | 860 |
+| jährl. soziale Leistungen bei Erwerbsminderung | 4.717.628,98 | 4.619.300 | 5.110.800 |
+| Durchschnittl. soz. Leistungen je BG bei EM pro Monat | 466,91 | 435,68 | 495,23 |
+| Anzahl BG im Alter | 366 | 410 | 380 |
+| jährl. Soziale Leistungen im Alter | 1.396.250,02 | 1.446.600 | 1.436.100 |
+| Durchschnittl. soz. Leistungen je BG im Alter pro Monat | 317,91 | 292,85 | 314,93 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bestattungskosten - bewilligte Fälle | Anzahl | 44 | 40 | 40 | 40 | 40 | 40 |
+| Blindenhilfe - Fälle | Anzahl | 25 | 25 | 25 | 25 | 25 | 25 |
+| § 67 SGB XII - Fälle | Anzahl | 42 | 45 | 45 | 45 | 45 | 45 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 536, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bestattungskosten -bewilligte Fälle | Anzahl | 29 | 40 | 40 | 40 | 40 | 40 |
+| Blindenhilfe -Fälle | Anzahl | 25 | 25 | 25 | 25 | 25 | 25 |
+| § 67 SGB XII -Fälle | Anzahl | 46 | 56 | 56 | 56 | 56 | 56 |
+
+- **2024** – 31151- Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und Hilfen in anderen Lebenslagen (8. u. 9. Kap. SGB XII) (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Ergebnis 2021 | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| § 67 SGB XII - Fälle | 46 | 51 | 56 | 56 |
+| § 67 SGB XII - soziale Leistungen | 192.612,74 | 197.422,61 | 200.000,00 | 250.000,00 |
+| Durchschnittl. Aufwendungen je Fall § 67 SGB XII | 4.187,23 | 3.871,03 | 3.571,43 | 4.464,29 |
+| Bestattungskosten - bewilligte Fälle | 29 | 15 | 40 | 20 |
+| Bestattungskosten - soziale Leistungen | 51.064,00 | 29.651,90 | 80.000,00 | 50.000,00 |
+| Durchschnittl. Aufwendungen je Bestattungsfall | 1.760,83 | 1.976,79 | 2.000,00 | 2.500,00 |
+| Blindenhilfe - Fälle | 25 | 41 | 25 | 40 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 558, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bestattungskosten - bewilligte Fälle | Anzahl | 13 | 20 | 20 | 20 | 20 | 20 |
+| Blindenhilfe - Fälle | Anzahl | 38 | 40 | 40 | 40 | 40 | 40 |
+| § 67 SGB XII - Fälle | Anzahl | 53 | 56 | 56 | 56 | 56 | 56 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 557, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bestattungskosten - bewilligte Fälle | Anzahl | 28 | 20 | 25 | 25 | 25 | 25 |
+| Blindenhilfe - Fälle | Anzahl | 38 | 40 | 40 | 40 | 40 | 40 |
+| § 67 SGB XII - Fälle | Anzahl | 54 | 56 | 56 | 56 | 56 | 56 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 553, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bestattungskosten - bewilligte Fälle | Anzahl | 13 | 25 | 20 | 20 | 20 | 20 |
+| Blindenhilfe - Fälle | Anzahl | 40 | 40 | 40 | 40 | 40 | 40 |
+| § 67 SGB XII - Fälle | Anzahl | 55 | 56 | 56 | 56 | 56 | 56 |
+
+#### Abbildung
+
+- **2024** – soziale Leistungen je Fall (Liniendiagramm) [Werte wie Tabelle] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 51, Vorbericht)_
+
+  > Liniendiagramm Durchschnittl. Aufwendungen je Fall § 67 SGB XII und je Bestattungsfall, Ergebnis 2021 bis Plan 2024; Werte siehe Tabelle „Grund- und Kennzahlen“ derselben Seite.
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 522, Produkt)_
@@ -3259,7 +4001,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
   > überwinden.
   > Blinde Menschen mit geringem Einkommen und Vermögen.
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 435, Produkt)_
 
   > Personen, die aus eigener Kraft nicht in der Lage sind, ihre besonderen Lebensverhältnisse und sozialen Schwierigkeiten zu
   > überwinden.
@@ -3277,7 +4019,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 1 · 2025: 10 
 
 ### Produkt 31161 Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.
 
-Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 14 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 7 · 2025: 13 · 2026: 9 · 2027: 10
 
 #### Beschreibung
 
@@ -3288,7 +4030,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
   > maßgebenden Regelsatz, Kosten für Unterkunft und Heizung, Mehrbedarfe, einmalige Bedarfe sowie Kranken-und
   > Pflegeversicherung.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
 
   > Zur Sicherung des Lebensunterhaltes im Alter (Erreichen der Regelaltersgrenze) und bei dauerhafter Erwerbsminderung (ab
   > Vollendung des 18. Lebensjahres) können auf Antrag Leistungen gewährt werden. Diese Leistungen umfassen insbesondere den
@@ -3307,14 +4049,14 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
   > Personen, die die Regelaltersgrenze erreicht haben, und Personen über 18 Jahre bei Vorliegen der vollen dauerhaften
   > Erwerbsminderung (unabhängig von der jeweiligen Arbeitsmarktlage)
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
 
   > Zur Sicherung des Lebensunterhaltes im Alter (Erreichen der Regelaltersgrenze) und bei dauerhafter Erwerbsminderung (ab
   > Vollendung des 18. Lebensjahres) können auf Antrag Leistungen gewährt werden. Diese Leistungen umfassen insbesondere den
   > maßgebenden Regelsatz, Kosten für Unterkunft und Heizung, Mehrbedarfe, einmalige Bedarfe sowie Kranken- und
   > Pflegeversicherung.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
 
   > Personen, die die Regelaltersgrenze erreicht haben, und Personen über 18 Jahre bei Vorliegen der vollen dauerhaften
   > Erwerbsminderung (unabhängig von der jeweiligen Arbeitsmarktlage)
@@ -3344,7 +4086,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
 
   > SGB I, X und XII Viertes Kapitel, SGG
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
 
   > SGB I, X und XII Viertes Kapitel, SGG
 
@@ -3352,7 +4094,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
 
   > SGB I, X und XII Viertes Kapitel, SGG
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
 
   > SGB I, X und XII Viertes Kapitel, SGG
 
@@ -3370,7 +4112,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -3378,7 +4120,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -3406,7 +4148,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
   > Anzahl 366 410 380 390 400 410
   > Alter
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
 
   > Alle notwendigen Hilfen sollen unter Ausschöpfung vorrangiger Leistungsansprüche sichergestellt werden.
   > Die Bearbeitungsdauer des Erstantrages wird ab dessen Vollständigkeit innerhalb von 4 Wochen sichergestellt.
@@ -3416,7 +4158,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
   > Alle notwendigen Hilfen sollen unter Ausschöpfung vorrangiger Leistungsansprüche sichergestellt werden.
   > Die Bearbeitungsdauer des Erstantrages wird ab dessen Vollständigkeit innerhalb von 4 Wochen sichergestellt.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
 
   > Alle notwendigen Hilfen sollen unter Ausschöpfung vorrangiger Leistungsansprüche sichergestellt werden.
   > Die Bearbeitungsdauer des Erstantrages wird ab dessen Vollständigkeit innerhalb von 4 Wochen sichergestellt.
@@ -3436,7 +4178,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3445,24 +4187,13 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
   > Bedarfsgemeinschaft (BG) - im
   > Alter Anzahl 315 380 400 400 400 400
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 539, Produkt)_
-
-  > Grundzahlen                 Einheit                     Plan 2022         Plan 2023         Plan 2024         Plan 2025         Plan 2026
-  >                                          2021
-  > Bedarfsgemeinschaften (BG) -
-  >                              Anzahl               866               880               940               930               920               920
-  > bei Erwersminderung
-  > Bedarfsgemeinschaft (BG) - im
-  >                               Anzahl              387               400               500               490               480               470
-  > Alter
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 525, Produkt)_
 
   > Amtsleiter Herr Bageritz 13,215 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
 
   > Amtsleiter Herr Bageritz 11,328 VbE
 
@@ -3470,11 +4201,11 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
 
   > 11,419 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
 
   > 14,219 VbE
 
@@ -3485,6 +4216,11 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 560, Produkt)_
 
   > 16,979 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 560, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 16,979 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 556, Produkt)_
 
@@ -3632,15 +4368,15 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
   > bei Erwerbsminderung 0,3 0,2 0,2 0,7 1,7
   > 31311 - Hilfen für Asylbewerber 79,5 27,0 23,4 32,2 39,0
 
-- **2024** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 52, Produkt)_
+- **2024** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 52, Vorbericht)_
 
   > Die Erstattung der Nettoaufwendungen für Leistungen der Grundsicherung im Alter und bei Erwerbsminderung erfolgt zu 100 v. H. durch den Bund. Die Aufwendungen sind getrennt nach nach den Personenkreisen zur Erstattung anzumelden. Im Vergleich zum Plan 2023 wird mit einer erheblichen Erhöhung der Fallzahlen im Personenkreis „im Alter“ aufgrund ukrainischer Kriegsflüchtlinge gerechnet. Dies und die steigenden Kosten der Unterkunft sind ursächlich für eine Planerhöhung in 2024 bei den Transferaufwendungen gegenüber dem Vorjahr um 1.835,4 TEUR. Jährliche soziale Leistungen soziale Leistungen je Bedarfsgemeinschaft
 
-- **2024** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 53, Produkt)_
+- **2024** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 53, Vorbericht)_
 
   > ► Leistungen für Bildung und Teilhabe 31161 - Grundsicherung im Alter & bei 31261 - Leistungen für Bildung und Die Aufwendungen für Bildung und Teilhabe verringern sich zum Vorjahr um 15,2 TEUR. In den Produkten Grundsicherung im Alter und bei Erwerbsminderung sowie Hilfen für Asylbewerber erfolgt die Erstattung zu 100 Prozent vom Land über die Abrechnung der Gesamttransferaufwendungen. Die landesspezifische Quote des Bundes für Sachsen-Anhalt an den Ausgaben gemäß § 28 SGB II und § 6 b BKGG steigt laut Bundesbeteiligungs-Festlegungsverordnung von 5,0 v. H. auf 6,5 v.H. rückwirkend für 2023 und für 2024. 31261 - Leistungen für Bildung und
 
-- **2025** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 52, Vorbericht)_
+- **2025** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 52, Vorbericht)_
 
   > 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung
   > Die Erstattung der Nettoaufwendungen für Leistungen der Grundsicherung im Alter und bei
@@ -3742,7 +4478,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
   >
   > Plan 2025
 
-- **2025** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 53, Vorbericht)_
+- **2025** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 53, Vorbericht)_
 
   > soziale Leistungen je Bedarfsgemeinschaft
   >
@@ -3841,6 +4577,195 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
   >
   > 900,0
 
+#### Tabelle
+
+- **2020** – Leistungen (ohne Verwaltung) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 47, Vorbericht)_
+
+
+|  | Plan 2019 | Plan 2020 | Differenz |
+|---|---|---|---|
+| -EUR- |  |  |  |
+| Erträge Beteiligung Bund ALG II 100,0 v.H. | 56.300.000 | 53.138.400 | -3.161.600 |
+| Beteiligung Bund an KdU 30,3 v.H. ab 2020 | 11.385.900 | 8.823.300 | -2.562.600 |
+| Beteiligung flüchtlingsbed. KdU 7,7 v.H. ab 2020 | 1.701.700 | 2.242.200 | 540.500 |
+| SoBEZ Bund | 5.500.000 | 2.900.000 | -2.600.000 |
+| Umsetzung SGB II (Land) | 3.900.000 | 3.900.000 | 0 |
+| Beteiligung Bund Eingliederung 100,0 v.H. | 13.213.900 | 13.106.900 | -107.000 |
+| Leistungen für Bildung § Teilhabe SGB II | 952.900 | 976.100 | 23.200 |
+| Erträge gesamt | 92.954.400 | 85.086.900 | -7.867.500 |
+| Aufwendungen Leistungen ALG II | 56.300.000 | 53.138.400 | -3.161.600 |
+| Leistungen für Eingliederung | 13.213.900 | 13.106.900 | -107.000 |
+| Leistungen für KdU | 30.940.000 | 29.120.000 | -1.820.000 |
+| Einmalige Leistungen für KdU | 275.000 | 170.000 | -105.000 |
+| Einmalige Leistungen | 620.000 | 465.000 | -155.000 |
+| Flankierende Leistungen | 180.000 | 180.000 | 0 |
+| Leistungen für Bildung § Teilhabe SGB II | 1.060.000 | 1.520.000 | 460.000 |
+| Aufwendungen gesamt | 102.588.900 | 97.700.300 | -4.888.600 |
+| Nettoaufwendungen des Landkreises | 9.634.500 | 12.613.400 | 2.978.900 |
+
+- **2020** – Entwicklung Bedarfsgemeinschaften _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 47, Vorbericht)_
+
+
+|  | 2015 | 2016 | 2017 | 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|---|---|
+| Anzahl BG | 11.860 | 10.568 | 9.913 | 8.985 | 8.610 | 8.020 |
+
+- **2020** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 49, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Ist 2016 | Ist 2017 | Ist 2018 | Plan | Plan |
+|---|---|---|---|---|---|
+|  |  |  |  | 2019 | 2020 |
+| 31111 - Hilfe zum Lebensunterhalt | 18,8 | 19,7 | 18,1 | 21,4 | 26,8 |
+| 31161 - Grundsicherung im Alter/ bei Erwerbsminderung | 0,3 | 0,2 | 0,2 | 0,7 | 1,7 |
+| 31311 - Hilfen für Asylbewerber | 79,5 | 27,0 | 23,4 | 32,2 | 39,0 |
+| 31261 - Leistungen für Bildung und Teilhabe nach § 28 SGB II | 1.068,4 | 1.126,6 | 1.001,8 | 1.060,0 | 1.520,0 |
+| 34511 - Bildung und Teilhabe nach BKGG | 201,8 | 205,0 | 212,4 | 213,5 | 248,3 |
+| 36311 - Jugendsozialarbeit | 165,9 | 137,4 | 82,7 | 117,1 | 100,0 |
+| Summe Aufwendungen | 1.534,7 | 1.515,9 | 1.338,6 | 1.444,9 | 1.935,8 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften | (BG) | - |  |  |  |  |  |
+| bei Erwersminderung | Anzahl | 765 | 860 | 880 | 880 | 880 | 880 |
+| Bedarfsgemeinschaft (BG) - im Alter | Anzahl | 315 | 380 | 400 | 400 | 400 | 400 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 539, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften (BG) - bei Erwersminderung | Anzahl | 866 | 880 | 940 | 930 | 920 | 920 |
+| Bedarfsgemeinschaft (BG) -im Alter | Anzahl | 387 | 400 | 500 | 490 | 480 | 470 |
+
+- **2024** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 52, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Erg. 2021 | Erg. 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| Anzahl BG bei Erwerbsminderung | 866 | 873 | 940 | 950 |
+| Jährl. Soziale Leistungen bei Erwerbsminderung | 5.935.366,06 | 6.056.502,89 | 6.688.700 | 7.672.200 |
+| Durchschnittl. soz. Leistungen je BG bei EM pro Monat | 571,15 | 578,13 | 592,97 | 673,00 |
+| Anzahl BG im Alter | 387 | 520 | 500 | 650 |
+| Jährl. Soziale Leistungen im Alter | 1.935.856,57 | 2.602.564,98 | 2.478.000 | 3.329.700 |
+| Durchschnittl. soz. Leistungen je BG im Alter pro Monat | 416,85 | 417,08 | 413,00 | 426,88 |
+
+- **2024** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 53, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Ergebnis 2021 | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 31111 - Hilfe zum Lebensunterhalt | 9,7 | 13,3 | 25,5 | 32,0 |
+| 31161 - Grundsicherung im Alter & bei<br>Erwerbsminderung | 1,2 | 1,4 | 0,9 | 1,1 |
+| 31311 - Hilfen für Asylbewerber | 26,4 | 39,4 | 61,3 | 42,9 |
+| 31261 - Leistungen für Bildung und<br>Teilhabe nach § 28 SGB II | 1.006,4 | 1.447,3 | 1.750,0 | 1.600,0 |
+| 34511 - Bildung und Teilhabe | 353,3 | 483,4 | 510,1 | 656,6 |
+| 36311 - Jugendsozialarbeit | 0,0 | 0,0 | 0,0 | 0,0 |
+| Summe Aufwendungen | 1.397,0 | 1.984,8 | 2.347,8 | 2.332,6 |
+
+- **2024** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 53, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Ergebnis 2021 | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 31261 - Leistungen für Bildung und<br>Teilhabe nach § 28 SGB II | 1.006,4 | 1.447,3 | 1.750,0 | 1.600,0 |
+| 34511 - Bildung und Teilhabe | 353,3 | 483,4 | 510,1 | 656,6 |
+| Summe Aufwendungen BuT | 1.359,7 | 1.930,7 | 2.260,1 | 2.256,6 |
+| Bundesbeteiligung Bildung und Teilhabe | 1.394,7 | 1.397,0 | 1.496,0 | 2.154,2 |
+| Belastung LK | -35,0 | 533,7 | 764,1 | 102,4 |
+
+- **2024** – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 53, Vorbericht)_
+
+
+| in EUR |  | Ergebnis 2022 | Plan 2023 |  | Plan 2024 |
+|---|---|---|---|---|---|
+| 06-2 - Ausländeramt<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 12.567.344,87 |  | 15.695.400 | 13.607.300 |  |
+|  | 12.813.551,86 |  | 15.821.700 | 13.771.000 |  |
+|  | -246.206,99 |  | -126.300 | -163.700 |  |
+
+- **2025** – Tabelle S. 52 Nr. 2 – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 52, Vorbericht)_
+
+
+| Grund- und Kennzahlen | Erg. 2022 | Erg. 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|
+| Anzahl BG bei Erwerbsminderung | 873 | 923 | 950 | 950 |
+| Jährl. Soziale Leistungen bei Erwerbsminderung | 6.056.502,89 | 6.658.586,03 | 7.672.200 | 8.423.800 |
+| Durchschnittl. soz. Leistungen je BG bei EM pro Monat | 578,13 | 601,17 | 673,00 | 738,93 |
+| Anzahl BG im Alter | 520 | 628 | 650 | 700 |
+| Jährl. Soziale Leistungen im Alter | 2.602.564,98 | 3.528.183,99 | 3.329.700 | 3.660.100 |
+| Durchschnittl. soz. Leistungen je BG im Alter pro Monat | 417,08 | 468,18 | 426,88 | 435,73 |
+
+- **2025** – Tabelle S. 53 Nr. 1 – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 53, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Ergebnis 2022 | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|
+| 31111 - Hilfe zum Lebensunterhalt | 13,3 | 18,1 | 32,0 | 19,5 |
+| 31161 - Grundsicherung im Alter & bei Erwerbsminderung | 1,4 | 0,2 | 1,1 | 1,3 |
+| 313 - Hilfen für Asylbewerber | 39,4 | 48,1 | 42,9 | 122,8 |
+| 31261 - Leistungen für Bildung und Teilhabe nach § 28 SGB II | 1.447,3 | 1.532,4 | 1.600,0 | 1.750,0 |
+| 34511 - Bildung und Teilhabe | 483,4 | 649,9 | 656,6 | 900,0 |
+| 36311 - Jugendsozialarbeit | 26,9 | 0,0 | 0,0 | 0,0 |
+| Summe Aufwendungen | 2.011,7 | 2.248,7 | 2.332,6 | 2.793,6 |
+
+- **2025** – Tabelle S. 53 Nr. 2 – 31161 – Leistungen der Grundsicherung im Alter und bei Erwerbsminderung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 53, Vorbericht)_
+
+
+| Produkt/Bezeichnung | Ergebnis 2022 | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|
+| 31261 - Leistungen für Bildung und Teilhabe nach § 28 SGB II | 1.447,3 | 1.532,4 | 1.600,0 | 1.750,0 |
+| 34511 - Bildung und Teilhabe | 483,4 | 649,9 | 656,6 | 900,0 |
+| Summe Aufwendungen Bildung und Teilhabe | 1.930,7 | 2.182,3 | 2.256,6 | 2.650,0 |
+| Bundesbeteiligung Bildung und Teilhabe | 1.397,0 | 2.169,0 | 2.154,2 | 2.316,7 |
+| Belastung LK | 533,7 | 13,3 | 102,4 | 333,3 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 561, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften (BG) - bei (Jahresdurchschnitt) | Anzahl | 923 | 950 | 950 | 950 | 950 | 950 |
+| Bedarfsgemeinschaft (BG) im Alter (Jahresdurchscnitt) | Anzahl | 628 | 650 | 700 | 700 | 700 | 700 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 560, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften (BG) - bei Erwersminderung (Jahresdurchschnitt) | Anzahl | 933 | 950 | 1000 | 1000 | 1000 | 1000 |
+| Bedarfsgemeinschaft (BG) - im Alter (Jahresdurchscnitt) | Anzahl | 755 | 700 | 850 | 850 | 850 | 850 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 556, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bedarfsgemeinschaften (BG) - bei Erwersminderung (Jahresdurchschnitt) | Anzahl | 987 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
+| Bedarfsgemeinschaft (BG) - im Alter (Jahresdurchscnitt) | Anzahl | 827 | 850 | 880 | 890 | 890 | 890 |
+
+#### Abbildung
+
+- **2024** – Jährliche soziale Leistungen; soziale Leistungen je Bedarfsgemeinschaft (zwei Diagramme) [Werte wie Tabelle] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 52, Vorbericht)_
+
+  > Gestapeltes Säulendiagramm „Jährliche soziale Leistungen“ (bei Erwerbsminderung / im Alter) und Liniendiagramm „soziale Leistungen je Bedarfsgemeinschaft“ (je BG bei EM / im Alter pro Monat), Erg. 2021 bis Plan 2024; Werte siehe Tabelle „Grund- und Kennzahlen“ derselben Seite.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > 31161 Grundsicherung > Transferaufwendungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 61, Vorbericht)_
+
+  > Titel: Transferaufwendungen (gestapeltes Säulendiagramm), Untertitel im Text: jährliche soziale Leistungen
+  > Achse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,00 bis 18.000.000,00 (EUR)
+  > Legende: Jährl. Soziale Leistungen bei Erwerbsminderung; Jährl. Soziale Leistungen im Alter
+  > Werte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Grund- und Kennzahlen“ auf derselben Seite (Erwerbsminderung 7.560.622,80 / 8.076.027,74 / 10.479.200 / 8.725.000; Alter 4.486.290,72 / 5.088.654,92 / 4.759.100 / 5.338.400).
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-1 Sozialamt > 31161 Grundsicherung > soziale Leistungen je Bedarfsgemeinschaft _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 62, Vorbericht)_
+
+  > Titel: soziale Leistungen je Bedarfsgemeinschaft (Liniendiagramm)
+  > Achse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,00 bis 1000,00 (EUR)
+  > Legende: Durchschnittl. soz. Leistungen je BG bei EM pro Monat; Durchschnittl. soz. Leistungen je BG im Alter pro Monat
+  > Werte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Grund- und Kennzahlen“ S. 61 (bei EM 675,30 / 681,87 / 873,27 / 727,08; im Alter 495,18 / 512,76 / 466,58 / 505,53).
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 525, Produkt)_
@@ -3848,7 +4773,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
   > Personen, die die Regelaltersgrenze erreicht haben, und Personen über 18 Jahre bei Vorliegen der vollen dauerhaften
   > Erwerbsminderung (unabhängig von der jeweiligen Arbeitsmarktlage)
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 438, Produkt)_
 
   > Personen, die die Regelaltersgrenze erreicht haben, und Personen über 18 Jahre bei Vorliegen der vollen dauerhaften
   > Erwerbsminderung (unabhängig von der jeweiligen Arbeitsmarktlage)
@@ -3864,7 +4789,7 @@ Texte je Jahr: 2020: 11 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 9 �
 
 ### Produkt 31411 Eingliederungshilfe nach SGB IX
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -3873,7 +4798,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Dieses Produkt enthält die Eingliederungshilfe für Menschen mit Behinderung nach dem 2. Teil des SGB IX. Dies ist eine Aufgabe
   > des überörtlichen Trägers.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
 
   > Dieses Produkt enthält die Eingliederungshilfe für Menschen mit Behinderung nach dem 2. Teil des SGB IX. Dies ist eine Aufgabe
   > des überörtlichen Trägers.
@@ -3887,12 +4812,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Menschen mit körperlichen, geistigen und seelischen Behinderungen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
 
   > Dieses Produkt enthält die Eingliederungshilfe für Menschen mit Behinderung nach dem 2. Teil des SGB IX. Dies ist eine Aufgabe
   > des überörtlichen Trägers.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
 
   > Menschen mit körperlichen, geistigen und seelischen Behinderungen
 
@@ -3916,7 +4841,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > SGB I, IX, X und XII
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
 
   > SGB I, IX, X und XII
 
@@ -3924,7 +4849,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > SGB I, IX, X und XII
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
 
   > SGB I, IX, X und XII
 
@@ -3942,7 +4867,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -3950,7 +4875,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -3969,7 +4894,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Kostensenkung im Bereich der stationären Eingliederungshilfe im Umfang von 0,5 % der Fälle im Verhältnis zur Gesamtzahl der
   > Eingliederungshilfeleistungen durch Ausschöpfung der ambulanten Leistungsangebote.
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
 
   > Kostensenkung im Bereich der stationären Eingliederungshilfe im Umfang von 0,5 % der Fälle im Verhältnis zur Gesamtzahl der
   > Eingliederungshilfeleistungen durch Ausschöpfung der ambulanten Leistungsangebote.
@@ -3979,7 +4904,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Kostensenkung im Bereich der stationären Eingliederungshilfe im Umfang von 0,5 % der Fälle im Verhältnis zur Gesamtzahl der
   > Eingliederungshilfeleistungen durch Ausschöpfung der ambulanten Leistungsangebote.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
 
   > Kostensenkung im Bereich der stationären Eingliederungshilfe im Umfang von 0,5 % der Fälle im Verhältnis zur Gesamtzahl der
   > Eingliederungshilfeleistungen durch Ausschöpfung der ambulanten Leistungsangebote.
@@ -3996,18 +4921,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Anzahl der Personen Anzahl 2.212 2.000 2.300 2300 2.300 2.300
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 570, Produkt)_
-
-  > Grundzahlen               Einheit
-  >                                       2021
-  >                                                  Plan 2022     Plan 2023    Plan 2024     Plan 2025    Plan 2026
-  > Personen                  Anzahl         2.716         2.400        2.750         2.780        2.810         2.840
 
 #### Personal
 
@@ -4016,7 +4934,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Amtsleiter Herr Bageritz 25,910 VbE
   > davon: 1,000 VbE ATZ-Ruhephase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
 
   > Amtsleiter Herr Bageritz 28,490VbE
   > davon: 1,000 VbE ATZ-Ruhephase
@@ -4026,11 +4944,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > 31,990 VbE
   > davon: 1,000 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
 
   > 35,925 VbE
 
@@ -4041,6 +4959,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 602, Produkt)_
 
   > 37,390 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 602, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 37,390 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 594, Produkt)_
 
@@ -4060,7 +4983,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > 2018
   > Anzahl der Personen Anzahl 1.667 2.050 2.000 2.100 2.200 2.300
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
 
   > Die Finanzierung dieser Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit nur die Verwaltungskosten.
 
@@ -4068,7 +4991,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Die Finanzierung dieser Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit nur die Verwaltungskosten.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
 
   > Die Finanzierung dieser Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit nur die Verwaltungskosten.
 
@@ -4080,13 +5003,50 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Die Finanzierung dieser Leistung erfolgt durch das Land. Der Teilergebnishaushalt beinhaltet somit nur die Verwaltungskosten.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Personen | Anzahl | 2.212 | 2.000 | 2.300 | 2300 | 2.300 | 2.300 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 570, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Personen | Anzahl | 2.716 | 2.400 | 2.750 | 2.780 | 2.810 | 2.840 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 602, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Personen (Jahresdurchschnitt) | Anzahl | 2.579 | 2.850 | 2.900 | 2.900 | 2.900 | 2.900 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 602, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Personen (Jahresdurchschnitt) | Anzahl | 2907 | 2900 | 2950 | 2950 | 2950 | 2950 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 594, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Personen (Jahresdurchschnitt) | Anzahl | 2.825 | 2.950 | 2.900 | 2.900 | 2.900 | 2.900 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 547, Produkt)_
 
   > Menschen mit körperlichen, geistigen und seelischen Behinderungen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 461, Produkt)_
 
   > Menschen mit körperlichen, geistigen und seelischen Behinderungen
 
@@ -4100,7 +5060,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 33111 Förderung von Trägern der Wohlfahrtspflege: laufende
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -4110,7 +5070,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > und Vereine erbracht
   > -für Menschen mit Behinderungen und einem Schwerbehindertenausweis mit Merkzeichen aG wird ein Fahrdienst angeboten
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
 
   > - zur Förderung der Wohlfahrtspflege werden Zuschüsse für Maßnahmen und Zuwendungen für gemeinnützige Verbände
   >  und Vereine erbracht
@@ -4127,13 +5087,13 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Träger der Wohlfahrtspflege, gemeinnützige Verbände und Vereine, Selbsthilfegruppen, Menschen mit Behinderung und einem
   > Schwerbehindertenausweis mit dem Merkzeichen aG
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
 
   > - zur Förderung der Wohlfahrtspflege werden Zuschüsse für Maßnahmen und Zuwendungen für gemeinnützige Verbände
   > und Vereine erbracht
   > - für Menschen mit Behinderungen und einem Schwerbehindertenausweis mit Merkzeichen aG wird ein Fahrdienst angeboten
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
 
   > Träger der Wohlfahrtspflege, gemeinnützige Verbände und Vereine, Selbsthilfegruppen, Menschen mit Behinderung und einem
   > Schwerbehindertenausweis mit dem Merkzeichen aG
@@ -4163,7 +5123,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > gemeinnütziger Verbände und Vereine durch den Landkreis Saalekreis, Richtlinie für den Fahrdienst für Menschen mit
   > Behinderungen des Landkreises
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
 
   > Richtlinie über die Gewährung von Zuwendungen zur Förderung von Maßnahmen der Träger der freien Wohlfahrtsverbände und
   > gemeinnütziger Verbände und Vereine durch den Landkreis Saalekreis, Richtlinie für den Fahrdienst für Menschen mit
@@ -4175,7 +5135,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > gemeinnütziger Verbände und Vereine durch den Landkreis Saalekreis, Richtlinie für den Fahrdienst für Menschen mit
   > Behinderungen des Landkreises
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
 
   > Richtlinie über die Gewährung von Zuwendungen zur Förderung von Maßnahmen der Träger der freien Wohlfahrtsverbände und
   > gemeinnütziger Verbände und Vereine durch den Landkreis Saalekreis, Richtlinie für den Fahrdienst für Menschen mit
@@ -4199,7 +5159,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Freiwillige Aufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
 
   > 100 % Freiwillige Aufgabe
 
@@ -4207,7 +5167,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Freiwillige Aufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
 
   > Die Förderung der Wohlfahrtspflege sowie der Fahrdienst für Menschen mit Behinderungen unterliegen verschiedenen gesetzlichen
   > Grundlagen und Verpflichtungen:
@@ -4252,7 +5212,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung eines vielfältigen Angebotes der Wohlfahrt
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
 
   > Sicherstellung eines vielfältigen Angebotes der Wohlfahrt
 
@@ -4260,7 +5220,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung eines vielfältigen Angebotes der Wohlfahrt
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
 
   > Sicherstellung eines vielfältigen Angebotes der Wohlfahrt
   > Zuwendungen
@@ -4281,7 +5241,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiter Herr Bageritz 0,760 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
 
   > Amtsleiter Herr Bageritz 0,720 VbE
 
@@ -4289,11 +5249,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 0,720 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 609, Produkt)_
 
   > 0,720 VbE
 
@@ -4304,6 +5264,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 605, Produkt)_
 
   > 0,520 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 605, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 0,520 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 597, Produkt)_
 
@@ -4320,7 +5285,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Träger der Wohlfahrtspflege, gemeinnützige Verbände und Vereine, Selbsthilfegruppen, Menschen mit Behinderung und einem
   > Schwerbehindertenausweis mit dem Merkzeichen aG
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 464, Produkt)_
 
   > Träger der Wohlfahrtspflege, gemeinnützige Verbände und Vereine, Selbsthilfegruppen, Menschen mit Behinderung und einem
   > Schwerbehindertenausweis mit dem Merkzeichen aG
@@ -4336,7 +5301,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 34311 Betreuungsleistungen
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -4348,7 +5313,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > -Information über Vorsorgeverfügungen
   > -Führung von Betreuungen durch die Mitarbeiter der Betreuungsbehörde
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
 
   > - Vorbereitung von Betreuungen
   > - öffentliche Beglaubigung von Vorsorgevollmachten und Betreuungsverfügungen
@@ -4369,7 +5334,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Volljährige Personen mit gewöhnlichem Aufenthalt im Landkreis, die wegen Krankheit oder Behinderung ihre rechtlichen
   > Angelegenheiten nicht oder nicht vollständig selbst regeln können
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
 
   > - Vorbereitung von Betreuungen
   > - öffentliche Beglaubigung von Vorsorgevollmachten und Betreuungsverfügungen
@@ -4377,7 +5342,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > - Information über Vorsorgeverfügungen
   > - Führung von Betreuungen durch die Mitarbeiter der Betreuungsbehörde
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
 
   > Volljährige Personen mit gewöhnlichem Aufenthalt im Landkreis, die wegen Krankheit oder Behinderung ihre rechtlichen
   > Angelegenheiten nicht oder nicht vollständig selbst regeln können
@@ -4410,7 +5375,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Betreuungsgesetz (BtG), Bürgerliches Gesetzbuch (BGB), Betreuungsbehördengesetz, Gesetz über das Verfahren in
   > Familiensachen und in Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG)
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
 
   > Betreuungsgesetz (BtG), Bürgerliches Gesetzbuch (BGB), Betreuungsbehördengesetz, Gesetz über das Verfahren in
   > Familiensachen und in Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG)
@@ -4420,7 +5385,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Betreuungsgesetz (BtG), Bürgerliches Gesetzbuch (BGB), Betreuungsbehördengesetz, Gesetz über das Verfahren in
   > Familiensachen und in Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG)
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
 
   > Betreuungsgesetz (BtG), Bürgerliches Gesetzbuch (BGB), Betreuungsbehördengesetz, Gesetz über das Verfahren in
   > Familiensachen und in Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG)
@@ -4441,7 +5406,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4449,7 +5414,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4469,7 +5434,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > -Verhinderung entbehrlicher Betreuungen
   > -vorrangige Vermittlung anderer Hilfen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
 
   > - Sicherung der Betreuung von Personen nach dem Geltungsbereich betreuungsrechtlicher Vorschriften
   > - Verhinderung entbehrlicher Betreuungen
@@ -4481,7 +5446,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > - Verhinderung entbehrlicher Betreuungen
   > - vorrangige Vermittlung anderer Hilfen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
 
   > - Sicherung der Betreuung von Personen nach dem Geltungsbereich betreuungsrechtlicher Vorschriften
   > - Verhinderung entbehrlicher Betreuungen
@@ -4505,7 +5470,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > Amtsleiter Herr Bageritz 8,360 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
 
   > Amtsleiter Herr Bageritz 8,390 VbE
 
@@ -4513,11 +5478,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 9,390 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
 
   > 8,390 VbE
 
@@ -4528,6 +5493,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 608, Produkt)_
 
   > 8,790 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 608, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 8,790 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 600, Produkt)_
 
@@ -4544,7 +5514,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Die Kosten für Betreuungsführungen trägt das Land Sachsen-Anhalt (Justizkasse). Der Landkreis Saalekreis übernimmt nur eigene
   > Personal-und Sachkosten für die mit der Sachverhaltsermittlung verbundenen Tätigkeiten.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
 
   > Die Kosten für Betreuungsführungen trägt das Land Sachsen-Anhalt (Justizkasse). Der Landkreis Saalekreis übernimmt nur eigene
   > Personal- und Sachkosten für die mit der Sachverhaltsermittlung verbundenen Tätigkeiten.
@@ -4554,7 +5524,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Die Kosten für Betreuungsführungen trägt das Land Sachsen-Anhalt (Justizkasse). Der Landkreis Saalekreis übernimmt nur eigene
   > Personal- und Sachkosten für die mit der Sachverhaltsermittlung verbundenen Tätigkeiten.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 612, Produkt)_
 
   > Die Kosten für Betreuungsführungen trägt das Land Sachsen-Anhalt (Justizkasse). Der Landkreis Saalekreis übernimmt nur eigene
   > Personal- und Sachkosten für die mit der Sachverhaltsermittlung verbundenen Tätigkeiten.
@@ -4576,7 +5546,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Volljährige Personen mit gewöhnlichem Aufenthalt im Landkreis, die wegen Krankheit oder Behinderung ihre rechtlichen
   > Angelegenheiten nicht oder nicht vollständig selbst regeln können
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 467, Produkt)_
 
   > Volljährige Personen mit gewöhnlichem Aufenthalt im Landkreis, die wegen Krankheit oder Behinderung ihre rechtlichen
   > Angelegenheiten nicht oder nicht vollständig selbst regeln können
@@ -4592,7 +5562,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 34411 Hilfen für politische Häftlinge
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -4601,7 +5571,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Die Hilfen umfassen folgende Leistungen:
   > -Gewährung von Leistungen nach dem SED-Unrechtsbereinigungsgesetz
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
 
   > Die Hilfen umfassen folgende Leistungen:
   > - Gewährung von Leistungen nach dem SED-Unrechtsbereinigungsgesetz
@@ -4615,12 +5585,12 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > -in der DDR politisch Verfolgte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
 
   > Die Hilfen umfassen folgende Leistungen:
   > - Gewährung von Leistungen nach dem SED-Unrechtsbereinigungsgesetz
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
 
   > -in der DDR politisch Verfolgte
 
@@ -4644,7 +5614,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > SED-Unrechtsbereinigungsgesetz
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
 
   > SED-Unrechtsbereinigungsgesetz
 
@@ -4652,7 +5622,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > SED-Unrechtsbereinigungsgesetz
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
 
   > SED-Unrechtsbereinigungsgesetz
 
@@ -4670,7 +5640,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -4678,7 +5648,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -4696,7 +5666,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > -Verbesserung der Lebensbedingungen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
 
   > - Verbesserung der Lebensbedingungen
 
@@ -4704,7 +5674,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > - Verbesserung der Lebensbedingungen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
 
   > - Verbesserung der Lebensbedingungen
 
@@ -4722,7 +5692,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > Amtsleiter Herr Bageritz 0,320 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
 
   > Amtsleiter Herr Bageritz 0,260 VbE
 
@@ -4730,11 +5700,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > 0,260 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
 
   > 0,260 VbE
 
@@ -4745,6 +5715,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 611, Produkt)_
 
   > 0,260 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 611, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 0,260 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 603, Produkt)_
 
@@ -4761,7 +5736,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Es erfolgt eine 100%ige Kostenerstattung für die Leistungen nach dem SED-Unrechtsbereinigungsgesetz von derzeit 5 Zahlfällen
   > durch das Land.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
 
   > Es erfolgt eine 100%ige Kostenerstattung für die Leistungen nach dem SED-Unrechtsbereinigungsgesetz von derzeit 5 Zahlfällen
   > durch das Land.
@@ -4771,7 +5746,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
   > Es erfolgt eine 100%ige Kostenerstattung für die Leistungen nach dem SED-Unrechtsbereinigungsgesetz von derzeit 5 Zahlfällen
   > durch das Land.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 615, Produkt)_
 
   > Es erfolgt eine 100%ige Kostenerstattung für die Leistungen nach dem SED-Unrechtsbereinigungsgesetz von derzeit 5 Zahlfällen
   > durch das Land.
@@ -4792,7 +5767,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
   > -in der DDR politisch Verfolgte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 470, Produkt)_
 
   > -in der DDR politisch Verfolgte
 
@@ -4806,7 +5781,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 34511 Leistungen für Bildung und Teilhabe nach BKGG
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 17 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -4831,7 +5806,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   > Bedürftige Kinder sollen in der Freizeit nicht ausgeschlossen sein, sondern bei Sport, Spiel oder Kultur mitmachen. Deswegen
   > werden Kosten in Höhe von monatlich pauschal 15 €übernommen.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
 
   > Das Bildungspaket umfasst folgende Leistungen:
   > 1. Schulbedarf:
@@ -4877,7 +5852,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
 
   > Kinder, deren Eltern Wohngeld oder den Kinderzuschlag beziehen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
 
   > Das Bildungspaket umfasst folgende Leistungen:
   > 1. Schulbedarf:
@@ -4898,7 +5873,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   > Bedürftige Kinder sollen in der Freizeit nicht ausgeschlossen sein, sondern bei Sport, Spiel oder Kultur mitmachen. Deswegen
   > werden Kosten in Höhe von monatlich pauschal 15 € übernommen.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
 
   > Kinder, deren Eltern Wohngeld oder den Kinderzuschlag beziehen
 
@@ -4956,7 +5931,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   > Gesetzes zur Ermittlung von Regelbedarfen zur Änderung des Zweiten und Zwölften Buches Sozialgesetzbuch vom 24.03.2011
   > (BGBl. I S. 453)
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
 
   > Bundeskindergeldgesetz § 6b, Sozialgesetzbuch Zwölftes Buch (SGB XII) vom 27.12.2003, zuletzt geändert durch Artikel 3 des
   > Gesetzes zur Ermittlung von Regelbedarfen zur Änderung des Zweiten und Zwölften Buches Sozialgesetzbuch vom 24.03.2011
@@ -4968,7 +5943,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   > Gesetzes zur Ermittlung von Regelbedarfen zur Änderung des Zweiten und Zwölften Buches Sozialgesetzbuch vom 24.03.2011
   > (BGBl. I S. 453)
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
 
   > Bundeskindergeldgesetz § 6b, Sozialgesetzbuch Zwölftes Buch (SGB XII) vom 27.12.2003, zuletzt geändert durch Artikel 3 des
   > Gesetzes zur Ermittlung von Regelbedarfen zur Änderung des Zweiten und Zwölften Buches Sozialgesetzbuch vom 24.03.2011
@@ -4992,7 +5967,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -5000,7 +5975,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -5024,7 +5999,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   > 2018
   > Anzahl der Kinder Anzahl 793 850 900 900 900 900
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
 
   > Durch die Leistungen soll das menschenwürdige Existenzminimum von Kindern und Jugendlichen sowie von Schülern und
   > Schülerinnen im Bereich der gesellschaftlichen Teilhabe und Bildung sichergestellt werden.
@@ -5036,7 +6011,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   > Schülerinnen im Bereich der gesellschaftlichen Teilhabe und Bildung sichergestellt werden.
   > Anträge werden ab Vollständigkeit innerhalb von 4 Wochen bearbeitet.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
 
   > Durch die Leistungen soll das menschenwürdige Existenzminimum von Kindern und Jugendlichen sowie von Schülern und
   > Schülerinnen im Bereich der gesellschaftlichen Teilhabe und Bildung sichergestellt werden.
@@ -5056,17 +6031,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Anzahl der Kinder Anzahl 803 900 900 900 900 900
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 583, Produkt)_
-
-  > Grundzahlen               Einheit                Plan 2022    Plan 2023    Plan 2024    Plan 2025     Plan 2026
-  >                                       2021
-  > Anzahl der Kinder         Anzahl           599          900          900          900           900           900
 
 #### Personal
 
@@ -5074,7 +6043,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
 
   > Amtsleiter Herr Bageritz 2,465 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
 
   > Amtsleiter Herr Bageritz 3,215 VbE
 
@@ -5082,11 +6051,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
 
   > 2,945 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
 
   > 5,195 VbE
 
@@ -5098,6 +6067,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
 
   > 5,285 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 613, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 5,285 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 605, Produkt)_
 
   > Amtsleiter Herr Bageritz
@@ -5108,7 +6082,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
 
 #### Erlaeuterung
 
-- **2025** – 34511 - Bildung und Teilhabe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 53, Vorbericht)_
+- **2025** – 34511 - Bildung und Teilhabe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 53, Vorbericht)_
 
   > 34511 - Bildung und Teilhabe
   >
@@ -5166,7 +6140,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   >
   > Belastung LK
 
-- **2025** – 34511 - Bildung und Teilhabe (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 54, Vorbericht)_
+- **2025** – 34511 - Bildung und Teilhabe (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 54, Vorbericht)_
 
   > 2.500,0
   >
@@ -5316,7 +6290,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   > davon ausgegangen, dass die Anzahl der ukrainischen Flüchtlinge mit Leistungsbezug AsylbLG
   > im unteren zweistelligen Bereich liegt.
 
-- **2025** – 34511 - Bildung und Teilhabe (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 55, Vorbericht)_
+- **2025** – 34511 - Bildung und Teilhabe (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 55, Vorbericht)_
 
   > Die Schätzung für 2025 ist jedoch vor dem Hintergrund schwierig, da die weltweite Entwicklung
   > von Krisen und Kriegen nicht absehbar ist. Eine Prognose für 2025 hat bisher weder das Land
@@ -5352,7 +6326,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   > für die Einführung der digitalen Akte (Enaio) und im Bereich Aufenthalt von Ausländern 400,0
   > TEUR für die Umstellung der Fachsoftware eingestellt.
 
-- **2025** – 34511 - Bildung und Teilhabe (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 56, Vorbericht)_
+- **2025** – 34511 - Bildung und Teilhabe (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 56, Vorbericht)_
 
   > in EUR
   >
@@ -5400,13 +6374,111 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
   >
   > Plan 2025
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Kinder | Anzahl | 803 | 900 | 900 | 900 | 900 | 900 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 583, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Kinder | Anzahl | 599 | 900 | 900 | 900 | 900 | 900 |
+
+- **2025** – Tabelle S. 54 Nr. 1 – 34511 - Bildung und Teilhabe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 54, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 06-2 - Ausländeramt – Erträge | 13.190.226,09 | 13.607.300 | 18.296.300 |
+| 06-2 - Ausländeramt – Aufwendungen | 12.570.790,24 | 13.747.000 | 18.417.600 |
+| 06-2 - Ausländeramt – Budget - Zuschuss/Überschuss | 619.435,85 | -139.700 | -121.300 |
+
+- **2025** – Tabelle S. 54 Nr. 2 – 34511 - Bildung und Teilhabe – Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 54, Vorbericht)_
+
+
+| Anzahl | Erg. 2022 (incl. Ukraine) | Erg. 2023 (incl. Ukraine) | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|
+| lfd. BGs | 1.737 | 1.245 | 620 | 800 |
+| Personen | 3.099 | 1.779 | 831 | 1.200 |
+| Zugänge | 2.462 | 1.046 | 400 | 600 |
+
+- **2025** – Tabelle S. 54 Nr. 3 – 34511 - Bildung und Teilhabe – Entwicklung der Transferaufwendungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 54, Vorbericht)_
+
+
+| TEUR | Erg. 2022 | Erg. 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|
+| Transferaufwendungen | 11.577,0 | 12.147,8 | 13.376,8 | 17.495,5 |
+
+- **2025** – Tabelle S. 56 Nr. 1 – 34511 - Bildung und Teilhabe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 56, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 06-3 - Stabstelle Soziale Steuerung – Erträge | 13.556.020,55 | 10.537.600 | 9.985.600 |
+| 06-3 - Stabstelle Soziale Steuerung – Aufwendungen | 21.937.900,39 | 19.758.400 | 22.233.500 |
+| 06-3 - Stabstelle Soziale Steuerung – Budget - Zuschuss/Überschuss | -8.381.879,84 | -9.220.800 | -12.247.900 |
+
+- **2025** – Tabelle S. 56 Nr. 2 – 34511 - Bildung und Teilhabe –  Produkt 35172 – Stabstelle Soziale Steuerung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 56, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 35172 – Stabstelle Soziale Steuerung – Erträge | 256.697,74 | 307.600 | 453.600 |
+| 35172 – Stabstelle Soziale Steuerung – Aufwendungen | 332.334,60 | 436.900 | 633.500 |
+| 35172 – Stabstelle Soziale Steuerung – Budget - Zuschuss/Überschuss | -75.636,86 | -129.300 | -179.900 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 617, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der bearbeiteten Fälle | Anzahl | 1878 | 1750 | 1900 | 1900 | 1900 | 1900 |
+| Klassenfahrten (Monatsdurchschnitt) | Anzahl | 39 | 40 | 40 | 40 | 40 | 40 |
+| Schulbedarf (Monatsdurchschnitt) | Anzahl | 85 | 140 | 140 | 140 | 140 | 140 |
+| Schülerbeförderung (Monatsdurchschnitt) | Anzahl | 1 | 25 | 5 | 5 | 5 | 5 |
+| Lernförderung (Monatsdurchschnitt) | Anzahl | 4 | 25 | 8 | 8 | 8 | 8 |
+| Mittagessen (Monatsdurchschnitt) | Anzahl | 111 | 570 | 120 | 120 | 120 | 120 |
+| Teilhabe am kulturellen u. sozialen Leben (Monatsdurchschnitt) | Anzahl | 45 | 180 | 50 | 50 | 50 | 50 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 613, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der bearbeiteten Fälle | Anzahl | 1767 | 1900 | 2050 | 2050 | 2050 | 2050 |
+| Klassenfahrten (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 46 | 40 | 50 | 50 | 50 | 50 |
+| Schulbedarf (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 137 | 140 | 150 | 150 | 150 | 150 |
+| Schülerbeförderung (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 1 | 5 | 3 | 3 | 3 | 3 |
+| Lernförderung (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 5 | 8 | 10 | 10 | 10 | 10 |
+| Mittagessen (Monatsdurchschnitt) | Anzahl | 114 | 120 | 130 | 130 | 130 | 130 |
+| Teilhabe am kulturellen u. sozialen Leben (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 34 | 50 | 50 | 50 | 50 | 50 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 605, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der bearbeiteten Fälle | Anzahl | 1.442 | 1.900 | 1.700 | 1.700 | 1.700 | 1.700 |
+| Klassenfahrten (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 40 | 50 | 50 | 50 | 50 | 50 |
+| Schulbedarf (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 116 | 150 | 130 | 130 | 130 | 130 |
+| Schülerbeförderung (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 1 | 3 | 3 | 3 | 3 | 3 |
+| Lernförderung (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 5 | 8 | 8 | 8 | 8 | 8 |
+| Mittagessen (Monatsdurchschnitt) | Anzahl | 108 | 130 | 130 | 130 | 130 | 130 |
+| Teilhabe am kulturellen u. sozialen Leben (Monatsdurchschnitt Anzahl Kinder) | Anzahl | 28 | 40 | 40 | 40 | 40 | 40 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 559, Produkt)_
 
   > Kinder, deren Eltern Wohngeld oder den Kinderzuschlag beziehen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 473, Produkt)_
 
   > Kinder, deren Eltern Wohngeld oder den Kinderzuschlag beziehen
 
@@ -5420,7 +6492,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 �
 
 ### Produkt 34611 Wohngeld
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -5428,7 +6500,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Leistungen nach dem Wohngeldgesetz
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
 
   > Leistungen nach dem Wohngeldgesetz
 
@@ -5440,11 +6512,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Menschen mit geringem Einkommen sollen durch einen Zuschuss zu den Unterkunftskosten entlastet werden
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
 
   > Leistungen nach dem Wohngeldgesetz
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
 
   > Menschen mit geringem Einkommen sollen durch einen Zuschuss zu den Unterkunftskosten entlastet werden
 
@@ -5466,7 +6538,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Wohngeldgesetz, SGB I und X
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
 
   > Wohngeldgesetz, SGB I und X
 
@@ -5474,7 +6546,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Wohngeldgesetz, SGB I und X
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
 
   > Wohngeldgesetz, SGB I und X
 
@@ -5492,7 +6564,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -5500,7 +6572,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -5514,17 +6586,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Zahlfälle Anzahl 802 1.100 1.100 1.100 1.100 1.100
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 586, Produkt)_
-
-  > Grundzahlen               Einheit                 Plan 2022    Plan 2023    Plan 2024     Plan 2025     Plan 2026
-  >                                       2021
-  > Zahlfälle                 Anzahl            884        1.100        1.100         1.100         1.100         1.100
 
 #### Personal
 
@@ -5532,7 +6598,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiter Herr Bageritz 6,310 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
 
   > Amtsleiter Herr Bageritz 6,215 VbE
 
@@ -5540,11 +6606,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 6,215 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
 
   > 13,015 VbE
 
@@ -5555,6 +6621,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 616, Produkt)_
 
   > 15,170 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 616, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 15,170 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 608, Produkt)_
 
@@ -5575,7 +6646,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > 2018
   > Zahlfälle Anzahl 824 1.000 1.100 1.100 1.100 1.100
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
 
   > Die Zahlung der Leistung erfolgt direkt aus dem Landeshaushalt. Der Teilergebnishaushalt beinhaltet somit nur die
   > Verwaltungskosten.
@@ -5585,7 +6656,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Die Zahlung der Leistung erfolgt direkt aus dem Landeshaushalt. Der Teilergebnishaushalt beinhaltet somit nur die
   > Verwaltungskosten.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
 
   > Die Zahlung der Leistung erfolgt direkt aus dem Landeshaushalt. Der Teilergebnishaushalt beinhaltet somit nur die
   > Verwaltungskosten.
@@ -5600,13 +6671,50 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Die Zahlung der Leistung erfolgt direkt aus dem Landeshaushalt. Der Teilergebnishaushalt beinhaltet somit nur die
   > Verwaltungskosten.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Zahlfälle | Anzahl | 802 | 1.100 | 1.100 | 1.100 | 1.100 | 1.100 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 586, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Zahlfälle | Anzahl | 884 | 1.100 | 1.100 | 1.100 | 1.100 | 1.100 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 620, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Zahlfälle | Anzahl | 1.059 | 1.100 | 1.000 | 1.000 | 1.000 | 1.000 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 616, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Zahlfälle | Anzahl | 1184 | 1000 | 1100 | 1100 | 1100 | 1100 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 608, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Zahlfälle | Anzahl | 1.157 | 1.250 | 1.250 | 1.250 | 1.250 | 1.250 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 562, Produkt)_
 
   > Menschen mit geringem Einkommen sollen durch einen Zuschuss zu den Unterkunftskosten entlastet werden
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 476, Produkt)_
 
   > Menschen mit geringem Einkommen sollen durch einen Zuschuss zu den Unterkunftskosten entlastet werden
 
@@ -5620,7 +6728,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 35171 Sonstige soziale Angelegenheiten - Schuldnerberatung
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -5645,7 +6753,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Aufnahme, Entgegennahme sowie Prüfung und Weiterbildung von Anträgen auf Leistungen aus der gesetzlichen
   > Rentenversicherung
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
 
   > 1. Schuldnerberatung (2 anerkannte und zugelassene Insolvenzberatungsstellen)
   >  Sitz: 06108 Halle, Hansering 19 und 06217 Merseburg, Domstraße 4
@@ -5683,7 +6791,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > b) Erwerbsfähige mit Eingliederungsvereinbarung
   > c) nicht Erwerbsfähige
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
 
   > Schuldnerberatung (2 anerkannte und zugelassene Insolvenzberatungsstellen)
   > Sitz: 06108 Halle, Hansering 19 und 06217 Merseburg, Domstraße 4
@@ -5699,7 +6807,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Kompetenzerwerb (verantwortungsvoller Umgang mit dem Geld)
   > - Vorbereitung von Verbraucherinsolvenzverfahren
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
 
   > Einwohner und Bürger des Landkreises mit Schulden
   > a) Erwerbsfähige ohne Eingliederungsvereinbarung
@@ -5753,7 +6861,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > VO zur Insolvenzordnung, § 8 Abs. 1 Nr. 3 RDG
   > 2. § 93 SGB IV
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
 
   > 1. SGB I §§ 38 und 39, SGB II § 16 Abs. 2, SGB XII §§ 3 und 11 Abs. 5, § 305 Abs. 1 Nr. 1, Abs. 4 Insolvenzordnung,
   > Ausführungs-VO zur Insolvenzordnung, § 8 Abs. 1 Nr. 3 RDG
@@ -5764,7 +6872,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > SGB I §§ 38 und 39, SGB II § 16 Abs. 2, SGB XII §§ 3 und 11 Abs. 5, § 305 Abs. 1 Nr. 1, Abs. 4 Insolvenzordnung, Ausführungs-VO
   > zur Insolvenzordnung, § 8 Abs. 1 Nr. 3 RDG
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
 
   > SGB I §§ 38 und 39, SGB II § 16 Abs. 2, SGB XII §§ 3 und 11 Abs. 5, § 305 Abs. 1 Nr. 1, Abs. 4 Insolvenzordnung, Ausführungs-VO
   > zur Insolvenzordnung, § 8 Abs. 1 Nr. 3 RDG
@@ -5786,7 +6894,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Pflichtaufgabe im übertragenen Wirkungskreis bei Insolvenzberatung
   > Pflichtaufgabe im eigenen Wirkungskreis für Schuldnerberatung und Versicherungsangelegenheiten
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
 
   > Pflichtaufgabe im übertragenen Wirkungskreis bei Insolvenzberatung
   > Pflichtaufgabe im eigenen Wirkungskreis für Schuldnerberatung und Versicherungsangelegenheiten
@@ -5796,7 +6904,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Pflichtaufgabe im übertragenen Wirkungskreis bei Insolvenzberatung
   > Pflichtaufgabe im eigenen Wirkungskreis für Schuldnerberatung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
 
   > Pflichtaufgabe im übertragenen Wirkungskreis bei Insolvenzberatung
   > Pflichtaufgabe im eigenen Wirkungskreis für Schuldnerberatung
@@ -5824,7 +6932,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Bedarf auch operativ einen Termin
   > 2. zeitnahe Vermittlung eines Beratungstermins
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
 
   > 1. - Sicherung der wirtschaftlichen Existenz
   >  - Abbau von Vermittlungshemmnissen
@@ -5845,7 +6953,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - im Rahmen der Krisenintervention (bspw. bei Versorgungseinstellung) erhalten Schuldner innerhalb von 3 Tagen und bei
   > Bedarf auch operativ einen Termin
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
 
   > - Sicherung der wirtschaftlichen Existenz
   > - Abbau von Vermittlungshemmnissen
@@ -5877,7 +6985,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -5891,30 +6999,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Verfahren Anzahl 299 280 300 320 330 340
   > Soziale Beratung Anzahl 269 420 450 450 450 450
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 589, Produkt)_
-
-  > Grundzahlen                  Einheit                    Plan 2022     Plan 2023     Plan 2024   Plan 2025     Plan 2026
-  >                                            2021
-  > Eingliederungsvereinbarung
-  >                                 Anzahl           10            20           20          20            20           20
-  > § 16a SGB II
-  > Ausstellung der Bescheini-
-  > gung zur Errichtung eines
-  >                                 Anzahl          113           200          200         200           200          200
-  > Pfändungsschutzkonto gem. §
-  > 850k ZPO
-  > Insolvenzberatungsfälle &
-  >                                 Anzahl          262           320          320         330           340          350
-  > gerichtl. Verfahren
-  > Soziale Beratung                Anzahl          314           450          450         450           450          450
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 565, Produkt)_
 
   > Amtsleiter Herr Bageritz 7,400 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
 
   > Amtsleiter Herr Bageritz 6,390 VbE
 
@@ -5922,11 +7013,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 6,390 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
 
   > Amtsleiter Herr Bageritz
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
 
   > 6,390 VbE
 
@@ -5937,6 +7028,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 619, Produkt)_
 
   > 6,690 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 619, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Bageritz 6,690 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 611, Produkt)_
 
@@ -5968,7 +7064,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > gerichtl. Verfahren
   > Soziale Beratung Anzahl 269 338 420 425 420 423
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
 
   > Als vom Land anerkannte Insolvenzberatungsstellen erhält die Schuldnerberatungsstelle fallzahlenabhängige Zuschüsse vom Land
   > Sachsen-Anhalt.
@@ -5978,7 +7074,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Als vom Land anerkannte Insolvenzberatungsstellen erhält die Schuldnerberatungsstelle fallzahlenabhängige Zuschüsse vom Land
   > Sachsen-Anhalt.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
 
   > Als vom Land anerkannte Insolvenzberatungsstellen erhält die Schuldnerberatungsstelle fallzahlenabhängige Zuschüsse vom Land
   > Sachsen-Anhalt.
@@ -5993,6 +7089,54 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Als vom Land anerkannte Insolvenzberatungsstellen erhält die Schuldnerberatungsstelle fallzahlenabhängige Zuschüsse vom Land
   > Sachsen-Anhalt.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Eingliederungsvereinbarung § 16a SGB II | Anzahl | 31 | 34 | 20 | 20 | 20 | 20 |
+| Ausstellung der Bescheinigung zur Errichtung eines Pfändungsschutzkonto gem. § 850k ZPO | Anzahl | 185 | 170 | 200 | 180 | 200 | 180 |
+| Insolvenzberatungsfälle & gerichtl. Verfahren | Anzahl | 299 | 280 | 300 | 320 | 330 | 340 |
+| Soziale Beratung | Anzahl | 269 | 420 | 450 | 450 | 450 | 450 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 589, Produkt)_
+
+
+| Grundzahlen | Ein | heit | Ergebnis 2021 | Plan 2022 | Plan 20 | 23 | Plan 2 | 024 | Plan 20 | 25 | Plan 20 | 26 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Eingliederungsvereinbarung § 16a SGB II |  | Anzahl | 10 | 20 | 20 |  | 20 |  | 20 |  | 20 |  |
+| Ausstellung der Bescheini- gung zur Errichtung eines Pfändungsschutzkonto gem. 850k ZPO | § | Anzahl | 113 | 200 | 200 |  | 200 |  | 200 |  | 200 |  |
+| Insolvenzberatungsfälle & gerichtl. Verfahren |  | Anzahl | 262 | 320 | 320 |  | 330 |  | 340 |  | 350 |  |
+| Soziale Beratung |  | Anzahl | 314 | 450 | 450 |  | 450 |  | 450 |  | 450 |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 623, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| § 16a SGB II | Anzahl | 0 | 20 | 15 | 15 | 15 | 15 |
+| Ausstellung der gung zur Errichtung eines Pfändungsschutzkonto § 850k ZPO | Anzahl | 158 | 200 | 150 | 150 | 150 | 150 |
+| Insolvenzberatungsfälle gerichtl. Verfahren | Anzahl | 252 | 320 | 280 | 280 | 280 | 280 |
+| Soziale Beratung | Anzahl | 211 | 450 | 200 | 200 | 200 | 200 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 619, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Gläubiger | Anzahl | 2209 | 2250 | 2250 | 2250 | 2250 | 2250 |
+| Insolvenzberatungsfälle | Anzahl | 208 | 230 | 230 | 230 | 230 | 230 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 611, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Gläubiger | Anzahl | 2.450 | 2.250 | 2.500 | 2.500 | 2.500 | 2.500 |
+| Insolvenzberatungsfälle | Anzahl | 225 | 230 | 230 | 230 | 230 | 230 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 565, Produkt)_
@@ -6003,7 +7147,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > c) nicht Erwerbsfähige
   > 2. Einwohner und Büger des Landkreises in Angelegenheiten der Rentenversicherung
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 479, Produkt)_
 
   > 1. Einwohner und Bürger des Landkreises mit Schulden
   > a) Erwerbsfähige ohne Eingliederungsvereinbarung
@@ -6024,11 +7168,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ## 06-2 Ausländeramt
 
-Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 86 · 2026: 76 · 2027: 66
+Texte je Jahr: 2020: 25 · 2021: 30 · 2022: 6 · 2023: 61 · 2024: 6 · 2025: 91 · 2026: 95 · 2027: 79
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 06-2 – Ausländeramt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 19, Amt)_
+- **2020** – 06-2 – Ausländeramt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 19, Vorbericht)_
 
   > Erträge 6.984.327,57 8.183.300 8.416.600 233.300
   > Aufwendungen 6.993.869,82 8.260.600 8.576.100 315.500
@@ -6058,7 +7202,18 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
   > passt wurden.
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
-- **2021** – 06-2 – Ausländeramt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 55, Vorbericht)_
+- **2020** – 06-2 – Ausländeramt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 19, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+| 06-3 – Stabstelle Soziale |  |  |  |  |
+| Steuerung |  |  |  |  |
+| Erträge | 1.160.006,77 | 1.305.900 | 1.306.300 | 400 |
+| Aufwendungen | 726.022,54 | 872.700 | 869.400 | -3.300 |
+| Budget - Zuschuss/Überschuss | 433.984,23 | 433.200 | 436.900 | 3.700 |
+
+- **2021** – 06-2 – Ausländeramt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 55, Vorbericht)_
 
   > Erträge 7.050.876,58 8.416.600 8.194.900
   > Aufwendungen 6.993.869,82 8.576.100 8.320.300
@@ -6076,7 +7231,7 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
   > TEUR Ist 2017 Ist 2018 Ist 2019 NT 2020 Plan 2021
   > Transferaufwendungen 11.875,4 7.749,3 6.709,7 8.261,3 8.007,6
 
-- **2021** – Transferaufwendungen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 55, Vorbericht)_
+- **2021** – Transferaufwendungen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 55, Vorbericht)_
 
   > 15.000,0
   > 10.000,0
@@ -6106,7 +7261,37 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
   > und Kalenderjahr übersteigen.
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2022** – 06-2 Ausländeramt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 51, Budget)_
+- **2021** – bar. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 55, Vorbericht)_
+
+
+| in EUR 06-2 – Ausländeramt | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 7.050.876,58 | 8.416.600 | 8.194.900 |
+| Aufwendungen | 6.993.869,82 | 8.576.100 | 8.320.300 |
+| Budget - Zuschuss/Überschuss | 57.006,76 | -159.500 | -125.400 |
+
+- **2021** – Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 55, Vorbericht)_
+
+
+| Anzahl | Ist 2017 | Ist 2018 |  | Ist 2019 Plan 2020 | Stand 31.07.2020 | Plan 2021 |
+|---|---|---|---|---|---|---|
+| lfd. BGs | 596 | 465 | 326 | 380 | 409 | 380 |
+| Personen | 895 | 691 | 645 | 600 | 633 | 600 |
+| Zugänge | 449 | 369 | 252 | 250 | 218 | 250 |
+
+- **2021** – Anzahl            Ist 2017    Ist 2018  Ist 2019 Plan 2020 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 55, Vorbericht)_
+
+
+|  |  |  |  |  |  |  |  | 31.07.2020 |  |  | 2021 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| lfd. BGs | 596 |  | 465 | 326 |  | 380 |  | 409 |  |  | 380 |
+| Personen | 895 |  | 691 | 645 |  | 600 |  | 633 |  |  | 600 |
+| Zugänge | 449 |  | 369 | 252 |  | 250 |  | 218 |  |  | 250 |
+| Entwicklung der Transferaufwendungen |  |  |  |  |  |  |  |  |  |  |  |
+| TEUR |  | Ist 2017 |  |  | Ist 2018 |  | Ist 2019 |  | NT 2020 | Plan 2021 |  |
+| Transferaufwendungen |  |  | 11.875,4 | 7.749,3 |  | 6.709,7 |  | 8.261,3 |  |  | 8.007,6 |
+
+- **2022** – 06-2 Ausländeramt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 51, Vorbericht)_
 
   > 06-2 – Ausländeramt
   > Erträge 7.163.757,86 8.194.900 8.860.700
@@ -6133,7 +7318,39 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
   > 0
   > Ist 2018 Ist 2019 Ist 2020 Plan 2021 Plan 2022
 
-- **2022** – 06-2 Ausländeramt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 52, Budget)_
+- **2022** – Tabelle S. 51 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 51, Vorbericht)_
+
+
+| in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|
+| 06-2 – Ausländeramt |  |  |  |
+| Erträge | 7.163.757,86 | 8.194.900 | 8.860.700 |
+| Aufwendungen | 7.714.094,86 | 8.320.300 | 8.929.200 |
+| Budget - Zuschuss/Überschuss | -550.337,00 | -125.400 | -68.500 |
+
+- **2022** – Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 51, Vorbericht)_
+
+
+|  |  |  |  |  | Stand |  |
+|---|---|---|---|---|---|---|
+| Anzahl | Ist 2018 | Ist 2019 | Ist 2020 | Plan 2021 |  | Plan 2022 |
+|  |  |  |  |  | 30.06.21 |  |
+| lfd. BGs | 465 | 326 | 380 | 380 | 351 | 380 |
+| Personen | 691 | 645 | 591 | 600 | 569 | 600 |
+| Zugänge | 369 | 252 | 309 | 250 | 121 | 250 |
+
+- **2022** – Entwicklung der Transferaufwendungen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 51, Vorbericht)_
+
+
+| TEUR | Ist 2018 | Ist 2019 | Ist 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|---|
+| Transferaufwendungen | 7.749,3 | 6.709,7 | 7.463,2 | 8.007,6 | 8.602,9 |
+
+- **2022** – Säulendiagramm "Transferaufwendungen" Ist 2018–Plan 2022 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 51, Vorbericht)_
+
+  > Säulendiagramm "Transferaufwendungen" (TEUR), Ist 2018 bis Plan 2022. Werte = Tabelle "Entwicklung der Transferaufwendungen" S. 51.
+
+- **2022** – 06-2 Ausländeramt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 52, Vorbericht)_
 
   > Die Planung erfolgt unter Berücksichtigung eigener Schätzungen. Im Jahr 2022 wird
   > durchschnittlich mit 600 Leistungsberechtigten nach dem AsylbLG gerechnet. Mit Stichtag
@@ -6158,16 +7375,45 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
   > und Kalenderjahr übersteigen. Dies kann bis zu vier Jahre dauern.
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
 
-- **2024** – 06-2 Ausländeramt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 53, Amt)_
+- **2024** – 06-2 Ausländeramt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 53, Vorbericht)_
 
   > Der Zuschuss im Budget 06-2 erhöht sich zum Vorjahr um 37,4 TEUR.
   > ► Hilfen für Asylbewerber Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge (incl. Ukraine) Entwicklung der Transferaufwendungen
 
-- **2024** – Transferaufwendungen Asyl _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 54, Amt)_
+- **2024** – 06-2 Ausländeramt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 53, Vorbericht)_
+
+
+| Anzahl | Ergebnis 2021 | Ergebnis 2022<br>(incl. Ukraine) | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| lfd. BGs | 521 | 1.737 | 650 | 620 |
+| Personen | 826 | 952 | 1.000 | 831 |
+| Zugänge | 282 | 2.462 | 530 | 400 |
+
+- **2024** – 06-2 Ausländeramt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 53, Vorbericht)_
+
+
+| TEUR | Ergebnis 2021 | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| Transferaufwendungen | 7.460,2 | 11.577,0 | 15.487,0 | 13.376,8 |
+
+- **2024** – Transferaufwendungen Asyl _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 54, Vorbericht)_
 
   > Die Planung erfolgt unter Berücksichtigung eigener Schätzungen auf Grundlage der aktuellen Zugangszahlen und Leistungsgewährungsfälle aus dem Jahr 2023. Somit wird im Jahr 2024 durchschnittlich mit 620 Bedarfsgemeinschaften nach dem AsylbLG gerechnet, dabei wird davon ausgegangen, dass die Anzahl der ukrainischen Flüchtlinge mit Leistungsbezug AsylbLG im unteren zweistelligen Bereich liegt. Bis zum Stichtag 31.12.2022 waren durchschnittlich 952 Personen (inkl. Ukraine) im Leistungsbezug, wobei hier jedoch der Sondereffekt des Ukraine- Krieges zum Tragen kommt. Die Schätzung für 2024 ist jedoch vor dem Hintergrund der aktuell steigenden Zuweisungszahlen (ohne Ukraine) schwierig. Derzeitig geht das Land Sachsen-Anhalt prognostisch von einer Flüchtlingszahl im Jahr 2023 von ca. 6.500 Personen aus, Tendenz steigend. Die Aufwendungen für die zugewiesenen Personen nach § 1 Abs. 1 Satz 1 Nr. 5 bis 8 Aufnahmegesetz (AufnG) werden vom Land in Form einer vierteljährlichen Pauschale pro Person erstattet. Die Fallpauschale pro Person wurde für das Jahr 2022 auf 11.200 EUR festgesetzt. Informationen über eine Änderung der Fallpauschale für 2023 oder 2024 liegen derzeit nicht vor. Die durchschnittlichen Kosten pro Person im Jahr 2024 liegen jedoch unter Zugrundelegung der Planzahlen im Landkreis mit 14.292,18 EUR weit über dieser Fallpauschale. Damit ist die Fallpauschale nicht auskömmlich. Da es sich um Leistungen des übertragenen Wirkungskreises handelt, wird dennoch von einer vollständigen Kostenerstattung ausgegangen, so dass die Erträge entsprechend angepasst wurden. Gesondert vom Land werden zudem nach § 2 Abs. 2 S. 4 AufnG für diesen Personenkreis die nachgewiesenen notwendigen Kosten für Leistungen bei Krankheit, Schwangerschaft, Geburt und Hilfe zur Pflege erstattet, soweit sie einen Betrag von 10.000 EUR je Person und Kalenderjahr übersteigen. Dies kann bis zu vier Jahre dauern. Das Land Sachsen-Anhalt richtet beginnend ab 01.11.2023 in Merseburg eine vorübergehende zeitlich befristete Außenstelle der zentralen Anlaufstelle für Asylbewerber (ZAST) mit 250 Plätzen ein. Der Betrieb der Einrichtung obliegt dem Land. Der Landkreis Saalekreis ist für die Gewährung des persönlichen notwendigen Bedarfes, der Krankenhilfe und der sonstigen Leistungen nach dem Asylbewerberleistungsgesetz zuständig. Die Kosten werden seitens des Landes Sachsen-Anhalt nach § 2 Abs. 3 des Aufnahmegesetzes erstattet.
 
-- **2026** – Summe Aufwendungen Bildung und _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Amt)_
+- **2024** – Transferaufwendungen Asyl (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 54, Vorbericht)_
+
+
+| in EUR | Ergebnis 2022 | Plan 2023 |  | Plan 2024 |
+|---|---|---|---|---|
+| 06-3 - Stabstelle Soziale Steuerung<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 13.248.963,35 | 10.795.400 | 10.537.600 |  |
+|  | 20.432.238,70 | 19.381.800 | 19.761.200 |  |
+|  | -7.183.275,35 | -8.586.400 | -9.223.600 |  |
+
+- **2024** – Transferaufwendungen Asyl (Säulendiagramm) [aus Grafik abgelesen] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 54, Vorbericht)_
+
+  > Säulendiagramm „Transferaufwendungen Asyl“, y-Achse 0,0–20.000,0 (TEUR), abgelesen: Erg. 2021 rund 7.300; Erg. 2022 rund 11.500; Plan 2023 rund 15.300; Plan 2024 rund 13.300.
+
+- **2026** – Summe Aufwendungen Bildung und _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Vorbericht)_
 
   > Summe Aufwendungen Bildung und
   > Teilhabe 2.182,3 2.340,0 2.650,0 2.738,5
@@ -6191,7 +7437,7 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
   > Budget - Zuschuss/Überschuss -57.539,39 -117.700 -443.100
   > Der Zuschuss im Budget 06-2 erhöht sich um 325,4 TEUR.
 
-- **2026** – Hilfen für Asylbewerber _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Amt)_
+- **2026** – Hilfen für Asylbewerber _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Vorbericht)_
 
   >  Hilfen für Asylbewerber
   > Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge
@@ -6202,13 +7448,31 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
   > Personen 1.779 1.909 1.200 1.200
   > Zugänge 1.046 870 600 600
 
-- **2026** – Entwicklung der sozialen Leistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Amt)_
+- **2026** – Entwicklung der sozialen Leistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Vorbericht)_
 
   > Entwicklung der sozialen Leistungen
   > TEUR Erg. 2023 Erg. 2024 Plan 2025 Plan 2026
   > Transferaufwendungen 12.147,8 15.674,9 17.495,5 17.908,9
 
-- **2026** – Entwicklung der sozialen Leistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 58, Amt)_
+- **2026** – Tabelle zu: Hilfen für Asylbewerber _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Vorbericht)_
+
+
+| Erg. 2023 Erg. 2024 |  |  |  |  |
+|---|---|---|---|---|
+| Anzahl Plan 2025 Plan | 2026 |  |  |  |
+| (incl. Ukraine) (incl. Ukraine) |  |  |  |  |
+| lfd. BGs | 1.245 | 1.275 | 800 | 800 |
+| Personen | 1.779 | 1.909 | 1.200 | 1.200 |
+| Zugänge | 1.046 | 870 | 600 | 600 |
+
+- **2026** – Tabelle zu: Entwicklung der sozialen Leistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 57, Vorbericht)_
+
+
+| TEUR Erg. 2023 Erg. 2024 Plan 2025 Plan 2026 |  |  |  |  |
+|---|---|---|---|---|
+| Transferaufwendungen | 12.147,8 | 15.674,9 | 17.495,5 | 17.908,9 |
+
+- **2026** – Entwicklung der sozialen Leistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 58, Vorbericht)_
 
   > Transferaufwendungen Asyl in TEUR
   > 20.000,0
@@ -6250,25 +7514,18 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 06-2 - Ausländeramt
-  > Erträge 16.060.212,92 17.870.000 19.396.100
-  > Aufwendungen 16.464.242,85 18.313.100 19.510.600
-  > Budget - Zuschuss/Überschuss -404.029,93 -443.100 -114.500
   > Der Zuschuss im Budget 06-2 verringert sich um 328,6 TEUR.
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt > Hilfen für Asylbewerber _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
 
   > Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge
-  > Erg. 2024
-  > Anzahl Erg. 2025 Plan 2026 Plan 2027
-  > (incl. Ukraine)
-  > lfd. BGs 1.275 866 800 1.000
-  > Personen 1.909 1.355 1.200 1.300
-  > Zugänge 870 301 600 300
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt > Hilfen für Asylbewerber _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
+
   > Entwicklung der sozialen Leistungen
-  > TEUR Erg. 2024 Erg. 2025 Plan 2026 Plan 2027
-  > Transferaufwendungen 15.674,9 15.979,8 18.008,9 19.148,7
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt > Hilfen für Asylbewerber _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
+
   > Transferaufwendungen Asyl in TEUR
   > 20.000,0
   > 18.000,0
@@ -6282,6 +7539,38 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
   > 2.000,0
   > 0,0
   > Erg. 2024 Erg. 2025 Plan 2026 Plan 2027
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 06-2 - Ausländeramt |  |  |  |
+| Erträge | 16.060.212,92 | 17.870.000 | 19.396.100 |
+| Aufwendungen | 16.464.242,85 | 18.313.100 | 19.510.600 |
+| Budget - Zuschuss/Überschuss | -404.029,93 | -443.100 | -114.500 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt > Hilfen für Asylbewerber > Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
+
+
+| Anzahl | Erg. 2024<br>(incl. Ukraine) | Erg. 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|
+| lfd. BGs | 1.275 | 866 | 800 | 1.000 |
+| Personen | 1.909 | 1.355 | 1.200 | 1.300 |
+| Zugänge | 870 | 301 | 600 | 300 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt > Hilfen für Asylbewerber > Entwicklung der sozialen Leistungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
+
+
+| TEUR | Erg. 2024 | Erg. 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|
+| Transferaufwendungen | 15.674,9 | 15.979,8 | 18.008,9 | 19.148,7 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt > Hilfen für Asylbewerber > Transferaufwendungen Asyl in TEUR _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 63, Vorbericht)_
+
+  > Titel: Transferaufwendungen Asyl in TEUR (Säulendiagramm)
+  > Achse x: Erg. 2024, Erg. 2025, Plan 2026, Plan 2027; Achse y: 0,0 bis 20.000,0
+  > Werte: im Diagramm nicht gedruckt; dieselben Werte stehen in der Tabelle „Entwicklung der sozialen Leistungen“ auf derselben Seite (15.674,9 / 15.979,8 / 18.008,9 / 19.148,7).
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-2 Ausländeramt > Hilfen für Asylbewerber _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 64, Vorbericht)_
 
@@ -6341,7 +7630,7 @@ Texte je Jahr: 2020: 22 · 2021: 24 · 2022: 2 · 2023: 61 · 2024: 2 · 2025: 8
 
 ### Produkt 12272 Staatsangehörigkeitsangelegenheiten
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -6354,7 +7643,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Bearbeitung von Anträgen auf Beibehaltung, Verzicht und Ausschlagung der deutschen Staatsangehörigkeit
   > -Vorbereitung und Durchführung von feierlichen Einbürgerungsveranstaltungen mindestens 2x jährlich
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
 
   > - Prüfung des Besitzes, Erwerbes, Verlustes und der Rücknahme der deutschen Staatsangehörigkeit sowie der Rechtsstellung als
   > Deutscher ohne deutsche
@@ -6377,7 +7666,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Deutsche im Sinne des Grundgesetzes und Ausländer/-innen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
 
   > - Prüfung des Besitzes, Erwerbes, Verlustes und Rücknahme der deutschen Staatsangehörigkeit sowie der Rechtsstellung als
   > Deutscher ohne deutsche Staatsangehörigkeit
@@ -6386,7 +7675,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Bearbeitung von Anträgen auf Beibehaltung, Verzicht und Ausschlagung der deutschen Staatsangehörigkeit
   > - Vorbereitung und Durchführung von feierlichen Einbürgerungsveranstaltungen mindestens 2x jährlich
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
 
   > Deutsche im Sinne des Grundgesetzes und Ausländer/-innen
 
@@ -6420,7 +7709,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Ausländer im Bundesgebiet, Adoptionswirkungsgesetz, Freizügigkeitsgesetz/EU, BZR-Gesetz,
   > Staatsangehörigkeitsgebührenverordnung, Verwaltungsverfahrensgesetz
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
 
   > Grundgesetz,Adoptionswirkungsgesetz, Aufenthaltsgesetz, Aufenthaltsverordnung, AZR-Gesetz, Staatsangehörigkeitsgesetz,
   > Staatsangehörigkeitsgebührenverordnung, Gesetz über die Rechtsstellung heimatloser Ausländer, Adoptionswirkungsgesetz,
@@ -6433,7 +7722,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Ausländer, Adoptionswirkungsgesetz, Freizügigkeitsgesetz/EU, Paßgesetz, BZR-Gesetz, Staatsangehörigkeitsgebührenverordnung,
   > Verwaltungsverfahrensgesetz, AZR-Gesetz, BZR-Gesetz, Verwaltungsgerichtsordnung
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
 
   > Grundgesetz, Aufenthaltsgesetz, Aufenthaltsverordnung, Staatsangehörigkeitsgesetz, Gesetz über die Rechtsstellung heimatloser
   > Ausländer, Adoptionswirkungsgesetz, Freizügigkeitsgesetz/EU, Paßgesetz, BZR-Gesetz, Staatsangehörigkeitsgebührenverordnung,
@@ -6457,7 +7746,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6465,7 +7754,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6491,7 +7780,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Anzahl 3 7 7 7 7 7
   > ausweise
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
 
   > Umfassende Information der Ausländer/innen über Möglichkeiten und Voraussetzungen für eine Einbürgerung in den deutschen
   > Staatsverband
@@ -6501,7 +7790,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Umfassende Information der Ausländer/innen über Möglichkeiten und Voraussetzungen für eine Einbürgerung in den deutschen
   > Staatsverband
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
 
   > Umfassende Information der Ausländer/innen über Möglichkeiten und Voraussetzungen für eine Einbürgerung in den deutschen
   > Staatsverband
@@ -6518,7 +7807,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6526,20 +7815,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Staatsangehörigkeitsausweise Anzahl
   > 677777
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 520, Produkt)_
-
-  > Grundzahlen             Einheit
-  >                                      2021
-  >                                                 Plan 2022    Plan 2023     Plan 2024    Plan 2025    Plan 2026
-  > Einbürgerungen          Anzahl             31           25           60            60           60           60
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 503, Produkt)_
 
   > Amtsleiter Herr Rosenstein 1,600 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
 
   > Amtsleiter Herr Rosenstein 1,600 VbE
 
@@ -6547,11 +7829,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 1,600 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
 
   > Amtsleiter Herr Biermann
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
 
   > 2,800 VbE
 
@@ -6562,6 +7844,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 542, Produkt)_
 
   > 4,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 542, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Biermann 4,000 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 538, Produkt)_
 
@@ -6580,7 +7867,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Die Antragstellung für Staatsangehörigkeitsausweise ist weiter rückläufig. Im § 30 StAG wurde das Sachbescheidungsinteresse als
   > Voraussetzung der Antragstellung eingefügt.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
 
   > Aufgrund einer zunehmenden Anzahl von Einbürgerungsbewerbern, die Voraufenthaltszeiten erfüllen sowie dem Umstand, dass
   > diese durch das StAGModG abgesenkt wurden, ist mit einem nochmals erhöhten Antragsaufkommen zu rechnen.
@@ -6608,13 +7895,51 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > sollte eine zügigere Bearbeitung der Anträge auf der zweiten Prüfebene zu steigenden Erledigungszahlen führen.
   > Aufgrund der vorgenannten Erwägungen ergibt sich ein Planansatz wie folgt:
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Einbürgerungen | Anzahl | 24 | 25 | 25 | 25 | 25 | 25 |
+| Staatsangehörigkeitsausweise | Anzahl | 677777 |  |  |  |  |  |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 520, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Einbürgerungen | Anzahl | 31 | 25 | 60 | 60 | 60 | 60 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 542, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Einbürgerungen | Anzahl | 107 | 140 | 160 | 180 | 200 | 200 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 542, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Einbürgerungen | Anzahl | 171 | 160 | 280 | 300 | 330 | 350 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 538, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Einbürgerungen | Anzahl | 221 | 200 | 300 | 330 | 350 | 350 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 503, Produkt)_
 
   > Deutsche im Sinne des Grundgesetzes und Ausländer/-innen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 416, Produkt)_
 
   > Deutsche im Sinne des Grundgesetzes und Ausländer/-innen
 
@@ -6628,7 +7953,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 12281 Aufenthalt von Ausländern
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -6641,7 +7966,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Einleitung und Durchführung von Maßnahmen zur Beendigung des Aufenthalts von ausreisepflichtigen Ausländern aus dem
   > Bundesgebiet
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
 
   > - Erteilung/Verlängerung/Versagung/Beschränkung/Entzug von Aufenthaltstiteln, -bescheinigungen und Duldungen, sowie die
   > Festlegung von Bedingungen und Auflagen
@@ -6666,7 +7991,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Alle aufenthaltserlaubnispflichtigen Ausländer außerhalb von EU-Staaten (außer Asylbewerber), alle Ausländer aus EU-Staaten und
   > deren Familienangehörige, Asylbewerber
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
 
   > - Erteilung/Verlängerung/Versagung/Beschränkung/Entzug von Aufenthaltstiteln, -bescheinigungen und Duldungen, sowie die
   > Festlegung von Bedingungen und Auflagen
@@ -6676,7 +8001,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Einleitung und Durchführung von Maßnahmen zur Beendigung des Aufenthalts von ausreisepflichtigen Ausländern aus dem
   > Bundesgebiet
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
 
   > Alle aufenthaltserlaubnispflichtigen Ausländer außerhalb von EU-Staaten (außer Asylbewerber), alle Ausländer aus EU-Staaten und
   > deren Familienangehörige, Asylbewerber
@@ -6714,7 +8039,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Asylbewerberleistungsgesetz, Terrorismusbekämpfungsgesetz, amFG, AZR-Gesetz, BZR-Gesetz, Gesetz über die Rechtsstellung
   > heimatloser Ausländer, Schengener Durchführungsübereinkommen, Assoziationsabkommen
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
 
   > Grundgesetz, Aufenthaltsgesetz, Aufenthaltsverordnung, Asylgesetz, Beschäftigungsverordnung, Integrationskursverordnung,
   > Asylbewerberleistungsgesetz, Terrorismusbekämpfungsgesetz, FamFG, AZR-Gesetz, BZR-Gesetz, Gesetz über die Rechtsstellung
@@ -6728,7 +8053,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > heimatloser Ausländer, FreizügG/EU, Schengener Visakodex, Schengener Durchführungsübereinkommen, Assoziationsabkommen,
   > Paßgesetz, Verwaltungsgerichtsordnung, Verwaltungsverfahrensgesetz
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
 
   > Grundgesetz, Aufenthaltsgesetz, Aufenthaltsverordnung, Asylgesetz, Beschäftigungsverordnung, Integrationskursverordnung,
   > Asylbewerberleistungsgesetz, Terrorismusbekämpfungsgesetz, FamFG, AZR-Gesetz, BZR-Gesetz, Gesetz über die Rechtsstellung
@@ -6755,7 +8080,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6763,7 +8088,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6796,7 +8121,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Asylbewerber -geduldet Anzahl 407 505 505 505 505 505
   > Unionsbürger Anzahl 2.228 2.300 2.350 2.400 2.450 2.500
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
 
   > - Regelung des Aufenthaltes von Ausländers sowie schnelle und korrekte Entscheidung über den Aufenthaltstitel vor und nach der
   >  Einreise
@@ -6812,7 +8137,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Schnelle und korrekte Entscheidung über aufenthaltsbeendende Maßnahmen und Durchführung der dazu geeigneten
   > Maßnahmen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
 
   > - Regelung des Aufenthaltes von Ausländers sowie schnelle und korrekte Entscheidung über den Aufenthaltstitel vor und nach der
   > Einreise
@@ -6838,7 +8163,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6847,20 +8172,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Asylbewerber - geduldet Anzahl 288 505 505 505 505 505
   > Unionsbürger Anzahl 2.176 2.350 2.400 2.450 2.500 2.550
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 523, Produkt)_
-
-  > Grundzahlen               Einheit                Plan 2022     Plan 2023    Plan 2024    Plan 2025      Plan 2026
-  >                                       2021
-  > Aufenthaltserlaubnisse    Anzahl         3.222         3.500        4.000        5.500          5.500         5.500
-  > Unionsbürger              Anzahl         2.583         2.450        2.600        2.600          2.600         2.600
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 506, Produkt)_
 
   > Amtsleiter Herr Rosenstein 22,000 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
 
   > Amtsleiter Herr Rosenstein 22,000 VbE
 
@@ -6868,11 +8186,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 21,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
 
   > Amtsleiter Herr Biermann
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
 
   > 27,100 VbE
 
@@ -6883,6 +8201,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 545, Produkt)_
 
   > 29,200 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 545, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Biermann 29,200 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 541, Produkt)_
 
@@ -6901,7 +8224,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Wobei natürlich keiner weiß, wie der weitere Kriegsverlauf ist. Davon hängt ab, ob noch mehr Ukrainer kommen bzw. bleiben oder
   > wieder ins Heimatland ausreisen.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
 
   > Im Hinblick auf das Ergebnis für 2023 und die gegenwärtigen Verhältnisse im laufenden Jahr 2024 ergibt sich ein
   > Planansatz für 2025 von 6.500 Aufenthaltserlaubnissen. Zwar wurde der Planansatz von 6000 erteilten
@@ -6943,6 +8266,50 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > nicht auszuschließender Regierungswechsel zu stagnierenden Zahlen führen.
   > Aufgrund der vorgenannten Erwägungen ergibt sich ein Planansatz wie folgt:
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anzahl Aufenthaltserlaubnisse | Anzahl | 3.056 | 3.400 | 3.400 | 3.400 | 3.400 | 3.400 |
+| Asylbewerber - Bearbeitungszahl | Anzahl | 236 | 400 | 400 | 400 | 400 | 400 |
+| Asylbewerber - geduldet | Anzahl | 288 | 505 | 505 | 505 | 505 | 505 |
+| Unionsbürger | Anzahl | 2.176 | 2.350 | 2.400 | 2.450 | 2.500 | 2.550 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 523, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Aufenthaltserlaubnisse | Anzahl | 3.222 | 3.500 | 4.000 | 5.500 | 5.500 | 5.500 |
+| Unionsbürger | Anzahl | 2.583 | 2.450 | 2.600 | 2.600 | 2.600 | 2.600 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 545, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Aufenthaltserlaubnisse | Anzahl | 6.081 | 6.000 | 6.500 | 6.750 | 7.000 | 7.250 |
+| Unionsbürger | Anzahl | 3.016 | 3.000 | 3.400 | 3.600 | 3.800 | 4.000 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 545, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Aufenthaltserlaubnisse | Anzahl | 7.074 | 6.500 | 7.500 | 7.500 | 7.750 | 7.750 |
+| Unionsbürger | Anzahl | 3.130 | 3.400 | 3.500 | 3.700 | 3.900 | 4.000 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 541, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Aufenthaltserlaubnisse | Anzahl | 7.321 | 7.500 | 7.500 | 7.600 | 7.600 | 7.750 |
+| Unionsbürger | Anzahl | 3.146 | 3.500 | 3.500 | 3.600 | 3.600 | 3.800 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 506, Produkt)_
@@ -6950,7 +8317,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Alle aufenthaltserlaubnispflichtigen Ausländer außerhalb von EU-Staaten (außer Asylbewerber), alle Ausländer aus EU-Staaten und
   > deren Familienangehörige, Asylbewerber
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 419, Produkt)_
 
   > Alle aufenthaltserlaubnispflichtigen Ausländer außerhalb von EU-Staaten (außer Asylbewerber), alle Ausländer aus EU-Staaten und
   > deren Familienangehörige, Asylbewerber
@@ -6966,7 +8333,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 31311 Leistungen in besonderen Fällen nach § 2 AsylbLG
 
-Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 11 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -6980,7 +8347,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Die Hilfen umfassen laufende und einmalige Leistungen für den Lebensunterhalt, Kostenerstattung für Leistungen nach § 264 SGB
   > V und sonstige Leistungen.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
 
   > Die Leistungen umfassen die Unterbringung, die Sicherung des notwendigen Lebensunterhaltes, die Leistungen bei Krankheit,
   > Schwangerschaft und Geburt und sonstige Leistungen für Leistungsberechtigte nach dem AsylbLG sowie den Bedarf für Bildung
@@ -7004,14 +8371,14 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Anspruchsberechtigte nach AsylbLG
   > Kinder, deren Eltern Leistungen nach dem AsylbLG erhalten
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
 
   > Die Leistungen umfassen ab 01.01.2021 die Unterbringung, die Sicherung des notwendigen Lebensunterhaltes und sonstige
   > Leistungen für Leistungsberechtigte nach § 2 AsylbLG sowie Leistungen für Bildung und Teilhabe.
   > Die Hilfen umfassen laufende und einmalige Leistungen für den Lebensunterhalt und Kostenerstattungen für Leistungen nach
   > § 264 SGB V (Übernahme der Krankenbehandlung für nicht Versicherungspflichtige).
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG
   > Kinder, deren Eltern Leistungen nach dem AsylbLG erhalten
@@ -7041,7 +8408,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I, V, X und XII
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I, V, X und XII
 
@@ -7049,7 +8416,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I, V, X und XII
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG), V, und XII
 
@@ -7067,7 +8434,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -7075,7 +8442,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -7093,7 +8460,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Absicherung der Unterbringung und zeitnahe Gewährung der zustehenden Hilfen.
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
 
   > Absicherung der Unterbringung und zeitnahe Gewährung der zustehenden Hilfen.
 
@@ -7101,7 +8468,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Absicherung der Unterbringung und zeitnahe Gewährung der zustehenden Hilfen.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
 
   > Absicherung der Unterbringung und zeitnahe Gewährung der zustehenden Hilfen.
 
@@ -7115,19 +8482,11 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Asylbewerber in Leistungsbezug Anzahl 645 600 600 600 600 600
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 557, Produkt)_
-
-  > Grundzahlen                       Einheit              Plan 2022   Plan 2023   Plan 2024   Plan 2025   Plan 2026
-  >                                               2021
-  > Leistungsberechtigte nach § 2      Anzahl
-  >                                                97          200         80           80          80         80
-  > AsylbLG                            BG
 
 #### Personal
 
@@ -7135,7 +8494,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Amtsleiter Herr Rosenstein 13,890 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
 
   > Amtsleiter Herr Rosenstein 14,790 VbE
 
@@ -7143,11 +8502,11 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 3,700 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
 
   > Amtsleiter Herr Biermann
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
 
   > 3,450 VbE
 
@@ -7158,6 +8517,11 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 578, Produkt)_
 
   > 3,450 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 578, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Biermann 3,450 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 574, Produkt)_
 
@@ -7224,7 +8588,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > 2018
   > Asylbewerber in Leistungsbezug Anzahl 691 800 600 600 600 600
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
 
   > Aktuelle Prognosen über die Zugangszahlen liegen nicht vor und wurden anhand der derzeitigen laufenden Leistungsempfänger
   > geschätzt.
@@ -7236,7 +8600,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > In diesem Produkt werden Leistungen analog dem SGB XII gezahlt, soweit die gesetzlichen Voraussetzungen dafür erfüllt sind.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
 
   > In diesem Produkt werden Leistungen analog dem SGBXII gezahlt, soweit die gesetzlichen Vorgaben dafür erfüllt sind.
   > Grundzahlen vom 30.04.2024: 35
@@ -7251,6 +8615,60 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Die Anzahl der Leistungsempfänger ist hier leicht gestiegen, da eine intensive Prüfung und eine Umstellung von § 3 aus § 2
   > AsylbLG Leistungsempfänger erfolgt ist.
 
+#### Tabelle
+
+- **2020** – Entwicklung der lfd. Bedarfsgemeinschaften, Personen und Zugänge _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 50, Vorbericht)_
+
+
+| Anzahl | 2016 | 2017 | 2018 | Plan 2019 | Stand | Plan 2020 |
+|---|---|---|---|---|---|---|
+|  |  |  |  |  | 30.06.2019 |  |
+| lfd. BGs | 993 | 596 | 465 | 500 | 349 | 380 |
+| Personen | 1.731 | 895 | 691 | 800 | 563 | 600 |
+| Zugänge | 747 | 449 | 369 | 250 | 138 | 250 |
+
+- **2020** – Entwicklung der Transferaufwendungen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 51, Vorbericht)_
+
+
+| -TEUR- | Ist 2015 | Ist 2016 | Ist 2017 | Ist 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|---|---|
+| Transferaufwendungen | 13.836,8 | 19.619,1 | 11.875,4 | 7.749,3 | 9.896,5 | 7.962,0 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Asylbewerber in Leistungsbezug | Anzahl | 645 | 600 | 600 | 600 | 600 | 600 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 557, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach § 2 AsylbLG | Anzahl BG | 97 | 200 | 80 | 80 | 80 | 80 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 578, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach § 2 AsylbLG |  | 118 | 70 | 50 | 50 | 50 | 50 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 578, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach § 2 AsylbLG |  | 65 | 50 | 50 | 50 | 50 | 50 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 574, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach § 2 AsylbLG |  | 75 | 50 | 75 | 75 | 75 | 75 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 543, Produkt)_
@@ -7258,7 +8676,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Anspruchsberechtigte nach AsylbLG
   > Kinder, deren Eltern Leistungen nach dem AsylbLG erhalten, haben einen Anspruch auf das Bildungs-und Teilhabepaket.
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 456, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG
   > Kinder, deren Eltern Leistungen nach dem AsylbLG erhalten, haben einen Anspruch auf das Bildungs- und Teilhabepaket.
@@ -7274,7 +8692,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 31321 Grundleistungen nach § 3 AsylbLG
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -7290,13 +8708,13 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Anspruchsberechtigte nach AsylbLG
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
 
   > Die Leistungen umfassen ab 01.01.2021 die Unterbringung, die Sicherung des notwendigen Lebensunterhaltes, die Leistung bei
   > Krankheit, Schwangerschaft und Geburt und sonstige Leistungen für Leistungsberechtigte nach § 3 und § 1a AsylbLG.
   > Die Hilfen umfassen laufende und einmalige Leistungen für den Lebensunterhalt und Kostenerstattungen und sonstige Leistungen.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG
 
@@ -7322,7 +8740,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG
 
@@ -7340,7 +8758,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -7358,7 +8776,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Gewährung von Hilfen zur Absicherung des Lebensunterhaltes und der Unterbringung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
 
   > Gewährung von Hilfen zur Absicherung des Lebensunterhaltes und der Unterbringung
 
@@ -7370,27 +8788,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Gewährung von Hilfen zur Absicherung des Lebensunterhaltes und der Unterbringung
 
-#### Kennzahlen
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 561, Produkt)_
-
-  > Grundzahlen                    Einheit                Plan 2022   Plan 2023   Plan 2024   Plan 2025 Plan 2026
-  >                                              2021
-  > Leistungsberechtigte nach §3
-  >                                Anzahl BG      424        400         300           300            300     300
-  > AsylbLG
-
 #### Personal
 
 - **2023** – Personaleinsatz _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 561, Produkt)_
 
   > 4,090 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
 
   > Amtsleiter Herr Biermann
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
 
   > 4,540 VbE
 
@@ -7401,6 +8809,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 582, Produkt)_
 
   > 5,240 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 582, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Biermann 5,240 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 578, Produkt)_
 
@@ -7422,7 +8835,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Im Jahr 2022 kam es kurzzeitig zu einem Anstieg der Zugangszahlen und der damit verbundenen Ausgaben auf Grund des
   > Ukrainekrieges.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
 
   > Eine Prognose über die Zugangszahlen ist schwer möglich, weil die Zahlen der Anspruchsberechtigten nach dem AsylbLG stark
   > abhängig von der nationalen und internationalen Politik, und insbesondere von internationalen Krisen/Kriegen/Konflikten abhängig
@@ -7452,6 +8865,36 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Statuszuerkennung zum Eigenbetrieb für Arbeit wechseln, bleibt der Bestand im Asylbewerberleistungsbereich konstant hoch,
   > gleichwohl das Kostenniveau für Leistung und Unterbringung.
 
+#### Tabelle
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 561, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach §3 AsylbLG | Anzahl BG | 424 | 400 | 300 | 300 | 300 | 300 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 582, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach §3 AsylbLG | Anzahl BG | 875 | 550 | 750 | 750 | 750 | 750 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 582, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach §3 AsylbLG | Anzahl BG | 926 | 750 | 750 | 750 | 750 | 750 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 578, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach §3 AsylbLG | BG | 872 | 750 | 1500 | 1500 | 1500 | 1500 |
+
 #### Sonstiges
 
 - **2023** – Produktverantwortung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 561, Produkt)_
@@ -7464,18 +8907,18 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 31322 ZAST Grundleistungen nach § 3 AsylbLG - notwendiger
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 · 2026: 5 · 2027: 5
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 · 2026: 6 · 2027: 5
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
 
   > Das Land Sachsen-Anhalt richtet in Merseburg eine Außenstelle der zentralen Anlaufstelle für Asylbewerber (ZAST) ein. Aktuell sind
   > 250 bis 280 Plätze geplant. Erfahrungen mit einer Außenstelle der ZAST liegen bisher nicht vor. Jedoch ist der Landkreis für die
   > Gewährung des notwendigen persönlichen Bedarfes zuständig. Die Kostendeckung erfolgt zu 100% nach § 2 Abs. 3
   > Aufnahmegesetz.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG
   > persönlicher Bedarf
@@ -7501,7 +8944,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
@@ -7515,7 +8958,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -7529,12 +8972,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 586, Produkt)_
 
   > Amtsleiter Herr Biermann
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 586, Produkt)_
 
+  > Amtsleiter Herr Biermann
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 586, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
   > Amtsleiter Herr Biermann
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 582, Produkt)_
@@ -7550,7 +8998,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 ### Produkt 31331 Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -7565,12 +9013,12 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Anspruchsberechtigte nach AsylbLG
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
 
   > Die Leistungen umfassen alle Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4 AsylbLG. Hierunter fallen alle
   > Leistungsbezieher nach § 3 und § 1a AsylbLG.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG
 
@@ -7594,7 +9042,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
@@ -7612,7 +9060,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -7632,7 +9080,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Behandlungen einschließlich der Versorgung mit Arznei- und Verbandsmitteln sowie sonstiger zur Genesung, zur Besserung oder
   > zur Linderung von Krankheiten oder Krankheitsfolgen erforderlichen Leistungen.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
 
   > Gewährung von Hilfen zur Behandlung akuter Erkrankungen und Schmerzzustände, erforderlicher ärztlicher und zahnärztlicher
   > Behandlungen einschließlich der Versorgung mit Arznei- und Verbandsmitteln sowie sonstiger zur Genesung, zur Besserung oder
@@ -7650,28 +9098,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Behandlungen einschließlich der Versorgung mit Arznei- und Verbandsmitteln sowie sonstiger zur Genesung, zur Besserung oder
   > zur Linderung von Krankheiten oder Krankheitsfolgen erforderlichen Leistungen.
 
-#### Kennzahlen
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 564, Produkt)_
-
-  > Grundzahlen                Einheit
-  >                                        2021
-  >                                                   Plan 2022    Plan 2023     Plan 2024   Plan 2025    Plan 2026
-  > Leistungsbrechtigte nach §3 Anzahl
-  >                                        424          400          300           300          300          300
-  > AsylblG                     BG
-
 #### Personal
 
 - **2023** – Personaleinsatz _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 564, Produkt)_
 
   > 3,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
 
   > Amtsleiter Herr Biermann
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
 
   > 2,750 VbE
 
@@ -7682,6 +9119,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 588, Produkt)_
 
   > 2,750 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 588, Produkt)_
+
+  > Produktverantwortung Personaleinsat
+  > Amtsleiter Herr Biermann 2,750 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 584, Produkt)_
 
@@ -7700,7 +9142,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Im Jahr 2022 kam es kurzzeitig zu einem Anstieg der Zugangszahlen und der damit verbundenen Ausgaben auf Grund des
   > Ukrainekrieges.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
 
   > Eine Prognose Zahlen ist schwer möglich, weil die Zahlen der Anspruchsberechtigten nach dem AsylbLG stark abhängig von der
   > nationalen und internationalen Politik, und insbesondere von internationalen Krisen/Kriegen/Konflikten abhängig sind.
@@ -7733,6 +9175,36 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > AsylbLG. Somit steigen die Fallzahlen analog den Leistungsberechtigten.
   > AsylbLG
 
+#### Tabelle
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 564, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Leistungsbrechtigte nach §3 AsylblG | Anzahl BG | 424 | 400 | 300 | 300 | 300 | 300 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 588, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Leistungsbrechtigte nach §3 AsylblG |  | 875 | 550 | 750 | 750 | 750 | 750 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 588, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach §3 AsylbLG | Anzahl BG | 926 | 750 | 750 | 750 | 750 | 750 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 584, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach §4 AsylbLG | BG | 872 | 750 | 1500 | 1500 | 1500 | 1500 |
+
 #### Sonstiges
 
 - **2023** – Produktverantwortung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 564, Produkt)_
@@ -7745,18 +9217,18 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 31332 ZAST Leistungen bei Krankheit, Schwangerschaft und Geburt
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 · 2026: 5 · 2027: 0
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 · 2026: 6 · 2027: 0
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
 
   > Das Land Sachsen-Anhalt richtet in Merseburg eine Außenstelle der zentralen Anlaufstelle für Asylbewerber (ZAST) ein. Aktuell sind
   > 250 bis 280 Plätze geplant. Erfahrungen mit einer Außenstelle der ZAST liegen bisher nicht vor. Jedoch ist der Landkreis für die
   > Gewährung und Abrechnung der Krankenhilfekosten zuständig. Die Kostendeckung erfolgt zu 100% nach § 2 Abs. 3
   > Aufnahmegesetz.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG
   > nach § 4 AsylbLG
@@ -7770,7 +9242,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
@@ -7780,7 +9252,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -7790,12 +9262,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 591, Produkt)_
 
   > Amtsleiter Herr Biermann
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 591, Produkt)_
 
+  > Amtsleiter Herr Biermann
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 591, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
   > Amtsleiter Herr Biermann
 
 #### Sonstiges
@@ -7807,17 +9284,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 ### Produkt 31341 Arbeitsangelegenheiten nach § 5 AsylbLG
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 4 · 2026: 4 · 2027: 4
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 4 · 2026: 5 · 2027: 5
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 593, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 593, Produkt)_
 
   > Der Landkreis führt Maßnahmen nach § 5 AsylbLG durch. Dabei handelt es sich um verpflichtende Arbeitsmaßnahmen für
   > Leistungsempfänger nach dem AsylbLG. Sie helfen den Teilnehmenden dabei, ihren Tag zu strukturieren, ihre Fähigkeiten sinnvoll
   > zu nutzen, Sprachkenntnisse zu erwerben und einen Beitrag zum Gemeinwohl zu leisten.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 593, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 593, Produkt)_
 
   > Maßnahmeträger von Arbeitsnaßnahmen nach § 5 AsylbLG
   > Erläuterung
@@ -7850,7 +9327,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 4 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 593, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 593, Produkt)_
 
   > 100 % freiwillige Aufgabe im eigenen Wirkungskreis
 
@@ -7864,7 +9341,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 4 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 593, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 593, Produkt)_
 
   > Amtsleiter Herr Biermann
 
@@ -7872,9 +9349,23 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 4 ·
 
   > Amtsleiter Herr Biermann
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 593, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Biermann
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 587, Produkt)_
 
   > Amtsleiter Herr Biermann
+
+#### Tabelle
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 587, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach §4 AsylbLG | BG | 31 | 27 | 20 | 20 | 20 | 20 |
 
 #### Sonstiges
 
@@ -7891,17 +9382,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 4 ·
 
 ### Produkt 31342 ZAST Arbeitsangelegenheiten nach § 5 AsylbLG
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 · 2026: 5 · 2027: 5
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 · 2026: 6 · 2027: 5
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
 
   > Das Land Sachsen-Anhalt richtet in Merseburg eine Außenstelle der zentralen Anlaufstelle für Asylbewerber (ZAST) ein.
   > Erfahrungen mit einer Außenstelle der ZAST liegen bisher nicht vor. Jedoch ist der Landkreis für die Gewährung des notwendigen
   > persönlichen Bedarfes zuständig. Die Kostendeckung erfolgt zu 100% nach § 2 Abs. 3 Aufnahmegesetz.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG
   > Erläuterung
@@ -7931,7 +9422,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
@@ -7945,7 +9436,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -7959,12 +9450,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 595, Produkt)_
 
   > Amtsleiter Herr Biermann
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 595, Produkt)_
 
+  > Amtsleiter Herr Biermann
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 595, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
   > Amtsleiter Herr Biermann
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 589, Produkt)_
@@ -7983,7 +9479,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 ### Produkt 31351 Sonstige Leistungen nach § 6 AsylbLG
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -7998,12 +9494,12 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Anspruchsberechtigte nach AsylbLG
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
 
   > Die Leistungen umfassen sonstigeLeistungen nach § 6 AsylbLG, die nicht bereits über die Leistungen nach § 3 , § 1a oder § 4
   > AsylbLG abgedeckt sind.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG
 
@@ -8027,7 +9523,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG)
 
@@ -8045,7 +9541,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -8064,7 +9560,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Gewährung von Hilfen, die im Einzelfall zur Sicherung des Lebensunterhalts oder der Gesundheit unerläßlich, zur Deckung
   > besonderer Bedürfnisse von Kindern geboten oder zur Erfüllung einer verwaltungsrechtlichen Mitwirkungspflicht erforderlich sind.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
 
   > Gewährung von Hilfen, die im Einzelfall zur Sicherung des Lebensunterhalts oder der Gesundheit unerläßlich, zur Deckung
   > besonderer Bedürfnisse von Kindern geboten oder zur Erfüllung einer verwaltungsrechtlichen Mitwirkungspflicht erforderlich sind.
@@ -8079,27 +9575,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Gewährung von Hilfen, die im Einzelfall zur Sicherung des Lebensunterhalts oder der Gesundheit unerläßlich, zur Deckung
   > besonderer Bedürfnisse von Kindern geboten oder zur Erfüllung einer verwaltungsrechtlichen Mitwirkungspflicht erforderlich sind.
 
-#### Kennzahlen
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 567, Produkt)_
-
-  > Grundzahlen                Einheit                 Plan 2022   Plan 2023   Plan 2024     Plan 2025     Plan 2026
-  >                                           2021
-  > Leistungsberechtigte nach §
-  >                             Anzahl BG     424         400         300          300          300           300
-  > 3 AsylblG
-
 #### Personal
 
 - **2023** – Personaleinsatz _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 567, Produkt)_
 
   > 3,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
 
   > Amtsleiter Herr Biermann
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
 
   > 2,750 VbE
 
@@ -8110,6 +9596,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 597, Produkt)_
 
   > 2,750 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 597, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Biermann 2,750 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 591, Produkt)_
 
@@ -8130,7 +9621,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Im Jahr 2022 kam es kurzzeitig zu einem Anstieg der Zugangszahlen und der damit verbundenen Ausgaben auf Grund des
   > Ukrainekrieges.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 597, Produkt)_
 
   > Eine Prognose Zahlen ist schwer möglich, weil die Zahlen der Anspruchsberechtigten nach dem AsylbLG stark abhängig von der
   > nationalen und internationalen Politik, und insbesondere von internationalen Krisen/Kriegen/Konflikten abhängig sind.
@@ -8160,6 +9651,29 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Die Leistungen im Produkt 31351 stehen in direkter Abhängigkeit zu der Anzahl der Leistungsempfänger nach § 3 und § 1a
   > AsylbLG. Somit steigen die Zahlen analog den Leistungsberechtigten.
 
+#### Tabelle
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 567, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach § 3 AsylblG | Anzahl BG | 424 | 400 | 300 | 300 | 300 | 300 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 597, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach §3 AsylbLG | Anzahl BG | 926 | 750 | 750 | 750 | 750 | 750 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 591, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Leistungsberechtigte nach §6 AsylbLG | BG | 872 | 750 | 1500 | 1500 | 1500 | 1500 |
+
 #### Sonstiges
 
 - **2023** – Produktverantwortung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 567, Produkt)_
@@ -8172,17 +9686,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 31352 ZAST Sonstige Leistungen nach § 6 AsylbLG
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 · 2026: 5 · 2027: 0
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 · 2026: 6 · 2027: 0
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
 
   > Das Land Sachsen-Anhalt richtet in Merseburg eine Außenstelle der zentralen Anlaufstelle für Asylbewerber (ZAST) ein. Aktuell sind
   > 250 bis 280 Plätze geplant. Erfahrungen mit einer Außenstelle der ZAST liegen bisher nicht vor. Jedoch ist der Landkreis für die der
   > sonstigen Leistungen nach § 6 AsylbLG zuständig. Die Kostendeckung erfolgt zu 100% nach § 2 Abs. 3 Aufnahmegesetz.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG
 
@@ -8194,7 +9708,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
@@ -8204,7 +9718,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -8214,12 +9728,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 5 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 600, Produkt)_
 
   > Amtsleiter Herr Biermann
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 600, Produkt)_
 
+  > Amtsleiter Herr Biermann
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 600, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
   > Amtsleiter Herr Biermann
 
 #### Sonstiges
@@ -8234,43 +9753,43 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
 
   > Bei dieser Produktgruppe handelt es sich um die Unterbringung von Kriegsflüchtlingen aus der Ukraine. Die Rischmühlenhalle
   > diente Zeitweise als Hotspot (Erstanlaufstelle) zur kurzfristigen Unterbringung.
   > Dieser Hotspot wurde seitens des Landes Sachsen-Anhalt gefordert.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG - ukrainische Kriegsflüchtlinge
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
 #### Ziele
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
 
   > Vorübergehende Unterbringung
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
 
   > Amtsleiter Herr Biermann
 
 #### Erlaeuterung
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 605, Produkt)_
 
   > Der Hotspot in der Rischmühlenhalle wurde nur in der Zeit von März 2022 bis April 2022 genutzt. Es wurden hier die ukrainischen
   > Flüchtlinge (Bustransfers) für eine Nacht untergebracht, die durch Landeszuweisung auf die jeweiligen Landkreise verteilt wurden.
@@ -8292,13 +9811,13 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Anspruchsberechtigte nach AsylbLG – ukrainische Kriegsflüchtlinge
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
 
   > Bei dieser Produktgruppe handelt es sich um die Unterbringung von Kriegsflüchtlingen aus der Ukraine. Auf Grund der Vorgabe des
   > Landes eigenständige Verträge für die Unterbringung von ukrainische Flüchtlingen abzuschließen, wurden dementsprechend
   > befristet Mietverträge abgeschlossen. Der Abschluss der Mietverträge wurde immer seitens des Landes Sachsen-Anhalt befürwortet.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
 
   > Anspruchsberechtigte nach AsylbLG - ukrainische Kriegsflüchtlinge
 
@@ -8308,7 +9827,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
 
   > Asylbewerberleistungsgesetz (AsylbLG), SGB I und X
 
@@ -8318,7 +9837,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -8328,13 +9847,13 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Vorübergehende Unterbringung von ukrainischen Flüchtlingen.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
 
   > Vorübergehende Unterbringung von ukrainischen Flüchtlingen.
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
 
   > Amtsleiter Herr Biermann
 
@@ -8345,7 +9864,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Im Rahmen der Unterbringung von ukrainischen Flüchtlingen wurden 100 möblierte Plätze befristet für 6 Monate bei der
   > Gebäudewirtschaft Merseburg angemietet.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 607, Produkt)_
 
   > Im Rahmen der Unterbringung von ukrainischen Flüchtlingen wurden 100 möblierte Plätze befristet für 6 Monate bei der
   > Gebäudewirtschaft Merseburg angemietet.
@@ -8359,11 +9878,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ## 06-3 Stabsstelle Soziale Steuerung, ÖPNV
 
-Texte je Jahr: 2020: 25 · 2021: 23 · 2022: 8 · 2023: 27 · 2024: 16 · 2025: 26 · 2026: 27 · 2027: 24
+Texte je Jahr: 2020: 26 · 2021: 27 · 2022: 11 · 2023: 36 · 2024: 23 · 2025: 36 · 2026: 34 · 2027: 36
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 06-3 – Stabstelle Soziale _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 19, Amt)_
+- **2020** – 06-3 – Stabstelle Soziale _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 19, Vorbericht)_
 
   > Steuerung
   > Erträge 1.160.006,77 1.305.900 1.306.300 400
@@ -8371,11 +9890,22 @@ Texte je Jahr: 2020: 25 · 2021: 23 · 2022: 8 · 2023: 27 · 2024: 16 · 2025: 
   > Budget - Zuschuss/Überschuss 433.984,23 433.200 436.900 3.700
   > Das Budget 06-3 verbessert sich um 3,7 TEUR.
 
-- **2020** – 06-3 – Stabstelle Soziale _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 20, Amt)_
+- **2020** – 06-3 – Stabstelle Soziale _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 20, Vorbericht)_
 
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
-- **2021** – 06-3 – Stabstelle Soziale Steuerung _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 56, Vorbericht)_
+- **2020** – 06-3 – Stabstelle Soziale _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 20, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+| 06-4 – Grundsicherung für |  |  |  |  |
+| Arbeitsuchende |  |  |  |  |
+| Erträge | 90.536.790,65 | 94.767.900 | 97.155.400 | 2.387.500 |
+| Aufwendungen | 111.527.701,29 | 116.528.500 | 116.868.500 | 340.000 |
+| Budget - Zuschuss/Überschuss | -20.990.910,64 | -21.760.600 | -19.713.100 | 2.047.500 |
+
+- **2021** – 06-3 – Stabstelle Soziale Steuerung _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 56, Vorbericht)_
 
   > Erträge 1.160.006,77 1.306.300 808.900
   > Aufwendungen 726.022,54 869.400 635.600
@@ -8463,7 +9993,16 @@ Texte je Jahr: 2020: 25 · 2021: 23 · 2022: 8 · 2023: 27 · 2024: 16 · 2025: 
   > das Jobcenter bzw. das Land finanziert.
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2022** – 06-3 Stabstelle Soziale Steuerung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 52, Budget)_
+- **2021** – und Kalenderjahr übersteigen. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 56, Vorbericht)_
+
+
+| in EUR 06-3 – Stabstelle Soziale Steuerung | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 1.160.006,77 | 1.306.300 | 808.900 |
+| Aufwendungen | 726.022,54 | 869.400 | 635.600 |
+| Budget - Zuschuss/Überschuss | 433.984,23 | 436.900 | 173.300 |
+
+- **2022** – 06-3 Stabstelle Soziale Steuerung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 52, Vorbericht)_
 
   > 06-3 – Stabstelle Soziale Steuerung
   > Erträge 10.506.730,03 8.867.900 10.112.700
@@ -8471,11 +10010,21 @@ Texte je Jahr: 2020: 25 · 2021: 23 · 2022: 8 · 2023: 27 · 2024: 16 · 2025: 
   > Budget - Zuschuss/Überschuss -4.975.579,97 -5.508.000 -6.207.800
   > Der Zuschuss erhöht sich im Haushaltsjahr 2022 um 699,8 TEUR.
 
-- **2024** – 06-3 Stabstelle Soziale Steuerung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 54, Amt)_
+- **2022** – Tabelle S. 52 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 52, Vorbericht)_
+
+
+| in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|
+| 06-3 – Stabstelle Soziale Steuerung |  |  |  |
+| Erträge | 10.506.730,03 | 8.867.900 | 10.112.700 |
+| Aufwendungen | 15.482.310,00 | 14.375.900 | 16.320.500 |
+| Budget - Zuschuss/Überschuss | -4.975.579,97 | -5.508.000 | -6.207.800 |
+
+- **2024** – 06-3 Stabstelle Soziale Steuerung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 54, Vorbericht)_
 
   > Der Zuschuss im Budget 06-3 erhöht sich zum Vorjahr um 637,2 TEUR.
 
-- **2026** – Teilbudget 06 - Soziales _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 10, Amt)_
+- **2026** – Teilbudget 06 - Soziales _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 10, Vorbericht)_
 
   > Teilbudget 06 - Soziales
   > in EUR Plan 2026 Plan neu 2026 Nachtrag
@@ -8506,7 +10055,28 @@ Texte je Jahr: 2020: 25 · 2021: 23 · 2022: 8 · 2023: 27 · 2024: 16 · 2025: 
   > Budget - Zuschuss/Überschuss -12.372.500 -13.724.500 -1.352.000
   > Der Zuschuss im Budget 06-3 erhöht sich um 1.352,0 TEUR.
 
-- **2026** – Teilbudget 06 - Soziales _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 11, Amt)_
+- **2026** – Tabelle zu: Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 10, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 06-3 – Stabsstelle soziale Steuerung |  |  |  |
+| (35172) |  |  |  |
+| Erträge | 463.300 | 490.200 | 26.900 |
+| Aufwendungen | 653.800 | 680.700 | 26.900 |
+| Budget - Zuschuss/Überschuss | -190.500 | -190.500 | 0 |
+
+- **2026** – Tabelle zu: Teilbudget 05 - Wirtschaftsförderung, Kultur, Tourismus und Sport _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 10, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 06-3 – ÖPNV (54711) |  |  |  |
+| Erträge | 10.067.000 | 12.570.900 | 2.503.900 |
+| Aufwendungen | 22.439.500 | 26.295.400 | 3.855.900 |
+| Budget - Zuschuss/Überschuss | -12.372.500 | -13.724.500 | -1.352.000 |
+
+- **2026** – Teilbudget 06 - Soziales _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 11, Vorbericht)_
 
   > Der Landkreis erhält gemäß der bisher vorliegenden Zuwendungsbescheide gemäß § 8
   > ÖPNVG 5.099,5 TEUR für die Durchführung des ÖPNV im Saalekreis. Davon sind 600,0
@@ -8549,7 +10119,7 @@ Texte je Jahr: 2020: 25 · 2021: 23 · 2022: 8 · 2023: 27 · 2024: 16 · 2025: 
   >  Linie 312 Abschnitt Teutschenthal - Halle (Saale) (Neuaufnahme): + 128,0 TEUR
   > an die OBS
 
-- **2026** – Entwicklung der sozialen Leistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 59, Amt)_
+- **2026** – Entwicklung der sozialen Leistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 59, Vorbericht)_
 
   > Zuschüsse und Projektförderung:
   > Ab 2025 werden Arbeitsgelegenheiten nach § 5 AsylbLG für Geduldete und Asylsuchende
@@ -8577,17 +10147,22 @@ Texte je Jahr: 2020: 25 · 2021: 23 · 2022: 8 · 2023: 27 · 2024: 16 · 2025: 
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 65, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 06-3 - Stabsstelle Soziale Steuerung,
-  > ÖPNV
-  > Erträge 14.171.871,39 13.061.100 14.140.700
-  > Aufwendungen 26.460.087,51 26.976.100 28.857.200
-  > Budget - Zuschuss/Überschuss -12.288.216,12 -13.915.000 -14.716.500
   > Der Zuschuss im Budget 06-3 erhöht sich zum Vorjahr um 801,5 TEUR.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 65, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| in EUR |  |  |  |
+| 06-3 - Stabsstelle Soziale Steuerung, ÖPNV |  |  |  |
+| Erträge | 14.171.871,39 | 13.061.100 | 14.140.700 |
+| Aufwendungen | 26.460.087,51 | 26.976.100 | 28.857.200 |
+| Budget - Zuschuss/Überschuss | -12.288.216,12 | -13.915.000 | -14.716.500 |
 
 ### Produkt 35172 Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung
 
-Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 13 · 2026: 13 · 2027: 12
+Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 5 · 2023: 13 · 2024: 12 · 2025: 14 · 2026: 14 · 2027: 13
 
 #### Beschreibung
 
@@ -8605,7 +10180,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > -Teilhabemanagement
   > -Landesprogramm "Stabilisierung und Teilhabe am Arbeitsleben"
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
 
   > Die Stabstelle ist eine zum 01.01.2018 neu gegründete Organisationseinheit mit der Absicht der Bündelung aller strategischen
   > Aufgabenschwerpunkte wie
@@ -8642,7 +10217,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 
   > Landrat, Dezernenten, Fachämter, Eigenbetrieb für Arbeit, Kreistag und Ausschüsse
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
 
   > Die Stabstelle ist eine zum 01.01.2018 neu gegründete Organisationseinheit mit der Absicht der Bündelung aller strategischen
   > Aufgabenschwerpunkte wie
@@ -8656,7 +10231,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > - Integrationslotsen,
   > - örtliches Teilhabemanagement.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
 
   > Landrat, Dezernenten, Fachämter, Eigenbetrieb für Arbeit, Kreistag und Ausschüsse
 
@@ -8698,7 +10273,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 
   > Organisationsanweisung ORGA 2017.04 vom 26.10.2017
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
 
   > Organisationsanweisung ORGA 2017.04 vom 26.10.2017
 
@@ -8706,7 +10281,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 
   > Organisationsanweisung ORGA 2017.04 vom 26.10.2017
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
 
   > Organisationsanweisung ORGA 2017.04 vom 26.10.2017
 
@@ -8724,7 +10299,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 
   > freiwillige Aufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
 
   > freiwillige Aufgabe
 
@@ -8732,7 +10307,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 
   > freiwillige Aufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
 
   > Pflichtaufgabe und freiwillige Aufgabe
 
@@ -8753,7 +10328,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > Benachteiligungen
   > -Bereitstellung von Informationen zu dezernatsinternen und strategischen Steuerung
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
 
   > - integrierte kommunale soziale Entwicklungsplanung
   > - Weiterentwicklung und Planung der kommunalen sozialen Infrastruktur zur Vermeidung bzw. Beseitigung sozialer
@@ -8767,7 +10342,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > Benachteiligungen
   > - Bereitstellung von Informationen zu dezernatsinternen und strategischen Steuerung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
 
   > - Führungsunterstützung im Rahmen der strategischen Steuerung
   > - Sozialmonitoring und regelmäßige Sozialberichterstattung und Bereitstellung von Daten für Entwicklungs- und Steuerungsprozesse
@@ -8797,7 +10372,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 
   > Dezernent Herr Wähnelt 4,100 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
 
   > Dezernentin Frau Hellwig 4,100 VbE
 
@@ -8805,11 +10380,11 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 
   > 4,100 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
 
   > Dezernentin Frau Hellwig
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
 
   > 4,100 VbE
 
@@ -8820,6 +10395,11 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 622, Produkt)_
 
   > 4,100 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 622, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin Frau Hellwig 4,100 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 614, Produkt)_
 
@@ -8936,7 +10516,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > dabei die ganze Bandbreite der sozial-und bildungspolitischen Felder im Blick und ist darauf ausgerichtet, der Gesamtverwaltung
   > ihre Expertise zur Verfügung zu stellen.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
 
   > Der Landkreis vertritt einen integrierten, sozialräumlich orientierten Planungsansatz. Ziel ist es, durch eine präventive, vernetzte und
   > partizipative Sozialplanung dazu beizutragen, gleichwertige soziale Lebensverhältnisse zu schaffen. Aktuelle Herausforderung stellt
@@ -8946,7 +10526,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > dabei die ganze Bandbreite der sozial- und bildungspolitischen Felder im Blick und ist darauf ausgerichtet, der Gesamtverwaltung
   > ihre Expertise zur Verfügung zu stellen.
 
-- **2022** – Produkt 35172 – Stabstelle Soziale Steuerung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 52, Produkt)_
+- **2022** – Produkt 35172 – Stabstelle Soziale Steuerung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 52, Vorbericht)_
 
   >  Produkt 35172 – Stabstelle Soziale Steuerung
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
@@ -8964,7 +10544,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > bildungspolitischen Felder im Blick und ist darauf ausgerichtet, der Gesamtverwaltung
   > ihre Expertise zur Verfügung zu stellen.
 
-- **2022** – Produkt 35172 – Stabstelle Soziale Steuerung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 53, Produkt)_
+- **2022** – Produkt 35172 – Stabstelle Soziale Steuerung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 53, Vorbericht)_
 
   > Folgende Projekte sind diesem Produkt zugeordnet:
   > Projekt 13.0047 – „örtliches Teilhabemanagement“
@@ -9010,7 +10590,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > am Übergang zwischen Schule und Beruf bei der Suche eines passenden Berufes
   > unterstützt und bis zum Berufsabschluss begleitet werden.
 
-- **2022** – Produkt 35172 – Stabstelle Soziale Steuerung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 54, Produkt)_
+- **2022** – Produkt 35172 – Stabstelle Soziale Steuerung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 54, Vorbericht)_
 
   > Voraussetzung für die Bereitstellung der finanziellen Mittel aus der Richtlinie REGIO
   > AKTIV über ein Regionalbudget ist ein Regionaler Arbeitskreis (RAK). Er setzt sich aus
@@ -9056,7 +10636,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > Die gesonderte Beratung und Betreuung geht über die mit der Aufnahme gebotene
   > Beratung und Betreuung nach dem Aufnahmegesetz hinaus.
 
-- **2022** – Produkt 35172 – Stabstelle Soziale Steuerung _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 55, Produkt)_
+- **2022** – Produkt 35172 – Stabstelle Soziale Steuerung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 55, Vorbericht)_
 
   > Mit ihr wird die allgemeine Sozialbetreuung und -beratung durch die in den Gemein-
   > schaftsunterkünften oder Wohnheimen beschäftigten Beratungskräfte nicht ersetzt,
@@ -9072,11 +10652,6 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 
 - **2023** – Produkt 35172 – Stabstelle Soziale Steuerung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 50, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 35172 – Stabstelle Soziale Steuerung
-  > Erträge 1.135.612,18 1.185.700 302.600
-  > Aufwendungen 841.138,13 876.000 496.900
-  > Budget - Zuschuss/Überschuss 294.474,05 309.700 -194.300
   > Eine präventive, vernetzte und partizipative Sozialplanung soll dazu beitragen, gleich-
   > wertige soziale Lebensverhältnisse zu schaffen. Aktuelle Herausforderung stellt die Analyse
   > von Grundlagendaten zu sozialen Entwicklungen als Entscheidungsgrundlage für Aus-
@@ -9191,53 +10766,53 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > dabei die ganze Bandbreite der sozial- und bildungspolitischen Felder im Blick und ist darauf ausgerichtet, der Gesamtverwaltung
   > ihre Expertise zur Verfügung zu stellen.
 
-- **2024** – Produkt 35172 – Stabsstelle Soziale Steuerung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 55, Produkt)_
+- **2024** – Produkt 35172 – Stabsstelle Soziale Steuerung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 55, Vorbericht)_
 
   > Der Zuschussbedarf im Produkt verringert sich zum Vorjahr um 63,4 TEUR Die integrierte Sozialplanung strebt an, gleichwertige soziale Lebensverhältnisse zu schaffen und umfasst eine breite Palette sozial- und bildungspolitischer Bereiche. Ihr Ziel ist es, der Gesamtverwaltung ihre Expertise zur Verfügung zu stellen. Durch präventive, vernetzte und partizipative Ansätze werden soziale Entwicklungen analysiert, um fundierte Entscheidungsgrundlagen für Ausschüsse und Fachämter zu schaffen. Die integrierte Sozialplanung ermöglicht es, eigene Planungsschwerpunkte zu setzen, um den vielfältigen sozialplanerischen Herausforderungen im Landkreis Saalekreis gerecht zu werden. Sie trägt dazu bei, die Gestaltung von Sozial- und Lebensräumen aktiv zu unterstützen und die soziale Teilhabe aller Menschen zu fördern.
 
-- **2024** – Projekt 13.0034 – „Praxis BO (begleitete betriebliche Praktika)“ _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 55, Produkt)_
+- **2024** – Projekt 13.0034 – „Praxis BO (begleitete betriebliche Praktika)“ _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 55, Vorbericht)_
 
   > 497,3 TEUR Projektkosten, 80% Förderung Ebenfalls im Rahmen der Förderrichtlinie „REGIO AKTIV“ des Landes Sachsen-Anhalt soll im Zeitraum 01.10.2023 bis 30.09.2027 ein Berufsorientierungsprojekt für schulmüde Jugendliche mit dem Hauptschwerpunkt auf begleitende betriebliche Praktika in Unternehmen umgesetzt werden. Der Landkreis trägt einen Eigenanteil in Höhe von 99,2 TEUR. Die übrigen Projektkosten werden aus Mitteln des Europäischen Sozialfonds und des Landes Sachsen-Anhalt finanziert.
 
-- **2024** – Projekt 13.0047 – „örtliches Teilhabemanagement“ _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 55, Produkt)_
+- **2024** – Projekt 13.0047 – „örtliches Teilhabemanagement“ _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 55, Vorbericht)_
 
   > Dieses Projekt zielt darauf ab, Menschen mit Beeinträchtigungen die umfassende gesellschaftliche und selbstbestimmte Teilhabe durch die Schaffung eines inklusiven Sozialraums zu ermöglichen. Durch die Teilhabemanager/innen werden die örtlichen Strukturen und Teilhabeangebote analysiert und Inklusionsdefizite bzw. Teilhabebarrieren auf unterschiedlichen gesellschaftlichen Ebenen identifiziert. Daraus werden Handlungsempfehlungen und zum Teil konkrete Maßnahmen abgeleitet, welche der Ausgrenzung von Menschen mit Beeinträchtigungen aus dem gesellschaftlichen Leben entgegenwirken. Dieses Projekt endete am 31.03.2023. Eine Neuauflage wurde begonnen und unter der Maßnahme 13.0151 dargestellt.
 
-- **2024** – Projekt 13.0055 - Koordination für Zugewanderte und Flüchtlinge _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 55, Produkt)_
+- **2024** – Projekt 13.0055 - Koordination für Zugewanderte und Flüchtlinge _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 55, Vorbericht)_
 
   > 88,2 TEUR Projektkosten, 90 % Förderung Gefördert wird die Einrichtung und der Betrieb einer Stelle für Migration, der die Koordinierung der Aufnahme und Betreuung von Zuwanderern sowie die Organisation der kommunalen Integrationsarbeit zugeordnet sind (Koordinator für Zugewanderte und Flüchtlinge). Zum Aufgabenprofil der geförderten Koordinierungsstelle gehört insbesondere die Koordinierung der Erstbetreuung und der Integrationsangebote vor Ort. Der Koordinator für Zugewanderte und Flüchtlinge ist zentraler Ansprechpartner aller Akteure der Integrationsarbeit im Saalekreis. Das Projekt wird zu 90 % vom Land Sachsen-Anhalt gefördert.
 
-- **2024** – Projekt 13.0056 - Regionale Koordination (REK) _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 56, Produkt)_
+- **2024** – Projekt 13.0056 - Regionale Koordination (REK) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 56, Vorbericht)_
 
   > 114,4 TEUR Projektkosten, 15 % Pauschale für Sachkosten als Eigenmittel Seit 2016 hat der Landkreis erfolgreich die Programme der „Zielgruppen- und Beschäftigungsförderung“ und „RÜMSA“ der ESF geförderten Arbeitsmarktpolitik etabliert und umgesetzt. Daraus resultierend stellt das Land ab 2022 im Rahmen der Richtlinie REGIO AKTIV Mittel aus dem ESF+ und Landesmittel für die Verbesserung der Beschäftigungsfähigkeit und Arbeitsmarktintegration von am Arbeitsmarkt benachteiligten Personen sowie für die Verbesserung des Zugangs junger Menschen zu beruflicher Ausbildung bereit. Diese Mittel sollen bestmöglich eingesetzt und kombiniert werden, um die Lösung struktureller Probleme auf dem Arbeitsmarkt zu unterstützen, Benachteiligungen im Beschäftigungssystem und im Erwerbsleben abzubauen und einen aktiven Beitrag zur Entwicklung nachhaltiger Lebensperspektiven im Land zu leisten. Die Richtlinie REGIO AKTIV verfolgt dabei zwei wesentliche Ziele:
   > • Die Unterstützung armutsgefährdeter und am Arbeitsmarkt benachteiligter Personengruppen mit dem Ziel der Integration in den regulären Arbeitsmarkt: Um die individuellen Voraussetzungen für die Aufnahme einer beruflichen Tätigkeit zu verbessern und sie in den Arbeitsmarkt zu integrieren, sollen mit dieser Richtlinie besonders benachteiligte Personengruppen durch intensive individuelle und familienbezogene Begleitung unterstützt werden.
   > • Die Verbesserung des Übergangs Schule-Beruf: Um junge Menschen im Übergang von Schule zu Ausbildung zu begleiten, sollen mit dieser Richtlinie die Orientierungs- und Beratungsangebote für junge Menschen verbessert, junge Menschen am Übergang zwischen Schule und Beruf bei der Suche eines passenden Berufes unterstützt und bis zum Berufsabschluss begleitet werden. Voraussetzung für die Bereitstellung der finanziellen Mittel aus der Richtlinie REGIO AKTIV über ein Regionalbudget ist ein Regionaler Arbeitskreis (RAK). Er setzt sich aus regionalen arbeitsmarktpolitischen Akteuren (Landkreis, Jobcenter, Agentur für Arbeit, IHK, HWK, DGB, Gleichstellungpolitik und Wohlfahrtspflege) zusammen. Die Arbeit der Regionalen Koordination (REK) ist dabei unmittelbar mit der Arbeit des Regionalen Arbeitskreises (RAK) verknüpft. Die Regionale Koordination ist das Bindeglied zwischen den arbeitsmarktpolitischen Maßnahmen der Richtlinie REGIO AKTIV und den regionalen Akteuren in den Gebietskörperschaften. Ziel ist die wirksame Verbesserung der Effektivität und Effizienz der Maßnahmen aus den einzelnen Förderbereichen. Die Regionale Koordination soll im Zeitraum 01.07.2022 bis 30.06.2028 den RAK organisatorisch und inhaltlich unterstützen. Sie soll als Geschäftsstelle des RAK etabliert und in die Struktur der Kommunalverwaltung eingebunden sein. Der Eigenanteil des Landkreises beläuft sich für den gesamten Projektzeitraum auf 90,6 TEUR und für das HHJ 2024 auf 14,5 TEUR.
 
-- **2024** – Projekt 13.0091 – Gesonderte Beratung und Betreuung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 56, Produkt)_
+- **2024** – Projekt 13.0091 – Gesonderte Beratung und Betreuung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 56, Vorbericht)_
 
   > 242,0 TEUR Projektkosten, 100 % Förderung Die gesonderte Beratung und Betreuung geht über die mit der Aufnahme gebotene Beratung und Betreuung nach dem Aufnahmegesetz hinaus.
 
-- **2024** – Projekt 13.0091 – Gesonderte Beratung und Betreuung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 57, Produkt)_
+- **2024** – Projekt 13.0091 – Gesonderte Beratung und Betreuung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 57, Vorbericht)_
 
   > Mit ihr wird die allgemeine Sozialbetreuung und -beratung durch die in den Gemeinschaftsunterkünften oder Wohnheimen beschäftigten Beratungskräfte nicht ersetzt, sondern ergänzt und zusätzlich ein Beratungs- und Betreuungsangebot u. a. für in Wohnungen untergebrachte, nicht dauerhaft bleibeberechtigte Ausländerinnen und Ausländer geschaffen. Die gesonderte Beratung und Betreuung stellt insoweit ein eigenständiges und zusätzliches Beratungs- und Betreuungsangebot für die in Sachsen-Anhalt wohnenden Personen nach § 1 Abs. 1 Satz 1 des Aufnahmegesetzes dar. Die gesonderte Beratung und Betreuung wird mit zwei Beratungsstellen, eine im Zentrum der Stadt Merseburg und eine weitere im Stadtteil Merseburg Süd bereitgestellt. Dort sind jeweils zwei Berater tätig. Das Projekt wird zu 100 % vom Land Sachsen-Anhalt gefördert.
 
-- **2024** – Projekt 13.0150 – Interkulturelle Woche _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 57, Produkt)_
+- **2024** – Projekt 13.0150 – Interkulturelle Woche _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 57, Vorbericht)_
 
   > 3,0 TEUR Projektkosten, 2,0 TEUR Eigenmittel Die Interkulturelle Woche ist eine Initiative der Deutschen Bischofskonferenz, der Evangelischen Kirche in Deutschland und der Griechisch-Orthodoxen Metropolie. Die Initiative wird von Gewerkschaften, Wohlfahrtsverbänden, Kommunen, Migrationsbeiräten, Integrationsbeauftragten und deutsch-ausländischen Initiativgruppen unterstützt und mitgetragen. Deutschlandweit wird die Interkulturelle Woche in über 500 Kommunen, ebenso wie im Saalekreis, jeweils in der letzten Septemberwoche, gefeiert. Die Interkulturelle Woche hat einen festen Platz im Kulturkalender des Landkreises. Verantwortlich für Organisation und Durchführung ist der Koordinator für Zugewanderte und Flüchtlinge. In jedem Jahr beteiligen sich zahlreiche Vereine und Organisationen mit einem gemeinsamen Eröffnungsfest und einer Vielfalt verschiedenster Veranstaltungen daran. Sie bieten Räume für Begegnungen, Diskussionen, sportlichen Wettstreit und ein fröhliches Miteinander auf vielen Ebenen. Das Projekt wird zu 33,33 % vom Land Sachsen-Anhalt gefördert.
 
-- **2024** – Projekt 13.0151 – Örtliches Teilhabemanagement _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 57, Produkt)_
+- **2024** – Projekt 13.0151 – Örtliches Teilhabemanagement _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 57, Vorbericht)_
 
   > 76,2 TEUR Projektkosten, 5,2 TEUR Eigenmittel Das Projekt "Örtliches Teilhabemanagement" hat das Ziel, Menschen mit Beeinträchtigungen eine umfassende und selbstbestimmte Teilhabe am gesellschaftlichen Leben zu ermöglichen. Hierbei werden örtliche Strukturen und Teilhabeangebote analysiert, um Inklusionsdefizite und Teilhabebarrieren zu identifizieren. Auf Grundlage dieser Erkenntnisse werden konkrete Handlungsempfehlungen und Maßnahmen abgeleitet, um der Ausgrenzung von Menschen mit Beeinträchtigungen entgegenzuwirken. Das Projekt trägt dazu bei, einen inklusiven Sozialraum zu schaffen, in dem jeder Mensch unabhängig von seinen Beeinträchtigungen gleichberechtigt am gesellschaftlichen Leben teilhaben kann. Die Neuauflage des Projektes läuft vom 01.05.2023 bis 31.03.2028. Der Eigenanteil des Landkreises beträgt 5 v.H.
 
-- **2024** – Projekt 31.1011 – Integrationslotsen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 57, Produkt)_
+- **2024** – Projekt 31.1011 – Integrationslotsen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 57, Vorbericht)_
 
   > 45,0 TEUR Projektkosten, 100 % Förderung Das Projekt Integrationslotsen hat das Ziel der partnerschaftlichen Unterstützung von Migranten, insbesondere zu Beginn ihres Aufenthaltes im Saalekreis. Integrationslotsen sind Begleiter, Vermittler, Sprach- und Kulturdolmetscher. Integrationslotsen informieren über Angebote und Möglichkeiten des Landkreises und stellen Kontakte zu Institutionen und Organisationen her. Die Unterstützung durch Integrationslotsen kann alle Lebensbereiche der Zugewanderten erfassen. Das Tätigkeitsfeld der Integrationslotsen deckt somit vielfältige Themen wie Bildung, Beruf, Kultur, Soziales bis hin zu Einbürgerungsfragen ab. Leitgedanke ist grundsätzlich das Prinzip Hilfe zur Selbsthilfe.
 
-- **2024** – Projekt 31.1011 – Integrationslotsen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 58, Produkt)_
+- **2024** – Projekt 31.1011 – Integrationslotsen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 58, Vorbericht)_
 
   > Die Arbeit in diesem Projekt wird vom Koordinator für Zugewanderte und Flüchtlinge organisiert. Die im Landkreis tätigen Integrationslotsen (in 2023 insgesamt 26) erhalten nach einer vom Kreistag beschlossenen Satzung eine Aufwandsentschädigung von bis zu 200 EUR monatlich. Die Integrationslotsen kommen sowohl aus dem Kreis der einheimischen Bürger als auch der Zugewanderten. Das Projekt wird zu 100 % vom Land Sachsen-Anhalt gefördert.
 
-- **2025** – 35172 – Stabstelle Soziale Steuerung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 56, Vorbericht)_
+- **2025** – 35172 – Stabstelle Soziale Steuerung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 56, Vorbericht)_
 
   > 35172 – Stabstelle Soziale Steuerung
   > Erträge
@@ -9288,7 +10863,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > der Integrationsarbeit im Saalekreis. Der Eigenanteil der Sachkosten beträgt 1,8 TEUR und
   > wird durch die einmalige Sonderzahlung Asyl gedeckt.
 
-- **2025** – 35172 – Stabstelle Soziale Steuerung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 57, Vorbericht)_
+- **2025** – 35172 – Stabstelle Soziale Steuerung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 57, Vorbericht)_
 
   > Projekt 13.0056 - Regionale Koordination (REK)
   > 17,7 TEUR Projektkosten (117,4 TEUR Personalkosten, 100 v. H. Förderung)
@@ -9326,7 +10901,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > von Gewerkschaften, Wohlfahrtsverbänden, Kommunen, Migrationsbeiräten, Integrationsbeauftragten und deutsch-ausländischen Initiativgruppen unterstützt und mitgetragen. Die
   > Interkulturelle Woche hat das Ziel, das Zusammenleben von Einheimischen und Zugewanderten zu verbessern. Sie kann persönliche Begegnungen ermöglichen, das gegenseitige Verständnis füreinander stärken und Vorurteile abbauen.
 
-- **2025** – 35172 – Stabstelle Soziale Steuerung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 58, Vorbericht)_
+- **2025** – 35172 – Stabstelle Soziale Steuerung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 58, Vorbericht)_
 
   > Deutschlandweit wird die Interkulturelle Woche in über 500 Kommunen, ebenso wie im
   > Saalekreis, jeweils in der letzten Septemberwoche, gefeiert. Die Interkulturelle Woche hat
@@ -9364,7 +10939,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > und einem Zuschuss des Landkreises in Höhe von 50,4 TEUR (16,8 TEUR pro Haushaltsjahr
   > 2025 – 2027 für 2 VZÄ) finanziert werden.
 
-- **2025** – 35172 – Stabstelle Soziale Steuerung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 59, Vorbericht)_
+- **2025** – 35172 – Stabstelle Soziale Steuerung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 59, Vorbericht)_
 
   > Projekt 13.0153 – „Ausbildungsmanager“
   > 16,8 TEUR Projektkosten, keine Förderung
@@ -9405,7 +10980,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > kommen sowohl aus dem Kreis der einheimischen Bürger als auch der Zugewanderten. Das
   > Projekt wird zu 100 v. H. vom Land Sachsen-Anhalt gefördert.
 
-- **2025** – 35172 – Stabstelle Soziale Steuerung (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 60, Vorbericht)_
+- **2025** – 35172 – Stabstelle Soziale Steuerung (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 60, Vorbericht)_
 
   > 
   >
@@ -9419,7 +10994,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   >
   > Plan 2025
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 626, Produkt)_
 
   > Der Landkreis verfolgt einen integrierten, sozialräumlich orientierten Planungsansatz. Das Ziel besteht darin, durch eine präventive,
   > vernetzte und partizipative Sozialplanung gleichwertige soziale Lebensverhältnisse zu schaffen. Eine aktuelle Herausforderung
@@ -9429,7 +11004,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > integrierte Sozialplanung hat dabei die ganze Bandbreite der sozial- und bildungspolitischen Felder im Blick und zielt darauf ab, der
   > Gesamtverwaltung ihre Expertise zur Verfügung zu stellen.
 
-- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 59, Produkt)_
+- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 59, Vorbericht)_
 
   >  Produkt 35172 - Stabstelle Soziale Steuerung
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -9445,7 +11020,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > Stabsstelle Soziale Steuerung auch für die Akquise und Koordination von Fördermitteln des
   > Bundes und Landes zuständig.
 
-- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 60, Produkt)_
+- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 60, Vorbericht)_
 
   > Folgende Projekte sind diesem Produkt zugeordnet:
   > Projekt 13.0034 - „Praxis BO (begleitete betriebliche Praktika)“
@@ -9492,7 +11067,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > eingebunden sein. Lt. Kalkulation beläuft sich der Eigenanteil des Landkreises für den Projekt-
   > zeitraum 2022 bis 2028 auf 102,4 TEUR, davon entfallen 20,0 TEUR auf das HHJ 2026.
 
-- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 61, Produkt)_
+- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 61, Vorbericht)_
 
   > Projekt 13.0091 - Gesonderte Beratung und Betreuung
   > 242,0 TEUR Projektkosten, 100 v. H. Förderung
@@ -9539,7 +11114,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > setzt. Letztlich ist das Teilhabemanagement ein wichtiger Bestandteil und Bezugspunkt für die
   > inklusive Netzwerkarbeit.
 
-- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 62, Produkt)_
+- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 62, Vorbericht)_
 
   > Weiterführende Aufgaben einerseits sowie die Umsetzung und Begleitung neu hinzukommender
   > Herausforderungen bilden auch weiterhin den inhaltlichen, wirksamen und nachhaltigen
@@ -9585,7 +11160,7 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > nicht unmittelbar mit dem Schulbetrieb verbunden sind. Das Projekt soll im Projektzeitraum
   > 01.10.2025 bis 30.09.2028 realisiert werden.
 
-- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 63, Produkt)_
+- **2026** – Produkt 35172 - Stabstelle Soziale Steuerung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 63, Vorbericht)_
 
   > Für den Förderbereich M ist mit einem vorzeitigem Maßnahmebeginn im September 2025 zu
   > rechnen.
@@ -9627,12 +11202,6 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 35172 - Stabsstelle Soziale Steuerung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 65, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 35172 - Stabsstelle Soziale
-  > Steuerung
-  > Erträge 423.471,10 490.200 305.600
-  > Aufwendungen 556.669,56 680.700 483.300
-  > Budget - Zuschuss/Überschuss -133.198,46 -190.500 -177.700
   > Die Stabsstelle Soziale Steuerung verfolgt das Ziel, eine regelmäßige Sozialberichterstattung
   > sowie ein Sozialmonitoring aufzubauen und dauerhaft zu etablieren. Dadurch sollen kontinuier-
   > lich belastbare soziale Daten für Entscheidungs- und Steuerungsprozesse bereitgestellt
@@ -9793,13 +11362,63 @@ Texte je Jahr: 2020: 10 · 2021: 7 · 2022: 4 · 2023: 12 · 2024: 11 · 2025: 1
   > integrierte Sozialplanung hat dabei die ganze Bandbreite der sozial- und bildungspolitischen Felder im Blick und zielt darauf ab, der
   > Gesamtverwaltung ihre Expertise zur Verfügung zu stellen.
 
+#### Tabelle
+
+- **2022** – Produkt 35172 – Stabstelle Soziale Steuerung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 52, Vorbericht)_
+
+
+|  | in EUR |  | Ergebnis 2020 |  |  | Plan 2021 |  |  | Plan 2022 |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+|  | 35172 – Stabstelle Soziale Steuerung |  |  |  |  |  |  |  |  |  |
+|  | Erträge |  | 1.111.689,05 |  |  | 808.900 |  |  | 1.185.700 |  |
+|  | Aufwendungen |  | 764.987,89 |  |  | 635.600 |  |  | 876.000 |  |
+|  | Budget - Zuschuss/Überschuss |  | 346.701,16 |  |  | 173.300 |  |  | 309.700 |  |
+
+- **2023** – Produkt 35172 – Stabstelle Soziale Steuerung –  Produkt 35172 – Stabstelle Soziale Steuerung _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 50, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 35172 – Stabstelle Soziale Steuerung |  |  |  |
+| Erträge | 1.135.612,18 | 1.185.700 | 302.600 |
+| Aufwendungen | 841.138,13 | 876.000 | 496.900 |
+| Budget - Zuschuss/Überschuss | 294.474,05 | 309.700 | -194.300 |
+
+- **2024** – Produkt 35172 – Stabsstelle Soziale Steuerung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 55, Vorbericht)_
+
+
+| in EUR | Ergebnis 2022 |  | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 35172 – Stabstelle Soziale Steuerung<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 277.926,44 | 302.600 |  | 307.600 |
+|  | 434.120,26 | 496.900 |  | 438.500 |
+|  | -156.193,82 | -194.300 |  | -130.900 |
+
+- **2025** – Tabelle S. 60 Nr. 1 – 35172 – Stabstelle Soziale Steuerung –  Produkt 54711 – ÖPNV _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 60, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 54711 - ÖPNV – Erträge | 13.299.322,81 | 10.230.000 | 9.532.000 |
+| 54711 - ÖPNV – Aufwendungen | 21.605.565,79 | 19.321.500 | 21.600.000 |
+| 54711 - ÖPNV – Budget - Zuschuss/Überschuss | -8.306.242,98 | -9.091.500 | -12.068.000 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 35172 - Stabsstelle Soziale Steuerung >  Produkt 35172 - Stabsstelle Soziale Steuerung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 65, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 35172 - Stabsstelle Soziale Steuerung |  |  |  |
+| Erträge | 423.471,10 | 490.200 | 305.600 |
+| Aufwendungen | 556.669,56 | 680.700 | 483.300 |
+| Budget - Zuschuss/Überschuss | -133.198,46 | -190.500 | -177.700 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 568, Produkt)_
 
   > Landrat, Dezernenten, Fachämter, Eigenbetrieb für Arbeit, Kreistag und Ausschüsse
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 482, Produkt)_
 
   > Landrat, Dezernenten, Fachämter, Eigenbetrieb für Arbeit, Kreistag und Ausschüsse
 
@@ -9823,7 +11442,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > die Dauer von 36 Monaten).
   > Das Programm endet 2018.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
 
   > Planung und Bewirtschaftung der Kreismittel für das Bundesprogramm "Soziale Teilhabe am Arbeitsmarkt" (umfasst 100 Stellen für
   > die Dauer von 36 Monaten).
@@ -9835,7 +11454,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
   > Bundeshaushaltsordnung
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
 
   > Bundeshaushaltsordnung
 
@@ -9845,7 +11464,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
   > 100 % freiwillige Aufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
 
   > 100 % freiwillige Aufgabe
 
@@ -9856,7 +11475,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > -Sicherstellung einer frist-und bedarfsgerechten Verfügbarkeit der Kreismittel
   > -Einsparung an Leistungen für Kosten der Unterkunft
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
 
   > - Sicherstellung einer frist- und bedarfsgerechten Verfügbarkeit der Kreismittel
   > - Einsparung an Leistungen für Kosten der Unterkunft
@@ -9867,7 +11486,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
   > Amtsleiterin Frau Liebe
 
-- **2021** – Produktverantwortung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
+- **2021** – Produktverantwortung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
@@ -9880,7 +11499,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > liegen diese Mittel, entgegen der Darstellung
   > im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des Landrates.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
 
   > Budget- und Produktverantwortung stimmen in diesem Produkt nicht überein.
   > Haushaltsplanung und Bewirtschaftung der Mittel obliegt dem Amt für Finanzwesen in Verantwortung der Amtsleiterin. Demzufolge
@@ -9893,13 +11512,13 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
   > Anspruchsberechtigte nach dem SGB II
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 485, Produkt)_
 
   > Anspruchsberechtigte nach dem SGB II
 
 ### Produkt 54711 ÖPNV
 
-Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 · 2026: 11 · 2027: 11
+Texte je Jahr: 2020: 6 · 2021: 11 · 2022: 4 · 2023: 23 · 2024: 10 · 2025: 22 · 2026: 15 · 2027: 21
 
 #### Beschreibung
 
@@ -9919,7 +11538,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Fahrplanabstimmungen zwischen straßengebundenem und schienengebundenem öffentlichem Personennahverkehr
   > Mittelplanung, Bewirtschaftung und Nachweisführung (einschl. Investitionsmittel) für den ÖPNV
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
 
   > Als Aufgabenträger des öffentlichen Personennahverkehrs realisiert der Landkreis mit der PNVG als Eigengesellschaft, mit der
   > OBS GmbH und der HAVAG eine Aufgabe der Daseinsvorsorge und gewährleistet die Sicherstellung eine dem öffentlichen
@@ -9955,7 +11574,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
   > Einwohner, Unternehmen, Betriebe, Kinder und Jugendliche, Schüler (indirekt)
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
 
   > Als Aufgabenträger des öffentlichen Personennahverkehrs realisiert der Landkreis mit der PNVG als Eigengesellschaft, mit der OBS
   > GmbH und der HAVAG eine Aufgabe der Daseinsvorsorge und gewährleistet die Sicherstellung eine dem öffentlichen Interesse
@@ -9971,7 +11590,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Fahrplanabstimmungen zwischen straßengebundenem und schienengebundenem öffentlichem Personennahverkehr
   > Mittelplanung, Bewirtschaftung und Nachweisführung (einschl. Investitionsmittel) für den ÖPNV
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
 
   > Einwohner, Unternehmen, Betriebe, Kinder und Jugendliche, Schüler (indirekt)
 
@@ -10026,7 +11645,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > eigenwirtschaftlich ausgestaltete Personenverkehrsdienste -Linienbündel Nord öffentlicher Dienstleistungsauftrag (öDA) -
   > Linienbündel Süd
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
 
   > Personenbeförderungsgesetz , ÖPNV-Gesetz, Verträge, Allgemeine Vorschrift über die Gewährung von Mitteln für
   > eigenwirtschaftlich ausgestaltete Personenverkehrsdienste - Linienbündel Nord öffentlicher Dienstleistungsauftrag (öDA) -
@@ -10037,7 +11656,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Personenbeförderungsgesetz , ÖPNV-Gesetz, Verträge, Allgemeine Vorschrift über die Gewährung von Mitteln für
   > eigenwirtschaftlich ausgestaltete Personenverkehrsdienste - Linienbündel Nord öffentlicher Dienstleistungsauftrag (öDA) Linienbündel Süd
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
 
   > Personenbeförderungsgesetz , ÖPNV-Gesetz, Verträge, Allgemeine Vorschrift über die Gewährung von Mitteln für
   > eigenwirtschaftlich ausgestaltete Personenverkehrsdienste - Linienbündel Nord öffentlicher Dienstleistungsauftrag (öDA) -
@@ -10061,7 +11680,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
   > 100 % Pflichtaufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
 
   > 100 % Pflichtaufgabe
 
@@ -10069,7 +11688,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
   > 100 % Pflichtaufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
 
   > 100 % Pflichtaufgabe
 
@@ -10097,7 +11716,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Investitionen im Bereich des € 90.045,45 400.000,00 400.000,00 200.000,00 200.000,00 200.000,00
   > ÖPNV
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
 
   > - Förderung der Mobilität der nichtmotorisierten Bevölkerung durch attraktive Verkehrsangebote
   > - Integration freigestellter Schülerverkehre und Sonderlinienverkehre
@@ -10113,7 +11732,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Landesrecht
   > - Effektive Mittelverwendung und Kontrolle/Nachweisführung über die sachgerechte Verwendung von Fördermitteln für den ÖPNV
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
 
   > - Förderung der Mobilität der nichtmotorisierten Bevölkerung durch attraktive Verkehrsangebote
   > - Integration freigestellter Schülerverkehre und Sonderlinienverkehre
@@ -10139,21 +11758,12 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Zuweisungen für Investitionen
   > im Bereich des ÖPNV € 417.856,31 400.000,00 200.000,00 200.000,00 200.000,00 200.000,00
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 595, Produkt)_
-
-  > Grundzahlen                    Einheit
-  >                                            2021
-  >                                                       Plan 2022    Plan 2023    Plan 2024    Plan 2025    Plan 2026
-  > Zuweisungen für
-  > Investitionen im Bereich des      €      945.695,98   400.000,00   400.000,00   400.000,00   400.000,00    400.000,00
-  > ÖPNV
 
 #### Personal
 
@@ -10161,7 +11771,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
   > Amtsleiterin Frau Hellwig 2,000 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
 
   > Amtsleiterin Frau Hellwig 2,000 VbE
 
@@ -10169,11 +11779,11 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
   > 2,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
 
   > Dezernentin Frau Hellwig
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
 
   > 2,000 VbE
 
@@ -10185,6 +11795,11 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
   > 3,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 625, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin Frau Hellwig 3,000 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 617, Produkt)_
 
   > Dezernentin Frau Hellwig
@@ -10195,7 +11810,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
 #### Erlaeuterung
 
-- **2021** – 54711 - ÖPNV _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 48, Vorbericht)_
+- **2021** – 54711 - ÖPNV _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 48, Vorbericht)_
 
   > Erträge 8.184.594,39 7.608.200 8.059.000
   > Aufwendungen 12.887.804,72 12.954.900 13.740.300
@@ -10271,7 +11886,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   >  Produkt 24321 – Gastschulbeiträge
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2022** – Produkt 54711 – ÖPNV _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 55, Produkt)_
+- **2022** – Produkt 54711 – ÖPNV _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 55, Vorbericht)_
 
   >  Produkt 54711 – ÖPNV
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
@@ -10308,7 +11923,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > L 350 + 412,0 TEUR
   > Gesellschafterzuschuss MDV + 9,1 TEUR
 
-- **2022** – Produkt 54711 – ÖPNV _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 56, Produkt)_
+- **2022** – Produkt 54711 – ÖPNV _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 56, Vorbericht)_
 
   > Nahverkehrsplanung + 2,0 TEUR
   > Bürobedarf - 0,1 TEUR
@@ -10357,7 +11972,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Anschubfinanzierung. Diese beträgt im Jahr 2022 noch 60 % der zusätzlichen Kosten,
   > das sind 55,0 TEUR, die an die PNVG ausgereicht werden.
 
-- **2022** – Produkt 54711 – ÖPNV _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 57, Produkt)_
+- **2022** – Produkt 54711 – ÖPNV _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 57, Vorbericht)_
 
   > Der Landkreis Saalekreis ist ein Partner des Projektes „StadtLand+“, dass im Rahmen
   > des Bundesförderprogrammes „Modellprojekt zur Stärkung des ÖPNV“ eingereicht wurde
@@ -10382,11 +11997,6 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
 - **2023** – Produkt 54711 – ÖPNV _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 52, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 54711 - ÖPNV
-  > Erträge 12.795.819,48 8.927.000 10.492.800
-  > Aufwendungen 18.128.264,46 15.444.500 18.884.900
-  > Budget - Zuschuss/Überschuss -5.332.444,98 -6.517.500 -8.392.100
   > Der Zuschuss für den ÖPNV beträgt im Jahr 2023 8.392,1 TEUR. Im Vergleich zum Vorjahr
   > erhöht sich der Zuschuss wie folgt begründet um 1.874,6 TEUR.
 
@@ -10440,26 +12050,11 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Hier sind die voraussichtliche Entwicklung durch den aktuellen Tarifabschluss bei Löhnen
   > und Gehältern sowie die aktuelle Situation bei den Dieselpreisen berücksichtigt.
   > a) PNVG = Öffentlicher Dienstleistungsauftrag mit einer Laufzeit 01.05.2019 bis 30.04.2029
-  > RE 2021 Plan 2022 Plan 2023
-  > Anteil aus Mitteln § 8 ÖPNVG 1.640.631,42 € 1.200.000,00 € 1.250.000,00 €
-  > Anteil aus Mitteln § 9 ÖPNVG 1.433.520,60 € 1.433.520,60 € 1.433.520,60 €
-  > Landkreisanteil 2.025.847,98 € 2.466.479,40 € 3.676.479,40 €
-  > Zahlung gesamt 5.100.000,00 € 5.100.000,00 € 6.360.000,00 €
   > Die Zahlungen an die OBS werden im Jahr 2023 i.H.v. 5.900,0 TEUR veranschlagt.
   > b) OBS = Allgemeine Vorschrift mit einer Laufzeit 01.05.2019 bis 30.04.2029
-  > RE 2021 Plan 2022 Plan 2023
-  > Anteil aus Mitteln § 8 ÖPNVG 1.138.964,96 € 1.200.000,00 € 1.250.000,00 €
-  > Anteil aus Mitteln § 9 ÖPNVG 2.007.479,40 € 2.007.479,40 € 2.007.479,40 €
-  > Landkreisanteil 2.082.570,14 € 2.270.720,60 € 2.642.520,60 €
-  > Zahlung gesamt 5.229.014,50 € 5.478.200,00 € 5.900.000,00 €
   > Die Zahlungen an die HAVAG werden im Jahr 2023 i.H.v. 2.047,0 TEUR geplant. Dies
   > entspricht den Berechnungen der HAVAG vom August 2022.
   > c) HAVAG = Finanzierungsvereinbarung bis 2024
-  > RE 2021 Plan 2022 Plan 2023
-  > Anteil aus Mitteln § 8 ÖPNVG 548.532,12 € 430.000,00 € 500.000,00 €
-  > Fördermittel Linie 5 200.000,00 € 0,00 € 0,00 €
-  > Landkreisanteil 1.114.998,88 € 1.510.000,00 € 1.547.000,00 €
-  > Zahlung gesamt 1.863.531,00 € 1.940.000,00 € 2.047.000,00 €
   > Für die Buslinien, die Bestandteil des ÖPNV-Landesnetzes sind, sind für das Jahr 2023
   > insgesamt 2.182,0 TEUR Einnahmen geplant, die wie folgt ausgereicht werden:
   >  Linie 700 Lutherstadt Eisleben – Querfurt: je 201 TEUR an die Inhaber der Linienverkehrs-
@@ -10498,48 +12093,16 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > den Buslinien gefördert. Dies betrifft Umbaumaßnahmen an den Haltestellen Merseburg,
   > Zentrum. Die Maßnahme wird durch die HAVAG durchgeführt.
   > Für das gesamte Projekt sind über den Förderzeitraum folgende Mittel eingeplant:
-  > EUR Plan 2022 Plan 2023 Plan 2024
-  > Bundesanteil 548.000,00 1.442.800,00 984.000,00
-  > Landkreisanteil 137.000,00 360.700,00 246.000,00
-  > Gesamt 685.000,00 1.803.500,00 1.230.000,00
   > Der Landkreis ist ein Gesellschafter der Mitteldeutschen Verkehrsverbund GmbH (MDV).
   > Der MDV erbringt Leistungen der Koordination, Planung und tariflichen Integration des
   > öffentlichen Personennahverkehrs. Der Saalekreis wird im Jahr 2023 118,4 TEUR
   > Gesellschafterzuschuss leisten.
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 06-4 – Grundsicherung für
-  > Arbeitsuchende
-  > Erträge 91.730.204,32 92.088.900 102.573.300
-  > Aufwendungen 104.412.609,22 106.269.300 118.471.500
-  > Budget - Zuschuss/Überschuss -12.682.404,90 -14.180.400 -15.898.200
   > Der Zuschuss im Budget 06-4 erhöht sich im Vergleich zum Plan 2022 um 1.717,8 TEUR.
 
 - **2023** – Produkt 54711 – ÖPNV (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 56, Vorbericht)_
 
   > Leistungen (ohne Verwaltung)
-  > Plan 2022 Plan 2023 Differenz
-  > Erträge
-  > Beteiligung Bund ALG II 100,0 v.H. 48.547.200 58.325.600 9.778.400
-  > Beteiligung Bund an KdU 62,8 v.H. ab 2022 16.956.000 18.789.700 1.833.700
-  > Beteiligung flüchtlingsbed. KdU 0,0 v.H. ab 2022 0 0 0
-  > SoBEZ Bund 2.860.000 866.500 -1.993.500
-  > Umsetzung SGB II (Land) 3.870.000 3.815.500 -54.500
-  > Beteiligung Bund Eingliederung und Betreuung 100,0 v.H. 11.025.000 10.259.900 -765.100
-  > Leistungen für Bildung § Teilhabe SGB II 5,0 v.H. ab 2022 1.092.100 1.158.400 66.300
-  > Erträge gesamt 84.350.300 93.215.600 8.865.300
-  > Aufwendungen
-  > Leistungen ALG II 48.547.200 58.325.600 9.778.400
-  > Leistungen für Eingliederung 11.025.000 10.259.900 -765.100
-  > Leistungen für KdU 27.000.000 29.920.000 2.920.000
-  > Einmalige Leistungen für KdU 250.000 300.000 50.000
-  > Einmalige Leistungen 550.000 950.000 400.000
-  > Flankierende Leistungen 180.000 180.000 0
-  > Leistungen für Bildung § Teilhabe SGB II 1.580.000 1.750.000 170.000
-  > Aufwendungen gesamt 89.132.200 101.685.500 12.553.300
-  > Nettoaufwendungen des Landkreises 4.781.900 8.469.900 3.688.000
   > Entwicklung Bedarfsgemeinschaften
-  > Ist 2018 Ist 2019 Ist 2020 Ist 2021 Plan 2022 Plan 2023
-  > Anzahl BG 8.985 8.101 7.491 6.925 6.730 6.825
   > Als Berechnungsbasis ist die Entwicklung der Bedarfsgemeinschaftszahlen (BG) im Jahres-
   > durchschnitt entscheidend. Im Plan 2022 bildeten 6.730 BG die Basis. Als Planungs-
   > grundlage für 2023 wurden die tatsächlichen Zahlen per 30.11.2022, incl. den ukrainischen
@@ -10611,15 +12174,15 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > werden auf 2.000,0 TEUR geschätzt, der Eigenanteil des Landkreises beträgt für den
   > Projektzeitraum 112,5 TEUR.
 
-- **2024** – Produkt 54711 – ÖPNV _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 58, Produkt)_
+- **2024** – Produkt 54711 – ÖPNV _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 58, Vorbericht)_
 
   > Der Zuschuss für Leistungen im ÖPNV erhöht sich zum Vorjahr um 700,6 TEUR. Erträge Zuschüsse gem. § 8 ÖPNVG LSA + 200,0 TEUR Modellprojekt (Taktverknüpfung + 31,2 TEUR Stadt-Umland-Verkehr) Modellprojekt (Anschlusssicherung - 490,0 TEUR Stadt-Umland-Verkehr) L 700 + 4,0 TEUR L 708 - 27,0 TEUR L 728 + 6,0 TEUR L 131 + 1,0 TEUR L 320 + 2,0 TEUR L 350 + 5,0 TEUR L 330 + 5,0 TEUR gesamt - 262,8 TEUR Aufwendungen PNVG + 700,0 TEUR OBS + 130,4 TEUR HAVAG + 176,2 TEUR Modellprojekt (Taktverknüpfung Stadt-Umland-Verkehr) + 39,0 TEUR Modellprojekt (Anschlusssicherung Stadt-Umland-Verkehr) - 612,5 TEUR L 700 + 4,0 TEUR L 708 - 27,0 TEUR L 728 + 6,0 TEUR L 131 + 1,0 TEUR L 320 + 2,0 TEUR L 350 + 5,0 TEUR L 330 + 5,0 TEUR Gesellschafterzuschuss MDV + 7,3 TEUR Nahverkehrsplanung + 1,0 TEUR Aus- und Fortbildung + 0,4 TEUR gesamt + 437,8 TEUR Der Landkreis plant für das Jahr 2024 mit Zuweisungen nach § 8 Abs. 3 ÖPNVG LSA in Höhe von 3.600,0 TEUR. Diese sollen für Zuschüsse an die ÖPNV-Unternehmen zur Durchführung des ÖPNV in Höhe von 3.200,0 TEUR und für Investitionen an Gemeinden (Haltestellen) in Höhe von 400,0 TEUR eingesetzt werden.
 
-- **2024** – Produkt 54711 – ÖPNV _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 59, Produkt)_
+- **2024** – Produkt 54711 – ÖPNV _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 59, Vorbericht)_
 
   > Diese Planung basiert auf den tatsächlichen Förderungen des Jahres 2021 unter Beachtung der Einschränkungen durch die Pandemie. Hier sind insbesondere weniger Fahrgäste zu verzeichnen. Gem. § 9 ÖPNVG LSA wird der Landkreis im Jahr 2024 3.441,0 TEUR erhalten. Diese Höhe ist festgelegt und wird an die Inhaber der Linienverkehrsgenehmigungen weitergeleitet (siehe Erläuterung der Zahlungen an die PNVG und die OBS). Die OBS GmbH erhält die Zahlungen auf Basis der Allgemeinen Vorschrift über die Gewährung von Mitteln für die eigenwirtschaftlich ausgestalteten Personenverkehrsdienste im ÖPNV des Landkreises Saalekreis im Territorium des Linienbündels 1 „Saalekreis Nord“. Dafür muss die OBS jährlich einen Antrag auf Ausgleichsleistungen stellen, in dem die voraussichtliche Kostenund Erlössituation dargestellt ist. Auf Basis der Planungen der OBS für das Jahr 2024 wurden Mittel in Höhe von 6.030,4 TEUR eingeplant, das entspricht einer Erhöhung um 130,4 TEUR zum Planansatz 2023. Die erhöhten Ausgleichsleistungen ergeben sich vor allem aus dem neuen Tarifvertrag sowie aus Steigerungen bei den Dieselpreisen, wobei die Anmeldung des Zuschusses auf Zahlen des Monats August 2022 basiert. Durch die neue Finanzierungsgrundlage sind alle bisherigen Zahlungen an die OBS (Mittel aus § 9 ÖPNVG, Zahlungen für Durchtarifierungsverluste, Mittel aus § 8 ÖPNVG und Mittel des Landkreises) in einer Zahlung gebündelt. OBS = Allgemeine Vorschrift mit einer Laufzeit 01.05.2019 bis 30.04.2029 Die PNVG und der Saalekreis haben den Öffentlichen Dienstleistungsauftrag (ÖDA) über die gemeinwirtschaftliche Verpflichtung zur Durchführung des öffentlichen Personennahverkehrs (ÖPNV) im Landkreis Saalekreis auf dem Territorium des Linienbündels 2 „Saalekreis Süd“ nach Artikel 5 Absatz 2 a) bis c) und e) Verordnung (EG) 1370/2007 i.V.m. § 8a Abs. 1 PBefG abgeschlossen. Für die zu erbringenden Leistungen aus diesem Vertrag ist eine Vergütung in Höhe von 7.060,0 TEUR geplant. Diese beinhaltet die Zahlungen aus Mitteln der §§ 8 und 9 ÖPNVG LSA sowie eigene Mittel des Landkreises. Zum Planansatz 2023 erhöht sich die finanzielle Verpflichtung an die PNVG um 700,0 TEUR. PNVG = Öffentlicher Dienstleistungsauftrag mit einer Laufzeit 01.05.2019 bis 30.04.2029
 
-- **2024** – Produkt 54711 – ÖPNV _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 60, Produkt)_
+- **2024** – Produkt 54711 – ÖPNV _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 60, Vorbericht)_
 
   > Die Zahlungen an die HAVAG werden im Jahr 2024 in Höhe von 2.223,2 TEUR geplant. Dies entspricht den Berechnungen der HAVAG vom September 2022. Im Zuge der Tarifverhandlungen zum Entgelttarif im Nahverkehr Sachsen-Anhalt und deren erhebliche Auswirkungen auf die HAVAG hat diese im September 2022 eine überarbeitete Wirtschaftsplanung vorgelegt. HAVAG = Finanzierungsvereinbarung bis 2024 Für die Buslinien, die Bestandteil des ÖPNV-Landesnetzes sind, sind für das Jahr 2024 insgesamt 2.205,0 TEUR Einnahmen geplant, die wie folgt ausgereicht werden:
   > ► Linie 700 Lutherstadt Eisleben – Querfurt: je 203,0 TEUR an die Inhaber der Linienverkehrsgenehmigungen (PNVG Merseburg-Querfurt und VGS Südharz)
@@ -10629,11 +12192,11 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > ► Linie 350 Halle (Saale) – Zörbig: 438,0 TEUR an die OBS und
   > ► Linie 330 Löbejün – Nauendorf – Wettin – Morl – Halle (Saale): 473,0 TEUR an die OBS Der Landkreis Saalekreis ist ein Partner des Projektes „StadtLand+“, dass im Rahmen des Bundesförderprogrammes „Modellprojekt zur Stärkung des ÖPNV“ eingereicht wurde und für eine Förderung vorgesehen ist. Weitere Partner des Projektes sind u. a. die Stadt Halle (Saale), der Mitteldeutsche Verkehrsverbund, die OBS, die PNVG und die HAVAG. Der Saalekreis ist an drei Teilprojekten beteiligt, für die er auch die Managementtätigkeiten ausführen wird. Für zwei Teilprojekte sind im Jahr 2024 Sachkosten eingeplant. Das Teilprojekt Umbau Merseburg- Zentrum (Anschlusssicherung Stadt-Umland-Verkehr) wird in 2023 abgeschlossen, in 2024 sind hier keine Mittel eingeplant. Innovativer Stadtverkehr Merseburg: Zum Fahrplanwechsel 25.08.2022 wurden zwei neue Stadtlinien eingeführt, die insbesondere die Innenstadt, den Dom-Schlossbereich und das Klinikum bedienen sollen. Die zusätzlichen Fahrplankilometer werden zu 80 v.H. durch den Bund gefördert, 20 v.H. sind Eigenanteile des Landkreises. Die neuen Busse oder andere Sachkosten sind Bestandteil der Förderung an die PNVG durch den Bund. Taktverknüpfung Stadt-Umland-Verkehr: Auch hier werden zusätzliche Fahrplankilometer gefördert. Hier sind drei neue Linien zum 25.08.2022 eingeführt wurden. Zwei verbessern die Anbindung an die Stadt Halle (Saale) aus Richtung Sennewitz bzw. Queis. Die dritte Linie schafft eine Direktverbindung von Teutschenthal über Halle (Saale) nach Merseburg. Die anderen Kosten werden in diesem Teilprojekt an die OBS gefördert.
 
-- **2024** – Produkt 54711 – ÖPNV _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 61, Produkt)_
+- **2024** – Produkt 54711 – ÖPNV _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 61, Vorbericht)_
 
   > Modellprojekt StadtLand+ Der Landkreis ist ein Gesellschafter der Mitteldeutschen Verkehrsverbund GmbH (MDV). Der MDV erbringt Leistungen der Koordination, Planung und tariflichen Integration des öffentlichen Personennahverkehrs. Der Saalekreis wird im Jahr 2024 125,7 TEUR Gesellschafterzuschuss leisten.
 
-- **2025** – 54711 - ÖPNV _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 60, Vorbericht)_
+- **2025** – 54711 - ÖPNV _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 60, Vorbericht)_
 
   > 54711 - ÖPNV
   > Erträge
@@ -10768,7 +12331,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > festgelegt und wird an die Inhaber der Linienverkehrsgenehmigungen weitergeleitet (siehe
   > Erläuterung der Zahlungen an die PNVG und die OBS).
 
-- **2025** – 54711 - ÖPNV (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 61, Vorbericht)_
+- **2025** – 54711 - ÖPNV (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 61, Vorbericht)_
 
   > Die OBS GmbH erhält die Zahlungen auf Basis der Allgemeinen Vorschrift über die Gewährung
   > von Mitteln für die eigenwirtschaftlich ausgestalteten Personenverkehrsdienste im ÖPNV des
@@ -10862,7 +12425,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Der Landkreis Saalekreis hat die Leistungen der Linie 5 auf dem Gebiet des Saalekreises
   > (Linie 5 SK) neu vergeben.
 
-- **2025** – 54711 - ÖPNV (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 62, Vorbericht)_
+- **2025** – 54711 - ÖPNV (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 62, Vorbericht)_
 
   > Dafür wurde ein öffentlicher Dienstleistungsauftrag für die Jahre 2025 bis 2039 ausgeschrieben. Die HAVAG hat als einziger Bewerber ein Angebot abgegeben.
   > Der Kreistag hat am 15.05.2024 der Unterzeichnung des öDA zugestimmt.
@@ -10944,7 +12507,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Personennahverkehrs. Der Saalekreis wird im Jahr 2025 128,8 TEUR Gesellschafterzuschuss
   > leisten.
 
-- **2025** – 54711 - ÖPNV (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 63, Vorbericht)_
+- **2025** – 54711 - ÖPNV (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 63, Vorbericht)_
 
   > in EUR
   >
@@ -11175,7 +12738,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > dass 96 v. H. der Bedarfsgemeinschaften KdU erhalten. Somit werden zur Planung der KdU ca.
   > 6.384 Bedarfsgemeinschaften herangezogen.
 
-- **2025** – 54711 - ÖPNV (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 64, Vorbericht)_
+- **2025** – 54711 - ÖPNV (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 64, Vorbericht)_
 
   > Die Kosten der Unterkunft für den gesamten Saalekreis werden mit rund 30.890,0 TEUR
   > (Vorjahr: 29.360,0 TEUR) kalkuliert, wobei hier entsprechend der Aktenlage bereits ca. 900,0
@@ -11215,7 +12778,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Mittagsverpflegung sowie die Kosten für ergänzende Lernförderung der Kinder aus Asylfamilien
   > ab.
 
-- **2025** – 54711 - ÖPNV (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 65, Vorbericht)_
+- **2025** – 54711 - ÖPNV (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 65, Vorbericht)_
 
   > Folgender Zuschuss wird im Budget geplant:
   > 30,3 TEUR Projekt „WIR – Netzwerke integrieren Geflüchtete in den regionalen Arbeitsmarkt“
@@ -11231,7 +12794,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > auf 2.000,0 TEUR geschätzt, der Eigenanteil des Landkreises beträgt für den Projektzeitraum
   > 112,5 TEUR.
 
-- **2026** – Produkt 54711 - ÖPNV _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 63, Produkt)_
+- **2026** – Produkt 54711 - ÖPNV _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 63, Vorbericht)_
 
   >  Produkt 54711 - ÖPNV
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -11242,7 +12805,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Der Zuschuss für den ÖPNV beträgt im HHJ 2026 12.372,5 TEUR. Im Vergleich zum Vorjahr
   > verringert sich der Zuschuss um 26,1 TEUR.
 
-- **2026** – Zuschuss ÖPNV _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 64, Produkt)_
+- **2026** – Zuschuss ÖPNV _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 64, Vorbericht)_
 
   > Zuschuss ÖPNV
   > 13.000.000
@@ -11252,7 +12815,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > 5.000.000
   > RE 2022 RE 2023 RE 2024 Plan 2025 Plan 2026
 
-- **2026** – Erträge Zuweisungen für laufende Zwecke vom Land (§ _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 64, Produkt)_
+- **2026** – Erträge Zuweisungen für laufende Zwecke vom Land (§ _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 64, Vorbericht)_
 
   > Erträge Zuweisungen für laufende Zwecke vom Land (§
   > 300,0 TEUR
@@ -11291,7 +12854,7 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > festgelegt und wird an die Inhaber der Linienverkehrsgenehmigungen weitergeleitet (siehe
   > Erläuterung der Zahlungen an die PNVG und die OBS).
 
-- **2026** – Erträge Zuweisungen für laufende Zwecke vom Land (§ _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 65, Produkt)_
+- **2026** – Erträge Zuweisungen für laufende Zwecke vom Land (§ _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 65, Vorbericht)_
 
   > Die OBS GmbH erhält die Zahlungen auf Basis der Allgemeinen Vorschrift über die Gewährung
   > von Mitteln für die eigenwirtschaftlich ausgestalteten Personenverkehrsdienste im ÖPNV des
@@ -11336,46 +12899,13 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Die HAVAG legt dem Landkreis jährlich eine Planungsrechnung für das Folgejahr vor. Bestand-
   > teil dieser Berechnung sind Erträge und Gesamtaufwendungen. Zu den Erträgen zählen u.a.
 
-- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 68, Vorbericht)_
-
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 54711 - ÖPNV
-  > Erträge 13.748.400,29 12.570.900 13.835.100
-  > Aufwendungen 25.903.417,95 26.295.400 28.373.900
-  > Budget - Zuschuss/Überschuss -12.155.017,66 -13.724.500 -14.538.800
-
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 69, Vorbericht)_
 
   > Der Zuschuss für den ÖPNV beträgt im HHJ 2027 14.538,8 TEUR. Im Vergleich zum Vorjahr
   > erhöht sich der Zuschuss um 814,3 TEUR.
-  > Erträge Zuweisungen für laufende Zwecke vom Land
-  > 374,5 TEUR
-  > (§ 8 ÖPNVG) -
-  > Zuweisungen vom Land - Investitionen im ÖPNV + 100,0 TEUR
-  > L 700 + 25,0 TEUR
-  > L 728 + 11,0 TEUR
-  > L 131 + 4,0 TEUR
-  > L 320 + 63,0 TEUR
-  > L 350 - 19,0 TEUR
-  > L 330 + 6,0 TEUR
-  > L 380 + 4,0 TEUR
-  > Zuweisungen vom Land für Investitionen - HAVAG + 1.444,7 TEUR
-  > Gesamt + 1.264,2 TEUR
-  > Aufwendungen PNVG + 291,0 TEUR
-  > OBS + 100,0 TEUR
-  > HAVAG + 46,7 TEUR
-  > Zuweisungen an Gemeinden für Investitionen + 100,0 TEUR
-  > L 700 + 25,0 TEUR
-  > L 728 + 11,0 TEUR
-  > L 131 + 4,0 TEUR
-  > L 320 + 63,0 TEUR
-  > L 350 - 19,0 TEUR
-  > L 330 + 6,0 TEUR
-  > L 380 + 4,0 TEUR
-  > Zuweisungen für Investitionen - HAVAG + 1.444,7 TEUR
-  > Gesellschafterzuschuss MDV + 2,0 TEUR
-  > Dienstreisekosten + 0,1 TEUR
-  > Gesamt + 2.078,5 TEUR
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 69, Vorbericht)_
+
   > Der Landkreis plant für das Jahr 2027 mit Zuweisungen nach § 8 Abs. 3 ÖPNVG LSA in Höhe
   > von 4.625,0 TEUR. Diese sollen für Zuschüsse an die ÖPNV-Unternehmen zur Durchführung
   > des ÖPNV in Höhe von 4.125,0 TEUR und für Investitionen an Gemeinden (Haltestellen) in Höhe
@@ -11402,11 +12932,9 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Erhöhung um 100,0 TEUR zum Plan 2026, der am 30.06.2026 vom Kreistag beschlossen wurde.
   > Die Erhöhung des Zuschusses ist in erster Linie durch die Einführung des On-Demand-
   > Verkehres begründet.
-  > RE 2025 Plan 2026 Plan 2 027
-  > Anteil aus Mitteln § 8 ÖPNVG 2.568.961,36 € 1.999.750,00 € 1.812.500,00 €
-  > Anteil aus Mitteln § 9 ÖPNVG 2.007.479,40 € 2.007.479,40 € 2.007.479,40 €
-  > Landkreisanteil 4.516.373,58 € 4.992.770,60 € 5.280.020,60 €
-  > Zahlung gesamt 9.092.814,34 € 9.000.000,00 € 9.100.000,00 €
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 70, Vorbericht)_
+
   > Die PNVG und der Saalekreis haben den Öffentlichen Dienstleistungsauftrag (öDA) über die
   > gemeinwirtschaftliche Verpflichtung zur Durchführung des öffentlichen Personennahverkehrs
   > (ÖPNV) im Landkreis Saalekreis auf dem Territorium des Linienbündels 2 „Saalekreis Süd“ nach
@@ -11417,11 +12945,9 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > zielle Verpflichtung an die PNVG um 291,0 TEUR.
   > Die Erhöhung des Zuschusses ergibt sich aus der Einführung des On-Demand-Verkehres und
   > die allgemeinen Kostenerhöhungen.
-  > RE 2025 Plan 2026 Plan 2027
-  > Anteil aus Mitteln § 8 ÖPNVG 1.538.363,70 € 1.999.750,00 € 1.812.500,00 €
-  > Anteil aus Mitteln § 9 ÖPNVG 1.433.520,60 € 1.433.520,60 € 1.433.520,60 €
-  > Landkreisanteil 5.028.115,70 € 5.730.729,40 € 6.208.979,40 €
-  > Zahlung gesamt 8.000.000,00 € 9.164.000,00 € 9.455.000,00 €
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 70, Vorbericht)_
+
   > Der Landkreis Saalekreis hat die Leistungen der Linie 5 auf dem Gebiet des Saalekreises (Linie
   > 5 SK) neu vergeben und dazu zum 01.01.2025 einen Öffentlichen Dienstleistungsauftrag über
   > Straßenbahnleistungen mit einer Laufzeit von 15 Jahren mit der Halleschen Verkehrs-AG abge-
@@ -11437,10 +12963,9 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Die Erhöhung des Zuschussbedarfes resultiert in erster Linie aus der Sperrung der Brücken im
   > Verlauf der Linie 5. Hier entstehen zusätzliche Kosten durch Abriss und dem zusätzlichen
   > Schienenersatzverkehr notwendig ist.
-  > RE 2025 Plan 2026 Plan 2027
-  > Anteil aus Mitteln § 8 ÖPNVG 437.851,44 € 500.000,00 € 500.000,00 €
-  > Landkreisanteil 2.383.064,56 € 2.844.300,00 € 2.891.000,00 €
-  > Zahlung gesamt 2.820.916,00 € 3.344.300,00 € 3.391.000,00 €
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 71, Vorbericht)_
+
   > Für die Buslinien, die Bestandteil des ÖPNV-Landesnetzes sind, sind für das Jahr 2027
   > insgesamt 2.991,0 TEUR Einnahmen geplant, die wie folgt ausgereicht werden:
   >  Linie 700 Lutherstadt Eisleben - Querfurt: je 294,5 TEUR an die Inhaber der Linienver-
@@ -11457,13 +12982,436 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
   > Personennahverkehrs. Der Saalekreis wird im Jahr 2027 137,3 TEUR Gesellschafterzuschuss
   > leisten.
 
+#### Tabelle
+
+- **2021** – ehemalige Förderschule nach Mücheln auf Grund von Baumaßnahmen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 48, Vorbericht)_
+
+
+| • Gutenberg Schülerbeförderung TEUR | Ist 2017 | Ist 2018 | Ist 2019 | Absicherung des Sportunterrichts der Sekundarschule Wallwitz in der Turnhalle Plan 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| Beförderungskosten | 7.164,4 | 7.384,3 | 7.885,1 | 8.300,0 | 8.700,0 |
+| private Fahrtkosten | 1.003,4 | 874,4 | 947,1 | 1.000,0 | 1.000,0 |
+| Gesamt | 8.167,8 | 8.258,7 | 8.832,2 | 9.300,0 | 9.700,0 |
+
+- **2021** – IS T 2017     IS T 2018   IS T 2019     PLAN 2020 PLAN 2021 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 48, Vorbericht)_
+
+
+|  Produkt 54711 - ÖPNV in EUR 54711 - ÖPNV | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 8.184.594,39 | 7.608.200 | 8.059.000 |
+| Aufwendungen | 12.887.804,72 | 12.954.900 | 13.740.300 |
+| Budget - Zuschuss/Überschuss | -4.703.210,33 | -5.346.700 | -5.681.300 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Zuweisungen für Investitionen im Bereich des ÖPNV | € | 417.856,31 | 400.000,00 | 200.000,00 | 200.000,00 | 200.000,00 | 200.000,00 |
+
+- **2022** – Produkt 54711 – ÖPNV _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 55, Vorbericht)_
+
+
+|  | in EUR |  |  | Ergebnis 2020 |  |  | Plan 2021 |  |  | Plan 2022 |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | 54711 - ÖPNV |  |  |  |  |  |  |  |  |  |  |
+|  | Erträge |  |  | 9.395.040,98 |  |  | 8.059.000 |  |  | 8.927.000 |  |
+|  | Aufwendungen |  |  | 14.717.322,11 |  |  | 13.740.300 |  |  | 15.444.500 |  |
+|  | Budget - Zuschuss/Überschuss |  |  | -5.322.281,13 |  |  | -5.681.300 |  |  | -6.517.500 |  |
+
+- **2023** – Produkt 54711 – ÖPNV –  Produkt 54711 – ÖPNV _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 52, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 54711 - ÖPNV |  |  |  |
+| Erträge | 12.795.819,48 | 8.927.000 | 10.492.800 |
+| Aufwendungen | 18.128.264,46 | 15.444.500 | 18.884.900 |
+| Budget - Zuschuss/Überschuss | -5.332.444,98 | -6.517.500 | -8.392.100 |
+
+- **2023** – Produkt 54711 – ÖPNV – a) PNVG = Öffentlicher Dienstleistungsauftrag mit einer Laufzeit 01.05.2019 bis 30.04.2029 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 54, Vorbericht)_
+
+
+|  | RE 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 1.640.631,42 € | 1.200.000,00 € | 1.250.000,00 € |
+| Anteil aus Mitteln § 9 ÖPNVG | 1.433.520,60 € | 1.433.520,60 € | 1.433.520,60 € |
+| Landkreisanteil | 2.025.847,98 € | 2.466.479,40 € | 3.676.479,40 € |
+| Zahlung gesamt | 5.100.000,00 € | 5.100.000,00 € | 6.360.000,00 € |
+
+- **2023** – Produkt 54711 – ÖPNV – b) OBS = Allgemeine Vorschrift mit einer Laufzeit 01.05.2019 bis 30.04.2029 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 54, Vorbericht)_
+
+
+|  | RE 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 1.138.964,96 € | 1.200.000,00 € | 1.250.000,00 € |
+| Anteil aus Mitteln § 9 ÖPNVG | 2.007.479,40 € | 2.007.479,40 € | 2.007.479,40 € |
+| Landkreisanteil | 2.082.570,14 € | 2.270.720,60 € | 2.642.520,60 € |
+| Zahlung gesamt | 5.229.014,50 € | 5.478.200,00 € | 5.900.000,00 € |
+
+- **2023** – Produkt 54711 – ÖPNV – c) HAVAG = Finanzierungsvereinbarung bis 2024 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 54, Vorbericht)_
+
+
+|  | RE 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 548.532,12 € | 430.000,00 € | 500.000,00 € |
+| Fördermittel Linie 5 | 200.000,00 € | 0,00 € | 0,00 € |
+| Landkreisanteil | 1.114.998,88 € | 1.510.000,00 € | 1.547.000,00 € |
+| Zahlung gesamt | 1.863.531,00 € | 1.940.000,00 € | 2.047.000,00 € |
+
+- **2023** – Produkt 54711 – ÖPNV – Für das gesamte Projekt sind über den Förderzeitraum folgende Mittel eingeplant: _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 55, Vorbericht)_
+
+
+| EUR | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| Bundesanteil | 548.000,00 | 1.442.800,00 | 984.000,00 |
+| Landkreisanteil | 137.000,00 | 360.700,00 | 246.000,00 |
+| Gesamt | 685.000,00 | 1.803.500,00 | 1.230.000,00 |
+
+- **2023** – Produkt 54711 – ÖPNV _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 55, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 06-4 – Grundsicherung für Arbeitsuchende |  |  |  |
+| Erträge | 91.730.204,32 | 92.088.900 | 102.573.300 |
+| Aufwendungen | 104.412.609,22 | 106.269.300 | 118.471.500 |
+| Budget - Zuschuss/Überschuss | -12.682.404,90 | -14.180.400 | -15.898.200 |
+
+- **2023** – Produkt 54711 – ÖPNV – Leistungen (ohne Verwaltung) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 56, Vorbericht)_
+
+
+|  | Plan 2022 | Plan 2023 | Differenz |
+|---|---|---|---|
+| Erträge |  |  |  |
+| Beteiligung Bund ALG II 100,0 v.H. | 48.547.200 | 58.325.600 | 9.778.400 |
+| Beteiligung Bund an KdU 62,8 v.H. ab 2022 | 16.956.000 | 18.789.700 | 1.833.700 |
+| Beteiligung flüchtlingsbed. KdU 0,0 v.H. ab 2022 | 0 | 0 | 0 |
+| SoBEZ Bund | 2.860.000 | 866.500 | -1.993.500 |
+| Umsetzung SGB II (Land) | 3.870.000 | 3.815.500 | -54.500 |
+| Beteiligung Bund Eingliederung und Betreuung 100,0 v.H. | 11.025.000 | 10.259.900 | -765.100 |
+| Leistungen für Bildung § Teilhabe SGB II 5,0 v.H. ab 2022 | 1.092.100 | 1.158.400 | 66.300 |
+| Erträge gesamt | 84.350.300 | 93.215.600 | 8.865.300 |
+| Aufwendungen |  |  |  |
+| Leistungen ALG II | 48.547.200 | 58.325.600 | 9.778.400 |
+| Leistungen für Eingliederung | 11.025.000 | 10.259.900 | -765.100 |
+| Leistungen für KdU | 27.000.000 | 29.920.000 | 2.920.000 |
+| Einmalige Leistungen für KdU | 250.000 | 300.000 | 50.000 |
+| Einmalige Leistungen | 550.000 | 950.000 | 400.000 |
+| Flankierende Leistungen | 180.000 | 180.000 | 0 |
+| Leistungen für Bildung § Teilhabe SGB II | 1.580.000 | 1.750.000 | 170.000 |
+| Aufwendungen gesamt | 89.132.200 | 101.685.500 | 12.553.300 |
+| Nettoaufwendungen des Landkreises | 4.781.900 | 8.469.900 | 3.688.000 |
+
+- **2023** – Produkt 54711 – ÖPNV – Entwicklung Bedarfsgemeinschaften _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 56, Vorbericht)_
+
+
+|  | Ist 2018 | Ist 2019 | Ist 2020 | Ist 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|
+| Anzahl BG | 8.985 | 8.101 | 7.491 | 6.925 | 6.730 | 6.825 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 595, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Zuweisungen für Investitionen im Bereich des ÖPNV | € | 945.695,98 | 400.000,00 | 400.000,00 | 400.000,00 | 400.000,00 | 400.000,00 |
+
+- **2024** – Produkt 54711 – ÖPNV (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 58, Vorbericht)_
+
+
+| in EUR | Ergebnis 2022 | Plan 2023 |  | Plan 2024 |
+|---|---|---|---|---|
+| 54711 - ÖPNV<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 12.971.036,91 | 10.492.800 | 10.230.000 |  |
+|  | 19.998.118,44 | 18.884.900 | 19.322.700 |  |
+|  | -7.027.081,53 | -8.392.100 | -9.092.700 |  |
+
+- **2024** – Produkt 54711 – ÖPNV (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 59, Vorbericht)_
+
+
+| EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 1.284.367,44 | 1.250.000,00 | 1.350.000,00 |
+| Anteil aus Mitteln § 9 ÖPNVG | 2.007.479,40 | 2.007.479,40 | 2.007.479,40 |
+| Landkreisanteil | 2.697.795,17 | 2.642.520,60 | 2.672.920,60 |
+| Zahlung gesamt | 5.989.642,01 | 5.900.000,00 | 6.030.400,00 |
+
+- **2024** – Produkt 54711 – ÖPNV (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 59, Vorbericht)_
+
+
+| EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 1.641.979,95 | 1.250.000,00 | 1.350.000,00 |
+| Anteil aus Mitteln § 9 ÖPNVG | 1.433.520,60 | 1.433.520,60 | 1.433.520,60 |
+| Landkreisanteil | 2.541.912,65 | 3.676.479,40 | 4.276.479,40 |
+| Zahlung gesamt | 5.617.413,20 | 6.360.000,00 | 7.060.000,00 |
+
+- **2024** – Produkt 54711 – ÖPNV (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 60, Vorbericht)_
+
+
+| EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 420.755,56 | 500.000,00 | 500.000,00 |
+| Fördermittel Linie 5 | 0,00 | 0,00 | 0,00 |
+| Landkreisanteil | 1.523.802,76 | 1.547.000,00 | 1.723.200,00 |
+| Zahlung gesamt | 1.944.558,32 | 2.047.000,00 | 2.223.200,00 |
+
+- **2024** – Produkt 54711 – ÖPNV (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 61, Vorbericht)_
+
+
+| EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| Bundesanteil | 548.800,00 | 1.442.800,00 | 984.000,00 |
+| Landkreisanteil | 137.254,56 | 360.700,00 | 246.000,00 |
+| gesamt | 686.054,56 | 1.803.500,00 | 1.230.000,00 |
+
+- **2024** – Produkt 54711 – ÖPNV (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 61, Vorbericht)_
+
+
+| in EUR |  | Ergebnis 2022 | Plan 2023 |  | Plan 2024 |
+|---|---|---|---|---|---|
+| 06-4 – Grundsicherung für<br>Arbeitsuchende<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 90.404.447,07 |  | 102.573.300 | 105.562.400 |  |
+|  | 103.189.604,70 |  | 118.471.500 | 120.860.100 |  |
+|  | -12.785.157,63 |  | -15.898.200 | -15.297.700 |  |
+
+- **2025** – Tabelle S. 60 Nr. 2 – 54711 - ÖPNV _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 60, Vorbericht)_
+
+
+| Erträge | L 700 |  | + 28,0 TEUR |
+|---|---|---|---|
+|  | L 728 |  | + 29,0 TEUR |
+|  | L 131 |  | + 8,0 TEUR |
+|  | L 320 |  | + 10,0 TEUR |
+|  | L 350 |  | - 5,0 TEUR |
+|  | L 330 |  | + 19,0 TEUR |
+|  | L 380 |  | + 197,0 TEUR |
+|  | Innovativer Stadtverkehr |  | - 276,8 TEUR |
+|  | Taktverknüpfung Stadt-Umland-Verkehr |  | - 707,2 TEUR |
+|  | gesamt |  | - 698,0 TEUR |
+| Aufwendungen |  | PNVG | + 840,0 TEUR |
+|  |  | OBS | + 1.497,9 TEUR |
+|  |  | HAVAG | + 597,8 TEUR |
+|  |  | HAVAG (Investitionsförderung) | + 309,4 TEUR |
+|  |  | L 700 | + 28,0 TEUR |
+|  |  | L 728 | + 29,0 TEUR |
+|  |  | L 131 | + 8,0 TEUR |
+|  |  | L 320 | + 10,0 TEUR |
+|  |  | L 350 | - 5,0 TEUR |
+|  |  | L 330 | + 19,0 TEUR |
+|  |  | L 380 | + 197,0 TEUR |
+|  |  | Innovativer Stadtverkehr | - 346,0 TEUR |
+|  |  | Taktverknüpfung Stadt-Umland-Verkehr | - 884,0 TEUR |
+|  |  | Gesellschafterzuschuss MDV | + 3,1 TEUR |
+|  |  | Nahverkehrsplanung | - 26,0 TEUR |
+|  |  | Dienstreisekosten | + 0,2 TEUR |
+|  |  | Bürobedarf | + 0,1 TEUR |
+|  |  | gesamt | +2.278,5 TEUR |
+
+- **2025** – Tabelle S. 61 Nr. 1 – 54711 - ÖPNV _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 61, Vorbericht)_
+
+
+|  | RE 2023 | 2024 | 2025 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 1.561.253,93 € | 1.350.000,00 € | 1.350.000,00 € |
+| Anteil aus Mitteln § 9 ÖPNVG | 2.007.479,40 € | 2.007.479,40 € | 2.007.479,40 € |
+| Landkreisanteil | 2.780.184,40 € | 2.672.920,60 € | 4.170.820,60 € |
+| Zahlung gesamt | 6.348.917,73 € | 6.030.400,00 € | 7.528.300,00 € |
+
+- **2025** – Tabelle S. 61 Nr. 2 – 54711 - ÖPNV _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 61, Vorbericht)_
+
+
+|  | RE 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 1.646.058,34 € | 1.350.000,00 € | 1.350.000,00 € |
+| Anteil aus Mitteln § 9 ÖPNVG | 1.433.520,60 € | 1.433.520,60 € | 1.433.520,60 € |
+| Landkreisanteil | 3.460.171,06 € | 4.276.479,40 € | 5.116.479,40 € |
+| Zahlung gesamt | 6.539.750,00 € | 7.060.000,00 € | 7.900.000,00 € |
+
+- **2025** – Tabelle S. 62 Nr. 1 – 54711 - ÖPNV _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 62, Vorbericht)_
+
+
+|  | RE 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 421.355,46 € | 500.000,00 € | 500.000,00 € |
+| Fördermittel Linie 5 | 0,00 € | 0,00 € | 0,00 € |
+| Landkreisanteil | 1.625.595,14 € | 1.723.200,00 € | 2.321.000,00 € |
+| Zahlung gesamt | 2.046.950,60 € | 2.223.200,00 € | 2.821.000,00 € |
+
+- **2025** – Tabelle S. 63 Nr. 1 – 54711 - ÖPNV _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 63, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 06-4 – Grundsicherung für Arbeitsuchende – Erträge | 98.315.440,83 | 105.562.400 | 107.833.000 |
+| 06-4 – Grundsicherung für Arbeitsuchende – Aufwendungen | 111.208.408,68 | 120.860.100 | 123.880.300 |
+| 06-4 – Grundsicherung für Arbeitsuchende – Budget - Zuschuss/Überschuss | -12.892.967,85 | -15.297.700 | -16.047.300 |
+
+- **2025** – Tabelle S. 63 Nr. 2 – 54711 - ÖPNV – Leistungen (ohne Verwaltung) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 63, Vorbericht)_
+
+
+|  | Plan 2024 | Plan 2025 | Differenz |
+|---|---|---|---|
+| Erträge – Beteiligung Bund Bürgergeld 100,0 v.H. | 63.260.000 | 65.990.000 | 2.730.000 |
+| Erträge – Beteiligung Bund PAT 100,0 v.H. | 76.200 | 9.000 | -67.200 |
+| Erträge – Beteiligung Bund an KdU 62,8 v.H. ab 2022 | 18.438.000 | 19.398.900 | 960.900 |
+| Erträge – Beteiligung flüchtlingsbed. KdU 0,0 v.H. ab 2022 | 0 | 0 | 0 |
+| Erträge – SoBEZ Bund | 774.000 | 0 | -774.000 |
+| Erträge – Umsetzung SGB II (Land) | 3.408.000 | 3.692.000 | 284.000 |
+| Erträge – Beteiligung Bund Eingliederung und Betreuung 100,0 v.H. | 9.135.000 | 8.102.000 | -1.033.000 |
+| Erträge – Leistungen für Bildung & Teilhabe SGB II | 1.527.400 | 1.529.900 | 2.500 |
+| Erträge – Erträge gesamt | 96.618.600 | 98.721.800 | 2.103.200 |
+| Aufwendungen – Leistungen Bürgergeld | 63.260.000 | 65.990.000 | 2.730.000 |
+| Aufwendungen – Leistungen für PAT | 76.200 | 9.000 | -67.200 |
+| Aufwendungen – Leistungen für Eingliederung | 9.135.000 | 8.102.000 | -1.033.000 |
+| Aufwendungen – Leistungen für KdU | 29.360.000 | 30.890.000 | 1.530.000 |
+| Aufwendungen – Einmalige Leistungen für KdU | 410.000 | 390.000 | -20.000 |
+| Aufwendungen – Einmalige Leistungen | 950.000 | 950.000 | 0 |
+| Aufwendungen – Flankierende Leistungen | 180.000 | 180.000 | 0 |
+| Aufwendungen – Leistungen für Bildung & Teilhabe SGB II | 1.600.000 | 1.750.000 | 150.000 |
+| Aufwendungen – Aufwendungen gesamt | 104.971.200 | 108.261.000 | 3.289.800 |
+| Aufwendungen – Nettoaufwendungen des Landkreises | 8.352.600 | 9.539.200 | 1.186.600 |
+
+- **2025** – Tabelle S. 63 Nr. 3 – 54711 - ÖPNV – Entwicklung Bedarfsgemeinschaften _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 63, Vorbericht)_
+
+
+|  | Ist 2021 | Ist 2022 | Ist 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|---|
+| Anzahl BG | 6.925 | 6.564 | 6.690 | 6.600 | 6.650 |
+
+- **2025** – Tabelle S. 65 Nr. 2 – 54711 - ÖPNV – Budget - Zuschuss/Überschuss -42.738.700,60 -43.672.800 -49.792.400 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 65, Vorbericht)_
+
+
+| in EUR |  |  |  |
+|---|---|---|---|
+| darunter: | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+| 341 Unterhaltsvorschussleistungen 361 Förderung von Kindern in – Tageseinrichtungen und Tagespflege | -1.979.336,78 | -1.599.800 | -2.344.700 |
+| 341 Unterhaltsvorschussleistungen 361 Förderung von Kindern in – 362 Jugendarbeit | -14.108.578,62 | -15.154.600 | -15.986.100 |
+| 341 Unterhaltsvorschussleistungen 361 Förderung von Kindern in – 363 sonstige Leistungen der Kinder- und | -372.154,94 | -477.200 | -478.800 |
+| 341 Unterhaltsvorschussleistungen 361 Förderung von Kindern in – Familienhilfe | -26.278.630,26 | -26.441.200 | -30.982.800 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 629, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Zuweisungen für Investitionen im Bereich des ÖPNV | € | 492.577,03 | 400.000,00 | 400.000,00 | 400.000,00 | 400.000,00 | 400.000,00 |
+
+- **2026** – Tabelle zu: Erträge Zuweisungen für laufende Zwecke vom Land (§ _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 65, Vorbericht)_
+
+
+| RE 2024 Plan/NT 2025 Plan 2026 |  |  |  |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 2.421.817,00 € | 1.350.000,00 € | 1.500.000,00 € |
+| Anteil aus Mitteln § 9 ÖPNVG | 2.007.479,40 € | 2.007.479,40 € | 2.007.479,40 € |
+| Landkreisanteil | 2.791.262,01 € | 4.401.420,60 € | 4.492.520,60 € |
+| Zahlung gesamt | 7.220.558,41 € | 7.758.900,00 € | 8.000.000,00 € |
+
+- **2026** – Tabelle zu: Erträge Zuweisungen für laufende Zwecke vom Land (§ _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 65, Vorbericht)_
+
+
+| RE 2024 Plan 2025 Plan 2026 |  |  |  |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 1.538.246,70 € | 1.350.000,00 € | 1.500.000,00 € |
+| Anteil aus Mitteln § 9 ÖPNVG | 1.433.520,60 € | 1.433.520,60 € | 1.433.520,60 € |
+| Landkreisanteil | 4.081.032,70 € | 5.216.479,40 € | 5.130.479,40 € |
+| Zahlung gesamt | 7.052.800,00 € | 8.000.000,00 € | 8.064.000,00 € |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 625, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Zuweisungen für Investitionen im Bereich des ÖPNV | € | 559.008,27 | 400.000,00 | 400.000,00 | 400.000,00 | 400.000,00 | 400.000,00 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV >  Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 68, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 54711 - ÖPNV |  |  |  |
+| Erträge | 13.748.400,29 | 12.570.900 | 13.835.100 |
+| Aufwendungen | 25.903.417,95 | 26.295.400 | 28.373.900 |
+| Budget - Zuschuss/Überschuss | -12.155.017,66 | -13.724.500 | -14.538.800 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 69, Vorbericht)_
+
+
+| Erträge | Zuweisungen für laufende Zwecke vom Land<br>(§ 8 ÖPNVG) | - | 374,5 TEUR |
+|---|---|---|---|
+|  | Zuweisungen vom Land - Investitionen im ÖPNV | + | 100,0 TEUR |
+|  | L 700 | + | 25,0 TEUR |
+|  | L 728 | + | 11,0 TEUR |
+|  | L 131 | + | 4,0 TEUR |
+|  | L 320 | + | 63,0 TEUR |
+|  | L 350 | - | 19,0 TEUR |
+|  | L 330 | + | 6,0 TEUR |
+|  | L 380 | + | 4,0 TEUR |
+|  | Zuweisungen vom Land für Investitionen - HAVAG | + | 1.444,7 TEUR |
+|  | Gesamt | + | 1.264,2 TEUR |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 69, Vorbericht)_
+
+
+| Aufwendungen | PNVG | + | 291,0 TEUR |
+|---|---|---|---|
+|  | OBS | + | 100,0 TEUR |
+|  | HAVAG | + | 46,7 TEUR |
+|  | Zuweisungen an Gemeinden für Investitionen | + | 100,0 TEUR |
+|  | L 700 | + | 25,0 TEUR |
+|  | L 728 | + | 11,0 TEUR |
+|  | L 131 | + | 4,0 TEUR |
+|  | L 320 | + | 63,0 TEUR |
+|  | L 350 | - | 19,0 TEUR |
+|  | L 330 | + | 6,0 TEUR |
+|  | L 380 | + | 4,0 TEUR |
+|  | Zuweisungen für Investitionen - HAVAG | + | 1.444,7 TEUR |
+|  | Gesellschafterzuschuss MDV | + | 2,0 TEUR |
+|  | Dienstreisekosten | + | 0,1 TEUR |
+|  | Gesamt | + | 2.078,5 TEUR |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 70, Vorbericht)_
+
+
+|  | RE 2025 | Plan 2026 | Plan 2 027 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 2.568.961,36 € | 1.999.750,00 € | 1.812.500,00 € |
+| Anteil aus Mitteln § 9 ÖPNVG | 2.007.479,40 € | 2.007.479,40 € | 2.007.479,40 € |
+| Landkreisanteil | 4.516.373,58 € | 4.992.770,60 € | 5.280.020,60 € |
+| Zahlung gesamt | 9.092.814,34 € | 9.000.000,00 € | 9.100.000,00 € |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 70, Vorbericht)_
+
+
+|  | RE 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 1.538.363,70 € | 1.999.750,00 € | 1.812.500,00 € |
+| Anteil aus Mitteln § 9 ÖPNVG | 1.433.520,60 € | 1.433.520,60 € | 1.433.520,60 € |
+| Landkreisanteil | 5.028.115,70 € | 5.730.729,40 € | 6.208.979,40 € |
+| Zahlung gesamt | 8.000.000,00 € | 9.164.000,00 € | 9.455.000,00 € |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-3 Stabsstelle Soziale Steuerung, ÖPNV > Produkt 54711 - ÖPNV _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 71, Vorbericht)_
+
+
+|  | RE 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 437.851,44 € | 500.000,00 € | 500.000,00 € |
+| Landkreisanteil | 2.383.064,56 € | 2.844.300,00 € | 2.891.000,00 € |
+| Zahlung gesamt | 2.820.916,00 € | 3.344.300,00 € | 3.391.000,00 € |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 617, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Zuweisungen für Investitionen im Bereich des ÖPNV | € | 223829,06 | 400.000,00 | 500.000,00 | 535.000,00 | 570.000,00 | 605.000,00 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 477, Produkt)_
 
   > Einwohner, Unternehmen, Betriebe, Kinder und Jugendliche, Schüler (indirekt)
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 389, Produkt)_
 
   > Einwohner, Unternehmen, Betriebe, Kinder und Jugendliche, Schüler (indirekt)
 
@@ -11478,11 +13426,11 @@ Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 3 · 2023: 15 · 2024: 4 · 2025: 13 
 
 ## 06-4 SGB II
 
-Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 43 · 2026: 50 · 2027: 47
+Texte je Jahr: 2020: 46 · 2021: 53 · 2022: 6 · 2023: 44 · 2024: 5 · 2025: 44 · 2026: 61 · 2027: 51
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 06-4 – Grundsicherung für _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 20, Amt)_
+- **2020** – 06-4 – Grundsicherung für _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 20, Vorbericht)_
 
   > Arbeitsuchende
   > Erträge 90.536.790,65 94.767.900 97.155.400 2.387.500
@@ -11524,7 +13472,7 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > - Gemäß Bundesbeteiligungsfestlegungsverordnung vom 15.06.2020 steigt die
   > Bundesbeteiligung an den flüchtlingsbedingten Mehrkosten um 129,7 TEUR.
 
-- **2020** – 06-4 – Grundsicherung für _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 21, Amt)_
+- **2020** – 06-4 – Grundsicherung für _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 21, Vorbericht)_
 
   > - Die Bundesbeteiligung bei den Leistungen für Bildung und Teilhabe steigen um
   > 244,1 TEUR.
@@ -11535,7 +13483,7 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > Anteilig (Okt.-Dez.) ab voraussichtlicher Gesetzesverkündung rechnet der Land-
   > kreis im Haushaltsjahr 2020 mit 1.853,1 TEUR an Mehrerträgen.
 
-- **2021** – 06-4 – Grundsicherung für Arbeitsuchende _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
+- **2021** – 06-4 – Grundsicherung für Arbeitsuchende _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
 
   > Erträge 90.838.612,74 97.155.400 106.096.900
   > Aufwendungen 111.532.886,42 116.872.300 121.884.900
@@ -11544,11 +13492,11 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > 3.928,9 TEUR
   > Leistungen (ohne Verwaltung)
 
-- **2021** – Plan 2020 Plan 2021 Differenz _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
+- **2021** – Plan 2020 Plan 2021 Differenz _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
 
   > inkl. NT
 
-- **2021** – Erträge _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
+- **2021** – Erträge _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
 
   > Beteiligung Bund ALG II 100,0 v.H. 53.138.400 57.587.200 4.448.800
   > Beteiligung Bund an KdU 53,8 v.H. ab 2021 10.837.000 16.473.500 5.636.500
@@ -11559,7 +13507,7 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > Leistungen für Bildung § Teilhabe SGB II 1.220.200 1.267.000 46.800
   > Erträge gesamt 87.474.400 97.032.300 9.557.900
 
-- **2021** – Aufwendungen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
+- **2021** – Aufwendungen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
 
   > Leistungen ALG II 53.138.400 57.587.200 4.448.800
   > Leistungen für Eingliederung 13.106.900 12.655.000 -451.900
@@ -11630,7 +13578,54 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > werden. Es wurde allerdings im Planansatz berücksichtigt, dass Klassenfahrten sicher
   > nicht wie gewohnt vollzogen werden.
 
-- **2022** – 06-4 Grundsicherung für Arbeitsuchende _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 57, Budget)_
+- **2021** – das Jobcenter bzw. das Land finanziert. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
+
+
+| in EUR 06-4 – Grundsicherung für Arbeitsuchende | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 90.838.612,74 | 97.155.400 | 106.096.900 |
+| Aufwendungen | 111.532.886,42 | 116.872.300 | 121.884.900 |
+| Budget - Zuschuss/Überschuss | -20.694.273,68 | -19.716.900 | -15.788.000 |
+
+- **2021** – Plan 2020         Plan 2021           Differenz _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
+
+
+| Erträge |  | inkl. NT |  |  |
+|---|---|---|---|---|
+| Beteiligung Bund ALG II | 100,0 v.H. | 53.138.400 | 57.587.200 | 4.448.800 |
+| Beteiligung Bund an KdU | 53,8 v.H. ab 2021 | 10.837.000 | 16.473.500 | 5.636.500 |
+| Beteiligung flüchtlingsbed. KdU | 8,0 v.H. ab 2021 | 2.371.900 | 2.449.600 | 77.700 |
+| SoBEZ Bund |  | 2.900.000 | 2.800.000 | -100.000 |
+| Umsetzung SGB II (Land) |  | 3.900.000 | 3.800.000 | -100.000 |
+| Beteiligung Bund Eingliederung und Betreuung 100,0 v.H. |  | 13.106.900 | 12.655.000 | -451.900 |
+| Leistungen für Bildung § Teilhabe SGB II |  | 1.220.200 | 1.267.000 | 46.800 |
+
+- **2021** – Erträge gesamt                                                      87.474.400     97.032.300          9.557.900 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 58, Vorbericht)_
+
+
+| Aufwendungen |  |  |  |
+|---|---|---|---|
+| Leistungen ALG II | 53.138.400 | 57.587.200 | 4.448.800 |
+| Leistungen für Eingliederung | 13.106.900 | 12.655.000 | -451.900 |
+| Leistungen für KdU | 29.650.000 | 30.620.000 | 970.000 |
+| Einmalige Leistungen für KdU | 170.000 | 250.000 | 80.000 |
+
+- **2021** – Tabelle _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 59, Vorbericht)_
+
+
+| Einmalige Leistungen | 540.000 | 590.000 | 50.000 |
+|---|---|---|---|
+| Flankierende Leistungen | 180.000 | 180.000 | 0 |
+| Leistungen für Bildung § Teilhabe SGB II | 1.360.000 | 1.550.000 | 190.000 |
+
+- **2021** – Nettoaufwendungen des Landkreises                  10.670.900        6.399.900    -4.271.000 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 59, Vorbericht)_
+
+
+| Entwicklung Bedarfsgemeinschaften | 2016 | 2017 | 2018 | 2019 |  | NT 2020 Plan 2021 |
+|---|---|---|---|---|---|---|
+| Anzahl BG | 10.568 | 9.913 | 8.985 | 8.101 | 8.000 | 8.000 |
+
+- **2022** – 06-4 Grundsicherung für Arbeitsuchende _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 57, Vorbericht)_
 
   > 06-4 – Grundsicherung für
   > Arbeitsuchende
@@ -11653,7 +13648,33 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > Aufwendungen
   > Leistungen ALG II 57.587.200 48.547.200 -9.040.000
 
-- **2022** – 06-4 Grundsicherung für Arbeitsuchende _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 58, Budget)_
+- **2022** – Tabelle S. 57 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 57, Vorbericht)_
+
+
+| in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|
+| 06-4 – Grundsicherung für |  |  |  |
+| Arbeitsuchende |  |  |  |
+| Erträge | 94.269.306,39 | 106.096.900 | 92.088.900 |
+| Aufwendungen | 107.213.537,77 | 121.884.900 | 106.282.400 |
+| Budget - Zuschuss/Überschuss | -12.944.231,38 | -15.788.000 | -14.193.500 |
+
+- **2022** – Leistungen (ohne Verwaltung) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 57, Vorbericht)_
+
+
+|  | Plan 2021 | Plan 2022 | Differenz |
+|---|---|---|---|
+| Erträge |  |  |  |
+| Beteiligung Bund ALG II 100,0 v.H. | 57.587.200 | 48.547.200 | -9.040.000 |
+| Beteiligung Bund an KdU 62,8 v.H. ab 2022 | 16.473.500 | 16.956.000 | 482.500 |
+| Beteiligung flüchtlingsbed. KdU 0,0 v.H. ab 2022 | 2.449.600 | 0 | -2.449.600 |
+| SoBEZ Bund | 2.800.000 | 2.860.000 | 60.000 |
+| Umsetzung SGB II (Land) | 3.800.000 | 3.870.000 | 70.000 |
+| Beteiligung Bund Eingliederung und Betreuung 100,0 v.H. | 12.655.000 | 11.025.000 | -1.630.000 |
+| Leistungen für Bildung § Teilhabe SGB II 4,9 v.H. ab 2022 | 1.267.000 | 1.092.100 | -174.900 |
+| Erträge gesamt | 97.032.300 | 84.350.300 | -12.682.000 |
+
+- **2022** – 06-4 Grundsicherung für Arbeitsuchende _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 58, Vorbericht)_
 
   > Leistungen für Eingliederung 12.655.000 11.025.000 -1.630.000
   > Leistungen für KdU 30.620.000 27.000.000 -3.620.000
@@ -11699,7 +13720,14 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > satz zum Vorjahr um 40,0 TEUR. Diese Position beinhaltet die Erstausstattung der
   > Wohnung sowie die Erstausstattung für Bekleidung bei Schwangerschaft und Geburt.
 
-- **2022** – 06-4 Grundsicherung für Arbeitsuchende _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 59, Budget)_
+- **2022** – Entwicklung Bedarfsgemeinschaften _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 58, Vorbericht)_
+
+
+|  | 2017 | 2018 | 2019 | 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|---|---|
+| Anzahl BG | 9.913 | 8.985 | 8.101 | 7.491 | 8.000 | 6.730 |
+
+- **2022** – 06-4 Grundsicherung für Arbeitsuchende _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 59, Vorbericht)_
 
   > Die flankierenden Leistungen nach § 16 a SGB II (Kinderbetreuung, Schuldnerberatung,
   > psychosoziale Betreuung und Suchtberatung) werden für den gesamten Landkreis mit
@@ -11716,19 +13744,51 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > Kosten angefallen (kein Mittagessen oder Klassenfahrten etc. während der Lockdowns).
   > 2022 ist von einer Normalisierung auszugehen.
 
-- **2024** – 06-4 Grundsicherung für _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 61, Amt)_
+- **2024** – 06-4 Grundsicherung für Arbeitsuchende _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 61, Vorbericht)_
 
   > Der Zuschuss im Budget 06-4 verringert sich im Vergleich zum Plan 2023 um 600,5 TEUR. Leistungen (ohne Verwaltung) Beteiligung Bund Eingliederung und Betreuung Leistungen für Bildung & Teilhabe SGB II 6,5 v.H.
 
-- **2024** – 06-4 Grundsicherung für _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 62, Amt)_
+- **2024** – 06-4 Grundsicherung für Arbeitsuchende (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 61, Vorbericht)_
+
+
+|  | Plan 2023 | Plan 2024 | Differenz |
+|---|---|---|---|
+| Erträge<br>Beteiligung Bund Bürgergeld 100,0 v.H.<br>Beteiligung Bund PAT 100,0 v.H.<br>Beteiligung Bund an KdU 62,8 v.H. ab 2022<br>Beteiligung flüchtlingsbed. KdU 0,0 v.H. ab 2022<br>SoBEZ Bund<br>Umsetzung SGB II (Land)<br>Beteiligung Bund Eingliederung und Betreuung<br>100,0 v.H.<br>Leistungen für Bildung & Teilhabe SGB II 6,5 v.H.<br>ab 2023<br>Erträge gesamt | 58.280.000 | 63.260.000 | 4.980.000 |
+|  | 45.600 | 76.200 | 30.600 |
+|  | 18.789.700 | 18.438.000 | -351.700 |
+|  | 0 | 0 | 0 |
+|  | 866.500 | 774.000 | -92.500 |
+|  | 3.815.500 | 3.408.000 | -407.500 |
+|  | 10.259.900 | 9.135.000 | -1.124.900 |
+|  | 1.158.400 | 1.527.400 | 369.000 |
+|  | 93.215.600 | 96.618.600 | 3.403.000 |
+| Aufwendungen<br>Leistungen Bürgergeld<br>Leistungen für PAT<br>Leistungen für Eingliederung<br>Leistungen für KdU<br>Einmalige Leistungen für KdU<br>Einmalige Leistungen<br>Flankierende Leistungen<br>Leistungen für Bildung & Teilhabe SGB II<br>Aufwendungen gesamt<br>Nettoaufwendungen des Landkreises | 58.280.000 | 63.260.000 | 4.980.000 |
+|  | 45.600 | 76.200 | 30.600 |
+|  | 10.259.900 | 9.135.000 | -1.124.900 |
+|  | 29.920.000 | 29.360.000 | -560.000 |
+|  | 300.000 | 410.000 | 110.000 |
+|  | 950.000 | 950.000 | 0 |
+|  | 180.000 | 180.000 | 0 |
+|  | 1.750.000 | 1.600.000 | -150.000 |
+|  | 101.685.500 | 104.971.200 | 3.285.700 |
+|  | 8.469.900 | 8.352.600 | -117.300 |
+
+- **2024** – 06-4 Grundsicherung für Arbeitsuchende _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 62, Vorbericht)_
 
   > Entwicklung Bedarfsgemeinschaften Als Berechnungsbasis ist die Entwicklung der Bedarfsgemeinschaftszahlen (BG) im Jahresdurchschnitt entscheidend. Im Plan 2023 bildeten 6.825 BG die Basis. Als Berechnungsbasis für 2024 wird eine BG-Zahl von 6.600 herangezogen. Für die Kalkulation der Kosten der Unterkunft (KdU) im gesamten Saalekreis wurde ermittelt, dass 96 % der Bedarfsgemeinschaften KdU erhalten. Somit werden zur Planung der KdU ca. 6.336 Bedarfsgemeinschaften herangezogen. Die Kosten der Unterkunft für den gesamten Saalekreis werden mit rund 29.360,0 TEUR (Vorjahr: 29.920,0 TEUR) kalkuliert. Die Berechnung basiert auf einem durchschnittlichen Wert von 398 EUR/BG/Monat (Vorjahr: 392 EUR/BG/Monat. Bei diesem Planansatz wurden die Auswirkungen der Preiserhöhungen bei Heizöl, Erdgas und Flüssiggas berücksichtigt. Die Erhöhungen der Grundmieten und Nebenkosten waren ebenso zu kalkulieren. Der prozentuale Anteil der Bundesbeteiligung an KdU beträgt wie im Vorjahr 62,8 v. H. Durch die sinkenden KdU-Aufwendungen, verringert sich gleichzeitig der Betrag der Bundesbeteiligung an KdU um 351,7 TEUR von 18.789,7 TEUR (Plan 2023) auf 18.438,0 TEUR (Plan 2024). Der prozentuale Anteil der Bundesbeteiligung an Bildung und Teilhabe erhöht sich rückwirkend für 2023 und für 2024 von 5,0 v.H. auf 6,5 v. H. Somit erhöht sich bei sinkenden BuT- Aufwendungen der Ertrag der Bundesbeteiligung an BuT vom Plan 2023 zum Plan 2024. Die einmaligen Leistungen des Landkreises gem. § 22 Abs. 2, 6 und 8 SGB II werden mit einem Zuweisungsbetrag von 410,0 TEUR kalkuliert (Vorjahr 300,0 TEUR). Dieser Punkt beinhaltet u. a. die Übernahme der Mietkaution, die Mietschulden sowie Wohnungsbeschaffungs- und Umzugskosten. Aufwendungen für einmalige Leistungen (Einmaligkeiten) nach § 24 Abs. 3 Nr. 1 und 2 SGB II werden in Höhe von 950,0 TEUR genau wie im Vorjahr veranschlagt. Diese Position beinhaltet die Erstausstattung der Wohnung sowie die Erstausstattung für Bekleidung bei Schwangerschaft und Geburt. Die Richtlinie des Landkreises Saalekreis zur Anwendung der Vorschriften über die Gewährung einmaliger Beihilfen wurde am 01.08.2022 überarbeitet. Damit steigen die Pauschalen für die Erstausstattung der Wohnung um rund 15 v.H. und die Erstausstattung für Bekleidung bei Schwangerschaft und Geburt um rund 53 v. H. Die flankierenden Leistungen nach § 16 a SGB II (Kinderbetreuung, Schuldnerberatung, psychosoziale Betreuung und Suchtberatung) werden mit 180,0 TEUR (Vorjahr: 180,0 TEUR) erwartet. Trotz stark rückläufiger Bestandszahlen in den letzten Jahren steigt die Zahl der intensiv zu betreuenden Fallmanagementkunden. Für das seit 2011 neu im § 28 SGB II geregelte Bildungs- und Teilhabepaket werden 1.600,0 TEUR in 2024 geplant (Planansatz 2023: 1.750,0 TEUR). Zum Bundespaket „Bildung und Teilhabe“ gehören die Schul- bzw. Kitaausflüge, die Ausstattung mit persönlichem Schulbedarf, die mehrtägigen Klassenfahrten, die ergänzende Lernförderung, die Mittagsverpflegung sowie die Leistungen zur sozialen und kulturellen Teilhabe.
 
-- **2024** – Zuschüsse und Projektförderung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 63, Amt)_
+- **2024** – 06-4 Grundsicherung für Arbeitsuchende (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 62, Vorbericht)_
+
+
+|  | Ist 2019 | Ist 2020 | Ist 2021 | Ist 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|
+| Anzahl BG | 8.101 | 7.491 | 6.925 | 6.564 | 6.825 | 6.600 |
+
+- **2024** – Zuschüsse und Projektförderung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 63, Vorbericht)_
 
   > 29,7 TEUR Projekt „WIR – Netzwerke integrieren Geflüchtete in den regionalen Arbeitsmarkt“ Finanziert aus den Mitteln des Europäischen Sozialfonds fördert der Eigenbetrieb für Arbeit das Projekt „WIR – Netzwerke integrieren Geflüchtete in den regionalen Arbeitsmarkt“. Ziel ist der Aufbau einer internationalen Job-Service-Beratungsstelle und die intensive Einarbeitung eines internationalen Coachingteams, um Geflüchtete unterschiedlicher Nationalitäten zu beraten auf dem Weg in eine Beschäftigung. Inhaltliche Themenschwerpunkte sind u. a. die Stabilisierung der Lebenswelt, Wohnungssuche, Kinderbetreuung, asyl-, aufenthalts- und leistungsrechtliche Fragen, ärztliche Versorgung, Sprachförderung, Beratung und Betreuung in Behördenangelegenheiten, Ausübung einer Beschäftigung, Arbeitssuche, Anerkennung von Bildungsabschlüssen oder der beruflichen Qualifikation, Fortbildung und Umschulung, Bewerbungscoaching, Vermittlung und Nachbetreuung. Im Projektzeitraum vom 01.10.2022 bis 30.09.2026 beträgt der Eigenanteil des Landkreises am Projekt der WORKS gGmbH 114,7 TEUR.
 
-- **2026** – Teilbudget 06 - Soziales _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Amt)_
+- **2026** – Teilbudget 06 - Soziales _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Vorbericht)_
 
   > in EUR Plan 2026 Plan neu 2026 Nachtrag
   > 06-4 - SGB II
@@ -11743,7 +13803,17 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > der Bundesbeteiligung an KdU um 596,6 TEUR sowie der Betrag an Bildung und Teilhabe
   > um 51,1 TEUR.
 
-- **2026** – Erträge Zuweisungen für laufende Zwecke vom Land (§ _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 66, Amt)_
+- **2026** – Tabelle zu: Teilbudget 06 - Soziales _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 06-4 – SGB II |  |  |  |
+| Erträge | 111.985.100 | 111.337.400 | -647.700 |
+| Aufwendungen | 128.224.500 | 127.274.500 | -950.000 |
+| Budget - Zuschuss/Überschuss | -16.239.400 | -15.937.100 | 302.300 |
+
+- **2026** – Erträge Zuweisungen für laufende Zwecke vom Land (§ _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 66, Vorbericht)_
 
   > Fahrgeldeinnahmen und Auflösung aus Sonderposten Investitionszuschuss, zu den Gesamtauf-
   > wendungen u.a. Antriebsenergie, Personalkosten, Material, Zinsen und Abschreibungen.
@@ -11778,7 +13848,16 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > Budget - Zuschuss/Überschuss -14.381.465,52 -16.047.300 -16.239.400
   > Der Zuschuss im Budget 06-4 erhöht sich zum Vorjahr um 192,1 TEUR.
 
-- **2026** – Leistungen (ohne Verwaltung) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 67, Amt)_
+- **2026** – Tabelle zu: Erträge Zuweisungen für laufende Zwecke vom Land (§ _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 66, Vorbericht)_
+
+
+| RE 2024 Plan 2025 Plan 2026 |  |  |  |
+|---|---|---|---|
+| Anteil aus Mitteln § 8 ÖPNVG | 470.668,00 € | 500.000,00 € | 500.000,00 € |
+| Landkreisanteil | 1.793.105,29 € | 2.321.000,00 € | 2.592.800,00 € |
+| Zahlung gesamt | 2.263.773,29 € | 2.821.000,00 € | 3.092.800,00 € |
+
+- **2026** – Leistungen (ohne Verwaltung) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 67, Vorbericht)_
 
   > Leistungen (ohne Verwaltung)
   > Plan 2025 Plan 2026 Differenz
@@ -11793,7 +13872,7 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > Leistungen für Bildung & Teilhabe SGB II 1.529.900 1.704.300 174.400
   > Erträge gesamt 99.621.800 103.671.900 4.050.100
 
-- **2026** – Aufwendungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 67, Amt)_
+- **2026** – Aufwendungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 67, Vorbericht)_
 
   > Aufwendungen
   > Leistungen Bürgergeld 65.990.000 67.700.000 1.710.000
@@ -11807,7 +13886,7 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > Aufwendungen gesamt 108.261.000 112.640.000 4.379.000
   > Nettoaufwendungen des Landkreises 8.639.200 8.968.100 328.900
 
-- **2026** – Entwicklung Bedarfsgemeinschaften _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 67, Amt)_
+- **2026** – Entwicklung Bedarfsgemeinschaften _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 67, Vorbericht)_
 
   > Entwicklung Bedarfsgemeinschaften
   > Ist 2021 Ist 2022 Ist 2023 Ist 2024 Plan 2025 Plan 2026
@@ -11824,7 +13903,41 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > Erhöhungsbetrag der Kosten der Unterkunft um rd. 770,0 TEUR bei gleichbleibenden BG-
   > Zahlen.
 
-- **2026** – Entwicklung Bedarfsgemeinschaften _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 68, Amt)_
+- **2026** – Tabelle zu: Leistungen (ohne Verwaltung) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 67, Vorbericht)_
+
+
+| Plan 2025 Plan 2026 Differenz |  |  |  |  |
+|---|---|---|---|---|
+| Erträge |  |  |  |  |
+| Beteiligung Bund Bürgergeld 100,0 v.H. | 65.990.000 | 67.700.000 | 1.710.000 |  |
+| Beteiligung Bund PAT 100,0 v.H. | 9.000 | 0 | -9.000 |  |
+| Beteiligung Bund an KdU 62,8 v.H. ab | 2022 | 19.398.900 | 19.882.400 | 483.500 |
+| Beteiligung flüchtlingsbed. KdU 0,0 v.H. ab | 2022 | 0 | 0 | 0 |
+| SoBEZ Bund | 900.000 | 457.800 | -442.200 |  |
+| Umsetzung SGB II (Land) | 3.692.000 | 3.862.400 | 170.400 |  |
+| Beteiligung Bund Eingliederung & Betreuung 100,0 v.H. | 8.102.000 | 10.065.000 | 1.963.000 |  |
+| Leistungen für Bildung & Teilhabe SGB II | 1.529.900 | 1.704.300 | 174.400 |  |
+| Erträge gesamt | 99.621.800 | 103.671.900 | 4.050.100 |  |
+| Aufwendungen |  |  |  |  |
+| Leistungen Bürgergeld | 65.990.000 | 67.700.000 | 1.710.000 |  |
+| Leistungen für PAT | 9.000 | 0 | -9.000 |  |
+| Leistungen für Eingliederung & Betreuung | 8.102.000 | 10.065.000 | 1.963.000 |  |
+| Leistungen für KdU | 30.890.000 | 31.660.000 | 770.000 |  |
+| Einmalige Leistungen für KdU | 390.000 | 365.000 | -25.000 |  |
+| Einmalige Leistungen | 950.000 | 850.000 | -100.000 |  |
+| Flankierende Leistungen | 180.000 | 180.000 | 0 |  |
+| Leistungen für Bildung & Teilhabe SGB II | 1.750.000 | 1.820.000 | 70.000 |  |
+| Aufwendungen gesamt | 108.261.000 | 112.640.000 | 4.379.000 |  |
+| Nettoaufwendungen des Landkreises | 8.639.200 | 8.968.100 | 328.900 |  |
+
+- **2026** – Tabelle zu: Entwicklung Bedarfsgemeinschaften _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 67, Vorbericht)_
+
+
+| Ist 2021 Ist 2022 Ist 2023 Ist 2024 Plan 2025 Plan 2026 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Anzahl BG | 6.925 | 6.564 | 6.690 | 6.637 | 6.650 | 6.650 |
+
+- **2026** – Entwicklung Bedarfsgemeinschaften _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 68, Vorbericht)_
 
   > Die Berechnung basiert auf einem durchschnittlichen Wert von 425 EUR/BG/Monat (Vorjahr
   > 415 EUR/BG/Monat). Bei diesem Planansatz waren die Auswirkungen der Anpassung der KdU-
@@ -11864,7 +13977,7 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > führt dennoch zu einer Erhöhung der Kosten für die Mittagsverpflegung, die einen Großteil der
   > Leistungen ausmachen.
 
-- **2026** – Entwicklung Bedarfsgemeinschaften _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 69, Amt)_
+- **2026** – Entwicklung Bedarfsgemeinschaften _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 69, Vorbericht)_
 
   > Folgender Zuschuss wird im Budget geplant:
   > 34,2 TEUR Projekt „WIR - Netzwerke integrieren Geflüchtete in den regionalen Arbeitsmarkt“
@@ -11885,13 +13998,17 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-4 SGB II _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 71, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 06-4 - Grundsicherung für
-  > Arbeitsuchende
-  > Erträge 103.174.846,88 111.337.400 112.591.700
-  > Aufwendungen 117.874.462,13 127.274.500 128.759.000
-  > Budget - Zuschuss/Überschuss -14.699.615,25 -15.937.100 -16.167.300
   > Der Zuschuss im Budget 06-4 erhöht sich zum Vorjahr um 230,2 TEUR.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-4 SGB II _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 71, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 06-4 - Grundsicherung für Arbeitsuchende |  |  |  |
+| Erträge | 103.174.846,88 | 111.337.400 | 112.591.700 |
+| Aufwendungen | 117.874.462,13 | 127.274.500 | 128.759.000 |
+| Budget - Zuschuss/Überschuss | -14.699.615,25 | -15.937.100 | -16.167.300 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-4 SGB II _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 72, Vorbericht)_
 
@@ -11920,8 +14037,9 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > Aufwendungen gesamt 111.690.000 112.896.000 1.206.000
   > Nettoaufwendungen des Landkreises 8.665.800 8.632.000 -33.800
   > Entwicklung Bedarfsgemeinschaften
-  > Ist 2022 Ist 2023 Ist 2024 Ist 2025 Plan 2026 Plan 2027
-  > Anzahl BG 6.564 6.690 6.637 6.549 6.650 6.360
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-4 SGB II _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 72, Vorbericht)_
+
   > Als Berechnungsbasis ist die Entwicklung der Bedarfsgemeinschaften (BG) im Jahres-
   > durchschnitt entscheidend. Im WP 2026 bilden 6.650 BG die Basis. Nach sorgfältiger Abwägung
   > aller möglichen Entwicklungen (demografische und konjunkturelle Entwicklung) wird als
@@ -11935,6 +14053,13 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
   > durchschnittlichen Wert von 436 EUR/BG/Monat (Vorjahr: 425 EUR/BG/Monat). Dies entspricht
   > einer Erhöhung der KdU um rd. 440 TEUR, die auf eine geringere Anzahl an Bedarfsge-
   > meinschaften bei einer steigenden Höhe der KdU pro BG zurückzuführen ist.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-4 SGB II > Entwicklung Bedarfsgemeinschaften _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 72, Vorbericht)_
+
+
+|  | Ist 2022 | Ist 2023 | Ist 2024 | Ist 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|---|---|
+| Anzahl BG | 6.564 | 6.690 | 6.637 | 6.549 | 6.650 | 6.360 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 06 - Soziales > Budget 06-4 SGB II _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 73, Vorbericht)_
 
@@ -11996,7 +14121,7 @@ Texte je Jahr: 2020: 46 · 2021: 47 · 2022: 3 · 2023: 44 · 2024: 3 · 2025: 4
 
 ### Produkt 31211 Leistungen für Unterkunft und Heizung
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -12008,7 +14133,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Planung und Controlling der Leistungen nach dem SGB II
   > -Meldungen an das Bundes-und Landesministerium sowie den Deutschen Landkreistag
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
 
   > - Abforderung von Geldleistungen für Grundsicherung nach dem SGB II beim Bundes- und Landesministerium
   > - Weiterleitung von Geldleistungen für Grundsicherung nach dem SGB II an den Eigenbetrieb für Arbeit
@@ -12028,7 +14153,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
 
   > - Abforderung von Geldleistungen für Grundsicherung nach dem SGB II beim Bundes- und Landesministerium
   > - Weiterleitung von Geldleistungen für Grundsicherung nach dem SGB II an den Eigenbetrieb für Arbeit
@@ -12036,7 +14161,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Planung und Controlling der Leistungen nach dem SGB II
   > - Meldungen an das Bundes- und Landesministerium sowie den Deutschen Landkreistag
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -12067,7 +14192,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -12077,7 +14202,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -12098,7 +14223,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -12106,7 +14231,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -12125,7 +14250,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -frist-und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
   > -Senkung der Ausgaben durch gemeinsame Erarbeitung und Auswertung von Kennziffern mit dem Eigenbetrieb für Arbeit
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
 
   > - frist- und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
   > - Senkung der Ausgaben durch gemeinsame Erarbeitung und Auswertung von Kennziffern mit dem Eigenbetrieb für Arbeit
@@ -12135,7 +14260,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - frist- und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
   > - Senkung der Ausgaben durch gemeinsame Erarbeitung und Auswertung von Kennziffern mit dem Eigenbetrieb für Arbeit
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
 
   > - frist- und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
   > - Senkung der Ausgaben durch gemeinsame Erarbeitung und Auswertung von Kennziffern mit dem Eigenbetrieb für Arbeit
@@ -12152,7 +14277,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 NT 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -12162,24 +14287,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > KdU Anzahl 7.777 7.680 8.448 8.026 7.623 7.239
   > Erträge KdU€ 8.708.151,53 10.837.000 18.119.900 17.549.600 16.984.700 16.430.600
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 544, Produkt)_
-
-  > Grundzahlen                    Einheit                    Plan 2022      Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                             2021
-  > Aufwendungen KdU              €          -25.566.659,01    -27.000.000    -29.920.000    -29.760.000    -29.580.000     -29.390.000
-  > Bedarfsgemeinschaft (BG)      Anzahl             6.925           6.730          6.825          6.620          6.420           6.230
-  > Bedarfsgemeinschaft (BG) - nur
-  >                                Anzahl            6.648           6.461          6.552          6.356          6.163           5.981
-  > KdU
-  > Erträge KdU                   €          16.128.192,61      16.956.000     18.789.700     18.689.200     18.576.200      18.456.900
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 530, Produkt)_
 
   > Amtsleiterin Frau Liebe 9,000 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
 
   > Amtsleiterin Frau Liebe 8,000 VbE
 
@@ -12187,11 +14301,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 6,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
 
   > 6,000 VbE
 
@@ -12202,6 +14316,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 565, Produkt)_
 
   > 6,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 565, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Liebe 6,000 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 561, Produkt)_
 
@@ -12233,7 +14352,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > KdU
   > Erträge KdU € 10.264.446,39 11.385.900,00 8.765.200,00 8.726.000,00 8.680.900,00 8.635.700,00
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
 
   > Die Durchführung der Eingliederungsmaßnahmen, Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch
   > den Eigenbetrieb für Arbeit.
@@ -12257,7 +14376,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
 
   > Die Durchführung der Eingliederungsmaßnahmen, Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch
   > den Eigenbetrieb für Arbeit.
@@ -12290,13 +14409,66 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |  |
+|---|---|---|---|---|---|---|---|
+| 2019 NT 2020 Plan 2021 Plan 2022 Plan 2023 | Plan | 2024 |  |  |  |  |  |
+| Aufwendungen | KdU€ | -28.181.720,10 | -29.650.000 | -33.680.000 | -32.620.000 | -31.570.000 | -30.540.000 |
+| Bedarfsgemeinschaft (BG) | Anzahl | 8.101 | 8.000 | 8.800 | 8.360 | 7.940 | 7.540 |
+| Bedarfsgemeinschaft (BG) - nur KdU | Anzahl | 7.777 | 7.680 | 8.448 | 8.026 | 7.623 | 7.239 |
+| Erträge | KdU€ | 8.708.151,53 | 10.837.000 | 18.119.900 | 17.549.600 | 16.984.700 | 16.430.600 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 544, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Aufwendungen KdU | € | -25.566.659,01 | -27.000.000 | -29.920.000 | -29.760.000 | -29.580.000 | -29.390.000 |
+| Bedarfsgemeinschaft (BG) | Anzahl | 6.925 | 6.730 | 6.825 | 6.620 | 6.420 | 6.230 |
+| Bedarfsgemeinschaft (BG) -nur KdU | Anzahl | 6.648 | 6.461 | 6.552 | 6.356 | 6.163 | 5.981 |
+| Erträge KdU | € | 16.128.192,61 | 16.956.000 | 18.789.700 | 18.689.200 | 18.576.200 | 18.456.900 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 565, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Aufwendungen KdU | € | -27.500.781,95 | -29.360.000 | -30.890.000 | -31.170.000 | -31.430.000 | -31.750.000 |
+| Bedarfsgemeinschaft (BG) | Anzahl | 6.690 | 6.600 | 6.650 | 6.580 | 6.510 | 6.440 |
+| Bedarfsgemeinschaft (BG) - nur KdU | Anzahl | 6.422 | 6.336 | 6.384 | 6.317 | 6.250 | 6.183 |
+| Erträge KdU | € | 17.270.491,06 | 18.438.000 | 19.398.900 | 19.574.700 | 19.738.000 | 19.939.000 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 565, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Aufwendungen KdU | € | -28.453.663,89 | -30.890.000 | -31.660.000 | -32.000.000 | -32.330.000 | -32.640.000 |
+| Bedarfsgemeinschaft (BG) | Anzahl | 6.637 | 6.650 | 6.650 | 6.580 | 6.510 | 6.440 |
+| Bedarfsgemeinschaft (BG) - nur KdU | Anzahl | 6.372 | 6.384 | 6.384 | 6.317 | 6.250 | 6.183 |
+| Erträge KdU | € | 17.868.900,95 | 19.398.900 | 19.882.400 | 20.096.000 | 20.303.200 | 20.497.900 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 561, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Aufwendungen KdU | € | -29.765.312,93 | -30.710.000 | -31.150.000 | -31.450.000 | -31.790.000 | -32.120.000 |
+| Bedarfsgemeinschaft (BG) | Anzahl | 6.549 | 6.650 | 6.360 | 6.300 | 6.240 | 6.180 |
+| Bedarfsgemeinschaft (BG) - nur KdU | Anzahl | 6.287 | 6.384 | 6.106 | 6.048 | 5.991 | 5.933 |
+| Erträge KdU | € | 18.692.616,52 | 19.285.800 | 19.562.200 | 19.750.600 | 19.964.100 | 20.171.300 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 530, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes-und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 443, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -12310,7 +14482,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 31221 Eingliederungsleistungen
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -12318,7 +14490,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > -Ausreichung von Geldleistungen zur Eingliederung nach § 16a SGB II an den Eigenbetrieb für Arbeit
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
 
   > - Ausreichung von Geldleistungen zur Eingliederung nach § 16a SGB II an den Eigenbetrieb für Arbeit
 
@@ -12330,11 +14502,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
 
   > - Ausreichung von Geldleistungen zur Eingliederung nach § 16a SGB II an den Eigenbetrieb für Arbeit
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -12357,7 +14529,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -12367,7 +14539,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -12388,7 +14560,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -12396,7 +14568,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -12414,7 +14586,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > -fristgerechte Ausreichung der Landkreismittel
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
 
   > - fristgerechte Ausreichung der Landkreismittel
 
@@ -12422,7 +14594,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > - fristgerechte Ausreichung der Landkreismittel
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
 
   > - fristgerechte Ausreichung der Landkreismittel
 
@@ -12440,16 +14612,21 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Liebe
 
-- **2021** – Produktverantwortung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
+- **2021** – Produktverantwortung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 568, Produkt)_
 
+  > Amtsleiterin Frau Liebe
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 568, Produkt)_
+
+  > Produktverantwortung
   > Amtsleiterin Frau Liebe
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 564, Produkt)_
@@ -12467,7 +14644,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
 
   > Die Durchführung der Eingliederungsmaßnahmen, Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch
   > den Eigenbetrieb für Arbeit.
@@ -12487,7 +14664,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 568, Produkt)_
 
   > Die Durchführung der Eingliederungsmaßnahmen, Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch
   > den Eigenbetrieb für Arbeit.
@@ -12520,7 +14697,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes-und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 446, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -12534,7 +14711,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 31231 Einmalige Leistungen
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -12542,7 +14719,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > -Ausreichung von Geldleistungen für einmalige Leistungen nach § 24 (3) SGB II an den Eigenbetrieb für Arbeit
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
 
   > - Ausreichung von Geldleistungen für einmalige Leistungen nach § 24 (3) SGB II an den Eigenbetrieb für Arbeit
 
@@ -12554,11 +14731,11 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
 
   > - Ausreichung von Geldleistungen für einmalige Leistungen nach § 24 (3) SGB II an den Eigenbetrieb für Arbeit
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -12581,7 +14758,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -12591,7 +14768,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -12612,7 +14789,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -12620,7 +14797,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -12638,7 +14815,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > -fristgerechte Ausreichung der Landkreismittel
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
 
   > - fristgerechte Ausreichung der Landkreismittel
 
@@ -12646,7 +14823,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > - fristgerechte Ausreichung der Landkreismittel
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
 
   > - fristgerechte Ausreichung der Landkreismittel
 
@@ -12664,16 +14841,21 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Liebe
 
-- **2021** – Produktverantwortung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
+- **2021** – Produktverantwortung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 570, Produkt)_
 
+  > Amtsleiterin Frau Liebe
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 570, Produkt)_
+
+  > Produktverantwortung
   > Amtsleiterin Frau Liebe
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 566, Produkt)_
@@ -12690,7 +14872,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
 
   > Die Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch den Eigenbetrieb für Arbeit.
   > Budget- und Produktverantwortung stimmen in diesem Produkt nicht überein.
@@ -12708,7 +14890,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 570, Produkt)_
 
   > Die Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch den Eigenbetrieb für Arbeit.
   > Budget- und Produktverantwortung stimmen in diesem Produkt nicht überein.
@@ -12738,7 +14920,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes-und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 448, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -12752,7 +14934,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 31241 Arbeitslosengeld II (ohne KdU)/Optionsgemeinde
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -12761,7 +14943,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Abforderung von Arbeitslosengeld II beim Bundesministerium
   > -Weiterleitung von Arbeitslosengeld II an den Eigenbetrieb für Arbeit
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
 
   > - Abforderung von Arbeitslosengeld II beim Bundesministerium
   > - Weiterleitung von Arbeitslosengeld II an den Eigenbetrieb für Arbeit
@@ -12775,12 +14957,12 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
 
   > - Abforderung von Arbeitslosengeld II beim Bundesministerium
   > - Weiterleitung von Arbeitslosengeld II an den Eigenbetrieb für Arbeit
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -12805,7 +14987,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -12815,7 +14997,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -12836,7 +15018,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -12844,7 +15026,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -12862,7 +15044,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > -frist-und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
 
   > - frist- und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
 
@@ -12870,7 +15052,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > - frist- und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
 
   > - frist- und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
 
@@ -12888,16 +15070,21 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Liebe
 
-- **2021** – Produktverantwortung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
+- **2021** – Produktverantwortung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 572, Produkt)_
 
+  > Amtsleiterin Frau Liebe
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 572, Produkt)_
+
+  > Produktverantwortung
   > Amtsleiterin Frau Liebe
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 568, Produkt)_
@@ -12915,7 +15102,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
 
   > Die Durchführung der Eingliederungsmaßnahmen, Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch
   > den Eigenbetrieb für Arbeit.
@@ -12935,7 +15122,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 572, Produkt)_
 
   > Die Durchführung der Eingliederungsmaßnahmen, Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch
   > den Eigenbetrieb für Arbeit.
@@ -12968,7 +15155,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes-und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 450, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -12982,7 +15169,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 31251 Eingliederungsleistungen/Optionsgemeinde
 
-Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -12991,7 +15178,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Abforderung von Geldleistungen für die Eingliederung nach dem SGB II beim Bundesministerium
   > -Weiterleitung von Geldleistungen für die Eingliederung nach dem SGB II an den Eigenbetrieb für Arbeit
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
 
   > - Abforderung von Geldleistungen für die Eingliederung nach dem SGB II beim Bundesministerium
   > - Weiterleitung von Geldleistungen für die Eingliederung nach dem SGB II an den Eigenbetrieb für Arbeit
@@ -13005,12 +15192,12 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
 
   > - Abforderung von Geldleistungen für die Eingliederung nach dem SGB II beim Bundesministerium
   > - Weiterleitung von Geldleistungen für die Eingliederung nach dem SGB II an den Eigenbetrieb für Arbeit
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -13035,7 +15222,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -13045,7 +15232,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -13066,7 +15253,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -13074,7 +15261,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -13092,7 +15279,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > -frist-und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
 
   > - frist- und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
 
@@ -13100,7 +15287,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > - frist- und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
 
   > - frist- und bedarfsgerechte Abforderung und Weiterleitung der Bundesmittel
 
@@ -13118,16 +15305,21 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Liebe
 
-- **2021** – Produktverantwortung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
+- **2021** – Produktverantwortung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 574, Produkt)_
 
+  > Amtsleiterin Frau Liebe
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 574, Produkt)_
+
+  > Produktverantwortung
   > Amtsleiterin Frau Liebe
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 570, Produkt)_
@@ -13145,7 +15337,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
 
   > Die Durchführung der Eingliederungsmaßnahmen, Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch
   > den Eigenbetrieb für Arbeit.
@@ -13165,7 +15357,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 574, Produkt)_
 
   > Die Durchführung der Eingliederungsmaßnahmen, Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch
   > den Eigenbetrieb für Arbeit.
@@ -13198,7 +15390,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes-und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 452, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -13212,7 +15404,7 @@ Texte je Jahr: 2020: 7 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 31261 Leistungen für Bildung und Teilhabe nach § 28 SGB II
 
-Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -13221,7 +15413,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Ausreichung von Geldleistungen für Bildung und Teilhabe nach dem SGB II an den Eigenbetrieb für Arbeit
   > -Meldungen an das Bundes-und Landesministerium
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
 
   > - Ausreichung von Geldleistungen für Bildung und Teilhabe nach dem SGB II an den Eigenbetrieb für Arbeit
   > - Meldungen an das Bundes- und Landesministerium
@@ -13235,12 +15427,12 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
 
   > - Ausreichung von Geldleistungen für Bildung und Teilhabe nach dem SGB II an den Eigenbetrieb für Arbeit
   > - Meldungen an das Bundes- und Landesministerium
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
@@ -13265,7 +15457,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -13275,7 +15467,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
 
   > Kommunales Optionsgesetz, Kommunalträger-Zulassungsverordnung (KomtrZV), Zweites Buch Sozialgesetzbuch (SGB II),
   > Bundeshaushaltsordnung, Verwaltungsvereinbarung zwischen Bund und Landkreis
@@ -13296,7 +15488,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -13304,7 +15496,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -13322,7 +15514,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > -fristgerechte Ausreichung der Landkreismittel
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
 
   > - fristgerechte Ausreichung der Landkreismittel
 
@@ -13330,7 +15522,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > - fristgerechte Ausreichung der Landkreismittel
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
 
   > - fristgerechte Ausreichung der Landkreismittel
 
@@ -13348,16 +15540,21 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiterin Frau Liebe
 
-- **2021** – Produktverantwortung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
+- **2021** – Produktverantwortung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
 - **2026** – Produktverantwortung _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 576, Produkt)_
 
+  > Amtsleiterin Frau Liebe
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 576, Produkt)_
+
+  > Produktverantwortung
   > Amtsleiterin Frau Liebe
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 572, Produkt)_
@@ -13413,7 +15610,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
 
   > Die Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch den Eigenbetrieb für Arbeit.
   > Budget- und Produktverantwortung stimmen in diesem Produkt nicht überein.
@@ -13431,7 +15628,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > liegen diese Mittel, entgegen der Darstellung im Haushaltsplan, gemäß Organisationsstruktur in der Budgetverantwortung des
   > Landrates.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 576, Produkt)_
 
   > Die Erstellung der Leistungsbescheide und Auszahlung der Leistungen erfolgt durch den Eigenbetrieb für Arbeit.
   > Budget- und Produktverantwortung stimmen in diesem Produkt nicht überein.
@@ -13461,7 +15658,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes-und Landesministerium, Anspruchsberechtigte nach dem SGB II
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 454, Produkt)_
 
   > Eigenbetrieb für Arbeit, Landrat, Kreistag, Bundes- und Landesministerium, Anspruchsberechtigte nach dem SGB II
 

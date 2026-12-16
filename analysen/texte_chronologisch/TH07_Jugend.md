@@ -2,15 +2,15 @@
 
 Verwaltungstexte 2020–2027 wörtlich, zugeordnet nach Stand HH 2027 (Überleitung: `data/texte/ueberleitung_produkt_amt_budget.csv`). Keine Auswertung.
 
-Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 2025: 141 · 2026: 161 · 2027: 140
+Texte je Jahr: 2020: 130 · 2021: 140 · 2022: 33 · 2023: 149 · 2024: 36 · 2025: 181 · 2026: 223 · 2027: 184
 
 ## 07 Jugendamt
 
-Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 2025: 141 · 2026: 161 · 2027: 140
+Texte je Jahr: 2020: 130 · 2021: 140 · 2022: 33 · 2023: 149 · 2024: 36 · 2025: 181 · 2026: 223 · 2027: 184
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – Teilbudget 7 – Jugend _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 21, Budget)_
+- **2020** – Teilbudget 7 – Jugend _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 21, Vorbericht)_
 
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
   > 07 - Jugendamt
@@ -42,7 +42,16 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Hilfen zur Erziehung, Hilfen für junge Volljährige und den Eingliederungshilfen.
   > Die Problemlagen und somit der Handlungsbedarf in den Familien nehmen zu.
 
-- **2020** – Teilbudget 7 – Jugend _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 22, Budget)_
+- **2020** – Teilbudget 7 – Jugend _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 21, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+| 07 - Jugendamt Erträge | 49.489.714,22 | 56.903.600 | 56.881.700 | -21.900 |
+| Aufwendungen | 82.376.280,90 | 91.871.500 | 94.633.800 | 2.762.300 |
+| Budget - Zuschuss/Überschuss | -32.886.566,68 | -34.967.900 | -37.752.100 | -2.784.200 |
+
+- **2020** – Teilbudget 7 – Jugend _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 22, Vorbericht)_
 
   > Damit der Soziale Dienst den steigenden Hilfebedarf bewältigen kann, muss die Hilfe von
   > Trägern in Anspruch genommen werden. Auch können ambulante Hilfen die Hilfebedarfe
@@ -56,6 +65,34 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > einschätzbar. Zum 31.05.2020 erfolgten im Vergleich zum 31.05.2019 5 Inobhutnahmen
   > weniger. Aufgrund der Corona-Pandemie ist davon auszugehen, dass viele Kindeswohl-
   > gefährdungen in dieser Zeit unentdeckt blieben.
+
+- **2020** – Tabelle Kennzahlen Hilfen zur Erziehung, Jahr / Mittelwerte 2015–2020 (als Bild eingefügt) [aus Grafik abgelesen] _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 22, Vorbericht)_
+
+
+| Kennzahlen | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (31.05.20) |
+|---|---|---|---|---|---|---|
+| Erziehungsbeistand / Betreuungshelfer | 84 | 77 | 78 | 88 | 89 | 95 |
+| Sozialpäd. Familienhilfe | 187 | 194 | 186 | 187 | 205 | 213 |
+| Triple P / Clearing / AFT | 17 | 12 | 8 | 9 | 18 | 24 |
+| Vollzeitpflege / minderj. Pflegekinder | 187 | 181 | 225 | 227 | 224 | 230 |
+| Tagesgruppe | 39 | 45 | 43 | 42 | 44 | 46 |
+| Heimerziehung / sonst. betreute Wohnform - Minderjährige | 123 | 115 | 114 | 140 | 149 | 156 |
+| Intensive sozialp. Einzelbetreuung | 3 | 5 | 5 | 3 | 4 | 4 |
+| Vollzeitpflege / vollj. Pflegekinder | 4 | 9 | 12 | 13 | 17 | 18 |
+| ambul. Eingliederungshilfe - seel. Behinderte | 59 | 53 | 42 | 75 | 94 | 96 |
+| stationäre Eingliederungshilfe - seel. Behinderte | 20 | 16 | 22 | 26 | 35 | 37 |
+| Betreuungshelfer / Nachbetreuung - Volljährige | 9 | 1 | 12 | 15 | 17 | 12 |
+| Heimerziehung / sonst. betreute Wohnform - Volljährige | 4 | 4 | 6 | 5 | 6 | 8 |
+| Gemeinsame Wohnform für Mütter/Väter + Kinder stationär | 13 | 16 | 17 | 14 | 19 | 20 |
+| Gemeinsame Wohnform für Mütter/Väter + Kinder ambulant |  |  | neu ab 2018 | 9 | 4 | 5 |
+
+- **2020** – Tabelle Kennzahlen Inobhutnahmen, Jahr / Mittelwerte 2015–2020 (als Bild eingefügt) [aus Grafik abgelesen] _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 22, Vorbericht)_
+
+
+| Kennzahlen | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (31.05.20) |
+|---|---|---|---|---|---|---|
+| Inobhutnahmen Heim | 62 | 38 | 46 | 68 | 80 | 35 |
+| Inobhutnahme Pflegefamilie | 17 | 24 | 9 | 9 | 15 | 1 |
 
 - **2020** – Teilbudget 7 – Jugend _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 53, Vorbericht)_
 
@@ -72,7 +109,19 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Jugend- und Familienhilfe
   > Gegenüber 2019 erhöht sich der Zuschuss im Budget 7 um 3.148,1 TEUR.
 
-- **2020** – Budget 7 Jugend _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 99, Budget)_
+- **2020** – Teilbudget 7 – Jugend _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 53, Vorbericht)_
+
+
+|  | EUR | Ergebnis 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|
+|  | Teilabschluss | -37.938.615,69 | -38.926.400 | -42.074.500 |
+|  | darunter: 341 Unterhaltsvorschussleistungen | -2.334.243,03 | -2.527.600 | -954.000 |
+|  | 361 Förderung von Kindern in | -13.777.893,26 | -15.102.600 | -15.803.800 |
+|  | Tageseinrichtungen und Tagespflege 362 Jugendarbeit | -649.481,00 | -833.600 | -748.000 |
+|  | 363 sonstige Leistungen der Kinder- und | -20.664.393,49 | -19.934.300 | -24.036.800 |
+|  | Familienhilfe 367 sonstige Einrichtungen der Kinder-, Jugend- und Familienhilfe | -512.604,91 | -528.300 | -531.900 |
+
+- **2020** – Budget 7 Jugend _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 99, Teilhaushalt)_
 
   > Budget 7 Jugend
   > Produktgruppe 341: Unterhaltsvorschussleistungen
@@ -100,14 +149,14 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Gerichtshilfen
   > 36371 Bundeselterngeld
 
-- **2020** – Budget 7 Jugend (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 100, Budget)_
+- **2020** – Budget 7 Jugend (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 100, Teilhaushalt)_
 
   > Produktgruppe 367: Sonstige Einrichtungen der Kinder-, Jugend- und
   > Familienhilfe
   > Produkt:
   > 36751 Erziehungs-, Jugend- und Familienberatungsstellen
 
-- **2020** – Budget 7 Jugend _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 574, Budget)_
+- **2020** – Budget 7 Jugend _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 574, Teilhaushalt)_
 
   > Budget 7 Jugend
   > Produktgruppe 341: Unterhaltsvorschussleistungen
@@ -135,14 +184,14 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Gerichtshilfen
   > 36371 Bundeselterngeld
 
-- **2020** – Budget 7 Jugend (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 575, Budget)_
+- **2020** – Budget 7 Jugend (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 575, Teilhaushalt)_
 
   > Produktgruppe 367: Sonstige Einrichtungen der Kinder-, Jugend- und
   > Familienhilfe
   > Produkt:
   > 36751 Erziehungs-, Jugend- und Familienberatungsstellen
 
-- **2021** – Teilbudget 07 – Jugendamt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 60, Vorbericht)_
+- **2021** – Teilbudget 07 – Jugendamt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 60, Vorbericht)_
 
   > in EUR
   > Ergebnis 2019 Nachtrag 2020 Plan 2021
@@ -195,7 +244,43 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Aufwendungen UVG 3.759,4 6.080,4 6.608,8 7.000,0 8.100,0
   >  Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und
 
-- **2021** – Tagespflege _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 62, Vorbericht)_
+- **2021** – in EUR                                          Ergebnis 2019        Nachtrag 2020        Plan 2021 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 60, Vorbericht)_
+
+
+| Erträge | 49.493.234,84 | 56.881.700 | 58.710.400 |
+|---|---|---|---|
+| Aufwendungen | 82.377.698,67 | 94.633.800 | 97.991.400 |
+| Budget - Zuschuss/Überschuss | -32.884.463,83 | -37.752.100 | -39.281.000 |
+
+- **2021** – Budget - Zuschuss/Überschuss          -32.884.463,83          -37.752.100         -39.281.000 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 60, Vorbericht)_
+
+
+| in EUR darunter: | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| 341 Unterhaltsvorschussleistungen | -667.625,28 | -1.614.100 | -1.803.400 |
+
+- **2021** – Budget - Zuschuss/Überschuss          -32.884.463,83          -37.752.100         -39.281.000 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 60, Vorbericht)_
+
+
+| in EUR darunter: | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| 341 Unterhaltsvorschussleistungen | -667.625,28 | -1.614.100 | -1.803.400 |
+| 361 Förderung von Kindern in |  |  |  |
+| Tageseinrichtungen und Tagespflege | -13.208.089,09 | -13.073.800 | -13.572.500 |
+| 362 Jugendarbeit | -453.498,47 | -501.600 | -524.000 |
+
+- **2021** – überwiegend daran scheitert, dass die Elternteile tatsächlich nicht zahlen können. _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 61, Vorbericht)_
+
+
+| Quelle: bmfsfj.de | TEUR- Ist 2017 | Ist 2018 | Ist 2019 | Plan 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| Zahlfälle 5-10 Jährige | 7.370 | 7.099 | 6.775 | 7.500 | 7.500 |
+| Zahlfälle 6-11 Jährige | 8.957 | 14.386 | 13.655 | 14.500 | 14.500 |
+| Zahlfälle 12-18 Jährige | 2.134 | 10.098 | 11.857 | 10.500 | 12.500 |
+| Gesamtzahlfälle | 18.461 | 31.583 | 32.287 | 32.500 | 34.500 |
+| Aufwendungen UVG | 3.759,4 | 6.080,4 | 6.608,8 | 7.000,0 | 8.100,0 |
+
+- **2021** – Tagespflege _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 62, Vorbericht)_
 
   > In diesem Produkt erhöht sich der Zuschuss in der Planung 2021 um 498,7 TEUR.
   > Bei den Erträgen verringern sich die Zuweisungen vom Land nach §13a KiföG – einmalige
@@ -250,16 +335,24 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Aufwendungen 22,2 35,9 39,1 40,0 40,0
   >  Produkt 36321 - Weitere Maßnahmen der Kinder-, Jugend- und
 
-- **2021** – Familienhilfe _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 63, Vorbericht)_
+- **2021** – Die Kreiszuweisung steigt gegenüber der Nachtragsplanung um 451,8 TEUR und die _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 62, Vorbericht)_
+
+
+| Landeszuweisung um 3.022,0 TEUR. -TEUR- | Ist 2017 | Ist 2018 | Ist 2019 | Plan 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| Kreiszuweisung | 10.113,6 | 10.258,6 | 11.095,6 | 11.294,4 | 11.746,2 |
+| Landeszuweisung | 27.217,1 | 28.397,8 | 32.320,3 | 34.585,0 | 37.607,0 |
+
+- **2021** – Familienhilfe _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 63, Vorbericht)_
 
   >  Produkt 36331 - Hilfen zur Erziehung
   >  Produkt 36341 - Hilfen für junge Volljährige, Inobhutnahme,
 
-- **2021** – Eingliederungshilfe _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 63, Vorbericht)_
+- **2021** – Eingliederungshilfe _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 63, Vorbericht)_
 
   >  Produkt 36343 - Eingliederungshilfe für seelisch behinderte
 
-- **2021** – Kinder und Jugendliche _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 63, Vorbericht)_
+- **2021** – Kinder und Jugendliche _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 63, Vorbericht)_
 
   > In diesen Produkten wird im Haushaltsjahr 2021 mit einem Mehrbedarf in Höhe von
   > 818,5 TEUR gerechnet.
@@ -434,7 +527,114 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Hinzu kommt die Zahlung einer Verwaltungskostenpauschale für jeden neu aufgenom-
   > menen UMA in Höhe von 2.500 EUR.
 
-- **2021** – Budget 7 Jugend _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 287, Budget)_
+- **2021** – auch die Finanzierungsverantwortung (§ 79 Abs. 2 SGB VIII). _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 63, Vorbericht)_
+
+
+| -TEUR- | Ist 2017 | Ist 2018 | Ist 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| Anzahl Projekte | 12 | 22 | 23 | 25 | 23 |
+| Aufwendungen | 22,2 | 35,9 | 39,1 | 40,0 | 40,0 |
+
+- **2021** – Bevölkerungsentwicklung 0 bis unter 21 Jahre (Bild-Tabelle) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 64, Vorbericht)_
+
+
+| Berichtsjahr | Einwohner gesamt | Einwohner von 0 bis unter 21 Jahren | Veränderung der Zahl der EW von 0 bis unter 21 Jahren zum Vorjahr | Anteil der EW von 0 bis unter 21 Jahren an allen EW |
+|---|---|---|---|---|
+| 2015 | 186.431 | 30.639 |  | 16,43% |
+| 2016 | 185.951 | 31.437 | 2,60% | 16,91% |
+| 2017 | 185.494 | 31.941 | 1,60% | 17,22% |
+| 2018 | 184.582 | 32.200 | 0,19% | 17,34% |
+| 2019 | 183.815 | 32.375 | 0,54% | 17,61% |
+
+- **2021** – Hilfen zur Erziehung/ Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 66, Vorbericht)_
+
+
+| -TEUR- | Ist 2017 | Ist 2018 | Ist 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| ambulante Hilfen | 2.498,8 | 2.677,5 | 3.362,6 | 4.178,0 | 4.080,0 |
+
+- **2021** – Hilfen zur Erziehung/ Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 66, Vorbericht)_
+
+
+| -TEUR- | Ist 2017 | Ist 2018 | Ist 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| ambulante Hilfen | 2.498,8 | 2.677,5 | 3.362,6 | 4.178,0 | 4.080,0 |
+| Fallbestand ambulante |  |  |  |  |  |
+| Hilfen | 278,66 | 296,33 | 320,50 | 343,16 | 347,00 |
+| stationäre Hilfe | 7.073,0 | 9.070,6 | 10.370,4 | 12.090,0 | 12.575,0 |
+
+- **2021** – Nachtrag _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 66, Vorbericht)_
+
+
+| -TEUR- | Ist 2017 | Ist 2018 | Ist 2019 | 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| ambulante Hilfen | 2.498,8 | 2.677,5 | 3.362,6 | 4.178,0 | 4.080,0 |
+| Fallbestand ambulante |  |  |  |  |  |
+| Hilfen | 278,66 | 296,33 | 320,50 | 343,16 | 347,00 |
+| stationäre Hilfe | 7.073,0 | 9.070,6 | 10.370,4 | 12.090,0 | 12.575,0 |
+| Fallbestand stationäre |  |  |  |  |  |
+| Hilfen | 172,83 | 195,92 | 211,99 | 223,33 | 217,00 |
+| Pflegekinder | 2.546,3 | 2.646,3 | 2.786,8 | 3.099,0 | 3.154,0 |
+| Fallbestand Pflegekinder | 224,50 | 226,59 | 224,25 | 230,67 | 230,00 |
+
+- **2021** – Fallbestand Pflegekinder       224,50      226,59      224,25       230,67        230,00 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 66, Vorbericht)_
+
+
+| Hilfen für junge Volljährige -TEUR- | Ist 2017 | Ist 2018 | Ist 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| ambulante Hilfen | 91,5 | 135,5 | 137,2 | 116,0 | 188,2 |
+
+- **2021** – Fallbestand Pflegekinder       224,50      226,59      224,25       230,67        230,00 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 66, Vorbericht)_
+
+
+| Hilfen für junge Volljährige -TEUR- | Ist 2017 | Ist 2018 | Ist 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| ambulante Hilfen | 91,5 | 135,5 | 137,2 | 116,0 | 188,2 |
+| Fallbestand ambulante |  |  |  |  |  |
+| Hilfen | 12,08 | 17,25 | 18,25 | 13,17 | 20,00 |
+| stationäre Hilfe | 211,2 | 172,6 | 281,8 | 441,0 | 420,0 |
+
+- **2021** – Tabelle _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 67, Vorbericht)_
+
+
+| Fallbestand stationäre |  |  |  |  |  |
+|---|---|---|---|---|---|
+| Hilfen | 6,09 | 4,75 | 6,41 | 8,33 | 8,00 |
+| Pflegekinder | 148,3 | 156,5 | 211,7 | 241,0 | 251,0 |
+| Fallbestand Pflegekinder | 12,42 | 12,83 | 16,92 | 17,50 | 15,00 |
+
+- **2021** – Fallbestand stationäre _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 67, Vorbericht)_
+
+
+| Hilfen |  | 6,09 |  | 4,75 |  | 6,41 |  | 8,33 |  | 8,00 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Pflegekinder |  | 148,3 |  | 156,5 |  | 211,7 |  | 241,0 |  | 251,0 |
+| Fallbestand Pflegekinder |  | 12,42 |  | 12,83 |  | 16,92 |  | 17,50 |  | 15,00 |
+| Inobhutnahmen |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | Nachtrag |  |  |  |
+| -TEUR- | Ist 2017 |  | Ist 2018 |  | Ist 2019 |  | 2020 |  | Plan 2021 |  |
+| im Heim |  | 226,6 |  | 382,0 |  | 298,5 |  | 310,0 |  | 310,0 |
+| Fallbestand im Heim |  | 46,00 |  | 68,00 |  | 77,0 |  | 42,00 |  | 60,00 |
+| in Pflegefamilien |  | 19,5 |  | 10,0 |  | 17,8 |  | 20,0 |  | 20,0 |
+
+- **2021** – Pflegefamilien               9,00        9,00        15,00       20,00       20,00 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 67, Vorbericht)_
+
+
+| Eingliederungshilfen -TEUR- | Ist 2017 | Ist 2018 | Ist 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| ambulante Hilfen | 445,3 | 721,1 | 949,0 | 1.000,0 | 1.050,0 |
+
+- **2021** – Pflegefamilien               9,00        9,00        15,00       20,00       20,00 _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 67, Vorbericht)_
+
+
+| Eingliederungshilfen -TEUR- | Ist 2017 | Ist 2018 | Ist 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|---|---|
+| ambulante Hilfen | 445,3 | 721,1 | 949,0 | 1.000,0 | 1.050,0 |
+| Fallbestand ambulante |  |  |  |  |  |
+| Hilfen | 51,00 | 75,00 | 94,33 | 96,50 | 95,00 |
+| stationäre Hilfe | 1.642,2 | 1.930,6 | 3.170,3 | 3.241,0 | 3.335,0 |
+
+- **2021** – Budget 7 Jugend _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 287, Teilhaushalt)_
 
   > Budget 7 Jugend
   > Produktgruppe 341: Unterhaltsvorschussleistungen
@@ -462,7 +662,7 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Gerichtshilfen
   > 36371 Bundeselterngeld
 
-- **2021** – Budget 7 Jugend _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 288, Budget)_
+- **2021** – Budget 7 Jugend _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 288, Teilhaushalt)_
 
   > Produktgruppe 367: Sonstige Einrichtungen der Kinder-, Jugend- und
   > Familienhilfe
@@ -470,7 +670,7 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > 36751 Erziehungs-, Jugend- und Familienberatungsstellen
   > – ab 2021 im Produkt 36331
 
-- **2022** – Teilbudget 07 – Jugendamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 59, Teilhaushalt)_
+- **2022** – Teilbudget 07 – Jugendamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 59, Teilhaushalt)_
 
   > Teilbudget 07 – Jugendamt
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
@@ -491,7 +691,33 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > TEUR)
   > Der Zuschuss im Budget 7 erhöht sich zum Vorjahr um 2.285,3 TEUR.
 
-- **2022** – Budget 7 Jugend _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 289, Teilhaushalt)_
+- **2022** – Teilbudget 07 – Jugendamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 59, Vorbericht)_
+
+
+| in EUR |  | Ergebnis 2020 |  |  | Plan 2021 |  | Plan 2022 |  |
+|---|---|---|---|---|---|---|---|---|
+| Erträge |  | 54.728.085,38 |  |  | 58.710.400 |  | 60.261.300 |  |
+| Aufwendungen |  | 90.960.267,51 |  |  | 97.991.400 |  | 101.827.600 |  |
+| Budget - Zuschuss/Überschuss |  | -36.232.182,13 |  |  | -39.281.000 |  | -41.566.300 |  |
+
+- **2022** – Budget - Zuschuss/Überschuss -36.232.182,13 -39.281.000 -41.566.300 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 59, Vorbericht)_
+
+
+| in EUR |  |  |  |
+|---|---|---|---|
+| darunter: | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+| 341 Unterhaltsvorschussleistungen | -2.033.248,47 | -1.803.400 | -1.674.100 |
+| 361 Förderung von Kindern in |  |  |  |
+| Tageseinrichtungen und Tagespflege | -12.494.863,71 | -13.572.500 | -14.041.600 |
+| 362 Jugendarbeit | -236.649,51 | -524.000 | -447.500 |
+| 363 sonstige Leistungen der Kinder- und |  |  |  |
+| Familienhilfe | -21.467.420,44 | -23.381.100 | -25.403.100 |
+| 367 sonstige Einrichtungen der Kinder-, |  |  |  |
+| Jugend- und Familienhilfe | 0 | 0 | 0 |
+| Produkt 36751 ab 2021 im Produkt 36331 (575,0 |  |  |  |
+| TEUR) |  |  |  |
+
+- **2022** – Budget 7 Jugend _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 289, Teilhaushalt)_
 
   > Budget 7 Jugend
   > Produktgruppe 341: Unterhaltsvorschussleistungen
@@ -519,7 +745,7 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Gerichtshilfen
   > 36371 Bundeselterngeld
 
-- **2022** – Budget 7 Jugend _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 290, Teilhaushalt)_
+- **2022** – Budget 7 Jugend _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 290, Teilhaushalt)_
 
   > Produktgruppe 367: Sonstige Einrichtungen der Kinder-, Jugend- und
   > Familienhilfe
@@ -529,68 +755,93 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
 
 - **2023** – Teilbudget 07 – Jugendamt _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 58, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > Erträge 59.164.742,26 60.261.300 62.962.800
-  > Aufwendungen 98.312.198,75 101.827.600 106.970.800
-  > Budget - Zuschuss/Überschuss -39.147.456,49 -41.566.300 -44.008.000
-  > in EUR
-  > darunter: Ergebnis 2021 Plan 2022 Plan 2023
-  > 341 Unterhaltsvorschussleistungen -1.938.157,10 -1.674.100 -1.699.500
-  > 361 Förderung von Kindern in
-  > Tageseinrichtungen und Tagespflege -12.837.117,72 -14.041.600 -14.509.300
-  > 362 Jugendarbeit -447.289,66 -447.500 -455.100
-  > 363 sonstige Leistungen der Kinder- und
-  > Familienhilfe -23.924.892,01 -25.403.100 -27.344.100
   > Der Zuschuss im Budget 7 erhöht sich zum Vorjahr um 2.441,7 TEUR.
+
+- **2023** – Teilbudget 07 – Jugendamt – Teilbudget 07 – Jugendamt _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 58, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| Erträge | 59.164.742,26 | 60.261.300 | 62.962.800 |
+| Aufwendungen | 98.312.198,75 | 101.827.600 | 106.970.800 |
+| Budget - Zuschuss/Überschuss | -39.147.456,49 | -41.566.300 | -44.008.000 |
+
+- **2023** – Teilbudget 07 – Jugendamt – Budget - Zuschuss/Überschuss -39.147.456,49 -41.566.300 -44.008.000 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 58, Vorbericht)_
+
+
+| in EUR |  |  |  |
+|---|---|---|---|
+| darunter: | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+| 341 Unterhaltsvorschussleistungen 361 Förderung von Kindern in |  |  |  |
+| Tageseinrichtungen und Tagespflege | -1.938.157,10 | -1.674.100 | -1.699.500 |
+| 362 Jugendarbeit | -12.837.117,72 | -14.041.600 | -14.509.300 |
+| 363 sonstige Leistungen der Kinder- und | -447.289,66 | -447.500 | -455.100 |
+| Familienhilfe | -23.924.892,01 | -25.403.100 | -27.344.100 |
 
 - **2023** – Entwicklung der Aufwendungen für soziale Leistungen/Fallzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 64, Vorbericht)_
 
   > Maßnahmen der Kinder-, Jugend- und Familienhilfe (36321), Hilfen zur Erziehung (36331)
-  > TEUR Ergebnis Ergebnis Ergebnis Ergebnis Plan 2022 Plan 2023
-  > 2018 2019 2020 2021
-  > ambulante Hilfen 2.677,5 3.362,6 3.873,7 4.683,6 4.927,0 4.980,0
-  > Fallbestand
-  > ambulante Hilfen 296,33 320,50 332,08 333,09 334,00 335,00
-  > stationäre Hilfe 9.070,6 10.370,4 12.886,4 14.209,0 14.430,0 14.830,0
-  > Fallbestand
-  > stationäre Hilfen 195,92 211,99 232,84 249,00 246,00 255,00
-  > Pflegekinder 2.646,3 2.785,8 2.963,1 3.125,1 3.274,0 3.388,0
-  > Fallbestand
-  > Pflegekinder 226,59 224,25 226,25 241,58 235,00 237,00
   > Hilfen für junge Volljährige (36341)
-  > TEUR Ergebnis Ergebnis Ergebnis Ergebnis Plan 2022 Plan 2023
-  > 2018 2019 2020 2021
-  > ambulante Hilfen 135,5 137,2 128,0 279,0 190,0 235,0
-  > Fallbestand
-  > ambulante Hilfen 17,25 18,25 14,33 28,50 27,00 27,00
-  > stationäre Hilfe 172,6 281,8 406,3 334,1 395,0 1.080,0
-  > Fallbestand
-  > stationäre Hilfen 4,75 6,41 7,75 6,67 7,00 19,00
-  > Pflegekinder 156,5 211,7 188,5 149,0 161,00 170,00
-  > Fallbestand
-  > Pflegekinder 12,83 16,92 15,50 12,00 13,00 13,00
   > Inobhutnahmen (36342)
-  > TEUR Ergebnis Ergebnis Ergebnis Ergebnis Plan 2022 Plan 2023
-  > 2018 2019 2020 2021
-  > im Heim 382,0 298,5 333,4 229,4 310,0 350,0
-  > Fallbestand
-  > im Heim 68,00 77,00 117,00 63,00 100,00 100,00
-  > in Pflegefamilien 10,0 17,8 6,8 5,3 10,0 17,0
-  > Fallbestand in
-  > Pflegefamilien 9,00 15,00 6,00 10,00 15,00 15,00
   > Eingliederungshilfen für seelisch behinderte Kinder und Jugendliche (36343)
-  > TEUR Ergebnis Ergebnis Ergebnis Ergebnis Plan 2022 Plan 2023
-  > 2018 2019 2020 2021
-  > ambulante Hilfen 721,1 949,0 837,2 1.078,1 1.100,0 1.210,0
-  > Fallbestand
-  > ambulante Hilfen 75,00 94,33 96,67 96,83 103,00 105,00
-  > stationäre Hilfe 1.930,6 3.170,3 3.271,9 3.418,3 3.373,0 3.645,0
-  > Fallbestand
-  > stationäre Hilfen 27,75 37,25 38,67 38,51 38,00 42,00
   > Wie bereits in den letzten Jahren ist es zum jetzigen Zeitpunkt nicht möglich, für die
   > Produkte 36321, 36331, 36341, 36342 und 36343 solide Planansätze zu bilden. Die
   > Erstellung einer Prognose über Erträge und Aufwendungen bis zum Jahresende 2023 ist
   > besonders in diesen Produkten nicht möglich.
+
+- **2023** – Entwicklung der Aufwendungen für soziale Leistungen/Fallzahlen – Maßnahmen der Kinder-, Jugend- und Familienhilfe (36321), Hilfen zur Erziehung (36331) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 64, Vorbericht)_
+
+
+| TEUR | Ergebnis 2018 | Ergebnis 2019 | Ergebnis 2020 | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|
+| ambulante Hilfen | 2.677,5 | 3.362,6 | 3.873,7 | 4.683,6 | 4.927,0 | 4.980,0 |
+| Fallbestand |  |  |  |  |  |  |
+| ambulante Hilfen | 296,33 | 320,50 | 332,08 | 333,09 | 334,00 | 335,00 |
+| stationäre Hilfe | 9.070,6 | 10.370,4 | 12.886,4 | 14.209,0 | 14.430,0 | 14.830,0 |
+| Fallbestand |  |  |  |  |  |  |
+| stationäre Hilfen | 195,92 | 211,99 | 232,84 | 249,00 | 246,00 | 255,00 |
+| Pflegekinder | 2.646,3 | 2.785,8 | 2.963,1 | 3.125,1 | 3.274,0 | 3.388,0 |
+| Fallbestand |  |  |  |  |  |  |
+| Pflegekinder | 226,59 | 224,25 | 226,25 | 241,58 | 235,00 | 237,00 |
+
+- **2023** – Entwicklung der Aufwendungen für soziale Leistungen/Fallzahlen – Hilfen für junge Volljährige (36341) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 64, Vorbericht)_
+
+
+| TEUR | Ergebnis 2018 | Ergebnis 2019 | Ergebnis 2020 | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|
+| ambulante Hilfen | 135,5 | 137,2 | 128,0 | 279,0 | 190,0 | 235,0 |
+| Fallbestand |  |  |  |  |  |  |
+| ambulante Hilfen | 17,25 | 18,25 | 14,33 | 28,50 | 27,00 | 27,00 |
+| stationäre Hilfe | 172,6 | 281,8 | 406,3 | 334,1 | 395,0 | 1.080,0 |
+| Fallbestand |  |  |  |  |  |  |
+| stationäre Hilfen | 4,75 | 6,41 | 7,75 | 6,67 | 7,00 | 19,00 |
+| Pflegekinder | 156,5 | 211,7 | 188,5 | 149,0 | 161,00 | 170,00 |
+| Fallbestand |  |  |  |  |  |  |
+| Pflegekinder | 12,83 | 16,92 | 15,50 | 12,00 | 13,00 | 13,00 |
+
+- **2023** – Entwicklung der Aufwendungen für soziale Leistungen/Fallzahlen – Inobhutnahmen (36342) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 64, Vorbericht)_
+
+
+| TEUR | Ergebnis 2018 | Ergebnis 2019 | Ergebnis 2020 | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|
+| im Heim | 382,0 | 298,5 | 333,4 | 229,4 | 310,0 | 350,0 |
+| Fallbestand |  |  |  |  |  |  |
+| im Heim | 68,00 | 77,00 | 117,00 | 63,00 | 100,00 | 100,00 |
+| in Pflegefamilien | 10,0 | 17,8 | 6,8 | 5,3 | 10,0 | 17,0 |
+| Fallbestand in |  |  |  |  |  |  |
+| Pflegefamilien | 9,00 | 15,00 | 6,00 | 10,00 | 15,00 | 15,00 |
+
+- **2023** – Entwicklung der Aufwendungen für soziale Leistungen/Fallzahlen – Eingliederungshilfen für seelisch behinderte Kinder und Jugendliche (36343) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 64, Vorbericht)_
+
+
+| TEUR | Ergebnis 2018 | Ergebnis 2019 | Ergebnis 2020 | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|
+| ambulante Hilfen | 721,1 | 949,0 | 837,2 | 1.078,1 | 1.100,0 | 1.210,0 |
+| Fallbestand |  |  |  |  |  |  |
+| ambulante Hilfen | 75,00 | 94,33 | 96,67 | 96,83 | 103,00 | 105,00 |
+| stationäre Hilfe | 1.930,6 | 3.170,3 | 3.271,9 | 3.418,3 | 3.373,0 | 3.645,0 |
+| Fallbestand |  |  |  |  |  |  |
+| stationäre Hilfen | 27,75 | 37,25 | 38,67 | 38,51 | 38,00 | 42,00 |
 
 - **2023** – Entwicklung der Aufwendungen für soziale Leistungen/Fallzahlen (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 65, Vorbericht)_
 
@@ -635,7 +886,7 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > Jugendamt Saalekreis keinen Einfluss. Die Entgeltverhandlungen werden mit dem Jugend-
   > amt des Landkreises geführt, in welchem der Träger seine Einrichtung hat.
 
-- **2023** – Budget 7 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 599, Budget)_
+- **2023** – Budget 7 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 599, Teilhaushalt)_
 
   > Budget 7               Jugend
   > Produktgruppe 341: Unterhaltsvorschussleistungen
@@ -664,25 +915,45 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > 36351   Adoptionsvermittlung, Beistandschaft, Amtspflegschaft und -vormundschaft,
   >     Gerichtshilfen
 
-- **2023** – Budget 7 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 600, Budget)_
+- **2023** – Budget 7 – Produktgruppen und Produkte (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 600, Teilhaushalt)_
 
   > 600
   > 36354   Amtspflegschaft, Amtsvormundschaft
   > 36371   Bundeselterngeld
 
-- **2024** – Teilbudget 07 – Jugendamt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 63, Budget)_
+- **2024** – Teilbudget 07 – Jugendamt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 63, Vorbericht)_
 
   > 361 Förderung von Kindern in 363 sonstige Leistungen der Kinder- und Der Zuschuss im Budget 07 verringert sich zum Vorjahr um 254,0 TEUR. Hier ist zu beachten, dass die Finanzierung des Eigenanteils für Schulsozialarbeit in Höhe von 425,0 TEUR über vorhandene Rückstellungen erfolgt.
 
-- **2024** – Budget 7 Jugend _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 301, Teilhaushalt)_
+- **2024** – Teilbudget 07 – Jugendamt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 63, Vorbericht)_
+
+
+| in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| Erträge | 59.746.385,42 | 62.962.800 | 63.269.000 |
+| Aufwendungen | 98.879.719,16 | 106.970.800 | 107.023.000 |
+| Budget - Zuschuss/Überschuss | -39.133.333,74 | -44.008.000 | -43.754.000 |
+
+- **2024** – Teilbudget 07 – Jugendamt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 63, Vorbericht)_
+
+
+| in EUR |  |  |  |
+|---|---|---|---|
+| darunter: | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+| 341 Unterhaltsvorschussleistungen<br>361 Förderung von Kindern in<br>Tageseinrichtungen und Tagespflege<br>362 Jugendarbeit<br>363 sonstige Leistungen der Kinder- und<br>Familienhilfe | -2.036.580,40 | -1.699.500 | -1.606.800 |
+|  | -13.151.187,53 | -14.509.300 | -15.166.000 |
+|  | -229.626,75 | -455.100 | -483.000 |
+|  | -23.715.939,06 | -27.344.100 | -26.498.200 |
+
+- **2024** – Budget 7 Jugend _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 301, Teilhaushalt)_
 
   > Budget 7 Jugend Produktgruppe 341: Unterhaltsvorschussleistungen Produkt: 34111 Unterhaltsvorschussleistungen Produktgruppe 361: Förderung von Kindern in Tageseinrichtungen und in Kindertagespflege Produkt: 36111 Förderung von Kindern in Tageseinrichtungen und in Tagespflege §§ 22, 23 SGB VIII Produktgruppe 362: Jugendarbeit Produkte: 36231 Internationale Jugendarbeit 36251 Sonstige Jugendarbeit Produktgruppe 363: Sonstige Leistungen der Kinder-, Jugend- und Familienhilfe Produkte: 36311 Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz 36321 Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe 36331 Hilfen zur Erziehung 36332 Hilfen für unbegleitete minderjährige Flüchtlinge 36341 Hilfen für junge Volljährige, Inobhutnahme 36342 Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen, Inobhutnahme (§ 42 SGB VIII) 36343 Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche 36351 Beistandschaft
 
-- **2024** – Budget 7 Jugend _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 302, Teilhaushalt)_
+- **2024** – Budget 7 Jugend _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 302, Teilhaushalt)_
 
   > 36352 Adoptionsvermittlung 36353 Jugendgerichtshilfen 36354 Amtspflegschaft, Amtsvormundschaft 36371 Bundeselterngeld
 
-- **2025** – Teilbudget 7 – Jugend _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 12, Vorbericht)_
+- **2025** – Teilbudget 7 – Jugend _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 12, Vorbericht)_
 
   > Teilbudget 7 – Jugend
   > in EUR
@@ -720,7 +991,17 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   >
   > Der Zuschuss im Budget 07 erhöht sich um 1.530,0 TEUR.
 
-- **2025** – Teilbudget 07 – Jugendamt _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 65, Vorbericht)_
+- **2025** – Tabelle S. 12 Nr. 2 – Teilbudget 7 – Jugend – Teilbudget 7 – Jugend _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 12, Vorbericht)_
+
+
+| in EUR | Plan 2025 | Nachtrag 2025 |  |
+|---|---|---|---|
+|  |  |  | Veränderung |
+| 07 - Jugendamt – Erträge | 69.834.500 | 67.234.500 | -2.600.000 |
+| 07 - Jugendamt – Aufwendungen | 119.626.900 | 118.556.900 | -1.070.000 |
+| 07 - Jugendamt – Budget - Zuschuss/Überschuss | -49.792.400 | -51.322.400 | -1.530.000 |
+
+- **2025** – Teilbudget 07 – Jugendamt _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 65, Vorbericht)_
 
   > Teilbudget 07 – Jugendamt
   > in EUR
@@ -785,7 +1066,16 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   >
   > Der Zuschuss im Budget 07 erhöht sich zum Vorjahr um 6.119,6 TEUR.
 
-- **2025** – Budget 7 Jugend – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 633, Teilhaushalt)_
+- **2025** – Tabelle S. 65 Nr. 1 – Teilbudget 07 – Jugendamt – Teilbudget 07 – Jugendamt _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 65, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| Erträge | 63.552.468,23 | 63.269.000 | 69.834.500 |
+| Aufwendungen | 106.291.168,83 | 106.941.800 | 119.626.900 |
+| Budget - Zuschuss/Überschuss | -42.738.700,60 | -43.672.800 | -49.792.400 |
+
+- **2025** – Budget 7 Jugend – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 633, Teilhaushalt)_
 
   > Budget 7
   >
@@ -851,7 +1141,7 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   >
   > Beistandschaft
 
-- **2025** – Budget 7 Jugend – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 634, Teilhaushalt)_
+- **2025** – Budget 7 Jugend – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 634, Teilhaushalt)_
 
   > 36352
   >
@@ -869,7 +1159,7 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   >
   > Bundeselterngeld
 
-- **2026** – Teilbudget 07 - Jugend _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Budget)_
+- **2026** – Teilbudget 07 - Jugend _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Vorbericht)_
 
   > Teilbudget 07 - Jugend
   > in EUR Plan 2026 Plan neu 2026 Nachtrag
@@ -885,7 +1175,28 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > 36343 - Eingliederungshilfe -5.943.100 -6.673.100 730.000
   > Zuschussbedarf 35.914.400 39.124.400 3.210.000
 
-- **2026** – Teilbudget 07 - Jugendamt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 69, Budget)_
+- **2026** – Tabelle zu: Teilbudget 07 - Jugend _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Vorbericht)_
+
+
+| in EUR Plan 2026 Plan neu 2026 Nachtrag |  |  |  |
+|---|---|---|---|
+| 07 - Jugendamt |  |  |  |
+| Erträge | 71.154.600 | 71.154.600 | 0 |
+| Aufwendungen | 127.465.200 | 130.675.200 | -3.210.000 |
+| Budget - Zuschuss/Überschuss | -56.310.600 | -59.520.600 | -3.210.000 |
+
+- **2026** – Tabelle zu: Teilbudget 07 - Jugend _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Vorbericht)_
+
+
+| Plan 2026 Nachtrag 2026 Veränderung |  |  |  |
+|---|---|---|---|
+| 36321 - Kinder-, Jugend-/Familienhilfe | -975.800 | -1.175.800 | 200.000 |
+| 36331 - Hilfen zur Erziehung | -27.641.600 | -29.571.600 | 1.930.000 |
+| 36341 - Hilfen für junge Volljährige | -1.353.900 | -1.703.900 | 350.000 |
+| 36343 - Eingliederungshilfe | -5.943.100 | -6.673.100 | 730.000 |
+| Zuschussbedarf | 35.914.400 | 39.124.400 | 3.210.000 |
+
+- **2026** – Teilbudget 07 - Jugendamt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 69, Vorbericht)_
 
   > Teilbudget 07 - Jugendamt
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -901,6 +1212,19 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > 363 sonstige Leistungen der Kinder- und
   > Familienhilfe -28.134.462,52 -32.980.300 -37.268.900
   > Der Zuschuss im Budget 07 erhöht sich zum Vorjahr um 4.991,9 TEUR.
+
+- **2026** – Tabelle zu: Teilbudget 07 - Jugendamt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 69, Vorbericht)_
+
+
+| in EUR |  |  |  |
+|---|---|---|---|
+| darunter: Ergebnis 2024 Plan 2025 Plan | 2026 |  |  |
+| 341 Unterhaltsvorschussleistungen | -2.583.543,23 | -2.344.600 | -2.145.600 |
+| 361 Förderung von Kindern in |  |  |  |
+| Tageseinrichtungen und Tagespflege | -14.920.413,43 | -15.515.100 | -16.403.200 |
+| 362 Jugendarbeit | -389.967,00 | -478.700 | -492.900 |
+| 363 sonstige Leistungen der Kinder- und |  |  |  |
+| Familienhilfe | -28.134.462,52 | -32.980.300 | -37.268.900 |
 
 - **2026** – Budget 7 – Produktgruppen und Produkte _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 629, Teilhaushalt)_
 
@@ -940,19 +1264,27 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 74, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > Erträge 68.670.210,35 71.154.600 69.274.400
-  > Aufwendungen 121.051.338,43 130.675.200 132.688.000
-  > Budget - Zuschuss/Überschuss -52.381.128,08 -59.520.600 -63.413.600
-  > EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > darunter:
-  > 341 Unterhaltsvorschussleistungen -2.374.656,12 -2.145.600 -1.995.600
-  > 361 Förderung von Kindern in
-  > Tageseinrichtungen und Tagespflege -15.396.901,50 -16.403.200 -16.644.800
-  > 362 Jugendarbeit -346.659,19 -492.900 -441.800
-  > 363 sonstige Leistungen der Kinder- und
-  > Familienhilfe -34.262.911,27 -40.478.900 -44.331.400
   > Der Zuschuss im Budget 07 erhöht sich zum Vorjahr um 3.893,0 TEUR.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Teilbudget 07 - Jugendamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 74, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| Erträge | 68.670.210,35 | 71.154.600 | 69.274.400 |
+| Aufwendungen | 121.051.338,43 | 130.675.200 | 132.688.000 |
+| Budget - Zuschuss/Überschuss | -52.381.128,08 | -59.520.600 | -63.413.600 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 74, Vorbericht)_
+
+
+| EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| darunter: |  |  |  |
+| 341 Unterhaltsvorschussleistungen | -2.374.656,12 | -2.145.600 | -1.995.600 |
+| 361 Förderung von Kindern in Tageseinrichtungen und Tagespflege | -15.396.901,50 | -16.403.200 | -16.644.800 |
+| 362 Jugendarbeit | -346.659,19 | -492.900 | -441.800 |
+| 363 sonstige Leistungen der Kinder- und Familienhilfe | -34.262.911,27 | -40.478.900 | -44.331.400 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkte: _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 79, Vorbericht)_
 
@@ -961,17 +1293,25 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
   > 36341 - Hilfen für junge Volljährige,
   > 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen
   > 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche
-  > Produkte Ergebnis 2025 Plan 2026 Plan 2027 Vergleich 2026/2027
-  > 36321 -913.494,16 -1.175.800 -1.175.800 0
-  > 36331 -24.991.943,73 -29.571.600 -31.998.500 2.426.900
-  > 36341 -1.284.178,76 -1.703.900 -1.853.900 150.000
-  > 36342 -720.955,75 -784.800 -925.800 141.000
-  > 36343 -5.718.052,48 -6.673.100 -7.643.100 970.000
-  > Gesamt -33.628.624,88 -39.909.200 -43.597.100 3.687.900
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkte: _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 79, Vorbericht)_
+
   > Wie bereits in den letzten Jahren ist es zum jetzigen Zeitpunkt nicht möglich, für die Produkte
   > 36321, 36331, 36341, 36342 und 36343 solide Planansätze zu bilden. Die Erstellung einer
   > Prognose über Erträge und Aufwendungen für das Haushaltsjahr 2027 ist besonders in diesen
   > Produkten nicht möglich.
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkte: _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 79, Vorbericht)_
+
+
+| Produkte | Ergebnis 2025 | Plan 2026 | Plan 2027 | Vergleich 2026/2027 |
+|---|---|---|---|---|
+| 36321 | -913.494,16 | -1.175.800 | -1.175.800 | 0 |
+| 36331 | -24.991.943,73 | -29.571.600 | -31.998.500 | 2.426.900 |
+| 36341 | -1.284.178,76 | -1.703.900 | -1.853.900 | 150.000 |
+| 36342 | -720.955,75 | -784.800 | -925.800 | 141.000 |
+| 36343 | -5.718.052,48 | -6.673.100 | -7.643.100 | 970.000 |
+| Gesamt | -33.628.624,88 | -39.909.200 | -43.597.100 | 3.687.900 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkte: _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 80, Vorbericht)_
 
@@ -1014,66 +1354,69 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkte: _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 81, Vorbericht)_
 
-  > 2023 2024 2025 2026 2027 2028 2029 2030
-  > Ist 2023 Ist 2024 Ist 2025 Planansatz Planansatz Planansatz Planansatz Planansatz
-  > Hilfen zur Erziehung - minderjährige
-  > (36321, 36331)
-  > Erträge 2.434.832 € 3.384.120 € 3.789.520 € 2.599.000 € 3.009.000 € 3.012.100 € 2.766.100 € 2.770.100 €
-  > Aufwendungen 23.302.158 € 24.451.187 € 29.317.815 € 33.060.000 € 35.820.000 € 38.152.000 € 40.983.000 € 44.145.000 €
-  > Fallbestand ø 759,75 711,00 737,00 773,00 766,00 766,00 766,00 766,00
-  > ambulante Hilfen
-  > Erträge 570.395 € 654.695 € 668.527 € 262.000 € 617.000 € 621.000 € 625.000 € 629.000 €
-  > Aufwendungen 4.676.116 € 4.669.368 € 5.650.077 € 6.228.000 € 6.928.000 € 6.952.000 € 6.976.000 € 7.003.000 €
-  > Fallbestand ø 276,25 249,00 265,00 284,00 280,00 280,00 280,00 280,00
-  > stationäre Hilfe
-  > Erträge 402.738 € 1.645.905 € 1.599.690 € 1.050.000 € 1.200.000 € 1.199.100 € 949.100 € 949.100 €
-  > Aufwendungen 15.032.996 € 16.324.096 € 19.339.355 € 22.530.000 € 24.500.000 € 26.630.000 € 29.250.000 € 32.190.000 €
-  > Fallbestand ø 233,50 231,00 247,00 242,00 268,00 268,00 268,00 268,00
-  > Pflegekinder
-  > Erträge 1.461.699 € 1.083.521 € 1.521.304 € 1.287.000 € 1.192.000 € 1.192.000 € 1.192.000 € 1.192.000 €
-  > Aufwendungen 3.593.046 € 3.457.724 € 4.328.383 € 4.302.000 € 4.392.000 € 4.570.000 € 4.757.000 € 4.952.000 €
-  > Fallbestand ø 250,00 231,00 225,00 247,00 218,00 218,00 218,00 218,00
-  > Hilfen für junge Volljährige (36341)
-  > Erträge 472.095 € 180.371 € 139.660 € 160.100 € 170.100 € 165.100 € 165.100 € 165.100 €
-  > Aufwendungen 861.565 € 1.234.866 € 1.350.344 € 1.860.000 € 2.020.000 € 2.080.000 € 2.090.000 € 2.100.000 €
-  > Fallbestand ø 40,08 48,00 44,00 46,00 47,00 47,00 47,00 47,00
-  > ambulante Hilfen
-  > Erträge 0 € 0 € 0 € 0 € 0 € 0 € 0 € 0 €
-  > Aufwendungen 269.476 € 318.317 € 274.458 € 370.000 € 260.000 € 310.000 € 310.000 € 310.000 €
-  > Fallbestand ø 20,92 24,00 19,00 22,00 19,00 19,00 19,00 19,00
-  > stationäre Hilfe
-  > Erträge 389.008 € 78.526 € 100.037 € 75.000 € 85.000 € 85.000 € 85.000 € 85.000 €
-  > Aufwendungen 420.091 € 753.946 € 908.926 € 1.315.000 € 1.565.000 € 1.565.000 € 1.565.000 € 1.565.000 €
-  > Fallbestand ø 7,83 13,00 15,00 15,00 19,00 19,00 19,00 19,00
-  > Pflegekinder
-  > Erträge 83.087 € 101.844 € 39.623 € 85.100 € 85.100 € 80.100 € 80.100 € 80.100 €
-  > Aufwendungen 171.999 € 162.603 € 166.959 € 175.000 € 195.000 € 205.000 € 215.000 € 225.000 €
-  > Fallbestand ø 11,33 11,00 10,00 9,00 9,00 9,00 9,00 9,00
-  > Eingliederungshilfen (36343)
-  > Erträge 129.295 € 244.521 € 126.809 € 141.000 € 141.000 € 141.000 € 141.000 € 141.000 €
-  > Aufwendungen 4.763.907 € 5.598.648 € 5.837.304 € 6.805.000 € 7.775.000 € 7.775.000 € 7.775.000 € 7.775.000 €
-  > Fallbestand ø 154,76 157,00 166,00 163,00 184,00 181,00 175,00 175,00
-  > ambulante Hilfen
-  > Erträge 36.527 € 14.469 € 0 € 11.000 € 11.000 € 11.000 € 11.000 € 11.000 €
-  > Aufwendungen 1.604.023 € 2.163.665 € 2.740.979 € 3.530.000 € 4.200.000 € 4.200.000 € 4.200.000 € 4.200.000 €
-  > Fallbestand ø 120,67 122,00 135,00 132,00 155,00 155,00 150,00 150,00
-  > stationäre Hilfe
-  > Erträge 92.768 € 230.052 € 126.809 € 130.000 € 130.000 € 130.000 € 130.000 € 130.000 €
-  > Aufwendungen 3.159.884 € 3.434.984 € 3.096.325 € 3.275.000 € 3.575.000 € 3.575.000 € 3.575.000 € 3.575.000 €
-  > Fallbestand ø 34,09 35,00 31,00 31,00 29,00 26,00 25,00 25,00
-  > Inobhutnahmen (36342)
-  > Erträge 12.005 € 88.077 € 49.111 € 17.000 € 26.000 € 26.000 € 26.000 € 26.000 €
-  > Aufwendungen 399.163 € 543.082 € 763.409 € 800.000 € 950.000 € 950.000 € 950.000 € 950.000 €
-  > Fallbestand 88,00 72,00 104,00 116,00 111,00 111,00 111,00 111,00
-  > im Heim
-  > Erträge 4.307 € 77.572 € 46.015 € 11.000 € 20.000 € 20.000 € 20.000 € 20.000 €
-  > Aufwendungen 365.841 € 476.045 € 726.605 € 750.000 € 900.000 € 900.000 € 900.000 € 900.000 €
-  > Fallbestand 72,00 49,00 89,00 100,00 100,00 100,00 100,00 100,00
-  > in Pflegefamilien
-  > Erträge 7.698 € 10.506 € 3.096 € 6.000 € 6.000 € 6.000 € 6.000 € 6.000 €
-  > Aufwendungen 33.322 € 67.037 € 36.804 € 50.000 € 50.000 € 50.000 € 50.000 € 50.000 €
-  > Fallbestand 16,00 23,00 15,00 16,00 11,00 11,00 11,00 11,00
   > kumuliert kumuliert kumuliert kumuliert kumuliert kumuliert kumuliert kumuliert
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkte: _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 81, Vorbericht)_
+
+
+|  | 2023<br>Ist 2023 | 2024<br>Ist 2024 | 2025<br>Ist 2025 | 2026<br>Planansatz | 2027<br>Planansatz | 2028<br>Planansatz | 2029<br>Planansatz | 2030<br>Planansatz |
+|---|---|---|---|---|---|---|---|---|
+| Hilfen zur Erziehung - minderjährige (36321, 36331) |  |  |  |  |  |  |  |  |
+| Erträge | 2.434.832 € | 3.384.120 € | 3.789.520 € | 2.599.000 € | 3.009.000 € | 3.012.100 € | 2.766.100 € | 2.770.100 € |
+| Aufwendungen | 23.302.158 € | 24.451.187 € | 29.317.815 € | 33.060.000 € | 35.820.000 € | 38.152.000 € | 40.983.000 € | 44.145.000 € |
+| Fallbestand ø | 759,75 | 711,00 | 737,00 | 773,00 | 766,00 | 766,00 | 766,00 | 766,00 |
+| ambulante Hilfen |  |  |  |  |  |  |  |  |
+| Erträge | 570.395 € | 654.695 € | 668.527 € | 262.000 € | 617.000 € | 621.000 € | 625.000 € | 629.000 € |
+| Aufwendungen | 4.676.116 € | 4.669.368 € | 5.650.077 € | 6.228.000 € | 6.928.000 € | 6.952.000 € | 6.976.000 € | 7.003.000 € |
+| Fallbestand ø | 276,25 | 249,00 | 265,00 | 284,00 | 280,00 | 280,00 | 280,00 | 280,00 |
+| stationäre Hilfe |  |  |  |  |  |  |  |  |
+| Erträge | 402.738 € | 1.645.905 € | 1.599.690 € | 1.050.000 € | 1.200.000 € | 1.199.100 € | 949.100 € | 949.100 € |
+| Aufwendungen | 15.032.996 € | 16.324.096 € | 19.339.355 € | 22.530.000 € | 24.500.000 € | 26.630.000 € | 29.250.000 € | 32.190.000 € |
+| Fallbestand ø | 233,50 | 231,00 | 247,00 | 242,00 | 268,00 | 268,00 | 268,00 | 268,00 |
+| Pflegekinder |  |  |  |  |  |  |  |  |
+| Erträge | 1.461.699 € | 1.083.521 € | 1.521.304 € | 1.287.000 € | 1.192.000 € | 1.192.000 € | 1.192.000 € | 1.192.000 € |
+| Aufwendungen | 3.593.046 € | 3.457.724 € | 4.328.383 € | 4.302.000 € | 4.392.000 € | 4.570.000 € | 4.757.000 € | 4.952.000 € |
+| Fallbestand ø | 250,00 | 231,00 | 225,00 | 247,00 | 218,00 | 218,00 | 218,00 | 218,00 |
+| Hilfen für junge Volljährige (36341) |  |  |  |  |  |  |  |  |
+| Erträge | 472.095 € | 180.371 € | 139.660 € | 160.100 € | 170.100 € | 165.100 € | 165.100 € | 165.100 € |
+| Aufwendungen | 861.565 € | 1.234.866 € | 1.350.344 € | 1.860.000 € | 2.020.000 € | 2.080.000 € | 2.090.000 € | 2.100.000 € |
+| Fallbestand ø | 40,08 | 48,00 | 44,00 | 46,00 | 47,00 | 47,00 | 47,00 | 47,00 |
+| ambulante Hilfen |  |  |  |  |  |  |  |  |
+| Erträge | 0 € | 0 € | 0 € | 0 € | 0 € | 0 € | 0 € | 0 € |
+| Aufwendungen | 269.476 € | 318.317 € | 274.458 € | 370.000 € | 260.000 € | 310.000 € | 310.000 € | 310.000 € |
+| Fallbestand ø | 20,92 | 24,00 | 19,00 | 22,00 | 19,00 | 19,00 | 19,00 | 19,00 |
+| stationäre Hilfe |  |  |  |  |  |  |  |  |
+| Erträge | 389.008 € | 78.526 € | 100.037 € | 75.000 € | 85.000 € | 85.000 € | 85.000 € | 85.000 € |
+| Aufwendungen | 420.091 € | 753.946 € | 908.926 € | 1.315.000 € | 1.565.000 € | 1.565.000 € | 1.565.000 € | 1.565.000 € |
+| Fallbestand ø | 7,83 | 13,00 | 15,00 | 15,00 | 19,00 | 19,00 | 19,00 | 19,00 |
+| Pflegekinder |  |  |  |  |  |  |  |  |
+| Erträge | 83.087 € | 101.844 € | 39.623 € | 85.100 € | 85.100 € | 80.100 € | 80.100 € | 80.100 € |
+| Aufwendungen | 171.999 € | 162.603 € | 166.959 € | 175.000 € | 195.000 € | 205.000 € | 215.000 € | 225.000 € |
+| Fallbestand ø | 11,33 | 11,00 | 10,00 | 9,00 | 9,00 | 9,00 | 9,00 | 9,00 |
+| Eingliederungshilfen (36343) |  |  |  |  |  |  |  |  |
+| Erträge | 129.295 € | 244.521 € | 126.809 € | 141.000 € | 141.000 € | 141.000 € | 141.000 € | 141.000 € |
+| Aufwendungen | 4.763.907 € | 5.598.648 € | 5.837.304 € | 6.805.000 € | 7.775.000 € | 7.775.000 € | 7.775.000 € | 7.775.000 € |
+| Fallbestand ø | 154,76 | 157,00 | 166,00 | 163,00 | 184,00 | 181,00 | 175,00 | 175,00 |
+| ambulante Hilfen |  |  |  |  |  |  |  |  |
+| Erträge | 36.527 € | 14.469 € | 0 € | 11.000 € | 11.000 € | 11.000 € | 11.000 € | 11.000 € |
+| Aufwendungen | 1.604.023 € | 2.163.665 € | 2.740.979 € | 3.530.000 € | 4.200.000 € | 4.200.000 € | 4.200.000 € | 4.200.000 € |
+| Fallbestand ø | 120,67 | 122,00 | 135,00 | 132,00 | 155,00 | 155,00 | 150,00 | 150,00 |
+| stationäre Hilfe |  |  |  |  |  |  |  |  |
+| Erträge | 92.768 € | 230.052 € | 126.809 € | 130.000 € | 130.000 € | 130.000 € | 130.000 € | 130.000 € |
+| Aufwendungen | 3.159.884 € | 3.434.984 € | 3.096.325 € | 3.275.000 € | 3.575.000 € | 3.575.000 € | 3.575.000 € | 3.575.000 € |
+| Fallbestand ø | 34,09 | 35,00 | 31,00 | 31,00 | 29,00 | 26,00 | 25,00 | 25,00 |
+| Inobhutnahmen (36342) |  |  |  |  |  |  |  |  |
+| Erträge | 12.005 € | 88.077 € | 49.111 € | 17.000 € | 26.000 € | 26.000 € | 26.000 € | 26.000 € |
+| Aufwendungen | 399.163 € | 543.082 € | 763.409 € | 800.000 € | 950.000 € | 950.000 € | 950.000 € | 950.000 € |
+| Fallbestand | 88,00 | 72,00 | 104,00 | 116,00 | 111,00 | 111,00 | 111,00 | 111,00 |
+| im Heim |  |  |  |  |  |  |  |  |
+| Erträge | 4.307 € | 77.572 € | 46.015 € | 11.000 € | 20.000 € | 20.000 € | 20.000 € | 20.000 € |
+| Aufwendungen | 365.841 € | 476.045 € | 726.605 € | 750.000 € | 900.000 € | 900.000 € | 900.000 € | 900.000 € |
+| Fallbestand | 72,00 | 49,00 | 89,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
+| in Pflegefamilien |  |  |  |  |  |  |  |  |
+| Erträge | 7.698 € | 10.506 € | 3.096 € | 6.000 € | 6.000 € | 6.000 € | 6.000 € | 6.000 € |
+| Aufwendungen | 33.322 € | 67.037 € | 36.804 € | 50.000 € | 50.000 € | 50.000 € | 50.000 € | 50.000 € |
+| Fallbestand | 16,00 kumuliert | 23,00 kumuliert | 15,00 kumuliert | 16,00 kumuliert | 11,00 kumuliert | 11,00 kumuliert | 11,00 kumuliert | 11,00 kumuliert |
 
 - **2027** – Budget 7 Jugend – Einleitung (Produktgruppen und Produkte) _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 621, Teilhaushalt)_
 
@@ -1113,7 +1456,7 @@ Texte je Jahr: 2020: 110 · 2021: 102 · 2022: 15 · 2023: 133 · 2024: 19 · 20
 
 ### Produkt 34111 Unterhaltsvorschussleistungen
 
-Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11 · 2026: 11 · 2027: 10
+Texte je Jahr: 2020: 11 · 2021: 12 · 2022: 5 · 2023: 12 · 2024: 4 · 2025: 16 · 2026: 16 · 2027: 14
 
 #### Beschreibung
 
@@ -1126,7 +1469,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > -Schaffung von Unterhaltstiteln für übergegangene Unterhaltsansprüche
   > -Abrechnung der Leistungen beim Land
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
 
   > - Beratung, Unterstützung und Bearbeitung von Anträgen nach dem Unterhaltsvorschussgesetz
   > - Stellen von Bußgeldanträgen und Strafanträgen bei böswilliger Hinterziehung der Unterhaltspflicht
@@ -1149,7 +1492,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Alleinerziehende Eltern, bei denen ein Kind im Alter von 0 bis 18 Jahren im Haushalt lebt und die keinen bzw.
   > keinen regelmäßigen oder ausreichenden Unterhalt vom anderen Elternteil erhalten
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
 
   > - Beratung, Unterstützung und Bearbeitung von Anträgen nach dem Unterhaltsvorschussgesetz
   > - Stellen von Bußgeldanträgen und Strafanträgen bei böswilliger Hinterziehung der Unterhaltspflicht
@@ -1158,7 +1501,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > - Schaffung von Unterhaltstiteln für übergegangene Unterhaltsansprüche
   > - Abrechnung der Leistungen beim Land
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
 
   > Alleinerziehende Eltern, bei denen ein Kind im Alter von 0 bis 18 Jahren im Haushalt lebt und die keinen bzw.
   > keinen regelmäßigen oder ausreichenden Unterhalt vom anderen Elternteil erhalten
@@ -1193,7 +1536,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Unterhaltsvorschussgesetz, Bürgerliches Gesetzbuch, Sozialgesetzbuch I, VIII, X und XII , Zivilprozessordnung,
   > Richtlinien zur Durchführung des Unterhaltsvorschussgesetzes
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
 
   > Unterhaltsvorschussgesetz, Bürgerliches Gesetzbuch, Sozialgesetzbuch I, VIII, X und XII , Zivilprozessordnung,
   > Richtlinien zur Durchführung des Unterhaltsvorschussgesetzes
@@ -1203,7 +1546,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Unterhaltsvorschussgesetz, Bürgerliches Gesetzbuch, Sozialgesetzbuch I, VIII, X und XII , Zivilprozessordnung,
   > Richtlinien zur Durchführung des Unterhaltsvorschussgesetzes
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
 
   > Unterhaltsvorschussgesetz, Bürgerliches Gesetzbuch, Sozialgesetzbuch I, VIII, X und XII , Zivilprozessordnung,
   > Richtlinien zur Durchführung des Unterhaltsvorschussgesetzes
@@ -1224,7 +1567,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1232,7 +1575,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1251,7 +1594,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Schnellstmögliche Sicherstellung des Unterhalts bei vorliegenden Voraussetzungen
   > Rückholung der UVG-Leistungen durch Geltendmachung und Durchsetzung der Unterhaltsansprüche bei den Unterhaltspflichtigen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
 
   > Schnellstmögliche Sicherstellung des Unterhalts bei vorliegenden Voraussetzungen
   > Rückholung der UVG-Leistungen durch Geltendmachung und Durchsetzung der Unterhaltsansprüche bei den Unterhaltspflichtigen
@@ -1261,7 +1604,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Schnellstmögliche Sicherstellung des Unterhalts bei vorliegenden Voraussetzungen
   > Rückholung der UVG-Leistungen durch Geltendmachung und Durchsetzung der Unterhaltsansprüche bei den Unterhaltspflichtigen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
 
   > Schnellstmögliche Sicherstellung des Unterhalts bei vorliegenden Voraussetzungen
   > Rückholung der UVG-Leistungen durch Geltendmachung und Durchsetzung der Unterhaltsansprüche bei den Unterhaltspflichtigen
@@ -1280,15 +1623,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 578, Produkt)_
-
-  > 2018
-  > Durchschnittl. € -192,52 -208,46 -217,39 -217,39 -217,39 -217,39
-  > Transferaufwendungen je
-  > Fall
-  > Rückholquote % 9,69 10,00 10,00 10,00 10,00 10,00
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -1300,7 +1635,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Transferaufwendungen € -6.608.805,50 -7.000.000,00 -8.100.000,00 -8.100.000,00 -8.100.000,00 -8.100.000,00
   > Zahlfälle Anzahl 32.287 32.500 34.500 34.500 34.500 34.500
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -1310,31 +1645,13 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Rückholquote
   > % 9,69 9,72 10,00 10,00 10,00 10,00
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 603, Produkt)_
-
-  > Grundzahlen                    Einheit                   Plan 2022     Plan 2023     Plan 2024      Plan 2025     Plan 2026
-  >                                             2021
-  > Auszahlung
-  >                                €         -7.321.707,41 -7.900.000,00 -8.050.000,00 -8.200.000,00 -8.400.000,00 -8.400.000,00
-  > Transferaufwendungen
-  > Einzahlungen § 5 UVG           €           124.648,44     130.000,00    130.000,00    130.000,00     130.000,00    130.000,00
-  > Einzahlungen § 7 UVG           €         2.585.903,63 1.200.000,00 3.000.000,00 3.000.000,00 3.000.000,00         3.000.000,00
-  > Zahlfälle                      Anzahl          32.127         34.000       34.600        34.600         34.600         34.600
-  >                                           Ergebnis                                                                  Plan
-  > Kennzahlen                     Einheit                   Plan 2022     Plan 2023     Plan 2024      Plan 2025
-  >                                             2021                                                                    2026
-  >                                €               -227,90       -232,35       -232,66        -236,99       -242,77        -242,77
-  > Durchschnittl.
-  > Transferaufwendungen je Fall
-  > Rückholquote                   %                11,75         12,00          12,00         12,00         12,00          12,00
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 578, Produkt)_
 
   > Amtsleiterin Frau Springer 16,363 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
 
   > Amtsleiterin Frau Springer 17,323 VbE
 
@@ -1342,11 +1659,11 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
 
   > 17,460 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
 
   > 17,610 VbE
 
@@ -1357,6 +1674,11 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 633, Produkt)_
 
   > 17,510 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 633, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 17,510 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 625, Produkt)_
 
@@ -1413,14 +1735,14 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Zahlfälle Anzahl 31.583 31.900 32.200 32.200 32.200 32.200
   > Ergebnis
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
 
   > - Unterhaltsleistungen werden bis zur Vollendung des 18. Lebensjahres gezahlt.
   > - Die Unterhaltsleistungen werden zu 40% vom Bund und je 30% vom Land erstattet und es sind zu 30% vom Landkreis
   >  selbst zu tragen.
   > - Eingezogene übergegangene Unterhaltsansprüche sind vermutlich zu 70% an das Land zurückzuführen.
 
-- **2022** – Produkt 34111 – Unterhaltsvorschussleistungen _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 60, Produkt)_
+- **2022** – Produkt 34111 – Unterhaltsvorschussleistungen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 60, Vorbericht)_
 
   >  Produkt 34111 – Unterhaltsvorschussleistungen
   > EUR
@@ -1458,7 +1780,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > ist die Entwicklung der UVG-Beträge ab Januar 2017 in den einzelnen Altersstufen
   > abgebildet.
 
-- **2022** – Produkt 34111 – Unterhaltsvorschussleistungen _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 61, Produkt)_
+- **2022** – Produkt 34111 – Unterhaltsvorschussleistungen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 61, Vorbericht)_
 
   > Quelle: bmfsfj.de
   > Das Diagramm macht deutlich, dass die Möglichkeiten des Rückgriffs sehr begrenzt sind.
@@ -1468,29 +1790,6 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
 
 - **2023** – Produkt 34111 – Unterhaltsvorschussleistungen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 58, Vorbericht)_
 
-  > Ergebnis Ergebnis Ergebnis Ergebnis Plan Plan
-  > Kennzahlen 2018 2019 2020 2021 2022 2023
-  > Erträge = Erträge = Erträge = Erträge =
-  > Anordnungssoll Anordnungssoll Anordnungssoll Anordnungssoll
-  > Zahlfälle 0 bis 5-jährige Kinder 7.099 6.775 6.317 6.237 7.000 7.500
-  > Zahlfälle 6 bis 11-jährige Kinder 14.386 13.655 12.791 12.408 13.500 14.300
-  > Zahlfälle 12 bis 18-jährige
-  > 10.098 11.857 12.723 13.482 13.500 12.800
-  > Kinder
-  > Zahlfälle insgesamt 31.583 32.287 31.831 32.127 34.000 34.600
-  > Monatsdurchschnitt 2.632 2.691 2.653 2.677 2.833 2.883
-  > durchschn. Kosten je Zahlfall/
-  > 2.310,25 2.456,27 2.600,26 2.735,69 3.000,00 3.000,00
-  > Jahr insgesamt
-  > Erträge aus Rückforderungen
-  > 72.634,60 127.379,00 113.967,81 124.648,44 130.000,00 130.000,00
-  > gem. § 5 UVG
-  > Erträge aus Rückforderungen
-  > 3.791.613,40 3.264.558,28 1.976.386,75 1.960.137,03 1.200.000,00 3.000.000,00
-  > gem. § 7 UVG
-  > Aufwendungen Unterhaltsvor-
-  > 6.080.389,25 6.608.805,50 6.899.820,07 7.321.707,41 7.900.000,00 8.050.000,00
-  > schuss insgesamt
   > Nach den Änderungen im Unterhaltsvorschussgesetz hat sich die Zahl der UVG-Berech-
   > tigten "eingependelt". Somit liegt die Zahl der Leistungsempfänger 2019 im Monat
   > durchschnittlich bei 2.691, 2020 bei 2.653, 2021 bei 2.677 und per 31.05.2022 bei 2.646.
@@ -1544,15 +1843,15 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > selbst zu tragen.
   > - Eingezogene übergegangene Unterhaltsansprüche sind vermutlich zu 70% an das Land zurückzuführen.
 
-- **2024** – Produkt 34111 – Unterhaltsvorschussleistungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 64, Produkt)_
+- **2024** – Produkt 34111 – Unterhaltsvorschussleistungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 64, Vorbericht)_
 
   > Die Zahl der Empfänger von Leistungen nach dem Unterhaltsvorschussgesetz ist in den letzten 2 Jahren um durchschnittlich 0,61 % gestiegen. Die Anzahl der Leistungsempfänger in der 1. Altersstufe waren seit 2017 rückläufig. Ab dem HHJ 2024 rechnet man mit 6.000 Zahlfällen. Die Zahlfälle in Stufe 3 sind in den letzten Jahren gestiegen. Dabei handelt es sich um die Stufe mit dem höchsten monatlichen Unterhaltsbetrag. Die Unterhaltsbeträge sind von 2022 zu 2023 um 7 v.H. gestiegen. Ausgehend von der Hochrechnung für 2023 wurde für die Haushaltsplanung 2024 eine 6 prozentige Steigerung der UVG-Beträge angenommen. Gründe für die Planansatzerhöhung bei den Unterhaltsvorschussleistungen sind die jährliche Anpassungen der UVG-Beträge und die mögliche Antragstellung von ukrainischen Flüchtlingen. Letztgenannte haben 15 Monate nach Einreise einen Anspruch auf Leistungen nach dem UVG. Bis zum Jahresende 2022 wurden für 106 ukrainische Flüchtlingskinder Leistungen nach dem UVG gezahlt, im Januar 2022 waren es zwei leistungsberechtigte Kinder. Bis Juni 2023 gab es 20 weitere Antragstellungen. Entsprechend der Planansatzerhöhung in den Aufwendungen wurde der Planansatz in den Erträgen angepasst, hier konkret die Kostenerstattungen vom Land. Die Höhe der Kostenerstattungen vom Land errechnen sich folgendermaßen: Aufwendungen für Leistungen nach § 7 UVG zuzügl. Erstattungen an andere Jugendämter abzügl. Rückzahlungen nach § 5 UVG (tatsächliche Einnahmen) abzügl. Erstattungen von anderen Jugendämtern
 
-- **2024** – Produkt 34111 – Unterhaltsvorschussleistungen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 65, Produkt)_
+- **2024** – Produkt 34111 – Unterhaltsvorschussleistungen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 65, Vorbericht)_
 
   > von diesem Ergebnis werden 70 v.H. an den Landkreis erstattet (40 v.H. Anteil Bund/30 v.H. Anteil Land)
 
-- **2025** – Produkt 34111 - Unterhaltsvorschussleistungen _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 13, Vorbericht)_
+- **2025** – Produkt 34111 - Unterhaltsvorschussleistungen _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 13, Vorbericht)_
 
   > Produkt 34111 - Unterhaltsvorschussleistungen
   > Plan 2025
@@ -1606,7 +1905,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > gestiegen ist als der Mindestunterhalt, sind die Unterhaltsvorschusszahlungen im Jahr 2025
   > etwas niedriger als im Jahr 2024.
 
-- **2025** – Produkt 34111 – Unterhaltsvorschussleistungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 66, Vorbericht)_
+- **2025** – Produkt 34111 – Unterhaltsvorschussleistungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 66, Vorbericht)_
 
   > Produkt 34111 – Unterhaltsvorschussleistungen
   > Plan
@@ -1785,7 +2084,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > von diesem Ergebnis werden 70 v. H. an den Landkreis erstattet
   > (40 v. H. Anteil Bund/30 v. H. Anteil Land)
 
-- **2025** – Produkt 34111 – Unterhaltsvorschussleistungen (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 67, Vorbericht)_
+- **2025** – Produkt 34111 – Unterhaltsvorschussleistungen (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 67, Vorbericht)_
 
   > Zudem wurden die Erträge für die Rückzahlungen von UVG-Leistungen nach § 7 UVG und die
   > Aufwendungen für die Erstattungen an das Land angepasst, mithin erhöht. Diese sind ebenso
@@ -1794,14 +2093,14 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   >
   > 
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
 
   > - Unterhaltsleistungen werden bis zur Vollendung des 18. Lebensjahres gezahlt.
   > - Die Unterhaltsleistungen werden zu 40% vom Bund und je 30% vom Land erstattet und es sind zu 30% vom Landkreis
   > selbst zu tragen.
   > - Eingezogene übergegangene Unterhaltsansprüche sind vermutlich zu 70% an das Land zurückzuführen.
 
-- **2026** – Produkt 34111 - Unterhaltsvorschussleistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 70, Produkt)_
+- **2026** – Produkt 34111 - Unterhaltsvorschussleistungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 70, Vorbericht)_
 
   >  Produkt 34111 - Unterhaltsvorschussleistungen
   > Die
@@ -1818,7 +2117,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > zurückzuführen.
   > Die Höhe der Kostenerstattungen vom Land errechnen sich folgendermaßen:
 
-- **2026** – Aufwendungen für Leistungen nach § 7 UhVorschG _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 70, Produkt)_
+- **2026** – Aufwendungen für Leistungen nach § 7 UhVorschG _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 70, Vorbericht)_
 
   > Aufwendungen für Leistungen nach § 7 UhVorschG
   > zuzgl. Erstattungen an andere Jugendämter
@@ -1831,7 +2130,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > (SFK 3) ergeben sich in den HHJ 2024/2025 bei den Rückforderungen aus Unterhaltszahlungen
   > Minderträge.
 
-- **2026** – Aufwendungen für Leistungen nach § 7 UhVorschG _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 71, Produkt)_
+- **2026** – Aufwendungen für Leistungen nach § 7 UhVorschG _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 71, Vorbericht)_
 
   > rechtlicher Hintergrund
   > Seit 01.07.2017 bestand die Vorschrift § 7a Unterhaltsvorschussgesetz (UhVorschG), wonach
@@ -1866,39 +2165,13 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Landkreis selbst zu tragen.
   > - Eingezogene übergegangene Unterhaltsansprüche sind vermutlich zu 70% an das Land zurückzuführen.
 
-- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 34111 - Unterhaltsvorschussleistungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 74, Vorbericht)_
-
-  > 34111
-  > Plan Plan Plan Plan Plan
-  > Kennzahlen 2023 2024 2025
-  > 2026 2027 2028 2029 2030
-  > Erträge = Erträge = Erträge =
-  > Anordnungssoll Anordnungssoll Anordnungssoll
-  > Zahlfälle 0 bis 5-jährige Kinder 5.049 4.885 4.490 4.700 4.400 4.500 4.500 4.500
-  > Zahlfälle 6 bis 11-jährige Kinder 11.348 11.399 10.978 11.600 11.000 11.000 11.300 11.300
-  > Zahlfälle 12 bis 18-jährige Kinder 13.452 13.439 12.912 14.000 13.600 14.000 14.200 14.200
-  > Zahlfälle insgesamt 29.849 29.723 28.380 30.300 29.000 29.500 30.000 30.000
-  > Monatsdurchschnitt 2.487 2.477 2.365 2.525 2.417 2.458 2.500 2.500
-  > durchschn. Kosten je Zahlfall/ Jahr
-  > 3.237,98 3.877,23 3.954,55 3.881,00 4.055,00 4.442,00 4.630,00 4.908,00
-  > insgesamt in EUR
-  > Erträge aus Rückforderungen gem. § 5
-  > 238.372,79 119.014,01 194.506,07 200.000,00 200.000,00 200.000,00 200.000,00 200.000,00
-  > UhVorschG in EUR
-  > Aufwendungen für Unterhaltsvorschuss-
-  > 8.054.208,87 9.603.580,89 9.352.500,49 9.800.000,00 9.800.000,00 10.920.000,00 11.575.000,00 12.270.000,00
-  > leistungen insgesamt in EUR
-  > Erträge aus Rückforderungen gem. § 7
-  > 3.330.079,40 1.443.499,07 919.313,59 2.500.000,00 2.300.000,00 2.800.000,00 2.800.000,00 2.800.000,00
-  > UhVorschG in EUR
-
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 34111 - Unterhaltsvorschussleistungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 75, Vorbericht)_
 
   > Entwicklung der Höhe des Unterhaltsvorschusses
   > ab Jan. 2023 ab Jan. 2024 ab Jan. 2025 ab Jan. 2026
-  > Kinder von 0 bis 5 Jahren 187 € 230 € 227 € 250 €
-  > Kinder von 6 bis 11 Jahren 252 € 301 € 299 € 308 €
-  > Kinder von 12 bis 17 Jahren 338 € 395 € 394 € 393 €
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 34111 - Unterhaltsvorschussleistungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 75, Vorbericht)_
+
   > 777 € 926 € 920 € 951 €
   > 7% 19% -1% 3%
   > Die Unterhaltsbeträge werden jährlich angepasst. Zum 01.01.2026 erfolgte gegenüber dem
@@ -1917,6 +2190,308 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Landkreis selbst zu tragen.
   > - Eingezogene übergegangene Unterhaltsansprüche sind vermutlich zu 70% an das Land zurückzuführen.
 
+#### Tabelle
+
+- **2020** – Produkt 34111 – Unterhaltsvorschussleistungen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 54, Vorbericht)_
+
+
+|  |  |  | Ist 2016 |  | Ist 2017 |  | Ist 2018 |  | Plan 2019 |  | Plan 2020 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | Zahlfälle 5-10 Jährige |  | 6.899 |  | 7.370 |  | 7.099 |  | 7.500 |  | 7.500 |
+|  | Zahlfälle 6-11 Jährige |  | 7.433 |  | 8.957 |  | 14.386 |  | 14.500 |  | 14.500 |
+|  | Zahlfälle 12-18 Jährige |  |  |  | 2.134 |  | 10.098 |  | 9.900 |  | 10.500 |
+| Gesamtzahlfälle | Gesamtzahlfälle | 14.332 | 14.332 | 18.461 | 18.461 | 31.583 | 31.583 | 31.900 | 31.900 | 32.200 | 32.200 |
+|  | Aufwendungen UVG |  | 2.313,2 |  | 3.777,0 |  | 6.080,4 |  | 6.650,0 |  | 7.000,0 |
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 578, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je | € | -192,52 | -208,46 | -217,39 | -217,39 | -217,39 | -217,39 |
+| Rückholquote | % | 9,69 | 10,00 | 10,00 | 10,00 | 10,00 | 10,00 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Auszahlung Transferaufwendungen | € | -6.608.805,50 | -7.000.000,00 | -8.100.000,00 | -8.100.000,00 | -8.100.000,00 | -8.100.000,00 |
+| Einzahlungen § 5 UVG | € | 75.162,85 | 70.000,00 | 75.000,00 | 75.000,00 | 75.000,00 | 75.000,00 |
+| Einzahlungen § 7 UVG | € | 635.019,69 | 3.660.000,00 | 3.500.000,00 | 3.500.000,00 | 3.500.000,00 | 3.500.000,00 |
+| Transferaufwendungen | € | -6.608.805,50 | -7.000.000,00 | -8.100.000,00 | -8.100.000,00 | -8.100.000,00 | -8.100.000,00 |
+| Zahlfälle | Anzahl | 32.287 | 32.500 | 34.500 | 34.500 | 34.500 | 34.500 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je Fall | € | -204,69 | -215,38 | -234,78 | -234,78 | -234,78 | -234,78 |
+| Rückholquote | % | 9,69 | 9,72 | 10,00 | 10,00 | 10,00 | 10,00 |
+
+- **2022** – Produkt 34111 – Unterhaltsvorschussleistungen (EUR) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 60, Vorbericht)_
+
+
+| 34111 | Ergebnis | Ergebnis | Ergebnis | Ergebnis | Plan | 31.05. | Plan |
+|---|---|---|---|---|---|---|---|
+| Kennzahlen | 2017 | 2018 | 2019 | 2020 | 2021 | 2021 | 2022 |
+|  | Erträge = | Erträge = | Erträge = | Erträge = |  |  |  |
+|  | Anordnungssoll | Anordnungssol | Anordnungssol | Anordnungssol |  |  |  |
+|  |  | l | l | l |  |  |  |
+| Zahlfälle 0 bis 5-jährige Kinder | 7.370 | 7.099 | 6.775 | 6.317 | 7.500 | 2.541 | 7.000 |
+| Zahlfälle 6 bis 11-jährige Kinder | 8.957 | 14.386 | 13.655 | 12.791 | 14.500 | 5.159 | 13.500 |
+| Zahlfälle 12 bis 18-jährige Kinder | 2.134 | 10.098 | 11.857 | 12.723 | 12.500 | 5.415 | 13.500 |
+| Zahlfälle insgesamt | 18.461 | 31.583 | 32.287 | 31.831 | 34.500 | 13.115 | 34.000 |
+| Monatsdurchschnitt | 1.538 | 2.632 | 2.691 | 2.653 | 2.875 | 2.623 | 2.833 |
+| durchschn. Kosten je Zahlfall/ | 2.443,66 | 2.310,25 | 2.456,27 | 2.600,26 | 2.817,39 | 2.777,16 | 2.788,24 |
+| Jahr insgesamt |  |  |  |  |  |  |  |
+| Erträge aus Rückforderungen | 51.015,50 | 72.634,6 | 127.379,00 | 113.967,81 | 75.000 | 79.569 | 130.000 |
+| gem. § 5 UVG |  |  |  |  |  |  |  |
+| Aufwendungen für | 3.759.367,89 | 6.080.389,25 | 6.608.805,50 | 6.899.820,07 | 8.100.000 | 3.035.201 | 7.900.000 |
+| Unterhaltsvorschussleistungen |  |  |  |  |  |  |  |
+| insgesamt |  |  |  |  |  |  |  |
+| Erträge aus Rückforderungen | 2.433.853,44 | 3.791.613,40 | 3.264.558,28 | 2.179.332,40 | 3.000.000 | 721.259, | 1.200.000 |
+| gem. § 7 UVG |  |  |  |  |  |  |  |
+
+- **2023** – Produkt 34111 – Unterhaltsvorschussleistungen –  Produkt 34111 – Unterhaltsvorschussleistungen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 58, Vorbericht)_
+
+
+| Kennzahlen | Ergebnis 2018 | Ergebnis 2019 | Ergebnis 2020 | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|
+|  | Erträge = Anordnungssoll | Erträge = Anordnungssoll | Erträge = Anordnungssoll | Erträge = Anordnungssoll |  |  |
+| Zahlfälle 0 bis 5-jährige Kinder | 7.099 | 6.775 | 6.317 | 6.237 | 7.000 | 7.500 |
+| Zahlfälle 6 bis 11-jährige Kinder | 14.386 | 13.655 | 12.791 | 12.408 | 13.500 | 14.300 |
+| Zahlfälle 12 bis 18-jährige Kinder | 10.098 | 11.857 | 12.723 | 13.482 | 13.500 | 12.800 |
+| Zahlfälle insgesamt | 31.583 | 32.287 | 31.831 | 32.127 | 34.000 | 34.600 |
+| Monatsdurchschnitt | 2.632 | 2.691 | 2.653 | 2.677 | 2.833 | 2.883 |
+| durchschn. Kosten je Zahlfall/ Jahr insgesamt | 2.310,25 | 2.456,27 | 2.600,26 | 2.735,69 | 3.000,00 | 3.000,00 |
+| Erträge aus Rückforderungen gem. § 5 UVG | 72.634,60 | 127.379,00 | 113.967,81 | 124.648,44 | 130.000,00 | 130.000,00 |
+| Erträge aus Rückforderungen gem. § 7 UVG | 3.791.613,40 | 3.264.558,28 | 1.976.386,75 | 1.960.137,03 | 1.200.000,00 | 3.000.000,00 |
+| Aufwendungen Unterhaltsvor- schuss insgesamt | 6.080.389,25 | 6.608.805,50 | 6.899.820,07 | 7.321.707,41 | 7.900.000,00 | 8.050.000,00 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 603, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Auszahlung Transferaufwendungen | € | -7.321.707,41 | -7.900.000,00 | -8.050.000,00 | -8.200.000,00 | -8.400.000,00 | -8.400.000,00 |
+| Einzahlungen § 5 UVG | € | 124.648,44 | 130.000,00 | 130.000,00 | 130.000,00 | 130.000,00 | 130.000,00 |
+| Einzahlungen § 7 UVG | € | 2.585.903,63 | 1.200.000,00 | 3.000.000,00 | 3.000.000,00 | 3.000.000,00 | 3.000.000,00 |
+| Zahlfälle | Anzahl | 32.127 | 34.000 | 34.600 | 34.600 | 34.600 | 34.600 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je Fall | € | -227,90 | -232,35 | -232,66 | -236,99 | -242,77 | -242,77 |
+| Rückholquote | % | 11,75 | 12,00 | 12,00 | 12,00 | 12,00 | 12,00 |
+
+- **2024** – Produkt 34111 – Unterhaltsvorschussleistungen (Tabelle) [Spalten am Seitenbild korrigiert] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 64, Vorbericht)_
+
+
+| Kennzahlen | 2021 (Erträge = Anordnungssoll) | 2022 (Erträge = Anordnungssoll) | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|---|---|---|
+| (Summe) | Erträge =<br>Anordnungssoll |  |  |  |  |  |  |
+| Zahlfälle 0 bis 5-jährige Kinder | 6.237 | 5.682 | 7.500 | 6.000 | 6.000 | 6.000 | 6.000 |
+| Zahlfälle 6 bis 11-jährige Kinder | 12.408 | 12.393 | 14.300 | 13.000 | 13.000 | 13.000 | 13.000 |
+| Zahlfälle 12 bis 18-jährige Kinder | 13.482 | 14.143 | 12.800 | 15.600 | 15.600 | 15.600 | 15.600 |
+| Zahlfälle insgesamt | 32.127 | 32.218 | 34.600 | 34.600 | 34.600 | 34.600 | 34.600 |
+| Monatsdurchschnitt | 2.677 | 2.685 | 2.883 | 2.883 | 2.883 | 2.883 | 2.883 |
+| (Summe) | durchschn. Kosten je Zahlfall/ Jahr insgesamt in<br>EUR | 2.735 | 2.815 | 3.000 | 3.000 | 3.000 | 3.000 | 3.000 |
+| (Summe) | Erträge aus Rückforderungen gem. § 5 UVG in<br>EUR | 124.648 | 122.184 | 130.000 | 200.000 | 200.000 | 200.000 | 200.000 |
+| (Summe) | Aufwendungen für Unterhaltsvorschussleistungen<br>insgesamt in EUR | 7.321.707 | 7.558.076 | 8.050.000 | 8.582.000 | 8.582.000 | 8.582.000 | 8.582.000 |
+| (Summe) | Erträge aus Rückforderungen gem. § 7 UVG in<br>EUR | 1.960.137 | 3.913.210 | 3.000.000 | 3.200.000 | 3.200.000 | 3.200.000 | 3.200.000 |
+
+- **2025** – Tabelle S. 13 Nr. 1 – Produkt 34111 - Unterhaltsvorschussleistungen – Produkt 34111 - Unterhaltsvorschussleistungen _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 13, Vorbericht)_
+
+
+|  | Plan 2025 | Nachtrag 2025 | Veränderung |
+|---|---|---|---|
+| Sonstige Transfererträge | 3.800.000 | 1.200.000 | -2.600.000 |
+| Transferaufwendungen | 10.300.000 | 9.500.000 | -800.000 |
+| Pauschale Wertberichtigung | 2.100.000 | 300.000 | -1.800.000 |
+| Zuschuss | -8.600.000 | -8.600.000 | 0 |
+
+- **2025** – Tabelle S. 66 Nr. 1 – Produkt 34111 – Unterhaltsvorschussleistungen –  Produkt 34111 – Unterhaltsvorschussleistungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 66, Vorbericht)_
+
+
+| Kennzahlen |  | 2022 | 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|---|
+|  |  | Erträge = Anordnungssoll | Erträge = Anordnungssoll |  |  |  |  |  |
+| Zahlfälle 0 bis 5-jährige Kinder |  | 6.237 | 5.682 | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 |
+|  | Zahlfälle 6 bis 11-jährige | 12.408 | 12.393 | 13.000 | 13.000 | 13.000 | 13.000 | 13.000 |
+|  | Kinder |  |  |  |  |  |  |  |
+|  | Zahlfälle 12 bis 18-jährige | 13.482 | 14.143 | 15.600 | 15.600 | 15.600 | 15.600 | 15.600 |
+|  | Kinder |  |  |  |  |  |  |  |
+| Zahlfälle insgesamt |  | 32.127 | 32.218 | 34.600 | 34.600 | 34.600 | 34.600 | 34.600 |
+|  | durchschn. Kosten je Zahlfall/ | 2.735 € | 2.815 € | 3.000 € | 3.000 € | 3.000 € | 3.000 € | 3.000 € |
+|  | Jahr insgesamt in € |  |  |  |  |  |  |  |
+|  | Erträge aus Rückforderungen | 122.183,80 € | 238.372,79 € | 200.000 € | 200.000 € | 200.000 € | 200.000 € | 200.000 € |
+|  | gem. § 5 UVG in € |  |  |  |  |  |  |  |
+|  | Aufwendungen für | 7.558.076,33 € | 8.054.208,87 € | 8.582.000 € | 10.300.000 € | 10.920.000 € | 11.575.000 € | 12.270.000 € |
+|  | Unterhaltsvorschussleistungen |  |  |  |  |  |  |  |
+|  | insgesamt in € |  |  |  |  |  |  |  |
+|  | Erträge aus Rückforderungen | 1.960.137 € | 3.330.079,40 € | 3.200.000 € | 3.600.000 € | 3.400.000 € | 3.500.000 € | 3.600.000 € |
+|  | gem. § 7 UVG in € |  |  |  |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Auszahlung Transferaufwendungen | € | -8.054.208,87 | -8.582.000,00 | -10.300.000,00 |  |  |  |
+| Einzahlungen § 5 UVG | € | 238.372,79 | 200.000,00 | 200.000,00 | 200.000,00 | 200.000,00 | 200.000,00 |
+| Einzahlungen § 7 UVG | € | 3.330.079,40 | 3.200.000,00 | 3.600.000,00 | 3.400.000,00 | 3.500.000,00 | 3.600.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 637, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je Fall | € | -269,63 | -285,14 | -305,64 | -324,04 | -342,96 | -363,56 |
+| Rückholquote | % | 12,20 | 12,50 | 12,50 | 12,50 | 12,50 | 12,50 |
+
+- **2026** – Tabelle (Bild) Kennzahlen Unterhaltsvorschuss 34111 [aus Bild abgeschrieben] _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 70, Vorbericht)_
+
+
+| Kennzahlen | 2022 Erträge = Anordnungssoll | 2023 Erträge = Anordnungssoll | 2024 Erträge = Anordnungssoll | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|
+| Zahlfälle 0 bis 5-jährige Kinder | 5.682 | 5.049 | 4.885 | 5.500 | 4.700 |
+| Zahlfälle 6 bis 11-jährige Kinder | 12.393 | 11.348 | 11.399 | 12.600 | 11.600 |
+| Zahlfälle 12 bis 18-jährige Kinder | 14.143 | 13.452 | 13.439 | 15.600 | 14.000 |
+| Zahlfälle insgesamt | 32.218 | 29.849 | 29.723 | 33.700 | 30.300 |
+| Monatsdurchschnitt | 2.685 | 2.487 | 2.477 | 2.808 | 2.525 |
+| durchschn. Kosten je Zahlfall/ Jahr insgesamt in EUR | 2.815,10 | 3.237,98 | 3.877,23 | 3.670,00 | 3.882,00 |
+| Erträge aus Rückforderungen gem. § 5 UhVorschG in EUR | 122.183,80 | 238.372,79 | 119.014,01 | 200.000,00 | 200.000,00 |
+| Aufwendungen für Unterhaltsvorschussleistungen insgesamt in EUR | 7.558.076,33 | 8.054.208,87 | 9.603.580,89 | 9.500.000,00 | 9.800.000,00 |
+| Erträge aus Rückforderungen gem. § 7 UhVorschG in EUR | 3.913.209,53 | 3.330.079,40 | 1.443.499,07 | 1.000.000,00 | 2.500.000,00 |
+
+- **2026** – Tabelle (Bild) Höhe Unterhaltsvorschuss [aus Bild abgeschrieben] _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 70, Vorbericht)_
+
+
+| Höhe Unterhaltsvorschuss | ab Jan. 2022 | ab Jan. 2023 | ab Jan. 2024 | ab Jan. 2025 | ab Jan. 2026 |
+|---|---|---|---|---|---|
+| Kinder von 0 bis 5 Jahren | 177 € | 187 € | 230 € | 227 € | 227 € |
+| Kinder von 6 bis 11 Jahren | 236 € | 252 € | 301 € | 299 € | 299 € |
+| Kinder von 12 bis 17 Jahren | 314 € | 338 € | 395 € | 394 € | 394 € |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 633, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Aufwendungen für Unter- haltsvorschussleistungen | € | -9.603.581 | -10.300.000 | -10.300.000 | -10.920.000 | -11.575.000 | -12.270.000 |
+| Erträge aus Rückforderungen gem. § 5 UhVorschG | € | 119.014 | 200.000 | 200.000 | 200.000 |  | 200.000 |
+| Erträge aus Rückforderungen gem. § 7 UhVorschG | € | 1.443.499 | 3.600.000 | 2.500.000 | 3.000.000 | 3.000.000 | 3.000.000 |
+| Zahlfälle | Anzahl | 29.723 | 33.700 | 33.700 | 33.750 | 33.750 | 33.750 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 633, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Kosten je Zahlfall/ Jahr insgesamt | € | -3.877 | -3.670 | -3.670 | -3.880 | -4.110 | -4.360 |
+| Rückholquote | % | 10,8 | 12,5 | 12,5 | 12,5 | 12,5 | 12,5 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 34111 - Unterhaltsvorschussleistungen >  Produkt 34111 - Unterhaltsvorschussleistungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 74, Vorbericht)_
+
+
+| 34111 |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| Kennzahlen | 2023 2024 2025<br>Erträge = Erträge = Erträge =<br>Anordnungssoll Anordnungssoll Anordnungssoll |  |  | Plan Plan Plan Plan Plan<br>2026 2027 2028 2029 2030 |  |  |  |  |
+| Zahlfälle 0 bis 5-jährige Kinder | 5.049 | 4.885 | 4.490 | 4.700 | 4.400 | 4.500 | 4.500 | 4.500 |
+| Zahlfälle 6 bis 11-jährige Kinder | 11.348 | 11.399 | 10.978 | 11.600 | 11.000 | 11.000 | 11.300 | 11.300 |
+| Zahlfälle 12 bis 18-jährige Kinder | 13.452 | 13.439 | 12.912 | 14.000 | 13.600 | 14.000 | 14.200 | 14.200 |
+| Zahlfälle insgesamt | 29.849 | 29.723 | 28.380 | 30.300 | 29.000 | 29.500 | 30.000 | 30.000 |
+| Monatsdurchschnitt | 2.487 | 2.477 | 2.365 | 2.525 | 2.417 | 2.458 | 2.500 | 2.500 |
+| durchschn. Kosten je Zahlfall/ Jahr<br>insgesamt in EUR | 3.237,98 | 3.877,23 | 3.954,55 | 3.881,00 | 4.055,00 | 4.442,00 | 4.630,00 | 4.908,00 |
+| Erträge aus Rückforderungen gem. § 5<br>UhVorschG in EUR | 238.372,79 | 119.014,01 | 194.506,07 | 200.000,00 | 200.000,00 | 200.000,00 | 200.000,00 | 200.000,00 |
+| Aufwendungen für Unterhaltsvorschuss-<br>leistungen insgesamt in EUR | 8.054.208,87 | 9.603.580,89 | 9.352.500,49 | 9.800.000,00 | 9.800.000,00 | 10.920.000,00 | 11.575.000,00 | 12.270.000,00 |
+| Erträge aus Rückforderungen gem. § 7<br>UhVorschG in EUR | 3.330.079,40 | 1.443.499,07 | 919.313,59 | 2.500.000,00 | 2.300.000,00 | 2.800.000,00 | 2.800.000,00 | 2.800.000,00 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 34111 - Unterhaltsvorschussleistungen > ab Jan. 2023 ab Jan. 2024 ab Jan. 2025 ab Jan. 2026 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 75, Vorbericht)_
+
+
+| Kinder von 0 bis 5 Jahren | 187 € | 230 € | 227 € | 250 € |
+|---|---|---|---|---|
+| Kinder von 6 bis 11 Jahren | 252 € | 301 € | 299 € | 308 € |
+| Kinder von 12 bis 17 Jahren | 338 € | 395 € | 394 € | 393 € |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 625, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Aufwendungen für Unter- haltsvorschussleistungen | € | -9.352.500 | -9.800.000 | -9.800.000 | -10.920.000 | -11.575.000 | -12.270.000 |
+| Erträge aus Rückforderungen gem. § 5 UhVorschG | € | 194.506 | 200.000 | 200.000 | 200.000 |  | 200.000 |
+| Erträge aus Rückforderungen gem. § 7 UhVorschG | € | 919.314 | 2.500.000 | 2.300.000 | 2.800.000 | 2.800.000 | 2.800.000 |
+| Zahlfälle | Anzahl | 28.380 | 30.300 | 29.000 | 29.500 | 30.000 | 30.000 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 625, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Kosten je Zahlfall/ Jahr insgesamt | € | -3.955 | -3.881 | -4.055 | -4.442 | -4.603 | -4.908 |
+| Rückholquote | % | 11,28 | 12,5 | 12,5 | 12,5 | 12,5 | 12,5 |
+
+#### Abbildung
+
+- **2021** – Möglichkeiten des Rückgriffs – fallweise Erfassung bei Ende der Leistungszahlung (Quelle: bmfsfj.de) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 61, Vorbericht)_
+
+> Kreisdiagramm (Anteile beschriftet):
+
+| Kategorie | Anteil |
+|---|---|
+| A – Elternteil muss nicht zahlen (z.B. zu wenig Einkommen) → kein Rückgriff möglich | 44 % |
+| B – Elternteil muss nur teilweise zahlen → Anteil, für den kein Rückgriff möglich ist | 10 % |
+| C – Elternteil muss zahlen, kann aber voraussichtlich nicht (z.B. Insolvenz, Tod) | 7 % |
+| D – Elternteil hat noch nichts gezahlt, aber vielleicht bekommen die Stellen noch etwas | 4 % |
+| E – Elternteil hat Vorschuss teilweise zurück gezahlt und zahlt weiter ab (z.B. Ratenzahlung) | 22 % |
+| F – Elternteil hat Vorschuss vollständig zurück gezahlt | 13 % |
+
+> Beschriftung: „Rückgriff möglich“ (D, E, F), „kein Rückgriff möglich“ (A, B, C).
+
+- **2022** – Liniendiagramm "Entwicklung der Höhe des Unterhaltsvorschusses" _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 61, Vorbericht)_
+
+> Liniendiagramm (Bild), monatlicher Unterhaltsvorschuss je Altersstufe (Datenbeschriftung):
+
+| ab | Jan. 2017 | Juli 2017 | Jan. 2018 | Jan. 2019 | Juli 2019 | Jan. 2020 | Jan. 2021 |
+|---|---|---|---|---|---|---|---|
+| Kinder von 0 bis 5 Jahren | 150 € | 150 € | 154 € | 160 € | 150 € | 165 € | 174 € |
+| Kinder von 6 bis 11 Jahren | 201 € | 201 € | 205 € | 212 € | 202 € | 220 € | 232 € |
+| Kinder von 12 bis 17 Jahren | 0 € | 268 € | 273 € | 282 € | 272 € | 293 € | 309 € |
+
+- **2022** – Kreisdiagramm "Möglichkeiten des Rückgriffs" (Quelle: bmfsfj.de) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 61, Vorbericht)_
+
+> Kreisdiagramm (Bild) "Möglichkeiten des Rückgriffs – fallweise Erfassung bei Ende der Leistungszahlung", Quelle: bmfsfj.de:
+
+| Fall | Anteil |
+|---|---|
+| A – Elternteil muss nicht zahlen (z.B. zu wenig Einkommen) → kein Rückgriff möglich | 44 % |
+| B – Elternteil muss nur teilweise zahlen → Anteil, für den kein Rückgriff möglich ist | 10 % |
+| C – Elternteil muss zahlen, kann aber voraussichtlich nicht (z.B. Insolvenz, Tod) | 7 % |
+| D – Elternteil hat noch nichts gezahlt, aber vielleicht bekommen die Stellen noch etwas | 4 % |
+| E – Elternteil hat Vorschuss teilweise zurück gezahlt und zahlt weiter ab (z.B. Ratenzahlung) | 22 % |
+| F – Elternteil hat Vorschuss vollständig zurück gezahlt | 13 % |
+
+> Beschriftung: A–D "kein Rückgriff möglich", E–F "Rückgriff möglich".
+
+- **2024** – Entwicklung der Höhe des Unterhaltsvorschusses (Liniendiagramm) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 64, Vorbericht)_
+
+  > Liniendiagramm mit Datenbeschriftung (EUR je Monat), Zeitpunkte ab Jan. 2019, ab Juli 2019, ab Jan. 2020, ab Jan. 2021, ab Jan. 2022, ab Jan. 2023: Kinder von 0 bis 5 Jahren 160 / 150 / 165 / 174 / 177 / 187; Kinder von 6 bis 11 Jahren 212 / 202 / 220 / 232 / 236 / 252; Kinder von 12 bis 17 Jahren 282 / 272 / 293 / 309 / 314 / 338. (Bildauflösung gering; Werte 2019–2022 bei Unschärfe gegen UVG-Mindestbeträge prüfen.)
+
+- **2025** – Entwicklung der Höhe des Unterhaltsvorschusses _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 66, Vorbericht)_
+
+> Liniendiagramm, monatlicher UVG-Betrag je Altersgruppe (Datenbeschriftungen teils überlagert, Werte für Jan. 2022/2023 unsicher):
+
+| Altersgruppe | ab Jan. 2021 | ab Jan. 2022 | ab Jan. 2023 | ab Jan. 2024 |
+|---|---|---|---|---|
+| Kinder von 0 bis 5 Jahren | 174 € | 177 € | 187 € | 230 € |
+| Kinder von 6 bis 11 Jahren | 232 € | 236 € | 252 € | 301 € |
+| Kinder von 12 bis 17 Jahren | 309 € | 314 € | 338 € | 395 € |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 578, Produkt)_
@@ -1924,7 +2499,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
   > Alleinerziehende Eltern, bei denen ein Kind im Alter von 0 bis 18 Jahren im Haushalt lebt und die keinen bzw.
   > keinen regelmäßigen oder ausreichenden Unterhalt vom anderen Elternteil erhalten
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 491, Produkt)_
 
   > Alleinerziehende Eltern, bei denen ein Kind im Alter von 0 bis 18 Jahren im Haushalt lebt und die keinen bzw.
   > keinen regelmäßigen oder ausreichenden Unterhalt vom anderen Elternteil erhalten
@@ -1940,7 +2515,7 @@ Texte je Jahr: 2020: 10 · 2021: 9 · 2022: 2 · 2023: 11 · 2024: 2 · 2025: 11
 
 ### Produkt 36111 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§
 
-Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 · 2026: 13 · 2027: 9
+Texte je Jahr: 2020: 10 · 2021: 10 · 2022: 4 · 2023: 16 · 2024: 6 · 2025: 20 · 2026: 19 · 2027: 13
 
 #### Beschreibung
 
@@ -1955,7 +2530,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > -Prüfung und Bescheidung von Investitionsmaßnahmen i.R.v. Landesmitteln
   > -Übernahme von Teilnahmebeiträgen oder Gebühren (ganz oder teilweise nach § 90 SGB VIII)
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
 
   > - Förderung und Betreuung von Kindern in Kindertageseinrichtungen (Krippe, Kindergarten, Hort)
   > - Fachberatung und Betriebs- und Pflegeerlaubniserteilung
@@ -1988,7 +2563,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > in Kindertageseinrichtungen erfolgt
   > Tageseinrichtungen in kommunaler und freier Trägerschaft und Tagespflege
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
 
   > - Förderung und Betreuung von Kindern in Kindertageseinrichtungen (Krippe, Kindergarten, Hort)
   > - Fachberatung und Betriebs- und Pflegeerlaubniserteilung
@@ -1999,7 +2574,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > - Prüfung und Bescheidung von Investitionsmaßnahmen i.R.v. Landesmitteln
   > - Übernahme von Teilnahmebeiträgen oder Gebühren (ganz oder teilweise nach § 90 SGB VIII)
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
 
   > Kinder von 0 bis zum Eintritt in den 7. Schuljahrgang, spätestens bis zum vollendeten 14. Lebensjahr, sofern eine Betreuung
   > in Kindertageseinrichtungen erfolgt
@@ -2041,7 +2616,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Kinderförderungsgesetz des Landes Sachsen-Anhalt
   > § 90 SGB VIII i.V.m. §§ 82-85, 87, 88 SGB XII und KiFöG
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
 
   > SGB VIII §§ 22, 23 und 90; SGB XII §§82 - 85, 87 und 88
   > Kinderförderungsgesetz des Landes Sachsen-Anhalt
@@ -2053,7 +2628,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Kinderförderungsgesetz des Landes Sachsen-Anhalt
   > § 90 SGB VIII i.V.m. §§ 82-85, 87, 88 SGB XII und KiFöG
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
 
   > SGB VIII §§ 22, 23 und 90; SGB XII §§82 - 85, 87 und 88 Kinderförderungsgesetz des Landes Sachsen-Anhalt
   > § 90 SGB VIII i.V.m. §§ 82-85, 87, 88 SGB XII und KiFöG
@@ -2074,7 +2649,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2082,7 +2657,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -2131,7 +2706,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Produkt
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
 
   > - Erteilung von Erlaubnissen für den Betrieb einer Tageseinrichtung oder einer Tagespflegestelle
   > - Erarbeiten und Erstellen von Vereinbarungen über den Betrieb der Tageseinrichtungen und Tagespflege
@@ -2171,7 +2746,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   >
   > 1.600
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
 
   > - Erteilung von Erlaubnissen für den Betrieb einer Tageseinrichtung oder einer Tagespflegestelle
   > - Erarbeiten und Erstellen von Vereinbarungen über den Betrieb der Tageseinrichtungen und Tagespflege
@@ -2228,13 +2803,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2018 Plan 2019 Plan 2020 Plan 2021 Plan 2022 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 581, Produkt)_
-
-  > 2017
-  > Erstattung Elternbeitrag je € -1.121,99 -1.273,89 -1.291,67 -1.291,67 -1.291,67 -1.291,67
-  > Kind
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -2247,7 +2816,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Transferaufwendungen im
   > Produkt € -43.483.565,35 -49.355.800,00 -52.585.000,00 -56.067.000,00 -59.793.000,00 -63.778.700,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -2255,36 +2824,13 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Kind
   > € -1.104,00 -1.291,67 -1.412,00 -1.412,00 -1.412,00 -1.412,00
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 606, Produkt)_
-
-  > Grundzahlen                     Einheit
-  >                                               2021
-  >                                                             Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  > Kinder, für die Erstattung
-  >                                Anzahl              1.302          1.600          1.700          1.700          1.700         1.700
-  > Elternbeitrag erfolgt
-  > Summe Erstattung
-  >                                €           -1.150.162,48 -1.813.000,00 -1.664.000,00     -1.664.000,00 -1.764.000,00 -1.764.000,00
-  > Elternbeitrag
-  > Gesamtaufwendungen im
-  >                                €          -58.989.515,12 -62.335.500,00 -63.250.800,00 -61.649500,00 -65.048.500,00 -68.565.500,00
-  > Produkt ohne Personalk.
-  > Transferaufwendungen im
-  >                                €          -50.442.551,99 -55.552.500,00 -55.245.400,00 -54.817.300,00 -58.116.300,00 -61.633.300,00
-  > Produkt
-  >                                              Ergebnis
-  > Kennzahlen                      Einheit                     Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                                2021
-  > Erstattung Elternbeitrag je     €               -1.140,68     -1.125,00       -971,00        -971,00       -1.030,00      -1.030,00
-  > Kind
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 581, Produkt)_
 
   > Amtsleiterin Frau Springer 15,733 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
 
   > Amtsleiterin Frau Springer 15,733 VbE
 
@@ -2292,11 +2838,11 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
 
   > 15,540 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
 
   > 14,670 VbE
 
@@ -2307,6 +2853,11 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 636, Produkt)_
 
   > 14,270 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 636, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 14,270 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 628, Produkt)_
 
@@ -2359,7 +2910,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Für das Jahr 2020 wird mit einer durchschnittlichen Belegungszahl der Kinder in Tages-
   > betreuung von 12.880 gerechnet.
 
-- **2022** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 61, Produkt)_
+- **2022** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 61, Vorbericht)_
 
   >  Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und
   > Tagespflege
@@ -2371,7 +2922,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Änderung des Kinderförderungsgesetztes vom 13. Dezember 2018 (GVBl. LSA Nr.
   > 27/2018, S. 420 ff.).
 
-- **2022** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 62, Produkt)_
+- **2022** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 62, Vorbericht)_
 
   > Auf der Grundlage des § 12 KiFöG gewährt das Land den örtlichen Trägern der
   > öffentlichen Jugendhilfe eine Zuweisung für die Förderung und Betreuung der Kinder in
@@ -2449,32 +3000,11 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > erhöhte sich die Landkreiszuweisung um durchschnittliche 3,51 %. Mit vorläufigem
   > Bescheid vom 21.12.2022 vom Landesverwaltungsamt ist der Landkreis zu einer Zahlung
   > von 12.695,4 TEUR verpflichtet
-  > Ergebnis Ergebnis Ergebnis Ergebnis Plan Plan Plan
-  > 2018 2019 2020 2021 2022 2023 2024
-  > Landkreiszuweisung §
-  > 10.258.591 11.095.571 11.670.793 12.000.979 12.558.000 12.695.400 12.888.000
-  > 12 KiFöG
-  > Landeszuweisung § 12
-  > 28.397.799 32.320.257 35.144.012 35.434.355 37.915.000 37.698.000 40.336.000
-  > KiFöG
   > Die Zahl der Berechtigten, für welche die Übernahme der Elternbeiträge gem. § 90 SGB
   > VIII gewährt wird und die damit verbundenen Aufwendungen sind weiterhin rückläufig.
   > Der Planansatz wurde daher trotz neuer Festsetzungen von Elternbeiträgen – Erhöhungen
   > - und verstärkter Antragstellung von ukrainischen Flüchtlingsfamilien verringert. Die
   > erhöhten Elternbeiträge und die verstärkte Antragstellung wurden dabei berücksichtigt.
-  > Ergebnis Ergebnis Ergebnis Plan Plan Plan
-  > EUR
-  > 2019 2020 2021 2022 2023 2024
-  > Belegungszahl der Kinder in
-  > Tagesbetreuung im 12.793 12.845 14.190 14.420 14.520 14.580
-  > Jahresdurchschnitt
-  > Anzahl der Kinder im
-  > Jahresdurchschnitt für die eine 1.784 1.392 1.700 1.600 1.700 1.700
-  > Erstattung von Elternbeiträgen erfolgt
-  > Erstattungen von Elternbeiträgen je
-  > 1.131 915 1.176 1.125 971 971
-  > Kind im Jahresdurchschnitt
-  > Aufwendungen 2.017.824 1.273.480 1.141.979 1.800.000 1.650.000 1.650.000
 
 - **2023** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 61, Vorbericht)_
 
@@ -2494,26 +3024,16 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > entsprechend der Entwicklung der Kinderzahlen erhöht.
   > Kennzahlen 2019 2020 2021 Plan Plan Plan Plan Plan
   > 2022 2023 2024 2025 2026
-  > 448203 - Gastkinder § 12c KiFöG
-  > Anzahl der Kinder aus anderen LK und der
-  > Stadt Halle, die eine Kita in unserem 183 191 185 190 190 190 190 190
-  > Landkreis besuchen
-  > Erträge 155.496 € 0 € 300.089 € 130.000 € 130.000 € 130.000 € 130.000 € 130.000 €
-  > 545205 - Gastkinder § 12c KiFöG
-  > Anzahl der Kinder aus dem SK, die eine
-  > Kita in anderem LK und der Stadt Halle 347 475 507 510 520 520 520 520
-  > besuchen
-  > Aufwendungen 228.347 € 299.999 € 389.547 € 250.000 € 300.000 € 350.000 € 350.000 € 350.000 €
 
-- **2024** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tages- pflege _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 65, Produkt)_
+- **2024** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tages- pflege _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 65, Vorbericht)_
 
   > In diesem Produkt erhöht sich der Zuschuss zum Vorjahr um 656,7 TEUR. Die Finanzierung von Kindertageseinrichtungen basiert auf dem Gesetz zur Förderung und Betreuung von Kindern in Tagesstätten und in der Tagespflege des Landes Sachsen-Anhalt. Auf der Grundlage des § 12 KiFöG gewährt das Land den örtlichen Trägern der öffentlichen Jugendhilfe eine Zuweisung für die Förderung und Betreuung der Kinder in Tageseinrichtungen sowie in Tagespflegestellen. Die Grundlage der Berechnung der Landeszuweisung sind die gemäß § 12 Abs. 2 KiFöG festgesetzten monatlichen Zuweisungen für jedes betreute Kind sowie die Zahl der im Zuständigkeitsbereich des örtlichen Trägers betreuten Kinder, die sich aus den Statistiken zur Kindertagesbetreuung nach § 98, Abs. 1, Nrn. 1 bis 3 des SGB VIII zum 01. März des Vorjahres ergibt. Die Höhe der jährlichen Zuweisung wird jeweils zum Jahresbeginn per Bescheid festgesetzt. Die Höhe der Beträge für die Landkreiszuweisung für die einzelnen Stufen (Krippe, Kindergarten, Hort) wird im selben Bescheid jährlich neu vom Land festgelegt. In den untenstehenden Tabellen sind die prozentualen Entwicklungen der Land- und Landkreiszuweisungen und die Entwicklung der Pauschalen der öffentlichen Träger der Jugendhilfe nach § 12a KiFöG (Landkreispauschalen) aufgezeigt: In der folgenden Aufstellung ist die Entwicklung der Pauschalen der öffentlichen Träger der Jugendhilfe nach § 12a KiFöG (Landkreispauschalen) ab 2020 aufgezeigt:
 
-- **2024** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tages- pflege _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 66, Produkt)_
+- **2024** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tages- pflege _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 66, Vorbericht)_
 
   > Die Zahl der Berechtigten, für welche die Übernahme der Elternbeiträge gem. § 90 SGB VIII gewährt wird, ändert sich nur unwesentlich. Jedoch bildet sich in den Aufwendungen ein Kostenanstieg ab. Aufgrund von Tarifanpassungen bei den Personalkosten und den steigenden laufenden Kosten für die Unterhaltung der Einrichtungen verhandeln die freien Träger regelmäßig neue Entgelte. Dies führt zu einer Erhöhung von Elternbeiträgen. Zudem passen derzeit einige Kommunen ihre Elternbeiträge grundsätzlich an die zum Teil erheblich gestiegenen Platzkosten auch in den kommunalen Einrichtungen an. Dies war lange Zeit nicht erfolgt, so dass in Teilen eine Verdopplung der Elternbeitragshöhen in Rede stehen. Der Planansatz wurde entsprechend der neuen Festsetzungen von Elternbeiträgen - Erhöhungen - erhöht. Werden Kinder im Zuständigkeitsbereich eines örtlichen Trägers der öffentlichen Jugendhilfe betreut (aufnehmender Träger), die ihren gewöhnlichen Aufenthalt im Zuständigkeitsbereich eines anderen örtlichen Trägers im Land Sachsen-Anhalt haben (abgebender Träger), erstattet dieser dem aufnehmenden örtlichen Träger die Zuweisung und umgekehrt. Für die Erträge von anderen Landkreisen wurde der Planansatz für 2024 ff. entsprechend der Entwicklung der Kinderzahlen und der Jahresrechnungen erhöht.
 
-- **2025** – Produkt 36111 - Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 14, Vorbericht)_
+- **2025** – Produkt 36111 - Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 14, Vorbericht)_
 
   > Produkt 36111 - Förderung von Kindern in Tageseinrichtungen/Tagespflege §§
   > 22,23 SGB VIII
@@ -2563,7 +3083,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Kinder in den einzelnen Altersstufen.
   > Gemäß der Festsetzung der Zuweisungen erfolgt im Nachtragshaushaltsplan die Anpassung der Planansätze.
 
-- **2025** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 67, Vorbericht)_
+- **2025** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 67, Vorbericht)_
 
   > Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege
   >
@@ -2591,7 +3111,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > In den untenstehenden Tabellen sind die prozentualen Entwicklungen der Land- und Landkreiszuweisungen und die Entwicklung der Pauschalen der öffentlichen Träger der Jugendhilfe nach
   > § 12a KiFöG (Landkreispauschalen) aufgezeigt:
 
-- **2025** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 68, Vorbericht)_
+- **2025** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 68, Vorbericht)_
 
   > per 31.12.
   > 2021
@@ -2834,7 +3354,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   >
   > Liegt die Zuständigkeit bei einem anderen örtlichen Träger im Land Sachsen-Anhalt (abgebender Träger), erstattet dieser dem aufnehmenden örtlichen Träger die Zuweisung und umgekehrt.
 
-- **2025** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 69, Vorbericht)_
+- **2025** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 69, Vorbericht)_
 
   > Kennzahlen
   >
@@ -2932,7 +3452,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   >
   > 
 
-- **2025** – 36111 – 51.0029 Fachberatung Kita _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 74, Vorbericht)_
+- **2025** – 36111 – 51.0029 Fachberatung Kita _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 74, Vorbericht)_
 
   > 36111 – 51.0029 Fachberatung Kita
   > Personalaufwendungen: 107,9 TEUR; Sachkosten: 1,0 TEUR (100 v. H. Förderung
@@ -2956,7 +3476,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > und seelische Entwicklung der Kinder anzuregen, ihre Gemeinschaftsfähigkeit zu
   > fördern und Benachteiligungen auszugleichen. Tageseinrichtungen und Tagespflegestellen haben die Inklusion von Kindern zu fördern und zur Verbesserung
 
-- **2025** – 36111 – 51.0029 Fachberatung Kita (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 75, Vorbericht)_
+- **2025** – 36111 – 51.0029 Fachberatung Kita (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 75, Vorbericht)_
 
   > der Chancengleichheit aller Kinder unabhängig von ihrer sozialen und kulturellen
   > Herkunft beizutragen. Die Projekte werden aus Landkreismitteln bezuschusst, die
@@ -3026,7 +3546,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > kulturelle und sportliche Veranstaltungen für Kinder und Jugendliche im Rahmen der
   > Offenen Kinder- und Jugendarbeit - vorwiegend Zahlungen an Dozenten.
 
-- **2026** – Produkt 36111 Förderung von Kindern in Tageseinrichtungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 71, Produkt)_
+- **2026** – Produkt 36111 Förderung von Kindern in Tageseinrichtungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 71, Vorbericht)_
 
   >  Produkt 36111 Förderung von Kindern in Tageseinrichtungen
   > Auf der Grundlage des § 12 KiFöG gewährt das Land den örtlichen Trägern der öffentlichen
@@ -3048,12 +3568,12 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > kreiszuweisungen und die Entwicklung der Pauschalen der öffentlichen Träger der Jugendhilfe
   > nach § 12a KiFöG (Landkreispauschalen) aufgezeigt:
 
-- **2026** – Produkt 36111 Förderung von Kindern in Tageseinrichtungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Produkt)_
+- **2026** – Produkt 36111 Förderung von Kindern in Tageseinrichtungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Vorbericht)_
 
   > per 31.12. per 31.12. per 31.12. Plan Plan
   > 2022 2023 2024 2025 2026
 
-- **2026** – Landkreiszuweisung § 12a KiFöG _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Produkt)_
+- **2026** – Landkreiszuweisung § 12a KiFöG _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Vorbericht)_
 
   > Landkreiszuweisung § 12a KiFöG
   > 11.996.903,52 12.855.217,56 13.421.964,96 13.633.000,00 14.449.000,00
@@ -3061,7 +3581,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Steigerung zum Vorjahr in % -0,03 7,15 4,41 1,57 5,99
   > Mittelwert 2022 - 2025 3,28
 
-- **2026** – Landeszuweisung § 12 KiFöG _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Produkt)_
+- **2026** – Landeszuweisung § 12 KiFöG _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Vorbericht)_
 
   > Landeszuweisung § 12 KiFöG
   > 35.601.995,43 38.567.607,86 39.326.409,84 42.080.000,00 42.006.000,00
@@ -3083,12 +3603,12 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > Kennzahlen
   > 2022 2023 2024 2025 2026
 
-- **2026** – Anzahl der Kinder im Jahresdurchschnitt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Produkt)_
+- **2026** – Anzahl der Kinder im Jahresdurchschnitt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Vorbericht)_
 
   > Anzahl der Kinder im Jahresdurchschnitt
   > für die eine Erstattung von 1.269 1.280 1.312 1.330 1.350
 
-- **2026** – Elternbeiträgen erfolgt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Produkt)_
+- **2026** – Elternbeiträgen erfolgt _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Vorbericht)_
 
   > Elternbeiträgen erfolgt
   > Erstattungen von Elternbeiträgen je Kind
@@ -3127,11 +3647,9 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
 
   > Pauschalen der örtlichen Träger der öffentl. Jugendhilfe nach § 12a KiFöG
   > 2023 2024 2025 2026
-  > für Kinder unter 3 Jahren 145,94 € 152,58 € 156,99 € 163,40 €
-  > für Kinder von 3 Jahren bis zum Eintritt in
-  > 86,31 € 90,24 € 92,85 € 96,64 €
-  > die Schule
-  > für Schulkinder (Hort) 39,66 € 41,46 € 42,66 € 44,40 €
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36111 Förderung von Kindern in Tageseinrichtungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 76, Vorbericht)_
+
   > 271,91 € 284,28 € 292,50 € 304,44 €
   > 5% 5% 3% 4%
   > Für die Planung der Landeszuweisungen nach § 12 KiFöG wurde, ausgehend von den für das
@@ -3150,17 +3668,356 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > 20 v. H. in den jeweiligen Betreuungsstufen). Diese gestiegenen Kosten in der Kindertages-
   > betreuung geben die Kommunen an die Eltern in Form von Elternbeitragsanpassungen weiter.
   > Diese wiederum betreffen dann auch das Budget 07 im Rahmen der Elternbeitragsübernahme.
-  > 36111
-  > per 31.12. per 31.12. per 31.12. Plan Plan Plan Plan Plan
-  > Kennzahlen
-  > 2023 2024 2025 2026 2027 2028 2029 2030
-  > Anzahl der Kinder im Jahresdurchschnitt
-  > für die eine Erstattung von 1.280 1.310 1.371 1.350 1.350 1.350 1.350 1.350
-  > Elternbeiträgen erfolgt
-  > Erstattungen von Elternbeiträgen je Kind
-  > 1.133,60 1.278,05 1.339,40 1.530,37 1.715,56 1.715,56 1.715,56 1.715,56
-  > im Jahresdurchschnitt in EUR
-  > Aufwendungen in EUR 1.451.008,63 1.674.240,47 1.836.315,31 2.066.000,00 2.316.000,00 2.316.000,00 2.316.000,00 2.316.000,00
+
+#### Tabelle
+
+- **2020** – Landeszuweisung je nach Altersgruppe. _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 54, Vorbericht)_
+
+
+| -TEUR- | Ist 2016 | Ist 2017 | Ist 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|---|
+| Kreiszuweisung | 10.066,4 | 10.113,6 | 10.258,6 | 10.980,0 | 11.873,4 |
+| Landeszuweisung | 24.791,9 | 27.217,1 | 28.397,8 | 30.386,0 | 34.585,0 |
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 581, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2017 | Plan 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|---|---|---|
+| Erstattung Elternbeitrag je Kind | € | -1.121,99 | -1.273,89 | -1.291,67 | -1.291,67 | -1.291,67 | -1.291,67 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Kinder, für die Erstattung Elternbeitrag erfolgt | Anzahl | 1.784 | 2.400 | 1.700 | 1.700 | 1.700 | 1.700 |
+| Summe Erstattung Elternbeitrag | € | -2.017.824,00 | -2.800.000,00 | -2.400.000,00 | -2.400.000,00 | -2.400.000,00 | -2.400.000,00 |
+| Gesamtaufwendungen im Produkt ohne Personalk. | € | -49.916.886,67 | -48.085.200,00 | -57.768.600,00 | -61.302.100,00 | -65.128.100,00 | -69.113.800,00 |
+| Transferaufwendungen im Produkt | € | -43.483.565,35 | -49.355.800,00 | -52.585.000,00 | -56.067.000,00 | -59.793.000,00 | -63.778.700,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Erstattung Elternbeitrag je Kind | € | -1.104,00 | -1.291,67 | -1.412,00 | -1.412,00 | -1.412,00 | -1.412,00 |
+
+- **2022** – Tabelle S. 62 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 62, Vorbericht)_
+
+
+|  | Ergebnis | Ergebnis | Ergebnis | Ergebnis | Plan | 31.05. | Plan |
+|---|---|---|---|---|---|---|---|
+|  | 2017 | 2018 | 2019 | 2020 | 2021 | 2021 | 2022 |
+| EUR |  |  |  |  |  |  |  |
+| Landkreiszuweisung § 12 |  |  |  |  |  |  |  |
+|  | 10.113.673 | 10.258.591 | 11.095.571 | 11.670.793 | 11.746.200 | 12.000.979 | 12.558.000 |
+| KiFöG |  |  |  |  |  |  |  |
+| prozentuale Steigerung | 0,47 | 1,43 | 8,16 | 5,18 | 0,65 |  | 6,91 |
+|  |  |  |  | 2016 - |  |  |  |
+|  |  |  | Mittelwert |  | 3,18 |  |  |
+|  |  |  |  | 2021 |  |  |  |
+| Landeszuweisung § 12 KiFöG | 27.217.086 | 28.397.799 | 32.320.257 | 35.144.012 | 37.607.000 | 35.434.355 | 37.915.000 |
+| prozentuale Steigerung | 9,79 | 4,34 | 13,81 | 8,74 | 7,01 |  | 0,82 |
+|  |  |  |  | 2016 - |  |  |  |
+|  |  |  | Mittelwert |  | 8,74 |  |  |
+|  |  |  |  | 2021 |  |  |  |
+
+- **2022** – Tabelle S. 62 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 62, Vorbericht)_
+
+
+|  | Ergebnis | Ergebnis | Ergebnis | Ergebnis | Plan | 31.05. | Plan |
+|---|---|---|---|---|---|---|---|
+| EUR |  |  |  |  |  |  |  |
+|  | 2017 | 2018 | 2019 | 2020 | 2021 | 2021 | 2022 |
+| Belegungszahl der Kinder in Tagesbetreuung |  |  |  |  |  |  |  |
+|  | 12.521 | 12.587 | 12.793 | 12.845 | 14.190 | 12.956 | 14.420 |
+| im Jahresdurchschnitt |  |  |  |  |  |  |  |
+| Anzahl der Kinder im Jahresdurchschnitt für |  |  |  |  |  |  |  |
+| die eine Erstattung von Elternbeiträgen | 2.352 | 2.170 | 1.784 | 1.392 | 1.700 | 1.298 | 1.500 |
+| erfolgt |  |  |  |  |  |  |  |
+| Erstattungen von Elternbeiträgen je Kind im |  |  |  |  |  |  |  |
+|  | 1.134 | 1.126 | 1.131 | 915 | 1.176 |  | 1.200 |
+| Jahresdurchschnitt |  |  |  |  |  |  |  |
+| Aufwendungen | 2.666.944 | 2.442.583 | 2.017.824 | 1.273.480 | 2.000.000 | 223.099 | 1.800.000 |
+
+- **2023** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege – von 12.695,4 TEUR verpflichtet _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 60, Vorbericht)_
+
+
+|  | Ergebnis | Ergebnis | Ergebnis | Ergebnis | Plan | Plan | Plan |
+|---|---|---|---|---|---|---|---|
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+| Landkreiszuweisung § 12 KiFöG | 10.258.591 | 11.095.571 | 11.670.793 | 12.000.979 | 12.558.000 | 12.695.400 | 12.888.000 |
+| Landeszuweisung § 12 KiFöG | 28.397.799 | 32.320.257 | 35.144.012 | 35.434.355 | 37.915.000 | 37.698.000 | 40.336.000 |
+
+- **2023** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege – erhöhten Elternbeiträge und die verstärkte Antragstellung wurden dabei berücksichtigt. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 60, Vorbericht)_
+
+
+|  | Ergebnis | Ergebnis | Ergebnis | Plan | Plan |
+|---|---|---|---|---|---|
+|  |  |  |  |  | Plan |
+| EUR |  |  |  |  |  |
+|  | 2019 | 2020 | 2021 | 2022 | 2023 |
+|  |  |  |  |  | 2024 |
+| Belegungszahl der Kinder in Tagesbetreuung im Jahresdurchschnitt | 12.793 | 12.845 | 14.190 | 14.420 | 14.520 |
+|  |  |  |  |  | 14.580 |
+|  | 1.784 | 1.392 | 1.700 | 1.600 | 1.700 |
+| Anzahl der Kinder im |  |  |  |  |  |
+| Jahresdurchschnitt für die eine |  |  |  |  | 1.700 |
+| Erstattung von Elternbeiträgen erfolgt |  |  |  |  |  |
+|  | 1.131 | 915 | 1.176 | 1.125 | 971 |
+| Erstattungen von Elternbeiträgen je |  |  |  |  |  |
+|  |  |  |  |  | 971 |
+| Kind im Jahresdurchschnitt |  |  |  |  |  |
+|  | 2.017.824 | 1.273.480 | 1.141.979 | 1.800.000 | 1.650.000 |
+| Aufwendungen |  |  |  |  | 1.650.000 |
+
+- **2023** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege – 2022 2023 2024 2025 2026 _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 61, Vorbericht)_
+
+
+| 448203 - Gastkinder § 12c KiFöG |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| Anzahl der Kinder aus anderen LK und der Stadt Halle, die eine Kita in unserem Landkreis besuchen | 183 | 191 | 185 | 190 | 190 | 190 | 190 | 190 |
+| Erträge | 155.496 € | 0 € | 300.089 € | 130.000 € | 130.000 € | 130.000 € | 130.000 € | 130.000 € |
+| 545205 - Gastkinder § 12c KiFöG |  |  |  |  |  |  |  |  |
+| Anzahl der Kinder aus dem SK, die eine Kita in anderem LK und der Stadt Halle besuchen | 347 | 475 | 507 | 510 | 520 | 520 | 520 | 520 |
+| Aufwendungen | 228.347 € | 299.999 € | 389.547 € | 250.000 € | 300.000 € | 350.000 € | 350.000 € | 350.000 € |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 606, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Kinder, für die Erstattung Elternbeitrag erfolgt | Anzahl | 1.302 | 1.600 | 1.700 | 1.700 | 1.700 |  |
+| Summe Erstattung Elternbeitrag | € | -1.150.162,48 | -1.813.000,00 | -1.664.000,00 | -1.664.000,00 | -1.764.000,00 |  |
+| Gesamtaufwendungen im Produkt ohne Personalk. | € | -58.989.515,12 | -62.335.500,00 | -63.250.800,00 | -61.649500,00 | -65.048.500,00 |  |
+| Transferaufwendungen im Produkt | € | -50.442.551,99 | -55.552.500,00 | -55.245.400,00 | -54.817.300,00 | -58.116.300,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Erstattung Elternbeitrag je Kind | € | -1.140,68 | -1.125,00 | -971,00 | -971,00 | -1.030,00 | -1.030,00 |
+
+- **2024** – Landkreis- und Landeszuweisung § 12 KiFöG [Bild-Tabelle, abgeschrieben; bei 300 dpi gelesen, über Steigerungsraten gegengerechnet] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 65, Vorbericht)_
+
+
+|  | per 31.12. 2020 | per 31.12. 2021 | per 31.12. 2022 | per 15.04.2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|---|---|---|---|
+| Landkreiszuweisung § 12 KiFöG | 11.670.793 € | 12.000.979 € | 11.996.904 € | 12.855.400 € | 13.302.000 € | 14.346.000 € | 14.919.000 € | 15.514.000 € |
+| prozentuale Steigerung | 5,18 | 2,83 | -0,03 | 7,16 | 3,47 | 7,85 | 3,99 | 3,99 |
+|  |  | Mittelwert | 2019 - 2023 | 4,66 |  |  |  |  |
+| Landeszuweisung § 12 KiFöG | 35.144.012 € | 35.434.355 € | 35.601.995 € | 37.749.500 € | 40.393.000 € | 43.221.000 € | 46.247.000 € | 49.485.000 € |
+| prozentuale Steigerung | 8,74 | 0,83 | 0,47 | 6,03 | 7,00 | 7,00 | 7,00 | 7,00 |
+|  |  | Mittelwert | 2019 - 2023 | 5,98 |  |  |  |  |
+
+- **2024** – Beträge je Kind nach Altersgruppe 2020–2023 [Bild-Tabelle, abgeschrieben] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 65, Vorbericht)_
+
+
+|  | 2023 | 2022 | 2021 | 2020/2 | 2020 |
+|---|---|---|---|---|---|
+| für Kinder unter 3 Jahren | 144,13 € | 138,42 € | 137,28 € | 133,49 € | 129,17 € |
+| für Kinder von 3 Jahren bis zum Eintritt in die Schule | 85,23 € | 81,86 € | 81,19 € | 78,95 € | 76,40 € |
+| für Schulkinder (Hort) | 39,17 € | 37,62 € | 37,31 € | 36,28 € | 35,10 € |
+
+- **2024** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tages- pflege (Tabelle) [Spalten am Seitenbild korrigiert] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 66, Vorbericht)_
+
+
+| Kennzahlen | per 31.12.2020 | per 31.12.2021 | per 31.12.2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|---|---|---|---|
+| Anzahl der Kinder im Jahresdurchschnitt für die<br>eine Erstattung von Elternbeiträgen erfolgt | 1.392 | 1.302 | 1.269 | 1.275 | 1.300 | 1.300 | 1.300 | 1.300 |
+| Erstattungen von Elternbeiträgen je Kind im<br>Jahresdurchschnitt in EUR | 915 | 877 | 1.109 | 1.305 | 1.318 | 1.345 | 1.371 | 1.398 |
+| Aufwendungen in EUR | 1.273.480 | 1.141.979 | 1.406.720 | 1.664.000 | 1.714.000 | 1.748.000 | 1.782.000 | 1.818.000 |
+
+- **2024** – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tages- pflege (Tabelle) [Spalten am Seitenbild korrigiert] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 66, Vorbericht)_
+
+
+| Kennzahlen | per 31.12.2020 | per 31.12.2021 | per 31.12.2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|---|---|---|---|
+| 448203 - Gastkinder § 12c KiFöG |  |  |  |  |  |  |  |  |
+| Anzahl der Kinder aus anderen LK und der Stadt Halle, die eine<br>Kita in unserem Landkreis besuchen | 191 | 190 | 178 | 190 | 190 | 190 | 190 | 190 |
+| Erträge in EUR | 0 | 300.089 | 164.571 | 130.000 | 150.000 | 150.000 | 150.000 | 150.000 |
+| 545205 - Gastkinder § 12c KiFöG |  |  |  |  |  |  |  |  |
+| Anzahl der Kinder aus dem SK, die eine Kita in anderem LK und<br>der Stadt Halle besuchen | 475 | 509 | 479 | 520 | 520 | 520 | 520 | 520 |
+| Aufwendungen in EUR | 299.999 | 389.547 | 255.612 | 300.000 | 300.000 | 300.000 | 300.000 | 300.000 |
+
+- **2025** – Tabelle S. 14 Nr. 1 – Produkt 36111 - Förderung von Kindern in Tageseinrichtungen/Tagespflege §§ –  Landkreiszuweisung – Maßnahme 51.0071 _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 14, Vorbericht)_
+
+
+|  | Plan 2025 | Nachtrag 2025 | Veränderung |
+|---|---|---|---|
+| Zuweisungen an Gemeinden | 9.700.000 | 9.403.000 | -297.000 |
+| Zuweisungen an private Unternehmen | 3.186.000 | 3.100.000 | -86.000 |
+| Zuweisungen an übrige Bereiche | 1.217.000 | 1.130.000 | -87.000 |
+| Zuschussbedarf | -14.103.000 | -13.633.000 | 470.000 |
+
+- **2025** – Tabelle S. 68 Nr. 1 – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 68, Vorbericht)_
+
+
+| , |  | per 31.12. 2021 |  |  |  |  | per 30.10. 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | , |  |  |  |  |  |  |  |  |  |  |
+|  | Landkreiszuweisung | 12.000.978,72 |  | 11.996.903,52 |  | 12.855.217,56 | 13.421.964,96 | 14.103.000,00 | 14.808.000,00 | 15.549.000,00 | 16.327.000,00 |
+|  | § 12a KiFöG |  |  |  |  |  |  |  |  |  |  |
+|  | in EUR |  |  |  |  |  |  |  |  |  |  |
+|  | Steigerung zum | 2,83 |  | -0,03 |  | 7,15 | 4,41 | 5,07 | 5,00 | 5,00 | 5,00 |
+|  | Vorjahr in v.H. |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | Mittelwert |  | 2021 | 3,59 |  |  |  |  |  |
+|  |  |  |  |  | -2024 |  |  |  |  |  |  |
+|  | Landeszuweisung § | 35.434.354,56 |  | 35.601.995,43 |  | 38.567.607,86 | 39.326.409,84 | 42.080.000,00 | 45.025.000,00 | 48.176.000,00 | 51.550.000,00 |
+|  | 12 KiFöG |  |  |  |  |  |  |  |  |  |  |
+|  | in EUR |  |  |  |  |  |  |  |  |  |  |
+|  | Steigerung zum | 0,83 |  | 0,47 |  | 8,33 | 1,97 | 7,00 | 7,00 | 7,00 | 7,00 |
+|  | Vorjahr in v.H. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Mittelwert |  | 2021 |  | 2,90 |  |  |  |  |  |
+|  |  |  |  | -2024 |  |  |  |  |  |  |  |
+
+- **2025** – Tabelle S. 68 Nr. 7 – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege – 2021 2022 2023 2024 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 68, Vorbericht)_
+
+
+| für Kinder unter 3 Jahren | 137,28 € | 138,42 € | 145,94 € | 152,58 € |
+|---|---|---|---|---|
+| für Kinder von 3 Jahren bis zum Eintritt in die Schule | 81,19 € | 81,86 € | 86,31 € | 90,24 € |
+| für Schulkinder (Hort) | 37,31 € | 37,62 € | 39,66 € | 41,46 € |
+
+- **2025** – Tabelle S. 68 Nr. 8 – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 68, Vorbericht)_
+
+
+|  | 36111 |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Kennzahlen |  |  |  |  | Plan |  | Plan |  | Plan | Plan 2027 | Plan |
+|  |  |  |  |  | 2024 |  | 2025 |  | 2026 |  | 2028 |
+| Anzahl der Kinder im Jahresdurchschnitt für die eine Erstattung von Elternbeiträgen erfolgt |  | 1.269 | 1.278 | 1.300 |  | 1.300 |  | 1.300 |  | 1.300 |  |
+|  |  |  |  |  |  |  |  |  |  |  | 1.300 |
+|  | Erstattungen von | 1.108,53 | 1.135,38 | 1.318,46 |  | 1.333,85 |  | 1.395,39 |  | 1.441,54 |  |
+|  | Elternbeiträgen je Kind im |  |  |  |  |  |  |  |  |  | 1.472,31 |
+|  | Jahresdurchschnitt in EUR |  |  |  |  |  |  |  |  |  |  |
+| Aufwendungen in EUR |  | 1.406.720,27 | 1.451.008,63 | 1.714.000,00 |  | 1.734.000,00 |  | 1.814.000,00 |  | 1.874.000,00 |  |
+|  |  |  |  |  |  |  |  |  |  |  | 1.914.000,00 |
+
+- **2025** – Tabelle S. 69 Nr. 1 – Produkt 36111 – Förderung von Kindern in Tageseinrichtungen und Tagespflege – 2022 2023 2024 2025 2026 2027 2028 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 69, Vorbericht)_
+
+
+| 448203 - Gastkinder § 12c KiFöG |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Anzahl der Kinder aus anderen LK und der Stadt Halle, die eine Kita in unserem Landkreis besuchen | 178 | 178 | 190 | 190 | 190 | 190 | 190 |
+| Erträge in EUR | 164.570,88 | 148.203,59 | 150.000,00 | 150.000,00 | 150.000,00 | 150.000,00 | 150.000,00 |
+| 545205 - Gastkinder § 12c KiFöG |  |  |  |  |  |  |  |
+| Anzahl der Kinder aus dem SK, die eine Kita in anderem LK und der Stadt Halle besuchen | 479 | 423 | 520 | 520 | 520 | 520 | 520 |
+| Aufwendungen in EUR | 255.612,03 | 296.869,61 | 300.000,00 | 300.000,00 | 300.000,00 | 300.000,00 | 300.000,00 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Kinder, für die Erstattung Elternbeitrag erfolgt | Anzahl | 1.278 | 1.300 | 1.300 | 1.300 | 1.300 | 1.300 |
+| Summe Erstattung Elternbeitrag | € | -1.451.008,63 | -1.714.000,00 | -1.734.000,00 | -1.814.000,00 | -1.874.000,00 | -1.914.000,00 |
+| Gesamtaufwendungen im Produkt ohne Personalk. | € | -59.924.233,20 | -61.547.600,00 | -64.722.300,00 |  |  |  |
+| Transferaufwendungen im Produkt | € | -53.092.536,77 | -54.452.000,00 | -57.090.000,00 |  |  |  |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 640, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Erstattung Elternbeitrag je Kind | € | -1.142,52 | -1.318,46 | -1.333,85 | -1.395,38 | -1.441,54 | -1.472,31 |
+
+- **2026** – Tabelle zu: Produkt 36111 Förderung von Kindern in Tageseinrichtungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Vorbericht)_
+
+
+| per 31.12. per 31.12. per 31.12. Plan Plan |  |  |  |  |  |
+|---|---|---|---|---|---|
+|  | 2022 | 2023 | 2024 | 2025 | 2026 |
+| Landkreiszuweisung § 12a KiFöG |  |  |  |  |  |
+|  | 11.996.903,52 | 12.855.217,56 | 13.421.964,96 | 13.633.000,00 | 14.449.000,00 |
+| in EUR |  |  |  |  |  |
+| Steigerung zum Vorjahr in % | -0,03 | 7,15 | 4,41 | 1,57 | 5,99 |
+| Mittelwert 2022 - | 2025 | 3,28 |  |  |  |
+| Landeszuweisung § 12 KiFöG |  |  |  |  |  |
+|  | 35.601.995,43 | 38.567.607,86 | 39.326.409,84 | 42.080.000,00 | 42.006.000,00 |
+| in EUR |  |  |  |  |  |
+| Steigerung zum Vorjahr in % | 0,47 | 8,33 | 1,97 | 7,00 | -0,18 |
+| Mittelwert 2022 - | 2025 | 4,44 |  |  |  |
+
+- **2026** – Tabelle zu: Produkt 36111 Förderung von Kindern in Tageseinrichtungen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Vorbericht)_
+
+
+| 36111 |  |  |  |  |  |
+|---|---|---|---|---|---|
+| per 31.12. per 31.12. per 31.12. Plan Plan |  |  |  |  |  |
+| Kennzahlen |  |  |  |  |  |
+|  | 2022 | 2023 | 2024 | 2025 | 2026 |
+| Anzahl der Kinder im Jahresdurchschnitt |  |  |  |  |  |
+| für die eine Erstattung von | 1.269 | 1.280 | 1.312 | 1.330 | 1.350 |
+| Elternbeiträgen erfolgt |  |  |  |  |  |
+| Erstattungen von Elternbeiträgen je Kind |  |  |  |  |  |
+|  | 1.098,97 | 1.128,24 | 1.267,46 | 1.293,23 | 1.518,52 |
+| im Jahresdurchschnitt in EUR |  |  |  |  |  |
+| Aufwendungen in EUR | 1.394.596,51 | 1.444.144,63 | 1.662.905,97 | 1.720.000,00 | 2.050.000,00 |
+
+- **2026** – Tabelle (Bild) Pauschalen der örtlichen Träger der öffentl. Jugendhilfe nach § 12a KiFöG [aus Bild abgeschrieben] _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 72, Vorbericht)_
+
+
+| Pauschalen § 12a KiFöG | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|
+| für Kinder unter 3 Jahren | 138,42 € | 145,94 € | 152,58 € | 156,99 € |
+| für Kinder von 3 Jahren bis zum Eintritt in die Schule | 81,86 € | 86,31 € | 90,24 € | 92,85 € |
+| für Schulkinder (Hort) | 37,62 € | 39,66 € | 41,46 € | 42,66 € |
+| (Summe) | 257,90 € | 271,91 € | 284,28 € | 292,50 € |
+| (Steigerung) | 1% | 5% | 5% | 3% |
+
+- **2026** – Tabelle (Bild) Kennzahlen Gastkinder § 12c KiFöG [aus Bild abgeschrieben] _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 73, Vorbericht)_
+
+
+| Kennzahlen | per 31.12. 2022 | per 31.12. 2023 | per 31.12. 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|
+| 448203 - Gastkinder § 12c KiFöG: Anzahl der Kinder aus anderen LK und der Stadt Halle, die eine Kita in unserem Landkreis besuchen | 182 | 188 | 151 | 190 | 160 |
+| 448203 Erträge in EUR | 164.570,88 | 148.203,59 | 128.130,29 | 150.000,00 | 150.000,00 |
+| 545205 - Gastkinder § 12c KiFöG: Anzahl der Kinder aus dem SK, die eine Kita in anderem LK und der Stadt Halle besuchen | 477 | 479 | 504 | 520 | 520 |
+| 545205 Aufwendungen in EUR | 255.612,03 | 296.869,61 | 304.942,32 | 300.000,00 | 350.000,00 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 636, Produkt)_
+
+
+| Kennzahl | Einheit | Plan* 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen im Produkt (ohne Personalk.) | € | -60.974.566 | -64.722.300 | -68.212.700 | -71.649.700 | -72.901.700 | -76.826.700 |
+| davon durchlaufende Gelder | € | -45.568.315 | -48.562.200 | -51.324.500 | -53.894.500 | -54.198.500 | -57.029.500 |
+| Kinder, für die eine Erstattung von Elternbeiträgen erfolgt (Jahresdurchschnitt) | Anzahl | 1.312 | 1.330 | 1.350 | 1.350 | 1.350 | 1.400 |
+| Summe Erstattung Elternbeitrag | € | -1.662.906 | -1.734.000 | -2.050.000 | -2.050.000 | -2.080.000 | -2.200.000 |
+| Erstattung Elternbeitrag je Kind | € | -1.267 | -1.300 | -1.520 | -1.520 | -1.540 | -1.570 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36111 Förderung von Kindern in Tageseinrichtungen > 2023 2024 2025 2026 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 76, Vorbericht)_
+
+
+| für Kinder unter 3 Jahren | 145,94 € | 152,58 € | 156,99 € | 163,40 € |
+|---|---|---|---|---|
+| für Kinder von 3 Jahren bis zum Eintritt in<br>die Schule | 86,31 € | 90,24 € | 92,85 € | 96,64 € |
+| für Schulkinder (Hort) | 39,66 € | 41,46 € | 42,66 € | 44,40 € |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36111 Förderung von Kindern in Tageseinrichtungen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 76, Vorbericht)_
+
+
+| 36111 |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| Kennzahlen | per 31.12. per 31.12.<br>2023 2024 |  | per 31.12. Plan Plan Plan Plan Plan<br>2025 2026 2027 2028 2029 2030 |  |  |  |  |  |
+| Anzahl der Kinder im Jahresdurchschnitt<br>für die eine Erstattung von<br>Elternbeiträgen erfolgt | 1.280 | 1.310 | 1.371 | 1.350 | 1.350 | 1.350 | 1.350 | 1.350 |
+| Erstattungen von Elternbeiträgen je Kind<br>im Jahresdurchschnitt in EUR | 1.133,60 | 1.278,05 | 1.339,40 | 1.530,37 | 1.715,56 | 1.715,56 | 1.715,56 | 1.715,56 |
+| Aufwendungen in EUR | 1.451.008,63 | 1.674.240,47 | 1.836.315,31 | 2.066.000,00 | 2.316.000,00 | 2.316.000,00 | 2.316.000,00 | 2.316.000,00 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 628, Produkt)_
+
+
+| Grundzahlen | Einheit | Plan* 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen im Produkt (ohne Personalk.) | € | -64.875.329 | -68.211.700 | -66.497.800 | -67.206.700 | -67.763.700 | -69.589.700 |
+| davon durchlaufende Gelder | € | -49.086.858 | -51.324.500 | -49.674.500 | -49.891.500 | -49.937.500 | -51.234.500 |
+| Kinder, für die eine Erstattung von Elternbeiträgen erfolgt (Jahresdurchschnitt) | Anzahl | 1.371 | 1.350 | 1.350 | 1.350 | 1.400 | 1.400 |
+| Summe Erstattung Elternbeitrag | € | -1.836.315 | -2.066.000 | -2.316.000 | -2.316.000 | -2.316.000 | -2.316.000 |
+| Erstattung Elternbeitrag je Kind | € | -1.339 | -1.530 | -1.716 | -1.716 | -1.716 | -1.716 |
+
+#### Abbildung
+
+- **2023** – Entwicklung der Höhe des Unterhaltsvorschusses _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 59, Vorbericht)_
+
+  > Liniendiagramm mit Datenbeschriftung (EUR je Monat), Stichtage ab Juli 2017, ab Jan. 2018, ab Jan. 2019, ab Juli 2019, ab Jan. 2020, ab Jan. 2021, ab Jan. 2022. Kinder von 0 bis 5 Jahren: 150, 154, 160, 150, 165, 174, 177. Kinder von 6 bis 11 Jahren: 201, 205, 212, 202, 228, 232, 236. Kinder von 12 bis 17 Jahren: 268, 273, 282, 272, 293, 309, 314.
 
 #### Sonstiges
 
@@ -3170,7 +4027,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
   > in Kindertageseinrichtungen erfolgt
   > Tageseinrichtungen in kommunaler und freier Trägerschaft und Tagespflege
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 494, Produkt)_
 
   > Kinder von 0 bis zum Eintritt in den 7. Schuljahrgang, spätestens bis zum vollendeten 14. Lebensjahr, sofern eine Betreuung
   > in Kindertageseinrichtungen erfolgt
@@ -3188,7 +4045,7 @@ Texte je Jahr: 2020: 9 · 2021: 8 · 2022: 2 · 2023: 12 · 2024: 2 · 2025: 13 
 
 ### Produkt 36231 Internationale Jugendarbeit
 
-Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 9 · 2021: 10 · 2022: 0 · 2023: 10 · 2024: 3 · 2025: 11 · 2026: 12 · 2027: 11
 
 #### Beschreibung
 
@@ -3199,7 +4056,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
   > Fachkräften der Jugendarbeit und die Zusammenarbeit von Trägern der Jugendhilfe über Grenzen hinweg.
   > Angestrebt werden gegenseitige Begegnungen.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
 
   > Internationale Jugendarbeit ist Bestandteil der Jugendarbeit nach §11 SGB VIII. Inhalt ist die persönliche Begegnung
   > junger Menschen aus verschiedenen Ländern, gemeinsames Lernen und Arbeiten, der Erfahrungsaustausch von
@@ -3217,14 +4074,14 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 
   > Junge Menschen, die noch nicht 27 Jahre alt sind, sowie Jugendverbände und -gruppen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
 
   > Internationale Jugendarbeit ist Bestandteil der Jugendarbeit nach §11 SGB VIII. Inhalt ist die persönliche Begegnung
   > junger Menschen aus verschiedenen Ländern, gemeinsames Lernen und Arbeiten, der Erfahrungsaustausch von
   > Fachkräften der Jugendarbeit und die Zusammenarbeit von Trägern der Jugendhilfe über Grenzen hinweg.
   > Angestrebt werden gegenseitige Begegnungen.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
 
   > Junge Menschen, die noch nicht 27 Jahre alt sind, sowie Jugendverbände und -gruppen
 
@@ -3252,7 +4109,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 
   > SGB VIII, §§ 11 und 12
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
 
   > SGB VIII, §§ 11 und 12
 
@@ -3260,7 +4117,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 
   > SGB VIII, §§ 11 und 12
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
 
   > SGB VIII, §§ 11 und 12
 
@@ -3278,7 +4135,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -3286,7 +4143,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -3311,7 +4168,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
   > Transferaufwendungen € -22.321,91 -40.000,00 -40.000,00 -40.000,00 -40.000,00 -40.000,00
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
 
   > Sie soll jungen Menschen helfen, andere Kulturen und Gesellschaftsordnungen sowie internationale Zusammenhänge
   > kennen zu lernen und sich mit ihnen auseinander zu setzen.
@@ -3321,7 +4178,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
   > Sie soll jungen Menschen helfen, andere Kulturen und Gesellschaftsordnungen sowie internationale Zusammenhänge
   > kennen zu lernen und sich mit ihnen auseinander zu setzen.
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
 
   > Sie soll jungen Menschen helfen, andere Kulturen und Gesellschaftsordnungen sowie internationale Zusammenhänge
   > kennen zu lernen und sich mit ihnen auseinander zu setzen.
@@ -3338,21 +4195,14 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 585, Produkt)_
-
-  > 2018
-  > Durchschnittl. € -1.632,77 -2.00,00 -1.800,00 -1.800,00 -1.800,00 -1.800,00
-  > Transferaufwendungen je
-  > Projekt
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > geförderte Projekte Anzahl 23 25 23 25 25 25
   > Transferaufwendungen € -39.117,00 -40.000,00 -40.000,00 -40.000,00 -40.000,00 -40.000,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3361,27 +4211,13 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
   > Projekt
   > € -1.700,74 -1.600,00 -1.740,00 -1.600,00 -1.600,00 -1.600,00
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 610, Produkt)_
-
-  > Grundzahlen                 Einheit
-  >                                         2021
-  >                                                      Plan 2022      Plan 2023        Plan 2024        Plan 2025      Plan 2026
-  > geförderte Projekte        Anzahl                0            25                28               28             28            28
-  > Transferaufwendungen       €               -0,00       -30.000,00     -30.000,00        -30.000,00      -30.000,00     -30.000,00
-  >                                       Ergebnis
-  > Kennzahlen                  Einheit                  Plan 2022      Plan 2023        Plan 2024        Plan 2025      Plan 2026
-  >                                         2021
-  > Durchschnittl.              €              -0,00       -1.200,00       -1.071,00        -1.071,00        -1.071,00      -1.071,00
-  > Transferaufwendungen je
-  > Projekt
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 585, Produkt)_
 
   > Amtsleiterin Frau Springer 0,970 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
 
   > Amtsleiterin Frau Springer 0,970 VbE
 
@@ -3389,11 +4225,11 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 
   > 1,860 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
 
   > 1,930 VbE
 
@@ -3404,6 +4240,11 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 640, Produkt)_
 
   > 1,930 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 640, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 1,930 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 632, Produkt)_
 
@@ -3442,21 +4283,16 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
   > Aus der Aufstellung ist erkennbar, dass die Anträge auf Unterstützung zur internationalen
   > Jugendarbeit jährlich steigen. Auf Grund der Corona-Pandemie konnten 2020 und 2021
   > keine Projekte durchgeführt werden.
-  > Ergebnis Ergebnis Ergebnis Ergebnis Plan Plan
-  > EUR
-  > 2018 2019 2020 2021 2022 2023
-  > Anzahl geförderter Projekte 22 23 0 0 25 28
-  > Jährliche Ausgaben insgesamt 35.921 39.117 0 0 30.000 30.000
 
-- **2024** – Produkt 36231 – Internationale Jugendarbeit _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 66, Produkt)_
+- **2024** – Produkt 36231 – Internationale Jugendarbeit _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 66, Vorbericht)_
 
   > Die Internationale Jugendarbeit als gesetzlich vorgegebene Aufgabe ist eine Pflichtaufgabe im Rahmen der Jugendarbeit des § 11 SGB VIII. Junge Menschen sollen Erfahrungen mit anderen jungen Menschen auf internationaler Ebene machen und zu sozialem Engagement befähigt werden. Sie sollen Selbst- und Mitbestimmung und „andere Formen/Spielregeln" von Demokratie kennen lernen. Das Jugendamt trägt für die „Erfüllung dieser Aufgabe" die Gesamtverantwortung nach § 79 Achtes Buch Sozialgesetzbuch (SGB VIII) und damit neben der Planungsverantwortung auch die Finanzierungsverantwortung (§ 79 Abs. 2 SGB VIII).
 
-- **2024** – Produkt 36231 – Internationale Jugendarbeit _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 67, Produkt)_
+- **2024** – Produkt 36231 – Internationale Jugendarbeit _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 67, Vorbericht)_
 
   > Es ist erkennbar, dass die Anträge auf Unterstützung zur internationalen Jugendarbeit jährlich steigen. Nach Ende der Corona-Pandemie können seit 2022 wieder Projekte durchgeführt werden.
 
-- **2025** – Produkt 36231 – Internationale Jugendarbeit _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 69, Vorbericht)_
+- **2025** – Produkt 36231 – Internationale Jugendarbeit _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 69, Vorbericht)_
 
   > Produkt 36231 – Internationale Jugendarbeit
   >
@@ -3526,7 +4362,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
   >
   > 
 
-- **2026** – Produkt 36231 internationale Jugendarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 73, Produkt)_
+- **2026** – Produkt 36231 internationale Jugendarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 73, Vorbericht)_
 
   >  Produkt 36231 internationale Jugendarbeit
   > 36231
@@ -3545,12 +4381,6 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36231 internationale Jugendarbeit _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 77, Vorbericht)_
 
-  > 36231
-  > per 31.12. per 31.12. per 31.12. Plan Plan Plan Plan Plan
-  > Kennzahlen
-  > 2023 2024 2025 2026 2027 2028 2029 2030
-  > Anzahl geförderter Projekte 7 (13 geplant) 8 (11 geplant) 6 28 28 28 28 28
-  > Jährliche Ausgaben insgesamt in EUR 12.933,00 21.252,00 14.834,00 30.000,00 25.000,00 25.000,00 25.000,00 25.000,00
   > In § 11 Abs.3 Nr. 4 SGB VIII wird die internationale Jugendarbeit definiert. Sie dient dem
   > Kennenlernen fremder Länder, Völker und Kulturen, vermittelt persönliche Begegnungen
   > zwischen jungen Menschen verschiedener Herkunft und Nationalität und ermöglicht vielfältige
@@ -3559,13 +4389,149 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
   > den Völkern und trägt zur Überwindung von Vorurteilen bei. Maßnahmen der Internationalen
   > Jugendarbeit ermöglichen interkulturelles Lernen.
 
+#### Tabelle
+
+- **2020** – Produkt 36231 – Internationale Jugendarbeit _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 55, Vorbericht)_
+
+
+|  | Ist 2016 | Ist 2017 | Ist 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|---|
+| Anzahl Projekte | 12 | 12 | 22 | 20 | 25 |
+| Aufwendungen | 9,9 | 22,2 | 22,3 | 40,0 | 40,0 |
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 585, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je | € | -1.632,77 | -2.00,00 | -1.800,00 | -1.800,00 | -1.800,00 | -1.800,00 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte | Anzahl | 23 | 25 | 23 | 25 | 25 | 25 |
+| Transferaufwendungen | € | -39.117,00 | -40.000,00 | -40.000,00 | -40.000,00 | -40.000,00 | -40.000,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je Projekt | € | -1.700,74 | -1.600,00 | -1.740,00 | -1.600,00 | -1.600,00 | -1.600,00 |
+
+- **2023** – Produkt 36231 – Internationale Jugendarbeit – keine Projekte durchgeführt werden. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 61, Vorbericht)_
+
+
+| Ergebnis | Ergebnis | Ergebnis | Ergebnis | Plan | Plan |
+|---|---|---|---|---|---|
+| EUR |  |  |  |  |  |
+| 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| 22 | 23 | 0 | 0 | 25 | 28 |
+| Anzahl geförderter Projekte |  |  |  |  |  |
+| 35.921 | 39.117 | 0 | 0 | 30.000 | 30.000 |
+| Jährliche Ausgaben insgesamt |  |  |  |  |  |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 610, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte | Anzahl | 0 | 25 | 28 | 28 | 28 |  |
+| Transferaufwendungen | € | -0,00 | -30.000,00 | -30.000,00 | -30.000,00 | -30.000,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Durchschnittl. Transferaufwendungen je Projekt | € | -0,00 | -1.200,00 | -1.071,00 | -1.071,00 | -1.071,00 | -1.071,00 |
+
+- **2024** – 36231 Kennzahlen [Bild-Tabelle, abgeschrieben] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 67, Vorbericht)_
+
+
+| Kennzahlen | per 31.12. 2020 | per 31.12. 2021 | per 31.12. 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|---|---|---|---|
+| Anzahl geförderter Projekte | 0 (17 geplant) | 0 | 10 | 28 | 28 | 28 | 28 | 28 |
+| Jährliche Ausgaben insgesamt | 0 € | 0 € | 27.170 € | 30.000 € | 30.000 € | 30.000 € | 30.000 € | 30.000 € |
+
+- **2025** – Tabelle S. 69 Nr. 2 – Produkt 36231 – Internationale Jugendarbeit _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 69, Vorbericht)_
+
+
+| 36231 |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Kennzahlen |  |  | Plan 2024 |  |  |  |  |
+| Anzahl geförderter Projekte | 10 (14 geplant) | 7 (13 geplant) | 28 | 28 | 28 | 28 | 28 |
+| Jährliche Ausgaben insgesamt in EUR | 27.048,00 | 12.933,00 | 30.000,00 | 30.000,00 | 30.000,00 | 30.000,00 | 30.000,00 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte | Anzahl | 7 | 28 | 28 | 28 | 28 | 28 |
+| Transferaufwendungen | € | -12.933,00 | -30.000,00 | -30.000,00 | -30.000,00 | -30.000,00 | -30.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 644, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je Projekt | € | -1.847,57 | -1.071,00 | -1.071,00 | -1.071,00 | -1.071,00 | -1.071,00 |
+
+- **2026** – Tabelle zu: Produkt 36231 internationale Jugendarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 73, Vorbericht)_
+
+
+| 36231 |  |  |  |  |  |
+|---|---|---|---|---|---|
+| per 31.12. per 31.12. per 31.12. Plan Plan |  |  |  |  |  |
+| Kennzahlen |  |  |  |  |  |
+|  | 2022 | 2023 | 2024 | 2025 | 2026 |
+| Anzahl geförderter Projekte 10 (14 geplant) 7 (13 geplant) 8 (11 geplant) | 28 | 28 |  |  |  |
+| Jährliche Ausgaben insgesamt in EUR | 27.048,00 | 12.933,00 | 21.252,00 | 30.000,00 | 30.000,00 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 640, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte | Anzahl | 8 | 28 | 28 | 28 | 28 | 28 |
+| jährliche Aufwendungen | € | -21.252 | -30.000 | -30.000 | -30.000 | -30.000 | -30.000 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 640, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je Projekt | € | -2.657 | -1.071 | -1.071 | -1.071 | -1.071 | -1.071 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36231 internationale Jugendarbeit >  Produkt 36231 internationale Jugendarbeit _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 77, Vorbericht)_
+
+
+| 36231 |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| Kennzahlen |  |  |  |  |  |  |  |  |
+| Anzahl geförderter Projekte | 7 (13 geplant) | 8 (11 geplant) | 6 | 28 | 28 | 28 | 28 | 28 |
+| Jährliche Ausgaben insgesamt in EUR | 12.933,00 | 21.252,00 | 14.834,00 | 30.000,00 | 25.000,00 | 25.000,00 | 25.000,00 | 25.000,00 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 632, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte | Anzahl | 6 | 28 | 28 | 28 | 28 | 28 |
+| jährliche Aufwendungen | € | -14.834 | -30.000 | -30.000 | -30.000 | -30.000 | -30.000 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 632, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je Projekt | € | -2.472 | -1.071 | -1.071 | -1.071 | -1.071 | -1.071 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 585, Produkt)_
 
   > Junge Menschen, die noch nicht 27 Jahre alt sind, sowie Jugendverbände und -gruppen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 498, Produkt)_
 
   > Junge Menschen, die noch nicht 27 Jahre alt sind, sowie Jugendverbände und -gruppen
 
@@ -3577,13 +4543,13 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 2 · 2025: 8 ·
 
   > Junge Menschen, die noch nicht 27 Jahre alt sind, sowie Jugendverbände und -gruppen
 
-### Produkt 36231; 36251; 36311 Internationale Jugendarbeit | Sonstige Jugendarbeit | Jugendsozialarbeit
+### Produkt 36231; 36251; 36311 Internationale Jugendarbeit; Sonstige Jugendarbeit; Jugendsozialarbeit
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 3 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 6 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
 
 #### Erlaeuterung
 
-- **2022** – Produkt 36231 – Internationale Jugendarbeit / Produkt 36251 – Sonstige Jugendarbeit / Produkt 36311 – Jugendsozialarbeit _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 63, Produkt)_
+- **2022** – Produkt 36231 – Internationale Jugendarbeit / Produkt 36251 – Sonstige Jugendarbeit / Produkt 36311 – Jugendsozialarbeit _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 63, Vorbericht)_
 
   >  Produkt 36231 – Internationale Jugendarbeit
   >  Produkt 36251 – Sonstige Jugendarbeit
@@ -3607,7 +4573,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 3 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > räumt. Die aktuelle Rechtslage in Sachsen-Anhalt verortet die Zuständigkeit gem. Schul-
   > gesetz § 1 Abs. 4b in erster Linie im Schulbereich.
 
-- **2022** – Internationale Jugendarbeit _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 63, Produkt)_
+- **2022** – Internationale Jugendarbeit _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 63, Vorbericht)_
 
   > Internationale Jugendarbeit
   > Ergebnis Ergebnis Ergebnis Ergebnis Plan Plan
@@ -3636,7 +4602,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 3 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > Personalkostenzuschüsse 42 41 41 39 44 44
   > Ausgaben gesamt 1.164.824 1.118.114 1.115.178 991.961 1.250.000 1.196.500
 
-- **2022** – Internationale Jugendarbeit _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 64, Produkt)_
+- **2022** – Internationale Jugendarbeit _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 64, Vorbericht)_
 
   > Jugendsozialarbeit
   > Ergebnis Ergebnis Ergebnis Ergebnis Plan Plan
@@ -3676,9 +4642,68 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 3 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > Die Personalkosten werden zu 100 v. H. gefördert. Der Landkreis trägt einen Eigenmittel-
   > anteil im HHJ 2022 in Höhe von 2,6 TEUR.
 
+#### Tabelle
+
+- **2022** – Internationale Jugendarbeit _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 63, Vorbericht)_
+
+
+|  | Ergebnis | Ergebnis | Ergebnis | Ergebnis | Plan | Plan |
+|---|---|---|---|---|---|---|
+| EUR |  |  |  |  |  |  |
+|  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
+| Anzahl geförderter Projekte | 12 | 22 | 23 | 0 (17 geplant) | 23 | 25 |
+| Jährliche Ausgaben insgesamt | 22.224 | 35.921 | 39.117 | 0 | 40.000 | 30.000 |
+
+- **2022** – Sonstige Jugendarbeit _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 63, Vorbericht)_
+
+
+|  |  | Ergebnis | Ergebnis |  | Ergebnis |  |  | Ergebnis |  |  | Plan |  |  | Plan |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| EUR |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | 2017 | 2018 |  | 2019 |  |  | 2020 |  |  | 2021 |  |  | 2022 |  |
+|  |  |  |  |  |  |  |  | in der Anzahl geförderter Projekte |  |  |  |  |  |  |  |
+| Anzahl gestellter Anträge |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | enthalten |  |  |  |  |  |  |  |
+| Anzahl geförderter |  |  |  |  |  |  |  | 389 gestellt |  |  |  |  |  |  |  |
+|  |  | 503 | 373 |  | 499 |  |  |  |  |  | 370 |  |  | 370 |  |
+| Projekte |  |  |  |  |  |  |  | (267 gefördert) |  |  |  |  |  |  |  |
+| Anzahl geförderter |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | 88 | 82 |  | 81 |  |  | 63 |  |  | 102 |  |  | 102 |  |
+| Träger |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| davon freie Träger |  | 79 | 70 |  | 69 |  |  | 51 |  |  | 87 |  |  | 87 |  |
+| davon öffentliche Träger |  | 9 | 12 |  | 12 |  |  | 12 |  |  | 15 |  |  | 15 |  |
+| geförderte Anträge für |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | 50 | 41 |  | 42 |  |  | 43 |  |  | 47 |  |  | 47 |  |
+| Betriebskostenzuschüsse |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Personalkostenzuschüsse |  | 42 | 41 |  | 41 |  |  | 39 |  |  | 44 |  |  | 44 |  |
+| Ausgaben gesamt |  | 1.164.824 | 1.118.114 |  | 1.115.178 |  |  | 991.961 |  |  | 1.250.000 |  |  | 1.196.500 |  |
+
+- **2022** – Jugendsozialarbeit _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 64, Vorbericht)_
+
+
+|  | Ergebnis | Ergebnis | Ergebnis | Ergebnis | Plan | Plan |
+|---|---|---|---|---|---|---|
+| EUR |  |  |  |  |  |  |
+|  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
+| Anzahl geförderter Projekte Jugendschutz (IST- |  |  |  |  |  |  |
+|  | 24 | 27 | 40 | 27 | 9 | 10 |
+| Zahl) |  |  |  |  |  |  |
+| Aufwendungen | 61.600 | 84.236 | 79.678 | 61.936 | 40.000 | 50.000 |
+| Durchschnitt pro Projekt | 2.567 | 3.120 | 1.992 | 2.294 | 4.444 | 5.000 |
+| Anzahl berufsvorbereitender Angebote für |  |  |  |  |  |  |
+|  | 6 | 6 | 9 | 10 | 10 | 10 |
+| benachteiligte Jugendliche (IST-Zahl) |  |  |  |  |  |  |
+| Aufwendungen | 47.000 | 43.236 | 73.312 | 75.624 | 60.000 | 80.000 |
+| Durchschnitt pro Projekt | 7.833 | 7.206 | 8.146 | 7.562 | 6.000 | 8.000 |
+| Schulsozialarbeit an Grundschulen, Gymnasien, |  |  |  |  |  |  |
+|  | 5 | 2 | 1 | 1 | 0 | noch nicht bekannt |
+| Berufsbildenden Schulen (IST-Zahl) |  |  |  |  |  |  |
+| Aufwendungen | 137.400 | 82.683 | 58.260 | 32.597 | 0 | 0 |
+| Durchschnitt pro Projekt | 27.480 | 41.342 | 58.260 | 32.597 | 0 | 0 |
+
 ### Produkt 36251 Sonstige Jugendarbeit
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 · 2026: 14 · 2027: 10
+Texte je Jahr: 2020: 7 · 2021: 10 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 12 · 2026: 21 · 2027: 20
 
 #### Beschreibung
 
@@ -3695,7 +4720,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > -Förderung von Projekten für die Stärkung von Demokratie und zivilgesellschaftlichem Engagement im Rahmen des
   > Bundesprogrammes "Demokratie leben -Aktiv gegen Rechtsextremismus, Gewalt und Menschenfeindlichkeit"
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
 
   > - Unterbreitung von Angeboten zur Förderung der Entwicklung junger Menschen sowie der Mitbestimmung und Mitgestaltung
   >  junger Menschen bei diesen Angeboten (z.B. offene Jugendarbeit, gemeinwesenorientierte Angebote)
@@ -3725,7 +4750,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
   > Junge Menschen, die noch nicht 27 Jahre alt sind, sowie Jugendverbände und -gruppen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
 
   > - Unterbreitung von Angeboten zur Förderung der Entwicklung junger Menschen sowie der Mitbestimmung und Mitgestaltung
   > junger Menschen bei diesen Angeboten (z.B. offene Jugendarbeit, gemeinwesenorientierte Angebote)
@@ -3738,7 +4763,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > - Förderung von Projekten für die Stärkung von Demokratie und zivilgesellschaftlichem Engagement im Rahmen des
   > Bundesprogrammes "Demokratie leben - Aktiv gegen Rechtsextremismus, Gewalt und Menschenfeindlichkeit"
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
 
   > Junge Menschen, die noch nicht 27 Jahre alt sind, sowie Jugendverbände und -gruppen
 
@@ -3778,7 +4803,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
   > SGB VIII §§ 11 und 12
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
 
   > SGB VIII §§ 11 und 12
 
@@ -3786,7 +4811,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
   > SGB VIII §§ 11 und 12
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
 
   > SGB VIII §§ 11 und 12
 
@@ -3804,7 +4829,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -3812,7 +4837,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -3839,7 +4864,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > Transferaufwendungen € -1.118.114,00 -1.177.800,00 -1.177.800,00 -1.177.800,00 -1.177.800,00 -1.177.800,00
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
 
   > - Schaffung von Angeboten für bestimmte Zielgruppen bzw. zu bestimmten Themen, insbesondere unter den Aspekten Integration,
   >  Gewalt, Mädchen- und Fraueninteressen, Medienkompetenz, Rechtsextremismus sowie "Jugendcliquen"
@@ -3853,7 +4878,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > - Ziel ist die Befähigung junger Menschen zur gesellschaftlichen Mitverantwortung sowie die Anregung und Hinführung zu sozialem
   > Engagement
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
 
   > - Schaffung von Angeboten für bestimmte Zielgruppen bzw. zu bestimmten Themen, insbesondere unter den Aspekten Integration,
   > Gewalt, Mädchen- und Fraueninteressen, Medienkompetenz, Rechtsextremismus sowie "Jugendcliquen"
@@ -3876,21 +4901,14 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 588, Produkt)_
-
-  > 2018
-  > Durchschnittl. € -2.997,62 -2.341,55 -2.341,55 -2.341,55 -2.341,55 -2.341,55
-  > Transferaufwendungen je
-  > Projekt
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > geförderte Projekte Anzahl 499 360 370 370 370 370
   > Transferaufwendungen € -1.115.178,00 -1.200.000,00 -1.200.000,00 -1.200.000,00 -1.200.000,00 -1.200.000,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -3899,27 +4917,13 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > Projekt
   > € -2.234,83 -3.333,00 -3.243,00 -3.243,00 -3.243,00 -3.243,00
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 612, Produkt)_
-
-  > Grundzahlen                 Einheit
-  >                                          2021
-  >                                                       Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  > geförderte Projekte        Anzahl              193           370            370             370           370            370
-  > Transferaufwendungen       €          -1.249.423,16 -1.155.000,00 -1.179.000,00    -1.190.000,00 -1.206.000,00 -1.228.000,00
-  >                                         Ergebnis
-  > Kennzahlen                  Einheit                   Plan 2022     Plan 2023      Plan 2024      Plan 2025      Plan 2026
-  >                                           2021
-  > Durchschnittl.              €             -6.040,00     -3.132,00      -3.187,00      -3.216,00      -3.260,00      -3.319,00
-  > Transferaufwendungen je
-  > Projekt
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 588, Produkt)_
 
   > Amtsleiterin Frau Springer 3,435 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
 
   > Amtsleiterin Frau Springer 3,800 VbE
 
@@ -3927,11 +4931,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
   > 3,620 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
 
   > 3,680 VbE
 
@@ -3942,6 +4946,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 643, Produkt)_
 
   > 3,680 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 643, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 3,680 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 635, Produkt)_
 
@@ -3955,22 +4964,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
 - **2023** – Produkt 36251 – Sonstige Jugendarbeit _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 62, Vorbericht)_
 
-  > 36251
-  > Plan Plan Plan Plan Plan
-  > Kennzahlen 2019 2020 2021
-  > 2022 2023 2024 2025 2026
-  > Anzahl gestellter Anträge in der Anzahl geförderter Projekte enthalten
-  > Anzahl geförderter Projekte 499 389 gestellt 303 gestellt 370 370 370 370 370
-  > (267 gefördert) (193 gefördert)
-  > Anzahl geförderter Träger 81 63 64 102 102 102 102 102
-  > davon freie Träger 69 51 52 87 87 87 87 87
-  > davon öffentliche Träger 12 12 12 15 15 15 15 15
-  > geförderte Anträge für
-  > 42 43 40 47 47 47 47 47
-  > Betriebskostenzuschüsse
-  > Personalkostenzuschüsse 41 39 36 44 44 44 44 44
-  > Ausgaben gesamt 1.115.178 € 991.140 € 1.216.471 € 1.196.500 € 1.231.000 € 1.252.000 € 1.273.000 € 1.295.000 €
-  > Ausgaben aus Sachkonten 527113/51.; 531200; 531800; 531802; 531804; 531805
   > Der Planansatz für die Zuweisung des Landes nach § 31 KJHG wurde gegenüber der
   > Planung 2022 um 21,8 TEUR von 640,0 TEUR auf 661,8 TEUR erhöht.
   > Entsprechend wurden auch die Planansätze für Zuschüsse für Projekte nach § 31 KJHG um
@@ -3979,11 +4972,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > nach § 31 KJHG leisten. Bis 2021 wurden 40 v. H. Eigenanteil im Haushalt geplant. Ab
   > 2022 wurde der Eigenanteil auf 38 v. H. festgesetzt.
 
-- **2024** – Produkt 36251 – Sonstige Jugendarbeit _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 67, Produkt)_
+- **2024** – Produkt 36251 – Sonstige Jugendarbeit _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 67, Vorbericht)_
 
   > Der Planansatz für die Zuweisung des Landes nach § 31 KJHG wurde um 2 v. H., ausgehend von der Zuweisung für das Jahr 2023, erhöht. Entsprechend wurden die Planansätze der Zuschüsse für Projekte nach § 31 KJHG erhöht, so dass der Eigenanteil bei 38 v. H. verbleibt. Der Landkreis muss mindestens 30 v. H. Eigenanteil zusätzlich zur Landeszuweisung für die Zuschüsse leisten. Bis zum HHJ 2021 wurden 40 v. H. Eigenanteil im Haushalt geplant. Ausgaben aus Sachkonten 527113/51.; 531200; 531800; 531802; 531804; 531805
 
-- **2025** – Produkt 36251 – Sonstige Jugendarbeit _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 69, Vorbericht)_
+- **2025** – Produkt 36251 – Sonstige Jugendarbeit _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 69, Vorbericht)_
 
   > Produkt 36251 – Sonstige Jugendarbeit
   >
@@ -3997,7 +4990,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > Projektarbeit nach den §§ 11 und 12 SGB VIII (36251) und den §§ 13 und 14 SGB VIII (36311)
   > gefördert werden.
 
-- **2025** – Produkt 36251 – Sonstige Jugendarbeit (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 70, Vorbericht)_
+- **2025** – Produkt 36251 – Sonstige Jugendarbeit (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 70, Vorbericht)_
 
   > 36251
   > per 31.12.
@@ -4177,7 +5170,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   >
   > 
 
-- **2026** – Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 73, Produkt)_
+- **2026** – Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 73, Vorbericht)_
 
   >  Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit
   > Der Planansatz für die Zuweisung des Landes nach § 31 KJHG wurde für das HHJ 2026 um 2
@@ -4190,7 +5183,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > arbeit nach den §§ 11 und 12 SGB VIII (36251) und den §§ 13 und 14 SGB VIII (36311)
   > gefördert werden.
 
-- **2026** – Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Produkt)_
+- **2026** – Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Vorbericht)_
 
   > 36251
   > per 31.12. per 31.12. per 31.12. Plan Plan
@@ -4217,12 +5210,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > Kennzahlen - § 31 KJHG
   > 2022 2023 2024 2025 2026
 
-- **2026** – Anzahl geförderter Projekte _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Produkt)_
+- **2026** – Anzahl geförderter Projekte _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Vorbericht)_
 
   > Anzahl geförderter Projekte
   > 8 5 5 11 11
 
-- **2026** – Jugendschutz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Produkt)_
+- **2026** – Jugendschutz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Vorbericht)_
 
   > Jugendschutz
   > Aufwendungen (51.1003) in EUR* 52.187,84 8.350,00 11.178,00 70.000,00 70.000,00
@@ -4230,12 +5223,12 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > Kennzahlen - Jugendsozialarbeit/ per 31.12. per 31.12. per 31.12. Plan Plan
   > Jugendberufshilfe 2022 2023 2024 2025 2026
 
-- **2026** – Anzahl _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Produkt)_
+- **2026** – Anzahl _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Vorbericht)_
 
   > Anzahl
   > 8 8 7 12 3
 
-- **2026** – Jugendsozialarbeit/Jugendberufshilfe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Produkt)_
+- **2026** – Jugendsozialarbeit/Jugendberufshilfe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Vorbericht)_
 
   > Jugendsozialarbeit/Jugendberufshilfe
   > Mittel aus 531808 in EUR 75.320,43 91.637,41 85.051,65 60.000,00 60.000,00
@@ -4251,7 +5244,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > Hiervon hat das Land Sachsen-Anhalt bisher keinen Gebrauch gemacht. Vielmehr wurde nur
   > auf die bisherigen Regelungen im Schulgesetz verwiesen.
 
-- **2026** – Jugendsozialarbeit/Jugendberufshilfe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 75, Produkt)_
+- **2026** – Jugendsozialarbeit/Jugendberufshilfe _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 75, Vorbericht)_
 
   > 51.0061 - Schulsozialarbeit I
   > Seit 2023 finanzierte das Jugendamt die Fortführung von Schulsozialarbeit für einige Schulen,
@@ -4286,32 +5279,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > Die Zuweisungen dienen der Förderung von Projekten und Maßnahmen der Jugendarbeit nach
   > den §§ 11 und 12 SGB VIII (Produkt 36251) sowie der Jugendsozialarbeit und des erziehe-
   > rischen Kinder- und Jugendschutzes nach den §§ 13 und 14 SGB VIII (Produkt 36311).
-  > 36251
-  > per 31.12. per 31.12. per 31.12. Plan Plan Plan Plan Plan
-  > Kennzahlen - § 31 KJHG
-  > 2023 2024 2025 2026 2027 2028 2029 2030
-  > Anzahl geförderter Projekte 268 298 233 370 370 370 370 370
-  > Anzahl geförderter Träger 61 71 50 102 102 102 102 102
-  > davon freie Träger 49 59 38 87 87 87 87 87
-  > davon öffentliche Träger 12 12 12 15 15 15 15 15
-  > Anzahl der bezuschussten Personalstellen 34 37 37 44 44 44 44 44
-  > Aufwendungen nach § 31 KJHG in EUR
-  > 1.211.137,69 968.790,82 978.144,86 1.077.600,00 1.050.000,00 1.076.000,00 1.102.500,00 1.129.700,00
-  > 531207/51.1003 + 531809/51.1003*
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 77, Vorbericht)_
+
   > * bis 2023 Ausgaben gesamt aus Sachkonten 527113/51.; 531200; 531800; 531802; 531804;
   > 531805 (rot= §31KJHG); in 2024 aus Sachkonten 531200 + 531802
-  > 36311
-  > per 31.12. per 31.12. per 31.12. Plan Plan Plan Plan Plan
-  > Kennzahlen - § 31 KJHG
-  > 2023 2024 2025 2026 2027 2028 2029 2030
-  > Anzahl geförderter Projekte
-  > 5 5 4 11 11 11 11 11
-  > Jugendschutz
-  > Aufwendungen (51.1003) in EUR* 8.350,00 11.178,00 33.010,00 70.000,00 70.000,00 70.000,00 70.000,00 70.000,00
-  > Anzahl berufsvorbereitender Angebote
-  > 8 7 5 3 3 3 3 3
-  > für benachteiligte Jugendliche
-  > Mittel aus 531808/51.1003 in EUR 91.637,41 85.051,65 61.916,50 60.000,00 65.000,00 70.000,00 70.000,00 70.000,00
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 78, Vorbericht)_
 
@@ -4324,12 +5296,9 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > sprechend Mittel in den Haushalt eingestellt.
   > Die Mittel dienen der Umsetzung von Projekten zur Förderung und Stärkung der Demokratie,
   > zur Gestaltung von Vielfalt in der Gesellschaft sowie zur Prävention von Extremismus.
-  > per 31.12. per 31.12. per 31.12. Plan Plan Plan Plan Plan
-  > Kennzahlen - "Demokratie leben!"
-  > 2023 2024 2025 2026 2027 2028 2029 2030
-  > Anzahl geförderter Projekte 20 15 11 12 12 12 12 12
-  > Anzahl geförderter Träger 16 11 8 10 10 10 10 10
-  > Aufwendungen (531804) in EUR* 173.264,73 168.988,57 149.988,23 175.000,00 156.000,00 156.000,00 156.000,00 156.000,00
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 78, Vorbericht)_
+
   > Das Jugendamt gewährt Zuschüsse für familienunterstützende Maßnahmen gemäß § 16 SGB
   > VIII. Auf Basis der entsprechenden Förderrichtlinie des Landkreises Saalekreis werden damit
   > präventive, begleitende und unterstützende Projekte finanziert. Hierzu zählen beispielsweise
@@ -4343,8 +5312,9 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > familienunterstützende Maßnahmen
   > 2023 2024 2025 2026 2027 2028 2029 2030
   > § 16 SGB VIII
-  > Anzahl geförderter Projekte 3 3 3 3 3 3 3 3
-  > Aufwendungen (531851) in EUR* 49.797,93 87.778,77 85.879,04 90.000,00 100.000,00 100.000,00 100.000,00 100.000,00
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 78, Vorbericht)_
+
   > Im Produkt 36311 werden auch die Aufwendungen für die Schulsozialarbeit geplant. Für das
   > Jahr 2027 sind es insgesamt 438,0 TEUR, welche sich auf zwei Finanzierungsmodelle aufteilen.
   > Gemäß erfolgter SGB VIII-Novelle ist Schulsozialarbeit im § 13a SGB VIII gesetzlich verankert.
@@ -4374,27 +5344,251 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
   > 2027 werden 263,0 TEUR Eigenanteil für die Schulsozialarbeit im Rahmen des ESF+-Pro-
   > gramms eingeplant. Ein Teil der Aufwendungen wird aus der Rückstellung von BuT-Mitteln für
   > Schulsozialarbeit in Höhe von 106,0 TEUR finanziert.
-  > per 31.12. per 31.12. per 31.12. Plan Plan Plan Plan Plan
-  > Kennzahlen - Schulsozialarbeit
-  > 2023 2024 2025 2026 2027 2028 2029 2030
-  > Schulsozialarbeit an Grundschulen,
-  > Gymnasien, Berufsbildenden Schulen
-  > 51.0061 - Schulsozialarbeit I
-  > 100 %ige Förderung - Anzahl Stellen 3 3,5 0,5 0,5 0,5 0,5 0,0 0,0
-  > 100 %ige Förderung - in EUR 132.484,24 206.729,31 33.134,55 45.000,00 45.000,00 30.000,00 0,00 0,00
-  > 40 %ige Förderung - Anzahl 0,0 0,0 3,0 3,0 3,0 3,0 0,0 0,0
-  > 40 %ige Förderung - in EUR 0,00 0,00 94.421,40 120.000,00 130.000,00 90.000,00 0,00 0,00
-  > Schulsozialarbeit an Grundschulen,
-  > Gymnasien, Berufsbildenden Schulen
-  > 51.0062 - Schulsozialarbeit II
-  > 10 %ige Förderung - Anzahl 28,5 28,5 28,5 28,5 28,5 0,0 0,0
-  > 10 %ige Förderung - in EUR 85.833,74 211.317,17 260.000,00 263.000,00 151.600,00 0,00 0,00
-  > Kennzahlen - Kooperationsprojekte per 31.12. per 31.12. per 31.12. Plan Plan Plan Plan Plan
-  > Jugendhilfe und Schule 2023 2024 2025 2026 2027 2028 2029 2030
-  > Anzahl der Projekte 9 12 12 8 0 0
-  > Mittel aus 531809/51.0063
-  > in EUR
-  > 52.896,00 63.700,00 65.600,00 39.400,00 0,00 0,00
+
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 588, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je | € | -2.997,62 | -2.341,55 | -2.341,55 | -2.341,55 | -2.341,55 | -2.341,55 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte | Anzahl | 499 | 360 | 370 | 370 | 370 | 370 |
+| Transferaufwendungen | € | -1.115.178,00 | -1.200.000,00 | -1.200.000,00 | -1.200.000,00 | -1.200.000,00 | -1.200.000,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je Projekt | € | -2.234,83 | -3.333,00 | -3.243,00 | -3.243,00 | -3.243,00 | -3.243,00 |
+
+- **2023** – Produkt 36251 – Sonstige Jugendarbeit –  Produkt 36251 – Sonstige Jugendarbeit _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 62, Vorbericht)_
+
+
+| 36251 |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| Plan Plan Plan Plan Kennzahlen 2019 2020 2021 2022 2023 2024 2025 |  |  |  |  |  |  |  |  |
+| Anzahl gestellter Anträge in der An | zahl geförderter Projekte enthalten |  |  |  |  |  |  |  |
+| Anzahl geförderter Projekte | 499 | 389 gestellt (267 gefördert) | 303 gestellt (193 gefördert) | 370 | 370 | 370 | 370 | 370 |
+| Anzahl geförderter Träger | 81 | 63 | 64 | 102 | 102 | 102 | 102 | 102 |
+| davon freie Träger | 69 | 51 | 52 | 87 | 87 | 87 | 87 | 87 |
+| davon öffentliche Träger | 12 | 12 | 12 | 15 | 15 | 15 | 15 | 15 |
+| geförderte Anträge für Betriebskostenzuschüsse | 42 | 43 | 40 | 47 | 47 | 47 | 47 | 47 |
+| Personalkostenzuschüsse | 41 | 39 | 36 | 44 | 44 | 44 | 44 | 44 |
+| Ausgaben gesamt | 1.115.178 € | 991.140 € | 1.216.471 € | 1.196.500 € | 1.231.000 € | 1.252.000 € | 1.273.000 € | 1.295.000 € |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 612, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte | Anzahl | 193 | 370 | 370 | 370 | 370 |  |
+| Transferaufwendungen | € | -1.249.423,16 | -1.155.000,00 | -1.179.000,00 | -1.190.000,00 | -1.206.000,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+| Durchschnittl. Transferaufwendungen je Projekt | € | -6.040,00 | -3.132,00 | -3.187,00 | -3.216,00 | -3.260,00 | -3.319,00 |
+
+- **2024** – Produkt 36251 – Sonstige Jugendarbeit (Tabelle) [Spalten am Seitenbild korrigiert] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 67, Vorbericht)_
+
+
+| Kennzahlen | per 31.12.2020 | per 31.12.2021 | per 31.12.2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|---|---|---|---|
+| Anzahl gestellter Anträge | 389 | 303 | 358 | 400 | 400 | 400 | 400 | 400 |
+| Anzahl geförderter Projekte | 267 | 193 | 271 | 370 | 370 | 370 | 370 | 370 |
+| Anzahl geförderter Träger | 63 | 64 | 69 | 102 | 102 | 102 | 102 | 102 |
+| davon freie Träger | 51 | 52 | 57 | 87 | 87 | 87 | 87 | 87 |
+| davon öffentliche Träger | 12 | 12 | 12 | 15 | 15 | 15 | 15 | 15 |
+| geförderte Anträge für Betriebskostenzuschüsse | 43 | 40 | 42 | 47 | 47 | 47 | 47 | 47 |
+| Personalkostenzuschüsse | 39 | 36 | 35 | 44 | 44 | 44 | 44 | 44 |
+| Ausgaben gesamt in EUR | 991.140 | 1.216.471 | 1.025.583 | 1.231.000 | 1.315.000 | 1.336.000 | 1.359.000 | 1.381.000 |
+
+> Ausgaben aus Sachkonten 527113/51..; 531200; 531800; 531802; 531804; 531805
+
+- **2025** – Tabelle S. 70 Nr. 1 – Produkt 36251 – Sonstige Jugendarbeit _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 70, Vorbericht)_
+
+
+|  | 36251 |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Kennzahlen |  |  |  |  | Plan | Plan |  |  |  |
+|  |  |  |  |  | 2024 | 2025 |  |  |  |
+| Anzahl gestellter Anträge |  | 358 | 352 | 400 |  | 400 |  | 400 | 400 |
+|  |  |  |  |  |  |  | 400 |  |  |
+| Anzahl geförderter Projekte |  | 271 | 268 | 370 |  | 370 |  | 370 | 370 |
+|  |  |  |  |  |  |  | 370 |  |  |
+| Anzahl geförderter Träger |  | 69 | 61 | 102 |  | 102 |  | 102 | 102 |
+|  |  |  |  |  |  |  | 102 |  |  |
+| davon freie Träger |  | 57 | 49 | 87 |  | 87 |  | 87 | 87 |
+|  |  |  |  |  |  |  | 87 |  |  |
+| davon öffentliche Träger |  | 12 | 12 | 15 |  | 15 |  | 15 | 15 |
+|  |  |  |  |  |  |  | 15 |  |  |
+| Personalkostenzuschüsse |  | 35 | 34 | 44 |  | 44 |  | 44 | 44 |
+|  |  |  |  |  |  |  | 44 |  |  |
+|  | Aufwendungen nach § 31 | 0 | 0 | 0 |  | 1.043.000,00 | 1.063.500,00 | 1.084.000,00 | 1.107.000,00 |
+|  | KJHG in EUR |  |  |  |  |  |  |  |  |
+|  | 531207/51.1003 + |  |  |  |  |  |  |  |  |
+|  | 531809/51.1003 |  |  |  |  |  |  |  |  |
+| Projekte des Jugendamtes 527113/51. + Zuschüsse zur Familienfeizeit 5318 |  | 0 | 0 | 0 |  | 110.000,00 | 110.000,00 | 110.000,00 | 110.000,00 |
+| Ausgaben gesamt in EUR |  | 1.025.582,72 | 1.211.237,69 | 1.315.000,00 |  | 0 | 0 | 0 | 0 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte | Anzahl | 268 | 370 | 370 | 370 | 370 | 370 |
+| Transferaufwendungen | € | -1.168.725,82 | -1.255.000,00 | -1.268.000,00 | -1.288.500,00 | -1.309.000,00 | -1.332.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 647, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je Projekt | € | -4.360,92 | -3.392,00 | -3.427,00 | -3.482,00 | -3.538,00 | -3.600,00 |
+
+- **2026** – Tabelle zu: Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Vorbericht)_
+
+
+| 36251 |  |  |  |  |  |
+|---|---|---|---|---|---|
+| per 31.12. per 31.12. per 31.12. Plan Plan |  |  |  |  |  |
+| Kennzahlen - § 31 KJHG |  |  |  |  |  |
+|  | 2022 | 2023 | 2024 | 2025 | 2026 |
+| Anzahl geförderter Projekte | 271 | 268 | 298 | 370 | 370 |
+| Anzahl geförderter Träger | 69 | 61 | 71 | 102 | 102 |
+| davon freie Träger | 57 | 49 | 59 | 87 | 87 |
+| davon öffentliche Träger | 12 | 12 | 12 | 15 | 15 |
+| Anzahl der bezuschussten Personalstellen | 35 | 34 | 37 | 44 | 44 |
+| Aufwendungen nach § 31 KJHG in EUR |  |  |  |  |  |
+|  | 1.025.582,72 | 1.211.137,69 | 968.790,82 | 1.043.000,00 | 1.077.600,00 |
+| 531207/51.1003 + 531809/51.1003* |  |  |  |  |  |
+
+- **2026** – Tabelle zu: Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Vorbericht)_
+
+
+| per 31.12. per 31.12. per 31.12. Plan Plan |  |  |  |  |  |
+|---|---|---|---|---|---|
+| Kennzahlen - Demokratie Leben |  |  |  |  |  |
+|  | 2022 | 2023 | 2024 | 2025 | 2026 |
+| Anzahl geförderter Projekte | 14 | 20 | 15 | 11 | 12 |
+| Anzahl geförderter Träger | 8 | 16 | 11 | 8 | 10 |
+| Aufwendungen (531804) in EUR* | 150.273,41 | 173.264,73 | 168.988,57 | 175.000,00 | 175.000,00 |
+
+- **2026** – Tabelle zu: Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Vorbericht)_
+
+
+| 36311 |  |  |  |  |  |
+|---|---|---|---|---|---|
+| per 31.12. per 31.12. per 31.12. Plan Plan |  |  |  |  |  |
+| Kennzahlen - § 31 KJHG |  |  |  |  |  |
+|  | 2022 | 2023 | 2024 | 2025 | 2026 |
+| Anzahl geförderter Projekte |  |  |  |  |  |
+|  | 8 | 5 | 5 | 11 | 11 |
+| Jugendschutz |  |  |  |  |  |
+| Aufwendungen (51.1003) in EUR* | 52.187,84 | 8.350,00 | 11.178,00 | 70.000,00 | 70.000,00 |
+
+- **2026** – Tabelle zu: Jugendschutz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 74, Vorbericht)_
+
+
+| Kennzahlen - Jugendsozialarbeit/ per 31.12. per 31.12. per 31.12. Plan Plan |  |  |  |  |  |
+|---|---|---|---|---|---|
+| Jugendberufshilfe | 2022 | 2023 | 2024 | 2025 | 2026 |
+| Anzahl |  |  |  |  |  |
+|  | 8 | 8 | 7 | 12 | 3 |
+| Jugendsozialarbeit/Jugendberufshilfe |  |  |  |  |  |
+| Mittel aus 531808 in EUR | 75.320,43 | 91.637,41 | 85.051,65 | 60.000,00 | 60.000,00 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 643, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte - §31 KJHG | Anzahl | 298 | 370 | 370 | 370 | 370 | 370 |
+| jährliche Aufwendungen - §31 KJHG | € | -968.791 | -1.043.000 | -1.077.600 | -1.098.000 | -1.119.000 | -1.140.000 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 643, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je Projekt - §31 KJHG | € | -3.454 | -2.819 | -2.912 | -2.968 | -3.024 | -3.081 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 77, Vorbericht)_
+
+
+| 36251 |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| Kennzahlen - § 31 KJHG |  |  |  |  |  |  |  |  |
+| Anzahl geförderter Projekte | 268 | 298 | 233 | 370 | 370 | 370 | 370 | 370 |
+| Anzahl geförderter Träger | 61 | 71 | 50 | 102 | 102 | 102 | 102 | 102 |
+| davon freie Träger | 49 | 59 | 38 | 87 | 87 | 87 | 87 | 87 |
+| davon öffentliche Träger | 12 | 12 | 12 | 15 | 15 | 15 | 15 | 15 |
+| Anzahl der bezuschussten Personalstellen | 34 | 37 | 37 | 44 | 44 | 44 | 44 | 44 |
+| Aufwendungen nach § 31 KJHG in EUR<br>531207/51.1003 + 531809/51.1003* | 1.211.137,69 | 968.790,82 | 978.144,86 | 1.077.600,00 | 1.050.000,00 | 1.076.000,00 | 1.102.500,00 | 1.129.700,00 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit > 531805 (rot= §31KJHG); in 2024 aus Sachkonten 531200 + 531802 _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 77, Vorbericht)_
+
+
+| 36311 |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| Kennzahlen - § 31 KJHG |  |  |  |  |  |  |  |  |
+| Anzahl geförderter Projekte<br>Jugendschutz | 5 | 5 | 4 | 11 | 11 | 11 | 11 | 11 |
+| Aufwendungen (51.1003) in EUR* | 8.350,00 | 11.178,00 | 33.010,00 | 70.000,00 | 70.000,00 | 70.000,00 | 70.000,00 | 70.000,00 |
+| Anzahl berufsvorbereitender Angebote<br>für benachteiligte Jugendliche | 8 | 7 | 5 | 3 | 3 | 3 | 3 | 3 |
+| Mittel aus 531808/51.1003 in EUR | 91.637,41 | 85.051,65 | 61.916,50 | 60.000,00 | 65.000,00 | 70.000,00 | 70.000,00 | 70.000,00 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 78, Vorbericht)_
+
+
+| Kennzahlen - "Demokratie leben!" |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+| Anzahl geförderter Projekte | 20 | 15 | 11 | 12 | 12 | 12 | 12 | 12 |
+| Anzahl geförderter Träger | 16 | 11 | 8 | 10 | 10 | 10 | 10 | 10 |
+| Aufwendungen (531804) in EUR* | 173.264,73 | 168.988,57 | 149.988,23 | 175.000,00 | 156.000,00 | 156.000,00 | 156.000,00 | 156.000,00 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit > § 16 SGB VIII _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 78, Vorbericht)_
+
+
+| Anzahl geförderter Projekte | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+|---|---|---|---|---|---|---|---|---|
+| Aufwendungen (531851) in EUR* | 49.797,93 | 87.778,77 | 85.879,04 | 90.000,00 | 100.000,00 | 100.000,00 | 100.000,00 | 100.000,00 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36251 sonstige Jugendarbeit und Produkt 36311 Jugendsozialarbeit > Kennzahlen - Schulsozialarbeit [vom Seitenbild abgeschrieben, automatische Spaltenzuordnung fehlerhaft] _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 79, Vorbericht)_
+
+
+| Kennzahlen - Schulsozialarbeit | per 31.12. 2023 | per 31.12. 2024 | per 31.12. 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|---|
+| Schulsozialarbeit an Grundschulen, Gymnasien, Berufsbildenden Schulen 51.0061 - Schulsozialarbeit I |  |  |  |  |  |  |  |  |
+| 100 %ige Förderung - Anzahl Stellen | 3 | 3,5 | 0,5 | 0,5 | 0,5 | 0,5 | 0,0 | 0,0 |
+| 100 %ige Förderung - in EUR | 132.484,24 | 206.729,31 | 33.134,55 | 45.000,00 | 45.000,00 | 30.000,00 | 0,00 | 0,00 |
+| 40 %ige Förderung - Anzahl | 0,0 | 0,0 | 3,0 | 3,0 | 3,0 | 3,0 | 0,0 | 0,0 |
+| 40 %ige Förderung - in EUR | 0,00 | 0,00 | 94.421,40 | 120.000,00 | 130.000,00 | 90.000,00 | 0,00 | 0,00 |
+| Schulsozialarbeit an Grundschulen, Gymnasien, Berufsbildenden Schulen 51.0062 - Schulsozialarbeit II |  |  |  |  |  |  |  |  |
+| 10 %ige Förderung - Anzahl |  | 28,5 | 28,5 | 28,5 | 28,5 | 28,5 | 0,0 | 0,0 |
+| 10 %ige Förderung - in EUR |  | 85.833,74 | 211.317,17 | 260.000,00 | 263.000,00 | 151.600,00 | 0,00 | 0,00 |
+| Kennzahlen - Kooperationsprojekte Jugendhilfe und Schule | per 31.12. 2023 | per 31.12. 2024 | per 31.12. 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+| Anzahl der Projekte |  |  | 9 | 12 | 12 | 8 | 0 | 0 |
+| Mittel aus 531809/51.0063 in EUR |  |  | 52.896,00 | 63.700,00 | 65.600,00 | 39.400,00 | 0,00 | 0,00 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 635, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte - §31 KJHG | Anzahl | 233 | 370 | 370 | 370 | 370 | 370 |
+| jährliche Aufwendungen - §31 KJHG | € | -978,145 | -1.077.600 | -1.050.000 | -1.076.000 | -1.102.500 | -1.129.700 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 635, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2027 | Plan 2028 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je Projekt - §31 KJHG | € | -4.198 | -2.912 | -2.837 | -2.908 | -2.980 | -3.053 |
 
 #### Sonstiges
 
@@ -4402,7 +5596,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
   > Junge Menschen, die noch nicht 27 Jahre alt sind, sowie Jugendverbände und -gruppen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 500, Produkt)_
 
   > Junge Menschen, die noch nicht 27 Jahre alt sind, sowie Jugendverbände und -gruppen
 
@@ -4416,7 +5610,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 1 · 2025: 9 ·
 
 ### Produkt 36311 Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 11 · 2024: 3 · 2025: 18 · 2026: 10 · 2027: 8
 
 #### Beschreibung
 
@@ -4437,7 +5631,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > Bildungsbegleitung, Casemanagement, Berufs-und Lebensplanung, arbeitsfeldübergreifende Kooperationen, Projekte zum
   > Übergang Schule -Beruf usw. und bedient sich dabei der Vereine/Bildungsträger
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
 
   > Die Jugendsozialarbeit richtet sich an Kinder und Jugendliche, die beispielsweise wegen Suchtproblemen, Bildungsferne
   > oder Migrationshintergrund sozial benachteiligt sind und die mit den Möglichkeiten des Eigenbetriebes für Arbeit nicht mehr
@@ -4474,7 +5668,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > Kinder, Jugendliche, Eltern bzw. Elternteile, Personensorgeberechtigte, Multiplikatoren (Integrationskoordinatorin,
   > Begleitausschuss "Prävention" u.a.)
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
 
   > Die Jugendsozialarbeit richtet sich an Kinder und Jugendliche, die beispielsweise wegen Suchtproblemen, Bildungsferne
   > oder Migrationshintergrund sozial benachteiligt sind und die mit den Möglichkeiten des Eigenbetriebes für Arbeit nicht mehr
@@ -4491,7 +5685,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > Bildungsbegleitung, Casemanagement, Berufs- und Lebensplanung, arbeitsfeldübergreifende Kooperationen, Projekte zum
   > Übergang Schule - Beruf usw. und bedient sich dabei der Vereine/Bildungsträger
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
 
   > Kinder, Jugendliche, Eltern bzw. Elternteile, Personensorgeberechtigte, Multiplikatoren (Integrationskoordinatorin,
   > Begleitausschuss "Prävention" u.a.)
@@ -4541,7 +5735,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
 
   > SGB VIII, §13 (Jugendsozialarbeit, Jugendberufshilfe) und § 14 (erzieherischer Kinder-und Jugendschutz)
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
 
   > SGB VIII, §13 (Jugendsozialarbeit, Jugendberufshilfe) und § 14 (erzieherischer Kinder- und Jugendschutz)
 
@@ -4549,7 +5743,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
 
   > SGB VIII, §13 (Jugendsozialarbeit, Jugendberufshilfe) und § 14 (erzieherischer Kinder- und Jugendschutz)
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
 
   > SGB VIII, §13 (Jugendsozialarbeit, Jugendberufshilfe) und § 14 (erzieherischer Kinder- und Jugendschutz)
 
@@ -4567,7 +5761,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4575,7 +5769,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4618,7 +5812,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > Anzahl 27 30 35 35 35 35
   > Jugendschutz
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
 
   > - Erreichen einer höheren Wirtschaftlichkeit im Aufgabenvollzug
   > - hohe Dienstleistungsqualität für bessere Vermittlung in den ersten Arbeitsmarkt, Verringerung der ansonsten perspektivischen
@@ -4638,7 +5832,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > - Förderung der Eingliederung in die Arbeitswelt und Durchführung von Projekten und Maßnahmen sowie Durchführung von
   > mindestens 10 Maßnahmen des erzieherischen Kinder- und Jugendschutzes, Plätze in Jugendwerkstätten
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
 
   > - Erreichen einer höheren Wirtschaftlichkeit im Aufgabenvollzug
   > - hohe Dienstleistungsqualität für bessere Vermittlung in den ersten Arbeitsmarkt, Verringerung der ansonsten perspektivischen
@@ -4675,7 +5869,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -4694,34 +5888,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > Jugendschutz Anzahl 40 35
   > 9 10 11 11
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 615, Produkt)_
-
-  > Grundzahlen                   Einheit                Plan 2022     Plan 2023        Plan 2024       Plan 2025      Plan 2026
-  >                                           2021
-  > Projektmittel Jugendschutz €             -8.731,00    -50.000,00     -50.000,00       -50.000,00      -50.000,00     -50.000,00
-  > Projektmittel
-  >                               €              -0,00         -0,00          -0,00            -0,00           -0,00          -0,00
-  > Schulsozialarbeit
-  > Projektmittel
-  > berufsvorbereitende           €         -69.674,00    -80.000,00     -80.000,00       -80.000,00      -85.000,00     -85.000,00
-  > Angebote
-  > Schulsozialarbeit an
-  >                               Anzahl            0             0                5                5     unbekannt      unbekannt
-  > Grundschulen
-  > berufsvorbereitende
-  > Angebote für benachteiligte   Anzahl            9            10                11            12              12             12
-  > Jugendliche
-  > geförderte Projekte
-  >                               Anzahl            4            10                11            11              11             11
-  > Jugendschutz
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 591, Produkt)_
 
   > Amtsleiterin Frau Springer 3,205 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
 
   > Amtsleiterin Frau Springer 2,440 VbE
 
@@ -4729,11 +5902,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
 
   > 7,794 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
 
   > 7,840 VbE
 
@@ -4744,6 +5917,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 646, Produkt)_
 
   > 8,275 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 646, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 8,275 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 638, Produkt)_
 
@@ -4758,24 +5936,6 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
 - **2023** – Produkt 36311 – Jugendsozialarbeit _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 62, Vorbericht)_
 
   > In diesem Produkt erhöht sich der Zuschuss im Haushaltsjahr 2023 um 363,90 TEUR.
-  > Ergebnis Ergebnis Ergebnis Ergebnis Plan Plan
-  > EUR
-  > 2018 2019 2020 2021 2022 2023
-  > Anzahl geförderter Projekte Jugendschutz (IST-
-  > 27 40 27 4 10 11
-  > Zahl)
-  > Aufwendungen (527100) 84.236 79.678 61.936 8.731 50.000 50.000
-  > Durchschnitt pro Projekt 3.120 1.992 2.294 2.183 5.000 4.545
-  > Anzahl berufsvorbereitender Angebote für
-  > 6 9 10 9 10 11
-  > benachteiligte Jugendliche (IST-Zahl)
-  > Aufwendungen (531808/533100) 43.236 73.312 75.624 69.674 80.000 80.000
-  > Durchschnitt pro Projekt 7.206 8.146 7.562 7.741 8.000 7.273
-  > Schulsozialarbeit an Grundschulen, Gymnasien,
-  > 2 1 1 0 0 5
-  > Berufsbildenden Schulen (IST-Zahl)
-  > Aufwendungen (531809) 82.683 58.260 32.597 0 0 150.000
-  > Durchschnitt pro Projekt 41.342 58.260 32.597 0 0 30.000
   > Die Haushaltsansätze für die Projekte der Jugendsozialarbeit und den erzieherischen
   > Kinder- und Jugendschutz für das Haushaltsjahr 2023 wurden grundsätzlich nicht erhöht.
   > Allerdings gibt es eine Verschiebung der Fördermittel für Personalkosten ins Personal-
@@ -4808,15 +5968,15 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > auftrages hinzugezogen werden. Ihre Aufgabe besteht darin, Fachkräfte bei der Gefähr-
   > dungs- und Ressourcenabschätzung zu beraten.
 
-- **2024** – Produkt 36311 – Jugendsozialarbeit _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 67, Produkt)_
+- **2024** – Produkt 36311 – Jugendsozialarbeit _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 67, Vorbericht)_
 
   > Die Haushaltsansätze für die Projekte der Jugendsozialarbeit und den erzieherischen Kinderund Jugendschutz wurden für das Haushaltsjahr 2024 nicht erhöht.
 
-- **2024** – Produkt 36311 – Jugendsozialarbeit _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 68, Produkt)_
+- **2024** – Produkt 36311 – Jugendsozialarbeit _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 68, Vorbericht)_
 
   > Gegenüber dem Vorjahr stellt der Landkreis zur Fortführung der Schulsozialarbeit im HHJ 2024 zusätzlich 275,0 TEUR, insgesamt 425,0 TEUR zur Verfügung. Die Finanzierung erfolgt aus Rückstellungen, die ehemals für Bildung und Teilhabe gebildet wurden. Für die Schulsozialarbeit gibt es zunächst über das ESF+-Programm zwei Fördersäulen, die relevant sind. Zunächst sind das die an den Schulen tätigen Schulsozialarbeiter. Diese sind bei Trägern angestellt. Zum anderen gibt es die Netzwerkstelle Schulerfolg im Saalekreis. Diese ist im Jugendamt verortet. Dafür ist ein Verwendungsnachweis gegenüber dem Land zu erbringen. Die erste Förderperiode im laufenden ESF+-Programm läuft von 08/2022 bis 07/2024. Die sich daran anschließende zweite Förderperiode läuft von 08/2024 bis 07/2028. Bis 07/2022 erfolgte die Finanzierung sowohl der Schulsozialarbeiter als auch der Netzwerkstellen ausschließlich über ESF- und Landesmittel. Für den neuen Förderzyklus ab 08/2022 war geplant, dass die Landkreise bzw. kreisfreien Städte sich nach der Richtlinie des Landes Sachsen-Anhalt zu 20 v.H. an der Finanzierung der Schulsozialarbeiter und zu 40 v.H. an der Finanzierung der eigenen Netzwerkstelle beteiligen müssen. Da die Entscheidung durch das Land zur finanziellen Beteiligung der Landkreise jedoch erst Ende 2021 erfolgt ist und folglich die Landkreise entsprechende Kosten nicht in den Haushalten für das Jahr 2022 einplanen konnten, wurde nach zähem Ringen entschieden, dass sich die Landkreise in der ersten Förderperiode an der Finanzierung der Schulsozialarbeiter nicht beteiligen mussten. Es blieb lediglich bei der anteiligen Finanzierung der Netzwerkstelle. Die 30 Schulsozialarbeiterstellen wurden und werden somit zunächst über Landes- und ESF- Mittel weiter gefördert. Im Rahmen der Entscheidung zur Festlegung der ESF+-geförderten Schulsozialarbeiterstellen kam es jedoch zu abweichenden Entscheidungen der Landesjury im Hinblick auf die Bedarfsfeststellung/Priorisierung, die durch den Jugendhilfeausschuss des Landkreises getroffen wurden. Um dies zu korrigieren, fasste der Kreistag den Beschluss (Nr. 226-18/22), dass die 5 Schulen, die auf der Priorisierungsliste des Landkreises auf den ersten 30 Plätzen waren, aber keine Förderung durch ESF bekommen haben, durch Landkreismittel bis 07/2024 gefördert werden. Für das Jahr 2023 sollten daher 150,0 TEUR und für die Monate Januar bis Juli 2024 175,0 TEUR für die Finanzierung der Schulsozialarbeit an diesen 5 Schulen zur Verfügung gestellt werden. Für die zweite Förderperiode ab 08/2024 hat das Land mit Landtagsbeschluss vom 18.05.2022 entschieden, dass eine 20 prozentige Finanzierung durch die Landkreise bei den Schulsozialarbeitern erfolgen muss. Es werden dem Landkreis über das ESF+-Programm grundsätzlich zunächst 30 Stellen Schulsozialarbeiter zur Verfügung gestellt. Für die anteilige Finanzierung dieser 30 Stellen sind im HHJ 2024 für die Monate 08/2024 bis 12/2024 250,0 TEUR geplant. Für die Folgejahre werden unter Berücksichtigung von Tarifsteigerungen jährlich 600,0 TEUR in den Haushalt eingestellt. Grundsätzlich ist festzustellen, dass nach erfolgter SGB VIII-Novelle, Schulsozialarbeit im § 13a SGB VIII gesetzlich verankert wurde. Danach ist Schulsozialarbeit die kontinuierliche Tätigkeit sozialpädagogischer Fachkräfte an der Schule in Zusammenarbeit mit Lehrkräften mit dem Ziel, Schüler in ihrer individuellen, sozialen und schulischen Entwicklung zu fördern, Bildungsbenachteiligungen zu vermeiden und abzubauen, Eltern und Lehrer bei der Erziehung zu beraten und bei Konflikten im Einzelfall zu helfen. Zugleich hat der Bund den Ländern ein landesspezifisches Regelungsrecht dazu eingeräumt. Die aktuelle Rechtslage in Sachsen-Anhalt verortet die Zuständigkeit gemäß Schulgesetz § 1 Abs. 4b in erster Linie im Schulbereich.
 
-- **2025** – 36311 - Jugendsozialarbeit _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 53, Vorbericht)_
+- **2025** – 36311 - Jugendsozialarbeit _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 53, Vorbericht)_
 
   > 36311 - Jugendsozialarbeit
   >
@@ -4848,7 +6008,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > 31261 - Leistungen für Bildung und
   > Teilhabe nach § 28 SGB II
 
-- **2025** – Produkt 36311 - Jugendsozialarbeit _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 70, Vorbericht)_
+- **2025** – Produkt 36311 - Jugendsozialarbeit _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 70, Vorbericht)_
 
   > Produkt 36311 - Jugendsozialarbeit
   > per 31.12.
@@ -5036,7 +6196,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > Projekte Jugendschutz
   > (IST-Zahl)
 
-- **2025** – Produkt 36311 - Jugendsozialarbeit (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 71, Vorbericht)_
+- **2025** – Produkt 36311 - Jugendsozialarbeit (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 71, Vorbericht)_
 
   > Im Produkt 36311 ergibt sich ein Mehrbedarf von 409,2 TEUR. Dieser resultiert aus Mehraufwendungen für die Schulsozialarbeit (SSA) und den Mindererträgen aus der Rückstellung von
   > BuT-Mitteln für SSA. Die benötigten Mittel für die Schulsozialarbeit (insgesamt 600,0 TEUR)
@@ -5074,7 +6234,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > 36342 – Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen
   > 36343 – Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche
 
-- **2025** – Produkt 36311 - Jugendsozialarbeit (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 72, Vorbericht)_
+- **2025** – Produkt 36311 - Jugendsozialarbeit (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 72, Vorbericht)_
 
   > Maßnahmen der Kinder-, Jugend- und Familienhilfe (36321), Hilfen zur Erziehung (36331)
   > Ergebnis
@@ -5331,7 +6491,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   >
   > 16
 
-- **2025** – Produkt 36311 - Jugendsozialarbeit (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 73, Vorbericht)_
+- **2025** – Produkt 36311 - Jugendsozialarbeit (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 73, Vorbericht)_
 
   > Eingliederungshilfen für seelisch behinderte Kinder und Jugendliche (36343)
   > TEUR
@@ -5429,7 +6589,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > Eine Prognose zu den Inobhutnahmen kann nicht abgegeben werden. Die Zahlen der untergebrachten Kinder und Jugendlichen schwankt jährlich. Der Planansatz für die Aufwendungen für
   > die Inobhutnahmen in Pflegefamilien wurde unter Betrachtung der bereits in 2024 ausgereichten Mittel erhöht. Hier ist mit einer längeren Verweildauer in der Inobhutnahmestelle (Pflegefamilie) zu rechnen.
 
-- **2025** – 36311 – 13.0100 – Jugendsozialarbeit – Jugendhilfeberater _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 76, Vorbericht)_
+- **2025** – 36311 – 13.0100 – Jugendsozialarbeit – Jugendhilfeberater _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 76, Vorbericht)_
 
   > 36311 – 13.0100 – Jugendsozialarbeit – Jugendhilfeberater
   > Eigenanteil Landkreis: 13,6 TEUR (Personalkosten: 51,2 TEUR, Sachkosten: 8,2 TEUR,
@@ -5454,7 +6614,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   >
   > -
 
-- **2025** – 36311 – 51.0054 – Familienintegrationscoach III _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 76, Vorbericht)_
+- **2025** – 36311 – 51.0054 – Familienintegrationscoach III _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 76, Vorbericht)_
 
   > 36311 – 51.0054 – Familienintegrationscoach III
   > Eigenanteil Landkreis: 30,2 TEUR (Personalkosten: 166,5 TEUR, Sachkosten: 18,4
@@ -5480,7 +6640,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   >
   > -
 
-- **2025** – 36311 – 51.0061 – Jugendsozialarbeit – Schulsozialarbeit I (Förderperiode 08/202407/2028 _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 76, Vorbericht)_
+- **2025** – 36311 – 51.0061 – Jugendsozialarbeit – Schulsozialarbeit I (Förderperiode 08/202407/2028 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 76, Vorbericht)_
 
   > 36311 – 51.0061 – Jugendsozialarbeit – Schulsozialarbeit I (Förderperiode 08/202407/2028
   > Finanzierung von 3,5 Schulsozialarbeiterstellen einschließlich der Sach- und
@@ -5492,12 +6652,150 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > Eigenanteil 10 v. H. statt bisher 20 v. H.) zur Finanzierung solcher Schulsozialarbeiterstellen zu nutzen, die bereits etabliert sind und zukünftig nicht mehr gefördert
   > werden.
 
-- **2025** – 36311 – 51.0062 – Jugendsozialarbeit – Schulsozialarbeit II (Förderperiode 08/202407/2028 _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 77, Vorbericht)_
+- **2025** – 36311 – 51.0062 – Jugendsozialarbeit – Schulsozialarbeit II (Förderperiode 08/202407/2028 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 77, Vorbericht)_
 
   > 36311 – 51.0062 – Jugendsozialarbeit – Schulsozialarbeit II (Förderperiode 08/202407/2028
   > Eigenanteil Landkreis in Höhe von 10 v.H.: 300,0 TEUR
   > Förderung von 30 Schulsozialarbeiterstellen einschließlich Sach- und Verwaltungskosten
   > im Rahmen des ESF+-Programms.
+
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Projektmittel Jugendschutz | € | -79.678,00 | -80.000,00 | -40.000,00 | -45.000,00 | -50.000,00 | -50.000,00 |
+| Projektmittel Schulsozialarbeit | € | -58.260,00 | -100.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Projektmittel berufsvorbereitende Angebote | € | -73.312,00 | -60.000,00 | -70.000,00 | -75.000,00 | -80.000,00 | -85.000,00 |
+| Schulsozialarbeit an Grundschulen | Anzahl | 110000 |  |  |  |  |  |
+| berufsvorbereitende Angebote für benachteiligte Jugendliche | Anzahl | 98 | 10 | 10 | 10 | 10 |  |
+| geförderte Projekte Jugendschutz | Anzahl | 40 | 35 |  |  |  |  |
+|  |  | 9 | 10 | 11 | 11 |  |  |
+
+- **2023** – Produkt 36311 – Jugendsozialarbeit – In diesem Produkt erhöht sich der Zuschuss im Haushaltsjahr 2023 um 363,90 TEUR. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 62, Vorbericht)_
+
+
+| EUR | Ergebnis | Ergebnis | Ergebnis | Ergebnis | Plan | Plan |
+|---|---|---|---|---|---|---|
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Anzahl geförderter Projekte Jugendschutz (IST- Zahl) | 27 | 40 | 27 | 4 | 10 | 11 |
+| Aufwendungen (527100) | 84.236 | 79.678 | 61.936 | 8.731 | 50.000 | 50.000 |
+| Durchschnitt pro Projekt | 3.120 | 1.992 | 2.294 | 2.183 | 5.000 | 4.545 |
+| Anzahl berufsvorbereitender Angebote für benachteiligte Jugendliche (IST-Zahl) | 6 | 9 | 10 | 9 | 10 | 11 |
+| Aufwendungen (531808/533100) | 43.236 | 73.312 | 75.624 | 69.674 | 80.000 | 80.000 |
+| Durchschnitt pro Projekt | 7.206 | 8.146 | 7.562 | 7.741 | 8.000 | 7.273 |
+| Schulsozialarbeit an Grundschulen, Gymnasien, Berufsbildenden Schulen (IST-Zahl) | 2 | 1 | 1 | 0 | 0 | 5 |
+| Aufwendungen (531809) | 82.683 | 58.260 | 32.597 | 0 | 0 | 150.000 |
+| Durchschnitt pro Projekt | 41.342 | 58.260 | 32.597 | 0 | 0 | 30.000 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 615, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Projektmittel Jugendschutz | € | -8.731,00 | -50.000,00 | -50.000,00 | -50.000,00 | -50.000,00 | -50.000,00 |
+| Projektmittel Schulsozialarbeit | € | -0,00 | -0,00 | -0,00 | -0,00 | -0,00 | -0,00 |
+| Projektmittel berufsvorbereitende Angebote | € | -69.674,00 | -80.000,00 | -80.000,00 | -80.000,00 | -85.000,00 | -85.000,00 |
+| Schulsozialarbeit an Grundschulen | Anzahl | 0 | 0 | 5 | 5 | unbekannt | unbekannt |
+| berufsvorbereitende Angebote für benachteiligte Jugendliche | Anzahl | 9 | 10 | 11 | 12 | 12 | 12 |
+| geförderte Projekte Jugendschutz | Anzahl | 4 | 10 | 11 | 11 | 11 | 11 |
+
+- **2024** – 36311 Kennzahlen [Bild-Tabelle, abgeschrieben] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 67, Vorbericht)_
+
+
+| Kennzahlen | per 31.12. 2020 | per 31.12. 2021 | per 31.12. 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|---|---|---|---|---|
+| Anzahl geförderter Projekte Jugendschutz (IST-Zahl) | 27 | 4 | 8 | 11 | 11 | 11 | 11 | 11 |
+| Mittel aus 527100 | 61.936 € | 8.731 € | 52.188 € | 50.000 € | 40.000 € | 40.000 € | 40.000 € | 40.000 € |
+| Durchschnitt pro Projekt | 2.294 € | 2.183 € | 6.523 € | 4.545 € | 3.636 € | 3.636 € | 3.636 € | 3.636 € |
+| Anzahl berufsvorbereitender Angebote für benachteiligte Jugendliche (IST-Zahl) | 10 | 9 | 8 | 11 | 12 | 12 | 12 | 12 |
+| Mittel aus 531808 (533100) | 75.624 € | 69.674 € | 75.320 € | 80.000 € | 90.000 € | 90.000 € | 90.000 € | 90.000 € |
+| Durchschnitt pro Projekt | 7.562 € | 7.741 € | 9.415 € | 7.273 € | 7.500 € | 7.500 € | 7.500 € | 7.500 € |
+| Schulsozialarbeit an Grundschulen, Gymnasien, Berufsbildenden Schulen (IST-Zahl) | 1 | 0 | 2 | 5 | 35 | 35 | 35 | 35 |
+| Mittel aus 531800 | 32.597 € | 0 € | 26.854 € | 150.000 € | 425.000 € | 600.000 € | 600.000 € | 600.000 € |
+| Durchschnitt pro Projekt | 32.597 € | 0 € | 13.427 € | 30.000 € | 12.143 € | 17.143 € | 17.143 € | 17.143 € |
+
+- **2025** – Tabelle S. 70 Nr. 3 – Produkt 36311 - Jugendsozialarbeit –  Produkt 36311 - Jugendsozialarbeit _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 70, Vorbericht)_
+
+
+| Kennzahlen |  |  |  |  | Plan 2025 |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  | Plan |  |  |  |  |
+|  |  |  |  | 2024 |  |  |  |  |
+| Anzahl geförderter Projekte Jugendschutz (IST-Zahl) |  | 8 | 5 |  | 11 | 11 | 11 | 11 |
+|  |  |  |  | 11 |  |  |  |  |
+| Mittel aus 527100 in EUR ab 2025 aus 531207/51.1003 + 531809/51.1003 |  | 52.187,84 | 8.350,00 |  | 70.000,00 | 72.000,00 | 74.000,00 | 74.000,00 |
+|  |  |  |  | 40.000,00 |  |  |  |  |
+| Durchschnitt pro Projekt in EUR |  | 6.523,48 | 1.670,00 |  | 6.363,64 | 6.545,45 | 6.727,27 | 6.727,27 |
+|  |  |  |  | 3.636,36 |  |  |  |  |
+|  | Anzahl | 8 | 8 |  | 12 | 12 | 12 | 12 |
+|  | berufsvorbereitender |  |  |  |  |  |  |  |
+|  | Angebote für |  |  | 12 |  |  |  |  |
+|  | benachteiligte |  |  |  |  |  |  |  |
+|  | Jugendliche (IST-Zahl) |  |  |  |  |  |  |  |
+| Mittel aus 531808 in EUR |  | 75.320,43 | 91.637,41 |  | 60.000,00 | 60.000,00 | 60.000,00 | 60.000,00 |
+|  |  |  |  | 90.000,00 |  |  |  |  |
+| Durchschnitt pro Projekt in EUR |  | 9.415,05 | 11.454,68 |  | 5.000,00 | 5.000,00 | 5.000,00 | 5.000,00 |
+|  |  |  |  | 7.500,00 |  |  |  |  |
+|  | Schulsozialarbeit an | 2 | 3 |  | 35 | 35 | 35 | 35 |
+|  | Grundschulen, |  |  |  |  |  |  |  |
+|  | Gymnasien, |  |  | 35 |  |  |  |  |
+|  | Berufsbildenden Schulen |  |  |  |  |  |  |  |
+|  | (IST-Zahl) |  |  |  |  |  |  |  |
+| Mittel aus 531809/51.0061 + 51.0062 in EUR |  | 26.854,47 | 132.484,24 |  | 600.000,00 | 600.000,00 | 600.000,00 | 350.000,00 |
+|  |  |  |  | 425.000,00 |  |  |  |  |
+| Durchschnitt pro Projekt in EUR |  | 13.427,24 | 44.161,41 |  | 17.142,86 | 17.142,86 | 17.142,86 | 10.000,00 |
+|  |  |  |  | 12.142,86 |  |  |  |  |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 650, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Projektmittel Jugendschutz | € | -8.350,00 | -40.000,00 | -70.000,00 | -72.000,00 | -74.000,00 | -74.000,00 |
+| Projektmittel Schulsozialarbeit | € | -132.484,24 |  |  | -600.000,00 | -600.000,00 | -350.000,00 |
+| Projektmittel berufsvorbereitende Angebote | € | -91.637,41 | -90.000,00 | -60.000,00 | -60.000,00 | -60.000,00 | -60.000,00 |
+| Schulsozialarbeit an Schulen | Anzahl | 2 | 5 | 35 | 35 | 35 | 35 |
+| berufsvorbereitende Angebote für benachteiligte Jugendliche | Anzahl | 8 | 11 | 12 | 12 | 12 | 12 |
+| geförderte Projekte Jugendschutz | Anzahl | 5 | 11 | 11 | 11 | 11 | 11 |
+
+- **2026** – Tabelle (Bild) Kennzahlen Schulsozialarbeit [aus Bild abgeschrieben] _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 75, Vorbericht)_
+
+
+| Kennzahlen - Schulsozialarbeit | per 31.12. 2022 | per 31.12. 2023 | per 31.12. 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|
+| 51.0061 - Schulsozialarbeit I (Grundschulen, Gymnasien, Berufsbildende Schulen): 100 %ige Förderung - Anzahl Stellen |  |  | 3,5 | 0,5 | 0,5 |
+| 100 %ige Förderung - in EUR |  |  | 206.729,31 | 100.000,00 | 45.000,00 |
+| 40 %ige Förderung - Anzahl |  |  | 0,0 | 3 | 3,0 |
+| 40 %ige Förderung - in EUR |  |  | 0,00 | 200.000,00 | 120.000,00 |
+| 51.0062 - Schulsozialarbeit II (Grundschulen, Gymnasien, Berufsbildende Schulen): 10 %ige Förderung - Anzahl |  |  | 28,5 | 28,5 | 28,5 |
+| 10 %ige Förderung - in EUR |  |  | 85.833,74 | 300.000,00 | 260.000,00 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 646, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte Kinderschutz - §31 KJHG | Anzahl | 5 | 11 | 11 | 11 | 11 | 11 |
+| Projetkmittel Kinderschutz - §31 KJHG | € | -11.178 | -70.000 | -70.000 | -70.000 | -70.000 | -70.000 |
+| Schulsozialarbeit an Schulen | Anzahl | 36 | 36 | 36 | 36 | 36 | 0 |
+| Projektmittel Schulsozialarbeit an Schulen | € | -292.563 | -600.000 | -600.000 | -600.000 | -350.000 | 0 |
+| berufsvorbereitende Angebote für benachteiligte Jugendliche | Anzahl | 7 | 12 | 12 | 12 | 12 | 12 |
+| jährliche Aufwendungen - §31 KJHG | € | -85.052 | -60.000 | -60.000 | -60.000 | -60.000 | -60.000 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 638, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| geförderte Projekte Kinderschutz - §31 KJHG | Anzahl | 4 | 11 | 11 | 11 | 11 | 11 |
+| Projetkmittel Kinderschutz - §31 KJHG | € | -33.010 | -70.000 | -70.000 | -70.000 | -70.000 | -70.000 |
+| berufsvorbereitende Angebote für benachteiligte Jugendliche - § 31 KJHG | Anzahl | 7 | 3 | 3 | 3 | 3 | 3 |
+| jährliche Aufwendungen - §31 KJHG | € | 61.917 | 60.000 | 65.000 | 70.000 | 70.000 | 70.000 |
+| Schulsozialarbeit an Schulen Anzahl Stellen | Anzahl | 32 | 36 | 36 | 36 | 0 | 0 |
+| Projektmittel Schulsozialarbeit an Schulen | € | -292.563 | -380.000 | -393.000 | -241.600 | 0 | 0 |
 
 #### Sonstiges
 
@@ -5506,7 +6804,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
   > Kinder, Jugendliche, Eltern bzw. Elternteile, Personensorgeberechtigte, Multiplikatoren (Integrationskoordinatorin,
   > Begleitausschuss "Prävention" u.a.)
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 503, Produkt)_
 
   > Kinder, Jugendliche, Eltern bzw. Elternteile, Personensorgeberechtigte, Multiplikatoren (Integrationskoordinatorin,
   > Begleitausschuss "Prävention" u.a.)
@@ -5522,7 +6820,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 10 · 2024: 2 · 2025: 16 
 
 ### Produkt 36321 Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe
 
-Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 9 · 2027: 7
+Texte je Jahr: 2020: 8 · 2021: 10 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 10 · 2026: 12 · 2027: 9
 
 #### Beschreibung
 
@@ -5535,7 +6833,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > wesenheit und der Notwendigkeit das Wohl des Kindes zu sichern § 20 SGB VIII)
   > -Absicherung der Erfüllung der Schulpflicht von Kindern bei Abwesenheit der Eltern (§ 21 SGB VIII)
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
 
   > - Sicherung einer Betreuung in einer geeigneten Wohnform für Mütter und Väter, die allein für ein Kind unter sechs Jahren
   >  zu sorgen haben, wenn und solange sie aufgrund ihrer Persönlichkeitsentwicklung diese Form der Unterstützung bei der
@@ -5556,7 +6854,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Mütter, Väter und deren Kinder/Jugendliche, die Angebote zur Förderung der Familienbildung wünschen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
 
   > - Sicherung der Betreuung in einer geeigneten Wohnform für Mütter und Väter, die allein für ein Kind unter sechs Jahren
   > zu sorgen haben, wenn und solange sie aufgrund ihrer Persönlichkeitsentwicklung diese Form der Unterstützung bei der
@@ -5566,7 +6864,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > wesenheit und der Notwendigkeit das Wohl des Kindes zu sichern (§ 20 SGB VIII)
   > - Absicherung der Erfüllung der Schulpflicht von Kindern bei Abwesenheit der Eltern (§ 21 SGB VIII)
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
 
   > Mütter, Väter und deren Kinder/Jugendliche, die Angebote zur Förderung der Familienbildung wünschen
 
@@ -5601,7 +6899,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch, SGB VIII § 16-21, Gesetz zur Familienförderung des Landes Sachsen-
   > Anhalt (FamFöG LSA) §§ 14 und 15
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
 
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch, SGB VIII § 16-21, Gesetz zur Familienförderung des Landes SachsenAnhalt (FamFöG LSA) §§ 14 und 15
 
@@ -5609,7 +6907,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch, SGB VIII § 16-21, Gesetz zur Familienförderung des Landes SachsenAnhalt (FamFöG LSA) §§ 14 und 15
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
 
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch, SGB VIII § 16-21, Gesetz zur Familienförderung des Landes Sachsen-
   > Anhalt (FamFöG LSA) §§ 14 und 15
@@ -5630,7 +6928,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -5638,7 +6936,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -5667,7 +6965,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Transferaufwendungen € -694.409,08 -742.000,00 -792.000,00 -792.000,00 -792.000,00 -792.000,00
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
 
   > - Hilfe und Befähigung von Mutter oder Vater bei einer selbständigen Versorgung ihres Kindes mit dem Ziel, dies wieder
   >  ohne fremde Hilfe zu bewältigen.
@@ -5687,7 +6985,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Ergebnis
   > 2021
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
 
   > - Hilfe und Befähigung von Mutter und/oder Vater bei einer selbständigen Versorgung ihres Kindes mit dem Ziel, dies
   > wieder ohne fremde Hilfe zu bewältigen.
@@ -5716,21 +7014,14 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 594, Produkt)_
-
-  > 2018
-  > Durchschnittl. € -30.033,83 -28.537,46 -30.461,54 -30.461,54 -30.461,54 -30.461,54
-  > Transferaufwendungen je
-  > gemeinsame Wohnform
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > gemeinsame Wohnformen Anzahl 23 25 27 27 27 27
   > Transferaufwendungen € -890.613,00 -792.000,00 -1.150.000,00 -1.170.000,00 -1.180.000,00 -1.120.000,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -5739,25 +7030,6 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > gemeinsame Wohnform
   > € -38.722,00 -31.680,00 -42.593,00 -43.333,00 -43.704,00 -44.444,00
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 618, Produkt)_
-
-  > Grundzahlen                 Einheit
-  >                                          2021
-  >                                                       Plan 2022       Plan 2023        Plan 2024        Plan 2025       Plan 2026
-  > gemeinsame Wohnformen      Anzahl            25,33             23                 25               25             25             25
-  > ambulante Hilfen           Anzahl              4,5                4               5                5                5               5
-  > Transferaufwendungen       €          -1.182.499,43 -1.657.000,00       -1.657.000     -1.667.000,00 -1.667.000,00 -1.667.000,00
-  >                                        Ergebnis
-  > Kennzahlen                  Einheit                   Plan 2022       Plan 2023        Plan 2024        Plan 2025       Plan 2026
-  >                                          2021
-  >                             €            -42.804,00    -65.200,00       -60.000,00       -60.000,00       -60.000,00      -60.000,00
-  > Durchschnittl.
-  > Transferaufwendungen je
-  > gemeinsame Wohnform
-  > Durchschnittl.              €            -21.782,00    -37.500,00       -30.000,00       -32.000,00       -32.000,00      -32.000,00
-  > Transferaufwendungen je
-  > ambulante Hilfe
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 594, Produkt)_
@@ -5765,7 +7037,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Springer 2,930 VbE
   > davon: 0,030 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
 
   > Amtsleiterin Frau Springer 3,030 VbE
   > davon: 0,030 VbE ATZ-Ruhephase
@@ -5774,11 +7046,11 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 3,101 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
 
   > 3,464 VbE
 
@@ -5789,6 +7061,11 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 649, Produkt)_
 
   > 3,418 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 649, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 3,418 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 641, Produkt)_
 
@@ -5815,18 +7092,120 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Für 2020 ist daher eine Erhöhung des Planansatzes von 550,0 TEUR auf 600,0 TEUR für
   > Leistungen in Einrichtungen erforderlich.
 
-- **2026** – Produkt 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Produkt)_
+- **2026** – Produkt 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Vorbericht)_
 
   > Produkt 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe
   >  Soziale Leistungen an natürliche Personen in Einrichtungen/Hilfen für Mütter/Väter-
   > Kinder in Einrichtungen
   > Aktuell steigen die Hilfezahlen wieder. Gründe dafür sind:
 
-- **2026** – Überforderung der jungen Eltern _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Produkt)_
+- **2026** – Überforderung der jungen Eltern _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Vorbericht)_
 
   >  Überforderung der jungen Eltern
   >  Bereits in der Familie geleistete ambulante Hilfe, z.B. eine Familienhilfe nach
   > § 31 SGB VIII, erweisen sich häufig als nicht mehr ausreichend.
+
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 594, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je | € | -30.033,83 | -28.537,46 | -30.461,54 | -30.461,54 | -30.461,54 | -30.461,54 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| gemeinsame Wohnformen | Anzahl | 23 | 25 | 27 | 27 | 27 | 27 |
+| Transferaufwendungen | € | -890.613,00 | -792.000,00 | -1.150.000,00 | -1.170.000,00 | -1.180.000,00 | -1.120.000,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je gemeinsame Wohnform | € | -38.722,00 | -31.680,00 | -42.593,00 | -43.333,00 | -43.704,00 | -44.444,00 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 618, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| gemeinsame Wohnformen | Anzahl | 25,33 | 23 | 25 | 25 | 25 | 25 |
+| ambulante Hilfen | Anzahl | 4,5 | 4 | 5 | 5 | 5 | 5 |
+| Transferaufwendungen | € | -1.182.499,43 | -1.657.000,00 | -1.657.000 | -1.667.000,00 | -1.667.000,00 | -1.667.000,00 |
+
+>
+
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je gemeinsame Wohnform | € | -42.804,00 | -65.200,00 | -60.000,00 | -60.000,00 | -60.000,00 | -60.000,00 |
+| Durchschnittl. Transferaufwendungen je ambulante Hilfe | € | -21.782,00 | -37.500,00 | -30.000,00 | -32.000,00 | -32.000,00 | -32.000,00 |
+
+- **2025** – Tabelle S. 72 Nr. 1 – Produkt 36311 - Jugendsozialarbeit – Maßnahmen der Kinder-, Jugend- und Familienhilfe (36321), Hilfen zur Erziehung (36331) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 72, Vorbericht)_
+
+
+| TEUR | Ergebnis 2020 | Ergebnis 2021 | Ergebnis 2022 | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|---|---|
+| ambulante Hilfen | 3.873,7 | 4.683,6 | 4.167,0 | 4.676,1 | 4.661,0 | 4.758,0 |
+| Fallbestand ambulante Hilfen |  |  |  |  |  |  |
+|  | 332,08 | 333,09 | 288,91 | 276,25 | 294 | 274 |
+| stationäre Hilfe | 12.886,4 | 14.209,0 | 13.891,7 | 15.033,0 | 14.470,0 | 16.620,0 |
+| Fallbestand stationäre Hilfen |  |  |  |  |  |  |
+|  | 232,84 | 249 | 238,34 | 233,5 | 234 | 240 |
+| Pflegekinder | 2.963,1 | 3.125,1 | 3.399,9 | 3.593,0 | 3.832,0 | 4.032,0 |
+| Fallbestand Pflegekinder |  |  |  |  |  |  |
+|  | 226,25 | 241,58 | 248,5 | 250 | 247 | 247 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| gemeinsame Wohnformen | Anzahl | 25,25 | 25 | 25 | 25 | 25 | 25 |
+| ambulante Hilfen | Anzahl | 2,25 | 2 | 0 | 0 | 0 | 0 |
+| Transferaufwendungen | € | -1.348.828,86 | -1.306.000,00 | -1.458.000,00 | -1.458.000,00 | -1.458.000,00 | -1.458.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 654, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je | € | -51.948,25 | -48.000,00 |  |  |  |  |
+| gemeinsame Wohnform Durchschnittl. Transferaufwendungen je ambulante Hilfe | € | -9.752,93 | -50.000,00 | -0,00 | -0,00 | -0,00 | -0,00 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 649, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Stationäre Hilfen - gemeinsame Wohnform Mutter/Vater-Kind | Anzahl | 19 | 25 | 15 | 18 | 18 | 18 |
+| Aufwendungen - Stat. Hilfen | € | -936.660 | -1.450.000 | -1.200.000 | -1.450.000 | -1.450.000 | -1.450.000 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 649, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je stat. Hilfe im Monat | € | -4.108 | -4.800 | -6.670 | -6.710 | -6.710 | -6.710 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 641, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Stationäre Hilfen - gemeinsame Wohnform Mutter/Vater-Kind | Anzahl | 16 | 16 | 16 | 14 | 14 | 14 |
+| Aufwendungen - Stat. Hilfen | € | -935.479 | -1.200.000 | -1.200.000 | -1.200.000 | -1.200.000 | -1.200.000 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 641, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je stat. Hilfe im Monat | € | -4.872 | -6.250 | -6.250 | -7.143 | -7.143 | -7.143 |
 
 #### Sonstiges
 
@@ -5834,7 +7213,7 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Mütter, Väter und deren Kinder/Jugendliche, die Angebote zur Förderung der Familienbildung wünschen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 506, Produkt)_
 
   > Mütter, Väter und deren Kinder/Jugendliche, die Angebote zur Förderung der Familienbildung wünschen
 
@@ -5846,25 +7225,25 @@ Texte je Jahr: 2020: 8 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Mütter, Väter und deren Kinder/Jugendliche, die Angebote zur Förderung der Familienbildung wünschen
 
-### Produkt 36321; 36331; 36341; 36342; 36343 Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe / Hilfen zur Erziehung / Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe § 42 SGB VIII / Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen / Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche
+### Produkt 36321; 36331; 36341; 36342; 36343 Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; Hilfen zur Erziehung; Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe § 42 SGB VIII; Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 3 · 2025: 0 · 2026: 5 · 2027: 0
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 8 · 2025: 0 · 2026: 7 · 2027: 0
 
 #### Erlaeuterung
 
-- **2024** – Zuschussbedarf in EUR _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 69, Produkt)_
+- **2024** – Zuschussbedarf in EUR _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 69, Vorbericht)_
 
   > Vergleich 2023/2024
 
-- **2024** – Eingliederungshilfen für seelisch behinderte Kinder und Jugendliche (36343) _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 70, Produkt)_
+- **2024** – Eingliederungshilfen für seelisch behinderte Kinder und Jugendliche (36343) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 70, Vorbericht)_
 
   > Ab 2021 werden die Zahlen der gewährten Hilfen nicht mehr zum Stichtag = letzter Tag des Monats abgebildet, sondern es wird die Anzahl der Hilfen aufgezeigt, die im Monat liefen. Das bedeutet, dass auch eine Hilfe, die bereits am 20. eines Monats endete, noch in den Kennzahlen erscheint. Wie bereits in den letzten Jahren ist es zum jetzigen Zeitpunkt nicht möglich, für die Produkte 36321, 36331, 36341, 36342 und 36343 solide Planansätze zu bilden. Die Erstellung einer Prognose über Erträge und Aufwendungen bis zum Jahresende 2024 ist besonders in diesen Produkten nicht möglich. Die Hochrechnungen erfolgten auf Grundlage der zum 30.04.2023 durchschnittlichen Fallzahlen und der durchschnittlichen Kostensteigerungen der letzten Jahre unter Berücksichtigung der tariflichen Anpassungen von zu erwartenden Personalkosten im Leistungsentgelt für die stationären sowie ambulanten Hilfen und die zu erwartenden steigenden Betriebskosten im stationären Leistungsbereich. Im Zuge der SGB VIII-Reform zum 10.06.2021 wurde im § 19 Abs. 2 SGB VIII ff. die Möglichkeit neu geregelt, mit Zustimmung des betreuenden Elternteils auch den anderen Elternteil oder eine Person, die für das Kind tatsächlich sorgt, in die Leistung mit einzubeziehen, soweit dies dem Leistungszweck dient, was auch die gemeinsame Betreuung umfassen kann. Bei nicht geeigneter ambulanter Hilfe strebt der ASD immer die Unterbringung von Mutter und/oder Vater und Kind in einer Einrichtung an, welche eine Leistung nach §19 SGB VIII erbringt. Da der Gesetzgeber (KJSG) jetzt die Möglichkeit eröffnet hat, dass Mutter, Vater und Kind gemeinsam in einer Einrichtung untergebracht werden können und sich die Leistungsanbieter darauf einstellen, kann dies im Einzelfall einen Kostenaufwuchs von 100 v.H. bedeuten. Dieser Aspekt wurde bei der Planung einbezogen. Bei den stationären Hilfen zur Erziehung (Produkt 36331) ist von 2019 bis 2021 ein Fallanstieg zu erkennen. Ab dem HHJ 2022 sind die Fallzahlen leicht rückläufig. Ein Hilferückgang bei den ambulanten Hilfen nach § 30 SGB VIII (Betreuungshelfer/Erziehungsbeistand) ist seit 2022 erkennbar.
 
-- **2024** – Eingliederungshilfen für seelisch behinderte Kinder und Jugendliche (36343) _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 71, Produkt)_
+- **2024** – Eingliederungshilfen für seelisch behinderte Kinder und Jugendliche (36343) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 71, Vorbericht)_
 
   > Der Rückgang der Fallzahlen wirkt sich jedoch durch den allgemeinen Kostenanstieg nicht oder kaum mindernd auf die Aufwendungen aus. Bei den Hilfen nach § 33 SGB VIII – Pflegekinder - ist ein leichter Hilfeanstieg ersichtlich. Dieser ist gewollt und ein Ausbau dieser Leistungsstruktur wird angestrebt. Ist das Jugendamt hier erfolgreich, so würde dies einen Kostenrückgang im Leistungsbereich nach § 34 SGB VIII für die Altersgruppe der 0- bis 6jährigen zur Folge haben. Bei den Hilfen für junge Volljährige (Produkt 36341) verzeichnet sich bei den ambulanten Hilfen ein leichter Rückgang der Fälle. Der exorbitante Fallanstieg bei der Unterbringung im Heim ist gestoppt, im betreuten Wohnen ist er gleichbleibend. Mit der Novellierung des SGB VIII haben junge Volljährige ein verstärktes Recht auf Hilfe. So sollen sie geeignete und notwendige Hilfe erhalten, wenn und solange ihre Persönlichkeitsentwicklung eine selbstbestimmte, eigenverantwortliche und selbständige Lebensführung nicht gewährleistet. Die Beendigung einer Hilfe schließt eine erneute Gewährung oder Fortsetzung einer Hilfe auch über das 21. Lebensjahr nicht aus. Dies war bisher nicht der Fall. Die weitere Entwicklung des Fallbestandes kann nicht eingeschätzt werden. In 2022 erfolgten 47 kostenpflichtige Inobhutnahmen in stationären Einrichtungen der Jugendhilfe, das sind 16 weniger als im Vorjahr. Es entstanden Aufwendungen in Höhe von 150,0 TEUR. Die Inobhutnahmen dauerten im Schnitt 11,11 Tage; 2021 = 63 Inobhutnahmen mit durchschnittlich 12,04 Tagen; 2020 = 117 Inobhutnahmen mit durchschnittlich 13,66 Tagen. 2023 wurden bereits 36 Kinder und Jugendliche in Einrichtungen in Obhut genommen, die durchschnittliche Unterbringung dauerte 12,58 Tage. Die weitere Entwicklung für 2023 und die folgenden Jahre ist nicht vorhersehbar. Bei den ambulanten Eingliederungshilfen (Produkt 36343) ist wieder ein Anstieg der Hilfen zu verzeichnen. Die Schulen sind nach der Corona-Pandemie in den regulären Schulbetrieb zurückgekehrt. Die Hilfen für die Schulbegleitung/Integrationshelfer werden wieder vermehrt in Anspruch genommen. Hier ist auch weiterhin mit einem Anstieg der Kosten zu rechnen. Die Ursache liegt in einer zunehmenden Psychiatrisierung der Jugendhilfe und einer anhaltenden und sich verschärfenden Überforderung der Regelsysteme von Kinder und Jugendlichen (Kita, Schule, Hort). Der Rückgang der Eingliederungshilfe im stationärem Bereich der Jugendhilfe begründet sich maßgeblich darin, dass geeignete Angebote bei steigendem Bedarf fehlen. Das heißt, die Kinder und Jugendlichen werden dann im Rahmen des § 34 SGB VIII versorgt und der intensive Bedarf wird über zusätzliche Fachleistungsstunden ausgeglichen.
 
-- **2026** – Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 75, Produkt)_
+- **2026** – Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 75, Vorbericht)_
 
   >  Produkte:
   > 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe
@@ -5880,7 +7259,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 3 · 2025: 0 ·
   > 36343 -5.351.466,71 -5.299.600 -5.943.100 643.500
   > Gesamt -28.056.927,27 -32.294.000 -36.699.200 4.405.200
 
-- **2026** – Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 76, Produkt)_
+- **2026** – Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 76, Vorbericht)_
 
   > Wie bereits in den letzten Jahren ist es zum jetzigen Zeitpunkt nicht möglich, für die Produkte
   > 36321, 36331, 36341, 36342 und 36343 solide Planansätze zu bilden.
@@ -5929,7 +7308,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 3 · 2025: 0 ·
   > steigerungen in den Hilfen ist auch hier mit einem Mehrbedarf zu rechnen. Diese Kosten sind
   > nicht planbar.
 
-- **2026** – Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 77, Produkt)_
+- **2026** – Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 77, Vorbericht)_
 
   > Bei den Hilfen zur Vollzeitpflege gem. § 33 SGB VIII ist auch nach der nunmehr umfassend
   > erfolgten Abgabe von Pflegekindern mit mehrfacher und/oder körperlichen Beeinträchtigungen
@@ -5973,7 +7352,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 3 · 2025: 0 ·
   > Kinder und Jugendliche zu verzeichnen. Entsprechend wurde der Planansatz für 2026 ange-
   > passt.
 
-- **2026** – Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 78, Produkt)_
+- **2026** – Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 78, Vorbericht)_
 
   > Im Jahr 2025 zeichnet sich wieder ein Anstieg der Inobhutnahmen ab. Zum 30.09.2025 waren
   > bereits 68 Kinder und Jugendliche in Einrichtungen der Jugendhilfe im Rahmen einer Inobhut-
@@ -5997,20 +7376,125 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 3 · 2025: 0 ·
   > Aufwendungen 15.032.996 € 16.324.096 € 19.320.000 € 20.400.000 €
   > Fallbestand ø 233,50 231,00 242,00 242,00
 
-- **2026** – Pflegekinder _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 78, Produkt)_
+- **2026** – Pflegekinder _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 78, Vorbericht)_
 
   > Pflegekinder
   > Erträge 1.461.699 € 1.083.521 € 1.387.000 € 1.287.000 €
   > Aufwendungen 3.593.046 € 3.457.724 € 4.032.000 € 4.302.000 €
   > Fallbestand ø 250,00 231,00 247,00 247,00
 
-### Produkt 36321; 36331; 36341; 36343 Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe | Hilfen zur Erziehung | Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe | Eingliederungshilfe für seelisch behinderte
+#### Tabelle
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 4 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
+- **2024** – Zuschussbedarf in EUR (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 69, Vorbericht)_
+
+
+| Produkte | Ergebnis 2022 | Plan 2023 |  | Vergleich<br>2023/2024 |
+|---|---|---|---|---|
+|  |  |  | Plan 2024 |  |
+| 36321 | 1.078.744,79 | 1.624.300 | 1.273.300 | -351.000 |
+| 36331 | 16.698.744,74 | 18.874.300 | 18.893.300 | 19.000 |
+| 36341 | 906.374,43 | 1.309.600 | 744.600 | -565.000 |
+| 36342 | 0,00 | 362.000 | 361.800 | -200 |
+| 36343 | 4.715.309,78 | 4.718.800 | 4.899.300 | 180.500 |
+| Gesamt | 23.399.173,74 | 26.889.000 | 26.172.300 | -716.700 |
+
+- **2024** – Maßnahmen der Kinder-, Jugend- und Familienhilfe (36321), Hilfen zur Erziehung (36331) (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 69, Vorbericht)_
+
+
+| TEUR |  | Ergebnis<br>2019 |  | Ergebnis<br>2020 | Ergebnis<br>2021 | Ergebnis<br>2022 |  | Plan 2023 |  | Plan 2024 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ambulante Hilfen |  | 3.362,6 |  | 3.873,7 | 4.683,6 | 4.167,0 |  | 4.980,0 |  | 4.661,0 |
+|  | Fallbestand |  | 320,50 | 332,08 | 333,09 |  |  |  | 335,00 | 294,00 |
+|  | ambulante Hilfen |  |  |  |  |  | 288,91 |  |  |  |
+| stationäre Hilfe |  | 10.370,4 |  | 12.886,4 | 14.209,0 | 13.891,7 |  | 14.830,0 |  | 14.470,0 |
+|  | Fallbestand |  | 211,99 | 232,84 | 249,00 |  |  |  | 255,00 | 234,00 |
+|  | stationäre Hilfen |  |  |  |  |  | 238,34 |  |  |  |
+| Pflegekinder |  | 2.785,8 |  | 2.963,1 | 3.125,1 | 3.399,9 |  | 3.388,0 |  | 3.832,0 |
+|  | Fallbestand |  | 224,25 | 226,25 | 241,58 |  |  |  | 237,00 | 247,00 |
+|  | Pflegekinder |  |  |  |  |  | 248,50 |  |  |  |
+
+- **2024** – Hilfen für junge Volljährige (36341) (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 69, Vorbericht)_
+
+
+| TEUR |  | Ergebnis<br>2019 |  | Ergebnis<br>2020 | Ergebnis<br>2021 | Ergebnis<br>2022 |  | Plan 2023 |  | Plan 2024 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ambulante Hilfen |  | 137,2 |  | 128,0 | 279,0 | 247,0 |  | 235,0 |  | 235,0 |
+|  | Fallbestand |  | 18,25 | 14,33 | 28,50 |  |  |  |  |  |
+|  | ambulante Hilfen |  |  |  |  |  | 25,25 |  | 27,00 | 23,00 |
+|  | stationäre Hilfe |  | 281,8 | 406,3 | 334,1 |  | 683,2 |  | 1.080,0 | 535,0 |
+|  | Fallbestand |  | 6,41 | 7,75 | 6,67 |  |  |  |  |  |
+|  | stationäre Hilfen |  |  |  |  |  | 14,25 |  | 19,00 | 10,00 |
+| Pflegekinder |  | 211,7 |  | 188,5 | 149,0 | 163,5 |  | 170,0 |  | 180,0 |
+|  | Fallbestand |  | 16,92 | 15,50 | 12,00 |  |  |  |  |  |
+|  | Pflegekinder |  |  |  |  |  | 11,75 |  | 13,00 | 11,00 |
+
+- **2024** – Inobhutnahmen (36342) (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 70, Vorbericht)_
+
+
+| TEUR |  | Ergebnis<br>2019 |  | Ergebnis<br>2020 |  | Ergebnis<br>2021 |  | Ergebnis<br>2022 |  | Plan 2023 |  | Plan 2024 |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| im Heim |  | 298,5 |  | 333,4 |  | 229,4 |  | 150,0 |  | 350,0 |  | 350,0 |  |
+|  | Fallbestand |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | im Heim |  | 77,00 |  | 117,00 |  | 63,00 |  | 47,00 |  | 100,00 |  | 100,00 |
+| in Pflegefamilien |  | 17,8 |  | 6,8 |  | 5,3 |  | 13,9 |  | 17,0 |  | 17,0 |  |
+|  | Fallbestand in |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Pflegefamilien |  | 15,00 |  | 6,00 |  | 10,00 |  | 10,00 |  | 15,00 |  | 15,00 |
+
+- **2024** – Eingliederungshilfen für seelisch behinderte Kinder und Jugendliche (36343) (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 70, Vorbericht)_
+
+
+| TEUR |  | Ergebnis<br>2019 |  | Ergebnis<br>2020 |  | Ergebnis<br>2021 |  | Ergebnis<br>2022 |  | Plan 2023 |  | Plan 2024 |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ambulante Hilfen |  | 949,0 |  | 837,2 |  | 1.078,1 |  | 1.222,3 |  | 1.210,0 |  | 1.400,0 |  |
+|  | Fallbestand |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | ambulante Hilfen |  | 94,33 |  | 96,67 |  | 96,83 |  | 101,33 |  | 105,00 |  | 115,00 |
+| stationäre Hilfe |  | 3.170,3 |  | 3.271,9 |  | 3.418,3 |  | 3.405,5 |  | 3.645,0 |  | 3.635,0 |  |
+|  | Fallbestand |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | stationäre Hilfen |  | 37,25 |  | 38,67 |  | 38,51 |  | 37,25 |  | 42,00 |  | 36,00 |
+
+- **2026** – Tabelle zu: Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 75, Vorbericht)_
+
+
+| Produkte Ergebnis 2024 Plan/Nachtrag 2025 Plan 2026 Vergleich 2025/2026 |  |  |  |  |  |
+|---|---|---|---|---|---|
+|  | 36321 | -911.488,78 | -1.422.800 | -975.800 | -447.000 |
+|  | 36331 | -20.189.072,11 | -24.117.600 | -27.641.600 | 3.524.000 |
+|  | 36341 | -1.147.874,51 | -1.064.000 | -1.353.900 | 289.900 |
+|  | 36342 | -457.025,16 | -390.000 | -784.800 | 394.800 |
+|  | 36343 | -5.351.466,71 | -5.299.600 | -5.943.100 | 643.500 |
+| Gesamt | -28.056.927,27 | -32.294.000 | -36.699.200 | 4.405.200 |  |
+
+- **2026** – Tabelle zu: Produkte: 36321 - Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; 36331 - Hilfen zur Erziehung; 36341 - Hilfen für junge Volljährige,; 36342 - Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen; 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 78, Vorbericht)_
+
+
+| 2023 2024 2025 2026 |  |  |  |  |
+|---|---|---|---|---|
+| Ist 2023 Ist 2024 Planansatz Planansatz |  |  |  |  |
+| Hilfen zur Erziehung - minderjährige |  |  |  |  |
+| (36321, 36331) |  |  |  |  |
+| Erträge | 2.434.832 € | 3.384.120 € | 3.046.000 € | 2.599.000 € |
+| Aufwendungen | 23.302.158 € | 24.451.187 € | 28.360.000 € | 30.930.000 € |
+| Fallbestand ø | 759,75 | 711,00 | 765,00 | 773,00 |
+| ambulante Hilfen |  |  |  |  |
+| Erträge | 570.395 € | 654.695 € | 606.000 € | 262.000 € |
+| Aufwendungen | 4.676.116 € | 4.669.368 € | 5.008.000 € | 6.228.000 € |
+| Fallbestand ø | 276,25 | 249,00 | 276,00 | 284,00 |
+| stationäre Hilfe |  |  |  |  |
+| Erträge | 402.738 € | 1.645.905 € | 1.053.000 € | 1.050.000 € |
+| Aufwendungen | 15.032.996 € | 16.324.096 € | 19.320.000 € | 20.400.000 € |
+| Fallbestand ø | 233,50 | 231,00 | 242,00 | 242,00 |
+| Pflegekinder |  |  |  |  |
+| Erträge | 1.461.699 € | 1.083.521 € | 1.387.000 € | 1.287.000 € |
+| Aufwendungen | 3.593.046 € | 3.457.724 € | 4.032.000 € | 4.302.000 € |
+| Fallbestand ø | 250,00 | 231,00 | 247,00 | 247,00 |
+
+### Produkt 36321; 36331; 36341; 36343 Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe; Hilfen zur Erziehung; Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe; Eingliederungshilfe für seelisch behinderte
+
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 11 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
 
 #### Erlaeuterung
 
-- **2022** – Produkt 36321 – Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe / Produkt 36331 – Hilfen zur Erziehung / Produkt 36341 – Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe / Produkt 36343 – Eingliederungshilfe für seelisch behinderte _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 65, Produkt)_
+- **2022** – Produkt 36321 – Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe / Produkt 36331 – Hilfen zur Erziehung / Produkt 36341 – Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe / Produkt 36343 – Eingliederungshilfe für seelisch behinderte _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 65, Vorbericht)_
 
   >  Produkt 36321 - Weitere Maßnahmen der Kinder-, Jugend- und
   > Familienhilfe
@@ -6059,7 +7543,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 4 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > rungshilfen nach § 35a SGB VIII zuständig sind und die Fallzuständigkeiten intensiver
   > geprüft werden können.
 
-- **2022** – Produkt 36321 – Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe / Produkt 36331 – Hilfen zur Erziehung / Produkt 36341 – Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe / Produkt 36343 – Eingliederungshilfe für seelisch behinderte _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 66, Produkt)_
+- **2022** – Produkt 36321 – Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe / Produkt 36331 – Hilfen zur Erziehung / Produkt 36341 – Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe / Produkt 36343 – Eingliederungshilfe für seelisch behinderte _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 66, Vorbericht)_
 
   > Eingliederungshilfen
   > Ergebnis Ergebnis Ergebnis Ergebnis
@@ -6105,7 +7589,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 4 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > 9 9 15 6 20 15
   > Pflegefamilien
 
-- **2022** – Produkt 36321 – Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe / Produkt 36331 – Hilfen zur Erziehung / Produkt 36341 – Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe / Produkt 36343 – Eingliederungshilfe für seelisch behinderte _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 67, Produkt)_
+- **2022** – Produkt 36321 – Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe / Produkt 36331 – Hilfen zur Erziehung / Produkt 36341 – Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe / Produkt 36343 – Eingliederungshilfe für seelisch behinderte _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 67, Vorbericht)_
 
   > Kennzahlen Ergebnis Ergebnis Ergebnis Ergebnis Plan per 30.06. Plan
   > 2017 2018 2019 2020 2021 2021 2022
@@ -6170,7 +7654,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 4 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > Zusätzlich wurde der § 41a SGB VIII eingefügt. Dieser bestimmt einen Nachbe-
   > treuungsanspruch für junge Volljährige.
 
-- **2022** – Produkt 36321 – Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe / Produkt 36331 – Hilfen zur Erziehung / Produkt 36341 – Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe / Produkt 36343 – Eingliederungshilfe für seelisch behinderte _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 68, Produkt)_
+- **2022** – Produkt 36321 – Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe / Produkt 36331 – Hilfen zur Erziehung / Produkt 36341 – Hilfen für junge Volljährige, Inobhutnahme, Eingliederungshilfe / Produkt 36343 – Eingliederungshilfe für seelisch behinderte _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 68, Vorbericht)_
 
   > Das beinhaltet, dass junge Volljährige innerhalb eines angemessenen Zeitraums nach
   > Beendigung der Hilfe bei der Verselbständigung im notwendigen Umfang und in einer für
@@ -6183,9 +7667,98 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 4 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > damit verbunden steigende Kosten. Schon jetzt zeichnet sich ein Hilfeanstieg bei den
   > ambulanten Leistungen für junge Volljährige ab.
 
+#### Tabelle
+
+- **2022** – Hilfen zur Erziehung _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 65, Vorbericht)_
+
+
+|  | Ergebnis | Ergebnis | Ergebnis | Ergebnis |  |  |
+|---|---|---|---|---|---|---|
+| -TEUR- |  |  |  |  | Plan 2021 | Plan 2022 |
+|  | 2017 | 2018 | 2019 | 2020 |  |  |
+
+- **2022** – Tabelle S. 65 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 65, Vorbericht)_
+
+
+| ambulante Hilfen | 2.498,8 | 2.677,5 | 3.362,6 | 3.872,0 | 4.785,0 |  | 4.920,0 |
+|---|---|---|---|---|---|---|---|
+| Fallbestand ambulante Hilfen | 278,66 | 296,33 | 320,5 | 332,08 | 347 |  | 334 |
+| stationäre Hilfe | 7.073,0 | 9.070,6 | 10.370,4 | 12.866,4 | 12.575,0 |  | 14.430,0 |
+| Fallbestand stationäre Hilfen | 172,83 | 195,92 | 211,99 | 232,84 | 217 |  | 246 |
+| Pflegekinder | 2.546,3 | 2.646,3 | 2.786,8 | 2.963,1 | 3.154,0 |  | 3.274,0 |
+| Fallbestand Pflegekinder | 224,5 | 226,59 | 224,25 | 226,25 | 230 |  | 235 |
+
+- **2022** – Eingliederungshilfen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 66, Vorbericht)_
+
+
+|  | Ergebnis | Ergebnis | Ergebnis | Ergebnis |  |  |
+|---|---|---|---|---|---|---|
+| -TEUR- |  |  |  |  |  |  |
+|  | 2017 | 2018 | 2019 | 2020 | Plan 2021 | Plan 2022 |
+
+- **2022** – Tabelle S. 66 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 66, Vorbericht)_
+
+
+| ambulante Hilfen | 445,3 | 721,1 | 949,0 | 837,2 | 1.050,0 | 1.100,0 |
+|---|---|---|---|---|---|---|
+| Fallbestand ambulante Hilfen | 51 | 75 | 94,33 | 96,67 | 95 | 103 |
+| stationäre Hilfe | 1.642,2 | 1.930,6 | 3.170,3 | 3.271,9 | 3.335,0 | 3.373,0 |
+| Fallbestand stationäre Hilfen | 21,67 | 27,75 | 37,25 | 38,67 | 37 | 38 |
+
+- **2022** – Tabelle S. 66 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 66, Vorbericht)_
+
+
+| ambulante Hilfen | 91,5 | 135,5 | 137,2 | 128,0 | 188,2 | 190,0 |
+|---|---|---|---|---|---|---|
+| Fallbestand ambulante Hilfen | 12,08 | 17,25 | 18,25 | 14,33 | 20 | 27 |
+| stationäre Hilfe | 211,2 | 172,6 | 281,8 | 406,3 | 420,0 | 395,0 |
+| Fallbestand stationäre Hilfen | 6,09 | 4,75 | 6,41 | 7,75 | 8 | 7 |
+| Pflegekinder | 148,3 | 156,5 | 211,7 | 190,4 | 251,0 | 161,0 |
+| Fallbestand Pflegekinder | 12,42 | 12,83 | 16,92 | 15,5 | 15 | 13 |
+
+- **2022** – Tabelle S. 66 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 66, Vorbericht)_
+
+
+| im Heim | 226,6 | 382,0 | 298,5 | 333,4 | 310,0 | 310,0 |
+|---|---|---|---|---|---|---|
+| Fallbestand im Heim | 46 | 68 | 77 | 117 | 60 | 100 |
+| in Pflegefamilien | 19,5 | 10,0 | 17,8 | 6,8 | 20,0 | 10,0 |
+| Fallbestand in |  |  |  |  |  |  |
+|  | 9 | 9 | 15 | 6 | 20 | 15 |
+| Pflegefamilien |  |  |  |  |  |  |
+
+- **2022** – Tabelle S. 67 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 67, Vorbericht)_
+
+
+| Kennzahlen |  | Ergebnis |  |  | Ergebnis |  |  | Ergebnis |  |  | Ergebnis |  |  | Plan |  |  | per 30.06. |  |  | Plan |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | 2017 |  |  | 2018 |  |  | 2019 |  |  | 2020 |  |  | 2021 |  |  | 2021 |  |  | 2022 |  |
+| Gemeinsame Wohnform für Mütter/ Väter + Kinder stationär |  | 16,58 |  |  | 13,92 |  |  | 19,17 |  |  | 23,00 |  |  | 20,00 |  |  | 28,00 |  |  | 25,00 |  |
+| Gemeinsame Wohnform für Mütter/ Väter + Kinder ambulant |  | neu ab 2018 |  |  | 9,33 |  |  | 4,08 |  |  | 3,75 |  |  | 7,00 |  |  | 4,00 |  |  | 4,00 |  |
+| Erziehungsbeistand / Betreuungshelfer |  | 77,83 |  |  | 87,75 |  |  | 88,67 |  |  | 89,67 |  |  | 100,00 |  |  | 96,17 |  |  | 92,00 |  |
+| Sozialpäd. Familienhilfe |  | 186,00 |  |  | 186,50 |  |  | 205,25 |  |  | 215,25 |  |  | 215,00 |  |  | 221,83 |  |  | 220,00 |  |
+| Triple P / Clearing / AFT |  | 8,25 |  |  | 9,42 |  |  | 18,42 |  |  | 19,33 |  |  | 20,00 |  |  | 13,50 |  |  | 13,00 |  |
+|  |  | 188,42 / |  |  | 200,92 / |  |  | 201,75 / |  |  | 199,42 / |  |  |  |  |  | 203,33 / |  |  | 205,00 / |  |
+| Vollzeitpflege / KE an andere JÄ - minderj. Pflegekinder |  | 36,08 |  |  | 25,67 |  |  | 22,50 |  |  | 26,83 |  |  | 200 / 30 |  |  | 31,5 |  |  | 30,00 |  |
+| Tagesgruppe |  | 42,67 |  |  | 41,75 |  |  | 44,00 |  |  | 45,17 |  |  | 47,00 |  |  | 49,50 |  |  | 50,00 |  |
+| Heimerziehung / sonst. betreute Wohnform - |  | 96,58 / |  |  | 119,58 / |  |  | 130,00 / |  |  | 150,42 / |  |  |  |  |  | 158,67 / |  |  | 155,00 / |  |
+| Minderjährige |  | 17,00 |  |  | 20,67 |  |  | 17,75 |  |  | 14,25 |  |  | 140 / 10 |  |  | 16,00 |  |  | 16,00 |  |
+| Intensive sozialp. Einzelbetreuung |  | 4,83 |  |  | 2,75 |  |  | 3,92 |  |  | 4,08 |  |  | 5,00 |  |  | 5,33 |  |  | 5,00 |  |
+| Vollzeitpflege / vollj. Pflegekinder |  | 12,42 |  |  | 12,83 |  |  | 16,92 |  |  | 15,50 |  |  | 15,00 |  |  | 12,67 |  |  | 13,00 |  |
+| ambul. Eingliederungshilfe - seel. Behinderte |  | 42,00 |  |  | 75,25 |  |  | 94,33 |  |  | 96,67 |  |  | 95,00 |  |  | 102,50 |  |  | 103,00 |  |
+| stationäre Eingliederungshilfe - minderj. / vollj. - seel. |  |  |  |  |  |  |  |  |  |  |  |  |  | 32,00 / |  |  |  |  |  | 33,00 / |  |
+|  |  | 18,92 / 2,75 |  |  | 20,17 / 6,08 |  |  | 30,33 / 4,67 |  |  | 32,00 / 5,17 |  |  |  |  |  | 32,5 / 3,17 |  |  |  |  |
+| Behinderte |  |  |  |  |  |  |  |  |  |  |  |  |  | 3,00 |  |  |  |  |  | 3,00 |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | 18,00 / |  |  |  |  |  | 25,00 / |  |
+| Betreuungshelfer/Nachbetreuung / ISE - Volljährige |  | 11,50 / 0,58 |  |  | 15,33 / 1,92 |  |  | 17,33 / 1,00 |  |  | 13,75 / 0,58 |  |  |  |  |  | 24,00 / 1,00 |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2,00 |  |  |  |  |  | 2,00 |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | 3,00 / |  |  |  |  |  |  |  |
+| Heimerziehung / sonst. betreute Wohnform - Volljährige |  | 2,17 / 3,92 |  |  | 1,25 / 3,50 |  |  | 2,25 / 4,00 |  |  | 2,75 / 5,00 |  |  |  |  |  | 0,83 / 4,00 |  |  | 2,00 / 5,00 |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | 5,00 |  |  |  |  |  |  |  |
+
 ### Produkt 36331 Hilfen zur Erziehung
 
-Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 10 · 2027: 7
+Texte je Jahr: 2020: 13 · 2021: 11 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 11 · 2026: 13 · 2027: 9
 
 #### Beschreibung
 
@@ -6210,7 +7783,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > § 35 Intensive sozialpädagogische Unterstützung zur sozialen Integration und eigenständigen Lebensführung entsprechend
   > der individuellen Lebensbedürfnisse
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
 
   > SGB VIII:
   > § 27 Sicherung des Rechtsanspruches der Personensorgeberechtigten auf Hilfe zur Erziehung, wenn eine dem Wohle
@@ -6263,7 +7836,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > Eltern, Personensorgeberechtigte, Vormünder, Pfleger, Kinder, Jugendliche, junge Volljährige (bis 21 Jahre), Pflegeeltern,
   > Großeltern und Verwandte
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
 
   > SGB VIII:
   > § 27 Sicherung des Rechtsanspruches der Personensorgeberechtigten auf Hilfe zur Erziehung, wenn eine dem Wohle
@@ -6288,7 +7861,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > § 35 Intensive sozialpädagogische Unterstützung zur sozialen Integration und eigenständigen Lebensführung entsprechend
   > der individuellen Lebensbedürfnisse
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
 
   > Eltern, Personensorgeberechtigte, Vormünder, Pfleger, Kinder, Jugendliche, junge Volljährige (bis 21 Jahre), Pflegeeltern,
   > Großeltern und Verwandte
@@ -6355,7 +7928,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > Grundgesetz Artikel 6, SGB I und X ,§§ 27 bis 36 SGB VIII, Bürgerliches Gesetzbuch, FamFG vom 01.09.2009, BKiSCHG
   > vom 22.12.2011; Dienstanweisungen: JA/W 04/2007/F
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
 
   > Grundgesetz Artikel 6, SGB I und X ,§§ 27 bis 36 SGB VIII, Bürgerliches Gesetzbuch, FamFG vom 01.09.2009, BKiSCHG
   > vom 22.12.2011; Dienstanweisungen: JA/W 04/2007/F; RdErl. des MS vom 12.07.2001 - 55.21-51171; § 20 FamBeFöG LSA;
@@ -6367,7 +7940,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > 22.12.2011; Dienstanweisungen: JA/W 04/2007/F RdErl. des MS vom 12.07.2001 - 55.21-51171;
   > § 20 FamBeFöG LSA; Sachausgabenkatalog für soziale Beratungsdienstleistungen (Beratungsstellen); Verträge mit Trägern
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
 
   > Grundgesetz Artikel 6, SGB I und X ,§§ 27 bis 36 SGB VIII, Bürgerliches Gesetzbuch, FamFG vom 01.09.2009, BKiSCHG vom
   > 22.12.2011; Dienstanweisungen: JA/W 04/2007/F RdErl. des MS vom 12.07.2001 - 55.21-51171;
@@ -6393,7 +7966,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -6401,7 +7974,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -6441,7 +8014,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > Transferaufwendungen Produkt € -13.703.573,30 -12.852.000,00. -15.715.600,00 -16.130.000,00 -16.440.000,00 -16.658.000,00
   > Ergebnis
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
 
   > - Befähigung der Eltern durch Trainieren von Erziehungsmethoden im Umgang mit dem Kind oder der Eltern untereinander
   > - Erziehungsfähigkeiten der Eltern stärken und positiv verändern
@@ -6478,7 +8051,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > - Bewilligungen von "stationären Hilfen" jeweils auf Zeiträume von 1 bis 2 Jahre befristen
   > - Ausbau des Pflegekinderwesens durch zusätzliche Gewinnung von Pflegeeltern
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
 
   > - Befähigung der Eltern durch Trainieren von Erziehungsmethoden im Umgang mit dem Kind oder der Eltern untereinander
   > - Erziehungsfähigkeiten der Eltern stärken und positiv verändern
@@ -6541,12 +8114,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 597, Produkt)_
-
-  > 2018
-  > Transferaufwandsquote € 85,71 84,65 86,06 86,28 86,76 86,89
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6555,25 +8123,11 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > € -15.780.607,00 -15.907.700,00 -19.159.900,00 -20.528.800,00 -21.788.800,00 -22.071.800,00
   > Transferaufwendungen Produkt € -15.604.009,00 -15.715.600,00 -18.964.000,00 -20.332.000,00 -21.597.000,00 -21.880.000,00
 
-- **2021** – Kennzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
 
   > Kennzahlen Einheit Ergebnis
   > 2018 Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023
   > Transferaufwandsquote € 98,88 98,79 98,98 99,04 99,12 99,13
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 621, Produkt)_
-
-  > Grundzahlen                        Einheit
-  >                                                  2021
-  >                                                         Plan 2022               Plan 2023        Plan 2024        Plan 2025        Plan 2026
-  >  Gesamtaufwendungen Produkt
-  >                                 €         -21.559.105.,25      -21.172.800,00   -21.764.800,00   -22.403.600,00   -22.642.600,00   -22.701.600,00
-  >  ohne Personalkosten
-  >  Transferaufwendungen Produkt   €             -20.835.177,74   -20.974.000,00   -21.541.000,00   -22.180.000,00   -22.419.000,00   -22.478.000,00
-  >                                                Ergebnis
-  >  Kennzahlen                         Einheit             Plan 2022               Plan 2023        Plan 2024        Plan 2025        Plan 2026
-  >                                                  2021
-  > Transferaufwandsqoute           €                     99,02           99,06            98,97           99,00             99,01             99,02
 
 #### Personal
 
@@ -6582,7 +8136,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > Amtsleiterin Frau Springer 31,813 VbE
   > davon: 0,760 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
 
   > Amtsleiterin Frau Springer 31,993VbE
   > davon: 0,760 VbE ATZ-Ruhephase
@@ -6591,11 +8145,11 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
 
   > 30,612 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
 
   > 34,289 VbE
 
@@ -6606,6 +8160,11 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 652, Produkt)_
 
   > 34,063 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 652, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 34,063 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 644, Produkt)_
 
@@ -6702,7 +8261,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > -
   > Ist 2016 Ist 2017 Ist 2018 Plan 2019 Plan 2020 Pflegekinder
 
-- **2025** – Produkt 36331 Hilfen zur Erziehung _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 14, Vorbericht)_
+- **2025** – Produkt 36331 Hilfen zur Erziehung _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 14, Vorbericht)_
 
   > Produkt 36331 Hilfen zur Erziehung
   > Die Aufwendungen für soziale Leistungen an natürliche Personen in Einrichtungen erhöhen
@@ -6717,17 +8276,17 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > Einrichtungen der Kinder- und Jugendhilfe, erhöhte Lebenshaltungskosten sowie steigende
   > Lebensmittelpreise und Energiekosten auf die Kostensätze der Träger aus.
 
-- **2026** – Produkt 36331 - Hilfen zur Erziehung _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Produkt)_
+- **2026** – Produkt 36331 - Hilfen zur Erziehung _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 12, Vorbericht)_
 
   > Produkt 36331 - Hilfen zur Erziehung
   >  Soziale Leistungen an natürliche Personen in Einrichtungen/Heimerziehung für
   > Minderjährige
 
-- **2026** – Produkt 36331 - Hilfen zur Erziehung _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 13, Produkt)_
+- **2026** – Produkt 36331 - Hilfen zur Erziehung _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 13, Vorbericht)_
 
   > Aktuell steigen die Hilfezahlen wieder. Gründe dafür sind:
 
-- **2026** – Überforderung von Eltern _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 13, Produkt)_
+- **2026** – Überforderung von Eltern _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 13, Vorbericht)_
 
   >  Überforderung von Eltern
   >  Bereits in der Familie geleistete ambulante Hilfen zur Erziehung erweisen sich als
@@ -6743,6 +8302,146 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   >  Anstieg des Drogenkonsums (besonders Kokain und Crystal) verbunden mit
   > Beschaffungskriminalität
 
+#### Tabelle
+
+- **2020** – Hilfen zur Erziehung/ Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 57, Vorbericht)_
+
+
+| -TEUR- |  | Plan 2019 | Plan 2020 |
+|---|---|---|---|
+| Ist 2016 | Ist 2017 | Ist 2018 |  |
+
+- **2020** – -TEUR- Ist 2016 Ist 2017 Ist 2018 Plan 2019 Plan 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 57, Vorbericht)_
+
+
+| ambulante Hilfen | 2.575,6 | 2.498,8 | 2.677,5 | 2.917,0 | 2.946,0 |
+|---|---|---|---|---|---|
+| Fallbestand ambulante Hilfen | 290,34 | 278,66 | 296,33 | 304,00 | 330,00 |
+| stationäre Hilfe | 6.444,7 | 7.073,0 | 9.070,6 | 7.450,0 | 9.740,0 |
+| Fallbestand stationäre Hilfen | 170,74 | 172,83 | 195,92 | 181,00 | 206,00 |
+| Pflegekinder | 2.232,7 | 2.546,3 | 2.646,3 | 3.611,0 | 3.815,6 |
+| Fallbestand Pflegekinder | 214,42 | 224,50 | 226,59 | 235,00 | 240,00 |
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 597, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Transferaufwandsquote | € | 85,71 | 84,65 | 86,06 | 86,28 | 86,76 | 86,89 |
+
+- **2021** – Erziehungsberatung, Kennzahlen 2015–2024 (Bild-Tabelle) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 65, Vorbericht)_
+
+
+| Kennzahl | 2015 | 2016 | 2017 | 2018 | 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Fälle alle | 891 | 952 | 905 | 858 | 884 | 1.200 | 1.200 | 1.200 | 1.200 | 1.200 |
+| Fälle neu | 645 | 693 | 669 | 599 | 615 | 900 | 900 | 900 | 900 | 900 |
+| Kontakteinheiten* | 4.787 | 5.084 | 4.911 | 4.532 | 4.949 | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 |
+| Aufwendungen | 449.290 € | 482.744 € | 535.308 € | 559.592 € | 574.571 € | 575.000 € | 705.000 € | 725.000 € | 743.000 € | 762.000 € |
+| Zuweisung vom Land | 0 € | 53.228 € | 53.470 € | 54.073 € | 62.321 € | 63.200 € | 63.200 € | 63.200 € | 63.200 € | 63.200 € |
+| Eigenmittel Landkreis Saalekreis | 449.290 € | 429.517 € | 481.838 € | 505.519 € | 512.250 € | 511.800 € | 641.800 € | 661.800 € | 679.800 € | 698.800 € |
+
+> *1 Kontakteinheit = 30 Minuten Vor- und Nachbereitung + 60 Minuten Klientenkontakt
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt ohne Personalkosten | € | -15.780.607,00 | -15.907.700,00 | -19.159.900,00 | -20.528.800,00 | -21.788.800,00 | -22.071.800,00 |
+| Transferaufwendungen Produkt | € | -15.604.009,00 | -15.715.600,00 | -18.964.000,00 | -20.332.000,00 | -21.597.000,00 | -21.880.000,00 |
+
+- **2021** – Kennzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Transferaufwandsquote | € | 98,88 | 98,79 | 98,98 | 99,04 | 99,12 | 99,13 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 621, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt ohne Personalkosten | € | -21.559.105.,25 | -21.172.800,00 | -21.764.800,00 | -22.403.600,00 | -22.642.600,00 |  |
+| Transferaufwendungen Produkt | € | -20.835.177,74 | -20.974.000,00 | -21.541.000,00 | -22.180.000,00 | -22.419.000,00 |  |
+| Kennzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+
+- **2025** – Tabelle als Bild – Hilfen zur Erziehung u. a. (Produkte 36321–36343), Ergebnis 2023 / Plan 2024 / Plan 2025 _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 71, Vorbericht)_
+
+
+| Produkte | Ergebnis 2023 | Plan 2024 | Plan 2025 | Vergleich 2024/2025 |
+|---|---|---|---|---|
+| 36321 | 1.320.899,57 | 1.272.800 | 1.422.800 | -150.000 |
+| 36331 | 19.420.307,61 | 18.856.300 | 22.119.200 | -3.262.900 |
+| 36341 | 418.833,16 | 744.000 | 1.064.000 | -320.000 |
+| 36342 | 388.291,71 | 361.800 | 390.000 | -28.200 |
+| 36343 | 4.642.218,90 | 4.899.300 | 5.299.600 | -400.300 |
+| Gesamt | 26.190.550,95 | 26.134.200 | 30.295.600 | -4.161.400 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt ohne Personalkosten | € | -22.418.691,41 | -21.861.300,00 | -24.178.200,00 | -25.073.200,00 | -25.418.200,00 | -25.793.200,00 |
+| Transferaufwendungen Produkt | € | -21.953.329,32 | -21.657.000,00 | -23.952.000,00 | -24.847.000,00 | -25.192.000,00 | -25.567.000,00 |
+
+- **2025** – Kennzahlen – Kennzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 657, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Transferaufwandsqoute | € | 99,23 | 98,90 | 99,06 | 99,12 | 99,13 | 99,14 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 653, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Ambulante Hilfen zur Erziehung | Anzahl | 249 | 276 | 284 | 280 | 280 | 280 |
+| Aufwendungen - Ambulante Hilfen zur Erziehung | € | -4.669.368 | -5.008.000 | -5.778.000 | -5.700.000 | -5.724.000 | -5.748.000 |
+| Sationäre Hilfen zur Erziehung | Anzahl | 231 | 242 | 231 | 233 | 233 | 233 |
+| Aufwendungen - Stationäre Hilfen zur Erziehung | € | -16.324.096 | -17.320.000 | -19.770.000 | -20.020.000 | -20.020.000 | -20.020.000 |
+| Pflegkinder - minderjährig | Anzahl | 231 | 247 | 247 | 247 | 247 | 247 |
+| Aufwendungen - Pflegekinder - minderjährig | € | -3.457.724 | -4.032.000 | -4.182.000 | -4.482.000 | -4.782.000 | -5.112.000 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 653, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je ambulante Hilfe im Monat | € | -1.563 | -1.512 | -1.695 | -1.696 | -1.704 | -1.711 |
+| durchschn. Aufwendungen je stationäre Hilfe im Monat | € | -5.889 | -5.964 | -7.132 | -7.160 | -7.160 | -7.160 |
+| durchschn. Aufwendungen je Pflegekind im Monat | € | -1.247 | -1.360 | -1.411 | -1.512 | -1.613 | -1.725 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 645, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Ambulante Hilfen zur Erziehung | Anzahl | 265 | 284 | 280 | 280 | 280 | 280 |
+| Aufwendungen - Ambulante Hilfen zur Erziehung | € | -5.650.077 | -6.228.000 | 6.928.000 | -6.952.000 | -6.976.000 | -7.003.000 |
+| Sationäre Hilfen zur Erziehung | Anzahl | 247 | 242 | 268 | 268 | 268 | 268 |
+| Aufwendungen - Stationäre Hilfen zur Erziehung | € | -19.339.355 | -22.530.000 | -24.500.000 | -26.630.000 | -29.250.000 | -32.190.000 |
+| Pflegkinder - minderjährig | Anzahl | 225 | 247 | 218 | 218 | 218 | 218 |
+| Aufwendungen - Pflegekinder - minderjährig | € | -4.328.225 | -4.302.000 | -4.392.000 | -4.570.000 | -4.757.000 | -4.952.000 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 645, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je ambulante Hilfe im Monat | € | -1.777 | -1.827 | -2.062 | -2.069 | -2.076 | -2.084 |
+| durchschn. Aufwendungen je stationäre Hilfe im Monat | € | -6.525 | -7.758 | -7.618 | -8.280 | -9.095 | -10.009 |
+| durchschn. Aufwendungen je Pflegekind im Monat | € | -1.603 | -1.451 | -1.679 | -1.747 | -1.818 | -1.893 |
+
+#### Abbildung
+
+- **2020** – Diagramme Hilfe zur Erziehung: Fallbestand und Aufwendungen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 57, Vorbericht)_
+
+  > Diagramme „Fallbestand“ (Linien) und „Aufwendungen“ (Säulen) zu ambulanten Hilfen, stationären Hilfen und Pflegekindern bzw. Hilfeart der Seite; stellen die Tabelle darüber dar. Werte siehe Tabelle.
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 597, Produkt)_
@@ -6750,7 +8449,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
   > Eltern, Personensorgeberechtigte, Vormünder, Pfleger, Kinder, Jugendliche, junge Volljährige (bis 21 Jahre), Pflegeeltern,
   > Großeltern und Verwandte
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 509, Produkt)_
 
   > Eltern, Personensorgeberechtigte, Vormünder, Pfleger, Kinder, Jugendliche, junge Volljährige (bis 21 Jahre), Pflegeeltern,
   > Großeltern und Verwandte
@@ -6766,7 +8465,7 @@ Texte je Jahr: 2020: 10 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 �
 
 ### Produkt 36332 Hilfen für unbegleitete minderjährige Flüchtlinge
 
-Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 · 2026: 14 · 2027: 12
+Texte je Jahr: 2020: 9 · 2021: 9 · 2022: 2 · 2023: 10 · 2024: 5 · 2025: 10 · 2026: 18 · 2027: 15
 
 #### Beschreibung
 
@@ -6777,7 +8476,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > Zusatzleistungen wie Deutschkurse, Dolmetscherkosten usw.
   > Kostenerstattung vom Land Sachsen-Anhalt
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
 
   > Aufnahme, Inobhutnahme, Clearing, Familienzusammenführung mit der Familie und/oder Heimunterbringung von
   > unbegleiteten minderjährigen Ausländern (UMA)
@@ -6795,14 +8494,14 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
 
   > Unbegleitete ausländische Kinder oder Jugendliche
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
 
   > Aufnahme, Inobhutnahme, Clearing, Familienzusammenführung mit der Familie und/oder Heimunterbringung von
   > unbegleiteten minderjährigen Ausländern (UMA)
   > Zusatzleistungen wie Deutschkurse, Dolmetscherkosten usw.
   > Kostenerstattung vom Land Sachsen-Anhalt
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
 
   > Unbegleitete ausländische Kinder oder Jugendliche
 
@@ -6832,7 +8531,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > Arbeit und Soziales des Landes Sachsen-Anhalt und dem örtlichen Träger der öffentlichen Jugendhilfe über die Aufnahme
   > unbegleiteter ausländischer Kinder oder Jugendlichen in den Landkreisen und kreisfreien Städten
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
 
   > §§ 30, 31, 34, 35, 35a, 36, 41 und 42 (speziell 42a-f) SGB VIII, Verwaltungsvereinbarung zwischen dem Ministerium für
   > Arbeit und Soziales des Landes Sachsen-Anhalt und dem örtlichen Träger der öffentlichen Jugendhilfe über die Aufnahme
@@ -6844,7 +8543,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > Arbeit und Soziales des Landes Sachsen-Anhalt und dem örtlichen Träger der öffentlichen Jugendhilfe über die Aufnahme
   > unbegleiteter ausländischer Kinder oder Jugendlichen in den Landkreisen und kreisfreien Städten
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
 
   > §§ 30, 31, 34, 35, 35a, 36, 41 und 42, speziell 42a-f SGB VIII, Verwaltungsvereinbarung zwischen dem Ministerium für
   > Arbeit und Soziales des Landes Sachsen-Anhalt und dem örtlichen Träger der öffentlichen Jugendhilfe über die Aufnahme
@@ -6868,7 +8567,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6876,7 +8575,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
 
   > 100% Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -6902,7 +8601,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > € 3.040.596,92 3.289.500,00 3.051.250,00 2.972.550,00 2.094.750,00 1.944.750,00
   > Produkt (ohne Personalk.)
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
 
   > Aufnahme von unbegleiteten ausländischen Kindern und Jugendlichen; Inobhutnahme, Clearing, zeitnahe Familienzusammenführung mit der Familie; Förderung der Integration der unbegleiteten ausländischen Kinder oder Jugendlichen
 
@@ -6910,7 +8609,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
 
   > Aufnahme von unbegleiteten ausländischen Kindern und Jugendlichen; Inobhutnahme, Clearing, zeitnahe Familienzusammenführung mit der Familie; Förderung der Integration der unbegleiteten ausländischen Kinder oder Jugendlichen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
 
   > Aufnahme von unbegleiteten ausländischen Kindern und Jugendlichen; Inobhutnahme, Clearing, zeitnahe Familienzu-
   > sammenführung mit der Familie; Förderung der Integration der unbegleiteten ausländischen Kinder oder Jugendlichen
@@ -6927,7 +8626,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -6936,23 +8635,13 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > Produkt (ohne Personalk.)
   > € -1.614.144,30 -3.123.700,00 -2.072.700,00 -2.070.200,00 -1.862.800,00 -1.862.800,00
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 625, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                          2021
-  >                                                    Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Transferaufwendungen         €         -915.201,84 -1.663.200,00 -1.950.200,00 -1.880.200,00 -1.880.200,00 -1.880.200,00
-  > Gesamtaufwendungen
-  >                              €         -952.192,49 -1.771.800,00 -2.057.300,00 -1.987.300,00 -1.987.300,00 -1.987.300,00
-  > Produkt (ohne Personalk.)
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 601, Produkt)_
 
   > Amtsleiterin Frau Springer 5,500 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
 
   > Amtsleiterin Frau Springer 5,500 VbE
 
@@ -6960,11 +8649,11 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
 
   > 1,545 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
 
   > 1,873 VbE
 
@@ -6975,6 +8664,11 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 657, Produkt)_
 
   > 1,846 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 657, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 1,846 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 649, Produkt)_
 
@@ -7007,7 +8701,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > Für jeden neu aufgenommenen UMA wird eine Verwaltungskostenpauschale in Höhe von
   > 2.500 EUR gezahlt.
 
-- **2022** – Produkt 36332 – Hilfen für unbegleitete minderjährige Flüchtlinge (UMA) _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 68, Produkt)_
+- **2022** – Produkt 36332 – Hilfen für unbegleitete minderjährige Flüchtlinge (UMA) _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 68, Vorbericht)_
 
   >  Produkt 36332 - Hilfen für unbegleitete minderjährige Flüchtlinge (UMA)
   > Ergebnis Ergebnis Ergebnis Ergebnis Plan 30.06. Plan
@@ -7048,28 +8742,6 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
 
 - **2023** – Produkt 36332 - Hilfen für unbegleitete minderjährige Flüchtlinge (UMA) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 66, Vorbericht)_
 
-  > Ergebnis Ergebnis Ergebnis Plan 30.06. Plan Plan
-  > Kennzahlen
-  > 2018 2019 2020 2021 2021 2022 2023
-  > Inobhutnahmen §42 kumuliert 13 15 11 5 10 10 10
-  > Inobhutnahmen §42a 0 0 0 0 6 5 5
-  > Heimunterbringung - minderjährige 30,75 18,83 8,75 10 6,67 7 7
-  > Betreutes Wohnen - minderjährige 11,17 0,25 0,92 2 1,17 2 2
-  > Heimunterbringung - volljährige 1,75 1,5 1,08 1 0,67 1 1
-  > Betreutes Wohnen - volljährige 13,08 5,5 3,33 1 4 4 4
-  > Pflegekinder §§ 27/33 0 0,25 1 1 1 1 1
-  > Tagesgruppe §§ 27/32 1 0,92 0 0 0 0 0
-  > Erziehungsbeistand §§ 27/30 0 0 0 0 0 0 0
-  > Nachbetreuung junge Volljährige 6,08 6 6,83 5 5 5 5
-  > Intensive sozialpädagogische
-  > 0,33 1 0,58 1 0 1 1
-  > Einzelbetreuung - minderjährige
-  > Intensive sozialpädagogische
-  > 0 0 0 0 0 0 0
-  > Einzelbetreuung - volljährige
-  > Sozialpädagogische Familien- Hilfe
-  > 1,17 0 0 0 0 0 0
-  > §§ 27/31
   > Anhand der Aufstellung ist ersichtlich, dass die Zahl der unbegleiteten minderjährigen
   > Ausländer (UMA), für welche Jugendhilfe in ambulanter und stationärer Form gewährt wird,
   > weiterhin rückläufig ist. Da jedoch auch hier mit Kostensteigerungen gerechnet werden
@@ -7082,17 +8754,17 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > im Produkt ein Plus von 7,9 TEUR für den Landkreis. Die Erstattung der Verwaltungs-
   > kostenpauschale ist höher als die tatsächlichen Verwaltungskosten – ohne Personalkosten.
 
-- **2024** – Produkt 36332 - Hilfen für unbegleitete minderjährige Flüchtlinge (UMA) _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 72, Produkt)_
+- **2024** – Produkt 36332 - Hilfen für unbegleitete minderjährige Flüchtlinge (UMA) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 72, Vorbericht)_
 
   > Anhand der Aufstellung ist ersichtlich, dass die Zahl der unbegleiteten minderjährigen Ausländer (UMA), für welche Jugendhilfe in ambulanter und stationärer Form gewährt wird, seit 2022 wieder ansteigt. Eine konkrete Planung kann hier nicht erfolgen, da nicht bekannt ist, inwieweit es weitere Zuweisungen von UMA durch das Land an unseren Landkreis geben wird. Die Planung erfolgte auf Grund der derzeitigen Hilfen inklusive Kostensteigerungen. Die anfallenden Hilfekosten werden vom Land erstattet. Eine zusätzliche Einnahme für den Landkreis ist die Verwaltungskostenpauschale, welche für jeden neu aufgenommenen UMA in Höhe von 2,5 TEUR vom Land gezahlt wird. Diese wird nicht mit den Kosten für die Jugendhilfeleistung verrechnet. Daher ergibt sich im Produkt für das Jahr 2024 ein Plus von 7,9 TEUR für den Landkreis. Die Erstattung der Verwaltungskostenpauschale ist höher als die tatsächlichen Verwaltungskosten - ohne Personalkosten.
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 72, Produkt)_
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 72, Vorbericht)_
 
   > - 36111 – 51.0029 Fachberatung Kita Personalaufwendungen: 132,1 TEUR; Sachkosten: 1,0 TEUR (100 v.H. Förderung kostendeckend), § 22 (3) KiFöG - Das Land gewährt jedem örtlichen Träger der öffentlichen Jugendhilfe ab dem 1. Januar 2020 bis derzeit 31.12.2023 (Fortsetzung geplant, aber noch nicht umgesetzt), eine jährliche Zuweisung zur Ausweitung der vorhandenen pädagogischen Fachberatung nach § 72 Abs. 3 des Achten Buches Sozialgesetzbuch in ihrem Zuständigkeitsbereich. Voraussetzung für die Gewährung der Zuweisung ist die Ausweitung der vorhandenen pädagogischen Fachberatung um mindestens zwei Vollzeitstellen. Die Gewährung der Zuweisung erfolgt auf Antrag, in dem die voraussichtlichen Kosten für die Ausweitung der vorhandenen pädagogischen Fachberatung anzugeben sind.
   > - 36111.531807 – Förderung von Kindern in Tageseinrichtungen 7,0 TEUR – Kita Projekte Die Projekte dienen zur Realisierung der Förderung in Kitas und Tagespflege nach § 22 und 23 SGB VIII sowie KiFöG LSA. Gemäß § 5 KiFöG haben die Tageseinrichtungen die Aufgabe, die Gesamtentwicklung der Kinder altersgerecht zu fördern und durch allgemeine und erzieherische Hilfen und Bildungsangebote die körperliche, geistige und seelische Entwicklung der Kinder anzuregen, ihre Gemeinschaftsfähigkeit zu fördern und Benachteiligungen auszugleichen. Tageseinrichtungen und Tagespflegestellen haben die Inklusion von Kindern zu fördern und zur Verbesserung der Chancengleichheit aller Kinder unabhängig von ihrer sozialen und kulturellen Herkunft beizutragen. Die Projekte werden aus Landkreismitteln bezuschusst, die Projekte unterstützen die Tageseinrichtungen bei der Umsetzung der o. g. Aufgaben.
   > - 36231.531800 – Zuschüsse Projektförderung im Landkreis (Jugendförderung) 30,0 TEUR Die Internationale Jugendarbeit als gesetzlich vorgegebene Aufgabe ist eine Pflichtaufgabe im Rahmen der Jugendarbeit des § 11 SGB VIII. Junge Menschen sollen Erfahrungen mit anderen jungen Menschen auf internationaler Ebene machen und zu sozialem Engagement befähigt werden. Sie sollen Selbst- und Mitbestimmung und „andere Formen/Spielregeln“ von Demokratie kennen lernen.
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 73, Produkt)_
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 73, Vorbericht)_
 
   > Das Jugendamt trägt für die „Erfüllung dieser Aufgabe“ die Gesamtverantwortung nach § 79 Achtes Buch Sozialgesetzbuch (SGB VIII) und damit neben der Planungsverantwortung auch die Finanzierungsverantwortung (§ 79 Abs. 2 SGB VIII).
   > - 36251.531804 – Bundesprogramm „Demokratie leben“ insgesamt 175,0 TEUR, davon 5,0 TEUR Eigenanteil / - Zuschüsse an Vereine und freie Träger Der Bund gewährt nach Maßgabe der Richtlinie zur Förderung von Projekten der Demokratieförderung, der Vielfaltgestaltung und zur Extremismusprävention (Förderrichtlinie Demokratie leben!) und der Allgemeinen Verwaltungsvorschriften zu §§ 23, 44 BHO eine Zuwendung zur Deckung von notwendigen Ausgaben des Zuwendungsempfängers (Trägers) für die Umsetzung von Projekten zur Förderung des Erhalts und der Stärkung der Demokratie, der Gestaltung von Vielfalt in der Gesellschaft und der Vorbeugung gegen Extremismus. Im Handlungsfeld Demokratieförderung wird das Ziel verfolgt, demokratische Teilhabe und zivilgesellschaftliche Konfliktregulierung zu stärken. Im Handlungsfeld Vielfaltgestaltung sollen Projekte das Verständnis für die Selbstverständlichkeit von Vielfalt und Respekt, die Anerkennung von Diversität und die Arbeit gegen Ideologien der Ungleichwertigkeit fördern. Im Handlungsfeld Extremismusprävention werden die zentralen Formen ideologischer Radikalisierung bearbeitet: Rechtsextremismus, islamistischer Extremismus und linker Extremismus.
@@ -7100,7 +8772,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > - 36251.527113/51 – Jugendarbeit – Team Prävention 70,0 TEUR Projekte des Jugendamtes in den Bereichen §§ 11-14 SGB VIII (bspw. in Schulen, Vernetzungsveranstaltungen für Fachkräfte der Offenen Kinder- und Jugendarbeit, kulturelle und sportliche Veranstaltungen für Kinder und Jugendliche im Rahmen der Offenen Kinder- und Jugendarbeit - vorwiegend Zahlungen an Dozenten.
   > - 36311 – 13.0100 – Jugendsozialarbeit – Jugendhilfeberater Zuschuss: 16,1 TEUR (Personalkosten: 64,6 TEUR, Sachkosten: 9,1 TEUR) Gefördert werden Jugendhilfeberaterinnen und Jugendhilfeberater in Jugendberufsagenturen. Sie sind Bindeglieder zwischen der Jugendberufsagentur und dem Das Ziel ihrer Förderung besteht in der Verbesserung der Qualität und Wirksamkeit der Zusammenarbeit zwischen den Rechtskreisen des Zweiten Buches Sozialgesetzbuch, Dritten Buches Sozialgesetzbuch, Achten Buches Sozialgesetzbuch in der Jugendberufsagentur und der Beratung junger Menschen am Übergang von der Schule in die Ausbildung oder das Erwerbsleben.
 
-- **2024** – Zuschüsse und Projektförderung: _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 74, Produkt)_
+- **2024** – Zuschüsse und Projektförderung: _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 74, Vorbericht)_
 
   > Die Förderung erfolgt entsprechend der Richtlinie über die Gewährung von Zuwendungen zur Regionalisierung der Arbeitsmarktförderung aus Mitteln des Europäischen Sozialfonds Plus (ESF+) und des Landes Sachsen-Anhalt „REGIO AKTIV“
   > - 36311 – 51.0054 – Familienintegrationscoach III Zuschuss: 9,1 TEUR (Personalkosten: 145,6 TEUR, Sachkosten: 16,9 TEUR) Entsprechende der Richtlinie über die Gewährung von Zuwendungen zur Regionalisierung der Arbeitsmarktförderung aus Mitteln des Europäischen Sozialfonds Plus und des Landes Sachsen-Anhalt „REGIO AKTIV" (RdErl. des MS vom 06.06.2022, MBI. LSA Nr. 21/2022 vom 20.06.2022, S. 211) wird das Projekt „Familien stärken - Perspektiven eröffnen (FAMICO)“ gefördert. Es richtet sich an Familien und Alleinerziehende im Bürgergeldbezug. Das Förderprogramm wurde vom Land Sachsen-Anhalt ins Leben gerufen und wird sowohl aus Landesmitteln als auch aus Mitteln des Europäischen Sozialfonds Plus gefördert. Es hat eine Laufzeit vom 01.10.2022 bis 30.09.2025. Die Familienintegrationscoachs helfen den Alltag zu strukturieren, Finanzen zu planen, Behördenangelegenheiten zu regeln (Suche nach Kita- Platz, Schulanmeldung, Jobcenter, Wohnungsverwaltung usw.).
@@ -7108,7 +8780,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > - 36311 – 51.0061 – Jugendsozialarbeit – Schulsozialarbeit I 175,0 TEUR, Finanzierung aus der Rückstellung 30 Schulsozialarbeiterstellen werden über Landes- und ESF-Mittel gefördert. Ein Antrag wurde für 35 Stellen gestellt. Allerdings gab es das Problem, dass die Landesjury, welche entscheidet, wer im Rahmen des ESF+-Programms die Förderung erhält, von der vom Landkreis Saalekreis erstellten Priorisierungsliste abgewichen ist. Um dies zu korrigieren, fasste der Kreistag den Beschluss, die 5 Schulen, die gemäß Priorisierungsliste des Landkreises auf den ersten 30 Plätzen waren, aber keine Förderung durch ESF bekommen haben, durch Landkreismittel bis 07/2024 zu fördern. Für das Jahr 2024 sollen daher laut Kreistagsbeschluss 226-18/22 175,0 TEUR für die Finanzierung der Schulsozialarbeit an diesen 5 Schulen in den Monaten 01/2024 bis 07/2024 zur Verfügung gestellt werden.
   > - 36311 – 51.0062 – Jugendsozialarbeit – Schulsozialarbeit II 250,0 TEUR, Finanzierung aus der Rückstellung Für die zweite Förderperiode ab 08/2024 hat das Land mit Landtagsbeschluss vom 18.05.2022 entschieden, dass eine 20 prozentige Finanzierung durch die Landkreise bei den Schulsozialarbeitern erfolgen muss. Es werden dem Landkreis über das ESF+- Programm grundsätzlich zunächst 30 Stellen Schulsozialarbeiter zur Verfügung gestellt. Für die anteilige Finanzierung in Höhe von 20 v.H. dieser 30 Stellen für die Monate 08/2024 bis 12/2024 wurden folglich für das Jahr 2024 250,0 TEUR eingeplant. Grundsätzlich planen wir (auch in den Folgejahren und unter Berücksichtigung von Tarifsteigerungen) für ein gesamtes Kalenderjahr zunächst Kosten für die anteilige Finanzierung von 30 Stellen in Höhe von 600,0 TEUR ein.
 
-- **2025** – Produkt 36332 - Hilfen für unbegleitete minderjährige Flüchtlinge _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 74, Vorbericht)_
+- **2025** – Produkt 36332 - Hilfen für unbegleitete minderjährige Flüchtlinge _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 74, Vorbericht)_
 
   > Produkt 36332 - Hilfen für unbegleitete minderjährige Flüchtlinge
   >
@@ -7124,7 +8796,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > Zuschüsse und Projektförderung:
   > -
 
-- **2026** – Produkt 36332 Unbegleitete minderjährige Ausländer (UMA) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Produkt)_
+- **2026** – Produkt 36332 Unbegleitete minderjährige Ausländer (UMA) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Vorbericht)_
 
   >  Produkt 36332 Unbegleitete minderjährige Ausländer (UMA)
   > Bei der Haushaltplanung für die Leistungen für die unbegleiteten minderjährigen Ausländer
@@ -7139,7 +8811,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > neue Zuweisungen, so dass die Einmalzahlung des Landes ausbleibt.
   > 36332
 
-- **2026** – Kennzahlen per 31.12. per 31.12. per 31.12. Plan Plan _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Produkt)_
+- **2026** – Kennzahlen per 31.12. per 31.12. per 31.12. Plan Plan _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Vorbericht)_
 
   > Kennzahlen per 31.12. per 31.12. per 31.12. Plan Plan
   > 2022 2023 2024 2025 2026
@@ -7153,16 +8825,16 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > Erziehungbeistand §§ 27/30 0,92 2,08 6,00 5,00 5,00
   > Nachbetreuung junge Volljährige 0,42 2,75 4,00 5,00 5,00
 
-- **2026** – Intensive sozialpädagogische _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Produkt)_
+- **2026** – Intensive sozialpädagogische _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Vorbericht)_
 
   > Intensive sozialpädagogische
   > 0,25 1,25 1,00 3,00 3,00
 
-- **2026** – Einzelbetreuung - minderjährige _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Produkt)_
+- **2026** – Einzelbetreuung - minderjährige _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Vorbericht)_
 
   > Einzelbetreuung - minderjährige
 
-- **2026** – Einzelbetreuung - minderjährige _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 80, Produkt)_
+- **2026** – Einzelbetreuung - minderjährige _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 80, Vorbericht)_
 
   > Zuschüsse und Projektförderung:
   > 36111 - 51.0029 Fachberatung Kita
@@ -7211,7 +8883,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > Formen ideologischer Radikalisierung bearbeitet: Rechtsextremismus, islamistischer Extremis-
   > mus und linker Extremismus.
 
-- **2026** – Einzelbetreuung - minderjährige _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 81, Produkt)_
+- **2026** – Einzelbetreuung - minderjährige _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 81, Vorbericht)_
 
   > 36251.531805 - Förderung von Kindern und Familien von einkommensschwachen Familien
   > 40,0 TEUR - Familienfreizeitenrichtlinie des Jugendamtes, Zuschüsse für Familienfreizeit und
@@ -7255,7 +8927,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > ESF-Programm 2. Förderzyklus vom 01.08.2024 bis 31.07.2028. Die regionale Netzwerkstelle
   > mit 2 VBE ist im Jugendamt verortet.
 
-- **2026** – Einzelbetreuung - minderjährige _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 82, Produkt)_
+- **2026** – Einzelbetreuung - minderjährige _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 82, Vorbericht)_
 
   > 36311 - 51.0061 - Jugendsozialarbeit - Schulsozialarbeit I
   > 165,0 TEUR - Hierbei handelt es sich nicht um ESF-Mittel. Seit 2023 finanzierte das Jugendamt
@@ -7462,13 +9134,219 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
   > Landeszuweisung für die Zuschüsse leisten. Im Haushalt wird ein Eigenanteil von 38 v. H.
   > geplant.
 
+#### Tabelle
+
+- **2020** – Tabelle UMA-Kennzahlen (als Bild eingefügt) [aus Grafik abgelesen] _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 61, Vorbericht)_
+
+
+| Kennzahl | Dez. 15 | Mai. 16 | Dez. 16 | Mai. 17 | Dez. 17 | Mai. 18 | Dez. 18 | Mai. 19 |
+|---|---|---|---|---|---|---|---|---|
+| Inobhutnahmen §42 kumuliert | 23 | 96 | 163 | 17 | 30 | 8 | 13 | 6 |
+| Inobhutnahmen §42a | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Heimunterbringung / Betreutes Wohnen §§ 27/34 | 2 / 2 | 52 / 1 | 90 / 6 | 61 / 16 | 50 / 17 | 32 / 11 | 26 / 8 | 22 / 0 |
+| Hilfen für junge Volljährige / Betreutes Wohnen §§ 41/34 | 0 | 0 / 1 | 1 / 5 | 4 / 10 | 1 / 8 | 2 / 20 | 3 / 3 | 1 / 5 |
+| Tagesgruppe §§ 27/32 | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Erziehungbeistand §§ 27/30 | 0 | 3 | 9 | 4 | 1 | 0 | 0 | 0 |
+| Nachbetreuung junge Volljährige | 0 | 0 | 0 | 7 | 4 | 6 | 2 | 8 |
+| Intensive sozialpädagogische Einzelbetreuung § 35 minderj. / vollj. | 0 | 2 / 0 | 1 / 0 | 0 | 0 | 0 | 1 | 1 |
+| Sozialpädagogische Familien-Hilfe §§ 27/31 |  |  | 1 | 2 | 2 | 0 | 0 |  |
+
+- **2021** – 36332 Hilfen für unbegleitete minderjährige Flüchtlinge (UMA), Kennzahlen Jahr/Mittelwerte (Bild-Tabelle) _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 67, Vorbericht)_
+
+
+| Kennzahlen | 2015 | 2016 | 2017 | 2018 | 2019 | per 31.05.2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Inobhutnahmen §42 kumuliert | 23 | 163,00 | 30,00 | 13,00 | 15,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Inobhutnahmen §42a | 0 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Heimunterbringung - minderjährige | 2 / 2 | 62,83 | 64,50 | 30,75 | 18,83 | 11,40 | 10,00 | 10,00 | 10,00 | 10,00 |
+| Betreutes Wohnen - minderjährige | 2 / 2 | 3,42 | 15,92 | 11,17 | 0,25 | 0,00 | 2,00 | 2,00 | 2,00 | 2,00 |
+| Heimunterbringung - volljährige | 0 | 0,25 | 2,67 | 1,75 | 1,50 | 2,00 | 1,00 | 1,00 | 1,00 | 1,00 |
+| Betreutes Wohnen - volljährige | 0 | 1,33 | 7,25 | 13,08 | 5,50 | 3,60 | 1,00 | 1,00 | 1,00 | 1,00 |
+| Pflegekinder §§ 27/33 | 0 | 0,00 | 0,00 | 0,00 | 0,25 | 1,00 | 1,00 | 1,00 | 1,00 | 1,00 |
+| Tagesgruppe §§ 27/32 | 0 | 0,08 | 1,00 | 1,00 | 0,92 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Erziehungbeistand §§ 27/30 | 0 | 4,25 | 4,58 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Nachbetreuung junge Volljährige | 0 | 0,00 | 6,92 | 6,08 | 6,00 | 7,20 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Intensive sozialpädagogische Einzelbetreuung - minderjährige | 0 | 0,50 | 0,00 | 0,33 | 1,00 | 1,00 | 1,00 | 1,00 | 1,00 | 1,00 |
+| Intensive sozialpädagogische Einzelbetreuung - volljährige | 0 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| Sozialpädagogische Familien- Hilfe §§ 27/31 |  | 0,00 | 0,83 | 1,17 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Transferaufwendungen | € | -1.572.244,82 | -2.894.000,00 | -1.934.000,00 | -1.934.000,00 | -1.728.600,00 | -1.728.600,00 |
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -1.614.144,30 | -3.123.700,00 | -2.072.700,00 | -2.070.200,00 | -1.862.800,00 | -1.862.800,00 |
+
+- **2022** – Tabelle S. 68 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 68, Vorbericht)_
+
+
+|  |  |  |  | Ergebnis |  |  | Ergebnis |  |  | Ergebnis |  |  | Ergebnis |  |  | Plan |  |  | 30.06. |  |  | Plan |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | Kennzahlen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | 2017 |  |  | 2018 |  |  | 2019 |  |  | 2020 |  |  | 2021 |  |  | 2021 |  |  | 2022 |  |
+|  | Inobhutnahmen §42 kumuliert |  |  | 30,00 |  |  | 13,00 |  |  | 15,00 |  |  | 11,00 |  |  | 5,00 |  |  | 10,00 |  |  | 10,00 |  |
+|  | Inobhutnahmen §42a |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 6,00 |  |  | 5,00 |  |
+|  | Heimunterbringung - minderjährige |  |  | 64,50 |  |  | 30,75 |  |  | 18,83 |  |  | 8,75 |  |  | 10,00 |  |  | 6,67 |  |  | 7,00 |  |
+|  | Betreutes Wohnen - minderjährige |  |  | 15,92 |  |  | 11,17 |  |  | 0,25 |  |  | 0,92 |  |  | 2,00 |  |  | 1,17 |  |  | 2,00 |  |
+|  | Heimunterbringung - volljährige |  |  | 2,67 |  |  | 1,75 |  |  | 1,50 |  |  | 1,08 |  |  | 1,00 |  |  | 0,67 |  |  | 1,00 |  |
+|  | Betreutes Wohnen - volljährige |  |  | 7,25 |  |  | 13,08 |  |  | 5,50 |  |  | 3,33 |  |  | 1,00 |  |  | 4,00 |  |  | 4,00 |  |
+|  | Pflegekinder §§ 27/33 |  |  | 0,00 |  |  | 0,00 |  |  | 0,25 |  |  | 1,00 |  |  | 1,00 |  |  | 1,00 |  |  | 1,00 |  |
+|  | Tagesgruppe §§ 27/32 |  |  | 1,00 |  |  | 1,00 |  |  | 0,92 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |
+|  | Erziehungbeistand §§ 27/30 |  |  | 4,58 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |
+|  | Nachbetreuung junge Volljährige |  |  | 6,92 |  |  | 6,08 |  |  | 6,00 |  |  | 6,83 |  |  | 5,00 |  |  | 5,00 |  |  | 5,00 |  |
+|  | Intensive sozialpädagogische Einzelbetreuung - minderjährige |  |  | 0,00 |  |  | 0,33 |  |  | 1,00 |  |  | 0,58 |  |  | 1,00 |  |  | 0,00 |  |  | 1,00 |  |
+|  | Intensive sozialpädagogische Einzelbetreuung - volljährige |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |
+|  | Sozialpädagogische Familien- Hilfe §§ 27/31 |  |  | 0,83 |  |  | 1,17 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |  | 0,00 |  |
+
+- **2023** – Produkt 36332 - Hilfen für unbegleitete minderjährige Flüchtlinge (UMA) –  Produkt 36332 - Hilfen für unbegleitete minderjährige Flüchtlinge (UMA) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 66, Vorbericht)_
+
+
+| Kennzahlen | Ergebnis | Ergebnis | Ergebnis | Plan | 30.06. | Plan | Plan |
+|---|---|---|---|---|---|---|---|
+|  | 2018 | 2019 | 2020 | 2021 | 2021 | 2022 | 2023 |
+| Inobhutnahmen §42 kumuliert | 13 | 15 | 11 | 5 | 10 | 10 | 10 |
+| Inobhutnahmen §42a | 0 | 0 | 0 | 0 | 6 | 5 | 5 |
+| Heimunterbringung - minderjährige | 30,75 | 18,83 | 8,75 | 10 | 6,67 | 7 | 7 |
+| Betreutes Wohnen - minderjährige | 11,17 | 0,25 | 0,92 | 2 | 1,17 | 2 | 2 |
+| Heimunterbringung - volljährige | 1,75 | 1,5 | 1,08 | 1 | 0,67 | 1 | 1 |
+| Betreutes Wohnen - volljährige | 13,08 | 5,5 | 3,33 | 1 | 4 | 4 | 4 |
+| Pflegekinder §§ 27/33 | 0 | 0,25 | 1 | 1 | 1 | 1 | 1 |
+| Tagesgruppe §§ 27/32 | 1 | 0,92 | 0 | 0 | 0 | 0 | 0 |
+| Erziehungsbeistand §§ 27/30 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Nachbetreuung junge Volljährige | 6,08 | 6 | 6,83 | 5 | 5 | 5 | 5 |
+| Intensive sozialpädagogische Einzelbetreuung - minderjährige | 0,33 | 1 | 0,58 | 1 | 0 | 1 | 1 |
+| Intensive sozialpädagogische Einzelbetreuung - volljährige | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Sozialpädagogische Familien- Hilfe §§ 27/31 | 1,17 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 625, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Transferaufwendungen | € | -915.201,84 | -1.663.200,00 | -1.950.200,00 | -1.880.200,00 | -1.880.200,00 | -1.880.200,00 |
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -952.192,49 | -1.771.800,00 | -2.057.300,00 | -1.987.300,00 | -1.987.300,00 | -1.987.300,00 |
+
+- **2024** – 36332 Kennzahlen [Bild-Tabelle, abgeschrieben] _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 71, Vorbericht)_
+
+
+| Kennzahlen | per 31.12. 2020 | per 31.12. 2021 | per 31.12. 2022 | per 31.05. 2023 | 2024 | 2025 | 2026 | 2027 |
+|---|---|---|---|---|---|---|---|---|
+| Inobhutnahmen §42 kumuliert | 11,00 | 23,00 | 32,00 | 22,00 | 15,00 | 15,00 | 15,00 | 15,00 |
+| Inobhutnahmen §42a kumuliert | 0,00 | 14,00 | 22,00 | 3,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Heimunterbringung - minderjährige | 8,75 | 8,33 | 16,08 | 14,20 | 16,00 | 16,00 | 16,00 | 16,00 |
+| Betreutes Wohnen - minderjährige | 0,92 | 0,75 | 2,75 | 11,20 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Heimunterbringung - volljährige | 1,08 | 0,75 | 0,00 | 0,00 | 1,00 | 1,00 | 1,00 | 1,00 |
+| Betreutes Wohnen - volljährige | 3,33 | 2,42 | 3,08 | 4,60 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Inobhutnahme §42 i.V.m. §33 | 1,00 | 0,00 | 7,00 | 6,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Erziehungsbeistand §§ 27/30 | 0,00 | 0,00 | 0,92 | 2,00 | 2,00 | 2,00 | 2,00 | 2,00 |
+| Nachbetreuung junge Volljährige | 6,83 | 3,50 | 0,42 | 2,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Intensive sozialpädagogische Einzelbetreuung - minderjährige | 0,58 | 0,00 | 0,25 | 1,00 | 2,00 | 2,00 | 2,00 | 2,00 |
+
+- **2025** – Tabelle als Bild – 36332 Kennzahlen Hilfen für unbegleitete minderjährige Flüchtlinge _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 74, Vorbericht)_
+
+
+| 36332 Kennzahlen | per 31.12.2021 | per 31.12.2022 | per 31.12.2023 | 2024 | 2025 | 2026 | 2027 | 2028 |
+|---|---|---|---|---|---|---|---|---|
+| Inobhutnahmen §42 kumuliert | 23,00 | 32,00 | 68,00 | 15,00 | 65,00 | 65,00 | 65,00 | 65,00 |
+| Inobhutnahmen §42a kumuliert | 14,00 | 22,00 | 11,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Heimunterbringung - minderjährige | 8,33 | 16,08 | 19,00 | 16,00 | 20,00 | 20,00 | 20,00 | 20,00 |
+| Betreutes Wohnen - minderjährige | 0,75 | 2,75 | 18,83 | 5,00 | 20,00 | 20,00 | 20,00 | 20,00 |
+| Heimunterbringung - volljährige | 0,75 | 0,00 | 0,50 | 1,00 | 3,00 | 3,00 | 3,00 | 3,00 |
+| Betreutes Wohnen - volljährige | 2,42 | 3,08 | 4,17 | 5,00 | 10,00 | 10,00 | 10,00 | 10,00 |
+| Inobhutnahme §42 i.V.m. §33 | 0,00 | 7,00 | 13,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Erziehungsbeistand §§ 27/30 | 0,00 | 0,92 | 2,08 | 2,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Nachbetreuung junge Volljährige | 3,50 | 0,42 | 2,75 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Intensive sozialpädagogische Einzelbetreuung - minderjährige | 0,00 | 0,25 | 1,25 | 2,00 | 3,00 | 3,00 | 3,00 | 3,00 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 661, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Transferaufwendungen | € | -2.975.741,46 |  | -4.720.000,00 | -4.720.000,00 | -4.720.000,00 | -4.720.000,00 |
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -3.104.229,25 | -2.146.100,00 | -4.876.100,00 | -4.876.100,00 | -4.876.100,00 | -4.876.100,00 |
+
+- **2026** – Tabelle zu: Kennzahlen per 31.12. per 31.12. per 31.12. Plan Plan _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Vorbericht)_
+
+
+| 36332 |  |  |  |  |  |
+|---|---|---|---|---|---|
+| Kennzahlen per 31.12. per 31.12. per 31.12. Plan Plan |  |  |  |  |  |
+|  | 2022 | 2023 | 2024 | 2025 | 2026 |
+| Inobhutnahmen §42 i.V.m. §34 kumuliert | 32,00 | 68,00 | 52,00 | 65,00 | 65,00 |
+| Inobhutnahmen §42a kumuliert | 22,00 | 11,00 | 11,00 | 5,00 | 5,00 |
+| Heimunterbringung - minderjährige | 16,08 | 19,00 | 24,00 | 20,00 | 20,00 |
+| Betreutes Wohnen - minderjährige | 2,75 | 18,83 | 22,00 | 20,00 | 20,00 |
+| Heimunterbringung - volljährige | 0,00 | 0,50 | 1,00 | 3,00 | 3,00 |
+| Betreutes Wohnen - volljährige | 3,08 | 4,17 | 16,00 | 10,00 | 10,00 |
+| Inobhutnahme §42 i.V.m. §33 kumuliert | 7,00 | 13,00 | 7,00 | 5,00 | 5,00 |
+| Erziehungbeistand §§ 27/30 | 0,92 | 2,08 | 6,00 | 5,00 | 5,00 |
+| Nachbetreuung junge Volljährige | 0,42 | 2,75 | 4,00 | 5,00 | 5,00 |
+| Intensive sozialpädagogische |  |  |  |  |  |
+|  | 0,25 | 1,25 | 1,00 | 3,00 | 3,00 |
+| Einzelbetreuung - minderjährige |  |  |  |  |  |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 657, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Hilfen UMA - gesamt | Anzahl | 74 | 66 | 66 | 66 | 66 | 66 |
+| Aufwendungen - Hilfen UMA - gesamt | € | -3.571.699 | -4.180.000 | -4.180.000 | -4.180.000 | -4.180.000 | -4.180.000 |
+| Inobhutnahmen UMA | Anzahl | 70 | 75 | 75 | 75 | 75 | 75 |
+| Aufwendungen - Inobhutnahmen UMA | € | -835.260 | -540.000 | -540.000 | -540.000 | -540.000 | -540.000 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 657, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen für Hilfen je UMA im Monat | € | -4.022 | -5.278 | -5.278 | -5.278 | -5.278 | -5.278 |
+
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 07 - Jugendamt > Budget 07 Jugendamt > Produkt 36332 Unbegleitete minderjährige Ausländer (UMA) > 36332 Kennzahlen [Bildtabelle, vom Seitenbild abgeschrieben] _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 82, Vorbericht)_
+
+
+| 36332 Kennzahlen | per 31.12. 2023 | per 31.12. 2024 | per 31.12. 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2029 |
+|---|---|---|---|---|---|---|---|---|
+| Inobhutnahmen §42 i.V.m. §34 kumuliert | 68,00 | 52,00 | 10,00 | 65,00 | 65,00 | 65,00 | 65,00 | 65,00 |
+| Inobhutnahmen §42a kumuliert | 11,00 | 11,00 | 2,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Heimunterbringung - minderjährige | 19,00 | 24,00 | 24,00 | 20,00 | 20,00 | 20,00 | 20,00 | 20,00 |
+| Betreutes Wohnen - minderjährige | 18,83 | 22,00 | 9,00 | 20,00 | 20,00 | 20,00 | 20,00 | 20,00 |
+| Heimunterbringung - volljährige | 0,50 | 1,00 | 1,00 | 3,00 | 3,00 | 3,00 | 3,00 | 3,00 |
+| Betreutes Wohnen - volljährige | 4,17 | 16,00 | 25,00 | 10,00 | 10,00 | 10,00 | 10,00 | 10,00 |
+| Inobhutnahme §42 i.V.m. §33 kumuliert | 13,00 | 7,00 | 6,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Erziehungbeistand §§ 27/30 | 2,08 | 6,00 | 2,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Nachbetreuung junge Volljährige | 2,75 | 4,00 | 6,00 | 5,00 | 5,00 | 5,00 | 5,00 | 5,00 |
+| Intensive sozialpädagogische Einzelbetreuung - minderjährige | 1,25 | 1,00 | 0,00 | 3,00 | 3,00 | 3,00 | 3,00 | 3,00 |
+
+>
+> Hinweis: letzte Spalte im Original mit „Plan 2029“ beschriftet (vermutlich 2030).
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 649, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Hilfen UMA - gesamt | Anzahl | 65 | 55 | 66 | 66 | 66 | 66 |
+| Aufwendungen - Hilfen UMA - gesamt | € | -4.449.506 | -4.180.000 | -4.180.000 | -4.180.000 | -4.180.000 | -4.180.000 |
+| Inobhutnahmen UMA | Anzahl | 12 | 25 | 25 | 25 | 25 | 25 |
+| Aufwendungen - Inobhutnahmen UMA | € | -496.676 | -540.000 | -540.000 | -540.000 | -540.000 | -540.000 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 649, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen für Hilfen je UMA im Monat | € | -4.704 | -6.330 | -6.330 | -6.330 | -6.330 | -6.330 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 601, Produkt)_
 
   > Unbegleitete ausländische Kinder oder Jugendliche
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 513, Produkt)_
 
   > Unbegleitete ausländische Kinder oder Jugendliche
 
@@ -7482,7 +9360,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 1 · 2023: 9 · 2024: 4 · 2025: 8 ·
 
 ### Produkt 36341 Hilfen für junge Volljährige, Inobhutnahme
 
-Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 9 · 2027: 7
+Texte je Jahr: 2020: 15 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 9 · 2026: 13 · 2027: 9
 
 #### Beschreibung
 
@@ -7498,7 +9376,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > § 50 Beratung der Eltern und Erarbeitung von sozialpädagogischen Stellungnahmen an das Familiengericht bei
   > Familiensachen
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
 
   > SGB VIII:
   > § 41 Hilfe für junge Volljährige zur Persönlichkeitsentwicklung und zur Gewährleistung einer eigenverantwortlichen
@@ -7524,7 +9402,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Junge Erwachsene im Alter von 18-21 Jahre; Kinder und Jugendliche; Eltern, Personensorgeberechtigte, Vormünder,
   > Großeltern, Verwandte und Bekannte der behinderten Kinder und Jugendlichen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
 
   > SGB VIII:
   > § 41 Hilfe für junge Volljährige zur Persönlichkeitsentwicklung und zur Gewährleistung einer eigenverantwortlichen
@@ -7533,7 +9411,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > § 50 Beratung der Eltern und Erarbeitung von sozialpädagogischen Stellungnahmen an das Familiengericht bei
   > Familiensachen
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
 
   > Junge Erwachsene/Jugendliche im Alter von 18-21 Jahre; Eltern, Großeltern, Verwandte und Bekannte der
   > Jugendlichen
@@ -7568,7 +9446,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, §§ 8, 8a, 41, 42 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
 
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, §§ 8, 8a, 41, 42 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
@@ -7578,7 +9456,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, § 41 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
 
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, § 41 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
@@ -7599,7 +9477,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -7607,7 +9485,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -7639,7 +9517,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Transferaufwendungen
   > € -3.499.398,32 -3.255.000,00 -986.000,00 -976.000,00 -976.000,00 -976.000,00 Produkt
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
 
   > - eigenverantwortliche Lebensführung des jungen Menschen (§41 SGB VIII)
   > - vorläufige Schutzmaßnahmen bei Gefahr im Verzuge (§42 SGB VIII)
@@ -7657,7 +9535,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > - Fachliche Mitwirkung bei Familiengerichtsverfahren zur Findung des geeigneten Elternteils.
   > (§50 SGB VIII)
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
 
   > - eigenverantwortliche Lebensführung des jungen Menschen (§ 41 SGB VIII)
 
@@ -7671,7 +9549,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -7682,18 +9560,6 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Produkt
   > € -3.499.398,32 -986.000,00 -1.189.200,00 -1.106.000,00 -1.096.000,00 -1.096.000,00
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 628, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                           2021
-  >                                                      Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Gesamtaufwendungen
-  >                              €         -1.014.263,93 -1.070.000,00 -1.489.600,00 -1.494.600,00 -1.494.600,00 -1.494.600,00
-  > Produkt (ohne Personalk.)
-  > Transferaufwendungen
-  >                              €          -996.809,82 -1.066.000,00 -1.485.000,00 -1.490.000,00 -1.490.000,00 -1.490.000,00
-  > Produkt
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 604, Produkt)_
@@ -7701,7 +9567,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Amtsleiterin Frau Springer 9,410VbE
   > davon: 0,210 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
 
   > Amtsleiterin Frau Springer 9,710VbE
   > davon: 0,210 VbE ATZ-Ruhephase
@@ -7710,11 +9576,11 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 5,029 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
 
   > 5,661 VbE
 
@@ -7725,6 +9591,11 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 660, Produkt)_
 
   > 5,679 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 660, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 5,679 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 652, Produkt)_
 
@@ -7816,7 +9687,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -
   > Ist 2016 Ist 2017 Ist 2018 Plan 2019 Plan 2020 in Pflegefamilien
 
-- **2026** – Produkt 36341 - Hilfen für junge Volljährige _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 13, Produkt)_
+- **2026** – Produkt 36341 - Hilfen für junge Volljährige _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 13, Vorbericht)_
 
   > Produkt 36341 - Hilfen für junge Volljährige
   >  Soziale Leistungen an natürliche Personen in Einrichtungen/Heim
@@ -7850,7 +9721,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   >  Kindeseltern können selbst im Gespräch beim Jugendamt oft kaum Bedarfe
   > benennen
 
-- **2026** – Produkt 36341 - Hilfen für junge Volljährige _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 14, Produkt)_
+- **2026** – Produkt 36341 - Hilfen für junge Volljährige _(2026_NT1_HH-Plan_Lesefassung.pdf, 2026, Nachtrag, S. 14, Vorbericht)_
 
   >  es werden eine Vielzahl von Teilleistungsschwächen festgestellt
   >  aktuell vermehrt ADHS
@@ -7866,6 +9737,153 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > richtungen der Kinder- und Jugendhilfe, erhöhte Lebenshaltungskosten sowie steigende
   > Lebensmittel- und Energiekosten auf die Kostensätze der Träger aus.
 
+#### Tabelle
+
+- **2020** – Hilfen für junge Volljährige _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 58, Vorbericht)_
+
+
+| -TEUR- | Ist 2016 | Ist 2017 | Ist 2018 |  |
+|---|---|---|---|---|
+|  |  |  | Plan 2019 | Plan 2020 |
+
+- **2020** – -TEUR- Ist 2016 Ist 2017 Ist 2018 Plan 2019 Plan 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 58, Vorbericht)_
+
+
+| ambulante Hilfen | 64,4 | 91,5 | 135,5 | 110,0 | 140,0 |
+|---|---|---|---|---|---|
+| Fallbestand ambulante Hilfen | 9,83 | 12,08 | 17,25 | 15,00 | 20,00 |
+| stationäre Hilfe | 96,1 | 211,2 | 172,6 | 225,0 | 265,0 |
+| Fallbestand stationäre Hilfen | 3,16 | 6,09 | 4,75 | 8,00 | 8,00 |
+| Pflegekinder | 99,3 | 148,3 | 156,5 | 200,0 | 251,0 |
+| Fallbestand Pflegekinder | 8,42 | 12,42 | 12,83 | 15,00 | 15,00 |
+
+- **2020** – Inobhutnahmen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 59, Vorbericht)_
+
+
+|  |  |  | Plan 2019 | Plan 2020 |
+|---|---|---|---|---|
+| -TEUR- | Ist 2016 | Ist 2017 | Ist 2018 |  |
+
+- **2020** – -TEUR- Ist 2016 Ist 2017 Ist 2018 Plan 2019 Plan 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 59, Vorbericht)_
+
+
+| im Heim | 68,9 | 226,6 | 382,0 | 80,0 | 310,0 |
+|---|---|---|---|---|---|
+| Fallbestand im Heim | 38,00 | 46,00 | 68,00 | 50,00 | 50,00 |
+| in Pflegefamilien | 39,9 | 19,5 | 10,0 | 40,0 | 20,0 |
+| Fallbestand in Pflegefamilien | 24,00 | 9,00 | 9,00 | 20,00 | 20,00 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -947.451,39 | -986.500,00 | -1.192.700,00 | -1.109.500,00 | -1.099.500,00 | -1.099.500,00 |
+| Transferaufwendungen Produkt | € | -3.499.398,32 | -986.000,00 | -1.189.200,00 | -1.106.000,00 | -1.096.000,00 | -1.096.000,00 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 628, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -1.014.263,93 | -1.070.000,00 | -1.489.600,00 | -1.494.600,00 | -1.494.600,00 | -1.494.600,00 |
+| Transferaufwendungen Produkt | € | -996.809,82 | -1.066.000,00 | -1.485.000,00 | -1.490.000,00 | -1.490.000,00 | -1.490.000,00 |
+
+- **2025** – Tabelle S. 72 Nr. 2 – Produkt 36311 - Jugendsozialarbeit – Hilfen für junge Volljährige (36341) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 72, Vorbericht)_
+
+
+| TEUR | Ergebnis 2020 | Ergebnis 2021 | Ergebnis 2022 | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|---|---|
+| ambulante Hilfen | 128,0 | 279,0 |  | 269,0 | 235,0 |  |
+|  |  |  | 247,0 |  |  | 345,0 |
+| Fallbestand ambulante Hilfen |  |  |  |  |  |  |
+|  | 14,33 | 28,5 | 25,25 | 25,25 | 23 | 24 |
+| stationäre Hilfe | 406,3 | 334,1 |  | 683,2 | 420,1 |  |
+|  |  |  | 683,2 |  |  | 565,0 |
+| Fallbestand stationäre Hilfen |  |  |  |  |  |  |
+|  | 7,75 | 6,67 | 14,25 | 14,25 | 7,83 | 8 |
+| Pflegekinder | 188,5 | 149,0 | 163,5 | 172,0 | 180,0 | 210,0 |
+| Fallbestand Pflegekinder |  |  |  |  |  |  |
+|  | 15,5 | 12 | 11,75 | 11,33 | 11 | 12 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 664, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -900.016,35 | -954.000,00 |  | -1.249.000,00 | -1.269.000,00 | -1.289.000,00 |
+| Transferaufwendungen Produkt | € | -861.565,35 | -950.000,00 | -1.120.000,00 | -1.245.000,00 | -1.265.000,00 | -1.285.000,00 |
+
+- **2026** – Tabelle (Bild) Hilfen für junge Volljährige (36341) [aus Bild abgeschrieben] _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 78, Vorbericht)_
+
+
+| 36341 | Ist 2023 | Ist 2024 | Planansatz 2025 | Planansatz 2026 |
+|---|---|---|---|---|
+| Hilfen für junge Volljährige: Erträge | 472.095 € | 180.371 € | 210.000 € | 160.100 € |
+| Aufwendungen | 861.565 € | 1.234.866 € | 1.270.000 € | 1.510.000 € |
+| Fallbestand ø | 40,08 | 48,00 | 49,00 | 46,00 |
+| ambulante Hilfen: Erträge | 0 € | 0 € | 0 € | 0 € |
+| Aufwendungen | 269.476 € | 318.317 € | 395.000 € | 370.000 € |
+| Fallbestand ø | 20,92 | 24,00 | 25,00 | 22,00 |
+| stationäre Hilfe: Erträge | 389.008 € | 78.526 € | 75.000 € | 75.000 € |
+| Aufwendungen | 420.091 € | 753.946 € | 665.000 € | 965.000 € |
+| Fallbestand ø | 7,83 | 13,00 | 12,00 | 15,00 |
+| Pflegekinder: Erträge | 83.087 € | 101.844 € | 135.000 € | 85.100 € |
+| Aufwendungen | 171.999 € | 162.603 € | 210.000 € | 175.000 € |
+| Fallbestand ø | 11,33 | 11,00 | 12,00 | 9,00 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 660, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Ambulante Hilfen für junge Volljährige | Anzahl | 24 | 25 | 24 | 24 | 24 | 24 |
+| Aufwendungen - Ambulante Hilfen für junge Volljährige | € | -318.317 | -395.000 | -370.000 | -370.000 | -370.000 | -370.000 |
+| Sationäre Hilfen für junge Volljährige | Anzahl | 13 | 12 | 12 | 12 | 12 | 12 |
+| Aufwendungen - Stationäre Hilfen für junge Volljährige | € | -753.946 | -665.000 | -765.000 | -765.000 | -765.000 | -765.000 |
+| Pflegkinder - volljährig | Anzahl | 11 | 12 | 8 | 9 | 9 | 8 |
+| Aufwendungen - Pflegekinder - volljährig | € | -162.603 | -210.000 | -160.000 | -200.000 | -200.000 | -200.000 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 660, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je ambulante Hilfe im Monat | € | -1.105 | -1.317 | -1.285 | -1.285 | -1.285 | -1.285 |
+| durchschn. Aufwendungen je stationäre Hilfe im Monat | € | -4.833 | -4.618 | -5.313 | -5.313 | -5.313 | -5.313 |
+| durchschn. Aufwendungen je Pflegekind im Monat | € | -1.232 | -1.458 | -1.667 | -1.852 | -1.852 | -2.083 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 652, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Ambulante Hilfen für junge Volljährige | Anzahl | 19 | 22 | 19 | 19 | 19 | 19 |
+| Aufwendungen - Ambulante Hilfen für junge Volljährige | € | -274.458 | -370.000 | -260.000 | -310.000 | -310.000 | -310.000 |
+| Stationäre Hilfen für junge Volljährige | Anzahl | 15 | 15 | 19 | 19 | 19 | 19 |
+| Aufwendungen - Stationäre Hilfen für junge Volljährige | € | -908.926 | -1.315.000 | -1.565.000 | -1.565.000 | -1.565.000 | -1.565.000 |
+| Pflegkinder - volljährig | Anzahl | 10 | 9 | 9 | 9 | 9 | 9 |
+| Aufwendungen - Pflegekinder - volljährig | € | -167.560 | -175.000 | -195.000 | -205.000 | -215.000 | -225.000 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 652, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je ambulante Hilfe im Monat | € | -1.204 | -1.402 | -1.140 | -1.360 | -1.360 | -1.360 |
+| durchschn. Aufwendungen je stationäre Hilfe im Monat | € | -5.050 | -7.306 | -6.864 | -6.864 | -6.864 | -6.864 |
+| durchschn. Aufwendungen je Pflegekind im Monat | € | -1.396 | -1.620 | -1.806 | -1.898 | -1.991 | -2.083 |
+
+#### Abbildung
+
+- **2020** – Diagramme Fallbestand und Aufwendungen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 58, Vorbericht)_
+
+  > Diagramme „Fallbestand“ (Linien) und „Aufwendungen“ (Säulen) zu ambulanten Hilfen, stationären Hilfen und Pflegekindern bzw. Hilfeart der Seite; stellen die Tabelle darüber dar. Werte siehe Tabelle.
+
+- **2020** – Diagramme Fallbestand und Aufwendungen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 59, Vorbericht)_
+
+  > Diagramme „Fallbestand“ (Linien) und „Aufwendungen“ (Säulen) zu ambulanten Hilfen, stationären Hilfen und Pflegekindern bzw. Hilfeart der Seite; stellen die Tabelle darüber dar. Werte siehe Tabelle.
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 604, Produkt)_
@@ -7873,7 +9891,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Junge Erwachsene im Alter von 18-21 Jahre; Kinder und Jugendliche; Eltern, Personensorgeberechtigte, Vormünder,
   > Großeltern, Verwandte und Bekannte der behinderten Kinder und Jugendlichen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 516, Produkt)_
 
   > Junge Erwachsene im Alter von 18-21 Jahre; Kinder und Jugendliche; Eltern, Personensorgeberechtigte, Vormünder,
   > Großeltern, Verwandte und Bekannte der behinderten Kinder und Jugendlichen
@@ -7889,7 +9907,7 @@ Texte je Jahr: 2020: 9 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 36342 Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 8
 
 #### Beschreibung
 
@@ -7908,7 +9926,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Junge Erwachsene im Alter von 18-21 Jahre; Kinder und Jugendliche; Eltern, Personensorgeberechtigte, Vormünder,
   > Großeltern, Verwandte und Bekannte der behinderten Kinder und Jugendlichen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
 
   > § 42 SGB VIII Vorläufige Unterbringung eines Kindes oder Jugendlichen als Schutzmaßnahme oder auf dessen Wunsch
   > § 8a Prüfung der Kindeswohlgefährdung und Einleiten von Hilfen zur Abwendung der Gefahr in Absprache mit den
@@ -7916,7 +9934,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > § 50 Beratung der Eltern und Erarbeitung von sozialpädagogischen Stellungnahmen an das Familiengericht bei
   > Familiensachen
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
 
   > Kinder und Jugendliche, Eltern, Personensorgeberechtigte, Vormünder, Großeltern, Verwandte und Bekannte der Kinder
   > und Jugendlichen
@@ -7949,7 +9967,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, §§ 8, 8a, 41, 42 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
 
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, §§ 8, 8a, 41, 42 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
@@ -7970,7 +9988,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -7996,7 +10014,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Einheit
   > Plan 2022 Plan 2023 Plan 2024 Plan 2025 Plan 2026
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
 
   > - vorläufige Schutzmaßnahmen bei Gefahr im Verzuge (§ 42 SGB VIII)
   > - Verhinderung bzw. Abwendungen von Kindeswohlgefährdungen (§ 8a SGB VIII)
@@ -8026,31 +10044,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > (§50 SGB VIII)
   > Inobhutnahme (§42 SGB VIII)
 
-#### Kennzahlen
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 631, Produkt)_
-
-  > Grundzahlen               Einheit
-  >                                         2021
-  >                                                   Plan 2022 Plan 2023 Plan 2024 Plan 2025 Plan 2026
-  >  Gesamtaufwendungen
-  >                               €         -234.724,19   -321.000,00   -367.000,00   -368.000,00   -368.000,00   -368.000,00
-  >  Produkt (ohne Personalk.)
-  >  Transferaufwendungen
-  >                               €         -234.724,19   -321.000,00   -367.000,00   -368.000,00   -368.000,00   -368.000,00
-  >  Produkt
-
 #### Personal
 
 - **2023** – Personaleinsatz _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 631, Produkt)_
 
   > 3,515 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
 
   > 3,988 VbE
 
@@ -8062,6 +10066,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 3,965 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 663, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 3,965 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 655, Produkt)_
 
   > Amtsleiterin Frau Springer
@@ -8069,6 +10078,72 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 655, Produkt)_
 
   > 3,915 VbE
+
+#### Tabelle
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 631, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -234.724,19 | -321.000,00 | -367.000,00 | -368.000,00 | -368.000,00 | -368.000,00 |
+| Transferaufwendungen Produkt | € | -234.724,19 | -321.000,00 | -367.000,00 | -368.000,00 | -368.000,00 | -368.000,00 |
+
+- **2025** – Tabelle S. 72 Nr. 3 – Produkt 36311 - Jugendsozialarbeit – Inobhutnahmen (36342) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 72, Vorbericht)_
+
+
+| TEUR | Ergebnis 2020 | Ergebnis 2021 | Ergebnis 2022 | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|---|---|
+| im Heim | 333,4 | 229,4 | 150,0 | 365,8 | 350,0 | 350,0 |
+| Fallbestand |  |  |  |  |  |  |
+| im Heim | 117 | 63 | 47 | 72 | 100 | 100 |
+| in Pflegefamilien | 6,8 | 5,3 | 13,9 | 33,3 | 17,0 | 50,0 |
+| Fallbestand in |  |  |  |  |  |  |
+| Pflegefamilien |  |  |  |  |  |  |
+|  | 6 | 10 | 10 | 16 | 15 | 16 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 667, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -400.295,75 | -367.800,00 | -401.500,00 | -371.500,00 | -371.500,00 | -371.500,00 |
+| Transferaufwendungen Produkt | € | -399.162,64 | -367.000,00 | -400.000,00 | -370.000,00 | -370.000,00 | -370.000,00 |
+
+- **2026** – Tabelle (Bild) Inobhutnahmen (36342) [aus Bild abgeschrieben] _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 79, Vorbericht)_
+
+
+| 36342 | Ist 2023 | Ist 2024 | Planansatz 2025 | Planansatz 2026 |
+|---|---|---|---|---|
+| Inobhutnahmen: Erträge | 12.005 € | 88.077 € | 11.500 € | 17.000 € |
+| Aufwendungen | 399.163 € | 543.082 € | 400.000 € | 800.000 € |
+| Fallbestand | 88,00 | 72,00 | 116,00 | 116,00 |
+| im Heim: Erträge | 4.307 € | 77.572 € | 5.500 € | 11.000 € |
+| Aufwendungen | 365.841 € | 476.045 € | 350.000 € | 750.000 € |
+| Fallbestand | 72,00 | 49,00 | 100,00 | 100,00 |
+| in Pflegefamilien: Erträge | 7.698 € | 10.506 € | 6.000 € | 6.000 € |
+| Aufwendungen | 33.322 € | 67.037 € | 50.000 € | 50.000 € |
+| Fallbestand | 16,00 kumuliert | 23,00 kumuliert | 16,00 kumuliert | 16,00 kumuliert |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 663, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Inobhutnahmen in Einrichtungen | Anzahl | 49 | 100 | 70 | 70 | 70 | 70 |
+| Aufwendungen - Inobhutnahmen in Einrichtungen | € | -476.045 | -350.000 | -355.000 | -355.000 | -355.000 | -355.000 |
+| Inobhutnahmen in Pflegefamilien | Anzahl | 23 | 16 | 16 | 16 | 16 | 16 |
+| Aufwendungen - Inobhutnahmen in Pflegefamilien | € | -67.037 | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 655, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Inobhutnahmen in Einrichtungen | Anzahl | 89 | 100 | 100 | 100 | 100 | 100 |
+| Aufwendungen - Inobhutnahmen in Einrichtungen | € | -726.606 | -750.000 | -900.000 | -900.000 | -900.000 | -900.000 |
+| Inobhutnahmen in Pflegefamilien | Anzahl | 15 | 16 | 11 | 11 | 11 | 11 |
+| Aufwendungen - Inobhutnahmen in Pflegefamilien | € | -36.203 | -50.000 | -50.000 | -50.000 | -50.000 | -50.000 |
 
 #### Sonstiges
 
@@ -8083,7 +10158,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 36343 Eingliederungshilfe für seelisch behinderte Kinder und
 
-Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 11 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 9 · 2026: 11 · 2027: 9
 
 #### Beschreibung
 
@@ -8094,7 +10169,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > § 35a Eingliederungshilfe für seelisch behinderte bzw. davon bedrohte Kinder und Jugendliche zur Teilhabe am
   > gesellschaftlichen Leben; ambulante und stationäre Hilfen
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
 
   > SGB VIII:
   > Auswahl der geeigneten Hilfeform 27 bis 35a SGB VIII entsprechend dem Bedarf und der Geeingnetheit
@@ -8114,13 +10189,13 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > sind; Eltern, Personensorgeberechtigte, Vormünder, Großeltern, Verwandte und Bekannte der behinderten Kinder und
   > Jugendlichen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
 
   > Auswahl der geeigneten Hilfeform §§ 27 bis 35a SGB VIII entsprechend dem Bedarf und der Geeingnetheit
   > § 35a Eingliederungshilfe für seelisch behinderte bzw. davon bedrohte Kinder und Jugendliche zur Teilhabe am
   > gesellschaftlichen Leben; ambulante und stationäre Hilfen
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
 
   > Kinder, Jugendliche und junge Volljährige (bis 27 Jahre), welche seelisch behindert bzw. von einer Behinderung bedroht
   > sind;
@@ -8153,7 +10228,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, §§ 8, 8a, 41, 42 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
 
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, §§ 8, 8a, 41, 42 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
@@ -8163,7 +10238,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, §§ 8, 8a, 41, 42 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
 
   > Grundgesetz Artikel 6, Bürgerliches Gesetzbuch § 1666, §§ 8, 8a, 41, 42 und 50 SBG III sowie FamFG und BKiSchG;
   > §§ 36,39 SGB VIII sowie Dienstanweisung JA/W 04/2007/F
@@ -8184,7 +10259,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8192,7 +10267,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8220,7 +10295,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > € -0,00 -0,00 -3.570.000,00 -3.660.000,00 -3.860.000,00 -3.860.000,00
   > Produkt
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
 
   > Sicherung einer positiven Entwicklung und des Eingliederungsrechtes für seelisch behinderte Kinder und Jugendliche
   > (§35a SGB VIII)
@@ -8230,7 +10305,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Sicherung einer positiven Entwicklung und des Eingliederungsrechtes für seelisch behinderte Kinder und Jugendliche
   > (§35a SGB VIII)
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
 
   > Sicherung einer positiven Entwicklung und des Eingliederungsrechtes für seelisch behinderte Kinder und Jugendliche
   > (§ 35a SGB VIII), bei jungen Volljährigen eigenverantwortliche Lebensführung
@@ -8250,7 +10325,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -8261,25 +10336,13 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Produkt
   > € -4.119.330,15 -3.570.000,00 -4.385.000,00 -4.590.000,00 -4.900.000,00 -4.900.000,00
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 634, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                           2021
-  >                                                      Plan 2022     Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Gesamtaufwendungen
-  >                              €         -4.498.947,12 -4.477.000,00 -4.859.800,00 -4.859.800,00 -4.859.800,00 -4.859.800,00
-  > Produkt (ohne Personalk.)
-  > Transferaufwendungen
-  >                              €         -4.496.393,06 -4.473.000,00 -4.855.000,00 -4.855.000,00 -4.855.000,00 -4.855.000,00
-  > Produkt
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 607, Produkt)_
 
   > Amtsleiterin Frau Springer 3,500 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
 
   > Amtsleiterin Frau Springer 3,500 VbE
 
@@ -8287,11 +10350,11 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 10,315 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
 
   > 11,830 VbE
 
@@ -8302,6 +10365,11 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 666, Produkt)_
 
   > 11,302 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 666, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 11,302 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 658, Produkt)_
 
@@ -8370,15 +10438,131 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 - **2023** – Produkt 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 63, Vorbericht)_
 
-  > Produkte Ergebnis 2021 Zuschuss 2022 Zuschuss 2023 Erhöhung
-  > 36321 1.158.161,69 1.624.300 1.624.300 0
-  > 36331 18.687.322,01 18.436.600 18.874.300 437.700
-  > 36341 770.145,08 885.000 1.309.600 424.600
-  > 36342 0,00 0 362.000 362.000
-  > 36343 3.820.651,47 4.356.000 4.718.800 362.800
-  > Gesamt 24.436.280,25 25.301.900,00 26.889.000,00 1.587.100
   > In diesen Produkten wird im Haushaltsjahr 2023 mit einem Mehrbedarf im Budget in Höhe
   > von 1.587,1 TEUR gerechnet.
+
+#### Tabelle
+
+- **2020** – Eingliederungshilfen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 60, Vorbericht)_
+
+
+| Ist 2016 |  |  |  |  |
+|---|---|---|---|---|
+| -TEUR- | Ist 2017 | Ist 2018 | Plan 2019 | Plan 2020 |
+
+- **2020** – -TEUR- Ist 2016 Ist 2017 Ist 2018 Plan 2019 Plan 2020 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 60, Vorbericht)_
+
+
+| ambulante Hilfen | 392,0 | 445,3 | 721,1 | 600,0 | 1.000,0 |
+|---|---|---|---|---|---|
+| Fallbestand ambulante Hilfen | 52,50 | 51,00 | 75,00 | 60,00 | 90,00 |
+| stationäre Hilfe | 1.043,6 | 1.642,2 | 1.930,6 | 2.000,0 | 2.570,0 |
+| Fallbestand stationäre Hilfen | 15,75 | 21,67 | 27,75 | 25,00 | 30,00 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -4.119.330,15 | -3.578.000,00 | -4.390.000,00 | -4.594.500,00 | -4.904.500,00 | -4.904.500,00 |
+| Transferaufwendungen Produkt | € | -4.119.330,15 | -3.570.000,00 | -4.385.000,00 | -4.590.000,00 | -4.900.000,00 | -4.900.000,00 |
+
+- **2023** – Produkt 36343 - Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche – Kinder und Jugendliche _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 63, Vorbericht)_
+
+
+| Produkte | Ergebnis 2021 | Zuschuss 2022 | Zuschuss 2023 | Erhöhung |
+|---|---|---|---|---|
+| 36321 | 1.158.161,69 | 1.624.300 | 1.624.300 | 0 |
+| 36331 | 18.687.322,01 | 18.436.600 | 18.874.300 | 437.700 |
+| 36341 | 770.145,08 | 885.000 | 1.309.600 | 424.600 |
+| 36342 | 0,00 | 0 | 362.000 | 362.000 |
+| 36343 | 3.820.651,47 | 4.356.000 | 4.718.800 | 362.800 |
+| Gesamt | 24.436.280,25 | 25.301.900,00 | 26.889.000,00 | 1.587.100 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 634, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -4.498.947,12 | -4.477.000,00 | -4.859.800,00 | -4.859.800,00 | -4.859.800,00 | -4.859.800,00 |
+| Transferaufwendungen Produkt | € | -4.496.393,06 | -4.473.000,00 | -4.855.000,00 | -4.855.000,00 | -4.855.000,00 | -4.855.000,00 |
+
+- **2025** – Tabelle S. 73 Nr. 1 – Produkt 36311 - Jugendsozialarbeit – Eingliederungshilfen für seelisch behinderte Kinder und Jugendliche (36343) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 73, Vorbericht)_
+
+
+| TEUR | Ergebnis 2020 | Ergebnis 2021 | Ergebnis 2022 | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|---|---|
+| ambulante Hilfen | 837,2 | 1078,1 | 1.222,3 | 1.604,0 | 1.400,0 | 1.800,0 |
+| Fallbestand ambulante Hilfen |  |  |  |  |  |  |
+|  | 96,67 | 96,83 | 101,33 | 120,67 | 115 | 120 |
+| stationäre Hilfe | 3.271,9 | 3.418,3 | 3.405,5 | 3.115,1 | 3.635,0 | 3.635,0 |
+| Fallbestand stationäre Hilfen |  |  |  |  |  |  |
+|  | 38,67 | 38,51 | 37,25 | 34,09 | 36 | 33 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 670, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Gesamtaufwendungen Produkt (ohne Personalk.) | € | -4.775.535,40 | -5.040.300,00 | -5.440.600,00 | -5.440.600,00 | -5.440.600,00 | -5.440.600,00 |
+| Transferaufwendungen Produkt | € | -4.763.906,99 | -5.035.000,00 | -5.435.000,00 | -5.435.000,00 | -5.435.000,00 | -5.435.000,00 |
+
+- **2026** – Tabelle (Bild) Eingliederungshilfen (36343) [aus Bild abgeschrieben] _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 78, Vorbericht)_
+
+
+| 36343 | Ist 2023 | Ist 2024 | Planansatz 2025 | Planansatz 2026 |
+|---|---|---|---|---|
+| Eingliederungshilfen: Erträge | 129.295 € | 244.521 € | 141.000 € | 141.000 € |
+| Aufwendungen | 4.763.907 € | 5.598.648 € | 5.435.000 € | 6.075.000 € |
+| Fallbestand ø | 154,76 | 157,00 | 153,00 | 163,00 |
+| ambulante Hilfen: Erträge | 36.527 € | 14.469 € | 11.000 € | 11.000 € |
+| Aufwendungen | 1.604.023 € | 2.163.665 € | 1.800.000 € | 2.800.000 € |
+| Fallbestand ø | 120,67 | 122,00 | 120,00 | 132,00 |
+| stationäre Hilfe: Erträge | 92.768 € | 230.052 € | 130.000 € | 130.000 € |
+| Aufwendungen | 3.159.884 € | 3.434.984 € | 3.635.000 € | 3.275.000 € |
+| Fallbestand ø | 34,09 | 35,00 | 33,00 | 31,00 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 666, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Ambulante Eingliederungshilfen | Anzahl | 122 | 120 | 130 | 130 | 130 | 130 |
+| Aufwendungen - Ambulante Eingliederungshilfe | € | -2.163.665 | -1.800.000 | -2.800.000 | -2.800.000 | -2.800.000 | -2.800.000 |
+| Sationäre Eingliederungshilfen | Anzahl | 35 | 33 | 31 | 31 | 30 | 30 |
+| Aufwendungen - Stationäre Eingliederungshilfen | € | -3.404.984 | -3.635.000 | -3.385.000 | -3.485.000 | -3.485.000 | -3.485.000 |
+
+- **2026** – Kennzahlen – Kennzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 666, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je ambulante Eingliedershilfe Monat | € | -1.478 | -1.250 | -1.795 | -1.795 | -1.795 | -1.795 |
+| durchschn. Aufwendungen je stationäre im Monat | € | -8.107 | -9.179 | -9.099 | -9.368 | -9.368 | -9.368 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 658, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Ambulante Eingliederungshilfen | Anzahl | 135 | 132 | 155 | 155 | 150 | 150 |
+| Aufwendungen - Ambulante Eingliederungshilfe | € | -2.740.979 | -3.530.000 | -4.200.000 | -4.200.000 | -4.200.000 | -4.200.000 |
+| Sationäre Eingliederungshilfen | Anzahl | 31 | 31 | 29 | 26 | 25 | 25 |
+| Aufwendungen - Stationäre Eingliederungshilfen | € | -3.096.325 | -3.275.000 | -3.575.000 | -3.575.000 | -3.575.000 | -3.575.000 |
+
+- **2027** – Kennzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 658, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| durchschn. Aufwendungen je ambulante Eingliedershilfe Monat | € | -1.692 | -2.229 | -2.258 | -2.258 | -2.333 | -2.333 |
+| durchschn. Aufwendungen je stationäre im Monat | € | -8.323 | -8.804 | -10.273 | -11.458 | -11.917 | -11.917 |
+
+#### Abbildung
+
+- **2020** – Diagramme Fallbestand und Aufwendungen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 60, Vorbericht)_
+
+  > Diagramme „Fallbestand“ (Linien) und „Aufwendungen“ (Säulen) zu ambulanten Hilfen, stationären Hilfen und Pflegekindern bzw. Hilfeart der Seite; stellen die Tabelle darüber dar. Werte siehe Tabelle.
 
 #### Sonstiges
 
@@ -8388,7 +10572,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > sind; Eltern, Personensorgeberechtigte, Vormünder, Großeltern, Verwandte und Bekannte der behinderten Kinder und
   > Jugendlichen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 519, Produkt)_
 
   > Kinder, Jugendliche und junge Volljährige (bis 27 Jahre), welche seelisch behindert bzw. von einer Behinderung bedroht
   > sind; Eltern, Personensorgeberechtigte, Vormünder, Großeltern, Verwandte und Bekannte der behinderten Kinder und
@@ -8407,7 +10591,7 @@ Texte je Jahr: 2020: 8 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 36351 Beistandschaft
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -8430,7 +10614,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > -Prüfung, ob Leistungen der Jugendhilfe in Betracht kommen
   > -Beratung, Begleitung und Betreuung bei Ordnungswidrigkeitsverfahren
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
 
   > Adoptionsvermittlung:
   > - Beratung und Belehrung von Adoptionsbewerbern im Verfahren zur Annahme des Kindes
@@ -8474,7 +10658,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Junge Menschen, deren Wohl und Erziehung auf andere Weise nicht sichergestellt werden kann; Eltern und Familien
   > sowie Adoptiveltern, Vormünder und Pfleger; straffällig gewordene jungen Menschen
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
 
   > - Beratung und Unterstützung insbesondere bei der Vaterschaftsfeststellung und der Geltendmachung von Unterhaltsansprüchen
   > des Kindes sowie die Möglichkeit der Beurkundung der gemeinsamen elterlichen Sorge
@@ -8490,7 +10674,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > - Vaterschaftsanerkennung und Zustimmungserklärungen
   > - Sorgeerklärungen
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
 
   > Junge Menschen und ggf. junge Volljährige, deren Unterhalt auf andere Weise nicht sichergestellt werden kann
 
@@ -8539,7 +10723,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > SGB VIII, KindUG und Regelbetrags-VO, Beistandschaftsgesetz, BKKG, PSTG Amtspfleg-und Amtsvormundschaft -BGB,
   > SGB VIII, SGB VIII, SGB XII, FGG, ZPO, NÄG, RpflG ,KKG ,RelKEG
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
 
   > Adoptionsgesetz, Adoptionsvermittlungsgesetz, SGB VIII § 51, Bürgerliches Gesetzbuch, Gesetz über die Angelegenheiten der freiwilligen Gerichtsbarkeit, SGB I und X, SGB VIII § 36, SGB VIII § 52 und Jugendgerichtsgesetz, Strafgesetzbuch,
   > Zivilprozessordnung, Betäubungsmittelgesetz, Strafvollzugsgesetz, Ausländergesetz, SGB I, X und XII, SGB VIII
@@ -8555,7 +10739,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > §§ 5 und 8 sowie 27 bis 37, Gesetz über Ordnungswidrigkeiten, StrafprozessordnungBeistandschaft, Unterhalt, Beurkundung BGB, SGB VIII, KindUG und Regelbetrags-VO, Beistandschaftsgesetz, BKKG, SGB VIII, SGB VIII, SGB XII, FGG, ZPO, NÄG,
   > RpflG ,KKG ,RelKEG
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
 
   > BGB, SGB VIII, KindUG und Regelbetrags-VO, Beistandschaftsgesetz, BKKG, SGB VIII, SGB VIII, SGB XII, FGG, ZPO, NÄG,
   > RpflG ,KKG ,RelKEG
@@ -8576,7 +10760,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8584,7 +10768,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8615,7 +10799,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Ordungswidrigkeiten Anzahl 145 140 140 140 140 140
   > Strafsachen Anzahl 421 470 470 470 470 470
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
 
   > 100%-ige Vermittlung der zur Adoption anstehenden Kinder an Adoptiveltern
   > Bereitstellung oder Vermittlung geeigneter Angebote für straffällig gewordene junge Menschen zur Vermeidung von
@@ -8627,7 +10811,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Bereitstellung oder Vermittlung geeigneter Angebote für straffällig gewordene junge Menschen zur Vermeidung von
   > (U-)Haft sowie zur Wiedereingliederung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
 
   > Durchsetzung von Vaterschaftsfeststellungen/-anerkennungen und Unterhaltsansprüchen
 
@@ -8641,7 +10825,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -8660,34 +10844,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Ordungswidrigkeiten Anzahl 87 90 90 90 90 90
   > Strafsachen Anzahl 558 470 600 600 600 600
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 637, Produkt)_
-
-  > Grundzahlen                  Einheit
-  >                                          2021
-  >                                                       Plan 2022    Plan 2023    Plan 2024    Plan 2025     Plan 2026
-  > Anzahl abgeschlossene
-  >                              Anzahl               3           10           10           10            10           10
-  > Adoptionen
-  > Anzahl bearbeitet Anträge
-  >                              Anzahl           11              10           10           10            10           10
-  > auf Adoption
-  > Anzahl Beistandschaften      Anzahl         1463            1200         1200         1200          1200         1200
-  > Anzahl Beurkundungen
-  >                              Anzahl          508             800          800          800           800          800
-  > Vaterschaft/Unterhalt
-  > Berurkundungen des
-  > gemeinsamen elterlichen      Anzahl          626             720          720          720           720          720
-  > Sorgerechts
-  > Ordungswidrigkeiten          Anzahl           93              90           90           90            90           90
-  > Strafsachen                  Anzahl          507             600          600          600           600          600
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 610, Produkt)_
 
   > Amtsleiterin Frau Springer 17,090 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
 
   > Amtsleiterin Frau Springer 16,550 VbE
 
@@ -8695,11 +10858,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 15,370 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 673, Produkt)_
 
   > 11,420 VbE
 
@@ -8711,6 +10874,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 12,020 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 669, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 12,020 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 661, Produkt)_
 
   > Amtsleiterin Frau Springer
@@ -8719,6 +10887,54 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 12,020 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anzahl abgeschlossene Adoptionen | Anzahl | 989888 |  |  |  |  |  |
+| Anzahl bearbeitet Anträge auf Adoption | Anzahl | 15 | 14 | 18 | 18 | 18 | 18 |
+| Anzahl Beistandschaften | Anzahl | 777 | 988 | 1.000 | 1.000 | 1.000 | 1.000 |
+| Anzahl Beurkundungen Vaterschaft/Unterhalt | Anzahl | 755 | 800 | 800 | 800 | 800 | 800 |
+| Berurkundungen des gemeinsamen elterlichen Sorgerechts | Anzahl | 705 | 750 | 720 | 720 | 720 | 720 |
+| Ordungswidrigkeiten | Anzahl | 87 | 90 | 90 | 90 | 90 | 90 |
+| Strafsachen | Anzahl | 558 | 470 | 600 | 600 | 600 | 600 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 637, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Anzahl abgeschlossene Adoptionen | Anzahl | 3 | 10 | 10 | 10 | 10 | 10 |
+| Anzahl bearbeitet Anträge auf Adoption | Anzahl | 11 | 10 | 10 | 10 | 10 | 10 |
+| Anzahl Beistandschaften | Anzahl | 1463 | 1200 | 1200 | 1200 | 1200 | 1200 |
+| Anzahl Beurkundungen Vaterschaft/Unterhalt | Anzahl | 508 | 800 | 800 | 800 | 800 | 800 |
+| Berurkundungen des gemeinsamen elterlichen Sorgerechts | Anzahl | 626 | 720 | 720 | 720 | 720 | 720 |
+| Ordungswidrigkeiten | Anzahl | 93 | 90 | 90 | 90 | 90 | 90 |
+| Strafsachen | Anzahl | 507 | 600 | 600 | 600 | 600 | 600 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 669, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Beistandschaften | Anzahl | 1.886 | 1.800 | 1.800 | 1.800 | 1.800 | 1.800 |
+| Unterstützungen | Anzahl | 327 | 350 | 300 | 300 | 300 | 300 |
+| Beurkundungen Vaterschaft/Unterhalt (kumulativ) | Anzahl | 508 | 550 | 550 | 550 | 550 | 550 |
+| Beurkundungen gemeinsame Sorge (kumulativ) | Anzahl | 543 | 600 | 600 | 600 | 600 | 600 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 661, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Beistandschaften | Anzahl | 1.910 | 1.800 | 1.900 | 1.900 | 1.900 | 1.900 |
+| Unterstützungen | Anzahl | 369 | 300 | 350 | 350 | 350 | 350 |
+| Beurkundungen Vaterschaft/Unterhalt (kumulativ) | Anzahl | 484 | 550 | 500 | 500 | 500 | 500 |
+| Beurkundungen gemeinsame Sorge (kumulativ) | Anzahl | 524 | 600 | 550 | 550 | 550 | 550 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 610, Produkt)_
@@ -8726,7 +10942,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Junge Menschen, deren Wohl und Erziehung auf andere Weise nicht sichergestellt werden kann; Eltern und Familien
   > sowie Adoptiveltern, Vormünder und Pfleger; straffällig gewordene jungen Menschen
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 522, Produkt)_
 
   > Junge Menschen, deren Wohl und Erziehung auf andere Weise nicht sichergestellt werden kann; Eltern und Familien
   > sowie Adoptiveltern, Vormünder und Pfleger; straffällig gewordene jungen Menschen
@@ -8741,11 +10957,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 36352 Adoptionsvermittlung
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
 
   > - Beratung von Eltern, die sich entschließen oder entschlossen haben, ihr Kind zur Adoption freizugeben
   > - Beratung und Begleitung von Eltern, die ein Kind aufnehmen möchten
@@ -8755,7 +10971,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
   > - Vermittlung eines zur Adoption freigegebenen Kindes in eine geeignete Familie
   > - Beratung und Prüfung von Bewerbern für eine Verwandten- bzw. Stiefkindadoption
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
 
   > Junge Menschen, deren Wohl und Erziehung auf andere Weise nicht sichergestellt werden kann; Eltern und Familien sowie
   > Adoptiveltern
@@ -8787,7 +11003,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
 
   > Adoptionsgesetz, Adoptionsvermittlungsgesetz, § 51 SGB VIII, Bürgerliches Gesetzbuch, FamFG
 
@@ -8801,7 +11017,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8815,7 +11031,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Ziele
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
 
   > 100prozentige Vermittlung der zur Adoption anstehenden Kinder an Adoptiveltern
 
@@ -8829,11 +11045,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
 
   > 2,160 VbE
 
@@ -8845,6 +11061,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
   > 2,160 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 672, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 2,160 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 664, Produkt)_
 
   > Amtsleiterin Frau Springer
@@ -8852,6 +11073,34 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 664, Produkt)_
 
   > 2,160 VbE
+
+#### Tabelle
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 676, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Anzahl abgeschlossene Adoptionen | Anzahl | 5 | 10 | 10 | 10 | 10 | 10 |
+| Anzahl Beratungen zur Adoption | Anzahl | 45 | 50 | 50 | 50 | 50 | 50 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 672, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| abgeschlossene Adoptionen | Anzahl | 11 | 10 | 10 | 10 | 10 | 10 |
+| Anträge zur Adoption - laufende Adoptionen | Anzahl | 23 | 10 | 10 | 10 | 10 | 10 |
+| nachgehende Beratung/ Herkunftssuche | Anzahl | 50 | 40 | 40 | 40 | 40 | 40 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 664, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| abgeschlossene Adoptionen | Anzahl | 11 | 10 | 10 | 10 | 10 | 10 |
+| Anträge zur Adoption - laufende Adoptionen | Anzahl | 13 | 10 | 10 | 10 | 10 | 10 |
+| nachgehende Beratung/ Herkunftssuche | Anzahl | 51 | 40 | 50 | 50 | 50 | 50 |
 
 #### Sonstiges
 
@@ -8862,11 +11111,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 36353 Jugendgerichtshilfen
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
 
   > - Beratung, Begleitung und Betreuung von straffälligen Jugendlichen und jungen Erwachsenen sowie ihren Familien während und
   > nach Ermittlungs- und Strafverfahren
@@ -8874,7 +11123,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
   > - Prüfung, ob Leistungen der Jugendhilfe in Betracht kommen
   > - Beratung, Begleitung und Betreuung bei Ordnungswidrigkeitsverfahren
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
 
   > Junge Menschen, Eltern und Familien sowie Adoptiveleltern, Vormünder und Pfleger straffällig gewordene junge Menschen
 
@@ -8901,7 +11150,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
 
   > SGB I und X, SGB VIII § 36, SGB VIII § 52 und Jugendgerichtsgesetz, Strafgesetzbuch, Zivilprozessordnung,
   > Betäubungsmittelgesetz, Strafvollzugsgesetz, Ausländergesetz, SGB I, X und XII, §§ 5 und 8 sowie 27 bis 37 SGB VIII, Gesetz über
@@ -8921,7 +11170,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -8935,7 +11184,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Ziele
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
 
   > Bereitstellung oder Vermittlung geeigneter Angebote für straffällig gewordene junge Menschen zur Vermeidung von (U-)Haft sowie
   > zur Wiedereingliederung
@@ -8952,11 +11201,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
 
   > 3,705 VbE
 
@@ -8968,6 +11217,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
   > 3,705 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 674, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 3,705 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 666, Produkt)_
 
   > Amtsleiterin Frau Springer
@@ -8975,6 +11229,36 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 666, Produkt)_
 
   > 3,705 VbE
+
+#### Tabelle
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 678, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Ordnungswidrigkeiten | Anzahl | 61 | 90 | 90 | 90 | 90 | 90 |
+| Strafsachen | Anzahl | 638 | 590 | 700 | 700 | 700 | 700 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 674, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Strafsachen - Anklagen | Anzahl | 191 | 250 | 200 | 200 | 200 | 200 |
+| Strafsachen - Strafbefehle | Anzahl | 22 | 40 | 30 | 30 | 30 | 30 |
+| Strafverfahren - Diversionsverfahren | Anzahl | 336 | 300 | 350 | 350 | 350 | 350 |
+| Ordnungswidrigkeiten | Anzahl | 146 | 90 | 150 | 150 | 150 | 150 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 666, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Strafsachen - Anklagen | Anzahl | 193 | 200 | 200 | 200 | 200 | 200 |
+| Strafsachen - Strafbefehle | Anzahl | 17 | 30 | 30 | 30 | 30 | 30 |
+| Strafverfahren - Diversionsverfahren | Anzahl | 286 | 350 | 350 | 350 | 350 | 350 |
+| Ordnungswidrigkeiten | Anzahl | 219 | 150 | 200 | 200 | 200 | 200 |
 
 #### Sonstiges
 
@@ -8985,7 +11269,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 36354 Amtspflegschaft, Amtsvormundschaft
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -9004,12 +11288,12 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Junge Menschen, deren Wohl und Erziehung auf andere Weise nicht sichergestellt werden kann; Eltern und Familien
   > sowie Adoptiveltern, Vormünder und Pfleger;
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
 
   > - Gesetzliche Vertretung und Vermögenssorge der Kinder und Jugendlichen
   > - Wahrnehmung der elterlichen Sorge und der Personen- und Vermögenssorge des Kindes nach außen (§ 1629 BGB)
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
 
   > Junge Menschen, deren Wohl und Erziehung auf andere Weise nicht sichergestellt werden kann; Eltern und Familien
   > sowie Adoptiveltern, Vormünder und Pfleger;
@@ -9036,7 +11320,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > PSTG Amtspfleg- und Amtsvormundschaft - BGB,
   > SGB VIII, SGB VIII, SGB XII, FGG, ZPO, NÄG, RpflG ,KKG ,RelKEG
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
 
   > PSTG Amtspfleg- und Amtsvormundschaft - BGB, SGB VIII, SGB VIII, SGB XII, FGG, ZPO, NÄG, RpflG ,KKG ,RelKEG
 
@@ -9054,7 +11338,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -9068,7 +11352,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Ziele
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
 
   > Sicherstellung des Kindeswohls
 
@@ -9080,26 +11364,17 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Sicherstellung des Kindeswohls
 
-#### Kennzahlen
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 640, Produkt)_
-
-  > Grundzahlen             Einheit
-  >                                     2021
-  >                                                 Plan 2022    Plan 2023    Plan 2024    Plan 2025    Plan 2026
-  > Amtsvormundschaften     Anzahl            203          170          170          170          170          170
-
 #### Personal
 
 - **2023** – Personaleinsatz _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 640, Produkt)_
 
   > 6,470 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
 
   > 7,550 VbE
 
@@ -9111,6 +11386,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 7,600 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 676, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 7,600 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 669, Produkt)_
 
   > Amtsleiterin Frau Springer
@@ -9118,6 +11398,36 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 669, Produkt)_
 
   > 7,600 VbE
+
+#### Tabelle
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 640, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Amtsvormundschaften | Anzahl | 203 | 170 | 170 | 170 | 170 | 170 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 680, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Amtsvormundschaften | Anzahl | 231 | 220 | 250 | 250 | 250 | 250 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 676, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Amtsvormundschaften | Anzahl | 184 | 250 | 250 | 250 | 250 | 250 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 669, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Amtsvormundschaften | Anzahl | 292 | 250 | 300 | 300 | 300 | 300 |
 
 #### Sonstiges
 
@@ -9132,7 +11442,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 36363 Ausgaben für sonstige Maßnahmen
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -9203,6 +11513,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
   > 1,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 679, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 1,000 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 672, Produkt)_
 
   > Amtsleiterin Frau Springer
@@ -9220,7 +11535,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
 ### Produkt 36371 Bundeselterngeld
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -9231,7 +11546,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Widerspruchsbearbeitung
   > -Klageverfahren
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
 
   > - Beratung zu Elternzeit
   > - Bearbeitung von Anträgen nach Bundeselterngeld
@@ -9251,14 +11566,14 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Kind selbst betreuen und erziehen, für dieses Kind keine öffentlich finanzierte Tageseinrichtung oder Kindertagespflege in
   > Anspruch nehmen.
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
 
   > - Beratung zu Elternzeit
   > - Bearbeitung von Anträgen nach Bundeselterngeld
   > - Widerspruchsbearbeitung
   > - Klageverfahren
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
 
   > Leibliche Eltern mit Wohnsitz oder gewöhnlichem Aufenthalt in Deutschland, die mit ihrem Kind in einem Haushalt leben, dieses
   > Kind selbst betreuen und erziehen, für dieses Kind keine öffentlich finanzierte Tageseinrichtung oder Kindertagespflege in
@@ -9290,7 +11605,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Gesetz zum Elterngeld und zur Elternzeit (Bundeselterngeld-und elternzeitgesetz -BEEZ)
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
 
   > Gesetz zum Elterngeld und zur Elternzeit (Bundeselterngeld- und elternzeitgesetz - BEEZ)
 
@@ -9298,7 +11613,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Gesetz zum Elterngeld und zur Elternzeit (Bundeselterngeld- und elternzeitgesetz - BEEZ)
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
 
   > Gesetz zum Elterngeld und zur Elternzeit (Bundeselterngeld- und elternzeitgesetz - BEEZ)
 
@@ -9316,7 +11631,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -9324,7 +11639,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis (Bundesgesetz)
 
@@ -9342,7 +11657,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Bearbeitungszeit der Anträge 2-3 Wochen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
 
   > Bearbeitungszeit der Anträge 2-3 Wochen
 
@@ -9350,7 +11665,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Bearbeitungszeit der Anträge 2-3 Wochen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
 
   > Bearbeitungszeit der Anträge 2-3 Wochen
 
@@ -9364,18 +11679,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Anträge Anzahl 1.838 1.920 1.850 1.850 1.850 1.850
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 642, Produkt)_
-
-  > Grundzahlen                 Einheit
-  >                                         2021
-  >                                                    Plan 2022    Plan 2023     Plan 2024     Plan 2025     Plan 2026
-  > Anträge                 Anzahl             1.933        1.850         1.850         1.850         1.850         1.850
 
 #### Personal
 
@@ -9383,7 +11691,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Amtsleiterin Frau Springer 4,220 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
 
   > Amtsleiterin Frau Springer 4,100 VbE
 
@@ -9391,11 +11699,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 5,350 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
 
   > Amtsleiterin Frau Springer
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
 
   > 3,460 VbE
 
@@ -9406,6 +11714,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 681, Produkt)_
 
   > 3,510 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 681, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Springer 3,510 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 674, Produkt)_
 
@@ -9426,7 +11739,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > 2018
   > Anträge Anzahl 1.977 1.920 1.920 1.920 1.920 1.920
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
 
   > Die Zahlung der Leistungen erfolgt direkt aus dem Bundeshaushalt. Der Teilergebnishaushalt beinhaltet somit nur die
   > Verwaltungskosten.
@@ -9436,7 +11749,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Die Zahlung der Leistungen erfolgt direkt aus dem Bundeshaushalt. Der Teilergebnishaushalt beinhaltet somit nur die
   > Verwaltungskosten.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
 
   > Die Zahlung der Leistungen erfolgt direkt aus dem Bundeshaushalt. Der Teilergebnishaushalt beinhaltet somit nur die
   > Verwaltungskosten.
@@ -9451,6 +11764,43 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Die Zahlung der Leistungen erfolgt direkt aus dem Bundeshaushalt. Der Teilergebnishaushalt beinhaltet somit nur die
   > Verwaltungskosten.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anträge | Anzahl | 1.838 | 1.920 | 1.850 | 1.850 | 1.850 | 1.850 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 642, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Anträge | Anzahl | 1.933 | 1.850 | 1.850 | 1.850 | 1.850 | 1.850 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 683, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Anträge | Anzahl | 1.616 | 1.850 | 1.800 | 1.800 | 1.800 | 1.800 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 681, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Anträge | Anzahl | 1.396 | 1.800 | 1.500 | 1.500 | 1.600 | 1.700 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 674, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Anträge | Anzahl | 1.328 | 1.400 | 1.300 | 1.300 | 1.400 | 1.400 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 613, Produkt)_
@@ -9459,7 +11809,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Kind selbst betreuen und erziehen, für dieses Kind keine öffentlich finanzierte Tageseinrichtung oder Kindertagespflege in
   > Anspruch nehmen.
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 525, Produkt)_
 
   > Leibliche Eltern mit Wohnsitz oder gewöhnlichem Aufenthalt in Deutschland, die mit ihrem Kind in einem Haushalt leben, dieses
   > Kind selbst betreuen und erziehen, für dieses Kind keine öffentlich finanzierte Tageseinrichtung oder Kindertagespflege in
@@ -9477,7 +11827,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 36751 Erziehungs-, Jugend- und Familienberatungsstellen
 
-Texte je Jahr: 2020: 7 · 2021: 3 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
+Texte je Jahr: 2020: 7 · 2021: 4 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0 · 2027: 0
 
 #### Beschreibung
 
@@ -9492,7 +11842,7 @@ Texte je Jahr: 2020: 7 · 2021: 3 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
   > -Einzelberatungen
   > -Gruppenangebote -zielgruppenspezifisch (Eltern-Kind-Gruppen, Trennunbgskinder, ect.)
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 528, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 528, Produkt)_
 
   > - ab 01.01.2021 im Produkt 36331 "Hilfen zur Erziehung" enthalten
 
@@ -9531,14 +11881,7 @@ Texte je Jahr: 2020: 7 · 2021: 3 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
 #### Kennzahlen
 
-- **2020** – Kennzahlen Einheit Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 616, Produkt)_
-
-  > 2018
-  > Durchschnittl.
-  > Transferaufwendungen je € -652,20 -479,17 -564,17 -591,17 -616,67 -641,67
-  > Fall
-
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 528, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 528, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
@@ -9551,9 +11894,26 @@ Texte je Jahr: 2020: 7 · 2021: 3 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
   > Amtsleiterin Frau Springer 0,180 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 528, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 528, Produkt)_
 
   > Amtsleiterin Frau Springer 0,00 VbE
+
+#### Tabelle
+
+- **2020** – Kennzahlen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 616, Produkt)_
+
+
+| Kennzahlen | Einheit | Ergebnis 2018 | Plan 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|---|---|---|---|
+| Durchschnittl. Transferaufwendungen je Fall | € | -652,20 | -479,17 | -564,17 | -591,17 | -616,67 | -641,67 |
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 528, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Fälle | Anzahl | 884 | 1.2000000 |  |  |  |  |
+| Transferaufwendungen | € | -574.571 | -575.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 
 #### Sonstiges
 

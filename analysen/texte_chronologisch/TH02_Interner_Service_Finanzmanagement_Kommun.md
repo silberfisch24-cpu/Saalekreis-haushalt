@@ -2,13 +2,13 @@
 
 Verwaltungstexte 2020–2027 wörtlich, zugeordnet nach Stand HH 2027 (Überleitung: `data/texte/ueberleitung_produkt_amt_budget.csv`). Keine Auswertung.
 
-Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 105 · 2026: 110 · 2027: 114
+Texte je Jahr: 2020: 88 · 2021: 96 · 2022: 9 · 2023: 105 · 2024: 14 · 2025: 118 · 2026: 132 · 2027: 124
 
 ## Teilhaushalt insgesamt
 
 ### 2020
 
-- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 73, Budget)_
+- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 73, Teilhaushalt)_
 
   > Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -31,7 +31,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > Die Produkte 11131, 11141, 11161, 11162 und 11182 sowie die Produkte 11132, 11142,
   > 11151 und 51151 bilden eine Budgeteinheit.
 
-- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 282, Budget)_
+- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 282, Teilhaushalt)_
 
   > Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -53,7 +53,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > Die Produkte 11131, 11141, 11161, 11162 und 11182 sowie die Produkte 11142, 11151 und
   > 51151 bilden eine Budgeteinheit.
 
-- Teilbudget 2 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 15, Budget)_
+- Teilbudget 2 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 15, Vorbericht)_
 
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
@@ -92,9 +92,25 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > - Erweiterungsmaßnahmen im Rechenzentrum durch die Digitalisierung der
   > Bildungsbereiche
 
+- Teilbudget 2 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 15, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+| 02-1 Personalamt Erträge | 138.124,69 | 128.700 | 923.600 | 794.900 |
+| Aufwendungen | 2.610.716,08 | 2.916.400 | 3.381.800 | 465.400 |
+| Budget - Zuschuss/Überschuss | -2.472.591,39 | -2.787.700 | -2.458.200 | 329.500 |
+
+- Teilbudget 2 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 37, Vorbericht)_
+
+
+| EUR | Ergebnis 2018 | Plan 2019 | Plan 2020 |
+|---|---|---|---|
+| Teilabschluss | -8.456.525,35 | -9.857.100 | -11.417.500 |
+
 ### 2021
 
-- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 263, Budget)_
+- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 263, Teilhaushalt)_
 
   > Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -117,7 +133,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > Die Produkte 11131, 11141, 11161, 11162 und 11182 sowie die Produkte 11132, 11142,
   > 11151 und 51151 bilden eine Budgeteinheit.
 
-- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalauf- _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 43, Vorbericht)_
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalauf- _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 43, Vorbericht)_
 
   > sicht
   > in EUR
@@ -125,7 +141,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
 
 ### 2022
 
-- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 265, Teilhaushalt)_
+- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 265, Teilhaushalt)_
 
   > Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -148,7 +164,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > Die Produkte 11131, 11141, 11161, 11162 und 11182 sowie die Produkte 11132, 11142,
   > 11151 und 51151 bilden eine Budgeteinheit.
 
-- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 42, Teilhaushalt)_
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 42, Teilhaushalt)_
 
   > Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalauf-
   > sicht
@@ -156,7 +172,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
 
 ### 2023
 
-- Budget 2 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 283, Budget)_
+- Budget 2 – Produktgruppen und Produkte _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 283, Teilhaushalt)_
 
   > Budget 2      Interner Service, Finanzmanagement, Kommunalaufsicht
   > Produktgruppe 111: Verwaltungssteuerung und Service
@@ -181,21 +197,11 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
 
 - Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 39, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 02-1 Personalamt
-  > Erträge 89.330,85 89.000 107.100
-  > Aufwendungen 472.618,75 547.300 652.800
-  > Budget - Zuschuss/Überschuss -383.287,90 -458.300 -545.700
   > Der Zuschuss im Budget 02-1 erhöht sich zum Vorjahr um 87,4 TEUR.
   > Mehraufwendungen sind bei der Aus- und Weiterbildung in Höhe von 27,8 TEUR sowie bei
   > den sonstigen Dienstleistungen für Consulting LOGA in Höhe von 14,0 TEUR zu ver-
   > zeichnen. Die Beiträge für die gesetzliche Unfallversicherung steigen um 38,0 TEUR.
   > Ebenso erhöht das Studieninstitut für kommunale Verwaltung seine Umlage um 11,5 TEUR.
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 02-2 Rechtsamt
-  > Erträge 22.676,51 25.500 25.300
-  > Aufwendungen 33.785,96 49.200 165.100
-  > Budget - Zuschuss/Überschuss -11.109,45 -23.700 -139.800
   > Der Zuschuss im Budget 02-2 erhöht sich zum Vorjahr um 116,1 TEUR.
   > Mehraufwendungen entstehen für Rechtsberatungskosten im Zusammenhang mit der
   > gesellschaftsrechtlichen Verflechtung der Carl-von-Basedow-Klinikum Saalekreis gGmbH
@@ -203,21 +209,10 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
 
 - Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht (Forts.) _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 40, Vorbericht)_
 
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 02-3 Finanzwesen
-  > Erträge 367.203,32 316.900 323.500
-  > Aufwendungen 114.573,94 111.700 104.300
-  > Budget - Zuschuss/Überschuss 252.629,38 205.200 219.200
   > Der Überschuss im Budget 02-3 steigt zum Vorjahr um 14,0 TEUR. Für den Support des
   > Dokumentenmanagementsystems Winyard sowie für Saskia IFR werden 5,7 TEUR weniger
   > geplant. Minderaufwendungen entstehen bei den Sachverständigen- und Gerichtskosten
   > sowie bei den Postgebühren in Höhe von 9,9 TEUR.
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 02-4 Amt für IT, Kommunikation und
-  > Digitalisierung
-  > Erträge 119.537,05 25.800 400
-  > Aufwendungen 1.982.975,46 2.472.200 3.015.500
-  > Budget - Zuschuss/Überschuss -1.863.438,41 -2.446.400 -3.015.100
   > Im Budget 02-4 erhöht sich der Zuschuss im Vergleich zum Vorjahr um 568,7 TEUR.
   > Ab 2023 wird die Verwaltung der Fernmeldegebühren im Produkt Informationsverarbei-
   > tung/eGovernment zentralisiert. Folgend können die Unterstützungsprozesse bezogen auf
@@ -229,27 +224,71 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > über 1.000,0 TEUR aufbringen.
   > Weitere Kosten entstehen im Zusammenhang mit der Einführung der rechtskonformen
   > digitalen Unterschrift.
-  > in EUR Ergebnis 2021 Plan 2022 Plan 2023
-  > 02-5 Stabsstelle Organisation und
-  > Controlling
-  > Erträge 32.739,44 0 10.000
-  > Aufwendungen 41.749,19 7.000 70.300
-  > Budget - Zuschuss/Überschuss -9.000,75 -7.000 -60.300
   > Der Zuschuss im Budget 02-5 erhöht sich im Vergleich zum Vorjahr um 53,3 TEUR.
   > Die Erhöhung des Budgets resultiert aus Projektkosten für die Umsetzung des Online-
   > zugangsgesetzes sowie die fachliche Begleitung der Novellierung des SGB VIII im Jugend-
   > amt. Der Landkreis tritt der kommunalen IT-Union bei. Dafür wird ein Mitgliedsbeitrag von
   > 3,0 TEUR eingestellt.
 
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht – sicht _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 39, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 02-1 Personalamt |  |  |  |
+| Erträge | 89.330,85 | 89.000 | 107.100 |
+| Aufwendungen | 472.618,75 | 547.300 | 652.800 |
+| Budget - Zuschuss/Überschuss | -383.287,90 | -458.300 | -545.700 |
+
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht – Ebenso erhöht das Studieninstitut für kommunale Verwaltung seine Umlage um 11,5 TEUR. _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 39, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 02-2 Rechtsamt |  |  |  |
+| Erträge | 22.676,51 | 25.500 | 25.300 |
+| Aufwendungen | 33.785,96 | 49.200 | 165.100 |
+| Budget - Zuschuss/Überschuss | -11.109,45 | -23.700 | -139.800 |
+
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 40, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 02-3 Finanzwesen |  |  |  |
+| Erträge | 367.203,32 | 316.900 | 323.500 |
+| Aufwendungen | 114.573,94 | 111.700 | 104.300 |
+| Budget - Zuschuss/Überschuss | 252.629,38 | 205.200 | 219.200 |
+
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 40, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 02-4 Amt für IT, Kommunikation und Digitalisierung |  |  |  |
+| Erträge | 119.537,05 | 25.800 | 400 |
+| Aufwendungen | 1.982.975,46 | 2.472.200 | 3.015.500 |
+| Budget - Zuschuss/Überschuss | -1.863.438,41 | -2.446.400 | -3.015.100 |
+
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 40, Vorbericht)_
+
+
+| in EUR | Ergebnis 2021 | Plan 2022 | Plan 2023 |
+|---|---|---|---|
+| 02-5 Stabsstelle Organisation und Controlling |  |  |  |
+| Erträge | 32.739,44 | 0 | 10.000 |
+| Aufwendungen | 41.749,19 | 7.000 | 70.300 |
+| Budget - Zuschuss/Überschuss | -9.000,75 | -7.000 | -60.300 |
+
 ### 2024
 
-- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 277, Teilhaushalt)_
+- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 277, Teilhaushalt)_
 
   > Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht Produktgruppe 111: Verwaltungssteuerung und Service Produkte: 11121 Finanzmanagement 11131 Zentrale Dienste 11132 Vergabestelle 11141 Personalmanagement 11142 Rechtsangelegenheiten 11151 Kommunalaufsicht 11161 Informationsverarbeitung/eGovernment 11162 Organisation/Controlling 11182 Bürgerinformationsdienste Produktgruppe 121: Statistik und Wahlen Produkt: 12121 Wahlen Produktgruppe 511: Räumliche Planungs- und Entwicklungsmaßnahmen Produkt: 51151 Grundstücksneuordnung und grundstücksbezogene Ordnungsmaßnahmen Die Produkte 11131, 11161 und 11182, die Produkte 11162 und 12121 sowie die Produkte 11132, 11142, 11151 und 51151 bilden eine Budgeteinheit.
 
 ### 2025
 
-- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht – Produktgliederung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 309, Teilhaushalt)_
+- Budget 2 Interner Service, Finanzmanagement, Kommunalaufsicht – Produktgliederung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 309, Teilhaushalt)_
 
   > Budget 2
   >
@@ -300,7 +339,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > Die Produkte 11162 und 12121 sowie die Produkte 11132, 11142, 11151 und 51151 bilden
   > eine Budgeteinheit.
 
-- Teilbudget 2 – Interner Service, Finanzmanagement, Kommunalaufsicht _(raw/pdf/2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 9, Vorbericht)_
+- Teilbudget 2 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 9, Vorbericht)_
 
   > Teilbudget 2 – Interner Service, Finanzmanagement, Kommunalaufsicht
   > in EUR
@@ -363,7 +402,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > Aufgrund einer organisatorischen Umstrukturierung wurden die Stabsstelle für Informationssicherheit und Informationsfreiheit sowie der Datenschutz, welche bisher in den
   > Verantwortungsbereich des Berechtigungsbudgets 01-3 fielen, dem Budget 02-5 zugeordnet.
 
-- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 39, Vorbericht)_
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 39, Vorbericht)_
 
   > Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht
   > in EUR
@@ -399,7 +438,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   >
   > -550.400
 
-- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 40, Vorbericht)_
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 40, Vorbericht)_
 
   > Der Zuschuss im Budget 02-1 erhöht sich zum Vorjahr um 32,0 TEUR.
   > Mehraufwendungen in Höhe von 50,0 TEUR sind für die Imagekampagne Landkreis Saalekreis
@@ -521,7 +560,7 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > Der Zuschuss Im Budget 02-4 verringert sich zum Vorjahr um 300,2 TEUR.
   > Die geplanten Mittel im Sachkonto Mieten und Pachten verringern sich um 313,6 TEUR.
 
-- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht (Forts.) _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 41, Vorbericht)_
+- Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht (Forts.) _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 41, Vorbericht)_
 
   > Die ursprünglich kalkulierten Aufwendungen für den Housing-Betrieb des Rechenzentrums
   > wurden aus der Planung entfernt. Dieser Schritt erfolgte vor dem Hintergrund, dass keine
@@ -576,6 +615,62 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
   > keine Wahl statt, Landtags- und Landratswahlen sind in 2026 geplant. Dementgegen stehen
   > Mehraufwendungen für Projektkosten (OZG – Umsetzung, Implementierung von EfA Diensten)
   > im Produkt Organisation in Höhe von 81,5 TEUR.
+
+- Tabelle S. 9 Nr. 1 – Teilbudget 2 – Interner Service, Finanzmanagement, Kommunalaufsicht – Teilbudget 2 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2025_NT1_HH-Plan_Lesefassung.pdf, 2025, Nachtrag, S. 9, Vorbericht)_
+
+
+| in EUR | Plan 2025 | Nachtrag 2025 | Veränderung |
+|---|---|---|---|
+| 02-5 Stabsstelle Organisation, Controlling, Stabsstelle Informationssicherheit, Datenschutz – Erträge | 0 | 0 | 0 |
+| 02-5 Stabsstelle Organisation, Controlling, Stabsstelle Informationssicherheit, Datenschutz – Aufwendungen | 224.900 | 1.024.900 | 800.000 |
+| 02-5 Stabsstelle Organisation, Controlling, Stabsstelle Informationssicherheit, Datenschutz – Budget - Zuschuss/Überschuss | -224.900 | -1.024.900 | -800.000 |
+
+- Tabelle S. 39 Nr. 3 – Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht – Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 39, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 |  | Plan 2025 |  |
+|---|---|---|---|---|---|
+|  |  |  | Plan 2024 |  | Plan 2025 |
+| 02-1 Personalamt – Erträge | 108.149,72 | 106.300 |  | 127.600 |  |
+| 02-1 Personalamt – Aufwendungen | 531.983,57 | 624.700 |  | 678.000 |  |
+| 02-1 Personalamt – Budget - Zuschuss/Überschuss | -423.833,85 | -518.400 |  | -550.400 |  |
+
+- Tabelle S. 40 Nr. 1 – Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 40, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 02-2 Rechtsamt – Erträge | 28.265,28 | 24.600 | 22.100 |
+| 02-2 Rechtsamt – Aufwendungen | 158.281,10 | 44.800 | 56.000 |
+| 02-2 Rechtsamt – Budget - Zuschuss/Überschuss | -130.015,82 | -20.200 | -33.900 |
+
+- Tabelle S. 40 Nr. 2 – Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 40, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 02-3 Amt für Finanzwesen – Erträge | 370.694,47 | 296.300 | 356.100 |
+| 02-3 Amt für Finanzwesen – Aufwendungen | 127.552,58 | 93.100 | 123.100 |
+| 02-3 Amt für Finanzwesen – Budget - Zuschuss/Überschuss | 243.141,89 | 203.200 | 233.000 |
+
+- Tabelle S. 40 Nr. 3 – Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 40, Vorbericht)_
+
+
+| in EUR | Ergebnis 2023 | Plan 2024 | Plan 2025 |
+|---|---|---|---|
+| 02-4 Amt für IT und Kommunikation – Erträge | 8.386,89 | 0 | 0 |
+| 02-4 Amt für IT und Kommunikation – Aufwendungen | 2.099.377,05 | 3.247.500 | 2.947.300 |
+| 02-4 Amt für IT und Kommunikation – Budget - Zuschuss/Überschuss | -2.090.990,16 | -3.247.500 | -2.947.300 |
+
+- Tabelle S. 41 Nr. 1 – Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalaufsicht _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 41, Vorbericht)_
+
+
+|  | Ergebnis 2023 |  | Plan 2024 | Plan 2025 |
+|---|---|---|---|---|
+| in EUR |  | Ergebnis 2023 |  |  |
+| 02-5 Stabsstelle Organisation und Controlling – Erträge | 39,99 |  | 0 | 0 |
+| 02-5 Stabsstelle Organisation und Controlling – Aufwendungen | 1.587,61 |  | 146.300 | 107.200 |
+| 02-5 Stabsstelle Organisation und Controlling – Budget - Zuschuss/Überschuss | -1.547,62 |  | -146.300 | -107.200 |
 
 ### 2026
 
@@ -641,11 +736,11 @@ Texte je Jahr: 2020: 84 · 2021: 87 · 2022: 6 · 2023: 100 · 2024: 8 · 2025: 
 
 ## 02-1 Personalamt
 
-Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 2 · 2023: 9 · 2024: 1 · 2025: 8 · 2026: 8 · 2027: 9
+Texte je Jahr: 2020: 9 · 2021: 10 · 2022: 3 · 2023: 9 · 2024: 2 · 2025: 9 · 2026: 10 · 2027: 11
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 02-1 Personalamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 15, Amt)_
+- **2020** – 02-1 Personalamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 15, Vorbericht)_
 
   > Erträge 138.124,69 128.700 923.600 794.900
   > Aufwendungen 2.610.716,08 2.916.400 3.381.800 465.400
@@ -676,7 +771,17 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 2 · 2023: 9 · 2024: 1 · 2025: 8 ·
   > Ergebnis
   > in EUR 2019 Plan 2020 Nachtrag 2020 Veränderung
 
-- **2021** – 02-1 Personalamt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 43, Vorbericht)_
+- **2020** – 02-1 Personalamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 15, Vorbericht)_
+
+
+| in EUR | Ergebnis | Plan 2020 | Nachtrag 2020 |  |
+|---|---|---|---|---|
+|  | 2019 |  | Nachtrag 2020 | Veränderung |
+| 02-2 Rechtsamt Erträge | 32.855,87 | 25.300 | 25.300 | 0 |
+| Aufwendungen | 47.743,26 | 66.800 | 57.200 | -9.600 |
+| Budget - Zuschuss/Überschuss | -14.887,39 | -41.500 | -31.900 | 9.600 |
+
+- **2021** – 02-1 Personalamt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 43, Vorbericht)_
 
   > Erträge 141.107,78 923.600 524.900
   > Aufwendungen 2.635.197,77 3.381.800 3.248.700
@@ -705,7 +810,7 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 2 · 2023: 9 · 2024: 1 · 2025: 8 ·
   > in EUR
   > Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2022** – 02-1 Personalamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 42, Budget)_
+- **2022** – 02-1 Personalamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 42, Vorbericht)_
 
   > 02-1 Personalamt
   > Erträge 435.300,39 524.900 114.800
@@ -715,7 +820,17 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 2 · 2023: 9 · 2024: 1 · 2025: 8 ·
   > Im Produkt Zentrale Dienste sind Mehraufwendungen bei den Postgebühren in Höhe von
   > 57,0 TEUR zu verzeichnen.
 
-- **2022** – 02-1 Personalamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 43, Budget)_
+- **2022** – Tabelle S. 42 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 42, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |  |
+|---|---|---|---|---|---|
+|  | 02-1 Personalamt |  |  |  |  |
+|  | Erträge | 435.300,39 | 524.900 | 114.800 |  |
+|  | Aufwendungen | 2.655.201,04 | 3.248.700 | 3.026.500 |  |
+|  | Budget - Zuschuss/Überschuss | -2.219.900,65 | -2.723.800 | -2.911.700 |  |
+
+- **2022** – 02-1 Personalamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 43, Vorbericht)_
 
   > Im Produkt Informationsverarbeitung/eGovernment erhöht sich der Zuschuss im Ver-
   > gleich zum Vorjahr um 150,0 TEUR. Begründet ist die Erhöhung durch Mehraufwendun-
@@ -725,26 +840,40 @@ Texte je Jahr: 2020: 8 · 2021: 9 · 2022: 2 · 2023: 9 · 2024: 1 · 2025: 8 ·
   > Die Fernmeldegebühren steigen um 28,6 TEUR.
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
 
-- **2024** – 02-1 Personalamt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 39, Amt)_
+- **2024** – 02-1 Personalamt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 39, Vorbericht)_
 
   > Der Zuschuss im Budget 02-1 erhöht sich zum Vorjahr um 122,7 TEUR. Mehraufwendungen sind bei der Aus- und Weiterbildung in Höhe von 22,2 TEUR zu verzeichnen. Bei den sonstigen Dienstleistungen steigen die Aufwendungen um 61,0 TEUR. Begründet ist diese Erhöhung durch die in 2024 geplante Umstellung auf LOGA HR und die vertraglich vereinbarten arbeitsmedizinischen Leistungen der Infra Leuna. Die Beiträge für die gesetzliche Unfallversicherung steigen um 31,0 TEUR.
 
+- **2024** – 02-1 Personalamt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 39, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 02-1 Personalamt<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 88.562,30 | 107.100 | 106.300 |
+|  |  | 533.634,02 | 652.800 | 774.700 |
+|  |  | -445.071,72 | -545.700 | -668.400 |
+
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-1 Personalamt _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 45, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 02-1 Personalamt
-  > Erträge 114.144,58 128.200 127.500
-  > Aufwendungen 612.718,72 722.600 752.700
-  > Budget - Zuschuss/Überschuss -498.574,14 -594.400 -625.200
   > Der Zuschuss im Budget 02-1 erhöht sich zum Vorjahr um 30,8 TEUR.
   > Mehraufwendungen entstehen für die geplante Fortführung der Imagekampagne und
   > Recruiting-Projekte. Beim Integrationsamt können Anträge auf Leistungen nach § 27 SchwbAV
   > (Leistungen bei außergewöhnlichen Belastungen) gestellt werden. Dafür sind 10,0 TEUR ein-
   > geplant. Die Aufwendungen sind in gleicher Höhe geplant.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-1 Personalamt > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 45, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 02-1 Personalamt |  |  |  |
+| Erträge | 114.144,58 | 128.200 | 127.500 |
+| Aufwendungen | 612.718,72 | 722.600 | 752.700 |
+| Budget - Zuschuss/Überschuss | -498.574,14 | -594.400 | -625.200 |
+
 ### Produkt 11141 Personalmanagement
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -767,7 +896,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Verfahren zum betrieblichen Eingliederungsmanagement (BEM)
   > -Erstellung von Dienstausweisen und Dienstsiegeln
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
 
   > - Personaleinsatz, -planung, -sicherstellung und - entwicklung für die Aufgabenerfüllungen entsprechend der Qualitäts- und
   >  Quantitätsanforderungen und der Rahmenvorgaben
@@ -810,7 +939,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Eigenes Personal, ehemalige Mitarbeiter, externe Bewerber; Vereine und Unternehmen, für die die Abrechnung als Dienstleistung
   > erbracht wird
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
 
   > - Personaleinsatz, -planung, -sicherstellung und - entwicklung für die Aufgabenerfüllungen entsprechend der Qualitäts- und
   > Quantitätsanforderungen und der Rahmenvorgaben
@@ -829,7 +958,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Verfahren zum betrieblichen Eingliederungsmanagement (BEM)
   > - Erstellung von Dienstausweisen und Dienstsiegeln
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
 
   > Eigenes Personal, ehemalige Mitarbeiter, externe Bewerber; verbundene Unternehmen, für die die Abrechnung als Dienstleistung
   > erbracht wird
@@ -884,7 +1013,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen sowie alle gesetzlichen Regelungen zum
   > Arbeits-und Dienstrecht
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
 
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen sowie alle gesetzlichen Regelungen zum
   > Arbeits- und Dienstrecht
@@ -894,7 +1023,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen sowie alle gesetzlichen Regelungen zum
   > Arbeits- und Dienstrecht
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
 
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen sowie alle gesetzlichen Regelungen zum
   > Arbeits- und Dienstrecht
@@ -916,7 +1045,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Querschnittsaufgaben
   > Personalabrechnung für Dritte als freiwillige Aufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
 
   > Querschnittsaufgaben
   > Personalabrechnung für Dritte als freiwillige Aufgabe
@@ -926,7 +1055,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Querschnittsaufgaben
   > Personalabrechnung für Dritte als freiwillige Aufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
 
   > Querschnittsaufgaben
 
@@ -948,7 +1077,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Mitarbeitergenaue Planung unter Berücksichtigung aller voraussehbaren und bekannten Personalveränderungen sowie
   > Tarifänderungen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
 
   > - Zeitnahe Umsetzung der im Zusammenhang mit personalwirtschaftlichen Maßnahmen stehenden Verwaltungsaufgaben
   > - Zeitnahe Besetzung freier oder frei gewordener Stellen mit geeigneten Mitarbeitern
@@ -964,7 +1093,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Mitarbeitergenaue Planung unter Berücksichtigung aller voraussehbaren und bekannten Personalveränderungen sowie
   > Tarifänderungen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
 
   > - Zeitnahe Umsetzung der im Zusammenhang mit personalwirtschaftlichen Maßnahmen stehenden Verwaltungsaufgaben
   > - Zeitnahe Besetzung freier oder frei gewordener Stellen mit geeigneten Mitarbeitern
@@ -990,18 +1119,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
 
   > Grundzahlen Einheit Ergebnis 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Dauerstellen der
   > Kreisverwaltung Anzahl 910 906 906 906 906 906
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 295, Produkt)_
-
-  > Grundzahlen                    Einheit     Ergebnis 2021      Plan 2022   Plan 2023    Plan 2024    Plan 2025    Plan 2026
-  > Dauerstellen der
-  >                                Anzahl           906              929          939         939          939          939
-  > Kreisverwaltung
 
 #### Personal
 
@@ -1010,7 +1132,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Amtsleiter Herr Scheiner 28,975 VbE
   > davon: 0,900 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
 
   > Amtsleiter Herr Scheiner 28,375 VbE
   > davon: 1,000 VbE ATZ-Arbeitsphase
@@ -1021,11 +1143,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > 29,513 VbE
   > davon: 2,000 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
 
   > Amtsleiterin Frau Schönfelder
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
 
   > 34,000 VbE
 
@@ -1036,6 +1158,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 322, Produkt)_
 
   > 33,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 322, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Schönfelder 33,000 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 314, Produkt)_
 
@@ -1057,7 +1184,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Grundzahlen Einheit Ergebnis 2018 Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023
   > Dauerstellen der Kreisverwaltung Anzahl 910 910 906 906 906 906
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
 
   > Dem Personalaufwand des Produktes sind die Auszubildenden und Springerstellen zugeordnet.
   > Der Aufwand für die Aus- und Weiterbildung beinhaltet auch den Aufwand für die Auszubildenen, Kreisinspektorenanwärter, die
@@ -1073,7 +1200,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Die Beiträge zur gesetzlichen Unfallversicherung (Unfallkasse Sachsen-Anhalt), welche nach der Einwohnerzahl des Landkreises
   > ermittelt werden, sind ebenfalls dem Produkt zugeordnet.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
 
   > Dem Personalaufwand des Produktes sind die Auszubildenden und Springerstellen zugeordnet.
   > Der Aufwand für die Aus- und Weiterbildung beinhaltet auch den Aufwand für die Auszubildenden, Kreisinspektorenanwärter, die
@@ -1097,6 +1224,43 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Die Beiträge zur gesetzlichen Unfallversicherung (Unfallkasse Sachsen-Anhalt), welche nach der Einwohnerzahl des Landkreises
   > ermittelt werden, sind ebenfalls dem Produkt zugeordnet.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Dauerstellen der Kreisverwaltung | Anzahl | 910 | 906 | 906 | 906 | 906 | 906 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 295, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Dauerstellen der Kreisverwaltung | Anzahl | 906 | 929 | 939 | 939 | 939 | 939 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 317, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis* 2022 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Dauerstellen der Kreisverwaltung | Anzahl | 939 | 965 | 1.002 | 1.002 | 1.002 | 1.002 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 322, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Dauerstellen der Kreisverwaltung | Anzahl | 964,996 | 1.002,497 | 1.021,599 | 1.021,599 | 1.021,599 | 1.021,599 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 314, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Dauerstellen der Kreisverwaltung | Anzahl | 1.002,497 | 1.021,599 | 1.021,599 | 1.021,599 | 1.021,599 | 1.021,599 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 292, Produkt)_
@@ -1104,7 +1268,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Eigenes Personal, ehemalige Mitarbeiter, externe Bewerber; Vereine und Unternehmen, für die die Abrechnung als Dienstleistung
   > erbracht wird
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 200, Produkt)_
 
   > Eigenes Personal, ehemalige Mitarbeiter, externe Bewerber; Vereine und Unternehmen, für die die Abrechnung als Dienstleistung
   > erbracht wird
@@ -1120,23 +1284,32 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ## 02-2 Rechtsamt, öffentliche Ordnung
 
-Texte je Jahr: 2020: 46 · 2021: 49 · 2022: 1 · 2023: 58 · 2024: 3 · 2025: 51 · 2026: 52 · 2027: 53
+Texte je Jahr: 2020: 47 · 2021: 55 · 2022: 2 · 2023: 58 · 2024: 5 · 2025: 55 · 2026: 63 · 2027: 56
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 02-2 Rechtsamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 15, Amt)_
+- **2020** – 02-2 Rechtsamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 15, Vorbericht)_
 
   > Erträge 32.855,87 25.300 25.300 0
   > Aufwendungen 47.743,26 66.800 57.200 -9.600
   > Budget - Zuschuss/Überschuss -14.887,39 -41.500 -31.900 9.600
 
-- **2020** – 02-2 Rechtsamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 16, Amt)_
+- **2020** – 02-2 Rechtsamt _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 16, Vorbericht)_
 
   > Das Ergebnis im Budget 02-2 verringert sich um 9,6 TEUR.
   > Der Planansatz für Sachverständigen- und Gerichtskosten wurde um 8,0 TEUR reduziert.
   > in EUR Ergebnis 2019 Plan 2020 Nachtrag 2020 Veränderung
 
-- **2021** – 02-2 Rechtsamt _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 43, Vorbericht)_
+- **2020** – Der Planansatz für Sachverständigen- und Gerichtskosten wurde um 8,0 TEUR reduziert. _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 16, Vorbericht)_
+
+
+| in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
+|---|---|---|---|---|
+| 02-3 Finanzwesen Erträge | 334.284,30 | 275.500 | 297.900 | 22.400 |
+| Aufwendungen | 111.630,77 | 106.100 | 102.200 | -3.900 |
+| Budget - Zuschuss/Überschuss | 222.653,53 | 169.400 | 195.700 | 26.300 |
+
+- **2021** – 02-2 Rechtsamt _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 43, Vorbericht)_
 
   > Erträge 32.855,87 25.300 25.300
   > Aufwendungen 47.743,26 47.700 52.900
@@ -1146,7 +1319,25 @@ Texte je Jahr: 2020: 46 · 2021: 49 · 2022: 1 · 2023: 58 · 2024: 3 · 2025: 5
   > plant. Die sonstigen ordentlichen Aufwendungen erhöhen sich um 7,3 TEUR.
   > in EUR Ergebnis 2019 Nachtrag 2020 Plan 2021
 
-- **2022** – 02-2 Rechtsamt _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 43, Budget)_
+- **2021** – Teilbudget 02 – Interner Service, Finanzmanagement, Kommunalauf- _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 43, Vorbericht)_
+
+
+| sicht in EUR 02-1 Personalamt | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 141.107,78 | 923.600 | 524.900 |
+| Aufwendungen | 2.635.197,77 | 3.381.800 | 3.248.700 |
+| Budget - Zuschuss/Überschuss | -2.494.089,99 | -2.458.200 | -2.723.800 |
+
+- **2021** – Land Sachsen-Anhalt in Höhe von 400,0 TEUR eingeplant, Aufwendungen entstehen in _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 43, Vorbericht)_
+
+
+| gleicher Höhe. in EUR 02-2 Rechtsamt | Ergebnis 2019 | Nachtrag 2020 | Plan 2021 |
+|---|---|---|---|
+| Erträge | 32.855,87 | 25.300 | 25.300 |
+| Aufwendungen | 47.743,26 | 47.700 | 52.900 |
+| Budget - Zuschuss/Überschuss | -14.887,39 | -22.400 | -27.600 |
+
+- **2022** – 02-2 Rechtsamt _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 43, Vorbericht)_
 
   > 02-2 Rechtsamt
   > Erträge 27.603,07 25.300 25.500
@@ -1156,21 +1347,50 @@ Texte je Jahr: 2020: 46 · 2021: 49 · 2022: 1 · 2023: 58 · 2024: 3 · 2025: 5
   > Minderaufwendungen entstehen bei den Sachverständigen- und Gerichtskosten.
   > in EUR Ergebnis 2020 Plan 2021 Plan 2022
 
-- **2024** – 02-2 Rechtsamt _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 39, Amt)_
+- **2022** – Tabelle S. 43 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 43, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|
+|  | 02-2 Rechtsamt |  |  |  |
+|  | Erträge | 27.603,07 | 25.300 | 25.500 |
+|  | Aufwendungen | 37.205,52 | 52.900 | 49.200 |
+|  | Budget - Zuschuss/Überschuss | -9.602,45 | -27.600 | -23.700 |
+
+- **2024** – 02-2 Rechtsamt _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 39, Vorbericht)_
 
   > Der Zuschuss im Budget 02-2 verringert sich zum Vorjahr um 111,6 TEUR. Im HHJ 2023 mussten im Vergleich zu anderen Haushaltsjahren höhere Rechtsberatungskosten im Zusammenhang mit der gesellschaftsrechtlichen Verflechtung der Carl-von-Basedow- Klinikum Saalekreis gGmbH und dem Universitätsklinikum Halle (Saale) geplant werden. Daraus ergibt sich im HHJ 2024 ein Rückgang der geplanten Mittel zum Vorjahr.
 
-- **2024** – 03-3 Öffentliche Ordnung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 43, Amt)_  
+- **2024** – 02-2 Rechtsamt (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 39, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 02-2 Rechtsamt<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 25.169,66 | 25.300 | 24.600 |
+|  |  | 38.287,02 | 165.100 | 52.800 |
+|  |  | -13.117,36 | -139.800 | -28.200 |
+
+- **2024** – 03-3 Öffentliche Ordnung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 43, Vorbericht)_  
   _Zuordnung: Öffentliche Ordnung (2024/2025) ab 2026 im Rechtsamt 02-2_
 
   > Das Sachgebiet Öffentliche Ordnung wurde im Zuge der Umorganisation des Ordnungsamtes (Organisationsanweisung ORGA 2023.01) aus dem Budget 03-1 herausgelöst und dem Dezernat I zugeordnet. Der Überschuss im Budget 03-3 erhöht sich zum Vorjahr um 1,8 TEUR. Die Erträge im Produkt Jagd- und Fischereiwesen, Waffen steigen aufgrund des erhöhten Antragsvolumens für Fischereischeine in 2024 und der in 2023 beschlossenen neuen Gebührenordnung um 20,0 TEUR. Dementgegen stehen Mehraufwendungen in Höhe von 10,0 TEUR für Erstattungen an das Land.
 
-- **2024** – 03-3 Öffentliche Ordnung _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 44, Amt)_  
+- **2024** – 03-3 Öffentliche Ordnung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 43, Vorbericht)_  
+  _Zuordnung: Öffentliche Ordnung (2024/2025) ab 2026 im Rechtsamt 02-2_
+
+
+| in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|
+| 03-3 Öffentliche Ordnung<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss | 425.263,34 | 404.100 | 425.100 |
+|  | 215.579,52 | 153.500 | 172.700 |
+|  | 209.683,82 | 250.600 | 252.400 |
+
+- **2024** – 03-3 Öffentliche Ordnung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 44, Vorbericht)_  
   _Zuordnung: Öffentliche Ordnung (2024/2025) ab 2026 im Rechtsamt 02-2_
 
   > Bei der Aus- und Weiterbildung werden 6,3 TEUR mehr als im Vorjahr eingeplant. Hier ist eine Konfliktschulung für 14 Vollzugsbeamte sowie eine Schulung für einen neuen Mitarbeiter im Bereich Jagd notwendig.
 
-- **2026** – Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 41, Amt)_
+- **2026** – Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 41, Vorbericht)_
 
   > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
@@ -1209,11 +1429,13 @@ Texte je Jahr: 2020: 46 · 2021: 49 · 2022: 1 · 2023: 58 · 2024: 3 · 2025: 5
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-2 Rechtsamt, öffentliche Ordnung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 45, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 02-2 Rechtsamt, öffentliche Ordnung
-  > Erträge 437.906,25 552.500 466.800
-  > Aufwendungen 204.167,25 796.300 326.200
-  > Budget - Zuschuss/Überschuss 233.739,00 -243.800 140.600
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 02-2 Rechtsamt, öffentliche Ordnung |  |  |  |
+| Erträge | 437.906,25 | 552.500 | 466.800 |
+| Aufwendungen | 204.167,25 | 796.300 | 326.200 |
+| Budget - Zuschuss/Überschuss | 233.739,00 | -243.800 | 140.600 |
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-2 Rechtsamt, öffentliche Ordnung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 46, Vorbericht)_
 
@@ -1228,7 +1450,7 @@ Texte je Jahr: 2020: 46 · 2021: 49 · 2022: 1 · 2023: 58 · 2024: 3 · 2025: 5
 
 ### Produkt 11142 Rechtsangelegenheiten
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -1241,7 +1463,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > -Überprüfung von Kostenanträgen u. -entscheidungen, Entwürfen von Satzungen, Verordnungen usw.,
   > -Bearbeitung Anträge nach Informationszugangsgesetz
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
 
   > Rechtsangelegenheiten:
   > - Rechtsberatung für alle Organisationseinheiten der Kreisverwaltung,
@@ -1268,7 +1490,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > alle Bereiche der Verwaltung (Landrat, Dezernate, Fachämter- und Sachbereiche), Eigenbetriebe und Beteiligungen des
   > Landkreises, Bürger des Landkreises hinsichtlich von Anträgen zum Informationszugangsgesetz
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
 
   > Rechtsangelegenheiten:
   > - Rechtsberatung für alle Organisationseinheiten der Kreisverwaltung,
@@ -1277,7 +1499,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > - Überprüfung von Kostenanträgen u. -entscheidungen, Entwürfen von Satzungen, Verordnungen usw.,
   > - Bearbeitung Anträge nach Informationszugangsgesetz
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
 
   > alle Bereiche der Verwaltung (Landrat, Dezernate, Fachämter- und Sachbereiche), Eigenbetriebe und Beteiligungen des
   > Landkreises, Bürger des Landkreises hinsichtlich von Anträgen zum Informationszugangsgesetz
@@ -1313,7 +1535,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Informationszugangsgesetz Land Sachsen-Anhalt (IZG LSA); Bereichsspezifische Rechtsvorschriften des Bundes oder Landes mit
   > vorrangiger Geltung
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
 
   > Organisationsbeschluss des Landrates
   > Informationszugangsgesetz Land Sachsen-Anhalt (IZG LSA); Bereichsspezifische Rechtsvorschriften des Bundes oder Landes mit
@@ -1325,7 +1547,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Informationszugangsgesetz Land Sachsen-Anhalt (IZG LSA); Bereichsspezifische Rechtsvorschriften des Bundes oder Landes mit
   > vorrangiger Geltung
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
 
   > Organisationsbeschluss des Landrates
   > Informationszugangsgesetz Land Sachsen-Anhalt (IZG LSA); Bereichsspezifische Rechtsvorschriften des Bundes oder Landes mit
@@ -1350,7 +1572,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Querschnittsaufgabe,
   > Pflichtaufgabe (nur für Informationszugangsgesetz)
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
 
   > Querschnittsaufgabe,
   > Pflichtaufgabe (nur für Informationszugangsgesetz)
@@ -1360,7 +1582,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Querschnittsaufgabe,
   > Pflichtaufgabe (nur für Informationszugangsgesetz)
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
 
   > Querschnittsaufgabe,
   > Pflichtaufgabe (nur für Informationszugangsgesetz)
@@ -1385,7 +1607,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Anzahl 104 100 100 100 100 100
   > Gerichtsverfahren
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
 
   > Fortführung der Ermittlung der Grundlagendaten für die Kennzahlen
 
@@ -1393,7 +1615,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Fortführung der Ermittlung der Grundlagendaten für die Kennzahlen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
 
   > Fortführung der Ermittlung der Grundlagendaten für die Kennzahlen
 
@@ -1407,18 +1629,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
 
   > Grundzahlen Einheit Ergebnis 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Anzahl der geführten
   > Gerichtsverfahren Anzahl 125 100 100 100 100 100
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 298, Produkt)_
-
-  > Grundzahlen                       Einheit   Ergebnis 2021      Plan 2022   Plan 2023    Plan 2024    Plan 2025       Plan 2026
-  > Anzahl der geführten
-  >                                   Anzahl            64             100         100         100          100            100
-  > Gerichtsverfahren
 
 #### Personal
 
@@ -1427,7 +1642,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Amtsleiter Herr Müller 4,900 VbE
   > davon 0,500 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
 
   > Herr Scheiner (amt.) 4,900 VbE
   > davon: 0,250 VbE ATZ-Arbeitsphase
@@ -1438,11 +1653,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > 6,300 VbE
   > davon: 0,800 VbE ATZ-Arbeitsphase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
 
   > Amtsleiterin Frau Butterling
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
 
   > 5,900 VbE
 
@@ -1454,6 +1669,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 7,500 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 325, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Butterling 7,500 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 317, Produkt)_
 
   > Amtsleiterin Frau Butterling
@@ -1462,6 +1682,43 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 7,500 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der geführten Gerichtsverfahren | Anzahl | 125 | 100 | 100 | 100 | 100 | 100 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 298, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der geführten Gerichtsverfahren | Anzahl | 64 | 100 | 100 | 100 | 100 | 100 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 320, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis* 2022 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der geführten Gerichtsverfahren | Anzahl | 71 | 100 | 100 | 100 | 100 | 100 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 325, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der geführten Gerichtsverfahren | Anzahl | 98 | 100 | 100 | 100 | 100 | 100 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 317, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Anzahl der geführten Gerichtsverfahren | Anzahl | 94 | 100 | 100 | 100 | 100 | 100 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 295, Produkt)_
@@ -1469,7 +1726,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > alle Bereiche der Verwaltung (Landrat, Dezernate, Fachämter-und Sachbereiche), Eigenbetriebe und Beteiligungen des
   > Landkreises, Bürger des Landkreises hinsichtlich von Anträgen zum Informationszugangsgesetz
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 203, Produkt)_
 
   > alle Bereiche der Verwaltung (Landrat, Dezernate, Fachämter- und Sachbereiche), Eigenbetriebe und Beteiligungen des
   > Landkreises, Bürger des Landkreises hinsichtlich von Anträgen zum Informationszugangsgesetz
@@ -1485,7 +1742,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 11151 Kommunalaufsicht
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 9
 
 #### Beschreibung
 
@@ -1496,7 +1753,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > Aufsicht. Die Kommunalaufsicht wird, soweit möglich, im gemeindlichen Interesse in abgestufter Form ausgeübt; präventive
   > Aufsichtsmaßnahmen erfolgen über Beratung, Anzeige-und Genehmigungsverfahren vorrangig vor repressiven Maßnahmen.
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
 
   > Die Kommunalaufsicht erstreckt sich darauf, dass die Kommunen im Einklang mit den Gesetzen verwaltet werden (allgemeine
   > Aufsicht). Die Kommunalaufsicht ist eine reine Rechtsaufsicht und erfolgt als allgemeine Aufsicht, Finanzaufsicht und personelle
@@ -1521,14 +1778,14 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > Landesregierung, Landesrechnungshof. Die Kommunalaufsicht steht ferner in Kontakt mit BürgerInnen, Einwohner- Innen, sonst.
   > Dritten mit Rechtsbeziehungen zur Kommune, Fachdienststellen innerhalb der Kreisverwaltung u. sonst. Behörden
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
 
   > Die Kommunalaufsicht erstreckt sich darauf, dass die Kommunen im Einklang mit den Gesetzen verwaltet werden (allgemeine
   > Aufsicht). Die Kommunalaufsicht ist eine reine Rechtsaufsicht und erfolgt als allgemeine Aufsicht, Finanzaufsicht und personelle
   > Aufsicht. Die Kommunalaufsicht wird, soweit möglich, im gemeindlichen Interesse in abgestufter Form ausgeübt; präventive
   > Aufsichtsmaßnahmen erfolgen über Beratung, Anzeige- und Genehmigungsverfahren vorrangig vor repressiven Maßnahmen.
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
 
   > kreisangehörige Städte u. Gemeinden, Anstalten öffentlichen Rechts, Verbandsgem. u.Zweckverbände sowie deren Organe
   > (Bürgermeister, Gemeinderäte/Stadträte, Ausschüsse), deren Eigenbetriebe u. Beteiligungen, Landesverwaltungsamt u.
@@ -1568,7 +1825,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > Bestattungsgesetz (Bestattgs.G), Kinderbetreuungsgesetz (KibeG), Brandschutzgesetz(BrandschutzG), Hauptsatzungen,
   > Disziplinargesetz LSA (DG LSA)
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
 
   > Kommunalverfassungsgesetz (KVG), Gesetz über kommunale Gemeinschaftsarbeit LSA (GKG LSA), Gemeindehaushaltsverordnung LSA (GemHVO LSA), Gemeindekassenverordnung LSA(GemKVO), Finanzausgleichsgesetz LSA (FAG LSA),
   > Kommunalabgabengesetz LSA (KAG LSA), Eigenbetriebsgesetz LSA (EigBG LSA), Bürgerliches Gesetzbuch (BGB),
@@ -1586,7 +1843,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > Bestattungsgesetz (Bestattgs.G), Kinderbetreuungsgesetz (KibeG), Brandschutzgesetz(BrandschutzG), Hauptsatzungen,
   > Disziplinargesetz LSA (DG LSA)
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
 
   > Kommunalverfassungsgesetz (KVG), Gesetz über kommunale Gemeinschaftsarbeit LSA (GKG LSA), Gemeindehaushalts-
   > verordnung LSA (GemHVO LSA), Gemeindekassenverordnung LSA(GemKVO), Finanzausgleichsgesetz LSA (FAG LSA),
@@ -1622,7 +1879,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
   > Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
 
   > Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1630,7 +1887,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
   > Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
 
   > Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -1652,7 +1909,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > -zügige kommunalaufsichtliche Prüfung, Ent-und Bescheidung
   > -hohe inhaltliche Akzeptanz gegenüber Aufsichtsentscheidungen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
 
   > - Schutz der Gemeinde in ihren Rechten
   > - Sicherstellung rechtmäßigen Handelns der Kommunen bzw. ihrer Organe hierzu
@@ -1668,7 +1925,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > - zügige kommunalaufsichtliche Prüfung, Ent- und Bescheidung
   > - hohe inhaltliche Akzeptanz gegenüber Aufsichtsentscheidungen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
 
   > - Schutz der Gemeinde in ihren Rechten
   > - Sicherstellung rechtmäßigen Handelns der Kommunen bzw. ihrer Organe hierzu
@@ -1694,7 +1951,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019
@@ -1710,12 +1967,6 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > 2024
   > Einwohnerzahl Anzahl 182.458 180.970 179.372 177.724 175.992 174.177
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 301, Produkt)_
-
-  > Grundzahlen                       Einheit
-  >                                                 2021         2022        2023       2024      2025        2026
-  > Einwohnerzahl                   Anzahl            182.814    180.990     179.900   178.748    177.541    176.270
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 298, Produkt)_
@@ -1723,7 +1974,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > Amtsleiter Herr Müller 7,875 VbE
   > davon: 0,300 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
 
   > Amtsleiter Herr Scheiner (amt.) 7,875 VbE
   > davon: 0,150 VbE ATZ-Arbeitsphase
@@ -1734,11 +1985,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > 7,450 VbE
   > davon: 0,150 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
 
   > Amtsleiterin Frau Butterling
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
 
   > 8,600 VbE
 
@@ -1749,6 +2000,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 328, Produkt)_
 
   > 9,300 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 328, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Butterling 9,300 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 320, Produkt)_
 
@@ -1768,7 +2024,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > 2018 2019 2020 2021 2022 2023
   > Einwohnerzahl Anzahl 185.059 182.458 180.970 179.372 177.724 177.500
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
 
   > Basis Einwohnerzahl: Regionalisierte Bevölkerungsprognose des Statistischen Landesamtes Sachsen Anhalt
 
@@ -1776,7 +2032,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
   > Basis Einwohnerzahl: Regionalisierte Bevölkerungsprognose des Statistischen Landesamtes Sachsen Anhalt
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
 
   > Basis Einwohnerzahl: Regionalisierte Bevölkerungsprognose des Statistischen Landesamtes Sachsen Anhalt
 
@@ -1788,6 +2044,43 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
   > Basis Einwohnerzahl: Regionalisierte Bevölkerungsprognose des Statistischen Landesamtes Sachsen Anhalt
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 182.458 | 180.970 | 179.372 | 177.724 | 175.992 | 174.177 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 301, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 182.814 | 180.990 | 179.900 | 178.748 | 177.541 | 176.270 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 323, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl |  | 183.976 | 178.748 | 177.541 | 176.270 | 174.951 | 173.590 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 328, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 182.451 | 180.954 | 179.789 | 178.534 | 177.225 | 175.905 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 320, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Einwohnerzahl | Anzahl | 181.327 | 179.789 | 178.534 | 177.226 | 175.905 | 174.525 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 298, Produkt)_
@@ -1797,7 +2090,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
   > Landesregierung, Landesrechnungshof. Die Kommunalaufsicht steht ferner in Kontakt mit BürgerInnen, Einwohner-Innen, sonst.
   > Dritten mit Rechtsbeziehungen zur Kommune, Fachdienststellen innerhalb der Kreisverwaltung u. sonst. Behörden
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 206, Produkt)_
 
   > kreisangehörige Städte u. Gemeinden, Anstalten öffentlichen Rechts, Verbandsgem. u.Zweckverbände sowie deren Organe
   > (Bürgermeister, Gemeinderäte/Stadträte, Ausschüsse), deren Eigenbetriebe u. Beteiligungen, Landesverwaltungsamt u.
@@ -1817,7 +2110,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 10 · 2024: 0 · 2025: 8 �
 
 ### Produkt 12121 Wahlen
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -1828,7 +2121,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Begleitung von Volks-und Bürgerbegehren
   > -Mitarbeit an Statistiken für das Statistische Landesamt Sachsen-Anhalt
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
 
   > - Rechtliche, personelle und organisatorische Vorbereitung, Durchführung und Nachbearbeitung von allgemeinen Wahlen,
   >  Volksentscheiden sowie Bürgerentscheiden
@@ -1848,14 +2141,14 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - kreisangehörige Städte, Gemeinden und Verwaltungsgemeinschaften einschl. deren Mitgliedsgemeinden (auch kreisübergreifend
   > entsprechend Wahlkreiszuschnitt)
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
 
   > - Rechtliche, personelle und organisatorische Vorbereitung, Durchführung und Nachbearbeitung von allgemeinen Wahlen,
   > Volksentscheiden sowie Bürgerentscheiden
   > - Begleitung von Volks- und Bürgerbegehren
   > - Mitarbeit an Statistiken für das Statistische Landesamt Sachsen-Anhalt
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
 
   > - Parteien, Wählervereinigungen, Einzelbewerber bei Wahlen
   > - kreisangehörige Städte, Gemeinden und Verwaltungsgemeinschaften einschl. deren Mitgliedsgemeinden (auch kreisübergreifend
@@ -1892,7 +2185,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Volksabstimmungsgesetz, Volksabstimmungsverordnung
   > -Kommunalverfassungsgesetz
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
 
   > - Bundeswahlgesetz, Bundeswahlordnung
   > - Kommunalwahlgesetz, Kommunalwahlordnung
@@ -1910,7 +2203,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Volksabstimmungsgesetz, Volksabstimmungsverordnung
   > - Kommunalverfassungsgesetz
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
 
   > - Bundeswahlgesetz, Bundeswahlordnung
   > - Kommunalwahlgesetz, Kommunalwahlordnung
@@ -1943,7 +2236,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe im übertragenen und eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
 
   > Pflichtaufgabe im übertragenen und eigenen Wirkungskreis
 
@@ -1951,7 +2244,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe im übertragenen und eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
 
   > Pflichtaufgabe im übertragenen und eigenen Wirkungskreis
 
@@ -1970,7 +2263,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Organisation und Durchführung von Wahlen einschließlich Vor-und Nachbereitung
   > -Ermittlung und Feststellung der Ergebnisse der Wahlen und der gewählten Wahlbewerber
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
 
   > - Organisation und Durchführung von Wahlen einschließlich Vor- und Nachbereitung
   > - Ermittlung und Feststellung der Ergebnisse der Wahlen und der gewählten Wahlbewerber
@@ -1980,7 +2273,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Organisation und Durchführung von Wahlen einschließlich Vor- und Nachbereitung
   > - Ermittlung und Feststellung der Ergebnisse der Wahlen und der gewählten Wahlbewerber
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
 
   > - Organisation und Durchführung von Wahlen einschließlich Vor- und Nachbereitung
   > - Ermittlung und Feststellung der Ergebnisse der Wahlen und der gewählten Wahlbewerber
@@ -2001,7 +2294,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiter Herr Scheiner 0,50 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
 
   > Amtsleiter Herr Scheiner 1,100 VbE
 
@@ -2009,11 +2302,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 1,100 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
 
   > Stabsstellenleiterin Dezernentin Frau Kleinert
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 332, Produkt)_
 
   > 1,900 VbE
 
@@ -2024,6 +2317,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 341, Produkt)_
 
   > 0,800 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 341, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Butterling 0,800 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 333, Produkt)_
 
@@ -2041,7 +2339,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -kreisangehörige Städte, Gemeinden und Verwaltungsgemeinschaften einschl. deren Mitgliedsgemeinden (auch kreisübergreifend
   > entsprechend Wahlkreiszuschnitt)
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 217, Produkt)_
 
   > - Parteien, Wählervereinigungen, Einzelbewerber bei Wahlen
   > - kreisangehörige Städte, Gemeinden und Verwaltungsgemeinschaften einschl. deren Mitgliedsgemeinden (auch kreisübergreifend
@@ -2059,7 +2357,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 12211 Öffentliche Ordnungsangelegenheiten und Gewerbewesen
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 8 · 2027: 8
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 9 · 2026: 10 · 2027: 8
 
 #### Beschreibung
 
@@ -2078,7 +2376,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Bearbeitung von Anmeldebescheinigungen und Erlaubnisanträgen nach ProstSchG, Kontrollen und Zuverlässigkeitsprüfung nach
   > ProstSchG
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
 
   > - Fachaufsicht über Ordnungs- und Gewerbeämter des Landkreises (Widerspruchsbehörde, Geschäftsprüfungen, Prüfung von
   > GefahrenabwehrVO, Genehmigungen von Verwaltungsvollzugsbeamten in den Kommunen)
@@ -2112,7 +2410,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Behörden, Bürger, Jugendliche, Betroffene des Landkreises Saalekreis, Gewerbetreibende, bevollm. Bezirksschornsteinfeger,
   > Handwerker
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
 
   > - Fachaufsicht über Ordnungs- und Gewerbeämter des Landkreises (Widerspruchsbehörde, Geschäftsprüfungen, Prüfung von
   > GefahrenabwehrVO, Genehmigungen von Verwaltungsvollzugsbeamten in den Kommunen)
@@ -2126,7 +2424,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Bearbeitung von Anmeldebescheinigungen und Erlaubnisanträgen nach ProstSchG, Kontrollen und Zuverlässigkeitsprüfung nach
   > ProstSchG
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
 
   > Behörden, Bürger, Jugendliche, Betroffene des Landkreises Saalekreis, Gewerbetreibende, bevollm. Bezirksschornsteinfeger,
   > Handwerker
@@ -2174,7 +2472,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Gaststättengesetz (GastG), divers. gewerbl. Verordnungen, Bauträger VO, ProstSchG und deren Verordnungen ,
   > Schwarzarbeitsbekämpfungsgesetz, Kommunalverfassungsgesetz (KVG LSA), DSGVO
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
 
   > Verwaltungsgerichtsordnung (VwGO), Verwaltungsverfahrensgesetz (VwVfG), Gesetz über die öffentliche Sicherheit und Ordnung
   > (SOG LSA), Versammlungsgesetz (VersammlG), Gesetz über Ordnungswidrigkeiten (OWiG), Schulgesetz, Heilpraktikergesetz,
@@ -2190,7 +2488,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Gaststättengesetz (GastG), divers. gewerbl. Verordnungen, Bauträger VO, ProstSchG und deren Verordnungen ,
   > Schwarzarbeitsbekämpfungsgesetz, Kommunalverfassungsgesetz (KVG LSA), DSGVO
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
 
   > Verwaltungsgerichtsordnung (VwGO), Verwaltungsverfahrensgesetz (VwVfG), Gesetz über die öffentliche Sicherheit und Ordnung
   > (SOG LSA), Versammlungsgesetz (VersammlG), Gesetz über Ordnungswidrigkeiten (OWiG), Schulgesetz, Heilpraktikergesetz,
@@ -2220,7 +2518,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgaben im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
 
   > 100 % Pflichtaufgaben im übertragenen Wirkungskreis
 
@@ -2228,7 +2526,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 100 % Pflichtaufgaben im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
 
   > 100 % Pflichtaufgaben im übertragenen Wirkungskreis
 
@@ -2260,7 +2558,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > -Minimierung von Beschwerden
   > -Zeitnahe Erstellung der Zweitbescheide im Rahmen der Gefahrenabwehr, Durchsetzung von Erlassen
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
 
   > - Schutz der Öffentlichkeit und der Betroffenen durch Abwehr von Gefahren
   > - Beseitigung von Störungen der öffentlichen Ordnung
@@ -2296,7 +2594,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > - Minimierung von Beschwerden
   > - zeitnahe Erstellung der Zweitbescheide im Rahmen der Gefahrenabwehr, Durchsetzung von Erlassen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
 
   > - Schutz der Öffentlichkeit und der Betroffenen durch Abwehr von Gefahren
   > - Beseitigung von Störungen der öffentlichen Ordnung
@@ -2352,17 +2650,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
 
   > Grundzahlen Einheit Ergebnis 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Anzahl Bußgeldverfahren Anzahl 577 500 550 600 600 600
   > Schwarzarbeitskontrollen Anzahl 66 80 90 90 90 90
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 322, Produkt)_
-
-  > Grundzahlen                 Einheit    Ergebnis 2021 Plan 2022        Plan 2023     Plan 2024      Plan 2025    Plan 2026
-  > Anzahl Bußgeldverfahren     Anzahl                648           600           600            600          600              600
-  > Schwarzarbeitskontrollen    Anzahl                   21          90            40             40           40               40
 
 #### Personal
 
@@ -2370,7 +2662,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > Amtsleiter Herr Heinze 11,100 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
 
   > Amtsleiter Herr Heinze 11,100 VbE
 
@@ -2378,11 +2670,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
   > 11,225 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
 
   > Dezernentin Frau Kleinert
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
 
   > 10,650 VbE
 
@@ -2393,6 +2685,11 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 344, Produkt)_
 
   > 10,750 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 344, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Butterling 10,750 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 336, Produkt)_
 
@@ -2414,7 +2711,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Anzahl Bußgeldverfahren Anzahl 572 450 500 550 600 600
   > Schwarzarbeitskontrollen Anzahl 74 65 80 95 100 100
 
-- **2021** – Erläuterungen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
+- **2021** – Erläuterungen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
 
   > Fachaufsicht über die Ordnungsämter im Landkreis gem. §155 KVG LSA, Dienstberatungen, Bearbeitungen Widersprüche,
   > Genehmingungen Gefahrenprüfungen, Durchsetzung von Erlassen; Fachaufsicht über die Gewerbeämter ab 2016 unter 1*; ab
@@ -2428,7 +2725,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > ohne mündliche Verfahrensunterstützung gezählt; Verfügungen über die vorläufige Unterbringung psychisch Kranker, Stellung von
   > Anträgen auf freiheitsentziehende Unterbringung an das Amtsgericht, Versammlungen u.a.
 
-- **2025** – Erläuterungen _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
+- **2025** – Erläuterungen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
 
   > Fachaufsicht über die Ordnungsämter im Landkreis gem. §155 KVG LSA, Dienstberatungen, Bearbeitungen Widersprüche,
   > Genehmingungen Gefahrenprüfungen, Durchsetzung von Erlassen; Fachaufsicht über die Gewerbeämter ab 2016 unter 1*; ab 2011
@@ -2449,6 +2746,40 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > ohne mündliche Verfahrensunterstützung gezählt; Verfügungen über die vorläufige Unterbringung psychisch Kranker, Stellung von
   > Anträgen auf freiheitsentziehende Unterbringung an das Amtsgericht, Versammlungen u.a.
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anzahl Bußgeldverfahren | Anzahl | 577 | 500 | 550 | 600 | 600 | 600 |
+| Schwarzarbeitskontrollen | Anzahl | 66 | 80 | 90 | 90 | 90 | 90 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 322, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Anzahl Bußgeldverfahren | Anzahl | 648 | 600 | 600 | 600 | 600 | 600 |
+| Schwarzarbeitskontrollen | Anzahl | 21 | 90 | 40 | 40 | 40 | 40 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 342, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Anzahl Bußgeldverfahren | Anzahl | 506 | 588 | 570 | 570 | 570 | 570 |
+| Schwarzarbeitskontrollen | Anzahl | 31 | 40 | 34 | 34 | 34 | 34 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 344, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Anzahl Bußgeldverfahren | Anzahl | 641 | 600 | 600 | 600 | 600 | 600 |
+| Schwarzarbeitskontrollen | Anzahl | 37 | 35 | 35 | 35 | 35 | 35 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 319, Produkt)_
@@ -2456,7 +2787,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
   > Behörden, Bürger, Jugendliche, Betroffene des Landkreises Saalekreis, Gewerbetreibende, bevollm. Bezirksschornsteinfeger,
   > Handwerker
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 226, Produkt)_
 
   > Behörden, Bürger, Jugendliche, Betroffene des Landkreises Saalekreis, Gewerbetreibende, bevollm. Bezirksschornsteinfeger,
   > Handwerker
@@ -2472,7 +2803,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 ·
 
 ### Produkt 12212 Jagd- und Fischereiwesen, Waffen
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -2492,7 +2823,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Widerruf und Rücknahme von Erlaubnissen
   > -Erteilung von Waffenbesitzverboten
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
 
   > - Durchführung der Jäger- und Fischereiprüfungen
   > - Ausstellen der Jagd- und Fischereischeine
@@ -2527,7 +2858,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bürger, Betroffene des Landkreises Saalekreis, Antragsteller, Vereine, Jagd- und Fischereiausübungsberechtigte und -bewerber,
   > Jagd- und Fischereigenossenschaften, Eigenjagdbezirksinhaber
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
 
   > - Durchführung der Jäger- und Fischereiprüfungen
   > - Ausstellen der Jagd- und Fischereischeine
@@ -2542,7 +2873,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Widerruf und Rücknahme von Erlaubnissen
   > - Erteilung von Waffenbesitzverboten
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
 
   > Bürger, Betroffene des Landkreises Saalekreis, Antragsteller, Vereine, Jagd- und Fischereiausübungsberechtigte und -bewerber,
   > Jagd- und Fischereigenossenschaften, Eigenjagdbezirksinhaber
@@ -2589,7 +2920,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bundes-und Landesjagdgesetz, Waffengesetz, allg. Waffenverordnung, Waffenkostenverordnung, Sprengstoffgesetz und deren
   > Verordnungen, Fischereigesetz, VwvfG, VwGO
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
 
   > Bundes- und Landesjagdgesetz, Waffengesetz, allg. Waffenverordnung, Waffenkostenverordnung, Sprengstoffgesetz und deren
   > Verordnungen, Fischereigesetz, VwvfG, VwGO
@@ -2599,7 +2930,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bundes- und Landesjagdgesetz, Waffengesetz, allg. Waffenverordnung, Waffenkostenverordnung, Sprengstoffgesetz und deren
   > Verordnungen, Fischereigesetz, VwvfG, VwGO
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
 
   > Bundes- und Landesjagdgesetz, Waffengesetz, allg. Waffenverordnung, Waffenkostenverordnung, Sprengstoffgesetz und deren
   > Verordnungen, Fischereigesetz, VwvfG, VwGO
@@ -2620,7 +2951,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -2628,7 +2959,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
 
   > 100 % Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -2658,7 +2989,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Kontrollen der Beschlüsse auf Rechtmäßigkeit
   > -Sicherstellung einer gesetzeskonformen Waffenaufbewahrung
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
 
   > - Schutz der Bürger durch Abwehr von Gefahren
   > - Schutz und Hege von der Jagd und der Fischerei unterliegenden Tieren
@@ -2690,7 +3021,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Kontrollen der Beschlüsse auf Rechtmäßigkeit
   > - Sicherstellung einer gesetzeskonformen Waffenaufbewahrung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
 
   > - Schutz der Bürger durch Abwehr von Gefahren
   > - Schutz und Hege von der Jagd und der Fischerei unterliegenden Tieren
@@ -2744,7 +3075,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiter Herr Heinze 6,50 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
 
   > Amtsleiter Herr Heinze 5,500 VbE
   > davon: 0,500 VbE ATZ-Arbeitsphase
@@ -2756,11 +3087,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > davon: 0,500 VbE ATZ-Arbeitsphase
   > 0,500 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
 
   > Dezernentin Frau Kleinert
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 345, Produkt)_
 
   > 8,250 VbE
   > davon: 0,500 VbE ATZ-Arbeitsphase
@@ -2773,6 +3104,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 347, Produkt)_
 
   > 7,300 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 347, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Butterling 7,300 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 339, Produkt)_
 
@@ -2789,7 +3125,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Bürger, Betroffene des Landkreises Saalekreis, Antragsteller, Vereine, Jagd-und Fischereiausübungsberechtigte und -bewerber,
   > Jagd-und Fischereigenossenschaften, Eigenjagdbezirksinhaber
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 229, Produkt)_
 
   > Bürger, Betroffene des Landkreises Saalekreis, Antragsteller, Vereine, Jagd- und Fischereiausübungsberechtigte und -bewerber,
   > Jagd- und Fischereigenossenschaften, Eigenjagdbezirksinhaber
@@ -2805,7 +3141,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 12271 Personenstand
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -2826,7 +3162,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > 4. Kriegsgräberangelegenheiten
   > 5. Alters-und Ehejubilare
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
 
   > 1. Fachaufsicht Standesämter
   > - Geschäftsprüfungen, Dienstberatungen
@@ -2864,7 +3200,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Bürger, Standesämter, Einwohnermeldeämter
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
 
   > 1. Fachaufsicht Standesämter
   > - Geschäftsprüfungen, Dienstberatungen
@@ -2881,7 +3217,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > 4. Kriegsgräberangelegenheiten
   > 5. Alters- und Ehejubilare
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
 
   > Bürger, Standesämter, Einwohnermeldeämter
 
@@ -2933,7 +3269,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > nachweis (PAuswG), Meldegesetze (BMG u. BMG-AG LSA), Gesetz über das Verfahren in Familiensachen und in den
   > Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG), Gesetzessammlung ausländischer Staaten (IPR)
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
 
   > Personenstandsgesetz (PStG), Personenstandsverordnung (PStV), Bürgerliches Gesetzbuch (BGB), Einführungsgesetz zum
   > Bürgerlichen Gesetzbuch (EGBGB), Namensänderungsgesetz (NamÄndG), Lebenspartnerschaftsgesetz (LPartG),
@@ -2949,7 +3285,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Identitätsnachweis (PAuswG), Meldegesetze (BMG u. BMG-AG LSA), Gesetz über das Verfahren in Familiensachen und in den
   > Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG), Gesetzessammlung ausländischer Staaten (IPR)
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
 
   > Personenstandsgesetz (PStG), Personenstandsverordnung (PStV), Bürgerliches Gesetzbuch (BGB), Einführungsgesetz zum
   > Bürgerlichen Gesetzbuch (EGBGB), Namensänderungsgesetz (NamÄndG), Lebenspartnerschaftsgesetz (LPartG),
@@ -2979,7 +3315,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
 
   > Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -2987,7 +3323,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe im übertragenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
 
   > Pflichtaufgabe im übertragenen Wirkungskreis
 
@@ -3007,7 +3343,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Zeitnahe Bearbeitung von Anträgen auf Namensänderungen
   > -Durchführung von Geschäftsprüfungen und regelmäßige Dienstberatungen bei den Standes-und Meldeämtern
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
 
   > - Aufgabenerfüllung nach gesetzlichen Vorschriften
   > - zeitnahe Bearbeitung von Anträgen auf Namensänderungen
@@ -3019,7 +3355,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - zeitnahe Bearbeitung von Anträgen auf Namensänderungen
   > - Durchführung von Geschäftsprüfungen und regelmäßige Dienstberatungen bei den Standes- und Meldeämtern
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
 
   > - Aufgabenerfüllung nach gesetzlichen Vorschriften
   > - zeitnahe Bearbeitung von Anträgen auf Namensänderungen
@@ -3043,7 +3379,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiter Herr Heinze 2,35 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
 
   > Amtsleiter Herr Heinze 2,35 VbE
 
@@ -3051,11 +3387,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 1,425 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
 
   > Dezernentin Frau Kleinert
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 354, Produkt)_
 
   > 1,100 VbE
 
@@ -3066,6 +3402,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 350, Produkt)_
 
   > 1,150 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 350, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Butterling 1,150 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 342, Produkt)_
 
@@ -3081,7 +3422,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Bürger, Standesämter, Einwohnermeldeämter
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 238, Produkt)_
 
   > Bürger, Standesämter, Einwohnermeldeämter
 
@@ -3095,7 +3436,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 51151 Grundstücksneuordnung und grundstücksbezogene
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -3111,7 +3452,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > -Bearbeitung der Anträge auf Bestellung und Widerruf gesetzlicher Vertreter
   > -Überwachung der Arbeit der gesetzlichen Vertreter
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
 
   > Grundstücksneuordnung und grundstücksbezogene Maßnahmen:
   > - Bearbeitung des Grundstücksverkehrs,
@@ -3146,7 +3487,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Aufsichtsbehöden, Behörden, Institutionen, alle Bereiche der Verwaltung des Landkreises, kreisangehörige Kommunen,
   > Zweckverbände etc.
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
 
   > Grundstücksneuordnung und grundstücksbezogene Maßnahmen:
   > - Bearbeitung des Grundstücksverkehrs,
@@ -3158,7 +3499,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > - Bearbeitung der Anträge auf Bestellung und Widerruf gesetzlicher Vertreter
   > - Überwachung der Arbeit der gesetzlichen Vertreter
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
 
   > Bürger des Landkreises bzw. aller Bundesländer im Rahmen der Regelung der offenen Vermögensfragen, übergeordnete
   > Aufsichtsbehöden, Behörden, Institutionen, alle Bereiche der Verwaltung des Landkreises, kreisangehörige Kommunen,
@@ -3202,7 +3543,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > erlassene Gesetze und Verordnungen, Grundstücksverkehrsgesetz, Grundstücksverkehrsordnung, Landpachtverkehrsgesetz,
   > Erlasse des Ministeriums für Entwicklung, Landwirtschaft und Forsten,
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
 
   > Bundes-, Landes- und Kommunalrecht, insbesondere Einigungsvertrag und alle mit der Regelung offener Vermögensfragen
   > erlassene Gesetze und Verordnungen, Grundstücksverkehrsgesetz, Grundstücksverkehrsordnung, Landpachtverkehrsgesetz,
@@ -3214,7 +3555,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > erlassene Gesetze und Verordnungen, Grundstücksverkehrsgesetz, Grundstücksverkehrsordnung, Landpachtverkehrsgesetz,
   > Erlasse des Ministeriums für Entwicklung, Landwirtschaft und Forsten,
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
 
   > Bundes-, Landes- und Kommunalrecht, insbesondere Einigungsvertrag und alle mit der Regelung offener Vermögensfragen
   > erlassene Gesetze und Verordnungen, Grundstücksverkehrsgesetz, Grundstücksverkehrsordnung, Landpachtverkehrsgesetz,
@@ -3238,7 +3579,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
 
   > Pflichtaufgabe
 
@@ -3246,7 +3587,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Pflichtaufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
 
   > Pflichtaufgabe
 
@@ -3266,7 +3607,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Grundzahlen Einheit Ergebnis 2018 Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023
   > Bearbeitete Landpachtverträge Anzahl 363 500 500 500 500 500
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
 
   > Überprüfung und Anpassung der Struktur des Sachgebietes
 
@@ -3274,7 +3615,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > Überprüfung und Anpassung der Struktur des Sachgebietes
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
 
   > Überprüfung und Anpassung der Struktur des Sachgebietes
   > Ordnungsmaßnahmen
@@ -3291,15 +3632,10 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
 
   > Grundzahlen Einheit Ergebnis 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Bearbeitete Landpachtverträge Anzahl 447 500 500 500 500 500
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 316, Produkt)_
-
-  > Grundzahlen                       Einheit     Ergebnis 2021    Plan 2022      Plan 2023   Plan 2024   Plan 2025   Plan 2026
-  > Bearbeitete Landpachtverträge     Anzahl           393             500          500         500         500         500
 
 #### Personal
 
@@ -3308,7 +3644,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Amtsleiter Herr Müller 2,225 VbE
   > davon: 0,200 VbE ATZ-Arbeitsphase
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
 
   > Amtsleiter Herr Scheiner (amt.) 2,225 VbE
   > davon: 0,100 VbE ATZ-Arbeitsphase
@@ -3319,11 +3655,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > 2,250 VbE
   > davon: 0,050 VbE ATZ-Ruhephase
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
 
   > Amtsleiterin Frau Butterling
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
 
   > 2,200 VbE
 
@@ -3335,6 +3671,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
   > 2,400 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 353, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Butterling 2,400 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 345, Produkt)_
 
   > Amtsleiterin Frau Butterling
@@ -3342,6 +3683,43 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 345, Produkt)_
 
   > 2,400 VbE
+
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Bearbeitete Landpachtverträge | Anzahl | 447 | 500 | 500 | 500 | 500 | 500 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 316, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Bearbeitete Landpachtverträge | Anzahl | 393 | 500 | 500 | 500 | 500 | 500 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 335, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis* 2022 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Bearbeitete Landpachtverträge | Anzahl | 462 | 500 | 500 | 500 | 500 | 500 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 353, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Bearbeitete Landpachtverträge | Anzahl | 488 | 500 | 500 | 500 | 500 | 500 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 345, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Bearbeitete Landpachtverträge | Anzahl | 370 | 500 | 500 | 500 | 500 | 500 |
 
 #### Sonstiges
 
@@ -3351,7 +3729,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
   > Aufsichtsbehöden, Behörden, Institutionen, alle Bereiche der Verwaltung des Landkreises, kreisangehörige Kommunen,
   > Zweckverbände etc.
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 220, Produkt)_
 
   > Bürger des Landkreises bzw. aller Bundesländer im Rahmen der Regelung der offenen Vermögensfragen, übergeordnete
   > Aufsichtsbehöden, Behörden, Institutionen, alle Bereiche der Verwaltung des Landkreises, kreisangehörige Kommunen,
@@ -3369,11 +3747,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 9 · 2024: 0 · 2025: 7 ·
 
 ## 02-3 Amt für Finanzwesen
 
-Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 1 · 2023: 7 · 2024: 1 · 2025: 6 · 2026: 6 · 2027: 7
+Texte je Jahr: 2020: 7 · 2021: 9 · 2022: 2 · 2023: 7 · 2024: 2 · 2025: 7 · 2026: 8 · 2027: 9
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2020** – 02-3 Finanzwesen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 16, Amt)_
+- **2020** – 02-3 Finanzwesen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 16, Vorbericht)_
 
   > Erträge 334.284,30 275.500 297.900 22.400
   > Aufwendungen 111.630,77 106.100 102.200 -3.900
@@ -3382,7 +3760,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 1 · 2023: 7 · 2024: 1 · 2025: 6 ·
   > Aufwendungen für Sach- und Dienstleistungen wurden um 3,9 TEUR gemindert, bei den
   > Erträgen erhöhen sich die Ansätze um 22,4 TEUR.
 
-- **2021** – 02-3 Finanzwesen _(raw/pdf/2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 44, Vorbericht)_
+- **2021** – 02-3 Finanzwesen _(2021_Beschluss_HH-Plan_Teil-I.pdf, 2021, Plan, S. 44, Vorbericht)_
 
   > Erträge 334.283,50 297.900 279.000
   > Aufwendungen 111.596,62 102.200 93.800
@@ -3391,7 +3769,7 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 1 · 2023: 7 · 2024: 1 · 2025: 6 ·
   > Die Erträge verringern sich um 18,9 TEUR. Dies betrifft vorwiegend Mahn- und Voll-
   > streckungsgebühren. Dementgegen stehen Minderaufwendungen in Höhe von 8,4 TEUR.
 
-- **2022** – 02-3 Finanzwesen _(raw/pdf/2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 43, Budget)_
+- **2022** – 02-3 Finanzwesen _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 43, Vorbericht)_
 
   > 02-3 Finanzwesen
   > Erträge 323.659,08 279.000 316.900
@@ -3402,24 +3780,48 @@ Texte je Jahr: 2020: 7 · 2021: 8 · 2022: 1 · 2023: 7 · 2024: 1 · 2025: 6 ·
   > streckungsgebühren. Dementgegen stehen Mehraufwendungen in Höhe von 17,9 TEUR
   > für den Support des Dokumentenmanagementsystems Winyard sowie für Postgebühren.
 
-- **2024** – 02-3 Finanzwesen _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 40, Amt)_
+- **2022** – Tabelle S. 43 _(2022_Beschluss_HH-Plan.pdf, 2022, Plan, S. 43, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2020 | Plan 2021 | Plan 2022 |
+|---|---|---|---|---|
+|  | 02-3 Finanzwesen |  |  |  |
+|  | Erträge | 323.659,08 | 279.000 | 316.900 |
+|  | Aufwendungen | 85.152,76 | 93.800 | 111.700 |
+|  | Budget - Zuschuss/Überschuss | 238.506,32 | 185.200 | 205.200 |
+
+- **2024** – 02-3 Finanzwesen _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 40, Vorbericht)_
 
   > Der Überschuss im Budget 02-3 verringert sich zum Vorjahr um 17,0 TEUR. Aufgrund einer zeitnahen Vollstreckung sind bei den Säumniszuschlägen 10,0 TEUR weniger geplant. Der Planansatz für Vollstreckungskosten wurde an das Ergebnis der Vorjahre angepasst - Mindererträge in Höhe von 21,0 TEUR. Minderaufwendungen entstehen für den Erwerb geringwertiger Vermögensgegenstände in Höhe von 10,0 TEUR sowie bei den sonstigen Dienstleistungen. Für den Support des Dokumentenmanagementsystems Winyard sowie für Saskia IFR werden 5,0 TEUR weniger geplant. Dementgegen stehen Mehraufwendungen in Höhe von 3,9 TEUR beim Bürobedarf für die Beschaffung von Sicherheits-Barcode-Etiketten.
 
+- **2024** – 02-3 Finanzwesen (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 40, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 02-3 Finanzwesen<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 393.165,78 | 323.500 | 296.300 |
+|  |  | 118.435,00 | 104.300 | 94.100 |
+|  |  | 274.730,78 | 219.200 | 202.200 |
+
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-3 Amt für Finanzwesen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 46, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 02-3 Amt für Finanzwesen
-  > Erträge 444.084,16 387.600 424.900
-  > Aufwendungen 134.456,72 112.400 112.200
-  > Budget - Zuschuss/Überschuss 309.627,44 275.200 312.700
   > Der Überschuss im Budget 02-3 erhöht sich zum Vorjahr um 37,5 TEUR.
   > Diese Verbesserung ist auf die höheren Erträge bei der Verwaltungskostenerstattung gegen-
   > über dem Eigenbetrieb für Arbeit sowie auf die Säumniszuschläge zurückzuführen.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-3 Amt für Finanzwesen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 46, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 02-3 Amt für Finanzwesen |  |  |  |
+| Erträge | 444.084,16 | 387.600 | 424.900 |
+| Aufwendungen | 134.456,72 | 112.400 | 112.200 |
+| Budget - Zuschuss/Überschuss | 309.627,44 | 275.200 | 312.700 |
+
 ### Produkt 11121 Finanzmanagement
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 · 2026: 6 · 2027: 6
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -3448,7 +3850,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > -Forderungsaufarbeitung und -analyse
   > -Insolvenzstelle -Bearbeitung von Verbraucher-und Regelinsolvenzen, Schuldenbereinigungspläne bearbeiten
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
 
   > Finanzwirtschaft
   > - Sicherstellung einer geordneten Haushaltswirtschaft durch Haushalts- und Budgetaufstellung, mittelfristige Finanzplanung,
@@ -3526,7 +3928,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > Plan
   > 2026
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
 
   > Finanzwirtschaft
   > - Sicherstellung einer geordneten Haushaltswirtschaft durch Haushalts- und Budgetaufstellung, mittelfristige Finanzplanung,
@@ -3554,7 +3956,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > Schuldenbereinigungspläne bearbeiten
   > - Beantragung von Mahnbescheiden
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
 
   > Mitglieder des Kreistages, Behördenleitung, kreisangehörige Kommunen und Einwohner, alle Fachämter und die nachgeordneten
   > Einrichtungen, alle Zahlungspflichtigen, Zahlungsempfänger und Schuldner des Landkreises, Betriebe gewerblicher Art des
@@ -3631,7 +4033,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > (UstG/KstG), GmbH-Gesetz, Spendenrecht, Handelsgesetzbuch, interne Dienstanweisungen der Verwaltung,
   > Zivilprozessordnung, Verwaltungsvollstreckungsgesetz, Insolvenzrecht, Beschlüsse des Kreistages
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
 
   > Kommunalverfassungsgesetz des Landes Sachsen-Anhalt, Kommunalhaushaltsverordnung (KomHVO), Gemeindekassenverordnung (GemKVO), Finanzausgleichsgesetz (FAG), Abgabenordnung (AO), Umsatzsteuer- & Körperschaftsteuergesetz
   > (UstG/KstG), GmbH-Gesetz, Spendenrecht, Handelsgesetzbuch, interne Dienstanweisungen der Verwaltung,
@@ -3645,7 +4047,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > Verwaltung,
   > Zivilprozessordnung, Verwaltungsvollstreckungsgesetz, Insolvenzrecht, Beschlüsse des Kreistages
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
 
   > Kommunalverfassungsgesetz des Landes Sachsen-Anhalt, Kommunalhaushaltsverordnung (KomHVO), Kommunalkassen- und
   > Buchführungsverordnung (KomKBVO) Finanzausgleichsgesetz (FAG), Abgabenordnung (AO), Umsatzsteuer- &
@@ -3675,7 +4077,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > Querschnittsaufgabe, Pflichtaufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
 
   > Querschnittsaufgabe, Pflichtaufgabe
 
@@ -3683,7 +4085,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > Querschnittsaufgabe, Pflichtaufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
 
   > Querschnittsaufgabe, Pflichtaufgabe
 
@@ -3709,14 +4111,14 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > Mahnungen Haushalt Anzahl 6.950 5.000 5.000 5.000 5.000 5.000
   > Amtshilfeersuchen EfA Anzahl 961 2.000 2.000 2.000 2.000 2.000
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
 
   > - Optimierung des Forderungsmanagements durch die Einführung einer zentralen Erfassung und Aufbau eines Niederschlagungs-
   >  management
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
 
   > Grundzahlen Einheit Ergebnis
   > 2019
@@ -3734,21 +4136,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > Mahnungen Anzahl 8.412 5.000 5.000 5.000 5.000 5.000
   > Amtshilfeersuchen EfA Anzahl 481 1.000 1.000 1.000 1.000 1.000
 
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 286, Produkt)_
-
-  > Grundzahlen                                    Einheit
-  >                                                               2021         2022        2023       2024        2025       2026
-  > Anmeldung Insolvenzen                          Anzahl              194          200        200        200         200         200
-  > Mahnungen                                      Anzahl            8.748       10.000      8.000       8.000      8.000        8.000
-  > Amtshilfeersuchen EfA                          Anzahl              777          500        500        500         500         500
-
 #### Personal
 
 - **2020** – Produktverantwortung Personaleinsatz _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 285, Produkt)_
 
   > Amtsleiterin Frau Liebe 31,00 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
 
   > Amtsleiterin Frau Liebe 30,95 VbE
 
@@ -3756,11 +4150,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > 30,00 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
 
   > Amtsleiterin Frau Liebe
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
 
   > 29,00 VbE
 
@@ -3772,6 +4166,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
   > 28,00 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 316, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiterin Frau Liebe 28,00 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 308, Produkt)_
 
   > Amtsleiterin Frau Liebe
@@ -3779,6 +4178,53 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 - **2027** – Personaleinsatz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 308, Produkt)_
 
   > 27,00 VbE
+
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Anmeldung Insolvenzen | Anzahl | 306 | 200 | 200 | 200 | 200 | 200 |
+| Mahnungen | Anzahl | 8.412 | 5.000 | 5.000 | 5.000 | 5.000 | 5.000 |
+| Amtshilfeersuchen EfA | Anzahl | 481 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 286, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Anmeldung Insolvenzen | Anzahl | 194 | 200 | 200 | 200 | 200 | 200 |
+| Mahnungen | Anzahl | 8.748 | 10.000 | 8.000 | 8.000 | 8.000 | 8.000 |
+| Amtshilfeersuchen EfA | Anzahl | 777 | 500 | 500 | 500 | 500 | 500 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 312, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Anmeldung Insolvenzen | Anzahl | 170 | 200 | 200 | 200 | 200 | 200 |
+| Mahnungen | Anzahl | 5.013 | 8.000 | 8.000 | 8.000 | 8.000 | 8.000 |
+| Amtshilfeersuchen EfA | Anzahl | 908 | 500 | 500 | 500 | 500 | 500 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 316, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Anmeldung Insolvenzen | Anzahl | 248 | 200 | 250 | 250 | 250 | 250 |
+| Mahnungen | Anzahl | 15.148 | 8.000 | 15.000 | 15.000 | 15.000 | 15.000 |
+| Amtshilfeersuchen EfA | Anzahl | 1.163 | 500 | 1.000 | 1.000 | 1.000 | 1.000 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 308, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Anmeldung Insolvenzen | Anzahl | 187 | 250 | 200 | 200 | 200 | 200 |
+| Mahnungen | Anzahl | 16.109 | 15.000 | 16.000 | 16.000 | 16.000 | 16.000 |
+| Amtshilfeersuchen EfA | Anzahl | 838 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
 
 #### Sonstiges
 
@@ -3788,7 +4234,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
   > Einrichtungen, alle Zahlungspflichtigen, Zahlungsempfänger und Schuldner des Landkreises, Betriebe gewerblicher Art des
   > Landkreises
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 192, Produkt)_
 
   > Mitglieder des Kreistages, Behördenleitung, kreisangehörige Kommunen und Einwohner, alle Fachämter und die nachgeordneten
   > Einrichtungen, alle Zahlungspflichtigen, Zahlungsempfänger und Schuldner des Landkreises, Betriebe gewerblicher Art des
@@ -3806,15 +4252,24 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 6 ·
 
 ## 02-4 Amt für IT und Kommunikation
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 7 · 2026: 8 · 2027: 9
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 2 · 2025: 7 · 2026: 9 · 2027: 10
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2024** – 02-4 Amt für IT, Kommunikation und _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 40, Amt)_
+- **2024** – 02-4 Amt für IT, Kommunikation und Digitalisierung _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 40, Vorbericht)_
 
   > Der Zuschuss Im Budget 02-4 erhöht sich zum Vorjahr um 648,1 TEUR. Die geplanten Mittel im Sachkonto Mieten und Pachten erhöhen sich um 554,5 TEUR. Dies resultiert aus der Erneuerung der Backup-Lösung (Datensicherung der Serverinfrastruktur) des Herstellers Veeam und der Erneuerung der Entpoint Protection des Herstellers PaloAlto, die zur automatischen Erkennung und Abwehr von IT-Bedrohungslagen eingesetzt wird. Neu in die Planung aufgenommen wurden die Aufwendungen für die Miete der neuen Firewall-Systeme, um den Anforderungen des Bundesamtes für Sicherheit in der Informationstechnik gerecht zu werden. Mehraufwendungen entstehen ebenso durch die Anpassung der Verträge aufgrund von Erhöhungen der Dienstleister, die die stark gestiegenen Betriebskosten an uns als Auftraggeber weitergeben. Dementgegen stehen Minderaufwendungen beim Erwerb geringwertiger Vermögensgegenstände in Höhe von 33,1 TEUR und bei der Unterhaltung des sonstigen beweglichen Vermögens in Höhe von 106,4 TEUR im Zusammenhang mit der Verlängerung des Lizenzvertrages mit Microsoft. In diesem Vertrag wurden viele Leistungen auf Basis neuer Lizenzbedingungen in die Miete überführt und es konnten bessere Konditionen für den Gesamtvertrag ausgehandelt werden. Bei den sonstigen Dienstleistungen erhöht sich der Planansatz um 107,6 TEUR. Begründet ist diese Erhöhung durch die anfallenden Dienstleistungskosten für die Migration der Fachanwendung AUSO. Die Software AUSO wird in der Ausländerbehörde eingesetzt. Darüber hinaus soll im Jahr 2024 die allgemeine Schriftgutverwaltung des Dokumentenmanagementsystems enaio allen Anwendern zur Verfügung gestellt werden, wofür ebenfalls Dienstleistungskosten anfallen. Mehraufwendungen entstehen bei den Postgebühren in Höhe von 20,0 TEUR und bei den Fernmeldegebühren in Höhe von 102,4 TEUR. Ab 2024 muss der Landkreis für die Fernmeldegebühren der Schulen aufkommen. Bisher wurden diese Aufwendungen vom Land übernommen.
 
-- **2026** – Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 42, Amt)_
+- **2024** – 02-4 Amt für IT, Kommunikation und Digitalisierung (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 40, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 02-4 Amt für IT, Kommunikation und<br>Digitalisierung<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 26.350,75 | 400 | 400 |
+|  |  | 2.310.834,88 | 3.015.500 | 3.663.600 |
+|  |  | -2.284.484,13 | -3.015.100 | -3.663.200 |
+
+- **2026** – Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 42, Vorbericht)_
 
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
   > 02-3 Amt für Finanzwesen
@@ -3859,11 +4314,6 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 7 ·
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-4 Amt für IT und Kommunikation _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 46, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 02-4 Amt für IT und Kommunikation
-  > Erträge 200,00 0 0
-  > Aufwendungen 2.144.206,88 3.898.000 4.040.200
-  > Budget - Zuschuss/Überschuss -2.144.006,88 -3.898.000 -4.040.200
   > Der Zuschuss im Budget 02-4 erhöht sich zum Vorjahr um 142,2 TEUR.
   > Der erhöhte Haushaltsansatz für das Jahr 2027 ist sachlich und zeitlich notwendig, um die
   > kontinuierliche, sichere und gesetzeskonforme Aufgabenerfüllung des Landkreises im Bereich
@@ -3885,6 +4335,16 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 7 ·
   > anforderungen, insbesondere die Einführung von Multi-Faktor-Authentifizierung, zusätzliche
   > Aufwendungen erforderlich.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-4 Amt für IT und Kommunikation _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 46, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+| 02-4 Amt für IT und Kommunikation |  |  |  |
+| Erträge | 200,00 | 0 | 0 |
+| Aufwendungen | 2.144.206,88 | 3.898.000 | 4.040.200 |
+| Budget - Zuschuss/Überschuss | -2.144.006,88 | -3.898.000 | -4.040.200 |
+
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-4 Amt für IT und Kommunikation _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 47, Vorbericht)_
 
   > Weitere Kostensteigerungen resultieren aus der verzögerten Umsetzung geplanter Maßnahmen
@@ -3899,7 +4359,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 1 · 2025: 7 ·
 
 ### Produkt 11161 Informationsverarbeitung
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -3928,7 +4388,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Erarbeitung und Einsatz IT-gestützter Beteiligungs-und Kooperationsformen
   > -Aufbau eines regionalen Open Data Serviceportals
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
 
   > - Erarbeitung und Umsetzung der IT- und eGovernment Strategie des Landkreises
   > - Gewährleistung des sicheren und wirtschaftlichen Betriebes der gesamten IT-Infrastruktur (Server-, Speicher-, Sicherheits-,
@@ -3986,7 +4446,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Verwaltungsleitung, Kreistag und eigenes Personal sowie sonstige Nutzer
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
 
   > - Erarbeitung und Umsetzung der IT- Strategie des Landkreises
   > - Gewährleistung des sicheren und wirtschaftlichen Betriebes der gesamten IT-Infrastruktur (Server-, Speicher-, Sicherheits-,
@@ -4003,7 +4463,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Beteiligung und Partizipation sowie Zusammenarbeit mit der Zivilgesellschaft
   > - Mitwirkung beim Aufbau eines regionalen Open Data Serviceportals
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
 
   > Verwaltungsleitung, Kreistag und eigenes Personal sowie sonstige Nutzer
 
@@ -4051,7 +4511,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
 
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen
 
@@ -4059,7 +4519,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
 
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen
 
@@ -4077,7 +4537,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Freiwillig als interne Querschnittsaufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
 
   > Freiwillig als interne Querschnittsaufgabe
 
@@ -4085,7 +4545,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Freiwillig als interne Querschnittsaufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
 
   > Freiwillig als interne Querschnittsaufgabe
 
@@ -4106,7 +4566,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > -Sicherstellen und kontinuierliches Verbessern der Prozesse sowie der Qualitäts-und Service-Standards im IT-Betrieb (ITIL-
   > konform)
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
 
   > - Erarbeitung und Umsetzung der Verwaltungsmodernisierungsstrategien durch technikinduzierte Lösungen
   >  (digitalen Aktenführung, rechtskonforme Digitalisierung der Dokumente, rechtskonforme digitale Kommunikation)
@@ -4119,7 +4579,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > (digitalen Aktenführung, rechtskonforme Digitalisierung der Dokumente, rechtskonforme digitale Kommunikation)
   > - Sicherstellen und kontinuierliches Verbessern der Prozesse sowie der Qualitäts- und Service-Standards im IT-Betrieb (ITILkonform)
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
 
   > - Erarbeitung und Umsetzung der Verwaltungsmodernisierungsstrategien durch technikinduzierte Lösungen
   > (digitale Aktenführung, rechtskonforme Digitalisierung der Dokumente, rechtskonforme digitale Kommunikation)
@@ -4146,7 +4606,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiter Herr Scheiner 23,650 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
 
   > Amtsleiter Herr Scheiner 24,650 VbE
 
@@ -4154,11 +4614,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 22,800 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
 
   > Amtsleiter Herr Thamm
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 326, Produkt)_
 
   > 27,800 VbE
 
@@ -4169,6 +4629,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 331, Produkt)_
 
   > 28,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 331, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Amtsleiter Herr Thamm 28,000 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 323, Produkt)_
 
@@ -4184,7 +4649,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Verwaltungsleitung, Kreistag und eigenes Personal sowie sonstige Nutzer
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 209, Produkt)_
 
   > Verwaltungsleitung, Kreistag und eigenes Personal sowie sonstige Nutzer
 
@@ -4198,15 +4663,24 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ## 02-5 Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz
 
-Texte je Jahr: 2020: 12 · 2021: 13 · 2022: 0 · 2023: 15 · 2024: 1 · 2025: 28 · 2026: 35 · 2027: 35
+Texte je Jahr: 2020: 12 · 2021: 14 · 2022: 0 · 2023: 15 · 2024: 2 · 2025: 29 · 2026: 41 · 2027: 37
 
 ### Amt insgesamt (Vorbericht, Amts- und Budgetabschnitte)
 
-- **2024** – 02-5 Stabsstelle Organisation und _(raw/pdf/2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 41, Amt)_
+- **2024** – 02-5 Stabsstelle Organisation und Controlling _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 41, Vorbericht)_
 
   > Der Zuschuss im Budget 02-5 erhöht sich zum Vorjahr um 90,3 TEUR. Der Mehraufwand ist aufgrund der in 2024 stattfindenden Kreistags- und Europawahl erforderlich.
 
-- **2026** – Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 43, Amt)_
+- **2024** – 02-5 Stabsstelle Organisation und Controlling (Tabelle) _(2024_Beschluss_HH-Plan_Kurzfassung.pdf, 2024, Kurzfassung, S. 41, Vorbericht)_
+
+
+|  | in EUR | Ergebnis 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|
+| 02-5 Stabsstelle Organisation und<br>Controlling<br>Erträge<br>Aufwendungen<br>Budget - Zuschuss/Überschuss |  | 0,00 | 10.000 | 0 |
+|  |  | 5.009,58 | 70.300 | 150.600 |
+|  |  | -5.009,58 | -60.300 | -150.600 |
+
+- **2026** – Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 43, Vorbericht)_
 
   > in EUR Ergebnis 2024 Plan 2025 Plan 2026
   > 02-5 Stabsstelle Organisation,
@@ -4225,13 +4699,6 @@ Texte je Jahr: 2020: 12 · 2021: 13 · 2022: 0 · 2023: 15 · 2024: 1 · 2025: 2
 
 - **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-5 Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 47, Vorbericht)_
 
-  > in EUR Ergebnis 2025 Plan 2026 Plan 2027
-  > 02-5 Stabsstelle Organisation,
-  > Controlling, Vergabestelle, Stabsstelle
-  > für Informationssicherheit, Datenschutz
-  > Erträge 20.683,40 20.700 20.800
-  > Aufwendungen 12.868,24 123.400 387.200
-  > Budget - Zuschuss/Überschuss 7.815,16 -102.700 -366.400
   > Der Zuschuss im Budget 02-5 erhöht sich zum Vorjahr um 263,7 TEUR.
   > Mehraufwendungen entstehen im Produkt Organisation in Höhe von 307,6 TEUR. Diese
   > resultieren aus der Organisationsuntersuchung sowie den daran anschließenden
@@ -4242,9 +4709,20 @@ Texte je Jahr: 2020: 12 · 2021: 13 · 2022: 0 · 2023: 15 · 2024: 1 · 2025: 2
   > In der Stabsstelle für Informationssicherheit sowie im Produkt Datenschutz sind für Projekte
   > 20,0 TEUR veranschlagt, 38,0 TEUR weniger als im Vorjahr.
 
+- **2027** – Vorbericht > III. Haushaltsjahr 2027 > Teilbudget 02 - Interner Service, Finanzmanagement, Kommunalaufsicht > Budget 02-5 Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit und Informationsfreiheit, Datenschutz _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 47, Vorbericht)_
+
+
+| in EUR | Ergebnis 2025 | Plan 2026 | Plan 2027 |
+|---|---|---|---|
+|  |  | Plan 2026 |  |
+| 02-5 Stabsstelle Organisation, Controlling, Vergabestelle, Stabsstelle für Informationssicherheit, Datenschutz |  |  |  |
+| Erträge | 20.683,40 | 20.700 | 20.800 |
+| Aufwendungen | 12.868,24 | 123.400 | 387.200 |
+| Budget - Zuschuss/Überschuss | 7.815,16 | -102.700 | -366.400 |
+
 ### Produkt 11115 Controlling
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 6 · 2027: 6
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 7 · 2027: 6
 
 #### Beschreibung
 
@@ -4316,6 +4794,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
   > 2,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 314, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin Frau Kleinert 2,000 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 306, Produkt)_
 
   > Dezernentin Frau Kleinert
@@ -4326,7 +4809,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 ·
 
 ### Produkt 11132 Vergabestelle
 
-Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 8 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 8 · 2026: 9 · 2027: 8
 
 #### Beschreibung
 
@@ -4336,7 +4819,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > freiberufliche Leistungen bis zum Vertragsabschluss
   > -Vergaberechtliche Beratung der Ämter und Einrichtungen des Landkreises
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
 
   > - Vorbereitung und Durchführung der Vergabeverfahren für die Vergabe aller Aufträge für Bau-, Liefer- und Dienstleistungen sowie
   >  freiberufliche Leistungen bis zum Vertragsabschluss
@@ -4352,13 +4835,13 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Fachämter und Einrichtungen des Landkreises
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
 
   > - Vorbereitung und Durchführung der Vergabeverfahren für die Vergabe aller Aufträge für Bau-, Liefer- und Dienstleistungen sowie
   > freiberufliche Leistungen bis zum Vertragsabschluss
   > - Vergaberechtliche Beratung der Ämter und Einrichtungen des Landkreises
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
 
   > Fachämter und Einrichtungen des Landkreises
 
@@ -4386,7 +4869,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Landesvergabegesetz, Vergabe-und Vertragsordnung für Bauleistungen, Vergabe-und Vertragsverordnung für Leistungen, EU-
   > Richtlinien und Verordnungen zum Beschaffungswesen, Honorarordnung für Architekten und Ingenieure
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
 
   > Gesetz gegen Wettbewerbsbeschränkungen (GWB), Bürgerliches Gesetzbuch, KVG LSA, KomHVO, Vergabeverordnung,
   > Landesvergabegesetz, Vergabe- und Vertragsordnung für Bauleistungen, Vergabe- und Vertragsverordnung für Leistungen, EURichtlinien und Verordnungen zum Beschaffungswesen, Honorarordnung für Architekten und Ingenieure
@@ -4396,7 +4879,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Gesetz gegen Wettbewerbsbeschränkungen (GWB), Bürgerliches Gesetzbuch, KVG LSA, KomHVO, Vergabeverordnung,
   > Landesvergabegesetz, Vergabe- und Vertragsordnung für Bauleistungen, Vergabe- und Vertragsverordnung für Leistungen, EURichtlinien und Verordnungen zum Beschaffungswesen, Honorarordnung für Architekten und Ingenieure
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
 
   > Gesetz gegen Wettbewerbsbeschränkungen (GWB), Bürgerliches Gesetzbuch, KVG LSA, KomHVO, Vergabeverordnung,
   > Landesvergabegesetz, Vergabe- und Vertragsordnung für Bauleistungen, Vergabe- und Vertragsverordnung für Leistungen, EU-
@@ -4420,7 +4903,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4428,7 +4911,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
 
   > 100 % Pflichtaufgabe im eigenen Wirkungskreis
 
@@ -4448,7 +4931,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
   > Grundzahlen Einheit Ergebnis 2018 Plan 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023
   > Vergabeverfahren Anzahl 284 300 300 300 300 300
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
 
   > Rechtskonforme und verfahrensfehlerfreie Vergabe von öffentlichen Aufträgen
 
@@ -4456,7 +4939,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Rechtskonforme und verfahrensfehlerfreie Vergabe von öffentlichen Aufträgen
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
 
   > Rechtskonforme und verfahrensfehlerfreie Vergabe von öffentlichen Aufträgen
 
@@ -4470,15 +4953,10 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 #### Kennzahlen
 
-- **2021** – Grundzahlen _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
 
   > Grundzahlen Einheit Ergebnis 2019 Plan 2020 Plan 2021 Plan 2022 Plan 2023 Plan 2024
   > Vergabeverfahren Anzahl 333 300 300 300 300 300
-
-- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 292, Produkt)_
-
-  > Grundzahlen          Einheit   Ergebnis 2021     Plan 2022    Plan 2023   Plan 2024    Plan 2025 Plan 2026
-  > Vergabeverfahren     Anzahl                247          300         300          300          300         300
 
 #### Personal
 
@@ -4486,7 +4964,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > Frau Dr. Walther 4,00 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
 
   > Herr Scheiner (amt.) 4,00 VbE
 
@@ -4494,11 +4972,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 4,000 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
 
   > Amtsleiterin: Frau Butterling
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
 
   > 4,300 VbE
 
@@ -4510,6 +4988,11 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 4,000 VbE
 
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 319, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin Frau Kleinert 4,000 VbE
+
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 311, Produkt)_
 
   > Dezernentin Frau Kleinert
@@ -4518,13 +5001,50 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
   > 4,000 VbE
 
+#### Tabelle
+
+- **2021** – Grundzahlen _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2019 | Plan 2020 | Plan 2021 | Plan 2022 | Plan 2023 | Plan 2024 |
+|---|---|---|---|---|---|---|---|
+| Vergabeverfahren | Anzahl | 333 | 300 | 300 | 300 | 300 | 300 |
+
+- **2023** – Grund- und Kennzahlen _(2023_Beschluss_HH-Plan.pdf, 2023, Plan, S. 292, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2021 | Plan 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 |
+|---|---|---|---|---|---|---|---|
+| Vergabeverfahren | Anzahl | 247 | 300 | 300 | 300 | 300 | 300 |
+
+- **2025** – Kennzahlen – Grundzahlen _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 315, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 |
+|---|---|---|---|---|---|---|---|
+| Vergabeverfahren | Anzahl | 248 | 300 | 300 | 300 | 300 | 300 |
+
+- **2026** – Kennzahlen – Grundzahlen _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 319, Produkt)_
+
+
+| Kennzahl | Einheit | Ergebnis 2024 | Plan 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 |
+|---|---|---|---|---|---|---|---|
+| Vergabeverfahren | Anzahl | 248 | 300 | 300 | 300 | 300 | 300 |
+
+- **2027** – Grundzahlen _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 311, Produkt)_
+
+
+| Grundzahlen | Einheit | Ergebnis 2025 | Plan 2026 | Plan 2027 | Plan 2028 | Plan 2029 | Plan 2030 |
+|---|---|---|---|---|---|---|---|
+| Vergabeverfahren | Anzahl | 261 | 300 | 300 | 300 | 300 | 300 |
+
 #### Sonstiges
 
 - **2020** – Zielgruppe _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 266, Produkt)_
 
   > Fachämter und Einrichtungen des Landkreises
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 198, Produkt)_
 
   > Fachämter und Einrichtungen des Landkreises
 
@@ -4538,7 +5058,7 @@ Texte je Jahr: 2020: 6 · 2021: 7 · 2022: 0 · 2023: 8 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 11162 Stabsstelle Organisation
 
-Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
@@ -4558,7 +5078,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -interkommunale Zusammenarbeit zwischen den Landkreisen und mit den Kommunen des Saalekreises, insbesondere zu
   > Querschnittsthemen der Verwaltung
 
-- **2021** – Produktbeschreibung _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
+- **2021** – Produktbeschreibung _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
 
   > - strategische Organisationsberatung / -entwicklung
   > - Stützung von Entscheidungs- und Steuerungsprozessen durch Bereitstellung leitungsrelevanter Information sowie Aufbau und
@@ -4593,7 +5113,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Verwaltungsleitung und eigenes Personal
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
 
   > - strategische Organisationsberatung / -entwicklung
   > - Stützung von Entscheidungs- und Steuerungsprozessen durch Bereitstellung leitungsrelevanter Information sowie Aufbau und
@@ -4609,7 +5129,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - interkommunale Zusammenarbeit zwischen den Landkreisen und mit den Kommunen des Saalekreises, insbesondere zu
   > Querschnittsthemen der Verwaltung
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
 
   > Verwaltungsleitung und eigenes Personal
 
@@ -4655,7 +5175,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen sowie alle gesetzlichen Regelungen zum
   > Arbeits-und Dienstrecht
 
-- **2021** – Auftragsgrundlage _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
+- **2021** – Auftragsgrundlage _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
 
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen sowie alle gesetzlichen Regelungen zum
   > Arbeits- und Dienstrecht
@@ -4665,7 +5185,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen sowie alle gesetzlichen Regelungen zum
   > Arbeits- und Dienstrecht
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
 
   > Kommunalverfassungsgesetz LSA, Beschlüsse des Kreistages, interne Regelungen sowie alle gesetzlichen Regelungen zum
   > Arbeits- und Dienstrecht
@@ -4686,7 +5206,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Freiwillig als interne Querschnittsaufgabe
 
-- **2021** – Rechtsbindungsgrad _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
+- **2021** – Rechtsbindungsgrad _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
 
   > Freiwillig als interne Querschnittsaufgabe
 
@@ -4694,7 +5214,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Freiwillig als interne Querschnittsaufgabe
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
 
   > Freiwillig als interne Querschnittsaufgabe
 
@@ -4716,7 +5236,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > -Implementierung eines stetigen Verbesserungsprozesses (KVP)
   > -qualitativ und quantitativ ausgewogene Personalausstattung
 
-- **2021** – Ziele _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
+- **2021** – Ziele _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
 
   > - Transparente Entscheidungswege und Nachhaltigkeit in der Umsetzung von Leitungszielen
   > - Schaffung einer modernen und serviceorientierten Kreisverwaltung
@@ -4732,7 +5252,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
   > - Implementierung eines stetigen Verbesserungsprozesses (KVP)
   > - qualitativ und quantitativ ausgewogene Personalausstattung
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
 
   > - Transparente Entscheidungswege und Nachhaltigkeit in der Umsetzung von Leitungszielen
   > - Schaffung einer modernen und serviceorientierten Kreisverwaltung
@@ -4762,7 +5282,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Amtsleiter Herr Scheiner 9,95 VbE
 
-- **2021** – Produktverantwortung Personaleinsatz _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
+- **2021** – Produktverantwortung Personaleinsatz _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
 
   > Amtsleiter Herr Scheiner 8,750 VbE
 
@@ -4770,11 +5290,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > 10,500 VbE
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
 
   > Stabsstellenleiterin Dezernentin Frau Kleinert
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 329, Produkt)_
 
   > 14,850 VbE
 
@@ -4785,6 +5305,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 334, Produkt)_
 
   > 11,500 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 334, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin Frau Kleinert 11,500 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 326, Produkt)_
 
@@ -4800,7 +5325,7 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
   > Verwaltungsleitung und eigenes Personal
 
-- **2021** – Zielgruppe _(raw/text/2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
+- **2021** – Zielgruppe _(2021_Entwurf_HH-Plan_Textfassung.txt, 2021, Entwurf, S. 212, Produkt)_
 
   > Verwaltungsleitung und eigenes Personal
 
@@ -4814,11 +5339,11 @@ Texte je Jahr: 2020: 6 · 2021: 6 · 2022: 0 · 2023: 7 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 11163 Datenschutz
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
 
   > - Beratung und Unterstützung der Dienststelle bei der Einhaltung der Vorschriften über den Datenschutz
   > - Unterrichtung und Beratung des Verantwortlichen bzw. des Auftragsverarbeiters (Art. 38 Abs. 1 Buchst. a)
@@ -4835,7 +5360,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
   > - Überprüfung und Unterstützung der Erstellung von Verzeichnissen von Verarbeitungstätigkeiten
   > - Unterstützung bei der Ausarbeitung von Löschkonzepten
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
 
   > Verwaltungsleitung, eigenes Personal sowie sonstige Nutzer
 
@@ -4879,7 +5404,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
 
   > Datenschutzgrundverordnung der EU, BDSG, Landesdatenschutzgesetz Sachsen-Anhalt, Grundgesetz, spezifische
   > Datenschutzgesetze, interne Regelungen
@@ -4896,7 +5421,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
 
   > Freiwillig als interne Querschnittsaufgabe
 
@@ -4910,7 +5435,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Ziele
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
 
   > - Zeitnahe Beratung und Unterstützung der Umsetzung datenschutzkonformer Prozesse bestehenden Verwaltungsverfahren
   > - Aktualität der Datenschutzdokumente gemäß Rechtslage und Rechenschaftspflichten
@@ -4942,11 +5467,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
 
   > Dezernentin Frau Kleinert
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 299, Produkt)_
 
   > 1,000 VbE
 
@@ -4957,6 +5482,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 337, Produkt)_
 
   > 1,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 337, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin Frau Kleinert 1,000 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 329, Produkt)_
 
@@ -4974,11 +5504,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 ### Produkt 11164 Stabsstelle für Informationssicherheit und Informationsfreiheit
 
-Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 · 2026: 7 · 2027: 7
+Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 · 2026: 8 · 2027: 7
 
 #### Beschreibung
 
-- **2025** – Produktbeschreibung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
+- **2025** – Produktbeschreibung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
 
   > Informationssicherheit
   > - den Sicherheitsprozess zu steuern und zu koordinieren
@@ -4998,7 +5528,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
   > - Aktive Teilnahme an den Informationsfreiheitskonferenzen und Arbeitskreisen der Informationsfreiheit
   > - Aktive Zusammenarbeit mit dem Informationsfreiheitsbeauftragten des Landes Sachsen-Anhalt
 
-- **2025** – Zielgruppe _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
+- **2025** – Zielgruppe _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
 
   > Informationstechnik, alle Mitarbeiter, alle Prozesse
 
@@ -5048,7 +5578,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Auftragsgrundlage
 
-- **2025** – Auftragsgrundlage _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
+- **2025** – Auftragsgrundlage _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
 
   > IT-Sicherheitsgesetz, Informationsfreiheitsgesetz
 
@@ -5062,7 +5592,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Rechtsbindung
 
-- **2025** – Rechtsbindungsgrad _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
+- **2025** – Rechtsbindungsgrad _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
 
   > Vorgabe durch Kommunalaufsichtsbehörde, Landesrechnungshof Sachsen-Anhalt, BSI Richtlinien
 
@@ -5076,7 +5606,7 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Ziele
 
-- **2025** – Ziele _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
+- **2025** – Ziele _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
 
   > Gewährleistung der Schutzziele Vertraulichkeit, Verfügbarkeit, Integrität von Informationen
   > (Open Government)
@@ -5093,11 +5623,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 
 #### Personal
 
-- **2025** – Produktverantwortung _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
+- **2025** – Produktverantwortung _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
 
   > Dezernentin Frau Kleinert
 
-- **2025** – Personaleinsatz _(raw/pdf/2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
+- **2025** – Personaleinsatz _(2025_Beschluss_HH-Plan_Teil-I.pdf, 2025, Plan, S. 301, Produkt)_
 
   > 1,000 VbE
 
@@ -5108,6 +5638,11 @@ Texte je Jahr: 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 7 ·
 - **2026** – Personaleinsatz _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 339, Produkt)_
 
   > 2,000 VbE
+
+- **2026** – Tabelle Produktverantwortung | Personaleinsatz (Zeilen wie im Original) _(2026_Beschluss_HH-Plan_Teil-I.pdf, 2026, Plan, S. 339, Produkt)_
+
+  > Produktverantwortung Personaleinsatz
+  > Dezernentin Frau Kleinert 2,000 VbE
 
 - **2027** – Produktverantwortung _(2027_Vorlage_HH-Plan_Teil-I.pdf, 2027, Entwurf, S. 331, Produkt)_
 

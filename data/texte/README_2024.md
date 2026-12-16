@@ -5,7 +5,8 @@ Stand: 16.12.2026 · Thread „Verwaltungstexte 2024 erfassen“ · Schema und F
 
 ## Kernaussage
 Für 2024 liegt nur die **Kurzfassung (Teil I)** vor (`HH2024_KF`, `quelle_pdf` = 2024_Beschluss_HH-Plan_Kurzfassung.pdf, 318 S.,
-PDF-Seite = gedruckte Seite). Daraus sind **151 Textabschnitte (rund 160.000 Zeichen)** wörtlich erfasst. Die Kurzfassung
+PDF-Seite = gedruckte Seite). Daraus sind **151 Textabschnitte (rund 160.000 Zeichen)** wörtlich erfasst, dazu **103 Tabellen** (Markdown) und
+**12 Abbildungen/Bild-Tabellen** aus Vorbericht und Anlagen 1–4 (Nachtrag 16.12., Auftrag Christian 22:14) – insgesamt 266 Datensätze. Die Kurzfassung
 enthält **keine Produktbeschreibungen, Ziele, Auftragsgrundlagen oder Kennzahlen-Texte je Produkt** (Teil II eines
 Vollplans fehlt). Die Begründungen der Verwaltung stehen 2024 fast vollständig im Vorbericht-Kapitel
 „Erläuterungen zu den Budgets – Ergebnishaushalt“ (S. 32–80), dort je Teilbudget, Unterbudget (z. B. 01-1, 06-3) und
@@ -22,14 +23,14 @@ teilweise je Produkt.
 | Vorbericht I.–II. (Rückblick, Ergebnis-/Finanzplan, FAG, Kreisumlage, Investitionen, Verschuldung) | 19–31 | ja | Vorbericht |
 | Erläuterungen zu den Budgets (Querbudgets 99-1/99-8, Teilbudgets 01–10) | 32–80 | ja | Vorbericht (mit th/budget/amt/produkt) |
 | Vorbericht III. Mittelfristige Finanzplanung | 81–83 | ja | Vorbericht |
-| Anlagen 1–4 zum Vorbericht (Erhaltung, Investitionsprogramm, bewegl. Vermögen, Zuschüsse Vereine) | 84–112 | nein – reine Tabellen; Spalte „Bemerkungen“ (Anl. 4) nicht als Text erfasst | – |
+| Anlagen 1–4 zum Vorbericht (Erhaltung, Investitionsprogramm, bewegl. Vermögen, Zuschüsse Vereine) | 84–112 | ja, als Tabelle je Seite (mit Spalten Maßnahmen/Bemerkungen) | Vorbericht / Tabelle |
 | Produktübersicht, Gesamthaushalt | 113–120 | nein (Tabellen) | – |
 | Stellenplan | 121–272 | nein (Tabelle; Spalte „Erläuterungen“ = Vermerke ku/kw, Fall T4) | – |
 | Teilhaushalte Budget 1–10: Deckblätter (Produktgruppen, Produkte, Budgeteinheiten) | 273, 277, 281, 285–287, 291, 295–297, 301–302, 305, 309–310, 313 | ja | Teilhaushalt / Beschreibung |
 | Teilhaushalte: Teilergebnis-/Teilfinanzpläne | übrige S. 274–315 | nein (Zahlen, in DB) | – |
 | Anlagen Verbindlichkeiten, Rücklagen, Fraktionszuwendungen | 316–318 | nein (Tabellen) | – |
 
-Verteilung: Vorbericht 135 (davon 44 mit Produktbezug) · Teilhaushalt 16 Abschnitte.
+Verteilung Textabschnitte: Vorbericht 135 (davon 44 mit Produktbezug) · Teilhaushalt 16.
 
 ## Lücken
 - **Keine Teil-II-Produktseiten 2024** (Beschreibung, Ziele, Auftragsgrundlage, Kennzahlen je Produkt) – im Bestand nur
@@ -37,8 +38,7 @@ Verteilung: Vorbericht 135 (davon 44 mit Produktbezug) · Teilhaushalt 16 Abschn
   Beteiligungen** (Teil II laut Inhaltsverzeichnis), keine Produktbeschreibungen; nicht erfasst.
 - Produkttexte gibt es 2024 nur für die im Vorbericht eigens erläuterten Produkte (u. a. 12711, 24111, 311xx, 35172,
   54711, 34111, 36111, 362xx/363xx, 53710/53711). Alle übrigen Produkte: nur Zuordnung auf den Teilhaushalt-Deckblättern.
-- Tabellen, Diagrammbeschriftungen und Zahlenzeilen (z. B. Kreisumlage je Gemeinde S. 25–26, Finanzmittelbestand S. 30)
-  sind bewusst nicht im Text – sie gehören in die Zahlen-DB.
+- Tabellen und Grafiken stehen als eigene Datensätze (`abschnitt` = "Tabelle" bzw. "Abbildung"), nicht im Fließtext.
 - `ueberschrift` der Unterabschnitte stammt aus fett gesetzten Zeilen; in 6 Abschnitten (S. 53, 61, 62, 63, 69, 80) steht am
   Textanfang ein Grafik-/Tabellenlabel vor dem Fließtext (Leselage der PDF).
 
@@ -60,17 +60,32 @@ Verteilung: Vorbericht 135 (davon 44 mit Produktbezug) · Teilhaushalt 16 Abschn
   Auftragsgrundlage (Budgetierungsrichtlinie, Berechtigungsbudgets), Rechtsbindung (Haushaltssatzung).
 - Text wörtlich; nur Silbentrennung am Zeilenende aufgelöst, Aufzählungszeichen vereinheitlicht (• ► →). Leere Werte = null.
 
+## Tabellen und Abbildungen (abschnitt „Tabelle“ / „Abbildung“)
+- Tabellen mit Linienraster (S. 19–112) per pdfplumber `find_tables` → Markdown (Kopf + alle Zeilen, Zellumbrüche als `<br>`).
+  Zuordnung th/budget/amt/produkt nach Lage auf der Seite; steht der Unterbudget-Kopf (z. B. „01-2 …“) in der Tabelle selbst,
+  gilt dieses Unterbudget. `ueberschrift` = Abschnittsüberschrift + „(Tabelle)“; Anlagen: Anlagentitel.
+- Bewusst aufgenommen sind auch die Budget-Kopftabellen (Erträge/Aufwendungen/Zuschuss je Unterbudget, Ergebnis 2022 / Plan 2023 /
+  Plan 2024): Diese Unterbudget-Summen stehen nicht als eigene Größe in der DB.
+- **Bekannte Grenze:** Bei verbundenen Zellen verrutscht die Spaltenlage teilweise (z. B. S. 21 „Rücklagen“, S. 66/67 Kennzahlenköpfe,
+  S. 26 Gemeindeliste über den Seitenumbruch). Werte sind wörtlich, die Spaltenzuordnung ist dort gegen die PDF zu prüfen.
+- Rasterbilder (S. 33, 35, 65, 67, 71) enthalten Tabellen; diese sind von Hand aus dem Seitenrender abgeschrieben
+  (`[Bild-Tabelle, abgeschrieben]`). S. 65 oben ist unscharf, die betroffenen Ziffern sind im Text benannt.
+- Diagramme: Datenbeschriftungen übernommen, wo vorhanden (S. 36, 37, 64); `[aus Grafik abgelesen]` = an den Achsen geschätzt
+  (S. 31 Verschuldung, S. 54 Asyl, S. 80 Abfallmengen); `[Werte wie Tabelle]` = Grafik zeigt die Tabelle derselben Seite (S. 21, 22, 23, 31, 51, 52).
+- Zahlenabdeckung S. 19–112: 1.444 Zeilen mit Dezimalzahlen, davon 1.432 vollständig im Ergebnis; Rest = Achsenbeschriftungen
+  (S. 51, 52, 54) und eine Zeile am Seitenumbruch (S. 26 Kabelsketal, von der Tabellenerkennung nicht erfasst).
+
 ## Prüfung
 - Vollständigkeit gegen Inhaltsverzeichnis: Tabelle oben.
-- Fließtext-Abdeckung S. 19–83: 1.723 Zeilen in Fließtextschrift, davon 1.699 im Ergebnis; die 24 fehlenden sind
-  ausschließlich Zahlentabellen (Kreisumlage je Gemeinde, Finanzmittelbestand, Zahlenzeilen S. 79).
-- Seitenbelege, automatisch: bei 145 von 151 Abschnitten steht der Textanfang (40 Zeichen) wörtlich auf der angegebenen Seite;
+- Fließtext-Abdeckung S. 19–83: 1.723 Zeilen in Fließtextschrift, davon 1.722 im Ergebnis (inkl. Tabellen); die fehlende Zeile ist
+  eine Gemeindezeile am Seitenumbruch S. 26.
+- Seitenbelege, automatisch (Textabschnitte): bei 145 von 151 Abschnitten steht der Textanfang (40 Zeichen) wörtlich auf der angegebenen Seite;
   die 6 übrigen beginnen mit einem Grafiklabel derselben Seite (siehe Lücken).
 - Stichprobe Sätze: 20 zufällige Abschnitte, je ein Satz gegen die Seite geprüft: 17 von 18 prüfbaren Sätzen wörtlich auf der
   Seite; der eine Rest wurde nicht wörtlich gefunden (vermutlich Leselage, nicht einzeln nachgeprüft).
 - Manuell gegen PDF gesichtet: S. 32 (Personalbudget), 38–39 (01-1, 01-2, 02-1, 02-2), 42 (Rettungsdienst), 51 (SGB XII), 69 (HzE).
 
 ## Erzeugung
-`python3 -I data/texte/build_texte_2024.py` aus dem Repo-Root (pdfplumber, ca. 40 s) erzeugt die jsonl byte-gleich neu
+`python3 -I data/texte/build_texte_2024.py` aus dem Repo-Root (pdfplumber, ca. 90 s) erzeugt die jsonl byte-gleich neu
 (zweimal ausgeführt, identischer MD5). Methode: Zeilen mit Schriftart/-größe; Fließtext 9,3 pt, Überschriften fett 9,3–11,3 pt,
 Unterbudget-Köpfe fett 7,5 pt; Tabellen-, Diagramm- und Zahlenzeilen werden verworfen.

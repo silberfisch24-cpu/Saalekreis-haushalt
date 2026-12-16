@@ -18,6 +18,7 @@ with pdfplumber.open(SRC) as p:
       L.append({'s':n,'f':fc,'z':sz,'t':l['text'],'x':round(l['x0']),'top':round(l['top'])})
 # Schritt 2: Abschnitte
 recs=[]
+CTXLOG=[]
 def rec(seite,ebene,th,budget,amt,pnr,pname,abschnitt,ub,lines):
     t=join(lines)
     if len(t.strip())<3: return
@@ -76,6 +77,7 @@ for p in range(19,84):
     flush(); curpage=p
     while i<len(ls):
         l=ls[i]; t=l['t'].strip()
+        CTXLOG.append((p,l['top'],dict(ctx),ub))
         m_tb=re.match(r'^Teilbudget\s+0?(\d+)\s*[–-]\s*(.+)$',t)
         m_qb=re.match(r'^Querbudget\s+(99-\d+)\s+(.+)$',t)
         m_amt=re.match(r'^(\d\d)(?:-(\d))?\s+(?:[–-]\s*)?([A-ZÄÖÜ].+)$',t) if (l['z']<8 and l['f'].endswith('+F2') and 'Zuschuss/' not in t) else None
@@ -131,6 +133,169 @@ for a,b in TH:
     title=title.replace('- ','-') if title.endswith('-') else title.replace('Verkehrs- angelegenheiten','Verkehrsangelegenheiten').replace('Lebensmittel- überwachung','Lebensmittelüberwachung')
     for p in range(a,b+1):
         rec(p,'Teilhaushalt',nr,nr,None,None,None,'Beschreibung',title,[l['t'] for l in body(p)])
+# 4) Tabellen im Textteil (Vorbericht S. 19-83, Anlagen 1-4 zum Vorbericht S. 84-112) als Markdown
+def cell(c):
+    return '' if c is None else re.sub(r'\s*\n\s*','<br>',str(c).strip()).replace('|','/')
+def md(tb):
+    rows=[[cell(c) for c in r] for r in tb]
+    rows=[r for r in rows if any(x for x in r)]
+    if not rows: return ''
+    # leere Spalten entfernen
+    keep=[j for j in range(len(rows[0])) if any(j<len(r) and r[j] for r in rows)]
+    rows=[[r[j] if j<len(r) else '' for j in keep] for r in rows]
+    out=['| '+' | '.join(rows[0])+' |','|'+'---|'*len(keep)]
+    out+=['| '+' | '.join(r)+' |' for r in rows[1:]]
+    return '\n'.join(out)
+ANL=[(84,101,'Anlage 1 – Erhaltungsaufwand 2023 bis 2027 - Hoch- und Tiefbau'),(102,107,'Anlage 2 – Investitionsprogramm 2023 bis 2027 - Hoch- und Tiefbau inkl. Zuwendungen an Dritte für investive Maßnahmen'),
+     (108,110,'Anlage 3 – Investitionen bewegliches Anlagevermögen'),(111,112,'Anlage 4 – Zuweisungen und Zuschüsse an Vereine und Verbände einschließlich Projektförderung')]
+def ctx_at(p,top):
+    # Zustand unmittelbar vor der ersten Textzeile unterhalb der Position (= nach allen Zeilen darüber)
+    for e in CTXLOG:
+        if (e[0],e[1])>(p,top): return e
+    return CTXLOG[-1] if CTXLOG else None
+TABREC=[]
+with pdfplumber.open(SRC) as pdf:
+    for p in range(19,113):
+        pg=pdf.pages[p-1]
+        tabs=pg.find_tables()
+        anl=[a for a in ANL if a[0]<=p<=a[1]]
+        if anl and all(max(len(r) for r in t.extract())<=1 for t in tabs): tabs=[]   # Raster nicht erkannt
+        if not tabs and anl:   # Seite ohne Linienraster: Zeilen wörtlich
+            txt='\n'.join(l['t'] for l in body(p))
+            TABREC.append(dict(seite=p,ctx=None,ub=anl[0][2]+' (Tabelle, Zeilen ohne Raster)',text=txt,ab=anl[0][2]))
+            continue
+        for tb in tabs:
+            m=md(tb.extract())
+            if not m or m.count('\n')<1: continue
+            if m.count('\n')<=2 and m.split('\n')[0].count('|')<=2: continue
+            cells=[c.strip() for c in m.split('\n')[0].strip('|').split('|') if c.strip()]
+            if p<84 and len(cells)<=2 and cells and max(len(c) for c in cells)>60: continue   # gerahmter Fließtext (schon als Erlaeuterung erfasst)
+            if anl: TABREC.append(dict(seite=p,ctx=None,ub=anl[0][2]+' (Tabelle)',text=m,ab=anl[0][2])); continue
+            e=ctx_at(p,tb.bbox[1])
+            mk=re.search(r'(?:\| |<br>)(\d\d-\d|\d\d) [A-ZÄÖÜ]','\n'.join(m.split('\n')[:4]))
+            if mk:   # Unterbudget-Kopf steht in der Tabelle selbst
+                hit=[x for x in CTXLOG if x[0]==p and x[2]['budget']==mk.group(1)]
+                if hit: e=hit[0]
+            TABREC.append(dict(seite=p,ctx=e[2] if e else None,ub=(e[3] if e else 'Vorbericht')+' (Tabelle)',text=m,ab=None))
+for t in TABREC:
+    c=t['ctx'] or dict(ebene='Vorbericht',th=None,budget=None,amt=None,pnr=None,pname=None)
+    th=c['th']; bud=c['budget']
+    if t['ab'] and t['ab'].startswith('Anlage 4'): pass
+    recs.append(dict(jahr=2024,dokument="Kurzfassung",quelle_pdf=PDF,seite=t['seite'],ebene='Vorbericht',th=th,budget=bud,amt=c['amt'],
+        produkt_nr=c['pnr'],produkt_name=c['pname'],abschnitt='Tabelle',ueberschrift=t['ub'],text=t['text']))
+# 5) Abbildungen und Bild-Tabellen (Rasterbilder bzw. Diagramme, von Hand aus Seitenrender übertragen)
+#    "[Bild-Tabelle, abgeschrieben]" = Zahlen stehen im Bild und sind exakt lesbar;
+#    "[aus Grafik abgelesen]" = Werte geschätzt anhand der Achsen; "[Werte wie Tabelle]" = Grafik zeigt Tabellenwerte derselben Seite.
+BILDER=[
+ (21,'Abbildung','Eigenkapitalquote/Fremdkapitalquote/Verschuldungsgrad (Liniendiagramm) [Werte wie Tabelle]',
+  'Liniendiagramm, y-Achse Prozent 0–80, x-Achse EöB, 2010–2022. Reihen: Eigenkapitalquote I, Fremdkapitalquote, Verschuldungsgrad. '
+  'Werte 2014–2022 siehe Tabelle „Bilanzkennzahlen“ derselben Seite. Verlauf abgelesen: Eigenkapitalquote I steigt von rund 55 (EöB) auf rund 78 (2022); '
+  'Fremdkapitalquote sinkt von rund 43 auf rund 21; Verschuldungsgrad sinkt von rund 78 auf rund 27.'),
+ (22,'Abbildung','Erträge 2024 nach Ertragsarten (Kreisdiagramm) [Werte wie Tabelle]',
+  'Kreisdiagramm ohne Zahlenangaben; Segmente: Zuwendungen und allgemeine Umlagen (größter Anteil), Privatrechtl. Leistungsentgelte, Kostenerstattungen und -umlagen, '
+  'Öffentlich-rechtliche Leistungsentgelte, Sonstige Transfererträge, Sonstige ordentliche Erträge, Finanzerträge, Steuern und ähnliche Abgaben. Werte siehe Tabelle „Erträge“ S. 22.'),
+ (23,'Abbildung','Aufwendungen 2024 nach Aufwandsarten (Kreisdiagramm) [Werte wie Tabelle]',
+  'Kreisdiagramm ohne Zahlenangaben; Segmente: Transferaufwendungen (größter Anteil), Sonstige ordentliche Aufwendungen, Personalaufwendungen, Aufwendungen für Sach- und Dienstleistungen, '
+  'bilanzielle Abschreibungen, Zinsen und sonstige Finanzaufwendungen. Werte siehe Tabelle „Aufwendungen“ S. 22.'),
+ (31,'Abbildung','Verschuldung 2017 bis Plan 2024 (Flächendiagramm) [aus Grafik abgelesen]',
+  'Flächendiagramm „Verschuldung“, y-Achse 44.000–56.000 (TEUR), x-Achse 2017, 2018, 2019, 2020, 2021, 2022, Plan 2023, Plan 2024. '
+  'Abgelesen: 2017 rund 54.000; 2018 rund 51.000; 2019 rund 48.300; 2020 rund 47.900; 2021 rund 47.900; 2022 rund 48.700; Plan 2023 rund 48.700; Plan 2024 rund 45.000.'),
+ (31,'Abbildung','Schuldendienst Tilgung und Zinsen 2017 bis Plan 2024 (Säulendiagramm) [Werte wie Tabelle]',
+  'Gestapeltes Säulendiagramm Tilgung/Zinsen, y-Achse 0–7.000 (TEUR), x-Achse 2017–2021, Ist 2022, Plan 2023, Plan 2024. Werte siehe Tabelle „Entwicklung des Schuldendienstes“ derselben Seite.'),
+ (33,'Tabelle','Abbildung 2 – Planstellen und Stellen 2024 gesamt [Bild-Tabelle, abgeschrieben]',
+  '| Stellenart | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |\n|---|---|---|---|---|---|---|\n'
+  '| Planstellen Beamte | 147,150 | 143,000 | 141,000 | 141,000 | 135,000 | 135,000 |\n'
+  '| Planstellen Beamte Sondervermögen | 8,850 | 9,000 | 8,000 | 8,000 | 6,000 | 6,000 |\n'
+  '| Stellen Beschäftigte | 754,766 | 754,591 | 757,141 | 783,191 | 798,146 | 823,996 |\n'
+  '| Stellen Beschäftigte Sondervermögen | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |\n'
+  '| Dauerstellen gesamt | 910,766 | 906,591 | 906,141 | 932,191 | 939,146 | 964,996 |\n'
+  '| davon |  |  |  |  |  |  |\n'
+  '| - neue Dauerstellen | 0,000 | 0,000 | 0,000 | 26,050 | 4,000 | 25,850 |\n'
+  '| - Stellenpool (Auslernerstellen) | 5,500 | 5,000 | 10,000 | 10,000 | 10,000 | 10,000 |\n'
+  '| - BEM-Stellen | 0,000 | 6,000 | 6,000 | 6,000 | 7,000 | 10,000 |\n'
+  '| nachrichtlich |  |  |  |  |  |  |\n'
+  '| Ist-Besetzung der Soll-Stellen (jeweils zum 30.06. des Vorjahres) | 810,265 | 818,981 | 809,798 | 824,299 | 832,611 | 847,365 |\n'
+  '| anteilige Besetzung | 88,97% | 90,34% | 89,37% | 88,43% | 89,32% | 90,23% |'),
+ (35,'Tabelle','Abbildung 3 - Entwicklung der befristeten Stellen und Projektstellen (Stand 07/2023) [Bild-Tabelle, abgeschrieben]',
+  '| Stellenart | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |\n|---|---|---|---|---|---|---|\n'
+  '| befristete Stellen – haushaltsfinanziert | 27,500 | 26,100 | 38,800 | 27,500 | 35,090 | 32,590 |\n'
+  '| Einarbeitungsstellen (inkl. ATZ) | 8,000 | 16,300 | 16,000 | 11,000 | 9,300 | 3,500 |\n'
+  '| befristete Stellen | 35,500 | 42,400 | 54,800 | 38,500 | 44,390 | 36,090 |\n'
+  '| (teil-)refinanzierte Projektstellen | 19,800 | 16,800 | 15,300 | 24,150 | 21,200 | 17,600 |'),
+ (36,'Abbildung','Abbildung 4 - verfügbare Personalkapazitäten in Arbeitstagen (Kreisdiagramm)',
+  'Kreisdiagramm mit Datenbeschriftung (Arbeitstage): abzüglich unbesetzte Zeitanteile 23.758; abzüglich Kranktage (Wert 2022) 30.293; '
+  'abzüglich Urlaubstage (Jahres-Durchschnitt) 30.629; Verfügbare Personalkapazitäten (Netto) 158.423.'),
+ (37,'Abbildung','Abbildung 5 - altersbedingte Personalabgänge (Säulendiagramm mit Trendlinie)',
+  'Säulendiagramm mit Datenbeschriftung (Anzahl Abgänge): 2023: 2; 2024: 5; 2025: 17; 2026: 11; 2027: 22; 2028: 21; 2029: 26; 2030: 36; 2031: 28; 2032: 27; 2033: 28. Dazu lineare Trendlinie (steigend).'),
+ (51,'Abbildung','soziale Leistungen je Fall (Liniendiagramm) [Werte wie Tabelle]',
+  'Liniendiagramm Durchschnittl. Aufwendungen je Fall § 67 SGB XII und je Bestattungsfall, Ergebnis 2021 bis Plan 2024; Werte siehe Tabelle „Grund- und Kennzahlen“ derselben Seite.'),
+ (52,'Abbildung','Jährliche soziale Leistungen; soziale Leistungen je Bedarfsgemeinschaft (zwei Diagramme) [Werte wie Tabelle]',
+  'Gestapeltes Säulendiagramm „Jährliche soziale Leistungen“ (bei Erwerbsminderung / im Alter) und Liniendiagramm „soziale Leistungen je Bedarfsgemeinschaft“ (je BG bei EM / im Alter pro Monat), '
+  'Erg. 2021 bis Plan 2024; Werte siehe Tabelle „Grund- und Kennzahlen“ derselben Seite.'),
+ (54,'Abbildung','Transferaufwendungen Asyl (Säulendiagramm) [aus Grafik abgelesen]',
+  'Säulendiagramm „Transferaufwendungen Asyl“, y-Achse 0,0–20.000,0 (TEUR), abgelesen: Erg. 2021 rund 7.300; Erg. 2022 rund 11.500; Plan 2023 rund 15.300; Plan 2024 rund 13.300.'),
+ (64,'Abbildung','Entwicklung der Höhe des Unterhaltsvorschusses (Liniendiagramm)',
+  'Liniendiagramm mit Datenbeschriftung (EUR je Monat), Zeitpunkte ab Jan. 2019, ab Juli 2019, ab Jan. 2020, ab Jan. 2021, ab Jan. 2022, ab Jan. 2023: '
+  'Kinder von 0 bis 5 Jahren 160 / 150 / 165 / 174 / 177 / 187; Kinder von 6 bis 11 Jahren 212 / 202 / 220 / 232 / 236 / 252; '
+  'Kinder von 12 bis 17 Jahren 282 / 272 / 293 / 309 / 314 / 338. (Bildauflösung gering; Werte 2019–2022 bei Unschärfe gegen UVG-Mindestbeträge prüfen.)'),
+ (65,'Tabelle','Landkreis- und Landeszuweisung § 12 KiFöG [Bild-Tabelle, abgeschrieben]',
+  '|  | per 31.12. 2020 | per 31.12. 2021 | per 31.12. 2022 | per 15.04.2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |\n|---|---|---|---|---|---|---|---|---|\n'
+  '| Landkreiszuweisung § 12 KiFöG | 11.670.793 € | 12.000.979 € | 11.996.904 € | 12.855.400 € | 13.302.000 € | 14.346.000 € | 14.919.000 € | 15.514.000 € |\n'
+  '| prozentuale Steigerung | 5,18 | 2,83 | -0,03 | 7,16 | 3,47 | 7,85 | 3,99 | 3,99 |\n'
+  '|  |  | Mittelwert | 2019 - 2023 | 4,66 |  |  |  |  |\n'
+  '| Landeszuweisung § 12 KiFöG | 35.144.012 € | 35.434.355 € | 35.601.995 € | 37.749.500 € | 40.393.000 € | 43.221.000 € | 46.247.000 € | 49.485.000 € |\n'
+  '| prozentuale Steigerung | 8,74 | 0,83 | 0,47 | 6,03 | 7,00 | 7,00 | 7,00 | 7,00 |\n'
+  '|  |  | Mittelwert | 2019 - 2023 | 5,98 |  |  |  |  |\n'
+  '(Bild unscharf: Ziffern 13.302.000, 14.346.000, 40.393.000, 43.221.000, 49.485.000 bei der Prüfung gegen das Original bestätigen.)'),
+ (65,'Tabelle','Beträge je Kind nach Altersgruppe 2020–2023 [Bild-Tabelle, abgeschrieben]',
+  '|  | 2023 | 2022 | 2021 | 2020/2 | 2020 |\n|---|---|---|---|---|---|\n'
+  '| für Kinder unter 3 Jahren | 144,13 € | 138,42 € | 137,28 € | 133,49 € | 129,17 € |\n'
+  '| für Kinder von 3 Jahren bis zum Eintritt in die Schule | 85,23 € | 81,86 € | 81,19 € | 78,95 € | 76,40 € |\n'
+  '| für Schulkinder (Hort) | 39,17 € | 37,62 € | 37,31 € | 36,28 € | 35,10 € |'),
+ (67,'Tabelle','36231 Kennzahlen [Bild-Tabelle, abgeschrieben]',
+  '| Kennzahlen | per 31.12. 2020 | per 31.12. 2021 | per 31.12. 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |\n|---|---|---|---|---|---|---|---|---|\n'
+  '| Anzahl geförderter Projekte | 0 (17 geplant) | 0 | 10 | 28 | 28 | 28 | 28 | 28 |\n'
+  '| Jährliche Ausgaben insgesamt | 0 € | 0 € | 27.170 € | 30.000 € | 30.000 € | 30.000 € | 30.000 € | 30.000 € |'),
+ (67,'Tabelle','36311 Kennzahlen [Bild-Tabelle, abgeschrieben]',
+  '| Kennzahlen | per 31.12. 2020 | per 31.12. 2021 | per 31.12. 2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |\n|---|---|---|---|---|---|---|---|---|\n'
+  '| Anzahl geförderter Projekte Jugendschutz (IST-Zahl) | 27 | 4 | 8 | 11 | 11 | 11 | 11 | 11 |\n'
+  '| Mittel aus 527100 | 61.936 € | 8.731 € | 52.188 € | 50.000 € | 40.000 € | 40.000 € | 40.000 € | 40.000 € |\n'
+  '| Durchschnitt pro Projekt | 2.294 € | 2.183 € | 6.523 € | 4.545 € | 3.636 € | 3.636 € | 3.636 € | 3.636 € |\n'
+  '| Anzahl berufsvorbereitender Angebote für benachteiligte Jugendliche (IST-Zahl) | 10 | 9 | 8 | 11 | 12 | 12 | 12 | 12 |\n'
+  '| Mittel aus 531808 (533100) | 75.624 € | 69.674 € | 75.320 € | 80.000 € | 90.000 € | 90.000 € | 90.000 € | 90.000 € |\n'
+  '| Durchschnitt pro Projekt | 7.562 € | 7.741 € | 9.415 € | 7.273 € | 7.500 € | 7.500 € | 7.500 € | 7.500 € |\n'
+  '| Schulsozialarbeit an Grundschulen, Gymnasien, Berufsbildenden Schulen (IST-Zahl) | 1 | 0 | 2 | 5 | 35 | 35 | 35 | 35 |\n'
+  '| Mittel aus 531800 | 32.597 € | 0 € | 26.854 € | 150.000 € | 425.000 € | 600.000 € | 600.000 € | 600.000 € |\n'
+  '| Durchschnitt pro Projekt | 32.597 € | 0 € | 13.427 € | 30.000 € | 12.143 € | 17.143 € | 17.143 € | 17.143 € |'),
+ (71,'Tabelle','36332 Kennzahlen [Bild-Tabelle, abgeschrieben]',
+  '| Kennzahlen | per 31.12. 2020 | per 31.12. 2021 | per 31.12. 2022 | per 31.05. 2023 | 2024 | 2025 | 2026 | 2027 |\n|---|---|---|---|---|---|---|---|---|\n'
+  '| Inobhutnahmen §42 kumuliert | 11,00 | 23,00 | 32,00 | 22,00 | 15,00 | 15,00 | 15,00 | 15,00 |\n'
+  '| Inobhutnahmen §42a kumuliert | 0,00 | 14,00 | 22,00 | 3,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n'
+  '| Heimunterbringung - minderjährige | 8,75 | 8,33 | 16,08 | 14,20 | 16,00 | 16,00 | 16,00 | 16,00 |\n'
+  '| Betreutes Wohnen - minderjährige | 0,92 | 0,75 | 2,75 | 11,20 | 5,00 | 5,00 | 5,00 | 5,00 |\n'
+  '| Heimunterbringung - volljährige | 1,08 | 0,75 | 0,00 | 0,00 | 1,00 | 1,00 | 1,00 | 1,00 |\n'
+  '| Betreutes Wohnen - volljährige | 3,33 | 2,42 | 3,08 | 4,60 | 5,00 | 5,00 | 5,00 | 5,00 |\n'
+  '| Inobhutnahme §42 i.V.m. §33 | 1,00 | 0,00 | 7,00 | 6,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n'
+  '| Erziehungsbeistand §§ 27/30 | 0,00 | 0,00 | 0,92 | 2,00 | 2,00 | 2,00 | 2,00 | 2,00 |\n'
+  '| Nachbetreuung junge Volljährige | 6,83 | 3,50 | 0,42 | 2,00 | 5,00 | 5,00 | 5,00 | 5,00 |\n'
+  '| Intensive sozialpädagogische Einzelbetreuung - minderjährige | 0,58 | 0,00 | 0,25 | 1,00 | 2,00 | 2,00 | 2,00 | 2,00 |'),
+ (80,'Abbildung','Abfallmengen 2014–2022 in Tonnen (Liniendiagramm) [aus Grafik abgelesen]',
+  'Liniendiagramm, y-Achse t (0–25.000), x-Achse 2014–2022. Abgelesen (gerundet): Restabfall 2016 rund 24.000, 2017–2022 rund 21.400 / 21.200 / 21.100 / 22.000 / 22.200 / 21.200 (2014/2015 oberhalb der Legende, nicht ablesbar); '
+  'Baum- und Strauchschnitt 2015–2022 rund 17.000 / 15.700 / 14.800 / 13.300 / 14.400 / 15.600 / 18.100 / 14.600; '
+  'Sperrmüll 2014–2022 rund 8.700 / 8.600 / 8.900 / 9.300 / 10.100 / 10.300 / 11.400 / 11.400 / 10.000; '
+  'Papier, Pappe, Kartonagen rund 10.200 / 10.100 / 10.300 / 10.100 / 10.000 / 10.100 / 10.400 / 10.600 / 9.800; '
+  '„gelbe Tonne“ rund 9.300 / 9.600 / 9.800 / 9.400 / 9.100 / 9.000 / 9.400 / 9.300 / 8.700; '
+  'Bioabfall rund 2.800 / 2.700 / 2.800 / 3.200 / 3.200 / 3.300 / 3.500 / 3.800 / 3.400; Flurberäumung (Siedlungsabfälle) durchgehend rund 400.'),
+]
+TOPS=[600,470,90,60,280,60,270,290,100,400,370,60,490,420,525,104,531,576,57]   # Lage (pt von oben) je Eintrag, für die Zuordnung
+for (p,art,ub,txt),top in zip(BILDER,TOPS):
+    e=ctx_at(p,top)
+    c=dict(e[2]) if e else dict(ebene='Vorbericht',th=None,budget=None,amt=None,pnr=None,pname=None)
+    if ub.startswith('36332 Kennzahlen'):   # Tabelle steht vor der Produktüberschrift 36332 (S. 72), beschriftet mit 36332
+        c.update(pnr='36332',pname='Hilfen für unbegleitete minderjährige Flüchtlinge')
+    recs.append(dict(jahr=2024,dokument="Kurzfassung",quelle_pdf=PDF,seite=p,ebene='Vorbericht',th=c['th'],budget=c['budget'],amt=c['amt'],
+        produkt_nr=c['pnr'],produkt_name=c['pname'],abschnitt=art,ueberschrift=ub,text=txt))
+recs.sort(key=lambda r:(r['seite']))
 # Feldauslegung nach /mnt/project-files/texte/SCHEMA_EINHEITLICH.md (Vorgabe P, Referenz PR #229)
 for r in recs:
     if r['ebene'] in ('Budget','Amt','Produkt'): r['ebene']='Vorbericht'   # Fundort: Vorbericht S. 19-83

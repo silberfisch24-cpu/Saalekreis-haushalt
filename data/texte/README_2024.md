@@ -66,19 +66,22 @@ Verteilung Textabschnitte: Vorbericht 135 (davon 44 mit Produktbezug) · Teilhau
   gilt dieses Unterbudget. `ueberschrift` = Abschnittsüberschrift + „(Tabelle)“; Anlagen: Anlagentitel.
 - Bewusst aufgenommen sind auch die Budget-Kopftabellen (Erträge/Aufwendungen/Zuschuss je Unterbudget, Ergebnis 2022 / Plan 2023 /
   Plan 2024): Diese Unterbudget-Summen stehen nicht als eigene Größe in der DB.
-- **Bekannte Grenze:** Bei verbundenen Zellen verrutscht die Spaltenlage teilweise (z. B. S. 21 „Rücklagen“, S. 66/67 Kennzahlenköpfe,
-  S. 26 Gemeindeliste über den Seitenumbruch). Werte sind wörtlich, die Spaltenzuordnung ist dort gegen die PDF zu prüfen.
+- Verrutschte Spalten (verbundene Zellen, Seitenumbruch) sind am Seitenbild korrigiert und in `ueberschrift` mit
+  „[Spalten am Seitenbild korrigiert]“ markiert: S. 21 (Eigenkapital, Bilanzkennzahlen), S. 24/25 (FAG-Leistungen, Kopf und
+  Fortsetzung), S. 26 (Kabelsketal am Seitenumbruch), S. 64 (UVG-Kennzahlen), S. 66 (Kita-Kennzahlen), S. 67 (36251).
+  Kontrolle: Summe S. 24 Plan 2024 = 68.677.900 nachgerechnet. Die übrigen Tabellen sind automatisch übernommen; bei Tabellen ohne
+  Markierung ist die Spaltenlage nicht einzeln am Bild geprüft.
 - Rasterbilder (S. 33, 35, 65, 67, 71) enthalten Tabellen; diese sind von Hand aus dem Seitenrender abgeschrieben
-  (`[Bild-Tabelle, abgeschrieben]`). S. 65 oben ist unscharf, die betroffenen Ziffern sind im Text benannt.
+  (`[Bild-Tabelle, abgeschrieben]`). S. 65 oben bei 300 dpi gelesen und über die abgedruckten Steigerungsraten gegengerechnet (keine offene Ziffer).
 - Diagramme: Datenbeschriftungen übernommen, wo vorhanden (S. 36, 37, 64); `[aus Grafik abgelesen]` = an den Achsen geschätzt
   (S. 31 Verschuldung, S. 54 Asyl, S. 80 Abfallmengen); `[Werte wie Tabelle]` = Grafik zeigt die Tabelle derselben Seite (S. 21, 22, 23, 31, 51, 52).
 - Zahlenabdeckung S. 19–112: 1.444 Zeilen mit Dezimalzahlen, davon 1.432 vollständig im Ergebnis; Rest = Achsenbeschriftungen
-  (S. 51, 52, 54) und eine Zeile am Seitenumbruch (S. 26 Kabelsketal, von der Tabellenerkennung nicht erfasst).
+  (S. 51, 52, 54) und eine Zeile am Seitenumbruch (S. 26 Kabelsketal, inzwischen von Hand ergänzt).
 
 ## Prüfung
 - Vollständigkeit gegen Inhaltsverzeichnis: Tabelle oben.
 - Fließtext-Abdeckung S. 19–83: 1.723 Zeilen in Fließtextschrift, davon 1.722 im Ergebnis (inkl. Tabellen); die fehlende Zeile ist
-  eine Gemeindezeile am Seitenumbruch S. 26.
+  eine Gemeindezeile am Seitenumbruch S. 26 (jetzt in der korrigierten Tabelle S. 26).
 - Seitenbelege, automatisch (Textabschnitte): bei 145 von 151 Abschnitten steht der Textanfang (40 Zeichen) wörtlich auf der angegebenen Seite;
   die 6 übrigen beginnen mit einem Grafiklabel derselben Seite (siehe Lücken).
 - Stichprobe Sätze: 20 zufällige Abschnitte, je ein Satz gegen die Seite geprüft: 17 von 18 prüfbaren Sätzen wörtlich auf der

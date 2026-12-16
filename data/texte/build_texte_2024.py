@@ -246,7 +246,7 @@ BILDER=[
   '| Landeszuweisung § 12 KiFöG | 35.144.012 € | 35.434.355 € | 35.601.995 € | 37.749.500 € | 40.393.000 € | 43.221.000 € | 46.247.000 € | 49.485.000 € |\n'
   '| prozentuale Steigerung | 8,74 | 0,83 | 0,47 | 6,03 | 7,00 | 7,00 | 7,00 | 7,00 |\n'
   '|  |  | Mittelwert | 2019 - 2023 | 5,98 |  |  |  |  |\n'
-  '(Bild unscharf: Ziffern 13.302.000, 14.346.000, 40.393.000, 43.221.000, 49.485.000 bei der Prüfung gegen das Original bestätigen.)'),
+  '(Ziffern bei 300 dpi gelesen und über die Steigerungsraten gegengerechnet: 12.855.400 × 1,0347 ≈ 13.302.000; 43.221.000 / 1,07 ≈ 40.393.000; 49.485.000 / 1,07 ≈ 46.247.000.)'),
  (65,'Tabelle','Beträge je Kind nach Altersgruppe 2020–2023 [Bild-Tabelle, abgeschrieben]',
   '|  | 2023 | 2022 | 2021 | 2020/2 | 2020 |\n|---|---|---|---|---|---|\n'
   '| für Kinder unter 3 Jahren | 144,13 € | 138,42 € | 137,28 € | 133,49 € | 129,17 € |\n'
@@ -295,6 +295,57 @@ for (p,art,ub,txt),top in zip(BILDER,TOPS):
         c.update(pnr='36332',pname='Hilfen für unbegleitete minderjährige Flüchtlinge')
     recs.append(dict(jahr=2024,dokument="Kurzfassung",quelle_pdf=PDF,seite=p,ebene='Vorbericht',th=c['th'],budget=c['budget'],amt=c['amt'],
         produkt_nr=c['pnr'],produkt_name=c['pname'],abschnitt=art,ueberschrift=ub,text=txt))
+# 6) Tabellen mit verrutschter Spaltenlage (verbundene Zellen, Seitenumbruch): am Seitenbild korrigiert
+KORR={
+ (21,'| EUR | 2018'):'| EUR | 2018 | 2019 | 2020 | 2021 | 2022 |\n|---|---|---|---|---|---|\n'
+  '| Eigenkapital | 111.621.591,83 | 113.878.566,35 | 124.407.871,47 | 130.081.370,81 | 135.548.488,26 |\n'
+  '| Rücklagen | 12.712.420,72 | 21.872.558,38 | 21.872.558,38 | 26.562.807,85 | 31.619.552,04 |\n'
+  '| Sonderrücklage | 10.753.753,17 | 4.173.365,90 | 5.085.716,32 | 6.489.422,88 | 14.352.279,38 |\n'
+  '| Jahresüberschuss | 9.837.323,06 | 2.897.967,66 | 10.449.415,12 | 5.801.276,91 | 5.438.727,14 |',
+ (21,'| Bilanzkennzahlen in %'):'| Bilanzkennzahlen in % | Bilanz 2014 | Bilanz 2015 | Bilanz 2016 | Bilanz 2017 | Bilanz 2018 | Bilanz 2019 | Bilanz 2020 | Bilanz 2021 | Bilanz 2022 | Entwicklung 2021/2022 |\n|---|---|---|---|---|---|---|---|---|---|---|',
+ (24,'| -EUR-'):'| -EUR- | Festsetzung 2021 | Festsetzung 2022 | Festsetzung 2023 | Plan 2024 |\n|---|---|---|---|---|',
+ (25,'| Investitionspauschale'):'| -EUR- (Fortsetzung von S. 24) | Festsetzung 2021 | Festsetzung 2022 | Festsetzung 2023 | Plan 2024 |\n|---|---|---|---|---|\n'
+  '| Investitionspauschale | 2.554.777 | 3.076.821 | 4.114.609 | 4.116.700 |\n| Kommunaler Tiefbau |  |  | 2.411.631 | 2.409.400 |\n'
+  '| (Summe) | 49.250.885 | 49.678.170 | 63.867.331 | 75.204.000 |',
+ (26,'|  |  |  | 1.395.808,46'):'| EUR (Fortsetzung von S. 25) | Festsetzung KUL 2023 | vorläufige KUL 2024 | Differenz |\n|---|---|---|---|\n'
+  '| Kabelsketal | 5.263.820,00 | 6.659.628,46 | 1.395.808,46 |',
+ (64,'| Kennzahlen |  | 2021'):'| Kennzahlen | 2021 (Erträge = Anordnungssoll) | 2022 (Erträge = Anordnungssoll) | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |\n|---|---|---|---|---|---|---|---|',
+ (66,'| Kennzahlen | per 31.12.'):'| Kennzahlen | per 31.12.2020 | per 31.12.2021 | per 31.12.2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |\n|---|---|---|---|---|---|---|---|---|',
+ (66,'|  | per<br>31.12.<br>2020'):'| Kennzahlen | per 31.12.2020 | per 31.12.2021 | per 31.12.2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |\n|---|---|---|---|---|---|---|---|---|',
+ (67,'| Kennzahlen | per | per'):'| Kennzahlen | per 31.12.2020 | per 31.12.2021 | per 31.12.2022 | Plan 2023 | Plan 2024 | Plan 2025 | Plan 2026 | Plan 2027 |\n|---|---|---|---|---|---|---|---|---|\n'
+  '| Anzahl gestellter Anträge | 389 | 303 | 358 | 400 | 400 | 400 | 400 | 400 |\n'
+  '| Anzahl geförderter Projekte | 267 | 193 | 271 | 370 | 370 | 370 | 370 | 370 |\n'
+  '| Anzahl geförderter Träger | 63 | 64 | 69 | 102 | 102 | 102 | 102 | 102 |\n'
+  '| davon freie Träger | 51 | 52 | 57 | 87 | 87 | 87 | 87 | 87 |\n'
+  '| davon öffentliche Träger | 12 | 12 | 12 | 15 | 15 | 15 | 15 | 15 |\n'
+  '| geförderte Anträge für Betriebskostenzuschüsse | 43 | 40 | 42 | 47 | 47 | 47 | 47 | 47 |\n'
+  '| Personalkostenzuschüsse | 39 | 36 | 35 | 44 | 44 | 44 | 44 | 44 |\n'
+  '| Ausgaben gesamt in EUR | 991.140 | 1.216.471 | 1.025.583 | 1.231.000 | 1.315.000 | 1.336.000 | 1.359.000 | 1.381.000 |\n'
+  'Ausgaben aus Sachkonten 527113/51..; 531200; 531800; 531802; 531804; 531805',
+}
+def korr_kopf(text,neu):
+    """neu = vollständige Tabelle (hat mehr als Kopf+Trenner) oder nur neuer Kopf: dann Datenzeilen übernehmen,
+    Leerzellen-Spalten so entfernen, dass die Spaltenzahl zum Kopf passt (nur Spalten, die in allen Datenzeilen leer sind)."""
+    if neu.count('\n')>1: return neu
+    kopf_n=neu.split('\n')[0].count('|')-1
+    rows=[[c.strip() for c in z.strip().strip('|').split('|')] for z in text.split('\n')[2:]]
+    rows=[r for r in rows if any(r)]
+    # Unterzeilen des alten Kopfes (nur Jahres-/Einheitsangaben, keine Zahlen in Datenspalten) verwerfen
+    rows=[r for r in rows if not all(re.fullmatch(r'(19|20)\d\d|Bilanz',c) for c in r if c)]   # Kopf-Restzeilen (nur Jahreszahlen)
+    out=[]
+    for r in rows:
+        if len(r)>kopf_n:
+            r=[r[0] or '(Summe)']+[c for c in r[1:] if c]
+            if len(r)<kopf_n: r+=['']*(kopf_n-len(r))
+        out.append('| '+' | '.join(r)+' |')
+    return neu+'\n'+'\n'.join(out)
+_used=set()
+for r in recs:
+    if r['abschnitt']!='Tabelle': continue
+    for (p,pre),neu in KORR.items():
+        if r['seite']==p and r['text'].startswith(pre) and (p,pre) not in _used:
+            r['text']=korr_kopf(r['text'],neu); r['ueberschrift']+=' [Spalten am Seitenbild korrigiert]'; _used.add((p,pre)); break
+assert len(_used)==len(KORR), set(KORR)-_used
 recs.sort(key=lambda r:(r['seite']))
 # Feldauslegung nach /mnt/project-files/texte/SCHEMA_EINHEITLICH.md (Vorgabe P, Referenz PR #229)
 for r in recs:

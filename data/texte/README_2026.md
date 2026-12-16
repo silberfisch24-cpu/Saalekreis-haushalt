@@ -51,7 +51,7 @@ Zusätzliche 385 Zeilen (gesamt 1.730), gleiche Datei und Felder. `abschnitt` ha
 |---|---|---|
 | Tabellen im Vorbericht S. 19–90, Anlage 3 und NT S. 7–24 | 77 | pdfplumber-Tabellenerkennung, Zeilen wörtlich aus dem Textbereich der Tabelle; Text in Spalte 1, nachgestellte Zahlen je eine Spalte, Kopfzeile ungeteilt. `ueberschrift` = „Tabelle zu: <Abschnitt>“ |
 | Tabellen als Bild (Jugendamt S. 70, 72, 73, 75, 78, 79) | 8 | aus dem Seitenrender von Hand abgeschrieben, `ueberschrift` mit „[aus Bild abgeschrieben]“ |
-| Kennzahlen der Produktblätter | 141 | je Produkt und Kennzahlentabelle eine Markdown-Tabelle aus `data/hh2026/kennzahlen.csv` (Spalte `roh`, 2.951 Werte), `abschnitt` = `Kennzahlen` |
+| Kennzahlen der Produktblätter | 141 | je Produkt und Kennzahlentabelle eine Markdown-Tabelle aus `data/hh2026/kennzahlen.csv` (Spalte `roh`, 2.951 Werte), `abschnitt` = `Tabelle`, `ueberschrift` = „Kennzahlen – <Tabelle>“ (Festlegung Koordinator, SCHEMA_EINHEITLICH) |
 | Produktverantwortung und Personaleinsatz | 148 | Kopfblock der Produktseite vollständig in Originalzeilen (schließt die bisher abgetrennte Spalte „Personaleinsatz“ ein) |
 | Abbildungen | 10 | Titel, Diagrammart, Legende; Werte aus Datenbeschriftung oder Verweis auf die Tabelle mit denselben Werten. Abfallmengen S. 86 „[aus Grafik abgelesen]“ (± 250 t, Teile von der Legende verdeckt) |
 

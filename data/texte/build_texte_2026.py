@@ -249,12 +249,12 @@ for (s, nr, tab), L in KZ.items():
     p = prodrow.get(nr, {})
     rows.append(dict(jahr=2026, dokument='Plan', quelle_pdf=PDF['HH2026_T1'], seite=s, ebene='Produkt',
                      th=p.get('th'), budget=p.get('budget'), amt=p.get('amt'), produkt_nr=nr,
-                     produkt_name=p.get('produkt_name'), abschnitt='Kennzahlen',
+                     produkt_name=p.get('produkt_name'), abschnitt='Tabelle',
                      ueberschrift=f'Kennzahlen – {tab}', text='\n'.join(out)))
 
 # ---------- 9) Produktverantwortung + Personaleinsatz vollständig (zweispaltiger Kopf, Zeilen wie im Original)
 for nr, p in prodrow.items():
-    first = min(r['seite'] for r in rows if r['ebene'] == 'Produkt' and r['produkt_nr'] == nr and r['abschnitt'] != 'Kennzahlen')
+    first = min(r['seite'] for r in rows if r['ebene'] == 'Produkt' and r['produkt_nr'] == nr and not r['ueberschrift'].startswith('Kennzahlen –'))
     L = seite('HH2026_T1', first)
     try:
         a = next(i for i, l in enumerate(L) if l.startswith('Produktverantwortung'))

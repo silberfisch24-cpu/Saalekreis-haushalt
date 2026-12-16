@@ -7,9 +7,8 @@ Entwicklungen in Zahlen und Texten (Schwerpunkte: Stellenplan, Jugendhilfe, nich
 - Rollen & Arbeitsweise (Koordinator + Threads): [`docs/threads/00_THREAD_PROTOKOLL.md`](docs/threads/00_THREAD_PROTOKOLL.md)
 - Stand & Phasen: [`docs/01_PHASENPLAN.md`](docs/01_PHASENPLAN.md)
 - Entscheidungen: [`docs/03_ENTSCHEIDUNGEN.md`](docs/03_ENTSCHEIDUNGEN.md)
-- Historisch (Frühstart, überholt): [`docs/UEBERGABE_CLAUDE_AI_PROJEKT.md`](docs/UEBERGABE_CLAUDE_AI_PROJEKT.md)
+- Archiv (Langfassungen, Nachtschicht, Frühstart): [`docs/archiv/`](docs/archiv/)
 
-**Aktueller Fokus (seit 03.12.2026):** HH 2027 vollständig erfassen und modellieren. Vorjahre: nur Modell vorbereiten, keine
-Datenaufnahme, bis Christian bestätigt, dass alle PDFs korrekt vorliegen (E-007).
+**Aktueller Stand:** siehe [`docs/01_PHASENPLAN.md`](docs/01_PHASENPLAN.md). Datenaufnahme HH 2024–2027 ist freigegeben (E-007).
 
 DB neu bauen: `python3 -I scripts/build_db.py`

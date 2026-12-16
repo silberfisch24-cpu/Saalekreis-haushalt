@@ -3,6 +3,13 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-020 · 16.12.2026 · Aufräumlauf und Größe der Führungsdokumente (Christian, Thread A)
+- **Entscheidung:** Ein Thread „A – Aufräumlauf“ prüft alle 2 Nächte Dateien, Threads, Führungsdokumente, Bearbeitungslisten und
+  Branches auf Ordnung, Konsistenz und Aktualität. Führungsdokumente höchstens 3 KB; längere Historie in `docs/archiv/`.
+  Einmalige Grundreinigung vorab (Christian, Entscheidungskarte 16.12.2026 15:38 Uhr).
+- **Regeln:** archivieren statt löschen; Änderungen nur per PR; Branches nur nach Freigabe löschen; Threads schließt der
+  Koordinator auf Meldung von A; K und Themen mit offener Entscheidung bleiben unberührt. Konzept: `/mnt/project-files/a/KONZEPT_Aufraeumlauf.md`.
+
 ## E-019 · 03.12.2026 · Mehrjährige Darstellung, Jugendhilfe-Reihen und Verteilung auf Gemeinden (Vorgaben Christian, Projektchat)
 > Nachgetragen durch Thread P (Gesamtreview, Auftrag Koordinator); dokumentiert nur, entscheidet nichts neu.
 - **Jugendhilfe (12:27):** je Hilfeart Tabelle und Grafik mit Fallzahlen und Kosten je Fall; Vorjahre werden ergänzt (umgesetzt T3, PR #51/#53).

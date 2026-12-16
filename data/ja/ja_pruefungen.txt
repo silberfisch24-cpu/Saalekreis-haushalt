@@ -11,7 +11,7 @@ OK 2019 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 351200
 OK 2019 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 1413168.96 − 7274420.23 = -5861251.27
 OK 2020 Bilanz 31.12.2019: Summe AKTIVA = Summe PASSIVA: 308807159.0 / 308807159.0
 OK 2020 Bilanz 31.12.2020: Summe AKTIVA = Summe PASSIVA: 318708125.67 / 318708125.67
-OK 2020 Bilanz: Vorjahresspalte 31.12.2019 = Bilanz 2019: 59 Positionen, Abweichungen []
+OK 2020 Bilanz: Vorjahresspalte 31.12.2019 = Bilanz 2019: 60 Positionen, Abweichungen []
 OK 2020 Ergebnisrechnung Plan: Erträge − Aufwendungen = Ergebnis: 359033400.0 − 362636200.0 = -3602800.0
 OK 2020 Ergebnisrechnung Ergebnis: Erträge − Aufwendungen = Ergebnis: 359667261.64 − 349217846.52 = 10449415.12
 OK 2020 Jahresergebnis Ergebnisrechnung = Bilanz Passiva 1.4: 10449415.12 / 10449415.12
@@ -69,7 +69,7 @@ OK 2024 Finanzrechnung Investitionstätigkeit Plan: Ein − Aus = Saldo: 1351210
 OK 2024 Finanzrechnung Investitionstätigkeit Ist: Ein − Aus = Saldo: 12726823.25 − 20636225.43 = -7909402.18
 OK 2024 Finanzrechnung Finanzierungstätigkeit Plan: Ein − Aus = Saldo: 2320000.0 − 4095000.0 = -1775000.0
 OK 2024 Finanzrechnung Finanzierungstätigkeit Ist: Ein − Aus = Saldo: 5255396.12 − 4715924.07 = 539472.05
-OK 2020 Bilanz 31.12.2019 (Abschrift): Teilsummen stimmen: Abweichungen []
-OK 2020 Bilanz 31.12.2020 (Abschrift): Teilsummen stimmen: Abweichungen []
+OK 2020 Bilanz beginn (Abschrift): Teilsummen stimmen: Abweichungen []
+OK 2020 Bilanz ende (Abschrift): Teilsummen stimmen: Abweichungen []
 HINWEIS Druckbild: REG_2020_2021_JA_Jahresabschluss S. 13: „3.4 Rückstellungen für unterlassene Instandhaltungen“ nur ein Betrag gedruckt (4.113.919,73, Spalte 31.12.2019); Spalte 31.12.2021 leer, Wert nicht erfasst
 HINWEIS Druckbild: REG_2023_JA_Jahresabschluss S. 12: „2.3.2 sonstige privatrechtliche Forderungen“ 31.12.2022 gedruckt als „3.249.331.11“ (Punkt statt Komma vor den Cent), gelesen als 3.249.331,11 EUR

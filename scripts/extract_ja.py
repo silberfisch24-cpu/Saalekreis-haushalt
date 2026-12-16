@@ -115,18 +115,47 @@ def finanz(pdf, dok, jahr, out):
                     ab = None
 
 
+# Abschrift 2020 → Bezeichnungen der Bilanzen 2019 und 2021–2024 (Abschnitt, Positionen)
+GLEICHNAMIG = {
+    ("Aktiva", "1"): ("Aktiva", ["Summe: Anlagevermögen"]),
+    ("Aktiva", "1.1"): ("Aktiva", ["1.1 Immaterielles Vermögen", "Summe: Immaterielles Vermögen"]),
+    ("Aktiva", "1.2"): ("Aktiva", ["Summe: Sachanlagevermögen"]),
+    ("Aktiva", "1.3"): ("Aktiva", ["Summe: Finanzanlagen"]),
+    ("Aktiva", "2"): ("Aktiva", ["Summe: Umlaufvermögen"]),
+    ("Aktiva", "3"): ("Aktiva", ["3. aktive Rechnungsabgrenzungsposten"]),
+    ("Passiva", "4"): ("Aktiva", ["4. nicht durch Eigenkapital gedeckter Fehlbetrag"]),  # 2020 auf der Passivseite gedruckt
+    ("Passiva", "1"): ("Passiva", ["Summe: Eigenkapital"]),
+    ("Passiva", "2"): ("Passiva", ["Summe: Sonderposten"]),
+    ("Passiva", "3"): ("Passiva", ["Summe: Rückstellungen"]),
+    ("Passiva", "4V"): ("Passiva", ["Summe: Verbindlichkeiten"]),
+    ("Passiva", "5"): ("Passiva", ["5. passive Rechnungsabgrenzungsposten"]),
+}
+
+
 def bilanz_abschrift(out):
     """Vermögensrechnung 2020 (JA 2020/21 Anlage 8, S. 50–52) ist nur als Bild gedruckt: Abschrift von Hand in
     data/ja/abschrift/vermoegensrechnung_2020.csv, gesichert durch Teilsummen, Aktiva = Passiva und den Abgleich
     der Anfangsspalte mit der Bilanz 31.12.2019 (Prüfungen unten)."""
+    # Unterpositionen: Bezeichnung wie in der Bilanz 2019 (gleiche Positionsnummer), damit Zeitreihen 2020 finden
+    namen19 = {}
+    for r in out:
+        m = re.match(r"^(\d+(?:\.\d+)+) ", r["position"])
+        if r["ja_jahr"] == 2019 and r["rechenwerk"] == "Bilanz" and m:
+            namen19[(r["abschnitt"], m.group(1))] = r["position"]
     f = OUT / "abschrift" / "vermoegensrechnung_2020.csv"
     with open(f, encoding="utf-8") as fh:
         for r in csv.DictReader(fh, delimiter=";"):
-            pos = f"Summe {r['abschnitt'].upper()}" if r["nr"] == "Summe" else f"{r['nr']} {r['position']}"
-            for sp, v in (("31.12.2019", r["beginn"]), ("31.12.2020", r["ende"])):
-                out.append(dict(ja_jahr=2020, rechenwerk="Bilanz", abschnitt=r["abschnitt"], position=pos, spalte=sp,
-                                betrag_eur=zahl(v), dokument_id="REG_2020_2021_JA_Jahresabschluss", seite=int(r["seite"]),
-                                roh=v, verfahren="Abschrift Bild"))
+            ab = r["abschnitt"]
+            pos = f"Summe {ab.upper()}" if r["nr"] == "Summe" else namen19.get((ab, r["nr"]), f"{r['nr']} {r['position']}")
+            namen = [pos]
+            nr = "4V" if (ab, r["nr"]) == ("Passiva", "4") and r["position"].startswith("Verbindlichkeiten") else r["nr"]
+            if (ab, nr) in GLEICHNAMIG:  # Hauptposten wie in den übrigen Jahren benennen (Hinweis P zu #224)
+                ab, namen = GLEICHNAMIG[(ab, nr)]
+            for name in namen:
+                for sp, v in (("31.12.2019", r["beginn"]), ("31.12.2020", r["ende"])):
+                    out.append(dict(ja_jahr=2020, rechenwerk="Bilanz", abschnitt=ab, position=name, spalte=sp,
+                                    betrag_eur=zahl(v), dokument_id="REG_2020_2021_JA_Jahresabschluss", seite=int(r["seite"]),
+                                    roh=v, verfahren="Abschrift Bild"))
 
 
 def main():
@@ -178,15 +207,15 @@ def main():
             for sp in ("Plan", "Ist"):
                 e, a, x = (v.get((j, "Finanzrechnung", ab_, k, f"{sp} {j}")) for k in ("Einzahlungen", "Auszahlungen", "Saldo"))
                 pr.append((f"{j} Finanzrechnung {ab_} {sp}: Ein − Aus = Saldo", None not in (e, a, x) and abs(e - a - x) < 0.01, f"{e} − {a} = {x}"))
-    # Abschrift 2020: Teilsummen (Position = Summe der direkten Unterpositionen)
-    for sp in ("31.12.2019", "31.12.2020"):
-        d = bil(2020, sp); fehl = []
-        for (ab_, p), x in d.items():
-            if p.startswith("Summe"):
-                continue
-            ks = [k for k in d if k[0] == ab_ and k[1].startswith(p + ".") and k[1].count(".") == p.count(".") + 1]
-            if ks and abs(sum(d[k] for k in ks) - x) > 0.005:
-                fehl.append(p)
+    # Abschrift 2020: Teilsummen (Position = Summe der direkten Unterpositionen), direkt aus der Abschrift
+    with open(OUT / "abschrift" / "vermoegensrechnung_2020.csv", encoding="utf-8") as fh:
+        ab_rows = list(csv.DictReader(fh, delimiter=";"))
+    for sp in ("beginn", "ende"):
+        d = {(r["abschnitt"], r["nr"]): zahl(r[sp]) for r in ab_rows
+             if r["nr"] != "Summe" and not r["position"].startswith("Nicht durch Eigenkapital")}
+        fehl = [p for (ab_, p), x in d.items()
+                if (ks := [k for k in d if k[0] == ab_ and k[1].startswith(p + ".") and k[1].count(".") == p.count(".") + 1])
+                and abs(sum(d[k] for k in ks) - x) > 0.005]
         pr.append((f"2020 Bilanz {sp} (Abschrift): Teilsummen stimmen", not fehl, f"Abweichungen {fehl}"))
     with open(OUT / "ja_pruefungen.txt", "w", encoding="utf-8") as fh:
         for b, ok, d in pr:

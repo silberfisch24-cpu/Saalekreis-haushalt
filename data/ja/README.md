@@ -17,7 +17,7 @@ abgeschrieben (keine OCR-Werte); `Textebene (von Hand übertragen)` = Textebene,
 
 ## Abschriften und ihre Absicherung
 
-- **Bilanz 31.12.2020** (Vermögensrechnung 2020, JA 2020/21 Anlage 8, S. 50–52, nur Bild): alle Teilsummen stimmen,
+- **Bilanz 31.12.2020** (Vermögensrechnung 2020, JA 2020/21 Anlage 8, S. 50–52, nur Bild): Bezeichnungen wie Bilanz 2019 (Hauptposten als „Summe: …“), alle Teilsummen stimmen,
   Aktiva = Passiva, Anfangsspalte = Bilanz 31.12.2019 (59 Positionen), Jahresergebnis = Ergebnisrechnung 2020.
 - **Anlage 3 2021–2024** (nur Bild): Restlaufzeiten = Endbestand je Zeile, Zeilen = Summe je Spalte,
   Anfangs- und Endbestand = Bilanz Passiva 4.1–4.7 und Summe Verbindlichkeiten.

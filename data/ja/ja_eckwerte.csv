@@ -922,30 +922,32 @@ ja_jahr;rechenwerk;abschnitt;position;spalte;betrag_eur;dokument_id;seite;roh;ve
 2024;Finanzrechnung;Finanzierungstätigkeit;Auszahlungen;Ist 2024;4715924.07;REG_2024_JA_Jahresabschluss;95;4.715.924,07;Textebene
 2024;Finanzrechnung;Finanzierungstätigkeit;Saldo;Plan 2024;-1775000.0;REG_2024_JA_Jahresabschluss;95;-1.775.000,00;Textebene
 2024;Finanzrechnung;Finanzierungstätigkeit;Saldo;Ist 2024;539472.05;REG_2024_JA_Jahresabschluss;95;539.472,05;Textebene
-2020;Bilanz;Aktiva;1 Anlagevermögen;31.12.2019;230569980.74;REG_2020_2021_JA_Jahresabschluss;50;230.569.980,74;Abschrift Bild
-2020;Bilanz;Aktiva;1 Anlagevermögen;31.12.2020;231892423.9;REG_2020_2021_JA_Jahresabschluss;50;231.892.423,90;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Anlagevermögen;31.12.2019;230569980.74;REG_2020_2021_JA_Jahresabschluss;50;230.569.980,74;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Anlagevermögen;31.12.2020;231892423.9;REG_2020_2021_JA_Jahresabschluss;50;231.892.423,90;Abschrift Bild
 2020;Bilanz;Aktiva;1.1 Immaterielles Vermögen;31.12.2019;5384550.62;REG_2020_2021_JA_Jahresabschluss;50;5.384.550,62;Abschrift Bild
 2020;Bilanz;Aktiva;1.1 Immaterielles Vermögen;31.12.2020;6353256.95;REG_2020_2021_JA_Jahresabschluss;50;6.353.256,95;Abschrift Bild
-2020;Bilanz;Aktiva;1.2 Sachanlagevermögen;31.12.2019;203980035.38;REG_2020_2021_JA_Jahresabschluss;50;203.980.035,38;Abschrift Bild
-2020;Bilanz;Aktiva;1.2 Sachanlagevermögen;31.12.2020;204344886.35;REG_2020_2021_JA_Jahresabschluss;50;204.344.886,35;Abschrift Bild
-2020;Bilanz;Aktiva;1.2.1 unbebaute Grundstücke und grundstücksgleiche Rechte;31.12.2019;332195.55;REG_2020_2021_JA_Jahresabschluss;50;332.195,55;Abschrift Bild
-2020;Bilanz;Aktiva;1.2.1 unbebaute Grundstücke und grundstücksgleiche Rechte;31.12.2020;349492.35;REG_2020_2021_JA_Jahresabschluss;50;349.492,35;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Immaterielles Vermögen;31.12.2019;5384550.62;REG_2020_2021_JA_Jahresabschluss;50;5.384.550,62;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Immaterielles Vermögen;31.12.2020;6353256.95;REG_2020_2021_JA_Jahresabschluss;50;6.353.256,95;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Sachanlagevermögen;31.12.2019;203980035.38;REG_2020_2021_JA_Jahresabschluss;50;203.980.035,38;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Sachanlagevermögen;31.12.2020;204344886.35;REG_2020_2021_JA_Jahresabschluss;50;204.344.886,35;Abschrift Bild
+2020;Bilanz;Aktiva;1.2.1 unbebaute Grundstücke u. grundstücksgleiche Rechte;31.12.2019;332195.55;REG_2020_2021_JA_Jahresabschluss;50;332.195,55;Abschrift Bild
+2020;Bilanz;Aktiva;1.2.1 unbebaute Grundstücke u. grundstücksgleiche Rechte;31.12.2020;349492.35;REG_2020_2021_JA_Jahresabschluss;50;349.492,35;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.2 bebaute Grundstücke und grundstücksgleiche Rechte;31.12.2019;111994524.23;REG_2020_2021_JA_Jahresabschluss;50;111.994.524,23;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.2 bebaute Grundstücke und grundstücksgleiche Rechte;31.12.2020;109608789.71;REG_2020_2021_JA_Jahresabschluss;50;109.608.789,71;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.3 Infrastrukturvermögen;31.12.2019;67644295.52;REG_2020_2021_JA_Jahresabschluss;50;67.644.295,52;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.3 Infrastrukturvermögen;31.12.2020;66186275.44;REG_2020_2021_JA_Jahresabschluss;50;66.186.275,44;Abschrift Bild
-2020;Bilanz;Aktiva;1.2.4 Bauten auf fremden Grund und Boden;31.12.2019;20857.67;REG_2020_2021_JA_Jahresabschluss;50;20.857,67;Abschrift Bild
-2020;Bilanz;Aktiva;1.2.4 Bauten auf fremden Grund und Boden;31.12.2020;17878.91;REG_2020_2021_JA_Jahresabschluss;50;17.878,91;Abschrift Bild
+2020;Bilanz;Aktiva;1.2.4 Bauten auf fremdem Grund und Boden;31.12.2019;20857.67;REG_2020_2021_JA_Jahresabschluss;50;20.857,67;Abschrift Bild
+2020;Bilanz;Aktiva;1.2.4 Bauten auf fremdem Grund und Boden;31.12.2020;17878.91;REG_2020_2021_JA_Jahresabschluss;50;17.878,91;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.5 Kunstgegenstände, Kulturdenkmäler;31.12.2019;3739351.71;REG_2020_2021_JA_Jahresabschluss;50;3.739.351,71;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.5 Kunstgegenstände, Kulturdenkmäler;31.12.2020;3743694.71;REG_2020_2021_JA_Jahresabschluss;50;3.743.694,71;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.6 Maschinen und technische Anlagen, Fahrzeuge;31.12.2019;1501084.89;REG_2020_2021_JA_Jahresabschluss;50;1.501.084,89;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.6 Maschinen und technische Anlagen, Fahrzeuge;31.12.2020;1473006.81;REG_2020_2021_JA_Jahresabschluss;50;1.473.006,81;Abschrift Bild
-2020;Bilanz;Aktiva;1.2.7 Betriebsvorrichtungen, Betriebs- und Geschäftsausstattung, Nutzpflanzungen und Nutztiere;31.12.2019;8275969.29;REG_2020_2021_JA_Jahresabschluss;50;8.275.969,29;Abschrift Bild
-2020;Bilanz;Aktiva;1.2.7 Betriebsvorrichtungen, Betriebs- und Geschäftsausstattung, Nutzpflanzungen und Nutztiere;31.12.2020;8308272.4;REG_2020_2021_JA_Jahresabschluss;50;8.308.272,40;Abschrift Bild
+2020;Bilanz;Aktiva;1.2.7 Betriebs- und Geschäftsausstattung;31.12.2019;8275969.29;REG_2020_2021_JA_Jahresabschluss;50;8.275.969,29;Abschrift Bild
+2020;Bilanz;Aktiva;1.2.7 Betriebs- und Geschäftsausstattung;31.12.2020;8308272.4;REG_2020_2021_JA_Jahresabschluss;50;8.308.272,40;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.8 geleistete Anzahlungen, Anlagen im Bau;31.12.2019;10471756.52;REG_2020_2021_JA_Jahresabschluss;50;10.471.756,52;Abschrift Bild
 2020;Bilanz;Aktiva;1.2.8 geleistete Anzahlungen, Anlagen im Bau;31.12.2020;14657476.02;REG_2020_2021_JA_Jahresabschluss;50;14.657.476,02;Abschrift Bild
-2020;Bilanz;Aktiva;1.3 Finanzanlagevermögen;31.12.2019;21205394.74;REG_2020_2021_JA_Jahresabschluss;50;21.205.394,74;Abschrift Bild
-2020;Bilanz;Aktiva;1.3 Finanzanlagevermögen;31.12.2020;21194280.6;REG_2020_2021_JA_Jahresabschluss;50;21.194.280,60;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Finanzanlagen;31.12.2019;21205394.74;REG_2020_2021_JA_Jahresabschluss;50;21.205.394,74;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Finanzanlagen;31.12.2020;21194280.6;REG_2020_2021_JA_Jahresabschluss;50;21.194.280,60;Abschrift Bild
 2020;Bilanz;Aktiva;1.3.1 Anteile an verbundenen Unternehmen;31.12.2019;19639867.88;REG_2020_2021_JA_Jahresabschluss;50;19.639.867,88;Abschrift Bild
 2020;Bilanz;Aktiva;1.3.1 Anteile an verbundenen Unternehmen;31.12.2020;19639867.88;REG_2020_2021_JA_Jahresabschluss;50;19.639.867,88;Abschrift Bild
 2020;Bilanz;Aktiva;1.3.2 Beteiligungen;31.12.2019;465944.5;REG_2020_2021_JA_Jahresabschluss;50;465.944,50;Abschrift Bild
@@ -956,8 +958,8 @@ ja_jahr;rechenwerk;abschnitt;position;spalte;betrag_eur;dokument_id;seite;roh;ve
 2020;Bilanz;Aktiva;1.3.4 Ausleihungen;31.12.2020;1088467.22;REG_2020_2021_JA_Jahresabschluss;50;1.088.467,22;Abschrift Bild
 2020;Bilanz;Aktiva;1.3.5 Wertpapiere;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;50;0,00;Abschrift Bild
 2020;Bilanz;Aktiva;1.3.5 Wertpapiere;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;50;0,00;Abschrift Bild
-2020;Bilanz;Aktiva;2 Umlaufvermögen;31.12.2019;70928280.82;REG_2020_2021_JA_Jahresabschluss;50;70.928.280,82;Abschrift Bild
-2020;Bilanz;Aktiva;2 Umlaufvermögen;31.12.2020;79497005.26;REG_2020_2021_JA_Jahresabschluss;50;79.497.005,26;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Umlaufvermögen;31.12.2019;70928280.82;REG_2020_2021_JA_Jahresabschluss;50;70.928.280,82;Abschrift Bild
+2020;Bilanz;Aktiva;Summe: Umlaufvermögen;31.12.2020;79497005.26;REG_2020_2021_JA_Jahresabschluss;50;79.497.005,26;Abschrift Bild
 2020;Bilanz;Aktiva;2.1 Vorräte;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;50;0,00;Abschrift Bild
 2020;Bilanz;Aktiva;2.1 Vorräte;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;50;0,00;Abschrift Bild
 2020;Bilanz;Aktiva;2.2 öffentlich-rechtliche Forderungen;31.12.2019;29228370.52;REG_2020_2021_JA_Jahresabschluss;50;29.228.370,52;Abschrift Bild
@@ -966,8 +968,8 @@ ja_jahr;rechenwerk;abschnitt;position;spalte;betrag_eur;dokument_id;seite;roh;ve
 2020;Bilanz;Aktiva;2.2.1 öffentlich-rechtliche Forderungen aus Dienstleistungen;31.12.2020;1386051.16;REG_2020_2021_JA_Jahresabschluss;50;1.386.051,16;Abschrift Bild
 2020;Bilanz;Aktiva;2.2.2 sonstige öffentlich-rechtliche Forderungen;31.12.2019;28410899.04;REG_2020_2021_JA_Jahresabschluss;50;28.410.899,04;Abschrift Bild
 2020;Bilanz;Aktiva;2.2.2 sonstige öffentlich-rechtliche Forderungen;31.12.2020;28631483.66;REG_2020_2021_JA_Jahresabschluss;50;28.631.483,66;Abschrift Bild
-2020;Bilanz;Aktiva;2.3 privatrechtliche Forderungen, sonstige Vermögensgegenstände;31.12.2019;2848648.87;REG_2020_2021_JA_Jahresabschluss;50;2.848.648,87;Abschrift Bild
-2020;Bilanz;Aktiva;2.3 privatrechtliche Forderungen, sonstige Vermögensgegenstände;31.12.2020;4471733.5;REG_2020_2021_JA_Jahresabschluss;50;4.471.733,50;Abschrift Bild
+2020;Bilanz;Aktiva;2.3 privatrechtliche Forderungen, sonstige Vermögens- gegenstände;31.12.2019;2848648.87;REG_2020_2021_JA_Jahresabschluss;50;2.848.648,87;Abschrift Bild
+2020;Bilanz;Aktiva;2.3 privatrechtliche Forderungen, sonstige Vermögens- gegenstände;31.12.2020;4471733.5;REG_2020_2021_JA_Jahresabschluss;50;4.471.733,50;Abschrift Bild
 2020;Bilanz;Aktiva;2.3.1 privatrechtliche Forderungen aus Lieferungen und Leistungen;31.12.2019;438559.7;REG_2020_2021_JA_Jahresabschluss;50;438.559,70;Abschrift Bild
 2020;Bilanz;Aktiva;2.3.1 privatrechtliche Forderungen aus Lieferungen und Leistungen;31.12.2020;411677.17;REG_2020_2021_JA_Jahresabschluss;50;411.677,17;Abschrift Bild
 2020;Bilanz;Aktiva;2.3.2 sonstige privatrechtliche Forderungen;31.12.2019;2410089.17;REG_2020_2021_JA_Jahresabschluss;50;2.410.089,17;Abschrift Bild
@@ -982,30 +984,30 @@ ja_jahr;rechenwerk;abschnitt;position;spalte;betrag_eur;dokument_id;seite;roh;ve
 2020;Bilanz;Aktiva;2.4.2 sonstige Einlagen;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;50;0,00;Abschrift Bild
 2020;Bilanz;Aktiva;2.4.3 Bargeld;31.12.2019;305570.26;REG_2020_2021_JA_Jahresabschluss;50;305.570,26;Abschrift Bild
 2020;Bilanz;Aktiva;2.4.3 Bargeld;31.12.2020;247578.62;REG_2020_2021_JA_Jahresabschluss;50;247.578,62;Abschrift Bild
-2020;Bilanz;Aktiva;3 Aktive Rechnungsabgrenzungsposten;31.12.2019;7308897.44;REG_2020_2021_JA_Jahresabschluss;50;7.308.897,44;Abschrift Bild
-2020;Bilanz;Aktiva;3 Aktive Rechnungsabgrenzungsposten;31.12.2020;7318696.51;REG_2020_2021_JA_Jahresabschluss;50;7.318.696,51;Abschrift Bild
+2020;Bilanz;Aktiva;3. aktive Rechnungsabgrenzungsposten;31.12.2019;7308897.44;REG_2020_2021_JA_Jahresabschluss;50;7.308.897,44;Abschrift Bild
+2020;Bilanz;Aktiva;3. aktive Rechnungsabgrenzungsposten;31.12.2020;7318696.51;REG_2020_2021_JA_Jahresabschluss;50;7.318.696,51;Abschrift Bild
 2020;Bilanz;Aktiva;Summe AKTIVA;31.12.2019;308807159.0;REG_2020_2021_JA_Jahresabschluss;50;308.807.159,00;Abschrift Bild
 2020;Bilanz;Aktiva;Summe AKTIVA;31.12.2020;318708125.67;REG_2020_2021_JA_Jahresabschluss;50;318.708.125,67;Abschrift Bild
-2020;Bilanz;Passiva;4 Nicht durch Eigenkapital gedeckter Fehlbetrag;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
-2020;Bilanz;Passiva;4 Nicht durch Eigenkapital gedeckter Fehlbetrag;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
-2020;Bilanz;Passiva;1 Eigenkapital;31.12.2019;113878566.35;REG_2020_2021_JA_Jahresabschluss;51;113.878.566,35;Abschrift Bild
-2020;Bilanz;Passiva;1 Eigenkapital;31.12.2020;124407871.47;REG_2020_2021_JA_Jahresabschluss;51;124.407.871,47;Abschrift Bild
+2020;Bilanz;Aktiva;4. nicht durch Eigenkapital gedeckter Fehlbetrag;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
+2020;Bilanz;Aktiva;4. nicht durch Eigenkapital gedeckter Fehlbetrag;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
+2020;Bilanz;Passiva;Summe: Eigenkapital;31.12.2019;113878566.35;REG_2020_2021_JA_Jahresabschluss;51;113.878.566,35;Abschrift Bild
+2020;Bilanz;Passiva;Summe: Eigenkapital;31.12.2020;124407871.47;REG_2020_2021_JA_Jahresabschluss;51;124.407.871,47;Abschrift Bild
 2020;Bilanz;Passiva;1.1 Rücklagen;31.12.2019;106807232.79;REG_2020_2021_JA_Jahresabschluss;51;106.807.232,79;Abschrift Bild
 2020;Bilanz;Passiva;1.1 Rücklagen;31.12.2020;108872740.03;REG_2020_2021_JA_Jahresabschluss;51;108.872.740,03;Abschrift Bild
 2020;Bilanz;Passiva;1.1.1 Rücklage aus der Eröffnungsbilanz;31.12.2019;48145335.48;REG_2020_2021_JA_Jahresabschluss;51;48.145.335,48;Abschrift Bild
 2020;Bilanz;Passiva;1.1.1 Rücklage aus der Eröffnungsbilanz;31.12.2020;48225225.48;REG_2020_2021_JA_Jahresabschluss;51;48.225.225,48;Abschrift Bild
-2020;Bilanz;Passiva;1.1.2 Rücklagen aus Überschüssen des ordentlichen Ergebnisses;31.12.2019;57945736.85;REG_2020_2021_JA_Jahresabschluss;51;57.945.736,85;Abschrift Bild
-2020;Bilanz;Passiva;1.1.2 Rücklagen aus Überschüssen des ordentlichen Ergebnisses;31.12.2020;59931354.09;REG_2020_2021_JA_Jahresabschluss;51;59.931.354,09;Abschrift Bild
-2020;Bilanz;Passiva;1.1.3 Rücklagen aus Überschüssen des außerordentlichen Ergebnisses;31.12.2019;716160.46;REG_2020_2021_JA_Jahresabschluss;51;716.160,46;Abschrift Bild
-2020;Bilanz;Passiva;1.1.3 Rücklagen aus Überschüssen des außerordentlichen Ergebnisses;31.12.2020;716160.46;REG_2020_2021_JA_Jahresabschluss;51;716.160,46;Abschrift Bild
+2020;Bilanz;Passiva;1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses;31.12.2019;57945736.85;REG_2020_2021_JA_Jahresabschluss;51;57.945.736,85;Abschrift Bild
+2020;Bilanz;Passiva;1.1.2 Rücklage aus Überschüssen des ordentlichen Ergebnisses;31.12.2020;59931354.09;REG_2020_2021_JA_Jahresabschluss;51;59.931.354,09;Abschrift Bild
+2020;Bilanz;Passiva;1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses;31.12.2019;716160.46;REG_2020_2021_JA_Jahresabschluss;51;716.160,46;Abschrift Bild
+2020;Bilanz;Passiva;1.1.3 Rücklagen aus Überschüssen des außerordentl. Ergebnisses;31.12.2020;716160.46;REG_2020_2021_JA_Jahresabschluss;51;716.160,46;Abschrift Bild
 2020;Bilanz;Passiva;1.2 Sonderrücklagen;31.12.2019;4173365.9;REG_2020_2021_JA_Jahresabschluss;51;4.173.365,90;Abschrift Bild
 2020;Bilanz;Passiva;1.2 Sonderrücklagen;31.12.2020;5085716.32;REG_2020_2021_JA_Jahresabschluss;51;5.085.716,32;Abschrift Bild
-2020;Bilanz;Passiva;1.3 Fehlbetragsvortrag;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
-2020;Bilanz;Passiva;1.3 Fehlbetragsvortrag;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
+2020;Bilanz;Passiva;1.3 Ergebnisvortrag;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
+2020;Bilanz;Passiva;1.3 Ergebnisvortrag;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
 2020;Bilanz;Passiva;1.4 Jahresergebnis (Jahresüberschuss/Jahresfehlbetrag);31.12.2019;2897967.66;REG_2020_2021_JA_Jahresabschluss;51;2.897.967,66;Abschrift Bild
 2020;Bilanz;Passiva;1.4 Jahresergebnis (Jahresüberschuss/Jahresfehlbetrag);31.12.2020;10449415.12;REG_2020_2021_JA_Jahresabschluss;51;10.449.415,12;Abschrift Bild
-2020;Bilanz;Passiva;2 Sonderposten;31.12.2019;119437770.25;REG_2020_2021_JA_Jahresabschluss;51;119.437.770,25;Abschrift Bild
-2020;Bilanz;Passiva;2 Sonderposten;31.12.2020;123345887.01;REG_2020_2021_JA_Jahresabschluss;51;123.345.887,01;Abschrift Bild
+2020;Bilanz;Passiva;Summe: Sonderposten;31.12.2019;119437770.25;REG_2020_2021_JA_Jahresabschluss;51;119.437.770,25;Abschrift Bild
+2020;Bilanz;Passiva;Summe: Sonderposten;31.12.2020;123345887.01;REG_2020_2021_JA_Jahresabschluss;51;123.345.887,01;Abschrift Bild
 2020;Bilanz;Passiva;2.1 Sonderposten aus Zuwendungen;31.12.2019;85269525.96;REG_2020_2021_JA_Jahresabschluss;51;85.269.525,96;Abschrift Bild
 2020;Bilanz;Passiva;2.1 Sonderposten aus Zuwendungen;31.12.2020;87276283.03;REG_2020_2021_JA_Jahresabschluss;51;87.276.283,03;Abschrift Bild
 2020;Bilanz;Passiva;2.2 Sonderposten aus Beiträgen;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
@@ -1016,8 +1018,8 @@ ja_jahr;rechenwerk;abschnitt;position;spalte;betrag_eur;dokument_id;seite;roh;ve
 2020;Bilanz;Passiva;2.4 Sonderposten aus Anzahlungen;31.12.2020;21213369.09;REG_2020_2021_JA_Jahresabschluss;51;21.213.369,09;Abschrift Bild
 2020;Bilanz;Passiva;2.5 sonstige Sonderposten;31.12.2019;14356771.89;REG_2020_2021_JA_Jahresabschluss;51;14.356.771,89;Abschrift Bild
 2020;Bilanz;Passiva;2.5 sonstige Sonderposten;31.12.2020;13829442.04;REG_2020_2021_JA_Jahresabschluss;51;13.829.442,04;Abschrift Bild
-2020;Bilanz;Passiva;3 Rückstellungen;31.12.2019;10432114.89;REG_2020_2021_JA_Jahresabschluss;51;10.432.114,89;Abschrift Bild
-2020;Bilanz;Passiva;3 Rückstellungen;31.12.2020;6792271.41;REG_2020_2021_JA_Jahresabschluss;51;6.792.271,41;Abschrift Bild
+2020;Bilanz;Passiva;Summe: Rückstellungen;31.12.2019;10432114.89;REG_2020_2021_JA_Jahresabschluss;51;10.432.114,89;Abschrift Bild
+2020;Bilanz;Passiva;Summe: Rückstellungen;31.12.2020;6792271.41;REG_2020_2021_JA_Jahresabschluss;51;6.792.271,41;Abschrift Bild
 2020;Bilanz;Passiva;3.1 Rückstellungen für Pensionen und Beihilfen;31.12.2019;598163.0;REG_2020_2021_JA_Jahresabschluss;51;598.163,00;Abschrift Bild
 2020;Bilanz;Passiva;3.1 Rückstellungen für Pensionen und Beihilfen;31.12.2020;607025.0;REG_2020_2021_JA_Jahresabschluss;51;607.025,00;Abschrift Bild
 2020;Bilanz;Passiva;3.2 Rückstellungen für die Rekultivierung und Nachsorge von Abfalldeponien;31.12.2019;1566901.04;REG_2020_2021_JA_Jahresabschluss;51;1.566.901,04;Abschrift Bild
@@ -1028,22 +1030,22 @@ ja_jahr;rechenwerk;abschnitt;position;spalte;betrag_eur;dokument_id;seite;roh;ve
 2020;Bilanz;Passiva;3.4 Rückstellungen für unterlassene Instandhaltungen;31.12.2020;1700557.95;REG_2020_2021_JA_Jahresabschluss;51;1.700.557,95;Abschrift Bild
 2020;Bilanz;Passiva;3.5 sonstige Rückstellungen;31.12.2019;4153131.12;REG_2020_2021_JA_Jahresabschluss;51;4.153.131,12;Abschrift Bild
 2020;Bilanz;Passiva;3.5 sonstige Rückstellungen;31.12.2020;2947222.27;REG_2020_2021_JA_Jahresabschluss;51;2.947.222,27;Abschrift Bild
-2020;Bilanz;Passiva;3.5.1 Verdienstzahlungen in der Freistellungsphase im Rahmen der ATZ, abzugeltender Urlaubsanspruch u. ähnl.;31.12.2019;1092156.51;REG_2020_2021_JA_Jahresabschluss;51;1.092.156,51;Abschrift Bild
-2020;Bilanz;Passiva;3.5.1 Verdienstzahlungen in der Freistellungsphase im Rahmen der ATZ, abzugeltender Urlaubsanspruch u. ähnl.;31.12.2020;1229680.35;REG_2020_2021_JA_Jahresabschluss;51;1.229.680,35;Abschrift Bild
-2020;Bilanz;Passiva;3.5.2 ungewisse Verbindlichkeiten im Rahmen des Finanzausgleichs und aus Steuer- und Sonderabgabeschuldverhältnissen;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
-2020;Bilanz;Passiva;3.5.2 ungewisse Verbindlichkeiten im Rahmen des Finanzausgleichs und aus Steuer- und Sonderabgabeschuldverhältnissen;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
+2020;Bilanz;Passiva;3.5.1 Rückstellung aus Altersteilzeit, abzugeltender Urlaubsanspruch aufgrund längerfristiger Erkrankung und ähnliche Maßnahmen;31.12.2019;1092156.51;REG_2020_2021_JA_Jahresabschluss;51;1.092.156,51;Abschrift Bild
+2020;Bilanz;Passiva;3.5.1 Rückstellung aus Altersteilzeit, abzugeltender Urlaubsanspruch aufgrund längerfristiger Erkrankung und ähnliche Maßnahmen;31.12.2020;1229680.35;REG_2020_2021_JA_Jahresabschluss;51;1.229.680,35;Abschrift Bild
+2020;Bilanz;Passiva;3.5.2 ungewisse Verbindlichkeiten des Finanzausgleichs und aus Steuer- und Sonderabgabenschuldverhältnissen;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
+2020;Bilanz;Passiva;3.5.2 ungewisse Verbindlichkeiten des Finanzausgleichs und aus Steuer- und Sonderabgabenschuldverhältnissen;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
 2020;Bilanz;Passiva;3.5.3 drohende Verpflichtungen aus anhängigen Gerichtsverfahren;31.12.2019;102100.22;REG_2020_2021_JA_Jahresabschluss;51;102.100,22;Abschrift Bild
 2020;Bilanz;Passiva;3.5.3 drohende Verpflichtungen aus anhängigen Gerichtsverfahren;31.12.2020;140017.9;REG_2020_2021_JA_Jahresabschluss;51;140.017,90;Abschrift Bild
-2020;Bilanz;Passiva;3.5.4 drohende Verluste aus schwebenden Geschäften und laufenden Verfahren;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
-2020;Bilanz;Passiva;3.5.4 drohende Verluste aus schwebenden Geschäften und laufenden Verfahren;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
-2020;Bilanz;Passiva;3.5.5 sonstige Verpflichtungen gegenüber Dritten oder aufgrund von Rechtsvorschriften;31.12.2019;2958874.39;REG_2020_2021_JA_Jahresabschluss;51;2.958.874,39;Abschrift Bild
-2020;Bilanz;Passiva;3.5.5 sonstige Verpflichtungen gegenüber Dritten oder aufgrund von Rechtsvorschriften;31.12.2020;1577524.02;REG_2020_2021_JA_Jahresabschluss;51;1.577.524,02;Abschrift Bild
-2020;Bilanz;Passiva;4 Verbindlichkeiten;31.12.2019;58381977.02;REG_2020_2021_JA_Jahresabschluss;51;58.381.977,02;Abschrift Bild
-2020;Bilanz;Passiva;4 Verbindlichkeiten;31.12.2020;55768500.66;REG_2020_2021_JA_Jahresabschluss;51;55.768.500,66;Abschrift Bild
+2020;Bilanz;Passiva;3.5.4 drohende Verluste aus schwebenden Geschäften;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
+2020;Bilanz;Passiva;3.5.4 drohende Verluste aus schwebenden Geschäften;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
+2020;Bilanz;Passiva;3.5.5 sonstige Verpflichtungen gegenüber Dritten oder aufgrund von Rechtsvorschrift;31.12.2019;2958874.39;REG_2020_2021_JA_Jahresabschluss;51;2.958.874,39;Abschrift Bild
+2020;Bilanz;Passiva;3.5.5 sonstige Verpflichtungen gegenüber Dritten oder aufgrund von Rechtsvorschrift;31.12.2020;1577524.02;REG_2020_2021_JA_Jahresabschluss;51;1.577.524,02;Abschrift Bild
+2020;Bilanz;Passiva;Summe: Verbindlichkeiten;31.12.2019;58381977.02;REG_2020_2021_JA_Jahresabschluss;51;58.381.977,02;Abschrift Bild
+2020;Bilanz;Passiva;Summe: Verbindlichkeiten;31.12.2020;55768500.66;REG_2020_2021_JA_Jahresabschluss;51;55.768.500,66;Abschrift Bild
 2020;Bilanz;Passiva;4.1 Anleihen;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
 2020;Bilanz;Passiva;4.1 Anleihen;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
-2020;Bilanz;Passiva;4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsfördermaßnahmen;31.12.2019;43102551.71;REG_2020_2021_JA_Jahresabschluss;51;43.102.551,71;Abschrift Bild
-2020;Bilanz;Passiva;4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsfördermaßnahmen;31.12.2020;40201197.65;REG_2020_2021_JA_Jahresabschluss;51;40.201.197,65;Abschrift Bild
+2020;Bilanz;Passiva;4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsförderungsmaßnahmen;31.12.2019;43102551.71;REG_2020_2021_JA_Jahresabschluss;51;43.102.551,71;Abschrift Bild
+2020;Bilanz;Passiva;4.2 Verbindlichkeiten aus Kreditaufnahmen für Investitionen und zu bilanzierende Investitionsförderungsmaßnahmen;31.12.2020;40201197.65;REG_2020_2021_JA_Jahresabschluss;51;40.201.197,65;Abschrift Bild
 2020;Bilanz;Passiva;4.3 Verbindlichkeiten aus Liquiditätskrediten;31.12.2019;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
 2020;Bilanz;Passiva;4.3 Verbindlichkeiten aus Liquiditätskrediten;31.12.2020;0.0;REG_2020_2021_JA_Jahresabschluss;51;0,00;Abschrift Bild
 2020;Bilanz;Passiva;4.4 Verbindlichkeiten aus Vorgängen, die Kreditaufnahmen wirtschaftlich gleichkommen;31.12.2019;73642.5;REG_2020_2021_JA_Jahresabschluss;51;73.642,50;Abschrift Bild
@@ -1054,7 +1056,7 @@ ja_jahr;rechenwerk;abschnitt;position;spalte;betrag_eur;dokument_id;seite;roh;ve
 2020;Bilanz;Passiva;4.6 Verbindlichkeiten aus Transferleistungen;31.12.2020;7793633.46;REG_2020_2021_JA_Jahresabschluss;51;7.793.633,46;Abschrift Bild
 2020;Bilanz;Passiva;4.7 sonstige Verbindlichkeiten;31.12.2019;4524243.79;REG_2020_2021_JA_Jahresabschluss;52;4.524.243,79;Abschrift Bild
 2020;Bilanz;Passiva;4.7 sonstige Verbindlichkeiten;31.12.2020;3262819.97;REG_2020_2021_JA_Jahresabschluss;52;3.262.819,97;Abschrift Bild
-2020;Bilanz;Passiva;5 Passive Rechnungsabgrenzungsposten;31.12.2019;6676730.49;REG_2020_2021_JA_Jahresabschluss;52;6.676.730,49;Abschrift Bild
-2020;Bilanz;Passiva;5 Passive Rechnungsabgrenzungsposten;31.12.2020;8393595.12;REG_2020_2021_JA_Jahresabschluss;52;8.393.595,12;Abschrift Bild
+2020;Bilanz;Passiva;5. passive Rechnungsabgrenzungsposten;31.12.2019;6676730.49;REG_2020_2021_JA_Jahresabschluss;52;6.676.730,49;Abschrift Bild
+2020;Bilanz;Passiva;5. passive Rechnungsabgrenzungsposten;31.12.2020;8393595.12;REG_2020_2021_JA_Jahresabschluss;52;8.393.595,12;Abschrift Bild
 2020;Bilanz;Passiva;Summe PASSIVA;31.12.2019;308807159.0;REG_2020_2021_JA_Jahresabschluss;52;308.807.159,00;Abschrift Bild
 2020;Bilanz;Passiva;Summe PASSIVA;31.12.2020;318708125.67;REG_2020_2021_JA_Jahresabschluss;52;318.708.125,67;Abschrift Bild

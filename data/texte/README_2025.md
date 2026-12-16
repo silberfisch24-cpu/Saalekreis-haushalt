@@ -10,6 +10,7 @@ Eine JSON-Zeile je Textabschnitt:
 `jahr, dokument (Plan|Nachtrag|Entwurf|Kurzfassung), quelle_pdf, seite, ebene (Vorbericht|Teilhaushalt|Budget|Amt|Produkt),
 th, budget, amt, produkt_nr, produkt_name, abschnitt (Beschreibung|Ziele|Auftragsgrundlage|Rechtsbindung|Personal|Kennzahlen|Erlaeuterung|Investitionen|Sonstiges), ueberschrift, text`
 
+- Feldauslegung nach `SCHEMA_EINHEITLICH.md` (Vorgabe P): `ebene` = Fundort, `quelle_pdf` = Dateiname ohne Pfad (liegt in `raw/pdf/`), leere Werte `null`.
 - `seite` = PDF-Seite = gedruckte Seitenzahl (2025 deckungsgleich, Plan und Nachtrag). Jeder Abschnitt liegt auf genau einer Seite;
   läuft ein Abschnitt über mehrere Seiten, folgt je Seite ein eigener Datensatz mit `ueberschrift` „… (Forts.)“.
 - `th` = Teilhaushalt („01“–„10“), `budget` = Berechtigungs-/Querbudget lt. S. 15 f. („06-1“, „99-4“), `amt` = Bezeichnung dieses Budgets lt. S. 15 f.
@@ -18,8 +19,7 @@ th, budget, amt, produkt_nr, produkt_name, abschnitt (Beschreibung|Ziele|Auftrag
 
 | dokument | ebene | abschnitt | Anzahl | Quelle |
 |---|---|---|---|---|
-| Plan | Vorbericht | Sonstiges | 16 | Allgemeine Angaben S. 5–8, Budgetierungsrichtlinie S. 11–14 (neu aus PDF) |
-| Plan | Budget | Beschreibung | 1 | Berechtigungsbudgets S. 15 (neu aus PDF) |
+| Plan | Vorbericht | Sonstiges | 17 | Allgemeine Angaben S. 5–8, Budgetierungsrichtlinie S. 11–14, Berechtigungsbudgets S. 15 (neu aus PDF; Fundort Vorspann, daher ebene Vorbericht) |
 | Plan | Vorbericht | Erlaeuterung | 114 | Vorbericht S. 19–85 (neu aus PDF, gegliedert nach Überschriften) |
 | Plan | Teilhaushalt | Beschreibung | 16 | Einleitungsseiten Budget 1–10 (Produktgliederung, Budgeteinheiten) |
 | Plan | Produkt | Beschreibung/Ziele/Auftragsgrundlage/Rechtsbindung/Personal/Erlaeuterung | 1.043 | Bestand `db/haushalt_2025.sqlite` (= `data/hh2025/produktinfo.jsonl`, 1.042) + 1 ergänzte Erläuterung (S. 690) |

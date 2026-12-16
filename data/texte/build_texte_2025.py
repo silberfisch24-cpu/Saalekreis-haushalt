@@ -121,11 +121,11 @@ def segmentiere(pages, von, bis, start_ueberschrift, nummern=False):
 
 
 def rec(dokument, pdf, seite, ebene, abschnitt, ueberschrift, text, **z):
-    d = dict(jahr=JAHR, dokument=dokument, quelle_pdf=pdf, seite=seite, ebene=ebene,
+    d = dict(jahr=JAHR, dokument=dokument, quelle_pdf=Path(pdf).name, seite=seite, ebene=ebene,
              th=None, budget=None, amt=None, produkt_nr=None, produkt_name=None)
     d.update({k: v for k, v in z.items() if k in d})
     d.update(abschnitt=abschnitt, ueberschrift=ueberschrift, text=text)
-    return d
+    return {k: (None if v == "" else v) for k, v in d.items()}
 
 
 out = []
@@ -140,7 +140,7 @@ for s in range(5, 9):
 for s, u, t in segmentiere(P, 11, 14, "Budgetierungsrichtlinie des Landkreises Saalekreis", nummern=True):
     out.append(rec("Plan", PLAN, s, "Vorbericht", "Sonstiges", "Budgetierungsrichtlinie – " + u, t))
 for s in (15, 16):
-    out.append(rec("Plan", PLAN, s, "Budget", "Beschreibung", "Berechtigungsbudgets", sauber(P[s - 1])))
+    out.append(rec("Plan", PLAN, s, "Vorbericht", "Sonstiges", "Berechtigungsbudgets", sauber(P[s - 1])))
 
 # 2. Vorbericht (S. 19–85)
 for s, u, t in segmentiere(P, 19, 85, "Vorbericht zum Haushaltsplan 2025"):

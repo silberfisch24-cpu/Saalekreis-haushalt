@@ -71,5 +71,6 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .lesedok h1.dok{font-size:15pt;margin:6mm 0 1mm;padding-top:3mm;border-top:1.5px solid var(--line)}
 .lesedok .eyebrow{margin-bottom:2mm}
 .fuss.lesen{margin-top:2mm}
+.inhalt{list-style:none;padding-left:0}
 .inhalt li{margin-bottom:1.5mm}
 .inhalt ul{margin-top:1mm;font-weight:400}

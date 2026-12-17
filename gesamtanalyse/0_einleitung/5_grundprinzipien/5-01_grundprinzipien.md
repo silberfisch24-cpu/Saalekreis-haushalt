@@ -28,14 +28,14 @@ Sechs Regeln gelten für jeden Steckbrief: Die Rechtsbindung setzt den Spielraum
 *Regel:* Hilfen zur Erziehung, Eingliederungshilfe, Hilfe zur Pflege und Schülerbeförderung werden über Fallsteuerung und Verträge gesenkt (L1–L6). *Begründung:* Der Anspruch bleibt bestehen, eine Sperre verschiebt nur Rechnungen; Rechnungshöfe sehen den Hebel bei Entgelten und Hilfeform.[^5] *Für die Steckbriefe:* Hebel nur über L2–L4 begründen; Haushaltssperren dort mit 0 ansetzen.
 
 **GP6 Erst Aufwand, dann Ertrag, zuletzt die Kreisumlage.**
-*Regel:* Zuerst Aufwand senken, dann Entgelte und Gebühren anpassen; die Kreisumlage ist das letzte Mittel und wird getrennt ausgewiesen. *Begründung:* Das Land verlangt diesen Vorrang, und die Umlage verschiebt die Last nur auf die Gemeinden (K2, K4).[^6] *Für die Steckbriefe:* Eigenleistung und Umlagewirkung nie in einer Zahl; Abwägung zur Umlage in Teil 4.
+*Regel:* Zuerst Aufwand senken, dann Entgelte und Gebühren anpassen; die Kreisumlage ist das letzte Mittel und wird getrennt ausgewiesen. *Begründung:* Das Land verlangt, vorrangig Aufwand zu senken und bei den Erträgen Entgelte vor Steuern zu nutzen; die Kreisumlage ist für den Kreis das Gegenstück zur Steuer [E] und verschiebt die Last auf die Gemeinden (K2, K4).[^6] *Für die Steckbriefe:* Eigenleistung und Umlagewirkung nie in einer Zahl; Abwägung zur Umlage in Teil 4.
 
 [^1]: MI LSA, Hinweise zum Haushaltskonsolidierungskonzept (Erl. 30.09.2024, geänd. 01.06.2026), Nr. 2.2; Definition der Stufen: Teil 5, Rechtsbindung.
 [^2]: Hebelregel der Gesamtanalyse (Best Case nach Kostenart, Vorgabe des Auftraggebers 17.12.2026) [E].
 [^3]: Vorgabe des Auftraggebers zu den Szenarien (Stellen 2022 nur als Maximalziel, keine Entlassungen) [E]; MI-Hinweise HKK Nr. 2.2.1.1.
 [^4]: T13 (Planungsreserve, Ist 2025); LRH LSA, Jahresbericht 2024 Teil 3, S. 47 (nicht auf steigende Einzahlungen hoffen).
 [^5]: SRH, Jahresbericht 2024 Band I, Beitrag 17, S. 110–114 (Sachsen); LK Stendal, Vorlage 767/2023; MI-Hinweise HKK Nr. 2.2.
-[^6]: MI-Hinweise HKK Nr. 2.2 und 2.2.2 (Entgelte nach § 5 KAG vor Steuern); ◇ HRH Kommunalbericht 2015, Kreisfinanzbericht 2022.
+[^6]: MI-Hinweise HKK Nr. 2.2 (vorrangig Aufwand senken) und Nr. 2.2.2 (vorrangig Entgelte nach § 5 KAG, dann Steuern), am Original geprüft; die Kreisumlage nennen die Hinweise dort nicht, ihre Einordnung als letztes Mittel ist Einstufung [E] und folgt der Zielsetzung (Teil 2); ◇ HRH Kommunalbericht 2015, Kreisfinanzbericht 2022.
 
 <details><summary>Weitere Details</summary>
 

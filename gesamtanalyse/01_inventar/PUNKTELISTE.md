@@ -13,7 +13,7 @@
 - **ID:** Teil und laufende Nummer (`B-05`), in Teil D Teilhaushalt und Produkt (`D05-26311`), Sammelzeile `D05-REST`.
 - **Stufe:** voll (Steckbrief ≤ 300 Wörter) · kurz (≤ 120 Wörter) · Sammelzeile. Teil D nach Zuschussbedarf, Teile 0–C und E nach Gewicht im Inventar (Einschätzung T20.I).
 - **Paket:** Arbeits-Thread laut `00_steuerung/AUFTRAEGE.md` (0, AB, C, D01-03, D04, D05, D06, D07, D08-09, E).
-- **Fundstellen:** Inventardatei und Abschnitt (G1 T3 2 = G1, Thread T3, Abschnitt 2); ROH n = Nummer in `PUNKTE_ROH.md`, ROH Zusatz n = n-ter Zusatzpunkt dort.
+- **Fundstellen:** Inventardatei und Abschnitt (G1 T3 2 = G1, Thread T3, Abschnitt 2; Inventar im Projektordner `/mnt/project-files/gesamtanalyse/`, nicht im Repo); ROH n = Nummer in `PUNKTE_ROH.md`, ROH Zusatz n = n-ter Zusatzpunkt dort.
 - **Zahlen:** Nur der Zuschussbedarf 2027 ist aus der DB übernommen und gegen die Seite im Plan geprüft (147 von 147 Werten auf der Belegseite gefunden, Summe je Teilhaushalt = Zeile 25 des Teilhaushalts). Alle Zahlen aus dem Inventar sind Thread-Aussagen und werden erst im Steckbrief gegen Quelle oder DB geprüft.
 - **TH 10** (Deckungsmittel, Produkte 61111 und 61211) ist kein D-Punkt, sondern in C-01, C-03 und C-09 enthalten.
 - **Einstufung T5** in `punkteliste.csv` ist nur Vorbefund; die Rechtsbindung (drei Stufen) legt jeder Steckbrief fest.
@@ -68,7 +68,7 @@
 | C-06 | Kostenrisiko Jugendhilfe in der Finanzplanung | voll | C |  | G3 4.2 (Jugendhilfe); G3 4.3; G1 T3 2 (FP 2028–2030); G3 9 Nr. 3; G6 2.4 |
 | C-07 | Investitionen Mittelabfluss und Überträge | voll | C |  | G3 2.2 (A4); G3 4.2 (KV-Antwort 4); G3 9 Nr. 6; G4 T2 3; G6 2.2; ROH 12; ROH Zusatz 3 |
 | C-08 | Sondervermögen Infrastruktur | kurz | C |  | G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2 (Luppe-Brücke); G6 2.2; ROH 12 |
-| C-10 | Korrigierte Planung und Lücke bis 2032 | voll | C |  | G6 2.9 (T19); 00_UEBERGABE_T19; ROH 1 |
+| C-10 | Korrigierte Planung und Lücke bis 2032 | voll | C |  | G6 2.9 (T19); T19-Bericht; ROH 1 |
 | C-11 | Ausgleichspfad und Best Case | voll | C |  | G6 2.9 (T19); G6 4 Nr. 2; ROH 29 |
 | C-09 | Kredite Zinsen Verpflichtungsermächtigungen | voll | C |  | G1 T10 V1 V3; G3 4.2 (Mittelfristige Themen); G6 2.2; G1 T10 3; ROH 12 |
 

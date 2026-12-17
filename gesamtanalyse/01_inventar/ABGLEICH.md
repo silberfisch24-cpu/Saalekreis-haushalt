@@ -1,6 +1,7 @@
 # Abgleich Inventar → Punkteliste (T20.I)
 
 > Stand 17.12.2026. Zweck: Nachweis, dass jeder Befund und jede offene Frage aus G0–G6 und `PUNKTE_ROH.md` einem Punkt der Punkteliste zugeordnet ist. Stichworte ohne Zahlen: Zahlen im Inventar sind Thread-Aussagen und werden erst im Steckbrief gegen Quelle oder DB geprüft.
+> Das Inventar selbst liegt nicht im Repo, sondern im Projektordner `/mnt/project-files/gesamtanalyse/` (G0 = `THREAD_INVENTAR.md`, G1–G6 = `inventar/`).
 > Lesart: „Stelle“ = Datei, Thread, Abschnitt. Mehrere Punkte = Hauptzuordnung zuerst. „—“ bei Verfahrensregeln ohne Haushaltsinhalt: gehen in Teil 0/A oder Dokupraxis, nicht in einen Diskussionspunkt.
 
 **Ergebnis:** Alle 31 Rohpunkte und 15 Zusatzthemen aus `PUNKTE_ROH.md` sowie alle Befund- und Fragenblöcke aus G0–G6 sind zugeordnet. Dubletten sind zusammengeführt (Tabelle am Ende). Nicht als Punkt geführt werden reine Verfahrens- und Darstellungsregeln (Atlas-Gestaltung, QA-System, Thread-Organisation); sie wirken über Dokupraxis und T20.Q.
@@ -65,7 +66,7 @@
 | K E-010, E-012 | enge Pflichtdefinition, Querschnitt gestaltbar, Schulträgerschaft | 0-04, E-07 |
 | K E-011 | Relevanzschwellen, Musterprüfungen (schleichend, Umschichtung, Planungsfehler, wandernde FP, neu/weggefallen) | 0-04 (Schwellen), B-07, B-09; Musterprüfungen gelten je Steckbrief Schritt 3 |
 | K E-013 | Entscheidungsspur 2024–2027 | B-11, C-06, E-01 |
-| K Christian | „versteckte Entwicklungen“, Fehlentscheidungen ab 2024 | B-07, B-11 |
+| K | versteckte Entwicklungen und Entscheidungen ab 2024 | B-07, B-11 |
 
 ## 3 G1 Analysen 1
 
@@ -132,7 +133,7 @@
 | T10 2 V1 | Fußnote Sonderrücklage „zum Haushaltsausgleich“ | A-03, B-02 |
 | T10 2 V1 | Einzahlungen 2029 unerklärt, erwirtschaftete Abschreibung 2026, „Ist + HER“ | C-09, A-03 |
 | T10 2 V2 | Sondervermögen: Volumen, frei, Vorjahresabgleich, Umfinanzierung, Straßen, Recht | C-08 |
-| T10 2 V2 | Christians These „Sanierung“ (Bewertung) | C-08 |
+| T10 2 V2 | These zur Umfinanzierung (Bewertung) | C-08 |
 | T10 2 V3 | Zinsen, Kassenkreditzinsen, Tilgung, Neuaufnahme | C-09, B-04 |
 | T10 2 V3 | VE 2027, Bindung 2028, wiederholte VE Schule Leuna | C-09, C-07 |
 | T10 2 V4 | Eigenkapital, Fortschreibung, Überschuldung, Reihenfolge des Verbrauchs, Sonderposten | B-03 |
@@ -283,7 +284,7 @@
 | Antwort KV 4.2 | Prüfung Jugendhilfe-Aussagen der Verwaltung | C-06, B-10 |
 | Antwort KV 4.2 | Investitionsrückrechnung, Übertragungsliste, Breitband, Luppe-Brücke | C-07, D05-53611, C-08 |
 | Antwort KV 4.3 | Konzept, Kreisumlage, 4 Jugendhilfe-Nachfragen, Teil B (FAG, Luppe, Personalabschlag, Übertrag, Liquidität, Klinikum) | B-05, C-02, C-06, C-03, C-08, E-02, C-07, B-04, E-13 |
-| Antwort KV 4.3 | Anpassung Anlage 2 (Entscheidung Christian), § 110 KVG, Beihilfe, Rückstellungspflicht Jugendhilfe | — (erledigt), E-13, C-06 |
+| Antwort KV 4.3 | Anpassung Anlage 2, § 110 KVG, Beihilfe, Rückstellungspflicht Jugendhilfe | — (erledigt), E-13, C-06 |
 | T15 5.2 | Ergebnis besser als Plan, Polster schrumpft | B-06 |
 | T15 5.2 | Finanzplanung zu flach (Personal, Jugend) | B-07 |
 | T15 5.2 | Warnungen ohne Eintritt, Rücklagenverlauf | B-11, B-02 |

@@ -11,7 +11,7 @@ Ausgänge
   - punkteliste.csv (alle Spalten, Arbeitsliste T20.I)
   - ../register/punkte.csv (Erstbefüllung: nur Planspalten nach T20.V/PR #261, Rest leer)
   - grafiken/punkte_je_teil.svg, PUNKTELISTE.md
-Schwellen (Christian 17.12.): ab 1 Mio. EUR voll, 0,25–1 Mio. kurz, darunter Sammelzeile je Teilhaushalt.
+Schwellen (Konzept, 17.12.): ab 1 Mio. EUR voll, 0,25–1 Mio. kurz, darunter Sammelzeile je Teilhaushalt.
 """
 import csv
 import io
@@ -266,7 +266,7 @@ def md(punkte, zaehl, rows, th_summe, grafiktitel):
          "- **ID:** Teil und laufende Nummer (`B-05`), in Teil D Teilhaushalt und Produkt (`D05-26311`), Sammelzeile `D05-REST`.",
          "- **Stufe:** voll (Steckbrief ≤ 300 Wörter) · kurz (≤ 120 Wörter) · Sammelzeile. Teil D nach Zuschussbedarf, Teile 0–C und E nach Gewicht im Inventar (Einschätzung T20.I).",
          "- **Paket:** Arbeits-Thread laut `00_steuerung/AUFTRAEGE.md` (0, AB, C, D01-03, D04, D05, D06, D07, D08-09, E).",
-         "- **Fundstellen:** Inventardatei und Abschnitt (G1 T3 2 = G1, Thread T3, Abschnitt 2); ROH n = Nummer in `PUNKTE_ROH.md`, ROH Zusatz n = n-ter Zusatzpunkt dort.",
+         "- **Fundstellen:** Inventardatei und Abschnitt (G1 T3 2 = G1, Thread T3, Abschnitt 2; Inventar im Projektordner `/mnt/project-files/gesamtanalyse/`, nicht im Repo); ROH n = Nummer in `PUNKTE_ROH.md`, ROH Zusatz n = n-ter Zusatzpunkt dort.",
          "- **Zahlen:** Nur der Zuschussbedarf 2027 ist aus der DB übernommen und gegen die Seite im Plan geprüft (147 von 147 Werten auf der Belegseite gefunden, Summe je Teilhaushalt = Zeile 25 des Teilhaushalts). "
          "Alle Zahlen aus dem Inventar sind Thread-Aussagen und werden erst im Steckbrief gegen Quelle oder DB geprüft.",
          "- **TH 10** (Deckungsmittel, Produkte 61111 und 61211) ist kein D-Punkt, sondern in C-01, C-03 und C-09 enthalten.",

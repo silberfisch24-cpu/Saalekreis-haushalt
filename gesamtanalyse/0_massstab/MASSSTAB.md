@@ -38,7 +38,7 @@ Drei Ebenen: GG und K gelten für jeden Bereich, S regelt, wer steuert und beric
 - **GG6 Preis und Menge trennen.** Tarif gegen Stellenzahl, Entgelt je Fall gegen Fallzahl. SRH JB 2024 (Sachsen)
 - **GG7 Verträge mit Prüfrechten.** Entgelte prüfen und mit Nachbarkreisen gemeinsam verhandeln. SRH JB 2024 (Sachsen); ◇ LRH MV
 - **GG8 Wirkung messen.** Kosten- und Leistungsrechnung und Vergleich mit anderen Kreisen; Ziele, Laufzeiten und Abbrüche je Maßnahme und Träger auswerten. LRH LSA JB 2024 Teil 3, Sonderbericht 2020; ◇ gpaNRW, HRH
-- **GG9 Offenlegen.** Jahresabschlüsse zeitnah; Stellenauslastung, Befristungen und Ausgliederungen sichtbar. LRH LSA JB 2024 Teil 3; ◇ SRH
+- **GG9 Offenlegen.** Jahresabschlüsse zeitnah; Stellenauslastung, Befristungen und Ausgliederungen sichtbar. LRH LSA JB 2024 Teil 3 (Abschlüsse); MI-Hinweise HKK Nr. 2.1 (Ausgliederungen einbeziehen); ◇ SRH
 - **GG10 Rechtsansprüche wahren.** Bei Pflichtleistungen über Steuerung und Verträge sparen, nicht über Sperren; auch dort liegt nach dem Land „regelmäßig erhebliches“ Potenzial. MI-Hinweise HKK Nr. 2.2; LRH LSA JB 2006; ◇ LK Leipzig
 
 **K – Lehren aus Konsolidierungen anderer Kreise** (aus T16)

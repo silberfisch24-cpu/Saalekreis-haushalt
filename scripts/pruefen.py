@@ -63,6 +63,7 @@ analysen/szenarien/erzeuge_t19.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_ab.py
+gesamtanalyse/werkzeuge/erzeuge_c.py
 gesamtanalyse/werkzeuge/register.py
 """.split()
 # Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5); register.py zuletzt, es liest die übrigen Ausgaben.
@@ -179,6 +180,7 @@ def drift():
 def gesamtanalyse():
     """Gesamtanalyse (T20.Q): Selbsttests, Register aktuell, Regel 11 öffentliches Repo. Formprüfung nur als Hinweis."""
     schritte = [("Selbsttest Register", [GA_WERKZEUGE + "/test_register.py"]),
+                ("Selbsttest Grafik", [GA_WERKZEUGE + "/test_grafik.py"]),
                 ("Selbsttest Formprüfung", ["gesamtanalyse/qa/test_pruefe_form.py"]),
                 ("Register aktuell", [GA_WERKZEUGE + "/register.py", "--pruefen"]),
                 ("Regel 11 öffentlich", ["gesamtanalyse/qa/pruefe_form.py", "--oeffentlich"])]

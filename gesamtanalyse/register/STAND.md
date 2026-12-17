@@ -2,7 +2,7 @@
 
 > Automatisch erzeugt mit `python3 -I gesamtanalyse/werkzeuge/register.py`. Nicht von Hand ändern.
 
-**Kernaussage:** 0 Punkte im Register, davon 0 mit Steckbrief und 0 noch offen. 0 Fragen an die Verwaltung gesammelt. Keine Form- oder Ablagefehler.
+**Kernaussage:** 0 Punkte im Register, davon 0 mit Dokument und 0 noch ohne Dokument. 0 Fragen an die Verwaltung gesammelt. Keine Form- oder Ablagefehler.
 
 | Zählung | Verteilung |
 |---|---|

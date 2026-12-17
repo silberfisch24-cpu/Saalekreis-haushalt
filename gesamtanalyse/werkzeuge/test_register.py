@@ -69,15 +69,24 @@ def main():
         schreibe(ga / "D_einzelanalysen" / "TH04" / "Burg.md",
                  KOPF.format(id="D05-27111", prod="27111", titel="Burg", rb="freiwillig", ampel="orange")
                  + TEXT.format(id="D05-27111"))
-        schreibe(ga / "0_massstab" / "MASSSTAB.md", "[tot](fehlt.md)\n")
+        schreibe(ga / "0_massstab" / "MASSSTAB.md",
+                 "---\nid: 0-massstab\nteil: \"0\"\ntitel: Maßstab\nstatus: Entwurf\nquellenstand: suchauszug\n---\n"
+                 "![g](grafiken/0-massstab_1.svg)\n[tot](fehlt.md)\n")
+        schreibe(ga / "0_massstab" / "grafiken" / "0-massstab_1.svg", "<svg/>")
+        schreibe(ga / "0_massstab" / "grafiken" / "erzeuge.py", "pass\n")
+        schreibe(ga / "0_massstab" / "VERTIEFUNG.md", "---\nid: 0-vertiefung\nteil: \"0\"\ntitel: Vertiefung\nstatus: offen\n---\n")
 
         zeilen, fragen, fehler, hinweise = register.baue(ga)
         ids = {z["id"]: z for z in zeilen}
-        check(set(ids) == {"D05-26311", "D05-25211", "D05-27111"}, f"Punkte {sorted(ids)}")
+        check(set(ids) == {"D05-26311", "D05-25211", "D05-27111", "0-massstab", "0-vertiefung"}, f"Punkte {sorted(ids)}")
+        check(ids["0-massstab"]["quellenstand"] == "suchauszug", "quellenstand")
+        check(not any("MASSSTAB.md: Kopffeld" in f for f in fehler), f"Kapiteldokument braucht nur Mindestkopf: {fehler}")
+        check(any("VERTIEFUNG.md: status = „offen“" in f for f in fehler), "status offen ungültig")
+        check(any("erzeuge.py: keine Bilddatei" in f for f in fehler), "Skript in grafiken/ erkannt")
         check(ids["D05-26311"]["status"] == "Entwurf" and ids["D05-26311"]["stufe"] == "voll", "Planspalten + Kopf")
         check(ids["D05-26311"]["zuschussbedarf_2027_mio"] == "1.25", "Zahl aus Kopf")
         check(ids["D05-26311"]["massstab"] == "GG3; GG6", "Liste massstab")
-        check(ids["D05-25211"]["status"] == "offen" and ids["D05-25211"]["datei"] == "", "geplanter Punkt offen")
+        check(ids["D05-25211"]["status"] == "geplant" and ids["D05-25211"]["datei"] == "", "geplanter Punkt offen")
         check(len([f for f in fragen if f["id"] == "D05-26311"]) == 2, f"Fragen {fragen}")
         text = "\n".join(fehler)
         check("gehört nach `D_einzelanalysen/TH05/`" in text, "Ablage TH falsch erkannt")
@@ -87,7 +96,7 @@ def main():
         check("Verweis `fehlt.md` ins Leere" in text, "toter Verweis erkannt")
         check(not any("26311_musikschule" in f for f in fehler), f"korrekter Steckbrief ohne Fehler: {fehler}")
         md = register.stand_md(zeilen, fragen, fehler, hinweise)
-        check("3 Punkte im Register" in md, "STAND.md Zählung")
+        check("5 Punkte im Register" in md, "STAND.md Zählung")
     print("register.py Selbsttest:", "ok" if ok else "FEHLGESCHLAGEN")
     return 0 if ok else 1
 

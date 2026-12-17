@@ -7,8 +7,10 @@ Aufruf (Repo-Root):
 Quellen:
   - Planliste register/punkte.csv (Erstbefüllung T20.I): Spalten id, teil, th, produkt, titel, stufe, paket, fundstellen.
     Diese Planspalten bleiben erhalten, solange es zum Punkt noch keinen Steckbrief gibt.
-  - YAML-Köpfe aller Steckbriefe (*.md mit Kopf `---` … `---` und Feld `id`) unter gesamtanalyse/.
-    Liegt ein Steckbrief vor, gelten seine Kopfwerte; Abweichungen zur Planliste werden gemeldet.
+  - YAML-Köpfe aller Dokumente (*.md mit Kopf `---` … `---` und Feld `id`) unter gesamtanalyse/ (DOKUPRAXIS §5):
+    Steckbrief = Teil D oder Kopffeld `rechtsbindung` → voller Kopf Pflicht;
+    Kapiteldokument (Teil 0, A, B, C, E, F) → Mindestkopf id, teil, titel, status.
+    Liegt ein Dokument vor, gelten seine Kopfwerte; Abweichungen zur Planliste werden gemeldet.
 Kein Wert wird von Hand eingetragen; das Skript ist idempotent (gleiche Eingabe → gleiche Dateien).
 """
 import collections, csv, io, pathlib, re, sys
@@ -23,21 +25,24 @@ REG = GA / "register"
 
 PLAN_SPALTEN = ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen"]
 KOPF_SPALTEN = ["rechtsbindung", "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab",
-                "ampel", "massstab", "status", "pruefstand"]
+                "ampel", "massstab", "status", "pruefstand", "quellenstand"]
 SPALTEN = PLAN_SPALTEN + KOPF_SPALTEN + ["fragen", "datei"]
-PFLICHT = ["id", "teil", "titel", "rechtsbindung", "ampel", "status"]
+PFLICHT_STECKBRIEF = ["id", "teil", "titel", "rechtsbindung", "ampel", "status"]
+PFLICHT_KAPITEL = ["id", "teil", "titel", "status"]
+BILDER = {".svg", ".png", ".jpg", ".jpeg", ".webp"}
 
 ERLAUBT = {
-    "teil": ["0", "A", "B", "C", "D", "E"],
+    "teil": ["0", "A", "B", "C", "D", "E", "F"],
     "rechtsbindung": ["echte Pflicht", "Pflicht mit Spielraum", "freiwillig"],
     "ampel": ["grün", "gelb", "rot"],
     "status": ["Entwurf", "QA", "P", "gemergt", "abgenommen"],
     "stufe": ["voll", "kurz", "Sammelzeile"],
+    "quellenstand": ["original", "teilweise", "suchauszug"],
 }
-STATUS_OFFEN = "offen"                     # Punkt geplant, Steckbrief fehlt noch
+STATUS_OFFEN = "geplant"                   # nur im Register: Punkt geplant, Dokument fehlt noch
 NICHT_DURCHSUCHEN = {"00_steuerung", "01_inventar", "register", "qa", "werkzeuge"}
 TEILE_ORDNER = {"0": "0_massstab", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien",
-                "D": "D_einzelanalysen", "E": "E_querschnitt"}
+                "D": "D_einzelanalysen", "E": "E_querschnitt", "F": "F_gesamtdokument"}
 
 
 def lies_kopf(text):
@@ -130,6 +135,17 @@ def pruefe_namen(rel, k, fehler):
             fehler.append(f"{rel}: Dateiname soll `{prod}_<kurzname>.md` lauten (Kleinbuchstaben, ohne Umlaute)")
 
 
+def ist_steckbrief(k):
+    return als_text(k.get("teil")) == "D" or "rechtsbindung" in k
+
+
+def fremde_in_grafiken(ga):
+    """Nur Bilddateien in grafiken/; Hilfsskripte gehören nach werkzeuge/ (DOKUPRAXIS §5)."""
+    return [f"{p.relative_to(ga)}: keine Bilddatei – Hilfsskripte gehören nach `werkzeuge/`"
+            for p in sorted(ga.rglob("*")) if p.is_file() and p.parent.name == "grafiken"
+            and p.suffix.lower() not in BILDER and p.name != ".gitkeep"]
+
+
 def pruefe_anhaenge(p, rel, pid, fehler):
     """daten/<id>.json und grafiken/<id>_<n>.svg: Benennung und Existenz der referenzierten Dateien."""
     text = p.read_text(encoding="utf-8")
@@ -138,7 +154,8 @@ def pruefe_anhaenge(p, rel, pid, fehler):
             continue
         if z.startswith("daten/") and z != f"daten/{pid}.json":
             fehler.append(f"{rel}: Datendatei `{z}` soll `daten/{pid}.json` heißen")
-        if z.startswith("grafiken/") and not re.fullmatch(rf"grafiken/{re.escape(pid)}_\d+\.svg", z):
+        if (z.startswith("grafiken/") and pathlib.PurePosixPath(z).suffix.lower() in BILDER
+                and not re.fullmatch(rf"grafiken/{re.escape(pid)}_\d+\.svg", z)):
             fehler.append(f"{rel}: Grafik `{z}` soll `grafiken/{pid}_<n>.svg` heißen")
         if not (p.parent / z).exists():
             fehler.append(f"{rel}: `{z}` fehlt")
@@ -171,7 +188,7 @@ def baue(ga=GA):
             fehler.append(f"{rel}: id {pid} doppelt (auch {gesehen[pid]})")
             continue
         gesehen[pid] = rel
-        for s in PFLICHT:
+        for s in (PFLICHT_STECKBRIEF if ist_steckbrief(k) else PFLICHT_KAPITEL):
             if not als_text(k.get(s)):
                 fehler.append(f"{rel}: Kopffeld `{s}` fehlt")
         for s, werte in ERLAUBT.items():
@@ -208,9 +225,9 @@ def baue(ga=GA):
 
     def sortkey(pid):
         z = punkte[pid]
-        return ("0ABCDE".find(z["teil"]) if z["teil"] in "0ABCDE" and z["teil"] else 9, z["th"], z["produkt"], pid)
+        return ("0ABCDEF".find(z["teil"]) if z["teil"] in "0ABCDEF" and z["teil"] else 9, z["th"], z["produkt"], pid)
     zeilen = [punkte[i] for i in sorted(punkte, key=sortkey)]
-    fehler += tote_verweise(ga)
+    fehler += fremde_in_grafiken(ga) + tote_verweise(ga)
     return zeilen, fragen, fehler, hinweise
 
 
@@ -235,8 +252,8 @@ def stand_md(zeilen, fragen, fehler, hinweise):
          "",
          "> Automatisch erzeugt mit `python3 -I gesamtanalyse/werkzeuge/register.py`. Nicht von Hand ändern.",
          "",
-         f"**Kernaussage:** {len(zeilen)} Punkte im Register, davon {len(mit)} mit Steckbrief und "
-         f"{len(zeilen) - len(mit)} noch offen. {len(fragen)} Fragen an die Verwaltung gesammelt. "
+         f"**Kernaussage:** {len(zeilen)} Punkte im Register, davon {len(mit)} mit Dokument und "
+         f"{len(zeilen) - len(mit)} noch ohne Dokument. {len(fragen)} Fragen an die Verwaltung gesammelt. "
          + (f"**{len(fehler)} Fehler** sind zu beheben (unten)." if fehler else "Keine Form- oder Ablagefehler."),
          "",
          "| Zählung | Verteilung |",

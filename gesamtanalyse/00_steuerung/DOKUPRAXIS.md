@@ -47,7 +47,7 @@
 ```
 **Typografie:** IBM Plex Sans (Text), Plex Sans Condensed (Überschriften), Plex Mono nur für Zahlen in Tabellen – wie im Atlas.
 **Farben (feste Bedeutung):** Rechtsbindung als Kennfarbe der Kopfleiste (echte Pflicht grau, Pflicht mit Spielraum petrol, freiwillig violett); Ampel nur für die Bewertung; blau/orange nur für Richtung (günstig/ungünstig); grau für Bezug/Plan.
-**Grafikstil:** eine Grafikart je Aussage, immer gleich gezeichnet (Zeitreihe, Balken, Wasserfall, Punktwolke); Titel = Aussage („Zuschussbedarf verdoppelt sich bis 2030“), nicht Inhalt; Quelle unter jeder Grafik.
+**Grafikstil:** eine Grafikart je Aussage, immer gleich gezeichnet (Zeitreihe, Balken, Wasserfall, Punktwolke); Titel = Aussage („Zuschussbedarf verdoppelt sich bis 2030“), nicht Inhalt; Quelle der Grafik als Fußnote (§ 7), keine Quellenzeile unter der Grafik.
 **Kennzeichen:** [R] [E] [M] [KI] wie im Atlas, Belege als Fußzeile statt im Text.
 Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Piloten Kultur und wird von Christian abgenommen, bevor die übrigen Pakete starten. **Am Ende** wird das Ergebnis als eigener Bereich „Konsolidierung“ in den Atlas übernommen (gleiche Quelldateien, gleiche Optik; Veröffentlichung wie immer durch T2).
 
@@ -102,6 +102,8 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 - Grafik: Hellblau getrennt nach „Sachkosten“ und „Personal (langsam)“, wo beides vorkommt.
 
 **Quellen:** Belege stehen in der Fußzeile bzw. in den Details. Im sichtbaren Text nur, wo es zwingend ist (z. B. Widerspruch zwischen zwei Dokumenten, wörtliches Zitat).
+
+**Quellen zu Abbildungen (Christian, 17.12.2026 21:14):** Auch die Quelle einer Grafik steht nur in der Fußnote; im Markdown steht die Fußnotenmarke direkt hinter dem Bild (`![Aussage](grafiken/<id>_1.svg)[^n]`), keine Zeile „Quelle: …“ darunter. Kennzeichen wie [M] (Modellrechnung ab 2031) gehören in die Bildunterschrift, wenn sie die Aussage der Grafik betreffen. Ausnahme nur, wenn ohne die Angabe die Grafik missverstanden würde.
 
 **Normierung (Kennzahlen je Einheit):**
 - Bezugsjahr ist das letzte belastbare Ist (derzeit 2024; Ist 2025 vorläufig). Pläne werden daran gemessen, nicht umgekehrt.

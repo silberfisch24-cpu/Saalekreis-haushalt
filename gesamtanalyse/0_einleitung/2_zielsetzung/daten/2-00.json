@@ -1,0 +1,38 @@
+{
+ "id": "2-00",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py",
+ "ziele": [
+  {
+   "name": "1 Haushalt 2032 ausgeglichen",
+   "pruefgroesse": "ordentliches Ergebnis gegen den Ausgleichspfad",
+   "heute": -35.0199,
+   "plan_2032": -54.613,
+   "korr_2032": -118.078,
+   "ziel": 0.0
+  },
+  {
+   "name": "2 Eigenkapital 2032 nicht negativ",
+   "pruefgroesse": "Eigenkapital zum 31.12.",
+   "heute": 162.8391,
+   "plan_2032": -149.2859,
+   "korr_2032": -353.4519,
+   "ziel": 0.0
+  },
+  {
+   "name": "3 Kreisumlage höchstens +10 Punkte",
+   "pruefgroesse": "Hebesatzpunkte über 2027 (39/41/45 %)",
+   "heute": 0.0,
+   "plan_2032": 0.0,
+   "korr_2032": 36,
+   "ziel": 10.0
+  }
+ ],
+ "hebesaetze_2027": {
+  "schluesselzuweisungen": 39,
+  "grundsteuern_steueranteile": 41,
+  "gewerbesteuer": 45,
+  "beleg": "HH2027_VORLAGE S. 2"
+ },
+ "umlagegrundlagen_2027": 287.3,
+ "hinweis_ziel3": "Plan 2032 = 0 Punkte: die Finanzplanung unterstellt gleichbleibende Hebesätze; korrigiert = Punkte, die die Lücke 2032 allein über die Kreisumlage schließen würden [R]"
+}

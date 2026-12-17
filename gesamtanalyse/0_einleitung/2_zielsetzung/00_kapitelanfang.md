@@ -1,0 +1,25 @@
+---
+id: 2-00
+teil: "2"
+titel: Teil 2 – Zielsetzung
+status: Entwurf
+---
+
+## Kernaussage
+
+Das Konzept verfolgt drei Ziele: Der Haushalt 2032 ist ausgeglichen, das Eigenkapital ist Ende 2032 nicht negativ, und die Kreisumlage steigt so wenig und so spät wie möglich, nie mehr als 10 Hebesatzpunkte über 2027. Jedes Ziel hat eine Prüfgröße, die der Kreistag in jedem Plan und Jahresabschluss ablesen kann. Heute sind alle drei Ziele weit verfehlt [M].
+
+![Bei allen drei Zielen ist der Abstand heute groß](grafiken/2-00_1.svg)
+Quelle: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; 2032 Fortschreibung und korrigierte Planung, Modellrechnung (Teil 6).
+
+## Worum es geht
+
+Teil 2 legt fest, woran das Konzept gemessen wird. Die Ziele nennen bewusst keine Maßnahmen und keine Sparquoten; diese folgen aus Teil D und werden an den drei Prüfgrößen gemessen (2-01).
+
+<details><summary>Weitere Details</summary>
+
+### Rechenweg
+
+Herleitung aller Werte der Tafel in 2-01 (Rechenweg dort).
+
+</details>

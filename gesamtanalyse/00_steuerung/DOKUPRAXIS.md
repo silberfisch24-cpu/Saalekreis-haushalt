@@ -74,3 +74,5 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 - **Definitionstabellen** (Begriffe, Kürzel, Stufen) dürfen in Teil 0 und an Kapitelanfängen offen stehen (Ausnahme von Regel 4), höchstens eine je Dokument.
 - **Optionales Kopffeld `quellenstand`:** `original` | `teilweise` | `suchauszug`. Bei `teilweise`/`suchauszug` sind die betroffenen Aussagen mit ◇ markiert.
 - **Hilfsskripte** gehören nach `werkzeuge/`, nicht neben Grafiken.
+- **Namen und Zitate:** Keine Chat-Zitate und keine persönlichen Vermerke im Repo. In Inhaltsdokumenten (Teil 0, A–F, Steckbriefe) keine Personennamen; in Steuerungsdateien (`00_steuerung/`, README, STATUS) ist der Vorname des Auftraggebers zulässig.
+- **IDs Teil 0:** 0-01 Maßstab, 0-02 Rechtsbindung, 0-03 Vertiefungsliste.

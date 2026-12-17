@@ -86,6 +86,27 @@ with tempfile.TemporaryDirectory() as tmp3:
     b3 = pf.pruefe_datei(gut_ka, w, [], set(), {})
     erwarte(not b3.fehler and b3.info.get("kapitelanfang"), f"Kapitelanfang C beanstandet: {b3.fehler}")
 
+# T20 17.12.: Grafiktitel nicht sichtbar im SVG, Farben nur aus werkzeuge/grafik.py
+with tempfile.TemporaryDirectory() as tmp4:
+    w = Path(tmp4)
+    (w / "werkzeuge").mkdir()
+    (w / "werkzeuge/grafik.py").write_text('TEXT = "#17211f"\nGUT = "#0072b2"\nSCHRIFT = "x"\nANDERS = "#123456"\n',
+                                           encoding="utf-8")
+    (w / "C_x/grafiken").mkdir(parents=True)
+    svg = ('<svg><title id="t">Defizit wächst bis 2030 stark</title><rect fill="#0072b2"/>'
+           '<text font-size="17" fill="{f}">{t}</text></svg>')
+    doc = KA.format(t="Teil C – Risiken").replace(
+        "Ein Satz.\n", "Ein Satz.\n\n![Defizit wächst bis 2030 stark](grafiken/C-00_1.svg)\nQuelle: Plan.\n")
+    (w / "C_x/00_kapitelanfang.md").write_text(doc, encoding="utf-8")
+    (w / "C_x/grafiken/C-00_1.svg").write_text(svg.format(f="#123456", t="Defizit wächst bis 2030 stark"),
+                                               encoding="utf-8")
+    t4 = " | ".join(t for _, t in pf.pruefe_datei(w / "C_x/00_kapitelanfang.md", w, [], set(), {}).fehler)
+    erwarte("als sichtbarer Text im SVG" in t4 and "#123456" in t4, f"SVG-Regeln nicht erkannt: {t4}")
+    (w / "C_x/grafiken/C-00_1.svg").write_text(svg.format(f="#17211f", t="2030").replace("17", "11", 1),
+                                               encoding="utf-8")
+    b4 = pf.pruefe_datei(w / "C_x/00_kapitelanfang.md", w, [], set(), {})
+    erwarte(not any(nr == 4 for nr, _ in b4.fehler), f"korrektes SVG beanstandet: {b4.fehler}")
+
 # Regel 11: öffentliches Repo
 import tempfile  # noqa: E402
 with tempfile.TemporaryDirectory() as tmp:

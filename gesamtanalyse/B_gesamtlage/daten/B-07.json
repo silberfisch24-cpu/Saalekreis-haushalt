@@ -1,0 +1,21 @@
+{
+ "id": "B-07",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "erwartung_2027_mio": {
+  "HH 2024": -16.9,
+  "HH 2025": -15.8,
+  "HH 2026": -39.7,
+  "HH 2027": -35.0
+ },
+ "erwartung_2028_mio": {
+  "HH 2025": -23.2,
+  "HH 2026": -48.6,
+  "HH 2027": -40.5
+ },
+ "belege": {
+  "HH 2024": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 116",
+  "HH 2025": "REG_2025_Beschluss_HH_Plan_Teil_I S. 122",
+  "HH 2026": "HH2026_T1 S. 128",
+  "HH 2027": "HH2027_T1 S. 120"
+ }
+}

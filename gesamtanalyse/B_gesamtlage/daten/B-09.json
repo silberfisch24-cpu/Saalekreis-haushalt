@@ -1,0 +1,51 @@
+{
+ "id": "B-09",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "gruppen": {
+  "beide": {
+   "anzahl": 13,
+   "abstand_2027_mio": -17.8,
+   "produkte": [
+    "24321",
+    "11161",
+    "22118",
+    "11171",
+    "31211",
+    "31111",
+    "31411",
+    "36311",
+    "53711",
+    "57511",
+    "41431",
+    "55411",
+    "36321"
+   ]
+  },
+  "eins": {
+   "anzahl": 7,
+   "abstand_2027_mio": -12.4,
+   "produkte": [
+    "11141",
+    "24111",
+    "54711",
+    "36111",
+    "11162",
+    "42414",
+    "12811"
+   ]
+  },
+  "rest": {
+   "anzahl": 6,
+   "abstand_2027_mio": -11.5,
+   "produkte": [
+    "36331",
+    "36343",
+    "21612",
+    "36341",
+    "31141",
+    "36342"
+   ]
+  }
+ },
+ "quelle": "analysen/hauptbefunde/out/ansaetze_vs_ist.csv"
+}

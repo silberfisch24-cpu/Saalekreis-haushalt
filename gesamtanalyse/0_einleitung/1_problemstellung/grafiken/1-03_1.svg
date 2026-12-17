@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" width="760" height="170" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 204" width="760" height="204" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Keiner der üblichen Einwände schließt mehr als einen kleinen Teil der Lücke</title>
 <desc id="d">Balken: Lücke 2030 nach korrigierter Planung gegenüber dem Betrag, den jeder Einwand höchstens erklärt.</desc>
-<rect width="760" height="170" fill="#ffffff"/>
+<rect width="760" height="204" fill="#ffffff"/>
 <line x1="250.0" y1="20.0" x2="250.0" y2="144.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="250.0" y="158.0" font-size="11" fill="#5b6b67" text-anchor="middle">0,0</text>
 <line x1="338.0" y1="20.0" x2="338.0" y2="144.0" stroke="#d5dedb" stroke-width="1"/>
@@ -27,4 +27,6 @@
 <text x="242.0" y="129.0" font-size="12" fill="#17211f" text-anchor="end">10 Hebesatzpunkte Kreisumlage</text>
 <rect x="250.0" y="118.0" width="132.9" height="22.0" rx="0" fill="#6e7b77"/>
 <text x="387.9" y="129.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">30,2</text>
+<text x="20.0" y="177.0" font-size="11" fill="#5b6b67" text-anchor="start">Alle Werte für 2030. Lücke: korrigierte Planung [M]; Konnexität: Obergrenze der Lücke bei übertragenen Aufgaben [M];</text>
+<text x="20.0" y="192.0" font-size="11" fill="#5b6b67" text-anchor="start">Ist besser als Plan: Mittel der Jahre 2019–2025 [R]; Kreisumlage: Wirkung von 10 Hebesatzpunkten [M].</text>
 </svg>

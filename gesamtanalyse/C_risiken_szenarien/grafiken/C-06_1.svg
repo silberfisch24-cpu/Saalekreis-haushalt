@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 386" width="760" height="386" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Jugendhilfe: Der Plan wächst langsamer als das Ist, 2032 fehlen 7,5 Mio. EUR</title>
 <desc id="d">Zuschussbedarf Teilhaushalt 07 Jugend ohne Personal in Mio. EUR: Ist 2020–2025, Plan bis 2030 (2031/2032 fortgeschrieben), korrigiert mit dem Ist-Wachstum 2020–2025.</desc>
-<rect width="760" height="386" fill="#ffffff"/>
+<rect width="760" height="420" fill="#ffffff"/>
 <line x1="70.0" y1="330.0" x2="660.0" y2="330.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">30</text>
 <line x1="70.0" y1="292.9" x2="660.0" y2="292.9" stroke="#d5dedb" stroke-width="1"/>
@@ -63,4 +63,6 @@
 <text x="180.2" y="372.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027, ab 2031 fortgeschrieben</text>
 <line x1="429.3" y1="368.0" x2="451.3" y2="368.0" stroke="#c84f00" stroke-width="3" stroke-dasharray="6 4"/>
 <text x="457.3" y="372.0" font-size="11.5" fill="#17211f" text-anchor="start">korrigiert: Ist-Wachstum 7,4 % je Jahr</text>
+<text x="20.0" y="393.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: Ist 2020–2025 und Plan Teilergebnispläne TH 07 (HH2022_HP S. 291 … HH2027_T1 S. 623, Zeilen 10 und 18);</text>
+<text x="20.0" y="408.0" font-size="11" fill="#5b6b67" text-anchor="start">Fortschreibung und Korrektur T19 S1/S3 [R] (analysen/szenarien/out/t19_szenarien.csv).</text>
 </svg>

@@ -17,16 +17,16 @@ Jedes der drei Ziele hat eine Prüfgröße, die in jedem Haushaltsplan und Jahre
 
 
 [^1]: Werte 2031/2032 nur als Fortschreibung des Plans bzw. korrigierte Planung (Annahmen in Teil 6) [M].
-[^2]: Orientierungspfad (Modellwahl): Fehlbetrag 2027 in fünf gleichen Schritten auf 0 bis 2032, also 2028 −28,0, 2029 −21,0, 2030 −14,0, 2031 −7,0 Mio. EUR; auf ihm bleibt das Eigenkapital positiv, Tiefpunkt Ende 2031 19,7 Mio. EUR [M].
-[^3]: § 98 Abs. 5 KVG LSA. Eigenkapital Ende 2025 168,5 Mio. EUR (HH2027_T1 S. 22) abzüglich Haushaltsreste 5,7 Mio. EUR (S. 92) [R].
-[^4]: 1 Hebesatzpunkt 2032 rund 3,3 Mio. EUR (1 % der Umlagegrundlagen 2027 von 287,3 Mio. EUR, HH2027_ANL3 S. 3, mit der Umlage fortgeschrieben); 118,1 / 3,3 ≈ 36 [M].
+[^2]: Orientierungspfad (Modellwahl): Fehlbetrag 2027 in fünf gleichen Schritten auf 0 bis 2032 [M]; Werte unten.
+[^3]: § 98 Abs. 5 KVG LSA; HH2027_T1 S. 22, 92 [R].
+[^4]: 1 Hebesatzpunkt 2032 rund 3,3 Mio. EUR [M]; Rechenweg unten.
 
 <details><summary>Weitere Details</summary>
 
 ### Rechenweg
 
 - Eigenkapital heute: 168,5 − 5,7 = 162,8 Mio. EUR [R].
-- Orientierungspfad: −35,0 × (2032 − Jahr) / 5 [M].
-- Punkte 2032: 118,1 / 3,3 ≈ 36 [M].
+- Orientierungspfad: −35,0 × (2032 − Jahr) / 5, also 2028 −28,0, 2029 −21,0, 2030 −14,0, 2031 −7,0 Mio. EUR; Eigenkapital-Tiefpunkt Ende 2031 19,7 Mio. EUR [M].
+- Punkte 2032: 1 % der Umlagegrundlagen 2027 von 287,3 Mio. EUR (HH2027_ANL3 S. 3), fortgeschrieben ≈ 3,3; 118,1 / 3,3 ≈ 36 [M].
 
 </details>

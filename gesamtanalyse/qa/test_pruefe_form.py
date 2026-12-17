@@ -49,6 +49,10 @@ for satz, n in [("Der Bedarf steigt um 1,2 Mio. EUR bis 2030 (HH 2027 S. 12). Da
                 ("Erst Stufe 1. Dann folgt die 2. Stufe ab 2028.", 2)]:
     erwarte(pf.saetze(satz) == n, f"Satzzählung „{satz}“: {pf.saetze(satz)} statt {n}")
 
+# Definitionstabelle in Teil 0 zulässig (DOKUPRAXIS §5), Kompositum mit Bindestrich kein Begriffsfehler
+erwarte(not any("Tabelle" in t for _, t in gut["MASSSTAB.md"].fehler), "Definitionstabelle in Teil 0 beanstandet")
+erwarte(not any("Best-Case" in t for _, t in gut["MASSSTAB.md"].fehler), "Kompositum Best-Case-Pfad beanstandet")
+
 if fehlschlaege:
     print("FEHLGESCHLAGEN:\n- " + "\n- ".join(fehlschlaege))
     sys.exit(1)

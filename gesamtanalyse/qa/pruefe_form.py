@@ -32,7 +32,8 @@ INHALT = ["0_massstab", "A_datenlage", "B_gesamtlage", "C_risiken_szenarien",
           "D_einzelanalysen", "E_querschnitt"]
 
 NICHT_LIEFERUNG = {"qa", "00_steuerung", "register", "werkzeuge"}  # Steuerung T20, Register maschinell
-STECKBRIEF_FELDER = {"rechtsbindung", "ampel", "hebel_real_mio", "hebel_best_mio", "zuschussbedarf_2027_mio"}
+STECKBRIEF_FELDER = {"rechtsbindung"}  # T20 17.12.: Steckbrief = Teil D oder Kopf mit rechtsbindung (DOKUPRAXIS §5)
+QUELLENSTAND = {"original", "teilweise", "suchauszug"}  # optionales Kopffeld
 PFLICHTFELDER = ["id", "teil", "th", "produkt", "titel", "rechtsbindung",
                  "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab",
                  "ampel", "massstab", "status", "pruefstand"]
@@ -222,6 +223,11 @@ def ist_anhang(pfad):
             or bool(ARBEITSDATEI.match(pfad.name)))
 
 
+def pruefe_quellenstand(b, kopf):
+    if "quellenstand" in kopf and str(kopf["quellenstand"]).split("#")[0].strip() not in QUELLENSTAND:
+        b.F(1, f"Kopf: quellenstand „{kopf['quellenstand']}“ ungültig (original | teilweise | suchauszug)")
+
+
 def pruefe_kopf(b, kopf_roh, text):
     try:
         kopf = yaml.safe_load(kopf_roh) or {}
@@ -243,8 +249,10 @@ def pruefe_kopf(b, kopf_roh, text):
             b.P(1, f"Kopf: status „{kopf['status']}“ nicht im Steckbrief-Wertebereich ({' | '.join(sorted(STATUS))})")
         if not str(kopf["id"]).startswith(teil):
             b.P(1, f"Kopf: id „{kopf['id']}“ beginnt nicht mit dem Teil „{teil}“")
+        pruefe_quellenstand(b, kopf)
         return None
     b.kopf = kopf
+    pruefe_quellenstand(b, kopf)
     fehlt = [f for f in PFLICHTFELDER if f not in kopf]
     if fehlt:
         b.F(1, "Kopf: Felder fehlen: " + ", ".join(fehlt))
@@ -389,8 +397,17 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
         if not danach or "Quelle" not in danach[0]:
             b.P(4, f"Grafik {src}: keine Zeile „Quelle: …“ direkt darunter")
     tab = offene_tabellen(sichtbar)
-    if tab and not anhang:
-        b.F(4, f"{tab} offene Tabelle(n) im sichtbaren Teil – nur eingeklappt oder im Anhang")
+    # DOKUPRAXIS §5: eine Definitionstabelle offen zulässig in Teil 0 und an Kapitelanfängen
+    definition = art == "Dokument" and (wurzel / "0_massstab" in pfad.parents
+                                        or re.search(r"kapitelanfang", pfad.name, re.I))
+    if tab and not anhang and not (definition and tab == 1):
+        b.F(4, f"{tab} offene Tabelle(n) im sichtbaren Teil – nur eingeklappt, im Anhang oder "
+               "1 Definitionstabelle (Teil 0, Kapitelanfang)")
+
+    hilfs = [p.name for p in (pfad.parent / "grafiken").glob("*") if p.suffix not in (".svg", ".png")] \
+        if (pfad.parent / "grafiken").exists() else []
+    if hilfs:
+        b.F(4, "Hilfsskripte gehören nach werkzeuge/, nicht in grafiken/: " + ", ".join(sorted(hilfs)))
 
     # Regel 5: Daten aus einer Datei
     if kopf is not None:
@@ -400,7 +417,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
     ueberschriften = "\n".join(re.findall(r"^#+\s.*$", rumpf, flags=re.M))
     for falsch, richtig, bereich in begriffe:
         wo = ueberschriften if bereich == "ueberschrift" else rumpf
-        if re.search(r"(?<!\w)" + re.escape(falsch) + r"(?!\w)", wo, re.I):
+        if re.search(r"(?<![\w-])" + re.escape(falsch) + r"(?![\w-])", wo, re.I):  # Komposita „Best-Case-Pfad“ zulässig
             b.F(5, f"Begriff „{falsch}“ → „{richtig}“" + (" (Überschrift)" if bereich == "ueberschrift" else ""))
     fremd = sorted({m for m in re.findall(r"\[([A-ZÄÖÜ][A-Za-zÄÖÜäöü]{0,8})\](?![(:])", rumpf)
                     if m not in KENNZEICHEN})

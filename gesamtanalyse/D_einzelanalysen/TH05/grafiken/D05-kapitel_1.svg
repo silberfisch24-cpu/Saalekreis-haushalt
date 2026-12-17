@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img"><title>Museen, Burg und Musikschulen tragen sieben von zehn Euro des Kulturzuschusses</title>
+<line x1="170.0" x2="170.0" y1="30" y2="278" stroke="#d5dedb"/>
+<text x="170.0" y="292" text-anchor="middle" fill="#5b6b67">0,0</text>
+<line x1="272.5" x2="272.5" y1="30" y2="278" stroke="#d5dedb"/>
+<text x="272.5" y="292" text-anchor="middle" fill="#5b6b67">0,5</text>
+<line x1="375.0" x2="375.0" y1="30" y2="278" stroke="#d5dedb"/>
+<text x="375.0" y="292" text-anchor="middle" fill="#5b6b67">1,0</text>
+<line x1="477.5" x2="477.5" y1="30" y2="278" stroke="#d5dedb"/>
+<text x="477.5" y="292" text-anchor="middle" fill="#5b6b67">1,5</text>
+<line x1="580.0" x2="580.0" y1="30" y2="278" stroke="#d5dedb"/>
+<text x="580.0" y="292" text-anchor="middle" fill="#5b6b67">2,0</text>
+<text x="636" y="292" text-anchor="end" fill="#5b6b67" font-size="11">Mio. €</text>
+<text x="162" y="49" text-anchor="end" fill="#17211f">Burg Querfurt</text>
+<rect x="170" y="38" width="352.6" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<rect x="411.9" y="38" width="110.7" height="16" fill="#9cc9e6"/>
+<rect x="493.9" y="38" width="28.7" height="16" fill="#0072b2"/>
+<text x="527.6" y="49" fill="#17211f" font-weight="600">1,72</text>
+<text x="162" y="73" text-anchor="end" fill="#17211f">Musikschule Merseburg</text>
+<rect x="170" y="62" width="237.8" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<rect x="266.4" y="62" width="141.4" height="16" fill="#9cc9e6"/>
+<rect x="297.1" y="62" width="110.7" height="16" fill="#0072b2"/>
+<text x="412.8" y="73" fill="#17211f" font-weight="600">1,16</text>
+<text x="162" y="97" text-anchor="end" fill="#17211f">Museum Schloss Merseburg</text>
+<rect x="170" y="86" width="205.0" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<rect x="309.4" y="86" width="65.6" height="16" fill="#9cc9e6"/>
+<rect x="356.6" y="86" width="18.4" height="16" fill="#0072b2"/>
+<text x="380.0" y="97" fill="#17211f" font-weight="600">1,00</text>
+<text x="162" y="121" text-anchor="end" fill="#17211f">Kulturförderung</text>
+<rect x="170" y="110" width="196.8" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<rect x="317.6" y="110" width="49.2" height="16" fill="#9cc9e6"/>
+<text x="371.8" y="121" fill="#17211f" font-weight="600">0,96</text>
+<text x="162" y="145" text-anchor="end" fill="#17211f">Musikschule Querfurt</text>
+<rect x="170" y="134" width="159.9" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<rect x="233.6" y="134" width="96.4" height="16" fill="#9cc9e6"/>
+<rect x="254.1" y="134" width="75.8" height="16" fill="#0072b2"/>
+<text x="334.9" y="145" fill="#17211f" font-weight="600">0,78</text>
+<text x="162" y="169" text-anchor="end" fill="#17211f">Musikschule Halle</text>
+<rect x="170" y="158" width="157.9" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<rect x="233.6" y="158" width="94.3" height="16" fill="#9cc9e6"/>
+<rect x="256.1" y="158" width="71.8" height="16" fill="#0072b2"/>
+<text x="332.9" y="169" fill="#17211f" font-weight="600">0,77</text>
+<text x="162" y="193" text-anchor="end" fill="#17211f">Tourismus</text>
+<rect x="170" y="182" width="120.9" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<rect x="260.2" y="182" width="30.8" height="16" fill="#9cc9e6"/>
+<text x="295.9" y="193" fill="#17211f" font-weight="600">0,59</text>
+<text x="162" y="217" text-anchor="end" fill="#17211f">Wirtschaftsförderung</text>
+<rect x="170" y="206" width="98.4" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<rect x="243.8" y="206" width="24.6" height="16" fill="#9cc9e6"/>
+<text x="273.4" y="217" fill="#17211f" font-weight="600">0,48</text>
+<text x="162" y="241" text-anchor="end" fill="#17211f">Kreisbauernmuseum</text>
+<rect x="170" y="230" width="82.0" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<rect x="227.4" y="230" width="24.6" height="16" fill="#9cc9e6"/>
+<rect x="245.8" y="230" width="6.2" height="16" fill="#0072b2"/>
+<text x="257.0" y="241" fill="#17211f" font-weight="600">0,40</text>
+<text x="162" y="265" text-anchor="end" fill="#17211f">Breitband</text>
+<rect x="170" y="254" width="75.8" height="16" fill="#6b4c9a" fill-opacity="0.85"/>
+<text x="250.8" y="265" fill="#17211f" font-weight="600">0,37</text>
+<g font-size="11" fill="#5b6b67"><rect x="170" y="6" width="12" height="9" fill="#6b4c9a" fill-opacity="0.85"/><text x="186" y="14">Zuschussbedarf 2027 (freiwillig)</text><rect x="380" y="6" width="12" height="9" fill="#0072b2"/><text x="396" y="14">Hebel realistisch</text><rect x="500" y="6" width="12" height="9" fill="#9cc9e6"/><text x="516" y="14">zusätzlich Best Case</text></g>
+</svg>

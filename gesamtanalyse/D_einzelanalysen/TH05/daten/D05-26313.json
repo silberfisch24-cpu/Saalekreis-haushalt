@@ -1,0 +1,255 @@
+{
+ "id": "D05-26313",
+ "th": "05",
+ "produkt": "26313",
+ "bezeichnung": "Kreismusikschule \"Carl Loewe\" Halle",
+ "stufe": "kurz",
+ "rechtsbindung": "freiwillig",
+ "rechtsbindungsgrad_hh": "100 % freiwillige Aufgabe im eigenen Wirkungskreis",
+ "produktseite": 516,
+ "vbe_2027": 9.806,
+ "zuschussbedarf_2027_mio": 0.77,
+ "beleg_2027": {
+  "quelle": "HH2027_T1",
+  "seite": 518
+ },
+ "hebel_real_mio": 0.35,
+ "hebel_best_mio": 0.46,
+ "hebel": {
+  "real_mio": 0.35,
+  "best_mio": 0.46,
+  "ab": 2028,
+  "voll_ab": 2032,
+  "stufen_real": {
+   "2028": 0.071,
+   "2029": 0.141,
+   "2030": 0.212,
+   "2031": 0.283,
+   "2032": 0.354
+  },
+  "regel": "Entgelte 50 % + Best Case −25 %",
+  "rechenweg": [
+   "Entgelte auf 50% Kostendeckung: 0.50 × Kosten 1.139 − Entgelte 0.216 = 0.354 Mio. EUR, in 5 gleichen Stufen ab 2028, voll 2032",
+   "Best Case zusätzlich 25% des verbleibenden Zuschussbedarfs: 0.25 × (0.771 − 0.354) = 0.104 Mio. EUR"
+  ]
+ },
+ "reihe_zuschussbedarf_eur": [
+  {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 652135.14,
+   "quelle": "HH2023_HP",
+   "seite": 458
+  },
+  {
+   "jahr": 2023,
+   "art": "Ist",
+   "eur": 601719.68,
+   "quelle": "HH2025_T1",
+   "seite": 479
+  },
+  {
+   "jahr": 2024,
+   "art": "Ist",
+   "eur": 719390.92,
+   "quelle": "HH2026_T1",
+   "seite": 482
+  },
+  {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 754968.23,
+   "quelle": "HH2027_T1",
+   "seite": 518
+  },
+  {
+   "jahr": 2026,
+   "art": "Plan",
+   "eur": 661200.0,
+   "quelle": "HH2027_T1",
+   "seite": 518
+  },
+  {
+   "jahr": 2027,
+   "art": "Plan",
+   "eur": 771300.0,
+   "quelle": "HH2027_T1",
+   "seite": 518
+  },
+  {
+   "jahr": 2028,
+   "art": "Plan",
+   "eur": 790400.0,
+   "quelle": "HH2027_T1",
+   "seite": 518
+  },
+  {
+   "jahr": 2029,
+   "art": "Plan",
+   "eur": 816500.0,
+   "quelle": "HH2027_T1",
+   "seite": 518
+  },
+  {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 836400.0,
+   "quelle": "HH2027_T1",
+   "seite": 518
+  }
+ ],
+ "veraenderung": {
+  "ist_erstes": {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 652135.14,
+   "quelle": "HH2023_HP",
+   "seite": 458
+  },
+  "ist_letztes": {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 754968.23,
+   "quelle": "HH2027_T1",
+   "seite": 518
+  },
+  "plan_2030": {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 836400.0,
+   "quelle": "HH2027_T1",
+   "seite": 518
+  },
+  "pct_ist_erstes_bis_plan_2030": 28.3,
+  "pct_ist_2025_bis_plan_2027": 2.2
+ },
+ "struktur_2027": {
+  "kosten_mio": 1.139,
+  "entgelte_mio": 0.216,
+  "zuwendungen_mio": 0.15,
+  "personal_mio": 0.943,
+  "transfer_mio": 0.0,
+  "abschreibungen_mio": 0.006,
+  "deckung_entgelte": 0.1897,
+  "seiten": [
+   517,
+   518
+  ]
+ },
+ "gebaeudeunterhalt_eur": [],
+ "mengen": {
+  "Schüler": [
+   {
+    "name": "Schüler",
+    "jahr": 2023,
+    "art": "Ist",
+    "wert": 792.0,
+    "quelle": "HH2025_T1",
+    "seite": 477,
+    "ueber": "analysen/aufgabenart/freiwillig/je_nutzer.csv (T5)"
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2024,
+    "art": "Ist",
+    "wert": 750.0,
+    "quelle": "HH2026_T1",
+    "seite": 480,
+    "ueber": "analysen/aufgabenart/freiwillig/je_nutzer.csv (T5)"
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2025,
+    "art": "Ist",
+    "wert": 750.0,
+    "quelle": "HH2027_T1",
+    "seite": 516
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2026,
+    "art": "Plan",
+    "wert": 800.0,
+    "quelle": "HH2027_T1",
+    "seite": 516
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2027,
+    "art": "Plan",
+    "wert": 850.0,
+    "quelle": "HH2027_T1",
+    "seite": 516
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2028,
+    "art": "Plan",
+    "wert": 850.0,
+    "quelle": "HH2027_T1",
+    "seite": 516
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2029,
+    "art": "Plan",
+    "wert": 850.0,
+    "quelle": "HH2027_T1",
+    "seite": 516
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2030,
+    "art": "Plan",
+    "wert": 900.0,
+    "quelle": "HH2027_T1",
+    "seite": 516
+   }
+  ]
+ },
+ "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv.",
+ "zuschuss_je_einheit": {
+  "Schüler": [
+   {
+    "jahr": 2023,
+    "art": "Ist",
+    "eur": 759.75
+   },
+   {
+    "jahr": 2024,
+    "art": "Ist",
+    "eur": 959.19
+   },
+   {
+    "jahr": 2025,
+    "art": "Ist",
+    "eur": 1006.62
+   },
+   {
+    "jahr": 2026,
+    "art": "Plan",
+    "eur": 826.5
+   },
+   {
+    "jahr": 2027,
+    "art": "Plan",
+    "eur": 907.41
+   },
+   {
+    "jahr": 2028,
+    "art": "Plan",
+    "eur": 929.88
+   },
+   {
+    "jahr": 2029,
+    "art": "Plan",
+    "eur": 960.59
+   },
+   {
+    "jahr": 2030,
+    "art": "Plan",
+    "eur": 929.33
+   }
+  ]
+ }
+}

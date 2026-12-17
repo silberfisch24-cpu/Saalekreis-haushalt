@@ -1,6 +1,6 @@
 ---
 id: 6-01
-teil: "6"
+teil: 6
 titel: Rahmen und Kostentrend (Annahmen 1–4)
 status: Entwurf
 quellenstand: original

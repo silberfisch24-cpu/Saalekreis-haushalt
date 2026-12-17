@@ -1,6 +1,6 @@
 ---
 id: 6-02
-teil: "6"
+teil: 6
 titel: Einnahmen (Annahmen 5–8)
 status: Entwurf
 quellenstand: original

@@ -1,6 +1,6 @@
 ---
 id: 6-04
-teil: "6"
+teil: 6
 titel: Rechenregeln des Modells (Annahmen 14–18)
 status: Entwurf
 quellenstand: original

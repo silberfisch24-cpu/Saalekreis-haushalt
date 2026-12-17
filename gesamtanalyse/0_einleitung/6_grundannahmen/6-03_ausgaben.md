@@ -1,6 +1,6 @@
 ---
 id: 6-03
-teil: "6"
+teil: 6
 titel: Ausgaben (Annahmen 9–13)
 status: Entwurf
 quellenstand: original

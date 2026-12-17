@@ -1,6 +1,6 @@
 ---
 id: 6-00
-teil: "6"
+teil: 6
 titel: Teil 6 – Grundannahmen der Modellzahlen
 status: Entwurf
 quellenstand: original

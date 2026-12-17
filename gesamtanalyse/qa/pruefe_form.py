@@ -214,7 +214,7 @@ class Befund:
             return str(self.datei)
 
 
-ARBEITSDATEI = re.compile(r"^(README|.*STATUS|ABGLEICH|VERTIEFUNG|G\d_.*|00_UEBERGABE.*)\.md$", re.I)
+ARBEITSDATEI = re.compile(r"^(README|.*STATUS|ABGLEICH|VERTIEFUNG|ERFAHRUNGEN|G\d_.*|00_UEBERGABE.*)\.md$", re.I)
 
 
 def ist_anhang(pfad):
@@ -237,7 +237,10 @@ def pruefe_kopf(b, kopf_roh, text):
     if not isinstance(kopf, dict) or "id" not in kopf:
         return None
     teil = str(kopf.get("teil", ""))
-    if teil != "D" and not STECKBRIEF_FELDER & set(kopf):
+    kapitel_d = teil == "D" and re.fullmatch(r"D\d{2}-00", str(kopf["id"]))  # DOKUPRAXIS §6
+    if kapitel_d and b.datei.name != "00_kapitelanfang.md":
+        b.F(1, "Kapitelanfang Teil D muss THxx/00_kapitelanfang.md heißen")
+    if kapitel_d or (teil != "D" and not STECKBRIEF_FELDER & set(kopf)):
         # Kapitel- oder Arbeitsdokument (Teil 0, A–C, E ohne Steckbriefkopf): nur Grundfelder
         b.info["kapitel"] = True
         fehlt = [f for f in ["id", "teil", "titel", "status"] if f not in kopf]
@@ -271,6 +274,9 @@ def pruefe_kopf(b, kopf_roh, text):
     for feld in ["zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio"]:
         if feld in kopf and not isinstance(kopf[feld], (int, float)):
             b.F(1, f"Kopf: {feld} ist keine Zahl")
+    if "hebel_voll" in kopf and not (isinstance(kopf["hebel_voll"], int)
+                                     and kopf.get("hebel_ab", 2027) <= kopf["hebel_voll"] <= 2032):
+        b.F(1, "Kopf: hebel_voll muss ein Jahr zwischen hebel_ab und 2032 sein")
     if "hebel_ab" in kopf and not (isinstance(kopf["hebel_ab"], int) and 2027 <= kopf["hebel_ab"] <= 2032):
         b.F(1, "Kopf: hebel_ab muss ein Jahr 2027–2032 sein")
     hr, hb = kopf.get("hebel_real_mio"), kopf.get("hebel_best_mio")
@@ -374,7 +380,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
 
     # Regel 3: Längenbudget
     budget = {"Steckbrief": 300, "Punkt": 300, "Kurzsteckbrief": 120}.get(art)
-    if kopf_roh is None and re.search(r"kapitelanfang", pfad.name, re.I):
+    if re.search(r"kapitelanfang", pfad.name, re.I):
         budget = 150
     if budget and b.info["woerter"] > budget:
         b.F(3, f"sichtbarer Teil {b.info['woerter']} Wörter (Budget {budget})")
@@ -429,6 +435,12 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
                     if m not in KENNZEICHEN})
     if fremd:
         b.P(5, "unbekannte Kennzeichen: " + ", ".join(f"[{m}]" for m in fremd) + " (erlaubt [R] [E] [M] [KI])")
+
+    # DOKUPRAXIS §6: keine Dateipfade im sichtbaren Text (nur Hinweis)
+    ohne_bilder = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", sichtbar)
+    pfade = sorted(set(re.findall(r"[\w./-]+\.(?:md|json|csv|py|svg|png|pdf)\b", ohne_bilder)))
+    if pfade and art not in ("Anhang",):
+        b.P(5, "Dateipfade im sichtbaren Text (§6: Kürzel statt Pfad, Quellen in die Fußzeile): " + ", ".join(pfade[:4]))
 
     # Regel 6: Belege
     ohne = [e for e in einheiten(sichtbar) if ZAHL.search(e) and not BELEG.search(e)
@@ -501,14 +513,16 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
         if prod and erwartet and rb in RECHTSBINDUNG and rb != erwartet:
             b.P("Q", f"Rechtsbindung „{rb}“, T5-Einstufung (aufgabenart.csv) „{t5[prod]}“ → „{erwartet}“: "
                      "Abweichung in Details 1 begründet? (Rechtsansprüche wie HzE = Pflicht mit Spielraum + Zusatz)")
-        hb = kopf.get("hebel_best_mio")
+        hb, hr = kopf.get("hebel_best_mio"), kopf.get("hebel_real_mio")
+        fragen_da = bool(listenpunkte(teile.get("Fragen an die Verwaltung", ""))) or "Frage:" in sichtbar
         if isinstance(hb, (int, float)):
-            if kopf.get("ampel") == "grün" and hb >= 0.25:
-                b.P("Q", f"Ampel grün trotz Hebel Best Case {hb} Mio.")
-            if kopf.get("ampel") == "rot" and hb == 0:
-                b.P("Q", "Ampel rot ohne Hebel – Handlungsbedarf ohne Chance?")
-        if rb == "echte Pflicht" and isinstance(kopf.get("hebel_real_mio"), (int, float)) and kopf["hebel_real_mio"] > 0:
-            b.P("Q", "echte Pflicht mit Hebel realistisch > 0 – nur ohne Leistungsabbau zulässig (Begriffe Abschnitt 3)")
+            # Ampelregel DOKUPRAXIS §6: grün = kein Hebel und keine offenen Fragen; gelb = Hebel ≥ 0,25 oder Fragen
+            if kopf.get("ampel") == "grün" and (hb > 0 or fragen_da):
+                b.F("Q", f"Ampel grün, aber Hebel Best Case {hb} Mio. oder offene Fragen (Ampelregel §6)")
+            if kopf.get("ampel") == "gelb" and hb < 0.25 and not fragen_da:
+                b.P("Q", "Ampel gelb ohne Hebel ≥ 0,25 Mio. und ohne Fragen (Ampelregel §6)")
+        if rb == "echte Pflicht" and any(isinstance(x, (int, float)) and x > 0 for x in (hr, hb)):
+            b.F("Q", "echte Pflicht: Hebel realistisch und Best Case müssen 0 sein (Hebelregel §6)")
     return b
 
 
@@ -546,7 +560,7 @@ def pruefe_oeffentlich(dateien, regeln):
                 m = muster.search(zeile)
                 if m:
                     if stufe == "INHALT":  # T20 17.12.: Namen nur in Inhaltsdokumenten verboten
-                        if not ist_inhalt(p):
+                        if not ist_inhalt(p) or ARBEITSDATEI.match(p.name):
                             continue
                         stufe = "FEHLER"
                     aus.append((p, nr, stufe, hinweis, m.group(0)))
@@ -582,9 +596,14 @@ def querschnitt(befunde, korpus):
                 for b in liste:
                     b.F(9, f"{art} {k} kommt mehrfach vor: " + ", ".join(x.datei.name for x in liste))
     # Textdubletten (≥ 12 gleiche Wörter in Folge) gegen alle Inhaltsdateien
-    sch = {p: schindeln(re.sub(r"^---\n.*?\n---", "", p.read_text(encoding="utf-8"), flags=re.S)) for p in korpus}
+    # Dubletten nur im sichtbaren Teil und ohne Vorlagentext (DOKUPRAXIS §6, T20 17.12.)
+    vorlage = set()
+    for v in (REPO / "gesamtanalyse" / "00_steuerung").glob("VORLAGE_*.md"):
+        vorlage |= schindeln(ohne_details(trenne_kopf(v.read_text(encoding="utf-8"))[1]))
+    sicht = lambda p: schindeln(ohne_details(trenne_kopf(p.read_text(encoding="utf-8"))[1])) - vorlage
+    sch = {p: sicht(p) for p in korpus}
     for b in befunde:
-        eigen = sch.get(b.datei) or schindeln(b.datei.read_text(encoding="utf-8"))
+        eigen = sch.get(b.datei) or sicht(b.datei)
         for p, andere in sch.items():
             if p == b.datei:
                 continue

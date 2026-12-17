@@ -3,6 +3,7 @@
 import contextlib
 import io
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -52,6 +53,23 @@ for satz, n in [("Der Bedarf steigt um 1,2 Mio. EUR bis 2030 (HH 2027 S. 12). Da
 # Definitionstabelle in Teil 0 zulässig (DOKUPRAXIS §5), Kompositum mit Bindestrich kein Begriffsfehler
 erwarte(not any("Tabelle" in t for _, t in gut["MASSSTAB.md"].fehler), "Definitionstabelle in Teil 0 beanstandet")
 erwarte(not any("Best-Case" in t for _, t in gut["MASSSTAB.md"].fehler), "Kompositum Best-Case-Pfad beanstandet")
+
+# DOKUPRAXIS §6: Kapitelanfang D, Hebel- und Ampelregel
+k = gut["00_kapitelanfang.md"]
+erwarte(not k.fehler and k.info.get("kapitel"), f"Kapitelanfang D falsch behandelt: {k.fehler}")
+fall = T / "gut/D_einzelanalysen/TH99/99999_testfall.md"
+roh = fall.read_text(encoding="utf-8")
+with tempfile.TemporaryDirectory() as tmp2:
+    import shutil  # noqa: E402
+    ziel = Path(tmp2) / "w"
+    shutil.copytree(T / "gut", ziel)
+    f2 = ziel / "D_einzelanalysen/TH99/99999_testfall.md"
+    f2.write_text(roh.replace("rechtsbindung: Pflicht mit Spielraum", "rechtsbindung: echte Pflicht")
+                  .replace("ampel: gelb", "ampel: grün"), encoding="utf-8")
+    b2 = pf.pruefe_datei(f2, ziel, [], {"GG1", "GG3", "K1"}, {})
+    t2 = " | ".join(t for _, t in b2.fehler)
+    erwarte("echte Pflicht: Hebel" in t2, "Hebelregel echte Pflicht nicht erkannt")
+    erwarte("Ampel grün, aber" in t2, "Ampelregel grün nicht erkannt")
 
 # Regel 11: öffentliches Repo
 import tempfile  # noqa: E402

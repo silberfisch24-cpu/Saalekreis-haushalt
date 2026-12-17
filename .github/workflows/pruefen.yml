@@ -1,0 +1,37 @@
+# Prüf-Gate (QA M2): läuft bei jedem PR auf main. Grün ist Voraussetzung für den Merge (Branch-Schutz in den Repo-Einstellungen).
+# Umfang nach geänderten Dateien (scripts/pruefen.py): Plausibilität, Vorjahre, Kernzahlen immer; Drift und Atlas nur bei Bedarf.
+name: Prüfen
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: pruefen-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Werkzeuge
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq poppler-utils
+          pip install -q pdfplumber==0.11.10
+          npm install -g playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Prüfen
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python3 -I scripts/pruefen.py --basis "origin/${{ github.base_ref }}"
+          else
+            python3 -I scripts/pruefen.py --alles
+          fi

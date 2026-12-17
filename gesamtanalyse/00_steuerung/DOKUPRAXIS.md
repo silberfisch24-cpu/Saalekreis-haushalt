@@ -56,14 +56,21 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 
 | Begriff | Bedeutung |
 |---|---|
-| echte Pflicht | Ob und Umfang gesetzlich fest, Kreis reicht 1:1 durch (= E-010) |
-| Pflicht mit Spielraum | Ob fest, Art, Standard oder Menge gestaltbar |
-| freiwillig | weder Ob noch Umfang vorgeschrieben |
+| echte Pflicht / Pflicht mit Spielraum / freiwillig | Rechtsbindung in drei Stufen. **Maßgebliche Definition und Abgrenzung (auch Rechtsansprüche wie HzE): `0_massstab/RECHTSBINDUNG.md`** |
 | Zuschussbedarf | negatives Ergebnis nach ILV (Zeile 25), wie im Atlas |
 | Hebel realistisch / Best Case | Wirkung in Mio. EUR je Jahr ab Startjahr; realistisch = ohne Rechtsänderung und ohne Leistungsabbau bei echten Pflichten; Best Case = alle gestaltbaren Spielräume genutzt |
 | Befund / Fragen / Chancen | Was ist (Fakt + Bewertung) / was die Verwaltung beantworten muss / was im besten Fall erreichbar ist und wie wir uns einbringen |
+| ◇ | Aussage beruht nur auf Suchauszug, Volltext nicht gelesen (wird bei Vertiefung entfernt). Ohne Zeichen = am Original geprüft |
 | Ampel | grün = kein Handlungsbedarf · gelb = prüfen/nachsteuern · rot = deutlicher Handlungsbedarf |
 
 ## 4 Prüfliste T20.Q (je Lieferung)
 
 1. Kopf vollständig und gültig (Vorlage). 2. Kernaussage ≤ 3 Sätze. 3. Längenbudget eingehalten. 4. Höchstens 2 Grafiken, Grafiktitel = Aussage, keine offene Tabelle außer im Anhang. 5. Begriffe und Kennzeichen wie oben. 6. Jede Zahl mit Dokument und Seite oder [R]/[M] mit Rechenweg in den Details. 7. Fakt/Annahme/Bewertung getrennt. 8. Verweis auf Maßstab Teil 0. 9. Nichts doppelt (Verweis statt Wiederholung). 10. Fragen nummeriert.
+
+## 5 Kopf, Ausnahmen, Quellenstand (T20, 17.12.2026)
+
+- **Steckbrief** = Datei in Teil D oder mit Kopffeld `rechtsbindung`; voller Kopf laut Vorlage Pflicht.
+- **Kapiteldokument** (Teil 0, A, B, C, E, F): Mindestkopf `id`, `teil`, `titel`, `status`.
+- **Definitionstabellen** (Begriffe, Kürzel, Stufen) dürfen in Teil 0 und an Kapitelanfängen offen stehen (Ausnahme von Regel 4), höchstens eine je Dokument.
+- **Optionales Kopffeld `quellenstand`:** `original` | `teilweise` | `suchauszug`. Bei `teilweise`/`suchauszug` sind die betroffenen Aussagen mit ◇ markiert.
+- **Hilfsskripte** gehören nach `werkzeuge/`, nicht neben Grafiken.

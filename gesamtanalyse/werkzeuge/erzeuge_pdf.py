@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""Steckbrief-Dateien (Markdown mit YAML-Kopf) → HTML → PDF (A4 hoch), Look and Feel nach DOKUPRAXIS §2.
+
+Fünf Seitentypen: Titel/Auf einen Blick, Kapitelanfang, Übersicht (folgt), Steckbrief (1 Seite),
+Kurzsteckbrief (½ Seite, zwei je Seite). Gedruckt wird nur der sichtbare Teil; „Weitere Details“ bleiben in der
+Quelldatei (Anhang folgt mit dem Gesamtdokument). Die Belege aus den Details erscheinen als Fußzeile.
+
+Aufruf (Repo-Root):
+  python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --muster        Muster-PDF des Piloten (Titel, Kapitel TH 05,
+                                                                    zwei volle, eine Seite Kurzsteckbriefe)
+  python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --th 05         alle Seiten eines Teilhaushalts
+  … --nur-html                                                      ohne PDF (kein Chromium nötig)
+Ausgabe: gesamtanalyse/F_gesamtdokument/muster/<name>.html und .pdf
+PDF über Chromium/Chrome im Headless-Modus (Umgebungsvariable CHROME oder Suche im Pfad).
+"""
+import argparse
+import datetime
+import html
+import os
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+import yaml
+
+REPO = Path(__file__).resolve().parents[2]
+GA = REPO / "gesamtanalyse"
+WZ = Path(__file__).resolve().parent
+AUSGABE = GA / "F_gesamtdokument" / "muster"
+STAND = "Datenstand HH 2027 (Vorlage BV 062/2026)"
+
+RB_FARBE = {"echte Pflicht": "#6e7b77", "Pflicht mit Spielraum": "#0c6466", "freiwillig": "#6b4c9a"}
+AMPEL = {"grün": "#2f8a4c", "gelb": "#d9a400", "rot": "#c0392b"}
+
+
+# ------------------------------------------------------------------ Markdown (nur der in der Vorlage genutzte Teil)
+def trenne_kopf(text):
+    if text.startswith("---\n"):
+        ende = text.find("\n---", 4)
+        return yaml.safe_load(text[4:ende]) or {}, text[ende + 4:].lstrip("\n")
+    return {}, text
+
+
+def inline(t):
+    t = html.escape(t, quote=False)
+    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
+    t = re.sub(r"\[(R|E|M|KI)\]", r'<span class="kz">[\1]</span>', t)
+    return t
+
+
+def bild(src, basis, alt):
+    pfad = (basis / src).resolve()
+    if pfad.suffix == ".svg" and pfad.exists():
+        svg = pfad.read_text(encoding="utf-8")
+        svg = re.sub(r'\swidth="\d+"\sheight="\d+"', ' width="100%"', svg, count=1)
+        return f'<figure><figcaption>{html.escape(alt)}</figcaption>{svg}</figure>'
+    return f'<figure><figcaption>{html.escape(alt)}</figcaption><div class="fehlt">Grafik fehlt: {html.escape(src)}</div></figure>'
+
+
+def md_html(text, basis):
+    """Absätze, Listen, Überschriften, Tabellen, Bilder; HTML-Kommentare entfallen."""
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    aus, liste, tabelle, absatz = [], None, [], []
+
+    def schliesse():
+        nonlocal liste, tabelle, absatz
+        if absatz:
+            aus.append("<p>" + inline(" ".join(absatz)) + "</p>")
+            absatz = []
+        if liste:
+            aus.append(f"</{liste}>")
+            liste = None
+        if tabelle:
+            kopf, *rumpf = [z for z in tabelle if not re.match(r"^\|?\s*:?-{3,}", z)]
+            zellen = lambda z: [c.strip() for c in z.strip().strip("|").split("|")]
+            aus.append("<table><tr>" + "".join(f"<th>{inline(c)}</th>" for c in zellen(kopf)) + "</tr>"
+                       + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in zellen(z)) + "</tr>" for z in rumpf)
+                       + "</table>")
+            tabelle = []
+
+    for zeile in text.splitlines():
+        s = zeile.strip()
+        m_bild = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)", s)
+        if not s:
+            schliesse()
+        elif m_bild:
+            schliesse()
+            aus.append(bild(m_bild.group(2), basis, m_bild.group(1)))
+        elif s.startswith("Quelle:"):
+            schliesse()
+            aus.append(f'<p class="quelle">{inline(s)}</p>')
+        elif s.startswith("|"):
+            if absatz or liste:
+                schliesse()
+            tabelle.append(s)
+        elif re.match(r"^#{1,4}\s", s):
+            schliesse()
+            n = len(s.split()[0])
+            aus.append(f"<h{n + 1}>{inline(s[n + 1:])}</h{n + 1}>")
+        elif re.match(r"^([-*]|\d+\.)\s", s):
+            art = "ol" if re.match(r"^\d+\.", s) else "ul"
+            if absatz or tabelle:
+                schliesse()
+            if liste != art:
+                if liste:
+                    aus.append(f"</{liste}>")
+                aus.append(f"<{art}>")
+                liste = art
+            aus.append("<li>" + inline(re.sub(r"^([-*]|\d+\.)\s", "", s)) + "</li>")
+        elif liste and zeile.startswith("  "):
+            aus[-1] = aus[-1][:-5] + " " + inline(s) + "</li>"
+        else:
+            if liste or tabelle:
+                schliesse()
+            absatz.append(s)
+    schliesse()
+    return "\n".join(aus)
+
+
+def teile(rumpf):
+    """Sichtbarer Teil in Abschnitte (## …) und Belege aus den Details."""
+    details = "\n".join(re.findall(r"<details\b.*?</details>", rumpf, flags=re.S))
+    sichtbar = re.sub(r"<details\b.*?</details>", "", rumpf, flags=re.S)
+    abschnitte, name, puffer, vorspann = {}, None, [], []
+    for z in sichtbar.splitlines():
+        m = re.match(r"^##\s+(.*)$", z)
+        if m:
+            if name:
+                abschnitte[name] = "\n".join(puffer)
+            name, puffer = m.group(1).strip(), []
+        elif name:
+            puffer.append(z)
+        else:
+            vorspann.append(z)
+    if name:
+        abschnitte[name] = "\n".join(puffer)
+    # Verweiszeile „Maßstab: Teil 0 …“ steht im PDF in der Fußzeile
+    abschnitte = {n: "\n".join(z for z in v.splitlines() if not z.startswith(("Maßstab:", "Maßstab Teil 0:"))) for n, v in abschnitte.items()}
+    belege = re.search(r"###\s+Belege\s*\n(.*?)(?=\n###|\n</details>|$)", details, flags=re.S)
+    belege = [re.sub(r"^\s*-\s*", "", z).strip() for z in (belege.group(1).splitlines() if belege else []) if z.strip()]
+    return "\n".join(vorspann), abschnitte, belege
+
+
+def mio(x):
+    return f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + " Mio. €"
+
+
+# ------------------------------------------------------------------ Seiten
+def kopfleiste(k, kurz=False):
+    rb = k.get("rechtsbindung", "")
+    return f"""<div class="kopf" style="--rb:{RB_FARBE.get(rb, '#6e7b77')}">
+  <div class="kopf1"><span class="eyebrow">TH {k['th']} · {k['produkt']}</span>
+    <span class="ampel" style="--a:{AMPEL.get(k.get('ampel'), '#999')}">● {k.get('ampel', '')}</span></div>
+  <div class="titel">{html.escape(str(k['titel']))}</div>
+  <div class="kopf2"><span class="rb">{html.escape(rb)}</span>
+    <span>Zuschussbedarf 2027 <b class="zahl">{mio(k['zuschussbedarf_2027_mio'])}</b></span>
+    <span>Hebel <b class="zahl">{mio(k['hebel_real_mio'])}</b> realistisch · <b class="zahl">{mio(k['hebel_best_mio'])}</b> Best Case
+      {'' if kurz else f"· ab {k['hebel_ab']}"}</span></div>
+</div>"""
+
+
+def fusszeile(k, belege):
+    ms = ", ".join(k.get("massstab") or [])
+    pr = k.get("pruefstand") or "offen"
+    bel = " · ".join(inline(b) for b in belege)
+    return (f'<div class="fuss"><b>Quellen</b> {bel}<br><b>Prüfstand P</b> {html.escape(str(pr))} · '
+            f'<b>Status</b> {html.escape(str(k.get("status", "")))} · <b>Maßstab Teil 0</b> {ms}</div>')
+
+
+def seite_steckbrief(pfad):
+    k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    _, ab, belege = teile(rumpf)
+    kern = md_html(ab.get("Kernaussage", ""), pfad.parent)
+    spalten = "".join(f'<div class="spalte"><h3>{t}</h3>{md_html(ab.get(n, ""), pfad.parent)}</div>'
+                      for n, t in (("Befund", "Befund"), ("Fragen an die Verwaltung", "Fragen an die Verwaltung"),
+                                   ("Chancen (Best Case)", "Chancen (Best Case)")))
+    return f"""<section class="seite steckbrief">{kopfleiste(k)}
+<div class="kern">{kern}</div>
+<div class="bfc">{spalten}</div>
+{fusszeile(k, belege)}</section>"""
+
+
+def block_kurz(pfad):
+    k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    _, ab, belege = teile(rumpf)
+    bfc = next((v for n, v in ab.items() if n.startswith("Befund · Fragen")), "")
+    zeilen = []
+    for z in bfc.splitlines():
+        m = re.match(r"^-\s*(Befund|Frage|Chance):\s*(.*)$", z.strip())
+        if m:
+            zeilen.append(f'<div class="spalte"><h3>{ {"Befund": "Befund", "Frage": "Frage", "Chance": "Chance (Best Case)"}[m.group(1)]}</h3>'
+                          f"<p>{inline(m.group(2))}</p></div>")
+    return f"""<div class="kurz">{kopfleiste(k, kurz=True)}
+<div class="kern">{md_html(ab.get('Kernaussage', ''), pfad.parent)}</div>
+<div class="bfc">{''.join(zeilen)}</div>
+{fusszeile(k, belege)}</div>"""
+
+
+def seite_kapitel(pfad):
+    _, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    vorspann, ab, _ = teile(rumpf)
+    titel = re.sub(r"^#\s*", "", vorspann.strip().splitlines()[0]) if vorspann.strip() else pfad.stem
+    th = re.search(r"TH\s?(\d{2})", titel)
+    inhalt = "".join(f"<h2>{html.escape(n)}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
+    return f"""<section class="seite kapitel"><div class="kapitelband">{'Teil D · Teilhaushalt ' + th.group(1) if th else 'Teil D'}</div>
+<h1>{html.escape(titel)}</h1>{inhalt}</section>"""
+
+
+def seite_titel():
+    heute = datetime.date.today().strftime("%d.%m.%Y")
+    platz = lambda t: f'<div class="platz">{t}</div>'
+    befunde = "".join(f"<li>{platz(f'Befund {i} – folgt aus Teil B–E')}</li>" for i in range(1, 6))
+    return f"""<section class="seite titelseite">
+<div class="eyebrow">Landkreis Saalekreis · Haushaltskonsolidierung 2028–2032</div>
+<h1 class="gross">Gesamtanalyse Haushaltskonsolidierung</h1>
+<div class="untertitel">Auf einen Blick · Entwurf {heute} · {STAND}</div>
+<h2>Kernaussage</h2>{platz('Drei Sätze: Lücke bis 2032, was sie schließt, was wir vorschlagen (folgt aus Teil B und C).')}
+<h2>Lücke bis 2032 und was sie schließt</h2>{platz('Wasserfall-Grafik: Defizit 2032 → Hebel je Teil → verbleibende Lücke (folgt aus Teil C/E).')}
+<h2>Die fünf wichtigsten Befunde</h2><ol class="befunde">{befunde}</ol>
+<div class="muster-hinweis">MUSTER – Titelseite mit Platzhaltern (Pilot T20.D05)</div>
+</section>"""
+
+
+# ------------------------------------------------------------------ Dokument
+def css():
+    schriften = WZ / "schriften"
+    ff = lambda fam, datei, w, st="normal": (f"@font-face{{font-family:'{fam}';font-style:{st};font-weight:{w};"
+                                             f"src:url('{os.path.relpath(schriften / datei, AUSGABE)}') format('woff2')}}")
+    return "\n".join([
+        ff("IBM Plex Sans", "IBMPlexSans-normal.woff2", "400 600"),
+        ff("IBM Plex Sans", "IBMPlexSans-italic.woff2", "400", "italic"),
+        ff("IBM Plex Sans Condensed", "IBMPlexSansCondensed-500.woff2", "500"),
+        ff("IBM Plex Sans Condensed", "IBMPlexSansCondensed-600.woff2", "600"),
+        ff("IBM Plex Mono", "IBMPlexMono-400.woff2", "400"),
+        (WZ / "layout.css").read_text(encoding="utf-8")])
+
+
+def dokument(seiten, titel):
+    return (f'<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>{html.escape(titel)}</title>'
+            f"<style>{css()}</style></head><body>\n" + "\n".join(seiten) + "\n</body></html>\n")
+
+
+def kurz_paare(dateien):
+    seiten = []
+    for i in range(0, len(dateien), 2):
+        seiten.append('<section class="seite kurzseite">' + "".join(block_kurz(p) for p in dateien[i:i + 2])
+                      + "</section>")
+    return seiten
+
+
+def ist_kurz(p):
+    return "## Befund · Fragen · Chancen" in p.read_text(encoding="utf-8")
+
+
+def chrome():
+    for k in [os.environ.get("CHROME"), shutil.which("chromium"), shutil.which("chromium-browser"),
+              shutil.which("google-chrome"), "/opt/pw-browsers/chromium/chrome-linux64/chrome"]:
+        if k and Path(k).exists():
+            return k
+    raise SystemExit("Kein Chromium/Chrome gefunden – CHROME=<pfad> setzen oder --nur-html")
+
+
+def drucke(html_pfad, pdf_pfad):
+    subprocess.run([chrome(), "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
+                    "--allow-file-access-from-files", f"--print-to-pdf={pdf_pfad}", html_pfad.as_uri()],
+                   check=True, capture_output=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--muster", action="store_true")
+    ap.add_argument("--th")
+    ap.add_argument("--nur-html", action="store_true")
+    a = ap.parse_args()
+    if a.muster:
+        d = GA / "D_einzelanalysen" / "TH05"
+        seiten = [seite_titel(), seite_kapitel(d / "00_kapitelanfang.md"),
+                  seite_steckbrief(d / "26311_musikschule_merseburg.md"),
+                  seite_steckbrief(d / "25212_burg_querfurt.md"),
+                  *kurz_paare([d / "26312_musikschule_querfurt.md", d / "28121_kulturfoerderung.md"])]
+        name, titel = "MUSTER_Pilot_TH05", "Muster Gesamtanalyse – Pilot Kultur (TH 05)"
+    elif a.th:
+        d = GA / "D_einzelanalysen" / f"TH{a.th}"
+        md = sorted(p for p in d.glob("*.md") if re.match(r"\d{5}_", p.name))
+        voll = [p for p in md if not ist_kurz(p)]
+        kurz = [p for p in md if ist_kurz(p)]
+        voll.sort(key=lambda p: -trenne_kopf(p.read_text(encoding="utf-8"))[0].get("zuschussbedarf_2027_mio", 0))
+        kurz.sort(key=lambda p: -trenne_kopf(p.read_text(encoding="utf-8"))[0].get("zuschussbedarf_2027_mio", 0))
+        seiten = [seite_kapitel(d / "00_kapitelanfang.md")] + [seite_steckbrief(p) for p in voll] + kurz_paare(kurz)
+        name, titel = f"TH{a.th}_Steckbriefe", f"Gesamtanalyse – Teil D, TH {a.th}"
+    else:
+        ap.error("--muster oder --th angeben")
+    AUSGABE.mkdir(parents=True, exist_ok=True)
+    h = AUSGABE / f"{name}.html"
+    h.write_text(dokument(seiten, titel), encoding="utf-8")
+    print(f"HTML: {h.relative_to(REPO)} ({len(seiten)} Seiten vorgesehen)")
+    if not a.nur_html:
+        p = AUSGABE / f"{name}.pdf"
+        drucke(h, p)
+        print(f"PDF:  {p.relative_to(REPO)}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,121 @@
+{
+ "id": "D05-00",
+ "th": "05",
+ "zuschussbedarf_2027_mio": 8.33,
+ "anzahl": {
+  "voll": 3,
+  "kurz": 7,
+  "sammelzeile": 1
+ },
+ "hebel_real_mio": 1.52,
+ "hebel_best_mio": 3.11,
+ "gruppen_mio": {
+  "Museen und Burg": 3.12,
+  "Musikschulen": 2.71,
+  "Wirtschaft und Tourismus": 1.44,
+  "Förderung Dritter": 0.96
+ },
+ "punkte": [
+  {
+   "id": "D05-25212",
+   "produkt": "25212",
+   "label": "Burg Querfurt",
+   "zb_2027": 1.72,
+   "real": 0.14,
+   "best": 0.54,
+   "stufe": "voll",
+   "rechtsbindung": "freiwillig"
+  },
+  {
+   "id": "D05-26311",
+   "produkt": "26311",
+   "label": "Musikschule Merseburg",
+   "zb_2027": 1.16,
+   "real": 0.54,
+   "best": 0.69,
+   "stufe": "voll",
+   "rechtsbindung": "freiwillig"
+  },
+  {
+   "id": "D05-25211",
+   "produkt": "25211",
+   "label": "Museum Schloss Merseburg",
+   "zb_2027": 1.0,
+   "real": 0.09,
+   "best": 0.32,
+   "stufe": "voll",
+   "rechtsbindung": "freiwillig"
+  },
+  {
+   "id": "D05-28121",
+   "produkt": "28121",
+   "label": "Kulturförderung",
+   "zb_2027": 0.96,
+   "real": 0.0,
+   "best": 0.24,
+   "stufe": "kurz",
+   "rechtsbindung": "freiwillig"
+  },
+  {
+   "id": "D05-26312",
+   "produkt": "26312",
+   "label": "Musikschule Querfurt",
+   "zb_2027": 0.78,
+   "real": 0.37,
+   "best": 0.47,
+   "stufe": "kurz",
+   "rechtsbindung": "freiwillig"
+  },
+  {
+   "id": "D05-26313",
+   "produkt": "26313",
+   "label": "Musikschule Halle",
+   "zb_2027": 0.77,
+   "real": 0.35,
+   "best": 0.46,
+   "stufe": "kurz",
+   "rechtsbindung": "freiwillig"
+  },
+  {
+   "id": "D05-57511",
+   "produkt": "57511",
+   "label": "Tourismus",
+   "zb_2027": 0.59,
+   "real": 0.0,
+   "best": 0.15,
+   "stufe": "kurz",
+   "rechtsbindung": "freiwillig"
+  },
+  {
+   "id": "D05-57111",
+   "produkt": "57111",
+   "label": "Wirtschaftsförderung",
+   "zb_2027": 0.48,
+   "real": 0.0,
+   "best": 0.12,
+   "stufe": "kurz",
+   "rechtsbindung": "freiwillig"
+  },
+  {
+   "id": "D05-25213",
+   "produkt": "25213",
+   "label": "Kreisbauernmuseum",
+   "zb_2027": 0.4,
+   "real": 0.03,
+   "best": 0.12,
+   "stufe": "kurz",
+   "rechtsbindung": "freiwillig"
+  },
+  {
+   "id": "D05-53611",
+   "produkt": "53611",
+   "label": "Breitband",
+   "zb_2027": 0.37,
+   "real": 0.0,
+   "best": 0.0,
+   "stufe": "kurz",
+   "rechtsbindung": "freiwillig"
+  }
+ ],
+ "quelle": "HH2027_T1, Ergebnisplan Zeile 25 je Produkt"
+}

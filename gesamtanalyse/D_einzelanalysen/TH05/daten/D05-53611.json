@@ -1,0 +1,133 @@
+{
+ "id": "D05-53611",
+ "th": "05",
+ "produkt": "53611",
+ "bezeichnung": "Breitband",
+ "stufe": "kurz",
+ "rechtsbindung": "freiwillig",
+ "rechtsbindungsgrad_hh": "100 % freiwillige Aufgabe im eigenen Wirkungskreis",
+ "produktseite": 524,
+ "vbe_2027": null,
+ "zuschussbedarf_2027_mio": 0.37,
+ "beleg_2027": {
+  "quelle": "HH2027_T1",
+  "seite": 525
+ },
+ "hebel_real_mio": 0.0,
+ "hebel_best_mio": 0.0,
+ "hebel": {
+  "real_mio": 0.0,
+  "best_mio": 0.0,
+  "ab": 2028,
+  "voll_ab": 2032,
+  "stufen_real": {},
+  "regel": "kein Hebel (Abschreibungen geförderter Netze)",
+  "rechenweg": []
+ },
+ "reihe_zuschussbedarf_eur": [
+  {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 118243.58,
+   "quelle": "HH2023_HP",
+   "seite": 507
+  },
+  {
+   "jahr": 2023,
+   "art": "Ist",
+   "eur": 164107.57,
+   "quelle": "HH2025_T1",
+   "seite": 529
+  },
+  {
+   "jahr": 2024,
+   "art": "Ist",
+   "eur": 164585.36,
+   "quelle": "HH2026_T1",
+   "seite": 530
+  },
+  {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 380726.96,
+   "quelle": "HH2027_T1",
+   "seite": 525
+  },
+  {
+   "jahr": 2026,
+   "art": "Plan",
+   "eur": 320900.0,
+   "quelle": "HH2027_T1",
+   "seite": 525
+  },
+  {
+   "jahr": 2027,
+   "art": "Plan",
+   "eur": 370600.0,
+   "quelle": "HH2027_T1",
+   "seite": 525
+  },
+  {
+   "jahr": 2028,
+   "art": "Plan",
+   "eur": 372400.0,
+   "quelle": "HH2027_T1",
+   "seite": 525
+  },
+  {
+   "jahr": 2029,
+   "art": "Plan",
+   "eur": 374700.0,
+   "quelle": "HH2027_T1",
+   "seite": 525
+  },
+  {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 356500.0,
+   "quelle": "HH2027_T1",
+   "seite": 525
+  }
+ ],
+ "veraenderung": {
+  "ist_erstes": {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 118243.58,
+   "quelle": "HH2023_HP",
+   "seite": 507
+  },
+  "ist_letztes": {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 380726.96,
+   "quelle": "HH2027_T1",
+   "seite": 525
+  },
+  "plan_2030": {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 356500.0,
+   "quelle": "HH2027_T1",
+   "seite": 525
+  },
+  "pct_ist_erstes_bis_plan_2030": 201.5,
+  "pct_ist_2025_bis_plan_2027": -2.7
+ },
+ "struktur_2027": {
+  "kosten_mio": 2.908,
+  "entgelte_mio": 0.0,
+  "zuwendungen_mio": 0.0,
+  "personal_mio": 0.085,
+  "transfer_mio": 0.0,
+  "abschreibungen_mio": 2.822,
+  "deckung_entgelte": 0.0,
+  "seiten": [
+   525
+  ]
+ },
+ "gebaeudeunterhalt_eur": [],
+ "mengen": {},
+ "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv.",
+ "zuschuss_je_einheit": {}
+}

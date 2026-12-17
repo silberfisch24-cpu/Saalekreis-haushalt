@@ -1,0 +1,15 @@
+# Hebelregeln TH 05 (T20.D05). Alle Werte [M]. zieldeckung = Entgelte/Kosten nach Szenario-Vorgabe des Auftraggebers (T19) vom 17.12.2026
+# (Musikschulen 50 % in 5 Stufen, Museen und Burg 15 %, übrige Entgelte konstant; Rechnung wie T19 H2).
+# best_kuerzung = zusätzlicher Anteil des verbleibenden Zuschussbedarfs im Best Case (T19 H1, Stufe −25 %).
+# rechtsbindung nach gesamtanalyse/0_massstab/RECHTSBINDUNG.md; gruppe für den Kapitelanfang.
+produkt,rechtsbindung,gruppe,label,zieldeckung,best_kuerzung,regel,grafiktitel
+25211,freiwillig,Museen und Burg,Museum Schloss Merseburg,0.15,0.25,Entgelte 15 % + Best Case −25 %,Der Zuschussbedarf des Museums stieg bis 2025 um mehr als ein Viertel
+25212,freiwillig,Museen und Burg,Burg Querfurt,0.15,0.25,Entgelte 15 % + Best Case −25 %,Die Sanierung des Fürstenhauses lässt den Zuschussbedarf 2030 springen
+25213,freiwillig,Museen und Burg,Kreisbauernmuseum,0.15,0.25,Entgelte 15 % + Best Case −25 %,
+26311,freiwillig,Musikschulen,Musikschule Merseburg,0.50,0.25,Entgelte 50 % + Best Case −25 %,Der Zuschussbedarf der Musikschule steigt bis 2030 um fast zwei Drittel
+26312,freiwillig,Musikschulen,Musikschule Querfurt,0.50,0.25,Entgelte 50 % + Best Case −25 %,
+26313,freiwillig,Musikschulen,Musikschule Halle,0.50,0.25,Entgelte 50 % + Best Case −25 %,
+28121,freiwillig,Förderung Dritter,Kulturförderung,,0.25,Best Case −25 %,
+57511,freiwillig,Wirtschaft und Tourismus,Tourismus,,0.25,Best Case −25 %,
+57111,freiwillig,Wirtschaft und Tourismus,Wirtschaftsförderung,,0.25,Best Case −25 %,
+53611,freiwillig,Wirtschaft und Tourismus,Breitband,,0,kein Hebel (Abschreibungen geförderter Netze),

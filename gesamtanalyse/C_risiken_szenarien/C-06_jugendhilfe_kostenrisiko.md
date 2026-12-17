@@ -4,7 +4,7 @@ teil: C
 titel: Kostenrisiko Jugendhilfe in der Finanzplanung
 status: Entwurf
 ampel: rot
-massstab: [GG1, J1, J3]
+massstab: [GG1, L1, L3]
 quellenstand: original
 ---
 
@@ -28,7 +28,7 @@ Quelle: Teilergebnispläne TH 07 (HH2022_HP S. 291 bis HH2027_T1 S. 623); Korrek
 
 ## Chancen (Best Case)
 
-- Gelingt es, das Wachstum auf das Niveau des Plans zu begrenzen (Fach- und Finanzcontrolling, Entgelte gemeinsam verhandeln: J1, J3 in Teil 0), entfallen 2032 rund 7,5 Mio. EUR Mehrbedarf [R]. Einzelhebel folgen im Paket D07.
+- Gelingt es, das Wachstum auf das Niveau des Plans zu begrenzen (Fach- und Finanzcontrolling, Entgelte gemeinsam verhandeln: L1, L3 in Teil 0), entfallen 2032 rund 7,5 Mio. EUR Mehrbedarf [R]. Einzelhebel folgen im Paket D07.
 
 <details><summary>Weitere Details</summary>
 

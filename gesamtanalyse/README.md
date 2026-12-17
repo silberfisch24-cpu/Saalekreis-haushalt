@@ -24,7 +24,9 @@
 **Namensregeln (T20.V prüft):**
 - Steckbrief Teil D: `D_einzelanalysen/THxx/<Produktnr>_<kurzname>.md` (Kleinbuchstaben, ohne Umlaute), Kopf nach `00_steuerung/VORLAGE_Steckbrief.md`, `id` eindeutig (z. B. `D05-26311`).
 - Daten: `…/daten/<id>.json` · Grafiken: `…/grafiken/<id>_<n>.svg` (neben dem Steckbrief).
-- Kapiteldokumente der Teile 0, A–C, E, F im eigenen Ordner, Mindestkopf `id, teil, titel, status` (DOKUPRAXIS §5); nur Bilddateien in `grafiken/`, Hilfsskripte in `werkzeuge/`.
+- Kapiteldokumente der Teile 0, A–C, E, F im eigenen Ordner, Mindestkopf `id, teil, titel, status` (DOKUPRAXIS §5).
+- Kapitelanfang: `00_kapitelanfang.md`, id `A-00` usw. bzw. `Dxx-00` in `THxx/`; zählt nicht als Punkt. Sammelzeile `Dxx-REST` darin, Daten `daten/Dxx-REST.json`, Kapiteldaten `daten/Dxx-kapitel.json`.
+- In `THxx/` nur `.md`; weitere Daten in `daten/` mit Präfix `Dxx-`, nur Bilder in `grafiken/`, Skripte in `werkzeuge/`.
 
 **Register:** `python3 -I gesamtanalyse/werkzeuge/register.py` liest alle Dokumentköpfe und die Planliste und schreibt `register/punkte.csv`, `register/fragen.csv`, `register/STAND.md` (Zählung, Fehler). Mit `--pruefen` nur prüfen (Exit-Code 1 bei Fehlern oder veraltetem Register). Selbsttest: `werkzeuge/test_register.py`.
 

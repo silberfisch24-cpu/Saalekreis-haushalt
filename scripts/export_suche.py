@@ -8,10 +8,11 @@ Schreibt zwei JSON-Dateien in <outdir>:
                der Berichte Personal (T4) und Jugendhilfe (T3)
   seiten.json  Seitentexte (Textebene der PDFs, ohne OCR-Hilfsfassung) für die Volltextsuche
 
+Außerdem index.html (Kopie von dashboard/index.html mit automatischer Datenversion DV, QA M5).
 Jede Zahl behält ihren Beleg (dokument_id, seite).
 Aufruf (Repo-Root, nach build_db.py): python3 -I scripts/export_suche.py <outdir>
 """
-import csv, json, pathlib, re, sqlite3, sys
+import csv, datetime, json, os, pathlib, re, sqlite3, sys, zoneinfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DB = ROOT / "db" / "haushalt.sqlite"
@@ -538,6 +539,15 @@ def main(outdir):
     daten["berichte_pfade"] = sorted(ber)  # Atlas verlinkt nur Berichte, die es auch zeigt (Hinweis P zu #131)
     (out / "daten.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
     (out / "seiten.json").write_text(json.dumps(seiten, ensure_ascii=False, separators=(",", ":")))
+    # Datenversion automatisch (QA M5): index.html aus dashboard/ mit frischer DV daneben schreiben, damit der Browser
+    # daten.json/seiten.json/berichte.json neu lädt. DV aus Umgebung DV= oder Zeitstempel Berlin JJJJ-MM-TT-HHMM.
+    # Der veröffentlichte Stand ist dashboard/index.html bis auf die Zeile const DV.
+    dv = os.environ.get("DV") or datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d-%H%M")
+    html, n = re.subn(r'const DV="[^"]*";', f'const DV="{dv}";', (ROOT / "dashboard" / "index.html").read_text(encoding="utf-8"), count=1)
+    if n != 1:
+        raise SystemExit("dashboard/index.html: Zeile const DV=… nicht gefunden")
+    (out / "index.html").write_text(html, encoding="utf-8")
+    print("index.html mit Datenversion", dv)
     for f in ("daten.json", "seiten.json"):
         print(f, round((out / f).stat().st_size / 1e6, 2), "MB")
     print(f"{len(zeilen)} Planzeilen, {len(anlagen)} Anlagenzeilen, {len(stellen)} Stellenzeilen, {len(kennzahlen)} Kennzahlen")

@@ -63,7 +63,7 @@
 | kreisweit | freiwillig_laufend | 27111 Kreisvolkshochschule Saalekreis | 539.300 | 468 | ohne Ortsangabe |
 | kreisweit | freiwillig_laufend | 11183 Kommunikation/Öffentlichkeitsarbeit | 512.600 | 299 | ohne Ortsangabe |
 | kreisweit | freiwillig_laufend | 57111 Wirtschaftsförderung | 484.800 | 528 | ohne Ortsangabe |
-| kreisweit | freiwillig_laufend | 53611  | 370.600 | 525 | ohne Ortsangabe |
+| kreisweit | freiwillig_laufend | 53611 Breitband | 370.600 | 525 | ohne Ortsangabe |
 | kreisweit | freiwillig_laufend | 28121 Kulturförderung | 362.500 | 521 | ohne Ortsangabe (ohne einzeln zugeordnete Konten) |
 | kreisweit | freiwillig_laufend | 11114 Demografiebeauftragter | 146.300 | 292 | ohne Ortsangabe |
 | kreisweit | freiwillig_laufend | 42111 Förderung des Sports | 100.000 | 523 | ohne Ortsangabe |

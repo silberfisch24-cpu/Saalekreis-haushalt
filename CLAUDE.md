@@ -3,7 +3,7 @@
 ## Pflichtlektüre zu Beginn JEDER Session (in dieser Reihenfolge)
 1. `docs/00_PROJEKTAUFTRAG.md` – Ziel, Schwerpunkte, Qualitätsgrundsätze
 2. `docs/01_PHASENPLAN.md` – aktueller Stand, nächster Schritt
-3. `docs/threads/00_THREAD_PROTOKOLL.md` – welcher Thread bist du, was darfst du schreiben
+3. `docs/threads/00_THREAD_PROTOKOLL.md` + `01_KENNUNGEN.md` – welcher Thread bist du, was darfst du schreiben
 4. Den eigenen Auftrag `docs/threads/Tx_AUFTRAG.md`
 Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUELLEN.md`, `docs/05_OFFENE_PUNKTE.md`.
 
@@ -13,6 +13,7 @@ Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUEL
 - **Fakt ≠ Einstufung ≠ Bewertung** strikt trennen (siehe Projektauftrag).
 - Nur in den Pfaden des eigenen Threads schreiben; Befunde an T0 über die eigene STATUS-Datei.
 - Am Session-Ende: eigene `docs/threads/Tx_STATUS.md` aktualisieren, committen.
+- **Vor jedem PR:** `python3 -I scripts/pruefen.py` muss GRÜN sein; Prüfklasse `[A]`–`[D]` in den PR-Titel; neue Generatoren in `GENERATOREN` (`scripts/pruefen.py`) eintragen (`docs/pruefung/QA_SYSTEM.md`).
 - Ratsinfo (`ratsinfo.saalekreis.de`) nur einzeln und gezielt abrufen, keine ID-Scans.
 - Rollen: Koordinator (Master) vergibt Aufträge; ausführende Threads liefern auf eigenem Branch per PR (E-006).
   Der Koordinator gibt PRs frei; Fragen, Karten und PRs aus dem Konzept-Thread K gibt nur Christian frei.

@@ -456,6 +456,63 @@ def ek_mit(s, verbesserung):
 
 
 # ---------------------------------------------------------------------------
+# 4b Best-Case-Varianten (Christian 17.12.2026 12:49): Pakete + jährliche Gebührensteigerung
+#     + freiwillige Leistungen dauerhaft −25 % (inkl. Burg ohne Unterhaltung, Museen, Theater) – unter Kostendeckel 2 % / 4 %
+# ---------------------------------------------------------------------------
+# "Unterhaltung" der Burg Querfurt (25212) [A]: bauliche Unterhaltung (521…) und Bewirtschaftung (524…) bleiben, nur der Rest wird gekürzt
+BURG_UNTERHALT = sum(mio(v) for (v,) in c27.execute(
+    "select betrag_eur from wert where planjahr=2027 and ebene='konto' and plan='Ergebnisplan' and jahr=2027 "
+    "and produkt_nr='25212' and (sachkonto like '521%' or sachkonto like '524%')"))
+# freiwillige Teilpositionen in Produkten ohne Spielraum (T5, Anl. 1)
+TEILPOS_FREI = 0.0
+with open(os.path.join(ROOT, 'analysen', 'aufgabenart', 'ergebnis_2027', 'teilpositionen_2027.csv'), encoding='utf-8') as fh:
+    for r in csv.DictReader(fh, delimiter=';'):
+        if r.get('block', '').startswith('C') and r.get('teil_kategorie') == 'freiwillig':
+            try:
+                TEILPOS_FREI += float(r.get('ansatz_2027') or 0) / 1e6
+            except ValueError:
+                pass
+basis_frei_bc = basis_h1_voll - BURG_UNTERHALT + TEILPOS_FREI      # freiwillig inkl. Personal, ohne AfA und Burg-Unterhalt
+EUR_JE_STELLE = P27 / BES27                                      # Personalaufwand 2027 je besetzter Stelle
+
+
+def gebuehren_mehr(g, n):
+    """Mehrertrag aus Gebühren (Kostendeckung je Produkt als Obergrenze) und Entgelten freiwilliger Produkte bei +g je Jahr."""
+    w = 0.0
+    for p in geb:
+        if p_wert(p, 4) > 0:
+            w += min(p_wert(p, 4) * ((1 + g) ** n - 1), max(0.0, -p_wert(p, 25)))
+    w += basis_entgelt_frei * ((1 + g) ** n - 1)
+    return w
+
+
+BEST = {
+    'A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Gebühren +5 %/J':
+        {'regenschirm': 0.05, 'frei': 0.25, 'gebuehr': 0.05, 'stellen2022': False},
+    'B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Gebühren +10 %/J':
+        {'regenschirm': 0.10, 'frei': 0.50, 'gebuehr': 0.10, 'stellen2022': True},
+}
+
+
+def best_case(v, d, s):
+    """Ergebnis je Jahr: Zuschussbedarf TH 01–09 wächst höchstens um d ab dem um die Niveau-Maßnahmen gesenkten Stand 2027."""
+    out, mehr = {}, 0.0
+    for j in jahre_ab():
+        n = j - 2027
+        niveau = v['regenschirm'] * (basis_h4 - basis_h1) + v['frei'] * basis_frei_bc
+        if v['stellen2022']:
+            niveau += min(ziel_abbau, A['fluktuation'] * BES27 * n) * EUR_JE_STELLE
+        zus = (Z27 - niveau) * (1 + d) ** n - gebuehren_mehr(v['gebuehr'], n)
+        zus = min(zus, zuschuss_fach(s, j))                     # nie schlechter als ohne Maßnahmen
+        dck = SZ[s][j]['Z10X'] - SZ[s][j]['P10']
+        zins = A['zins_kassenkredit'] * max(mehr, 0)
+        e = dck - zus - zins
+        mehr += erg_b0(j) - e
+        out[j] = e
+    return out
+
+
+# ---------------------------------------------------------------------------
 # 5 Ausgabe
 # ---------------------------------------------------------------------------
 def f(x, nd=1):
@@ -599,6 +656,29 @@ w('\nHebesatzpunkte: so viele Punkte auf alle Hebesätze wären nötig, um im Ja
   'Paket-Wirkung für Szenario a gerechnet; die Hebel wirken in b und c fast gleich (nur H3 hängt an der Kreisumlage). '
   'Überschneidung H1 ⊂ H4 herausgerechnet; H4 ohne Personal, Personal nur über H8.\n')
 
+w('## S6a Best-Case-Varianten unter Kostendeckel [R]\n')
+w('Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, inkl. Personal) wächst ab dem um die Niveau-Maßnahmen gesenkten '
+  'Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; Gebühren steigen zusätzlich jedes Jahr. Der Deckel ersetzt die Wachstumsbremse beim Personal '
+  '(Paket 1: Personalzuwachs halbiert); Personal muss sich in den Deckel einfügen.\n')
+w(f'Niveau-Maßnahmen (Preise 2027): Regenschirm auf {f(basis_h4 - basis_h1)} (ohne freiwillige Leistungen); freiwillige Leistungen auf '
+  f'{f(basis_frei_bc)} = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen {f(basis_h1_voll)}, ohne Unterhaltung und Bewirtschaftung '
+  f'der Burg Querfurt {f(BURG_UNTERHALT,2)} [A], zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten {f(TEILPOS_FREI,2)} (T5); Theater und '
+  f'Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −{f(ziel_abbau,1)} Stellen × {f(EUR_JE_STELLE*1000,1)} TEUR, '
+  f'über Nachbesetzungsstopp bis 2030. Gebühren: je Produkt höchstens bis zur Kostendeckung (2032 dort erreicht: '
+  f'{f(gebuehren_mehr(0.10, 5))} bei +10 %/J, {f(gebuehren_mehr(0.05, 5))} bei +5 %/J).\n')
+w('| Variante | Deckel | Szenario | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |')
+w('|---|---|---|' + '---:|' * (len(jahre_ab()) + 2))
+w('| Ausgleichspfad | | | ' + ' | '.join(f(pfad_ziel(j)) for j in jahre_ab()) + ' | | |')
+for vn, v in list(BEST.items()) + [('nur Deckel (Vergleich)', {'regenschirm': 0, 'frei': 0, 'gebuehr': 0, 'stellen2022': False})]:
+    for d in (0.02, 0.04):
+        for s_ in 'abc':
+            e = best_case(v, d, s_)
+            ek = ek_pfad({j: (erg_b0(j) if j <= 2027 else e[j]) for j in range(2026, 2033)})
+            w(f'| {vn} | {int(d*100)} % | {s_} | ' + ' | '.join(f(e[j]) for j in jahre_ab()) + f' | {f(ek[2032])} | '
+              f'{f(max(0.0, pfad_ziel(2032) - e[2032]) / punkt(s_, 2032), 1)} |')
+w('\nEigenkapital ohne Sofortmaßnahmen 2027. Gebühren: die Kostendeckungsgrenze je Produkt ist berücksichtigt; ob Gebührenordnungen des Bundes/Landes '
+  '(z. B. Kfz, Aufenthalt) eine Erhöhung überhaupt zulassen, ist nicht geprüft. Entgelte freiwilliger Einrichtungen ohne Nachfragerückgang gerechnet [A].\n')
+
 w('## S7 Notwendige Dämpfung: höchstes Wachstum des Zuschussbedarfs TH 01–09 (inkl. Personal) ab 2027 [R]\n')
 w('| Ausgleich im Jahr | B1-a | B1-b | B1-c | zulässiger Zuschussbedarf (B1-a) | Zuschussbedarf B1-a ohne Maßnahmen | zum Vergleich Ist 2020–2025 | Inflationsziel |')
 w('|---|---:|---:|---:|---:|---:|---:|---:|')
@@ -697,7 +777,7 @@ print('Basen: H1', round(basis_h1, 2), 'H4', round(basis_h4, 2), 'Pflicht', roun
 # 6 Grafiken (SVG, Stil wie analysen/hauptbefunde)
 # ---------------------------------------------------------------------------
 def svg_linien():
-    W, H, Lr, R, O, U = 760, 380, 56, 175, 58, 40
+    W, H, Lr, R, O, U = 800, 380, 56, 215, 58, 40
     jahre = list(range(2026, 2033))
     p2 = list(PAKETE)[1]
     reihen = [
@@ -705,6 +785,7 @@ def svg_linien():
         ('korrigiert, a', '#d63c3c', '', {j: SZ['a'][j]['ERG'] for j in jahre}),
         ('korrigiert, c', '#8b1a1a', '', {j: SZ['c'][j]['ERG'] for j in jahre}),
         ('a + Paket 2', '#257de0', '', {j: SZ['a'][j]['ERG'] + (paket_wirkung(PAKETE[p2], j) if j >= START else 0) for j in jahre}),
+        ('Best Case B, Deckel 2 %', '#7b4fd6', '', {j: (best_case(list(BEST.values())[1], 0.02, 'a')[j] if j >= START else erg_b0(j)) for j in jahre}),
         ('Ausgleichspfad', '#00b894', '6 4', {j: pfad_ziel(j) if j >= 2027 else erg_b0(j) for j in jahre}),
     ]
     vmin, vmax = -140, 10
@@ -712,7 +793,7 @@ def svg_linien():
     y = lambda v: O + (vmax - v) * (H - O - U) / (vmax - vmin)
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="system-ui,Segoe UI,Arial" font-size="12">',
          f'<rect width="{W}" height="{H}" fill="#ffffff"/>',
-         '<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Jahresergebnis 2026–2032: Plan, korrigierte Planung, Ausgleichspfad, Paket 2 (Mio. EUR)</text>',
+         '<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Jahresergebnis 2026–2032: Plan, korrigiert, Ausgleichspfad, Paket 2, Best Case (Mio. EUR)</text>',
          '<text x="16" y="40" fill="#666666">Korrigiert = Ist-Wachstum 2020–2025, Kreisumlage mit Leuna-Zahlen; 2031/32 fortgeschrieben. T19 S3, S4b, S6</text>']
     for v in range(-140, 11, 20):
         s.append(f'<line x1="{Lr}" x2="{W-R}" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke="{"#9c9c9c" if v == 0 else "#e6e6e6"}" stroke-width="1"/>')

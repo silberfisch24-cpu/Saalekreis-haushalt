@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="system-ui,Segoe UI,Arial" font-size="12">
-<rect width="760" height="380" fill="#ffffff"/>
-<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Jahresergebnis 2026–2032: Plan, korrigierte Planung, Ausgleichspfad, Paket 2 (Mio. EUR)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="system-ui,Segoe UI,Arial" font-size="12">
+<rect width="800" height="380" fill="#ffffff"/>
+<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Jahresergebnis 2026–2032: Plan, korrigiert, Ausgleichspfad, Paket 2, Best Case (Mio. EUR)</text>
 <text x="16" y="40" fill="#666666">Korrigiert = Ist-Wachstum 2020–2025, Kreisumlage mit Leuna-Zahlen; 2031/32 fortgeschrieben. T19 S3, S4b, S6</text>
 <line x1="56" x2="585" y1="340.0" y2="340.0" stroke="#e6e6e6" stroke-width="1"/>
 <text x="48" y="344.0" text-anchor="end" fill="#666666">-140</text>
@@ -33,6 +33,8 @@
 <text x="593.0" y="331.2" fill="#8b1a1a">korrigiert, c: −133,2</text>
 <polyline points="56.0,148.5 144.2,142.6 232.3,155.2 320.5,172.0 408.7,178.9 496.8,203.9 585.0,231.0" fill="none" stroke="#257de0" stroke-width="2.5"/>
 <text x="593.0" y="235.0" fill="#257de0">a + Paket 2: −82,0</text>
+<polyline points="56.0,148.5 144.2,142.6 232.3,132.3 320.5,125.6 408.7,107.4 496.8,105.6 585.0,103.3" fill="none" stroke="#7b4fd6" stroke-width="2.5"/>
+<text x="593.0" y="107.3" fill="#7b4fd6">Best Case B, Deckel 2 %: −14,1</text>
 <polyline points="56.0,148.5 144.2,142.6 232.3,129.5 320.5,116.3 408.7,103.1 496.8,90.0 585.0,76.8" fill="none" stroke="#00b894" stroke-width="2.5" stroke-dasharray="6 4"/>
 <text x="593.0" y="80.8" fill="#00b894">Ausgleichspfad: 0,0</text>
 </svg>

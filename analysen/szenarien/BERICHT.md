@@ -28,6 +28,9 @@ Die Grundlagen sind übernommen, nicht neu erhoben: T15 (Wachstum, Leuna), T7 (K
 5. **Ausgleich 2032 heißt: Der Zuschussbedarf der Fachbereiche darf nicht mehr wachsen, sondern muss leicht sinken.** Er müsste von 237 (2027) auf
    213 Mio. EUR im Jahr 2032 zurückgehen, also um 2 % im Jahr; bei bisherigem Verlauf wären es 331 Mio. EUR (S7). Selbst wenn der Bedarf
    nur noch mit 2 % im Jahr wächst (Paket 3), fehlen 2032 noch 48 Mio. EUR. Das wären rund 15 Hebesatzpunkte Kreisumlage, im Fall c rund 22 (S6).
+6. **Auch der beste Fall braucht einen kleinen Schritt bei der Kreisumlage.** Der beste Fall ist ein Deckel von 2 % zusammen mit Paket 2,
+   jährlich +10 % Gebühren und halbierten freiwilligen Leistungen. Er folgt dem Pfad bis 2030 und lässt 2032 rund 14 Mio. EUR offen, das sind gut 4 Hebesatzpunkte.
+   Mit einem Deckel von 4 % sind es 38 Mio. EUR (Abschnitt 5a, S6a).
 
 ## Worum es geht
 
@@ -110,6 +113,36 @@ Zum Vergleich: Die Hebesätze liegen seit 2011 bei 39, 41 und 45 v. H. 15 Punkte
 **Notwendige Dämpfung (S7).** Ohne höhere Kreisumlage darf der Zuschussbedarf der Fachbereiche 2032 höchstens 213 Mio. EUR betragen.
 Das sind 24 Mio. EUR weniger als 2027 und 118 Mio. EUR weniger, als bei bisherigem Verlauf zu erwarten wäre. Er müsste also um 2,1 % im Jahr sinken,
 im Fall c um 3,5 %. Im Ist 2020–2025 wuchs dieser Bedarf um 8,2 % im Jahr.
+
+## 5a Best-Case-Varianten unter Kostendeckel (Christian 12:49)
+
+**Worum es geht.** Wie weit kommt man, wenn man die Pakete verschärft und zugleich das Kostenwachstum begrenzt? Der Zuschussbedarf der
+Fachbereiche (TH 01–09, inklusive Personal) darf dabei höchstens um 2 % oder 4 % im Jahr wachsen. Er startet von dem Stand 2027, der um die
+einmaligen Kürzungen gesenkt ist. Gebühren steigen zusätzlich jedes Jahr (S6a).
+
+- **A „Paket 1 plus“:** 5 % Regenschirm, freiwillige Leistungen dauerhaft −25 % (mit Burg ohne Unterhaltung und Bewirtschaftung, Museen, Theater), Gebühren +5 % je Jahr.
+- **B „Paket 2 plus“:** Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Gebühren +10 % je Jahr.
+
+Der Deckel ersetzt den halbierten Personalzuwachs aus Paket 1; das Personal muss sich in den Deckel einfügen.
+
+| Szenario a (c in Klammern) | Deckel | 2028 | 2030 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Ausgleich 2032 |
+|---|---|---:|---:|---:|---:|---:|
+| Ausgleichspfad | | −28,0 | −14,0 | 0,0 | | |
+| B „Paket 2 plus“ | 2 % | −29,5 | −16,3 | −14,1 (−28,1) | −11,5 | 4,3 (9,6) |
+| A „Paket 1 plus“ | 2 % | −41,8 | −34,4 | −33,4 (−47,5) | −95,9 | 10,2 (16,2) |
+| nur Deckel | 2 % | −50,6 | −44,8 | −44,4 (−59,5) | −146,7 | 13,6 (20,3) |
+| B „Paket 2 plus“ | 4 % | −33,9 | −29,8 | −38,0 (−51,9) | −80,5 | 11,6 (17,7) |
+| A „Paket 1 plus“ | 4 % | −46,3 | −49,3 | −59,6 (−74,7) | −171,6 | 18,3 (25,4) |
+| nur Deckel | 4 % | −55,4 | −60,3 | −72,6 (−87,7) | −226,7 | 22,3 (29,9) |
+
+**Kernaussage [R].** Selbst der beste Fall erreicht den Ausgleich 2032 nicht. Gemeint ist B mit 2 %-Deckel: Er folgt dem Pfad bis 2030 fast genau,
+dann bleibt der Fehlbetrag bei rund 14 Mio. EUR stehen. Das Eigenkapital reicht bis Ende 2031 und ist 2032 knapp aufgebraucht (−11,5).
+Für den Ausgleich 2032 fehlen noch gut 4 Hebesatzpunkte (Fall c: knapp 10). Der Deckel entscheidet mehr als die Einzelmaßnahmen:
+Zwischen 2 % und 4 % liegen 2032 rund 24 Mio. EUR, mehr als alle Kürzungen in A zusammen. Bei 4 % steigt der Fehlbetrag ab 2031 wieder.
+
+**Auffälligkeit.** Höhere Gebühren bringen auch jährlich gesteigert wenig: 2032 1,5 (+5 %) bzw. 2,8 Mio. EUR (+10 %). Die meisten
+Gebührenprodukte erreichen nach wenigen Jahren die Kostendeckung, darüber dürfen Gebühren nicht steigen. Ob Bundes- und Landesgebührenordnungen (Kfz,
+Aufenthalt) eine Erhöhung überhaupt zulassen, ist nicht geprüft. Freiwillige Leistungen −25 % bringen rund 2,3 Mio. EUR im Jahr.
 
 ## 6 Bewertung und Einordnung nach der Good-Governance-Leitlinie (T18) [KI]
 

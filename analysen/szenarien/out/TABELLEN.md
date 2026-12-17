@@ -153,6 +153,36 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 
 Hebesatzpunkte: so viele Punkte auf alle Hebesätze wären nötig, um im Jahr den Ausgleichspfad (S4b) zu erreichen. Paket-Wirkung für Szenario a gerechnet; die Hebel wirken in b und c fast gleich (nur H3 hängt an der Kreisumlage). Überschneidung H1 ⊂ H4 herausgerechnet; H4 ohne Personal, Personal nur über H8.
 
+## S6a Best-Case-Varianten unter Kostendeckel [R]
+
+Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, inkl. Personal) wächst ab dem um die Niveau-Maßnahmen gesenkten Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; Gebühren steigen zusätzlich jedes Jahr. Der Deckel ersetzt die Wachstumsbremse beim Personal (Paket 1: Personalzuwachs halbiert); Personal muss sich in den Deckel einfügen.
+
+Niveau-Maßnahmen (Preise 2027): Regenschirm auf 123,2 (ohne freiwillige Leistungen); freiwillige Leistungen auf 9,0 = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen 9,0, ohne Unterhaltung und Bewirtschaftung der Burg Querfurt 0,29 [A], zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten 0,33 (T5); Theater und Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −89,4 Stellen × 88,9 TEUR, über Nachbesetzungsstopp bis 2030. Gebühren: je Produkt höchstens bis zur Kostendeckung (2032 dort erreicht: 2,8 bei +10 %/J, 1,5 bei +5 %/J).
+
+| Variante | Deckel | Szenario | 2028 | 2029 | 2030 | 2031 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Ausgleichspfad | | | −28,0 | −21,0 | −14,0 | −7,0 | 0,0 | | |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Gebühren +5 %/J | 2 % | a | −41,8 | −42,2 | −34,4 | −33,9 | −33,4 | −95,9 | 10,2 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Gebühren +5 %/J | 2 % | b | −41,8 | −42,2 | −42,5 | −42,0 | −41,5 | −120,2 | 13,5 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Gebühren +5 %/J | 2 % | c | −46,6 | −47,4 | −48,1 | −47,9 | −47,5 | −147,8 | 16,2 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Gebühren +5 %/J | 4 % | a | −46,3 | −51,7 | −49,3 | −54,3 | −59,6 | −171,6 | 18,3 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Gebühren +5 %/J | 4 % | b | −46,3 | −51,7 | −57,4 | −62,7 | −68,2 | −196,6 | 22,2 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Gebühren +5 %/J | 4 % | c | −51,2 | −57,0 | −63,1 | −68,7 | −74,7 | −225,0 | 25,4 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Gebühren +10 %/J | 2 % | a | −29,5 | −25,9 | −16,3 | −15,3 | −14,1 | −11,5 | 4,3 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Gebühren +10 %/J | 2 % | b | −29,5 | −25,9 | −24,4 | −23,4 | −22,2 | −35,8 | 7,2 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Gebühren +10 %/J | 2 % | c | −34,4 | −31,0 | −29,7 | −29,0 | −28,1 | −62,5 | 9,6 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Gebühren +10 %/J | 4 % | a | −33,9 | −34,7 | −29,8 | −33,8 | −38,0 | −80,5 | 11,6 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Gebühren +10 %/J | 4 % | b | −33,9 | −34,7 | −37,9 | −41,9 | −46,1 | −104,8 | 15,0 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Gebühren +10 %/J | 4 % | c | −38,7 | −39,8 | −43,2 | −47,5 | −51,9 | −131,5 | 17,7 |
+| nur Deckel (Vergleich) | 2 % | a | −50,6 | −51,8 | −44,8 | −44,7 | −44,4 | −146,7 | 13,6 |
+| nur Deckel (Vergleich) | 2 % | b | −50,6 | −51,8 | −52,9 | −53,1 | −53,0 | −171,8 | 17,2 |
+| nur Deckel (Vergleich) | 2 % | c | −55,5 | −57,1 | −58,6 | −59,1 | −59,5 | −200,1 | 20,3 |
+| nur Deckel (Vergleich) | 4 % | a | −55,4 | −61,7 | −60,3 | −66,3 | −72,6 | −226,7 | 22,3 |
+| nur Deckel (Vergleich) | 4 % | b | −55,4 | −61,7 | −68,4 | −74,7 | −81,2 | −251,7 | 26,4 |
+| nur Deckel (Vergleich) | 4 % | c | −60,2 | −67,0 | −74,1 | −80,7 | −87,7 | −280,1 | 29,9 |
+
+Eigenkapital ohne Sofortmaßnahmen 2027. Gebühren: die Kostendeckungsgrenze je Produkt ist berücksichtigt; ob Gebührenordnungen des Bundes/Landes (z. B. Kfz, Aufenthalt) eine Erhöhung überhaupt zulassen, ist nicht geprüft. Entgelte freiwilliger Einrichtungen ohne Nachfragerückgang gerechnet [A].
+
 ## S7 Notwendige Dämpfung: höchstes Wachstum des Zuschussbedarfs TH 01–09 (inkl. Personal) ab 2027 [R]
 
 | Ausgleich im Jahr | B1-a | B1-b | B1-c | zulässiger Zuschussbedarf (B1-a) | Zuschussbedarf B1-a ohne Maßnahmen | zum Vergleich Ist 2020–2025 | Inflationsziel |

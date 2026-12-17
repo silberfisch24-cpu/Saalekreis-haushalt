@@ -2,7 +2,7 @@
 
 > Automatisch erzeugt mit `python3 -I gesamtanalyse/werkzeuge/register.py`. Nicht von Hand ändern.
 
-**Kernaussage:** 181 Punkte im Register, davon 59 mit Dokument und 122 noch ohne Dokument. 68 Fragen an die Verwaltung gesammelt. **1 Fehler** sind zu beheben (unten).
+**Kernaussage:** 181 Punkte im Register, davon 59 mit Dokument und 122 noch ohne Dokument. 68 Fragen an die Verwaltung gesammelt. Keine Form- oder Ablagefehler.
 
 | Zählung | Verteilung |
 |---|---|
@@ -16,10 +16,6 @@
 Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).
 
 **Kapitelanfänge** (keine Diskussionspunkte): 1-00 Entwurf · 2-00 Entwurf · 3-00 Entwurf · 4-00 Entwurf · 5-00 Entwurf · 6-00 Entwurf · A-00 Entwurf · B-00 Entwurf · C-00 Entwurf · D05-00 QA
-
-## Fehler (Ablage, Namen, Kopf, Verweise)
-
-- 0_einleitung/3_leitlinien/00_kapitelanfang.md: Verweis `../../anhang/AH-01_recherche.md` ins Leere
 
 ## Hinweise
 

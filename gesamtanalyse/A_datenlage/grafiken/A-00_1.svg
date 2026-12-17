@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Ist je Produkt fehlt für 2019, 2020 und 2022</title>
-<desc id="d">Matrix: Ist-Werte 2018–2025 je Ebene (gesamt, Teilhaushalte, Produkte) aus dem Plan zwei Jahre später; gesamt und je Teilhaushalt lückenlos, je Produkt fehlen 2019, 2020 und 2022.</desc>
+<desc id="d">Matrix: Ist-Werte 2018–2025 je Ebene (gesamt, Teilhaushalte, Produkte) aus dem Plan zwei Jahre später; gesamt und je Teilhaushalt lückenlos, je Produkt fehlen 2019, 2020 und 2022. Quelle: db/haushalt_2020–2026.sqlite und db/haushalt.sqlite, Spalte Ergebnis; Ist 2025 vorläufig. Erläuterung und Dokumente je Jahr: A-02. Stand 17.12.2026.</desc>
 <rect width="760" height="300" fill="#ffffff"/>
 <text x="261.0" y="54.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2018</text>
 <text x="261.0" y="68.0" font-size="9.5" fill="#5b6b67" text-anchor="middle">aus HH 2020</text>
@@ -75,6 +75,4 @@
 <rect x="130.0" y="217.0" width="16.0" height="14.0" rx="2" fill="#f6dcc9"/>
 <text x="138.0" y="228.0" font-size="11" fill="#c84f00" text-anchor="middle" font-weight="600">✗</text>
 <text x="152.0" y="228.0" font-size="11.5" fill="#17211f" text-anchor="start">fehlt: Plan ohne Produktpläne (2021, 2022) bzw. nur Kurzfassung (2024)</text>
-<text x="20.0" y="273.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: db/haushalt_2020–2026.sqlite und db/haushalt.sqlite, Spalte Ergebnis; Ist 2025 vorläufig.</text>
-<text x="20.0" y="288.0" font-size="11" fill="#5b6b67" text-anchor="start">Erläuterung und Dokumente je Jahr: A-02. Stand 17.12.2026.</text>
 </svg>

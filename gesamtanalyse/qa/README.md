@@ -1,13 +1,12 @@
 # qa/ – Formprüfung und Überwachung (T20.Q)
 
-**Kernaussage:** Jede Lieferung unter `gesamtanalyse/` geht vor P durch die Formprüfung von T20.Q. Das Skript prüft die Prüfliste DOKUPRAXIS Abschnitt 4 maschinell, T20.Q entscheidet die Verdachtsfälle von Hand und hinterlässt Protokoll und PR-Kommentar. P merged erst danach; Zahlen prüft weiter nur P.
+**Kernaussage:** In der Aufbauphase gilt DOKUPRAXIS §9 „QA leicht, Logik zuerst“: T20.Q prüft Logik der Argumentation, Nachvollziehbarkeit (Herkunft und Kennzeichen vorhanden, nicht nachgerechnet) und Konsistenz zwischen den Teilen. Blockierend sind nur ein rotes Gate, Regel 11 und erkennbare Widersprüche. Formhinweise sammelt `ENDREDAKTION.md`, ohne Nachbesserungsauftrag; Detail- und Abnahmeprüfung erst nach Abnahme Teil D.
 
-**Ablauf je PR**
-1. `python3 -I gesamtanalyse/qa/ueberwache.py` – offene PRs mit Änderungen unter `gesamtanalyse/`, Protokoll vorhanden?
-2. Im PR-Branch: `python3 -I gesamtanalyse/qa/pruefe_form.py --seit <Basis> --protokoll <PR> --kennung <Kennung>` (Basis = `origin/main`, solange ein PR auf einem anderen aufsetzt dessen Branch).
-3. Handprüfung im Protokoll `protokolle/PR<nr>_<Kennung>.md` ausfüllen, Entscheidung: **bestanden** · **kleine Nachbesserung** (ohne erneute Prüfung) · **Nachbesserung** (erneute Prüfung).
-4. Kurzer PR-Kommentar mit Ergebnis und Punkten; Protokolle kommen mit dem nächsten T20.Q-PR ins Repo.
-5. `UEBERWACHUNG.md` nachführen. Bericht an T20 nur bei Aktivität oder Widerspruch.
+**Ablauf je PR (Aufbauphase)**
+1. Reine Form-/Fußnoten-PRs ohne neue Aussagen: grünes Gate genügt, keine Prüfung durch T20.Q.
+2. PRs mit neuen Aussagen: Lesen auf Logik und Konsistenz zu den anderen Teilen (gleiche Zahl, gleicher Begriff, gleiches Kürzel). `pruefe_form.py` nur als Hilfe; seine FEHLER blockieren nur bei Regel 11.
+3. Ein Satz als PR-Kommentar („T20.Q: keine Einwände“ oder der Widerspruch). Keine Protokolldatei je PR.
+4. Formhinweise (Wortzahl, Fußnotenform, Layout, Pfade) eine Zeile in `ENDREDAKTION.md`, kein Auftrag an die Threads.
 
 **Regel 11 öffentliches Repo** (zusätzlich zur Prüfliste, Vorgabe 17.12.): keine Chat-Zitate, persönlichen Vermerke oder Namen von Gesprächspartnern unter `gesamtanalyse/`. Muster in `oeffentlich.csv`; geprüft werden alle Textdateien (`.md .csv .py .svg .json`). Einzeln: `pruefe_form.py --oeffentlich`.
 
@@ -22,6 +21,7 @@
 | `begriffe.csv` | falsche → richtige Begriffe (Text oder nur Überschrift) |
 | `ueberwache.py` | offene PRs unter `gesamtanalyse/` und Protokollstand |
 | `UEBERWACHUNG.md` | Statusampel der Pakete, offene PRs, wiederkehrende Fehler |
-| `protokolle/` | ein Protokoll je geprüftem PR |
+| `protokolle/` | Protokolle bis 17.12.2026 (seither nur PR-Kommentar, §9) |
+| `ENDREDAKTION.md` | Sammelliste Formhinweise für die Endredaktion |
 
 **Statusampel der Pakete:** grün = im Ablauf, keine offene Nachbesserung · gelb = Nachbesserung offen oder seit 1 Tag ohne Bewegung · rot = blockiert (Widerspruch zwischen Paketen, Grundsatzfrage an T20) oder seit 3 Tagen ohne Bewegung.

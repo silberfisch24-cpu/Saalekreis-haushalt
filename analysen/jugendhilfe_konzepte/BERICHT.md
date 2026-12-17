@@ -24,6 +24,23 @@
 4. Für den Saalekreis passen die Preis-Hebel (b) und (f) am besten. Seit 2020 kommt der Anstieg allein aus den **Kosten je
    Fall**, nicht aus mehr Fällen, und 2027 sinkt die Zahl der Pflegekinder, während die Zahl der Heimfälle steigt. [KI]
 
+## Quellenstand nach Originalprüfung (T23, 17.12.2026)
+
+> Nachtrag T23: Die tragenden Quellen wurden am 17.12.2026 im Volltext gelesen (Browser auf dem Rechner des Auftraggebers; Stendal und Sächsischer RH 2024 durch T20.0, siehe `gesamtanalyse/0_massstab/VERTIEFUNG.md`). Ohne Zeichen = am Original geprüft, ◇ = weiter nur Suchauszug. Der Hinweis „gelesen jeweils nur als Suchauszug“ in der Quellenliste gilt nur noch für die hier mit ◇ markierten Quellen.
+
+| Aussage | Quellenstand | Ergebnis der Prüfung |
+|---|---|---|
+| Kernaussage 1 (nicht gesenkt, nur gedämpft) | con_sens SH 2024, Steglitz-Zehlendorf, Germersheim, Stendal geprüft | Bestätigt. Im Vergleichsring Schleswig-Holstein stiegen die Ausgaben je Hilfe im Mittel von 13.004 € (2019) auf 19.610 € (2023); nur ein Kreis (Schleswig-Flensburg) hatte sinkende Fallkosten (S. 36–38). |
+| Hebel (a) Steuerung | con_sens geprüft; gpaNRW ◇ | Bestätigt: 86,8 % der Ausgaben fließen an Träger, die Steuerung der Leistungserbringung ist „die zentrale Stellschraube“; im Mittel etwa 12 Stellen im Sozialdienst je 10.000 junge Menschen (S. 38–41). |
+| Hebel (b) Pflegefamilie statt Heim | LRH NI KB 2019, LRH LSA 2006 geprüft; München, Steinburg ◇ | Bestätigt. LRH Niedersachsen: 2013–2016 im Mittel 16.500 € je Pflegekind und 59.500 € je Heimplatz; 2017 15.147 € und 57.533 €, also 3,8-fach (S. 42–43). LRH Sachsen-Anhalt 2006: Kreise mit sinkenden Ausgaben ersetzten Heimerziehung durch ambulante Hilfen, ohne Ansprüche einzuschränken (Ohrekreis, Stendal; Statement 01.06.2007, S. 12–13). |
+| Hebel (c) Sozialraum, Nordfriesland | con_sens geprüft; Kreisseiten Nordfriesland, Lüneburg ◇ | **Korrektur:** Nordfriesland hatte 2023 mit 29.029 € die höchsten Kosten je Hilfe im Vergleichsring (2022: 14.477 €), teils wegen der Erhebung (Sozialraumbudgets, S. 38, 61). Belegt ist eine Strategie, keine gesunkenen Kosten. Lüneburg: Kreistagsunterlagen nicht lesbar (Sitzungsportal), bleibt ◇. |
+| Hebel (d) Vorbeugung, Germersheim | Meldung 02.10.2026 geprüft | Fallzahl 2025 „erstmals wieder leicht zurückgegangen“, vom ISM als „Stabilisierungseffekt“ gewertet; **keine Kostenzahlen**. „Frühe Hilfen seit 2012“ und „in Kinderarztpraxen“ stehen nicht in der Meldung (◇). |
+| Hebel (e) Schulbegleitung | con_sens geprüft; Aurich, Uelzen, Lübeck, Bayern ◇ | Bestätigt: Schulbegleitung je jungen Einwohner im Mittel 82 € (2019) → 156 € (2023); gesenkt hat nur Schleswig-Flensburg mit Poolmodellen (S. 47–50). |
+| Hebel (f) Entgelte | SRH JB 2024 geprüft (T20.0); SRH 2017 ◇ | Bestätigt: +26 % je Heimfall in drei Jahren, keine Prüfrechte (S. 110–114). Landesrahmenvertrag LSA von 2001: siehe T22 (`analysen/rahmenvertraege/BERICHT.md`). |
+| Kernaussage 3 Stendal | Vorlage 767/2023 geprüft (T20.0) | Bestätigt als Beschluss; **eine Wirkung ist nicht belegt**, „stabil“ betrifft die Zeit bis 2017. |
+| Steglitz-Zehlendorf | Nachtrag HKK 16.02.2026 geprüft | Bestätigt und ergänzt: Defizit 6,9 Mio. €, Ziele −3/−4/−5 Mio. € (2026–2028), 11 Maßnahmen mit zusammen 3,59 Mio. € im Jahr, je mit Verantwortlichem und Controlling-Rhythmus; 49 von 197 Volljährigenhilfen nach Einzelprüfung beendet (S. 8–13). |
+| Volksstimme 2019, LK Leipzig | ◇ | Ein Beitrag des LRH Sachsen-Anhalt zu den Volksstimme-Zahlen 2019 wurde nicht gefunden. |
+
 ## Übersicht: Wer hat was wann gemacht?
 
 | Wer (Einwohner) | Wann | Wie (Strategie) | Wirkung laut Quelle | Belegstärke [E] |
@@ -121,7 +138,7 @@
    Die Websuche fand dort nichts Verwertbares.
 3. Klären, wie groß der Anteil der Schulbegleitung an § 35a im Saalekreis ist (Daten T3). Davon hängt ab, ob Hebel (e) zählt.
 
-## Quellen (gelesen jeweils nur als Suchauszug)
+## Quellen (ursprünglich nur als Suchauszug gelesen; Stand der Originalprüfung siehe Abschnitt „Quellenstand“)
 
 - Landkreis Stendal, Grundsatzbeschluss Strategiekonzept Kostensenkung Jugendhilfe: https://sitzungsdienst.landkreis-stendal.de/bi/vo0050.php?__kvonr=2368
 - Landesrechnungshof Sachsen-Anhalt, Ausführungen des Präsidenten (2006, Ohrekreis und Stendal): https://lrh.sachsen-anhalt.de/fileadmin/Bibliothek/LRH/Berichte/statement06-2.pdf

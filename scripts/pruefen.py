@@ -63,6 +63,8 @@ analysen/szenarien/erzeuge_t19.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_2.py
+gesamtanalyse/werkzeuge/erzeuge_3-00_1.py
+gesamtanalyse/werkzeuge/erzeuge_4-00_1.py
 gesamtanalyse/werkzeuge/erzeuge_5-00_1.py
 gesamtanalyse/werkzeuge/erzeuge_6.py
 gesamtanalyse/werkzeuge/erzeuge_ab.py

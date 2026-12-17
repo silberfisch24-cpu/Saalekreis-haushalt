@@ -9,8 +9,7 @@ status: Entwurf
 
 Der Landkreis plant ab 2026 jedes Jahr 35 bis 48 Mio. EUR Fehlbetrag, weil der Bedarf seiner Fachbereiche schneller wächst als seine allgemeinen Deckungsmittel.[^1] Die Rücklage ist 2027 verbraucht, das Eigenkapital nach dem eigenen Plan Ende 2030 aufgezehrt; das ist Überschuldung [R]. Wachsen die Kosten weiter wie 2020 bis 2025, ist das Eigenkapital schon Ende 2029 negativ [M].
 
-![Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt](grafiken/1-00_1.svg)
-Quelle:[^1]
+![Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt](grafiken/1-00_1.svg)[^1]
 
 ## Worum es geht
 

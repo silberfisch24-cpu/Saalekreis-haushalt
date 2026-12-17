@@ -103,7 +103,7 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 
 **Quellen:** Belege stehen in der Fußzeile bzw. in den Details. Im sichtbaren Text nur, wo es zwingend ist (z. B. Widerspruch zwischen zwei Dokumenten, wörtliches Zitat).
 
-**Quellen zu Abbildungen (Christian, 17.12.2026 21:14):** Auch die Quelle einer Grafik steht nur in der Fußnote; im Markdown steht die Fußnotenmarke direkt hinter dem Bild (`![Aussage](grafiken/<id>_1.svg)[^n]`), keine Zeile „Quelle: …“ darunter. Kennzeichen wie [M] (Modellrechnung ab 2031) gehören in die Bildunterschrift, wenn sie die Aussage der Grafik betreffen. Ausnahme nur, wenn ohne die Angabe die Grafik missverstanden würde.
+**Quellen zu Abbildungen (Christian, 17.12.2026 21:14):** Auch die Quelle einer Grafik steht nur in der Fußnote; im Markdown steht die Fußnotenmarke direkt hinter dem Bild (Bildverweis, dann sofort `[^n]`), keine Zeile „Quelle: …“ darunter. Kennzeichen wie [M] (Modellrechnung ab 2031) gehören in die Bildunterschrift, wenn sie die Aussage der Grafik betreffen. Ausnahme nur, wenn ohne die Angabe die Grafik missverstanden würde.
 
 **Normierung (Kennzahlen je Einheit):**
 - Bezugsjahr ist das letzte belastbare Ist (derzeit 2024; Ist 2025 vorläufig). Pläne werden daran gemessen, nicht umgekehrt.

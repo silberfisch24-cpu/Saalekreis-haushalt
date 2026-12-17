@@ -182,6 +182,9 @@ def atlas():
     if r.returncode or "Befunde:" not in r.stdout:
         melde("Atlas", False, "Konsistenztest bricht ab: " + (r.stderr or r.stdout).strip()[-400:])
         return
+    for z in r.stdout.splitlines():
+        if z.startswith("Diagnose"):
+            print("   " + z[:600])
     teil = r.stdout.split("Befunde:", 1)[1].splitlines()[1:]
     gefunden = {re.sub(r"\d+", "#", z.strip()): z.strip() for z in teil if z.strip()}
     abgleich_bekannt("Atlas", gefunden)

@@ -3,7 +3,7 @@
 const {chromium}=require('playwright');const fs=require('fs');
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
 await p.goto((process.env.ATLAS_URL||'http://127.0.0.1:8765/index.html'));await p.waitForSelector('footer',{timeout:30000});
-await p.evaluate(()=>document.fonts.ready);if(!await p.evaluate(()=>[...document.fonts].some(f=>/IBM Plex Sans/.test(f.family)&&f.status==='loaded'))){console.log('Befunde: 1\nSchriften: IBM Plex Sans nicht geladen – Layoutmessung nicht aussagekräftig');await b.close();return;}
+await p.evaluate(()=>document.fonts.ready);console.log('Diagnose Schriften:',JSON.stringify(await p.evaluate(()=>[...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family+' '+f.weight))),'Viewport',JSON.stringify(await p.evaluate(()=>[innerWidth,innerHeight,devicePixelRatio])));if(!await p.evaluate(()=>[...document.fonts].some(f=>/IBM Plex Sans/.test(f.family)&&f.status==='loaded'))){console.log('Befunde: 1\nSchriften: IBM Plex Sans nicht geladen – Layoutmessung nicht aussagekräftig');await b.close();return;}
 const keys=await p.evaluate(()=>({a:Object.keys(AMT),t:Object.keys(TH),p:Object.keys(P)}));
 const NS=['gesamt','teilhaushalte','aemter','stellenplan','orte','jahre','aenderungen',...keys.t.map(k=>'t-'+k),...keys.a.filter(k=>!k.startsWith('99')).map(k=>'a-'+k),...keys.p.map(k=>'p-'+k)];
 const AU=[]; // bisherige Auswertungsseiten: seit 05.12.2026 Umleitung auf die Kategorien, Prüfung unten
@@ -34,7 +34,7 @@ for(const h of [...NS,...AU,...KA,...SO]){errs.length=0;
       spez:/Spezialisten/.test(app.innerText),kat,top5,lang2,pfeil:/-->|→/.test(all),muster:/\[Muster\]/.test(all),bew:bewertungSichtbar,sumsOhne};});
   if(['aenderungen',...AU,...KA].includes(h)) await p.waitForTimeout(150); // Sprungleiste wird nach musterAnwenden() gezeichnet
   await p.evaluate(()=>document.fonts.ready); // Schriften erst fertig laden, sonst misst der Test die Kopfzeile mit Ersatzschrift (CI, 17.12.2026)
-  const nv=await p.evaluate(()=>({kopf:document.querySelector('header.top').offsetHeight,n2akt:!!document.querySelector('nav.n2 [aria-current]'),
+  const nv=await p.evaluate(()=>({kopf:document.querySelector('header.top').offsetHeight,kopfZeilen:[...document.querySelectorAll('header.top .wrap, #nav3 .wrap')].map(w=>{const k=[...w.children].filter(e=>e.offsetParent);return new Set(k.map(e=>Math.round(e.getBoundingClientRect().top/8))).size+'/'+Math.round(k.reduce((s,e)=>s+e.getBoundingClientRect().width,0))+'/'+w.clientWidth}).join(' '),n2akt:!!document.querySelector('nav.n2 [aria-current]'),
     n3:document.querySelectorAll('#nav3 .wrap > a, #nav3 .wrap > button, #nav3 .grp > a').length,n3akt:!!document.querySelector('#nav3 [aria-current]'),
     jahre:[...document.querySelectorAll('figure.graf rect.plan')].filter(r=>r.closest('svg').querySelector('rect.j-ist,rect.j-27')).length,
     // Vorzeichen (Checkliste 4.6): Produktnummer mit Vorzeichen im Text der Kurzfassung = Vorzeichen derselben Zeile in der Veränderungsgrafik
@@ -81,7 +81,7 @@ for(const r of rows){const f=[];
   if(r.spez)f.push('„Spezialisten“');if(r.pfeil)f.push('Pfeil');if(r.teil==='N'&&r.muster)f.push('[Muster] sichtbar');if(r.teil==='N'&&r.bew)f.push(`${r.bew} Wertungen sichtbar`);
   if(r.sumsOhne.length)f.push('Aufklapper ohne „Weitere Details“: '+r.sumsOhne.slice(0,3).join(' / '));
   // Reiter in drei Stufen (Checkliste 1.9): Kopfzeile kompakt, aktiver Reiter markiert, Stufe 3 wo vorgesehen
-  if(r.kopf>160)f.push(`Kopfzeile ${r.kopf} px hoch`); // drei Stufen einzeilig
+  if(r.kopf>160)f.push(`Kopfzeile ${r.kopf} px hoch`)+console.log(`Diagnose ${r.h}: Kopfzeile ${r.kopf} px, je Zeile Umbrüche/belegt/Breite: ${r.kopfZeilen}`); // drei Stufen einzeilig
   if(!['start','auswertungen','gesamt','orte','jahre','pruefung'].includes(r.h)&&!r.n2akt&&!r.h.startsWith('p-')&&!/^[tak]-/.test(r.h))f.push('kein aktiver Reiter in Stufe 2');
   if(/^(t|a|p)-/.test(r.h)||['teilhaushalte','aemter','querbudgets'].includes(r.h)){if(!r.n3)f.push('ohne Stufe 3');else if(!r.n3akt&&!['teilhaushalte','aemter'].includes(r.h))f.push('Stufe 3 ohne markierten Eintrag');}
   if(['aenderungen',...AU].includes(r.h)&&r.n3<3)f.push(`Sprungleiste mit ${r.n3} Einträgen`);

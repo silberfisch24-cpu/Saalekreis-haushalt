@@ -42,10 +42,10 @@ REG_2019_JA_Jahresabschluss S. 53 bis REG_2024_JA_Jahresabschluss S. 55). 2025 l
 (HH2025_T1 S. 122; HH2027_T1 S. 120). Von 2019 bis 2023 lag der Aufwand jedes Jahr um 10 bis 21 Mio. EUR unter dem Plan (außer 2022).
 2024 lag er erstmals 4,1 Mio. EUR darüber; das bessere Ergebnis kam allein aus 11,7 Mio. EUR Mehrerträgen (REG_2024_JA_Jahresabschluss S. 55).
 
-**Treiber.** Die Verwaltung nennt im Rückblick jedes Jahr dieselben Quellen der Verbesserung: Personal, Schulen (Budget 04) und
-SGB II. Das Personalbudget brachte 3,3 Mio. EUR (2021), 4,5 (2022), 2,4 (2023), 1,7 (2024) und 0,9 Mio. EUR (2025) (HH2023_HP S. 19;
-HH2024_KF S. 19; HH2025_T1 S. 19; HH2026_T1 S. 19; HH2027_T1 S. 19). Das Jugendamt stand für 2020, 2022 und 2023 auf der Liste der
-Verbesserungen (HH2022_HP S. 22; HH2024_KF S. 19; HH2025_T1 S. 19), für 2024 und 2025 nicht mehr (HH2026_T1 S. 19; HH2027_T1 S. 19).
+**Treiber.** Im Rückblick jedes Vorberichts listet die Verwaltung „wesentliche Ergebnisverbesserungen“ auf. Gemeint sind Budgets,
+die im Ist weniger Zuschuss brauchten als geplant, meist weil Mittel nicht ausgegeben wurden; Einsparmaßnahmen sind das nicht.
+Genannt werden jedes Jahr dieselben Budgets: Personal, Schulen (Budget 04) und SGB II. Beim Personalbudget lag das Ist unter dem Plan, um 3,3 Mio. EUR (2021), 4,5 (2022), 2,4 (2023), 1,7 (2024) und 0,9 Mio. EUR (2025) (HH2023_HP S. 19;
+HH2024_KF S. 19; HH2025_T1 S. 19; HH2026_T1 S. 19; HH2027_T1 S. 19). Das Jugendamt stand für 2020, 2022 und 2023 auf dieser Liste (HH2022_HP S. 22; HH2024_KF S. 19; HH2025_T1 S. 19), für 2024 und 2025 nicht mehr (HH2026_T1 S. 19; HH2027_T1 S. 19).
 Die Reihenfolge der Beträge für 2023 ist aus dem Druckbild übernommen (Liste und Beträge stehen dort getrennt).
 
 **Gegenbewegung.** Der Transferaufwand lag 2024 um 13,8 und 2025 um 8,2 Mio. EUR über dem Ansatz [R] (Ansatz HH2024_KF S. 116,

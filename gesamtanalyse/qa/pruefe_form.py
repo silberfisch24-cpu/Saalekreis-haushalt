@@ -237,10 +237,21 @@ def pruefe_kopf(b, kopf_roh, text):
     if not isinstance(kopf, dict) or "id" not in kopf:
         return None
     teil = str(kopf.get("teil", ""))
-    kapitel_d = teil == "D" and re.fullmatch(r"D\d{2}-00", str(kopf["id"]))  # DOKUPRAXIS §6
-    if kapitel_d and b.datei.name != "00_kapitelanfang.md":
-        b.F(1, "Kapitelanfang Teil D muss THxx/00_kapitelanfang.md heißen")
-    if kapitel_d or (teil != "D" and not STECKBRIEF_FELDER & set(kopf)):
+    # DOKUPRAXIS §6 (#277): Kapitelanfänge aller Teile einheitlich 00_kapitelanfang.md, id X-00 bzw. Dxx-00
+    kapitel_d = teil == "D" and re.fullmatch(r"D\d{2}-00", str(kopf["id"]))
+    kapitelanfang = kapitel_d or re.fullmatch(r"[A-CE]-00", str(kopf["id"]))
+    if kapitelanfang:
+        b.info["kapitelanfang"] = True
+        if b.datei.name != "00_kapitelanfang.md":
+            b.F(1, f"Kapitelanfang {kopf['id']} muss 00_kapitelanfang.md heißen (§6)")
+        titel = str(kopf.get("titel", ""))
+        muster = (rf"TH {kopf['id'][1:3]} – \S" if kapitel_d else rf"Teil {teil} – \S")
+        if not re.match(muster, titel):
+            soll = f"TH {kopf['id'][1:3]} – <Name>" if kapitel_d else f"Teil {teil} – <Name>"
+            b.F(1, f"Kapitelanfang: Titel „{titel}“ – erwartet „{soll}“ (§6)")
+    elif re.search(r"kapitelanfang", b.datei.name, re.I):
+        b.F(1, "Datei heißt Kapitelanfang, Kopf-id ist nicht X-00/Dxx-00 (§6)")
+    if kapitelanfang or (teil != "D" and not STECKBRIEF_FELDER & set(kopf)):
         # Kapitel- oder Arbeitsdokument (Teil 0, A–C, E ohne Steckbriefkopf): nur Grundfelder
         b.info["kapitel"] = True
         fehlt = [f for f in ["id", "teil", "titel", "status"] if f not in kopf]
@@ -358,8 +369,8 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
         art = "Punkt"  # Diskussionspunkt der Teile 0, A–C, E mit Befund/Fragen/Chancen, ohne Rechtsbindung
     b.info.update(art=art, woerter=woerter(sichtbar))
 
-    if pfad.name == "00_kapitelanfang.md" and kopf_roh is None:
-        b.F(1, "Kapitelanfang Teil D ohne Kopf – Mindestkopf id: Dxx-00, teil: D, titel, status (§6)")
+    if re.search(r"kapitelanfang", pfad.name, re.I) and kopf_roh is None:
+        b.F(1, "Kapitelanfang ohne Kopf – Mindestkopf id: X-00 bzw. Dxx-00, teil, titel, status (§6)")
     if "D_einzelanalysen" in pfad.parts:
         lose = [p.name for p in pfad.parent.iterdir() if p.is_file() and p.suffix != ".md"]
         if lose:

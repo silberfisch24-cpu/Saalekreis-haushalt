@@ -2,7 +2,7 @@
 
 > T20.Q, Stand 17.12.2026, 16:30 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
 
-**Kernaussage:** Welle 1 und Teil A/B (#266, #270) sind gemergt. Teil C (#272), Kapitelanfänge A/B (#275) und Register §6 (#273) haben die Formprüfung bestanden und liegen bei P. Der Pilot Kultur (#268) wartet auf eine kleine Nachbesserung.
+**Kernaussage:** Welle 1 und Teil A/B (#266, #270) sind gemergt. Kapitelanfänge A/B (#275) und Register §6 (#273) haben die Formprüfung bestanden und liegen bei P; Teil C (#272) braucht eine kleine Nachbesserung am Kapitelanfang. Der Pilot Kultur (#268) wartet auf eine kleine Nachbesserung.
 
 ## Statusampel der Pakete
 
@@ -17,13 +17,14 @@
 | T20.AB Teile A und B | #266 | grün | bestanden (837d592), bei P |
 | T20.D05 Pilot Kultur | #268 | gelb | kleine Nachbesserung: Ampel Breitband, Personennamen, main-Merge, Kopf Kapitelanfang, lose Dateien TH05 |
 | T20 Dokupraxis §6 | #269 | grün | geprüft, Prüfskript angepasst |
-| T20.C Teil C | #272 | grün | bestanden, Empfehlung Dateiname Kapitelanfang |
+| T20.C Teil C | #272 | gelb | kleine Nachbesserung: Kapitelanfang umbenennen + Titel (§6, #277) |
 | T20.AB Kapitelanfänge A/B | #275 | grün | bestanden |
 | T20.V Register §6 | #273 | grün | bestanden |
-| T20.Q Prüfskript §6 | #276 | grün | Kapitelanfang-D-Kopf, lose Dateien |
+| T20.Q Prüfskript §6 | #276 | grün | Kapitelanfänge aller Teile, lose Dateien |
+| T20 Dokupraxis §6 Kapitelanfänge | #277 | grün | bestanden |
 
 ## Offene Fragen an T20
-- Kapitelanfang A–C einheitlich `00_kapitelanfang.md` mit Titel „Teil X – …“? (#272 nutzt `C-00_kapitelanfang.md`.)
+Keine. Entschieden 17.12. (#277): Kapitelanfänge aller Teile `00_kapitelanfang.md`, Titel „Teil X – …“, kein Diskussionspunkt.
 
 Entschieden 17.12. (DOKUPRAXIS §5): Kapitel-Mindestkopf, eine Definitionstabelle je Dokument in Teil 0/Kapitelanfang, RECHTSBINDUNG.md führend, `quellenstand` optional, Hilfsskripte nach `werkzeuge/`. Neu: Regel 11 öffentliches Repo; Teil 0 = 0-01 MASSSTAB, 0-02 RECHTSBINDUNG, 0-03 VERTIEFUNG; Personennamen nur in Steuerungsdateien, nicht in Inhaltsdokumenten; „Projektchat“ als Quellenname ok.
 

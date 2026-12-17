@@ -18,6 +18,7 @@ Exit-Code 1, wenn mindestens ein FEHLER vorliegt.
 import argparse
 import csv
 import datetime
+import html
 import json
 import re
 import subprocess
@@ -343,6 +344,42 @@ def pruefe_daten(b, kopf):
             b.P(5, f"{feld} nicht in der Datendatei – Kopfwert nicht maschinell belegt")
 
 
+_PALETTE = {}
+
+
+def palette(wurzel):
+    """Erlaubte Farben aus werkzeuge/grafik.py (Konstanten bis SCHRIFT); None, wenn das Modul fehlt."""
+    if wurzel not in _PALETTE:
+        modul = wurzel / "werkzeuge" / "grafik.py"
+        farben = None
+        if modul.exists():
+            kopfteil = modul.read_text(encoding="utf-8").split("\nSCHRIFT", 1)[0]
+            farben = {f.lower() for z in kopfteil.splitlines() if re.match(r"[A-Z_]+ *=", z)
+                      for f in re.findall(r"#[0-9a-fA-F]{6}\b", z)}
+        _PALETTE[wurzel] = farben
+    return _PALETTE[wurzel]
+
+
+def pruefe_svg(b, ziel, alt, wurzel):
+    """T20 17.12.: Titel nur als Bildunterschrift/<title>, nicht als sichtbarer Text; Farben nur aus grafik.py."""
+    if ziel.suffix != ".svg" or not ziel.exists():
+        return
+    svg = ziel.read_text(encoding="utf-8")
+    titel = re.search(r"<title[^>]*>(.*?)</title>", svg, re.S)
+    texte = [re.sub(r"<[^>]+>", "", t).strip() for t in re.findall(r"<text\b[^>]*>(.*?)</text>", svg, re.S)]
+    norm = lambda t: re.sub(r"\s+", " ", html.unescape(t)).strip().lower()  # noqa: E731
+    kandidaten = {norm(alt)} | ({norm(titel.group(1))} if titel else set())
+    if any(norm(t) in kandidaten for t in texte if t):
+        b.F(4, f"{ziel.name}: Grafiktitel als sichtbarer Text im SVG – nur Bildunterschrift und <title> (T20)")
+    elif re.search(r'<text\b[^>]*font-size="(1[6-9]|[2-9]\d)', svg):
+        b.P(4, f"{ziel.name}: großer Text (≥ 16 px) im SVG – sichtbarer Titel?")
+    erlaubt = palette(wurzel)
+    if erlaubt is not None:
+        fremd = sorted({f.lower() for f in re.findall(r"#[0-9a-fA-F]{6}\b", svg)} - erlaubt)
+        if fremd:
+            b.F(4, f"{ziel.name}: Farben außerhalb der Palette grafik.py: " + ", ".join(fremd[:6]))
+
+
 def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
     b = Befund(pfad, wurzel)
     text = pfad.read_text(encoding="utf-8")
@@ -422,6 +459,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
             ziel = (pfad.parent / src).resolve()
             if not ziel.exists():
                 b.F(4, f"Grafikdatei fehlt: {src}")
+            pruefe_svg(b, ziel, alt, wurzel)
             if kopf and not re.fullmatch(rf"grafiken/{re.escape(str(kopf['id']))}_\d+\.svg", src):
                 b.P(4, f"Grafikname {src} – Regel: grafiken/{kopf['id']}_<n>.svg")
         danach = sichtbar[ende:].lstrip().splitlines()[:1]

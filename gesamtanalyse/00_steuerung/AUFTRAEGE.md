@@ -34,7 +34,7 @@
 
 ### T20.I – Punkteliste der Gesamtanalyse
 - **Pfade:** `gesamtanalyse/01_inventar/`, Erstbefüllung `gesamtanalyse/register/punkte.csv`.
-- **Auftrag:** Aus dem Inventar G0–G6 (`01_inventar/`, alle 43 Threads + Projektchat) und `00_steuerung/PUNKTE_ROH.md` die endgültige Liste der Diskussionspunkte.
+- **Auftrag:** Aus dem Inventar G0–G6 (alle 43 Threads + Projektchat; nur im Projektordner `/mnt/project-files/gesamtanalyse/`, wegen Chat-Zitaten nicht ins öffentliche Repo) und `00_steuerung/PUNKTE_ROH.md` die endgültige Liste der Diskussionspunkte.
   1. Jeder Punkt: ID, Teil (0/A–E), TH/Produkt falls zutreffend, Titel (≤ 6 Wörter), Fundstellen im Inventar, Paket (z. B. D05, D07, E).
   2. Dubletten zusammenführen, nichts verlieren: Abgleich, dass jeder Befund und jede offene Frage aus G1–G6 einem Punkt zugeordnet ist (`01_inventar/ABGLEICH.md`).
   3. Ergänzen: alle Produkte ≥ 0,25 Mio. EUR Zuschussbedarf Plan 2027 (Ergebnisplan Zeile 25, DB) als D-Punkte, Stufe voll/kurz.

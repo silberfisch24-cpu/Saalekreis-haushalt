@@ -10,7 +10,7 @@ status: Entwurf
 Der Zuschussbedarf der Fachbereiche ist von 2020 bis 2025 um 8,2 % je Jahr gewachsen, von 137,7 auf 204,7 Mio. EUR [R].[^1] Bis 2025 sind die allgemeinen Deckungsmittel mitgewachsen, getragen von der außergewöhnlichen Gewerbesteuer der Stadt Leuna; ab 2026 fallen sie auf rund 200 Mio. EUR zurück, während der Bedarf laut Plan bis 2030 auf 249,8 Mio. EUR steigt.[^2] Das Defizit ist damit strukturell und nicht die Folge eines schlechten Jahres [E].
 
 ![Seit 2026 decken die allgemeinen Mittel den Bedarf der Fachbereiche nicht mehr](grafiken/1-01_1.svg)
-Quelle: Teilergebnispläne Zeile 18 (Ist aus dem Plan zwei Jahre später, Plan HH 2027); Deckungsmittel 2022 nicht erfasst.[^1]
+Quelle:[^1][^2]
 
 ## Befund
 

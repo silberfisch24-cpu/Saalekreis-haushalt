@@ -4,7 +4,7 @@
  "ziele": [
   {
    "name": "1 Haushalt 2032 ausgeglichen",
-   "pruefgroesse": "ordentliches Ergebnis gegen den Ausgleichspfad",
+   "pruefgroesse": "ordentliches Ergebnis im Jahr 2032",
    "heute": -35.0199,
    "plan_2032": -54.613,
    "korr_2032": -118.078,
@@ -12,7 +12,7 @@
   },
   {
    "name": "2 Eigenkapital 2032 nicht negativ",
-   "pruefgroesse": "Eigenkapital zum 31.12.",
+   "pruefgroesse": "Eigenkapital zum 31.12., in keinem Jahr negativ",
    "heute": 162.8391,
    "plan_2032": -149.2859,
    "korr_2032": -353.4519,

@@ -129,16 +129,16 @@ def g2(ek_plan, ek_korr, ek_pfad_ziel):
     jahre = list(range(2025, 2033))
     svg = g.Svg("Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt",
                 "Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), korrigiert nach Ist-Trend, "
-                "Ausgleichspfad bis 2032; Nulllinie = Überschuldung.", 760, 400)
+                "Orientierungspfad bis 2032; Nulllinie = Überschuldung.", 760, 400)
     x, y = g.linien(svg, [
-        dict(name="Ausgleichspfad", werte=ek_pfad_ziel, farbe=g.GUT, strich=g.STRICH_PLAN, beschriftung="letzter"),
+        dict(name="Orientierungspfad", werte=ek_pfad_ziel, farbe=g.GUT, strich=g.STRICH_PLAN, beschriftung="letzter"),
         dict(name="Plan", werte=ek_plan, farbe=g.IST, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
         dict(name="korrigiert", werte=ek_korr, farbe=g.SCHLECHT, strich=g.STRICH_PLAN, beschriftung="letzter"),
     ], jahre, vmin=-360, vmax=200, schritt=80, oben=40, unten=320, links=70, rechts=640)
     svg.linie(70, y(0), 640, y(0), g.TEXT, 1.5)
     svg.text(76, y(0) + 15, "Überschuldung unter 0", 11, g.TEXT)
     svg.text(x(2025), y(ek_plan[2025]) - 10, g.de(ek_plan[2025]), 11.5, g.TEXT, "middle", 600)
-    g.legende(svg, 70, 352, [("Ausgleichspfad (Fehlbetrag bis 2032 auf 0)", g.GUT, "linie_plan"),
+    g.legende(svg, 70, 352, [("Orientierungspfad (Fehlbetrag bis 2032 auf 0)", g.GUT, "linie_plan"),
                              ("Plan HH 2027", g.IST, "linie_plan"), ("korrigiert (Kosten wie 2020–2025)", g.SCHLECHT, "linie_plan")])
     svg.quelle("Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120,",
                "ab 2031 und korrigiert Modell T19 [M].")
@@ -153,7 +153,7 @@ def g3(luecke_2030, einwaende):
     zeilen += [dict(label=e["label"], wert=e["wert"], farbe=g.IST) for e in einwaende]
     g.balken_h(svg, zeilen, oben=24, links=250, rechts=70, zeile=30, nk=1, schritt=20)
     svg.quelle("Alle Werte für 2030. Lücke: korrigierte Planung [M]; Konnexität: Obergrenze der Lücke bei übertragenen Aufgaben [M];",
-               "Ist besser als Plan: Mittel der Jahre 2019–2025 [R]; Kreisumlage: Wirkung von 10 Hebesatzpunkten [R].")
+               "Ist besser als Plan: Mittel der Jahre 2019–2025 [R]; Kreisumlage: Wirkung von 10 Hebesatzpunkten [M].")
     return svg
 
 
@@ -216,7 +216,7 @@ def main():
     einwaende = [
         dict(label="Konnexität übertragene Aufgaben (max.)", wert=round(konnex_2030, 1), beleg="T12: Lücke übertragene Aufgaben 2030 nach Auftragskostenpauschale, Obergrenze [M]"),
         dict(label="Ist besser als Plan (Mittel)", wert=11.7, beleg="T15 L1, B-06 [R]"),
-        dict(label="10 Hebesatzpunkte Kreisumlage", wert=30.2, beleg="T19 S5 H3: 5 Punkte 2030 = 15,1, verdoppelt [R]"),
+        dict(label="10 Hebesatzpunkte Kreisumlage", wert=30.2, beleg="T19 S5 H3: 5 Punkte 2030 = 15,1, verdoppelt [M]"),
     ]
 
     d1 = dict(bedarf_th01_09={str(j): round(v, 3) for j, v in sorted(bedarf.items())},
@@ -230,8 +230,8 @@ def main():
               ergebnis_korrigiert={str(j): round(v, 2) for j, v in sz["B1-a"].items()},
               eigenkapital_plan={str(j): round(v, 1) for j, v in ek_plan.items()},
               eigenkapital_korrigiert={str(j): round(v, 1) for j, v in ek_korr.items()},
-              eigenkapital_ausgleichspfad={str(j): round(v, 1) for j, v in ek_ziel.items()},
-              ausgleichspfad={str(j): round(v, 1) for j, v in pfad.items()},
+              eigenkapital_orientierungspfad={str(j): round(v, 1) for j, v in ek_ziel.items()},
+              orientierungspfad={str(j): round(v, 1) for j, v in pfad.items()},
               jahresabschluss_ergebnis={str(j): [round(v, 1), d, s] for j, (v, d, s) in sorted(ja.items())},
               summe_fehlbetraege_2027_2030=round(-sum(erg27[j] for j in range(2027, 2031)), 1),
               kennzeichnung="Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 und korrigiert Modell T19 [M]")
@@ -242,9 +242,9 @@ def main():
 
     mio = lambda v: g.de(v) + " Mio."
     ziele = [
-        dict(name="1 Haushalt 2032 ausgeglichen", pruefgroesse="ordentliches Ergebnis gegen den Ausgleichspfad",
+        dict(name="1 Haushalt 2032 ausgeglichen", pruefgroesse="ordentliches Ergebnis im Jahr 2032",
              heute=erg27[2027], plan_2032=sz["B0"][2032], korr_2032=sz["B1-a"][2032], ziel=0.0, fmt=mio, schlecht=lambda v: v < 0),
-        dict(name="2 Eigenkapital 2032 nicht negativ", pruefgroesse="Eigenkapital zum 31.12.",
+        dict(name="2 Eigenkapital 2032 nicht negativ", pruefgroesse="Eigenkapital zum 31.12., in keinem Jahr negativ",
              heute=ek_plan[2025], plan_2032=ek_plan[2032], korr_2032=ek_korr[2032], ziel=0.0, fmt=mio, schlecht=lambda v: v < 0),
         dict(name="3 Kreisumlage höchstens +10 Punkte", pruefgroesse="Hebesatzpunkte über 2027 (39/41/45 %)",
              heute=0.0, plan_2032=0.0, korr_2032=round(-sz["B1-a"][2032] / punkt_2032), ziel=10.0,

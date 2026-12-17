@@ -459,10 +459,11 @@ def ek_mit(s, verbesserung):
 # 4b Best-Case-Varianten (Christian 17.12.2026 12:49): Pakete + jährliche Gebührensteigerung
 #     + freiwillige Leistungen dauerhaft −25 % (inkl. Burg ohne Unterhaltung, Museen, Theater) – unter Kostendeckel 2 % / 4 %
 # ---------------------------------------------------------------------------
-# "Unterhaltung" der Burg Querfurt (25212) [A]: bauliche Unterhaltung (521…) und Bewirtschaftung (524…) bleiben, nur der Rest wird gekürzt
+# "Unterhaltung" der Burg Querfurt (25212): nur die bauliche Unterhaltung (521…) bleibt ungekürzt; Bewirtschaftung (524…)
+# ist Teil der freiwilligen Leistung und wird mitgekürzt (Christian 17.12.2026 12:52)
 BURG_UNTERHALT = sum(mio(v) for (v,) in c27.execute(
     "select betrag_eur from wert where planjahr=2027 and ebene='konto' and plan='Ergebnisplan' and jahr=2027 "
-    "and produkt_nr='25212' and (sachkonto like '521%' or sachkonto like '524%')"))
+    "and produkt_nr='25212' and sachkonto like '521%'"))
 # freiwillige Teilpositionen in Produkten ohne Spielraum (T5, Anl. 1)
 TEILPOS_FREI = 0.0
 with open(os.path.join(ROOT, 'analysen', 'aufgabenart', 'ergebnis_2027', 'teilpositionen_2027.csv'), encoding='utf-8') as fh:
@@ -661,8 +662,8 @@ w('Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, 
   'Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; Gebühren steigen zusätzlich jedes Jahr. Der Deckel ersetzt die Wachstumsbremse beim Personal '
   '(Paket 1: Personalzuwachs halbiert); Personal muss sich in den Deckel einfügen.\n')
 w(f'Niveau-Maßnahmen (Preise 2027): Regenschirm auf {f(basis_h4 - basis_h1)} (ohne freiwillige Leistungen); freiwillige Leistungen auf '
-  f'{f(basis_frei_bc)} = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen {f(basis_h1_voll)}, ohne Unterhaltung und Bewirtschaftung '
-  f'der Burg Querfurt {f(BURG_UNTERHALT,2)} [A], zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten {f(TEILPOS_FREI,2)} (T5); Theater und '
+  f'{f(basis_frei_bc)} = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen {f(basis_h1_voll)}, ohne bauliche Unterhaltung '
+  f'der Burg Querfurt {f(BURG_UNTERHALT,2)} (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten {f(TEILPOS_FREI,2)} (T5); Theater und '
   f'Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −{f(ziel_abbau,1)} Stellen × {f(EUR_JE_STELLE*1000,1)} TEUR, '
   f'über Nachbesetzungsstopp bis 2030. Gebühren: je Produkt höchstens bis zur Kostendeckung (2032 dort erreicht: '
   f'{f(gebuehren_mehr(0.10, 5))} bei +10 %/J, {f(gebuehren_mehr(0.05, 5))} bei +5 %/J).\n')

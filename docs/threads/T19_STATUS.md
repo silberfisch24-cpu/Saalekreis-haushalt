@@ -15,7 +15,7 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
 - Prüfungen im Skript: B0-Blöcke = Gesamtergebnisplan HH2027_T1 S. 120 je Jahr 2025–2030; Eigenkapitalpfad B0 = T10 V4.
 
 - Update 17.12. nachmittags: Horizont bis 2032, linearer Ausgleichspfad (S4b), Sofortmaßnahmen 2027 (S4a), Paket 3 „Inflationsdeckel“.
-- Best-Case-Varianten A/B unter Kostendeckel 2 % und 4 % (S6a, Christian 12:49): bester Fall B + 2 % lässt 2032 −14,1 offen (≈ 4 Hebesatzpunkte), EK Ende 2032 −11,5.
+- Best-Case-Varianten A/B unter Kostendeckel 2 % und 4 % (S6a, Christian 12:49; Burg: Bewirtschaftung wird mitgekürzt, 12:52): bester Fall B + 2 % lässt 2032 −14,0 offen (≈ 4 Hebesatzpunkte), EK Ende 2032 −10,8.
 
 ## Kernergebnisse
 - Korrigiert: Fehlbetrag 2028 62,4 / 2029 77,1 (Plan 40,5 / 44,7); worst case c 67,3 / 82,3; Eigenkapital Ende 2029 −49,8 (Plan 2030).

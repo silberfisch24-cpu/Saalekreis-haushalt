@@ -120,7 +120,7 @@ im Fall c um 3,5 %. Im Ist 2020–2025 wuchs dieser Bedarf um 8,2 % im Jahr.
 Fachbereiche (TH 01–09, inklusive Personal) darf dabei höchstens um 2 % oder 4 % im Jahr wachsen. Er startet von dem Stand 2027, der um die
 einmaligen Kürzungen gesenkt ist. Gebühren steigen zusätzlich jedes Jahr (S6a).
 
-- **A „Paket 1 plus“:** 5 % Regenschirm, freiwillige Leistungen dauerhaft −25 % (mit Burg ohne Unterhaltung und Bewirtschaftung, Museen, Theater), Gebühren +5 % je Jahr.
+- **A „Paket 1 plus“:** 5 % Regenschirm, freiwillige Leistungen dauerhaft −25 % (mit Burg, Museen, Theater; bei der Burg bleibt nur die bauliche Unterhaltung ungekürzt, die Bewirtschaftung wird mitgekürzt), Gebühren +5 % je Jahr.
 - **B „Paket 2 plus“:** Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Gebühren +10 % je Jahr.
 
 Der Deckel ersetzt den halbierten Personalzuwachs aus Paket 1; das Personal muss sich in den Deckel einfügen.
@@ -128,15 +128,15 @@ Der Deckel ersetzt den halbierten Personalzuwachs aus Paket 1; das Personal muss
 | Szenario a (c in Klammern) | Deckel | 2028 | 2030 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Ausgleich 2032 |
 |---|---|---:|---:|---:|---:|---:|
 | Ausgleichspfad | | −28,0 | −14,0 | 0,0 | | |
-| B „Paket 2 plus“ | 2 % | −29,5 | −16,3 | −14,1 (−28,1) | −11,5 | 4,3 (9,6) |
-| A „Paket 1 plus“ | 2 % | −41,8 | −34,4 | −33,4 (−47,5) | −95,9 | 10,2 (16,2) |
+| B „Paket 2 plus“ | 2 % | −29,4 | −16,2 | −14,0 (−27,9) | −10,8 | 4,3 (9,5) |
+| A „Paket 1 plus“ | 2 % | −41,7 | −34,3 | −33,3 (−47,4) | −95,6 | 10,2 (16,2) |
 | nur Deckel | 2 % | −50,6 | −44,8 | −44,4 (−59,5) | −146,7 | 13,6 (20,3) |
-| B „Paket 2 plus“ | 4 % | −33,9 | −29,8 | −38,0 (−51,9) | −80,5 | 11,6 (17,7) |
-| A „Paket 1 plus“ | 4 % | −46,3 | −49,3 | −59,6 (−74,7) | −171,6 | 18,3 (25,4) |
+| B „Paket 2 plus“ | 4 % | −33,7 | −29,7 | −37,8 (−51,8) | −79,8 | 11,6 (17,6) |
+| A „Paket 1 plus“ | 4 % | −46,3 | −49,3 | −59,5 (−74,6) | −171,2 | 18,3 (25,4) |
 | nur Deckel | 4 % | −55,4 | −60,3 | −72,6 (−87,7) | −226,7 | 22,3 (29,9) |
 
 **Kernaussage [R].** Selbst der beste Fall erreicht den Ausgleich 2032 nicht. Gemeint ist B mit 2 %-Deckel: Er folgt dem Pfad bis 2030 fast genau,
-dann bleibt der Fehlbetrag bei rund 14 Mio. EUR stehen. Das Eigenkapital reicht bis Ende 2031 und ist 2032 knapp aufgebraucht (−11,5).
+dann bleibt der Fehlbetrag bei rund 14 Mio. EUR stehen. Das Eigenkapital reicht bis Ende 2031 und ist 2032 knapp aufgebraucht (−10,8).
 Für den Ausgleich 2032 fehlen noch gut 4 Hebesatzpunkte (Fall c: knapp 10). Der Deckel entscheidet mehr als die Einzelmaßnahmen:
 Zwischen 2 % und 4 % liegen 2032 rund 24 Mio. EUR, mehr als alle Kürzungen in A zusammen. Bei 4 % steigt der Fehlbetrag ab 2031 wieder.
 

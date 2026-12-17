@@ -22,6 +22,7 @@
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |
+| V | Vorjahre: „Haushalte 20xx erfassen“, „Verwaltungstexte 20xx erfassen“, „Verwaltungstexte je Amt chronologisch bündeln“ (E-021) | `data/hh20xx/`, `data/ja/`, `data/texte/`, `analysen/texte_chronologisch/` |
 | K | Konzept & Entscheidungen | keine eigenen Pfade |
 | Ü | Überwachung Nachtschicht (abgeschlossen) | – |
 

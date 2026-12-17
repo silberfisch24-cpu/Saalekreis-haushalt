@@ -3,6 +3,19 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-021 · 16.12.2026 · Vorjahre 2019–2027: Jahresabschlüsse, Haushalte 2020–2023, Verwaltungstexte (Christian, Projektchat)
+> Nachgetragen durch Thread P (Auftrag Koordinator, Aufräumlauf A 17.12.); dokumentiert nur. Zeiten Ortszeit.
+- **Jahresabschlüsse (15:44):** Informationen der JA 2019–2024 nachziehen (umgesetzt PR #224).
+- **Haushalte 2020–2023 (22:58 „Fahre fort“, 23:04):** parsen, je Jahr ein eigener Thread (PR #231 HH 2020/21, #242 HH 2022,
+  #237 HH 2023 mit geprüfter Texterkennung der Bildseiten; Lücken offen dokumentiert).
+- **Verwaltungstexte 2020–2027 (23:04):** systematische Erfassung aller Textteile je Jahr, eigener Thread je Jahr, gleiche
+  Systematik (`data/texte/texte_JAHR.jsonl`, einheitliches Schema). **Tabellen, Abbildungen, Grafiken (23:14)** werden mit erfasst.
+  Umgesetzt PR #225–#230, #232, #233, #235, #236, #238–#241, #243–#249.
+- **Qualitätskontrolle (23:23):** Werte aus Seiten ohne Textschicht je Zeile gekennzeichnet, Pflicht-Summenprüfung, Stichprobe
+  ≥ 10 % der Bildseiten gegen Seitenbild durch P (Protokoll im Projektordner `pruefung/`).
+- **Sammeldatei je Amt:** alle Texte chronologisch je Amt (Stand 2027) mit Überleitung Produkt → Amt (PR #234); inhaltliche
+  Auswertung der Ausgabenlinien und Argumentation folgt nach Abstimmung mit Christian.
+
 ## E-020 · 16.12.2026 · Aufräumlauf und Größe der Führungsdokumente (Christian, Thread A)
 - **Entscheidung:** Ein Thread „A – Aufräumlauf“ prüft alle 2 Nächte Dateien, Threads, Führungsdokumente, Bearbeitungslisten und
   Branches auf Ordnung, Konsistenz und Aktualität. Führungsdokumente höchstens 3 KB; längere Historie in `docs/archiv/`.

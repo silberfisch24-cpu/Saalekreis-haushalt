@@ -56,6 +56,9 @@ analysen/hauptbefunde/erzeuge_hauptbefunde.py
 analysen/hauptbefunde/erzeuge_a4_mittelabfluss.py
 analysen/hauptbefunde/erzeuge_a5_treffsicherheit.py
 analysen/gesamtbericht/erzeuge_bericht.py
+analysen/langfristlinien/sammle_ketten.py
+analysen/langfristlinien/erzeuge_t15.py
+analysen/langfristlinien/pruefe_zitate.py
 """.split()
 # Welche Änderungen welche Stufe auslösen (Prüfklassen A/B: Daten, Parser, Auswertungen → Drift; C: Atlas)
 DRIFT_PFADE = ("db/", "data/", "scripts/", "analysen/", "raw/", "tests/")

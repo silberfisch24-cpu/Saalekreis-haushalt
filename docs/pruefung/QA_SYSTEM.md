@@ -31,4 +31,5 @@ nicht lesbar. Ausnahmen nur in `tests/sperre_ausnahmen.csv` mit Begründung; Sta
 - **P2 Prüfnachweis am PR:** P schreibt als PR-Kommentar: geprüfter Commit, Klasse, Quelle (PDF/DB/Zwischenprodukt), Umfang, Ergebnis.
 - **P3 Kernzahlen:** Änderungen an `tests/kernzahlen.csv` nur mit Freigabe durch Christian.
 - **P4 Bekannt heißt nicht grün:** Einträge in `bekannte_befunde.csv` brauchen Begründung, Zuständigkeit und bei behebbaren Befunden eine Frist.
+- **P6 Neue Generatoren:** Wer ein Skript mit Ausgabe unter `analysen/` liefert, trägt es im selben PR in `GENERATOREN` (`scripts/pruefen.py`) ein, in der Reihenfolge seiner Abhängigkeiten. Sonst ist das Gate rot.
 - **P5 Fehler nie zweimal:** Jeder gefundene Fehlertyp bekommt eine Prüfung (Plausibilität, Kernzahl oder Atlas-Test).

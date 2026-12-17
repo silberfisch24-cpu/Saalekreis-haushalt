@@ -13,7 +13,7 @@ Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUEL
 - **Fakt ≠ Einstufung ≠ Bewertung** strikt trennen (siehe Projektauftrag).
 - Nur in den Pfaden des eigenen Threads schreiben; Befunde an T0 über die eigene STATUS-Datei.
 - Am Session-Ende: eigene `docs/threads/Tx_STATUS.md` aktualisieren, committen.
-- **Vor jedem PR:** `python3 -I scripts/pruefen.py` muss GRÜN sein; Prüfklasse `[A]`–`[D]` in den PR-Titel (`docs/pruefung/QA_SYSTEM.md`).
+- **Vor jedem PR:** `python3 -I scripts/pruefen.py` muss GRÜN sein; Prüfklasse `[A]`–`[D]` in den PR-Titel; neue Generatoren in `GENERATOREN` (`scripts/pruefen.py`) eintragen (`docs/pruefung/QA_SYSTEM.md`).
 - Ratsinfo (`ratsinfo.saalekreis.de`) nur einzeln und gezielt abrufen, keine ID-Scans.
 - Rollen: Koordinator (Master) vergibt Aufträge; ausführende Threads liefern auf eigenem Branch per PR (E-006).
   Der Koordinator gibt PRs frei; Fragen, Karten und PRs aus dem Konzept-Thread K gibt nur Christian frei.

@@ -218,7 +218,7 @@ nav.n2 a[aria-current="page"]{font-weight:600;color:var(--accent);border-bottom:
 #nav3:empty{display:none}
 #nav3 .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:3px 2px;padding-block:5px}
 #nav3 .lbl{font-size:12.5px;font-style:italic;color:var(--muted);padding:2px 10px 2px 0;margin-right:4px;border-right:2px solid var(--line)}
-#nav3 a,#nav3 button{font:inherit;font-family:var(--f-body);font-size:13.5px;line-height:1.4;padding:2px 6px;border-radius:999px;border:1px solid transparent;color:var(--fg);background:none;cursor:pointer;white-space:nowrap}
+#nav3 a,#nav3 button{font:inherit;font-family:var(--f-body);font-size:13px;line-height:1.4;padding:2px 5px;border-radius:999px;border:1px solid transparent;color:var(--fg);background:none;cursor:pointer;white-space:nowrap}
 #nav3 a:hover,#nav3 button:hover{border-color:var(--accent);text-decoration:none}
 #nav3 a[aria-current]{background:var(--accent);color:var(--surface);font-weight:600}
 #nav3 button.th{color:var(--muted)}
@@ -228,8 +228,10 @@ nav.n2 a[aria-current="page"]{font-weight:600;color:var(--accent);border-bottom:
 #nav3 select{display:none}
 @media (max-width:900px){.brand span{display:none}}
 /* Tablet hochkant: Stufe 2 und 3 einzeilig, seitlich wischbar, damit die feste Kopfzeile niedrig bleibt (Hinweis P, 04.12.2026) */
-@media (min-width:561px) and (max-width:1100px){nav.n2,#nav3 .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav.n2::-webkit-scrollbar,#nav3 .wrap::-webkit-scrollbar{display:none}
-  #nav3 .grp{flex-wrap:nowrap}#nav3 .lbl{flex:none}}
+@media (min-width:561px) and (max-width:1100px){nav.n2{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav.n2::-webkit-scrollbar{display:none}}
+/* Stufe 3 bleibt ab Tablet immer einzeilig (Checkliste 1.9): kein Umbruch, notfalls waagerecht wischen */
+@media (min-width:561px){#nav3 .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}#nav3 .wrap::-webkit-scrollbar{display:none}
+  #nav3 .grp{flex-wrap:nowrap}#nav3 .lbl,#nav3 .grp,#nav3 a,#nav3 button{flex:none}}
 @media (max-width:560px){.n1{width:100%;order:3}.n1 a{flex:1;text-align:center;padding:6px 8px}
   nav.n2{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px;padding-bottom:4px;scrollbar-width:none}nav.n2::-webkit-scrollbar{display:none}
   #nav3 .wrap>:not(select){display:none}#nav3 select{display:block;width:100%;font:inherit;font-size:16px;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg)}}
@@ -280,7 +282,7 @@ i.kx-gk{background:repeating-linear-gradient(45deg,var(--schlecht) 0 3px,var(--s
 "use strict";
 const J=[2025,2026,2027,2028,2029,2030];
 const JL={2025:"Ergebnis 2025",2026:"Ansatz 2026",2027:"Plan 2027",2028:"FP 2028",2029:"FP 2029",2030:"FP 2030"};
-const DV="2026-12-09-1300"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
+const DV="2026-12-17-1100"; // Datenversion: bei jeder Veröffentlichung ändern, damit Browser keine alte daten.json aus dem Cache nehmen
 const REPO="https://github.com/silberfisch24-cpu/Saalekreis-haushalt/";
 let MDB="analysen/gesamtbericht/"; // Ordner des gerade gerenderten Berichts: relative Links im Markdown beziehen sich darauf
 const BER=(p,a)=>`#b-${p}${a?"~"+a:""}`; // Bericht im Atlas anzeigen statt auf GitHub

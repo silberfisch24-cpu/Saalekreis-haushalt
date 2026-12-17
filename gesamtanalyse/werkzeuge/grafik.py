@@ -139,7 +139,10 @@ def achse_y(svg, vmin, vmax, schritt, oben, unten, links, rechts, einheit="Mio. 
             svg.linie(links, y(t), rechts, y(t), GEDAEMPFT if abs(t) < 1e-9 else RASTER, 1)
             svg.text(links - 8, y(t) + 4, de(t, nk), 11, GEDAEMPFT, "end")
         t += schritt
-    svg.text(links - 8, oben - 12, einheit, 11, GEDAEMPFT, "end")
+    if links >= 60:
+        svg.text(links - 8, oben - 12, einheit, 11, GEDAEMPFT, "end")
+    else:                                   # schmaler Rand: Einheit linksbündig, damit nichts abgeschnitten wird
+        svg.text(4, oben - 12, einheit, 11, GEDAEMPFT)
     return y
 
 
@@ -274,7 +277,7 @@ def balken_h(svg, zeilen, oben=40, links=170, rechts=60, zeile=24, einheit="Mio.
         svg.linie(x(t), oben - 4, x(t), unten, RASTER)
         svg.text(x(t), unten + 14, de(t, 1), 11, GEDAEMPFT, "middle")
         t += schritt
-    svg.text(svg.b - 4, unten + 14, einheit, 11, GEDAEMPFT, "end")
+    svg.text(links - 22, unten + 14, einheit, 11, GEDAEMPFT, "end")
     for i, z in enumerate(zeilen):
         yy = oben + i * zeile
         svg.text(links - 8, yy + 15, z["label"], 12, TEXT, "end")

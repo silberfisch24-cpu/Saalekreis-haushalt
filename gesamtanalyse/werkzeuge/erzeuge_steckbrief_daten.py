@@ -20,6 +20,7 @@ import argparse
 import csv
 import json
 import sqlite3
+import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -29,11 +30,9 @@ DB_VORJAHRE = {j: REPO / "db" / f"haushalt_{j}.sqlite" for j in (2020, 2021, 202
 SCHWELLE_VOLL, SCHWELLE_KURZ = 1.0, 0.25
 VOLL_AB, STUFEN = 2028, 5  # Hebelregel „Entgelt“: lineare Stufen ab 2028, voll wirksam nach 5 Jahren
 
-# Farben wie Atlas (dashboard/index.html) und DOKUPRAXIS §2
-FARBE = {"text": "#17211f", "muted": "#5b6b67", "linie": "#d5dedb", "plan": "#6e7b77", "gut": "#0072b2",
-         "schlecht": "#c84f00", "echte Pflicht": "#6e7b77", "Pflicht mit Spielraum": "#0c6466",
-         "freiwillig": "#6b4c9a"}
-SCHRIFT = "IBM Plex Sans, Arial, sans-serif"
+# Farben, Schrift und Diagrammbausteine aus werkzeuge/grafik.py (Atlas hell, Titel nicht im SVG; T20 17.12.2026)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import grafik as gr  # noqa: E402
 
 
 def r(x, n=3):
@@ -173,110 +172,41 @@ def hebel(regel, struktur, zb_2027):
 
 
 # ------------------------------------------------------------------ Grafiken (SVG, ohne Fremdbibliothek)
-def fmt(x, n=1):
-    return f"{x:,.{n}f}".replace(",", "X").replace(".", ",").replace("X", ".")
-
-
 def svg_zeitreihe(reihe, titel, ziel, hebel_real=None):
-    """Zuschussbedarf in Mio. EUR: Ist durchgezogen, Plan gestrichelt (grau), optional Ziel nach Hebel."""
-    B, H, L, R_, O, U = 640, 262, 46, 70, 34, 30
+    """Zuschussbedarf in Mio. EUR: Ist durchgezogen, Plan gestrichelt (grau), optional Ziel nach Hebel.
+    Jahre ohne Produktwert (2020, 2022) bleiben Lücken, die Ist-Linie wird dort unterbrochen."""
     jahre = list(range(2021, 2031))
-    werte = {e["jahr"]: e for e in reihe if e["jahr"] in jahre}
-    vmax = max(e["eur"] for e in werte.values()) / 1e6
-    oben = max(0.5, (int(vmax * 1.25 / 0.5) + 1) * 0.5) if vmax > 1 else (int(vmax * 1.25 / 0.1) + 1) * 0.1
-    x = lambda j: L + (j - jahre[0]) * (B - L - R_) / (len(jahre) - 1)
-    y = lambda v: O + (H - O - U) * (1 - v / oben)
-    t = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {B} {H}" width="{B}" height="{H}" '
-         f'font-family="{SCHRIFT}" font-size="12" role="img"><title>{titel}</title>']
-    schritt = oben / 4
-    for i in range(5):
-        v = i * schritt
-        t.append(f'<line x1="{L}" x2="{B - R_}" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke="{FARBE["linie"]}"/>')
-        t.append(f'<text x="{L - 6}" y="{y(v) + 4:.1f}" text-anchor="end" fill="{FARBE["muted"]}">'
-                 f'{fmt(v, 1 if oben >= 1 else 2)}</text>')
-    t.append(f'<text x="{L - 6}" y="{O - 6}" text-anchor="end" fill="{FARBE["muted"]}" font-size="11">Mio. €</text>')
-    for j in jahre:
-        t.append(f'<text x="{x(j):.1f}" y="{H - 10}" text-anchor="middle" fill="{FARBE["muted"]}">{j}</text>')
-    ist = [(j, werte[j]["eur"] / 1e6) for j in jahre if j in werte and werte[j]["art"] == "Ist"]
-    plan = [(j, werte[j]["eur"] / 1e6) for j in jahre if j in werte and werte[j]["art"] == "Plan"]
-    pfad = lambda pts: " ".join(f"{'M' if i == 0 else 'L'}{x(j):.1f},{y(v):.1f}" for i, (j, v) in enumerate(pts))
-    if ist:
-        t.append(f'<path d="{pfad(ist)}" fill="none" stroke="{FARBE["text"]}" stroke-width="2.5"/>')
-        for j, v in ist:
-            t.append(f'<circle cx="{x(j):.1f}" cy="{y(v):.1f}" r="3.5" fill="{FARBE["text"]}"/>')
-    if plan:
-        anschluss = ist[-1:] + plan
-        t.append(f'<path d="{pfad(anschluss)}" fill="none" stroke="{FARBE["plan"]}" stroke-width="2.5" '
-                 f'stroke-dasharray="6 4"/>')
-        for j, v in plan:
-            t.append(f'<circle cx="{x(j):.1f}" cy="{y(v):.1f}" r="3" fill="#fff" stroke="{FARBE["plan"]}" '
-                     f'stroke-width="2"/>')
-    beschrift = [ist[0]] if ist else []
-    beschrift += [p for p in (ist[-1:] + [q for q in plan if q[0] in (2027, 2030)]) if p not in beschrift]
-    for j, v in beschrift:
-        t.append(f'<text x="{x(j):.1f}" y="{y(v) - 9:.1f}" text-anchor="middle" font-weight="600" '
-                 f'fill="{FARBE["text"]}">{fmt(v, 2)}</text>')
-    if hebel_real:
-        j2030 = dict(plan).get(2030)
-        if j2030:
-            ziel_v = j2030 - hebel_real
-            t.append(f'<line x1="{x(2030) - 12:.1f}" x2="{x(2030) + 12:.1f}" y1="{y(ziel_v):.1f}" '
-                     f'y2="{y(ziel_v):.1f}" stroke="{FARBE["gut"]}" stroke-width="3"/>')
-            t.append(f'<text x="{x(2030) + 16:.1f}" y="{y(ziel_v) + 4:.1f}" fill="{FARBE["gut"]}" '
-                     f'font-weight="600">{fmt(ziel_v, 2)}</text>')
-    t.append(f'<g font-size="11" fill="{FARBE["muted"]}">'
-             f'<line x1="{L}" x2="{L + 22}" y1="8" y2="8" stroke="{FARBE["text"]}" stroke-width="2.5"/>'
-             f'<text x="{L + 27}" y="12">Ist</text>'
-             f'<line x1="{L + 55}" x2="{L + 77}" y1="8" y2="8" stroke="{FARBE["plan"]}" '
-             f'stroke-width="2.5" stroke-dasharray="6 4"/><text x="{L + 82}" y="12">Plan HH 2027</text>'
-             + (f'<line x1="{L + 165}" x2="{L + 187}" y1="8" y2="8" stroke="{FARBE["gut"]}" stroke-width="3"/>'
-                f'<text x="{L + 192}" y="12">Plan 2030 abzüglich Hebel realistisch</text>' if hebel_real else "")
-             + '</g>')
-    t.append("</svg>")
-    ziel.parent.mkdir(parents=True, exist_ok=True)
-    ziel.write_text("\n".join(t) + "\n", encoding="utf-8")
+    werte = {e["jahr"]: (e["eur"] / 1e6, e["art"]) for e in reihe if e["jahr"] in jahre}
+    svg = gr.Svg(titel, "Zuschussbedarf je Jahr in Mio. EUR, Ist 2021–2025, Plan HH 2027 bis 2030.", b=640, h=262)
+    ist = [j for j, (_, a) in werte.items() if a == "Ist"]
+    plan = [j for j, (_, a) in werte.items() if a == "Plan"]
+    beschriften = sorted({min(ist), max(ist)} if ist else set()) + [j for j in (2027, 2030) if j in plan]
+    x, y = gr.zeitreihe_ist_plan(svg, werte, jahre, oben=44, unten=232, links=46, rechts=570, nk=2,
+                                 beschriften=beschriften)
+    eintraege = [("Ist", gr.TEXT, "linie"), ("Plan HH 2027", gr.IST, "linie_plan")]
+    if hebel_real and 2030 in plan:
+        ziel_v = werte[2030][0] - hebel_real
+        svg.linie(x(2030) - 12, y(ziel_v), x(2030) + 12, y(ziel_v), gr.GUT, 3)
+        svg.text(x(2030) + 16, y(ziel_v) + 4, gr.de(ziel_v, 2), 12, gr.GUT, "start", 600)
+        eintraege.append(("Plan 2030 abzüglich Hebel realistisch", gr.GUT, "linie"))
+    gr.legende(svg, 20, 14, eintraege)
+    svg.schreibe(ziel)
 
 
 def svg_uebersicht(punkte, titel, ziel):
-    """Balken: Zuschussbedarf 2027 je Punkt, darin Hebel realistisch (blau) und Best Case (hellblau)."""
-    zeilen = [p for p in punkte]
-    B, Z, L, R_, O = 640, 24, 170, 60, 34
-    H = O + Z * len(zeilen) + 26
-    vmax = max(p["zb_2027"] for p in zeilen)
-    oben = (int(vmax / 0.5) + 1) * 0.5
-    x = lambda v: L + (B - L - R_) * v / oben
-    t = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {B} {H}" width="{B}" height="{H}" '
-         f'font-family="{SCHRIFT}" font-size="12" role="img"><title>{titel}</title>']
-    for i in range(int(oben / 0.5) + 1):
-        v = i * 0.5
-        t.append(f'<line x1="{x(v):.1f}" x2="{x(v):.1f}" y1="{O - 4}" y2="{H - 22}" stroke="{FARBE["linie"]}"/>')
-        t.append(f'<text x="{x(v):.1f}" y="{H - 8}" text-anchor="middle" fill="{FARBE["muted"]}">{fmt(v, 1)}</text>')
-    t.append(f'<text x="{B - 4}" y="{H - 8}" text-anchor="end" fill="{FARBE["muted"]}" font-size="11">Mio. €</text>')
-    for i, p in enumerate(zeilen):
-        yy = O + i * Z
-        farbe = FARBE.get(p["rechtsbindung"], FARBE["plan"])
-        t.append(f'<text x="{L - 8}" y="{yy + 15}" text-anchor="end" fill="{FARBE["text"]}">{p["label"]}</text>')
-        t.append(f'<rect x="{L}" y="{yy + 4}" width="{x(p["zb_2027"]) - L:.1f}" height="{Z - 8}" fill="{farbe}" '
-                 f'fill-opacity="0.85"/>')
-        if p.get("best"):
-            t.append(f'<rect x="{x(p["zb_2027"] - p["best"]):.1f}" y="{yy + 4}" width="{x(p["best"]) - L:.1f}" '
-                     f'height="{Z - 8}" fill="#9cc9e6"/>')
-        if p.get("real"):
-            t.append(f'<rect x="{x(p["zb_2027"] - p["real"]):.1f}" y="{yy + 4}" width="{x(p["real"]) - L:.1f}" '
-                     f'height="{Z - 8}" fill="{FARBE["gut"]}"/>')
-        t.append(f'<text x="{x(p["zb_2027"]) + 5:.1f}" y="{yy + 15}" fill="{FARBE["text"]}" font-weight="600">'
-                 f'{fmt(p["zb_2027"], 2)}</text>')
-    lg = 14
-    t.append(f'<g font-size="11" fill="{FARBE["muted"]}">'
-             f'<rect x="{L}" y="{lg - 8}" width="12" height="9" fill="{FARBE["freiwillig"]}" fill-opacity="0.85"/>'
-             f'<text x="{L + 16}" y="{lg}">Zuschussbedarf 2027 (freiwillig)</text>'
-             f'<rect x="{L + 210}" y="{lg - 8}" width="12" height="9" fill="{FARBE["gut"]}"/>'
-             f'<text x="{L + 226}" y="{lg}">Hebel realistisch</text>'
-             f'<rect x="{L + 330}" y="{lg - 8}" width="12" height="9" fill="#9cc9e6"/>'
-             f'<text x="{L + 346}" y="{lg}">zusätzlich Best Case</text></g>')
-    t.append("</svg>")
-    ziel.parent.mkdir(parents=True, exist_ok=True)
-    ziel.write_text("\n".join(t) + "\n", encoding="utf-8")
+    """Balken: Zuschussbedarf 2027 je Punkt (Farbe = Rechtsbindung), darin Hebel realistisch und zusätzlich Best Case."""
+    O, Z = 34, 24
+    svg = gr.Svg(titel, "Zuschussbedarf 2027 je Produkt in Mio. EUR mit Hebel realistisch und Best Case.",
+                 b=640, h=O + Z * len(punkte) + 26)
+    gr.balken_h(svg, [dict(label=p["label"], wert=p["zb_2027"],
+                           farbe=gr.RECHTSBINDUNG.get(p["rechtsbindung"], gr.IST),
+                           teile=[(p.get("real") or 0, gr.GUT),
+                                  (max((p.get("best") or 0) - (p.get("real") or 0), 0), gr.GUT_ZUSATZ)])
+                      for p in punkte], oben=O, links=170, rechts=60, zeile=Z, schritt=0.5)
+    rb = sorted({p["rechtsbindung"] for p in punkte})
+    gr.legende(svg, 20, 14, [(f"Zuschussbedarf 2027 ({', '.join(rb)})", gr.RECHTSBINDUNG.get(rb[0], gr.IST) if len(rb) == 1 else gr.IST, "flaeche"),
+                              ("Hebel realistisch", gr.GUT, "flaeche"), ("zusätzlich Best Case", gr.GUT_ZUSATZ, "flaeche")])
+    svg.schreibe(ziel)
 
 
 # ------------------------------------------------------------------ Hauptteil

@@ -20,6 +20,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 import yaml
@@ -30,8 +31,11 @@ WZ = Path(__file__).resolve().parent
 AUSGABE = GA / "F_gesamtdokument" / "muster"
 STAND = "Datenstand HH 2027 (Vorlage BV 062/2026)"
 
-RB_FARBE = {"echte Pflicht": "#6e7b77", "Pflicht mit Spielraum": "#0c6466", "freiwillig": "#6b4c9a"}
-AMPEL = {"grün": "#2f8a4c", "gelb": "#d9a400", "rot": "#c0392b"}
+sys.path.insert(0, str(WZ))
+import grafik  # noqa: E402  gemeinsame Farben (Atlas hell, T20.V)
+
+RB_FARBE = grafik.RECHTSBINDUNG
+AMPEL = grafik.AMPEL
 
 
 # ------------------------------------------------------------------ Markdown (nur der in der Vorlage genutzte Teil)

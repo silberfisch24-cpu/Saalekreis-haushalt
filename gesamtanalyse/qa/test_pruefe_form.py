@@ -57,7 +57,7 @@ erwarte(not any("Best-Case" in t for _, t in gut["MASSSTAB.md"].fehler), "Kompos
 import tempfile  # noqa: E402
 with tempfile.TemporaryDirectory() as tmp:
     f = Path(tmp) / "x.md"
-    f.write_text("Wie Christian im Projektchat (cmsg_01Abc) sagte.\nNeutraler Satz.\n", encoding="utf-8")
+    f.write_text("Wie Erika Mustermann im Projektchat (cmsg_01Abc) sagte.\nNeutraler Satz.\n", encoding="utf-8")
     funde = pf.pruefe_oeffentlich([f], pf.lade_oeffentlich())
     stufen = [st for _, _, st, _, _ in funde]
     erwarte(stufen.count("FEHLER") == 1 and "PRÜFEN" in stufen, f"Regel 11 nicht erkannt: {funde}")
@@ -65,7 +65,7 @@ with tempfile.TemporaryDirectory() as tmp:
     erwarte(not any("Personenname" in h for _, _, _, h, _ in funde), "Name in Steuerungsdatei beanstandet")
     g = Path(tmp) / "0_massstab" / "y.md"
     g.parent.mkdir()
-    g.write_text("Geschärft durch Christian.\n", encoding="utf-8")
+    g.write_text("Geschärft durch Erika Mustermann.\n", encoding="utf-8")
     erwarte([st for _, _, st, _, _ in pf.pruefe_oeffentlich([g], pf.lade_oeffentlich())] == ["FEHLER"],
             "Name in Inhaltsdokument nicht als FEHLER erkannt")
 

@@ -1,0 +1,61 @@
+{
+ "id": "6-03",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_6.py",
+ "bezug_b1_a": {
+  "erg_2032": -118.08,
+  "ek_2032": -353.45,
+  "ek_negativ_ab": 2029
+ },
+ "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert",
+ "stellen": {
+  "2020": {
+   "stellen": 906.6,
+   "besetzt": 819.0
+  },
+  "2022": {
+   "stellen": 932.2,
+   "besetzt": 824.3
+  },
+  "2025": {
+   "stellen": 1002.5,
+   "besetzt": 858.8
+  },
+  "2027": {
+   "stellen": 1021.6,
+   "besetzt": 920.6
+  }
+ },
+ "stellen_beleg": "HH2025_T1 S. 33; HH2027_T1 S. 38",
+ "stellen_2027_ueber_2022": 89.4,
+ "abgaenge_je_jahr_bei_4pct": 36.8,
+ "zins_kassenkredit_pct": 3.0,
+ "zins_b1_a": {
+  "2028": 0.0,
+  "2029": 0.66,
+  "2030": 1.63,
+  "2031": 2.73,
+  "2032": 4.22
+ },
+ "basis_echte_pflicht_2027": 27.09,
+ "echte_pflicht_produkte": 22,
+ "empfindlichkeit": [
+  {
+   "annahme": 11,
+   "variante": "Kassenkreditzins 5 % statt 3 %",
+   "erg_2032": -121.06,
+   "ek_2032": -359.88,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -2.99,
+   "delta_ek_2032": -6.43
+  },
+  {
+   "annahme": 11,
+   "variante": "Kassenkreditzins 2 % statt 3 %",
+   "erg_2032": -116.64,
+   "ek_2032": -350.32,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": 1.44,
+   "delta_ek_2032": 3.13
+  }
+ ]
+}

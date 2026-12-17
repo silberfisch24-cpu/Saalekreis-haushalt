@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 432" width="900" height="432" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Der Kostentrend verschiebt das Ergebnis 2032 am stärksten, die Einnahmen um bis zu 15 Mio.</title>
+<desc id="d">Veränderung des Ergebnisses 2032 der korrigierten Planung ohne Maßnahmen je veränderter Annahme</desc>
+<rect width="900" height="432" fill="#ffffff"/>
+<line x1="420.0" y1="36.0" x2="420.0" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="420.0" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">−30</text>
+<line x1="456.7" y1="36.0" x2="456.7" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="456.7" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">−25</text>
+<line x1="493.3" y1="36.0" x2="493.3" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="493.3" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">−20</text>
+<line x1="530.0" y1="36.0" x2="530.0" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="530.0" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">−15</text>
+<line x1="566.7" y1="36.0" x2="566.7" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="566.7" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">−10</text>
+<line x1="603.3" y1="36.0" x2="603.3" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="603.3" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">−5</text>
+<line x1="640.0" y1="36.0" x2="640.0" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="640.0" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">0</text>
+<line x1="676.7" y1="36.0" x2="676.7" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="676.7" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">+5</text>
+<line x1="713.3" y1="36.0" x2="713.3" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="713.3" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">+10</text>
+<line x1="750.0" y1="36.0" x2="750.0" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="750.0" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">+15</text>
+<line x1="786.7" y1="36.0" x2="786.7" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="786.7" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">+20</text>
+<line x1="823.3" y1="36.0" x2="823.3" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="823.3" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">+25</text>
+<line x1="860.0" y1="36.0" x2="860.0" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="860.0" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">+30</text>
+<line x1="640.0" y1="34.0" x2="640.0" y2="352.0" stroke="#17211f" stroke-width="1.2"/>
+<text x="860.0" y="382.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR gegenüber B1 ohne Maßnahmen (Ergebnis 2032)</text>
+<text x="410.0" y="56.0" font-size="11.5" fill="#17211f" text-anchor="end">(4) übrige Bereiche wie Plan statt Trend</text>
+<rect x="640.0" y="45.0" width="164.3" height="16.0" rx="0" fill="#0072b2"/>
+<text x="809.3" y="57.0" font-size="11.5" fill="#17211f" text-anchor="start" font-weight="600">+22,4</text>
+<text x="410.0" y="82.0" font-size="11.5" fill="#17211f" text-anchor="end">(4) Trendbasis 2021–2025 statt 2020–2025</text>
+<rect x="504.1" y="71.0" width="135.9" height="16.0" rx="0" fill="#c84f00"/>
+<text x="499.1" y="83.0" font-size="11.5" fill="#17211f" text-anchor="end" font-weight="600">−18,5</text>
+<text x="410.0" y="108.0" font-size="11.5" fill="#17211f" text-anchor="end">(5) Einnahmen c: wie b, übrige Gemeinden −5 %</text>
+<rect x="529.3" y="97.0" width="110.7" height="16.0" rx="0" fill="#c84f00"/>
+<text x="524.3" y="109.0" font-size="11.5" fill="#17211f" text-anchor="end" font-weight="600">−15,1</text>
+<text x="410.0" y="134.0" font-size="11.5" fill="#17211f" text-anchor="end">(4) alle drei Blöcke 1 Prozentpunkt schneller</text>
+<rect x="547.5" y="123.0" width="92.5" height="16.0" rx="0" fill="#c84f00"/>
+<text x="542.5" y="135.0" font-size="11.5" fill="#17211f" text-anchor="end" font-weight="600">−12,6</text>
+<text x="410.0" y="160.0" font-size="11.5" fill="#17211f" text-anchor="end">(4) alle drei Blöcke 1 Prozentpunkt langsamer</text>
+<rect x="640.0" y="149.0" width="89.2" height="16.0" rx="0" fill="#0072b2"/>
+<text x="734.2" y="161.0" font-size="11.5" fill="#17211f" text-anchor="start" font-weight="600">+12,2</text>
+<text x="410.0" y="186.0" font-size="11.5" fill="#17211f" text-anchor="end">(5) Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer</text>
+<rect x="577.0" y="175.0" width="63.0" height="16.0" rx="0" fill="#c84f00"/>
+<text x="572.0" y="187.0" font-size="11.5" fill="#17211f" text-anchor="end" font-weight="600">−8,6</text>
+<text x="410.0" y="212.0" font-size="11.5" fill="#17211f" text-anchor="end">(4) Personal wächst 1 Prozentpunkt schneller</text>
+<rect x="599.4" y="201.0" width="40.6" height="16.0" rx="0" fill="#c84f00"/>
+<text x="594.4" y="213.0" font-size="11.5" fill="#17211f" text-anchor="end" font-weight="600">−5,5</text>
+<text x="410.0" y="238.0" font-size="11.5" fill="#17211f" text-anchor="end">(4) Personal wächst 1 Prozentpunkt langsamer</text>
+<rect x="640.0" y="227.0" width="39.2" height="16.0" rx="0" fill="#0072b2"/>
+<text x="684.2" y="239.0" font-size="11.5" fill="#17211f" text-anchor="start" font-weight="600">+5,3</text>
+<text x="410.0" y="264.0" font-size="11.5" fill="#17211f" text-anchor="end">(6) Kreisumlage Leuna ab 2030 5 Mio. höher</text>
+<rect x="640.0" y="253.0" width="38.9" height="16.0" rx="0" fill="#0072b2"/>
+<text x="683.9" y="265.0" font-size="11.5" fill="#17211f" text-anchor="start" font-weight="600">+5,3</text>
+<text x="410.0" y="290.0" font-size="11.5" fill="#17211f" text-anchor="end">(6) Kreisumlage Leuna ab 2030 5 Mio. niedriger</text>
+<rect x="601.1" y="279.0" width="38.9" height="16.0" rx="0" fill="#c84f00"/>
+<text x="596.1" y="291.0" font-size="11.5" fill="#17211f" text-anchor="end" font-weight="600">−5,3</text>
+<text x="410.0" y="316.0" font-size="11.5" fill="#17211f" text-anchor="end">(4) Jugendhilfe (TH 07) wächst 1 Prozentpunkt schneller</text>
+<rect x="607.1" y="305.0" width="32.9" height="16.0" rx="0" fill="#c84f00"/>
+<text x="602.1" y="317.0" font-size="11.5" fill="#17211f" text-anchor="end" font-weight="600">−4,5</text>
+<text x="410.0" y="342.0" font-size="11.5" fill="#17211f" text-anchor="end">(11) Kassenkreditzins 5 % statt 3 %</text>
+<rect x="618.1" y="331.0" width="21.9" height="16.0" rx="0" fill="#c84f00"/>
+<text x="613.1" y="343.0" font-size="11.5" fill="#17211f" text-anchor="end" font-weight="600">−3,0</text>
+<text x="20.0" y="405.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: Szenariomodell T19 [M]; Basis HH 2027 (HH2027_T1), Ist 2020–2025 aus Teilergebnisplänen; Szenario a.</text>
+<text x="20.0" y="420.0" font-size="11" fill="#5b6b67" text-anchor="start">Je Balken wird genau eine Annahme verändert, alles andere bleibt gleich.</text>
+</svg>

@@ -19,8 +19,7 @@ pruefstand: ""
 ## Kernaussage
 **Das Kulturhistorische Museum Schloss Merseburg braucht im Plan 2027 einen Zuschuss von 1,00 Mio. EUR; im Ist stieg der Bedarf von 0,80 Mio. EUR (2021) auf 1,02 Mio. EUR (2025), um mehr als ein Viertel (S. 500; HH2023_HP S. 493) [R]. Der leichte Rückgang im Plan 2027 kommt aus der Verlagerung des Gebäudeunterhalts, nicht aus Einsparungen (S. 499) [R]. Die Besucher sanken 2025 auf 12.110, geplant sind 15.000 je Jahr (S. 497).**
 
-![Der Zuschussbedarf des Museums stieg bis 2025 um mehr als ein Viertel](grafiken/D05-25211_1.svg)
-Quelle: HH2023_HP S. 493, HH2025_T1 S. 515, HH2026_T1 S. 516, HH2027_T1 S. 500 (Zeile 25); blauer Strich = Plan 2030 abzüglich Hebel realistisch [M]
+![Der Zuschussbedarf des Museums stieg bis 2025 um mehr als ein Viertel](grafiken/D05-25211_1.svg)[^1]
 
 ## Befund
 - Je Besucher stieg der Zuschuss von 61 EUR (Ist 2023) auf 85 EUR (Ist 2025) (HH2025_T1 S. 512, 515; S. 497, 500) [R].
@@ -37,6 +36,8 @@ Quelle: HH2023_HP S. 493, HH2025_T1 S. 515, HH2026_T1 S. 516, HH2027_T1 S. 500 (
 - Best Case: zusätzlich ein Viertel des übrigen Zuschusses über einen Museumsverbund der drei Häuser (gemeinsame Kasse, Technik, Ausstellungen), zusammen 0,32 Mio. EUR je Jahr [M]. Ein Verbund ließe sich mit Domstift und Stadt Merseburg abstimmen [E].
 
 Maßstab Teil 0: GG1, GG8, K4.
+
+[^1]: HH2023_HP S. 493, HH2025_T1 S. 515, HH2026_T1 S. 516, HH2027_T1 S. 500 (Zeile 25); Strich 2030: Plan abzüglich Hebel realistisch [M]
 
 <details><summary>Weitere Details</summary>
 

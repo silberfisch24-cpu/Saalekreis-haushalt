@@ -44,6 +44,9 @@ figure svg{display:block;width:100%;height:auto}
 .bfc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm;margin-top:2mm}
 .bfc .spalte{font-size:9pt}
 .fuss{margin-top:auto;padding-top:2mm;border-top:1px solid var(--line);font-size:7.2pt;color:var(--muted);line-height:1.4}
+.fnote{margin-bottom:.6mm}
+.fnote sup,sup.fn{font-size:.7em;line-height:0}
+figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .fuss b{color:var(--fg);font-weight:600}
 /* Kurzsteckbrief: halbe Seite */
 .kurzseite{gap:6mm}

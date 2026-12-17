@@ -19,8 +19,7 @@ pruefstand: ""
 ## Kernaussage
 **Die Burg Querfurt ist mit 1,72 Mio. EUR Zuschussbedarf im Plan 2027 der größte Posten der Kultur (S. 504). Der Plan 2027 wirkt günstiger, weil der Gebäudeunterhalt ab 2027 im Immobilienmanagement steht, und 2030 springt der Bedarf durch 1,2 Mio. EUR für das Fürstenhaus auf 2,91 Mio. EUR (S. 503–504) [R]. Die gemeldeten Besucherzahlen sind nicht belastbar, deshalb fehlt eine ehrliche Grundlage für Entscheidungen [E].**
 
-![Die Sanierung des Fürstenhauses lässt den Zuschussbedarf 2030 springen](grafiken/D05-25212_1.svg)
-Quelle: HH2023_HP S. 497, HH2025_T1 S. 519, HH2026_T1 S. 520, HH2027_T1 S. 504 (Zeile 25); blauer Strich = Plan 2030 abzüglich Hebel realistisch [M]
+![Die Sanierung des Fürstenhauses lässt den Zuschussbedarf 2030 springen](grafiken/D05-25212_1.svg)[^1]
 
 ## Befund
 - Der Gebäudeunterhalt (Konten 521100 und 521101) lag im Ist 2025 bei 0,16 Mio. EUR und im Plan 2026 bei 0,20 Mio. EUR; ab 2027 steht im Produkt 0 EUR (S. 503). Er ist verlagert, nicht gespart [R].
@@ -37,6 +36,8 @@ Quelle: HH2023_HP S. 497, HH2025_T1 S. 519, HH2026_T1 S. 520, HH2027_T1 S. 504 (
 - Best Case: zusätzlich ein Viertel des übrigen Zuschusses über ein Betriebs- und Veranstaltungskonzept mit Stadt, Förderverein und Tourismus, zusammen 0,54 Mio. EUR je Jahr [M]. Voraussetzung ist eine verbindliche Zählregel [E].
 
 Maßstab Teil 0: GG1, GG8, GG9.
+
+[^1]: HH2023_HP S. 497, HH2025_T1 S. 519, HH2026_T1 S. 520, HH2027_T1 S. 504 (Zeile 25); Strich 2030: Plan abzüglich Hebel realistisch [M]
 
 <details><summary>Weitere Details</summary>
 

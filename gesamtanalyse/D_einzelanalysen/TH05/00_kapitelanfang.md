@@ -10,8 +10,7 @@ status: QA
 ## Kernaussage
 **Der Teilhaushalt 05 braucht 2027 einen Zuschuss von 8,33 Mio. EUR, alles für freiwillige Aufgaben (S. 497–531) [R]. Museen, Burg und Musikschulen tragen sieben von zehn Euro. Realistisch lassen sich 1,52 Mio. EUR je Jahr über Entgelte gewinnen, im Best Case 3,11 Mio. EUR [M].**
 
-![Museen, Burg und Musikschulen tragen sieben von zehn Euro des Kulturzuschusses](grafiken/D05-00_1.svg)
-Quelle: HH2027_T1 S. 497–531 (Zeile 25 je Produkt); Hebel nach der Hebelregel (Weitere Details) [M]
+![Museen, Burg und Musikschulen tragen sieben von zehn Euro des Kulturzuschusses](grafiken/D05-00_1.svg)[^1]
 
 ## Worum es geht
 Zwei Museen und die Burg Querfurt, drei Musikschulstandorte, Zuschüsse an Goethe-Theater und Museum Petersberg sowie Wirtschaftsförderung, Tourismus und Breitband.
@@ -24,6 +23,8 @@ Zwei Museen und die Burg Querfurt, drei Musikschulstandorte, Zuschüsse an Goeth
 | freiwillig | alle elf; Verträge binden nur bis zu ihrem Ende |
 
 Stufen und Prüfmaßstäbe wie in Teil 0 festgelegt.
+
+[^1]: HH2027_T1 S. 497–531 (Zeile 25 je Produkt); Hebel nach der Hebelregel (Weitere Details) [M]
 
 <details><summary>Weitere Details</summary>
 

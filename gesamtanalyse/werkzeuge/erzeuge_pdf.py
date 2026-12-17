@@ -4,6 +4,8 @@
 Fünf Seitentypen: Titel/Auf einen Blick, Kapitelanfang, Übersicht (folgt), Steckbrief (1 Seite),
 Kurzsteckbrief (½ Seite, zwei je Seite). Gedruckt wird nur der sichtbare Teil; „Weitere Details“ bleiben in der
 Quelldatei (Anhang folgt mit dem Gesamtdokument). Die Belege aus den Details erscheinen als Fußzeile.
+Fußnoten `[^n]` (auch die Quelle hinter einer Grafik, DOKUPRAXIS §7) stehen als Marke im Text bzw. in der
+Bildunterschrift und mit ihrem Text in der Fußzeile; Zeilen „Quelle: …“ unter Grafiken werden nur noch aus Altbeständen gelesen.
 
 Aufruf (Repo-Root):
   python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --muster        Muster-PDF des Piloten (Titel, Kapitel TH 05,
@@ -52,16 +54,36 @@ def inline(t):
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
     t = re.sub(r"\[(R|E|M|KI)\]", r'<span class="kz">[\1]</span>', t)
+    t = re.sub(r"\[\^(\w+)\]", r'<sup class="fn">\1</sup>', t)
     return t
 
 
-def bild(src, basis, alt):
+def fussnoten(rumpf):
+    """Fußnoten-Definitionen `[^n]: Text` aus dem sichtbaren Teil lösen (DOKUPRAXIS §7: Quellen, auch zu
+    Abbildungen, nur in der Fußnote). Gibt (Rumpf ohne Definitionen, [(marke, text), …]) zurück."""
+    noten = []
+
+    def nimm(m):
+        noten.append((m.group(1), m.group(2).strip()))
+        return ""
+    sichtbar, trenner, rest = rumpf.partition("<details")
+    sichtbar = re.sub(r"^\[\^(\w+)\]:[ \t]*(.+)$\n?", nimm, sichtbar, flags=re.M)
+    return sichtbar + trenner + rest, noten
+
+
+def fussnoten_html(noten):
+    return "".join(f'<div class="fnote"><sup>{html.escape(m)}</sup> {inline(t)}</div>' for m, t in noten)
+
+
+def bild(src, basis, alt, marke=""):
+    """Grafik mit Titel (Aussage) als Bildunterschrift; die Fußnotenmarke der Quelle steht direkt dahinter."""
     pfad = (basis / src).resolve()
+    cap = f"<figcaption>{inline(alt)}{inline(marke)}</figcaption>"
     if pfad.suffix == ".svg" and pfad.exists():
         svg = pfad.read_text(encoding="utf-8")
         svg = re.sub(r'\swidth="\d+"\sheight="\d+"', ' width="100%"', svg, count=1)
-        return f'<figure><figcaption>{html.escape(alt)}</figcaption>{svg}</figure>'
-    return f'<figure><figcaption>{html.escape(alt)}</figcaption><div class="fehlt">Grafik fehlt: {html.escape(src)}</div></figure>'
+        return f"<figure>{cap}{svg}</figure>"
+    return f'<figure>{cap}<div class="fehlt">Grafik fehlt: {html.escape(src)}</div></figure>'
 
 
 def md_html(text, basis):
@@ -87,12 +109,12 @@ def md_html(text, basis):
 
     for zeile in text.splitlines():
         s = zeile.strip()
-        m_bild = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)", s)
+        m_bild = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)(\[\^\w+\])?", s)
         if not s:
             schliesse()
         elif m_bild:
             schliesse()
-            aus.append(bild(m_bild.group(2), basis, m_bild.group(1)))
+            aus.append(bild(m_bild.group(2), basis, m_bild.group(1), m_bild.group(3) or ""))
         elif s.startswith("Quelle:"):
             schliesse()
             aus.append(f'<p class="quelle">{inline(s)}</p>')
@@ -166,16 +188,18 @@ def kopfleiste(k, kurz=False):
 </div>"""
 
 
-def fusszeile(k, belege):
+def fusszeile(k, belege, noten=()):
+    """Fußzeile: Fußnoten (Quellen zu Grafiken und Text, DOKUPRAXIS §7), Belege, Prüfstand, Maßstab."""
     ms = ", ".join(k.get("massstab") or [])
     pr = k.get("pruefstand") or "offen"
     bel = " · ".join(inline(b) for b in belege)
-    return (f'<div class="fuss"><b>Quellen</b> {bel}<br><b>Prüfstand P</b> {html.escape(str(pr))} · '
+    return (f'<div class="fuss">{fussnoten_html(noten)}<b>Quellen</b> {bel}<br><b>Prüfstand P</b> {html.escape(str(pr))} · '
             f'<b>Status</b> {html.escape(str(k.get("status", "")))} · <b>Maßstab Teil 0</b> {ms}</div>')
 
 
 def seite_steckbrief(pfad):
     k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    rumpf, noten = fussnoten(rumpf)
     _, ab, belege = teile(rumpf)
     kern = md_html(ab.get("Kernaussage", ""), pfad.parent)
     spalten = "".join(f'<div class="spalte"><h3>{t}</h3>{md_html(ab.get(n, ""), pfad.parent)}</div>'
@@ -184,11 +208,12 @@ def seite_steckbrief(pfad):
     return f"""<section class="seite steckbrief">{kopfleiste(k)}
 <div class="kern">{kern}</div>
 <div class="bfc">{spalten}</div>
-{fusszeile(k, belege)}</section>"""
+{fusszeile(k, belege, noten)}</section>"""
 
 
 def block_kurz(pfad):
     k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    rumpf, noten = fussnoten(rumpf)
     _, ab, belege = teile(rumpf)
     bfc = next((v for n, v in ab.items() if n.startswith("Befund · Fragen")), "")
     zeilen = []
@@ -200,17 +225,19 @@ def block_kurz(pfad):
     return f"""<div class="kurz">{kopfleiste(k, kurz=True)}
 <div class="kern">{md_html(ab.get('Kernaussage', ''), pfad.parent)}</div>
 <div class="bfc">{''.join(zeilen)}</div>
-{fusszeile(k, belege)}</div>"""
+{fusszeile(k, belege, noten)}</div>"""
 
 
 def seite_kapitel(pfad):
     _, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    rumpf, noten = fussnoten(rumpf)
     vorspann, ab, _ = teile(rumpf)
     titel = re.sub(r"^#\s*", "", vorspann.strip().splitlines()[0]) if vorspann.strip() else pfad.stem
     th = re.search(r"TH\s?(\d{2})", titel)
     inhalt = "".join(f"<h2>{html.escape(n)}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
     return f"""<section class="seite kapitel"><div class="kapitelband">{'Teil D · Teilhaushalt ' + th.group(1) if th else 'Teil D'}</div>
-<h1>{html.escape(titel)}</h1>{inhalt}</section>"""
+<h1>{html.escape(titel)}</h1>{inhalt}
+{f'<div class="fuss">{fussnoten_html(noten)}</div>' if noten else ''}</section>"""
 
 
 def seite_titel():

@@ -139,7 +139,10 @@ def main(jahr, ja_csv):
         for s, ab, kz, er, alt, neu, d in nt:
             if ab != "Ergebnisplan" or kz is None or alt is None:
                 continue
-            z = int(re.search(r"Zeile (\d+)", er).group(1))
+            mz = re.search(r"Zeile (\d+)", er or "")
+            if not mz:  # Nachtrag auf Kontoebene (HH 2025/2026: 1. Nachtrag je Konto, keine Planzeile)
+                continue
+            z = int(mz.group(1))
             if z not in (9, 17):
                 continue
             b = con.execute("""SELECT betrag_eur FROM wert WHERE ebene='budget' AND plan='Ergebnisplan' AND budget_kz=? AND zeile_nr=?

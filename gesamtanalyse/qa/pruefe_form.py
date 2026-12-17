@@ -250,6 +250,10 @@ def pruefe_kopf(b, kopf_roh, text):
         if not str(kopf["id"]).startswith(teil):
             b.P(1, f"Kopf: id „{kopf['id']}“ beginnt nicht mit dem Teil „{teil}“")
         pruefe_quellenstand(b, kopf)
+        if "ampel" in kopf and kopf["ampel"] not in AMPEL:
+            b.F(1, f"Kopf: ampel „{kopf['ampel']}“ ungültig (grün | gelb | rot)")
+        if "massstab" in kopf:
+            b.info["massstab"] = kopf["massstab"]
         return None
     b.kopf = kopf
     pruefe_quellenstand(b, kopf)
@@ -344,6 +348,8 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
                 b.P(3, f"Zuschussbedarf {zb} Mio. unter 0,25 Mio. – laut Konzept nur Sammelzeile")
             elif soll != art:
                 b.F(3, f"{art} bei Zuschussbedarf {zb} Mio. – erwartet {soll}")
+    if art == "Dokument" and {"Befund", "Fragen an die Verwaltung"} <= set(teile):
+        art = "Punkt"  # Diskussionspunkt der Teile 0, A–C, E mit Befund/Fragen/Chancen, ohne Rechtsbindung
     b.info.update(art=art, woerter=woerter(sichtbar))
 
     # Platzhalter aus der Vorlage
@@ -367,7 +373,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
             b.F(2, "Kernaussage steht nicht als erster Abschnitt oben")
 
     # Regel 3: Längenbudget
-    budget = {"Steckbrief": 300, "Kurzsteckbrief": 120}.get(art)
+    budget = {"Steckbrief": 300, "Punkt": 300, "Kurzsteckbrief": 120}.get(art)
     if kopf_roh is None and re.search(r"kapitelanfang", pfad.name, re.I):
         budget = 150
     if budget and b.info["woerter"] > budget:
@@ -433,13 +439,13 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
         b.P(6, f"… {len(ohne) - 5} weitere Stellen ohne Beleg")
     if re.search(r"\[(R|M)\]", rumpf) and not re.search(r"Rechenweg|### 6", details):
         b.P(6, "[R]/[M] verwendet, aber kein Rechenweg in „Weitere Details“")
-    if art in ("Steckbrief", "Kurzsteckbrief"):
+    if art in ("Steckbrief", "Kurzsteckbrief", "Punkt"):
         belege = abschnitte(details, 3).get("Belege", "")
         if not belege.strip():
             b.F(6, "Abschnitt „### Belege“ in den Details leer oder fehlt")
 
     # Regel 7: Fakt / Annahme / Bewertung
-    befund = teile.get("Befund", "") if art == "Steckbrief" else sichtbar
+    befund = teile.get("Befund", "") if art in ("Steckbrief", "Punkt") else sichtbar
     for e in einheiten(befund):
         if WERTUNG.search(e) and not re.search(r"\[(KI|E)\]", e):
             b.P(7, f"Wertung ohne [KI]/[E]: „{e[:90]}“")
@@ -447,6 +453,10 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
             b.P(7, f"Annahme ohne [M]: „{e[:90]}“")
 
     # Regel 8: Maßstab
+    if kopf is None and b.info.get("massstab") and massstab_codes is not None:
+        unbekannt = [m for m in b.info["massstab"] if str(m) not in massstab_codes]
+        if unbekannt:
+            b.F(8, "massstab-Kürzel nicht in 0_massstab/MASSSTAB.md: " + ", ".join(map(str, unbekannt)))
     if kopf is not None and massstab_codes is not None:
         unbekannt = [m for m in (kopf.get("massstab") or []) if str(m) not in massstab_codes]
         if unbekannt:
@@ -455,7 +465,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
         b.P(8, "kein Textverweis auf Teil 0 (MASSSTAB.md) – Kopffeld allein reicht für die Fußzeile?")
 
     # Regeln Steckbrief-Bausteine und 10 (Fragen nummeriert)
-    if art == "Steckbrief":
+    if art in ("Steckbrief", "Punkt"):
         reihenfolge = ["Kernaussage", "Befund", "Fragen an die Verwaltung", "Chancen (Best Case)"]
         fehlend = [r for r in reihenfolge if r not in teile]
         if fehlend:
@@ -473,7 +483,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
         if nummern and nummern != list(range(1, len(nummern) + 1)):
             b.P(10, f"Fragenummern nicht fortlaufend: {nummern}")
         abschn = abschnitte(details, 3)
-        for i in range(1, 8):
+        for i in (range(1, 8) if art == "Steckbrief" else []):
             if not any(k.startswith(f"{i} ") and v.strip() for k, v in abschn.items()):
                 b.P(1, f"Details Schritt {i} fehlt oder leer")
     elif art == "Kurzsteckbrief":

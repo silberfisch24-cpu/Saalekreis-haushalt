@@ -1,0 +1,46 @@
+---
+id: C-01
+teil: C
+titel: Kreisumlage Hebesatz und Belastungsgrenze
+status: Entwurf
+ampel: gelb
+massstab: [K2, K4]
+quellenstand: original
+---
+
+## Kernaussage
+
+Die Kreisumlage bringt 2027 123,7 Mio. EUR (HH2027_ANL3 S. 3) bei Hebesätzen, die seit 2011 unverändert bei 39, 41 und 45 vom Hundert liegen (HH2027_T1 S. 9). Die übrigen 19 Gemeinden zahlen 2026 96,5 statt 70,0 Mio. EUR wie 2019, je Einwohner 573 statt 410 EUR [R] (T7 Abschnitt 4a, 4b). Ein Hebesatzpunkt bringt 2028 rund 2,6 und 2032 rund 3,3 Mio. EUR [R]; selbst mit Kostendeckel fehlen 2032 noch knapp 15 Punkte bis zum Ausgleich [R] (T19 S5, S6).
+
+![Die übrigen 19 Gemeinden zahlen fast jedes Jahr mehr, Leuna schwankt stark](grafiken/C-01_1.svg)
+Quelle: T7 Abschnitt 4a (Festsetzungen 2019–2026, Planung 2027 HH2027_ANL3 S. 3); Daten `daten/C-01.json`.
+
+## Befund
+
+- Die Last verschiebt sich zu den übrigen Gemeinden: 2019 trugen sie 70 %, 2026 88 % der Kreisumlage [R] (T7 Abschnitt 4a). Leuna zahlte zwischen 10,1 und 85,9 Mio. EUR im Jahr [R].
+- Die Belastungsgrenze nach § 99 Abs. 3 KVG LSA (Mindestausstattung über neun Jahre) ist 2027 eingehalten: Keine Gemeinde hat weniger als drei ausgeglichene Salden (HH2027_ANL3 S. 15). 17 von 20 Gemeinden planen 2027 aber einen negativen Saldo (HH2027_ANL3_ANH2 S. 1); mit jedem Jahr fallen positive Ist-Jahre aus dem Fenster [KI].
+- Für die Jahre der Finanzplanung setzt der Kreis Pauschalwerte an, die um bis zu 16 Mio. EUR neben der späteren Festsetzung lagen [R] (T7 Abschnitt 4a).
+
+## Fragen an die Verwaltung
+
+1. Welche Hebesätze legt die Verwaltung der Finanzplanung 2028 bis 2030 zugrunde, und wie wägt sie den Finanzbedarf der Gemeinden nach § 99 Abs. 3 KVG LSA ab?
+2. Wie viele Gemeinden hätten bei 5 oder 10 Punkten mehr im Neunjahresfenster weniger als drei ausgeglichene Salden?
+
+## Chancen (Best Case)
+
+- Erst die Aufwandsseite, dann die Umlage (K4 und K2 in [Teil 0](../0_massstab/MASSSTAB.md)): Im Best Case genügen 2032 knapp 5 Punkte statt rund 36 ohne Maßnahmen [R] (T19 S6, S6a; siehe C-11). Ein Konsolidierungskonzept, das Eigenleistung und Umlage getrennt ausweist, macht eine maßvolle Erhöhung gegenüber den Gemeinden begründbar [KI].
+
+<details><summary>Weitere Details</summary>
+
+### Rechenweg
+
+- Hebesatzpunkt [R]: alle drei Sätze um 1 Punkt auf die Umlagegrundlagen; wächst mit den Grundlagen der übrigen 19 Gemeinden (+4,7 % je Jahr wie 2019–2026, T19 S2 [M]). Ein höherer Satz ändert die Schlüsselzuweisung des Kreises nicht (T19 S11).
+- Verteilung eines Punkts 2027 nach Anteil an der Kreisumlage [R]: Leuna 0,71, Merseburg 0,47, Landsberg 0,23 Mio. EUR (T19 S11, Näherung nach HH2027_ANL3 S. 3).
+- Je Einwohner: Kreisumlage der übrigen 19 geteilt durch Einwohner laut Vorbericht S. 7 des jeweiligen Haushalts (T7 Abschnitt 4b).
+- Mindestausstattung: Nachzählung der Salden aus laufender Verwaltungstätigkeit 2019–2027 je Gemeinde (T7 Abschnitt 6a, HH2027_ANL3_ANH2 S. 1); Farnstädt und Teutschenthal liegen genau auf der Grenze von drei.
+
+### Belege
+
+- HH2027_T1 S. 9; HH2027_ANL3 S. 2, 3, 15; HH2027_ANL3_ANH2 S. 1; T7 `analysen/leuna_kreisumlage/BERICHT_Wirkungsmodell_Leuna_Kreisumlage_FAG.md` Abschnitte 4a, 4b, 6a; T19 `analysen/szenarien/out/TABELLEN.md` S2, S5, S6, S6a, S11.
+
+</details>

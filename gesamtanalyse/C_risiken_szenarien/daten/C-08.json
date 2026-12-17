@@ -1,0 +1,11 @@
+{
+ "id": "C-08",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "zuteilung_mio": 56.7,
+ "eingeplant_2026_2030_mio": 32.9,
+ "frei_mio": 23.8,
+ "massnahmen": 13,
+ "beleg": "HH2027_T1 S. 94, Anlage 3 S. 106–112 (T10 V2, out/sv_massnahmen.csv) [R]",
+ "kreditaufnahme_2026_gesenkt_mio": 9.6,
+ "beleg_kredit": "HH2027_T1 S. 22 (T10 V2)"
+}

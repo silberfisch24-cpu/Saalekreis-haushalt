@@ -1,0 +1,97 @@
+{
+ "id": "C-01",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "kreisumlage_mio": [
+  {
+   "jahr": 2019,
+   "art": "Festsetzung",
+   "gesamt": 99.7,
+   "leuna": 29.7,
+   "uebrige_19": 70.0,
+   "beleg": "REG_2021_Entwurf_HH_Plan_Textfassung S. 26"
+  },
+  {
+   "jahr": 2020,
+   "art": "Festsetzung",
+   "gesamt": 96.5,
+   "leuna": 25.7,
+   "uebrige_19": 70.9,
+   "beleg": "REG_2021_Entwurf_HH_Plan_Textfassung S. 26"
+  },
+  {
+   "jahr": 2021,
+   "art": "Festsetzung",
+   "gesamt": 94.1,
+   "leuna": 21.5,
+   "uebrige_19": 72.5,
+   "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 25"
+  },
+  {
+   "jahr": 2022,
+   "art": "Festsetzung",
+   "gesamt": 101.2,
+   "leuna": 26.8,
+   "uebrige_19": 74.4,
+   "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 25"
+  },
+  {
+   "jahr": 2023,
+   "art": "Festsetzung",
+   "gesamt": 92.9,
+   "leuna": 10.1,
+   "uebrige_19": 82.8,
+   "beleg": "REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage S. 3"
+  },
+  {
+   "jahr": 2024,
+   "art": "Festsetzung",
+   "gesamt": 107.9,
+   "leuna": 28.5,
+   "uebrige_19": 79.3,
+   "beleg": "REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage S. 3"
+  },
+  {
+   "jahr": 2025,
+   "art": "Festsetzung",
+   "gesamt": 177.1,
+   "leuna": 85.9,
+   "uebrige_19": 91.2,
+   "beleg": "REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage S. 3"
+  },
+  {
+   "jahr": 2026,
+   "art": "Festsetzung",
+   "gesamt": 110.2,
+   "leuna": 13.7,
+   "uebrige_19": 96.5,
+   "beleg": "HH2027_ANL3 S. 3"
+  },
+  {
+   "jahr": 2027,
+   "art": "Planung",
+   "gesamt": 123.7,
+   "leuna": 30.6,
+   "uebrige_19": 93.1,
+   "beleg": "HH2027_ANL3 S. 3"
+  }
+ ],
+ "je_einwohner_uebrige_19_eur": {
+  "2019": 410.3,
+  "2026": 573.17,
+  "2027": 556.38
+ },
+ "je_einwohner_beleg": "T7 Abschnitt 4b (kreisumlage_je_einwohner.json; Vorbericht S. 7 je Haushalt)",
+ "hebesatzpunkt_mio": {
+  "2028": 2.6,
+  "2032": 3.3
+ },
+ "hebesatzpunkt_beleg": "[R] T19 S5 Hebel H3 (out/t19_hebel.csv)",
+ "hebesatzpunkte_bis_pfad_2032_paket3": 14.8,
+ "hebesatzpunkte_beleg": "[R] T19 S6",
+ "hebesaetze_vh": {
+  "steuerkraft_gewerbesteuer": 45,
+  "uebrige_steuerkraft": 41,
+  "schluesselzuweisungen": 39,
+  "beleg": "HH2027_T1 S. 9; HH2027_ANL3 S. 2 (T7 B01–B03)"
+ }
+}

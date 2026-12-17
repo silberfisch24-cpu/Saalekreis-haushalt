@@ -1,0 +1,58 @@
+{
+ "id": "C-04",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "kosten_2027_mio": 329.9,
+ "finanzierung_2027_mio": {
+  "Bund": 36.4,
+  "Land zweckgebunden": 68.9,
+  "Land Auftragskostenpauschale": 34.0,
+  "Gemeinden und Dritte": 22.4,
+  "Kreis selbst": 168.1
+ },
+ "groesste_luecken_eigener_wirkungskreis_2027": [
+  {
+   "aufgabe": "Kinder- und Jugendhilfe (ohne Kita und UMA)",
+   "luecke_mio": 46.5,
+   "wirkungskreis": "e",
+   "seiten": "633,634,636,637,639,640,642,643,646,647,648,653,654,656,657,659,660,662,663,665,667,668,670,671,673"
+  },
+  {
+   "aufgabe": "Schulträgerschaft (Schulen, Schülerwohnheime, Schulsporthallen)",
+   "luecke_mio": 35.3,
+   "wirkungskreis": "e",
+   "seiten": "374,375,377,378,380,381,384,385,388,389,391,392,394,395,397,398,400,401,404,405,407,408,410,411,413,414,416,417,420,421,423,424,426,427,429,430,432,433,435,436,438,439,441,442,445,446,448,449,451,452,459,460,461,463,464,470,471,473,474,476,477,479,480,482,483,485,486,488,489,491,492"
+  },
+  {
+   "aufgabe": "Kindertagesbetreuung",
+   "luecke_mio": 18.6,
+   "wirkungskreis": "e",
+   "seiten": "629,630,631"
+  },
+  {
+   "aufgabe": "ÖPNV",
+   "luecke_mio": 14.9,
+   "wirkungskreis": "e",
+   "seiten": "618,619"
+  },
+  {
+   "aufgabe": "SGB II und BKGG: Unterkunft, Heizung, Bildung und Teilhabe",
+   "luecke_mio": 12.7,
+   "wirkungskreis": "e",
+   "seiten": "562,563,565,567,573,606,607"
+  }
+ ],
+ "luecke_vor_pauschale_mio": {
+  "2025": 171.4,
+  "2027": 202.1,
+  "2030": 213.5
+ },
+ "luecke_uebertragene_aufgaben_mio": {
+  "2027_satz_plan": 4.9,
+  "2027_satz_ist25": 0.9
+ },
+ "luecke_uebertragene_2030_mio": [
+  4.0,
+  7.8
+ ],
+ "beleg": "[R][M] T12 BERICHT Abschnitte 2–3, out/konnexitaet.json; Auftragskostenpauschale HH2027_T1 S. 765"
+}

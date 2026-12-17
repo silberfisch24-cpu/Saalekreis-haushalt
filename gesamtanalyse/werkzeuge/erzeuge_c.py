@@ -494,8 +494,13 @@ def c08():
     sv = sum(float(r["sv_2026_2030"]) for r in z) / 1e6
     n = len({r["massnahme"] for r in z if float(r["sv_2026_2030"]) > 0})
     pruefe("C-08 eingeplant 2026–2030 (T10 V2)", r1(sv), 32.9)
+    # Gegenprobe Anzahl: Finanzierungsquelle 234600 (Sondervermögen) je Maßnahme in Anlage 3 S. 106–112
+    in_anlage = sum(seite("HH2027_T1", p).count("234600") for p in range(106, 113))
+    pruefe("C-08 Maßnahmen CSV gegen Anlage 3", n, in_anlage, 0)
+    pruefe("C-08 Maßnahmen Anlage 3", in_anlage, 13, 0)
     speichere("C-08", {
         "zuteilung_mio": 56.7, "eingeplant_2026_2030_mio": r1(sv), "frei_mio": r1(56.7 - sv), "massnahmen": n,
+        "massnahmen_beleg": "Konto 234600 in HH2027_T1 S. 106–112 13-mal; T10 V2 Kernaussage nennt 12 (Abschnitt 3.1: 12 von 13 in früheren Plänen)",
         "beleg": "HH2027_T1 S. 94, Anlage 3 S. 106–112 (T10 V2, out/sv_massnahmen.csv) [R]",
         "kreditaufnahme_2026_gesenkt_mio": 9.6, "beleg_kredit": "HH2027_T1 S. 22 (T10 V2)",
     })
@@ -652,9 +657,37 @@ def c11(reihen, pfad):
     }, svg)
 
 
+# ------------------------------------------------------------------ C-00 Kapitelanfang: Übersichtsgrafik
+def c00(sz):
+    s3 = {z[0]: zahl_de(z[3]) for z in t19_tabelle("S3") if len(z) == 4 and z[0] != "Block"}
+    namen = [("übrige Bereiche (Schulen, Straßen, Verwaltung, Kultur)", "übrige ohne Personal"),
+             ("Personal", "Personal"), ("Soziales", "Soziales ohne Personal"), ("Jugend", "Jugend ohne Personal"),
+             ("Kreisumlage", "Deckungsmittel TH 10 (darin Kreisumlage)"), ("Zinsen Kassenkredit", "Kassenkreditzins")]
+    werte = [(lab, -s3[k]) for lab, k in namen]
+    summe = r1(sum(v for _, v in werte))
+    pruefe("C-00 Abstand 2029 (T19 S3)", r1(sz["B0"][2029]["ergebnis"] - sz["B1-a"][2029]["ergebnis"]), summe, 0.15)
+    svg = Svg("2029 fehlen 32 Mio. EUR mehr als geplant, vor allem durch Kostenwachstum",
+              "Abstand korrigierte Planung (Szenario a) zum Plan 2029 nach Blöcken in Mio. EUR.", 760, 330)
+    links, rechts, oben = 330, 700, 56
+    vmax = 20
+    for t in range(0, vmax + 1, 5):
+        xx = links + t / vmax * (rechts - links)
+        svg.linie(xx, oben, xx, oben + len(werte) * 36, MUTED if t == 0 else GRID, 1)
+        svg.text(xx, oben + len(werte) * 36 + 16, de(t, 0), 11, MUTED, "middle")
+    for i, (lab, v) in enumerate(werte):
+        yy = oben + 6 + i * 36
+        svg.rect(links, yy, v / vmax * (rechts - links), 24, ORANGE)
+        svg.text(links - 10, yy + 17, lab, 12, INK, "end")
+        svg.text(links + v / vmax * (rechts - links) + 6, yy + 17, de(v), 12, INK, "start", 600)
+    svg.quelle(f"Quelle: T19 S3 [R]: Plan HH2027_T1 S. 120 gegen korrigierte Planung (C-10); zusammen {de(summe)} Mio. EUR.")
+    speichere("C-00", {"abstand_2029_mio": {lab: r1(v) for lab, v in werte}, "summe_mio": summe,
+                       "beleg": "[R] T19 S3 (Zerlegung 2029)"}, svg)
+
+
 def main():
     sz = t19_szenarien()
     hebel = t19_hebel()
+    c00(sz)
     c01(hebel, sz)
     c02(sz)
     c03()
@@ -669,7 +702,7 @@ def main():
     if FEHLER:
         print("Gegenproben gescheitert:\n- " + "\n- ".join(FEHLER))
         return 1
-    print("C-01 bis C-11: Daten und Grafiken geschrieben, alle Gegenproben bestanden.")
+    print("C-00 bis C-11: Daten und Grafiken geschrieben, alle Gegenproben bestanden.")
     return 0
 
 

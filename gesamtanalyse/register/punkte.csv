@@ -18,6 +18,7 @@ B-08,B,,,Nachträge und Erheblichkeitsgrenzen,voll,AB,G3 5.2 (Nachträge); G3 5.
 B-09,B,,,Planungsreserven in den Ansätzen,voll,AB,G1 T13; G3 1.2 (26 Produkte); G3 2.2 (A3); G6 2.8; ROH Zusatz 8,,,,,,,,geplant,,,0,
 B-10,B,,,Verwaltungsaussagen gegen Zahlen,kurz,AB,G2 4.3 (Faktencheck gesamt); G3 1.2 (Faktencheck Ämter); G2 1.2 (Faktencheck Kultur),,,,,,,,geplant,,,0,
 B-11,B,,,Ankündigungen ohne Umsetzung seit 2020,voll,AB,G3 5.2; G3 5.5; G1 T4 (Org-Untersuchung); G6 2.9,,,,,,,,geplant,,,0,
+C-00,C,,,Kapitelanfang Risiken und Szenarien,,,,,,,,,,,Entwurf,,,0,C_risiken_szenarien/C-00_kapitelanfang.md
 C-01,C,,,Kreisumlage Hebesatz und Belastungsgrenze,voll,C,G1 T7 2 (§ 99 Abs. 3); G1 T7 2 (Langfristreihe je Einwohner); G3 4.2; G3 4.5; G6 2.3; G2 5.2; ROH 8,,,,,,gelb,K2; K4,Entwurf,,original,2,C_risiken_szenarien/C-01_kreisumlage_hebesatz.md
 C-02,C,,,Leuna-Effekt auf Kreisumlage 2028,voll,C,G1 T7 2 (Wirkungsmodell FC-5 FC-6); G1 T7 3; G3 4.2 (KV-Antwort 5); G3 5.2 (Leuna); G3 9 Nr. 2; G6 2.3; ROH 9,,,,,,rot,GG1; GG2,Entwurf,,original,2,C_risiken_szenarien/C-02_leuna_effekt_2028.md
 C-03,C,,,Finanzausgleich und Schlüsselzuweisungen,kurz,C,G1 T7 2 (FAG FC-4); G1 T7 3; G2 5.2; G6 2.3; ROH 10,,,,,,gelb,K6,Entwurf,,original,1,C_risiken_szenarien/C-03_finanzausgleich.md

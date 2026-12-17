@@ -12,11 +12,22 @@ Das Gesetz verlangt ein Konsolidierungskonzept mit festem Ausgleichsjahr und bez
 
 ## Worum es geht
 
-Teil 3 ordnet in drei Stufen, was der Kreis muss, was das Land erwartet und was sich anderswo bewährt hat (3-01). Daraus folgen Leitlinien für die Haushaltsführung (3-02), die Steuerung (3-03) und Leistungen mit Rechtsanspruch (3-04); 3-05 beantwortet Einwände gegen das Konzept selbst. Die Kürzel in Klammern sind die Prüfmaßstäbe der Steckbriefe.
+Teil 3 ordnet in drei Stufen, was der Kreis muss, was das Land erwartet und was sich anderswo bewährt hat (3-01). Daraus folgen Leitlinien für die Haushaltsführung (3-02), die Steuerung (3-03) und Leistungen mit Rechtsanspruch (3-04); 3-05 beantwortet Einwände gegen das Konzept selbst. Die Kürzel in Klammern sind die Prüfmaßstäbe, an denen jeder Steckbrief gemessen wird: GG gute Haushaltsführung, K Lehren aus der Konsolidierung anderer Kommunen, S Steuerung, L Leistungen mit Rechtsanspruch. Die Liste aller Kürzel steht unter „Weitere Details“.
 
 ![Je verbindlicher die Stelle, desto klarer die Forderung nach Konzept, Zahl, Beschluss und Bericht](grafiken/3-00_1.svg)[^q1]
 
 <details><summary>Weitere Details</summary>
+
+### Die Kürzel
+
+| Kürzel | Bedeutung |
+|---|---|
+| GG1–GG10 | gute Haushaltsführung: 1 ehrlich planen, 2 früh handeln, 3 beziffern statt ankündigen, 4 berichten, 5 Bedarf bemessen, 6 Preis und Menge trennen, 7 Verträge mit Prüfrechten, 8 Wirkung messen, 9 offenlegen, 10 Rechtsansprüche wahren |
+| K1–K6 | Lehren aus der Konsolidierung anderer Kommunen: 1 der Abschluss zählt, 2 Eigenleistung getrennt von der Umlage ausweisen, 3 gute Jahre sichern, 4 Aufwand vor Ertrag, 5 Maßnahmen über den ganzen Zeitraum, 6 Landesrahmen einfordern |
+| S1–S5 | Steuerung: 1 Kreistag beschließt und kontrolliert, 2 Landrat steuert das Ganze, 3 Dezernenten bündeln und steuern gegen, 4 Amtsleiter verantworten ihr Budget, 5 ein Zahlenwerk |
+| L1–L6 | Leistungen mit Rechtsanspruch: 1 Fallsteuerung mit Zahlen, 2 günstigste geeignete Leistungsform, 3 Preis verhandeln und prüfen, 4 Dauer steuern, 5 Fallpersonal bemessen, 6 keine Sperren, keine Wunschzahlen |
+
+Die Kürzel sind festgelegt in `gesamtanalyse/0_massstab/MASSSTAB.md`; dort steht je Kürzel die maßgebliche Kurzfassung.
 
 ### Wie gelesen wurde
 

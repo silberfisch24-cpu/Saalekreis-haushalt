@@ -311,13 +311,14 @@ def seiten_einleitung():
         t, h = dokument_lesen(f, band="Anhang")
         inhalt.append((t, []))
         seiten.append(f'<section class="seite lesen">{h}</section>')
-    heute = datetime.date.today().strftime("%d.%m.%Y")
+    from zoneinfo import ZoneInfo
+    stand = datetime.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M")
     verz = "".join(f"<li><b>{html.escape(n)}</b>" + ("<ul>" + "".join(f"<li>{html.escape(t)}</li>" for t in ts) + "</ul>" if ts else "")
                    + "</li>" for n, ts in inhalt)
     titelseite = f"""<section class="seite titelseite">
 <div class="eyebrow">Landkreis Saalekreis · Haushaltskonsolidierung 2028–2032</div>
 <h1 class="gross">Gesamtanalyse – Einleitung</h1>
-<div class="untertitel">Teile 1–6 und Anhänge zum Lesen am Stück · Entwurf {heute} · {STAND}</div>
+<div class="untertitel">Lesefassung, Entwurf, Stand {stand} Uhr · Teile 1–6 und Anhänge · {STAND}</div>
 <h2>Inhalt</h2><ol class="inhalt">{verz}</ol>
 <div class="muster-hinweis">Lesefassung – Weitere Details und Rechenwege stehen in den Quelldateien</div>
 </section>"""

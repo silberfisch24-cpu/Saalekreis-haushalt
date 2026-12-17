@@ -8,9 +8,9 @@
 <rect x="296" y="40" width="12" height="12" rx="2" fill="#c2d1d9"/>
 <text x="313" y="50" font-size="12" fill="#1f2a30">Sammelzeile</text>
 <text x="142" y="93" font-size="12" text-anchor="end" fill="#1f2a30">0 Maßstab</text>
-<rect x="150.0" y="78" width="10.9" height="22" rx="2" fill="#2f4b5c"><title>0 Maßstab: 3 voll</title></rect>
-<rect x="162.9" y="78" width="2.3" height="22" rx="2" fill="#6f8c9c"><title>0 Maßstab: 1 kurz</title></rect>
-<text x="173.1" y="93" font-size="12" font-weight="600" fill="#1f2a30">4</text>
+<rect x="150.0" y="78" width="2.3" height="22" rx="2" fill="#2f4b5c"><title>0 Maßstab: 1 voll</title></rect>
+<rect x="154.3" y="78" width="6.6" height="22" rx="2" fill="#6f8c9c"><title>0 Maßstab: 2 kurz</title></rect>
+<text x="168.9" y="93" font-size="12" font-weight="600" fill="#1f2a30">3</text>
 <text x="142" y="127" font-size="12" text-anchor="end" fill="#1f2a30">A Datenlage</text>
 <rect x="150.0" y="112" width="2.3" height="22" rx="2" fill="#2f4b5c"><title>A Datenlage: 1 voll</title></rect>
 <rect x="154.3" y="112" width="15.1" height="22" rx="2" fill="#6f8c9c"><title>A Datenlage: 4 kurz</title></rect>

@@ -1,16 +1,16 @@
 """Punkteliste der Gesamtanalyse (T20.I) erzeugen.
 
-Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/01_inventar/erzeuge_punkteliste.py
+Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 
 Eingänge
   - db/haushalt.sqlite: Zuschussbedarf je Produkt Plan 2027 = −(Ergebnisplan Zeile 25, Ansatz 2027, HH2027_T1)
   - data/aufgabenart.csv: Einstufung T5 als Vorbefund (nicht die Rechtsbindungsstufe der Gesamtanalyse)
-  - punkte_themen.csv: Punkte der Teile 0, A, B, C, E (von Hand, Quelle Inventar G0–G6 und PUNKTE_ROH.md)
-  - punkte_produkte.csv: Fundstellen und Kurztitel je Produkt (von Hand, Quelle Inventar)
+  - 01_inventar/punkte_themen.csv: Punkte der Teile 0, A, B, C, E (von Hand, Quelle Inventar G0–G6 und PUNKTE_ROH.md)
+  - 01_inventar/punkte_produkte.csv: Fundstellen und Kurztitel je Produkt (von Hand, Quelle Inventar)
 Ausgänge
-  - punkteliste.csv (alle Spalten, Arbeitsliste T20.I)
+  - 01_inventar/punkteliste.csv (alle Spalten, Arbeitsliste T20.I)
   - ../register/punkte.csv (Erstbefüllung: nur Planspalten nach T20.V/PR #261, Rest leer)
-  - grafiken/punkte_je_teil.svg, PUNKTELISTE.md
+  - 01_inventar/grafiken/punkte_je_teil.svg, 01_inventar/PUNKTELISTE.md
 Schwellen (Konzept, 17.12.): ab 1 Mio. EUR voll, 0,25–1 Mio. kurz, darunter Sammelzeile je Teilhaushalt.
 """
 import csv
@@ -19,8 +19,8 @@ import pathlib
 import sqlite3
 from collections import Counter, OrderedDict
 
-HIER = pathlib.Path(__file__).resolve().parent
-GA = HIER.parent
+GA = pathlib.Path(__file__).resolve().parent.parent
+HIER = GA / "01_inventar"
 ROOT = GA.parent
 DB = ROOT / "db" / "haushalt.sqlite"
 
@@ -253,7 +253,7 @@ def md(punkte, zaehl, rows, th_summe, grafiktitel):
     def zahl(x):
         return f"{x:,.1f}".replace(",", "X").replace(".", ",").replace("X", ".")
     l = ["# Punkteliste der Gesamtanalyse (T20.I)", "",
-         "> Stand 17.12.2026. Erzeugt mit `erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. "
+         "> Stand 17.12.2026. Erzeugt mit `werkzeuge/erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. "
          "Verbindlich ist `register/punkte.csv`; diese Datei ist die Lesefassung. Zuordnung jedes Befunds: `ABGLEICH.md`.", "",
          "## Kernaussage", "",
          f"**Die Gesamtanalyse umfasst {n} Punkte, davon {len(d)} in Teil D.** "

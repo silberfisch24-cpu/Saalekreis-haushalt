@@ -63,8 +63,8 @@
 |---|---|---|
 | Start | Quellenwege, Ratsinfo gesperrt, KES-Abschlüsse | A-02, E-13 |
 | K E-009 | Lieferumfang 09.12. | — (erledigt) |
-| K E-010, E-012 | enge Pflichtdefinition, Querschnitt gestaltbar, Schulträgerschaft | 0-04, E-07 |
-| K E-011 | Relevanzschwellen, Musterprüfungen (schleichend, Umschichtung, Planungsfehler, wandernde FP, neu/weggefallen) | 0-04 (Schwellen), B-07, B-09; Musterprüfungen gelten je Steckbrief Schritt 3 |
+| K E-010, E-012 | enge Pflichtdefinition, Querschnitt gestaltbar, Schulträgerschaft | 0-02, E-07 |
+| K E-011 | Relevanzschwellen, Musterprüfungen (schleichend, Umschichtung, Planungsfehler, wandernde FP, neu/weggefallen) | 0-02 (Schwellen), B-07, B-09; Musterprüfungen gelten je Steckbrief Schritt 3 |
 | K E-013 | Entscheidungsspur 2024–2027 | B-11, C-06, E-01 |
 | K | versteckte Entwicklungen und Entscheidungen ab 2024 | B-07, B-11 |
 
@@ -86,7 +86,7 @@
 | T3 2 | Langfristreihe 2016–2025, Menge/Preis, Ist über Ansatz, Nachträge | D07-36331, B-08, C-06 |
 | T3 2 | Normierung je Einwohner, ambulante EGH, Inobhutnahme-Dauer | D07-36343, D07-36342, D07-36341 |
 | T3 2 | Vergleich Nachbarkreise, § 34 je Einwohner | D07-36331, A-05 |
-| T3 2 | LVwA-Auflagen Nachbarkreise, Halle ORBIT | 0-03, D07-36331, E-09 |
+| T3 2 | LVwA-Auflagen Nachbarkreise, Halle ORBIT | 0-01, D07-36331, E-09 |
 | T3 3 | Fragen Jugendamt (EGH +19 %, Inobhutnahme-Dauer, UMA-Kennzahl, Passung der Hilfen) | D07-36343, D07-36342, D07-REST, D07-36331 |
 | T3 3 | Begründungsfragen je Fall +17 %, stationär +10 %/Jahr | C-06, D07-36331 |
 | T3 3 | StaLA 6K501, Destatis, Fälle je 1.000 unter 21 | A-05, A-02 |
@@ -163,12 +163,12 @@
 
 | Stelle | Stichwort | Punkt |
 |---|---|---|
-| T5 1.1 | E-011 Schwellen, E-012 Abgrenzung | 0-04, E-07 |
+| T5 1.1 | E-011 Schwellen, E-012 Abgrenzung | 0-02, E-07 |
 | T5 1.1 | Einzelauswertung freiwillige Leistungen und vergleichbare Zuwendungen | E-04, D05-* |
 | T5 1.1 | „gerechte Verteilung“, mehrjährig, mittelbar zugeordnet | E-05 |
 | T5 1.1 | Burg/Kultur im ganzen Plan nach versteckten Mitteln suchen | D05-25212, E-08 |
 | T5 1.1 | Normierung je Nutzer, Eintrittspreise, Gegencheck | D05-25211, D05-25212, D05-25213, D04-27111 |
-| T5 1.2 | Einstufung Block A/B/C/D, gestaltbar, freiwillig | E-07, E-04, 0-04 |
+| T5 1.2 | Einstufung Block A/B/C/D, gestaltbar, freiwillig | E-07, E-04, 0-02 |
 | T5 1.2 | Freiwillige Einzelzuschüsse in Pflichtprodukten (Anl. 1), GDG, PsychKG | E-04, E-11, D08-41431 |
 | T5 1.2 | Zuschüsse an verbundene Unternehmen unter KdU | D06-31211, E-13 |
 | T5 1.2 | Rechtsabgleich AGH, UMA, Heranziehung, Gesundheitsamt | E-11, D06-31121, D06-31411 |
@@ -218,7 +218,7 @@
 | R 5.2 | A-2 Schulsozialarbeit § 13a | D07-36311 |
 | R 5.2 | A-3 Rechnungsprüfung § 138 statt § 136 | E-11, D01-11122 |
 | R 5.2 | A-4/A-5 Heranziehung Hilfe zur Pflege, EGH | D06-31121, D06-31411 |
-| R 5.2 | Eigener/übertragener Wirkungskreis, UMA-Widerspruch | E-11, 0-04 |
+| R 5.2 | Eigener/übertragener Wirkungskreis, UMA-Widerspruch | E-11, 0-02 |
 | R 5.2 | GDG gemischt, PsychKG Pflicht | E-11, D08-41431 |
 | R 5.2 | Bezifferte Pflichten (KiFöG, § 31 KJHG, ÖPNVG § 9, AufnG) | D07-36111, D07-36251, D06-54711, C-05 |
 | R 5.2 | UVG 30/70 | D07-34111 |
@@ -297,11 +297,11 @@
 | T15 5.3 | Klinikum 2025 4,5 gegen 2,0; Grenze 10 Mio. je Einzelposten/Saldo; über-/außerplanmäßig; Leuna-Dokumente; Lücken | E-13, B-08, A-02 |
 | T15 5.5 | Realistische Raten, Glaubwürdigkeit, Erheblichkeitsgrenzen senken, Kreisumlage koppeln, Sperre, Org-Untersuchung | B-07, B-11, B-08, C-02, E-09, E-01 |
 | T16 6.2–6.5 | Landesprogramme, Konjunktur, Kreisumlage als Lastverlagerung, Rückfälle, kein LSA-Erfolg | 0-01, C-01 |
-| T16 6.3 | Volltexte, Nachbarkreis-Konzepte bis 2033/34 | 0-01, A-02 |
-| T17 7.2–7.5 | Kosten nur gedämpft, Stendal, Sozialraum, Pflegefamilien, Pool Schulbegleitung | 0-03, D07-36331, D07-36343 |
-| T17 7.3 | Volltexte | 0-03, A-02 |
-| T18 8.2 | Rechnungshöfe: spät und halbherzig; drei Hebel; Halle; Verschuldung/Kassenkredite | 0-02, E-01, E-09, D07-36331, B-04, C-09 |
-| T18 8.3 | Volltexte, Erlass Netto-Neuverschuldung, PR #257 | 0-02, A-02 |
+| T16 6.3 | Volltexte, Nachbarkreis-Konzepte bis 2033/34 | 0-03, 0-01 |
+| T17 7.2–7.5 | Kosten nur gedämpft, Stendal, Sozialraum, Pflegefamilien, Pool Schulbegleitung | 0-01, D07-36331, D07-36343 |
+| T17 7.3 | Volltexte | 0-03 |
+| T18 8.2 | Rechnungshöfe: spät und halbherzig; drei Hebel; Halle; Verschuldung/Kassenkredite | 0-01, E-01, E-09, D07-36331, B-04, C-09 |
+| T18 8.3 | Volltexte, Erlass Netto-Neuverschuldung, PR #257 | 0-03 |
 | 9 Nr. 1–10 | Querschnitt offene Punkte | B-05, C-02, C-06, E-02, B-04, E-13, C-07, B-08, C-05, A-02 |
 
 ## 6 G4 Daten und Quellen
@@ -313,7 +313,7 @@
 | T1 3 | FinA-Niederschriften (Leuna, RPA-Zusagen, Schule Leuna) | C-02, E-09, C-09 |
 | T1 3 | Beteiligungsbericht | E-13 |
 | T1 3 | JA 2025 Eckwerte, Vorlage „19,6 gemäß JA 2025“ | B-03, A-03 |
-| T1 3 | Vergleichskreise (Halle, BLK, Sperren) | A-05, D07-36331, 0-02 |
+| T1 3 | Vergleichskreise (Halle, BLK, Sperren) | A-05, D07-36331, 0-01 |
 | T1 3 | § 34 je Fall | D07-36331 |
 | T1 4 | Fehlende Dokumente, Zugang, Scan-OCR | A-02 |
 | T0 3 | P-08 Linie 5, P-09 Klinikum, P-11–P-14, P-15–P-18 | D06-54711, E-13, C-02, A-03 |
@@ -346,7 +346,7 @@
 | QA 3.2–3.5 | Gate, Prüfklassen, Kernzahlen-Datei | — (T20.Q); Kernzahlen-Datei für Teil A: A-01 |
 | A 4, Ü 5 | Aufräumlauf, Nachtschicht | — (Verfahren) |
 | Texte 6–14 | Sammeldatei Verwaltungstexte 2020–2027, Lücken 2022/2024 | A-01, A-02; Quelle für Steckbrief Schritt 4 aller D-Punkte |
-| Übergreifend 1–12 | Thread-System-Regeln; Nr. 10 Liste „wartet auf PC“ | — ; Nr. 10: A-02 |
+| Übergreifend 1–12 | Thread-System-Regeln; Nr. 10 Liste „wartet auf PC“ | — ; Nr. 10: 0-03, A-02 |
 
 ## 8 G6 Projektchat
 
@@ -357,13 +357,13 @@
 | 2.1 | Nachtragszeile „Reduzierung Personalbudget“ | E-02 |
 | 2.2 | Schulden, Zinsen, VE, Mittelabfluss, Rückrechnung, Sondervermögen, Luppe-Brücke, JA 2023 TH 9 | C-09, C-07, C-08, A-03 |
 | 2.3 | Leuna-Wirkungsmodell, Mittelfristplanung, Gegencheck, § 99 Abs. 3 | C-02, C-03, C-01 |
-| 2.4 | Jugendhilfe (Fälle/Kosten je Fall, UMA, § 34, Nachbarkreise, UVG, § 19, T17) | D07-36331, D07-REST, A-05, D07-34111, D07-36321, 0-03, C-06 |
+| 2.4 | Jugendhilfe (Fälle/Kosten je Fall, UMA, § 34, Nachbarkreise, UVG, § 19, T17) | D07-36331, D07-REST, A-05, D07-34111, D07-36321, 0-01, C-06 |
 | 2.5 | Personal und Stellenplan | E-01, E-02, E-03, D02-11161, D04-REST, D02-11141 |
 | 2.6 | Freiwillige, Kultur, Burg, Museen, VHS, Musikschulen, Goethe/Petersberg, Dicker Heinrich, Linie 5, Klinikum, KdU | E-04, E-11, D05-*, D04-27111, D06-54711, E-13, D06-31211 |
 | 2.7 | Verteilung auf Gemeinden, Linie 5, RW-Kanäle, Transferabgleich, Entscheidungen (Klinikum, Radverkehr, Mischnutzung 80/20) | E-05, D06-54711, D09-54211, E-10, E-08 |
 | 2.8 | Konnexität, Asyl, Planungsreserven, Gebühren | C-04, C-05, B-09, E-06 |
-| 2.9 | Langfristlinien, T16, T18, T19 | B-07, B-11, E-09, 0-01, 0-02, C-10, C-11 |
-| 3 | Arbeits- und Stilregeln | — (Dokupraxis, 0-04 für „echte Pflicht“) |
+| 2.9 | Langfristlinien, T16, T18, T19 | B-07, B-11, E-09, 0-01, C-10, C-11 |
+| 3 | Arbeits- und Stilregeln | — (Dokupraxis, 0-02 für „echte Pflicht“) |
 | 4 Nr. 1 | Freigabe Konzept | — (erledigt 17.12.) |
 | 4 Nr. 2 | T19-Annahmen, Burg 15 %, Amtsgebühren | C-10, C-11, E-06 |
 | 4 Nr. 3–9 | Atlas-Wünsche, Vertagung, Sitzungszusammenfassung, Nutzerzahlen-Lücken | — (Atlas/erledigt); Nutzerzahlen: E-10 |

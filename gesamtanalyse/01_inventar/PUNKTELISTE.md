@@ -1,10 +1,10 @@
 # Punkteliste der Gesamtanalyse (T20.I)
 
-> Stand 17.12.2026. Erzeugt mit `erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. Verbindlich ist `register/punkte.csv`; diese Datei ist die Lesefassung. Zuordnung jedes Befunds: `ABGLEICH.md`.
+> Stand 17.12.2026. Erzeugt mit `werkzeuge/erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. Verbindlich ist `register/punkte.csv`; diese Datei ist die Lesefassung. Zuordnung jedes Befunds: `ABGLEICH.md`.
 
 ## Kernaussage
 
-**Die Gesamtanalyse umfasst 164 Punkte, davon 119 in Teil D.** 44 Produkte ab 1 Mio. EUR Zuschussbedarf bekommen einen vollen Steckbrief; sie stehen für 85 % des Zuschussbedarfs der Teilhaushalte 01–09 von 236,8 Mio. EUR (Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]). 66 Produkte zwischen 0,25 und 1 Mio. EUR bekommen einen Kurzsteckbrief, der Rest steht in einer Sammelzeile je Teilhaushalt.
+**Die Gesamtanalyse umfasst 163 Punkte, davon 119 in Teil D.** 44 Produkte ab 1 Mio. EUR Zuschussbedarf bekommen einen vollen Steckbrief; sie stehen für 85 % des Zuschussbedarfs der Teilhaushalte 01–09 von 236,8 Mio. EUR (Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]). 66 Produkte zwischen 0,25 und 1 Mio. EUR bekommen einen Kurzsteckbrief, der Rest steht in einer Sammelzeile je Teilhaushalt.
 
 ![Teil D Einzelanalysen trägt 73 % aller Punkte](grafiken/punkte_je_teil.svg)
 
@@ -25,10 +25,9 @@
 
 | ID | Titel | Stufe | Paket | Zuschussbedarf 2027 Mio. EUR | Fundstellen |
 |---|---|---|---|---:|---|
-| 0-01 | Erfolgsfaktoren erfolgreicher Konsolidierung | voll | 0 |  | G3 6; G6 2.9; ROH 28 |
-| 0-02 | Good-Governance-Regeln Haushaltssicherung | voll | 0 |  | G3 8; G6 2.9; G5 übergreifend 10 |
-| 0-03 | Konzepte gegen Jugendhilfekosten | voll | 0 |  | G3 7; G6 2.4 |
-| 0-04 | Drei Stufen der Rechtsbindung | kurz | 0 |  | G0 K (E-010 E-012); G2 1.1; G2 5.2; G6 3; KONZEPT 2 |
+| 0-01 | Maßstab erfolgreicher Konsolidierung | voll | 0 |  | G3 6; G3 7; G3 8; G6 2.4; G6 2.9; G5 übergreifend 10; ROH 28 |
+| 0-02 | Drei Stufen der Rechtsbindung | kurz | 0 |  | G0 K (E-010 E-012); G2 1.1; G2 5.2; G6 3; KONZEPT 2 |
+| 0-03 | Vertiefungsliste Volltexte | kurz | 0 |  | G3 6.3; G3 7.3; G3 8.3; G5 übergreifend 10; G6 4 (Daten) |
 
 ### Teil A Datenlage
 

@@ -1,8 +1,7 @@
 id,teil,th,produkt,titel,stufe,paket,fundstellen,umfang
-0-01,0,,,Erfolgsfaktoren erfolgreicher Konsolidierung,voll,0,G3 6; G6 2.9; ROH 28,Was Konsolidierung anderer Kreise und Städte getragen hat und was nicht (T16); Vertiefung Volltexte bei PC online
-0-02,0,,,Good-Governance-Regeln Haushaltssicherung,voll,0,G3 8; G6 2.9; G5 übergreifend 10,Zehn Regeln „früh beziffert gemessen öffentlich“ aus Rechnungshof- und Landesvorgaben (T18); Erlass Netto-Neuverschuldung nachlesen
-0-03,0,,,Konzepte gegen Jugendhilfekosten,voll,0,G3 7; G6 2.4,Was andere Kommunen gegen steigende Jugendhilfekosten tun (T17); Stendal als Vorbild; Volltexte nachlesen
-0-04,0,,,Drei Stufen der Rechtsbindung,kurz,0,G0 K (E-010 E-012); G2 1.1; G2 5.2; G6 3; KONZEPT 2,Unser Verständnis echte Pflicht / Pflicht mit Spielraum / freiwillig mit Saalekreis-Beispielen
+0-01,0,,,Maßstab erfolgreicher Konsolidierung,voll,0,G3 6; G3 7; G3 8; G6 2.4; G6 2.9; G5 übergreifend 10; ROH 28,Prüfmaßstäbe aus Konsolidierung anderer Kreise (T16) Good-Governance-Regeln (T18) und Jugendhilfe-Konzepten (T17)
+0-02,0,,,Drei Stufen der Rechtsbindung,kurz,0,G0 K (E-010 E-012); G2 1.1; G2 5.2; G6 3; KONZEPT 2,Unser Verständnis echte Pflicht / Pflicht mit Spielraum / freiwillig mit Saalekreis-Beispielen
+0-03,0,,,Vertiefungsliste Volltexte,kurz,0,G3 6.3; G3 7.3; G3 8.3; G5 übergreifend 10; G6 4 (Daten),Quellen die bisher nur aus Suchauszügen bekannt sind und im Volltext nachzulesen sind (Rechnungshöfe MI-Hinweise Stendal)
 A-01,A,,,Datenbestand Haushalte und Jahresabschlüsse,kurz,AB,G4 T1 2; G4 Vorjahre; G4 HH 2020/2021; G4 HH 2022/2023; G4 T2 2,Welche Pläne Nachträge und Abschlüsse 2019–2027 in welcher Tiefe erfasst sind
 A-02,A,,,Datenlücken und gesperrte Quellen,kurz,AB,G4 T1 4; G4 Vorjahre 4; G1 Querschnitt; G3 9 Nr. 9; G6 4 (Daten); G5 1.4,JA 2025 Genehmigungsverfügungen 2020–2025 TH-Finanzpläne 2023 Leuna-Dokumente StaLA Scanseiten Liste „wartet auf PC“
 A-03,A,,,Fehler und Widersprüche im Planwerk,voll,AB,G5 1.2 (Quellbefunde); G4 T0 3; G1 Querschnitt; G1 T3 2; G1 T4 2; G3 1.2; G1 T7 2 (BEF-T7-08/09),Gedruckte Rechen- Kennzahl- und Übertragungsfehler mit Seite; Stand der Korrektur durch die Verwaltung

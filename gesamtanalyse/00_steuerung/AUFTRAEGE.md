@@ -40,9 +40,26 @@
   3. Ergänzen: alle Produkte ≥ 0,25 Mio. EUR Zuschussbedarf Plan 2027 (Ergebnisplan Zeile 25, DB) als D-Punkte, Stufe voll/kurz.
   4. Ergebnis kurz: `01_inventar/PUNKTELISTE.md` (Kernaussage, eine Grafik „Punkte je Teil und Stufe“, Liste eingeklappt).
 
-## Welle 2 (nach Punkteliste und Maßstab)
-- **T20.D05 – Pilot Kultur:** alle Steckbriefe TH 05 + Layout-Muster (Titel, Kapitelanfang, 2 Steckbriefseiten als PDF) + Generator in `werkzeuge/` (Daten-JSON → Grafik → Seite). Abnahme durch Christian.
-- **T20.AB – Datenlage und Gesamtlage**, **T20.C – Risiken und Szenarien** (nach Merge PR #258).
+## Welle 2 (Start 17.12.2026, nach Punkteliste PR #264 und Maßstab PR #262)
+
+Arbeitsgrundlage: Punkte aus `register/punkte.csv` (Spalte `paket`), Prüfkürzel aus `0_massstab/MASSSTAB.md`, Rechtsbindung nach `0_massstab/RECHTSBINDUNG.md`. Solange #260–#264 nicht gemergt sind, von deren Branches lesen.
+
+### T20.D05 – Pilot Kultur (Steckbriefe TH 05 und Layout-Muster)
+- **Pfade:** `gesamtanalyse/D_einzelanalysen/TH05/`, `gesamtanalyse/werkzeuge/` (Generator), `gesamtanalyse/F_gesamtdokument/muster/`.
+- **Auftrag:** Das Muster für alle späteren Pakete. Qualität vor Tempo.
+  1. Alle Punkte mit `paket = D05` nach Vorlage: volle Steckbriefe (≥ 1 Mio.), Kurzsteckbriefe, Sammelzeile. Kapitelanfang TH 05 (Worum es geht, Rechtsbindung, eine Übersichtsgrafik).
+  2. Daten je Steckbrief in `daten/<id>.json` aus der DB (Ist 2020–2025, Plan 2026–2030); Grafiken daraus erzeugt, Titel = Aussage.
+  3. Vorhandenes nutzen, nicht neu erfinden: T5 (freiwillige Leistungen, Burg Querfurt, Kultur), T14 (Musikschulen), T19 (Gebührenregel, Musikschulen 50 % in 5 Stufen, Museen/Burg 15 %), Texte 2020–2027 je Amt.
+  4. Generator `werkzeuge/`: Steckbrief-Dateien → HTML → PDF (A4 hoch, Look and Feel nach DOKUPRAXIS §2, Schriften/Farben wie Atlas). Muster-PDF: Titelseite (Platzhalter), Kapitelanfang TH 05, zwei volle und ein Kurzsteckbrief.
+  5. Erfahrungen für die Vorlage in `TH05/ERFAHRUNGEN.md` (was an Vorlage/Dokupraxis geändert werden sollte) → an T20.
+- Abnahme des Musters durch Christian über T20, bevor Welle 3 startet.
+
+### T20.AB – Datenlage und Gesamtlage (Teile A und B)
+- **Pfade:** `gesamtanalyse/A_datenlage/`, `gesamtanalyse/B_gesamtlage/`.
+- **Auftrag:** Alle Punkte mit `paket = AB`. Aus vorhandenen gemergten Analysen verdichten (T9 Hauptbefunde, T10 Eigenkapital/Verbindlichkeiten, T13, T15 Langfristlinien, Vorjahre-Bestand, QA-Analyse), nichts neu rechnen, was es schon gibt. Je Punkt Kapiteldokument mit Kernaussage, 1 Grafik, Befund · Fragen · Chancen. Teil A ≤ 2 Druckseiten, Teil B ≤ 1 Seite je Punkt.
+
+### T20.C – Risiken und Szenarien (Teil C) – Start nach Merge PR #258 (T19)
+- **Pfade:** `gesamtanalyse/C_risiken_szenarien/`. Auftrag wie T20.AB für `paket = C`; Grundlage T7, T3, T4, T12, T19 (Szenarien, Ausgleichspfad, Best Case).
 
 ## Welle 3 (nach Abnahme Pilot, höchstens 3 gleichzeitig)
 T20.D07 Jugend · T20.D06 Soziales · T20.D04 Schulen und Sport · T20.D01-03 Verwaltung, Service, Ordnung · T20.D08-09 Gesundheit, Bauen, Umwelt · T20.E Querschnitt, Beteiligungen und Klinikum.

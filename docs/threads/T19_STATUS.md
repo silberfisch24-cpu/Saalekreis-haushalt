@@ -37,3 +37,14 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
 - Christian 13:21: Burg Querfurt 15 % bestätigt; eigene Amtsgebühren im Modell konstant.
 - Frage an Kämmerei: Tarifstellen und Ertrag der Verwaltungskostensatzung / Gebührenordnung des Landkreises; Ausschöpfung von Rahmengebühren.
 - Kein Atlas-Einbau (Bauen erst nach Christians Freigabe).
+
+## Teil 6 der Gesamtanalyse (Auftrag T20, 17.12.2026 20:13; Umbau nach T20-Vorgabe 20:23)
+- `gesamtanalyse/0_einleitung/6_grundannahmen/`: 6-00 Kapitelanfang, 6-01 Rahmen/Trend, 6-02 Einnahmen, 6-03 Ausgaben,
+  6-04 Rechenregeln. Je Annahme Wert, Herleitung, Beleg, Status, Empfindlichkeit 2032. Keine Maßnahmen (Teil 5/C).
+- Generator `gesamtanalyse/werkzeuge/erzeuge_6.py`: lädt das Szenariomodell, ändert je Variante genau eine Annahme (16 Varianten),
+  Bezug B1-a ohne Maßnahmen (2032 −118,1, EK −353,5, EK negativ ab 2029 in allen Varianten). Gegenproben gegen `t19_szenarien.csv`.
+- `daten/6-ZAHLEN.json` für T20.AB (Teile 1/2): B0, B1 a/b/c, EK-Pfad, Ausgleichspfad, Punkte (Zielpaket nur als Datensatz).
+- 17.12. 21:10 Christian bestätigt die vier offenen Annahmen (Leuna ab 2030 23,3, Fluktuation 4 %, Zins 3 %, echte Pflicht als Arbeitsliste).
+- Empfindlichkeit: Trend ±1 Pp ≈ ±12; übrige Bereiche nach Plan +22,4; Einnahmen c −15,1; Leuna ±5 → ±5,3; Zins 5 % −3,0;
+  Stellen/Fluktuation/echte Pflicht ohne Wirkung auf B1. Rückrechnung: Trend 2020–2023 lag für 2025 15,6 zu niedrig.
+- PR erst nach Merge #292 (Struktur 0_einleitung); bis dahin rot nur wegen „teil 6“ im Register/Formprüfung.

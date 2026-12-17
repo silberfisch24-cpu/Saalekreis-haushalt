@@ -1212,7 +1212,7 @@ Kostendeckung 2027 (Erträge/Aufwendungen): 3.8 %; Personalanteil an den Aufwend
 
 ### 13. Breitband und Digitalisierung
 
-- **Produkt** 53611  · Teilhaushalt 05 · Amt: 05-1 Stabsstelle Wirtschaftsförderung und Tourismus · Ort: kreisweit/offen
+- **Produkt** 53611 Breitband · Teilhaushalt 05 · Amt: 05-1 Stabsstelle Wirtschaftsförderung und Tourismus · Ort: kreisweit/offen
 - **Einstufung T5:** freiwillig / freiwillig – KVG LSA § 5 Abs. 1 Nr. 2 (freiwillig übernommene Aufgabe); keine gesetzliche Pflicht, Förderrichtlinien Breitband (Sicherheit hoch)
 - **Angabe Verwaltung (Fakt):** 100 % freiwillige Aufgabe im eigenen Wirkungskreis (524); Auftragsgrundlage: diverse EU,- Bundes- und Landesgesetze, NGA-Richtlinien des Bundes und des Landes, Fördermittelrichtlinien, BGB, allgemeine Gesetze und Verordnungen bezüglich der Aufgabenstellung
 - **Produktbeschreibung** (524): - Koordination des Breitbandausbaus im Saalekreis zwischen Netzbetreibern und Kommunen - Erstellung von Analysen und Statistiken zum Breitbandausbau - Bearbeitung und Beantwortung von Anfragen der Gemeinden, der Mitglieder des Kreistags und der Presse zum Breitbandausbau - Vorbereitung von Beschlussfassungen zu Grundsatzentscheidung bzgl. des Ausbaus der NGA-Netze im Landkreis - Berechnung, Planung und Abrechnung der Finanzierung der Maßnahmen - Erstellung und Bearbeitung der Fördermittelanträge sowie der Verwendungsnachweise für Bund und Land - Abstimmung mit den Fördermittelgebern - Mitwirku…

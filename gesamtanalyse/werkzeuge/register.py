@@ -139,6 +139,8 @@ def pruefe_namen(rel, k, fehler):
             fehler.append(f"{rel}: Kapitelanfang gehört direkt in den Ordner des Teils")
         elif als_text(k.get("id")) != kapitel_id(rel, teil):
             fehler.append(f"{rel}: id des Kapitelanfangs soll `{kapitel_id(rel, teil)}` sein")
+    elif re.fullmatch(r"(?:[0A-F]|D\d\d)-00", als_text(k.get("id"))):
+        fehler.append(f"{rel}: id {als_text(k.get('id'))} ist ein Kapitelanfang – Datei muss `{KAPITELANFANG}` heißen")
     elif teil == "D":
         th, prod = als_text(k.get("th")).zfill(2), als_text(k.get("produkt"))
         if len(rel.parts) != 3 or rel.parts[1] != f"TH{th}":

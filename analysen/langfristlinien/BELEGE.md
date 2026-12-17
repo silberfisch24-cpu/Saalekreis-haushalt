@@ -110,12 +110,12 @@
 | Nachtrag 2025: Klinikum 2,5 Mio. (§ 103 Abs. 2 Nr. 3), „größere Planabweichungen“, Überschuss 17,2 → 11,5 | HH2025_NT1 S. 7–8, Einzeländerungen S. 18–19 |
 | Nachtrag 2026: Auslöser, Defizit −35,5 → −38,1, Jugend −3,2, Personal +1,0 „analog den Vorjahren“ | HH2026_NT1 S. 7–8, 20–21 |
 | Ist danach: 2020 +10,4; 2025 +28,7 (vorläufig); 2026 rund 10 Mio. Verbesserung erwartet | JA 2020/2021 S. 55; HH2027_T1 S. 120, 92 |
-| Nachtrag 2025 je Teilhaushalt gegen Ist | L7b (`out/l7_nachtraege.csv`): HH2025_T1, HH2025_NT1 S. 18, HH2027_T1 |
+| Nachtrag 2025 je Teilhaushalt gegen Ist | L7b (`out/l7_nachtraege.csv`): HH2025_T1; Teilergebnispläne HH2025_NT1 S. 23–59 (Z. 18, Seite je TH in der CSV), Einzeländerungen S. 18; HH2027_T1 |
 | Krankenhilfe 1,7 → 2,7, Ist 1,4 | HH2025_NT1 S. 18; Ansatz HH2025_T1 S. 556; Ist HH2027_T1 S. 551 (Konto 31141.545400) |
 | Organisationsuntersuchung +0,8 Mio., nicht abgerufen, 2027 neu | HH2025_NT1 S. 18; HH2027_T1 S. 47 |
 | Klinikum 2,0 → 4,5 Mio.; „4,5 Mio. gewährt“; Ist-Konto 2,0 Mio. | HH2025_NT1 S. 18; HH2026_T1 S. 39; HH2027_T1 S. 301 (Konto 57311.531506), S. 96 |
 | Hilfen zur Erziehung +2,0 Mio.; Ist 0,5 über neuem Ansatz | HH2025_NT1 S. 18; Ansatz HH2025_T1 S. 659 (15,87 Mio.); Ist HH2027_T1 S. 647 (18,40 Mio., Konto 36331.533200) |
-| Jugend (TH 07) in allen Nachträgen | L7c: HH2020_NT1 S. 101; HH2025_NT1 S. 18; HH2026_NT1 S. 20 |
+| Jugend (TH 07) in allen Nachträgen | L7c: HH2020_NT1 S. 101; HH2025_NT1 S. 47; HH2026_NT1 S. 79 (je Teilergebnisplan TH 07, Z. 18) |
 | 2024: Transfer +13,8 über Ansatz, Aufwand +4,1, Erträge +11,7 | siehe Abschnitt 1; JA 2024 S. 55 |
 | § 103 Abs. 2 und 3, § 105 KVG LSA | docs/06_RECHTSGRUNDLAGEN.md A.6 |
 

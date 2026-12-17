@@ -46,6 +46,9 @@ def schreibe_csv(name, kopf, zeilen):
     with open(OUT / name, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, delimiter=";"); w.writerow(kopf); w.writerows(zeilen)
 
+# Teilergebnispläne im 1. Nachtrag 2025 (Zeile 18 = Zeile 22), am PDF abgelesen
+NT25_SEITE = {"01": 23, "02": 27, "03": 31, "04": 35, "05": 39, "06": 43, "07": 47, "08": 51, "09": 55, "10": 59}
+
 def l7_nachtraege(V):
     """Nachträge 2020, 2025, 2026: Änderung im Ergebnisplan je Teilhaushalt und Vergleich mit dem Ist."""
     db = {2020: ROOT / "db/haushalt_2020.sqlite", 2025: ROOT / "db/haushalt_2025.sqlite", 2026: ROOT / "db/haushalt_2026.sqlite"}
@@ -88,8 +91,9 @@ def l7_nachtraege(V):
         a, i = satz_ist(V, "budget", th, 18, 2025)
         d = nt.get(th, 0.0); n = a[0] + d
         md.append(f"| {th} | {TH[th]} | {f(a[0])} | {fs(d) if d else '–'} | {f(n)} | {f(i[0])} | {fs(i[0] - n)} | {fs(i[0] - a[0])} |")
-        rows.append(["TH 2025", th, round(a[0], 3), round(n, 3), round(i[0], 3), f"{a[1]} S. {a[2]}; HH2025_NT1 S. 18; Ist {i[1]} S. {i[2]}"])
-    md += ["", "Änderung Nachtrag = Summe der Einzeländerungen (HH2025_NT1 S. 18). Ist = Spalte „Ergebnis“ HH2027_T1, vorläufig.", ""]
+        rows.append(["TH 2025", th, round(a[0], 3), round(n, 3), round(i[0], 3), f"{a[1]} S. {a[2]}; HH2025_NT1 S. {NT25_SEITE[th]} Z. 18; Ist {i[1]} S. {i[2]}"])
+    md += ["", "Änderung Nachtrag = Summe der Einzeländerungen (HH2025_NT1 S. 18). Nach Nachtrag = Teilergebnisplan des Nachtrags, Zeile 18 "
+           "(= Zeile 22), Seite je TH in l7_nachtraege.csv. Ist = Spalte „Ergebnis“ HH2027_T1, vorläufig.", ""]
 
     # L7c Jugend (TH 07) in jedem Nachtrag
     md += ["### L7c Jugend (TH 07) in den Nachträgen", "", "| Jahr | Ansatz | Änderung Nachtrag | nach Nachtrag | Ist | Ist − Nachtrag | Beleg Nachtrag |", "|---|---:|---:|---:|---:|---:|---|"]
@@ -99,12 +103,12 @@ def l7_nachtraege(V):
     i20 = V[("budget", "07", 18, 2022, 2020, "Ergebnis")][0]
     md.append(f"| 2020 | {f(alt/1e6)} | {fs((neu-alt)/1e6)} | {f(neu/1e6)} | {f(i20)} | {fs(i20 - neu/1e6)} | HH2020_NT1 S. {s} |")
     a, i = satz_ist(V, "budget", "07", 18, 2025)
-    md.append(f"| 2025 | {f(a[0])} | {fs(nt['07'])} | {f(a[0] + nt['07'])} | {f(i[0])} | {fs(i[0] - a[0] - nt['07'])} | HH2025_NT1 S. 18 |")
+    md.append(f"| 2025 | {f(a[0])} | {fs(nt['07'])} | {f(a[0] + nt['07'])} | {f(i[0])} | {fs(i[0] - a[0] - nt['07'])} | HH2025_NT1 S. 47 Z. 18 |")
     c = sqlite3.connect(db[2026])
     d26 = c.execute("select sum(case when teil='Erträge' then differenz else -differenz end) from planaenderung "
                     "where dokument_id='HH2026_NT1' and abschnitt='Ergebnisplan' and zeilentyp='Detail' and budget_kz='07'").fetchone()[0] / 1e6
     a = V[("budget", "07", 18, 2026, 2026, "Ansatz")]
-    md.append(f"| 2026 | {f(a[0])} | {fs(d26)} | {f(a[0] + d26)} | – | – | HH2026_NT1 S. 20 |")
+    md.append(f"| 2026 | {f(a[0])} | {fs(d26)} | {f(a[0] + d26)} | – | – | HH2026_NT1 S. 79 Z. 18 |")
     md += ["", "Ist 2020 aus HH2022_HP, Ist 2025 aus HH2027_T1 (vorläufig). Ist 2026 offen.", ""]
     schreibe_csv("l7_nachtraege.csv", ["ebene", "jahr_oder_th", "satzung", "nach_nachtrag", "ist", "beleg"], rows)
     return md

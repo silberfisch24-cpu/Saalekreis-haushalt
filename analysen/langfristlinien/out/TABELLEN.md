@@ -130,15 +130,15 @@ Nachträge gab es 2020, 2022, 2025 und 2026. Der Nachtrag 2022 änderte nur Verp
 | 09 | Bauen/Umwelt | −28,5 | −0,2 | −28,7 | −24,4 | +4,4 | +4,1 |
 | 10 | Zentrale Finanzleistungen | 230,9 | +1,6 | 232,6 | 233,4 | +0,8 | +2,4 |
 
-Änderung Nachtrag = Summe der Einzeländerungen (HH2025_NT1 S. 18). Ist = Spalte „Ergebnis“ HH2027_T1, vorläufig.
+Änderung Nachtrag = Summe der Einzeländerungen (HH2025_NT1 S. 18). Nach Nachtrag = Teilergebnisplan des Nachtrags, Zeile 18 (= Zeile 22), Seite je TH in l7_nachtraege.csv. Ist = Spalte „Ergebnis“ HH2027_T1, vorläufig.
 
 ### L7c Jugend (TH 07) in den Nachträgen
 
 | Jahr | Ansatz | Änderung Nachtrag | nach Nachtrag | Ist | Ist − Nachtrag | Beleg Nachtrag |
 |---|---:|---:|---:|---:|---:|---|
 | 2020 | −42,1 | −2,7 | −44,8 | −43,2 | +1,6 | HH2020_NT1 S. 101 |
-| 2025 | −59,9 | −1,5 | −61,4 | −62,2 | −0,7 | HH2025_NT1 S. 18 |
-| 2026 | −66,7 | −3,2 | −69,9 | – | – | HH2026_NT1 S. 20 |
+| 2025 | −59,9 | −1,5 | −61,4 | −62,2 | −0,7 | HH2025_NT1 S. 47 Z. 18 |
+| 2026 | −66,7 | −3,2 | −69,9 | – | – | HH2026_NT1 S. 79 Z. 18 |
 
 Ist 2020 aus HH2022_HP, Ist 2025 aus HH2027_T1 (vorläufig). Ist 2026 offen.
 

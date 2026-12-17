@@ -918,8 +918,10 @@ def bericht_v2(d, sha, sv, v1, vj):
              "These von Christian (Bewertung, keine Feststellung) · **[KI]** = Einschätzung der KI.\n")
     L.append("## Kernaussage\n")
     L.append(f"Der Landkreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; im "
-             f"Investitionsprogramm 2026–2030 sind davon {mio(sv_sum)} Mio. EUR für {sum(1 for m in sv if bund(m))} Maßnahmen eingeplant, "
-             f"{mio(rest)} Mio. EUR sind noch frei [R] (S. 94, Anlage 3 S. 106–112). Der Abgleich mit den Haushalten "
+             f"Investitionsprogramm 2026–2030 sind davon {mio(sv_sum)} Mio. EUR eingeplant, {mio(rest)} Mio. EUR sind noch frei [R] "
+             f"(S. 94, Anlage 3 S. 106–112). Insgesamt erhalten {len(sv)} Maßnahmen Mittel aus dem Sondervermögen: "
+             f"{sum(1 for m in sv if bund(m))} aus dem Bundesanteil des Kreises, eine (Hallenbeleuchtung Landsberg, "
+             f"{teur(sum(sum(m['sv'].values()) for m in sv if not bund(m)))} TEUR) aus dem Landesarm (S. 109). Der Abgleich mit den Haushalten "
              f"2024 bis 2026 bestätigt den ersten Teil von Christians These weitgehend: {len(k['frueher'])} der "
              f"{len(sv)} Maßnahmen standen schon in früheren Plänen. {len(k['inv26'])} davon waren im Haushalt 2026 "
              f"für 2025 bis 2029 als Investitionen ohne Bundesmittel mit zusammen {fz(k['inv26_sum'])} TEUR veranschlagt, also aus "

@@ -13,7 +13,8 @@
 | T20.0 Maßstab | #262 | grün | gemergt |
 | T20.I Punkteliste | #264 | grün | gemergt |
 | T20.Q Qualität | #263 | grün | Prüfskript inkl. Regel 11, Protokolle, Überwachung |
-| T20.AB, T20.C, T20.D05 | – | – | Welle 2, noch nicht gestartet (T20.C wartet auf #258) |
+| T20.D05 Pilot Kultur, T20.AB | – | grün | in Arbeit, noch kein PR |
+| T20.C | – | – | wartet auf #258 |
 
 ## Offene Fragen an T20
 Keine.

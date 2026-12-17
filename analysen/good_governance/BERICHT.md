@@ -134,8 +134,10 @@ Regel 9 (Abschlüsse) ist weitgehend erfüllt: Die Jahresabschlüsse bis 2024 li
 
 **Was die Praxis nahelegt [KI].**
 - Konzept **schon zum HH 2028** mit Pfad bis zum Ausgleich, Maßnahmen je Jahr in €, Halbjahresbericht an den Kreistag.
-- „Schuldenfreiheit“ als ausdrückliches Ziel festschreiben: Kassenkredite nur für Liquiditätsspitzen, keine Netto-Neuverschuldung
-  (MI-Hinweise, LRH LSA).
+- **Keine neuen Schulden** als ausdrückliches Ziel festschreiben, in zwei Teilen: (a) keine Kassenkredite für laufende Ausgaben, nur für
+  kurzfristige Liquiditätsspitzen (LRH LSA); (b) keine Netto-Neuverschuldung bei Investitionskrediten, also neue Investitionskredite höchstens
+  in Höhe der Tilgung (MI-Hinweise). Investitionskredite sind damit nicht ausgenommen, aber auch nicht verboten. Der Kreis hat schon
+  Investitionskredite (Tilgung 2027 laut R 3,3 Mio. €); „noch keine Verschuldung“ heißt beim Saalekreis: keine Kassenkredite.
 - Planung um den Prognosefehler bereinigen: Das strukturelle Defizit vom Polster aus Minderausgaben trennen (T15 Abschnitt 1).
 - Aufgabenkritik mit Liste: jede freiwillige Leistung mit Betrag, Begründung und Wirkung (Anschluss an T5).
 

@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Jugendhilfe: Der Plan wächst langsamer als das Ist, 2032 fehlen 7,5 Mio. EUR</title>
 <desc id="d">Zuschussbedarf Teilhaushalt 07 Jugend ohne Personal in Mio. EUR: Ist 2020–2025, Plan bis 2030 (2031/2032 fortgeschrieben), korrigiert mit dem Ist-Wachstum 2020–2025.</desc>
 <rect width="760" height="420" fill="#ffffff"/>
-<text x="20.0" y="28.0" font-size="17" fill="#17211f" text-anchor="start" font-weight="600">Jugendhilfe: Der Plan wächst langsamer als das Ist, 2032 fehlen 7,5 Mio. EUR</text>
 <line x1="70.0" y1="330.0" x2="660.0" y2="330.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">30</text>
 <line x1="70.0" y1="292.9" x2="660.0" y2="292.9" stroke="#d5dedb" stroke-width="1"/>
@@ -33,23 +32,23 @@
 <text x="561.7" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
 <text x="610.8" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">2031</text>
 <text x="660.0" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">2032</text>
-<polyline points="70.0,306.2 119.2,295.5 168.3,296.6 217.5,284.3 266.7,272.1 315.8,248.3" fill="none" stroke="#2a6fb0" stroke-width="2.5"/>
-<circle cx="70.0" cy="306.2" r="3" fill="#2a6fb0"/>
-<circle cx="119.2" cy="295.5" r="3" fill="#2a6fb0"/>
-<circle cx="168.3" cy="296.6" r="3" fill="#2a6fb0"/>
-<circle cx="217.5" cy="284.3" r="3" fill="#2a6fb0"/>
-<circle cx="266.7" cy="272.1" r="3" fill="#2a6fb0"/>
-<circle cx="315.8" cy="248.3" r="3" fill="#2a6fb0"/>
-<polyline points="315.8,248.3 365.0,222.3 414.2,208.2 463.3,197.4 512.5,183.7 561.7,168.4 610.8,152.8 660.0,136.1" fill="none" stroke="#8d9b97" stroke-width="2.5" stroke-dasharray="6 4"/>
-<circle cx="315.8" cy="248.3" r="3" fill="#8d9b97"/>
-<circle cx="365.0" cy="222.3" r="3" fill="#8d9b97"/>
-<circle cx="414.2" cy="208.2" r="3" fill="#8d9b97"/>
-<circle cx="463.3" cy="197.4" r="3" fill="#8d9b97"/>
-<circle cx="512.5" cy="183.7" r="3" fill="#8d9b97"/>
-<circle cx="561.7" cy="168.4" r="3" fill="#8d9b97"/>
-<circle cx="610.8" cy="152.8" r="3" fill="#8d9b97"/>
-<circle cx="660.0" cy="136.1" r="3" fill="#8d9b97"/>
-<text x="668.0" y="140.1" font-size="11.5" fill="#8d9b97" text-anchor="start" font-weight="600">Plan 82,2</text>
+<polyline points="70.0,306.2 119.2,295.5 168.3,296.6 217.5,284.3 266.7,272.1 315.8,248.3" fill="none" stroke="#0072b2" stroke-width="2.5"/>
+<circle cx="70.0" cy="306.2" r="3" fill="#0072b2"/>
+<circle cx="119.2" cy="295.5" r="3" fill="#0072b2"/>
+<circle cx="168.3" cy="296.6" r="3" fill="#0072b2"/>
+<circle cx="217.5" cy="284.3" r="3" fill="#0072b2"/>
+<circle cx="266.7" cy="272.1" r="3" fill="#0072b2"/>
+<circle cx="315.8" cy="248.3" r="3" fill="#0072b2"/>
+<polyline points="315.8,248.3 365.0,222.3 414.2,208.2 463.3,197.4 512.5,183.7 561.7,168.4 610.8,152.8 660.0,136.1" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="315.8" cy="248.3" r="3" fill="#6e7b77"/>
+<circle cx="365.0" cy="222.3" r="3" fill="#6e7b77"/>
+<circle cx="414.2" cy="208.2" r="3" fill="#6e7b77"/>
+<circle cx="463.3" cy="197.4" r="3" fill="#6e7b77"/>
+<circle cx="512.5" cy="183.7" r="3" fill="#6e7b77"/>
+<circle cx="561.7" cy="168.4" r="3" fill="#6e7b77"/>
+<circle cx="610.8" cy="152.8" r="3" fill="#6e7b77"/>
+<circle cx="660.0" cy="136.1" r="3" fill="#6e7b77"/>
+<text x="668.0" y="140.1" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">Plan 82,2</text>
 <polyline points="414.2,208.2 463.3,191.1 512.5,172.5 561.7,152.5 610.8,131.3 660.0,108.3" fill="none" stroke="#c84f00" stroke-width="2.5" stroke-dasharray="6 4"/>
 <circle cx="414.2" cy="208.2" r="3" fill="#c84f00"/>
 <circle cx="463.3" cy="191.1" r="3" fill="#c84f00"/>
@@ -58,9 +57,9 @@
 <circle cx="610.8" cy="131.3" r="3" fill="#c84f00"/>
 <circle cx="660.0" cy="108.3" r="3" fill="#c84f00"/>
 <text x="668.0" y="112.3" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">korrigiert 89,7</text>
-<line x1="20.0" y1="368.0" x2="42.0" y2="368.0" stroke="#2a6fb0" stroke-width="3"/>
+<line x1="20.0" y1="368.0" x2="42.0" y2="368.0" stroke="#0072b2" stroke-width="3"/>
 <text x="48.0" y="372.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist (Ergebnis)</text>
-<line x1="152.2" y1="368.0" x2="174.2" y2="368.0" stroke="#8d9b97" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="152.2" y1="368.0" x2="174.2" y2="368.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
 <text x="180.2" y="372.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027, ab 2031 fortgeschrieben</text>
 <line x1="429.3" y1="368.0" x2="451.3" y2="368.0" stroke="#c84f00" stroke-width="3" stroke-dasharray="6 4"/>
 <text x="457.3" y="372.0" font-size="11.5" fill="#17211f" text-anchor="start">korrigiert: Ist-Wachstum 7,4 % je Jahr</text>

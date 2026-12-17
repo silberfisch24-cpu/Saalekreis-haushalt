@@ -5,10 +5,10 @@ Alle Generatoren zeichnen damit gleich: gleiche Farben (Atlas, helles Schema), g
 
 Regeln (DOKUPRAXIS §2):
   - Farben mit fester Bedeutung: GUT/SCHLECHT nur für Richtung (günstig/ungünstig), IST/PLAN grau für Bezug,
-    RECHTSBINDUNG nur als Kennfarbe der Stufe. Ampelfarben gehören nicht in Grafiken.
+    RECHTSBINDUNG nur als Kennfarbe der Stufe, AMPEL nur in Ampelübersichten (Bewertung).
   - Ist durchgezogen bzw. gefüllt, Plan gestrichelt bzw. hell mit gestricheltem Rand.
   - Lücken: Wert None → kein Balken, Linie wird unterbrochen. Nie als Null zeichnen, nie interpolieren.
-  - Titel = Aussage; Quelle unter jeder Grafik (`Svg.quelle`).
+  - Titel = Aussage als Bildunterschrift im Dokument, nicht im SVG (T20); Quelle unter jeder Grafik (`Svg.quelle`).
 
 Benutzung:
   import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import grafik as g
@@ -31,6 +31,7 @@ SCHLECHT_HELL = "#f6dcc9" # Füllung Plan, ungünstig
 GUT_ZUSATZ = "#9cc9e6"    # zusätzlicher Anteil (z. B. Best Case über realistisch)
 IST_HELL = "#e7ecea"
 WEISS = "#ffffff"
+AMPEL = {"rot": "#c0392b", "gelb": "#d9a400", "grün": "#2e8b57"}   # nur für Ampelübersichten (Bewertung)
 RECHTSBINDUNG = {"echte Pflicht": "#6e7b77", "Pflicht mit Spielraum": "#0c6466", "freiwillig": "#6b4c9a"}
 SCHRIFT = "IBM Plex Sans, Arial, sans-serif"
 STRICH_PLAN = "6 4"
@@ -56,9 +57,10 @@ def leer(v):
 # ------------------------------------------------------------------ Zeichenfläche
 class Svg:
     """SVG mit Titel (Aussage), Beschreibung (Barrierefreiheit) und Quellzeile.
-    titel_sichtbar=False, wenn der Titel im Steckbrief als Bildunterschrift steht (Layout Pilot)."""
+    Standard (T20, 17.12.2026): Titel = Aussage steht als Bildunterschrift im Dokument, nicht im SVG;
+    im SVG nur als <title> für Barrierefreiheit. titel_sichtbar=True nur für Einzelbilder außerhalb der Dokumente."""
 
-    def __init__(self, titel, beschreibung="", b=760, h=420, titel_sichtbar=True):
+    def __init__(self, titel, beschreibung="", b=760, h=420, titel_sichtbar=False):
         self.b, self.h, self.teile, self.titel = b, h, [], titel
         self.add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {b} {h}" width="{b}" height="{h}" '
                  f'font-family="{SCHRIFT}" font-size="12" role="img" aria-labelledby="t d">')

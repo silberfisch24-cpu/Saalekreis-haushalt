@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Kreisumlage 2028: bis zu 13 Mio. EUR weniger als geplant</title>
 <desc id="d">Kreisumlage 2027 und 2028 in Mio. EUR: Plan des Kreises und zwei Varianten für Leuna.</desc>
 <rect width="760" height="400" fill="#ffffff"/>
-<text x="20.0" y="28.0" font-size="17" fill="#17211f" text-anchor="start" font-weight="600">Kreisumlage 2028: bis zu 13 Mio. EUR weniger als geplant</text>
 <line x1="70.0" y1="300.0" x2="740.0" y2="300.0" stroke="#5b6b67" stroke-width="1"/>
 <text x="62.0" y="304.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
 <line x1="70.0" y1="267.1" x2="740.0" y2="267.1" stroke="#d5dedb" stroke-width="1"/>
@@ -20,10 +19,10 @@
 <line x1="70.0" y1="70.0" x2="740.0" y2="70.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="74.0" font-size="11" fill="#5b6b67" text-anchor="end">140</text>
 <text x="62.0" y="58.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
-<rect x="103.5" y="96.8" width="100.5" height="203.2" rx="2" fill="#8d9b97"/>
+<rect x="103.5" y="96.8" width="100.5" height="203.2" rx="2" fill="#6e7b77"/>
 <text x="153.8" y="90.8" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">123,7</text>
 <text x="153.8" y="318.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027 Planung</text>
-<rect x="271.0" y="109.4" width="100.5" height="190.6" rx="2" fill="#e7ecea" stroke="#8d9b97" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="271.0" y="109.4" width="100.5" height="190.6" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text x="321.2" y="103.4" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">116,0</text>
 <text x="321.2" y="318.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028 Plan des Kreises</text>
 <rect x="438.5" y="119.1" width="100.5" height="180.9" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5" stroke-dasharray="4 3"/>

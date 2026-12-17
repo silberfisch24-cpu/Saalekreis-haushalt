@@ -58,7 +58,7 @@ def main():
 
     # Nur Atlasfarben im Ergebnis
     erlaubt = {g.TEXT, g.GEDAEMPFT, g.RASTER, g.IST, g.GUT, g.SCHLECHT, g.GUT_HELL, g.SCHLECHT_HELL, g.GUT_ZUSATZ,
-               g.IST_HELL, g.WEISS, *g.RECHTSBINDUNG.values()}
+               g.IST_HELL, g.WEISS, *g.RECHTSBINDUNG.values(), *g.AMPEL.values()}
     with tempfile.TemporaryDirectory() as t:
         s = g.Svg("Legende", "Test")
         g.legende(s, 20, 60, [("Ist", g.TEXT, "linie"), ("Plan", g.IST, "linie_plan"), ("Hebel", g.GUT, "flaeche_plan")])

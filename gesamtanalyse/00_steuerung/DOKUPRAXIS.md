@@ -91,3 +91,20 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 
 **Sichtbarer Text:** keine Dateipfade; Verweise auf Teil 0 als Kürzel (z. B. GG3), Quellen in der Fußzeile.
 **Zahlen im Text** werden aus `daten/<id>.json` übertragen; P prüft Text gegen Datendatei.
+
+## 7 Best Case nach Kostenart, Quellen im Text (Christian, 17.12.2026 20:42)
+
+**Best Case wird je Kostenart gerechnet, nicht pauschal je Produkt:**
+- *Sach- und Transferaufwand* (inkl. Zuschüsse an Dritte), v. a. bei freiwilligen Leistungen: kurzfristig kürzbar. Best Case = Kürzung des verbleibenden Sach-/Transferaufwands um den Szenariosatz (freiwillig 25 %, T19), ab 2028.
+- *Personalaufwand:* Stellenabbau nur gering und langsam. Befristete Stellen entfallen frühestens mit Ablauf der Befristung; unbefristete nur über Abgänge (Fluktuationssatz laut Annahmenliste, offen 4 % je Jahr), höchstens bis Stand 2022 und bis 2032.
+- *Abschreibungen, interne Leistungsverrechnung:* kein kurzfristiger Hebel.
+- Wo ein Steckbrief einen begründeten Wert hat (Vergleich, konkrete Maßnahme), geht dieser vor; die Regel ist dann Obergrenze bzw. Ersatz.
+- Grafik: Hellblau getrennt nach „Sachkosten“ und „Personal (langsam)“, wo beides vorkommt.
+
+**Quellen:** Belege stehen in der Fußzeile bzw. in den Details. Im sichtbaren Text nur, wo es zwingend ist (z. B. Widerspruch zwischen zwei Dokumenten, wörtliches Zitat).
+
+**Normierung (Kennzahlen je Einheit):**
+- Bezugsjahr ist das letzte belastbare Ist (derzeit 2024; Ist 2025 vorläufig). Pläne werden daran gemessen, nicht umgekehrt.
+- Eine Kennzahl wird nur genutzt, wenn Menge und Betrag konsistent und belastbar sind (gleiche Zählweise über die Jahre, keine Widersprüche zwischen Dokumenten). Sonst keine Normierung, sondern Frage an die Verwaltung (Beispiel Burg Querfurt: Besucherzählung verdoppelt, ungeklärt).
+- Sondereffekte durch Verschieben von Ausgaben in andere Haushaltsstellen (z. B. Gebäudeunterhalt ab 2027 ins Immobilienmanagement, ÖPNV TH 04 → 06 ab 2022) werden bereinigt, bevor normiert oder verglichen wird; die Bereinigung steht in den Details.
+- Ein Bruch, der sich nicht bereinigen lässt, beendet die Reihe (Lücke), er wird nicht überbrückt.

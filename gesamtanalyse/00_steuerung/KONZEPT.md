@@ -4,7 +4,7 @@ Stand 17.12.2026, T20. **Freigegeben von Christian am 17.12.2026, 14:53 Uhr.** E
 
 ## 1 Ziel
 
-Eine belegte, Punkt für Punkt geprüfte Grundlage für das Gespräch mit Landrat und Dezernentinnen über die Haushaltskonsolidierung (Konsolidierungskonzept zum HH 2028, Zielhorizont 2028–2032). Je Punkt: **Befund, Fragen, Chancen** (Best Case). Kein Termin, Qualität vor Tempo. **Leitsatz: KISS. Mehr ist nicht besser. Eine gute Grafik schlägt eine Tabelle.**
+Eine belegte, Punkt für Punkt geprüfte Grundlage für das Gespräch mit der Kreisverwaltung über die Haushaltskonsolidierung (Konsolidierungskonzept zum HH 2028, Zielhorizont 2028–2032). Je Punkt: **Befund, Fragen, Chancen** (Best Case). Kein Termin, Qualität vor Tempo. **Leitsatz: KISS. Mehr ist nicht besser. Eine gute Grafik schlägt eine Tabelle.**
 
 ## 2 Festgelegte Grundsätze (Christian, 17.12.)
 
@@ -40,7 +40,7 @@ Umfang Teil D: 44 volle + 66 Kurzsteckbriefe (Plan 2027, Zeile 25 [R], vor Verwe
 | **T20.Q – Qualität und Überwachung** | prüft jede Lieferung gegen Vorlage und Dokupraxis (Aufbau, Länge, Begriffe, Einstufung, Belege, Grafik statt Tabelle, Layout), führt die Statusampel, Bericht an T20 nur bei Aktivität | dauerhaft |
 | **P – Prüfung (bestehend)** | Zahlen gegen DB/Original, Merge | dauerhaft |
 | **T20.0 – Maßstab** | Teil 0 aus T16–T18 verdichten (jetzt), Volltexte vertiefen (wenn PC online) | einmalig + Vertiefung |
-| T20.I – Punkteliste | Inventar aller Threads liegt vor (`01_inventar/` G0–G6, T19); daraus endgültige Punkteliste `register/punkte.csv` mit Zuordnung zu Teil und Paket | einmalig |
+| T20.I – Punkteliste | Inventar aller Threads liegt vor (G0–G6 von T19, nur im Projektordner `/mnt/project-files/gesamtanalyse/`); daraus endgültige Punkteliste `register/punkte.csv` mit Zuordnung zu Teil und Paket | einmalig |
 | T20.AB / T20.C | Teile A/B; Teil C nach Merge von PR #258 (T19) | einmalig |
 | T20.D05 – Pilot Kultur | erster Steckbriefsatz TH 05 **inkl. Layout-Muster**, Abnahme durch Christian | einmalig |
 | T20.D07 / D06 / D04 / D01-03 / D08-09 | erst nach Pilot-Abnahme, höchstens 3 gleichzeitig | einmalig |
@@ -55,7 +55,7 @@ gesamtanalyse/                 Hauptordner (Struktur: T20.V)
   README.md                    Einstieg, Stand (≤ 3 KB)
   00_steuerung/                KONZEPT, DOKUPRAXIS, VORLAGE_Steckbrief(_kurz), ENTSCHEIDUNGEN, STATUS
   0_massstab/  A_datenlage/  B_gesamtlage/  C_risiken_szenarien/
-  D_einzelanalysen/TH01 … TH09/  je Produkt <Produktnr>_<kurzname>.md + daten/<Produktnr>.json
+  D_einzelanalysen/TH01 … TH09/  je Produkt <Produktnr>_<kurzname>.md + daten/<id>.json
   E_querschnitt/               Themen, massnahmen.csv, fragen_verwaltung.csv
   F_gesamtdokument/            Zusammenführung, Kurzfassung
   register/                    punkte.csv (automatisch aus den Steckbrief-Köpfen erzeugt)

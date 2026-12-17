@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="system-ui,Segoe UI,Arial" font-size="12">
+<rect width="800" height="380" fill="#ffffff"/>
+<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Jahresergebnis 2026–2032: Plan, korrigiert, Ausgleichspfad, Paket 2, Best Case (Mio. EUR)</text>
+<text x="16" y="40" fill="#666666">Korrigiert = Ist-Wachstum 2020–2025, Kreisumlage mit Leuna-Zahlen; 2031/32 fortgeschrieben. T19 S3, S4b, S6</text>
+<line x1="56" x2="585" y1="340.0" y2="340.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="344.0" text-anchor="end" fill="#666666">-140</text>
+<line x1="56" x2="585" y1="302.4" y2="302.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="306.4" text-anchor="end" fill="#666666">-120</text>
+<line x1="56" x2="585" y1="264.8" y2="264.8" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="268.8" text-anchor="end" fill="#666666">-100</text>
+<line x1="56" x2="585" y1="227.2" y2="227.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="231.2" text-anchor="end" fill="#666666">-80</text>
+<line x1="56" x2="585" y1="189.6" y2="189.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="193.6" text-anchor="end" fill="#666666">-60</text>
+<line x1="56" x2="585" y1="152.0" y2="152.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="156.0" text-anchor="end" fill="#666666">-40</text>
+<line x1="56" x2="585" y1="114.4" y2="114.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="118.4" text-anchor="end" fill="#666666">-20</text>
+<line x1="56" x2="585" y1="76.8" y2="76.8" stroke="#9c9c9c" stroke-width="1"/>
+<text x="48" y="80.8" text-anchor="end" fill="#666666">0</text>
+<text x="56.0" y="358" text-anchor="middle" fill="#666666">2026</text>
+<text x="144.2" y="358" text-anchor="middle" fill="#666666">2027</text>
+<text x="232.3" y="358" text-anchor="middle" fill="#666666">2028</text>
+<text x="320.5" y="358" text-anchor="middle" fill="#666666">2029</text>
+<text x="408.7" y="358" text-anchor="middle" fill="#666666">2030</text>
+<text x="496.8" y="358" text-anchor="middle" fill="#666666">2031</text>
+<text x="585.0" y="358" text-anchor="middle" fill="#666666">2032</text>
+<polyline points="56.0,148.5 144.2,142.6 232.3,153.0 320.5,160.8 408.7,167.0 496.8,173.1 585.0,179.5" fill="none" stroke="#9c9c9c" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="593.0" y="183.5" fill="#9c9c9c">Plan (B0): −54,6</text>
+<polyline points="56.0,148.5 144.2,142.6 232.3,194.2 320.5,221.7 408.7,236.2 496.8,266.3 585.0,298.8" fill="none" stroke="#d63c3c" stroke-width="2.5"/>
+<text x="593.0" y="302.8" fill="#d63c3c">korrigiert, a: −118,1</text>
+<polyline points="56.0,148.5 144.2,142.6 232.3,203.3 320.5,231.5 408.7,262.0 496.8,293.4 585.0,327.2" fill="none" stroke="#8b1a1a" stroke-width="2.5"/>
+<text x="593.0" y="331.2" fill="#8b1a1a">korrigiert, c: −133,2</text>
+<polyline points="56.0,148.5 144.2,142.6 232.3,161.6 320.5,181.4 408.7,187.5 496.8,208.8 585.0,231.8" fill="none" stroke="#257de0" stroke-width="2.5"/>
+<text x="593.0" y="235.8" fill="#257de0">a + Paket 2: −82,4</text>
+<polyline points="56.0,148.5 144.2,142.6 232.3,136.1 320.5,133.6 408.7,115.7 496.8,111.4 585.0,106.7" fill="none" stroke="#7b4fd6" stroke-width="2.5"/>
+<text x="593.0" y="110.7" fill="#7b4fd6">Best Case B, Deckel 2 %: −15,9</text>
+<polyline points="56.0,148.5 144.2,142.6 232.3,129.5 320.5,116.3 408.7,103.1 496.8,90.0 585.0,76.8" fill="none" stroke="#00b894" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="593.0" y="80.8" fill="#00b894">Ausgleichspfad: 0,0</text>
+</svg>

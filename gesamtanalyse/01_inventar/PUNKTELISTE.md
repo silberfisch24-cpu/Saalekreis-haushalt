@@ -1,6 +1,6 @@
 # Punkteliste der Gesamtanalyse (T20.I)
 
-> Stand 17.12.2026. Erzeugt mit `werkzeuge/erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. Verbindlich ist `register/punkte.csv`; diese Datei ist die Lesefassung. Zuordnung jedes Befunds: `ABGLEICH.md`.
+> Stand 17.12.2026. Erzeugt mit `werkzeuge/erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. Den Stand je Punkt führt `register/punkte.csv` (maschinell, nach jedem Merge). Zuordnung jedes Befunds: `ABGLEICH.md`.
 
 ## Kernaussage
 

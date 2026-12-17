@@ -134,6 +134,14 @@ def main():
         check(not any("26311_musikschule" in f for f in fehler), f"korrekter Steckbrief ohne Fehler: {fehler}")
         md = register.stand_md(zeilen, kap, fragen, fehler, hinweise)
         check("9 Punkte im Register" in md, "STAND.md Zählung")
+        # Planliste aus 01_inventar/punkteliste.csv hat Vorrang vor register/punkte.csv (register/* = reine Ausgabe)
+        schreibe(ga / "01_inventar" / "punkteliste.csv",
+                 "id,teil,th,produkt,titel,stufe,paket,fundstellen,umfang\n"
+                 "D05-26311,D,05,26311,Musikschule,voll,D05,G1,x\n"
+                 "D05-99999,D,05,99999,Neu geplant,kurz,D05,G9,y\n")
+        ids2 = {z["id"]: z for z in register.baue(ga)[0]}
+        check("D05-99999" in ids2 and "D05-25211" not in ids2, f"Planliste aus 01_inventar: {sorted(ids2)}")
+        check(ids2["D05-99999"]["fundstellen"] == "G9" and ids2["D05-99999"]["status"] == "geplant", "Planspalten aus punkteliste")
     print("register.py Selbsttest:", "ok" if ok else "FEHLGESCHLAGEN")
     return 0 if ok else 1
 

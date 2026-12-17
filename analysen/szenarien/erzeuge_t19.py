@@ -1,0 +1,708 @@
+#!/usr/bin/env python3
+"""T19 – Haushaltsszenarien 2027–2031 (Ergebnishaushalt).
+
+Aufruf aus dem Repo-Root:  python3 -I analysen/szenarien/erzeuge_t19.py
+
+Rechnet
+  B0  = Plan HH 2027 (Vorlage BV 062/2026) mit Finanzplanung bis 2030, 2031 fortgeschrieben [A]
+  B1  = korrigierte Planung: ab 2028 Wachstum wie im Ist 2020–2025, Kreisumlage mit bekannten Leuna-Effekten
+        und drei Einnahmeszenarien a/b/c (Christian, 17.12.2026)
+  H1–H9 = Hebel (Wirkung gegenüber B1), Pakete, notwendige Dämpfung bis zum Ausgleich.
+
+Kennzeichnung in den Ausgaben: F = Fakt (Plan/Ist mit Beleg), A = Annahme, R = Rechnung, E = Einstufung.
+Alle Beträge Mio. EUR. Ergebnisse: analysen/szenarien/out/
+"""
+import csv
+import os
+import sqlite3
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUT = os.path.join(ROOT, 'analysen', 'szenarien', 'out')
+DB = os.path.join(ROOT, 'db')
+os.makedirs(OUT, exist_ok=True)
+
+JAHRE = list(range(2025, 2032))          # Ist 2025, Plan 2026/2027, FP 2028–2030, Ausblick 2031
+START = 2028                              # erstes "planbares" Jahr (Christian: 2027 ist nur Reaktion)
+TH_FACH = ['01', '02', '03', '04', '05', '06', '07', '08', '09']
+TH_REST = ['01', '02', '03', '04', '05', '08', '09']
+
+# ---------------------------------------------------------------------------
+# Annahmen [A] – an einer Stelle, damit P und Christian sie prüfen können
+# ---------------------------------------------------------------------------
+A = {
+    'zins_kassenkredit': 0.03,     # Zins auf den Mehrfehlbetrag gegenüber Plan (Kassenkredit), je Jahr
+    'fluktuation': 0.04,           # Abgänge je Jahr in % der besetzten Stellen (Nachbesetzungsstopp H8-P3)
+    'wachstum_uebrige19': None,    # wird aus T15 L8a gerechnet (2019–2026), s. unten
+    'leuna_ku_2028': 12.6,         # Kämmerei 07.12.2026: −18 Mio. ggü. 2027 (T15 Abschnitt 6a)
+    'leuna_ku_2028_leunaplan': 5.15,  # Leunas eigener Plan (T15 BELEGE Z. 85, T7 B82–B84) – Empfindlichkeit
+    'leuna_ku_2029': 12.34,        # Leunas Plan (Steuerjahr 2027), T15 BELEGE Z. 85
+    'leuna_ku_ab2030_a': None,     # Mittel 2019–2027 ohne Ausreißer 2025, wird gerechnet
+    'leuna_gewst_minus_b': 20.0,   # Szenario b: dauerhaft 20 Mio. weniger Gewerbesteuer in Leuna
+    'ku_je_gewst': 0.405,          # T7: +10 Mio. GewSt (350 v. H.) → +4,05 Mio. Kreisumlage (brutto)
+    'fag_ausgleich': (0.6, 0.8),   # T7: davon über Schlüsselzuweisungen zurück (Spanne, netto ≈ 0–0,7 je 4,05)
+    'uebrige_minus_c': 0.05,       # Szenario c: übrige 19 Gemeinden 5 % weniger Kreisumlage ab 2028
+    'sperre_satz': 0.05,           # H9: Haushaltssperre 5 % (wie 2021/2022, T15 Abschnitt 7)
+    'sperre_wirkung': (0.5, 1.0),  # Anteil der gesperrten Mittel, der tatsächlich nicht abfließt
+    'deckel_inflation': 0.02,      # Inflationsziel als Vergleichsmaßstab
+}
+
+# "Echte Pflicht" nach Christians Definition (17.12.2026, Antwort 6): nur Leistungen, die 1:1 in EUR
+# festgeschrieben oder durchgereicht werden. Einstufung T19 [E] auf Produktebene, Grundlage T5-Katalog.
+ECHTE_PFLICHT = {
+    '36111': 'Kita-Finanzierung: gesetzlicher Finanzierungsanteil nach KiFöG LSA an die Gemeinden',
+    '34111': 'Unterhaltsvorschuss: Beträge nach UVG, Kreisanteil gesetzlich (FamBeFöG LSA)',
+    '31111': 'Hilfe zum Lebensunterhalt: Regelsätze SGB XII',
+    '31121': 'Hilfe zur Pflege: Leistung nach SGB XII, Kostenbeteiligung nach AG SGB XII LSA',
+    '31141': 'Hilfe zur Gesundheit: Leistungsumfang wie GKV (SGB XII)',
+    '31151': 'Hilfen nach 8./9. Kap. SGB XII (u. a. Blindenhilfe, Beträge gesetzlich)',
+    '31161': 'Grundsicherung im Alter: 100 % Bundeserstattung (durchgereicht)',
+    '31231': 'Einmalige Leistungen SGB II (Beträge gesetzlich)',
+    '31241': 'SGB II Optionskommune: durchgereicht (Bund)',
+    '31261': 'Bildung und Teilhabe SGB II (Beträge gesetzlich, Bund erstattet)',
+    '34511': 'Bildung und Teilhabe BKGG (Beträge gesetzlich, Bund erstattet)',
+    '31311': 'AsylbLG § 2 (Land erstattet)',
+    '31321': 'AsylbLG § 3 (Land erstattet)',
+    '31322': 'AsylbLG § 3 ZAST (Land erstattet)',
+    '31331': 'AsylbLG § 4 (Leistungsumfang gesetzlich)',
+    '31342': 'AsylbLG § 5 ZAST',
+    '31351': 'AsylbLG § 6 (Leistungsumfang gesetzlich)',
+    '31411': 'Eingliederungshilfe SGB IX: Land Träger, Kreisbeteiligung gesetzlich',
+    '36332': 'UMA: Land erstattet (durchgereicht)',
+    '53710': 'Abfallwirtschaft: Gebührenhaushalt, kostendeckend',
+    '53711': 'BgA duale Systeme: kostendeckend',
+    '12711': 'Rettungsdienst: kostendeckend über Entgelte',
+}
+# Gebührenhaushalte, deren Mehrerträge nicht dem Kreishaushalt zufließen (Kostendeckungsprinzip)
+GEBUEHREN_AUSGENOMMEN = {'53710', '53711', '12711'}
+
+
+def mio(x):
+    return x / 1e6
+
+
+def con(name):
+    return sqlite3.connect(os.path.join(DB, name))
+
+
+# ---------------------------------------------------------------------------
+# 1 Daten [F]
+# ---------------------------------------------------------------------------
+c27 = con('haushalt.sqlite')
+IST_DB = {2020: 'haushalt_2022.sqlite', 2021: 'haushalt_2023.sqlite', 2022: 'haushalt_2024.sqlite',
+          2023: 'haushalt_2025.sqlite', 2024: 'haushalt_2026.sqlite', 2025: 'haushalt.sqlite'}
+
+# Teilhaushalte: Zeile 10 (Personal) und 18 (ordentliches Ergebnis = Zuschuss, negativ = Bedarf)
+TH = {}      # (jahr, th, zeile) -> Mio.
+BELEG = {}   # (jahr, th, zeile) -> 'DOK S.'
+for j, f in IST_DB.items():
+    for th, z, v, d, s in con(f).execute(
+            "select budget_kz,zeile_nr,betrag_eur,dokument_id,seite from wert where plan='Ergebnisplan' "
+            "and ebene='budget' and art='Ergebnis' and jahr=? and zeile_nr in (10,18)", (j,)):
+        TH[(j, th, z)] = mio(v)
+        BELEG[(j, th, z)] = f'{d} S. {s}'
+for th, z, j, v, d, s in c27.execute(
+        "select budget_kz,zeile_nr,jahr,betrag_eur,dokument_id,seite from wert where planjahr=2027 "
+        "and plan='Ergebnisplan' and ebene='budget' and zeile_nr in (10,18) and jahr between 2026 and 2030"):
+    TH[(j, th, z)] = mio(v)
+    BELEG[(j, th, z)] = f'{d} S. {s}'
+
+# Gesamtergebnis Plan 2027 (S. 120) zur Abstimmung
+GES = {j: mio(v) for j, v in c27.execute(
+    "select jahr,betrag_eur from wert where planjahr=2027 and plan='Ergebnisplan' and ebene='gesamt' and zeile_nr=18")}
+
+# Kreisumlage Konto 418200 (HH2027_T1 S. 765)
+KU_PLAN = {j: mio(v) for j, v in c27.execute(
+    "select jahr,sum(betrag_eur) from wert where planjahr=2027 and plan='Ergebnisplan' and ebene='konto' "
+    "and sachkonto='418200' group by jahr")}
+
+# Umlagegrundlagen 2027 und Kreisumlage je Gemeinde 2027 (HH2027_ANL3 S. 3) – Werte wie gedruckt
+UMLAGEGRUNDLAGEN_2027 = 287_326_392 / 1e6          # HH2027_ANL3 S. 3, Summe
+KU_GEMEINDE_2027 = {}
+with open(os.path.join(ROOT, 'analysen', 'leuna_kreisumlage', 'zeitreihe_kreisumlage_gemeinden.csv'), encoding='utf-8') as fh:
+    rows = list(csv.DictReader(fh, delimiter=','))
+KU_REIHE = {}   # (jahr, gemeinde) -> Mio.
+for r in rows:
+    try:
+        KU_REIHE[(int(r['jahr']), r['gemeinde'])] = float(r['kreisumlage_eur']) / 1e6
+    except (KeyError, ValueError):
+        pass
+if not KU_REIHE:
+    raise SystemExit('Spalten in zeitreihe_kreisumlage_gemeinden.csv unerwartet – bitte prüfen')
+for (j, g), v in KU_REIHE.items():
+    if j == 2027:
+        KU_GEMEINDE_2027[g] = v
+
+
+def ku_summen(j):
+    leuna = sum(v for (jj, g), v in KU_REIHE.items() if jj == j and g.startswith('Leuna'))
+    ges = sum(v for (jj, g), v in KU_REIHE.items() if jj == j)
+    return leuna, ges - leuna
+
+
+# Produkte 2027 (Zeilen 4, 5, 9, 10, 12, 16, 25) und Ist 2021/2025 (Zeile 25)
+PROD = {}
+for p, z, v in c27.execute("select produkt_nr,zeile_nr,betrag_eur from wert where planjahr=2027 and plan='Ergebnisplan' "
+                           "and ebene='produkt' and jahr=2027 and zeile_nr in (4,5,9,10,12,16,17,25)"):
+    PROD.setdefault(p, {})[z] = mio(v)
+PROD_SEITE = {p: s for p, s in c27.execute("select produkt_nr,max(seite) from wert where planjahr=2027 and plan='Ergebnisplan' "
+                                            "and ebene='produkt' and zeile_nr=25 group by produkt_nr")}
+IST25 = {p: mio(v) for p, v in c27.execute("select produkt_nr,betrag_eur from wert where planjahr=2027 and plan='Ergebnisplan' "
+                                           "and ebene='produkt' and jahr=2025 and zeile_nr=25")}
+IST21 = {}
+for p, v, s in con('haushalt_2023.sqlite').execute(
+        "select produkt_nr,betrag_eur,seite from wert where plan='Ergebnisplan' and ebene='produkt' and jahr=2021 "
+        "and art='Ergebnis' and zeile_nr=25"):
+    IST21[p] = (mio(v), s)
+
+T5 = {}
+with open(os.path.join(ROOT, 'analysen', 'aufgabenart', 'ergebnis_2027', 'produkte_2027.csv'), encoding='utf-8') as fh:
+    for r in csv.DictReader(fh, delimiter=';'):
+        T5[r['produkt_nr']] = r
+
+# Stellen (T15 L6 / T4): Dauerstellen und Ist-Besetzung 30.06. Vorjahr
+STELLEN = {2020: (906.6, 819.0), 2022: (932.2, 824.3), 2025: (1002.5, 858.8), 2027: (1021.6, 920.6)}
+STELLEN_BELEG = 'T15 L6 (HH2025_T1 S. 33; HH2027_T1 S. 38)'
+
+# ---------------------------------------------------------------------------
+# 2 Blöcke: Personal, Netto-Sachbedarf Jugend/Soziales/übrige, Deckungsmittel TH 10
+# ---------------------------------------------------------------------------
+
+def bloecke(j):
+    pers = sum(TH.get((j, t, 10), 0) for t in TH_FACH + ['10'])
+    ns = lambda ths: sum(TH[(j, t, 18)] + TH[(j, t, 10)] for t in ths)   # Zuschuss ohne Personal (negativ = Bedarf)
+    z10x = TH.get((j, '10', 18), float('nan')) + TH.get((j, '10', 10), 0)
+    return {'PERS': pers, 'NS07': ns(['07']), 'NS06': ns(['06']), 'NSR': ns(TH_REST), 'Z10X': z10x,
+            'P10': TH.get((j, '10', 10), 0.0)}
+
+
+B = {j: bloecke(j) for j in range(2020, 2031) if (j, '01', 18) in TH}
+for j in range(2025, 2031):   # Abstimmung gegen Gesamtergebnisplan S. 120
+    e = B[j]['NS07'] + B[j]['NS06'] + B[j]['NSR'] + B[j]['Z10X'] - B[j]['PERS']
+    assert abs(e - GES[j]) < 0.05, (j, e, GES[j])
+
+
+def cagr(a, b, n):
+    return (b / a) ** (1 / n) - 1
+
+
+RATE = {
+    'PERS': cagr(B[2020]['PERS'], B[2025]['PERS'], 5),
+    'NS07': cagr(B[2020]['NS07'], B[2025]['NS07'], 5),
+    'NS06': cagr(B[2020]['NS06'], B[2025]['NS06'], 5),
+}
+LIN_NSR = (B[2025]['NSR'] - B[2020]['NSR']) / 5     # linear (negativ), s. Bericht: CAGR durch 2024/25 verzerrt
+RATE_NSR_CAGR = cagr(B[2020]['NSR'], B[2025]['NSR'], 5)
+MENGE = cagr(STELLEN[2020][1], STELLEN[2025][1], 5)  # besetzte Stellen
+PREIS = (1 + RATE['PERS']) / (1 + MENGE) - 1
+
+# B0 2031: jeden Block mit seiner Veränderung 2029→2030 fortschreiben [A]
+B0 = {j: dict(B[j]) for j in range(2025, 2031)}
+B0[2031] = {k: B0[2030][k] * (B0[2030][k] / B0[2029][k]) for k in B0[2030] if k != 'P10'}
+B0[2031]['P10'] = B0[2030]['P10']
+
+# Kreisumlage
+leu = {j: ku_summen(j) for j in range(2019, 2028)}
+A['wachstum_uebrige19'] = cagr(leu[2019][1], leu[2026][1], 7)
+A['leuna_ku_ab2030_a'] = sum(leu[j][0] for j in range(2019, 2028) if j != 2025) / 8
+KU_PLAN[2031] = KU_PLAN[2030] * (1 + A['wachstum_uebrige19'])
+B0[2031]['Z10X'] = B0[2030]['Z10X'] + (KU_PLAN[2031] - KU_PLAN[2030])   # übrige Deckungsmittel wie 2030
+
+
+def ku_szenario(s, leuna2028=None):
+    """Kreisumlage je Jahr: (Leuna, übrige 19, gesamt). s in 'a','b','c'."""
+    l2028 = A['leuna_ku_2028'] if leuna2028 is None else leuna2028
+    res = {}
+    u27 = leu[2027][1]
+    for j in JAHRE:
+        if j <= 2027:
+            res[j] = (None, None, KU_PLAN[j]) if j < 2027 else (leu[2027][0], u27, KU_PLAN[2027])
+            continue
+        u = u27 * (1 + A['wachstum_uebrige19']) ** (j - 2027)
+        if s == 'c':
+            u *= 1 - A['uebrige_minus_c']
+        if j == 2028:
+            l = l2028
+        elif j == 2029:
+            l = A['leuna_ku_2029']
+        else:
+            l = A['leuna_ku_ab2030_a']
+            if s in 'bc':
+                l -= A['leuna_gewst_minus_b'] * A['ku_je_gewst']
+        res[j] = (l, u, l + u)
+    return res
+
+
+def b1(s, leuna2028=None, nsr_plan=False):
+    """Korrigierte Planung B1 je Jahr: Blöcke + Ergebnis."""
+    ku = ku_szenario(s, leuna2028)
+    out = {}
+    mehr = 0.0   # kumulierter Mehrfehlbetrag gegenüber B0 (Kassenkredit)
+    for j in JAHRE:
+        if j < START:
+            d = dict(B0[j]); d['ZINS'] = 0.0; d['KU'] = ku[j][2]
+        else:
+            n = j - 2027
+            d = {
+                'PERS': B0[2027]['PERS'] * (1 + RATE['PERS']) ** n,
+                'NS07': B0[2027]['NS07'] * (1 + RATE['NS07']) ** n,
+                'NS06': B0[2027]['NS06'] * (1 + RATE['NS06']) ** n,
+                'NSR': B0[j]['NSR'] if nsr_plan else B0[2027]['NSR'] + LIN_NSR * n,
+                'Z10X': B0[j]['Z10X'] + (ku[j][2] - KU_PLAN[j]),
+                'KU': ku[j][2],
+                'P10': B0[j]['P10'],
+            }
+            d['ZINS'] = A['zins_kassenkredit'] * max(mehr, 0)
+        d['ERG'] = d['NS07'] + d['NS06'] + d['NSR'] + d['Z10X'] - d['PERS'] - d['ZINS']
+        b0e = B0[j]['NS07'] + B0[j]['NS06'] + B0[j]['NSR'] + B0[j]['Z10X'] - B0[j]['PERS']
+        if j >= START:
+            mehr += b0e - d['ERG']
+        out[j] = d
+    return out
+
+
+def erg_b0(j):
+    d = B0[j]
+    return d['NS07'] + d['NS06'] + d['NSR'] + d['Z10X'] - d['PERS']
+
+
+SZ = {s: b1(s) for s in 'abc'}
+SZ_LEUNAPLAN = b1('a', A['leuna_ku_2028_leunaplan'])
+SZ_NSRPLAN = b1('a', nsr_plan=True)   # Empfindlichkeit: übrige Bereiche wie Plan
+
+# Eigenkapital (T10 V4: 168,5 Mio. Ende 2025, HH2027_T1 S. 22)
+EK_2025 = 168.4965
+HH_RESTE_2025 = 5.6574   # Haushaltsreste Ergebnishaushalt 2025 (HH2027_T1 S. 92), wie T10 V4
+
+
+def ek_pfad(erg):
+    ek, out = EK_2025 - HH_RESTE_2025, {}
+    for j in range(2026, 2032):
+        ek += erg[j]
+        out[j] = ek
+    return out
+
+
+# ---------------------------------------------------------------------------
+# 3 Hebel – Wirkung gegenüber B1 (positiv = Verbesserung)
+# ---------------------------------------------------------------------------
+def p_wert(p, z):
+    return PROD.get(p, {}).get(z, 0.0)
+
+
+def gestaltbar_netto(p):
+    """Zuschussbedarf 2027 ohne Personal und Abschreibungen (≥ 0), Mio."""
+    return max(0.0, -p_wert(p, 25) - p_wert(p, 10) - p_wert(p, 16))
+
+
+fach = [p for p in PROD if T5.get(p, {}).get('teilhaushalt') in TH_FACH]
+basis_h4 = sum(gestaltbar_netto(p) for p in fach if p not in ECHTE_PFLICHT)
+basis_pflicht = sum(gestaltbar_netto(p) for p in fach if p in ECHTE_PFLICHT)
+frei = [p for p in fach if T5[p]['kennzeichnung'] == 'freiwillig']
+basis_h1 = sum(gestaltbar_netto(p) for p in frei)                       # ohne Personal (Teil der H4-Basis)
+basis_h1_voll = sum(max(0.0, -p_wert(p, 25) - p_wert(p, 16)) for p in frei)  # inkl. Personal (Schließung)
+ns_2027 = -(B0[2027]['NS07'] + B0[2027]['NS06'] + B0[2027]['NSR'])
+
+
+def ns_faktor(s, j):
+    """Wachstum des Netto-Sachbedarfs in B1 gegenüber 2027 (für Basen, die mitwachsen)."""
+    d = SZ[s][j]
+    return -(d['NS07'] + d['NS06'] + d['NSR']) / ns_2027
+
+
+HEBEL = {}   # name -> {jahr: wirkung} (Szenario a; Basen wachsen mit B1)
+
+
+def jahre_ab():
+    return [j for j in JAHRE if j >= START]
+
+
+for x in (0.25, 0.5, 1.0):
+    HEBEL[f'H1 freiwillige Leistungen −{int(x*100)} %'] = {j: x * basis_h1_voll for j in jahre_ab()}
+
+geb = [p for p in fach if p not in GEBUEHREN_AUSGENOMMEN]
+basis_geb = sum(p_wert(p, 4) for p in geb)
+basis_entgelt_frei = sum(p_wert(p, 5) for p in frei)
+for x in (0.1, 0.2):
+    HEBEL[f'H2 Gebühren und Entgelte +{int(x*100)} %'] = {j: x * (basis_geb + basis_entgelt_frei) for j in jahre_ab()}
+
+
+def punkt(s, j):
+    """1 Hebesatzpunkt auf alle Umlagegrundlagen, skaliert mit der Kreisumlage des Szenarios."""
+    return UMLAGEGRUNDLAGEN_2027 * 0.01 * SZ[s][j]['KU'] / KU_PLAN[2027]
+
+
+for pkt in (1, 3, 5):
+    HEBEL[f'H3 Kreisumlage +{pkt} Punkte'] = {j: pkt * punkt('a', j) for j in jahre_ab()}
+for x in (0.05, 0.10, 0.15, 0.20):
+    HEBEL[f'H4 Regenschirm −{int(x*100)} %'] = {j: x * basis_h4 * ns_faktor('a', j) for j in jahre_ab()}
+
+
+def zuschuss_fach(s, j):
+    d = SZ[s][j]
+    return -(d['NS07'] + d['NS06'] + d['NSR'] - d['PERS'] + d['P10'])    # positiver Bedarf TH 01–09 inkl. Personal
+
+
+Z27 = zuschuss_fach('a', 2027)
+for dz in (0.0, 0.02, 0.03):
+    HEBEL[f'H5 Zuschussbedarf TH 01–09 höchstens +{int(dz*100)} %/J'] = {
+        j: zuschuss_fach('a', j) - Z27 * (1 + dz) ** (j - 2027) for j in jahre_ab()}
+
+# H6: zehn Produkte mit dem höchsten Zuschussbedarf 2027
+top_zus = sorted(fach, key=lambda p: p_wert(p, 25))[:10]
+basis_h6 = sum(gestaltbar_netto(p) for p in top_zus if p not in ECHTE_PFLICHT)
+for x in (0.1, 0.2):
+    HEBEL[f'H6 Top-10-Zuschussprodukte −{int(x*100)} %'] = {j: x * basis_h6 * ns_faktor('a', j) for j in jahre_ab()}
+
+# H7: zehn Produkte mit dem stärksten Anstieg des Ist-Zuschussbedarfs 2021→2025
+anstieg = {p: (IST21[p][0] - IST25[p]) for p in fach if p in IST21 and p in IST25}
+top_anst = sorted(anstieg, key=lambda p: -anstieg[p])[:10]
+
+
+def h7(j, cap):
+    w = 0.0
+    for p in top_anst:
+        if p in ECHTE_PFLICHT:
+            continue
+        trend = anstieg[p] / 4                     # Ist-Anstieg je Jahr 2021–2025
+        z = -p_wert(p, 25)
+        w += trend * (j - 2027) - z * ((1 + cap) ** (j - 2027) - 1)
+    return max(w, 0.0)
+
+
+HEBEL['H7 Top-10-Anstiegsprodukte höchstens +2 %/J'] = {j: h7(j, 0.02) for j in jahre_ab()}
+HEBEL['H7 Top-10-Anstiegsprodukte eingefroren'] = {j: h7(j, 0.0) for j in jahre_ab()}
+
+# H8 Personal
+P27, BES27 = B0[2027]['PERS'], STELLEN[2027][1]
+ziel_abbau = STELLEN[2027][0] - STELLEN[2022][0]           # Dauerstellen 2027 → 2022
+
+
+def pers_b1(j):
+    return SZ['a'][j]['PERS']
+
+
+def p3(j):
+    abbau = min(ziel_abbau, A['fluktuation'] * BES27 * (j - 2027))
+    return P27 * (1 + PREIS) ** (j - 2027) * (1 - abbau / BES27)
+
+
+HEBEL['H8-1 Personal: Zuwachs halbiert'] = {j: pers_b1(j) - P27 * (1 + RATE['PERS'] / 2) ** (j - 2027) for j in jahre_ab()}
+HEBEL['H8-2 Personal: nominal konstant (Stand 2027)'] = {j: pers_b1(j) - P27 for j in jahre_ab()}
+HEBEL['H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp)'] = {j: pers_b1(j) - p3(j) for j in jahre_ab()}
+
+basis_sperre = sum(p_wert(p, 12) * -1 if p_wert(p, 12) < 0 else p_wert(p, 12) for p in fach
+                   if p not in ECHTE_PFLICHT and T5[p]['teilhaushalt'] != '07')
+basis_sperre += sum(max(0.0, -p_wert(p, 25) - p_wert(p, 10) - p_wert(p, 16) - abs(p_wert(p, 12))) for p in frei)
+for w in A['sperre_wirkung']:
+    HEBEL[f'H9 Haushaltssperre 5 %, Wirkung {int(w*100)} % (einmalig je Jahr)'] = {
+        j: A['sperre_satz'] * w * basis_sperre * ns_faktor('a', j) for j in jahre_ab()}
+
+# ---------------------------------------------------------------------------
+# 4 Pakete und notwendige Dämpfung
+# ---------------------------------------------------------------------------
+PAKETE = {
+    'Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 +10 %':
+        ['H8-1 Personal: Zuwachs halbiert', 'H4 Regenschirm −5 %', 'H2 Gebühren und Entgelte +10 %'],
+    'Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 +20 %':
+        ['H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp)', 'H4 Regenschirm −10 %',
+         'H1 freiwillige Leistungen −50 %', 'H2 Gebühren und Entgelte +20 %'],
+}
+
+
+def paket_wirkung(namen, j):
+    w = sum(HEBEL[n][j] for n in namen)
+    # Überschneidung H1 ⊂ H4: freiwillige Leistungen sind in der Regenschirm-Basis enthalten
+    h4 = [n for n in namen if n.startswith('H4')]
+    h1 = [n for n in namen if n.startswith('H1')]
+    if h4 and h1:
+        x4 = float(h4[0].split('−')[1].split(' ')[0]) / 100
+        w -= x4 * basis_h1 * ns_faktor('a', j)
+    # Überschneidung H1 ↔ H8: Personal der freiwilligen Produkte steckt auch im Stellenabbau H8
+    h8 = [n for n in namen if n.startswith('H8')]
+    if h8 and h1:
+        x1 = float(h1[0].split('−')[1].split(' ')[0]) / 100
+        w -= x1 * (basis_h1_voll - basis_h1)
+    return w
+
+
+def deckel_noetig(s, j):
+    """Höchstes Wachstum je Jahr des Zuschussbedarfs TH 01–09 (ab 2027), bei dem Jahr j ausgeglichen ist."""
+    d = SZ[s][j]
+    deckung = d['Z10X'] - d['ZINS'] - d['P10']   # Deckungsmittel TH 10 (Zuschuss Zeile 18)
+    return (deckung / Z27) ** (1 / (j - 2027)) - 1
+
+
+# ---------------------------------------------------------------------------
+# 5 Ausgabe
+# ---------------------------------------------------------------------------
+def f(x, nd=1):
+    if x is None:
+        return '–'
+    s = f'{x:,.{nd}f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+    return s.replace('-', '−')
+
+
+def pz(x):
+    return f(100 * x, 1) + ' %'
+
+
+L = []
+w = L.append
+w('# T19 – Tabellen Haushaltsszenarien 2027–2031\n')
+w('> Erzeugt von `erzeuge_t19.py`. Nicht von Hand ändern. Mio. EUR. Kennzeichnung: F = Fakt mit Beleg, A = Annahme, '
+  'R = Rechnung, E = Einstufung T19. Ergebnis positiv = Überschuss.\n')
+
+w('## S1 Wachstum im Ist 2020–2025 (Grundlage der korrigierten Planung B1) [R]\n')
+w('| Block | Ist 2020 | Ist 2025 | Plan 2027 | Wachstum je Jahr (Ist) | Plan 2027→2030 je Jahr | Regel in B1 ab 2028 |')
+w('|---|---:|---:|---:|---:|---:|---|')
+lab = {'PERS': 'Personalaufwand (alle TH)', 'NS07': 'Jugend TH 07, Bedarf ohne Personal',
+       'NS06': 'Soziales TH 06, Bedarf ohne Personal', 'NSR': 'übrige TH 01–05, 08, 09, Bedarf ohne Personal'}
+for k in ('PERS', 'NS07', 'NS06', 'NSR'):
+    a0, a5, p7, p30 = abs(B[2020][k]), abs(B[2025][k]), abs(B0[2027][k]), abs(B0[2030][k])
+    fp = cagr(p7, p30, 3)
+    if k == 'NSR':
+        regel = f'linear +{f(-LIN_NSR,2)} Mio./J (CAGR {pz(RATE_NSR_CAGR)} durch 2024/25 verzerrt)'
+        ist = pz(RATE_NSR_CAGR)
+    else:
+        regel = f'+{pz(RATE[k])} je Jahr'
+        ist = pz(RATE[k])
+    w(f'| {lab[k]} | {f(a0)} | {f(a5)} | {f(p7)} | {ist} | {pz(fp)} | {regel} |')
+w(f'\nPersonal: besetzte Stellen 2020–2025 +{pz(MENGE)} je Jahr (Menge), daraus Preis/Struktur +{pz(PREIS)} je Jahr [R] '
+  f'({STELLEN_BELEG}). Ist je TH = Spalte „Ergebnis“ im Plan zwei Jahre später (HH2022_HP … HH2027_T1, Teilergebnispläne '
+  'Zeilen 10 und 18; Seiten in `out/t19_bloecke.csv`). B0 stimmt je Jahr mit dem Gesamtergebnisplan HH2027_T1 S. 120 überein (Prüfung im Skript).\n')
+
+w('## S2 Kreisumlage: Plan und Szenarien [F/A/R]\n')
+w('| Jahr | Plan Kreis (S. 765) | a Leuna | a übrige 19 | **a gesamt** | b gesamt | c gesamt | a mit Leunas Plan 2028 |')
+w('|---|---:|---:|---:|---:|---:|---:|---:|')
+ka, kb, kc, kl = ku_szenario('a'), ku_szenario('b'), ku_szenario('c'), ku_szenario('a', A['leuna_ku_2028_leunaplan'])
+for j in range(2027, 2032):
+    w(f'| {j} | {f(KU_PLAN[j])}{" [A]" if j == 2031 else ""} | {f(ka[j][0])} | {f(ka[j][1])} | **{f(ka[j][2])}** | '
+      f'{f(kb[j][2])} | {f(kc[j][2])} | {f(kl[j][2])} |')
+w(f'\nÜbrige 19 Gemeinden: +{pz(A["wachstum_uebrige19"])} je Jahr wie 2019–2026 [R, T15 L8a]. Leuna 2028: Kämmerei 07.12.2026 '
+  f'(−18 Mio. ggü. 2027) = {f(A["leuna_ku_2028"])}; Leunas eigener Plan {f(A["leuna_ku_2028_leunaplan"])}. Leuna 2029: '
+  f'Leunas Plan {f(A["leuna_ku_2029"])} (T15 BELEGE, T7 B82–B84). Ab 2030 a) Leuna im Mittel 2019–2027 ohne 2025: '
+  f'{f(A["leuna_ku_ab2030_a"])} [A]; b) dazu dauerhaft 20 Mio. weniger Gewerbesteuer: −{f(A["leuna_gewst_minus_b"]*A["ku_je_gewst"])} '
+  f'Kreisumlage brutto (T7-Faktor 0,405); c) b und übrige 19 ab 2028 −5 %. Alles brutto: Nach T7 kommen bei Steuerkraftverlusten '
+  f'{pz(A["fag_ausgleich"][0])} bis {pz(A["fag_ausgleich"][1])} über höhere Schlüsselzuweisungen zurück, wenn das FAG ab 2027 '
+  'die Mechanik beibehält (noch nicht beschlossen).\n')
+
+w('## S3 Jahresergebnis: Plan B0 und korrigierte Planung B1 [F/R]\n')
+w('| Jahr | B0 Plan | B1-a | B1-b | B1-c | B1-a mit Leunas Plan 2028 | B1-a, übrige Bereiche wie Plan | Kassenkreditzins in B1-a |')
+w('|---|---:|---:|---:|---:|---:|---:|---:|')
+for j in range(2026, 2032):
+    w(f'| {j} | {f(erg_b0(j))}{" [A]" if j == 2031 else ""} | {f(SZ["a"][j]["ERG"])} | {f(SZ["b"][j]["ERG"])} | '
+      f'{f(SZ["c"][j]["ERG"])} | {f(SZ_LEUNAPLAN[j]["ERG"])} | {f(SZ_NSRPLAN[j]["ERG"])} | {f(SZ["a"][j]["ZINS"])} |')
+w('\n**Zerlegung 2029: B1-a gegenüber Plan** [R]\n')
+w('| Block | Plan 2029 | B1-a 2029 | Unterschied (− = schlechter) |')
+w('|---|---:|---:|---:|')
+for k, n in (('PERS', 'Personal'), ('NS07', 'Jugend ohne Personal'), ('NS06', 'Soziales ohne Personal'),
+             ('NSR', 'übrige ohne Personal'), ('Z10X', 'Deckungsmittel TH 10 (darin Kreisumlage)')):
+    sgn = -1 if k == 'PERS' else 1
+    w(f'| {n} | {f(B0[2029][k])} | {f(SZ["a"][2029][k])} | {f(sgn*(SZ["a"][2029][k]-B0[2029][k]))} |')
+w(f'| Kassenkreditzins | 0,0 | {f(SZ["a"][2029]["ZINS"])} | {f(-SZ["a"][2029]["ZINS"])} |')
+
+w('\n## S4 Eigenkapital 31.12. [R]\n')
+w('| Jahr | B0 Plan | B1-a | B1-b | B1-c |')
+w('|---|---:|---:|---:|---:|')
+e0 = ek_pfad({j: erg_b0(j) for j in range(2026, 2032)})
+ea, eb, ec = (ek_pfad({j: SZ[s][j]['ERG'] for j in range(2026, 2032)}) for s in 'abc')
+for j in range(2026, 2032):
+    w(f'| {j} | {f(e0[j])} | {f(ea[j])} | {f(eb[j])} | {f(ec[j])} |')
+w('\nStart: Eigenkapital Ende 2025 168,5 (HH2027_T1 S. 22) abzüglich Haushaltsreste 2025 5,7 (S. 92), Rechnung wie T10 V4. '
+  'Negativ = Überschuldung (§ 98 Abs. 5 KVG LSA).\n')
+
+w('## S5 Hebel einzeln: Wirkung gegenüber B1-a [R]\n')
+w('| Hebel | 2028 | 2029 | 2030 | 2031 | Basis |')
+w('|---|---:|---:|---:|---:|---|')
+basis_txt = {
+    'H1': f'Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: {f(basis_h1_voll)}, davon ohne Personal {f(basis_h1)} (T5)',
+    'H2': f'Gebühren (Zeile 4) TH 01–09 ohne Abfall/Rettungsdienst {f(basis_geb)} + Entgelte (Zeile 5) freiwilliger Produkte {f(basis_entgelt_frei)}',
+    'H3': f'1 Punkt auf alle Hebesätze = 1 % von {f(UMLAGEGRUNDLAGEN_2027)} Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = {f(UMLAGEGRUNDLAGEN_2027/100,2)}, wächst mit der Kreisumlage',
+    'H4': f'Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: {f(basis_h4)} (2027), wächst wie B1',
+    'H5': f'Zuschussbedarf TH 01–09 inkl. Personal 2027: {f(Z27)}',
+    'H6': f'zehn größte Zuschussprodukte, ohne „echte Pflicht“, ohne Personal/Abschreibungen: {f(basis_h6)}',
+    'H7': 'eigener Ist-Anstieg 2021–2025 je Jahr, fortgeschrieben, gegen Deckel',
+    'H8': f'Personal B1 (+{pz(RATE["PERS"])}/J); Preis +{pz(PREIS)}/J; Abgänge {pz(A["fluktuation"])} von {f(BES27,1)} besetzten Stellen; Ziel −{f(ziel_abbau,1)} Stellen',
+    'H9': f'Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“: {f(basis_sperre)}',
+}
+seen = set()
+for n, v in HEBEL.items():
+    k = n[:2]
+    b = basis_txt[k] if k not in seen else ''
+    seen.add(k)
+    w(f'| {n} | {f(v[2028])} | {f(v[2029])} | {f(v[2030])} | {f(v[2031])} | {b} |')
+
+w('\n## S6 Lücke bis zum Ausgleich und Pakete [R]\n')
+w('| | 2028 | 2029 | 2030 | 2031 |')
+w('|---|---:|---:|---:|---:|')
+for s in 'abc':
+    w(f'| Fehlbetrag B1-{s} | ' + ' | '.join(f(-SZ[s][j]['ERG']) for j in jahre_ab()) + ' |')
+for pn, namen in PAKETE.items():
+    w(f'| {pn}: Wirkung | ' + ' | '.join(f(paket_wirkung(namen, j)) for j in jahre_ab()) + ' |')
+    for s in 'abc':
+        w(f'| → Ergebnis B1-{s} mit {pn.split(":")[0]} | ' + ' | '.join(
+            f(SZ[s][j]['ERG'] + paket_wirkung(namen, j)) for j in jahre_ab()) + ' |')
+        w(f'| → dafür nötige Hebesatzpunkte Kreisumlage (B1-{s}) | ' + ' | '.join(
+            f(max(0.0, -(SZ[s][j]['ERG'] + paket_wirkung(namen, j))) / punkt(s, j), 1) for j in jahre_ab()) + ' |')
+w('\nPaket-Wirkung für Szenario a gerechnet; die Hebel wirken in b und c fast gleich (nur H3 hängt an der Kreisumlage). '
+  'Überschneidung H1 ⊂ H4 herausgerechnet; H4 ohne Personal, Personal nur über H8.\n')
+
+w('## S7 Notwendige Dämpfung: höchstes Wachstum des Zuschussbedarfs TH 01–09 (inkl. Personal) ab 2027 [R]\n')
+w('| Ausgleich im Jahr | B1-a | B1-b | B1-c | zulässiger Zuschussbedarf (B1-a) | Zuschussbedarf B1-a ohne Maßnahmen | zum Vergleich Ist 2020–2025 | Inflationsziel |')
+w('|---|---:|---:|---:|---:|---:|---:|---:|')
+zg = cagr(-sum(TH[(2020, t, 18)] for t in TH_FACH), -sum(TH[(2025, t, 18)] for t in TH_FACH), 5)
+for j in jahre_ab():
+    zul = Z27 * (1 + deckel_noetig('a', j)) ** (j - 2027)
+    w(f'| {j} | {pz(deckel_noetig("a", j))} | {pz(deckel_noetig("b", j))} | {pz(deckel_noetig("c", j))} | {f(zul)} | {f(zuschuss_fach("a", j))} | +{pz(zg)} | +{pz(A["deckel_inflation"])} |')
+w(f'\nLesart: „Ausgleich 2029 in B1-a verlangt, dass der Zuschussbedarf der Fachbereiche von 2027 bis 2029 je Jahr um höchstens x % wächst“ '
+  f'(negativ = er muss sinken). Zuschussbedarf TH 01–09 2027: {f(Z27)}; Deckungsmittel TH 10 laut Szenario.\n')
+
+w('## S8 Teilhaushalte: Zuschussbedarf (Ist und Plan) [F/R]\n')
+w('| TH | Ist 2020 | Ist 2025 | Plan 2027 | Plan 2030 | Ist-Wachstum je Jahr | Anteil 2027 | Wirkung Deckel +2 %/J 2029 [R] |')
+w('|---|---:|---:|---:|---:|---:|---:|---:|')
+h5 = HEBEL['H5 Zuschussbedarf TH 01–09 höchstens +2 %/J'][2029]
+for t in TH_FACH:
+    z0, z5, z7, z30 = (-TH[(j, t, 18)] for j in (2020, 2025, 2027, 2030))
+    w(f'| {t} | {f(z0)} | {f(z5)} | {f(z7)} | {f(z30)} | {pz(cagr(z0, z5, 5))} | {pz(z7/Z27)} | {f(h5*z7/Z27)} |')
+w('\nTH 05 und TH 02: Personal wurde zwischen Teilhaushalten umgesetzt (Kultur 2020 1,3 → 2025 5,5); Wachstum je TH daher nur Hinweis. '
+  'Wirkung je TH = Anteil am Gesamtdeckel [R], keine Einzelplanung.\n')
+
+w('## S9 Zehn Produkte mit dem höchsten Zuschussbedarf 2027 (H6) [F/E]\n')
+w('| Produkt | TH | Zuschussbedarf 2027 | davon Personal | ohne Personal/AfA | Einstufung T19 | Beleg |')
+w('|---|---|---:|---:|---:|---|---|')
+for p in top_zus:
+    w(f'| {p} {T5[p]["produkt_bez"][:45]} | {T5[p]["teilhaushalt"]} | {f(-p_wert(p,25))} | {f(p_wert(p,10))} | '
+      f'{f(gestaltbar_netto(p))} | {"echte Pflicht" if p in ECHTE_PFLICHT else "Aufgabenkritik"} | HH2027_T1 S. {PROD_SEITE.get(p)} |')
+
+w('\n## S10 Zehn Produkte mit dem stärksten Anstieg 2021–2025 (H7) [F/R/E]\n')
+w('| Produkt | TH | Ist 2021 | Ist 2025 | Anstieg je Jahr | Plan 2027 | Einstufung T19 | Beleg 2021 / 2025 |')
+w('|---|---|---:|---:|---:|---:|---|---|')
+for p in top_anst:
+    w(f'| {p} {T5[p]["produkt_bez"][:45]} | {T5[p]["teilhaushalt"]} | {f(-IST21[p][0])} | {f(-IST25[p])} | {f(anstieg[p]/4,2)} | '
+      f'{f(-p_wert(p,25))} | {"echte Pflicht" if p in ECHTE_PFLICHT else "Aufgabenkritik"} | HH2023_HP S. {IST21[p][1]} / HH2027_T1 S. {PROD_SEITE.get(p)} |')
+
+w('\n## S11 Kreisumlage: Belastung je Gemeinde für 1 Hebesatzpunkt (2027er Verhältnisse) [R]\n')
+w('| Gemeinde | Kreisumlage 2027 | +1 Punkt | Anteil |')
+w('|---|---:|---:|---:|')
+ges27 = sum(KU_GEMEINDE_2027.values())
+for g, v in sorted(KU_GEMEINDE_2027.items(), key=lambda x: -x[1]):
+    w(f'| {g} | {f(v)} | {f(v/ges27*UMLAGEGRUNDLAGEN_2027/100,2)} | {pz(v/ges27)} |')
+w('\nNäherung: Verteilung nach Anteil an der Kreisumlage 2027 (HH2027_ANL3 S. 3). Genau hängt sie an den Umlagegrundlagen je Gemeinde. '
+  'Ein höherer Hebesatz ändert die Schlüsselzuweisung des Kreises nicht (sie hängt an der Umlagekraft, nicht am Satz).\n')
+
+w('## S12 „Echte Pflicht“ nach Christians Definition (Einstufung T19) [E]\n')
+w(f'Nur Leistungen, die 1:1 in EUR festgeschrieben oder durchgereicht werden. Bedarf ohne Personal/Abschreibungen 2027 zusammen {f(basis_pflicht)}; '
+  f'alles andere ({f(basis_h4)}) ist Gegenstand der Aufgabenkritik.\n')
+w('| Produkt | Bedarf ohne Personal/AfA 2027 | Begründung |')
+w('|---|---:|---|')
+for p, txt in sorted(ECHTE_PFLICHT.items(), key=lambda x: -gestaltbar_netto(x[0])):
+    if p in PROD:
+        w(f'| {p} {T5[p]["produkt_bez"][:40]} | {f(gestaltbar_netto(p))} | {txt} |')
+
+w('\n## S13 Annahmen [A]\n')
+w('| Annahme | Wert |')
+w('|---|---|')
+for k, v in A.items():
+    w(f'| {k} | {v if not isinstance(v, float) else f(v, 4)} |')
+
+with open(os.path.join(OUT, 'TABELLEN.md'), 'w', encoding='utf-8') as fh:
+    fh.write('\n'.join(L) + '\n')
+
+# CSV: Blöcke mit Belegen, Ergebnisse je Szenario, Hebel
+with open(os.path.join(OUT, 't19_bloecke.csv'), 'w', encoding='utf-8', newline='') as fh:
+    cw = csv.writer(fh, delimiter=';')
+    cw.writerow(['jahr', 'teilhaushalt', 'zeile', 'betrag_mio', 'beleg', 'kennzeichnung'])
+    for (j, t, z), v in sorted(TH.items()):
+        cw.writerow([j, t, z, round(v, 4), BELEG[(j, t, z)], 'F'])
+with open(os.path.join(OUT, 't19_szenarien.csv'), 'w', encoding='utf-8', newline='') as fh:
+    cw = csv.writer(fh, delimiter=';')
+    cw.writerow(['szenario', 'jahr', 'personal', 'jugend_ohne_personal', 'soziales_ohne_personal', 'uebrige_ohne_personal',
+                 'deckungsmittel_th10', 'kreisumlage', 'zins_kassenkredit', 'ergebnis', 'kennzeichnung'])
+    for j in range(2026, 2032):
+        d = B0[j]
+        cw.writerow(['B0', j, *(round(d[k], 3) for k in ('PERS', 'NS07', 'NS06', 'NSR', 'Z10X')), round(KU_PLAN[j], 3), 0,
+                     round(erg_b0(j), 3), 'F' if j <= 2030 else 'A'])
+    for s in 'abc':
+        for j in range(2026, 2032):
+            d = SZ[s][j]
+            cw.writerow([f'B1-{s}', j, *(round(d[k], 3) for k in ('PERS', 'NS07', 'NS06', 'NSR', 'Z10X', 'KU', 'ZINS', 'ERG')),
+                         'F' if j < START else 'R'])
+with open(os.path.join(OUT, 't19_hebel.csv'), 'w', encoding='utf-8', newline='') as fh:
+    cw = csv.writer(fh, delimiter=';')
+    cw.writerow(['hebel', *jahre_ab()])
+    for n, v in HEBEL.items():
+        cw.writerow([n, *(round(v[j], 3) for j in jahre_ab())])
+
+print('Raten:', {k: round(v * 100, 2) for k, v in RATE.items()}, 'NSR linear', round(LIN_NSR, 2), 'Preis', round(PREIS * 100, 2))
+for s in 'abc':
+    print(s, {j: round(SZ[s][j]['ERG'], 1) for j in JAHRE})
+print('B0', {j: round(erg_b0(j), 1) for j in range(2026, 2032)})
+print('Basen: H1', round(basis_h1, 2), 'H4', round(basis_h4, 2), 'Pflicht', round(basis_pflicht, 2), 'Geb', round(basis_geb, 2),
+      round(basis_entgelt_frei, 2), 'Sperre', round(basis_sperre, 2), 'Z27', round(Z27, 1))
+
+
+# ---------------------------------------------------------------------------
+# 6 Grafiken (SVG, Stil wie analysen/hauptbefunde)
+# ---------------------------------------------------------------------------
+def svg_linien():
+    W, H, Lr, R, O, U = 760, 380, 56, 175, 58, 40
+    jahre = list(range(2026, 2032))
+    p2 = list(PAKETE)[1]
+    reihen = [
+        ('Plan (B0)', '#9c9c9c', '6 4', {j: erg_b0(j) for j in jahre}),
+        ('korrigiert, a', '#d63c3c', '', {j: SZ['a'][j]['ERG'] for j in jahre}),
+        ('korrigiert, c', '#8b1a1a', '', {j: SZ['c'][j]['ERG'] for j in jahre}),
+        ('a + Paket 2', '#257de0', '', {j: SZ['a'][j]['ERG'] + (paket_wirkung(PAKETE[p2], j) if j >= START else 0) for j in jahre}),
+    ]
+    vmin, vmax = -120, 10
+    x = lambda j: Lr + (j - jahre[0]) * (W - Lr - R) / (len(jahre) - 1)
+    y = lambda v: O + (vmax - v) * (H - O - U) / (vmax - vmin)
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="system-ui,Segoe UI,Arial" font-size="12">',
+         f'<rect width="{W}" height="{H}" fill="#ffffff"/>',
+         '<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Jahresergebnis 2026–2031: Plan, korrigierte Planung, Wirkung Paket 2 (Mio. EUR)</text>',
+         '<text x="16" y="40" fill="#666666">Korrigiert = Wachstum wie im Ist 2020–2025, Kreisumlage mit Leuna-Zahlen; 2031 fortgeschrieben. Quelle: T19, out/TABELLEN.md S3/S6</text>']
+    for v in range(-120, 11, 20):
+        s.append(f'<line x1="{Lr}" x2="{W-R}" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke="{"#9c9c9c" if v == 0 else "#e6e6e6"}" stroke-width="1"/>')
+        s.append(f'<text x="{Lr-8}" y="{y(v)+4:.1f}" text-anchor="end" fill="#666666">{v}</text>')
+    for j in jahre:
+        s.append(f'<text x="{x(j):.1f}" y="{H-U+18}" text-anchor="middle" fill="#666666">{j}</text>')
+    for name, col, dash, d in reihen:
+        pts = ' '.join(f'{x(j):.1f},{y(d[j]):.1f}' for j in jahre)
+        s.append(f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="2.5"' + (f' stroke-dasharray="{dash}"' if dash else '') + '/>')
+        s.append(f'<text x="{x(jahre[-1])+8:.1f}" y="{y(d[jahre[-1]])+4:.1f}" fill="{col}">{name}: {f(d[jahre[-1]])}</text>')
+    s.append('</svg>')
+    return '\n'.join(s)
+
+
+def svg_hebel():
+    j = 2029
+    auswahl = ['H1 freiwillige Leistungen −100 %', 'H2 Gebühren und Entgelte +20 %', 'H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr)',
+               'H8-1 Personal: Zuwachs halbiert', 'H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp)',
+               'H8-2 Personal: nominal konstant (Stand 2027)', 'H7 Top-10-Anstiegsprodukte eingefroren',
+               'H6 Top-10-Zuschussprodukte −10 %', 'H4 Regenschirm −10 %', 'H3 Kreisumlage +5 Punkte',
+               'H5 Zuschussbedarf TH 01–09 höchstens +2 %/J']
+    luecke = -SZ['a'][j]['ERG']
+    W, Lr, R, O, zh = 760, 375, 50, 58, 24
+    H = O + zh * (len(auswahl) + 1) + 30
+    vmax = 80
+    x = lambda v: Lr + v * (W - Lr - R) / vmax
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="system-ui,Segoe UI,Arial" font-size="12">',
+         f'<rect width="{W}" height="{H}" fill="#ffffff"/>',
+         f'<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Was einzelne Hebel 2029 bringen – gegen eine Lücke von {f(luecke)} Mio. EUR</text>',
+         '<text x="16" y="40" fill="#666666">Korrigierte Planung, Szenario a. Hebel nicht addierbar (Überschneidungen), s. Pakete in S6</text>']
+    for i, n in enumerate(auswahl):
+        v = HEBEL[n][j]
+        yy = O + i * zh
+        s.append(f'<text x="{Lr-8}" y="{yy+15}" text-anchor="end" fill="#191919">{n.replace(" (einmalig je Jahr)", "")}</text>')
+        s.append(f'<rect x="{Lr}" y="{yy+3}" width="{x(v)-Lr:.1f}" height="{zh-8}" fill="#257de0" rx="3"/>')
+        s.append(f'<text x="{x(v)+6:.1f}" y="{yy+15}" fill="#666666">{f(v)}</text>')
+    s.append(f'<line x1="{x(luecke):.1f}" x2="{x(luecke):.1f}" y1="{O-4}" y2="{O+zh*len(auswahl)}" stroke="#d63c3c" stroke-width="2" stroke-dasharray="5 3"/>')
+    s.append(f'<text x="{x(luecke)-4:.1f}" y="{O+zh*len(auswahl)+16}" text-anchor="end" fill="#d63c3c">Lücke 2029: {f(luecke)}</text>')
+    s.append('</svg>')
+    return '\n'.join(s)
+
+
+with open(os.path.join(OUT, 't19_ergebnis.svg'), 'w', encoding='utf-8') as fh:
+    fh.write(svg_linien())
+with open(os.path.join(OUT, 't19_hebel_2029.svg'), 'w', encoding='utf-8') as fh:
+    fh.write(svg_hebel())

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="system-ui,Segoe UI,Arial" font-size="12">
+<rect width="760" height="380" fill="#ffffff"/>
+<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Jahresergebnis 2026–2031: Plan, korrigierte Planung, Wirkung Paket 2 (Mio. EUR)</text>
+<text x="16" y="40" fill="#666666">Korrigiert = Wachstum wie im Ist 2020–2025, Kreisumlage mit Leuna-Zahlen; 2031 fortgeschrieben. Quelle: T19, out/TABELLEN.md S3/S6</text>
+<line x1="56" x2="585" y1="340.0" y2="340.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="344.0" text-anchor="end" fill="#666666">-120</text>
+<line x1="56" x2="585" y1="296.6" y2="296.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="300.6" text-anchor="end" fill="#666666">-100</text>
+<line x1="56" x2="585" y1="253.2" y2="253.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="257.2" text-anchor="end" fill="#666666">-80</text>
+<line x1="56" x2="585" y1="209.8" y2="209.8" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="213.8" text-anchor="end" fill="#666666">-60</text>
+<line x1="56" x2="585" y1="166.5" y2="166.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="170.5" text-anchor="end" fill="#666666">-40</text>
+<line x1="56" x2="585" y1="123.1" y2="123.1" stroke="#e6e6e6" stroke-width="1"/>
+<text x="48" y="127.1" text-anchor="end" fill="#666666">-20</text>
+<line x1="56" x2="585" y1="79.7" y2="79.7" stroke="#9c9c9c" stroke-width="1"/>
+<text x="48" y="83.7" text-anchor="end" fill="#666666">0</text>
+<text x="56.0" y="358" text-anchor="middle" fill="#666666">2026</text>
+<text x="161.8" y="358" text-anchor="middle" fill="#666666">2027</text>
+<text x="267.6" y="358" text-anchor="middle" fill="#666666">2028</text>
+<text x="373.4" y="358" text-anchor="middle" fill="#666666">2029</text>
+<text x="479.2" y="358" text-anchor="middle" fill="#666666">2030</text>
+<text x="585.0" y="358" text-anchor="middle" fill="#666666">2031</text>
+<polyline points="56.0,162.4 161.8,155.7 267.6,167.6 373.4,176.6 479.2,183.8 585.0,190.8" fill="none" stroke="#9c9c9c" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="593.0" y="194.8" fill="#9c9c9c">Plan (B0): −51,2</text>
+<polyline points="56.0,162.4 161.8,155.7 267.6,215.1 373.4,246.9 479.2,263.6 585.0,298.4" fill="none" stroke="#d63c3c" stroke-width="2.5"/>
+<text x="593.0" y="302.4" fill="#d63c3c">korrigiert, a: −100,8</text>
+<polyline points="56.0,162.4 161.8,155.7 267.6,225.7 373.4,258.2 479.2,293.4 585.0,329.6" fill="none" stroke="#8b1a1a" stroke-width="2.5"/>
+<text x="593.0" y="333.6" fill="#8b1a1a">korrigiert, c: −115,2</text>
+<polyline points="56.0,162.4 161.8,155.7 267.6,170.1 373.4,189.5 479.2,197.5 585.0,226.4" fill="none" stroke="#257de0" stroke-width="2.5"/>
+<text x="593.0" y="230.4" fill="#257de0">a + Paket 2: −67,6</text>
+</svg>

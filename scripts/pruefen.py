@@ -84,14 +84,15 @@ def abgleich_bekannt(bereich, gefunden):
     abgelaufen = [k for k in gefunden if k in bk and bk[k].get("bis") and bk[k]["bis"] < heute]
     erledigt = [k for k in bk if k not in gefunden]
     for t in neu:
-        melde(bereich, False, f"NEUER Befund: {t[:300]}")
+        print(f"   !! NEUER Befund: {t[:300]}")
     for k in abgelaufen:
-        melde(bereich, False, f"bekannter Befund über Frist {bk[k]['bis']}: {k}")
+        print(f"   !! bekannter Befund über Frist {bk[k]['bis']}: {k}")
     if erledigt:
         print(f"   Hinweis {bereich}: {len(erledigt)} bekannte Befunde treten nicht mehr auf – aus {BEKANNT.name} streichen: "
               + "; ".join(erledigt[:5]))
     melde(bereich, not neu and not abgelaufen,
-          f"{len(gefunden)} Befunde, davon {len(gefunden) - len(neu)} bekannt und dokumentiert, {len(neu)} neu")
+          f"{len(gefunden)} Befunde, davon {len(gefunden) - len(neu)} bekannt und dokumentiert, {len(neu)} neu"
+          + (f", {len(abgelaufen)} über Frist" if abgelaufen else ""))
 
 
 def plausi_2027():

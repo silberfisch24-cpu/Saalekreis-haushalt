@@ -3,6 +3,7 @@
 const {chromium}=require('playwright');const fs=require('fs');
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
 await p.goto((process.env.ATLAS_URL||'http://127.0.0.1:8765/index.html'));await p.waitForSelector('footer',{timeout:30000});
+await p.evaluate(()=>document.fonts.ready);if(!await p.evaluate(()=>[...document.fonts].some(f=>/IBM Plex Sans/.test(f.family)&&f.status==='loaded'))){console.log('Befunde: 1\nSchriften: IBM Plex Sans nicht geladen – Layoutmessung nicht aussagekräftig');await b.close();return;}
 const keys=await p.evaluate(()=>({a:Object.keys(AMT),t:Object.keys(TH),p:Object.keys(P)}));
 const NS=['gesamt','teilhaushalte','aemter','stellenplan','orte','jahre','aenderungen',...keys.t.map(k=>'t-'+k),...keys.a.filter(k=>!k.startsWith('99')).map(k=>'a-'+k),...keys.p.map(k=>'p-'+k)];
 const AU=[]; // bisherige Auswertungsseiten: seit 05.12.2026 Umleitung auf die Kategorien, Prüfung unten
@@ -32,6 +33,7 @@ for(const h of [...NS,...AU,...KA,...SO]){errs.length=0;
       offTab:tabs.length,offZeilen:tabs.reduce((t,x)=>t+x.querySelectorAll('tr').length,0),worte:all.split(/\s+/).filter(Boolean).length,
       spez:/Spezialisten/.test(app.innerText),kat,top5,lang2,pfeil:/-->|→/.test(all),muster:/\[Muster\]/.test(all),bew:bewertungSichtbar,sumsOhne};});
   if(['aenderungen',...AU,...KA].includes(h)) await p.waitForTimeout(150); // Sprungleiste wird nach musterAnwenden() gezeichnet
+  await p.evaluate(()=>document.fonts.ready); // Schriften erst fertig laden, sonst misst der Test die Kopfzeile mit Ersatzschrift (CI, 17.12.2026)
   const nv=await p.evaluate(()=>({kopf:document.querySelector('header.top').offsetHeight,n2akt:!!document.querySelector('nav.n2 [aria-current]'),
     n3:document.querySelectorAll('#nav3 .wrap > a, #nav3 .wrap > button, #nav3 .grp > a').length,n3akt:!!document.querySelector('#nav3 [aria-current]'),
     jahre:[...document.querySelectorAll('figure.graf rect.plan')].filter(r=>r.closest('svg').querySelector('rect.j-ist,rect.j-27')).length,

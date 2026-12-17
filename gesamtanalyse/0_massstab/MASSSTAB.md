@@ -2,7 +2,7 @@
 id: 0-massstab
 teil: "0"
 titel: Maßstab Konsolidierung
-quellenstand: Suchauszug   # Suchauszug | Volltext geprüft (nach Vertiefung, siehe VERTIEFUNG.md)
+quellenstand: teilweise
 status: Entwurf
 pruefstand: ""
 ---
@@ -63,7 +63,7 @@ Wie die drei Rechtsbindungsstufen gemeint sind: `RECHTSBINDUNG.md`. Was am Origi
 
 **Grenze.** T16–T18 konnten aus der Cloud keinen Volltext öffnen (Rechnungshof-, Landes- und Kommunalseiten gesperrt). Alle ◇-Maßstäbe beruhen auf Suchauszügen. Sie sind als Prüfrichtung belastbar, weil mehrere Rechnungshöfe unabhängig dasselbe sagen; einzelne Zahlen und Zitate daraus sind es noch nicht. Nach der Vertiefung wird `quellenstand` je Maßstab umgestellt.
 
-**Grafik.** Lage der Punkte ist eine Einstufung [E] nach T16 Abschnitt 3 („belegt wirksam“, „belegt, aber nicht steuerbar“, „empfohlen, Wirkung nicht beziffert“, „klein“, „Lücke“), nicht gemessen. Erzeugt mit `grafiken/erzeuge_0-massstab_1.py`.
+**Grafik.** Lage der Punkte ist eine Einstufung [E] nach T16 Abschnitt 3 („belegt wirksam“, „belegt, aber nicht steuerbar“, „empfohlen, Wirkung nicht beziffert“, „klein“, „Lücke“), nicht gemessen. Erzeugt mit `werkzeuge/erzeuge_0-massstab_1.py`.
 
 **Bezug zum Saalekreis.** Wo die Prüfmaßstäbe heute nicht erfüllt sind, sagen T15 und T18 Abschnitt 4 (u. a. kein beziffertes Konsolidierungsprogramm 2020–2027, Rücklageneinsatz ohne Pfad, Jugendhilfe-Anstieg aus Kosten je Fall). Die Bewertung je Punkt geschieht in den Steckbriefen, nicht hier.
 

@@ -2,7 +2,7 @@
 id: 0-rechtsbindung
 teil: "0"
 titel: Drei Rechtsbindungsstufen
-quellenstand: Gesetz geprüft (über R)
+quellenstand: original
 status: Entwurf
 pruefstand: ""
 ---
@@ -19,7 +19,9 @@ Wir fragen bei jeder Aufgabe zweimal: Schreibt das Gesetz vor, **ob** der Kreis 
 | **Pflicht mit Spielraum** | ja | nein: Art, Standard oder Menge gestaltbar | **Schülerbeförderung (24111).** Der Kreis ist Träger (§ 71 Abs. 1 SchulG LSA), aber über die Satzung, etwa die Mindestentfernung, bestimmt er den Umfang mit; Zuschüsse über das Pflichtmaß sind frei. |
 | **freiwillig** | nein | nein | **Kreismusikschule (26311–26313).** Eine Trägerpflicht besteht nicht (§ 2 MSG); wer eine Musikschule betreibt, muss sich angemessen an den Kosten beteiligen, sonst entfällt die Landesförderung (§ 7 Abs. 1 MSG). |
 
-Belege: `docs/06_RECHTSGRUNDLAGEN.md` Abschnitt B.4 (Grundsicherung, § 46a SGB XII), B.2 (Schülerbeförderung), B.7 (Musikschulen); Normen dort mit Fassung. Die Tabelle ist hier ausnahmsweise offen, weil sie die Definition selbst ist.
+Belege: `docs/06_RECHTSGRUNDLAGEN.md` Abschnitt B.4 (Grundsicherung, § 46a SGB XII), B.2 (Schülerbeförderung), B.7 (Musikschulen); Normen dort mit Fassung. Diese Datei ist die maßgebliche Definition für alle Teile (DOKUPRAXIS § 3).
+
+**Rechtsanspruch heißt nicht echte Pflicht.** Wo das Gesetz einen Anspruch gibt, der Kreis aber Hilfeform, Standard oder Preis mitbestimmt, gilt Pflicht mit Spielraum. Wichtigster Fall sind die **Hilfen zur Erziehung (36331)**: Steckbrief-Zusatz „Rechtsanspruch, Hebel nur über Preis und Hilfeform“ (Maßstäbe GG10, J1–J4).
 
 <details><summary>Weitere Details</summary>
 
@@ -27,6 +29,6 @@ Belege: `docs/06_RECHTSGRUNDLAGEN.md` Abschnitt B.4 (Grundsicherung, § 46a SGB 
 
 **Lesehilfe Normwortlaut** (aus R, Abschnitt 0.3): „hat … zu“, „ist verpflichtet“, „haben Anspruch“ binden das Ob. Unbestimmte Begriffe wie „angemessen“ oder „erforderlich“ binden das Ob, setzen aber kein beziffertes Niveau; der Umfang gilt dann als gestaltbar.
 
-**Hilfen zur Erziehung (36331): Pflicht mit Spielraum** (T20, 17.12.2026, nach Christians Regel „1:1 durchgereicht“; DOKUPRAXIS § 3). E-012 nannte sie „Pflicht ohne Spielraum“, weil der Rechtsanspruch nach § 27 SGB VIII den Umfang an den Einzelfallbedarf bindet. Die Kosten bestimmen aber Hilfeform (Pflegefamilie oder Heim) und Entgelte (§§ 78a ff. SGB VIII, verhandelbar). Zusatz im Steckbrief: „Rechtsanspruch, Hebel nur über Preis und Hilfeform“ (Maßstäbe GG10, J1–J4).
+**Herleitung HzE** (T20, 17.12.2026, nach Christians Regel „1:1 durchgereicht“): E-012 nannte sie „Pflicht ohne Spielraum“, weil der Rechtsanspruch nach § 27 SGB VIII den Umfang an den Einzelfallbedarf bindet. Die Kosten bestimmen aber Hilfeform (Pflegefamilie oder Heim) und Entgelte (§§ 78a ff. SGB VIII, verhandelbar). Diese Einstufung ersetzt für die Gesamtanalyse die Zuordnung aus E-012.
 
 </details>

@@ -23,7 +23,7 @@ Wir fragen bei jeder Aufgabe zweimal: Schreibt das Gesetz vor, **ob** der Kreis 
 
 ## Abgrenzung
 
-**Rechtsanspruch heißt nicht echte Pflicht.** Wo das Gesetz einen Anspruch gibt, der Kreis aber Hilfeform, Standard oder Preis mitbestimmt, gilt Pflicht mit Spielraum. Wichtigster Fall sind die **Hilfen zur Erziehung (36331)**: Steckbrief-Zusatz „Rechtsanspruch, Hebel nur über Preis und Hilfeform“ (Maßstäbe GG10, J1–J4).
+**Rechtsanspruch heißt nicht echte Pflicht.** Wo das Gesetz einen Anspruch gibt, der Kreis aber Hilfeform, Standard oder Preis mitbestimmt, gilt Pflicht mit Spielraum. Wichtigster Fall sind die **Hilfen zur Erziehung (36331)**: Steckbrief-Zusatz „Rechtsanspruch, Hebel nur über Preis und Hilfeform“ (Maßstäbe GG10, L1–L4, L6).
 
 <details><summary>Weitere Details</summary>
 

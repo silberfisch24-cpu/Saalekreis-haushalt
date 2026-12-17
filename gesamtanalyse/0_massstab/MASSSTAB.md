@@ -27,7 +27,7 @@ Quelle: Einstufung [E] T20.0 aus T16 (Abschnitt 3), T17, T18
 
 ## Prüfmaßstäbe
 
-Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, und bewertet sie in Schritt 7. Alle Maßstäbe sind Einstufung [E] von T20.0. ◇ = Grundlage bisher nur als Suchauszug gelesen; ohne Zeichen = am Original geprüft (17.12.2026, Fundstellen in `VERTIEFUNG.md`; Gesetze über R, `docs/06_RECHTSGRUNDLAGEN.md`).
+Drei Ebenen: GG und K gelten für jeden Bereich, S regelt, wer steuert und berichtet, L schreibt beides für die Leistungen mit Rechtsanspruch aus. Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, und bewertet sie in Schritt 7. Alle Maßstäbe sind Einstufung [E] von T20.0. ◇ = Grundlage bisher nur als Suchauszug gelesen; ohne Zeichen = am Original geprüft (17.12.2026, Fundstellen in `VERTIEFUNG.md`; Gesetze über R, `docs/06_RECHTSGRUNDLAGEN.md`).
 
 **GG – Gute Haushaltsführung** (aus T18, Abschnitt 3)
 - **GG1 Ehrlich planen.** Fortschreibung nach Trend und bisherigem Prognosefehler, nicht nach Wunsch; nicht auf steigende Einzahlungen hoffen. LRH LSA JB 2024 Teil 3
@@ -49,30 +49,35 @@ Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, u
 - **K5 Maßnahmen über den ganzen Zeitraum.** Eine Liste aller Maßnahmen bis zum Ausgleich, vom Kreistag beschlossen. MI-Hinweise HKK Nr. 1.3 (Anlage 2); Bayern BZ 2026
 - **K6 Landesrahmen einfordern.** Ohne Landesprogramm fehlt der stärkste Hebel; eine Forderung an das Land ist ein eigener Strang. [KI] (T16, Abschnitt 4)
 
-**J – Jugendhilfe** (aus T17; ergänzt GG6, GG7, GG10)
-- **J1 Fach- und Finanzcontrolling.** Kostenplanung je Hilfeplan und Bericht an den Kreistag; Voraussetzung für J2–J4. Wirkung anderswo noch nicht belegt. LK Stendal 767/2023; LVwA (Auflage Halle 2026); ◇ SRH 2017
-- **J2 Pflegefamilie vor Heim.** Pflegekinderdienst stärken und um Pflegeeltern werben; ein Heimplatz kostet ein Mehrfaches. LK Stendal 767/2023; ◇ LRH NI, Bielefeld
-- **J3 Entgelte und Auslastung verhandeln.** Am besten gemeinsam über den Landkreistag und den Rahmenvertrag nach § 78f SGB VIII. SRH JB 2024 (Sachsen); ◇ SRH 2017
-- **J4 Ambulant vor stationär.** Heim durch ambulante Hilfen ersetzen, wo der Bedarf es erlaubt. ◇ LRH LSA 2006
-- **J5 ASD-Personal bemessen.** Genug Zeit für Hilfeplanung, damit teure Hilfen nicht aus Zeitmangel gewählt werden. § 79 Abs. 3 SGB VIII; LK Stendal 767/2023; ◇ gpaNRW
-- **J6 Vorbeugung ist kein Sparbeitrag für 2028.** Frühe Hilfen und Sozialraum wirken, wenn überhaupt, erst nach Jahren. [KI] (T17)
-
 **S – Steuerung und Controlling in vier Stufen** (neu, Auftrag 17.12.; Rahmen: § 20, § 26 KomHVO)
 
 ![Ein Zahlenwerk, vier Stufen: Vorgaben nach unten, Prognosen nach oben](grafiken/0-01_2.svg)
 Quelle: § 20, § 26 KomHVO; MI-Hinweise HKK Nr. 1.3, 2; Stufen 2–4 Einstufung [E] T20.0
 
 - **S1 Kreistag: beschließt und kontrolliert.** Er beschließt Ausgleichsjahr und Maßnahmenliste selbst, erhält mehrmals im Jahr Ist und Prognose des Jahresergebnisses und jährlich den Umsetzungsbericht. Wenige Ziele und Kennzahlen je Teilhaushalt statt Zahlenfriedhof. Der Bericht ist Pflicht, die Prognose gute Praxis. § 26 KomHVO; MI-Hinweise HKK Nr. 1.3, 2; LK Limburg-Weilburg (Bericht alle vier Monate mit Prognose, seit 2022); HRH Kommunalbericht 2024; ◇ LK Lüneburg (Quartalsbericht an den Finanzausschuss)
-- **S2 Landrat: steuert das Ganze.** Er setzt Budgets und Ziele je Dezernat, verhängt Sperren mit messbarem Ziel, verlangt zu jeder Abweichung eine Gegenmaßnahme, sichert die Liquidität und unterrichtet den Kreistag sofort, wenn das Ergebnis kippt. Eine Vereinbarung Kreistag–Landrat mit jährlichem Erfüllungsbericht bindet beide. § 21, § 26 Abs. 2 KomHVO; LVwA (Auflage Halle 2026); LK Osterholz (Kontrakt 2006/2011); Leitfaden Steuerung BW 2016
+- **S2 Landrat: steuert das Ganze.** Er setzt Budgets und Ziele je Dezernat, verhängt Sperren mit messbarem Ziel (nicht für Rechtsansprüche, L6), verlangt zu jeder Abweichung eine Gegenmaßnahme, sichert die Liquidität und unterrichtet den Kreistag sofort, wenn das Ergebnis kippt. Eine Vereinbarung Kreistag–Landrat mit jährlichem Erfüllungsbericht bindet beide. § 21, § 26 Abs. 2 KomHVO; LVwA (Auflage Halle 2026); LK Osterholz (Kontrakt 2006/2011); Leitfaden Steuerung BW 2016
 - **S3 Dezernenten: bündeln und gegensteuern.** Controllinggespräch mit jedem Amt je Quartal, eine Seite je Dezernat mit Prognose und Gegenmaßnahmen. Kreis Pinneberg (Quartalsgespräche, Zielvereinbarungen); LK Meißen (Quartalsbericht an die Beigeordneten); ◇ KGSt
 - **S4 Amtsleiter: verantworten ihr Budget.** Monatlich Ist und Jahresprognose je Produkt, Abweichungen früh melden mit eigenem Vorschlag; in großen Ämtern (Jugend, Soziales) ein Fach- und Finanzcontrolling. Kreis Warendorf (Budgetregeln 2022: Budgetverantwortung, Meldepflicht, mindestens drei Stichtage); LK Stendal 767/2023; LK Meißen; gpaNRW; ◇ LK Peine (Prognose je Produktbudget)
 - **S5 Ein Zahlenwerk.** Alle Stufen arbeiten mit denselben Zahlen aus der Kosten- und Leistungsrechnung, nach oben verdichtet; produktbezogene Ziele und Kennzahlen sind Grundlage von Planung und Kontrolle. § 20 KomHVO; LRH LSA JB 2024 Teil 3, Sonderbericht 2020; Leitfaden Steuerung BW 2016; Kreis Pinneberg
+
+**L – Leistungen mit Rechtsanspruch** (Pflicht mit Spielraum: Hilfen zur Erziehung, Eingliederungshilfe, Hilfe zur Pflege, Schülerbeförderung u. ä.; Beispiel und Belege: Jugendhilfe aus T17)
+
+Hier gelten alle GG- und S-Punkte; jeder L-Punkt schreibt aus, was sie in diesen Bereichen bedeuten. Der Anspruch selbst ist fest, Hebel sind nur Preis, Menge, Leistungsform und Dauer (Abschnitt Abgrenzung in der Rechtsbindung).
+
+- **L1 Fallsteuerung mit Zahlen** (= GG8, S1, S4, S5). Fälle, Kosten je Fall, Laufzeiten und Abbrüche je Leistungsart und Träger monatlich im Amt auswerten, ein Fach- und Finanzcontrolling im Amt, ein eigener Abschnitt im Bericht an den Kreistag, Vergleich mit anderen Kreisen. Kennzahlen zeigen, wo man hinsehen muss; gesteuert wird über den Einzelfall. LK Stendal 767/2023 (Wirkung noch nicht belegt); LK Meißen; LVwA (Auflage Halle 2026: externe Kostenanalyse)
+- **L2 Günstigste geeignete Leistungsform** (= GG6, Menge). Ambulant vor stationär, in der Jugendhilfe Pflegefamilie vor Heim; ein Heimplatz kostet ein Mehrfaches. LK Stendal 767/2023; ◇ LRH LSA 2006, LRH NI; Übertragung auf andere Bereiche [E]
+- **L3 Preis verhandeln und prüfen** (= GG6, GG7). Entgelte mit Prüfrecht vereinbaren, Auslastung und Kostenansätze nachweisen lassen, mit Nachbarkreisen gemeinsam verhandeln, in der Jugendhilfe über den Rahmenvertrag nach § 78f SGB VIII. SRH JB 2024 (Sachsen); ◇ SRH 2017
+- **L4 Dauer steuern** (= GG8). Laufzeiten planen und überprüfen; schon ein Monat weniger je Fall wirkt spürbar. LK Stendal 767/2023
+- **L5 Fallpersonal bemessen, nicht pauschal kürzen** (= GG5, Ausnahme zu S2). Genug Zeit für Hilfeplanung, damit teure Leistungen nicht aus Zeitmangel gewählt werden; Wiederbesetzungssperren und Stellenabbau über Abgänge nehmen diese Stellen aus. § 79 Abs. 3 SGB VIII; LK Stendal 767/2023; ◇ gpaNRW
+- **L6 Keine Sperren, keine Wunschzahlen** (= GG10, GG1, Ausnahme zu S2). Haushaltssperren greifen bei Rechtsansprüchen nicht; Einsparungen kommen aus L1–L5. Vorbeugung und Sozialraum wirken, wenn überhaupt, erst nach Jahren und gehören nicht als Sparbeitrag in die Planung 2028. MI-Hinweise HKK Nr. 2.2; [KI] (T17)
 
 Wie die drei Rechtsbindungsstufen gemeint sind: `RECHTSBINDUNG.md`. Was am Original nachzulesen ist: `VERTIEFUNG.md`.
 
 <details><summary>Weitere Details</summary>
 
 **Herkunft.** Verdichtet aus `analysen/konsolidierung_vergleich/BERICHT.md` (T16), `analysen/jugendhilfe_konzepte/BERICHT.md` (T17) und `analysen/good_governance/BERICHT.md` (T18, PR #257). Fälle, Zahlen und Quellenlinks stehen dort und werden hier nicht wiederholt.
+
+**Umstellung J → L (17.12.2026).** Die frühere Gruppe J (nur Jugendhilfe) ist in L aufgegangen: J1 → L1, J2 und J4 → L2, J3 → L3, J5 → L5, J6 → L6; L4 ist neu.
 
 **Grenze.** T16–T18 konnten aus der Cloud keinen Volltext öffnen. Am 17.12.2026 wurden sieben der zehn Volltexte und die KomHVO am Original gelesen (`VERTIEFUNG.md`); wo ein Maßstab nur noch ◇-Quellen hat, gilt er als Prüfrichtung, nicht als Zitat. Korrekturen dabei: Der LK Stendal hat sein Jugendhilfe-Konzept 2023 beschlossen, eine Wirkung ist noch nicht belegt (die „stabilen Kosten“ betreffen die Zeit vor 2017). Die Bayern-Anforderungen sind Bedingung für Landeshilfen, kein allgemeiner Standard. Die Zahlen des Sächsischen Rechnungshofs betreffen Sachsen.
 

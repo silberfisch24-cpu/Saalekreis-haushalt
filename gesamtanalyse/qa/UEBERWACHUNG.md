@@ -10,7 +10,7 @@
 |---|---|---|---|
 | T20 Grundgerüst | #260 | grün | bei P; Inventar entfernt; Regel 11: nur Prüfhinweise |
 | T20.V Register | #261 | gelb | bestanden; vor Merge main hereinmergen (Inventardateien im Branch) |
-| T20.0 Maßstab | #262 | gelb | kleine Nachbesserung: IDs 0-01…0-03, Personenname in 2 Inhaltsdateien |
+| T20.0 Maßstab | #262 | grün | bestanden (3b5ca54), bei P |
 | T20.I Punkteliste | #264 | gelb | kleine Nachbesserung: Generator nach werkzeuge/, Teil 0 auf 3 Punkte, main-Merge |
 | T20.Q Qualität | #263 | grün | Prüfskript inkl. Regel 11, Protokolle, Überwachung |
 | T20.AB, T20.C, T20.D05 | – | – | Welle 2, noch nicht gestartet (T20.C wartet auf #258) |

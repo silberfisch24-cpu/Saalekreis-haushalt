@@ -11,8 +11,7 @@ quellenstand: teilweise
 
 Das Recht setzt der Kreisumlage keine feste Punktgrenze, sondern die Leistungsfähigkeit der Gemeinden: Höchstens 5 von 20 dürfen durch die Festsetzung im Neunjahresfenster unter drei ausgeglichene Jahre fallen.[^1] 10 Punkte auf einmal ab 2028 reißen diese Grenze 2030 mit 7 Gemeinden, dieselben 10 Punkte ab 2030 oder in Stufen bis 2032 halten sie ein [M]. „Nie über 10 Punkte“ ist eine politische Selbstbindung, die gegenüber den Gemeinden trägt und gegenüber der Aufsicht nur mit dem Nachweis, dass der Kreis zuerst seine Aufwandsseite ausschöpft [KI].
 
-![Je später die Erhöhung kommt, desto mehr Spielraum lässt das Gesetz](grafiken/4-03_1.svg)
-Quelle: HH2027_ANL3_ANH2 S. 1 (Salden der Gemeinden 2019–2027); HH2027_ANL3 S. 3 (Anteile); ab 2028 Median der Ist-Salden 2019–2025 [M].
+![Je später die Erhöhung kommt, desto mehr Spielraum lässt das Gesetz](grafiken/4-03_1.svg)[^13]
 
 ## Welche Grenzen das Recht setzt
 
@@ -111,3 +110,4 @@ Die Abwägung zum Haushalt 2027 stützt sich auf die Rechtsprechung von BVerwG u
 [^10]: Genehmigungsverfügung des Landesverwaltungsamts zum Haushalt 2026, S. 2–3 und 7.
 [^11]: Wert eines Hebesatzpunkts je Jahr aus Teil 6 Grundannahmen (Szenario a, Einnahmen wie bisher): 2028 2,56, 2030 3,02, 2032 3,26 Mio. EUR; dieselbe Reihe wie in den Teilen 1, 2 und C.
 [^12]: Landesverwaltungsamt Sachsen-Anhalt, Pressemitteilungen 22/2026 (26.01.2026, Salzlandkreis) und 78/2026 (08.05.2026, Burgenlandkreis); Mitteilung vom 12.05.2026 (Landkreis Harz).
+[^13]: Salden der Gemeinden 2019–2027: HH2027_ANL3_ANH2 S. 1; Anteile an der Kreisumlage: HH2027_ANL3 S. 3; ab 2028 Fortschreibung mit dem Median der Ist-Salden 2019–2025 [M].

@@ -1,0 +1,16 @@
+{
+ "id": "C-03",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "schluesselzuweisung_mio": {
+  "2025": 0.0,
+  "2026": 20.8,
+  "2027": 21.0,
+  "2028": 26.0,
+  "2029": 26.0,
+  "2030": 22.0
+ },
+ "beleg": "HH2027_T1 S. 765 (Konto 411101), über T12 out/konnexitaet.json",
+ "schluesselzuweisung_2024_mio": 21.9,
+ "beleg_2024": "T7 B19",
+ "fag_2027": "Übergangs-FAG 2027/2028 angekündigt, Änderung für 2027 liegt nicht vor (HH2027_T1 S. 27)"
+}

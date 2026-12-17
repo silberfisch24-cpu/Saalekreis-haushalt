@@ -27,3 +27,22 @@ B-09,2,"Welche Ansätze 2027 enthalten Einmalmaßnahmen, und in welcher Höhe?",
 B-10,1,"Kann der Vorbericht jede mehrjährige Aussage mit Kennzahl und Zieljahr versehen, damit sie im Folgejahr prüfbar ist?",B_gesamtlage/B-10_aussagen_gegen_zahlen.md
 B-11,1,"Wann liegen Ergebnisse der Organisationsuntersuchung vor, und mit welchem Stellenziel je Jahr?",B_gesamtlage/B-11_ankuendigungen_ohne_umsetzung.md
 B-11,2,Bitte das Eckpunktepapier 2022 und den Stand seiner Maßnahmen vorlegen.,B_gesamtlage/B-11_ankuendigungen_ohne_umsetzung.md
+C-01,1,"Welche Hebesätze legt die Verwaltung der Finanzplanung 2028 bis 2030 zugrunde, und wie wägt sie den Finanzbedarf der Gemeinden nach § 99 Abs. 3 KVG LSA ab?",C_risiken_szenarien/C-01_kreisumlage_hebesatz.md
+C-01,2,Wie viele Gemeinden hätten bei 5 oder 10 Punkten mehr im Neunjahresfenster weniger als drei ausgeglichene Salden?,C_risiken_szenarien/C-01_kreisumlage_hebesatz.md
+C-02,1,"Welche Kreisumlage je Gemeinde liegt dem Ansatz 2028 von 116,0 Mio. EUR zugrunde, und welche Gewerbesteuer Leunas 2026?",C_risiken_szenarien/C-02_leuna_effekt_2028.md
+C-02,2,"Enthält die höhere Schlüsselzuweisung 2028 (26,0 statt 21,0 Mio. EUR, S. 765) bereits den Ausgleich für den Leuna-Rückgang?",C_risiken_szenarien/C-02_leuna_effekt_2028.md
+C-03,1,"Wie ist die Schlüsselzuweisung 2028 von 26,0 Mio. EUR berechnet, und welche FAG-Fassung liegt zugrunde?",C_risiken_szenarien/C-03_finanzausgleich.md
+C-04,1,Für welche Aufgaben hat der Kreis einen Mehrbelastungsausgleich nach Art. 87 Abs. 3 Verf LSA geltend gemacht oder geprüft?,C_risiken_szenarien/C-04_konnexitaet.md
+C-04,2,"Welche Gemeinkosten rechnet die Verwaltung den übertragenen Aufgaben zu, wenn sie die Auftragskostenpauschale beurteilt?",C_risiken_szenarien/C-04_konnexitaet.md
+C-05,1,"Hat das Land die volle Kostenübernahme für 2026 und 2027 zugesagt, und wie groß war die Lücke im Ist 2025?",C_risiken_szenarien/C-05_asyl_pauschale.md
+C-06,1,Auf welcher Fallzahl und welchen Entgelten beruht der niedrigere Aufwand je stationärer Hilfe 2027?,C_risiken_szenarien/C-06_jugendhilfe_kostenrisiko.md
+C-06,2,Wie hoch ist der Aufwand der Hilfen zur Erziehung im Ist 2026 nach aktueller Hochrechnung?,C_risiken_szenarien/C-06_jugendhilfe_kostenrisiko.md
+C-07,1,"Welche der 51,3 Mio. EUR Übertrag sind vertraglich gebunden, welche könnten entfallen?",C_risiken_szenarien/C-07_investitionen_mittelabfluss.md
+C-07,2,Mit welcher Abflussquote rechnet die Verwaltung 2026 und 2027?,C_risiken_szenarien/C-07_investitionen_mittelabfluss.md
+C-08,1,"Für welche Vorhaben und bis wann sollen die freien 23,8 Mio. EUR eingesetzt werden?",C_risiken_szenarien/C-08_sondervermoegen.md
+C-09,1,Welchen Zinssatz und welchen Höchstbetrag für Liquiditätskredite legt die Verwaltung 2028 bis 2030 zugrunde?,C_risiken_szenarien/C-09_kredite_zinsen_ve.md
+C-09,2,Welche Verpflichtungsermächtigungen 2027 sind bereits durch Verträge gebunden?,C_risiken_szenarien/C-09_kredite_zinsen_ve.md
+C-10,1,"Mit welchen Maßnahmen begründet die Verwaltung, dass Personal und übrige Bereiche ab 2028 deutlich langsamer wachsen als im Ist?",C_risiken_szenarien/C-10_korrigierte_planung.md
+C-10,2,Warum enthält die Finanzplanung keine Risikovariante mit dem bisherigen Trend?,C_risiken_szenarien/C-10_korrigierte_planung.md
+C-11,1,Welches Jahr für den Haushaltsausgleich legt die Verwaltung dem Konsolidierungskonzept zum Haushalt 2028 zugrunde?,C_risiken_szenarien/C-11_ausgleichspfad_best_case.md
+C-11,2,"Welches jährliche Wachstum des Zuschussbedarfs hält die Verwaltung für steuerbar, und mit welchen Maßnahmen?",C_risiken_szenarien/C-11_ausgleichspfad_best_case.md

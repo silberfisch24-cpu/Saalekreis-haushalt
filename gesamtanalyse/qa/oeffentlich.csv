@@ -1,0 +1,11 @@
+muster,stufe,hinweis
+cmsg_[0-9A-Za-z]+,FEHLER,Chat-Kennung (Projektchat/Thread)
+claude\.ai/code/(session|project),FEHLER,Link auf Chat oder Session
+[\w.+-]+@[\w-]+\.[\w.]+,FEHLER,E-Mail-Adresse
+\bChristians?\b,INHALT,Personenname in Inhaltsdokument (geht an die Verwaltung) – neutral formulieren; in Steuerungsdateien erlaubt (T20 17.12.)
+\b(laut Chat|im Chat sagte|Chatzitat)\b,FEHLER,Chat-Zitat
+\b(Projektchat|Chatverlauf|Chat)\b,PRÜFEN,Chat-Bezug: nur als Quellenname ohne Zitat zulässig
+\b(sagte|meinte|schrieb|äußerte)\b,PRÜFEN,mögliches Gesprächszitat
+\b(Gespräch mit|telefonisch|persönlich|vertraulich|unter uns|privat)\b,PRÜFEN,persönlicher Vermerk?
+\b(Landrat|Dezernentin|Dezernent|Kämmerin|Kämmerer)\s+[A-ZÄÖÜ][a-zäöüß]+,PRÜFEN,Name hinter Funktionsbezeichnung
+\bMustermann\b,INHALT,Platzhaltername für den Regressionstest (steht für jeden Personennamen)

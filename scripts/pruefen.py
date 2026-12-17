@@ -64,6 +64,7 @@ gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_2.py
 gesamtanalyse/werkzeuge/erzeuge_5-00_1.py
+gesamtanalyse/werkzeuge/erzeuge_6.py
 gesamtanalyse/werkzeuge/erzeuge_ab.py
 gesamtanalyse/werkzeuge/erzeuge_c.py
 gesamtanalyse/werkzeuge/erzeuge_4-03.py

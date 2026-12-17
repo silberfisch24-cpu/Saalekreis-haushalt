@@ -9,7 +9,7 @@ massstab: [L1, L2, L3, L4, L5, L6, GG5, GG6, GG7, GG8, GG10]
 
 ## Kernaussage
 
-Bei Hilfen zur Erziehung, Eingliederungshilfe und ähnlichen Leistungen ist der Anspruch fest; steuern lassen sich Preis, Leistungsform, Dauer und die Qualität der Fallsteuerung. Rechnungshöfe und Vergleichsringe sehen genau dort den Hebel, nicht in Sperren oder pauschalen Kürzungen. Im Saalekreis treiben seit 2020 allein die Kosten je Fall den Anstieg, deshalb gehören Preis und Leistungsform nach vorn.
+Bei Hilfen zur Erziehung, Eingliederungshilfe und ähnlichen Leistungen ist der Anspruch fest; steuern lassen sich Preis, Leistungsform, Dauer und die Qualität der Fallsteuerung. Rechnungshöfe und Vergleichsringe sehen genau dort den Hebel, nicht in Sperren oder pauschalen Kürzungen. Im Saalekreis kam der Mehraufwand der Jugendhilfe von 2020 bis 2025 (12,5 Mio. €) vollständig aus höheren Kosten je Fall, die Fallzahl blieb in der Summe gleich; deshalb gehören Preis und Leistungsform nach vorn.[^8]
 
 ## Leitlinien
 
@@ -25,9 +25,13 @@ Wie diese Hebel in den Steckbriefen bewertet und gerechnet werden, regelt Teil 5
 
 ## Was das für den Saalekreis bedeutet
 
-Der Aufwand der zehn großen Hilfearten der Jugendhilfe stieg von 13,1 Mio. € (Ist 2016) auf 37,3 Mio. € (Ist 2025), seit 2020 allein über die Kosten je Fall.[^8] Am schnellsten wächst die Schulbegleitung in der Eingliederungshilfe.[^9] Preis, Leistungsform und Schulbegleitung stehen deshalb vorn [KI].
+Der Aufwand der zehn großen Hilfearten der Jugendhilfe stieg von 13,1 Mio. € (Ist 2016) auf 37,3 Mio. € (Ist 2025). Bis 2020 trugen mehr Fälle (6,0 Mio. €) und höhere Kosten je Fall (5,8 Mio. €) je etwa die Hälfte, von 2020 bis 2025 die Kosten je Fall den ganzen Anstieg (12,5 Mio. €) [R].[^8] Am schnellsten wächst die Schulbegleitung in der Eingliederungshilfe.[^9] Preis, Leistungsform und Schulbegleitung stehen deshalb vorn [KI].
 
 <details><summary>Weitere Details</summary>
+
+### Rechenweg
+
+- Zerlegung des Mehraufwands der zehn Hilfearten in Menge (Fallzahl) und Preis (Kosten je Fall), 2016–2020 und 2020–2025, übernommen aus T3 [R]: 2020–2025 Mehraufwand 12,5 Mio. € aus Kosten je Fall, Fallzahl in der Summe gleich (darin gegenläufig weniger ambulante Hilfen zur Erziehung und weniger stationäre Eingliederungshilfen).
 
 ### Begründung je Leitlinie
 
@@ -61,7 +65,7 @@ Der Aufwand der zehn großen Hilfearten der Jugendhilfe stieg von 13,1 Mio. € 
 [^5]: § 79 Abs. 3 SGB VIII; LK Stendal, Vorlage 767/2023 (externe Personalbemessung); con_sens (wie Fn. 1), S. 41; ◇ gpaNRW, Handlungsmöglichkeiten Hilfe zur Erziehung 2023.
 [^6]: § 27 KomHVO LSA; MI-Hinweise HKK Nr. 2.2; LVwA-Pressemitteilungen 2024–2026 (Sperren nur für nicht rechtlich verpflichtete und nicht unabweisbare Auszahlungen, z. B. Burgenlandkreis 53/2024, Salzlandkreis 22/2026).
 [^7]: con_sens (wie Fn. 1), S. 47–50 (Poolmodelle, Kooperation mit der Schule, qualifizierte Einzelfallsteuerung).
-[^8]: `analysen/jugendhilfe/BERICHT.md`, Abschnitt Kernaussage und 1 (REG_2020_HH_Plan_Textfassung S. 57–60, 645–658; HH2027_T1 S. 645).
+[^8]: `analysen/jugendhilfe/BERICHT.md`, Kernaussage Nr. 4 und Abschnitt 1 (Zerlegung Menge/Preis der zehn Hilfearten [R]) (REG_2020_HH_Plan_Textfassung S. 57–60, 645–658; HH2027_T1 S. 645).
 [^9]: HH2027_T1 S. 81, nach `analysen/rahmenvertraege/BERICHT.md`.
 [^10]: LK Stendal, Vorlage 767/2023 (siehe `gesamtanalyse/0_massstab/VERTIEFUNG.md`); con_sens (wie Fn. 1), S. 38, 61; Kreisverwaltung Germersheim, Pressemitteilung 02.10.2026.
 [^11]: Landesrahmenvertrag nach § 78f SGB VIII Sachsen-Anhalt (2001), Anlage 2 Teil A Nr. 6, § 6 Abs. 2; nach `analysen/rahmenvertraege/BERICHT.md` (Nachtrag, PR #295).

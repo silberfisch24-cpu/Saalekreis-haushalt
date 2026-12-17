@@ -1,17 +1,17 @@
 # Überwachung Gesamtanalyse
 
-> T20.Q, Stand 17.12.2026, 15:13 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
+> T20.Q, Stand 17.12.2026, 15:17 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
 
-**Kernaussage:** Alle vier Lieferungen der Welle 1 sind formgeprüft und nachgebessert (#261, #262, #264; #260 ist Steuerung). Alle drei Lieferungen sind bestanden und liegen bei P. Wer von #261 und #264 als Zweiter gemergt wird, muss main nachziehen und register.py neu laufen lassen. Die Grundsatzfragen sind entschieden, offen sind nur noch kleine Nachbesserungen.
+**Kernaussage:** Welle 1 ist fast abgeschlossen: Maßstab (#262) und Punkteliste (#264) sind gemergt. Das Register (#261) wartet nur noch auf den main-Merge und einen Neulauf von register.py. Welle 2 (Pilot Kultur, Datenlage) läuft; Formprüfung, sobald PRs kommen.
 
 ## Statusampel der Pakete
 
 | Paket | PR | Ampel | Stand |
 |---|---|---|---|
 | T20 Grundgerüst | #260 | grün | gemergt (Squash), Inventar nur im Projektordner |
-| T20.V Register | #261 | grün | bestanden (a2a7fb9), bei P; Zweiter von #261/#264 zieht main nach + register.py |
-| T20.0 Maßstab | #262 | grün | bestanden (3b5ca54), bei P |
-| T20.I Punkteliste | #264 | grün | bestanden (2cf95b6), bei P |
+| T20.V Register | #261 | gelb | bestanden; wartet auf main-Merge + register.py-Neulauf (nach #264) |
+| T20.0 Maßstab | #262 | grün | gemergt |
+| T20.I Punkteliste | #264 | grün | gemergt |
 | T20.Q Qualität | #263 | grün | Prüfskript inkl. Regel 11, Protokolle, Überwachung |
 | T20.AB, T20.C, T20.D05 | – | – | Welle 2, noch nicht gestartet (T20.C wartet auf #258) |
 

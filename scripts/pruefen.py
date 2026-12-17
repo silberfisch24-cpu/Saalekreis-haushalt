@@ -67,6 +67,7 @@ gesamtanalyse/werkzeuge/erzeuge_3-00_1.py
 gesamtanalyse/werkzeuge/erzeuge_4-00_1.py
 gesamtanalyse/werkzeuge/erzeuge_ab.py
 gesamtanalyse/werkzeuge/erzeuge_c.py
+gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
 gesamtanalyse/werkzeuge/register.py
 """.split()

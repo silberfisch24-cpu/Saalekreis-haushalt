@@ -73,9 +73,12 @@ Texte je Jahr: 2020: 55 · 2021: 60 · 2022: 7 · 2023: 60 · 2024: 7 · 2025: 5
 
 |  | EUR | Ergebnis 2018 | Plan 2019 | Plan 2020 |
 |---|---|---|---|---|
-|  | Teilabschluss | -4.153.892,44 | -4.409.700 | -4.735.200 |
-|  | Veterinär- und darunter: 122 Lebensmittelüberwachungsamt | -1.577.135,46 | -1.646.400 | -1.709.900 |
-|  | 414 Maßnahmen der Gesundheitspflege | -2.576.756,98 | -2.763.300 | -3.025.300 |
+|  |  | -4.153.892,44 | -4.409.700 | -4.735.200 |
+|  | Teilabschluss |  |  |  |
+|  | Veterinär- und darunter: 122 | -1.577.135,46 | -1.646.400 | -1.709.900 |
+|  | Lebensmittelüberwachungsamt |  |  |  |
+|  | 414 | -2.576.756,98 | -2.763.300 | -3.025.300 |
+|  | Maßnahmen der Gesundheitspflege |  |  |  |
 
 ### 2021
 

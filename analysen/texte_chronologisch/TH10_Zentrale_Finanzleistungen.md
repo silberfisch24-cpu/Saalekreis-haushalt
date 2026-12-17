@@ -49,7 +49,8 @@ Texte je Jahr: 2020: 19 · 2021: 20 · 2022: 3 · 2023: 20 · 2024: 4 · 2025: 2
 | in EUR | Ergebnis 2019 | Plan 2020 | Nachtrag 2020 | Veränderung |
 |---|---|---|---|---|
 |  |  |  |  | Veränderung |
-| 10 zentrale Finanzleistungen Erträge | 147.537.997,16 | 146.230.200 | 147.380.000 | 1.149.800 |
+| 10 | 147.537.997,16 | 146.230.200 | 147.380.000 |  |
+| zentrale Finanzleistungen Erträge |  |  |  | 1.149.800 |
 | Aufwendungen | 441.503,48 | 660.000 | 705.000 | 45.000 |
 | Budget - Zuschuss/Überschuss | 147.096.493,68 | 145.570.200 | 146.675.000 | 1.104.800 |
 

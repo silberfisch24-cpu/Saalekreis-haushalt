@@ -114,12 +114,19 @@ Texte je Jahr: 2020: 130 · 2021: 140 · 2022: 33 · 2023: 149 · 2024: 36 · 20
 
 |  | EUR | Ergebnis 2018 | Plan 2019 | Plan 2020 |
 |---|---|---|---|---|
-|  | Teilabschluss | -37.938.615,69 | -38.926.400 | -42.074.500 |
-|  | darunter: 341 Unterhaltsvorschussleistungen | -2.334.243,03 | -2.527.600 | -954.000 |
-|  | 361 Förderung von Kindern in | -13.777.893,26 | -15.102.600 | -15.803.800 |
-|  | Tageseinrichtungen und Tagespflege 362 Jugendarbeit | -649.481,00 | -833.600 | -748.000 |
-|  | 363 sonstige Leistungen der Kinder- und | -20.664.393,49 | -19.934.300 | -24.036.800 |
-|  | Familienhilfe 367 sonstige Einrichtungen der Kinder-, Jugend- und Familienhilfe | -512.604,91 | -528.300 | -531.900 |
+|  |  | -37.938.615,69 | -38.926.400 | -42.074.500 |
+|  | Teilabschluss |  |  |  |
+|  | darunter: 341 | -2.334.243,03 | -2.527.600 | -954.000 |
+|  | Unterhaltsvorschussleistungen |  |  |  |
+|  | 361 | -13.777.893,26 | -15.102.600 | -15.803.800 |
+|  | Förderung von Kindern in |  |  |  |
+|  | Tageseinrichtungen und Tagespflege 362 | -649.481,00 | -833.600 | -748.000 |
+|  | Jugendarbeit |  |  |  |
+|  | 363 | -20.664.393,49 | -19.934.300 | -24.036.800 |
+|  | sonstige Leistungen der Kinder- und |  |  |  |
+|  | Familienhilfe 367 | -512.604,91 | -528.300 | -531.900 |
+|  | sonstige Einrichtungen der Kinder-, |  |  |  |
+|  | Jugend- und Familienhilfe |  |  |  |
 
 - **2020** – Budget 7 Jugend _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 99, Teilhaushalt)_
 

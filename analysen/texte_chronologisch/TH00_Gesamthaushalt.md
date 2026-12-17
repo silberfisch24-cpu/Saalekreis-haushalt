@@ -889,32 +889,32 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Gemeinden / Verbandsgemeinden Gebietsstand: 01.01.2014 im Landkreis Saalekreis _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 7, Vorbericht)_
 
 
-|  | Gemeinden / Verbandsgemeinden |  | Gebietsstand: | 01.01.2014 |  |
+| Körperschaft |  | Mitgliedsgemeinden | Einwohner | Fläche | Dichte |
 |---|---|---|---|---|---|
-|  | im Landkreis Saalekreis |  |  |  |  |
-| Körperschaft |  | Mitgliedsgemeinden | Einwohner | Fläche | Dich |
-| EG | Stadt | Bad Dürrenberg | 11.643 | 36,15 | 322,0 |
-| EG | Goethestadt | Bad Lauchstädt | 8.783 | 85,37 | 102,8 |
-| EG | Stadt | Braunsbedra | 10.678 | 74,32 | 143,6 |
-| EG | Gemeinde | Kabelsketal | 8.828 | 51,00 | 173,1 |
-| EG | Stadt | Landsberg | 15.054 | 125,38 | 120,0 |
-| EG | Stadt | Leuna | 13.969 | 87,71 | 159,2 |
-| EG | Stadt | Merseburg | 34.080 | 53,76 | 633,9 |
-| EG | Stadt | Mücheln (Geiseltal) | 8.681 | 98,58 | 88,0 |
-| EG | Gemeinde | Petersberg | 9.504 | 102,68 | 92,5 |
-| EG | Stadt | Querfurt | 10.593 | 155,60 | 68,0 |
-| EG | Gemeinde | Salzatal | 11.425 | 109,38 | 104,4 |
-| EG | Gemeinde | Schkopau | 10.870 | 99,74 | 108,9 |
-| EG | Gemeinde | Teutschenthal | 12.850 | 90,63 | 141,7 |
-| EG | Stadt | Wettin-Löbejün | 9.828 | 127,11 | 77,3 |
-| VerbGem Weida-Land |  | Barnstädt | 995 | 18,22 | 54,6 |
-|  |  | Farnstädt | 1.504 | 27,13 | 55,4 |
-|  |  | Nemsdorf-Göhrendorf | 834 | 17,11 | 48,7 |
-|  |  | Obhausen | 2.240 | 37,34 | 59,9 |
-|  |  | Schraplau, Stadt | 1.073 | 7,06 | 151,9 |
-|  |  | Steigra | 1.150 | 29,65 | 38,7 |
-|  |  | Verband | 7.796 | 136,51 | 57,1 |
-| EG VerbGem Verbandsgemeinde | Einheitsgemeinde | Saalekreis | 184.582 Einwohner zum | 1.433,92 Fläche in qkm zum 31.12.2018 31.12.2018 | 128,7 |
+| EG | Stadt | Bad Dürrenberg | 11.643 | 36,15 | 322,07 |
+| EG | Goethestadt | Bad Lauchstädt | 8.783 | 85,37 | 102,88 |
+| EG | Stadt | Braunsbedra | 10.678 | 74,32 | 143,68 |
+| EG | Gemeinde | Kabelsketal | 8.828 | 51,00 | 173,10 |
+| EG | Stadt | Landsberg | 15.054 | 125,38 | 120,07 |
+| EG | Stadt | Leuna | 13.969 | 87,71 | 159,26 |
+| EG | Stadt | Merseburg | 34.080 | 53,76 | 633,93 |
+| EG | Stadt | Mücheln (Geiseltal) | 8.681 | 98,58 | 88,06 |
+| EG | Gemeinde | Petersberg | 9.504 | 102,68 | 92,56 |
+| EG | Stadt | Querfurt | 10.593 | 155,60 | 68,08 |
+| EG | Gemeinde | Salzatal | 11.425 | 109,38 | 104,45 |
+| EG | Gemeinde | Schkopau | 10.870 | 99,74 | 108,98 |
+| EG | Gemeinde | Teutschenthal | 12.850 | 90,63 | 141,79 |
+| EG | Stadt | Wettin-Löbejün | 9.828 | 127,11 | 77,32 |
+| VerbGem Weida-Land |  | Barnstädt | 995 | 18,22 | 54,61 |
+|  |  | Farnstädt | 1.504 | 27,13 | 55,44 |
+|  |  | Nemsdorf-Göhrendorf | 834 | 17,11 | 48,74 |
+|  |  | Obhausen | 2.240 | 37,34 | 59,99 |
+|  |  | Schraplau, Stadt | 1.073 | 7,06 | 151,98 |
+|  |  | Steigra | 1.150 | 29,65 | 38,79 |
+|  |  | Verband | 7.796 | 136,51 | 57,11 |
+|  |  | Saalekreis | 184.582 | 1.433,92 | 128,73 |
+| EG | Einheitsgemeinde |  |  | Fläche in qkm zum 31.12.2018 |  |
+| VerbGem Verbandsgemeinde |  |  | Einwohner zum | 31.12.2018 |  |
 
 - Querbudget 99-1 Personal _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 10, Vorbericht)_
 
@@ -1239,7 +1239,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 34, Vorbericht)_
 
 
-| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Spalte 6 | Erläuterung |
+| Produkt / Sachkonto |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
 | Bauernmuseum |  |  |  |  |  |  |  |  |
 | 25213-521100 |  | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | 7,0 | Allg. WE |
@@ -1266,8 +1266,9 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 35, Vorbericht)_
 
 
-| SK "Quer-Bunt" Querfurt |  |  |  |  |  |  |  |  |  |
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|---|
+| SK "Quer-Bunt" Querfurt |  |  |  |  |  |  |  |  |  |
 | 21611-521100 |  |  | 25,0 | 13,3 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
 |  |  |  | 0,0 | 0,0 | 0,0 | 6,0 | 0,0 | 0,0 | Bodenbelagsarbeiten R109, Sekretariat |
 |  |  |  | 0,0 | 1,0 | 1,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
@@ -1314,8 +1315,9 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 36, Vorbericht)_
 
 
-| SK "August Bebel" Leuna |  |  |  |  |  |  |  |  |
+| Produkt / Sachkonto |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
+| SK "August Bebel" Leuna |  |  |  |  |  |  |  |  |
 | 21615-521100 |  | 18,0 | 15,4 | 15,4 | 15,4 | 15,4 | 15,4 | Allg. WE |
 |  |  | 4,0 | 0,0 | 0,0 | 0,0 | 0,0 | 15,0 | Prüfung der ortsfesten elektrischen Anlage |
 |  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
@@ -1354,8 +1356,9 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 37, Vorbericht)_
 
 
-| SK "Albrecht Dürer" Merseburg |  |  |  |  |  |  |  |  |
+| Produkt / Sachkonto |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
+| SK "Albrecht Dürer" Merseburg |  |  |  |  |  |  |  |  |
 | 21620-521100 |  | 14,4 | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 | Allg. WE |
 |  |  | 2,7 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Erneuerung Rauchmelder |
 |  |  | 0,0 | 1,5 | 1,5 | 0,0 | 0,0 | 0,0 | Sicherung Fenster |
@@ -1393,7 +1396,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 38, Vorbericht)_
 
 
-| SK "Albrecht Dürer" Merseburg |  |  |  |  |  |  |  |  |
+| Produkt / Sachkonto |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
 |  | 21624-521100 gesamt | 55,0 | 43,4 | 43,4 | 43,4 | 43,4 | 96,4 | Wartung baulicher Anlagen + Erhöhung Wartung Dach |
 | 21624-521101 |  | 0,0 | 15,5 | 15,5 | 17,5 | 17,5 | 17,5 | inkl. Sporthalle (2,0 / ab 2021 4,0 T€) |
@@ -1430,8 +1433,10 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 39, Vorbericht)_
 
 
-|  |  |  |  |  |  |  |  |  | Fettabscheider (15,0 T€) zzgl. Lüftung (20,0 T€) zzgl. Planung (10 |
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|---|
+| 21712-521102 - Haus 1 |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | Fettabscheider (15,0 T€) zzgl. Lüftung (20,0 T€) zzgl. Planung (10 |
 |  | 21712-521102-01.0142 |  | 45,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | T€) |
 |  | 21712-521102-01.0242 |  | 275,0 | 245,0 | 245,0 | 0,0 | 0,0 | 0,0 | H1 - Brandschutz Restleistungen / |
 |  |  |  | 135,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | H2 - Brandschutz Restleistungen |
@@ -1461,135 +1466,116 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 |  |  | 21714-521100 gesamt | 75,0 | 51,0 | 51,0 | 67,4 | 51,3 | 56,5 |  |
 | 21714-521101 |  |  | 0,0 | 31,0 | 31,0 | 31,0 | 31,0 | 31,0 | Wartung baulicher Anlagen + Wartung Lüftung |
 
-- 21714-521102 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 40, Vorbericht)_
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 40, Vorbericht)_
 
-  > ```
-  > 21714-521102
-  >        21714-521102-01.0244             60,0     0,0     0,0     0,0    0,0    0,0   Entwässerungskanäle Haus V
-  >                                                                                     Umsetzung Brandschutzmaßnahmen; FUR Physik, Chemie +
-  >        21714-521102-01.0344            100,0   850,0   850,0     0,0    0,0    0,0
-  >                                                                                    Sanitäranlage Haus V
-  >        21714-521102-01.0544             50,0    50,0     0,0   103,5    0,0    0,0 Bauabschnitt 2.0 - Inspektorwohnhaus Oberburg
-  >        21714-521102-01.0744              0,0     0,0     0,0    50,0    0,0    0,0 Schaden an der Terasse am Burg-Cafe
-  >                  21714-521102 gesamt   210,0   900,0   850,0   153,5    0,0    0,0
-  > Gymnasium Landsberg
-  > 21715-521100                            40,0    30,0    30,0    30,0   30,0   30,0   Allg. WE
-  >                                                                                     baubegleitend Ausbau Datennetz: Abtrennung Serverraum,
-  >                                          0,0    25,0    25,0     0,0    0,0    0,0
-  >                                                                                    Kabeltrassen in Fluren
-  >                                                                                     Orientierungssystem für Raumtüren, Flure, Treppenräume und
-  >                                          0,0     0,0     0,0    10,0    0,0    0,0
-  >                                                                                    Eingänge
-  >                                          0,0     0,0     0,0     0,0   17,0    0,0   Erneuerung FB-Belag und Estrich im Chemieraum 010
-  >                                          0,0     0,0     0,0     2,5    0,0    0,0   Tausch Akku Si.-Beleuchtung
-  >                                          0,0     0,0     0,0     0,0    0,7    0,0   Blitzschutzprüfung
-  >                                          0,0     0,0     0,0     0,0    8,0    0,0   Prüfung der ortsfesten elektrischen Anlage
-  >                 21715-521100 gesamt     40,0    55,0    55,0    42,5   55,7   30,0
-  > 21715-521101                             0,0    10,7    10,7    10,7   10,7   11,0   Wartung baulicher Anlagen + EMA (700 €)
-  > 21715-521102
-  >        21715-521102-01.0145            120,0     0,0     0,0     0,0    0,0    0,0   Ertüchtigung Abluftanlage Mensaküche ab 2019 investiv
-  >        21715-521102-01.0245              0,0    50,0    50,0   215,0    0,0    0,0   Schallschutzgutachten/Planung/Ausführung Schallschutz
-  >        21715-521102-01.0345              0,0    70,0    70,0     0,0    0,0    0,0   Sonnenschutzfolie in Fluren DG, Foyer EG und 1. OG
-  >
-  >                 21715-521102 gesamt    120,0   120,0   120,0   215,0    0,0    0,0
-  > Gemeinschaftsschule
-  > "J.G. Borlach" Bad Dürrenberg           30,0    10,6    10,6    10,6   10,6   10,6   Allg. WE
-  > 21911-521100                            10,0     0,0     0,0    10,0    0,0    0,0   Rauchmelder
-  >                                          0,0     0,0     0,0     0,0    0,0    0,8   Blitzschutzprüfung
-  >                                          0,0     0,0     0,0     0,0    0,0   13,5   Prüfung der ortsfesten elektrischen Anlage
-  >                 21911-521100 gesamt     40,0    10,6    10,6    20,6   10,6   24,9
-  > 21911-521101                             0,0    19,6    19,6    19,6   19,6   19,6   Wartung baulicher Anlagen + EMA (200 €)
-  > 21911-521102                                                                         Planung und Herrichtung für Containerstellung zur
-  >        21911.521102-01.0246            215,0     0,0     0,0     0,0    0,0    0,0   Absicherung des Unterrichts ab 2019 investiv
-  >                                                                                                                                                  40
-  > ```
 
-- Gemeinschaftsschule _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 41, Vorbericht)_
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| 21714-521102 |  |  |  |  |  |  |  |  |  |
+|  | 21714-521102-01.0244 |  | 60,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Entwässerungskanäle Haus V Umsetzung Brandschutzmaßnahmen; FUR Physik, Chemie + |
+|  | 21714-521102-01.0344 |  | 100,0 | 850,0 | 850,0 | 0,0 | 0,0 | 0,0 | Sanitäranlage Haus V |
+|  | 21714-521102-01.0544 |  | 50,0 | 50,0 | 0,0 | 103,5 | 0,0 | 0,0 | Bauabschnitt 2.0 - Inspektorwohnhaus Oberburg |
+|  | 21714-521102-01.0744 |  | 0,0 | 0,0 | 0,0 | 50,0 | 0,0 | 0,0 | Schaden an der Terasse am Burg-Cafe |
+|  |  | 21714-521102 gesamt | 210,0 | 900,0 | 850,0 | 153,5 | 0,0 | 0,0 |  |
+| Gymnasium Landsberg |  |  |  |  |  |  |  |  |  |
+| 21715-521100 |  |  | 40,0 | 30,0 | 30,0 | 30,0 | 30,0 | 30,0 | Allg. WE baubegleitend Ausbau Datennetz: Abtrennung Serverraum, |
+|  |  |  | 0,0 | 25,0 | 25,0 | 0,0 | 0,0 | 0,0 | Kabeltrassen in Fluren |
+|  |  |  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Orientierungssystem für Raumtüren, Flure, Treppenräume und Eingänge |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 17,0 | 0,0 | Erneuerung FB-Belag und Estrich im Chemieraum 010 |
+|  |  |  | 0,0 | 0,0 | 0,0 | 2,5 | 0,0 | 0,0 | Tausch Akku Si.-Beleuchtung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,7 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 8,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21715-521100 gesamt | 40,0 | 55,0 | 55,0 | 42,5 | 55,7 | 30,0 |  |
+| 21715-521101 |  |  | 0,0 | 10,7 | 10,7 | 10,7 | 10,7 | 11,0 | Wartung baulicher Anlagen + EMA (700 €) |
+| 21715-521102 | 21715-521102-01.0145 |  | 120,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ertüchtigung Abluftanlage Mensaküche ab 2019 investiv |
+|  | 21715-521102-01.0245 |  | 0,0 | 50,0 | 50,0 | 215,0 | 0,0 | 0,0 | Schallschutzgutachten/Planung/Ausführung Schallschutz |
+|  | 21715-521102-01.0345 |  | 0,0 | 70,0 | 70,0 | 0,0 | 0,0 | 0,0 | Sonnenschutzfolie in Fluren DG, Foyer EG und 1. OG |
+|  |  | 21715-521102 gesamt | 120,0 | 120,0 | 120,0 | 215,0 | 0,0 | 0,0 |  |
+| Gemeinschaftsschule |  |  |  |  |  |  |  |  |  |
+| "J.G. Borlach" Bad Dürrenberg |  |  | 30,0 | 10,6 | 10,6 | 10,6 | 10,6 | 10,6 | Allg. WE |
+| 21911-521100 |  |  | 10,0 | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Rauchmelder |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,8 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 13,5 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21911-521100 gesamt | 40,0 | 10,6 | 10,6 | 20,6 | 10,6 | 24,9 |  |
+| 21911-521101 |  |  | 0,0 | 19,6 | 19,6 | 19,6 | 19,6 | 19,6 | Wartung baulicher Anlagen + EMA (200 €) Planung und Herrichtung für Containerstellung zur |
+| 21911-521102 | 21911.521102-01.0246 |  | 215,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Absicherung des Unterrichts ab 2019 investiv |
 
-  > ```
-  > Gemeinschaftsschule
-  > "Goethe-Schule Bad Lauchstädt"       27,9   20,8   20,8   20,8   20,8   20,8   Allg. WE
-  > 21912-521100                         10,0    0,0    0,0    0,0    0,0    0,0   H2 - 2. baul. Rettungsweg
-  >                                      40,0   40,0   40,0    0,0    0,0    0,0   H1 - Sanierung Kellerbereich wegen Brandschutz
-  >                                       0,0    0,0    0,0   15,0    0,0    0,0   H1 - Parkett aufarbeiten 4 Kl. Räume
-  >                                       0,0    0,0    0,0    0,4    0,3    0,0   Blitzschutzprüfung (Haus 1 + 2 + TH)
-  >                                       0,0    0,0    0,0    0,0   21,0    0,0   H1 - Malerarbeiten 8 Klassenräume
-  >                                       0,0    0,0    0,0    0,0   28,0    0,0   H1 - Bodenbelagsarbeiten 5 Klassenräume
-  >                                       0,0    0,0    0,0    0,0   12,0    0,0   Prüfung der ortsfesten elektrischen Anlage
-  >                21912-521100 gesamt   77,9   60,8   60,8   36,2   82,1   20,8
-  > 21912-521101                          0,0    7,5    7,5    7,5    7,5    7,5 Wartung baulicher Anlagen + EMA (400 €)
-  > 21912-521102
-  >        21912-521102.01.0547           0,0    0,0    0,0    0,0   80,0    0,0   Haus 2 - Abdichtung Keller Cafeteria
-  >                21912-521102 gesamt    0,0    0,0    0,0    0,0   80,0    0,0
-  > Schule am Südpark FS (L) Merseburg
-  > 22111-521100                         18,0   13,7   13,7   13,7   13,7   13,7   Allg. WE
-  >                                       0,0    0,0    0,0   10,0    0,0    0,0   Außenjalousie Fachkabinette (Chemie, Technik, Kunst)
-  >                                       0,0    6,5    6,5    0,0    0,0    0,0   Prüfung der ortsfesten elektrischen Anlage / Bliltzschutzprüfung
-  >                                       0,0    0,0    0,0    0,0   30,0    0,0   Technikraum erweitern
-  >                22111-521100 gesamt   18,0   20,2   20,2   23,7   43,7   13,7
-  > 22111-521101                          0,0    4,5    4,5    4,5    4,5    4,5 Wartung baulicher Anlagen + EMA (200 €)
-  >
-  > 22111-521102
-  >                                                                                Sanierung Sporthalle - 800,0 T€
-  >        22111-521102.01.0248           0,0    0,0    0,0    0,0    0,0    0,0   2025 = 260,0 T€ / 2026 = 250,0 T€ / 2027 = 250,0T€)
-  > Anne-Frank-Schule Gutenberg
-  > 22114-521100                         20,0   10,0   10,0   20,0   20,0    0,0   Allg. WE, Schule voraussichtlich geschlossen ab Mitte 2020
-  >                                      50,0    0,0   49,4   10,0    0,0    0,0   Brandschutzertüchtigung
-  >                                       0,0    0,0    0,0   60,0    0,0    0,0   Einbau Si-Beleuchtung inkl. Mängelbeseitigung E-Verteilungen
-  >                                       0,0    0,5    0,5    0,0    0,0    0,0   Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung
-  >                22114-521100 gesamt   70,0   10,5   59,9   90,0   20,0    0,0
-  > 22114-521101                          0,0    0,9    0,9    0,0    0,0    0,0 Wartung baulicher Anlagen + EMA (300 €)
-  >                                                                                                                                               41
-  > ```
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 41, Vorbericht)_
 
-- FS "Heinrich Kielhorn" Großkayna _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 42, Vorbericht)_
 
-  > ```
-  > FS "Heinrich Kielhorn" Großkayna
-  > 22116-521100                           18,0   12,6   12,6   12,6   12,6   12,6   Allg. WE
-  >                                         0,0   15,0   15,0    0,0    0,0    0,0   Ballfangzaun
-  >                                         0,0    0,0    0,0    0,0    0,3    4,0   Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung
-  >                                         0,0    0,0    0,0    0,0    0,0   30,0   Malerbeiten Flure / Treppenhaus
-  > Merseburg                              18,0   12,6   12,6   12,6   12,6   12,6   Allg. WE (Umbau Standort L-Mücheln)
-  > 22116-521100                            0,0    0,0    0,0    0,0    4,0    0,8   Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung
-  > Mücheln                                 0,0   10,0   10,0   15,0   15,0   15,0   Allg. WE
-  > 22116-521100                            0,0    3,0    3,0    3,5    3,5    4,0   Prüfung der ortsfesten elektrischen Anlage (jrl.)
-  >                                         0,0    0,4    0,4    0,0    0,0    0,0   Blitzschutzprüfung
-  >                 22116-521100 gesamt    36,0   53,6   53,6   43,7   48,0   79,0
-  > 22116-521101                            0,0    7,7    7,7    7,7    7,7    7,7   Wartung baulicher Anlagen - G-Großkayna
-  >                                         0,0    7,6    7,6    7,6    7,6    7,6   Wartung baul. Anl. - G-MER + Wartung Rasenfläche
-  >                                         0,0    3,2    3,2    3,2    3,2    3,2   Wartung baulicher Anlagen - Mücheln
-  >                       22116-521101      0,0   18,5   18,5   18,5   18,5   18,5
-  > 22116-521102 - G-Großkayna
-  >         22116-521102-01.0250            0,0   40,0   40,0    0,0    0,0    0,0   Sanierung Garagen
-  >         22116-521102-01.0350          215,0    0,0    0,0    0,0    0,0    0,0   Herrichten Erschließen Container 2019-2021
-  >                 22116-521102 gesamt   215,0   40,0   40,0    0,0    0,0    0,0
-  > Regenbogenschule Landsberg
-  > 22117-521100                           22,5   16,7   16,7   16,7   16,7   16,7   Allg. WE inklusive Therapiebad (5,0 T€)
-  >                                         0,0    0,0    0,0    3,5    0,0    0,0   Wechsel Aktivkohle Ozonfilter
-  >                                         0,0    0,0    0,0    2,5    0,0    0,0   Akkutausch Si.-Beleuchtung
-  >                                                                                 Orientierungssystem für Raumtüren, Flure, Treppenräume und
-  >                                         0,0    0,0    0,0    5,0    0,0    0,0
-  >                                                                                Eingänge
-  >                                         0,0    0,0    0,0    0,0    0,5    0,0 Blitzschutzprüfung
-  >                                         0,0    0,0    0,0    0,0    5,5    0,0   Prüfung der ortsfesten elektrischen Anlage
-  >                 22117-521100 gesamt    22,5   16,7   16,7   27,7   22,7   16,7
-  > 22117-521101                            0,0   11,5   11,5   11,5   11,5   11,5   Wartung baulicher Anlagen + EMA (700 €)
-  > 22117-521102
-  >         22117-521102-01.0151          130,0   35,0    2,6    0,0    0,0    0,0  Erneuerung Fußgängerrampe (Haupteingang)
-  >         22117-521102-01.0251            0,0   10,0   10,0   70,0    0,0    0,0  Schallschutzgutachten/Planung + Ausführung Schallschutz
-  >         22117-521102-01.0351            0,0    0,0    0,0    0,0   25,0    0,0  Fußgängerrampe am Therapiebadnotausgang
-  >                                                                                 Fliesenerneuerung Becken und 1m umlaufend mit Planungsvorlauf 1
-  >         22117-521102-01.0451            0,0    0,0    0,0    0,0    0,0   20,0
-  >                                                                                Jahr
-  >                 22117-521102 gesamt   130,0   45,0   12,6   70,0   25,0   20,0
-  >                                                                                                                                              42
-  > ```
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| Gemeinschaftsschule |  |  |  |  |  |  |  |  |  |
+| "Goethe-Schule Bad Lauchstädt" |  |  | 27,9 | 20,8 | 20,8 | 20,8 | 20,8 | 20,8 | Allg. WE |
+| 21912-521100 |  |  | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | H2 - 2. baul. Rettungsweg |
+|  |  |  | 40,0 | 40,0 | 40,0 | 0,0 | 0,0 | 0,0 | H1 - Sanierung Kellerbereich wegen Brandschutz |
+|  |  |  | 0,0 | 0,0 | 0,0 | 15,0 | 0,0 | 0,0 | H1 - Parkett aufarbeiten 4 Kl. Räume |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,4 | 0,3 | 0,0 | Blitzschutzprüfung (Haus 1 + 2 + TH) |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 21,0 | 0,0 | H1 - Malerarbeiten 8 Klassenräume |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 28,0 | 0,0 | H1 - Bodenbelagsarbeiten 5 Klassenräume |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 12,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 21912-521100 gesamt | 77,9 | 60,8 | 60,8 | 36,2 | 82,1 | 20,8 |  |
+| 21912-521101 |  |  | 0,0 | 7,5 | 7,5 | 7,5 | 7,5 | 7,5 | Wartung baulicher Anlagen + EMA (400 €) |
+| 21912-521102 | 21912-521102.01.0547 |  | 0,0 | 0,0 | 0,0 | 0,0 | 80,0 | 0,0 | Haus 2 - Abdichtung Keller Cafeteria |
+|  |  | 21912-521102 gesamt | 0,0 | 0,0 | 0,0 | 0,0 | 80,0 | 0,0 |  |
+| Schule am Südpark FS (L) Merseburg |  |  |  |  |  |  |  |  |  |
+| 22111-521100 |  |  | 18,0 | 13,7 | 13,7 | 13,7 | 13,7 | 13,7 | Allg. WE |
+|  |  |  | 0,0 | 0,0 | 0,0 | 10,0 | 0,0 | 0,0 | Außenjalousie Fachkabinette (Chemie, Technik, Kunst) |
+|  |  |  | 0,0 | 6,5 | 6,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage / Bliltzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | 0,0 | Technikraum erweitern |
+|  |  | 22111-521100 gesamt | 18,0 | 20,2 | 20,2 | 23,7 | 43,7 | 13,7 |  |
+| 22111-521101 |  |  | 0,0 | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 | Wartung baulicher Anlagen + EMA (200 €) |
+| 22111-521102 | 22111-521102.01.0248 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Sanierung Sporthalle - 800,0 T€ 2025 = 260,0 T€ / 2026 = 250,0 T€ / 2027 = 250,0T€) |
+| Anne-Frank-Schule Gutenberg |  |  |  |  |  |  |  |  |  |
+| 22114-521100 |  |  | 20,0 | 10,0 | 10,0 | 20,0 | 20,0 | 0,0 | Allg. WE, Schule voraussichtlich geschlossen ab Mitte 2020 |
+|  |  |  | 50,0 | 0,0 | 49,4 | 10,0 | 0,0 | 0,0 | Brandschutzertüchtigung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Einbau Si-Beleuchtung inkl. Mängelbeseitigung E-Verteilungen |
+|  |  |  | 0,0 | 0,5 | 0,5 | 0,0 | 0,0 | 0,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  |  | 22114-521100 gesamt | 70,0 | 10,5 | 59,9 | 90,0 | 20,0 | 0,0 |  |
+| 22114-521101 |  |  | 0,0 | 0,9 | 0,9 | 0,0 | 0,0 | 0,0 | Wartung baulicher Anlagen + EMA (300 €) |
+
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 42, Vorbericht)_
+
+
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| FS "Heinrich Kielhorn" Großkayna |  |  |  |  |  |  |  |  |  |
+| 22116-521100 |  |  | 18,0 | 12,6 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE |
+|  |  |  | 0,0 | 15,0 | 15,0 | 0,0 | 0,0 | 0,0 | Ballfangzaun |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,3 | 4,0 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | Malerbeiten Flure / Treppenhaus |
+| Merseburg |  |  | 18,0 | 12,6 | 12,6 | 12,6 | 12,6 | 12,6 | Allg. WE (Umbau Standort L-Mücheln) |
+| 22116-521100 |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 4,0 | 0,8 | Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung |
+| Mücheln |  |  | 0,0 | 10,0 | 10,0 | 15,0 | 15,0 | 15,0 | Allg. WE |
+| 22116-521100 |  |  | 0,0 | 3,0 | 3,0 | 3,5 | 3,5 | 4,0 | Prüfung der ortsfesten elektrischen Anlage (jrl.) |
+|  |  |  | 0,0 | 0,4 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  | 22116-521100 gesamt | 36,0 | 53,6 | 53,6 | 43,7 | 48,0 | 79,0 |  |
+| 22116-521101 |  |  | 0,0 | 7,7 | 7,7 | 7,7 | 7,7 | 7,7 | Wartung baulicher Anlagen - G-Großkayna |
+|  |  |  | 0,0 | 7,6 | 7,6 | 7,6 | 7,6 | 7,6 | Wartung baul. Anl. - G-MER + Wartung Rasenfläche |
+|  |  |  | 0,0 | 3,2 | 3,2 | 3,2 | 3,2 | 3,2 | Wartung baulicher Anlagen - Mücheln |
+|  |  | 22116-521101 | 0,0 | 18,5 | 18,5 | 18,5 | 18,5 | 18,5 |  |
+| 22116-521102 - G-Großkayna | 22116-521102-01.0250 |  | 0,0 | 40,0 | 40,0 | 0,0 | 0,0 | 0,0 | Sanierung Garagen |
+|  | 22116-521102-01.0350 |  | 215,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Herrichten Erschließen Container 2019-2021 |
+|  |  | 22116-521102 gesamt | 215,0 | 40,0 | 40,0 | 0,0 | 0,0 | 0,0 |  |
+| Regenbogenschule Landsberg |  |  |  |  |  |  |  |  |  |
+| 22117-521100 |  |  | 22,5 | 16,7 | 16,7 | 16,7 | 16,7 | 16,7 | Allg. WE inklusive Therapiebad (5,0 T€) |
+|  |  |  | 0,0 | 0,0 | 0,0 | 3,5 | 0,0 | 0,0 | Wechsel Aktivkohle Ozonfilter |
+|  |  |  | 0,0 | 0,0 | 0,0 | 2,5 | 0,0 | 0,0 | Akkutausch Si.-Beleuchtung Orientierungssystem für Raumtüren, Flure, Treppenräume und |
+|  |  |  | 0,0 | 0,0 | 0,0 | 5,0 | 0,0 | 0,0 | Eingänge |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 5,5 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 22117-521100 gesamt | 22,5 | 16,7 | 16,7 | 27,7 | 22,7 | 16,7 |  |
+| 22117-521101 |  |  | 0,0 | 11,5 | 11,5 | 11,5 | 11,5 | 11,5 | Wartung baulicher Anlagen + EMA (700 €) |
+| 22117-521102 | 22117-521102-01.0151 |  | 130,0 | 35,0 | 2,6 | 0,0 | 0,0 | 0,0 | Erneuerung Fußgängerrampe (Haupteingang) |
+|  | 22117-521102-01.0251 |  | 0,0 | 10,0 | 10,0 | 70,0 | 0,0 | 0,0 | Schallschutzgutachten/Planung + Ausführung Schallschutz |
+|  | 22117-521102-01.0351 |  | 0,0 | 0,0 | 0,0 | 0,0 | 25,0 | 0,0 | Fußgängerrampe am Therapiebadnotausgang Fliesenerneuerung Becken und 1m umlaufend mit Planungsvorlauf 1 |
+|  | 22117-521102-01.0451 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 20,0 | Jahr |
+|  |  | 22117-521102 gesamt | 130,0 | 45,0 | 12,6 | 70,0 | 25,0 | 20,0 |  |
 
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 43, Vorbericht)_
 
 
-| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Spalte 6 | Erläuterung |
+| Produkt / Sachkonto |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
 | BBS II Landkreis Saalekreis Leuna |  |  |  |  |  |  |  |  |
 | 23111-521100 |  | 63,9 | 46,6 | 46,6 | 46,6 | 46,6 | 46,6 | Allg. WE, Fenster |
@@ -1626,7 +1612,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 44, Vorbericht)_
 
 
-| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Spalte 6 | Erläuterung |
+| Produkt / Sachkonto |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
 | Musikschule Querfurt |  |  |  |  |  |  |  |  |
 | 26312-521100 |  | 10,1 | 10,5 | 10,5 | 10,5 | 10,5 | 10,5 | Allg. WE |
@@ -1661,85 +1647,73 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 |  | 42412-521100 gesamt | 18,0 | 22,5 | 22,5 | 12,0 | 12,0 | 15,0 |  |
 | 42412-521101 |  | 0,0 | 3,5 | 3,5 | 3,5 | 3,5 | 3,5 | Wartung baulicher Anlagen |
 
-- Turnhalle Dürerstraße Merseburg _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 45, Vorbericht)_
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 45, Vorbericht)_
 
-  > ```
-  > Turnhalle Dürerstraße Merseburg
-  >
-  > 42413-521100                         11,7   10,0   10,0    10,0   10,0    10,0   Allg. WE
-  >                                       0,0   52,0   52,0     0,0    0,0     0,0   außerplanmäßige Notreparaturen gem. Objektbegehung
-  >                                       0,0    0,0    0,0     0,0    0,5     0,0   Blitzschutzprüfung
-  >                                       0,0    0,0    0,0     0,0    0,0     4,0   Prüfung der ortsfesten elektrischen Anlage
-  >                42413-521100 gesamt   11,7   62,0   62,0    10,0   10,5    14,0
-  > 42413-521101                          0,0    3,9    3,9     3,9    3,9     3,9   Wartung baulicher Anlagen + EMA (200 €)
-  >
-  > Mehrzweckhalle Wettin
-  >
-  > 42414-521100                         30,0   24,2   24,2    24,2   24,2    24,2   Allg. WE
-  >                                      20,0    0,0    0,0     0,0    0,0     0,0  Austausch Duscharmaturen
-  >                                                                                 Prüfung Brandschutzkonzept zur Nutzung und eventuelle Umbauten
-  >                                       0,0   30,0   30,0    50,0    0,0     0,0 in 2020 - eventuell kann man da auch die Nutzungsverbesserung
-  >                                                                                prüfen
-  >                                       0,0    0,0    0,0     0,5    0,0     0,0 Blitzschutzprüfung
-  >                                       0,0    0,0    0,0     0,0    0,0     2,0   Prüfung der ortsfesten elektrischen Anlage
-  >                42414-521100 gesamt   50,0   54,2   54,2    74,7   24,2    26,2
-  > 42414-521101                          0,0    5,8    5,8     5,8    5,8     5,8   Wartung baulicher Anlagen
-  > 42414-521102
-  >        42414-521102-01.0262           0,0    0,0    0,0     0,0    0,0    60,0   Erneuerung Kegelbahnanlagen
-  > Mehrzweckhalle Landsberg
-  > 42415-521100                         22,5   14,5   14,5    22,5   20,0    20,0   Allg. WE
-  >                                       0,0    0,0    0,0    60,0    0,0     0,0   Schallschutzgutachten/Planung/Ausführung Schallschutz
-  >                                                                                   Orientierungssystem für Raumtüren, Flure, Treppenräume und
-  >                                       0,0    0,0    0,0     3,5    0,0     0,0
-  >                                                                                  Eingänge
-  >                                       0,0    0,0    0,0    45,0    0,0     0,0    Kunststoffabdichtung des Fußpunktes an 5 Scheddächern
-  >                                       0,0    0,0    0,0     0,0    0,5     0,0    Blitzschutzprüfung
-  >                                       0,0    0,0    0,0     0,0    3,0     0,0    Prüfung der ortsfesten elektrischen Anlage
-  >                42415-521100 gesamt   22,5   14,5   14,5   131,0   23,5    20,0
-  > 42415-521101                          0,0    1,5    1,5     1,5    1,5     1,5 Wartung baulicher Anlagen + EMA (700 €)
-  > 42415-521102
-  >        42415-521102-01.0260           0,0    0,0    0,0     0,0   30,0    80,0   Erneuerung Hallenbeleuchtung
-  >        42415-521102-01.0360           0,0    0,0    0,0     0,0    0,0    40,0   Erneuerung Sporthallenboden
-  >                42415-521102 gesamt    0,0    0,0    0,0     0,0   30,0   120,0
-  >                                                                                                                                                45
-  > ```
 
-- Zweifeldsporthalle Bad Dürrenberg – 25,0 – 18,0 – 18,0 – 19,0 – 18,0 – 18,0 – Allg. WE _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 46, Vorbericht)_
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| Turnhalle Dürerstraße Merseburg |  |  |  |  |  |  |  |  |  |
+| 42413-521100 |  |  | 11,7 | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
+|  |  |  | 0,0 | 52,0 | 52,0 | 0,0 | 0,0 | 0,0 | außerplanmäßige Notreparaturen gem. Objektbegehung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 4,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 42413-521100 gesamt | 11,7 | 62,0 | 62,0 | 10,0 | 10,5 | 14,0 |  |
+| 42413-521101 |  |  | 0,0 | 3,9 | 3,9 | 3,9 | 3,9 | 3,9 | Wartung baulicher Anlagen + EMA (200 €) |
+| Mehrzweckhalle Wettin |  |  |  |  |  |  |  |  |  |
+| 42414-521100 |  |  | 30,0 | 24,2 | 24,2 | 24,2 | 24,2 | 24,2 | Allg. WE |
+|  |  |  | 20,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Austausch Duscharmaturen Prüfung Brandschutzkonzept zur Nutzung und eventuelle Umbauten |
+|  |  |  | 0,0 | 30,0 | 30,0 | 50,0 | 0,0 | 0,0 | in 2020 - eventuell kann man da auch die Nutzungsverbesserung prüfen |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 42414-521100 gesamt | 50,0 | 54,2 | 54,2 | 74,7 | 24,2 | 26,2 |  |
+| 42414-521101 |  |  | 0,0 | 5,8 | 5,8 | 5,8 | 5,8 | 5,8 | Wartung baulicher Anlagen |
+| 42414-521102 | 42414-521102-01.0262 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 60,0 | Erneuerung Kegelbahnanlagen |
+| Mehrzweckhalle Landsberg |  |  |  |  |  |  |  |  |  |
+| 42415-521100 |  |  | 22,5 | 14,5 | 14,5 | 22,5 | 20,0 | 20,0 | Allg. WE |
+|  |  |  | 0,0 | 0,0 | 0,0 | 60,0 | 0,0 | 0,0 | Schallschutzgutachten/Planung/Ausführung Schallschutz Orientierungssystem für Raumtüren, Flure, Treppenräume und |
+|  |  |  | 0,0 | 0,0 | 0,0 | 3,5 | 0,0 | 0,0 | Eingänge |
+|  |  |  | 0,0 | 0,0 | 0,0 | 45,0 | 0,0 | 0,0 | Kunststoffabdichtung des Fußpunktes an 5 Scheddächern |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,5 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 3,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  |  | 42415-521100 gesamt | 22,5 | 14,5 | 14,5 | 131,0 | 23,5 | 20,0 |  |
+| 42415-521101 |  |  | 0,0 | 1,5 | 1,5 | 1,5 | 1,5 | 1,5 | Wartung baulicher Anlagen + EMA (700 €) |
+| 42415-521102 | 42415-521102-01.0260 |  | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | 80,0 | Erneuerung Hallenbeleuchtung |
+|  | 42415-521102-01.0360 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 40,0 | Erneuerung Sporthallenboden |
+|  |  | 42415-521102 gesamt | 0,0 | 0,0 | 0,0 | 0,0 | 30,0 | 120,0 |  |
 
-  > ```
-  > Zweifeldsporthalle Bad Dürrenberg         25,0      18,0      18,0      19,0      18,0      18,0   Allg. WE
-  > 42416-521100                               0,0       5,0       5,0       0,0       5,0       0,0   Rauchmelder
-  >                                            0,0       0,4       0,4       0,0       0,0       0,0   Blitzschutzprüfung
-  >                                            0,0       3,0       3,0       0,0       0,0       0,0   Prüfung der ortsfesten elektrischen Anlage
-  >                  42416-521100 gesamt      25,0      23,0      23,0      19,0      23,0      18,0
-  > 42416-521101                               0,0       6,5       6,5       6,5       6,5       6,5 Wartung baulicher Anlagen + EMA (600 €)
-  >                       Summe 521100     1.270,2   1.251,7   1.284,1   1.367,0   1.096,1   1.099,2   Allgemeine Werterhaltung
-  >                       Summe 521101       25,6     354,0     354,0     368,3     374,9     375,1    Wartung baulicher Anlagen + EMA (19,9 T€)
-  >                       Summe 521102     1.925,0   1.510,0   1.427,6    643,5     885,0    1.090,0   Erhöhter Erhaltungsaufwand nicht investiver Art
-  >                   Ausgaben Schulen     3.220,8   3.115,7   3.065,7   2.378,8   2.356,0   2.564,3
-  >
-  > FTZ Blösien
-  >
-  > 12621-521100                              20,0      13,3      13,3      13,3      13,3      13,3   Allg. WE
-  >                                            0,0       1,5       1,5       0,0       0,0       0,0   Prüfung der ortsfesten elektr. Anlage
-  >                                            0,0       0,0       0,0       1,6       0,0       0,0   Blitzschutzprüfung Geb. 9+12
-  >                  12621-521100 gesamt      20,0      14,8      14,8      14,9      13,3      13,3
-  > 12621-521101                               0,0       6,7       6,7       6,7       6,7       6,7   Wartung baulicher Anlagen
-  > 12621.521102
-  >        12621-521102-01.0519                0,0      10,0       0,0       0,0       0,0       0,0   Abriss Schlauchturm - Standort Halle
-  > Rettungsdienst
-  > 12711-521100                               0,0       0,0       0,0       1,0       1,0       1,0
-  > Straßenangelegenheiten
-  > 12251-521101                               2,9       2,9       2,9       2,9       2,9       2,9   Wartung Einbruchmelde- und Brandmeldeanlagen
-  > Kfz-Angelegenheiten
-  > 12261-521101                              13,5      13,5      13,5      13,5      13,5      13,5   Wartung Einbruchmelde- und Brandmeldeanlagen
-  >                       Summe 521100     1.771,7   1.779,0   1.781,4   1.875,2   1.375,1   1.474,9   Allgemeine Werterhaltung
-  >                       Summe 521101      158,2     485,5     485,5     504,7     511,5     511,7    Wartung baulicher Anlagen + EMA (19,9 T€)
-  >                       Summe 521102     2.906,0   1.807,5   1.605,1   1.069,5   1.575,0   1.485,0   Erhöhter Erhaltungsaufwand nicht investiver Art
-  >
-  >                Werterhaltung gesamt    4.835,9   4.072,0   3.872,0   3.449,4   3.461,6   3.471,6
-  >                                                                                                                                                      46
-  > ```
+- Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 46, Vorbericht)_
+
+
+| Produkt / Sachkonto |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| Zweifeldsporthalle Bad Dürrenberg |  |  | 25,0 | 18,0 | 18,0 | 19,0 | 18,0 | 18,0 | Allg. WE |
+| 42416-521100 |  |  | 0,0 | 5,0 | 5,0 | 0,0 | 5,0 | 0,0 | Rauchmelder |
+|  |  |  | 0,0 | 0,4 | 0,4 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
+|  |  |  | 0,0 | 3,0 | 3,0 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
+|  | 42416-521100 gesamt |  | 25,0 | 23,0 | 23,0 | 19,0 | 23,0 | 18,0 |  |
+| 42416-521101 |  |  | 0,0 | 6,5 | 6,5 | 6,5 | 6,5 | 6,5 | Wartung baulicher Anlagen + EMA (600 €) |
+|  |  | Summe 521100 | 1.270,2 | 1.251,7 | 1.284,1 | 1.367,0 | 1.096,1 | 1.099,2 | Allgemeine Werterhaltung |
+|  |  | Summe 521101 | 25,6 | 354,0 | 354,0 | 368,3 | 374,9 | 375,1 | Wartung baulicher Anlagen + EMA (19,9 T€) |
+|  |  | Summe 521102 | 1.925,0 | 1.510,0 | 1.427,6 | 643,5 | 885,0 | 1.090,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+|  | Ausgaben Schulen |  | 3.220,8 | 3.115,7 | 3.065,7 | 2.378,8 | 2.356,0 | 2.564,3 |  |
+| FTZ Blösien |  |  |  |  |  |  |  |  |  |
+| 12621-521100 |  |  | 20,0 | 13,3 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
+|  |  |  | 0,0 | 1,5 | 1,5 | 0,0 | 0,0 | 0,0 | Prüfung der ortsfesten elektr. Anlage |
+|  |  |  | 0,0 | 0,0 | 0,0 | 1,6 | 0,0 | 0,0 | Blitzschutzprüfung Geb. 9+12 |
+|  | 12621-521100 gesamt |  | 20,0 | 14,8 | 14,8 | 14,9 | 13,3 | 13,3 |  |
+| 12621-521101 |  |  | 0,0 | 6,7 | 6,7 | 6,7 | 6,7 | 6,7 | Wartung baulicher Anlagen |
+| 12621.521102 |  |  |  |  |  |  |  |  |  |
+| 12621-521102-01.0519 |  |  | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 | 0,0 | Abriss Schlauchturm - Standort Halle |
+| Rettungsdienst |  |  |  |  |  |  |  |  |  |
+| 12711-521100 |  |  | 0,0 | 0,0 | 0,0 | 1,0 | 1,0 | 1,0 |  |
+| Straßenangelegenheiten |  |  |  |  |  |  |  |  |  |
+| 12251-521101 |  |  | 2,9 | 2,9 | 2,9 | 2,9 | 2,9 | 2,9 | Wartung Einbruchmelde- und Brandmeldeanlagen |
+| Kfz-Angelegenheiten |  |  |  |  |  |  |  |  |  |
+| 12261-521101 |  |  | 13,5 | 13,5 | 13,5 | 13,5 | 13,5 | 13,5 | Wartung Einbruchmelde- und Brandmeldeanlagen |
+|  |  | Summe 521100 | 1.771,7 | 1.779,0 | 1.781,4 | 1.875,2 | 1.375,1 | 1.474,9 | Allgemeine Werterhaltung |
+|  |  | Summe 521101 | 158,2 | 485,5 | 485,5 | 504,7 | 511,5 | 511,7 | Wartung baulicher Anlagen + EMA (19,9 T€) |
+|  |  | Summe 521102 | 2.906,0 | 1.807,5 | 1.605,1 | 1.069,5 | 1.575,0 | 1.485,0 | Erhöhter Erhaltungsaufwand nicht investiver Art |
+|  | Werterhaltung gesamt |  | 4.835,9 | 4.072,0 | 3.872,0 | 3.449,4 | 3.461,6 | 3.471,6 |  |
 
 - E r h a l t u n g s a u f w a n d 2019-2023 - Tiefbau (in TEUR) – Anlage 1 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 47, Vorbericht)_
 
@@ -1808,29 +1782,22 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
   >                                                                                                                                                              48
   > ```
 
-- K 2174 BW 005 über _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 49, Vorbericht)_
+- E r h a l t u n g s a u f w a n d 2019-2023 - Tiefbau (in TEUR) – Anlage 1 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 49, Vorbericht)_
 
-  > ```
-  >           K 2174 BW 005 über
-  >           Schienenweg OD
-  > 03.0021   Frankleben              2019-2022: Sanierung                          50.000,00      15.000,00      15.000,00      13.000,00     340.000,00           0,00
-  >           K 2177 BW 010 Brücke
-  >           über die Luppe bei
-  > 03.0030   Luppenau / Tragarth     Planung und Sanierung verschoben              15.000,00      40.000,00           0,00           0,00           0,00           0,00
-  >           K 2151 BW 010 - Brücke
-  >           über den Mühlgraben bei 2019: Sanierung
-  > 03.0043   Hohenweiden             2020/2021:Fertigstellung Sanierungskonzept   240.000,00      20.000,00      20.000,00      30.000,00           0,00           0,00
-  >           K 2130 BW 010 - Brücke
-  >           über die Salza OD
-  > 03.0059   Zappendorf              Sanierung verschoben - ab 2024                20.000,00           0,00           0,00           0,00           0,00           0,00
-  > 05.     Radwege
-  >           K 2680 Radweg OD
-  > 05.0004 Beuna                     2019/2020 Ersatz Asphaltdeckschicht           25.000,00      20.000,00      20.000,00           0,00           0,00           0,00
-  >                                                            522100 Summe 5.984.200,00        4.242.700,00   3.556.200,00   3.700.200,00   3.578.100,00   3.818.100,00
-  >
-  >                                                                   Nachtrag                                  -686.500,00
-  >                                                                                                                                                                        49
-  > ```
+
+| Projekt | Objekt | Erläuterungen / Begründung | Haushaltsplan 2019 | Haushaltsplan 2020 | Nachtrag 2020 | Haushaltsplan 2021 | Haushaltsplan 2022 | Haushaltsplan 2023 |
+|---|---|---|---|---|---|---|---|---|
+|  | K 2174 BW 005 über |  |  |  |  |  |  |  |
+|  | Schienenweg OD |  |  |  |  |  |  |  |
+| 03.0021 | Frankleben | 2019-2022: Sanierung | 50.000,00 | 15.000,00 | 15.000,00 | 13.000,00 | 340.000,00 | 0,00 |
+| 03.0030 | über die Luppe bei K 2177 BW 010 Brücke Luppenau / Tragarth | Planung und Sanierung verschoben | 15.000,00 | 40.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 03.0043 | über den Mühlgraben bei 2019: Sanierung K 2151 BW 010 - Brücke Hohenweiden |  | 240.000,00 | 20.000,00 | 20.000,00 | 30.000,00 | 0,00 | 0,00 |
+|  |  |  | 2020/2021:Fertigstellung Sanierungskonzept |  |  |  |  |  |
+| 03.0059 | über die Salza OD K 2130 BW 010 - Brücke Zappendorf | Sanierung verschoben - ab 2024 | 20.000,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| 05. 05.0004 Beuna | K 2680 Radweg OD Radwege | 2019/2020 Ersatz Asphaltdeckschicht | 25.000,00 | 20.000,00 | 20.000,00 | 0,00 | 0,00 | 0,00 |
+|  |  | 522100 Summe | 5.984.200,00 | 4.242.700,00 | 3.556.200,00 | 3.700.200,00 | 3.578.100,00 | 3.818.100,00 |
+|  |  |  |  |  | -686.500,00 |  |  |  |
+|  |  |  | Nachtrag |  |  |  |  |  |
 
 - Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 50, Vorbericht)_
 
@@ -1943,42 +1910,36 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 | 22116-Q096100-01.0150 |  |  |  |  |  |  |  |
 | Zentrale schulbezogene Leistungen 24321-096100.06.0048 | 100,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umsetzung bauliche Maßnahmen i. R. IKT- Förderung an verschiedenen Schulen |
 
-- Burg Querfurt – VE 790,4 – VE 1.040,4 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 54, Vorbericht)_
+- Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 54, Vorbericht)_
 
-  > ```
-  > Burg Querfurt                                       VE 790,4     VE 1.040,4
-  > Städtebaulicher Denkmalschutz                                                                                Sanierung Wege und Plätze 2. BA incl.
-  > 25212-Q096104-01.0123                     1.138,0        580,4          580,4      661,8     378,6       0,0 Ver-/Entsorgungsleitungen
-  > Zuweisungen an Stadt Querfurt                                                                                20 % Eigenanteil Städtebaulicher
-  >                                               0,0         90,0           90,0      112,0      65,0       0,0
-  > 25212-Q231201-01.0123                                                                                        Denkmalschutz
-  > Zuweisungen von Stadt Querfurt
-  >                                             967,3        450,0          450,0      562,0     321,8       0,0 85% der förderfähigen Gesamtausgaben
-  > 25212-Q234200-01.0123
-  > Zuschuss                                    170,7        220,4          220,4      211,8     121,8       0,0
-  > Schülerwohnheim Leuna
-  >                                                                                                                Fassade / Gerüst- und Dacherneuerung
-  > 36711-Q096100-01.0154                        30,0         40,0           40,0      455,0       0,0       0,0
-  >                                                                                                                (200,0T€)
-  > 36711-Q096100-01.0254                        20,0        176,0          176,0        0,0       0,0       0,0 Trockenlegung Kellergeschoss
-  > 36711-Q096100-01.0354                        40,0          0,0            0,0        0,0     200,0       0,0 Heizung
-  > 36711-Q096100-01.0454                         0,0          0,0            0,0        0,0       0,0     150,0 Bodenbelag
-  > Merseburger Rischmühlenhalle
-  > 42411-Q096100-01.0156                       295,0          0,0            0,0        0,0       0,0       0,0 Ersatzinvestition Sportboden
-  > 42411-Q096100-01.0256                         0,0        295,0          295,0        0,0       0,0       0,0 Tribüne
-  > 42411-Q234100-01.0156/256                   147,5        147,5          147,5        0,0       0,0       0,0 Anteil Sportstättenförderung 50%
-  > Zuschuss                                    147,5        147,5          147,5        0,0       0,0       0,0
-  >
-  > Zusammenfassung für:                                                                                         Prioritätenliste gemäß RL über die
-  >  24321-234100 - Zuschuss gemäß RL                                                                            ausgewählten Schulbaumaßnahmen
-  >                                               0,0     2.173,5        1.575,1     3.446,3   1.022,4       0,0 durch KT zu beschließen
-  > Schulinfrastruktur, nachrichtlich
-  >                 Gesamtausgaben Hochbau    7.471,0    10.190,8        9.733,7    10.350,0   6.439,8   3.552,0
-  >              Gesamteinnahmen Hochbau      1.114,8     2.771,0        2.172,6     4.008,3   1.344,2       0,0
-  >                        Zuschuss Hochbau   6.356,2     7.419,8        7.561,1     6.341,7   5.095,6   3.552,0
-  >                                     VE                7.263,9        9.268,9
-  >                                                                                                                                                       54
-  > ```
+
+| Objekt / Produktsachkonto | 2019 | 2020 | NT 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|
+| Burg Querfurt |  | VE 790,4 | VE 1.040,4 |  |  |  | Sanierung Wege und Plätze 2. BA incl. |
+| Städtebaulicher Denkmalschutz 25212-Q096104-01.0123 | 1.138,0 | 580,4 | 580,4 | 661,8 | 378,6 | 0,0 | Ver-/Entsorgungsleitungen |
+| Zuweisungen an Stadt Querfurt |  |  |  |  |  | 20 | % Eigenanteil Städtebaulicher |
+|  | 0,0 | 90,0 | 90,0 | 112,0 | 65,0 | 0,0 | Denkmalschutz |
+| Zuweisungen von Stadt Querfurt |  |  |  |  |  |  |  |
+| 25212-Q231201-01.0123 | 967,3 | 450,0 | 450,0 | 562,0 | 321,8 | 0,0 | 85% der förderfähigen Gesamtausgaben |
+| 25212-Q234200-01.0123 |  |  |  |  |  |  |  |
+| Zuschuss | 170,7 | 220,4 | 220,4 | 211,8 | 121,8 | 0,0 |  |
+| Schülerwohnheim Leuna |  |  |  |  |  |  |  |
+| 36711-Q096100-01.0154 | 30,0 | 40,0 | 40,0 | 455,0 | 0,0 | 0,0 | Fassade / Gerüst- und Dacherneuerung (200,0T€) |
+| 36711-Q096100-01.0254 | 20,0 | 176,0 | 176,0 | 0,0 | 0,0 | 0,0 | Trockenlegung Kellergeschoss |
+| 36711-Q096100-01.0354 | 40,0 | 0,0 | 0,0 | 0,0 | 200,0 | 0,0 | Heizung |
+| 36711-Q096100-01.0454 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 150,0 | Bodenbelag |
+| Merseburger Rischmühlenhalle |  |  |  |  |  |  |  |
+| 42411-Q096100-01.0156 | 295,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ersatzinvestition Sportboden |
+| 42411-Q096100-01.0256 | 0,0 | 295,0 | 295,0 | 0,0 | 0,0 | 0,0 | Tribüne |
+| 42411-Q234100-01.0156/256 | 147,5 | 147,5 | 147,5 | 0,0 | 0,0 | 0,0 | Anteil Sportstättenförderung 50% |
+| Zuschuss | 147,5 | 147,5 | 147,5 | 0,0 | 0,0 | 0,0 | Prioritätenliste gemäß RL über die |
+| 24321-234100 - Zuschuss gemäß RL Zusammenfassung für: | 0,0 | 2.173,5 | 1.575,1 | 3.446,3 | 1.022,4 | 0,0 | ausgewählten Schulbaumaßnahmen durch KT zu beschließen |
+| Schulinfrastruktur, nachrichtlich | 7.471,0 | 10.190,8 | 9.733,7 | 10.350,0 | 6.439,8 | 3.552,0 |  |
+|  | Gesamtausgaben Hochbau |  |  |  |  |  |  |
+| Gesamteinnahmen Hochbau | 1.114,8 | 2.771,0 | 2.172,6 | 4.008,3 | 1.344,2 | 0,0 |  |
+|  | 6.356,2 | 7.419,8 | 7.561,1 | 6.341,7 | 5.095,6 | 3.552,0 |  |
+|  | Zuschuss Hochbau |  |  |  |  |  |  |
+|  | VE 7.263,9 | 9.268,9 |  |  |  |  |  |
 
 - I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 55, Vorbericht)_
 
@@ -2094,7 +2055,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 58, Vorbericht)_
 
 
-| Text 1 | Text 2 | Text 3 | Text 4 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Spalte 6 | Erläuterung |
+| Produkt/SK | Projekt |  |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 54211.096200 | Neubau Radwege im Landkreis |  |  |  |  |  |  |  |  | straßenbegleitende Radwege in Baulastträgerschaft des |
 |  |  |  |  | 0,0 | 50,0 | 0,0 | 300,0 | 0,0 | 400,0 | Landkreises Saalekreis |
@@ -2107,32 +2068,42 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 |  |  | Anteil Gemeinden/Gemeindeverbänden |  | 41,5 | 29,0 | 0,0 | 379,0 | 80,0 | 119,0 |  |
 |  |  | Zuschuss Baumaßnahmen gesamt |  | 1.501,6 | 1.106,1 | 2.153,0 | 2.161,3 | 2.335,1 | 3.932,5 |  |
 
-- Zuwendungen an Dritte für investive Maßnahmen _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 59, Vorbericht)_
+- I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 (Forts.) _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 59, Vorbericht)_
 
-  > ```
-  > Zuwendungen an Dritte für investive Maßnahmen
-  > 54211.096203   Kreuzungsausbau L 181 / K 2174                      8,0       0,0       0,0       0,0       0,0       0,0 Baumaßnahmen LSBB LSA
-  > 04.0017        Zuwendungen vom Land                                0,0       0,0       0,0       0,0       0,0       0,0
-  >                                                     Zuschuss       8,0       0,0       0,0       0,0       0,0       0,0
-  > 54211.096203   Kreuzungsausbau K 2135 BÜ Niemberg                  0,0    180,0     180,0        0,0       0,0       0,0 Ausbau Bahnübergang Niemberg durch DB AG
-  > 04.0020        Zuwendungen vom Land                                0,0      0,0       0,0        0,0       0,0       0,0
-  >                                                   Zuschuss         0,0    180,0     180,0        0,0       0,0       0,0
-  > 54211.096203   Kreuzungsausbau K 2135 BÜ Braschwitz               0,0      130,0       0,0       0,0       0,0       0,0 Ausbau Bahnübergang Braschwitz durch DB AG
-  > 04.0021        Zuwendungen vom Land                               0,0      104,0       0,0       0,0       0,0       0,0
-  >                                                     Zuschuss      0,0       26,0       0,0       0,0       0,0       0,0
-  > 54211.096203   Kreuzungsausbau K 2136 BÜ Niemberg               330,0        0,0       0,0       0,0       0,0       0,0 Ausbau Bahnübergang Niemberg durch DB AG
-  > 04.0022        Zuwendungen vom Land                               0,0        0,0       0,0       0,0       0,0       0,0
-  >                                                   Zuschuss      330,0        0,0       0,0       0,0       0,0       0,0
-  >                Gesamtausgaben Investitionen Dritter gesamt      338,0      310,0     180,0       0,0       0,0       0,0
-  >                                  Zuwendungen vom Land             0,0      104,0       0,0       0,0       0,0       0,0
-  >                      Zuschuss Investitionen Dritter gesamt      338,0      206,0     180,0       0,0       0,0       0,0
-  >                                    Gesamtausgaben Tiefbau      3.175,6   3.735,1   2.853,1   3.399,4   2.451,1   4.088,5
-  >                              Zuwendungen vom Land gesamt       1.259,5   2.284,0     410,1     820,1       0,0       0,0
-  >                       Anteil Gemeinden/Gemeindeverbänden          41,5      29,0       0,0     379,0      80,0     119,0
-  >                                   Zuschuss Tiefbau gesamt      1.874,6   1.422,1   2.443,0   2.200,3   2.371,1   3.969,5
-  >                                                        VE                4.904,1   1.982,1
-  >                                                                                                                                                                       59
-  > ```
+
+| Produkt/SK / Projekt |  | 2019 | 2020 | Nachtrag 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|
+| Zuwendungen an Dritte für investive Maßnahmen |  |  |  |  |  |  |  |  |
+| 54211.096203 | Kreuzungsausbau L 181 / K 2174 | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Baumaßnahmen LSBB LSA |
+| 04.0017 | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss |  |  |  |  |  |  |
+| 54211.096203 | Kreuzungsausbau K 2135 BÜ Niemberg | 0,0 | 180,0 | 180,0 | 0,0 | 0,0 | 0,0 | Ausbau Bahnübergang Niemberg durch DB AG |
+| 04.0020 | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | 0,0 | 180,0 | 180,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss |  |  |  |  |  |  |
+| 54211.096203 | Kreuzungsausbau K 2135 BÜ Braschwitz | 0,0 | 130,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ausbau Bahnübergang Braschwitz durch DB AG |
+| 04.0021 | Zuwendungen vom Land | 0,0 | 104,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | 0,0 | 26,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss |  |  |  |  |  |  |
+| 54211.096203 | Kreuzungsausbau K 2136 BÜ Niemberg | 330,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ausbau Bahnübergang Niemberg durch DB AG |
+| 04.0022 | Zuwendungen vom Land | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | 330,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss |  |  |  |  |  |  |
+|  |  | 338,0 | 310,0 | 180,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Gesamtausgaben Investitionen Dritter gesamt |  |  |  |  |  |  |
+|  | Zuwendungen vom Land | 0,0 | 104,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | 338,0 | 206,0 | 180,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  | Zuschuss Investitionen Dritter gesamt |  |  |  |  |  |  |
+|  |  | 3.175,6 | 3.735,1 | 2.853,1 | 3.399,4 | 2.451,1 | 4.088,5 |  |
+|  |  | Gesamtausgaben Tiefbau |  |  |  |  |  |  |
+|  |  | 1.259,5 | 2.284,0 | 410,1 | 820,1 | 0,0 | 0,0 |  |
+|  |  | Zuwendungen vom Land gesamt |  |  |  |  |  |  |
+|  |  | 41,5 | 29,0 | 0,0 | 379,0 | 80,0 | 119,0 |  |
+|  |  | Anteil Gemeinden/Gemeindeverbänden |  |  |  |  |  |  |
+|  |  | 1.874,6 | 1.422,1 | 2.443,0 | 2.200,3 | 2.371,1 | 3.969,5 |  |
+|  |  | Zuschuss Tiefbau gesamt |  |  |  |  |  |  |
+|  |  | VE 4.904,1 | 1.982,1 |  |  |  |  |  |
 
 - Haushaltsplan 2020 - Investitionen bewegliches Anlagevermögen – Anlage 3 _(2020_NT1_Haushaltsplan.pdf, 2020, Nachtrag, S. 60, Vorbericht)_
 
@@ -2218,12 +2189,16 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 | Sekundarschule "J. W. v. Goethe" | 21619 082200 |  |  | 0 | 10.000 | 10.000 | 0 | 0 | 0 | 0 | 2020: Ausstattung Möbel, Küche - Unteraltenburg |
 |  |  |  | 082100 | 0 | 30.000 | 30.000 | 0 | 0 | 0 | 0 | 2020: Ausstattung FUR Physik - Unteraltenburg |
 |  |  |  | 082109 | 0 | 76.000 | 76.000 | 0 | 0 | 0 | 0 | 2020: Ausstattung IT Technik - Unteraltenburg |
-| Sekundarschule Höhnstedt | 21624 082100 |  |  | 0 | 0 | VE 90.000 |  | 0 | 0 | 0 2021: FUR Physik (45,0), FUR Biologie (45,0) |  |
-|  |  |  | 082109 | 0 | 0 | VE 60.000 |  | 0 | 0 | 0 2021: IT Infrastruktur/ Technikraum (60,0) |  |
+| Sekundarschule Höhnstedt | 21624 082100 |  |  | 0 | 0 | VE 90.000 |  | 0 | 0 | 0 |  |
+|  |  |  |  |  |  |  |  |  |  | 2021: FUR Physik (45,0), FUR Biologie (45,0) |  |
+|  |  |  | 082109 | 0 | 0 | VE 60.000 |  | 0 | 0 | 0 |  |
+|  |  |  |  |  |  |  |  |  |  | 2021: IT Infrastruktur/ Technikraum (60,0) |  |
 |  |  |  | 082100 | 0 | 0 | 0 | 20.000 | 40.000 | 0 | 0 | 2021-2022: Allg. Ausstattung (40,0), Unterrichtsmaterial (20,0) |
 |  |  |  | 082200 | 0 | 0 | 0 | 15.000 | 25.000 | 25.000 | 0 | 2021-2023: Präsentationstechnik |
-| Burggymnasium Wettin | 21714 082200 |  |  | 0 | 0 | 0 |  | VE 173.000 | 0 | 0 2022: Ausstattung Möbel / FUR/ Tafeln - Neubau Mittelburg |  |
-|  |  |  | 082109 | 0 | 0 | 0 |  | VE 160.000 | 0 | 0 2022: Ausstattung IT Technik - Neubau Mittelburg |  |
+| Burggymnasium Wettin | 21714 082200 |  |  | 0 | 0 | 0 |  | VE 173.000 | 0 | 0 |  |
+|  |  |  |  |  |  |  |  |  |  | 2022: Ausstattung Möbel / FUR/ Tafeln - Neubau Mittelburg |  |
+|  |  |  | 082109 | 0 | 0 | 0 |  | VE 160.000 | 0 | 0 |  |
+|  |  |  |  |  |  |  |  |  |  | 2022: Ausstattung IT Technik - Neubau Mittelburg |  |
 | Berufsbildende Schulen | 23111 082200 |  |  | 0 | 40.000 | 40.000 | 0 | 0 | 0 | 0 | 2020: Ausstattung Kabinett Elektrotechnik |
 | Zentrale schulbezogene Leistungen | 24321 082100-06.0048 |  |  | 952.000 | 0 | 843.100 | 0 | 0 | 0 | 0 | 2020: IKT-Richtlinie |
 |  |  |  | 234100-06.0048 | -714.000 | 0 | -632.400 | 0 | 0 | 0 | 0 | 2020: IKT-Förderung |
@@ -2305,7 +2280,8 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 | 57311.531506 | Investitionszuschuss an die Carl-von-Basedow-Klinikum Saalekreis gGmbH | 500.000 | 0 | 0 | 500.000 |
 | 57511.531506 (alt: 28121.527101) Ausbau der Beschilderung bedeutsamer Rad- und Wanderwege im Saalekreis - ASG M |  | 10.000 |  |  | 10.000 |
 | 57511.531811 (alt: 28121) | Förderprojekt "Touristische Wegweisung Geiseltal" *1 | 31.900 | 127.500 |  | 159.400 |
-|  | *1 Eigenanteil des Landkreises | 2.262.300 | 251.400 | 79.400 | 2.434.300 |
+|  |  | 2.262.300 | 251.400 | 79.400 | 2.434.300 |
+|  | *1 Eigenanteil des Landkreises |  |  |  |  |
 
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 67, Vorbericht)_
 
@@ -2389,7 +2365,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 69, Vorbericht)_
 
 
-| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+| Produkt / Projekt / Kostenträger |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|
 | VG Blösien - 12 |  |  |  |  |  |  |  |
 | 11171-521100 |  | 10,0 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
@@ -2431,7 +2407,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 70, Vorbericht)_
 
 
-| Text 1 | Text 2 | Text 3 | Text 4 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+| Produkt / Projekt / Kostenträger |  |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|---|
 | Museum Merseburg |  |  |  |  |  |  |  |  |  |
 | 25211-521100 |  |  |  | 19,0 | 19,0 | 19,0 | 19,0 | 19,0 | Allg. WE |
@@ -2474,8 +2450,9 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 71, Vorbericht)_
 
 
-| SK "Quer-Bunt" Querfurt |  |  |  |  |  |  |  |  |
+| Produkt / Projekt / Kostenträger |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
+| SK "Quer-Bunt" Querfurt |  |  |  |  |  |  |  |  |
 | 21611-521100 |  |  | 25,0 | 13,3 | 13,3 | 13,3 | 13,3 | Allg. WE |
 |  |  |  | 0,0 | 1,0 | 0,0 | 0,0 | 0,0 | Blitzschutzprüfung |
 |  |  |  | 0,0 | 0,0 | 0,0 | 11,8 | 0,0 | Prüfung der ortsfesten elektrischen Anlage |
@@ -2519,8 +2496,9 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 72, Vorbericht)_
 
 
-| SK Unteres Geiseltal Braunsbedra |  |  |  |  |  |  |  |
+| Produkt / Projekt / Kostenträger |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|
+| SK Unteres Geiseltal Braunsbedra |  |  |  |  |  |  |  |
 | 21616-521100 |  | 22,5 | 20,1 | 20,1 | 20,1 | 20,1 | Allg. WE |
 |  |  | 25,0 | 0,0 | 0,0 | 0,0 | 0,0 | Physikkabinett |
 |  |  | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ergänzung + Änderung Zaun vor Haupteingang |
@@ -2563,8 +2541,9 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 73, Vorbericht)_
 
 
-| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |  |
+| Produkt / Projekt / Kostenträger |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|
+| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |  |
 | 21622-521100 |  | 30,0 | 12,9 | 12,9 | 12,9 | 12,9 | Allg. WE |
 |  |  | 6,0 | 0,0 | 0,0 | 0,0 | 0,0 | Akkutausch Sicherheitsbeleuchtung |
 |  |  | 0,0 | 22,0 | 0,0 | 0,0 | 0,0 | Beratungsraum; PC-Raum; FB-Belag und Estrich erneuern (Geruch) |
@@ -2607,7 +2586,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 74, Vorbericht)_
 
 
-| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+| Produkt / Projekt / Kostenträger |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
 | Domgymnasium Merseburg |  |  |  |  |  |  |  |  |
 | 21712-521100 |  |  | 28,3 | 22,4 | 22,4 | 22,4 | 22,4 | Allg. WE |
@@ -2651,7 +2630,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 75, Vorbericht)_
 
 
-| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+| Produkt / Projekt / Kostenträger |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
 | 21714-521102 |  |  |  |  |  |  |  |  |
 |  | 21714-521102-01.0244 |  | 60,0 | 0,0 | 0,0 | 0,0 | 0,0 | Entwässerungskanäle Haus V |
@@ -2695,7 +2674,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 76, Vorbericht)_
 
 
-| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+| Produkt / Projekt / Kostenträger |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
 | 21912-521102 |  |  |  |  |  |  |  |  |
 |  | 21912-521102.01.0147 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umbau Hausmeister-Werkstatt und Garage, 2 Fertigteilgaragen |
@@ -2739,7 +2718,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 77, Vorbericht)_
 
 
-| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+| Produkt / Projekt / Kostenträger |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
 | 22116-521102 - G-Großkayna |  |  |  |  |  |  |  |  |
 |  | 22116-521102-01.0250 |  | 0,0 | 40,0 | 0,0 | 0,0 | 0,0 | Sanierung Garagen |
@@ -2784,7 +2763,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 78, Vorbericht)_
 
 
-| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |  |
+| Produkt / Projekt / Kostenträger |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|
 | Zentrale schulbezogene Leistungen |  |  |  |  |  |  |  |
 | 24321-521100 |  | 50,0 | 50,0 | 50,0 | 50,0 | 50,0 | Allg. WE Amt für Bildung, Kultur und Tourismus, Budget 4 |
@@ -2830,7 +2809,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 79, Vorbericht)_
 
 
-| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 | Erläuterung |
+| Produkt / Projekt / Kostenträger |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|
 | Turnhalle Dürerstraße Merseburg |  |  |  |  |  |  |  |  |
 | 42413-521100 |  |  | 11,7 | 10,0 | 10,0 | 10,0 | 10,0 | Allg. WE |
@@ -2874,7 +2853,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 80, Vorbericht)_
 
 
-| SK "An der Doppelkapelle" Landsberg |  |  |  |  |  |  |  |
+| Produkt / Projekt / Kostenträger |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|
 | Rettungsdienst |  |  |  |  |  |  |  |
 | 12711-521100 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | Umsetzung DAU (Digitaler Alarmumsetzer) Querfurt (50% Anteil) |
@@ -2948,7 +2927,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 82, Vorbericht)_
 
 
-| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 |
+| Produkt / Projekt / Kostenträger |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 |---|---|---|---|---|---|---|
 | 02.0031 K 2132 | 2019: Ostrau-Drehlitz Asphalt | 410.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | 02.0032 K 2133 | 2019: Ostrau-Drobitz Asphalt | 425.000,00 | 0,00 | 0,00 | 0,00 | 0,00 |
@@ -2970,7 +2949,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 83, Vorbericht)_
 
 
-| Text 1 | Text 2 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 |
+| Produkt / Projekt / Kostenträger |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 |---|---|---|---|---|---|---|
 | 02.0060 K 2167 | Wartung FGÜ Roßbach | 0,00 | 4.000,00 | 300,00 | 300,00 | 300,00 |
 | 02.0064 K 2174 | 2023 1. BA Bauausführung B 91 bis L 181 2022 FS zwischen L 182 und L 181 Planung 2024 2. BA Bauausführung L 182 bis B 91 | 38.500,00 | 5.500,00 | 12.000,00 | 55.500,00 | 325.500,00 |
@@ -2989,7 +2968,7 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Erhaltungsaufwand 2019-2023 - Hochbau (in TEUR) – Anlage 1 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 84, Vorbericht)_
 
 
-| Text 1 | Text 2 | Text 3 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 |
+| Produkt / Projekt / Kostenträger |  |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 |---|---|---|---|---|---|---|---|
 | 03. | Brücken |  |  |  |  |  |  |
 |  | K 2128 BW 020 über den Zufluss zur |  |  |  |  |  |  |
@@ -3077,8 +3056,9 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 87, Vorbericht)_
 
 
-| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |
+| Objekt / Produktsachkonto | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|
+| SK "Am Petersberg" Wallwitz |  |  |  |  |  |  |
 | 21625-Q096100-01.0040 | 0,0 | 0,0 | 2,7 | 0,0 | 0,0 | Restleistung Honorar LPH 9 Erneuerung Außenanlage |
 | Gymnasium Querfurt |  | VE 340,0 |  |  |  | Energetische Komplexsanierung Haus I |
 | 21713-Q096100-01.0143 | 335,0 | 115,0 | 0,0 | 0,0 | 0,0 | Sanierung Fenster/Verschattung/Gerüst |
@@ -3109,28 +3089,30 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 | 25212-Q234200-01.0123 |  |  |  |  |  |  |
 | Zuschuss | 170,7 | 220,4 | 270,4 | 0,0 | 0,0 |  |
 
-- Schülerwohnheim Leuna _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 88, Vorbericht)_
+- Investitionsprogramm 2019 - 2023 Hochbau (in TEUR) – Anlage 2 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 88, Vorbericht)_
 
-  > ```
-  > Schülerwohnheim Leuna
-  > 36711-Q096100-01.0154                     30,0        40,0      455,0          0        0,0   Fassade / Gerüst- und Dacherneuerung
-  > 36711-Q096100-01.0254                     20,0       176,0        0,0        0,0        0,0   Trockenlegung Kellergeschoss
-  > 36711-Q096100-01.0354                     40,0         0,0        0,0      200,0        0,0   Heizung
-  > 36711-Q096100-01.0454                      0,0         0,0        0,0        0,0      150,0   Bodenbelag
-  > Merseburger Rischmühlenhalle
-  > 42411-Q096100-01.0156                    295,0         0,0        0,0        0,0        0,0   Ersatzinvestition Sportboden
-  >               01.0256                      0,0       295,0        0,0        0,0        0,0   Ersatzinvestition Tribüne
-  > 42411-Q234100-01.0156                   147,5         0,0        0,0        0,0        0,0    Anteil Sportstättenförderung 50%
-  >               01.0256                     0,0       147,5        0,0        0,0        0,0    Anteil Sportstättenförderung 50%
-  > Zuschuss                                147,5       147,5        0,0        0,0        0,0
-  > Zweifeldsporthalle Bad Dürrenberg
-  > 42416-Q096100-01.0062                      0,0         6,4        0,0        0,0        0,0   Neubau Sporthalle (Lph 9, ABW Elektroplan)
-  >             Gesamtausgaben Hochbau    7.471,0    10.190,8    7.035,6    6.983,7    4.357,0
-  >            Gesamteinnahmen Hochbau    1.114,8     2.771,0    2.588,2    1.632,2        0,0
-  >                    Zuschuss Hochbau   6.356,2     7.419,8    4.447,5    5.351,6    4.357,0
-  >                                 VE                           7.263,9
-  >                                                                                                                                            88
-  > ```
+
+| Objekt / Produktsachkonto |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|
+| Schülerwohnheim Leuna |  |  |  |  |  |  |  |
+| 36711-Q096100-01.0154 |  | 30,0 | 40,0 | 455,0 | 0 | 0,0 | Fassade / Gerüst- und Dacherneuerung |
+| 36711-Q096100-01.0254 |  | 20,0 | 176,0 | 0,0 | 0,0 | 0,0 | Trockenlegung Kellergeschoss |
+| 36711-Q096100-01.0354 |  | 40,0 | 0,0 | 0,0 | 200,0 | 0,0 | Heizung |
+| 36711-Q096100-01.0454 |  | 0,0 | 0,0 | 0,0 | 0,0 | 150,0 | Bodenbelag |
+| Merseburger Rischmühlenhalle |  |  |  |  |  |  |  |
+| 42411-Q096100-01.0156 |  | 295,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ersatzinvestition Sportboden |
+|  | 01.0256 | 0,0 | 295,0 | 0,0 | 0,0 | 0,0 | Ersatzinvestition Tribüne |
+| 42411-Q234100-01.0156 |  | 147,5 | 0,0 | 0,0 | 0,0 | 0,0 | Anteil Sportstättenförderung 50% |
+|  | 01.0256 | 0,0 | 147,5 | 0,0 | 0,0 | 0,0 | Anteil Sportstättenförderung 50% |
+| Zuschuss |  | 147,5 | 147,5 | 0,0 | 0,0 | 0,0 |  |
+| 42416-Q096100-01.0062 |  | Zweifeldsporthalle Bad Dürrenberg 0,0 | 6,4 | 0,0 | 0,0 | 0,0 | Neubau Sporthalle (Lph 9, ABW Elektroplan) |
+|  |  | 7.471,0 | 10.190,8 | 7.035,6 | 6.983,7 | 4.357,0 |  |
+|  |  | Gesamtausgaben Hochbau |  |  |  |  |  |
+|  |  | 1.114,8 | 2.771,0 | 2.588,2 | 1.632,2 | 0,0 |  |
+|  |  | Gesamteinnahmen Hochbau |  |  |  |  |  |
+|  |  | 6.356,2 | 7.419,8 | 4.447,5 | 5.351,6 | 4.357,0 |  |
+|  |  | Zuschuss Hochbau |  |  |  |  |  |
+|  |  | VE 7.263,9 |  |  |  |  |  |
 
 - I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 89, Vorbericht)_
 
@@ -3243,8 +3225,9 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 - I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 92, Vorbericht)_
 
 
-| 54211.096200 | K 2271 BW 060 Klaustalgraben Gatterstädt |  |  |  |  |  |  |  | 2017: Planung |
+| Produkt/SK | Projekt |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
 |---|---|---|---|---|---|---|---|---|---|
+| 54211.096200 | K 2271 BW 060 Klaustalgraben Gatterstädt |  |  |  |  |  |  |  | 2017: Planung |
 | 03.0055 |  |  |  | 23,0 | 0,0 | 0,0 | 0,0 | 0,0 | 2018-2019: Ersatzneubau |
 | 54211.096200 03.0057 | K 2127 020 - Abwassergraben Zaschwitz |  |  | 0,0 | 0,0 | 40,0 | 20,0 | 15,0 | 2024: Bau BW 020 über Abwassergraben in Zaschwitz |
 | 54211.096200 03.0059 | K 2130 010 - Salzke Zappendorf |  |  | 0,0 | 0,0 | 85,0 | 80,0 | 1.092,0 | 2023: Bau BW 010 über Salza Zappendorf |
@@ -3268,44 +3251,42 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 |  |  | Anteil Gemeinden/Gemeindeverbänden |  | 41,5 | 29,0 | 436,0 | 184,8 | 271,0 |  |
 |  |  | Zuschuss Baumaßnahmen gesamt |  | 1.501,6 | 1.106,1 | 1.844,5 | 1.389,6 | 2.286,7 |  |
 
-- Zuwendungen an Dritte für investive Maßnahmen _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 93, Vorbericht)_
+- I n v e s t i t i o n s p r o g r a m m 2019 - 2023 Tiefbau (in TEUR) – Anlage 2 (Forts.) _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 93, Vorbericht)_
 
-  > ```
-  > Zuwendungen an Dritte für investive Maßnahmen
-  > 54211.096201
-  >                Kreuzungsausbau L 181 / K 2174                        8,0       0,0       0,0       0,0       0,0 Baumaßnahmen LSBB LSA
-  > 04.0017
-  >                Zuwendungen vom Land                                  0,0       0,0       0,0       0,0       0,0
-  >                                                       Zuschuss       8,0       0,0       0,0       0,0       0,0
-  > 54211.096203   Kreuzungsausbau K 2135 BÜ Niemberg
-  > 04.0020                                                              0,0     180,0       0,0       0,0       0,0 Ausbau Bahnübergang Niemberg durch DB AG
-  >                Zuwendungen vom Land                                  0,0       0,0       0,0       0,0       0,0
-  >                                                       Zuschuss       0,0    180,0        0,0       0,0       0,0
-  > 54211.096203   Kreuzungsausbau K 2135 BÜ Braschwitz
-  > 04.0021                                                              0,0     130,0       0,0       0,0       0,0 Ausbau Bahnübergang Braschwitz durch DB AG
-  >                Zuwendungen vom Land                                  0,0     104,0       0,0       0,0       0,0
-  >                                                       Zuschuss       0,0     26,0        0,0       0,0       0,0
-  > 54211.096203
-  >                Kreuzungsausbau K 2136 BÜ Niemberg                  330,0       0,0       0,0       0,0       0,0 Ausbau Bahnübergang Niemberg durch DB AG
-  > 04.0022
-  >                Zuwendungen vom Land                                  0,0       0,0       0,0       0,0       0,0
-  >                                                       Zuschuss    330,0        0,0       0,0       0,0       0,0
-  > 54211.096201
-  >                Kreuzungsausbau K 2165/B176                           0,0       0,0      35,0      40,0     100,0 Baumaßnahmen LSBB LSA
-  > 04.0024
-  >                Zuwendungen vom Land                                  0,0       0,0       0,0       0,0       0,0
-  >                                                       Zuschuss       0,0       0,0     35,0      40,0     100,0
-  >                 Gesamtausgaben Investitionen Dritter gesamt        338,0     310,0      35,0      40,0     100,0
-  >                                      Zuwendungen vom Land            0,0     104,0       0,0       0,0       0,0
-  >                        Zuschuss Investitionen Dritter gesamt       338,0     206,0      35,0      40,0     100,0
-  >
-  >                                    Gesamtausgaben Tiefbau        3.175,6   3.735,1   5.378,1   5.658,8   6.470,7
-  >                              Zuwendungen vom Land gesamt         1.259,5   2.284,0   3.023,6   4.008,4   3.776,0
-  >                       Anteil Gemeinden/Gemeindeverbänden           41,5      29,0     436,0     184,8     271,0
-  >                                    Zuschuss Tiefbau gesamt       1.874,6   1.422,1   1.918,5   1.465,6   2.423,7
-  >                                                            VE              4.904,1
-  >                                                                                                                                                               93
-  > ```
+
+| Produkt/SK | Projekt |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | Maßnahmen |
+|---|---|---|---|---|---|---|---|---|---|
+| Zuwendungen an Dritte für investive Maßnahmen |  |  |  |  |  |  |  |  |  |
+| 54211.096201 |  |  |  |  |  |  |  |  |  |
+|  | Kreuzungsausbau L 181 / K 2174 |  |  | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 | Baumaßnahmen LSBB LSA |
+| 04.0017 | Zuwendungen vom Land |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | 8,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | Zuschuss |  |  |  |  |  |
+| 54211.096203 04.0020 | Kreuzungsausbau K 2135 BÜ Niemberg |  |  | 0,0 | 180,0 | 0,0 | 0,0 | 0,0 | Ausbau Bahnübergang Niemberg durch DB AG |
+|  | Zuwendungen vom Land |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | 0,0 | 180,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | Zuschuss |  |  |  |  |  |
+| 54211.096203 04.0021 | Kreuzungsausbau K 2135 BÜ Braschwitz |  |  | 0,0 | 130,0 | 0,0 | 0,0 | 0,0 | Ausbau Bahnübergang Braschwitz durch DB AG |
+|  | Zuwendungen vom Land |  |  | 0,0 | 104,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | 0,0 | 26,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | Zuschuss |  |  |  |  |  |
+| 54211.096203 | Kreuzungsausbau K 2136 BÜ Niemberg |  |  | 330,0 | 0,0 | 0,0 | 0,0 | 0,0 | Ausbau Bahnübergang Niemberg durch DB AG |
+| 04.0022 | Zuwendungen vom Land |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | 330,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | Zuschuss |  |  |  |  |  |
+| 54211.096201 | Kreuzungsausbau K 2165/B176 |  |  | 0,0 | 0,0 | 35,0 | 40,0 | 100,0 | Baumaßnahmen LSBB LSA |
+| 04.0024 | Zuwendungen vom Land |  |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | 0,0 | 0,0 | 35,0 | 40,0 | 100,0 |  |
+|  |  |  |  | Zuschuss |  |  |  |  |  |
+|  | Gesamtausgaben Investitionen Dritter gesamt |  |  | 338,0 | 310,0 | 35,0 | 40,0 | 100,0 |  |
+|  |  |  | Zuwendungen vom Land | 0,0 | 104,0 | 0,0 | 0,0 | 0,0 |  |
+|  |  |  |  | 338,0 | 206,0 | 35,0 | 40,0 | 100,0 |  |
+|  |  |  |  | Zuschuss Investitionen Dritter gesamt |  |  |  |  |  |
+|  |  |  | Gesamtausgaben Tiefbau | 3.175,6 | 3.735,1 | 5.378,1 | 5.658,8 | 6.470,7 |  |
+|  |  | Zuwendungen vom Land gesamt |  | 1.259,5 | 2.284,0 | 3.023,6 | 4.008,4 | 3.776,0 |  |
+|  |  | Anteil Gemeinden/Gemeindeverbänden |  | 41,5 | 29,0 | 436,0 | 184,8 | 271,0 |  |
+|  |  |  | Zuschuss Tiefbau gesamt | 1.874,6 | 1.422,1 | 1.918,5 | 1.465,6 | 2.423,7 |  |
+|  |  |  |  | VE 4.904,1 |  |  |  |  |  |
 
 - Haushaltsplan 2020 - Investitionen bewegliches Anlagevermögen – Anlage 3 _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 94, Vorbericht)_
 
@@ -3464,7 +3445,8 @@ Texte je Jahr: 2020: 123 · 2021: 65 · 2022: 85 · 2023: 89 · 2024: 87 · 2025
 | 57111.531800 | Zuschuss an Geo-Naturpark "Saale-Unstrut-Triasland" für "Kreisübergreifende Radwegestruktur" | 0,00 | 0 | 5.000 | 5.000 |
 | 57111.531800 | Zuschuss für Gründungsberater Mitz GmbH | 0,00 | 0 | 4.200 | 4.200 |
 | 57311.531506 | Investitionszuschuss an die Carl-von-Basedow-Klinikum Saalekreis gGmbH | 0,00 | 1.000.000 | 0 | -1.000.000 |
-|  | *1 Eigenanteil des Landkreises | 2.365.074 | 3.956.900 | 2.841.100 | -1.115.800 |
+|  |  | 2.365.074 | 3.956.900 | 2.841.100 | -1.115.800 |
+|  | *1 Eigenanteil des Landkreises |  |  |  |  |
 
 - Karte: Städte und Gemeinden/Verbandsgemeinde des Landkreises Saalekreis _(2020_Beschluss_HH-Plan.pdf, 2020, Plan, S. 6, Vorbericht)_
 

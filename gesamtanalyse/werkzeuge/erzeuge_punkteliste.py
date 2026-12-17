@@ -252,8 +252,7 @@ def md(punkte, zaehl, rows, th_summe, grafiktitel):
          f"sie stehen für {anteil_voll} % des Zuschussbedarfs der Teilhaushalte 01–09 von {zahl(bedarf_fach / 1e6)} Mio. EUR "
          f"(Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]). "
          f"{len(kurz)} Produkte zwischen 0,25 und 1 Mio. EUR bekommen einen Kurzsteckbrief, der Rest steht in einer Sammelzeile je Teilhaushalt.", "",
-         f"![{grafiktitel}](grafiken/punkte_je_teil.svg)",
-         "Quelle: `punkteliste.csv`; Teil D nach Zuschussbedarf Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R].", "",
+         f"![{grafiktitel}](grafiken/punkte_je_teil.svg)[^1]", "",
          "## So ist die Liste gebaut", "",
          "- **ID:** Teil und laufende Nummer (`B-05`), in Teil D Teilhaushalt und Produkt (`D05-26311`), Sammelzeile `D05-REST`.",
          "- **Stufe:** voll (Steckbrief ≤ 300 Wörter) · kurz (≤ 120 Wörter) · Sammelzeile. Teil D nach Zuschussbedarf, Teile 0–C und E nach Gewicht im Inventar (Einschätzung T20.I).",
@@ -273,7 +272,8 @@ def md(punkte, zaehl, rows, th_summe, grafiktitel):
         zb = p["zuschussbedarf_2027_mio"]
         zb = f"{float(zb):.2f}".replace(".", ",") if zb else ""
         l.append(f"| {p['id']} | {p['titel']} | {p['stufe']} | {p['paket']} | {zb} | {p['fundstellen']} |")
-    l += ["", "</details>", ""]
+    l += ["", "</details>", "",
+          "[^1]: `punkteliste.csv`; Teil D nach Zuschussbedarf Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R].", ""]
     return "\n".join(l)
 
 

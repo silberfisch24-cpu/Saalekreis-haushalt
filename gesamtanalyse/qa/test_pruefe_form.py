@@ -71,6 +71,21 @@ with tempfile.TemporaryDirectory() as tmp2:
     erwarte("echte Pflicht: Hebel" in t2, "Hebelregel echte Pflicht nicht erkannt")
     erwarte("Ampel grün, aber" in t2, "Ampelregel grün nicht erkannt")
 
+# DOKUPRAXIS §6 (#277): Kapitelanfänge A–C, E einheitlich
+KA = "---\nid: C-00\nteil: C\ntitel: {t}\nstatus: Entwurf\n---\n\n## Kernaussage\n\nEin Satz.\n"
+with tempfile.TemporaryDirectory() as tmp3:
+    w = Path(tmp3)
+    (w / "C_x").mkdir()
+    schlecht_ka = w / "C_x/C-00_kapitelanfang.md"
+    schlecht_ka.write_text(KA.format(t="Kapitelanfang Risiken"), encoding="utf-8")
+    t3 = " | ".join(t for _, t in pf.pruefe_datei(schlecht_ka, w, [], set(), {}).fehler)
+    erwarte("muss 00_kapitelanfang.md heißen" in t3 and "erwartet „Teil C – <Name>“" in t3,
+            f"Kapitelanfang C: Name/Titel nicht erkannt: {t3}")
+    gut_ka = w / "C_x/00_kapitelanfang.md"
+    gut_ka.write_text(KA.format(t="Teil C – Risiken"), encoding="utf-8")
+    b3 = pf.pruefe_datei(gut_ka, w, [], set(), {})
+    erwarte(not b3.fehler and b3.info.get("kapitelanfang"), f"Kapitelanfang C beanstandet: {b3.fehler}")
+
 # Regel 11: öffentliches Repo
 import tempfile  # noqa: E402
 with tempfile.TemporaryDirectory() as tmp:

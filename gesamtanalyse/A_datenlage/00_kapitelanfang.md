@@ -10,7 +10,7 @@ status: Entwurf
 Die Haushalte 2020 bis 2027 sind gesamt und je Teilhaushalt erfasst und geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte (A-01). Je Produkt fehlt das Ist für 2019, 2020 und 2022, weil diese Pläne keine Produktpläne enthalten; Produktreihen haben dort Lücken (A-02). Die Zahlen des Plans 2027 sind in sich stimmig, Fehler stecken in Nebenrechnungen, Kennzahlen und Texten (A-03).
 
 ![Ist je Produkt fehlt für 2019, 2020 und 2022](grafiken/A-00_1.svg)
-Quelle: db/haushalt_2020–2026.sqlite und db/haushalt.sqlite, Spalte Ergebnis; Daten `daten/A-00.json`.
+Quelle: Haushaltspläne 2020–2027, Vorjahresspalte Ergebnis (Ist zwei Jahre zuvor); Ist 2025 vorläufig.
 
 ## Worum es geht
 

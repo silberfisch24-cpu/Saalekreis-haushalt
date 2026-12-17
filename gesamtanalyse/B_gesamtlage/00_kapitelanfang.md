@@ -10,7 +10,7 @@ status: Entwurf
 Sechs der elf Befunde zur Gesamtlage zeigen deutlichen Handlungsbedarf: Defizit, Ausgleich 2027, Eigenkapital, Liquidität, fehlendes Konsolidierungskonzept und Ankündigungen ohne Umsetzung (B-01 bis B-05, B-11). Die übrigen fünf betreffen die Planungsqualität, also Ist besser als Plan, flache Finanzplanung, Nachträge, Reserven und Aussagen gegen Zahlen (B-06 bis B-10).
 
 ![6 von 11 Befunden der Gesamtlage zeigen deutlichen Handlungsbedarf](grafiken/B-00_1.svg)
-Quelle: Köpfe der Kapiteldokumente B-01 bis B-11 (Feld ampel); Daten `daten/B-00.json`.
+Quelle: Ampel in den Kapiteldokumenten B-01 bis B-11.
 
 ## Worum es geht
 

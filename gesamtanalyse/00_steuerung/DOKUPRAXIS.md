@@ -110,3 +110,11 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 - Eine Kennzahl wird nur genutzt, wenn Menge und Betrag konsistent und belastbar sind (gleiche Zählweise über die Jahre, keine Widersprüche zwischen Dokumenten). Sonst keine Normierung, sondern Frage an die Verwaltung (Beispiel Burg Querfurt: Besucherzählung verdoppelt, ungeklärt).
 - Sondereffekte durch Verschieben von Ausgaben in andere Haushaltsstellen (z. B. Gebäudeunterhalt ab 2027 ins Immobilienmanagement, ÖPNV TH 04 → 06 ab 2022) werden bereinigt, bevor normiert oder verglichen wird; die Bereinigung steht in den Details.
 - Ein Bruch, der sich nicht bereinigen lässt, beendet die Reihe (Lücke), er wird nicht überbrückt.
+
+## 8 Anhang statt Ausnahme (Christian, 17.12.2026 21:46)
+
+Was die normierte Form sprengen würde (Recherche, Herleitung, Fallsammlung, längerer Rechenweg), steht in einem Anhang. Ein Anhang vertieft genau ein Thema und ist im Aufbau freier. Er beginnt aber mit ein bis drei Sätzen dazu, was er belegt und welchem Teil er dient. Der Hauptteil verweist an einer Stelle darauf (ein Satz oder eine Fußnote) und wiederholt ihn nicht. Wer nur den Hauptteil liest, versteht alles Wesentliche.
+
+**Form:** Ordner `anhang/`, eine Datei je Anhang, id `AH-<nr>` (AH-01, AH-02 …), Kopf wie ein Kapiteldokument (id, teil `AH`, titel „Anhang <nr> – …“, status) plus Feld `dient` (Teil oder id, dem der Anhang dient). Die Längenregeln aus §1 gelten nicht; Fußnotenregel (§7), Kennzeichen und Regel 11 (keine Chat-Zitate, keine Namen) gelten. Im Gesamtdokument stehen die Anhänge hinter Teil E.
+
+**Erster Anhang:** AH-01 „Recherche: Was andere Kommunen, Rechnungshöfe und das Land lehren“ (Berichte T16–T18 mit Quellenstand, T21, T22), dient Teil 3.

@@ -5,7 +5,7 @@
 
 > **Grenzen (bitte zuerst lesen).** Gearbeitet wurde nur mit der Websuche. Die Seiten der Rechnungshöfe (auch
 > `lrh.sachsen-anhalt.de`), des Landesverwaltungsamts und der Volltext auf `landesrecht.sachsen-anhalt.de` sind aus der Cloud
-> gesperrt; Christians PC und Chrome waren offline. **Kein Volltext wurde gelesen.** Jede Aussage stützt sich auf Suchauszüge
+> gesperrt; ein Rechner außerhalb der Arbeitsumgebung war nicht verfügbar. **Kein Volltext wurde gelesen.** Jede Aussage stützt sich auf Suchauszüge
 > aus den verlinkten Dokumenten; Seitenzahlen fehlen deshalb. Zitate sind Auszüge, nicht am Original geprüft.
 > Die Zahlen zum Saalekreis stammen nur aus den gemergten Berichten T15 und R (`docs/06_RECHTSGRUNDLAGEN.md`), die dort belegt sind.
 > Kennzeichnung: **[F]** Fakt laut Quelle · **[E]** Einstufung T18 · **[KI]** Bewertung/Vorschlag T18.
@@ -180,7 +180,7 @@ und 7 sind nach den vorliegenden Unterlagen nicht erkennbar umgesetzt; ob Prüfr
 
 ## 5. Was offen ist und nachgeprüft werden sollte
 
-- Volltexte lesen, sobald PC/Chrome an sind: LRH LSA Kommunalbericht 2024 (Q1) und Beratende Äußerung 2020 (Q4); MI-Hinweise
+- Volltexte lesen, sobald ein Zugang verfügbar ist: LRH LSA Kommunalbericht 2024 (Q1) und Beratende Äußerung 2020 (Q4); MI-Hinweise
   zum Konsolidierungskonzept (MBl. LSA 2024 S. 764, Änderung 2026 S. 183); SRH Jahresbericht 2024 HzE (Q12); RH RLP Gutachten (Q8).
 - Ob der Saalekreis Prüfrechte in Entgeltvereinbarungen hat und wer verhandelt (Frage an die Verwaltung).
 - Begründung der LRH-Kritik am Erleichterungs-Erlass 2024 (Q6).

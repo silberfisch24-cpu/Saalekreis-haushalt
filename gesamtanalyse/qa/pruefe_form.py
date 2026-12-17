@@ -181,10 +181,10 @@ def grafiken(text):
     return aus
 
 
-def git_geaendert(ref):
+def git_geaendert(ref, alle=False):
     erg = subprocess.run(["git", "diff", "--name-only", f"{ref}...HEAD"], cwd=REPO,
                          capture_output=True, text=True, check=True)
-    return [REPO / z for z in erg.stdout.split() if z.endswith(".md")]
+    return [REPO / z for z in erg.stdout.split() if alle or z.endswith(".md")]
 
 
 # ---------------------------------------------------------------- Prüfung einer Datei
@@ -502,6 +502,48 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
     return b
 
 
+# ---------------------------------------------------------------- Regel 11: öffentliches Repo
+OEFFENTLICH_AUSNAHMEN = {"oeffentlich.csv", "pruefe_form.py", "test_pruefe_form.py"}
+TEXTENDUNGEN = {".md", ".csv", ".py", ".svg", ".json", ".txt", ".html", ".yml", ".yaml"}
+
+
+def lade_oeffentlich():
+    pfad = QA / "oeffentlich.csv"
+    if not pfad.exists():
+        return []
+    with pfad.open(encoding="utf-8") as f:
+        return [(re.compile(z["muster"]), z["stufe"], z["hinweis"]) for z in csv.DictReader(f)]
+
+
+def pruefe_oeffentlich(dateien, regeln):
+    """Christian 17.12. 14:06 (über T20): keine Chat-Zitate, persönlichen Vermerke, Namen von
+    Gesprächspartnern unter gesamtanalyse/ – gilt für alle Textdateien, nicht nur Markdown."""
+    aus = []
+    for p in dateien:
+        if p.name in OEFFENTLICH_AUSNAHMEN or p.suffix.lower() not in TEXTENDUNGEN or "testfaelle" in p.parts:
+            continue
+        try:
+            zeilen = p.read_text(encoding="utf-8").splitlines()
+        except (UnicodeDecodeError, FileNotFoundError):
+            continue
+        for nr, zeile in enumerate(zeilen, 1):
+            for muster, stufe, hinweis in regeln:
+                m = muster.search(zeile)
+                if m:
+                    aus.append((p, nr, stufe, hinweis, m.group(0)))
+    return aus
+
+
+def bericht_oeffentlich(funde):
+    if not funde:
+        return "### Regel 11 öffentliches Repo\n- keine Beanstandung\n"
+    z = ["### Regel 11 öffentliches Repo"]
+    for p, nr, stufe, hinweis, treffer in funde:
+        name = str(p.relative_to(REPO)) if REPO in p.parents else str(p)
+        z.append(f"- {'FEHLER' if stufe == 'FEHLER' else '[ ] PRÜFEN'} (Regel 11): `{name}:{nr}` „{treffer}“ – {hinweis}")
+    return "\n".join(z) + "\n"
+
+
 # ---------------------------------------------------------------- Querschnitt über alle Dateien
 def schindeln(text, n=12):
     w = re.findall(r"[\wÄÖÜäöüß]+", re.sub(r"<[^>]+>|\([^)]*\)", " ", text).lower())
@@ -547,9 +589,10 @@ def bericht_text(b):
     return "\n".join(z) + "\n"
 
 
-def protokoll(befunde, pr, kennung, ziel):
+def protokoll(befunde, pr, kennung, ziel, funde=()):
     heute = datetime.date.today().isoformat()
-    gesamt = "Nachbesserung" if any(b.fehler for b in befunde) else "bestanden"
+    gesamt = "Nachbesserung" if any(b.fehler for b in befunde) or any(f[2] == "FEHLER" for f in funde) \
+        else "bestanden"
     z = [f"# Formprüfung PR #{pr} – {kennung}", "",
          f"> T20.Q, {heute}. Maschinell: `python3 -I gesamtanalyse/qa/pruefe_form.py` gegen DOKUPRAXIS.md Abschnitt 4. "
          "Zahlen prüft P.", "",
@@ -557,6 +600,7 @@ def protokoll(befunde, pr, kennung, ziel):
          f"{sum(len(b.fehler) for b in befunde)} Fehler · {sum(len(b.pruefen) for b in befunde)} Prüfhinweise", "",
          "## Maschinelle Prüfung", ""]
     z += [bericht_text(b) for b in befunde]
+    z += [bericht_oeffentlich(list(funde)), ""]
     z += ["## Handprüfung T20.Q", "",
           "- [ ] Grafiktitel = Aussage, Grafik zeigt genau die Kernaussage (Regel 4)",
           "- [ ] Fakt, Annahme, Bewertung getrennt; Kennzeichen richtig gesetzt (Regel 7)",
@@ -626,17 +670,29 @@ def main(argv=None):
     ap.add_argument("--protokoll", metavar="PR", help="Protokoll qa/protokolle/PR<nr>_<kennung>.md schreiben")
     ap.add_argument("--kennung", default="lieferung")
     ap.add_argument("--stand", action="store_true", help="qa/FORMSTAND.md schreiben")
+    ap.add_argument("--oeffentlich", action="store_true",
+                    help="nur Regel 11 (öffentliches Repo) über alle Textdateien unter der Wurzel")
     a = ap.parse_args(argv)
 
     wurzel = a.wurzel.resolve()
     korpus = inhaltsdateien(wurzel)
+    regeln = lade_oeffentlich()
+    if a.oeffentlich:
+        funde = pruefe_oeffentlich(sorted(p for p in wurzel.rglob("*") if p.is_file()), regeln)
+        print(bericht_oeffentlich(funde))
+        return 1 if any(f[2] == "FEHLER" for f in funde) else 0
+    alle_geaendert = []
     if a.dateien:
         dateien = [p.resolve() for p in a.dateien]
+        alle_geaendert = dateien
     elif a.seit:
+        alle_geaendert = [p for p in git_geaendert(a.seit, alle=True) if p.exists() and wurzel in p.resolve().parents]
         dateien = [p for p in git_geaendert(a.seit) if p.exists() and wurzel in p.resolve().parents
                    and p.resolve().relative_to(wurzel).parts[0] not in NICHT_LIEFERUNG]
     else:
         dateien = korpus
+        alle_geaendert = sorted(p for p in wurzel.rglob("*") if p.is_file())
+    funde = pruefe_oeffentlich(alle_geaendert, regeln)
 
     massstab = wurzel / "0_massstab" / "MASSSTAB.md"
     codes = lade_massstab(massstab)
@@ -656,13 +712,14 @@ def main(argv=None):
         print(bericht_text(b))
     if not befunde:
         print("Keine Inhaltsdateien gefunden.")
+    print(bericht_oeffentlich(funde))
     if a.protokoll:
         ziel = QA / "protokolle" / f"PR{a.protokoll}_{a.kennung}.md"
-        print(f"Protokoll: {ziel.relative_to(REPO)} – {protokoll(befunde, a.protokoll, a.kennung, ziel)}")
+        print(f"Protokoll: {ziel.relative_to(REPO)} – {protokoll(befunde, a.protokoll, a.kennung, ziel, funde)}")
     if a.stand:
         formstand(befunde, QA / "FORMSTAND.md")
         print("Formstand: gesamtanalyse/qa/FORMSTAND.md")
-    return 1 if any(b.fehler for b in befunde) else 0
+    return 1 if any(b.fehler for b in befunde) or any(f[2] == "FEHLER" for f in funde) else 0
 
 
 if __name__ == "__main__":

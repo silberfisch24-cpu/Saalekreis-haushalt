@@ -53,6 +53,16 @@ for satz, n in [("Der Bedarf steigt um 1,2 Mio. EUR bis 2030 (HH 2027 S. 12). Da
 erwarte(not any("Tabelle" in t for _, t in gut["MASSSTAB.md"].fehler), "Definitionstabelle in Teil 0 beanstandet")
 erwarte(not any("Best-Case" in t for _, t in gut["MASSSTAB.md"].fehler), "Kompositum Best-Case-Pfad beanstandet")
 
+# Regel 11: öffentliches Repo
+import tempfile  # noqa: E402
+with tempfile.TemporaryDirectory() as tmp:
+    f = Path(tmp) / "x.md"
+    f.write_text("Wie Christian im Projektchat (cmsg_01Abc) sagte.\nNeutraler Satz.\n", encoding="utf-8")
+    funde = pf.pruefe_oeffentlich([f], pf.lade_oeffentlich())
+    stufen = [st for _, _, st, _, _ in funde]
+    erwarte(stufen.count("FEHLER") == 1 and "PRÜFEN" in stufen, f"Regel 11 nicht erkannt: {funde}")
+    erwarte(all(nr == 1 for _, nr, _, _, _ in funde), "Regel 11: neutrale Zeile beanstandet")
+
 if fehlschlaege:
     print("FEHLGESCHLAGEN:\n- " + "\n- ".join(fehlschlaege))
     sys.exit(1)

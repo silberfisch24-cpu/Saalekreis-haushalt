@@ -1,0 +1,14 @@
+{
+ "id": "B-02",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "defizit_2027_mio": 35.0,
+ "ruecklage_31_12_2026_mio": 19.7,
+ "verbesserung_2026_erwartet_mio": 10.0,
+ "luecke_mio": 15.4,
+ "luecke_mit_verbesserung_mio": 5.4,
+ "belege": {
+  "defizit": "HH2027_T1 S. 120",
+  "ruecklage": "HH2027_T1 S. 92",
+  "verbesserung": "HH2027_T1 S. 92"
+ }
+}

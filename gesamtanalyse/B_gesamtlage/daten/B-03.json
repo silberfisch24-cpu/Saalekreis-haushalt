@@ -1,0 +1,67 @@
+{
+ "id": "B-03",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "eigenkapital_mio": [
+  {
+   "jahr": 2021,
+   "wert": 130.1,
+   "art": "Ist",
+   "beleg": "HH2027_T1 S. 22"
+  },
+  {
+   "jahr": 2022,
+   "wert": 135.5,
+   "art": "Ist",
+   "beleg": "HH2027_T1 S. 22"
+  },
+  {
+   "jahr": 2023,
+   "wert": 134.3,
+   "art": "Ist",
+   "beleg": "HH2027_T1 S. 22"
+  },
+  {
+   "jahr": 2024,
+   "wert": 139.8,
+   "art": "Ist",
+   "beleg": "HH2027_T1 S. 22"
+  },
+  {
+   "jahr": 2025,
+   "wert": 168.5,
+   "art": "Ist",
+   "beleg": "HH2027_T1 S. 22"
+  },
+  {
+   "jahr": 2026,
+   "wert": 124.7,
+   "art": "Plan",
+   "beleg": "[R] HH2027_T1 S. 22, S. 92, S. 120"
+  },
+  {
+   "jahr": 2027,
+   "wert": 89.7,
+   "art": "Plan",
+   "beleg": "[R] HH2027_T1 S. 22, S. 92, S. 120"
+  },
+  {
+   "jahr": 2028,
+   "wert": 49.2,
+   "art": "Finanzplanung",
+   "beleg": "[R] HH2027_T1 S. 22, S. 92, S. 120"
+  },
+  {
+   "jahr": 2029,
+   "wert": 4.5,
+   "art": "Finanzplanung",
+   "beleg": "[R] HH2027_T1 S. 22, S. 92, S. 120"
+  },
+  {
+   "jahr": 2030,
+   "wert": -43.5,
+   "art": "Finanzplanung",
+   "beleg": "[R] HH2027_T1 S. 22, S. 92, S. 120"
+  }
+ ],
+ "quelle": "analysen/verbindlichkeiten_ruecklagen/out/t10_atlas.json"
+}

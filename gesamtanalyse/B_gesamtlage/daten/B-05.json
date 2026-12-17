@@ -1,0 +1,33 @@
+{
+ "id": "B-05",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "ereignisse": [
+  {
+   "jahr": 2026,
+   "text": "LVwA: Pflicht zum Konzept schon für 2026",
+   "beleg": "LVwA_GEN_HH2026 S. 3–4"
+  },
+  {
+   "jahr": 2027,
+   "text": "LVwA erwartet Konzept mit Beschluss HH 2027",
+   "beleg": "LVwA_GEN_HH2026 S. 4"
+  },
+  {
+   "jahr": 2027,
+   "text": "Defizit 35,0 > Rücklage 19,7: Ausgleich verfehlt",
+   "beleg": "HH2027_T1 S. 92, 120"
+  },
+  {
+   "jahr": 2028,
+   "text": "Verwaltung: Konzept erst mit HH 2028",
+   "beleg": "Antwort KV 07.12.2026"
+  },
+  {
+   "jahr": 2030,
+   "text": "Eigenkapital aufgebraucht, Grenze § 110 knapp",
+   "beleg": "T10 V4, T9 A2"
+  }
+ ],
+ "fehlbetraege_2027_2030_mio": 168.2,
+ "beleg_fehlbetraege": "HH2027_T1 S. 120"
+}

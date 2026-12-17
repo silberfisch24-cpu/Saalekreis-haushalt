@@ -841,3 +841,57 @@ with open(os.path.join(OUT, 't19_ergebnis.svg'), 'w', encoding='utf-8') as fh:
     fh.write(svg_linien())
 with open(os.path.join(OUT, f't19_hebel_{ZIEL}.svg'), 'w', encoding='utf-8') as fh:
     fh.write(svg_hebel())
+
+
+# ---------------------------------------------------------------------------
+# 7 Gebühren und Entgelte: heutiger Kostendeckungsgrad (Christian 17.12.2026 12:56, Grundlage für Modell „50 % Kostendeckung“)
+# ---------------------------------------------------------------------------
+FESTLEGUNG = {   # wer die Gebührensätze festlegt [E, nur eindeutige Fälle]
+    '12261': 'Bund (GebOSt)', '12281': 'Bund (AufenthV)', '12272': 'Bund (StAGebV)', '52111': 'Land (BauGebVO LSA)',
+    '53710': 'Kreis (Satzung, kostendeckend nach KAG LSA)', '12212': 'Bund/Land (u. a. WaffKostV)',
+}
+KOST = {}
+for p, z, v in c27.execute("select produkt_nr,zeile_nr,betrag_eur from wert where planjahr=2027 and ebene='produkt' "
+                           "and plan='Ergebnisplan' and jahr=2027 and zeile_nr in (4,5,16,17,24)"):
+    KOST.setdefault(p, {})[z] = mio(v)
+GEB_ZEILEN = []
+for p, d in KOST.items():
+    if T5.get(p, {}).get('teilhaushalt') not in TH_FACH:
+        continue
+    fr = T5[p]['kennzeichnung'] == 'freiwillig'
+    geb, ent = d.get(4, 0.0), (d.get(5, 0.0) if fr else 0.0)
+    if geb + ent < 0.02:
+        continue
+    kosten = d.get(17, 0.0) + d.get(24, 0.0)
+    fest = FESTLEGUNG.get(p, 'Kreis (Entgeltordnung)' if fr else 'offen')
+    GEB_ZEILEN.append((p, fr, kosten, d.get(16, 0.0), geb + ent, fest))
+GEB_ZEILEN.sort(key=lambda r: -r[4])
+
+G = []
+g = G.append
+g('# T19 – Gebühren und Entgelte 2027: heutiger Kostendeckungsgrad\n')
+g('> Erzeugt von `erzeuge_t19.py`. Plan 2027 (HH2027_T1, Teilergebnisplan je Produkt). Mio. EUR. '
+  'Kosten = ordentliche Aufwendungen (Zeile 17, mit Abschreibungen) + Aufwendungen aus internen Leistungen (Zeile 24). '
+  'Gebühren = öffentlich-rechtliche Leistungsentgelte (Zeile 4); bei freiwilligen Einrichtungen zusätzlich privatrechtliche Entgelte (Zeile 5). '
+  'Erfasst sind alle Produkte der TH 01–09 mit mindestens 20 TEUR Gebühren oder Entgelten.\n')
+g('| Produkt | Art | Kosten 2027 | darin Abschreibungen | Gebühren/Entgelte 2027 | Kostendeckung | fehlt bis 50 % | Wer legt die Sätze fest [E] | Beleg |')
+g('|---|---|---:|---:|---:|---:|---:|---|---|')
+s_k = s_g = s_l = 0.0
+s_l_kreis = 0.0
+for p, fr, k, afa, e, fest in GEB_ZEILEN:
+    luecke = max(0.0, 0.5 * k - e)
+    s_k += k; s_g += e; s_l += luecke
+    if fest.startswith('Kreis') and p not in GEBUEHREN_AUSGENOMMEN:
+        s_l_kreis += luecke
+    g(f'| {p} {T5[p]["produkt_bez"][:40]} | {"Entgelt (freiwillig)" if fr else "Gebühr"} | {f(k,2)} | {f(afa,2)} | {f(e,2)} | {pz(e/k)} | '
+      f'{f(luecke,2)} | {fest} | HH2027_T1 S. {PROD_SEITE.get(p)} |')
+g(f'| **Summe** | | **{f(s_k,2)}** | | **{f(s_g,2)}** | **{pz(s_g/s_k)}** | **{f(s_l,2)}** | | |')
+ohne_abf = [r for r in GEB_ZEILEN if r[0] not in GEBUEHREN_AUSGENOMMEN]
+k2, e2 = sum(r[2] for r in ohne_abf), sum(r[4] for r in ohne_abf)
+g(f'\nOhne Abfallwirtschaft (Gebührenhaushalt, muss kostendeckend sein): Kosten {f(k2,2)}, Gebühren/Entgelte {f(e2,2)}, Kostendeckung {pz(e2/k2)} [R]. '
+  f'Davon in Bereichen, deren Sätze der Kreis selbst festlegt (freiwillige Einrichtungen): fehlen bis 50 % {f(s_l_kreis,2)} [R].\n')
+g('Hinweise: Kostendeckung je Produkt, nicht je Gebührentatbestand – ein Produkt enthält auch Aufgaben ohne Gebühr (z. B. Aufsicht, Beratung). '
+  '„Wer legt fest“ nur für eindeutige Fälle eingestuft, sonst „offen“ (Verwaltungskostensatzung des Kreises oder Landesrecht, nicht geprüft). '
+  'Bauaufsicht liegt bereits über 100 %.\n')
+with open(os.path.join(OUT, 'GEBUEHREN_KOSTENDECKUNG.md'), 'w', encoding='utf-8') as fh:
+    fh.write('\n'.join(G) + '\n')

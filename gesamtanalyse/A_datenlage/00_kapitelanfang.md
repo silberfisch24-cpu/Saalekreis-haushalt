@@ -1,0 +1,17 @@
+---
+id: A-00
+teil: A
+titel: Teil A – Datenlage
+status: Entwurf
+---
+
+## Kernaussage
+
+Die Haushalte 2020 bis 2027 sind gesamt und je Teilhaushalt erfasst und geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte (A-01). Je Produkt fehlt das Ist für 2019, 2020 und 2022, weil diese Pläne keine Produktpläne enthalten; Produktreihen haben dort Lücken (A-02). Die Zahlen des Plans 2027 sind in sich stimmig, Fehler stecken in Nebenrechnungen, Kennzahlen und Texten (A-03).
+
+![Ist je Produkt fehlt für 2019, 2020 und 2022](grafiken/A-00_1.svg)
+Quelle: Haushaltspläne 2020–2027, Vorjahresspalte Ergebnis (Ist zwei Jahre zuvor); Ist 2025 vorläufig.
+
+## Worum es geht
+
+Teil A sagt, worauf die Analyse steht: welche Unterlagen erfasst sind (A-01), was fehlt (A-02), wo das Planwerk sich widerspricht (A-03), wie Begriffe gemeint sind (A-04) und welche Vergleiche mit anderen Kreisen möglich sind (A-05). Die Steckbriefe verweisen hierher, statt Lücken einzeln zu erklären.

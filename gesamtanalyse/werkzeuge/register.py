@@ -10,6 +10,9 @@ Quellen:
   - YAML-Köpfe aller Dokumente (*.md mit Kopf `---` … `---` und Feld `id`) unter gesamtanalyse/ (DOKUPRAXIS §5):
     Steckbrief = Teil D oder Kopffeld `rechtsbindung` → voller Kopf Pflicht;
     Kapiteldokument (Teil 0, A, B, C, E, F) → Mindestkopf id, teil, titel, status.
+    Kapitelanfang (`00_kapitelanfang.md`, id A-00, B-00, C-00 bzw. Dxx-00 in THxx/) → Mindestkopf, wird nicht
+    als Diskussionspunkt gezählt, sondern in STAND.md gesondert geführt (DOKUPRAXIS §6, T20).
+    Die Sammelzeile Dxx-REST steht im Kapitelanfang (Daten daten/Dxx-REST.json) und gilt als belegt, sobald beides vorliegt.
     Liegt ein Dokument vor, gelten seine Kopfwerte; Abweichungen zur Planliste werden gemeldet.
 Kein Wert wird von Hand eingetragen; das Skript ist idempotent (gleiche Eingabe → gleiche Dateien).
 """
@@ -24,7 +27,7 @@ GA = pathlib.Path(__file__).resolve().parent.parent          # gesamtanalyse/
 REG = GA / "register"
 
 PLAN_SPALTEN = ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen"]
-KOPF_SPALTEN = ["rechtsbindung", "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab",
+KOPF_SPALTEN = ["rechtsbindung", "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab", "hebel_voll",
                 "ampel", "massstab", "status", "pruefstand", "quellenstand"]
 SPALTEN = PLAN_SPALTEN + KOPF_SPALTEN + ["fragen", "datei"]
 PFLICHT_STECKBRIEF = ["id", "teil", "titel", "rechtsbindung", "ampel", "status"]
@@ -41,6 +44,8 @@ ERLAUBT = {
 }
 STATUS_OFFEN = "geplant"                   # nur im Register: Punkt geplant, Dokument fehlt noch
 NICHT_DURCHSUCHEN = {"00_steuerung", "01_inventar", "register", "qa", "werkzeuge"}
+KAPITELANFANG = "00_kapitelanfang.md"
+HORIZONT = 2032                            # Zielhorizont der Konsolidierung
 TEILE_ORDNER = {"0": "0_massstab", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien",
                 "D": "D_einzelanalysen", "E": "E_querschnitt", "F": "F_gesamtdokument"}
 
@@ -127,7 +132,16 @@ def pruefe_namen(rel, k, fehler):
     soll = TEILE_ORDNER.get(teil)
     if soll and rel.parts[0] != soll:
         fehler.append(f"{rel}: teil {teil} gehört nach `{soll}/`")
-    if teil == "D":
+    if ist_kapitelanfang(rel):
+        if teil == "D" and (len(rel.parts) != 3 or not rel.parts[1].startswith("TH")):
+            fehler.append(f"{rel}: Kapitelanfang gehört nach `D_einzelanalysen/THxx/`")
+        elif teil != "D" and len(rel.parts) != 2:
+            fehler.append(f"{rel}: Kapitelanfang gehört direkt in den Ordner des Teils")
+        elif als_text(k.get("id")) != kapitel_id(rel, teil):
+            fehler.append(f"{rel}: id des Kapitelanfangs soll `{kapitel_id(rel, teil)}` sein")
+    elif re.fullmatch(r"(?:[0A-F]|D\d\d)-00", als_text(k.get("id"))):
+        fehler.append(f"{rel}: id {als_text(k.get('id'))} ist ein Kapitelanfang – Datei muss `{KAPITELANFANG}` heißen")
+    elif teil == "D":
         th, prod = als_text(k.get("th")).zfill(2), als_text(k.get("produkt"))
         if len(rel.parts) != 3 or rel.parts[1] != f"TH{th}":
             fehler.append(f"{rel}: Steckbrief TH {th} gehört nach `D_einzelanalysen/TH{th}/`")
@@ -135,8 +149,44 @@ def pruefe_namen(rel, k, fehler):
             fehler.append(f"{rel}: Dateiname soll `{prod}_<kurzname>.md` lauten (Kleinbuchstaben, ohne Umlaute)")
 
 
-def ist_steckbrief(k):
+def ist_kapitelanfang(rel):
+    return rel.name == KAPITELANFANG
+
+
+def kapitel_id(rel, teil):
+    return f"D{rel.parts[1][2:]}-00" if teil == "D" and len(rel.parts) == 3 else f"{teil}-00"
+
+
+def ist_steckbrief(k, rel):
+    if ist_kapitelanfang(rel):
+        return False
     return als_text(k.get("teil")) == "D" or "rechtsbindung" in k
+
+
+def pruefe_hebeljahre(rel, k, fehler):
+    ab, voll = als_text(k.get("hebel_ab")), als_text(k.get("hebel_voll"))
+    for s, w in (("hebel_ab", ab), ("hebel_voll", voll)):
+        if w and not re.fullmatch(r"20\d\d", w):
+            fehler.append(f"{rel}: {s} = „{w}“ ist kein Jahr")
+    if re.fullmatch(r"20\d\d", voll):
+        untergrenze = int(ab) if re.fullmatch(r"20\d\d", ab) else 0
+        if not untergrenze <= int(voll) <= HORIZONT:
+            fehler.append(f"{rel}: hebel_voll {voll} muss zwischen hebel_ab und {HORIZONT} liegen")
+
+
+def pruefe_th_ordner(ga):
+    """Im Ordner THxx nur .md; Daten nach daten/ (Name beginnt mit Dxx-), Bilder nach grafiken/."""
+    out = []
+    for th in sorted((ga / "D_einzelanalysen").glob("TH*")):
+        dxx = "D" + th.name[2:]
+        for p in sorted(th.iterdir()):
+            if p.is_file() and p.suffix != ".md" and p.name != ".gitkeep":
+                out.append(f"{p.relative_to(ga)}: gehört nach `daten/` (Name `{dxx}-…`) bzw. `werkzeuge/`, nicht lose in {th.name}/")
+        if (th / "daten").is_dir():
+            for p in sorted((th / "daten").iterdir()):
+                if p.is_file() and p.name != ".gitkeep" and not p.name.startswith(dxx + "-"):
+                    out.append(f"{p.relative_to(ga)}: Datendatei soll mit `{dxx}-` beginnen")
+    return out
 
 
 def fremde_in_grafiken(ga):
@@ -147,15 +197,20 @@ def fremde_in_grafiken(ga):
 
 
 def pruefe_anhaenge(p, rel, pid, fehler):
-    """daten/<id>.json und grafiken/<id>_<n>.svg: Benennung und Existenz der referenzierten Dateien."""
+    """daten/<id>.json und grafiken/<id>_<n>.svg: Benennung und Existenz der referenzierten Dateien.
+    Kapitelanfang Dxx-00 darf zusätzlich daten/Dxx-REST.json, daten/Dxx-kapitel.json, grafiken/Dxx-kapitel_<n>.svg nutzen."""
     text = p.read_text(encoding="utf-8")
+    namen = [pid]
+    if ist_kapitelanfang(rel) and pid.endswith("-00"):
+        namen += [pid[:-3] + "-REST", pid[:-3] + "-kapitel"]
+    muster = "|".join(re.escape(n) for n in namen)
     for z in re.findall(r"(?:daten|grafiken)/[^\s)\"'`>]+", text):
-        if "<" in z:
+        if "<" in z or "*" in z:
             continue
-        if z.startswith("daten/") and z != f"daten/{pid}.json":
+        if z.startswith("daten/") and not re.fullmatch(rf"daten/(?:{muster})\.json", z):
             fehler.append(f"{rel}: Datendatei `{z}` soll `daten/{pid}.json` heißen")
         if (z.startswith("grafiken/") and pathlib.PurePosixPath(z).suffix.lower() in BILDER
-                and not re.fullmatch(rf"grafiken/{re.escape(pid)}_\d+\.svg", z)):
+                and not re.fullmatch(rf"grafiken/(?:{muster})_\d+\.svg", z)):
             fehler.append(f"{rel}: Grafik `{z}` soll `grafiken/{pid}_<n>.svg` heißen")
         if not (p.parent / z).exists():
             fehler.append(f"{rel}: `{z}` fehlt")
@@ -175,20 +230,20 @@ def baue(ga=GA):
                 r["paket"] = r["thread"]
             plan[r["id"].strip()] = {s: (r.get(s) or "").strip() for s in PLAN_SPALTEN}
 
-    punkte, fragen, gesehen = collections.OrderedDict(), [], {}
+    punkte, kapitel, fragen, gesehen = collections.OrderedDict(), {}, [], {}
     for p, rel in finde_steckbriefe(ga):
         text = p.read_text(encoding="utf-8")
         k = lies_kopf(text)
         if not k or "id" not in k:
             if rel.parts[0] == "D_einzelanalysen":
-                hinweise.append(f"{rel}: kein Steckbrief-Kopf (nicht im Register)")
+                hinweise.append(f"{rel}: kein Kopf (nicht im Register; Kapitelanfang und Steckbrief brauchen einen)")
             continue
         pid = als_text(k["id"])
         if pid in gesehen:
             fehler.append(f"{rel}: id {pid} doppelt (auch {gesehen[pid]})")
             continue
         gesehen[pid] = rel
-        for s in (PFLICHT_STECKBRIEF if ist_steckbrief(k) else PFLICHT_KAPITEL):
+        for s in (PFLICHT_STECKBRIEF if ist_steckbrief(k, rel) else PFLICHT_KAPITEL):
             if not als_text(k.get(s)):
                 fehler.append(f"{rel}: Kopffeld `{s}` fehlt")
         for s, werte in ERLAUBT.items():
@@ -196,6 +251,7 @@ def baue(ga=GA):
             if w and w not in werte:
                 fehler.append(f"{rel}: {s} = „{w}“ nicht erlaubt ({' | '.join(werte)})")
         pruefe_namen(rel, k, fehler)
+        pruefe_hebeljahre(rel, k, fehler)
         pruefe_anhaenge(p, rel, pid, fehler)
 
         z = dict(plan.pop(pid, {}) or {s: "" for s in PLAN_SPALTEN})
@@ -215,20 +271,29 @@ def baue(ga=GA):
         if nrn and nrn != list(range(1, len(nrn) + 1)):
             fehler.append(f"{rel}: Fragen nicht fortlaufend nummeriert ({nrn})")
         z["fragen"], z["datei"] = str(len(fr)), rel.as_posix()
-        punkte[pid] = z
+        if ist_kapitelanfang(rel):
+            kapitel[pid] = z
+        else:
+            punkte[pid] = z
         fragen += [{"id": pid, "nr": n, "frage": f, "datei": rel.as_posix()} for n, f in fr]
 
-    for pid, z in plan.items():                                # geplant, noch ohne Steckbrief
+    for pid, z in plan.items():                                # geplant, noch ohne eigenes Dokument
         z = dict(z, **{s: "" for s in KOPF_SPALTEN}, fragen="0", datei="")
         z["status"] = STATUS_OFFEN
+        rest = re.fullmatch(r"D(\d\d)-REST", pid)
+        if rest:                                               # Sammelzeile im Kapitelanfang (DOKUPRAXIS §6)
+            ka = kapitel.get(f"D{rest.group(1)}-00")
+            if ka and ka["datei"] and (ga / pathlib.PurePosixPath(ka["datei"]).parent / "daten" / f"{pid}.json").exists():
+                z["status"], z["datei"] = ka["status"], ka["datei"] + "#weitere-details"
         punkte[pid] = z
 
     def sortkey(pid):
         z = punkte[pid]
         return ("0ABCDEF".find(z["teil"]) if z["teil"] in "0ABCDEF" and z["teil"] else 9, z["th"], z["produkt"], pid)
     zeilen = [punkte[i] for i in sorted(punkte, key=sortkey)]
-    fehler += fremde_in_grafiken(ga) + tote_verweise(ga)
-    return zeilen, fragen, fehler, hinweise
+    kap = [kapitel[i] for i in sorted(kapitel, key=lambda i: ("0ABCDEF".find(kapitel[i]["teil"][:1] or "-"), i))]
+    fehler += fremde_in_grafiken(ga) + pruefe_th_ordner(ga) + tote_verweise(ga)
+    return zeilen, kap, fragen, fehler, hinweise
 
 
 def csv_text(spalten, zeilen):
@@ -245,8 +310,9 @@ def zaehle(zeilen, feld, reihenfolge=None):
     return " · ".join(f"{k}: {c[k]}" for k in keys) or "–"
 
 
-def stand_md(zeilen, fragen, fehler, hinweise):
+def stand_md(zeilen, kap, fragen, fehler, hinweise):
     mit = [z for z in zeilen if z["datei"]]
+    sb = [z for z in mit if z["teil"] == "D" or z["rechtsbindung"]]      # Steckbriefe (DOKUPRAXIS §5)
     th = [z for z in zeilen if z["teil"] == "D"]
     L = ["# Register Gesamtanalyse – Stand",
          "",
@@ -261,11 +327,14 @@ def stand_md(zeilen, fragen, fehler, hinweise):
          f"| Teil | {zaehle(zeilen, 'teil', ERLAUBT['teil'])} |",
          f"| Teilhaushalt (Teil D) | {zaehle(th, 'th')} |",
          f"| Status | {zaehle(zeilen, 'status', [STATUS_OFFEN] + ERLAUBT['status'])} |",
-         f"| Ampel (mit Steckbrief) | {zaehle(mit, 'ampel', ERLAUBT['ampel'])} |",
-         f"| Rechtsbindung (mit Steckbrief) | {zaehle(mit, 'rechtsbindung', ERLAUBT['rechtsbindung'])} |",
+         f"| Ampel (Dokumente mit Ampel) | {zaehle([z for z in mit if z['ampel']], 'ampel', ERLAUBT['ampel'])} |",
+         f"| Rechtsbindung (Steckbriefe: {len(sb)}) | {zaehle(sb, 'rechtsbindung', ERLAUBT['rechtsbindung'])} |",
          f"| Stufe | {zaehle(zeilen, 'stufe', ERLAUBT['stufe'])} |",
          "",
          "Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).",
+         "",
+         f"**Kapitelanfänge** (keine Diskussionspunkte): "
+         + (" · ".join(f"{z['id']} {z['status']}" for z in kap) if kap else "noch keine"),
          ""]
     if fehler:
         L += ["## Fehler (Ablage, Namen, Kopf, Verweise)", ""] + [f"- {f}" for f in fehler] + [""]
@@ -275,11 +344,11 @@ def stand_md(zeilen, fragen, fehler, hinweise):
 
 
 def main(argv):
-    zeilen, fragen, fehler, hinweise = baue()
+    zeilen, kap, fragen, fehler, hinweise = baue()
     ausgaben = {
         REG / "punkte.csv": csv_text(SPALTEN, zeilen),
         REG / "fragen.csv": csv_text(["id", "nr", "frage", "datei"], fragen),
-        REG / "STAND.md": stand_md(zeilen, fragen, fehler, hinweise),
+        REG / "STAND.md": stand_md(zeilen, kap, fragen, fehler, hinweise),
     }
     if "--pruefen" in argv:
         alt = [p.name for p, t in ausgaben.items() if not p.exists() or p.read_text(encoding="utf-8") != t]

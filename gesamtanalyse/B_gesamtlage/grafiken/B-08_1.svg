@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Nach jedem Nachtrag schloss das Jahr 14 bis 17 Mio. EUR besser ab als der Nachtrag</title>
 <desc id="d">Ordentliches Ergebnis gesamt in den Nachtragsjahren 2020, 2025 und 2026: Satzung, Nachtrag, Ist, Mio. EUR.</desc>
 <rect width="760" height="420" fill="#ffffff"/>
-<text x="20.0" y="28.0" font-size="17" fill="#17211f" text-anchor="start" font-weight="600">Nach jedem Nachtrag schloss das Jahr 14 bis 17 Mio. EUR besser ab als der Nachtrag</text>
 <line x1="70.0" y1="320.0" x2="740.0" y2="320.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="324.0" font-size="11" fill="#5b6b67" text-anchor="end">−40</text>
 <line x1="70.0" y1="282.9" x2="740.0" y2="282.9" stroke="#d5dedb" stroke-width="1"/>
@@ -26,17 +25,17 @@
 <rect x="162.0" y="171.4" width="50.0" height="13.4" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text x="187.0" y="198.8" font-size="11" fill="#17211f" text-anchor="middle">−3,6</text>
 <text x="187.0" y="336.0" font-size="11" fill="#5b6b67" text-anchor="middle">Nachtrag</text>
-<rect x="224.0" y="132.6" width="50.0" height="38.8" rx="2" fill="#2a6fb0"/>
+<rect x="224.0" y="132.6" width="50.0" height="38.8" rx="2" fill="#0072b2"/>
 <text x="249.0" y="127.6" font-size="11" fill="#17211f" text-anchor="middle">10,4</text>
 <text x="249.0" y="336.0" font-size="11" fill="#5b6b67" text-anchor="middle">Ist</text>
 <text x="181.7" y="356.0" font-size="13" fill="#17211f" text-anchor="middle" font-weight="600">2020</text>
-<rect x="323.3" y="107.7" width="50.0" height="63.8" rx="2" fill="#d6e4f2" stroke="#2a6fb0" stroke-width="1.5"/>
+<rect x="323.3" y="107.7" width="50.0" height="63.8" rx="2" fill="#cce3f0" stroke="#0072b2" stroke-width="1.5"/>
 <text x="348.3" y="102.7" font-size="11" fill="#17211f" text-anchor="middle">17,2</text>
 <text x="348.3" y="336.0" font-size="11" fill="#5b6b67" text-anchor="middle">Satzung</text>
-<rect x="385.3" y="128.7" width="50.0" height="42.7" rx="2" fill="#d6e4f2" stroke="#2a6fb0" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="385.3" y="128.7" width="50.0" height="42.7" rx="2" fill="#cce3f0" stroke="#0072b2" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text x="410.3" y="123.7" font-size="11" fill="#17211f" text-anchor="middle">11,5</text>
 <text x="410.3" y="336.0" font-size="11" fill="#5b6b67" text-anchor="middle">Nachtrag</text>
-<rect x="447.3" y="64.8" width="50.0" height="106.6" rx="2" fill="#2a6fb0"/>
+<rect x="447.3" y="64.8" width="50.0" height="106.6" rx="2" fill="#0072b2"/>
 <text x="472.3" y="59.8" font-size="11" fill="#17211f" text-anchor="middle">28,7</text>
 <text x="472.3" y="336.0" font-size="11" fill="#5b6b67" text-anchor="middle">Ist</text>
 <text x="405.0" y="356.0" font-size="13" fill="#17211f" text-anchor="middle" font-weight="600">2025</text>

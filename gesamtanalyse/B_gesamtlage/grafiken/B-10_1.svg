@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Von 19 Aussagen der Vorberichte 2020–2027 trafen 3 zu, 8 nicht</title>
 <desc id="d">Faktencheck T15: Aussagen der Verwaltung gegen spätere Zahlen, Anzahl je Ergebnis.</desc>
 <rect width="760" height="280" fill="#ffffff"/>
-<text x="20.0" y="28.0" font-size="17" fill="#17211f" text-anchor="start" font-weight="600">Von 19 Aussagen der Vorberichte 2020–2027 trafen 3 zu, 8 nicht</text>
 <text x="200.0" y="81.0" font-size="12.5" fill="#17211f" text-anchor="end" font-weight="600">trifft zu</text>
-<rect x="210.0" y="64.0" width="150.0" height="26.0" rx="2" fill="#2a6fb0"/>
+<rect x="210.0" y="64.0" width="150.0" height="26.0" rx="2" fill="#0072b2"/>
 <text x="368.0" y="82.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">3</text>
 <text x="200.0" y="123.0" font-size="12.5" fill="#17211f" text-anchor="end" font-weight="600">teilweise</text>
-<rect x="210.0" y="106.0" width="250.0" height="26.0" rx="2" fill="#d6e4f2"/>
+<rect x="210.0" y="106.0" width="250.0" height="26.0" rx="2" fill="#cce3f0"/>
 <text x="468.0" y="124.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">5</text>
 <text x="200.0" y="165.0" font-size="12.5" fill="#17211f" text-anchor="end" font-weight="600">trifft nicht zu</text>
 <rect x="210.0" y="148.0" width="400.0" height="26.0" rx="2" fill="#c84f00"/>

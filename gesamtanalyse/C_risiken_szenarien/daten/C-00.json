@@ -1,0 +1,14 @@
+{
+ "id": "C-00",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "abstand_2029_mio": {
+  "übrige Bereiche (Schulen, Straßen, Verwaltung, Kultur)": 16.0,
+  "Personal": 6.3,
+  "Soziales": 4.8,
+  "Jugend": 3.0,
+  "Kreisumlage": 1.6,
+  "Zinsen Kassenkredit": 0.7
+ },
+ "summe_mio": 32.4,
+ "beleg": "[R] T19 S3 (Zerlegung 2029)"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "C-09",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "schuldenstand_mio": [
+  {
+   "jahr": 2021,
+   "wert": 47.8,
+   "art": "Ist",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  },
+  {
+   "jahr": 2022,
+   "wert": 48.6,
+   "art": "Ist",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  },
+  {
+   "jahr": 2023,
+   "wert": 48.9,
+   "art": "Ist",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  },
+  {
+   "jahr": 2024,
+   "wert": 45.2,
+   "art": "Ist",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  },
+  {
+   "jahr": 2025,
+   "wert": 42.1,
+   "art": "Ist",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  },
+  {
+   "jahr": 2026,
+   "wert": 38.9,
+   "art": "Plan",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  },
+  {
+   "jahr": 2027,
+   "wert": 47.3,
+   "art": "Plan",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  },
+  {
+   "jahr": 2028,
+   "wert": 60.3,
+   "art": "Plan",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  },
+  {
+   "jahr": 2029,
+   "wert": 72.8,
+   "art": "Plan",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  },
+  {
+   "jahr": 2030,
+   "wert": 69.3,
+   "art": "Plan",
+   "beleg": "[R] HH2027_T1 S. 36, 94, 124 (T10 V1)"
+  }
+ ],
+ "zinsen_kommunalkredite_tsd": {
+  "2021": 244.6,
+  "2022": 230.8,
+  "2023": 347.3,
+  "2024": 460.9,
+  "2025": 608.0,
+  "2026": 670.0,
+  "2027": 850.0,
+  "2028": 1630.0,
+  "2029": 2340.0,
+  "2030": 2300.0
+ },
+ "zinsen_2027_2030_mio": 7.1,
+ "beleg_zinsen": "HH2027_T1 S. 36, 767 (T10 V3)",
+ "ve_2027_mio": 34.1,
+ "ve_faellig_2028_mio": 25.7,
+ "ve_anteil_investitionen_2028_pct": 59.4,
+ "beleg_ve": "HH2027_T1 S. 9, 121, 124 (T10 V3)",
+ "kassenkredit_zins_je_prozentpunkt_mio": 0.9,
+ "beleg_kassenkredit": "[M] T10 V3 (Kassenkreditbedarf S. 122)",
+ "finanzmittelbestand_2030_mio": -85.1,
+ "beleg_fmb": "HH2027_T1 S. 122"
+}

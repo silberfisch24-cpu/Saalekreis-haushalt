@@ -18,6 +18,7 @@ zuschussbedarf_2027_mio: 1.25
 hebel_real_mio: 0.3
 hebel_best_mio: 0.6
 hebel_ab: 2028
+hebel_voll: {voll}
 ampel: {ampel}
 massstab: [GG3, GG6]
 status: Entwurf
@@ -60,14 +61,23 @@ def main():
         schreibe(ga / "register" / "punkte.csv",
                  "id,teil,th,produkt,titel,stufe,paket,fundstellen\n"
                  "D05-26311,D,05,26311,Musikschule,voll,D05,G1\n"
-                 "D05-25211,D,05,25211,Museum,kurz,D05,G2\n")
+                 "D05-25211,D,05,25211,Museum,kurz,D05,G2\n"
+                 "D05-REST,D,05,,Kleinere Produkte,Sammelzeile,D05,G3\n")
+        schreibe(th / "00_kapitelanfang.md",
+                 "---\nid: D05-00\nteil: D\ntitel: Kultur\nstatus: QA\n---\n"
+                 "![k](grafiken/D05-kapitel_1.svg)\n<details>daten/D05-REST.json daten/D05-kapitel.json</details>\n")
+        for n in ("grafiken/D05-kapitel_1.svg", "daten/D05-REST.json", "daten/D05-kapitel.json"):
+            schreibe(th / n, "{}")
+        schreibe(th / "hebel_regeln.csv", "a\n")
+        schreibe(ga / "B_gesamtlage" / "kapitel.md", "---\nid: B-00\nteil: B\ntitel: Lage\nstatus: Entwurf\n---\n")
+        schreibe(ga / "A_datenlage" / "00_kapitelanfang.md", "---\nid: A-01\nteil: A\ntitel: Daten\nstatus: Entwurf\n---\n")
         schreibe(th / "26311_musikschule.md",
-                 KOPF.format(id="D05-26311", prod="26311", titel="Musikschule", rb="Pflicht mit Spielraum", ampel="gelb")
+                 KOPF.format(id="D05-26311", prod="26311", titel="Musikschule", rb="Pflicht mit Spielraum", ampel="gelb", voll=2032)
                  + TEXT.format(id="D05-26311"))
         schreibe(th / "grafiken" / "D05-26311_1.svg", "<svg/>")
         # falsch abgelegt, unzulässige Ampel, fehlende Grafik
         schreibe(ga / "D_einzelanalysen" / "TH04" / "Burg.md",
-                 KOPF.format(id="D05-27111", prod="27111", titel="Burg", rb="freiwillig", ampel="orange")
+                 KOPF.format(id="D05-27111", prod="27111", titel="Burg", rb="freiwillig", ampel="orange", voll=2035)
                  + TEXT.format(id="D05-27111"))
         schreibe(ga / "0_massstab" / "MASSSTAB.md",
                  "---\nid: 0-massstab\nteil: \"0\"\ntitel: Maßstab\nstatus: Entwurf\nquellenstand: suchauszug\n---\n"
@@ -76,9 +86,19 @@ def main():
         schreibe(ga / "0_massstab" / "grafiken" / "erzeuge.py", "pass\n")
         schreibe(ga / "0_massstab" / "VERTIEFUNG.md", "---\nid: 0-vertiefung\nteil: \"0\"\ntitel: Vertiefung\nstatus: offen\n---\n")
 
-        zeilen, fragen, fehler, hinweise = register.baue(ga)
+        zeilen, kap, fragen, fehler, hinweise = register.baue(ga)
         ids = {z["id"]: z for z in zeilen}
-        check(set(ids) == {"D05-26311", "D05-25211", "D05-27111", "0-massstab", "0-vertiefung"}, f"Punkte {sorted(ids)}")
+        check(set(ids) == {"D05-26311", "D05-25211", "D05-27111", "D05-REST", "0-massstab", "0-vertiefung", "B-00"}, f"Punkte {sorted(ids)}")
+        check([z["id"] for z in kap] == ["A-01", "D05-00"], f"Kapitelanfänge getrennt: {kap}")
+        check(ids["D05-REST"]["status"] == "QA" and ids["D05-REST"]["datei"].endswith("00_kapitelanfang.md#weitere-details"),
+              f"Sammelzeile im Kapitelanfang: {ids['D05-REST']}")
+        check(ids["D05-26311"]["hebel_voll"] == "2032", "hebel_voll")
+        check(not any("00_kapitelanfang.md: Kopffeld" in f or "D05-REST.json" in f or "D05-kapitel" in f for f in fehler),
+              f"Kapitelanfang ohne Steckbrief-Pflichtfelder: {fehler}")
+        check(any("A_datenlage/00_kapitelanfang.md: id des Kapitelanfangs soll `A-00`" in f for f in fehler), "Kapitel-ID")
+        check(any("hebel_voll 2035" in f for f in fehler), "hebel_voll > 2032 erkannt")
+        check(any("kapitel.md: id B-00 ist ein Kapitelanfang" in f for f in fehler), "Kapitelanfang falsch benannt")
+        check(any("hebel_regeln.csv: gehört nach `daten/`" in f for f in fehler), "lose Datei in TH erkannt")
         check(ids["0-massstab"]["quellenstand"] == "suchauszug", "quellenstand")
         check(not any("MASSSTAB.md: Kopffeld" in f for f in fehler), f"Kapiteldokument braucht nur Mindestkopf: {fehler}")
         check(any("VERTIEFUNG.md: status = „offen“" in f for f in fehler), "status offen ungültig")
@@ -95,8 +115,8 @@ def main():
         check("grafiken/D05-27111_1.svg` fehlt" in text, "fehlende Grafik erkannt")
         check("Verweis `fehlt.md` ins Leere" in text, "toter Verweis erkannt")
         check(not any("26311_musikschule" in f for f in fehler), f"korrekter Steckbrief ohne Fehler: {fehler}")
-        md = register.stand_md(zeilen, fragen, fehler, hinweise)
-        check("5 Punkte im Register" in md, "STAND.md Zählung")
+        md = register.stand_md(zeilen, kap, fragen, fehler, hinweise)
+        check("7 Punkte im Register" in md, "STAND.md Zählung")
     print("register.py Selbsttest:", "ok" if ok else "FEHLGESCHLAGEN")
     return 0 if ok else 1
 

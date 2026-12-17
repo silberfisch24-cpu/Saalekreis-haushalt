@@ -1,0 +1,16 @@
+{
+ "id": "C-05",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "pauschale_eur_je_person": 13500.0,
+ "kosten_eur_je_person": 14652.85,
+ "beleg": "HH2027_T1 S. 64",
+ "leistungsberechtigte_plan": 1300,
+ "beleg_personen": "HH2027_T1 S. 64 (T12 Faktencheck)",
+ "hoechstens_fehlend_mio": 1.5,
+ "rechenweg": "[R] 1.300 × (14.652,85 − 13.500,00) EUR",
+ "erstattung_land_mio": 18.9,
+ "leistungen_mio": 19.2,
+ "beleg_erstattung": "HH2027_T1 S. 63, 575–580 (T12)",
+ "kreis_traegt_asyl_mio": 1.7,
+ "beleg_kreis": "[R][M] T12 Abschnitt 4 (Personal und Gemeinkosten)"
+}

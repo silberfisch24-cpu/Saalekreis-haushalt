@@ -9,12 +9,15 @@ Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_ab.py
 Schreibt: gesamtanalyse/A_datenlage/{daten,grafiken}/, gesamtanalyse/B_gesamtlage/{daten,grafiken}/
 Exit 1, wenn eine Gegenprobe gegen die Quellanalyse scheitert.
 """
+import collections
 import csv
 import json
 import re
 import sqlite3
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 ROOT = Path(__file__).resolve().parents[2]
 GA = ROOT / "gesamtanalyse"
@@ -25,11 +28,13 @@ T15 = ROOT / "analysen" / "langfristlinien" / "out"
 DOK = "HH2027_T1"
 PJ, PS = 2027, "Vorlage"
 
-# Farben und Schrift wie Atlas / DOKUPRAXIS §2: Text, gedämpft, Raster, Plan/Bezug grau, günstig blau, ungünstig orange
-INK, MUTED, GRID, GRAU = "#17211f", "#5b6b67", "#d5dedb", "#8d9b97"
-BLAU, ORANGE = "#2a6fb0", "#c84f00"
-BLAU_H, ORANGE_H, GRAU_H = "#d6e4f2", "#f6dcc9", "#e7ecea"
-FONT = "IBM Plex Sans, Arial, sans-serif"
+import grafik as g  # gemeinsame SVG-Bausteine (T20.V), Farben Atlas hell
+
+# Farben und Schrift aus werkzeuge/grafik.py (DOKUPRAXIS §2, Entscheidung T20 17.12.2026)
+INK, MUTED, GRID, GRAU = g.TEXT, g.GEDAEMPFT, g.RASTER, g.IST
+BLAU, ORANGE = g.GUT, g.SCHLECHT
+BLAU_H, ORANGE_H, GRAU_H = g.GUT_HELL, g.SCHLECHT_HELL, g.IST_HELL
+FONT = g.SCHRIFT
 
 FEHLER = []
 
@@ -81,90 +86,13 @@ def a5(reihe, quelle=None):
     return out
 
 
-# ------------------------------------------------------------------ SVG-Bausteine
-class Svg:
-    def __init__(self, titel, beschreibung, b=760, h=420):
-        self.b, self.h, self.teile = b, h, []
-        self.titel = titel
-        self.add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {b} {h}" width="{b}" height="{h}" '
-                 f'font-family="{FONT}" role="img" aria-labelledby="t d">')
-        self.add(f'<title id="t">{esc(titel)}</title>')
-        self.add(f'<desc id="d">{esc(beschreibung)}</desc>')
-        self.add(f'<rect width="{b}" height="{h}" fill="#ffffff"/>')
-        self.text(20, 28, titel, 17, INK, w=600)
-
-    def add(self, s):
-        self.teile.append(s)
-
-    def text(self, x, y, t, size=12, fill=INK, anchor="start", w=None):
-        fw = f' font-weight="{w}"' if w else ""
-        self.add(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" fill="{fill}" text-anchor="{anchor}"{fw}>'
-                 f'{esc(t)}</text>')
-
-    def linie(self, x1, y1, x2, y2, farbe=GRID, breite=1, strich=None):
-        d = f' stroke-dasharray="{strich}"' if strich else ""
-        self.add(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{farbe}" '
-                 f'stroke-width="{breite}"{d}/>')
-
-    def rect(self, x, y, w, h, fill, stroke=None, strich=None, rx=2):
-        s = f' stroke="{stroke}" stroke-width="1.5"' if stroke else ""
-        d = f' stroke-dasharray="{strich}"' if strich else ""
-        self.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0.5):.1f}" height="{max(h, 0.5):.1f}" rx="{rx}" '
-                 f'fill="{fill}"{s}{d}/>')
-
-    def quelle(self, *zeilen):
-        y = self.h - 12 - 15 * (len(zeilen) - 1)
-        for z in zeilen:
-            self.text(20, y, z, 11, MUTED)
-            y += 15
-
-    def schreibe(self, pfad):
-        pfad.parent.mkdir(parents=True, exist_ok=True)
-        pfad.write_text("\n".join(self.teile + ["</svg>"]) + "\n", encoding="utf-8")
+# ------------------------------------------------------------------ SVG-Bausteine (werkzeuge/grafik.py)
+Svg, esc, legende_ist_plan = g.Svg, g.esc, g.legende_ist_plan
 
 
-def esc(t):
-    return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
-
-
-def saeulen(svg, werte, oben=60, unten=330, links=70, rechts=740, vmin=None, vmax=None, beschriftung=True,
-            einheit="Mio. EUR", schritt=20):
-    """werte: Liste (label, wert, art) mit art in Ist|Plan; Vorzeichen bestimmt die Richtungsfarbe."""
-    vs = [w for _, w, _ in werte]
-    vmin = min(0, min(vs)) if vmin is None else vmin
-    vmax = max(0, max(vs)) if vmax is None else vmax
-    y = lambda v: oben + (vmax - v) / (vmax - vmin) * (unten - oben)
-    t = int(vmin // schritt) * schritt
-    while t <= vmax:
-        svg.linie(links, y(t), rechts, y(t), GRID if t else MUTED, 1)
-        svg.text(links - 8, y(t) + 4, de(t, 0), 11, MUTED, "end")
-        t += schritt
-    svg.text(links - 8, oben - 12, einheit, 11, MUTED, "end")
-    n = len(werte)
-    breite = (rechts - links) / n
-    for i, (lab, v, art) in enumerate(werte):
-        x = links + i * breite + breite * 0.18
-        w = breite * 0.64
-        top, h = (y(v), y(0) - y(v)) if v >= 0 else (y(0), y(v) - y(0))
-        if art == "Ist":
-            svg.rect(x, top, w, h, BLAU if v >= 0 else ORANGE)
-        else:
-            svg.rect(x, top, w, h, BLAU_H if v >= 0 else ORANGE_H, BLAU if v >= 0 else ORANGE, "4 3")
-        if beschriftung:
-            ty = top - 5 if v >= 0 else (top + 15 if h > 22 else top + h + 14)
-            svg.text(x + w / 2, ty, de(v), 11, INK, "middle")
-        svg.text(x + w / 2, unten + 18, lab, 11.5, INK, "middle")
-    return y
-
-
-def legende_ist_plan(svg, x, y, ist="Ist (Jahresabschluss bzw. vorläufig)", plan="Plan / Finanzplanung"):
-    svg.rect(x, y - 10, 10, 10, BLAU)
-    svg.rect(x + 12, y - 10, 10, 10, ORANGE)
-    svg.text(x + 28, y, ist, 11.5, INK)
-    x2 = x + 40 + 6.2 * len(ist)
-    svg.rect(x2, y - 10, 10, 10, BLAU_H, BLAU, "3 2")
-    svg.rect(x2 + 12, y - 10, 10, 10, ORANGE_H, ORANGE, "3 2")
-    svg.text(x2 + 28, y, plan + " · blau = positiv, orange = negativ", 11.5, INK)
+def saeulen(svg, werte, **kw):
+    kw.setdefault("schritt", 20)          # bisheriger Standard dieses Generators
+    return g.saeulen(svg, werte, **kw)
 
 
 def speichere(teil, pid, daten, svg=None):
@@ -254,7 +182,79 @@ def a01(con):
                                       "werte_je_ebene": {str(j): ebenen[j] for j in ebenen}}, svg)
 
 
+def a00(con):
+    """Kapitelanfang Teil A: für welche Jahre das Ist je Ebene vorliegt (Ist X steht im Plan X+2, Spalte Ergebnis)."""
+    jahre = list(range(2018, 2026))
+    ebenen = [("gesamt", "Gesamtergebnisplan"), ("budget", "Teilhaushalte (Budgets)"), ("produkt", "Produkte")]
+    werte, quelle = {}, {}
+    for j in jahre:
+        pj = j + 2
+        c = con if pj == 2027 else sqlite3.connect(ROOT / "db" / f"haushalt_{pj}.sqlite")
+        zus = " and planjahr=2027" if pj == 2027 else ""
+        n = dict(c.execute(f"select ebene, count(*) from wert where art='Ergebnis' and jahr=?{zus} group by ebene",
+                           (j,)).fetchall())
+        werte[j] = {e: n.get(e, 0) for e, _ in ebenen}
+        quelle[j] = c.execute(f"select min(dokument_id) from wert where art='Ergebnis' and jahr=?{zus}", (j,)).fetchone()[0]
+    ohne = [j for j in jahre if not werte[j]["produkt"]]
+    pruefe("A-00 Ist je Produkt fehlt", ohne == [2019, 2020, 2022], ohne)
+    pruefe("A-00 Ist gesamt alle Jahre", all(werte[j]["gesamt"] for j in jahre), "")
+
+    svg = Svg("Ist je Produkt fehlt für 2019, 2020 und 2022",
+              "Matrix: Ist-Werte 2018–2025 je Ebene (gesamt, Teilhaushalte, Produkte) aus dem Plan zwei Jahre später; "
+              "gesamt und je Teilhaushalt lückenlos, je Produkt fehlen 2019, 2020 und 2022.", 760, 300)
+    links, oben, zb, zh = 230, 76, 62, 42
+    for i, j in enumerate(jahre):
+        svg.text(links + i * zb + zb / 2, oben - 22, str(j), 12, INK, "middle", 600)
+        svg.text(links + i * zb + zb / 2, oben - 8, f"aus HH {j + 2}", 9.5, MUTED, "middle")
+    for r, (e, name) in enumerate(ebenen):
+        yy = oben + r * zh
+        svg.text(links - 10, yy + zh / 2 + 4, name, 12, INK, "end")
+        for i, j in enumerate(jahre):
+            da = werte[j][e] > 0
+            svg.rect(links + i * zb + 2, yy + 2, zb - 4, zh - 4, BLAU if da else ORANGE_H)
+            svg.text(links + i * zb + zb / 2, yy + zh / 2 + 5, "✓" if da else "✗", 14, "#ffffff" if da else ORANGE,
+                     "middle", 600)
+    ly = oben + len(ebenen) * zh + 26
+    svg.rect(20, ly - 11, 16, 14, BLAU)
+    svg.text(28, ly, "✓", 11, "#ffffff", "middle", 600)
+    svg.text(42, ly, "Ist erfasst", 11.5, INK)
+    svg.rect(130, ly - 11, 16, 14, ORANGE_H)
+    svg.text(138, ly, "✗", 11, ORANGE, "middle", 600)
+    svg.text(152, ly, "fehlt: Plan ohne Produktpläne (2021, 2022) bzw. nur Kurzfassung (2024)", 11.5, INK)
+    svg.quelle("Quelle: db/haushalt_2020–2026.sqlite und db/haushalt.sqlite, Spalte Ergebnis; Ist 2025 vorläufig.",
+               "Erläuterung und Dokumente je Jahr: A-02. Stand 17.12.2026.")
+    speichere("A_datenlage", "A-00", {"ist_je_ebene": {str(j): werte[j] for j in jahre},
+                                      "quelle_dokument": {str(j): quelle[j] for j in jahre},
+                                      "ist_produkt_fehlt": ohne}, svg)
+
+
 # ------------------------------------------------------------------ Teil B
+
+def b00():
+    """Kapitelanfang Teil B: alle Punkte mit Ampel aus den Köpfen der Kapiteldokumente."""
+    farbe = g.AMPEL
+    punkte = []
+    for f in sorted((GA / "B_gesamtlage").glob("B-[0-9][0-9]_*.md")):
+        kopf = dict(re.findall(r"^(id|titel|ampel): *(.+)$", f.read_text(encoding="utf-8").split("\n---", 1)[0], re.M))
+        punkte.append(kopf)
+    punkte.sort(key=lambda k: (["rot", "gelb", "grün"].index(k["ampel"]), k["id"]))
+    anz = collections.Counter(k["ampel"] for k in punkte)
+    pruefe("B-00 Punkte", len(punkte) == 11 and anz["rot"] == 6 and anz["gelb"] == 5, dict(anz))
+
+    svg = Svg(f"{anz['rot']} von {len(punkte)} Befunden der Gesamtlage zeigen deutlichen Handlungsbedarf",
+              "Liste der Punkte B-01 bis B-11 nach Ampel: rot = deutlicher Handlungsbedarf, gelb = prüfen/nachsteuern.",
+              760, 120 + 26 * len(punkte))
+    y = 64
+    for k in punkte:
+        svg.add(f'<circle cx="30" cy="{y - 4}" r="6" fill="{farbe[k["ampel"]]}"/>')
+        svg.text(44, y, k["ampel"], 11.5, MUTED)
+        svg.text(90, y, k["id"], 12, INK, w=600)
+        svg.text(140, y, k["titel"], 12.5, INK)
+        y += 26
+    svg.text(20, y + 6, "Ampel (DOKUPRAXIS): rot = deutlicher Handlungsbedarf · gelb = prüfen/nachsteuern", 11.5, INK)
+    svg.quelle("Quelle: Köpfe der Kapiteldokumente B-01 … B-11 (Feld ampel). Stand 17.12.2026.")
+    speichere("B_gesamtlage", "B-00", {"punkte": punkte, "anzahl": dict(anz)}, svg)
+
 def b01(con):
     l1 = {int(z["jahr"]): z for z in lies_csv(T15 / "l1_jahresergebnis.csv")}
     ep = gesamt(con, "Ergebnisplan", 22)
@@ -584,6 +584,7 @@ def b11():
 
 def main():
     con = db()
+    a00(con)
     a01(con)
     ep = b01(con)
     b02(con, ep)
@@ -596,10 +597,11 @@ def main():
     b09()
     b10()
     b11()
+    b00()
     if FEHLER:
         print("Gegenproben gescheitert:\n  " + "\n  ".join(FEHLER))
         sys.exit(1)
-    print("T20.AB: Daten und Grafiken A-01, B-01 … B-11 erzeugt, alle Gegenproben bestanden.")
+    print("T20.AB: Daten und Grafiken A-00, A-01, B-00, B-01 … B-11 erzeugt, alle Gegenproben bestanden.")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
 # Überwachung Gesamtanalyse
 
-> T20.Q, Stand 17.12.2026, 15:22 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
+> T20.Q, Stand 17.12.2026, 15:23 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
 
-**Kernaussage:** Welle 1 ist abgeschlossen: #260, #261, #262, #264 und #265 sind gemergt. Aus Welle 2 liegt Teil A/B vor (#266, 16 Punkte). Die Form stimmt, es fehlen nur kleine Nachbesserungen. Der Pilot Kultur ist in Arbeit.
+**Kernaussage:** Welle 1 ist abgeschlossen: #260, #261, #262, #264 und #265 sind gemergt. Aus Welle 2 liegt Teil A/B vor (#266, 16 Punkte). Er hat die Formprüfung bestanden und liegt bei P. Der Pilot Kultur ist in Arbeit.
 
 ## Statusampel der Pakete
 
@@ -14,7 +14,7 @@
 | T20.0 Maßstab | #262 | grün | gemergt |
 | T20.I Punkteliste | #264 | grün | gemergt |
 | T20.Q Qualität | #263 | grün | Prüfskript inkl. Regel 11, Protokolle, Überwachung |
-| T20.AB Teile A und B | #266 | gelb | kleine Nachbesserung: Personenname in A-02/A-05, main-Merge + Register |
+| T20.AB Teile A und B | #266 | grün | bestanden (837d592), bei P |
 | T20.D05 Pilot Kultur | – | grün | in Arbeit, noch kein PR |
 | T20.C | – | – | wartet auf #258 |
 

@@ -9,8 +9,8 @@
 | Teil | 0: 3 · A: 5 · B: 11 · C: 11 · D: 119 · E: 14 |
 | Teilhaushalt (Teil D) | 01: 5 · 02: 11 · 03: 5 · 04: 35 · 05: 11 · 06: 19 · 07: 14 · 08: 6 · 09: 13 |
 | Status | geplant: 133 · Entwurf: 30 |
-| Ampel (mit Steckbrief) | gelb: 12 · rot: 11 · –: 7 |
-| Rechtsbindung (mit Steckbrief) | –: 30 |
+| Ampel (Dokumente mit Ampel) | gelb: 12 · rot: 11 |
+| Rechtsbindung (Steckbriefe: 0) | – |
 | Stufe | voll: 73 · kurz: 80 · Sammelzeile: 10 |
 
 Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).

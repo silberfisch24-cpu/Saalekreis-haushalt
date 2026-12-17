@@ -17,6 +17,8 @@ import sqlite3
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
 ROOT = Path(__file__).resolve().parents[2]
 GA = ROOT / "gesamtanalyse"
 DB = ROOT / "db" / "haushalt.sqlite"
@@ -26,11 +28,13 @@ T15 = ROOT / "analysen" / "langfristlinien" / "out"
 DOK = "HH2027_T1"
 PJ, PS = 2027, "Vorlage"
 
-# Farben und Schrift wie Atlas / DOKUPRAXIS §2: Text, gedämpft, Raster, Plan/Bezug grau, günstig blau, ungünstig orange
-INK, MUTED, GRID, GRAU = "#17211f", "#5b6b67", "#d5dedb", "#8d9b97"
-BLAU, ORANGE = "#2a6fb0", "#c84f00"
-BLAU_H, ORANGE_H, GRAU_H = "#d6e4f2", "#f6dcc9", "#e7ecea"
-FONT = "IBM Plex Sans, Arial, sans-serif"
+import grafik as g  # gemeinsame SVG-Bausteine (T20.V), Farben Atlas hell
+
+# Farben und Schrift aus werkzeuge/grafik.py (DOKUPRAXIS §2, Entscheidung T20 17.12.2026)
+INK, MUTED, GRID, GRAU = g.TEXT, g.GEDAEMPFT, g.RASTER, g.IST
+BLAU, ORANGE = g.GUT, g.SCHLECHT
+BLAU_H, ORANGE_H, GRAU_H = g.GUT_HELL, g.SCHLECHT_HELL, g.IST_HELL
+FONT = g.SCHRIFT
 
 FEHLER = []
 
@@ -82,90 +86,13 @@ def a5(reihe, quelle=None):
     return out
 
 
-# ------------------------------------------------------------------ SVG-Bausteine
-class Svg:
-    def __init__(self, titel, beschreibung, b=760, h=420):
-        self.b, self.h, self.teile = b, h, []
-        self.titel = titel
-        self.add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {b} {h}" width="{b}" height="{h}" '
-                 f'font-family="{FONT}" role="img" aria-labelledby="t d">')
-        self.add(f'<title id="t">{esc(titel)}</title>')
-        self.add(f'<desc id="d">{esc(beschreibung)}</desc>')
-        self.add(f'<rect width="{b}" height="{h}" fill="#ffffff"/>')
-        self.text(20, 28, titel, 17, INK, w=600)
-
-    def add(self, s):
-        self.teile.append(s)
-
-    def text(self, x, y, t, size=12, fill=INK, anchor="start", w=None):
-        fw = f' font-weight="{w}"' if w else ""
-        self.add(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" fill="{fill}" text-anchor="{anchor}"{fw}>'
-                 f'{esc(t)}</text>')
-
-    def linie(self, x1, y1, x2, y2, farbe=GRID, breite=1, strich=None):
-        d = f' stroke-dasharray="{strich}"' if strich else ""
-        self.add(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{farbe}" '
-                 f'stroke-width="{breite}"{d}/>')
-
-    def rect(self, x, y, w, h, fill, stroke=None, strich=None, rx=2):
-        s = f' stroke="{stroke}" stroke-width="1.5"' if stroke else ""
-        d = f' stroke-dasharray="{strich}"' if strich else ""
-        self.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0.5):.1f}" height="{max(h, 0.5):.1f}" rx="{rx}" '
-                 f'fill="{fill}"{s}{d}/>')
-
-    def quelle(self, *zeilen):
-        y = self.h - 12 - 15 * (len(zeilen) - 1)
-        for z in zeilen:
-            self.text(20, y, z, 11, MUTED)
-            y += 15
-
-    def schreibe(self, pfad):
-        pfad.parent.mkdir(parents=True, exist_ok=True)
-        pfad.write_text("\n".join(self.teile + ["</svg>"]) + "\n", encoding="utf-8")
+# ------------------------------------------------------------------ SVG-Bausteine (werkzeuge/grafik.py)
+Svg, esc, legende_ist_plan = g.Svg, g.esc, g.legende_ist_plan
 
 
-def esc(t):
-    return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
-
-
-def saeulen(svg, werte, oben=60, unten=330, links=70, rechts=740, vmin=None, vmax=None, beschriftung=True,
-            einheit="Mio. EUR", schritt=20):
-    """werte: Liste (label, wert, art) mit art in Ist|Plan; Vorzeichen bestimmt die Richtungsfarbe."""
-    vs = [w for _, w, _ in werte]
-    vmin = min(0, min(vs)) if vmin is None else vmin
-    vmax = max(0, max(vs)) if vmax is None else vmax
-    y = lambda v: oben + (vmax - v) / (vmax - vmin) * (unten - oben)
-    t = int(vmin // schritt) * schritt
-    while t <= vmax:
-        svg.linie(links, y(t), rechts, y(t), GRID if t else MUTED, 1)
-        svg.text(links - 8, y(t) + 4, de(t, 0), 11, MUTED, "end")
-        t += schritt
-    svg.text(links - 8, oben - 12, einheit, 11, MUTED, "end")
-    n = len(werte)
-    breite = (rechts - links) / n
-    for i, (lab, v, art) in enumerate(werte):
-        x = links + i * breite + breite * 0.18
-        w = breite * 0.64
-        top, h = (y(v), y(0) - y(v)) if v >= 0 else (y(0), y(v) - y(0))
-        if art == "Ist":
-            svg.rect(x, top, w, h, BLAU if v >= 0 else ORANGE)
-        else:
-            svg.rect(x, top, w, h, BLAU_H if v >= 0 else ORANGE_H, BLAU if v >= 0 else ORANGE, "4 3")
-        if beschriftung:
-            ty = top - 5 if v >= 0 else (top + 15 if h > 22 else top + h + 14)
-            svg.text(x + w / 2, ty, de(v), 11, INK, "middle")
-        svg.text(x + w / 2, unten + 18, lab, 11.5, INK, "middle")
-    return y
-
-
-def legende_ist_plan(svg, x, y, ist="Ist (Jahresabschluss bzw. vorläufig)", plan="Plan / Finanzplanung"):
-    svg.rect(x, y - 10, 10, 10, BLAU)
-    svg.rect(x + 12, y - 10, 10, 10, ORANGE)
-    svg.text(x + 28, y, ist, 11.5, INK)
-    x2 = x + 40 + 6.2 * len(ist)
-    svg.rect(x2, y - 10, 10, 10, BLAU_H, BLAU, "3 2")
-    svg.rect(x2 + 12, y - 10, 10, 10, ORANGE_H, ORANGE, "3 2")
-    svg.text(x2 + 28, y, plan + " · blau = positiv, orange = negativ", 11.5, INK)
+def saeulen(svg, werte, **kw):
+    kw.setdefault("schritt", 20)          # bisheriger Standard dieses Generators
+    return g.saeulen(svg, werte, **kw)
 
 
 def speichere(teil, pid, daten, svg=None):
@@ -305,7 +232,7 @@ def a00(con):
 
 def b00():
     """Kapitelanfang Teil B: alle Punkte mit Ampel aus den Köpfen der Kapiteldokumente."""
-    farbe = {"rot": "#c0392b", "gelb": "#d9a400", "grün": "#2e8b57"}
+    farbe = g.AMPEL
     punkte = []
     for f in sorted((GA / "B_gesamtlage").glob("B-[0-9][0-9]_*.md")):
         kopf = dict(re.findall(r"^(id|titel|ampel): *(.+)$", f.read_text(encoding="utf-8").split("\n---", 1)[0], re.M))

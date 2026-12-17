@@ -5,9 +5,9 @@
 <text x="367" y="73" text-anchor="end" fill="#191919">H1 freiwillige Leistungen −100 %</text>
 <rect x="375" y="61" width="23.1" height="16" fill="#257de0" rx="3"/>
 <text x="404.1" y="73" fill="#666666">9,0</text>
-<text x="367" y="97" text-anchor="end" fill="#191919">H2 Gebühren und Entgelte +20 %</text>
-<rect x="375" y="85" width="5.2" height="16" fill="#257de0" rx="3"/>
-<text x="386.2" y="97" fill="#666666">2,0</text>
+<text x="367" y="97" text-anchor="end" fill="#191919">H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %)</text>
+<rect x="375" y="85" width="4.2" height="16" fill="#257de0" rx="3"/>
+<text x="385.2" y="97" fill="#666666">1,6</text>
 <text x="367" y="121" text-anchor="end" fill="#191919">H9 Haushaltssperre 5 %, Wirkung 100 %</text>
 <rect x="375" y="109" width="7.5" height="16" fill="#257de0" rx="3"/>
 <text x="388.5" y="121" fill="#666666">2,9</text>

@@ -324,9 +324,36 @@ for x in (0.25, 0.5, 1.0):
 
 geb = [p for p in fach if p not in GEBUEHREN_AUSGENOMMEN]
 basis_geb = sum(p_wert(p, 4) for p in geb)
-basis_entgelt_frei = sum(p_wert(p, 5) for p in frei)
-for x in (0.1, 0.2):
-    HEBEL[f'H2 Gebühren und Entgelte +{int(x*100)} %'] = {j: x * (basis_geb + basis_entgelt_frei) for j in jahre_ab()}
+
+# Gebührenregel (Christian 17.12.2026 13:06): Abfall außen vor; Gebühren ohne Einfluss des Kreises nur konstant;
+# freiwillige Leistungen mit Zielkostendeckung (KVHS, Musikschulen 50 %, Museen 15 %); eigene Amtsgebühren: Ziele erst
+# zu vereinbaren -> im Modell 0 (Merkposten).
+KOSTEN27 = {}   # Aufwand inkl. Abschreibungen (Zeile 17) + Aufwand aus internen Leistungen (Zeile 24)
+for p, v in c27.execute("select produkt_nr,sum(betrag_eur) from wert where planjahr=2027 and jahr=2027 and ebene='produkt' "
+                        "and plan='Ergebnisplan' and zeile_nr in (17,24) group by produkt_nr"):
+    KOSTEN27[p] = mio(v)
+NICHT_GEBUEHR = {'35172'}   # Zeile 5 ist dort Kostenerstattung des Landes (Konto 448106, S. 615), kein Entgelt
+ZIEL_DECKUNG = {'27111': 0.50, '26311': 0.50, '26312': 0.50, '26313': 0.50,     # KVHS, Musikschulen
+                '25211': 0.15, '25213': 0.15, '25212': 0.15}                    # Museen; Burg Querfurt als Museum [A]
+GEB_STUFEN = 3   # Ziel in drei gleichen Schritten 2028–2030 erreicht [A]
+
+
+def einnahme27(p):
+    """Deckung durch Nutzer und Kostenträger: Gebühren (Zeile 4) + Entgelte und Kostenerstattungen (Zeile 5)."""
+    return p_wert(p, 4) + p_wert(p, 5)
+
+
+ZIEL_LUECKE = {p: max(0.0, z * KOSTEN27[p] - einnahme27(p)) for p, z in ZIEL_DECKUNG.items()}
+basis_entgelt_frei = sum(p_wert(p, 5) for p in frei if p not in NICHT_GEBUEHR)
+
+
+def gebuehren_ziel(j):
+    """Mehrertrag im Jahr j aus der Zielkostendeckung (Preise 2027, ohne Nachfragerückgang) [A]."""
+    return min(1.0, max(0, j - 2027) / GEB_STUFEN) * sum(ZIEL_LUECKE.values())
+
+
+H2_NAME = 'H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %)'
+HEBEL[H2_NAME] = {j: gebuehren_ziel(j) for j in jahre_ab()}
 
 
 def punkt(s, j):
@@ -404,11 +431,11 @@ for w in A['sperre_wirkung']:
 # 4 Pakete und notwendige Dämpfung
 # ---------------------------------------------------------------------------
 PAKETE = {
-    'Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 +10 %':
-        ['H8-1 Personal: Zuwachs halbiert', 'H4 Regenschirm −5 %', 'H2 Gebühren und Entgelte +10 %'],
-    'Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 +20 %':
+    'Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung':
+        ['H8-1 Personal: Zuwachs halbiert', 'H4 Regenschirm −5 %', H2_NAME],
+    'Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung':
         ['H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp)', 'H4 Regenschirm −10 %',
-         'H1 freiwillige Leistungen −50 %', 'H2 Gebühren und Entgelte +20 %'],
+         'H1 freiwillige Leistungen −50 %', H2_NAME],
     'Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 %/J (H5)':
         ['H5 Zuschussbedarf TH 01–09 höchstens +2 %/J'],
 }
@@ -446,8 +473,7 @@ def pfad_ziel(j):
 GEB_MONATE_2027 = 1   # Gebührenanpassung wirksam ab 1.12.2027 [A]
 SOFORT_2027 = {
     f'Haushaltssperre 5 %, Wirkung {int(w*100)} %': A['sperre_satz'] * w * basis_sperre for w in A['sperre_wirkung']}
-for x in (0.1, 0.2):
-    SOFORT_2027[f'Gebühren und Entgelte +{int(x*100)} % ab 1.12.2027'] = x * (basis_geb + basis_entgelt_frei) * GEB_MONATE_2027 / 12
+SOFORT_2027['Entgelte freiwillig: erste Stufe Zieldeckung ab 1.12.2027'] = gebuehren_ziel(2028) * GEB_MONATE_2027 / 12
 
 
 def ek_mit(s, verbesserung):
@@ -456,7 +482,7 @@ def ek_mit(s, verbesserung):
 
 
 # ---------------------------------------------------------------------------
-# 4b Best-Case-Varianten (Christian 17.12.2026 12:49): Pakete + jährliche Gebührensteigerung
+# 4b Best-Case-Varianten (Christian 17.12.2026 12:49; Gebühren nach Regel 13:06): Pakete + Zieldeckung Entgelte
 #     + freiwillige Leistungen dauerhaft −25 % (inkl. Burg ohne Unterhaltung, Museen, Theater) – unter Kostendeckel 2 % / 4 %
 # ---------------------------------------------------------------------------
 # "Unterhaltung" der Burg Querfurt (25212): nur die bauliche Unterhaltung (521…) bleibt ungekürzt; Bewirtschaftung (524…)
@@ -477,21 +503,11 @@ basis_frei_bc = basis_h1_voll - BURG_UNTERHALT + TEILPOS_FREI      # freiwillig 
 EUR_JE_STELLE = P27 / BES27                                      # Personalaufwand 2027 je besetzter Stelle
 
 
-def gebuehren_mehr(g, n):
-    """Mehrertrag aus Gebühren (Kostendeckung je Produkt als Obergrenze) und Entgelten freiwilliger Produkte bei +g je Jahr."""
-    w = 0.0
-    for p in geb:
-        if p_wert(p, 4) > 0:
-            w += min(p_wert(p, 4) * ((1 + g) ** n - 1), max(0.0, -p_wert(p, 25)))
-    w += basis_entgelt_frei * ((1 + g) ** n - 1)
-    return w
-
-
 BEST = {
-    'A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Gebühren +5 %/J':
-        {'regenschirm': 0.05, 'frei': 0.25, 'gebuehr': 0.05, 'stellen2022': False},
-    'B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Gebühren +10 %/J':
-        {'regenschirm': 0.10, 'frei': 0.50, 'gebuehr': 0.10, 'stellen2022': True},
+    'A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung':
+        {'regenschirm': 0.05, 'frei': 0.25, 'gebuehr': True, 'stellen2022': False},
+    'B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung':
+        {'regenschirm': 0.10, 'frei': 0.50, 'gebuehr': True, 'stellen2022': True},
 }
 
 
@@ -503,7 +519,7 @@ def best_case(v, d, s):
         niveau = v['regenschirm'] * (basis_h4 - basis_h1) + v['frei'] * basis_frei_bc
         if v['stellen2022']:
             niveau += min(ziel_abbau, A['fluktuation'] * BES27 * n) * EUR_JE_STELLE
-        zus = (Z27 - niveau) * (1 + d) ** n - gebuehren_mehr(v['gebuehr'], n)
+        zus = (Z27 - niveau) * (1 + d) ** n - (gebuehren_ziel(j) * (1 - v['frei']) if v['gebuehr'] else 0.0)
         zus = min(zus, zuschuss_fach(s, j))                     # nie schlechter als ohne Maßnahmen
         dck = SZ[s][j]['Z10X'] - SZ[s][j]['P10']
         zins = A['zins_kassenkredit'] * max(mehr, 0)
@@ -599,10 +615,10 @@ w('Christian 17.12.2026 12:24: Für 2027 kommen nur akute Maßnahmen in Frage, H
 w('| Maßnahme 2027 | Wirkung 2027 | Basis |')
 w('|---|---:|---|')
 for n, v in SOFORT_2027.items():
-    w(f'| {n} | {f(v)} | ' + (f'Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: {f(basis_sperre)}' if n.startswith('Haushalts')
-                             else f'Jahreswert {f(float(n.split("+")[1].split(" ")[0])/100*(basis_geb+basis_entgelt_frei))}, wirksam {GEB_MONATE_2027} Monat [A]') + ' |')
-w(f'\nGebühren und Entgelte wirken ab 2028 mit dem vollen Jahreswert (H2). Sperre und Gebühren zusammen verbessern 2027 um höchstens '
-  f'{f(max(v for n, v in SOFORT_2027.items() if n.startswith("Haushalts")) + max(v for n, v in SOFORT_2027.items() if n.startswith("Geb")))} '
+    w(f'| {n} | {f(v, 2)} | ' + (f'Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: {f(basis_sperre)}' if n.startswith('Haushalts')
+                             else f'Jahreswert erste Stufe {f(gebuehren_ziel(2028),2)}, wirksam {GEB_MONATE_2027} Monat [A]') + ' |')
+w(f'\nGebühren mit Bundes-/Landessätzen bleiben konstant (keine Sofortwirkung). Die Entgelte freiwilliger Einrichtungen steigen ab 2028 in drei Stufen (H2). Sperre und Gebühren zusammen verbessern 2027 um höchstens '
+  f'{f(max(v for n, v in SOFORT_2027.items() if n.startswith("Haushalts")) + max(v for n, v in SOFORT_2027.items() if n.startswith("Entgelte")))} '
   f'bei einem geplanten Fehlbetrag von {f(-erg_b0(2027))}.\n')
 
 w('## S4b Ausgleichspfad über fünf Haushalte 2028–2032 [A/R]\n')
@@ -623,7 +639,7 @@ w('| Hebel | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Basis |')
 w('|---|' + '---:|' * len(jahre_ab()) + '---|')
 basis_txt = {
     'H1': f'Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: {f(basis_h1_voll)}, davon ohne Personal {f(basis_h1)} (T5)',
-    'H2': f'Gebühren (Zeile 4) TH 01–09 ohne Abfall/Rettungsdienst {f(basis_geb)} + Entgelte (Zeile 5) freiwilliger Produkte {f(basis_entgelt_frei)}',
+    'H2': f'Lücke bis Zieldeckung {f(sum(ZIEL_LUECKE.values()),2)} (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), in drei Stufen 2028–2030 [A]; Gebühren mit Bundes-/Landessätzen ({f(basis_geb)}) konstant; eigene Amtsgebühren Merkposten 0',
     'H3': f'1 Punkt auf alle Hebesätze = 1 % von {f(UMLAGEGRUNDLAGEN_2027)} Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = {f(UMLAGEGRUNDLAGEN_2027/100,2)}, wächst mit der Kreisumlage',
     'H4': f'Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: {f(basis_h4)} (2027), wächst wie B1',
     'H5': f'Zuschussbedarf TH 01–09 inkl. Personal 2027: {f(Z27)}',
@@ -659,26 +675,26 @@ w('\nHebesatzpunkte: so viele Punkte auf alle Hebesätze wären nötig, um im Ja
 
 w('## S6a Best-Case-Varianten unter Kostendeckel [R]\n')
 w('Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, inkl. Personal) wächst ab dem um die Niveau-Maßnahmen gesenkten '
-  'Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; Gebühren steigen zusätzlich jedes Jahr. Der Deckel ersetzt die Wachstumsbremse beim Personal '
+  'Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; dazu Entgelte freiwilliger Einrichtungen nach Zieldeckung (Regel 13:06, S. 7 in GEBUEHREN_KOSTENDECKUNG.md). Der Deckel ersetzt die Wachstumsbremse beim Personal '
   '(Paket 1: Personalzuwachs halbiert); Personal muss sich in den Deckel einfügen.\n')
 w(f'Niveau-Maßnahmen (Preise 2027): Regenschirm auf {f(basis_h4 - basis_h1)} (ohne freiwillige Leistungen); freiwillige Leistungen auf '
   f'{f(basis_frei_bc)} = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen {f(basis_h1_voll)}, ohne bauliche Unterhaltung '
   f'der Burg Querfurt {f(BURG_UNTERHALT,2)} (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten {f(TEILPOS_FREI,2)} (T5); Theater und '
   f'Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −{f(ziel_abbau,1)} Stellen × {f(EUR_JE_STELLE*1000,1)} TEUR, '
-  f'über Nachbesetzungsstopp bis 2030. Gebühren: je Produkt höchstens bis zur Kostendeckung (2032 dort erreicht: '
-  f'{f(gebuehren_mehr(0.10, 5))} bei +10 %/J, {f(gebuehren_mehr(0.05, 5))} bei +5 %/J).\n')
+  f'über Nachbesetzungsstopp bis 2030. Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, ab 2030 voll '
+  f'{f(gebuehren_ziel(2030),2)} (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.\n')
 w('| Variante | Deckel | Szenario | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |')
 w('|---|---|---|' + '---:|' * (len(jahre_ab()) + 2))
 w('| Ausgleichspfad | | | ' + ' | '.join(f(pfad_ziel(j)) for j in jahre_ab()) + ' | | |')
-for vn, v in list(BEST.items()) + [('nur Deckel (Vergleich)', {'regenschirm': 0, 'frei': 0, 'gebuehr': 0, 'stellen2022': False})]:
+for vn, v in list(BEST.items()) + [('nur Deckel (Vergleich)', {'regenschirm': 0, 'frei': 0, 'gebuehr': False, 'stellen2022': False})]:
     for d in (0.02, 0.04):
         for s_ in 'abc':
             e = best_case(v, d, s_)
             ek = ek_pfad({j: (erg_b0(j) if j <= 2027 else e[j]) for j in range(2026, 2033)})
             w(f'| {vn} | {int(d*100)} % | {s_} | ' + ' | '.join(f(e[j]) for j in jahre_ab()) + f' | {f(ek[2032])} | '
               f'{f(max(0.0, pfad_ziel(2032) - e[2032]) / punkt(s_, 2032), 1)} |')
-w('\nEigenkapital ohne Sofortmaßnahmen 2027. Gebühren: die Kostendeckungsgrenze je Produkt ist berücksichtigt; ob Gebührenordnungen des Bundes/Landes '
-  '(z. B. Kfz, Aufenthalt) eine Erhöhung überhaupt zulassen, ist nicht geprüft. Entgelte freiwilliger Einrichtungen ohne Nachfragerückgang gerechnet [A].\n')
+w('\nEigenkapital ohne Sofortmaßnahmen 2027. Gebühren mit Bundes-/Landessätzen (Kfz, Aufenthalt, Bauaufsicht u. a.) bleiben konstant; eigene '
+  'Amtsgebühren des Kreises sind bis zur Zielvereinbarung nicht eingerechnet. Entgelte freiwilliger Einrichtungen ohne Nachfragerückgang gerechnet [A].\n')
 
 w('## S7 Notwendige Dämpfung: höchstes Wachstum des Zuschussbedarfs TH 01–09 (inkl. Personal) ab 2027 [R]\n')
 w('| Ausgleich im Jahr | B1-a | B1-b | B1-c | zulässiger Zuschussbedarf (B1-a) | Zuschussbedarf B1-a ohne Maßnahmen | zum Vergleich Ist 2020–2025 | Inflationsziel |')
@@ -811,7 +827,7 @@ def svg_linien():
 
 def svg_hebel():
     j = ZIEL
-    auswahl = ['H1 freiwillige Leistungen −100 %', 'H2 Gebühren und Entgelte +20 %', 'H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr)',
+    auswahl = ['H1 freiwillige Leistungen −100 %', H2_NAME, 'H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr)',
                'H8-1 Personal: Zuwachs halbiert', 'H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp)',
                'H8-2 Personal: nominal konstant (Stand 2027)', 'H7 Top-10-Anstiegsprodukte eingefroren',
                'H6 Top-10-Zuschussprodukte −10 %', 'H4 Regenschirm −10 %', 'H3 Kreisumlage +5 Punkte',
@@ -844,54 +860,95 @@ with open(os.path.join(OUT, f't19_hebel_{ZIEL}.svg'), 'w', encoding='utf-8') as 
 
 
 # ---------------------------------------------------------------------------
-# 7 Gebühren und Entgelte: heutiger Kostendeckungsgrad (Christian 17.12.2026 12:56, Grundlage für Modell „50 % Kostendeckung“)
+# 7 Gebühren und Entgelte: Kostendeckungsgrad und Gebührenregel (Christian 17.12.2026 12:56 und 13:06)
 # ---------------------------------------------------------------------------
-FESTLEGUNG = {   # wer die Gebührensätze festlegt [E, nur eindeutige Fälle]
-    '12261': 'Bund (GebOSt)', '12281': 'Bund (AufenthV)', '12272': 'Bund (StAGebV)', '52111': 'Land (BauGebVO LSA)',
-    '53710': 'Kreis (Satzung, kostendeckend nach KAG LSA)', '12212': 'Bund/Land (u. a. WaffKostV)',
+# Klasse: A = Abfall (außen vor), B = Sätze von Bund/Land festgelegt -> konstant, K = Kreis hat Einfluss -> individuelles Ziel
+# zu vereinbaren (Merkposten), F = freiwillig -> Zieldeckung. Grundlage: Auftragsgrundlage/Rechtsbindungsgrad auf der Produktseite
+# (HH2027_T1) [F]; Zuordnung zum Gebührenrecht [E]; Volltexte des Landesrechts aus der Cloud nicht abrufbar (nicht geprüft).
+GEB_KLASSE = {
+    '53710': ('A', 'Kreis: Abfallgebührensatzung (KAG LSA, kostendeckend)', 'Abfallgebührensatzung'),
+    '52111': ('B', 'Land: Baugebührenverordnung LSA [E, im HH-Text nicht genannt]', 'übertragener Wirkungskreis 100 %'),
+    '12261': ('B', 'Bund: GebOSt', 'übertragener Wirkungskreis 100 %'),
+    '12251': ('B', 'Bund: GebOSt [E]', 'übertragener Wirkungskreis 95 %'),
+    '12212': ('B', 'Bund: Waffenkostenverordnung; Jagd/Fischerei Land (AllGO LSA) [E]', 'übertragener Wirkungskreis 100 %, Waffenkostenverordnung genannt'),
+    '12281': ('B', 'Bund: Aufenthaltsverordnung', 'übertragener Wirkungskreis 100 %, Aufenthaltsverordnung genannt'),
+    '12272': ('B', 'Bund: Staatsangehörigkeitsgebührenverordnung', 'übertragener Wirkungskreis 100 %, StAGebV genannt'),
+    '55211': ('B', 'Land: AllGO LSA [E]', 'übertragener Wirkungskreis 100 %'),
+    '56141': ('B', 'Land: AllGO LSA [E]', 'übertragener Wirkungskreis 100 %'),
+    '41441': ('B', 'Land: AllGO LSA [E]', 'übertragener Wirkungskreis 97 %'),
+    '12231': ('B', 'EU 2017/625 + Land: AllGO LSA [E]', 'übertragener Wirkungskreis 100 %'),
+    '12241': ('B', 'EU 2017/625 + Land: AllGO LSA [E]', 'Rechtsbindungsgrad nicht angegeben'),
+    '52311': ('B', 'Land: AllGO LSA [E]', 'übertragener Wirkungskreis 100 %'),
+    '56151': ('B', 'Land: AllGO LSA [E]', 'übertragener Wirkungskreis 100 %'),
+    '12232': ('K', 'Kreis: eigene „Gebührenfestsetzung“ Schlachttier-/Fleischuntersuchung (seit 1.7.2019), Rahmen EU 2017/625',
+              'übertragener Wirkungskreis 100 %, Gebührenfestsetzung des Landkreises genannt'),
+    '55411': ('K', 'Kreis: „Gebührenordnung des Landkreises“ neben AllGO LSA', 'übertragener Wirkungskreis 95 %, Gebührenordnung des Landkreises genannt'),
 }
-KOST = {}
-for p, z, v in c27.execute("select produkt_nr,zeile_nr,betrag_eur from wert where planjahr=2027 and ebene='produkt' "
-                           "and plan='Ergebnisplan' and jahr=2027 and zeile_nr in (4,5,16,17,24)"):
-    KOST.setdefault(p, {})[z] = mio(v)
 GEB_ZEILEN = []
-for p, d in KOST.items():
-    if T5.get(p, {}).get('teilhaushalt') not in TH_FACH:
-        continue
+for p in fach:
     fr = T5[p]['kennzeichnung'] == 'freiwillig'
-    geb, ent = d.get(4, 0.0), (d.get(5, 0.0) if fr else 0.0)
-    if geb + ent < 0.02:
+    if p in NICHT_GEBUEHR:
         continue
-    kosten = d.get(17, 0.0) + d.get(24, 0.0)
-    fest = FESTLEGUNG.get(p, 'Kreis (Entgeltordnung)' if fr else 'offen')
-    GEB_ZEILEN.append((p, fr, kosten, d.get(16, 0.0), geb + ent, fest))
-GEB_ZEILEN.sort(key=lambda r: -r[4])
+    e = einnahme27(p) if fr else p_wert(p, 4)
+    if e < 0.02:
+        continue
+    kl = ('F', 'Kreis: Entgeltordnung/Satzung', 'freiwillige Aufgabe') if fr else GEB_KLASSE.get(p, ('?', 'offen', ''))
+    GEB_ZEILEN.append((p, kl, KOSTEN27[p], p_wert(p, 16), e))
+GEB_ZEILEN.sort(key=lambda r: ('AFKB?'.index(r[1][0]), -r[4]))
+KL_TXT = {'A': 'außen vor (Gebührenhaushalt)', 'B': 'konstant', 'K': 'Ziel vereinbaren (Merkposten)', 'F': 'Zieldeckung', '?': 'offen'}
 
 G = []
 g = G.append
-g('# T19 – Gebühren und Entgelte 2027: heutiger Kostendeckungsgrad\n')
-g('> Erzeugt von `erzeuge_t19.py`. Plan 2027 (HH2027_T1, Teilergebnisplan je Produkt). Mio. EUR. '
+g('# T19 – Gebühren und Entgelte 2027: Kostendeckung und Gebührenregel\n')
+g('> Erzeugt von `erzeuge_t19.py`. Plan 2027 (HH2027_T1, Teilergebnisplan und Produktseite je Produkt). Mio. EUR. '
   'Kosten = ordentliche Aufwendungen (Zeile 17, mit Abschreibungen) + Aufwendungen aus internen Leistungen (Zeile 24). '
-  'Gebühren = öffentlich-rechtliche Leistungsentgelte (Zeile 4); bei freiwilligen Einrichtungen zusätzlich privatrechtliche Entgelte (Zeile 5). '
-  'Erfasst sind alle Produkte der TH 01–09 mit mindestens 20 TEUR Gebühren oder Entgelten.\n')
-g('| Produkt | Art | Kosten 2027 | darin Abschreibungen | Gebühren/Entgelte 2027 | Kostendeckung | fehlt bis 50 % | Wer legt die Sätze fest [E] | Beleg |')
-g('|---|---|---:|---:|---:|---:|---:|---|---|')
-s_k = s_g = s_l = 0.0
-s_l_kreis = 0.0
-for p, fr, k, afa, e, fest in GEB_ZEILEN:
-    luecke = max(0.0, 0.5 * k - e)
-    s_k += k; s_g += e; s_l += luecke
-    if fest.startswith('Kreis') and p not in GEBUEHREN_AUSGENOMMEN:
-        s_l_kreis += luecke
-    g(f'| {p} {T5[p]["produkt_bez"][:40]} | {"Entgelt (freiwillig)" if fr else "Gebühr"} | {f(k,2)} | {f(afa,2)} | {f(e,2)} | {pz(e/k)} | '
-      f'{f(luecke,2)} | {fest} | HH2027_T1 S. {PROD_SEITE.get(p)} |')
-g(f'| **Summe** | | **{f(s_k,2)}** | | **{f(s_g,2)}** | **{pz(s_g/s_k)}** | **{f(s_l,2)}** | | |')
-ohne_abf = [r for r in GEB_ZEILEN if r[0] not in GEBUEHREN_AUSGENOMMEN]
-k2, e2 = sum(r[2] for r in ohne_abf), sum(r[4] for r in ohne_abf)
-g(f'\nOhne Abfallwirtschaft (Gebührenhaushalt, muss kostendeckend sein): Kosten {f(k2,2)}, Gebühren/Entgelte {f(e2,2)}, Kostendeckung {pz(e2/k2)} [R]. '
-  f'Davon in Bereichen, deren Sätze der Kreis selbst festlegt (freiwillige Einrichtungen): fehlen bis 50 % {f(s_l_kreis,2)} [R].\n')
-g('Hinweise: Kostendeckung je Produkt, nicht je Gebührentatbestand – ein Produkt enthält auch Aufgaben ohne Gebühr (z. B. Aufsicht, Beratung). '
-  '„Wer legt fest“ nur für eindeutige Fälle eingestuft, sonst „offen“ (Verwaltungskostensatzung des Kreises oder Landesrecht, nicht geprüft). '
-  'Bauaufsicht liegt bereits über 100 %.\n')
+  'Gebühren = öffentlich-rechtliche Leistungsentgelte (Zeile 4); bei freiwilligen Einrichtungen zusätzlich Zeile 5 (privatrechtliche Entgelte '
+  'und Kostenerstattungen, z. B. KVHS 0,33 Kostenerstattung des Bundes, Konto 448005, S. 466). Erfasst sind alle Produkte der TH 01–09 mit mindestens 20 TEUR.\n')
+g('## Kernaussage\n')
+fz = [r for r in GEB_ZEILEN if r[1][0] == 'F']
+bz = [r for r in GEB_ZEILEN if r[1][0] == 'B']
+kz = [r for r in GEB_ZEILEN if r[1][0] == 'K']
+g(f'Fast alle Gebühren der Pflichtaufgaben entstehen im übertragenen Wirkungskreis. Ihre Sätze legen Bund oder Land fest; sie bleiben im Modell konstant '
+  f'({len(bz)} Produkte, {f(sum(r[4] for r in bz),2)} Mio. EUR). Eigenen Einfluss hat der Kreis bei {len(kz)} Pflichtprodukten mit eigener Gebührenregelung '
+  f'({f(sum(r[4] for r in kz),2)}) und bei den freiwilligen Einrichtungen ({f(sum(r[4] for r in fz),2)}). '
+  f'Die Zielregel (KVHS und Musikschulen 50 %, Museen 15 %) bringt voll wirksam {f(sum(ZIEL_LUECKE.values()),2)} Mio. EUR im Jahr [R]. '
+  f'Das ist weniger als ein Hebesatzpunkt Kreisumlage ({f(UMLAGEGRUNDLAGEN_2027/100,2)}).\n')
+g('## 1 Abfallwirtschaft: warum „Kosten übrig bleiben“\n')
+g('Es bleiben keine Kosten übrig. Das Produkt 53710 schließt 2027 mit einem Ergebnis von rund 0 ab (HH2027_T1 S. 738). Die 87 % in der ersten '
+  'Übersicht zählten nur die Abfallgebühren (Konten 432100/432101, 16,0 Mio. EUR). Den Rest decken Erlöse aus der Papiervermarktung (Konto 442101, 0,78), '
+  'sonstige Entgelte (446110, 0,50) und die Auflösung des Sonderpostens für Gebührenausgleich (453300, 0,93), also die Rückgabe früherer '
+  'Überdeckungen an die Gebührenzahler nach KAG LSA (HH2027_T1 S. 736–738) [F]. Die Abfallwirtschaft bleibt deshalb außerhalb der Szenarien.\n')
+g('## 2 Übersicht je Produkt\n')
+g('| Produkt | Klasse | Kosten 2027 | darin Abschreibungen | Gebühren/Entgelte 2027 | Kostendeckung | Ziel | Mehrertrag bei Ziel [R] | Wer legt die Sätze fest | Grundlage laut Produktseite | Beleg |')
+g('|---|---|---:|---:|---:|---:|---:|---:|---|---|---|')
+for p, kl, k, afa, e in GEB_ZEILEN:
+    ziel = ZIEL_DECKUNG.get(p)
+    g(f'| {p} {T5[p]["produkt_bez"][:38]} | {kl[0]} {KL_TXT[kl[0]]} | {f(k,2)} | {f(afa,2)} | {f(e,2)} | {pz(e/k)} | '
+      f'{pz(ziel) if ziel else ("offen" if kl[0] == "K" else "–")} | {f(ZIEL_LUECKE[p],2) if ziel else "–"} | {kl[1]} | {kl[2]} | HH2027_T1 S. {PROD_SEITE.get(p)} |')
+for kn in 'FBK':
+    rr = [r for r in GEB_ZEILEN if r[1][0] == kn]
+    g(f'| Summe Klasse {kn} | | {f(sum(r[2] for r in rr),2)} | | {f(sum(r[4] for r in rr),2)} | {pz(sum(r[4] for r in rr)/sum(r[2] for r in rr))} | | '
+      f'{f(sum(ZIEL_LUECKE.get(r[0],0) for r in rr),2) if kn == "F" else "–"} | | | |')
+g('\nKlassen: A Abfall (außen vor), F freiwillig (Zieldeckung, Christian 13:06 Punkte 5 und 6), B Pflicht mit Sätzen von Bund oder Land '
+  '(konstant, Punkt 2), K Pflicht mit eigener Gebührenregelung des Kreises (individuelles Ziel, Punkt 7).\n')
+g('## 3 Wie das Modell rechnet [A]\n')
+g(f'- Klasse F: Entgelte steigen bis zur Zieldeckung, in drei gleichen Stufen 2028–2030, Preise 2027, ohne Nachfragerückgang. Die erste Stufe kann ab 1.12.2027 '
+  f'wirken (Sofortmaßnahme, {f(gebuehren_ziel(2028)/12,2)}). Voll wirksam: {f(sum(ZIEL_LUECKE.values()),2)}, davon Musikschulen '
+  f'{f(sum(ZIEL_LUECKE[p] for p in ("26311","26312","26313")),2)}, KVHS {f(ZIEL_LUECKE["27111"],2)}, Museen und Burg '
+  f'{f(sum(ZIEL_LUECKE[p] for p in ("25211","25212","25213")),2)}.')
+g('- Klasse B: konstant. Kein Mehrertrag im Modell.')
+g(f'- Klasse K: Merkposten, bis Ziele vereinbart sind. Schlachttier- und Fleischuntersuchung deckt schon {pz(p_wert("12232",4)/KOSTEN27["12232"])}; beim Naturschutz würde 50 % rund '
+  f'{f(max(0, 0.5*KOSTEN27["55411"]-p_wert("55411",4)),2)} bringen (nur zur Größenordnung, nicht eingerechnet).')
+g('- Die Burg Querfurt ist als Museum (15 %) behandelt; sie ist auch Veranstaltungsort. Das ist eine Annahme und von Christian zu bestätigen.\n')
+g('## 4 Grenzen und offene Fragen\n')
+g('- Wer die Sätze festlegt, ergibt sich aus der Auftragsgrundlage der Produktseiten und dem Bundesrecht. Die Allgemeine Gebührenordnung LSA gilt nach '
+  'ihrem § 1 für Amtshandlungen im übertragenen Wirkungskreis; der Volltext war aus der Cloud nicht abrufbar (landesrecht.sachsen-anhalt.de gesperrt) [E].')
+g('- Gebührenordnungen setzen oft Rahmengebühren; innerhalb des Rahmens bemisst die Behörde den Einzelfall. Ob und wo das in der AllGO LSA gilt, '
+  'ist nicht geprüft. Wie weit der Kreis Rahmen ausschöpft, ist eine Frage an die Kämmerei und ein möglicher weiterer Einfluss (Klasse K).')
+g('- Der Kreis hat eine Verwaltungskostensatzung für den eigenen Wirkungskreis (genannt in HH2027_T1 S. 284). Welche Tarifstellen sie hat und was sie '
+  'einbringt, steht nicht im Haushalt. Online war sie nicht auffindbar.')
+g('- Land- und Forstwirtschaft (55511) nennt ebenfalls die Gebührenordnung des Landkreises, hat aber nur 2,5 TEUR Gebühren (HH2027_T1 S. 752).')
+g('- Die „Stabsstelle Soziale Steuerung“ (35172) ist nicht aufgeführt: ihre 0,24 in Zeile 5 sind eine Kostenerstattung des Landes (Konto 448106, S. 615), kein Entgelt.')
+g('- Kostendeckung je Produkt, nicht je Gebührentatbestand. Ein Produkt enthält auch Aufgaben ohne Gebühr (Aufsicht, Beratung).\n')
 with open(os.path.join(OUT, 'GEBUEHREN_KOSTENDECKUNG.md'), 'w', encoding='utf-8') as fh:
     fh.write('\n'.join(G) + '\n')

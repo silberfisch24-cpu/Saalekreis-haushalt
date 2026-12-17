@@ -22,15 +22,18 @@ Die Grundlagen sind übernommen, nicht neu erhoben: T15 (Wachstum, Leuna), T7 (K
    Diese Beträge sind gegenüber dem bisherigen Verlauf gerechnet (S4b). Auf dem Pfad bleibt das Eigenkapital knapp positiv (Tiefpunkt 19,7 Mio. EUR Ende 2031).
    2027 lässt sich mit Sperre und Gebühren nur um höchstens 2 Mio. EUR verbessern (S4a).
 4. **Kein einzelner Hebel und keines der Ausgabenpakete erreicht den Pfad.** Bis 2032 bringen alle freiwilligen Leistungen zusammen
-   höchstens 9 Mio. EUR, Gebühren 2 und eine Sperre knapp 3 Mio. EUR im Jahr. Spürbar wirken nur breite Hebel. Den größten Beitrag liefert eine
+   höchstens 9 Mio. EUR, höhere Entgelte der freiwilligen Einrichtungen 1,6 und eine Sperre knapp 3 Mio. EUR im Jahr. Spürbar wirken nur breite Hebel. Den größten Beitrag liefert eine
    Begrenzung des Zuschussbedarfs auf +2 % im Jahr: 70 Mio. EUR im Jahr 2032. Danach kommen das Einfrieren der stärksten Kostentreiber (38),
    ein nominal konstantes Personalbudget (27) und 10 % Aufgabenkritik in allen nicht fest gebundenen Bereichen (18) (S5).
 5. **Ausgleich 2032 heißt: Der Zuschussbedarf der Fachbereiche darf nicht mehr wachsen, sondern muss leicht sinken.** Er müsste von 237 (2027) auf
    213 Mio. EUR im Jahr 2032 zurückgehen, also um 2 % im Jahr; bei bisherigem Verlauf wären es 331 Mio. EUR (S7). Selbst wenn der Bedarf
    nur noch mit 2 % im Jahr wächst (Paket 3), fehlen 2032 noch 48 Mio. EUR. Das wären rund 15 Hebesatzpunkte Kreisumlage, im Fall c rund 22 (S6).
 6. **Auch der beste Fall braucht einen kleinen Schritt bei der Kreisumlage.** Der beste Fall ist ein Deckel von 2 % zusammen mit Paket 2,
-   jährlich +10 % Gebühren und halbierten freiwilligen Leistungen. Er folgt dem Pfad bis 2030 und lässt 2032 rund 14 Mio. EUR offen, das sind gut 4 Hebesatzpunkte.
-   Mit einem Deckel von 4 % sind es 38 Mio. EUR (Abschnitt 5a, S6a).
+   halbierten freiwilligen Leistungen und Entgelten nach Zieldeckung. Er folgt dem Pfad bis 2030 und lässt 2032 rund 16 Mio. EUR offen, das sind knapp 5 Hebesatzpunkte.
+   Mit einem Deckel von 4 % sind es 40 Mio. EUR (Abschnitt 5a, S6a).
+7. **Gebühren sind kein großer Hebel.** Fast alle Gebühren der Pflichtaufgaben legen Bund oder Land fest; sie bleiben konstant. Die Zielregel
+   (KVHS und Musikschulen 50 %, Museen 15 % Kostendeckung) bringt voll wirksam 1,6 Mio. EUR im Jahr, gut die Hälfte eines Hebesatzpunkts
+   ([GEBUEHREN_KOSTENDECKUNG.md](out/GEBUEHREN_KOSTENDECKUNG.md)).
 
 ## Worum es geht
 
@@ -73,8 +76,9 @@ bewusst nicht eingerechnet. Es kam vor allem aus nicht verausgabten Mitteln und 
 
 ## 3 2027: nur Sofortmaßnahmen
 
-Eine Haushaltssperre von 5 % auf Sachaufwand und freiwillige Zuschüsse bringt 2027 je nach Vollzug 1,0 bis 2,0 Mio. EUR. Gebühren und Entgelte
-um 10 bis 20 % höher ab 1. Dezember 2027 bringen 2027 nur 0,1 bis 0,2 Mio. EUR, ab 2028 aber 1 bis 2 Mio. EUR im Jahr (S4a). Das Jugendamt ist von
+Eine Haushaltssperre von 5 % auf Sachaufwand und freiwillige Zuschüsse bringt 2027 je nach Vollzug 1,0 bis 2,0 Mio. EUR. Höhere Entgelte der
+freiwilligen Einrichtungen ab 1. Dezember 2027 (erste von drei Stufen) bringen 2027 nur 0,04 Mio. EUR, ab 2030 voll 1,6 Mio. EUR im Jahr (S4a).
+Gebühren mit Bundes- oder Landessätzen kann der Kreis nicht anheben. Das Jugendamt ist von
 der Sperre ausgenommen (Rechtsansprüche, T18 Regel 10). Gegen den Fehlbetrag 2027 von 35 Mio. EUR ist das wenig. Der Wert für 2027 liegt eher darin,
 dass die Sperre zeigt, wo Mittel tatsächlich verzichtbar sind. Das ist eine Vorbereitung der Aufgabenkritik für 2028 [KI].
 
@@ -85,7 +89,7 @@ dass die Sperre zeigt, wo Mittel tatsächlich verzichtbar sind. Das ist eine Vor
 | Hebel | Stellschraube | Wirkung 2028 / 2032 | Einordnung |
 |---|---|---:|---|
 | H1 freiwillige Leistungen | 25 / 50 / 100 % weniger | 2,2 / 4,5 / 9,0 (je Jahr gleich) | 15 Produkte (T5), vor allem Kultur, Musikschulen, Museen; mit Personal, ohne Abschreibungen |
-| H2 Gebühren, Entgelte | +10 / +20 % | 1,0 / 2,0 | Basis nur 10,2 Mio. EUR; viele Gebühren sind bundes- oder landesrechtlich festgelegt, Abfall und Rettungsdienst müssen kostendeckend bleiben |
+| H2 Gebühren, Entgelte | Zieldeckung: KVHS/Musikschulen 50 %, Museen und Burg 15 % (Christian 13:06), in drei Stufen 2028–2030 | 0,5 / 1,6 | Gebühren mit Bundes-/Landessätzen (8,0 Mio. EUR) konstant; eigene Amtsgebühren Merkposten bis zur Zielvereinbarung; Abfall außen vor |
 | H3 Kreisumlage | +1 Hebesatzpunkt auf alle Sätze | 2,6 / 3,3 je Punkt | wirkt voll, weil der Satz die Schlüsselzuweisung nicht ändert; Belastung je Gemeinde S11 |
 | H4 Regenschirm | 5 / 10 / 15 / 20 % weniger | 10 %: 13,5 / 18,0 | Basis 125,5 Mio. EUR: alles außer „echter Pflicht“ (S12), ohne Personal und Abschreibungen |
 | H5 Zuschussbedarf der Teilhaushalte deckeln | höchstens +0 / +2 / +3 % im Jahr | 2 %: 11,8 / 69,7 | Gesamtdeckel für TH 01–09 inkl. Personal; Aufteilung nach Anteil S8 (Jugend 31 %, Soziales 20 %, Schulen 20 %) |
@@ -103,8 +107,8 @@ Ein konstantes Budget ist ohne Abbau aber nicht zu halten: Es verlangt rund 45 S
 | Szenario a | Wirkung 2028 | Wirkung 2032 | Hebesatzpunkte bis zum Pfad 2028 / 2032 |
 |---|---:|---:|---:|
 | ohne Maßnahmen | – | – | 13,5 / 36,2 |
-| Paket 1 „Dämpfen“: Personalzuwachs halbiert, 5 % Regenschirm, Gebühren +10 % | 10,2 | 24,5 | 9,5 / 28,7 |
-| Paket 2 „Konsequent“: Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Gebühren +20 % | 20,7 | 36,1 | 5,3 / 25,1 |
+| Paket 1 „Dämpfen“: Personalzuwachs halbiert, 5 % Regenschirm, Entgelte nach Zieldeckung | 9,7 | 25,1 | 9,7 / 28,5 |
+| Paket 2 „Konsequent“: Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 19,2 | 35,6 | 5,9 / 25,3 |
 | Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 % im Jahr | 11,8 | 69,7 | 8,8 / 14,8 |
 
 In b und c ist die Lücke ab 2030 um 8 bis 15 Mio. EUR größer. Mit Paket 3 wären es dann 2032 rund 18 bzw. 22 Punkte (S6).
@@ -118,31 +122,33 @@ im Fall c um 3,5 %. Im Ist 2020–2025 wuchs dieser Bedarf um 8,2 % im Jahr.
 
 **Worum es geht.** Wie weit kommt man, wenn man die Pakete verschärft und zugleich das Kostenwachstum begrenzt? Der Zuschussbedarf der
 Fachbereiche (TH 01–09, inklusive Personal) darf dabei höchstens um 2 % oder 4 % im Jahr wachsen. Er startet von dem Stand 2027, der um die
-einmaligen Kürzungen gesenkt ist. Gebühren steigen zusätzlich jedes Jahr (S6a).
+einmaligen Kürzungen gesenkt ist. Dazu steigen die Entgelte freiwilliger Einrichtungen bis zur Zieldeckung (Regel vom 17.12. 13:06; S6a).
 
-- **A „Paket 1 plus“:** 5 % Regenschirm, freiwillige Leistungen dauerhaft −25 % (mit Burg, Museen, Theater; bei der Burg bleibt nur die bauliche Unterhaltung ungekürzt, die Bewirtschaftung wird mitgekürzt), Gebühren +5 % je Jahr.
-- **B „Paket 2 plus“:** Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Gebühren +10 % je Jahr.
+- **A „Paket 1 plus“:** 5 % Regenschirm, freiwillige Leistungen dauerhaft −25 % (mit Burg, Museen, Theater; bei der Burg bleibt nur die bauliche Unterhaltung ungekürzt, die Bewirtschaftung wird mitgekürzt), Entgelte nach Zieldeckung.
+- **B „Paket 2 plus“:** Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung.
+
+Die frühere Annahme „Gebühren +5 % bzw. +10 % je Jahr“ ist ersetzt: Gebühren mit Bundes-/Landessätzen bleiben konstant, nur die freiwilligen Einrichtungen steigen bis zum Ziel.
 
 Der Deckel ersetzt den halbierten Personalzuwachs aus Paket 1; das Personal muss sich in den Deckel einfügen.
 
 | Szenario a (c in Klammern) | Deckel | 2028 | 2030 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Ausgleich 2032 |
 |---|---|---:|---:|---:|---:|---:|
 | Ausgleichspfad | | −28,0 | −14,0 | 0,0 | | |
-| B „Paket 2 plus“ | 2 % | −29,4 | −16,2 | −14,0 (−27,9) | −10,8 | 4,3 (9,5) |
-| A „Paket 1 plus“ | 2 % | −41,7 | −34,3 | −33,3 (−47,4) | −95,6 | 10,2 (16,2) |
+| B „Paket 2 plus“ | 2 % | −29,8 | −17,1 | −15,9 (−29,9) | −16,2 | 4,9 (10,2) |
+| A „Paket 1 plus“ | 2 % | −41,6 | −34,1 | −33,6 (−47,7) | −95,5 | 10,3 (16,3) |
 | nur Deckel | 2 % | −50,6 | −44,8 | −44,4 (−59,5) | −146,7 | 13,6 (20,3) |
-| B „Paket 2 plus“ | 4 % | −33,7 | −29,7 | −37,8 (−51,8) | −79,8 | 11,6 (17,6) |
-| A „Paket 1 plus“ | 4 % | −46,3 | −49,3 | −59,5 (−74,6) | −171,2 | 18,3 (25,4) |
+| B „Paket 2 plus“ | 4 % | −34,1 | −30,6 | −39,8 (−53,7) | −85,2 | 12,2 (18,3) |
+| A „Paket 1 plus“ | 4 % | −46,2 | −49,0 | −59,8 (−74,9) | −171,1 | 18,3 (25,5) |
 | nur Deckel | 4 % | −55,4 | −60,3 | −72,6 (−87,7) | −226,7 | 22,3 (29,9) |
 
 **Kernaussage [R].** Selbst der beste Fall erreicht den Ausgleich 2032 nicht. Gemeint ist B mit 2 %-Deckel: Er folgt dem Pfad bis 2030 fast genau,
-dann bleibt der Fehlbetrag bei rund 14 Mio. EUR stehen. Das Eigenkapital reicht bis Ende 2031 und ist 2032 knapp aufgebraucht (−10,8).
-Für den Ausgleich 2032 fehlen noch gut 4 Hebesatzpunkte (Fall c: knapp 10). Der Deckel entscheidet mehr als die Einzelmaßnahmen:
+dann bleibt der Fehlbetrag bei rund 16 Mio. EUR stehen. Das Eigenkapital ist Ende 2031 aufgebraucht (−0,3) und Ende 2032 negativ (−16,2).
+Für den Ausgleich 2032 fehlen noch knapp 5 Hebesatzpunkte (Fall c: gut 10). Der Deckel entscheidet mehr als die Einzelmaßnahmen:
 Zwischen 2 % und 4 % liegen 2032 rund 24 Mio. EUR, mehr als alle Kürzungen in A zusammen. Bei 4 % steigt der Fehlbetrag ab 2031 wieder.
 
-**Auffälligkeit.** Höhere Gebühren bringen auch jährlich gesteigert wenig: 2032 1,5 (+5 %) bzw. 2,8 Mio. EUR (+10 %). Die meisten
-Gebührenprodukte erreichen nach wenigen Jahren die Kostendeckung, darüber dürfen Gebühren nicht steigen. Ob Bundes- und Landesgebührenordnungen (Kfz,
-Aufenthalt) eine Erhöhung überhaupt zulassen, ist nicht geprüft. Freiwillige Leistungen −25 % bringen rund 2,3 Mio. EUR im Jahr.
+**Auffälligkeit.** Entgelte bringen wenig: Die Zieldeckung liefert voll 1,6 Mio. EUR, in B nach halbierten freiwilligen Leistungen nur 0,8.
+Die Musikschulen müssten ihre Entgelte dafür etwa verdoppeln bis verdreifachen (heute 19–21 % Deckung); ob die Nachfrage das trägt, ist offen [A].
+Freiwillige Leistungen −25 % bringen rund 2,3 Mio. EUR im Jahr.
 
 ## 6 Bewertung und Einordnung nach der Good-Governance-Leitlinie (T18) [KI]
 
@@ -175,3 +181,6 @@ Aufenthalt) eine Erhöhung überhaupt zulassen, ist nicht geprüft. Freiwillige 
 - Kreisumlage brutto. Ob die Schlüsselzuweisung ausgleicht, hängt am FAG ab 2027, das noch nicht beschlossen ist.
 - Die Pakete sind für Szenario a gerechnet; die Hebel wirken in b und c fast gleich.
 - Belastung je Gemeinde je Hebesatzpunkt ist eine Näherung über den Anteil an der Kreisumlage 2027.
+- Wer Gebührensätze festlegt, ist aus den Produktseiten (Auftragsgrundlage, Rechtsbindungsgrad) und dem Bundesrecht abgeleitet. Die Volltexte des
+  Landesrechts (AllGO LSA, Baugebührenverordnung) waren aus der Cloud nicht abrufbar. Die Verwaltungskostensatzung des Kreises ist im Haushalt genannt,
+  aber nicht veröffentlicht gefunden. Die Burg Querfurt ist mit dem Museumsziel 15 % gerechnet [A].

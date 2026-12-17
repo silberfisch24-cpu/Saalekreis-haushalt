@@ -61,5 +61,23 @@ Arbeitsgrundlage: Punkte aus `register/punkte.csv` (Spalte `paket`), Prüfkürze
 ### T20.C – Risiken und Szenarien (Teil C) – Start nach Merge PR #258 (T19)
 - **Pfade:** `gesamtanalyse/C_risiken_szenarien/`. Auftrag wie T20.AB für `paket = C`; Grundlage T7, T3, T4, T12, T19 (Szenarien, Ausgleichspfad, Best Case).
 
-## Welle 3 (nach Abnahme Pilot, höchstens 3 gleichzeitig)
+## Einleitungsteil 1–6 (Start 17.12.2026, ersetzt Teil 0, von oben nach unten)
+
+Ordner `0_einleitung/<n>_<name>/`, ids `<n>-00` (Kapitelanfang) ff. Abnahme in der Reihenfolge 1 → 6.
+Schwerpunkt Recherche und Verdichtung: Quellen am Original prüfen, wo erreichbar; je Teil Kernaussage,
+Argumentationslinie und erwartbare Einwände mit Antwort aus den Zahlen (Fakt und Bewertung getrennt).
+
+| Teil | Inhalt | Thread |
+|---|---|---|
+| 1 Problemstellung | Fehlbeträge, Eigenkapitalverzehr, Kosten- vs. Ertragstrend, Erwartung des Landes | T20.AB (Zahlen T19, T10) |
+| 2 Zielsetzung | HH 2032 ausgeglichen, EK 2032 nicht negativ, Kreisumlage so gering und so spät wie möglich, höchstens +10 Punkte; je Ziel eine Prüfgröße; keine Maßnahmen | T20.AB |
+| 3 Leitlinien und Good Governance | Verbindlichkeit in drei Stufen, GG, K, S, L (Kürzel des Maßstabs) | T23 mit T20.0 |
+| 4 Handlungsrahmen | Mindestanforderungen Konsolidierungskonzept, gute Praxis, 4-03 Kreisumlage-Abwägung § 99 KVG LSA, was nicht trägt | T23, 4-03 T24 |
+| 5 Grundprinzipien | Rechtsbindung, Hebel nach Kostenart (§ 6/§ 7), keine Entlassungen, Normierung, L1–L6 | T20.0 |
+| 6 Grundannahmen | Annahmen der Modellzahlen mit Herleitung, Beleg, Empfindlichkeit, Status | T19 |
+
+Struktur und Register: T20.V. `0_massstab/` zieht nach Abnahme mit den Kürzeln nach 3 und 5 um (T20.0).
+Teil C (Szenarien) folgt nach Teil 6 als Brücke zu Teil D.
+
+## Welle 3 (erst nach Abnahme der Teile 1–6, höchstens 3 gleichzeitig)
 T20.D07 Jugend · T20.D06 Soziales · T20.D04 Schulen und Sport · T20.D01-03 Verwaltung, Service, Ordnung · T20.D08-09 Gesundheit, Bauen, Umwelt · T20.E Querschnitt, Beteiligungen und Klinikum.

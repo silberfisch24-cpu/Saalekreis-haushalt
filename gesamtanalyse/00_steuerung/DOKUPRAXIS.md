@@ -57,11 +57,12 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 | Begriff | Bedeutung |
 |---|---|
 | echte Pflicht | Ob und Umfang gesetzlich fest, Kreis reicht 1:1 durch (= E-010) |
-| Pflicht mit Spielraum | Ob fest, Art, Standard oder Menge gestaltbar |
+| Pflicht mit Spielraum | Ob fest, Art, Standard, Menge oder Preis gestaltbar. Rechtsansprüche (z. B. Hilfen zur Erziehung) gehören hierher mit dem Zusatz „Rechtsanspruch, Hebel nur über Preis und Hilfeform“ (T20, 17.12., nach Christians Regel „echte Pflicht nur 1:1 durchgereicht“; löst E-012 für diese Analyse ab) |
 | freiwillig | weder Ob noch Umfang vorgeschrieben |
 | Zuschussbedarf | negatives Ergebnis nach ILV (Zeile 25), wie im Atlas |
 | Hebel realistisch / Best Case | Wirkung in Mio. EUR je Jahr ab Startjahr; realistisch = ohne Rechtsänderung und ohne Leistungsabbau bei echten Pflichten; Best Case = alle gestaltbaren Spielräume genutzt |
 | Befund / Fragen / Chancen | Was ist (Fakt + Bewertung) / was die Verwaltung beantworten muss / was im besten Fall erreichbar ist und wie wir uns einbringen |
+| ◇ | Aussage beruht nur auf Suchauszug, Volltext nicht gelesen (wird bei Vertiefung entfernt). Ohne Zeichen = am Original geprüft |
 | Ampel | grün = kein Handlungsbedarf · gelb = prüfen/nachsteuern · rot = deutlicher Handlungsbedarf |
 
 ## 4 Prüfliste T20.Q (je Lieferung)

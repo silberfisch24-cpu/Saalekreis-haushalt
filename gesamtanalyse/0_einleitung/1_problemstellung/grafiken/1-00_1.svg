@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt</title>
+<desc id="d">Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), korrigiert nach Ist-Trend, Orientierungspfad bis 2032; Nulllinie = Überschuldung.</desc>
+<rect width="760" height="400" fill="#ffffff"/>
+<line x1="70.0" y1="320.0" x2="640.0" y2="320.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="324.0" font-size="11" fill="#5b6b67" text-anchor="end">−400</text>
+<line x1="70.0" y1="285.0" x2="640.0" y2="285.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="289.0" font-size="11" fill="#5b6b67" text-anchor="end">−320</text>
+<line x1="70.0" y1="250.0" x2="640.0" y2="250.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="254.0" font-size="11" fill="#5b6b67" text-anchor="end">−240</text>
+<line x1="70.0" y1="215.0" x2="640.0" y2="215.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="219.0" font-size="11" fill="#5b6b67" text-anchor="end">−160</text>
+<line x1="70.0" y1="180.0" x2="640.0" y2="180.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="184.0" font-size="11" fill="#5b6b67" text-anchor="end">−80</text>
+<line x1="70.0" y1="145.0" x2="640.0" y2="145.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="62.0" y="149.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="70.0" y1="110.0" x2="640.0" y2="110.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="114.0" font-size="11" fill="#5b6b67" text-anchor="end">80</text>
+<line x1="70.0" y1="75.0" x2="640.0" y2="75.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="79.0" font-size="11" fill="#5b6b67" text-anchor="end">160</text>
+<line x1="70.0" y1="40.0" x2="640.0" y2="40.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="44.0" font-size="11" fill="#5b6b67" text-anchor="end">240</text>
+<text x="62.0" y="28.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
+<text x="70.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<text x="151.4" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<text x="232.9" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<text x="314.3" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
+<text x="395.7" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2029</text>
+<text x="477.1" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
+<text x="558.6" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2031</text>
+<text x="640.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2032</text>
+<polyline points="70.0,73.8 151.4,90.4 232.9,105.8 314.3,118.0 395.7,127.2 477.1,133.3 558.6,136.4 640.0,136.4" fill="none" stroke="#0072b2" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="70.0" cy="73.8" r="3" fill="#0072b2"/>
+<circle cx="151.4" cy="90.4" r="3" fill="#0072b2"/>
+<circle cx="232.9" cy="105.8" r="3" fill="#0072b2"/>
+<circle cx="314.3" cy="118.0" r="3" fill="#0072b2"/>
+<circle cx="395.7" cy="127.2" r="3" fill="#0072b2"/>
+<circle cx="477.1" cy="133.3" r="3" fill="#0072b2"/>
+<circle cx="558.6" cy="136.4" r="3" fill="#0072b2"/>
+<circle cx="640.0" cy="136.4" r="3" fill="#0072b2"/>
+<text x="648.0" y="140.4" font-size="11.5" fill="#0072b2" text-anchor="start" font-weight="600">Orientierungspfad 19,7</text>
+<polyline points="70.0,73.8 151.4,90.4 232.9,105.8 314.3,123.5 395.7,143.0 477.1,164.0 558.6,186.4 640.0,210.3" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="70.0" cy="73.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="151.4" cy="90.4" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="232.9" cy="105.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="314.3" cy="123.5" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="395.7" cy="143.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="477.1" cy="164.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="558.6" cy="186.4" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="640.0" cy="210.3" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<text x="648.0" y="214.3" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">Plan −149,3</text>
+<polyline points="70.0,73.8 151.4,90.4 232.9,105.8 314.3,133.1 395.7,166.8 477.1,203.9 558.6,248.0 640.0,299.6" fill="none" stroke="#c84f00" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="70.0" cy="73.8" r="3" fill="#c84f00"/>
+<circle cx="151.4" cy="90.4" r="3" fill="#c84f00"/>
+<circle cx="232.9" cy="105.8" r="3" fill="#c84f00"/>
+<circle cx="314.3" cy="133.1" r="3" fill="#c84f00"/>
+<circle cx="395.7" cy="166.8" r="3" fill="#c84f00"/>
+<circle cx="477.1" cy="203.9" r="3" fill="#c84f00"/>
+<circle cx="558.6" cy="248.0" r="3" fill="#c84f00"/>
+<circle cx="640.0" cy="299.6" r="3" fill="#c84f00"/>
+<text x="648.0" y="303.6" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">korrigiert −353,5</text>
+<line x1="70.0" y1="145.0" x2="640.0" y2="145.0" stroke="#17211f" stroke-width="1.5"/>
+<text x="76.0" y="160.0" font-size="11" fill="#17211f" text-anchor="start">Überschuldung unter 0</text>
+<text x="70.0" y="63.8" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">162,8</text>
+<line x1="70.0" y1="348.0" x2="92.0" y2="348.0" stroke="#0072b2" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="98.0" y="352.0" font-size="11.5" fill="#17211f" text-anchor="start">Orientierungspfad (Fehlbetrag bis 2032 auf 0)</text>
+<line x1="397.5" y1="348.0" x2="419.5" y2="348.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="425.5" y="352.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027</text>
+<line x1="517.1" y1="348.0" x2="539.1" y2="348.0" stroke="#c84f00" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="545.1" y="352.0" font-size="11.5" fill="#17211f" text-anchor="start">korrigiert (Kosten wie 2020–2025)</text>
+<text x="20.0" y="373.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120,</text>
+<text x="20.0" y="388.0" font-size="11" fill="#5b6b67" text-anchor="start">ab 2031 und korrigiert Modell T19 [M].</text>
+</svg>

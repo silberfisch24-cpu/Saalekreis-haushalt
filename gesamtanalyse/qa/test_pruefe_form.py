@@ -107,6 +107,24 @@ with tempfile.TemporaryDirectory() as tmp4:
     b4 = pf.pruefe_datei(w / "C_x/00_kapitelanfang.md", w, [], set(), {})
     erwarte(not any(nr == 4 for nr, _ in b4.fehler), f"korrektes SVG beanstandet: {b4.fehler}")
 
+# Einleitungsteil 1–6 (#292): Ablage 0_einleitung/<n>_…/, id <n>-<nr>, Kapitelanfang <n>-00
+with tempfile.TemporaryDirectory() as tmp5:
+    w = Path(tmp5)
+    d3 = w / "0_einleitung/3_leitlinien"
+    d3.mkdir(parents=True)
+    E = "---\nid: {i}\nteil: 3\ntitel: {t}\nstatus: Entwurf\n---\n\n## Kernaussage\n\nEin Satz.\n"
+    (d3 / "00_kapitelanfang.md").write_text(E.format(i="3-00", t="Teil 3 – Leitlinien"), encoding="utf-8")
+    (d3 / "3-01_ehrlich.md").write_text(E.format(i="3-01", t="Ehrlich planen"), encoding="utf-8")
+    for f in ("00_kapitelanfang.md", "3-01_ehrlich.md"):
+        b5 = pf.pruefe_datei(d3 / f, w, [], set(), {})
+        erwarte(not b5.fehler, f"Einleitung {f} beanstandet: {b5.fehler}")
+    falsch = w / "0_einleitung/3-02_lose.md"
+    falsch.write_text(E.format(i="3-2", t="Lose"), encoding="utf-8")
+    t5 = " | ".join(t for _, t in pf.pruefe_datei(falsch, w, [], set(), {}).fehler)
+    erwarte("0_einleitung/3_<name>/" in t5 and "erwartet 3-<nr>" in t5, f"Einleitung Ablage/id nicht erkannt: {t5}")
+    (d3 / "README.md").write_text("# Platzhalter\n", encoding="utf-8")
+    erwarte(all(p.name != "README.md" for p in pf.inhaltsdateien(w)), "Platzhalter-README als Inhalt geprüft")
+
 # Regel 11: öffentliches Repo
 import tempfile  # noqa: E402
 with tempfile.TemporaryDirectory() as tmp:

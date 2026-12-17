@@ -36,6 +36,7 @@
 | P-33 | HH 2027 Teil I S. 279 (Befund T5) | Musikschulen: Übernahme von Honorarkräften (15,5 Stellen) vorbehaltlich Kreistagsbeschluss; Mehrkosten nicht gesondert beziffert. | Beschlusslage und Kosten erfragen |
 | P-34 | HH 2027 Teil I S. 765 (Befund T3 Nr. 8) | Kreisumlage Ergebnis 2025 177.070,3 TEUR bei Schlüsselzuweisungen 0 EUR (Leuna-Sondereffekt, T7). | Zeitreihen ab 2025 nur mit diesem Hinweis bilden |
 | P-35 | HH 2027 Teil I S. 112, Anl. 3 Tiefbau (Befund T2) | Rekapitulation: FAG-Zeile 2028 = 2.421,1 + 2.754,1 TEUR (= Zeile „Stadt und Land“); „Zuschuss Tiefbau gesamt“ stimmt nur ohne gesonderten Abzug dieser Zeile. | Abgrenzung klären |
+| P-36 | DB HH 2025/2026, `anlage_zeile` Anl. 2 (Befund P zu #252, 17.12.2026) | Bei zweizeiligen Objektköpfen steht der Objektname in `bezeichnung`, `kontext` bleibt auf der Gattung (z. B. „Gemeinschaftsschule“ statt „Bertolt Brecht Zöschen“; „VG Kloster 4“ unter „VG Oberaltenburg“). Nur die erste Zeile je Objekt hat eine Ortszuordnung (2025: 136, 2026: 128 Zeilen mit Kopftext). Beträge korrekt. | T2 bis 31.12.2026; Gemeindeverteilung prüfen, soweit sie über `kontext`/Ort zuordnet |
 
 ## Geklärt
 | Nr | Bezug | Klärung |

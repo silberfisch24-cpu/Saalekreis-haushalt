@@ -259,6 +259,7 @@ Regel: Ein Jahr weicht um mehr als 50 % und mehr als 100 TEUR vom Median der Rei
 | Einzelposten | Merseburg | mischnutzung | 42411 Merseburger Rischmühlen-Halle | 2025 | Ergebnis | 648.545 | 383.500 | 69 % |
 | Einzelposten | Landsberg | mischnutzung | 42415 Sporthalle Landsberg | 2026 | Ansatz | 535.300 | 297.700 | 80 % |
 | Einzelposten | nicht aufgeteilt | lfd_zuweisung | 54711 531207 ÖPNV: Zuweisungen für laufende Zwecke an Gemeinden und Ge | 2024 | Ergebnis | 544.313 | 309.000 | 76 % |
+| Einzelposten | kreisweit | freiwillig_kreisweit | 53611 Breitband | 2024 | Ergebnis | 164.585 | 370.600 | -56 % |
 | Einzelposten | Landsberg | mischnutzung | 42415 Sporthalle Landsberg | 2028 | Finanzplanung | 452.200 | 297.700 | 52 % |
 | Einzelposten | nicht aufgeteilt | erstattung_von_gemeinde | 36111 448203 Förderung von Kindern in Tageseinrichtungen/Tagespflege § | 2025 | Ergebnis | 36.085 | 150.000 | -76 % |
 | Einzelposten | Merseburg | mischnutzung | 42413 Turnhalle Dürerstraße Merseburg | 2026 | Ansatz | 267.600 | 159.800 | 67 % |

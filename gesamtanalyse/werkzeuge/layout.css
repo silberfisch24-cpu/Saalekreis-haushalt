@@ -1,0 +1,64 @@
+/* Look and Feel Gesamtanalyse (DOKUPRAXIS §2) – Farben und Schriften wie im Atlas (dashboard/index.html) */
+:root{--bg:#f5f7f6;--surface:#fff;--sunken:#eaefed;--line:#d5dedb;--fg:#17211f;--muted:#5b6b67;
+  --accent:#0c6466;--gut:#0072b2;--schlecht:#c84f00;
+  --f-head:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;--f-body:"IBM Plex Sans",Arial,sans-serif;
+  --f-num:"IBM Plex Mono",monospace}
+@page{size:A4 portrait;margin:14mm 15mm 16mm 15mm;
+  @bottom-left{content:"Gesamtanalyse Haushaltskonsolidierung Saalekreis · Entwurf";font:8pt var(--f-body);color:#5b6b67}
+  @bottom-right{content:"Seite " counter(page);font:8pt var(--f-body);color:#5b6b67}}
+*{box-sizing:border-box}
+html{font:9.6pt/1.42 var(--f-body);color:var(--fg);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0}
+.seite{break-after:page;display:flex;flex-direction:column;min-height:262mm}
+.seite:last-child{break-after:auto}
+h1,h2,h3{font-family:var(--f-head);font-weight:600;margin:0}
+h1{font-size:20pt;line-height:1.15;margin:2mm 0 4mm}
+h1.gross{font-size:28pt;margin:6mm 0 2mm}
+h2{font-size:11.5pt;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:5mm 0 1.5mm}
+h3{font-size:9.5pt;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 1.5mm;
+  padding-bottom:1mm;border-bottom:1.5px solid var(--line)}
+p{margin:0 0 2mm}
+ul,ol{margin:0;padding-left:4.5mm}
+li{margin:0 0 1.6mm}
+code{font-family:var(--f-body);font-size:inherit;color:var(--muted)}
+.kz{font-size:.85em;color:var(--muted);white-space:nowrap}
+.eyebrow{font-size:8pt;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.zahl{font-variant-numeric:tabular-nums;font-weight:600}
+table{border-collapse:collapse;width:100%;margin:1mm 0 3mm;font-size:9pt}
+th,td{padding:1.2mm 2mm;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+figure{margin:2mm 0 0}
+figcaption{font-family:var(--f-head);font-weight:600;font-size:11pt;margin-bottom:1mm}
+figure svg{display:block;width:100%;height:auto}
+.quelle{font-size:7.5pt;color:var(--muted);margin:1mm 0 3mm}
+/* Kopfleiste: Kennfarbe = Rechtsbindung */
+.kopf{border-left:3mm solid var(--rb);background:var(--sunken);padding:2.5mm 4mm 2.5mm 4mm;margin-bottom:3mm}
+.kopf1{display:flex;justify-content:space-between;align-items:baseline}
+.titel{font-family:var(--f-head);font-weight:600;font-size:17pt;line-height:1.2;margin:.5mm 0 1.5mm}
+.kopf2{display:flex;flex-wrap:wrap;gap:1mm 6mm;font-size:8.8pt;color:var(--muted)}
+.kopf2 b{color:var(--fg)}
+.rb{background:var(--rb);color:#fff;font-weight:600;padding:.3mm 2.5mm;border-radius:1mm}
+.ampel{font-weight:600;color:var(--a);font-size:10pt;text-transform:uppercase;letter-spacing:.04em}
+.kern p{font-size:10.5pt;line-height:1.45}
+.kern strong{font-weight:600}
+.bfc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm;margin-top:2mm}
+.bfc .spalte{font-size:9pt}
+.fuss{margin-top:auto;padding-top:2mm;border-top:1px solid var(--line);font-size:7.2pt;color:var(--muted);line-height:1.4}
+.fuss b{color:var(--fg);font-weight:600}
+/* Kurzsteckbrief: halbe Seite */
+.kurzseite{gap:6mm}
+.kurz{flex:1;display:flex;flex-direction:column;border-bottom:1px dashed var(--line);padding-bottom:3mm}
+.kurz:last-child{border-bottom:0}
+.kurz .titel{font-size:14pt}
+/* Kapitelanfang */
+.kapitel{min-height:auto}
+.kapitelband{background:var(--accent);color:#fff;font-family:var(--f-head);font-weight:600;font-size:9pt;
+  text-transform:uppercase;letter-spacing:.08em;padding:1.5mm 4mm;margin-bottom:3mm}
+.kapitel .kern,.kapitel p{max-width:170mm}
+/* Titelseite */
+.untertitel{font-size:11pt;color:var(--muted);margin-bottom:6mm}
+.platz{border:1.5px dashed #9aa8a4;border-radius:2mm;padding:4mm;color:var(--muted);font-style:italic;min-height:12mm}
+.titelseite h2+.platz{margin-bottom:2mm}
+.befunde li{margin-bottom:2mm}
+.muster-hinweis{margin-top:auto;font-size:8pt;color:var(--schlecht);text-transform:uppercase;letter-spacing:.08em}
+.fehlt{border:1px solid var(--schlecht);padding:3mm;color:var(--schlecht)}

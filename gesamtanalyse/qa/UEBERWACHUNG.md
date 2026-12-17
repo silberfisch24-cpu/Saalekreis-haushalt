@@ -15,11 +15,12 @@
 | T20.I Punkteliste | #264 | grün | gemergt |
 | T20.Q Qualität | #263 | grün | Prüfskript inkl. Regel 11, Protokolle, Überwachung |
 | T20.AB Teile A und B | #266 | grün | bestanden (837d592), bei P |
-| T20.D05 Pilot Kultur | #268 | grün | bestanden nach Nachbesserung (ab26894); vor Merge main + register.py |
+| T20.D05 Pilot Kultur | #268 | grün | gemergt |
 | T20 Dokupraxis §6 | #269 | grün | geprüft, Prüfskript angepasst |
 | T20.C Teil C | #272 | grün | gemergt |
 | T20.V Register Kapitelanfänge + Grafikmodul | #279 | grün | gemergt |
 | T2 Gesamtanalyse im Prüf-Gate | #282 | grün | bestanden, bei P |
+| T20.0 Maßstab Vertiefung + Gruppe S | #285 | grün | bestanden, Hinweis B-04 an T20.AB |
 | T20.AB Kapitelanfänge A/B | #275 | grün | gemergt |
 | T20.V Register §6 | #273 | grün | gemergt |
 | T20.Q Prüfskript §6 | #276 | grün | Kapitelanfänge aller Teile, lose Dateien |

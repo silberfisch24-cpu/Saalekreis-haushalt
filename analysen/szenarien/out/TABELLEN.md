@@ -96,7 +96,7 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 | H1 freiwillige Leistungen −25 % | 2,2 | 2,2 | 2,2 | 2,2 | 2,2 | Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: 9,0, davon ohne Personal 2,3 (T5) |
 | H1 freiwillige Leistungen −50 % | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 |  |
 | H1 freiwillige Leistungen −100 % | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 |  |
-| H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %) | 0,4 | 0,7 | 1,1 | 1,4 | 1,6 | Lücke bis Zieldeckung 1,61 (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen (8,2) konstant; eigene Amtsgebühren Merkposten 0 |
+| H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %) | 0,4 | 0,7 | 1,1 | 1,4 | 1,6 | Lücke bis Zieldeckung 1,61 (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen (8,2) konstant; eigene Amtsgebühren konstant (Christian 13:21) |
 | H3 Kreisumlage +1 Punkte | 2,6 | 2,7 | 3,0 | 3,1 | 3,3 | 1 Punkt auf alle Hebesätze = 1 % von 287,3 Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = 2,87, wächst mit der Kreisumlage |
 | H3 Kreisumlage +3 Punkte | 7,7 | 8,0 | 9,1 | 9,4 | 9,8 |  |
 | H3 Kreisumlage +5 Punkte | 12,8 | 13,3 | 15,1 | 15,7 | 16,3 |  |

@@ -32,6 +32,6 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
 - Neue Kennung T19 und Pfad `analysen/szenarien/` bitte im Thread-Protokoll ergänzen (Koordinator).
 - Einstufung „echte Pflicht“ (S12) ist T19-Einstufung nach Christians Definition – von Christian zu bestätigen.
 - Annahmen zur Prüfung: Fluktuation 4 %, Leuna ab 2030 Mittel 2019–2027 ohne 2025 (23,3), Kassenkreditzins 3 %, FAG-Ausgleich 60–80 %.
-- Burg Querfurt mit Museumsziel 15 % gerechnet – von Christian zu bestätigen. Individuelle Ziele für eigene Amtsgebühren offen (Christian Punkt 7).
+- Christian 13:21: Burg Querfurt 15 % bestätigt; eigene Amtsgebühren im Modell konstant.
 - Frage an Kämmerei: Tarifstellen und Ertrag der Verwaltungskostensatzung / Gebührenordnung des Landkreises; Ausschöpfung von Rahmengebühren.
 - Kein Atlas-Einbau (Bauen erst nach Christians Freigabe).

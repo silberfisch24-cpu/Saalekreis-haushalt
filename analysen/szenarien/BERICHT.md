@@ -89,7 +89,7 @@ dass die Sperre zeigt, wo Mittel tatsächlich verzichtbar sind. Das ist eine Vor
 | Hebel | Stellschraube | Wirkung 2028 / 2032 | Einordnung |
 |---|---|---:|---|
 | H1 freiwillige Leistungen | 25 / 50 / 100 % weniger | 2,2 / 4,5 / 9,0 (je Jahr gleich) | 15 Produkte (T5), vor allem Kultur, Musikschulen, Museen; mit Personal, ohne Abschreibungen |
-| H2 Gebühren, Entgelte | Zieldeckung: KVHS/Musikschulen 50 %, Museen und Burg 15 % (Christian 13:06); Musikschulen in fünf Stufen bis 2032 (13:19), übrige in drei Stufen bis 2030 | 0,4 / 1,6 | Gebühren mit Bundes-/Landessätzen (8,0 Mio. EUR) konstant; eigene Amtsgebühren Merkposten bis zur Zielvereinbarung; Abfall außen vor |
+| H2 Gebühren, Entgelte | Zieldeckung: KVHS/Musikschulen 50 %, Museen und Burg 15 % (Christian 13:06); Musikschulen in fünf Stufen bis 2032 (13:19), übrige in drei Stufen bis 2030 | 0,4 / 1,6 | Gebühren mit Bundes-/Landessätzen (8,0 Mio. EUR) konstant; eigene Amtsgebühren ebenfalls konstant (13:21); Abfall außen vor |
 | H3 Kreisumlage | +1 Hebesatzpunkt auf alle Sätze | 2,6 / 3,3 je Punkt | wirkt voll, weil der Satz die Schlüsselzuweisung nicht ändert; Belastung je Gemeinde S11 |
 | H4 Regenschirm | 5 / 10 / 15 / 20 % weniger | 10 %: 13,5 / 18,0 | Basis 125,5 Mio. EUR: alles außer „echter Pflicht“ (S12), ohne Personal und Abschreibungen |
 | H5 Zuschussbedarf der Teilhaushalte deckeln | höchstens +0 / +2 / +3 % im Jahr | 2 %: 11,8 / 69,7 | Gesamtdeckel für TH 01–09 inkl. Personal; Aufteilung nach Anteil S8 (Jugend 31 %, Soziales 20 %, Schulen 20 %) |
@@ -183,4 +183,4 @@ Freiwillige Leistungen −25 % bringen rund 2,3 Mio. EUR im Jahr.
 - Belastung je Gemeinde je Hebesatzpunkt ist eine Näherung über den Anteil an der Kreisumlage 2027.
 - Wer Gebührensätze festlegt, ist aus den Produktseiten (Auftragsgrundlage, Rechtsbindungsgrad) und dem Bundesrecht abgeleitet. Die Volltexte des
   Landesrechts (AllGO LSA, Baugebührenverordnung) waren aus der Cloud nicht abrufbar. Die Verwaltungskostensatzung des Kreises ist im Haushalt genannt,
-  aber nicht veröffentlicht gefunden. Die Burg Querfurt ist mit dem Museumsziel 15 % gerechnet [A].
+  aber nicht veröffentlicht gefunden. Die Burg Querfurt ist mit 15 % gerechnet (Christian 13:21); eigene Amtsgebühren bleiben im Modell konstant (13:21).

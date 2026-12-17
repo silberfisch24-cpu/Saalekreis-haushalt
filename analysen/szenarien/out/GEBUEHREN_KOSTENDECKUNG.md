@@ -22,8 +22,8 @@ Es bleiben keine Kosten übrig. Das Produkt 53710 schließt 2027 mit einem Ergeb
 | 25212 Burg Querfurt | F Zieldeckung | 2,32 | 0,60 | 0,20 | 8,8 % | 15,0 % | 0,14 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 504 |
 | 25211 Kulturhistorisches Museum Schloss Mers | F Zieldeckung | 1,09 | 0,05 | 0,07 | 6,6 % | 15,0 % | 0,09 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 500 |
 | 25213 Kreisbauernmuseum | F Zieldeckung | 0,44 | 0,02 | 0,03 | 7,6 % | 15,0 % | 0,03 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 508 |
-| 12232 Schlachttier- und Fleischuntersuchung | K Ziel vereinbaren (Merkposten) | 0,12 | 0,00 | 0,11 | 90,6 % | offen | – | Kreis: eigene „Gebührenfestsetzung“ Schlachttier-/Fleischuntersuchung (seit 1.7.2019), Rahmen EU 2017/625 | übertragener Wirkungskreis 100 %, Gebührenfestsetzung des Landkreises genannt | HH2027_T1 S. 685 |
-| 55411 Naturschutz und Landschaftspflege | K Ziel vereinbaren (Merkposten) | 1,15 | 0,01 | 0,07 | 6,1 % | offen | – | Kreis: „Gebührenordnung des Landkreises“ neben AllGO LSA | übertragener Wirkungskreis 95 %, Gebührenordnung des Landkreises genannt | HH2027_T1 S. 750 |
+| 12232 Schlachttier- und Fleischuntersuchung | K konstant (Ziel außerhalb des Modells) | 0,12 | 0,00 | 0,11 | 90,6 % | offen | – | Kreis: eigene „Gebührenfestsetzung“ Schlachttier-/Fleischuntersuchung (seit 1.7.2019), Rahmen EU 2017/625 | übertragener Wirkungskreis 100 %, Gebührenfestsetzung des Landkreises genannt | HH2027_T1 S. 685 |
+| 55411 Naturschutz und Landschaftspflege | K konstant (Ziel außerhalb des Modells) | 1,15 | 0,01 | 0,07 | 6,1 % | offen | – | Kreis: „Gebührenordnung des Landkreises“ neben AllGO LSA | übertragener Wirkungskreis 95 %, Gebührenordnung des Landkreises genannt | HH2027_T1 S. 750 |
 | 52111 Aufgaben der Bauordnung und Bauaufsich | B konstant | 2,98 | 0,00 | 3,95 | 132,7 % | – | – | Land: Baugebührenverordnung LSA [E, im HH-Text nicht genannt] | übertragener Wirkungskreis 100 % | HH2027_T1 S. 729 |
 | 12261 Fahrerlaubnisse, Kfz-Angelegenheiten | B konstant | 2,99 | 0,05 | 2,40 | 80,3 % | – | – | Bund: GebOSt | übertragener Wirkungskreis 100 % | HH2027_T1 S. 357 |
 | 55211 Öffentliche Gewässer / Wasserbauliche  | B konstant | 1,53 | 0,06 | 0,31 | 20,2 % | – | – | Land: AllGO LSA [E] | übertragener Wirkungskreis 100 % | HH2027_T1 S. 747 |
@@ -47,8 +47,9 @@ Klassen: A Abfall (außen vor), F freiwillig (Zieldeckung, Christian 13:06 Punkt
 
 - Klasse F: Entgelte steigen bis zur Zieldeckung, Musikschulen in fünf gleichen Stufen 2028–2032 (Christian 13:19), KVHS, Museen und Burg in drei Stufen 2028–2030 [A], Preise 2027, ohne Nachfragerückgang. Die erste Stufe kann ab 1.12.2027 wirken (Sofortmaßnahme, 0,03). Voll wirksam: 1,61, davon Musikschulen 1,26, KVHS 0,09, Museen und Burg 0,27.
 - Klasse B: konstant. Kein Mehrertrag im Modell.
-- Klasse K: Merkposten, bis Ziele vereinbart sind. Schlachttier- und Fleischuntersuchung deckt schon 90,6 %; beim Naturschutz würde 50 % rund 0,50 bringen (nur zur Größenordnung, nicht eingerechnet).
-- Die Burg Querfurt ist als Museum (15 %) behandelt; sie ist auch Veranstaltungsort. Das ist eine Annahme und von Christian zu bestätigen.
+- Klasse K: im Modell ebenfalls konstant (Christian 17.12.2026 13:21); individuelle Ziele bleiben eine Aufgabe außerhalb des Modells.
+- Klasse K, zur Größenordnung: Schlachttier- und Fleischuntersuchung deckt schon 90,6 %; beim Naturschutz würde 50 % rund 0,50 bringen (nur zur Größenordnung, nicht eingerechnet).
+- Burg Querfurt: Ziel 15 %, bestätigt von Christian (17.12.2026 13:21).
 
 ## 4 Grenzen und offene Fragen
 

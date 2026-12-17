@@ -327,14 +327,14 @@ basis_geb = sum(p_wert(p, 4) for p in geb)
 
 # Gebührenregel (Christian 17.12.2026 13:06): Abfall außen vor; Gebühren ohne Einfluss des Kreises nur konstant;
 # freiwillige Leistungen mit Zielkostendeckung (KVHS, Musikschulen 50 %, Museen 15 %); eigene Amtsgebühren: Ziele erst
-# zu vereinbaren -> im Modell 0 (Merkposten).
+# zu vereinbaren -> im Modell konstant (Christian 13:21).
 KOSTEN27 = {}   # Aufwand inkl. Abschreibungen (Zeile 17) + Aufwand aus internen Leistungen (Zeile 24)
 for p, v in c27.execute("select produkt_nr,sum(betrag_eur) from wert where planjahr=2027 and jahr=2027 and ebene='produkt' "
                         "and plan='Ergebnisplan' and zeile_nr in (17,24) group by produkt_nr"):
     KOSTEN27[p] = mio(v)
 NICHT_GEBUEHR = {'35172'}   # Zeile 5 ist dort Kostenerstattung des Landes (Konto 448106, S. 615), kein Entgelt
 ZIEL_DECKUNG = {'27111': 0.50, '26311': 0.50, '26312': 0.50, '26313': 0.50,     # KVHS, Musikschulen
-                '25211': 0.15, '25213': 0.15, '25212': 0.15}                    # Museen; Burg Querfurt als Museum [A]
+                '25211': 0.15, '25213': 0.15, '25212': 0.15}                    # Museen; Burg Querfurt 15 % (Christian 13:21)
 GEB_STUFEN = 3   # Ziel in drei gleichen Schritten 2028–2030 erreicht [A]
 MUSIKSCHULEN = ('26311', '26312', '26313')
 STUFEN_JE_PRODUKT = {p: 5 for p in MUSIKSCHULEN}   # Christian 13:19: Musikschulen Stufenprogramm über 5 Jahre, 50 % Ende 2032
@@ -641,7 +641,7 @@ w('| Hebel | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Basis |')
 w('|---|' + '---:|' * len(jahre_ab()) + '---|')
 basis_txt = {
     'H1': f'Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: {f(basis_h1_voll)}, davon ohne Personal {f(basis_h1)} (T5)',
-    'H2': f'Lücke bis Zieldeckung {f(sum(ZIEL_LUECKE.values()),2)} (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen ({f(basis_geb)}) konstant; eigene Amtsgebühren Merkposten 0',
+    'H2': f'Lücke bis Zieldeckung {f(sum(ZIEL_LUECKE.values()),2)} (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen ({f(basis_geb)}) konstant; eigene Amtsgebühren konstant (Christian 13:21)',
     'H3': f'1 Punkt auf alle Hebesätze = 1 % von {f(UMLAGEGRUNDLAGEN_2027)} Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = {f(UMLAGEGRUNDLAGEN_2027/100,2)}, wächst mit der Kreisumlage',
     'H4': f'Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: {f(basis_h4)} (2027), wächst wie B1',
     'H5': f'Zuschussbedarf TH 01–09 inkl. Personal 2027: {f(Z27)}',
@@ -865,7 +865,7 @@ with open(os.path.join(OUT, f't19_hebel_{ZIEL}.svg'), 'w', encoding='utf-8') as 
 # 7 Gebühren und Entgelte: Kostendeckungsgrad und Gebührenregel (Christian 17.12.2026 12:56 und 13:06)
 # ---------------------------------------------------------------------------
 # Klasse: A = Abfall (außen vor), B = Sätze von Bund/Land festgelegt -> konstant, K = Kreis hat Einfluss -> individuelles Ziel
-# zu vereinbaren (Merkposten), F = freiwillig -> Zieldeckung. Grundlage: Auftragsgrundlage/Rechtsbindungsgrad auf der Produktseite
+# zu vereinbaren (im Modell konstant), F = freiwillig -> Zieldeckung. Grundlage: Auftragsgrundlage/Rechtsbindungsgrad auf der Produktseite
 # (HH2027_T1) [F]; Zuordnung zum Gebührenrecht [E]; Volltexte des Landesrechts aus der Cloud nicht abrufbar (nicht geprüft).
 GEB_KLASSE = {
     '53710': ('A', 'Kreis: Abfallgebührensatzung (KAG LSA, kostendeckend)', 'Abfallgebührensatzung'),
@@ -897,7 +897,7 @@ for p in fach:
     kl = ('F', 'Kreis: Entgeltordnung/Satzung', 'freiwillige Aufgabe') if fr else GEB_KLASSE.get(p, ('?', 'offen', ''))
     GEB_ZEILEN.append((p, kl, KOSTEN27[p], p_wert(p, 16), e))
 GEB_ZEILEN.sort(key=lambda r: ('AFKB?'.index(r[1][0]), -r[4]))
-KL_TXT = {'A': 'außen vor (Gebührenhaushalt)', 'B': 'konstant', 'K': 'Ziel vereinbaren (Merkposten)', 'F': 'Zieldeckung', '?': 'offen'}
+KL_TXT = {'A': 'außen vor (Gebührenhaushalt)', 'B': 'konstant', 'K': 'konstant (Ziel außerhalb des Modells)', 'F': 'Zieldeckung', '?': 'offen'}
 
 G = []
 g = G.append
@@ -939,9 +939,10 @@ g(f'- Klasse F: Entgelte steigen bis zur Zieldeckung, Musikschulen in fünf glei
   f'{f(sum(ZIEL_LUECKE[p] for p in ("26311","26312","26313")),2)}, KVHS {f(ZIEL_LUECKE["27111"],2)}, Museen und Burg '
   f'{f(sum(ZIEL_LUECKE[p] for p in ("25211","25212","25213")),2)}.')
 g('- Klasse B: konstant. Kein Mehrertrag im Modell.')
-g(f'- Klasse K: Merkposten, bis Ziele vereinbart sind. Schlachttier- und Fleischuntersuchung deckt schon {pz(p_wert("12232",4)/KOSTEN27["12232"])}; beim Naturschutz würde 50 % rund '
+g('- Klasse K: im Modell ebenfalls konstant (Christian 17.12.2026 13:21); individuelle Ziele bleiben eine Aufgabe außerhalb des Modells.')
+g(f'- Klasse K, zur Größenordnung: Schlachttier- und Fleischuntersuchung deckt schon {pz(p_wert("12232",4)/KOSTEN27["12232"])}; beim Naturschutz würde 50 % rund '
   f'{f(max(0, 0.5*KOSTEN27["55411"]-p_wert("55411",4)),2)} bringen (nur zur Größenordnung, nicht eingerechnet).')
-g('- Die Burg Querfurt ist als Museum (15 %) behandelt; sie ist auch Veranstaltungsort. Das ist eine Annahme und von Christian zu bestätigen.\n')
+g('- Burg Querfurt: Ziel 15 %, bestätigt von Christian (17.12.2026 13:21).\n')
 g('## 4 Grenzen und offene Fragen\n')
 g('- Wer die Sätze festlegt, ergibt sich aus der Auftragsgrundlage der Produktseiten und dem Bundesrecht. Die Allgemeine Gebührenordnung LSA gilt nach '
   'ihrem § 1 für Amtshandlungen im übertragenen Wirkungskreis; der Volltext war aus der Cloud nicht abrufbar (landesrecht.sachsen-anhalt.de gesperrt) [E].')

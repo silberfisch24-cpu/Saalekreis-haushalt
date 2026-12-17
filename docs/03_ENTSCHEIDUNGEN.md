@@ -3,6 +3,15 @@
 > **Leitdokument.** Jede grundlegende Entscheidung mit Datum, Begründung und verworfenen Alternativen.
 > Neue Einträge oben. Entscheidungen werden nicht gelöscht, sondern ggf. durch neue Einträge abgelöst.
 
+## E-022 · 17.12.2026 · Gesamtanalyse Haushaltskonsolidierung (Christian, Threads T19/T20)
+- **Ziel:** belegte Gesprächsgrundlage zur Konsolidierung (HH 2028, Ziel 2028–2032); je Punkt Befund, Fragen, Chancen (Best Case). Kein Termin.
+- **Aufbau:** Teil 0 Maßstab (Konsolidierung, Good Governance) vorn, Teile A–E, Gesamtdokument + Kurzfassung, am Ende Bereich „Konsolidierung“ im Atlas.
+- **Rechtsbindung 3-stufig:** echte Pflicht (= E-010) / Pflicht mit Spielraum / freiwillig; Verständnis je Kapitelanfang.
+- **Auswahl:** ≥ 1 Mio. EUR Zuschussbedarf voller Steckbrief, 0,25–1 Mio. kurz, Rest Sammelzeile. Beteiligungen und Klinikum dabei; Abfall nur Vermerk.
+- **Dokupraxis und Look and Feel:** KISS, Kernaussage ≤ 3 Sätze, Grafik vor Tabelle, Steckbrief = 1 Druckseite, Zahlen einmal aus der DB erzeugt.
+- **Organisation:** eigenes Thread-System T20.x mit Ablage-Thread (T20.V) und dauerhafter QA (T20.Q); Merge weiter nur durch P.
+  Hauptordner `gesamtanalyse/`. Konzept: `gesamtanalyse/00_steuerung/KONZEPT.md`.
+
 ## E-021 · 16.12.2026 · Vorjahre 2019–2027: Jahresabschlüsse, Haushalte 2020–2023, Verwaltungstexte (Christian, Projektchat)
 > Nachgetragen durch Thread P (Auftrag Koordinator, Aufräumlauf A 17.12.); dokumentiert nur. Zeiten Ortszeit.
 - **Jahresabschlüsse (15:44):** Informationen der JA 2019–2024 nachziehen (umgesetzt PR #224).

@@ -12,6 +12,7 @@
 | T11 / T12 / T13 / T14 | Atlas-Struktur / Konnexität / Plananpassung / Musikschulen | `dashboard/`, `analysen/konnexitaet/` u. a. |
 | T15 / T16 / T17 | Langfristlinien / Konsolidierungs- / Jugendhilfe-Kostenkonzepte anderer Kommunen | `analysen/langfristlinien/`, `konsolidierung_vergleich/`, `jugendhilfe_konzepte/` |
 | T18 / T19 | Good Governance / Haushaltsszenarien 2027–2031 | `analysen/good_governance/`, `szenarien/` |
+| T20 / T20.x | Gesamtanalyse Konsolidierung: T20 Steuerung, T20.V Ablage, T20.Q Qualität, T20.0 Maßstab, T20.I Punkteliste, T20.AB/C/Dxx/E Teile | `gesamtanalyse/` (Unterordner je Kennung: `gesamtanalyse/00_steuerung/AUFTRAEGE.md`) |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |

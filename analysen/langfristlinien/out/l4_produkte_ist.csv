@@ -1,0 +1,570 @@
+produkt;bezeichnung;jahr;ist_zuschuss;dokument_id;seite
+11111;Verwaltungssteuerung, Kreistag;2018;-1.6121;HH2020_HP;255
+11111;Verwaltungssteuerung, Kreistag;2021;-1.4645;HH2023_HP;266
+11111;Verwaltungssteuerung, Kreistag;2023;-1.6498;HH2025_T1;288
+11111;Verwaltungssteuerung, Kreistag;2025;-1.9651;HH2027_T1;286
+11112;Beschäftigtenvertretung;2018;-0.2707;HH2020_HP;258
+11112;Beschäftigtenvertretung;2021;-0.2615;HH2023_HP;268
+11112;Beschäftigtenvertretung;2023;-0.3272;HH2025_T1;290
+11112;Beschäftigtenvertretung;2025;-0.3569;HH2027_T1;289
+11114;Demografiebeauftragter;2018;-0.1508;HH2020_HP;260
+11114;Demografiebeauftragter;2021;-0.0898;HH2023_HP;271
+11114;Demografiebeauftragter;2023;-0.1169;HH2025_T1;294
+11114;Demografiebeauftragter;2025;-0.1175;HH2027_T1;291
+11121;Finanzmanagement;2018;-1.5359;HH2020_HP;287
+11121;Finanzmanagement;2021;-1.786;HH2023_HP;288
+11121;Finanzmanagement;2023;-1.8832;HH2025_T1;314
+11121;Finanzmanagement;2025;-2.0342;HH2027_T1;310
+11122;Rechnungsprüfung;2018;-0.7268;HH2020_HP;265
+11122;Rechnungsprüfung;2021;-1.019;HH2023_HP;276
+11122;Rechnungsprüfung;2023;-0.9556;HH2025_T1;298
+11122;Rechnungsprüfung;2025;-1.134;HH2027_T1;295
+11131;Zentrale Dienste;2018;-1.0382;HH2020_HP;291
+11131;Zentrale Dienste;2021;-0.84;HH2023_HP;291
+11131;Zentrale Dienste;2023;-0.8843;HH2025_T1;721
+11131;Zentrale Dienste;2025;-1.0075;HH2027_T1;712
+11132;Vergabestelle;2018;-0.2008;HH2020_HP;267
+11132;Vergabestelle;2021;-0.1881;HH2023_HP;293
+11132;Vergabestelle;2023;-0.1583;HH2025_T1;316
+11132;Vergabestelle;2025;-0.2089;HH2027_T1;312
+11141;Personalmanagement;2018;-1.9441;HH2020_HP;294
+11141;Personalmanagement;2021;-2.227;HH2023_HP;297
+11141;Personalmanagement;2023;-2.5325;HH2025_T1;319
+11141;Personalmanagement;2025;-3.3318;HH2027_T1;316
+11142;Rechtsangelegenheiten;2018;-0.4396;HH2020_HP;297
+11142;Rechtsangelegenheiten;2021;-0.3923;HH2023_HP;300
+11142;Rechtsangelegenheiten;2023;-0.711;HH2025_T1;322
+11142;Rechtsangelegenheiten;2025;-0.5771;HH2027_T1;318
+11151;Kommunalaufsicht;2018;-0.4117;HH2020_HP;299
+11151;Kommunalaufsicht;2021;-0.606;HH2023_HP;302
+11151;Kommunalaufsicht;2023;-0.6334;HH2025_T1;324
+11151;Kommunalaufsicht;2025;-0.704;HH2027_T1;321
+11161;Informationsverarbeitung;2018;-2.7166;HH2020_HP;303
+11161;Informationsverarbeitung;2021;-3.7133;HH2023_HP;306
+11161;Informationsverarbeitung;2023;-4.4309;HH2025_T1;328
+11161;Informationsverarbeitung;2025;-4.8522;HH2027_T1;325
+11162;Stabsstelle Organisation;2018;-0.3453;HH2020_HP;305
+11162;Stabsstelle Organisation;2021;-0.5485;HH2023_HP;309
+11162;Stabsstelle Organisation;2023;-0.6806;HH2025_T1;330
+11162;Stabsstelle Organisation;2025;-0.7585;HH2027_T1;327
+11171;Immobilienmanagement;2018;-3.2252;HH2020_HP;648
+11171;Immobilienmanagement;2021;-3.5488;HH2023_HP;683
+11171;Immobilienmanagement;2023;-4.3843;HH2025_T1;724
+11171;Immobilienmanagement;2025;-5.4525;HH2027_T1;717
+11172;Hochbaumanagement;2018;-0.7961;HH2020_HP;651
+11172;Hochbaumanagement;2021;-0.9117;HH2023_HP;686
+11172;Hochbaumanagement;2023;-1.1033;HH2025_T1;727
+11172;Hochbaumanagement;2025;-1.3221;HH2027_T1;719
+11181;;2018;-0.085;HH2020_HP;269
+11182;Bürgerinformationsdienste;2018;-0.2474;HH2020_HP;308
+11182;Bürgerinformationsdienste;2021;-0.2587;HH2023_HP;311
+11182;Bürgerinformationsdienste;2023;-0.2932;HH2025_T1;730
+11182;Bürgerinformationsdienste;2025;-0.3794;HH2027_T1;721
+11183;Kommunikation/Öffentlichkeitsarbeit;2018;-0.2157;HH2020_HP;273
+11183;Kommunikation/Öffentlichkeitsarbeit;2021;-0.3439;HH2023_HP;279
+11183;Kommunikation/Öffentlichkeitsarbeit;2023;-0.362;HH2025_T1;305
+11183;Kommunikation/Öffentlichkeitsarbeit;2025;-0.3374;HH2027_T1;299
+12121;Wahlen;2018;-0.0282;HH2020_HP;311
+12121;Wahlen;2021;-0.0736;HH2023_HP;314
+12121;Wahlen;2023;-0.0935;HH2025_T1;333
+12121;Wahlen;2025;-0.0728;HH2027_T1;334
+12211;Öffentliche Ordnungsangelegenheiten und Gewerbewesen;2018;-0.5126;HH2020_HP;321
+12211;Öffentliche Ordnungsangelegenheiten und Gewerbewesen;2021;-0.6394;HH2023_HP;324
+12211;Öffentliche Ordnungsangelegenheiten und Gewerbewesen;2023;-0.6346;HH2025_T1;344
+12211;Öffentliche Ordnungsangelegenheiten und Gewerbewesen;2025;-0.7699;HH2027_T1;338
+12212;Jagd- und Fischereiwesen, Waffen;2018;-0.2268;HH2020_HP;324
+12212;Jagd- und Fischereiwesen, Waffen;2021;-0.2695;HH2023_HP;327
+12212;Jagd- und Fischereiwesen, Waffen;2023;-0.2216;HH2025_T1;347
+12212;Jagd- und Fischereiwesen, Waffen;2025;-0.2984;HH2027_T1;341
+12231;Lebensmittelüberwachung;2018;-0.939;HH2020_HP;622
+12231;Lebensmittelüberwachung;2021;-0.9766;HH2023_HP;650
+12231;Lebensmittelüberwachung;2023;-1.1671;HH2025_T1;692
+12231;Lebensmittelüberwachung;2025;-1.3039;HH2027_T1;682
+12232;Schlachttier- und Fleischuntersuchung;2018;-0.0315;HH2020_HP;625
+12232;Schlachttier- und Fleischuntersuchung;2021;0.0138;HH2023_HP;652
+12232;Schlachttier- und Fleischuntersuchung;2023;-0.0059;HH2025_T1;694
+12232;Schlachttier- und Fleischuntersuchung;2025;0.0176;HH2027_T1;685
+12241;Tierseuchenbekämpfung und Tierschutz;2018;-0.5988;HH2020_HP;629
+12241;Tierseuchenbekämpfung und Tierschutz;2021;-0.739;HH2023_HP;656
+12241;Tierseuchenbekämpfung und Tierschutz;2023;-0.9627;HH2025_T1;698
+12241;Tierseuchenbekämpfung und Tierschutz;2025;-1.3256;HH2027_T1;688
+12251;Angelegenheiten des Straßenverkehrs;2018;-0.3244;HH2020_HP;327
+12251;Angelegenheiten des Straßenverkehrs;2021;-0.4049;HH2023_HP;329
+12251;Angelegenheiten des Straßenverkehrs;2023;-0.4542;HH2025_T1;349
+12251;Angelegenheiten des Straßenverkehrs;2025;-0.513;HH2027_T1;354
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;2018;-0.3537;HH2020_HP;330
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;2021;-0.6543;HH2023_HP;333
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;2023;-0.7459;HH2025_T1;353
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;2025;-0.7992;HH2027_T1;357
+12271;Personenstand;2018;-0.1301;HH2020_HP;332
+12271;Personenstand;2021;-0.1535;HH2023_HP;335
+12271;Personenstand;2023;-0.1258;HH2025_T1;355
+12271;Personenstand;2025;-0.1259;HH2027_T1;343
+12272;Staatsangehörigkeitsangelegenheiten;2018;-0.0755;HH2020_HP;505
+12272;Staatsangehörigkeitsangelegenheiten;2021;-0.0853;HH2023_HP;521
+12272;Staatsangehörigkeitsangelegenheiten;2023;-0.0854;HH2025_T1;543
+12272;Staatsangehörigkeitsangelegenheiten;2025;-0.1242;HH2027_T1;539
+12281;Aufenthalt von Ausländern;2018;-1.1646;HH2020_HP;508
+12281;Aufenthalt von Ausländern;2021;-1.2605;HH2023_HP;525
+12281;Aufenthalt von Ausländern;2023;-1.451;HH2025_T1;547
+12281;Aufenthalt von Ausländern;2025;-1.7859;HH2027_T1;543
+12621;Brandschutz;2018;-2.334;HH2020_HP;336
+12621;Brandschutz;2021;-2.4235;HH2023_HP;339
+12621;Brandschutz;2023;-2.4977;HH2025_T1;359
+12621;Brandschutz;2025;-2.8748;HH2027_T1;360
+12711;Rettungsdienst;2018;0.083;HH2020_HP;339
+12711;Rettungsdienst;2021;0.0894;HH2023_HP;343
+12711;Rettungsdienst;2023;0.038;HH2025_T1;363
+12711;Rettungsdienst;2025;0.0988;HH2027_T1;363
+12811;Katastrophenschutz;2018;-0.2896;HH2020_HP;342
+12811;Katastrophenschutz;2021;-0.4563;HH2023_HP;346
+12811;Katastrophenschutz;2023;-0.4941;HH2025_T1;366
+12811;Katastrophenschutz;2025;-0.6133;HH2027_T1;366
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";2018;-0.4673;HH2020_HP;353
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";2021;-0.4729;HH2023_HP;355
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";2023;-0.445;HH2025_T1;375
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";2025;-0.6359;HH2027_T1;375
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";2018;-0.274;HH2020_HP;356
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";2021;-0.3794;HH2023_HP;358
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";2023;-0.4616;HH2025_T1;378
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";2025;-0.733;HH2027_T1;378
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";2018;-0.2059;HH2020_HP;359
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";2021;-0.213;HH2023_HP;361
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";2023;-0.2294;HH2025_T1;381
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";2025;-0.2634;HH2027_T1;381
+21614;;2018;-0.2574;HH2020_HP;362
+21615;"Sekundarschule ""August Bebel""";2018;-0.2261;HH2020_HP;366
+21615;"Sekundarschule ""August Bebel""";2021;-0.291;HH2023_HP;365
+21615;"Sekundarschule ""August Bebel""";2023;-0.3142;HH2025_T1;385
+21615;"Sekundarschule ""August Bebel""";2025;-0.3598;HH2027_T1;385
+21616;Sekundarschule Unteres Geiseltal;2018;-0.2545;HH2020_HP;369
+21616;Sekundarschule Unteres Geiseltal;2021;-0.3213;HH2023_HP;369
+21616;Sekundarschule Unteres Geiseltal;2023;-0.3224;HH2025_T1;389
+21616;Sekundarschule Unteres Geiseltal;2025;-0.6117;HH2027_T1;389
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";2018;-0.4289;HH2020_HP;372
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";2021;-0.5962;HH2023_HP;372
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";2023;-0.6578;HH2025_T1;392
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";2025;-1.2428;HH2027_T1;392
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";2018;-0.1784;HH2020_HP;375
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";2021;-0.1834;HH2023_HP;375
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";2023;-0.2906;HH2025_T1;395
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";2025;-0.3035;HH2027_T1;395
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";2018;-0.3179;HH2020_HP;378
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";2021;-0.3587;HH2023_HP;378
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";2023;-0.3313;HH2025_T1;398
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";2025;-0.443;HH2027_T1;398
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";2018;-0.42;HH2020_HP;381
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";2021;-0.4307;HH2023_HP;381
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";2023;-0.5538;HH2025_T1;401
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";2025;-0.5923;HH2027_T1;401
+21623;"Sekundarschule ""Würdetal"" Teutschenthal (ab 2024 im Produkt";2018;-0.2352;HH2020_HP;384
+21623;"Sekundarschule ""Würdetal"" Teutschenthal (ab 2024 im Produkt";2021;-0.1284;HH2023_HP;384
+21623;"Sekundarschule ""Würdetal"" Teutschenthal (ab 2024 im Produkt";2023;-0.3256;HH2025_T1;404
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";2018;-0.3509;HH2020_HP;387
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";2021;-0.3816;HH2023_HP;388
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";2023;-0.4981;HH2025_T1;408
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";2025;-0.488;HH2027_T1;405
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";2018;-0.3987;HH2020_HP;390
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";2021;-0.3764;HH2023_HP;391
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";2023;-0.4181;HH2025_T1;411
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";2025;-0.5055;HH2027_T1;408
+21711;"Gymnasium ""J. G. Herder""";2018;-1.1106;HH2020_HP;393
+21711;"Gymnasium ""J. G. Herder""";2021;-0.7264;HH2023_HP;394
+21711;"Gymnasium ""J. G. Herder""";2023;-0.8177;HH2025_T1;414
+21711;"Gymnasium ""J. G. Herder""";2025;-0.8617;HH2027_T1;411
+21712;Domgymnasium - offene Ganztagsschule;2018;-0.7868;HH2020_HP;396
+21712;Domgymnasium - offene Ganztagsschule;2021;-0.8334;HH2023_HP;397
+21712;Domgymnasium - offene Ganztagsschule;2023;-0.7649;HH2025_T1;417
+21712;Domgymnasium - offene Ganztagsschule;2025;-1.4745;HH2027_T1;414
+21713;Burgstadt Gymnasium Querfurt;2018;-0.4969;HH2020_HP;399
+21713;Burgstadt Gymnasium Querfurt;2021;-0.5494;HH2023_HP;400
+21713;Burgstadt Gymnasium Querfurt;2023;-0.5575;HH2025_T1;420
+21713;Burgstadt Gymnasium Querfurt;2025;-0.6524;HH2027_T1;417
+21714;Burg-Gymnasium Wettin;2018;-0.951;HH2020_HP;402
+21714;Burg-Gymnasium Wettin;2021;-0.7299;HH2023_HP;403
+21714;Burg-Gymnasium Wettin;2023;-0.8731;HH2025_T1;424
+21714;Burg-Gymnasium Wettin;2025;-2.2021;HH2027_T1;421
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;2018;-0.3796;HH2020_HP;405
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;2021;-0.6273;HH2023_HP;406
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;2023;-0.4053;HH2025_T1;427
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;2025;-1.1831;HH2027_T1;424
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;2018;-0.3411;HH2020_HP;408
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;2021;-0.3711;HH2023_HP;409
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;2023;-0.5028;HH2025_T1;430
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;2025;-0.583;HH2027_T1;427
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";2018;-0.4461;HH2020_HP;411
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";2021;-0.4213;HH2023_HP;412
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";2023;-0.4239;HH2025_T1;433
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";2025;-0.5506;HH2027_T1;430
+22111;Schule am Südpark Förderschule (L);2018;-0.3045;HH2020_HP;414
+22111;Schule am Südpark Förderschule (L);2021;-0.4703;HH2023_HP;419
+22111;Schule am Südpark Förderschule (L);2023;-0.5153;HH2025_T1;443
+22111;Schule am Südpark Förderschule (L);2025;-0.6208;HH2027_T1;439
+22114;;2018;-0.2485;HH2020_HP;417
+22114;;2021;-0.2141;HH2023_HP;422
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";2018;-0.7037;HH2020_HP;420
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";2021;-0.5927;HH2023_HP;425
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";2023;-0.3008;HH2025_T1;446
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";2025;-0.395;HH2027_T1;442
+22117;Regenbogenschule Landsberg;2018;-0.2583;HH2020_HP;424
+22117;Regenbogenschule Landsberg;2021;-0.3327;HH2023_HP;429
+22117;Regenbogenschule Landsberg;2023;-0.2569;HH2025_T1;450
+22117;Regenbogenschule Landsberg;2025;-0.8133;HH2027_T1;446
+23111;Berufsbildende Schulen des Landkreises Saalekreis;2018;-1.2116;HH2020_HP;427
+23111;Berufsbildende Schulen des Landkreises Saalekreis;2021;-1.3726;HH2023_HP;435
+23111;Berufsbildende Schulen des Landkreises Saalekreis;2023;-1.3628;HH2025_T1;456
+23111;Berufsbildende Schulen des Landkreises Saalekreis;2025;-2.0988;HH2027_T1;452
+24111;Schülerbeförderung;2018;-8.4145;HH2020_HP;429
+24111;Schülerbeförderung;2021;-9.4239;HH2023_HP;437
+24111;Schülerbeförderung;2023;-10.2037;HH2025_T1;458
+24111;Schülerbeförderung;2025;-10.6275;HH2027_T1;454
+24211;Ausbildungsförderung;2018;-0.1415;HH2020_HP;431
+24211;Ausbildungsförderung;2021;-0.1446;HH2023_HP;440
+24211;Ausbildungsförderung;2023;-0.1269;HH2025_T1;461
+24211;Ausbildungsförderung;2025;-0.134;HH2027_T1;457
+24321;Zentrale schulbezogene Leistungen;2018;-2.3438;HH2020_HP;435
+24321;Zentrale schulbezogene Leistungen;2021;-2.8866;HH2023_HP;444
+24321;Zentrale schulbezogene Leistungen;2023;-2.8963;HH2025_T1;465
+24321;Zentrale schulbezogene Leistungen;2025;-2.6939;HH2027_T1;460
+24322;Medienzentrum;2018;-0.0244;HH2020_HP;437
+24322;Medienzentrum;2021;-0.0482;HH2023_HP;447
+24322;Medienzentrum;2023;-1.041;HH2025_T1;468
+24322;Medienzentrum;2025;-1.854;HH2027_T1;463
+25211;Kulturhistorisches Museum Schloss Merseburg;2018;-0.6454;HH2020_HP;486
+25211;Kulturhistorisches Museum Schloss Merseburg;2021;-0.697;HH2023_HP;493
+25211;Kulturhistorisches Museum Schloss Merseburg;2023;-0.7255;HH2025_T1;515
+25211;Kulturhistorisches Museum Schloss Merseburg;2025;-0.9082;HH2027_T1;500
+25212;Burg Querfurt;2018;-0.9123;HH2020_HP;490
+25212;Burg Querfurt;2021;-1.2613;HH2023_HP;497
+25212;Burg Querfurt;2023;-1.2506;HH2025_T1;519
+25212;Burg Querfurt;2025;-1.6109;HH2027_T1;504
+25213;Kreisbauernmuseum;2018;-0.2851;HH2020_HP;493
+25213;Kreisbauernmuseum;2021;-0.3423;HH2023_HP;500
+25213;Kreisbauernmuseum;2023;-0.2296;HH2025_T1;522
+25213;Kreisbauernmuseum;2025;-0.3524;HH2027_T1;507
+26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";2018;-0.5446;HH2020_HP;441
+26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";2021;-0.6982;HH2023_HP;451
+26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";2023;-0.7318;HH2025_T1;472
+26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";2025;-0.8438;HH2027_T1;511
+26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";2018;-0.4743;HH2020_HP;444
+26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";2021;-0.5827;HH2023_HP;454
+26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";2023;-0.5862;HH2025_T1;475
+26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";2025;-0.7146;HH2027_T1;514
+26313;"Kreismusikschule ""Carl Loewe"" Halle";2018;-0.4575;HH2020_HP;447
+26313;"Kreismusikschule ""Carl Loewe"" Halle";2021;-0.6101;HH2023_HP;458
+26313;"Kreismusikschule ""Carl Loewe"" Halle";2023;-0.5585;HH2025_T1;479
+26313;"Kreismusikschule ""Carl Loewe"" Halle";2025;-0.6992;HH2027_T1;518
+27111;Kreisvolkshochschule Saalekreis;2018;-0.288;HH2020_HP;450
+27111;Kreisvolkshochschule Saalekreis;2021;-0.3874;HH2023_HP;462
+27111;Kreisvolkshochschule Saalekreis;2023;-0.2545;HH2025_T1;482
+27111;Kreisvolkshochschule Saalekreis;2025;-0.2681;HH2027_T1;467
+28121;Kulturförderung;2018;-1.0068;HH2020_HP;496
+28121;Kulturförderung;2021;-0.8642;HH2023_HP;502
+28121;Kulturförderung;2023;-0.8879;HH2025_T1;524
+28121;Kulturförderung;2025;-0.8757;HH2027_T1;521
+31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);2018;-1.3218;HH2020_HP;512
+31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);2021;-1.351;HH2023_HP;528
+31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);2023;-2.2094;HH2025_T1;551
+31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);2025;-2.4875;HH2027_T1;546
+31121;Hilfe zur Pflege (7. Kap. SGB XII);2018;-0.4395;HH2020_HP;514
+31121;Hilfe zur Pflege (7. Kap. SGB XII);2021;-0.4524;HH2023_HP;531
+31121;Hilfe zur Pflege (7. Kap. SGB XII);2023;-0.5568;HH2025_T1;553
+31121;Hilfe zur Pflege (7. Kap. SGB XII);2025;-0.61;HH2027_T1;548
+31131;;2018;-1.269;HH2020_HP;518
+31141;Hilfe zur Gesundheit (5. Kap. SGB XII);2018;-0.3592;HH2020_HP;521
+31141;Hilfe zur Gesundheit (5. Kap. SGB XII);2021;-0.1516;HH2023_HP;534
+31141;Hilfe zur Gesundheit (5. Kap. SGB XII);2023;-0.6505;HH2025_T1;556
+31141;Hilfe zur Gesundheit (5. Kap. SGB XII);2025;-1.4445;HH2027_T1;551
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;2018;-0.3103;HH2020_HP;524
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;2021;-0.3625;HH2023_HP;538
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;2023;-0.3841;HH2025_T1;560
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;2025;-0.4125;HH2027_T1;554
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;2018;-2.1627;HH2020_HP;528
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;2021;-0.7699;HH2023_HP;542
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;2023;-0.8084;HH2025_T1;564
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;2025;-0.9185;HH2027_T1;559
+31211;Leistungen für Unterkunft und Heizung;2018;-20.9265;HH2020_HP;532
+31211;Leistungen für Unterkunft und Heizung;2021;-12.2581;HH2023_HP;546
+31211;Leistungen für Unterkunft und Heizung;2023;-12.1024;HH2025_T1;567
+31211;Leistungen für Unterkunft und Heizung;2025;-14.0414;HH2027_T1;563
+31221;Eingliederungsleistungen;2018;-0.1094;HH2020_HP;534
+31221;Eingliederungsleistungen;2021;-0.1507;HH2023_HP;548
+31221;Eingliederungsleistungen;2023;-0.1672;HH2025_T1;569
+31221;Eingliederungsleistungen;2025;-0.1534;HH2027_T1;565
+31231;Einmalige Leistungen;2018;-0.5405;HH2020_HP;536
+31231;Einmalige Leistungen;2021;-0.3978;HH2023_HP;550
+31231;Einmalige Leistungen;2023;-0.8004;HH2025_T1;571
+31231;Einmalige Leistungen;2025;-0.6052;HH2027_T1;567
+31241;Arbeitslosengeld II (ohne KdU)/Optionsgemeinde;2018;0.0;HH2020_HP;538
+31241;Arbeitslosengeld II (ohne KdU)/Optionsgemeinde;2021;0.0;HH2023_HP;552
+31241;Arbeitslosengeld II (ohne KdU)/Optionsgemeinde;2023;0.0;HH2025_T1;573
+31241;Arbeitslosengeld II (ohne KdU)/Optionsgemeinde;2025;0.0;HH2027_T1;569
+31251;Eingliederungsleistungen/Optionsgemeinde;2018;0.0;HH2020_HP;540
+31251;Eingliederungsleistungen/Optionsgemeinde;2021;0.0;HH2023_HP;554
+31251;Eingliederungsleistungen/Optionsgemeinde;2023;0.0;HH2025_T1;575
+31251;Eingliederungsleistungen/Optionsgemeinde;2025;0.0;HH2027_T1;571
+31261;Leistungen für Bildung und Teilhabe nach § 28 SGB II;2018;-0.0057;HH2020_HP;542
+31261;Leistungen für Bildung und Teilhabe nach § 28 SGB II;2021;0.0259;HH2023_HP;556
+31261;Leistungen für Bildung und Teilhabe nach § 28 SGB II;2023;-0.0133;HH2025_T1;577
+31261;Leistungen für Bildung und Teilhabe nach § 28 SGB II;2025;-0.1168;HH2027_T1;573
+31311;Leistungen in besonderen Fällen nach § 2 AsylbLG;2018;0.5241;HH2020_HP;546
+31311;Leistungen in besonderen Fällen nach § 2 AsylbLG;2021;6.0174;HH2023_HP;560
+31311;Leistungen in besonderen Fällen nach § 2 AsylbLG;2023;11.1797;HH2025_T1;581
+31311;Leistungen in besonderen Fällen nach § 2 AsylbLG;2025;0.354;HH2027_T1;576
+31411;Eingliederungshilfe nach SGB IX;2018;0.0;HH2020_HP;548
+31411;Eingliederungshilfe nach SGB IX;2021;-1.7874;HH2023_HP;572
+31411;Eingliederungshilfe nach SGB IX;2023;-2.0927;HH2025_T1;604
+31411;Eingliederungshilfe nach SGB IX;2025;-2.4153;HH2027_T1;595
+33111;Förderung von Trägern der Wohlfahrtspflege: laufende;2018;-0.1714;HH2020_HP;552
+33111;Förderung von Trägern der Wohlfahrtspflege: laufende;2021;-0.1746;HH2023_HP;577
+33111;Förderung von Trägern der Wohlfahrtspflege: laufende;2023;-0.1864;HH2025_T1;610
+33111;Förderung von Trägern der Wohlfahrtspflege: laufende;2025;-0.2466;HH2027_T1;598
+34111;Unterhaltsvorschussleistungen;2018;-2.3342;HH2020_HP;580
+34111;Unterhaltsvorschussleistungen;2021;-2.8639;HH2023_HP;605
+34111;Unterhaltsvorschussleistungen;2023;-3.0221;HH2025_T1;639
+34111;Unterhaltsvorschussleistungen;2025;-3.5484;HH2027_T1;627
+34311;Betreuungsleistungen;2018;-0.5227;HH2020_HP;555
+34311;Betreuungsleistungen;2021;-0.5284;HH2023_HP;579
+34311;Betreuungsleistungen;2023;-0.6343;HH2025_T1;613
+34311;Betreuungsleistungen;2025;-0.7742;HH2027_T1;601
+34411;Hilfen für politische Häftlinge;2018;-0.0195;HH2020_HP;557
+34411;Hilfen für politische Häftlinge;2021;-0.0182;HH2023_HP;582
+34411;Hilfen für politische Häftlinge;2023;-0.0206;HH2025_T1;616
+34411;Hilfen für politische Häftlinge;2025;-0.0228;HH2027_T1;604
+34511;Leistungen für Bildung und Teilhabe nach BKGG;2018;-0.093;HH2020_HP;561
+34511;Leistungen für Bildung und Teilhabe nach BKGG;2021;-0.1609;HH2023_HP;585
+34511;Leistungen für Bildung und Teilhabe nach BKGG;2023;-0.1952;HH2025_T1;619
+34511;Leistungen für Bildung und Teilhabe nach BKGG;2025;-0.3729;HH2027_T1;607
+34611;Wohngeld;2018;-0.4165;HH2020_HP;563
+34611;Wohngeld;2021;-0.4248;HH2023_HP;587
+34611;Wohngeld;2023;-0.5836;HH2025_T1;621
+34611;Wohngeld;2025;-0.8786;HH2027_T1;609
+35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;2018;-0.3096;HH2020_HP;567
+35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;2021;-0.1981;HH2023_HP;591
+35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;2023;-0.3266;HH2025_T1;624
+35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;2025;-0.306;HH2027_T1;612
+35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;2018;-0.0127;HH2020_HP;570
+35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;2021;-0.4061;HH2023_HP;594
+35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;2023;-0.3944;HH2025_T1;628
+35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;2025;-0.5097;HH2027_T1;616
+35181;;2018;-0.0522;HH2020_HP;572
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;2018;-13.7779;HH2020_HP;583
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;2021;-13.9296;HH2023_HP;609
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;2023;-15.1339;HH2025_T1;643
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;2025;-16.4341;HH2027_T1;630
+36231;Internationale Jugendarbeit;2018;-0.0754;HH2020_HP;586
+36231;Internationale Jugendarbeit;2021;-0.0637;HH2023_HP;611
+36231;Internationale Jugendarbeit;2023;-0.0865;HH2025_T1;645
+36231;Internationale Jugendarbeit;2025;-0.0663;HH2027_T1;633
+36251;Sonstige Jugendarbeit;2018;-0.5741;HH2020_HP;590
+36251;Sonstige Jugendarbeit;2021;-0.661;HH2023_HP;614
+36251;Sonstige Jugendarbeit;2023;-0.6383;HH2025_T1;649
+36251;Sonstige Jugendarbeit;2025;-0.5844;HH2027_T1;637
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;2018;-0.3735;HH2020_HP;593
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;2021;-0.2625;HH2023_HP;617
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;2023;-0.8522;HH2025_T1;652
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;2025;-1.0394;HH2027_T1;640
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;2018;-0.7839;HH2020_HP;596
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;2021;-1.3454;HH2023_HP;620
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;2023;-1.5225;HH2025_T1;656
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;2025;-1.1386;HH2027_T1;643
+36331;Hilfen zur Erziehung;2018;-14.4922;HH2020_HP;600
+36331;Hilfen zur Erziehung;2021;-20.6414;HH2023_HP;624
+36331;Hilfen zur Erziehung;2023;-21.485;HH2025_T1;659
+36331;Hilfen zur Erziehung;2025;-27.4157;HH2027_T1;647
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;2018;-0.2585;HH2020_HP;603
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;2021;0.0581;HH2023_HP;627
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;2023;0.086;HH2025_T1;663
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;2025;-0.314;HH2027_T1;651
+36341;Hilfen für junge Volljährige, Inobhutnahme;2018;-3.5917;HH2020_HP;606
+36341;Hilfen für junge Volljährige, Inobhutnahme;2021;-1.3316;HH2023_HP;630
+36341;Hilfen für junge Volljährige, Inobhutnahme;2023;-0.7769;HH2025_T1;666
+36341;Hilfen für junge Volljährige, Inobhutnahme;2025;-1.6779;HH2027_T1;654
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;2018;0.0;HH2020_HP;608
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;2021;-4.047;HH2023_HP;636
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;2023;-5.3008;HH2025_T1;672
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;2025;-6.4918;HH2027_T1;660
+36351;Beistandschaft;2018;-1.125;HH2020_HP;612
+36351;Beistandschaft;2021;-1.2257;HH2023_HP;639
+36351;Beistandschaft;2023;-1.1775;HH2025_T1;674
+36351;Beistandschaft;2025;-1.0174;HH2027_T1;662
+36371;Bundeselterngeld;2018;-0.0397;HH2020_HP;614
+36371;Bundeselterngeld;2021;-0.0213;HH2023_HP;643
+36371;Bundeselterngeld;2023;-0.2751;HH2025_T1;684
+36371;Bundeselterngeld;2025;-0.2839;HH2027_T1;675
+36711;Schülerwohnheim Leuna;2018;-0.2408;HH2020_HP;453
+36711;Schülerwohnheim Leuna;2021;-0.3479;HH2023_HP;465
+36711;Schülerwohnheim Leuna;2023;-0.3394;HH2025_T1;486
+36711;Schülerwohnheim Leuna;2025;-0.4534;HH2027_T1;471
+36712;Schülerwohnheim Burg Wettin;2018;-0.1347;HH2020_HP;456
+36712;Schülerwohnheim Burg Wettin;2021;-0.2693;HH2023_HP;467
+36712;Schülerwohnheim Burg Wettin;2023;-0.2969;HH2025_T1;489
+36712;Schülerwohnheim Burg Wettin;2025;-0.3307;HH2027_T1;474
+36751;;2018;-0.5126;HH2020_HP;617
+41411;Gesundheitsförderung;2018;-0.7698;HH2020_HP;633
+41411;Gesundheitsförderung;2021;-0.5956;HH2023_HP;660
+41411;Gesundheitsförderung;2023;-0.6388;HH2025_T1;702
+41411;Gesundheitsförderung;2025;-0.8202;HH2027_T1;692
+41431;Gesundheitshilfe;2018;-1.2327;HH2020_HP;637
+41431;Gesundheitshilfe;2021;-1.6114;HH2023_HP;667
+41431;Gesundheitshilfe;2023;-1.4763;HH2025_T1;707
+41431;Gesundheitshilfe;2025;-1.8077;HH2027_T1;699
+41441;Gesundheitsschutz;2018;-0.5743;HH2020_HP;640
+41441;Gesundheitsschutz;2021;-1.0525;HH2023_HP;671
+41441;Gesundheitsschutz;2023;-0.6736;HH2025_T1;711
+41441;Gesundheitsschutz;2025;-0.8017;HH2027_T1;703
+42111;Förderung des Sports;2018;-0.0698;HH2020_HP;458
+42111;Förderung des Sports;2021;-0.0846;HH2023_HP;505
+42111;Förderung des Sports;2023;-0.0849;HH2025_T1;527
+42111;Förderung des Sports;2025;-0.0993;HH2027_T1;523
+42411;Merseburger Rischmühlen-Halle;2018;-0.1917;HH2020_HP;461
+42411;Merseburger Rischmühlen-Halle;2021;-0.1945;HH2023_HP;471
+42411;Merseburger Rischmühlen-Halle;2023;-0.2524;HH2025_T1;492
+42411;Merseburger Rischmühlen-Halle;2025;-0.6197;HH2027_T1;477
+42412;Mehrzweckhalle Querfurt;2018;-0.3738;HH2020_HP;464
+42412;Mehrzweckhalle Querfurt;2021;-0.2234;HH2023_HP;474
+42412;Mehrzweckhalle Querfurt;2023;-0.2335;HH2025_T1;495
+42412;Mehrzweckhalle Querfurt;2025;-0.7193;HH2027_T1;479
+42413;Turnhalle Dürerstraße Merseburg;2018;-0.1309;HH2020_HP;466
+42413;Turnhalle Dürerstraße Merseburg;2021;-0.1461;HH2023_HP;477
+42413;Turnhalle Dürerstraße Merseburg;2023;-0.1603;HH2025_T1;497
+42413;Turnhalle Dürerstraße Merseburg;2025;-0.1469;HH2027_T1;482
+42414;Sporthalle Wettin;2018;-0.2517;HH2020_HP;470
+42414;Sporthalle Wettin;2021;-0.1532;HH2023_HP;480
+42414;Sporthalle Wettin;2023;-0.2299;HH2025_T1;501
+42414;Sporthalle Wettin;2025;-0.2312;HH2027_T1;486
+42415;Sporthalle Landsberg;2018;-0.2429;HH2020_HP;473
+42415;Sporthalle Landsberg;2021;-0.2215;HH2023_HP;482
+42415;Sporthalle Landsberg;2023;-0.2253;HH2025_T1;503
+42415;Sporthalle Landsberg;2025;-0.2932;HH2027_T1;488
+42416;Zweifeldsporthalle Bad Dürrenberg;2018;-0.1214;HH2020_HP;476
+42416;Zweifeldsporthalle Bad Dürrenberg;2021;-0.1663;HH2023_HP;486
+42416;Zweifeldsporthalle Bad Dürrenberg;2023;-0.1901;HH2025_T1;507
+42416;Zweifeldsporthalle Bad Dürrenberg;2025;-0.2183;HH2027_T1;491
+51111;Räumliche Planung;2018;-0.402;HH2020_HP;654
+51111;Räumliche Planung;2021;-0.3814;HH2023_HP;689
+51111;Räumliche Planung;2023;-0.4432;HH2025_T1;735
+51111;Räumliche Planung;2025;-0.4026;HH2027_T1;726
+51151;Grundstücksneuordnung und grundstücksbezogene;2018;-0.1205;HH2020_HP;314
+51151;Grundstücksneuordnung und grundstücksbezogene;2021;-0.1521;HH2023_HP;318
+51151;Grundstücksneuordnung und grundstücksbezogene;2023;-0.159;HH2025_T1;336
+51151;Grundstücksneuordnung und grundstücksbezogene;2025;-0.1678;HH2027_T1;346
+52111;Aufgaben der Bauordnung und Bauaufsicht;2018;-0.0158;HH2020_HP;657
+52111;Aufgaben der Bauordnung und Bauaufsicht;2021;0.1418;HH2023_HP;692
+52111;Aufgaben der Bauordnung und Bauaufsicht;2023;0.6833;HH2025_T1;738
+52111;Aufgaben der Bauordnung und Bauaufsicht;2025;0.7514;HH2027_T1;729
+52211;Wohnungsbauförderung;2018;-0.0669;HH2020_HP;659
+52211;Wohnungsbauförderung;2021;-0.0343;HH2023_HP;694
+52211;Wohnungsbauförderung;2023;-0.0109;HH2025_T1;740
+52211;Wohnungsbauförderung;2025;-0.0175;HH2027_T1;731
+52311;Denkmalschutz und Denkmalpflege;2018;-0.2052;HH2020_HP;661
+52311;Denkmalschutz und Denkmalpflege;2021;-0.1876;HH2023_HP;697
+52311;Denkmalschutz und Denkmalpflege;2023;-0.249;HH2025_T1;742
+52311;Denkmalschutz und Denkmalpflege;2025;-0.2677;HH2027_T1;734
+53611;Breitband;2018;0.0;HH2020_HP;275
+53611;Breitband;2021;-0.1182;HH2023_HP;507
+53611;Breitband;2023;-0.1641;HH2025_T1;529
+53611;Breitband;2025;-0.3807;HH2027_T1;525
+53710;Abfallwirtschaft;2018;0.2119;HH2020_HP;666
+53710;Abfallwirtschaft;2021;0.2267;HH2023_HP;701
+53710;Abfallwirtschaft;2023;0.2176;HH2025_T1;746
+53710;Abfallwirtschaft;2025;0.2691;HH2027_T1;737
+54211;Bau und Unterhaltung der Kreisstraßen;2018;-6.2332;HH2020_HP;669
+54211;Bau und Unterhaltung der Kreisstraßen;2021;-6.7689;HH2023_HP;707
+54211;Bau und Unterhaltung der Kreisstraßen;2023;-5.3121;HH2025_T1;753
+54211;Bau und Unterhaltung der Kreisstraßen;2025;-13.2365;HH2027_T1;744
+54711;ÖPNV;2018;-4.8076;HH2020_HP;479
+54711;ÖPNV;2021;-5.4414;HH2023_HP;597
+54711;ÖPNV;2023;-8.454;HH2025_T1;631
+54711;ÖPNV;2025;-12.309;HH2027_T1;619
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;2018;-0.8758;HH2020_HP;672
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;2021;-0.9124;HH2023_HP;710
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;2023;-1.055;HH2025_T1;756
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;2025;-0.9776;HH2027_T1;747
+55411;Naturschutz und Landschaftspflege;2018;-0.5376;HH2020_HP;675
+55411;Naturschutz und Landschaftspflege;2021;-0.5317;HH2023_HP;713
+55411;Naturschutz und Landschaftspflege;2023;-0.8452;HH2025_T1;759
+55411;Naturschutz und Landschaftspflege;2025;-0.7172;HH2027_T1;750
+55511;Land- und Forstwirtschaft;2018;-0.0583;HH2020_HP;677
+55511;Land- und Forstwirtschaft;2021;-0.0699;HH2023_HP;715
+55511;Land- und Forstwirtschaft;2023;-0.0735;HH2025_T1;761
+55511;Land- und Forstwirtschaft;2025;-0.0814;HH2027_T1;752
+56141;Immissionsschutz;2018;-0.4611;HH2020_HP;681
+56141;Immissionsschutz;2021;-0.545;HH2023_HP;719
+56141;Immissionsschutz;2023;-0.6984;HH2025_T1;765
+56141;Immissionsschutz;2025;-0.6176;HH2027_T1;756
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;2018;-0.2948;HH2020_HP;684
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;2021;-0.5806;HH2023_HP;722
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;2023;-0.9996;HH2025_T1;768
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;2025;-0.9646;HH2027_T1;759
+57111;Wirtschaftsförderung;2018;-0.5096;HH2020_HP;278
+57111;Wirtschaftsförderung;2021;-0.5664;HH2023_HP;510
+57111;Wirtschaftsförderung;2023;-0.4511;HH2025_T1;532
+57111;Wirtschaftsförderung;2025;-0.3361;HH2027_T1;528
+57311;Wirtschaftliche Unternehmen;2018;0.1994;HH2020_HP;280
+57311;Wirtschaftliche Unternehmen;2021;0.0988;HH2023_HP;281
+57311;Wirtschaftliche Unternehmen;2023;0.1113;HH2025_T1;307
+57311;Wirtschaftliche Unternehmen;2025;-1.9249;HH2027_T1;301
+61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;2018;144.7616;HH2020_HP;690
+61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;2021;149.178;HH2023_HP;727
+61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;2023;156.5927;HH2025_T1;773
+61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;2025;232.5444;HH2027_T1;765
+61211;Sonstige allgemeine Finanzwirtschaft;2018;-0.5501;HH2020_HP;692
+61211;Sonstige allgemeine Finanzwirtschaft;2021;-0.4813;HH2023_HP;729
+61211;Sonstige allgemeine Finanzwirtschaft;2023;0.5346;HH2025_T1;775
+61211;Sonstige allgemeine Finanzwirtschaft;2025;0.842;HH2027_T1;767
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";2021;-0.3383;HH2023_HP;416
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";2023;-0.3573;HH2025_T1;437
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";2025;-1.0793;HH2027_T1;433
+22118;GB Schule Merseburg/ Mücheln;2021;0.0;HH2023_HP;431
+22118;GB Schule Merseburg/ Mücheln;2023;-0.5456;HH2025_T1;453
+22118;GB Schule Merseburg/ Mücheln;2025;-0.756;HH2027_T1;449
+31321;Grundleistungen nach § 3 AsylbLG;2021;-5.8841;HH2023_HP;563
+31321;Grundleistungen nach § 3 AsylbLG;2023;-10.109;HH2025_T1;585
+31321;Grundleistungen nach § 3 AsylbLG;2025;0.3698;HH2027_T1;580
+31331;Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4;2021;-0.5363;HH2023_HP;566
+31331;Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4;2023;-0.9644;HH2025_T1;589
+31331;Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4;2025;-1.5033;HH2027_T1;585
+31351;Sonstige Leistungen nach § 6 AsylbLG;2021;0.0;HH2023_HP;568
+31351;Sonstige Leistungen nach § 6 AsylbLG;2023;-0.1931;HH2025_T1;598
+31351;Sonstige Leistungen nach § 6 AsylbLG;2025;-0.2584;HH2027_T1;592
+31552;Unterbringung Kriegsflüchtlinge Ukraine - Gebäudewirtschaft;2021;0.0;HH2023_HP;574
+31552;Unterbringung Kriegsflüchtlinge Ukraine - Gebäudewirtschaft;2023;-0.0099;HH2025_T1;608
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;2021;0.0;HH2023_HP;632
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;2023;-0.5993;HH2025_T1;669
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;2025;-0.9864;HH2027_T1;657
+36354;Amtspflegschaft, Amtsvormundschaft;2021;0.0;HH2023_HP;641
+36354;Amtspflegschaft, Amtsvormundschaft;2023;-0.393;HH2025_T1;681
+36354;Amtspflegschaft, Amtsvormundschaft;2025;-0.6002;HH2027_T1;670
+41442;Impfzentrum;2021;0.3583;HH2023_HP;675
+41442;Impfzentrum;2023;0.002;HH2025_T1;713
+41442;Impfzentrum;2025;-0.0002;HH2027_T1;705
+53711;BgA duale Systeme;2021;0.0;HH2023_HP;704
+53711;BgA duale Systeme;2023;0.035;HH2025_T1;750
+53711;BgA duale Systeme;2025;0.339;HH2027_T1;741
+57511;Tourismus;2021;-0.169;HH2023_HP;513
+57511;Tourismus;2023;-0.2057;HH2025_T1;535
+57511;Tourismus;2025;-0.2447;HH2027_T1;530
+11163;Datenschutz;2023;0.0;HH2025_T1;300
+11163;Datenschutz;2025;-0.1256;HH2027_T1;330
+11164;Stabsstelle für Informationssicherheit und Informationsfreiheit;2023;0.0;HH2025_T1;302
+11164;Stabsstelle für Informationssicherheit und Informationsfreiheit;2025;-0.202;HH2027_T1;332
+12622;Brandsicherheitsschauen/-schutzprüfung;2023;0.0;HH2025_T1;733
+12622;Brandsicherheitsschauen/-schutzprüfung;2025;-0.3015;HH2027_T1;723
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";2023;0.0;HH2025_T1;440
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";2025;-0.4207;HH2027_T1;436
+31322;ZAST Grundleistungen nach § 3 AsylbLG - notwendiger;2023;-0.0386;HH2025_T1;587
+31322;ZAST Grundleistungen nach § 3 AsylbLG - notwendiger;2025;0.0004;HH2027_T1;583
+31332;ZAST Leistungen bei Krankheit, Schwangerschaft und Geburt;2023;-0.0049;HH2025_T1;592
+31341;Arbeitsangelegenheiten nach § 5 AsylbLG;2023;0.0;HH2025_T1;594
+31341;Arbeitsangelegenheiten nach § 5 AsylbLG;2025;-0.051;HH2027_T1;588
+31342;ZAST Arbeitsangelegenheiten nach § 5 AsylbLG;2023;-0.003;HH2025_T1;596
+31342;ZAST Arbeitsangelegenheiten nach § 5 AsylbLG;2025;0.0001;HH2027_T1;590
+31352;ZAST Sonstige Leistungen nach § 6 AsylbLG;2023;-0.0039;HH2025_T1;601
+31551;Unterbringung Kriegsflüchtlinge Ukraine - Merseburger;2023;-0.0043;HH2025_T1;606
+36352;Adoptionsvermittlung;2023;0.0;HH2025_T1;677
+36352;Adoptionsvermittlung;2025;-0.1954;HH2027_T1;665
+36353;Jugendgerichtshilfen;2023;0.0;HH2025_T1;679
+36353;Jugendgerichtshilfen;2025;-0.3199;HH2027_T1;667
+11115;Controlling;2025;-0.1894;HH2027_T1;307
+36363;Ausgaben für sonstige Maßnahmen;2025;-0.0427;HH2027_T1;673

@@ -56,7 +56,7 @@ Stellenplan: „Übernahme Honorarkräfte, Musikschullehrer/in … 15,500 … bi
 Halle (26313) plant 2027 907 EUR je Schüler, Querfurt (26312) 1.185 EUR, Merseburg 1.491 EUR [R] (Datendateien der Steckbriefe D05-26311, D05-26312, D05-26313). Gründe (Gebäude, Fächer, Kooperationen) nennt der Plan nicht.
 
 ### 6 Hebel realistisch / Best Case (Rechenweg [R]/[M], Annahmen)
-Rechenweg und Stufen in `daten/D05-26311.json` (Feld `hebel`), Regel `daten/D05-hebel_regeln.csv`. Realistisch [M]: 0,50 × Kosten 1,732 Mio. EUR (Zeilen 17 + 24) − Entgelte 0,329 Mio. EUR (Zeilen 4 + 5) = 0,537 Mio. EUR, in fünf gleichen Stufen 2028–2032 (Szenario-Vorgabe (T19 H2)). Best Case [M]: zusätzlich 25 % des verbleibenden Zuschussbedarfs (T19 H1): 0,25 × (1,156 − 0,537) = 0,155 Mio. EUR. Annahme: Schülerzahl bleibt trotz höherer Entgelte gleich [M].
+Rechenweg und Stufen in `daten/D05-26311.json` (Feld `hebel`), Hebelregel im Kapitelanfang. Realistisch [M]: 0,50 × Kosten 1,732 Mio. EUR (Zeilen 17 + 24) − Entgelte 0,329 Mio. EUR (Zeilen 4 + 5) = 0,537 Mio. EUR, in fünf gleichen Stufen 2028–2032 (Szenario-Vorgabe (T19 H2)). Best Case [M]: zusätzlich 25 % des verbleibenden Zuschussbedarfs (T19 H1): 0,25 × (1,156 − 0,537) = 0,155 Mio. EUR. Annahme: Schülerzahl bleibt trotz höherer Entgelte gleich [M].
 
 ### 7 Prüfung gegen Maßstab Teil 0
 GG1 (ehrlich planen): nicht erfüllt, Ansatz 2026 unter Ist [E]. GG6 (Preis und Menge trennen): Plan zeigt Schüler, aber keine Kosten je Unterrichtsstunde [E]. K4 (Aufwand vor Ertrag): Entgeltregel greift auf der Ertragsseite; Aufwand (Befristung 2027) zuerst klären [E].

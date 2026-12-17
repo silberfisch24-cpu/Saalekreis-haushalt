@@ -35,7 +35,7 @@ Museum in Querfurt-Lodersleben, 3,25 VbE (S. 505). Haushalt: „100 % freiwillig
 `daten/D05-25213.json`: Ist 2021 0,36, Ist 2023 0,24, Ist 2025 0,37, Plan 2027 0,40, Plan 2030 0,52 Mio. EUR (S. 508) [R].
 
 ### 6 Hebel
-Realistisch [M]: 0,15 × Kosten 0,441 − Entgelte 0,034 = 0,032 Mio. EUR, fünf Stufen 2028–2032. Best Case [M]: + 0,25 × (0,396 − 0,032) = 0,091 Mio. EUR (`daten/D05-hebel_regeln.csv`).
+Realistisch [M]: 0,15 × Kosten 0,441 − Entgelte 0,034 = 0,032 Mio. EUR, fünf Stufen 2028–2032. Best Case [M]: + 0,25 × (0,396 − 0,032) = 0,091 Mio. EUR (Hebelregel im Kapitelanfang).
 
 ### Belege
 - HH2027_T1 S. 505–508; HH2023_HP S. 500; HH2025_T1 S. 520, 522

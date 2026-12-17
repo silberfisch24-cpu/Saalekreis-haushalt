@@ -34,7 +34,7 @@ Tourismusförderung, 3,0 VbE (S. 529). Unser Verständnis **freiwillig** (`0_mas
 `daten/D05-57511.json`: Ist 2021 0,17, Ist 2025 0,24, Plan 2026 0,66, Plan 2027 0,59, Plan 2030 0,59 Mio. EUR (S. 531) [R].
 
 ### 6 Hebel
-Realistisch 0. Best Case [M]: 0,25 × 0,592 = 0,148 Mio. EUR (`daten/D05-hebel_regeln.csv`).
+Realistisch 0. Best Case [M]: 0,25 × 0,592 = 0,148 Mio. EUR (Hebelregel im Kapitelanfang).
 
 ### Belege
 - HH2027_T1 S. 55, 96, 529–531

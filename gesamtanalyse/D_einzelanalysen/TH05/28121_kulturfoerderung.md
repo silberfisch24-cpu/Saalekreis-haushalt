@@ -34,7 +34,7 @@ Zuschüsse an Kultureinrichtungen Dritter, 1,0 VbE (S. 519). Unser Verständnis 
 `daten/D05-28121.json`: Ist 2021 0,86, Ist 2025 0,87, Plan 2027 0,96, Plan 2030 0,97 Mio. EUR (S. 521). Konten 531703 (0,41) und 531801 (0,18) je Jahr (S. 520).
 
 ### 6 Hebel
-Realistisch 0 (Verträge). Best Case [M]: 0,25 × 0,957 = 0,239 Mio. EUR (`daten/D05-hebel_regeln.csv`).
+Realistisch 0 (Verträge). Best Case [M]: 0,25 × 0,957 = 0,239 Mio. EUR (Hebelregel im Kapitelanfang).
 
 ### Belege
 - HH2027_T1 S. 58, 95, 519–521

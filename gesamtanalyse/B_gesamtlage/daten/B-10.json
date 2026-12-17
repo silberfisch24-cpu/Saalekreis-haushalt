@@ -1,0 +1,127 @@
+{
+ "id": "B-10",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "anzahl": {
+  "trifft zu": 3,
+  "teilweise": 5,
+  "trifft nicht zu": 8,
+  "offen": 3
+ },
+ "faelle": [
+  {
+   "aussage": "Personalaufwand im Finanzplanungszeitraum rückläufig (Plan 2020)",
+   "zahlen": "55,3 → 73,8 Mio. (2020–2025)",
+   "ergebnis": "trifft nicht zu",
+   "klasse": "trifft nicht zu"
+  },
+  {
+   "aussage": "KdU-Bedarf leicht rückläufig (Plan 2020)",
+   "zahlen": "20,9 → 12,3 (2018–2021) durch Bundesbeteiligung, danach 14,0 (2025)",
+   "ergebnis": "teilweise",
+   "klasse": "teilweise"
+  },
+  {
+   "aussage": "Haushaltsausgleich 2024 (Plan 2021)",
+   "zahlen": "Ergebnis 2024: +5,5",
+   "ergebnis": "trifft zu",
+   "klasse": "trifft zu"
+  },
+  {
+   "aussage": "Rücklage Ende 2023 bei 0 (Plan 2021)",
+   "zahlen": "Ende 2023: 32,9",
+   "ergebnis": "trifft nicht zu",
+   "klasse": "trifft nicht zu"
+  },
+  {
+   "aussage": "Liquidität ab 2024 im Minus (Plan 2022)",
+   "zahlen": "liquide Mittel Ende 2024: 45,7, keine Liquiditätskredite",
+   "ergebnis": "trifft nicht zu",
+   "klasse": "trifft nicht zu"
+  },
+  {
+   "aussage": "Fehlbetrag 2023 durch Leuna-Einbruch (Plan 2022)",
+   "zahlen": "2023 einziges Jahr mit Fehlbetrag (−1,2), aber 16,5 besser als Plan",
+   "ergebnis": "Richtung ja, Höhe nein",
+   "klasse": "teilweise"
+  },
+  {
+   "aussage": "Kreisumlage 2023 −8,3 Mio. (Plan 2023)",
+   "zahlen": "im Ansatz eingeplant; TH 10 Ist 2023 157,1 bei Ansatz 157,3",
+   "ergebnis": "Planjahr getroffen",
+   "klasse": "trifft zu"
+  },
+  {
+   "aussage": "Jugend: Mehrbedarf rund 2,0 Mio. im Jahr (Plan 2023)",
+   "zahlen": "Ist +3,8 Mio. im Jahr (2020–2025); eigene Finanzplanung +0,5",
+   "ergebnis": "zu niedrig",
+   "klasse": "trifft nicht zu"
+  },
+  {
+   "aussage": "Jugend: Zunahme der Fallzahlen (Pläne 2021, 2023, 2027)",
+   "zahlen": "Fälle 2020–2025 etwa gleich, Aufwand je Fall stationär +41 % [R]",
+   "ergebnis": "trifft nicht zu",
+   "klasse": "trifft nicht zu"
+  },
+  {
+   "aussage": "Abbau befristeter Stellen (Plan 2023)",
+   "zahlen": "befristet 27,5 → 56,8 (2022–2025)",
+   "ergebnis": "trifft nicht zu",
+   "klasse": "trifft nicht zu"
+  },
+  {
+   "aussage": "Haushaltsausgleich 2025 (Plan 2024)",
+   "zahlen": "Ist 2025 vorläufig +28,7",
+   "ergebnis": "trifft zu",
+   "klasse": "trifft zu"
+  },
+  {
+   "aussage": "Leuna-Anstieg 2025 ist „Einmaleffekt“ (Plan 2024)",
+   "zahlen": "Ansatz 2026 TH 10 186,6 nach Ist 2025 233,4; Ist 2026 offen",
+   "ergebnis": "plausibel, offen",
+   "klasse": "offen"
+  },
+  {
+   "aussage": "Organisationsuntersuchung (Pläne 2025–2027)",
+   "zahlen": "2025: 12.868 EUR von rund 1,0 Mio. abgeflossen, verschoben auf 2027",
+   "ergebnis": "nicht umgesetzt",
+   "klasse": "trifft nicht zu"
+  },
+  {
+   "aussage": "Ergebnisverbesserung 2026 rund 10 Mio. (Plan 2027)",
+   "zahlen": "Mittel 2019–2025: +11,7; Quellen schrumpfen",
+   "ergebnis": "plausibel, Risiko steigt",
+   "klasse": "offen"
+  },
+  {
+   "aussage": "Folgejahre nach der Finanzplanung der Stadt Leuna (Plan 2027)",
+   "zahlen": "Kreis 2028: 116,0; Leunas Plan ergibt mit Trend der übrigen 102,6",
+   "ergebnis": "nur teilweise übernommen",
+   "klasse": "teilweise"
+  },
+  {
+   "aussage": "Leuna-Rückgang senkt die Kreisumlage 2028 um 18 Mio. (Kämmerei 12/2026)",
+   "zahlen": "Plan 2028 nur −7,7 gegenüber 2027",
+   "ergebnis": "Plan zu hoch",
+   "klasse": "trifft nicht zu"
+  },
+  {
+   "aussage": "Nachtrag unumgänglich, Defizit nicht mehr ausgleichbar (Nachtrag 2020)",
+   "zahlen": "Ist 2020 +10,4 statt −3,6",
+   "ergebnis": "Anlass im Jahr ja, Ergebnis nein",
+   "klasse": "teilweise"
+  },
+  {
+   "aussage": "Planansätze an „größere Planabweichungen“ angepasst (Nachtrag 2025)",
+   "zahlen": "Ist in TH 01–04, 06, 09 zusammen 18,1 Mio. besser als der Nachtrag; Jugend 0,7 schlechter",
+   "ergebnis": "nur bei Jugend in richtiger Richtung",
+   "klasse": "teilweise"
+  },
+  {
+   "aussage": "Klinikum 2025 4,5 Mio. gewährt (Plan 2026)",
+   "zahlen": "Ist-Konto 2025: 2,0 Mio.",
+   "ergebnis": "offen, nachfragen",
+   "klasse": "offen"
+  }
+ ],
+ "quelle": "analysen/langfristlinien/BERICHT.md"
+}

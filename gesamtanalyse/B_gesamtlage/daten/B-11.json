@@ -1,0 +1,77 @@
+{
+ "id": "B-11",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "stellen": [
+  {
+   "jahr": 2018,
+   "dauerstellen": 929.6,
+   "besetzt": 828.1,
+   "befristet": 10.6,
+   "beleg": "TXT2022_VB Z. 1099; befristet TXT2022_VB Z. 1119"
+  },
+  {
+   "jahr": 2019,
+   "dauerstellen": 910.8,
+   "besetzt": 810.3,
+   "befristet": 27.5,
+   "beleg": "TXT2022_VB Z. 1099; befristet TXT2022_VB Z. 1119"
+  },
+  {
+   "jahr": 2020,
+   "dauerstellen": 906.6,
+   "besetzt": 819.0,
+   "befristet": 26.1,
+   "beleg": "HH2025_T1 S. 33; befristet HH2025_T1 S. 35"
+  },
+  {
+   "jahr": 2021,
+   "dauerstellen": 906.1,
+   "besetzt": 809.8,
+   "befristet": 38.8,
+   "beleg": "HH2026_T1 S. 34; befristet HH2026_T1 S. 36"
+  },
+  {
+   "jahr": 2022,
+   "dauerstellen": 932.2,
+   "besetzt": 824.3,
+   "befristet": 27.5,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  {
+   "jahr": 2023,
+   "dauerstellen": 939.1,
+   "besetzt": 832.6,
+   "befristet": 35.1,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  {
+   "jahr": 2024,
+   "dauerstellen": 965.0,
+   "besetzt": 847.4,
+   "befristet": 32.6,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  {
+   "jahr": 2025,
+   "dauerstellen": 1002.5,
+   "besetzt": 858.8,
+   "befristet": 56.8,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  {
+   "jahr": 2026,
+   "dauerstellen": 1021.6,
+   "besetzt": 879.9,
+   "befristet": 52.5,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  {
+   "jahr": 2027,
+   "dauerstellen": 1021.6,
+   "besetzt": 920.6,
+   "befristet": 53.0,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  }
+ ],
+ "quelle": "analysen/langfristlinien/out/TABELLEN.md (L6)"
+}

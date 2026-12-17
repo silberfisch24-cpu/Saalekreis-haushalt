@@ -1,0 +1,281 @@
+{
+ "id": "A-01",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "matrix": {
+  "Plan Gesamt + Teilhaushalte": {
+   "2019": [
+    "fehlt",
+    "nur Ist über JA 2019"
+   ],
+   "2020": [
+    "voll",
+    "3762 Werte"
+   ],
+   "2021": [
+    "voll",
+    "3762 Werte"
+   ],
+   "2022": [
+    "voll",
+    "3759 Werte"
+   ],
+   "2023": [
+    "teil",
+    "Gesamtfinanzplan 153/180 Zellen, Teilfinanzpläne fehlen (data/hh2023)"
+   ],
+   "2024": [
+    "teil",
+    "nur Kurzfassung (HH2024_KF)"
+   ],
+   "2025": [
+    "voll",
+    "3777 Werte"
+   ],
+   "2026": [
+    "voll",
+    "3771 Werte"
+   ],
+   "2027": [
+    "voll",
+    "3768 Werte"
+   ]
+  },
+  "Plan Produkte + Konten": {
+   "2019": [
+    "fehlt",
+    "Teil I ohne Produktpläne bzw. nur Kurzfassung"
+   ],
+   "2020": [
+    "voll",
+    "19950 Produktwerte"
+   ],
+   "2021": [
+    "fehlt",
+    "Teil I ohne Produktpläne bzw. nur Kurzfassung"
+   ],
+   "2022": [
+    "fehlt",
+    "Teil I ohne Produktpläne bzw. nur Kurzfassung"
+   ],
+   "2023": [
+    "voll",
+    "20850 Produktwerte"
+   ],
+   "2024": [
+    "fehlt",
+    "Teil I ohne Produktpläne bzw. nur Kurzfassung"
+   ],
+   "2025": [
+    "voll",
+    "22500 Produktwerte"
+   ],
+   "2026": [
+    "voll",
+    "22350 Produktwerte"
+   ],
+   "2027": [
+    "voll",
+    "22050 Produktwerte"
+   ]
+  },
+  "Nachtrag": {
+   "2019": [
+    "keiner",
+    "kein Nachtrag (Vorbericht)"
+   ],
+   "2020": [
+    "voll",
+    "Nachtrag als Änderungsebene"
+   ],
+   "2021": [
+    "keiner",
+    "kein Nachtrag (Vorbericht)"
+   ],
+   "2022": [
+    "voll",
+    "Nachtrag ändert nur VE (data/hh2022)"
+   ],
+   "2023": [
+    "keiner",
+    "kein Nachtrag (Vorbericht)"
+   ],
+   "2024": [
+    "keiner",
+    "kein Nachtrag (Vorbericht)"
+   ],
+   "2025": [
+    "voll",
+    "Nachtrag als Änderungsebene"
+   ],
+   "2026": [
+    "voll",
+    "Nachtrag als Änderungsebene"
+   ],
+   "2027": [
+    "keiner",
+    "–"
+   ]
+  },
+  "Jahresabschluss (Eckwerte)": {
+   "2019": [
+    "voll",
+    "data/ja"
+   ],
+   "2020": [
+    "voll",
+    "data/ja"
+   ],
+   "2021": [
+    "voll",
+    "data/ja"
+   ],
+   "2022": [
+    "voll",
+    "data/ja"
+   ],
+   "2023": [
+    "voll",
+    "data/ja"
+   ],
+   "2024": [
+    "voll",
+    "data/ja"
+   ],
+   "2025": [
+    "fehlt",
+    "JA 2025 beim RPA, unveröffentlicht"
+   ],
+   "2026": [
+    "keiner",
+    "Jahr läuft"
+   ],
+   "2027": [
+    "keiner",
+    "–"
+   ]
+  },
+  "Genehmigung Kommunalaufsicht": {
+   "2019": [
+    "fehlt",
+    "nicht beschafft"
+   ],
+   "2020": [
+    "fehlt",
+    "nicht beschafft"
+   ],
+   "2021": [
+    "fehlt",
+    "nicht beschafft"
+   ],
+   "2022": [
+    "fehlt",
+    "nicht beschafft"
+   ],
+   "2023": [
+    "fehlt",
+    "nicht beschafft"
+   ],
+   "2024": [
+    "fehlt",
+    "nicht beschafft"
+   ],
+   "2025": [
+    "fehlt",
+    "nicht beschafft"
+   ],
+   "2026": [
+    "teil",
+    "nur als Text zitiert"
+   ],
+   "2027": [
+    "keiner",
+    "noch nicht erteilt"
+   ]
+  },
+  "Verwaltungstexte": {
+   "2019": [
+    "fehlt",
+    "–"
+   ],
+   "2020": [
+    "voll",
+    "data/texte"
+   ],
+   "2021": [
+    "voll",
+    "data/texte"
+   ],
+   "2022": [
+    "voll",
+    "data/texte"
+   ],
+   "2023": [
+    "voll",
+    "data/texte"
+   ],
+   "2024": [
+    "teil",
+    "nur Vorbericht-Erläuterungen (data/texte/README_2024.md)"
+   ],
+   "2025": [
+    "voll",
+    "data/texte"
+   ],
+   "2026": [
+    "voll",
+    "data/texte"
+   ],
+   "2027": [
+    "voll",
+    "data/texte"
+   ]
+  }
+ },
+ "werte_je_ebene": {
+  "2020": {
+   "budget": 3450,
+   "gesamt": 312,
+   "konto": 23430,
+   "produkt": 19950
+  },
+  "2021": {
+   "budget": 3450,
+   "gesamt": 312
+  },
+  "2022": {
+   "budget": 3447,
+   "gesamt": 312
+  },
+  "2023": {
+   "budget": 1500,
+   "gesamt": 306,
+   "konto": 25872,
+   "produkt": 20850
+  },
+  "2024": {
+   "budget": 1350,
+   "gesamt": 312
+  },
+  "2025": {
+   "budget": 3465,
+   "gesamt": 312,
+   "konto": 26749,
+   "massnahme": 2892,
+   "produkt": 22500
+  },
+  "2026": {
+   "budget": 3459,
+   "gesamt": 312,
+   "konto": 25461,
+   "massnahme": 3097,
+   "produkt": 22350
+  },
+  "2027": {
+   "budget": 3456,
+   "gesamt": 312,
+   "konto": 25040,
+   "massnahme": 2103,
+   "produkt": 22050
+  }
+ }
+}

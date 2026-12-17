@@ -4,11 +4,12 @@ teil: D                  # 0 | A | B | C | D | E
 th: "05"
 produkt: "26311"
 titel: Musikschule       # Kurzname, höchstens 3 Wörter
-rechtsbindung: Pflicht mit Spielraum   # echte Pflicht | Pflicht mit Spielraum | freiwillig
+rechtsbindung: freiwillig              # echte Pflicht | Pflicht mit Spielraum | freiwillig
 zuschussbedarf_2027_mio: 0.0           # aus daten/<id>.json, nicht abtippen
 hebel_real_mio: 0.0                    # je Jahr, ab hebel_ab
 hebel_best_mio: 0.0
 hebel_ab: 2028
+hebel_voll: 2032        # optional: Jahr der vollen Wirkung
 ampel: gelb              # grün | gelb | rot
 massstab: [GG3, GG6]     # Verweise auf Teil 0
 status: Entwurf          # Entwurf | QA | P | gemergt | abgenommen

@@ -1,0 +1,46 @@
+{
+ "id": "C-11",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "ausgleichspfad_mio": {
+  "2027": -35.0,
+  "2028": -28.0,
+  "2029": -21.0,
+  "2030": -14.0,
+  "2031": -7.0,
+  "2032": 0.0
+ },
+ "noetige_verbesserung_gegen_b1a_mio": {
+  "2028": 34.4,
+  "2029": 56.1,
+  "2030": 70.8,
+  "2031": 93.8,
+  "2032": 118.1
+ },
+ "ergebnis_2032_mio": {
+  "ohne Maßnahmen": -118.1,
+  "Paket 1 Dämpfen": -93.0,
+  "Paket 2 Konsequent": -82.4,
+  "Paket 3 Deckel +2 %": -48.4,
+  "Best Case (Paket 2 plus, Deckel 2 %)": -15.9
+ },
+ "best_case": {
+  "ergebnis_2032_a": -15.9,
+  "ergebnis_2032_c": -29.9,
+  "eigenkapital_ende_2032": -27.1,
+  "hebesatzpunkte_bis_ausgleich_2032": 4.9,
+  "hebesatzpunkte_c": 10.2
+ },
+ "notwendige_daempfung_th01_09_mio": {
+  "zulaessig_2032": 213.0,
+  "ohne_massnahmen_2032": 331.1,
+  "zuschussbedarf_2027": 236.8,
+  "beleg": "[R] T19 S7"
+ },
+ "best_case_deckel_4_minus_2_pct_2032_mio": -23.9,
+ "haushaltssperre_5pct_2027_mio": [
+  1.0,
+  2.0
+ ],
+ "beleg_sperre": "[R] T19 S4a",
+ "beleg": "[R][M] T19 S4b, S5, S6, S6a (analysen/szenarien/out/TABELLEN.md, t19_hebel.csv)"
+}

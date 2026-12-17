@@ -76,3 +76,18 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 - **Hilfsskripte** gehören nach `werkzeuge/`, nicht neben Grafiken.
 - **Namen und Zitate:** Keine Chat-Zitate und keine persönlichen Vermerke im Repo. In Inhaltsdokumenten (Teil 0, A–F, Steckbriefe) keine Personennamen; in Steuerungsdateien (`00_steuerung/`, README, STATUS) ist der Vorname des Auftraggebers zulässig.
 - **IDs Teil 0:** 0-01 Maßstab, 0-02 Rechtsbindung, 0-03 Vertiefungsliste.
+
+## 6 Hebel, Ampel, Kapitelanfang D (T20, 17.12.2026, aus dem Piloten Kultur)
+
+**Hebelregel (für alle Pakete gleich):**
+- *echte Pflicht:* realistisch 0, Best Case 0 (nur Fragen, z. B. Erstattung, Konnexität).
+- *Pflicht mit Spielraum:* realistisch = Plan auf Ist-Niveau bzw. Ist-Trend 2025 (Planungsreserve, T13) und, wo vorhanden, die Vorgaben des Auftraggebers aus den Szenarien (T19, z. B. Stellen Stand 2022 als Maximalziel bis 2032); Best Case = zusätzlich der Wert, den Vergleichskreise oder Standards belegen (Teil 0, K/J/GG-Kürzel), sonst 0. Abweichende Paketregel nur mit Freigabe T20.
+- *freiwillig:* realistisch = Entgelt-Zieldeckung nach Szenario-Vorgabe (Musikschulen/KVHS 50 %, Museen und Burg 15 %, gestuft bis 2032), sonst 0; Best Case = zusätzlich 25 % des verbleibenden Zuschussbedarfs (T19 H1), außer wo nichts gestaltbar ist.
+- Kopffeld `hebel_ab` = erstes Jahr mit Wirkung, optional `hebel_voll` = Jahr der vollen Wirkung.
+
+**Ampelregel [E]:** rot = Zuschussbedarf steigt deutlich und eine Entscheidung steht an, oder die Kennzahlen der Verwaltung sind nicht belastbar · gelb = Hebel ab 0,25 Mio. EUR je Jahr oder offene Fragen · grün = kein Hebel und keine offenen Fragen.
+
+**Kapitelanfänge (alle Teile einheitlich):** Datei `00_kapitelanfang.md` im Ordner des Teils bzw. `THxx/`, Mindestkopf (`id: X-00` bzw. `Dxx-00`, `teil`, `titel`, `status`), Titel „Teil X – <Name>“ bzw. „TH xx – <Name>“. Kapitelanfänge sind keine Steckbriefe und keine Diskussionspunkte (zählen nicht in `punkte.csv`). Die Sammelzeile steht unter „Weitere Details“ des Kapitelanfangs, Daten in `daten/Dxx-REST.json`.
+
+**Sichtbarer Text:** keine Dateipfade; Verweise auf Teil 0 als Kürzel (z. B. GG3), Quellen in der Fußzeile.
+**Zahlen im Text** werden aus `daten/<id>.json` übertragen; P prüft Text gegen Datendatei.

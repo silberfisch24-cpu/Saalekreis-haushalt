@@ -1,0 +1,70 @@
+{
+ "id": "C-07",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "investitionen_mio": [
+  {
+   "jahr": 2019,
+   "verfuegbar": 29.4,
+   "ist": 14.8,
+   "quote": 50,
+   "uebertrag": 13.3,
+   "beleg": "REG_2021_Entwurf_HH_Plan_Textfassung S. 20"
+  },
+  {
+   "jahr": 2020,
+   "verfuegbar": 34.7,
+   "ist": 12.5,
+   "quote": 36,
+   "uebertrag": 21.3,
+   "beleg": "raw/text/2022_plan.txt (Teilextrakt) S. 23"
+  },
+  {
+   "jahr": 2021,
+   "verfuegbar": 46.4,
+   "ist": 20.1,
+   "quote": 43,
+   "uebertrag": 25.3,
+   "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 19"
+  },
+  {
+   "jahr": 2022,
+   "verfuegbar": 47.0,
+   "ist": 19.3,
+   "quote": 41,
+   "uebertrag": 28.8,
+   "beleg": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 19"
+  },
+  {
+   "jahr": 2023,
+   "verfuegbar": 43.7,
+   "ist": 20.7,
+   "quote": 47,
+   "uebertrag": 22.6,
+   "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 19"
+  },
+  {
+   "jahr": 2024,
+   "verfuegbar": 46.3,
+   "ist": 20.6,
+   "quote": 45,
+   "uebertrag": 24.1,
+   "beleg": "HH2026_T1 S. 19"
+  },
+  {
+   "jahr": 2025,
+   "verfuegbar": 83.8,
+   "ist": 11.8,
+   "quote": 14,
+   "uebertrag": 51.3,
+   "beleg": "HH2027_T1 S. 20"
+  }
+ ],
+ "quote_mittel_2019_2024_pct": 44,
+ "verfuegbar_2026_mio": {
+  "satzung": 79.5,
+  "nach_1_nachtrag": 73.5,
+  "beleg": "HH2027_T1 S. 20; HH2026_NT1 S. 52 (T9 A4)"
+ },
+ "ansatz_2027_mio": 33.4,
+ "beleg_2027": "HH2027_T1 S. 9"
+}

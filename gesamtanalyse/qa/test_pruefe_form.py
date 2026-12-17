@@ -3,6 +3,7 @@
 import contextlib
 import io
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -52,6 +53,38 @@ for satz, n in [("Der Bedarf steigt um 1,2 Mio. EUR bis 2030 (HH 2027 S. 12). Da
 # Definitionstabelle in Teil 0 zulässig (DOKUPRAXIS §5), Kompositum mit Bindestrich kein Begriffsfehler
 erwarte(not any("Tabelle" in t for _, t in gut["MASSSTAB.md"].fehler), "Definitionstabelle in Teil 0 beanstandet")
 erwarte(not any("Best-Case" in t for _, t in gut["MASSSTAB.md"].fehler), "Kompositum Best-Case-Pfad beanstandet")
+
+# DOKUPRAXIS §6: Kapitelanfang D, Hebel- und Ampelregel
+k = gut["00_kapitelanfang.md"]
+erwarte(not k.fehler and k.info.get("kapitel"), f"Kapitelanfang D falsch behandelt: {k.fehler}")
+fall = T / "gut/D_einzelanalysen/TH99/99999_testfall.md"
+roh = fall.read_text(encoding="utf-8")
+with tempfile.TemporaryDirectory() as tmp2:
+    import shutil  # noqa: E402
+    ziel = Path(tmp2) / "w"
+    shutil.copytree(T / "gut", ziel)
+    f2 = ziel / "D_einzelanalysen/TH99/99999_testfall.md"
+    f2.write_text(roh.replace("rechtsbindung: Pflicht mit Spielraum", "rechtsbindung: echte Pflicht")
+                  .replace("ampel: gelb", "ampel: grün"), encoding="utf-8")
+    b2 = pf.pruefe_datei(f2, ziel, [], {"GG1", "GG3", "K1"}, {})
+    t2 = " | ".join(t for _, t in b2.fehler)
+    erwarte("echte Pflicht: Hebel" in t2, "Hebelregel echte Pflicht nicht erkannt")
+    erwarte("Ampel grün, aber" in t2, "Ampelregel grün nicht erkannt")
+
+# DOKUPRAXIS §6 (#277): Kapitelanfänge A–C, E einheitlich
+KA = "---\nid: C-00\nteil: C\ntitel: {t}\nstatus: Entwurf\n---\n\n## Kernaussage\n\nEin Satz.\n"
+with tempfile.TemporaryDirectory() as tmp3:
+    w = Path(tmp3)
+    (w / "C_x").mkdir()
+    schlecht_ka = w / "C_x/C-00_kapitelanfang.md"
+    schlecht_ka.write_text(KA.format(t="Kapitelanfang Risiken"), encoding="utf-8")
+    t3 = " | ".join(t for _, t in pf.pruefe_datei(schlecht_ka, w, [], set(), {}).fehler)
+    erwarte("muss 00_kapitelanfang.md heißen" in t3 and "erwartet „Teil C – <Name>“" in t3,
+            f"Kapitelanfang C: Name/Titel nicht erkannt: {t3}")
+    gut_ka = w / "C_x/00_kapitelanfang.md"
+    gut_ka.write_text(KA.format(t="Teil C – Risiken"), encoding="utf-8")
+    b3 = pf.pruefe_datei(gut_ka, w, [], set(), {})
+    erwarte(not b3.fehler and b3.info.get("kapitelanfang"), f"Kapitelanfang C beanstandet: {b3.fehler}")
 
 # Regel 11: öffentliches Repo
 import tempfile  # noqa: E402

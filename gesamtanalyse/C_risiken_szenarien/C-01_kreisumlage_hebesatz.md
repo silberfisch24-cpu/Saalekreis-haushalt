@@ -10,16 +10,15 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Kreisumlage bringt 2027 123,7 Mio. EUR (HH2027_ANL3 S. 3) bei Hebesätzen, die seit 2011 unverändert bei 39, 41 und 45 vom Hundert liegen (HH2027_T1 S. 9; seit 2011: HH2027_ANL3 S. 2, T7 B150). Die übrigen 19 Gemeinden zahlen 2026 96,5 statt 70,0 Mio. EUR wie 2019, je Einwohner 573 statt 410 EUR [R] (T7 Abschnitt 4a, 4b). Ein Hebesatzpunkt bringt 2028 rund 2,6 und 2032 rund 3,3 Mio. EUR [R]; selbst mit Kostendeckel fehlen 2032 noch knapp 15 Punkte bis zum Ausgleich [R] (T19 S5, S6).
+Die Kreisumlage bringt 2027 123,7 Mio. EUR[^q1] bei Hebesätzen, die seit 2011 unverändert bei 39, 41 und 45 vom Hundert liegen[^q2]. Die übrigen 19 Gemeinden zahlen 2026 96,5 statt 70,0 Mio. EUR wie 2019, je Einwohner 573 statt 410 EUR [R] (4b)[^q3]. Ein Hebesatzpunkt bringt 2028 rund 2,6 und 2032 rund 3,3 Mio. EUR [R]; selbst mit Kostendeckel fehlen 2032 noch knapp 15 Punkte bis zum Ausgleich [R] (S6)[^q4].
 
-![Die übrigen 19 Gemeinden zahlen fast jedes Jahr mehr, Leuna schwankt stark](grafiken/C-01_1.svg)
-Quelle: T7 Abschnitt 4a (Festsetzungen 2019–2026, Planung 2027 HH2027_ANL3 S. 3).
+![Die übrigen 19 Gemeinden zahlen fast jedes Jahr mehr, Leuna schwankt stark](grafiken/C-01_1.svg)[^q5]
 
 ## Befund
 
-- Die Last verschiebt sich zu den übrigen Gemeinden: 2019 trugen sie 70 %, 2026 88 % der Kreisumlage [R] (T7 Abschnitt 4a). Leuna zahlte zwischen 10,1 und 85,9 Mio. EUR im Jahr [R].
-- Die Belastungsgrenze nach § 99 Abs. 3 KVG LSA (Mindestausstattung über neun Jahre) ist 2027 eingehalten: Keine Gemeinde hat weniger als drei ausgeglichene Salden (HH2027_ANL3 S. 15). 17 von 20 Gemeinden planen 2027 aber einen negativen Saldo (HH2027_ANL3_ANH2 S. 1); mit jedem Jahr fallen positive Ist-Jahre aus dem Fenster [KI].
-- Für die Jahre der Finanzplanung setzt der Kreis Pauschalwerte an, die um bis zu 16 Mio. EUR neben der späteren Festsetzung lagen [R] (T7 Abschnitt 4a).
+- Die Last verschiebt sich zu den übrigen Gemeinden: 2019 trugen sie 70 %, 2026 88 % der Kreisumlage [R][^q3]. Leuna zahlte zwischen 10,1 und 85,9 Mio. EUR im Jahr [R].
+- Die Belastungsgrenze nach § 99 Abs. 3 KVG LSA (Mindestausstattung über neun Jahre) ist 2027 eingehalten: Keine Gemeinde hat weniger als drei ausgeglichene Salden[^q6]. 17 von 20 Gemeinden planen 2027 aber einen negativen Saldo[^q7]; mit jedem Jahr fallen positive Ist-Jahre aus dem Fenster [KI].
+- Für die Jahre der Finanzplanung setzt der Kreis Pauschalwerte an, die um bis zu 16 Mio. EUR neben der späteren Festsetzung lagen [R][^q3].
 
 ## Fragen an die Verwaltung
 
@@ -28,7 +27,16 @@ Quelle: T7 Abschnitt 4a (Festsetzungen 2019–2026, Planung 2027 HH2027_ANL3 S. 
 
 ## Chancen (Best Case)
 
-- Erst die Aufwandsseite, dann die Umlage (K4 und K2 in Teil 0): Im Best Case genügen 2032 knapp 5 Punkte statt rund 36 ohne Maßnahmen [R] (T19 S6, S6a; siehe C-11). Ein Konsolidierungskonzept, das Eigenleistung und Umlage getrennt ausweist, macht eine maßvolle Erhöhung gegenüber den Gemeinden begründbar [KI].
+- Erst die Aufwandsseite, dann die Umlage (K4 und K2 in Teil 0): Im Best Case genügen 2032 knapp 5 Punkte statt rund 36 ohne Maßnahmen [R] (S6a; siehe C-11)[^q8]. Ein Konsolidierungskonzept, das Eigenleistung und Umlage getrennt ausweist, macht eine maßvolle Erhöhung gegenüber den Gemeinden begründbar [KI].
+
+[^q1]: HH2027_ANL3 S. 3.
+[^q2]: HH2027_T1 S. 9; seit 2011: HH2027_ANL3 S. 2, T7 B150.
+[^q3]: T7 Abschnitt 4a.
+[^q4]: T19 S5.
+[^q5]: T7 Abschnitt 4a (Festsetzungen 2019–2026, Planung 2027 HH2027_ANL3 S. 3).
+[^q6]: HH2027_ANL3 S. 15.
+[^q7]: HH2027_ANL3_ANH2 S. 1.
+[^q8]: T19 S6.
 
 <details><summary>Weitere Details</summary>
 

@@ -32,10 +32,11 @@ KOPF_SPALTEN = ["rechtsbindung", "zuschussbedarf_2027_mio", "hebel_real_mio", "h
 SPALTEN = PLAN_SPALTEN + KOPF_SPALTEN + ["fragen", "datei"]
 PFLICHT_STECKBRIEF = ["id", "teil", "titel", "rechtsbindung", "ampel", "status"]
 PFLICHT_KAPITEL = ["id", "teil", "titel", "status"]
+PFLICHT_ANHANG = PFLICHT_KAPITEL + ["dient"]        # DOKUPRAXIS §8
 BILDER = {".svg", ".png", ".jpg", ".jpeg", ".webp"}
 
 ERLAUBT = {
-    "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "D", "E", "F"],
+    "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "D", "E", "F", "AH"],
     "rechtsbindung": ["echte Pflicht", "Pflicht mit Spielraum", "freiwillig"],
     "ampel": ["grün", "gelb", "rot"],
     "status": ["Entwurf", "QA", "P", "gemergt", "abgenommen"],
@@ -49,7 +50,7 @@ HORIZONT = 2032                            # Zielhorizont der Konsolidierung
 EINLEITUNG = {"1": "1_problemstellung", "2": "2_zielsetzung", "3": "3_leitlinien", "4": "4_handlungsrahmen",
               "5": "5_grundprinzipien", "6": "6_grundannahmen"}         # Einleitungsteil 1–6 (Christian 17.12.2026)
 REIHENFOLGE = "1234560ABCDEF"
-TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien",
+TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "AH": "anhang", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien",
                 "D": "D_einzelanalysen", "E": "E_querschnitt", "F": "F_gesamtdokument"}
 
 
@@ -152,6 +153,10 @@ def pruefe_namen(rel, k, fehler):
             fehler.append(f"{rel}: Dateiname soll `{prod}_<kurzname>.md` lauten (Kleinbuchstaben, ohne Umlaute)")
 
 
+def ist_anhang(k):
+    return als_text(k.get("teil")) == "AH"
+
+
 def ist_kapitelanfang(rel):
     return rel.name == KAPITELANFANG
 
@@ -246,7 +251,12 @@ def baue(ga=GA):
             fehler.append(f"{rel}: id {pid} doppelt (auch {gesehen[pid]})")
             continue
         gesehen[pid] = rel
-        for s in (PFLICHT_STECKBRIEF if ist_steckbrief(k, rel) else PFLICHT_KAPITEL):
+        if ist_anhang(k):
+            if not re.fullmatch(r"AH-\d\d", pid):
+                fehler.append(f"{rel}: id eines Anhangs soll `AH-<nr>` lauten (z. B. AH-01)")
+            if len(rel.parts) != 2:
+                fehler.append(f"{rel}: Anhang gehört direkt nach `anhang/`")
+        for s in (PFLICHT_ANHANG if ist_anhang(k) else PFLICHT_STECKBRIEF if ist_steckbrief(k, rel) else PFLICHT_KAPITEL):
             if not als_text(k.get(s)):
                 fehler.append(f"{rel}: Kopffeld `{s}` fehlt")
         for s, werte in ERLAUBT.items():
@@ -274,7 +284,8 @@ def baue(ga=GA):
         if nrn and nrn != list(range(1, len(nrn) + 1)):
             fehler.append(f"{rel}: Fragen nicht fortlaufend nummeriert ({nrn})")
         z["fragen"], z["datei"] = str(len(fr)), rel.as_posix()
-        if ist_kapitelanfang(rel):
+        if ist_kapitelanfang(rel) or ist_anhang(k):        # keine Diskussionspunkte (DOKUPRAXIS §6, §8)
+            z["dient"] = als_text(k.get("dient"))
             kapitel[pid] = z
         else:
             punkte[pid] = z
@@ -294,7 +305,8 @@ def baue(ga=GA):
         z = punkte[pid]
         return (REIHENFOLGE.find(z["teil"]) if z["teil"] and z["teil"] in REIHENFOLGE else 99, z["th"], z["produkt"], pid)
     zeilen = [punkte[i] for i in sorted(punkte, key=sortkey)]
-    kap = [kapitel[i] for i in sorted(kapitel, key=lambda i: (REIHENFOLGE.find(kapitel[i]["teil"][:1] or "-"), i))]
+    kap = [kapitel[i] for i in sorted(kapitel, key=lambda i: (kapitel[i]["teil"] == "AH",
+                                                              REIHENFOLGE.find(kapitel[i]["teil"][:1] or "-"), i))]
     fehler += fremde_in_grafiken(ga) + pruefe_th_ordner(ga) + tote_verweise(ga)
     return zeilen, kap, fragen, fehler, hinweise
 
@@ -337,7 +349,10 @@ def stand_md(zeilen, kap, fragen, fehler, hinweise):
          "Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).",
          "",
          f"**Kapitelanfänge** (keine Diskussionspunkte): "
-         + (" · ".join(f"{z['id']} {z['status']}" for z in kap) if kap else "noch keine"),
+         + (" · ".join(f"{z['id']} {z['status']}" for z in kap if z["teil"] != "AH") or "noch keine"),
+         "",
+         f"**Anhänge** (keine Diskussionspunkte): "
+         + (" · ".join(f"{z['id']} {z['status']} (dient {z['dient']})" for z in kap if z["teil"] == "AH") or "noch keine"),
          ""]
     if fehler:
         L += ["## Fehler (Ablage, Namen, Kopf, Verweise)", ""] + [f"- {f}" for f in fehler] + [""]

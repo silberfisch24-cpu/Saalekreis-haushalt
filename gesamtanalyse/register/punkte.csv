@@ -3,8 +3,20 @@ id,teil,th,produkt,titel,stufe,paket,fundstellen,rechtsbindung,zuschussbedarf_20
 1-02,1,,,Folgen und Pflicht zum Handeln,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-02_folgen_pflicht.md
 1-03,1,,,Erwartbare Einwände und was die Zahlen dazu sagen,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-03_einwaende.md
 2-01,2,,,"Ziele, Prüfgrößen und Abstand heute",,,,,,,,,,,,Entwurf,,,0,0_einleitung/2_zielsetzung/2-01_ziele.md
+3-01,3,,,Verbindlichkeit in drei Stufen,,,,,,,,,,,,Entwurf,,original,0,0_einleitung/3_leitlinien/3-01_verbindlichkeit.md
+3-02,3,,,Gute Haushaltsführung,,,,,,,,,,,GG1; GG2; GG3; GG4; GG5; GG8; GG9; K1; K2; K3; K4; K5; K6,Entwurf,,teilweise,0,0_einleitung/3_leitlinien/3-02_haushaltsfuehrung.md
+3-03,3,,,Steuerung in vier Stufen,,,,,,,,,,,S1; S2; S3; S4; S5; GG8; GG9,Entwurf,,teilweise,0,0_einleitung/3_leitlinien/3-03_steuerung.md
+3-04,3,,,Leistungen mit Rechtsanspruch,,,,,,,,,,,L1; L2; L3; L4; L5; L6; GG5; GG6; GG7; GG8; GG10,Entwurf,,teilweise,0,0_einleitung/3_leitlinien/3-04_rechtsanspruch.md
+3-05,3,,,Einwände gegen ein Konzept und Antworten,,,,,,,,,,,GG2; GG3; GG5; K5; K6; L5,Entwurf,,teilweise,0,0_einleitung/3_leitlinien/3-05_einwaende.md
+4-01,4,,,Mindestanforderungen an das Konsolidierungskonzept,,,,,,,,,,,GG3; GG4; GG5; GG8; GG9; K1; K4; K5; S1,Entwurf,,original,0,0_einleitung/4_handlungsrahmen/4-01_mindestanforderungen.md
+4-02,4,,,Gute Praxis über das Minimum hinaus,,,,,,,,,,,K3; K5; S1; S2; GG7; GG8; L3,Entwurf,,teilweise,0,0_einleitung/4_handlungsrahmen/4-02_gute_praxis.md
 4-03,4,,,Kreisumlage – was das Recht erlaubt und wie belastbar „nie über 10 Punkte“ ist,,,,,,,,,,,K2; K4; GG1; GG9,Entwurf,,teilweise,0,0_einleitung/4_handlungsrahmen/4-03_kreisumlage_grenze.md
+4-04,4,,,Was nicht trägt,,,,,,,,,,,GG1; GG2; GG3; K2; K4; K6; L6,Entwurf,,teilweise,0,0_einleitung/4_handlungsrahmen/4-04_was_nicht_traegt.md
 5-01,5,,,Grundprinzipien GP1–GP6,,,,,,,,,,,,Entwurf,,teilweise,0,0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md
+6-01,6,,,Rahmen und Kostentrend (Annahmen 1–4),,,,,,,,,,,,Entwurf,,original,1,0_einleitung/6_grundannahmen/6-01_rahmen_trend.md
+6-02,6,,,Einnahmen (Annahmen 5–8),,,,,,,,,,,,Entwurf,,original,2,0_einleitung/6_grundannahmen/6-02_einnahmen.md
+6-03,6,,,Ausgaben (Annahmen 9–13),,,,,,,,,,,,Entwurf,,original,2,0_einleitung/6_grundannahmen/6-03_ausgaben.md
+6-04,6,,,Rechenregeln des Modells (Annahmen 14–18),,,,,,,,,,,,Entwurf,,original,0,0_einleitung/6_grundannahmen/6-04_rechenregeln.md
 0-01,0,,,Maßstab Konsolidierung,voll,0,G3 6; G3 7; G3 8; G6 2.4; G6 2.9; G5 übergreifend 10; ROH 28,,,,,,,,,Entwurf,,teilweise,0,0_massstab/MASSSTAB.md
 0-02,0,,,Drei Rechtsbindungsstufen,kurz,0,G0 K (E-010 E-012); G2 1.1; G2 5.2; G6 3; KONZEPT 2,,,,,,,,,Entwurf,,original,0,0_massstab/RECHTSBINDUNG.md
 0-03,0,,,Vertiefung am PC,kurz,0,G3 6.3; G3 7.3; G3 8.3; G5 übergreifend 10; G6 4 (Daten),,,,,,,,,Entwurf,,teilweise,0,0_massstab/VERTIEFUNG.md

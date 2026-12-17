@@ -14,7 +14,7 @@
 
 1. **Die Rechnungshöfe sagen seit Jahren dasselbe: Das Problem liegt auf der Ausgabenseite, und gehandelt wird zu spät und zu
    halbherzig.** Der Landesrechnungshof Sachsen-Anhalt fordert „Resilienz“, konsequente Kommunalaufsicht und Konsolidierung ohne
-   Scheu; er rügt, dass Konzepte „nicht zeitnah und nicht immer konsequent“ umgesetzt werden [F] (Q1, Q2, Q5).
+   Scheu; er rügte schon 2008, dass Konzepte „nicht zeitnah und nicht immer konsequent“ umgesetzt werden [F] (Q1, Q2, Q5; Zitat aus dem Statement 2008 – korrigiert T23).
 2. **Drei Hebel kehren in fast allen Berichten wieder** [E]: (a) **analytische Bedarfsbemessung** statt Fortschreibung (Stellen
    nach optimierten Abläufen, Jugendhilfe nach Kennzahlen), (b) **bezifferter Pfad mit Berichtspflicht** statt Absichtserklärung,
    (c) **Preise und Verträge prüfen** (Entgelte der Träger, Tarif- und Eingruppierungsfolgen), nicht nur Mengen.
@@ -28,6 +28,26 @@
    wird gesteuert [KI].
 6. **Ableitbare Good-Governance-Praxis** [KI]: *Früh, beziffert, gemessen, öffentlich.* Solange noch keine Schulden da sind, ist der
    Zeitpunkt am günstigsten: Der Kreis kann Strukturen ändern, statt später Sperren und Auflagen zu bekommen. Zehn Regeln dazu in Abschnitt 3.
+
+
+## Quellenstand nach Originalprüfung (T23, 17.12.2026)
+
+> Nachtrag T23: Die tragenden Quellen wurden am 17.12.2026 im Volltext gelesen (Browser auf dem Rechner des Auftraggebers; MI-Hinweise, LRH JB 2024 und Sächsischer RH 2024 durch T20.0, siehe `gesamtanalyse/0_massstab/VERTIEFUNG.md`). Ohne Zeichen = am Original geprüft, ◇ = weiter nur Suchauszug. Der Grenzen-Hinweis oben („Kein Volltext wurde gelesen“) gilt nur noch für die hier mit ◇ markierten Quellen.
+
+| Aussage | Quellenstand | Ergebnis der Prüfung |
+|---|---|---|
+| Kernaussage 1 (Ausgabenseite, Resilienz) | Q1, Q4, Q5 geprüft; Q2, Q3 ◇ | Bestätigt: LRH JB 2024 Teil 3, S. 47–49 (nicht auf steigende Einzahlungen hoffen, Aufgaben kritisch hinterfragen, fünf Handlungsfelder, KLR und Vergleich „zwingend erforderlich“). **Korrektur:** Das Zitat „nicht zeitnah und nicht immer konsequent“ stammt aus dem Statement des Präsidenten vom 04.07.2008 zum Jahresbericht 2007 (S. 7), nicht aus einem aktuellen Bericht. |
+| Kernaussage 3 (RH RLP Personal) | Q8 teilweise (Webseite und FAQ des RH; PDF technisch nicht lesbar); Q7, Q9 ◇ | Bestätigt: Querschnittsprüfung 2022–2025 bei 7 von 24 Landkreisen, 230 Personalbedarfswerte als Orientierungshilfe, vor allem für Querschnitts- und Ordnungsbereiche; keine Werte für Jugend- und Sozialamt erkennbar. Die Zahl „fast 100 Vollzeitkräfte über Bedarf“ bleibt ◇. |
+| Kernaussage 4 (Sächsischer RH, Preis je Fall) | Q12 geprüft (T20.0) | Bestätigt: +26 % je Heimfall in drei Jahren, keine Prüfrechte, „prüfungsfreie Räume“ (JB 2024 Band I, S. 110–114). |
+| Kernaussage 5 (Halle 2026) | Q16 geprüft | Bestätigt: „letztes Absehen“ von einer Beanstandung, Konzept mit „verbindlichen, nachvollziehbaren und wirksamen Maßnahmen“ bis 30.11.2026, externe Analyse HzE bis 30.09.2026, Sperre über 20 Mio. €, Wiederbesetzungssperre bis Ende 2026 (LVwA 04.05.2026). Gleiches Muster bei fast allen Landkreisen 2024–2026 (16 Genehmigungen gelesen). |
+| Abschnitt 1, MI-Hinweise HKK | Q10, Q11 ersetzt durch Original | Erl. 30.09.2024, MBl. LSA 2024 S. 764, geänd. MBl. LSA 2026 S. 183 (Nr. 1.2, 1.3, 2, 2.1, 2.2, 2.2.1.1, 2.2.2), geprüft durch T20.0. |
+| Abschnitt 1.2 „Ausgliederungen mitzählen“ | Q5 geprüft | **Korrektur:** Der Befund im Jahresbericht 2010 (Teil 1, S. 29–33) betrifft die Landesverwaltung, nicht die Kommunen; auf Kreise nur als Analogie übertragbar. |
+| Abschnitt 1.2 und 2, Stadt Burg | Q5 geprüft | **Korrektur der Fundstelle:** Der Befund (für rund zwei Drittel der Stellen keine Bedarfs- und Entwicklungsplanung; 193 Fälle, 75 Beanstandungen) steht im Statement zum Jahresbericht 2006 (01.06.2007, S. 16–18), nicht im Jahresbericht 2010. |
+| Personal: Nichtbesetzen ersetzt keine Wirtschaftlichkeitsbetrachtung | LRH JB 2022 Teil 3 geprüft | Neu am Original: S. 103 (Rechnungsprüfung Landkreis Harz). |
+| Hessischer RH | Q17 (KB 2015), Kreisfinanzbericht 2022 geprüft; Q20, Q21 ◇ | Prüfung 177 betraf 15 kleine Gemeinden, keine Kreise; „Aufwand vor Steuererhöhungen“ steht im Vorwort KB 2015. Kreisfinanzbericht 2022: vorsichtige Planung belastet die Gemeinden (S. 30). |
+| LRH Niedersachsen | Q18 geprüft (Beitrag Pflegekinder) | Bestätigt, siehe T17-Nachtrag. |
+| Sächsischer RH 2017, 2023; LRH MV; gpaNRW; Q14, Q22–Q24 | ◇ | Sächsischer RH technisch nicht lesbar; übrige nicht nachgelesen. |
+
 
 ---
 
@@ -59,8 +79,8 @@
 | Langfristig mit weniger Personal | Sächsischer RH 2023 (Q13) | Kommunalpersonal +10,8 % in 10 Jahren; „dringend geboten, langfristig mit weniger Personal auszukommen“ |
 | Stellenplan-Auslastung offenlegen | Sächsischer RH 2023, Band I (Landesebene, Q13) | Veranschlagung bei Vollauslastung, tatsächliche Auslastung transparent zeigen |
 | Wiederbesetzungssperre | NRW-Leitfaden „Maßnahmen und Verfahren zur Haushaltssicherung“ 2009 (Q14; Geltung unklar) | mind. 12 Monate, wenn Pflichtaufgaben nicht im Kern gefährdet; jede Stelle: Aufgabe entbehrlich? Standard senkbar? |
-| Ausgliederungen mitzählen | LRH LSA 2010 (Q5) | Personal in ausgelagerten Einheiten bei der Gesamtbetrachtung einbeziehen |
-| Personalbedarfsplanung fehlt | LRH LSA, Stadt Burg (Q5) | für rund zwei Drittel der Stellen keine Bedarfs- und Entwicklungsplanung |
+| Ausgliederungen mitzählen | LRH LSA 2010 (Q5; betrifft die Landesverwaltung, für Kreise nur Analogie – korrigiert T23) | Personal in ausgelagerten Einheiten bei der Gesamtbetrachtung einbeziehen |
+| Personalbedarfsplanung fehlt | LRH LSA, Stadt Burg (Q5, Statement 2007 zum JB 2006, S. 16–18 – korrigiert T23) | für rund zwei Drittel der Stellen keine Bedarfs- und Entwicklungsplanung |
 
 ### 1.3 Jugendhilfe
 
@@ -188,7 +208,7 @@ und 7 sind nach den vorliegenden Unterlagen nicht erkennbar umgesetzt; ob Prüfr
 
 ---
 
-## Quellen (Suchauszüge, abgerufen 17.12.2026)
+## Quellen (abgerufen 17.12.2026; Stand der Originalprüfung siehe Abschnitt „Quellenstand“)
 
 - Q1 LRH Sachsen-Anhalt, Jahresbericht 2024 Teil 3 Kommunalbericht – https://lrh.sachsen-anhalt.de/fileadmin/Bibliothek/LRH/Berichte/2024/Endfassung_LRH_JB_2024_3.pdf ; Pressemitteilung https://lrh.sachsen-anhalt.de/detail/neuer-kommunalbericht-veroeffentlicht-1
 - Q2 Behörden Spiegel, „Minus trotz Rekordeinnahmen“, 12.12.2025 – https://www.behoerden-spiegel.de/2025/12/12/minus-trotz-rekordeinnahmen/

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Dasselbe Jahr 2027 erwarteten vier Pläne mit 16 bis 40 Mio. EUR Defizit</title>
-<desc id="d">Jahresergebnis 2027 in den Plänen 2024 bis 2027, Mio. EUR.</desc>
+<desc id="d">Jahresergebnis 2027 in den Plänen 2024 bis 2027, Mio. EUR. Quelle: T9 A5 Abschnitt 3 (analysen/hauptbefunde/out/a5_reihen.csv): HH 2024 KF S. 116, HH 2025 T1 S. 122, HH2026_T1 S. 128, HH2027_T1 S. 120.</desc>
 <rect width="760" height="380" fill="#ffffff"/>
 <line x1="120.0" y1="290.0" x2="640.0" y2="290.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="112.0" y="294.0" font-size="11" fill="#5b6b67" text-anchor="end">−50</text>
@@ -27,6 +27,4 @@
 <text x="575.0" y="308.0" font-size="11.5" fill="#17211f" text-anchor="middle">Plan 2027</text>
 <rect x="533.4" y="60.0" width="83.2" height="161.1" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text x="575.0" y="75.0" font-size="11" fill="#17211f" text-anchor="middle">−35,0</text>
-<text x="20.0" y="353.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: T9 A5 Abschnitt 3 (analysen/hauptbefunde/out/a5_reihen.csv): HH 2024 KF S. 116, HH 2025 T1 S. 122,</text>
-<text x="20.0" y="368.0" font-size="11" fill="#5b6b67" text-anchor="start">HH2026_T1 S. 128, HH2027_T1 S. 120.</text>
 </svg>

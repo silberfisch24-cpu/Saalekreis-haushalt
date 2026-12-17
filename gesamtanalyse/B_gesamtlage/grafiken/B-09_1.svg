@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">17,8 der 41,7 Mio. EUR Mehransatz liegen bei Produkten mit zwei guten Jahren</title>
-<desc id="d">26 Produkte mit Ansatz 2027 weit über dem Ist 2025, gruppiert nach Plan-Ist 2024 und 2025, Mio. EUR.</desc>
+<desc id="d">26 Produkte mit Ansatz 2027 weit über dem Ist 2025, gruppiert nach Plan-Ist 2024 und 2025, Mio. EUR. Quelle: T9 A3 (analysen/hauptbefunde/out/ansaetze_vs_ist.csv, plan_ist_produkte.csv), Ergebnis Z. 25; Ansatz HH2027_T1, Ist 2025 HH2027_T1, Plan-Ist 2024/2025 HH2025_T1/HH2026_T1/HH2027_T1 [R]. Ohne 61111.</desc>
 <rect width="760" height="300" fill="#ffffff"/>
 <rect x="60.0" y="80.0" width="269.7" height="44.0" rx="2" fill="#0072b2"/>
 <text x="195.9" y="108.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">17,8</text>
@@ -15,6 +15,4 @@
 <text x="522.8" y="150.0" font-size="12" fill="#17211f" text-anchor="start">mind. ein Jahr schlechter</text>
 <text x="522.8" y="166.0" font-size="12" fill="#5b6b67" text-anchor="start">6 Produkte</text>
 <text x="60.0" y="64.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">Ansatz 2027 über Ist 2025, 26 Produkte, zusammen 41,7 Mio. EUR</text>
-<text x="20.0" y="273.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: T9 A3 (analysen/hauptbefunde/out/ansaetze_vs_ist.csv, plan_ist_produkte.csv), Ergebnis Z. 25;</text>
-<text x="20.0" y="288.0" font-size="11" fill="#5b6b67" text-anchor="start">Ansatz HH2027_T1, Ist 2025 HH2027_T1, Plan-Ist 2024/2025 HH2025_T1/HH2026_T1/HH2027_T1 [R]. Ohne 61111.</text>
 </svg>

@@ -1,4 +1,9 @@
 id,nr,frage,datei
+6-01,1,"Mit welchen Wachstumsraten für Personal, Jugendhilfe und Soziales rechnet die Verwaltung für 2028–2032, und warum weichen sie vom Ist 2020–2025 ab?",0_einleitung/6_grundannahmen/6-01_rahmen_trend.md
+6-02,1,Mit welcher Gewerbesteuer und Umlagekraft Leunas rechnet die Verwaltung für 2030–2032?,0_einleitung/6_grundannahmen/6-02_einnahmen.md
+6-02,2,Welche Umlagegrundlagen je Gemeinde erwartet sie für 2028?,0_einleitung/6_grundannahmen/6-02_einnahmen.md
+6-03,1,Wie viele Beschäftigte gehen 2028–2032 in Ruhestand oder scheiden befristet aus?,0_einleitung/6_grundannahmen/6-03_ausgaben.md
+6-03,2,Mit welchem Zins rechnet die Kämmerei für Liquiditätskredite 2028–2032?,0_einleitung/6_grundannahmen/6-03_ausgaben.md
 A-01,1,"Kann die Verwaltung den vollständigen Teil I 2024 und den Jahresabschluss 2025 bereitstellen, sobald er festgestellt ist?",A_datenlage/A-01_datenbestand.md
 A-02,1,Bitte die Genehmigungsverfügungen 2020 bis 2025 und die Niederschriften des Finanzausschusses ab August 2026 bereitstellen.,A_datenlage/A-02_luecken_quellen.md
 A-03,1,"Wie erklärt sich der Unterschied von 4,9 Mio. EUR [R] beim Finanzmittelbestand Ende 2023 zwischen Plan 2025 und Jahresabschluss?",A_datenlage/A-03_fehler_planwerk.md
@@ -30,7 +35,7 @@ B-11,2,Bitte das Eckpunktepapier 2022 und den Stand seiner Maßnahmen vorlegen.,
 C-01,1,"Welche Hebesätze legt die Verwaltung der Finanzplanung 2028 bis 2030 zugrunde, und wie wägt sie den Finanzbedarf der Gemeinden nach § 99 Abs. 3 KVG LSA ab?",C_risiken_szenarien/C-01_kreisumlage_hebesatz.md
 C-01,2,Wie viele Gemeinden hätten bei 5 oder 10 Punkten mehr im Neunjahresfenster weniger als drei ausgeglichene Salden?,C_risiken_szenarien/C-01_kreisumlage_hebesatz.md
 C-02,1,"Welche Kreisumlage je Gemeinde liegt dem Ansatz 2028 von 116,0 Mio. EUR zugrunde, und welche Gewerbesteuer Leunas 2026?",C_risiken_szenarien/C-02_leuna_effekt_2028.md
-C-02,2,"Enthält die höhere Schlüsselzuweisung 2028 (26,0 statt 21,0 Mio. EUR, S. 765) bereits den Ausgleich für den Leuna-Rückgang?",C_risiken_szenarien/C-02_leuna_effekt_2028.md
+C-02,2,"Enthält die höhere Schlüsselzuweisung 2028 (26,0 statt 21,0 Mio. EUR; HH2027_T1 S. 765) bereits den Ausgleich für den Leuna-Rückgang?",C_risiken_szenarien/C-02_leuna_effekt_2028.md
 C-03,1,"Wie ist die Schlüsselzuweisung 2028 von 26,0 Mio. EUR berechnet, und welche FAG-Fassung liegt zugrunde?",C_risiken_szenarien/C-03_finanzausgleich.md
 C-04,1,Für welche Aufgaben hat der Kreis einen Mehrbelastungsausgleich nach Art. 87 Abs. 3 Verf LSA geltend gemacht oder geprüft?,C_risiken_szenarien/C-04_konnexitaet.md
 C-04,2,"Welche Gemeinkosten rechnet die Verwaltung den übertragenen Aufgaben zu, wenn sie die Auftragskostenpauschale beurteilt?",C_risiken_szenarien/C-04_konnexitaet.md

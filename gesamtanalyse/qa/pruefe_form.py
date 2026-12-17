@@ -29,7 +29,7 @@ import yaml
 
 REPO = Path(__file__).resolve().parents[2]
 QA = Path(__file__).resolve().parent
-INHALT = ["0_einleitung", "0_massstab", "A_datenlage", "B_gesamtlage", "C_risiken_szenarien",
+INHALT = ["0_einleitung", "0_massstab", "anhang", "A_datenlage", "B_gesamtlage", "C_risiken_szenarien",
           "D_einzelanalysen", "E_querschnitt"]
 
 NICHT_LIEFERUNG = {"qa", "00_steuerung", "register", "werkzeuge"}  # Steuerung T20, Register maschinell
@@ -39,7 +39,7 @@ PFLICHTFELDER = ["id", "teil", "th", "produkt", "titel", "rechtsbindung",
                  "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab",
                  "ampel", "massstab", "status", "pruefstand"]
 EINLEITUNG = {"1", "2", "3", "4", "5", "6"}  # Einleitungsteil 1–6 unter 0_einleitung/<n>_…/ (17.12.2026, #292)
-TEILE = EINLEITUNG | {"0", "A", "B", "C", "D", "E"}
+TEILE = EINLEITUNG | {"0", "A", "B", "C", "D", "E", "AH"}  # AH = Anhang (DOKUPRAXIS §8, #308)
 RECHTSBINDUNG = {"echte Pflicht", "Pflicht mit Spielraum", "freiwillig"}
 AMPEL = {"grün", "gelb", "rot"}
 STATUS = {"Entwurf", "QA", "P", "gemergt", "abgenommen"}
@@ -253,7 +253,18 @@ def pruefe_kopf(b, kopf_roh, text):
             b.F(1, f"Kapitelanfang: Titel „{titel}“ – erwartet „{soll}“ (§6)")
     elif re.search(r"kapitelanfang", b.datei.name, re.I):
         b.F(1, "Datei heißt Kapitelanfang, Kopf-id ist nicht X-00/Dxx-00 (§6)")
-    if teil in EINLEITUNG:
+    if teil == "AH":  # DOKUPRAXIS §8: Anhang statt Ausnahme
+        b.info["anhang_ah"] = str(kopf["id"])
+        if b.datei.parent.name != "anhang":
+            b.F(1, "Ablage: Anhang gehört direkt nach anhang/ (§8)")
+        m = re.fullmatch(r"AH-(\d{2})", str(kopf["id"]))
+        if not m:
+            b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet AH-<nr>, z. B. AH-01 (§8)")
+        elif not re.match(rf"Anhang {int(m.group(1))} – \S|Anhang {m.group(1)} – \S", str(kopf.get("titel", ""))):
+            b.F(1, f"Kopf: titel „{kopf.get('titel', '')}“ – erwartet „Anhang {int(m.group(1))} – …“ (§8)")
+        if not str(kopf.get("dient") or "").strip():
+            b.F(1, "Kopf: Feld dient fehlt (Teil oder id, dem der Anhang dient, §8)")
+    elif teil in EINLEITUNG:
         rel = b.datei.parent
         if not (rel.parent.name == "0_einleitung" and rel.name.startswith(f"{teil}_")):
             b.F(1, f"Ablage: Teil {teil} gehört direkt nach 0_einleitung/{teil}_<name>/")
@@ -389,6 +400,17 @@ def pruefe_svg(b, ziel, alt, wurzel):
             b.F(4, f"{ziel.name}: Farben außerhalb der Palette grafik.py: " + ", ".join(fremd[:6]))
 
 
+def verweise_anhang(befunde, korpus):
+    """§8: Der Hauptteil verweist an einer Stelle auf jeden Anhang (id AH-nn im Text eines anderen Dokuments)."""
+    for b in befunde:
+        ah = b.info.get("anhang_ah")
+        if not ah:
+            continue
+        if not any(ah in p.read_text(encoding="utf-8") for p in korpus
+                   if p.resolve() != b.datei.resolve() and "anhang" not in p.parts):
+            b.P(8, f"Anhang {ah}: kein Hauptdokument verweist darauf (§8: ein Satz oder eine Fußnote im Hauptteil)")
+
+
 def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
     b = Befund(pfad, wurzel)
     text = pfad.read_text(encoding="utf-8")
@@ -430,7 +452,9 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
 
     # Regel 2: Kernaussage
     kern = teile.get("Kernaussage")
-    if kern is None:
+    if b.info.get("anhang_ah"):
+        pass  # §8/§9: Anhang schlank – nur Kopf und Verweis, keine Einleitungs- oder Längenprüfung
+    elif kern is None:
         (b.F if art != "Anhang" else b.P)(2, "Abschnitt „## Kernaussage“ fehlt")
     else:
         kern_text = "\n".join(z for z in kern.splitlines() if not z.lstrip().startswith(("![", "Quelle", "|", "[^")))
@@ -810,6 +834,11 @@ def main(argv=None):
 
     massstab = wurzel / "0_massstab" / "MASSSTAB.md"
     codes = lade_massstab(massstab)
+    # Kürzel aus dem Einleitungsteil (z. B. GP1–GP6 in Teil 5): fett gesetzte Absatz- oder Listenanfänge „**GP1 …**“
+    for d in sorted((wurzel / "0_einleitung").glob("*/*.md")) if (wurzel / "0_einleitung").exists() else []:
+        neu = set(re.findall(r"^\s*(?:[-*]\s+)?\*\*([A-Z]{1,3}\d{1,2})\b", d.read_text(encoding="utf-8"), flags=re.M))
+        if neu:
+            codes = (codes or set()) | neu
     t5 = {}
     t5_pfad = REPO / "data" / "aufgabenart.csv"
     if t5_pfad.exists():
@@ -819,6 +848,7 @@ def main(argv=None):
     begriffe = lade_begriffe()
     befunde = [pruefe_datei(p, wurzel, begriffe, codes, t5) for p in dateien]
     querschnitt(befunde, korpus)
+    verweise_anhang(befunde, korpus)
     if codes is None and any(b.kopf for b in befunde):
         print("Hinweis: 0_massstab/MASSSTAB.md fehlt – Maßstab-Kürzel nur formal geprüft.\n")
 

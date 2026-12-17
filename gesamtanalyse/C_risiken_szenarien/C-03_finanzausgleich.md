@@ -10,11 +10,11 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Schlüsselzuweisung des Landes schwankt mit der Steuerkraft der Gemeinden: 21,9 Mio. EUR 2024, 0 EUR 2025, 21,0 Mio. EUR 2027 und laut Finanzplanung 26,0 Mio. EUR 2028 (HH2027_T1 S. 765; T7 B18–B19). Ein FAG für 2027 liegt nicht vor, das Land kündigt ein Übergangs-FAG für 2027/2028 an (HH2027_T1 S. 27); alle Werte ab 2027 sind vorläufig.
+Die Schlüsselzuweisung des Landes schwankt mit der Steuerkraft der Gemeinden: 21,9 Mio. EUR 2024, 0 EUR 2025, 21,0 Mio. EUR 2027 und laut Finanzplanung 26,0 Mio. EUR 2028[^q1]. Ein FAG für 2027 liegt nicht vor, das Land kündigt ein Übergangs-FAG für 2027/2028 an[^q2]; alle Werte ab 2027 sind vorläufig.
 
 ## Befund
 
-- Fällt die Steuerkraft (Leuna, C-02), steigt die Zuweisung mit zwei Jahren Verzug; über der Bedarfsgrenze fällt sie auf 0, wie 2025 [M] (T7 Abschnitt 5).
+- Fällt die Steuerkraft (Leuna, C-02), steigt die Zuweisung mit zwei Jahren Verzug; über der Bedarfsgrenze fällt sie auf 0, wie 2025 [M][^q3].
 
 ## Fragen an die Verwaltung
 
@@ -23,6 +23,10 @@ Die Schlüsselzuweisung des Landes schwankt mit der Steuerkraft der Gemeinden: 2
 ## Chancen (Best Case)
 
 - Stellungnahme zum Übergangs-FAG gemeinsam mit dem Landkreistag (K6 in Teil 0) [KI].
+
+[^q1]: HH2027_T1 S. 765; T7 B18–B19.
+[^q2]: HH2027_T1 S. 27.
+[^q3]: T7 Abschnitt 5.
 
 <details><summary>Weitere Details</summary>
 

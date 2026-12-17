@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Haushalte seit 2020 erfasst, Lücken bei Produkten 2021–2024 und Genehmigungen</title>
-<desc id="d">Matrix Datenbestand je Haushaltsjahr 2019–2027 und Unterlage: voll erfasst, teilweise, fehlt.</desc>
+<desc id="d">Matrix Datenbestand je Haushaltsjahr 2019–2027 und Unterlage: voll erfasst, teilweise, fehlt. Quelle: db/haushalt_2020–2026.sqlite, db/haushalt.sqlite (2027), data/ja/ja_eckwerte.csv, raw/pdf, data/texte; Erfassungsberichte data/hh2020–hh2023, data/ja/README.md. Stand 17.12.2026.</desc>
 <rect width="760" height="390" fill="#ffffff"/>
 <text x="249.0" y="60.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2019</text>
 <text x="307.0" y="60.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2020</text>
@@ -137,6 +137,4 @@
 <rect x="351.2" y="311.0" width="16.0" height="14.0" rx="2" fill="#ffffff" stroke="#d5dedb" stroke-width="1.5"/>
 <text x="359.2" y="322.0" font-size="11" fill="#5b6b67" text-anchor="middle" font-weight="600">–</text>
 <text x="373.2" y="322.0" font-size="11.5" fill="#17211f" text-anchor="start">gibt es nicht / noch nicht</text>
-<text x="20.0" y="363.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: db/haushalt_2020–2026.sqlite, db/haushalt.sqlite (2027), data/ja/ja_eckwerte.csv, raw/pdf, data/texte;</text>
-<text x="20.0" y="378.0" font-size="11" fill="#5b6b67" text-anchor="start">Erfassungsberichte data/hh2020–hh2023, data/ja/README.md. Stand 17.12.2026.</text>
 </svg>

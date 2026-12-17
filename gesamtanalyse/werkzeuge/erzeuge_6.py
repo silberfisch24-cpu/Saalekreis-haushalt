@@ -1,0 +1,350 @@
+#!/usr/bin/env python3
+"""T19 – Daten und Grafiken für Teil 6 „Grundannahmen der Modellzahlen“ der Gesamtanalyse.
+
+Rechnet nichts neu, was das Szenariomodell schon rechnet: lädt analysen/szenarien/erzeuge_t19.py (gemergt, PR #258)
+einmal, verändert je Annahme genau einen Wert und rechnet das Modell nach. So entsteht die Empfindlichkeit jeder
+Annahme: Wie verschiebt sich das Ergebnis 2032 und das Eigenkapital Ende 2032, wenn die Annahme anders ausfällt?
+
+Bezugsrechnung ist B1-a: korrigierte Planung ohne Maßnahmen (Kosten nach Ist-Trend 2020–2025, Einnahmen „wie bisher“).
+Teil 6 enthält keine Maßnahmen (Vorgabe T20, 17.12.2026 20:23); Hebelregeln stehen in Teil 5.
+
+Außerdem: daten/6-ZAHLEN.json mit den Modellzahlen für Teil 1 und 2 (B0, B1 a/b/c, Eigenkapitalpfad,
+Ausgleichspfad, Kreisumlagepunkte) – Lieferung an T20.AB. Das Zielpaket (Maßnahmen, später Teil C) steht dort nur
+als Datensatz und wird in Teil 6 nicht verwendet.
+
+Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_6.py
+Schreibt: gesamtanalyse/0_einleitung/6_grundannahmen/{daten,grafiken}/
+Exit 1, wenn eine Gegenprobe gegen die Ausgabe des Szenariomodells scheitert.
+"""
+import contextlib
+import copy
+import csv
+import io
+import runpy
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import grafik as g  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[2]
+MODELL = ROOT / "analysen" / "szenarien" / "erzeuge_t19.py"
+ZIEL = ROOT / "gesamtanalyse" / "0_einleitung" / "6_grundannahmen"
+VON = "gesamtanalyse/werkzeuge/erzeuge_6.py"
+J = range(2028, 2033)
+FEHLER = []
+
+
+def pruefe(name, ok, detail=""):
+    if not ok:
+        FEHLER.append(f"{name}: {detail}")
+
+
+def r(x, nk=2):
+    return None if x is None else round(x, nk)
+
+
+# ------------------------------------------------------------------ Modell laden (schreibt nur seine eigenen, unveränderten Ausgaben)
+with contextlib.redirect_stdout(io.StringIO()):
+    _g = runpy.run_path(str(MODELL))
+M = _g["b1"].__globals__          # echte Modul-Globals: Änderungen hier wirken in den Modellfunktionen
+BEST_B = list(M["BEST"].values())[1]
+SICHER = {k: copy.deepcopy(M[k]) for k in ("A", "RATE", "LIN_NSR", "ziel_abbau", "basis_h4", "ZIEL_LUECKE")}
+
+
+def zuruecksetzen():
+    for k, v in SICHER.items():
+        if isinstance(v, dict):
+            M[k].clear()
+            M[k].update(copy.deepcopy(v))
+        else:
+            M[k] = v
+    M["_NSR_PLAN"] = False
+    M["SZ"] = {s: M["b1"](s) for s in "abc"}
+
+
+def zielpaket(s, d=0.02, pkt=10, v=BEST_B, extra=None):
+    """Ergebnis je Jahr: Best Case v, Zuschussbedarf TH 01–09 höchstens +d/J, Kreisumlage +pkt Punkte ab 2028.
+    Gleiche Rechnung wie best_case() im Modell, zusätzlich mit Kreisumlagepunkten und optionaler Mehreinnahme."""
+    out, mehr = {}, 0.0
+    for j in J:
+        n = j - 2027
+        niveau = v["regenschirm"] * (M["basis_h4"] - M["basis_h1"]) + v["frei"] * M["basis_frei_bc"]
+        if v["stellen2022"]:
+            niveau += M["abbau_stellen"](n) * M["EUR_JE_STELLE"]
+        zus = (M["Z27"] - niveau) * (1 + d) ** n - (M["gebuehren_ziel"](j) * (1 - v["frei"]) if v["gebuehr"] else 0.0)
+        zus = min(zus, M["zuschuss_fach"](s, j))
+        dck = M["SZ"][s][j]["Z10X"] - M["SZ"][s][j]["P10"] + pkt * M["punkt"](s, j) + (extra or {}).get(j, 0.0)
+        e = dck - zus - M["A"]["zins_kassenkredit"] * max(mehr, 0)
+        mehr += M["erg_b0"](j) - e
+        out[j] = e
+    return out
+
+
+def ek(erg_ab_2028):
+    return M["ek_pfad"]({j: (M["erg_b0"](j) if j <= 2027 else erg_ab_2028[j]) for j in range(2026, 2033)})
+
+
+def kennzahlen(s="a", extra=None):
+    """B1 ohne Maßnahmen: Ergebnis 2032, Eigenkapital Ende 2032, erstes Jahr mit negativem Eigenkapital.
+    extra = Mehreinnahme je Jahr (direkt, ohne Zinseffekt)."""
+    b1 = {j: M["SZ"][s][j]["ERG"] + (extra or {}).get(j, 0.0) for j in J}
+    ekb1 = ek(b1)
+    return {"erg_2032": b1[2032], "ek_2032": ekb1[2032],
+            "ek_negativ_ab": min((j for j in J if ekb1[j] < 0), default=None)}
+
+
+# ------------------------------------------------------------------ Varianten je Annahme
+def v_rate(block, dp):
+    def f():
+        M["RATE"][block] += dp
+    return f
+
+
+def v_alle(dp):
+    def f():
+        for b in ("PERS", "NS07", "NS06"):
+            M["RATE"][b] += dp
+    return f
+
+
+def v_trend_2021():
+    B = M["B"]
+    for b in ("PERS", "NS07", "NS06"):
+        M["RATE"][b] = M["cagr"](B[2021][b], B[2025][b], 4)
+    M["LIN_NSR"] = (B[2025]["NSR"] - B[2021]["NSR"]) / 4
+
+
+def v_A(schluessel, wert):
+    def f():
+        M["A"][schluessel] = wert
+    return f
+
+
+def v_nsr_plan():
+    M["_NSR_PLAN"] = True
+
+
+geb_basis = M["basis_geb"]   # Gebühren (Zeile 4) TH 01–09 ohne Abfall und Ausnahmen, Plan 2027
+GEB_PLUS = {j: geb_basis * (1.02 ** (j - 2027) - 1) for j in J}
+
+# (Annahme-Nr., Bezeichnung, Änderung, Szenario, Mehreinnahme, Paketparameter)
+# (Annahme-Nr., Bezeichnung, Änderung, Szenario, Mehreinnahme, Leuna-Abweichung ab 2030)
+VARIANTEN = [
+    (4, "Personal wächst 1 Prozentpunkt schneller", v_rate("PERS", 0.01), "a", None, None),
+    (4, "Personal wächst 1 Prozentpunkt langsamer", v_rate("PERS", -0.01), "a", None, None),
+    (4, "Jugendhilfe (TH 07) wächst 1 Prozentpunkt schneller", v_rate("NS07", 0.01), "a", None, None),
+    (4, "Soziales (TH 06) wächst 1 Prozentpunkt schneller", v_rate("NS06", 0.01), "a", None, None),
+    (4, "alle drei Blöcke 1 Prozentpunkt schneller", v_alle(0.01), "a", None, None),
+    (4, "alle drei Blöcke 1 Prozentpunkt langsamer", v_alle(-0.01), "a", None, None),
+    (4, "Trendbasis 2021–2025 statt 2020–2025", v_trend_2021, "a", None, None),
+    (4, "übrige Bereiche wie Plan statt Trend", v_nsr_plan, "a", None, None),
+    (5, "Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer", None, "b", None, None),
+    (5, "Einnahmen c: wie b, übrige Gemeinden −5 %", None, "c", None, None),
+    (6, "Kreisumlage Leuna ab 2030 5 Mio. höher", None, "a", None, +5.0),
+    (6, "Kreisumlage Leuna ab 2030 5 Mio. niedriger", None, "a", None, -5.0),
+    (6, "Kreisumlage Leuna 2028 nach Leunas eigenem Plan", v_A("leuna_ku_2028", SICHER["A"]["leuna_ku_2028_leunaplan"]),
+     "a", None, None),
+    (7, "Gebühren steigen jährlich um 2 % statt konstant", None, "a", GEB_PLUS, None),
+    (11, "Kassenkreditzins 5 % statt 3 %", v_A("zins_kassenkredit", 0.05), "a", None, None),
+    (11, "Kassenkreditzins 2 % statt 3 %", v_A("zins_kassenkredit", 0.02), "a", None, None),
+]
+
+
+def rechne_varianten(basis):
+    zeilen = []
+    for nr, name, aend, s, extra, leuna in VARIANTEN:
+        zuruecksetzen()
+        if leuna is not None:
+            M["A"]["leuna_ku_ab2030_a"] = SICHER["A"]["leuna_ku_ab2030_a"] + leuna
+        if aend:
+            aend()
+        M["SZ"] = {x: M["b1"](x, nsr_plan=M.get("_NSR_PLAN", False)) for x in "abc"}
+        k = kennzahlen(s, extra)
+        zeilen.append({"annahme": nr, "variante": name, "erg_2032": r(k["erg_2032"]), "ek_2032": r(k["ek_2032"]),
+                       "ek_negativ_ab": k["ek_negativ_ab"],
+                       "delta_erg_2032": r(k["erg_2032"] - basis["erg_2032"]),
+                       "delta_ek_2032": r(k["ek_2032"] - basis["ek_2032"])})
+    zuruecksetzen()
+    return zeilen
+
+
+# ------------------------------------------------------------------ Prognosefehler der Trendmethode (Rückrechnung)
+def rueckrechnung():
+    """Trend 2020–2023 auf 2025 fortgeschrieben gegen Ist 2025: so groß war der Fehler der Methode zuletzt."""
+    B, out = M["B"], {}
+    for b, name in (("PERS", "Personal"), ("NS07", "Jugendhilfe TH 07"), ("NS06", "Soziales TH 06")):
+        rate = M["cagr"](abs(B[2020][b]), abs(B[2023][b]), 3)
+        prog = abs(B[2023][b]) * (1 + rate) ** 2
+        ist = abs(B[2025][b])
+        out[name] = {"trend_2020_2023_pct": r(rate * 100), "prognose_2025": r(prog), "ist_2025": r(ist),
+                     "fehler_mio": r(prog - ist), "wachstum_ist_2023_2025_pct": r(((ist / abs(B[2023][b])) ** 0.5 - 1) * 100)}
+    out["summe_fehler_mio"] = r(sum(v["fehler_mio"] for v in out.values()))
+    return out
+
+
+def belege_bloecke():
+    """Belege der Ist-Blöcke 2020 und 2025 (Teilergebnispläne, Zeilen 10 und 18)."""
+    return sorted({M["BELEG"][k] for k in M["BELEG"] if k[0] in (2020, 2021, 2025)})
+
+
+# ------------------------------------------------------------------ Modellzahlen für Teil 1 und 2 (an T20.AB)
+def modellzahlen():
+    jahre = list(range(2025, 2033))
+    out = {"einheit": "Mio. EUR", "vorzeichen": "Ergebnis: + Überschuss, − Fehlbetrag",
+           "kennzeichnung": "[M] Modell T19 (B0 = Plan HH 2027 mit Finanzplanung, 2031/32 fortgeschrieben; "
+                            "B1 = korrigiert nach Ist-Trend 2020–2025); 2025 = Ist vorläufig",
+           "b0_ergebnis": {j: r(M["erg_b0"](j)) for j in jahre},
+           "b0_eigenkapital": {j: r(v) for j, v in M["ek_pfad"]({j: M["erg_b0"](j) for j in range(2026, 2033)}).items()},
+           "ausgleichspfad": {j: r(M["pfad_ziel"](j)) for j in range(2027, 2033)},
+           "eigenkapital_ende_2025": M["EK_2025"], "haushaltsreste_2025": M["HH_RESTE_2025"],
+           "belege": {"eigenkapital_ende_2025": "HH2027_T1 S. 22", "haushaltsreste_2025": "HH2027_T1 S. 92",
+                      "umlagegrundlagen_2027": "HH2027_ANL3 S. 3", "ergebnis_2027_plan": "HH2027_T1 S. 120"},
+           "szenarien": {}}
+    for s, name in (("a", "Einnahmen wie bisher"), ("b", "Leuna dauerhaft 20 Mio. weniger Gewerbesteuer"),
+                    ("c", "wie b, übrige Gemeinden −5 %")):
+        b1 = {j: M["SZ"][s][j]["ERG"] for j in jahre}
+        ekb1 = ek({j: b1[j] for j in J})
+        zp = zielpaket(s)
+        ekzp = ek(zp)
+        pk = {j: M["punkt"](s, j) for j in J}
+        out["szenarien"][s] = {
+            "name": name,
+            "b1_ergebnis": {j: r(v) for j, v in b1.items()},
+            "b1_eigenkapital": {j: r(v) for j, v in ekb1.items()},
+            "kreisumlage": {j: r(M["SZ"][s][j]["KU"]) for j in range(2027, 2033)},
+            "mio_je_hebesatzpunkt": {j: r(v) for j, v in pk.items()},
+            "luecke_zum_ausgleichspfad": {j: r(M["pfad_ziel"](j) - b1[j]) for j in J},
+            "punkte_fuer_ausgleichspfad": {j: r(max(0.0, M["pfad_ziel"](j) - b1[j]) / pk[j], 1) for j in J},
+            "punkte_fuer_ausgleich": {j: r(max(0.0, -b1[j]) / pk[j], 1) for j in J},
+            "zielpaket_ergebnis": {j: r(v) for j, v in zp.items()},
+            "zielpaket_eigenkapital": {j: r(v) for j, v in ekzp.items()},
+        }
+    out["zielpaket"] = {"massnahmen": "Best Case B: Stellen bis 2032 auf Stand 2022 (nur Abgänge), Regenschirm −10 % auf "
+                                      "Sach- und Transferbedarf außerhalb echter Pflicht, freiwillige Leistungen −50 %, "
+                                      "Entgelte nach Zieldeckung",
+                        "kostendeckel_pct": 2, "kreisumlage_punkte_ab_2028": 10}
+    return out
+
+
+# ------------------------------------------------------------------ Gegenproben gegen die Modellausgabe
+def gegenproben():
+    with open(ROOT / "analysen" / "szenarien" / "out" / "t19_szenarien.csv", encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh, delimiter=";"))
+    n = 0
+    for row in rows:
+        s = row.get("szenario", "").replace("B1-", "")
+        if s in ("a", "b", "c") and row.get("jahr", "").isdigit() and int(row["jahr"]) in J:
+            soll = float(row["ergebnis"])
+            ist = M["SZ"][s][int(row["jahr"])]["ERG"]
+            pruefe(f"B1-{s} {row['jahr']}", abs(soll - ist) < 0.01, f"{ist:.3f} ≠ {soll:.3f}")
+            n += 1
+    pruefe("Gegenprobe B1 gefunden", n >= 15, f"nur {n} Zeilen")
+    # Best Case B unter 2 % ohne Punkte = best_case() des Modells
+    bc = M["best_case"](BEST_B, 0.02, "a")
+    zp0 = zielpaket("a", pkt=0)
+    for j in J:
+        pruefe(f"Best Case B {j}", abs(bc[j] - zp0[j]) < 1e-6, f"{zp0[j]:.3f} ≠ {bc[j]:.3f}")
+
+
+# ------------------------------------------------------------------ Grafik: Empfindlichkeit (Balken nach links/rechts)
+def grafik_empfindlichkeit(zeilen, schluessel, titel, beschreibung, quelle, pid, n, bezug):
+    zeilen = sorted([z for z in zeilen if z[schluessel] is not None and abs(z[schluessel]) >= 0.05],
+                    key=lambda z: -abs(z[schluessel]))[:12]
+    h = 40 + 26 * len(zeilen) + 50
+    svg = g.Svg(titel, beschreibung, b=900, h=h)
+    links, rechts, oben = 420, 860, 40
+    vmax = max(abs(z[schluessel]) for z in zeilen)
+    schritt = g.schritt_fuer(0, vmax)
+    grenze = -(-(vmax * 1.15) // schritt) * schritt   # Platz für die Beschriftung am Balkenende
+    mitte = (links + rechts) / 2
+    x = lambda v: mitte + (rechts - links) / 2 * v / grenze
+    unten = oben + 26 * len(zeilen)
+    t = -grenze
+    while t <= grenze + 1e-9:
+        svg.linie(x(t), oben - 4, x(t), unten, g.RASTER)
+        svg.text(x(t), unten + 14, g.de(t, 0, vz=t != 0), 11, g.GEDAEMPFT, "middle")
+        t += schritt
+    svg.linie(x(0), oben - 6, x(0), unten, g.TEXT, 1.2)
+    svg.text(rechts, unten + 30, f"Mio. EUR gegenüber {bezug}", 11, g.GEDAEMPFT, "end")
+    for i, z in enumerate(zeilen):
+        yy = oben + i * 26
+        v = z[schluessel]
+        svg.text(links - 10, yy + 16, f"({z['annahme']}) {z['variante']}", 11.5, g.TEXT, "end")
+        farbe = g.GUT if v > 0 else g.SCHLECHT
+        svg.rect(min(x(0), x(v)), yy + 5, abs(x(v) - x(0)), 16, farbe, rx=0)
+        svg.text(x(v) + (5 if v > 0 else -5), yy + 17, g.de(v, 1, vz=True), 11.5, g.TEXT, "start" if v > 0 else "end", 600)
+    # Quelle steht als Fußnote im Dokument (DOKUPRAXIS §7, Christian 17.12.2026 21:14), nicht im Bild
+    svg.schreibe(ZIEL / "grafiken" / f"{pid}_{n}.svg")
+
+
+# ------------------------------------------------------------------ Ausgabe
+def main():
+    zuruecksetzen()
+    gegenproben()
+    basis = kennzahlen("a")
+    zeilen = rechne_varianten(basis)
+    zuruecksetzen()
+    A = M["A"]
+    quelle = ("Quelle: Szenariomodell T19 [M]; Basis HH 2027 (HH2027_T1), Ist 2020–2025 aus Teilergebnisplänen; "
+              "Szenario a.", "Je Balken wird genau eine Annahme verändert, alles andere bleibt gleich.")
+    grafik_empfindlichkeit(zeilen, "delta_erg_2032",
+                           "Der Kostentrend verschiebt das Ergebnis 2032 am stärksten, die Einnahmen um bis zu 15 Mio.",
+                           "Veränderung des Ergebnisses 2032 der korrigierten Planung ohne Maßnahmen je veränderter Annahme",
+                           quelle, "6-00", 1, "B1 ohne Maßnahmen (Ergebnis 2032)")
+    gemeinsam = {"bezug_b1_a": {k: r(v) if isinstance(v, float) else v for k, v in basis.items()},
+                 "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert"}
+    teil = lambda nrn: [z for z in zeilen if z["annahme"] in nrn]
+    g.speichere(ZIEL, "6-00", {**gemeinsam, "empfindlichkeit": zeilen}, erzeugt_von=VON)
+    g.speichere(ZIEL, "6-01", {**gemeinsam,
+                               "fehlbetrag_2027_plan": r(M["erg_b0"](2027)),
+                               "ausgleichspfad": {j: r(M["pfad_ziel"](j)) for j in range(2027, 2033)},
+                               "luecke_zum_pfad_b1_a": {j: r(M["pfad_ziel"](j) - M["SZ"]["a"][j]["ERG"]) for j in J},
+                               "trend_pct": {k: r(v * 100) for k, v in M["RATE"].items()},
+                               "trend_uebrige_mio_je_jahr": r(M["LIN_NSR"]),
+                               "trend_2021_2025_pct": {b: r(M["cagr"](M["B"][2021][b], M["B"][2025][b], 4) * 100)
+                                                       for b in ("PERS", "NS07", "NS06")},
+                               "rueckrechnung_trend_2020_2023_auf_2025": rueckrechnung(),
+                               "bloecke_ist": {j: {k: r(v) for k, v in M["B"][j].items()} for j in range(2020, 2026)},
+                               "belege_bloecke": belege_bloecke(),
+                               "empfindlichkeit": teil((1, 2, 3, 4))}, erzeugt_von=VON)
+    g.speichere(ZIEL, "6-02", {**gemeinsam,
+                               "leuna_ku_2027": r(M["leu"][2027][0]),
+                               "leuna_ku_2028": A["leuna_ku_2028"], "leuna_ku_2028_leunaplan": A["leuna_ku_2028_leunaplan"],
+                               "leuna_ku_2029": A["leuna_ku_2029"], "leuna_ku_ab2030": r(A["leuna_ku_ab2030_a"]),
+                               "leuna_ku_reihe": {j: r(M["leu"][j][0]) for j in range(2019, 2028)},
+                               "leuna_minus_b": r(A["leuna_gewst_minus_b"] * A["ku_je_gewst"]),
+                               "uebrige_wachstum_pct": r(A["wachstum_uebrige19"] * 100), "uebrige_minus_c_pct": 5,
+                               "gebuehren_basis_2027": r(geb_basis),
+                               "belege": {"leuna_ku_2028": "Antwort Kämmerei 07.12.2026",
+                                          "leuna_ku_2029": "Haushaltsplanung Stadt Leuna (Steuerjahr 2027)",
+                                          "leuna_reihe": "Kreisumlage je Gemeinde 2019–2027 (Haushaltspläne, Anlage Kreisumlage)",
+                                          "umlagegrundlagen_2027": "HH2027_ANL3 S. 3"},
+                               "empfindlichkeit": teil((5, 6, 7, 8))}, erzeugt_von=VON)
+    g.speichere(ZIEL, "6-03", {**gemeinsam,
+                               "stellen": {j: {"stellen": s[0], "besetzt": s[1]} for j, s in M["STELLEN"].items()},
+                               "stellen_beleg": "HH2025_T1 S. 33; HH2027_T1 S. 38",
+                               "stellen_2027_ueber_2022": r(SICHER["ziel_abbau"], 1),
+                               "abgaenge_je_jahr_bei_4pct": r(A["fluktuation"] * M["BES27"], 1),
+                               "zins_kassenkredit_pct": A["zins_kassenkredit"] * 100,
+                               "zins_b1_a": {j: r(M["SZ"]["a"][j]["ZINS"]) for j in J},
+                               "basis_echte_pflicht_2027": r(M["basis_pflicht"]),
+                               "echte_pflicht_produkte": len(M["ECHTE_PFLICHT"]),
+                               "empfindlichkeit": teil((9, 10, 11, 12, 13))}, erzeugt_von=VON)
+    g.speichere(ZIEL, "6-04", {**gemeinsam,
+                               "eigenkapital_ende_2025": M["EK_2025"], "haushaltsreste_2025": M["HH_RESTE_2025"],
+                               "umlagegrundlagen_2027": r(M["UMLAGEGRUNDLAGEN_2027"]),
+                               "mio_je_hebesatzpunkt_b1_a": {j: r(M["punkt"]("a", j)) for j in J},
+                               "b0_fortschreibung_2031_2032": "jeder Block mit seiner Veränderung 2029→2030",
+                               "belege": {"eigenkapital_ende_2025": "HH2027_T1 S. 22",
+                                          "haushaltsreste_2025": "HH2027_T1 S. 92",
+                                          "umlagegrundlagen_2027": "HH2027_ANL3 S. 3"}}, erzeugt_von=VON)
+    g.speichere(ZIEL, "6-ZAHLEN", modellzahlen(), erzeugt_von=VON)
+    if FEHLER:
+        print("Gegenproben gescheitert:\n  " + "\n  ".join(FEHLER))
+        sys.exit(1)
+    print(f"Teil 6: {len(zeilen)} Varianten, Bezug B1-a 2032 {basis['erg_2032']:.1f}, EK Ende 2032 {basis['ek_2032']:.1f}")
+
+
+if __name__ == "__main__":
+    main()

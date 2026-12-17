@@ -16,6 +16,21 @@ Quelle: HH2027_ANL3_ANH2 S. 1 (Salden der Gemeinden 2019–2027); HH2027_ANL3 S.
 
 ## Welche Grenzen das Recht setzt
 
+- **Mindestausstattung:** höchstens 5 von 20 Gemeinden dürfen durch die Festsetzung im Neunjahresfenster unter drei ausgeglichene Jahre fallen, keine darf nur Defizitjahre haben [R].[^2]
+- **Gleichrang:** Gleicht der Kreis aus, während viele Gemeinden ins Defizit fallen, muss er das gesondert begründen.[^5]
+- **Vorrang:** Erhöhen darf der Kreis erst, wenn er andere Wege zum Ausgleich angemessen ausgeschöpft hat (K4) [R].[^2]
+- **Gegendruck:** Der Kreis muss sein Defizit möglichst gering halten; Aufsicht und Land erwarten, dass er die Umlage nutzt.[^3][^9]
+
+## Was das für „nie über 10 Punkte“ heißt
+
+10 Punkte bringen 2028 rund 25,6 Mio. EUR, 141 EUR je Einwohner [M].[^11] Entscheidend ist der Zeitpunkt: Auf einmal ab 2028 fallen 2030 sieben Gemeinden unter die Grenze, ab 2030 oder in Stufen (+4/+7/+10 bis 2032) höchstens vier [M]. Die Rechnung hängt an den Ist-Ergebnissen der Gemeinden; ihre Pläne sind deutlich pessimistischer [M].
+
+**Bewertung.** Die 10 Punkte sind keine Rechtsgrenze, sondern eine Obergrenze, die der Kreistag sich selbst setzt und jedes Jahr mit aktuellen Gemeindedaten neu begründen muss. Gegenüber den Gemeinden trägt sie mit gestuftem Pfad und einem Konsolidierungskonzept, das die Eigenleistung getrennt ausweist (K2); gegenüber der Aufsicht nur, wenn der Kreis vorher beschlossene Aufwandsmaßnahmen vorweist [KI].
+
+<details><summary>Weitere Details</summary>
+
+### Rechtliche Grenzen im Einzelnen
+
 **1. Mindestausstattung der Gemeinden (absolute Grenze).** Nach § 99 Abs. 3 KVG LSA (gültig seit Juli 2025) gilt sie als gewahrt, wenn im Festsetzungsjahr und den acht Jahren davor höchstens ein Viertel der Gemeinden durch die Festsetzung weniger als drei ausgeglichene Salden aus laufender Verwaltungstätigkeit hat und keine Gemeinde nur unausgeglichene [R].[^2] Für den Saalekreis heißt das: höchstens 5 von 20 Gemeinden. Das Gesetz übernimmt damit die Linie des OVG LSA: Maßgeblich ist der Querschnitt, nicht die schwächste Gemeinde; ein einzelnes schlechtes Jahr verletzt die Mindestausstattung nicht, erst eine strukturelle, dauerhafte Unterfinanzierung.[^3]
 
 **2. Gleichrang und Begründungslast (relative Grenze).** Der Kreis darf seinen Bedarf nicht vorrangig decken und seine Unterfinanzierung nicht einfach an die Gemeinden weitergeben.[^4] Solange es dem Kreis schlechter geht als der Durchschnittsgemeinde, ist eine hohe Umlage vertretbar.[^3] Gleicht der Kreis dagegen aus, während etwa die Hälfte der Gemeinden ins Defizit fällt, braucht er zusätzliche, offengelegte Gründe; der Verweis auf die Mindestausstattung oder auf niedrigere Sätze anderer Kreise genügt dann nicht.[^5] Eine feste Zahl defizitärer Gemeinden, ab der das gilt, gibt es nicht; schon wenige Gemeinden mit sehr hohen Defiziten können genügen.[^6]
@@ -26,16 +41,13 @@ Quelle: HH2027_ANL3_ANH2 S. 1 (Salden der Gemeinden 2019–2027); HH2027_ANL3 S.
 
 **Gegendruck nach oben.** Die Grenze wirkt nicht nur gegen eine Erhöhung. Der Kreis muss sein Defizit so gering wie möglich halten und darf die Umlage bis an die Leistungsfähigkeit der Gemeinden ausschöpfen; er muss sich nicht selbst verschulden, damit alle Gemeinden ausgleichen.[^3] Das Land darf im Finanzausgleich unterstellen, dass die Kreise ihre Umlagemöglichkeiten nutzen.[^9] Kredite sind nur zulässig, wenn keine andere Finanzierung möglich ist [R].[^2] Die Aufsicht verlangt bereits ein Konsolidierungskonzept spätestens mit dem Haushalt 2027 und prüft jede Kreditermächtigung gesondert nach §§ 108, 99 KVG LSA [R].[^10] Die Praxis des Landesverwaltungsamts 2026 zeigt beide Seiten: Es genehmigte Erhöhungen, wenn der Kreis die Interessen der Gemeinden erkennbar abgewogen hatte (Salzlandkreis von 36,65 auf 38,22 %, Harz von 38,9 auf 40,5 %, Burgenlandkreis differenziert), und verband defizitäre Haushalte regelmäßig mit einer Haushaltssperre mit beziffertem Verbesserungsziel [R].[^12] Die Sätze anderer Kreise sind dabei kein Maßstab für den Saalekreis.[^5] Ein dauerhaft defizitärer Kreis mit unveränderten Sätzen seit 2011 (HH2027_ANL3 S. 2) muss deshalb begründen, warum er die Umlage nicht erhöht; der Spielraum nach oben ist rechtlich größer als 10 Punkte [KI].
 
-## Was das für „nie über 10 Punkte“ heißt
+### Folgen für 10 Punkte im Einzelnen
 
 - **Größenordnung.** 10 Punkte bringen 2028 rund 25,6 Mio. EUR, das sind 141 EUR je Einwohner; auf die Grundlagen 2027 gerechnet wären es 23,2 % mehr als die Kreisumlage 2027 von 123,7 Mio. EUR (HH2027_ANL3 S. 3) [M].[^11] Die Abschöpfungsquote stiege von 40,76 % (2018–2025, HH2027_ANL3 S. 5) auf rund 50 %, bei Leuna von 51,5 % auf rund 63 % [M].
 - **Zeitpunkt entscheidet, nicht nur die Höhe.** Weil jedes Jahr ein Jahr aus dem Neunjahresfenster fällt, wirkt eine frühe Erhöhung über viele Fenster. Mit 10 Punkten ab 2028 fallen 2030 sieben Gemeinden unter drei ausgeglichene Jahre, davon fünf durch die Erhöhung [M]. Mit 5 Punkten ab 2028 und 10 ab 2030 sind es 2030 vier, 2032 sechs. Mit 10 Punkten erst ab 2030 oder in Stufen (+4 ab 2028, +7 ab 2030, +10 ab 2032) bleiben es bis 2032 höchstens vier [M].
 - **Gleichrang 2028.** Bei Fortschreibung auf Ist-Niveau hätten 2028 ohne Erhöhung 2, mit 5 Punkten 5 und mit 10 Punkten 9 Gemeinden einen negativen Saldo; der Kreis läge selbst dann noch bei −14,9 Mio. EUR (Plan ohne Erhöhung −40,5 Mio. EUR, HH2027_ANL3 S. 8) [M]. Solange der Kreis schlechter dasteht als die Gemeinden, ist das vertretbar. Gleicht der Kreis später durch Konsolidierung aus, während rund die Hälfte der Gemeinden im Defizit ist, greift die erhöhte Begründungslast [KI].
 - **Unsicherheit liegt bei den Gemeindeplänen.** Die Gemeinden planen deutlich vorsichtiger, als es dann kommt: Für 2025 planten 8 von 19 einen positiven Saldo, tatsächlich waren es 13; nur in einem Fall war der Plan besser als das Ergebnis [R] (REG_2026_Beschluss_Anl3_Anh2 S. 1; HH2027_ANL3_ANH2 S. 1). Schreibt man ihre Pläne 2027 fort, reißen bereits 2030 ohne jede Erhöhung acht Gemeinden die Grenze [M]. Dann entscheidet, ob die Unterschreitung „durch die Festsetzung“ entsteht; das hat noch kein Gericht ausgelegt [KI].
 
-**Bewertung.** Die Formel „so gering und so spät wie möglich, nie über 10 Punkte“ ist gegenüber den Gemeinden gut zu verteidigen, wenn sie mit einem gestuften Pfad und einem Konsolidierungskonzept verbunden wird, das die Eigenleistung des Kreises getrennt von der Umlage ausweist (K2). Gegenüber der Aufsicht ist sie nur so stark wie dieser Nachweis: Ohne beschlossene Aufwandsmaßnahmen kann die Aufsicht über Defizitminimierung und Kreditgenehmigung auf eine frühere oder höhere Umlage drängen [KI]. Die 10 Punkte sind keine Rechtsgrenze, sondern eine Obergrenze, die der Kreistag sich selbst setzt und Jahr für Jahr mit aktuellen Gemeindedaten neu begründen muss [KI].
-
-<details><summary>Weitere Details</summary>
 
 ### Rechenweg
 

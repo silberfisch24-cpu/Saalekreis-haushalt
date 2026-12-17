@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 376" font-family="system-ui,Segoe UI,Arial" font-size="12">
+<rect width="760" height="376" fill="#ffffff"/>
+<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Was einzelne Hebel 2032 bringen – gegen eine Lücke von 118,1 Mio. EUR</text>
+<text x="16" y="40" fill="#666666">Korrigierte Planung, Szenario a. Hebel nicht addierbar (Überschneidungen), s. Pakete in S6</text>
+<text x="367" y="73" text-anchor="end" fill="#191919">H1 freiwillige Leistungen −100 %</text>
+<rect x="375" y="61" width="23.1" height="16" fill="#257de0" rx="3"/>
+<text x="404.1" y="73" fill="#666666">9,0</text>
+<text x="367" y="97" text-anchor="end" fill="#191919">H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %)</text>
+<rect x="375" y="85" width="4.2" height="16" fill="#257de0" rx="3"/>
+<text x="385.2" y="97" fill="#666666">1,6</text>
+<text x="367" y="121" text-anchor="end" fill="#191919">H9 Haushaltssperre 5 %, Wirkung 100 %</text>
+<rect x="375" y="109" width="7.5" height="16" fill="#257de0" rx="3"/>
+<text x="388.5" y="121" fill="#666666">2,9</text>
+<text x="367" y="145" text-anchor="end" fill="#191919">H8-1 Personal: Zuwachs halbiert</text>
+<rect x="375" y="133" width="37.2" height="16" fill="#257de0" rx="3"/>
+<text x="418.2" y="145" fill="#666666">14,4</text>
+<text x="367" y="169" text-anchor="end" fill="#191919">H8-3 Personal: Stellen auf 2022 bis 2032 (Abgänge, Digitalisierung)</text>
+<rect x="375" y="157" width="39.1" height="16" fill="#257de0" rx="3"/>
+<text x="420.1" y="169" fill="#666666">15,2</text>
+<text x="367" y="193" text-anchor="end" fill="#191919">H8-2 Personal: nominal konstant (Stand 2027)</text>
+<rect x="375" y="181" width="70.3" height="16" fill="#257de0" rx="3"/>
+<text x="451.3" y="193" fill="#666666">27,3</text>
+<text x="367" y="217" text-anchor="end" fill="#191919">H7 Top-10-Anstiegsprodukte eingefroren</text>
+<rect x="375" y="205" width="96.6" height="16" fill="#257de0" rx="3"/>
+<text x="477.6" y="217" fill="#666666">37,5</text>
+<text x="367" y="241" text-anchor="end" fill="#191919">H6 Top-10-Zuschussprodukte −10 %</text>
+<rect x="375" y="229" width="37.3" height="16" fill="#257de0" rx="3"/>
+<text x="418.3" y="241" fill="#666666">14,5</text>
+<text x="367" y="265" text-anchor="end" fill="#191919">H4 Regenschirm −10 %</text>
+<rect x="375" y="253" width="46.5" height="16" fill="#257de0" rx="3"/>
+<text x="427.5" y="265" fill="#666666">18,0</text>
+<text x="367" y="289" text-anchor="end" fill="#191919">H3 Kreisumlage +5 Punkte</text>
+<rect x="375" y="277" width="42.0" height="16" fill="#257de0" rx="3"/>
+<text x="423.0" y="289" fill="#666666">16,3</text>
+<text x="367" y="313" text-anchor="end" fill="#191919">H5 Zuschussbedarf TH 01–09 höchstens +2 %/J</text>
+<rect x="375" y="301" width="179.5" height="16" fill="#257de0" rx="3"/>
+<text x="560.5" y="313" fill="#666666">69,7</text>
+<line x1="679.3" x2="679.3" y1="54" y2="322" stroke="#d63c3c" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="675.3" y="338" text-anchor="end" fill="#d63c3c">Lücke 2032: 118,1</text>
+</svg>

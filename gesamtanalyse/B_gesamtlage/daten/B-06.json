@@ -1,0 +1,49 @@
+{
+ "id": "B-06",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "plan_ist_mio": [
+  {
+   "jahr": 2019,
+   "plan": 0.0,
+   "ist": 2.898,
+   "beleg": "REG_2019_JA_Jahresabschluss S. 53"
+  },
+  {
+   "jahr": 2020,
+   "plan": -3.603,
+   "ist": 10.449,
+   "beleg": "REG_2020_2021_JA_Jahresabschluss S. 55"
+  },
+  {
+   "jahr": 2021,
+   "plan": -6.55,
+   "ist": 5.801,
+   "beleg": "REG_2020_2021_JA_Jahresabschluss S. 62"
+  },
+  {
+   "jahr": 2022,
+   "plan": -5.609,
+   "ist": 5.439,
+   "beleg": "REG_2022_JA_Jahresabschluss S. 47"
+  },
+  {
+   "jahr": 2023,
+   "plan": -17.755,
+   "ist": -1.233,
+   "beleg": "REG_2023_JA_Jahresabschluss S. 52"
+  },
+  {
+   "jahr": 2024,
+   "plan": -2.111,
+   "ist": 5.481,
+   "beleg": "REG_2024_JA_Jahresabschluss S. 55"
+  },
+  {
+   "jahr": 2025,
+   "plan": 11.502,
+   "ist": 28.697,
+   "beleg": "HH2027_T1 S. 120"
+  }
+ ],
+ "mittel_abstand_mio": 11.7
+}

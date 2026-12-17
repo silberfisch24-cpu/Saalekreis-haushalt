@@ -1,1 +1,29 @@
 id,nr,frage,datei
+A-01,1,"Kann die Verwaltung den vollständigen Teil I 2024 und den Jahresabschluss 2025 bereitstellen, sobald er festgestellt ist?",A_datenlage/A-01_datenbestand.md
+A-02,1,Bitte die Genehmigungsverfügungen 2020 bis 2025 und die Niederschriften des Finanzausschusses ab August 2026 bereitstellen.,A_datenlage/A-02_luecken_quellen.md
+A-03,1,"Wie erklärt sich der Unterschied von 4,9 Mio. EUR [R] beim Finanzmittelbestand Ende 2023 zwischen Plan 2025 und Jahresabschluss?",A_datenlage/A-03_fehler_planwerk.md
+A-03,2,Werden die Kennzahlen der Produktblätter künftig aus den Grundzahlen automatisch berechnet?,A_datenlage/A-03_fehler_planwerk.md
+A-04,1,Kann der Vorbericht je Amt zusätzlich den Zuschussbedarf mit Personal und internen Leistungen ausweisen?,A_datenlage/A-04_begriffe_abgrenzungen.md
+A-05,1,"Nutzt die Verwaltung Vergleichsringe oder Kennzahlen des Landkreistags, und kann sie diese dem Kreistag vorlegen?",A_datenlage/A-05_vergleichsdaten.md
+B-01,1,"Welche Jahresergebnisse 2027 bis 2030 erwartet die Verwaltung nach dem aktuellen Controlling, und mit welchen Annahmen zu Kreisumlage, Jugendhilfe und Personal?",B_gesamtlage/B-01_strukturelles_defizit.md
+B-01,2,"Welcher Teil des Defizits ist nach ihrer Einschätzung dauerhaft, welcher einmalig?",B_gesamtlage/B-01_strukturelles_defizit.md
+B-02,1,"Wie wird die Lücke 2027 geschlossen, wenn die Verbesserung 2026 kleiner ausfällt als 10 Mio. EUR: Haushaltssperre, Bewirtschaftung oder Nachtrag?",B_gesamtlage/B-02_haushaltsausgleich_2027.md
+B-02,2,"Wann liegt der festgestellte Jahresabschluss 2025 vor, und ändert er die Rücklage zum 31.12.2026?",B_gesamtlage/B-02_haushaltsausgleich_2027.md
+B-03,1,"Rechnet die Verwaltung ebenfalls mit Überschuldung 2030, und in welchem Haushaltsplan wird sie ausgewiesen?",B_gesamtlage/B-03_eigenkapital_ueberschuldung.md
+B-03,2,Welches Eigenkapital weist der Jahresabschluss 2025 nach der Prüfung aus?,B_gesamtlage/B-03_eigenkapital_ueberschuldung.md
+B-04,1,"Was zeigt die unterjährige Liquiditätsplanung 2027 und 2028, und ab wann wird tatsächlich ein Kassenkredit gebraucht?",B_gesamtlage/B-04_liquiditaet_kassenkredite.md
+B-04,2,Welcher Teil des Bestands ist für übertragene Investitionen und Haushaltsreste gebunden?,B_gesamtlage/B-04_liquiditaet_kassenkredite.md
+B-05,1,"Bis wann liegt das Konzept vor, und wird der Kreistag vorher an Zielen und Maßnahmenliste beteiligt?",B_gesamtlage/B-05_konsolidierungskonzept_fehlt.md
+B-05,2,"Wie begründet die Verwaltung gegenüber dem LVwA, dass trotz verfehltem Ausgleich 2027 das Konzept erst mit dem Haushalt 2028 kommt?",B_gesamtlage/B-05_konsolidierungskonzept_fehlt.md
+B-06,1,"Welche Teile der Verbesserung 2026 sind dauerhaft (Mehrerträge), welche verschoben (Stellen, Instandhaltung)?",B_gesamtlage/B-06_ist_besser_als_plan.md
+B-06,2,Warum wird die regelmäßige Nichtbesetzung von Stellen nicht als Abschlag im Personalansatz eingeplant?,B_gesamtlage/B-06_ist_besser_als_plan.md
+B-07,1,"Mit welchen Steigerungsraten rechnet die Finanzplanung 2028–2030 je Aufwandsart, und warum liegen sie unter dem Trend 2020–2025?",B_gesamtlage/B-07_finanzplanung_flach.md
+B-07,2,Wird die Finanzplanung zum Haushalt 2028 auf Ist-Trends und eine gemeindescharfe Kreisumlage umgestellt?,B_gesamtlage/B-07_finanzplanung_flach.md
+B-08,1,"Gilt die Grenze von 10 Mio. EUR für einzelne Mehraufwendungen oder für den Saldo, und warum gab es 2024 keinen Nachtrag?",B_gesamtlage/B-08_nachtraege_grenzen.md
+B-08,2,"Wo sind die übrigen 2,5 Mio. EUR des Klinikum-Zuschusses 2025 gebucht?",B_gesamtlage/B-08_nachtraege_grenzen.md
+B-08,3,"Ist die Verwaltung bereit, die Erheblichkeitsgrenzen in der Satzung 2028 zu senken?",B_gesamtlage/B-08_nachtraege_grenzen.md
+B-09,1,"Wie begründet die Verwaltung die Ansätze der 13 Produkte, die zwei Jahre in Folge besser abschlossen?",B_gesamtlage/B-09_planungsreserven.md
+B-09,2,"Welche Ansätze 2027 enthalten Einmalmaßnahmen, und in welcher Höhe?",B_gesamtlage/B-09_planungsreserven.md
+B-10,1,"Kann der Vorbericht jede mehrjährige Aussage mit Kennzahl und Zieljahr versehen, damit sie im Folgejahr prüfbar ist?",B_gesamtlage/B-10_aussagen_gegen_zahlen.md
+B-11,1,"Wann liegen Ergebnisse der Organisationsuntersuchung vor, und mit welchem Stellenziel je Jahr?",B_gesamtlage/B-11_ankuendigungen_ohne_umsetzung.md
+B-11,2,Bitte das Eckpunktepapier 2022 und den Stand seiner Maßnahmen vorlegen.,B_gesamtlage/B-11_ankuendigungen_ohne_umsetzung.md

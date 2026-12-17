@@ -1,0 +1,68 @@
+{
+ "id": "B-04",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "finanzmittelbestand_mio": [
+  {
+   "jahr": 2021,
+   "wert": 36.4,
+   "art": "Ist"
+  },
+  {
+   "jahr": 2022,
+   "wert": 48.0,
+   "art": "Ist"
+  },
+  {
+   "jahr": 2023,
+   "wert": 40.8,
+   "art": "Ist"
+  },
+  {
+   "jahr": 2024,
+   "wert": 45.7,
+   "art": "Ist"
+  },
+  {
+   "jahr": 2025,
+   "wert": 109.2,
+   "art": "Ist"
+  },
+  {
+   "jahr": 2026,
+   "wert": 67.2,
+   "art": "Plan"
+  },
+  {
+   "jahr": 2027,
+   "wert": 31.7,
+   "art": "Plan"
+  },
+  {
+   "jahr": 2028,
+   "wert": -7.2,
+   "art": "Plan"
+  },
+  {
+   "jahr": 2029,
+   "wert": -40.4,
+   "art": "Plan"
+  },
+  {
+   "jahr": 2030,
+   "wert": -85.1,
+   "art": "Plan"
+  }
+ ],
+ "grenze_110_mio": {
+  "2027": -93.1,
+  "2028": -92.5,
+  "2029": -92.8,
+  "2030": -94.7
+ },
+ "abstand_2030_mio": 9.6,
+ "belege": {
+  "ist": "analysen/hauptbefunde/out/a5_reihen.csv",
+  "plan": "HH2027_T1 S. 122",
+  "einzahlungen": "HH2027_T1 S. 121"
+ }
+}

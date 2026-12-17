@@ -1,0 +1,31 @@
+{
+ "id": "B-08",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "nachtraege_mio": [
+  {
+   "ebene": "gesamt",
+   "jahr_oder_th": "2020",
+   "satzung": "-5.138",
+   "nach_nachtrag": "-3.603",
+   "ist": "10.449",
+   "beleg": "HH2020_NT1 S. 66; Ist REG_2020_2021_JA_Jahresabschluss S. 55"
+  },
+  {
+   "ebene": "gesamt",
+   "jahr_oder_th": "2025",
+   "satzung": "17.167",
+   "nach_nachtrag": "11.502",
+   "ist": "28.697",
+   "beleg": "Satzung HH2025_T1 S. 122; HH2025_NT1 S. 18; Ist HH2027_T1 S. 120 (vorläufig)"
+  },
+  {
+   "ebene": "gesamt",
+   "jahr_oder_th": "2026",
+   "satzung": "-35.456",
+   "nach_nachtrag": "-38.112",
+   "ist": "",
+   "beleg": "Satzung HH2026_T1 S. 128; HH2026_NT1 S. 21; Ist offen"
+  }
+ ],
+ "quelle": "analysen/langfristlinien/out/l7_nachtraege.csv"
+}

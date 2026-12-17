@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 332" width="760" height="332" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Schnell wirkt nur, was weder Gesetz noch Arbeitsvertrag bindet</title>
+<desc id="d">Raster: Rechtsbindung (Zeilen) gegen Kostenart (Spalten); je Feld, welcher Hebel wirkt. Einstufung T20.0 nach den Grundprinzipien GP1 bis GP3.</desc>
+<rect width="760" height="332" fill="#ffffff"/>
+<text x="282" y="26" text-anchor="middle" font-size="12.5" font-weight="600" fill="#17211f">Sach- und Transferaufwand</text>
+<text x="468" y="26" text-anchor="middle" font-size="12.5" font-weight="600" fill="#17211f">Personal</text>
+<text x="652" y="26" text-anchor="middle" font-size="12.5" font-weight="600" fill="#17211f">Abschreibungen, Verrechnung</text>
+<rect x="20" y="42" width="6" height="70" fill="#6b4c9a"/>
+<text x="34" y="82" font-size="13" font-weight="600" fill="#17211f">freiwillig</text>
+<rect x="192" y="42" width="181" height="70" fill="#cce3f0" stroke="#d5dedb" stroke-width="1"/>
+<text x="282" y="77" text-anchor="middle" font-size="12.5" fill="#17211f">ab 2028 kürzbar</text>
+<text x="282" y="95" text-anchor="middle" font-size="11.5" fill="#5b6b67">Best Case 25 %</text>
+<rect x="377" y="42" width="181" height="70" fill="#e7ecea" stroke="#d5dedb" stroke-width="1"/>
+<text x="468" y="77" text-anchor="middle" font-size="12.5" fill="#17211f">nur über Abgänge</text>
+<text x="468" y="95" text-anchor="middle" font-size="11.5" fill="#5b6b67">langsam, bis 2032</text>
+<rect x="562" y="42" width="181" height="70" fill="#ffffff" stroke="#d5dedb" stroke-width="1"/>
+<text x="652" y="82" text-anchor="middle" font-size="12.5" fill="#17211f">kein kurzfristiger Hebel</text>
+<rect x="20" y="116" width="6" height="70" fill="#0c6466"/>
+<text x="34" y="156" font-size="13" font-weight="600" fill="#17211f">Pflicht mit Spielraum</text>
+<rect x="192" y="116" width="181" height="70" fill="#cce3f0" stroke="#d5dedb" stroke-width="1"/>
+<text x="282" y="151" text-anchor="middle" font-size="12.5" fill="#17211f">Preis, Menge, Form, Dauer</text>
+<text x="282" y="169" text-anchor="middle" font-size="11.5" fill="#5b6b67">Plan auf Ist-Niveau</text>
+<rect x="377" y="116" width="181" height="70" fill="#e7ecea" stroke="#d5dedb" stroke-width="1"/>
+<text x="468" y="151" text-anchor="middle" font-size="12.5" fill="#17211f">nur über Abgänge</text>
+<text x="468" y="169" text-anchor="middle" font-size="11.5" fill="#5b6b67">Fallpersonal ausgenommen</text>
+<rect x="562" y="116" width="181" height="70" fill="#ffffff" stroke="#d5dedb" stroke-width="1"/>
+<text x="652" y="156" text-anchor="middle" font-size="12.5" fill="#17211f">kein kurzfristiger Hebel</text>
+<rect x="20" y="190" width="6" height="70" fill="#6e7b77"/>
+<text x="34" y="230" font-size="13" font-weight="600" fill="#17211f">echte Pflicht</text>
+<rect x="192" y="190" width="181" height="70" fill="#ffffff" stroke="#d5dedb" stroke-width="1"/>
+<text x="282" y="225" text-anchor="middle" font-size="12.5" fill="#17211f">kein eigener Hebel</text>
+<text x="282" y="243" text-anchor="middle" font-size="11.5" fill="#5b6b67">nur Fragen an Bund/Land</text>
+<rect x="377" y="190" width="181" height="70" fill="#e7ecea" stroke="#d5dedb" stroke-width="1"/>
+<text x="468" y="225" text-anchor="middle" font-size="12.5" fill="#17211f">nur über Abgänge</text>
+<text x="468" y="243" text-anchor="middle" font-size="11.5" fill="#5b6b67">langsam, bis 2032</text>
+<rect x="562" y="190" width="181" height="70" fill="#ffffff" stroke="#d5dedb" stroke-width="1"/>
+<text x="652" y="230" text-anchor="middle" font-size="12.5" fill="#17211f">kein kurzfristiger Hebel</text>
+<rect x="20" y="277" width="14" height="14" fill="#cce3f0" stroke="#d5dedb"/><text x="40" y="288" font-size="11.5" fill="#5b6b67">wirkt ab 2028</text>
+<rect x="150" y="277" width="14" height="14" fill="#e7ecea" stroke="#d5dedb"/><text x="170" y="288" font-size="11.5" fill="#5b6b67">wirkt langsam</text>
+<rect x="280" y="277" width="14" height="14" fill="#ffffff" stroke="#d5dedb"/><text x="300" y="288" font-size="11.5" fill="#5b6b67">kein kurzfristiger Hebel</text>
+<text x="20" y="310" font-size="11" fill="#5b6b67">Einstufung [E] T20.0 nach GP1–GP3. Begründete Werte eines Steckbriefs (Vergleich, konkrete Maßnahme) gehen der Regel vor.</text>
+</svg>

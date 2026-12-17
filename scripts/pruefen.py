@@ -77,6 +77,8 @@ GA_WERKZEUGE = "gesamtanalyse/werkzeuge"
 DRUCKWERKZEUGE = {"gesamtanalyse/werkzeuge/erzeuge_pdf.py"}
 # Register (T20.V): reine Ausgabe, erzeugt nach jedem Merge die Action „Register“ auf main (.github/workflows/register.yml).
 # Keine Drift-Prüfung; das Gate prüft nur Form/Ablage (Stufe Gesamtanalyse, register.py --pruefen).
+# register.py liest die committete 01_inventar/punkteliste.csv; deren Aktualität sichert nur die Drift-Prüfung von
+# erzeuge_punkteliste.py – der Generator muss deshalb in GENERATOREN bleiben.
 REGISTER = "gesamtanalyse/register/"
 NUR_AUF_MAIN = {"gesamtanalyse/werkzeuge/register.py"}
 # Welche Änderungen welche Stufe auslösen (Prüfklassen A/B: Daten, Parser, Auswertungen → Drift; C: Atlas)

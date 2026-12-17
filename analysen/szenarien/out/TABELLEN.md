@@ -1,4 +1,4 @@
-# T19 – Tabellen Haushaltsszenarien 2027–2031
+# T19 – Tabellen Haushaltsszenarien 2027–2032 (Zielhorizont 2028–2032)
 
 > Erzeugt von `erzeuge_t19.py`. Nicht von Hand ändern. Mio. EUR. Kennzeichnung: F = Fakt mit Beleg, A = Annahme, R = Rechnung, E = Einstufung T19. Ergebnis positiv = Überschuss.
 
@@ -22,6 +22,7 @@ Personal: besetzte Stellen 2020–2025 +1,0 % je Jahr (Menge), daraus Preis/Stru
 | 2029 | 116,0 | 12,3 | 102,0 | **114,4** | 114,4 | 109,3 | 114,4 |
 | 2030 | 125,0 | 23,3 | 106,8 | **130,1** | 122,0 | 116,7 | 130,1 |
 | 2031 | 130,9 [A] | 23,3 | 111,8 | **135,1** | 127,0 | 121,4 | 135,1 |
+| 2032 | 137,0 [A] | 23,3 | 117,1 | **140,4** | 132,3 | 126,4 | 140,4 |
 
 Übrige 19 Gemeinden: +4,7 % je Jahr wie 2019–2026 [R, T15 L8a]. Leuna 2028: Kämmerei 07.12.2026 (−18 Mio. ggü. 2027) = 12,6; Leunas eigener Plan 5,2. Leuna 2029: Leunas Plan 12,3 (T15 BELEGE, T7 B82–B84). Ab 2030 a) Leuna im Mittel 2019–2027 ohne 2025: 23,3 [A]; b) dazu dauerhaft 20 Mio. weniger Gewerbesteuer: −8,1 Kreisumlage brutto (T7-Faktor 0,405); c) b und übrige 19 ab 2028 −5 %. Alles brutto: Nach T7 kommen bei Steuerkraftverlusten 60,0 % bis 80,0 % über höhere Schlüsselzuweisungen zurück, wenn das FAG ab 2027 die Mechanik beibehält (noch nicht beschlossen).
 
@@ -35,6 +36,7 @@ Personal: besetzte Stellen 2020–2025 +1,0 % je Jahr (Menge), daraus Preis/Stru
 | 2029 | −44,7 | −77,1 | −77,1 | −82,3 | −77,3 | −60,8 | 0,7 |
 | 2030 | −48,0 | −84,8 | −92,9 | −98,5 | −85,0 | −66,4 | 1,6 |
 | 2031 | −51,2 [A] | −100,8 | −109,1 | −115,2 | −101,0 | −80,3 | 2,7 |
+| 2032 | −54,6 [A] | −118,1 | −126,7 | −133,2 | −118,3 | −95,7 | 4,2 |
 
 **Zerlegung 2029: B1-a gegenüber Plan** [R]
 
@@ -57,61 +59,99 @@ Personal: besetzte Stellen 2020–2025 +1,0 % je Jahr (Menge), daraus Preis/Stru
 | 2029 | 4,5 | −49,8 | −49,8 | −59,9 |
 | 2030 | −43,5 | −134,6 | −142,7 | −158,4 |
 | 2031 | −94,7 | −235,4 | −251,8 | −273,6 |
+| 2032 | −149,3 | −353,5 | −378,5 | −406,8 |
 
 Start: Eigenkapital Ende 2025 168,5 (HH2027_T1 S. 22) abzüglich Haushaltsreste 2025 5,7 (S. 92), Rechnung wie T10 V4. Negativ = Überschuldung (§ 98 Abs. 5 KVG LSA).
 
+## S4a Sofortmaßnahmen 2027 [R]
+
+Christian 17.12.2026 12:24: Für 2027 kommen nur akute Maßnahmen in Frage, Haushaltssperre und Gebührenanpassung ab Ende 2027.
+
+| Maßnahme 2027 | Wirkung 2027 | Basis |
+|---|---:|---|
+| Haushaltssperre 5 %, Wirkung 50 % | 1,0 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: 40,5 |
+| Haushaltssperre 5 %, Wirkung 100 % | 2,0 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: 40,5 |
+| Gebühren und Entgelte +10 % ab 1.12.2027 | 0,1 | Jahreswert 1,0, wirksam 1 Monat [A] |
+| Gebühren und Entgelte +20 % ab 1.12.2027 | 0,2 | Jahreswert 2,0, wirksam 1 Monat [A] |
+
+Gebühren und Entgelte wirken ab 2028 mit dem vollen Jahreswert (H2). Sperre und Gebühren zusammen verbessern 2027 um höchstens 2,2 bei einem geplanten Fehlbetrag von 35,0.
+
+## S4b Ausgleichspfad über fünf Haushalte 2028–2032 [A/R]
+
+Ziel (Christian 12:24): Ausgleich spätestens 2032. Pfad [A]: Der Fehlbetrag 2027 laut Plan (35,0) sinkt in fünf gleichen Schritten auf 0. Nötige Verbesserung = Pfad minus B1.
+
+| | 2028 | 2029 | 2030 | 2031 | 2032 |
+|---|---:|---:|---:|---:|---:|
+| Zielergebnis laut Pfad | −28,0 | −21,0 | −14,0 | −7,0 | 0,0 |
+| nötige Verbesserung gegenüber B1-a | 34,4 | 56,1 | 70,8 | 93,8 | 118,1 |
+| nötige Verbesserung gegenüber B1-b | 34,4 | 56,1 | 78,9 | 102,1 | 126,7 |
+| nötige Verbesserung gegenüber B1-c | 39,3 | 61,3 | 84,5 | 108,2 | 133,2 |
+| Eigenkapital Ende Jahr auf dem Pfad | 61,7 | 40,7 | 26,7 | 19,7 | 19,7 |
+
+Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die aufgelaufenen Fehlbeträge sind damit nicht abgebaut (§ 100 KVG LSA verlangt den Abbau zum nächstmöglichen Zeitpunkt).
+
 ## S5 Hebel einzeln: Wirkung gegenüber B1-a [R]
 
-| Hebel | 2028 | 2029 | 2030 | 2031 | Basis |
-|---|---:|---:|---:|---:|---|
-| H1 freiwillige Leistungen −25 % | 2,2 | 2,2 | 2,2 | 2,2 | Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: 9,0, davon ohne Personal 2,3 (T5) |
-| H1 freiwillige Leistungen −50 % | 4,5 | 4,5 | 4,5 | 4,5 |  |
-| H1 freiwillige Leistungen −100 % | 9,0 | 9,0 | 9,0 | 9,0 |  |
-| H2 Gebühren und Entgelte +10 % | 1,0 | 1,0 | 1,0 | 1,0 | Gebühren (Zeile 4) TH 01–09 ohne Abfall/Rettungsdienst 8,2 + Entgelte (Zeile 5) freiwilliger Produkte 1,9 |
-| H2 Gebühren und Entgelte +20 % | 2,0 | 2,0 | 2,0 | 2,0 |  |
-| H3 Kreisumlage +1 Punkte | 2,6 | 2,7 | 3,0 | 3,1 | 1 Punkt auf alle Hebesätze = 1 % von 287,3 Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = 2,87, wächst mit der Kreisumlage |
-| H3 Kreisumlage +3 Punkte | 7,7 | 8,0 | 9,1 | 9,4 |  |
-| H3 Kreisumlage +5 Punkte | 12,8 | 13,3 | 15,1 | 15,7 |  |
-| H4 Regenschirm −5 % | 6,8 | 7,3 | 7,8 | 8,4 | Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: 125,5 (2027), wächst wie B1 |
-| H4 Regenschirm −10 % | 13,5 | 14,6 | 15,7 | 16,8 |  |
-| H4 Regenschirm −15 % | 20,3 | 21,9 | 23,5 | 25,2 |  |
-| H4 Regenschirm −20 % | 27,1 | 29,2 | 31,3 | 33,6 |  |
-| H5 Zuschussbedarf TH 01–09 höchstens +0 %/J | 16,5 | 34,5 | 53,3 | 73,3 | Zuschussbedarf TH 01–09 inkl. Personal 2027: 236,8 |
-| H5 Zuschussbedarf TH 01–09 höchstens +2 %/J | 11,8 | 24,9 | 38,9 | 53,8 |  |
-| H5 Zuschussbedarf TH 01–09 höchstens +3 %/J | 9,4 | 20,0 | 31,4 | 43,6 |  |
-| H6 Top-10-Zuschussprodukte −10 % | 10,9 | 11,7 | 12,6 | 13,5 | zehn größte Zuschussprodukte, ohne „echte Pflicht“, ohne Personal/Abschreibungen: 100,7 |
-| H6 Top-10-Zuschussprodukte −20 % | 21,7 | 23,4 | 25,1 | 27,0 |  |
-| H7 Top-10-Anstiegsprodukte höchstens +2 %/J | 5,7 | 11,4 | 17,1 | 22,7 | eigener Ist-Anstieg 2021–2025 je Jahr, fortgeschrieben, gegen Deckel |
-| H7 Top-10-Anstiegsprodukte eingefroren | 7,5 | 15,0 | 22,5 | 30,0 |  |
-| H8-1 Personal: Zuwachs halbiert | 2,4 | 5,1 | 7,9 | 11,0 | Personal B1 (+5,9 %/J); Preis +4,9 %/J; Abgänge 4,0 % von 920,6 besetzten Stellen; Ziel −89,4 Stellen |
-| H8-2 Personal: nominal konstant (Stand 2027) | 4,8 | 10,0 | 15,4 | 21,2 |  |
-| H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp) | 4,3 | 8,9 | 11,9 | 13,5 |  |
-| H9 Haushaltssperre 5 %, Wirkung 50 % (einmalig je Jahr) | 1,1 | 1,2 | 1,3 | 1,4 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“: 40,5 |
-| H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr) | 2,2 | 2,4 | 2,5 | 2,7 |  |
+| Hebel | 2028 | 2029 | 2030 | 2031 | 2032 | Basis |
+|---|---:|---:|---:|---:|---:|---|
+| H1 freiwillige Leistungen −25 % | 2,2 | 2,2 | 2,2 | 2,2 | 2,2 | Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: 9,0, davon ohne Personal 2,3 (T5) |
+| H1 freiwillige Leistungen −50 % | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 |  |
+| H1 freiwillige Leistungen −100 % | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 |  |
+| H2 Gebühren und Entgelte +10 % | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | Gebühren (Zeile 4) TH 01–09 ohne Abfall/Rettungsdienst 8,2 + Entgelte (Zeile 5) freiwilliger Produkte 1,9 |
+| H2 Gebühren und Entgelte +20 % | 2,0 | 2,0 | 2,0 | 2,0 | 2,0 |  |
+| H3 Kreisumlage +1 Punkte | 2,6 | 2,7 | 3,0 | 3,1 | 3,3 | 1 Punkt auf alle Hebesätze = 1 % von 287,3 Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = 2,87, wächst mit der Kreisumlage |
+| H3 Kreisumlage +3 Punkte | 7,7 | 8,0 | 9,1 | 9,4 | 9,8 |  |
+| H3 Kreisumlage +5 Punkte | 12,8 | 13,3 | 15,1 | 15,7 | 16,3 |  |
+| H4 Regenschirm −5 % | 6,8 | 7,3 | 7,8 | 8,4 | 9,0 | Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: 125,5 (2027), wächst wie B1 |
+| H4 Regenschirm −10 % | 13,5 | 14,6 | 15,7 | 16,8 | 18,0 |  |
+| H4 Regenschirm −15 % | 20,3 | 21,9 | 23,5 | 25,2 | 27,1 |  |
+| H4 Regenschirm −20 % | 27,1 | 29,2 | 31,3 | 33,6 | 36,1 |  |
+| H5 Zuschussbedarf TH 01–09 höchstens +0 %/J | 16,5 | 34,5 | 53,3 | 73,3 | 94,3 | Zuschussbedarf TH 01–09 inkl. Personal 2027: 236,8 |
+| H5 Zuschussbedarf TH 01–09 höchstens +2 %/J | 11,8 | 24,9 | 38,9 | 53,8 | 69,7 |  |
+| H5 Zuschussbedarf TH 01–09 höchstens +3 %/J | 9,4 | 20,0 | 31,4 | 43,6 | 56,6 |  |
+| H6 Top-10-Zuschussprodukte −10 % | 10,9 | 11,7 | 12,6 | 13,5 | 14,5 | zehn größte Zuschussprodukte, ohne „echte Pflicht“, ohne Personal/Abschreibungen: 100,7 |
+| H6 Top-10-Zuschussprodukte −20 % | 21,7 | 23,4 | 25,1 | 27,0 | 28,9 |  |
+| H7 Top-10-Anstiegsprodukte höchstens +2 %/J | 5,7 | 11,4 | 17,1 | 22,7 | 28,3 | eigener Ist-Anstieg 2021–2025 je Jahr, fortgeschrieben, gegen Deckel |
+| H7 Top-10-Anstiegsprodukte eingefroren | 7,5 | 15,0 | 22,5 | 30,0 | 37,5 |  |
+| H8-1 Personal: Zuwachs halbiert | 2,4 | 5,1 | 7,9 | 11,0 | 14,4 | Personal B1 (+5,9 %/J); Preis +4,9 %/J; Abgänge 4,0 % von 920,6 besetzten Stellen; Ziel −89,4 Stellen |
+| H8-2 Personal: nominal konstant (Stand 2027) | 4,8 | 10,0 | 15,4 | 21,2 | 27,3 |  |
+| H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp) | 4,3 | 8,9 | 11,9 | 13,5 | 15,2 |  |
+| H9 Haushaltssperre 5 %, Wirkung 50 % (einmalig je Jahr) | 1,1 | 1,2 | 1,3 | 1,4 | 1,5 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“: 40,5 |
+| H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr) | 2,2 | 2,4 | 2,5 | 2,7 | 2,9 |  |
 
 ## S6 Lücke bis zum Ausgleich und Pakete [R]
 
-| | 2028 | 2029 | 2030 | 2031 |
-|---|---:|---:|---:|---:|
-| Fehlbetrag B1-a | 62,4 | 77,1 | 84,8 | 100,8 |
-| Fehlbetrag B1-b | 62,4 | 77,1 | 92,9 | 109,1 |
-| Fehlbetrag B1-c | 67,3 | 82,3 | 98,5 | 115,2 |
-| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 +10 %: Wirkung | 10,2 | 13,4 | 16,8 | 20,5 |
-| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −52,2 | −63,7 | −68,0 | −80,3 |
-| → dafür nötige Hebesatzpunkte Kreisumlage (B1-a) | 20,4 | 24,0 | 22,5 | 25,6 |
-| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −52,2 | −63,7 | −76,1 | −88,7 |
-| → dafür nötige Hebesatzpunkte Kreisumlage (B1-b) | 20,4 | 24,0 | 26,8 | 30,0 |
-| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −57,1 | −68,9 | −81,7 | −94,7 |
-| → dafür nötige Hebesatzpunkte Kreisumlage (B1-c) | 23,4 | 27,2 | 30,1 | 33,6 |
-| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 +20 %: Wirkung | 20,7 | 26,4 | 30,5 | 33,2 |
-| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −41,7 | −50,6 | −54,3 | −67,6 |
-| → dafür nötige Hebesatzpunkte Kreisumlage (B1-a) | 16,3 | 19,1 | 18,0 | 21,5 |
-| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −41,7 | −50,6 | −62,4 | −76,0 |
-| → dafür nötige Hebesatzpunkte Kreisumlage (B1-b) | 16,3 | 19,1 | 22,0 | 25,7 |
-| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −46,6 | −55,9 | −68,0 | −82,0 |
-| → dafür nötige Hebesatzpunkte Kreisumlage (B1-c) | 19,1 | 22,0 | 25,1 | 29,1 |
+| | 2028 | 2029 | 2030 | 2031 | 2032 |
+|---|---:|---:|---:|---:|---:|
+| Ausgleichspfad: nötige Verbesserung gegenüber B1-a | 34,4 | 56,1 | 70,8 | 93,8 | 118,1 |
+| Ausgleichspfad: nötige Verbesserung gegenüber B1-b | 34,4 | 56,1 | 78,9 | 102,1 | 126,7 |
+| Ausgleichspfad: nötige Verbesserung gegenüber B1-c | 39,3 | 61,3 | 84,5 | 108,2 | 133,2 |
+| Fehlbetrag B1-a | 62,4 | 77,1 | 84,8 | 100,8 | 118,1 |
+| Fehlbetrag B1-b | 62,4 | 77,1 | 92,9 | 109,1 | 126,7 |
+| Fehlbetrag B1-c | 67,3 | 82,3 | 98,5 | 115,2 | 133,2 |
+| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 +10 %: Wirkung | 10,2 | 13,4 | 16,8 | 20,5 | 24,5 |
+| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −52,2 | −63,7 | −68,0 | −80,3 | −93,6 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 9,5 | 16,1 | 17,9 | 23,4 | 28,7 |
+| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −52,2 | −63,7 | −76,1 | −88,7 | −102,2 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 9,5 | 16,1 | 21,9 | 27,7 | 33,3 |
+| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −57,1 | −68,9 | −81,7 | −94,7 | −108,7 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 11,9 | 18,9 | 25,0 | 31,1 | 37,0 |
+| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 +20 %: Wirkung | 20,7 | 26,4 | 30,5 | 33,2 | 36,1 |
+| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −41,7 | −50,6 | −54,3 | −67,6 | −82,0 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 5,3 | 11,1 | 13,3 | 19,3 | 25,1 |
+| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −41,7 | −50,6 | −62,4 | −76,0 | −90,6 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 5,3 | 11,1 | 17,1 | 23,4 | 29,5 |
+| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −46,6 | −55,9 | −68,0 | −82,0 | −97,1 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 7,6 | 13,7 | 19,9 | 26,6 | 33,1 |
+| Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 %/J (H5): Wirkung | 11,8 | 24,9 | 38,9 | 53,8 | 69,7 |
+| → Ergebnis B1-a mit Paket 3 „Inflationsdeckel“ | −50,6 | −52,2 | −45,9 | −47,0 | −48,4 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 8,8 | 11,7 | 10,6 | 12,8 | 14,8 |
+| → Ergebnis B1-b mit Paket 3 „Inflationsdeckel“ | −50,6 | −52,2 | −54,0 | −55,4 | −57,0 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 8,8 | 11,7 | 14,1 | 16,4 | 18,5 |
+| → Ergebnis B1-c mit Paket 3 „Inflationsdeckel“ | −55,5 | −57,4 | −59,7 | −61,5 | −63,5 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 11,2 | 14,3 | 16,8 | 19,3 | 21,6 |
 
-Paket-Wirkung für Szenario a gerechnet; die Hebel wirken in b und c fast gleich (nur H3 hängt an der Kreisumlage). Überschneidung H1 ⊂ H4 herausgerechnet; H4 ohne Personal, Personal nur über H8.
+Hebesatzpunkte: so viele Punkte auf alle Hebesätze wären nötig, um im Jahr den Ausgleichspfad (S4b) zu erreichen. Paket-Wirkung für Szenario a gerechnet; die Hebel wirken in b und c fast gleich (nur H3 hängt an der Kreisumlage). Überschneidung H1 ⊂ H4 herausgerechnet; H4 ohne Personal, Personal nur über H8.
 
 ## S7 Notwendige Dämpfung: höchstes Wachstum des Zuschussbedarfs TH 01–09 (inkl. Personal) ab 2027 [R]
 
@@ -121,6 +161,7 @@ Paket-Wirkung für Szenario a gerechnet; die Hebel wirken in b und c fast gleich
 | 2029 | −9,4 % | −9,4 % | −10,7 % | 194,2 | 271,2 | +8,2 % | +2,0 % |
 | 2030 | −4,6 % | −5,9 % | −6,8 % | 205,3 | 290,1 | +8,2 % | +2,0 % |
 | 2031 | −3,0 % | −4,0 % | −4,8 % | 209,2 | 310,0 | +8,2 % | +2,0 % |
+| 2032 | −2,1 % | −2,9 % | −3,5 % | 213,0 | 331,1 | +8,2 % | +2,0 % |
 
 Lesart: „Ausgleich 2029 in B1-a verlangt, dass der Zuschussbedarf der Fachbereiche von 2027 bis 2029 je Jahr um höchstens x % wächst“ (negativ = er muss sinken). Zuschussbedarf TH 01–09 2027: 236,8; Deckungsmittel TH 10 laut Szenario.
 

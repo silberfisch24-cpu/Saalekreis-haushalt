@@ -1,4 +1,4 @@
-# T19 – Haushaltsszenarien 2027–2031: Status
+# T19 – Haushaltsszenarien 2027–2032: Status
 
 Auftrag (Christian, 17.12.2026 11:12 Uhr): mathematisch-modellierende Szenarien. Basis Plan HH 2027 und eine korrigierte Planung
 (Kosten, Jugendhilfe, Personal nach bisherigem Verlauf, Leuna-Effekt 2026–2029). Hebel: freiwillige Leistungen, Gebühren,
@@ -6,6 +6,7 @@ Kreisumlage, Regenschirm, bezuschusste Teilhaushalte, höchste Zuschüsse, höch
 Antworten auf die Rückfragen 11:29: Horizont 5 Jahre, Kern 2028/2029, Rücklage 2027 verbraucht, Trend 2020–2025, Einnahmeszenarien
 a (wie bisher) / b (Leuna dauerhaft −20 Mio. Gewerbesteuer) / c (b + übrige Gemeinden −5 %), „echte Pflicht“ nur 1:1 festgeschrieben
 oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18) einbeziehen.
+12:24: Zielhorizont fünf Haushalte 2028–2032; 2027 nur Sofortmaßnahmen (Sperre, Gebühren ab Ende 2027).
 
 ## Erledigt (17.12.2026)
 - Konzept + Rückfragen (`/mnt/project-files/t19/KONZEPT_Szenarien_2027-2030.md`).
@@ -13,11 +14,14 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
   `out/TABELLEN.md` S1–S13, CSV mit Belegen, `BERICHT.md`.
 - Prüfungen im Skript: B0-Blöcke = Gesamtergebnisplan HH2027_T1 S. 120 je Jahr 2025–2030; Eigenkapitalpfad B0 = T10 V4.
 
+- Update 17.12. nachmittags: Horizont bis 2032, linearer Ausgleichspfad (S4b), Sofortmaßnahmen 2027 (S4a), Paket 3 „Inflationsdeckel“.
+
 ## Kernergebnisse
 - Korrigiert: Fehlbetrag 2028 62,4 / 2029 77,1 (Plan 40,5 / 44,7); worst case c 67,3 / 82,3; Eigenkapital Ende 2029 −49,8 (Plan 2030).
 - Treiber 2029 ggü. Plan: übrige Fachbereiche −16,0, Personal −6,3, Soziales −4,8, Jugend −3,0, Kreisumlage −1,6.
-- Kein Einzelhebel reicht; Paket 2 „Konsequent“ 26,4 (2029), Rest 50,6 ≈ 19 Hebesatzpunkte. Ausgleich 2029 verlangt Zuschussbedarf
-  TH 01–09 194 statt 271 (−9 %/J), Ausgleich 2031 −3 %/J.
+- Korrigiert 2032: −118,1 (c −133,2). Ausgleichspfad verlangt ggü. B1-a 34,4 (2028) bis 118,1 (2032); Eigenkapital auf dem Pfad ≥ 19,7.
+- Sofortmaßnahmen 2027 höchstens 2,2. Kein Hebel/Paket erreicht den Pfad; Paket 3 (Zuschussbedarf ≤ +2 %/J) 69,7 in 2032, Rest ≈ 15 Hebesatzpunkte (c ≈ 22).
+- Ausgleich 2032 ohne Kreisumlage: Zuschussbedarf TH 01–09 213 statt 331 (−2,1 %/J).
 
 ## Offen / Hinweise
 - Neue Kennung T19 und Pfad `analysen/szenarien/` bitte im Thread-Protokoll ergänzen (Koordinator).

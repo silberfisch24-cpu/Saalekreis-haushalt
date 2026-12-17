@@ -13,7 +13,7 @@ quellenstand: original
 Die Aufgaben, die Bund und Land dem Kreis zuweisen, kosten 2027 rund 329,9 Mio. EUR mit anteiligen Gemeinkosten; 168,1 Mio. EUR davon trägt der Kreis selbst [R][M] (T12 Abschnitt 2). Die Lücke liegt fast ganz im eigenen Wirkungskreis, vor allem Jugendhilfe (46,5), Schulträgerschaft (35,3), Kita (18,6) und ÖPNV (14,9 Mio. EUR) [R]. Bei den übertragenen Aufgaben deckt die Auftragskostenpauschale von 34,0 Mio. EUR (HH2027_T1 S. 765) die Kosten 2027 bis auf 0,9 bis 4,9 Mio. EUR, 2030 fehlen 4,0 bis 7,8 Mio. EUR [M].
 
 ![Der Kreis trägt gut die Hälfte der Kosten zugewiesener Aufgaben selbst](grafiken/C-04_1.svg)
-Quelle: T12 Abschnitt 2 aus HH2027_T1, Auftragskostenpauschale S. 765, Gemeinkosten anteilig [M]; Daten `daten/C-04.json`.
+Quelle: T12 Abschnitt 2 aus HH2027_T1, Auftragskostenpauschale S. 765, Gemeinkosten anteilig [M].
 
 ## Befund
 
@@ -28,7 +28,7 @@ Quelle: T12 Abschnitt 2 aus HH2027_T1, Auftragskostenpauschale S. 765, Gemeinkos
 
 ## Chancen (Best Case)
 
-- Die Lücke bei den übertragenen Aufgaben (4,0 bis 7,8 Mio. EUR bis 2030 [M]) ist belegbar und gegenüber dem Land einforderbar, am besten gemeinsam über den Landkreistag (K6 in [Teil 0](../0_massstab/MASSSTAB.md)) [KI]. Im eigenen Wirkungskreis hilft nur eigene Steuerung, siehe Teil D.
+- Die Lücke bei den übertragenen Aufgaben (4,0 bis 7,8 Mio. EUR bis 2030 [M]) ist belegbar und gegenüber dem Land einforderbar, am besten gemeinsam über den Landkreistag (K6 in Teil 0) [KI]. Im eigenen Wirkungskreis hilft nur eigene Steuerung, siehe Teil D.
 
 <details><summary>Weitere Details</summary>
 

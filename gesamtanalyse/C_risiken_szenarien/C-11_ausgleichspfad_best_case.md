@@ -13,7 +13,7 @@ quellenstand: original
 Für einen Ausgleich 2032 muss der Fehlbetrag 2027 von 35,0 Mio. EUR (HH2027_T1 S. 120) in fünf gleichen Schritten auf 0 sinken; gegenüber der korrigierten Planung braucht das 34,4 Mio. EUR Verbesserung 2028 und 118,1 Mio. EUR 2032 [R][M] (T19 S4b). Kein Maßnahmenpaket erreicht den Pfad: Ein Deckel von 2 % im Jahr auf den Zuschussbedarf lässt 2032 48,4 Mio. EUR offen, der Best Case 15,9 Mio. EUR, das sind knapp 5 Hebesatzpunkte [R] (T19 S6, S6a). Für 2027 bringt eine Haushaltssperre von 5 % nur 1,0 bis 2,0 Mio. EUR [R] (T19 S4a).
 
 ![Kein Paket erreicht 2032 den Ausgleich, der Best Case lässt rund 16 Mio. EUR offen](grafiken/C-11_1.svg)
-Quelle: T19 S6, S6a [R][M]; Ausgleichspfad aus HH2027_T1 S. 120; Daten `daten/C-11.json`.
+Quelle: T19 S6, S6a [R][M]; Ausgleichspfad aus HH2027_T1 S. 120.
 
 ## Befund
 
@@ -28,7 +28,7 @@ Quelle: T19 S6, S6a [R][M]; Ausgleichspfad aus HH2027_T1 S. 120; Daten `daten/C-
 
 ## Chancen (Best Case)
 
-- Best Case (Szenario a): Stellen auf den Stand 2022 bis 2032 nur über Abgänge, 10 % Aufgabenkritik außerhalb echter Pflichten, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung, Zuschussbedarf höchstens +2 % im Jahr; mit rund 5 Hebesatzpunkten ist der Ausgleich 2032 erreichbar [R][M] (T19 S6a). Drei Annahmen dahinter sind noch nicht vom Auftraggeber bestätigt [M]: was als echte Pflicht gilt, 4 % Fluktuation beim Personal und Leuna ab 2030 im Mittel 2019–2027. Voraussetzung ist eine beschlossene Maßnahmenliste mit Betrag und Jahr und ein halbjährlicher Bericht an den Kreistag (GG3, GG4, K5 in [Teil 0](../0_massstab/MASSSTAB.md)) [KI].
+- Best Case (Szenario a): Stellen auf den Stand 2022 bis 2032 nur über Abgänge, 10 % Aufgabenkritik außerhalb echter Pflichten, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung, Zuschussbedarf höchstens +2 % im Jahr; mit rund 5 Hebesatzpunkten ist der Ausgleich 2032 erreichbar [R][M] (T19 S6a). Noch nicht vom Auftraggeber bestätigt [M]: Abgrenzung echte Pflicht, 4 % Fluktuation, Leuna ab 2030. Voraussetzung: beschlossene Maßnahmenliste mit Betrag und Jahr, halbjährlicher Bericht (GG3, GG4, K5 in Teil 0) [KI].
 
 <details><summary>Weitere Details</summary>
 
@@ -41,6 +41,7 @@ Quelle: T19 S6, S6a [R][M]; Ausgleichspfad aus HH2027_T1 S. 120; Daten `daten/C-
 
 ### Belege
 
+- Daten `daten/C-11.json`.
 - HH2027_T1 S. 120; T19 `analysen/szenarien/BERICHT.md` Abschnitte 3–5a, `out/TABELLEN.md` S4a, S4b, S6, S6a, S7, S12, S13; Hebel `out/t19_hebel.csv`.
 
 </details>

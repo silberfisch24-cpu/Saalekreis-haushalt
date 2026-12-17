@@ -13,7 +13,7 @@ quellenstand: original
 Leunas Gewerbesteuer sinkt von 71,6 Mio. EUR (Ergebnis 2024) auf geplante 16,6 Mio. EUR im Jahr 2026 (Haushaltsplan Leuna, T7 B60–B63); nach der Regel „zwei Jahre später“ trifft das den Kreis 2028 (HH2027_T1 S. 93). Der Plan senkt die Kreisumlage 2028 nur um 7,7 auf 116,0 Mio. EUR (S. 765), nach Angabe der Verwaltung vom 07.12.2026 zahlt aber allein Leuna rund 18 Mio. EUR weniger als 2027: Es fehlen rund 5,9 Mio. EUR, mit Leunas eigenem Plan 13,4 Mio. EUR [R] (T19 S2). Ein Teil davon kann über höhere Schlüsselzuweisungen zurückkommen, wenn das neue FAG die bisherige Mechanik beibehält [M] (T7 Abschnitt 5).
 
 ![Kreisumlage 2028: bis zu 13 Mio. EUR weniger als geplant](grafiken/C-02_1.svg)
-Quelle: HH2027_T1 S. 765; Angabe der Verwaltung vom 07.12.2026; Leunas Haushaltsplan (T7 B82–B84); Rechnung T19 S2 [R]; Daten `daten/C-02.json`.
+Quelle: HH2027_T1 S. 765; Angabe der Verwaltung vom 07.12.2026; Leunas Haushaltsplan (T7 B82–B84); Rechnung T19 S2 [R].
 
 ## Befund
 
@@ -28,7 +28,7 @@ Quelle: HH2027_T1 S. 765; Angabe der Verwaltung vom 07.12.2026; Leunas Haushalts
 
 ## Chancen (Best Case)
 
-- Bleibt der FAG-Ausgleich von 60 bis 80 % erhalten, sinkt das Netto-Risiko 2028 auf 1,2 bis 2,4 Mio. EUR [M]. Wird der Wert im Haushalt 2028 realistisch angesetzt, entfällt der Überraschungseffekt (GG1 in [Teil 0](../0_massstab/MASSSTAB.md)).
+- Bleibt der FAG-Ausgleich von 60 bis 80 % erhalten, sinkt das Netto-Risiko 2028 auf 1,2 bis 2,4 Mio. EUR [M]. Wird der Wert im Haushalt 2028 realistisch angesetzt, entfällt der Überraschungseffekt (GG1 in Teil 0).
 
 <details><summary>Weitere Details</summary>
 
@@ -40,6 +40,7 @@ Quelle: HH2027_T1 S. 765; Angabe der Verwaltung vom 07.12.2026; Leunas Haushalts
 
 ### Belege
 
+- Daten `daten/C-02.json`.
 - HH2027_T1 S. 28, 93, 765; HH2027_ANL3 S. 3; Haushaltsplan Leuna 2026/2027 (T7 B60–B66, B82–B84); Antwort des Amts für Finanzwesen vom 07.12.2026 (ohne Seitenzählung); T7 Abschnitte 4, 5, 6; T19 S2, S3.
 
 </details>

@@ -13,7 +13,7 @@ quellenstand: original
 Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die übrigen Bereiche im Ist 2020–2025 hatten, fehlen 2028 62,4, 2030 84,8 und 2032 118,1 Mio. EUR statt 40,5, 48,0 und 54,6 Mio. EUR laut Plan [R] (T19 S3; Plan HH2027_T1 S. 120). Im ungünstigen Fall c (Leuna dauerhaft 20 Mio. EUR weniger Gewerbesteuer, übrige Gemeinden −5 %) sind es 2032 133,2 Mio. EUR [M]. Das Eigenkapital ist damit schon Ende 2029 aufgebraucht, ein Jahr früher als nach Plan [R] (T19 S4).
 
 ![Mit dem bisherigen Kostenwachstum steigt das Defizit bis 2032 auf 118 Mio. EUR](grafiken/C-10_1.svg)
-Quelle: Plan HH2027_T1 S. 120; korrigierte Planung und Ausgleichspfad T19 S3/S4b [R][M]; Daten `daten/C-10.json`.
+Quelle: Plan HH2027_T1 S. 120; korrigierte Planung und Ausgleichspfad T19 S3/S4b [R][M].
 
 ## Befund
 
@@ -28,7 +28,7 @@ Quelle: Plan HH2027_T1 S. 120; korrigierte Planung und Ausgleichspfad T19 S3/S4b
 
 ## Chancen (Best Case)
 
-- Eine Finanzplanung nach Trend und bisherigem Prognosefehler macht den vollen Konsolidierungsbedarf sichtbar und schützt vor späten Nachträgen (GG1 in [Teil 0](../0_massstab/MASSSTAB.md)) [KI]. Was die Lücke schließt, zeigt C-11.
+- Eine Finanzplanung nach Trend und bisherigem Prognosefehler macht den vollen Konsolidierungsbedarf sichtbar und schützt vor späten Nachträgen (GG1 in Teil 0) [KI]. Was die Lücke schließt, zeigt C-11.
 
 <details><summary>Weitere Details</summary>
 
@@ -40,6 +40,7 @@ Quelle: Plan HH2027_T1 S. 120; korrigierte Planung und Ausgleichspfad T19 S3/S4b
 
 ### Belege
 
+- Daten `daten/C-10.json`.
 - HH2027_T1 S. 22, 92, 120; T19 `analysen/szenarien/BERICHT.md` Abschnitte 1–2, `out/TABELLEN.md` S1, S3, S4, S13, `out/t19_szenarien.csv`; T15 `analysen/langfristlinien/` (Abweichung Ist gegen Plan).
 
 </details>

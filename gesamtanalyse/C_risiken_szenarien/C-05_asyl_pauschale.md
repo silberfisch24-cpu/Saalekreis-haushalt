@@ -22,7 +22,7 @@ Das Land erstattet 13.500 EUR je Person und Jahr, der Kreis plant 2027 mit 14.65
 
 ## Chancen (Best Case)
 
-- Spitzabrechnung oder höhere Pauschale beim Land einfordern, bis zu 1,5 Mio. EUR im Jahr [R] (K6 in [Teil 0](../0_massstab/MASSSTAB.md)).
+- Spitzabrechnung oder höhere Pauschale beim Land einfordern, bis zu 1,5 Mio. EUR im Jahr [R] (K6 in Teil 0).
 
 <details><summary>Weitere Details</summary>
 

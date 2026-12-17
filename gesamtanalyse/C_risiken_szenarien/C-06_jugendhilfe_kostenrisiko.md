@@ -13,13 +13,13 @@ quellenstand: original
 Der Zuschussbedarf der Jugendhilfe ohne Personal wuchs im Ist 2020–2025 um 7,4 % im Jahr, die Finanzplanung 2027–2030 rechnet nur mit 5,4 % [R] (T19 S1). Wächst er weiter wie bisher, fehlen gegenüber dem Plan 2030 rund 4,3 und 2032 rund 7,5 Mio. EUR im Jahr [R]. Die Ansätze lagen schon in fünf von sieben Jahren unter dem Ist, 2025 um 15 % [R] (T3 Abschnitt 1.1).
 
 ![Jugendhilfe: Der Plan wächst langsamer als das Ist, 2032 fehlen 7,5 Mio. EUR](grafiken/C-06_1.svg)
-Quelle: Teilergebnispläne TH 07 (HH2022_HP S. 291 bis HH2027_T1 S. 623); Korrektur T19 S1/S3 [R]; Daten `daten/C-06.json`.
+Quelle: Teilergebnispläne TH 07 (HH2022_HP S. 291 bis HH2027_T1 S. 623); Korrektur T19 S1/S3 [R].
 
 ## Befund
 
 - Der Zuschussbedarf des Teilhaushalts Jugend steigt laut Plan von 74,0 Mio. EUR 2027 auf 85,0 Mio. EUR 2030 (HH2027_T1 S. 623). Größter Posten sind die stationären Hilfen zur Erziehung mit 268 Fällen und 24,5 Mio. EUR (S. 645).
 - Langfristig treiben die Kosten je Fall: Seit 2020 erklären sie den ganzen Anstieg der zehn großen Hilfearten [R] (T3 Abschnitt 1.1). Der Plan senkt den Aufwand je stationärer Hilfe 2027 von 7.758 auf 7.618 EUR im Monat, nachdem er 2025 bis 2026 um 19 % stieg (S. 645) [R]; das ist ein Risiko schon für 2027 [KI].
-- Hilfen zur Erziehung sind Pflicht mit Spielraum, aber Rechtsanspruch: Hebel nur über Preis und Hilfeform, nicht über Sperren ([Teil 0](../0_massstab/RECHTSBINDUNG.md), GG10).
+- Hilfen zur Erziehung sind Pflicht mit Spielraum, aber Rechtsanspruch: Hebel nur über Preis und Hilfeform, nicht über Sperren (Teil 0 (Rechtsbindung), GG10).
 
 ## Fragen an die Verwaltung
 
@@ -28,7 +28,7 @@ Quelle: Teilergebnispläne TH 07 (HH2022_HP S. 291 bis HH2027_T1 S. 623); Korrek
 
 ## Chancen (Best Case)
 
-- Gelingt es, das Wachstum auf das Niveau des Plans zu begrenzen (Fach- und Finanzcontrolling, Entgelte gemeinsam verhandeln: J1, J3 in [Teil 0](../0_massstab/MASSSTAB.md)), entfallen 2032 rund 7,5 Mio. EUR Mehrbedarf [R]. Einzelhebel folgen im Paket D07.
+- Gelingt es, das Wachstum auf das Niveau des Plans zu begrenzen (Fach- und Finanzcontrolling, Entgelte gemeinsam verhandeln: J1, J3 in Teil 0), entfallen 2032 rund 7,5 Mio. EUR Mehrbedarf [R]. Einzelhebel folgen im Paket D07.
 
 <details><summary>Weitere Details</summary>
 

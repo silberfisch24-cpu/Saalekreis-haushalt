@@ -13,7 +13,7 @@ quellenstand: original
 Die Kreditschulden steigen von 38,9 Mio. EUR Ende 2026 auf 72,8 Mio. EUR 2029, weil der Kreis 2027 bis 2030 46,0 Mio. EUR aufnimmt und nur 15,5 Mio. EUR tilgt [R] (HH2027_T1 S. 36, 94, 124; T10 V1, V3). Für Kommunalkredite sind 2027–2030 7,1 Mio. EUR Zinsen geplant (S. 767), für die ab 2028 nötigen Kassenkredite keine: je Prozentpunkt rund 0,9 Mio. EUR im Jahr [M]. Die Verpflichtungsermächtigungen 2027 von 34,1 Mio. EUR binden 2028 schon 59 % der geplanten Investitionsauszahlungen [R] (S. 121, 124).
 
 ![Die Kreditschulden steigen ab 2027 auf 72,8 Mio. EUR im Jahr 2029](grafiken/C-09_1.svg)
-Quelle: T10 V1 aus HH2027_T1 S. 36, 94, 124 [R]; Daten `daten/C-09.json`.
+Quelle: T10 V1 aus HH2027_T1 S. 36, 94, 124 [R].
 
 ## Befund
 
@@ -28,7 +28,7 @@ Quelle: T10 V1 aus HH2027_T1 S. 36, 94, 124 [R]; Daten `daten/C-09.json`.
 
 ## Chancen (Best Case)
 
-- Verpflichtungsermächtigungen an die tatsächliche Abflussquote koppeln (C-07) und freie Mittel des Sondervermögens statt Krediten nutzen (C-08) [KI]. Jede vermiedene Million Fehlbetrag senkt den Kassenkredit unmittelbar (GG2 in [Teil 0](../0_massstab/MASSSTAB.md)).
+- Verpflichtungsermächtigungen an die tatsächliche Abflussquote koppeln (C-07) und freie Mittel des Sondervermögens statt Krediten nutzen (C-08) [KI]. Jede vermiedene Million Fehlbetrag senkt den Kassenkredit unmittelbar (GG2 in Teil 0).
 
 <details><summary>Weitere Details</summary>
 
@@ -40,6 +40,7 @@ Quelle: T10 V1 aus HH2027_T1 S. 36, 94, 124 [R]; Daten `daten/C-09.json`.
 
 ### Belege
 
+- Daten `daten/C-09.json`.
 - HH2027_T1 S. 36, 94, 121, 122, 124, 767; T10 `analysen/verbindlichkeiten_ruecklagen/V1_VERBINDLICHKEITEN_RUECKLAGEN.md`, `V3_SCHULDENDIENST_VE.md`, `out/t10_atlas.json`; Antwort des Amts für Finanzwesen vom 07.12.2026 (ohne Seitenzählung); T19 S3.
 
 </details>

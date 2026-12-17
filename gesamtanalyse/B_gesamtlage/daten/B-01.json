@@ -1,0 +1,79 @@
+{
+ "id": "B-01",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "jahresergebnis_mio": [
+  {
+   "jahr": 2019,
+   "wert": 2.9,
+   "art": "Ist",
+   "beleg": "REG_2019_JA_Jahresabschluss S. 53"
+  },
+  {
+   "jahr": 2020,
+   "wert": 10.45,
+   "art": "Ist",
+   "beleg": "REG_2020_2021_JA_Jahresabschluss S. 55"
+  },
+  {
+   "jahr": 2021,
+   "wert": 5.8,
+   "art": "Ist",
+   "beleg": "REG_2020_2021_JA_Jahresabschluss S. 62"
+  },
+  {
+   "jahr": 2022,
+   "wert": 5.44,
+   "art": "Ist",
+   "beleg": "REG_2022_JA_Jahresabschluss S. 47"
+  },
+  {
+   "jahr": 2023,
+   "wert": -1.23,
+   "art": "Ist",
+   "beleg": "REG_2023_JA_Jahresabschluss S. 52"
+  },
+  {
+   "jahr": 2024,
+   "wert": 5.48,
+   "art": "Ist",
+   "beleg": "REG_2024_JA_Jahresabschluss S. 55"
+  },
+  {
+   "jahr": 2025,
+   "wert": 28.7,
+   "art": "Ist",
+   "beleg": "HH2027_T1 S. 120"
+  },
+  {
+   "jahr": 2026,
+   "wert": -38.11,
+   "art": "Plan",
+   "beleg": "HH2027_T1 S. 120"
+  },
+  {
+   "jahr": 2027,
+   "wert": -35.02,
+   "art": "Plan",
+   "beleg": "HH2027_T1 S. 120"
+  },
+  {
+   "jahr": 2028,
+   "wert": -40.51,
+   "art": "Plan",
+   "beleg": "HH2027_T1 S. 120"
+  },
+  {
+   "jahr": 2029,
+   "wert": -44.69,
+   "art": "Plan",
+   "beleg": "HH2027_T1 S. 120"
+  },
+  {
+   "jahr": 2030,
+   "wert": -47.97,
+   "art": "Plan",
+   "beleg": "HH2027_T1 S. 120"
+  }
+ ],
+ "fehlbetrag_2027_2030_mio": -168.2
+}

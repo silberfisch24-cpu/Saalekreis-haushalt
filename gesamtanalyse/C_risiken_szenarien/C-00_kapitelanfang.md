@@ -11,10 +11,10 @@ Der Plan 2027 unterschätzt die Lage: Mit dem bisherigen Kostenwachstum fehlen 2
 
 ## Worum es geht
 
-Teil C fragt, was die Planung bis 2032 gefährdet und was ein Ausgleich verlangt. Er beginnt mit den Einnahmen (C-01 bis C-05), folgt mit Jugendhilfe, Investitionen und Krediten (C-06 bis C-09) und endet mit korrigierter Planung, Ausgleichspfad und Best Case (C-10, C-11). Rechtsbindung wie in [Teil 0](../0_massstab/RECHTSBINDUNG.md); Szenarien sind Modellrechnungen [M], keine Prognosen.
+Teil C fragt, was die Planung bis 2032 gefährdet und was ein Ausgleich verlangt. Er beginnt mit den Einnahmen (C-01 bis C-05), folgt mit Jugendhilfe, Investitionen und Krediten (C-06 bis C-09) und endet mit korrigierter Planung, Ausgleichspfad und Best Case (C-10, C-11). Rechtsbindung wie in Teil 0 (Rechtsbindung); Szenarien sind Modellrechnungen [M], keine Prognosen.
 
 ![2029 fehlen 32 Mio. EUR mehr als geplant, vor allem durch Kostenwachstum](grafiken/C-00_1.svg)
-Quelle: T19 S3 [R]; Plan HH2027_T1 S. 120; Daten `daten/C-00.json`.
+Quelle: T19 S3 [R]; Plan HH2027_T1 S. 120.
 
 <details><summary>Weitere Details</summary>
 
@@ -24,6 +24,7 @@ Quelle: T19 S3 [R]; Plan HH2027_T1 S. 120; Daten `daten/C-00.json`.
 
 ### Belege
 
+- Daten `daten/C-00.json`.
 - HH2027_T1 S. 120; T19 `analysen/szenarien/out/TABELLEN.md` S3.
 
 </details>

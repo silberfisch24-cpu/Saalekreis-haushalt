@@ -22,7 +22,7 @@ Die Schlüsselzuweisung des Landes schwankt mit der Steuerkraft der Gemeinden: 2
 
 ## Chancen (Best Case)
 
-- Stellungnahme zum Übergangs-FAG gemeinsam mit dem Landkreistag (K6 in [Teil 0](../0_massstab/MASSSTAB.md)) [KI].
+- Stellungnahme zum Übergangs-FAG gemeinsam mit dem Landkreistag (K6 in Teil 0) [KI].
 
 <details><summary>Weitere Details</summary>
 

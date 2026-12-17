@@ -10,9 +10,9 @@ Nur Bericht, nichts im Atlas (Bauen erst nach Christians Freigabe).
   (`erzeuge_t15.py`), 70 Zitate mit Seitenprüfung (`zitate.csv`, `pruefe_zitate.py`: 70/70), Bericht `BERICHT.md`.
 
 ## Kernergebnisse
-- Ist 2019–2025 jedes Jahr besser als Plan (Mittel +10,9 Mio.); Polster schrumpft (Personal 4,5 → 0,9), seit 2024 Transfer über Ansatz.
+- Ist 2019–2025 jedes Jahr besser als Plan (Mittel +11,7 Mio., Plan mit Nachtrag); Polster schrumpft (Personal 4,5 → 0,9), seit 2024 Transfer über Ansatz.
 - Finanzplanung zu flach: Personal Ist +5,9 %/Jahr gegen FP ~2 %; Jugend +7,5 %/Jahr gegen FP 0,9–4,7 %.
-- Warnungen Rücklage/Liquidität/Kredite 2020–2025 nie eingetreten; Rücklage 26,1 → 36,5; Ende 2026 erwartet 19,7.
+- Warnungen Rücklage/Liquidität/Kredite 2020–2025 nie eingetreten; Rücklage 26,1 (Ende 2019 voraussichtlich) → 36,5; Ende 2026 erwartet 19,7.
 - Jugendhilfe: Anstieg 2020–2025 aus Kosten je Fall, nicht Fallzahl (T3 V6); Text sagt das Gegenteil.
 - Personal: Stellen +115, befristete verdoppelt trotz angekündigtem Abbau; Organisationsuntersuchung auf 2027 verschoben.
 - Hebesätze Kreisumlage seit 2020 unverändert; kein beziffertes Konsolidierungsprogramm in den Plänen 2020–2027.

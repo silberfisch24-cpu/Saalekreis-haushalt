@@ -9,7 +9,7 @@
 | Aussage im Bericht | Beleg |
 |---|---|
 | Ergebnis 2019–2024 laut Jahresabschluss 2,9 bis 16,5 über Plan | REG_2019_JA_Jahresabschluss S. 53; REG_2020_2021_JA_Jahresabschluss S. 55, 62; REG_2022_JA_Jahresabschluss S. 47; REG_2023_JA_Jahresabschluss S. 52; REG_2024_JA_Jahresabschluss S. 55 |
-| 2025 vorläufiges Ist 11,5 über der Satzung | Plan HH2025_T1 S. 122; Ist HH2027_T1 S. 120 |
+| 2025 vorläufiges Ist 17,2 über dem Plan mit Nachtrag, 11,5 über der Satzung | Plan HH2025_T1 S. 122, Nachtrag HH2025_NT1 S. 21; Ist HH2027_T1 S. 120 |
 | 2024 Aufwand +4,1, Mehrerträge 11,7 | REG_2024_JA_Jahresabschluss S. 55 |
 | Ergebnisverbesserung Personal 3,3 / 4,5 / 2,4 / 1,7 / 0,9 (2021–2025) | HH2023_HP S. 19; HH2024_KF S. 19; HH2025_T1 S. 19; HH2026_T1 S. 19; HH2027_T1 S. 19 |
 | Jugendamt auf der Liste 2020, 2022, 2023; nicht 2024, 2025 | HH2022_HP S. 22; HH2024_KF S. 19; HH2025_T1 S. 19; HH2026_T1 S. 19; HH2027_T1 S. 19 |
@@ -28,7 +28,7 @@
 
 | Aussage im Bericht | Beleg |
 |---|---|
-| Plan 2020: Rücklage Ende 2019 14,0, bis 2023 aufgebraucht · Ist Ende 2019 26,1 | HH2020_HP S. 65 · HH2021_T1 S. 73 |
+| Plan 2020: Rücklage Ende 2019 14,0, bis 2023 aufgebraucht · Ende 2019 voraussichtlich 26,1 (kein Ist) | HH2020_HP S. 65 · HH2021_T1 S. 73 |
 | Plan 2021: Ende 2020 12,5, Ende 2023 0 · Ist Ende 2020 24,5, Ende 2023 32,9 | HH2021_T1 S. 73 · HH2022_HP S. 74; HH2025_T1 S. 83 |
 | Plan 2022: Rücklage Ende 2024 0, Liquidität ab 2024 im Minus · Ist Rücklage 31,2, liquide Mittel 45,7 | HH2022_HP S. 74 · HH2026_T1 S. 88; REG_2024_JA_Jahresabschluss S. 12 |
 | Plan 2023: ab 2025 keine Rücklage · Ist Rücklage Ende 2025 36,5, Finanzmittelbestand 109,2 | HH2023_HP S. 71 · HH2027_T1 S. 92, 122 |

@@ -12,9 +12,9 @@
 | 2022 | −5,6 | 5,4 | +11,0 | +11,6 | +0,6 | REG_2022_JA_Jahresabschluss S. 47 |
 | 2023 | −17,8 | −1,2 | +16,5 | −4,9 | −21,4 | REG_2023_JA_Jahresabschluss S. 52 |
 | 2024 | −2,1 | 5,5 | +7,6 | +11,7 | +4,1 | REG_2024_JA_Jahresabschluss S. 55 |
-| 2025 | 17,2 | 28,7 | +11,5 | +4,7 | −6,8 | Plan HH2025_T1 S. 122, Ist HH2027_T1 S. 120 (vorläufig, vor JA) |
+| 2025 | 11,5 | 28,7 | +17,2 | +5,7 | −11,5 | Plan HH2025_T1 S. 122 + HH2025_NT1 S. 21, Ist HH2027_T1 S. 120 (vorläufig, vor JA) |
 
-Plan 2019–2024 = Planspalte des Jahresabschlusses (fortgeschriebener Plan, 2020 mit Nachtrag). 2025: Satzung; der Nachtrag 2025 senkte den Überschuss auf 11,5 (HH2027_T1 S. 19).
+Plan = fortgeschriebener Plan: 2019–2024 Planspalte des Jahresabschlusses (2020 mit Nachtrag), 2025 Satzung 17,2 mit 1. Nachtrag. Mittel der Abweichung 2019–2025: +11,7 [R].
 
 ## L2 Treffsicherheit nach Vorlauf: Ist minus Planwert
 

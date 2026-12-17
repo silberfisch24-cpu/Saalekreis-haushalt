@@ -7,13 +7,13 @@ Tabellen L1–L8: `out/TABELLEN.md`.*
 
 ## Kernaussage
 
-1. **Das Jahresergebnis fiel 2019–2025 in jedem Jahr besser aus als geplant**, im Mittel um 10,9 Mio. EUR [R] (L1). Das Polster
+1. **Das Jahresergebnis fiel 2019–2025 in jedem Jahr besser aus als geplant**, im Mittel um 11,7 Mio. EUR [R] (L1, Plan jeweils mit Nachtrag). Das Polster
    kam bis 2023 fast nur aus nicht verausgabtem Aufwand. 2024 kam es erstmals ganz aus Mehrerträgen, und seit 2024 liegen
    Transfer- und Jugendhilfeaufwand über dem Ansatz.
 2. **Die Finanzplanung schreibt die Folgejahre zu flach fort, auf beiden Seiten.** Personal wuchs 2020–2025 um 5,9 % im Jahr, die
    Finanzplanung rechnet mit gut 2 %. Der Jugend-Zuschuss wuchs um 7,5 % im Jahr, die Pläne 2023 und 2025 rechneten mit 0,9 und 3,3 % (L5).
 3. **Die jährliche Warnung trat bis 2025 nie ein.** Seit dem Plan 2020 heißt es jedes Jahr, die Rücklage werde in zwei bis drei Jahren
-   aufgebraucht sein und die Liquidität ins Minus laufen. Tatsächlich stieg die ordentliche Rücklage von 26,1 (Ende 2019) auf
+   aufgebraucht sein und die Liquidität ins Minus laufen. Tatsächlich stieg die ordentliche Rücklage von voraussichtlich 26,1 (Ende 2019, laut Plan 2021) auf
    36,5 Mio. EUR (Ende 2025), Kassenkredite wurden nie gebraucht.
 4. **Die Texte beschreiben die Treiber teils anders, als die Zahlen sie zeigen.** In der Jugendhilfe stiegen nicht die Fallzahlen,
    sondern die Kosten je Fall. Beim Personal wurden ein Rückgang (2020), der Abbau befristeter Stellen (2023) und eine
@@ -32,7 +32,7 @@ Tabellen L1–L8: `out/TABELLEN.md`.*
 
 | Linie | Was die Verwaltung schreibt | Was die Zahlen zeigen | Trifft zu? |
 |---|---|---|---|
-| Jahresergebnis | Defizit geplant, Ausgleich über Rücklage | Ist jedes Jahr besser, +2,9 bis +16,5 | Plan zu vorsichtig |
+| Jahresergebnis | Defizit geplant, Ausgleich über Rücklage | Ist jedes Jahr besser, +2,9 bis +17,2 | Plan zu vorsichtig |
 | Finanzplanung | Defizite in den Folgejahren | Aufwand und Ertrag wachsen viel schneller als geplant | Richtung ja, Höhe nein |
 | Rücklage / Liquidität | in 2–3 Jahren aufgebraucht, dann Kassenkredite | Rücklage gestiegen, Bestand Ende 2025 109,2 | bis 2025 nicht |
 | Leuna / Kreisumlage | starke Schwankung mit zwei Jahren Verzug; Folgejahre nach Leunas Finanzplanung | Richtung stimmt; Höhe im zweiten Jahr bis 15,7 daneben, 2028 6–13 zu hoch | Richtung ja, Höhe nein |
@@ -45,7 +45,7 @@ Tabellen L1–L8: `out/TABELLEN.md`.*
 
 **Worum es geht.** Wie weit liegt das Jahresergebnis vom beschlossenen Plan entfernt, und woher kommt der Unterschied?
 
-**Fakt.** Laut Jahresabschluss lag das Ergebnis 2019 bis 2024 zwischen 2,9 und 16,5 Mio. EUR über dem Plan (L1). 2025 liegt das vorläufige Ist 11,5 über der Satzung. Von 2019 bis 2023 lag der Aufwand jedes Jahr um 10 bis 21 Mio. EUR unter dem Plan (außer 2022).
+**Fakt.** Laut Jahresabschluss lag das Ergebnis 2019 bis 2024 zwischen 2,9 und 16,5 Mio. EUR über dem Plan (L1). Plan heißt hier der fortgeschriebene Plan, also mit Nachtrag. 2025 liegt das vorläufige Ist 17,2 über dem Plan mit Nachtrag (11,5 über der Satzung). Von 2019 bis 2023 lag der Aufwand jedes Jahr um 10 bis 21 Mio. EUR unter dem Plan (außer 2022).
 2024 lag er erstmals 4,1 Mio. EUR darüber; das bessere Ergebnis kam allein aus 11,7 Mio. EUR Mehrerträgen.
 
 **Treiber.** Im Rückblick jedes Vorberichts listet die Verwaltung „wesentliche Ergebnisverbesserungen“ auf. Gemeint sind Budgets,
@@ -53,10 +53,10 @@ die im Ist weniger Zuschuss brauchten als geplant, meist weil Mittel nicht ausge
 Genannt werden jedes Jahr dieselben Budgets: Personal, Schulen (Budget 04) und SGB II. Beim Personalbudget lag das Ist unter dem Plan, um 3,3 Mio. EUR (2021), 4,5 (2022), 2,4 (2023), 1,7 (2024) und 0,9 Mio. EUR (2025). Das Jugendamt stand für 2020, 2022 und 2023 auf dieser Liste, für 2024 und 2025 nicht mehr.
 Die Reihenfolge der Beträge für 2023 ist aus dem Druckbild übernommen (Liste und Beträge stehen dort getrennt).
 
-**Gegenbewegung.** Der Transferaufwand lag 2024 um 13,8 und 2025 um 8,2 Mio. EUR über dem Ansatz [R]. Der Jugend-Zuschuss lag 2024 um 1,2 und 2025 um 2,3 Mio. EUR über dem Ansatz (L3).
+**Gegenbewegung.** Der Transferaufwand lag 2024 um 13,8 und 2025 um 8,2 Mio. EUR über dem Ansatz [R]. Der Jugend-Zuschuss lag 2024 um 1,2 und 2025 um 2,3 Mio. EUR über dem Ansatz der Satzung (L3), 2025 auch nach dem Nachtrag noch um 0,7 (L7c).
 
 **Auffälligkeit.** Für 2026 rechnet die Verwaltung die übliche Verbesserung bereits ein: rund 10 Mio. EUR, die für den Ausgleich 2027
-mitgezählt werden. Das liegt nahe am Mittel der Vorjahre (10,9) [R]. Die Quellen dieses Polsters schrumpfen aber:
+mitgezählt werden. Das liegt unter dem Mittel 2019–2025 (11,7) [R]. Die Quellen dieses Polsters schrumpfen aber:
 Personal von 4,5 auf 0,9 Mio. EUR, Jugend von Verbesserung zu Mehrbedarf.
 
 ## 2. Finanzplanung: Die Folgejahre sind zu flach geplant
@@ -88,7 +88,7 @@ von 52,8 (2023) auf 54,3 Mio. EUR (2026), also um 0,5 Mio. EUR im Jahr [R].
 
 | Plan | Vorhersage | Was später berichtet wurde |
 |---|---|---|
-| 2020 | Rücklage Ende 2019: 14,0 Mio., bis 2023 „bis auf 930,2 TEUR vollständig aufgebraucht“ | Ende 2019: 26,1 Mio. |
+| 2020 | Rücklage Ende 2019: 14,0 Mio., bis 2023 „bis auf 930,2 TEUR vollständig aufgebraucht“ | Ende 2019: 26,1 Mio. (voraussichtlicher Stand laut Plan 2021) |
 | 2021 | Ende 2020: 12,5 Mio., Ende 2023: 0 | Ende 2020: 24,5, Ende 2023: 32,9 |
 | 2022 | Rücklage Ende 2024: 0, Liquidität „ab dem HHJ 2024 ins Minus“ | Rücklage Ende 2024: 31,2; liquide Mittel Ende 2024: 45,7 |
 | 2023 | „Ab dem HHJ 2025 stehen … keine Rücklagemittel mehr zur Verfügung“, dann Kassenkredite | Rücklage Ende 2025: 36,5; Finanzmittelbestand Ende 2025: 109,2 |
@@ -292,7 +292,7 @@ wegen eines Fehlbetrags trotz Polster. Das gab es zuletzt 2020.
 | Haushaltsausgleich 2025 (Plan 2024) | Ist 2025 vorläufig +28,7 | trifft zu |
 | Leuna-Anstieg 2025 ist „Einmaleffekt“ (Plan 2024) | Ansatz 2026 TH 10 186,6 nach Ist 2025 233,4; Ist 2026 offen | plausibel, offen |
 | Organisationsuntersuchung (Pläne 2025–2027) | 2025: 12.868 EUR von rund 1,0 Mio. abgeflossen, verschoben auf 2027 | nicht umgesetzt |
-| Ergebnisverbesserung 2026 rund 10 Mio. (Plan 2027) | Mittel 2019–2025: +10,9; Quellen schrumpfen | plausibel, Risiko steigt |
+| Ergebnisverbesserung 2026 rund 10 Mio. (Plan 2027) | Mittel 2019–2025: +11,7; Quellen schrumpfen | plausibel, Risiko steigt |
 | Folgejahre nach der Finanzplanung der Stadt Leuna (Plan 2027) | Kreis 2028: 116,0; Leunas Plan ergibt mit Trend der übrigen 102,6 | nur teilweise übernommen |
 | Leuna-Rückgang senkt die Kreisumlage 2028 um 18 Mio. (Kämmerei 12/2026) | Plan 2028 nur −7,7 gegenüber 2027 | Plan zu hoch |
 | Nachtrag unumgänglich, Defizit nicht mehr ausgleichbar (Nachtrag 2020) | Ist 2020 +10,4 statt −3,6 | Anlass im Jahr ja, Ergebnis nein |

@@ -179,12 +179,18 @@ def main():
         de = ja[j][("Erträge", "Abweichung")][0]; da = ja[j][("Aufwendungen", "Abweichung")][0]
         md.append(f"| {j} | {f(p[0])} | {f(e[0])} | {fs(e[0]-p[0])} | {fs(de)} | {fs(da)} | {e[1]} S. {e[2]} |")
         rows.append([j, round(p[0], 3), round(e[0], 3), round(de, 3), round(da, 3), e[1], e[2]])
+    # 2025 wie 2019–2024 mit fortgeschriebenem Plan: Satzung + 1. Nachtrag (Summenzeilen HH2025_NT1)
     a25, i25 = satz_ist(V, "gesamt", "gesamt", 18, 2025)
     ae25, ie25 = satz_ist(V, "gesamt", "gesamt", 9, 2025); aa25, ia25 = satz_ist(V, "gesamt", "gesamt", 17, 2025)
-    md.append(f"| 2025 | {f(a25[0])} | {f(i25[0])} | {fs(i25[0]-a25[0])} | {fs(ie25[0]-ae25[0])} | {fs(ia25[0]-aa25[0])} | "
-              f"Plan {a25[1]} S. {a25[2]}, Ist {i25[1]} S. {i25[2]} (vorläufig, vor JA) |")
-    md += ["", "Plan 2019–2024 = Planspalte des Jahresabschlusses (fortgeschriebener Plan, 2020 mit Nachtrag). "
-           "2025: Satzung; der Nachtrag 2025 senkte den Überschuss auf 11,5 (HH2027_T1 S. 19).", ""]
+    nt = dict((t, v / 1e6) for t, v in sqlite3.connect(ROOT / "db/haushalt_2025.sqlite").execute(
+        "select teil, differenz from planaenderung where dokument_id='HH2025_NT1' and abschnitt='Ergebnisplan' and zeilentyp='Summe'"))
+    p25 = a25[0] + nt["Erträge"] - nt["Aufwendungen"]
+    md.append(f"| 2025 | {f(p25)} | {f(i25[0])} | {fs(i25[0]-p25)} | {fs(ie25[0]-ae25[0]-nt['Erträge'])} | {fs(ia25[0]-aa25[0]-nt['Aufwendungen'])} | "
+              f"Plan {a25[1]} S. {a25[2]} + HH2025_NT1 S. 21, Ist {i25[1]} S. {i25[2]} (vorläufig, vor JA) |")
+    rows.append([2025, round(p25, 3), round(i25[0], 3), round(ie25[0]-ae25[0]-nt['Erträge'], 3), round(ia25[0]-aa25[0]-nt['Aufwendungen'], 3), i25[1], i25[2]])
+    mittel = sum(r[2] - r[1] for r in rows) / len(rows)
+    md += ["", "Plan = fortgeschriebener Plan: 2019–2024 Planspalte des Jahresabschlusses (2020 mit Nachtrag), 2025 Satzung 17,2 "
+           f"mit 1. Nachtrag. Mittel der Abweichung 2019–2025: {fs(mittel)} [R].", ""]
     schreibe_csv("l1_jahresergebnis.csv", ["jahr", "plan", "ergebnis", "abw_ertraege", "abw_aufwand", "dokument_id", "seite"], rows)
 
     # L2 Prognosefehler nach Vorlauf

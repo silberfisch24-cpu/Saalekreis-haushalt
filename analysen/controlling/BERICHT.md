@@ -1,10 +1,10 @@
 # T21 – Controlling in vier Stufen: Kreistag, Landrat, Dezernenten, Amtsleiter
 
-**Stand:** 17.12.2026 · Thread „T21 – Controlling-Praxis für vier Führungsebenen recherchieren“ · Auftrag Christian 17.12.2026
+**Stand:** 17.12.2026 · Thread „T21 – Controlling-Praxis für vier Führungsebenen recherchieren“ · Auftrag vom 17.12.2026
 · baut auf T18 (`analysen/good_governance/`) und dem Maßstab-Abschnitt „S – Steuerung und Controlling in vier Stufen“ von T20.0 auf
 (`gesamtanalyse/0_massstab/MASSSTAB.md`, PR #285) und liefert dafür die Belege am Original (Abschnitt 7).
 
-> **Grenzen.** Anders als T16–T18 wurden die Quellen **im Volltext** gelesen (Browser auf Christians Rechner, Abruf 17.12.2026).
+> **Grenzen.** Anders als T16–T18 wurden die Quellen **im Volltext** gelesen (Browser auf dem Rechner des Auftraggebers, Abruf 17.12.2026).
 > Seitenangaben: „S.“ = gedruckte Seitenzahl, „PDF-S.“ = Seite in der PDF-Datei, wo beide abweichen.
 > Nicht im Volltext lesbar waren: Sächsischer Rechnungshof, Sonderbericht Steuerungsinstrumente 2020 (Seite lässt die Auswertung nicht zu),
 > LK Lüneburg (Zugangsschranke), LK Peine (Server 503), KGSt-Bericht 5/2013 (kostenpflichtig), Leitfäden des Bayerischen Landkreistags

@@ -9,4 +9,4 @@
 
 **Offen:**
 - `pruefe_form.py` kennt Teil 3 und 4 noch nicht (T20.Q); Formprüfung sonst ohne Fehler.
-- Berichte T16–T18 mit Quellenstand je Aussage aktualisieren; Prüfstände und Leitlinien ohne Kürzel an T20.0 (Folgekosten bei Investitionen, Grundsatzbeschluss mit großer Mehrheit, Deckungsvorbehalt, Eckwerte, Konzept vor dem Konzept).
+- Berichte T16–T18 mit Quellenstand aktualisiert (PR #299); Prüfstände und Leitlinien ohne Kürzel an T20.0 (Folgekosten bei Investitionen, Grundsatzbeschluss mit großer Mehrheit, Deckungsvorbehalt, Eckwerte, Konzept vor dem Konzept).

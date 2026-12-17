@@ -508,9 +508,11 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
     if pfade and art not in ("Anhang",):
         b.P(5, "Dateipfade im sichtbaren Text (§6: Kürzel statt Pfad, Quellen in die Fußzeile): " + ", ".join(pfade[:4]))
 
-    # Regel 6: Belege
-    ohne = [e for e in einheiten(sichtbar) if ZAHL.search(e) and not BELEG.search(e)
-            and not e.lstrip().startswith(("![", "Quelle"))]
+    # Regel 6: Belege. DOKUPRAXIS §7 (#289): Belege in Fußzeile/Details, im sichtbaren Text nur wo zwingend –
+    # Hinweis je Zahl daher nur, wenn das Dokument keinen Abschnitt „### Belege“ in den Details hat.
+    hat_belege = bool(abschnitte(details, 3).get("Belege", "").strip())
+    ohne = [] if hat_belege else [e for e in einheiten(sichtbar) if ZAHL.search(e) and not BELEG.search(e)
+                                  and not e.lstrip().startswith(("![", "Quelle"))]
     for e in ohne[:5]:
         b.P(6, f"Zahl ohne Seite/[R]/[M]/Fußnote: „{e[:90]}“")
     if len(ohne) > 5:

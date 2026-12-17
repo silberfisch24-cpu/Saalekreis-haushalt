@@ -33,6 +33,6 @@ Der Kreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes
 ### Belege
 
 - HH2027_T1 S. 22, 94; Anlage 3 S. 106–112; T10 `analysen/verbindlichkeiten_ruecklagen/V2_SONDERVERMOEGEN.md`, `out/sv_massnahmen.csv`; Daten `daten/C-08.json`.
-- Anzahl: Anlage 3 (S. 106–112) weist die Finanzierungsquelle Sondervermögen (Konto 234600) bei 13 Maßnahmen aus, die CSV ebenso (Gegenprobe im Generator). Die Kernaussage von T10 V2 nennt 12; gemeint sind dort die 12 von 13 Maßnahmen, die schon in früheren Plänen standen (V2 Abschnitt 3.1). Die Zahl 12 in der V2-Kernaussage ist zu korrigieren
+- Anzahl: Anlage 3 (S. 106–112) weist die Finanzierungsquelle Sondervermögen (Konto 234600) bei 13 Maßnahmen aus, die CSV ebenso (Gegenprobe im Generator). 12 davon standen schon in früheren Plänen (T10 V2 Abschnitt 3.1).
 
 </details>

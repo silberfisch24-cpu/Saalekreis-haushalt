@@ -515,6 +515,11 @@ def lade_oeffentlich():
         return [(re.compile(z["muster"]), z["stufe"], z["hinweis"]) for z in csv.DictReader(f)]
 
 
+def ist_inhalt(p):
+    """Inhaltsdokumente (Teil 0, A–F, Steckbriefe) gehen später an die Verwaltung."""
+    return any(teil in INHALT + ["F_gesamtdokument"] for teil in p.parts)
+
+
 def pruefe_oeffentlich(dateien, regeln):
     """Christian 17.12. 14:06 (über T20): keine Chat-Zitate, persönlichen Vermerke, Namen von
     Gesprächspartnern unter gesamtanalyse/ – gilt für alle Textdateien, nicht nur Markdown."""
@@ -530,6 +535,10 @@ def pruefe_oeffentlich(dateien, regeln):
             for muster, stufe, hinweis in regeln:
                 m = muster.search(zeile)
                 if m:
+                    if stufe == "INHALT":  # T20 17.12.: Namen nur in Inhaltsdokumenten verboten
+                        if not ist_inhalt(p):
+                            continue
+                        stufe = "FEHLER"
                     aus.append((p, nr, stufe, hinweis, m.group(0)))
     return aus
 

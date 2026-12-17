@@ -62,6 +62,12 @@ with tempfile.TemporaryDirectory() as tmp:
     stufen = [st for _, _, st, _, _ in funde]
     erwarte(stufen.count("FEHLER") == 1 and "PRÜFEN" in stufen, f"Regel 11 nicht erkannt: {funde}")
     erwarte(all(nr == 1 for _, nr, _, _, _ in funde), "Regel 11: neutrale Zeile beanstandet")
+    erwarte(not any("Personenname" in h for _, _, _, h, _ in funde), "Name in Steuerungsdatei beanstandet")
+    g = Path(tmp) / "0_massstab" / "y.md"
+    g.parent.mkdir()
+    g.write_text("Geschärft durch Christian.\n", encoding="utf-8")
+    erwarte([st for _, _, st, _, _ in pf.pruefe_oeffentlich([g], pf.lade_oeffentlich())] == ["FEHLER"],
+            "Name in Inhaltsdokument nicht als FEHLER erkannt")
 
 if fehlschlaege:
     print("FEHLGESCHLAGEN:\n- " + "\n- ".join(fehlschlaege))

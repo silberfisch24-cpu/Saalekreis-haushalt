@@ -358,6 +358,14 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
         art = "Punkt"  # Diskussionspunkt der Teile 0, A–C, E mit Befund/Fragen/Chancen, ohne Rechtsbindung
     b.info.update(art=art, woerter=woerter(sichtbar))
 
+    if pfad.name == "00_kapitelanfang.md" and kopf_roh is None:
+        b.F(1, "Kapitelanfang Teil D ohne Kopf – Mindestkopf id: Dxx-00, teil: D, titel, status (§6)")
+    if "D_einzelanalysen" in pfad.parts:
+        lose = [p.name for p in pfad.parent.iterdir() if p.is_file() and p.suffix != ".md"]
+        if lose:
+            b.P(1, "lose Dateien neben den Steckbriefen (nach daten/ mit Präfix Dxx- oder nach werkzeuge/): "
+                   + ", ".join(sorted(lose)))
+
     # Platzhalter aus der Vorlage
     reste = PLATZHALTER.findall(re.sub(r"`[^`\n]*`", "", rumpf))
     if reste:

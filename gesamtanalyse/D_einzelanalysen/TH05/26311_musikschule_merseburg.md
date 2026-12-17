@@ -34,7 +34,7 @@ Quelle: HH2023_HP S. 451, HH2025_T1 S. 472, HH2026_T1 S. 476, HH2027_T1 S. 511 (
 
 ## Chancen (Best Case)
 - Entgelte in fünf Stufen ab 2028 auf 50 % Kostendeckung, mit Sozialstaffel: 0,11 Mio. EUR im ersten Jahr, 0,54 Mio. EUR je Jahr ab 2032 [M].
-- Best Case: zusätzlich ein Viertel des übrigen Zuschusses über Gruppenunterricht und Kooperationen mit Schulen, zusammen 0,69 Mio. EUR je Jahr [M]. Wir bieten an, die Stufen mit dem Landesverband und den Eltern vorzubereiten [E].
+- Best Case: zusätzlich ein Viertel des übrigen Zuschusses über Gruppenunterricht und Kooperationen mit Schulen, zusammen 0,69 Mio. EUR je Jahr [M]. Die Stufen ließen sich mit Landesverband und Elternvertretung vorbereiten [E].
 
 Maßstab Teil 0: GG1, GG6, K4.
 

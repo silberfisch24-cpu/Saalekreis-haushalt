@@ -34,7 +34,7 @@ Quelle: HH2023_HP S. 493, HH2025_T1 S. 515, HH2026_T1 S. 516, HH2027_T1 S. 500 (
 
 ## Chancen (Best Case)
 - Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,09 Mio. EUR je Jahr ab 2032 [M].
-- Best Case: zusätzlich ein Viertel des übrigen Zuschusses über einen Museumsverbund der drei Häuser (gemeinsame Kasse, Technik, Ausstellungen), zusammen 0,32 Mio. EUR je Jahr [M]. Wir können den Verbund mit Domstift und Stadt Merseburg anregen [E].
+- Best Case: zusätzlich ein Viertel des übrigen Zuschusses über einen Museumsverbund der drei Häuser (gemeinsame Kasse, Technik, Ausstellungen), zusammen 0,32 Mio. EUR je Jahr [M]. Ein Verbund ließe sich mit Domstift und Stadt Merseburg abstimmen [E].
 
 Maßstab Teil 0: GG1, GG8, K4.
 

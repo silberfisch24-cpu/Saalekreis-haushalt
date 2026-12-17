@@ -34,7 +34,7 @@ Quelle: HH2023_HP S. 497, HH2025_T1 S. 519, HH2026_T1 S. 520, HH2027_T1 S. 504 (
 
 ## Chancen (Best Case)
 - Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,14 Mio. EUR je Jahr ab 2032 [M].
-- Best Case: zusätzlich ein Viertel des übrigen Zuschusses über ein Betriebs- und Veranstaltungskonzept mit Stadt, Förderverein und Tourismus, zusammen 0,54 Mio. EUR je Jahr [M]. Voraussetzung ist eine Zählung, die wir mit der Verwaltung festlegen können [E].
+- Best Case: zusätzlich ein Viertel des übrigen Zuschusses über ein Betriebs- und Veranstaltungskonzept mit Stadt, Förderverein und Tourismus, zusammen 0,54 Mio. EUR je Jahr [M]. Voraussetzung ist eine verbindliche Zählregel [E].
 
 Maßstab Teil 0: GG1, GG8, GG9.
 

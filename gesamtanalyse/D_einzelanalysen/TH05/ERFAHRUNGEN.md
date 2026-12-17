@@ -5,8 +5,8 @@
 ## Kernaussage
 Die Vorlage trägt: Alle zehn Steckbriefe passen auf eine Seite bzw. eine halbe Seite und bestehen die Formprüfung von T20.Q ohne Fehler. Offen sind vor allem eine einheitliche **Hebelregel** und eine **Ampelregel** für alle Pakete; ohne sie rechnet und bewertet jedes Paket anders. Die übrigen Punkte sind kleine Anpassungen an Vorlage, Prüfskript und Register.
 
-## Zur Entscheidung (T20, ggf. Christian)
-1. **Hebelregel für alle Pakete.** Im Piloten: realistisch = Christians Szenario-Vorgabe (Entgelte Musikschulen 50 %, Museen und Burg 15 %, fünf Stufen ab 2028, wie T19 H2), sonst 0; Best Case = zusätzlich 25 % des verbleibenden Zuschussbedarfs (T19 H1), außer wo nichts gestaltbar ist (Breitband: nur Abschreibungen). Für Pflichtaufgaben braucht es eine eigene Regel (z. B. Fallkosten auf Ist 2025, T13).
+## Zur Entscheidung (T20, ggf. Auftraggeber)
+1. **Hebelregel für alle Pakete.** Im Piloten: realistisch = die Szenario-Vorgabe des Auftraggebers (Entgelte Musikschulen 50 %, Museen und Burg 15 %, fünf Stufen ab 2028, wie T19 H2), sonst 0; Best Case = zusätzlich 25 % des verbleibenden Zuschussbedarfs (T19 H1), außer wo nichts gestaltbar ist (Breitband: nur Abschreibungen). Für Pflichtaufgaben braucht es eine eigene Regel (z. B. Fallkosten auf Ist 2025, T13).
 2. **Ampelregel.** Im Piloten von Hand [E]: rot = Bedarf steigt deutlich und eine Entscheidung steht an oder die Kennzahlen sind nicht belastbar (Musikschule Merseburg, Burg); gelb = Hebel ab 0,25 Mio. EUR oder offene Fragen; grün = kein Hebel. Vorschlag: so in DOKUPRAXIS §3 aufnehmen.
 3. **Hebel voll wirksam.** Der Kopf kennt nur `hebel_ab`. Bei gestuften Hebeln (fünf Stufen) fehlt das Jahr der vollen Wirkung. Vorschlag: optionales Kopffeld `hebel_voll` (im Piloten 2032; steht in `daten/<id>.json`).
 

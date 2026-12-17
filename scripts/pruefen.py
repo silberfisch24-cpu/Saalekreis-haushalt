@@ -64,10 +64,13 @@ gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_ab.py
 gesamtanalyse/werkzeuge/erzeuge_c.py
+gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
 gesamtanalyse/werkzeuge/register.py
 """.split()
 # Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5); register.py zuletzt, es liest die übrigen Ausgaben.
 GA_WERKZEUGE = "gesamtanalyse/werkzeuge"
+# Ausnahmen von P6: erzeugt PDF, nicht deterministisch, keine Drift-Prüfung (P/T20.Q zu #282)
+DRUCKWERKZEUGE = {"gesamtanalyse/werkzeuge/erzeuge_pdf.py"}
 # Welche Änderungen welche Stufe auslösen (Prüfklassen A/B: Daten, Parser, Auswertungen → Drift; C: Atlas)
 DRIFT_PFADE = ("db/", "data/", "scripts/", "analysen/", "raw/", "tests/", "gesamtanalyse/")
 ATLAS_PFADE = ("dashboard/", "db/", "data/", "scripts/export_suche.py", "analysen/", "tests/atlas_konsistenz.js")
@@ -155,7 +158,8 @@ def drift():
     vorher = fingerabdruck()
     fehler = []
     kandidaten = list((ROOT / "analysen").rglob("*.py")) + [p for p in (ROOT / GA_WERKZEUGE).glob("*.py")
-                                                            if not p.name.startswith("test_")]
+                                                            if not p.name.startswith("test_")
+                                                            and p.relative_to(ROOT).as_posix() not in DRUCKWERKZEUGE]
     fremd = sorted(p.relative_to(ROOT).as_posix() for p in kandidaten
                    if "__main__" in p.read_text(encoding="utf-8") and p.relative_to(ROOT).as_posix() not in GENERATOREN)
     if fremd:
@@ -188,8 +192,10 @@ def gesamtanalyse():
         if not (ROOT / cmd[0]).exists():
             continue
         r = subprocess.run(PY + cmd, cwd=ROOT, capture_output=True, text=True)
-        melde("Gesamtanalyse", r.returncode == 0, f"{name}: " + ("ok" if r.returncode == 0 else
-              " | ".join(l for l in (r.stdout + r.stderr).splitlines() if "FEHLER" in l or "nicht" in l)[:400]))
+        zeilen = (r.stdout + r.stderr).splitlines()
+        # Meldung: FEHLER-/„nicht“-Zeilen, sonst die letzten Zeilen (z. B. Traceback bei fehlendem Modul)
+        text = " | ".join(l for l in zeilen if "FEHLER" in l or "nicht" in l) or " | ".join(zeilen[-3:])
+        melde("Gesamtanalyse", r.returncode == 0, f"{name}: " + ("ok" if r.returncode == 0 else text[:400]))
     if (ROOT / "gesamtanalyse/qa/pruefe_form.py").exists():
         r = subprocess.run(PY + ["gesamtanalyse/qa/pruefe_form.py"], cwd=ROOT, capture_output=True, text=True)
         print(f"   Formprüfung (nur Hinweis, Entscheidung T20.Q): {r.stdout.count('FEHLER')} Fehler, "

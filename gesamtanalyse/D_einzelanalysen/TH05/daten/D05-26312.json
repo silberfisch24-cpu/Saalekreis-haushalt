@@ -1,0 +1,293 @@
+{
+ "id": "D05-26312",
+ "th": "05",
+ "produkt": "26312",
+ "bezeichnung": "Kreismusikschule \"J. J. Quantz\" Außenstelle Querfurt",
+ "stufe": "kurz",
+ "rechtsbindung": "freiwillig",
+ "rechtsbindungsgrad_hh": "100 % freiwillige Aufgabe im eigenen Wirkungskreis",
+ "produktseite": 512,
+ "vbe_2027": 9.14,
+ "zuschussbedarf_2027_mio": 0.78,
+ "beleg_2027": {
+  "quelle": "HH2027_T1",
+  "seite": 515
+ },
+ "hebel_real_mio": 0.37,
+ "hebel_best_mio": 0.47,
+ "hebel": {
+  "real_mio": 0.37,
+  "best_mio": 0.47,
+  "ab": 2028,
+  "voll_ab": 2032,
+  "stufen_real": {
+   "2028": 0.073,
+   "2029": 0.147,
+   "2030": 0.22,
+   "2031": 0.293,
+   "2032": 0.366
+  },
+  "regel": "Entgelte 50 % + Best Case −25 %",
+  "rechenweg": [
+   "Entgelte auf 50% Kostendeckung: 0.50 × Kosten 1.257 − Entgelte 0.262 = 0.366 Mio. EUR, in 5 gleichen Stufen ab 2028, voll 2032",
+   "Best Case zusätzlich 25% des verbleibenden Zuschussbedarfs: 0.25 × (0.782 − 0.366) = 0.104 Mio. EUR"
+  ]
+ },
+ "reihe_zuschussbedarf_eur": [
+  {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 627809.04,
+   "quelle": "HH2023_HP",
+   "seite": 455
+  },
+  {
+   "jahr": 2023,
+   "art": "Ist",
+   "eur": 632678.2,
+   "quelle": "HH2025_T1",
+   "seite": 476
+  },
+  {
+   "jahr": 2024,
+   "art": "Ist",
+   "eur": 747832.29,
+   "quelle": "HH2026_T1",
+   "seite": 479
+  },
+  {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 776908.72,
+   "quelle": "HH2027_T1",
+   "seite": 515
+  },
+  {
+   "jahr": 2026,
+   "art": "Plan",
+   "eur": 591000.0,
+   "quelle": "HH2027_T1",
+   "seite": 515
+  },
+  {
+   "jahr": 2027,
+   "art": "Plan",
+   "eur": 782100.0,
+   "quelle": "HH2027_T1",
+   "seite": 515
+  },
+  {
+   "jahr": 2028,
+   "art": "Plan",
+   "eur": 803500.0,
+   "quelle": "HH2027_T1",
+   "seite": 515
+  },
+  {
+   "jahr": 2029,
+   "art": "Plan",
+   "eur": 828900.0,
+   "quelle": "HH2027_T1",
+   "seite": 515
+  },
+  {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 851400.0,
+   "quelle": "HH2027_T1",
+   "seite": 515
+  }
+ ],
+ "veraenderung": {
+  "ist_erstes": {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 627809.04,
+   "quelle": "HH2023_HP",
+   "seite": 455
+  },
+  "ist_letztes": {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 776908.72,
+   "quelle": "HH2027_T1",
+   "seite": 515
+  },
+  "plan_2030": {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 851400.0,
+   "quelle": "HH2027_T1",
+   "seite": 515
+  },
+  "pct_ist_erstes_bis_plan_2030": 35.6,
+  "pct_ist_2025_bis_plan_2027": 0.7
+ },
+ "struktur_2027": {
+  "kosten_mio": 1.257,
+  "entgelte_mio": 0.262,
+  "zuwendungen_mio": 0.18,
+  "personal_mio": 0.996,
+  "transfer_mio": 0.0,
+  "abschreibungen_mio": 0.071,
+  "deckung_entgelte": 0.2087,
+  "seiten": [
+   513,
+   514,
+   515
+  ]
+ },
+ "gebaeudeunterhalt_eur": [
+  {
+   "jahr": 2025,
+   "eur": 20130.13,
+   "quelle": "HH2027_T1",
+   "seite": 514
+  },
+  {
+   "jahr": 2026,
+   "eur": 26800.0,
+   "quelle": "HH2027_T1",
+   "seite": 514
+  },
+  {
+   "jahr": 2027,
+   "eur": 0.0,
+   "quelle": "HH2027_T1",
+   "seite": 514
+  },
+  {
+   "jahr": 2028,
+   "eur": 0.0,
+   "quelle": "HH2027_T1",
+   "seite": 514
+  },
+  {
+   "jahr": 2029,
+   "eur": 0.0,
+   "quelle": "HH2027_T1",
+   "seite": 514
+  },
+  {
+   "jahr": 2030,
+   "eur": 0.0,
+   "quelle": "HH2027_T1",
+   "seite": 514
+  }
+ ],
+ "mengen": {
+  "Schüler": [
+   {
+    "name": "Schüler",
+    "jahr": 2023,
+    "art": "Ist",
+    "wert": 567.0,
+    "quelle": "HH2025_T1",
+    "seite": 473,
+    "ueber": "analysen/aufgabenart/freiwillig/je_nutzer.csv (T5)"
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2024,
+    "art": "Ist",
+    "wert": 568.0,
+    "quelle": "HH2026_T1",
+    "seite": 477,
+    "ueber": "analysen/aufgabenart/freiwillig/je_nutzer.csv (T5)"
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2025,
+    "art": "Ist",
+    "wert": 597.0,
+    "quelle": "HH2027_T1",
+    "seite": 512
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2026,
+    "art": "Plan",
+    "wert": 660.0,
+    "quelle": "HH2027_T1",
+    "seite": 512
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2027,
+    "art": "Plan",
+    "wert": 660.0,
+    "quelle": "HH2027_T1",
+    "seite": 512
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2028,
+    "art": "Plan",
+    "wert": 660.0,
+    "quelle": "HH2027_T1",
+    "seite": 512
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2029,
+    "art": "Plan",
+    "wert": 660.0,
+    "quelle": "HH2027_T1",
+    "seite": 512
+   },
+   {
+    "name": "Schüler",
+    "jahr": 2030,
+    "art": "Plan",
+    "wert": 660.0,
+    "quelle": "HH2027_T1",
+    "seite": 512
+   }
+  ]
+ },
+ "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv.",
+ "zuschuss_je_einheit": {
+  "Schüler": [
+   {
+    "jahr": 2023,
+    "art": "Ist",
+    "eur": 1115.83
+   },
+   {
+    "jahr": 2024,
+    "art": "Ist",
+    "eur": 1316.61
+   },
+   {
+    "jahr": 2025,
+    "art": "Ist",
+    "eur": 1301.35
+   },
+   {
+    "jahr": 2026,
+    "art": "Plan",
+    "eur": 895.45
+   },
+   {
+    "jahr": 2027,
+    "art": "Plan",
+    "eur": 1185.0
+   },
+   {
+    "jahr": 2028,
+    "art": "Plan",
+    "eur": 1217.42
+   },
+   {
+    "jahr": 2029,
+    "art": "Plan",
+    "eur": 1255.91
+   },
+   {
+    "jahr": 2030,
+    "art": "Plan",
+    "eur": 1290.0
+   }
+  ]
+ }
+}

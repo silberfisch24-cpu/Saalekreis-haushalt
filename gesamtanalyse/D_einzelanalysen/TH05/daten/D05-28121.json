@@ -1,0 +1,136 @@
+{
+ "id": "D05-28121",
+ "th": "05",
+ "produkt": "28121",
+ "bezeichnung": "Kulturförderung",
+ "stufe": "kurz",
+ "rechtsbindung": "freiwillig",
+ "rechtsbindungsgrad_hh": "100 % freiwillige Aufgabe im eigenen Wirkungskreis",
+ "produktseite": 519,
+ "vbe_2027": 1.0,
+ "zuschussbedarf_2027_mio": 0.96,
+ "beleg_2027": {
+  "quelle": "HH2027_T1",
+  "seite": 521
+ },
+ "hebel_real_mio": 0.0,
+ "hebel_best_mio": 0.24,
+ "hebel": {
+  "real_mio": 0.0,
+  "best_mio": 0.24,
+  "ab": 2028,
+  "voll_ab": 2032,
+  "stufen_real": {},
+  "regel": "Best Case −25 %",
+  "rechenweg": [
+   "Best Case zusätzlich 25% des verbleibenden Zuschussbedarfs: 0.25 × (0.957 − 0.000) = 0.239 Mio. EUR"
+  ]
+ },
+ "reihe_zuschussbedarf_eur": [
+  {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 859458.38,
+   "quelle": "HH2023_HP",
+   "seite": 503
+  },
+  {
+   "jahr": 2023,
+   "art": "Ist",
+   "eur": 882972.4,
+   "quelle": "HH2025_T1",
+   "seite": 525
+  },
+  {
+   "jahr": 2024,
+   "art": "Ist",
+   "eur": 893498.85,
+   "quelle": "HH2026_T1",
+   "seite": 526
+  },
+  {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 870761.31,
+   "quelle": "HH2027_T1",
+   "seite": 521
+  },
+  {
+   "jahr": 2026,
+   "art": "Plan",
+   "eur": 950200.0,
+   "quelle": "HH2027_T1",
+   "seite": 521
+  },
+  {
+   "jahr": 2027,
+   "art": "Plan",
+   "eur": 956500.0,
+   "quelle": "HH2027_T1",
+   "seite": 521
+  },
+  {
+   "jahr": 2028,
+   "art": "Plan",
+   "eur": 958600.0,
+   "quelle": "HH2027_T1",
+   "seite": 521
+  },
+  {
+   "jahr": 2029,
+   "art": "Plan",
+   "eur": 966900.0,
+   "quelle": "HH2027_T1",
+   "seite": 521
+  },
+  {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 969900.0,
+   "quelle": "HH2027_T1",
+   "seite": 521
+  }
+ ],
+ "veraenderung": {
+  "ist_erstes": {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 859458.38,
+   "quelle": "HH2023_HP",
+   "seite": 503
+  },
+  "ist_letztes": {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 870761.31,
+   "quelle": "HH2027_T1",
+   "seite": 521
+  },
+  "plan_2030": {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 969900.0,
+   "quelle": "HH2027_T1",
+   "seite": 521
+  },
+  "pct_ist_erstes_bis_plan_2030": 12.9,
+  "pct_ist_2025_bis_plan_2027": 9.8
+ },
+ "struktur_2027": {
+  "kosten_mio": 0.964,
+  "entgelte_mio": 0.0,
+  "zuwendungen_mio": 0.0,
+  "personal_mio": 0.252,
+  "transfer_mio": 0.622,
+  "abschreibungen_mio": 0.0,
+  "deckung_entgelte": 0.0,
+  "seiten": [
+   520,
+   521
+  ]
+ },
+ "gebaeudeunterhalt_eur": [],
+ "mengen": {},
+ "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv.",
+ "zuschuss_je_einheit": {}
+}

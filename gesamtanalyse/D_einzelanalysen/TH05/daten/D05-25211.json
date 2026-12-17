@@ -1,0 +1,293 @@
+{
+ "id": "D05-25211",
+ "th": "05",
+ "produkt": "25211",
+ "bezeichnung": "Kulturhistorisches Museum Schloss Merseburg",
+ "stufe": "voll",
+ "rechtsbindung": "freiwillig",
+ "rechtsbindungsgrad_hh": "100 % freiwillige Aufgabe im eigenen Wirkungskreis",
+ "produktseite": 497,
+ "vbe_2027": 10.358,
+ "zuschussbedarf_2027_mio": 1.0,
+ "beleg_2027": {
+  "quelle": "HH2027_T1",
+  "seite": 500
+ },
+ "hebel_real_mio": 0.09,
+ "hebel_best_mio": 0.32,
+ "hebel": {
+  "real_mio": 0.09,
+  "best_mio": 0.32,
+  "ab": 2028,
+  "voll_ab": 2032,
+  "stufen_real": {
+   "2028": 0.019,
+   "2029": 0.037,
+   "2030": 0.056,
+   "2031": 0.074,
+   "2032": 0.093
+  },
+  "regel": "Entgelte 15 % + Best Case −25 %",
+  "rechenweg": [
+   "Entgelte auf 15% Kostendeckung: 0.15 × Kosten 1.091 − Entgelte 0.071 = 0.093 Mio. EUR, in 5 gleichen Stufen ab 2028, voll 2032",
+   "Best Case zusätzlich 25% des verbleibenden Zuschussbedarfs: 0.25 × (1.001 − 0.093) = 0.227 Mio. EUR"
+  ]
+ },
+ "reihe_zuschussbedarf_eur": [
+  {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 802416.6,
+   "quelle": "HH2023_HP",
+   "seite": 493
+  },
+  {
+   "jahr": 2023,
+   "art": "Ist",
+   "eur": 833799.45,
+   "quelle": "HH2025_T1",
+   "seite": 515
+  },
+  {
+   "jahr": 2024,
+   "art": "Ist",
+   "eur": 900679.09,
+   "quelle": "HH2026_T1",
+   "seite": 516
+  },
+  {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 1024981.13,
+   "quelle": "HH2027_T1",
+   "seite": 500
+  },
+  {
+   "jahr": 2026,
+   "art": "Plan",
+   "eur": 1083100.0,
+   "quelle": "HH2027_T1",
+   "seite": 500
+  },
+  {
+   "jahr": 2027,
+   "art": "Plan",
+   "eur": 1001100.0,
+   "quelle": "HH2027_T1",
+   "seite": 500
+  },
+  {
+   "jahr": 2028,
+   "art": "Plan",
+   "eur": 1048300.0,
+   "quelle": "HH2027_T1",
+   "seite": 500
+  },
+  {
+   "jahr": 2029,
+   "art": "Plan",
+   "eur": 1037200.0,
+   "quelle": "HH2027_T1",
+   "seite": 500
+  },
+  {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 1084400.0,
+   "quelle": "HH2027_T1",
+   "seite": 500
+  }
+ ],
+ "veraenderung": {
+  "ist_erstes": {
+   "jahr": 2021,
+   "art": "Ist",
+   "eur": 802416.6,
+   "quelle": "HH2023_HP",
+   "seite": 493
+  },
+  "ist_letztes": {
+   "jahr": 2025,
+   "art": "Ist",
+   "eur": 1024981.13,
+   "quelle": "HH2027_T1",
+   "seite": 500
+  },
+  "plan_2030": {
+   "jahr": 2030,
+   "art": "Plan",
+   "eur": 1084400.0,
+   "quelle": "HH2027_T1",
+   "seite": 500
+  },
+  "pct_ist_erstes_bis_plan_2030": 35.1,
+  "pct_ist_2025_bis_plan_2027": -2.3
+ },
+ "struktur_2027": {
+  "kosten_mio": 1.091,
+  "entgelte_mio": 0.071,
+  "zuwendungen_mio": 0.01,
+  "personal_mio": 0.689,
+  "transfer_mio": 0.006,
+  "abschreibungen_mio": 0.049,
+  "deckung_entgelte": 0.0656,
+  "seiten": [
+   498,
+   499,
+   500
+  ]
+ },
+ "gebaeudeunterhalt_eur": [
+  {
+   "jahr": 2025,
+   "eur": 78155.07,
+   "quelle": "HH2027_T1",
+   "seite": 499
+  },
+  {
+   "jahr": 2026,
+   "eur": 24400.0,
+   "quelle": "HH2027_T1",
+   "seite": 499
+  },
+  {
+   "jahr": 2027,
+   "eur": 0.0,
+   "quelle": "HH2027_T1",
+   "seite": 499
+  },
+  {
+   "jahr": 2028,
+   "eur": 0.0,
+   "quelle": "HH2027_T1",
+   "seite": 499
+  },
+  {
+   "jahr": 2029,
+   "eur": 0.0,
+   "quelle": "HH2027_T1",
+   "seite": 499
+  },
+  {
+   "jahr": 2030,
+   "eur": 0.0,
+   "quelle": "HH2027_T1",
+   "seite": 499
+  }
+ ],
+ "mengen": {
+  "Besucherzahlen": [
+   {
+    "name": "Besucherzahlen",
+    "jahr": 2023,
+    "art": "Ist",
+    "wert": 13587.0,
+    "quelle": "HH2025_T1",
+    "seite": 512,
+    "ueber": "analysen/aufgabenart/freiwillig/je_nutzer.csv (T5)"
+   },
+   {
+    "name": "Besucherzahlen",
+    "jahr": 2024,
+    "art": "Ist",
+    "wert": 13759.0,
+    "quelle": "HH2026_T1",
+    "seite": 514,
+    "ueber": "analysen/aufgabenart/freiwillig/je_nutzer.csv (T5)"
+   },
+   {
+    "name": "Besucherzahlen",
+    "jahr": 2025,
+    "art": "Ist",
+    "wert": 12110.0,
+    "quelle": "HH2027_T1",
+    "seite": 497
+   },
+   {
+    "name": "Besucherzahlen",
+    "jahr": 2026,
+    "art": "Plan",
+    "wert": 15000.0,
+    "quelle": "HH2027_T1",
+    "seite": 497
+   },
+   {
+    "name": "Besucherzahlen",
+    "jahr": 2027,
+    "art": "Plan",
+    "wert": 15000.0,
+    "quelle": "HH2027_T1",
+    "seite": 497
+   },
+   {
+    "name": "Besucherzahlen",
+    "jahr": 2028,
+    "art": "Plan",
+    "wert": 15000.0,
+    "quelle": "HH2027_T1",
+    "seite": 497
+   },
+   {
+    "name": "Besucherzahlen",
+    "jahr": 2029,
+    "art": "Plan",
+    "wert": 15000.0,
+    "quelle": "HH2027_T1",
+    "seite": 497
+   },
+   {
+    "name": "Besucherzahlen",
+    "jahr": 2030,
+    "art": "Plan",
+    "wert": 15000.0,
+    "quelle": "HH2027_T1",
+    "seite": 497
+   }
+  ]
+ },
+ "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv.",
+ "zuschuss_je_einheit": {
+  "Besucherzahlen": [
+   {
+    "jahr": 2023,
+    "art": "Ist",
+    "eur": 61.37
+   },
+   {
+    "jahr": 2024,
+    "art": "Ist",
+    "eur": 65.46
+   },
+   {
+    "jahr": 2025,
+    "art": "Ist",
+    "eur": 84.64
+   },
+   {
+    "jahr": 2026,
+    "art": "Plan",
+    "eur": 72.21
+   },
+   {
+    "jahr": 2027,
+    "art": "Plan",
+    "eur": 66.74
+   },
+   {
+    "jahr": 2028,
+    "art": "Plan",
+    "eur": 69.89
+   },
+   {
+    "jahr": 2029,
+    "art": "Plan",
+    "eur": 69.15
+   },
+   {
+    "jahr": 2030,
+    "art": "Plan",
+    "eur": 72.29
+   }
+  ]
+ }
+}

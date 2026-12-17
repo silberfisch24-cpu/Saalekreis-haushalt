@@ -1,5 +1,5 @@
 <!--
-Handgeschrieben von Thread T8 (KI) am 03.12.2026 (geprüft nach PR #47 und #74; Nr. 3 mit Vorjahresplänen HH 2025/2026 aktualisiert in der Nachtschicht) zu DB-Stand db_sha256: eb99cf37294d
+Handgeschrieben von Thread T8 (KI) am 03.12.2026 (geprüft nach PR #47 und #74; Nr. 3 mit Vorjahresplänen HH 2025/2026 aktualisiert in der Nachtschicht) zu DB-Stand eb99cf37294d. Nachgeprüft 17.12.2026 (QA): Die DB b42599e7b306 unterscheidet sich davon nur im Produktnamen 53611 „Breitband“, alle Tabellen mit Zahlen sind gleich – db_sha256: b42599e7b306
 Wird von erzeuge_bericht.py als Abschnitt 6 eingefügt. Ändert sich die DB, warnt der Generator; dann Zahlen neu prüfen.
 Regeln: nur Zahlen, die im Bericht (Abschnitte 1–4) oder in out/*.csv mit Beleg stehen; Einschätzungen als solche formulieren.
 -->

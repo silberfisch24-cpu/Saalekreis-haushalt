@@ -1,0 +1,22 @@
+# Kernzahlen als Abstimmsumme (QA M3). Jede Zeile: belegter Wert, wie er im PDF steht, und wie er aus der DB kommt.
+# art=db: „abfrage“ ist SQL (ein Wert), Vergleich mit „wert“ ± „toleranz“ (EUR). art=seite: „abfrage“ ist ein regulärer Ausdruck,
+# der auf der Belegseite (Tabelle seite, Textebene) stehen muss.
+# „quelle_abweichend“: zweiter, abweichender Quellwert mit Seite und Klärung – Pflicht, wenn der Plan denselben Wert zweimal
+# unterschiedlich druckt. „verbot“: regulärer Ausdruck, der in Berichten (analysen/**/*.md) und im Atlas (dashboard/index.html)
+# nicht ohne Hinweis auf die Klärung vorkommen darf (Zeilen mit „S. 769“ oder „fehlerhaft“ sind erlaubt).
+# Änderungen an dieser Datei nur mit Freigabe durch Christian (Regel P3).
+id;bezeichnung;db;dokument_id;seite;art;abfrage;wert;toleranz;quelle_abweichend;verbot
+K01;Gesamtbetrag der Erträge 2027 (Ergebnisplan Z. 9);haushalt.sqlite;HH2027_T1;120;db;SELECT betrag_eur FROM wert WHERE ebene='gesamt' AND plan='Ergebnisplan' AND zeile_nr=9 AND jahr=2027;480261800;0.5;;
+K02;Gesamtbetrag der Aufwendungen 2027 (Ergebnisplan Z. 17);haushalt.sqlite;HH2027_T1;120;db;SELECT betrag_eur FROM wert WHERE ebene='gesamt' AND plan='Ergebnisplan' AND zeile_nr=17 AND jahr=2027;515281700;0.5;;
+K03;Jahresergebnis 2027 (Ergebnisplan Z. 22);haushalt.sqlite;HH2027_T1;120;db;SELECT betrag_eur FROM wert WHERE ebene='gesamt' AND plan='Ergebnisplan' AND zeile_nr=22 AND jahr=2027;-35019900;0.5;;
+K04;Jahresergebnis 2030 (Finanzplanung, Ergebnisplan Z. 22);haushalt.sqlite;HH2027_T1;120;db;SELECT betrag_eur FROM wert WHERE ebene='gesamt' AND plan='Ergebnisplan' AND zeile_nr=22 AND jahr=2030;-47974700;0.5;;
+K05;Saldo laufende Verwaltungstätigkeit 2027 (Finanzplan Z. 16);haushalt.sqlite;HH2027_T1;121;db;SELECT betrag_eur FROM wert WHERE ebene='gesamt' AND plan='Finanzplan' AND zeile_nr=16 AND jahr=2027;-29989400;0.5;;
+K06;Auszahlungen Investitionstätigkeit 2027 (Finanzplan Z. 22);haushalt.sqlite;HH2027_T1;121;db;SELECT betrag_eur FROM wert WHERE ebene='gesamt' AND plan='Finanzplan' AND zeile_nr=22 AND jahr=2027;33432900;0.5;;
+K07;Finanzmittelbestand Ende 2025 (Ergebnis, Finanzplan Z. 30);haushalt.sqlite;HH2027_T1;122;db;SELECT betrag_eur FROM wert WHERE ebene='gesamt' AND plan='Finanzplan' AND zeile_nr=30 AND jahr=2025;109185199.21;0.5;;
+K08;Finanzmittelbestand Ende 2030 (Finanzplanung, Finanzplan Z. 30);haushalt.sqlite;HH2027_T1;122;db;SELECT betrag_eur FROM wert WHERE ebene='gesamt' AND plan='Finanzplan' AND zeile_nr=30 AND jahr=2030;-85128600;0.5;;
+K09;Zuschussbedarf Teilhaushalt 07 Jugend 2027 (Z. 25);haushalt.sqlite;HH2027_T1;623;db;SELECT betrag_eur FROM wert WHERE ebene='budget' AND plan='Ergebnisplan' AND budget_kz='07' AND zeile_nr=25 AND jahr=2027;-73991500;0.5;;
+K10;Kreisumlage 2027 (Konto 418200);haushalt.sqlite;HH2027_T1;765;db;SELECT betrag_eur FROM wert WHERE ebene='konto' AND plan='Ergebnisplan' AND sachkonto='418200' AND jahr=2027 AND produkt_nr='61111';123654700;0.5;;
+K11;Verpflichtungsermächtigungen 2027 (Satzung § 3);haushalt.sqlite;HH2027_T1;9;seite;Verpflichtungen,\s+34\.080\.100,00 EUR;34080100;0;;
+K12;Höchstbetrag Liquiditätskredite 2027 (Satzung § 4);haushalt.sqlite;HH2027_T1;9;seite;Liquiditätskredite wird festgesetzt auf 20\.000\.000,00 EUR;20000000;0;;
+K13;Ordentliche Rücklage, voraussichtlicher Stand 31.12.2026;haushalt.sqlite;HH2027_T1;92;seite;voraussichtlicher Stand 31\.12\.2026: 19\.666,1 TEUR;19666100;0;HH2027_T1 S. 769 druckt 24.600,0 TEUR, laut Kreisverwaltung (07.12.2026) ist S. 769 fehlerhaft, es gilt S. 92;(?i)(ordentliche Rücklage|Rücklage zu Beginn)(?:(?!Sonderrücklage)[^.\n]){0,80}24[.,]6
+K14;Jahresergebnis 2026 (Ansatz Beschluss HH 2026);haushalt_2026.sqlite;HH2026_T1;128;db;SELECT betrag_eur FROM wert WHERE ebene='gesamt' AND plan='Ergebnisplan' AND zeile_nr=22 AND jahr=2026 AND art='Ansatz';-35456100;0.5;;

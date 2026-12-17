@@ -163,12 +163,12 @@ planjahr;haushaltsjahr;wertart;richtung;kategorie;aufgabenart;gemeinde;aufteilun
 2027;2028;Finanzplanung;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;42111;;;Förderung des Sports;100000.0;ja;ja;ja;nein;;;HH2027_T1;523;ohne Ortsangabe im Plan
 2027;2029;Finanzplanung;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;42111;;;Förderung des Sports;100000.0;ja;ja;ja;nein;;;HH2027_T1;523;ohne Ortsangabe im Plan
 2027;2030;Finanzplanung;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;42111;;;Förderung des Sports;100000.0;ja;ja;ja;nein;;;HH2027_T1;523;ohne Ortsangabe im Plan
-2027;2025;Ergebnis;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;;380726.96;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
-2027;2026;Ansatz;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;;320900.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
-2027;2027;Ansatz;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;;370600.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
-2027;2028;Finanzplanung;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;;372400.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
-2027;2029;Finanzplanung;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;;374700.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
-2027;2030;Finanzplanung;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;;356500.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
+2027;2025;Ergebnis;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;Breitband;380726.96;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
+2027;2026;Ansatz;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;Breitband;320900.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
+2027;2027;Ansatz;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;Breitband;370600.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
+2027;2028;Finanzplanung;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;Breitband;372400.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
+2027;2029;Finanzplanung;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;Breitband;374700.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
+2027;2030;Finanzplanung;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;53611;;;Breitband;356500.0;ja;ja;ja;nein;;;HH2027_T1;525;ohne Ortsangabe im Plan
 2027;2025;Ergebnis;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;57111;;;Wirtschaftsförderung;336087.13;ja;ja;ja;nein;;;HH2027_T1;528;ohne Ortsangabe im Plan
 2027;2026;Ansatz;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;57111;;;Wirtschaftsförderung;418200.0;ja;ja;ja;nein;;;HH2027_T1;528;ohne Ortsangabe im Plan
 2027;2027;Ansatz;am_standort;freiwillig_kreisweit;freiwillig;kreisweit;offen;57111;;;Wirtschaftsförderung;484800.0;ja;ja;ja;nein;;;HH2027_T1;528;ohne Ortsangabe im Plan

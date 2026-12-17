@@ -1,6 +1,6 @@
 # Haushalt 2027 von oben nach unten – Textbericht
 
-> **Thread T8** · maschinell erzeugt mit `python3 -I analysen/gesamtbericht/erzeuge_bericht.py` aus `db/haushalt.sqlite` (SHA-256 eb99cf37294d…). Planjahr 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vergleichsspalten des Plans: 2025 Ergebnis · 2026 Ansatz · 2027 Ansatz · 2028–2030 Finanzplanung. Vorjahrespläne (E-007): HH 2026 (Planstand Beschluss, `HH2026_T1`) und HH 2025 (Planstand Beschluss, `HH2025_T1`, nur Ergebnispläne) für die Ergebnisse 2023 und 2024, Plan-Ist 2024 und 2025 sowie die wandernde Finanzplanung.
+> **Thread T8** · maschinell erzeugt mit `python3 -I analysen/gesamtbericht/erzeuge_bericht.py` aus `db/haushalt.sqlite` (SHA-256 b42599e7b306…). Planjahr 2027, Planstand **Vorlage** (BV 062/2026, Kreistag 09.12.2026). Vergleichsspalten des Plans: 2025 Ergebnis · 2026 Ansatz · 2027 Ansatz · 2028–2030 Finanzplanung. Vorjahrespläne (E-007): HH 2026 (Planstand Beschluss, `HH2026_T1`) und HH 2025 (Planstand Beschluss, `HH2025_T1`, nur Ergebnispläne) für die Ergebnisse 2023 und 2024, Plan-Ist 2024 und 2025 sowie die wandernde Finanzplanung.
 >
 > **Belege:** „S.“ = PDF-Seite in `HH2027_T1` (Haushaltsplan Teil I); „HH2026_T1 S.“ bzw. „HH2025_T1 S.“ = PDF-Seite im HH 2026 bzw. 2025. Beträge in TEUR, wenn nicht anders angegeben. Ergebnis = Zeile 25 des Teilergebnisplans (nach interner Leistungsverrechnung); negativ = Zuschussbedarf.
 >

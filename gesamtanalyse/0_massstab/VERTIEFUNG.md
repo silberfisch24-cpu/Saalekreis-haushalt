@@ -3,24 +3,27 @@ id: 0-03
 teil: "0"
 titel: Vertiefung am PC
 status: Entwurf
-quellenstand: suchauszug
+quellenstand: teilweise
 ---
 
-# Vertiefung: Volltexte nachlesen, sobald ein Rechner mit Browserzugang bereitsteht
+# Vertiefung: Volltexte am Original nachgelesen
 
-**Warum:** Alle ◇-Maßstäbe in `MASSSTAB.md` beruhen auf Suchauszügen. Die Seiten sind aus der Cloud gesperrt (auch `landesrecht.sachsen-anhalt.de`, am 17.12. erneut ohne Verbindung). Nachlesen per Claude im Browser auf dem Rechner des Auftraggebers, Ergebnis je Zeile: Seite, wörtliches Zitat, bestätigt oder korrigiert. Danach `quellenstand` in `MASSSTAB.md` umstellen.
+**Stand 17.12.2026.** Gelesen per Browser auf dem Rechner des Auftraggebers. 7 von 10 Volltexten und die KomHVO LSA sind geprüft; die ◇-Zeichen in `MASSSTAB.md` sind danach umgestellt. Offen bleiben 6, 7 und 10; sie stützen nur GG5, K2, K4 und K6, die als Prüfrichtung weiter gelten.
 
-**Reihenfolge:** 1–3 zuerst (Sachsen-Anhalt, direkt für das Gespräch mit der Verwaltung), dann 4–6, dann 7–10.
+| Nr. | Quelle | Stand | Was der Volltext trägt (Fundstelle) |
+|---|---|---|---|
+| 1 | MI LSA, Hinweise HKK, Erl. 30.09.2024 (MBl. LSA 2024 S. 764), geänd. 01.06.2026 (MBl. LSA 2026 S. 183) | geprüft | Ausgleich spätestens im 5. Jahr nach der Finanzplanung, Jahr zwingend nennen (Nr. 1.2); Beschluss durch die Vertretung, keine Delegation (1.3); Maßnahmen produktbezogen und beziffert, „abstrakte Prüfungsaufträge“ genügen nicht; jährlicher prüffähiger Umsetzungsbericht (Nr. 2, Anlagen 1–3); Aufgaben- und Produktkritik mit KLR (2.1); auch Pflichtaufgaben prüfen (2.2); Organisationsuntersuchung (2.2.1.1); Entgelte vor Steuern (2.2.2). Datum 30.09.2024 bestätigt. Satz zur Netto-Neuverschuldung im Text nicht gefunden. |
+| 2 | LRH LSA, Jahresbericht 2024 Teil 3 | geprüft | S. 47 nicht auf steigende Einzahlungen hoffen; S. 48 Kreistage müssen die Resilienz „dringend verbessern“, fünf Handlungsfelder; S. 49 KLR und Benchmark „zwingend erforderlich“; S. 52 Rückstand Jahresabschlüsse. **Korrektur:** Das Zitat „nicht zeitnah und nicht immer konsequent“ steht nicht in diesem Bericht. |
+| 3 | LRH LSA, Sonderbericht Kommunalfinanzen 2020 | geprüft | S. 29 Kassenkredite für Tilgung „rechtswidrige Praxis“; S. 39 Instrumente (KLR, Controlling und Berichtswesen, Vergleichsringe, Umsetzung von Prüfergebnissen); S. 42 Produktkritik mit KLR. |
+| 4 | LK Stendal, Vorlage 767/2023, Strategiekonzept Kostensenkung Jugendhilfe | geprüft | Externe Personalbemessung nach § 79 Abs. 3 SGB VIII, integriertes Fach- und Finanzcontrolling, Überprüfung nach 5 Jahren mit Bericht an den Kreistag; Steuerung „allein über die Prozesse“. **Korrektur:** Wirkung nicht belegt; „stabil“ betrifft die Zeit bis 2017. |
+| 5 | Sächsischer RH, Jahresbericht 2024 Band I, Beitrag 17 (S. 110–114) | geprüft | Kosten je Heimfall +26 % in drei Jahren; keine Prüfrechte für Entgelte, „prüfungsfreie Räume“; Rahmenvertrag von 2012. Betrifft Sachsen; der Rahmenvertrag LSA ist nicht geprüft. |
+| 6 | RH Rheinland-Pfalz, Gutachten Personalbedarf Kreisverwaltungen 2025 | offen | nicht gelesen |
+| 7 | Hessischer RH, Kommunalbericht 2015 (Prüfung 177), Kreisfinanzbericht 2022 | offen | nicht gelesen |
+| 8 | Bayern, BZ 2026 Landkreise, Anforderungen an das HKK | geprüft | 10 Prüffelder, Tabelle aller Maßnahmen über den Finanzplanungszeitraum. **Einordnung:** Bedingung für Bedarfszuweisungen, kein allgemeiner Standard; ein Kreistagsbeschluss wird dort nicht verlangt. |
+| 9 | LVwA LSA, Pressemitteilung 04.05.2026, Haushalt 2026 Stadt Halle | geprüft | Auflagen: erweitertes HKK bis 30.11.2026; externe Analyse der HzE-Kosten bis 30.09.2026; Haushaltssperre bis +20 Mio. €; Wiederbesetzungssperre; Bericht über die Wirkung der Sperre ab 30.06.2026. |
+| 10 | Bertelsmann-Arbeitskreis Haushaltskonsolidierung 2018 | offen | nicht gelesen |
+| R | KomHVO LSA § 20, § 21, § 26 | geprüft | KLR und unterjähriges Berichtswesen Pflicht; Ziele und Kennzahlen „sollen“; Vertretung „mehrmals jährlich“ unterrichten, „unverzüglich“ bei wesentlicher Verschlechterung. |
 
-1. **MI LSA, Hinweise zum Haushaltskonsolidierungskonzept, MBl. LSA 2024 S. 764, geändert MBl. LSA 2026 S. 183** – Pflichtinhalte des Konzepts (Pfad, Maßnahmen, freiwillige Aufgaben, Neuverschuldung); Datum des Erlasses (30.09. oder 17.12.2024); Änderungen 2026. Als Prüfraster für das Konzept der Verwaltung zum HH 2028. Betrifft GG3, K5. VIS.LSA `https://www.landesrecht.sachsen-anhalt.de/bsst/document/VVST-VVST_VIS00006`
-2. **LRH LSA, Jahresbericht 2024 Teil 3, Kommunalbericht** – Forderungen „Resilienz“, Aufsicht, Konzepte „nicht zeitnah und nicht immer konsequent“; fehlende Jahresabschlüsse; Seiten. Betrifft GG1, GG2, GG9. `https://lrh.sachsen-anhalt.de/fileadmin/Bibliothek/LRH/Berichte/2024/Endfassung_LRH_JB_2024_3.pdf`
-3. **LRH LSA, Beratende Äußerung Kommunalfinanzen 2020** – Kassenkredite für Tilgung „rechtswidrige Praxis“; weitere Empfehlungen zur Konsolidierung. Betrifft GG2, K3. `https://lrh.sachsen-anhalt.de/fileadmin/Bibliothek/LRH/Berichte/Sonderberichte/LRH_LSA_KomFin_2020.pdf`
-4. **LK Stendal, Grundsatzbeschluss Strategiekonzept Kostensenkung Jugendhilfe** – Datum, Maßnahmen, Kennzahlen, Berichtsrhythmus, belegte Wirkung. Betrifft J1, GG4. `https://sitzungsdienst.landkreis-stendal.de/bi/vo0050.php?__kvonr=2368`
-5. **Sächsischer RH, Jahresbericht 2024 Band I, Hilfen zur Erziehung** – Kosten je Heimfall 2018–2021, fehlende Prüfrechte, Empfehlungen zum Rahmenvertrag § 78f SGB VIII. Betrifft GG6, GG7, J3. `https://www.rechnungshof.sachsen.de/JB2024-B1_HzE.pdf`
-6. **RH Rheinland-Pfalz, Gutachten Organisation und Personalbedarf der Kreisverwaltungen (2025)** – Methode der Bedarfsbemessung, die 230 Bedarfswerte, übertragbar auf Saalekreis-Ämter? Betrifft GG5. `https://rechnungshof.rlp.de/fileadmin/rechnungshof/Berichte__Gutachten_RH_RLP/01_Gutachten_Orga_KV_mit_Lesezeichen.pdf`
-7. **Hessischer RH, Kommunalbericht 2015, Prüfung 177 „Erfolgsfaktoren Haushaltsausgleich“, und Kreisfinanzbericht 2022** – Erfolgsfaktoren, Aufwand vor Ertrag, Weitergabe der Kreisumlage über Grundsteuer B. Betrifft K2, K4. `https://rechnungshof.hessen.de/sites/rechnungshof.hessen.de/files/2022-01/kommuanlbericht_2015.pdf`
-8. **Bayern, 10-Punkte-Katalog Anforderungen an das Konsolidierungskonzept (Landkreise)** – die 10 Punkte wörtlich, als zweites Prüfraster neben Nr. 1. Betrifft K5. `https://www.idee.bayern.de/kommunaler_finanzausgleich/bedarfszuweisungen/` (Dokument „10-Punkte-Katalog Landkreise“)
-9. **LVwA LSA, Genehmigung HH 2026 Stadt Halle** – Wortlaut der Auflagen, v. a. externe HzE-Ursachenanalyse. Betrifft GG10, J1. Pressemitteilung LVwA (Link in T18, Q16)
-10. **Bertelsmann-Arbeitskreis Haushaltskonsolidierung 2018** – Erfolgsfaktoren Steuerung und Politik. Betrifft K5, K6. `https://www.bertelsmann-stiftung.de/fileadmin/files/Projekte/Kommunale_Finanzen/2017_4_AK_Haushaltskonsolidierung_2018_final.pdf`
+**Controlling in vier Stufen (Gruppe S).** Rechtsrahmen geprüft (Zeile R, Nr. 1). Beispiele anderer Kreise nur als Suchauszug (◇): LK Limburg-Weilburg (Controllingbericht alle vier Monate mit Prognose, auch Beteiligungen), LK Lüneburg (Quartalsbericht an den Finanzausschuss), LK Peine (Prognose je Produktbudget), Kreis Warendorf (Budgetregeln: Amtsleitung verantwortlich, meldet früh), LK Osterholz (Kontrakt Kreistag–Landrat 2011), KGSt. Der Limburg-Weilburg-Bericht ist ein Bild-PDF und im Browser nicht als Text lesbar.
 
-**Nicht hier:** Fallbeispiele anderer Kommunen im Detail (Kassel, Vorpommern-Greifswald, Nordfriesland u. a.) stehen als Nachlese-Liste in T16 Abschnitt 5 und T17 „Offen“. Sie ändern den Maßstab nicht und werden nur bei Bedarf eines Steckbriefs nachgelesen.
+**Nicht hier:** Fallbeispiele anderer Kommunen im Detail stehen in T16 Abschnitt 5 und T17 „Offen“.

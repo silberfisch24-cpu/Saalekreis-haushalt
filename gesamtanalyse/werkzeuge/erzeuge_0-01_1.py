@@ -1,5 +1,5 @@
-# Erzeugt gesamtanalyse/0_massstab/grafiken/0-massstab_1.svg (Einstufung [E], keine Zahlen).
-# Aufruf aus dem Repo-Root: python3 -I gesamtanalyse/werkzeuge/erzeuge_0-massstab_1.py
+# Erzeugt gesamtanalyse/0_massstab/grafiken/0-01_1.svg (Einstufung [E], keine Zahlen).
+# Aufruf aus dem Repo-Root: python3 -I gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 X0,X1,Y0,Y1=110,700,60,380
 def px(x): return X0+x*(X1-X0)
 def py(y): return Y1-y*(Y1-Y0)
@@ -46,4 +46,4 @@ a(f'<text x="20" y="{Y1+52}" font-size="11" fill="#5b6b67">Einstufung [E] T20.0 
 a(f'<text x="20" y="{Y1+68}" font-size="11" fill="#5b6b67">Dunkel = vom Kreis steuerbar · hellgrau = von außen · orange = wirkt für den Kreis, belastet die Gemeinden.</text>')
 a('</svg>')
 import sys
-open(sys.argv[1] if len(sys.argv)>1 else 'gesamtanalyse/0_massstab/grafiken/0-massstab_1.svg','w').write('\n'.join(s)+'\n')
+open(sys.argv[1] if len(sys.argv)>1 else 'gesamtanalyse/0_massstab/grafiken/0-01_1.svg','w').write('\n'.join(s)+'\n')

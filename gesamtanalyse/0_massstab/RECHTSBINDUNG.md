@@ -1,5 +1,5 @@
 ---
-id: 0-rechtsbindung
+id: 0-02
 teil: "0"
 titel: Drei Rechtsbindungsstufen
 quellenstand: original
@@ -27,11 +27,11 @@ Wir fragen bei jeder Aufgabe zweimal: Schreibt das Gesetz vor, **ob** der Kreis 
 
 <details><summary>Weitere Details</summary>
 
-**Bezug zu früheren Entscheidungen.** „echte Pflicht“ entspricht der engen Pflichtdefinition E-010 (Ob **und** Umfang gesetzlich fest), geschärft durch Christian am 17.12.2026: echte Pflicht nur, was in € festgeschrieben ist oder 1:1 durchgereicht wird; der Rest ist Aufgabenkritik. „Pflicht mit Spielraum“ umfasst `Pflicht_eigen_gestaltbar` und die Schulträgerschaft („Pflicht im Ob, Umfang gestaltbar“, E-012). Querschnittsdienste (IT, Personal, Gebäude) zählen als gestaltbar (E-012).
+**Bezug zu früheren Entscheidungen.** „echte Pflicht“ entspricht der engen Pflichtdefinition E-010 (Ob **und** Umfang gesetzlich fest), geschärft durch Vorgabe des Auftraggebers vom 17.12.2026: echte Pflicht nur, was in € festgeschrieben ist oder 1:1 durchgereicht wird; der Rest ist Aufgabenkritik. „Pflicht mit Spielraum“ umfasst `Pflicht_eigen_gestaltbar` und die Schulträgerschaft („Pflicht im Ob, Umfang gestaltbar“, E-012). Querschnittsdienste (IT, Personal, Gebäude) zählen als gestaltbar (E-012).
 
 **Lesehilfe Normwortlaut** (aus R, Abschnitt 0.3): „hat … zu“, „ist verpflichtet“, „haben Anspruch“ binden das Ob. Unbestimmte Begriffe wie „angemessen“ oder „erforderlich“ binden das Ob, setzen aber kein beziffertes Niveau; der Umfang gilt dann als gestaltbar.
 
-**Herleitung HzE** (T20, 17.12.2026, nach Christians Regel „1:1 durchgereicht“): E-012 nannte sie „Pflicht ohne Spielraum“, weil der Rechtsanspruch nach § 27 SGB VIII den Umfang an den Einzelfallbedarf bindet. Die Kosten bestimmen aber Hilfeform (Pflegefamilie oder Heim) und Entgelte (§§ 78a ff. SGB VIII, verhandelbar). Diese Einstufung ersetzt für die Gesamtanalyse die Zuordnung aus E-012.
+**Herleitung HzE** (T20, 17.12.2026, nach der Vorgabe „1:1 durchgereicht“): E-012 nannte sie „Pflicht ohne Spielraum“, weil der Rechtsanspruch nach § 27 SGB VIII den Umfang an den Einzelfallbedarf bindet. Die Kosten bestimmen aber Hilfeform (Pflegefamilie oder Heim) und Entgelte (§§ 78a ff. SGB VIII, verhandelbar). Diese Einstufung ersetzt für die Gesamtanalyse die Zuordnung aus E-012.
 
 **Belege.** `docs/06_RECHTSGRUNDLAGEN.md` Abschnitt B.4 (Grundsicherung, § 46a SGB XII), B.2 (Schülerbeförderung), B.7 (Musikschulen); Normen dort mit Fassung.
 

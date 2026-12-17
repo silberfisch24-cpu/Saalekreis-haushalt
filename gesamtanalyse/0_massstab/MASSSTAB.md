@@ -1,5 +1,5 @@
 ---
-id: 0-massstab
+id: 0-01
 teil: "0"
 titel: Maßstab Konsolidierung
 quellenstand: teilweise
@@ -13,7 +13,7 @@ pruefstand: ""
 
 Erfolgreiche Konsolidierung war fast immer von außen getragen: ein Landesprogramm mit festem Abbaupfad oder gute Konjunktur. Der Saalekreis hat beides nicht sicher in der Hand. Er muss deshalb früh, beziffert, gemessen und öffentlich selbst steuern, vor allem bei Sozial- und Jugendhilfe, die fast alle früheren Erfolgsfälle seit 2023/24 wieder ins Defizit gebracht haben.
 
-![Was sicher wirkte, lag selten in der Hand des Kreises](grafiken/0-massstab_1.svg)
+![Was sicher wirkte, lag selten in der Hand des Kreises](grafiken/0-01_1.svg)
 
 ## Was erfolgreiche Konsolidierung ausmacht
 
@@ -63,7 +63,7 @@ Wie die drei Rechtsbindungsstufen gemeint sind: `RECHTSBINDUNG.md`. Was am Origi
 
 **Grenze.** T16–T18 konnten aus der Cloud keinen Volltext öffnen (Rechnungshof-, Landes- und Kommunalseiten gesperrt). Alle ◇-Maßstäbe beruhen auf Suchauszügen. Sie sind als Prüfrichtung belastbar, weil mehrere Rechnungshöfe unabhängig dasselbe sagen; einzelne Zahlen und Zitate daraus sind es noch nicht. Nach der Vertiefung wird `quellenstand` je Maßstab umgestellt.
 
-**Grafik.** Lage der Punkte ist eine Einstufung [E] nach T16 Abschnitt 3 („belegt wirksam“, „belegt, aber nicht steuerbar“, „empfohlen, Wirkung nicht beziffert“, „klein“, „Lücke“), nicht gemessen. Erzeugt mit `werkzeuge/erzeuge_0-massstab_1.py`.
+**Grafik.** Lage der Punkte ist eine Einstufung [E] nach T16 Abschnitt 3 („belegt wirksam“, „belegt, aber nicht steuerbar“, „empfohlen, Wirkung nicht beziffert“, „klein“, „Lücke“), nicht gemessen. Erzeugt mit `werkzeuge/erzeuge_0-01_1.py`.
 
 **Bezug zum Saalekreis.** Wo die Prüfmaßstäbe heute nicht erfüllt sind, sagen T15 und T18 Abschnitt 4 (u. a. kein beziffertes Konsolidierungsprogramm 2020–2027, Rücklageneinsatz ohne Pfad, Jugendhilfe-Anstieg aus Kosten je Fall). Die Bewertung je Punkt geschieht in den Steckbriefen, nicht hier.
 

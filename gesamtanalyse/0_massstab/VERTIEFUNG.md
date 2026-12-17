@@ -1,14 +1,14 @@
 ---
-id: 0-vertiefung
+id: 0-03
 teil: "0"
 titel: Vertiefung am PC
 status: Entwurf
 quellenstand: suchauszug
 ---
 
-# Vertiefung: Volltexte nachlesen, sobald Christians PC online ist
+# Vertiefung: Volltexte nachlesen, sobald ein Rechner mit Browserzugang bereitsteht
 
-**Warum:** Alle ◇-Maßstäbe in `MASSSTAB.md` beruhen auf Suchauszügen. Die Seiten sind aus der Cloud gesperrt (auch `landesrecht.sachsen-anhalt.de`, am 17.12. erneut ohne Verbindung). Nachlesen per Claude im Browser auf Christians PC, Ergebnis je Zeile: Seite, wörtliches Zitat, bestätigt oder korrigiert. Danach `quellenstand` in `MASSSTAB.md` umstellen.
+**Warum:** Alle ◇-Maßstäbe in `MASSSTAB.md` beruhen auf Suchauszügen. Die Seiten sind aus der Cloud gesperrt (auch `landesrecht.sachsen-anhalt.de`, am 17.12. erneut ohne Verbindung). Nachlesen per Claude im Browser auf dem Rechner des Auftraggebers, Ergebnis je Zeile: Seite, wörtliches Zitat, bestätigt oder korrigiert. Danach `quellenstand` in `MASSSTAB.md` umstellen.
 
 **Reihenfolge:** 1–3 zuerst (Sachsen-Anhalt, direkt für das Gespräch mit der Verwaltung), dann 4–6, dann 7–10.
 

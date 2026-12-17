@@ -103,3 +103,42 @@ Wachstum je Jahr = geometrisches Mittel [R]. FP-Wachstum = vom Ansatz des Planja
 | 2026 | 1021,6 | 879,9 | 52,5 | HH2027_T1 S. 38; befristet HH2027_T1 S. 40 |
 | 2027 | 1021,6 | 920,6 | 53,0 | HH2027_T1 S. 38; befristet HH2027_T1 S. 40 |
 
+## L7 Nachtragshaushalte: Änderung im Ergebnisplan und späteres Ist
+
+Nachträge gab es 2020, 2022, 2025 und 2026. Der Nachtrag 2022 änderte nur Verpflichtungsermächtigungen (HH2022_NT1 S. 5), deshalb fehlt er hier. Positiv = Ergebnis besser.
+
+### L7a Ordentliches Ergebnis gesamt
+
+| Jahr | Satzung | nach Nachtrag | Änderung | Ist | Ist − Nachtrag | Beleg |
+|---|---:|---:|---:|---:|---:|---|
+| 2020 | −5,1 | −3,6 | +1,5 | 10,4 | +14,1 | HH2020_NT1 S. 66; Ist REG_2020_2021_JA_Jahresabschluss S. 55 |
+| 2025 | 17,2 | 11,5 | −5,7 | 28,7 | +17,2 | Satzung HH2025_T1 S. 122; HH2025_NT1 S. 18; Ist HH2027_T1 S. 120 (vorläufig) |
+| 2026 | −35,5 | −38,1 | −2,7 | – | – | Satzung HH2026_T1 S. 128; HH2026_NT1 S. 21; Ist offen |
+
+### L7b Nachtrag 2025 je Teilhaushalt (Zuschuss, Ergebnisplan)
+
+| TH | Bereich | Ansatz | Änderung Nachtrag | nach Nachtrag | Ist 2025 | Ist − Nachtrag | Ist − Ansatz |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 01 | Verwaltungssteuerung | −6,4 | −2,5 | −8,9 | −5,8 | +3,1 | +0,6 |
+| 02 | Interner Service | −15,6 | −0,8 | −16,4 | −14,4 | +2,0 | +1,2 |
+| 03 | Sicherheit/Ordnung | −5,5 | – | −5,5 | −4,7 | +0,8 | +0,8 |
+| 04 | Schulen/Sport | −43,0 | −0,2 | −43,3 | −38,5 | +4,8 | +4,6 |
+| 05 | Kultur | −5,6 | −0,2 | −5,8 | −7,1 | −1,2 | −1,5 |
+| 06 | Soziales | −43,3 | −1,4 | −44,7 | −41,6 | +3,1 | +1,7 |
+| 07 | Jugend | −59,9 | −1,5 | −61,4 | −62,2 | −0,7 | −2,3 |
+| 08 | Gesundheit/Veterinär | −5,9 | −0,3 | −6,3 | −6,0 | +0,2 | −0,1 |
+| 09 | Bauen/Umwelt | −28,5 | −0,2 | −28,7 | −24,4 | +4,4 | +4,1 |
+| 10 | Zentrale Finanzleistungen | 230,9 | +1,6 | 232,6 | 233,4 | +0,8 | +2,4 |
+
+Änderung Nachtrag = Summe der Einzeländerungen (HH2025_NT1 S. 18). Ist = Spalte „Ergebnis“ HH2027_T1, vorläufig.
+
+### L7c Jugend (TH 07) in den Nachträgen
+
+| Jahr | Ansatz | Änderung Nachtrag | nach Nachtrag | Ist | Ist − Nachtrag | Beleg Nachtrag |
+|---|---:|---:|---:|---:|---:|---|
+| 2020 | −42,1 | −2,7 | −44,8 | −43,2 | +1,6 | HH2020_NT1 S. 101 |
+| 2025 | −59,9 | −1,5 | −61,4 | −62,2 | −0,7 | HH2025_NT1 S. 18 |
+| 2026 | −66,7 | −3,2 | −69,9 | – | – | HH2026_NT1 S. 20 |
+
+Ist 2020 aus HH2022_HP, Ist 2025 aus HH2027_T1 (vorläufig). Ist 2026 offen.
+

@@ -2,8 +2,8 @@
 
 *Thread T15 · Stand 17.12.2026 · Grundlage für ein Konsolidierungskonzept zum HH 2028. Mio. EUR. Die Belege (Dokument und
 Seite) stehen in `BELEGE.md`, die Belege je Tabellenwert in `out/*.csv`. Kennzeichnung: ohne Zusatz = Fakt aus Plan oder Jahresabschluss · **[R]** = eigene Rechnung · **[KI]** = Einschätzung,
-keine Feststellung. Zitate sind wörtlich und gegen die Seite geprüft (`zitate.csv`, `out/zitatpruefung.txt`: 60 von 60).
-Tabellen L1–L6: `out/TABELLEN.md`.*
+keine Feststellung. Zitate sind wörtlich und gegen die Seite geprüft (`zitate.csv`, `out/zitatpruefung.txt`: 68 von 68).
+Tabellen L1–L7: `out/TABELLEN.md`.*
 
 ## Kernaussage
 
@@ -20,6 +20,10 @@ Tabellen L1–L6: `out/TABELLEN.md`.*
    Organisationsuntersuchung (seit 2025) angekündigt. Tatsächlich stiegen Stellen, Besetzung und befristete Stellen, die Untersuchung ist verschoben.
 5. **Konsolidierung bleibt in allen acht Plänen ein Ziel ohne beziffertes Programm.** Messbar gewirkt haben nur
    Bewirtschaftungssperren (2021, 2022). Die Hebesätze der Kreisumlage sind seit 2020 unverändert.
+6. **Nachträge korrigieren die Planung nicht, sie stocken sie auf.** Nachträge gab es 2020, 2022, 2025 und 2026. Jedes Mal, wenn
+   der Ergebnisplan geändert wurde, bekam die Jugend mehr Geld. Das Gesamtergebnis fiel danach trotzdem 14,1 (2020) und
+   17,2 Mio. EUR (2025) besser aus als im Nachtrag (L7). Die Schwellen für einen Pflicht-Nachtrag hat der Kreis seit 2024 selbst hoch
+   gesetzt: 5 Mio. EUR mehr Fehlbetrag und 10 Mio. EUR Mehraufwand gelten als „nicht erheblich“.
 
 ## Die Linien auf einen Blick
 
@@ -32,6 +36,7 @@ Tabellen L1–L6: `out/TABELLEN.md`.*
 | Jugendhilfe | mehr Fälle, Mehrbedarf rund 2 Mio. im Jahr | Fälle 2020–2025 gleich, Kosten je Fall hoch; +3,8 Mio. im Jahr | teilweise |
 | Personal | Tarif +2 %, Ausgleich durch unbesetzte Stellen | Ausgleich im Jahr ja, aber +5,9 % im Jahr und schrumpfendes Polster | teilweise |
 | Konsolidierung | „stetige Haushaltskonsolidierung“, Aufgabenkritik, Organisationsuntersuchung | kein beziffertes Programm; Stellen +115 seit 2021 | nein |
+| Nachträge | Anpassung an „größere Planabweichungen“ aus dem Controlling | Ist danach 14–17 Mio. besser als der Nachtrag; nur Jugend lag 2025 noch darüber | Richtung bei Jugend ja, sonst nein |
 
 ## 1. Jahresplan: Das Ist ist immer besser, aber das Polster wandert
 
@@ -160,6 +165,56 @@ In den Vorberichten 2020–2027 fand sich keine Konsolidierungsmaßnahme mit Bet
 Aufgabenkritik, Organisationsuntersuchung). Das „Eckpunktepapier zur Konsolidierung 2022“ wird erwähnt, ist aber
 nicht Teil der Pläne. Messbar gewirkt haben nur die Sperren im Vollzug.
 
+## 8. Nachtragshaushalte: Was sie über die Planung verraten
+
+**Worum es geht.** Ein Nachtrag ist Pflicht, wenn ein erheblicher Fehlbetrag droht, erhebliche Mehraufwendungen anfallen oder
+nicht geplante Investitionen kommen (§ 103 Abs. 2 KVG LSA). Was „erheblich“ ist, legt der Kreis in seiner Haushaltssatzung selbst fest.
+Unabweisbare Aufwendungen, zum Beispiel gesetzliche Leistungen, brauchen keinen Nachtrag (§ 103 Abs. 3). Ein Nachtrag zeigt also, dass
+die Abweichung zu groß wurde, um sie im laufenden Jahr aufzufangen.
+
+**Fakt: Wie viel Spielraum der Kreis sich gibt.** Die Satzungen 2020 bis 2022 legten nur eine Grenze für Investitionen fest
+(0,5 Mio. EUR). Der Nachtrag 2022 hob sie „für eine bessere Flexibilität in der Haushaltsdurchführung“ auf 1,0 Mio. EUR. Seit 2024
+stehen in jeder Satzung zwei weitere Grenzen: Ein um bis zu 5 Mio. EUR höherer Fehlbetrag und bis zu 10 Mio. EUR zusätzliche
+Aufwendungen gelten als nicht erheblich.
+
+**Fakt: Die Nachträge im Überblick (L7).**
+
+| Jahr | Auslöser laut Verwaltung | Ergebnisplan | Jugend (TH 07) | Ist danach |
+|---|---|---|---|---|
+| 2020 | Mehrbedarf Personal 1,3, Jugend 2,8, weniger FAG 1,2 Mio.; „Defizit … nicht mehr ausgeglichen“ | Defizit −5,1 → −3,6 (Mehrbedarf gedeckt durch Landes- und Bundesgeld SGB II und rund 3 Mio. Kürzungen) | −2,7 | +10,4, also 14,1 besser als Nachtrag |
+| 2021, 2023, 2024 | kein Nachtrag | – | – | jeweils besser als Plan (+12,4, +16,5, +7,6) |
+| 2022 | Mehrkosten DigitalPakt Schule | unverändert, nur Verpflichtungsermächtigungen +5,5 | – | – |
+| 2025 | 2,5 Mio. weiterer Investitionszuschuss Klinikum; zugleich „größere Planabweichungen“ im Controlling | Überschuss 17,2 → 11,5 | −1,5 | +28,7 vorläufig, also 17,2 besser als Nachtrag |
+| 2026 | Investitionen Straßenbau, Hochbau angepasst, Mehrbedarfe „nicht über das vorhandene Budget“ ausgleichbar | Defizit −35,5 → −38,1 | −3,2 | offen; Plan 2027 rechnet mit rund 10 Mio. Verbesserung |
+
+**Fakt: Nachtrag 2025 gegen das Ist (L7b).** Der Nachtrag erhöhte den Zuschuss in acht von zehn Teilhaushalten. In fünf davon lag das
+Ist am Ende sogar besser als der ursprüngliche Ansatz. Einzelne Posten:
+- Krankenhilfe: Der Nachtrag erhöhte von 1,7 auf 2,7 Mio. EUR. Ausgegeben wurden 1,4 Mio. EUR, weniger als der erste Ansatz.
+- Organisationsuntersuchung: Der Nachtrag gab 0,8 Mio. EUR dazu. Das Geld wurde nicht abgerufen und für 2027 neu eingeplant.
+- Klinikum: Der Nachtrag erhöhte den Zuschuss von 2,0 auf 4,5 Mio. EUR. Der Plan 2026 schreibt, 4,5 Mio. EUR seien 2025 gewährt worden.
+  Im vorläufigen Ist 2025 des Plans 2027 stehen auf diesem Konto 2,0 Mio. EUR. Wo die übrigen 2,5 Mio. gebucht sind, ist aus den Plänen
+  nicht zu erkennen.
+- Hilfen zur Erziehung: Der Nachtrag gab 2,0 Mio. EUR dazu. Das Ist lag trotzdem noch 0,5 Mio. EUR über dem neuen Ansatz. Die Jugend
+  ist der einzige große Teilhaushalt, der 2025 auch nach dem Nachtrag über dem Ansatz lag (−0,7).
+
+**Fakt: Personal im Nachtrag.** 2020 brauchte das Personalbudget 1,3 Mio. EUR mehr. 2026 kürzt der Nachtrag das Personalbudget um
+1,0 Mio. EUR, weil Stellen unbesetzt bleiben, „analog den Vorjahren“.
+
+**Treiber.** Formal lösten 2022, 2025 und 2026 Investitionen den Nachtrag aus. Nur 2020 begründete die Verwaltung ihn mit einem Defizit,
+das im laufenden Jahr nicht mehr auszugleichen war. 2025 und 2026 nutzte sie den ohnehin nötigen Nachtrag, um Ansätze an die
+Abweichungen aus dem Controlling anzupassen. Dabei wurden Mehrbedarfe nachgetragen, Minderbedarfe nur teilweise.
+
+**Auffälligkeit.** 2024 lag der Transferaufwand 13,8 Mio. EUR über dem Ansatz, mehr als die selbst gesetzte Grenze von 10 Mio. EUR.
+Einen Nachtrag gab es nicht. Der Gesamtaufwand lag nur 4,1 Mio. über dem Plan, die Erträge 11,7 Mio. darüber. Ob die Grenze für
+einzelne Mehraufwendungen oder für den Saldo gilt, sagt die Satzung nicht. Das ist eine Frage an die Kämmerei.
+
+**Bewertung [KI].** Die These „ein Nachtrag ist ein Zeichen für eine nicht funktionierende Planung“ trifft im Saalekreis nur zum Teil.
+Ein Nachtrag wird hier selten durch das Ergebnis erzwungen. Dafür sind die Grenzen zu weit und das jährliche Polster zu groß
+(Abschnitt 1). Aussagekräftiger ist, was im Nachtrag passiert: Die Jugend wird jedes Mal aufgestockt und reicht 2025 trotzdem nicht.
+Andere Budgets werden aufgestockt und dann nicht ausgeschöpft. Der Nachtrag macht die Planung also nicht genauer. Er verschiebt Mittel
+zu den Budgets, die sich melden, während das Gesamtergebnis wieder deutlich besser ausfällt. Ein echtes Warnsignal wäre ein Nachtrag
+wegen eines Fehlbetrags trotz Polster. Das gab es zuletzt 2020.
+
 ## Faktencheck: Aussagen der Verwaltung gegen die Zahlen
 
 | Aussage (Plan) | Zahlen | Ergebnis |
@@ -178,8 +233,11 @@ nicht Teil der Pläne. Messbar gewirkt haben nur die Sperren im Vollzug.
 | Leuna-Anstieg 2025 ist „Einmaleffekt“ (Plan 2024) | Ansatz 2026 TH 10 186,6 nach Ist 2025 233,4; Ist 2026 offen | plausibel, offen |
 | Organisationsuntersuchung (Pläne 2025–2027) | 2025: 12.868 EUR von rund 1,0 Mio. abgeflossen, verschoben auf 2027 | nicht umgesetzt |
 | Ergebnisverbesserung 2026 rund 10 Mio. (Plan 2027) | Mittel 2019–2025: +10,9; Quellen schrumpfen | plausibel, Risiko steigt |
+| Nachtrag unumgänglich, Defizit nicht mehr ausgleichbar (Nachtrag 2020) | Ist 2020 +10,4 statt −3,6 | Anlass im Jahr ja, Ergebnis nein |
+| Planansätze an „größere Planabweichungen“ angepasst (Nachtrag 2025) | Ist in TH 01–04, 06, 09 zusammen 18,1 Mio. besser als der Nachtrag; Jugend 0,7 schlechter | nur bei Jugend in richtiger Richtung |
+| Klinikum 2025 4,5 Mio. gewährt (Plan 2026) | Ist-Konto 2025: 2,0 Mio. | offen, nachfragen |
 
-Belege: `BELEGE.md` und L1–L6 in `out/TABELLEN.md`.
+Belege: `BELEGE.md` und L1–L7 in `out/TABELLEN.md`.
 
 ## Was über die Jahre stimmt und was nicht
 
@@ -207,6 +265,9 @@ Diese Punkte sind Einschätzungen aus den Mustern oben, keine Feststellungen.
    Abwägung zwischen Kreis und Gemeinden, keine Rechenfrage.
 6. **Jede Maßnahme mit Betrag, Jahr und Ist-Kontrolle.** Bisher stand „Konsolidierung“ als Ziel im Text. Nachprüfbar wird sie erst,
    wenn jede Maßnahme im Folgejahr gegen das Ist geprüft wird.
+7. **Nachtragsgrenzen und Controlling als Frühwarnung nutzen.** Die Grenzen von 5 und 10 Mio. EUR lassen große Abweichungen ohne
+   Kreistag zu. Ein Konzept könnte niedrigere Grenzen in der Satzung 2028 vorsehen und einen unterjährigen Controllingbericht je Budget
+   an den Finanzausschuss verlangen. Dann wird sichtbar, was die Verwaltung im Nachtrag 2025 selbst „größere Planabweichungen“ nennt.
 
 ## Grenzen
 
@@ -217,6 +278,8 @@ Diese Punkte sind Einschätzungen aus den Mustern oben, keine Feststellungen.
 - Die Rücklagenstände der Vorberichte sind die liquiditätsnahe Rechnung der Verwaltung, nicht die Bilanzposition 1.1.2.
 - Bei der Bewirtschaftung der Schulen 2019 aus dem Entwurf 2021 gibt es einen Quellfehler. Sie werden hier nicht verwendet
   (`data/texte/README_2021.md`). Die Finanzpläne der Teilhaushalte 2023 fehlen; sie werden nicht gebraucht, verglichen wird der Ergebnisplan.
+- Über- und außerplanmäßige Ausgaben (§ 105 KVG LSA) stehen nicht in den Plänen, sondern in einzelnen Kreistagsbeschlüssen. Sie sind
+  hier nicht ausgewertet. Die Einzeländerungen der Nachträge sind Teilbeträge eines Kontos; Ist-Vergleiche je Konto sind deshalb Näherungen.
 - Die Jugendhilfe-Fallzahlen und die Stellen stammen aus geprüften Tabellen von T3 und T4 und wurden nicht neu aus den PDFs gelesen.
 
 ## Dateien und Ablauf

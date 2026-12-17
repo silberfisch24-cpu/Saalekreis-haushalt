@@ -81,6 +81,27 @@
 | Konsolidierung „maximal … teilweise kompensiert“ | HH2026_ANL3 S. 8 |
 | Eckpunktepapier zur Konsolidierung 2022 | HH2023_HP S. 35 |
 
+## 8. Nachtragshaushalte
+
+| Aussage im Bericht | Beleg |
+|---|---|
+| Nachträge 2020, 2022, 2025, 2026; keiner 2021, 2023, 2024 | raw/pdf/MANIFEST.csv (Nachtrag1); Rückblicke HH2022_HP S. 22, HH2026_T1 S. 20, HH2027_T1 S. 19 |
+| Grenze Investitionen 0,5 Mio. (2020–2022), 1,0 Mio. ab 2023 | HH2020_HP S. 10; HH2022_HP S. 10; HH2023_HP S. 10 |
+| Nachtrag 2022 hebt Grenze „für eine bessere Flexibilität“ auf 1,0 Mio.; nur VE +5,5 Mio. (DigitalPakt) | HH2022_NT1 S. 5, 7 |
+| Grenzen 5 Mio. Fehlbetrag / 10 Mio. Mehraufwand seit 2024 | HH2024_KF S. 10; HH2025_T1 S. 10; HH2026_T1 S. 10; HH2027_T1 S. 10 |
+| Nachtrag 2020: Mehrbedarf, Kürzungen rund 3 Mio., Defizit −5,1 → −3,6, „unumgänglich“ | HH2020_NT1 S. 9–10, 66 |
+| Nachtrag 2025: Klinikum 2,5 Mio. (§ 103 Abs. 2 Nr. 3), „größere Planabweichungen“, Überschuss 17,2 → 11,5 | HH2025_NT1 S. 7–8, Einzeländerungen S. 18–19 |
+| Nachtrag 2026: Auslöser, Defizit −35,5 → −38,1, Jugend −3,2, Personal +1,0 „analog den Vorjahren“ | HH2026_NT1 S. 7–8, 20–21 |
+| Ist danach: 2020 +10,4; 2025 +28,7 (vorläufig); 2026 rund 10 Mio. Verbesserung erwartet | JA 2020/2021 S. 55; HH2027_T1 S. 120, 92 |
+| Nachtrag 2025 je Teilhaushalt gegen Ist | L7b (`out/l7_nachtraege.csv`): HH2025_T1, HH2025_NT1 S. 18, HH2027_T1 |
+| Krankenhilfe 1,7 → 2,7, Ist 1,4 | HH2025_NT1 S. 18; Ansatz HH2025_T1 S. 556; Ist HH2027_T1 S. 551 (Konto 31141.545400) |
+| Organisationsuntersuchung +0,8 Mio., nicht abgerufen, 2027 neu | HH2025_NT1 S. 18; HH2027_T1 S. 47 |
+| Klinikum 2,0 → 4,5 Mio.; „4,5 Mio. gewährt“; Ist-Konto 2,0 Mio. | HH2025_NT1 S. 18; HH2026_T1 S. 39; HH2027_T1 S. 301 (Konto 57311.531506), S. 96 |
+| Hilfen zur Erziehung +2,0 Mio.; Ist 0,5 über neuem Ansatz | HH2025_NT1 S. 18; Ansatz HH2025_T1 S. 659 (15,87 Mio.); Ist HH2027_T1 S. 647 (18,40 Mio., Konto 36331.533200) |
+| Jugend (TH 07) in allen Nachträgen | L7c: HH2020_NT1 S. 101; HH2025_NT1 S. 18; HH2026_NT1 S. 20 |
+| 2024: Transfer +13,8 über Ansatz, Aufwand +4,1, Erträge +11,7 | siehe Abschnitt 1; JA 2024 S. 55 |
+| § 103 Abs. 2 und 3, § 105 KVG LSA | docs/06_RECHTSGRUNDLAGEN.md A.6 |
+
 ## Faktencheck
 
 | Aussage | Beleg |
@@ -95,6 +116,9 @@
 | Abbau befristeter Stellen (2023) | HH2023_HP S. 35 |
 | Haushaltsausgleich 2025, „Einmaleffekt“ (2024) | HH2024_KF S. 81 |
 | Ergebnisverbesserung 2026 rund 10 Mio. (2027) | HH2027_T1 S. 92 |
+| Nachtrag 2020 „unumgänglich“ | HH2020_NT1 S. 10 |
+| „größere Planabweichungen“ (Nachtrag 2025) | HH2025_NT1 S. 7 |
+| Klinikum 4,5 Mio. gewährt (Plan 2026) | HH2026_T1 S. 39; Ist HH2027_T1 S. 301 |
 
 ## Einschätzung und Grenzen
 

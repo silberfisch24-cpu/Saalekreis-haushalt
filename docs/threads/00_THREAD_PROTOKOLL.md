@@ -1,6 +1,6 @@
 # Thread-Organisation
 
-> **Leitdokument (≤ 3 KB).** Langfassung mit Pfadtabelle bis 16.12.2026: `docs/archiv/00_THREAD_PROTOKOLL_bis_2026-12-16.md`.
+> **Leitdokument (≤ 3 KB).** Langfassung bis 16.12.2026: `docs/archiv/00_THREAD_PROTOKOLL_bis_2026-12-16.md`.
 > Das Repo ist die einzige gemeinsame Wahrheit: Ergebnisse gelten erst, wenn sie per PR in `main` gemergt sind.
 
 ## Rollen
@@ -11,22 +11,7 @@
 - **K – Konzept & Entscheidungen:** Fragen, Karten und PRs aus K gibt **nur Christian** frei.
 
 ## Kennungen
-| Kennung | Thema | Pfade |
-|---|---|---|
-| T0 | Führungsdokumente (abgeschlossen 11.12.) | `docs/00–05` |
-| T1 | Quellen | `raw/`, `docs/04_QUELLEN.md` |
-| T2 | Parser, DB, Atlas (veröffentlicht als einziger) | `scripts/ db/ data/ tests/ dashboard/` |
-| T3 / T4 / T5 | Jugendhilfe / Stellenplan / Pflicht-freiwillig | `analysen/jugendhilfe/`, `personal/`, `aufgabenart/` + `data/aufgabenart.csv` |
-| T7 / T8 / T9 / T10 | Leuna-Kreisumlage / Textbericht / Hauptbefunde / Verbindlichkeiten | `analysen/leuna_kreisumlage/`, `gesamtbericht/`, `hauptbefunde/`, `verbindlichkeiten_ruecklagen/` |
-| T11 / T12 / T13 / T14 | Atlas-Struktur / Konnexität / Plananpassung / Musikschulen | `dashboard/`, `analysen/konnexitaet/` u. a. |
-| P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
-| R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
-| A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |
-| V | Vorjahre: „Haushalte 20xx erfassen“, „Verwaltungstexte 20xx erfassen“, „Verwaltungstexte je Amt chronologisch bündeln“ (E-021) | `data/hh20xx/`, `data/ja/`, `data/texte/`, `analysen/texte_chronologisch/` |
-| K | Konzept & Entscheidungen | keine eigenen Pfade |
-| Ü | Überwachung Nachtschicht (abgeschlossen) | – |
-
-Im Zweifel gilt die Pfadtabelle der Langfassung im Archiv. Status je Thread: `docs/threads/<Kennung>_STATUS.md`. Neue Kennungen nur durch den Koordinator.
+Tabelle mit Thema und Schreibpfaden je Kennung: `docs/threads/01_KENNUNGEN.md`. Neue Kennungen nur durch den Koordinator.
 
 ## Spielregeln
 1. **Start:** `CLAUDE.md`, `00_PROJEKTAUFTRAG.md`, `01_PHASENPLAN.md`, dieses Dokument, eigener Auftrag.

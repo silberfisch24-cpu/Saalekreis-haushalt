@@ -164,21 +164,36 @@ Texte je Jahr: 2020: 115 · 2021: 127 · 2022: 15 · 2023: 134 · 2024: 15 · 20
 
 |  | EUR | Ergebnis 2018 | Plan 2019 | Plan 2020 |
 |---|---|---|---|---|
-|  | Teilabschluss | -13.019.350,97 | -17.403.700 | -15.761.500 |
-|  | darunter: 111 Verwaltungssteuerung u. |  |  |  |
-|  | -service Hochbaumanagement | -3.859.413,86 | -5.197.900 | -4.962.200 |
-|  | 511 Räumliche Planungs- und |  |  |  |
-|  | Entwicklungsmaßnahmen | -401.980,20 | -413.400 | -432.200 |
-|  | 521 Bau- und Grundstücksordnung | -15.772,26 | -337.300 | -325.700 |
-|  | 522 Wohnbauförderung | -66.899,50 | -67.800 | -68.500 |
-|  | 523 Denkmalschutz und -pflege | -205.167,45 | -231.300 | -204.800 |
-|  | 537 Abfallwirtschaft | -9.685,06 | 0 | 0 |
-|  | 542 Kreisstraßen | -6.233.187,13 | -8.673.500 | -7.316.800 |
-|  | 552 Öffentliche |  |  |  |
-|  | Gewässer/Wasserbauliche Anlagen | -875.808,99 | -939.900 | -868.500 |
-|  | Naturschutz und 554 Landschaftspflege | -537.130,33 | -578.000 | -596.400 |
-|  | 555 Land- und Forstwirtschaft | -58.330,85 | -57.200 | -63.000 |
-|  | 561 Umweltschutzmaßnahmen | -755.975,34 | -907.400 | -923.400 |
+|  |  | -13.019.350,97 | -17.403.700 | -15.761.500 |
+|  | Teilabschluss |  |  |  |
+|  | darunter: 111 |  |  |  |
+|  | Verwaltungssteuerung u. |  |  |  |
+|  |  | -3.859.413,86 | -5.197.900 | -4.962.200 |
+|  | -service Hochbaumanagement |  |  |  |
+|  | 511 |  |  |  |
+|  | Räumliche Planungs- und |  |  |  |
+|  |  | -401.980,20 | -413.400 | -432.200 |
+|  | Entwicklungsmaßnahmen |  |  |  |
+|  | 521 | -15.772,26 | -337.300 | -325.700 |
+|  | Bau- und Grundstücksordnung |  |  |  |
+|  | 522 | -66.899,50 | -67.800 | -68.500 |
+|  | Wohnbauförderung |  |  |  |
+|  | 523 | -205.167,45 | -231.300 | -204.800 |
+|  | Denkmalschutz und -pflege |  |  |  |
+|  | 537 | -9.685,06 | 0 | 0 |
+|  | Abfallwirtschaft |  |  |  |
+|  | 542 | -6.233.187,13 | -8.673.500 | -7.316.800 |
+|  | Kreisstraßen |  |  |  |
+|  | 552 |  |  |  |
+|  | Öffentliche |  |  |  |
+|  | Gewässer/Wasserbauliche | -875.808,99 | -939.900 | -868.500 |
+|  | Anlagen |  |  |  |
+|  | Naturschutz und 554 | -537.130,33 | -578.000 | -596.400 |
+|  | Landschaftspflege |  |  |  |
+|  | 555 | -58.330,85 | -57.200 | -63.000 |
+|  | Land- und Forstwirtschaft |  |  |  |
+|  | 561 | -755.975,34 | -907.400 | -923.400 |
+|  | Umweltschutzmaßnahmen |  |  |  |
 
 ### 2021
 

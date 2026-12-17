@@ -117,6 +117,19 @@ class Svg:
         pfad.write_text(self.inhalt(), encoding="utf-8")
 
 
+class SvgFussnote(Svg):
+    """Wie Svg, aber ohne Quellzeile im Bild (DOKUPRAXIS §7, 17.12.2026): Die Quelle steht als Fußnote im Dokument.
+    quelle() merkt sich die Zeilen (Attribut quellen) und kürzt das Bild um den Platz, den sie eingenommen hätten."""
+
+    def quelle(self, *zeilen):
+        self.quellen = list(zeilen)
+        alt_kopf = f'viewBox="0 0 {self.b} {self.h}" width="{self.b}" height="{self.h}"'
+        alt_rect = f'<rect width="{self.b}" height="{self.h}" fill="{WEISS}"/>'
+        self.h -= 15 * len(zeilen) + 4
+        self.teile[0] = self.teile[0].replace(alt_kopf, f'viewBox="0 0 {self.b} {self.h}" width="{self.b}" height="{self.h}"')
+        self.teile = [t.replace(alt_rect, f'<rect width="{self.b}" height="{self.h}" fill="{WEISS}"/>') for t in self.teile]
+
+
 # ------------------------------------------------------------------ Achsen
 def schritt_fuer(vmin, vmax, ziel=5):
     """Runder Rasterschritt (1, 2, 2,5, 5 × 10^n) für etwa `ziel` Linien."""

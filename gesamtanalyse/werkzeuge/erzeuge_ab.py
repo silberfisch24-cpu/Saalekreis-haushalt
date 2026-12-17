@@ -87,7 +87,7 @@ def a5(reihe, quelle=None):
 
 
 # ------------------------------------------------------------------ SVG-Bausteine (werkzeuge/grafik.py)
-Svg, esc, legende_ist_plan = g.Svg, g.esc, g.legende_ist_plan
+Svg, esc, legende_ist_plan = g.SvgFussnote, g.esc, g.legende_ist_plan
 
 
 def saeulen(svg, werte, **kw):

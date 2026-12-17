@@ -120,7 +120,7 @@ def bloecke_th(th):
 
 
 # ------------------------------------------------------------------ SVG-Bausteine (werkzeuge/grafik.py)
-Svg, esc, achse_y = g.Svg, g.esc, g.achse_y
+Svg, esc, achse_y = g.SvgFussnote, g.esc, g.achse_y
 
 
 def linien(svg, reihen, jahre, vmin, vmax, schritt, oben=70, unten=330, links=70, rechts=700):

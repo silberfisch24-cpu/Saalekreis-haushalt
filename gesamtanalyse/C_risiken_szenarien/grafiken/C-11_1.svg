@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" width="760" height="346" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Kein Paket erreicht 2032 den Ausgleich, der Best Case lässt rund 16 Mio. EUR offen</title>
 <desc id="d">Jahresergebnis 2032 in Mio. EUR im Szenario a (Leuna wie bisher) ohne und mit Maßnahmenpaketen; Ziel 0.</desc>
-<rect width="760" height="380" fill="#ffffff"/>
+<rect width="760" height="346" fill="#ffffff"/>
 <line x1="260.0" y1="60.0" x2="260.0" y2="290.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="260.0" y="306.0" font-size="11" fill="#5b6b67" text-anchor="middle">−140</text>
 <line x1="325.7" y1="60.0" x2="325.7" y2="290.0" stroke="#d5dedb" stroke-width="1"/>
@@ -34,6 +34,4 @@
 <text x="250.0" y="271.0" font-size="12" fill="#17211f" text-anchor="end">Best Case (Paket 2 plus, Deckel 2 %)</text>
 <text x="661.8" y="271.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−15,9</text>
 <text x="724.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="middle">Ziel 0</text>
-<text x="20.0" y="353.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: T19 S6, S6a [R][M] (analysen/szenarien/out/TABELLEN.md). Ausgleichspfad: Fehlbetrag 2027</text>
-<text x="20.0" y="368.0" font-size="11" fill="#5b6b67" text-anchor="start">(35,0 Mio. EUR, HH2027_T1 S. 120) sinkt in fünf gleichen Schritten auf 0 im Jahr 2032.</text>
 </svg>

@@ -102,7 +102,7 @@ def g1(bedarf, deckung):
     jahre = list(range(2020, 2031))
     ist = lambda d: {j: (d.get(j) if j <= 2025 else None) for j in jahre}
     plan = lambda d: {j: (d.get(j) if j >= 2025 else None) for j in jahre}
-    svg = g.Svg("Seit 2026 decken die allgemeinen Mittel den Bedarf der Fachbereiche nicht mehr",
+    svg = g.SvgFussnote("Seit 2026 decken die allgemeinen Mittel den Bedarf der Fachbereiche nicht mehr",
                 "Linien 2020–2030: Zuschussbedarf der Teilhaushalte 01–09 und Deckungsmittel Teilhaushalt 10, "
                 "Ist bis 2025, Plan ab 2026; 2022 fehlt (nur Kurzfassung).", 760, 400)
     x, y = g.linien(svg, [
@@ -127,7 +127,7 @@ def g1(bedarf, deckung):
 
 def g2(ek_plan, ek_korr, ek_pfad_ziel):
     jahre = list(range(2025, 2033))
-    svg = g.Svg("Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt",
+    svg = g.SvgFussnote("Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt",
                 "Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), korrigiert nach Ist-Trend, "
                 "Orientierungspfad bis 2032; Nulllinie = Überschuldung.", 760, 400)
     x, y = g.linien(svg, [
@@ -146,7 +146,7 @@ def g2(ek_plan, ek_korr, ek_pfad_ziel):
 
 
 def g3(luecke_2030, einwaende):
-    svg = g.Svg("Keiner der üblichen Einwände schließt mehr als einen kleinen Teil der Lücke",
+    svg = g.SvgFussnote("Keiner der üblichen Einwände schließt mehr als einen kleinen Teil der Lücke",
                 "Balken: Lücke 2030 nach korrigierter Planung gegenüber dem Betrag, den jeder Einwand höchstens erklärt.",
                 760, 24 + 30 * (len(einwaende) + 1) + 60)
     zeilen = [dict(label="Lücke 2030 (korrigiert)", wert=luecke_2030, farbe=g.SCHLECHT)]
@@ -159,7 +159,7 @@ def g3(luecke_2030, einwaende):
 
 # ------------------------------------------------------------------ Teil 2
 def g4(ziele):
-    svg = g.Svg("Bei allen drei Zielen ist der Abstand heute groß",
+    svg = g.SvgFussnote("Bei allen drei Zielen ist der Abstand heute groß",
                 "Tafel: je Ziel Prüfgröße, Wert heute, Plan und korrigiert 2032, Zielwert 2032.", 760, 250)
     kopf = ["Ziel", "Ausgangswert", "Plan 2032", "korrigiert 2032", "Ziel 2032"]
     xs = [20, 330, 440, 560, 680]

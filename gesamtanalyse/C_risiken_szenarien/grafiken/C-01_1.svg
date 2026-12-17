@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 386" width="760" height="386" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Die übrigen 19 Gemeinden zahlen fast jedes Jahr mehr, Leuna schwankt stark</title>
 <desc id="d">Kreisumlage 2019–2027 in Mio. EUR, gestapelt: übrige 19 Gemeinden und Stadt Leuna; 2019–2026 Festsetzung, 2027 Planung.</desc>
-<rect width="760" height="420" fill="#ffffff"/>
+<rect width="760" height="386" fill="#ffffff"/>
 <line x1="70.0" y1="330.0" x2="740.0" y2="330.0" stroke="#5b6b67" stroke-width="1"/>
 <text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
 <line x1="70.0" y1="286.7" x2="740.0" y2="286.7" stroke="#d5dedb" stroke-width="1"/>
@@ -68,6 +68,4 @@
 <text x="208.0" y="367.0" font-size="11.5" fill="#17211f" text-anchor="start">Stadt Leuna</text>
 <rect x="310.0" y="357.0" width="12.0" height="12.0" rx="2" fill="#cce3f0" stroke="#0072b2" stroke-width="1.5" stroke-dasharray="3 2"/>
 <text x="328.0" y="367.0" font-size="11.5" fill="#17211f" text-anchor="start">2027 Planung, sonst Festsetzung</text>
-<text x="20.0" y="393.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: T7 Abschnitt 4a (analysen/leuna_kreisumlage/zeitreihe_kreisumlage.json); Haushalte 2021–2027,</text>
-<text x="20.0" y="408.0" font-size="11" fill="#5b6b67" text-anchor="start">Vorbericht Kreisumlage; 2027 HH2027_ANL3 S. 3. Hebesätze 39/41/45 v. H. seit 2011 (HH2027_T1 S. 9; HH2027_ANL3 S. 2; T7 B150).</text>
 </svg>

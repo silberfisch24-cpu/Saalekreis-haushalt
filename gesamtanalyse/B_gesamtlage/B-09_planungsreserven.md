@@ -10,16 +10,15 @@ quellenstand: original
 
 ## Kernaussage
 
-Bei 26 Produkten liegt der Ansatz 2027 zusammen 41,7 Mio. EUR über dem Ist 2025 (T9 A3, Ergebnisplan Zeile 25, HH2027_T1) [R]. 13 davon schlossen 2024 und 2025 besser ab als geplant; auf sie entfallen 17,8 Mio. EUR, dort spricht viel für vorsichtige Planung [KI]. 8,8 Mio. EUR sind Spitzen 2027, die 2028 wieder sinken [R].
+Bei 26 Produkten liegt der Ansatz 2027 zusammen 41,7 Mio. EUR über dem Ist 2025 (Ergebnisplan Zeile 25)[^q1] [R]. 13 davon schlossen 2024 und 2025 besser ab als geplant; auf sie entfallen 17,8 Mio. EUR, dort spricht viel für vorsichtige Planung [KI]. 8,8 Mio. EUR sind Spitzen 2027, die 2028 wieder sinken [R].
 
-![17,8 der 41,7 Mio. EUR Mehransatz liegen bei Produkten mit zwei guten Jahren](grafiken/B-09_1.svg)
-Quelle: T9 A3 (Ansatz und Ist 2025 HH2027_T1; Plan-Ist 2024/2025 HH2025_T1, HH2026_T1, HH2027_T1) [R]; Daten `daten/B-09.json`.
+![17,8 der 41,7 Mio. EUR Mehransatz liegen bei Produkten mit zwei guten Jahren](grafiken/B-09_1.svg)[^q2]
 
 ## Befund
 
-- Größte Produkte mit zwei guten Jahren: 11161 Informationsverarbeitung (+1,9 und +2,2 Mio. EUR besser als Plan), 24321 Zentrale schulbezogene Leistungen (+1,2 und +1,3) und 11171 Immobilienmanagement (+0,3 und +1,4) (HH2027_T1 S. 325, 461, 717; T9 A3).
-- In beiden Jahren schlechter als geplant waren fast nur Leistungen, die von Fällen und Entgelten abhängen: Hilfen zur Erziehung 36331, Krankenhilfe 31331, Eingliederungshilfe 36343 (HH2027_T1 S. 648, 586, 660; T9 A3).
-- Die 41,7 Mio. EUR sind Bruttowerte je Produkt und enthalten Umschichtungen, z. B. die Versorgungskasse in 11141 (S. 315).
+- Größte Produkte mit zwei guten Jahren: 11161 Informationsverarbeitung (+1,9 und +2,2 Mio. EUR besser als Plan), 24321 Zentrale schulbezogene Leistungen (+1,2 und +1,3) und 11171 Immobilienmanagement (+0,3 und +1,4)[^q3].
+- In beiden Jahren schlechter als geplant waren fast nur Leistungen, die von Fällen und Entgelten abhängen: Hilfen zur Erziehung 36331, Krankenhilfe 31331, Eingliederungshilfe 36343[^q4].
+- Die 41,7 Mio. EUR sind Bruttowerte je Produkt und enthalten Umschichtungen, z. B. die Versorgungskasse in 11141[^q5].
 
 ## Fragen an die Verwaltung
 
@@ -29,6 +28,12 @@ Quelle: T9 A3 (Ansatz und Ist 2025 HH2027_T1; Plan-Ist 2024/2025 HH2025_T1, HH20
 ## Chancen (Best Case)
 
 - Würden die Ansätze der 13 Produkte auf das Ist 2025 gesetzt, sänke der ausgewiesene Zuschussbedarf 2027 um bis zu 17,8 Mio. EUR [R] (Obergrenze); belastbar wird das erst je Produkt in Teil D (GG1 in [Teil 0](../0_massstab/MASSSTAB.md)).
+
+[^q1]: T9 A3, HH2027_T1.
+[^q2]: T9 A3 (Ansatz und Ist 2025 HH2027_T1; Plan-Ist 2024/2025 HH2025_T1, HH2026_T1, HH2027_T1) [R].
+[^q3]: HH2027_T1 S. 325, 461, 717; T9 A3.
+[^q4]: HH2027_T1 S. 648, 586, 660; T9 A3.
+[^q5]: HH2027_T1 S. 315.
 
 <details><summary>Weitere Details</summary>
 

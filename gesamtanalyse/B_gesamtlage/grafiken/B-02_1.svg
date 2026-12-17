@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 281" width="760" height="281" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Die Rücklage deckt das Defizit 2027 nur gut zur Hälfte</title>
 <desc id="d">Defizit 2027 gegen ordentliche Rücklage, erhoffte Verbesserung 2026 und verbleibende Lücke, Mio. EUR.</desc>
-<rect width="760" height="300" fill="#ffffff"/>
+<rect width="760" height="281" fill="#ffffff"/>
 <line x1="230.0" y1="55.0" x2="230.0" y2="225.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="230.0" y="240.0" font-size="11" fill="#5b6b67" text-anchor="middle">0</text>
 <line x1="352.5" y1="55.0" x2="352.5" y2="225.0" stroke="#d5dedb" stroke-width="1"/>
@@ -24,5 +24,4 @@
 <rect x="597.4" y="140.0" width="65.6" height="30.0" rx="2" fill="#ffffff" stroke="#c84f00" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text x="669.0" y="160.0" font-size="12" fill="#c84f00" text-anchor="start" font-weight="600">Lücke 5,4</text>
 <text x="230.0" y="205.0" font-size="12" fill="#17211f" text-anchor="start">Ohne die erhoffte Verbesserung 2026 fehlen 15,4 Mio. EUR.</text>
-<text x="20.0" y="288.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: HH2027_T1 S. 120 (Defizit), S. 92 (Rücklage 31.12.2026, erhoffte Verbesserung ca. 10 Mio.); Lücke [R].</text>
 </svg>

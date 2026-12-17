@@ -10,11 +10,11 @@ quellenstand: original
 
 ## Kernaussage
 
-Das Land erstattet 13.500 EUR je Person und Jahr, der Kreis plant 2027 mit 14.652,85 EUR je Person (HH2027_T1 S. 64). Gilt die Pauschale für alle 1.300 geplanten Personen, fehlen bis zu 1,5 Mio. EUR [R]; der Plan setzt trotzdem 18,9 Mio. EUR Erstattung bei 19,2 Mio. EUR Leistungen an (S. 63, 575–580).
+Das Land erstattet 13.500 EUR je Person und Jahr, der Kreis plant 2027 mit 14.652,85 EUR je Person[^q1]. Gilt die Pauschale für alle 1.300 geplanten Personen, fehlen bis zu 1,5 Mio. EUR [R]; der Plan setzt trotzdem 18,9 Mio. EUR Erstattung bei 19,2 Mio. EUR Leistungen an[^q2].
 
 ## Befund
 
-- Die Verwaltung nennt die Pauschale selbst „nicht auskömmlich“, plant aber keinen Eigenanteil (S. 64); das ist ein Planungsrisiko [E] (T12 Faktencheck).
+- Die Verwaltung nennt die Pauschale selbst „nicht auskömmlich“, plant aber keinen Eigenanteil[^q1]; das ist ein Planungsrisiko [E] (T12 Faktencheck).
 
 ## Fragen an die Verwaltung
 
@@ -23,6 +23,9 @@ Das Land erstattet 13.500 EUR je Person und Jahr, der Kreis plant 2027 mit 14.65
 ## Chancen (Best Case)
 
 - Spitzabrechnung oder höhere Pauschale beim Land einfordern, bis zu 1,5 Mio. EUR im Jahr [R] (K6 in Teil 0).
+
+[^q1]: HH2027_T1 S. 64.
+[^q2]: HH2027_T1 S. 63, 575–580.
 
 <details><summary>Weitere Details</summary>
 

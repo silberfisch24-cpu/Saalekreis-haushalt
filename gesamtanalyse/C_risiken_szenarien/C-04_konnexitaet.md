@@ -10,16 +10,15 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Aufgaben, die Bund und Land dem Kreis zuweisen, kosten 2027 rund 329,9 Mio. EUR mit anteiligen Gemeinkosten; 168,1 Mio. EUR davon trägt der Kreis selbst [R][M] (T12 Abschnitt 2). Die Lücke liegt fast ganz im eigenen Wirkungskreis, vor allem Jugendhilfe (46,5), Schulträgerschaft (35,3), Kita (18,6) und ÖPNV (14,9 Mio. EUR) [R]. Bei den übertragenen Aufgaben deckt die Auftragskostenpauschale von 34,0 Mio. EUR (HH2027_T1 S. 765) die Kosten 2027 bis auf 0,9 bis 4,9 Mio. EUR, 2030 fehlen 4,0 bis 7,8 Mio. EUR [M].
+Die Aufgaben, die Bund und Land dem Kreis zuweisen, kosten 2027 rund 329,9 Mio. EUR mit anteiligen Gemeinkosten; 168,1 Mio. EUR davon trägt der Kreis selbst [R][M][^q1]. Die Lücke liegt fast ganz im eigenen Wirkungskreis, vor allem Jugendhilfe (46,5), Schulträgerschaft (35,3), Kita (18,6) und ÖPNV (14,9 Mio. EUR) [R]. Bei den übertragenen Aufgaben deckt die Auftragskostenpauschale von 34,0 Mio. EUR[^q2] die Kosten 2027 bis auf 0,9 bis 4,9 Mio. EUR, 2030 fehlen 4,0 bis 7,8 Mio. EUR [M].
 
-![Der Kreis trägt gut die Hälfte der Kosten zugewiesener Aufgaben selbst](grafiken/C-04_1.svg)
-Quelle: T12 Abschnitt 2 aus HH2027_T1, Auftragskostenpauschale S. 765, Gemeinkosten anteilig [M].
+![Der Kreis trägt gut die Hälfte der Kosten zugewiesener Aufgaben selbst](grafiken/C-04_1.svg)[^q3]
 
 ## Befund
 
-- Die Lücke vor Auftragskostenpauschale wächst von 171,4 Mio. EUR (Ist 2025) auf 202,1 (2027) und 213,5 Mio. EUR (2030) [R][M], getrieben von der Jugendhilfe (T12 Abschnitt 2).
-- Für den eigenen Wirkungskreis gleicht das Land nur pauschal aus (Ergänzungs- und Schlüsselzuweisungen, §§ 9–12 FAG). Ein Anspruch nach Art. 87 Abs. 3 Verf LSA ist nur dort sicher, wo ein Landesgesetz die Aufgabe zuweist; das ist je Gesetz nicht geprüft [E] (T12 Abschnitt 1).
-- Die Verwaltung nennt die fehlende Finanzausstattung durch das Land als Ursache des Defizits (HH2027_T1 S. 92); das trifft nur teilweise zu, weil die großen Lücken im eigenen Wirkungskreis liegen [E] (T12 Faktencheck).
+- Die Lücke vor Auftragskostenpauschale wächst von 171,4 Mio. EUR (Ist 2025) auf 202,1 (2027) und 213,5 Mio. EUR (2030) [R][M], getrieben von der Jugendhilfe[^q1].
+- Für den eigenen Wirkungskreis gleicht das Land nur pauschal aus (Ergänzungs- und Schlüsselzuweisungen, §§ 9–12 FAG). Ein Anspruch nach Art. 87 Abs. 3 Verf LSA ist nur dort sicher, wo ein Landesgesetz die Aufgabe zuweist; das ist je Gesetz nicht geprüft [E][^q4].
+- Die Verwaltung nennt die fehlende Finanzausstattung durch das Land als Ursache des Defizits[^q5]; das trifft nur teilweise zu, weil die großen Lücken im eigenen Wirkungskreis liegen [E] (T12 Faktencheck).
 
 ## Fragen an die Verwaltung
 
@@ -29,6 +28,12 @@ Quelle: T12 Abschnitt 2 aus HH2027_T1, Auftragskostenpauschale S. 765, Gemeinkos
 ## Chancen (Best Case)
 
 - Die Lücke bei den übertragenen Aufgaben (4,0 bis 7,8 Mio. EUR bis 2030 [M]) ist belegbar und gegenüber dem Land einforderbar, am besten gemeinsam über den Landkreistag (K6 in Teil 0) [KI]. Im eigenen Wirkungskreis hilft nur eigene Steuerung, siehe Teil D.
+
+[^q1]: T12 Abschnitt 2.
+[^q2]: HH2027_T1 S. 765.
+[^q3]: T12 Abschnitt 2 aus HH2027_T1, Auftragskostenpauschale S. 765, Gemeinkosten anteilig [M].
+[^q4]: T12 Abschnitt 1.
+[^q5]: HH2027_T1 S. 92.
 
 <details><summary>Weitere Details</summary>
 

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 401" width="760" height="401" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Sieben Jahre in Folge schloss der Kreis besser ab als geplant, im Mittel um 11,7 Mio. EUR</title>
 <desc id="d">Jahresergebnis 2019–2025: Plan (mit Nachtrag) und Ist, Mio. EUR; Pfeil = Abstand.</desc>
-<rect width="760" height="420" fill="#ffffff"/>
+<rect width="760" height="401" fill="#ffffff"/>
 <line x1="70.0" y1="330.0" x2="740.0" y2="330.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">−20</text>
 <line x1="70.0" y1="276.0" x2="740.0" y2="276.0" stroke="#d5dedb" stroke-width="1"/>
@@ -54,5 +54,4 @@
 <text x="88.0" y="378.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan (Satzung bzw. Nachtrag)</text>
 <circle cx="296" cy="374" r="6" fill="#0072b2"/>
 <text x="308.0" y="378.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist (Jahresabschluss; 2025 vorläufig)</text>
-<text x="20.0" y="408.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: T15 L1 (analysen/langfristlinien/out/l1_jahresergebnis.csv): Jahresabschlüsse 2019–2024, HH2027_T1 S. 120 (2025).</text>
 </svg>

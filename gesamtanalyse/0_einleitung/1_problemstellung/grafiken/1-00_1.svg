@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 366" width="760" height="366" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt</title>
 <desc id="d">Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), korrigiert nach Ist-Trend, Orientierungspfad bis 2032; Nulllinie = Überschuldung.</desc>
-<rect width="760" height="400" fill="#ffffff"/>
+<rect width="760" height="366" fill="#ffffff"/>
 <line x1="70.0" y1="320.0" x2="640.0" y2="320.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="324.0" font-size="11" fill="#5b6b67" text-anchor="end">−400</text>
 <line x1="70.0" y1="285.0" x2="640.0" y2="285.0" stroke="#d5dedb" stroke-width="1"/>
@@ -68,6 +68,4 @@
 <text x="425.5" y="352.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027</text>
 <line x1="517.1" y1="348.0" x2="539.1" y2="348.0" stroke="#c84f00" stroke-width="3" stroke-dasharray="6 4"/>
 <text x="545.1" y="352.0" font-size="11.5" fill="#17211f" text-anchor="start">korrigiert (Kosten wie 2020–2025)</text>
-<text x="20.0" y="373.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120,</text>
-<text x="20.0" y="388.0" font-size="11" fill="#5b6b67" text-anchor="start">ab 2031 und korrigiert Modell T19 [M].</text>
 </svg>

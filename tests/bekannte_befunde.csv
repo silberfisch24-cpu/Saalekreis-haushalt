@@ -2,7 +2,7 @@
 # Erstaufnahme 17.12.2026: Stand übernommen, Begründung je Prüfart, nicht einzeln bewertet. Neue Einträge nur mit Begründung.
 # „bis“ = Frist; danach wird der Befund wieder rot (Regel P4). Schlüssel = Prüfung ohne Messwerte (Atlas: Ziffern als #).
 bereich;schluessel;begruendung;zustaendig;bis
-Plausibilität Vorjahre;2020 [1] Ergebnisplan: Σ budget → gesamt;HH 2020: Σ Budgets ≠ Gesamt bei 4 Werten Ergebnis 2018 (z. B. 42 EUR) – Ursache offen;T2;
+Plausibilität Vorjahre;2020 [1] Ergebnisplan: Σ budget → gesamt;HH 2020: Σ Budgets ≠ Gesamt bei 4 Werten Ergebnis 2018 (z. B. 42 EUR) – Ursache offen;T2;2026-12-31
 Plausibilität Vorjahre;2020 [5] Nachtrag Ergebnisplan: Σ Teilhaushalte = Gesamt (bisheriger und neuer Ansatz, Zeilen 1–22);Nachtrag weicht vom Beschluss-Druck ab (Quellbefund);T2;
 Plausibilität Vorjahre;2020 [5] Nachtrag „bisheriger Ansatz“ Ordentliche Aufwendungen (S. 66) = Plan-Druck (HH2020_HP S. 103);Nachtrag weicht vom Beschluss-Druck ab (Quellbefund);T2;
 Plausibilität Vorjahre;2020 [5] Nachtrag „bisheriger Ansatz“ Jahresergebnis (S. 66) = Plan-Druck (HH2020_HP S. 103);Nachtrag weicht vom Beschluss-Druck ab (Quellbefund);T2;
@@ -33,13 +33,13 @@ Plausibilität Vorjahre;2023 [1] Finanzplan Zeilenidentitäten (Teilfinanzpläne
 Plausibilität Vorjahre;2023 [3] Ist 2021 Finanzplan Z. 8 (HH2023_HP S. 107) = JA 2021 Laufende Verwaltungstätigkeit/Einzahlungen (REG_2020_2021_JA_Jahresabschluss S. 65);Plan-Spalte „Ergebnis“ weicht vom Jahresabschluss ab (Quellbefund);T2;
 Plausibilität Vorjahre;2023 [3] Ist 2021 Finanzplan Z. 16 (HH2023_HP S. 107) = JA 2021 Laufende Verwaltungstätigkeit/Saldo (REG_2020_2021_JA_Jahresabschluss S. 65);Plan-Spalte „Ergebnis“ weicht vom Jahresabschluss ab (Quellbefund);T2;
 Plausibilität Vorjahre;2024 [1] Ergebnisplan: Σ budget → gesamt;HH 2024 Kurzfassung: Budget 10 nur als Scan (S. 314–315), Σ Budgets ≠ Gesamt erwartet;T2;
-Plausibilität Vorjahre;2025 [6] Ansatz 2025 Ergebnisplan Z. 9: Plan 2025 (HH2025_T1 S. 122) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 128);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;
-Plausibilität Vorjahre;2025 [6] Ansatz 2025 Ergebnisplan Z. 17: Plan 2025 (HH2025_T1 S. 122) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 128);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;
-Plausibilität Vorjahre;2025 [6] Ansatz 2025 Ergebnisplan Z. 22: Plan 2025 (HH2025_T1 S. 122) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 128);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;
-Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 8: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;
-Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 15: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;
-Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 19: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;
-Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 22: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;
-Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 26: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;
+Plausibilität Vorjahre;2025 [6] Ansatz 2025 Ergebnisplan Z. 9: Plan 2025 (HH2025_T1 S. 122) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 128);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;2026-12-31
+Plausibilität Vorjahre;2025 [6] Ansatz 2025 Ergebnisplan Z. 17: Plan 2025 (HH2025_T1 S. 122) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 128);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;2026-12-31
+Plausibilität Vorjahre;2025 [6] Ansatz 2025 Ergebnisplan Z. 22: Plan 2025 (HH2025_T1 S. 122) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 128);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;2026-12-31
+Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 8: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;2026-12-31
+Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 15: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;2026-12-31
+Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 19: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;2026-12-31
+Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 22: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;2026-12-31
+Plausibilität Vorjahre;2025 [6] Ansatz 2025 Finanzplan Z. 26: Plan 2025 (HH2025_T1 S. 123) = Spalte „Ansatz Vorjahr“ Plan 2026 (HH2026_T1 S. 129);vermutlich 1. Nachtrag 2025 (nur Kontoebene erfasst) im Vergleich nicht berücksichtigt – klären;T2;2026-12-31
 Atlas;t-#: Kurzfassung # Sätze;Satzzähler des Tests zählt Abkürzungen als Satzende (bekannt seit 04.12.2026);T11;2026-12-31
 Atlas;a-#-#: Kurzfassung # Sätze;Satzzähler des Tests zählt Abkürzungen als Satzende (bekannt seit 04.12.2026);T11;2026-12-31

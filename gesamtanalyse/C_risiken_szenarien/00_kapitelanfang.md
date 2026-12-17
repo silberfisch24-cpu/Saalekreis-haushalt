@@ -1,7 +1,7 @@
 ---
 id: C-00
 teil: C
-titel: Kapitelanfang Risiken und Szenarien
+titel: Teil C – Risiken und Szenarien
 status: Entwurf
 ---
 

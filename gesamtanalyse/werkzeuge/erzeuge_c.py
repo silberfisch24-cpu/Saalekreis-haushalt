@@ -657,7 +657,7 @@ def c11(reihen, pfad):
     }, svg)
 
 
-# ------------------------------------------------------------------ C-00 Kapitelanfang: Übersichtsgrafik
+# ------------------------------------------------------------------ C-00 Kapitelanfang (00_kapitelanfang.md): Übersichtsgrafik
 def c00(sz):
     s3 = {z[0]: zahl_de(z[3]) for z in t19_tabelle("S3") if len(z) == 4 and z[0] != "Block"}
     namen = [("übrige Bereiche (Schulen, Straßen, Verwaltung, Kultur)", "übrige ohne Personal"),

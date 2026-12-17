@@ -1,12 +1,13 @@
 # T22 – Mehrjährige Verträge statt Einzelfallpreisen? Was rechtlich und praktisch bei Pflichtleistungen geht
 
-**Stand:** 17.12.2026 · Thread „T22 – Mehrjährige Rahmenverträge für Pflichtleistungen prüfen“ · Auftrag 17.12.2026
+**Stand:** 17.12.2026, Nachtrag am Abend (Volltexte Landesrahmenvertrag, GU-Vertrag, KJHG-LSA) · Thread „T22 – Mehrjährige Rahmenverträge für Pflichtleistungen prüfen“ · Auftrag 17.12.2026
 
 > **Grenzen (bitte zuerst lesen).** Normtexte wurden im Wortlaut auf gesetze-im-internet.de geprüft (abgerufen 17.12.2026).
-> Die Asyl-Verträge des Saalekreises stammen aus dem Ratsinfo (Beschlussvorlagen, Vorlagentext; die Vertragsanlagen selbst
-> wurden nicht gelesen). Praxisbeispiele anderer Kreise stützen sich teils nur auf Suchauszüge; das ist je Zeile vermerkt.
-> Der Landesrahmenvertrag LSA nach § 78f SGB VIII (Fassung 2001) liegt beim Landesverwaltungsamt, sein Text wurde **nicht**
-> ausgewertet. Keine Rechtsberatung: Die Einordnung ersetzt keine Prüfung durch das Rechtsamt.
+> Die Asyl-Verträge des Saalekreises stammen aus dem Ratsinfo (Vorlagentext BV 604/2024 und Vertragsmuster mit Preisblatt,
+> Volltext gelesen). Der Landesrahmenvertrag LSA nach § 78f SGB VIII (LVwA, Fassung 2001) und das KJHG-LSA (Stand Änderung
+> 12.03.2026, landesrecht.sachsen-anhalt.de) wurden im Volltext gelesen. Ob es Nachträge zum Rahmenvertrag gibt, ist offen;
+> das Landesjugendamt nennt ihn 04/2021 weiter als Grundlage (FAQ Kostenerstattung, Suchauszug). Praxisbeispiele anderer
+> Kreise stützen sich teils nur auf Suchauszüge; das ist je Zeile vermerkt. Keine Rechtsberatung: Die Einordnung ersetzt keine Prüfung durch das Rechtsamt.
 > Kennzeichnung: **[F]** Fakt laut Quelle · **[E]** Einstufung · **[KI]** Einschätzung von T22.
 > Abgrenzung: Hebel (e) Pool-Schulbegleitung und (f) Entgelte aus T17 (`analysen/jugendhilfe_konzepte/BERICHT.md`) sowie
 > GG7/J3 aus dem Maßstab (`gesamtanalyse/0_massstab/MASSSTAB.md`) werden hier nur in ihrer **Vertragsseite** vertieft.
@@ -29,6 +30,11 @@
 4. Ein Kreis allein hat wenig Verhandlungsmacht: Vereinbarungen schließt der Kreis, **in dem die Einrichtung liegt**, und sie
    binden alle anderen Kreise (§ 78e Abs. 1). Der Saalekreis meldet 2024 eine Entgelterhöhung von 41,1 %, die ein anderes
    Jugendamt vereinbart hat. Gemeinsames Verhandeln mit den Nachbarn ist deshalb der wichtigste Schritt. [F] HH2026_T1 S. 77; [KI]
+5. Der Landesrahmenvertrag Sachsen-Anhalt ist **von 2001** und lässt die wichtigste Preisstellschraube beim Träger: Die
+   **Auslastungsquote**, durch die die Jahreskosten geteilt werden, legt der Einrichtungsträger **selbst** fest, „in der Regel
+   zwischen 90 bis 95 %“. Qualitätsprüfungen sind nur **bei Anhaltspunkten** vorgesehen. Für ambulante Fachleistungsstunden
+   regelt er nichts. Hier liegt ein konkreter, landesweiter Ansatz: Rahmenvertrag über den Landkreistag neu verhandeln. [F] RV LSA
+   § 6 Abs. 2, Anlage 2 Teil A Nr. 6, Anhang 2 Fn. 1; [KI]
 
 ## 1. Warum es im Asylbereich funktioniert
 
@@ -47,6 +53,18 @@ samt sozialer Beratung als **eine Gesamtleistung**, Vertragsdauer **fünf Jahre 
 Vergütung **belegungsunabhängig als Monatspauschale**, Zuschlag **allein nach dem Preis**. Bei belegungsbedingtem Leerstand
 bleibt das Kostenrisiko beim Landkreis; die Vorlage hält fest, dass das Land diese Kosten bisher erstattet hat. Andere
 Risikoverteilungen würden laut Vorlage eingepreist. Vorgänger: BV 880/2019 (zwei Lose ab 2021), GU Krumpa ab 2024 ebenfalls 5+1 J.
+
+**[F] Vertragsmuster (Anlage 1 zu BV 604/2024, Volltext):** Laufzeit 01.01.2026 bis 31.12.2030, einmalige Verlängerung um ein
+Jahr nur nach schriftlicher Vereinbarung vor Ablauf. Der Betreiber erhält „unabhängig von der Belegung“ ein pauschales
+Monatsentgelt laut Preisblatt (getrennt Unterbringung und soziale Betreuung); damit sind **alle** Leistungen abgegolten, auch
+Neben-, Heiz- und Energiekosten, Reinigung, Schäden und Schönheitsreparaturen; eine Nebenkostenabrechnung findet nicht statt.
+Eine **Preisanpassungs- oder Indexklausel enthält das Muster nicht** (Wortsuche „anpass“, „Index“, „Tarif“ ohne Treffer). Der
+Kreis darf Leistungen und Personal **jederzeit prüfen**, erhält wöchentlich eine Belegungs- und Anwesenheitsliste und kann
+fristlos kündigen, unter anderem bei schweren Vertragsverstößen und bei **Wegfall des Unterbringungsbedarfs**.
+
+**[KI]** Der eigentliche Deckel ist also: **fester Preis über fünf Jahre ohne Teuerungsausgleich**, Kosten- und Inflationsrisiko
+beim Betreiber, Mengenrisiko beim Kreis, plus Kontrollrechte. Genau diese Bausteine (Laufzeit, Steigerungsregel, Prüfrecht,
+Kündigung bei Wegfall) lassen sich in Jugendhilfe-Vereinbarungen nachbilden, nur ohne Exklusivität und ohne Ausschreibung.
 
 **[KI]** Der „Kostendeckel“ im Asylbereich ist also ein **Festpreis gegen Mengenrisiko**: Der Kreis zahlt auch für leere Plätze.
 Das trägt dort, weil das Land die Kosten über die Fallpauschale (2027: 13.500 € je Person, HH2027_T1 S. 64) und bisher auch den
@@ -79,12 +97,42 @@ Leerstand erstattet. In der Jugendhilfe gäbe es diese Erstattung nicht.
   **Abs. 3** – kommunale Spitzenverbände und Trägerverbände können **regionale oder landesweite Kommissionen** bilden, die
   Vereinbarungen im Auftrag schließen.
 - **§ 78f** – Landesrahmenvertrag über den Inhalt der Vereinbarungen (Kalkulationsregeln, Auslastung, Prüfrechte).
+  In Sachsen-Anhalt siehe Abschnitt 2a.
+- **KJHG-LSA** (Stand 12.03.2026) – enthält **keine** Regelungen zu Vereinbarungen, Entgelten oder Schiedsstelle (Wortsuche
+  „Entgelt“, „Vereinbar“, „Inobhut“, „Schiedsst“ ohne Treffer). Das Land hat die Öffnungen in § 77 Abs. 1 Satz 3 und § 78a Abs. 2
+  SGB VIII im Gesetz **nicht** genutzt; eine eigene Verordnung wurde nicht gesucht. Inobhutnahmen fallen damit nicht unter
+  §§ 78b ff., Vereinbarungen dazu laufen über § 77 oder als Vorhaltevertrag.
 - **§ 77** – bei ambulanten Leistungen sind Vereinbarungen über Kosten und Qualität „anzustreben“; das Nähere regelt das Land.
 - **§ 112 Abs. 4 SGB IX** – Begleitung in der Schule kann **mehreren Kindern gemeinsam** erbracht werden, wenn zumutbar und mit
   Leistungserbringern vereinbart; auf Wunsch muss sie gemeinsam erbracht werden. Gilt über § 35a Abs. 3 SGB VIII auch fürs Jugendamt.
 - **§ 130 GWB, § 65 VgV** – wo ausgeschrieben wird: soziale Dienstleistungen mit erleichtertem Verfahren; Rahmenvereinbarungen
   bis **acht Jahre** (§ 65 Abs. 2 VgV), Vertragsänderungen bis 20 % ohne neues Verfahren (§ 130 Abs. 2 GWB). EU-Schwellenwert
   für soziale Dienstleistungen: nicht geprüft.
+
+## 2a. Der Landesrahmenvertrag Sachsen-Anhalt (§ 78f) im Volltext
+
+**[F]** Vertragspartner sind Landkreistag und Städte- und Gemeindebund auf der einen, die LIGA-Verbände und zwei Verbände
+privater Träger auf der anderen Seite, unter Beteiligung von Sozialministerium und Landesjugendamt. Er gilt für die
+stationären und teilstationären Leistungen nach § 78a Abs. 1 (§ 1 RV).
+
+| Regel | Inhalt | Fundstelle | Bewertung [KI] |
+|---|---|---|---|
+| Beitritt | wirkt nur für Jugendämter und Träger, die beitreten; Widerruf mit 6 Monaten zum Jahresende | § 2 | Beitritt des Saalekreises erfragen |
+| Zuständigkeit | Vereinbarung schließt der Kreis am **Sitz der Einrichtung**; er **soll Einvernehmen mit dem Hauptbeleger** anstreben (der Kreis mit den meisten belegten Plätzen); abweichende Zuständigkeit vereinbar | § 9 Abs. 1–3 | **Hebel:** Als Hauptbeleger kann der Saalekreis Mitsprache verlangen |
+| Bindung | Vereinbarungen binden alle beigetretenen Jugendämter; Träger dürfen zwischen Kostenträgern nicht im Preis unterscheiden | § 9 Abs. 5, 6 | ein Preis für alle, daher gemeinsam verhandeln |
+| Auslastungsquote | legt der Einrichtungsträger **selbst** fest, „in der Regel zwischen 90 bis 95 %“; sie teilt die Jahreskosten (Platzzahl × 365 × Quote) | Anlage 2 Teil A Nr. 6; Anhang 1 Nr. 6–7 | **zentraler Preishebel**, siehe Rechenbeispiel |
+| Abwesenheit | Entgelt läuft bei vorübergehender Abwesenheit 6 bis 8 Wochen weiter | § 7 Abs. 2 | prüfen, ob noch zeitgemäß |
+| Qualitätsprüfung | durch den vereinbarenden Kreis nur, **wenn Anhaltspunkte** für Mängel vorliegen; Ergebnis fließt in die nächste Entgeltrunde | § 6 Abs. 2, 3; Anlage 3 Nr. 4 | kein anlassloses Prüfrecht, keine Wirtschaftlichkeitsprüfung |
+| Laufzeit | Vereinbarungszeitraum frei; Entgelte gelten nach Ablauf weiter | § 8 | mehrjährige Laufzeit mit Stufen möglich |
+| Ambulante Hilfen | Fachleistungsstunden ambulanter Dienste regelt der Vertrag **ausdrücklich nicht** | Anlage 2 Anhang 2 Fn. 1 | Lücke, die ein Kreis-Rahmenvertrag nach § 77 füllen kann |
+| Stand | Beträge in DM, Übergangsregeln bis 31.12.2003 | Anlage 2 Nr. 3.7, Protokollnotiz | seit 25 Jahren nicht erneuert (sofern keine Nachträge bestehen) |
+
+**Rechenbeispiel Auslastungsquote [KI]:** Der Tagessatz ist Jahreskosten geteilt durch Berechnungstage. Bei 90 % statt 95 %
+Auslastung steigt er um 5,6 % (0,95 / 0,90), bei 95 % statt 98 % um 3,2 %. Jeder Prozentpunkt mehr Auslastungsquote senkt den
+Tagessatz um gut 1 %. Bezogen auf die stationären Hilfen des Saalekreises (24,5 Mio. € Plan 2027) wären das rechnerisch rund
+0,25 Mio. € je Prozentpunkt, **wenn** alle belegten Einrichtungen neu verhandelt würden. Das ist eine Obergrenze: Ein Teil der
+Plätze liegt in anderen Kreisen, und Träger mit tatsächlich niedriger Auslastung würden höhere Kosten nachweisen.
+Der Sächsische Rechnungshof hat realistische Auslastungsquoten ausdrücklich gefordert (T17, Suchauszug SRH 2017).
 
 **Rechtsprechung, Warnsignal [F]:** Der Landkreis Ebersberg schrieb 2021 Schulsozialarbeit an acht Schulen EU-weit aus
 (3 Jahre + 3 × 1 Jahr Option). Das VG München untersagte vorläufig den Zuschlag: Wer Jugendhilfeträger über das „starre
@@ -133,18 +181,21 @@ vereinbart, der Saalekreis hat darauf „keinen Einfluss“ (HH2026_T1 S. 77).
 | (d) Pool-Schulbegleitung an Schulen mit mehreren Fällen | mittel – schnellster Anstieg (+53 % Plan 2027 zu Ist 2025) | Zustimmung der Eltern nötig; Einsparung andernorts nicht belegt; Schulträger einbinden |
 | (c) Kreisweiter Rahmenvertrag ambulante HzE (§ 77) | mittel – einheitliche Stundensätze statt Einzelverhandlung | Landesrecht zu § 77 prüfen |
 | Vorhaltevertrag Inobhutnahme (ausschreibbar) | gering beim Betrag (36342: 0,93 Mio. € Plan 2027, HH2027_T1 S. 79), aber Schutz vor teuren Notbelegungen | Leerstandsrisiko ohne Landeserstattung |
-| Landesrahmenvertrag § 78f erneuern (Stand 2001) | hoch, aber nur landesweit | über Landkreistag anstoßen |
+| Landesrahmenvertrag § 78f erneuern (Stand 2001): Auslastungsquote nicht mehr vom Träger allein, anlassloses Prüfrecht, Kalkulation Fachleistungsstunde | hoch, aber nur landesweit | über den Landkreistag anstoßen; Kreistag kann Landrat beauftragen |
+| Hauptbeleger-Einvernehmen nutzen (§ 9 Abs. 2 RV) | mittel, sofort | Liste der Einrichtungen, in denen der Saalekreis Hauptbeleger ist |
+| GU-Bausteine in Jugendhilfe-Vereinbarungen übernehmen: Laufzeit 2–3 J., feste Stufen statt jährlicher Nachforderung, Prüfrecht, Belegungsmeldung | mittel | Träger verlangen Risikoaufschlag |
 
 ## 5. Offene Fragen an die Verwaltung
 
 1. Mit wie vielen Trägern schließt das Jugendamt selbst Vereinbarungen nach § 78b (Einrichtungen im Saalekreis), für welche
    Laufzeiten, und wie viele Fälle laufen über Vereinbarungen anderer Kreise?
-2. Ist der Saalekreis dem Landesrahmenvertrag nach § 78f beigetreten, und gilt die Fassung von 2001 noch? Gibt es in LSA eine
-   Kommission nach § 78e Abs. 3 oder Absprachen mit Nachbarkreisen?
+2. Ist der Saalekreis dem Landesrahmenvertrag nach § 78f (Fassung 2001) beigetreten, gibt es Nachträge, und plant der
+   Landkreistag eine Neufassung? Gibt es eine Kommission nach § 78e Abs. 3 oder Absprachen mit Nachbarkreisen?
+   In wie vielen Einrichtungen ist der Saalekreis Hauptbeleger (§ 9 Abs. 2 RV), und mit welchen Auslastungsquoten wird dort gerechnet?
 3. Enthalten die Vereinbarungen Prüfrechte und eine Auslastungsquote? Wie oft wurde die Schiedsstelle angerufen?
 4. Wurde Pool-Schulbegleitung geprüft? An wie vielen Schulen gibt es drei oder mehr Schulbegleitungen?
 5. Wie sind Inobhutnahmeplätze organisiert (eigene Einrichtung, Verträge, Vorhaltung)?
-6. GU Merseburg 2026: Zuschlag, Monatspauschale und Erstattung des Leerstands durch das Land auch künftig?
+6. GU Merseburg 2026: Zuschlag und Höhe der Monatspauschale; Erstattung des Leerstands durch das Land auch künftig?
 
 ## Quellen
 
@@ -152,7 +203,10 @@ vereinbart, der Saalekreis hat darauf „keinen Einfluss“ (HH2026_T1 S. 77).
   gesetze-im-internet.de, abgerufen 17.12.2026.
 - HH 2027 Teil I (`raw/pdf/2027_Vorlage_HH-Plan_Teil-I.pdf`) S. 64, 79, 80, 81; HH 2026 Teil I
   (`raw/pdf/2026_Beschluss_HH-Plan_Teil-I.pdf`) S. 58, 77.
-- Ratsinfo Saalekreis: BV 604/2024 (GU ab 01.01.2026), BV 880/2019 (GU ab 01.01.2021), BV 017/2020 (Los 2) – Vorlagentexte.
+- Ratsinfo Saalekreis: BV 604/2024 (GU ab 01.01.2026) mit Anlage 1 Betreibervertrag, Anhang 2 Leistungsbeschreibung, Anhang 3
+  Preisblatt (Muster, Volltext); BV 880/2019 (GU ab 01.01.2021), BV 017/2020 (Los 2) – Vorlagentexte.
+- Rahmenvertrag nach § 78f SGB VIII für das Land Sachsen-Anhalt, Stand 01.01.2001 (LVwA, Landesjugendamt), Volltext.
+- KJHG-LSA vom 05.05.2000, zuletzt geändert 12.03.2026 (landesrecht.sachsen-anhalt.de), Volltext.
 - VG München, Beschlüsse 22.07.2021 und 28.10.2021, M 18 E 21.2712 (gesetze-bayern.de).
-- Sächsischer Rechnungshof, Jahresbericht 2024, Beitrag HzE (Suchauszug); Landesrahmenvertrag LSA 2001 (LVwA, nur Titel).
+- Sächsischer Rechnungshof, Jahresbericht 2024, Beitrag HzE (Suchauszug).
 - Übrige Praxisbeispiele: Suchauszüge, siehe Tabelle Abschnitt 3.

@@ -29,7 +29,7 @@ import yaml
 
 REPO = Path(__file__).resolve().parents[2]
 QA = Path(__file__).resolve().parent
-INHALT = ["0_massstab", "A_datenlage", "B_gesamtlage", "C_risiken_szenarien",
+INHALT = ["0_einleitung", "0_massstab", "A_datenlage", "B_gesamtlage", "C_risiken_szenarien",
           "D_einzelanalysen", "E_querschnitt"]
 
 NICHT_LIEFERUNG = {"qa", "00_steuerung", "register", "werkzeuge"}  # Steuerung T20, Register maschinell
@@ -38,7 +38,8 @@ QUELLENSTAND = {"original", "teilweise", "suchauszug"}  # optionales Kopffeld
 PFLICHTFELDER = ["id", "teil", "th", "produkt", "titel", "rechtsbindung",
                  "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab",
                  "ampel", "massstab", "status", "pruefstand"]
-TEILE = {"0", "A", "B", "C", "D", "E"}
+EINLEITUNG = {"1", "2", "3", "4", "5", "6"}  # Einleitungsteil 1–6 unter 0_einleitung/<n>_…/ (17.12.2026, #292)
+TEILE = EINLEITUNG | {"0", "A", "B", "C", "D", "E"}
 RECHTSBINDUNG = {"echte Pflicht", "Pflicht mit Spielraum", "freiwillig"}
 AMPEL = {"grün", "gelb", "rot"}
 STATUS = {"Entwurf", "QA", "P", "gemergt", "abgenommen"}
@@ -240,7 +241,7 @@ def pruefe_kopf(b, kopf_roh, text):
     teil = str(kopf.get("teil", ""))
     # DOKUPRAXIS §6 (#277): Kapitelanfänge aller Teile einheitlich 00_kapitelanfang.md, id X-00 bzw. Dxx-00
     kapitel_d = teil == "D" and re.fullmatch(r"D\d{2}-00", str(kopf["id"]))
-    kapitelanfang = kapitel_d or re.fullmatch(r"[A-CE]-00", str(kopf["id"]))
+    kapitelanfang = kapitel_d or re.fullmatch(r"[1-6A-CE]-00", str(kopf["id"]))
     if kapitelanfang:
         b.info["kapitelanfang"] = True
         if b.datei.name != "00_kapitelanfang.md":
@@ -252,6 +253,14 @@ def pruefe_kopf(b, kopf_roh, text):
             b.F(1, f"Kapitelanfang: Titel „{titel}“ – erwartet „{soll}“ (§6)")
     elif re.search(r"kapitelanfang", b.datei.name, re.I):
         b.F(1, "Datei heißt Kapitelanfang, Kopf-id ist nicht X-00/Dxx-00 (§6)")
+    if teil in EINLEITUNG:
+        rel = b.datei.parent
+        if not (rel.parent.name == "0_einleitung" and rel.name.startswith(f"{teil}_")):
+            b.F(1, f"Ablage: Teil {teil} gehört direkt nach 0_einleitung/{teil}_<name>/")
+        if not re.fullmatch(rf"{teil}-\d{{2}}", str(kopf["id"])):
+            b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet {teil}-<nr>, z. B. {teil}-01")
+    elif "0_einleitung" in b.datei.parts and b.datei.name != "README.md":
+        b.F(1, f"Ablage: unter 0_einleitung/ nur Teile 1–6 (Kopf teil: „{teil}“)")
     if kapitelanfang or (teil != "D" and not STECKBRIEF_FELDER & set(kopf)):
         # Kapitel- oder Arbeitsdokument (Teil 0, A–C, E ohne Steckbriefkopf): nur Grundfelder
         b.info["kapitel"] = True
@@ -259,7 +268,7 @@ def pruefe_kopf(b, kopf_roh, text):
         if fehlt:
             b.F(1, "Kopf: Felder fehlen: " + ", ".join(fehlt))
         if teil not in TEILE:
-            b.F(1, f"Kopf: teil „{teil}“ ungültig (0, A–E)")
+            b.F(1, f"Kopf: teil „{teil}“ ungültig (1–6, 0, A–E)")
         if "status" in kopf and kopf["status"] not in STATUS:
             b.P(1, f"Kopf: status „{kopf['status']}“ nicht im Steckbrief-Wertebereich ({' | '.join(sorted(STATUS))})")
         if not str(kopf["id"]).startswith(teil):
@@ -276,7 +285,7 @@ def pruefe_kopf(b, kopf_roh, text):
     if fehlt:
         b.F(1, "Kopf: Felder fehlen: " + ", ".join(fehlt))
     if teil not in TEILE:
-        b.F(1, f"Kopf: teil „{teil}“ ungültig (0, A–E)")
+        b.F(1, f"Kopf: teil „{teil}“ ungültig (1–6, 0, A–E)")
     if kopf.get("rechtsbindung") not in RECHTSBINDUNG:
         b.F(1, f"Kopf: rechtsbindung „{kopf.get('rechtsbindung')}“ ungültig ({' | '.join(sorted(RECHTSBINDUNG))})")
     if kopf.get("ampel") not in AMPEL:
@@ -499,9 +508,11 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
     if pfade and art not in ("Anhang",):
         b.P(5, "Dateipfade im sichtbaren Text (§6: Kürzel statt Pfad, Quellen in die Fußzeile): " + ", ".join(pfade[:4]))
 
-    # Regel 6: Belege
-    ohne = [e for e in einheiten(sichtbar) if ZAHL.search(e) and not BELEG.search(e)
-            and not e.lstrip().startswith(("![", "Quelle"))]
+    # Regel 6: Belege. DOKUPRAXIS §7 (#289): Belege in Fußzeile/Details, im sichtbaren Text nur wo zwingend –
+    # Hinweis je Zahl daher nur, wenn das Dokument keinen Abschnitt „### Belege“ in den Details hat.
+    hat_belege = bool(abschnitte(details, 3).get("Belege", "").strip())
+    ohne = [] if hat_belege else [e for e in einheiten(sichtbar) if ZAHL.search(e) and not BELEG.search(e)
+                                  and not e.lstrip().startswith(("![", "Quelle"))]
     for e in ohne[:5]:
         b.P(6, f"Zahl ohne Seite/[R]/[M]/Fußnote: „{e[:90]}“")
     if len(ohne) > 5:
@@ -530,7 +541,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
         unbekannt = [m for m in (kopf.get("massstab") or []) if str(m) not in massstab_codes]
         if unbekannt:
             b.F(8, "massstab-Kürzel nicht in 0_massstab/MASSSTAB.md: " + ", ".join(map(str, unbekannt)))
-    if kopf is not None and str(kopf.get("teil")) != "0" and not re.search(r"MASSSTAB\.md|Teil 0", rumpf):
+    if kopf is not None and str(kopf.get("teil")) not in EINLEITUNG | {"0"} and not re.search(r"MASSSTAB\.md|Teil 0", rumpf):
         b.P(8, "kein Textverweis auf Teil 0 (MASSSTAB.md) – Kopffeld allein reicht für die Fußzeile?")
 
     # Regeln Steckbrief-Bausteine und 10 (Fragen nummeriert)
@@ -753,7 +764,8 @@ def inhaltsdateien(wurzel):
     for teil in INHALT:
         d = wurzel / teil
         if d.exists():
-            aus += sorted(p for p in d.rglob("*.md") if "qa" not in p.relative_to(wurzel).parts)
+            aus += sorted(p for p in d.rglob("*.md") if "qa" not in p.relative_to(wurzel).parts
+                          and not (teil == "0_einleitung" and p.name == "README.md"))  # Platzhalter/Wegweiser
     return aus
 
 

@@ -1,4 +1,8 @@
 id,teil,th,produkt,titel,stufe,paket,fundstellen,rechtsbindung,zuschussbedarf_2027_mio,hebel_real_mio,hebel_best_mio,hebel_ab,hebel_voll,ampel,massstab,status,pruefstand,quellenstand,fragen,datei
+1-01,1,,,Ursache – der Bedarf wächst schneller als die Deckungsmittel,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-01_ursache.md
+1-02,1,,,Folgen und Pflicht zum Handeln,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-02_folgen_pflicht.md
+1-03,1,,,Erwartbare Einwände und was die Zahlen dazu sagen,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-03_einwaende.md
+2-01,2,,,"Ziele, Prüfgrößen und Abstand heute",,,,,,,,,,,,Entwurf,,,0,0_einleitung/2_zielsetzung/2-01_ziele.md
 6-01,6,,,Rahmen und Kostentrend (Annahmen 1–4),,,,,,,,,,,,Entwurf,,original,1,0_einleitung/6_grundannahmen/6-01_rahmen_trend.md
 6-02,6,,,Einnahmen (Annahmen 5–8),,,,,,,,,,,,Entwurf,,original,2,0_einleitung/6_grundannahmen/6-02_einnahmen.md
 6-03,6,,,Ausgaben (Annahmen 9–13),,,,,,,,,,,,Entwurf,,original,2,0_einleitung/6_grundannahmen/6-03_ausgaben.md

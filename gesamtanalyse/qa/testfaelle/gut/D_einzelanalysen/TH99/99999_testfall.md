@@ -18,8 +18,9 @@ pruefstand: ""
 ## Kernaussage
 **Der fiktive Zuschussbedarf steigt bis 2030 um die Hälfte (TESTFALL, Dok. X S. 1). Mengen bleiben gleich, der Preis treibt. Eine Anpassung der Standards wirkt ab 2028.**
 
-![Fiktiver Zuschussbedarf steigt bis 2030 um die Hälfte](grafiken/D99-99999_1.svg)
-Quelle: TESTFALL, Dok. X S. 1
+![Fiktiver Zuschussbedarf steigt bis 2030 um die Hälfte](grafiken/D99-99999_1.svg)[^q]
+
+[^q]: TESTFALL, Dok. X S. 1
 
 ## Befund
 - Zuschussbedarf 1,5 Mio. EUR im Plan 2027 (Dok. X S. 1).

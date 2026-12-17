@@ -8,7 +8,7 @@
 
 | Paket | PR | Ampel | Stand |
 |---|---|---|---|
-| T20 Grundgerüst | #260 | grün | bei P; Inventar entfernt; Regel 11: nur Prüfhinweise |
+| T20 Grundgerüst | #260 | grün | gemergt (Squash), Inventar nur im Projektordner |
 | T20.V Register | #261 | gelb | bestanden; vor Merge main hereinmergen (Inventardateien im Branch) |
 | T20.0 Maßstab | #262 | grün | bestanden (3b5ca54), bei P |
 | T20.I Punkteliste | #264 | grün | bestanden (2cf95b6), bei P |

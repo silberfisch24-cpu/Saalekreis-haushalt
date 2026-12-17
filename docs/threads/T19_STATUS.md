@@ -18,8 +18,8 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
 - Best-Case-Varianten A/B unter Kostendeckel 2 % und 4 % (S6a, Christian 12:49; Burg: Bewirtschaftung wird mitgekürzt, 12:52).
 - Gebührenregel (Christian 13:06) in `out/GEBUEHREN_KOSTENDECKUNG.md`: Abfall außen vor (Ergebnis ≈ 0, Rest über Papiervermarktung, Entgelte,
   Auflösung Gebührenausgleich, S. 736–738); Pflichtgebühren mit Bundes-/Landessätzen konstant (13 Produkte, 8,0); eigene Gebührenregelung des Kreises
-  (12232, 55411) Merkposten; KVHS/Musikschulen 50 %, Museen + Burg 15 % in drei Stufen 2028–2030 = 1,6/J. Ersetzt H2 ±10/20 % und Gebühren +5/+10 %/J.
-  Bester Fall B + 2 % jetzt 2032 −15,9 (≈ 4,9 Hebesatzpunkte), EK Ende 2031 −0,3, Ende 2032 −16,2.
+  (12232, 55411) Merkposten; KVHS/Musikschulen 50 %, Museen + Burg 15 %; Musikschulen fünf Stufen bis 2032 (Christian 13:19), übrige drei bis 2030; voll 1,6/J. Ersetzt H2 ±10/20 % und Gebühren +5/+10 %/J.
+  Bester Fall B + 2 % jetzt 2032 −15,9 (≈ 4,9 Hebesatzpunkte), EK Ende 2031 −0,9, Ende 2032 −16,8.
 
 ## Kernergebnisse
 - Korrigiert: Fehlbetrag 2028 62,4 / 2029 77,1 (Plan 40,5 / 44,7); worst case c 67,3 / 82,3; Eigenkapital Ende 2029 −49,8 (Plan 2030).

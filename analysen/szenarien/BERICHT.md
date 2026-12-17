@@ -77,7 +77,7 @@ bewusst nicht eingerechnet. Es kam vor allem aus nicht verausgabten Mitteln und 
 ## 3 2027: nur Sofortmaßnahmen
 
 Eine Haushaltssperre von 5 % auf Sachaufwand und freiwillige Zuschüsse bringt 2027 je nach Vollzug 1,0 bis 2,0 Mio. EUR. Höhere Entgelte der
-freiwilligen Einrichtungen ab 1. Dezember 2027 (erste von drei Stufen) bringen 2027 nur 0,04 Mio. EUR, ab 2030 voll 1,6 Mio. EUR im Jahr (S4a).
+freiwilligen Einrichtungen ab 1. Dezember 2027 (erste Stufe) bringen 2027 nur 0,03 Mio. EUR, ab 2032 voll 1,6 Mio. EUR im Jahr (S4a).
 Gebühren mit Bundes- oder Landessätzen kann der Kreis nicht anheben. Das Jugendamt ist von
 der Sperre ausgenommen (Rechtsansprüche, T18 Regel 10). Gegen den Fehlbetrag 2027 von 35 Mio. EUR ist das wenig. Der Wert für 2027 liegt eher darin,
 dass die Sperre zeigt, wo Mittel tatsächlich verzichtbar sind. Das ist eine Vorbereitung der Aufgabenkritik für 2028 [KI].
@@ -89,7 +89,7 @@ dass die Sperre zeigt, wo Mittel tatsächlich verzichtbar sind. Das ist eine Vor
 | Hebel | Stellschraube | Wirkung 2028 / 2032 | Einordnung |
 |---|---|---:|---|
 | H1 freiwillige Leistungen | 25 / 50 / 100 % weniger | 2,2 / 4,5 / 9,0 (je Jahr gleich) | 15 Produkte (T5), vor allem Kultur, Musikschulen, Museen; mit Personal, ohne Abschreibungen |
-| H2 Gebühren, Entgelte | Zieldeckung: KVHS/Musikschulen 50 %, Museen und Burg 15 % (Christian 13:06), in drei Stufen 2028–2030 | 0,5 / 1,6 | Gebühren mit Bundes-/Landessätzen (8,0 Mio. EUR) konstant; eigene Amtsgebühren Merkposten bis zur Zielvereinbarung; Abfall außen vor |
+| H2 Gebühren, Entgelte | Zieldeckung: KVHS/Musikschulen 50 %, Museen und Burg 15 % (Christian 13:06); Musikschulen in fünf Stufen bis 2032 (13:19), übrige in drei Stufen bis 2030 | 0,4 / 1,6 | Gebühren mit Bundes-/Landessätzen (8,0 Mio. EUR) konstant; eigene Amtsgebühren Merkposten bis zur Zielvereinbarung; Abfall außen vor |
 | H3 Kreisumlage | +1 Hebesatzpunkt auf alle Sätze | 2,6 / 3,3 je Punkt | wirkt voll, weil der Satz die Schlüsselzuweisung nicht ändert; Belastung je Gemeinde S11 |
 | H4 Regenschirm | 5 / 10 / 15 / 20 % weniger | 10 %: 13,5 / 18,0 | Basis 125,5 Mio. EUR: alles außer „echter Pflicht“ (S12), ohne Personal und Abschreibungen |
 | H5 Zuschussbedarf der Teilhaushalte deckeln | höchstens +0 / +2 / +3 % im Jahr | 2 %: 11,8 / 69,7 | Gesamtdeckel für TH 01–09 inkl. Personal; Aufteilung nach Anteil S8 (Jugend 31 %, Soziales 20 %, Schulen 20 %) |
@@ -107,8 +107,8 @@ Ein konstantes Budget ist ohne Abbau aber nicht zu halten: Es verlangt rund 45 S
 | Szenario a | Wirkung 2028 | Wirkung 2032 | Hebesatzpunkte bis zum Pfad 2028 / 2032 |
 |---|---:|---:|---:|
 | ohne Maßnahmen | – | – | 13,5 / 36,2 |
-| Paket 1 „Dämpfen“: Personalzuwachs halbiert, 5 % Regenschirm, Entgelte nach Zieldeckung | 9,7 | 25,1 | 9,7 / 28,5 |
-| Paket 2 „Konsequent“: Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 19,2 | 35,6 | 5,9 / 25,3 |
+| Paket 1 „Dämpfen“: Personalzuwachs halbiert, 5 % Regenschirm, Entgelte nach Zieldeckung | 9,6 | 25,1 | 9,7 / 28,5 |
+| Paket 2 „Konsequent“: Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 19,1 | 35,6 | 6,0 / 25,3 |
 | Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 % im Jahr | 11,8 | 69,7 | 8,8 / 14,8 |
 
 In b und c ist die Lücke ab 2030 um 8 bis 15 Mio. EUR größer. Mit Paket 3 wären es dann 2032 rund 18 bzw. 22 Punkte (S6).
@@ -134,20 +134,20 @@ Der Deckel ersetzt den halbierten Personalzuwachs aus Paket 1; das Personal muss
 | Szenario a (c in Klammern) | Deckel | 2028 | 2030 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Ausgleich 2032 |
 |---|---|---:|---:|---:|---:|---:|
 | Ausgleichspfad | | −28,0 | −14,0 | 0,0 | | |
-| B „Paket 2 plus“ | 2 % | −29,8 | −17,1 | −15,9 (−29,9) | −16,2 | 4,9 (10,2) |
-| A „Paket 1 plus“ | 2 % | −41,6 | −34,1 | −33,6 (−47,7) | −95,5 | 10,3 (16,3) |
+| B „Paket 2 plus“ | 2 % | −29,8 | −17,3 | −15,9 (−29,9) | −16,8 | 4,9 (10,2) |
+| A „Paket 1 plus“ | 2 % | −41,7 | −34,5 | −33,6 (−47,8) | −96,4 | 10,3 (16,3) |
 | nur Deckel | 2 % | −50,6 | −44,8 | −44,4 (−59,5) | −146,7 | 13,6 (20,3) |
-| B „Paket 2 plus“ | 4 % | −34,1 | −30,6 | −39,8 (−53,7) | −85,2 | 12,2 (18,3) |
-| A „Paket 1 plus“ | 4 % | −46,2 | −49,0 | −59,8 (−74,9) | −171,1 | 18,3 (25,5) |
+| B „Paket 2 plus“ | 4 % | −34,2 | −30,8 | −39,8 (−53,7) | −85,8 | 12,2 (18,3) |
+| A „Paket 1 plus“ | 4 % | −46,3 | −49,4 | −59,9 (−75,0) | −172,1 | 18,4 (25,5) |
 | nur Deckel | 4 % | −55,4 | −60,3 | −72,6 (−87,7) | −226,7 | 22,3 (29,9) |
 
 **Kernaussage [R].** Selbst der beste Fall erreicht den Ausgleich 2032 nicht. Gemeint ist B mit 2 %-Deckel: Er folgt dem Pfad bis 2030 fast genau,
-dann bleibt der Fehlbetrag bei rund 16 Mio. EUR stehen. Das Eigenkapital ist Ende 2031 aufgebraucht (−0,3) und Ende 2032 negativ (−16,2).
+dann bleibt der Fehlbetrag bei rund 16 Mio. EUR stehen. Das Eigenkapital ist Ende 2031 aufgebraucht (−0,9) und Ende 2032 negativ (−16,8).
 Für den Ausgleich 2032 fehlen noch knapp 5 Hebesatzpunkte (Fall c: gut 10). Der Deckel entscheidet mehr als die Einzelmaßnahmen:
 Zwischen 2 % und 4 % liegen 2032 rund 24 Mio. EUR, mehr als alle Kürzungen in A zusammen. Bei 4 % steigt der Fehlbetrag ab 2031 wieder.
 
 **Auffälligkeit.** Entgelte bringen wenig: Die Zieldeckung liefert voll 1,6 Mio. EUR, in B nach halbierten freiwilligen Leistungen nur 0,8.
-Die Musikschulen müssten ihre Entgelte dafür etwa verdoppeln bis verdreifachen (heute 19–21 % Deckung); ob die Nachfrage das trägt, ist offen [A].
+Die Musikschulen müssten ihre Entgelte dafür über fünf Jahre etwa verdoppeln bis verdreifachen (heute 19–21 % Deckung, je Stufe rund 6 Prozentpunkte); ob die Nachfrage das trägt, ist offen [A].
 Freiwillige Leistungen −25 % bringen rund 2,3 Mio. EUR im Jahr.
 
 ## 6 Bewertung und Einordnung nach der Good-Governance-Leitlinie (T18) [KI]

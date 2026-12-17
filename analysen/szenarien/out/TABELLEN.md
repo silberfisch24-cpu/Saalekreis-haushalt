@@ -71,9 +71,9 @@ Christian 17.12.2026 12:24: Für 2027 kommen nur akute Maßnahmen in Frage, Haus
 |---|---:|---|
 | Haushaltssperre 5 %, Wirkung 50 % | 1,01 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: 40,5 |
 | Haushaltssperre 5 %, Wirkung 100 % | 2,03 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: 40,5 |
-| Entgelte freiwillig: erste Stufe Zieldeckung ab 1.12.2027 | 0,04 | Jahreswert erste Stufe 0,54, wirksam 1 Monat [A] |
+| Entgelte freiwillig: erste Stufe Zieldeckung ab 1.12.2027 | 0,03 | Jahreswert erste Stufe 0,37, wirksam 1 Monat [A] |
 
-Gebühren mit Bundes-/Landessätzen bleiben konstant (keine Sofortwirkung). Die Entgelte freiwilliger Einrichtungen steigen ab 2028 in drei Stufen (H2). Sperre und Gebühren zusammen verbessern 2027 um höchstens 2,1 bei einem geplanten Fehlbetrag von 35,0.
+Gebühren mit Bundes-/Landessätzen bleiben konstant (keine Sofortwirkung). Die Entgelte freiwilliger Einrichtungen steigen ab 2028 in Stufen (H2: Musikschulen fünf Stufen bis 2032, übrige drei bis 2030). Sperre und Gebühren zusammen verbessern 2027 um höchstens 2,1 bei einem geplanten Fehlbetrag von 35,0.
 
 ## S4b Ausgleichspfad über fünf Haushalte 2028–2032 [A/R]
 
@@ -96,7 +96,7 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 | H1 freiwillige Leistungen −25 % | 2,2 | 2,2 | 2,2 | 2,2 | 2,2 | Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: 9,0, davon ohne Personal 2,3 (T5) |
 | H1 freiwillige Leistungen −50 % | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 |  |
 | H1 freiwillige Leistungen −100 % | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 |  |
-| H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %) | 0,5 | 1,1 | 1,6 | 1,6 | 1,6 | Lücke bis Zieldeckung 1,61 (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), in drei Stufen 2028–2030 [A]; Gebühren mit Bundes-/Landessätzen (8,2) konstant; eigene Amtsgebühren Merkposten 0 |
+| H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %) | 0,4 | 0,7 | 1,1 | 1,4 | 1,6 | Lücke bis Zieldeckung 1,61 (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen (8,2) konstant; eigene Amtsgebühren Merkposten 0 |
 | H3 Kreisumlage +1 Punkte | 2,6 | 2,7 | 3,0 | 3,1 | 3,3 | 1 Punkt auf alle Hebesätze = 1 % von 287,3 Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = 2,87, wächst mit der Kreisumlage |
 | H3 Kreisumlage +3 Punkte | 7,7 | 8,0 | 9,1 | 9,4 | 9,8 |  |
 | H3 Kreisumlage +5 Punkte | 12,8 | 13,3 | 15,1 | 15,7 | 16,3 |  |
@@ -127,20 +127,20 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 | Fehlbetrag B1-a | 62,4 | 77,1 | 84,8 | 100,8 | 118,1 |
 | Fehlbetrag B1-b | 62,4 | 77,1 | 92,9 | 109,1 | 126,7 |
 | Fehlbetrag B1-c | 67,3 | 82,3 | 98,5 | 115,2 | 133,2 |
-| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung: Wirkung | 9,7 | 13,4 | 17,4 | 21,1 | 25,1 |
-| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −52,7 | −63,6 | −67,4 | −79,7 | −93,0 |
-| → Hebesatzpunkte bis zum Pfad (B1-a) | 9,7 | 16,0 | 17,7 | 23,2 | 28,5 |
-| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −52,7 | −63,6 | −75,5 | −88,1 | −101,6 |
-| → Hebesatzpunkte bis zum Pfad (B1-b) | 9,7 | 16,0 | 21,7 | 27,5 | 33,1 |
-| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −57,6 | −68,9 | −81,1 | −94,1 | −108,1 |
-| → Hebesatzpunkte bis zum Pfad (B1-c) | 12,1 | 18,9 | 24,8 | 30,9 | 36,8 |
-| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung: Wirkung | 19,2 | 25,5 | 30,1 | 32,8 | 35,6 |
-| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −43,2 | −51,6 | −54,7 | −68,0 | −82,4 |
-| → Hebesatzpunkte bis zum Pfad (B1-a) | 5,9 | 11,5 | 13,5 | 19,4 | 25,3 |
-| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −43,2 | −51,6 | −62,8 | −76,4 | −91,0 |
-| → Hebesatzpunkte bis zum Pfad (B1-b) | 5,9 | 11,5 | 17,2 | 23,5 | 29,6 |
-| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −48,1 | −56,8 | −68,5 | −82,4 | −97,5 |
-| → Hebesatzpunkte bis zum Pfad (B1-c) | 8,2 | 14,1 | 20,1 | 26,7 | 33,2 |
+| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung: Wirkung | 9,6 | 13,1 | 16,9 | 20,8 | 25,1 |
+| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −52,9 | −64,0 | −67,9 | −80,0 | −93,0 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 9,7 | 16,2 | 17,8 | 23,2 | 28,5 |
+| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −52,9 | −64,0 | −76,0 | −88,3 | −101,6 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 9,7 | 16,2 | 21,9 | 27,5 | 33,1 |
+| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −57,7 | −69,2 | −81,6 | −94,4 | −108,1 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 12,2 | 19,0 | 24,9 | 31,0 | 36,8 |
+| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung: Wirkung | 19,1 | 25,1 | 29,6 | 32,5 | 35,6 |
+| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −43,4 | −51,9 | −55,2 | −68,3 | −82,4 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 6,0 | 11,6 | 13,6 | 19,5 | 25,3 |
+| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −43,4 | −51,9 | −63,3 | −76,6 | −91,0 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 6,0 | 11,6 | 17,4 | 23,6 | 29,6 |
+| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −48,2 | −57,2 | −69,0 | −82,7 | −97,5 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 8,3 | 14,2 | 20,3 | 26,8 | 33,2 |
 | Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 %/J (H5): Wirkung | 11,8 | 24,9 | 38,9 | 53,8 | 69,7 |
 | → Ergebnis B1-a mit Paket 3 „Inflationsdeckel“ | −50,6 | −52,2 | −45,9 | −47,0 | −48,4 |
 | → Hebesatzpunkte bis zum Pfad (B1-a) | 8,8 | 11,7 | 10,6 | 12,8 | 14,8 |
@@ -155,23 +155,23 @@ Hebesatzpunkte: so viele Punkte auf alle Hebesätze wären nötig, um im Jahr de
 
 Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, inkl. Personal) wächst ab dem um die Niveau-Maßnahmen gesenkten Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; dazu Entgelte freiwilliger Einrichtungen nach Zieldeckung (Regel 13:06, S. 7 in GEBUEHREN_KOSTENDECKUNG.md). Der Deckel ersetzt die Wachstumsbremse beim Personal (Paket 1: Personalzuwachs halbiert); Personal muss sich in den Deckel einfügen.
 
-Niveau-Maßnahmen (Preise 2027): Regenschirm auf 123,2 (ohne freiwillige Leistungen); freiwillige Leistungen auf 9,2 = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen 9,0, ohne bauliche Unterhaltung der Burg Querfurt 0,05 (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten 0,33 (T5); Theater und Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −89,4 Stellen × 88,9 TEUR, über Nachbesetzungsstopp bis 2030. Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, ab 2030 voll 1,61 (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.
+Niveau-Maßnahmen (Preise 2027): Regenschirm auf 123,2 (ohne freiwillige Leistungen); freiwillige Leistungen auf 9,2 = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen 9,0, ohne bauliche Unterhaltung der Burg Querfurt 0,05 (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten 0,33 (T5); Theater und Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −89,4 Stellen × 88,9 TEUR, über Nachbesetzungsstopp bis 2030. Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll 1,61 (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.
 
 | Variante | Deckel | Szenario | 2028 | 2029 | 2030 | 2031 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
 | Ausgleichspfad | | | −28,0 | −21,0 | −14,0 | −7,0 | 0,0 | | |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | a | −41,6 | −41,9 | −34,1 | −33,9 | −33,6 | −95,5 | 10,3 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | b | −41,6 | −41,9 | −42,2 | −42,0 | −41,7 | −119,8 | 13,6 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | c | −46,5 | −47,2 | −47,8 | −47,9 | −47,7 | −147,4 | 16,3 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | a | −46,2 | −51,5 | −49,0 | −54,3 | −59,8 | −171,1 | 18,3 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | b | −46,2 | −51,5 | −57,1 | −62,6 | −68,4 | −196,1 | 22,3 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | c | −51,0 | −56,7 | −62,8 | −68,7 | −74,9 | −224,5 | 25,5 |
-| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | a | −29,8 | −26,5 | −17,1 | −16,6 | −15,9 | −16,2 | 4,9 |
-| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | b | −29,8 | −26,5 | −25,2 | −24,7 | −24,0 | −40,5 | 7,8 |
-| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | c | −34,6 | −31,6 | −30,5 | −30,3 | −29,9 | −67,2 | 10,2 |
-| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | a | −34,1 | −35,3 | −30,6 | −35,1 | −39,8 | −85,2 | 12,2 |
-| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | b | −34,1 | −35,3 | −38,7 | −43,2 | −47,9 | −109,5 | 15,6 |
-| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | c | −39,0 | −40,4 | −44,0 | −48,8 | −53,7 | −136,2 | 18,3 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | a | −41,7 | −42,2 | −34,5 | −34,1 | −33,6 | −96,4 | 10,3 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | b | −41,7 | −42,2 | −42,6 | −42,2 | −41,7 | −120,7 | 13,6 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | c | −46,6 | −47,4 | −48,2 | −48,1 | −47,8 | −148,4 | 16,3 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | a | −46,3 | −51,7 | −49,4 | −54,5 | −59,9 | −172,1 | 18,4 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | b | −46,3 | −51,7 | −57,5 | −62,9 | −68,5 | −197,1 | 22,3 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | c | −51,2 | −57,0 | −63,1 | −68,9 | −75,0 | −225,5 | 25,5 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | a | −29,8 | −26,7 | −17,3 | −16,7 | −15,9 | −16,8 | 4,9 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | b | −29,8 | −26,7 | −25,4 | −24,8 | −24,0 | −41,1 | 7,8 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | c | −34,7 | −31,8 | −30,8 | −30,4 | −29,9 | −67,9 | 10,2 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | a | −34,2 | −35,5 | −30,8 | −35,2 | −39,8 | −85,8 | 12,2 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | b | −34,2 | −35,5 | −38,9 | −43,3 | −47,9 | −110,1 | 15,6 |
+| B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | c | −39,0 | −40,6 | −44,3 | −48,9 | −53,7 | −136,8 | 18,3 |
 | nur Deckel (Vergleich) | 2 % | a | −50,6 | −51,8 | −44,8 | −44,7 | −44,4 | −146,7 | 13,6 |
 | nur Deckel (Vergleich) | 2 % | b | −50,6 | −51,8 | −52,9 | −53,1 | −53,0 | −171,8 | 17,2 |
 | nur Deckel (Vergleich) | 2 % | c | −55,5 | −57,1 | −58,6 | −59,1 | −59,5 | −200,1 | 20,3 |

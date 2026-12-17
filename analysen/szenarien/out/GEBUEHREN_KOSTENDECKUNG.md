@@ -45,7 +45,7 @@ Klassen: A Abfall (außen vor), F freiwillig (Zieldeckung, Christian 13:06 Punkt
 
 ## 3 Wie das Modell rechnet [A]
 
-- Klasse F: Entgelte steigen bis zur Zieldeckung, in drei gleichen Stufen 2028–2030, Preise 2027, ohne Nachfragerückgang. Die erste Stufe kann ab 1.12.2027 wirken (Sofortmaßnahme, 0,04). Voll wirksam: 1,61, davon Musikschulen 1,26, KVHS 0,09, Museen und Burg 0,27.
+- Klasse F: Entgelte steigen bis zur Zieldeckung, Musikschulen in fünf gleichen Stufen 2028–2032 (Christian 13:19), KVHS, Museen und Burg in drei Stufen 2028–2030 [A], Preise 2027, ohne Nachfragerückgang. Die erste Stufe kann ab 1.12.2027 wirken (Sofortmaßnahme, 0,03). Voll wirksam: 1,61, davon Musikschulen 1,26, KVHS 0,09, Museen und Burg 0,27.
 - Klasse B: konstant. Kein Mehrertrag im Modell.
 - Klasse K: Merkposten, bis Ziele vereinbart sind. Schlachttier- und Fleischuntersuchung deckt schon 90,6 %; beim Naturschutz würde 50 % rund 0,50 bringen (nur zur Größenordnung, nicht eingerechnet).
 - Die Burg Querfurt ist als Museum (15 %) behandelt; sie ist auch Veranstaltungsort. Das ist eine Annahme und von Christian zu bestätigen.

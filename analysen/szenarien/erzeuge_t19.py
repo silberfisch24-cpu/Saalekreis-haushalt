@@ -336,6 +336,8 @@ NICHT_GEBUEHR = {'35172'}   # Zeile 5 ist dort Kostenerstattung des Landes (Kont
 ZIEL_DECKUNG = {'27111': 0.50, '26311': 0.50, '26312': 0.50, '26313': 0.50,     # KVHS, Musikschulen
                 '25211': 0.15, '25213': 0.15, '25212': 0.15}                    # Museen; Burg Querfurt als Museum [A]
 GEB_STUFEN = 3   # Ziel in drei gleichen Schritten 2028–2030 erreicht [A]
+MUSIKSCHULEN = ('26311', '26312', '26313')
+STUFEN_JE_PRODUKT = {p: 5 for p in MUSIKSCHULEN}   # Christian 13:19: Musikschulen Stufenprogramm über 5 Jahre, 50 % Ende 2032
 
 
 def einnahme27(p):
@@ -349,7 +351,7 @@ basis_entgelt_frei = sum(p_wert(p, 5) for p in frei if p not in NICHT_GEBUEHR)
 
 def gebuehren_ziel(j):
     """Mehrertrag im Jahr j aus der Zielkostendeckung (Preise 2027, ohne Nachfragerückgang) [A]."""
-    return min(1.0, max(0, j - 2027) / GEB_STUFEN) * sum(ZIEL_LUECKE.values())
+    return sum(min(1.0, max(0, j - 2027) / STUFEN_JE_PRODUKT.get(p, GEB_STUFEN)) * l for p, l in ZIEL_LUECKE.items())
 
 
 H2_NAME = 'H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %)'
@@ -617,7 +619,7 @@ w('|---|---:|---|')
 for n, v in SOFORT_2027.items():
     w(f'| {n} | {f(v, 2)} | ' + (f'Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: {f(basis_sperre)}' if n.startswith('Haushalts')
                              else f'Jahreswert erste Stufe {f(gebuehren_ziel(2028),2)}, wirksam {GEB_MONATE_2027} Monat [A]') + ' |')
-w(f'\nGebühren mit Bundes-/Landessätzen bleiben konstant (keine Sofortwirkung). Die Entgelte freiwilliger Einrichtungen steigen ab 2028 in drei Stufen (H2). Sperre und Gebühren zusammen verbessern 2027 um höchstens '
+w(f'\nGebühren mit Bundes-/Landessätzen bleiben konstant (keine Sofortwirkung). Die Entgelte freiwilliger Einrichtungen steigen ab 2028 in Stufen (H2: Musikschulen fünf Stufen bis 2032, übrige drei bis 2030). Sperre und Gebühren zusammen verbessern 2027 um höchstens '
   f'{f(max(v for n, v in SOFORT_2027.items() if n.startswith("Haushalts")) + max(v for n, v in SOFORT_2027.items() if n.startswith("Entgelte")))} '
   f'bei einem geplanten Fehlbetrag von {f(-erg_b0(2027))}.\n')
 
@@ -639,7 +641,7 @@ w('| Hebel | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Basis |')
 w('|---|' + '---:|' * len(jahre_ab()) + '---|')
 basis_txt = {
     'H1': f'Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: {f(basis_h1_voll)}, davon ohne Personal {f(basis_h1)} (T5)',
-    'H2': f'Lücke bis Zieldeckung {f(sum(ZIEL_LUECKE.values()),2)} (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), in drei Stufen 2028–2030 [A]; Gebühren mit Bundes-/Landessätzen ({f(basis_geb)}) konstant; eigene Amtsgebühren Merkposten 0',
+    'H2': f'Lücke bis Zieldeckung {f(sum(ZIEL_LUECKE.values()),2)} (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen ({f(basis_geb)}) konstant; eigene Amtsgebühren Merkposten 0',
     'H3': f'1 Punkt auf alle Hebesätze = 1 % von {f(UMLAGEGRUNDLAGEN_2027)} Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = {f(UMLAGEGRUNDLAGEN_2027/100,2)}, wächst mit der Kreisumlage',
     'H4': f'Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: {f(basis_h4)} (2027), wächst wie B1',
     'H5': f'Zuschussbedarf TH 01–09 inkl. Personal 2027: {f(Z27)}',
@@ -681,8 +683,8 @@ w(f'Niveau-Maßnahmen (Preise 2027): Regenschirm auf {f(basis_h4 - basis_h1)} (o
   f'{f(basis_frei_bc)} = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen {f(basis_h1_voll)}, ohne bauliche Unterhaltung '
   f'der Burg Querfurt {f(BURG_UNTERHALT,2)} (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten {f(TEILPOS_FREI,2)} (T5); Theater und '
   f'Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −{f(ziel_abbau,1)} Stellen × {f(EUR_JE_STELLE*1000,1)} TEUR, '
-  f'über Nachbesetzungsstopp bis 2030. Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, ab 2030 voll '
-  f'{f(gebuehren_ziel(2030),2)} (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.\n')
+  f'über Nachbesetzungsstopp bis 2030. Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll '
+  f'{f(gebuehren_ziel(2032),2)} (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.\n')
 w('| Variante | Deckel | Szenario | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |')
 w('|---|---|---|' + '---:|' * (len(jahre_ab()) + 2))
 w('| Ausgleichspfad | | | ' + ' | '.join(f(pfad_ziel(j)) for j in jahre_ab()) + ' | | |')
@@ -932,7 +934,7 @@ for kn in 'FBK':
 g('\nKlassen: A Abfall (außen vor), F freiwillig (Zieldeckung, Christian 13:06 Punkte 5 und 6), B Pflicht mit Sätzen von Bund oder Land '
   '(konstant, Punkt 2), K Pflicht mit eigener Gebührenregelung des Kreises (individuelles Ziel, Punkt 7).\n')
 g('## 3 Wie das Modell rechnet [A]\n')
-g(f'- Klasse F: Entgelte steigen bis zur Zieldeckung, in drei gleichen Stufen 2028–2030, Preise 2027, ohne Nachfragerückgang. Die erste Stufe kann ab 1.12.2027 '
+g(f'- Klasse F: Entgelte steigen bis zur Zieldeckung, Musikschulen in fünf gleichen Stufen 2028–2032 (Christian 13:19), KVHS, Museen und Burg in drei Stufen 2028–2030 [A], Preise 2027, ohne Nachfragerückgang. Die erste Stufe kann ab 1.12.2027 '
   f'wirken (Sofortmaßnahme, {f(gebuehren_ziel(2028)/12,2)}). Voll wirksam: {f(sum(ZIEL_LUECKE.values()),2)}, davon Musikschulen '
   f'{f(sum(ZIEL_LUECKE[p] for p in ("26311","26312","26313")),2)}, KVHS {f(ZIEL_LUECKE["27111"],2)}, Museen und Burg '
   f'{f(sum(ZIEL_LUECKE[p] for p in ("25211","25212","25213")),2)}.')

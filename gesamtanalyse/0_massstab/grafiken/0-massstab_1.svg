@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Was sicher wirkte, lag selten in der Hand des Kreises</title>
+<desc id="d">Einstufung von Konsolidierungshebeln nach Belegstärke (waagerecht) und Steuerbarkeit durch den Kreis (senkrecht), abgeleitet aus T16, T17 und T18.</desc>
+<rect width="760" height="470" fill="#ffffff"/>
+<text x="20" y="28" font-size="17" font-weight="600" fill="#17211f">Was sicher wirkte, lag selten in der Hand des Kreises</text>
+<rect x="405.0" y="60" width="295.0" height="160.0" fill="#d9ecea" opacity="0.55"/>
+<line x1="405.0" y1="60" x2="405.0" y2="380" stroke="#d5dedb" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="110" y1="220.0" x2="700" y2="220.0" stroke="#d5dedb" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="110" y1="380" x2="700" y2="380" stroke="#5b6b67" stroke-width="1"/>
+<line x1="110" y1="60" x2="110" y2="380" stroke="#5b6b67" stroke-width="1"/>
+<text x="692" y="78" text-anchor="end" font-size="12" font-weight="600" fill="#0c6466">Hier ansetzen</text>
+<text x="692" y="240.0" text-anchor="end" font-size="12" fill="#5b6b67">wirkt, aber nicht planbar</text>
+<text x="118" y="370" font-size="12" fill="#5b6b67">weder belegt noch steuerbar</text>
+<circle cx="653" cy="348" r="6" fill="#6e7b77" stroke="#ffffff" stroke-width="2"/>
+<text x="641" y="338" text-anchor="end" font-size="12.5" fill="#17211f">Landesprogramm mit Abbaupfad</text>
+<circle cx="617" cy="367" r="6" fill="#6e7b77" stroke="#ffffff" stroke-width="2"/>
+<text x="605" y="372" text-anchor="end" font-size="12.5" fill="#17211f">Konjunktur, Gewerbesteuer</text>
+<circle cx="594" cy="188" r="6" fill="#c84f00" stroke="#ffffff" stroke-width="2"/>
+<text x="582" y="184" text-anchor="end" font-size="12.5" fill="#17211f">Kreisumlage erhöhen</text>
+<text x="582" y="199" text-anchor="end" font-size="11.5" fill="#c84f00">verschiebt Last auf Gemeinden</text>
+<circle cx="535" cy="92" r="6" fill="#0c6466" stroke="#ffffff" stroke-width="2"/>
+<text x="523" y="97" text-anchor="end" font-size="12.5" fill="#17211f">Überschüsse in Rücklage und Tilgung</text>
+<circle cx="476" cy="143" r="6" fill="#0c6466" stroke="#ffffff" stroke-width="2"/>
+<text x="464" y="148" text-anchor="end" font-size="12.5" fill="#17211f">Bezifferter Pfad, Bericht an Kreistag</text>
+<circle cx="434" cy="214" r="6" fill="#0c6466" stroke="#ffffff" stroke-width="2"/>
+<text x="422" y="219" text-anchor="end" font-size="12.5" fill="#17211f">Jugendhilfe: Preis je Fall steuern</text>
+<circle cx="358" cy="111" r="6" fill="#0c6466" stroke="#ffffff" stroke-width="2"/>
+<text x="346" y="116" text-anchor="end" font-size="12.5" fill="#17211f">Personal nach Bedarf bemessen</text>
+<circle cx="275" cy="73" r="6" fill="#0c6466" stroke="#ffffff" stroke-width="2"/>
+<text x="287" y="78" text-anchor="start" font-size="12.5" fill="#17211f">Freiwillige Leistungen kürzen</text>
+<circle cx="198" cy="169" r="6" fill="#0c6466" stroke="#ffffff" stroke-width="2"/>
+<text x="210" y="174" text-anchor="start" font-size="12.5" fill="#17211f">Vorbeugung, Sozialraum</text>
+<text x="110" y="400" font-size="12" fill="#5b6b67">schwach</text>
+<text x="700" y="400" text-anchor="end" font-size="12" fill="#5b6b67">stark</text>
+<text x="405.0" y="400" text-anchor="middle" font-size="12.5" font-weight="600" fill="#17211f">Wirkung in anderen Kommunen belegt</text>
+<text transform="translate(72,220.0) rotate(-90)" text-anchor="middle" font-size="12.5" font-weight="600" fill="#17211f">In der Hand des Kreises</text>
+<text transform="translate(94,380) rotate(-90)" font-size="12" fill="#5b6b67">Land, Markt</text>
+<text transform="translate(94,60) rotate(-90)" text-anchor="end" font-size="12" fill="#5b6b67">Kreis</text>
+<text x="20" y="432" font-size="11" fill="#5b6b67">Einstufung [E] T20.0 aus T16 (Abschnitt 3), T17 und T18; Lage der Punkte qualitativ, nicht gemessen. Quellen bisher nur als Suchauszug gelesen.</text>
+<text x="20" y="448" font-size="11" fill="#5b6b67">Petrol = vom Kreis steuerbar · grau = von außen · orange = wirkt für den Kreis, belastet die Gemeinden.</text>
+</svg>

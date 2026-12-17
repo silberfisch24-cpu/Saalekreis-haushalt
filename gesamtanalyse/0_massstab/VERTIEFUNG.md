@@ -24,6 +24,6 @@ quellenstand: teilweise
 | 10 | Bertelsmann-Arbeitskreis Haushaltskonsolidierung 2018 | offen | nicht gelesen |
 | R | KomHVO LSA § 20, § 21, § 26 | geprüft | KLR und unterjähriges Berichtswesen Pflicht; Ziele und Kennzahlen „sollen“; Vertretung „mehrmals jährlich“ unterrichten, „unverzüglich“ bei wesentlicher Verschlechterung. |
 
-**Controlling in vier Stufen (Gruppe S).** Rechtsrahmen geprüft (Zeile R, Nr. 1). Beispiele anderer Kreise nur als Suchauszug (◇): LK Limburg-Weilburg (Controllingbericht alle vier Monate mit Prognose, auch Beteiligungen), LK Lüneburg (Quartalsbericht an den Finanzausschuss), LK Peine (Prognose je Produktbudget), Kreis Warendorf (Budgetregeln: Amtsleitung verantwortlich, meldet früh), LK Osterholz (Kontrakt Kreistag–Landrat 2011), KGSt. Der Limburg-Weilburg-Bericht ist ein Bild-PDF und im Browser nicht als Text lesbar.
+**Controlling in vier Stufen (Gruppe S).** Rechtsrahmen geprüft (Zeile R, Nr. 1). Die Beispiele anderer Kreise hat T21 am Original gelesen (`analysen/controlling/BERICHT.md`, Abschnitte 7 und Quellen): Limburg-Weilburg, Osterholz, Warendorf, Pinneberg, Meißen, Leitfaden BW 2016, HRH 2024. Weiter nur Suchauszug (◇): LK Lüneburg, LK Peine, KGSt.
 
 **Nicht hier:** Fallbeispiele anderer Kommunen im Detail stehen in T16 Abschnitt 5 und T17 „Offen“.

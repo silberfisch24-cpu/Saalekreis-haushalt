@@ -43,7 +43,7 @@ yf = Y0 + 4 * ZH + 22
 a(f'<text x="20" y="{yf}" font-size="12.5" fill="#17211f">Grundlage aller Stufen: dieselben Zahlen aus der Kosten- und Leistungsrechnung, nach oben verdichtet.</text>')
 for j, t in enumerate(['Einstufung [E] T20.0. Rechtspflicht: § 26 KomHVO (Kreistag mehrmals jährlich, sofort bei Verschlechterung)',
                        'und MI-Hinweise HKK Nr. 1.3 und 2 (Beschluss durch den Kreistag, jährlicher Umsetzungsbericht).',
-                       'Takte und Aufgaben der Stufen 2 bis 4 sind Praxis anderer Kreise (Suchauszüge) und Vorschlag, keine Rechtspflicht.']):
+                       'Takte und Aufgaben der Stufen 2 bis 4 sind Praxis anderer Kreise (T21, am Original gelesen) und Vorschlag, keine Rechtspflicht.']):
     a(f'<text x="20" y="{yf+30+j*16}" font-size="11" fill="#5b6b67">{t}</text>')
 a('</svg>')
 open(sys.argv[1] if len(sys.argv) > 1 else 'gesamtanalyse/0_massstab/grafiken/0-01_2.svg', 'w').write('\n'.join(s) + '\n')

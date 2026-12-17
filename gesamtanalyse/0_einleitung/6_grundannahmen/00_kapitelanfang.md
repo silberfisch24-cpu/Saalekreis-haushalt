@@ -26,7 +26,7 @@ Status: **B** bestätigt · **T** gesetzt, noch nicht bestätigt · **O** offen.
 | Nr. | Annahme | Status | Empfindlichkeit 2032 | Dokument |
 |---|---|---|---|---|
 | 1 | Zielhorizont 2028–2032, 2027 nur Sofortmaßnahmen | B | Rahmen, keine Rechengröße | 6-01 |
-| 2 | Linearer Ausgleichspfad ab Fehlbetrag 2027 | B | Rahmen, legt die Jahresziele fest | 6-01 |
+| 2 | Linearer Ausgleichspfad ab Fehlbetrag 2027 | B | Orientierungspfad der Modellrechnung, kein Jahresziel (Teil 2) | 6-01 |
 | 3 | Rücklage 2027 verbraucht | B | keine (Rücklage ist Teil des Eigenkapitals) | 6-01 |
 | 4 | Kosten wachsen wie im Ist 2020–2025 | T | ±1 Prozentpunkt: −12,6 / +12,2; übrige Bereiche nach Plan: +22,4 | 6-01 |
 | 5 | Einnahmevarianten a, b, c | B | b −8,6; c −15,1 | 6-02 |

@@ -8,12 +8,12 @@ quellenstand: original
 
 ## Kernaussage
 
-Der Rahmen (Horizont 2032, linearer Ausgleichspfad, Rücklage 2027 verbraucht) ist bestätigt und setzt die Jahresziele [E]. Der Kostentrend ist die wichtigste Rechenannahme: Ein Prozentpunkt mehr Wachstum in Personal, Jugendhilfe und Soziales verschiebt das Ergebnis 2032 um rund 12 Mio. EUR [M]. Der Trend unterschätzt eher: Fortgeschrieben ab 2020–2023 lag er für 2025 um 15,6 Mio. EUR zu niedrig [R].
+Der Rahmen (Horizont 2032, Rücklage 2027 verbraucht) ist bestätigt; der lineare Ausgleichspfad dient nur als Orientierung für die Modellrechnung, Ziele setzt Teil 2 [E]. Der Kostentrend ist die wichtigste Rechenannahme: Ein Prozentpunkt mehr Wachstum in Personal, Jugendhilfe und Soziales verschiebt das Ergebnis 2032 um rund 12 Mio. EUR [M]. Der Trend unterschätzt eher: Fortgeschrieben ab 2020–2023 lag er für 2025 um 15,6 Mio. EUR zu niedrig [R].
 
 ## Die Annahmen
 
 1. **Zielhorizont 2028–2032** (bestätigt). 2027 ist nur Reaktion (Haushaltssperre, Entgelte ab Ende 2027).
-2. **Linearer Ausgleichspfad** (bestätigt). Der Fehlbetrag 2027 von 35,0 Mio. EUR sinkt in fünf gleichen Schritten von je 7,0 Mio. EUR auf 0 im Jahr 2032. Ohne Maßnahmen fehlen zum Pfad 34,4 Mio. EUR (2028) bis 118,1 Mio. EUR (2032) [M].
+2. **Linearer Ausgleichspfad** (bestätigt als Orientierungspfad für die Modellrechnung, kein Jahresziel). Ziel ist nach Teil 2 nur ein Ergebnis 2032 von mindestens 0; in jedem Jahr gelten Eigenkapital ≥ 0 und Kreisumlage höchstens +10 Punkte. Der Fehlbetrag 2027 von 35,0 Mio. EUR sinkt in fünf gleichen Schritten von je 7,0 Mio. EUR auf 0 im Jahr 2032. Ohne Maßnahmen fehlen zum Pfad 34,4 Mio. EUR (2028) bis 118,1 Mio. EUR (2032) [M].
 3. **Rücklage 2027 verbraucht** (bestätigt). Keine eigene Rechengröße: Das Modell rechnet mit dem Eigenkapital insgesamt.
 4. **Kosten wachsen wie im Ist 2020–2025** (gesetzt). Personal +5,9 %/J, Jugendhilfe +7,4 %/J, Soziales +8,75 %/J, übrige Bereiche −4,5 Mio. EUR/J [R]. Folgten die übrigen Bereiche dem Plan statt dem Trend, wäre das Ergebnis 2032 um 22,4 Mio. EUR besser [M].
 

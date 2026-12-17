@@ -453,12 +453,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
     # Regel 2: Kernaussage
     kern = teile.get("Kernaussage")
     if b.info.get("anhang_ah"):
-        # §8: statt Kernaussage ein bis drei einleitende Sätze vor dem ersten Abschnitt (oder als Kernaussage)
-        einl = kern if kern is not None else re.split(r"^#{1,6} ", re.sub(r"^# .*\n", "", sichtbar.lstrip()), maxsplit=1, flags=re.M)[0]
-        einl = "\n".join(z for z in einl.splitlines() if not z.lstrip().startswith(("![", "|", "[^", ">")))
-        n = saetze(einl)
-        if not 1 <= n <= 3:
-            b.F(2, f"Anhang: Einleitung hat {n} Sätze – ein bis drei Sätze, was er belegt und welchem Teil er dient (§8)")
+        pass  # §8/§9: Anhang schlank – nur Kopf und Verweis, keine Einleitungs- oder Längenprüfung
     elif kern is None:
         (b.F if art != "Anhang" else b.P)(2, "Abschnitt „## Kernaussage“ fehlt")
     else:

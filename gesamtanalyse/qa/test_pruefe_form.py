@@ -161,7 +161,7 @@ with tempfile.TemporaryDirectory() as tmp7:
     schlecht_ah.write_text(AH.format(i="AH-2", t="Recherche", d="", e="Satz eins. Satz zwei. Satz drei. Satz vier."),
                            encoding="utf-8")
     t7 = " | ".join(t for _, t in pf.pruefe_datei(schlecht_ah, w, [], set(), {}).fehler)
-    erwarte("erwartet AH-<nr>" in t7 and "Feld dient fehlt" in t7 and "Einleitung hat 4 Sätze" in t7,
+    erwarte("erwartet AH-<nr>" in t7 and "Feld dient fehlt" in t7,
             f"Anhang-Fehler nicht erkannt: {t7}")
 
 # Regel 11: öffentliches Repo

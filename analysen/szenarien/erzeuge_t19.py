@@ -32,7 +32,7 @@ TH_REST = ['01', '02', '03', '04', '05', '08', '09']
 # ---------------------------------------------------------------------------
 A = {
     'zins_kassenkredit': 0.03,     # Zins auf den Mehrfehlbetrag gegenüber Plan (Kassenkredit), je Jahr
-    'fluktuation': 0.04,           # Abgänge je Jahr in % der besetzten Stellen (Nachbesetzungsstopp H8-P3)
+    'fluktuation': 0.04,           # Abgänge je Jahr in % der besetzten Stellen (Obergrenze für den Stellenabbau H8-3)
     'wachstum_uebrige19': None,    # wird aus T15 L8a gerechnet (2019–2026), s. unten
     'leuna_ku_2028': 12.6,         # Kämmerei 07.12.2026: −18 Mio. ggü. 2027 (T15 Abschnitt 6a)
     'leuna_ku_2028_leunaplan': 5.15,  # Leunas eigener Plan (T15 BELEGE Z. 85, T7 B82–B84) – Empfindlichkeit
@@ -413,14 +413,22 @@ def pers_b1(j):
     return SZ['a'][j]['PERS']
 
 
+ABBAU_JAHRE = 5   # Christian 13:25: Stand 2022 als Maximalziel nach fünf Jahren (2032), nur über Abgänge/Digitalisierung, keine Entlassungen
+
+
+def abbau_stellen(n):
+    """Stellen weniger nach n Jahren: gleichmäßig bis 2032, höchstens so viele wie Abgänge (Fluktuation) frei werden."""
+    return min(ziel_abbau, ziel_abbau * n / ABBAU_JAHRE, A['fluktuation'] * BES27 * n)
+
+
 def p3(j):
-    abbau = min(ziel_abbau, A['fluktuation'] * BES27 * (j - 2027))
+    abbau = abbau_stellen(j - 2027)
     return P27 * (1 + PREIS) ** (j - 2027) * (1 - abbau / BES27)
 
 
 HEBEL['H8-1 Personal: Zuwachs halbiert'] = {j: pers_b1(j) - P27 * (1 + RATE['PERS'] / 2) ** (j - 2027) for j in jahre_ab()}
 HEBEL['H8-2 Personal: nominal konstant (Stand 2027)'] = {j: pers_b1(j) - P27 for j in jahre_ab()}
-HEBEL['H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp)'] = {j: pers_b1(j) - p3(j) for j in jahre_ab()}
+HEBEL['H8-3 Personal: Stellen auf 2022 bis 2032 (Abgänge, Digitalisierung)'] = {j: pers_b1(j) - p3(j) for j in jahre_ab()}
 
 basis_sperre = sum(p_wert(p, 12) * -1 if p_wert(p, 12) < 0 else p_wert(p, 12) for p in fach
                    if p not in ECHTE_PFLICHT and T5[p]['teilhaushalt'] != '07')
@@ -436,7 +444,7 @@ PAKETE = {
     'Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung':
         ['H8-1 Personal: Zuwachs halbiert', 'H4 Regenschirm −5 %', H2_NAME],
     'Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung':
-        ['H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp)', 'H4 Regenschirm −10 %',
+        ['H8-3 Personal: Stellen auf 2022 bis 2032 (Abgänge, Digitalisierung)', 'H4 Regenschirm −10 %',
          'H1 freiwillige Leistungen −50 %', H2_NAME],
     'Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 %/J (H5)':
         ['H5 Zuschussbedarf TH 01–09 höchstens +2 %/J'],
@@ -508,7 +516,7 @@ EUR_JE_STELLE = P27 / BES27                                      # Personalaufwa
 BEST = {
     'A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung':
         {'regenschirm': 0.05, 'frei': 0.25, 'gebuehr': True, 'stellen2022': False},
-    'B „Paket 2 plus“: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung':
+    'B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung':
         {'regenschirm': 0.10, 'frei': 0.50, 'gebuehr': True, 'stellen2022': True},
 }
 
@@ -520,7 +528,7 @@ def best_case(v, d, s):
         n = j - 2027
         niveau = v['regenschirm'] * (basis_h4 - basis_h1) + v['frei'] * basis_frei_bc
         if v['stellen2022']:
-            niveau += min(ziel_abbau, A['fluktuation'] * BES27 * n) * EUR_JE_STELLE
+            niveau += abbau_stellen(n) * EUR_JE_STELLE
         zus = (Z27 - niveau) * (1 + d) ** n - (gebuehren_ziel(j) * (1 - v['frei']) if v['gebuehr'] else 0.0)
         zus = min(zus, zuschuss_fach(s, j))                     # nie schlechter als ohne Maßnahmen
         dck = SZ[s][j]['Z10X'] - SZ[s][j]['P10']
@@ -683,7 +691,7 @@ w(f'Niveau-Maßnahmen (Preise 2027): Regenschirm auf {f(basis_h4 - basis_h1)} (o
   f'{f(basis_frei_bc)} = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen {f(basis_h1_voll)}, ohne bauliche Unterhaltung '
   f'der Burg Querfurt {f(BURG_UNTERHALT,2)} (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten {f(TEILPOS_FREI,2)} (T5); Theater und '
   f'Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −{f(ziel_abbau,1)} Stellen × {f(EUR_JE_STELLE*1000,1)} TEUR, '
-  f'über Nachbesetzungsstopp bis 2030. Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll '
+  f'gleichmäßig bis 2032 über Altersabgänge und Digitalisierung, ohne Entlassungen (Christian 13:25, Maximalziel). Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll '
   f'{f(gebuehren_ziel(2032),2)} (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.\n')
 w('| Variante | Deckel | Szenario | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |')
 w('|---|---|---|' + '---:|' * (len(jahre_ab()) + 2))
@@ -830,7 +838,7 @@ def svg_linien():
 def svg_hebel():
     j = ZIEL
     auswahl = ['H1 freiwillige Leistungen −100 %', H2_NAME, 'H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr)',
-               'H8-1 Personal: Zuwachs halbiert', 'H8-3 Personal: Stellen auf 2022 (Nachbesetzungsstopp)',
+               'H8-1 Personal: Zuwachs halbiert', 'H8-3 Personal: Stellen auf 2022 bis 2032 (Abgänge, Digitalisierung)',
                'H8-2 Personal: nominal konstant (Stand 2027)', 'H7 Top-10-Anstiegsprodukte eingefroren',
                'H6 Top-10-Zuschussprodukte −10 %', 'H4 Regenschirm −10 %', 'H3 Kreisumlage +5 Punkte',
                'H5 Zuschussbedarf TH 01–09 höchstens +2 %/J']

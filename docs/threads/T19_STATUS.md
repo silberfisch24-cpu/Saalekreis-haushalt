@@ -19,7 +19,9 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
 - Gebührenregel (Christian 13:06) in `out/GEBUEHREN_KOSTENDECKUNG.md`: Abfall außen vor (Ergebnis ≈ 0, Rest über Papiervermarktung, Entgelte,
   Auflösung Gebührenausgleich, S. 736–738); Pflichtgebühren mit Bundes-/Landessätzen konstant (13 Produkte, 8,0); eigene Gebührenregelung des Kreises
   (12232, 55411) Merkposten; KVHS/Musikschulen 50 %, Museen + Burg 15 %; Musikschulen fünf Stufen bis 2032 (Christian 13:19), übrige drei bis 2030; voll 1,6/J. Ersetzt H2 ±10/20 % und Gebühren +5/+10 %/J.
-  Bester Fall B + 2 % jetzt 2032 −15,9 (≈ 4,9 Hebesatzpunkte), EK Ende 2031 −0,9, Ende 2032 −16,8.
+  Bester Fall B + 2 % 2032 −15,9 (≈ 4,9 Hebesatzpunkte).
+- Christian 13:25: „Stellen wie 2022“ nur als Maximalziel, gleichmäßig über fünf Jahre bis 2032 (Altersabgänge, Digitalisierung, keine Entlassungen).
+  H8-3 2028 2,5 / 2032 15,2; B + 2 %: EK Ende 2031 −11,2, Ende 2032 −27,1.
 
 ## Kernergebnisse
 - Korrigiert: Fehlbetrag 2028 62,4 / 2029 77,1 (Plan 40,5 / 44,7); worst case c 67,3 / 82,3; Eigenkapital Ende 2029 −49,8 (Plan 2030).
@@ -31,7 +33,7 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
 ## Offen / Hinweise
 - Neue Kennung T19 und Pfad `analysen/szenarien/` bitte im Thread-Protokoll ergänzen (Koordinator).
 - Einstufung „echte Pflicht“ (S12) ist T19-Einstufung nach Christians Definition – von Christian zu bestätigen.
-- Annahmen zur Prüfung: Fluktuation 4 %, Leuna ab 2030 Mittel 2019–2027 ohne 2025 (23,3), Kassenkreditzins 3 %, FAG-Ausgleich 60–80 %.
+- Annahmen zur Prüfung: Fluktuation 4 % (nur noch Obergrenze, bindet nicht), Leuna ab 2030 Mittel 2019–2027 ohne 2025 (23,3), Kassenkreditzins 3 %, FAG-Ausgleich 60–80 %.
 - Christian 13:21: Burg Querfurt 15 % bestätigt; eigene Amtsgebühren im Modell konstant.
 - Frage an Kämmerei: Tarifstellen und Ertrag der Verwaltungskostensatzung / Gebührenordnung des Landkreises; Ausschöpfung von Rahmengebühren.
 - Kein Atlas-Einbau (Bauen erst nach Christians Freigabe).

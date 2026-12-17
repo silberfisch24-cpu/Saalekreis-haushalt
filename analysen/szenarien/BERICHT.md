@@ -29,7 +29,7 @@ Die Grundlagen sind übernommen, nicht neu erhoben: T15 (Wachstum, Leuna), T7 (K
    213 Mio. EUR im Jahr 2032 zurückgehen, also um 2 % im Jahr; bei bisherigem Verlauf wären es 331 Mio. EUR (S7). Selbst wenn der Bedarf
    nur noch mit 2 % im Jahr wächst (Paket 3), fehlen 2032 noch 48 Mio. EUR. Das wären rund 15 Hebesatzpunkte Kreisumlage, im Fall c rund 22 (S6).
 6. **Auch der beste Fall braucht einen kleinen Schritt bei der Kreisumlage.** Der beste Fall ist ein Deckel von 2 % zusammen mit Paket 2,
-   halbierten freiwilligen Leistungen und Entgelten nach Zieldeckung. Er folgt dem Pfad bis 2030 und lässt 2032 rund 16 Mio. EUR offen, das sind knapp 5 Hebesatzpunkte.
+   halbierten freiwilligen Leistungen und Entgelten nach Zieldeckung. Er bleibt bis 2030 etwas hinter dem Pfad und lässt 2032 rund 16 Mio. EUR offen, das sind knapp 5 Hebesatzpunkte.
    Mit einem Deckel von 4 % sind es 40 Mio. EUR (Abschnitt 5a, S6a).
 7. **Gebühren sind kein großer Hebel.** Fast alle Gebühren der Pflichtaufgaben legen Bund oder Land fest; sie bleiben konstant. Die Zielregel
    (KVHS und Musikschulen 50 %, Museen 15 % Kostendeckung) bringt voll wirksam 1,6 Mio. EUR im Jahr, gut die Hälfte eines Hebesatzpunkts
@@ -95,7 +95,7 @@ dass die Sperre zeigt, wo Mittel tatsächlich verzichtbar sind. Das ist eine Vor
 | H5 Zuschussbedarf der Teilhaushalte deckeln | höchstens +0 / +2 / +3 % im Jahr | 2 %: 11,8 / 69,7 | Gesamtdeckel für TH 01–09 inkl. Personal; Aufteilung nach Anteil S8 (Jugend 31 %, Soziales 20 %, Schulen 20 %) |
 | H6 größte Zuschussprodukte | −10 / −20 % | 10 %: 10,9 / 14,5 | HzE, KdU, ÖPNV, Schülerbeförderung, IT u. a. (S9); Kita als echte Pflicht ausgenommen |
 | H7 stärkste Kostentreiber | höchstens +2 % oder eingefroren | 5,7 / 28,3 oder 7,5 / 37,5 | ÖPNV, HzE, Kreisstraßen, § 35a, Immobilien u. a. (S10) |
-| H8 Personal | Zuwachs halbiert · Stellen wie 2022 · nominal konstant | 2,4 / 14,4 · 4,3 / 15,2 · 4,8 / 27,3 | „Stellen wie 2022“ heißt 89 Stellen weniger über einen Nachbesetzungsstopp (4 % Abgänge im Jahr [A]), erreicht 2030 |
+| H8 Personal | Zuwachs halbiert · Stellen wie 2022 bis 2032 · nominal konstant | 2,4 / 14,4 · 2,5 / 15,2 · 4,8 / 27,3 | „Stellen wie 2022“ heißt 89 Stellen weniger, gleichmäßig rund 18 im Jahr bis 2032, nur über Altersabgänge und Digitalisierung, ohne Entlassungen. Das ist das Maximalziel (Christian 13:25) |
 | H9 Haushaltssperre | 5 %, Wirkung 50–100 % | 1,1–2,2 / 1,4–2,9 | wirkt nur im Sperrjahr; Jugendhilfe ausgenommen; überschneidet sich mit dem üblichen Minderausgaben-Polster |
 
 **Was auffällt [R].** Der Personalzuwachs besteht zu fast fünf Sechsteln aus Preis und Struktur (+4,9 % im Jahr) und nur zu einem Sechstel aus
@@ -108,7 +108,7 @@ Ein konstantes Budget ist ohne Abbau aber nicht zu halten: Es verlangt rund 45 S
 |---|---:|---:|---:|
 | ohne Maßnahmen | – | – | 13,5 / 36,2 |
 | Paket 1 „Dämpfen“: Personalzuwachs halbiert, 5 % Regenschirm, Entgelte nach Zieldeckung | 9,6 | 25,1 | 9,7 / 28,5 |
-| Paket 2 „Konsequent“: Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 19,1 | 35,6 | 6,0 / 25,3 |
+| Paket 2 „Konsequent“: Stellen wie 2022 bis 2032, 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 17,3 | 35,6 | 6,7 / 25,3 |
 | Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 % im Jahr | 11,8 | 69,7 | 8,8 / 14,8 |
 
 In b und c ist die Lücke ab 2030 um 8 bis 15 Mio. EUR größer. Mit Paket 3 wären es dann 2032 rund 18 bzw. 22 Punkte (S6).
@@ -125,7 +125,7 @@ Fachbereiche (TH 01–09, inklusive Personal) darf dabei höchstens um 2 % oder 
 einmaligen Kürzungen gesenkt ist. Dazu steigen die Entgelte freiwilliger Einrichtungen bis zur Zieldeckung (Regel vom 17.12. 13:06; S6a).
 
 - **A „Paket 1 plus“:** 5 % Regenschirm, freiwillige Leistungen dauerhaft −25 % (mit Burg, Museen, Theater; bei der Burg bleibt nur die bauliche Unterhaltung ungekürzt, die Bewirtschaftung wird mitgekürzt), Entgelte nach Zieldeckung.
-- **B „Paket 2 plus“:** Stellen wie 2022, 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung.
+- **B „Paket 2 plus“:** Stellen wie 2022 bis 2032 (Maximalziel, ohne Entlassungen), 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung.
 
 Die frühere Annahme „Gebühren +5 % bzw. +10 % je Jahr“ ist ersetzt: Gebühren mit Bundes-/Landessätzen bleiben konstant, nur die freiwilligen Einrichtungen steigen bis zum Ziel.
 
@@ -134,15 +134,15 @@ Der Deckel ersetzt den halbierten Personalzuwachs aus Paket 1; das Personal muss
 | Szenario a (c in Klammern) | Deckel | 2028 | 2030 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Ausgleich 2032 |
 |---|---|---:|---:|---:|---:|---:|
 | Ausgleichspfad | | −28,0 | −14,0 | 0,0 | | |
-| B „Paket 2 plus“ | 2 % | −29,8 | −17,3 | −15,9 (−29,9) | −16,8 | 4,9 (10,2) |
+| B „Paket 2 plus“ | 2 % | −31,6 | −20,7 | −15,9 (−29,9) | −27,1 | 4,9 (10,2) |
 | A „Paket 1 plus“ | 2 % | −41,7 | −34,5 | −33,6 (−47,8) | −96,4 | 10,3 (16,3) |
 | nur Deckel | 2 % | −50,6 | −44,8 | −44,4 (−59,5) | −146,7 | 13,6 (20,3) |
-| B „Paket 2 plus“ | 4 % | −34,2 | −30,8 | −39,8 (−53,7) | −85,8 | 12,2 (18,3) |
+| B „Paket 2 plus“ | 4 % | −35,9 | −34,4 | −39,8 (−53,7) | −96,6 | 12,2 (18,3) |
 | A „Paket 1 plus“ | 4 % | −46,3 | −49,4 | −59,9 (−75,0) | −172,1 | 18,4 (25,5) |
 | nur Deckel | 4 % | −55,4 | −60,3 | −72,6 (−87,7) | −226,7 | 22,3 (29,9) |
 
-**Kernaussage [R].** Selbst der beste Fall erreicht den Ausgleich 2032 nicht. Gemeint ist B mit 2 %-Deckel: Er folgt dem Pfad bis 2030 fast genau,
-dann bleibt der Fehlbetrag bei rund 16 Mio. EUR stehen. Das Eigenkapital ist Ende 2031 aufgebraucht (−0,9) und Ende 2032 negativ (−16,8).
+**Kernaussage [R].** Selbst der beste Fall erreicht den Ausgleich 2032 nicht. Gemeint ist B mit 2 %-Deckel: Er liegt bis 2030 um 4 bis 7 Mio. EUR hinter dem Pfad,
+weil der Stellenabbau erst 2032 voll wirkt. 2032 bleiben rund 16 Mio. EUR offen. Das Eigenkapital ist Ende 2031 aufgebraucht (−11,2) und Ende 2032 negativ (−27,1).
 Für den Ausgleich 2032 fehlen noch knapp 5 Hebesatzpunkte (Fall c: gut 10). Der Deckel entscheidet mehr als die Einzelmaßnahmen:
 Zwischen 2 % und 4 % liegen 2032 rund 24 Mio. EUR, mehr als alle Kürzungen in A zusammen. Bei 4 % steigt der Fehlbetrag ab 2031 wieder.
 

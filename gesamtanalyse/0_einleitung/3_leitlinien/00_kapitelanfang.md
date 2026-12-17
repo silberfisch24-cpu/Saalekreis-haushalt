@@ -12,7 +12,7 @@ Das Gesetz verlangt ein Konsolidierungskonzept mit festem Ausgleichsjahr und bez
 
 ## Worum es geht
 
-Teil 3 ordnet in drei Stufen, was der Kreis muss, was das Land erwartet und was sich anderswo bewährt hat (3-01). Daraus folgen Leitlinien für die Haushaltsführung (3-02), die Steuerung (3-03) und Leistungen mit Rechtsanspruch (3-04); 3-05 beantwortet Einwände gegen das Konzept selbst. Die Kürzel in Klammern sind die Prüfmaßstäbe, an denen jeder Steckbrief gemessen wird: GG gute Haushaltsführung, K Lehren aus der Konsolidierung anderer Kommunen, S Steuerung, L Leistungen mit Rechtsanspruch. Die Liste aller Kürzel steht unter „Weitere Details“. Die Recherche, aus der die Leitlinien abgeleitet sind, zeigt Anhang 1 (AH-01).
+Teil 3 ordnet in drei Stufen, was der Kreis muss, was das Land erwartet und was sich anderswo bewährt hat (3-01). Daraus folgen Leitlinien für die Haushaltsführung (3-02), die Steuerung (3-03) und Leistungen mit Rechtsanspruch (3-04); 3-05 beantwortet Einwände gegen das Konzept selbst. Die Kürzel in Klammern sind die Prüfmaßstäbe, an denen jeder Steckbrief gemessen wird: GG gute Haushaltsführung, K Lehren aus der Konsolidierung anderer Kommunen, S Steuerung, L Leistungen mit Rechtsanspruch. Die Liste aller Kürzel steht unter „Weitere Details“. Die Recherche, aus der die Leitlinien abgeleitet sind, zeigt [Anhang 1](../../anhang/AH-01_recherche.md).
 
 ![Je verbindlicher die Stelle, desto klarer die Forderung nach Konzept, Zahl, Beschluss und Bericht](grafiken/3-00_1.svg)[^q1]
 

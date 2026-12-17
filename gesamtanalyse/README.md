@@ -15,6 +15,7 @@
 | `C_risiken_szenarien/` | Teil C | T20.C |
 | `D_einzelanalysen/THxx/` | Steckbriefe je Produkt | T20.Dxx |
 | `E_querschnitt/` | Teil E, Maßnahmen, Fragen | T20.E |
+| `anhang/` | Anhänge AH-01 … (DOKUPRAXIS §8) | je Thread |
 | `F_gesamtdokument/` | Gesamtdokument und Kurzfassung | T20 |
 | `register/` | automatisch erzeugtes Register | T20.V |
 | `qa/` | Prüfprotokolle, Überwachung | T20.Q |

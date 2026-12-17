@@ -17,6 +17,8 @@ Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltu
 
 **Kapitelanfänge** (keine Diskussionspunkte): 1-00 Entwurf · 2-00 Entwurf · 5-00 Entwurf · A-00 Entwurf · B-00 Entwurf · C-00 Entwurf · D05-00 QA
 
+**Anhänge** (keine Diskussionspunkte): noch keine
+
 ## Hinweise
 
 - D_einzelanalysen/TH05/ERFAHRUNGEN.md: kein Kopf (nicht im Register; Kapitelanfang und Steckbrief brauchen einen)

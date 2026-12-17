@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Je später die Erhöhung kommt, desto mehr Spielraum lässt das Gesetz</title>
+<desc id="d">Linien: Zahl der Gemeinden mit weniger als drei ausgeglichenen Salden im Neunjahresfenster je Festsetzungsjahr 2027–2032 bei Fortschreibung auf Ist-Niveau, für vier Erhöhungspfade; waagerechte Linie: zulässig sind höchstens 5 von 20 Gemeinden.</desc>
+<rect width="760" height="400" fill="#ffffff"/>
+<line x1="70.0" y1="320.0" x2="560.0" y2="320.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="324.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="70.0" y1="264.0" x2="560.0" y2="264.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="268.0" font-size="11" fill="#5b6b67" text-anchor="end">2</text>
+<line x1="70.0" y1="208.0" x2="560.0" y2="208.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="212.0" font-size="11" fill="#5b6b67" text-anchor="end">4</text>
+<line x1="70.0" y1="152.0" x2="560.0" y2="152.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="156.0" font-size="11" fill="#5b6b67" text-anchor="end">6</text>
+<line x1="70.0" y1="96.0" x2="560.0" y2="96.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="100.0" font-size="11" fill="#5b6b67" text-anchor="end">8</text>
+<line x1="70.0" y1="40.0" x2="560.0" y2="40.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="44.0" font-size="11" fill="#5b6b67" text-anchor="end">10</text>
+<text x="40.0" y="26.0" font-size="11" fill="#5b6b67" text-anchor="start" font-weight="600">Gemeinden mit weniger als 3 ausgeglichenen Jahren im Neunjahresfenster</text>
+<text x="70.0" y="338.0" font-size="11" fill="#5b6b67" text-anchor="middle">2027</text>
+<text x="168.0" y="338.0" font-size="11" fill="#5b6b67" text-anchor="middle">2028</text>
+<text x="266.0" y="338.0" font-size="11" fill="#5b6b67" text-anchor="middle">2029</text>
+<text x="364.0" y="338.0" font-size="11" fill="#5b6b67" text-anchor="middle">2030</text>
+<text x="462.0" y="338.0" font-size="11" fill="#5b6b67" text-anchor="middle">2031</text>
+<text x="560.0" y="338.0" font-size="11" fill="#5b6b67" text-anchor="middle">2032</text>
+<text x="315.0" y="356.0" font-size="11" fill="#5b6b67" text-anchor="middle">Festsetzungsjahr (Fenster: die neun Jahre bis dahin)</text>
+<line x1="70.0" y1="180.0" x2="560.0" y2="180.0" stroke="#17211f" stroke-width="1.5" stroke-dasharray="2 3"/>
+<text x="74.0" y="174.0" font-size="11" fill="#17211f" text-anchor="start">gesetzliche Grenze: höchstens 5 von 20</text>
+<polyline fill="none" stroke="#6e7b77" stroke-width="2.5" points="70.0,320.0 168.0,292.0 266.0,264.0 364.0,264.0 462.0,264.0 560.0,264.0"/>
+<text x="568.0" y="268.0" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">ohne Erhöhung: 2</text>
+<polyline fill="none" stroke="#c84f00" stroke-width="2.5" points="70.0,320.0 168.0,292.0 266.0,236.0 364.0,124.0 462.0,124.0 560.0,96.0"/>
+<text x="568.0" y="100.0" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">+10 ab 2028: 8</text>
+<polyline fill="none" stroke="#0072b2" stroke-width="2.5" stroke-dasharray="6 4" points="70.0,320.0 168.0,292.0 266.0,236.0 364.0,208.0 462.0,208.0 560.0,208.0"/>
+<text x="568.0" y="212.0" font-size="11.5" fill="#0072b2" text-anchor="start" font-weight="600">Stufen +4/+7/+10 bis 2032: 4</text>
+<polyline fill="none" stroke="#0072b2" stroke-width="2.5" points="70.0,320.0 168.0,292.0 266.0,264.0 364.0,264.0 462.0,264.0 560.0,208.0"/>
+<text x="568.0" y="225.0" font-size="11.5" fill="#0072b2" text-anchor="start" font-weight="600">+10 ab 2030: 4</text>
+<text x="20.0" y="388.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: HH2027_ANL3_ANH2 S. 1 (Salden); HH2027_ANL3 S. 3 (Anteile); ab 2028 Median Ist 2019–2025 [M]</text>
+</svg>

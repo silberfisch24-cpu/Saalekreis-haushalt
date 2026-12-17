@@ -15,4 +15,4 @@
 
 Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).
 
-**Kapitelanfänge** (keine Diskussionspunkte): C-00 Entwurf
+**Kapitelanfänge** (keine Diskussionspunkte): A-00 Entwurf · B-00 Entwurf · C-00 Entwurf

@@ -1,0 +1,96 @@
+"""Selbsttest für register.py mit Beispiel-Steckbriefen in einem Temp-Ordner.
+
+Aufruf (Repo-Root): python3 -I gesamtanalyse/werkzeuge/test_register.py   → Exit-Code 1 bei Fehlschlag
+"""
+import pathlib, sys, tempfile
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import register  # noqa: E402
+
+KOPF = """---
+id: {id}
+teil: D
+th: "05"
+produkt: "{prod}"
+titel: {titel}
+rechtsbindung: {rb}
+zuschussbedarf_2027_mio: 1.25
+hebel_real_mio: 0.3
+hebel_best_mio: 0.6
+hebel_ab: 2028
+ampel: {ampel}
+massstab: [GG3, GG6]
+status: Entwurf
+pruefstand: ""
+---
+"""
+TEXT = """
+## Kernaussage
+Test.
+
+![Grafik](grafiken/{id}_1.svg)
+
+## Fragen an die Verwaltung
+1. Warum steigt der Zuschuss?
+2. Welche Gebühren gelten?
+
+<details><summary>Weitere Details</summary>
+1. keine Frage, nur Detail
+</details>
+"""
+
+
+def schreibe(p, text):
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(text, encoding="utf-8")
+
+
+def main():
+    ok = True
+
+    def check(bed, msg):
+        nonlocal ok
+        if not bed:
+            ok = False
+            print("FEHLSCHLAG:", msg)
+
+    with tempfile.TemporaryDirectory() as t:
+        ga = pathlib.Path(t)
+        th = ga / "D_einzelanalysen" / "TH05"
+        schreibe(ga / "register" / "punkte.csv",
+                 "id,teil,th,produkt,titel,stufe,paket,fundstellen\n"
+                 "D05-26311,D,05,26311,Musikschule,voll,D05,G1\n"
+                 "D05-25211,D,05,25211,Museum,kurz,D05,G2\n")
+        schreibe(th / "26311_musikschule.md",
+                 KOPF.format(id="D05-26311", prod="26311", titel="Musikschule", rb="Pflicht mit Spielraum", ampel="gelb")
+                 + TEXT.format(id="D05-26311"))
+        schreibe(th / "grafiken" / "D05-26311_1.svg", "<svg/>")
+        # falsch abgelegt, unzulässige Ampel, fehlende Grafik
+        schreibe(ga / "D_einzelanalysen" / "TH04" / "Burg.md",
+                 KOPF.format(id="D05-27111", prod="27111", titel="Burg", rb="freiwillig", ampel="orange")
+                 + TEXT.format(id="D05-27111"))
+        schreibe(ga / "0_massstab" / "MASSSTAB.md", "[tot](fehlt.md)\n")
+
+        zeilen, fragen, fehler, hinweise = register.baue(ga)
+        ids = {z["id"]: z for z in zeilen}
+        check(set(ids) == {"D05-26311", "D05-25211", "D05-27111"}, f"Punkte {sorted(ids)}")
+        check(ids["D05-26311"]["status"] == "Entwurf" and ids["D05-26311"]["stufe"] == "voll", "Planspalten + Kopf")
+        check(ids["D05-26311"]["zuschussbedarf_2027_mio"] == "1.25", "Zahl aus Kopf")
+        check(ids["D05-26311"]["massstab"] == "GG3; GG6", "Liste massstab")
+        check(ids["D05-25211"]["status"] == "offen" and ids["D05-25211"]["datei"] == "", "geplanter Punkt offen")
+        check(len([f for f in fragen if f["id"] == "D05-26311"]) == 2, f"Fragen {fragen}")
+        text = "\n".join(fehler)
+        check("gehört nach `D_einzelanalysen/TH05/`" in text, "Ablage TH falsch erkannt")
+        check("Dateiname soll `27111_" in text, "Dateiname erkannt")
+        check("ampel = „orange“" in text, "Ampelwert erkannt")
+        check("grafiken/D05-27111_1.svg` fehlt" in text, "fehlende Grafik erkannt")
+        check("Verweis `fehlt.md` ins Leere" in text, "toter Verweis erkannt")
+        check(not any("26311_musikschule" in f for f in fehler), f"korrekter Steckbrief ohne Fehler: {fehler}")
+        md = register.stand_md(zeilen, fragen, fehler, hinweise)
+        check("3 Punkte im Register" in md, "STAND.md Zählung")
+    print("register.py Selbsttest:", "ok" if ok else "FEHLGESCHLAGEN")
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

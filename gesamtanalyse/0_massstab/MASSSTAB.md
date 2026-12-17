@@ -11,9 +11,10 @@ pruefstand: ""
 
 ## Kernaussage
 
-Erfolgreiche Konsolidierung war fast immer von außen getragen: ein Landesprogramm mit festem Abbaupfad oder gute Konjunktur. Der Saalekreis hat beides nicht sicher in der Hand. Er muss deshalb früh, beziffert, gemessen und öffentlich selbst steuern, vor allem bei Sozial- und Jugendhilfe, die fast alle früheren Erfolgsfälle seit 2023/24 wieder ins Defizit gebracht haben.
+Erfolgreiche Konsolidierung war fast immer von außen getragen: ein Landesprogramm mit festem Abbaupfad oder gute Konjunktur. Der Saalekreis hat beides nicht sicher in der Hand. Er muss deshalb früh, beziffert, gemessen und öffentlich selbst steuern, mit einem vom Kreistag beschlossenen Konzept mit festem Ausgleichsjahr und einem Controlling vom Amt bis zum Kreistag, vor allem bei Sozial- und Jugendhilfe, die fast alle früheren Erfolgsfälle seit 2023/24 wieder ins Defizit gebracht hat.
 
 ![Was sicher wirkte, lag selten in der Hand des Kreises](grafiken/0-01_1.svg)
+Quelle: Einstufung [E] T20.0 aus T16 (Abschnitt 3), T17, T18
 
 ## Was erfolgreiche Konsolidierung ausmacht
 
@@ -21,39 +22,51 @@ Erfolgreiche Konsolidierung war fast immer von außen getragen: ein Landesprogra
 - **Ehrliche Zahlen.** Erfolg zählt erst bei ausgeglichenen Jahresabschlüssen, nicht bei ausgeglichenen Plänen (T16).
 - **Die Ausgabenseite zuerst.** Rechnungshöfe sehen die Ursache dort und prüfen Personal und Standards vor höheren Einnahmen (T16, T18).
 - **Sozial- und Jugendhilfe steuern.** An ihr scheiterten seit 2023/24 fast alle früheren Erfolgsfälle (T16, T17).
-- **Politischer Rückhalt.** Kürzen ist vor allem eine politische Aufgabe; der Kreistag beschließt Pfad und Maßnahmen (T16).
+- **Politischer Rückhalt.** Kürzen ist vor allem eine politische Aufgabe; der Kreistag beschließt Pfad und Maßnahmen selbst und kann das nicht delegieren (T16; MI-Hinweise HKK Nr. 1.3).
+- **Steuerung über alle Stufen.** Ein Zahlenwerk vom Amt bis zum Kreistag, mit Prognose und frühem Gegensteuern (Gruppe S).
 
 ## Prüfmaßstäbe
 
-Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, und bewertet sie in Schritt 7. Alle Maßstäbe sind Einstufung [E] von T20.0. ◇ = Grundlage bisher nur als Suchauszug gelesen; ohne Zeichen = am Original geprüft (Gesetze über R, `docs/06_RECHTSGRUNDLAGEN.md`).
+Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, und bewertet sie in Schritt 7. Alle Maßstäbe sind Einstufung [E] von T20.0. ◇ = Grundlage bisher nur als Suchauszug gelesen; ohne Zeichen = am Original geprüft (17.12.2026, Fundstellen in `VERTIEFUNG.md`; Gesetze über R, `docs/06_RECHTSGRUNDLAGEN.md`).
 
 **GG – Gute Haushaltsführung** (aus T18, Abschnitt 3)
-- **GG1 Ehrlich planen.** Fortschreibung nach Trend und bisherigem Prognosefehler, nicht nach Wunsch. ◇ LRH LSA
+- **GG1 Ehrlich planen.** Fortschreibung nach Trend und bisherigem Prognosefehler, nicht nach Wunsch; nicht auf steigende Einzahlungen hoffen. LRH LSA JB 2024 Teil 3
 - **GG2 Früh handeln.** Die Rücklage puffert Schwankungen und ersetzt keine Konsolidierung. § 23 Abs. 2 KomHVO
-- **GG3 Beziffern statt ankündigen.** Jede Maßnahme mit Betrag, Jahr und Verantwortlichem, dazu ein Gesamtpfad bis zum Ausgleich. § 100 KVG LSA; ◇ MI-Hinweise
-- **GG4 Berichten.** Halbjährlich Ist gegen Pfad an den Kreistag. ◇ Hessen-Schutzschirm, LK Stendal
-- **GG5 Bedarf bemessen.** Stellen nach Bedarfswerten und optimierten Abläufen, nicht nach Fortschreibung. ◇ RH RLP, HRH
-- **GG6 Preis und Menge trennen.** Tarif gegen Stellenzahl, Entgelt je Fall gegen Fallzahl. ◇ SRH 2024
-- **GG7 Verträge mit Prüfrechten.** Entgelte prüfen und mit Nachbarkreisen gemeinsam verhandeln. ◇ SRH 2024, LRH MV
-- **GG8 Wirkung messen.** Ziele, Laufzeiten und Abbrüche je Maßnahme und Träger auswerten. ◇ gpaNRW, HRH
-- **GG9 Offenlegen.** Jahresabschlüsse zeitnah; Stellenauslastung, Befristungen und Ausgliederungen sichtbar. ◇ LRH LSA, SRH
-- **GG10 Rechtsansprüche wahren.** Bei Pflichtleistungen über Steuerung und Verträge sparen, nicht über Sperren. ◇ LRH LSA 2006, LK Leipzig
+- **GG3 Beziffern statt ankündigen.** Jede Maßnahme produktbezogen mit Betrag und Jahr, dazu ein Gesamtpfad bis zu einem fest genannten Ausgleichsjahr, spätestens im fünften Jahr nach der Finanzplanung. Ein Prüfauftrag ist keine Maßnahme. § 100 KVG LSA; MI-Hinweise HKK Nr. 1.2, 2
+- **GG4 Berichten.** Mehrmals im Jahr Ist gegen Plan an den Kreistag, sofort bei wesentlicher Verschlechterung; jährlich ein prüffähiger Umsetzungsbericht zum Konzept. § 26 KomHVO; MI-Hinweise HKK Nr. 2 (Anlage 3)
+- **GG5 Bedarf bemessen.** Stellen nach Bedarfswerten und optimierten Abläufen, nicht nach Fortschreibung; Organisationsuntersuchung empfohlen. MI-Hinweise HKK Nr. 2.2.1.1; ◇ RH RLP, HRH
+- **GG6 Preis und Menge trennen.** Tarif gegen Stellenzahl, Entgelt je Fall gegen Fallzahl. SRH JB 2024 (Sachsen)
+- **GG7 Verträge mit Prüfrechten.** Entgelte prüfen und mit Nachbarkreisen gemeinsam verhandeln. SRH JB 2024 (Sachsen); ◇ LRH MV
+- **GG8 Wirkung messen.** Kosten- und Leistungsrechnung und Vergleich mit anderen Kreisen; Ziele, Laufzeiten und Abbrüche je Maßnahme und Träger auswerten. LRH LSA JB 2024 Teil 3, Sonderbericht 2020; ◇ gpaNRW, HRH
+- **GG9 Offenlegen.** Jahresabschlüsse zeitnah; Stellenauslastung, Befristungen und Ausgliederungen sichtbar. LRH LSA JB 2024 Teil 3; ◇ SRH
+- **GG10 Rechtsansprüche wahren.** Bei Pflichtleistungen über Steuerung und Verträge sparen, nicht über Sperren; auch dort liegt nach dem Land „regelmäßig erhebliches“ Potenzial. MI-Hinweise HKK Nr. 2.2; ◇ LRH LSA 2006, LK Leipzig
 
 **K – Lehren aus Konsolidierungen anderer Kreise** (aus T16)
 - **K1 Abschluss zählt.** Erfolg erst nach drei ausgeglichenen Jahresabschlüssen in Folge. ◇ Hessen-Schutzschirm
 - **K2 Eigenleistung trennen.** Kreisumlage und Steuerzuwachs getrennt von eigenen Maßnahmen ausweisen; die Umlage verschiebt Last auf die Gemeinden. ◇ HRH Kreisfinanzbericht 2022
 - **K3 Gute Jahre sichern.** Überschüsse in Rücklage und Tilgung, nicht in neue Daueraufgaben. ◇ Wetteraukreis, Rostock
-- **K4 Aufwand vor Ertrag.** Erst die Aufwandsseite ausschöpfen, dann Hebesätze und Gebühren. ◇ HRH 2015
-- **K5 Maßnahmen über den ganzen Zeitraum.** Eine Liste aller Maßnahmen bis zum Ausgleich, vom Kreistag beschlossen. ◇ Bayern 10-Punkte-Katalog
+- **K4 Aufwand vor Ertrag.** Erst die Aufwandsseite ausschöpfen; bei Erträgen Entgelte vor Steuern und Umlage. MI-Hinweise HKK Nr. 2.2, 2.2.2; ◇ HRH 2015
+- **K5 Maßnahmen über den ganzen Zeitraum.** Eine Liste aller Maßnahmen bis zum Ausgleich, vom Kreistag beschlossen. MI-Hinweise HKK Nr. 1.3 (Anlage 2); Bayern BZ 2026
 - **K6 Landesrahmen einfordern.** Ohne Landesprogramm fehlt der stärkste Hebel; eine Forderung an das Land ist ein eigener Strang. [KI] (T16, Abschnitt 4)
 
 **J – Jugendhilfe** (aus T17; ergänzt GG6, GG7, GG10)
-- **J1 Fach- und Finanzcontrolling.** Kostenplanung je Hilfeplan und Bericht an den Kreistag; Voraussetzung für J2–J4. ◇ LK Stendal, SRH 2017
-- **J2 Pflegefamilie vor Heim.** Pflegekinderdienst stärken und um Pflegeeltern werben. ◇ LRH NI, Bielefeld
-- **J3 Entgelte und Auslastung verhandeln.** Am besten gemeinsam über den Landkreistag und den Rahmenvertrag nach § 78f SGB VIII. ◇ SRH 2017/2024
+- **J1 Fach- und Finanzcontrolling.** Kostenplanung je Hilfeplan und Bericht an den Kreistag; Voraussetzung für J2–J4. Wirkung anderswo noch nicht belegt. LK Stendal 767/2023; LVwA (Auflage Halle 2026); ◇ SRH 2017
+- **J2 Pflegefamilie vor Heim.** Pflegekinderdienst stärken und um Pflegeeltern werben; ein Heimplatz kostet ein Mehrfaches. LK Stendal 767/2023; ◇ LRH NI, Bielefeld
+- **J3 Entgelte und Auslastung verhandeln.** Am besten gemeinsam über den Landkreistag und den Rahmenvertrag nach § 78f SGB VIII. SRH JB 2024 (Sachsen); ◇ SRH 2017
 - **J4 Ambulant vor stationär.** Heim durch ambulante Hilfen ersetzen, wo der Bedarf es erlaubt. ◇ LRH LSA 2006
-- **J5 ASD-Personal bemessen.** Genug Zeit für Hilfeplanung, damit teure Hilfen nicht aus Zeitmangel gewählt werden. § 79 Abs. 3 SGB VIII; ◇ gpaNRW
+- **J5 ASD-Personal bemessen.** Genug Zeit für Hilfeplanung, damit teure Hilfen nicht aus Zeitmangel gewählt werden. § 79 Abs. 3 SGB VIII; LK Stendal 767/2023; ◇ gpaNRW
 - **J6 Vorbeugung ist kein Sparbeitrag für 2028.** Frühe Hilfen und Sozialraum wirken, wenn überhaupt, erst nach Jahren. [KI] (T17)
+
+**S – Steuerung und Controlling in vier Stufen** (neu, Auftrag 17.12.; Rahmen: § 20, § 26 KomHVO)
+
+![Ein Zahlenwerk, vier Stufen: Vorgaben nach unten, Prognosen nach oben](grafiken/0-01_2.svg)
+Quelle: § 20, § 26 KomHVO; MI-Hinweise HKK Nr. 1.3, 2; Stufen 2–4 Einstufung [E] T20.0
+
+- **S1 Kreistag: beschließt und kontrolliert.** Er beschließt Ausgleichsjahr und Maßnahmenliste selbst, erhält mehrmals im Jahr Ist und Prognose des Jahresergebnisses und jährlich den Umsetzungsbericht. Wenige Ziele und Kennzahlen je Teilhaushalt statt Zahlenfriedhof. § 26 KomHVO; MI-Hinweise HKK Nr. 1.3, 2; ◇ LK Limburg-Weilburg (Bericht alle vier Monate mit Prognose), LK Lüneburg (Quartalsbericht an den Finanzausschuss)
+- **S2 Landrat: steuert das Ganze.** Er setzt Budgets und Ziele je Dezernat, verhängt Sperren mit messbarem Ziel und Bericht über ihre Wirkung, sichert die Liquidität und unterrichtet den Kreistag sofort, wenn das Ergebnis kippt. § 21, § 26 Abs. 2 KomHVO; LVwA (Auflage Halle 2026); ◇ LK Osterholz (Kontrakt Kreistag–Landrat)
+- **S3 Dezernenten: bündeln und gegensteuern.** Regelmäßiges Controllinggespräch mit jedem Amt, eine Seite je Dezernat mit Prognose und Gegenmaßnahmen, Beteiligungen eingeschlossen. ◇ LK Limburg-Weilburg (Beteiligungsbericht), KGSt; Takt [E]
+- **S4 Amtsleiter: verantworten ihr Budget.** Monatlich Ist und Jahresprognose je Produkt, Abweichungen früh melden mit eigenem Vorschlag; in großen Ämtern (Jugend, Soziales) ein Fach- und Finanzcontrolling. LK Stendal 767/2023; ◇ Kreis Warendorf (Budgetregeln), LK Peine (Prognose je Produktbudget)
+- **S5 Ein Zahlenwerk.** Alle Stufen arbeiten mit denselben Zahlen aus der Kosten- und Leistungsrechnung, nach oben verdichtet; produktbezogene Ziele und Kennzahlen sind Grundlage von Planung und Kontrolle. § 20 KomHVO; LRH LSA JB 2024 Teil 3, Sonderbericht 2020
 
 Wie die drei Rechtsbindungsstufen gemeint sind: `RECHTSBINDUNG.md`. Was am Original nachzulesen ist: `VERTIEFUNG.md`.
 
@@ -61,7 +74,9 @@ Wie die drei Rechtsbindungsstufen gemeint sind: `RECHTSBINDUNG.md`. Was am Origi
 
 **Herkunft.** Verdichtet aus `analysen/konsolidierung_vergleich/BERICHT.md` (T16), `analysen/jugendhilfe_konzepte/BERICHT.md` (T17) und `analysen/good_governance/BERICHT.md` (T18, PR #257). Fälle, Zahlen und Quellenlinks stehen dort und werden hier nicht wiederholt.
 
-**Grenze.** T16–T18 konnten aus der Cloud keinen Volltext öffnen (Rechnungshof-, Landes- und Kommunalseiten gesperrt). Alle ◇-Maßstäbe beruhen auf Suchauszügen. Sie sind als Prüfrichtung belastbar, weil mehrere Rechnungshöfe unabhängig dasselbe sagen; einzelne Zahlen und Zitate daraus sind es noch nicht. Nach der Vertiefung wird `quellenstand` je Maßstab umgestellt.
+**Grenze.** T16–T18 konnten aus der Cloud keinen Volltext öffnen. Am 17.12.2026 wurden sieben der zehn Volltexte und die KomHVO am Original gelesen (`VERTIEFUNG.md`); wo ein Maßstab nur noch ◇-Quellen hat, gilt er als Prüfrichtung, nicht als Zitat. Korrekturen dabei: Der LK Stendal hat sein Jugendhilfe-Konzept 2023 beschlossen, eine Wirkung ist noch nicht belegt (die „stabilen Kosten“ betreffen die Zeit vor 2017). Die Bayern-Anforderungen sind Bedingung für Landeshilfen, kein allgemeiner Standard. Die Zahlen des Sächsischen Rechnungshofs betreffen Sachsen.
+
+**Gruppe S.** Rechtspflicht sind nur § 20, § 21, § 26 KomHVO und die MI-Hinweise. Takte und Rollen der Stufen 2–4 sind Praxis anderer Kreise (nur Suchauszüge) und Einstufung [E] von T20.0. Grafik 0-01_2 erzeugt mit `werkzeuge/erzeuge_0-01_2.py`.
 
 **Grafik.** Lage der Punkte ist eine Einstufung [E] nach T16 Abschnitt 3 („belegt wirksam“, „belegt, aber nicht steuerbar“, „empfohlen, Wirkung nicht beziffert“, „klein“, „Lücke“), nicht gemessen. Erzeugt mit `werkzeuge/erzeuge_0-01_1.py`.
 

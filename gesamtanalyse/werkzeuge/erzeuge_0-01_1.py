@@ -14,16 +14,15 @@ P=[ # x Wirkung belegt, y in der Hand des Kreises, farbe, label, anker, dx, dy
  (0.28,0.96,'p','Freiwillige Leistungen kürzen','start',12,5),
  (0.15,0.66,'p','Vorbeugung, Sozialraum','start',12,5),
 ]
-C={'p':'#17211f','g':'#8d9b97','o':'#c84f00'}
+C={'p':'#17211f','g':'#6e7b77','o':'#c84f00'}
 s=[]
 a=s.append
-a('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-labelledby="t d">')
+a('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 760 430" width="760" height="430" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-labelledby="t d">')
 a('<title id="t">Was sicher wirkte, lag selten in der Hand des Kreises</title>')
 a('<desc id="d">Einstufung von Konsolidierungshebeln nach Belegstärke (waagerecht) und Steuerbarkeit durch den Kreis (senkrecht), abgeleitet aus T16, T17 und T18.</desc>')
-a('<rect width="760" height="470" fill="#ffffff"/>')
-a('<text x="20" y="28" font-size="17" font-weight="600" fill="#17211f">Was sicher wirkte, lag selten in der Hand des Kreises</text>')
+a('<rect y="40" width="760" height="430" fill="#ffffff"/>')
 xm,ym=px(0.5),py(0.5)
-a(f'<rect x="{xm}" y="{Y0}" width="{X1-xm}" height="{ym-Y0}" fill="#eaefed"/>')
+a(f'<rect x="{xm}" y="{Y0}" width="{X1-xm}" height="{ym-Y0}" fill="#e7ecea"/>')
 a(f'<line x1="{xm}" y1="{Y0}" x2="{xm}" y2="{Y1}" stroke="#d5dedb" stroke-width="1" stroke-dasharray="4 4"/>')
 a(f'<line x1="{X0}" y1="{ym}" x2="{X1}" y2="{ym}" stroke="#d5dedb" stroke-width="1" stroke-dasharray="4 4"/>')
 a(f'<line x1="{X0}" y1="{Y1}" x2="{X1}" y2="{Y1}" stroke="#5b6b67" stroke-width="1"/>')
@@ -42,7 +41,7 @@ a(f'<text x="{(X0+X1)/2}" y="{Y1+20}" text-anchor="middle" font-size="12.5" font
 a(f'<text transform="translate({X0-38},{(Y0+Y1)/2}) rotate(-90)" text-anchor="middle" font-size="12.5" font-weight="600" fill="#17211f">In der Hand des Kreises</text>')
 a(f'<text transform="translate({X0-16},{Y1}) rotate(-90)" font-size="12" fill="#5b6b67">Land, Markt</text>')
 a(f'<text transform="translate({X0-16},{Y0}) rotate(-90)" text-anchor="end" font-size="12" fill="#5b6b67">Kreis</text>')
-a(f'<text x="20" y="{Y1+52}" font-size="11" fill="#5b6b67">Einstufung [E] T20.0 aus T16 (Abschnitt 3), T17 und T18; Lage der Punkte qualitativ, nicht gemessen. Quellen bisher nur als Suchauszug gelesen.</text>')
+a(f'<text x="20" y="{Y1+52}" font-size="11" fill="#5b6b67">Einstufung [E] T20.0 aus T16 (Abschnitt 3), T17 und T18; Lage der Punkte qualitativ, nicht gemessen. Quellen teils am Original geprüft (17.12.2026).</text>')
 a(f'<text x="20" y="{Y1+68}" font-size="11" fill="#5b6b67">Dunkel = vom Kreis steuerbar · hellgrau = von außen · orange = wirkt für den Kreis, belastet die Gemeinden.</text>')
 a('</svg>')
 import sys

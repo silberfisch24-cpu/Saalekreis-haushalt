@@ -433,7 +433,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
     if kern is None:
         (b.F if art != "Anhang" else b.P)(2, "Abschnitt „## Kernaussage“ fehlt")
     else:
-        kern_text = "\n".join(z for z in kern.splitlines() if not z.lstrip().startswith(("![", "Quelle", "|")))
+        kern_text = "\n".join(z for z in kern.splitlines() if not z.lstrip().startswith(("![", "Quelle", "|", "[^")))
         n, grenze = saetze(kern_text), (2 if art == "Kurzsteckbrief" else 3)
         b.info["kernsaetze"] = n
         if n == 0:
@@ -471,9 +471,16 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
             pruefe_svg(b, ziel, alt, wurzel)
             if kopf and not re.fullmatch(rf"grafiken/{re.escape(str(kopf['id']))}_\d+\.svg", src):
                 b.P(4, f"Grafikname {src} – Regel: grafiken/{kopf['id']}_<n>.svg")
-        danach = sichtbar[ende:].lstrip().splitlines()[:1]
-        if not danach or "Quelle" not in danach[0]:
-            b.P(4, f"Grafik {src}: keine Zeile „Quelle: …“ direkt darunter")
+        # DOKUPRAXIS §7 (#303): Quelle zur Abbildung nur als Fußnote, Marke [^n] direkt hinter dem Bild in derselben Zeile
+        rest_zeile = sichtbar[ende:].split("\n", 1)[0]
+        naechste = sichtbar[ende:].split("\n", 1)[1].lstrip().splitlines()[:1] if "\n" in sichtbar[ende:] else []
+        marke = re.match(r"\s*\[\^([^\]]+)\]", rest_zeile)
+        if naechste and re.match(r"Quelle\b", naechste[0]):
+            b.P(4, f"Grafik {src}: Zeile „Quelle: …“ unter der Grafik – Quelle als Fußnote [^n] direkt hinter dem Bild (§7)")
+        if not marke:
+            b.P(4, f"Grafik {src}: keine Fußnotenmarke [^n] direkt hinter dem Bildverweis (§7)")
+        elif not re.search(rf"^\[\^{re.escape(marke.group(1))}\]:", rumpf, re.M):
+            b.P(4, f"Grafik {src}: Fußnote [^{marke.group(1)}] ohne Definition (§7)")
     tab = offene_tabellen(sichtbar)
     # DOKUPRAXIS §5: eine Definitionstabelle offen zulässig in Teil 0 und an Kapitelanfängen
     definition = art == "Dokument" and (wurzel / "0_massstab" in pfad.parents

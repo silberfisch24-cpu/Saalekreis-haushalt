@@ -13,8 +13,7 @@ pruefstand: ""
 
 Erfolgreiche Konsolidierung war fast immer von außen getragen: ein Landesprogramm mit festem Abbaupfad oder gute Konjunktur. Der Saalekreis hat beides nicht sicher in der Hand. Er muss deshalb früh, beziffert, gemessen und öffentlich selbst steuern, mit einem vom Kreistag beschlossenen Konzept mit festem Ausgleichsjahr und einem Controlling vom Amt bis zum Kreistag, vor allem bei Sozial- und Jugendhilfe, die fast alle früheren Erfolgsfälle seit 2023/24 wieder ins Defizit gebracht hat.
 
-![Was sicher wirkte, lag selten in der Hand des Kreises](grafiken/0-01_1.svg)
-Quelle: Einstufung [E] T20.0 aus T16 (Abschnitt 3), T17, T18
+![Was sicher wirkte, lag selten in der Hand des Kreises](grafiken/0-01_1.svg)[^1]
 
 ## Was erfolgreiche Konsolidierung ausmacht
 
@@ -27,7 +26,7 @@ Quelle: Einstufung [E] T20.0 aus T16 (Abschnitt 3), T17, T18
 
 ## Prüfmaßstäbe
 
-Drei Ebenen: GG und K gelten für jeden Bereich, S regelt, wer steuert und berichtet, L schreibt beides für die Leistungen mit Rechtsanspruch aus. Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, und bewertet sie in Schritt 7. Alle Maßstäbe sind Einstufung [E] von T20.0. ◇ = Grundlage bisher nur als Suchauszug gelesen; ohne Zeichen = am Original geprüft (17.12.2026, Fundstellen in `VERTIEFUNG.md`; Gesetze über R, `docs/06_RECHTSGRUNDLAGEN.md`).
+Drei Ebenen: GG und K gelten für jeden Bereich, S regelt, wer steuert und berichtet, L schreibt beides für die Leistungen mit Rechtsanspruch aus. Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, und bewertet sie in Schritt 7. Alle Maßstäbe sind Einstufung [E] von T20.0. ◇ = Grundlage bisher nur als Suchauszug gelesen; ohne Zeichen = am Original geprüft (17.12.2026, Fundstellen in der Vertiefung 0-03; Gesetze über die Rechtsgrundlagen des Projekts).
 
 **GG – Gute Haushaltsführung** (aus T18, Abschnitt 3)
 - **GG1 Ehrlich planen.** Fortschreibung nach Trend und bisherigem Prognosefehler, nicht nach Wunsch; nicht auf steigende Einzahlungen hoffen. LRH LSA JB 2024 Teil 3
@@ -51,8 +50,7 @@ Drei Ebenen: GG und K gelten für jeden Bereich, S regelt, wer steuert und beric
 
 **S – Steuerung und Controlling in vier Stufen** (neu, Auftrag 17.12.; Rahmen: § 20, § 26 KomHVO)
 
-![Ein Zahlenwerk, vier Stufen: Vorgaben nach unten, Prognosen nach oben](grafiken/0-01_2.svg)
-Quelle: § 20, § 26 KomHVO; MI-Hinweise HKK Nr. 1.3, 2; Stufen 2–4 Einstufung [E] T20.0
+![Ein Zahlenwerk, vier Stufen: Vorgaben nach unten, Prognosen nach oben](grafiken/0-01_2.svg)[^2]
 
 - **S1 Kreistag: beschließt und kontrolliert.** Er beschließt Ausgleichsjahr und Maßnahmenliste selbst, erhält mehrmals im Jahr Ist und Prognose des Jahresergebnisses und jährlich den Umsetzungsbericht. Wenige Ziele und Kennzahlen je Teilhaushalt statt Zahlenfriedhof. Der Bericht ist Pflicht, die Prognose gute Praxis. Jede Maßnahme mit Verantwortlichem und Prüftermin. § 26 KomHVO; MI-Hinweise HKK Nr. 1.3, 2; LK Limburg-Weilburg (Bericht alle vier Monate mit Prognose, seit 2022); HRH Kommunalbericht 2024; ◇ LK Lüneburg (Quartalsbericht an den Finanzausschuss)
 - **S2 Landrat: steuert das Ganze.** Er setzt Budgets und Ziele je Dezernat, verhängt Sperren mit messbarem Ziel (nicht für Rechtsansprüche, L6), verlangt zu jeder Abweichung eine Gegenmaßnahme, sichert die Liquidität und unterrichtet den Kreistag sofort, wenn das Ergebnis kippt. Eine Vereinbarung Kreistag–Landrat mit jährlichem Erfüllungsbericht bindet beide. Eckwerte je Dezernat vor dem Haushaltsentwurf. § 21, § 26 Abs. 2 KomHVO; LVwA (Auflage Halle 2026); LK Osterholz (Kontrakt 2006/2011); Leitfaden Steuerung BW 2016
@@ -71,7 +69,10 @@ Hier gelten alle GG- und S-Punkte; jeder L-Punkt schreibt aus, was sie in diesen
 - **L5 Fallpersonal bemessen, nicht pauschal kürzen** (= GG5, Ausnahme zu S2). Genug Zeit für Hilfeplanung, damit teure Leistungen nicht aus Zeitmangel gewählt werden; Wiederbesetzungssperren und Stellenabbau über Abgänge nehmen diese Stellen aus. § 79 Abs. 3 SGB VIII; LK Stendal 767/2023; con_sens Benchmarking SH 2024; ◇ gpaNRW
 - **L6 Keine Sperren, keine Wunschzahlen** (= GG10, GG1, Ausnahme zu S2). Haushaltssperren greifen bei Rechtsansprüchen nicht; Einsparungen kommen aus L1–L5. Vorbeugung und Sozialraum wirken, wenn überhaupt, erst nach Jahren und gehören nicht als Sparbeitrag in die Planung 2028. MI-Hinweise HKK Nr. 2.2; [KI] (T17); LVwA (Sperren nur für nicht rechtlich verpflichtete Auszahlungen)
 
-Wie die drei Rechtsbindungsstufen gemeint sind: `RECHTSBINDUNG.md`. Was am Original nachzulesen ist: `VERTIEFUNG.md`.
+Wie die drei Rechtsbindungsstufen gemeint sind: Rechtsbindung (0-02). Was am Original nachzulesen ist: Vertiefung (0-03).
+
+[^1]: Einstufung [E] T20.0 aus T16 (Abschnitt 3), T17, T18
+[^2]: § 20, § 26 KomHVO; MI-Hinweise HKK Nr. 1.3, 2; Stufen 2–4 Einstufung [E] T20.0
 
 <details><summary>Weitere Details</summary>
 

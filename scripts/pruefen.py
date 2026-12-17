@@ -1,0 +1,239 @@
+"""Ein Prüfbefehl für alles (QA M1). Ergebnis: grün (Exit 0) oder rot (Exit 1). Läuft lokal und als GitHub-Action.
+
+Aufruf (Repo-Root):
+  python3 -I scripts/pruefen.py                 Umfang nach geänderten Dateien gegenüber origin/main (Prüfklasse)
+  python3 -I scripts/pruefen.py --alles         alle Stufen
+  python3 -I scripts/pruefen.py --basis <ref>   anderer Vergleichsstand
+  python3 -I scripts/pruefen.py --stichprobe    zusätzlich PDF-Stichprobe (tests/stichprobe.py, Seed = Datum); nur Nachtlauf
+
+Stufen (immer): Plausibilität HH 2027 · Plausibilität Vorjahre gegen tests/bekannte_befunde.csv · Kernzahlen
+Stufen (nach Änderung): Drift (alle Generatoren unter scripts/sperre.py neu, Ausgabe muss gleich bleiben) · Atlas-Konsistenz
+Bekannte Befunde stehen in tests/bekannte_befunde.csv. Neue Befunde → rot. Abgelaufene Einträge (Spalte bis) → rot.
+"""
+import argparse, csv, datetime, hashlib, http.server, os, pathlib, re, shutil, socketserver, subprocess, sys, tempfile, threading
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tests"))
+PY = [sys.executable, "-I"]
+BEKANNT = ROOT / "tests" / "bekannte_befunde.csv"
+VORJAHRE = [2020, 2021, 2022, 2023, 2024, 2025, 2026]
+# Reihenfolge: Grundlagen vor Auswertungen, die deren Ausgaben lesen
+GENERATOREN = """
+analysen/aufgabenart/erzeuge_liste.py
+analysen/aufgabenart/verteilung/erzeuge_grunddaten.py
+analysen/aufgabenart/verteilung/erzeuge_verteilung.py
+analysen/aufgabenart/verteilung/erzeuge_transfers.py
+analysen/aufgabenart/freiwillig/erzeuge_steckbriefe.py
+analysen/aufgabenart/freiwillig/erzeuge_normierung.py
+analysen/aufgabenart/freiwillig/erzeuge_je_nutzer.py
+analysen/aufgabenart/freiwillig/erzeuge_kultur_detail.py
+analysen/aufgabenart/freiwillig/erzeuge_burg_befund.py
+analysen/aufgabenart/freiwillig/erzeuge_gegencheck.py
+analysen/aufgabenart/freiwillig/erzeuge_musikschulen.py
+analysen/aufgabenart/freiwillig/erzeuge_gesamtuebersicht.py
+analysen/abgleich_standorte/standorte.py
+analysen/abgleich_transfers/abgleich.py
+analysen/personal/auswertung_2027.py
+analysen/personal/zeitreihe/quellen.py
+analysen/personal/zeitreihe/teilstellenplaene.py
+analysen/personal/zeitreihe/personalaufwand_2025.py
+analysen/personal/zeitreihe/langfrist.py
+analysen/personal/zeitreihe/befristete.py
+analysen/personal/zeitreihe/ku_vermerke.py
+analysen/personal/zeitreihe/auswertung_zeitreihe.py
+analysen/personal/zeitreihe/grafiken.py
+analysen/jugendhilfe/zeitreihen.py
+analysen/jugendhilfe/vorjahre.py
+analysen/jugendhilfe/normierung.py
+analysen/jugendhilfe/nachbarkreise.py
+analysen/jugendhilfe/auswertung.py
+analysen/leuna_kreisumlage/wirkungsmodell.py
+analysen/leuna_kreisumlage/zeitreihe_kreisumlage.py
+analysen/leuna_kreisumlage/kreisumlage_je_einwohner.py
+analysen/konnexitaet/konnexitaet.py
+analysen/verbindlichkeiten_ruecklagen/erzeuge_t10.py
+analysen/hauptbefunde/erzeuge_hauptbefunde.py
+analysen/hauptbefunde/erzeuge_a4_mittelabfluss.py
+analysen/hauptbefunde/erzeuge_a5_treffsicherheit.py
+analysen/gesamtbericht/erzeuge_bericht.py
+""".split()
+# Welche Änderungen welche Stufe auslösen (Prüfklassen A/B: Daten, Parser, Auswertungen → Drift; C: Atlas)
+DRIFT_PFADE = ("db/", "data/", "scripts/", "analysen/", "raw/", "tests/")
+ATLAS_PFADE = ("dashboard/", "db/", "data/", "scripts/export_suche.py", "analysen/", "tests/atlas_konsistenz.js")
+
+ergebnis = []  # (stufe, ok, text)
+
+
+def melde(stufe, ok, text):
+    ergebnis.append((stufe, ok, text))
+    print(f"{'OK ' if ok else '!! '}[{stufe}] {text}", flush=True)
+
+
+def bekannte():
+    if not BEKANNT.exists():
+        return {}
+    with open(BEKANNT, encoding="utf-8") as f:
+        return {(r["bereich"], r["schluessel"]): r for r in csv.DictReader((z for z in f if not z.startswith("#")), delimiter=";")}
+
+
+def abgleich_bekannt(bereich, gefunden):
+    """gefunden: {schluessel: text}. Neue Befunde und abgelaufene Ausnahmen → rot; erledigte → Hinweis."""
+    bk = {k[1]: r for k, r in bekannte().items() if k[0] == bereich}
+    heute = datetime.date.today().isoformat()
+    neu = [f"{k}: {t}" for k, t in gefunden.items() if k not in bk]
+    abgelaufen = [k for k in gefunden if k in bk and bk[k].get("bis") and bk[k]["bis"] < heute]
+    erledigt = [k for k in bk if k not in gefunden]
+    for t in neu:
+        melde(bereich, False, f"NEUER Befund: {t[:300]}")
+    for k in abgelaufen:
+        melde(bereich, False, f"bekannter Befund über Frist {bk[k]['bis']}: {k}")
+    if erledigt:
+        print(f"   Hinweis {bereich}: {len(erledigt)} bekannte Befunde treten nicht mehr auf – aus {BEKANNT.name} streichen: "
+              + "; ".join(erledigt[:5]))
+    melde(bereich, not neu and not abgelaufen,
+          f"{len(gefunden)} Befunde, davon {len(gefunden) - len(neu)} bekannt und dokumentiert, {len(neu)} neu")
+
+
+def plausi_2027():
+    r = subprocess.run(PY + ["tests/test_plausibilitaet.py"], cwd=ROOT, capture_output=True, text=True)
+    zeile = (r.stdout.strip().splitlines() or ["(keine Ausgabe)"])[-1]
+    for z in r.stdout.splitlines():
+        if z.startswith("!!"):
+            print("   " + z[:300])
+    melde("Plausibilität 2027", r.returncode == 0, zeile)
+
+
+def plausi_vorjahre():
+    import plausi_vorjahre as V
+    gefunden = {}
+    for j in VORJAHRE:
+        if not (ROOT / "db" / f"haushalt_{j}.sqlite").exists():
+            continue
+        V.ergebnisse.clear()
+        with open(os.devnull, "w") as nul:
+            alt, sys.stdout = sys.stdout, nul
+            try:
+                V.main(j, str(ROOT / "data" / "ja" / "ja_eckwerte.csv"))
+            finally:
+                sys.stdout = alt
+        for nr, mark, bezug, befund in V.ergebnisse:
+            if mark.startswith("!!"):
+                gefunden[f"{j} [{nr}] {bezug}"] = befund
+    abgleich_bekannt("Plausibilität Vorjahre", gefunden)
+
+
+def kernzahlen():
+    import test_kernzahlen as K
+    ok, fehler = K.pruefen()
+    for f in fehler:
+        print("   " + f[:300])
+    melde("Kernzahlen", not fehler, f"{ok} Kernzahlen stimmen, {len(fehler)} Abweichungen")
+
+
+def fingerabdruck():
+    out = {}
+    for d in ("analysen", "data"):
+        for p in (ROOT / d).rglob("*"):
+            if p.is_file() and "__pycache__" not in p.parts:
+                out[p.relative_to(ROOT).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+    return out
+
+
+def drift():
+    vorher = fingerabdruck()
+    fehler = []
+    fremd = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "analysen").rglob("*.py")
+                   if "__main__" in p.read_text(encoding="utf-8") and p.relative_to(ROOT).as_posix() not in GENERATOREN)
+    if fremd:
+        melde("Generatoren", False, "nicht in scripts/pruefen.py (GENERATOREN) eingetragen: " + ", ".join(fremd))
+    for g in GENERATOREN:
+        t = datetime.datetime.now()
+        r = subprocess.run(PY + ["scripts/sperre.py", g], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:
+            fehler.append(g)
+            print(f"   !! {g} bricht ab: " + " | ".join((r.stderr or r.stdout).strip().splitlines()[-3:])[:400])
+        else:
+            print(f"   ok {g} ({(datetime.datetime.now() - t).seconds} s)", flush=True)
+    nachher = fingerabdruck()
+    geaendert = sorted(k for k in set(vorher) | set(nachher) if vorher.get(k) != nachher.get(k))
+    for k in geaendert[:40]:
+        print("   geändert: " + k)
+    melde("Generatoren", not fehler, f"{len(GENERATOREN)} Generatoren, {len(fehler)} mit Abbruch (u. a. Sperre ungeprüfter Tabellen)")
+    melde("Drift", not geaendert, f"{len(geaendert)} Ausgabedateien weichen vom eingecheckten Stand ab"
+          + (" – Generatoren laufen lassen und Ausgaben mitcommitten" if geaendert else ""))
+
+
+def atlas():
+    with tempfile.TemporaryDirectory() as tmp:
+        r = subprocess.run(PY + ["scripts/sperre.py", "scripts/export_suche.py", tmp], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:
+            melde("Atlas", False, "Export bricht ab: " + r.stderr.strip()[-300:])
+            return
+        handler = lambda *a, **kw: http.server.SimpleHTTPRequestHandler(*a, directory=tmp, **kw)
+        http.server.SimpleHTTPRequestHandler.log_message = lambda *a: None
+        with socketserver.TCPServer(("127.0.0.1", 0), handler) as srv:
+            threading.Thread(target=srv.serve_forever, daemon=True).start()
+            env = dict(os.environ, ATLAS_URL=f"http://127.0.0.1:{srv.server_address[1]}/index.html")
+            if not env.get("NODE_PATH"):
+                env["NODE_PATH"] = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
+            r = subprocess.run(["node", str(ROOT / "tests" / "atlas_konsistenz.js")], cwd=tmp, env=env, capture_output=True, text=True)
+            srv.shutdown()
+    if r.returncode or "Befunde:" not in r.stdout:
+        melde("Atlas", False, "Konsistenztest bricht ab: " + (r.stderr or r.stdout).strip()[-400:])
+        return
+    teil = r.stdout.split("Befunde:", 1)[1].splitlines()[1:]
+    gefunden = {re.sub(r"\d+", "#", z.strip()): z.strip() for z in teil if z.strip()}
+    abgleich_bekannt("Atlas", gefunden)
+
+
+def stichprobe():
+    seed = datetime.date.today().strftime("%Y%m%d")
+    r = subprocess.run(PY + ["tests/stichprobe.py", "100", seed], cwd=ROOT, capture_output=True, text=True)
+    zeilen = (r.stdout or r.stderr).strip().splitlines()
+    for z in zeilen[-6:]:
+        print("   " + z)
+    melde("PDF-Stichprobe", r.returncode == 0, f"Seed {seed}: " + (zeilen[-1] if zeilen else "keine Ausgabe"))
+
+
+def geaendert(basis):
+    r = subprocess.run(["git", "diff", "--name-only", basis], cwd=ROOT, capture_output=True, text=True)
+    u = subprocess.run(["git", "ls-files", "--others", "--exclude-standard"], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode:
+        print(f"   Vergleichsstand {basis} nicht gefunden – alle Stufen")
+        return None
+    return [z for z in (r.stdout + u.stdout).splitlines() if z]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--alles", action="store_true")
+    ap.add_argument("--basis", default="origin/main")
+    ap.add_argument("--stichprobe", action="store_true")
+    a = ap.parse_args()
+    dateien = None if a.alles else geaendert(a.basis)
+    trifft = lambda pfade: dateien is None or any(d.startswith(pfade) for d in dateien)
+    if dateien is not None:
+        print(f"{len(dateien)} geänderte Dateien gegenüber {a.basis}")
+    plausi_2027()
+    plausi_vorjahre()
+    kernzahlen()
+    if trifft(DRIFT_PFADE):
+        drift()
+    else:
+        print("-- Drift übersprungen (keine Änderung an Daten, Skripten oder Auswertungen)")
+    if trifft(ATLAS_PFADE):
+        if shutil.which("node"):
+            atlas()
+        else:
+            melde("Atlas", False, "node fehlt – Konsistenztest nicht ausgeführt")
+    else:
+        print("-- Atlas übersprungen (keine Änderung an Atlas oder Daten)")
+    if a.stichprobe:
+        stichprobe()
+    rot = [e for e in ergebnis if not e[1]]
+    print(f"\n{'GRÜN' if not rot else 'ROT'}: {len(ergebnis) - len(rot)} Stufen ok, {len(rot)} rot")
+    sys.exit(1 if rot else 0)
+
+
+if __name__ == "__main__":
+    main()

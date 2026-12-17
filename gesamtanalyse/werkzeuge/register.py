@@ -2,11 +2,14 @@
 
 Aufruf (Repo-Root):
   python3 -I gesamtanalyse/werkzeuge/register.py            schreibt register/punkte.csv, fragen.csv, STAND.md
-  python3 -I gesamtanalyse/werkzeuge/register.py --pruefen  schreibt nichts; Exit-Code 1 bei Fehlern (für T20.Q/P)
+  python3 -I gesamtanalyse/werkzeuge/register.py --pruefen  schreibt nichts; Exit-Code 1 bei Form-/Ablagefehlern (Gate)
+  python3 -I gesamtanalyse/werkzeuge/register.py --streng   wie --pruefen, zusätzlich Exit 1, wenn register/* veraltet ist
 
 Quellen:
-  - Planliste register/punkte.csv (Erstbefüllung T20.I): Spalten id, teil, th, produkt, titel, stufe, paket, fundstellen.
-    Diese Planspalten bleiben erhalten, solange es zum Punkt noch keinen Steckbrief gibt.
+  - Planliste 01_inventar/punkteliste.csv (T20.I, erzeuge_punkteliste.py): Spalten id, teil, th, produkt, titel, stufe,
+    paket, fundstellen. Fehlt sie, dient register/punkte.csv als Planliste (Rückfall, Selbsttest).
+    register/* ist reine Ausgabe: auf main erzeugt es die Action „Register“ (.github/workflows/register.yml) nach jedem
+    Merge; Inhalts-PRs committen register/* nicht mit.
   - YAML-Köpfe aller Dokumente (*.md mit Kopf `---` … `---` und Feld `id`) unter gesamtanalyse/ (DOKUPRAXIS §5):
     Steckbrief = Teil D oder Kopffeld `rechtsbindung` → voller Kopf Pflicht;
     Kapiteldokument (Teil 0, A, B, C, E, F) → Mindestkopf id, teil, titel, status.
@@ -26,6 +29,7 @@ except ImportError:  # Notbehelf: einfache Köpfe "schluessel: wert" ohne PyYAML
 GA = pathlib.Path(__file__).resolve().parent.parent          # gesamtanalyse/
 REG = GA / "register"
 
+PLANLISTE = "01_inventar/punkteliste.csv"                     # Planliste (T20.I, erzeuge_punkteliste.py)
 PLAN_SPALTEN = ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen"]
 KOPF_SPALTEN = ["rechtsbindung", "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab", "hebel_voll",
                 "ampel", "massstab", "status", "pruefstand", "quellenstand"]
@@ -229,7 +233,9 @@ def baue(ga=GA):
     fehler, hinweise = [], []
 
     plan = collections.OrderedDict()
-    pc = reg / "punkte.csv"
+    pc = ga / PLANLISTE
+    if not pc.exists():                                        # Rückfall: altes Register als Planliste
+        pc = reg / "punkte.csv"
     if pc.exists():
         for r in csv.DictReader(io.StringIO(pc.read_text(encoding="utf-8"))):
             if not (r.get("id") or "").strip():
@@ -272,7 +278,7 @@ def baue(ga=GA):
             w = als_text(k.get(s))
             if s == "th" and w:
                 w = w.zfill(2)
-            if w and z.get(s) and z[s] != w:
+            if w and z.get(s) and z[s] != w and s != "titel":     # Kurztitel im Dokument sind gewollt
                 hinweise.append(f"{pid}: {s} Planliste „{z[s]}“ ≠ Steckbrief „{w}“ (Steckbrief gilt)")
             if w:
                 z[s] = w
@@ -368,16 +374,18 @@ def main(argv):
         REG / "fragen.csv": csv_text(["id", "nr", "frage", "datei"], fragen),
         REG / "STAND.md": stand_md(zeilen, kap, fragen, fehler, hinweise),
     }
-    if "--pruefen" in argv:
+    if "--pruefen" in argv or "--streng" in argv:
         alt = [p.name for p, t in ausgaben.items() if not p.exists() or p.read_text(encoding="utf-8") != t]
         for f in fehler:
             print("FEHLER", f)
         for h in hinweise:
             print("Hinweis", h)
+        streng = "--streng" in argv
         if alt:
-            print("Register nicht aktuell:", ", ".join(alt), "→ register.py ohne --pruefen ausführen")
+            print("Register nicht aktuell:", ", ".join(alt),
+                  "→ register.py ohne Option ausführen" if streng else "(Hinweis: wird nach dem Merge auf main neu erzeugt)")
         print(f"{len(zeilen)} Punkte, {len(fragen)} Fragen, {len(fehler)} Fehler")
-        return 1 if fehler or alt else 0
+        return 1 if fehler or (streng and alt) else 0
     REG.mkdir(exist_ok=True)
     for p, t in ausgaben.items():
         p.write_text(t, encoding="utf-8")

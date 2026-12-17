@@ -72,12 +72,17 @@ gesamtanalyse/werkzeuge/erzeuge_c.py
 gesamtanalyse/werkzeuge/erzeuge_4-03.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
-gesamtanalyse/werkzeuge/register.py
 """.split()
-# Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5); register.py zuletzt, es liest die übrigen Ausgaben.
+# Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5).
 GA_WERKZEUGE = "gesamtanalyse/werkzeuge"
 # Ausnahmen von P6: erzeugt PDF, nicht deterministisch, keine Drift-Prüfung (P/T20.Q zu #282)
 DRUCKWERKZEUGE = {"gesamtanalyse/werkzeuge/erzeuge_pdf.py"}
+# Register (T20.V): reine Ausgabe, erzeugt nach jedem Merge die Action „Register“ auf main (.github/workflows/register.yml).
+# Keine Drift-Prüfung; das Gate prüft nur Form/Ablage (Stufe Gesamtanalyse, register.py --pruefen).
+# register.py liest die committete 01_inventar/punkteliste.csv; deren Aktualität sichert nur die Drift-Prüfung von
+# erzeuge_punkteliste.py – der Generator muss deshalb in GENERATOREN bleiben.
+REGISTER = "gesamtanalyse/register/"
+NUR_AUF_MAIN = {"gesamtanalyse/werkzeuge/register.py"}
 # Welche Änderungen welche Stufe auslösen (Prüfklassen A/B: Daten, Parser, Auswertungen → Drift; C: Atlas)
 DRIFT_PFADE = ("db/", "data/", "scripts/", "analysen/", "raw/", "tests/", "gesamtanalyse/")
 ATLAS_PFADE = ("dashboard/", "db/", "data/", "scripts/export_suche.py", "analysen/", "tests/atlas_konsistenz.js")
@@ -156,8 +161,9 @@ def fingerabdruck():
     out = {}
     for d in ("analysen", "data", "gesamtanalyse"):
         for p in (ROOT / d).rglob("*"):
-            if p.is_file() and "__pycache__" not in p.parts:
-                out[p.relative_to(ROOT).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+            rel = p.relative_to(ROOT).as_posix()
+            if p.is_file() and "__pycache__" not in p.parts and not rel.startswith(REGISTER):
+                out[rel] = hashlib.sha256(p.read_bytes()).hexdigest()
     return out
 
 
@@ -166,7 +172,7 @@ def drift():
     fehler = []
     kandidaten = list((ROOT / "analysen").rglob("*.py")) + [p for p in (ROOT / GA_WERKZEUGE).glob("*.py")
                                                             if not p.name.startswith("test_")
-                                                            and p.relative_to(ROOT).as_posix() not in DRUCKWERKZEUGE]
+                                                            and p.relative_to(ROOT).as_posix() not in DRUCKWERKZEUGE | NUR_AUF_MAIN]
     fremd = sorted(p.relative_to(ROOT).as_posix() for p in kandidaten
                    if "__main__" in p.read_text(encoding="utf-8") and p.relative_to(ROOT).as_posix() not in GENERATOREN)
     if fremd:
@@ -189,11 +195,11 @@ def drift():
 
 
 def gesamtanalyse():
-    """Gesamtanalyse (T20.Q): Selbsttests, Register aktuell, Regel 11 öffentliches Repo. Formprüfung nur als Hinweis."""
+    """Gesamtanalyse (T20.Q): Selbsttests, Register Form/Ablage (nicht Aktualität), Regel 11 öffentliches Repo. Formprüfung nur als Hinweis."""
     schritte = [("Selbsttest Register", [GA_WERKZEUGE + "/test_register.py"]),
                 ("Selbsttest Grafik", [GA_WERKZEUGE + "/test_grafik.py"]),
                 ("Selbsttest Formprüfung", ["gesamtanalyse/qa/test_pruefe_form.py"]),
-                ("Register aktuell", [GA_WERKZEUGE + "/register.py", "--pruefen"]),
+                ("Register Form/Ablage", [GA_WERKZEUGE + "/register.py", "--pruefen"]),
                 ("Regel 11 öffentlich", ["gesamtanalyse/qa/pruefe_form.py", "--oeffentlich"])]
     for name, cmd in schritte:
         if not (ROOT / cmd[0]).exists():

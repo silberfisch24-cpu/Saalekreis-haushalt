@@ -8,8 +8,7 @@ Eingänge
   - 01_inventar/punkte_themen.csv: Punkte der Teile 0, A, B, C, E (von Hand, Quelle Inventar G0–G6 und PUNKTE_ROH.md)
   - 01_inventar/punkte_produkte.csv: Fundstellen und Kurztitel je Produkt (von Hand, Quelle Inventar)
 Ausgänge
-  - 01_inventar/punkteliste.csv (alle Spalten, Arbeitsliste T20.I)
-  - ../register/punkte.csv (Erstbefüllung: nur Planspalten nach T20.V/PR #261, Rest leer)
+  - 01_inventar/punkteliste.csv (alle Spalten, Arbeitsliste T20.I; Planliste für register.py)
   - 01_inventar/grafiken/punkte_je_teil.svg, 01_inventar/PUNKTELISTE.md
 Schwellen (Konzept, 17.12.): ab 1 Mio. EUR voll, 0,25–1 Mio. kurz, darunter Sammelzeile je Teilhaushalt.
 """
@@ -34,9 +33,6 @@ STUFEN = ["voll", "kurz", "Sammelzeile"]
 TEILE = ["0", "A", "B", "C", "D", "E"]
 TEIL_NAME = {"0": "0 Maßstab", "A": "A Datenlage", "B": "B Gesamtlage", "C": "C Risiken, Szenarien",
              "D": "D Einzelanalysen", "E": "E Querschnitt"}
-REG_SPALTEN = ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen", "rechtsbindung",
-               "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab", "ampel", "massstab",
-               "status", "pruefstand", "fragen", "datei"]
 LISTE_SPALTEN = ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen",
                  "zuschussbedarf_2027_mio", "beleg", "einstufung_t5", "umfang"]
 
@@ -245,7 +241,7 @@ def md(punkte, zaehl, rows, th_summe, grafiktitel):
         return f"{x:,.1f}".replace(",", "X").replace(".", ",").replace("X", ".")
     l = ["# Punkteliste der Gesamtanalyse (T20.I)", "",
          "> Stand 17.12.2026. Erzeugt mit `werkzeuge/erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. "
-         "Verbindlich ist `register/punkte.csv`; diese Datei ist die Lesefassung. Zuordnung jedes Befunds: `ABGLEICH.md`.", "",
+         "Den Stand je Punkt führt `register/punkte.csv` (maschinell, nach jedem Merge). Zuordnung jedes Befunds: `ABGLEICH.md`.", "",
          "## Kernaussage", "",
          f"**Die Gesamtanalyse umfasst {n} Punkte, davon {len(d)} in Teil D.** "
          f"{len(voll)} Produkte ab 1 Mio. EUR Zuschussbedarf bekommen einen vollen Steckbrief; "
@@ -281,13 +277,7 @@ def main():
     punkte, rows, th_summe = baue()
     zaehl = Counter((p["teil"], p["stufe"]) for p in punkte)
     (HIER / "punkteliste.csv").write_text(csv_text(LISTE_SPALTEN, punkte), encoding="utf-8")
-    reg = [{s: p.get(s, "") for s in ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen"]}
-           for p in punkte]
-    # Nur Erstbefüllung: Danach ist register/punkte.csv verbindlich und wird von register.py gepflegt.
-    # Ein Überschreiben hier würde die Titel aus den Steckbriefen zurücksetzen (Drift im Prüf-Gate, T2 17.12.).
-    ziel = GA / "register" / "punkte.csv"
-    if not ziel.exists():
-        ziel.write_text(csv_text(REG_SPALTEN, reg), encoding="utf-8")
+    # register/punkte.csv schreibt nur register.py (liest diese Planliste, T20.V).
     (HIER / "grafiken").mkdir(exist_ok=True)
     bild, titel = svg(zaehl)
     (HIER / "grafiken" / "punkte_je_teil.svg").write_text(bild, encoding="utf-8")

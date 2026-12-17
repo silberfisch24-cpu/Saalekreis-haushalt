@@ -2,7 +2,7 @@
 
 > T20.Q, Stand 17.12.2026, 16:30 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
 
-**Kernaussage:** Welle 1 und Teil A/B (#266, #270) sind gemergt. Kapitelanfänge A/B (#275) und Register §6 (#273) haben die Formprüfung bestanden und liegen bei P; Teil C (#272) braucht eine kleine Nachbesserung am Kapitelanfang. Der Pilot Kultur (#268) wartet auf eine kleine Nachbesserung.
+**Kernaussage:** Welle 1 und Teil A/B (#266, #270) sind gemergt. Teil C (#272), Kapitelanfänge A/B (#275) und Register §6 (#273) haben die Formprüfung bestanden und liegen bei P. Der Pilot Kultur (#268) wartet auf eine kleine Nachbesserung.
 
 ## Statusampel der Pakete
 
@@ -17,7 +17,7 @@
 | T20.AB Teile A und B | #266 | grün | bestanden (837d592), bei P |
 | T20.D05 Pilot Kultur | #268 | gelb | kleine Nachbesserung: Ampel Breitband, Personennamen, main-Merge, Kopf Kapitelanfang, lose Dateien TH05 |
 | T20 Dokupraxis §6 | #269 | grün | geprüft, Prüfskript angepasst |
-| T20.C Teil C | #272 | gelb | kleine Nachbesserung: Kapitelanfang umbenennen + Titel (§6, #277) |
+| T20.C Teil C | #272 | grün | bestanden nach Nachbesserung (fc94932), bei P |
 | T20.AB Kapitelanfänge A/B | #275 | grün | bestanden |
 | T20.V Register §6 | #273 | grün | bestanden |
 | T20.Q Prüfskript §6 | #276 | grün | Kapitelanfänge aller Teile, lose Dateien |

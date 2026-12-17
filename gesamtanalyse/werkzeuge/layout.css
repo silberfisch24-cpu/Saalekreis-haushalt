@@ -65,3 +65,11 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .befunde li{margin-bottom:2mm}
 .muster-hinweis{margin-top:auto;font-size:8pt;color:var(--schlecht);text-transform:uppercase;letter-spacing:.08em}
 .fehlt{border:1px solid var(--schlecht);padding:3mm;color:var(--schlecht)}
+/* Lesefassung Einleitung: Dokumente fließen, je Teil neue Seite */
+.lesen{min-height:auto}
+.lesedok{margin-bottom:6mm}
+.lesedok h1.dok{font-size:15pt;margin:6mm 0 1mm;padding-top:3mm;border-top:1.5px solid var(--line)}
+.lesedok .eyebrow{margin-bottom:2mm}
+.fuss.lesen{margin-top:2mm}
+.inhalt li{margin-bottom:1.5mm}
+.inhalt ul{margin-top:1mm;font-weight:400}

@@ -11,6 +11,9 @@ Aufruf (Repo-Root):
   python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --muster        Muster-PDF des Piloten (Titel, Kapitel TH 05,
                                                                     zwei volle, eine Seite Kurzsteckbriefe)
   python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --th 05         alle Seiten eines Teilhaushalts
+  python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --einleitung    Lese-PDF Einleitung Teil 1–6 und Anhänge am Stück
+                                                                    (Titelseite, Inhalt, je Teil Kapitelanfang und
+                                                                    Dokumente, danach anhang/; Details weggelassen)
   … --nur-html                                                      ohne PDF (kein Chromium nötig)
 Ausgabe: gesamtanalyse/F_gesamtdokument/muster/<name>.html und .pdf
 PDF über Chromium/Chrome im Headless-Modus (Umgebungsvariable CHROME oder Suche im Pfad).
@@ -255,6 +258,72 @@ def seite_titel():
 </section>"""
 
 
+# ------------------------------------------------------------------ Lese-PDF Einleitung (Teile 1–6) und Anhänge
+EINLEITUNG = GA / "0_einleitung"
+ANHANG = GA / "anhang"
+
+
+def dokument_lesen(pfad, band=None):
+    """Ein Kapiteldokument als fortlaufender Lesetext: Titel aus dem Kopf, alle sichtbaren Abschnitte,
+    Fußnoten am Ende des Dokuments, „Weitere Details“ weggelassen."""
+    k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    rumpf, noten = fussnoten(rumpf)
+    vorspann, ab, _ = teile(rumpf)
+    titel = str(k.get("titel") or (re.sub(r"^#\s*", "", vorspann.strip().splitlines()[0]) if vorspann.strip() else pfad.stem))
+    rest = "\n".join(z for z in vorspann.strip().splitlines()[1:]) if vorspann.strip().startswith("#") else vorspann
+    inhalt = md_html(rest, pfad.parent) + "".join(f"<h2>{inline(n)}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
+    kopf = f'<div class="kapitelband">{html.escape(band)}</div><h1>{html.escape(titel)}</h1>' if band else \
+        f'<h1 class="dok">{html.escape(titel)}</h1>'
+    status = f'<div class="eyebrow">{html.escape(str(k.get("id", "")))} · {html.escape(str(k.get("status", "")))}</div>'
+    fuss = f'<div class="fuss lesen">{fussnoten_html(noten)}</div>' if noten else ""
+    return titel, f'<div class="lesedok">{kopf}{status}{inhalt}{fuss}</div>'
+
+
+def teil_dateien(ordner):
+    n = ordner.name.split("_")[0]
+    erst = [ordner / "00_kapitelanfang.md"] if (ordner / "00_kapitelanfang.md").exists() else []
+    return erst + sorted(ordner.glob(f"{n}-*.md"))
+
+
+def seiten_einleitung():
+    """Titelseite, Inhaltsverzeichnis, je Teil eine neue Seite (Kapitelband „Einleitung · Teil n“), dann Anhänge."""
+    teile_ = sorted((o for o in EINLEITUNG.glob("[1-9]_*") if o.is_dir()), key=lambda o: int(o.name.split("_")[0]))
+    inhalt, seiten = [], []
+    for ordner in teile_:
+        n = ordner.name.split("_")[0]
+        name = f"Teil {n} – " + ordner.name.split("_", 1)[1].replace("_", " ").capitalize()
+        dateien = teil_dateien(ordner)
+        bloecke, titel = [], []
+        for i, f in enumerate(dateien):
+            t, h = dokument_lesen(f, band=f"Einleitung · Teil {n}" if i == 0 else None)
+            if i == 0 and f.name == "00_kapitelanfang.md":
+                name = t
+            else:
+                titel.append(t)
+            bloecke.append(h)
+        if not bloecke:
+            bloecke = [f'<div class="kapitelband">Einleitung · Teil {n}</div><h1>{html.escape(name)}</h1>'
+                       f'<p class="platz">Noch nicht vorgelegt.</p>']
+        inhalt.append((name, titel))
+        seiten.append('<section class="seite lesen">' + "\n".join(bloecke) + "</section>")
+    anhaenge = sorted(ANHANG.glob("AH-*.md")) if ANHANG.exists() else []
+    for f in anhaenge:
+        t, h = dokument_lesen(f, band="Anhang")
+        inhalt.append((t, []))
+        seiten.append(f'<section class="seite lesen">{h}</section>')
+    heute = datetime.date.today().strftime("%d.%m.%Y")
+    verz = "".join(f"<li><b>{html.escape(n)}</b>" + ("<ul>" + "".join(f"<li>{html.escape(t)}</li>" for t in ts) + "</ul>" if ts else "")
+                   + "</li>" for n, ts in inhalt)
+    titelseite = f"""<section class="seite titelseite">
+<div class="eyebrow">Landkreis Saalekreis · Haushaltskonsolidierung 2028–2032</div>
+<h1 class="gross">Gesamtanalyse – Einleitung</h1>
+<div class="untertitel">Teile 1–6 und Anhänge zum Lesen am Stück · Entwurf {heute} · {STAND}</div>
+<h2>Inhalt</h2><ol class="inhalt">{verz}</ol>
+<div class="muster-hinweis">Lesefassung – Weitere Details und Rechenwege stehen in den Quelldateien</div>
+</section>"""
+    return [titelseite] + seiten
+
+
 # ------------------------------------------------------------------ Dokument
 def css():
     schriften = WZ / "schriften"
@@ -304,6 +373,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--muster", action="store_true")
     ap.add_argument("--th")
+    ap.add_argument("--einleitung", action="store_true", help="Lese-PDF Einleitung Teil 1–6 und Anhänge")
     ap.add_argument("--nur-html", action="store_true")
     a = ap.parse_args()
     if a.muster:
@@ -313,6 +383,9 @@ def main():
                   seite_steckbrief(d / "25212_burg_querfurt.md"),
                   *kurz_paare([d / "26312_musikschule_querfurt.md", d / "28121_kulturfoerderung.md"])]
         name, titel = "MUSTER_Pilot_TH05", "Muster Gesamtanalyse – Pilot Kultur (TH 05)"
+    elif a.einleitung:
+        seiten = seiten_einleitung()
+        name, titel = "EINLEITUNG_Teile_1-6_Lesefassung", "Gesamtanalyse – Einleitung Teil 1–6 und Anhänge"
     elif a.th:
         d = GA / "D_einzelanalysen" / f"TH{a.th}"
         md = sorted(p for p in d.glob("*.md") if re.match(r"\d{5}_", p.name))
@@ -323,7 +396,7 @@ def main():
         seiten = [seite_kapitel(d / "00_kapitelanfang.md")] + [seite_steckbrief(p) for p in voll] + kurz_paare(kurz)
         name, titel = f"TH{a.th}_Steckbriefe", f"Gesamtanalyse – Teil D, TH {a.th}"
     else:
-        ap.error("--muster oder --th angeben")
+        ap.error("--muster, --einleitung oder --th angeben")
     AUSGABE.mkdir(parents=True, exist_ok=True)
     h = AUSGABE / f"{name}.html"
     h.write_text(dokument(seiten, titel), encoding="utf-8")

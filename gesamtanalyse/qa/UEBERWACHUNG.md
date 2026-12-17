@@ -2,7 +2,7 @@
 
 > T20.Q, Stand 17.12.2026, 16:30 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
 
-**Kernaussage:** Welle 1 und Teil A/B (#266, #270) sind gemergt. Teil C (#272), Kapitelanfänge A/B (#275) und Register §6 (#273) haben die Formprüfung bestanden und liegen bei P Teil C (#272) ist nach Nachbesserung bestanden. Der Pilot Kultur (#268) wartet auf eine kleine Nachbesserung.
+**Kernaussage:** Welle 1 und Teil A/B (#266, #270) sind gemergt. Teil C (#272), Kapitelanfänge A/B (#275) und Register §6 (#273) haben die Formprüfung bestanden und liegen bei P. Der Pilot Kultur (#268) wartet auf eine kleine Nachbesserung.
 
 ## Statusampel der Pakete
 

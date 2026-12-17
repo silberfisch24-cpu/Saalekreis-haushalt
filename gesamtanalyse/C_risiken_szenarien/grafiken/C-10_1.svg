@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Mit dem bisherigen Kostenwachstum steigt das Defizit bis 2032 auf 118 Mio. EUR</title>
-<desc id="d">Jahresergebnis 2026–2032 in Mio. EUR: Plan HH 2027 (ab 2031 fortgeschrieben), korrigierte Planung Szenario a und c, Ausgleichspfad.</desc>
+<desc id="d">Jahresergebnis 2026–2032 in Mio. EUR: Plan HH 2027 (ab 2031 fortgeschrieben), korrigierte Planung Szenario a und c, Ausgleichspfad. Quelle: Plan HH2027_T1 S. 120; korrigierte Planung und Pfad T19 S3/S4b [R][M] (analysen/szenarien/out/t19_szenarien.csv).</desc>
 <rect width="760" height="420" fill="#ffffff"/>
 <line x1="70.0" y1="330.0" x2="640.0" y2="330.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">−140</text>
@@ -69,5 +69,4 @@
 <text x="406.9" y="372.0" font-size="11.5" fill="#17211f" text-anchor="start">c (Leuna −20 Mio., übrige −5 %)</text>
 <line x1="618.2" y1="368.0" x2="640.2" y2="368.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="2 3"/>
 <text x="646.2" y="372.0" font-size="11.5" fill="#17211f" text-anchor="start">Ausgleichspfad</text>
-<text x="20.0" y="408.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: Plan HH2027_T1 S. 120; korrigierte Planung und Pfad T19 S3/S4b [R][M] (analysen/szenarien/out/t19_szenarien.csv).</text>
 </svg>

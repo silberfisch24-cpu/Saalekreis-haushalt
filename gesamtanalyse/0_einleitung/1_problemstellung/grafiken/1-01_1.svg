@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Seit 2026 decken die allgemeinen Mittel den Bedarf der Fachbereiche nicht mehr</title>
-<desc id="d">Linien 2020–2030: Zuschussbedarf der Teilhaushalte 01–09 und Deckungsmittel Teilhaushalt 10, Ist bis 2025, Plan ab 2026; 2022 fehlt (nur Kurzfassung).</desc>
+<desc id="d">Linien 2020–2030: Zuschussbedarf der Teilhaushalte 01–09 und Deckungsmittel Teilhaushalt 10, Ist bis 2025, Plan ab 2026; 2022 fehlt (nur Kurzfassung). Quelle: Teilergebnispläne Zeile 18, Ist aus dem Plan zwei Jahre später, Plan HH 2027. Deckungsmittel 2022 nicht erfasst (Plan 2024 nur Kurzfassung ohne Teilhaushalt 10).</desc>
 <rect width="760" height="400" fill="#ffffff"/>
 <line x1="70.0" y1="320.0" x2="690.0" y2="320.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="324.0" font-size="11" fill="#5b6b67" text-anchor="end">80</text>
@@ -69,6 +69,4 @@
 <text x="356.2" y="350.0" font-size="11.5" fill="#17211f" text-anchor="start">Deckungsmittel Teilhaushalt 10</text>
 <line x1="561.2" y1="346.0" x2="583.2" y2="346.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
 <text x="589.2" y="350.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan</text>
-<text x="20.0" y="373.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: Teilergebnispläne Zeile 18, Ist aus dem Plan zwei Jahre später, Plan HH 2027.</text>
-<text x="20.0" y="388.0" font-size="11" fill="#5b6b67" text-anchor="start">Deckungsmittel 2022 nicht erfasst (Plan 2024 nur Kurzfassung ohne Teilhaushalt 10).</text>
 </svg>

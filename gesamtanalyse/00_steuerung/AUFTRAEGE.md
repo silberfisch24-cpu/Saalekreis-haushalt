@@ -5,6 +5,7 @@
 > Nur im eigenen Pfad schreiben, eigener Branch, PR an P. Vor P prüft T20.Q die Form. Grundsatzfragen an T20, nicht an Christian direkt.
 > Zahlen nur aus DB oder Original mit Dokument und Seite. KISS: Kernaussage oben, Grafik vor Tabelle.
 > Am Session-Ende `docs/threads/<Kennung>_STATUS.md` aktualisieren.
+> Aufbauphase: QA leicht, Logik zuerst (DOKUPRAXIS §9) – keine Nachrechnungen, keine Formschleifen bis zur Endredaktion.
 
 ## Welle 1 (jetzt)
 

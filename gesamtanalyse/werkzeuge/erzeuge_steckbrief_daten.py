@@ -2,11 +2,11 @@
 """Daten und Grafiken der Steckbriefe eines Teilhaushalts (Gesamtanalyse Teil D) aus den Haushalts-DBs.
 
 Schreibt je Punkt `D_einzelanalysen/THxx/daten/<id>.json` und `…/grafiken/<id>_1.svg`, dazu die Kapiteldaten
-`daten/Dxx-kapitel.json` und die Übersichtsgrafik `grafiken/Dxx-kapitel_1.svg`. Text, Kopf und Grafik lesen
-dieselben Werte (DOKUPRAXIS Regel 5). Keine Zahl von Hand; Hebel nur nach den Regeln in `THxx/hebel_regeln.csv`.
+`daten/Dxx-00.json` und die Übersichtsgrafik `grafiken/Dxx-00_1.svg` (Kapitelanfang, DOKUPRAXIS §6). Text, Kopf und Grafik lesen
+dieselben Werte (DOKUPRAXIS Regel 5). Keine Zahl von Hand; Hebel nur nach den Regeln in `THxx/daten/Dxx-hebel_regeln.csv` (DOKUPRAXIS §6).
 
 Aufruf (Repo-Root):  python3 -I gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py [--th 05]
-Muster: Pilot T20.D05 (Kultur). Für weitere Teilhaushalte nur `hebel_regeln.csv` im TH-Ordner anlegen.
+Muster: Pilot T20.D05 (Kultur). Für weitere Teilhaushalte `daten/Dxx-hebel_regeln.csv` und `daten/Dxx-00_grafiktitel.txt` anlegen.
 
 Quellen:
 - Zuschussbedarf = Ergebnisplan Zeile 25 (Ergebnis nach interner Leistungsverrechnung), Vorzeichen umgedreht.
@@ -145,7 +145,7 @@ def kennzahl(produkt):
 
 # ------------------------------------------------------------------ Hebel
 def lade_regeln(ordner):
-    pfad = ordner / "hebel_regeln.csv"
+    pfad = ordner / "daten" / f"D{ordner.name[2:]}-hebel_regeln.csv"
     with pfad.open(encoding="utf-8") as f:
         return {z["produkt"]: z for z in csv.DictReader(z for z in f if not z.startswith("#"))}
 
@@ -287,13 +287,13 @@ def schreibe_json(pfad, daten):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--th", help="Teilhaushalt zweistellig, z. B. 05; ohne Angabe alle TH mit hebel_regeln.csv")
+    ap.add_argument("--th", help="Teilhaushalt zweistellig, z. B. 05; ohne Angabe alle TH mit daten/Dxx-hebel_regeln.csv")
     a = ap.parse_args()
     if a.th:
         erzeuge(a.th)
     else:
-        for regeln in sorted((GA / "D_einzelanalysen").glob("TH*/hebel_regeln.csv")):
-            erzeuge(regeln.parent.name[2:])
+        for regeln in sorted((GA / "D_einzelanalysen").glob("TH*/daten/D*-hebel_regeln.csv")):
+            erzeuge(regeln.parent.parent.name[2:])
 
 
 def erzeuge(th):
@@ -365,16 +365,16 @@ def erzeuge(th):
         g = regeln.get(p["produkt"], {}).get("gruppe", "")
         gruppen.setdefault(g, 0.0)
         gruppen[g] += p["zb_2027"]
-    kap = {"id": f"D{a.th}-kapitel", "th": a.th, "zuschussbedarf_2027_mio": r(summe, 2),
+    kap = {"id": f"D{a.th}-00", "th": a.th, "zuschussbedarf_2027_mio": r(summe, 2),
            "anzahl": {"voll": sum(p["stufe"] == "voll" for p in uebersicht),
                       "kurz": sum(p["stufe"] == "kurz" for p in uebersicht), "sammelzeile": len(rest)},
            "hebel_real_mio": r(sum(p["real"] for p in uebersicht), 2),
            "hebel_best_mio": r(sum(p["best"] for p in uebersicht), 2),
            "gruppen_mio": {k: r(v, 2) for k, v in sorted(gruppen.items(), key=lambda kv: -kv[1])},
            "punkte": uebersicht, "quelle": "HH2027_T1, Ergebnisplan Zeile 25 je Produkt"}
-    schreibe_json(ordner / "daten" / f"D{a.th}-kapitel.json", kap)
-    titel = (lambda f: f.read_text(encoding="utf-8").strip() if f.exists() else "Übersicht")(ordner / "kapitel_grafiktitel.txt")
-    svg_uebersicht(uebersicht, titel, ordner / "grafiken" / f"D{a.th}-kapitel_1.svg")
+    schreibe_json(ordner / "daten" / f"D{a.th}-00.json", kap)
+    titel = (lambda f: f.read_text(encoding="utf-8").strip() if f.exists() else "Übersicht")(ordner / "daten" / f"D{a.th}-00_grafiktitel.txt")
+    svg_uebersicht(uebersicht, titel, ordner / "grafiken" / f"D{a.th}-00_1.svg")
     print(f"TH {a.th}: {len(uebersicht)} Steckbriefe, Sammelzeile {len(rest)} Produkte, "
           f"Zuschussbedarf 2027 {summe:.2f} Mio. EUR")
 

@@ -9,6 +9,7 @@ zuschussbedarf_2027_mio: 1.72
 hebel_real_mio: 0.14
 hebel_best_mio: 0.54
 hebel_ab: 2028
+hebel_voll: 2032
 ampel: rot
 massstab: [GG1, GG8, GG9]
 status: QA
@@ -35,7 +36,7 @@ Quelle: HH2023_HP S. 497, HH2025_T1 S. 519, HH2026_T1 S. 520, HH2027_T1 S. 504 (
 - Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,14 Mio. EUR je Jahr ab 2032 [M].
 - Best Case: zusätzlich ein Viertel des übrigen Zuschusses über ein Betriebs- und Veranstaltungskonzept mit Stadt, Förderverein und Tourismus, zusammen 0,54 Mio. EUR je Jahr [M]. Voraussetzung ist eine Zählung, die wir mit der Verwaltung festlegen können [E].
 
-Maßstab: Teil 0 (`0_massstab/MASSSTAB.md`) GG1, GG8, GG9.
+Maßstab Teil 0: GG1, GG8, GG9.
 
 <details><summary>Weitere Details</summary>
 
@@ -55,7 +56,7 @@ Plan 2024 sah 30.000 Besucher und 220.000 EUR Eintritt vor, erreicht wurden 75.1
 Museum Schloss Merseburg (25211): Erlöse und Zählung passen dort zusammen (T5, `MAIN_FINDING_KULTUR.md`). Ein Vergleich je Besucher zwischen den Häusern ist wegen der Zählweise nicht belastbar [E].
 
 ### 6 Hebel realistisch / Best Case (Rechenweg [R]/[M], Annahmen)
-Rechenweg in `daten/D05-25212.json` (Feld `hebel`). Realistisch [M]: 0,15 × Kosten 2,316 Mio. EUR − Entgelte 0,204 Mio. EUR = 0,143 Mio. EUR, fünf Stufen 2028–2032 (Vorgabe Christian, wie T19 H2). Best Case [M]: + 0,25 × (1,723 − 0,143) = 0,395 Mio. EUR. Fürstenhaus und Investitionen sind nicht als Hebel gerechnet.
+Rechenweg in `daten/D05-25212.json` (Feld `hebel`). Realistisch [M]: 0,15 × Kosten 2,316 Mio. EUR − Entgelte 0,204 Mio. EUR = 0,143 Mio. EUR, fünf Stufen 2028–2032 (Szenario-Vorgabe, T19 H2). Best Case [M]: + 0,25 × (1,723 − 0,143) = 0,395 Mio. EUR. Fürstenhaus und Investitionen sind nicht als Hebel gerechnet.
 
 ### 7 Prüfung gegen Maßstab Teil 0
 GG1: Besucherplan ohne Bezug zum Ist [E]. GG8 (Wirkung messen): Kennzahl je Besucher ungeeignet, solange die Zählregel fehlt [E]. GG9 (Offenlegen): Gebäudeunterhalt je Gebäude ab 2027 nicht mehr sichtbar [E].

@@ -9,6 +9,7 @@ zuschussbedarf_2027_mio: 0.4
 hebel_real_mio: 0.03
 hebel_best_mio: 0.12
 hebel_ab: 2028
+hebel_voll: 2032
 ampel: gelb
 massstab: [GG1, GG8]
 status: QA
@@ -23,7 +24,7 @@ pruefstand: ""
 - Frage: 1. Wie wird gezählt, und was enthält das Erlöskonto 446102 im Jahr 2025?
 - Chance: Entgelte auf 15 % Kostendeckung bringen 0,03 Mio. EUR, im Best Case mit Museumsverbund 0,12 Mio. EUR je Jahr [M].
 
-Maßstab: Teil 0 (`0_massstab/MASSSTAB.md`) GG1, GG8.
+Maßstab Teil 0: GG1, GG8.
 
 <details><summary>Weitere Details</summary>
 
@@ -34,7 +35,7 @@ Museum in Querfurt-Lodersleben, 3,25 VbE (S. 505). Haushalt: „100 % freiwillig
 `daten/D05-25213.json`: Ist 2021 0,36, Ist 2023 0,24, Ist 2025 0,37, Plan 2027 0,40, Plan 2030 0,52 Mio. EUR (S. 508) [R].
 
 ### 6 Hebel
-Realistisch [M]: 0,15 × Kosten 0,441 − Entgelte 0,034 = 0,032 Mio. EUR, fünf Stufen 2028–2032. Best Case [M]: + 0,25 × (0,396 − 0,032) = 0,091 Mio. EUR (`hebel_regeln.csv`).
+Realistisch [M]: 0,15 × Kosten 0,441 − Entgelte 0,034 = 0,032 Mio. EUR, fünf Stufen 2028–2032. Best Case [M]: + 0,25 × (0,396 − 0,032) = 0,091 Mio. EUR (`daten/D05-hebel_regeln.csv`).
 
 ### Belege
 - HH2027_T1 S. 505–508; HH2023_HP S. 500; HH2025_T1 S. 520, 522

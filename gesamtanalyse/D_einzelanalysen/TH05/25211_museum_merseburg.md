@@ -9,6 +9,7 @@ zuschussbedarf_2027_mio: 1.0
 hebel_real_mio: 0.09
 hebel_best_mio: 0.32
 hebel_ab: 2028
+hebel_voll: 2032
 ampel: gelb
 massstab: [GG1, GG8, K4]
 status: QA
@@ -35,7 +36,7 @@ Quelle: HH2023_HP S. 493, HH2025_T1 S. 515, HH2026_T1 S. 516, HH2027_T1 S. 500 (
 - Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,09 Mio. EUR je Jahr ab 2032 [M].
 - Best Case: zusätzlich ein Viertel des übrigen Zuschusses über einen Museumsverbund der drei Häuser (gemeinsame Kasse, Technik, Ausstellungen), zusammen 0,32 Mio. EUR je Jahr [M]. Wir können den Verbund mit Domstift und Stadt Merseburg anregen [E].
 
-Maßstab: Teil 0 (`0_massstab/MASSSTAB.md`) GG1, GG8, K4.
+Maßstab Teil 0: GG1, GG8, K4.
 
 <details><summary>Weitere Details</summary>
 
@@ -55,7 +56,7 @@ Die Erläuterungen 2020–2027 nennen nur Ausstellungen und Veranstaltungen, kei
 Gegencheck Erlöse gegen Zählung 2025: 7.822 bis 15.644 Zahlende bei 12.110 gemeldeten Besuchern (T5, `gegencheck_besucher.csv`) [R].
 
 ### 6 Hebel realistisch / Best Case (Rechenweg [R]/[M], Annahmen)
-Rechenweg in `daten/D05-25211.json` (Feld `hebel`). Realistisch [M]: 0,15 × Kosten 1,091 − Entgelte 0,071 = 0,093 Mio. EUR, fünf Stufen 2028–2032 (Vorgabe Christian, wie T19 H2). Best Case [M]: + 0,25 × (1,001 − 0,093) = 0,227 Mio. EUR.
+Rechenweg in `daten/D05-25211.json` (Feld `hebel`). Realistisch [M]: 0,15 × Kosten 1,091 − Entgelte 0,071 = 0,093 Mio. EUR, fünf Stufen 2028–2032 (Szenario-Vorgabe, T19 H2). Best Case [M]: + 0,25 × (1,001 − 0,093) = 0,227 Mio. EUR.
 
 ### 7 Prüfung gegen Maßstab Teil 0
 GG1: Besucherplan über Ist [E]. GG8: keine Wirkungsziele in den Erläuterungen [E]. K4: Aufwand (Personal, Verbund) vor Entgelten prüfen [E].

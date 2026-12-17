@@ -9,6 +9,7 @@ zuschussbedarf_2027_mio: 0.77
 hebel_real_mio: 0.35
 hebel_best_mio: 0.46
 hebel_ab: 2028
+hebel_voll: 2032
 ampel: gelb
 massstab: [GG1, GG6]
 status: QA
@@ -23,7 +24,7 @@ pruefstand: ""
 - Frage: 1. Was macht Halle günstiger, und lässt es sich auf Merseburg und Querfurt übertragen?
 - Chance: Entgelte in fünf Stufen auf 50 % Kostendeckung bringen 0,35 Mio. EUR, im Best Case 0,46 Mio. EUR je Jahr ab 2032 [M].
 
-Maßstab: Teil 0 (`0_massstab/MASSSTAB.md`) GG1, GG6.
+Maßstab Teil 0: GG1, GG6.
 
 <details><summary>Weitere Details</summary>
 

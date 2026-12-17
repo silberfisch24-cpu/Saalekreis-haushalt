@@ -9,6 +9,7 @@ zuschussbedarf_2027_mio: 1.16
 hebel_real_mio: 0.54
 hebel_best_mio: 0.69
 hebel_ab: 2028
+hebel_voll: 2032
 ampel: rot
 massstab: [GG1, GG6, K4]
 status: QA
@@ -35,7 +36,7 @@ Quelle: HH2023_HP S. 451, HH2025_T1 S. 472, HH2026_T1 S. 476, HH2027_T1 S. 511 (
 - Entgelte in fünf Stufen ab 2028 auf 50 % Kostendeckung, mit Sozialstaffel: 0,11 Mio. EUR im ersten Jahr, 0,54 Mio. EUR je Jahr ab 2032 [M].
 - Best Case: zusätzlich ein Viertel des übrigen Zuschusses über Gruppenunterricht und Kooperationen mit Schulen, zusammen 0,69 Mio. EUR je Jahr [M]. Wir bieten an, die Stufen mit dem Landesverband und den Eltern vorzubereiten [E].
 
-Maßstab: Teil 0 (`0_massstab/MASSSTAB.md`) GG1, GG6, K4.
+Maßstab Teil 0: GG1, GG6, K4.
 
 <details><summary>Weitere Details</summary>
 
@@ -52,10 +53,10 @@ Der Ansatz 2026 (0,84 Mio. EUR) lag unter dem Ist 2024 (0,96 Mio. EUR) und dem I
 Stellenplan: „Übernahme Honorarkräfte, Musikschullehrer/in … 15,500 … bis 31.12.2027“ (S. 279). Die Lehrkräfte waren schon 2025 tariflich beschäftigt; erklärungsbedürftig ist eher der niedrige Ansatz 2026 (T5, `analysen/aufgabenart/freiwillig/faktencheck.csv`).
 
 ### 5 Vergleich
-Halle (26313) plant 2027 907 EUR je Schüler, Querfurt (26312) 1.185 EUR, Merseburg 1.491 EUR [R] (`daten/*.json`). Gründe (Gebäude, Fächer, Kooperationen) nennt der Plan nicht.
+Halle (26313) plant 2027 907 EUR je Schüler, Querfurt (26312) 1.185 EUR, Merseburg 1.491 EUR [R] (Datendateien der Steckbriefe D05-26311, D05-26312, D05-26313). Gründe (Gebäude, Fächer, Kooperationen) nennt der Plan nicht.
 
 ### 6 Hebel realistisch / Best Case (Rechenweg [R]/[M], Annahmen)
-Rechenweg und Stufen in `daten/D05-26311.json` (Feld `hebel`), Regel `hebel_regeln.csv`. Realistisch [M]: 0,50 × Kosten 1,732 Mio. EUR (Zeilen 17 + 24) − Entgelte 0,329 Mio. EUR (Zeilen 4 + 5) = 0,537 Mio. EUR, in fünf gleichen Stufen 2028–2032 (Vorgabe Christian 17.12.2026, wie T19 H2). Best Case [M]: zusätzlich 25 % des verbleibenden Zuschussbedarfs (T19 H1): 0,25 × (1,156 − 0,537) = 0,155 Mio. EUR. Annahme: Schülerzahl bleibt trotz höherer Entgelte gleich [M].
+Rechenweg und Stufen in `daten/D05-26311.json` (Feld `hebel`), Regel `daten/D05-hebel_regeln.csv`. Realistisch [M]: 0,50 × Kosten 1,732 Mio. EUR (Zeilen 17 + 24) − Entgelte 0,329 Mio. EUR (Zeilen 4 + 5) = 0,537 Mio. EUR, in fünf gleichen Stufen 2028–2032 (Szenario-Vorgabe (T19 H2)). Best Case [M]: zusätzlich 25 % des verbleibenden Zuschussbedarfs (T19 H1): 0,25 × (1,156 − 0,537) = 0,155 Mio. EUR. Annahme: Schülerzahl bleibt trotz höherer Entgelte gleich [M].
 
 ### 7 Prüfung gegen Maßstab Teil 0
 GG1 (ehrlich planen): nicht erfüllt, Ansatz 2026 unter Ist [E]. GG6 (Preis und Menge trennen): Plan zeigt Schüler, aber keine Kosten je Unterrichtsstunde [E]. K4 (Aufwand vor Ertrag): Entgeltregel greift auf der Ertragsseite; Aufwand (Befristung 2027) zuerst klären [E].

@@ -23,7 +23,7 @@ pruefstand: ""
 - Frage: 1. Welche zusätzlichen Stellen sind 2027 geplant, und welche messbaren Ziele haben sie?
 - Chance: Kein realistischer Hebel ohne Aufgabenkritik; im Best Case 0,12 Mio. EUR je Jahr [M].
 
-Maßstab: Teil 0 (`0_massstab/MASSSTAB.md`) GG3, GG8.
+Maßstab Teil 0: GG3, GG8.
 
 <details><summary>Weitere Details</summary>
 
@@ -34,7 +34,7 @@ Stabsstelle Wirtschaftsförderung, 6,0 VbE (S. 526). Unser Verständnis **freiwi
 `daten/D05-57111.json`: Ist 2021 0,57, Ist 2025 0,34, Plan 2027 0,48, Plan 2030 0,48 Mio. EUR; Landeszuweisungen 0,21 Mio. EUR 2027 (S. 527–528).
 
 ### 6 Hebel
-Realistisch 0. Best Case [M]: 0,25 × 0,485 = 0,121 Mio. EUR (`hebel_regeln.csv`).
+Realistisch 0. Best Case [M]: 0,25 × 0,485 = 0,121 Mio. EUR (`daten/D05-hebel_regeln.csv`).
 
 ### Belege
 - HH2027_T1 S. 526–528; HH2023_HP S. 510

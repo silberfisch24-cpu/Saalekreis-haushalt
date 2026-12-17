@@ -9,6 +9,7 @@ zuschussbedarf_2027_mio: 0.78
 hebel_real_mio: 0.37
 hebel_best_mio: 0.47
 hebel_ab: 2028
+hebel_voll: 2032
 ampel: gelb
 massstab: [GG1, GG6]
 status: QA
@@ -23,7 +24,7 @@ pruefstand: ""
 - Frage: 1. Warum plant Querfurt 660 Schüler, wenn im Ist 2025 597 lernten (S. 512)?
 - Chance: Entgelte in fünf Stufen auf 50 % Kostendeckung bringen 0,37 Mio. EUR, im Best Case 0,47 Mio. EUR je Jahr ab 2032 [M].
 
-Maßstab: Teil 0 (`0_massstab/MASSSTAB.md`) GG1, GG6.
+Maßstab Teil 0: GG1, GG6.
 
 <details><summary>Weitere Details</summary>
 

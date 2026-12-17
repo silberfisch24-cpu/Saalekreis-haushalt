@@ -138,7 +138,7 @@ def teile(rumpf):
     if name:
         abschnitte[name] = "\n".join(puffer)
     # Verweiszeile „Maßstab: Teil 0 …“ steht im PDF in der Fußzeile
-    abschnitte = {n: "\n".join(z for z in v.splitlines() if not z.startswith("Maßstab:")) for n, v in abschnitte.items()}
+    abschnitte = {n: "\n".join(z for z in v.splitlines() if not z.startswith(("Maßstab:", "Maßstab Teil 0:"))) for n, v in abschnitte.items()}
     belege = re.search(r"###\s+Belege\s*\n(.*?)(?=\n###|\n</details>|$)", details, flags=re.S)
     belege = [re.sub(r"^\s*-\s*", "", z).strip() for z in (belege.group(1).splitlines() if belege else []) if z.strip()]
     return "\n".join(vorspann), abschnitte, belege

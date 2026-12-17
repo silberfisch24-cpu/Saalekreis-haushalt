@@ -1,10 +1,17 @@
-# TH 05 – Kultur, Wirtschaft und Tourismus
+---
+id: D05-00
+teil: D
+titel: TH 05 – Kultur
+status: QA
+---
+
+# TH 05 – Kultur
 
 ## Kernaussage
 **Der Teilhaushalt 05 braucht 2027 einen Zuschuss von 8,33 Mio. EUR, alles für freiwillige Aufgaben (S. 497–531) [R]. Museen, Burg und Musikschulen tragen sieben von zehn Euro. Realistisch lassen sich 1,52 Mio. EUR je Jahr über Entgelte gewinnen, im Best Case 3,11 Mio. EUR [M].**
 
-![Museen, Burg und Musikschulen tragen sieben von zehn Euro des Kulturzuschusses](grafiken/D05-kapitel_1.svg)
-Quelle: HH2027_T1 S. 497–531 (Zeile 25 je Produkt); Hebel nach `hebel_regeln.csv` [M]
+![Museen, Burg und Musikschulen tragen sieben von zehn Euro des Kulturzuschusses](grafiken/D05-00_1.svg)
+Quelle: HH2027_T1 S. 497–531 (Zeile 25 je Produkt); Hebel nach der Hebelregel (Weitere Details) [M]
 
 ## Worum es geht
 Zwei Museen und die Burg Querfurt, drei Musikschulstandorte, Zuschüsse an Goethe-Theater und Museum Petersberg sowie Wirtschaftsförderung, Tourismus und Breitband.
@@ -16,7 +23,7 @@ Zwei Museen und die Burg Querfurt, drei Musikschulstandorte, Zuschüsse an Goeth
 | Pflicht mit Spielraum | keine |
 | freiwillig | alle elf; Verträge binden nur bis zu ihrem Ende |
 
-Maßstab und Stufen: Teil 0 (`0_massstab/MASSSTAB.md`, `0_massstab/RECHTSBINDUNG.md`).
+Stufen und Prüfmaßstäbe wie in Teil 0 festgelegt.
 
 <details><summary>Weitere Details</summary>
 
@@ -26,6 +33,6 @@ Maßstab und Stufen: Teil 0 (`0_massstab/MASSSTAB.md`, `0_massstab/RECHTSBINDUNG
 
 **Gemeinsamer Befund aller Kulturhäuser:** Ab 2027 steht der Gebäudeunterhalt (Konten 521100/521101) nicht mehr im Produkt, sondern gesammelt im Immobilienmanagement 11171 (S. 716; T5). Die Pläne 2027 wirken dadurch günstiger als die Vorjahre [R].
 
-**Hebelregel und Rechenweg** [M]: realistisch = Entgelte auf Zieldeckung (Musikschulen 50 %, Museen und Burg 15 %; Vorgabe Christian 17.12.2026, wie T19 H2), fünf Stufen ab 2028; Best Case = zusätzlich 25 % des verbleibenden Zuschussbedarfs (T19 H1). Werte in `daten/D05-kapitel.json`.
+**Hebelregel und Rechenweg** [M]: realistisch = Entgelte auf Zieldeckung (Musikschulen 50 %, Museen und Burg 15 %; Szenario-Vorgabe (T19 H2)), fünf Stufen ab 2028; Best Case = zusätzlich 25 % des verbleibenden Zuschussbedarfs (T19 H1). Werte in `daten/D05-00.json`.
 
 </details>

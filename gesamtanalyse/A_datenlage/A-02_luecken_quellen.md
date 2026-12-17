@@ -19,6 +19,7 @@ Fünf fehlende Unterlagen begrenzen die Analyse: der Jahresabschluss 2025, die G
 <details><summary>Weitere Details</summary>
 
 - Fehlend laut Inventar T1 und Vorjahre-Bestand: Jahresabschluss 2025 (erwartet Anfang 2027, HH2027_T1 S. 22), Vorlagen Nachtrag 2021 und 2023 (es gab keinen Nachtrag), vollständiger Teil I 2024 (in Ratsinfo nicht veröffentlicht), Leunas Jahresabschlüsse und aktueller Plan, StaLA-Jahresrechnungsstatistik 6L202 (6K501 Erzieherische Hilfen liegt vor), Volltext der ORBIT-Bedarfserhebung Halle.
+- Antwort des Amts für Finanzwesen vom 07.12.2026 auf die Rückfragen zum HH 2027: nicht im Repo, Projektordner; zitiert in B-02, B-04 bis B-07.
 - Bildseiten ohne Textebene: Wirtschaftspläne 2024–2026 teilweise, HH 2023 Gesamt- und Teilpläne (per Texterkennung erfasst und gegengeprüft, `data/hh2023/BERICHT_HH2023.md`).
 
 </details>

@@ -17,7 +17,7 @@ Quelle: T15 Faktencheck (`analysen/langfristlinien/BERICHT.md`, Belege `BELEGE.m
 
 ## Befund · Fragen · Chancen
 
-- Befund: Die Jugendhilfe stieg über die Kosten je Fall, nicht über die Fallzahlen (T15 Abschnitt 4; HH2027_T1 S. 93), und befristete Stellen stiegen von 27,5 auf 56,8 VZÄ statt abgebaut zu werden (HH2027_T1 S. 40).
+- Befund: Die Jugendhilfe stieg über die Kosten je Fall, nicht über die Fallzahlen (T15 Abschnitt 4; HH2027_T1 S. 93), und befristete Stellen stiegen von 27,5 (2022) auf 56,8 VZÄ (2025) statt abgebaut zu werden (HH2027_T1 S. 40).
 - Frage: 1. Kann der Vorbericht jede mehrjährige Aussage mit Kennzahl und Zieljahr versehen, damit sie im Folgejahr prüfbar ist?
 - Chance: Ein jährlicher Faktencheck im Vorbericht macht Planungsqualität messbar (GG8, GG9 in [Teil 0](../0_massstab/MASSSTAB.md)) [KI].
 

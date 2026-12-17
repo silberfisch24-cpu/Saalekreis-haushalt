@@ -262,7 +262,7 @@ def c01(hebel, sz):
     svg.rect(310, 357, 12, 12, BLAU_H, BLAU, "3 2")
     svg.text(328, 367, "2027 Planung, sonst Festsetzung", 11.5)
     svg.quelle("Quelle: T7 Abschnitt 4a (analysen/leuna_kreisumlage/zeitreihe_kreisumlage.json); Haushalte 2021–2027,",
-               "Vorbericht Kreisumlage; 2027 HH2027_ANL3 S. 3. Hebesätze 39/41/45 v. H. seit 2011 (HH2027_T1 S. 9).")
+               "Vorbericht Kreisumlage; 2027 HH2027_ANL3 S. 3. Hebesätze 39/41/45 v. H. seit 2011 (HH2027_T1 S. 9; HH2027_ANL3 S. 2; T7 B150).")
     speichere("C-01", {
         "kreisumlage_mio": werte,
         "je_einwohner_uebrige_19_eur": {j: je_ew[str(j)]["uebrige19_je_ew"] for j in (2019, 2026, 2027)},
@@ -270,7 +270,7 @@ def c01(hebel, sz):
         "hebesatzpunkt_mio": punkt, "hebesatzpunkt_beleg": "[R] T19 S5 Hebel H3 (out/t19_hebel.csv)",
         "hebesatzpunkte_bis_pfad_2032_paket3": p3, "hebesatzpunkte_beleg": "[R] T19 S6",
         "hebesaetze_vh": {"steuerkraft_gewerbesteuer": 45, "uebrige_steuerkraft": 41, "schluesselzuweisungen": 39,
-                          "beleg": "HH2027_T1 S. 9; HH2027_ANL3 S. 2 (T7 B01–B03)"},
+                          "beleg": "HH2027_T1 S. 9; HH2027_ANL3 S. 2 (T7 B01–B03); unverändert seit 2011: T7 B150"},
     }, svg)
     return w
 

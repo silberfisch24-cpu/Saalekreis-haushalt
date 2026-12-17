@@ -8,13 +8,13 @@ quellenstand: original
 
 ## Kernaussage
 
-Fünf fehlende Unterlagen begrenzen die Analyse: der Jahresabschluss 2025, die Genehmigungsverfügungen 2020 bis 2025, die Unterlagen der Stadt Leuna, die Jahresrechnungsstatistik des Landes und die Niederschriften des Finanzausschusses ab August 2026. Ratsinfo, Landesrecht und die Seiten der Gemeinden sind aus der Arbeitsumgebung nicht erreichbar; Werte von dort sind über Christians Rechner erhoben und hier nur auf Stimmigkeit geprüft.
+Fünf fehlende Unterlagen begrenzen die Analyse: der Jahresabschluss 2025, die Genehmigungsverfügungen 2020 bis 2025, die Unterlagen der Stadt Leuna, die Jahresrechnungsstatistik des Landes und die Niederschriften des Finanzausschusses ab August 2026. Ratsinfo, Landesrecht und die Seiten der Gemeinden sind aus der Arbeitsumgebung nicht erreichbar; Werte von dort sind über einen Rechner außerhalb der Arbeitsumgebung erhoben und hier nur auf Stimmigkeit geprüft.
 
 ## Befund · Fragen · Chancen
 
 - Befund: Auflagen der Kommunalaufsicht sind nur für 2026 belegt (LVwA_GEN_HH2026); ob frühere Genehmigungen schon ein Konzept verlangten, ist offen (B-05).
 - Frage: 1. Bitte die Genehmigungsverfügungen 2020 bis 2025 und die Niederschriften des Finanzausschusses ab August 2026 bereitstellen.
-- Chance: Mit Christians Rechner online lassen sich Ratsinfo, Landesrecht und die Statistik nachholen; die Liste dafür führt Teil 0 (`0_massstab/VERTIEFUNG.md`).
+- Chance: Über einen Rechner außerhalb der Arbeitsumgebung lassen sich Ratsinfo, Landesrecht und die Statistik nachholen; die Liste dafür führt Teil 0 (`0_massstab/VERTIEFUNG.md`).
 
 <details><summary>Weitere Details</summary>
 

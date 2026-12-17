@@ -14,8 +14,7 @@ Das Gesetz verlangt ein Konsolidierungskonzept mit festem Ausgleichsjahr und bez
 
 Teil 3 ordnet in drei Stufen, was der Kreis muss, was das Land erwartet und was sich anderswo bewährt hat (3-01). Daraus folgen Leitlinien für die Haushaltsführung (3-02), die Steuerung (3-03) und Leistungen mit Rechtsanspruch (3-04); 3-05 beantwortet Einwände gegen das Konzept selbst. Die Kürzel in Klammern sind die Prüfmaßstäbe der Steckbriefe.
 
-![Je verbindlicher die Stelle, desto klarer die Forderung nach Konzept, Zahl, Beschluss und Bericht](grafiken/3-00_1.svg)
-Quelle: KVG LSA, KomHVO, MI-Hinweise HKK, LVwA 2024–2026, Landesrechnungshof; Einstufung [E].
+![Je verbindlicher die Stelle, desto klarer die Forderung nach Konzept, Zahl, Beschluss und Bericht](grafiken/3-00_1.svg)[^q1]
 
 <details><summary>Weitere Details</summary>
 
@@ -29,5 +28,8 @@ Quelle: KVG LSA, KomHVO, MI-Hinweise HKK, LVwA 2024–2026, Landesrechnungshof; 
 - Gesetz: § 98–100 KVG LSA, § 20, § 26 KomHVO (Wortlaut über Thread R).
 - Land: MI-Hinweise HKK 2024/2026; Pressemitteilungen des Landesverwaltungsamts zu 16 Haushaltsgenehmigungen 2024–2026; Landesrechnungshof Jahresberichte 2020–2024 Teil 3, Impulse 2026.
 - Anderswo: Rechnungshöfe Hessen, Niedersachsen, Sachsen, Rheinland-Pfalz; Kreise und Städte laut 3-02 bis 3-04.
+
+
+[^q1]: KVG LSA, KomHVO, MI-Hinweise HKK, LVwA-Genehmigungen 2024–2026, Landesrechnungshof Sachsen-Anhalt; Praxis anderer Kreise laut 3-02 bis 3-04; Einstufung [E].
 
 </details>

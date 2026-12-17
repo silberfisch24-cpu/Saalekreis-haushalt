@@ -20,7 +20,7 @@ Acht Wege, die naheliegen, tragen ein Konzept nicht: Sie verschieben das Problem
 5. **Nur freiwillige Leistungen kürzen:** Der Saalekreis gibt dort schon wenig aus; die Lücke liegt in den großen Blöcken. (GG3)[^5]
 6. **Rücklagen ohne Pfad:** Die Reserven von 38,4 Mio. € Anfang 2026 sind nach der Aufsicht Ende 2026 aufgebraucht. (GG2)[^6]
 7. **Prüfaufträge statt Beträge:** Abstrakte Prüfaufträge zählen nach den Hinweisen des Landes nicht als Maßnahme. (GG3)[^7]
-8. **Vorbeugung als Sparbeitrag 2028:** Sie wirkt, wenn überhaupt, erst nach Jahren; die Annahme dazu steht in Teil 6. (L6)[^8]
+8. **Vorbeugung als Sparbeitrag 2028:** Sie wirkt, wenn überhaupt, erst nach Jahren; die Annahme dazu steht in Teil 6 [E]. (L6)[^8]
 
 <details><summary>Weitere Details</summary>
 

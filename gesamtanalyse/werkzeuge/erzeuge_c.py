@@ -17,6 +17,8 @@ import sqlite3
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
 ROOT = Path(__file__).resolve().parents[2]
 GA = ROOT / "gesamtanalyse"
 ZIEL = GA / "C_risiken_szenarien"
@@ -28,11 +30,13 @@ T12 = ROOT / "analysen" / "konnexitaet" / "out"
 T19 = ROOT / "analysen" / "szenarien" / "out"
 SKRIPT = "gesamtanalyse/werkzeuge/erzeuge_c.py"
 
-# Farben und Schrift wie Atlas / DOKUPRAXIS §2 (gleich erzeuge_ab.py): blau/orange nur Richtung, grau Bezug/Plan
-INK, MUTED, GRID, GRAU = "#17211f", "#5b6b67", "#d5dedb", "#8d9b97"
-BLAU, ORANGE = "#2a6fb0", "#c84f00"
-BLAU_H, ORANGE_H, GRAU_H = "#d6e4f2", "#f6dcc9", "#e7ecea"
-FONT = "IBM Plex Sans, Arial, sans-serif"
+import grafik as g  # gemeinsame SVG-Bausteine (T20.V), Farben Atlas hell
+
+# Farben und Schrift aus werkzeuge/grafik.py (DOKUPRAXIS §2, Entscheidung T20 17.12.2026)
+INK, MUTED, GRID, GRAU = g.TEXT, g.GEDAEMPFT, g.RASTER, g.IST
+BLAU, ORANGE = g.GUT, g.SCHLECHT
+BLAU_H, ORANGE_H, GRAU_H = g.GUT_HELL, g.SCHLECHT_HELL, g.IST_HELL
+FONT = g.SCHRIFT
 
 FEHLER = []
 
@@ -115,93 +119,19 @@ def bloecke_th(th):
     return out
 
 
-# ------------------------------------------------------------------ SVG-Bausteine (Stil wie erzeuge_ab.py)
-def esc(t):
-    return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
-
-
-class Svg:
-    def __init__(self, titel, beschreibung, b=760, h=420):
-        self.b, self.h, self.teile = b, h, []
-        self.add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {b} {h}" width="{b}" height="{h}" '
-                 f'font-family="{FONT}" role="img" aria-labelledby="t d">')
-        self.add(f'<title id="t">{esc(titel)}</title>')
-        self.add(f'<desc id="d">{esc(beschreibung)}</desc>')
-        self.add(f'<rect width="{b}" height="{h}" fill="#ffffff"/>')
-        self.text(20, 28, titel, 17, INK, w=600)
-
-    def add(self, s):
-        self.teile.append(s)
-
-    def text(self, x, y, t, size=12, fill=INK, anchor="start", w=None):
-        fw = f' font-weight="{w}"' if w else ""
-        self.add(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" fill="{fill}" text-anchor="{anchor}"{fw}>'
-                 f'{esc(t)}</text>')
-
-    def linie(self, x1, y1, x2, y2, farbe=GRID, breite=1, strich=None):
-        d = f' stroke-dasharray="{strich}"' if strich else ""
-        self.add(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{farbe}" '
-                 f'stroke-width="{breite}"{d}/>')
-
-    def pfad(self, punkte, farbe, breite=2.5, strich=None):
-        d = f' stroke-dasharray="{strich}"' if strich else ""
-        pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in punkte)
-        self.add(f'<polyline points="{pts}" fill="none" stroke="{farbe}" stroke-width="{breite}"{d}/>')
-
-    def punkt(self, x, y, farbe, r=3.5):
-        self.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{farbe}"/>')
-
-    def rect(self, x, y, w, h, fill, stroke=None, strich=None, rx=2):
-        s = f' stroke="{stroke}" stroke-width="1.5"' if stroke else ""
-        d = f' stroke-dasharray="{strich}"' if strich else ""
-        self.add(f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0.5):.1f}" height="{max(h, 0.5):.1f}" rx="{rx}" '
-                 f'fill="{fill}"{s}{d}/>')
-
-    def quelle(self, *zeilen):
-        y = self.h - 12 - 15 * (len(zeilen) - 1)
-        for z in zeilen:
-            self.text(20, y, z, 11, MUTED)
-            y += 15
-
-    def schreibe(self, pfad):
-        pfad.parent.mkdir(parents=True, exist_ok=True)
-        pfad.write_text("\n".join(self.teile + ["</svg>"]) + "\n", encoding="utf-8")
-
-
-def achse_y(svg, vmin, vmax, schritt, oben, unten, links, rechts, einheit="Mio. EUR"):
-    y = lambda v: oben + (vmax - v) / (vmax - vmin) * (unten - oben)
-    t = int(vmin // schritt) * schritt
-    while t <= vmax + 1e-9:
-        svg.linie(links, y(t), rechts, y(t), MUTED if t == 0 else GRID, 1)
-        svg.text(links - 8, y(t) + 4, de(t, 0), 11, MUTED, "end")
-        t += schritt
-    svg.text(links - 8, oben - 12, einheit, 11, MUTED, "end")
-    return y
+# ------------------------------------------------------------------ SVG-Bausteine (werkzeuge/grafik.py)
+Svg, esc, achse_y = g.Svg, g.esc, g.achse_y
 
 
 def linien(svg, reihen, jahre, vmin, vmax, schritt, oben=70, unten=330, links=70, rechts=700):
-    """reihen: Liste (name, {jahr: wert}, farbe, strich, beschriftung_letzter)."""
-    y = achse_y(svg, vmin, vmax, schritt, oben, unten, links, rechts)
-    x = lambda j: links + (j - jahre[0]) / (jahre[-1] - jahre[0]) * (rechts - links)
-    for j in jahre:
-        svg.text(x(j), unten + 18, str(j), 11.5, INK, "middle")
-    belegt = []
-    for name, werte, farbe, strich, lab in reihen:
-        js = sorted(werte)
-        svg.pfad([(x(j), y(werte[j])) for j in js], farbe, 2.5, strich)
-        for j in js:
-            svg.punkt(x(j), y(werte[j]), farbe, 3)
-        if lab:
-            jl = js[-1]
-            yy = y(werte[jl]) + 4
-            while any(abs(yy - b) < 13 for b in belegt):
-                yy += 13
-            belegt.append(yy)
-            svg.text(x(jl) + 8, yy, f"{lab} {de(werte[jl])}", 11.5, farbe, "start", 600)
-    return x, y
+    """reihen: Liste (name, {jahr: wert}, farbe, strich, beschriftung_letzter) → g.linien."""
+    return g.linien(svg, [dict(name=lab or name, werte=w, farbe=f, strich=s, beschriftung="letzter" if lab else None)
+                          for name, w, f, s, lab in reihen],
+                    jahre, vmin, vmax, schritt, oben, unten, links, rechts)
 
 
 def legende(svg, x, y, eintraege):
+    """eintraege: Liste (name, farbe, strich) als Linien."""
     for name, farbe, strich in eintraege:
         svg.linie(x, y - 4, x + 22, y - 4, farbe, 3, strich)
         svg.text(x + 28, y, name, 11.5, INK)
@@ -500,7 +430,7 @@ def c08():
     pruefe("C-08 Maßnahmen Anlage 3", in_anlage, 13, 0)
     speichere("C-08", {
         "zuteilung_mio": 56.7, "eingeplant_2026_2030_mio": r1(sv), "frei_mio": r1(56.7 - sv), "massnahmen": n,
-        "massnahmen_beleg": "Konto 234600 in HH2027_T1 S. 106–112 13-mal; T10 V2 Kernaussage nennt 12 (Abschnitt 3.1: 12 von 13 in früheren Plänen)",
+        "massnahmen_beleg": "Konto 234600 in HH2027_T1 S. 106–112 13-mal; 12 davon in früheren Plänen (T10 V2 Abschnitt 3.1)",
         "beleg": "HH2027_T1 S. 94, Anlage 3 S. 106–112 (T10 V2, out/sv_massnahmen.csv) [R]",
         "kreditaufnahme_2026_gesenkt_mio": 9.6, "beleg_kredit": "HH2027_T1 S. 22 (T10 V2)",
     })

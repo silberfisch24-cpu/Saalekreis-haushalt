@@ -1,8 +1,8 @@
 # Überwachung Gesamtanalyse
 
-> T20.Q, Stand 17.12.2026, 16:30 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
+> T20.Q, Stand 17.12.2026, 15:55 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
 
-**Kernaussage:** Welle 1 und Teil A/B (#266, #270) sind gemergt. Teil C (#272), Kapitelanfänge A/B (#275) und Register §6 (#273) haben die Formprüfung bestanden und liegen bei P. Der Pilot Kultur (#268) wartet auf eine kleine Nachbesserung.
+**Kernaussage:** Welle 1, Teil A/B, Teil C und die Kapitelanfänge sind gemergt. Pilot Kultur (#268) und Register/Grafikmodul (#279) haben die Formprüfung bestanden und liegen bei P. Seit 17.12. prüft `pruefe_form.py` auch Grafiktitel im SVG und die Farbpalette aus `werkzeuge/grafik.py`.
 
 ## Statusampel der Pakete
 
@@ -15,11 +15,12 @@
 | T20.I Punkteliste | #264 | grün | gemergt |
 | T20.Q Qualität | #263 | grün | Prüfskript inkl. Regel 11, Protokolle, Überwachung |
 | T20.AB Teile A und B | #266 | grün | bestanden (837d592), bei P |
-| T20.D05 Pilot Kultur | #268 | gelb | kleine Nachbesserung: Ampel Breitband, Personennamen, main-Merge, Kopf Kapitelanfang, lose Dateien TH05 |
+| T20.D05 Pilot Kultur | #268 | grün | bestanden nach Nachbesserung (ab26894); vor Merge main + register.py |
 | T20 Dokupraxis §6 | #269 | grün | geprüft, Prüfskript angepasst |
-| T20.C Teil C | #272 | grün | bestanden nach Nachbesserung (fc94932), bei P |
-| T20.AB Kapitelanfänge A/B | #275 | grün | bestanden |
-| T20.V Register §6 | #273 | grün | bestanden |
+| T20.C Teil C | #272 | grün | gemergt |
+| T20.V Register Kapitelanfänge + Grafikmodul | #279 | grün | bestanden |
+| T20.AB Kapitelanfänge A/B | #275 | grün | gemergt |
+| T20.V Register §6 | #273 | grün | gemergt |
 | T20.Q Prüfskript §6 | #276 | grün | Kapitelanfänge aller Teile, lose Dateien |
 | T20 Dokupraxis §6 Kapitelanfänge | #277 | grün | bestanden |
 

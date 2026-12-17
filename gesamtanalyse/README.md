@@ -30,4 +30,6 @@
 
 **Register:** `python3 -I gesamtanalyse/werkzeuge/register.py` liest alle Dokumentköpfe und die Planliste und schreibt `register/punkte.csv`, `register/fragen.csv`, `register/STAND.md` (Zählung, Fehler). Mit `--pruefen` nur prüfen (Exit-Code 1 bei Fehlern oder veraltetem Register). Selbsttest: `werkzeuge/test_register.py`.
 
+**Grafiken:** alle Generatoren zeichnen mit `werkzeuge/grafik.py` (Atlasfarben, Ist durchgezogen/Plan gestrichelt, Lücken bleiben Lücken). Selbsttest: `werkzeuge/test_grafik.py`.
+
 **Stand 17.12.2026:** Grundgerüst angelegt, Welle 1 (T20.V, T20.Q, T20.0, T20.I) beauftragt. Register-Werkzeug bereit; Punkteliste folgt von T20.I. Aktueller Zählstand: `register/STAND.md`.

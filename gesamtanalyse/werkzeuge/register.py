@@ -139,6 +139,8 @@ def pruefe_namen(rel, k, fehler):
             fehler.append(f"{rel}: Kapitelanfang gehört direkt in den Ordner des Teils")
         elif als_text(k.get("id")) != kapitel_id(rel, teil):
             fehler.append(f"{rel}: id des Kapitelanfangs soll `{kapitel_id(rel, teil)}` sein")
+    elif re.fullmatch(r"(?:[0A-F]|D\d\d)-00", als_text(k.get("id"))):
+        fehler.append(f"{rel}: id {als_text(k.get('id'))} ist ein Kapitelanfang – Datei muss `{KAPITELANFANG}` heißen")
     elif teil == "D":
         th, prod = als_text(k.get("th")).zfill(2), als_text(k.get("produkt"))
         if len(rel.parts) != 3 or rel.parts[1] != f"TH{th}":
@@ -310,6 +312,7 @@ def zaehle(zeilen, feld, reihenfolge=None):
 
 def stand_md(zeilen, kap, fragen, fehler, hinweise):
     mit = [z for z in zeilen if z["datei"]]
+    sb = [z for z in mit if z["teil"] == "D" or z["rechtsbindung"]]      # Steckbriefe (DOKUPRAXIS §5)
     th = [z for z in zeilen if z["teil"] == "D"]
     L = ["# Register Gesamtanalyse – Stand",
          "",
@@ -324,8 +327,8 @@ def stand_md(zeilen, kap, fragen, fehler, hinweise):
          f"| Teil | {zaehle(zeilen, 'teil', ERLAUBT['teil'])} |",
          f"| Teilhaushalt (Teil D) | {zaehle(th, 'th')} |",
          f"| Status | {zaehle(zeilen, 'status', [STATUS_OFFEN] + ERLAUBT['status'])} |",
-         f"| Ampel (mit Steckbrief) | {zaehle(mit, 'ampel', ERLAUBT['ampel'])} |",
-         f"| Rechtsbindung (mit Steckbrief) | {zaehle(mit, 'rechtsbindung', ERLAUBT['rechtsbindung'])} |",
+         f"| Ampel (Dokumente mit Ampel) | {zaehle([z for z in mit if z['ampel']], 'ampel', ERLAUBT['ampel'])} |",
+         f"| Rechtsbindung (Steckbriefe: {len(sb)}) | {zaehle(sb, 'rechtsbindung', ERLAUBT['rechtsbindung'])} |",
          f"| Stufe | {zaehle(zeilen, 'stufe', ERLAUBT['stufe'])} |",
          "",
          "Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).",

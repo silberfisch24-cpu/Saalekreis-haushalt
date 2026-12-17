@@ -11,7 +11,7 @@
 
 ### T20.V – Ablage und Register der Gesamtanalyse
 - **Pfade:** `gesamtanalyse/README.md`, `gesamtanalyse/register/`, Ordnerstruktur (`.gitkeep`), `gesamtanalyse/werkzeuge/register.py`.
-- **Auftrag:** Hauptordner `gesamtanalyse/` dauerhaft in Ordnung halten. Einziger Thread, der Struktur, README und Register schreibt (Ausnahme: Erstbefüllung `register/punkte.csv` durch T20.I).
+- **Auftrag:** Hauptordner `gesamtanalyse/` dauerhaft in Ordnung halten. Einziger Thread, der Struktur und README schreibt. `register/*` ist reine Ausgabe von `register.py` (keine Handpflege); Planliste der Punkte ist `01_inventar/punkteliste.csv`. Sobald die Register-Automatik nach jedem Merge läuft (PR #311), committen Threads `register/*` nicht mehr mit.
   1. Skript `werkzeuge/register.py`: liest die YAML-Köpfe aller Steckbriefe und schreibt `register/punkte.csv` und `register/STAND.md` (Zählung je Teil/TH/Status/Ampel, Fragen gesammelt nach `register/fragen.csv`). Kein Wert von Hand.
   2. Nach jedem Merge einer Lieferung: Register neu erzeugen, README-Stand anpassen, tote Verweise und falsch abgelegte Dateien melden bzw. per PR korrigieren.
   3. Namensregeln durchsetzen: `D_einzelanalysen/THxx/<Produktnr>_<kurzname>.md`, Daten `…/daten/<id>.json`, Grafiken `…/grafiken/<id>_<n>.svg`.
@@ -20,7 +20,7 @@
 ### T20.Q – Qualität und Überwachung der Gesamtanalyse
 - **Pfade:** `gesamtanalyse/qa/`.
 - **Auftrag:** Dauerhafte Formprüfung und Überwachung, damit das Projekt nicht auseinanderläuft.
-  1. Jede Lieferung (PR) vor P gegen die Prüfliste `DOKUPRAXIS.md` Abschnitt 4 prüfen; Ergebnis als Protokoll `qa/<PR>_<id>.md` und kurzer PR-Kommentar (bestanden / Nachbesserung mit Punkten).
+  1. Aufbauphase (DOKUPRAXIS §9): je PR nur Logik und Konsistenz, ein Satz im PR, kein Protokoll; Formhinweise in `qa/ENDREDAKTION.md`; je abgenommenem Teil ein Querschnittslauf (nur Widersprüche). Volle Prüfliste §4 erst in der Endredaktion.
   2. Möglichst viel maschinell: Skript `qa/pruefe_form.py` (Kopf vollständig, Wortzahl, Anzahl Grafiken, offene Tabellen, Begriffe, Belegmuster). Läuft auch über alle bestehenden Steckbriefe.
   3. Querschnittsblick: gleiche Begriffe, Einstufungen und Ampeln über alle Pakete stimmig? Widersprüche zwischen Steckbriefen an T20.
   4. `qa/UEBERWACHUNG.md`: offene PRs, Pakete im Verzug, wiederkehrende Fehler. Bericht an T20 nur bei Aktivität.
@@ -34,7 +34,7 @@
   3. Kennzeichnen, was nur auf Suchauszügen beruht. Liste `VERTIEFUNG.md` der Volltexte, die nachzulesen sind, sobald Christians PC online ist (LRH LSA Kommunalbericht 2024, Beratende Äußerung 2020, MI-Hinweise HKK MBl. LSA 2024 S. 764, Stendal-Strategiekonzept, SRH Jahresbericht 2024 HzE, RH RLP Personalbedarf 2025). Vertiefung dann per Claude im Browser auf Christians PC.
 
 ### T20.I – Punkteliste der Gesamtanalyse
-- **Pfade:** `gesamtanalyse/01_inventar/`, Erstbefüllung `gesamtanalyse/register/punkte.csv`.
+- **Pfade:** `gesamtanalyse/01_inventar/` (Planliste `punkteliste.csv`); `register/` schreibt nur `register.py`. Abgeschlossen 17.12.2026.
 - **Auftrag:** Aus dem Inventar G0–G6 (alle 43 Threads + Projektchat; nur im Projektordner `/mnt/project-files/gesamtanalyse/`, wegen Chat-Zitaten nicht ins öffentliche Repo) und `00_steuerung/PUNKTE_ROH.md` die endgültige Liste der Diskussionspunkte.
   1. Jeder Punkt: ID, Teil (0/A–E), TH/Produkt falls zutreffend, Titel (≤ 6 Wörter), Fundstellen im Inventar, Paket (z. B. D05, D07, E).
   2. Dubletten zusammenführen, nichts verlieren: Abgleich, dass jeder Befund und jede offene Frage aus G1–G6 einem Punkt zugeordnet ist (`01_inventar/ABGLEICH.md`).

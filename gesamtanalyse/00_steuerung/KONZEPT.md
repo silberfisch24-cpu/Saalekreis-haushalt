@@ -55,7 +55,7 @@ gesamtanalyse/                 Hauptordner (Struktur: T20.V)
   README.md                    Einstieg, Stand (≤ 3 KB)
   00_steuerung/                KONZEPT, DOKUPRAXIS, VORLAGE_Steckbrief(_kurz), ENTSCHEIDUNGEN, STATUS
   0_massstab/  A_datenlage/  B_gesamtlage/  C_risiken_szenarien/
-  D_einzelanalysen/TH01 … TH09/  je Produkt <Produktnr>_<kurzname>.md + daten/<Produktnr>.json
+  D_einzelanalysen/TH01 … TH09/  je Produkt <Produktnr>_<kurzname>.md + daten/<id>.json
   E_querschnitt/               Themen, massnahmen.csv, fragen_verwaltung.csv
   F_gesamtdokument/            Zusammenführung, Kurzfassung
   register/                    punkte.csv (automatisch aus den Steckbrief-Köpfen erzeugt)

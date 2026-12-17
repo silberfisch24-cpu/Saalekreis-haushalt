@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Regressionstest für pruefe_form.py: python3 -I gesamtanalyse/qa/test_pruefe_form.py"""
+import contextlib
+import io
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pruefe_form as pf  # noqa: E402
+
+T = Path(__file__).resolve().parent / "testfaelle"
+fehlschlaege = []
+
+
+def lauf(wurzel):
+    korpus = pf.inhaltsdateien(wurzel)
+    codes = pf.lade_massstab(T / "gut/0_massstab/MASSSTAB.md")
+    bef = [pf.pruefe_datei(p, wurzel, pf.lade_begriffe(), codes, {}) for p in korpus]
+    pf.querschnitt(bef, korpus)
+    return {b.datei.name: b for b in bef}
+
+
+def erwarte(bedingung, text):
+    if not bedingung:
+        fehlschlaege.append(text)
+
+
+gut = lauf(T / "gut")
+b = gut["99999_testfall.md"]
+erwarte(not b.fehler, f"gut: unerwartete Fehler {b.fehler}")
+erwarte(b.info["kernsaetze"] == 3, f"gut: Kernaussage-Sätze {b.info['kernsaetze']} statt 3")
+erwarte(b.info["grafiken"] == 1, "gut: Grafik nicht erkannt")
+erwarte(pf.lade_massstab(T / "gut/0_massstab/MASSSTAB.md") == {"GG1", "GG3", "K1"}, "Maßstab-Kürzel falsch gelesen")
+erwarte(gut["MASSSTAB.md"].info.get("kapitel"), "Kapiteldokument nicht als solches erkannt")
+
+s = lauf(T / "schlecht")["99998_Testfall_schlecht.md"]
+texte = " | ".join(t for _, t in s.fehler)
+for erwartet in ["th „99“ muss zweistellig in Anführungszeichen", "id „D99-99997“ passt nicht", "titel",
+                 "rechtsbindung „Pflicht mit Ermessen“", "ampel „orange“", "hebel_real_mio (0.5) größer",
+                 "massstab leer", "Platzhalter", "Kernaussage hat 4 Sätze", "nicht als erster Abschnitt",
+                 "offene Tabelle", "keine Grafik", "Datendatei fehlt",
+                 "nicht nummeriert", "Belege", "Weitere Details", "Ablage"]:
+    erwarte(erwartet in texte, f"schlecht: Fehler „{erwartet}“ nicht erkannt")
+erwarte(any("Wertung ohne" in t for _, t in s.pruefen), "schlecht: Wertung ohne Kennzeichen nicht erkannt")
+
+# Satzzählung mit Abkürzungen und Datumsangaben
+for satz, n in [("Der Bedarf steigt um 1,2 Mio. EUR bis 2030 (HH 2027 S. 12). Das ist viel.", 2),
+                ("Laut Bescheid vom 17.12.2026 gilt z. B. § 5 Abs. 1 Nr. 2.", 1),
+                ("Erst Stufe 1. Dann folgt die 2. Stufe ab 2028.", 2)]:
+    erwarte(pf.saetze(satz) == n, f"Satzzählung „{satz}“: {pf.saetze(satz)} statt {n}")
+
+# Definitionstabelle in Teil 0 zulässig (DOKUPRAXIS §5), Kompositum mit Bindestrich kein Begriffsfehler
+erwarte(not any("Tabelle" in t for _, t in gut["MASSSTAB.md"].fehler), "Definitionstabelle in Teil 0 beanstandet")
+erwarte(not any("Best-Case" in t for _, t in gut["MASSSTAB.md"].fehler), "Kompositum Best-Case-Pfad beanstandet")
+
+# Regel 11: öffentliches Repo
+import tempfile  # noqa: E402
+with tempfile.TemporaryDirectory() as tmp:
+    f = Path(tmp) / "x.md"
+    f.write_text("Wie Erika Mustermann im Projektchat (cmsg_01Abc) sagte.\nNeutraler Satz.\n", encoding="utf-8")
+    funde = pf.pruefe_oeffentlich([f], pf.lade_oeffentlich())
+    stufen = [st for _, _, st, _, _ in funde]
+    erwarte(stufen.count("FEHLER") == 1 and "PRÜFEN" in stufen, f"Regel 11 nicht erkannt: {funde}")
+    erwarte(all(nr == 1 for _, nr, _, _, _ in funde), "Regel 11: neutrale Zeile beanstandet")
+    erwarte(not any("Personenname" in h for _, _, _, h, _ in funde), "Name in Steuerungsdatei beanstandet")
+    g = Path(tmp) / "0_massstab" / "y.md"
+    g.parent.mkdir()
+    g.write_text("Geschärft durch Erika Mustermann.\n", encoding="utf-8")
+    erwarte([st for _, _, st, _, _ in pf.pruefe_oeffentlich([g], pf.lade_oeffentlich())] == ["FEHLER"],
+            "Name in Inhaltsdokument nicht als FEHLER erkannt")
+
+if fehlschlaege:
+    print("FEHLGESCHLAGEN:\n- " + "\n- ".join(fehlschlaege))
+    sys.exit(1)
+print("Alle Prüfungen des Regressionstests bestanden.")

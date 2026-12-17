@@ -2,14 +2,14 @@
 
 > T20.Q, Stand 17.12.2026, 15:13 Uhr. Ampel siehe `README.md`. Quelle offene PRs: `ueberwache.py`.
 
-**Kernaussage:** Alle vier Lieferungen der Welle 1 sind formgeprüft und nachgebessert (#261, #262, #264; #260 ist Steuerung). Vor dem Merge müssen #261, #262 und #264 main nach #260 hereinmergen, sonst landen die Inventardateien mit Chat-Kennungen im öffentlichen Repo. Die Grundsatzfragen sind entschieden, offen sind nur noch kleine Nachbesserungen.
+**Kernaussage:** Alle vier Lieferungen der Welle 1 sind formgeprüft und nachgebessert (#261, #262, #264; #260 ist Steuerung). Alle drei Lieferungen sind bestanden und liegen bei P. Wer von #261 und #264 als Zweiter gemergt wird, muss main nachziehen und register.py neu laufen lassen. Die Grundsatzfragen sind entschieden, offen sind nur noch kleine Nachbesserungen.
 
 ## Statusampel der Pakete
 
 | Paket | PR | Ampel | Stand |
 |---|---|---|---|
 | T20 Grundgerüst | #260 | grün | gemergt (Squash), Inventar nur im Projektordner |
-| T20.V Register | #261 | gelb | bestanden; vor Merge main hereinmergen (Inventardateien im Branch) |
+| T20.V Register | #261 | grün | bestanden (a2a7fb9), bei P; Zweiter von #261/#264 zieht main nach + register.py |
 | T20.0 Maßstab | #262 | grün | bestanden (3b5ca54), bei P |
 | T20.I Punkteliste | #264 | grün | bestanden (2cf95b6), bei P |
 | T20.Q Qualität | #263 | grün | Prüfskript inkl. Regel 11, Protokolle, Überwachung |

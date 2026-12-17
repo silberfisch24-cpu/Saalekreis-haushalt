@@ -25,12 +25,12 @@ Erfolgreiche Konsolidierung war fast immer von außen getragen: ein Landesprogra
 
 ## Prüfmaßstäbe
 
-Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, und bewertet sie in Schritt 7. Alle Maßstäbe sind Einstufung [E] von T20.0. ◇ = Grundlage bisher nur als Suchauszug gelesen; ◆ = Gesetz, am Original geprüft (über R, `docs/06_RECHTSGRUNDLAGEN.md`).
+Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, und bewertet sie in Schritt 7. Alle Maßstäbe sind Einstufung [E] von T20.0. ◇ = Grundlage bisher nur als Suchauszug gelesen; ohne Zeichen = am Original geprüft (Gesetze über R, `docs/06_RECHTSGRUNDLAGEN.md`).
 
 **GG – Gute Haushaltsführung** (aus T18, Abschnitt 3)
 - **GG1 Ehrlich planen.** Fortschreibung nach Trend und bisherigem Prognosefehler, nicht nach Wunsch. ◇ LRH LSA
-- **GG2 Früh handeln.** Die Rücklage puffert Schwankungen und ersetzt keine Konsolidierung. ◆ § 23 Abs. 2 KomHVO
-- **GG3 Beziffern statt ankündigen.** Jede Maßnahme mit Betrag, Jahr und Verantwortlichem, dazu ein Gesamtpfad bis zum Ausgleich. ◆ § 100 KVG LSA, ◇ MI-Hinweise
+- **GG2 Früh handeln.** Die Rücklage puffert Schwankungen und ersetzt keine Konsolidierung. § 23 Abs. 2 KomHVO
+- **GG3 Beziffern statt ankündigen.** Jede Maßnahme mit Betrag, Jahr und Verantwortlichem, dazu ein Gesamtpfad bis zum Ausgleich. § 100 KVG LSA; ◇ MI-Hinweise
 - **GG4 Berichten.** Halbjährlich Ist gegen Pfad an den Kreistag. ◇ Hessen-Schutzschirm, LK Stendal
 - **GG5 Bedarf bemessen.** Stellen nach Bedarfswerten und optimierten Abläufen, nicht nach Fortschreibung. ◇ RH RLP, HRH
 - **GG6 Preis und Menge trennen.** Tarif gegen Stellenzahl, Entgelt je Fall gegen Fallzahl. ◇ SRH 2024
@@ -52,7 +52,7 @@ Jeder Steckbrief nennt im Kopf (`massstab:`) die Kürzel, gegen die er prüft, u
 - **J2 Pflegefamilie vor Heim.** Pflegekinderdienst stärken und um Pflegeeltern werben. ◇ LRH NI, Bielefeld
 - **J3 Entgelte und Auslastung verhandeln.** Am besten gemeinsam über den Landkreistag und den Rahmenvertrag nach § 78f SGB VIII. ◇ SRH 2017/2024
 - **J4 Ambulant vor stationär.** Heim durch ambulante Hilfen ersetzen, wo der Bedarf es erlaubt. ◇ LRH LSA 2006
-- **J5 ASD-Personal bemessen.** Genug Zeit für Hilfeplanung, damit teure Hilfen nicht aus Zeitmangel gewählt werden. ◆ § 79 Abs. 3 SGB VIII, ◇ gpaNRW
+- **J5 ASD-Personal bemessen.** Genug Zeit für Hilfeplanung, damit teure Hilfen nicht aus Zeitmangel gewählt werden. § 79 Abs. 3 SGB VIII; ◇ gpaNRW
 - **J6 Vorbeugung ist kein Sparbeitrag für 2028.** Frühe Hilfen und Sozialraum wirken, wenn überhaupt, erst nach Jahren. [KI] (T17)
 
 Wie die drei Rechtsbindungsstufen gemeint sind: `RECHTSBINDUNG.md`. Was am Original nachzulesen ist: `VERTIEFUNG.md`.

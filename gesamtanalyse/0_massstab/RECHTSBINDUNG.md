@@ -27,6 +27,6 @@ Belege: `docs/06_RECHTSGRUNDLAGEN.md` Abschnitt B.4 (Grundsicherung, § 46a SGB 
 
 **Lesehilfe Normwortlaut** (aus R, Abschnitt 0.3): „hat … zu“, „ist verpflichtet“, „haben Anspruch“ binden das Ob. Unbestimmte Begriffe wie „angemessen“ oder „erforderlich“ binden das Ob, setzen aber kein beziffertes Niveau; der Umfang gilt dann als gestaltbar.
 
-**Grenzfall, zu klären mit T20:** Hilfen zur Erziehung (36331). E-012 nennt sie „Pflicht ohne Spielraum“, weil der Rechtsanspruch nach § 27 SGB VIII den Umfang an den Einzelfallbedarf bindet. Nach der Regel vom 17.12. („1:1 durchgereicht“) sind sie **Pflicht mit Spielraum**: Ob und Bedarf sind fest, aber Hilfeform (Pflegefamilie oder Heim) und Entgelte (§§ 78a ff. SGB VIII, verhandelbar) bestimmen die Kosten. Vorschlag T20.0: Pflicht mit Spielraum, mit dem Zusatz „Rechtsanspruch, Hebel nur über Preis und Hilfeform“ (Maßstäbe GG10, J1–J4).
+**Hilfen zur Erziehung (36331): Pflicht mit Spielraum** (T20, 17.12.2026, nach Christians Regel „1:1 durchgereicht“; DOKUPRAXIS § 3). E-012 nannte sie „Pflicht ohne Spielraum“, weil der Rechtsanspruch nach § 27 SGB VIII den Umfang an den Einzelfallbedarf bindet. Die Kosten bestimmen aber Hilfeform (Pflegefamilie oder Heim) und Entgelte (§§ 78a ff. SGB VIII, verhandelbar). Zusatz im Steckbrief: „Rechtsanspruch, Hebel nur über Preis und Hilfeform“ (Maßstäbe GG10, J1–J4).
 
 </details>

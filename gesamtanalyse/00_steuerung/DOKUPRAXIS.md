@@ -1,0 +1,76 @@
+# Dokupraxis und Look and Feel – Gesamtanalyse
+
+> Verbindlich für jede Lieferung (freigegeben 17.12.2026). T20.Q prüft dagegen. Grundsatz: **KISS. Mehr ist nicht besser. Gute Grafik schlägt Tabelle.**
+
+## 1 Regeln für jedes Dokument
+
+1. **Eine Einheit, eine Aussage.** Oben die Kernaussage in höchstens 3 Sätzen. Wer nur die liest, hat das Wichtigste.
+2. **Längenbudget sichtbar:** voller Steckbrief ≤ 300 Wörter, Kurzsteckbrief ≤ 120, Kapitelanfang ≤ 150. Alles Weitere eingeklappt unter „Weitere Details“.
+3. **Grafik vor Tabelle.** Je Steckbrief 1, höchstens 2 Grafiken, die genau die Kernaussage zeigen. Tabellen nur als Beleg, eingeklappt.
+4. **Feste Bausteine statt Fließtext:** Kopfzeile (Rechtsbindung, Zuschussbedarf, Hebel realistisch/Best Case, Ampel), dann Befund, Fragen, Chancen als je 1–3 Punkte.
+5. **Zahlen nur einmal erzeugen.** Je Steckbrief eine Datendatei aus der DB; Text, Grafik und Register lesen dieselben Werte. Keine abgetippten Zahlen.
+6. **Kopf maschinenlesbar** (ID, TH, Produkt, Rechtsbindung, Ampel, Hebel, Status, Prüfstand). Daraus entstehen Register, Übersichten und Ampelbild automatisch.
+7. **Nichts doppelt.** Maßstäbe, Begriffe und Hintergründe stehen einmal (Teil 0, A) und werden verlinkt, nicht wiederholt.
+8. **Begriffe und Kennzeichen wie im Atlas** (Zuschussbedarf, Kernaussage, Weitere Details, [R] [E] [M] [KI]), ergänzt um die drei Rechtsbindungsstufen und Befund/Fragen/Chancen.
+9. **Fakt, Annahme, Bewertung getrennt**, jede Zahl mit Dokument und Seite.
+10. **Fragen an die Verwaltung** nummeriert und kurz; sie laufen automatisch in eine Fragenliste.
+
+## 2 Look and Feel des Gesamtdokuments
+
+**Ziel:** Jede Seite sieht gleich aufgebaut aus, wer eine Seite kennt, kennt alle. Ruhig, sachlich, wiedererkennbar (gleiche Schrift und Farben wie der Atlas).
+
+**Format:** PDF, A4 hoch, aus den Steckbrief-Dateien automatisch erzeugt (HTML → PDF), nicht von Hand gesetzt. Zwei Ausgaben aus derselben Quelle: **Gesamtdokument** (alle Teile, Anhang mit Belegen) und **Kurzfassung** fürs Gespräch (ca. 10 Seiten).
+
+**Fünf Seitentypen, sonst keine:**
+
+| Seitentyp | Aufbau |
+|---|---|
+| Titel / Auf einen Blick | 1 Seite: Kernaussage in 3 Sätzen, eine Grafik „Lücke bis 2032 und was sie schließt“ (Wasserfall), 5 wichtigste Befunde |
+| Kapitelanfang | ½ Seite: Worum es geht, unser Verständnis der Rechtsbindung (≤ 150 Wörter), Übersichtsgrafik des Kapitels |
+| Übersicht | 1 Seite: alle Punkte des Kapitels als Grafik (Zuschussbedarf gegen Hebel, Farbe = Rechtsbindung, Ampel) + Kurzliste |
+| Steckbrief | **genau 1 Seite** (Kurzsteckbrief ½ Seite), Raster unten |
+| Anhang | Tabellen, Schritte 1–8 im Detail, Belege, Fragenliste – hier dürfen Tabellen stehen |
+
+**Raster der Steckbrief-Seite:**
+```
+┌───────────────────────────────────────────────────────────────────────────────┐
+│ TH 05 · 26311 Musikschule                                        ● gelb       │
+│ [Pflicht mit Spielraum]  Zuschussbedarf 1,3 Mio.  Hebel 0,3 real / 0,6 best   │  Kopfleiste
+├───────────────────────────────────────────────────────────────────────────────┤
+│ Kernaussage (≤ 3 Sätze, fett)                                                 │
+│ [Grafik: Zuschussbedarf 2020–2030, Ist durchgezogen, Plan gestrichelt]        │
+├──────────────────────────┬──────────────────────────┬─────────────────────────┤
+│ Befund (1–3 Punkte)      │ Fragen an die Verwaltung │ Chancen (Best Case)     │
+├──────────────────────────┴──────────────────────────┴─────────────────────────┤
+│ Fußzeile: Quellen (Dok./Seite) · Prüfstand P · Verweis auf Maßstab Teil 0     │
+└───────────────────────────────────────────────────────────────────────────────┘
+```
+**Typografie:** IBM Plex Sans (Text), Plex Sans Condensed (Überschriften), Plex Mono nur für Zahlen in Tabellen – wie im Atlas.
+**Farben (feste Bedeutung):** Rechtsbindung als Kennfarbe der Kopfleiste (echte Pflicht grau, Pflicht mit Spielraum petrol, freiwillig violett); Ampel nur für die Bewertung; blau/orange nur für Richtung (günstig/ungünstig); grau für Bezug/Plan.
+**Grafikstil:** eine Grafikart je Aussage, immer gleich gezeichnet (Zeitreihe, Balken, Wasserfall, Punktwolke); Titel = Aussage („Zuschussbedarf verdoppelt sich bis 2030“), nicht Inhalt; Quelle unter jeder Grafik.
+**Kennzeichen:** [R] [E] [M] [KI] wie im Atlas, Belege als Fußzeile statt im Text.
+Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Piloten Kultur und wird von Christian abgenommen, bevor die übrigen Pakete starten. **Am Ende** wird das Ergebnis als eigener Bereich „Konsolidierung“ in den Atlas übernommen (gleiche Quelldateien, gleiche Optik; Veröffentlichung wie immer durch T2).
+
+
+## 3 Feste Begriffe
+
+| Begriff | Bedeutung |
+|---|---|
+| echte Pflicht / Pflicht mit Spielraum / freiwillig | Rechtsbindung in drei Stufen. **Maßgebliche Definition und Abgrenzung (auch Rechtsansprüche wie HzE): `0_massstab/RECHTSBINDUNG.md`** |
+| Zuschussbedarf | negatives Ergebnis nach ILV (Zeile 25), wie im Atlas |
+| Hebel realistisch / Best Case | Wirkung in Mio. EUR je Jahr ab Startjahr; realistisch = ohne Rechtsänderung und ohne Leistungsabbau bei echten Pflichten; Best Case = alle gestaltbaren Spielräume genutzt |
+| Befund / Fragen / Chancen | Was ist (Fakt + Bewertung) / was die Verwaltung beantworten muss / was im besten Fall erreichbar ist und wie wir uns einbringen |
+| ◇ | Aussage beruht nur auf Suchauszug, Volltext nicht gelesen (wird bei Vertiefung entfernt). Ohne Zeichen = am Original geprüft |
+| Ampel | grün = kein Handlungsbedarf · gelb = prüfen/nachsteuern · rot = deutlicher Handlungsbedarf |
+
+## 4 Prüfliste T20.Q (je Lieferung)
+
+1. Kopf vollständig und gültig (Vorlage). 2. Kernaussage ≤ 3 Sätze. 3. Längenbudget eingehalten. 4. Höchstens 2 Grafiken, Grafiktitel = Aussage, keine offene Tabelle außer im Anhang. 5. Begriffe und Kennzeichen wie oben. 6. Jede Zahl mit Dokument und Seite oder [R]/[M] mit Rechenweg in den Details. 7. Fakt/Annahme/Bewertung getrennt. 8. Verweis auf Maßstab Teil 0. 9. Nichts doppelt (Verweis statt Wiederholung). 10. Fragen nummeriert.
+
+## 5 Kopf, Ausnahmen, Quellenstand (T20, 17.12.2026)
+
+- **Steckbrief** = Datei in Teil D oder mit Kopffeld `rechtsbindung`; voller Kopf laut Vorlage Pflicht.
+- **Kapiteldokument** (Teil 0, A, B, C, E, F): Mindestkopf `id`, `teil`, `titel`, `status`.
+- **Definitionstabellen** (Begriffe, Kürzel, Stufen) dürfen in Teil 0 und an Kapitelanfängen offen stehen (Ausnahme von Regel 4), höchstens eine je Dokument.
+- **Optionales Kopffeld `quellenstand`:** `original` | `teilweise` | `suchauszug`. Bei `teilweise`/`suchauszug` sind die betroffenen Aussagen mit ◇ markiert.
+- **Hilfsskripte** gehören nach `werkzeuge/`, nicht neben Grafiken.

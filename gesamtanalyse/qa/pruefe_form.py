@@ -834,6 +834,11 @@ def main(argv=None):
 
     massstab = wurzel / "0_massstab" / "MASSSTAB.md"
     codes = lade_massstab(massstab)
+    # Kürzel aus dem Einleitungsteil (z. B. GP1–GP6 in Teil 5): fett gesetzte Absatz- oder Listenanfänge „**GP1 …**“
+    for d in sorted((wurzel / "0_einleitung").glob("*/*.md")) if (wurzel / "0_einleitung").exists() else []:
+        neu = set(re.findall(r"^\s*(?:[-*]\s+)?\*\*([A-Z]{1,3}\d{1,2})\b", d.read_text(encoding="utf-8"), flags=re.M))
+        if neu:
+            codes = (codes or set()) | neu
     t5 = {}
     t5_pfad = REPO / "data" / "aufgabenart.csv"
     if t5_pfad.exists():

@@ -12,10 +12,12 @@ Fünf fehlende Unterlagen begrenzen die Analyse: der Jahresabschluss 2025, die G
 
 ## Befund · Fragen · Chancen
 
-- Befund: Auflagen der Kommunalaufsicht sind nur für 2026 belegt (LVwA_GEN_HH2026); ob frühere Genehmigungen schon ein Konzept verlangten, ist offen (B-05).
+- Befund: Auflagen der Kommunalaufsicht sind nur für 2026 belegt[^q1]; ob frühere Genehmigungen schon ein Konzept verlangten, ist offen (B-05).
 - Befund: Das Ist eines Jahres steht in der Vorjahresspalte des Plans zwei Jahre später. Teil I 2021 und 2022 enthält keine Produktpläne, vom Plan 2024 liegt nur die Kurzfassung vor (Budgetebene). Darum gibt es das Ist je Produkt nur für 2018, 2021, 2023, 2024 und 2025 (2025 vorläufig); 2019, 2020 und 2022 sind nur je Budget und gesamt belegt.
 - Frage: 1. Bitte die Genehmigungsverfügungen 2020 bis 2025 und die Niederschriften des Finanzausschusses ab August 2026 bereitstellen.
 - Chance: Über einen Rechner außerhalb der Arbeitsumgebung lassen sich Ratsinfo, Landesrecht und die Statistik nachholen; die Liste dafür führt Teil 0 (`0_massstab/VERTIEFUNG.md`).
+
+[^q1]: LVwA_GEN_HH2026.
 
 <details><summary>Weitere Details</summary>
 

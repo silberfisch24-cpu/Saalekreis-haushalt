@@ -10,16 +10,15 @@ quellenstand: original
 
 ## Kernaussage
 
-Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die übrigen Bereiche im Ist 2020–2025 hatten, fehlen 2028 62,4, 2030 84,8 und 2032 118,1 Mio. EUR statt 40,5, 48,0 und 54,6 Mio. EUR laut Plan [R] (T19 S3; Plan HH2027_T1 S. 120). Im ungünstigen Fall c (Leuna dauerhaft 20 Mio. EUR weniger Gewerbesteuer, übrige Gemeinden −5 %) sind es 2032 133,2 Mio. EUR [M]. Das Eigenkapital ist damit schon Ende 2029 aufgebraucht, ein Jahr früher als nach Plan [R] (T19 S4).
+Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die übrigen Bereiche im Ist 2020–2025 hatten, fehlen 2028 62,4, 2030 84,8 und 2032 118,1 Mio. EUR statt 40,5, 48,0 und 54,6 Mio. EUR laut Plan [R][^q1]. Im ungünstigen Fall c (Leuna dauerhaft 20 Mio. EUR weniger Gewerbesteuer, übrige Gemeinden −5 %) sind es 2032 133,2 Mio. EUR [M]. Das Eigenkapital ist damit schon Ende 2029 aufgebraucht, ein Jahr früher als nach Plan [R][^q2].
 
-![Mit dem bisherigen Kostenwachstum steigt das Defizit bis 2032 auf 118 Mio. EUR](grafiken/C-10_1.svg)
-Quelle: Plan HH2027_T1 S. 120; korrigierte Planung und Ausgleichspfad T19 S3/S4b [R][M].
+![Mit dem bisherigen Kostenwachstum steigt das Defizit bis 2032 auf 118 Mio. EUR](grafiken/C-10_1.svg)[^q3]
 
 ## Befund
 
-- Der Plan rechnet mit einer Bremse, die es im Ist nie gab [KI]: Personal +2,1 % statt +5,9 % im Jahr, die übrigen Bereiche sinken ab 2028 (T19 S1). Vom Abstand 2029 entfallen 16,0 Mio. EUR auf die übrigen Bereiche, 6,3 auf Personal, 4,8 auf Soziales und 3,0 auf Jugend [R] (T19 S3).
+- Der Plan rechnet mit einer Bremse, die es im Ist nie gab [KI]: Personal +2,1 % statt +5,9 % im Jahr, die übrigen Bereiche sinken ab 2028[^q4]. Vom Abstand 2029 entfallen 16,0 Mio. EUR auf die übrigen Bereiche, 6,3 auf Personal, 4,8 auf Soziales und 3,0 auf Jugend [R][^q5].
 - Gegenbewegung: Das Ist lag 2019–2025 im Mittel 11,7 Mio. EUR besser als der Plan (T15), vor allem durch nicht verausgabte Mittel; das Polster schrumpft seit 2024 und ist nicht eingerechnet [R].
-- Unsicherheit: Schreibt man die übrigen Bereiche wie im Plan fort, sind die Fehlbeträge 2028 rund 9 und 2032 rund 22 Mio. EUR kleiner; am Bild ändert das nichts [R] (T19 S3).
+- Unsicherheit: Schreibt man die übrigen Bereiche wie im Plan fort, sind die Fehlbeträge 2028 rund 9 und 2032 rund 22 Mio. EUR kleiner; am Bild ändert das nichts [R][^q5].
 
 ## Fragen an die Verwaltung
 
@@ -29,6 +28,12 @@ Quelle: Plan HH2027_T1 S. 120; korrigierte Planung und Ausgleichspfad T19 S3/S4b
 ## Chancen (Best Case)
 
 - Eine Finanzplanung nach Trend und bisherigem Prognosefehler macht den vollen Konsolidierungsbedarf sichtbar und schützt vor späten Nachträgen (GG1 in Teil 0) [KI]. Was die Lücke schließt, zeigt C-11.
+
+[^q1]: T19 S3; Plan HH2027_T1 S. 120.
+[^q2]: T19 S4.
+[^q3]: Plan HH2027_T1 S. 120; korrigierte Planung und Ausgleichspfad T19 S3/S4b [R][M].
+[^q4]: T19 S1.
+[^q5]: T19 S3.
 
 <details><summary>Weitere Details</summary>
 

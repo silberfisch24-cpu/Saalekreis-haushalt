@@ -24,7 +24,7 @@ Quelle: HH2027_ANL3_ANH2 S. 1 (Salden der Gemeinden 2019–2027); HH2027_ANL3 S.
 
 **4. Verfahren (formelle Grenze).** Vor dem Beschluss muss der Kreistag den Finanzbedarf jeder Gemeinde in Zahlen kennen, mit aktuellen Daten für das Festsetzungsjahr; fehlt das, ist der Umlagesatz unwirksam, auch wenn er in der Sache vertretbar wäre.[^7] Eine förmliche Anhörung ist nicht vorgeschrieben, die Gemeinden sind aber spätestens drei Wochen vor einer erstmaligen Festsetzung höherer Sätze zu unterrichten; höhere Sätze im laufenden Jahr nur bis 31. Mai.[^8] Der höchste Satz darf den niedrigsten um höchstens ein Drittel übersteigen (heute 45 zu 39) [R].[^8]
 
-**Gegendruck nach oben.** Die Grenze wirkt nicht nur gegen eine Erhöhung. Der Kreis muss sein Defizit so gering wie möglich halten und darf die Umlage bis an die Leistungsfähigkeit der Gemeinden ausschöpfen; er muss sich nicht selbst verschulden, damit alle Gemeinden ausgleichen.[^3] Das Land darf im Finanzausgleich unterstellen, dass die Kreise ihre Umlagemöglichkeiten nutzen.[^9] Kredite sind nur zulässig, wenn keine andere Finanzierung möglich ist [R].[^2] Die Aufsicht verlangt bereits ein Konsolidierungskonzept spätestens mit dem Haushalt 2027 und prüft jede Kreditermächtigung gesondert nach §§ 108, 99 KVG LSA [R].[^10] Ein dauerhaft defizitärer Kreis mit unveränderten Sätzen seit 2011 (HH2027_ANL3 S. 2) muss deshalb begründen, warum er die Umlage nicht erhöht; der Spielraum nach oben ist rechtlich größer als 10 Punkte [KI].
+**Gegendruck nach oben.** Die Grenze wirkt nicht nur gegen eine Erhöhung. Der Kreis muss sein Defizit so gering wie möglich halten und darf die Umlage bis an die Leistungsfähigkeit der Gemeinden ausschöpfen; er muss sich nicht selbst verschulden, damit alle Gemeinden ausgleichen.[^3] Das Land darf im Finanzausgleich unterstellen, dass die Kreise ihre Umlagemöglichkeiten nutzen.[^9] Kredite sind nur zulässig, wenn keine andere Finanzierung möglich ist [R].[^2] Die Aufsicht verlangt bereits ein Konsolidierungskonzept spätestens mit dem Haushalt 2027 und prüft jede Kreditermächtigung gesondert nach §§ 108, 99 KVG LSA [R].[^10] Die Praxis des Landesverwaltungsamts 2026 zeigt beide Seiten: Es genehmigte Erhöhungen, wenn der Kreis die Interessen der Gemeinden erkennbar abgewogen hatte (Salzlandkreis von 36,65 auf 38,22 %, Harz von 38,9 auf 40,5 %, Burgenlandkreis differenziert), und verband defizitäre Haushalte regelmäßig mit einer Haushaltssperre mit beziffertem Verbesserungsziel [R].[^12] Die Sätze anderer Kreise sind dabei kein Maßstab für den Saalekreis.[^5] Ein dauerhaft defizitärer Kreis mit unveränderten Sätzen seit 2011 (HH2027_ANL3 S. 2) muss deshalb begründen, warum er die Umlage nicht erhöht; der Spielraum nach oben ist rechtlich größer als 10 Punkte [KI].
 
 ## Was das für „nie über 10 Punkte“ heißt
 
@@ -75,6 +75,7 @@ Die Abwägung zum Haushalt 2027 stützt sich auf die Rechtsprechung von BVerwG u
 | LVerfG LSA, Urt. v. 21.01.2025 – LVG 6/23 | Kreisumlage als Instrument des Finanzausgleichs | Original |
 | LVerfG LSA, Beschl. v. 19.08.2025 – LVG 17/24 | keine erzwungene Erhöhung der Kreisumlage über Abundanzumlage | Original |
 | Genehmigungsverfügung LVwA zum HH 2026 | Konsolidierungskonzept, Kreditprüfung | Original |
+| Mitteilungen LVwA 2026 (Salzlandkreis, Harz, Burgenlandkreis) | genehmigte Erhöhungen mit Abwägung, Sperren mit Ziel | Original |
 | OVG LSA 4 L 93/22, 4 L 272/23, 4 L 239/21, 4 L 20/25 | Aktualität der Daten, Jährlichkeit, Heilung | nur Fundstelle ◇ |
 
 ### Fragen an die Verwaltung
@@ -97,3 +98,4 @@ Die Abwägung zum Haushalt 2027 stützt sich auf die Rechtsprechung von BVerwG u
 [^9]: LVerfG LSA, Urt. v. 21.01.2025 – LVG 6/23, Rn. 97–99.
 [^10]: Genehmigungsverfügung des Landesverwaltungsamts zum Haushalt 2026, S. 2–3 und 7.
 [^11]: Wert eines Hebesatzpunkts je Jahr aus Teil 6 Grundannahmen (Szenario a, Einnahmen wie bisher): 2028 2,56, 2030 3,02, 2032 3,26 Mio. EUR; dieselbe Reihe wie in den Teilen 1, 2 und C.
+[^12]: Landesverwaltungsamt Sachsen-Anhalt, Pressemitteilungen 22/2026 (26.01.2026, Salzlandkreis) und 78/2026 (08.05.2026, Burgenlandkreis); Mitteilung vom 12.05.2026 (Landkreis Harz).

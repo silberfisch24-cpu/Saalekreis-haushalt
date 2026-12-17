@@ -28,7 +28,7 @@ Quelle: Ist T9 A5 (Jahresabschlüsse 2021–2024, HH2027_T1 S. 122), Plan S. 122
 
 ## Chancen (Best Case)
 
-- Der Saldo der laufenden Verwaltung folgt dem Jahresergebnis; jede Ergebnisverbesserung wirkt fast eins zu eins auf die Liquidität [KI]. Ein halbjährlicher Liquiditätsbericht an den Finanzausschuss macht den Zeitpunkt sichtbar (GG4 in [Teil 0](../0_massstab/MASSSTAB.md)).
+- Der Saldo der laufenden Verwaltung folgt dem Jahresergebnis; jede Ergebnisverbesserung wirkt fast eins zu eins auf die Liquidität [KI]. Ein unterjähriger Liquiditätsbericht an den Finanzausschuss, sofort bei wesentlicher Verschlechterung, macht den Zeitpunkt sichtbar (GG4 in [Teil 0](../0_massstab/MASSSTAB.md)).
 
 <details><summary>Weitere Details</summary>
 

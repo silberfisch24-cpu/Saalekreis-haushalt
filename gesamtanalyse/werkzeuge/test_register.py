@@ -69,6 +69,12 @@ def main():
         for n in ("grafiken/D05-kapitel_1.svg", "daten/D05-REST.json", "daten/D05-kapitel.json"):
             schreibe(th / n, "{}")
         schreibe(th / "hebel_regeln.csv", "a\n")
+        schreibe(ga / "0_einleitung" / "3_leitlinien" / "00_kapitelanfang.md",
+                 "---\nid: 3-00\nteil: 3\ntitel: Leitlinien\nstatus: Entwurf\n---\n")
+        schreibe(ga / "0_einleitung" / "3_leitlinien" / "leitlinien.md",
+                 "---\nid: 3-01\nteil: 3\ntitel: Leitlinien\nstatus: Entwurf\n---\n")
+        schreibe(ga / "0_einleitung" / "2_zielsetzung" / "falsch.md",
+                 "---\nid: 5-01\nteil: 5\ntitel: Prinzip\nstatus: Entwurf\n---\n")
         schreibe(ga / "B_gesamtlage" / "kapitel.md", "---\nid: B-00\nteil: B\ntitel: Lage\nstatus: Entwurf\n---\n")
         schreibe(ga / "A_datenlage" / "00_kapitelanfang.md", "---\nid: A-01\nteil: A\ntitel: Daten\nstatus: Entwurf\n---\n")
         schreibe(th / "26311_musikschule.md",
@@ -88,8 +94,8 @@ def main():
 
         zeilen, kap, fragen, fehler, hinweise = register.baue(ga)
         ids = {z["id"]: z for z in zeilen}
-        check(set(ids) == {"D05-26311", "D05-25211", "D05-27111", "D05-REST", "0-massstab", "0-vertiefung", "B-00"}, f"Punkte {sorted(ids)}")
-        check([z["id"] for z in kap] == ["A-01", "D05-00"], f"Kapitelanfänge getrennt: {kap}")
+        check(set(ids) == {"D05-26311", "D05-25211", "D05-27111", "D05-REST", "0-massstab", "0-vertiefung", "B-00", "3-01", "5-01"}, f"Punkte {sorted(ids)}")
+        check([z["id"] for z in kap] == ["3-00", "A-01", "D05-00"], f"Kapitelanfänge getrennt: {kap}")
         check(ids["D05-REST"]["status"] == "QA" and ids["D05-REST"]["datei"].endswith("00_kapitelanfang.md#weitere-details"),
               f"Sammelzeile im Kapitelanfang: {ids['D05-REST']}")
         check(ids["D05-26311"]["hebel_voll"] == "2032", "hebel_voll")
@@ -98,6 +104,10 @@ def main():
         check(any("A_datenlage/00_kapitelanfang.md: id des Kapitelanfangs soll `A-00`" in f for f in fehler), "Kapitel-ID")
         check(any("hebel_voll 2035" in f for f in fehler), "hebel_voll > 2032 erkannt")
         check(any("kapitel.md: id B-00 ist ein Kapitelanfang" in f for f in fehler), "Kapitelanfang falsch benannt")
+        check("3-01" in ids and ids["3-01"]["teil"] == "3", "Einleitungsteil 3 im Register")
+        check([z["id"] for z in kap][0] == "3-00", f"Kapitelanfang 3-00 zuerst: {kap}")
+        check(not any("leitlinien.md" in f or "3_leitlinien/00_kapitelanfang" in f for f in fehler), f"Teil 3 ohne Fehler: {fehler}")
+        check(any("falsch.md: teil 5 gehört nach `0_einleitung/5_grundprinzipien/`" in f for f in fehler), "Teil 5 falsch abgelegt")
         check(any("hebel_regeln.csv: gehört nach `daten/`" in f for f in fehler), "lose Datei in TH erkannt")
         check(ids["0-massstab"]["quellenstand"] == "suchauszug", "quellenstand")
         check(not any("MASSSTAB.md: Kopffeld" in f for f in fehler), f"Kapiteldokument braucht nur Mindestkopf: {fehler}")
@@ -116,7 +126,7 @@ def main():
         check("Verweis `fehlt.md` ins Leere" in text, "toter Verweis erkannt")
         check(not any("26311_musikschule" in f for f in fehler), f"korrekter Steckbrief ohne Fehler: {fehler}")
         md = register.stand_md(zeilen, kap, fragen, fehler, hinweise)
-        check("7 Punkte im Register" in md, "STAND.md Zählung")
+        check("9 Punkte im Register" in md, "STAND.md Zählung")
     print("register.py Selbsttest:", "ok" if ok else "FEHLGESCHLAGEN")
     return 0 if ok else 1
 

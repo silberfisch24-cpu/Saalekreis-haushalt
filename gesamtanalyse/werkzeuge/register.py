@@ -35,7 +35,7 @@ PFLICHT_KAPITEL = ["id", "teil", "titel", "status"]
 BILDER = {".svg", ".png", ".jpg", ".jpeg", ".webp"}
 
 ERLAUBT = {
-    "teil": ["0", "A", "B", "C", "D", "E", "F"],
+    "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "D", "E", "F"],
     "rechtsbindung": ["echte Pflicht", "Pflicht mit Spielraum", "freiwillig"],
     "ampel": ["grün", "gelb", "rot"],
     "status": ["Entwurf", "QA", "P", "gemergt", "abgenommen"],
@@ -46,7 +46,10 @@ STATUS_OFFEN = "geplant"                   # nur im Register: Punkt geplant, Dok
 NICHT_DURCHSUCHEN = {"00_steuerung", "01_inventar", "register", "qa", "werkzeuge"}
 KAPITELANFANG = "00_kapitelanfang.md"
 HORIZONT = 2032                            # Zielhorizont der Konsolidierung
-TEILE_ORDNER = {"0": "0_massstab", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien",
+EINLEITUNG = {"1": "1_problemstellung", "2": "2_zielsetzung", "3": "3_leitlinien", "4": "4_handlungsrahmen",
+              "5": "5_grundprinzipien", "6": "6_grundannahmen"}         # Einleitungsteil 1–6 (Christian 17.12.2026)
+REIHENFOLGE = "1234560ABCDEF"
+TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien",
                 "D": "D_einzelanalysen", "E": "E_querschnitt", "F": "F_gesamtdokument"}
 
 
@@ -130,16 +133,16 @@ def pruefe_namen(rel, k, fehler):
     """Namensregeln aus AUFTRAEGE.md (T20.V Punkt 3)."""
     teil = als_text(k.get("teil"))
     soll = TEILE_ORDNER.get(teil)
-    if soll and rel.parts[0] != soll:
+    if soll and not rel.as_posix().startswith(soll + "/"):
         fehler.append(f"{rel}: teil {teil} gehört nach `{soll}/`")
     if ist_kapitelanfang(rel):
         if teil == "D" and (len(rel.parts) != 3 or not rel.parts[1].startswith("TH")):
             fehler.append(f"{rel}: Kapitelanfang gehört nach `D_einzelanalysen/THxx/`")
-        elif teil != "D" and len(rel.parts) != 2:
+        elif teil != "D" and soll and len(rel.parts) != len(soll.split("/")) + 1:
             fehler.append(f"{rel}: Kapitelanfang gehört direkt in den Ordner des Teils")
         elif als_text(k.get("id")) != kapitel_id(rel, teil):
             fehler.append(f"{rel}: id des Kapitelanfangs soll `{kapitel_id(rel, teil)}` sein")
-    elif re.fullmatch(r"(?:[0A-F]|D\d\d)-00", als_text(k.get("id"))):
+    elif re.fullmatch(r"(?:[0-6A-F]|D\d\d)-00", als_text(k.get("id"))):
         fehler.append(f"{rel}: id {als_text(k.get('id'))} ist ein Kapitelanfang – Datei muss `{KAPITELANFANG}` heißen")
     elif teil == "D":
         th, prod = als_text(k.get("th")).zfill(2), als_text(k.get("produkt"))
@@ -289,9 +292,9 @@ def baue(ga=GA):
 
     def sortkey(pid):
         z = punkte[pid]
-        return ("0ABCDEF".find(z["teil"]) if z["teil"] in "0ABCDEF" and z["teil"] else 9, z["th"], z["produkt"], pid)
+        return (REIHENFOLGE.find(z["teil"]) if z["teil"] and z["teil"] in REIHENFOLGE else 99, z["th"], z["produkt"], pid)
     zeilen = [punkte[i] for i in sorted(punkte, key=sortkey)]
-    kap = [kapitel[i] for i in sorted(kapitel, key=lambda i: ("0ABCDEF".find(kapitel[i]["teil"][:1] or "-"), i))]
+    kap = [kapitel[i] for i in sorted(kapitel, key=lambda i: (REIHENFOLGE.find(kapitel[i]["teil"][:1] or "-"), i))]
     fehler += fremde_in_grafiken(ga) + pruefe_th_ordner(ga) + tote_verweise(ga)
     return zeilen, kap, fragen, fehler, hinweise
 

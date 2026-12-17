@@ -291,7 +291,11 @@ def main():
     (HIER / "punkteliste.csv").write_text(csv_text(LISTE_SPALTEN, punkte), encoding="utf-8")
     reg = [{s: p.get(s, "") for s in ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen"]}
            for p in punkte]
-    (GA / "register" / "punkte.csv").write_text(csv_text(REG_SPALTEN, reg), encoding="utf-8")
+    # Nur Erstbefüllung: Danach ist register/punkte.csv verbindlich und wird von register.py gepflegt.
+    # Ein Überschreiben hier würde die Titel aus den Steckbriefen zurücksetzen (Drift im Prüf-Gate, T2 17.12.).
+    ziel = GA / "register" / "punkte.csv"
+    if not ziel.exists():
+        ziel.write_text(csv_text(REG_SPALTEN, reg), encoding="utf-8")
     (HIER / "grafiken").mkdir(exist_ok=True)
     bild, titel = svg(zaehl)
     (HIER / "grafiken" / "punkte_je_teil.svg").write_text(bild, encoding="utf-8")

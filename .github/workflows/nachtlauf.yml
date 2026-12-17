@@ -46,7 +46,7 @@ jobs:
       - name: Werkzeuge
         run: |
           sudo apt-get update -q && sudo apt-get install -yq poppler-utils
-          pip install -q pdfplumber==0.11.10
+          pip install -q pdfplumber==0.11.10 pyyaml==6.0.3  # pyyaml: gesamtanalyse/qa/pruefe_form.py
           npm install -g playwright@1.63.0
           npx playwright install --with-deps chromium
       - name: Prüfen

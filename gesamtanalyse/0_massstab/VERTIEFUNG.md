@@ -8,7 +8,7 @@ quellenstand: teilweise
 
 # Vertiefung: Volltexte am Original nachgelesen
 
-**Stand 17.12.2026.** Gelesen per Browser auf dem Rechner des Auftraggebers. 7 von 10 Volltexten und die KomHVO LSA sind geprüft; die ◇-Zeichen in `MASSSTAB.md` sind danach umgestellt. Offen bleiben 6, 7 und 10; sie stützen nur GG5, K2, K4 und K6, die als Prüfrichtung weiter gelten.
+**Stand 17.12.2026.** Gelesen per Browser auf dem Rechner des Auftraggebers. 7 von 10 Volltexten und die KomHVO LSA sind geprüft; die ◇-Zeichen in `MASSSTAB.md` sind danach umgestellt. Nr. 6, 7 und 10 hat T23 nachgeprüft (Stand in der Tabelle).
 
 | Nr. | Quelle | Stand | Was der Volltext trägt (Fundstelle) |
 |---|---|---|---|
@@ -17,11 +17,11 @@ quellenstand: teilweise
 | 3 | LRH LSA, Sonderbericht Kommunalfinanzen 2020 | geprüft | S. 29 Kassenkredite für Tilgung „rechtswidrige Praxis“; S. 39 Instrumente (KLR, Controlling und Berichtswesen, Vergleichsringe, Umsetzung von Prüfergebnissen); S. 42 Produktkritik mit KLR. |
 | 4 | LK Stendal, Vorlage 767/2023, Strategiekonzept Kostensenkung Jugendhilfe | geprüft | Externe Personalbemessung nach § 79 Abs. 3 SGB VIII, integriertes Fach- und Finanzcontrolling, Überprüfung nach 5 Jahren mit Bericht an den Kreistag; Steuerung „allein über die Prozesse“. **Korrektur:** Wirkung nicht belegt; „stabil“ betrifft die Zeit bis 2017. |
 | 5 | Sächsischer RH, Jahresbericht 2024 Band I, Beitrag 17 (S. 110–114) | geprüft | Kosten je Heimfall +26 % in drei Jahren; keine Prüfrechte für Entgelte, „prüfungsfreie Räume“; Rahmenvertrag von 2012. Betrifft Sachsen; der Rahmenvertrag LSA ist nicht geprüft. |
-| 6 | RH Rheinland-Pfalz, Gutachten Personalbedarf Kreisverwaltungen 2025 | offen | nicht gelesen |
-| 7 | Hessischer RH, Kommunalbericht 2015 (Prüfung 177), Kreisfinanzbericht 2022 | offen | nicht gelesen |
+| 6 | RH Rheinland-Pfalz, Gutachten Personalbedarf Kreisverwaltungen 2025 | teilweise (T23) | nur HTML-Fassung lesbar; GG5 stattdessen über LRH LSA JB 2022 Teil 3 belegt. |
+| 7 | Hessischer RH, Kommunalbericht 2015 (Prüfung 177), Kreisfinanzbericht 2022 | geprüft (T23) | Fundstellen in Teil 3 (Leitlinien); sechs von 14 Schutzschirm-Kreisen vorzeitig ausgestiegen; Umlage belastet die Gemeinden. |
 | 8 | Bayern, BZ 2026 Landkreise, Anforderungen an das HKK | geprüft | 10 Prüffelder, Tabelle aller Maßnahmen über den Finanzplanungszeitraum. **Einordnung:** Bedingung für Bedarfszuweisungen, kein allgemeiner Standard; ein Kreistagsbeschluss wird dort nicht verlangt. |
 | 9 | LVwA LSA, Pressemitteilung 04.05.2026, Haushalt 2026 Stadt Halle | geprüft | Auflagen: erweitertes HKK bis 30.11.2026; externe Analyse der HzE-Kosten bis 30.09.2026; Haushaltssperre bis +20 Mio. €; Wiederbesetzungssperre; Bericht über die Wirkung der Sperre ab 30.06.2026. |
-| 10 | Bertelsmann-Arbeitskreis Haushaltskonsolidierung 2018 | offen | nicht gelesen |
+| 10 | Bertelsmann, Haushaltskonsolidierung | teilweise (T23) | Bericht 4/2017 S. 16 gelesen (nur Gemeinden); Arbeitskreis 2018 nicht. |
 | R | KomHVO LSA § 20, § 21, § 26 | geprüft | KLR und unterjähriges Berichtswesen Pflicht; Ziele und Kennzahlen „sollen“; Vertretung „mehrmals jährlich“ unterrichten, „unverzüglich“ bei wesentlicher Verschlechterung. |
 
 **Controlling in vier Stufen (Gruppe S).** Rechtsrahmen geprüft (Zeile R, Nr. 1). Die Beispiele anderer Kreise hat T21 am Original gelesen (`analysen/controlling/BERICHT.md`, Abschnitte 7 und Quellen): Limburg-Weilburg, Osterholz, Warendorf, Pinneberg, Meißen, Leitfaden BW 2016, HRH 2024. Weiter nur Suchauszug (◇): LK Lüneburg, LK Peine, KGSt.

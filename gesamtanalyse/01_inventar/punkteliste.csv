@@ -1,0 +1,165 @@
+id,teil,th,produkt,titel,stufe,paket,fundstellen,zuschussbedarf_2027_mio,beleg,einstufung_t5,umfang
+0-01,0,,,Erfolgsfaktoren erfolgreicher Konsolidierung,voll,0,G3 6; G6 2.9; ROH 28,,,,Was Konsolidierung anderer Kreise und Städte getragen hat und was nicht (T16); Vertiefung Volltexte bei PC online
+0-02,0,,,Good-Governance-Regeln Haushaltssicherung,voll,0,G3 8; G6 2.9; G5 übergreifend 10,,,,Zehn Regeln „früh beziffert gemessen öffentlich“ aus Rechnungshof- und Landesvorgaben (T18); Erlass Netto-Neuverschuldung nachlesen
+0-03,0,,,Konzepte gegen Jugendhilfekosten,voll,0,G3 7; G6 2.4,,,,Was andere Kommunen gegen steigende Jugendhilfekosten tun (T17); Stendal als Vorbild; Volltexte nachlesen
+0-04,0,,,Drei Stufen der Rechtsbindung,kurz,0,G0 K (E-010 E-012); G2 1.1; G2 5.2; G6 3; KONZEPT 2,,,,Unser Verständnis echte Pflicht / Pflicht mit Spielraum / freiwillig mit Saalekreis-Beispielen
+A-01,A,,,Datenbestand Haushalte und Jahresabschlüsse,kurz,AB,G4 T1 2; G4 Vorjahre; G4 HH 2020/2021; G4 HH 2022/2023; G4 T2 2,,,,Welche Pläne Nachträge und Abschlüsse 2019–2027 in welcher Tiefe erfasst sind
+A-02,A,,,Datenlücken und gesperrte Quellen,kurz,AB,G4 T1 4; G4 Vorjahre 4; G1 Querschnitt; G3 9 Nr. 9; G6 4 (Daten); G5 1.4,,,,JA 2025 Genehmigungsverfügungen 2020–2025 TH-Finanzpläne 2023 Leuna-Dokumente StaLA Scanseiten Liste „wartet auf PC“
+A-03,A,,,Fehler und Widersprüche im Planwerk,voll,AB,G5 1.2 (Quellbefunde); G4 T0 3; G1 Querschnitt; G1 T3 2; G1 T4 2; G3 1.2; G1 T7 2 (BEF-T7-08/09),,,,Gedruckte Rechen- Kennzahl- und Übertragungsfehler mit Seite; Stand der Korrektur durch die Verwaltung
+A-04,A,,,Begriffe Abgrenzungen vorläufige Ist-Werte,kurz,AB,G1 T3 2 (Abgrenzung TH/Teilbudget); G3 1.2 (Querbudgets); G4 HH 2020/2021 3; G4 HH 2022/2023 3; G3 2.2 A5,,,,Zuschussbedarf Zeile 25 gegen Teilbudget ohne Querbudgets; Satzung vs. Nachtrag; Ist aus Plänen vorläufig
+A-05,A,,,Vergleichsdaten anderer Landkreise,kurz,AB,G3 2.1/2.3; G1 T3 2-3 (Nachbarkreise); G4 T1 3 (Vergleichskreise),,,,Je-Einwohner-Vergleich LSA fehlt (StaLA gesperrt); vorhandene Nachbarkreis-Pläne; Belastbarkeit Presseangaben
+B-01,B,,,Strukturelles Defizit 2027 bis 2030,voll,AB,G3 2.2 (A1); G3 1.2; G6 2.1; ROH 1,,,,Höhe und Ursache der geplanten Fehlbeträge; Zuschussbedarf je Einwohner
+B-02,B,,,Haushaltsausgleich 2027 und Rücklage,voll,AB,G3 2.2 (A1); G3 4.2 (KV-Antwort 1 und 3); G1 T10 V1; G2 5.2; G6 2.1,,,,Ungedeckter Rest 2027 nach Rücklage und erwarteter Verbesserung 2026; Rücklage S. 92 gegen S. 769 geklärt
+B-03,B,,,Eigenkapitalverzehr und Überschuldung 2030,voll,AB,G1 T10 V4; G2 4.3; G6 2.1; ROH 2,,,,Fortschreibung Eigenkapital nach Entwurf; § 98 Abs. 5 und § 100 Abs. 4 KVG LSA
+B-04,B,,,Liquidität und Kassenkredite,voll,AB,G3 2.2 (A2); G1 T10 V3; G3 4.2 (Frage 7); G2 5.2; ROH 3; ROH Zusatz 2,,,,Finanzmittelbestand bis 2030; Zinsen für Kassenkredite nicht geplant; gebundene Mittel; Grenze § 110 Abs. 3
+B-05,B,,,Konsolidierungskonzept fehlt,voll,AB,G3 2.2 (A1 Abschnitt 3); G3 4.2 (KV-Antwort 2); G3 9 Nr. 1; G4 T1 3; G2 5.2; G2 6 Nr. 1; ROH 7; ROH Zusatz 1,,,,Pflicht nach § 100 KVG LSA; LVwA-Erwartung mit HH 2027; Verwaltung erst mit HH 2028
+B-06,B,,,Ist regelmäßig besser als Plan,voll,AB,G3 2.2 (A3 A5); G3 5.2; G6 2.1; ROH 4,,,,Plan-Ist-Abweichung Gesamtergebnis seit 2019; schrumpfendes Polster; was „Verbesserung“ bedeutet
+B-07,B,,,Finanzplanung zu flach und wandernd,voll,AB,G3 5.2; G1 T4 2 (wandernde FP); G2 4.3 (Planverschiebung); G3 1.2; ROH 6,,,,Personal- und Jugendansätze der Finanzplanung gegen Ist-Wachstum; Ansätze für dasselbe Jahr steigen von Plan zu Plan
+B-08,B,,,Nachträge und Erheblichkeitsgrenzen,voll,AB,G3 5.2 (Nachträge); G3 5.3; G3 9 Nr. 7; G3 2.2 (A4 Nachträge); ROH 5; ROH Zusatz 4,,,,Auslöser und Inhalt der Nachträge 2020–2026; Grenzen der Satzung; Überschreitung 2024 ohne Nachtrag; über-/außerplanmäßige Ausgaben
+B-09,B,,,Planungsreserven in den Ansätzen,voll,AB,G1 T13; G3 1.2 (26 Produkte); G3 2.2 (A3); G6 2.8; ROH Zusatz 8,,,,Wo der Plan 2027 über Ist und Trend liegt; belastbar / einmalig / nicht belastbar; schon im Ausgleich 2027 verplant
+B-10,B,,,Verwaltungsaussagen gegen Zahlen,kurz,AB,G2 4.3 (Faktencheck gesamt); G3 1.2 (Faktencheck Ämter); G2 1.2 (Faktencheck Kultur),,,,Ergebnis der Faktenchecks HH 2027 über alle Ämter
+B-11,B,,,Ankündigungen ohne Umsetzung seit 2020,voll,AB,G3 5.2; G3 5.5; G1 T4 (Org-Untersuchung); G6 2.9,,,,Konsolidierungs- und Personalankündigungen 2020–2027 gegen Umsetzung; nur Haushaltssperren 2021/2022 wirkten
+C-01,C,,,Kreisumlage Hebesatz und Belastungsgrenze,voll,C,G1 T7 2 (§ 99 Abs. 3); G1 T7 2 (Langfristreihe je Einwohner); G3 4.2; G3 4.5; G6 2.3; G2 5.2; ROH 8,,,,Hebesätze unverändert; Belastung der Gemeinden je Einwohner; Mindestausstattung und Abwägung nach § 99 Abs. 3 KVG LSA; Wert eines Hebesatzpunkts
+C-02,C,,,Leuna-Effekt auf Kreisumlage 2028,voll,C,G1 T7 2 (Wirkungsmodell FC-5 FC-6); G1 T7 3; G3 4.2 (KV-Antwort 5); G3 5.2 (Leuna); G3 9 Nr. 2; G6 2.3; ROH 9,,,,Gemeindepläne gegen Kreisansatz 2028 ff.; Fortschreibung des zweiten Planjahrs; gemeindescharfe Rechnung fehlt
+C-03,C,,,Finanzausgleich und Schlüsselzuweisungen,kurz,C,G1 T7 2 (FAG FC-4); G1 T7 3; G2 5.2; G6 2.3; ROH 10,,,,FAG 2027 nicht beschlossen; Festsetzungsbescheid; Rückkopplung Leuna-FAU; SGB-II-Landesmittel und SoBEZ
+C-04,C,,,Konnexität Bund und Land,voll,C,G1 T12; G2 5.2 (Konnexität); G6 2.8; ROH 11,,,,Eigene Lasten bei Bundes- und Landesaufgaben; Lücke der Landespauschale (Modell); Forderungen je Gesetz begründen
+C-05,C,,,Asyl Erstattung über Pauschale,kurz,C,G3 1.2; G3 1.3; G1 T12 2 (Faktencheck Asyl); G3 9 Nr. 8; G5 1.2 (AufnG); ROH Zusatz 14,,,,Landeserstattung im Plan höher als AufnG-Pauschale; Eigenanteil möglich (S. 64)
+C-06,C,,,Kostenrisiko Jugendhilfe in der Finanzplanung,voll,C,G3 4.2 (Jugendhilfe); G3 4.3; G1 T3 2 (FP 2028–2030); G3 9 Nr. 3; G6 2.4,,,,Kosten je Fall Ist-Trend gegen Plan 2027–2030; Risiko je Jahr; KV-Antwort zur „Normalisierung“
+C-07,C,,,Investitionen Mittelabfluss und Überträge,voll,C,G3 2.2 (A4); G3 4.2 (KV-Antwort 4); G3 9 Nr. 6; G4 T2 3; G6 2.2; ROH 12; ROH Zusatz 3,,,,Abflussquote; Übertrag; nicht übertragene Ermächtigungen; Übertragungsliste je Maßnahme fehlt; realistischer Ansatz
+C-08,C,,,Sondervermögen Infrastruktur,kurz,C,G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2 (Luppe-Brücke); G6 2.2; ROH 12,,,,Umfinanzierung früher eigenfinanzierter Vorhaben; freie Mittel; Stichtag 01.01.2025; Luppe-Brücke
+C-10,C,,,Korrigierte Planung und Lücke bis 2032,voll,C,G6 2.9 (T19); 00_UEBERGABE_T19; ROH 1,,,,Plan B0 gegen korrigierte Planung B1 (T19); Größe der Lücke 2028–2032; Annahmen offen bei Christian
+C-11,C,,,Ausgleichspfad und Best Case,voll,C,G6 2.9 (T19); G6 4 Nr. 2; ROH 29,,,,Linearer Ausgleichspfad; Hebelpakete und Best Case; Rest über die Kreisumlage in Hebesatzpunkten
+C-09,C,10,,Kredite Zinsen Verpflichtungsermächtigungen,voll,C,G1 T10 V1 V3; G3 4.2 (Mittelfristige Themen); G6 2.2; G1 T10 3; ROH 12,,,,Kreditstand bis 2030; Zinsen; Tilgung; VE-Bindung 2028; wiederholte VE (Schule Leuna); unerklärte Einzahlungen 2029; Produkt 61211
+D01-11111,D,01,11111,Verwaltungssteuerung und Kreistag,voll,D01-03,G2 1.1 (E-012 Querschnitt),1.815,HH2027_T1 S. 286,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D01-11112,D,01,11112,Beschäftigtenvertretung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.360,HH2027_T1 S. 289,"Pflicht, kein Spielraum",
+D01-11122,D,01,11122,Rechnungsprüfung,kurz,D01-03,G2 5.2 (A-3 § 138 KVG),0.936,HH2027_T1 S. 296,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D01-11183,D,01,11183,Kommunikation/Öffentlichkeitsarbeit,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.513,HH2027_T1 S. 299,freiwillig,
+D01-REST,D,01,,Kleinere Produkte TH 01,Sammelzeile,D01-03,G2 1.2 (11114 freiwillig),0.202,"HH2027_T1 S. 292, 301",,11114 Demografiebeauftragter; 57311 Wirtschaftliche Unternehmen
+D02-11121,D,02,11121,Finanzmanagement,voll,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",1.431,HH2027_T1 S. 310,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D02-11132,D,02,11132,Vergabestelle,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.273,HH2027_T1 S. 313,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D02-11141,D,02,11141,Personalmanagement,voll,D01-03,G1 T4 2 (Versorgungskasse); G1 T13 2 (keine Reserve),7.021,HH2027_T1 S. 316,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D02-11142,D,02,11142,Rechtsangelegenheiten,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.703,HH2027_T1 S. 319,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D02-11151,D,02,11151,Kommunalaufsicht,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.776,HH2027_T1 S. 322,"Pflicht, kein Spielraum",
+D02-11161,D,02,11161,Informationsverarbeitung,voll,D01-03,G1 T13 2 (Reserve IT); G1 T4 2 (IT an Schulen); G6 2.8,9.354,HH2027_T1 S. 325,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D02-11162,D,02,11162,Stabsstelle Organisation,voll,D01-03,G3 5.2 (Organisationsuntersuchung),1.151,HH2027_T1 S. 328,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D02-11164,D,02,11164,Informationssicherheit und Informationsfreiheit,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.291,HH2027_T1 S. 332,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D02-12211,D,02,12211,Ordnungsangelegenheiten und Gewerbewesen,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.735,HH2027_T1 S. 338,"Pflicht, kein Spielraum",
+D02-12212,D,02,12212,"Jagd- und Fischereiwesen, Waffen",kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.337,HH2027_T1 S. 341,"Pflicht, kein Spielraum",
+D02-REST,D,02,,Kleinere Produkte TH 02,Sammelzeile,D01-03,"DB (Zeile 25 < 0,25 Mio.)",0.630,"HH2027_T1 S. 307, 330, 335, 344, 347",,11115 Controlling; 11163 Datenschutz; 12121 Wahlen; 12271 Personenstand; 51151 Grundstücksneuordnung und grundstücksbezogene
+D03-12251,D,03,12251,Angelegenheiten des Straßenverkehrs,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.525,HH2027_T1 S. 354,"Pflicht, kein Spielraum",
+D03-12261,D,03,12261,Fahrerlaubnisse und Kfz-Zulassung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.484,HH2027_T1 S. 357,"Pflicht, kein Spielraum",
+D03-12621,D,03,12621,Brandschutz,voll,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",3.134,HH2027_T1 S. 360,"Pflicht im Ob, Umfang gestaltbar",
+D03-12811,D,03,12811,Katastrophenschutz,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",0.947,HH2027_T1 S. 366,"Pflicht, kein Spielraum",
+D03-REST,D,03,,Kleinere Produkte TH 03,Sammelzeile,D01-03,"DB (Zeile 25 < 0,25 Mio.)",0.000,HH2027_T1 S. 363,,12711 Rettungsdienst
+D04-21611,D,04,21611,Sekundarschule „Quer-Bunt“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.497,HH2027_T1 S. 375,"Pflicht im Ob, Umfang gestaltbar",
+D04-21612,D,04,21612,Sekundarschule „Adolf Holst“,voll,D04,G3 1.2 (Zuschuss je Schüler),1.691,HH2027_T1 S. 378,"Pflicht im Ob, Umfang gestaltbar",
+D04-21613,D,04,21613,Sekundarschule „Saale-Elster-Auen“ Schkopau,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.304,HH2027_T1 S. 381,"Pflicht im Ob, Umfang gestaltbar",
+D04-21615,D,04,21615,Sekundarschule „August Bebel“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.377,HH2027_T1 S. 385,"Pflicht im Ob, Umfang gestaltbar",
+D04-21616,D,04,21616,Sekundarschule Unteres Geiseltal,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.338,HH2027_T1 S. 389,"Pflicht im Ob, Umfang gestaltbar",
+D04-21619,D,04,21619,Sekundarschule „J. W. von Goethe“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.750,HH2027_T1 S. 392,"Pflicht im Ob, Umfang gestaltbar",
+D04-21620,D,04,21620,Sekundarschule „Albrecht Dürer“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.646,HH2027_T1 S. 395,"Pflicht im Ob, Umfang gestaltbar",
+D04-21621,D,04,21621,Sekundarschule „Prof. Otto Schmeil“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.389,HH2027_T1 S. 398,"Pflicht im Ob, Umfang gestaltbar",
+D04-21622,D,04,21622,Sekundarschule „An der Doppelkapelle“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.477,HH2027_T1 S. 401,"Pflicht im Ob, Umfang gestaltbar",
+D04-21624,D,04,21624,Sekundarschule „An der Weinstraße“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.402,HH2027_T1 S. 405,"Pflicht im Ob, Umfang gestaltbar",
+D04-21625,D,04,21625,Sekundarschule „Am Petersberg“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.507,HH2027_T1 S. 408,"Pflicht im Ob, Umfang gestaltbar",
+D04-21711,D,04,21711,Gymnasium „J. G. Herder“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.825,HH2027_T1 S. 411,"Pflicht im Ob, Umfang gestaltbar",
+D04-21712,D,04,21712,Domgymnasium Merseburg,voll,D04,G3 1.2 (Zuschuss je Schüler),1.679,HH2027_T1 S. 414,"Pflicht im Ob, Umfang gestaltbar",
+D04-21713,D,04,21713,Burgstadt Gymnasium Querfurt,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.592,HH2027_T1 S. 417,"Pflicht im Ob, Umfang gestaltbar",
+D04-21714,D,04,21714,Burg-Gymnasium Wettin,voll,D04,G3 1.2 (Zuschuss je Schüler),2.023,HH2027_T1 S. 421,"Pflicht im Ob, Umfang gestaltbar",
+D04-21715,D,04,21715,Gymnasium Landsberg,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.912,HH2027_T1 S. 424,"Pflicht im Ob, Umfang gestaltbar",
+D04-21911,D,04,21911,Gemeinschaftsschule J. G. Borlach,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.550,HH2027_T1 S. 427,"Pflicht im Ob, Umfang gestaltbar",
+D04-21912,D,04,21912,Gemeinschaftsschule „Goethe-Schule“ Bad Lauchstädt,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.555,HH2027_T1 S. 430,"Pflicht im Ob, Umfang gestaltbar",
+D04-21913,D,04,21913,Gemeinschaftsschule „Bertolt Brecht“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.470,HH2027_T1 S. 433,"Pflicht im Ob, Umfang gestaltbar",
+D04-21914,D,04,21914,Gemeinschaftsschule „Würdetal“ Teutschenthal,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.398,HH2027_T1 S. 436,"Pflicht im Ob, Umfang gestaltbar",
+D04-22111,D,04,22111,Förderschule am Südpark,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.580,HH2027_T1 S. 439,"Pflicht im Ob, Umfang gestaltbar",
+D04-22116,D,04,22116,Förderschule „Heinrich Kielhorn“ Großkayna,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.431,HH2027_T1 S. 442,"Pflicht im Ob, Umfang gestaltbar",
+D04-22117,D,04,22117,Regenbogenschule Landsberg,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",0.443,HH2027_T1 S. 446,"Pflicht im Ob, Umfang gestaltbar",
+D04-22118,D,04,22118,GB-Schule Merseburg/Mücheln,voll,D04,G3 1.2 (Zuschuss je Schüler; Unterhaltung); G1 T13 2 (einmalig Schulen),2.850,HH2027_T1 S. 449,"Pflicht im Ob, Umfang gestaltbar",
+D04-23111,D,04,23111,Berufsbildende Schulen,voll,D04,G3 1.2 (Zuschuss je Schüler),2.653,HH2027_T1 S. 452,"Pflicht im Ob, Umfang gestaltbar",
+D04-24111,D,04,24111,Schülerbeförderung,voll,D04,G1 T13 2 (Reserve Schülerbeförderung); G6 2.8,14.181,HH2027_T1 S. 455,"Pflicht im Ob, Umfang gestaltbar",
+D04-24321,D,04,24321,Zentrale schulbezogene Leistungen,voll,D04,G1 T13 2 (einmalig Schulen); G3 1.2 (Kennzahlen Schulen),7.581,HH2027_T1 S. 461,"Pflicht im Ob, Umfang gestaltbar",
+D04-27111,D,04,27111,Kreisvolkshochschule Saalekreis,kurz,D04,G2 1.2 (VHS je Teilnehmer); G2 1.3; G2 6 Nr. 4; G2 5.2 (A-16),0.539,HH2027_T1 S. 468,freiwillig,
+D04-36711,D,04,36711,Schülerwohnheim Leuna,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),0.535,HH2027_T1 S. 471,"Pflicht im Ob, Umfang gestaltbar",
+D04-36712,D,04,36712,Schülerwohnheim Burg Wettin,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),0.459,HH2027_T1 S. 474,"Pflicht im Ob, Umfang gestaltbar",
+D04-42411,D,04,42411,Merseburger Rischmühlen-Halle,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),0.375,HH2027_T1 S. 477,"Pflicht im Ob, Umfang gestaltbar",
+D04-42412,D,04,42412,Mehrzweckhalle Querfurt,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),0.262,HH2027_T1 S. 480,"Pflicht im Ob, Umfang gestaltbar",
+D04-42414,D,04,42414,Sporthalle Wettin,kurz,D04,G2 1.2 (Hallen; Rettungsweg Wettin); G6 2.7 (Mischnutzung),0.623,HH2027_T1 S. 486,"Pflicht im Ob, Umfang gestaltbar",
+D04-42415,D,04,42415,Sporthalle Landsberg,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),0.309,HH2027_T1 S. 489,"Pflicht im Ob, Umfang gestaltbar",
+D04-REST,D,04,,Kleinere Produkte TH 04,Sammelzeile,D04,G1 T4 2 (24322 Medienzentrum); G2 1.2 (42413 42416 Hallen),0.637,"HH2027_T1 S. 457, 464, 483, 492",,24211 Ausbildungsförderung; 24322 Medienzentrum; 42413 Turnhalle Dürerstraße Merseburg; 42416 Zweifeldsporthalle Bad Dürrenberg
+D05-25211,D,05,25211,Museum Schloss Merseburg,voll,D05,G2 1.2 (je Besucher Gegencheck); G3 1.2 (Normierung),1.001,HH2027_T1 S. 500,freiwillig,
+D05-25212,D,05,25212,Burg Querfurt,voll,D05,G2 1.2 (Burg Investitionen Besucher Gegencheck); G2 1.3; G2 6 Nr. 3; G3 1.2; G4 T2 3; G6 2.6,1.723,HH2027_T1 S. 504,freiwillig,
+D05-25213,D,05,25213,Kreisbauernmuseum,kurz,D05,G2 1.2 (Bauernmuseum Gegencheck); G2 6 Nr. 4,0.396,HH2027_T1 S. 508,freiwillig,
+D05-26311,D,05,26311,Musikschule Merseburg,voll,D05,G2 2 (T14 Musikschulen); G1 T4 2 (Honorarkräfte); G3 1.2; G2 5.2 (A-16); G6 2.6,1.156,HH2027_T1 S. 511,freiwillig,
+D05-26312,D,05,26312,Musikschule Außenstelle Querfurt,kurz,D05,G2 2 (T14 Musikschulen); G6 2.6,0.782,HH2027_T1 S. 515,freiwillig,
+D05-26313,D,05,26313,Musikschule „Carl Loewe“ Halle,kurz,D05,G2 2 (T14 Musikschulen; Halle); G6 2.6,0.771,HH2027_T1 S. 518,freiwillig,
+D05-28121,D,05,28121,"Kulturförderung (Goethe-Theater, Petersberg)",kurz,D05,G2 3 (Goethe-Theater Petersberg); G2 6 Nr. 6; G2 1.2,0.957,HH2027_T1 S. 521,freiwillig,
+D05-53611,D,05,53611,Breitband,kurz,D05,G3 4.2 (Breitband); G1 T12 2 (Bezeichnung),0.371,HH2027_T1 S. 525,freiwillig,
+D05-57111,D,05,57111,Wirtschaftsförderung,kurz,D05,G1 T4 2 (Besetzung); G2 1.3 (Nutzerzahlen),0.485,HH2027_T1 S. 528,freiwillig,
+D05-57511,D,05,57511,Tourismus,kurz,D05,G2 1.2 (Anstieg); G1 T13 2 (Reserve-Gruppe),0.592,HH2027_T1 S. 531,freiwillig,
+D05-REST,D,05,,Kleinere Produkte TH 05,Sammelzeile,D05,G3 1.2 (42111 Sportförderung),0.100,HH2027_T1 S. 523,,42111 Förderung des Sports
+D06-12281,D,06,12281,Aufenthalt von Ausländern,voll,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",1.948,HH2027_T1 S. 543,"Pflicht, kein Spielraum",
+D06-31111,D,06,31111,Hilfe zum Lebensunterhalt,voll,D06,G1 T13 2 (Reserve Hilfe zum Lebensunterhalt),3.065,HH2027_T1 S. 546,"Pflicht, kein Spielraum",
+D06-31121,D,06,31121,Hilfe zur Pflege,kurz,D06,G2 5.2 (A-4 Heranziehung); G2 1.3,0.593,HH2027_T1 S. 549,"Pflicht, kein Spielraum",
+D06-31141,D,06,31141,Hilfe zur Gesundheit,voll,D06,G3 5.2 (Krankenhilfe Nachtrag; Zuordnung prüfen),1.866,HH2027_T1 S. 552,"Pflicht, kein Spielraum",
+D06-31151,D,06,31151,Hilfe in besonderen sozialen Schwierigkeiten,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",0.492,HH2027_T1 S. 555,"Pflicht, kein Spielraum",
+D06-31161,D,06,31161,Grundsicherung im Alter,voll,D06,G1 T12 2 (Konto 448100),1.137,HH2027_T1 S. 560,"Pflicht, kein Spielraum",
+D06-31211,D,06,31211,Kosten der Unterkunft (KdU),voll,D06,G1 T13 2 (KdU); G2 1.2 (verbundene Unternehmen); G2 6 Nr. 7; G2 1.2 (Wer zahlt mit),15.063,HH2027_T1 S. 563,"Pflicht, kein Spielraum",
+D06-31231,D,06,31231,Einmalige Leistungen SGB II,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",0.720,HH2027_T1 S. 567,"Pflicht, kein Spielraum",
+D06-31331,D,06,31331,"AsylbLG Krankheit, Schwangerschaft, Geburt",voll,D06,G1 T13 2 (Unterdeckung AsylbLG Krankheit),2.863,HH2027_T1 S. 586,"Pflicht, kein Spielraum",
+D06-31351,D,06,31351,Sonstige Leistungen AsylbLG,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",0.421,HH2027_T1 S. 593,"Pflicht, kein Spielraum",
+D06-31411,D,06,31411,Eingliederungshilfe SGB IX,voll,D06,G2 5.2 (A-5 Heranziehung); G2 1.3,2.889,HH2027_T1 S. 596,"Pflicht, kein Spielraum",
+D06-33111,D,06,33111,Förderung der Wohlfahrtspflege,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",0.263,HH2027_T1 S. 599,"Pflicht im Ob, Umfang gestaltbar",
+D06-34311,D,06,34311,Betreuungsleistungen,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",0.690,HH2027_T1 S. 602,"Pflicht, kein Spielraum",
+D06-34511,D,06,34511,Bildung und Teilhabe (BKGG),kurz,D06,G1 T12 2 (Wirkungskreis BuT),0.477,HH2027_T1 S. 607,"Pflicht, kein Spielraum",
+D06-34611,D,06,34611,Wohngeld,voll,D06,G4 T2 3 (Stellen Wohngeld); G5 1.2 (Beschriftung),1.058,HH2027_T1 S. 610,"Pflicht, kein Spielraum",
+D06-35171,D,06,35171,Schuldnerberatung,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",0.325,HH2027_T1 S. 613,"Pflicht im Ob, Umfang gestaltbar",
+D06-35172,D,06,35172,Stabsstelle Soziale Steuerung,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",0.602,HH2027_T1 S. 616,freiwillig,
+D06-54711,D,06,54711,ÖPNV (mit Linie 5),voll,D06,G2 3 (Linie 5); G2 1.2; G2 6 Nr. 2; G3 1.2 (ÖPNVG § 9); G4 T0 3 (P-08); G6 2.7; ROH 17,14.757,HH2027_T1 S. 619,"Pflicht im Ob, Umfang gestaltbar",
+D06-REST,D,06,,Kleinere Produkte TH 06,Sammelzeile,D06,G1 T12 2 (31341 AGH AsylbLG); G2 5.2 (A-1); G3 1.2 (Asyl 31311 31321),-1.599,"HH2027_T1 S. 540, 565, 569, 571, 573, 577, 581, 583, 588, 590, 604",,12272 Staatsangehörigkeitsangelegenheiten; 31221 Eingliederungsleistungen; 31241 Arbeitslosengeld II (ohne KdU)/Optionsgemeinde; 31251 Eingliederungsleistungen/Optionsgemeinde; 31261 Leistungen für Bildung und Teilhabe nach § 28 SGB II; 31311 Leistungen in besonderen Fällen nach § 2 AsylbLG; 31321 Grundleistungen nach § 3 AsylbLG; 31322 ZAST Grundleistungen nach § 3 AsylbLG - notwendiger; 31341 Arbeitsangelegenheiten nach § 5 AsylbLG; 31342 ZAST Arbeitsangelegenheiten nach § 5 AsylbLG; 34411 Hilfen für politische Häftlinge
+D07-34111,D,07,34111,Unterhaltsvorschuss,voll,D07,G1 T3 2 (UVG 30/70); G1 T3 3; G1 T3 5; G6 2.4; ROH Zusatz 6,3.256,HH2027_T1 S. 627,"Pflicht, kein Spielraum",
+D07-36111,D,07,36111,Kindertagesbetreuung (Kita),voll,D07,G1 T3 2 (KiFöG); G2 3.2 (Kita-Transfers offen); G2 1.2; G1 T13 2; G5 1.2 (Kita S. 628/76),17.837,HH2027_T1 S. 631,"Pflicht, kein Spielraum",
+D07-36251,D,07,36251,Sonstige Jugendarbeit,kurz,D07,G1 T3 2 (§ 31 KJHG-LSA Eigenanteil); G2 5.2,0.696,HH2027_T1 S. 637,"Pflicht im Ob, Umfang gestaltbar",
+D07-36311,D,07,36311,Jugendsozialarbeit und Jugendschutz,voll,D07,G2 5.2 (A-2 § 13a SGB VIII); G2 3.2 (Schulsozialarbeit offen),1.406,HH2027_T1 S. 640,"Pflicht im Ob, Umfang gestaltbar",
+D07-36321,D,07,36321,Weitere Hilfen (u. a. § 19),voll,D07,G1 T3 3 (§ 19 fehlt im Atlas); G1 T13 2 (Reserve-Gruppe),1.428,HH2027_T1 S. 643,"Pflicht im Ob, Umfang gestaltbar",
+D07-36331,D,07,36331,Hilfen zur Erziehung,voll,D07,G1 T3 2; G1 T3 3; G1 T13 2; G3 4.2 (Jugendhilfe); G6 2.4; G4 T1 3 (Halle ORBIT); ROH 13,34.646,HH2027_T1 S. 648,"Pflicht, kein Spielraum",
+D07-36341,D,07,36341,Junge Volljährige,voll,D07,G1 T3 2 (Inobhutnahme Dauer); G1 T3 3,2.303,HH2027_T1 S. 654,"Pflicht, kein Spielraum",
+D07-36342,D,07,36342,Inobhutnahme,voll,D07,G3 1.2 (Inobhutnahmen Ist gegen Plan); G1 T3 3,1.239,HH2027_T1 S. 657,"Pflicht, kein Spielraum",
+D07-36343,D,07,36343,Eingliederungshilfe seelisch behinderte Kinder,voll,D07,G1 T3 2 (EGH ambulant); G1 T13 2; G3 4.2,8.487,HH2027_T1 S. 660,"Pflicht, kein Spielraum",
+D07-36351,D,07,36351,Beistandschaft,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",0.993,HH2027_T1 S. 663,"Pflicht, kein Spielraum",
+D07-36353,D,07,36353,Jugendgerichtshilfen,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",0.328,HH2027_T1 S. 668,"Pflicht, kein Spielraum",
+D07-36354,D,07,36354,"Amtspflegschaft, Amtsvormundschaft",kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",0.644,HH2027_T1 S. 671,"Pflicht, kein Spielraum",
+D07-36371,D,07,36371,Bundeselterngeld,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",0.269,HH2027_T1 S. 676,"Pflicht, kein Spielraum",
+D07-REST,D,07,,Kleinere Produkte TH 07,Sammelzeile,D07,G1 T3 2 (36332 UMA Kennzahl); G1 T12 2 (36332 Wirkungskreis); G1 T3 2 (36363 Personal),0.460,"HH2027_T1 S. 634, 651, 665, 673",,36231 Internationale Jugendarbeit; 36332 Hilfen für unbegleitete minderjährige Flüchtlinge; 36352 Adoptionsvermittlung; 36363 Ausgaben für sonstige Maßnahmen
+D08-12231,D,08,12231,Lebensmittelüberwachung,voll,D08-09,ROH 19,1.410,HH2027_T1 S. 682,"Pflicht, kein Spielraum",
+D08-12241,D,08,12241,Tierseuchenbekämpfung und Tierschutz,voll,D08-09,ROH 19,1.271,HH2027_T1 S. 688,"Pflicht, kein Spielraum",
+D08-41411,D,08,41411,Gesundheitsförderung,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",1.066,HH2027_T1 S. 693,"Pflicht, kein Spielraum",
+D08-41431,D,08,41431,Gesundheitshilfe,voll,D08-09,G1 T12 2 (§ 19 Abs. 2 GDG); G2 5.2 (GDG PsychKG); G2 1.2 (Rechtsabgleich),2.241,HH2027_T1 S. 699,"Pflicht, kein Spielraum",
+D08-41441,D,08,41441,Gesundheitsschutz,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",1.172,HH2027_T1 S. 703,"Pflicht, kein Spielraum",
+D08-REST,D,08,,Kleinere Produkte TH 08,Sammelzeile,D08-09,"DB (Zeile 25 < 0,25 Mio.)",0.011,"HH2027_T1 S. 685, 705",,12232 Schlachttier- und Fleischuntersuchung; 41442 Impfzentrum
+D09-11131,D,09,11131,Zentrale Dienste,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",1.023,HH2027_T1 S. 713,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D09-11171,D,09,11171,Immobilienmanagement,voll,D08-09,G1 T13 2 (Reserve Immobilien); G2 1.2 (Gebäudeunterhalt verlagert); G3 1.2,7.132,HH2027_T1 S. 717,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D09-11172,D,09,11172,Hochbaumanagement,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",1.255,HH2027_T1 S. 719,"Pflicht im Ob, Umfang gestaltbar (interner Dienst)",
+D09-11182,D,09,11182,Bürgerinformationsdienste,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",0.414,HH2027_T1 S. 721,"Pflicht im Ob, Umfang gestaltbar",
+D09-12622,D,09,12622,Brandsicherheitsschau,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",0.362,HH2027_T1 S. 724,"Pflicht, kein Spielraum",
+D09-51111,D,09,51111,Räumliche Planung,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",0.311,HH2027_T1 S. 726,"Pflicht, kein Spielraum",
+D09-52311,D,09,52311,Denkmalschutz und Denkmalpflege,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",0.271,HH2027_T1 S. 734,"Pflicht, kein Spielraum",
+D09-54211,D,09,54211,Kreisstraßen,voll,D08-09,G3 1.2 (Kennzahl S. 742); G2 1.2 (RW-Kanal-Anteile); G6 2.7; ROH 20,7.556,HH2027_T1 S. 744,"Pflicht im Ob, Umfang gestaltbar",
+D09-55211,D,09,55211,Gewässer und wasserbauliche Anlagen,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",1.100,HH2027_T1 S. 747,"Pflicht, kein Spielraum",
+D09-55411,D,09,55411,Naturschutz und Landschaftspflege,voll,D08-09,G1 T13 2 (Reserve-Gruppe),1.037,HH2027_T1 S. 750,"Pflicht, kein Spielraum",
+D09-56141,D,09,56141,Immissionsschutz,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",0.693,HH2027_T1 S. 756,"Pflicht, kein Spielraum",
+D09-56151,D,09,56151,"Altlasten, Bodenschutz, Abfall",kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",0.977,HH2027_T1 S. 759,"Pflicht, kein Spielraum",
+D09-REST,D,09,,Kleinere Produkte TH 09,Sammelzeile,D08-09,"G1 T13 2 (53711 Reserve-Gruppe); ROH 31 (53710 Abfall, siehe E-14)",-0.942,"HH2027_T1 S. 729, 731, 738, 741, 753",,52111 Aufgaben der Bauordnung und Bauaufsicht; 52211 Wohnungsbauförderung; 53710 Abfallwirtschaft; 53711 BgA duale Systeme; 55511 Land- und Forstwirtschaft
+E-01,E,,,Personalbestand und Personalbedarf,voll,E,G1 T4; G3 5.2 (Personal); G3 5.5; G3 8.5; G6 2.5; ROH 22,,,,Stellenaufwuchs seit 2021; Besetzung; Organisationsuntersuchung verschoben; Ziel Stand 2022 über Abgänge
+E-02,E,,,Personalplanung Vakanz und Mischkalkulation,voll,E,G1 T4 2 (Methode Deckung Soll); G3 2.2 (A5 Personal); G3 9 Nr. 4; G6 2.5; G4 T2 5; ROH Zusatz 7,,,,Vollplanung gegen Abschlag für freie Stellen; Methodenwechsel 2023/2024; Personalbudget nie ausgeschöpft; Nachtragszeile 2026
+E-03,E,,,Höherbewertungen Befristungen Projektstellen,kurz,E,G1 T4 2; G1 T4 3; G2 4.3 (Personal Projektstellen); G2 6 Nr. 11; G6 2.5,,,,Höherbewertungen per KU-Vermerk; befristete Stellen ohne ausgewiesene Außenfinanzierung; Honorarkräfte-Übernahme
+E-04,E,,,Freiwillige Leistungen im Gesamtbild,voll,E,G2 1.2 (Einstufung Gesamtentwicklung); G2 1.5; G3 4.2 (freiwillige reichen nicht); G6 2.6; ROH 23,,,,Umfang und Dynamik der freiwilligen Leistungen; vertraglich gebundene Zuschüsse; Abgrenzung zum Defizit
+E-05,E,,,Verteilung auf die Gemeinden,kurz,E,G2 1.2 (Gemeindeverteilung); G2 3.2 (Transferabgleich); G2 1.5; G6 2.7,,,,Direkte und mittelbare Zuordnung; Standortkonzentration; gerechte Verteilung über mehrere Jahre
+E-06,E,,,Gebühren und Entgelte,voll,E,G6 2.8; G6 4 Nr. 2; G2 2.5 (Entgeltstruktur Musikschule); ROH 24,,,,Gebührenregel vom 17.12. (Kostendeckungsziele); eigene Amtsgebühren; Verwaltungskostensatzung
+E-07,E,,,Standards in Pflichtaufgaben mit Spielraum,voll,E,G2 1.2 (Block A und B gestaltbar); G2 1.5; G3 4.2; G3 4.5; ROH 25,,,,Aufgabenkritik dort wo Art Standard oder Menge gestaltbar sind (Schulträgerschaft ÖPNV Querschnitt)
+E-08,E,,,Gebäude Bauunterhaltung und Mischnutzung,voll,E,G2 1.2 (Gebäudeunterhalt verlagert; Hallen Wohnheime); G3 1.2 (Amt 05-2); G3 2.2 (A4 Bauunterhaltung); G6 2.6; G6 2.7; ROH 26,,,,Gebäudebestand; Unterhalt ab 2027 nicht mehr je Gebäude; Rückstellungen; Mischnutzung 80/20 (Christian 05.12.)
+E-09,E,,,Steuerung Controlling und Haushaltssperre,voll,E,G3 5.5; G3 8.5; G3 4.2 (Haushaltssperre); G1 T3 5 (Steuerungsinstrumente); G4 T1 3 (FinA-Zusagen); ROH 27,,,,Kennzahlen Berichtswesen Zielpfad; Bewirtschaftungssperre als bisher einzig wirksames Instrument; FinA-Zusagen 03.03.2026
+E-10,E,,,Transparenz und Qualität des Planwerks,voll,E,G2 3.5 (Transfers ohne Empfänger); G3 1.5; G3 4.5; G1 T13 5; G2 4.6; ROH Zusatz 13,,,,Vollkostenausweis; Empfängerangaben; Plan-Ist-Erläuterung je Produkt; Leistungskennzahlen; Korrekturen (Liste A-03)
+E-11,E,,,Einstufungen im Plan berichtigen,kurz,E,G1 T12 2 (Benennungshinweise); G2 1.2 (Rechtsabgleich); G2 5.2 (A-1 A-3 A-11); G1 Querschnitt; ROH Zusatz 12,,,,Produktblätter mit falschem Wirkungskreis oder „freiwillig“ trotz Pflicht (PsychKG GDG AGH AsylbLG UMA BuT § 138 KVG)
+E-12,E,,,Interkommunale Zusammenarbeit,kurz,E,ROH 28; G2 2.5 (Halle Musikschule); G3 6.5,,,,Kooperation und Kostenbeteiligung anderer Kommunen; Lösungen anderer Kreise (Verweis Teil 0)
+E-13,E,,,Beteiligungen und Klinikum,voll,E,G3 4.2 (Klinikum-Darlehen); G3 5.3 (Klinikum 2025); G3 9 Nr. 5; G2 1.2 (Klinikum); G2 6 Nr. 7; G4 T1 2 (Beteiligungsbericht); ROH 21; ROH 30; ROH Zusatz 5,,,,Liquiditätsdarlehen Klinikum ohne Rückzahlungsplan; Zuschuss 2025; Beteiligungsbericht 2025; Zuschüsse an verbundene Unternehmen
+E-14,E,,,Abfallwirtschaft haushaltsneutral,Sammelzeile,E,ROH 31; G6 2.8,,,,Nur Vermerk: Gebührenhaushalt schließt ausgeglichen (Christian 17.12.)

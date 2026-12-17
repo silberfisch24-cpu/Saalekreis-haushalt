@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="312" viewBox="0 0 720 312" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-label="Teil D Einzelanalysen trägt 73 % aller Punkte">
+<rect width="720" height="312" fill="#ffffff"/>
+<text x="0" y="22" font-size="16" font-weight="600" fill="#1f2a30">Teil D Einzelanalysen trägt 73 % aller Punkte</text>
+<rect x="150" y="40" width="12" height="12" rx="2" fill="#2f4b5c"/>
+<text x="167" y="50" font-size="12" fill="#1f2a30">voll</text>
+<rect x="223" y="40" width="12" height="12" rx="2" fill="#6f8c9c"/>
+<text x="240" y="50" font-size="12" fill="#1f2a30">kurz</text>
+<rect x="296" y="40" width="12" height="12" rx="2" fill="#c2d1d9"/>
+<text x="313" y="50" font-size="12" fill="#1f2a30">Sammelzeile</text>
+<text x="142" y="93" font-size="12" text-anchor="end" fill="#1f2a30">0 Maßstab</text>
+<rect x="150.0" y="78" width="10.9" height="22" rx="2" fill="#2f4b5c"><title>0 Maßstab: 3 voll</title></rect>
+<rect x="162.9" y="78" width="2.3" height="22" rx="2" fill="#6f8c9c"><title>0 Maßstab: 1 kurz</title></rect>
+<text x="173.1" y="93" font-size="12" font-weight="600" fill="#1f2a30">4</text>
+<text x="142" y="127" font-size="12" text-anchor="end" fill="#1f2a30">A Datenlage</text>
+<rect x="150.0" y="112" width="2.3" height="22" rx="2" fill="#2f4b5c"><title>A Datenlage: 1 voll</title></rect>
+<rect x="154.3" y="112" width="15.1" height="22" rx="2" fill="#6f8c9c"><title>A Datenlage: 4 kurz</title></rect>
+<text x="177.4" y="127" font-size="12" font-weight="600" fill="#1f2a30">5</text>
+<text x="142" y="161" font-size="12" text-anchor="end" fill="#1f2a30">B Gesamtlage</text>
+<rect x="150.0" y="146" width="40.9" height="22" rx="2" fill="#2f4b5c"><title>B Gesamtlage: 10 voll</title></rect>
+<text x="170.4" y="161" font-size="11" text-anchor="middle" fill="#ffffff">10</text>
+<rect x="192.9" y="146" width="2.3" height="22" rx="2" fill="#6f8c9c"><title>B Gesamtlage: 1 kurz</title></rect>
+<text x="203.1" y="161" font-size="12" font-weight="600" fill="#1f2a30">11</text>
+<text x="142" y="195" font-size="12" text-anchor="end" fill="#1f2a30">C Risiken, Szenarien</text>
+<rect x="150.0" y="180" width="32.3" height="22" rx="2" fill="#2f4b5c"><title>C Risiken, Szenarien: 8 voll</title></rect>
+<text x="166.1" y="195" font-size="11" text-anchor="middle" fill="#ffffff">8</text>
+<rect x="184.3" y="180" width="10.9" height="22" rx="2" fill="#6f8c9c"><title>C Risiken, Szenarien: 3 kurz</title></rect>
+<text x="203.1" y="195" font-size="12" font-weight="600" fill="#1f2a30">11</text>
+<text x="142" y="229" font-size="12" text-anchor="end" fill="#1f2a30">D Einzelanalysen</text>
+<rect x="150.0" y="214" width="186.6" height="22" rx="2" fill="#2f4b5c"><title>D Einzelanalysen: 44 voll</title></rect>
+<text x="243.3" y="229" font-size="11" text-anchor="middle" fill="#ffffff">44</text>
+<rect x="338.6" y="214" width="280.9" height="22" rx="2" fill="#6f8c9c"><title>D Einzelanalysen: 66 kurz</title></rect>
+<text x="479.0" y="229" font-size="11" text-anchor="middle" fill="#ffffff">66</text>
+<rect x="621.4" y="214" width="36.6" height="22" rx="2" fill="#c2d1d9"><title>D Einzelanalysen: 9 Sammelzeile</title></rect>
+<text x="639.7" y="229" font-size="11" text-anchor="middle" fill="#1f2a30">9</text>
+<text x="666.0" y="229" font-size="12" font-weight="600" fill="#1f2a30">119</text>
+<text x="142" y="263" font-size="12" text-anchor="end" fill="#1f2a30">E Querschnitt</text>
+<rect x="150.0" y="248" width="36.6" height="22" rx="2" fill="#2f4b5c"><title>E Querschnitt: 9 voll</title></rect>
+<text x="168.3" y="263" font-size="11" text-anchor="middle" fill="#ffffff">9</text>
+<rect x="188.6" y="248" width="15.1" height="22" rx="2" fill="#6f8c9c"><title>E Querschnitt: 4 kurz</title></rect>
+<rect x="205.7" y="248" width="2.3" height="22" rx="2" fill="#c2d1d9"><title>E Querschnitt: 1 Sammelzeile</title></rect>
+<text x="216.0" y="263" font-size="12" font-weight="600" fill="#1f2a30">14</text>
+<text x="0" y="304" font-size="10" fill="#5b6b73">Quelle: punkteliste.csv (T20.I); Teil D nach Zuschussbedarf Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]</text>
+</svg>

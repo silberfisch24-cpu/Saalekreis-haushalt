@@ -71,6 +71,7 @@ planjahr;ebene;richtung;kategorie;gemeinde;posten;haushaltsjahr;wertart;betrag_e
 2027;Einzelposten;am_standort;mischnutzung;Landsberg;42415 Sporthalle Landsberg;2026;Ansatz;535300.0;297700.0;80;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;am_standort;mischnutzung;Landsberg;42415 Sporthalle Landsberg;2028;Finanzplanung;452200.0;297700.0;52;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;am_standort;invest_eigenanteil;Querfurt;25212 Burg Querfurt: Investitionen, Auszahlungen minus Einzahlungen;2029;Finanzplanung;177900.0;497100.0;-64;|Wert − Median| > 100.000 EUR und > 50 % des Medians
+2027;Einzelposten;am_standort;freiwillig_kreisweit;kreisweit;53611 Breitband;2024;Ergebnis;164585.36;370600.0;-56;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;am_standort;freiwillig_kreisweit;kreisweit;57511 Tourismus;2024;Ergebnis;254922.99;580500.0;-56;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;am_standort;freiwillig_kreisweit;kreisweit;57511 Tourismus;2025;Ergebnis;244749.74;580500.0;-58;|Wert − Median| > 100.000 EUR und > 50 % des Medians
 2027;Einzelposten;von_gemeinde;erstattung_von_gemeinde;nicht aufgeteilt;36111 448203 Förderung von Kindern in Tageseinrichtungen/Tagespflege §§: Erstattung von Gemeinden - Gastkinder § 12c KiFöG;2025;Ergebnis;36084.6;150000.0;-76;|Wert − Median| > 100.000 EUR und > 50 % des Medians

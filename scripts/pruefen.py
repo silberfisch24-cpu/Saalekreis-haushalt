@@ -60,10 +60,19 @@ analysen/langfristlinien/sammle_ketten.py
 analysen/langfristlinien/erzeuge_t15.py
 analysen/langfristlinien/pruefe_zitate.py
 analysen/szenarien/erzeuge_t19.py
+gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
+gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
+gesamtanalyse/werkzeuge/erzeuge_ab.py
+gesamtanalyse/werkzeuge/erzeuge_c.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
+gesamtanalyse/werkzeuge/register.py
 """.split()
+# Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5); register.py zuletzt, es liest die übrigen Ausgaben.
+GA_WERKZEUGE = "gesamtanalyse/werkzeuge"
+# Ausnahmen von P6: erzeugt PDF, nicht deterministisch, keine Drift-Prüfung (P/T20.Q zu #282)
+DRUCKWERKZEUGE = {"gesamtanalyse/werkzeuge/erzeuge_pdf.py"}
 # Welche Änderungen welche Stufe auslösen (Prüfklassen A/B: Daten, Parser, Auswertungen → Drift; C: Atlas)
-DRIFT_PFADE = ("db/", "data/", "scripts/", "analysen/", "raw/", "tests/")
+DRIFT_PFADE = ("db/", "data/", "scripts/", "analysen/", "raw/", "tests/", "gesamtanalyse/")
 ATLAS_PFADE = ("dashboard/", "db/", "data/", "scripts/export_suche.py", "analysen/", "tests/atlas_konsistenz.js")
 
 ergebnis = []  # (stufe, ok, text)
@@ -138,7 +147,7 @@ def kernzahlen():
 
 def fingerabdruck():
     out = {}
-    for d in ("analysen", "data"):
+    for d in ("analysen", "data", "gesamtanalyse"):
         for p in (ROOT / d).rglob("*"):
             if p.is_file() and "__pycache__" not in p.parts:
                 out[p.relative_to(ROOT).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
@@ -148,7 +157,10 @@ def fingerabdruck():
 def drift():
     vorher = fingerabdruck()
     fehler = []
-    fremd = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "analysen").rglob("*.py")
+    kandidaten = list((ROOT / "analysen").rglob("*.py")) + [p for p in (ROOT / GA_WERKZEUGE).glob("*.py")
+                                                            if not p.name.startswith("test_")
+                                                            and p.relative_to(ROOT).as_posix() not in DRUCKWERKZEUGE]
+    fremd = sorted(p.relative_to(ROOT).as_posix() for p in kandidaten
                    if "__main__" in p.read_text(encoding="utf-8") and p.relative_to(ROOT).as_posix() not in GENERATOREN)
     if fremd:
         melde("Generatoren", False, "nicht in scripts/pruefen.py (GENERATOREN) eingetragen: " + ", ".join(fremd))
@@ -167,6 +179,27 @@ def drift():
     melde("Generatoren", not fehler, f"{len(GENERATOREN)} Generatoren, {len(fehler)} mit Abbruch (u. a. Sperre ungeprüfter Tabellen)")
     melde("Drift", not geaendert, f"{len(geaendert)} Ausgabedateien weichen vom eingecheckten Stand ab"
           + (" – Generatoren laufen lassen und Ausgaben mitcommitten" if geaendert else ""))
+
+
+def gesamtanalyse():
+    """Gesamtanalyse (T20.Q): Selbsttests, Register aktuell, Regel 11 öffentliches Repo. Formprüfung nur als Hinweis."""
+    schritte = [("Selbsttest Register", [GA_WERKZEUGE + "/test_register.py"]),
+                ("Selbsttest Grafik", [GA_WERKZEUGE + "/test_grafik.py"]),
+                ("Selbsttest Formprüfung", ["gesamtanalyse/qa/test_pruefe_form.py"]),
+                ("Register aktuell", [GA_WERKZEUGE + "/register.py", "--pruefen"]),
+                ("Regel 11 öffentlich", ["gesamtanalyse/qa/pruefe_form.py", "--oeffentlich"])]
+    for name, cmd in schritte:
+        if not (ROOT / cmd[0]).exists():
+            continue
+        r = subprocess.run(PY + cmd, cwd=ROOT, capture_output=True, text=True)
+        zeilen = (r.stdout + r.stderr).splitlines()
+        # Meldung: FEHLER-/„nicht“-Zeilen, sonst die letzten Zeilen (z. B. Traceback bei fehlendem Modul)
+        text = " | ".join(l for l in zeilen if "FEHLER" in l or "nicht" in l) or " | ".join(zeilen[-3:])
+        melde("Gesamtanalyse", r.returncode == 0, f"{name}: " + ("ok" if r.returncode == 0 else text[:400]))
+    if (ROOT / "gesamtanalyse/qa/pruefe_form.py").exists():
+        r = subprocess.run(PY + ["gesamtanalyse/qa/pruefe_form.py"], cwd=ROOT, capture_output=True, text=True)
+        print(f"   Formprüfung (nur Hinweis, Entscheidung T20.Q): {r.stdout.count('FEHLER')} Fehler, "
+              f"{r.stdout.count('PRÜFEN')} Prüfhinweise")
 
 
 def atlas():
@@ -230,6 +263,10 @@ def main():
         drift()
     else:
         print("-- Drift übersprungen (keine Änderung an Daten, Skripten oder Auswertungen)")
+    if trifft(("gesamtanalyse/",)):
+        gesamtanalyse()
+    else:
+        print("-- Gesamtanalyse übersprungen (keine Änderung unter gesamtanalyse/)")
     if trifft(ATLAS_PFADE):
         if shutil.which("node"):
             atlas()

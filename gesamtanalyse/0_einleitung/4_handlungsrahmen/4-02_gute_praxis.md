@@ -39,9 +39,9 @@ Kommunen, die ihre Haushalte tatsächlich ausgeglichen haben, taten mehr als das
 
 [^1]: Landkreis Vorpommern-Greifswald, Konzept zur Aufstellung des Haushaltssicherungskonzepts 2025, S. 99–108 (Kreistagsbeschluss 27.11.2023 zu flächendeckenden Organisationsuntersuchungen).
 [^2]: HMdF Hessen, Zwischenbilanz Kommunaler Schutzschirm 2014, S. 19–21; Hessischer Rechnungshof, Kreisfinanzbericht 2022, S. 41.
-[^3]: Kreis Pinneberg, Steuerungskonzept 2005; Leitfaden Kommunale Steuerung Baden-Württemberg 2016 (`analysen/controlling/BERICHT.md` Abschnitt 3).
+[^3]: Bertelsmann Stiftung, Analysen und Konzepte 4/2017, S. 11, 16 (Eckwerteverfahren); Kreis Pinneberg, Steuerungskonzept 2005; Leitfaden Kommunale Steuerung Baden-Württemberg 2016 (`analysen/controlling/BERICHT.md` Abschnitt 3).
 [^4]: § 109 Abs. 2 KV M-V nach Landkreis Vorpommern-Greifswald (wie Fn. 1); Übertragung auf Sachsen-Anhalt als Selbstbindung [E].
-[^5]: Bertelsmann Stiftung, Kommunaler Finanzreport/Analyse 4/2017 (Gemeinden); Hessischer Rechnungshof, Kommunalbericht 2015.
+[^5]: Bertelsmann Stiftung, Analysen und Konzepte 4/2017, S. 16 (Gemeinden ab 10.000 Einwohnern); Hessischer Rechnungshof, Kommunalbericht 2015, S. 154–155.
 [^6]: con_sens, Benchmarking Kreise Schleswig-Holstein, Kennzahlenvergleich 2024, S. 7–8; HMdF Hessen (wie Fn. 2), S. 19–20 (Benchmark als Bewertungskriterium); LRH Sachsen-Anhalt, Jahresbericht 2024 Teil 3, S. 49.
 [^7]: Bezirksamt Steglitz-Zehlendorf, Nachtrag Haushaltskonsolidierungskonzept Hilfen zur Erziehung, 16.02.2026, S. 9–13.
 [^8]: HMdF Hessen (wie Fn. 2), S. 20–21; LVwA Sachsen-Anhalt, Meldung 04.05.2026 (Halle).

@@ -67,7 +67,7 @@ Der Aufwand der zehn großen Hilfearten der Jugendhilfe stieg von 13,1 Mio. € 
 [^7]: con_sens (wie Fn. 1), S. 47–50 (Poolmodelle, Kooperation mit der Schule, qualifizierte Einzelfallsteuerung).
 [^8]: `analysen/jugendhilfe/BERICHT.md`, Kernaussage Nr. 4 und Abschnitt 1 (Zerlegung Menge/Preis der zehn Hilfearten [R]) (REG_2020_HH_Plan_Textfassung S. 57–60, 645–658; HH2027_T1 S. 645).
 [^9]: HH2027_T1 S. 81, nach `analysen/rahmenvertraege/BERICHT.md`.
-[^10]: LK Stendal, Vorlage 767/2023 (siehe `gesamtanalyse/0_massstab/VERTIEFUNG.md`); con_sens (wie Fn. 1), S. 38, 61; Kreisverwaltung Germersheim, Pressemitteilung 02.10.2026.
+[^10]: LK Stendal, Vorlage 767/2023 (siehe `gesamtanalyse/0_massstab/VERTIEFUNG.md`); con_sens (wie Fn. 1), S. 38, 61; Landkreis Germersheim, Meldung vom 02.10.2026 (mrn-news.de, Angaben der Kreisverwaltung).
 [^11]: Landesrahmenvertrag nach § 78f SGB VIII Sachsen-Anhalt (2001), Anlage 2 Teil A Nr. 6, § 6 Abs. 2; nach `analysen/rahmenvertraege/BERICHT.md` (Nachtrag, PR #295).
 
 </details>

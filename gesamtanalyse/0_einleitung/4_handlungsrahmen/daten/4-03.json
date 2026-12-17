@@ -1,0 +1,1715 @@
+{
+ "id": "4-03",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_4-03.py",
+ "titel": "Kreisumlage: rechtliche Grenze und Belastbarkeit der Gemeinden",
+ "punktwert_mio": {
+  "2027": 2.87,
+  "2028": 2.56,
+  "2029": 2.66,
+  "2030": 3.02,
+  "2031": 3.14,
+  "2032": 3.26
+ },
+ "punktwert_beleg": {
+  "2027": "[R] 1 % der Umlagegrundlagen 2027 (HH2027_ANL3 S. 3)",
+  "2028_2032": "[M] Teil 6 Grundannahmen (6-ZAHLEN.json, Szenario a; Szenariomodell T19)"
+ },
+ "kreisumlage_2027_mio": 123.7,
+ "umlagegrundlagen_2027_mio": 287.3,
+ "kreis_ergebnisplan_mio": {
+  "2024": 5.5,
+  "2025": 28.7,
+  "2026": -38.1,
+  "2027": -35.0,
+  "2028": -40.5,
+  "2029": -44.7,
+  "2030": -48.0
+ },
+ "kreis_ergebnisplan_beleg": "HH2027_ANL3 S. 8",
+ "kreis_2028_mit_erhoehung_mio": {
+  "0": -40.5,
+  "5": -27.7,
+  "10": -14.9
+ },
+ "neunjahrestest": {
+  "ist_median": {
+   "ohne Erhöhung": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+10 ab 2028": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 7,
+     "davon_durch_erhoehung": 5,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 7,
+     "davon_durch_erhoehung": 5,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 8,
+     "davon_durch_erhoehung": 6,
+     "ohne_ausgleich": 2,
+     "gemeinden": [
+      "Bad Dürrenberg",
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+5 ab 2028": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 5,
+     "davon_durch_erhoehung": 3,
+     "ohne_ausgleich": 1,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+5 ab 2028, +10 ab 2030": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 6,
+     "davon_durch_erhoehung": 4,
+     "ohne_ausgleich": 1,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+10 ab 2029": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 5,
+     "davon_durch_erhoehung": 3,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 6,
+     "davon_durch_erhoehung": 4,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+10 ab 2030": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+4 ab 2028, +7 ab 2030, +10 ab 2032": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 1,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    }
+   ]
+  },
+  "plan_2027": {
+   "ohne Erhöhung": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 8,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Querfurt",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 15,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 17,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 2,
+     "gemeinden": [
+      "Bad Dürrenberg",
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Merseburg",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    }
+   ],
+   "+10 ab 2028": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 8,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Querfurt",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 15,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 17,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 2,
+     "gemeinden": [
+      "Bad Dürrenberg",
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Merseburg",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    }
+   ],
+   "+5 ab 2028": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 8,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Querfurt",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 15,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 17,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 2,
+     "gemeinden": [
+      "Bad Dürrenberg",
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Merseburg",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    }
+   ],
+   "+5 ab 2028, +10 ab 2030": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 8,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Querfurt",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 15,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 17,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 2,
+     "gemeinden": [
+      "Bad Dürrenberg",
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Merseburg",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    }
+   ],
+   "+10 ab 2029": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 8,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Querfurt",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 15,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 17,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 2,
+     "gemeinden": [
+      "Bad Dürrenberg",
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Merseburg",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    }
+   ],
+   "+10 ab 2030": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 8,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Querfurt",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 15,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 17,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 2,
+     "gemeinden": [
+      "Bad Dürrenberg",
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Merseburg",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    }
+   ],
+   "+4 ab 2028, +7 ab 2030, +10 ab 2032": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 8,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Querfurt",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 15,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 17,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 2,
+     "gemeinden": [
+      "Bad Dürrenberg",
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Landsberg",
+      "Leuna",
+      "Merseburg",
+      "Mücheln",
+      "Obhausen",
+      "Petersberg",
+      "Querfurt",
+      "Salzatal",
+      "Schkopau",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal",
+      "Wettin-Löbejün"
+     ]
+    }
+   ]
+  },
+  "ist_median_anteile_2028": {
+   "ohne Erhöhung": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+10 ab 2028": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 7,
+     "davon_durch_erhoehung": 5,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 8,
+     "davon_durch_erhoehung": 6,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 9,
+     "davon_durch_erhoehung": 7,
+     "ohne_ausgleich": 2,
+     "gemeinden": [
+      "Bad Dürrenberg",
+      "Barnstädt",
+      "Braunsbedra",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+5 ab 2028": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 5,
+     "davon_durch_erhoehung": 3,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 5,
+     "davon_durch_erhoehung": 3,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 5,
+     "davon_durch_erhoehung": 3,
+     "ohne_ausgleich": 1,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+5 ab 2028, +10 ab 2030": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 5,
+     "davon_durch_erhoehung": 3,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 5,
+     "davon_durch_erhoehung": 3,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 6,
+     "davon_durch_erhoehung": 4,
+     "ohne_ausgleich": 1,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Schraplau",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+10 ab 2029": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 5,
+     "davon_durch_erhoehung": 3,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 6,
+     "davon_durch_erhoehung": 4,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Barnstädt",
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Steigra",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+10 ab 2030": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 2,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Teutschenthal"
+     ]
+    }
+   ],
+   "+4 ab 2028, +7 ab 2030, +10 ab 2032": [
+    {
+     "jahr": 2027,
+     "unter_3": 0,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": []
+    },
+    {
+     "jahr": 2028,
+     "unter_3": 1,
+     "davon_durch_erhoehung": 0,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2029,
+     "unter_3": 3,
+     "davon_durch_erhoehung": 1,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2030,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2031,
+     "unter_3": 4,
+     "davon_durch_erhoehung": 2,
+     "ohne_ausgleich": 0,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    },
+    {
+     "jahr": 2032,
+     "unter_3": 5,
+     "davon_durch_erhoehung": 3,
+     "ohne_ausgleich": 1,
+     "gemeinden": [
+      "Farnstädt",
+      "Mücheln",
+      "Petersberg",
+      "Schraplau",
+      "Teutschenthal"
+     ]
+    }
+   ]
+  }
+ },
+ "neunjahrestest_grenze": {
+  "unter_3_hoechstens": 5,
+  "ohne_ausgleich_hoechstens": 0,
+  "beleg": "§ 99 Abs. 3 Satz 5 Nr. 1 und 2 KVG LSA"
+ },
+ "gleichrang_2028_gemeinden_negativ": {
+  "ist_median": {
+   "0": 2,
+   "5": 5,
+   "10": 9
+  },
+  "plan_2027": {
+   "0": 17,
+   "5": 17,
+   "10": 18
+  }
+ },
+ "planungsguete_2025": {
+  "gemeinden_mit_plan": 19,
+  "plan_positiv": 8,
+  "ist_positiv": 13,
+  "plan_besser_als_ist": 1
+ },
+ "planungsguete_beleg": "Plan 2025: REG_2026_Beschluss_Anl3_Anh2_Saldo_lfd_Verwaltungstaetigkeit S. 1; Ist 2025: HH2027_ANL3_ANH2 S. 1",
+ "belastung": {
+  "einwohner_31_12_2025": 181327,
+  "zehn_punkte_mio_2028": 25.6,
+  "zehn_punkte_eur_je_ew_2028": 141,
+  "zehn_punkte_anteil_ku_2027_pct": 23.2,
+  "abschoepfung_2018_2025_pct": 40.76,
+  "abschoepfung_mit_10_punkten_pct": 50.2,
+  "abschoepfung_leuna_pct": 51.5,
+  "abschoepfung_leuna_mit_10_punkten_pct": 62.9,
+  "je_gemeinde_10_punkte_teur": {
+   "Leuna": 6328,
+   "Merseburg": 4152,
+   "Landsberg": 2059,
+   "Schkopau": 1786,
+   "Kabelsketal": 1427,
+   "Teutschenthal": 1410,
+   "Bad Dürrenberg": 1062,
+   "Wettin-Löbejün": 1043,
+   "Salzatal": 1029,
+   "Petersberg": 979,
+   "Querfurt": 909,
+   "Bad Lauchstädt": 897,
+   "Braunsbedra": 877,
+   "Mücheln": 703,
+   "Farnstädt": 348,
+   "Obhausen": 208,
+   "Steigra": 120,
+   "Barnstädt": 105,
+   "Schraplau": 98,
+   "Nemsdorf-Göhrendorf": 59
+  }
+ },
+ "salden_beleg": "HH2027_ANL3_ANH2 S. 1 (Ist 2019–2025, Plan 2026–2027, TEUR)",
+ "annahmen": [
+  "[A] Erhöhung frühestens ab 2028 (Sätze 2027 unverändert beschlossen, HH2027_ANL3 S. 21).",
+  "[A] Fortschreibung der Gemeindesalden ab 2028: Variante plan_2027 = Plan 2027 jeder Gemeinde (ungünstig); Variante ist_median = Median der Ist-Salden 2019–2025 (Planungsgüte siehe planungsguete_2025).",
+  "[M] Mehrbelastung je Gemeinde und Jahr = Punkte × Punktwert des Jahres (Teil 6, 2028: 2,56 Mio. EUR) × Anteil der Gemeinde an der Kreisumlage 2027; Näherung, weil die Umlagegrundlagen je Gemeinde nicht veröffentlicht sind und die Sätze (39/41/45) je Grundlage verschieden sind.",
+  "[M] Abschöpfungsquote mit 10 Punkten = Quote 2018–2025 × (43 + 10) / 43 (gewogener Satz 43 v. H., HH2027_ANL3 S. 4); Leuna mit Satz 45.",
+  "[E] Ausgeglichen = Saldo aus laufender Verwaltungstätigkeit > 0 (Wortlaut § 99 Abs. 3 Satz 5)."
+ ],
+ "grafik_1": {
+  "variante": "ist_median",
+  "reihen": {
+   "ohne Erhöhung": {
+    "2027": 0,
+    "2028": 1,
+    "2029": 2,
+    "2030": 2,
+    "2031": 2,
+    "2032": 2
+   },
+   "+10 ab 2028": {
+    "2027": 0,
+    "2028": 1,
+    "2029": 3,
+    "2030": 7,
+    "2031": 7,
+    "2032": 8
+   },
+   "+4 ab 2028, +7 ab 2030, +10 ab 2032": {
+    "2027": 0,
+    "2028": 1,
+    "2029": 3,
+    "2030": 4,
+    "2031": 4,
+    "2032": 4
+   },
+   "+10 ab 2030": {
+    "2027": 0,
+    "2028": 1,
+    "2029": 2,
+    "2030": 2,
+    "2031": 2,
+    "2032": 4
+   }
+  }
+ }
+}

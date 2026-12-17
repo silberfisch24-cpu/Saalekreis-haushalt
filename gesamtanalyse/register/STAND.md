@@ -14,3 +14,5 @@
 | Stufe | voll: 73 · kurz: 80 · Sammelzeile: 10 |
 
 Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).
+
+**Kapitelanfänge** (keine Diskussionspunkte): noch keine

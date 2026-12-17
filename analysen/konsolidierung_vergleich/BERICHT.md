@@ -93,7 +93,7 @@ Einwohnerzahlen sind gerundet und nicht einzeln belegt.
 
 ## 4. Bewertung: Was heißt das für den Saalekreis? (Einschätzung, keine Fakten)
 
-- **Ohne Landesprogramm fehlt der stärkste Hebel.** Sachsen-Anhalt hat derzeit kein Programm wie den Schutzschirm. STARK II war eine Teilentschuldung mit Konsolidierungspartnerschaft und ist ausgelaufen. Das Konzept für 2028 muss deshalb aus eigener Kraft tragen oder ein Landesprogramm einfordern. Eine Forderung an das Land ist ein eigener politischer Strang.
+- **Ohne Landesprogramm fehlt der stärkste Hebel.** Nach unserem Kenntnisstand hat Sachsen-Anhalt derzeit kein Programm wie den Schutzschirm, und STARK II (Teilentschuldung mit Konsolidierungspartnerschaft) ist ausgelaufen. *(Nicht geprüft, ohne Quelle.)* Das Konzept für 2028 muss deshalb aus eigener Kraft tragen oder ein Landesprogramm einfordern. Eine Forderung an das Land ist ein eigener politischer Strang.
 - **Leuna wirkt wie die Gewerbesteuer in Kassel, nur zeitversetzt.** Kassels Erfolg hing an der Gewerbesteuer. Beim Saalekreis hängt die Kreisumlage an Leunas Steuerkraft (siehe T7/T15). Ein Konzept, das auf Steuerzuwachs setzt, ist ebenso schwankungsanfällig. Die Erfolgsfälle zeigen, dass gute Jahre in Kassenkredit-Tilgung und Rücklage gehen sollten, nicht in neue Daueraufgaben.
 - **Die Kreisumlage ist kein Konsolidierungsbeitrag des Kreises.** Sie verlagert die Last. Ein glaubwürdiges Konzept trennt Maßnahmen im Kreishaushalt von Umlageeffekten, so wie der Hessische Rechnungshof erst die Aufwandsseite prüft.
 - **Die Rückfälle zeigen den Kern:** Sozial- und Jugendhilfe. Dieselbe Linie hat T15 für den Saalekreis gefunden (Jugendhilfe mit Preis- statt Mengeneffekt). Ein Konzept 2028 ohne eigene Steuerung der Jugendhilfe würde nach dieser Erfahrung nicht halten.
@@ -110,7 +110,7 @@ Einwohnerzahlen sind gerundet und nicht einzeln belegt.
   3. Stadt Kassel, Konsolidierungsvertrag mit Anlagen (ratsinfo.kassel.de) [Q7]
   4. Bertelsmann-Arbeitskreis Haushaltskonsolidierung 2018 [Q40]
   5. Stolzenberg (2018), Dissertation TU Darmstadt, zu den Konsolidierungsprogrammen der Länder und kreisfreien Städte, und Tschorn (2018), Hochschule Harz, zur Konsolidierung in Sachsen-Anhalt [Q40]
-- Eigene Prüfung der Zahlen durch P steht aus.
+- P (17.12.) hat die innere Stimmigkeit geprüft. Die Zahlen der Quellen sind nicht gegen die Originale geprüft, weil die Seiten aus der Cloud gesperrt sind.
 
 ---
 

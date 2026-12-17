@@ -251,7 +251,7 @@ def gegenproben():
 def grafik_empfindlichkeit(zeilen, schluessel, titel, beschreibung, quelle, pid, n, bezug):
     zeilen = sorted([z for z in zeilen if z[schluessel] is not None and abs(z[schluessel]) >= 0.05],
                     key=lambda z: -abs(z[schluessel]))[:12]
-    h = 40 + 26 * len(zeilen) + 80
+    h = 40 + 26 * len(zeilen) + 50
     svg = g.Svg(titel, beschreibung, b=900, h=h)
     links, rechts, oben = 420, 860, 40
     vmax = max(abs(z[schluessel]) for z in zeilen)
@@ -274,7 +274,7 @@ def grafik_empfindlichkeit(zeilen, schluessel, titel, beschreibung, quelle, pid,
         farbe = g.GUT if v > 0 else g.SCHLECHT
         svg.rect(min(x(0), x(v)), yy + 5, abs(x(v) - x(0)), 16, farbe, rx=0)
         svg.text(x(v) + (5 if v > 0 else -5), yy + 17, g.de(v, 1, vz=True), 11.5, g.TEXT, "start" if v > 0 else "end", 600)
-    svg.quelle(*quelle)
+    # Quelle steht als Fußnote im Dokument (DOKUPRAXIS §7, Christian 17.12.2026 21:14), nicht im Bild
     svg.schreibe(ZIEL / "grafiken" / f"{pid}_{n}.svg")
 
 

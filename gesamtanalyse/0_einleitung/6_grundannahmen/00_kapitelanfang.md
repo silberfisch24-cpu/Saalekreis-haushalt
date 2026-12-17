@@ -10,12 +10,13 @@ quellenstand: original
 
 Die Modellzahlen bis 2032 beruhen auf 18 Annahmen: 12 sind bestätigt, 6 von uns gesetzt. Ohne Maßnahmen wiegt der Kostentrend am schwersten: Ein Prozentpunkt mehr Wachstum verschiebt das Ergebnis 2032 um rund 12 Mio. EUR, schwächere Einnahmen um bis zu 15 Mio. EUR [M]. In keiner Variante ändert sich der Befund, dass das Eigenkapital 2029 negativ wird.
 
-![Der Kostentrend verschiebt das Ergebnis 2032 am stärksten, die Einnahmen um bis zu 15 Mio.](grafiken/6-00_1.svg)
-Quelle: Szenariomodell T19 [M], Szenario a; je Balken genau eine Annahme verändert.
+![Der Kostentrend verschiebt das Ergebnis 2032 am stärksten, die Einnahmen um bis zu 15 Mio.](grafiken/6-00_1.svg)[^1]
 
 ## Worum es geht
 
 Teil 6 zeigt, worauf die Modellzahlen der Teile 1 und 2 stehen. Bezug ist die korrigierte Planung ohne Maßnahmen: Ergebnis 2032 −118,1 Mio. EUR, Eigenkapital Ende 2032 −353,5 Mio. EUR [M]. Je Annahme stehen Wert, Herleitung, Beleg, Status und Empfindlichkeit in 6-01 bis 6-04. Maßnahmen und Hebelregeln gehören nicht hierher (Teil 5 und Teil C).
+
+[^1]: Szenariomodell T19 [M], Basis HH 2027 (HH2027_T1) und Ist 2020–2025 der Teilergebnispläne; Szenario a, je Balken genau eine Annahme verändert.
 
 <details><summary>Weitere Details</summary>
 

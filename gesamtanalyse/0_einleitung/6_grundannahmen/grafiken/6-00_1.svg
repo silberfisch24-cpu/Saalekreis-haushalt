@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 432" width="900" height="432" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 402" width="900" height="402" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Der Kostentrend verschiebt das Ergebnis 2032 am stärksten, die Einnahmen um bis zu 15 Mio.</title>
 <desc id="d">Veränderung des Ergebnisses 2032 der korrigierten Planung ohne Maßnahmen je veränderter Annahme</desc>
-<rect width="900" height="432" fill="#ffffff"/>
+<rect width="900" height="402" fill="#ffffff"/>
 <line x1="420.0" y1="36.0" x2="420.0" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="420.0" y="366.0" font-size="11" fill="#5b6b67" text-anchor="middle">−30</text>
 <line x1="456.7" y1="36.0" x2="456.7" y2="352.0" stroke="#d5dedb" stroke-width="1"/>
@@ -66,6 +66,4 @@
 <text x="410.0" y="342.0" font-size="11.5" fill="#17211f" text-anchor="end">(11) Kassenkreditzins 5 % statt 3 %</text>
 <rect x="618.1" y="331.0" width="21.9" height="16.0" rx="0" fill="#c84f00"/>
 <text x="613.1" y="343.0" font-size="11.5" fill="#17211f" text-anchor="end" font-weight="600">−3,0</text>
-<text x="20.0" y="405.0" font-size="11" fill="#5b6b67" text-anchor="start">Quelle: Szenariomodell T19 [M]; Basis HH 2027 (HH2027_T1), Ist 2020–2025 aus Teilergebnisplänen; Szenario a.</text>
-<text x="20.0" y="420.0" font-size="11" fill="#5b6b67" text-anchor="start">Je Balken wird genau eine Annahme verändert, alles andere bleibt gleich.</text>
 </svg>

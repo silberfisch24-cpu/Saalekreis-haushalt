@@ -6,8 +6,8 @@ Nur Bericht, nichts im Atlas (Bauen erst nach Christians Freigabe).
 
 ## Erledigt (17.12.2026)
 - `data/texte/build_chronologisch.py` neu laufen lassen (Tabellenköpfe 2020 aus #249), `_stand_eingang.md` nachgezogen.
-- `analysen/langfristlinien/`: Planketten Gesamt/TH aus den Plan-DBs 2020–2027 (`sammle_ketten.py`), Tabellen L1–L7
-  (`erzeuge_t15.py`), 68 Zitate mit Seitenprüfung (`zitate.csv`, `pruefe_zitate.py`: 68/68), Bericht `BERICHT.md`.
+- `analysen/langfristlinien/`: Planketten Gesamt/TH aus den Plan-DBs 2020–2027 (`sammle_ketten.py`), Tabellen L1–L8
+  (`erzeuge_t15.py`), 70 Zitate mit Seitenprüfung (`zitate.csv`, `pruefe_zitate.py`: 70/70), Bericht `BERICHT.md`.
 
 ## Kernergebnisse
 - Ist 2019–2025 jedes Jahr besser als Plan (Mittel +10,9 Mio.); Polster schrumpft (Personal 4,5 → 0,9), seit 2024 Transfer über Ansatz.
@@ -20,6 +20,10 @@ Nur Bericht, nichts im Atlas (Bauen erst nach Christians Freigabe).
   Mehraufwand 10 Mio. „nicht erheblich“; Investitionsgrenze 2022 „für Flexibilität“ 0,5 → 1,0 Mio. Jugend in jedem Ergebnis-Nachtrag
   aufgestockt, 2025 trotzdem 0,7 über Ansatz; Gesamt-Ist 14,1 (2020) / 17,2 (2025) besser als Nachtrag. Offene Frage: Klinikum 2025
   laut Plan 2026 4,5 Mio. gewährt, Ist-Konto 2,0 Mio.; Grenze 10 Mio. brutto oder netto (Transfer 2024 +13,8).
+
+- Leuna/Kreisumlage (Abschnitt 6a, L8, Wunsch Christian 10:00): Kreisumlage J beruht auf Steuer-Ist J−2, Planjahr ≤ 0,3 % genau;
+  zweites Jahr trotzdem −4,4 bis +15,7 daneben (Pauschalen, Nachhall FAU nicht abgebildet). 2028: Kämmerei −18 Mio. Leuna-Effekt,
+  Plan nur −7,7; Szenario Kreisumlage 2028 6–13 Mio. unter Plan, Schlüsselzuweisung gleicht teils aus (FAG offen).
 
 ## Offen / Hinweise
 - Ist je TH/Produkt aus Folgeplänen (vorläufig); JA 2025 fehlt. ÖPNV-Umsetzung TH 04 → 06 (HH2022_HP S. 45) beachtet.

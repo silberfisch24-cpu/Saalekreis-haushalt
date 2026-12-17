@@ -142,3 +142,54 @@ Nachträge gab es 2020, 2022, 2025 und 2026. Der Nachtrag 2022 änderte nur Verp
 
 Ist 2020 aus HH2022_HP, Ist 2025 aus HH2027_T1 (vorläufig). Ist 2026 offen.
 
+## L8 Leuna und die Kreisumlage
+
+### L8a Kreisumlage je Jahr (Festsetzung; 2027 Planung)
+
+| Jahr | gesamt | Leuna | übrige 19 | Anteil Leuna | Beleg Leuna |
+|---|---:|---:|---:|---:|---|
+| 2019 | 99,7 | 29,7 | 70,0 | 29,8 % | REG_2021_Entwurf_HH_Plan_Textfassung S. 26 |
+| 2020 | 96,5 | 25,7 | 70,9 | 26,6 % | REG_2021_Entwurf_HH_Plan_Textfassung S. 26 |
+| 2021 | 94,1 | 21,5 | 72,5 | 22,9 % | raw/text/2023_plan.txt (Teilextrakt) S. 25 |
+| 2022 | 101,2 | 26,8 | 74,4 | 26,5 % | raw/text/2023_plan.txt (Teilextrakt) S. 25 |
+| 2023 | 92,9 | 10,1 | 82,8 | 10,9 % | REG_2024_Beschluss_Anl3_Abwaegung_Kreisumlage S. 3 |
+| 2024 | 107,9 | 28,5 | 79,3 | 26,4 % | REG_2025_Beschluss_Anl3_Abwaegung_Kreisumlage S. 3 |
+| 2025 | 177,1 | 85,9 | 91,2 | 48,5 % | REG_2026_Beschluss_Anl3_Abwaegung_Kreisumlage S. 3 |
+| 2026 | 110,2 | 13,7 | 96,5 | 12,4 % | HH2027_ANL3 S. 3 |
+| 2027 | 123,7 | 30,6 | 93,1 | 24,7 % | HH2027_ANL3 S. 3 |
+
+Summe der 20 Gemeinden aus `analysen/leuna_kreisumlage/zeitreihe_kreisumlage_gemeinden.csv` (T7, je Wert mit Seite).
+
+### L8b Fortschreibung der Kreisumlage: Was wann bekannt war
+
+Kreisumlage im Jahr J beruht auf dem Steuer-Ist J−2. Ein Plan, der im Herbst des Jahres A für A+1 aufgestellt wird, kennt das Steuer-Ist A−1 (→ Kreisumlage A+1) vollständig und das laufende Jahr A (→ A+2) fast vollständig. Ab A+3 hängt die Fortschreibung an Prognosen.
+
+| Plan | Jahr | Grundlage Steuerjahr | Stand der Grundlage bei Aufstellung | Plan/Finanzplanung | Festsetzung | Abweichung | Beleg Plan |
+|---|---|---|---|---:|---:|---:|---|
+| 2020 | 2020 | 2018 | abgeschlossen | 96,5 | 96,5 | +0,0 | HH2020_HP S. 690 |
+| 2020 | 2021 | 2019 | laufendes Jahr, fast bekannt | 98,5 | 94,1 | −4,4 | HH2020_HP S. 690 |
+| 2020 | 2022 | 2020 | Prognose | 96,5 | 101,2 | +4,7 | HH2020_HP S. 690 |
+| 2020 | 2023 | 2021 | Prognose | 98,3 | 92,9 | −5,4 | HH2020_HP S. 690 |
+| 2021 | 2021 | 2019 | abgeschlossen | 94,0 | 94,1 | +0,1 | HH 2021 Entwurf S. 26 (T7 B172) |
+| 2021 | 2022 | 2020 | laufendes Jahr, fast bekannt | 94,0 | 101,2 | +7,2 | HH 2021 Entwurf S. 603 (T7 B156–B158) |
+| 2021 | 2023 | 2021 | Prognose | 94,0 | 92,9 | −1,1 | HH 2021 Entwurf S. 603 (T7 B156–B158) |
+| 2021 | 2024 | 2022 | Prognose | 97,4 | 107,9 | +10,4 | HH 2021 Entwurf S. 603 (T7 B156–B158) |
+| 2023 | 2023 | 2021 | abgeschlossen | 92,9 | 92,9 | +0,0 | HH2023_HP S. 727 |
+| 2023 | 2024 | 2022 | laufendes Jahr, fast bekannt | 110,0 | 107,9 | −2,1 | HH2023_HP S. 727 |
+| 2023 | 2025 | 2023 | Prognose | 102,0 | 177,1 | +75,1 | HH2023_HP S. 727 |
+| 2023 | 2026 | 2024 | Prognose | 106,0 | 110,2 | +4,2 | HH2023_HP S. 727 |
+| 2025 | 2025 | 2023 | abgeschlossen | 177,1 | 177,1 | +0,0 | HH2025_T1 S. 773 |
+| 2025 | 2026 | 2024 | laufendes Jahr, fast bekannt | 100,9 | 110,2 | +9,3 | HH2025_T1 S. 773 |
+| 2025 | 2027 | 2025 | Prognose | 115,0 | 123,7 | +8,7 | HH2025_T1 S. 773 |
+| 2025 | 2028 | 2026 | Prognose | 115,0 | – | – | HH2025_T1 S. 773 |
+| 2026 | 2026 | 2024 | abgeschlossen | 109,9 | 110,2 | +0,3 | HH2026_T1 S. 769 |
+| 2026 | 2027 | 2025 | laufendes Jahr, fast bekannt | 108,0 | 123,7 | +15,7 | HH2026_T1 S. 769 |
+| 2026 | 2028 | 2026 | Prognose | 108,0 | – | – | HH2026_T1 S. 769 |
+| 2026 | 2029 | 2027 | Prognose | 96,5 | – | – | HH2026_T1 S. 769 |
+| 2027 | 2027 | 2025 | abgeschlossen | 123,7 | 123,7 | +0,0 | HH2027_T1 S. 765 |
+| 2027 | 2028 | 2026 | laufendes Jahr, fast bekannt | 116,0 | – | – | HH2027_T1 S. 765 |
+| 2027 | 2029 | 2027 | Prognose | 116,0 | – | – | HH2027_T1 S. 765 |
+| 2027 | 2030 | 2028 | Prognose | 125,0 | – | – | HH2027_T1 S. 765 |
+
+Abweichung = Festsetzung − Plan (positiv = mehr eingenommen als geplant). 2027: Planung nach vorläufigen Steuerkraftzahlen (HH2027_ANL3 S. 3); HH 2022 und HH 2024 enthalten das Konto nicht (Kurzfassung/Teilextrakt). Plan = Ansatz im Planjahr.
+

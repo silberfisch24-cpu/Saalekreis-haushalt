@@ -109,6 +109,53 @@ def l7_nachtraege(V):
     schreibe_csv("l7_nachtraege.csv", ["ebene", "jahr_oder_th", "satzung", "nach_nachtrag", "ist", "beleg"], rows)
     return md
 
+def l8_leuna_kreisumlage():
+    """Kreisumlage gesamt / Leuna / übrige 19 (Festsetzungen, T7) und Fortschreibung Konto 61111.418200 in den Plänen."""
+    zr = ROOT / "analysen/leuna_kreisumlage/zeitreihe_kreisumlage_gemeinden.csv"
+    ges, leu, bel = defaultdict(float), {}, {}
+    for x in csv.DictReader(open(zr, encoding="utf-8")):
+        j = int(x["jahr"]); ges[j] += float(x["kreisumlage_eur"]) / 1e6
+        if x["gemeinde"] == "Leuna":
+            leu[j] = float(x["kreisumlage_eur"]) / 1e6; bel[j] = f"{x['dokument_id']} S. {x['seite']}"
+    md = ["## L8 Leuna und die Kreisumlage", "", "### L8a Kreisumlage je Jahr (Festsetzung; 2027 Planung)", "",
+          "| Jahr | gesamt | Leuna | übrige 19 | Anteil Leuna | Beleg Leuna |", "|---|---:|---:|---:|---:|---|"]
+    rows = []
+    for j in sorted(ges):
+        md.append(f"| {j} | {f(ges[j])} | {f(leu[j])} | {f(ges[j]-leu[j])} | {f(100*leu[j]/ges[j])} % | {bel[j]} |")
+        rows.append(["festsetzung", j, round(ges[j], 3), round(leu[j], 3), round(ges[j] - leu[j], 3), bel[j]])
+    md += ["", "Summe der 20 Gemeinden aus `analysen/leuna_kreisumlage/zeitreihe_kreisumlage_gemeinden.csv` (T7, je Wert mit Seite).", ""]
+    # Fortschreibung im Konto 418200
+    plaene = {2020: "db/haushalt_2020.sqlite", 2023: "db/haushalt_2023.sqlite", 2025: "db/haushalt_2025.sqlite",
+              2026: "db/haushalt_2026.sqlite", 2027: "db/haushalt.sqlite"}
+    fp = {}
+    for pj, d in plaene.items():
+        for j, a, b, dok, se in sqlite3.connect(ROOT / d).execute(
+                "select jahr, art, betrag_eur, dokument_id, seite from wert where schluessel='61111.418200' and plan='Ergebnisplan' "
+                "and art in ('Ansatz','Finanzplanung') and jahr>=?", (pj,)):
+            fp[(pj, j)] = (b / 1e6, f"{dok} S. {se}")
+    # Entwurf HH 2021: Konto nur im Textextrakt (T7, B156–B158)
+    for j, b in ((2021, 93.998269), (2022, 94.0), (2023, 94.0), (2024, 97.4086)):
+        fp[(2021, j)] = (b, "HH 2021 Entwurf S. 603 (T7 B156–B158)" if j > 2021 else "HH 2021 Entwurf S. 26 (T7 B172)")
+    md += ["### L8b Fortschreibung der Kreisumlage: Was wann bekannt war", "",
+           "Kreisumlage im Jahr J beruht auf dem Steuer-Ist J−2. Ein Plan, der im Herbst des Jahres A für A+1 aufgestellt wird, kennt "
+           "das Steuer-Ist A−1 (→ Kreisumlage A+1) vollständig und das laufende Jahr A (→ A+2) fast vollständig. Ab A+3 hängt die "
+           "Fortschreibung an Prognosen.", "",
+           "| Plan | Jahr | Grundlage Steuerjahr | Stand der Grundlage bei Aufstellung | Plan/Finanzplanung | Festsetzung | Abweichung | Beleg Plan |",
+           "|---|---|---|---|---:|---:|---:|---|"]
+    stand = {1: "abgeschlossen", 2: "laufendes Jahr, fast bekannt", 3: "Prognose", 4: "Prognose"}
+    for pj in sorted(plaene.keys() | {2021}):
+        for j in range(pj, pj + 4):
+            if (pj, j) not in fp:
+                continue
+            w, b = fp[(pj, j)]; h = j - pj + 1
+            ist = ges.get(j) if j <= 2027 else None
+            md.append(f"| {pj} | {j} | {j-2} | {stand[h]} | {f(w)} | {f(ist)} | {fs(None if ist is None else ist - w)} | {b} |")
+            rows.append([f"plan_{pj}", j, round(w, 3), None, None if ist is None else round(ist, 3), b])
+    md += ["", "Abweichung = Festsetzung − Plan (positiv = mehr eingenommen als geplant). 2027: Planung nach vorläufigen Steuerkraftzahlen (HH2027_ANL3 S. 3); "
+           "HH 2022 und HH 2024 enthalten das Konto nicht (Kurzfassung/Teilextrakt). Plan = Ansatz im Planjahr.", ""]
+    schreibe_csv("l8_leuna_kreisumlage.csv", ["reihe", "jahr", "gesamt_oder_plan", "leuna", "uebrige_oder_festsetzung", "beleg"], rows)
+    return md
+
 def main():
     V = lade_ketten()
     md = ["# T15 – Tabellen Langfristlinien 2020–2027", "",
@@ -241,6 +288,7 @@ def main():
 
     # L7 Nachtragshaushalte
     md += l7_nachtraege(V)
+    md += l8_leuna_kreisumlage()
     (OUT / "TABELLEN.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("geschrieben:", OUT / "TABELLEN.md")
 

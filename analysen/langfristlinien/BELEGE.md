@@ -71,6 +71,23 @@
 | Leuna-Einbruch 2023 angekündigt | HH2022_HP S. 73 |
 | „Einmaleffekt“ 2025 | HH2024_KF S. 81 |
 
+## 6a. Leuna und die Kreisumlage
+
+| Aussage im Bericht | Beleg |
+|---|---|
+| Kreisumlage gesamt, Leuna, übrige 19 je Jahr 2019–2027 | L8a (`out/l8_leuna_kreisumlage.csv`), Quelle T7 `analysen/leuna_kreisumlage/zeitreihe_kreisumlage_gemeinden.csv` je Wert mit Seite |
+| Kreisumlage Jahr J beruht auf Steuer-Ist J−2 | HH2024_KF S. 25, 82; § 14 FAG (T7-Bericht Abschnitt 2) |
+| Planjahr trifft Festsetzung auf ≤ 0,3 % | T7 B171–B177; L8b |
+| Fortschreibung je Plan gegen Festsetzung | L8b: HH2020_HP S. 690; HH 2021 Entwurf S. 603 (T7 B156–B158); HH2023_HP S. 727; HH2025_T1 S. 773; HH2026_T1 S. 769; HH2027_T1 S. 765 |
+| Nachhall 2026 12,2 Mio.; Anstieg 2027 zu zwei Dritteln aus Grundlage Schlüsselzuweisungen | HH2027_ANL3 S. 3–4; T7-Bericht Abschnitt 4a |
+| Leuna 2026 rund 20 Mio. Gewerbesteuer, 50 Mio. weniger als 2025, Kreisumlage 2028 −18 Mio.; keine Rechnung je Gemeinde | Antwort Kreisverwaltung (AL Finanzwesen) vom 07.12.2026, Abschnitt Kreisumlage (Upload im Projekt, 09.12.2026) |
+| Leuna: Gewerbesteuer ab 2026 dauerhaft rund 20 Mio. niedriger; Rückzahlungen 2026; Revision 2027 | Schreiben Stadt Leuna 13.08.2026, HH2027_ANL3_ANH3_1 S. 32 (Scan, visuell gelesen) |
+| Leunas Plan Kreisumlage 2027–2030: 30,95 / 5,15 / 12,34 / 15,72 | Haushaltsplan Leuna 2026/2027, Vorbericht 4.3 (T7 B66, B82–B84) |
+| Kreis 2028–2030: Kreisumlage 116,0 / 116,0 / 125,0; Schlüsselzuweisung 26,0 / 26,0 / 22,0; 2027: 21,0 | HH2027_T1 S. 765, S. 28 |
+| Folgejahre „nach der mittelfristigen Finanzplanung der Stadt Leuna“ | HH2027_T1 S. 93 |
+| Modell: −40 Mio. Steuerkraft → +11 bis 14 Mio. Schlüsselzuweisung | T7-Bericht Abschnitt 5 (Var. A/B), [R] |
+| FAG 2027 nicht beschlossen | HH2027_T1 S. 27 |
+
 ## 7. Konsolidierung
 
 | Aussage im Bericht | Beleg |

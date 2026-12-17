@@ -66,5 +66,7 @@ OK   Z65 HH2026_NT1 S. 7
 OK   Z66 HH2026_NT1 S. 8
 OK   Z67 HH2026_T1 S. 39
 OK   Z68 HH2026_T1 S. 10
+OK   Z69 HH2024_KF S. 82
+OK   Z70 HH2027_T1 S. 93
 
-68 gefunden, 0 nicht auf der genannten Seite
+70 gefunden, 0 nicht auf der genannten Seite

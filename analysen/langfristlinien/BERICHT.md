@@ -2,8 +2,8 @@
 
 *Thread T15 · Stand 17.12.2026 · Grundlage für ein Konsolidierungskonzept zum HH 2028. Mio. EUR. Die Belege (Dokument und
 Seite) stehen in `BELEGE.md`, die Belege je Tabellenwert in `out/*.csv`. Kennzeichnung: ohne Zusatz = Fakt aus Plan oder Jahresabschluss · **[R]** = eigene Rechnung · **[KI]** = Einschätzung,
-keine Feststellung. Zitate sind wörtlich und gegen die Seite geprüft (`zitate.csv`, `out/zitatpruefung.txt`: 68 von 68).
-Tabellen L1–L7: `out/TABELLEN.md`.*
+keine Feststellung. Zitate sind wörtlich und gegen die Seite geprüft (`zitate.csv`, `out/zitatpruefung.txt`: 70 von 70).
+Tabellen L1–L8: `out/TABELLEN.md`.*
 
 ## Kernaussage
 
@@ -24,6 +24,9 @@ Tabellen L1–L7: `out/TABELLEN.md`.*
    der Ergebnisplan geändert wurde, bekam die Jugend mehr Geld. Das Gesamtergebnis fiel danach trotzdem 14,1 (2020) und
    17,2 Mio. EUR (2025) besser aus als im Nachtrag (L7). Die Schwellen für einen Pflicht-Nachtrag hat der Kreis seit 2024 selbst hoch
    gesetzt: 5 Mio. EUR mehr Fehlbetrag und 10 Mio. EUR Mehraufwand gelten als „nicht erheblich“.
+7. **Die Kreisumlage ist zwei Jahre im Voraus weitgehend bekannt, wird aber pauschal fortgeschrieben.** Sie beruht auf dem
+   Steuer-Ist zwei Jahre vorher, und Leuna kennt sein Ist. Trotzdem lag die Fortschreibung für das zweite Planjahr bis zu 15,7 Mio. EUR
+   daneben. Für 2028 setzt der Kreis 116,0 Mio. EUR an; mit Leunas Zahlen sind es 6 bis 13 Mio. EUR weniger (Abschnitt 6a).
 
 ## Die Linien auf einen Blick
 
@@ -32,7 +35,7 @@ Tabellen L1–L7: `out/TABELLEN.md`.*
 | Jahresergebnis | Defizit geplant, Ausgleich über Rücklage | Ist jedes Jahr besser, +2,9 bis +16,5 | Plan zu vorsichtig |
 | Finanzplanung | Defizite in den Folgejahren | Aufwand und Ertrag wachsen viel schneller als geplant | Richtung ja, Höhe nein |
 | Rücklage / Liquidität | in 2–3 Jahren aufgebraucht, dann Kassenkredite | Rücklage gestiegen, Bestand Ende 2025 109,2 | bis 2025 nicht |
-| Leuna / Kreisumlage | starke Schwankung mit zwei Jahren Verzug | Einbruch 2023 und Spitze 2025 so eingetreten | ja |
+| Leuna / Kreisumlage | starke Schwankung mit zwei Jahren Verzug; Folgejahre nach Leunas Finanzplanung | Richtung stimmt; Höhe im zweiten Jahr bis 15,7 daneben, 2028 6–13 zu hoch | Richtung ja, Höhe nein |
 | Jugendhilfe | mehr Fälle, Mehrbedarf rund 2 Mio. im Jahr | Fälle 2020–2025 gleich, Kosten je Fall hoch; +3,8 Mio. im Jahr | teilweise |
 | Personal | Tarif +2 %, Ausgleich durch unbesetzte Stellen | Ausgleich im Jahr ja, aber +5,9 % im Jahr und schrumpfendes Polster | teilweise |
 | Konsolidierung | „stetige Haushaltskonsolidierung“, Aufgabenkritik, Organisationsuntersuchung | kein beziffertes Programm; Stellen +115 seit 2021 | nein |
@@ -144,10 +147,67 @@ aber kleiner (Abschnitt 1). Die angekündigten Steuerungsschritte haben bis 2025
 **Fakt.** Die Hebesätze der Kreisumlage betragen 2020 wie 2026 39 v. H. der Schlüsselzuweisungen und 41 v. H. der Steuerkraftzahlen. Für 2027 wurden sie „unverändert zum Vorjahr zum Ansatz gebracht“. Jeder Rückblick in den Plänen
 2020–2027 vermerkt, dass sie gegenüber dem Vorjahr gleich blieben.
 
-**Treffsicherheit.** Die Verwaltung hat die Leuna-Schwankungen der Richtung nach richtig vorhergesagt. Den Einbruch 2023 kündigte
-schon der Plan 2022 an. 2023 wurde dann das einzige Jahr mit Fehlbetrag (−1,2 Mio. EUR, L1). Den Anstieg 2025
-nannte der Plan 2024 „Einmaleffekt“. Die Höhe der Ausschläge ist nicht planbar: Drei Jahre im Voraus lag Teilhaushalt 10
-für 2025 um 78,9 Mio. EUR zu niedrig (L2).
+**Treffsicherheit im Überblick.** Die Verwaltung hat die Leuna-Schwankungen der Richtung nach richtig vorhergesagt. Den Einbruch 2023
+kündigte schon der Plan 2022 an. 2023 wurde dann das einzige Jahr mit Fehlbetrag (−1,2 Mio. EUR, L1). Den Anstieg 2025 nannte der
+Plan 2024 „Einmaleffekt“. Wie genau die Höhe vorhersehbar ist, hängt davon ab, ob Leunas Steuer-Ist schon bekannt ist (Abschnitt 6a).
+
+## 6a. Leuna und die Kreisumlage: Was vorhersehbar ist und was nicht
+
+**Worum es geht.** Die Kreisumlage eines Jahres beruht auf dem Steuer-Ist der Gemeinden zwei Jahre vorher. Leuna schwankt so stark,
+dass es die Reihe allein bestimmt. Wer Leunas Steuer-Ist kennt, kennt damit die Kreisumlage zwei Jahre im Voraus. Die Stadt Leuna
+kennt im Herbst ihr Gewerbesteuer-Ist des laufenden Jahres weitgehend. Die Kämmerei des Kreises nennt es in ihrer Antwort vom
+Dezember 2026 selbst.
+
+**Fakt: Die Reihe (L8a).** Leuna zahlte 2019–2027 zwischen 10,1 und 85,9 Mio. EUR Kreisumlage. Das waren 11 bis 49 % der gesamten
+Kreisumlage. Die übrigen 19 Gemeinden zahlten stetig mehr: 70,0 Mio. EUR (2019), 96,5 Mio. EUR (2026), im Mittel +4,7 % im Jahr [R].
+Ihr Anteil stieg von 70 auf 88 %. Die Ausschläge der Gesamtsumme kommen fast nur aus Leuna: 2023 −16,7, 2025 +57,4, 2026 −72,2 Mio. EUR.
+
+**Fakt: Was der Kreis wann wusste (L8b).** Für das Planjahr selbst trifft der Ansatz die Festsetzung auf höchstens 0,3 % genau,
+weil die Steuerkraftzahlen dann feststehen. Für das zweite Jahr ist die Grundlage (das laufende Steuerjahr) bei Aufstellung
+fast bekannt. Trotzdem lag die Fortschreibung hier deutlich daneben:
+
+| Plan | Jahr | Fortschreibung | Festsetzung | Abweichung |
+|---|---|---:|---:|---:|
+| 2020 | 2021 | 98,5 | 94,1 | −4,4 |
+| 2021 | 2022 | 94,0 | 101,2 | +7,2 |
+| 2023 | 2024 | 110,0 | 107,9 | −2,1 |
+| 2025 | 2026 | 100,9 | 110,2 | +9,3 |
+| 2026 | 2027 | 108,0 | 123,7 (Planung) | +15,7 |
+
+Drei Jahre im Voraus, wenn auch Leuna nur schätzen kann, liegen die Fehler zwischen −5,4 und +75,1 Mio. EUR (Plan 2023 für 2025).
+Der Kreis setzt die Folgejahre als runde Pauschalen an (zum Beispiel 108,0 / 108,0 / 96,5 im Plan 2026).
+
+**Treiber.** Zwei Wirkungen überlagern sich (T7-Wirkungsmodell): Leunas Steuer wirkt nach zwei Jahren direkt auf die Kreisumlage.
+Ein Jahr später wirkt sie noch einmal in die Gegenrichtung, weil Leunas Finanzausgleichsumlage an das Land die Umlagegrundlage
+„Schlüsselzuweisungen“ senkt. 2026 kostete dieser Nachhall den Kreis 12,2 Mio. EUR Kreisumlage, 2027 fiel er weg. Der Anstieg 2027
+kam zu rund zwei Dritteln aus diesem Wegfall (T7). Der Nachhall ist zwei Jahre vorher berechenbar; die Fortschreibung im Plan 2026
+(108,0) bildete ihn nicht ab.
+
+**Fakt: Die Lage für 2028.** Die Kämmerei schreibt im Dezember 2026, Leuna rechne 2026 mit rund 20 Mio. EUR Gewerbesteuer, rund
+50 Mio. EUR weniger als 2025. Das senke die Kreisumlage 2028 um 18 Mio. EUR. Leuna selbst nennt im Schreiben vom August 2026 einen
+dauerhaften Rückgang um rund 20 Mio. EUR ab 2026, weil die Unternehmen am Chemiestandort ihre Steuern anders gestalten. Leunas eigener
+Haushalt plant für 2028 nur 5,2 Mio. EUR Kreisumlage, nach 30,6 Mio. EUR im Jahr 2027. Der Kreis plant die gesamte Kreisumlage 2028
+mit 116,0 Mio. EUR, nur 7,7 Mio. EUR weniger als 2027. Eine Rechnung je Gemeinde für 2028 gibt es nicht. Die Kämmerei begründet das
+damit, dass die Gemeinden ihr Steuer-Ist noch nicht verlässlich nennen könnten.
+
+**Rechnung 2028 [R, Szenario].** Die übrigen 19 Gemeinden wachsen wie 2019–2026 (+4,7 %) auf 97,5 Mio. EUR.
+
+| Annahme für Leuna 2028 | Leuna | übrige 19 | gesamt | gegen Plan 116,0 |
+|---|---:|---:|---:|---:|
+| Rückgang laut Kämmerei (−18,0) | 12,6 | 97,5 | 110,0 | −6,0 |
+| Leunas eigener Haushaltsplan | 5,2 | 97,5 | 102,6 | −13,4 |
+
+Ein Teil kommt über höhere Schlüsselzuweisungen zurück. Nach dem T7-Modell bringen 40 Mio. EUR weniger Steuerkraft 11 bis 14 Mio. EUR
+mehr Schlüsselzuweisung. Der Kreis plant +5,0 Mio. EUR (26,0 nach 21,0). Wie viel davon tatsächlich kommt, hängt am Finanzausgleichsgesetz
+ab 2027, das noch nicht beschlossen ist. Für 2029 und 2030 liegen Kreisplan (116,0 und 125,0) und Leunas Plan mit Trend der übrigen
+Gemeinden (114,4 und 122,6) nah beieinander.
+
+**Bewertung [KI].** Die Kreisumlage ist keine Glückssache, sondern zwei Jahre im Voraus weitgehend bekannt. Die Fortschreibung nutzt
+dieses Wissen nicht: Für das zweite Planjahr lag sie viermal von fünf Prüfungen mehr als 4 Mio. EUR daneben, obwohl Leunas Steuer-Ist
+im Kern feststand. Für ein Konsolidierungskonzept 2028 ist das die wichtigste Einnahmefrage. Die Kreisumlage 2028 beruht auf dem
+Steuerjahr 2026, das Leuna kennt. Sie sollte je Gemeinde mit Leunas aktuellen Zahlen gerechnet werden, mit Nachhall und
+Schlüsselzuweisung, statt mit einer Pauschale. Nach den vorliegenden Zahlen liegt der Plan 2028 bei der Kreisumlage 6 bis 13 Mio. EUR
+zu hoch; die Schlüsselzuweisung kann einen Teil davon ausgleichen.
 
 ## 7. Konsolidierung: ein Ziel ohne Programm
 
@@ -233,11 +293,13 @@ wegen eines Fehlbetrags trotz Polster. Das gab es zuletzt 2020.
 | Leuna-Anstieg 2025 ist „Einmaleffekt“ (Plan 2024) | Ansatz 2026 TH 10 186,6 nach Ist 2025 233,4; Ist 2026 offen | plausibel, offen |
 | Organisationsuntersuchung (Pläne 2025–2027) | 2025: 12.868 EUR von rund 1,0 Mio. abgeflossen, verschoben auf 2027 | nicht umgesetzt |
 | Ergebnisverbesserung 2026 rund 10 Mio. (Plan 2027) | Mittel 2019–2025: +10,9; Quellen schrumpfen | plausibel, Risiko steigt |
+| Folgejahre nach der Finanzplanung der Stadt Leuna (Plan 2027) | Kreis 2028: 116,0; Leunas Plan ergibt mit Trend der übrigen 102,6 | nur teilweise übernommen |
+| Leuna-Rückgang senkt die Kreisumlage 2028 um 18 Mio. (Kämmerei 12/2026) | Plan 2028 nur −7,7 gegenüber 2027 | Plan zu hoch |
 | Nachtrag unumgänglich, Defizit nicht mehr ausgleichbar (Nachtrag 2020) | Ist 2020 +10,4 statt −3,6 | Anlass im Jahr ja, Ergebnis nein |
 | Planansätze an „größere Planabweichungen“ angepasst (Nachtrag 2025) | Ist in TH 01–04, 06, 09 zusammen 18,1 Mio. besser als der Nachtrag; Jugend 0,7 schlechter | nur bei Jugend in richtiger Richtung |
 | Klinikum 2025 4,5 Mio. gewährt (Plan 2026) | Ist-Konto 2025: 2,0 Mio. | offen, nachfragen |
 
-Belege: `BELEGE.md` und L1–L7 in `out/TABELLEN.md`.
+Belege: `BELEGE.md` und L1–L8 in `out/TABELLEN.md`.
 
 ## Was über die Jahre stimmt und was nicht
 
@@ -265,7 +327,9 @@ Diese Punkte sind Einschätzungen aus den Mustern oben, keine Feststellungen.
    Abwägung zwischen Kreis und Gemeinden, keine Rechenfrage.
 6. **Jede Maßnahme mit Betrag, Jahr und Ist-Kontrolle.** Bisher stand „Konsolidierung“ als Ziel im Text. Nachprüfbar wird sie erst,
    wenn jede Maßnahme im Folgejahr gegen das Ist geprüft wird.
-7. **Nachtragsgrenzen und Controlling als Frühwarnung nutzen.** Die Grenzen von 5 und 10 Mio. EUR lassen große Abweichungen ohne
+7. **Kreisumlage 2028 je Gemeinde rechnen.** Die Grundlage, das Steuerjahr 2026, steht fest. Leunas aktuelles Ist, der Nachhall über
+   die Finanzausgleichsumlage und die Schlüsselzuweisung gehören in eine Rechnung je Gemeinde. Eine Pauschale verdeckt 6 bis 13 Mio. EUR.
+8. **Nachtragsgrenzen und Controlling als Frühwarnung nutzen.** Die Grenzen von 5 und 10 Mio. EUR lassen große Abweichungen ohne
    Kreistag zu. Ein Konzept könnte niedrigere Grenzen in der Satzung 2028 vorsehen und einen unterjährigen Controllingbericht je Budget
    an den Finanzausschuss verlangen. Dann wird sichtbar, was die Verwaltung im Nachtrag 2025 selbst „größere Planabweichungen“ nennt.
 
@@ -278,6 +342,9 @@ Diese Punkte sind Einschätzungen aus den Mustern oben, keine Feststellungen.
 - Die Rücklagenstände der Vorberichte sind die liquiditätsnahe Rechnung der Verwaltung, nicht die Bilanzposition 1.1.2.
 - Bei der Bewirtschaftung der Schulen 2019 aus dem Entwurf 2021 gibt es einen Quellfehler. Sie werden hier nicht verwendet
   (`data/texte/README_2021.md`). Die Finanzpläne der Teilhaushalte 2023 fehlen; sie werden nicht gebraucht, verglichen wird der Ergebnisplan.
+- Leunas Gewerbesteuer-Ist 2025 und 2026 liegt nicht als Dokument der Stadt vor, nur als Angabe der Kämmerei (Dezember 2026).
+  Leunas Haushaltsplan im Projekt stammt vom Dezember 2025 (Ist bis 2024). Ein aktueller Stand aus Leuna (Nachtrag, Plan 2028,
+  Jahresabschluss) würde Abschnitt 6a schärfen.
 - Über- und außerplanmäßige Ausgaben (§ 105 KVG LSA) stehen nicht in den Plänen, sondern in einzelnen Kreistagsbeschlüssen. Sie sind
   hier nicht ausgewertet. Die Einzeländerungen der Nachträge sind Teilbeträge eines Kontos; Ist-Vergleiche je Konto sind deshalb Näherungen.
 - Die Jugendhilfe-Fallzahlen und die Stellen stammen aus geprüften Tabellen von T3 und T4 und wurden nicht neu aus den PDFs gelesen.

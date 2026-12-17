@@ -1,0 +1,65 @@
+{
+ "id": "B-00",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
+ "punkte": [
+  {
+   "id": "B-01",
+   "titel": "Strukturelles Defizit 2027 bis 2030",
+   "ampel": "rot"
+  },
+  {
+   "id": "B-02",
+   "titel": "Haushaltsausgleich 2027 und Rücklage",
+   "ampel": "rot"
+  },
+  {
+   "id": "B-03",
+   "titel": "Eigenkapitalverzehr und Überschuldung 2030",
+   "ampel": "rot"
+  },
+  {
+   "id": "B-04",
+   "titel": "Liquidität und Kassenkredite",
+   "ampel": "rot"
+  },
+  {
+   "id": "B-05",
+   "titel": "Konsolidierungskonzept fehlt",
+   "ampel": "rot"
+  },
+  {
+   "id": "B-11",
+   "titel": "Ankündigungen ohne Umsetzung seit 2020",
+   "ampel": "rot"
+  },
+  {
+   "id": "B-06",
+   "titel": "Ist regelmäßig besser als Plan",
+   "ampel": "gelb"
+  },
+  {
+   "id": "B-07",
+   "titel": "Finanzplanung zu flach und wandernd",
+   "ampel": "gelb"
+  },
+  {
+   "id": "B-08",
+   "titel": "Nachträge und Erheblichkeitsgrenzen",
+   "ampel": "gelb"
+  },
+  {
+   "id": "B-09",
+   "titel": "Planungsreserven in den Ansätzen",
+   "ampel": "gelb"
+  },
+  {
+   "id": "B-10",
+   "titel": "Verwaltungsaussagen gegen Zahlen",
+   "ampel": "gelb"
+  }
+ ],
+ "anzahl": {
+  "rot": 6,
+  "gelb": 5
+ }
+}

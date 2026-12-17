@@ -3,7 +3,7 @@
 ## Pflichtlektüre zu Beginn JEDER Session (in dieser Reihenfolge)
 1. `docs/00_PROJEKTAUFTRAG.md` – Ziel, Schwerpunkte, Qualitätsgrundsätze
 2. `docs/01_PHASENPLAN.md` – aktueller Stand, nächster Schritt
-3. `docs/threads/00_THREAD_PROTOKOLL.md` – welcher Thread bist du, was darfst du schreiben
+3. `docs/threads/00_THREAD_PROTOKOLL.md` + `01_KENNUNGEN.md` – welcher Thread bist du, was darfst du schreiben
 4. Den eigenen Auftrag `docs/threads/Tx_AUFTRAG.md`
 Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUELLEN.md`, `docs/05_OFFENE_PUNKTE.md`.
 

@@ -125,6 +125,19 @@ with tempfile.TemporaryDirectory() as tmp5:
     (d3 / "README.md").write_text("# Platzhalter\n", encoding="utf-8")
     erwarte(all(p.name != "README.md" for p in pf.inhaltsdateien(w)), "Platzhalter-README als Inhalt geprüft")
 
+# DOKUPRAXIS §7 (#303): Quelle zur Abbildung als Fußnote direkt hinter dem Bild
+gb = gut["99999_testfall.md"]
+erwarte(not any("Grafik" in t and "§7" in t for _, t in gb.pruefen), f"Fußnote am Bild beanstandet: {gb.pruefen}")
+with tempfile.TemporaryDirectory() as tmp6:
+    w = Path(tmp6)
+    (w / "C_x/grafiken").mkdir(parents=True)
+    (w / "C_x/grafiken/C-00_1.svg").write_text("<svg><title>x</title></svg>", encoding="utf-8")
+    alt_form = KA.format(t="Teil C – Risiken").replace(
+        "Ein Satz.\n", "Ein Satz.\n\n![Defizit wächst bis 2030 stark](grafiken/C-00_1.svg)\nQuelle: Plan.\n")
+    (w / "C_x/00_kapitelanfang.md").write_text(alt_form, encoding="utf-8")
+    t6 = " | ".join(t for _, t in pf.pruefe_datei(w / "C_x/00_kapitelanfang.md", w, [], set(), {}).pruefen)
+    erwarte("Zeile „Quelle: …“ unter der Grafik" in t6 and "keine Fußnotenmarke" in t6, f"§7 nicht erkannt: {t6}")
+
 # Regel 11: öffentliches Repo
 import tempfile  # noqa: E402
 with tempfile.TemporaryDirectory() as tmp:

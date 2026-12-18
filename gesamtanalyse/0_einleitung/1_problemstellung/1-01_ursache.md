@@ -15,7 +15,7 @@ Der Zuschussbedarf der Fachbereiche ist von 2020 bis 2025 um 8,2 % je Jahr gewac
 
 - **Fakt:** Die Deckungsmittel (Teilhaushalt 10: Kreisumlage, Schlüsselzuweisungen, übrige allgemeine Erträge) stiegen von 148,5 (2020) auf 233,4 Mio. EUR (2025) und fallen 2026 auf 188,1 Mio. EUR.[^2] Der Grund ist die Umlagegrundlage aus Gewerbesteuer: 270,3 Mio. EUR für 2025, 146,4 Mio. EUR für 2026[^q1]; die Kreisumlage sinkt von 177,1 Mio. EUR (Ist 2025) auf 123,7 Mio. EUR (Plan 2027)[^q2].
 - **Fakt:** Der Plan selbst rechnet bis 2030 mit dieser Schere: Die ordentlichen Aufwendungen wachsen von 2027 bis 2030 um 24,3, die Erträge um 11,4 Mio. EUR[^q3] [R].
-- **Bewertung [E]:** In den Jahren bis 2025 hat der Sondereffekt das Wachstum der Kosten verdeckt; ab 2026 liegt es offen. Eine Rückkehr der Leunaer Gewerbesteuer würde die Lücke verkleinern, aber nicht schließen (1-03).
+- **Bewertung [E]:** In den Jahren bis 2025 hat der Sondereffekt das Wachstum der Kosten verdeckt; ab 2026 liegt es offen. Eine Rückkehr der Leunaer Gewerbesteuer würde die Lücke verkleinern, aber nicht schließen (1-04).
 
 [^1]: Zuschussbedarf = Saldo Zeile 18 der Teilergebnispläne 01–09 einschließlich Personal. Ist eines Jahres aus der Spalte „Ergebnis“ des Plans zwei Jahre später (HH2022_HP bis HH2027_T1), Plan aus HH2027_T1. Wachstum = (204,7 / 137,7)^(1/5) − 1 aus den ungerundeten Werten = 8,2 % je Jahr; dieselbe Rechnung wie in den Szenarien (Teil C).
 [^2]: Deckungsmittel = Saldo Zeile 18 Teilhaushalt 10 (HH2022_HP S. 302 bis HH2027_T1 S. 762). Für 2022 liegt der Plan 2024 nur als Kurzfassung ohne Teilhaushalt 10 vor (Teil A, A-02).

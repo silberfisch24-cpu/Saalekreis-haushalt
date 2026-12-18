@@ -1,7 +1,8 @@
 id,teil,th,produkt,titel,stufe,paket,fundstellen,rechtsbindung,zuschussbedarf_2027_mio,hebel_real_mio,hebel_best_mio,hebel_ab,hebel_voll,ampel,massstab,status,pruefstand,quellenstand,fragen,datei
 1-01,1,,,Ursache – der Bedarf wächst schneller als die Deckungsmittel,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-01_ursache.md
-1-02,1,,,Folgen und Pflicht zum Handeln,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-02_folgen_pflicht.md
-1-03,1,,,Erwartbare Einwände und was die Zahlen dazu sagen,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-03_einwaende.md
+1-02,1,,,Die realistische Rechnung,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-02_realistische_rechnung.md
+1-03,1,,,Folgen und Pflicht zum Handeln,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-03_folgen_pflicht.md
+1-04,1,,,Erwartbare Einwände und was die Zahlen dazu sagen,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-04_einwaende.md
 2-01,2,,,"Ziele, Prüfgrößen und Abstand heute",,,,,,,,,,,,Entwurf,,,0,0_einleitung/2_zielsetzung/2-01_ziele.md
 3-01,3,,,Verbindlichkeit in drei Stufen,,,,,,,,,,,,Entwurf,,original,0,0_einleitung/3_leitlinien/3-01_verbindlichkeit.md
 3-02,3,,,Gute Haushaltsführung,,,,,,,,,,,GG1; GG2; GG3; GG4; GG5; GG8; GG9; K1; K2; K3; K4; K5; K6,Entwurf,,teilweise,0,0_einleitung/3_leitlinien/3-02_haushaltsfuehrung.md

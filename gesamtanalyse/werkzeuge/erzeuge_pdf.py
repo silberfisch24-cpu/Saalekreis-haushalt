@@ -6,6 +6,7 @@ Kurzsteckbrief (½ Seite, zwei je Seite). Gedruckt wird nur der sichtbare Teil; 
 Quelldatei (Anhang folgt mit dem Gesamtdokument). Die Belege aus den Details erscheinen als Fußzeile.
 Fußnoten `[^n]` (auch die Quelle hinter einer Grafik, DOKUPRAXIS §7) stehen als Marke im Text bzw. in der
 Bildunterschrift und mit ihrem Text in der Fußzeile; Zeilen „Quelle: …“ unter Grafiken werden nur noch aus Altbeständen gelesen.
+DOKUPRAXIS §10: Anmerkungen `[^N]` stehen untereinander, Quellenfußnoten `[^qN]` kurz und fortlaufend in einer Zeile.
 
 Aufruf (Repo-Root):
   python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --muster        Muster-PDF des Piloten (Titel, Kapitel TH 05,
@@ -75,7 +76,18 @@ def fussnoten(rumpf):
 
 
 def fussnoten_html(noten):
-    return "".join(f'<div class="fnote"><sup>{html.escape(m)}</sup> {inline(t)}</div>' for m, t in noten)
+    """DOKUPRAXIS §10: Anmerkungen `[^N]` untereinander, Quellenfußnoten `[^qN]` kurz und fortlaufend
+    nebeneinander in einer Zeile darunter."""
+    anm = "".join(f'<div class="fnote"><sup>{html.escape(m)}</sup> {inline(t)}</div>'
+                  for m, t in noten if not ist_quelle(m))
+    q = " · ".join(f'<span class="qnote"><sup>{html.escape(m)}</sup> {inline(t)}</span>'
+                   for m, t in noten if ist_quelle(m))
+    return anm + (f'<div class="fnote quellen">{q}</div>' if q else "")
+
+
+def ist_quelle(marke):
+    """Quellenfußnote nach DOKUPRAXIS §10: Marke q1, q2, …"""
+    return re.fullmatch(r"q\d+", marke) is not None
 
 
 def bild(src, basis, alt, marke=""):

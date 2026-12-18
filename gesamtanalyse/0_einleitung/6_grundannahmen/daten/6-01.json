@@ -1,0 +1,75 @@
+{
+ "id": "6-01",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_6.py",
+ "bezug_b1_a": {
+  "erg_2032": -118.08,
+  "ek_2032": -353.45,
+  "ek_negativ_ab": 2029
+ },
+ "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert",
+ "fuenf_annahmen": [
+  {
+   "name": "Kostenwachstum insgesamt",
+   "spanne": "Personal, Jugend, Soziales je ±1 Prozentpunkt",
+   "schlecht": -12.62,
+   "gut": 12.17
+  },
+  {
+   "name": "Einnahmeentwicklung",
+   "spanne": "Leuna −20 Mio. Gewerbesteuer, übrige Gemeinden −5 %",
+   "schlecht": -15.1,
+   "gut": null
+  },
+  {
+   "name": "Kreisumlage aus Leuna ab 2030",
+   "spanne": "5 Mio. EUR weniger / mehr als 23,3 Mio. EUR",
+   "schlecht": -5.3,
+   "gut": 5.3
+  },
+  {
+   "name": "Jugendhilfe",
+   "spanne": "1 Prozentpunkt mehr / weniger Wachstum",
+   "schlecht": -4.48,
+   "gut": 4.32
+  },
+  {
+   "name": "Zins für Kassenkredite",
+   "spanne": "5 % / 2 % statt 3 %",
+   "schlecht": -2.99,
+   "gut": 1.44
+  }
+ ],
+ "trend_pct": {
+  "PERS": 5.92,
+  "NS07": 7.4,
+  "NS06": 8.75
+ },
+ "leuna_ku_ab2030": 23.32,
+ "zins_kassenkredit_pct": 3.0,
+ "zins_b1_a_2032": 4.22,
+ "einnahmen_b": -8.59,
+ "rueckrechnung_trend_2020_2023_auf_2025": {
+  "Personal": {
+   "trend_2020_2023_pct": 4.48,
+   "prognose_2025": 68.89,
+   "ist_2025": 73.8,
+   "fehler_mio": -4.91,
+   "wachstum_ist_2023_2025_pct": 8.13
+  },
+  "Jugendhilfe TH 07": {
+   "trend_2020_2023_pct": 5.12,
+   "prognose_2025": 46.75,
+   "ist_2025": 52.04,
+   "fehler_mio": -5.29,
+   "wachstum_ist_2023_2025_pct": 10.91
+  },
+  "Soziales TH 06": {
+   "trend_2020_2023_pct": 4.6,
+   "prognose_2025": 25.01,
+   "ist_2025": 30.38,
+   "fehler_mio": -5.37,
+   "wachstum_ist_2023_2025_pct": 15.29
+  },
+  "summe_fehler_mio": -15.57
+ }
+}

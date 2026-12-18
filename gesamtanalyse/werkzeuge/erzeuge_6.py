@@ -340,6 +340,15 @@ def main():
                                "trendbasis_2021_2025": d["Trendbasis 2021–2025 statt 2020–2025"],
                                "einnahmen_b": d["Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer"]},
                 erzeugt_von=VON)
+    g.speichere(ZIEL, "6-01", {**gemeinsam,
+                               "fuenf_annahmen": spannen,
+                               "trend_pct": {k: r(v * 100) for k, v in M["RATE"].items()},
+                               "leuna_ku_ab2030": r(A["leuna_ku_ab2030_a"]),
+                               "zins_kassenkredit_pct": A["zins_kassenkredit"] * 100,
+                               "zins_b1_a_2032": r(M["SZ"]["a"][2032]["ZINS"]),
+                               "einnahmen_b": d["Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer"],
+                               "rueckrechnung_trend_2020_2023_auf_2025": rueckrechnung()},
+                erzeugt_von=VON)   # 6-01.json liest auch erzeuge_einleitung_12.py (Teil 1, 1-02)
     g.speichere(ZIEL, "6-ANHANG", {**gemeinsam,
                                "empfindlichkeit": zeilen,
                                "trend_pct": {k: r(v * 100) for k, v in M["RATE"].items()},

@@ -19,8 +19,7 @@ pruefstand: ""
 ## Kernaussage
 **Die Musikschule Merseburg braucht 2027 einen Zuschuss von 1,16 Mio. EUR; bis 2030 plant der Kreis 1,26 Mio. EUR, fast zwei Drittel mehr als im Ist 2021 (S. 511; HH2023_HP S. 451) [R]. Die Schülerzahl bleibt fast gleich, der Anstieg kommt aus dem Personal. Entgelte decken nur 19 % der Kosten; 50 % Kostendeckung brächte voll wirksam 0,54 Mio. EUR im Jahr [M].**
 
-![Der Zuschussbedarf der Musikschule steigt bis 2030 um fast zwei Drittel](grafiken/D05-26311_1.svg)
-Quelle: HH2023_HP S. 451, HH2025_T1 S. 472, HH2026_T1 S. 476, HH2027_T1 S. 511 (Zeile 25); blauer Strich = Plan 2030 abzüglich Hebel realistisch [M]
+![Der Zuschussbedarf der Musikschule steigt bis 2030 um fast zwei Drittel](grafiken/D05-26311_1.svg)[^1]
 
 ## Befund
 - Der Zuschuss je Schüler stieg von 1.072 EUR (Ist 2023) auf 1.243 EUR (Ist 2025) und liegt im Plan 2027 bei 1.491 EUR; die Musikschule in Halle plant 907 EUR (S. 509, 511, 516, 518; HH2025_T1 S. 470, 472) [R].
@@ -37,6 +36,8 @@ Quelle: HH2023_HP S. 451, HH2025_T1 S. 472, HH2026_T1 S. 476, HH2027_T1 S. 511 (
 - Best Case: zusätzlich ein Viertel des übrigen Zuschusses über Gruppenunterricht und Kooperationen mit Schulen, zusammen 0,69 Mio. EUR je Jahr [M]. Die Stufen ließen sich mit Landesverband und Elternvertretung vorbereiten [E].
 
 Maßstab Teil 0: GG1, GG6, K4.
+
+[^1]: HH2023_HP S. 451, HH2025_T1 S. 472, HH2026_T1 S. 476, HH2027_T1 S. 511 (Zeile 25); Strich 2030: Plan abzüglich Hebel realistisch [M]
 
 <details><summary>Weitere Details</summary>
 

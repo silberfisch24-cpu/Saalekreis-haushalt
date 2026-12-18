@@ -10,3 +10,4 @@
 **Offen:**
 - `pruefe_form.py` kennt Teil 3 und 4 noch nicht (T20.Q); Formprüfung sonst ohne Fehler.
 - Berichte T16–T18 mit Quellenstand aktualisiert (PR #299); Anhang 1 Recherche `gesamtanalyse/anhang/AH-01_recherche.md`; Prüfstände und Leitlinien ohne Kürzel an T20.0 (Folgekosten bei Investitionen, Grundsatzbeschluss mit großer Mehrheit, Deckungsvorbehalt, Eckwerte, Konzept vor dem Konzept).
+- 18.12.2026: AH-01 als Leserfassung nach DOKUPRAXIS §10 umgeschrieben (Quellen [^qN], Prüfstand eingeklappt, keine Projektbegriffe). Teil 3/4 bleiben bis zur Strukturklärung 3–6 unverändert.

@@ -3,21 +3,21 @@ id: AH-01
 teil: AH
 titel: "Anhang 1 – Recherche: Was andere Kommunen, Rechnungshöfe und das Land lehren"
 status: Entwurf
-dient: "3"
+dient: "4"
 quellenstand: teilweise
 ---
 
-Dieser Anhang zeigt, worauf die Leitlinien in Teil 3 beruhen: was Gesetz und Land in Sachsen-Anhalt verlangen, was Rechnungshöfe anderer Länder festgestellt haben und was Kreise und Städte tatsächlich erreicht haben. Er belegt die Kürzel GG, K, S und L und sagt offen, wo die Belege dünn sind. Wer nur Teil 3 liest, versteht alles Wesentliche; hier steht die Begründung.
+Dieser Anhang zeigt, worauf die Leitlinien in Teil 4 beruhen: was Gesetz und Land in Sachsen-Anhalt verlangen, was Rechnungshöfe anderer Länder festgestellt haben und was Kreise und Städte tatsächlich erreicht haben. Er belegt die Kürzel GG, K, S und L und sagt offen, wo die Belege dünn sind. Wer nur Teil 4 liest, versteht alles Wesentliche; hier steht die Begründung.
 
 ## 1. Wie die Quellen ausgewählt sind
 
-Die Quellen beantworten zwei Fragen: Was bindet den Saalekreis, und was hat anderswo nachweislich gewirkt? Daraus ergeben sich die drei Stufen von Teil 3: *muss* (Gesetz), *wird erwartet* (Land und Aufsicht) und *bewährt anderswo* (Rechnungshöfe, andere Kommunen). Herangezogen wurden Gesetze und Erlasse, Berichte von Rechnungshöfen und Aufsicht sowie Konzepte und Beschlüsse anderer Kreise und Städte. Fast alle Aussagen sind im Volltext der Quelle nachgelesen; wo nur eine Zusammenfassung oder ein Auszug vorlag, steht das Zeichen ◇.
+Die Quellen beantworten zwei Fragen: Was bindet den Saalekreis, und was hat anderswo nachweislich gewirkt? Daraus ergeben sich die drei Stufen von Teil 4: *muss* (Gesetz), *wird erwartet* (Land und Aufsicht) und *bewährt anderswo* (Rechnungshöfe, andere Kommunen). Herangezogen wurden Gesetze und Erlasse, Berichte von Rechnungshöfen und Aufsicht sowie Konzepte und Beschlüsse anderer Kreise und Städte. Fast alle Aussagen sind im Volltext der Quelle nachgelesen; wo nur eine Zusammenfassung oder ein Auszug vorlag, steht das Zeichen ◇.
 
 ## 2. Was das Land Sachsen-Anhalt verlangt
 
 **Gesetz.** Wird der Haushaltsausgleich verfehlt, ist ein Konsolidierungskonzept aufzustellen. Der Ausgleich ist zum nächstmöglichen Zeitpunkt wiederherzustellen, spätestens im fünften Jahr nach dem Finanzplanungszeitraum, und die Maßnahmen sind grundsätzlich verbindlich.[^q1] Der Kreistag ist mehrmals im Jahr über den Haushaltsvollzug zu unterrichten, sofort bei wesentlicher Verschlechterung; Kosten- und Leistungsrechnung und ein unterjähriges Berichtswesen sind Pflicht.[^q2] Entgelte für Leistungen gehen vor Steuern und Umlagen.[^q3]
 
-**Hinweise des Innenministeriums.** Die Hinweise zum Haushaltskonsolidierungskonzept (2024, geändert 2026) machen daraus eine Prüfliste: Das Ausgleichsjahr ist zwingend zu nennen. Der Kreistag beschließt das Konzept selbst und kann das nicht delegieren. Maßnahmen sind produktbezogen und beziffert; „abstrakte Prüfungsaufträge“ genügen nicht. Jedes Jahr folgt ein prüffähiger Umsetzungsbericht. Verlangt werden außerdem Aufgaben- und Produktkritik mit Kosten- und Leistungsrechnung, auch bei Pflichtaufgaben, eine Organisationsuntersuchung und der Vorrang der Entgelte vor Steuern.[^q4] An dieser Liste misst Teil 4 (4-01) den Saalekreis.
+**Hinweise des Innenministeriums.** Die Hinweise zum Haushaltskonsolidierungskonzept (2024, geändert 2026) machen daraus eine Prüfliste: Das Ausgleichsjahr ist zwingend zu nennen. Der Kreistag beschließt das Konzept selbst und kann das nicht delegieren. Maßnahmen sind produktbezogen und beziffert; „abstrakte Prüfungsaufträge“ genügen nicht. Jedes Jahr folgt ein prüffähiger Umsetzungsbericht. Verlangt werden außerdem Aufgaben- und Produktkritik mit Kosten- und Leistungsrechnung, auch bei Pflichtaufgaben, eine Organisationsuntersuchung und der Vorrang der Entgelte vor Steuern.[^q4] An dieser Liste misst Teil 3 (3-01) den Saalekreis.
 
 **Aufsicht.** Das Landesverwaltungsamt hat die Haushalte 2026 fast aller Landkreise nur mit Auflagen genehmigt, nach einem festen Muster:[^q5]
 

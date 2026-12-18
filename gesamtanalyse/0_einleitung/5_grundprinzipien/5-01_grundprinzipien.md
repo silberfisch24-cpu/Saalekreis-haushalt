@@ -45,10 +45,10 @@ Sechs Regeln gelten für jeden Steckbrief: Die Rechtsbindung setzt den Spielraum
 - **GP3:** Personalhebel mit dem Abgangssatz aus den Grundannahmen (Teil 6); Stellen der Fallsteuerung (L5) ausgenommen.
 - **GP4:** realistischer Hebel bei Pflicht mit Spielraum = Plan auf Ist-Niveau; ein nicht bereinigbarer Bruch beendet die Reihe, die Frage geht an die Verwaltung.
 - **GP5:** Hebel nur über L2–L4 begründen; Haushaltssperren dort mit 0 ansetzen.
-- **GP6:** Eigenleistung und Umlagewirkung nie in einer Zahl; Abwägung zur Umlage in Teil 4.
+- **GP6:** Eigenleistung und Umlagewirkung nie in einer Zahl; Abwägung zur Umlage in Teil 3.
 
 **Herkunft.** GP1 aus der bisherigen Rechtsbindung (0-02), GP2 und GP4 aus der Hebelregel und der Normierungsregel der Gesamtanalyse, GP3 aus den Szenario-Vorgaben (T19), GP5 aus Gruppe L, GP6 aus K2/K4 des Maßstabs. Die Grundprinzipien ändern keine dieser Regeln, sie fassen sie an einer Stelle zusammen.
 
-**Abgrenzung.** Teil 3 begründet (Leitlinien, Kürzel GG, K, S, L), Teil 5 regelt die Rechnung, Teil 6 nennt die Zahlenannahmen (z. B. Abgangssatz, Kostenwachstum).
+**Abgrenzung.** Teil 4 begründet (Leitlinien, Kürzel GG, K, S, L), Teil 5 regelt die Rechnung, Teil 6 nennt die Zahlenannahmen (z. B. Abgangssatz, Kostenwachstum).
 
 </details>

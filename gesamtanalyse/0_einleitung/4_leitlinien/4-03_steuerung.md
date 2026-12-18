@@ -1,6 +1,6 @@
 ---
-id: 3-03
-teil: "3"
+id: 4-03
+teil: "4"
 titel: Steuerung in vier Stufen
 status: Entwurf
 quellenstand: teilweise

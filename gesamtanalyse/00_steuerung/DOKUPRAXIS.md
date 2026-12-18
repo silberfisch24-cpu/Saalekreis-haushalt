@@ -133,3 +133,32 @@ Die Datenbasis ist mehrfach geprüft, die Texte ändern sich laufend. Bis zur En
 **Nicht in der Aufbauphase:** Nachrechnen von DB-Zahlen, Stichproben am PDF, Schleifen wegen Form (Wortzahl, Fußnotenform, Layout). Formhinweise sammelt T20.Q in einer Liste für die Endredaktion, ohne Nachbesserungsauftrag; kein Protokoll je PR nötig, ein Satz im PR genügt.
 
 **Später:** Detailprüfung (Zahlen am Original, Stichproben) und Abnahmeprüfung kommen erst in der Endredaktion nach Abnahme von Teil D. Dann gilt die volle Prüfliste aus §4.
+
+**Sparregeln (Christian, 18.12.2026 07:36), bis zur Abnahme des Grundkonzepts:**
+1. PRs ohne neue oder geänderte Zahlen (Text, Struktur, Umbenennung) merged der Autor-Thread selbst, sobald die Prüfung grün ist. P prüft nur PRs mit neuen oder geänderten Zahlen.
+2. Die Formprüfung meldet nur Hinweise. Blockierend sind nur Gate, Drift und Regel 11.
+3. Je Teil ein gesammelter PR pro Runde, keine Kette kleiner PRs.
+4. Bis Christian das Raster und die Kurzfassungen der Teile 3 bis 6 abgenommen hat, entstehen Entwürfe nur als Skizze oder Lesefassung im Projektordner, kein Umbau im Repo.
+5. Eine Meldung je Ergebnis zwischen den Threads, keine Zwischenstände.
+
+## 10 Leserfassung und zwei Arten von Fußnoten (Christian, 18.12.2026 06:27)
+
+**Leserfassung:** Jeder Text, der in ein Lese-PDF oder das Gesamtdokument geht, ist so geschrieben, wie ihn ein neuer Leser im fertigen Dokument liest. Keine Korrektur- oder Bearbeitungshinweise („korrigiert“, „neu geprüft“, „nicht belegt laut …“), keine Projektbegriffe (Thread, PR, Kennung, Generator, Entwurf), keine Arbeitsliste als Fließtext. Ganze Sätze, Kernaussage zuerst, Fachbegriffe beim ersten Auftreten kurz erklärt. Muster sind Teil 1 und Teil 2 der Einleitung. Prüfstände und Korrekturen gehören in Arbeitsdateien oder eingeklappte Details, nicht in den Lesetext.
+
+**Zwei Arten von Fußnoten:**
+- **Quellenfußnote** `[^qN]`: nur Fundstelle, kurz (z. B. „HH 2027 Teil 1, S. 120“). Im Druck fortlaufend nebeneinander in einer Zeile.
+- **Anmerkung** `[^N]`: erklärender Satz oder Rechenweg. Im Druck untereinander wie bisher.
+
+## 11 Steckbriefe und Kapitelanfänge in Teil D: nur Fußnoten, die der Leser braucht (Christian, 18.12.2026 07:30)
+
+Gilt für alle Steckbriefe und Kapitelanfänge in Teil D (aus dem Entwurf TH 05, Muster ist die Fassung v4). Geht §6 und §7 vor, soweit sie Fußnoten in Teil D betreffen.
+
+**Fußnoten nur, wenn sie dem Leser etwas sagen.** Eine Anmerkung steht nur dort, wo sie das Verständnis ändert: eine Besonderheit (z. B. eine Umbuchung, ein Sondereffekt) oder der Rechenweg einer Zahl, die nicht direkt im Plan steht. Sie nennt dann die Berechnung selbst, nicht einen Ort, an dem man sie nachlesen kann. Keine Verweise auf andere Werkzeuge oder Auswertungen (z. B. Atlas, Gegencheck, Bericht eines anderen Teils) als Begründung.
+
+**Fundstellen knapp.** Fundstellen aus Haushaltsplänen und Jahresabschlüssen stehen nur als kurze Quellenfußnote `[^qN]`, im Druck in einer Zeile nebeneinander (§10). Belege, Prüfstand und Rohdaten-Hinweise werden nicht gedruckt; die Belegpflicht erfüllen `daten/<id>.json` und das Kopffeld `quellenstand`.
+
+**Kennzahlen gesammelt im Kapitelanfang.** Der Kopfbanner eines Steckbriefs trägt keine Kennzahlen. Die Kennzahlen aller Positionen eines Teilhaushalts stehen gesammelt als Vergleich im Kapitelanfang (dort ist der Vergleich zwischen den Einrichtungen sichtbar); der Steckbrief verweist im Befund höchstens mit einem Satz darauf.
+
+**Kapitelanfang nach Umfang.** Der Kapitelanfang eines Teilhaushalts fasst die nachgeordneten Positionen zusammen (z. B. alle Kultureinrichtungen) und darf dafür zwei Seiten oder mehr haben; bei kleinen Teilhaushalten reicht weniger. Muster: Seite 1 das Gemeinsame, Seite 2 Kennzahlen im Vergleich und Fragen, die alle Positionen betreffen. Seitenumbruch mit `## Titel {.neue-seite}`. Maßstab ist, dass ein Leser nach dem Kapitelanfang das Gesamtbild des Teilhaushalts kennt, ohne jeden Steckbrief zu lesen.
+
+Für die Einleitung (Teil 1–6) und die Teile A–C gilt weiter §10; ob §11 dort ebenfalls gilt, entscheidet Christian bei der Abnahme.

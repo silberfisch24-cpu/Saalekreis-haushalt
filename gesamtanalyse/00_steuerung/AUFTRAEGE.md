@@ -72,12 +72,16 @@ Argumentationslinie und erwartbare Einwände mit Antwort aus den Zahlen (Fakt un
 |---|---|---|
 | 1 Problemstellung | Fehlbeträge, Eigenkapitalverzehr, Kosten- vs. Ertragstrend, Erwartung des Landes | T20.AB (Zahlen T19, T10) |
 | 2 Zielsetzung | HH 2032 ausgeglichen, EK 2032 nicht negativ, Kreisumlage so gering und so spät wie möglich, höchstens +10 Punkte; je Ziel eine Prüfgröße; keine Maßnahmen | T20.AB |
-| 3 Leitlinien und Good Governance | Verbindlichkeit in drei Stufen, GG, K, S, L (Kürzel des Maßstabs) | T23 mit T20.0 |
-| 4 Handlungsrahmen | Mindestanforderungen Konsolidierungskonzept, gute Praxis, 4-03 Kreisumlage-Abwägung § 99 KVG LSA, was nicht trägt | T23, 4-03 T24 |
-| 5 Grundprinzipien | Rechtsbindung, Hebel nach Kostenart (§ 6/§ 7), keine Entlassungen, Normierung, L1–L6 | T20.0 |
-| 6 Grundannahmen | Annahmen der Modellzahlen mit Herleitung, Beleg, Empfindlichkeit, Status | T19 |
+| 3 Handlungsrahmen | Was dürfen und müssen wir? Mindestanforderungen an das Konzept, 3-02 Kreisumlage-Abwägung § 99 KVG LSA | T23, 3-02 T24 |
+| 4 Leitlinien und Good Governance | Was hat sich bewährt? Sechs Leitlinien, Good Governance, was nicht trägt | T23 |
+| 5 Grundprinzipien | Nach welchen Regeln rechnen wir? Sechs Regeln je mit Herkunft und Folge für die Steckbriefe; Kürzelliste in den Details von 5-01 | T20.0 |
+| 6 Grundannahmen | Mit welchen Zahlen? Fünf Kernannahmen mit Empfindlichkeit | T19 |
+| 0-00 Übersicht | Raster der Teile 1–6 und D, Wegweiser je Teil (Grafik T20.D05) | T20.AB |
+| Anhänge | AH-01 Recherche (dient 4, T23), AH-02 Kreisumlage-Recht (dient 3, T24), AH-03 Annahmenliste (dient 6, T19) | je Thread |
 
-Struktur und Register: T20.V. `0_massstab/` zieht nach Abnahme mit den Kürzeln nach 3 und 5 um (T20.0).
+Aufbau als Raster (Christian 18.12.): Fundament 1 → 2; Maßstab 3 → 4; Modell 5 → 6; Teil D rechts über beiden.
+Redaktion aus einem Guss für 1–6: T20.AB. Keine Kürzel im Lesetext. Struktur und Register: T20.V.
+Teil D: Problem- und Chancenanalyse, danach Abschlussrechnung (realistisch und Best Case) und Fahrplan-Empfehlung auf einer Seite.
 Teil C (Szenarien) folgt nach Teil 6 als Brücke zu Teil D.
 
 ## Welle 3 (erst nach Abnahme der Teile 1–6, höchstens 3 gleichzeitig)

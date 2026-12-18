@@ -15,6 +15,8 @@ Quellen:
   keine Produktwerte (HH 2022 und HH 2024 nur Budgetebene in der DB).
 - Plan = HH 2027 (Vorlage, BV 062/2026): Ansatz 2026 und 2027, Finanzplanung 2028–2030.
 - Auswahl wie Punkteliste (T20.I): ab 1 Mio. EUR voll, ab 0,25 Mio. kurz, darunter Sammelzeile.
+Grafiken ohne Quellenzeile: die Quelle steht im Steckbrief als Fußnote direkt hinter dem Bild (`![Titel](grafiken/<id>_1.svg)[^1]`,
+Definition `[^1]: …` vor den Details; DOKUPRAXIS §7). erzeuge_pdf.py setzt sie in die Fußzeile.
 """
 import argparse
 import csv

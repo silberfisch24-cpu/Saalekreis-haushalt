@@ -4,11 +4,16 @@
 Fünf Seitentypen: Titel/Auf einen Blick, Kapitelanfang, Übersicht (folgt), Steckbrief (1 Seite),
 Kurzsteckbrief (½ Seite, zwei je Seite). Gedruckt wird nur der sichtbare Teil; „Weitere Details“ bleiben in der
 Quelldatei (Anhang folgt mit dem Gesamtdokument). Die Belege aus den Details erscheinen als Fußzeile.
+Fußnoten `[^n]` (auch die Quelle hinter einer Grafik, DOKUPRAXIS §7) stehen als Marke im Text bzw. in der
+Bildunterschrift und mit ihrem Text in der Fußzeile; Zeilen „Quelle: …“ unter Grafiken werden nur noch aus Altbeständen gelesen.
 
 Aufruf (Repo-Root):
   python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --muster        Muster-PDF des Piloten (Titel, Kapitel TH 05,
                                                                     zwei volle, eine Seite Kurzsteckbriefe)
   python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --th 05         alle Seiten eines Teilhaushalts
+  python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --einleitung    Lese-PDF Einleitung Teil 1–6 und Anhänge am Stück
+                                                                    (Titelseite, Inhalt, je Teil Kapitelanfang und
+                                                                    Dokumente, danach anhang/; Details weggelassen)
   … --nur-html                                                      ohne PDF (kein Chromium nötig)
 Ausgabe: gesamtanalyse/F_gesamtdokument/muster/<name>.html und .pdf
 PDF über Chromium/Chrome im Headless-Modus (Umgebungsvariable CHROME oder Suche im Pfad).
@@ -52,16 +57,36 @@ def inline(t):
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
     t = re.sub(r"\[(R|E|M|KI)\]", r'<span class="kz">[\1]</span>', t)
+    t = re.sub(r"\[\^(\w+)\]", r'<sup class="fn">\1</sup>', t)
     return t
 
 
-def bild(src, basis, alt):
+def fussnoten(rumpf):
+    """Fußnoten-Definitionen `[^n]: Text` aus dem sichtbaren Teil lösen (DOKUPRAXIS §7: Quellen, auch zu
+    Abbildungen, nur in der Fußnote). Gibt (Rumpf ohne Definitionen, [(marke, text), …]) zurück."""
+    noten = []
+
+    def nimm(m):
+        noten.append((m.group(1), m.group(2).strip()))
+        return ""
+    sichtbar, trenner, rest = rumpf.partition("<details")
+    sichtbar = re.sub(r"^\[\^(\w+)\]:[ \t]*(.+)$\n?", nimm, sichtbar, flags=re.M)
+    return sichtbar + trenner + rest, noten
+
+
+def fussnoten_html(noten):
+    return "".join(f'<div class="fnote"><sup>{html.escape(m)}</sup> {inline(t)}</div>' for m, t in noten)
+
+
+def bild(src, basis, alt, marke=""):
+    """Grafik mit Titel (Aussage) als Bildunterschrift; die Fußnotenmarke der Quelle steht direkt dahinter."""
     pfad = (basis / src).resolve()
+    cap = f"<figcaption>{inline(alt)}{inline(marke)}</figcaption>"
     if pfad.suffix == ".svg" and pfad.exists():
         svg = pfad.read_text(encoding="utf-8")
         svg = re.sub(r'\swidth="\d+"\sheight="\d+"', ' width="100%"', svg, count=1)
-        return f'<figure><figcaption>{html.escape(alt)}</figcaption>{svg}</figure>'
-    return f'<figure><figcaption>{html.escape(alt)}</figcaption><div class="fehlt">Grafik fehlt: {html.escape(src)}</div></figure>'
+        return f"<figure>{cap}{svg}</figure>"
+    return f'<figure>{cap}<div class="fehlt">Grafik fehlt: {html.escape(src)}</div></figure>'
 
 
 def md_html(text, basis):
@@ -87,12 +112,12 @@ def md_html(text, basis):
 
     for zeile in text.splitlines():
         s = zeile.strip()
-        m_bild = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)", s)
+        m_bild = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)(\[\^\w+\])?", s)
         if not s:
             schliesse()
         elif m_bild:
             schliesse()
-            aus.append(bild(m_bild.group(2), basis, m_bild.group(1)))
+            aus.append(bild(m_bild.group(2), basis, m_bild.group(1), m_bild.group(3) or ""))
         elif s.startswith("Quelle:"):
             schliesse()
             aus.append(f'<p class="quelle">{inline(s)}</p>')
@@ -166,16 +191,18 @@ def kopfleiste(k, kurz=False):
 </div>"""
 
 
-def fusszeile(k, belege):
+def fusszeile(k, belege, noten=()):
+    """Fußzeile: Fußnoten (Quellen zu Grafiken und Text, DOKUPRAXIS §7), Belege, Prüfstand, Maßstab."""
     ms = ", ".join(k.get("massstab") or [])
     pr = k.get("pruefstand") or "offen"
     bel = " · ".join(inline(b) for b in belege)
-    return (f'<div class="fuss"><b>Quellen</b> {bel}<br><b>Prüfstand P</b> {html.escape(str(pr))} · '
+    return (f'<div class="fuss">{fussnoten_html(noten)}<b>Quellen</b> {bel}<br><b>Prüfstand P</b> {html.escape(str(pr))} · '
             f'<b>Status</b> {html.escape(str(k.get("status", "")))} · <b>Maßstab Teil 0</b> {ms}</div>')
 
 
 def seite_steckbrief(pfad):
     k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    rumpf, noten = fussnoten(rumpf)
     _, ab, belege = teile(rumpf)
     kern = md_html(ab.get("Kernaussage", ""), pfad.parent)
     spalten = "".join(f'<div class="spalte"><h3>{t}</h3>{md_html(ab.get(n, ""), pfad.parent)}</div>'
@@ -184,11 +211,12 @@ def seite_steckbrief(pfad):
     return f"""<section class="seite steckbrief">{kopfleiste(k)}
 <div class="kern">{kern}</div>
 <div class="bfc">{spalten}</div>
-{fusszeile(k, belege)}</section>"""
+{fusszeile(k, belege, noten)}</section>"""
 
 
 def block_kurz(pfad):
     k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    rumpf, noten = fussnoten(rumpf)
     _, ab, belege = teile(rumpf)
     bfc = next((v for n, v in ab.items() if n.startswith("Befund · Fragen")), "")
     zeilen = []
@@ -200,17 +228,19 @@ def block_kurz(pfad):
     return f"""<div class="kurz">{kopfleiste(k, kurz=True)}
 <div class="kern">{md_html(ab.get('Kernaussage', ''), pfad.parent)}</div>
 <div class="bfc">{''.join(zeilen)}</div>
-{fusszeile(k, belege)}</div>"""
+{fusszeile(k, belege, noten)}</div>"""
 
 
 def seite_kapitel(pfad):
     _, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    rumpf, noten = fussnoten(rumpf)
     vorspann, ab, _ = teile(rumpf)
     titel = re.sub(r"^#\s*", "", vorspann.strip().splitlines()[0]) if vorspann.strip() else pfad.stem
     th = re.search(r"TH\s?(\d{2})", titel)
     inhalt = "".join(f"<h2>{html.escape(n)}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
     return f"""<section class="seite kapitel"><div class="kapitelband">{'Teil D · Teilhaushalt ' + th.group(1) if th else 'Teil D'}</div>
-<h1>{html.escape(titel)}</h1>{inhalt}</section>"""
+<h1>{html.escape(titel)}</h1>{inhalt}
+{f'<div class="fuss">{fussnoten_html(noten)}</div>' if noten else ''}</section>"""
 
 
 def seite_titel():
@@ -226,6 +256,73 @@ def seite_titel():
 <h2>Die fünf wichtigsten Befunde</h2><ol class="befunde">{befunde}</ol>
 <div class="muster-hinweis">MUSTER – Titelseite mit Platzhaltern (Pilot T20.D05)</div>
 </section>"""
+
+
+# ------------------------------------------------------------------ Lese-PDF Einleitung (Teile 1–6) und Anhänge
+EINLEITUNG = GA / "0_einleitung"
+ANHANG = GA / "anhang"
+
+
+def dokument_lesen(pfad, band=None):
+    """Ein Kapiteldokument als fortlaufender Lesetext: Titel aus dem Kopf, alle sichtbaren Abschnitte,
+    Fußnoten am Ende des Dokuments, „Weitere Details“ weggelassen."""
+    k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    rumpf, noten = fussnoten(rumpf)
+    vorspann, ab, _ = teile(rumpf)
+    titel = str(k.get("titel") or (re.sub(r"^#\s*", "", vorspann.strip().splitlines()[0]) if vorspann.strip() else pfad.stem))
+    rest = "\n".join(z for z in vorspann.strip().splitlines()[1:]) if vorspann.strip().startswith("#") else vorspann
+    inhalt = md_html(rest, pfad.parent) + "".join(f"<h2>{inline(n)}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
+    kopf = f'<div class="kapitelband">{html.escape(band)}</div><h1>{html.escape(titel)}</h1>' if band else \
+        f'<h1 class="dok">{html.escape(titel)}</h1>'
+    status = f'<div class="eyebrow">{html.escape(str(k.get("id", "")))} · {html.escape(str(k.get("status", "")))}</div>'
+    fuss = f'<div class="fuss lesen">{fussnoten_html(noten)}</div>' if noten else ""
+    return titel, f'<div class="lesedok">{kopf}{status}{inhalt}{fuss}</div>'
+
+
+def teil_dateien(ordner):
+    n = ordner.name.split("_")[0]
+    erst = [ordner / "00_kapitelanfang.md"] if (ordner / "00_kapitelanfang.md").exists() else []
+    return erst + sorted(ordner.glob(f"{n}-*.md"))
+
+
+def seiten_einleitung():
+    """Titelseite, Inhaltsverzeichnis, je Teil eine neue Seite (Kapitelband „Einleitung · Teil n“), dann Anhänge."""
+    teile_ = sorted((o for o in EINLEITUNG.glob("[1-9]_*") if o.is_dir()), key=lambda o: int(o.name.split("_")[0]))
+    inhalt, seiten = [], []
+    for ordner in teile_:
+        n = ordner.name.split("_")[0]
+        name = f"Teil {n} – " + ordner.name.split("_", 1)[1].replace("_", " ").capitalize()
+        dateien = teil_dateien(ordner)
+        bloecke, titel = [], []
+        for i, f in enumerate(dateien):
+            t, h = dokument_lesen(f, band=f"Einleitung · Teil {n}" if i == 0 else None)
+            if i == 0 and f.name == "00_kapitelanfang.md":
+                name = t
+            else:
+                titel.append(t)
+            bloecke.append(h)
+        if not bloecke:
+            bloecke = [f'<div class="kapitelband">Einleitung · Teil {n}</div><h1>{html.escape(name)}</h1>'
+                       f'<p class="platz">Noch nicht vorgelegt.</p>']
+        inhalt.append((name, titel))
+        seiten.append('<section class="seite lesen">' + "\n".join(bloecke) + "</section>")
+    anhaenge = sorted(ANHANG.glob("AH-*.md")) if ANHANG.exists() else []
+    for f in anhaenge:
+        t, h = dokument_lesen(f, band="Anhang")
+        inhalt.append((t, []))
+        seiten.append(f'<section class="seite lesen">{h}</section>')
+    from zoneinfo import ZoneInfo
+    stand = datetime.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M")
+    verz = "".join(f"<li><b>{html.escape(n)}</b>" + ("<ul>" + "".join(f"<li>{html.escape(t)}</li>" for t in ts) + "</ul>" if ts else "")
+                   + "</li>" for n, ts in inhalt)
+    titelseite = f"""<section class="seite titelseite">
+<div class="eyebrow">Landkreis Saalekreis · Haushaltskonsolidierung 2028–2032</div>
+<h1 class="gross">Gesamtanalyse – Einleitung</h1>
+<div class="untertitel">Lesefassung, Entwurf, Stand {stand} Uhr · Teile 1–6 und Anhänge · {STAND}</div>
+<h2>Inhalt</h2><ol class="inhalt">{verz}</ol>
+<div class="muster-hinweis">Lesefassung – Weitere Details und Rechenwege stehen in den Quelldateien</div>
+</section>"""
+    return [titelseite] + seiten
 
 
 # ------------------------------------------------------------------ Dokument
@@ -277,6 +374,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--muster", action="store_true")
     ap.add_argument("--th")
+    ap.add_argument("--einleitung", action="store_true", help="Lese-PDF Einleitung Teil 1–6 und Anhänge")
     ap.add_argument("--nur-html", action="store_true")
     a = ap.parse_args()
     if a.muster:
@@ -286,6 +384,9 @@ def main():
                   seite_steckbrief(d / "25212_burg_querfurt.md"),
                   *kurz_paare([d / "26312_musikschule_querfurt.md", d / "28121_kulturfoerderung.md"])]
         name, titel = "MUSTER_Pilot_TH05", "Muster Gesamtanalyse – Pilot Kultur (TH 05)"
+    elif a.einleitung:
+        seiten = seiten_einleitung()
+        name, titel = "EINLEITUNG_Teile_1-6_Lesefassung", "Gesamtanalyse – Einleitung Teil 1–6 und Anhänge"
     elif a.th:
         d = GA / "D_einzelanalysen" / f"TH{a.th}"
         md = sorted(p for p in d.glob("*.md") if re.match(r"\d{5}_", p.name))
@@ -296,7 +397,7 @@ def main():
         seiten = [seite_kapitel(d / "00_kapitelanfang.md")] + [seite_steckbrief(p) for p in voll] + kurz_paare(kurz)
         name, titel = f"TH{a.th}_Steckbriefe", f"Gesamtanalyse – Teil D, TH {a.th}"
     else:
-        ap.error("--muster oder --th angeben")
+        ap.error("--muster, --einleitung oder --th angeben")
     AUSGABE.mkdir(parents=True, exist_ok=True)
     h = AUSGABE / f"{name}.html"
     h.write_text(dokument(seiten, titel), encoding="utf-8")

@@ -270,7 +270,9 @@ def pruefe_kopf(b, kopf_roh, text):
             b.F(1, f"Ablage: Teil {teil} gehört direkt nach 0_einleitung/{teil}_<name>/")
         if not re.fullmatch(rf"{teil}-\d{{2}}", str(kopf["id"])):
             b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet {teil}-<nr>, z. B. {teil}-01")
-    elif "0_einleitung" in b.datei.parts and b.datei.name != "README.md":
+    elif ("0_einleitung" in b.datei.parts and b.datei.name != "README.md"
+          and not (b.datei.name == "00_uebersicht.md" and b.datei.parent.name == "0_einleitung" and teil == "0")):
+        # Ausnahme: Wegweiser 0_einleitung/00_uebersicht.md (id 0-00, teil 0) vor Teil 1
         b.F(1, f"Ablage: unter 0_einleitung/ nur Teile 1–6 (Kopf teil: „{teil}“)")
     if kapitelanfang or (teil != "D" and not STECKBRIEF_FELDER & set(kopf)):
         # Kapitel- oder Arbeitsdokument (Teil 0, A–C, E ohne Steckbriefkopf): nur Grundfelder

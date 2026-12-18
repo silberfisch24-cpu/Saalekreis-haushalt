@@ -4,16 +4,16 @@ id,teil,th,produkt,titel,stufe,paket,fundstellen,rechtsbindung,zuschussbedarf_20
 1-03,1,,,Folgen und Pflicht zum Handeln,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-03_folgen_pflicht.md
 1-04,1,,,Erwartbare Einwände und was die Zahlen dazu sagen,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-04_einwaende.md
 2-01,2,,,"Ziele, Prüfgrößen und Abstand heute",,,,,,,,,,,,Entwurf,,,0,0_einleitung/2_zielsetzung/2-01_ziele.md
-3-01,3,,,Verbindlichkeit in drei Stufen,,,,,,,,,,,,Entwurf,,original,0,0_einleitung/3_leitlinien/3-01_verbindlichkeit.md
-3-02,3,,,Gute Haushaltsführung,,,,,,,,,,,GG1; GG2; GG3; GG4; GG5; GG8; GG9; K1; K2; K3; K4; K5; K6,Entwurf,,teilweise,0,0_einleitung/3_leitlinien/3-02_haushaltsfuehrung.md
-3-03,3,,,Steuerung in vier Stufen,,,,,,,,,,,S1; S2; S3; S4; S5; GG8; GG9,Entwurf,,teilweise,0,0_einleitung/3_leitlinien/3-03_steuerung.md
-3-04,3,,,Leistungen mit Rechtsanspruch,,,,,,,,,,,L1; L2; L3; L4; L5; L6; GG5; GG6; GG7; GG8; GG10,Entwurf,,teilweise,0,0_einleitung/3_leitlinien/3-04_rechtsanspruch.md
-3-05,3,,,Einwände gegen ein Konzept und Antworten,,,,,,,,,,,GG2; GG3; GG5; K5; K6; L5,Entwurf,,teilweise,0,0_einleitung/3_leitlinien/3-05_einwaende.md
-4-01,4,,,Mindestanforderungen an das Konsolidierungskonzept,,,,,,,,,,,GG3; GG4; GG5; GG8; GG9; K1; K4; K5; S1,Entwurf,,original,0,0_einleitung/4_handlungsrahmen/4-01_mindestanforderungen.md
-4-02,4,,,Gute Praxis über das Minimum hinaus,,,,,,,,,,,K3; K5; S1; S2; GG7; GG8; L3,Entwurf,,teilweise,0,0_einleitung/4_handlungsrahmen/4-02_gute_praxis.md
-4-03,4,,,Kreisumlage – was das Recht erlaubt und wie belastbar „nie über 10 Punkte“ ist,,,,,,,,,,,K2; K4; GG1; GG9,Entwurf,,teilweise,0,0_einleitung/4_handlungsrahmen/4-03_kreisumlage_grenze.md
-4-04,4,,,Was nicht trägt,,,,,,,,,,,GG1; GG2; GG3; K2; K4; K6; L6,Entwurf,,teilweise,0,0_einleitung/4_handlungsrahmen/4-04_was_nicht_traegt.md
-5-01,5,,,Die sechs Grundprinzipien,,,,,,,,,,,,Entwurf,,teilweise,0,0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md
+3-01,3,,,Mindestanforderungen an das Konsolidierungskonzept,,,,,,,,,,,GG3; GG4; GG5; GG8; GG9; K1; K4; K5; S1,Entwurf,,original,0,0_einleitung/3_handlungsrahmen/3-01_mindestanforderungen.md
+3-02,3,,,Gute Praxis über das Minimum hinaus,,,,,,,,,,,K3; K5; S1; S2; GG7; GG8; L3,Entwurf,,teilweise,0,0_einleitung/3_handlungsrahmen/3-02_gute_praxis.md
+3-03,3,,,Kreisumlage – was das Recht erlaubt und wie belastbar „nie über 10 Punkte“ ist,,,,,,,,,,,K2; K4; GG1; GG9,Entwurf,,teilweise,0,0_einleitung/3_handlungsrahmen/3-03_kreisumlage_grenze.md
+3-04,3,,,Was nicht trägt,,,,,,,,,,,GG1; GG2; GG3; K2; K4; K6; L6,Entwurf,,teilweise,0,0_einleitung/3_handlungsrahmen/3-04_was_nicht_traegt.md
+4-01,4,,,Verbindlichkeit in drei Stufen,,,,,,,,,,,,Entwurf,,original,0,0_einleitung/4_leitlinien/4-01_verbindlichkeit.md
+4-02,4,,,Gute Haushaltsführung,,,,,,,,,,,GG1; GG2; GG3; GG4; GG5; GG8; GG9; K1; K2; K3; K4; K5; K6,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-02_haushaltsfuehrung.md
+4-03,4,,,Steuerung in vier Stufen,,,,,,,,,,,S1; S2; S3; S4; S5; GG8; GG9,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-03_steuerung.md
+4-04,4,,,Leistungen mit Rechtsanspruch,,,,,,,,,,,L1; L2; L3; L4; L5; L6; GG5; GG6; GG7; GG8; GG10,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-04_rechtsanspruch.md
+4-05,4,,,Einwände gegen ein Konzept und Antworten,,,,,,,,,,,GG2; GG3; GG5; K5; K6; L5,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-05_einwaende.md
+5-01,5,,,Grundprinzipien GP1–GP6,,,,,,,,,,,,Entwurf,,teilweise,0,0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md
 6-01,6,,,Rahmen und Kostentrend (Annahmen 1–4),,,,,,,,,,,,Entwurf,,original,1,0_einleitung/6_grundannahmen/6-01_rahmen_trend.md
 6-02,6,,,Einnahmen (Annahmen 5–8),,,,,,,,,,,,Entwurf,,original,2,0_einleitung/6_grundannahmen/6-02_einnahmen.md
 6-03,6,,,Ausgaben (Annahmen 9–13),,,,,,,,,,,,Entwurf,,original,2,0_einleitung/6_grundannahmen/6-03_ausgaben.md

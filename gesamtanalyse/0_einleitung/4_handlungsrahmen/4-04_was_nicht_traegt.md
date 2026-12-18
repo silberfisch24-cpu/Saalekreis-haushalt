@@ -27,7 +27,7 @@ Acht Wege, die naheliegen, tragen ein Konzept nicht: Sie verschieben das Problem
 **Abgrenzung.** „Trägt nicht“ heißt nicht „verboten“ oder „wirkungslos“: Forderungen an das Land, eine maßvolle Umlage, gezielte Sperren und Vorbeugung können Teil eines Konzepts sein. Sie ersetzen nur nicht das Ausgleichsjahr, die bezifferten Maßnahmen und den Beschluss (4-01) [E].
 
 [^1]: LRH Sachsen-Anhalt, Jahresbericht 2024 Teil 3, S. 47; LVwA Sachsen-Anhalt, PM 80/2025 (Halle: Mehrbedarf „hätte bereits bei der ursprünglichen Haushaltsplanung erkannt … werden müssen“).
-[^2]: LRH Sachsen-Anhalt, Sonderbericht Tragfähigkeit 2026 und Zehn Impulse 2026; HMdF Hessen, Zwischenbilanz Kommunaler Schutzschirm 2014, S. 21; 1-03.
+[^2]: LRH Sachsen-Anhalt, Sonderbericht Tragfähigkeit 2026 und Zehn Impulse 2026; HMdF Hessen, Zwischenbilanz Kommunaler Schutzschirm 2014, S. 21; 1-04.
 [^3]: § 99 Abs. 3 KVG LSA; 4-03; MI-Hinweise HKK Nr. 2.2.2.
 [^4]: C-11 (T19 S4a: Sperre von 5 % bringt 2027 1,0 bis 2,0 Mio. €); LRH Sachsen-Anhalt, Jahresbericht 2022 Teil 3, S. 103; B-11 (Sperren 2021/2022).
 [^5]: LRH Sachsen-Anhalt, Jahresbericht 2023 Teil 3, S. 55–57; 3-05.

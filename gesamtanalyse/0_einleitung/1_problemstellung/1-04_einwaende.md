@@ -1,5 +1,5 @@
 ---
-id: 1-03
+id: 1-04
 teil: "1"
 titel: Erwartbare Einwände und was die Zahlen dazu sagen
 status: Entwurf
@@ -9,7 +9,7 @@ status: Entwurf
 
 Fünf Einwände sind in der Debatte zu erwarten. Jeder hat einen wahren Kern, aber keiner erklärt mehr als einen kleinen Teil der Lücke von 84,8 Mio. EUR, die die korrigierte Planung für 2030 zeigt [M]. Das Konzept muss deshalb bei den eigenen Ausgaben ansetzen; Forderungen an das Land und eine höhere Kreisumlage ergänzen es nur [E].
 
-![Keiner der üblichen Einwände schließt mehr als einen kleinen Teil der Lücke](grafiken/1-03_1.svg)[^1]
+![Keiner der üblichen Einwände schließt mehr als einen kleinen Teil der Lücke](grafiken/1-04_1.svg)[^1]
 
 ## Befund
 

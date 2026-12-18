@@ -106,7 +106,8 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 **Quellen zu Abbildungen (Christian, 17.12.2026 21:14):** Auch die Quelle einer Grafik steht nur in der Fußnote; im Markdown steht die Fußnotenmarke direkt hinter dem Bild (Bildverweis, dann sofort `[^n]`), keine Zeile „Quelle: …“ darunter. Kennzeichen wie [M] (Modellrechnung ab 2031) gehören in die Bildunterschrift, wenn sie die Aussage der Grafik betreffen. Ausnahme nur, wenn ohne die Angabe die Grafik missverstanden würde.
 
 **Normierung (Kennzahlen je Einheit):**
-- Bezugsjahr ist das letzte belastbare Ist (derzeit 2024; Ist 2025 vorläufig). Pläne werden daran gemessen, nicht umgekehrt.
+- Bezugsjahr ist einheitlich das Ist 2025 aus dem Haushaltsplan 2027 (Spalte „Ergebnis 2025“, vorläufig; Christian 18.12.2026 11:25). Keine Mischrechnung mit 2024. Pläne werden daran gemessen, nicht umgekehrt.
+- Auffälligkeiten (z. B. 2025 deutlich abweichend vom eigenen Trend oder von Ist 2024) werden nicht im Text umgerechnet, sondern in der Mastertabelle `qa/AUFFAELLIGKEITEN_IST2025.csv` gesammelt und gegen den Jahresabschluss 2025 geprüft; was ungeklärt bleibt, wird Frage an die Kämmerei.
 - Eine Kennzahl wird nur genutzt, wenn Menge und Betrag konsistent und belastbar sind (gleiche Zählweise über die Jahre, keine Widersprüche zwischen Dokumenten). Sonst keine Normierung, sondern Frage an die Verwaltung (Beispiel Burg Querfurt: Besucherzählung verdoppelt, ungeklärt).
 - Sondereffekte durch Verschieben von Ausgaben in andere Haushaltsstellen (z. B. Gebäudeunterhalt ab 2027 ins Immobilienmanagement, ÖPNV TH 04 → 06 ab 2022) werden bereinigt, bevor normiert oder verglichen wird; die Bereinigung steht in den Details.
 - Ein Bruch, der sich nicht bereinigen lässt, beendet die Reihe (Lücke), er wird nicht überbrückt.
@@ -144,6 +145,8 @@ Die Datenbasis ist mehrfach geprüft, die Texte ändern sich laufend. Bis zur En
 ## 10 Leserfassung und zwei Arten von Fußnoten (Christian, 18.12.2026 06:27)
 
 **Leserfassung:** Jeder Text, der in ein Lese-PDF oder das Gesamtdokument geht, ist so geschrieben, wie ihn ein neuer Leser im fertigen Dokument liest. Keine Korrektur- oder Bearbeitungshinweise („korrigiert“, „neu geprüft“, „nicht belegt laut …“), keine Projektbegriffe (Thread, PR, Kennung, Generator, Entwurf), keine Arbeitsliste als Fließtext. Ganze Sätze, Kernaussage zuerst, Fachbegriffe beim ersten Auftreten kurz erklärt. Muster sind Teil 1 und Teil 2 der Einleitung. Prüfstände und Korrekturen gehören in Arbeitsdateien oder eingeklappte Details, nicht in den Lesetext.
+
+**Zielleser und kein Statusvermerk (Christian, 18.12.2026 10:30):** Das Dokument ist ein Entwurf für ein Grundlagengespräch mit Landrat und Dezernentinnen, weder für die Fraktion noch für den Kreistag freigegeben. Im Lesetext und im Druck steht daher kein Status-, Prüf- oder Freigabevermerk (auch nicht in Anhängen oder Tabellenspalten wie „Status“); der Status lebt nur im Kopf der Datei. Ansprache und Begründungstiefe richten sich an die Verwaltungsspitze.
 
 **Zwei Arten von Fußnoten:**
 - **Quellenfußnote** `[^qN]`: nur Fundstelle, kurz (z. B. „HH 2027 Teil 1, S. 120“). Im Druck fortlaufend nebeneinander in einer Zeile.

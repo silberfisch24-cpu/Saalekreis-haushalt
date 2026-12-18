@@ -145,6 +145,8 @@ Die Datenbasis ist mehrfach geprüft, die Texte ändern sich laufend. Bis zur En
 
 **Leserfassung:** Jeder Text, der in ein Lese-PDF oder das Gesamtdokument geht, ist so geschrieben, wie ihn ein neuer Leser im fertigen Dokument liest. Keine Korrektur- oder Bearbeitungshinweise („korrigiert“, „neu geprüft“, „nicht belegt laut …“), keine Projektbegriffe (Thread, PR, Kennung, Generator, Entwurf), keine Arbeitsliste als Fließtext. Ganze Sätze, Kernaussage zuerst, Fachbegriffe beim ersten Auftreten kurz erklärt. Muster sind Teil 1 und Teil 2 der Einleitung. Prüfstände und Korrekturen gehören in Arbeitsdateien oder eingeklappte Details, nicht in den Lesetext.
 
+**Zielleser und kein Statusvermerk (Christian, 18.12.2026 10:30):** Das Dokument ist ein Entwurf für ein Grundlagengespräch mit Landrat und Dezernentinnen, weder für die Fraktion noch für den Kreistag freigegeben. Im Lesetext und im Druck steht daher kein Status-, Prüf- oder Freigabevermerk (auch nicht in Anhängen oder Tabellenspalten wie „Status“); der Status lebt nur im Kopf der Datei. Ansprache und Begründungstiefe richten sich an die Verwaltungsspitze.
+
 **Zwei Arten von Fußnoten:**
 - **Quellenfußnote** `[^qN]`: nur Fundstelle, kurz (z. B. „HH 2027 Teil 1, S. 120“). Im Druck fortlaufend nebeneinander in einer Zeile.
 - **Anmerkung** `[^N]`: erklärender Satz oder Rechenweg. Im Druck untereinander wie bisher.

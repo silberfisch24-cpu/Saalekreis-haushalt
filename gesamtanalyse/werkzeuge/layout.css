@@ -76,3 +76,5 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .inhalt{list-style:none;padding-left:0}
 .inhalt li{margin-bottom:1.5mm}
 .inhalt ul{margin-top:1mm;font-weight:400}
+.wegweiser{width:95mm;margin:1mm 0 3mm}
+.wegweiser svg{display:block;width:100%;height:auto}

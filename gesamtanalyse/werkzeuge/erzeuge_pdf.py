@@ -275,7 +275,7 @@ EINLEITUNG = GA / "0_einleitung"
 ANHANG = GA / "anhang"
 
 
-def dokument_lesen(pfad, band=None):
+def dokument_lesen(pfad, band=None, wegweiser=None):
     """Ein Kapiteldokument als fortlaufender Lesetext: Titel aus dem Kopf, alle sichtbaren Abschnitte,
     Fußnoten am Ende des Dokuments, „Weitere Details“ weggelassen."""
     k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
@@ -287,6 +287,9 @@ def dokument_lesen(pfad, band=None):
     kopf = f'<div class="kapitelband">{html.escape(band)}</div><h1>{html.escape(titel)}</h1>' if band else \
         f'<h1 class="dok">{html.escape(titel)}</h1>'
     status = f'<div class="eyebrow">{html.escape(str(k.get("id", "")))} · {html.escape(str(k.get("status", "")))}</div>'
+    if wegweiser and wegweiser.exists():     # kleiner Wegweiser (Raster, Teil hervorgehoben) am Kopf des Kapitelanfangs
+        svg = re.sub(r'\swidth="\d+"\sheight="\d+"', ' width="100%"', wegweiser.read_text(encoding="utf-8"), count=1)
+        kopf += f'<div class="wegweiser">{svg}</div>'
     fuss = f'<div class="fuss lesen">{fussnoten_html(noten)}</div>' if noten else ""
     return titel, f'<div class="lesedok">{kopf}{status}{inhalt}{fuss}</div>'
 
@@ -298,7 +301,8 @@ def teil_dateien(ordner):
 
 
 def seiten_einleitung():
-    """Titelseite, Inhaltsverzeichnis, je Teil eine neue Seite (Kapitelband „Einleitung · Teil n“), dann Anhänge."""
+    """Titelseite, Inhaltsverzeichnis, Übersicht (00_uebersicht.md, falls vorhanden), je Teil eine neue Seite
+    (Kapitelband „Einleitung · Teil n“, Wegweiser 00_wegweiser_<n>.svg am Kopf), dann Anhänge."""
     teile_ = sorted((o for o in EINLEITUNG.glob("[1-9]_*") if o.is_dir()), key=lambda o: int(o.name.split("_")[0]))
     inhalt, seiten = [], []
     for ordner in teile_:
@@ -307,7 +311,8 @@ def seiten_einleitung():
         dateien = teil_dateien(ordner)
         bloecke, titel = [], []
         for i, f in enumerate(dateien):
-            t, h = dokument_lesen(f, band=f"Einleitung · Teil {n}" if i == 0 else None)
+            t, h = dokument_lesen(f, band=f"Einleitung · Teil {n}" if i == 0 else None,
+                                  wegweiser=EINLEITUNG / "grafiken" / f"00_wegweiser_{n}.svg" if i == 0 else None)
             if i == 0 and f.name == "00_kapitelanfang.md":
                 name = t
             else:
@@ -318,6 +323,11 @@ def seiten_einleitung():
                        f'<p class="platz">Noch nicht vorgelegt.</p>']
         inhalt.append((name, titel))
         seiten.append('<section class="seite lesen">' + "\n".join(bloecke) + "</section>")
+    uebersicht = EINLEITUNG / "00_uebersicht.md"    # Übersichtsseite mit dem Raster (Text T20.AB) vor Teil 1
+    if uebersicht.exists():
+        t, h = dokument_lesen(uebersicht, band="Einleitung · Übersicht")
+        inhalt.insert(0, (t, []))
+        seiten.insert(0, f'<section class="seite lesen">{h}</section>')
     anhaenge = sorted(ANHANG.glob("AH-*.md")) if ANHANG.exists() else []
     for f in anhaenge:
         t, h = dokument_lesen(f, band="Anhang")

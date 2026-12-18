@@ -7,11 +7,11 @@ dient: "4"
 quellenstand: teilweise
 ---
 
-Dieser Anhang zeigt, worauf die Leitlinien in Teil 4 beruhen: was Gesetz und Land in Sachsen-Anhalt verlangen, was Rechnungshöfe anderer Länder festgestellt haben und was Kreise und Städte tatsächlich erreicht haben. Er belegt die Kürzel GG, K, S und L und sagt offen, wo die Belege dünn sind. Wer nur Teil 4 liest, versteht alles Wesentliche; hier steht die Begründung.
+Dieser Anhang zeigt, worauf Handlungsrahmen und Leitlinien in Teil 3 und 4 beruhen: was Gesetz und Land in Sachsen-Anhalt verlangen, was Rechnungshöfe anderer Länder festgestellt haben und was Kreise und Städte tatsächlich erreicht haben. Er belegt die Leitlinien, sagt offen, wo die Belege dünn sind, und beantwortet die häufigsten Einwände gegen ein Konzept. Wer nur Teil 3 und 4 liest, versteht alles Wesentliche; hier steht die Begründung.
 
 ## 1. Wie die Quellen ausgewählt sind
 
-Die Quellen beantworten zwei Fragen: Was bindet den Saalekreis, und was hat anderswo nachweislich gewirkt? Daraus ergeben sich die drei Stufen von Teil 4: *muss* (Gesetz), *wird erwartet* (Land und Aufsicht) und *bewährt anderswo* (Rechnungshöfe, andere Kommunen). Herangezogen wurden Gesetze und Erlasse, Berichte von Rechnungshöfen und Aufsicht sowie Konzepte und Beschlüsse anderer Kreise und Städte. Fast alle Aussagen sind im Volltext der Quelle nachgelesen; wo nur eine Zusammenfassung oder ein Auszug vorlag, steht das Zeichen ◇.
+Die Quellen beantworten zwei Fragen: Was bindet den Saalekreis, und was hat anderswo nachweislich gewirkt? Was Gesetz und Land verlangen, bildet den Handlungsrahmen in Teil 3; was sich anderswo bewährt hat, die Leitlinien in Teil 4. Herangezogen wurden Gesetze und Erlasse, Berichte von Rechnungshöfen und Aufsicht sowie Konzepte und Beschlüsse anderer Kreise und Städte. Fast alle Aussagen sind im Volltext der Quelle nachgelesen; wo nur eine Zusammenfassung oder ein Auszug vorlag, steht das Zeichen ◇.
 
 ## 2. Was das Land Sachsen-Anhalt verlangt
 
@@ -37,37 +37,35 @@ Die Sperren gelten jeweils nur für Auszahlungen, zu denen der Kreis nicht recht
 
 **Landesrechnungshof.** Der Landesrechnungshof nennt seit 2020 dieselben fünf Handlungsfelder: konsequente Kommunalaufsicht, Rückstand bei den Jahresabschlüssen abbauen, Konsolidierung fortsetzen und verstärken, Kosten- und Leistungsrechnung einführen, Aufgaben kritisch hinterfragen.[^q7] Kommunen sollen nicht auf steigende Einzahlungen hoffen; Kosten- und Leistungsrechnung und Vergleich mit anderen sind „zwingend erforderlich“.[^q8] Konsolidierung ohne Kosten- und Leistungsrechnung „bleibt … hinter den … Möglichkeiten zurück“.[^q9] Stellen bloß nicht zu besetzen, „ersetzt keine Wirtschaftlichkeitsbetrachtung“.[^q10] Beim Saalekreis fielen 2023 die niedrigen Zuschüsse an freiwillige Bereiche auf: 35,98 € je Einwohner, der drittniedrigste Wert der Landkreise.[^q11] Auch das Land selbst hat nach dem Landesrechnungshof ein „strukturelles Ausgabenproblem“; die Finanzausgleichsmasse lag 2025 und 2026 bei je rund 2,1 Mrd. €.[^q12]
 
-**Daraus folgen:** GG1–GG5, GG8, K4, K5, S1, S2, S5, L6.
-
 ## 3. Was Rechnungshöfe anderer Länder festgestellt haben
 
-**Hessen.** Bei 15 kleinen Gemeinden fand der Hessische Rechnungshof keinen einzelnen Erfolgsfaktor, sondern ein Zusammenspiel mehrerer; Überschüsse sollen zeitnah in Schulden- und Zinsabbau fließen.[^q13] Fast alle hessischen Landkreise planen vorsichtig: 2019 lag ihr Ergebnis bei über 300 statt der geplanten rund 140 Mio. €. Das ist kaufmännisch vorsichtig, belastet aber die Gemeinden über die Umlage. Sechs der vierzehn Kreise im Schutzschirm verließen ihn bis 2020 vorzeitig, weil sie ihren Kurs hielten.[^q14] (GG1, K1, K2, K3)
+**Hessen.** Bei 15 kleinen Gemeinden fand der Hessische Rechnungshof keinen einzelnen Erfolgsfaktor, sondern ein Zusammenspiel mehrerer; Überschüsse sollen zeitnah in Schulden- und Zinsabbau fließen.[^q13] Fast alle hessischen Landkreise planen vorsichtig: 2019 lag ihr Ergebnis bei über 300 statt der geplanten rund 140 Mio. €. Das ist kaufmännisch vorsichtig, belastet aber die Gemeinden über die Umlage. Sechs der vierzehn Kreise im Schutzschirm verließen ihn bis 2020 vorzeitig, weil sie ihren Kurs hielten.[^q14]
 
-**Niedersachsen.** Ein Pflegekind kostete 2017 im Mittel 15.147 € im Jahr, ein Heimplatz 57.533 €, also das 3,8-Fache. Der Rechnungshof empfiehlt, aktiver um Pflegeeltern zu werben.[^q15] (L2)
+**Niedersachsen.** Ein Pflegekind kostete 2017 im Mittel 15.147 € im Jahr, ein Heimplatz 57.533 €, also das 3,8-Fache. Der Rechnungshof empfiehlt, aktiver um Pflegeeltern zu werben.[^q15]
 
-**Sachsen.** Die Kosten je Heimfall stiegen in drei Jahren um 26 %. Die Kreise hatten keine Prüfrechte für die vereinbarten Entgelte; es gab „prüfungsfreie Räume“.[^q16] (GG7, L3)
+**Sachsen.** Die Kosten je Heimfall stiegen in drei Jahren um 26 %. Die Kreise hatten keine Prüfrechte für die vereinbarten Entgelte; es gab „prüfungsfreie Räume“.[^q16]
 
-**Rheinland-Pfalz.** Der Rechnungshof hat von 2022 bis 2025 sieben der 24 Kreisverwaltungen geprüft und 230 Personalbedarfswerte als Orientierungshilfe veröffentlicht, vor allem für Querschnitts- und Ordnungsbereiche.[^q17] Wie viele Stellen danach über Bedarf lagen, ist nur aus einer Zusammenfassung bekannt ◇. (GG5)
+**Rheinland-Pfalz.** Der Rechnungshof hat von 2022 bis 2025 sieben der 24 Kreisverwaltungen geprüft und 230 Personalbedarfswerte als Orientierungshilfe veröffentlicht, vor allem für Querschnitts- und Ordnungsbereiche.[^q17] Wie viele Stellen danach über Bedarf lagen, ist nur aus einer Zusammenfassung bekannt ◇.
 
-**Vergleichsring Schleswig-Holstein.** Die Ausgaben je Hilfe zur Erziehung stiegen im Mittel von 13.004 € (2019) auf 19.610 € (2023). Rund 87 % der Ausgaben fließen an freie Träger; die Steuerung der Leistung ist „die zentrale Stellschraube“. Im Mittel gibt es etwa zwölf Stellen im Sozialen Dienst je 10.000 junge Menschen. Die Ausgaben für Schulbegleitung stiegen von 82 € auf 156 € je jungen Einwohner; gesenkt hat sie nur ein Kreis, mit Poolmodellen.[^q18] (L1, L3, L5)
+**Vergleichsring Schleswig-Holstein.** Die Ausgaben je Hilfe zur Erziehung stiegen im Mittel von 13.004 € (2019) auf 19.610 € (2023). Rund 87 % der Ausgaben fließen an freie Träger; die Steuerung der Leistung ist „die zentrale Stellschraube“. Im Mittel gibt es etwa zwölf Stellen im Sozialen Dienst je 10.000 junge Menschen. Die Ausgaben für Schulbegleitung stiegen von 82 € auf 156 € je jungen Einwohner; gesenkt hat sie nur ein Kreis, mit Poolmodellen.[^q18]
 
 ## 4. Was Kreise und Städte erreicht haben
 
-**Hessischer Schutzschirm (ab 2012).** Das Land löste den teilnehmenden Landkreisen rund ein Drittel der Schulden ab, machte aber bewusst keine Vorgaben zu einzelnen Maßnahmen. Verlangt wurden ein Pfad bis zum Ausgleich, ein Programm nach Produktbereichen mit bezifferten Maßnahmen und ein Beschluss möglichst mit Zweidrittelmehrheit; bewertet wurde auch im Vergleich mit ähnlichen Kommunen. Anfangs planten 50 Kommunen keinen Ausgleich bis 2020, nach Beratung alle. Nach eigener Bilanz des Landes reichte Geld allein nicht.[^q19] (GG3, K5, GG8)
+**Hessischer Schutzschirm (ab 2012).** Das Land löste den teilnehmenden Landkreisen rund ein Drittel der Schulden ab, machte aber bewusst keine Vorgaben zu einzelnen Maßnahmen. Verlangt wurden ein Pfad bis zum Ausgleich, ein Programm nach Produktbereichen mit bezifferten Maßnahmen und ein Beschluss möglichst mit Zweidrittelmehrheit; bewertet wurde auch im Vergleich mit ähnlichen Kommunen. Anfangs planten 50 Kommunen keinen Ausgleich bis 2020, nach Beratung alle. Nach eigener Bilanz des Landes reichte Geld allein nicht.[^q19]
 
-**Gegenbeispiel Vorpommern-Greifswald.** Der Kreis hatte seinen Fehlbetrag von rund 165 auf unter 50 Mio. € gesenkt; 2025 liegt er wieder bei 108,6 Mio. €. Weitere Konsolidierung hält er für „derzeit ohne Aussicht auf Erfolg“: Der freiwillige Bereich von 14,7 Mio. € steht einem jährlichen Anstieg von 30 bis 40 Mio. € bei Jugend und Sozialem gegenüber, und ein Ausgleich über die Umlage bräuchte über 70 Punkte. Zugleich schreibt er, wer Hilfe des Landes wolle, müsse eigene Bemühungen belegen. Gute Bausteine sind dort ein Kreistagsbeschluss, welche Felder untersucht werden, flächendeckende Organisationsuntersuchungen und ein gesetzlicher Deckungsvorbehalt für neue Ausgaben.[^q20] (K6, K5)
+**Gegenbeispiel Vorpommern-Greifswald.** Der Kreis hatte seinen Fehlbetrag von rund 165 auf unter 50 Mio. € gesenkt; 2025 liegt er wieder bei 108,6 Mio. €. Weitere Konsolidierung hält er für „derzeit ohne Aussicht auf Erfolg“: Der freiwillige Bereich von 14,7 Mio. € steht einem jährlichen Anstieg von 30 bis 40 Mio. € bei Jugend und Sozialem gegenüber, und ein Ausgleich über die Umlage bräuchte über 70 Punkte. Zugleich schreibt er, wer Hilfe des Landes wolle, müsse eigene Bemühungen belegen. Gute Bausteine sind dort ein Kreistagsbeschluss, welche Felder untersucht werden, flächendeckende Organisationsuntersuchungen und ein gesetzlicher Deckungsvorbehalt für neue Ausgaben.[^q20]
 
-**Steglitz-Zehlendorf (Berlin), Hilfen zur Erziehung.** Bei einem Defizit von 6,9 Mio. € hat der Bezirk elf Maßnahmen mit zusammen 3,59 Mio. € im Jahr beziffert, jede mit einer verantwortlichen Stelle und einem festen Controlling-Rhythmus. Dazu gehörte die Einzelprüfung von 197 Hilfen für junge Volljährige, von denen 49 beendet wurden, und eine kürzere Regeldauer einer Therapieform.[^q21] (L1, L4, S4)
+**Steglitz-Zehlendorf (Berlin), Hilfen zur Erziehung.** Bei einem Defizit von 6,9 Mio. € hat der Bezirk elf Maßnahmen mit zusammen 3,59 Mio. € im Jahr beziffert, jede mit einer verantwortlichen Stelle und einem festen Controlling-Rhythmus. Dazu gehörte die Einzelprüfung von 197 Hilfen für junge Volljährige, von denen 49 beendet wurden, und eine kürzere Regeldauer einer Therapieform.[^q21]
 
-**Stendal.** Der Kreistag hat 2023 ein Strategiekonzept zur Kostensenkung in der Jugendhilfe beschlossen: Personalbemessung, Fach- und Finanzcontrolling, Bericht nach fünf Jahren. Eine Wirkung ist noch nicht veröffentlicht.[^q22] (L1, L5)
+**Stendal.** Der Kreistag hat 2023 ein Strategiekonzept zur Kostensenkung in der Jugendhilfe beschlossen: Personalbemessung, Fach- und Finanzcontrolling, Bericht nach fünf Jahren. Eine Wirkung ist noch nicht veröffentlicht.[^q22]
 
-**Controlling-Praxis.** Limburg-Weilburg berichtet dem Kreistag seit 2022 dreimal im Jahr, jeweils mit einer Prognose des Jahresergebnisses. Pinneberg führt Quartalsgespräche mit Zielvereinbarungen, Warendorf regelt Budgetverantwortung und Meldepflichten, und Osterholz band Kreistag und Landrat über einen Kontrakt mit Obergrenzen.[^q23] (S1–S5)
+**Controlling-Praxis.** Limburg-Weilburg berichtet dem Kreistag seit 2022 dreimal im Jahr, jeweils mit einer Prognose des Jahresergebnisses. Pinneberg führt Quartalsgespräche mit Zielvereinbarungen, Warendorf regelt Budgetverantwortung und Meldepflichten, und Osterholz band Kreistag und Landrat über einen Kontrakt mit Obergrenzen.[^q23]
 
 **Sachsen-Anhalt.** Für keinen Landkreis ist ein abgeschlossenes Konzept mit erreichtem Ausgleich belegt. Burgenlandkreis, Salzlandkreis, Harz und Mansfeld-Südharz arbeiten mit Konzepten bis 2033 oder 2034, mit Sperren und steigender Umlage.[^q5][^1]
 
 ## 5. Verträge bei Leistungen mit Rechtsanspruch
 
-Für die Unterbringung Geflüchteter hat der Saalekreis die Leistung ausgeschrieben und einen Festpreis über mehrere Jahre vereinbart. Auf die Jugendhilfe lässt sich dieses Modell nicht übertragen: Familien haben ein Wahlrecht, und jeder geeignete Träger hat Anspruch auf eine Vereinbarung. Rechtssicher möglich sind mehrjährige Vereinbarungen mit festen Steigerungsregeln, gemeinsames Verhandeln mehrerer Kreise, kreisweite Rahmenverträge für ambulante Hilfen und Pool-Verträge für Schulbegleitung. Der Landesrahmenvertrag, der die Entgelte regelt, stammt von 2001; die Auslastungsquote, auf der ein Entgelt beruht, legt der Träger selbst fest.[^q24] (L3, GG7)
+Für die Unterbringung Geflüchteter hat der Saalekreis die Leistung ausgeschrieben und einen Festpreis über mehrere Jahre vereinbart. Auf die Jugendhilfe lässt sich dieses Modell nicht übertragen: Familien haben ein Wahlrecht, und jeder geeignete Träger hat Anspruch auf eine Vereinbarung. Rechtssicher möglich sind mehrjährige Vereinbarungen mit festen Steigerungsregeln, gemeinsames Verhandeln mehrerer Kreise, kreisweite Rahmenverträge für ambulante Hilfen und Pool-Verträge für Schulbegleitung. Der Landesrahmenvertrag, der die Entgelte regelt, stammt von 2001; die Auslastungsquote, auf der ein Entgelt beruht, legt der Träger selbst fest.[^q24]
 
 ## 6. Was die Belege nicht zeigen
 
@@ -76,6 +74,17 @@ Für die Unterbringung Geflüchteter hat der Saalekreis die Leistung ausgeschrie
 - **Den größten Anteil am Erfolg hatte die Wirtschaftslage.** Eigene Anstrengungen liefern nur den kleineren Teil der Erklärung; untersucht wurden Gemeinden ab 10.000 Einwohnern.[^q26]
 
 Für den Saalekreis heißt das: Ein Konzept kann die Kostenentwicklung dämpfen und Spielräume beziffern, eine Garantie für den Ausgleich gibt es nirgends [E].
+
+## 7. Einwände gegen ein Konzept
+
+Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jeder hat einen wahren Kern, keiner trägt als Grund, nicht zu handeln. Die Einwände zur Größe der Lücke beantwortet Teil 1.
+
+1. **„Eigene Konsolidierung ist vergeblich, nur das Land kann helfen.“** Hilfe von außen setzt eigene Anstrengung voraus. Vorpommern-Greifswald hält eigene Konsolidierung für aussichtslos, schreibt aber selbst, wer Hilfe wolle, müsse eigene Bemühungen belegen. In Hessen reichte das Landesgeld allein nicht; den Ausschlag gaben Pfad, Maßnahmen und Beratung.[^q27]
+2. **„Ein Konzept schadet den Leistungen für die Bürger.“** Die Alternative ist nicht „keine Kürzung“, sondern die Sperre, wie sie die Aufsicht 2025 und 2026 bei fast allen Kreisen verlangt hat. Ein Konzept entscheidet, wo gespart wird und wo nicht, und wahrt die Rechtsansprüche.[^q28]
+3. **„Erst die Organisationsuntersuchung, dann das Konzept.“** Die Untersuchung ist Teil des Konzepts, nicht seine Voraussetzung. Sie ist seit 2020 angekündigt, die Mittel wurden auf 2027 verschoben; die Aufsicht erwartet das Konzept schon mit dem Haushalt 2027.[^q29]
+4. **„Bei den freiwilligen Leistungen sind wir schon sparsam.“** Das stimmt: 2023 gab der Saalekreis 35,98 € je Einwohner für freiwillige Zuschüsse aus, den drittniedrigsten Wert der Landkreise. Gerade deshalb muss das Konzept an die großen Blöcke.[^q11]
+5. **„Personal abbauen heißt Entlassungen.“** Gemeint ist Personal nach Bedarf und Abbau über Abgänge und Befristungen; als Obergrenze rechnet Teil C mit dem Stellenstand 2022 nach fünf Jahren. Fachpersonal für die Fallsteuerung bleibt ausgenommen.[^q30]
+6. **„Andere haben es auch nicht geschafft.“** Einige schon: Sechs von vierzehn hessischen Kreisen verließen den Schutzschirm vorzeitig, weil sie ihren Kurs hielten. Gemeinsam waren den Erfolgen ein fester Pfad, bezifferte Maßnahmen, breiter Rückhalt und laufendes Controlling.[^q14]
 
 [^1]: Das Ausgleichsjahr 2034 des Burgenlandkreises ist nur aus einer Mitteilung des Kreises bekannt ◇.
 
@@ -105,12 +114,17 @@ Für den Saalekreis heißt das: Ein Konzept kann die Kostenentwicklung dämpfen 
 [^q24]: §§ 5, 77, 78b, 78d, 78e SGB VIII; Landesrahmenvertrag nach § 78f SGB VIII Sachsen-Anhalt (2001).
 [^q25]: con_sens (wie Fn. q18), S. 38, 61; LK Germersheim, Meldung vom 02.10.2026 (mrn-news.de).
 [^q26]: Bertelsmann Stiftung, Analysen und Konzepte 4/2017, S. 4, 6.
+[^q27]: LK Vorpommern-Greifswald (wie Fn. q20), S. 103–106; HMdF Hessen (wie Fn. q19), S. 20 f.
+[^q28]: LVwA (wie Fn. q5); LRH LSA, Jahresbericht 2022 Teil 3, S. 103; § 27 KomHVO LSA.
+[^q29]: § 100 Abs. 3 KVG LSA; LVwA_GEN_HH2026 S. 3–4; HH2027_T1 S. 47.
+[^q30]: LVwA_GEN_HH2026 S. 3; C-11.
 
 <details><summary>Prüfstand der Quellen</summary>
 
 - Ausführliche Fassung mit Prüfstand je Aussage: `analysen/konsolidierung_vergleich/BERICHT.md`, `analysen/jugendhilfe_konzepte/BERICHT.md`, `analysen/good_governance/BERICHT.md` (je Abschnitt „Quellenstand nach Originalprüfung“), `analysen/controlling/BERICHT.md`, `analysen/rahmenvertraege/BERICHT.md`.
 - Gegenüber früheren Fassungen berichtigt: Das Zitat, Konzepte würden „nicht zeitnah und nicht immer konsequent“ umgesetzt, stammt aus 2008. Der Befund zur Stadt Burg stammt aus 2007; „Ausgliederungen mitzählen“ betrifft die Landesverwaltung. Zwischen Kreisumlage und Grundsteuer B besteht nur ein mittlerer Zusammenhang. Die hessische Erfolgsfaktoren-Prüfung betraf kleine Gemeinden, keine Kreise.
 - Nur Suchauszug ◇: Regel „drei ausgeglichene Abschlüsse“ im Schutzschirm, RH Mecklenburg-Vorpommern, gpaNRW, Sächsischer RH 2017, LK Lüneburg, LK Leipzig.
+- Zuordnung zu den Prüfmaßstäben: Land Sachsen-Anhalt GG1–GG5, GG8, K4, K5, S1, S2, S5, L6; Hessen GG1, K1–K3; Niedersachsen L2; Sachsen GG7, L3; Rheinland-Pfalz GG5; Vergleichsring L1, L3, L5; Schutzschirm GG3, GG8, K5; Vorpommern-Greifswald K5, K6; Steglitz-Zehlendorf L1, L4, S4; Stendal L1, L5; Controlling-Praxis S1–S5; Verträge GG7, L3.
 - Volltext des RLP-Gutachtens nicht lesbar; Stendal laut Vertiefung zum Maßstab geprüft.
 
 </details>

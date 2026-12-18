@@ -14,12 +14,12 @@ Der Haushaltsplan nimmt an, dass die Kosten ab 2028 viel langsamer wachsen als i
 ## Befund
 
 - **Der Plan:** Von 2027 bis 2030 wachsen danach Personal um 2,1 % je Jahr, Jugendhilfe um 5,4 % und Sozialbereich um 1,6 %; die übrigen Bereiche sinken sogar. Von 2020 bis 2025 waren es 5,9 %, 7,4 % und 8,8 % je Jahr, bei den übrigen Bereichen plus 4,5 Mio. EUR je Jahr [R].[^q2]
-- **Die Korrektur:** Ab 2028 schreibt die korrigierte Planung diese Entwicklung fort. Leuna zahlt 2028 rund 18 Mio. EUR weniger Kreisumlage als 2027[^q3], ab 2030 wieder 23,3 Mio. EUR wie im langjährigen Mittel; die übrigen Gemeinden zahlen wie bisher 4,7 % je Jahr mehr. Hinzu kommen 3 % Zins auf zusätzliche Kassenkredite; die übrigen Erträge bleiben wie geplant [M].
+- **Die Korrektur:** Ab 2028 schreibt die korrigierte Planung diese Entwicklung fort. Leuna zahlt 2028 rund 18 Mio. EUR weniger Kreisumlage als 2027[^q3], ab 2030 wieder 23,3 Mio. EUR wie im langjährigen Mittel; die übrigen Gemeinden zahlen wie bisher 4,7 % je Jahr mehr. Hinzu kommen 3 % Zins auf zusätzliche Kassenkredite; die übrigen Erträge bleiben wie geplant [M]. Teil 6 nennt alle Annahmen und zeigt, wie stark das Ergebnis auf jede reagiert.
 - **Woher der Unterschied kommt:** Von den 63,5 Mio. EUR im Jahr 2032 entfallen 20,5 auf die übrigen Bereiche, 18,5 auf das Personal, 16,1 auf den Sozialbereich, 7,5 auf die Jugendhilfe und 4,2 auf Zinsen; die Kreisumlage fällt wegen Leuna 3,4 Mio. EUR höher aus als geplant [M].
 - **Eher vorsichtig [E]:** Bei den großen Kostenblöcken unterschätzt der Trend eher. Aus den Jahren 2020 bis 2023 fortgeschrieben, lag er für 2025 um 15,6 Mio. EUR zu niedrig, weil die Kosten seither noch schneller wachsen [R].[^2] Nur bei den übrigen Bereichen ist der Trend streng: Folgen sie dem Plan, ist das Ergebnis 2032 um 22,4 Mio. EUR besser; das Eigenkapital ist trotzdem Ende 2029 aufgebraucht [M].
 - **Bewertung [E]:** Das Konzept misst sich deshalb an der korrigierten Planung. Der Plan zeigt die günstigste Lesart des Problems, nicht die wahrscheinliche.
 
-[^1]: Plan ab 2031 fortgeschrieben [M]; korrigierte Planung als Modellrechnung, Annahmen in Teil 6 [M].
+[^1]: Plan ab 2031 fortgeschrieben; korrigierte Planung als Modellrechnung [M].
 [^2]: Personal 4,9, Jugendhilfe 5,3, Sozialbereich 5,4 Mio. EUR (Teil 6).
 
 [^q1]: HH2027_T1 S. 120; Modellrechnung Teil 6.

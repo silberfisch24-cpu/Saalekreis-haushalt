@@ -10,16 +10,15 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Finanzplanung schreibt die großen Aufwandsblöcke zu flach fort: Personal wuchs 2020–2025 um 5,9 % im Jahr, die Finanzplanung rechnet mit gut 2 %; der Jugend-Zuschuss wuchs um 7,5 %, der Plan 2027 rechnet mit 4,7 % (T15 L5) [R]. Deshalb wandert dasselbe Jahr von Plan zu Plan: Das Defizit 2027 erwarteten die Pläne 2024 und 2025 mit 16,9 und 15,8, der Plan 2026 mit 39,7 und der Plan 2027 mit 35,0 Mio. EUR (T9 A5).
+Die Finanzplanung schreibt die großen Aufwandsblöcke zu flach fort: Personal wuchs 2020–2025 um 5,9 % im Jahr, die Finanzplanung rechnet mit gut 2 %; der Jugend-Zuschuss wuchs um 7,5 %, der Plan 2027 rechnet mit 4,7 %[^q1] [R]. Deshalb wandert dasselbe Jahr von Plan zu Plan: Das Defizit 2027 erwarteten die Pläne 2024 und 2025 mit 16,9 und 15,8, der Plan 2026 mit 39,7 und der Plan 2027 mit 35,0 Mio. EUR[^q2].
 
-![Dasselbe Jahr 2027 erwarteten vier Pläne mit 16 bis 40 Mio. EUR Defizit](grafiken/B-07_1.svg)
-Quelle: T9 A5 Abschnitt 3: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 116, REG_2025_Beschluss_HH_Plan_Teil_I S. 122, HH2026_T1 S. 128, HH2027_T1 S. 120; Daten `daten/B-07.json`.
+![Dasselbe Jahr 2027 erwarteten vier Pläne mit 16 bis 40 Mio. EUR Defizit](grafiken/B-07_1.svg)[^q3]
 
 ## Befund
 
-- Drei Jahre im Voraus lagen die Aufwendungen im Mittel 56,8 und die Erträge 73,6 Mio. EUR unter dem späteren Ist (T15 L2) [R]; im Ergebnis hoben sich die Fehler bis 2024 weitgehend auf.
+- Drei Jahre im Voraus lagen die Aufwendungen im Mittel 56,8 und die Erträge 73,6 Mio. EUR unter dem späteren Ist[^q4] [R]; im Ergebnis hoben sich die Fehler bis 2024 weitgehend auf.
 - Mit dem Ist-Wachstum fortgeschrieben fehlen 2030 zusätzlich rund 10 Mio. EUR beim Personal und 7 Mio. EUR bei der Jugend [R] (T15, Szenario Ansatz 2027 mit Ist-Wachstum).
-- Die Kreisumlage 2028 setzt der Plan mit 116,0 Mio. EUR an (S. 765); die Verwaltung nennt selbst einen möglichen Rückgang um 18 Mio. EUR durch Leuna, eingeplant sind 7,7 Mio. EUR (Antwort Amt für Finanzwesen 07.12.2026; S. 765) [R]. Vertiefung in Teil C.
+- Die Kreisumlage 2028 setzt der Plan mit 116,0 Mio. EUR an[^q5]; die Verwaltung nennt selbst einen möglichen Rückgang um 18 Mio. EUR durch Leuna, eingeplant sind 7,7 Mio. EUR (Antwort Amt für Finanzwesen 07.12.2026)[^q5] [R]. Vertiefung in Teil C.
 
 ## Fragen an die Verwaltung
 
@@ -29,6 +28,12 @@ Quelle: T9 A5 Abschnitt 3: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 116, REG_20
 ## Chancen (Best Case)
 
 - Ehrlich fortgeschrieben (GG1, Preis und Menge getrennt nach GG6 in [Teil 0](../0_massstab/MASSSTAB.md)) zeigt die Finanzplanung den Konsolidierungsbedarf früh und vermeidet den Sprung, wie er mit dem Plan 2026 kam [KI].
+
+[^q1]: T15 L5.
+[^q2]: T9 A5.
+[^q3]: T9 A5 Abschnitt 3: REG_2024_Beschluss_HH_Plan_Kurzfassung S. 116, REG_2025_Beschluss_HH_Plan_Teil_I S. 122, HH2026_T1 S. 128, HH2027_T1 S. 120.
+[^q4]: T15 L2.
+[^q5]: S. 765.
 
 <details><summary>Weitere Details</summary>
 

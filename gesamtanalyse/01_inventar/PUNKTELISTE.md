@@ -1,12 +1,12 @@
 # Punkteliste der Gesamtanalyse (T20.I)
 
-> Stand 17.12.2026. Erzeugt mit `werkzeuge/erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. Verbindlich ist `register/punkte.csv`; diese Datei ist die Lesefassung. Zuordnung jedes Befunds: `ABGLEICH.md`.
+> Stand 17.12.2026. Erzeugt mit `werkzeuge/erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. Den Stand je Punkt führt `register/punkte.csv` (maschinell, nach jedem Merge). Zuordnung jedes Befunds: `ABGLEICH.md`.
 
 ## Kernaussage
 
 **Die Gesamtanalyse umfasst 163 Punkte, davon 119 in Teil D.** 44 Produkte ab 1 Mio. EUR Zuschussbedarf bekommen einen vollen Steckbrief; sie stehen für 85 % des Zuschussbedarfs der Teilhaushalte 01–09 von 236,8 Mio. EUR (Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]). 66 Produkte zwischen 0,25 und 1 Mio. EUR bekommen einen Kurzsteckbrief, der Rest steht in einer Sammelzeile je Teilhaushalt.
 
-![Teil D Einzelanalysen trägt 73 % aller Punkte](grafiken/punkte_je_teil.svg)
+![Teil D Einzelanalysen trägt 73 % aller Punkte](grafiken/punkte_je_teil.svg)[^1]
 
 ## So ist die Liste gebaut
 
@@ -215,3 +215,5 @@
 | E-14 | Abfallwirtschaft haushaltsneutral | Sammelzeile | E |  | ROH 31; G6 2.8 |
 
 </details>
+
+[^1]: `punkteliste.csv`; Teil D nach Zuschussbedarf Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R].

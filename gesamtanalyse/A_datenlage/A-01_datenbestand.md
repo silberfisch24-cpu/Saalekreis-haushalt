@@ -8,16 +8,19 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Haushalte 2020 bis 2027 sind auf Gesamt- und Teilhaushaltsebene erfasst und gegen Satzung und Jahresabschluss geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte. Produktwerte gibt es nur für 2020, 2023 und 2025 bis 2027; Plan-Ist je Produkt liegt deshalb nur für 2024 und 2025 vor (T9 A3).
+Die Haushalte 2020 bis 2027 sind auf Gesamt- und Teilhaushaltsebene erfasst und gegen Satzung und Jahresabschluss geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte. Produktwerte gibt es nur für 2020, 2023 und 2025 bis 2027; Plan-Ist je Produkt liegt deshalb nur für 2024 und 2025 vor[^q1].
 
-![Haushalte seit 2020 erfasst, Lücken bei Produkten 2021–2024 und Genehmigungen](grafiken/A-01_1.svg)
-Quelle: `db/haushalt_2020–2026.sqlite`, `db/haushalt.sqlite`, `data/ja/`, `data/texte/`, Erfassungsberichte `data/hh2020`–`hh2023`; Daten `daten/A-01.json`.
+![Haushalte seit 2020 erfasst, Lücken bei Produkten 2021–2024 und Genehmigungen](grafiken/A-01_1.svg)[^q2]
 
 ## Befund · Fragen · Chancen
 
-- Befund: Teil I 2021 und 2022 enthält keine Produktpläne, 2024 liegt nur als Kurzfassung vor, 2023 fehlen die Teilfinanzpläne; das Ist 2025 ist vorläufig, der Jahresabschluss 2025 liegt beim Rechnungsprüfungsamt (HH2027_T1 S. 22).
+- Befund: Teil I 2021 und 2022 enthält keine Produktpläne, 2024 liegt nur als Kurzfassung vor, 2023 fehlen die Teilfinanzpläne; das Ist 2025 ist vorläufig, der Jahresabschluss 2025 liegt beim Rechnungsprüfungsamt[^q3].
 - Frage: 1. Kann die Verwaltung den vollständigen Teil I 2024 und den Jahresabschluss 2025 bereitstellen, sobald er festgestellt ist?
 - Chance: Trends ab 2020 sind auf Gesamt- und Teilhaushaltsebene schon heute belastbar; Teil D nutzt für Produkte Ist 2023 bis 2025 aus den Vergleichsspalten der Folgepläne.
+
+[^q1]: T9 A3.
+[^q2]: Projektdatenbank der Haushalte 2020–2027, erfasste Jahresabschlüsse und Verwaltungstexte, Erfassungsberichte 2020–2023.
+[^q3]: HH2027_T1 S. 22.
 
 <details><summary>Weitere Details</summary>
 

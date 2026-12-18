@@ -10,16 +10,15 @@ quellenstand: original
 
 ## Kernaussage
 
-Nachträge gab es 2020, 2022, 2025 und 2026; nach den Nachträgen 2020 und 2025 schloss das Jahr 14,1 und 17,2 Mio. EUR besser ab als der Nachtrag (T15 L7a) [R]. Seit 2024 gelten bis zu 5 Mio. EUR mehr Fehlbetrag und bis zu 10 Mio. EUR Mehraufwand als nicht erheblich (HH2024_KF S. 10; HH2027_T1 S. 10). 2024 lag der Transferaufwand 13,8 Mio. EUR über dem Ansatz, ohne Nachtrag (HH2024_KF S. 116; HH2026_T1 S. 128) [R].
+Nachträge gab es 2020, 2022, 2025 und 2026; nach den Nachträgen 2020 und 2025 schloss das Jahr 14,1 und 17,2 Mio. EUR besser ab als der Nachtrag[^q1] [R]. Seit 2024 gelten bis zu 5 Mio. EUR mehr Fehlbetrag und bis zu 10 Mio. EUR Mehraufwand als nicht erheblich[^q2]. 2024 lag der Transferaufwand 13,8 Mio. EUR über dem Ansatz, ohne Nachtrag[^q3] [R].
 
-![Nach jedem Nachtrag schloss das Jahr 14 bis 17 Mio. EUR besser ab als der Nachtrag](grafiken/B-08_1.svg)
-Quelle: T15 L7a: HH2020_NT1 S. 66, REG_2020_2021_JA_Jahresabschluss S. 55; HH2025_T1 S. 122, HH2025_NT1 S. 18, HH2027_T1 S. 120; HH2026_T1 S. 128, HH2026_NT1 S. 21; Daten `daten/B-08.json`.
+![Nach jedem Nachtrag schloss das Jahr 14 bis 17 Mio. EUR besser ab als der Nachtrag](grafiken/B-08_1.svg)[^q4]
 
 ## Befund
 
-- Jeder Nachtrag mit Ergebnisänderung stockte die Jugend auf, um 2,7 (2020), 1,5 (2025) und 3,2 Mio. EUR (2026) (HH2020_NT1 S. 101, HH2025_NT1 S. 47, HH2026_NT1 S. 79); 2025 lag sie trotzdem 0,7 Mio. EUR über dem Nachtrag (T15 L7c).
-- Der Nachtrag 2025 erhöhte den Zuschuss in acht von zehn Teilhaushalten; in fünf davon lag das Ist am Ende sogar besser als der ursprüngliche Ansatz (T15 L7b; HH2025_NT1 S. 23–59).
-- Klinikum: Der Nachtrag 2025 erhöhte den Zuschuss von 2,0 auf 4,5 Mio. EUR, auf dem Ist-Konto 2025 stehen 2,0 Mio. EUR (HH2025_NT1 S. 18; HH2027_T1 S. 301). Der Verbleib der übrigen 2,5 Mio. EUR ist offen.
+- Jeder Nachtrag mit Ergebnisänderung stockte die Jugend auf, um 2,7 (2020), 1,5 (2025) und 3,2 Mio. EUR (2026)[^q5]; 2025 lag sie trotzdem 0,7 Mio. EUR über dem Nachtrag[^q6].
+- Der Nachtrag 2025 erhöhte den Zuschuss in acht von zehn Teilhaushalten; in fünf davon lag das Ist am Ende sogar besser als der ursprüngliche Ansatz[^q7].
+- Klinikum: Der Nachtrag 2025 erhöhte den Zuschuss von 2,0 auf 4,5 Mio. EUR, auf dem Ist-Konto 2025 stehen 2,0 Mio. EUR[^q8]. Der Verbleib der übrigen 2,5 Mio. EUR ist offen.
 
 ## Fragen an die Verwaltung
 
@@ -30,6 +29,15 @@ Quelle: T15 L7a: HH2020_NT1 S. 66, REG_2020_2021_JA_Jahresabschluss S. 55; HH202
 ## Chancen (Best Case)
 
 - Niedrigere Grenzen und ein unterjähriger Controllingbericht je Budget an den Finanzausschuss machen „größere Planabweichungen“ sichtbar, bevor ein Nachtrag sie nur nachträgt (GG4 in [Teil 0](../0_massstab/MASSSTAB.md)) [KI].
+
+[^q1]: T15 L7a.
+[^q2]: HH2024_KF S. 10; HH2027_T1 S. 10.
+[^q3]: HH2024_KF S. 116; HH2026_T1 S. 128.
+[^q4]: T15 L7a: HH2020_NT1 S. 66, REG_2020_2021_JA_Jahresabschluss S. 55; HH2025_T1 S. 122, HH2025_NT1 S. 18, HH2027_T1 S. 120; HH2026_T1 S. 128, HH2026_NT1 S. 21.
+[^q5]: HH2020_NT1 S. 101, HH2025_NT1 S. 47, HH2026_NT1 S. 79.
+[^q6]: T15 L7c.
+[^q7]: T15 L7b; HH2025_NT1 S. 23–59.
+[^q8]: HH2025_NT1 S. 18; HH2027_T1 S. 301.
 
 <details><summary>Weitere Details</summary>
 

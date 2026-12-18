@@ -15,8 +15,9 @@
 | `C_risiken_szenarien/` | Teil C | T20.C |
 | `D_einzelanalysen/THxx/` | Steckbriefe je Produkt | T20.Dxx |
 | `E_querschnitt/` | Teil E, Maßnahmen, Fragen | T20.E |
+| `anhang/` | Anhänge AH-01 … (DOKUPRAXIS §8) | je Thread |
 | `F_gesamtdokument/` | Gesamtdokument und Kurzfassung | T20 |
-| `register/` | automatisch erzeugtes Register | T20.V |
+| `register/` | Register, nach jedem Merge automatisch erzeugt (nicht von Hand, nicht in PRs) | T20.V |
 | `qa/` | Prüfprotokolle, Überwachung | T20.Q |
 | `werkzeuge/` | Register-, Grafik-, Seitengenerator | T20.V / Pilot |
 
@@ -29,8 +30,8 @@
 - Kapitelanfang: `00_kapitelanfang.md`, id `A-00` usw. bzw. `Dxx-00` in `THxx/`; zählt nicht als Punkt. Sammelzeile `Dxx-REST` darin, Daten `daten/Dxx-REST.json`, Kapiteldaten `daten/Dxx-kapitel.json`.
 - In `THxx/` nur `.md`; weitere Daten in `daten/` mit Präfix `Dxx-`, nur Bilder in `grafiken/`, Skripte in `werkzeuge/`.
 
-**Register:** `python3 -I gesamtanalyse/werkzeuge/register.py` liest alle Dokumentköpfe und die Planliste und schreibt `register/punkte.csv`, `register/fragen.csv`, `register/STAND.md` (Zählung, Fehler). Mit `--pruefen` nur prüfen (Exit-Code 1 bei Fehlern oder veraltetem Register). Selbsttest: `werkzeuge/test_register.py`.
+**Register:** `python3 -I gesamtanalyse/werkzeuge/register.py` liest alle Dokumentköpfe und die Planliste `01_inventar/punkteliste.csv` und schreibt `register/punkte.csv`, `fragen.csv`, `STAND.md`. Das macht nach jedem Merge die Action „Register“ auf main; PRs committen `register/*` nicht mit. `--pruefen`: Exit 1 bei Form-/Ablagefehlern. Selbsttest: `werkzeuge/test_register.py`.
 
 **Grafiken:** alle Generatoren zeichnen mit `werkzeuge/grafik.py` (Atlasfarben, Ist durchgezogen/Plan gestrichelt, Lücken bleiben Lücken). Selbsttest: `werkzeuge/test_grafik.py`.
 
-**Stand 17.12.2026:** Grundgerüst angelegt, Welle 1 (T20.V, T20.Q, T20.0, T20.I) beauftragt. Register-Werkzeug bereit; Punkteliste folgt von T20.I. Aktueller Zählstand: `register/STAND.md`.
+**Stand:** siehe `register/STAND.md` (Zählung, Fehler, Hinweise).

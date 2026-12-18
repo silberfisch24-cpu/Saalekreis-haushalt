@@ -56,6 +56,13 @@ def main():
     fills = [r.get("fill") for r in root.iter(NS + "rect")][1:]
     check(fills == ["#6b4c9a", g.GUT, g.GUT_ZUSATZ], f"Balkenteile {fills}")
 
+    # Quelle nur im <desc>, nicht als sichtbarer Text (DOKUPRAXIS §7)
+    s = g.Svg("Q", "Beschreibung.")
+    s.quelle("Quelle: HH2027_T1 S. 511")
+    root = ET.fromstring(s.inhalt())
+    check("HH2027_T1 S. 511" in root.find(NS + "desc").text, "Quelle im desc")
+    check(not any("HH2027" in (x.text or "") for x in root.iter(NS + "text")), "keine sichtbare Quellzeile")
+
     # Nur Atlasfarben im Ergebnis
     erlaubt = {g.TEXT, g.GEDAEMPFT, g.RASTER, g.IST, g.GUT, g.SCHLECHT, g.GUT_HELL, g.SCHLECHT_HELL, g.GUT_ZUSATZ,
                g.IST_HELL, g.WEISS, *g.RECHTSBINDUNG.values(), *g.AMPEL.values()}

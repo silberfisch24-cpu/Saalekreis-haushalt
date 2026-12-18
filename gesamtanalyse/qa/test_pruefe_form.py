@@ -125,6 +125,45 @@ with tempfile.TemporaryDirectory() as tmp5:
     (d3 / "README.md").write_text("# Platzhalter\n", encoding="utf-8")
     erwarte(all(p.name != "README.md" for p in pf.inhaltsdateien(w)), "Platzhalter-README als Inhalt geprüft")
 
+# DOKUPRAXIS §7 (#303): Quelle zur Abbildung als Fußnote direkt hinter dem Bild
+gb = gut["99999_testfall.md"]
+erwarte(not any("Grafik" in t and "§7" in t for _, t in gb.pruefen), f"Fußnote am Bild beanstandet: {gb.pruefen}")
+with tempfile.TemporaryDirectory() as tmp6:
+    w = Path(tmp6)
+    (w / "C_x/grafiken").mkdir(parents=True)
+    (w / "C_x/grafiken/C-00_1.svg").write_text("<svg><title>x</title></svg>", encoding="utf-8")
+    alt_form = KA.format(t="Teil C – Risiken").replace(
+        "Ein Satz.\n", "Ein Satz.\n\n![Defizit wächst bis 2030 stark](grafiken/C-00_1.svg)\nQuelle: Plan.\n")
+    (w / "C_x/00_kapitelanfang.md").write_text(alt_form, encoding="utf-8")
+    t6 = " | ".join(t for _, t in pf.pruefe_datei(w / "C_x/00_kapitelanfang.md", w, [], set(), {}).pruefen)
+    erwarte("Zeile „Quelle: …“ unter der Grafik" in t6 and "keine Fußnotenmarke" in t6, f"§7 nicht erkannt: {t6}")
+
+# DOKUPRAXIS §8 (#308): Anhang statt Ausnahme
+with tempfile.TemporaryDirectory() as tmp7:
+    w = Path(tmp7)
+    (w / "anhang").mkdir()
+    (w / "0_einleitung/3_leitlinien").mkdir(parents=True)
+    AH = ("---\nid: {i}\nteil: AH\ntitel: {t}\nstatus: Entwurf\n{d}---\n\n# Anhang\n\n{e}\n\n## Recherche\n\n"
+          + "Langer Text. " * 400 + "\n\n| a | b |\n|---|---|\n| 1 | 2 |\n")
+    gut_ah = w / "anhang/AH-01_recherche.md"
+    gut_ah.write_text(AH.format(i="AH-01", t="Anhang 1 – Recherche", d="dient: '3'\n",
+                                e="Der Anhang belegt die Leitlinien. Er dient Teil 3."), encoding="utf-8")
+    b7 = pf.pruefe_datei(gut_ah, w, [], set(), {})
+    erwarte(not b7.fehler, f"korrekter Anhang beanstandet: {b7.fehler}")
+    pf.verweise_anhang([b7], [gut_ah])
+    erwarte(any("verweist darauf" in t for _, t in b7.pruefen), "fehlender Verweis auf Anhang nicht erkannt")
+    haupt = w / "0_einleitung/3_leitlinien/3-01_x.md"
+    haupt.write_text("Siehe AH-01.\n", encoding="utf-8")
+    b7 = pf.pruefe_datei(gut_ah, w, [], set(), {})
+    pf.verweise_anhang([b7], [gut_ah, haupt])
+    erwarte(not any("verweist darauf" in t for _, t in b7.pruefen), "Verweis auf Anhang nicht gefunden")
+    schlecht_ah = w / "anhang/ah_lose.md"
+    schlecht_ah.write_text(AH.format(i="AH-2", t="Recherche", d="", e="Satz eins. Satz zwei. Satz drei. Satz vier."),
+                           encoding="utf-8")
+    t7 = " | ".join(t for _, t in pf.pruefe_datei(schlecht_ah, w, [], set(), {}).fehler)
+    erwarte("erwartet AH-<nr>" in t7 and "Feld dient fehlt" in t7,
+            f"Anhang-Fehler nicht erkannt: {t7}")
+
 # Regel 11: öffentliches Repo
 import tempfile  # noqa: E402
 with tempfile.TemporaryDirectory() as tmp:

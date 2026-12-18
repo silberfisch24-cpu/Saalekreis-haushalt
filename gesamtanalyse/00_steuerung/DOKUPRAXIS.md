@@ -47,7 +47,7 @@
 ```
 **Typografie:** IBM Plex Sans (Text), Plex Sans Condensed (Überschriften), Plex Mono nur für Zahlen in Tabellen – wie im Atlas.
 **Farben (feste Bedeutung):** Rechtsbindung als Kennfarbe der Kopfleiste (echte Pflicht grau, Pflicht mit Spielraum petrol, freiwillig violett); Ampel nur für die Bewertung; blau/orange nur für Richtung (günstig/ungünstig); grau für Bezug/Plan.
-**Grafikstil:** eine Grafikart je Aussage, immer gleich gezeichnet (Zeitreihe, Balken, Wasserfall, Punktwolke); Titel = Aussage („Zuschussbedarf verdoppelt sich bis 2030“), nicht Inhalt; Quelle unter jeder Grafik.
+**Grafikstil:** eine Grafikart je Aussage, immer gleich gezeichnet (Zeitreihe, Balken, Wasserfall, Punktwolke); Titel = Aussage („Zuschussbedarf verdoppelt sich bis 2030“), nicht Inhalt; Quelle der Grafik als Fußnote (§ 7), keine Quellenzeile unter der Grafik.
 **Kennzeichen:** [R] [E] [M] [KI] wie im Atlas, Belege als Fußzeile statt im Text.
 Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Piloten Kultur und wird von Christian abgenommen, bevor die übrigen Pakete starten. **Am Ende** wird das Ergebnis als eigener Bereich „Konsolidierung“ in den Atlas übernommen (gleiche Quelldateien, gleiche Optik; Veröffentlichung wie immer durch T2).
 
@@ -103,8 +103,33 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 
 **Quellen:** Belege stehen in der Fußzeile bzw. in den Details. Im sichtbaren Text nur, wo es zwingend ist (z. B. Widerspruch zwischen zwei Dokumenten, wörtliches Zitat).
 
+**Quellen zu Abbildungen (Christian, 17.12.2026 21:14):** Auch die Quelle einer Grafik steht nur in der Fußnote; im Markdown steht die Fußnotenmarke direkt hinter dem Bild (Bildverweis, dann sofort `[^n]`), keine Zeile „Quelle: …“ darunter. Kennzeichen wie [M] (Modellrechnung ab 2031) gehören in die Bildunterschrift, wenn sie die Aussage der Grafik betreffen. Ausnahme nur, wenn ohne die Angabe die Grafik missverstanden würde.
+
 **Normierung (Kennzahlen je Einheit):**
 - Bezugsjahr ist das letzte belastbare Ist (derzeit 2024; Ist 2025 vorläufig). Pläne werden daran gemessen, nicht umgekehrt.
 - Eine Kennzahl wird nur genutzt, wenn Menge und Betrag konsistent und belastbar sind (gleiche Zählweise über die Jahre, keine Widersprüche zwischen Dokumenten). Sonst keine Normierung, sondern Frage an die Verwaltung (Beispiel Burg Querfurt: Besucherzählung verdoppelt, ungeklärt).
 - Sondereffekte durch Verschieben von Ausgaben in andere Haushaltsstellen (z. B. Gebäudeunterhalt ab 2027 ins Immobilienmanagement, ÖPNV TH 04 → 06 ab 2022) werden bereinigt, bevor normiert oder verglichen wird; die Bereinigung steht in den Details.
 - Ein Bruch, der sich nicht bereinigen lässt, beendet die Reihe (Lücke), er wird nicht überbrückt.
+
+## 8 Anhang statt Ausnahme (Christian, 17.12.2026 21:46)
+
+Was die normierte Form sprengen würde (Recherche, Herleitung, Fallsammlung, längerer Rechenweg), steht in einem Anhang. Ein Anhang vertieft genau ein Thema und ist im Aufbau freier. Er beginnt aber mit ein bis drei Sätzen dazu, was er belegt und welchem Teil er dient. Der Hauptteil verweist an einer Stelle darauf (ein Satz oder eine Fußnote) und wiederholt ihn nicht. Wer nur den Hauptteil liest, versteht alles Wesentliche.
+
+**Form:** Ordner `anhang/`, eine Datei je Anhang, id `AH-<nr>` (AH-01, AH-02 …), Kopf wie ein Kapiteldokument (id, teil `AH`, titel „Anhang <nr> – …“, status) plus Feld `dient` (Teil oder id, dem der Anhang dient). Die Längenregeln aus §1 gelten nicht; Fußnotenregel (§7), Kennzeichen und Regel 11 (keine Chat-Zitate, keine Namen) gelten. Im Gesamtdokument stehen die Anhänge hinter Teil E.
+
+**Erster Anhang:** AH-01 „Recherche: Was andere Kommunen, Rechnungshöfe und das Land lehren“ (Berichte T16–T18 mit Quellenstand, T21, T22), dient Teil 3.
+
+## 9 Prüfung in der Aufbauphase: leicht, Logik zuerst (Christian, 17.12.2026 21:53)
+
+Die Datenbasis ist mehrfach geprüft, die Texte ändern sich laufend. Bis zur Endredaktion prüft die QA deshalb nur, ob Aufbau und Argumentation tragen, nicht jedes Detail.
+
+**Geprüft wird (T20.Q, P, T20):**
+- **Logik:** Folgt die Kernaussage aus dem Befund, das Ziel aus dem Problem, der Hebel aus der Regel? Widerspricht ein Teil einem anderen?
+- **Nachvollziehbarkeit:** Jede Zahl hat eine Herkunft (Generator/DB oder Fundstelle) und ein Kennzeichen ([R], [M], [E]). Geprüft wird, dass sie da ist, nicht ob sie stimmt.
+- **Konsistenz:** dieselbe Zahl, derselbe Begriff, dasselbe Kürzel überall gleich; Rechnungen mit Modellzahlen sind [M].
+
+**Blockierend bleiben nur:** Gate `scripts/pruefen.py` grün (läuft automatisch), Regel 11 (keine Chat-Zitate, keine Namen in Inhaltsdokumenten), ein erkennbarer Widerspruch zwischen Zahlen oder Teilen.
+
+**Nicht in der Aufbauphase:** Nachrechnen von DB-Zahlen, Stichproben am PDF, Schleifen wegen Form (Wortzahl, Fußnotenform, Layout). Formhinweise sammelt T20.Q in einer Liste für die Endredaktion, ohne Nachbesserungsauftrag; kein Protokoll je PR nötig, ein Satz im PR genügt.
+
+**Später:** Detailprüfung (Zahlen am Original, Stichproben) und Abnahmeprüfung kommen erst in der Endredaktion nach Abnahme von Teil D. Dann gilt die volle Prüfliste aus §4.

@@ -8,7 +8,7 @@ Regeln (DOKUPRAXIS §2):
     RECHTSBINDUNG nur als Kennfarbe der Stufe, AMPEL nur in Ampelübersichten (Bewertung).
   - Ist durchgezogen bzw. gefüllt, Plan gestrichelt bzw. hell mit gestricheltem Rand.
   - Lücken: Wert None → kein Balken, Linie wird unterbrochen. Nie als Null zeichnen, nie interpolieren.
-  - Titel = Aussage als Bildunterschrift im Dokument, nicht im SVG (T20); Quelle unter jeder Grafik (`Svg.quelle`).
+  - Titel = Aussage als Bildunterschrift im Dokument, nicht im SVG (T20); Quellen nur in der Fußnote des Dokuments, nicht als sichtbare Zeile im SVG (DOKUPRAXIS §7); `Svg.quelle` schreibt sie nur noch in das `<desc>` des SVG.
 
 Benutzung:
   import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import grafik as g
@@ -65,7 +65,9 @@ class Svg:
         self.add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {b} {h}" width="{b}" height="{h}" '
                  f'font-family="{SCHRIFT}" font-size="12" role="img" aria-labelledby="t d">')
         self.add(f'<title id="t">{esc(titel)}</title>')
+        self.beschreibung = beschreibung
         self.add(f'<desc id="d">{esc(beschreibung)}</desc>')
+        self._desc = len(self.teile) - 1
         self.add(f'<rect width="{b}" height="{h}" fill="{WEISS}"/>')
         if titel_sichtbar:
             self.text(20, 28, titel, 17, TEXT, w=600)
@@ -103,10 +105,12 @@ class Svg:
                  f'fill="{fill}"{s}{d}/>')
 
     def quelle(self, *zeilen):
-        y = self.h - 12 - 15 * (len(zeilen) - 1)
-        for z in zeilen:
-            self.text(20, y, z, 11, GEDAEMPFT)
-            y += 15
+        """Quellen gehören in die Fußnote des Dokuments (DOKUPRAXIS §7, Christian 17.12.2026), nicht sichtbar ins SVG.
+        Bleibt für bestehende Generatoren erhalten: hängt die Zeilen nur an das <desc> (Barrierefreiheit, Nachvollzug)."""
+        text = " ".join(z.strip() for z in zeilen if z and z.strip())
+        if text:
+            self.beschreibung = f"{self.beschreibung} {text}".strip()
+            self.teile[self._desc] = f'<desc id="d">{esc(self.beschreibung)}</desc>'
 
     def inhalt(self):
         return "\n".join(self.teile + ["</svg>"]) + "\n"

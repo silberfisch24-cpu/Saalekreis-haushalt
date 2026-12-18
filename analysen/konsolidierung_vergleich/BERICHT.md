@@ -1,14 +1,32 @@
 # Erfolgreiche Konsolidierungskonzepte – Landkreise und kreisfreie Städte (100–400 Tsd. EW)
 
-T16 · Webrecherche · Stand 17.12.2026 · Belege [Q1]–[Q40] am Ende
+T16 · Webrecherche · Stand 17.12.2026 · Belege [Q1]–[Q40] am Ende · Quellenstand am Original nachgeprüft durch T23 (Abschnitt nach der Kernaussage)
 
 ## Kernaussage
 
 1. **Erfolgsfälle gibt es fast nur mit Landesprogramm.** Nachweislich erreicht haben den Haushaltsausgleich vor allem Kreise und Städte, die ein Entschuldungsprogramm des Landes mit verbindlichem Abbaupfad, Berichtspflicht und einem Ausstiegsanreiz hatten: der Schutzschirm in Hessen (Landkreis Marburg-Biedenkopf, Wetteraukreis, Vogelsbergkreis, Main-Kinzig-Kreis, Stadt Kassel), der Stärkungspakt in NRW (Oberhausen, Mülheim) und die Konsolidierungsvereinbarungen in Mecklenburg-Vorpommern (Rostock, Landkreis Vorpommern-Greifswald).
 2. **Den größten Anteil am Erfolg hatte die Konjunktur.** Kassel schaffte den Ausstieg mit Gewerbesteuer-Mehreinnahmen. 2015 lag der Überschuss bei 51 Mio. € statt der geplanten 8 Mio. €. Auch Wuppertal und Rostock profitierten von Steuern und gesunkenen Sozialkosten. Wie viel davon auf eigene Maßnahmen zurückgeht, hat keine Quelle sauber getrennt.
-3. **Kreise konsolidieren vor allem über die Kreisumlage.** Damit verschieben sie die Last auf die Gemeinden. Der Hessische Rechnungshof stellt fest, dass die Gemeinden das über eine höhere Grundsteuer B an Bürger und Betriebe weitergeben.
+3. **Kreise konsolidieren vor allem über die Kreisumlage.** Damit verschieben sie die Last auf die Gemeinden. Der Hessische Rechnungshof sieht einen mittleren Zusammenhang zwischen Kreisumlage und Grundsteuer B der Gemeinden (korrigiert T23, siehe Quellenstand).
 4. **Kaum ein Erfolg hat gehalten.** Fast alle Erfolgsfälle schreiben seit 2023/2024 wieder Defizite oder brauchen wieder ein Sicherungskonzept, nämlich Marburg-Biedenkopf, Main-Kinzig, Vorpommern-Greifswald, Rostock und Mülheim. Als Treiber nennen sie vor allem Sozial- und Jugendhilfe.
 5. **In Sachsen-Anhalt gibt es keinen Erfolgsfall.** Für keinen Landkreis ist ein abgeschlossenes Konsolidierungskonzept mit Haushaltsausgleich belegt. Burgenlandkreis, Salzlandkreis, Harz und Mansfeld-Südharz arbeiten mit Konzepten, die bis 2033/2034 laufen, mit Haushaltssperren und steigender Kreisumlage.
+
+
+## Quellenstand nach Originalprüfung (T23, 17.12.2026)
+
+> Nachtrag T23: Die tragenden Quellen wurden am 17.12.2026 im Volltext gelesen (Browser auf dem Rechner des Auftraggebers). Ohne Zeichen = am Original geprüft, ◇ = weiter nur Suchauszug. Seitenbelege: `gesamtanalyse/0_einleitung/3_leitlinien/` und `4_handlungsrahmen/` (Fußnoten).
+
+| Aussage | Quellenstand | Ergebnis der Prüfung |
+|---|---|---|
+| Kernaussage 1 (Erfolg mit Landesprogramm) | Q35, Q37 geprüft; Q3–Q14, Q17–Q24 ◇ | Bestätigt für Hessen: Im Schutzschirm reichte das Geld des Landes allein nicht; Pfad, bezifferte Maßnahmen, Beratung und Beschluss möglichst mit Zweidrittelmehrheit gaben den Ausschlag (HMdF 2014, S. 18–21). 6 von 14 hessischen Schutzschirm-Kreisen verließen das Programm bis 2020 vorzeitig wegen eingehaltenen Kurses (HRH Kreisfinanzbericht 2022, S. 41). **Korrektur:** Vorpommern-Greifswald ist kein Erfolgsfall, sondern ein Gegenbeispiel (siehe Kernaussage 4). |
+| Kernaussage 2 (Konjunktur) | Q7, Q8 ◇; Q40 geprüft | Bertelsmann 4/2017, S. 4: eigene Faktoren liefern „den kleineren Erklärungsbeitrag“, dominant sind Wirtschafts- und Steuerkraft. Gilt für Gemeinden ab 10.000 Einwohnern, Landkreise sind ausgeklammert (S. 6). |
+| Kernaussage 3 (Kreisumlage, Grundsteuer B) | Q37 geprüft | **Korrektur:** Der Hessische Rechnungshof stellt nur einen mittleren Zusammenhang zwischen Kreis-/Schulumlage und Grundsteuer B fest, als eine von mehreren Größen (Kreisfinanzbericht 2022, S. 3); „geben über die Grundsteuer B weiter“ ist zu stark. Vorsichtige Planung belastet die Gemeinden über die Umlage (S. 30). |
+| Kernaussage 4 (Erfolg hält nicht) | Q15 geprüft; übrige ◇ | Bestätigt für Vorpommern-Greifswald: Konzept HSK 2025 nennt Konsolidierung „derzeit ohne Aussicht auf Erfolg“, Fehlbetrag 2025 108,6 Mio. €, freiwilliger Bereich 14,7 Mio. € gegen 30–40 Mio. € Anstieg im Jahr, Kreisumlage 48,5 Punkte, Ausgleich bräuchte über 70 (S. 99–113). |
+| Kernaussage 5 (kein Erfolgsfall in LSA) | Q26, Q27, Q29–Q33 geprüft; Q28 ◇ | Bestätigt. Die Angabe „12 Maßnahmen, Ausgleich 2034“ zum Burgenlandkreis steht nicht in der LVwA-Mitteilung, nur in der Kreismitteilung (Q28, ◇). Salzlandkreis: Konzept 2025–2033; Harz: 2026–2034. |
+| Tabelle Sachsen-Anhalt, Zitat „nicht zeitnah und nicht immer konsequent“ | Q34 geprüft | Zitat steht im Statement des Präsidenten vom 04.07.2008 zum Jahresbericht 2007 (S. 7), nicht in einem aktuellen Bericht. „Laut Landkreistag kein Ausgleich 2024“ ◇. |
+| Abschnitt 2, Bertelsmann-Arbeitskreis 2018 | Q40 geprüft | **Korrektur Titel:** Bertelsmann Stiftung, „Analysen und Konzepte“ 4/2017 (Dateiname irreführend). Inhalt bestätigt (S. 2, 11, 16). Banner-Zitat „5 % administrativ / 95 % politisch“ steht nicht darin (◇ Springer). |
+| Hessen Prüfung 177 | Q38 geprüft | Geprüft wurden 15 kleine Gemeinden, keine Landkreise (KB 2015, S. 122–155); Übertragung nur sinngemäß. |
+| Bayern 10-Punkte-Katalog | Q39 (T20.0 geprüft) | Förderbedingung für Bedarfszuweisungen, kein allgemeiner Maßstab. |
+
 
 ---
 
@@ -40,7 +58,7 @@ Einwohnerzahlen sind gerundet und nicht einzeln belegt.
 | Landkreis Harz | 2026 Defizit ca. 20,65 Mio. €, Konzept 2026–2034, Haushaltssperre | [Q31] |
 | Mansfeld-Südharz | 2026 im zweiten Anlauf genehmigt, Kreisumlage 40 %, Liquiditätskredite bis 250 Mio. € | [Q32] |
 | Stadt Halle (Saale) | Defizit ca. 150 Mio. €, Konzept bis 2030 über 85,6 Mio. €, Liquiditätskredite bis 480 Mio. € | [Q33] |
-| Alle Landkreise LSA | 2024 hat laut Landkreistag kein Landkreis den Ausgleich erreicht. Der Landesrechnungshof kritisiert, dass Konsolidierungsmaßnahmen „nicht zeitnah und nicht immer konsequent“ umgesetzt werden | [Q34] |
+| Alle Landkreise LSA | 2024 hat laut Landkreistag kein Landkreis den Ausgleich erreicht. Der Landesrechnungshof kritisierte 2008, dass Konsolidierungsmaßnahmen „nicht zeitnah und nicht immer konsequent“ umgesetzt wurden (Statement zum JB 2007, S. 7) | [Q34] |
 
 ---
 

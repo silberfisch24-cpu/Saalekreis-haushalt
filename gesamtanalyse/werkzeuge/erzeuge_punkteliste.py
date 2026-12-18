@@ -8,8 +8,7 @@ Eingänge
   - 01_inventar/punkte_themen.csv: Punkte der Teile 0, A, B, C, E (von Hand, Quelle Inventar G0–G6 und PUNKTE_ROH.md)
   - 01_inventar/punkte_produkte.csv: Fundstellen und Kurztitel je Produkt (von Hand, Quelle Inventar)
 Ausgänge
-  - 01_inventar/punkteliste.csv (alle Spalten, Arbeitsliste T20.I)
-  - ../register/punkte.csv (Erstbefüllung: nur Planspalten nach T20.V/PR #261, Rest leer)
+  - 01_inventar/punkteliste.csv (alle Spalten, Arbeitsliste T20.I; Planliste für register.py)
   - 01_inventar/grafiken/punkte_je_teil.svg, 01_inventar/PUNKTELISTE.md
 Schwellen (Konzept, 17.12.): ab 1 Mio. EUR voll, 0,25–1 Mio. kurz, darunter Sammelzeile je Teilhaushalt.
 """
@@ -17,9 +16,12 @@ import csv
 import io
 import pathlib
 import sqlite3
+import sys
 from collections import Counter, OrderedDict
 
 GA = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import grafik as g  # noqa: E402  gemeinsame SVG-Bausteine (T20.V)
 HIER = GA / "01_inventar"
 ROOT = GA.parent
 DB = ROOT / "db" / "haushalt.sqlite"
@@ -31,9 +33,6 @@ STUFEN = ["voll", "kurz", "Sammelzeile"]
 TEILE = ["0", "A", "B", "C", "D", "E"]
 TEIL_NAME = {"0": "0 Maßstab", "A": "A Datenlage", "B": "B Gesamtlage", "C": "C Risiken, Szenarien",
              "D": "D Einzelanalysen", "E": "E Querschnitt"}
-REG_SPALTEN = ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen", "rechtsbindung",
-               "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab", "ampel", "massstab",
-               "status", "pruefstand", "fragen", "datei"]
 LISTE_SPALTEN = ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen",
                  "zuschussbedarf_2027_mio", "beleg", "einstufung_t5", "umfang"]
 
@@ -199,47 +198,35 @@ def baue():
 
 
 def svg(zaehl):
-    """Horizontale gestapelte Balken: Punkte je Teil, Segmente = Stufe."""
-    farben = {"voll": "#2f4b5c", "kurz": "#6f8c9c", "Sammelzeile": "#c2d1d9"}
-    schrift = {"voll": "#ffffff", "kurz": "#ffffff", "Sammelzeile": "#1f2a30"}
+    """Horizontale gestapelte Balken: Punkte je Teil, Segmente = Stufe. Bausteine und Farben aus werkzeuge/grafik.py;
+    Titel als Bildunterschrift im Dokument, Quelle in der Fußnote (DOKUPRAXIS §7), im SVG nur <title>/<desc>."""
+    farben = {"voll": g.IST, "kurz": g.RASTER, "Sammelzeile": g.IST_HELL}
+    schrift = {"voll": g.WEISS, "kurz": g.TEXT, "Sammelzeile": g.TEXT}
     gesamt = {t: sum(zaehl[(t, s)] for s in STUFEN) for t in TEILE}
     d = gesamt["D"]
     anteil = round(100 * d / sum(gesamt.values()))
     titel = f"Teil D Einzelanalysen trägt {anteil} % aller Punkte"
-    b, links, oben, zeile, hoehe = 720, 150, 78, 34, 22
+    b, links, oben, zeile, hoehe = 720, 150, 40, 34, 22
     skala = (b - links - 60) / max(gesamt.values())
-    h = oben + zeile * len(TEILE) + 30
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{b}" height="{h}" viewBox="0 0 {b} {h}" '
-         f'font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-label="{titel}">',
-         f'<rect width="{b}" height="{h}" fill="#ffffff"/>',
-         f'<text x="0" y="22" font-size="16" font-weight="600" fill="#1f2a30">{titel}</text>']
-    x = links
-    for s in STUFEN:                                          # Legende
-        o.append(f'<rect x="{x}" y="40" width="12" height="12" rx="2" fill="{farben[s]}"/>')
-        o.append(f'<text x="{x + 17}" y="50" font-size="12" fill="#1f2a30">{s}</text>')
-        x += 17 + 8 * len(s) + 24
+    h = oben + zeile * len(TEILE) + 10
+    s_ = g.Svg(titel, "Anzahl der Diskussionspunkte je Teil, gestapelt nach Stufe (voll, kurz, Sammelzeile).", b=b, h=h)
+    s_.quelle("Quelle: punkteliste.csv (T20.I); Teil D nach Zuschussbedarf Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]")
+    g.legende(s_, links, 20, [(s, farben[s], "flaeche") for s in STUFEN])
     for i, t in enumerate(TEILE):
         y = oben + i * zeile
-        o.append(f'<text x="{links - 8}" y="{y + hoehe * 0.7:.0f}" font-size="12" text-anchor="end" '
-                 f'fill="#1f2a30">{TEIL_NAME[t]}</text>')
+        s_.text(links - 8, y + hoehe * 0.7, TEIL_NAME[t], 12, g.TEXT, "end")
         x = links
         for s in STUFEN:
             n = zaehl[(t, s)]
             if not n:
                 continue
             w = n * skala
-            o.append(f'<rect x="{x:.1f}" y="{y}" width="{max(w - 2, 1):.1f}" height="{hoehe}" rx="2" '
-                     f'fill="{farben[s]}"><title>{TEIL_NAME[t]}: {n} {s}</title></rect>')
+            s_.rect(x, y, max(w - 2, 1), hoehe, farben[s])
             if w >= 22:
-                o.append(f'<text x="{x + w / 2 - 1:.1f}" y="{y + hoehe * 0.7:.0f}" font-size="11" '
-                         f'text-anchor="middle" fill="{schrift[s]}">{n}</text>')
+                s_.text(x + w / 2 - 1, y + hoehe * 0.7, n, 11, schrift[s], "middle")
             x += w
-        o.append(f'<text x="{x + 6:.1f}" y="{y + hoehe * 0.7:.0f}" font-size="12" font-weight="600" '
-                 f'fill="#1f2a30">{gesamt[t]}</text>')
-    o.append(f'<text x="0" y="{h - 8}" font-size="10" fill="#5b6b73">Quelle: punkteliste.csv (T20.I); '
-             f'Teil D nach Zuschussbedarf Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]</text>')
-    o.append("</svg>")
-    return "\n".join(o) + "\n", titel
+        s_.text(x + 6, y + hoehe * 0.7, gesamt[t], 12, g.TEXT, "start", 600)
+    return s_.inhalt(), titel
 
 
 def md(punkte, zaehl, rows, th_summe, grafiktitel):
@@ -254,14 +241,14 @@ def md(punkte, zaehl, rows, th_summe, grafiktitel):
         return f"{x:,.1f}".replace(",", "X").replace(".", ",").replace("X", ".")
     l = ["# Punkteliste der Gesamtanalyse (T20.I)", "",
          "> Stand 17.12.2026. Erzeugt mit `werkzeuge/erzeuge_punkteliste.py` aus DB, Inventar G0–G6 und `00_steuerung/PUNKTE_ROH.md`. "
-         "Verbindlich ist `register/punkte.csv`; diese Datei ist die Lesefassung. Zuordnung jedes Befunds: `ABGLEICH.md`.", "",
+         "Den Stand je Punkt führt `register/punkte.csv` (maschinell, nach jedem Merge). Zuordnung jedes Befunds: `ABGLEICH.md`.", "",
          "## Kernaussage", "",
          f"**Die Gesamtanalyse umfasst {n} Punkte, davon {len(d)} in Teil D.** "
          f"{len(voll)} Produkte ab 1 Mio. EUR Zuschussbedarf bekommen einen vollen Steckbrief; "
          f"sie stehen für {anteil_voll} % des Zuschussbedarfs der Teilhaushalte 01–09 von {zahl(bedarf_fach / 1e6)} Mio. EUR "
          f"(Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]). "
          f"{len(kurz)} Produkte zwischen 0,25 und 1 Mio. EUR bekommen einen Kurzsteckbrief, der Rest steht in einer Sammelzeile je Teilhaushalt.", "",
-         f"![{grafiktitel}](grafiken/punkte_je_teil.svg)", "",
+         f"![{grafiktitel}](grafiken/punkte_je_teil.svg)[^1]", "",
          "## So ist die Liste gebaut", "",
          "- **ID:** Teil und laufende Nummer (`B-05`), in Teil D Teilhaushalt und Produkt (`D05-26311`), Sammelzeile `D05-REST`.",
          "- **Stufe:** voll (Steckbrief ≤ 300 Wörter) · kurz (≤ 120 Wörter) · Sammelzeile. Teil D nach Zuschussbedarf, Teile 0–C und E nach Gewicht im Inventar (Einschätzung T20.I).",
@@ -281,7 +268,8 @@ def md(punkte, zaehl, rows, th_summe, grafiktitel):
         zb = p["zuschussbedarf_2027_mio"]
         zb = f"{float(zb):.2f}".replace(".", ",") if zb else ""
         l.append(f"| {p['id']} | {p['titel']} | {p['stufe']} | {p['paket']} | {zb} | {p['fundstellen']} |")
-    l += ["", "</details>", ""]
+    l += ["", "</details>", "",
+          "[^1]: `punkteliste.csv`; Teil D nach Zuschussbedarf Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R].", ""]
     return "\n".join(l)
 
 
@@ -289,13 +277,7 @@ def main():
     punkte, rows, th_summe = baue()
     zaehl = Counter((p["teil"], p["stufe"]) for p in punkte)
     (HIER / "punkteliste.csv").write_text(csv_text(LISTE_SPALTEN, punkte), encoding="utf-8")
-    reg = [{s: p.get(s, "") for s in ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen"]}
-           for p in punkte]
-    # Nur Erstbefüllung: Danach ist register/punkte.csv verbindlich und wird von register.py gepflegt.
-    # Ein Überschreiben hier würde die Titel aus den Steckbriefen zurücksetzen (Drift im Prüf-Gate, T2 17.12.).
-    ziel = GA / "register" / "punkte.csv"
-    if not ziel.exists():
-        ziel.write_text(csv_text(REG_SPALTEN, reg), encoding="utf-8")
+    # register/punkte.csv schreibt nur register.py (liest diese Planliste, T20.V).
     (HIER / "grafiken").mkdir(exist_ok=True)
     bild, titel = svg(zaehl)
     (HIER / "grafiken" / "punkte_je_teil.svg").write_text(bild, encoding="utf-8")

@@ -9,7 +9,7 @@ massstab: [GG2, GG3, GG5, K5, K6, L5]
 
 ## Kernaussage
 
-Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jeder hat einen wahren Kern, keiner trägt als Grund, nicht zu handeln: Das Gesetz verlangt das Konzept, die Aufsicht setzt es durch, und Hilfe von außen gibt es nur gegen eigene Anstrengung. Die Einwände zur Größe der Lücke (Land, Ist besser als Plan, Leuna, Kreisumlage, alles Pflicht) beantwortet 1-03.
+Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jeder hat einen wahren Kern, keiner trägt als Grund, nicht zu handeln: Das Gesetz verlangt das Konzept, die Aufsicht setzt es durch, und Hilfe von außen gibt es nur gegen eigene Anstrengung. Die Einwände zur Größe der Lücke (Land, Ist besser als Plan, Leuna, Kreisumlage, alles Pflicht) beantwortet 1-04.
 
 ## Einwände
 

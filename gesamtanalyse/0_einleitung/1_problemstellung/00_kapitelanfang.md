@@ -13,9 +13,9 @@ Der Landkreis plant ab 2026 jedes Jahr 35 bis 48 Mio. EUR Fehlbetrag, weil der B
 
 ## Worum es geht
 
-Teil 1 zeigt, warum der Kreis ein Konsolidierungskonzept braucht: die Ursache (1-01), die Folgen und die Pflicht zum Handeln (1-02) und was die Zahlen zu den erwartbaren Einwänden sagen (1-03). Ziele stehen in Teil 2, Maßnahmen in Teil D.
+Teil 1 zeigt, warum der Kreis ein Konsolidierungskonzept braucht: die Ursache (1-01), die realistische Rechnung, auf der das ganze Konzept aufbaut (1-02), die Folgen und die Pflicht zum Handeln (1-03) und was die Zahlen zu den erwartbaren Einwänden sagen (1-04). Ziele stehen in Teil 2, Maßnahmen in Teil D.
 
-[^1]: HH2027_T1 S. 120 (Ergebnisse), S. 22 und 92 (Eigenkapital, Haushaltsreste); ab 2031 und korrigierte Planung Modellrechnung (Teil 6) [M]; Rechenweg unter „Weitere Details“.
+[^1]: HH2027_T1 S. 120 (Ergebnisse), S. 22 und 92 (Eigenkapital, Haushaltsreste); ab 2031 und korrigierte Planung Modellrechnung (1-02, Teil 6) [M]; Rechenweg unter „Weitere Details“.
 
 <details><summary>Weitere Details</summary>
 

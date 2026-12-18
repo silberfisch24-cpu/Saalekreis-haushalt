@@ -1,6 +1,6 @@
 ---
-id: 3-01
-teil: "3"
+id: 4-01
+teil: "4"
 titel: Verbindlichkeit in drei Stufen
 status: Entwurf
 quellenstand: original
@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Nicht jede Empfehlung bindet gleich stark. Was im KVG LSA und in der KomHVO steht, muss der Kreis tun; was Innenministerium, Landesverwaltungsamt und Landesrechnungshof verlangen, wird er bei der Genehmigung gefragt; was andere Kreise und Rechnungshöfe zeigen, ist gute Praxis und wird vorgeschlagen. Jede Leitlinie in 3-02 bis 3-04 nennt ihre Stufe.
+Nicht jede Empfehlung bindet gleich stark. Was im KVG LSA und in der KomHVO steht, muss der Kreis tun; was Innenministerium, Landesverwaltungsamt und Landesrechnungshof verlangen, wird er bei der Genehmigung gefragt; was andere Kreise und Rechnungshöfe zeigen, ist gute Praxis und wird vorgeschlagen. Jede Leitlinie in 4-02 bis 4-04 nennt ihre Stufe.
 
 ## Die drei Stufen
 
@@ -33,7 +33,7 @@ Nicht jede Empfehlung bindet gleich stark. Was im KVG LSA und in der KomHVO steh
 
 [^1]: § 100 Abs. 3–6 KVG LSA (Konzeptpflicht, Ausgleich spätestens im fünften Jahr nach der Finanzplanung, Verbindlichkeit der Maßnahmen); §§ 146, 147 KVG LSA (Beanstandung, Anordnung); Wortlaut über Thread R.
 [^2]: MI LSA, Hinweise HKK, Erl. 30.09.2024 (MBl. LSA 2024 S. 764), geänd. 01.06.2026 (MBl. LSA 2026 S. 183), Nr. 1.2, 1.3, 2 (gelesen T20.0); LVwA-Pressemitteilungen 2024–2026, z. B. Burgenlandkreis 08.05.2026, Mansfeld-Südharz 20.03.2026, Halle 04.05.2026.
-[^3]: Rechnungshöfe Hessen (Kommunalbericht 2015, Kreisfinanzbericht 2022), Niedersachsen (Kommunalbericht 2019), Sachsen (Jahresbericht 2024); Fälle siehe 3-02 bis 3-04.
+[^3]: Rechnungshöfe Hessen (Kommunalbericht 2015, Kreisfinanzbericht 2022), Niedersachsen (Kommunalbericht 2019), Sachsen (Jahresbericht 2024); Fälle siehe 4-02 bis 4-04.
 [^4]: B-02, B-03, B-05 (HH2027_T1 S. 92, 120).
 [^5]: LVwA_GEN_HH2026 S. 3–4.
 

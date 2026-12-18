@@ -122,6 +122,10 @@ with tempfile.TemporaryDirectory() as tmp5:
     falsch.write_text(E.format(i="3-2", t="Lose"), encoding="utf-8")
     t5 = " | ".join(t for _, t in pf.pruefe_datei(falsch, w, [], set(), {}).fehler)
     erwarte("0_einleitung/3_<name>/" in t5 and "erwartet 3-<nr>" in t5, f"Einleitung Ablage/id nicht erkannt: {t5}")
+    ueb = w / "0_einleitung/00_uebersicht.md"
+    ueb.write_text("---\nid: 0-00\nteil: \"0\"\ntitel: Übersicht\nstatus: Entwurf\n---\n\n## Kernaussage\n\nEin Satz.\n",
+                   encoding="utf-8")
+    erwarte(not pf.pruefe_datei(ueb, w, [], set(), {}).fehler, "Übersicht 0_einleitung/00_uebersicht.md beanstandet")
     (d3 / "README.md").write_text("# Platzhalter\n", encoding="utf-8")
     erwarte(all(p.name != "README.md" for p in pf.inhaltsdateien(w)), "Platzhalter-README als Inhalt geprüft")
 

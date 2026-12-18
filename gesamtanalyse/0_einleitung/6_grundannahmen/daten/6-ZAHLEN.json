@@ -267,5 +267,30 @@
   "massnahmen": "Best Case B: Stellen bis 2032 auf Stand 2022 (nur Abgänge), Regenschirm −10 % auf Sach- und Transferbedarf außerhalb echter Pflicht, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung",
   "kostendeckel_pct": 2,
   "kreisumlage_punkte_ab_2028": 10
+ },
+ "abschlussrechnung": {
+  "einheit": "Mio. EUR",
+  "kennzeichnung": "[M]",
+  "hinweis": "Lücke = Ergebnis 2032 der korrigierten Planung (Ziel: ≥ 0). Maßnahmen aus Teil D als dauerhafte Verbesserung ab 2028 einsetzen; die Zinsentlastung kommt hinzu (je 1 Mio. ab 2028 siehe unten).",
+  "szenarien": {
+   "a": {
+    "luecke_2032": -118.08,
+    "mio_je_hebesatzpunkt_2032": 3.26,
+    "kreisumlage_10_punkte_ab_2028_wirkung_2032": 36.18,
+    "je_1_mio_ab_2028_wirkung_2032": 1.126
+   },
+   "b": {
+    "luecke_2032": -126.67,
+    "mio_je_hebesatzpunkt_2032": 3.07,
+    "kreisumlage_10_punkte_ab_2028_wirkung_2032": 34.18,
+    "je_1_mio_ab_2028_wirkung_2032": 1.126
+   },
+   "c": {
+    "luecke_2032": -133.18,
+    "mio_je_hebesatzpunkt_2032": 2.94,
+    "kreisumlage_10_punkte_ab_2028_wirkung_2032": 32.67,
+    "je_1_mio_ab_2028_wirkung_2032": 1.126
+   }
+  }
  }
 }

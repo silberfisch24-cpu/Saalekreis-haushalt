@@ -8,7 +8,7 @@ quellenstand: teilweise
 
 ## Kernaussage
 
-Die Rechtsbindung setzt den Spielraum, die Kostenart das Tempo. Personal sinkt nur über Abgänge, gemessen wird am letzten belastbaren Ist, und bei Rechtsansprüchen wirken nur Preis, Menge, Form und Dauer. Eigene Einsparungen gehen immer vor einer höheren Kreisumlage.
+Die Rechtsbindung setzt den Spielraum, die Kostenart das Tempo. Personal sinkt nur über Abgänge, gemessen wird am jüngsten Ist, und bei Rechtsansprüchen wirken nur Preis, Menge, Form und Dauer. Eigene Einsparungen gehen immer vor einer höheren Kreisumlage.
 
 ## Die sechs Regeln
 
@@ -30,9 +30,9 @@ Die Rechtsbindung setzt den Spielraum, die Kostenart das Tempo. Personal sinkt n
 **Woher.** Das ist unsere Festlegung; sie folgt der Empfehlung des Landes, frei werdende Stellen nur nach Prüfung wieder zu besetzen und den Personalbedarf zu bemessen (Teil 3).[^q2]
 **Für die Steckbriefe.** Personaleinsparungen rechnen mit dem Abgangssatz aus Teil 6; Stellen für die Fallsteuerung, etwa im Allgemeinen Sozialen Dienst des Jugendamts, sind ausgenommen.[^3]
 
-### GP4 Gemessen wird am letzten belastbaren Ist
+### GP4 Gemessen wird am jüngsten Ist
 
-**Regel.** Maßstab ist das letzte belastbare Ist, derzeit 2024; Pläne werden daran gemessen, nicht umgekehrt. Kennzahlen je Einheit, etwa Kosten je Fall, gibt es nur bei gleicher Zählweise über die Jahre, und Verschiebungen zwischen Haushaltsstellen werden vorher bereinigt.
+**Regel.** Maßstab ist für alle Bereiche einheitlich das Ist 2025, wie es der Haushaltsplan 2027 ausweist (vorläufiges Ergebnis); Pläne werden daran gemessen, nicht umgekehrt. Auffällige Werte 2025 prüfen wir gegen den Jahresabschluss 2025, sobald er vorliegt; was offen bleibt, wird zur Frage an die Verwaltung. Kennzahlen je Einheit, etwa Kosten je Fall, gibt es nur bei gleicher Zählweise über die Jahre, und Verschiebungen zwischen Haushaltsstellen werden vorher bereinigt.
 **Woher.** Der Landesrechnungshof warnt davor, auf steigende Einnahmen zu hoffen; eine ehrliche Planung schreibt nach dem bisherigen Verlauf fort (Teil 4).[^q3]
 **Für die Steckbriefe.** Bei einer Pflicht mit Spielraum ist die realistische Einsparung der Abstand zwischen Plan und Ist-Niveau. Einen Bruch in der Zeitreihe, der sich nicht bereinigen lässt, überbrücken wir nicht; er wird zur Frage an die Verwaltung.
 

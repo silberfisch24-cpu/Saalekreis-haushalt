@@ -15,7 +15,7 @@
 
 Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).
 
-**Kapitelanfänge** (keine Diskussionspunkte): 1-00 Entwurf · 2-00 Entwurf · 3-00 Entwurf · 4-00 Entwurf · 5-00 Entwurf · 6-00 Entwurf · A-00 Entwurf · B-00 Entwurf · C-00 Entwurf · D05-00 QA
+**Kapitelanfänge** (keine Diskussionspunkte): 0-00 Entwurf · 1-00 Entwurf · 2-00 Entwurf · 3-00 Entwurf · 4-00 Entwurf · 5-00 Entwurf · 6-00 Entwurf · A-00 Entwurf · B-00 Entwurf · C-00 Entwurf · D05-00 QA
 
 **Anhänge** (keine Diskussionspunkte): AH-01 Entwurf (dient 4) · AH-03 Entwurf (dient 6)
 

@@ -23,7 +23,7 @@ a = s.append
 H = Y0 + 3 * CH + 70
 a(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="IBM Plex Sans, Arial, sans-serif" role="img" aria-labelledby="t d">')
 a('<title id="t">Schnell wirkt nur, was weder Gesetz noch Arbeitsvertrag bindet</title>')
-a('<desc id="d">Raster: Rechtsbindung (Zeilen) gegen Kostenart (Spalten); je Feld, welcher Hebel wirkt. Einstufung T20.0 nach den Grundprinzipien GP1 bis GP3.</desc>')
+a('<desc id="d">Raster: Rechtsbindung (Zeilen) gegen Kostenart (Spalten); je Feld, welcher Hebel wirkt. Einstufung nach den Grundprinzipien 1 bis 3.</desc>')
 a(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
 for j, t in enumerate(SPALTEN):
     a(f'<text x="{X0 + j*CW + CW/2:.0f}" y="{Y0-14}" text-anchor="middle" font-size="12.5" font-weight="600" fill="{TEXT}">{t}</text>')
@@ -42,7 +42,7 @@ yl = Y0 + 3 * CH + 26
 a(f'<rect x="20" y="{yl-11}" width="14" height="14" fill="{SCHNELL}" stroke="{RASTER}"/><text x="40" y="{yl}" font-size="11.5" fill="{GEDAEMPFT}">wirkt ab 2028</text>')
 a(f'<rect x="150" y="{yl-11}" width="14" height="14" fill="{LANGSAM}" stroke="{RASTER}"/><text x="170" y="{yl}" font-size="11.5" fill="{GEDAEMPFT}">wirkt langsam</text>')
 a(f'<rect x="280" y="{yl-11}" width="14" height="14" fill="{KEIN}" stroke="{RASTER}"/><text x="300" y="{yl}" font-size="11.5" fill="{GEDAEMPFT}">kein kurzfristiger Hebel</text>')
-a(f'<text x="20" y="{yl+22}" font-size="11" fill="{GEDAEMPFT}">Einstufung [E] T20.0 nach GP1–GP3. Begründete Werte eines Steckbriefs (Vergleich, konkrete Maßnahme) gehen der Regel vor.</text>')
+a(f'<text x="20" y="{yl+22}" font-size="11" fill="{GEDAEMPFT}">Einstufung [E]. Begründete Werte eines Steckbriefs (Vergleich, konkrete Maßnahme) gehen der Regel vor.</text>')
 a('</svg>')
 
 if __name__ == '__main__':

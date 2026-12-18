@@ -1,6 +1,6 @@
 # qa/ – Formprüfung und Überwachung (T20.Q)
 
-**Kernaussage:** In der Aufbauphase gilt DOKUPRAXIS §9 „QA leicht, Logik zuerst“: T20.Q prüft Logik der Argumentation, Nachvollziehbarkeit (Herkunft und Kennzeichen vorhanden, nicht nachgerechnet) und Konsistenz zwischen den Teilen. Blockierend sind nur ein rotes Gate, Regel 11 und erkennbare Widersprüche. Formhinweise sammelt `ENDREDAKTION.md`, ohne Nachbesserungsauftrag; Detail- und Abnahmeprüfung erst nach Abnahme Teil D.
+**Kernaussage:** In der Aufbauphase (Schalter `AUFBAUPHASE` in `pruefe_form.py`) meldet die Formprüfung nur Hinweise; blockierend sind allein Regel 11 und das Gate (Drift). Es gilt DOKUPRAXIS §9 „QA leicht, Logik zuerst“: T20.Q prüft Logik der Argumentation, Nachvollziehbarkeit (Herkunft und Kennzeichen vorhanden, nicht nachgerechnet) und Konsistenz zwischen den Teilen. Blockierend sind nur ein rotes Gate, Regel 11 und erkennbare Widersprüche. Formhinweise sammelt `ENDREDAKTION.md`, ohne Nachbesserungsauftrag; Detail- und Abnahmeprüfung erst nach Abnahme Teil D.
 
 **Ablauf je PR (Aufbauphase)**
 1. Reine Form-/Fußnoten-PRs ohne neue Aussagen: grünes Gate genügt, keine Prüfung durch T20.Q.

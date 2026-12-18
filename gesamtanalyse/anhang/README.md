@@ -6,3 +6,11 @@ Was die normierte Form sprengen würde (Recherche, Herleitung, Fallsammlung, lä
 - Kopf: `id: AH-<nr>`, `teil: AH`, `titel: Anhang <nr> – …`, `status`, `dient` (Teil oder id, dem der Anhang dient).
 - Beginnt mit ein bis drei Sätzen: was er belegt und welchem Teil er dient. Längenregeln aus §1 gelten nicht; Fußnoten (§7), Kennzeichen und Regel 11 gelten.
 - Anhänge zählen im Register nicht als Diskussionspunkte; im Gesamtdokument stehen sie hinter Teil E.
+
+**Vergeben bzw. vorgemerkt (T20, 18.12.2026):**
+
+| id | Thema | dient | schreibt |
+|---|---|---|---|
+| AH-01 | Recherche: Kommunen, Rechnungshöfe, Land | 4 | T23 |
+| AH-02 | Kreisumlage: Rechtsprechung im Einzelnen (aus 3-03) | 3 | T24 |
+| AH-03 | Vollständige Liste der Grundannahmen | 6 | T19 |

@@ -69,10 +69,11 @@ def main():
         for n in ("grafiken/D05-kapitel_1.svg", "daten/D05-REST.json", "daten/D05-kapitel.json"):
             schreibe(th / n, "{}")
         schreibe(th / "hebel_regeln.csv", "a\n")
-        schreibe(ga / "0_einleitung" / "3_leitlinien" / "00_kapitelanfang.md",
-                 "---\nid: 3-00\nteil: 3\ntitel: Leitlinien\nstatus: Entwurf\n---\n")
-        schreibe(ga / "0_einleitung" / "3_leitlinien" / "leitlinien.md",
-                 "---\nid: 3-01\nteil: 3\ntitel: Leitlinien\nstatus: Entwurf\n---\n")
+        schreibe(ga / "0_einleitung" / "3_handlungsrahmen" / "00_kapitelanfang.md",
+                 "---\nid: 3-00\nteil: 3\ntitel: Handlungsrahmen\nstatus: Entwurf\n---\n")
+        schreibe(ga / "0_einleitung" / "3_handlungsrahmen" / "leitlinien.md",
+                 "---\nid: 3-01\nteil: 3\ntitel: Handlungsrahmen\nstatus: Entwurf\n---\n")
+        schreibe(ga / "0_einleitung" / "00_uebersicht.md", "---\nid: 0-00\nteil: \"0\"\ntitel: Übersicht\nstatus: Entwurf\n---\n")
         schreibe(ga / "0_einleitung" / "2_zielsetzung" / "falsch.md",
                  "---\nid: 5-01\nteil: 5\ntitel: Prinzip\nstatus: Entwurf\n---\n")
         schreibe(ga / "anhang" / "AH-01_recherche.md",
@@ -98,7 +99,7 @@ def main():
         zeilen, kap, fragen, fehler, hinweise = register.baue(ga)
         ids = {z["id"]: z for z in zeilen}
         check(set(ids) == {"D05-26311", "D05-25211", "D05-27111", "D05-REST", "0-massstab", "0-vertiefung", "B-00", "3-01", "5-01"}, f"Punkte {sorted(ids)}")
-        check([z["id"] for z in kap if z["teil"] != "AH"] == ["3-00", "A-01", "D05-00"], f"Kapitelanfänge getrennt: {kap}")
+        check([z["id"] for z in kap if z["teil"] != "AH"] == ["0-00", "3-00", "A-01", "D05-00"], f"Kapitelanfänge getrennt: {kap}")
         check(ids["D05-REST"]["status"] == "QA" and ids["D05-REST"]["datei"].endswith("00_kapitelanfang.md#weitere-details"),
               f"Sammelzeile im Kapitelanfang: {ids['D05-REST']}")
         check(ids["D05-26311"]["hebel_voll"] == "2032", "hebel_voll")
@@ -107,13 +108,15 @@ def main():
         check(any("A_datenlage/00_kapitelanfang.md: id des Kapitelanfangs soll `A-00`" in f for f in fehler), "Kapitel-ID")
         check(any("hebel_voll 2035" in f for f in fehler), "hebel_voll > 2032 erkannt")
         check(any("kapitel.md: id B-00 ist ein Kapitelanfang" in f for f in fehler), "Kapitelanfang falsch benannt")
+        check("0-00" not in ids and "0-00" in [z["id"] for z in kap], f"Übersicht als Kapitelanfang: {kap}")
+        check(not any("00_uebersicht" in f for f in fehler), f"Übersicht ohne Fehler: {fehler}")
         check("3-01" in ids and ids["3-01"]["teil"] == "3", "Einleitungsteil 3 im Register")
         check("AH-01" not in ids and [z["id"] for z in kap][-2:] == ["AH-01", "AH-2"], f"Anhänge nicht als Punkte: {kap}")
         check(not any("AH-01_recherche" in f for f in fehler), f"AH-01 ohne Fehler: {fehler}")
         check(any("AH-02_ohne.md: Kopffeld `dient` fehlt" in f for f in fehler), "dient Pflicht")
         check(any("AH-02_ohne.md: id eines Anhangs" in f for f in fehler), "AH-id geprüft")
-        check([z["id"] for z in kap][0] == "3-00", f"Kapitelanfang 3-00 zuerst: {kap}")
-        check(not any("leitlinien.md" in f or "3_leitlinien/00_kapitelanfang" in f for f in fehler), f"Teil 3 ohne Fehler: {fehler}")
+        check([z["id"] for z in kap][:2] == ["0-00", "3-00"], f"Übersicht, dann Kapitelanfang 3-00: {kap}")
+        check(not any("leitlinien.md" in f or "3_handlungsrahmen/00_kapitelanfang" in f for f in fehler), f"Teil 3 ohne Fehler: {fehler}")
         check(any("falsch.md: teil 5 gehört nach `0_einleitung/5_grundprinzipien/`" in f for f in fehler), "Teil 5 falsch abgelegt")
         check(any("hebel_regeln.csv: gehört nach `daten/`" in f for f in fehler), "lose Datei in TH erkannt")
         check(ids["0-massstab"]["quellenstand"] == "suchauszug", "quellenstand")

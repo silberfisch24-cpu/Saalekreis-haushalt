@@ -133,3 +133,11 @@ Die Datenbasis ist mehrfach geprüft, die Texte ändern sich laufend. Bis zur En
 **Nicht in der Aufbauphase:** Nachrechnen von DB-Zahlen, Stichproben am PDF, Schleifen wegen Form (Wortzahl, Fußnotenform, Layout). Formhinweise sammelt T20.Q in einer Liste für die Endredaktion, ohne Nachbesserungsauftrag; kein Protokoll je PR nötig, ein Satz im PR genügt.
 
 **Später:** Detailprüfung (Zahlen am Original, Stichproben) und Abnahmeprüfung kommen erst in der Endredaktion nach Abnahme von Teil D. Dann gilt die volle Prüfliste aus §4.
+
+## 10 Leserfassung und zwei Arten von Fußnoten (Christian, 18.12.2026 06:27)
+
+**Leserfassung:** Jeder Text, der in ein Lese-PDF oder das Gesamtdokument geht, ist so geschrieben, wie ihn ein neuer Leser im fertigen Dokument liest. Keine Korrektur- oder Bearbeitungshinweise („korrigiert“, „neu geprüft“, „nicht belegt laut …“), keine Projektbegriffe (Thread, PR, Kennung, Generator, Entwurf), keine Arbeitsliste als Fließtext. Ganze Sätze, Kernaussage zuerst, Fachbegriffe beim ersten Auftreten kurz erklärt. Muster sind Teil 1 und Teil 2 der Einleitung. Prüfstände und Korrekturen gehören in Arbeitsdateien oder eingeklappte Details, nicht in den Lesetext.
+
+**Zwei Arten von Fußnoten:**
+- **Quellenfußnote** `[^qN]`: nur Fundstelle, kurz (z. B. „HH 2027 Teil 1, S. 120“). Im Druck fortlaufend nebeneinander in einer Zeile.
+- **Anmerkung** `[^N]`: erklärender Satz oder Rechenweg. Im Druck untereinander wie bisher.

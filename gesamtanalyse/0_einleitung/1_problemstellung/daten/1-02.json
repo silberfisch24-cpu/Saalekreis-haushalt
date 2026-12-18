@@ -1,0 +1,48 @@
+{
+ "id": "1-02",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py",
+ "ergebnis_plan": {
+  "2026": -38.11,
+  "2027": -35.02,
+  "2028": -40.51,
+  "2029": -44.69,
+  "2030": -47.98,
+  "2031": -51.21,
+  "2032": -54.61
+ },
+ "ergebnis_korrigiert": {
+  "2026": -38.11,
+  "2027": -35.02,
+  "2028": -62.43,
+  "2029": -77.07,
+  "2030": -84.78,
+  "2031": -100.8,
+  "2032": -118.08
+ },
+ "zerlegung_korrigiert_minus_plan": {
+  "2028": {
+   "Personal": -2.9,
+   "Jugendhilfe (Teilhaushalt 07)": -1.7,
+   "Soziales (Teilhaushalt 06)": -2.1,
+   "übrige Bereiche": -9.2,
+   "Kreisumlage": -5.9,
+   "Kassenkreditzins": 0.0
+  },
+  "2032": {
+   "Personal": -18.5,
+   "Jugendhilfe (Teilhaushalt 07)": -7.5,
+   "Soziales (Teilhaushalt 06)": -16.1,
+   "übrige Bereiche": -20.5,
+   "Kreisumlage": 3.4,
+   "Kassenkreditzins": -4.2
+  }
+ },
+ "rueckrechnung_trend_2020_2023_auf_2025": {
+  "Personal": 4.9,
+  "Jugendhilfe TH 07": 5.3,
+  "Soziales TH 06": 5.4,
+  "summe": 15.6,
+  "beleg": "Teil 6, 6-01"
+ },
+ "kennzeichnung": "Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 fortgeschrieben [M]; korrigiert Modell [M], Annahmen Teil 6"
+}

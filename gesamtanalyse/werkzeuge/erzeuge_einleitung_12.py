@@ -68,6 +68,18 @@ def szenarien():
     return out
 
 
+BLOECKE = [("personal", "Personal", -1), ("jugend_ohne_personal", "Jugendhilfe (Teilhaushalt 07)", 1),
+           ("soziales_ohne_personal", "Soziales (Teilhaushalt 06)", 1), ("uebrige_ohne_personal", "übrige Bereiche", 1),
+           ("kreisumlage", "Kreisumlage", 1), ("zins_kassenkredit", "Kassenkreditzins", -1)]
+
+
+def zerlegung(jahr):
+    """Korrigiert (B1-a) minus Plan (B0) je Block, Wirkung auf das Ergebnis (− = schlechter); Quelle T19 t19_szenarien.csv."""
+    z = {(r["szenario"], int(r["jahr"])): r for r in lies(T19 / "t19_szenarien.csv")}
+    a, b = z[("B0", jahr)], z[("B1-a", jahr)]
+    return {name: vz * (float(b[k]) - float(a[k])) for k, name, vz in BLOECKE}
+
+
 def ek_pfad(erg):
     ek, out = EK_2025 - RESTE_2025, {2025: EK_2025 - RESTE_2025}
     for j in range(2026, 2033):
@@ -142,6 +154,25 @@ def g2(ek_plan, ek_korr, ek_pfad_ziel):
                              ("Plan HH 2027", g.IST, "linie_plan"), ("korrigiert (Kosten wie 2020–2025)", g.SCHLECHT, "linie_plan")])
     svg.quelle("Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120,",
                "ab 2031 und korrigiert Modell T19 [M].")
+    return svg
+
+
+def g_real(plan, korr):
+    jahre = list(range(2026, 2033))
+    svg = g.Svg("Die realistische Rechnung liegt ab 2028 jedes Jahr deutlich unter dem Plan",
+                "Linien Jahresergebnis 2026–2032: Plan HH 2027 (2031/2032 fortgeschrieben) und korrigierte Planung "
+                "(Kosten wie 2020–2025, bekannte Leunaer Effekte).", 760, 400)
+    x, y = g.linien(svg, [
+        dict(name="Plan", werte={j: plan[j] for j in jahre}, farbe=g.IST, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
+        dict(name="korrigiert", werte={j: korr[j] for j in jahre}, farbe=g.SCHLECHT, beschriftung="letzter"),
+    ], jahre, vmin=-140, vmax=0, schritt=20, oben=30, unten=320, links=70, rechts=640)
+    svg.linie(70, y(0), 640, y(0), g.TEXT, 1.2)
+    for j, dx, anker in ((2028, 14, "start"), (2032, -14, "end")):
+        svg.linie(x(j) + dx, y(plan[j]), x(j) + dx, y(korr[j]), g.SCHLECHT, 1.2, "2 2")
+        svg.text(x(j) + dx + (4 if dx > 0 else -4), (y(plan[j]) + y(korr[j])) / 2 + 4, g.de(korr[j] - plan[j]),
+                 11.5, g.SCHLECHT, anker, 600)
+    g.legende(svg, 70, 355, [("Plan HH 2027 (ab 2031 fortgeschrieben)", g.IST, "linie_plan"),
+                             ("korrigiert (Kosten wie 2020–2025, Leuna)", g.SCHLECHT, "linie")])
     return svg
 
 
@@ -236,7 +267,24 @@ def main():
               summe_fehlbetraege_2027_2030=round(-sum(erg27[j] for j in range(2027, 2031)), 1),
               kennzeichnung="Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 und korrigiert Modell T19 [M]")
     g.speichere(ORD1, "1-00", d2, g2(ek_plan, ek_korr, ek_ziel), VON)
-    g.speichere(ORD1, "1-03", dict(luecke_2030_korrigiert=round(luecke_2030, 1), einwaende=einwaende,
+    z28, z32 = zerlegung(2028), zerlegung(2032)
+    rr = json.loads((GA / "0_einleitung" / "6_grundannahmen" / "daten" / "6-01.json").read_text(encoding="utf-8"))[
+        "rueckrechnung_trend_2020_2023_auf_2025"]
+    pruefe("Rückrechnung 15,6", nah(-rr["summe_fehler_mio"], 15.6), rr["summe_fehler_mio"])
+    pruefe("Zerlegung 2028", nah(sum(z28.values()), sz["B1-a"][2028] - sz["B0"][2028], 0.01), sum(z28.values()))
+    pruefe("Zerlegung 2032", nah(sum(z32.values()), sz["B1-a"][2032] - sz["B0"][2032], 0.01), sum(z32.values()))
+    pruefe("Differenz 2028", nah(sz["B1-a"][2028] - sz["B0"][2028], -21.9), "")
+    pruefe("Differenz 2032", nah(sz["B1-a"][2032] - sz["B0"][2032], -63.5), "")
+    g.speichere(ORD1, "1-02", dict(
+        ergebnis_plan={str(j): round(sz["B0"][j], 2) for j in range(2026, 2033)},
+        ergebnis_korrigiert={str(j): round(sz["B1-a"][j], 2) for j in range(2026, 2033)},
+        zerlegung_korrigiert_minus_plan={"2028": {k: round(v, 1) + 0.0 for k, v in z28.items()},
+                                         "2032": {k: round(v, 1) + 0.0 for k, v in z32.items()}},
+        rueckrechnung_trend_2020_2023_auf_2025={**{k: round(-v["fehler_mio"], 1) for k, v in rr.items() if isinstance(v, dict)},
+                                                 "summe": round(-rr["summe_fehler_mio"], 1), "beleg": "Teil 6, 6-01"},
+        kennzeichnung="Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 fortgeschrieben [M]; korrigiert Modell [M], Annahmen Teil 6"),
+        g_real(sz["B0"], sz["B1-a"]), VON)
+    g.speichere(ORD1, "1-04", dict(luecke_2030_korrigiert=round(luecke_2030, 1), einwaende=einwaende,
                                    punkt_mio_2032=punkt_2032, punkte_fuer_luecke_2032=round(-sz["B1-a"][2032] / punkt_2032, 0)),
                 g3(luecke_2030, einwaende), VON)
 
@@ -261,7 +309,7 @@ def main():
     if FEHLER:
         print("Gegenproben gescheitert:\n  " + "\n  ".join(FEHLER))
         sys.exit(1)
-    print(f"Einleitung 1/2: Daten und Grafiken 1-00, 1-01, 1-03, 2-00 erzeugt; Bedarf +{wachstum:.1%}/J, "
+    print(f"Einleitung 1/2: Daten und Grafiken 1-00, 1-01, 1-02, 1-04, 2-00 erzeugt; Bedarf +{wachstum:.1%}/J, "
           f"Deckung +{wachstum_d:.1%}/J, Lücke 2030 korrigiert {luecke_2030:.1f}; alle Gegenproben bestanden.")
 
 

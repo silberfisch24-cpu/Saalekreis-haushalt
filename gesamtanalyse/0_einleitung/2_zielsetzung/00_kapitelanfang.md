@@ -13,7 +13,7 @@ Das Konzept verfolgt drei Ziele: Der Haushalt 2032 ist ausgeglichen, das Eigenka
 
 ## Worum es geht
 
-Teil 2 legt fest, woran das Konzept gemessen wird. Die Ziele nennen bewusst keine Maßnahmen und keine Sparquoten; diese folgen aus Teil D und werden an den drei Prüfgrößen gemessen (2-01).
+Teil 2 legt fest, woran das Konzept gemessen wird. Die Ziele nennen bewusst keine Maßnahmen und keine Sparquoten; diese folgen aus Teil D und werden an den drei Prüfgrößen gemessen (2-01). Das Dokument endet mit einer Abschlussrechnung, realistisch und im besten Fall, und mit einer Empfehlung für den Fahrplan auf einer Seite; beide zeigen, wie weit die Maßnahmen an die drei Ziele heranreichen.
 
 [^1]: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; Werte 2032 Fortschreibung des Plans und korrigierte Planung, Modellrechnung (Teil 6) [M].
 

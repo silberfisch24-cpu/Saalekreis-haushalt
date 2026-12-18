@@ -1,0 +1,36 @@
+---
+id: 0-00
+teil: "0"
+titel: Übersicht – wie das Konzept aufgebaut ist
+status: Entwurf
+---
+
+## Kernaussage
+
+Das Konzept beantwortet vier Fragen in fester Reihenfolge: Warum muss der Kreis handeln, woran misst er sich, wie rechnen wir, und was ist zu tun? Der Maßstab steht fest: Gesetz, Aufsicht und die Erfahrung anderer Kommunen. Das Modell legen wir selbst fest, und darüber lässt sich mit uns reden.
+
+## Der Weg durch das Dokument
+
+1. **Warum handeln, und mit welchem Ziel?** Teil 1 zeigt die Lücke und die realistische Rechnung, Teil 2 die drei Ziele bis 2032.
+2. **Woran messen wir uns?** Teil 3 enthält, was das Gesetz verlangt und was Aufsicht und Rechnungshof erwarten. Teil 4 enthält, was sich in anderen Kommunen bewährt hat. Über Teil 3 lässt sich nicht verhandeln, von Teil 4 weicht nur ab, wer gute Gründe hat.
+3. **Wie rechnen wir?** Teil 5 nennt die Grundprinzipien, die wir aus diesem Maßstab ableiten, Teil 6 die Annahmen, mit denen wir rechnen.
+4. **Was ist zu tun?** Teil D prüft jeden Bereich mit Befund, Fragen und Chancen. Am Ende stehen eine Abschlussrechnung, realistisch und im besten Fall, und eine Empfehlung für den Fahrplan auf einer Seite.
+
+## Ein Beispiel durch alle Stufen: die Musikschulen
+
+- **Problem:** Die drei Musikschulen brauchen 2027 zusammen 2,7 Mio. EUR Zuschuss, und der Bedarf steigt [R].[^q1]
+- **Maßstab:** Sie sind eine freiwillige Leistung. Ein Konzept muss freiwillige Leistungen zuerst prüfen, und bewährt ist ein Anheben der Entgelte in Stufen statt einer Schließung [E].
+- **Modell:** Wir rechnen mit 50 % Kostendeckung durch Entgelte, in fünf Stufen bis 2032 [M].
+- **Maßnahme:** Das bringt ab 2032 rund 1,3 Mio. EUR im Jahr [M].[^q2]
+
+[^q1]: HH2027_T1 S. 511, 515, 518.
+[^q2]: Teil D, Steckbriefe der Musikschulen Merseburg, Querfurt und Halle.
+
+<details><summary>Weitere Details</summary>
+
+### Rechenweg
+
+- Zuschussbedarf 2027: Merseburg 1,16, Querfurt 0,78, Halle 0,77 Mio. EUR, zusammen 2,71 Mio. EUR [R].
+- Entgelte mit 50 % Kostendeckung ab 2032: 0,54 + 0,37 + 0,35 = 1,26 Mio. EUR im Jahr [M]; Stufen und Sozialstaffel in den Steckbriefen.
+
+</details>

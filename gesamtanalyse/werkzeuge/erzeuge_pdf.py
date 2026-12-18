@@ -70,9 +70,11 @@ def fussnoten(rumpf):
     def nimm(m):
         noten.append((m.group(1), m.group(2).strip()))
         return ""
-    sichtbar, trenner, rest = rumpf.partition("<details")
-    sichtbar = re.sub(r"^\[\^(\w+)\]:[ \t]*(.+)$\n?", nimm, sichtbar, flags=re.M)
-    return sichtbar + trenner + rest, noten
+    # Definitionen außerhalb von <details> einsammeln, auch wenn sie hinter dem Details-Block stehen
+    stuecke = re.split(r"(<details\b.*?</details>)", rumpf, flags=re.S)
+    stuecke = [s if s.startswith("<details") else re.sub(r"^\[\^(\w+)\]:[ \t]*(.+)$\n?", nimm, s, flags=re.M)
+               for s in stuecke]
+    return "".join(stuecke), noten
 
 
 def fussnoten_html(noten):
@@ -130,6 +132,9 @@ def md_html(text, basis):
         elif m_bild:
             schliesse()
             aus.append(bild(m_bild.group(2), basis, m_bild.group(1), m_bild.group(3) or ""))
+        elif s.startswith("> "):         # grauer Beispielkasten (Redaktion Einleitung, 18.12.2026)
+            schliesse()
+            aus.append(f'<div class="beispiel">{inline(s[2:])}</div>')
         elif s.startswith("Quelle:"):
             schliesse()
             aus.append(f'<p class="quelle">{inline(s)}</p>')
@@ -283,10 +288,18 @@ def dokument_lesen(pfad, band=None, wegweiser=None):
     vorspann, ab, _ = teile(rumpf)
     titel = str(k.get("titel") or (re.sub(r"^#\s*", "", vorspann.strip().splitlines()[0]) if vorspann.strip() else pfad.stem))
     rest = "\n".join(z for z in vorspann.strip().splitlines()[1:]) if vorspann.strip().startswith("#") else vorspann
+    # Lesefassung (Christian 18.12.2026): Leitfrage des Kapitels in dieselbe Zeile wie der Titel, Dokumente nummeriert
+    m_frage = re.search(r"^\*([^*]+\?)\*\s*$", rest, flags=re.M)
+    if m_frage:
+        rest = rest.replace(m_frage.group(0), "")
+        titel = f"{titel}: {m_frage.group(1).strip()}"
+    m_id = re.fullmatch(r"(\d)-(\d\d)", str(k.get("id", "")))
+    if m_id and m_id.group(2) != "00":
+        titel = f"{m_id.group(1)}.{int(m_id.group(2))} {titel}"
     inhalt = md_html(rest, pfad.parent) + "".join(f"<h2>{inline(n)}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
     kopf = f'<div class="kapitelband">{html.escape(band)}</div><h1>{html.escape(titel)}</h1>' if band else \
         f'<h1 class="dok">{html.escape(titel)}</h1>'
-    status = f'<div class="eyebrow">{html.escape(str(k.get("id", "")))} · {html.escape(str(k.get("status", "")))}</div>'
+    status = ""
     if wegweiser and wegweiser.exists():     # kleiner Wegweiser (Raster, Teil hervorgehoben) am Kopf des Kapitelanfangs
         svg = re.sub(r'\swidth="\d+"\sheight="\d+"', ' width="100%"', wegweiser.read_text(encoding="utf-8"), count=1)
         kopf += f'<div class="wegweiser">{svg}</div>'
@@ -322,7 +335,7 @@ def seiten_einleitung():
             bloecke = [f'<div class="kapitelband">Einleitung · Teil {n}</div><h1>{html.escape(name)}</h1>'
                        f'<p class="platz">Noch nicht vorgelegt.</p>']
         inhalt.append((name, titel))
-        seiten.append('<section class="seite lesen">' + "\n".join(bloecke) + "</section>")
+        seiten += [f'<section class="seite lesen">{blk}</section>' for blk in bloecke]   # jedes Dokument auf neuer Seite
     uebersicht = EINLEITUNG / "00_uebersicht.md"    # Übersichtsseite mit dem Raster (Text T20.AB) vor Teil 1
     if uebersicht.exists():
         t, h = dokument_lesen(uebersicht, band="Einleitung · Übersicht")

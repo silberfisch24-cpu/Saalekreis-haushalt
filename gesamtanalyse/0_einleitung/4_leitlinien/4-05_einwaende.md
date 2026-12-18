@@ -1,6 +1,6 @@
 ---
-id: 3-05
-teil: "3"
+id: 4-05
+teil: "4"
 titel: Einwände gegen ein Konzept und Antworten
 status: Entwurf
 quellenstand: teilweise
@@ -37,10 +37,10 @@ Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jed
 **6.** Gemeinsam war den Erfolgen ein fester Pfad, bezifferte Maßnahmen, breiter Rückhalt und Controlling; wo das fehlte, hielt der Erfolg nicht (`analysen/konsolidierung_vergleich/BERICHT.md`).
 
 [^1]: Landkreis Vorpommern-Greifswald, Konzept zur Aufstellung des Haushaltssicherungskonzepts 2025, S. 103–106; HMdF Hessen, Zwischenbilanz Kommunaler Schutzschirm 2014, S. 20–21; LRH Sachsen-Anhalt, Zehn Impulse 2026 und Sonderbericht Tragfähigkeit 2026.
-[^2]: LVwA-Pressemitteilungen 2024–2026 (siehe 3-03, Fn. 2); LRH Sachsen-Anhalt, Jahresbericht 2022 Teil 3, S. 103; § 27 KomHVO LSA.
+[^2]: LVwA-Pressemitteilungen 2024–2026 (siehe 4-03, Fn. 2); LRH Sachsen-Anhalt, Jahresbericht 2022 Teil 3, S. 103; § 27 KomHVO LSA.
 [^3]: § 100 Abs. 3 KVG LSA; LVwA_GEN_HH2026 S. 3–4; B-05; B-11 (HH2027_T1 S. 47); LVwA Sachsen-Anhalt, PM 46/2026 (Mansfeld-Südharz) und Meldung 04.05.2026 (Halle).
 [^4]: LRH Sachsen-Anhalt, Jahresbericht 2023 Teil 3, S. 55–57 (Konto Zuschüsse an übrige Bereiche); Landkreis Vorpommern-Greifswald (wie Fn. 1), S. 102.
-[^5]: LVwA_GEN_HH2026 S. 3; C-11 (Annahmen Teil C); 3-04.
+[^5]: LVwA_GEN_HH2026 S. 3; C-11 (Annahmen Teil C); 4-04.
 [^6]: Hessischer Rechnungshof, Kreisfinanzbericht 2022, S. 41; HMdF Hessen (wie Fn. 1).
 
 </details>

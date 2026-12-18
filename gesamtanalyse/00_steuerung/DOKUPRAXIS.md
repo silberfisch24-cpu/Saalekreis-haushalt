@@ -141,3 +141,17 @@ Die Datenbasis ist mehrfach geprüft, die Texte ändern sich laufend. Bis zur En
 **Zwei Arten von Fußnoten:**
 - **Quellenfußnote** `[^qN]`: nur Fundstelle, kurz (z. B. „HH 2027 Teil 1, S. 120“). Im Druck fortlaufend nebeneinander in einer Zeile.
 - **Anmerkung** `[^N]`: erklärender Satz oder Rechenweg. Im Druck untereinander wie bisher.
+
+## 11 Steckbriefe und Kapitelanfänge in Teil D: nur Fußnoten, die der Leser braucht (Christian, 18.12.2026 07:30)
+
+Gilt für alle Steckbriefe und Kapitelanfänge in Teil D (aus dem Entwurf TH 05). Geht §6 und §7 vor, soweit sie Fußnoten in Teil D betreffen.
+
+**Fußnoten nur, wenn sie dem Leser etwas sagen.** Eine Anmerkung steht nur dort, wo sie das Verständnis ändert: eine Besonderheit (z. B. eine Umbuchung, ein Sondereffekt) oder der Rechenweg einer Zahl, die nicht direkt im Plan steht. Sie nennt dann die Berechnung selbst, nicht einen Ort, an dem man sie nachlesen kann. Keine Verweise auf andere Werkzeuge oder Auswertungen (z. B. Atlas, Gegencheck, Bericht eines anderen Teils) als Begründung.
+
+**Keine Fundstellen-Fußnoten für Rohdaten.** Zahlen aus Haushaltsplänen und Jahresabschlüssen bekommen im Lesetext keine eigene Fußnote. Ein Satz am Ende des Kapitelanfangs nennt die Grundlage für das ganze Kapitel (z. B. „Alle Zahlen aus den Haushaltsplänen 2021 bis 2027 und den Jahresabschlüssen; Rechenwege in den Anmerkungen“). Die Belegpflicht bleibt: Fundstellen stehen in `daten/<id>.json` und im Kopffeld `quellenstand`, nicht im Druck.
+
+**Kennzahlen nicht in den Kopf.** Der Kopfbanner trägt nur Titel, Rechtsbindung, Ampel und Hebel. Kennzahlen stehen im Befund, als eigene Grafik oder kurze Zeile dort, wo sie die Aussage tragen.
+
+**Kapitelanfang nach Umfang.** Der Kapitelanfang eines Teilhaushalts fasst die nachgeordneten Positionen zusammen (z. B. alle Kultureinrichtungen) und darf dafür zwei Seiten oder mehr haben; bei kleinen Teilhaushalten reicht weniger. Maßstab ist, dass ein Leser nach dem Kapitelanfang das Gesamtbild des Teilhaushalts kennt, ohne jeden Steckbrief zu lesen.
+
+Für die Einleitung (Teil 1–6) und die Teile A–C gilt weiter §10; ob §11 dort ebenfalls gilt, entscheidet Christian bei der Abnahme.

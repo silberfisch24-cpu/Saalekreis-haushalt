@@ -1,6 +1,6 @@
 ---
-id: 4-01
-teil: "4"
+id: 3-01
+teil: "3"
 titel: Mindestanforderungen an das Konsolidierungskonzept
 status: Entwurf
 quellenstand: original
@@ -13,7 +13,7 @@ Gesetz und Land legen zehn Mindestanforderungen an ein Konsolidierungskonzept fe
 
 ## Was fehlt
 
-Es fehlen das Konzept selbst (1), ein Ausgleichsjahr (2), bezifferte Maßnahmen (3), der Beschluss des Kreistags (4), eine dokumentierte Prüfung der Entgelte (7) und Berichte an den Kreistag (9). Begonnen sind Aufgabenkritik (5), Personalbemessung (6) und Kosten- und Leistungsrechnung (8). Die Ampel zeigt der Kapitelanfang (4-00), die Prüfliste mit Grundlagen steht unter „Weitere Details“.
+Es fehlen das Konzept selbst (1), ein Ausgleichsjahr (2), bezifferte Maßnahmen (3), der Beschluss des Kreistags (4), eine dokumentierte Prüfung der Entgelte (7) und Berichte an den Kreistag (9). Begonnen sind Aufgabenkritik (5), Personalbemessung (6) und Kosten- und Leistungsrechnung (8). Die Ampel zeigt der Kapitelanfang (3-00), die Prüfliste mit Grundlagen steht unter „Weitere Details“.
 
 <details><summary>Weitere Details</summary>
 

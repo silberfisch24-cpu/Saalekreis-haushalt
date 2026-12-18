@@ -12,8 +12,8 @@ Jedes der drei Ziele hat eine Prüfgröße, die in jedem Haushaltsplan und Jahre
 ## Die drei Ziele
 
 1. **Haushalt 2032 ausgeglichen.** Prüfgröße: ordentliches Ergebnis in Plan und Jahresabschluss. Das Ziel ist allein ein Ergebnis von mindestens 0 im Jahr 2032; zur Orientierung, ob der Weg trägt, dient ein Pfad in fünf gleichen Schritten, der keine Sparvorgabe je Jahr ist [M].[^2] Abstand heute: Plan 2027 −35,0 Mio. EUR[^q1]; 2032 nach Plan −54,6, nach korrigierter Planung −118,1 Mio. EUR [M].[^1]
-2. **Eigenkapital Ende 2032 nicht negativ.** Prüfgröße: Eigenkapital zum 31.12. in Plan und Jahresabschluss; da Überschuldung in keinem Jahr zulässig ist, gilt sie jährlich als „Eigenkapital ≥ 0“ (Begründung in Teil 4).[^3] Abstand heute: 162,8 Mio. EUR Ende 2025 nach Haushaltsresten [R]; wann es ohne Gegensteuern aufgezehrt ist, zeigt 1-00.
-3. **Kreisumlage so gering und so spät wie möglich, höchstens 10 Punkte über 2027.** Prüfgröße: Hebesätze in Punkten über den Sätzen 2027 von 39 % (Schlüsselzuweisungen), 41 % (Grundsteuern, Einkommen- und Umsatzsteueranteil) und 45 % (Gewerbesteuer)[^q2]. Abstand heute: 0 Punkte; die Lücke 2032 allein über die Umlage zu schließen, verlangte rund 36 Punkte [M].[^4] Die rechtliche Abwägung steht in Teil 4 (4-03).
+2. **Eigenkapital Ende 2032 nicht negativ.** Prüfgröße: Eigenkapital zum 31.12. in Plan und Jahresabschluss; da Überschuldung in keinem Jahr zulässig ist, gilt sie jährlich als „Eigenkapital ≥ 0“ (Begründung in Teil 3).[^3] Abstand heute: 162,8 Mio. EUR Ende 2025 nach Haushaltsresten [R]; wann es ohne Gegensteuern aufgezehrt ist, zeigt 1-00.
+3. **Kreisumlage so gering und so spät wie möglich, höchstens 10 Punkte über 2027.** Prüfgröße: Hebesätze in Punkten über den Sätzen 2027 von 39 % (Schlüsselzuweisungen), 41 % (Grundsteuern, Einkommen- und Umsatzsteueranteil) und 45 % (Gewerbesteuer)[^q2]. Abstand heute: 0 Punkte; die Lücke 2032 allein über die Umlage zu schließen, verlangte rund 36 Punkte [M].[^4] Die rechtliche Abwägung steht in Teil 3 (3-03).
 
 
 [^1]: Werte 2031/2032 nur als Fortschreibung des Plans bzw. korrigierte Planung (Annahmen in Teil 6) [M].

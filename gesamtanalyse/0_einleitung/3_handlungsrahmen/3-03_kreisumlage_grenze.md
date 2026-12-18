@@ -1,6 +1,6 @@
 ---
-id: 4-03
-teil: 4
+id: 3-03
+teil: 3
 titel: Kreisumlage – was das Recht erlaubt und wie belastbar „nie über 10 Punkte“ ist
 status: Entwurf
 massstab: [K2, K4, GG1, GG9]
@@ -11,7 +11,7 @@ quellenstand: teilweise
 
 Das Recht setzt der Kreisumlage keine feste Punktgrenze, sondern die Leistungsfähigkeit der Gemeinden: Höchstens 5 von 20 dürfen durch die Festsetzung im Neunjahresfenster unter drei ausgeglichene Jahre fallen.[^1] 10 Punkte auf einmal ab 2028 reißen diese Grenze 2030 mit 7 Gemeinden, dieselben 10 Punkte ab 2030 oder in Stufen bis 2032 halten sie ein [M]. „Nie über 10 Punkte“ ist eine politische Selbstbindung, die gegenüber den Gemeinden trägt und gegenüber der Aufsicht nur mit dem Nachweis, dass der Kreis zuerst seine Aufwandsseite ausschöpft [KI].
 
-![Je später die Erhöhung kommt, desto mehr Spielraum lässt das Gesetz](grafiken/4-03_1.svg)[^13]
+![Je später die Erhöhung kommt, desto mehr Spielraum lässt das Gesetz](grafiken/3-03_1.svg)[^13]
 
 ## Welche Grenzen das Recht setzt
 

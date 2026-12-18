@@ -50,9 +50,10 @@ ERLAUBT = {
 STATUS_OFFEN = "geplant"                   # nur im Register: Punkt geplant, Dokument fehlt noch
 NICHT_DURCHSUCHEN = {"00_steuerung", "01_inventar", "register", "qa", "werkzeuge"}
 KAPITELANFANG = "00_kapitelanfang.md"
+UEBERSICHT = ("0_einleitung/00_uebersicht.md", "0-00")   # Wegweiser vor Teil 1 (T20, 18.12.): wie ein Kapitelanfang, kein Punkt
 HORIZONT = 2032                            # Zielhorizont der Konsolidierung
-EINLEITUNG = {"1": "1_problemstellung", "2": "2_zielsetzung", "3": "3_leitlinien", "4": "4_handlungsrahmen",
-              "5": "5_grundprinzipien", "6": "6_grundannahmen"}         # Einleitungsteil 1–6 (Christian 17.12.2026)
+EINLEITUNG = {"1": "1_problemstellung", "2": "2_zielsetzung", "3": "3_handlungsrahmen", "4": "4_leitlinien",
+              "5": "5_grundprinzipien", "6": "6_grundannahmen"}         # Einleitungsteil 1–6 (Christian 17.12.; 3/4 getauscht 18.12.)
 REIHENFOLGE = "1234560ABCDEF"
 TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "AH": "anhang", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien",
                 "D": "D_einzelanalysen", "E": "E_querschnitt", "F": "F_gesamtdokument"}
@@ -137,6 +138,10 @@ def tote_verweise(ga):
 def pruefe_namen(rel, k, fehler):
     """Namensregeln aus AUFTRAEGE.md (T20.V Punkt 3)."""
     teil = als_text(k.get("teil"))
+    if rel.as_posix() == UEBERSICHT[0]:
+        if als_text(k.get("id")) != UEBERSICHT[1] or teil != "0":
+            fehler.append(f"{rel}: Übersicht der Einleitung braucht id `{UEBERSICHT[1]}` und teil `0`")
+        return
     soll = TEILE_ORDNER.get(teil)
     if soll and not rel.as_posix().startswith(soll + "/"):
         fehler.append(f"{rel}: teil {teil} gehört nach `{soll}/`")
@@ -162,7 +167,7 @@ def ist_anhang(k):
 
 
 def ist_kapitelanfang(rel):
-    return rel.name == KAPITELANFANG
+    return rel.name == KAPITELANFANG or rel.as_posix() == UEBERSICHT[0]
 
 
 def kapitel_id(rel, teil):
@@ -311,7 +316,7 @@ def baue(ga=GA):
         z = punkte[pid]
         return (REIHENFOLGE.find(z["teil"]) if z["teil"] and z["teil"] in REIHENFOLGE else 99, z["th"], z["produkt"], pid)
     zeilen = [punkte[i] for i in sorted(punkte, key=sortkey)]
-    kap = [kapitel[i] for i in sorted(kapitel, key=lambda i: (kapitel[i]["teil"] == "AH",
+    kap = [kapitel[i] for i in sorted(kapitel, key=lambda i: (i != UEBERSICHT[1], kapitel[i]["teil"] == "AH",
                                                               REIHENFOLGE.find(kapitel[i]["teil"][:1] or "-"), i))]
     fehler += fremde_in_grafiken(ga) + pruefe_th_ordner(ga) + tote_verweise(ga)
     return zeilen, kap, fragen, fehler, hinweise

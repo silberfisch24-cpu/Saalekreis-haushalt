@@ -1,7 +1,7 @@
 ---
-id: 3-00
-teil: "3"
-titel: Teil 3 – Leitlinien und Good Governance
+id: 4-00
+teil: "4"
+titel: Teil 4 – Leitlinien und Good Governance
 status: Entwurf
 quellenstand: teilweise
 ---
@@ -12,9 +12,9 @@ Das Gesetz verlangt ein Konsolidierungskonzept mit festem Ausgleichsjahr und bez
 
 ## Worum es geht
 
-Teil 3 ordnet in drei Stufen, was der Kreis muss, was das Land erwartet und was sich anderswo bewährt hat (3-01). Daraus folgen Leitlinien für die Haushaltsführung (3-02), die Steuerung (3-03) und Leistungen mit Rechtsanspruch (3-04); 3-05 beantwortet Einwände gegen das Konzept selbst. Die Kürzel in Klammern sind die Prüfmaßstäbe, an denen jeder Steckbrief gemessen wird: GG gute Haushaltsführung, K Lehren aus der Konsolidierung anderer Kommunen, S Steuerung, L Leistungen mit Rechtsanspruch. Die Liste aller Kürzel steht unter „Weitere Details“. Die Recherche, aus der die Leitlinien abgeleitet sind, zeigt [Anhang 1](../../anhang/AH-01_recherche.md).
+Teil 4 ordnet in drei Stufen, was der Kreis muss, was das Land erwartet und was sich anderswo bewährt hat (4-01). Daraus folgen Leitlinien für die Haushaltsführung (4-02), die Steuerung (4-03) und Leistungen mit Rechtsanspruch (4-04); 4-05 beantwortet Einwände gegen das Konzept selbst. Die Kürzel in Klammern sind die Prüfmaßstäbe, an denen jeder Steckbrief gemessen wird: GG gute Haushaltsführung, K Lehren aus der Konsolidierung anderer Kommunen, S Steuerung, L Leistungen mit Rechtsanspruch. Die Liste aller Kürzel steht unter „Weitere Details“. Die Recherche, aus der die Leitlinien abgeleitet sind, zeigt [Anhang 1](../../anhang/AH-01_recherche.md).
 
-![Je verbindlicher die Stelle, desto klarer die Forderung nach Konzept, Zahl, Beschluss und Bericht](grafiken/3-00_1.svg)[^q1]
+![Je verbindlicher die Stelle, desto klarer die Forderung nach Konzept, Zahl, Beschluss und Bericht](grafiken/4-00_1.svg)[^q1]
 
 <details><summary>Weitere Details</summary>
 
@@ -37,10 +37,10 @@ Die Kürzel sind festgelegt in `gesamtanalyse/0_massstab/MASSSTAB.md`; dort steh
 ### Belege
 
 - Gesetz: § 98–100 KVG LSA, § 20, § 26 KomHVO (Wortlaut über Thread R).
-- Land: MI-Hinweise HKK 2024/2026; Pressemitteilungen des Landesverwaltungsamts zu 16 Haushaltsgenehmigungen 2024–2026; Landesrechnungshof Jahresberichte 2020–2024 Teil 3, Impulse 2026.
-- Anderswo: Rechnungshöfe Hessen, Niedersachsen, Sachsen, Rheinland-Pfalz; Kreise und Städte laut 3-02 bis 3-04.
+- Land: MI-Hinweise HKK 2024/2026; Pressemitteilungen des Landesverwaltungsamts zu 16 Haushaltsgenehmigungen 2024–2026; Landesrechnungshof Jahresberichte 2020–2024 Teil 4, Impulse 2026.
+- Anderswo: Rechnungshöfe Hessen, Niedersachsen, Sachsen, Rheinland-Pfalz; Kreise und Städte laut 4-02 bis 4-04.
 
 
-[^q1]: KVG LSA, KomHVO, MI-Hinweise HKK, LVwA-Genehmigungen 2024–2026, Landesrechnungshof Sachsen-Anhalt; Praxis anderer Kreise laut 3-02 bis 3-04; Einstufung [E].
+[^q1]: KVG LSA, KomHVO, MI-Hinweise HKK, LVwA-Genehmigungen 2024–2026, Landesrechnungshof Sachsen-Anhalt; Praxis anderer Kreise laut 4-02 bis 4-04; Einstufung [E].
 
 </details>

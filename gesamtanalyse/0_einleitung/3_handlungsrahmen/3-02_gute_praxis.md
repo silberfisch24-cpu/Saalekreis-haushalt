@@ -1,6 +1,6 @@
 ---
-id: 4-02
-teil: "4"
+id: 3-02
+teil: "3"
 titel: Gute Praxis über das Minimum hinaus
 status: Entwurf
 quellenstand: teilweise
@@ -46,6 +46,6 @@ Kommunen, die ihre Haushalte tatsächlich ausgeglichen haben, taten mehr als das
 [^7]: Bezirksamt Steglitz-Zehlendorf, Nachtrag Haushaltskonsolidierungskonzept Hilfen zur Erziehung, 16.02.2026, S. 9–13.
 [^8]: HMdF Hessen (wie Fn. 2), S. 20–21; LVwA Sachsen-Anhalt, Meldung 04.05.2026 (Halle).
 [^9]: § 78e Abs. 3 SGB VIII; `analysen/rahmenvertraege/BERICHT.md`.
-[^10]: LVwA_GEN_HH2026 S. 6 (Verpflichtungsermächtigungen nur bei Unabweisbarkeit oder hoher Förderquote); 3-02 Leitlinie 10.
+[^10]: LVwA_GEN_HH2026 S. 6 (Verpflichtungsermächtigungen nur bei Unabweisbarkeit oder hoher Förderquote); 4-02 Leitlinie 10.
 
 </details>

@@ -11,7 +11,7 @@ Wie stark ein Posten sinken kann, hängt an zwei Dingen: wie fest das Recht ihn 
 
 ## Worum es geht
 
-Teil 5 legt fest, nach welchen Regeln jeder Punkt in Teil D bewertet wird, damit Hebel vergleichbar sind und sich addieren lassen. Die Regeln selbst stehen in den Grundprinzipien GP1–GP6, die drei Stufen der Rechtsbindung in ihrer eigenen Definition. Warum diese Regeln gelten, belegen die Leitlinien in Teil 3 mit den Kürzeln GG, K, S und L.
+Teil 5 legt fest, nach welchen Regeln jeder Punkt in Teil D bewertet wird, damit Hebel vergleichbar sind und sich addieren lassen. Die Regeln selbst stehen in den Grundprinzipien GP1–GP6, die drei Stufen der Rechtsbindung in ihrer eigenen Definition. Warum diese Regeln gelten, belegen die Leitlinien in Teil 4 mit den Kürzeln GG, K, S und L.
 
 ![Schnell wirkt nur, was weder Gesetz noch Arbeitsvertrag bindet](grafiken/5-00_1.svg)[^1]
 

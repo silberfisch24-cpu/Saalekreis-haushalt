@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""T24 – Daten und Grafik für Abschnitt 4-03 „Kreisumlage: rechtliche Grenze und Belastbarkeit der Gemeinden“
-(Einleitungsteil der Gesamtanalyse, Teil 4 Handlungsrahmen).
+"""T24 – Daten und Grafik für Abschnitt 3-03 „Kreisumlage: rechtliche Grenze und Belastbarkeit der Gemeinden“
+(Einleitungsteil der Gesamtanalyse, Teil 3 Handlungsrahmen).
 
 Rechnet die Belastungsgrenze nach § 99 Abs. 3 Satz 4–6 KVG LSA (Neunjahrestest) und die Gleichrang-Lage für
 Hebesatzerhöhungen von 0, 5 und 10 Punkten ab 2028. Alle Eingangswerte kommen aus Originaldokumenten bzw. aus
@@ -13,9 +13,9 @@ der DB und gemergten Ausgaben (kein Abtippen):
   - Wert eines Hebesatzpunkts 2028–2032: Teil 6 Grundannahmen, daten/6-ZAHLEN.json, Szenario a (T19);
     solange 6-ZAHLEN.json nicht auf main liegt, gelten die Konstanten PUNKTWERT_6 (werden gegengeprüft)
 
-Annahmen [A] und Modellrechnungen [M] stehen in daten/4-03.json unter "annahmen".
-Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_4-03.py
-Schreibt: gesamtanalyse/0_einleitung/4_handlungsrahmen/{daten/4-03.json, grafiken/4-03_1.svg}
+Annahmen [A] und Modellrechnungen [M] stehen in daten/3-03.json unter "annahmen".
+Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_3-03.py
+Schreibt: gesamtanalyse/0_einleitung/3_handlungsrahmen/{daten/3-03.json, grafiken/3-03_1.svg}
 """
 import csv
 import json
@@ -29,7 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import grafik as g  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-ZIEL = ROOT / "gesamtanalyse" / "0_einleitung" / "4_handlungsrahmen"
+ZIEL = ROOT / "gesamtanalyse" / "0_einleitung" / "3_handlungsrahmen"
 DB = ROOT / "db" / "haushalt.sqlite"
 T7 = ROOT / "analysen" / "leuna_kreisumlage"
 C01 = ROOT / "gesamtanalyse" / "C_risiken_szenarien" / "daten" / "C-01.json"
@@ -38,7 +38,7 @@ ZAHLEN_6 = ROOT / "gesamtanalyse" / "0_einleitung" / "6_grundannahmen" / "daten"
 # Mio. EUR je Hebesatzpunkt, Szenario a (Einnahmen wie bisher), aus 6-ZAHLEN.json (T19) übernommen
 PUNKTWERT_6 = {2028: 2.56, 2029: 2.66, 2030: 3.02, 2031: 3.14, 2032: 3.26}
 PDF_2026_ANH2 = ROOT / "raw" / "pdf" / "2026_Beschluss_Anl3-Anh2_Saldo-lfd-Verwaltungstaetigkeit.pdf"
-SKRIPT = "gesamtanalyse/werkzeuge/erzeuge_4-03.py"
+SKRIPT = "gesamtanalyse/werkzeuge/erzeuge_3-03.py"
 
 # Erhöhungspfade: Jahr → Punkte über dem Satz 2027 (gilt ab diesem Jahr, bis der nächste Eintrag greift)
 PFADE = {
@@ -303,7 +303,7 @@ def main():
     if FEHLER:
         print("FEHLER:\n  " + "\n  ".join(FEHLER))
         sys.exit(1)
-    g.speichere(ZIEL, "4-03", daten, svg, erzeugt_von=SKRIPT)
+    g.speichere(ZIEL, "3-03", daten, svg, erzeugt_von=SKRIPT)
     print(json.dumps({"test": {v: {p: [(e["jahr"], e["unter_3"], e["ohne_ausgleich"]) for e in r]
                                    for p, r in t.items()} for v, t in test.items()},
                       "gleichrang": gleichrang, "kreis_2028": kreis_2028, "guete": guete,

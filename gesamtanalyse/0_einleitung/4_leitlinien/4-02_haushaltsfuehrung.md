@@ -1,6 +1,6 @@
 ---
-id: 3-02
-teil: "3"
+id: 4-02
+teil: "4"
 titel: Gute Haushaltsführung
 status: Entwurf
 quellenstand: teilweise

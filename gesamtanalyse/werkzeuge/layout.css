@@ -76,3 +76,15 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .inhalt{list-style:none;padding-left:0}
 .inhalt li{margin-bottom:1.5mm}
 .inhalt ul{margin-top:1mm;font-weight:400}
+.wegweiser{width:95mm;margin:1mm 0 3mm}
+.wegweiser svg{display:block;width:100%;height:auto}
+
+.beispiel{background:#eef1f0;border-left:3px solid #6e7b77;padding:6px 10px;margin:8px 0;font-size:0.92em}
+
+/* Lesefassung 18.12.2026: jedes Dokument eigene Seite, Fußnoten am unteren Seitenrand */
+.seite.lesen{min-height:262mm}
+.lesedok{display:flex;flex-direction:column;flex:1;margin:0}
+.lesedok h1.dok{border-top:0;padding-top:0;margin-top:2mm}
+.fuss.lesen{margin-top:auto;padding-top:2mm}
+.wegweiser{width:110mm}
+.seite.lesen figure svg{max-height:85mm}

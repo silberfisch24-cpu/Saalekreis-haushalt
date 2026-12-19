@@ -1,0 +1,356 @@
+{
+ "id": "6-ANHANG",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_6.py",
+ "bezug_b1_a": {
+  "erg_2032": -118.08,
+  "ek_2032": -353.45,
+  "ek_negativ_ab": 2029
+ },
+ "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert",
+ "empfindlichkeit": [
+  {
+   "annahme": 4,
+   "variante": "Personal wächst 1 Prozentpunkt schneller",
+   "erg_2032": -123.61,
+   "ek_2032": -368.54,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -5.54,
+   "delta_ek_2032": -15.09
+  },
+  {
+   "annahme": 4,
+   "variante": "Personal wächst 1 Prozentpunkt langsamer",
+   "erg_2032": -112.74,
+   "ek_2032": -338.75,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": 5.34,
+   "delta_ek_2032": 14.71
+  },
+  {
+   "annahme": 4,
+   "variante": "Jugendhilfe (TH 07) wächst 1 Prozentpunkt schneller",
+   "erg_2032": -122.56,
+   "ek_2032": -365.47,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -4.48,
+   "delta_ek_2032": -12.02
+  },
+  {
+   "annahme": 4,
+   "variante": "Jugendhilfe (TH 07) wächst 1 Prozentpunkt langsamer",
+   "erg_2032": -113.76,
+   "ek_2032": -341.73,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": 4.32,
+   "delta_ek_2032": 11.72
+  },
+  {
+   "annahme": 4,
+   "variante": "Soziales (TH 06) wächst 1 Prozentpunkt schneller",
+   "erg_2032": -120.68,
+   "ek_2032": -360.34,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -2.61,
+   "delta_ek_2032": -6.89
+  },
+  {
+   "annahme": 4,
+   "variante": "alle drei Blöcke 1 Prozentpunkt schneller",
+   "erg_2032": -130.7,
+   "ek_2032": -387.45,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -12.62,
+   "delta_ek_2032": -33.99
+  },
+  {
+   "annahme": 4,
+   "variante": "alle drei Blöcke 1 Prozentpunkt langsamer",
+   "erg_2032": -105.91,
+   "ek_2032": -320.31,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": 12.17,
+   "delta_ek_2032": 33.14
+  },
+  {
+   "annahme": 4,
+   "variante": "Trendbasis 2021–2025 statt 2020–2025",
+   "erg_2032": -136.61,
+   "ek_2032": -403.19,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -18.53,
+   "delta_ek_2032": -49.74
+  },
+  {
+   "annahme": 4,
+   "variante": "übrige Bereiche wie Plan statt Trend",
+   "erg_2032": -95.67,
+   "ek_2032": -266.73,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": 22.41,
+   "delta_ek_2032": 86.72
+  },
+  {
+   "annahme": 5,
+   "variante": "Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer",
+   "erg_2032": -126.67,
+   "ek_2032": -378.49,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -8.59,
+   "delta_ek_2032": -25.04
+  },
+  {
+   "annahme": 5,
+   "variante": "Einnahmen c: wie b, übrige Gemeinden −5 %",
+   "erg_2032": -133.18,
+   "ek_2032": -406.82,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -15.1,
+   "delta_ek_2032": -53.37
+  },
+  {
+   "annahme": 6,
+   "variante": "Kreisumlage Leuna ab 2030 5 Mio. höher",
+   "erg_2032": -112.77,
+   "ek_2032": -338.0,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": 5.3,
+   "delta_ek_2032": 15.45
+  },
+  {
+   "annahme": 6,
+   "variante": "Kreisumlage Leuna ab 2030 5 Mio. niedriger",
+   "erg_2032": -123.38,
+   "ek_2032": -368.91,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -5.3,
+   "delta_ek_2032": -15.45
+  },
+  {
+   "annahme": 6,
+   "variante": "Kreisumlage Leuna 2028 nach Leunas eigenem Plan",
+   "erg_2032": -118.32,
+   "ek_2032": -361.84,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -0.24,
+   "delta_ek_2032": -8.39
+  },
+  {
+   "annahme": 7,
+   "variante": "Gebühren steigen jährlich um 2 % statt konstant",
+   "erg_2032": -117.22,
+   "ek_2032": -350.92,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": 0.86,
+   "delta_ek_2032": 2.54
+  },
+  {
+   "annahme": 11,
+   "variante": "Kassenkreditzins 5 % statt 3 %",
+   "erg_2032": -121.06,
+   "ek_2032": -359.88,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": -2.99,
+   "delta_ek_2032": -6.43
+  },
+  {
+   "annahme": 11,
+   "variante": "Kassenkreditzins 2 % statt 3 %",
+   "erg_2032": -116.64,
+   "ek_2032": -350.32,
+   "ek_negativ_ab": 2029,
+   "delta_erg_2032": 1.44,
+   "delta_ek_2032": 3.13
+  }
+ ],
+ "trend_pct": {
+  "PERS": 5.92,
+  "NS07": 7.4,
+  "NS06": 8.75
+ },
+ "trend_uebrige_mio_je_jahr": -4.5,
+ "trend_2021_2025_pct": {
+  "PERS": 6.46,
+  "NS07": 7.26,
+  "NS06": 13.22
+ },
+ "rueckrechnung_trend_2020_2023_auf_2025": {
+  "Personal": {
+   "trend_2020_2023_pct": 4.48,
+   "prognose_2025": 68.89,
+   "ist_2025": 73.8,
+   "fehler_mio": -4.91,
+   "wachstum_ist_2023_2025_pct": 8.13
+  },
+  "Jugendhilfe TH 07": {
+   "trend_2020_2023_pct": 5.12,
+   "prognose_2025": 46.75,
+   "ist_2025": 52.04,
+   "fehler_mio": -5.29,
+   "wachstum_ist_2023_2025_pct": 10.91
+  },
+  "Soziales TH 06": {
+   "trend_2020_2023_pct": 4.6,
+   "prognose_2025": 25.01,
+   "ist_2025": 30.38,
+   "fehler_mio": -5.37,
+   "wachstum_ist_2023_2025_pct": 15.29
+  },
+  "summe_fehler_mio": -15.57
+ },
+ "bloecke_ist": {
+  "2020": {
+   "PERS": 55.35,
+   "NS07": -36.43,
+   "NS06": -19.98,
+   "NSR": -25.98,
+   "Z10X": 148.46,
+   "P10": 0.0
+  },
+  "2021": {
+   "PERS": 57.45,
+   "NS07": -39.32,
+   "NS06": -18.49,
+   "NSR": -27.64,
+   "Z10X": 148.7,
+   "P10": 0.0
+  },
+  "2022": {
+   "PERS": 60.74,
+   "NS07": -38.96,
+   "NS06": -21.18,
+   "NSR": -28.61,
+   "Z10X": NaN,
+   "P10": 0.0
+  },
+  "2023": {
+   "PERS": 63.12,
+   "NS07": -42.31,
+   "NS06": -22.86,
+   "NSR": -30.07,
+   "Z10X": 157.13,
+   "P10": 0.0
+  },
+  "2024": {
+   "PERS": 68.39,
+   "NS07": -45.62,
+   "NS06": -26.25,
+   "NSR": -39.02,
+   "Z10X": 184.77,
+   "P10": 0.0
+  },
+  "2025": {
+   "PERS": 73.8,
+   "NS07": -52.04,
+   "NS06": -30.38,
+   "NSR": -48.46,
+   "Z10X": 233.39,
+   "P10": 0.0
+  }
+ },
+ "belege_bloecke": [
+  "HH2022_HP S. 262",
+  "HH2022_HP S. 266",
+  "HH2022_HP S. 270",
+  "HH2022_HP S. 276",
+  "HH2022_HP S. 280",
+  "HH2022_HP S. 286",
+  "HH2022_HP S. 291",
+  "HH2022_HP S. 294",
+  "HH2022_HP S. 299",
+  "HH2022_HP S. 302",
+  "HH2023_HP S. 262",
+  "HH2023_HP S. 284",
+  "HH2023_HP S. 320",
+  "HH2023_HP S. 350",
+  "HH2023_HP S. 488",
+  "HH2023_HP S. 518",
+  "HH2023_HP S. 601",
+  "HH2023_HP S. 646",
+  "HH2023_HP S. 679",
+  "HH2023_HP S. 724",
+  "HH2027_T1 S. 282",
+  "HH2027_T1 S. 304",
+  "HH2027_T1 S. 350",
+  "HH2027_T1 S. 370",
+  "HH2027_T1 S. 495",
+  "HH2027_T1 S. 536",
+  "HH2027_T1 S. 623",
+  "HH2027_T1 S. 678",
+  "HH2027_T1 S. 709",
+  "HH2027_T1 S. 762"
+ ],
+ "fehlbetrag_2027_plan": -35.02,
+ "ausgleichspfad": {
+  "2027": -35.02,
+  "2028": -28.02,
+  "2029": -21.01,
+  "2030": -14.01,
+  "2031": -7.0,
+  "2032": -0.0
+ },
+ "leuna_ku_reihe": {
+  "2019": 29.66,
+  "2020": 25.66,
+  "2021": 21.54,
+  "2022": 26.83,
+  "2023": 10.11,
+  "2024": 28.52,
+  "2025": 85.91,
+  "2026": 13.68,
+  "2027": 30.57
+ },
+ "leuna_ku_2028": 12.6,
+ "leuna_ku_2028_leunaplan": 5.15,
+ "leuna_ku_2029": 12.34,
+ "leuna_ku_ab2030": 23.32,
+ "leuna_minus_b": 8.1,
+ "uebrige_wachstum_pct": 4.69,
+ "gebuehren_basis_2027": 8.23,
+ "stellen": {
+  "2020": {
+   "stellen": 906.6,
+   "besetzt": 819.0
+  },
+  "2022": {
+   "stellen": 932.2,
+   "besetzt": 824.3
+  },
+  "2025": {
+   "stellen": 1002.5,
+   "besetzt": 858.8
+  },
+  "2027": {
+   "stellen": 1021.6,
+   "besetzt": 920.6
+  }
+ },
+ "stellen_2027_ueber_2022": 89.4,
+ "abgaenge_je_jahr_bei_4pct": 36.8,
+ "zins_b1_a": {
+  "2028": 0.0,
+  "2029": 0.66,
+  "2030": 1.63,
+  "2031": 2.73,
+  "2032": 4.22
+ },
+ "basis_echte_pflicht_2027": 27.09,
+ "echte_pflicht_produkte": 22,
+ "eigenkapital_ende_2025": 168.4965,
+ "haushaltsreste_2025": 5.6574,
+ "umlagegrundlagen_2027": 287.33,
+ "mio_je_hebesatzpunkt_b1_a": {
+  "2028": 2.56,
+  "2029": 2.66,
+  "2030": 3.02,
+  "2031": 3.14,
+  "2032": 3.26
+ },
+ "belege": {
+  "eigenkapital_ende_2025": "HH2027_T1 S. 22",
+  "haushaltsreste_2025": "HH2027_T1 S. 92",
+  "umlagegrundlagen_2027": "HH2027_ANL3 S. 3",
+  "stellen": "HH2025_T1 S. 33; HH2027_T1 S. 38",
+  "leuna_ku_2028": "Schreiben der Kreisverwaltung vom 07.12.2026",
+  "leuna_ku_2029": "Haushaltsplanung Stadt Leuna (Steuerjahr 2027)"
+ }
+}

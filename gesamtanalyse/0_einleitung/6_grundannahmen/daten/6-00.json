@@ -7,150 +7,42 @@
   "ek_negativ_ab": 2029
  },
  "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert",
- "empfindlichkeit": [
+ "fuenf_annahmen": [
   {
-   "annahme": 4,
-   "variante": "Personal wächst 1 Prozentpunkt schneller",
-   "erg_2032": -123.61,
-   "ek_2032": -368.54,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -5.54,
-   "delta_ek_2032": -15.09
+   "name": "Kostenwachstum insgesamt",
+   "spanne": "Personal, Jugend, Soziales je ±1 Prozentpunkt",
+   "schlecht": -12.62,
+   "gut": 12.17
   },
   {
-   "annahme": 4,
-   "variante": "Personal wächst 1 Prozentpunkt langsamer",
-   "erg_2032": -112.74,
-   "ek_2032": -338.75,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": 5.34,
-   "delta_ek_2032": 14.71
+   "name": "Einnahmeentwicklung",
+   "spanne": "Leuna −20 Mio. Gewerbesteuer, übrige Gemeinden −5 %",
+   "schlecht": -15.1,
+   "gut": null
   },
   {
-   "annahme": 4,
-   "variante": "Jugendhilfe (TH 07) wächst 1 Prozentpunkt schneller",
-   "erg_2032": -122.56,
-   "ek_2032": -365.47,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -4.48,
-   "delta_ek_2032": -12.02
+   "name": "Kreisumlage aus Leuna ab 2030",
+   "spanne": "5 Mio. EUR weniger / mehr als 23,3 Mio. EUR",
+   "schlecht": -5.3,
+   "gut": 5.3
   },
   {
-   "annahme": 4,
-   "variante": "Soziales (TH 06) wächst 1 Prozentpunkt schneller",
-   "erg_2032": -120.68,
-   "ek_2032": -360.34,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -2.61,
-   "delta_ek_2032": -6.89
+   "name": "Jugendhilfe",
+   "spanne": "1 Prozentpunkt mehr / weniger Wachstum",
+   "schlecht": -4.48,
+   "gut": 4.32
   },
   {
-   "annahme": 4,
-   "variante": "alle drei Blöcke 1 Prozentpunkt schneller",
-   "erg_2032": -130.7,
-   "ek_2032": -387.45,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -12.62,
-   "delta_ek_2032": -33.99
-  },
-  {
-   "annahme": 4,
-   "variante": "alle drei Blöcke 1 Prozentpunkt langsamer",
-   "erg_2032": -105.91,
-   "ek_2032": -320.31,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": 12.17,
-   "delta_ek_2032": 33.14
-  },
-  {
-   "annahme": 4,
-   "variante": "Trendbasis 2021–2025 statt 2020–2025",
-   "erg_2032": -136.61,
-   "ek_2032": -403.19,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -18.53,
-   "delta_ek_2032": -49.74
-  },
-  {
-   "annahme": 4,
-   "variante": "übrige Bereiche wie Plan statt Trend",
-   "erg_2032": -95.67,
-   "ek_2032": -266.73,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": 22.41,
-   "delta_ek_2032": 86.72
-  },
-  {
-   "annahme": 5,
-   "variante": "Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer",
-   "erg_2032": -126.67,
-   "ek_2032": -378.49,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -8.59,
-   "delta_ek_2032": -25.04
-  },
-  {
-   "annahme": 5,
-   "variante": "Einnahmen c: wie b, übrige Gemeinden −5 %",
-   "erg_2032": -133.18,
-   "ek_2032": -406.82,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -15.1,
-   "delta_ek_2032": -53.37
-  },
-  {
-   "annahme": 6,
-   "variante": "Kreisumlage Leuna ab 2030 5 Mio. höher",
-   "erg_2032": -112.77,
-   "ek_2032": -338.0,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": 5.3,
-   "delta_ek_2032": 15.45
-  },
-  {
-   "annahme": 6,
-   "variante": "Kreisumlage Leuna ab 2030 5 Mio. niedriger",
-   "erg_2032": -123.38,
-   "ek_2032": -368.91,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -5.3,
-   "delta_ek_2032": -15.45
-  },
-  {
-   "annahme": 6,
-   "variante": "Kreisumlage Leuna 2028 nach Leunas eigenem Plan",
-   "erg_2032": -118.32,
-   "ek_2032": -361.84,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -0.24,
-   "delta_ek_2032": -8.39
-  },
-  {
-   "annahme": 7,
-   "variante": "Gebühren steigen jährlich um 2 % statt konstant",
-   "erg_2032": -117.22,
-   "ek_2032": -350.92,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": 0.86,
-   "delta_ek_2032": 2.54
-  },
-  {
-   "annahme": 11,
-   "variante": "Kassenkreditzins 5 % statt 3 %",
-   "erg_2032": -121.06,
-   "ek_2032": -359.88,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": -2.99,
-   "delta_ek_2032": -6.43
-  },
-  {
-   "annahme": 11,
-   "variante": "Kassenkreditzins 2 % statt 3 %",
-   "erg_2032": -116.64,
-   "ek_2032": -350.32,
-   "ek_negativ_ab": 2029,
-   "delta_erg_2032": 1.44,
-   "delta_ek_2032": 3.13
+   "name": "Zins für Kassenkredite",
+   "spanne": "5 % / 2 % statt 3 %",
+   "schlecht": -2.99,
+   "gut": 1.44
   }
- ]
+ ],
+ "ek_negativ_ab_in_allen_varianten": [
+  2029
+ ],
+ "uebrige_bereiche_nach_plan": 22.41,
+ "trendbasis_2021_2025": -18.53,
+ "einnahmen_b": -8.59
 }

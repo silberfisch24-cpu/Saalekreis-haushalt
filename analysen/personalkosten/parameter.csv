@@ -1,6 +1,6 @@
-# Parameter Personalkostenmodell T25. art: F = Fakt mit Beleg im Haushalt, W = Web-Suchauszug (T25.R bestätigt im Original), S = Schätzung T25
+# Parameter Personalkostenmodell T25. Tabellenwerte je Gruppe/Stufe: daten/tarif_jahresmittel_2020-2026.csv. art: F = Fakt mit Beleg im Haushalt, W = Web-Suchauszug (T25.R bestätigt im Original), S = Schätzung T25
 parameter;gilt_ab;wert;einheit;art;quelle
-tarif_tvoed;2021-04-01;1.4;prozent;W;Tarifeinigung TVöD VKA 25.10.2020 (Suchauszug, Original über T25.R)
+tarif_tvoed;2021-04-01;1.4;prozent;F;Tabelle TVöD VKA 2021 (T25.R, Parameter P02; Mindestbetrag 50 EUR wirkt in daten/tarif_jahresmittel)
 tarif_tvoed;2022-04-01;1.8;prozent;F;HH2022_HP S. 39
 tarif_tvoed;2024-03-01;11.5;prozent;F;HH2024_KF S. 32 (Durchschnitt für die Beschäftigtenstruktur des Kreises, 200 EUR Sockel + 5,5 %)
 tarif_tvoed;2025-04-01;3.0;prozent;F;HH2026_T1 S. 33
@@ -10,34 +10,4 @@ versorgungsumlage_satz;2021-01-01;48;prozent;F;HH2021_T1 S. 40
 versorgungsumlage_satz;2022-01-01;52;prozent;F;HH2021_T1 S. 40 (+4 Punkte); HH2022_HP S. 39
 versorgungsumlage_satz;2030-01-01;60;prozent;F;HH2021_T1 S. 40 (Ziel schrittweise bis 2030)
 jahresfaktor_monate;2025-01-01;12.75;monatsentgelte;S;12 Monate + Jahressonderzahlung (Mittel der Gruppen, T25-Schätzung)
-# Entgelttabelle TVöD VKA (Anlage A) und SuE (Anlage C) ab 01.04.2025, Stufe 3, Monat in EUR: Gewichte für den Gruppenmix
-tabelle_stufe3_E15;2025-04-01;6453.36;eur_monat;W;TVöD VKA ab 01.04.2025 (Suchauszug HTW Berlin/ELK Württemberg)
-tabelle_stufe3_E14;2025-04-01;5928.03;eur_monat;W;dto.
-tabelle_stufe3_E13;2025-04-01;5554.35;eur_monat;W;dto.
-tabelle_stufe3_E12;2025-04-01;5213.52;eur_monat;W;dto.
-tabelle_stufe3_E11;2025-04-01;4908.59;eur_monat;W;dto.
-tabelle_stufe3_E10;2025-04-01;4664.10;eur_monat;W;dto.
-tabelle_stufe3_E9c;2025-04-01;4469.61;eur_monat;W;dto.
-tabelle_stufe3_E9b;2025-04-01;4089.07;eur_monat;W;dto.
-tabelle_stufe3_E9a;2025-04-01;3986.06;eur_monat;W;dto.
-tabelle_stufe3_E8;2025-04-01;3738.68;eur_monat;W;dto.
-tabelle_stufe3_E7;2025-04-01;3582.38;eur_monat;W;dto.
-tabelle_stufe3_E6;2025-04-01;3482.94;eur_monat;W;dto.
-tabelle_stufe3_E5;2025-04-01;3355.11;eur_monat;W;dto.
-tabelle_stufe3_E4;2025-04-01;3263.75;eur_monat;W;dto.
-tabelle_stufe3_E3;2025-04-01;3127.99;eur_monat;W;dto.
-tabelle_stufe3_E2;2025-04-01;2944.67;eur_monat;W;dto.
-tabelle_stufe3_E1;2025-04-01;2540.55;eur_monat;W;dto.
-tabelle_stufe3_S2;2025-04-01;3036.64;eur_monat;W;TVöD SuE VKA ab 01.04.2025 (Suchauszug ELK Württemberg Anlage 2a)
-tabelle_stufe3_S3;2025-04-01;3410.78;eur_monat;W;dto.
-tabelle_stufe3_S4;2025-04-01;3597.33;eur_monat;W;dto.
-tabelle_stufe3_S8a;2025-04-01;3868.50;eur_monat;W;dto.
-tabelle_stufe3_S8b;2025-04-01;3980.49;eur_monat;W;dto.
-tabelle_stufe3_S9;2025-04-01;4053.20;eur_monat;W;dto.
-tabelle_stufe3_S11a;2025-04-01;4174.59;eur_monat;W;dto.
-tabelle_stufe3_S11b;2025-04-01;4249.15;eur_monat;W;dto.
-tabelle_stufe3_S12;2025-04-01;4465.71;eur_monat;W;dto.
-tabelle_stufe3_S14;2025-04-01;4554.71;eur_monat;W;dto.
-tabelle_stufe3_S15;2025-04-01;4564.08;eur_monat;W;dto.
-tabelle_stufe3_S17;2025-04-01;4998.73;eur_monat;W;dto.
 ost_angleichung_faktor_2021_2025;2021-01-01;1.008;faktor;S;Arbeitszeit Ost 40→39 h (HH2022_HP S. 39) und Jahressonderzahlung Ost 94→100 % (HH2021_T1 S. 39); Wirkung T25-Schätzung

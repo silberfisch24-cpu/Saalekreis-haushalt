@@ -1,7 +1,13 @@
-baustein;faktor;anteil_log_proz;art;beleg
-Anstieg Sachkonto 501200 (Ist);1.3359;100.0;F;"DB wert; Ist 2021 HH2023_HP, Ist 2025 HH2027_T1"
-Tarif (Jahresmittel Tabellenniveau);1.1646;52.6;F/W;parameter.csv tarif_tvoed
-Besetzte Beschäftigtenstellen am 30.06.;1.0964;31.8;F;HH2026_T1 S. 135–143
-Gruppenmix (Einstufung) der Besetzung;1.0116;4.0;R/W;Stellenplan Teil B × Tabelle Stufe 3
-Arbeitszeit und Jahressonderzahlung Ost;1.008;2.8;S;parameter.csv ost_angleichung_faktor_2021_2025
-Rest: Stufen netto, weiche Stellen, Musikschule, Höhergruppierung je Person;1.026;8.9;R;Restgröße
+stufe;baustein;faktor;anteil_log_proz;art;beleg
+3;Anstieg Sachkonto 501200 (Ist);1.3359;100.0;F;"DB wert; Ist 2021 HH2023_HP, Ist 2025 HH2027_T1"
+3;Tarif (Tabellen-Jahresmittel, Gruppenmix 2021 fest, Stufe 3);1.166;53.0;F/R;daten/tarif_jahresmittel_2020-2026.csv
+3;Besetzte Beschäftigtenstellen am 30.06.;1.0964;31.8;F;Stellenplan Teil B, Spalte besetzt 30.06.
+3;Gruppenmix (Einstufung) der Besetzung, Preise 2025;1.0116;4.0;R;Stellenplan Teil B × Tabelle 2025 Stufe 3
+3;Arbeitszeit und Jahressonderzahlung Ost;1.008;2.8;S;parameter.csv ost_angleichung_faktor_2021_2025
+3;Rest: Stufen netto, weiche Stellen, Musikschule, Höhergruppierung je Person;1.0248;8.4;R;Restgröße
+6;Anstieg Sachkonto 501200 (Ist);1.3359;100.0;F;"DB wert; Ist 2021 HH2023_HP, Ist 2025 HH2027_T1"
+6;Tarif (Tabellen-Jahresmittel, Gruppenmix 2021 fest, Stufe 6);1.1547;49.7;F/R;daten/tarif_jahresmittel_2020-2026.csv
+6;Besetzte Beschäftigtenstellen am 30.06.;1.0964;31.8;F;Stellenplan Teil B, Spalte besetzt 30.06.
+6;Gruppenmix (Einstufung) der Besetzung, Preise 2025;1.0156;5.3;R;Stellenplan Teil B × Tabelle 2025 Stufe 6
+6;Arbeitszeit und Jahressonderzahlung Ost;1.008;2.8;S;parameter.csv ost_angleichung_faktor_2021_2025
+6;Rest: Stufen netto, weiche Stellen, Musikschule, Höhergruppierung je Person;1.0307;10.5;R;Restgröße

@@ -21,6 +21,8 @@ ROOT = HIER.parents[1]
 OUT = HIER / "out"
 GRUPPEN_T251 = HIER / "stellenplan" / "out" / "entgeltgruppen.csv"   # geprüfte Erfassung T25.1 (wenn vorhanden)
 GRUPPEN_VORL = HIER / "daten" / "entgeltgruppen_vorlaeufig.csv"
+TARIF = HIER / "daten" / "tarif_jahresmittel_2020-2026.csv"
+STUFE, STUFE_ALT = "3", "6"   # Referenzstufe für Gewichte; Gegenrechnung mit Stufe 6
 KONTEN = {"501200": "Entgelte Beschäftigte", "503200": "Sozialversicherung Beschäftigte", "502200": "ZVK Beschäftigte",
           "501201": "Leistungsentgelt", "501100": "Besoldung Beamte", "502100": "Versorgungskasse Beamte",
           "504101": "Beihilfe Beamte", "501900": "Honorare (Budgetverantwortung)", "501907": "Honorare sonst. Beschäftigte"}
@@ -97,10 +99,18 @@ def sachkonten():
     return zeilen, [z10[j] for j in sorted(z10)]
 
 
+def tariftabelle():
+    """{(gruppe, stufe): {jahr: Jahresmittel EUR/Monat}}"""
+    t = {}
+    for z in lies_csv(TARIF):
+        t[(z["gruppe"], z["stufe"])] = {int(k[7:]): float(v) for k, v in z.items() if k.startswith("mittel_") and v}
+    return t
+
+
 # 3 Gruppenmix ---------------------------------------------------------------------------------------------------
-def gruppenmix(p):
+def gruppenmix(tab, stufe=STUFE, preisjahr=2025):
     quelle = GRUPPEN_T251 if GRUPPEN_T251.exists() else GRUPPEN_VORL
-    gew = {z["parameter"].split("_")[-1]: z["wert"] for z in p if z["parameter"].startswith("tabelle_stufe3_")}
+    gew = {g: v[preisjahr] for (g, s), v in tab.items() if s == stufe and preisjahr in v}
     daten = lies_csv(quelle)
     mix, fehlend = {}, set()
     for z in daten:
@@ -113,7 +123,7 @@ def gruppenmix(p):
         m = mix.setdefault((int(z["jahr"]), z["art"]), {"vze": 0.0, "wert": 0.0, "beleg": f'{z["dokument_id"]} {z["seiten"]}'})
         m["vze"] += v
         m["wert"] += v * gew[g]
-    zeilen = [{"jahr": j, "art": a, "vze": round(m["vze"], 3), "mittelwert_stufe3_eur": round(m["wert"] / m["vze"], 2),
+    zeilen = [{"jahr": j, "art": a, "vze": round(m["vze"], 3), f"mittelwert_stufe{stufe}_{preisjahr}_eur": round(m["wert"] / m["vze"], 2),
                "beleg": m["beleg"], "quelle_datei": quelle.relative_to(ROOT).as_posix()} for (j, a), m in sorted(mix.items())]
     if fehlend:
         raise SystemExit(f"Gruppen ohne Tabellenwert: {sorted(fehlend)}")
@@ -130,24 +140,34 @@ def anteil(f, gesamt):
     return round(100 * math.log(f) / math.log(gesamt), 1)
 
 
-def zerlegung_501200(konten, ti, mix, p, von=2021, bis=2025):
+def besetzung(jahr):
+    quelle = GRUPPEN_T251 if GRUPPEN_T251.exists() else GRUPPEN_VORL
+    return {z["gruppe"]: float(z["vze"]) for z in lies_csv(quelle) if int(z["jahr"]) == jahr and z["art"] == "besetzt_30_06"}
+
+
+def preis(n, tab, stufe, jahr):
+    """Summe Monatsentgelt der Besetzung n zum Tabellenstand jahr."""
+    return sum(v * tab[(g, stufe)][jahr] for g, v in n.items())
+
+
+def zerlegung_501200(konten, tab, p, von=2021, bis=2025, stufe=STUFE):
     k = {(z["jahr"], z["sachkonto"]): z["betrag_eur"] for z in konten if z["art"] == "Ist"}
     gesamt = k[(bis, "501200")] / k[(von, "501200")]
-    t = {z["jahr"]: z["index_jahresmittel"] for z in ti}
-    m = {(z["jahr"], z["art"]): z for z in mix}
-    f_tarif = t[bis] / t[von]
-    f_menge = m[(bis, "besetzt_30_06")]["vze"] / m[(von, "besetzt_30_06")]["vze"]
-    f_struktur = m[(bis, "besetzt_30_06")]["mittelwert_stufe3_eur"] / m[(von, "besetzt_30_06")]["mittelwert_stufe3_eur"]
+    n0, n1 = besetzung(von), besetzung(bis)
+    # Tarif: Besetzung von (fest) zu Preisen bis/von (Laspeyres); Struktur: Ø-Wert zu Preisen bis (Paasche) – Produkt exakt
+    f_tarif = preis(n0, tab, stufe, bis) / preis(n0, tab, stufe, von)
+    f_menge = sum(n1.values()) / sum(n0.values())
+    f_struktur = (preis(n1, tab, stufe, bis) / sum(n1.values())) / (preis(n0, tab, stufe, bis) / sum(n0.values()))
     f_ost = next(z["wert"] for z in p if z["parameter"] == "ost_angleichung_faktor_2021_2025")
     f_rest = gesamt / (f_tarif * f_menge * f_struktur * f_ost)
     reihen = [("Anstieg Sachkonto 501200 (Ist)", gesamt, "F", f"DB wert; Ist {von} HH2023_HP, Ist {bis} HH2027_T1"),
-              ("Tarif (Jahresmittel Tabellenniveau)", f_tarif, "F/W", "parameter.csv tarif_tvoed"),
-              ("Besetzte Beschäftigtenstellen am 30.06.", f_menge, "F", m[(bis, "besetzt_30_06")]["beleg"]),
-              ("Gruppenmix (Einstufung) der Besetzung", f_struktur, "R/W", "Stellenplan Teil B × Tabelle Stufe 3"),
+              (f"Tarif (Tabellen-Jahresmittel, Gruppenmix {von} fest, Stufe {stufe})", f_tarif, "F/R", "daten/tarif_jahresmittel_2020-2026.csv"),
+              ("Besetzte Beschäftigtenstellen am 30.06.", f_menge, "F", "Stellenplan Teil B, Spalte besetzt 30.06."),
+              (f"Gruppenmix (Einstufung) der Besetzung, Preise {bis}", f_struktur, "R", f"Stellenplan Teil B × Tabelle {bis} Stufe {stufe}"),
               ("Arbeitszeit und Jahressonderzahlung Ost", f_ost, "S", "parameter.csv ost_angleichung_faktor_2021_2025"),
               ("Rest: Stufen netto, weiche Stellen, Musikschule, Höhergruppierung je Person", f_rest, "R", "Restgröße")]
-    return [{"baustein": b, "faktor": round(f, 4), "anteil_log_proz": anteil(f, gesamt) if i else 100.0, "art": a, "beleg": q}
-            for i, (b, f, a, q) in enumerate(reihen)]
+    return [{"stufe": stufe, "baustein": b, "faktor": round(f, 4), "anteil_log_proz": anteil(f, gesamt) if i else 100.0,
+             "art": a, "beleg": q} for i, (b, f, a, q) in enumerate(reihen)]
 
 
 def zerlegung_konten(konten, z10, von=2021, bis=2025):
@@ -179,7 +199,8 @@ def stellschrauben(konten, z10, mix, gew, p):
     basis_tarif = k[(2025, "501200")] + k[(2025, "503200")] + k[(2025, "502200")]
     jahre = sorted(j for (j, a) in m if a == "soll")
     j0, j1 = jahre[0], jahre[-1]
-    drift = (m[(j1, "soll")]["mittelwert_stufe3_eur"] / m[(j0, "soll")]["mittelwert_stufe3_eur"]) ** (1 / (j1 - j0)) - 1
+    sp = next(c for c in mix[0] if c.startswith("mittelwert_"))
+    drift = (m[(j1, "soll")][sp] / m[(j0, "soll")][sp]) ** (1 / (j1 - j0)) - 1
     hebungen = lies_csv(ROOT / "analysen/personal/ergebnis_2027/ku_kw_vermerke_2027.csv")
     heb_eur, heb_n = 0.0, 0.0
     for h in hebungen:
@@ -206,7 +227,7 @@ def stellschrauben(konten, z10, mix, gew, p):
     zeile("S7", "Gruppenmix (Einstufung)", f"Drift einfrieren (Soll {j0}–{j1}: {de(100*drift, 2)} %/Jahr)",
           -drift * basis_tarif, "Verwaltung, Kreistag", f"{100*drift:.2f} % × {basis_tarif/1e6:.2f} Mio.")
     zeile("S8", "Höherbewertungen 2027", f"{heb_n:.0f} Tarifstellen nicht heben", -heb_eur, "Verwaltung, Kreistag",
-          f"KU-Vermerke HH2027_T1 S. 126–135: Δ Tabelle Stufe 3 × {monate} × (1 + {ag:.3f} AG-Anteil)")
+          f"KU-Vermerke HH2027_T1 S. 126–135: Δ Tabelle 2025 Stufe {STUFE} × {monate} × (1 + {ag:.3f} AG-Anteil)")
     zeile("S12", "Befristete haushaltsfinanziert", "10 von 53 Stellen auslaufen lassen", -10 * je_stelle, "Verwaltung, Kreistag",
           f"10 × {je_stelle/1e3:.1f} TEUR; Bestand 53,0 (HH2027_T1 S. 40)")
     return r, {"ag": ag, "je_stelle": je_stelle, "drift": drift, "basis_tarif": basis_tarif}
@@ -216,22 +237,25 @@ def main():
     p = param()
     ti = tarifindex(p, range(2020, 2028))
     konten, z10 = sachkonten()
-    mix, gew = gruppenmix(p)
-    z501 = zerlegung_501200(konten, ti, mix, p)
+    tab = tariftabelle()
+    mix, gew = gruppenmix(tab)
+    z501 = zerlegung_501200(konten, tab, p)
+    z501_alt = zerlegung_501200(konten, tab, p, stufe=STUFE_ALT)
     zk = zerlegung_konten(konten, z10)
     hebel, kenn = stellschrauben(konten, z10, mix, gew, p)
     schreibe("tarifindex.csv", ti)
     schreibe("sachkonten.csv", konten)
     schreibe("zeile10.csv", z10)
     schreibe("gruppenmix.csv", mix)
-    schreibe("zerlegung_501200.csv", z501)
+    schreibe("zerlegung_501200.csv", z501 + z501_alt)
     schreibe("zerlegung_konten.csv", zk)
     schreibe("stellschrauben.csv", hebel)
     with open(OUT / "ERGEBNIS.md", "w", encoding="utf-8") as f:
         f.write("# T25 – Modellergebnis (automatisch erzeugt, nicht von Hand ändern)\n\n")
-        f.write("## Zerlegung Entgelte Beschäftigte (501200) 2021 → 2025\n\n| Baustein | Faktor | Anteil (log.) | Art |\n|---|---:|---:|---|\n")
-        for z in z501:
-            f.write(f"| {z['baustein']} | {de(z['faktor'], 3)} | {de(z['anteil_log_proz'], 1)} % | {z['art']} |\n")
+        f.write("## Zerlegung Entgelte Beschäftigte (501200) 2021 → 2025\n\n"
+                f"| Baustein | Faktor | Anteil (log.) | Art | Gegenrechnung Stufe {STUFE_ALT}: Anteil |\n|---|---:|---:|---|---:|\n")
+        for z, a in zip(z501, z501_alt):
+            f.write(f"| {z['baustein']} | {de(z['faktor'], 3)} | {de(z['anteil_log_proz'], 1)} % | {z['art']} | {de(a['anteil_log_proz'], 1)} % |\n")
         f.write("\n## Anstieg Personalaufwand 2021 → 2025 nach Sachkonten\n\n| Konto | Bezeichnung | Veränderung EUR | Anteil |\n|---|---|---:|---:|\n")
         for z in zk:
             f.write(f"| {z['sachkonto']} | {z['bezeichnung']} | {de(z['veraenderung'])} | {de(z['anteil_proz'], 1)} % |\n")

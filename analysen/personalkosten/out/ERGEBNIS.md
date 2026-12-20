@@ -2,14 +2,14 @@
 
 ## Zerlegung Entgelte Beschäftigte (501200) 2021 → 2025
 
-| Baustein | Faktor | Anteil (log.) | Art |
-|---|---:|---:|---|
-| Anstieg Sachkonto 501200 (Ist) | 1,336 | 100,0 % | F |
-| Tarif (Jahresmittel Tabellenniveau) | 1,165 | 52,6 % | F/W |
-| Besetzte Beschäftigtenstellen am 30.06. | 1,096 | 31,8 % | F |
-| Gruppenmix (Einstufung) der Besetzung | 1,012 | 4,0 % | R/W |
-| Arbeitszeit und Jahressonderzahlung Ost | 1,008 | 2,8 % | S |
-| Rest: Stufen netto, weiche Stellen, Musikschule, Höhergruppierung je Person | 1,026 | 8,9 % | R |
+| Baustein | Faktor | Anteil (log.) | Art | Gegenrechnung Stufe 6: Anteil |
+|---|---:|---:|---|---:|
+| Anstieg Sachkonto 501200 (Ist) | 1,336 | 100,0 % | F | 100,0 % |
+| Tarif (Tabellen-Jahresmittel, Gruppenmix 2021 fest, Stufe 3) | 1,166 | 53,0 % | F/R | 49,7 % |
+| Besetzte Beschäftigtenstellen am 30.06. | 1,096 | 31,8 % | F | 31,8 % |
+| Gruppenmix (Einstufung) der Besetzung, Preise 2025 | 1,012 | 4,0 % | R | 5,3 % |
+| Arbeitszeit und Jahressonderzahlung Ost | 1,008 | 2,8 % | S | 2,8 % |
+| Rest: Stufen netto, weiche Stellen, Musikschule, Höhergruppierung je Person | 1,025 | 8,4 % | R | 10,5 % |
 
 ## Anstieg Personalaufwand 2021 → 2025 nach Sachkonten
 
@@ -34,8 +34,8 @@
 | S1 | Tarifabschluss | +1 Prozentpunkt | 616.000 | Tarifparteien (extern) |
 | S5 | Stellenzahl | 10 besetzte Stellen weniger | -839.000 | Kreistag |
 | S6 | Wiederbesetzung | altersbedingte Abgänge 2028–2032 je 3 Monate später besetzen | -407.000 | Verwaltung |
-| S7 | Gruppenmix (Einstufung) | Drift einfrieren (Soll 2022–2027: 0,27 %/Jahr) | -169.000 | Verwaltung, Kreistag |
-| S8 | Höherbewertungen 2027 | 34 Tarifstellen nicht heben | -194.000 | Verwaltung, Kreistag |
+| S7 | Gruppenmix (Einstufung) | Drift einfrieren (Soll 2022–2027: 0,28 %/Jahr) | -170.000 | Verwaltung, Kreistag |
+| S8 | Höherbewertungen 2027 | 34 Tarifstellen nicht heben | -193.000 | Verwaltung, Kreistag |
 | S12 | Befristete haushaltsfinanziert | 10 von 53 Stellen auslaufen lassen | -839.000 | Verwaltung, Kreistag |
 
-Kennwerte: Aufwand je besetzter Stelle 2025 83.875 EUR; AG-Anteil SV+ZVK 24,9 %; Gruppendrift Soll 0,27 %/Jahr.
+Kennwerte: Aufwand je besetzter Stelle 2025 83.875 EUR; AG-Anteil SV+ZVK 24,9 %; Gruppendrift Soll 0,28 %/Jahr.

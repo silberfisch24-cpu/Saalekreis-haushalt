@@ -88,11 +88,24 @@ def main():
     for z in lies(OUT / "projektion.csv"):
         pj.setdefault(z["pfad"].split(" ")[0], {})[int(z["jahr"])] = float(z["personalaufwand_mio"])
     z10 = {int(z["jahr"]): float(z["betrag_eur"]) / 1e6 for z in lies(OUT / "zeile10.csv")}
+    nb = lies(OUT / "neubewertungen.csv")
+    hoch = lambda von, bis, sp="stellen": sum(float(z[sp]) for z in nb if z["vermerk"] == "zum Termin" and z["richtung"] == "höher"
+                                             and von <= int(z["planjahr"]) <= bis)
+    bei_aus = [float(z["stellen"]) for z in nb if z["vermerk"] == "bei Ausscheiden" and z["richtung"] == "tiefer"
+               and int(z["planjahr"]) >= 2021]
+    ar = {int(z["jahr"]): z for z in lies(OUT / "abbaupfad_reihenfolge.csv")}
+    arf = lambda j, sp: float(ar[j][sp])
+    summe_ar = lambda sp: sum(float(z[sp]) for z in ar.values())
+    erreicht = lambda sp: min(j for j in ar if float(ar[j][sp]) >= float(ar[2032]["abbau_gleichmaessig_kum"]) - 0.6)
+    rr = {(z["stufe"], int(z["jahr"])): z for z in lies(OUT / "rueckrechnung.csv")}
+    rrf = lambda st, j, sp: float(rr[(st, j)][sp])
+    max_abw = max(abs(rrf(st, j, "abw_voll_proz")) for st in ("3", "6") for j in (2023, 2024, 2025))
     eingefroren = {j: pj["M0"][j] + (float(ph["P1"]["wirkung_2032_mio"]) if j == 2032 else 0) for j in (2027, 2032)}
     frei_vze = sum(float(z["vze_soll"]) for z in fz if z["art"] == "Befristete Stellen")
     frist = lambda art, j: sum(float(z["vze_soll"]) for z in fz if z["art"] == art and z["befristet_bis_jahr"] == str(j))
-    unbesetzt = float(vs[2025]["planstellen_a"]) - float(vs[2025]["besetzt_a_30_06"])
-    umlage_frei = unbesetzt * float(vs[2025]["umlage_502100_eur"]) / float(vs[2025]["planstellen_a"])
+    bk = {int(z["jahr"]): z for z in lies(OUT / "beamte_koepfe.csv")}
+    bg = {z["rechnung"].split()[-1]: z for z in lies(OUT / "beamte_gegenprobe.csv")}
+    rest_proz = lambda r: de(100 * (float(bg[r]["rest"]) - 1), 1)
     wachs = lambda r: 100 * ((r[2032] / r[2027]) ** (1 / 5) - 1)
     jj = list(range(2020, 2033))
     s3 = g.Svg("Ohne Steuerung wächst das Personal bis 2032 auf über 100 Mio. EUR",
@@ -150,7 +163,16 @@ unteren Gruppen stärker als die oberen, und dort sitzt der Kreis. Das kann der 
 
 **Fakt.** Der Anteil von EG 1–8 an den Beschäftigtenstellen sank von {a('EG 1–8', j0)} % ({j0}) auf {a('EG 1–8', j1)} % ({j1}).
 EG 9a–9c stieg von {a('EG 9a–9c', j0)} % auf {a('EG 9a–9c', j1)} %.[^5] Im Plan 2027 stehen 35 Höherbewertungen und 6 Abwertungen.[^6]
+
+**Fakt.** Die echten Neubewertungen stehen als Vermerk im Stellenplan. Von 2021 bis 2026 wurden danach {de(hoch(2021, 2026), 0)} Stellen
+zu einem festen Termin höher bewertet, im Plan 2027 kommen {de(hoch(2027, 2027), 0)} dazu. 2020 waren es {de(hoch(2020, 2020), 0)}.[^17]
+Die Höherbewertungen 2021–2027 kosten zusammen {de(hoch(2021, 2027, 'eur_jahr_stufe_niedrig') / 1e6, 2)} bis
+{de(hoch(2021, 2027, 'eur_jahr_stufe_hoch') / 1e6, 2)} Mio. EUR im Jahr, je nach Erfahrungsstufe. Zum Vergleich: Die Stufenaufstiege allein
+kosteten 2022 rund 1,0 Mio. EUR.[^4] Daneben tragen jedes Jahr {de(min(bei_aus), 0)} bis {de(max(bei_aus), 0)} Stellen den Vermerk,
+dass sie erst nach dem Ausscheiden der Inhaber tiefer bewertet werden. Einige dieser Vermerke gehen auf Stellenbewertungen ab 2011 zurück.
+
 **Bewertung.** Die Verschiebung ist real, kostet aber wenig, weil die Tabellenwerte der Gruppen 6 bis 9b nahe beieinander liegen.
+Die echten Höherbewertungen sind kein großer Kostentreiber. Der Plan 2027 bringt aber so viele wie kein Jahr seit 2020.
 
 ## Neben den Entgelten
 
@@ -160,6 +182,22 @@ EG 9a–9c stieg von {a('EG 9a–9c', j0)} % auf {a('EG 9a–9c', j1)} %.[^5] Im
   Der Versorgungsverband hebt die Umlage schrittweise bis 2030 auf 60 %, und sie gilt auch für unbesetzte Stellen.[^8]
 - Die Honorare der Musikschulen fielen weg, dafür kamen 15,5 befristete Stellen bis Ende 2027. Sie kosten 2027 rund 1,15 Mio. EUR,
   die Landesförderung betrug 2025 rund 0,59 Mio. EUR.[^9]
+
+## Gegenprobe: trifft das Modell die einzelnen Jahre?
+
+Das Modell wurde nur an 2021 angepasst und dann für 2023, 2024 und 2025 vorwärts gerechnet. Verglichen wird mit dem Ist der Entgelte (501200).[^23]
+
+| Jahr | Ist | nur Tabelle und Dauerstellen | Abweichung | mit weichen Stellen, Inflationsausgleich, Ost | Abweichung |
+|---|---:|---:|---:|---:|---:|
+| 2023 | {de(rrf('3', 2023, 'ist_mio'), 1)} Mio. | {de(rrf('3', 2023, 'modell_nur_tabelle_und_dauerstellen_mio'), 1)} Mio. | {de(rrf('3', 2023, 'abw_nur_tabelle_proz'), 1)} % | {de(rrf('3', 2023, 'modell_voll_mio'), 1)} Mio. | {de(rrf('3', 2023, 'abw_voll_proz'), 1)} % |
+| 2024 | {de(rrf('3', 2024, 'ist_mio'), 1)} Mio. | {de(rrf('3', 2024, 'modell_nur_tabelle_und_dauerstellen_mio'), 1)} Mio. | {de(rrf('3', 2024, 'abw_nur_tabelle_proz'), 1)} % | {de(rrf('3', 2024, 'modell_voll_mio'), 1)} Mio. | {de(rrf('3', 2024, 'abw_voll_proz'), 1)} % |
+| 2025 | {de(rrf('3', 2025, 'ist_mio'), 1)} Mio. | {de(rrf('3', 2025, 'modell_nur_tabelle_und_dauerstellen_mio'), 1)} Mio. | {de(rrf('3', 2025, 'abw_nur_tabelle_proz'), 1)} % | {de(rrf('3', 2025, 'modell_voll_mio'), 1)} Mio. | {de(rrf('3', 2025, 'abw_voll_proz'), 1)} % |
+
+**Ergebnis.** Nur mit Tabellen und Dauerstellen liegt das Modell bis zu {de(-rrf('3', 2023, 'abw_nur_tabelle_proz'), 1)} % unter dem Ist. Nimmt man die weichen Stellen
+(besetzt {de(rrf('3', 2021, 'weiche_stellen_besetzt'), 0)} im Jahr 2021, {de(rrf('3', 2025, 'weiche_stellen_besetzt'), 0)} im Jahr 2025), das steuerfreie Inflationsausgleichsgeld 2023/2024 und die Angleichung der
+Jahressonderzahlung Ost hinzu, trifft es jedes Jahr auf höchstens {de(max_abw, 1)} % genau, auch mit Stufe 6 als Bezug.
+Der Rest in der Zerlegung oben besteht damit vor allem aus dem Zuwachs der weichen Stellen. Ein verdeckter Stufen- oder
+Einstufungseffekt ist in den Daten nicht zu sehen.
 
 ## Stellschrauben
 
@@ -177,17 +215,24 @@ Rechenweg je Zeile: `out/stellschrauben.csv`. Stand 2025, ohne künftige Tarifst
 ## Beamte und Versorgung
 
 **Fakt.** Die Besoldung der Beamten (501100) sank 2021–2025 um {de(-be['Veränderung Besoldung 501100'], 1)} %, obwohl die Besoldungstabelle
-um {de(be['Besoldungstabelle'], 1)} % stieg. Es gab {de(-be['Besetzte Beamtenstellen am 30.06.'], 1)} % weniger besetzte Beamtenstellen.
-Ein Rest von {de(-be['Rest: Stufen'], 1)} % ist aus den Unterlagen nicht zu erklären.[^11]
-Die Versorgungsumlage (502100) stieg im selben Zeitraum von {de(float(vs[2021]['umlage_502100_eur']) / 1e6, 2)} auf {de(float(vs[2025]['umlage_502100_eur']) / 1e6, 2)} Mio. EUR.
-Sie wird für jede Planstelle nach der Endstufe berechnet, auch wenn die Stelle frei ist.[^8]
+um {de(be['Besoldungstabelle'], 1)} % stieg. Der Stellenplan zählt besetzte Planstellen, nicht Beamte. Laut Jahresabschluss arbeiteten 2024
+im Durchschnitt {de(float(bk[2024]['beamte_ja_koepfe']), 0)} Beamte beim Kreis, im Stellenplan waren {de(float(bk[2024]['planstellen_a_besetzt_30_06']), 0)} Planstellen als besetzt gezählt.[^18]
+Die übrigen rund {de(float(bk[2024]['differenz']), 0)} Planstellen sind demnach mit Tarifbeschäftigten besetzt. Schon 2023 schrieb die Verwaltung,
+dass sich frei werdende Beamtenstellen nicht mehr mit Beamten besetzen lassen.[^19]
 
-**Schätzung.** Gemessen an den Planstellen entspricht die Umlage 2025 einem Hebesatz von etwa {de(float(vs[2025]['hebesatz_geschaetzt_proz']), 0)} %.
-Der Weg zu 60 % ist damit fast gegangen, früher als 2030.[^12] 2025 waren {de(unbesetzt, 1)} Beamtenplanstellen nicht besetzt.
-Die Umlage darauf beträgt rund {de(umlage_frei / 1e6, 2)} Mio. EUR im Jahr.
+**Prüfung.** Mit den besetzten Planstellen bleibt für 2021–2024 ein ungeklärter Rest von {rest_proz('A')} %. Mit den Beamten aus dem
+Jahresabschluss wird daraus +{rest_proz('Jahresabschluss')} % in drei Jahren. Das passt zu den Stufenaufstiegen der verbliebenen, meist
+älteren Beamten und dazu, dass weniger von ihnen in der Ruhephase der Altersteilzeit waren ({de(float(bk[2024]['davon_atz_ruhephase']), 1)} statt {de(float(bk[2021]['davon_atz_ruhephase']), 1)}).
+Der Rest ist damit für 2021–2024 aufgeklärt. Für 2025 fehlt der Jahresabschluss, der Rückgang 2024 auf 2025 bleibt offen.
+Geprüft und verworfen: Erstattungen auf Unterkonten (zu klein, falsche Richtung) und die Abgrenzung der im Voraus gezahlten Bezüge (rund 1 %).[^11]
 
-**Bewertung.** Wer unbesetzte Beamtenplanstellen streicht oder in Tarifstellen umwandelt, spart die Umlage sofort.
-Sie wirkt, ohne dass jemand gehen muss.
+**Versorgung.** Die Versorgungsumlage (502100) stieg von {de(float(vs[2021]['umlage_502100_eur']) / 1e6, 2)} auf {de(float(vs[2025]['umlage_502100_eur']) / 1e6, 2)} Mio. EUR.
+Sie wird für jeden Beamten erhoben und für jede frühere Beamtenstelle, solange der Verband dafür noch eine Pension zahlt.
+Das gilt auch, wenn die Stelle gestrichen oder mit Tarifbeschäftigten besetzt wird.[^8] Grob geschätzt liegt der Hebesatz 2025 bei etwa
+{de(float(vs[2025]['hebesatz_geschaetzt_proz']), 0)} %, der Weg zu 60 % wäre damit fast gegangen.[^12]
+
+**Bewertung.** Die Umlage ist vor allem eine Last aus früheren Verbeamtungen. Stellen zu streichen oder umzuwandeln senkt sie nicht,
+solange die Pensionen laufen. Steuern lässt sie sich nur langfristig über die Zahl neuer Verbeamtungen.
 
 ## Weiche Stellen
 
@@ -214,7 +259,7 @@ So kommt es 2032 auf {de(pj['M0'][2032], 1)} Mio. EUR. Die Haushaltsszenarien sc
 | Stellen einfrieren und bis 2032 auf Soll 2022 senken, nur über Abgänge | {de(float(ph['P2']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['P2']['summe_2028_2032_mio']), 1)} Mio. EUR |
 | Einstufung und Struktur: Drift halbieren | {de(float(ph['P3']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['P3']['summe_2028_2032_mio']), 1)} Mio. EUR |
 | Altersabgänge 3 Monate später besetzen | {de(float(ph['P4']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['P4']['summe_2028_2032_mio']), 1)} Mio. EUR |
-| Dämpfungspaket (Zeilen 2 bis 4) | {de(float(ph['Paket']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['Paket']['summe_2028_2032_mio']), 1)} Mio. EUR |
+| Dämpfungspaket (Zeilen 2 bis 4, ohne Doppelzählung) | {de(float(ph['Paket']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['Paket']['summe_2028_2032_mio']), 1)} Mio. EUR |
 | zum Vergleich: Tarif 1 Punkt niedriger | {de(float(ph['P6']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['P6']['summe_2028_2032_mio']), 1)} Mio. EUR |
 
 **Bewertung.** Mit eingefrorenen Stellen wächst das Personal noch um {de(wachs(eingefroren), 1)} % im Jahr, weil Tarif und Struktur weiterlaufen.
@@ -223,28 +268,86 @@ Mit dem Dämpfungspaket wächst das Personal ab 2027 um {de(wachs(pj['Dämpfungs
 rund 100 Beschäftigte in Rente, dazu kommen die übrigen Abgänge.[^16] Kündigungen braucht der Weg nicht.
 Der Plan 2027 setzt ab 2028 ein Wachstum voraus, das nur wenig über dem Dämpfungspaket liegt. Ohne solche Maßnahmen ist er nicht zu halten.
 
-## Grenzen
+## Reihenfolge des Abbaus
 
-Die Stufenverteilung steht in keiner Haushaltsunterlage, deshalb stecken die Stufen im Rest. Die befristeten Stellen sind nur
-als Stellenplan bekannt, Verlängerungen und Entfristungen nicht. Die Angleichung Ost, der Hebesatz der Versorgungsumlage
-ab 2023 und der Tarif ab 2028 sind geschätzt. Wie viele Abgänge es außer den Renten gibt, steht nur für einzelne Jahre in den Unterlagen.
+**Fakt.** Von 2022 bis 2027 kamen 115,5 neue Dauerstellen in den Stellenplan.[^20] Weggefallen sind in dieser Zeit nur einzelne Stellen,
+etwa zwei Planstellen des Sondervermögens 2023 und eine Beamtenstelle 2025.[^21]
+
+Die Tabelle zeigt, wie viele Stellen bis Ende jedes Jahres frei werden, wenn der Kreis in dieser Reihenfolge vorgeht: erst befristete und
+Projektstellen bei Fristende, dann die Musikschulstellen, dann allgemeine Abgänge, zuletzt Renten und Pensionen. Befristete Stellen sind keine Dauerstellen. Gezählt wird hier, wie viele besetzte Stellen und damit Kosten wegfallen.
+
+| bis | befristete und Projektstellen | Musikschule | Renten | Abbau in dieser Reihenfolge | Abbau gleichmäßig |
+|---|---:|---:|---:|---:|---:|
+| 2028 | {de(arf(2028, 'befristet_projekt_kum'), 0)} | {de(arf(2028, 'musikschule_kum'), 0)} | {de(arf(2028, 'renten_kum'), 0)} | {de(arf(2028, 'abbau_reihenfolge_kum'), 0)} | {de(arf(2028, 'abbau_gleichmaessig_kum'), 0)} |
+| 2029 | {de(arf(2029, 'befristet_projekt_kum'), 0)} | {de(arf(2029, 'musikschule_kum'), 0)} | {de(arf(2029, 'renten_kum'), 0)} | {de(arf(2029, 'abbau_reihenfolge_kum'), 0)} | {de(arf(2029, 'abbau_gleichmaessig_kum'), 0)} |
+| 2030 | {de(arf(2030, 'befristet_projekt_kum'), 0)} | {de(arf(2030, 'musikschule_kum'), 0)} | {de(arf(2030, 'renten_kum'), 0)} | {de(arf(2030, 'abbau_reihenfolge_kum'), 0)} | {de(arf(2030, 'abbau_gleichmaessig_kum'), 0)} |
+| 2031 | {de(arf(2031, 'befristet_projekt_kum'), 0)} | {de(arf(2031, 'musikschule_kum'), 0)} | {de(arf(2031, 'renten_kum'), 0)} | {de(arf(2031, 'abbau_reihenfolge_kum'), 0)} | {de(arf(2031, 'abbau_gleichmaessig_kum'), 0)} |
+| 2032 | {de(arf(2032, 'befristet_projekt_kum'), 0)} | {de(arf(2032, 'musikschule_kum'), 0)} | {de(arf(2032, 'renten_kum'), 0)} | {de(arf(2032, 'abbau_reihenfolge_kum'), 0)} | {de(arf(2032, 'abbau_gleichmaessig_kum'), 0)} |
+
+**Rechnung.** In dieser Reihenfolge ist das Ziel von {de(arf(2032, 'abbau_gleichmaessig_kum'), 0)} Stellen {erreicht('abbau_reihenfolge_kum')} erreicht, ohne die Musikschule {erreicht('abbau_ohne_musikschule_kum')},
+wenn bis dahin keine Rente nachbesetzt wird.
+Allgemeine Abgänge braucht es dafür rechnerisch nicht. Von den {de(arf(2032, 'renten_kum'), 0)} Renten bis 2032 können {de(arf(2032, 'renten_nachbesetzbar'), 0)} nachbesetzt werden,
+ohne Musikschule {de(arf(2032, 'renten_nachbesetzbar_ohne_musikschule'), 0)}. Gegenüber eingefrorenen Stellen spart der Kreis 2028–2032 zusammen
+{de(summe_ar('ersparnis_reihenfolge_mio'), 1)} Mio. EUR, ohne Musikschule {de(summe_ar('ersparnis_ohne_musikschule_mio'), 1)} Mio. EUR, bei gleichmäßigem Abbau {de(summe_ar('ersparnis_gleichmaessig_mio'), 1)} Mio. EUR.[^22]
+
+**Bewertung.** Die Reihenfolge trägt. Wer früh bei den befristeten und Projektstellen ansetzt, spart früher und gewinnt bis zur Rentenwelle
+ab 2030 Zeit. In dieser Zeit lassen sich Aufgaben prüfen, Personal intern umsetzen und Abläufe so umbauen, dass sie 2032 mit weniger Personal
+funktionieren. Zwei Grenzen: Bei Projektstellen fällt mit der Stelle oft auch die Förderung weg, der Kreis spart dann nur seinen Eigenanteil.
+Die Musikschulstellen sind eine Entscheidung des Kreistags und hängen am Ziel, die Kosten der Musikschule zur Hälfte über Entgelte zu decken.
+
+## Wie gut ist das Modell?
+
+**Was ein gutes Modell hier leisten muss.** Es soll erstens die Vergangenheit Jahr für Jahr mit belegten Größen nachrechnen, nicht nur
+zwischen zwei Endpunkten. Es soll zweitens trennen, was der Kreis steuern kann und was nicht. Drittens soll es die Wirkung jeder
+Stellschraube in Euro und über die Zeit zeigen. Viertens soll es einfach bleiben: wenige Annahmen, jede Zahl mit Quelle. Und fünftens
+sollen die Kernaussagen nicht an einer unsicheren Annahme hängen.
+
+**Wie es geprüft wurde.**
+
+| Prüfung | Ergebnis |
+|---|---|
+| Rückrechnung je Jahr, nur an 2021 angepasst | Entgelte 2023–2025 auf höchstens {de(max_abw, 1)} % getroffen |
+| Bezugsstufe 3 gegen Stufe 6 | Anteile der Treiber verschieben sich um höchstens {de(max(abs(ant[x] - ant6[x]) for x in ant), 0)} Punkte |
+| Stellenplan gegen Vorbericht | Summen je Jahr gleich (Erfassung Stellenplan) |
+| Beamte gegen Jahresabschluss | Rest 2021–2024 aufgeklärt, 2025 offen |
+| Sachkonten gegen Zeile 10 | Zerlegung summiert auf den Personalaufwand |
+| Tarif ab 2028 ±1 Punkt | 2032 ±{de(-float(ph['P6']['wirkung_2032_mio']), 1)} Mio. EUR, Rangfolge der Stellschrauben unverändert |
+
+**Was es erreicht.** Für die Tarifbeschäftigten, die drei Viertel des Anstiegs tragen, erklärt das Modell die Jahre 2021–2025 fast vollständig.
+Die Kernaussagen sind stabil: Tarif rund die Hälfte, Stellen rund ein Drittel, Einstufung höchstens 5 %. Für die Frage, wo der Kreis
+ansetzen kann, ist das Modell damit belastbar.
+
+**Schwächen und ob sie zählen.**
+- *Stufenverteilung unbekannt.* Der Stufeneffekt ist nicht einzeln ausgewiesen. Die Rückrechnung zeigt aber keine Lücke, die er füllen müsste. Für Entscheidungen nicht relevant.
+- *Weiche Stellen nur am Stichtag.* Ein- und Austritte im Jahr fehlen. Das bewegt die Rückrechnung um etwa 1 %. Nicht relevant.
+- *Beamte 2025 und Hebesatz der Versorgungsumlage.* Beides ist offen oder geschätzt. Beamte und Umlage machen zusammen rund 14 % des Personalaufwands aus und sind kurzfristig kaum steuerbar. Wenig relevant.
+- *Tarif ab 2028.* Er ist angenommen und bestimmt das Niveau 2032 deutlich. Die Wirkung der Stellschrauben und ihre Reihenfolge ändert er kaum. Relevant für die Höhe, nicht für die Strategie.
+- *Förderung der Projektstellen.* Wie viel davon das Land oder der Bund zahlt, steht nicht in den Unterlagen. Die Ersparnis aus {de(sum(float(z['vze_besetzt_01_10_2026']) for z in fz if z['art'] == 'Projektstellen'), 0)} Projektstellen ist deshalb eine Obergrenze. Relevant, aber begrenzt auf höchstens rund 1,3 Mio. EUR im Jahr.
+- *Abgänge außer Renten.* Sie sind nur für einzelne Jahre bekannt. Der Abbaupfad braucht sie rechnerisch nicht. Nicht relevant.
 
 [^1]: Sachkonto 501200, Summe der Teilergebnispläne: Ist 2021 HH2023_HP, Ist 2025 HH2027_T1.
 [^2]: Zeile 10 Gesamtergebnisplan, HH2027_T1 S. 120; analysen/langfristlinien/BERICHT.md, Abschnitt 5.
 [^3]: Logarithmische Zerlegung, Tarif aus TVöD-VKA- und SuE-Tabellen (Jahresmittel), Besetzung am 30.06. aus Stellenplan Teil B; `out/zerlegung_501200.csv`.
-[^4]: JA2022 S. 49 (PDF-Seite).
+[^4]: JA2022 S. 49 (PDF-Seite); Stufenaufstiege 2022: HH2022_HP S. 39.
 [^5]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^6]: HH2027_T1 S. 126–135.
 [^7]: Sachkonto 503200, `out/zerlegung_konten.csv`; Beitragssätze Projektordner t25/quellen (Parameter P31–P35).
-[^8]: HH2021_T1 S. 40; Satzung Kommunaler Versorgungsverband LSA § 33 (Projektordner t25/quellen/kvsa).
+[^8]: HH2021_T1 S. 40; Satzung Kommunaler Versorgungsverband LSA §§ 31, 33 (Projektordner t25/quellen/kvsa).
 [^9]: JA2024 S. 65; BV 845/2025 S. 1–2 (Projektordner t25/quellen/ratsinfo).
 [^10]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38).
-[^11]: Logarithmische Zerlegung wie bei den Entgelten, Besoldungstabelle A Sachsen-Anhalt (Jahresmittel, Stufe 6; Gegenrechnung Stufe 8), Besetzung am 30.06. aus Stellenplan Teil A; `out/beamte.csv`.
+[^11]: Sachkonten 501198/501199 und Rechnungsabgrenzung Beamtenbezüge (JA2023 S. 23, JA2024 S. 25); logarithmische Zerlegung wie bei den Entgelten, Besoldungstabelle A Sachsen-Anhalt (Jahresmittel, Stufe 6; Gegenrechnung Stufe 8), Besetzung am 30.06. aus Stellenplan Teil A; `out/beamte.csv`.
 [^12]: Umlage 502100 geteilt durch 12 × Endstufe × Planstellen A, angepasst an den Hebesatz 2021 von 48 % (HH2021_T1 S. 40); `out/versorgung.csv`. Hebesätze ab 2023 stehen in keiner Haushaltsunterlage.
 [^13]: Stellenplan 2027, befristete Stellen und Projektstellen mit Frist (HH2027_T1); `out/fristende_2027.csv`.
 [^14]: Besetzte befristete Stellen am 01.10.2026 nach Fristende × Aufwand je besetzter Stelle; `out/projektion_hebel.csv`.
 [^15]: Ausgangspunkt Plan 2027 (HH2027_T1 S. 120) und besetzte Stellen am 30.06.2026; Trend wie Szenario B1-a der Haushaltsszenarien; `out/projektion.csv`.
+[^18]: JA2024 S. 36 (Anhang 2.10, durchschnittliche Zahl der Beamten); Stellenplan Teil A, besetzt am 30.06.2024 (HH2025_T1); `out/beamte_koepfe.csv`.
+[^19]: HH2023_HP S. 33.
+[^20]: HH2027_T1 S. 38 (neue Dauerstellen 2022–2027: 26,1; 7,0; 25,9; 37,5; 19,1; 0); Dauerstellen 2021 906,1 (HH2025_T1 S. 33), 2027 1.021,6.
+[^21]: HH2023_HP S. 33; HH2026_T1 S. 35.
+[^22]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende, Musikschule 13,4 besetzte Stellen ab 2028, Renten HH2027_T1 S. 41; Wert je Stelle wie im Modellpfad; `out/abbaupfad_reihenfolge.csv`.
+[^23]: Besetzung am 30.06. aus Stellenplan Teil B, weiche Stellen am 01.10. aus dem informatorischen Teil, TVöD- und SuE-Tabellen Stufe 3 (Gegenrechnung Stufe 6), Inflationsausgleichsgeld 1.240 EUR (06/2023) und 220 EUR monatlich (07/2023–02/2024) je Vollzeit nach Tarifeinigung 22.04.2023, Jahressonderzahlung Ost 94 → 100 % (HH2021_T1 S. 39), geschätzt +0,35 %; `out/rueckrechnung.csv`.
 [^16]: HH2027_T1 S. 41 (Altersabgänge 2027–2032); JA2022 S. 49 und JA2023 S. 54 (Abgänge insgesamt).
+[^17]: Vermerke „künftig umzuwandeln“ im Stellenplan HH 2020–2027 (2020 aus den Anlagen je Teilplan); Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6, Besoldung Stufe 6 bis 8) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.
 """
     (HIER / "BERICHT.md").write_text(t, encoding="utf-8")
     print("BERICHT.md und 3 Grafiken geschrieben")

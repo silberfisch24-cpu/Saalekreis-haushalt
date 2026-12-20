@@ -8,8 +8,8 @@ Das Personal kostete 2025 73,8 Mio. EUR, ein Drittel mehr als 2020. Gut die Häl
 sind Tarifabschlüsse, ein Drittel mehr besetzte Stellen. Die Einstufung erklärt nur 4 bis 5 %.
 Von 2020 bis 2026 kamen 114 Stellen hinzu, rund zwei Drittel davon in Soziales, Jugend und Schulen. Abgebaut wurde kaum.
 Allein im Jahr bis Mitte 2026 wurden 40 Stellen mehr besetzt.
-Der Hebel des Kreises ist deshalb die Zahl der Stellen. Läuft der Trend weiter, kostet das Personal 2032 rund 107 Mio. EUR,
-mit einem Abbau über Abgänge rund 87 Mio. EUR.
+Der Hebel des Kreises ist deshalb die Zahl der Stellen. Läuft der Trend weiter, kostet das Personal 2032 rund 109 Mio. EUR,
+mit einem Abbau über Abgänge rund 89 Mio. EUR.
 
 ## 1 Wie stark sind die Kosten gestiegen?
 
@@ -92,15 +92,15 @@ sehen in den Zahlen gleich aus. Beim Personalmanagement liegen wahrscheinlich Au
 
 ## 5 Was kann der Kreis steuern?
 
-| Stellschraube | Drehung | Wirkung je Jahr | wer entscheidet |
+| Stellschraube | Drehung | Wirkung 2032 je Jahr | wer entscheidet |
 |---|---|---:|---|
-| Stellenzahl | 10 besetzte Stellen weniger | −0,84 Mio. EUR | Kreistag |
-| Befristete Stellen | 10 von 53 auslaufen lassen | −0,84 Mio. EUR | Verwaltung, Kreistag |
-| Wiederbesetzung | Altersabgänge 3 Monate später besetzen | −0,41 Mio. EUR | Verwaltung |
-| Höherbewertungen 2027 | nicht vollziehen | −0,19 Mio. EUR | Verwaltung, Kreistag |
-| zum Vergleich: Tarifabschluss | +1 Prozentpunkt | +0,62 Mio. EUR | Tarifparteien |
+| Stellenzahl | 10 besetzte Stellen weniger | −1,07 Mio. EUR | Kreistag |
+| Befristete Stellen | 10 von 53 auslaufen lassen | −1,07 Mio. EUR | Verwaltung, Kreistag |
+| Wiederbesetzung | Altersabgänge 3 Monate später besetzen | −0,52 Mio. EUR | Verwaltung |
+| Höherbewertungen 2027 | nicht vollziehen | −0,25 Mio. EUR | Verwaltung, Kreistag |
+| zum Vergleich: Tarifabschluss | +1 Prozentpunkt | +0,78 Mio. EUR | Tarifparteien |
 
-Stand 2025, ohne künftige Tarifsteigerung.[^10]
+Wirkung im Preisstand 2032, Basis Ist 2025.[^10]
 
 ## 6 Wie kann die Stellenzahl bis 2032 sinken?
 
@@ -138,9 +138,9 @@ Bis dahin bleibt Zeit, Aufgaben zu prüfen, Personal umzusetzen und Abläufe umz
 **Warum die freien Stellen davor stehen.** Sie zählen nicht zu den 89, weil dort niemand arbeitet und heute nichts gespart wird.
 Ohne Streichung kann die Verwaltung sie aber jederzeit besetzen, wie 2026 geschehen. Dann würde jeder Abbau an anderer Stelle wieder aufgefüllt.
 
-**Wirkung.** Gegenüber eingefrorenen Stellen spart der Kompromiss 2028–2032 zusammen 30,9 Mio. EUR, 2032 allein 9,6 Mio. EUR.[^12]
-Läuft der Trend weiter, kostet das Personal 2032 107,5 Mio. EUR. Mit dem Abbau, einer halbierten Strukturdrift und späterer
-Wiederbesetzung sind es 86,8 Mio. EUR. Der Plan 2027 rechnet ab 2028 nur mit 2,1 % Wachstum im Jahr.
+**Wirkung.** Gegenüber eingefrorenen Stellen spart der Kompromiss 2028–2032 zusammen 30,9 Mio. EUR, 2032 allein 9,5 Mio. EUR.[^12]
+Läuft der Trend weiter, kostet das Personal 2032 109,1 Mio. EUR. Mit dem Abbau, einer halbierten Strukturdrift und späterer
+Wiederbesetzung sind es 88,8 Mio. EUR. Der Plan 2027 rechnet ab 2028 nur mit 2,1 % Wachstum im Jahr.
 Ohne diesen Weg ist er nicht zu halten.
 
 ## 7 Was folgt daraus?
@@ -193,7 +193,7 @@ Es trifft jedes Jahr auf höchstens 1,4 % genau, auch mit Stufe 6 statt Stufe 3.
 um höchstens 3 Punkte. Ein verdeckter Einstufungseffekt ist nicht zu sehen.
 
 Schwächen: Die Stufenverteilung der Beschäftigten ist unbekannt, die Rückrechnung zeigt aber keine Lücke, die sie füllen müsste.
-Der Tarif ab 2028 ist angenommen. Er bestimmt die Höhe 2032 (±5,1 Mio. EUR je Punkt), nicht die Reihenfolge der Stellschrauben.
+Der Tarif ab 2028 ist angenommen. Er bestimmt die Höhe 2032 (±5,2 Mio. EUR je Punkt), nicht die Reihenfolge der Stellschrauben.
 Wie viel Förderung an den Projektstellen hängt, steht nicht in den Unterlagen, die Ersparnis dort ist eine Obergrenze.
 Für die Beamten fehlt der Jahresabschluss 2025.
 
@@ -222,8 +222,8 @@ Verschoben ist je Planjahr das Kleinere aus Abgängen und Zugängen innerhalb de
 [^7]: Frei = Soll minus besetzt am 30.06., jeweils aus der Vorjahresspalte der Teilstellenpläne 2024–2027 (Stellenanteile, Teilzeit zählt anteilig); durchgehend frei = kleinster Wert der vier Stichtage je Produkt; `out/stellen_frei_stichtage.csv`, `out/stellen_dauerhaft_frei.csv`.
 [^8]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38) = 83,9 TEUR; Abgänge 4 % wie Modellannahme.
 [^9]: Der Ansatz 2025 deckte das Soll nur zu 89 %, gemessen an den Kosten je besetzter Stelle (analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md).
-[^10]: Rechenweg je Zeile: `out/stellschrauben.csv`; Aufwand je besetzter Stelle wie Fußnote 8.
-[^11]: Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Trend ab Plan 2027 mit 3 % Tarif ab 2028; Dämpfungspaket ohne Doppelzählung; `out/projektion.csv`, `out/projektion_hebel.csv`.
+[^10]: Wert Ist 2025 (Aufwand je besetzter Stelle wie Fußnote 8, Rechenweg je Zeile `out/stellschrauben.csv`) × 1,035^7 = Preisstand 2032 (Tarifsteigerung 3,5 % im Jahr); 10 Stellen: 0,84 Mio. EUR × 1,27.
+[^11]: Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Trend ab Plan 2027 wie Teil 6 (Fortschreibung 2020–2025 mit Stellenentwicklung, 5,9 % im Jahr); Preisstand nach einheitlicher Regel: Tarif 3,5 % im Jahr, Kosten je Stelle = Ist 2025 × 1,035^(Jahr−2025), 2032 106,7 TEUR. Der Plan 2027 liegt je besetzter Stelle 1,1 % unter diesem Pfad. Dämpfungspaket ohne Doppelzählung; `out/projektion.csv`, `out/projektion_hebel.csv`.
 [^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende (Kompromiss: die Hälfte), Musikschule 13,4 besetzte Stellen ab 2028 (Kompromiss: 6,7), Renten HH2027_T1 S. 41; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
 [^13]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^14]: Vermerke im Stellenplan HH 2020–2027; Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.

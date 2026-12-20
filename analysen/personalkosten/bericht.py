@@ -261,6 +261,8 @@ def main():
     a = lambda b, j: de(anteile[b][j], 1)
     hb = {h["nr"]: h for h in hebel}
     eur = lambda nr: de(abs(float(hb[nr]["wirkung_eur_jahr"])) / 1e6, 2)
+    PREIS_2032 = 1.035 ** 7   # DOKUPRAXIS §13: Wirkung 2032 = Wert Ist 2025 × 1,035^7
+    eur32 = lambda nr: de(abs(float(hb[nr]["wirkung_eur_jahr"])) / 1e6 * PREIS_2032, 2)
     z_ = lambda j: sk[(j, "Z10")] / 1e6
     umg_zeilen = "\n".join(f"| {u['einheit']} | {de(float(u['verschoben_brutto']), 1)} | "
                            f"{'+' if float(u['netto']) >= 0 else '−'}{de(abs(float(u['netto'])), 1)} |" for u in umg_2020)
@@ -357,15 +359,15 @@ sehen in den Zahlen gleich aus. Beim Personalmanagement liegen wahrscheinlich Au
 
 ## 5 Was kann der Kreis steuern?
 
-| Stellschraube | Drehung | Wirkung je Jahr | wer entscheidet |
+| Stellschraube | Drehung | Wirkung 2032 je Jahr | wer entscheidet |
 |---|---|---:|---|
-| Stellenzahl | 10 besetzte Stellen weniger | −{eur('S5')} Mio. EUR | Kreistag |
-| Befristete Stellen | 10 von 53 auslaufen lassen | −{eur('S12')} Mio. EUR | Verwaltung, Kreistag |
-| Wiederbesetzung | Altersabgänge 3 Monate später besetzen | −{eur('S6')} Mio. EUR | Verwaltung |
-| Höherbewertungen 2027 | nicht vollziehen | −{eur('S8')} Mio. EUR | Verwaltung, Kreistag |
-| zum Vergleich: Tarifabschluss | +1 Prozentpunkt | +{eur('S1')} Mio. EUR | Tarifparteien |
+| Stellenzahl | 10 besetzte Stellen weniger | −{eur32('S5')} Mio. EUR | Kreistag |
+| Befristete Stellen | 10 von 53 auslaufen lassen | −{eur32('S12')} Mio. EUR | Verwaltung, Kreistag |
+| Wiederbesetzung | Altersabgänge 3 Monate später besetzen | −{eur32('S6')} Mio. EUR | Verwaltung |
+| Höherbewertungen 2027 | nicht vollziehen | −{eur32('S8')} Mio. EUR | Verwaltung, Kreistag |
+| zum Vergleich: Tarifabschluss | +1 Prozentpunkt | +{eur32('S1')} Mio. EUR | Tarifparteien |
 
-Stand 2025, ohne künftige Tarifsteigerung.[^10]
+Wirkung im Preisstand 2032, Basis Ist 2025.[^10]
 
 ## 6 Wie kann die Stellenzahl bis 2032 sinken?
 
@@ -480,8 +482,8 @@ Verschoben ist je Planjahr das Kleinere aus Abgängen und Zugängen innerhalb de
 [^7]: Frei = Soll minus besetzt am 30.06., jeweils aus der Vorjahresspalte der Teilstellenpläne 2024–2027 (Stellenanteile, Teilzeit zählt anteilig); durchgehend frei = kleinster Wert der vier Stichtage je Produkt; `out/stellen_frei_stichtage.csv`, `out/stellen_dauerhaft_frei.csv`.
 [^8]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38) = {de(se_k['je_stelle'] / 1e3, 1)} TEUR; Abgänge 4 % wie Modellannahme.
 [^9]: Der Ansatz 2025 deckte das Soll nur zu 89 %, gemessen an den Kosten je besetzter Stelle (analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md).
-[^10]: Rechenweg je Zeile: `out/stellschrauben.csv`; Aufwand je besetzter Stelle wie Fußnote 8.
-[^11]: Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Trend ab Plan 2027 mit 3 % Tarif ab 2028; Dämpfungspaket ohne Doppelzählung; `out/projektion.csv`, `out/projektion_hebel.csv`.
+[^10]: Wert Ist 2025 (Aufwand je besetzter Stelle wie Fußnote 8, Rechenweg je Zeile `out/stellschrauben.csv`) × 1,035^7 = Preisstand 2032 (Tarifsteigerung 3,5 % im Jahr); 10 Stellen: 0,84 Mio. EUR × 1,27.
+[^11]: Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Trend ab Plan 2027 wie Teil 6 (Fortschreibung 2020–2025 mit Stellenentwicklung, {pj_(sk[(2020, 'Z10')], sk[(2025, 'Z10')])} % im Jahr); Preisstand nach einheitlicher Regel: Tarif 3,5 % im Jahr, Kosten je Stelle = Ist 2025 × 1,035^(Jahr−2025), 2032 {de(se_k['je_stelle'] * 1.035 ** 7 / 1e3, 1)} TEUR. Der Plan 2027 liegt je besetzter Stelle {de(abs(100 * (z10[2027] * 1e6 / besetzt(2026) / (se_k['je_stelle'] * 1.035 ** 2) - 1)), 1)} % {'unter' if z10[2027] * 1e6 / besetzt(2026) < se_k['je_stelle'] * 1.035 ** 2 else 'über'} diesem Pfad. Dämpfungspaket ohne Doppelzählung; `out/projektion.csv`, `out/projektion_hebel.csv`.
 [^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende (Kompromiss: die Hälfte), Musikschule 13,4 besetzte Stellen ab 2028 (Kompromiss: 6,7), Renten HH2027_T1 S. 41; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
 [^13]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^14]: Vermerke im Stellenplan HH 2020–2027; Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.

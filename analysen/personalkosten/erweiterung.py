@@ -22,7 +22,8 @@ BESOLDUNG = HIER / "daten" / "besoldung_lsa_A_jahresmittel_2020-2026.csv"
 T19 = ROOT / "analysen" / "szenarien" / "out" / "t19_szenarien.csv"
 
 STUFE_A, STUFE_A_ALT, ENDSTUFE = "6", "8", "8"    # Bezugsstufen Besoldung; Endstufe für die Umlage-Bemessung
-TARIF_AB_2028 = 0.03        # [S] jährliche Tarif-/Besoldungssteigerung ab 2028 (Planannahme 2027: HH2027_T1 S. 37)
+TARIF_AB_2028 = 0.035       # [S] Preisstand nach DOKUPRAXIS §13: 3,5 % im Jahr ab Ist 2025 (Faktor 1,035^(Jahr−2025))
+BESETZT_2025 = 879.862      # besetzte Stellen 30.06.2025 gesamt, HH2027_T1 S. 38 (wie modell.py)
 ABGAENGE_ALTER = {2028: 3, 2029: 12, 2030: 26, 2031: 29, 2032: 27}   # HH2027_T1 S. 41
 WIEDERBESETZUNG_MONATE = 3
 WEGFALL_VARIANTEN = {"alle": 1.0, "Kompromiss": 0.5, "keine": 0.0}  # Anteil weicher Stellen, der bei Fristende wegfällt
@@ -272,18 +273,22 @@ def projektion(k, z10, fz):
     g_p = cagr(z10[2020], z10[2025], 5)
     g_t = cagr(ti[2020], ti[2025], 5)
     g_m = cagr(bes[2020], bes[2025], 5)
-    g_r = (1 + g_p) / ((1 + g_t) * (1 + g_m)) - 1
+    g_r_hist = (1 + g_p) / ((1 + g_t) * (1 + g_m)) - 1
     t19 = {(z["szenario"], int(z["jahr"])): float(z["personal"]) for z in lies(T19)}
     p27, b27 = z10[2027], bes[2026]      # Plan 2027; besetzt 30.06.2026 = Stand im Plan 2027
     je27 = p27 / b27
+    je25 = z10[2025] / BESETZT_2025      # §13: Stückkosten Ist 2025, nominal mit 1,035^(Jahr−2025) fortgeschrieben
+    # Trendpfad = Teil 6 (T19 B1-a, Trend 2020–2025 mit Stellenentwicklung); Rest so, dass Tarif × Stellen × Rest = Trend
+    g_b1 = cagr(t19[("B1-a", 2027)], t19[("B1-a", 2032)], 5)
+    g_r = (1 + g_b1) / ((1 + TARIF_AB_2028) * (1 + g_m)) - 1
     jahre = range(2027, 2033)
     abbau_ziel = soll[2027] - soll[2022]
 
     def pfad(m=g_m, r=g_r, t=TARIF_AB_2028):
         return {j: p27 * ((1 + t) * (1 + m) * (1 + r)) ** (j - 2027) for j in jahre}
 
-    def je_stelle(j, r=g_r, t=TARIF_AB_2028):
-        return je27 * ((1 + t) * (1 + r)) ** (j - 2027)
+    def je_stelle(j, t=TARIF_AB_2028):
+        return je25 * (1 + t) ** (j - 2025)
 
     m0 = pfad()
     frei = pfad(m=0.0)
@@ -322,7 +327,7 @@ def projektion(k, z10, fz):
       "Abgänge HH2027_T1 S. 41 je Jahr")
     h("P5", "Befristete Stellen bei Fristende nicht verlängern (ohne Musikschule, ohne Projekte)",
       {j: m0[j] - befr[j] for j in jahre}, "besetzte befristete Stellen Plan 2027 nach Fristende (HH2027_T1 Stellenplan)")
-    h("P6", "Tarif ab 2028 1 Punkt niedriger (nicht steuerbar)", tarif_minus, f"{de(100 * TARIF_AB_2028)} % → {de(100 * TARIF_AB_2028 - 1)} %")
+    h("P6", "Tarif 1 Punkt niedriger (nicht steuerbar)", tarif_minus, f"{de(100 * TARIF_AB_2028, 1)} % → {de(100 * TARIF_AB_2028 - 1, 1)} %")
     h("Paket", "Dämpfungspaket P2 + P3 + P4 (P5 steckt in P2)", paket, "Summe; befristete Abgänge zählen zum Stellenziel; verzögert besetzt werden nur Altersabgänge, deren Stelle nicht wegfällt")
     # Abbau in Christians Reihenfolge (20.12.2026): 1 befristete und Projektstellen nach Fristende, 2 Musikschule (Frist 2027),
     # 3 allgemeine Abgänge, 4 Altersabgänge; Ziel −abbau_ziel besetzte Stellen bis 2032, so früh wie die Quellen es zulassen
@@ -369,7 +374,7 @@ def projektion(k, z10, fz):
                            "renten_nachbesetzbar": round(kv["renten"] - r_v, 1), "abbau_kum": round(cum_v, 1),
                            "ersparnis_mio": round(cum_v * je_stelle(j) / 1e6, 2)})
     schreibe("abbaupfad_varianten.csv", pfad_v)
-    kenn = {"g_p": g_p, "g_t": g_t, "g_m": g_m, "g_r": g_r, "je27": je27, "b27": b27, "abbau_ziel": abbau_ziel,
+    kenn = {"g_p": g_p, "g_t": g_t, "g_m": g_m, "g_r": g_r, "g_r_hist": g_r_hist, "je25": je25, "je32": je_stelle(2032), "je27": je27, "b27": b27, "abbau_ziel": abbau_ziel,
             "bes2020": bes[2020], "bes2025": bes[2025], "g_m0": cagr(m0[2027], m0[2032], 5),
             "g_paket": cagr(paket[2027], paket[2032], 5), "g_frei": cagr(frei[2027], frei[2032], 5),
             "g_frei_mix": (1 + TARIF_AB_2028) * (1 + g_r / 2) - 1, "g_b1": cagr(t19[("B1-a", 2027)], t19[("B1-a", 2032)], 5)}
@@ -428,8 +433,8 @@ def main():
         for z in nb:
             f.write(f"| {z['planjahr']} | {z['vermerk']} | {z['richtung']} | {de(z['stellen'], 1)} | {de(z['eur_jahr_stufe_niedrig'])} | {de(z['eur_jahr_stufe_hoch'])} |\n")
         f.write(f"\n## Wirkung bis 2032\n\nVergangenheit 2020–2025: Personalaufwand {de(100 * kenn['g_p'], 2)} %/J = Tarif {de(100 * kenn['g_t'], 2)} % × "
-                f"besetzte Stellen {de(100 * kenn['g_m'], 2)} % × Rest {de(100 * kenn['g_r'], 2)} %.\n"
-                f"Wachstum 2027–2032: B1-a {de(100 * kenn['g_b1'], 2)} %/J, M0 {de(100 * kenn['g_m0'], 2)} %/J, Paket {de(100 * kenn['g_paket'], 2)} %/J; "
+                f"besetzte Stellen {de(100 * kenn['g_m'], 2)} % × Rest {de(100 * kenn['g_r_hist'], 2)} %.\n"
+                f"Wachstum 2027–2032: B1-a {de(100 * kenn['g_b1'], 2)} %/J, M0 {de(100 * kenn['g_m0'], 2)} %/J, Paket {de(100 * kenn['g_paket'], 2)} %/J; "  # Trendrest ab 2027 siehe g_r
                 f"nur Stellen eingefroren {de(100 * kenn['g_frei'], 2)} %/J, dazu Drift halbiert {de(100 * kenn['g_frei_mix'], 2)} %/J.\n\n"
                 "| Nr. | Stellschraube | 2032 Mio. EUR | Summe 2028–2032 | Regel |\n|---|---|---:|---:|---|\n")
         for z in hb:

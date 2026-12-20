@@ -42,6 +42,7 @@ analysen/personal/zeitreihe/befristete.py
 analysen/personal/zeitreihe/ku_vermerke.py
 analysen/personal/zeitreihe/auswertung_zeitreihe.py
 analysen/personal/zeitreihe/grafiken.py
+analysen/personalkosten/stellenplan/erfasse_stellenplan.py
 analysen/jugendhilfe/zeitreihen.py
 analysen/jugendhilfe/vorjahre.py
 analysen/jugendhilfe/normierung.py

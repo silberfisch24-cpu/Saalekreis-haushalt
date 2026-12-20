@@ -1,0 +1,283 @@
+planjahr;dokument_id;seite;quelle;kreis;teilplan;teil;funktion;gruppe;anzahl;art;typ;datum;von;zu;richtung;text
+2021;HH2021_T1;114;Gesamtstellenplan;Kern;;A;Leitende/-r Kreisverwaltungsdirektor/- in;A16;1.0;KU;zum Termin;2020-12-31;15;16;höher;A16 31.12.2020 von A 15 zu A 16 nach Stellenüberprüfung vom 16.07.2020
+2021;HH2021_T1;114;Gesamtstellenplan;Kern;;A;Leitende/-r Kreisverwaltungsdirektor/- in;A16;1.0;KU;zum Termin;2020-12-31;15;16;höher;A16 31.12.2020 von A 15 zu A 16 nach Stellenüberprüfung von 16.07.2020
+2021;HH2021_T1;114;Gesamtstellenplan;Kern;;A;Kreisverwaltungsoberrat/-rätin;A14;1.0;KW;zum Termin;2023-08-31;;;;31.08.2023 Ende ATZ- Blockmodell: Arbeit 01.12.2009-15.10.2016, Freistellung 16.10.2016-31.08.2023 ATZ-Blockmodell: Arbeit 01.12.2009-15.10.2016, Freistellung 16.10.2016-31.08.2023 Laufbahnbefähigung 
+2021;HH2021_T1;114;Gesamtstellenplan;Kern;;A;Kreisamtsrat/-rätin;A12;1.0;KU;zum Termin;2020-12-31;11;12;höher;A12 31.12.2020 von A 11 zu A 12 nach Aktualisierung und Überprüfung der Stb
+2021;HH2021_T1;114;Gesamtstellenplan;Kern;;A;Kreisinspektor/-in;A9;1.0;KW;zum Termin;2023-03-31;;;;31.03.2023 Ende ATZ- Blockmodell: Arbeit 01.12.2009-31.07.2016, Freistellung 01.08.2016-31.03.2023
+2021;HH2021_T1;114;Gesamtstellenplan;Kern;;A;Kreisamtsinspektor/-in;A9mD;1.0;KW;zum Termin;2026-08-31;;;;31.08.2026 ATZ- Teilzeitmodell: 01.11.2011-31.08.2026 ATZ-Teilzeitmodell: 01.11.2011-31.08.2026
+2021;HH2021_T1;114;Gesamtstellenplan;Kern;;A;Kreishauptsekretär/-in;A8;1.0;KU;zum Termin;2020-12-31;7;8;höher;A8 31.12.2020 von A 7 zu A 8 nach Überprüfung der Dienstpostenbewertung vom 06.08.2019
+2021;HH2021_T1;114;Gesamtstellenplan;Kern;;A;Kreishauptsekretär/-in;A8;1.0;KU;zum Termin;2020-12-31;9mD;8;tiefer;A8 31.12.2020 von A 9mD zu A 8 nach Dienstpostenbewertung vom 16.01.2020
+2021;HH2021_T1;116;Gesamtstellenplan;Kern;;B;Fachkoordinator/ -in Systemadministration;E12;1.0;KU;zum Termin;2020-12-31;10;12;höher;12 31.12.2020 von EG 10 zu EG 12 nach Umstrukturierung uns Stellenbewertung vom 22.04.20
+2021;HH2021_T1;116;Gesamtstellenplan;Kern;;B;SB Abfallwirtschaft/ Landwirtschaft;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Ausscheiden Stelleninhaber lt. StB 07/2011
+2021;HH2021_T1;117;Gesamtstellenplan;Kern;;B;SB Städtebau;E11;3.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 10.11.2016
+2021;HH2021_T1;117;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 03.07.2019
+2021;HH2021_T1;117;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 03.07.2019
+2021;HH2021_T1;117;Gesamtstellenplan;Kern;;B;Medienkoordinator/in;E10;1.0;KU;zum Termin;2020-12-31;9a;10;höher;10 31.12.2020 von EG 9a zu EG 10 nach Stellenbewertung vom 10.03.2020
+2021;HH2021_T1;117;Gesamtstellenplan;Kern;;B;SB Kommunikation/ Bürgerbeteiligung;E10;1.0;KU;zum Termin;2020-12-31;9b;10;höher;10 31.12.2020 von EG 9b zu EG 10 nach Stellenbewertung vom 17.12.2019
+2021;HH2021_T1;117;Gesamtstellenplan;Kern;;B;IT - Fachadministration;E10;3.0;KU;zum Termin;2020-12-31;;;;10 31.12.2020 Verwendung in der IT zur Umsetzung Digitalpakt Schule
+2021;HH2021_T1;117;Gesamtstellenplan;Kern;;B;IT - Fachadministration;E10;1.0;KU;zum Termin;2020-12-31;9a;10;höher;10 31.12.2020 von EG 9a zu EG 10 nach Umwandlung und Stellenbewertung vom 02.04.2020
+2021;HH2021_T1;118;Gesamtstellenplan;Kern;;B;Bildungsmanager/in;E10;1.0;KU;bei Ausscheiden/künftig;;10;9c;tiefer;09c von EG 10 zu EG 9c nach Ausscheiden Stelleninhaber
+2021;HH2021_T1;118;Gesamtstellenplan;Kern;;B;SB Städtebau;E10;1.0;KU;zum Termin;2020-12-31;11;10;tiefer;10 31.12.2020 von EG 11 zu EG 10 nach Stellenbewertung vom 10.11.2016
+2021;HH2021_T1;118;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E10;1.0;KU;zum Termin;2020-12-31;11;10;tiefer;10 31.12.2020 von EG 11 zu EG 10 nach Stellenbewertung vom 03.07.2019
+2021;HH2021_T1;118;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft/ Vermögensverwaltung;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Ausscheiden Stelleninhaber lt. StB 03/2017
+2021;HH2021_T1;118;Gesamtstellenplan;Kern;;B;SB Veterinärrecht;E9c;1.0;KU;zum Termin;2020-12-31;9b;9c;höher;09c 31.12.2020 von EG 9b zu EG 9c nach Stellenbewertung vom 05.06.2019
+2021;HH2021_T1;118;Gesamtstellenplan;Kern;;B;SB Kreisarchiv;E9c;1.0;KU;zum Termin;2020-12-31;9a;9c;höher;09c 31.12.2020 von EG 9a zu EG 9c nach Stellenbewertung vom 06.04.2020
+2021;HH2021_T1;119;Gesamtstellenplan;Kern;;B;SB Erziehungshilfen;S14;0.85;KU;zum Termin;2020-12-31;S12;S14;höher;S14 31.12.2020 von S 12 zu S 14 nach Ruckführung der Stelle
+2021;HH2021_T1;119;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 08/2017
+2021;HH2021_T1;119;Gesamtstellenplan;Kern;;B;SB Bundeselterngeld;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2021;HH2021_T1;119;Gesamtstellenplan;Kern;;B;Teamleiter/-in Bundeselterngeld;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2021;HH2021_T1;119;Gesamtstellenplan;Kern;;B;SB Grundsicherung/ HLU;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020
+2021;HH2021_T1;119;Gesamtstellenplan;Kern;;B;SB Eingliederungshilfe;E9b;1.0;KU;zum Termin;2020-12-31;9a;9b;höher;09b 31.12.2020 von EG 9a zu EG 9b nach Umstrukturierung
+2021;HH2021_T1;120;Gesamtstellenplan;Kern;;B;Sozialarbeiter/ -in Fachdienst;S12;2.0;KU;zum Termin;2020-12-31;9a;S12;Wechsel S/E;S12 31.12.2020 von EG 9a zu S 12 nach Umstrukturierung und Stellenbewertung vom 09.12.2019
+2021;HH2021_T1;120;Gesamtstellenplan;Kern;;B;Sozialarbeiter/ -in Fachdienst;S12;1.0;KU;zum Termin;2020-12-31;9b;S12;Wechsel S/E;S12 31.12.2020 von EG 9b zu S 12 nach Umstrukturierung und Stellenbewertung vom 09.12.2019
+2021;HH2021_T1;120;Gesamtstellenplan;Kern;;B;Sozialarbeiter/ -in Fachdienst;S12;6.0;KU;zum Termin;2020-12-31;S11b;S12;höher;S12 31.12.2020 von S 11b zu S 12 nach Stellenbewertung vom 09.12.2019
+2021;HH2021_T1;120;Gesamtstellenplan;Kern;;B;SB Rückgriff im Unterhaltsvorschuss;E9a;1.0;KU;zum Termin;2020-12-31;6;9a;höher;09a 31.12.2020 von EG 6 zu EG 9a nach Verlagerung und Umstrukturierung
+2021;HH2021_T1;121;Gesamtstellenplan;Kern;;B;SB Bezügerechnung;E9a;1.0;KU;zum Termin;2022-06-30;9a;5;tiefer;05 30.06.2022 von EG 9a zu EG 5 (Leer-/ Springerstelle) nach Ausscheiden ATZ-Blockmodell: Arbeit 01.01.2019-30.09.2020, Freistellung 01.10.2020-30.06.2022
+2021;HH2021_T1;121;Gesamtstellenplan;Kern;;B;SB IT-Fachkoordinator/-in;E9a;0.9;KU;zum Termin;2020-12-31;10;9a;tiefer;09a 31.12.2020 von EG 10 zu EG 9a nach Umstrukturierung und Stellenbewertung vom 12.09.2019
+2021;HH2021_T1;121;Gesamtstellenplan;Kern;;B;Objektleiter/in;E9a;1.0;KU;zum Termin;2020-12-31;S8a;9a;Wechsel S/E;09a 31.12.2020 von S 8a zu EG 9a nach Umstrukturierung und Stellenbewertung vom 21.11.2019 | RU
+2021;HH2021_T1;121;Gesamtstellenplan;Kern;;B;SB Betreuungsbehörde;E9a;1.0;KU;bei Ausscheiden/künftig;;9a;8;tiefer;08 von EG 9a zu EG 8 nach Ausscheiden Stelleninhaber
+2021;HH2021_T1;122;Gesamtstellenplan;Kern;;B;Hygieneinspektor/in;E9a;1.0;KU;zum Termin;2020-12-31;8;9a;höher;09a 31.12.2020 von EG 8 zu EG 9a nach Umstrukturierung und Stellenbewertung vom 16.11.2017
+2021;HH2021_T1;122;Gesamtstellenplan;Kern;;B;SB FTZ (Atemschutz);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2021;HH2021_T1;122;Gesamtstellenplan;Kern;;B;SB FTZ (Fahrzeuge);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2021;HH2021_T1;122;Gesamtstellenplan;Kern;;B;SB Haushalt/ Berichtswesen;E8;1.0;KU;zum Termin;2020-12-31;5;8;höher;08 31.12.2020 von EG 5 zu EG 8 nach Stellenbewertung vom 09.04.2020
+2021;HH2021_T1;122;Gesamtstellenplan;Kern;;B;Hallenwart/in;E7;1.0;KU;bei Ausscheiden/künftig;;7;4;tiefer;04 von EG 7 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2021;HH2021_T1;123;Gesamtstellenplan;Kern;;B;SB Schulentwicklungspl./ Rückerst. Fahrtk.;E6;1.0;KU;zum Termin;2020-12-31;5;6;höher;06 31.12.2020 von EG 5 zu EG 6 nach Stellenbewertung vom 30.03.2020
+2021;HH2021_T1;123;Gesamtstellenplan;Kern;;B;SB Buchungen/ Büroassistenz;E6;1.0;KU;bei Ausscheiden/künftig;;6;5;tiefer;05 von EG 6 zu EG 5 nach Stellenbewertung vom 26.02.2020
+2021;HH2021_T1;123;Gesamtstellenplan;Kern;;B;Hallenwart/in;E6;1.0;KU;bei Ausscheiden/künftig;;6;4;tiefer;04 von EG 6 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2021;HH2021_T1;124;Gesamtstellenplan;Kern;;B;Hallenwart/in;E5;2.0;KU;bei Ausscheiden/künftig;;5;4;tiefer;04 von EG 5 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2021;HH2021_T1;124;Gesamtstellenplan;Kern;;B;SB Archiv;E4;1.0;KU;zum Termin;2020-12-31;3;4;höher;04 31.12.2020 von EG 3 zu EG 4 nach Stellenbewertung vom 17.10.2019
+2021;HH2021_T1;124;Gesamtstellenplan;Kern;;B;SB Archiv;E2;1.0;KW;zum Termin;2022-12-31;;;;31.12.2022 Wegfall mit Eintritt in den Ruhestand
+2022;HH2022_HP;118;Gesamtstellenplan;Kern;;A;Kreisverwaltungsoberrat/-rätin;A14;1.0;KW;zum Termin;2023-08-31;;;;31.08.2023 Ende ATZ- Blockmodell: Arbeit 01.12.2009-15.10.2016, Freistellung 16.10.2016-31.08.2023 ATZ-Blockmodell: Arbeit 01.12.2009-15.10.2016, Freistellung 16.10.2016-31.08.2023 Laufbahnbefähigung 
+2022;HH2022_HP;118;Gesamtstellenplan;Kern;;A;Kreisinspektor/-in;A9;1.0;KW;zum Termin;2023-03-31;;;;31.03.2023 Ende ATZ- Blockmodell: Arbeit 01.12.2009-31.07.2016, Freistellung 01.08.2016-31.03.2023
+2022;HH2022_HP;118;Gesamtstellenplan;Kern;;A;Kreisamtsinspektor/-in;A9mD;1.0;KW;zum Termin;2026-08-31;;;;31.08.2026 ATZ- Teilzeitmodell: 01.11.2011-31.08.2026 ATZ-Teilzeitmodell: 01.11.2011-31.08.2026
+2022;HH2022_HP;118;Gesamtstellenplan;Kern;;A;Kreishauptsekretär/-in;A8;1.0;KU;zum Termin;2022-12-31;8;9c;höher;09c 31.12.2022 von A 8 zu EG 9c nach Umstrukturierung und Stellenbewertung
+2022;HH2022_HP;118;Gesamtstellenplan;Kern;;A;Kreisobersekretär/-in;A7;3.0;KU;zum Termin;2022-12-31;7;9a;höher;09a 31.12.2022 von A 7 zu EG 9a nach Anpassung und Stellenbewertung
+2022;HH2022_HP;118;Gesamtstellenplan;Kern;;A;Kreisobersekretär/-in;A7;1.0;KU;zum Termin;2022-12-31;7;9a;höher;09a 31.12.2022 von A7 zu EG 9a nach Umstrukturierung
+2022;HH2022_HP;119;Gesamtstellenplan;Kern;;B;SB Abfallwirtschaft/ Landwirtschaft;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Ausscheiden Stelleninhaber lt. StB 07/2011
+2022;HH2022_HP;119;Gesamtstellenplan;Kern;;B;SB Städtebau;E11;3.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 10.11.2016
+2022;HH2022_HP;119;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 03.07.2019
+2022;HH2022_HP;120;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 03.07.2019
+2022;HH2022_HP;120;Gesamtstellenplan;Kern;;B;SB IT-Betreuung;E10;1.0;KU;bei Ausscheiden/künftig;;10;8;tiefer;08 von EG 10 zu EG 8 nach Stellenbewertung von 08/2021
+2022;HH2022_HP;121;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft/ Vermögensverwaltung;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Ausscheiden Stelleninhaber lt. StB 03/2017
+2022;HH2022_HP;122;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 08/2017
+2022;HH2022_HP;122;Gesamtstellenplan;Kern;;B;SB Bundeselterngeld;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2022;HH2022_HP;122;Gesamtstellenplan;Kern;;B;Teamleiter/-in Bundeselterngeld;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2022;HH2022_HP;122;Gesamtstellenplan;Kern;;B;SB Grundsicherung/ HLU;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020
+2022;HH2022_HP;122;Gesamtstellenplan;Kern;;B;SB Untere Jagd- und Fischereibehörde;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 07.09.2020
+2022;HH2022_HP;123;Gesamtstellenplan;Kern;;B;SB Bezügerechnung;E9a;1.0;KU;zum Termin;2022-06-30;9a;5;tiefer;05 30.06.2022 von EG 9a zu EG 5 (Leer-/ Springerstelle) nach Ausscheiden ATZ-Blockmodell: Arbeit 01.01.2019-30.09.2020, Freistellung 01.10.2020-30.06.2022
+2022;HH2022_HP;123;Gesamtstellenplan;Kern;;B;SB IT-Betreuung/ SAM;E9a;1.0;KU;bei Ausscheiden/künftig;;9a;8;tiefer;08 von EG 9a zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020
+2022;HH2022_HP;124;Gesamtstellenplan;Kern;;B;SB Betreuungsbehörde;E9a;1.0;KU;bei Ausscheiden/künftig;;9a;8;tiefer;08 von EG 9a zu EG 8 nach Ausscheiden Stelleninhaber
+2022;HH2022_HP;124;Gesamtstellenplan;Kern;;B;SB wirtschaftliche Jugendhilfe;E9a;1.0;KU;zum Termin;2022-12-31;9a;9b;höher;09b 31.12.2022 von EG 9a zu EG 9b nach Anpassung
+2022;HH2022_HP;124;Gesamtstellenplan;Kern;;B;SB FTZ (Atemschutz);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2022;HH2022_HP;124;Gesamtstellenplan;Kern;;B;SB FTZ (Fahrzeuge);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2022;HH2022_HP;125;Gesamtstellenplan;Kern;;B;SB Altlasten/Bodenschutz;E7;1.0;KU;zum Termin;2022-12-31;7;9a;höher;09a 31.12.2022 von EG 7 zu EG 9a nach Umstrukturierung und Stellenbewertung vom 01.2021 ATZ-Blockmodell: Arbeit 01.08.2019-31.01.2021, Freistellung 01.02.2021-31.07.2022
+2022;HH2022_HP;125;Gesamtstellenplan;Kern;;B;Hallenwart/in;E7;1.0;KU;bei Ausscheiden/künftig;;7;4;tiefer;04 von EG 7 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2022;HH2022_HP;125;Gesamtstellenplan;Kern;;B;Außenstellenleiter/in Qft./SB Verwaltung KVHS;E6;1.0;KU;zum Termin;2022-12-31;6;8;höher;08 31.12.2022 von EG 6 zu EG 8 nach Stellenbewertung vom 10.2021
+2022;HH2022_HP;125;Gesamtstellenplan;Kern;;B;SB Buchungen/ Büroassistenz;E6;1.0;KU;bei Ausscheiden/künftig;;6;5;tiefer;05 von EG 6 zu EG 5 nach Stellenbewertung vom 26.02.2020
+2022;HH2022_HP;126;Gesamtstellenplan;Kern;;B;Hallenwart/in;E5;2.0;KU;bei Ausscheiden/künftig;;5;4;tiefer;04 von EG 5 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2022;HH2022_HP;127;Gesamtstellenplan;Kern;;B;SB Archiv;E2;1.0;KW;zum Termin;2022-12-31;;;;31.12.2022 Wegfall mit Eintritt in den Ruhestand
+2023;HH2023_HP;112;Gesamtstellenplan;Kern;;A;Kreisverwaltungsoberrat/-rätin;A14;1.0;KW;zum Termin;2023-08-31;;;;31.08.2023 Ende ATZ- Blockmodell: Arbeit 01.12.2009-15.10.2016, Freistellung 16.10.2016-31.08.2023 ATZ-Blockmodell: Arbeit 01.12.2009-15.10.2016, Freistellung 16.10.2016-31.08.2023 Laufbahnbefähigung 
+2023;HH2023_HP;112;Gesamtstellenplan;Kern;;A;Kreisinspektor/-in;A9;1.0;KW;zum Termin;2023-03-31;;;;31.03.2023 Ende ATZ- Blockmodell: Arbeit 01.12.2009-31.07.2016, Freistellung 01.08.2016-31.03.2023
+2023;HH2023_HP;112;Gesamtstellenplan;Kern;;A;Kreisamtsinspektor/-in;A9mD;1.0;KW;zum Termin;2026-08-31;;;;31.08.2026 ATZ- Teilzeitmodell: 01.11.2011-31.08.2026 ATZ-Teilzeitmodell: 01.11.2011-31.08.2026
+2023;HH2023_HP;113;Gesamtstellenplan;Kern;;B;SB Abfallwirtschaft/ Landwirtschaft;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Ausscheiden Stelleninhaber lt. StB 07/2011
+2023;HH2023_HP;114;Gesamtstellenplan;Kern;;B;SB Städtebau;E11;2.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 10.11.2016
+2023;HH2023_HP;114;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 03.07.2019
+2023;HH2023_HP;114;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 03.07.2019
+2023;HH2023_HP;114;Gesamtstellenplan;Kern;;B;SB IT-Betreuung;E10;1.0;KU;bei Ausscheiden/künftig;;10;8;tiefer;08 von EG 10 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020
+2023;HH2023_HP;115;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft/ Vermögensverwaltung;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Ausscheiden Stelleninhaber lt. StB 03/2017
+2023;HH2023_HP;115;Gesamtstellenplan;Kern;;B;SB Personal und Bezüge;E9c;1.0;KU;zum Termin;2022-12-31;7;9c;höher;09c 31.12.2022 von EG 7 zu EG 9c nach Umstrukturierung
+2023;HH2023_HP;116;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 08/2017
+2023;HH2023_HP;116;Gesamtstellenplan;Kern;;B;SB Bundeselterngeld;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2023;HH2023_HP;116;Gesamtstellenplan;Kern;;B;Teamleiter/-in Bundeselterngeld;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2023;HH2023_HP;116;Gesamtstellenplan;Kern;;B;SB Grundsicherung/ HLU;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020
+2023;HH2023_HP;116;Gesamtstellenplan;Kern;;B;SB Grundsicherung/ HLU;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Stellenbewertung
+2023;HH2023_HP;116;Gesamtstellenplan;Kern;;B;SB Untere Jagd- und Fischereibehörde;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 07.09.2020
+2023;HH2023_HP;118;Gesamtstellenplan;Kern;;B;SB Betreuungsbehörde;E9a;1.0;KU;bei Ausscheiden/künftig;;9a;8;tiefer;08 von EG 9a zu EG 8 nach Ausscheiden Stelleninhaber
+2023;HH2023_HP;118;Gesamtstellenplan;Kern;;B;SB FTZ (Atemschutz);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2023;HH2023_HP;118;Gesamtstellenplan;Kern;;B;SB FTZ (Fahrzeuge);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2023;HH2023_HP;119;Gesamtstellenplan;Kern;;B;Hallenwart/in;E7;1.0;KU;bei Ausscheiden/künftig;;7;4;tiefer;04 von EG 7 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2023;HH2023_HP;119;Gesamtstellenplan;Kern;;B;SB Buchungen/ Büroassistenz;E6;1.0;KU;bei Ausscheiden/künftig;;6;5;tiefer;05 von EG 6 zu EG 5 nach Stellenbewertung vom 26.02.2020
+2023;HH2023_HP;121;Gesamtstellenplan;Kern;;B;Hallenwart/in;E5;2.0;KU;bei Ausscheiden/künftig;;5;4;tiefer;04 von EG 5 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2024;HH2024_KF;122;Gesamtstellenplan;Kern;;A;Kreisamtsinspektor/-in;A9mD;1.0;KW;zum Termin;2026-08-31;;;;31.08.2026 ATZ- Teilzeitmodell: 01.11.2011-31.08.2026 ATZ-Teilzeitmodell: 01.11.2011-31.08.2026
+2024;HH2024_KF;123;Gesamtstellenplan;Kern;;B;SB Abfallwirtschaft/ Landwirtschaft;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Ausscheiden Stelleninhaber lt. StB 07/2011
+2024;HH2024_KF;124;Gesamtstellenplan;Kern;;B;SB Städtebau;E11;2.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 10.11.2016
+2024;HH2024_KF;124;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 03.07.2019
+2024;HH2024_KF;124;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E11;1.0;KU;bei Ausscheiden/künftig;;11;10;tiefer;10 von EG 11 zu EG 10 nach Stellenbewertung vom 03.07.2019
+2024;HH2024_KF;124;Gesamtstellenplan;Kern;;B;SB IT-Betreuung;E10;1.0;KU;bei Ausscheiden/künftig;;10;8;tiefer;08 von EG 10 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020
+2024;HH2024_KF;125;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft/ Vermögensverwaltung;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Ausscheiden Stelleninhaber lt. StB 03/2017
+2024;HH2024_KF;126;Gesamtstellenplan;Kern;;B;SB Verkehrsorganisation;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Stellenbewertung
+2024;HH2024_KF;126;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 08/2017
+2024;HH2024_KF;126;Gesamtstellenplan;Kern;;B;SB Bundeselterngeld;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2024;HH2024_KF;126;Gesamtstellenplan;Kern;;B;Teamleiter/-in Bundeselterngeld;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2024;HH2024_KF;126;Gesamtstellenplan;Kern;;B;SB Grundsicherung/ HLU;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020
+2024;HH2024_KF;128;Gesamtstellenplan;Kern;;B;SB Betreuungsbehörde;E9a;1.0;KU;bei Ausscheiden/künftig;;9a;8;tiefer;08 von EG 9a zu EG 8 nach Ausscheiden Stelleninhaber
+2024;HH2024_KF;129;Gesamtstellenplan;Kern;;B;SB FTZ (Atemschutz);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2024;HH2024_KF;129;Gesamtstellenplan;Kern;;B;SB FTZ (Fahrzeuge);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2024;HH2024_KF;129;Gesamtstellenplan;Kern;;B;SB Inventur und Verwaltung;E7;1.0;KU;bei Ausscheiden/künftig;;7;6;tiefer;06 von EG 7 zu EG 6 nach Stellenbewertung
+2024;HH2024_KF;129;Gesamtstellenplan;Kern;;B;Hallenwart/in;E7;1.0;KU;bei Ausscheiden/künftig;;7;4;tiefer;04 von EG 7 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2024;HH2024_KF;130;Gesamtstellenplan;Kern;;B;SB Buchungen/ Büroassistenz;E6;1.0;KU;bei Ausscheiden/künftig;;6;5;tiefer;05 von EG 6 zu EG 5 nach Stellenbewertung vom 26.02.2020
+2024;HH2024_KF;131;Gesamtstellenplan;Kern;;B;Hallenwart/in;E5;2.0;KU;bei Ausscheiden/künftig;;5;4;tiefer;04 von EG 5 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2025;HH2025_T1;128;Gesamtstellenplan;Kern;;A;Kreisamtsinspektor/-in;A9mD;1.0;KW;zum Termin;2026-08-31;;;;31.08.2026 ATZ- Teilzeitmodell: 01.11.2011-31.08.2026 ATZ-Teilzeitmodell: 01.11.2011-31.08.2026
+2025;HH2025_T1;129;Gesamtstellenplan;Kern;;B;SGL Zentrale Dienste;E12;1.0;KU;zum Termin;2025-12-31;12;11;tiefer;11 31.12.2025 von EG 12 zu EG 11 nach StB
+2025;HH2025_T1;130;Gesamtstellenplan;Kern;;B;SB IT-Betreuung;E10;1.0;KU;bei Ausscheiden/künftig;;10;8;tiefer;08 von EG 10 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020
+2025;HH2025_T1;131;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft/ Vermögensverwaltung;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Ausscheiden Stelleninhaber lt. StB 03/2017
+2025;HH2025_T1;131;Gesamtstellenplan;Kern;;B;SB Untere Waffen- u. Sprengstoffbehörde;E9c;1.0;KU;zum Termin;2025-12-31;9c;9b;tiefer;09b 31.12.2025 von EG 9c zu EG 9b nach Stellenbewertung
+2025;HH2025_T1;131;Gesamtstellenplan;Kern;;B;SB Bezügerechnung;E9c;1.0;KU;zum Termin;2025-12-31;9c;9a;tiefer;09a 31.12.2025 von EG 9c zu EG 9a nach Anpassung
+2025;HH2025_T1;131;Gesamtstellenplan;Kern;;B;SB Verkehrsorganisation;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Stellenbewertung
+2025;HH2025_T1;132;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 08/2017
+2025;HH2025_T1;132;Gesamtstellenplan;Kern;;B;SB Bundeselterngeld;E9b;2.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2025;HH2025_T1;132;Gesamtstellenplan;Kern;;B;SB Grundsicherung/ HLU;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020
+2025;HH2025_T1;135;Gesamtstellenplan;Kern;;B;SB FTZ (Atemschutz);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2025;HH2025_T1;135;Gesamtstellenplan;Kern;;B;SB FTZ (Fahrzeuge);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2025;HH2025_T1;135;Gesamtstellenplan;Kern;;B;SB Fahrerlaubnis/ Drogen;E8;1.0;KU;zum Termin;2025-12-31;8;9b;höher;09b 31.12.2025 von EG 8 zu EG 9b nach Stellenbewertung
+2025;HH2025_T1;135;Gesamtstellenplan;Kern;;B;SB Inventur und Verwaltung;E7;1.0;KU;bei Ausscheiden/künftig;;7;6;tiefer;06 von EG 7 zu EG 6 nach Stellenbewertung
+2025;HH2025_T1;135;Gesamtstellenplan;Kern;;B;SB Beschaffung;E7;1.0;KU;zum Termin;2025-12-31;7;6;tiefer;06 31.12.2025 von EG 7 zu EG 6 nach Stellenbewertung
+2025;HH2025_T1;135;Gesamtstellenplan;Kern;;B;Hallenwart/in;E7;1.0;KU;bei Ausscheiden/künftig;;7;4;tiefer;04 von EG 7 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2025;HH2025_T1;136;Gesamtstellenplan;Kern;;B;SB Buchungen/ Büroassistenz;E6;1.0;KU;bei Ausscheiden/künftig;;6;5;tiefer;05 von EG 6 zu EG 5 nach Stellenbewertung vom 26.02.2020
+2025;HH2025_T1;136;Gesamtstellenplan;Kern;;B;SB Gebäude- und Energiemanagement;E6;1.0;KU;zum Termin;2025-12-31;6;8;höher;08 31.12.2025 von EG 6 zu EG 8 nach Stellenbewertung
+2025;HH2025_T1;136;Gesamtstellenplan;Kern;;B;SB Wassergefährdende Stoffe;E6;1.0;KU;zum Termin;2025-12-31;6;8;höher;08 31.12.2025 von EG 6 zu EG 8 nach Stellenbewertung
+2025;HH2025_T1;137;Gesamtstellenplan;Kern;;B;Hallenwart/in;E5;2.0;KU;bei Ausscheiden/künftig;;5;4;tiefer;04 von EG 5 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2025;HH2025_T1;137;Gesamtstellenplan;Kern;;B;MA Tierpflege/ Reinigung;E4;1.0;KU;zum Termin;2025-12-31;4;5;höher;05 31.12.2025 von EG 4 zu EG 5 nach Stellenbewertung
+2026;HH2026_T1;136;Gesamtstellenplan;Kern;;B;SB IT-Betreuung;E10;1.0;KU;bei Ausscheiden/künftig;;10;8;tiefer;08 von EG 10 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020
+2026;HH2026_T1;137;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft/ Vermögensverwaltung;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Ausscheiden Stelleninhaber lt. StB 03/2017
+2026;HH2026_T1;137;Gesamtstellenplan;Kern;;B;SB Verkehrsorganisation;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Stellenbewertung
+2026;HH2026_T1;138;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 08/2017
+2026;HH2026_T1;138;Gesamtstellenplan;Kern;;B;SB Bundeselterngeld;E9b;2.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2026;HH2026_T1;138;Gesamtstellenplan;Kern;;B;SB Grundsicherung/ HLU;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020
+2026;HH2026_T1;141;Gesamtstellenplan;Kern;;B;SB FTZ (Atemschutz);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2026;HH2026_T1;141;Gesamtstellenplan;Kern;;B;SB FTZ (Fahrzeuge);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2026;HH2026_T1;141;Gesamtstellenplan;Kern;;B;SB Inventur und Verwaltung;E7;1.0;KU;bei Ausscheiden/künftig;;7;6;tiefer;06 von EG 7 zu EG 6 nach Stellenbewertung
+2026;HH2026_T1;142;Gesamtstellenplan;Kern;;B;Hallenwart/in;E7;1.0;KU;bei Ausscheiden/künftig;;7;4;tiefer;04 von EG 7 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2026;HH2026_T1;142;Gesamtstellenplan;Kern;;B;SB Buchungen/ Büroassistenz;E6;1.0;KU;bei Ausscheiden/künftig;;6;5;tiefer;05 von EG 6 zu EG 5 nach Stellenbewertung vom 26.02.2020
+2026;HH2026_T1;143;Gesamtstellenplan;Kern;;B;Hallenwart/in;E5;2.0;KU;bei Ausscheiden/künftig;;5;4;tiefer;04 von EG 5 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2027;HH2027_T1;126;Gesamtstellenplan;Kern;;A;Kreisverwaltungsdirektor/-in;A15;1.0;KU;zum Termin;2026-12-31;14;15;höher;A15 31.12.2026 von A14 zu A15 nach Dienstpostenbewertung
+2027;HH2027_T1;126;Gesamtstellenplan;Kern;;A;Kreisamtsrat/-rätin;A12;1.0;KW;bei Ausscheiden/künftig;;;;;nach Ausscheiden des Stelleninhabers, Laufbahnbefähigung der Laufbahngruppe 2 zweites Einstiegsamt des technischen Verwaltungsdienstes gem. § 56 Abs. 2 BauO LSA (Ausnahme nach S. 3)
+2027;HH2027_T1;126;Gesamtstellenplan;Kern;;A;Kreisamtmann/-frau;A11;1.0;KU;zum Termin;2026-12-31;10;11;höher;A11 31.12.2026 von A10 zu A11 nach Dienstpostenbewertung
+2027;HH2027_T1;127;Gesamtstellenplan;Kern;;B;AL Kultur und Sport;E14;1.0;KU;zum Termin;2026-12-31;11;14;höher;14 31.12.2026 von EG 11 zu EG 14 nach Aufgabenänderung
+2027;HH2027_T1;128;Gesamtstellenplan;Kern;;B;SB Organisationsmanagement;E11;1.0;KU;zum Termin;2026-12-31;9c;11;höher;11 31.12.2026 von EG 9c zu EG 11 nach Anpassung
+2027;HH2027_T1;128;Gesamtstellenplan;Kern;;B;SGL Fahrerlaubniswesen;E11;1.0;KU;zum Termin;2026-12-31;10;11;höher;11 31.12.2026 von EG 10 zu EG 11 nach Stellenbewertung
+2027;HH2027_T1;128;Gesamtstellenplan;Kern;;B;SB Bauaufsicht;E11;1.0;KU;zum Termin;2026-12-31;6;11;höher;11 31.12.2026 von EG 6 zu EG 11 nach Aufgabenänderung
+2027;HH2027_T1;128;Gesamtstellenplan;Kern;;B;SB IT-Betreuung;E10;1.0;KU;bei Ausscheiden/künftig;;10;8;tiefer;08 von EG 10 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 12/2020
+2027;HH2027_T1;129;Gesamtstellenplan;Kern;;B;SB Naturschutz, Artenschutz;E10;1.0;KU;zum Termin;2026-12-31;9a;10;höher;10 31.12.2026 von EG 9a zu EG 10 nach Stellenbewertung
+2027;HH2027_T1;129;Gesamtstellenplan;Kern;;B;Fachkoordination Bezüge und Administration;E10;1.0;KU;zum Termin;2026-12-31;9c;10;höher;10 31.12.2026 von EG 9c zu EG 10 nach Stellenbewertung
+2027;HH2027_T1;129;Gesamtstellenplan;Kern;;B;SB Gesundheitsmanagement;E9c;1.0;KU;zum Termin;2026-12-31;9b;9c;höher;09c 31.12.2026 von EG 9b zu EG 9c nach Stellenbewertung
+2027;HH2027_T1;129;Gesamtstellenplan;Kern;;B;Beauftragte/ -r für Menschen mit Behinderung;E9c;1.0;KU;zum Termin;2026-12-31;9a;9c;höher;09c 31.12.2026 von EG 9a zu EG 9c nach organisatorischer Anpassung
+2027;HH2027_T1;129;Gesamtstellenplan;Kern;;B;SB Verkehrsorganisation;E9c;1.0;KU;bei Ausscheiden/künftig;;9c;9b;tiefer;09b von EG 9c zu EG 9b nach Stellenbewertung
+2027;HH2027_T1;129;Gesamtstellenplan;Kern;;B;SB Fahrerlaubniswesen/ Gutachten/Neuerteilung;E9c;1.0;KU;zum Termin;2026-12-31;9b;9c;höher;09c 31.12.2026 von EG 9b zu EG 9c nach Anpassung
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;SB Öffentlichkeitsarbeit;E9b;1.0;KU;zum Termin;2026-12-31;7;9b;höher;09b 31.12.2026 von EG 7 zu EG 9b nach Aufgabenänderung
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft/ Vermögensverwaltung;E9b;1.0;KU;zum Termin;2026-12-31;9c;9b;tiefer;09b 31.12.2026 von EG 9c zu EG 9b nach Ausscheiden Stelleninhaber lt. StB 03/2017
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 08/2017
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;SB Tourismus und Marketing;E9b;1.0;KU;zum Termin;2026-12-31;9c;9b;tiefer;09b 31.12.2026 von EG 9c zu EG 9b nach Aufgabenänderung
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;SB Bundeselterngeld;E9b;2.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;SB Grundsicherung/ HLU;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Ausscheiden Stelleninhaber lt. StB 03/2020
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;Schichtführer/-in Leitstelle;E9b;1.0;KU;zum Termin;2026-12-31;9a;9b;höher;09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;Schichtführer/-in Leitstelle;E9b;2.0;KU;zum Termin;2026-12-31;9a;9b;höher;09b 31.12.2026 von EG 9a zu EG 9b nach Stellenbewertung
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;Koordination Schülerwohnheime;E9b;1.0;KU;zum Termin;2026-12-31;9a;9b;höher;09b 31.12.2026 von EG 9a zu EG 9b nach Aufgabenänderung
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;SB IuK Leitstelle / IT- Fachkoordination;E9b;1.0;KU;zum Termin;2026-12-31;9a;9b;höher;09b 31.12.2026 von EG 9a zu EG 9b nach Aufgabenänderung
+2027;HH2027_T1;130;Gesamtstellenplan;Kern;;B;Musikschullehrer/in;E9b;1.0;KU;zum Termin;2026-12-31;9a;9b;höher;09b 31.12.2026 von EG 9a zu EG 9b nach Anpassung
+2027;HH2027_T1;131;Gesamtstellenplan;Kern;;B;SB Wirtschaftliche Jugendhilfe;E9b;1.0;KU;zum Termin;2026-12-31;S14;9b;Wechsel S/E;09b 31.12.2026 von S14 zu EG 9b nach Anpassung
+2027;HH2027_T1;131;Gesamtstellenplan;Kern;;B;SB Finanzwirtschaft;E9a;1.0;KU;zum Termin;2026-12-31;9c;9a;tiefer;09a 31.12.2026 von EG 9c zu EG 9a nach Anpassung
+2027;HH2027_T1;131;Gesamtstellenplan;Kern;;B;SB Vollstreckung Außendienst;E9a;1.0;KU;zum Termin;2026-12-31;7;9a;höher;09a 31.12.2026 von EG 7 zu EG 9a nach Stellenbewertung
+2027;HH2027_T1;131;Gesamtstellenplan;Kern;;B;Disponent/ -in Leitstelle;E9a;1.0;KU;zum Termin;2026-12-31;6;9a;höher;09a 31.12.2026 von EG 6 zu EG 9a nach Aufgabenänderung
+2027;HH2027_T1;132;Gesamtstellenplan;Kern;;B;SB Beurkundungen/ Unterhalt;E9a;2.0;KU;zum Termin;2026-12-31;8;9a;höher;09a 31.12.2026 von EG 8 zu EG 9a nach Stellenbewertung
+2027;HH2027_T1;132;Gesamtstellenplan;Kern;;B;SB Projektfördermittel;E9a;1.0;KU;zum Termin;2026-12-31;5;9a;höher;09a 31.12.2026 von EG 5 zu EG 9a nach Stellenbewertung
+2027;HH2027_T1;132;Gesamtstellenplan;Kern;;B;SB Kfz-Zulassung/ Fachberatung;E9a;1.0;KU;zum Termin;2026-12-31;7;9a;höher;09a 31.12.2026 von EG 7 zu EG 9a nach Stellenbewertung
+2027;HH2027_T1;132;Gesamtstellenplan;Kern;;B;SB Objektmanagement;E9a;1.0;KU;zum Termin;2026-12-31;8;9a;höher;09a 31.12.2026 von EG 8 zu EG 9a nach Aufgabenänderung,
+2027;HH2027_T1;132;Gesamtstellenplan;Kern;;B;SB Objektmanagement;E9a;1.0;KU;zum Termin;2026-12-31;7;9a;höher;09a 31.12.2026 von EG 7 zu EG 9a nach Aufgabenänderung
+2027;HH2027_T1;132;Gesamtstellenplan;Kern;;B;SB Kreiskasse/ Forderungsm./ stellv. Kassenl.;E9a;1.0;KU;zum Termin;2026-12-31;9b;9a;tiefer;09a 31.12.2026 von EG 9b zu EG 9a nach Aufgabenänderung
+2027;HH2027_T1;132;Gesamtstellenplan;Kern;;B;Sozialmedizinische Assistenz;E9a;1.0;KU;zum Termin;2026-12-31;5;9a;höher;09a 31.12.2026 von EG 5 zu EG 9a nach Stellenbewertung
+2027;HH2027_T1;133;Gesamtstellenplan;Kern;;B;SB Katastrophenschutz;E9a;1.0;KU;zum Termin;2026-12-31;9c;9a;tiefer;09a 31.12.2026 von EG 9c zu EG 9a nach Anpassung
+2027;HH2027_T1;133;Gesamtstellenplan;Kern;;B;SB FTZ (Atemschutz);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2027;HH2027_T1;133;Gesamtstellenplan;Kern;;B;SB Geschäftsstelle Kreistag;E8;1.0;KU;bei Ausscheiden/künftig;;6;8;höher;08 von EG 6 zu EG 8 nach Stellenbewertung
+2027;HH2027_T1;133;Gesamtstellenplan;Kern;;B;Springerhausmeister/ -in;E7;1.0;KU;zum Termin;2026-12-31;5;7;höher;07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung
+2027;HH2027_T1;134;Gesamtstellenplan;Kern;;B;Schulhausmeister/ -in;E7;7.0;KU;zum Termin;2026-12-31;5;7;höher;07 31.12.2026 von EG 5 zu EG 7 nach Stellenbewertung
+2027;HH2027_T1;134;Gesamtstellenplan;Kern;;B;Hallenwart/in;E7;1.0;KU;bei Ausscheiden/künftig;;7;4;tiefer;04 von EG 7 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2027;HH2027_T1;134;Gesamtstellenplan;Kern;;B;SB FTZ (Fahrzeuge);E6;1.0;KU;zum Termin;2026-12-31;8;6;tiefer;06 31.12.2026 von EG 8 zu EG 6 nach Stellenbewertung
+2027;HH2027_T1;134;Gesamtstellenplan;Kern;;B;SB Buchungen/ Büroassistenz;E6;1.0;KU;bei Ausscheiden/künftig;;6;5;tiefer;05 von EG 6 zu EG 5 nach Stellenbewertung vom 26.02.2020
+2027;HH2027_T1;135;Gesamtstellenplan;Kern;;B;Hallenwart/in;E5;2.0;KU;bei Ausscheiden/künftig;;5;4;tiefer;04 von EG 5 zu EG 4 nach Ausscheiden Stelleninhaber lt. StB 05/2019
+2020;HH2020_HP;122;Anlage je Teilplan;;11111;B;SB Geschäftsstelle Kreistag;E8;1.0;KU;zum Termin;2019-12-31;5;8;höher;08 31.12.2019 von EG 5 zu EG 8 nach Umstrukturierung und Stellenbewertung vom 01.04.2019
+2020;HH2020_HP;124;Anlage je Teilplan;;11113;B;Koordinator/in f. Zugewanderte u. Flüchtlinge;E9c;1.0;KU;zum Termin;2019-12-31;S12;9c;Wechsel S/E;09c 31.12.2019 von S 12 zu EG 9c nach Stellenbewertung vom 01.03.19
+2020;HH2020_HP;126;Anlage je Teilplan;;11121;A;Kreishauptsekretär/-in;A8;1.0;KU;zum Termin;2019-12-31;7;8;höher;A8 31.12.2019 von A 7 zu A 8 nach Dienstpostenbewertung vom 16.07.2019 | RU
+2020;HH2020_HP;126;Anlage je Teilplan;;11121;B;SB Vollstreckung Außendienst;E7;1.0;KU;zum Termin;2019-12-31;5;7;höher;07 31.12.2019 von EG 5 zu EG 7 nach Stellenbewertung vom 16.07.2019 | RU
+2020;HH2020_HP;126;Anlage je Teilplan;;11121;B;SB Vollstreckung Außendienst;E7;1.0;KU;zum Termin;2019-12-31;6;7;höher;07 31.12.2019 von EG 6 zu EG 7 nach Stellenbewertung vom 16.07.2019 I FP
+2020;HH2020_HP;127;Anlage je Teilplan;;11122;A;Kreisverwaltungsoberrat/-rätin;A14;1.0;KW;zum Termin;2023-08-31;;;;31.08.2023 Ende ATZ- Blockmodell: Arbeit 01.12.2009-15.10.2016, Freistellung 16.10.2016-31.08.2023 ATZ- Blockmodell: Arbeit 01.12.2009-15.10.2016, Freistellung 16.10.2016-31.08.2023
+2020;HH2020_HP;127;Anlage je Teilplan;;11122;A;Kreisamtmann/-frau;A11;1.0;KW;zum Termin;2020-04-30;;;;30.04.2020 Ende ATZ- Blockmodell: Arbeit 01.12.2009-15.02.2015, Freistellung 16.02.2015-30.04.2020
+2020;HH2020_HP;130;Anlage je Teilplan;;11141;B;SB Personaladministration;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 27.11.2018
+2020;HH2020_HP;130;Anlage je Teilplan;;11141;B;SB Gesundheitsmanagement;E9a;1.0;KU;zum Termin;2019-12-31;05;9a;höher;09a 31.12.2019 von EG 05 zu EG 9a nach Stellenbewertung vom 11.01.2019
+2020;HH2020_HP;132;Anlage je Teilplan;;11151;B;SB Kommunalaufsicht;E10;1.0;KU;zum Termin;2019-12-31;9c;10;höher;10 31.12.2019 von EG 9c zu EG 10 nach Stellenbewertung vom 18.10.2018 | RU
+2020;HH2020_HP;133;Anlage je Teilplan;;11161;B;Teamleiter/-in Anwendungsbetreuung;E12;1.0;KU;zum Termin;2019-12-31;10;12;höher;12 31.12.2019 von EG 10 zu EG 12 nach Umstrukturierung und Stellenbewertung vom 14.02.2019
+2020;HH2020_HP;133;Anlage je Teilplan;;11161;B;Datenschutz- und IT- Sicherheitsbeauftragte/r;E10;0.5;KU;zum Termin;2019-12-31;11;10;tiefer;10 31.12.2019 von EG 11 zu EG 10 nach Zusammenlegung IT- Sicherheit/DS und Stellenbewertung vom 10.12.2018
+2020;HH2020_HP;134;Anlage je Teilplan;;11162;B;SB Stellenwirtschaft;E9a;1.0;KU;zum Termin;2019-12-31;7;9a;höher;09a 31.12.2019 von EG 7 zu EG 9a nach Stellenbewertung vom 19.07.2018
+2020;HH2020_HP;135;Anlage je Teilplan;;11171;B;SB Immobilienbewirtschaftung;E7;1.0;KU;zum Termin;2019-12-31;5;7;höher;07 31.12.2019 von EG 5 zu EG 7 nach Stellenbewertung vom 07.12.18
+2020;HH2020_HP;141;Anlage je Teilplan;;12211;B;SB Schornsteinfegerangelegenheiten;E9a;1.0;KU;zum Termin;2019-12-31;8;9a;höher;09a 31.12.2019 von EG 8 zu EG 9a nach Stellenbewertung vom 12.03.18
+2020;HH2020_HP;145;Anlage je Teilplan;;12241;B;SB Veterinärwesen;E7;1.0;KU;zum Termin;2019-12-31;5;7;höher;07 31.12.2019 von EG 5 zu EG 7 nach Stellenbewertung vom 20.08.18
+2020;HH2020_HP;146;Anlage je Teilplan;;12251;A;Kreisamtsinspektor/-in;A9mD;1.0;KU;zum Termin;2019-12-31;8;9mD;höher;A9mD 31.12.2019 von A 8 zu A 9mD nach Dienstpostenbewertung vom 21.08.2018 | RU
+2020;HH2020_HP;146;Anlage je Teilplan;;12251;B;SB Verkehrsraumeinschränkungen;E9a;1.0;KU;zum Termin;2019-12-31;8;9a;höher;09a 31.12.2019 von EG 8 zu EG 9a nach Stellenbewertung vom 01.06.2018
+2020;HH2020_HP;146;Anlage je Teilplan;;12251;B;SB Verkehrsraumeinschränkungen;E9a;1.0;KU;zum Termin;2019-12-31;8;9a;höher;09a 31.12.2019 von EG 8 zu EG 9a nach Stellenbewertung vom 01.06.18
+2020;HH2020_HP;147;Anlage je Teilplan;;12261;B;SGL Fahrerlaubniswesen;E10;1.0;KU;zum Termin;2019-12-31;9c;10;höher;10 31.12.2019 von EG 9c zu EG 10 nach Stellenbewertung vom 09.07.2019
+2020;HH2020_HP;148;Anlage je Teilplan;;12271;B;SB Personenstandswesen;E9c;1.0;KU;zum Termin;2019-12-31;8;9c;höher;09c 31.12.2019 von EG 8 zu EG 9c nach Stellenbwertung vom 11.04.2019
+2020;HH2020_HP;149;Anlage je Teilplan;;12272;A;Kreisamtsrat/-rätin;A12;1.0;KU;zum Termin;2019-12-31;11;12;höher;A12 31.12.2019 von A 11 zu A 12 nach dienstpostenbewertung vom 05.04.2019
+2020;HH2020_HP;149;Anlage je Teilplan;;12272;B;IT - Fachkoordination;E9a;1.0;KU;zum Termin;2019-12-31;8;9a;höher;09a 31.12.2019 von EG 8 zu EG 9a nach Stellenbewertung vom 01.10.2018
+2020;HH2020_HP;150;Anlage je Teilplan;;12281;A;Kreisamtsrat/-rätin;A12;1.0;KU;zum Termin;2019-12-31;11;12;höher;A12 31.12.2019 von A 11 zu A 12 nach dienstpostenbewertung vom 05.04.2019
+2020;HH2020_HP;150;Anlage je Teilplan;;12281;B;IT - Fachkoordination;E9a;1.0;KU;zum Termin;2019-12-31;8;9a;höher;09a 31.12.2019 von EG 8 zu EG 9a nach Stellenbewertung vom 01.10.2018
+2020;HH2020_HP;151;Anlage je Teilplan;;12621;B;SB FTZ (Atemschutz);E8;1.0;KU;bei Ausscheiden/künftig;;5;6;höher;06 von EG 5 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2020;HH2020_HP;151;Anlage je Teilplan;;12621;B;SB FTZ (Fahrzeuge);E8;1.0;KU;bei Ausscheiden/künftig;;8;6;tiefer;06 von EG 8 zu EG 6 nach Stellenbewertung vom 05.07.2018
+2020;HH2020_HP;151;Anlage je Teilplan;;12621;B;SB FTZ (Atemschutz);E6;1.0;KU;zum Termin;2019-12-31;5;6;höher;06 31.12.2019 von EG 5 zu EG 6 nach Stellenbewertung vom 25.06.2018
+2020;HH2020_HP;151;Anlage je Teilplan;;12621;B;SB FTZ (Atemschutz);E6;1.0;KU;zum Termin;2019-12-31;5;6;höher;06 31.12.2019 von EG 5 zu EG 6 nach Stellenbewertung vom 25.06.2018
+2020;HH2020_HP;151;Anlage je Teilplan;;12621;B;SB FTZ (Fahrzeuge);E6;1.0;KU;zum Termin;2019-12-31;5;6;höher;06 31.12.2019 von EG 5 zu EG 6 nach Stellenbewertung vom 01.12.2017
+2020;HH2020_HP;154;Anlage je Teilplan;;12811;B;SB Katastrophenschutz;E9a;1.0;KU;zum Termin;2019-12-31;8;9a;höher;09a 31.12.2019 von EG 8 zu EG 9a nach Stellenbewertung vom 24.06.2018
+2020;HH2020_HP;182;Anlage je Teilplan;;24321;B;SGL Haushalt und Sport;E10;1.0;KU;zum Termin;2019-12-31;9c;10;höher;10 31.12.2019 von EG 9c zu EG 10 nach Stellenbewertung vom 01.08.2019
+2020;HH2020_HP;186;Anlage je Teilplan;;25213;B;MA Kreisbauernmuseum;E9a;1.0;KU;zum Termin;2019-12-31;8;9a;höher;09a 31.12.2019 von EG 8 zu EG 9a nach Stellenbewertung vom 17.12.18
+2020;HH2020_HP;190;Anlage je Teilplan;;27111;B;Außenstellenleiter/in Qft./SB Verwaltung KVHS;E6;1.0;KU;zum Termin;2019-12-31;5;6;höher;06 31.12.2019 von EG 5 zu EG 6 nach Stellenbewertung vom 01.11.18
+2020;HH2020_HP;192;Anlage je Teilplan;;31111;B;SB ASD;S11b;1.0;KU;zum Termin;2019-12-31;9a;S11b;Wechsel S/E;S11b 31.12.2019 von EG 9a zu S 11b nach Stellenbewertung vom 02.01.2019
+2020;HH2020_HP;192;Anlage je Teilplan;;31111;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;193;Anlage je Teilplan;;31121;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;194;Anlage je Teilplan;;31131;A;Kreisinspektor/-in;A9;1.0;KW;zum Termin;2023-03-31;;;;31.03.2023 Ende ATZ- Blockmodell: Arbeit 01.12.2009-31.07.2016, Freistellung 01.08.2016-31.03.2023
+2020;HH2020_HP;194;Anlage je Teilplan;;31131;B;SB Fachdienst;S11b;1.0;KU;zum Termin;2019-12-31;9b;S11b;Wechsel S/E;S11b 31.12.2019 von EG 9b zu S 11b nach Umstrukturierung und Stellenbewertung vom 28.01.2019
+2020;HH2020_HP;194;Anlage je Teilplan;;31131;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;195;Anlage je Teilplan;;31141;B;SB ASD;S11b;1.0;KU;zum Termin;2019-12-31;9a;S11b;Wechsel S/E;S11b 31.12.2019 von EG 9a zu S 11b nach Stellenbewertung vom 02.01.2019
+2020;HH2020_HP;195;Anlage je Teilplan;;31141;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;196;Anlage je Teilplan;;31151;B;SB ASD;S11b;1.0;KU;zum Termin;2019-12-31;9a;S11b;Wechsel S/E;S11b 31.12.2019 von EG 9a zu S 11b nach Stellenbewertung vom 02.01.2019
+2020;HH2020_HP;196;Anlage je Teilplan;;31151;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;197;Anlage je Teilplan;;31161;B;SB ASD;S11b;1.0;KU;zum Termin;2019-12-31;9a;S11b;Wechsel S/E;S11b 31.12.2019 von EG 9a zu S 11b nach Stellenbewertung vom 02.01.2019
+2020;HH2020_HP;197;Anlage je Teilplan;;31161;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;199;Anlage je Teilplan;;31311;B;IT - Fachkoordination;E9a;1.0;KU;zum Termin;2019-12-31;8;9a;höher;09a 31.12.2019 von EG 8 zu EG 9a nach Stellenbewertung vom 01.10.2018
+2020;HH2020_HP;199;Anlage je Teilplan;;31311;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;200;Anlage je Teilplan;;33111;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;201;Anlage je Teilplan;;34111;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;201;Anlage je Teilplan;;34111;B;SB Archiv;E2;1.0;KW;zum Termin;2022-12-31;;;;31.12.2022 Wegfall mit Eintritt in den Ruhestand
+2020;HH2020_HP;202;Anlage je Teilplan;;34311;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;203;Anlage je Teilplan;;34411;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;204;Anlage je Teilplan;;34511;B;SB ASD;S11b;1.0;KU;zum Termin;2019-12-31;9a;S11b;Wechsel S/E;S11b 31.12.2019 von EG 9a zu S 11b nach Stellenbewertung vom 02.01.2019
+2020;HH2020_HP;204;Anlage je Teilplan;;34511;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;205;Anlage je Teilplan;;34611;B;SB ASD;S11b;1.0;KU;zum Termin;2019-12-31;9a;S11b;Wechsel S/E;S11b 31.12.2019 von EG 9a zu S 11b nach Stellenbewertung vom 02.01.2019
+2020;HH2020_HP;205;Anlage je Teilplan;;34611;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;206;Anlage je Teilplan;;35171;B;SB Haushalt/Controlling;E9a;1.0;KU;zum Termin;2019-12-31;6;9a;höher;09a 31.12.2019 von EG 6 zu EG 9a nach Aufgabenänderung und Stellenbewertung vom 19.07.2019 | RU
+2020;HH2020_HP;207;Anlage je Teilplan;;35172;B;Ltr. Fachgr. u. Öffentlichkeitsarbeit RÜMSA;E9b;1.0;KW;zum Termin;2020-04-30;;;;30.04.2020 Ende Förderperiode: Projekt RÜMSA
+2020;HH2020_HP;208;Anlage je Teilplan;;36111;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;208;Anlage je Teilplan;;36111;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9b;9c;höher;09c 31.12.2019 von EG 9b zu EG 9c nach Umstrukturierung und Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;208;Anlage je Teilplan;;36111;B;Geschäftsstelle Jugendförderung;E5;1.0;KW;zum Termin;2021-06-30;;;;30.06.2021 Ende Erprobung Geschäftsstelle Leistungen
+2020;HH2020_HP;208;Anlage je Teilplan;;36111;B;SB Archiv;E2;1.0;KW;zum Termin;2022-12-31;;;;31.12.2022 Wegfall mit Eintritt in den Ruhestand
+2020;HH2020_HP;209;Anlage je Teilplan;;36231;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;210;Anlage je Teilplan;;36251;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;211;Anlage je Teilplan;;36311;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;212;Anlage je Teilplan;;36321;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;212;Anlage je Teilplan;;36321;B;SB Erziehungshilfen FamFG;S14;1.0;KU;bei Ausscheiden/künftig;;S14;S12;tiefer;S12 von S14 zu S12 nach Stellenbewertung vom 24.06.2019 | RU
+2020;HH2020_HP;213;Anlage je Teilplan;;36331;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;213;Anlage je Teilplan;;36331;B;SB Erziehungshilfen FamFG;S14;1.0;KU;bei Ausscheiden/künftig;;S14;S12;tiefer;S12 von S14 zu S12 nach Stellenbewertung vom 24.06.2019 | RU
+2020;HH2020_HP;214;Anlage je Teilplan;;36331;B;SB Archiv;E2;1.0;KW;zum Termin;2022-12-31;;;;31.12.2022 Wegfall mit Eintritt in den Ruhestand
+2020;HH2020_HP;216;Anlage je Teilplan;;36341;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;216;Anlage je Teilplan;;36341;B;SB Erziehungshilfen FamFG;S14;1.0;KU;bei Ausscheiden/künftig;;S14;S12;tiefer;S12 von S14 zu S12 nach Stellenbewertung vom 24.06.2019 | RU
+2020;HH2020_HP;218;Anlage je Teilplan;;36351;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;219;Anlage je Teilplan;;36371;B;Teamleiter/-in Bundeselterngeld;E9b;1.0;KU;bei Ausscheiden/künftig;;9b;9a;tiefer;09a von EG 9b zu EG 9a nach Umstrukturierung und Stellenbewertung vom 25.03.2019
+2020;HH2020_HP;222;Anlage je Teilplan;;36751;B;SB Vereinbarungen;E9c;1.0;KU;zum Termin;2019-12-31;9a;9c;höher;09c 31.12.2019 von EG 9a zu EG 9c nach Stellenbewertung vom 06.06.2019
+2020;HH2020_HP;237;Anlage je Teilplan;;53710;A;Kreishauptsekretär/-in;A8;1.0;KW;zum Termin;2020-10-31;;;;31.10.2020 Ende ATZ- Blockmodell: Arbeit 01.11.2009-30.04.2015, Freistellung 01.05.2015-31.10.2020
+2020;HH2020_HP;239;Anlage je Teilplan;;54711;B;SB ÖPNV Bereich Linienbündel Nord;E9c;1.0;KU;zum Termin;2019-12-31;10;9c;tiefer;09c 31.12.2019 von EG 10 zu EG 9c nach Stellenbewertung vom 08.04.2019
+2020;HH2020_HP;240;Anlage je Teilplan;;55211;B;SB Wasserwirtschaftliche Maßnahmen;E9a;1.0;KU;zum Termin;2019-12-31;9b;9a;tiefer;09a 31.12.2019 von EG 9b zu EG 9a nach Stellenbewertung vom 22.11.2018
+2020;HH2020_HP;240;Anlage je Teilplan;;55211;B;SB Wassergefährdende Stoffe;E6;1.0;KU;zum Termin;2019-12-31;7;6;tiefer;06 31.12.2019 von EG 7 zu EG 6 nach Stellenbewertung vom 10.04.19
+2020;HH2020_HP;241;Anlage je Teilplan;;55411;B;SB Naturschutz/ Biotopsch. u. Landschaftspfl.;E10;1.0;KU;zum Termin;2019-12-31;9b;10;höher;10 31.12.2019 von EG 9b zu EG 10 nach Stellenbewertung vom 15.07.2019 | RU
+2020;HH2020_HP;241;Anlage je Teilplan;;55411;B;SB Naturschutz/ Eingriffsreg. u. Artenschutz;E10;1.0;KU;zum Termin;2019-12-31;9b;10;höher;10 31.12.2019 von EG 9b zu EG 10 nach Stellenbewertung vom 15.07.2019
+2020;HH2020_HP;241;Anlage je Teilplan;;55411;B;SGL Naturschutz, Wald- und Forstaufsicht;E9b;1.0;KU;zum Termin;2019-12-31;10;11;höher;11 31.12.2019 von EG 10 zu EG 11 nach Stellenbewertung vom 17.01.19
+2020;HH2020_HP;243;Anlage je Teilplan;;56141;B;SB anlagenbezogener Immissionsschutz;E11;1.0;KU;zum Termin;2019-12-31;10;11;höher;11 31.12.2019 von EG 10 zu EG 11 nach Stellenbewertung vom 25.07.18
+2020;HH2020_HP;243;Anlage je Teilplan;;56141;B;SB anlagenbezogener Immissionsschutz;E9c;1.0;KU;zum Termin;2019-12-31;11;9c;tiefer;09c 31.12.2019 von EG 11 zu EG 9c nach Stellenbewertung vom 09.04.2019
+2020;HH2020_HP;245;Anlage je Teilplan;;57111;B;SB Wirtschaftsförderung;E9b;1.0;KU;zum Termin;2019-12-31;9c;9b;tiefer;09b 31.12.2019 von EG 9c zu EG 9b nach Stellenbewertung vom 02.01.19

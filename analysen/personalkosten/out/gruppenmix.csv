@@ -1,0 +1,16 @@
+jahr;art;vze;mittelwert_stufe3_2025_eur;beleg;quelle_datei
+2019;besetzt_30_06;673.78;3977.13;HH2020_HP 122–246;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2020;besetzt_30_06;669.111;3988.35;HH2021_T1 117–118;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2021;besetzt_30_06;688.048;4001.81;HH2022_HP 120–121;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2021;soll;757.141;4015.13;HH2021_T1 117–118;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2022;besetzt_30_06;696.961;4006.46;HH2023_HP 114–115;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2022;soll;783.191;4017.46;HH2022_HP 120–121;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2023;besetzt_30_06;720.993;4016.84;HH2024_KF 124–125;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2023;soll;798.146;4029.35;HH2023_HP 114–115;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2024;besetzt_30_06;730.112;4038.58;HH2025_T1 130–131;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2024;soll;823.996;4041.18;HH2024_KF 124–125;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2025;besetzt_30_06;754.408;4048.24;HH2026_T1 136–137;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2025;soll;863.497;4050.12;HH2025_T1 130–131;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2026;besetzt_30_06;794.134;4062.15;HH2027_T1 128–129;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2026;soll;883.599;4060.49;HH2026_T1 136–137;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv
+2027;soll;887.598;4073.15;HH2027_T1 128–129;analysen/personalkosten/stellenplan/out/entgeltgruppen.csv

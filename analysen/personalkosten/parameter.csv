@@ -1,0 +1,13 @@
+# Parameter Personalkostenmodell T25. Tabellenwerte je Gruppe/Stufe: daten/tarif_jahresmittel_2020-2026.csv. art: F = Fakt mit Beleg im Haushalt, W = Web-Suchauszug (T25.R bestätigt im Original), S = Schätzung T25
+parameter;gilt_ab;wert;einheit;art;quelle
+tarif_tvoed;2021-04-01;1.4;prozent;F;Tabelle TVöD VKA 2021 (T25.R, Parameter P02; Mindestbetrag 50 EUR wirkt in daten/tarif_jahresmittel)
+tarif_tvoed;2022-04-01;1.8;prozent;F;HH2022_HP S. 39
+tarif_tvoed;2024-03-01;11.5;prozent;F;HH2024_KF S. 32 (Durchschnitt für die Beschäftigtenstruktur des Kreises, 200 EUR Sockel + 5,5 %)
+tarif_tvoed;2025-04-01;3.0;prozent;F;HH2026_T1 S. 33
+tarif_tvoed;2026-05-01;2.8;prozent;F;HH2026_T1 S. 33; analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md Abschnitt 6.1
+tarif_tvoed;2027-04-01;3.0;prozent;F;HH2027_T1 S. 37 (Planannahme)
+versorgungsumlage_satz;2021-01-01;48;prozent;F;HH2021_T1 S. 40
+versorgungsumlage_satz;2022-01-01;52;prozent;F;HH2021_T1 S. 40 (+4 Punkte); HH2022_HP S. 39
+versorgungsumlage_satz;2030-01-01;60;prozent;F;HH2021_T1 S. 40 (Ziel schrittweise bis 2030)
+jahresfaktor_monate;2025-01-01;12.75;monatsentgelte;S;12 Monate + Jahressonderzahlung (Mittel der Gruppen, T25-Schätzung)
+ost_angleichung_faktor_2021_2025;2021-01-01;1.008;faktor;S;Arbeitszeit Ost 40→39 h (HH2022_HP S. 39) und Jahressonderzahlung Ost 94→100 % (HH2021_T1 S. 39); Wirkung T25-Schätzung

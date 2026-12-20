@@ -260,15 +260,15 @@ Die echten Höherbewertungen sind kein großer Kostentreiber. Der Plan 2027 brin
 
 Das Modell wurde nur an 2021 angepasst und dann für 2023, 2024 und 2025 vorwärts gerechnet. Verglichen wird mit dem Ist der Entgelte (501200).[^23]
 
-| Jahr | Ist | nur Tabelle und Dauerstellen | Abweichung | mit weichen Stellen, Inflationsausgleich, Ost | Abweichung |
+| Jahr | Ist | nur Tabelle und Dauerstellen | Abweichung | mit weichen Stellen, Zulagen, Ost | Abweichung |
 |---|---:|---:|---:|---:|---:|
 | 2023 | {de(rrf('3', 2023, 'ist_mio'), 1)} Mio. | {de(rrf('3', 2023, 'modell_nur_tabelle_und_dauerstellen_mio'), 1)} Mio. | {de(rrf('3', 2023, 'abw_nur_tabelle_proz'), 1)} % | {de(rrf('3', 2023, 'modell_voll_mio'), 1)} Mio. | {de(rrf('3', 2023, 'abw_voll_proz'), 1)} % |
 | 2024 | {de(rrf('3', 2024, 'ist_mio'), 1)} Mio. | {de(rrf('3', 2024, 'modell_nur_tabelle_und_dauerstellen_mio'), 1)} Mio. | {de(rrf('3', 2024, 'abw_nur_tabelle_proz'), 1)} % | {de(rrf('3', 2024, 'modell_voll_mio'), 1)} Mio. | {de(rrf('3', 2024, 'abw_voll_proz'), 1)} % |
 | 2025 | {de(rrf('3', 2025, 'ist_mio'), 1)} Mio. | {de(rrf('3', 2025, 'modell_nur_tabelle_und_dauerstellen_mio'), 1)} Mio. | {de(rrf('3', 2025, 'abw_nur_tabelle_proz'), 1)} % | {de(rrf('3', 2025, 'modell_voll_mio'), 1)} Mio. | {de(rrf('3', 2025, 'abw_voll_proz'), 1)} % |
 
 **Ergebnis.** Nur mit Tabellen und Dauerstellen liegt das Modell bis zu {de(-rrf('3', 2023, 'abw_nur_tabelle_proz'), 1)} % unter dem Ist. Nimmt man die weichen Stellen
-(besetzt {de(rrf('3', 2021, 'weiche_stellen_besetzt'), 0)} im Jahr 2021, {de(rrf('3', 2025, 'weiche_stellen_besetzt'), 0)} im Jahr 2025), das steuerfreie Inflationsausgleichsgeld 2023/2024 und die Angleichung der
-Jahressonderzahlung Ost hinzu, trifft es jedes Jahr auf höchstens {de(max_abw, 1)} % genau, auch mit Stufe 6 als Bezug.
+(besetzt {de(rrf('3', 2021, 'weiche_stellen_besetzt'), 0)} im Jahr 2021, {de(rrf('3', 2025, 'weiche_stellen_besetzt'), 0)} im Jahr 2025), das steuerfreie Inflationsausgleichsgeld 2023/2024, die Zulage im Sozial- und Erziehungsdienst
+ab Juli 2022 und die Angleichung der Jahressonderzahlung Ost hinzu, trifft es jedes Jahr auf höchstens {de(max_abw, 1)} % genau, auch mit Stufe 6 als Bezug.
 Der Rest in der Zerlegung oben besteht damit vor allem aus dem Zuwachs der weichen Stellen. Ein verdeckter Stufen- oder
 Einstufungseffekt ist in den Daten nicht zu sehen.
 
@@ -294,8 +294,8 @@ Die übrigen rund {de(float(bk[2024]['differenz']), 0)} Planstellen sind demnach
 dass sich frei werdende Beamtenstellen nicht mehr mit Beamten besetzen lassen.[^19]
 
 **Prüfung.** Mit den besetzten Planstellen bleibt für 2021–2024 ein ungeklärter Rest von {rest_proz('A')} %. Mit den Beamten aus dem
-Jahresabschluss wird daraus +{rest_proz('Jahresabschluss')} % in drei Jahren. Das passt zu den Stufenaufstiegen der verbliebenen, meist
-älteren Beamten und dazu, dass weniger von ihnen in der Ruhephase der Altersteilzeit waren ({de(float(bk[2024]['davon_atz_ruhephase']), 1)} statt {de(float(bk[2021]['davon_atz_ruhephase']), 1)}).
+Jahresabschluss wird daraus +{rest_proz('Jahresabschluss')} % in drei Jahren. Darin steckt der Inflationsausgleich für Beamte (3.000 EUR je Kopf, Dezember 2023 bis Oktober 2024), dazu Stufenaufstiege der verbliebenen, meist
+älteren Beamten und weniger Beamte in der Ruhephase der Altersteilzeit ({de(float(bk[2024]['davon_atz_ruhephase']), 1)} statt {de(float(bk[2021]['davon_atz_ruhephase']), 1)}).
 Der Rest ist damit für 2021–2024 aufgeklärt. Für 2025 fehlt der Jahresabschluss, der Rückgang 2024 auf 2025 bleibt offen.
 Geprüft und verworfen: Erstattungen auf Unterkonten (zu klein, falsche Richtung) und die Abgrenzung der im Voraus gezahlten Bezüge (rund 1 %).[^11]
 
@@ -413,12 +413,12 @@ ansetzen kann, ist das Modell damit belastbar.
 [^13]: Stellenplan 2027, befristete Stellen und Projektstellen mit Frist (HH2027_T1); `out/fristende_2027.csv`.
 [^14]: Besetzte befristete Stellen am 01.10.2026 nach Fristende × Aufwand je besetzter Stelle; `out/projektion_hebel.csv`.
 [^15]: Ausgangspunkt Plan 2027 (HH2027_T1 S. 120) und besetzte Stellen am 30.06.2026; Trend wie Szenario B1-a der Haushaltsszenarien; `out/projektion.csv`.
-[^18]: JA2024 S. 36 (Anhang 2.10, durchschnittliche Zahl der Beamten); Stellenplan Teil A, besetzt am 30.06.2024 (HH2025_T1); `out/beamte_koepfe.csv`.
+[^18]: Inflationsausgleich § 59b LBesG LSA (Projektordner t25/quellen, Parameter P43); JA2024 S. 36 (Anhang 2.10, durchschnittliche Zahl der Beamten); Stellenplan Teil A, besetzt am 30.06.2024 (HH2025_T1); `out/beamte_koepfe.csv`.
 [^19]: HH2023_HP S. 33.
 [^20]: HH2027_T1 S. 38 (neue Dauerstellen 2022–2027: 26,1; 7,0; 25,9; 37,5; 19,1; 0); Dauerstellen 2021 906,1 (HH2025_T1 S. 33), 2027 1.021,6.
 [^21]: HH2023_HP S. 33; HH2026_T1 S. 35.
 [^22]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende, Musikschule 13,4 besetzte Stellen ab 2028, Renten HH2027_T1 S. 41; Wert je Stelle wie im Modellpfad; `out/abbaupfad_reihenfolge.csv`.
-[^23]: Besetzung am 30.06. aus Stellenplan Teil B, weiche Stellen am 01.10. aus dem informatorischen Teil, TVöD- und SuE-Tabellen Stufe 3 (Gegenrechnung Stufe 6), Inflationsausgleichsgeld 1.240 EUR (06/2023) und 220 EUR monatlich (07/2023–02/2024) je Vollzeit nach Tarifeinigung 22.04.2023, Jahressonderzahlung Ost 94 → 100 % (HH2021_T1 S. 39), geschätzt +0,35 %; `out/rueckrechnung.csv`.
+[^23]: Besetzung am 30.06. aus Stellenplan Teil B, weiche Stellen am 01.10. aus dem informatorischen Teil, TVöD- und SuE-Tabellen Stufe 3 (Gegenrechnung Stufe 6), Inflationsausgleichsgeld 1.240 EUR (06/2023) und 220 EUR monatlich (07/2023–02/2024) je Vollzeit nach Tarifeinigung 22.04.2023, SuE-Zulage ab 01.07.2022 130/180 EUR monatlich (Tarifeinigung, Projektordner t25/quellen), Jahressonderzahlung Ost 94 → 100 % (HH2021_T1 S. 39), geschätzt +0,35 %; `out/rueckrechnung.csv`.
 [^24]: Sachkonten Ist 2021 (HH2023_HP) und 2025 (HH2027_T1), Summe der Teilergebnispläne; Entgelte zerlegt wie in der nächsten Grafik, Sozialversicherung mit der Quote 503200/501200 von 2021 aufgeteilt; `out/zerlegung_konten.csv`.
 [^25]: Querbudget 99-1 Personal, Erträge (Ergebnis): HH2023_HP S. 31 (2021), HH2027_T1 S. 37 (2025, Plan 2027); Reihe 2019–2025 in `bericht.py` (ERTRAEGE_PERSONAL).
 [^26]: Gesamtkosten = Personalaufwand Zeile 10 Gesamtergebnisplan, Ist 2020 HH2022_HP S. 112, Ist 2025 HH2027_T1 S. 120; Zuschuss = Gesamtkosten abzüglich Erträge des Personalbudgets (HH2022_HP S. 35, HH2027_T1 S. 37).

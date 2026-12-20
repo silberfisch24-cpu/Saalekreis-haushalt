@@ -219,12 +219,16 @@ def neubewertungen():
 
 # 2b Rückrechnung Jahr für Jahr (Gegenprobe des Modells) -----------------------------------------------------------
 IAP = {2023: 1240 + 7 * 220, 2024: 2 * 220}   # [W] Inflationsausgleichsgeld TVöD je Vollzeit, TE 22.04.2023 (T25.R P04)
+# [F] SuE-Zulage ab 01.07.2022 (T25.R P09, dbb): 130 EUR/Monat S 2–S 11a, 180 EUR S 11b–S 15 (S 15 nur Fg. 6: obere Grenze)
+SUE_ZULAGE = {"S2": 130, "S3": 130, "S4": 130, "S7": 130, "S8a": 130, "S8b": 130, "S9": 130, "S10": 130, "S11a": 130,
+              "S11b": 180, "S12": 180, "S14": 180, "S15": 180}
+SUE_MONATE = {2021: 0, 2022: 6, 2023: 12, 2024: 12, 2025: 12}
 JSZ_OST = {2021: 1.0, 2022: 1.0035, 2023: 1.0035, 2024: 1.0035, 2025: 1.0035}   # [S] Jahressonderzahlung Ost 94→100 % (HH2021_T1 S. 39)
 
 
 def rueckrechnung():
     """501200 je Jahr = Kalibrierfaktor 2021 × Σ besetzte Dauerstellen Teil B × Tabelle (Stufe) × 12,75
-    × (Dauer- + weiche Stellen) / Dauerstellen × Jahressonderzahlung Ost + Inflationsausgleichsgeld je Kopf.
+    × (Dauer- + weiche Stellen) / Dauerstellen × Jahressonderzahlung Ost + Inflationsausgleichsgeld je Kopf + SuE-Zulage.
     Kalibriert nur an 2021; 2023–2025 sind echte Vorhersagen gegen das Ist."""
     tab = {(z["gruppe"], z["stufe"]): {int(c[7:]): float(v) for c, v in z.items() if c.startswith("mittel_") and v}
            for z in lies(HIER / "daten" / "tarif_jahresmittel_2020-2026.csv")}
@@ -244,7 +248,8 @@ def rueckrechnung():
         f_ohne = k[(2021, "501200")] / (sum(v * tab[(g, st)][2021] * monate for g, v in bes[2021].items()))
         for j in (2021, 2023, 2024, 2025):
             n = sum(bes[j].values()) + weich[j]
-            voll = f * basis(j) + IAP.get(j, 0) * n
+            sue = sum(v * SUE_ZULAGE.get(g, 0) * SUE_MONATE[j] for g, v in bes[j].items())
+            voll = f * basis(j) + IAP.get(j, 0) * n + sue
             nur_tab = f_ohne * sum(v * tab[(g, st)][j] * monate for g, v in bes[j].items())
             ist = k[(j, "501200")]
             zeilen.append({"stufe": st, "jahr": j, "ist_mio": round(ist / 1e6, 2),

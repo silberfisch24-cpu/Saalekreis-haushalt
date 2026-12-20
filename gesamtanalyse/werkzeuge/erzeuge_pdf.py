@@ -103,6 +103,57 @@ def bild(src, basis, alt, marke=""):
     return f'<figure>{cap}<div class="fehlt">Grafik fehlt: {html.escape(src)}</div></figure>'
 
 
+def zahl(z):
+    """Deutsche Zahl aus einer Zelle lesen; None bei Lücke („–“)."""
+    z = re.sub(r"\[\^\w+\]|\(ü\)", "", z).strip()
+    if z in ("–", "-", ""):
+        return None
+    return float(z.replace(".", "").replace(",", "."))
+
+
+def de(x, stellen=1, vorzeichen=False):
+    t = f"{x:+.{stellen}f}" if vorzeichen else f"{x:.{stellen}f}"
+    return t.replace(".", ",")
+
+
+def grundrechnung_html(kopfzeile, zeilen):
+    """DOKUPRAXIS §12: Kasten „Grundrechnung“, einheitlich in allen Analysen (Muster T25, 20.12.2026).
+
+    Markdown-Form (zwischen `::: grundrechnung <Bereich> [^qN]` und `:::`):
+        kosten: 55,31 | 73,76            Ist 2020 | Ist 2025 in Mio. EUR; gedruckt mit einer Nachkommastelle,
+                                         gerechnet mit den angegebenen Stellen
+        zuschuss: 2,0 (ü) | 2,6          (ü) = übertragene Rechnung; – = Lücke
+        notiz: (ü) übertragen: …         höchstens ein Satz zu übertragenen Werten oder Lücken
+    Steigerung gesamt und pro Jahr rechnet das Werkzeug aus den beiden Ist-Werten (keine Handrechnung)."""
+    felder = {}
+    for z in zeilen:
+        if ":" in z:
+            k, v = z.split(":", 1)
+            felder[k.strip().lower()] = v.strip()
+    zelle = lambda c: inline(c).replace("(ü)", '<span class="ue">(ü)</span>')
+    rumpf = ""
+    for schluessel, name in (("kosten", "Gesamtkosten"), ("zuschuss", "Zuschuss")):
+        if schluessel not in felder:
+            continue
+        c = [x.strip() for x in felder[schluessel].split("|")]
+        a, b = zahl(c[0]), zahl(c[1])
+        if a and b:
+            ges, jahr = de((b / a - 1) * 100, 1, True) + " %", de(((b / a) ** (1 / 5) - 1) * 100, 1, True) + " %"
+        else:
+            ges = jahr = "–"
+        wert = lambda roh, x: zelle(roh if x is None else re.sub(r"^[\d.,]+", de(x, 1), roh))
+        rumpf += (f'<tr><td>{name}</td><td class="z">{wert(c[0], a)}</td><td class="z">{wert(c[1], b)}</td>'
+                  f'<td class="z s">{ges}</td><td class="z s">{jahr}</td></tr>')
+    m = re.search(r"\s*(\[\^\w+\])\s*$", kopfzeile)
+    bereich, marke = (kopfzeile[:m.start()], inline(m.group(1))) if m else (kopfzeile, "")
+    notiz = felder.get("notiz", "")
+    return (f'<div class="grundrechnung"><div class="gr-titel">Grundrechnung {inline(bereich.strip())} '
+            f'<span class="gr-einheit">· Mio. EUR</span>{marke}</div>'
+            '<table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th>'
+            f'<th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr>{rumpf}</table>'
+            + (f'<div class="gr-notiz">{zelle(notiz)}</div>' if notiz else "") + "</div>")
+
+
 def md_html(text, basis):
     """Absätze, Listen, Überschriften, Tabellen, Bilder; HTML-Kommentare entfallen."""
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
@@ -124,8 +175,20 @@ def md_html(text, basis):
                        + "</table>")
             tabelle = []
 
+    block = None                         # offener Block `::: grundrechnung …` (DOKUPRAXIS §12)
     for zeile in text.splitlines():
         s = zeile.strip()
+        if block is not None:
+            if s == ":::":
+                aus.append(grundrechnung_html(*block))
+                block = None
+            elif s:
+                block[1].append(s)
+            continue
+        if s.startswith("::: grundrechnung"):
+            schliesse()
+            block = (s[len("::: grundrechnung"):].strip(), [])
+            continue
         m_bild = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)(\[\^\w+\])?", s)
         if not s:
             schliesse()

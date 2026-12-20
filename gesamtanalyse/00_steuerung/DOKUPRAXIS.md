@@ -168,15 +168,22 @@ Für die Einleitung (Teil 1–6) und die Teile A–C gilt weiter §10; ob §11 d
 
 ## 12 Grundrechnung am Anfang jeder Analyse (Christian, 20.12.2026)
 
-Jede Analyse in Teil D (Kapitelanfang und Steckbrief) und jede Querschnittsanalyse beginnt mit einem kleinen Kasten **„Grundrechnung“**. Er gibt dem Leser denselben Anker in jedem Kapitel. Knapp halten: keine weiteren Zeilen oder Spalten, keine Planjahre.
+Jede Analyse in Teil D (Kapitelanfang und Steckbrief) und jede Querschnittsanalyse beginnt mit dem Kasten **„Grundrechnung“**. Er gibt dem Leser in jedem Kapitel denselben Anker und sieht überall gleich aus (Muster T25, verbindlich). Knapp halten: keine weiteren Zeilen oder Spalten, keine Planjahre, kein Fließtext.
 
-| | Ist 2020 | Ist 2025 | Steigerung gesamt | pro Jahr |
-|---|---|---|---|---|
-| Gesamtkosten | … | … | … % | … % |
-| Zuschuss | … | … | … % | … % |
+**Verbindliche Form.** Im Markdown steht nur der Block, das Druckwerkzeug `erzeuge_pdf.py` setzt Kasten, Tabelle und Steigerungen selbst:
+
+```
+::: grundrechnung Personal [^q3]
+kosten: 55,31 | 73,76
+zuschuss: 2,0 (ü) | 2,6
+notiz: (ü) übertragen: Ist 2020 des Budgets × Anteil des Produkts im Plan 2020, Rechenweg in Anmerkung 4.
+:::
+```
+
+Gedruckt: grauer Kasten mit Titel „Grundrechnung ‹Bereich› · Mio. EUR“ und der Quellenfußnote am Titel; Tabelle mit den Zeilen Gesamtkosten und Zuschuss und den Spalten Ist 2020 | Ist 2025 | Steigerung gesamt | pro Jahr; Werte in Mio. EUR mit einer Nachkommastelle, Steigerungen fett mit einer Nachkommastelle; darunter höchstens eine Notizzeile.
 
 - **Gesamtkosten** = ordentliche Aufwendungen; **Zuschuss** = Zuschussbedarf (Aufwendungen minus Erträge). Gleiche Abgrenzung wie im übrigen Kapitel.
-- **Steigerung gesamt** = Ist 2025 zu Ist 2020 in %; **pro Jahr** = durchschnittliche jährliche Rate über fünf Jahre ((2025/2020)^(1/5) − 1). Damit ist die Zahl direkt mit Tarif und Zielkorridor vergleichbar.
+- **Steigerungen rechnet das Werkzeug**, nicht der Autor: gesamt = Ist 2025 zu Ist 2020; pro Jahr = (2025/2020)^(1/5) − 1. Gerechnet wird mit den im Block angegebenen Stellen, gedruckt gerundet.
 - **Ist 2025** aus HH 2027 (Basisjahr, §7).
-- **Lücken schließen, soweit nachvollziehbar.** Reihenfolge: (1) Ist 2020 aus der Ergebnisspalte eines späteren Plans oder aus dem Jahresabschluss; (2) sonst **übertragene Rechnung**: Ist der nächsthöheren Ebene (Budget, Teilhaushalt) mal Anteil des Produkts im Plan 2020, oder eine eigene Fachzeitreihe der Verwaltung (z. B. Vorbericht). Übertragene Werte tragen die Marke „(ü)“ und eine Anmerkung `[^N]` mit dem Rechenweg; (3) geht beides nicht sinnvoll, steht „–“ mit einem Satz Begründung, keine geschätzte Zahl.
+- **Lücken schließen, soweit nachvollziehbar.** Reihenfolge: (1) Ist 2020 aus der Ergebnisspalte eines späteren Plans oder aus dem Jahresabschluss; (2) sonst **übertragene Rechnung**: Ist der nächsthöheren Ebene (Budget, Teilhaushalt) mal Anteil des Produkts im Plan 2020, oder eine eigene Fachzeitreihe der Verwaltung (z. B. Vorbericht). Übertragene Werte tragen „(ü)“, die Notizzeile nennt die Art, der Rechenweg steht in einer Anmerkung `[^N]`; (3) geht beides nicht sinnvoll, steht „–“ (Steigerungen dann ebenfalls „–“) und die Notizzeile sagt in einem Satz, warum.
 - **Keine Doppelrechnung.** Jeder Euro zählt in einer Grundrechnung genau einmal: Umgegliederte Bereiche (z. B. ÖPNV) werden 2020 auf die Abgrenzung 2025 zurückgerechnet, nicht altes und neues Produkt nebeneinander gezählt. Die Grundrechnung eines Kapitelanfangs ist die Summe seiner Positionen, keine zusätzliche Größe; interne Leistungsverrechnungen werden nicht zweimal erfasst.

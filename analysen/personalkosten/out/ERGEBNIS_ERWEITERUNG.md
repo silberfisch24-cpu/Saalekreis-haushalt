@@ -33,6 +33,34 @@ Unbesetzte Beamtenplanstellen 2025: 13,0 VZÄ, Umlage darauf 459.666 EUR/Jahr [S
 | Projektstellen | 2028 | 6,0 | 4,7 |
 | Projektstellen | 2029 | 1,3 | 1,3 |
 
+## Dokumentierte Neubewertungen (KU-Vermerke)
+
+Stufe niedrig = Tarif Stufe 3 / Besoldung Stufe 6, hoch = Tarif Stufe 6 / Besoldung Stufe 8; Wert je Jahr zu Tabellen 2025. 5 Vermerke ohne Tabellenwert (Laufbahnwechsel).
+
+| Planjahr | Vermerk | Richtung | Stellen | EUR/Jahr niedrig | EUR/Jahr hoch |
+|---|---|---|---:|---:|---:|
+| 2020 | bei Ausscheiden | höher | 1,0 | 2.036 | 2.209 |
+| 2020 | bei Ausscheiden | tiefer | 5,0 | -9.924 | -18.925 |
+| 2020 | zum Termin | höher | 56,0 | 337.464 | 555.903 |
+| 2020 | zum Termin | tiefer | 5,5 | -21.179 | -30.427 |
+| 2021 | bei Ausscheiden | tiefer | 20,0 | -64.379 | -119.662 |
+| 2021 | zum Termin | höher | 22,9 | 125.504 | 137.274 |
+| 2021 | zum Termin | tiefer | 3,9 | -27.406 | -46.763 |
+| 2022 | bei Ausscheiden | tiefer | 21,0 | -77.994 | -151.520 |
+| 2022 | zum Termin | höher | 3,0 | 12.108 | 24.193 |
+| 2022 | zum Termin | tiefer | 1,0 | -10.025 | -18.417 |
+| 2023 | bei Ausscheiden | tiefer | 20,0 | -71.841 | -136.308 |
+| 2023 | zum Termin | höher | 1,0 | 14.051 | 22.802 |
+| 2024 | bei Ausscheiden | tiefer | 20,0 | -76.184 | -131.179 |
+| 2025 | bei Ausscheiden | tiefer | 14,0 | -52.939 | -75.559 |
+| 2025 | zum Termin | höher | 4,0 | 15.147 | 28.552 |
+| 2025 | zum Termin | tiefer | 4,0 | -20.068 | -22.373 |
+| 2026 | bei Ausscheiden | tiefer | 14,0 | -52.939 | -75.559 |
+| 2027 | bei Ausscheiden | höher | 1,0 | 4.073 | 4.688 |
+| 2027 | bei Ausscheiden | tiefer | 11,0 | -41.265 | -65.744 |
+| 2027 | zum Termin | höher | 35,0 | 204.759 | 336.681 |
+| 2027 | zum Termin | tiefer | 6,0 | -33.028 | -33.259 |
+
 ## Wirkung bis 2032
 
 Vergangenheit 2020–2025: Personalaufwand 5,92 %/J = Tarif 3,31 % × besetzte Stellen 1,72 % × Rest 0,80 %.

@@ -147,6 +147,55 @@ def weiche_stellen():
     return zeilen, fz
 
 
+# 2a Dokumentierte Neubewertungen (KU-Vermerke im Stellenplan) ------------------------------------------------------
+def _gruppe(teil, g):
+    g = g.strip().replace(" ", "")
+    if not g:
+        return None
+    if g[0] in "SAE":
+        return g
+    return ("A" if teil == "A" else "E") + g.lstrip("0")
+
+
+def neubewertungen():
+    """KU-Vermerke höher/tiefer je Planjahr; Wert je Jahr = Anzahl × Tabellenabstand 2025 (Tarif: × 12,75 × (1 + AG-Anteil),
+    Beamte: × 12). Gegenrechnung Stufe 3 und Stufe 6 (stufengleiche Höhergruppierung, TVöD seit 2017)."""
+    tarif = {(z["gruppe"], z["stufe"]): float(z["mittel_2025"]) for z in lies(HIER / "daten" / "tarif_jahresmittel_2020-2026.csv")
+             if z["mittel_2025"]}
+    beso = {(z["gruppe"], z["stufe"]): float(z["mittel_2025"]) for z in lies(BESOLDUNG) if z["mittel_2025"]}
+    k = {(int(z["jahr"]), z["sachkonto"]): float(z["betrag_eur"]) for z in lies(OUT / "sachkonten.csv")}
+    ag = (k[(2025, "503200")] + k[(2025, "502200")]) / k[(2025, "501200")]
+    monate = next(float(z["wert"]) for z in lies(HIER / "parameter.csv") if z["parameter"] == "jahresfaktor_monate")
+    agg, ohne = {}, 0
+    for z in lies(SP / "ku_kw_vermerke.csv"):
+        if z["art"] != "KU" or z["richtung"] not in ("höher", "tiefer"):
+            continue
+        teil = z["teil"]
+        von, zu = _gruppe(teil, z["von"]), _gruppe(teil, z["zu"])
+        werte = []
+        for st_t, st_a in (("3", "6"), ("6", "8")):
+            t = beso if teil == "A" else tarif
+            st = st_a if teil == "A" else st_t
+            if (von, st) not in t or (zu, st) not in t:
+                werte = None
+                break
+            f = 12 if teil == "A" else monate * (1 + ag)
+            werte.append(float(z["anzahl"]) * (t[(zu, st)] - t[(von, st)]) * f)
+        if werte is None:
+            ohne += 1
+            continue
+        typ = "zum Termin" if z["typ"].startswith("zum") else "bei Ausscheiden"
+        e = agg.setdefault((int(z["planjahr"]), typ, z["richtung"]), [0.0, 0.0, 0.0, set()])
+        e[0] += float(z["anzahl"])
+        e[1] += werte[0]
+        e[2] += werte[1]
+        e[3].add(f'{z["dokument_id"]} S. {z["seite"]}')
+    zeilen = [{"planjahr": j, "vermerk": typ, "richtung": r, "stellen": round(a, 2), "eur_jahr_stufe_niedrig": round(w3),
+               "eur_jahr_stufe_hoch": round(w6), "beleg": "; ".join(sorted(b)[:3]) + (" …" if len(b) > 3 else "")}
+              for (j, typ, r), (a, w3, w6, b) in sorted(agg.items())]
+    return zeilen, ohne
+
+
 # 3 Wirkung bis 2032 ------------------------------------------------------------------------------------------------
 def projektion(k, z10, fz):
     ti = {int(z["jahr"]): float(z["index_jahresmittel"]) for z in lies(OUT / "tarifindex.csv")}
@@ -222,6 +271,8 @@ def main():
     b8 = zerlegung_501100(k, tab, bes_a, STUFE_A_ALT)
     vs, vk = versorgung(k, tab, soll_a, bes_a)
     ws, fz = weiche_stellen()
+    nb, nb_ohne = neubewertungen()
+    schreibe("neubewertungen.csv", nb)
     pz, hb, kenn = projektion(k, z10, fz)
     schreibe("beamte.csv", b6 + b8)
     schreibe("versorgung.csv", vs)
@@ -243,6 +294,11 @@ def main():
         f.write("\n## Fristende der befristeten und Projektstellen im Plan 2027\n\n| Art | Frist bis | Soll | besetzt 01.10.2026 |\n|---|---|---:|---:|\n")
         for z in fz:
             f.write(f"| {z['art']} | {z['befristet_bis_jahr']} | {de(z['vze_soll'], 1)} | {de(z['vze_besetzt_01_10_2026'], 1)} |\n")
+        f.write("\n## Dokumentierte Neubewertungen (KU-Vermerke)\n\nStufe niedrig = Tarif Stufe 3 / Besoldung Stufe 6, hoch = Tarif Stufe 6 / Besoldung Stufe 8; "
+                f"Wert je Jahr zu Tabellen 2025. {nb_ohne} Vermerke ohne Tabellenwert (Laufbahnwechsel).\n\n"
+                "| Planjahr | Vermerk | Richtung | Stellen | EUR/Jahr niedrig | EUR/Jahr hoch |\n|---|---|---|---:|---:|---:|\n")
+        for z in nb:
+            f.write(f"| {z['planjahr']} | {z['vermerk']} | {z['richtung']} | {de(z['stellen'], 1)} | {de(z['eur_jahr_stufe_niedrig'])} | {de(z['eur_jahr_stufe_hoch'])} |\n")
         f.write(f"\n## Wirkung bis 2032\n\nVergangenheit 2020–2025: Personalaufwand {de(100 * kenn['g_p'], 2)} %/J = Tarif {de(100 * kenn['g_t'], 2)} % × "
                 f"besetzte Stellen {de(100 * kenn['g_m'], 2)} % × Rest {de(100 * kenn['g_r'], 2)} %.\n"
                 f"Wachstum 2027–2032: B1-a {de(100 * kenn['g_b1'], 2)} %/J, M0 {de(100 * kenn['g_m0'], 2)} %/J, Paket {de(100 * kenn['g_paket'], 2)} %/J; "

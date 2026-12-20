@@ -88,6 +88,11 @@ def main():
     for z in lies(OUT / "projektion.csv"):
         pj.setdefault(z["pfad"].split(" ")[0], {})[int(z["jahr"])] = float(z["personalaufwand_mio"])
     z10 = {int(z["jahr"]): float(z["betrag_eur"]) / 1e6 for z in lies(OUT / "zeile10.csv")}
+    nb = lies(OUT / "neubewertungen.csv")
+    hoch = lambda von, bis, sp="stellen": sum(float(z[sp]) for z in nb if z["vermerk"] == "zum Termin" and z["richtung"] == "höher"
+                                             and von <= int(z["planjahr"]) <= bis)
+    bei_aus = [float(z["stellen"]) for z in nb if z["vermerk"] == "bei Ausscheiden" and z["richtung"] == "tiefer"
+               and int(z["planjahr"]) >= 2021]
     eingefroren = {j: pj["M0"][j] + (float(ph["P1"]["wirkung_2032_mio"]) if j == 2032 else 0) for j in (2027, 2032)}
     frei_vze = sum(float(z["vze_soll"]) for z in fz if z["art"] == "Befristete Stellen")
     frist = lambda art, j: sum(float(z["vze_soll"]) for z in fz if z["art"] == art and z["befristet_bis_jahr"] == str(j))
@@ -150,7 +155,16 @@ unteren Gruppen stärker als die oberen, und dort sitzt der Kreis. Das kann der 
 
 **Fakt.** Der Anteil von EG 1–8 an den Beschäftigtenstellen sank von {a('EG 1–8', j0)} % ({j0}) auf {a('EG 1–8', j1)} % ({j1}).
 EG 9a–9c stieg von {a('EG 9a–9c', j0)} % auf {a('EG 9a–9c', j1)} %.[^5] Im Plan 2027 stehen 35 Höherbewertungen und 6 Abwertungen.[^6]
+
+**Fakt.** Die echten Neubewertungen stehen als Vermerk im Stellenplan. Von 2021 bis 2026 wurden danach {de(hoch(2021, 2026), 0)} Stellen
+zu einem festen Termin höher bewertet, im Plan 2027 kommen {de(hoch(2027, 2027), 0)} dazu. 2020 waren es {de(hoch(2020, 2020), 0)}.[^17]
+Die Höherbewertungen 2021–2027 kosten zusammen {de(hoch(2021, 2027, 'eur_jahr_stufe_niedrig') / 1e6, 2)} bis
+{de(hoch(2021, 2027, 'eur_jahr_stufe_hoch') / 1e6, 2)} Mio. EUR im Jahr, je nach Erfahrungsstufe. Zum Vergleich: Die Stufenaufstiege allein
+kosteten 2022 rund 1,0 Mio. EUR.[^4] Daneben tragen jedes Jahr {de(min(bei_aus), 0)} bis {de(max(bei_aus), 0)} Stellen den Vermerk,
+dass sie erst nach dem Ausscheiden der Inhaber tiefer bewertet werden. Einige dieser Vermerke gehen auf Stellenbewertungen ab 2011 zurück.
+
 **Bewertung.** Die Verschiebung ist real, kostet aber wenig, weil die Tabellenwerte der Gruppen 6 bis 9b nahe beieinander liegen.
+Die echten Höherbewertungen sind kein großer Kostentreiber. Der Plan 2027 bringt aber so viele wie kein Jahr seit 2020.
 
 ## Neben den Entgelten
 
@@ -232,7 +246,7 @@ ab 2023 und der Tarif ab 2028 sind geschätzt. Wie viele Abgänge es außer den 
 [^1]: Sachkonto 501200, Summe der Teilergebnispläne: Ist 2021 HH2023_HP, Ist 2025 HH2027_T1.
 [^2]: Zeile 10 Gesamtergebnisplan, HH2027_T1 S. 120; analysen/langfristlinien/BERICHT.md, Abschnitt 5.
 [^3]: Logarithmische Zerlegung, Tarif aus TVöD-VKA- und SuE-Tabellen (Jahresmittel), Besetzung am 30.06. aus Stellenplan Teil B; `out/zerlegung_501200.csv`.
-[^4]: JA2022 S. 49 (PDF-Seite).
+[^4]: JA2022 S. 49 (PDF-Seite); Stufenaufstiege 2022: HH2022_HP S. 39.
 [^5]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^6]: HH2027_T1 S. 126–135.
 [^7]: Sachkonto 503200, `out/zerlegung_konten.csv`; Beitragssätze Projektordner t25/quellen (Parameter P31–P35).
@@ -245,6 +259,7 @@ ab 2023 und der Tarif ab 2028 sind geschätzt. Wie viele Abgänge es außer den 
 [^14]: Besetzte befristete Stellen am 01.10.2026 nach Fristende × Aufwand je besetzter Stelle; `out/projektion_hebel.csv`.
 [^15]: Ausgangspunkt Plan 2027 (HH2027_T1 S. 120) und besetzte Stellen am 30.06.2026; Trend wie Szenario B1-a der Haushaltsszenarien; `out/projektion.csv`.
 [^16]: HH2027_T1 S. 41 (Altersabgänge 2027–2032); JA2022 S. 49 und JA2023 S. 54 (Abgänge insgesamt).
+[^17]: Vermerke „künftig umzuwandeln“ im Stellenplan HH 2020–2027 (2020 aus den Anlagen je Teilplan); Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6, Besoldung Stufe 6 bis 8) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.
 """
     (HIER / "BERICHT.md").write_text(t, encoding="utf-8")
     print("BERICHT.md und 3 Grafiken geschrieben")

@@ -32,7 +32,16 @@ unteren Gruppen stärker als die oberen, und dort sitzt der Kreis. Das kann der 
 
 **Fakt.** Der Anteil von EG 1–8 an den Beschäftigtenstellen sank von 35,1 % (2021) auf 28,2 % (2027).
 EG 9a–9c stieg von 37,5 % auf 43,0 %.[^5] Im Plan 2027 stehen 35 Höherbewertungen und 6 Abwertungen.[^6]
+
+**Fakt.** Die echten Neubewertungen stehen als Vermerk im Stellenplan. Von 2021 bis 2026 wurden danach 31 Stellen
+zu einem festen Termin höher bewertet, im Plan 2027 kommen 35 dazu. 2020 waren es 56.[^17]
+Die Höherbewertungen 2021–2027 kosten zusammen 0,37 bis
+0,55 Mio. EUR im Jahr, je nach Erfahrungsstufe. Zum Vergleich: Die Stufenaufstiege allein
+kosteten 2022 rund 1,0 Mio. EUR.[^4] Daneben tragen jedes Jahr 11 bis 21 Stellen den Vermerk,
+dass sie erst nach dem Ausscheiden der Inhaber tiefer bewertet werden. Einige dieser Vermerke gehen auf Stellenbewertungen ab 2011 zurück.
+
 **Bewertung.** Die Verschiebung ist real, kostet aber wenig, weil die Tabellenwerte der Gruppen 6 bis 9b nahe beieinander liegen.
+Die echten Höherbewertungen sind kein großer Kostentreiber. Der Plan 2027 bringt aber so viele wie kein Jahr seit 2020.
 
 ## Neben den Entgelten
 
@@ -114,7 +123,7 @@ ab 2023 und der Tarif ab 2028 sind geschätzt. Wie viele Abgänge es außer den 
 [^1]: Sachkonto 501200, Summe der Teilergebnispläne: Ist 2021 HH2023_HP, Ist 2025 HH2027_T1.
 [^2]: Zeile 10 Gesamtergebnisplan, HH2027_T1 S. 120; analysen/langfristlinien/BERICHT.md, Abschnitt 5.
 [^3]: Logarithmische Zerlegung, Tarif aus TVöD-VKA- und SuE-Tabellen (Jahresmittel), Besetzung am 30.06. aus Stellenplan Teil B; `out/zerlegung_501200.csv`.
-[^4]: JA2022 S. 49 (PDF-Seite).
+[^4]: JA2022 S. 49 (PDF-Seite); Stufenaufstiege 2022: HH2022_HP S. 39.
 [^5]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^6]: HH2027_T1 S. 126–135.
 [^7]: Sachkonto 503200, `out/zerlegung_konten.csv`; Beitragssätze Projektordner t25/quellen (Parameter P31–P35).
@@ -127,3 +136,4 @@ ab 2023 und der Tarif ab 2028 sind geschätzt. Wie viele Abgänge es außer den 
 [^14]: Besetzte befristete Stellen am 01.10.2026 nach Fristende × Aufwand je besetzter Stelle; `out/projektion_hebel.csv`.
 [^15]: Ausgangspunkt Plan 2027 (HH2027_T1 S. 120) und besetzte Stellen am 30.06.2026; Trend wie Szenario B1-a der Haushaltsszenarien; `out/projektion.csv`.
 [^16]: HH2027_T1 S. 41 (Altersabgänge 2027–2032); JA2022 S. 49 und JA2023 S. 54 (Abgänge insgesamt).
+[^17]: Vermerke „künftig umzuwandeln“ im Stellenplan HH 2020–2027 (2020 aus den Anlagen je Teilplan); Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6, Besoldung Stufe 6 bis 8) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.

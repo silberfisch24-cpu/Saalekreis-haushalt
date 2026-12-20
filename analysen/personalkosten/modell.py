@@ -34,6 +34,11 @@ def db(name):
     return sqlite3.connect(f"file:{ROOT / 'db' / (name + '.sqlite')}?mode=ro", uri=True)
 
 
+def teil_b(zeilen):
+    """Nur Beschäftigte (Stellenplan Teil B); die T25.1-Datei hat eine Spalte teil, der Vorläufer nicht."""
+    return [z for z in zeilen if z.get("teil", "B") == "B"]
+
+
 def lies_csv(pfad):
     with open(pfad, encoding="utf-8") as f:
         return list(csv.DictReader((z for z in f if not z.startswith("#")), delimiter=";"))
@@ -111,7 +116,7 @@ def tariftabelle():
 def gruppenmix(tab, stufe=STUFE, preisjahr=2025):
     quelle = GRUPPEN_T251 if GRUPPEN_T251.exists() else GRUPPEN_VORL
     gew = {g: v[preisjahr] for (g, s), v in tab.items() if s == stufe and preisjahr in v}
-    daten = lies_csv(quelle)
+    daten = teil_b(lies_csv(quelle))
     mix, fehlend = {}, set()
     for z in daten:
         if z["art"] not in ("soll", "besetzt_30_06"):
@@ -142,7 +147,7 @@ def anteil(f, gesamt):
 
 def besetzung(jahr):
     quelle = GRUPPEN_T251 if GRUPPEN_T251.exists() else GRUPPEN_VORL
-    return {z["gruppe"]: float(z["vze"]) for z in lies_csv(quelle) if int(z["jahr"]) == jahr and z["art"] == "besetzt_30_06"}
+    return {z["gruppe"]: float(z["vze"]) for z in teil_b(lies_csv(quelle)) if int(z["jahr"]) == jahr and z["art"] == "besetzt_30_06"}
 
 
 def preis(n, tab, stufe, jahr):

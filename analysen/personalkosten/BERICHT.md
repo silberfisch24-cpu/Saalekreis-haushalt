@@ -107,25 +107,38 @@ Stand 2025, ohne künftige Tarifsteigerung.[^10]
 ![Personalaufwand: Ist, Plan, Trend und Dämpfung bis 2032](grafiken/g3_pfade_2032.svg)[^11]
 
 **Ziel.** Bis 2032 sind 89 Stellen weniger besetzt als 2027. Das sind so viele, wie seit 2022 an Dauerstellen hinzukamen.
-Kündigungen braucht es dafür nicht, der Abbau läuft über Fristenden und Abgänge.
+Kündigungen braucht es dafür nicht, der Abbau läuft über Fristenden und Abgänge. Der Weg unten ist ein Kompromiss:
+Die Hälfte der befristeten, Projekt- und Musikschulstellen läuft aus, die andere Hälfte wird verlängert oder entfristet.
 
 | Schritt | wann | besetzte Stellen weniger |
 |---|---|---:|
 | 0 Durchgehend freie Stellen streichen | 2027 | 0 (aber 44 Stellen weniger im Plan) |
-| 1 Befristete und Projektstellen bei Fristende nicht verlängern | 2027–2031 | 38 |
-| 2 Musikschulstellen auslaufen lassen | Ende 2027 | 13 |
+| 1 Hälfte der befristeten und Projektstellen bei Fristende auslaufen lassen | 2027–2031 | 19 |
+| 2 Hälfte der Musikschulstellen auslaufen lassen | Ende 2027 | 7 |
 | 3 Allgemeine Abgänge nur nach Prüfung nachbesetzen | laufend | Reserve |
-| 4 Renten nur teilweise nachbesetzen | 2028–2031 | 38 von 97 |
-| **zusammen** | **2030 erreicht** | **89** |
+| 4 Renten nur teilweise nachbesetzen | 2028–2031 | 64 von 97 |
+| **zusammen** | **2031 erreicht** | **89** |
 
-**Warum diese Reihenfolge.** Befristete Stellen enden ohnehin, niemand verliert eine Dauerstelle. Die Musikschule ist eine eigene Entscheidung
-des Kreistags, ohne sie ist das Ziel ein Jahr später erreicht (2031). Die Renten kommen erst ab 2029 in großer Zahl.
+**Zwei Regeln.**
+1. *Früher Abbau spart mehr als später.* Jede befristete Stelle, die bei Fristende ausläuft, statt später durch eine Rente ausgeglichen zu werden,
+   spart bis 2032 im Schnitt rund
+   0,29 Mio. EUR mehr.
+2. *Jeder Verbleib hat einen Gegeneffekt.* Jede verlängerte oder entfristete Stelle muss durch eine Rente ausgeglichen werden,
+   die dann nicht nachbesetzt wird.
+
+| Annahme für befristete, Projekt- und Musikschulstellen | Ziel erreicht | Renten nachbesetzbar | Ersparnis 2028–2032 |
+|---|---|---:|---:|
+| alle laufen aus | 2030 | 58 von 97 | 37,3 Mio. EUR |
+| **Kompromiss: die Hälfte läuft aus** | **2031** | **33 von 97** | **30,9 Mio. EUR** |
+| keine läuft aus | 2032 | 8 von 97 | 22,6 Mio. EUR |
+
+**Warum diese Reihenfolge.** Befristete Stellen enden ohnehin, niemand verliert eine Dauerstelle. Die Renten kommen erst ab 2029 in großer Zahl.
 Bis dahin bleibt Zeit, Aufgaben zu prüfen, Personal umzusetzen und Abläufe umzubauen. Allgemeine Abgänge braucht es rechnerisch nicht, sie bleiben Reserve.
 
 **Warum die freien Stellen davor stehen.** Sie zählen nicht zu den 89, weil dort niemand arbeitet und heute nichts gespart wird.
 Ohne Streichung kann die Verwaltung sie aber jederzeit besetzen, wie 2026 geschehen. Dann würde jeder Abbau an anderer Stelle wieder aufgefüllt.
 
-**Wirkung.** Gegenüber eingefrorenen Stellen spart der Weg 2028–2032 zusammen 37,3 Mio. EUR, 2032 allein 9,6 Mio. EUR.[^12]
+**Wirkung.** Gegenüber eingefrorenen Stellen spart der Kompromiss 2028–2032 zusammen 30,9 Mio. EUR, 2032 allein 9,6 Mio. EUR.[^12]
 Läuft der Trend weiter, kostet das Personal 2032 107,5 Mio. EUR. Mit dem Abbau, einer halbierten Strukturdrift und späterer
 Wiederbesetzung sind es 86,8 Mio. EUR. Der Plan 2027 rechnet ab 2028 nur mit 2,1 % Wachstum im Jahr.
 Ohne diesen Weg ist er nicht zu halten.
@@ -135,7 +148,7 @@ Ohne diesen Weg ist er nicht zu halten.
 1. **Stellen statt Einstufung.** Der Kreis steuert die Personalkosten über die Zahl der Stellen. Die Einstufung ist ein Nebenschauplatz.
    Der Aufbau hat sich 2026 noch beschleunigt.
 2. **Fristenden als Entscheidungen nutzen.** Bis 2028 enden die Fristen der meisten befristeten, Projekt- und Musikschulstellen.
-   Jede Verlängerung oder Entfristung braucht eine Begründung.
+   Jede Verlängerung oder Entfristung braucht eine Begründung und kostet eine Rentenstelle, die nicht nachbesetzt wird.
 3. **Durchgehend freie Stellen prüfen.** Die rund 44 Stellen, die seit vier Jahren frei sind, begründen oder mit „künftig wegfallend“ versehen.
 4. **Neue Stellen nur mit Gegenrechnung.** Seit 2020 kamen fast nur Stellen hinzu. Neue Stellen in Querschnittsaufgaben sollten mit dem
    Wegfall anderer Stellen oder einer belegten Entlastung verbunden sein.
@@ -211,7 +224,7 @@ Verschoben ist je Planjahr das Kleinere aus Abgängen und Zugängen innerhalb de
 [^9]: Der Ansatz 2025 deckte das Soll nur zu 89 %, gemessen an den Kosten je besetzter Stelle (analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md).
 [^10]: Rechenweg je Zeile: `out/stellschrauben.csv`; Aufwand je besetzter Stelle wie Fußnote 8.
 [^11]: Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Trend ab Plan 2027 mit 3 % Tarif ab 2028; Dämpfungspaket ohne Doppelzählung; `out/projektion.csv`, `out/projektion_hebel.csv`.
-[^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende, Musikschule 13,4 besetzte Stellen ab 2028, Renten HH2027_T1 S. 41; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
+[^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende (Kompromiss: die Hälfte), Musikschule 13,4 besetzte Stellen ab 2028 (Kompromiss: 6,7), Renten HH2027_T1 S. 41; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
 [^13]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^14]: Vermerke im Stellenplan HH 2020–2027; Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.
 [^15]: HH2022_HP S. 39.

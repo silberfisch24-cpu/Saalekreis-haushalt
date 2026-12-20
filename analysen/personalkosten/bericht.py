@@ -149,6 +149,10 @@ def main():
     bei_aus = [float(z["stellen"]) for z in nb if z["vermerk"] == "bei Ausscheiden" and z["richtung"] == "tiefer"
                and int(z["planjahr"]) >= 2021]
     ar = {int(z["jahr"]): z for z in lies(OUT / "abbaupfad_reihenfolge.csv")}
+    av = {(z["variante"], int(z["jahr"])): z for z in lies(OUT / "abbaupfad_varianten.csv")}
+    vf = lambda v_, j, sp: float(av[(v_, j)][sp])
+    v_summe = lambda v_: sum(float(z["ersparnis_mio"]) for (vv, _), z in av.items() if vv == v_)
+    v_erreicht = lambda v_: min(j for (vv, j) in av if vv == v_ and vf(v_, j, "abbau_kum") >= vf(v_, 2032, "abbau_kum") - 0.6)
     arf = lambda j, sp: float(ar[j][sp])
     summe_ar = lambda sp: sum(float(z[sp]) for z in ar.values())
     erreicht = lambda sp: min(j for j in ar if float(ar[j][sp]) >= float(ar[2032]["abbau_gleichmaessig_kum"]) - 0.6)
@@ -368,25 +372,38 @@ Stand 2025, ohne künftige Tarifsteigerung.[^10]
 ![Personalaufwand: Ist, Plan, Trend und Dämpfung bis 2032](grafiken/g3_pfade_2032.svg)[^11]
 
 **Ziel.** Bis 2032 sind {de(arf(2032, 'abbau_gleichmaessig_kum'), 0)} Stellen weniger besetzt als 2027. Das sind so viele, wie seit 2022 an Dauerstellen hinzukamen.
-Kündigungen braucht es dafür nicht, der Abbau läuft über Fristenden und Abgänge.
+Kündigungen braucht es dafür nicht, der Abbau läuft über Fristenden und Abgänge. Der Weg unten ist ein Kompromiss:
+Die Hälfte der befristeten, Projekt- und Musikschulstellen läuft aus, die andere Hälfte wird verlängert oder entfristet.
 
 | Schritt | wann | besetzte Stellen weniger |
 |---|---|---:|
 | 0 Durchgehend freie Stellen streichen | 2027 | 0 (aber {de(se_k['sockel_alle'], 0)} Stellen weniger im Plan) |
-| 1 Befristete und Projektstellen bei Fristende nicht verlängern | 2027–2031 | {de(arf(2032, 'befristet_projekt_kum'), 0)} |
-| 2 Musikschulstellen auslaufen lassen | Ende 2027 | {de(arf(2032, 'musikschule_kum'), 0)} |
+| 1 Hälfte der befristeten und Projektstellen bei Fristende auslaufen lassen | 2027–2031 | {de(vf('Kompromiss', 2032, 'befristet_projekt_kum'), 0)} |
+| 2 Hälfte der Musikschulstellen auslaufen lassen | Ende 2027 | {de(vf('Kompromiss', 2032, 'musikschule_kum'), 0)} |
 | 3 Allgemeine Abgänge nur nach Prüfung nachbesetzen | laufend | Reserve |
-| 4 Renten nur teilweise nachbesetzen | 2028–2031 | {de(arf(2032, 'davon_renten_genutzt'), 0)} von {de(arf(2032, 'renten_kum'), 0)} |
-| **zusammen** | **{erreicht('abbau_reihenfolge_kum')} erreicht** | **{de(arf(2032, 'abbau_reihenfolge_kum'), 0)}** |
+| 4 Renten nur teilweise nachbesetzen | 2028–2031 | {de(vf('Kompromiss', 2032, 'davon_renten_genutzt'), 0)} von {de(vf('Kompromiss', 2032, 'renten_kum'), 0)} |
+| **zusammen** | **{v_erreicht('Kompromiss')} erreicht** | **{de(vf('Kompromiss', 2032, 'abbau_kum'), 0)}** |
 
-**Warum diese Reihenfolge.** Befristete Stellen enden ohnehin, niemand verliert eine Dauerstelle. Die Musikschule ist eine eigene Entscheidung
-des Kreistags, ohne sie ist das Ziel ein Jahr später erreicht ({erreicht('abbau_ohne_musikschule_kum')}). Die Renten kommen erst ab 2029 in großer Zahl.
+**Zwei Regeln.**
+1. *Früher Abbau spart mehr als später.* Jede befristete Stelle, die bei Fristende ausläuft, statt später durch eine Rente ausgeglichen zu werden,
+   spart bis 2032 im Schnitt rund
+   {de((v_summe('alle') - v_summe('keine')) / (vf('alle', 2032, 'befristet_projekt_kum') + vf('alle', 2032, 'musikschule_kum')), 2)} Mio. EUR mehr.
+2. *Jeder Verbleib hat einen Gegeneffekt.* Jede verlängerte oder entfristete Stelle muss durch eine Rente ausgeglichen werden,
+   die dann nicht nachbesetzt wird.
+
+| Annahme für befristete, Projekt- und Musikschulstellen | Ziel erreicht | Renten nachbesetzbar | Ersparnis 2028–2032 |
+|---|---|---:|---:|
+| alle laufen aus | {v_erreicht('alle')} | {de(vf('alle', 2032, 'renten_nachbesetzbar'), 0)} von {de(vf('alle', 2032, 'renten_kum'), 0)} | {de(v_summe('alle'), 1)} Mio. EUR |
+| **Kompromiss: die Hälfte läuft aus** | **{v_erreicht('Kompromiss')}** | **{de(vf('Kompromiss', 2032, 'renten_nachbesetzbar'), 0)} von {de(vf('Kompromiss', 2032, 'renten_kum'), 0)}** | **{de(v_summe('Kompromiss'), 1)} Mio. EUR** |
+| keine läuft aus | {v_erreicht('keine')} | {de(vf('keine', 2032, 'renten_nachbesetzbar'), 0)} von {de(vf('keine', 2032, 'renten_kum'), 0)} | {de(v_summe('keine'), 1)} Mio. EUR |
+
+**Warum diese Reihenfolge.** Befristete Stellen enden ohnehin, niemand verliert eine Dauerstelle. Die Renten kommen erst ab 2029 in großer Zahl.
 Bis dahin bleibt Zeit, Aufgaben zu prüfen, Personal umzusetzen und Abläufe umzubauen. Allgemeine Abgänge braucht es rechnerisch nicht, sie bleiben Reserve.
 
 **Warum die freien Stellen davor stehen.** Sie zählen nicht zu den {de(arf(2032, 'abbau_gleichmaessig_kum'), 0)}, weil dort niemand arbeitet und heute nichts gespart wird.
 Ohne Streichung kann die Verwaltung sie aber jederzeit besetzen, wie 2026 geschehen. Dann würde jeder Abbau an anderer Stelle wieder aufgefüllt.
 
-**Wirkung.** Gegenüber eingefrorenen Stellen spart der Weg 2028–2032 zusammen {de(summe_ar('ersparnis_reihenfolge_mio'), 1)} Mio. EUR, 2032 allein {de(arf(2032, 'ersparnis_reihenfolge_mio'), 1)} Mio. EUR.[^12]
+**Wirkung.** Gegenüber eingefrorenen Stellen spart der Kompromiss 2028–2032 zusammen {de(v_summe('Kompromiss'), 1)} Mio. EUR, 2032 allein {de(vf('Kompromiss', 2032, 'ersparnis_mio'), 1)} Mio. EUR.[^12]
 Läuft der Trend weiter, kostet das Personal 2032 {de(pj['M0'][2032], 1)} Mio. EUR. Mit dem Abbau, einer halbierten Strukturdrift und späterer
 Wiederbesetzung sind es {de(pj['Dämpfungspaket'][2032], 1)} Mio. EUR. Der Plan 2027 rechnet ab 2028 nur mit {de(wachs(pj['B0']), 1)} % Wachstum im Jahr.
 Ohne diesen Weg ist er nicht zu halten.
@@ -396,7 +413,7 @@ Ohne diesen Weg ist er nicht zu halten.
 1. **Stellen statt Einstufung.** Der Kreis steuert die Personalkosten über die Zahl der Stellen. Die Einstufung ist ein Nebenschauplatz.
    Der Aufbau hat sich 2026 noch beschleunigt.
 2. **Fristenden als Entscheidungen nutzen.** Bis 2028 enden die Fristen der meisten befristeten, Projekt- und Musikschulstellen.
-   Jede Verlängerung oder Entfristung braucht eine Begründung.
+   Jede Verlängerung oder Entfristung braucht eine Begründung und kostet eine Rentenstelle, die nicht nachbesetzt wird.
 3. **Durchgehend freie Stellen prüfen.** Die rund {de(se_k['sockel_alle'], 0)} Stellen, die seit vier Jahren frei sind, begründen oder mit „künftig wegfallend“ versehen.
 4. **Neue Stellen nur mit Gegenrechnung.** Seit 2020 kamen fast nur Stellen hinzu. Neue Stellen in Querschnittsaufgaben sollten mit dem
    Wegfall anderer Stellen oder einer belegten Entlastung verbunden sein.
@@ -465,7 +482,7 @@ Verschoben ist je Planjahr das Kleinere aus Abgängen und Zugängen innerhalb de
 [^9]: Der Ansatz 2025 deckte das Soll nur zu 89 %, gemessen an den Kosten je besetzter Stelle (analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md).
 [^10]: Rechenweg je Zeile: `out/stellschrauben.csv`; Aufwand je besetzter Stelle wie Fußnote 8.
 [^11]: Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Trend ab Plan 2027 mit 3 % Tarif ab 2028; Dämpfungspaket ohne Doppelzählung; `out/projektion.csv`, `out/projektion_hebel.csv`.
-[^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende, Musikschule 13,4 besetzte Stellen ab 2028, Renten HH2027_T1 S. 41; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
+[^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende (Kompromiss: die Hälfte), Musikschule 13,4 besetzte Stellen ab 2028 (Kompromiss: 6,7), Renten HH2027_T1 S. 41; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
 [^13]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^14]: Vermerke im Stellenplan HH 2020–2027; Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.
 [^15]: HH2022_HP S. 39.

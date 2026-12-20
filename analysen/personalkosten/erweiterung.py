@@ -25,6 +25,7 @@ STUFE_A, STUFE_A_ALT, ENDSTUFE = "6", "8", "8"    # Bezugsstufen Besoldung; Ends
 TARIF_AB_2028 = 0.03        # [S] jährliche Tarif-/Besoldungssteigerung ab 2028 (Planannahme 2027: HH2027_T1 S. 37)
 ABGAENGE_ALTER = {2028: 3, 2029: 12, 2030: 26, 2031: 29, 2032: 27}   # HH2027_T1 S. 41
 WIEDERBESETZUNG_MONATE = 3
+WEGFALL_VARIANTEN = {"alle": 1.0, "Kompromiss": 0.5, "keine": 0.0}  # Anteil weicher Stellen, der bei Fristende wegfällt
 FLUKTUATION = 0.04          # T19-Annahme (Christian 17.12.): Obergrenze Stellenabbau über Abgänge
 MUSIKSCHULE = "Musikschul"
 # Durchschnittliche Zahl der Beamten (Köpfe) und davon in der Ruhephase der Altersteilzeit, Jahresabschluss Anhang 2.10
@@ -350,6 +351,24 @@ def projektion(k, z10, fz):
                        "ersparnis_reihenfolge_mio": round(cum * je_stelle(j) / 1e6, 2),
                        "ersparnis_ohne_musikschule_mio": round(cum_oms * je_stelle(j) / 1e6, 2),
                        "ersparnis_gleichmaessig_mio": round(rest_ziel_linear * je_stelle(j) / 1e6, 2)})
+    # Varianten (Christian 20.12.2026 19:05): Anteil der befristeten, Projekt- und Musikschulstellen, der bei Fristende wegfällt.
+    # Was nicht wegfällt (Entfristung, Verlängerung), muss über Renten ausgeglichen werden.
+    pfad_v = []
+    for variante, anteil in WEGFALL_VARIANTEN.items():
+        kv = {"befristet_projekt": 0.0, "musikschule": 0.0, "renten": 0.0}
+        for j in jahre:
+            if j == 2027:
+                continue
+            for q in kv:
+                kv[q] += quelle[j][q] * (anteil if q != "renten" else 1.0)
+            cum_v = min(abbau_ziel, kv["befristet_projekt"] + kv["musikschule"] + kv["renten"])
+            r_v = max(0.0, min(kv["renten"], cum_v - kv["befristet_projekt"] - kv["musikschule"]))
+            pfad_v.append({"variante": variante, "anteil_wegfall": anteil, "jahr": j,
+                           "befristet_projekt_kum": round(kv["befristet_projekt"], 1), "musikschule_kum": round(kv["musikschule"], 1),
+                           "renten_kum": round(kv["renten"], 1), "davon_renten_genutzt": round(r_v, 1),
+                           "renten_nachbesetzbar": round(kv["renten"] - r_v, 1), "abbau_kum": round(cum_v, 1),
+                           "ersparnis_mio": round(cum_v * je_stelle(j) / 1e6, 2)})
+    schreibe("abbaupfad_varianten.csv", pfad_v)
     kenn = {"g_p": g_p, "g_t": g_t, "g_m": g_m, "g_r": g_r, "je27": je27, "b27": b27, "abbau_ziel": abbau_ziel,
             "bes2020": bes[2020], "bes2025": bes[2025], "g_m0": cagr(m0[2027], m0[2032], 5),
             "g_paket": cagr(paket[2027], paket[2032], 5), "g_frei": cagr(frei[2027], frei[2032], 5),

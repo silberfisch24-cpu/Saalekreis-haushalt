@@ -12,10 +12,23 @@ auf den Stand des Stellenplans 2022 zurückgeführt, sind es rund 87 Mio. EUR.
 
 ## Worum es geht
 
+> **Grundrechnung Personal.** Gesamtkosten: Ist 2020 55,3 Mio. EUR, Ist 2025 73,8 Mio. EUR, +33,3 % gesamt, +5,9 % pro Jahr.
+> Zuschuss (Kosten abzüglich Erstattungen): Ist 2020 54,4 Mio. EUR, Ist 2025 71,1 Mio. EUR, +30,6 % gesamt, +5,5 % pro Jahr.[^26]
+
 Der Personalaufwand lag 2025 bei 73,8 Mio. EUR und wuchs schneller als geplant.[^2] Die Frage war,
 ob der Anstieg aus mehr Köpfen kommt oder aus höheren Einstufungen. Dazu zerlegt das Modell den Anstieg in seine Treiber.
 
+![Anstieg des Personalaufwands 2021–2025 nach Konten und Treibern](grafiken/g0_gesamt.svg)[^24]
+
+Von 2021 bis 2025 stieg der Personalaufwand um 16,4 Mio. EUR. Gut drei Viertel davon sind Entgelte der
+Tarifbeschäftigten, knapp ein Fünftel Sozialversicherung, die zum größten Teil einfach den Entgelten folgt. Die Beamtenbesoldung und die
+Honorare sanken. Steuerbar für den Kreis sind vor allem die Zahl der Stellen und die weichen Stellen, zusammen rund
+5,5 Mio. EUR, dazu der Teil der Sozialversicherung, der auf sie entfällt.
+
 ![Treiber des Anstiegs der Entgelte 2021–2025](grafiken/g1_treiber.svg)
+
+Diese Grafik zerlegt den größten Block, die Entgelte der Tarifbeschäftigten (76 % des Anstiegs).
+Sozialversicherung, Beamte und Versorgung folgen im Abschnitt „Neben den Entgelten“.
 
 **Fakt.** 53 % des Anstiegs kommen aus den Tarifabschlüssen, 32 % aus mehr besetzten
 Stellen, 4 % aus dem Gruppenmix und 3 % aus der Angleichung Ost (Schätzung).
@@ -45,10 +58,15 @@ Die echten Höherbewertungen sind kein großer Kostentreiber. Der Plan 2027 brin
 
 ## Neben den Entgelten
 
-- Die Sozialversicherung (503200) trägt 18 % des Gesamtanstiegs. Der Arbeitgeberanteil stieg,
-  vor allem durch den Zusatzbeitrag der Krankenkassen.[^7]
+- Die Sozialversicherung (503200) trägt 18 % des Anstiegs im gesamten Personalaufwand. Der größte Teil
+  folgt einfach den höheren Entgelten: Mit dem Beitragsanteil von 2021 wäre sie um 2,53 Mio. EUR gestiegen.
+  Nur 0,36 Mio. EUR kommen aus höheren Beitragssätzen, vor allem aus dem Zusatzbeitrag der Krankenkassen.[^7]
 - Die Versorgungskasse der Beamten (502100) stieg 2021–2025 um 1,13 Mio. EUR, obwohl die Besoldung sank.
   Der Versorgungsverband hebt die Umlage schrittweise bis 2030 auf 60 %, und sie gilt auch für unbesetzte Stellen.[^8]
+- **Gegenbewegungen gibt es kaum.** Die Erträge des Personalbudgets, vor allem Erstattungen, lagen 2021 bei 2,37 und 2025 bei
+  2,71 Mio. EUR. Sie stiegen also um 0,34 Mio. EUR, der Aufwand um 16,4 Mio. EUR.
+  Der Plan 2027 senkt sie auf 1,79 Mio. EUR.[^25] Förderungen für Projektstellen und die Musikschule stehen in den Fachbudgets
+  und decken dort nur einzelne Stellen.
 - Die Honorare der Musikschulen fielen weg, dafür kamen 15,5 befristete Stellen bis Ende 2027. Sie kosten 2027 rund 1,15 Mio. EUR,
   die Landesförderung betrug 2025 rund 0,59 Mio. EUR.[^9]
 
@@ -200,7 +218,7 @@ ansetzen kann, ist das Modell damit belastbar.
 [^4]: JA2022 S. 49 (PDF-Seite); Stufenaufstiege 2022: HH2022_HP S. 39.
 [^5]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^6]: HH2027_T1 S. 126–135.
-[^7]: Sachkonto 503200, `out/zerlegung_konten.csv`; Beitragssätze Projektordner t25/quellen (Parameter P31–P35).
+[^7]: Sachkonto 503200, `out/zerlegung_konten.csv`; Aufteilung mit der Quote 503200/501200 von 2021; Beitragssätze Projektordner t25/quellen (Parameter P31–P35).
 [^8]: HH2021_T1 S. 40; Satzung Kommunaler Versorgungsverband LSA §§ 31, 33 (Projektordner t25/quellen/kvsa).
 [^9]: JA2024 S. 65; BV 845/2025 S. 1–2 (Projektordner t25/quellen/ratsinfo).
 [^10]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38).
@@ -215,5 +233,8 @@ ansetzen kann, ist das Modell damit belastbar.
 [^21]: HH2023_HP S. 33; HH2026_T1 S. 35.
 [^22]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende, Musikschule 13,4 besetzte Stellen ab 2028, Renten HH2027_T1 S. 41; Wert je Stelle wie im Modellpfad; `out/abbaupfad_reihenfolge.csv`.
 [^23]: Besetzung am 30.06. aus Stellenplan Teil B, weiche Stellen am 01.10. aus dem informatorischen Teil, TVöD- und SuE-Tabellen Stufe 3 (Gegenrechnung Stufe 6), Inflationsausgleichsgeld 1.240 EUR (06/2023) und 220 EUR monatlich (07/2023–02/2024) je Vollzeit nach Tarifeinigung 22.04.2023, Jahressonderzahlung Ost 94 → 100 % (HH2021_T1 S. 39), geschätzt +0,35 %; `out/rueckrechnung.csv`.
+[^24]: Sachkonten Ist 2021 (HH2023_HP) und 2025 (HH2027_T1), Summe der Teilergebnispläne; Entgelte zerlegt wie in der nächsten Grafik, Sozialversicherung mit der Quote 503200/501200 von 2021 aufgeteilt; `out/zerlegung_konten.csv`.
+[^25]: Querbudget 99-1 Personal, Erträge (Ergebnis): HH2023_HP S. 31 (2021), HH2027_T1 S. 37 (2025, Plan 2027); Reihe 2019–2025 in `bericht.py` (ERTRAEGE_PERSONAL).
+[^26]: Gesamtkosten = Personalaufwand Zeile 10 Gesamtergebnisplan, Ist 2020 HH2022_HP S. 112, Ist 2025 HH2027_T1 S. 120; Zuschuss = Gesamtkosten abzüglich Erträge des Personalbudgets (HH2022_HP S. 35, HH2027_T1 S. 37).
 [^16]: HH2027_T1 S. 41 (Altersabgänge 2027–2032); JA2022 S. 49 und JA2023 S. 54 (Abgänge insgesamt).
 [^17]: Vermerke „künftig umzuwandeln“ im Stellenplan HH 2020–2027 (2020 aus den Anlagen je Teilplan); Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6, Besoldung Stufe 6 bis 8) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.

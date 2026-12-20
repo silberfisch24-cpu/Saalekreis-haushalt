@@ -1,17 +1,17 @@
-ebene;richtung;rang;einheit;name;soll_2020;soll_2025;diff_2020_2025
-Teilhaushalt;Aufbau;1;06;TH 06 Soziales;131.125;158.826;27.701
-Teilhaushalt;Aufbau;2;07;TH 07 Jugend;114.349;135.131;20.782
-Teilhaushalt;Aufbau;3;02;TH 02 Interner Service, Finanzmanagement, Kommunalaufsicht, Ordnungsangelegenheiten;134.025;150.55;16.525
-Teilhaushalt;Abbau;1;01;TH 01 Verwaltungssteuerung;41.37;35.83;-5.54
-Amt;Aufbau;1;06-1;06-1 Sozialamt;78.535;103.336;24.801
-Amt;Aufbau;2;07;07 Jugendamt;114.349;135.131;20.782
-Amt;Aufbau;3;04-1;04-1 Amt für Bildung und Ausbildungsförderung;115.175;130.943;15.768
-Amt;Abbau;1;01-2;01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA;19.37;15.33;-4.04
-Amt;Abbau;2;06-4;06-4 SGB II;9.0;6.0;-3.0
-Amt;Abbau;3;03-2;03-2 Straßenverkehrsamt;50.83;47.885;-2.945
+ebene;richtung;rang;einheit;name;soll_von;soll_bis;diff
+Teilhaushalt;Aufbau;1;06;TH 06 Soziales;131.125;169.939;38.814
+Teilhaushalt;Aufbau;2;07;TH 07 Jugend;114.349;135.933;21.584
+Teilhaushalt;Aufbau;3;04;TH 04 Schulen und Sport;115.175;130.743;15.568
+Teilhaushalt;Abbau;1;01;TH 01 Verwaltungssteuerung;41.37;37.1;-4.27
+Amt;Aufbau;1;06-1;06-1 Sozialamt;78.535;109.449;30.914
+Amt;Aufbau;2;07;07 Jugendamt;114.349;135.933;21.584
+Amt;Aufbau;3;04-1;04-1 Amt für Bildung und Ausbildungsförderung;115.175;130.743;15.568
+Amt;Abbau;1;01-2;01-2 Personalrat, Gleichstellungs- u. Seniorenbeauftragung, RPA;19.37;14.6;-4.77
+Amt;Abbau;2;02-3;02-3 Amt für Finanzwesen;31.0;28.0;-3.0
+Amt;Abbau;3;06-4;06-4 SGB II;9.0;6.0;-3.0
 Produkt;Aufbau;1;24322;24322 Medienzentrum;1.5;17.9;16.4
-Produkt;Aufbau;2;U:Eingliederungshilfe;Eingliederungshilfe (umgegliedert);25.91;35.925;10.015
-Produkt;Aufbau;3;U:Brandschutz;Brandschutz (umgegliedert);21.4;29.4;8.0
-Produkt;Abbau;1;11122;11122 Rechnungsprüfung;14.0;11.0;-3.0
-Produkt;Abbau;2;31211;31211 Leistungen für Unterkunft und;9.0;6.0;-3.0
-Produkt;Abbau;3;27111;27111 Kreisvolkshochschule;10.025;8.0;-2.025
+Produkt;Aufbau;2;U:Eingliederungshilfe;Eingliederungshilfe (umgegliedert);25.91;37.39;11.48
+Produkt;Aufbau;3;U:Beistandschaft und Sonderdienste Jugend;Beistandschaft und Sonderdienste Jugend (umgegliedert);17.09;25.485;8.395
+Produkt;Abbau;1;11122;11122 Rechnungsprüfung;14.0;10.0;-4.0
+Produkt;Abbau;2;11121;11121 Finanzmanagement;31.0;28.0;-3.0
+Produkt;Abbau;3;31211;31211 Leistungen für Unterkunft und;9.0;6.0;-3.0

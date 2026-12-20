@@ -19,8 +19,7 @@ import csv, datetime, math, pathlib, sqlite3
 HIER = pathlib.Path(__file__).resolve().parent
 ROOT = HIER.parents[1]
 OUT = HIER / "out"
-GRUPPEN_T251 = HIER / "stellenplan" / "out" / "entgeltgruppen.csv"   # geprüfte Erfassung T25.1 (wenn vorhanden)
-GRUPPEN_VORL = HIER / "daten" / "entgeltgruppen_vorlaeufig.csv"
+GRUPPEN_T251 = HIER / "stellenplan" / "out" / "entgeltgruppen.csv"   # Erfassung T25.1
 TARIF = HIER / "daten" / "tarif_jahresmittel_2020-2026.csv"
 STUFE, STUFE_ALT = "3", "6"   # Referenzstufe für Gewichte; Gegenrechnung mit Stufe 6
 KONTEN = {"501200": "Entgelte Beschäftigte", "503200": "Sozialversicherung Beschäftigte", "502200": "ZVK Beschäftigte",
@@ -114,7 +113,7 @@ def tariftabelle():
 
 # 3 Gruppenmix ---------------------------------------------------------------------------------------------------
 def gruppenmix(tab, stufe=STUFE, preisjahr=2025):
-    quelle = GRUPPEN_T251 if GRUPPEN_T251.exists() else GRUPPEN_VORL
+    quelle = GRUPPEN_T251
     gew = {g: v[preisjahr] for (g, s), v in tab.items() if s == stufe and preisjahr in v}
     daten = teil_b(lies_csv(quelle))
     mix, fehlend = {}, set()
@@ -146,7 +145,7 @@ def anteil(f, gesamt):
 
 
 def besetzung(jahr):
-    quelle = GRUPPEN_T251 if GRUPPEN_T251.exists() else GRUPPEN_VORL
+    quelle = GRUPPEN_T251
     return {z["gruppe"]: float(z["vze"]) for z in teil_b(lies_csv(quelle)) if int(z["jahr"]) == jahr and z["art"] == "besetzt_30_06"}
 
 

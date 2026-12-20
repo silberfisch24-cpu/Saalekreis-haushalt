@@ -34,8 +34,8 @@
 | S1 | Tarifabschluss | +1 Prozentpunkt | 616.000 | Tarifparteien (extern) |
 | S5 | Stellenzahl | 10 besetzte Stellen weniger | -839.000 | Kreistag |
 | S6 | Wiederbesetzung | altersbedingte Abgänge 2028–2032 je 3 Monate später besetzen | -407.000 | Verwaltung |
-| S7 | Gruppenmix (Einstufung) | Drift einfrieren (Soll 2022–2027: 0,28 %/Jahr) | -170.000 | Verwaltung, Kreistag |
+| S7 | Gruppenmix (Einstufung) | Drift einfrieren (Soll 2021–2027: 0,24 %/Jahr) | -148.000 | Verwaltung, Kreistag |
 | S8 | Höherbewertungen 2027 | 34 Tarifstellen nicht heben | -193.000 | Verwaltung, Kreistag |
 | S12 | Befristete haushaltsfinanziert | 10 von 53 Stellen auslaufen lassen | -839.000 | Verwaltung, Kreistag |
 
-Kennwerte: Aufwand je besetzter Stelle 2025 83.875 EUR; AG-Anteil SV+ZVK 24,9 %; Gruppendrift Soll 0,28 %/Jahr.
+Kennwerte: Aufwand je besetzter Stelle 2025 83.875 EUR; AG-Anteil SV+ZVK 24,9 %; Gruppendrift Soll 0,24 %/Jahr.

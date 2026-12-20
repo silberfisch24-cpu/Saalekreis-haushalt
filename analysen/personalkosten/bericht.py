@@ -12,9 +12,7 @@ sys.path.insert(0, str(ROOT / "gesamtanalyse" / "werkzeuge"))
 import grafik as g  # noqa: E402
 
 OUT, GRAF = HIER / "out", HIER / "grafiken"
-GRUPPEN = HIER / "stellenplan" / "out" / "entgeltgruppen.csv"
-if not GRUPPEN.exists():
-    GRUPPEN = HIER / "daten" / "entgeltgruppen_vorlaeufig.csv"
+GRUPPEN = HIER / "stellenplan" / "out" / "entgeltgruppen.csv"   # T25.1
 
 
 def lies(pfad):

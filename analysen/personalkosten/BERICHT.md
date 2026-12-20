@@ -28,8 +28,8 @@ unteren Gruppen stärker als die oberen, und dort sitzt der Kreis. Das kann der 
 
 ![Anteile der Gruppenblöcke im Stellenplan](grafiken/g2_gruppenmix.svg)
 
-**Fakt.** Der Anteil von EG 1–8 an den Beschäftigtenstellen sank von 34,7 % (2022) auf 28,2 % (2027).
-EG 9a–9c stieg von 38,0 % auf 43,0 %.[^5] Im Plan 2027 stehen 35 Höherbewertungen und 6 Abwertungen.[^6]
+**Fakt.** Der Anteil von EG 1–8 an den Beschäftigtenstellen sank von 35,1 % (2021) auf 28,2 % (2027).
+EG 9a–9c stieg von 37,5 % auf 43,0 %.[^5] Im Plan 2027 stehen 35 Höherbewertungen und 6 Abwertungen.[^6]
 **Bewertung.** Die Verschiebung ist real, kostet aber wenig, weil die Tabellenwerte der Gruppen 6 bis 9b nahe beieinander liegen.
 
 ## Neben den Entgelten
@@ -50,7 +50,7 @@ EG 9a–9c stieg von 38,0 % auf 43,0 %.[^5] Im Plan 2027 stehen 35 Höherbewertu
 | Befristete Stellen | 10 von 53 auslaufen lassen | −0,84 Mio. EUR | Verwaltung, Kreistag |
 | Wiederbesetzung | Altersabgänge 3 Monate später besetzen | −0,41 Mio. EUR | Verwaltung |
 | Höherbewertungen 2027 | nicht vollziehen | −0,19 Mio. EUR | Verwaltung, Kreistag |
-| Gruppenmix | Verschiebung einfrieren | −0,17 Mio. EUR | Verwaltung, Kreistag |
+| Gruppenmix | Verschiebung einfrieren | −0,15 Mio. EUR | Verwaltung, Kreistag |
 
 Rechenweg je Zeile: `out/stellschrauben.csv`. Stand 2025, ohne künftige Tarifsteigerung.[^10]
 

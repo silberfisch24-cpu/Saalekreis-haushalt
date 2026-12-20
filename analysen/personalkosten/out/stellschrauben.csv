@@ -2,6 +2,6 @@ nr;stellschraube;drehung;wirkung_eur_jahr;wer_entscheidet;rechenweg
 S1;Tarifabschluss;+1 Prozentpunkt;616000.0;Tarifparteien (extern);1 % × (501200+503200+502200 Ist 2025 = 61.64 Mio.)
 S5;Stellenzahl;10 besetzte Stellen weniger;-839000.0;Kreistag;10 × Zeile 10 Ist 2025 / 879,862 besetzte Stellen = 83.9 TEUR je Stelle
 S6;Wiederbesetzung;altersbedingte Abgänge 2028–2032 je 3 Monate später besetzen;-407000.0;Verwaltung;Ø 19.4 Abgänge/Jahr (HH2027_T1 S. 41) × 83.9 TEUR × 0,25
-S7;Gruppenmix (Einstufung);Drift einfrieren (Soll 2022–2027: 0,28 %/Jahr);-170000.0;Verwaltung, Kreistag;0.28 % × 61.64 Mio.
+S7;Gruppenmix (Einstufung);Drift einfrieren (Soll 2021–2027: 0,24 %/Jahr);-148000.0;Verwaltung, Kreistag;0.24 % × 61.64 Mio.
 S8;Höherbewertungen 2027;34 Tarifstellen nicht heben;-193000.0;Verwaltung, Kreistag;KU-Vermerke HH2027_T1 S. 126–135: Δ Tabelle 2025 Stufe 3 × 12.75 × (1 + 0.249 AG-Anteil)
 S12;Befristete haushaltsfinanziert;10 von 53 Stellen auslaufen lassen;-839000.0;Verwaltung, Kreistag;"10 × 83.9 TEUR; Bestand 53,0 (HH2027_T1 S. 40)"

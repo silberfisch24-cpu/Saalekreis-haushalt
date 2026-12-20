@@ -19,3 +19,5 @@ Aufruf (Repo-Root): `python3 -I analysen/personalkosten/modell.py`, `python3 -I 
 
 **Stand (vorläufig):** Tarif aus den Originaltabellen (T25.R); Referenzstufe 3, Gegenrechnung Stufe 6. Die Zerlegung ist logarithmisch: Die Anteile
 addieren sich zu 100 %, der Rest (Stufen netto, weiche Stellen, Musikschule, Höhergruppierung je Person) ist ausgewiesen.
+
+- `stellenentwicklung.py`: Stellen je Teilhaushalt, Amt und Produkt 2020–2025 (Ausblick 2027) aus den Teilstellenplänen (T4), Umgliederungen getrennt, dauerhaft unbesetzte Stellen 2023–2026; schreibt `out/stellen_*.csv`. Läuft nach `erweiterung.py`, vor `bericht.py`.

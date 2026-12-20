@@ -63,6 +63,7 @@ analysen/langfristlinien/pruefe_zitate.py
 analysen/szenarien/erzeuge_t19.py
 analysen/personalkosten/modell.py
 analysen/personalkosten/erweiterung.py
+analysen/personalkosten/stellenentwicklung.py
 analysen/personalkosten/bericht.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py

@@ -1,7 +1,7 @@
 """T25 – Bericht „Personalkosten: Was treibt den Anstieg?“ mit zwei Grafiken.
 
 Liest die Ausgaben von modell.py (out/*.csv) und den Gruppenmix (T25.1-Datei oder Vorläufer), schreibt
-BERICHT.md und grafiken/g1_treiber.svg, grafiken/g2_gruppenmix.svg. Alle Zahlen im Text kommen aus diesen Dateien.
+BERICHT.md und grafiken/g1_treiber.svg, g2_gruppenmix.svg, g3_pfade_2032.svg (dazu out/ von erweiterung.py). Alle Zahlen im Text kommen aus diesen Dateien.
 Aufruf (Repo-Root, nach modell.py): python3 -I analysen/personalkosten/bericht.py
 """
 import csv, math, pathlib, sys
@@ -79,6 +79,39 @@ def main():
     s2.quelle("Stellenplan Teil B 2021–2027 (HH2022_HP bis HH2027_T1)")
     s2.schreibe(GRAF / "g2_gruppenmix.svg")
 
+    # Erweiterung: Beamte, weiche Stellen, Wirkung bis 2032 (erweiterung.py)
+    be = {z["baustein"].split(" (")[0].split(",")[0]: float(z["veraenderung_proz"]) for z in lies(OUT / "beamte.csv") if z["stufe"] == "6"}
+    vs = {int(z["jahr"]): z for z in lies(OUT / "versorgung.csv")}
+    fz = lies(OUT / "fristende_2027.csv")
+    ph = {z["nr"]: z for z in lies(OUT / "projektion_hebel.csv")}
+    pj = {}
+    for z in lies(OUT / "projektion.csv"):
+        pj.setdefault(z["pfad"].split(" ")[0], {})[int(z["jahr"])] = float(z["personalaufwand_mio"])
+    z10 = {int(z["jahr"]): float(z["betrag_eur"]) / 1e6 for z in lies(OUT / "zeile10.csv")}
+    eingefroren = {j: pj["M0"][j] + (float(ph["P1"]["wirkung_2032_mio"]) if j == 2032 else 0) for j in (2027, 2032)}
+    frei_vze = sum(float(z["vze_soll"]) for z in fz if z["art"] == "Befristete Stellen")
+    frist = lambda art, j: sum(float(z["vze_soll"]) for z in fz if z["art"] == art and z["befristet_bis_jahr"] == str(j))
+    unbesetzt = float(vs[2025]["planstellen_a"]) - float(vs[2025]["besetzt_a_30_06"])
+    umlage_frei = unbesetzt * float(vs[2025]["umlage_502100_eur"]) / float(vs[2025]["planstellen_a"])
+    wachs = lambda r: 100 * ((r[2032] / r[2027]) ** (1 / 5) - 1)
+    jj = list(range(2020, 2033))
+    s3 = g.Svg("Ohne Steuerung wächst das Personal bis 2032 auf über 100 Mio. EUR",
+               "Linien: Personalaufwand in Mio. EUR; Ist bis 2025, Plan 2026/2027, danach Pfade", h=360)
+    ist = {j: z10[j] for j in range(2020, 2026)}
+    plan = {j: pj["B0"].get(j, z10.get(j)) for j in range(2025, 2033)}
+    plan[2025], plan[2026] = z10[2025], z10[2026]
+    trend = {j: pj["M0"][j] for j in range(2027, 2033)}
+    paket = {j: pj["Dämpfungspaket"][j] for j in range(2027, 2033)}
+    g.linien(s3, [dict(name="Ist", werte=ist, farbe=g.TEXT),
+                  dict(name="Trend", werte=trend, farbe=g.SCHLECHT, strich="6 4", beschriftung="letzter"),
+                  dict(name="Plan", werte=plan, farbe=g.IST, strich="6 4", beschriftung="letzter"),
+                  dict(name="Dämpfung", werte=paket, farbe=g.GUT, beschriftung="letzter")], jj,
+             vmin=50, vmax=110, schritt=10, oben=50, unten=300, rechts=560)
+    g.legende(s3, 70, 30, [("Ist", g.TEXT, "linie"), ("Trend (Modell)", g.SCHLECHT, "linie"),
+                           ("Plan HH 2027", g.IST, "linie"), ("Dämpfungspaket", g.GUT, "linie")])
+    s3.quelle("Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Pfade analysen/personalkosten/erweiterung.py und analysen/szenarien")
+    s3.schreibe(GRAF / "g3_pfade_2032.svg")
+
     j0, j1 = jahre[0], jahre[-1]
     a = lambda b, j: de(anteile[b][j], 1)
     hb = {h["nr"]: h for h in hebel}
@@ -92,6 +125,8 @@ def main():
 Die Entgelte der Tarifbeschäftigten stiegen von 2021 bis 2025 um {de(anstieg / 1e6, 1)} Mio. EUR (+{de(100 * (sk[(2025, '501200')] / sk[(2021, '501200')] - 1), 1)} %).[^1]
 Gut die Hälfte davon sind Tarifabschlüsse, ein Drittel sind mehr besetzte Stellen. Die Einstufung der Stellen erklärt nur
 {de(ant['Gruppenmix'], 0)} bis {de(ant6['Gruppenmix'], 0)} %. Der Hebel des Kreises liegt deshalb bei der Zahl der Stellen und der weichen Stellen, nicht bei der Bewertung.
+Läuft der Trend weiter, kostet das Personal 2032 rund {de(pj['M0'][2032], 0)} Mio. EUR. Werden die Stellen bis 2032 über Abgänge
+auf den Stand des Stellenplans 2022 zurückgeführt, sind es rund {de(pj['Dämpfungspaket'][2032], 0)} Mio. EUR.
 
 ## Worum es geht
 
@@ -139,10 +174,60 @@ EG 9a–9c stieg von {a('EG 9a–9c', j0)} % auf {a('EG 9a–9c', j1)} %.[^5] Im
 
 Rechenweg je Zeile: `out/stellschrauben.csv`. Stand 2025, ohne künftige Tarifsteigerung.[^10]
 
+## Beamte und Versorgung
+
+**Fakt.** Die Besoldung der Beamten (501100) sank 2021–2025 um {de(-be['Veränderung Besoldung 501100'], 1)} %, obwohl die Besoldungstabelle
+um {de(be['Besoldungstabelle'], 1)} % stieg. Es gab {de(-be['Besetzte Beamtenstellen am 30.06.'], 1)} % weniger besetzte Beamtenstellen.
+Ein Rest von {de(-be['Rest: Stufen'], 1)} % ist aus den Unterlagen nicht zu erklären.[^11]
+Die Versorgungsumlage (502100) stieg im selben Zeitraum von {de(float(vs[2021]['umlage_502100_eur']) / 1e6, 2)} auf {de(float(vs[2025]['umlage_502100_eur']) / 1e6, 2)} Mio. EUR.
+Sie wird für jede Planstelle nach der Endstufe berechnet, auch wenn die Stelle frei ist.[^8]
+
+**Schätzung.** Gemessen an den Planstellen entspricht die Umlage 2025 einem Hebesatz von etwa {de(float(vs[2025]['hebesatz_geschaetzt_proz']), 0)} %.
+Der Weg zu 60 % ist damit fast gegangen, früher als 2030.[^12] 2025 waren {de(unbesetzt, 1)} Beamtenplanstellen nicht besetzt.
+Die Umlage darauf beträgt rund {de(umlage_frei / 1e6, 2)} Mio. EUR im Jahr.
+
+**Bewertung.** Wer unbesetzte Beamtenplanstellen streicht oder in Tarifstellen umwandelt, spart die Umlage sofort.
+Sie wirkt, ohne dass jemand gehen muss.
+
+## Weiche Stellen
+
+**Fakt.** Der Plan 2027 hat {de(frei_vze, 1)} befristete Stellen ohne Musikschule, dazu 15,5 Musikschulstellen und
+{de(sum(float(z['vze_soll']) for z in fz if z['art'] == 'Projektstellen'), 1)} Projektstellen.[^13] Bei {de(frist('Befristete Stellen', 2027), 1)} befristeten Stellen und allen
+Musikschulstellen endet die Frist 2027. Bei den Projektstellen enden {de(frist('Projektstellen', 2027), 1)} Stellen 2027 und {de(frist('Projektstellen', 2028), 1)} Stellen 2028.
+
+**Bewertung.** Jedes Fristende ist eine Entscheidung: verlängern, entfristen oder auslaufen lassen. Bei Projektstellen
+endet oft die Förderung, die Aufgabe bleibt. Laufen die befristeten Stellen ohne Musikschule und ohne Projekte aus,
+spart das 2032 rund {de(-float(ph['P5']['wirkung_2032_mio']), 1)} Mio. EUR.[^14] Die Musikschule ist eine eigene Entscheidung des Kreistags.
+
+## Wirkung bis 2032
+
+![Personalaufwand: Ist, Plan, Trend und Dämpfung bis 2032](grafiken/g3_pfade_2032.svg)
+
+**Fakt.** 2020–2025 wuchs der Personalaufwand um {de(100 * ((z10[2025] / z10[2020]) ** 0.2 - 1), 1)} % im Jahr.[^2] Der Plan 2027 rechnet ab 2028 nur
+mit {de(wachs(pj['B0']), 1)} % im Jahr. Das Modell zerlegt den Trend in Tarif, Stellen und Rest und rechnet ab 2028 mit 3 % Tarif.[^15]
+So kommt es 2032 auf {de(pj['M0'][2032], 1)} Mio. EUR. Die Haushaltsszenarien schreiben den Trend 2020–2025 unverändert fort und kommen auf
+{de(pj['B1-a'][2032], 1)} Mio. EUR, weil der Tarif dort mit dem höheren Wert der Vergangenheit läuft.
+
+| Stellschraube | 2032 | Summe 2028–2032 |
+|---|---:|---:|
+| Stellen ab 2027 einfrieren | {de(float(ph['P1']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['P1']['summe_2028_2032_mio']), 1)} Mio. EUR |
+| Stellen einfrieren und bis 2032 auf Soll 2022 senken, nur über Abgänge | {de(float(ph['P2']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['P2']['summe_2028_2032_mio']), 1)} Mio. EUR |
+| Einstufung und Struktur: Drift halbieren | {de(float(ph['P3']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['P3']['summe_2028_2032_mio']), 1)} Mio. EUR |
+| Altersabgänge 3 Monate später besetzen | {de(float(ph['P4']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['P4']['summe_2028_2032_mio']), 1)} Mio. EUR |
+| Dämpfungspaket (Zeilen 2 bis 4) | {de(float(ph['Paket']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['Paket']['summe_2028_2032_mio']), 1)} Mio. EUR |
+| zum Vergleich: Tarif 1 Punkt niedriger | {de(float(ph['P6']['wirkung_2032_mio']), 1)} Mio. EUR | {de(float(ph['P6']['summe_2028_2032_mio']), 1)} Mio. EUR |
+
+**Bewertung.** Mit eingefrorenen Stellen wächst das Personal noch um {de(wachs(eingefroren), 1)} % im Jahr, weil Tarif und Struktur weiterlaufen.
+Unter die angestrebten 3,5 % kommt es nur, wenn zusätzlich Stellen über Abgänge wegfallen oder die Struktur gebremst wird.
+Mit dem Dämpfungspaket wächst das Personal ab 2027 um {de(wachs(pj['Dämpfungspaket']), 1)} % im Jahr. Bis 2032 gehen voraussichtlich
+rund 100 Beschäftigte in Rente, dazu kommen die übrigen Abgänge.[^16] Kündigungen braucht der Weg nicht.
+Der Plan 2027 setzt ab 2028 ein Wachstum voraus, das nur wenig über dem Dämpfungspaket liegt. Ohne solche Maßnahmen ist er nicht zu halten.
+
 ## Grenzen
 
 Die Stufenverteilung steht in keiner Haushaltsunterlage, deshalb stecken die Stufen im Rest. Die befristeten Stellen sind nur
-als Soll bekannt. Die Angleichung Ost ist geschätzt.
+als Stellenplan bekannt, Verlängerungen und Entfristungen nicht. Die Angleichung Ost, der Hebesatz der Versorgungsumlage
+ab 2023 und der Tarif ab 2028 sind geschätzt. Wie viele Abgänge es außer den Renten gibt, steht nur für einzelne Jahre in den Unterlagen.
 
 [^1]: Sachkonto 501200, Summe der Teilergebnispläne: Ist 2021 HH2023_HP, Ist 2025 HH2027_T1.
 [^2]: Zeile 10 Gesamtergebnisplan, HH2027_T1 S. 120; analysen/langfristlinien/BERICHT.md, Abschnitt 5.
@@ -154,9 +239,15 @@ als Soll bekannt. Die Angleichung Ost ist geschätzt.
 [^8]: HH2021_T1 S. 40; Satzung Kommunaler Versorgungsverband LSA § 33 (Projektordner t25/quellen/kvsa).
 [^9]: JA2024 S. 65; BV 845/2025 S. 1–2 (Projektordner t25/quellen/ratsinfo).
 [^10]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38).
+[^11]: Logarithmische Zerlegung wie bei den Entgelten, Besoldungstabelle A Sachsen-Anhalt (Jahresmittel, Stufe 6; Gegenrechnung Stufe 8), Besetzung am 30.06. aus Stellenplan Teil A; `out/beamte.csv`.
+[^12]: Umlage 502100 geteilt durch 12 × Endstufe × Planstellen A, angepasst an den Hebesatz 2021 von 48 % (HH2021_T1 S. 40); `out/versorgung.csv`. Hebesätze ab 2023 stehen in keiner Haushaltsunterlage.
+[^13]: Stellenplan 2027, befristete Stellen und Projektstellen mit Frist (HH2027_T1); `out/fristende_2027.csv`.
+[^14]: Besetzte befristete Stellen am 01.10.2026 nach Fristende × Aufwand je besetzter Stelle; `out/projektion_hebel.csv`.
+[^15]: Ausgangspunkt Plan 2027 (HH2027_T1 S. 120) und besetzte Stellen am 30.06.2026; Trend wie Szenario B1-a der Haushaltsszenarien; `out/projektion.csv`.
+[^16]: HH2027_T1 S. 41 (Altersabgänge 2027–2032); JA2022 S. 49 und JA2023 S. 54 (Abgänge insgesamt).
 """
     (HIER / "BERICHT.md").write_text(t, encoding="utf-8")
-    print("BERICHT.md und 2 Grafiken geschrieben")
+    print("BERICHT.md und 3 Grafiken geschrieben")
 
 
 if __name__ == "__main__":

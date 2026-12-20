@@ -1,0 +1,8 @@
+nr;stellschraube;wirkung_2032_mio;summe_2028_2032_mio;regel
+P1;Stellenzahl ab 2027 einfrieren;-8.78;-24.8;besetzte Stellen bleiben bei 920,6 (30.06.2026)
+P2;Stellen einfrieren und bis 2032 auf Soll 2022 senken (über Abgänge);-18.37;-52.2;"−89,4 Stellen (Soll 2027 1.021,6 → Soll 2022 932,2) gleichmäßig, höchstens 4 % Abgänge/Jahr; keine Kündigungen"
+P3;Einstufung/Struktur: Drift halbiert;-2.11;-5.9;Rest 0,80 %/J → 0,40 %/J
+P4;Altersabgänge 3 Monate später besetzen;-0.72;-2.5;Abgänge HH2027_T1 S. 41 je Jahr
+P5;Befristete Stellen bei Fristende nicht verlängern (ohne Musikschule, ohne Projekte);-2.5;-10.3;besetzte befristete Stellen Plan 2027 nach Fristende (HH2027_T1 Stellenplan)
+P6;Tarif ab 2028 1 Punkt niedriger (nicht steuerbar);-5.12;-14.4;3 % → 2 %
+Paket;Dämpfungspaket P2 + P3 + P4 (P5 steckt in P2);-21.2;-60.6;"Summe; befristete Abgänge zählen zum Stellenziel"

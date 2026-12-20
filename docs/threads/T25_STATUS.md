@@ -1,8 +1,10 @@
 # T25 – Status (Personalkosten: Stellschrauben modellieren)
 
 Stand 20.12.2026. Pfad `analysen/personalkosten/` (Freigabe Koordinator 20.12.). Konzept von Christian freigegeben 20.12.
-- Modell und Zerlegung vorläufig (PR folgt): 501200 2021→2025 +33,6 %: Tarif 52,6 %, besetzte Stellen 31,8 %,
-  Gruppenmix 4,0 %, Ost-Angleichung 2,8 % [S], Rest 8,9 %. Versorgungskasse Beamte +29 % bei sinkender Besoldung.
-- Unterthreads: T25.1 Stellenplan nach Entgeltgruppe (ersetzt `daten/entgeltgruppen_vorlaeufig.py`), T25.R Browser-Recherche
-  inkl. Parametertabelle (bestätigt W-Werte in `parameter.csv`).
-- Offen: Teil A Beamte, weiche Stellen als Besetzung, Stufenverteilung (Verwaltung nur letztes Mittel), Bericht.
+- Runde 1 (PR #327, gemergt): Zerlegung 501200 2021→2025 (+33,6 %): Tarif 53 %, besetzte Stellen 32 %, Gruppenmix 4 %,
+  Ost-Angleichung 3 % [S], Rest 8 %. Stellschrauben S1–S12 je Jahr, Bericht mit zwei Grafiken. Stellenplan von T25.1 (#328).
+- Runde 2 (`erweiterung.py`): Beamte (501100 −9,5 % trotz Tabelle +13 %, Köpfe −8,3 %, ungeklärter Rest),
+  Versorgungsumlage gegen Planstellen (Hebesatz 2025 geschätzt ~58 % [S]; Umlage auch auf 12,5 freie Planstellen),
+  Fristende befristeter/Projektstellen 2027, Pfade bis 2032 (Modell 107,5 Mio., Dämpfungspaket 86,3 Mio., Plan 90,7 Mio.).
+- Offen: Stufenverteilung (Verwaltung nur letztes Mittel), Hebesätze Versorgungsumlage 2023–2026 im Original,
+  Erklärung des Besoldungsrests, Verlängerungen/Entfristungen der befristeten Stellen.

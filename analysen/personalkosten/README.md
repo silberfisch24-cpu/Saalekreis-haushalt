@@ -10,6 +10,7 @@ Arbeitgeberanteile, dazu Beamte/Versorgung, weiche Stellen/Honorare, Planabschl�
 | `daten/entgeltgruppen_vorlaeufig.py` | vorläufige Erfassung Stellenplan Teil B je Entgeltgruppe 2021–2027 (wird durch T25.1 `stellenplan/out/entgeltgruppen.csv` ersetzt) |
 | `modell.py` | Tarifindex, Sachkonten, Gruppenmix, Zerlegung 2021→2025, Stellschrauben → `out/` |
 | `out/ERGEBNIS.md` | automatisch erzeugte Ergebnistabellen |
+| `bericht.py` → `BERICHT.md`, `grafiken/` | Bericht mit Kernaussage und zwei Grafiken, Zahlen nur aus `out/` |
 
 Aufruf: `python3 -I analysen/personalkosten/daten/entgeltgruppen_vorlaeufig.py` und `python3 -I analysen/personalkosten/modell.py`.
 

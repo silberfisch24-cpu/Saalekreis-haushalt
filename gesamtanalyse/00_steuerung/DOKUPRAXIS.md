@@ -187,3 +187,16 @@ Gedruckt: grauer Kasten mit Titel „Grundrechnung ‹Bereich› · Mio. EUR“ 
 - **Ist 2025** aus HH 2027 (Basisjahr, §7).
 - **Lücken schließen, soweit nachvollziehbar.** Reihenfolge: (1) Ist 2020 aus der Ergebnisspalte eines späteren Plans oder aus dem Jahresabschluss; (2) sonst **übertragene Rechnung**: Ist der nächsthöheren Ebene (Budget, Teilhaushalt) mal Anteil des Produkts im Plan 2020, oder eine eigene Fachzeitreihe der Verwaltung (z. B. Vorbericht). Übertragene Werte tragen „(ü)“, die Notizzeile nennt die Art, der Rechenweg steht in einer Anmerkung `[^N]`; (3) geht beides nicht sinnvoll, steht „–“ (Steigerungen dann ebenfalls „–“) und die Notizzeile sagt in einem Satz, warum.
 - **Keine Doppelrechnung.** Jeder Euro zählt in einer Grundrechnung genau einmal: Umgegliederte Bereiche (z. B. ÖPNV) werden 2020 auf die Abgrenzung 2025 zurückgerechnet, nicht altes und neues Produkt nebeneinander gezählt. Die Grundrechnung eines Kapitelanfangs ist die Summe seiner Positionen, keine zusätzliche Größe; interne Leistungsverrechnungen werden nicht zweimal erfasst.
+
+## 13 Preisstand der Einsparwirkungen (Christian, 20.12.2026)
+
+Alle Analysen (Modell Teil 6, Teil C, Teil D, Querschnitt Personal) rechnen Einsparwirkungen gleich.
+
+- **Eine Zahl: Wirkung 2032 in Euro von 2032.** Maßgeblich ist die Wirkung im Zieljahr 2032, nominal, also im selben Preisstand wie die Lücke 2032 und der Hebesatzpunkt 2032 (Teil 6). Nur diese Zahl steht in Tabellen, Grafiken, Wasserfall und Abschlussrechnung. Werte im Preisstand 2025 werden nie gegen die Lücke 2032 gestellt.
+- **Basis bleibt Ist 2025** (§7). Der Weg von 2025 nach 2032 steht im Rechenweg (Anmerkung), nicht als zweite Spalte.
+- **Fortschreibung nur mit dem Preis, nicht mit der Menge.**
+  - *Mengenhebel* (Stellen, Fälle, Plätze, Stunden): Menge × Stückkosten Ist 2025 × Preisfaktor 2025→2032. Preisfaktor = Tarif Ist 2020–2025 von 3,5 % im Jahr, also 1,035^7 = **1,27** (Beispiel: 83,9 T€ je besetzter Stelle 2025 → 106,7 T€ 2032).
+  - *Hebel auf einen Trend* (Rechtsansprüche, Kostendeckel, Drift über Tarif): Differenz zwischen Trendpfad und Pfad mit Hebel im Jahr 2032; beide Pfade sind schon nominal, kein weiterer Faktor.
+  - *Prozenthebel auf einen Block* (z. B. −25 % Sachaufwand): Prozentsatz × Wert des Blocks 2032 im Modell.
+- **Wirkung je Jahr 2028–2032**, wo ein Pfad gebraucht wird, ebenfalls nominal im jeweiligen Jahr mit demselben Preisfaktor (1,035^(Jahr−2025)).
+- **Andere Preisraten** (z. B. Entgelte über Tarif) sind Einzelannahmen nach §6 und werden als solche gekennzeichnet.

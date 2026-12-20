@@ -10,9 +10,11 @@ Arbeitgeberanteile, dazu Beamte/Versorgung, weiche Stellen/Honorare, Planabschl�
 | `stellenplan/` | Stellenplan je Entgeltgruppe 2019–2027 (T25.1) |
 | `modell.py` | Tarifindex, Sachkonten, Gruppenmix, Zerlegung 2021→2025, Stellschrauben → `out/` |
 | `out/ERGEBNIS.md` | automatisch erzeugte Ergebnistabellen |
+| `daten/besoldung_lsa_A_jahresmittel_2020-2026.csv` | Besoldung A Sachsen-Anhalt, Jahresmittel je Gruppe und Stufe (T25.R, Projektordner t25/quellen/besoldung/) |
+| `erweiterung.py` | Beamte und Versorgungsumlage, weiche Stellen (Fristende), Wirkung der Stellschrauben bis 2032 → `out/`, `out/ERGEBNIS_ERWEITERUNG.md` |
 | `bericht.py` → `BERICHT.md`, `grafiken/` | Bericht mit Kernaussage und zwei Grafiken, Zahlen nur aus `out/` |
 
-Aufruf (Repo-Root): `python3 -I analysen/personalkosten/modell.py`, dann `python3 -I analysen/personalkosten/bericht.py`.
+Aufruf (Repo-Root): `python3 -I analysen/personalkosten/modell.py`, `python3 -I analysen/personalkosten/erweiterung.py`, dann `python3 -I analysen/personalkosten/bericht.py`.
 
 
 **Stand (vorläufig):** Tarif aus den Originaltabellen (T25.R); Referenzstufe 3, Gegenrechnung Stufe 6. Die Zerlegung ist logarithmisch: Die Anteile

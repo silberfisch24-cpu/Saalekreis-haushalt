@@ -10,6 +10,20 @@
 | Gruppenmix der Besetzung, Tabelle 2025 | 1,015 | 1,5 % | 1,015 |
 | Rest: Stufen, Teilzeit, Abwesenheit, Zuschläge, Zeitpunkt der Besetzung | 0,861 | -13,9 % | 0,864 |
 
+### Gegenprobe mit den Köpfen aus dem Jahresabschluss
+
+| Jahr | Beamte (JA) | davon ATZ-Ruhephase | Planstellen A besetzt | Differenz | Besoldung je Kopf |
+|---|---:|---:|---:|---:|---:|
+| 2021 | 93,00 | 8,50 | 136,9 | 43,9 | 58.848 |
+| 2022 | 89,00 | 11,75 | 134,7 | 45,6 | – |
+| 2023 | 83,50 | 9,25 | 125,4 | 41,9 | 61.564 |
+| 2024 | 77,00 | 5,00 | 127,0 | 50,0 | 65.537 |
+
+| Rechnung | Zeitraum | gesamt | Tabelle | Köpfe | Mix | Rest |
+|---|---|---:|---:|---:|---:|---:|
+| Köpfe aus Stellenplan Teil A | 2021–2024 | 0,922 | 1,036 | 0,927 | 1,013 | 0,948 |
+| Köpfe aus Jahresabschluss | 2021–2024 | 0,922 | 1,036 | 0,828 | 1,013 | 1,061 |
+
 ## Versorgungsumlage 502100
 
 | Jahr | Umlage EUR | Planstellen A | besetzt A | Quote an Näherung | Hebesatz geschätzt |
@@ -18,8 +32,6 @@
 | 2023 | 4.319.059 | 140,0 | 125,4 | 55,3 % | 53,8 % |
 | 2024 | 4.548.795 | 140,0 | 127,0 | 58,0 % | 56,5 % |
 | 2025 | 5.020.913 | 138,0 | 125,5 | 59,6 % | 58,0 % |
-
-Unbesetzte Beamtenplanstellen 2025: 13,0 VZÄ, Umlage darauf 459.666 EUR/Jahr [S]; Umlage je Planstelle 36.383 EUR.
 
 ## Fristende der befristeten und Projektstellen im Plan 2027
 
@@ -32,6 +44,19 @@ Unbesetzte Beamtenplanstellen 2025: 13,0 VZÄ, Umlage darauf 459.666 EUR/Jahr [S
 | Projektstellen | 2027 | 8,5 | 8,3 |
 | Projektstellen | 2028 | 6,0 | 4,7 |
 | Projektstellen | 2029 | 1,3 | 1,3 |
+
+## Rückrechnung 501200 Jahr für Jahr (kalibriert nur 2021)
+
+| Stufe | Jahr | Ist Mio. | nur Tabelle | Abw. | voll | Abw. | weiche Stellen |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 3 | 2021 | 36,93 | 36,93 | 0,0 % | 36,93 | 0,0 % | 28,6 |
+| 3 | 2023 | 41,84 | 39,71 | -5,1 % | 42,24 | 1,0 % | 35,5 |
+| 3 | 2024 | 45,62 | 44,30 | -2,9 % | 45,76 | 0,3 % | 46,7 |
+| 3 | 2025 | 49,34 | 47,77 | -3,2 % | 49,26 | -0,2 % | 53,0 |
+| 6 | 2021 | 36,93 | 36,93 | 0,0 % | 36,93 | 0,0 % | 28,6 |
+| 6 | 2023 | 41,84 | 39,69 | -5,1 % | 42,23 | 0,9 % | 35,5 |
+| 6 | 2024 | 45,62 | 44,08 | -3,4 % | 45,53 | -0,2 % | 46,7 |
+| 6 | 2025 | 49,34 | 47,49 | -3,8 % | 48,97 | -0,8 % | 53,0 |
 
 ## Dokumentierte Neubewertungen (KU-Vermerke)
 
@@ -64,7 +89,7 @@ Stufe niedrig = Tarif Stufe 3 / Besoldung Stufe 6, hoch = Tarif Stufe 6 / Besold
 ## Wirkung bis 2032
 
 Vergangenheit 2020–2025: Personalaufwand 5,92 %/J = Tarif 3,31 % × besetzte Stellen 1,72 % × Rest 0,80 %.
-Wachstum 2027–2032: B1-a 5,92 %/J, M0 5,60 %/J, Paket 1,07 %/J; nur Stellen eingefroren 3,82 %/J, dazu Drift halbiert 3,41 %/J.
+Wachstum 2027–2032: B1-a 5,92 %/J, M0 5,60 %/J, Paket 1,18 %/J; nur Stellen eingefroren 3,82 %/J, dazu Drift halbiert 3,41 %/J.
 
 | Nr. | Stellschraube | 2032 Mio. EUR | Summe 2028–2032 | Regel |
 |---|---|---:|---:|---|
@@ -74,4 +99,4 @@ Wachstum 2027–2032: B1-a 5,92 %/J, M0 5,60 %/J, Paket 1,07 %/J; nur Stellen ei
 | P4 | Altersabgänge 3 Monate später besetzen | -0,72 | -2,5 | Abgänge HH2027_T1 S. 41 je Jahr |
 | P5 | Befristete Stellen bei Fristende nicht verlängern (ohne Musikschule, ohne Projekte) | -2,50 | -10,3 | besetzte befristete Stellen Plan 2027 nach Fristende (HH2027_T1 Stellenplan) |
 | P6 | Tarif ab 2028 1 Punkt niedriger (nicht steuerbar) | -5,12 | -14,4 | 3 % → 2 % |
-| Paket | Dämpfungspaket P2 + P3 + P4 (P5 steckt in P2) | -21,20 | -60,6 | Summe; befristete Abgänge zählen zum Stellenziel |
+| Paket | Dämpfungspaket P2 + P3 + P4 (P5 steckt in P2) | -20,72 | -58,8 | Summe; befristete Abgänge zählen zum Stellenziel; verzögert besetzt werden nur Altersabgänge, deren Stelle nicht wegfällt |

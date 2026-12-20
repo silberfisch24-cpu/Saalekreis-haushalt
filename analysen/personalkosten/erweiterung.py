@@ -3,7 +3,7 @@
 Rechnet (nach modell.py, liest dessen out/*.csv):
   1. Beamte: Zerlegung Besoldung (501100) 2021→2025 in Besoldungstabelle, Köpfe, Gruppenmix, Rest;
      Versorgungsumlage (502100) gegen die Bemessungsgrundlage der Planstellen (Endstufe, alle Planstellen);
-     Wirkung unbesetzter Beamtenplanstellen auf die Umlage.
+     Gegenprobe mit den Beamten laut Jahresabschluss (Köpfe statt besetzter Planstellen).
   2. Weiche Stellen: befristete, Projekt- und Einarbeitungsstellen 2020–2027 (Soll, besetzt 01.10. Vorjahr);
      Fristende der Stellen im Plan 2027.
   3. Wirkung bis 2032: Modellpfad aus Tarif × Stellen × Rest ab Plan 2027 (Anschluss an T19 B0/B1-a),
@@ -27,6 +27,9 @@ ABGAENGE_ALTER = {2028: 3, 2029: 12, 2030: 26, 2031: 29, 2032: 27}   # HH2027_T1
 WIEDERBESETZUNG_MONATE = 3
 FLUKTUATION = 0.04          # T19-Annahme (Christian 17.12.): Obergrenze Stellenabbau über Abgänge
 MUSIKSCHULE = "Musikschul"
+# Durchschnittliche Zahl der Beamten (Köpfe) und davon in der Ruhephase der Altersteilzeit, Jahresabschluss Anhang 2.10
+JA_BEAMTE = {2021: (93.00, 8.50, "JA2024 S. 36"), 2022: (89.00, 11.75, "JA2024 S. 36"), 2023: (83.50, 9.25, "JA2024 S. 36"),
+             2024: (77.00, 5.00, "JA2024 S. 36")}
 
 
 def lies(pfad):
@@ -97,6 +100,30 @@ def zerlegung_501100(k, tab, besetzt, stufe, von=2021, bis=2025):
              "veraenderung_proz": round(100 * (f - 1), 1), "art": a, "beleg": q} for b, f, a, q in reihen]
 
 
+def beamte_ja(k, tab, besetzt, stufe=STUFE_A, von=2021, bis=2024):
+    """Gegenprobe: Köpfe aus dem Jahresabschluss statt besetzter Planstellen. Prüft die Hypothese, dass Planstellen
+    für Beamte auch mit Tarifbeschäftigten besetzt sind (Stellenplan Teil A ≠ tatsächliche Beamte)."""
+    zeilen = []
+    for j in sorted(JA_BEAMTE):
+        n = nur_a(besetzt[j])
+        zeilen.append({"jahr": j, "beamte_ja_koepfe": JA_BEAMTE[j][0], "davon_atz_ruhephase": JA_BEAMTE[j][1],
+                       "planstellen_a_besetzt_30_06": round(sum(n.values()), 3),
+                       "differenz": round(sum(n.values()) - JA_BEAMTE[j][0], 2),
+                       "besoldung_501100_eur": round(k[(j, "501100")]) if (j, "501100") in k else "",
+                       "besoldung_je_kopf_eur": round(k[(j, "501100")] / JA_BEAMTE[j][0]) if (j, "501100") in k else "",
+                       "beleg": JA_BEAMTE[j][2]})
+    n0, n1 = nur_a(besetzt[von]), nur_a(besetzt[bis])
+    gesamt = k[(bis, "501100")] / k[(von, "501100")]
+    f_tab = summe(n0, tab, stufe, bis) / summe(n0, tab, stufe, von)
+    f_kopf = JA_BEAMTE[bis][0] / JA_BEAMTE[von][0]
+    f_mix = (summe(n1, tab, stufe, bis) / sum(n1.values())) / (summe(n0, tab, stufe, bis) / sum(n0.values()))
+    f_kopf_sp = sum(n1.values()) / sum(n0.values())
+    zerl = [{"rechnung": r, "von": von, "bis": bis, "gesamt": round(gesamt, 4), "tabelle": round(f_tab, 4), "koepfe": round(fk, 4),
+             "mix": round(f_mix, 4), "rest": round(gesamt / (f_tab * fk * f_mix), 4)}
+            for r, fk in (("Köpfe aus Stellenplan Teil A", f_kopf_sp), ("Köpfe aus Jahresabschluss", f_kopf))]
+    return zeilen, zerl
+
+
 def versorgung(k, tab, soll, besetzt):
     """Umlage 502100 je Jahr gegen die Bemessungsgrundlage: 12 × Endstufe × Planstellen A (Satzung KVSA §§ 30, 33)."""
     zeilen = []
@@ -114,13 +141,7 @@ def versorgung(k, tab, soll, besetzt):
     q21 = zeilen[0]["quote_proz"]
     for z in zeilen:
         z["hebesatz_geschaetzt_proz"] = round(z["quote_proz"] * 48 / q21, 1)
-    # unbesetzte Planstellen 2025: Umlage je Jahr
-    j = 2025
-    q = k[(j, "502100")] / (12 * summe(nur_a(soll[j]), tab, ENDSTUFE, j))
-    frei = {g: max(0.0, v - besetzt[j].get(g, 0.0)) for g, v in nur_a(soll[j]).items()}
-    umlage_frei = 12 * summe(frei, tab, ENDSTUFE, j) * q
-    return zeilen, {"frei_vze": sum(frei.values()), "umlage_frei_eur": umlage_frei,
-                    "umlage_je_planstelle_eur": k[(j, "502100")] / sum(nur_a(soll[j]).values())}
+    return zeilen
 
 
 # 2 Weiche Stellen --------------------------------------------------------------------------------------------------
@@ -196,6 +217,44 @@ def neubewertungen():
     return zeilen, ohne
 
 
+# 2b Rückrechnung Jahr für Jahr (Gegenprobe des Modells) -----------------------------------------------------------
+IAP = {2023: 1240 + 7 * 220, 2024: 2 * 220}   # [W] Inflationsausgleichsgeld TVöD je Vollzeit, TE 22.04.2023 (T25.R P04)
+JSZ_OST = {2021: 1.0, 2022: 1.0035, 2023: 1.0035, 2024: 1.0035, 2025: 1.0035}   # [S] Jahressonderzahlung Ost 94→100 % (HH2021_T1 S. 39)
+
+
+def rueckrechnung():
+    """501200 je Jahr = Kalibrierfaktor 2021 × Σ besetzte Dauerstellen Teil B × Tabelle (Stufe) × 12,75
+    × (Dauer- + weiche Stellen) / Dauerstellen × Jahressonderzahlung Ost + Inflationsausgleichsgeld je Kopf.
+    Kalibriert nur an 2021; 2023–2025 sind echte Vorhersagen gegen das Ist."""
+    tab = {(z["gruppe"], z["stufe"]): {int(c[7:]): float(v) for c, v in z.items() if c.startswith("mittel_") and v}
+           for z in lies(HIER / "daten" / "tarif_jahresmittel_2020-2026.csv")}
+    k = {(int(z["jahr"]), z["sachkonto"]): float(z["betrag_eur"]) for z in lies(OUT / "sachkonten.csv") if z["art"] == "Ist"}
+    monate = next(float(z["wert"]) for z in lies(HIER / "parameter.csv") if z["parameter"] == "jahresfaktor_monate")
+    bes = stellen("B", "besetzt_30_06")
+    weich = {}
+    for z in lies(SP / "befristete_entgeltgruppen.csv"):      # Stichtag 01.10. des Vorjahres → Jahr des Stichtags
+        weich[int(z["jahr"]) - 1] = weich.get(int(z["jahr"]) - 1, 0.0) + float(z["vze_besetzt_01_10_vj"] or 0)
+    zeilen = []
+    for st in ("3", "6"):
+        def basis(j, mit_weich=True):
+            m = sum(v * tab[(g, st)][j] * monate for g, v in bes[j].items())
+            n = sum(bes[j].values())
+            return m * ((n + weich[j]) / n if mit_weich else 1.0) * JSZ_OST[j]
+        f = k[(2021, "501200")] / basis(2021)
+        f_ohne = k[(2021, "501200")] / (sum(v * tab[(g, st)][2021] * monate for g, v in bes[2021].items()))
+        for j in (2021, 2023, 2024, 2025):
+            n = sum(bes[j].values()) + weich[j]
+            voll = f * basis(j) + IAP.get(j, 0) * n
+            nur_tab = f_ohne * sum(v * tab[(g, st)][j] * monate for g, v in bes[j].items())
+            ist = k[(j, "501200")]
+            zeilen.append({"stufe": st, "jahr": j, "ist_mio": round(ist / 1e6, 2),
+                           "modell_nur_tabelle_und_dauerstellen_mio": round(nur_tab / 1e6, 2),
+                           "abw_nur_tabelle_proz": round(100 * (nur_tab / ist - 1), 1),
+                           "modell_voll_mio": round(voll / 1e6, 2), "abw_voll_proz": round(100 * (voll / ist - 1), 1),
+                           "weiche_stellen_besetzt": round(weich[j], 1)})
+    return zeilen
+
+
 # 3 Wirkung bis 2032 ------------------------------------------------------------------------------------------------
 def projektion(k, z10, fz):
     ti = {int(z["jahr"]): float(z["index_jahresmittel"]) for z in lies(OUT / "tarifindex.csv")}
@@ -232,7 +291,10 @@ def projektion(k, z10, fz):
     for j in jahre:   # befristete Stellen (ohne Musikschule, ohne Projekte) laufen im Folgejahr des Fristendes aus
         befr[j] = sum(float(z["vze_besetzt_01_10_2026"]) for z in fz if z["art"] == "Befristete Stellen"
                       and z["befristet_bis_jahr"].isdigit() and int(z["befristet_bis_jahr"]) < j) * je_stelle(j)
-    paket = {j: (l_stellen[j] - m0[j]) + (l_mix[j] - m0[j]) - wieder[j] + m0[j] for j in jahre}
+    # im Paket nur Altersabgänge verzögert nachbesetzen, deren Stelle nicht für den Abbau wegfällt (keine Doppelzählung)
+    wieder_paket = {j: max(0.0, ABGAENGE_ALTER.get(j, 0) - (abbau[j] - abbau.get(j - 1, 0.0))) * WIEDERBESETZUNG_MONATE / 12
+                    * je_stelle(j) for j in jahre}
+    paket = {j: (l_stellen[j] - m0[j]) + (l_mix[j] - m0[j]) - wieder_paket[j] + m0[j] for j in jahre}
     tarif_minus = pfad(t=TARIF_AB_2028 - 0.01)
     pfade = [("B0 Plan HH 2027, ab 2031 fortgeschrieben (T19)", {j: t19[("B0", j)] * 1e6 for j in jahre}),
              ("B1-a Trend 2020–2025 (T19)", {j: t19[("B1-a", j)] * 1e6 for j in jahre}),
@@ -255,12 +317,39 @@ def projektion(k, z10, fz):
     h("P5", "Befristete Stellen bei Fristende nicht verlängern (ohne Musikschule, ohne Projekte)",
       {j: m0[j] - befr[j] for j in jahre}, "besetzte befristete Stellen Plan 2027 nach Fristende (HH2027_T1 Stellenplan)")
     h("P6", "Tarif ab 2028 1 Punkt niedriger (nicht steuerbar)", tarif_minus, f"{de(100 * TARIF_AB_2028)} % → {de(100 * TARIF_AB_2028 - 1)} %")
-    h("Paket", "Dämpfungspaket P2 + P3 + P4 (P5 steckt in P2)", paket, "Summe; befristete Abgänge zählen zum Stellenziel")
+    h("Paket", "Dämpfungspaket P2 + P3 + P4 (P5 steckt in P2)", paket, "Summe; befristete Abgänge zählen zum Stellenziel; verzögert besetzt werden nur Altersabgänge, deren Stelle nicht wegfällt")
+    # Abbau in Christians Reihenfolge (20.12.2026): 1 befristete und Projektstellen nach Fristende, 2 Musikschule (Frist 2027),
+    # 3 allgemeine Abgänge, 4 Altersabgänge; Ziel −abbau_ziel besetzte Stellen bis 2032, so früh wie die Quellen es zulassen
+    quelle = {j: {"befristet_projekt": 0.0, "musikschule": 0.0, "renten": float(ABGAENGE_ALTER.get(j, 0))} for j in jahre}
+    for z in fz:
+        if z["befristet_bis_jahr"].isdigit() and int(z["befristet_bis_jahr"]) + 1 in quelle:
+            sp = "musikschule" if z["art"] == "Musikschule" else "befristet_projekt"
+            quelle[int(z["befristet_bis_jahr"]) + 1][sp] += float(z["vze_besetzt_01_10_2026"])
+    pfad_r, kum, cum = [], {"befristet_projekt": 0.0, "musikschule": 0.0, "renten": 0.0}, 0.0
+    for j in jahre:
+        if j == 2027:
+            continue
+        for q in kum:
+            kum[q] += quelle[j][q]
+        rest_ziel_linear = abbau[j]
+        verfuegbar = kum["befristet_projekt"] + kum["musikschule"] + kum["renten"]
+        cum = min(abbau_ziel, verfuegbar)
+        renten_noetig = max(0.0, min(kum["renten"], cum - kum["befristet_projekt"] - kum["musikschule"]))
+        cum_oms = min(abbau_ziel, kum["befristet_projekt"] + kum["renten"])
+        renten_oms = max(0.0, min(kum["renten"], cum_oms - kum["befristet_projekt"]))
+        pfad_r.append({"jahr": j, "befristet_projekt_kum": round(kum["befristet_projekt"], 1), "musikschule_kum": round(kum["musikschule"], 1),
+                       "renten_kum": round(kum["renten"], 1), "abbau_reihenfolge_kum": round(cum, 1),
+                       "abbau_gleichmaessig_kum": round(rest_ziel_linear, 1), "davon_renten_genutzt": round(renten_noetig, 1),
+                       "renten_nachbesetzbar": round(kum["renten"] - renten_noetig, 1),
+                       "abbau_ohne_musikschule_kum": round(cum_oms, 1), "renten_nachbesetzbar_ohne_musikschule": round(kum["renten"] - renten_oms, 1),
+                       "ersparnis_reihenfolge_mio": round(cum * je_stelle(j) / 1e6, 2),
+                       "ersparnis_ohne_musikschule_mio": round(cum_oms * je_stelle(j) / 1e6, 2),
+                       "ersparnis_gleichmaessig_mio": round(rest_ziel_linear * je_stelle(j) / 1e6, 2)})
     kenn = {"g_p": g_p, "g_t": g_t, "g_m": g_m, "g_r": g_r, "je27": je27, "b27": b27, "abbau_ziel": abbau_ziel,
             "bes2020": bes[2020], "bes2025": bes[2025], "g_m0": cagr(m0[2027], m0[2032], 5),
             "g_paket": cagr(paket[2027], paket[2032], 5), "g_frei": cagr(frei[2027], frei[2032], 5),
             "g_frei_mix": (1 + TARIF_AB_2028) * (1 + g_r / 2) - 1, "g_b1": cagr(t19[("B1-a", 2027)], t19[("B1-a", 2032)], 5)}
-    return zeilen, hebel, kenn
+    return zeilen, hebel, kenn, pfad_r
 
 
 def main():
@@ -269,11 +358,17 @@ def main():
     bes_a, soll_a = stellen("A", "besetzt_30_06"), stellen("A", "soll")
     b6 = zerlegung_501100(k, tab, bes_a, STUFE_A)
     b8 = zerlegung_501100(k, tab, bes_a, STUFE_A_ALT)
-    vs, vk = versorgung(k, tab, soll_a, bes_a)
+    vs = versorgung(k, tab, soll_a, bes_a)
+    bja, bja_z = beamte_ja(k, tab, bes_a)
+    schreibe("beamte_koepfe.csv", bja)
+    schreibe("beamte_gegenprobe.csv", bja_z)
     ws, fz = weiche_stellen()
+    rr = rueckrechnung()
+    schreibe("rueckrechnung.csv", rr)
     nb, nb_ohne = neubewertungen()
     schreibe("neubewertungen.csv", nb)
-    pz, hb, kenn = projektion(k, z10, fz)
+    pz, hb, kenn, pr = projektion(k, z10, fz)
+    schreibe("abbaupfad_reihenfolge.csv", pr)
     schreibe("beamte.csv", b6 + b8)
     schreibe("versorgung.csv", vs)
     schreibe("weiche_stellen.csv", ws)
@@ -285,15 +380,24 @@ def main():
         f.write(f"## Besoldung 501100 2021 → 2025\n\n| Baustein | Faktor | Veränderung | Stufe {STUFE_A_ALT}: Faktor |\n|---|---:|---:|---:|\n")
         for a, b in zip(b6, b8):
             f.write(f"| {a['baustein']} | {de(a['faktor'], 3)} | {de(a['veraenderung_proz'], 1)} % | {de(b['faktor'], 3)} |\n")
+        f.write("\n### Gegenprobe mit den Köpfen aus dem Jahresabschluss\n\n| Jahr | Beamte (JA) | davon ATZ-Ruhephase | Planstellen A besetzt | Differenz | Besoldung je Kopf |\n|---|---:|---:|---:|---:|---:|\n")
+        for z in bja:
+            f.write(f"| {z['jahr']} | {de(z['beamte_ja_koepfe'], 2)} | {de(z['davon_atz_ruhephase'], 2)} | {de(z['planstellen_a_besetzt_30_06'], 1)} | "
+                    f"{de(z['differenz'], 1)} | {de(z['besoldung_je_kopf_eur']) if z['besoldung_je_kopf_eur'] != '' else '–'} |\n")
+        f.write("\n| Rechnung | Zeitraum | gesamt | Tabelle | Köpfe | Mix | Rest |\n|---|---|---:|---:|---:|---:|---:|\n")
+        for z in bja_z:
+            f.write(f"| {z['rechnung']} | {z['von']}–{z['bis']} | {de(z['gesamt'], 3)} | {de(z['tabelle'], 3)} | {de(z['koepfe'], 3)} | {de(z['mix'], 3)} | {de(z['rest'], 3)} |\n")
         f.write("\n## Versorgungsumlage 502100\n\n| Jahr | Umlage EUR | Planstellen A | besetzt A | Quote an Näherung | Hebesatz geschätzt |\n|---|---:|---:|---:|---:|---:|\n")
         for z in vs:
             f.write(f"| {z['jahr']} | {de(z['umlage_502100_eur'])} | {de(z['planstellen_a'], 1)} | {de(z['besetzt_a_30_06'], 1)} | "
                     f"{de(z['quote_proz'], 1)} % | {de(z['hebesatz_geschaetzt_proz'], 1)} % |\n")
-        f.write(f"\nUnbesetzte Beamtenplanstellen 2025: {de(vk['frei_vze'], 1)} VZÄ, Umlage darauf {de(vk['umlage_frei_eur'])} EUR/Jahr [S]; "
-                f"Umlage je Planstelle {de(vk['umlage_je_planstelle_eur'])} EUR.\n")
         f.write("\n## Fristende der befristeten und Projektstellen im Plan 2027\n\n| Art | Frist bis | Soll | besetzt 01.10.2026 |\n|---|---|---:|---:|\n")
         for z in fz:
             f.write(f"| {z['art']} | {z['befristet_bis_jahr']} | {de(z['vze_soll'], 1)} | {de(z['vze_besetzt_01_10_2026'], 1)} |\n")
+        f.write("\n## Rückrechnung 501200 Jahr für Jahr (kalibriert nur 2021)\n\n| Stufe | Jahr | Ist Mio. | nur Tabelle | Abw. | voll | Abw. | weiche Stellen |\n|---|---|---:|---:|---:|---:|---:|---:|\n")
+        for z in rr:
+            f.write(f"| {z['stufe']} | {z['jahr']} | {de(z['ist_mio'], 2)} | {de(z['modell_nur_tabelle_und_dauerstellen_mio'], 2)} | {de(z['abw_nur_tabelle_proz'], 1)} % | "
+                    f"{de(z['modell_voll_mio'], 2)} | {de(z['abw_voll_proz'], 1)} % | {de(z['weiche_stellen_besetzt'], 1)} |\n")
         f.write("\n## Dokumentierte Neubewertungen (KU-Vermerke)\n\nStufe niedrig = Tarif Stufe 3 / Besoldung Stufe 6, hoch = Tarif Stufe 6 / Besoldung Stufe 8; "
                 f"Wert je Jahr zu Tabellen 2025. {nb_ohne} Vermerke ohne Tabellenwert (Laufbahnwechsel).\n\n"
                 "| Planjahr | Vermerk | Richtung | Stellen | EUR/Jahr niedrig | EUR/Jahr hoch |\n|---|---|---|---:|---:|---:|\n")

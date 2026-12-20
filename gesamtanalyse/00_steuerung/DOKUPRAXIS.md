@@ -165,3 +165,18 @@ Gilt für alle Steckbriefe und Kapitelanfänge in Teil D (aus dem Entwurf TH 05,
 **Kapitelanfang nach Umfang.** Der Kapitelanfang eines Teilhaushalts fasst die nachgeordneten Positionen zusammen (z. B. alle Kultureinrichtungen) und darf dafür zwei Seiten oder mehr haben; bei kleinen Teilhaushalten reicht weniger. Muster: Seite 1 das Gemeinsame, Seite 2 Kennzahlen im Vergleich und Fragen, die alle Positionen betreffen. Seitenumbruch mit `## Titel {.neue-seite}`. Maßstab ist, dass ein Leser nach dem Kapitelanfang das Gesamtbild des Teilhaushalts kennt, ohne jeden Steckbrief zu lesen.
 
 Für die Einleitung (Teil 1–6) und die Teile A–C gilt weiter §10; ob §11 dort ebenfalls gilt, entscheidet Christian bei der Abnahme.
+
+## 12 Grundrechnung am Anfang jeder Analyse (Christian, 20.12.2026)
+
+Jede Analyse in Teil D (Kapitelanfang und Steckbrief) und jede Querschnittsanalyse beginnt mit einem kleinen Kasten **„Grundrechnung“**. Er gibt dem Leser denselben Anker in jedem Kapitel. Knapp halten: keine weiteren Zeilen oder Spalten, keine Planjahre.
+
+| | Ist 2020 | Ist 2025 | Steigerung gesamt | pro Jahr |
+|---|---|---|---|---|
+| Gesamtkosten | … | … | … % | … % |
+| Zuschuss | … | … | … % | … % |
+
+- **Gesamtkosten** = ordentliche Aufwendungen; **Zuschuss** = Zuschussbedarf (Aufwendungen minus Erträge). Gleiche Abgrenzung wie im übrigen Kapitel.
+- **Steigerung gesamt** = Ist 2025 zu Ist 2020 in %; **pro Jahr** = durchschnittliche jährliche Rate über fünf Jahre ((2025/2020)^(1/5) − 1). Damit ist die Zahl direkt mit Tarif und Zielkorridor vergleichbar.
+- **Ist 2025** aus HH 2027 (Basisjahr, §7).
+- **Lücken schließen, soweit nachvollziehbar.** Reihenfolge: (1) Ist 2020 aus der Ergebnisspalte eines späteren Plans oder aus dem Jahresabschluss; (2) sonst **übertragene Rechnung**: Ist der nächsthöheren Ebene (Budget, Teilhaushalt) mal Anteil des Produkts im Plan 2020, oder eine eigene Fachzeitreihe der Verwaltung (z. B. Vorbericht). Übertragene Werte tragen die Marke „(ü)“ und eine Anmerkung `[^N]` mit dem Rechenweg; (3) geht beides nicht sinnvoll, steht „–“ mit einem Satz Begründung, keine geschätzte Zahl.
+- **Keine Doppelrechnung.** Jeder Euro zählt in einer Grundrechnung genau einmal: Umgegliederte Bereiche (z. B. ÖPNV) werden 2020 auf die Abgrenzung 2025 zurückgerechnet, nicht altes und neues Produkt nebeneinander gezählt. Die Grundrechnung eines Kapitelanfangs ist die Summe seiner Positionen, keine zusätzliche Größe; interne Leistungsverrechnungen werden nicht zweimal erfasst.

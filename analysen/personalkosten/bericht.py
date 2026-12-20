@@ -13,6 +13,10 @@ import grafik as g  # noqa: E402
 
 OUT, GRAF = HIER / "out", HIER / "grafiken"
 GRUPPEN = HIER / "stellenplan" / "out" / "entgeltgruppen.csv"   # T25.1
+# Erträge Querbudget 99-1 Personal, Ergebnis (Ist) laut Vorbericht zwei Jahre später; 2027 Plan
+ERTRAEGE_PERSONAL = {2019: (1.049, "HH2021_T1 S. 34"), 2020: (0.907, "HH2022_HP S. 35"), 2021: (2.371, "HH2023_HP S. 31"),
+                     2022: (3.348, "HH2024_KF S. 32"), 2023: (2.265, "HH2025_T1 S. 32"), 2024: (2.543, "HH2026_T1 S. 33"),
+                     2025: (2.711, "HH2027_T1 S. 37"), 2027: (1.795, "HH2027_T1 S. 37")}
 
 
 def lies(pfad):
@@ -42,12 +46,63 @@ def main():
     sk = {(int(z["jahr"]), z["sachkonto"]): float(z["betrag_eur"]) for z in lies(OUT / "sachkonten.csv") if z["art"] == "Ist"}
     sk.update({(int(z["jahr"]), "Z10"): float(z["betrag_eur"]) for z in lies(OUT / "zeile10.csv") if z["art"] == "Ist"})
     anstieg = sk[(2025, "501200")] - sk[(2021, "501200")]
+    sv_quote21 = sk[(2021, "503200")] / sk[(2021, "501200")]
+    sv_entgelt = sv_quote21 * sk[(2025, "501200")] - sk[(2021, "503200")]
+    sv_satz = sk[(2025, "503200")] - sv_quote21 * sk[(2025, "501200")]
     ant = {z["baustein"].split(" (")[0].split(",")[0]: float(z["anteil_log_proz"]) for z in z501}
     ant6 = {z["baustein"].split(" (")[0].split(",")[0]: float(z["anteil_log_proz"]) for z in z501_6}
     namen = [("Tarif", "Tarifabschlüsse"), ("Besetzte Beschäftigtenstellen am 30.06.", "Mehr besetzte Stellen"),
              ("Gruppenmix", "Einstufung (Gruppenmix)"), ("Arbeitszeit und Jahressonderzahlung Ost", "Angleichung Ost"),
              ("Rest: Stufen netto", "Rest (Stufen, weiche Stellen, Musikschule)")]
+    zu = {j: sk[(j, "Z10")] / 1e6 - ERTRAEGE_PERSONAL[j][0] for j in (2020, 2025)}
+    pz = lambda a, b: de(100 * (b / a - 1), 1)
+    pj_ = lambda a, b: de(100 * ((b / a) ** 0.2 - 1), 1)
     mio = {lab: anstieg * ant[k] / 100 / 1e6 for k, lab in namen}
+
+    # Grafik 0 (Einstieg): Anstieg des gesamten Personalaufwands 2021–2025 nach Konten, unterteilt nach Treibern
+    kv = {k: float(z["veraenderung"]) / 1e6 for k, z in konten.items()}
+    sv_e, sv_s = sv_entgelt / 1e6, sv_satz / 1e6
+    uebrige = kv["502200"] + kv["501201"] + kv["504101"] + kv["501907"] + kv["übrige"]
+    steuer, fest, folgt = g.SCHLECHT, g.IST, g.SCHLECHT_HELL
+    zeilen0 = [("Entgelte Beschäftigte", [(mio["Tarifabschlüsse"], fest, "Tarif"), (mio["Angleichung Ost"], fest, ""),
+                                          (mio["Mehr besetzte Stellen"], steuer, "Stellen"), (mio["Einstufung (Gruppenmix)"], steuer, ""),
+                                          (mio["Rest (Stufen, weiche Stellen, Musikschule)"], steuer, "weich")]),
+               ("Sozialversicherung", [(sv_s, fest, ""), (sv_e, folgt, "folgt Entgelten")]),
+               ("Versorgungsumlage Beamte", [(kv["502100"], fest, "")]),
+               ("Zusatzversorgung, Leistungsentgelt, Übrige", [(uebrige, folgt, "")]),
+               ("Besoldung Beamte", [(kv["501100"], g.GUT, "")]),
+               ("Honorare", [(kv["501900"], g.GUT, "")])]
+    s0 = g.Svg("Gut drei Viertel des Anstiegs sind Entgelte, und dort wirken Tarif und Stellenzahl",
+               "Waagerechte gestapelte Balken: Veränderung des Personalaufwands 2021–2025 nach Konten in Mio. EUR, "
+               "unterteilt in nicht steuerbare Teile (Tarif, Ost, Beitragssätze, Versorgung), steuerbare Teile (Stellen, Einstufung, "
+               "weiche Stellen) und Teile, die den Entgelten folgen", h=300)
+    L, R, oben0, zh = 300, 690, 50, 32
+    vmin0, vmax0 = -2.0, 14.0
+    xx = lambda v: L + (v - vmin0) / (vmax0 - vmin0) * (R - L)
+    for t in range(-2, 15, 2):
+        s0.linie(xx(t), oben0 - 4, xx(t), oben0 + zh * len(zeilen0), g.TEXT if t == 0 else g.RASTER)
+        s0.text(xx(t), oben0 + zh * len(zeilen0) + 14, g.de(t, 0), 11, g.GEDAEMPFT, "middle")
+    s0.text(L - 22, oben0 + zh * len(zeilen0) + 14, "Mio. EUR", 11, g.GEDAEMPFT, "end")
+    for i, (lab, teile) in enumerate(zeilen0):
+        yy = oben0 + i * zh
+        s0.text(L - 8, yy + 19, lab, 12, g.TEXT, "end")
+        pos = 0.0
+        for wert, farbe, kurz in teile:
+            a, b = (pos, pos + wert) if wert >= 0 else (pos + wert, pos)
+            s0.rect(xx(a), yy + 5, xx(b) - xx(a), zh - 10, farbe, rx=0)
+            if pos:
+                s0.linie(xx(pos), yy + 5, xx(pos), yy + zh - 5, g.WEISS, 1.5)
+            if kurz and xx(b) - xx(a) > 7 * len(kurz) + 6:
+                s0.text((xx(a) + xx(b)) / 2, yy + 20, kurz, 11, g.WEISS if farbe in (steuer, fest) else g.TEXT, "middle", 600)
+            pos += wert
+        summe = sum(w for w, _, _ in teile)
+        s0.text(xx(max(pos, 0)) + 5 if summe >= 0 else xx(0) + 5, yy + 20, g.de(summe, 1, vz=True), 12, g.TEXT, "start", 600)
+    g.legende(s0, 20, 28, [("nicht steuerbar (Tarif, Ost, Beitragssätze, Versorgung)", fest, "flaeche"),
+                           ("vom Kreis steuerbar (Stellen, Einstufung, weiche Stellen)", steuer, "flaeche")])
+    g.legende(s0, 20, oben0 + zh * len(zeilen0) + 34, [("folgt den Entgelten", folgt, "flaeche"), ("Rückgang", g.GUT, "flaeche")])
+    s0.quelle("Sachkonten Ist 2021 (HH2023_HP) und 2025 (HH2027_T1); Zerlegung analysen/personalkosten/modell.py")
+    GRAF.mkdir(exist_ok=True)
+    s0.schreibe(GRAF / "g0_gesamt.svg")
 
     # Grafik 1: Treiber des Anstiegs 501200 in Mio. EUR
     GRAF.mkdir(exist_ok=True)
@@ -143,10 +198,23 @@ auf den Stand des Stellenplans 2022 zurückgeführt, sind es rund {de(pj['Dämpf
 
 ## Worum es geht
 
+> **Grundrechnung Personal.** Gesamtkosten: Ist 2020 {de(sk[(2020, 'Z10')] / 1e6, 1)} Mio. EUR, Ist 2025 {de(sk[(2025, 'Z10')] / 1e6, 1)} Mio. EUR, +{pz(sk[(2020, 'Z10')], sk[(2025, 'Z10')])} % gesamt, +{pj_(sk[(2020, 'Z10')], sk[(2025, 'Z10')])} % pro Jahr.
+> Zuschuss (Kosten abzüglich Erstattungen): Ist 2020 {de(zu[2020], 1)} Mio. EUR, Ist 2025 {de(zu[2025], 1)} Mio. EUR, +{pz(zu[2020], zu[2025])} % gesamt, +{pj_(zu[2020], zu[2025])} % pro Jahr.[^26]
+
 Der Personalaufwand lag 2025 bei {de(sk[(2025, 'Z10')] / 1e6, 1)} Mio. EUR und wuchs schneller als geplant.[^2] Die Frage war,
 ob der Anstieg aus mehr Köpfen kommt oder aus höheren Einstufungen. Dazu zerlegt das Modell den Anstieg in seine Treiber.
 
+![Anstieg des Personalaufwands 2021–2025 nach Konten und Treibern](grafiken/g0_gesamt.svg)[^24]
+
+Von 2021 bis 2025 stieg der Personalaufwand um {de(float(konten['Zeile 10']['veraenderung']) / 1e6, 1)} Mio. EUR. Gut drei Viertel davon sind Entgelte der
+Tarifbeschäftigten, knapp ein Fünftel Sozialversicherung, die zum größten Teil einfach den Entgelten folgt. Die Beamtenbesoldung und die
+Honorare sanken. Steuerbar für den Kreis sind vor allem die Zahl der Stellen und die weichen Stellen, zusammen rund
+{de(mio['Mehr besetzte Stellen'] + mio['Einstufung (Gruppenmix)'] + mio['Rest (Stufen, weiche Stellen, Musikschule)'], 1)} Mio. EUR, dazu der Teil der Sozialversicherung, der auf sie entfällt.
+
 ![Treiber des Anstiegs der Entgelte 2021–2025](grafiken/g1_treiber.svg)
+
+Diese Grafik zerlegt den größten Block, die Entgelte der Tarifbeschäftigten ({de(float(konten['501200']['anteil_proz']), 0)} % des Anstiegs).
+Sozialversicherung, Beamte und Versorgung folgen im Abschnitt „Neben den Entgelten“.
 
 **Fakt.** {de(ant['Tarif'], 0)} % des Anstiegs kommen aus den Tarifabschlüssen, {de(ant['Besetzte Beschäftigtenstellen am 30.06.'], 0)} % aus mehr besetzten
 Stellen, {de(ant['Gruppenmix'], 0)} % aus dem Gruppenmix und {de(ant['Arbeitszeit und Jahressonderzahlung Ost'], 0)} % aus der Angleichung Ost (Schätzung).
@@ -176,10 +244,15 @@ Die echten Höherbewertungen sind kein großer Kostentreiber. Der Plan 2027 brin
 
 ## Neben den Entgelten
 
-- Die Sozialversicherung (503200) trägt {de(float(konten['503200']['anteil_proz']), 0)} % des Gesamtanstiegs. Der Arbeitgeberanteil stieg,
-  vor allem durch den Zusatzbeitrag der Krankenkassen.[^7]
+- Die Sozialversicherung (503200) trägt {de(float(konten['503200']['anteil_proz']), 0)} % des Anstiegs im gesamten Personalaufwand. Der größte Teil
+  folgt einfach den höheren Entgelten: Mit dem Beitragsanteil von 2021 wäre sie um {de(sv_entgelt / 1e6, 2)} Mio. EUR gestiegen.
+  Nur {de(sv_satz / 1e6, 2)} Mio. EUR kommen aus höheren Beitragssätzen, vor allem aus dem Zusatzbeitrag der Krankenkassen.[^7]
 - Die Versorgungskasse der Beamten (502100) stieg 2021–2025 um {de(float(konten['502100']['veraenderung']) / 1e6, 2)} Mio. EUR, obwohl die Besoldung sank.
   Der Versorgungsverband hebt die Umlage schrittweise bis 2030 auf 60 %, und sie gilt auch für unbesetzte Stellen.[^8]
+- **Gegenbewegungen gibt es kaum.** Die Erträge des Personalbudgets, vor allem Erstattungen, lagen 2021 bei {de(ERTRAEGE_PERSONAL[2021][0], 2)} und 2025 bei
+  {de(ERTRAEGE_PERSONAL[2025][0], 2)} Mio. EUR. Sie stiegen also um {de(ERTRAEGE_PERSONAL[2025][0] - ERTRAEGE_PERSONAL[2021][0], 2)} Mio. EUR, der Aufwand um {de(float(konten['Zeile 10']['veraenderung']) / 1e6, 1)} Mio. EUR.
+  Der Plan 2027 senkt sie auf {de(ERTRAEGE_PERSONAL[2027][0], 2)} Mio. EUR.[^25] Förderungen für Projektstellen und die Musikschule stehen in den Fachbudgets
+  und decken dort nur einzelne Stellen.
 - Die Honorare der Musikschulen fielen weg, dafür kamen 15,5 befristete Stellen bis Ende 2027. Sie kosten 2027 rund 1,15 Mio. EUR,
   die Landesförderung betrug 2025 rund 0,59 Mio. EUR.[^9]
 
@@ -187,15 +260,15 @@ Die echten Höherbewertungen sind kein großer Kostentreiber. Der Plan 2027 brin
 
 Das Modell wurde nur an 2021 angepasst und dann für 2023, 2024 und 2025 vorwärts gerechnet. Verglichen wird mit dem Ist der Entgelte (501200).[^23]
 
-| Jahr | Ist | nur Tabelle und Dauerstellen | Abweichung | mit weichen Stellen, Inflationsausgleich, Ost | Abweichung |
+| Jahr | Ist | nur Tabelle und Dauerstellen | Abweichung | mit weichen Stellen, Zulagen, Ost | Abweichung |
 |---|---:|---:|---:|---:|---:|
 | 2023 | {de(rrf('3', 2023, 'ist_mio'), 1)} Mio. | {de(rrf('3', 2023, 'modell_nur_tabelle_und_dauerstellen_mio'), 1)} Mio. | {de(rrf('3', 2023, 'abw_nur_tabelle_proz'), 1)} % | {de(rrf('3', 2023, 'modell_voll_mio'), 1)} Mio. | {de(rrf('3', 2023, 'abw_voll_proz'), 1)} % |
 | 2024 | {de(rrf('3', 2024, 'ist_mio'), 1)} Mio. | {de(rrf('3', 2024, 'modell_nur_tabelle_und_dauerstellen_mio'), 1)} Mio. | {de(rrf('3', 2024, 'abw_nur_tabelle_proz'), 1)} % | {de(rrf('3', 2024, 'modell_voll_mio'), 1)} Mio. | {de(rrf('3', 2024, 'abw_voll_proz'), 1)} % |
 | 2025 | {de(rrf('3', 2025, 'ist_mio'), 1)} Mio. | {de(rrf('3', 2025, 'modell_nur_tabelle_und_dauerstellen_mio'), 1)} Mio. | {de(rrf('3', 2025, 'abw_nur_tabelle_proz'), 1)} % | {de(rrf('3', 2025, 'modell_voll_mio'), 1)} Mio. | {de(rrf('3', 2025, 'abw_voll_proz'), 1)} % |
 
 **Ergebnis.** Nur mit Tabellen und Dauerstellen liegt das Modell bis zu {de(-rrf('3', 2023, 'abw_nur_tabelle_proz'), 1)} % unter dem Ist. Nimmt man die weichen Stellen
-(besetzt {de(rrf('3', 2021, 'weiche_stellen_besetzt'), 0)} im Jahr 2021, {de(rrf('3', 2025, 'weiche_stellen_besetzt'), 0)} im Jahr 2025), das steuerfreie Inflationsausgleichsgeld 2023/2024 und die Angleichung der
-Jahressonderzahlung Ost hinzu, trifft es jedes Jahr auf höchstens {de(max_abw, 1)} % genau, auch mit Stufe 6 als Bezug.
+(besetzt {de(rrf('3', 2021, 'weiche_stellen_besetzt'), 0)} im Jahr 2021, {de(rrf('3', 2025, 'weiche_stellen_besetzt'), 0)} im Jahr 2025), das steuerfreie Inflationsausgleichsgeld 2023/2024, die Zulage im Sozial- und Erziehungsdienst
+ab Juli 2022 und die Angleichung der Jahressonderzahlung Ost hinzu, trifft es jedes Jahr auf höchstens {de(max_abw, 1)} % genau, auch mit Stufe 6 als Bezug.
 Der Rest in der Zerlegung oben besteht damit vor allem aus dem Zuwachs der weichen Stellen. Ein verdeckter Stufen- oder
 Einstufungseffekt ist in den Daten nicht zu sehen.
 
@@ -221,8 +294,8 @@ Die übrigen rund {de(float(bk[2024]['differenz']), 0)} Planstellen sind demnach
 dass sich frei werdende Beamtenstellen nicht mehr mit Beamten besetzen lassen.[^19]
 
 **Prüfung.** Mit den besetzten Planstellen bleibt für 2021–2024 ein ungeklärter Rest von {rest_proz('A')} %. Mit den Beamten aus dem
-Jahresabschluss wird daraus +{rest_proz('Jahresabschluss')} % in drei Jahren. Das passt zu den Stufenaufstiegen der verbliebenen, meist
-älteren Beamten und dazu, dass weniger von ihnen in der Ruhephase der Altersteilzeit waren ({de(float(bk[2024]['davon_atz_ruhephase']), 1)} statt {de(float(bk[2021]['davon_atz_ruhephase']), 1)}).
+Jahresabschluss wird daraus +{rest_proz('Jahresabschluss')} % in drei Jahren. Darin steckt der Inflationsausgleich für Beamte (3.000 EUR je Kopf, Dezember 2023 bis Oktober 2024), dazu Stufenaufstiege der verbliebenen, meist
+älteren Beamten und weniger Beamte in der Ruhephase der Altersteilzeit ({de(float(bk[2024]['davon_atz_ruhephase']), 1)} statt {de(float(bk[2021]['davon_atz_ruhephase']), 1)}).
 Der Rest ist damit für 2021–2024 aufgeklärt. Für 2025 fehlt der Jahresabschluss, der Rückgang 2024 auf 2025 bleibt offen.
 Geprüft und verworfen: Erstattungen auf Unterkonten (zu klein, falsche Richtung) und die Abgrenzung der im Voraus gezahlten Bezüge (rund 1 %).[^11]
 
@@ -331,7 +404,7 @@ ansetzen kann, ist das Modell damit belastbar.
 [^4]: JA2022 S. 49 (PDF-Seite); Stufenaufstiege 2022: HH2022_HP S. 39.
 [^5]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^6]: HH2027_T1 S. 126–135.
-[^7]: Sachkonto 503200, `out/zerlegung_konten.csv`; Beitragssätze Projektordner t25/quellen (Parameter P31–P35).
+[^7]: Sachkonto 503200, `out/zerlegung_konten.csv`; Aufteilung mit der Quote 503200/501200 von 2021; Beitragssätze Projektordner t25/quellen (Parameter P31–P35).
 [^8]: HH2021_T1 S. 40; Satzung Kommunaler Versorgungsverband LSA §§ 31, 33 (Projektordner t25/quellen/kvsa).
 [^9]: JA2024 S. 65; BV 845/2025 S. 1–2 (Projektordner t25/quellen/ratsinfo).
 [^10]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38).
@@ -340,12 +413,15 @@ ansetzen kann, ist das Modell damit belastbar.
 [^13]: Stellenplan 2027, befristete Stellen und Projektstellen mit Frist (HH2027_T1); `out/fristende_2027.csv`.
 [^14]: Besetzte befristete Stellen am 01.10.2026 nach Fristende × Aufwand je besetzter Stelle; `out/projektion_hebel.csv`.
 [^15]: Ausgangspunkt Plan 2027 (HH2027_T1 S. 120) und besetzte Stellen am 30.06.2026; Trend wie Szenario B1-a der Haushaltsszenarien; `out/projektion.csv`.
-[^18]: JA2024 S. 36 (Anhang 2.10, durchschnittliche Zahl der Beamten); Stellenplan Teil A, besetzt am 30.06.2024 (HH2025_T1); `out/beamte_koepfe.csv`.
+[^18]: Inflationsausgleich § 59b LBesG LSA (Projektordner t25/quellen, Parameter P43); JA2024 S. 36 (Anhang 2.10, durchschnittliche Zahl der Beamten); Stellenplan Teil A, besetzt am 30.06.2024 (HH2025_T1); `out/beamte_koepfe.csv`.
 [^19]: HH2023_HP S. 33.
 [^20]: HH2027_T1 S. 38 (neue Dauerstellen 2022–2027: 26,1; 7,0; 25,9; 37,5; 19,1; 0); Dauerstellen 2021 906,1 (HH2025_T1 S. 33), 2027 1.021,6.
 [^21]: HH2023_HP S. 33; HH2026_T1 S. 35.
 [^22]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende, Musikschule 13,4 besetzte Stellen ab 2028, Renten HH2027_T1 S. 41; Wert je Stelle wie im Modellpfad; `out/abbaupfad_reihenfolge.csv`.
-[^23]: Besetzung am 30.06. aus Stellenplan Teil B, weiche Stellen am 01.10. aus dem informatorischen Teil, TVöD- und SuE-Tabellen Stufe 3 (Gegenrechnung Stufe 6), Inflationsausgleichsgeld 1.240 EUR (06/2023) und 220 EUR monatlich (07/2023–02/2024) je Vollzeit nach Tarifeinigung 22.04.2023, Jahressonderzahlung Ost 94 → 100 % (HH2021_T1 S. 39), geschätzt +0,35 %; `out/rueckrechnung.csv`.
+[^23]: Besetzung am 30.06. aus Stellenplan Teil B, weiche Stellen am 01.10. aus dem informatorischen Teil, TVöD- und SuE-Tabellen Stufe 3 (Gegenrechnung Stufe 6), Inflationsausgleichsgeld 1.240 EUR (06/2023) und 220 EUR monatlich (07/2023–02/2024) je Vollzeit nach Tarifeinigung 22.04.2023, SuE-Zulage ab 01.07.2022 130/180 EUR monatlich (Tarifeinigung, Projektordner t25/quellen), Jahressonderzahlung Ost 94 → 100 % (HH2021_T1 S. 39), geschätzt +0,35 %; `out/rueckrechnung.csv`.
+[^24]: Sachkonten Ist 2021 (HH2023_HP) und 2025 (HH2027_T1), Summe der Teilergebnispläne; Entgelte zerlegt wie in der nächsten Grafik, Sozialversicherung mit der Quote 503200/501200 von 2021 aufgeteilt; `out/zerlegung_konten.csv`.
+[^25]: Querbudget 99-1 Personal, Erträge (Ergebnis): HH2023_HP S. 31 (2021), HH2027_T1 S. 37 (2025, Plan 2027); Reihe 2019–2025 in `bericht.py` (ERTRAEGE_PERSONAL).
+[^26]: Gesamtkosten = Personalaufwand Zeile 10 Gesamtergebnisplan, Ist 2020 HH2022_HP S. 112, Ist 2025 HH2027_T1 S. 120; Zuschuss = Gesamtkosten abzüglich Erträge des Personalbudgets (HH2022_HP S. 35, HH2027_T1 S. 37).
 [^16]: HH2027_T1 S. 41 (Altersabgänge 2027–2032); JA2022 S. 49 und JA2023 S. 54 (Abgänge insgesamt).
 [^17]: Vermerke „künftig umzuwandeln“ im Stellenplan HH 2020–2027 (2020 aus den Anlagen je Teilplan); Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6, Besoldung Stufe 6 bis 8) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.
 """

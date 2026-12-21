@@ -31,10 +31,16 @@ REG = GA / "register"
 
 PLANLISTE = "01_inventar/punkteliste.csv"                     # Planliste (T20.I, erzeuge_punkteliste.py)
 PLAN_SPALTEN = ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen"]
+# ampel und pruefstand entfallen (DOKUPRAXIS C1, 21.12.2026): nirgends Pflicht, werden ignoriert
 KOPF_SPALTEN = ["rechtsbindung", "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab", "hebel_voll",
-                "ampel", "massstab", "status", "pruefstand", "quellenstand"]
+                "massstab", "status", "quellenstand"]
 SPALTEN = PLAN_SPALTEN + KOPF_SPALTEN + ["fragen", "datei"]
-PFLICHT_STECKBRIEF = ["id", "teil", "titel", "rechtsbindung", "ampel", "status"]
+PFLICHT_STECKBRIEF = ["id", "teil", "titel", "rechtsbindung", "status"]
+PFLICHT_SONDERKAPITEL = PFLICHT_STECKBRIEF + ["produkte"]
+PFLICHT_TEILSEITE = ["id", "teil", "titel"]                   # Status und Rechtsbindung führt das Sonderkapitel   # DOKUPRAXIS A5: Bereich über mehrere Produkte
+SONDERKAPITEL_ID = re.compile(r"D(\d\d)-([A-Z][A-Z0-9]*)")     # z. B. D07-HZE
+ANHANG_ID = re.compile(r"AH-(?:\d\d|[A-Z][A-Z0-9]*)")             # DOKUPRAXIS D: AH-<Kapitel-ID>, alt AH-01…03
+TEILSEITE_ID = re.compile(r"(D\d\d-[A-Z][A-Z0-9]*)-(\d+)")     # weitere Seite eines Sonderkapitels, z. B. D07-HZE-2
 PFLICHT_KAPITEL = ["id", "teil", "titel", "status"]
 PFLICHT_ANHANG = PFLICHT_KAPITEL + ["dient"]        # DOKUPRAXIS §8
 BILDER = {".svg", ".png", ".jpg", ".jpeg", ".webp"}
@@ -42,9 +48,8 @@ BILDER = {".svg", ".png", ".jpg", ".jpeg", ".webp"}
 ERLAUBT = {
     "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "V", "D", "E", "F", "AH"],
     "rechtsbindung": ["echte Pflicht", "Pflicht mit Spielraum", "freiwillig"],
-    "ampel": ["grün", "gelb", "rot"],
-    "status": ["Entwurf", "QA", "P", "gemergt", "abgenommen"],
-    "stufe": ["voll", "kurz", "Sammelzeile"],
+    "status": ["Entwurf", "QA", "P", "vorläufig abgeschlossen", "gemergt", "abgenommen"],
+    "stufe": ["voll", "kurz", "Sammelzeile", "Sonderkapitel"],
     "quellenstand": ["original", "teilweise", "suchauszug"],
 }
 STATUS_OFFEN = "geplant"                   # nur im Register: Punkt geplant, Dokument fehlt noch
@@ -154,6 +159,18 @@ def pruefe_namen(rel, k, fehler):
             fehler.append(f"{rel}: id des Kapitelanfangs soll `{kapitel_id(rel, teil)}` sein")
     elif re.fullmatch(r"(?:[0-6A-F]|D\d\d)-00", als_text(k.get("id"))):
         fehler.append(f"{rel}: id {als_text(k.get('id'))} ist ein Kapitelanfang – Datei muss `{KAPITELANFANG}` heißen")
+    elif ist_sonderkapitel(k) or ist_teilseite(k):
+        m = (SONDERKAPITEL_ID if ist_sonderkapitel(k) else TEILSEITE_ID).fullmatch(als_text(k.get("id")))
+        if teil != "D" or not m:
+            fehler.append(f"{rel}: Sonderkapitel braucht teil D und id `Dxx-<KÜRZEL>` (Teilseite `Dxx-<KÜRZEL>-<n>`)")
+        elif len(rel.parts) != 3 or rel.parts[1] != f"TH{m.group(0)[1:3]}":
+            fehler.append(f"{rel}: Sonderkapitel gehört nach `D_einzelanalysen/TH{m.group(0)[1:3]}/`")
+        if ist_sonderkapitel(k):
+            pr = k.get("produkte")
+            pr = pr if isinstance(pr, list) else [pr] if pr else []
+            falsch = [str(x) for x in pr if not re.fullmatch(r"\d{5}", str(x).strip())]
+            if falsch:
+                fehler.append(f"{rel}: produkte – keine fünfstellige Produktnummer: {', '.join(falsch)}")
     elif teil == "D":
         th, prod = als_text(k.get("th")).zfill(2), als_text(k.get("produkt"))
         if len(rel.parts) != 3 or rel.parts[1] != f"TH{th}":
@@ -174,8 +191,16 @@ def kapitel_id(rel, teil):
     return f"D{rel.parts[1][2:]}-00" if teil == "D" and len(rel.parts) == 3 else f"{teil}-00"
 
 
+def ist_sonderkapitel(k):
+    return als_text(k.get("seitentyp")).lower() == "sonderkapitel"
+
+
+def ist_teilseite(k):
+    return not ist_sonderkapitel(k) and bool(TEILSEITE_ID.fullmatch(als_text(k.get("id"))))
+
+
 def ist_steckbrief(k, rel):
-    if ist_kapitelanfang(rel):
+    if ist_kapitelanfang(rel) or ist_sonderkapitel(k) or ist_teilseite(k):
         return False
     return als_text(k.get("teil")) == "D" or "rechtsbindung" in k
 
@@ -213,15 +238,15 @@ def fremde_in_grafiken(ga):
             and p.suffix.lower() not in BILDER and p.name != ".gitkeep"]
 
 
-def pruefe_anhaenge(p, rel, pid, fehler):
+def pruefe_anhaenge(p, rel, pid, fehler, basis=None):
     """daten/<id>.json und grafiken/<id>_<n>.svg: Benennung und Existenz der referenzierten Dateien.
     Kapitelanfang Dxx-00 darf zusätzlich daten/Dxx-REST.json, daten/Dxx-kapitel.json, grafiken/Dxx-kapitel_<n>.svg nutzen."""
     text = p.read_text(encoding="utf-8")
-    namen = [pid]
+    namen = [pid] + ([basis] if basis else [])                 # Teilseite: Dateien des Sonderkapitels
     if ist_kapitelanfang(rel) and pid.endswith("-00"):
         namen += [pid[:-3] + "-REST", pid[:-3] + "-kapitel"]
     muster = "|".join(re.escape(n) for n in namen)
-    for z in re.findall(r"(?:daten|grafiken)/[^\s)\"'`>]+", text):
+    for voll, z in re.findall(r"((?:\.\./|[\w.\-]+/)*?((?:daten|grafiken)/[^\s)\"'`>]+))", text):
         if "<" in z or "*" in z:
             continue
         if z.startswith("daten/") and not re.fullmatch(rf"daten/(?:{muster})\.json", z):
@@ -229,8 +254,8 @@ def pruefe_anhaenge(p, rel, pid, fehler):
         if (z.startswith("grafiken/") and pathlib.PurePosixPath(z).suffix.lower() in BILDER
                 and not re.fullmatch(rf"grafiken/(?:{muster})_\d+\.svg", z)):
             fehler.append(f"{rel}: Grafik `{z}` soll `grafiken/{pid}_<n>.svg` heißen")
-        if not (p.parent / z).exists():
-            fehler.append(f"{rel}: `{z}` fehlt")
+        if not (p.parent / voll).exists():
+            fehler.append(f"{rel}: `{voll}` fehlt")
 
 
 def baue(ga=GA):
@@ -250,6 +275,7 @@ def baue(ga=GA):
             plan[r["id"].strip()] = {s: (r.get(s) or "").strip() for s in PLAN_SPALTEN}
 
     punkte, kapitel, fragen, gesehen = collections.OrderedDict(), {}, [], {}
+    sonder, teilseiten, verweise = {}, [], {}
     for p, rel in finde_steckbriefe(ga):
         text = p.read_text(encoding="utf-8")
         k = lies_kopf(text)
@@ -263,11 +289,14 @@ def baue(ga=GA):
             continue
         gesehen[pid] = rel
         if ist_anhang(k):
-            if not re.fullmatch(r"AH-(\d\d|[A-EV]|D\d\d)", pid):  # A6: Nummer oder Kapitel-id (AH-V, AH-D05)
-                fehler.append(f"{rel}: id eines Anhangs soll `AH-<nr>` oder `AH-<Kapitel>` lauten (z. B. AH-01, AH-V, AH-D05)")
+            if not ANHANG_ID.fullmatch(pid):
+                fehler.append(f"{rel}: id eines Anhangs soll `AH-<Kapitel-ID>` lauten (z. B. AH-D05; bisherige AH-01 bis AH-03)")
             if len(rel.parts) != 2:
                 fehler.append(f"{rel}: Anhang gehört direkt nach `anhang/`")
-        for s in (PFLICHT_ANHANG if ist_anhang(k) else PFLICHT_STECKBRIEF if ist_steckbrief(k, rel) else PFLICHT_KAPITEL):
+        pflicht = (PFLICHT_ANHANG if ist_anhang(k) else PFLICHT_SONDERKAPITEL if ist_sonderkapitel(k)
+                   else PFLICHT_TEILSEITE if ist_teilseite(k)
+                   else PFLICHT_STECKBRIEF if ist_steckbrief(k, rel) else PFLICHT_KAPITEL)
+        for s in pflicht:
             if not als_text(k.get(s)):
                 fehler.append(f"{rel}: Kopffeld `{s}` fehlt")
         for s, werte in ERLAUBT.items():
@@ -276,7 +305,12 @@ def baue(ga=GA):
                 fehler.append(f"{rel}: {s} = „{w}“ nicht erlaubt ({' | '.join(werte)})")
         pruefe_namen(rel, k, fehler)
         pruefe_hebeljahre(rel, k, fehler)
-        pruefe_anhaenge(p, rel, pid, fehler)
+        teilseite = TEILSEITE_ID.fullmatch(pid) if ist_teilseite(k) else None
+        # Teilseite nutzt Daten/Grafiken des Sonderkapitels, ein Anhang die des Kapitels, dem er dient
+        basis = teilseite.group(1) if teilseite else als_text(k.get("dient")) if ist_anhang(k) else None
+        pruefe_anhaenge(p, rel, pid, fehler, basis)
+        if als_text(k.get("anhang")):
+            verweise[pid] = (rel, k.get("anhang"))
 
         z = dict(plan.pop(pid, {}) or {s: "" for s in PLAN_SPALTEN})
         for s in ("teil", "th", "produkt", "titel", "stufe"):
@@ -295,6 +329,16 @@ def baue(ga=GA):
         if nrn and nrn != list(range(1, len(nrn) + 1)):
             fehler.append(f"{rel}: Fragen nicht fortlaufend nummeriert ({nrn})")
         z["fragen"], z["datei"] = str(len(fr)), rel.as_posix()
+        if ist_sonderkapitel(k):                              # ein Punkt über mehrere Produkte (DOKUPRAXIS A5)
+            m = SONDERKAPITEL_ID.fullmatch(pid)
+            z["teil"], z["th"] = "D", (m.group(1) if m else z["th"])
+            z["produkt"] = als_text(k.get("produkte"))
+            z["stufe"] = z["stufe"] or "Sonderkapitel"
+            sonder[pid] = z
+        if teilseite:                                          # Seite eines Sonderkapitels: kein eigener Punkt
+            teilseiten.append((pid, teilseite.group(1), rel, len(fr)))
+            fragen += [{"id": teilseite.group(1), "nr": n, "frage": f, "datei": rel.as_posix()} for n, f in fr]
+            continue
         if ist_kapitelanfang(rel) or ist_anhang(k):        # keine Diskussionspunkte (DOKUPRAXIS §6, §8)
             z["dient"] = als_text(k.get("dient"))
             kapitel[pid] = z
@@ -302,9 +346,24 @@ def baue(ga=GA):
             punkte[pid] = z
         fragen += [{"id": pid, "nr": n, "frage": f, "datei": rel.as_posix()} for n, f in fr]
 
+    for pid, basis, rel, n in teilseiten:
+        if basis not in sonder:
+            fehler.append(f"{rel}: Teilseite {pid} – Sonderkapitel {basis} (Kopf seitentyp: sonderkapitel) fehlt")
+        else:
+            sonder[basis]["fragen"] = str(int(sonder[basis]["fragen"]) + n)
+    abgedeckt = {(z["th"], pr.strip()): sid for sid, z in sonder.items() for pr in z["produkt"].split(";") if pr.strip()}
+    ah_ids = {i for i in kapitel if i.startswith("AH-")}
+    for pid, (rel, ziel) in verweise.items():              # DOKUPRAXIS A6: Verweis auf den eigenen Anhang
+        for a in (ziel if isinstance(ziel, list) else [ziel]):
+            if als_text(a) not in ah_ids:
+                hinweise.append(f"{rel}: anhang {als_text(a)} – Anhang nicht gefunden (anhang/{als_text(a)}_….md)")
+
     for pid, z in plan.items():                                # geplant, noch ohne eigenes Dokument
         z = dict(z, **{s: "" for s in KOPF_SPALTEN}, fragen="0", datei="")
         z["status"] = STATUS_OFFEN
+        sid = abgedeckt.get((z["th"].zfill(2) if z["th"] else "", z["produkt"]))
+        if sid:                                                # Produkt wird im Sonderkapitel behandelt
+            z["status"], z["datei"] = f"im Sonderkapitel {sid}", sonder[sid]["datei"]
         rest = re.fullmatch(r"D(\d\d)-REST", pid)
         if rest:                                               # Sammelzeile im Kapitelanfang (DOKUPRAXIS §6)
             ka = kapitel.get(f"D{rest.group(1)}-00")
@@ -353,7 +412,6 @@ def stand_md(zeilen, kap, fragen, fehler, hinweise):
          f"| Teil | {zaehle(zeilen, 'teil', ERLAUBT['teil'])} |",
          f"| Teilhaushalt (Teil D) | {zaehle(th, 'th')} |",
          f"| Status | {zaehle(zeilen, 'status', [STATUS_OFFEN] + ERLAUBT['status'])} |",
-         f"| Ampel (Dokumente mit Ampel) | {zaehle([z for z in mit if z['ampel']], 'ampel', ERLAUBT['ampel'])} |",
          f"| Rechtsbindung (Steckbriefe: {len(sb)}) | {zaehle(sb, 'rechtsbindung', ERLAUBT['rechtsbindung'])} |",
          f"| Stufe | {zaehle(zeilen, 'stufe', ERLAUBT['stufe'])} |",
          "",

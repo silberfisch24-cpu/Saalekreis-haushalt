@@ -2,7 +2,7 @@
 id: AH-V
 teil: AH
 titel: "Anhang V – Vermögen, Investitionen und Förderung"
-status: Entwurf
+status: vorläufig abgeschlossen
 dient: "V"
 quellenstand: original
 ---

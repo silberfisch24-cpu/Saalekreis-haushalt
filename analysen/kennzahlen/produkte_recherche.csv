@@ -1,0 +1,148 @@
+produkt_nr;bezeichnung;produktgruppe;aufgabenart;zuschuss_plan_2027;recherchetiefe;hh_grundzahlen;hh_kennzahlen;vorbilder_produkt;vorbilder_pg_weit;vorbilder_wirkung;vorbilder_output;vorbilder_prozess;vorbilder_finanz;vorbilder_input;vorbilder_ohne_ki;vorbilder_geprueft;staerkstes_vorbild;vorbild_ids;luecke
+11111;Verwaltungssteuerung, Kreistag;111;Pflicht_eigen_gestaltbar;1815000;tief;0;0;1;0;0;1;0;0;0;0;0;V019 Anteil der Produkte mit messbarem Ziel und Ziel-Ist-Bericht;V019;ja
+11112;Beschäftigtenvertretung;111;Pflicht_eigen_gebunden;360400;gruppe;0;0;0;0;0;0;0;0;0;0;0;;;ja
+11114;Demografiebeauftragter;111;freiwillig;146300;tief;0;0;0;0;0;0;0;0;0;0;0;;;ja
+11115;Controlling;111;Pflicht_eigen_gestaltbar;132100;gruppe;0;0;1;0;0;1;0;0;0;0;0;V019 Anteil der Produkte mit messbarem Ziel und Ziel-Ist-Bericht;V019;ja
+11121;Finanzmanagement;111;Pflicht_eigen_gestaltbar;1430700;gruppe;3;0;0;0;0;0;0;0;0;0;0;;;ja
+11122;Rechnungsprüfung;111;Pflicht_eigen_gestaltbar;935700;gruppe;8;0;3;0;2;0;1;0;0;3;0;V014 Nachtragsquote (Vergaben);V014 V015 V016;nein
+11131;Zentrale Dienste;111;Pflicht_eigen_gestaltbar;1023000;gruppe;0;0;0;0;0;0;0;0;0;0;0;;;ja
+11132;Vergabestelle;111;Pflicht_eigen_gestaltbar;272700;gruppe;1;0;1;0;1;0;0;0;0;1;0;V014 Nachtragsquote (Vergaben);V014;nein
+11141;Personalmanagement;111;Pflicht_eigen_gestaltbar;7020500;tief;1;0;4;0;2;0;1;0;1;4;0;V002 Erfolgsquote Ausbildungsabschluss;V001 V002 V003 V004;nein
+11142;Rechtsangelegenheiten;111;Pflicht_eigen_gestaltbar;703000;gruppe;1;0;1;0;1;0;0;0;0;0;0;V020 Erfolgsquote Gerichtsverfahren;V020;ja
+11151;Kommunalaufsicht;111;Pflicht_uebertragen;776500;gruppe;1;0;1;0;1;0;0;0;0;1;0;V016 Rückstand Jahresabschlüsse im Kreisgebiet;V016;nein
+11161;Informationsverarbeitung;111;Pflicht_eigen_gestaltbar;9354100;tief;0;0;4;0;1;1;1;1;0;4;0;V006 Digitalisierungsquote Online-Dienste;V005 V006 V007 V008;nein
+11162;Stabsstelle Organisation;111;Pflicht_eigen_gestaltbar;1150700;gruppe;0;0;0;0;0;0;0;0;0;0;0;;;ja
+11163;Datenschutz;111;Pflicht_eigen_gestaltbar;135800;gruppe;0;0;1;0;0;0;1;0;0;0;0;"V021 Bearbeitungsdauer Auskunftsersuchen Art. 15 DSGVO / IZG-Anträge; Schulungsquote Beschäftigte";V021;ja
+11164;Stabsstelle für Informationssicherheit und Informationsfreiheit;111;Pflicht_eigen_gestaltbar;291100;gruppe;0;0;1;0;0;0;1;0;0;0;0;"V021 Bearbeitungsdauer Auskunftsersuchen Art. 15 DSGVO / IZG-Anträge; Schulungsquote Beschäftigte";V021;ja
+11171;Immobilienmanagement;111;Pflicht_eigen_gestaltbar;7132200;tief;9;0;5;0;3;0;0;2;0;5;0;V011 spezifischer Wärmeverbrauch (witterungsbereinigt);V009 V010 V011 V012 V013;nein
+11172;Hochbaumanagement;111;Pflicht_eigen_gestaltbar;1254900;gruppe;0;0;0;0;0;0;0;0;0;0;0;;;ja
+11182;Bürgerinformationsdienste;111;Pflicht_eigen_gestaltbar;414300;gruppe;0;0;2;0;1;0;1;0;0;2;0;V018 Erstlösungsquote;V017 V018;nein
+11183;Kommunikation/Öffentlichkeitsarbeit;111;freiwillig;512600;tief;0;0;0;0;0;0;0;0;0;0;0;;;ja
+12121;Wahlen;121;Pflicht_uebertragen;83000;gruppe;0;0;1;0;0;0;0;1;0;0;0;"V022 Kosten je Wahlberechtigtem; Anteil Briefwahl";V022;ja
+12211;Öffentliche Ordnungsangelegenheiten und Gewerbewesen;122;Pflicht_uebertragen;735200;gruppe;0;0;1;0;0;0;1;0;0;0;0;V033 je Produkt: Bearbeitungsdauer Standardgenehmigung (z. B. Schwertransport, Waffenerlaubnis), Anteil Bescheide ohne Widerspruch, Kontrollsoll-Erfüllung Tierschutz;V033;ja
+12212;Jagd- und Fischereiwesen, Waffen;122;Pflicht_uebertragen;337200;gruppe;0;0;1;0;0;0;1;0;0;0;0;V033 je Produkt: Bearbeitungsdauer Standardgenehmigung (z. B. Schwertransport, Waffenerlaubnis), Anteil Bescheide ohne Widerspruch, Kontrollsoll-Erfüllung Tierschutz;V033;ja
+12231;Lebensmittelüberwachung;122;Pflicht_uebertragen;1409700;gruppe;2;0;3;0;2;1;0;0;0;2;0;V030 Anteil kontrollierter Betriebe mit Verstößen;V030 V031 V032;nein
+12232;Schlachttier- und Fleischuntersuchung;122;Pflicht_uebertragen;11200;gruppe;2;0;1;0;0;0;1;0;0;0;0;V033 je Produkt: Bearbeitungsdauer Standardgenehmigung (z. B. Schwertransport, Waffenerlaubnis), Anteil Bescheide ohne Widerspruch, Kontrollsoll-Erfüllung Tierschutz;V033;ja
+12241;Tierseuchenbekämpfung und Tierschutz;122;Pflicht_uebertragen;1271400;gruppe;0;0;1;0;0;0;1;0;0;0;0;V033 je Produkt: Bearbeitungsdauer Standardgenehmigung (z. B. Schwertransport, Waffenerlaubnis), Anteil Bescheide ohne Widerspruch, Kontrollsoll-Erfüllung Tierschutz;V033;ja
+12251;Angelegenheiten des Straßenverkehrs;122;Pflicht_uebertragen;524700;gruppe;8;0;1;0;0;0;1;0;0;0;0;V033 je Produkt: Bearbeitungsdauer Standardgenehmigung (z. B. Schwertransport, Waffenerlaubnis), Anteil Bescheide ohne Widerspruch, Kontrollsoll-Erfüllung Tierschutz;V033;ja
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;122;Pflicht_uebertragen;484500;gruppe;12;0;2;0;1;0;1;0;0;1;0;V028 Bearbeitungsdauer Führerscheinantrag (öffentlich ausgewiesen);V028 V029;nein
+12271;Personenstand;122;Pflicht_uebertragen;105400;gruppe;0;0;1;0;0;0;1;0;0;0;0;V033 je Produkt: Bearbeitungsdauer Standardgenehmigung (z. B. Schwertransport, Waffenerlaubnis), Anteil Bescheide ohne Widerspruch, Kontrollsoll-Erfüllung Tierschutz;V033;ja
+12272;Staatsangehörigkeitsangelegenheiten;122;Pflicht_uebertragen;156700;gruppe;1;0;1;0;0;0;1;0;0;1;0;"V027 durchschnittliche Bearbeitungsdauer Einbürgerung; Bestand offener Anträge";V027;nein
+12281;Aufenthalt von Ausländern;122;Pflicht_uebertragen;1948500;tief;2;0;4;0;1;1;1;0;1;3;0;V025 Jahresbericht mit Leistungsdaten als Zielgrundlage (Vorgänge Aufenthaltsrecht gesamt);V023 V024 V025 V026;nein
+12621;Brandschutz;126;Pflicht_eigen_gestaltbar;3134000;tief;0;0;3;0;1;1;0;0;1;3;0;"V036 Tagesalarmsicherheit; Brandverhütungsschauen fristgerecht durchgeführt";V034 V035 V036;nein
+12622;Brandsicherheitsschauen/-schutzprüfung;126;Pflicht_uebertragen;361900;gruppe;3;0;1;0;1;0;0;0;0;1;0;"V036 Tagesalarmsicherheit; Brandverhütungsschauen fristgerecht durchgeführt";V036;nein
+12711;Rettungsdienst;127;Pflicht_eigen_gebunden;0;gruppe;0;0;1;0;1;0;0;0;0;1;0;V037 Erfüllungsgrad Hilfsfrist;V037;nein
+12811;Katastrophenschutz;128;Pflicht_uebertragen;946800;gruppe;0;0;1;0;0;0;0;0;1;0;0;"V038 Einsatzbereite KatS-Einheiten / Soll lt. KatS-Plan; Übungen pro Jahr; Warnmittel-Abdeckung";V038;ja
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";216;Pflicht_eigen_gestaltbar;496800;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";216;Pflicht_eigen_gestaltbar;1690800;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";216;Pflicht_eigen_gestaltbar;304500;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21615;"Sekundarschule ""August Bebel""";216;Pflicht_eigen_gestaltbar;377200;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21616;Sekundarschule Unteres Geiseltal;216;Pflicht_eigen_gestaltbar;337600;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";216;Pflicht_eigen_gestaltbar;750400;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";216;Pflicht_eigen_gestaltbar;645800;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";216;Pflicht_eigen_gestaltbar;389300;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";216;Pflicht_eigen_gestaltbar;476600;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";216;Pflicht_eigen_gestaltbar;401900;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";216;Pflicht_eigen_gestaltbar;507300;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21711;"Gymnasium ""J. G. Herder""";217;Pflicht_eigen_gestaltbar;825200;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21712;Domgymnasium - offene Ganztagsschule;217;Pflicht_eigen_gestaltbar;1678500;gruppe;9;0;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21713;Burgstadt Gymnasium Querfurt;217;Pflicht_eigen_gestaltbar;591700;gruppe;0;0;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21714;Burg-Gymnasium Wettin;217;Pflicht_eigen_gestaltbar;2022900;tief;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;217;Pflicht_eigen_gestaltbar;911600;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;219;Pflicht_eigen_gestaltbar;550100;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";219;Pflicht_eigen_gestaltbar;554700;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";219;Pflicht_eigen_gestaltbar;470200;gruppe;9;0;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";219;Pflicht_eigen_gestaltbar;397800;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+22111;Schule am Südpark Förderschule (L);221;Pflicht_eigen_gestaltbar;580100;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";221;Pflicht_eigen_gestaltbar;430600;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+22117;Regenbogenschule Landsberg;221;Pflicht_eigen_gestaltbar;442800;gruppe;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+22118;GB Schule Merseburg/ Mücheln;221;Pflicht_eigen_gestaltbar;2850100;tief;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+23111;Berufsbildende Schulen des Landkreises Saalekreis;231;Pflicht_eigen_gestaltbar;2652900;tief;5;4;0;5;0;2;0;2;1;3;0;V067 Schülerzahlentwicklung zum Stichtag (Ist + Prognose je Schule);V065 V066 V067 V068 V069;nein
+24111;Schülerbeförderung;241;Pflicht_eigen_gestaltbar;14180900;tief;2;0;4;0;1;1;0;2;0;4;0;V072 Einhaltung der zumutbaren Beförderungszeit;V070 V071 V072 V073;nein
+24211;Ausbildungsförderung;242;Pflicht_uebertragen;138400;gruppe;0;0;2;0;0;1;1;0;0;2;0;V074 Erst- und Folgeanträge Schüler-BAföG je Jahr, Stellen;V074 V075;nein
+24321;Zentrale schulbezogene Leistungen;243;Pflicht_eigen_gestaltbar;7580800;tief;1;0;2;0;0;2;0;0;0;0;0;V076 Zahl der betreuten Schulen/Einrichtungen und Schüler je Sachbearbeitung (Schulverwaltungsamt);V076 V077;ja
+24322;Medienzentrum;243;Pflicht_eigen_gestaltbar;171200;gruppe;0;0;1;0;0;1;0;0;0;1;0;V078 Ausleihen/Online-Abrufe Medien, Nutzerschulen, Fortbildungen für Lehrkräfte;V078;nein
+25211;Kulturhistorisches Museum Schloss Merseburg;252;freiwillig;1001100;tief;1;0;0;6;1;3;1;1;0;5;0;V079 Planbesucherzahl als Grundlage der Ertragsplanung, Plan-Ist-Vergleich;V079 V080 V081 V082 V083 V084;nein
+25212;Burg Querfurt;252;freiwillig;1723100;tief;1;0;0;6;1;3;1;1;0;5;0;V079 Planbesucherzahl als Grundlage der Ertragsplanung, Plan-Ist-Vergleich;V079 V080 V081 V082 V083 V084;nein
+25213;Kreisbauernmuseum;252;freiwillig;395900;tief;1;0;0;6;1;3;1;1;0;5;0;V079 Planbesucherzahl als Grundlage der Ertragsplanung, Plan-Ist-Vergleich;V079 V080 V081 V082 V083 V084;nein
+26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";263;freiwillig;1155800;tief;1;0;0;5;0;2;2;1;0;5;0;V085 Jahreswochenstunden (JWS) je 1.000 Einwohner (Versorgungsdichte);V085 V086 V087 V088 V089;nein
+26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";263;freiwillig;782100;tief;1;0;0;5;0;2;2;1;0;5;0;V085 Jahreswochenstunden (JWS) je 1.000 Einwohner (Versorgungsdichte);V085 V086 V087 V088 V089;nein
+26313;"Kreismusikschule ""Carl Loewe"" Halle";263;freiwillig;771300;tief;1;0;0;5;0;2;2;1;0;5;0;V085 Jahreswochenstunden (JWS) je 1.000 Einwohner (Versorgungsdichte);V085 V086 V087 V088 V089;nein
+27111;Kreisvolkshochschule Saalekreis;271;freiwillig;539300;tief;3;0;6;0;1;2;1;2;0;6;2;V092 Kursteilnehmende je 1.000 Einwohner (Reichweite), nach Kreisen;V090 V091 V092 V093 V094 V095;nein
+28121;Kulturförderung;281;freiwillig;956500;tief;0;0;3;0;0;1;0;2;0;2;0;V096 Fördermittel des Kreises im Vergleich zu anderen Landkreisen (je EW);V096 V097 V098;nein
+31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);311;Pflicht_eigen_gebunden;3065100;tief;1;0;1;1;0;0;2;0;0;1;0;V112 Qualitätsziel Unterhaltsprüfungen (Heranziehung Unterhaltspflichtiger SGB XII);V116 V112;nein
+31121;Hilfe zur Pflege (7. Kap. SGB XII);311;Pflicht_uebertragen;593300;gruppe;1;0;3;1;1;1;2;0;0;4;0;V114 Versorgungsstruktur Pflegebedürftiger (Kontext für „ambulant vor stationär“);V111 V113 V114 V112;nein
+31141;Hilfe zur Gesundheit (5. Kap. SGB XII);311;Pflicht_eigen_gebunden;1865900;tief;1;0;0;1;0;0;1;0;0;1;0;V112 Qualitätsziel Unterhaltsprüfungen (Heranziehung Unterhaltspflichtiger SGB XII);V112;nein
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;311;Pflicht_eigen_gebunden;492200;gruppe;3;0;0;1;0;0;1;0;0;1;0;V112 Qualitätsziel Unterhaltsprüfungen (Heranziehung Unterhaltspflichtiger SGB XII);V112;nein
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;311;Pflicht_uebertragen;1137400;gruppe;2;0;1;1;0;1;1;0;0;2;0;V115 Empfängerdichte Grundsicherung im Alter/bei Erwerbsminderung;V115 V112;nein
+31211;Leistungen für Unterkunft und Heizung;312;Pflicht_eigen_gebunden;15063300;tief;4;0;4;0;1;0;1;2;0;4;2;V117 K1 „Veränderung der Summe der Leistungen zum Lebensunterhalt (ohne KdU)“;V117 V118 V121 V122;nein
+31221;Eingliederungsleistungen;312;Pflicht_eigen_gestaltbar;180000;gruppe;0;0;2;0;2;0;0;0;0;2;2;V119 K2 Integrationsquote;V119 V120;nein
+31231;Einmalige Leistungen;312;Pflicht_eigen_gebunden;720000;gruppe;0;0;0;0;0;0;0;0;0;0;0;;;ja
+31241;Arbeitslosengeld II (ohne KdU)/Optionsgemeinde;312;Pflicht_eigen_gebunden;0;gruppe;0;0;1;0;1;0;0;0;0;1;1;V117 K1 „Veränderung der Summe der Leistungen zum Lebensunterhalt (ohne KdU)“;V117;nein
+31251;Eingliederungsleistungen/Optionsgemeinde;312;Pflicht_eigen_gestaltbar;0;gruppe;0;0;1;0;1;0;0;0;0;1;1;V119 K2 Integrationsquote;V119;nein
+31261;Leistungen für Bildung und Teilhabe nach § 28 SGB II;312;Pflicht_eigen_gebunden;227900;gruppe;0;0;2;0;2;0;0;0;0;2;0;V123 Inanspruchnahmequote Bildung und Teilhabe (SGB II);V123 V124;nein
+31311;Leistungen in besonderen Fällen nach § 2 AsylbLG;313;Pflicht_uebertragen;-1460300;gruppe;1;0;0;0;0;0;0;0;0;0;0;;;ja
+31321;Grundleistungen nach § 3 AsylbLG;313;Pflicht_uebertragen;-829300;gruppe;1;0;2;0;0;0;0;2;0;1;0;V127 Bruttoausgaben AsylbLG je Einwohner (Kreisvergleich);V127 V128;nein
+31322;ZAST Grundleistungen nach § 3 AsylbLG - notwendiger;313;Pflicht_uebertragen;0;gruppe;0;0;1;0;0;0;0;1;0;1;0;V127 Bruttoausgaben AsylbLG je Einwohner (Kreisvergleich);V127;nein
+31331;Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4;313;Pflicht_uebertragen;2863000;tief;1;0;1;0;0;0;0;1;0;0;0;"V128 Ø Krankenhilfeaufwand je LB nach § 4 AsylbLG; Anteil dezentral untergebrachter LB";V128;ja
+31341;Arbeitsangelegenheiten nach § 5 AsylbLG;313;Pflicht_uebertragen;106000;gruppe;1;0;2;0;0;2;0;0;0;2;0;V125 Besetzte Arbeitsgelegenheiten nach § 5 AsylbLG;V125 V126;nein
+31342;ZAST Arbeitsangelegenheiten nach § 5 AsylbLG;313;Pflicht_uebertragen;0;gruppe;0;0;2;0;0;2;0;0;0;2;0;V125 Besetzte Arbeitsgelegenheiten nach § 5 AsylbLG;V125 V126;nein
+31351;Sonstige Leistungen nach § 6 AsylbLG;313;Pflicht_uebertragen;421000;gruppe;1;0;0;0;0;0;0;0;0;0;0;;;ja
+31411;Eingliederungshilfe nach SGB IX;314;Pflicht_uebertragen;2889400;tief;1;0;4;0;2;1;0;0;1;4;0;V129 Ambulantisierungsquote Wohnen (Eingliederungshilfe);V129 V130 V131 V132;nein
+33111;Förderung von Trägern der Wohlfahrtspflege: laufende;331;Pflicht_eigen_gestaltbar;263300;gruppe;0;0;1;0;0;1;0;0;0;0;0;V133 Erreichte Personen / Leistungsumfang je geförderten Träger der Wohlfahrtspflege;V133;ja
+34111;Unterhaltsvorschussleistungen;341;Pflicht_uebertragen;3256200;tief;4;2;4;0;2;0;1;0;0;4;1;V137 Anspruchsübergang als Rechtsgrundlage der Rückgriffskennzahl;V134 V135 V136 V137;nein
+34311;Betreuungsleistungen;343;Pflicht_eigen_gebunden;690400;gruppe;0;0;1;0;0;1;0;0;0;1;0;V138 Fallzahlen Betreuungsbehörde: Sachverhaltsaufklärungen/Sozialberichte, Beratungs- und Vermittlungsverfahren („andere Hilfen“);V138;nein
+34411;Hilfen für politische Häftlinge;344;Pflicht_uebertragen;20200;gruppe;0;0;1;0;0;0;1;0;0;0;0;V139 Bearbeitungsdauer Anträge Häftlingshilfe/Rehabilitierungsleistungen;V139;ja
+34511;Leistungen für Bildung und Teilhabe nach BKGG;345;Pflicht_uebertragen;477500;gruppe;7;0;1;0;1;0;0;0;0;1;0;V140 Inanspruchnahmequote BuT (BKGG: Kinderzuschlag/Wohngeld) je Leistungsart;V140;nein
+34611;Wohngeld;346;Pflicht_uebertragen;1057700;gruppe;1;0;2;0;0;0;2;0;0;2;0;V141 Ø Bearbeitungsdauer Wohngeldanträge;V141 V142;nein
+35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;351;Pflicht_eigen_gestaltbar;325400;gruppe;2;0;1;1;1;0;1;0;0;2;0;V144 Anteil erfolgreich abgeschlossener Beratungen (Definition „erfolgreich“);V143 V144;nein
+35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;351;freiwillig;601800;tief;0;0;1;1;1;0;1;0;0;1;0;V144 Anteil erfolgreich abgeschlossener Beratungen (Definition „erfolgreich“);V145 V144;nein
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;361;Pflicht_eigen_gebunden;17836500;tief;5;0;3;0;0;2;1;0;0;2;0;V146 Betreuungsquote unter 3 Jahre;V146 V147 V148;nein
+36231;Internationale Jugendarbeit;362;Pflicht_eigen_gestaltbar;77500;gruppe;2;1;0;0;0;0;0;0;0;0;0;;;ja
+36251;Sonstige Jugendarbeit;362;Pflicht_eigen_gestaltbar;696000;gruppe;2;1;2;0;0;1;0;1;0;1;0;V149 Erreichte Personen der Jugendarbeit;V149 V150;nein
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;363;Pflicht_eigen_gestaltbar;1405600;gruppe;6;0;0;0;0;0;0;0;0;0;0;;;ja
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;363;Pflicht_eigen_gestaltbar;1427800;gruppe;2;1;1;0;1;0;0;0;0;1;0;V161 Einigungsquote in familiengerichtlichen Verfahren (Gerichtshilfe);V161;nein
+36331;Hilfen zur Erziehung;363;Pflicht_eigen_gebunden;34646100;tief;6;3;6;0;2;3;1;0;0;5;0;V156 Wirkungszielkatalog HzE mit Katamnese (Zielerreichung bei Hilfeende);V151 V152 V153 V155 V156 V158;nein
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;363;Pflicht_eigen_gebunden;125300;gruppe;4;1;0;0;0;0;0;0;0;0;0;;;ja
+36341;Hilfen für junge Volljährige, Inobhutnahme;363;Pflicht_eigen_gebunden;2303200;tief;6;3;1;0;0;0;1;0;0;1;0;V154 Anteil der Inobhutnahmen, die innerhalb von 4 Wochen beendet sind;V154;nein
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;363;Pflicht_eigen_gebunden;1238900;gruppe;4;0;3;0;0;1;1;0;0;3;1;V157 Pflicht zu Qualitätsmaßstäben (Leistungen, Gefährdungseinschätzung § 8a);V154 V157 V163;nein
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;363;Pflicht_eigen_gebunden;8487100;tief;4;2;1;0;0;1;0;0;0;1;0;V152 HzE und § 35a-Maßnahmen je 1.000 unter 18 (interkommunaler Vergleich);V152;nein
+36351;Beistandschaft;363;Pflicht_eigen_gebunden;993200;gruppe;4;0;1;0;1;0;0;0;0;0;0;"V164 Beistandschaften mit tituliertem Unterhalt; Adoption: Ø Dauer Eignungsprüfung";V164;ja
+36352;Adoptionsvermittlung;363;Pflicht_eigen_gebunden;195000;gruppe;3;0;1;0;1;0;0;0;0;0;0;"V164 Beistandschaften mit tituliertem Unterhalt; Adoption: Ø Dauer Eignungsprüfung";V164;ja
+36353;Jugendgerichtshilfen;363;Pflicht_eigen_gebunden;327600;gruppe;4;0;1;0;0;1;0;0;0;1;0;V160 Jugendhilfe im Strafverfahren: Falldichte und Diversionsanteil;V160;nein
+36354;Amtspflegschaft, Amtsvormundschaft;363;Pflicht_eigen_gebunden;644500;gruppe;1;0;1;0;0;0;0;0;1;1;1;V159 Amtsvormundschaften je Vollzeitkraft;V159;nein
+36363;Ausgaben für sonstige Maßnahmen;363;Pflicht_eigen_gebunden;62500;gruppe;0;0;0;0;0;0;0;0;0;0;0;;;ja
+36371;Bundeselterngeld;363;Pflicht_uebertragen;268500;gruppe;1;0;1;0;0;0;1;0;0;1;0;V162 Ø Bearbeitungsdauer Elterngeldanträge;V162;nein
+36711;Schülerwohnheim Leuna;367;Pflicht_eigen_gestaltbar;534800;gruppe;2;1;0;2;0;1;0;1;0;2;0;V165 Auslastung Schülerwohnheim;V165 V166;nein
+36712;Schülerwohnheim Burg Wettin;367;Pflicht_eigen_gestaltbar;458500;gruppe;0;1;0;2;0;1;0;1;0;2;0;V165 Auslastung Schülerwohnheim;V165 V166;nein
+41411;Gesundheitsförderung;414;Pflicht_uebertragen;1065700;gruppe;0;0;0;1;0;0;1;0;0;1;0;V102 Gewichtete Leistung je besetzter Vollzeitstelle nach Leistungsbereich (amtsärztlicher Dienst, gesundheitlicher Umweltschutz …);V102;nein
+41431;Gesundheitshilfe;414;Pflicht_uebertragen;2241200;tief;15;1;3;1;0;2;2;0;0;3;0;V100 Erfassungsquote Schuleingangsuntersuchung;V100 V103 V104 V102;nein
+41441;Gesundheitsschutz;414;Pflicht_uebertragen;1172200;gruppe;4;2;2;1;1;1;1;0;0;3;2;V099 Impfquote Schulanfänger (MMR 2. Dosis), Erhebung bei Einschulung;V099 V101 V102;nein
+41442;Impfzentrum;414;Pflicht_uebertragen;0;gruppe;0;0;0;1;0;0;1;0;0;1;0;V102 Gewichtete Leistung je besetzter Vollzeitstelle nach Leistungsbereich (amtsärztlicher Dienst, gesundheitlicher Umweltschutz …);V102;nein
+42111;Förderung des Sports;421;freiwillig;100000;tief;0;0;2;0;1;1;0;0;0;1;0;V105 Organisationsgrad Sport;V105 V106;nein
+42411;Merseburger Rischmühlen-Halle;424;Pflicht_eigen_gestaltbar;375200;gruppe;2;1;0;4;1;2;0;1;0;3;0;V110 Versorgungsgrad Hallenflächen;V107 V108 V109 V110;nein
+42412;Mehrzweckhalle Querfurt;424;Pflicht_eigen_gestaltbar;262300;gruppe;2;1;0;4;1;2;0;1;0;3;0;V110 Versorgungsgrad Hallenflächen;V107 V108 V109 V110;nein
+42413;Turnhalle Dürerstraße Merseburg;424;Pflicht_eigen_gestaltbar;157400;gruppe;2;1;0;4;1;2;0;1;0;3;0;V110 Versorgungsgrad Hallenflächen;V107 V108 V109 V110;nein
+42414;Sporthalle Wettin;424;Pflicht_eigen_gestaltbar;622600;gruppe;2;1;0;4;1;2;0;1;0;3;0;V110 Versorgungsgrad Hallenflächen;V107 V108 V109 V110;nein
+42415;Sporthalle Landsberg;424;Pflicht_eigen_gestaltbar;308700;gruppe;2;1;0;4;1;2;0;1;0;3;0;V110 Versorgungsgrad Hallenflächen;V107 V108 V109 V110;nein
+42416;Zweifeldsporthalle Bad Dürrenberg;424;Pflicht_eigen_gestaltbar;170400;gruppe;2;1;0;4;1;2;0;1;0;3;0;V110 Versorgungsgrad Hallenflächen;V107 V108 V109 V110;nein
+51111;Räumliche Planung;511;Pflicht_uebertragen;311000;gruppe;0;0;1;0;0;0;1;0;0;0;0;"V039 Bearbeitungsdauer Stellungnahmen Träger öffentlicher Belange; Landpachtverträge";V039;ja
+51151;Grundstücksneuordnung und grundstücksbezogene;511;Pflicht_uebertragen;173600;gruppe;1;0;1;0;0;0;1;0;0;0;0;"V039 Bearbeitungsdauer Stellungnahmen Träger öffentlicher Belange; Landpachtverträge";V039;ja
+52111;Aufgaben der Bauordnung und Bauaufsicht;521;Pflicht_uebertragen;-1134400;gruppe;0;0;2;0;0;0;1;1;0;1;0;V040 durchschnittliche Verfahrensdauer Baugenehmigung;V040 V041;nein
+52211;Wohnungsbauförderung;522;Pflicht_uebertragen;15200;gruppe;0;0;1;0;0;1;0;0;0;0;0;"V042 Wohnungsbauförderung: geförderte Wohneinheiten; Denkmal: Bearbeitungsdauer Genehmigung, ausgelöstes Investitionsvolumen je Fördereuro";V042;ja
+52311;Denkmalschutz und Denkmalpflege;523;Pflicht_uebertragen;270500;gruppe;3;1;1;0;0;1;0;0;0;0;0;"V042 Wohnungsbauförderung: geförderte Wohneinheiten; Denkmal: Bearbeitungsdauer Genehmigung, ausgelöstes Investitionsvolumen je Fördereuro";V042;ja
+53611;Breitband;536;freiwillig;370600;tief;0;0;2;0;2;0;0;0;0;2;0;V043 Versorgungsgrad Haushalte nach Bandbreite;V043 V044;nein
+53710;Abfallwirtschaft;537;Pflicht_eigen_gebunden;8900;gruppe;8;0;3;0;2;0;0;1;0;2;0;V045 feste kommunale Abfälle je Einwohner;V045 V046 V047;nein
+53711;BgA duale Systeme;537;Pflicht_eigen_gebunden;84500;gruppe;0;0;1;0;0;0;0;1;0;0;0;"V047 Gebühr Musterhaushalt; Kostendeckungsgrad Gebührenhaushalt";V047;ja
+54211;Bau und Unterhaltung der Kreisstraßen;542;Pflicht_eigen_gestaltbar;7555900;tief;2;1;3;0;2;1;0;0;0;3;0;V048 Anteil Netz über Warn- bzw. Schwellenwert (ZEB);V048 V049 V050;nein
+54711;ÖPNV;547;Pflicht_eigen_gestaltbar;14757400;tief;1;0;4;0;1;1;0;2;0;3;0;"V053 Einhaltung Qualitätsstandards Nahverkehrsplan (Erschließung: Haltestellen-Einzugsbereich; Bedienungshäufigkeit)";V051 V052 V053 V054;nein
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;552;Pflicht_uebertragen;1099700;gruppe;11;0;1;0;0;1;0;0;0;0;0;"V055 Erfüllungsquote Kontrollprogramm (Kläranlagen, Gewässer-/Deichschau; Waldkontrollen)";V055;ja
+55411;Naturschutz und Landschaftspflege;554;Pflicht_uebertragen;1036700;gruppe;12;0;2;0;1;1;0;0;0;2;0;V056 Flächenerwerb für Naturschutz;V056 V057;nein
+55511;Land- und Forstwirtschaft;555;Pflicht_uebertragen;84000;gruppe;5;0;1;0;0;1;0;0;0;0;0;"V055 Erfüllungsquote Kontrollprogramm (Kläranlagen, Gewässer-/Deichschau; Waldkontrollen)";V055;ja
+56141;Immissionsschutz;561;Pflicht_uebertragen;692900;gruppe;11;0;2;0;0;1;1;0;0;1;0;V058 Erfüllungsquote Überwachungsprogramm (§ 52a BImSchG);V058 V059;nein
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;561;Pflicht_uebertragen;976900;gruppe;7;0;1;0;0;0;1;0;0;0;0;"V059 Dauer BImSchG-Genehmigungsverfahren ab Vollständigkeit; Anteil fristgerecht (§ 10 Abs. 6a BImSchG)";V059;ja
+57111;Wirtschaftsförderung;571;freiwillig;484800;tief;0;0;1;0;0;1;0;0;0;1;0;V060 Unternehmensbetreuungen/Ansiedlungen, gesicherte/geschaffene Arbeitsplätze;V060;nein
+57311;Wirtschaftliche Unternehmen;573;Pflicht_eigen_gestaltbar;55600;gruppe;0;0;1;0;0;0;0;1;0;0;0;V061 Ergebnis/Ausschüttung je Beteiligung ggü. Wirtschaftsplan;V061;ja
+57511;Tourismus;575;freiwillig;591600;tief;0;0;1;0;1;0;0;0;0;1;0;"V062 Übernachtungen; Aufenthaltsdauer; Tourismusintensität";V062;nein
+61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;611;Pflicht_eigen_gebunden;-200790900;gruppe;1;0;1;0;0;0;0;1;0;1;0;"V063 Steuerquote / Zuwendungsquote; Kreisumlage je Einwohner";V063;nein
+61211;Sonstige allgemeine Finanzwirtschaft;612;Pflicht_eigen_gebunden;-961900;gruppe;0;0;1;0;0;0;0;1;0;1;0;"V064 Zinslastquote; Aufwandsdeckungsgrad";V064;nein

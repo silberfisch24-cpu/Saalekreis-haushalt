@@ -69,5 +69,75 @@
   "2026": 146.4,
   "2027": 155.9,
   "beleg": "HH2027_ANL3 S. 3"
- }
+ },
+ "zuschuss_plan": {
+  "2026": 225.18,
+  "2027": 236.27,
+  "2028": 237.33,
+  "2029": 241.15,
+  "2030": 249.82,
+  "2031": 258.91,
+  "2032": 268.45
+ },
+ "zuschuss_korrigiert": {
+  "2026": 225.18,
+  "2027": 236.27,
+  "2028": 253.3,
+  "2029": 271.23,
+  "2030": 290.12,
+  "2031": 310.04,
+  "2032": 331.08
+ },
+ "deckungsmittel_korrigiert": {
+  "2026": 187.06,
+  "2027": 201.25,
+  "2028": 190.87,
+  "2029": 194.82,
+  "2030": 206.97,
+  "2031": 211.98,
+  "2032": 217.22
+ },
+ "wachstum_plan_2027_2030": 0.0188,
+ "personal_2032": {
+  "plan": 90.7,
+  "trend": 109.1,
+  "beleg": "Plan HH 2027 ab 2031 fortgeschrieben; Trend 5,9 % je Jahr (T19 B1-a, gleich T25-Projektion)"
+ },
+ "finanzplanung_hh2022_fuer_2025": {
+  "Ordentliche Erträge": {
+   "plan": 372.91,
+   "ist": 499.463,
+   "dok_plan": "HH2022_HP",
+   "seite_plan": "112",
+   "dok_ist": "HH2027_T1",
+   "seite_ist": "120"
+  },
+  "Ordentliche Aufwendungen": {
+   "plan": 390.611,
+   "ist": 470.766,
+   "dok_plan": "HH2022_HP",
+   "seite_plan": "112",
+   "dok_ist": "HH2027_T1",
+   "seite_ist": "120"
+  }
+ },
+ "zerlegung_korrigiert_minus_plan": {
+  "2028": {
+   "Personal": -2.9,
+   "Jugendhilfe (Teilhaushalt 07)": -1.7,
+   "Soziales (Teilhaushalt 06)": -2.1,
+   "übrige Bereiche": -9.2,
+   "Kreisumlage": -5.9,
+   "Kassenkreditzins": 0.0
+  },
+  "2032": {
+   "Personal": -18.5,
+   "Jugendhilfe (Teilhaushalt 07)": -7.5,
+   "Soziales (Teilhaushalt 06)": -16.1,
+   "übrige Bereiche": -20.5,
+   "Kreisumlage": 3.4,
+   "Kassenkreditzins": -4.2
+  }
+ },
+ "hinweis_zeile": "Zeile 18; in der Summe der Teilhaushalte 01–09 gleich Zeile 25 (interne Leistungsverrechnung gleicht sich aus)"
 }

@@ -2,7 +2,7 @@
 id: V-00
 teil: V
 titel: Teil V – Vermögen, Investitionen und Förderung
-status: Entwurf
+status: vorläufig abgeschlossen
 quellenstand: original
 ---
 

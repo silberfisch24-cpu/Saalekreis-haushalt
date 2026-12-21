@@ -2,7 +2,7 @@
 id: V-01
 teil: V
 titel: Feste Folgelast aus Investitionen
-status: Entwurf
+status: vorläufig abgeschlossen
 quellenstand: original
 ---
 

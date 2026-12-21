@@ -27,7 +27,7 @@ Seit 2020 kündigen die Vorberichte Konsolidierung, Stellenabbau und eine Organi
 
 ## Chancen (Best Case)
 
-- Stellenzahl je Jahr als Ziel, gebunden an eine Personalbemessung (GG5 in [Teil 0](../0_massstab/MASSSTAB.md)); als Obergrenze rechnet Teil C mit dem Stand 2022 nach fünf Jahren, nur über Abgänge.
+- Stellenzahl je Jahr als Ziel, gebunden an eine Personalbemessung (GG5 in [Teil 0](../0_massstab/MASSSTAB.md)); als Obergrenze rechnet der beste Fall in Teil D mit dem Stand 2022 nach fünf Jahren, nur über Abgänge.
 
 [^q1]: T15 Abschnitte 5 und 7.
 [^q2]: HH2026_T1 S. 34; HH2027_T1 S. 38, 40.

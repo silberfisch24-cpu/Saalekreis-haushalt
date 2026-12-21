@@ -53,3 +53,11 @@ python3 -I scripts/extract_nachtrag_vorjahre.py raw/pdf/2020_NT1_Haushaltsplan.p
 python3 -I scripts/build_db.py 2020 && python3 -I scripts/build_db.py 2021
 python3 -I tests/plausi_vorjahre.py 2020 && python3 -I tests/plausi_vorjahre.py 2021
 ```
+
+## Nachtrag 21.12.2026: Ist 2019 je Produkt aus dem Entwurf HH 2021
+
+- Quelle: `raw/pdf/2021_Entwurf_HH-Plan_Teil-I-II.pdf` (Entwurf zu BV 100/2020, Stand 07.10.2020), dokument_id `HH2021_E`, Teilergebnispläne S. 265–711.
+- Übernommen nur die Spalte „Ergebnis 2019“ des Ergebnisplans je Teilhaushalt (10), Produkt (135) und Sachkonto: 7.550 Werte in `data/hh2021/plaene_entwurf.csv`, in `db/haushalt_2021.sqlite` mit Planstand „Entwurf“ und Hinweis „vorläufiges Ist“. Ansätze des Entwurfs sind nicht übernommen (es gilt der Beschluss HH2021_T1).
+- In sich stimmig: Σ Produkte = Teilhaushalt (250 Summen) und Σ Sachkonten = Produktzeile (879 Summen) ohne Abweichung (`tests/plausi_vorjahre.py 2021`, Prüfung 7).
+- Vorläufig: Der Entwurf entstand vor dem Jahresabschluss 2019. Ordentliches Ergebnis 2019: Entwurf 3.695.422,54 €, beschlossener Plan 3.738.792,65 € (HH2021_T1 S. 108), Jahresabschluss 2.897.967,66 € (REG_2019_JA_Jahresabschluss S. 53). 77 Teilhaushaltswerte weichen zwischen Entwurf und Beschluss-Druck ab (meist unter 0,1 Mio. €).
+- Zeitreihen (`scripts/zeitreihe.py`) nutzen für 2021 weiter nur den Beschluss.

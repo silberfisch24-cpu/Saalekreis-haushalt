@@ -142,6 +142,7 @@ def a01(con):
     ]
     # Sonderfälle mit Beleg in den Erfassungsberichten
     zeilen[0][1][2019] = ("fehlt", "nur Ist über JA 2019")
+    zeilen[1][1][2021] = ("teil", "nur vorläufiges Ist 2019 aus dem Entwurf (HH2021_E)")
     zeilen[0][1][2023] = ("teil", "Gesamtfinanzplan 153/180 Zellen, Teilfinanzpläne fehlen (data/hh2023)")
     zeilen[5][1][2024] = ("teil", "nur Vorbericht-Erläuterungen (data/texte/README_2024.md)")
     zeilen[2][1][2027] = ("keiner", "–")
@@ -195,12 +196,12 @@ def a00(con):
         werte[j] = {e: n.get(e, 0) for e, _ in ebenen}
         quelle[j] = c.execute(f"select min(dokument_id) from wert where art='Ergebnis' and jahr=?{zus}", (j,)).fetchone()[0]
     ohne = [j for j in jahre if not werte[j]["produkt"]]
-    pruefe("A-00 Ist je Produkt fehlt", ohne == [2019, 2020], ohne)
+    pruefe("A-00 Ist je Produkt fehlt", ohne == [2020], ohne)
     pruefe("A-00 Ist gesamt alle Jahre", all(werte[j]["gesamt"] for j in jahre), "")
 
-    svg = Svg("Ist je Produkt fehlt für 2019 und 2020",
+    svg = Svg("Ist je Produkt fehlt nur für 2020",
               "Matrix: Ist-Werte 2018–2025 je Ebene (gesamt, Teilhaushalte, Produkte) aus dem Plan zwei Jahre später; "
-              "gesamt und je Teilhaushalt lückenlos, je Produkt fehlen 2019 und 2020.", 760, 300)
+              "gesamt und je Teilhaushalt lückenlos, je Produkt fehlt 2020; 2019 vorläufig aus dem Entwurf HH 2021.", 760, 300)
     links, oben, zb, zh = 230, 76, 62, 42
     for i, j in enumerate(jahre):
         svg.text(links + i * zb + zb / 2, oben - 22, str(j), 12, INK, "middle", 600)
@@ -219,7 +220,7 @@ def a00(con):
     svg.text(42, ly, "Ist erfasst", 11.5, INK)
     svg.rect(130, ly - 11, 16, 14, ORANGE_H)
     svg.text(138, ly, "✗", 11, ORANGE, "middle", 600)
-    svg.text(152, ly, "fehlt: Plan ohne Produktpläne (2021, 2022)", 11.5, INK)
+    svg.text(152, ly, "fehlt: Plan 2022 ohne Produktpläne; 2019 aus Entwurf HH 2021 (vorläufig)", 11.5, INK)
     svg.quelle("Quelle: db/haushalt_2020–2026.sqlite und db/haushalt.sqlite, Spalte Ergebnis; Ist 2025 vorläufig.",
                "Erläuterung und Dokumente je Jahr: A-02. Stand 21.12.2026.")
     speichere("A_datenlage", "A-00", {"ist_je_ebene": {str(j): werte[j] for j in jahre},

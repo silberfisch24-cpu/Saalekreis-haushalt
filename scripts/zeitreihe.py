@@ -14,6 +14,8 @@ import csv, sqlite3, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "zeitreihe"
 DBS = sorted(p for p in (ROOT / "db").glob("haushalt*.sqlite"))
+# DBs mit zusätzlichem Planstand „Entwurf“ nur für das Ist je Produkt (2021: Ist 2019 aus dem Entwurf HH 2021)
+NUR_IST_ENTWURF = {"haushalt_2021.sqlite"}
 
 
 def lade():
@@ -22,6 +24,8 @@ def lade():
         con = sqlite3.connect(f)
         pj = con.execute("SELECT MIN(planjahr) FROM wert").fetchone()[0]
         staende = [r[0] for r in con.execute("SELECT DISTINCT planstand FROM wert")]
+        if f.name in NUR_IST_ENTWURF:  # Zusatz „Entwurf“ enthält nur vorläufiges Ist, Zeitreihen nutzen den Beschluss
+            staende = [s for s in staende if s != "Entwurf"]
         if len(staende) != 1:  # ausdrückliche Wahl nötig, sobald eine DB mehrere Planstände in wert führt (Hinweis P)
             raise SystemExit(f"{f.name}: mehrere Planstände in wert {staende} – Auswahl in zeitreihe.py festlegen")
         stand = staende[0]

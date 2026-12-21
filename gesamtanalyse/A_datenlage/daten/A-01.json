@@ -13,7 +13,7 @@
    ],
    "2021": [
     "voll",
-    "3762 Werte"
+    "4012 Werte"
    ],
    "2022": [
     "voll",
@@ -50,8 +50,8 @@
     "19950 Produktwerte"
    ],
    "2021": [
-    "fehlt",
-    "Teil I ohne Produktpläne bzw. nur Kurzfassung"
+    "teil",
+    "nur vorläufiges Ist 2019 aus dem Entwurf (HH2021_E)"
    ],
    "2022": [
     "fehlt",
@@ -239,8 +239,10 @@
    "produkt": 19950
   },
   "2021": {
-   "budget": 3450,
-   "gesamt": 312
+   "budget": 3700,
+   "gesamt": 312,
+   "konto": 3925,
+   "produkt": 3375
   },
   "2022": {
    "budget": 3447,
